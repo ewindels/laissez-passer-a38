@@ -1255,20 +1255,20 @@ Source des données :
 
 Les différentes données sont issues de plusieurs dispositifs :
 
-● Via une page de statistiques d’usage et d’impact spécifique à chaque produit numérique ;
+- Via une page de statistiques d’usage et d’impact spécifique à chaque produit numérique ;
 
-● Via le comité d’investissement semestriel ou annuel ;
+- Via le comité d’investissement semestriel ou annuel ;
 
-● Via des outils de mesure de la satisfaction utilisateur comme le bouton « Je Donne mon Avis » ;
+- Via des outils de mesure de la satisfaction utilisateur comme le bouton « Je Donne mon Avis » ;
 
 <!-- p. 38 -->
 <!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
-● Via des outils d’analytiques web, par exemple via stats.data.gouv.fr ;
+- Via des outils d’analytiques web, par exemple via stats.data.gouv.fr ;
 
-● Via des indicateurs de qualité produit, suivis par le tableau de bord https ://dashlord.incubateur.net
+- Via des indicateurs de qualité produit, suivis par le tableau de bord https ://dashlord.incubateur.net
 
-● Via l’observatoire « vos démarches essentielles pour les fonds relatifs à l’accessibilité.
+- Via l’observatoire « vos démarches essentielles pour les fonds relatifs à l’accessibilité.
 
 Mode de calcul :
 

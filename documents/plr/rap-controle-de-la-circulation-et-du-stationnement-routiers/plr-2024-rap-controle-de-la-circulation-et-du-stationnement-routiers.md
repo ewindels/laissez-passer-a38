@@ -835,11 +835,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 92 886 788 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -908,13 +904,13 @@ La composition du parc de radars est détaillée ci-dessous :
 
 | Type de dispositif | Nombre de dispositifs fin 2023 | Mouvements | Nombre de dispositifs fin 2024 |
 | --- | --- | --- | --- |
-| Fixe | 724 | • 83 | 641 |
+| Fixe | 724 | 83 | 641 |
 | Discriminant | 500 | \+30 | 530 |
-| Mobile et voiture radars | 988 | • 54 | 934 |
-| Vitesse moyenne | 74 | • 5 | 69 |
+| Mobile et voiture radars | 988 | 54 | 934 |
+| Vitesse moyenne | 74 | 5 | 69 |
 | Feu rouge | 527 | \+117 | 644 |
 | Passage à niveaux | 71 | = | 71 |
-| Radars autonomes | 444 | • 48 | 396 |
+| Radars autonomes | 444 | 48 | 396 |
 | Radars tourelles | 1333 | \+135 | 1 468 |
 | Total radars sanction | 4661 | \+92 | 4 753 |
 | Radars pédagogiques | 895 | / | 895 |
@@ -1615,11 +1611,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2323,11 +2315,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2620,11 +2608,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

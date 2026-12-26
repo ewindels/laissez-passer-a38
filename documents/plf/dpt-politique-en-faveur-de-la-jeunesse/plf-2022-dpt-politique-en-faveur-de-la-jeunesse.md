@@ -345,7 +345,7 @@ La politique de vie associative en matière d’engagement vise à la constructi
 <!-- p. 17 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 17 -->
 
-## • Développer le service civique
+## Développer le service civique
 
 Après 91 771 volontaires en 2016, les jeunes réalisant un service civique étaient 123 173 en 2017 et 140 265 en 2018 (soit un quadruplement par rapport à 2014). Ils étaient 140 080 en 2019.
 
@@ -353,7 +353,7 @@ En 2020 et malgré le contexte lié à la crise sanitaire, plus de 130 000 volon
 
 A cette fin, plusieurs actions ont été engagées pour atteindre cet objectif et maintenir la qualité des missions proposées aux jeunes : le renforcement de la politique de contrôle, la valorisation de l’engagement, le développement de missions dans des champs qui comportent un fort potentiel de développement (collectivités territoriales, solidarité intergénérationnelle, environnement, JO 2024, etc.).
 
-## • Déployer la phase de cohésion du service national universel (SNU)
+- Déployer la phase de cohésion du service national universel (SNU)
 
 Les 4 objectifs du SNU sont :
 
@@ -386,7 +386,7 @@ La gendarmerie accueille les jeunes pour des missions d’intérêt général au
 
 Depuis le mois de juillet 2021, les services de police métropolitains et ultramarins accueillent des volontaires pour des missions spécifiquement conçues dans les domaines de la prévention de la délinquance, de la sécurité routière et de la communication, sous l’égide d’un tuteur.
 
-## • Développer la culture de l’engagement dans un esprit de mixité sociale
+- Développer la culture de l’engagement dans un esprit de mixité sociale
 
 Le ministère des armées a structuré sa politique en faveur de la jeunesse dans le cadre du plan Ambition Armées Jeunesse 2022. Ce plan décrit un parcours innovant défense, construit autour de la montée en puissance du SNU, proposant une offre de dispositifs dès l’âge de treize ans.
 
@@ -396,7 +396,7 @@ La première phase de ce parcours vise à développer l’esprit d’engagement 
 
 - Les centres cadets de la défense : ils proposent aux collégiens et aux lycéens des activités éducatives, citoyennes et sportives, hors temps scolaire, dans le cadre d’un partenariat entre des établissements scolaires et une unité militaire de proximité.
 
-## • Accroître la reconnaissance de l’engagement associatif des jeunes
+- Accroître la reconnaissance de l’engagement associatif des jeunes
 
 En application de la loi du 27 janvier 2017 relative l’égalité et à la citoyenneté, le code de l’éducation a été modifié afin de permettre le développement de la reconnaissance des compétences, connaissances et aptitudes acquises par un étudiant dans le cadre d'une activité bénévole. Des aménagements dans l'organisation et le déroulement des études et des droits spécifiques liés à l'exercice de responsabilités particulières sont prévus par les établissements d'enseignement supérieur en vertu de la loi.
 
@@ -406,13 +406,13 @@ La loi relative à l’orientation et la réussite des étudiants (Loi ORE N° 2
 
 Une unité facultative « engagement citoyen » dans l'enseignement agricole a été créée (arrêté du 13 juin 2017) permettant d’accompagner l’engagement citoyen des jeunes de l’enseignement agricole. A ce jour, plus de 1 500 jeunes se sont inscrits à l’unité facultative engagement citoyen. Des partenariats se sont développés dans les territoires.
 
-## • Reconnaître l’engagement des jeunes et les former grâce au CEC
+- Reconnaître l’engagement des jeunes et les former grâce au CEC
 
 Créé par l’article 39 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, le compte d’engagement citoyen (CEC) s’inscrit dans le compte personnel d’activité (CPA) et vise à reconnaître et valoriser l’engagement à travers l’octroi d’heures de formation citoyenne ou professionnelle adossées au compte personnel de formation (CPF). Le périmètre des activités éligibles a été complété, au-delà du périmètre initial de la loi du 8 août 2016, par la loi du 27 décembre 2016 relative aux sapeurs-pompiers professionnels et volontaires, puis par la loi du 27 janvier 2017 relative à l’égalité et à la citoyenneté et enfin par la loi pour la liberté de choisir son avenir professionnel du 5 septembre 2018.
 
 Tous les droits 2017, 2018, 2019 et 2020 de tous les publics éligibles ont été affichés en janvier 2021 sur les compteurs des titulaires de Mon compte formation, lesquels ont pu les mobiliser immédiatement à partir de cette date avec le lancement du nouveau catalogue de formations déployé par la Caisse des dépôts (CDC) et directement accessible par le titulaire. Au 31 mai 2021, le nombre de dossiers validés par les usagers était de 3 192.
 
-## • Favoriser l'engagement des citoyens pour la sécurité routière auprès des étudiants et l’engagement des étudiants dans ce domaine
+- Favoriser l'engagement des citoyens pour la sécurité routière auprès des étudiants et l’engagement des étudiants dans ce domaine
 
 La création d'un « Engagement sécurité routière étudiant » (ESRé) par le comité interministériel de la sécurité routière (mesure 1 – CISR du 9 janvier 2018) vise à promouvoir l’engagement en direction des étudiants mais également à rapprocher la jeunesse française des institutions et de la compréhension des politiques de sécurité routière. Les jeunes ainsi formés dans le cadre de leur cursus étudiant à la sécurité routière peuvent poursuivre leur engagement en tant que qu’intervenant départemental de la sécurité routière, ce qui constitue l’une des réponses possibles au besoin de renouvellement et de rajeunissement des bénévoles. Les étudiants volontaires s’engagent à suivre une formation de
 
@@ -427,11 +427,11 @@ Le ministère des armées mène une action de sensibilisation à la sécurité r
 
 ## Déplacements/mobilité
 
-## • Répondre aux difficultés de mobilité des jeunes ultramarins (freins administratifs, financiers, psychologiques)
+- Répondre aux difficultés de mobilité des jeunes ultramarins (freins administratifs, financiers, psychologiques)
 
 Le Fonds d’échange à but éducatif, culturel et sportif (FEBECS) (et dispositifs connexes) a été doublé en exécution 2018 (1,38 M€) par rapport à sa programmation initiale. Ce doublement était inscrit dans le Livre bleu des Outre-mer (produit en juin 2018 à la suite des Assises de l'Outre-mer) comme un objectif à atteindre. Il s’élève à 2,04  M€ en LFI 2021. Le FEBECS a été pérennisé et ses modalités ont été révisées afin de toucher un plus grand nombre de jeunes et les jeunes les plus en difficulté.
 
-## • Favoriser l'obtention du permis de conduire
+## Favoriser l'obtention du permis de conduire
 
 Le Premier ministre et le ministre de l’Intérieur avaient annoncé le 2 mai 2019 dix mesures permettant un meilleur accès à un permis de conduire moins cher. A l’été 2019, sont entrées en application, les trois premières mesures :
 
@@ -452,7 +452,7 @@ Dans le cadre du séjour de cohésion, réalisé à l’occasion du service nati
 
 Le service militaire volontaire (SMV), dispositif visant à délivrer un parcours d’insertion professionnelle à des jeunes volontaires exclus du marché de l’emploi, intègre la préparation et le passage du permis de conduire, outre une formation à caractère scolaire, civique et professionnelle. Les volontaires du SMV présentent un taux de réussite au permis de conduire de 70%.
 
-## • Faire en sorte que la moitié d’une classe d’âge ait passé, avant ses 25 ans, au moins six mois dans un autre pays européen.
+- Faire en sorte que la moitié d’une classe d’âge ait passé, avant ses 25 ans, au moins six mois dans un autre pays européen.
 
 Dans son discours de la Sorbonne du 26 septembre 2017, le Président de la République avait souhaité qu'en 2024 la moitié d’une classe d’âge ait passé, avant ses 25 ans, au moins 6 mois dans un autre pays européen.
 
@@ -470,7 +470,7 @@ Par ailleurs, l’Office franco-allemand pour la jeunesse (OFAJ) propose en outr
 
 Enfin, l’outil AKI, résultat d’un projet partenarial initié par l’OFAJ, permet aux jeunes d’identifier les compétences transversales acquises lors d’une mobilité et bénéficie désormais d’un portail numérique et d’un relais sur le site de Pôle Emploi.
 
-## • Favoriser l’engagement des jeunes à l’international
+## Favoriser l’engagement des jeunes à l’international
 
 L’appui aux dispositifs de volontariat à l’international permet au plus grand nombre, et notamment les jeunes qui représentent 60 % des volontaires internationaux, soit près de 2 300 jeunes de moins de 30 ans par an, de vivre une expérience d’engagement solidaire et citoyen à l’international. Plusieurs dispositifs de volontariat permettent aux jeunes de s’engager à l’international, en fonction de leur âge, de leur profil ou de la durée du volontariat envisagé, en mobilité individuelle (volontariat de solidarité internationale avec près de 2 000 volontaires par an, ou service civique à l’international) ou mobilité collective (chantiers de jeunes : programmes Jeunesse solidarité internationale (JSI) et Ville, vie, vacances/solidarité internationale (VVV/SI) – près de 1200 jeunes par an). Malgré la crise sanitaire, qui a freiné les mobilités en 2020-2021, le nombre de jeunes volontaires est croissant sur le long terme, accompagné par l’augmentation du budget du volontariat à l’international (18,2 M€ en 2017, plus de 24 M€ en 2022). Ces mobilités s’envisagent autant dans le cadre de séjours à l’étranger, qu’en réciprocité (accueil de jeunes étrangers en France).
 
@@ -479,7 +479,7 @@ Par ailleurs, l’Office Franco-Allemand de la Jeunesse (OFAJ) et l’Office Fra
 <!-- p. 21 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 21 -->
 
-## • Soutenir la mobilité européenne des jeunes en QPV
+## Soutenir la mobilité européenne des jeunes en QPV
 
 Les jeunes des quartiers prioritaires cumulent nombre de difficultés et sont trop fréquemment absents des dispositifs de mobilité européenne. Partant du constat que l’expérience de mobilité européenne ou internationale impacte positivement le développement personnel des jeunes, favorise leur autonomie, leur insertion sociale et leur engagement citoyen, l’Agence nationale de la cohésion des territoires (ANCT) anime un appel à projets mené en partenariat avec l’agence nationale des chèques-vacances (ANCV) intitulé « Soutien à la mobilité et à la citoyenneté européenne des jeunes âgés de 16 à 25 ans résidant dans les QPV », pour réaliser des séjours sur toute l’année (périodes scolaires et extrascolaires) et mener des projets collectifs ou autonomes d’une durée comprise entre 4 à 14 jours. L’appel à projet est doté de 700 000 euros par an, financé à part égale par l’ANCV et par le programme 147 et cible plus de 2 000 jeunes par an.
 
@@ -497,7 +497,7 @@ En 2020 la participation des JAMO (Jeunes ayant moins d’opportunités) est imp
 
 Les unités et brigades de protection de la famille de la police nationale peuvent réaliser, à la demande des magistrats spécialisés dans la protection des mineurs, des enquêtes « sociales » en cas d’absentéisme scolaire.
 
-## • Lutter contre le décrochage scolaire Outre-mer
+## Lutter contre le décrochage scolaire Outre-mer
 
 Le plan d’action inscrit dans le Livre bleu repose sur plusieurs axes :
 
@@ -511,7 +511,7 @@ Le plan d’action inscrit dans le Livre bleu repose sur plusieurs axes :
 
 Le ministère des armées participe à la lutte contre le décrochage scolaire. Les Journées Défense et Citoyenneté (JDC), mises en œuvre par les centres du service national et de la jeunesse, en métropole comme outre-mer, permettent d’identifier les jeunes décrocheurs et de les orienter vers les structures dédiées (service militaire adapté…).
 
-## • Développer une nouvelle génération de campus des métiers et des qualifications (CMQ)
+- Développer une nouvelle génération de campus des métiers et des qualifications (CMQ)
 
 Les 95 campus des métiers regroupent des établissements d’enseignement secondaire et d’enseignement supérieur, de formation initiale ou continue. Ils sont construits autour d’un secteur d’activité correspondant à un enjeu économique national ou régional et soutenus par les collectivités locales et les entreprises. Une catégorie « campus d’excellence » a été introduite dans le cahier des charges pour l’obtention ou le renouvellement du label. Les 95 CMQ existants labellisés entre 2014 et 2018 peuvent demander le renouvellement du label CMQ ou demander le label catégorie Excellence.
 
@@ -520,13 +520,13 @@ Les 95 campus des métiers regroupent des établissements d’enseignement secon
 
 Des partenariats se développent entre les Campus des métiers et des partenaires européens : 7 partenariats conclus avec l’Allemagne en 2018 et se poursuivent via des appels à projets Erasmus+ en 2019 et 2020 de 6M€.
 
-## • Agir en faveur de la laïcité et des valeurs de la République
+## Agir en faveur de la laïcité et des valeurs de la République
 
 Dans le cadre des recommandations du plan national de prévention de la radicalisation (PNPR) - présenté lors du CIPDR en février 2018 - 60 mesures pour une politique de prévention, des « équipes laïcité » ont été mises en place dans chaque académie pour qu’aucun professeur ne se sente seul face à des situations d’atteinte à la laïcité. Au niveau national, un « conseil des sages de la laïcité » a été créé pour mener une réflexion sur toutes les questions de laïcité dans le cadre scolaire. Un vademecum sur la laïcité, régulièrement mis à jour, et, à la rentrée 2021, un guide sur l’idée républicaine sont mis à la disposition des établissements scolaires.
 
 ## Pour lutter contre toutes les formes de violences, en particulier le harcèlement, et faire vivre les valeurs de la République, notamment en luttant contre le séparatisme, chaque académie organise un « carré régalien » permettant la coordination des équipes académiques et départementales concernées
 
-## • Lutter contre la sortie du système scolaire des jeunes sans qualification par l’adoption de l'obligation de formation entre 16 et 18 ans
+- Lutter contre la sortie du système scolaire des jeunes sans qualification par l’adoption de l'obligation de formation entre 16 et 18 ans
 
 La loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance a inscrit l’obligation de formation jusqu’à 18 ans, dans le prolongement de l’obligation d’instruction jusqu’à 16 ans. Cette obligation était prévue dans le plan de prévention et de lutte contre la pauvreté (engagement n°3 : un parcours de formation garanti à tous les jeunes). L’objectif est de tout mettre en œuvre afin d’empêcher la sortie du système scolaire des jeunes sans qualification et sans compétences, de repérer les jeunes sans solution ni accompagnement.
 
@@ -546,11 +546,11 @@ Parmi les éléments de bilan notables de cette réforme, il faut souligner :
 
  Que les nouvelles solutions élaborées pour mieux remobiliser ces jeunes sur des besoins et des attentes spécifiques à cette tranche d’âge montent en charge : 4025 jeunes ont intégré, à l’été 2021, le nouveau dispositif de « la promo 16/18 » porté par l’AFPA.
 
-## • Accroître la mobilité des jeunes et la convergence des systèmes éducatifs européens via la mise en place de la réforme du Baccalauréat
+- Accroître la mobilité des jeunes et la convergence des systèmes éducatifs européens via la mise en place de la réforme du Baccalauréat
 
 La réforme du baccalauréat général et technologique vise à préparer la réussite des étudiants dans l’enseignement supérieur. Le nouveau bac, entré en vigueur en 2021, comporte 4 épreuves finales en terminale, dont un oral, ainsi qu’une part de contrôle continu. Les séries de la voie générale ont été supprimées. Les élèves suivent des enseignements communs et peuvent, en plus, choisir des disciplines de spécialité.
 
-## • Favoriser la justice sociale en relançant les internats
+## Favoriser la justice sociale en relançant les internats
 
 La relance d’une politique d’internat ambitieuse concourt à l’amélioration du fonctionnement de notre école sur l’ensemble du territoire. Les 307 internats labellisés « Internats d’excellence » à la rentrée 2021, qui ciblent prioritairement les élèves défavorisés par leur condition sociale ou familiale, sont répartis sur tout le territoire, avec au moins un internat d’excellence par département. Avec le soutien du plan France relance aux départements et régions, près de 1 500 places seront créées et plus de 3 000 places réhabilitées entre 2021 et 2022.
 
@@ -559,13 +559,13 @@ La relance d’une politique d’internat ambitieuse concourt à l’améliorati
 
 La police nationale favorise la promotion de l’égalité des chances par le biais de l’école nationale supérieure de la police (ENSP) qui fut le premier établissement public et la première grande école du service public à disposer d’une classe préparatoire intégrée (CPI) au sein de son institution. Les CPI de l’ENSP sont aujourd’hui réparties sur les sites de Saint-Cyr-au-Mont-d’Or pour les commissaires et à Cannes-Ecluse pour les officiers de police.
 
-## • Renforcer la cohésion sociale par le biais des cordées de la réussite
+- Renforcer la cohésion sociale par le biais des cordées de la réussite
 
 Les Cordées de la réussite visent à faire de l'accompagnement à l'orientation un réel levier d'égalité des chances. Elles ont pour objectif de lutter contre l'autocensure et de susciter l'ambition scolaire des élèves par un continuum d'accompagnement de la classe de 4e au lycée et jusqu'à l'enseignement supérieur. En juillet 2021 : 623 cordées recensées, 185 300 élèves encordés sur tout le territoire (contre 80 000 en 2019).5 grandes écoles du ministère des armées sont engagées dans le dispositif des Cordées de la réussite : l’école polytechnique, l’école spéciale militaire de Saint-Cyr, l’école navale, l’école de l’air et de l’espace, l’ISAE Sup Aéro. 402 élèves officiers ont parrainés 2 106 filleuls lycéens issus de 65 établissements scolaires.
 
 ## Information/orientation
 
-## • Améliorer l’orientation des jeunes post-bac
+## Améliorer l’orientation des jeunes post-bac
 
 La loi ORE relative à l’orientation et à la réussite des étudiants a modifié les règles relatives à l’orientation des jeunes dans l’enseignement supérieur afin de les améliorer, parallèlement à la mise en place d’une nouvelle application, Parcoursup, se substituant à APB.
 
@@ -575,7 +575,7 @@ La gendarmerie s’inscrit dans cette démarche par un dispositif d’égalité 
 
 Le ministère des armées met en œuvre une action analogue au niveau des lycées de défense. Jusqu’à 360 places sont attribuées à des jeunes boursiers. Par ailleurs, des classes préparatoires à l’enseignement supérieur (CPES) ont été créées, proposant 120 places offrant une voie d’accès à l’enseignement supérieur.
 
-## • Améliorer l’accès des jeunes à l’information en lien avec le réseau Information Jeunesse (IJ)
+- Améliorer l’accès des jeunes à l’information en lien avec le réseau Information Jeunesse (IJ)
 
 Au cours de ces dernières années, la Direction de la jeunesse, de l’éducation populaire et de la vie associative (DJEPVA) au sein du ministère de l'éducation nationale, de la jeunesse et des sports (MENJS) a travaillé en étroite collaboration avec la tête du réseau IJ (Info Jeunes France (IJF)) et le CIDJ, ainsi qu’avec les services déconcentrés chargés de la Jeunesse (DRJSCS puis DRAJES) afin de dynamiser le réseau IJ et veiller à sa visibilité vis-à-vis des jeunes comme des professionnels.
 
@@ -586,7 +586,7 @@ Le MENJS (secrétariat d’État à la jeunesse et à l’engagement) a ensuite 
 <!-- p. 24 -->
 <!-- entete-page: 24 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
-## • Lutter contre le non recours aux droits et aux services auxquels les jeunes peuvent prétendre via le déploiement de la boussole des jeunes
+- Lutter contre le non recours aux droits et aux services auxquels les jeunes peuvent prétendre via le déploiement de la boussole des jeunes
 
 La Boussole des jeunes est un service numérique à destination des 15-30 ans, qui entend recenser et expliciter les services localement mobilisables par les jeunes et faciliter la mise en relation avec le bon professionnel. L’outil est porté par le MENJS (la DJEPVA) en lien avec les partenaires concernés.
 
@@ -604,13 +604,13 @@ Par ailleurs, l’État s’est investi dans :
 
 Les efforts engagés par l’État, les services déconcentrés et les partenaires au cours de ces dernières années permettent de disposer aujourd’hui de 27 Boussoles (dont l’Essonne et le Lot, territoires à portée départementale). On recense également 17 territoires engagés, qui devraient mettre officiellement en ligne le service, en 2021.
 
-## • Améliorer l’information des jeunes via la réforme de l’orientation
+- Améliorer l’information des jeunes via la réforme de l’orientation
 
 Inscrite dans la loi « avenir professionnel », la réforme renforce la compétence d’information des régions sur les métiers et les formations par un élargissement de sa responsabilité (au service de l’orientation et de l’évolution professionnelle tout au long de la vie) aux publics scolaire, apprenti et étudiant. Sa mise en œuvre doit s’inscrire dans le « cadre national de référence » signé par Régions de France et les 5 ministres concernés en juin 2019.
 
 ## Favoriser l'emploi et l'insertion professionnelle
 
-## • Plan 1 jeune 1 solution
+## Plan 1 jeune 1 solution
 
 Un ensemble de mesures d’ampleur à destination des jeunes a été mis en œuvre dans le cadre du plan #1jeune1solution pour faire face aux crises sanitaire et économique traversées depuis mars 2020.
 
@@ -629,7 +629,7 @@ En support du plan et au-delà, une plateforme de services www.1jeune1solution.g
 
 De même, un mouvement, « les entreprises s’engagent pour les jeunes », est en place pour stimuler l’investissement du tissu privé pour les jeunes. Composé de milliers d’entreprises partout en France, il alimente la communauté plus large « les entreprises s’engagent » mobilisée, par suite des annonces « La France, une chance » faites par le Président de la République en 2018, en faveur des personnes éloignées de l’emploi.
 
-## • Développer les compétences des jeunes pour faciliter leur accès à l’emploi
+- Développer les compétences des jeunes pour faciliter leur accès à l’emploi
 
 L’une des priorités du Grand plan d’investissement 2018-2022 lancé par l’État (57 milliards d'euros d'investissements sur 5 ans, entre 2018 et 2022) concerne le développement des compétences pour faciliter l’accès à l’emploi. 15 Mds  € sont dédiés à l’axe « Édifier une société de compétences ».
 
@@ -649,7 +649,7 @@ Afin d’amplifier cet effort, en 2021, le Plan #1jeune1solution a prévu un eff
 
 Dans le cadre du PIC, une enveloppe dédiée à l’Intégration professionnelle des réfugiés a été déployée au niveau national, pour un montant de 55 millions d’euros. Elle a permis de financer 50 projets, avec une attention particulière portée sur les publics jeunes, en lien avec l’insertion dans les dispositifs de droit commun. Le dispositif est porté par la Délégation générale à l’emploi et à la formation professionnelle (DGEFP) et la Délégation interministérielle à l’accueil et à l’intégration des réfugiés (DIAIR) et animé au niveau territorial par les préfectures.
 
-## • Développer le dispositif de Garantie jeunes pour l’accès à l’emploi des jeunes peu qualifiés.
+- Développer le dispositif de Garantie jeunes pour l’accès à l’emploi des jeunes peu qualifiés.
 
 Ce dispositif a été généralisé en janvier 2017 et 200 000 jeunes précaires et peu qualifiés devraient bénéficier de ce dispositif en 2021. Le PIC pourra également financer une extension du dispositif d’accompagnement renforcé de Pôle emploi à 25 000 jeunes supplémentaires par an. Les conditions d’entrée en Garantie jeunes et les modalités du parcours ont été assouplies par décret du 26 mai 2021. Cela concerne plus particulièrement :
 
@@ -670,17 +670,17 @@ La gendarmerie s’investit dans l’accès à l’emploi des jeunes en recrutan
 
 Au 31 décembre 2020, la gendarmerie compte 12 700 volontaires et 289 apprentis.
 
-## • Accompagner les jeunes décrocheurs par le développement des centres EPIDE
+- Accompagner les jeunes décrocheurs par le développement des centres EPIDE
 
 19 centres ont permis d’intégrer en moyenne 3 000 jeunes volontaires et l’ouverture d’un 20ème centre à Alès est prévue pour 2022. Il en est de même pour les écoles de la 2e chance (E2C) pour lesquelles le plan d’investissement dans les compétences constitue un levier favorisant l’accroissement de l’activité de ces structures avec pour objectif la création de 2 000 parcours supplémentaires en 2022.
 
 Dans le cadre de l’axe 3 du PIC, un appel à projets 100% Inclusion a été lancé afin d’identifier les projets innovants, capables de repérer les jeunes et les demandeurs d’emploi, de les remobiliser et de les accompagner vers l’emploi (200 millions d’euros). L’appel à projets « repérer et mobiliser les publics invisibles et en priorité les plus jeunes d’entre eux » a également été lancé en 2019. Une première enveloppe de 60 M€ a permis de financer 237 projets. En 2021, suite à la crise économique et sociale, les démarches « d’aller vers » et de remobilisation continuent d’être des enjeux prioritaires. Un nouvel appel à projets a donc été lancé en 2021, avec une enveloppe de 38  M€. Les projets sont en cours de sélection.
 
-## • Contribuer à l’insertion professionnelle des jeunes décrocheurs
+- Contribuer à l’insertion professionnelle des jeunes décrocheurs
 
 Le service militaire volontaire (SMV) est un dispositif qui vise à délivrer chaque année à plus de 1 000 jeunes âgés de 18 à 25 ans, exclus du marché de l’emploi, un parcours d’accompagnement spécifique pour favoriser et réussir leur insertion professionnelle. Au sein de 6 centres, le SMV offre un parcours d’accompagnement individualisé au cours duquel les jeunes volontaires reçoivent une remise à niveau sur les bases scolaires, une formation professionnelle intégrant une période d’adaptation en entreprise. Les formations proposées concernent plus de 50 métiers en adéquation avec les besoins des bassins d’emploi. Fort d’un taux d’insertion professionnelle de 70 %, le SMV accueillera 1 500 jeunes en 2022. Une antenne du SMV sera créée à Marseille conformément à l’engagement pris par le chef de l’État lors de sa visite du 2 septembre 2021.
 
-## • Agir pour la formation et l’insertion des jeunes des Quartiers
+- Agir pour la formation et l’insertion des jeunes des Quartiers
 
 Le soutien à l’insertion professionnelle des jeunes des quartiers a constitué une priorité continue durant le quinquennat.
 
@@ -690,7 +690,7 @@ Dans le cadre du plan 1 jeune 1 solution, des mesures à destination des jeunes 
 
 Les résidents des quartiers prioritaires font partie du public cible prioritaire de l’appel à projet Prépa-apprentissage financé par le PIC. Ainsi, 19% des bénéficiaires de la prépa-apprentissage résident au sein des QPV.
 
-## • Améliorer l’insertion professionnelle des jeunes, notamment par la réforme de la formation professionnelle et le développement de la formation en alternance.
+- Améliorer l’insertion professionnelle des jeunes, notamment par la réforme de la formation professionnelle et le développement de la formation en alternance.
 
 Le plan de transformation de l’apprentissage présenté par le Premier ministre le 9 février 2018 comprenait 20 mesures concrètes pour transformer l’apprentissage en France. Parmi celles-ci : favoriser la transparence sur les débouchés en termes d’insertion dans l’emploi, élargir l’âge limite d’entrée dans l’apprentissage à 30 ans, accorder une aide de 500 euros à tout apprenti majeur pour passer son permis de conduire, augmenter la rémunération des apprentis de 16-20 ans, augmenter le nombre d’apprentis bénéficiant du programme Erasmus +.
 
@@ -715,11 +715,11 @@ Les lauréats sont des CFA, des associations, des GIP, etc. Le dispositif compte
 
 La loi de septembre 2018 a également été mise en œuvre avec succès dans les centres de formation d’apprentis de l’enseignement agricole (CFA et CFPPA), qui porte près de 9% de l’ensemble des apprentis et ont connu une nette augmentation du nombre d'apprentis. De plus, la rénovation des diplômes délivrés par l'enseignement agricole a été conduite selon les nouvelles orientations posées par la loi : réponse aux attentes des professionnels et diplômes vecteurs des politiques publiques portées dont en particulier agro-écologie.
 
-## • Donner un cadre de parcours d’accompagnement individualisé et contractualisé aux jeunes sous-main de justice
+- Donner un cadre de parcours d’accompagnement individualisé et contractualisé aux jeunes sous-main de justice
 
 L’accord-cadre national de partenariat 2017-2020 pour l'insertion sociale et professionnelle des jeunes sous-main de justice (Ministère de la justice, Ministère du Travail, UNML) signé le 7 mars 2017 a eu pour objectif de renforcer le partenariat entre les parties signataires afin d’apporter les solutions les plus adaptées aux besoins des jeunes sous-main de justice. Il prévoyait notamment que « l’action menée pour et avec le jeune devra être concrétisée par l’entrée dans un parcours individualisé et contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA), et notamment en Garantie jeunes ». Les travaux de renouvellement de cet accord sont en cours.
 
-## • Accompagner la sortie de l’ASE (aide sociale à l’enfance) des jeunes
+- Accompagner la sortie de l’ASE (aide sociale à l’enfance) des jeunes
 
 La situation des jeunes sortant de placement à l’ASE fait l’objet de toutes les attentions au regard des difficultés récurrentes qui apparaissent dans leur parcours. Les difficultés scolaires, la difficulté à trouver un logement autonome et la faiblesse du soutien de l’entourage sont régulièrement relevées et constituent un frein à leur autonomie.
 
@@ -744,13 +744,13 @@ La stratégie pauvreté a également agi sur des points spécifiques en faveur d
 
 Par ailleurs, pour répondre aux enjeux d’accès à l’autonomie des 15 000 jeunes qui sortent chaque année de la protection de l’enfance, un accord-cadre a été signé le 17 novembre 2020 entre le ministère du travail, de l’emploi et de l’insertion, le secrétariat général de l’enfance et des familles, l’UNML, l’union nationale pour l’habitat des jeunes (UNHAJ) et la convention nationale des associations de protection de l’enfance (CNAPE) avec la participation de l’ADF (assemblée des départements de France), afin de couvrir la totalité des problématiques et freins périphériques à une insertion sociale et professionnelle durable.
 
-## • Améliorer l’insertion sociale et professionnelle des jeunes en Outre-mer
+- Améliorer l’insertion sociale et professionnelle des jeunes en Outre-mer
 
 L’amélioration de l’insertion des jeunes en Outre-Mer, peut s’appuyer sur le développement et l’évolution du service militaire adapté (SMA). Le SMA, qui est en capacité d’accueillir chaque année 6 000 bénéficiaires, a pour objectif est de mettre l’accent sur un investissement au profit de chaque volontaire, l’inclusion numérique, une meilleure intégration des autres acteurs de l’insertion et l’affirmation de la prise en compte des spécificités territoriales. Des projets spécifiques ont également été initiés, comme l’expérimentation d’un dispositif « SMA inter outre-mer » visant à développer la mobilité entre territoires, la préparation à l’alternance, le développement de formations qualifiantes ou encore l’accompagnement médico-social individualisé.
 
 En parallèle, la délégation générale à l’emploi et à la formation professionnelle (DGEFP) assure un suivi trimestriel relatif à la mise en œuvre de la réforme du 5 septembre 2018 dans les outre-mer. A ce titre, des groupes de travail ont été mis en place en relation avec les référents apprentissage des Directions interministérielles de l’économie, de l’emploi, du travail et des solidarités (DIEETS) afin de relever les problématiques inhérentes à ces territoires et apporter des réponses adaptées.
 
-## • Garantir l'accompagnement vers l'emploi de tous les jeunes au-delà de 18 ans
+- Garantir l'accompagnement vers l'emploi de tous les jeunes au-delà de 18 ans
 
 Le plan de prévention et de lutte contre la pauvreté présenté en septembre 2018 prévoyait à cet égard :
 
@@ -777,17 +777,17 @@ Cette politique publique, intitulée « 1 jeune 1 mentor », est construite en p
 
 ## Culture et loisirs
 
-## • Améliorer l’accès des jeunes à la culture : Pass Culture
+## Améliorer l’accès des jeunes à la culture : Pass Culture
 
 Le Pass Culture a été expérimenté dans 5 départements (Bas-Rhin, Finistère, Hérault, Seine-Saint-Denis et Guyane) à partir de février 2019 afin de faciliter l'accès des jeunes à la culture en leur proposant des formes artistiques et des pratiques culturelles diversifiées. Il fonctionne au moyen d'une application numérique géolocalisée dotée d'un crédit non renouvelable de 500 € qui donne accès aux offres culturelles situées à proximité de l'utilisateur dans un délai d'un an à compter de l'activation du compte. Il y a eu 6 500 jeunes utilisateurs sur les 10 000 jeunes volontaires initiaux. Cette expérimentation a ensuite été élargie à 9 autres départements (Côtes-d’Armor, Ille-et-Villaine, Morbihan, Ardennes, Doubs, Nièvre, Saône et Loire, Val de Marne, Vaucluse).
 
 Le Pass Culture a été généralisé aux jeunes de la tranche d'âge visée en mai 2021. Il est crédité d’un montant de 300 euros par jeune.
 
-## • Améliorer l’accès à l'art et à la Culture pour tous : extension des horaires d’ouverture des bibliothèques
+- Améliorer l’accès à l'art et à la Culture pour tous : extension des horaires d’ouverture des bibliothèques
 
 Suite au rapport remis par Erik Orsenna au Président de la République en février 2018, le ministère de la culture a demandé aux collectivités locales de se mobiliser afin de permettre aux jeunes un meilleur accès à la culture et au savoir en étendant les horaires d’ouverture des bibliothèques aux soirées et aux fins de semaine. Pour aider les municipalités à étendre l’amplitude horaire des bibliothèques et médiathèques, le gouvernement a débloqué 8 millions d’euros. L’État s’est également engagé à ouvrir les bibliothèques universitaires le dimanche (plan bibliothèque « ouvrir plus, ouvrir mieux »).
 
-## • Renforcer l’éducation à l'esprit critique des jeunes
+## Renforcer l’éducation à l'esprit critique des jeunes
 
 Le Plan d'éducation aux médias et à l'information (EMI) lancé en mars 2018 par le ministère de la Culture (financement doublé, à 6 M€ par an) se déclinait en 3 volets :
 
@@ -804,11 +804,11 @@ Un partenariat renforcé a été mis en place entre ministères de la Culture et
 
 Dans le cadre des recommandations du Plan national de lutte contre la radicalisation - PNPR (mesure 9, axe 1 « prémunir les esprits contre la radicalisation », sous-axe « Investir l’École »), la volonté était de prémunir les élèves face au risque de radicalisation dans l’espace numérique et aux théories du complot en systématisant l’éducation aux médias et à l’information (EMI), tout en développant leur pensée critique et la culture du débat.
 
-## • Sensibiliser les jeunes aux principes de la citoyenneté du vivre ensemble
+- Sensibiliser les jeunes aux principes de la citoyenneté du vivre ensemble
 
 Grâce aux centres de loisirs des jeunes (CLJ), les policiers volontaires encadrent chaque année au travers d’activités diverses de nombreux jeunes de 8 à 17 ans. La police nationale compte 22 CLJ permanents, actifs tout au long de l’année, et 7 CLJ saisonniers, uniquement actifs pendant la période estivale. Elle a accueilli près de 5 348 jeunes en 2020 dans le cadre des opérations « prévention Eté » (OPE) du dispositif « ville – vie - vacances ». Les CLJ permettent d’améliorer la relation entre la police et la jeunesse tout en concourant à la prévention de la délinquance et à l’éducation civique.
 
-## • Permettre aux jeunes de partir en séjours de vacances
+## Permettre aux jeunes de partir en séjours de vacances
 
 Les « colos » constituent un espace éducatif incomparable pour les enfants et les jeunes. Elles permettent des rencontres et des espaces de mixités sociales, géographiques, culturelles proposant la découverte de territoires tout en ouvrant à la construction en dehors du cadre familial.
 
@@ -824,7 +824,7 @@ Ainsi, une pré-étude économique a permis de mieux appréhender certaines réa
 
 Enfin, cet objectif est poursuivi en améliorant la qualité des parcours de formation des brevets d’aptitude aux fonctions d’animateur (BAFA) et de directeur (BAFD).
 
-## • Favoriser la continuité de pratique sportive dans les différents temps (scolaire, périscolaire, extrascolaire)
+- Favoriser la continuité de pratique sportive dans les différents temps (scolaire, périscolaire, extrascolaire)
 
 Le dispositif label « Génération 2024 » est monté en puissance dans les établissements scolaires. La place du sport a été valorisée dans les différents dispositifs éducatifs locaux en développement des outils d'ingénierie d'accompagnement des réseaux.
 
@@ -841,7 +841,7 @@ Les objectifs sont notamment :
 
 Le ministère des armées a lancé en 2019 le programme « Aux Sports jeunes Citoyens », qui s’inscrit aujourd’hui dans le cadre du projet « Héritage des Jeux olympiques Paris 2024 » dont l’objectif est de promouvoir les activités sportives et les valeurs citoyennes.
 
-## • Rendre effectif l’accès des activités physiques et sportives pour les personnes en situation de handicap
+- Rendre effectif l’accès des activités physiques et sportives pour les personnes en situation de handicap
 
 La rénovation de l’outil existant, le « Handiguide », doit permettre à ce public de pouvoir interroger une application qui lui communiquera les lieux de pratiques disponibles. Le tout afin de renforcer l’autonomie d’action des personnes en situation de handicap : les jeunes y auront toute leur place.
 
@@ -900,11 +900,11 @@ Les crédits 2022 du programme 177 tout en assurant le maintien des capacités d
 
 ## Santé et bien-être
 
-## • Simplifier la gestion de la sécurité sociale étudiante et agir sur la prévention santé des étudiants
+- Simplifier la gestion de la sécurité sociale étudiante et agir sur la prévention santé des étudiants
 
 La loi « orientation et réussite des étudiants » (ORE) a permis de simplifier la vie des étudiants en prévoyant – depuis le 31 août 2019 – le transfert de la gestion de la sécurité sociale étudiante au régime général pour les étudiants non rattachés à la sécurité sociale de leurs parents.
 
-## • Garantir à chacun l’accès à une complémentaire santé
+## Garantir à chacun l’accès à une complémentaire santé
 
 La stratégie de prévention et de lutte contre la pauvreté des enfants et des jeunes comprend quatre engagements dont l’un vise à « rendre les droits sociaux plus accessibles, plus équitables et plus incitatifs à l’activité » (engagement n°4). L’une des mesures a été l’intégration de l’aide au paiement d’une complémentaire santé (ACS) à la couverture maladie universelle complémentaire (CMU-C), mesure générale mais bénéficiant également aux jeunes
 
@@ -925,7 +925,7 @@ La priorité donnée aux jeunes dans la politique de lutte contre les conduites 
 
 La Gendarmerie nationale s’engage dans la lutte contre les addictologies affectant les jeunes par des opérations de sensibilisation dispensées par des formateurs relais antidrogues au sein des établissements scolaires. Des points d’écoute constituant des lieux d’échanges privilégiés, ont été mis en œuvre pour faciliter le dialogue avec les gendarmes, proposer un accompagnement personnalisé et diffuser des messages de prévention sur l’ensemble des thématiques (toxicomanie, harcèlement, violences…).
 
-## • Développer la pratique du sport chez les jeunes par la mise en œuvre de la Stratégie Nationale Sport Santé 2019-2024
+- Développer la pratique du sport chez les jeunes par la mise en œuvre de la Stratégie Nationale Sport Santé 2019-2024
 
 Présentée le 25 mars 2019 par les deux ministres concernées et inscrite dans le plan national de santé publique Priorité Prévention, la SNSS 2019-2024 s’articule autour de 4 axes dont le premier (la promotion de la santé et du bien-être par l’activité physique et sportive) concerne plus particulièrement les jeunes. Cette stratégie nationale s’inscrit également dans l’héritage des Jeux olympiques et paralympiques 2024.
 
@@ -964,13 +964,13 @@ Depuis 2017, de nombreuses avancées ont été réalisées dont les principales 
 
 ## Questions transversales
 
-## • Sensibiliser les jeunes aux objectifs du développement durable et aux engagements de la France (agenda 2030)
+- Sensibiliser les jeunes aux objectifs du développement durable et aux engagements de la France (agenda 2030)
 
 Dans toutes les classes de collège et de lycée, des éco-délégués doivent être élus chaque année. Cette élection est encouragée en classes de CM1 et de CM2.
 
 Les dispositifs d’éducation à la citoyenneté et à la solidarité internationale (ECSI) ont également pour objectif de sensibiliser les jeunes aux objectifs de développement durable et à la rendre à la fois conscients et acteurs d’une citoyenneté internationale. Ainsi, les postes FONJEP-ECSI permettent d’appuyer financièrement les emplois dédiés à ces missions. L’Initiative en faveur de la solidarité internationale (ISI) permet de soutenir des projets s’adressant à des jeunes jusqu’à 30 ans, visant à favoriser l’échange interculturel et sensibiliser à la solidarité internationale en France et sans mobilité internationale. 15 000 jeunes de métropole et d’outre-mer ont bénéficié de l’ISI.
 
-## • Lutter contre la radicalisation des jeunes
+## Lutter contre la radicalisation des jeunes
 
 Outre les mesures déjà évoquées (relatives à la laïcité et des valeurs de la République), le PNPR formule au total 60 mesures pour réorienter la politique de prévention sur la base des travaux de 20 départements ministériels, selon 5 axes. Au sein de l’axe 1 (prémunir les esprits face à la radicalisation), le sous-axe « développer le contre discours », comprend certaines mesures pouvant notamment concerner le public jeune :
 
@@ -983,7 +983,7 @@ Outre les mesures déjà évoquées (relatives à la laïcité et des valeurs de
 <!-- p. 35 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique en faveur de la jeunesse DPT 35 -->
 
-## • « Prévenir les risques de violences, de harcèlement et de radicalisation par la médiation numérique » (expérimentation Promeneurs du net)
+- « Prévenir les risques de violences, de harcèlement et de radicalisation par la médiation numérique » (expérimentation Promeneurs du net)
 
 10 sites départementaux de médiation étaient mis en place en 2018. Ce dispositif, expérimenté par la CNAF, développe des modules de formation à destination des travailleurs de jeunesse présents sur Internet auprès des jeunes ainsi que des ateliers d'éducation aux médias et au développement de l'esprit critique pour les jeunes.
 
@@ -999,7 +999,7 @@ Les unités et brigades de protection de la famille (BPF) de la police nationale
 
 En complément, en 2021, les 72 Maisons de Protection des Familles participent à la lutte contre l’ensemble des violences par des actions de sensibilisation, en proposant un accompagnement aux familles et un suivi des jeunes victimes et auteurs en lien avec les services de l’État (éducation nationale, protection judiciaire de la jeunesse…).
 
-## • Inclusion sociale et protection des personnes
+## Inclusion sociale et protection des personnes
 
 La politique de protection de l’enfance en danger concerne les enfants et les adolescents exposés à des violences ou en risque de maltraitance. Cette mission relève de la responsabilité partagée des départements et de l’État.
 
@@ -1011,7 +1011,7 @@ A partir de 2019, le gouvernement a favorisé la mise en place des points d’ac
 
 La participation financière de l’État à la prise en charge des mineurs non accompagnés (MNA) par les départements a été réformée en 2019, suite à l’engagement pris par le Premier ministre, auprès de l’assemblée des départements de France. Le nouveau barème prévoit une compensation plus juste des dépenses engagées par les départements. En moyenne annuelle, sur la période 2018-2022, les crédits inscrits en loi de finances initiale au titre des MNA sur le programme 304 étaient de 115 millions d’euros.
 
-## • Améliorer l’accueil des jeunes réfugiés : création de la Délégation interministérielle à l'accueil et à l'intégration des réfugiés (DIAIR)
+- Améliorer l’accueil des jeunes réfugiés : création de la Délégation interministérielle à l'accueil et à l'intégration des réfugiés (DIAIR)
 
 Un nouveau programme se déploiera progressivement à compter de 2022. Ce programme, développé par la direction de l’intégration et de l’accès à la nationalité française à la direction générale des étrangers en France, en lien avec la Direction de l’asile et la DIAIR a été appelé AGIR - accompagnement global et individualisé pour les réfugiés. Il se caractérise par la mise en place d’un binôme de référents sociaux (emploi/formation et accès aux droits/logement) pour une durée de 20 mois maximum, avec un ancrage départemental. Une première étape sera la réalisation d’un diagnostic pré-opérationnel préalable dans les 27 premiers départements intéressés, d’ici fin 2021, puis 15 autres départements s’inscriront dans cette démarche.
 
@@ -1026,11 +1026,11 @@ Mise en place depuis janvier 2018, la DIAIR a lancé différents dispositifs exp
 
 L’objectif est d’étendre le programme Vonlont’R et le programme Fai’R à l’ensemble des étrangers primo arrivants.
 
-## • Revenu universel d’activité (RUA) pour les jeunes
+## Revenu universel d’activité (RUA) pour les jeunes
 
 Inscrit dans son principe dans le plan de prévention et de lutte contre la pauvreté (engagement n°4 : vers des droits sociaux plus accessibles, plus équitables et plus incitatifs à l’activité), le chantier de refonte des minima sociaux dans la perspective de la mise en place d’un Revenu universel d’activité (RUA) a été lancé en mars 2019 (travaux techniques) et une concertation avec les acteurs mise en place (juin 2019). Les travaux liés à cette concertation ont étés suspendus en raison de la crise sanitaire. Leur reprise en 2021 devrait donner lieu à la réalisation d’un rapport à l’automne 2021. La façon dont la situation des jeunes adultes (18-24 ans) sera prise en compte pour cette prestation (dont le champ devrait a minima concerner le RSA, la prime d’activité et les aides au logement) reste donc à déterminer.
 
-## • La prise en compte des problématiques spécifiques des jeunes en milieu rural : de nouveaux horizons pour les jeunes des territoires ruraux
+- La prise en compte des problématiques spécifiques des jeunes en milieu rural : de nouveaux horizons pour les jeunes des territoires ruraux
 
 Sur le plan éducatif :
 
@@ -6216,7 +6216,7 @@ Depuis le 1er janvier 2020, la Direction générale des collectivités locales (
 
 Concernant le programme 147 Politique de la ville, les dispositifs suivants bénéficient particulièrement aux jeunes des quartiers prioritaires de la politique de la ville (QPV) :
 
-## • Programme VVV (Ville, Vie, Vacances) et Quartiers d’été
+## Programme VVV (Ville, Vie, Vacances) et Quartiers d’été
 
 Le programme « ville vie vacances » (VVV) développe des actions destinées prioritairement aux jeunes sans activité âgés de 11 à 18 ans, et résidant dans les quartiers de la politique de la ville. Il leur permet d’accéder à des activités culturelles, sportives et de loisirs, mais aussi à une prise en charge éducative adaptée à leur situation durant leur temps de vacances.
 
@@ -6226,7 +6226,7 @@ Ces actions bénéficient dans leur ensemble à 442 000 jeunes. Le critère de m
 
 En 2020, en réaction à la situation sanitaire, les Ministres de la ville et de l’intérieur ont lancé un dispositif dédié aux QPV, « Quartiers d’été », qui a touché 580 000 jeunes et a été poursuivi jusqu’aux vacances de la Toussaint avec l’opération « Quartiers d’automne ». Le dispositif a été reconduit en 2021 et financé notamment par un abondement de crédit en loi de finances rectificative (à hauteur de 27 M€).
 
-## • Appel à projet ANCT – ANCV en matière de mobilité européenne des jeunes
+- Appel à projet ANCT – ANCV en matière de mobilité européenne des jeunes
 
 Pour développer la mobilité européenne des jeunes, l’ANCT anime un appel à projets mené en partenariat avec l’agence nationale des chèques-vacances (ANCV) intitulé « Soutien à la mobilité et à la citoyenneté européenne des jeunes âgés de 16 à 25 ans résidant dans les QPV ».
 
@@ -6237,7 +6237,7 @@ Ainsi, les porteurs de projets ont la possibilité de réaliser des séjours sur
 
 En 2020, dans un contexte fortement perturbé par la crise sanitaire et la limitation des déplacements, 72 projets ont été soutenus au bénéfice de 612 jeunes pour un montant de 227 K€ financé à parts égales par l’ANCV et le programme 147. Pour 2021, un financement de 700 000 euros est réservé à cette opération, qui concernera les départements de la France métropolitaine auxquels s’ajoutent la Guyane, la Martinique et la Guadeloupe et ciblera 2 500 jeunes.
 
-## • La culture et l’expression artistique
+## La culture et l’expression artistique
 
 Les axes prioritaires du ministère de la cohésion des territoires et des relations avec les collectivités territoriales en matière de financement de la culture dans les quartiers sont les suivants :
 
@@ -6255,7 +6255,7 @@ La Mobilisation nationale pour les habitants des quartiers prioritaires de la po
 
 Le 17 juin 2019, le ministère de la culture a annoncé le déploiement en France de 1 000 « Micro-Folies » d’ici la fin du quinquennat. Un bilan d’étape, établi en juillet 2021, fait état de l’ouverture de 130 Micro-Folies ouvertes dont 85 dans des communes intégrant au moins un QPV.
 
-## • Actions inscrites sur les volets éducation des contrats de ville
+- Actions inscrites sur les volets éducation des contrats de ville
 
 Chaque contrat de ville inclut un volet dédié à l’éducation, établissant un diagnostic des défis éducatifs du territoire et une stratégie de mobilisation des ressources disponibles (plan Mercredi, actions en matière de parentalité, service civique, éducation artistique et culturelle, etc.).
 
@@ -6339,7 +6339,7 @@ Au 1er juin 2020, 30 121 stages étaient proposés sur la plateforme « Mon stag
 
 De plus, cinq associations sont financées au niveau national par le programme 147 (JobIRL, Le Réseau, Tous en Stage, Un Stage et Après, et Viens voir mon Taf) pour accompagner le déploiement de ces stages pour un montant annuel de 725 K€.
 
-## • Les Écoles de la 2e chance
+## Les Écoles de la 2e chance
 
 Les écoles de la deuxième chance (E2C) sont des structures partenariales de statut privé, initiées par les collectivités territoriales (régions notamment) et les chambres consulaires. Elles ont pour objectif d'assurer l'insertion sociale et professionnelle de jeunes en difficulté, de 18 à 25 ans. Elles s’appuient sur trois principes fondamentaux :
 
@@ -6358,7 +6358,7 @@ En 2020, les E2C ont bénéficié d’un financement de 2,9 millions d’euros d
 
 De plus, le Plan d’investissement dans les compétences (PIC) finance le développement du réseau des E2C jusqu’à 2 000 parcours supplémentaires d’ici 2022. Dans ce cadre, il prend en charge l’intégralité des coûts d’aide au démarrage et d’accompagnement assumés par l’État dans les nouveaux sites-écoles, y compris les 625 € par jeune en QPV.
 
-## • Etablissement public pour l’insertion dans l’emploi
+## Etablissement public pour l’insertion dans l’emploi
 
 L’Établissement pour l'insertion dans l’emploi (EPIDE) est un dispositif d’accompagnement à l’insertion sociale et professionnelle des jeunes sans diplôme ou sans titre professionnel, ou en voie de marginalisation. Son statut juridique est régi par l’ordonnance n° 2005-883 du 2 août 2005, ratifiée par la loi n°2008-493 du 26 mai 2008.
 
@@ -6372,7 +6372,7 @@ De plus, dans le cadre du plan d’investissement dans les compétences (PIC), i
 
 En 2022, l’EPIDE poursuivra ses efforts afin d’augmenter notamment son taux d’occupation et la part des jeunes issus des quartiers prioritaires de la politique de la ville (QPV).
 
-## • La Grande École du Numérique
+## La Grande École du Numérique
 
 La Grande École du Numérique (GEN), est constituée en Groupement d’Intérêt Public (GIP) et représente une réponse possible aux difficultés d’insertion sociale et professionnelle rencontrées par les jeunes résidant en quartier prioritaire.
 
@@ -6389,7 +6389,7 @@ En outre, 43% des formations retenues dans le cadre du dernier appel à labellis
 
 La contribution annuelle du programme 147 au fonctionnement du GIP est de 200 000 € par an depuis 2017. Il convient également de noter que des crédits du programme 147 peuvent également être alloués au niveau local pour le financement de certaines formations, ou la mise en place d’opérations de sourcing d’apprenants résidant en QPV.
 
-## • Dispositifs particuliers à destination de la jeunesse mis en place en 2020 pour faire face à la crise sanitaire
+- Dispositifs particuliers à destination de la jeunesse mis en place en 2020 pour faire face à la crise sanitaire
 
 Pour faire face aux conséquences de la crise sanitaire, les ministres chargés de la Ville et de l’Intérieur ont lancé un dispositif spécifique dédié aux QPV : Quartiers d’été, afin d’offrir des activités estivales de loisirs, ainsi que des animations sportives et culturelles auprès des jeunes. 86,5 M€ ont ainsi été fléchés sur le programme 147 par la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020, afin de mettre en place les dispositifs de vacances apprenantes et de colos apprenantes.
 

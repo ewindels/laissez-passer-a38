@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -2340,7 +2343,7 @@ En PLF 2019, la subvention pour charges de service public augmente de 1,86 M€.
 <!-- p. 74 -->
 <!-- entete-page: 74 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
-·         la consolidation du transfert en rémunération des agents titularisés au titre du dispositif « Sauvadet » fin 2017 et en 2018, du programme 175 « Patrimoines » (hors T2) vers le programme 224 « Transmission des savoirs et démocratisation de la culture » (titre 2). La dotation en fonds propres est reconduite en PLF 2019 au même niveau qu’en LFI 2018.
+- la consolidation du transfert en rémunération des agents titularisés au titre du dispositif « Sauvadet » fin 2017 et en 2018, du programme 175 « Patrimoines » (hors T2) vers le programme 224 « Transmission des savoirs et démocratisation de la culture » (titre 2). La dotation en fonds propres est reconduite en PLF 2019 au même niveau qu’en LFI 2018.
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 

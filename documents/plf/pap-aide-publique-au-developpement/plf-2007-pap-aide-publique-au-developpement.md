@@ -2428,27 +2428,27 @@ Le montant des crédits de titre 3 affectés à cette action pour 2007 est de 6 
 
 ## DÉPENSES DE FONCTIONNEMENT COURANT
 
-● Communication et évaluation (1 606 824 €)
+- Communication et évaluation (1 606 824 €)
 
 Le MAE produit des documentations, destinées à ses partenaires en France et à l’étranger, afférentes à ses activités et mène des actions de communication tels que des séminaires et la diffusion de publications (634.000 €).
 
 L’évaluation (972.824 €) des politiques menées par la DGCID est conduite chaque année. En 2007, 15 évaluations transversales ou « pays » ont été programmées pour le programme 209, pour partie en coordination avec la DGTPE et l’AFD. Le ministère conduit certaines d’entre elles avec ses partenaires européens ou ses partenaires de développement. Les crédits destinés à l’évaluation concernent également l’appui logistique des missions d’évaluation à mi-parcours des projets FSP.
 
-● Informatique (830.000 €)
+- Informatique (830.000 €)
 
 Ces crédits sont destinés aux mises à jour des systèmes informatiques dédiés à la communication, principalement le site internet « France Diplomatie », à l’informatisation des CEF (Centres pour les études en France), à l’adaptation des logiciels de programmation (SCOP pour l’ensemble des crédits de coopération et SARAFINA pour les projets FSP), ainsi qu’au suivi des opérateurs du ministère.
 
-● Formation (120.000 €)
+- Formation (120.000 €)
 
 Ces formations sont destinées aux agents du réseau de coopération, principalement dans le cadre d’un premier départ, et directement en prise sur les questions d’évolution du réseau et de rationalisation de la gestion des moyens de l’État à l’étranger.
 
-● Frais de mission, de représentation et de tournée (3.065.000 €)
+- Frais de mission, de représentation et de tournée (3.065.000 €)
 
 Frais de tournée et de représentation des services de coopération et d’action culturelle : 1.200.000 €.
 
 Frais de mission et de représentation des agents de l’administration centrale : 1.865.000 € (dont les déplacements dans le cadre des projets FSP pour 350.000 €).
 
-● Subvention de fonctionnement du Haut Conseil de Coopération internationale (620.000 €)
+- Subvention de fonctionnement du Haut Conseil de Coopération internationale (620.000 €)
 
 Composé de 45 membres nommés par le Premier ministre, le Haut conseil a pour mission de faciliter la concertation entre les différents acteurs de la coopération internationale pour le développement et de sensibiliser l’opinion publique aux enjeux de cette coopération.
 
@@ -2978,9 +2978,7 @@ Ces contributions volontaires se ventilent de la manière suivante :
 
 La présence française dans les enceintes multilatérales, dont le coût s’élève à 9 000 000 € en AE et 14 290 351 € en CP M€, sera renforcée :
 
-- par la mise à disposition d’experts nationaux détachés dans différentes organisations internationales
-
-(6 816 804 € - AE=CP - sous-action 54 ; jeunes experts associés auprès des Nations – Unies (junior professional officers), jeunes experts à la Commission européenne, jeunes professionnels à la Banque mondiale) ;
+- par la mise à disposition d’experts nationaux détachés dans différentes organisations internationales (6 816 804 € - AE=CP - sous-action 54 ; jeunes experts associés auprès des Nations – Unies (junior professional officers), jeunes experts à la Commission européenne, jeunes professionnels à la Banque mondiale) ;
 
 - grâce au financement de fonds fiduciaires ou de projets auprès de ces organisations (2 183 196 € - AE=CP - sous- action 52) ;
 

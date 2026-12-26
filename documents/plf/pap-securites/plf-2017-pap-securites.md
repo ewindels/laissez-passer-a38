@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -4823,7 +4827,9 @@ Par rapport à la LFI 2016, ces crédits sont d’un montant similaire en AE et 
 
 Ils se répartissent entre une dotation pour l’habillement (42,6 M€ en AE et 41,8 M€ en CP), en hausse, et une dotation pour l'acquisition de moyens de protection et d’intervention (16,2 M€ en AE et 16,9 M€ en CP). Pour l’habillement :
 
-·         11,3 M€ en AE sont prévus pour la constitution d’un stock qui sera transféré au prochain titulaire du marché de fourniture d’effets d’habillement, ceci afin d’éviter toute rupture d’approvisionnement durant l’année 2018, année de renouvellement du marché ; ·         23,9 M€ en AE seront engagés pour le marché d’externalisation de la fonction habillement, dont 13,9 M€ en AE pour couvrir les droits individuels des gendarmes et 10 M€ en AE pour les commandes institutionnelles (paquetages écoles et réservistes) ; ·         7,4 M€ en AE sont prévus pour la dotation initiale en effets des spécialistes et leur renouvellement (garde républicaine, tenues de maintien de l’ordre et effets montagne notamment). Sur les 16,2 M€ en AE prévus pour l’acquisition de moyens de protection et d’intervention, 7 M€ en AE seront consacrés à l’achat de gilets pare-balles, notamment de 15 000 gilets pare-balles individuels.
+- 11,3 M€ en AE sont prévus pour la constitution d’un stock qui sera transféré au prochain titulaire du marché de fourniture d’effets d’habillement, ceci afin d’éviter toute rupture d’approvisionnement durant l’année 2018, année de renouvellement du marché ;
+- 23,9 M€ en AE seront engagés pour le marché d’externalisation de la fonction habillement, dont 13,9 M€ en AE pour couvrir les droits individuels des gendarmes et 10 M€ en AE pour les commandes institutionnelles (paquetages écoles et réservistes) ;
+- 7,4 M€ en AE sont prévus pour la dotation initiale en effets des spécialistes et leur renouvellement (garde républicaine, tenues de maintien de l’ordre et effets montagne notamment). Sur les 16,2 M€ en AE prévus pour l’acquisition de moyens de protection et d’intervention, 7 M€ en AE seront consacrés à l’achat de gilets pare-balles, notamment de 15 000 gilets pare-balles individuels.
 
 ### Achat, location et entretien de matériels (14,36 M€ en AE et en CP)
 
@@ -4933,7 +4939,9 @@ En diminution de 1,1 M€ en AE et en augmentation de 1,9 M€ en CP par rapport
 
 Ces crédits, en progression de 1,5 M€ en AE et de 2,9 M€ en CP par rapport à la LFI 2016, seront consacrés à l’évolution des systèmes informatiques de la gendarmerie. Ils permettront :
 
-·         l’évolution et la rénovation du réseau RUBIS ; ·         l’acquisition de serveurs pour la plate-forme sécurisée IPMS ; ·         le financement du projet AGORH@ solde et l’évolution de l’application BDSP.
+- l’évolution et la rénovation du réseau RUBIS ;
+- l’acquisition de serveurs pour la plate-forme sécurisée IPMS ;
+- le financement du projet AGORH@ solde et l’évolution de l’application BDSP.
 
 ### IMMOBILIER (102,70 M€ en AE et 72,09 M€ en CP)
 

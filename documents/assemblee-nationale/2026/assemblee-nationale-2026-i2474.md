@@ -47,8 +47,6 @@ M. JÉRÉMIE PATRIER-LEITUS
 
 Députés
 
-——
-
 TOME I RAPPORT
 
 (1) La composition de cette mission figure au verso de la présente page.
@@ -298,7 +296,7 @@ Or, accueillir un enfant ne se résume pas à un indicateur démographique. Un e
 
 L’ambition de cette mission est ainsi de contribuer à recréer les conditions dans lesquelles la parentalité redevient une source de joie et de projection. En levant les freins matériels et en restaurant un cadre stable, lisible et bienveillant, il devient possible de permettre à chacune et chacun d’envisager un projet parental sans crainte et de faire de l’accueil d’un enfant un choix à nouveau porteur de sens.
 
-# ● L’instauration d’un congé universel de naissance pour sécuriser les premiers temps de la parentalité
+- L’instauration d’un congé universel de naissance pour sécuriser les premiers temps de la parentalité
 
 Les premiers mois de la vie d’un enfant constituent une période décisive, tant pour son développement que pour la structuration de la cellule familiale. Or, les auditions ont mis en lumière les limites du système actuel de congés parentaux, caractérisé par une juxtaposition de dispositifs aux règles complexes, à l’indemnisation inégale et parfois insuffisante.
 
@@ -311,7 +309,7 @@ Ainsi, l’instauration d’un congé universel de naissance de 38 semaines, ouv
 
 Cette proposition s’inscrit dans la continuité des recommandations internationales soulignant l’importance d’un accompagnement parental renforcé après la naissance, tant pour la santé de l’enfant que pour celle des parents (OMS).
 
-# ● Garantir un mode de garde pour chaque enfant est un levier déterminant du choix d’avoir un enfant
+- Garantir un mode de garde pour chaque enfant est un levier déterminant du choix d’avoir un enfant
 
 L’accès aux modes de garde est apparu, au fil de la mission comme un frein majeur à la natalité. L’insuffisance des solutions de garde conduit de nombreux parents à renoncer à un emploi, à réduire leur temps de travail ou à différer, ou même abandonner un projet d’enfant. Cette situation contribue directement aux inégalités professionnelles entre les femmes et les hommes et fragilise les parcours familiaux.
 
@@ -319,7 +317,7 @@ Afin de répondre à cette difficulté, l’instauration d’une garantie d’ac
 
 Aucun parent ne doit être contraint de renoncer à un emploi ou à un projet d’enfant faute de mode de garde.
 
-# ● Nous devons rendre la politique familiale lisible, stable et universelle
+- Nous devons rendre la politique familiale lisible, stable et universelle
 
 Les travaux de la mission ont mis en évidence la complexité croissante de la politique familiale, marquée par une multiplicité de prestations, de conditions d’éligibilité et de dispositifs parfois peu lisibles pour les familles
 
@@ -332,7 +330,7 @@ Une allocation universelle versée dès le premier enfant est par ailleurs indis
 <!-- p. 14 -->
 <!-- entete-page: — 14 — -->
 
-# ● Le logement est une condition structurante du projet familial
+- Le logement est une condition structurante du projet familial
 
 L’accès à un logement adapté aux besoins des familles est revenu de manière récurrente lors de nos auditions. Le coût du logement, la taille des logements disponibles et la difficulté à se projeter dans la durée constituent des freins majeurs à l’accueil d’un enfant
 
@@ -340,7 +338,7 @@ Pour répondre à cette problématique, un Prêt à Taux Zéro Famille de 100 00
 
 Cette mesure doit également s’accompagner d’une meilleure rotation dans le parc social et intermédiaire, afin de favoriser l’adéquation entre la taille des logements et la composition des ménages. Ainsi, une réévaluation systématique de la situation des locataires tous les 3 à 5 ans semble souhaitable de ce point de vue.
 
-# ● La lutte contre l’infertilité est un combat
+# La lutte contre l’infertilité est un combat
 
 L’infertilité concerne aujourd’hui près d’un couple sur quatre et constitue une source majeure de renoncement subi à la parentalité. Les couples attendent dorénavant d’être installés dans leur vie, d’avoir une situation professionnelle stable, parfois même d’être propriétaire avant de tenter de devenir parents. Il en résulte que le premier enfant arrive dorénavant beaucoup plus tard, à environ 31 ans pour la femme. Or la fertilité commence à fortement diminuer à partir de cet âge pour les femmes comme pour les hommes. De nombreuses recherches ont par ailleurs mis en avant que nos modes de vie avaient également un impact très négatif sur la fertilité.
 
@@ -357,19 +355,19 @@ Par ailleurs, l’autorisation du diagnostic pré-implantatoire des aneuploïdie
 
 Enfin, la gratuité de ces parcours, y compris la cryoconservation des gamètes et leur don reste un élément fondamental qui honore notre pays.
 
-# ● Création d’un ministère de la Famille et de l’Enfance afin d’avoir pilotage clair et cohérent
+- Création d’un ministère de la Famille et de l’Enfance afin d’avoir pilotage clair et cohérent
 
 Les politiques familiales souffrent aujourd’hui d’un éclatement des compétences entre plusieurs ministères ce qui nuit à leur efficacité.
 
 La création d’un ministère de la Famille et de l’Enfance permettrait de porter une stratégie interministérielle cohérente en matière de natalité, de parentalité, de logement, de garde et de lutte contre l’infertilité, et d’envoyer un signal politique fort sur la place de la famille dans l’action publique.
 
-# ● L’accompagnement des familles vers une parentalité heureuse
+# L’accompagnement des familles vers une parentalité heureuse
 
 Les auditions ont mis en évidence l’importance d’un accompagnement renforcé des parents, notamment après la naissance. La dépression post-partum concerne environ une mère sur cinq et demeure insuffisamment prise en charge.
 
 Le développement des visites à domicile de la PMI, la promotion du « Yes Kids », ainsi que la mise en place de sessions d’accompagnement à la parentalité, au même titre que les séances de préparation à l’accouchement, constituent, à mon sens, des leviers essentiels.
 
-# ● Vers une meilleure articulation entre vie professionnelle et vie personnelle
+- Vers une meilleure articulation entre vie professionnelle et vie personnelle
 
 Enfin, la conciliation entre vie professionnelle et vie familiale est un enjeu central pour les parents. Les entreprises ont un rôle clé à jouer dans la prise en compte de la parentalité, notamment dans leurs démarches responsabilité sociétale des entreprises (RSE).
 
@@ -713,7 +711,7 @@ Source : INSEE.
 
 iv.   La diminution du nombre total d’enfants par femme
 
-• L’effet du report de la maternité sur la descendance finale
+- L’effet du report de la maternité sur la descendance finale
 
 Le report de l’âge de la maternité se traduit par un effet sur la descendance finale. Il ne s’agit pas uniquement d’un décalage temporel des naissances, mais d’un facteur susceptible de réduire le nombre total d’enfants effectivement mis au monde. Comme l’a indiqué M. Laurent Toulemon lors de son audition, « à l’échelle individuelle, plus les couples commencent tard à souhaiter avoir leur premier enfant, moins ils auront d’enfants (1) ».
 
@@ -732,9 +730,7 @@ v.  Des différences selon les catégories socio-professionnelles et les territo
 
 La baisse de la fécondité est significative dans l’ensemble des catégories socio-professionnelles mais se différencie selon le niveau de diplôme, la stabilité professionnelle et les territoires. L’analyse des profils sociaux et géographiques met en évidence des mécanismes spécifiques qui modulent l’intensité et les modalités de la baisse de la fécondité, sans en remettre en cause le caractère généralisé.
 
-• Une baisse de la fécondité dans l’ensemble des catégories socio-
-
-professionnelles
+- Une baisse de la fécondité dans l’ensemble des catégories socio- professionnelles
 
 Traditionnellement, la fécondité est plus élevée à chacune des extrémités de l’échelle des niveaux de vie, comme l’expliquait M. François Clanché, directeur de l’INED, au cours de son audition : « On a longtemps observé une courbe en U dans laquelle la fécondité des classes moyennes était plus faible que celle des autres catégories sociales (1). » Cette configuration renvoyait à des contraintes économiques et fiscales pesant sur les classes moyennes, combinées à des comportements familiaux distincts aux extrémités de l’échelle sociale.
 
@@ -761,7 +757,7 @@ SELON LE NIVEAU DE VIE DE 2014 À 2019
 
 Source : INSEE.
 
-• Disparités territoriales
+- Disparités territoriales
 
 La carte reproduite ci-après rend compte des différences d’ICF selon les départements français.
 
@@ -796,7 +792,7 @@ Source : INSEE.
 <!-- p. 39 -->
 <!-- entete-page: — 39 — -->
 
-• Des situations contrastées dans les outre-mer
+- Des situations contrastées dans les outre-mer
 
 Il convient de noter la situation particulière des territoires ultramarins, à laquelle la délégation aux outre-mer de l’Assemblée nationale a consacré une mission d’information en janvier 2025 (1). Les auteurs du rapport ont été entendus par la mission d’information. Compte tenu de l’existence de ce travail approfondi, le présent rapport ne consacrera pas de longs développements à la démographie ultramarine. Le rapporteur renvoie aux constats et aux recommandations de la délégation aux outre-mer, notamment en ce qui concerne l’évolution très préoccupante de la pyramide des âges en Guadeloupe et en Martinique.
 
@@ -1041,13 +1037,13 @@ La fécondité des ménages est très sensible à la hausse des prix de l’immo
 <!-- p. 54 -->
 <!-- entete-page: — 54 — -->
 
-• Les prix de l’immobilier comme frein à l’émancipation des jeunes
+- Les prix de l’immobilier comme frein à l’émancipation des jeunes
 
 La hausse des prix de l’immobilier a d’abord un impact sur l’accès tardif à l’autonomie résidentielle. M. Stéphane Carcillo soulignait ainsi durant son audition que « cette question est liée au coût du logement […]. Ainsi, la part de jeunes adultes de 20 à 29 ans vivant chez leurs parents a fortement progressé entre 2006 et 2022, notamment en France. Or il est très difficile de se lancer dans un projet familial lorsqu’on habite encore chez ses parents (1). » La prolongation de la cohabitation parentale retarde en effet mécaniquement l’entrée dans la vie conjugale et familiale, comme le relevait M. Maxime Sbaihi lors de son audition : « Le marché de l’immobilier constitue un frein à l’émancipation des plus jeunes. Selon l’OCDE, 47 % des 20-29 ans en France vivent encore chez leurs parents. Cette proportion était de 30 % il y a deux décennies. Ces jeunes sont des “Tanguy” par contrainte, parce qu’ils n’ont pas accès au logement, en tant qu’étudiants ou jeunes actifs dans les grandes villes où la pression immobilière est la plus forte (2). »
 
 Le logement apparaît ainsi comme une condition préalable à la mise en œuvre d’un projet d’enfant, dont l’absence bloque en amont toute projection familiale.
 
-• L’impact de la hausse des loyers sur la fécondité des locataires
+- L’impact de la hausse des loyers sur la fécondité des locataires
 
 Au-delà de l’accès au logement, le niveau des loyers exerce un effet direct sur la fécondité des couples locataires. Dans ces conditions, comme le rappelait M. Alain Villemeur, « la flambée des prix de l’immobilier pénalise fortement les jeunes couples », pour qui « le logement peut représenter jusqu’à 45 % de leurs revenus » (3). Le poids des dépenses contraintes réduit la capacité des ménages à absorber les coûts liés à l’arrivée d’un enfant et renforce les arbitrages défavorables à la natalité.
 
@@ -1058,9 +1054,7 @@ Les tensions sur le logement sont renforcées par l’allongement de l’espéra
 <!-- p. 55 -->
 <!-- entete-page: — 55 — -->
 
-• L’accession plus tardive à la propriété et le décalage voire
-
-l’abandon des projets d’enfant
+- L’accession plus tardive à la propriété et le décalage voire l’abandon des projets d’enfant
 
 La hausse des prix à l’achat contraint également les couples à une accession plus tardive à la propriété, souvent autour de 35 ans. Ce décalage tend à repousser l’arrivée du premier enfant et, plus encore, à limiter les naissances ultérieures.
 
@@ -2738,9 +2732,9 @@ Cette analyse permettra ensuite de mettre en avant les grandes caractéristiques
 
 i.  Les prestations familiales versées par la branche famille
 
-• Les prestations d’entretien
+- Les prestations d’entretien
 
-➢ Les allocations familiales
+- Les allocations familiales
 
 En métropole, les allocations familiales sont versées aux familles ayant au moins 2 enfants à charge de moins de 20 ans, et dès le 1er enfant dans les départements d’outre-mer. Depuis le 1er juillet 2015, les allocations familiales sont modulées en fonction des ressources des foyers allocataires.
 
@@ -2767,7 +2761,7 @@ Ces allocations ne sont pas imposables (1) et sont incluses quasi intégralement
 
 La dépense budgétaire correspondant aux allocations familiales s’élevait à 13 milliards d’euros en 2022 (2).
 
-➢ Le complément familial
+- Le complément familial
 
 Le complément familial (CF) est une allocation familiale spécifiquement dédiée aux familles nombreuses qui disposent de revenus modestes. En métropole, le complément familial est versé aux familles d’au moins 3 enfants âgés de 3 à 21 ans.
 
@@ -2794,7 +2788,7 @@ PAR DÉCILE
 
 Source : Direction de la sécurité sociale sur données de l’enquête « Revenus fiscaux et sociaux » (ERFS 2019).
 
-➢ L’allocation de soutien familial
+- L’allocation de soutien familial
 
 L’allocation de soutien familial (ASF) a été instituée par une loi du 23 décembre 1970 sous le nom d’« allocation d’orphelin ». L’absence d’un des parents est peu à peu assimilée à son décès, et l’évolution des mœurs lui a agrégé ensuite le modèle monoparental.
 
@@ -2819,7 +2813,7 @@ PAR DÉCILE
 
 Source : Direction de la sécurité sociale sur données de l’enquête « Revenus fiscaux et sociaux » (ERFS 2019).
 
-➢ L’allocation de rentrée scolaire
+- L’allocation de rentrée scolaire
 
 L’allocation de rentrée scolaire (ARS), créée en 1974, est versée aux enfants scolarisés de 6 à 18 ans. L’ARS fait l’objet d’un versement unique aux alentours du 20 août de chaque année, et s’élève à 423 euros pour un enfant scolarisé en primaire et à 462 euros pour un lycéen.
 
@@ -2834,7 +2828,7 @@ RÉPARTITION DES DÉPENSES DE L'ARS EN 2019 PAR DÉCILE
 
 Source : Direction de la sécurité sociale sur données de l’enquête « Revenus fiscaux et sociaux » (ERFS 2019).
 
-➢ L’allocation d’éducation de l’enfant handicapé
+- L’allocation d’éducation de l’enfant handicapé
 
 L’allocation d’éducation de l’enfant handicapé (AEEH) est destinée aux enfants handicapés dont le taux d’incapacité est supérieur à 80 %, ou compris entre 50 et 80 % si l’enfant fréquente un établissement spécialisé ou doit bénéficier de soins à domicile.
 
@@ -2846,7 +2840,7 @@ RÉPARTITION DES DÉPENSES AU TITRE DE L’AEEH EN 2019 PAR DÉCILE
 
 Source : Direction de la sécurité sociale sur données de l’enquête Revenus fiscaux et sociaux (ERFS 2019)
 
-➢ L’allocation journalière de présence parentale
+- L’allocation journalière de présence parentale
 
 L’allocation journalière de présence parentale (AJPP) est attribuée aux personnes qui cessent leur activité pour assumer la charge d'un enfant atteint d’une maladie, d’un handicap ou victime d’un accident d'une particulière gravité, rendant indispensable une présence soutenue auprès de l'enfant et des soins contraignants.
 
@@ -2857,7 +2851,7 @@ Le coût total pour l’État s’établissait en 2022 à 148 millions d’euros
 <!-- p. 140 -->
 <!-- entete-page: — 140 — -->
 
-➢ La prime à la naissance et l’allocation de base de la PAJE
+- La prime à la naissance et l’allocation de base de la PAJE
 
 La prestation d’accueil du jeune enfant (PAJE) a pour objet d’aider les familles à faire face aux dépenses liées à l’arrivée de l’enfant et à faciliter la conciliation vie professionnelle et vie familiale des parents de jeunes enfants.
 
@@ -2877,7 +2871,7 @@ L’allocation de base permet quant à elle d’apporter un supplément d’aide
 
 Ces deux allocations ne sont pas prises en compte dans le calcul des ressources des demandeurs des minima sociaux et aides au logement.
 
-➢ La prime de Noël
+- La prime de Noël
 
 Créée en 1998, la prime de Noël est une aide financière exceptionnelle attribuée automatiquement aux personnes qui perçoivent l’une des aides suivantes : le RSA, l’allocation de solidarité spécifique et l’allocation équivalent retraite.
 
@@ -2890,9 +2884,9 @@ Les crédits inscrits en PLF 2026 au titre de la prime exceptionnelle de fin d�
 <!-- p. 141 -->
 <!-- entete-page: — 141 — -->
 
-• Les prestations d’aide à la garde des jeunes enfants.
+- Les prestations d’aide à la garde des jeunes enfants.
 
-➢ Le complément libre choix du mode de garde
+- Le complément libre choix du mode de garde
 
 Le complément libre choix du mode de garde est la principale aide financière de la branche famille directement liée à la garde d’un enfant de moins de 6 ans, qui vise à couvrir une faction des cotisations et une fraction des rémunérations payées par les parents. Cette aide s’ajoute à la déduction forfaitaire de cotisations patronales pour l’emploi d’un assistant maternel ou d’une garde à domicile, et, pour cette dernière, le crédit d’impôt « services à la personne ».
 
@@ -2983,7 +2977,7 @@ Ces mécanismes sont en quelque sorte au système social ce que le quotient fami
 
 Contrairement au quotient familial toutefois, ces majorations sont peu étudiées, très variables d’une prestation à l’autre, voire interdépendantes, ce qui rend leur chiffrage complexe.
 
-• Les minima sociaux et les aides au logement
+- Les minima sociaux et les aides au logement
 
 En 2023, les dépenses liées au versement des minima sociaux s’élevaient à 31,6 milliards d’euros, soit 1,2 % du PIB.
 
@@ -3106,7 +3100,7 @@ Aux congés de maternité, de paternité et parental s’est récemment ajouté,
 
 ii.  Les congés de maternité et de paternité
 
-• Le congé de maternité
+- Le congé de maternité
 
 Les femmes salariées bénéficient sous conditions, avant et après l’accouchement, d’un congé de maternité obligatoire durant lequel leur contrat de travail est suspendu. Pendant celui-ci, elles perçoivent, sous conditions, des indemnités journalières (IJ) versées par la Sécurité sociale pour compenser leur perte de revenus.
 
@@ -3133,7 +3127,7 @@ En 2021, seules six indépendantes sur dix prenaient leur congé de maternité (
 
 Pour les salariées, la rémunération des mères est équivalente à celle des pères (cf. infra) (2).
 
-• Le congé de paternité
+- Le congé de paternité
 
 Après la naissance de leurs enfants, les pères bénéficient également d’un congé depuis 2002, dont la durée a été portée de 11 à 25 jours calendaires en 2021, et qui s’ajoute aux 3 jours de naissance obligatoires et pris en charge par l’employeur.
 
@@ -3483,9 +3477,7 @@ Le code de l’action sociale et des familles confie désormais au bloc communal
 
 - l’ensemble des communes ou intercommunalités doivent informer et accompagner les familles ayant un ou plusieurs enfants de moins de 3 ans ainsi que les futurs parents pour le choix et l’accès à un mode d’accueil ;
 
-- les communes ou intercommunalités de plus de 3 500 habitants doivent planifier, sur la base des besoins recensés, le développement des modes d’accueil du
-
-(1) Rapport de Mme Sarah Tanzilli, fait au nom de la commission d’enquête sur le modèle économique des crèches et sur la qualité de l’accueil des jeunes enfants au sein de leurs établissements, mai 2024. (2)  Loi n° 2023-1196 du 18 décembre 2023 pour le plein emploi jeune enfant sur leur territoire (création ou rénovation de places d’accueil, identification de zones prioritaires à couvrir) ;
+- les communes ou intercommunalités de plus de 3 500 habitants doivent planifier, sur la base des besoins recensés, le développement des modes d’accueil du (1) Rapport de Mme Sarah Tanzilli, fait au nom de la commission d’enquête sur le modèle économique des crèches et sur la qualité de l’accueil des jeunes enfants au sein de leurs établissements, mai 2024. (2) Loi n° 2023-1196 du 18 décembre 2023 pour le plein emploi jeune enfant sur leur territoire (création ou rénovation de places d’accueil, identification de zones prioritaires à couvrir) ;
 
 <!-- p. 165 -->
 <!-- entete-page: — 165 — -->
@@ -3531,7 +3523,7 @@ Il convient de noter que les majorations de pension pour les parents de trois en
 
 Parmi les pays européens, la France fait partie de ceux où les droits familiaux sont les plus étendus et dont l’accès ne requiert quasiment jamais de condition de durée de cotisation antérieure à la naissance de l’enfant.
 
-• La bonification de pension pour enfants
+- La bonification de pension pour enfants
 
 La bonification pour enfants, instaurée dès 1945 lors de la création du régime général, s’explique avant tout par le souhait d’encourager la natalité, mais également dans un souci de généralisation d’une disposition qui existait déjà avant-guerre dans les régimes spéciaux.
 
@@ -3556,7 +3548,7 @@ PAR GÉNÉRATION ET GENRE – EN POURCENTAGE
 
 Source : Conseil d’orientation des retraites.
 
-• Les majorations de durée d’assurance pour enfant (MDA)
+- Les majorations de durée d’assurance pour enfant (MDA)
 
 Les majorations de durée d’assurance pour enfant permettent d’attribuer des trimestres supplémentaires aux mères comme aux pères ayant eu des enfants, sans condition de cessation ou de réduction d’activité. Instaurées en 1971 au régime
 
@@ -3583,7 +3575,7 @@ La MDA constitue le dispositif de droit familial de retraite dont les femmes bé
 
 Même si une partie de ces trimestres peuvent in fine s’avérer inutiles, au sens où, s’ils n’avaient pas été octroyés, l’âge de départ à la retraite et/ou la pension seraient identiques, le COR indique que l’utilité de ce dispositif devrait perdurer à l’avenir en raison d’une entrée de plus en plus tardive sur le marché du travail et de l’allongement de la durée de cotisation nécessaire à l’ouverture des droits.
 
-• L’assurance vieillesse des parents au foyer (AVPF)
+- L’assurance vieillesse des parents au foyer (AVPF)
 
 L’AVPF a pour but de garantir une continuité dans la constitution des droits à la retraite des personnes qui perçoivent certaines prestations familiales pour s’occuper d’un enfant.
 
@@ -4570,7 +4562,7 @@ i.  Pouvoir faire le choix de la garde parentale, de la naissance à l’entrée
 
 L’aspiration des parents à pouvoir bénéficier d’un temps de présence plus important auprès de leurs enfants en bas âge mérite d’être enfin entendu.
 
-• Les modalités d’une réforme profonde des congés liés aux enfants
+- Les modalités d’une réforme profonde des congés liés aux enfants
 
 La création du congé de naissance par la loi de financement de la sécurité sociale pour 2026, qui devrait être mis en place à compter de juillet 2026, est une avancée intéressante en ce qu’elle ouvre, pour la première fois depuis la suppression de l’allocation destinée aux mères au foyer (établie en pourcentage du salaire ouvrier, cf. supra), un congé parental dont l’indemnisation tient compte de la rémunération antérieure du parent qui cesse son activité.
 
@@ -4630,13 +4622,7 @@ semaines
 
 allocation forfaitaire sans obligation de partage entre
 
-- Congé paternité 28
-
-limite de 4005 €
-
-les parents
-
-jours
+- Congé paternité 28 limite de 4005 € les parents jours
 
 # Volet accueil du CPU Volet éducation du CPU
 
@@ -4682,9 +4668,7 @@ Le coût d’une meilleure indemnisation du congé parental peut tout de même �
 
 Il conviendrait également de lier la réforme du congé parental à une évolution des droits familiaux de retraite. Ces droits familiaux, qui ont été étudiés dans la seconde partie de ce rapport, paraissent aujourd’hui trop peu connus, et inadaptés.
 
-• La création du congé parental unifié devrait s’accompagner d’une
-
-modernisation des droits familiaux de retraite
+- La création du congé parental unifié devrait s’accompagner d’une modernisation des droits familiaux de retraite
 
 Depuis la création des mécanismes familiaux au sein des régimes de retraite, la société a évolué. En cinquante ans, la part de femmes inactives a été divisée par quatre, les écarts de durée d'assurance entre hommes et femmes se réduisent progressivement, les mariages sont moins nombreux et la natalité a fortement chuté.
 

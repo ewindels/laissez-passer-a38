@@ -78,8 +78,6 @@ errata: []
 
 ANNEXE ............................................................................................................................................................... 57
 
-•
-
 <!-- p. 5 -->
 
 ## Synthèse
@@ -292,8 +290,6 @@ Dépenses d'investissement (T5)
 Dépenses d'intervention (T6)
 
 Source : Cour des comptes Note : la hausse apparente des dépenses de fonctionnement en 2022 s’explique par la mobilisation du programme 367 pour le rachat d’EDF par l’État. Ces crédits relèvent du titre 3 mais ne constituent pas une dépense de fonctionnement à proprement parler.
-
-•
 
 <!-- p. 15 -->
 
@@ -1059,8 +1055,6 @@ LES POLITIQUES PUBLIQUES
 | --- |
 | ___________________________ RECOMMANDATION ___________________________ La Cour formule la recommandation suivante : 2. Supprimer pour 2027 le programme 367 – Financement des opérations patrimoniales sur le compte d’affectation spéciale Participations financières de l’État (recommandation réitérée) (direction du budget, Agence des participations de l’État). |
 <!-- /tableau -->
-
-•
 
 <!-- p. 45 -->
 

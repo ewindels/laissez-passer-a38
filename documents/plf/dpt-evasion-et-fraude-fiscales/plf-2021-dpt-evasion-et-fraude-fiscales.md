@@ -188,11 +188,11 @@ Concernant les dispositifs de maîtrise des risques et de lutte contre la fraude
 
 ### Plus spécifiquement au titre de la lutte contre la fraude, la CCMSA s’est engagée sur cette période à :
 
-### • développer les échanges d’informations inter-régimes,
+- développer les échanges d’informations inter-régimes,
 
-### • optimiser le recours au datamining,
+- optimiser le recours au datamining,
 
-### • mettre en place a mise en place de procédures devant permettre une qualification et un recouvrement plus efficients des indus frauduleux.
+- mettre en place a mise en place de procédures devant permettre une qualification et un recouvrement plus efficients des indus frauduleux.
 
 ### RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -2188,12 +2188,12 @@ ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2016-2017
 | › 1. Majorations et frais de poursuites | 243 | 243 | 1 | 1 | 244 | 244 |
 | Total A | 3 234 | 3 234 | 42 | 42 | 3 276 | 3 276 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › • en % | 29,39 | 24,96 | 2,19 | 1,81 | 29,04 | 24,66 |
-| › • en montant (en M€) | 950 | 807 | 1 | 1 | 951 | 808 |
+| › en % | 29,39 | 24,96 | 2,19 | 1,81 | 29,04 | 24,66 |
+| › en montant (en M€) | 950 | 807 | 1 | 1 | 951 | 808 |
 | Total B | 950 | 807 | 1 | 1 | 951 | 808 |
 | C. Apurement (en M€) : |  |  |  |  |  |  |
-| › • Paiements effectifs | 902 | 1 024 | 33 | 37 | 935 | 1 061 |
-| › • Dégrèvements et admissions en non-valeur | 384 | 584 | 1 | 2 | 385 | 586 |
+| › Paiements effectifs | 902 | 1 024 | 33 | 37 | 935 | 1 061 |
+| › Dégrèvements et admissions en non-valeur | 384 | 584 | 1 | 2 | 385 | 586 |
 | Total C | 1 286 | 1 608 | 34 | 39 | 1 320 | 1 647 |
 | D. Restes à recouvrer (en M€) | 1 948 | 1 626 | 8 | 3 | 1 956 | 1 629 |
 | E. Taux de recouvrement brut (C/A) [%] | 39,77 | 49,73 | 79,95 | 90,27 | 40,29 | 50,26 |
@@ -2241,12 +2241,12 @@ Ces impositions pour lesquelles le recouvrement est légalement suspendu s’él
 | A. Cotes émises : | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 |
 | B. Cotes entièrement soldées | 64,77 | 49,73 | 85,08 | 90,27 | 65,05 | 50,26 |
 | C. Cotes restant à solder | 35,23 | 50,27 | 14,92 | 9,73 | 34,95 | 49,74 |
-| • Réclamations suspensives | 29,21 | 43,93 | 26,16 | 17,48 | 29,19 | 43,86 |
-| • Productions aux redressements et liquidations judiciaires | 6,98 | 5,73 | 2,91 | 1,09 | 6,96 | 5,71 |
-| • Admissions en non-valeur | 1,87 | 3,13 | 2,33 | 18,67 | 1,87 | 3,17 |
-| • Dégrèvements en instance | 0,12 | 0,03 | 0,00 | 0,00 | 0,12 | 0,03 |
-| • Moratoires imposés | 2,37 | 1,12 | 1,74 | 0,15 | 2,37 | 1,12 |
-| • Poursuites et délais en cours | 59,45 | 46,07 | 66,86 | 62,61 | 59,49 | 46,11 |
+| Réclamations suspensives | 29,21 | 43,93 | 26,16 | 17,48 | 29,19 | 43,86 |
+| Productions aux redressements et liquidations judiciaires | 6,98 | 5,73 | 2,91 | 1,09 | 6,96 | 5,71 |
+| Admissions en non-valeur | 1,87 | 3,13 | 2,33 | 18,67 | 1,87 | 3,17 |
+| Dégrèvements en instance | 0,12 | 0,03 | 0,00 | 0,00 | 0,12 | 0,03 |
+| Moratoires imposés | 2,37 | 1,12 | 1,74 | 0,15 | 2,37 | 1,12 |
+| Poursuites et délais en cours | 59,45 | 46,07 | 66,86 | 62,61 | 59,49 | 46,11 |
 <!-- /tableau -->
 
 Globalement, le poids des restes à recouvrer dans les émissions est plus important en montant qu'en nombre. Pour l'impôt sur le revenu et les prélèvements sociaux, 50,3 % des cotes, en montant, restent à recouvrer, ce qui représente 35,2 % du nombre des émissions. Pour les autres impôts, 9,7 % des cotes, en montant, restent à recouvrer, ce qui représente 14,9 % du nombre des émissions.
@@ -2259,16 +2259,16 @@ LES ÉMISSIONS EFFECTUÉES au cours des années 2018 et 2019.
 |  | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2018 | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2019 | Autres impôts d’État › Situation au 31/12/2018 | Autres impôts d’État › Situation au 31/12/2019 | Total › Situation au 31/12/2018 | Total › Situation au 31/12/2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en M€) |  |  |  |  |  |  |
-| › • Émissions | 1 614 | 1 614 | 10 | 10 | 1 624 | 1 624 |
-| › • Majorations et frais de poursuites | 94 | 131 | 0 | 0 | 94 | 131 |
+| › Émissions | 1 614 | 1 614 | 10 | 10 | 1 624 | 1 624 |
+| › Majorations et frais de poursuites | 94 | 131 | 0 | 0 | 94 | 131 |
 | Total A | 1 708 | 1 745 | 10 | 10 | 1 718 | 1 755 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › • en % | 17,69 | 31,38 | 2,44 | 3,81 | 17,60 | 31,22 |
-| › • en montant (en M€) | 302 | 548 | 0 | 0 | 302 | 548 |
+| › en % | 17,69 | 31,38 | 2,44 | 3,81 | 17,60 | 31,22 |
+| › en montant (en M€) | 302 | 548 | 0 | 0 | 302 | 548 |
 | Total B | 302 | 548 | 0 | 0 | 302 | 548 |
 | C. Apurement (en M€) : |  |  |  |  |  |  |
-| › • Paiements effectifs (C1) | 304 | 442 | 6 | 8 | 310 | 450 |
-| › • Dégrèvements et admissions en non-valeur | 34 | 144 | 0 | 1 | 34 | 145 |
+| › Paiements effectifs (C1) | 304 | 442 | 6 | 8 | 310 | 450 |
+| › Dégrèvements et admissions en non-valeur | 34 | 144 | 0 | 1 | 34 | 145 |
 | › dont dégrèvements (C2) | 31 | 106 | 0 | 1 | 31 | 107 |
 | Total C | 338 | 586 | 6 | 9 | 344 | 595 |
 | D. Taux de recouvrement brut (C/A) [%] | 19,81 | 33,58 | 57,23 | 89,26 | 20,03 | 33,91 |
@@ -2295,16 +2295,16 @@ En écartant les suspensions légales de paiements des émissions 2018, sur lesq
 |  | Situation au 31/12/2019 › Impôt sur le revenu et prélèvements sociaux | Situation au 31/12/2019 › Autres impôts d’État | Total › Montant | Total › En % |
 | --- | --- | --- | --- | --- |
 | A. Prises en charge (en M€) |  |  |  |  |
-| › • Émissions | 1 295 | 11 | 1 306 |  |
-| › • Majorations et frais de poursuites | 76 | 0 | 76 |  |
+| › Émissions | 1 295 | 11 | 1 306 |  |
+| › Majorations et frais de poursuites | 76 | 0 | 76 |  |
 | Total A | 1 371 | 11 | 1 382 |  |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |
-| › • en % | 16,44 | 10,11 |  | 16,39 |
-| › • en montant (en M€) | 225 | 1 | 226 |  |
+| › en % | 16,44 | 10,11 |  | 16,39 |
+| › en montant (en M€) | 225 | 1 | 226 |  |
 | Total B | 225 | 1 | 226 |  |
 | C. Apurement (en M€) : |  |  |  |  |
-| › • Paiements effectifs (C1) | 288 | 7 | 295 | 90,33 |
-| › • Dégrèvements et admissions en non-valeur | 31 | 0 | 31 | 9,67 |
+| › Paiements effectifs (C1) | 288 | 7 | 295 | 90,33 |
+| › Dégrèvements et admissions en non-valeur | 31 | 0 | 31 | 9,67 |
 | › dont dégrèvements (C2) | 29 | 0 | 29 |  |
 | Total C | 319 | 7 | 326 | 100 |
 | D. Taux de recouvrement brut (C/A) [%] | 23,30 | 66,75 |  | 23,64 |
@@ -3326,9 +3326,7 @@ Plus spécifiquement au titre de la lutte contre la fraude, la CCMSA s’est eng
 
 - développer les échanges d’informations inter-régimes,
 
-- optimiser le recours au datamining,
-
-mettre en place a mise en place de procédures devant permettre une qualification et un recouvrement plus efficients des indus frauduleux.
+- optimiser le recours au datamining, mettre en place a mise en place de procédures devant permettre une qualification et un recouvrement plus efficients des indus frauduleux.
 
 ### 2. Des perspectives adaptées à l'évolution des enjeux
 
@@ -3990,23 +3988,23 @@ Nous ne disposons pas des données relatives au nombre de magistrats affectés �
 
 #### Nanterre :
 
-### 🕐 Au parquet :
+### Au parquet :
 
 - 6 magistrats (1 PRA, 1 1er VPR, 2 VPR, 2 S)
 
 - 4 assistants spécialisés
 
-### 🕐 A l’instruction :
+### A l’instruction :
 
 - 4 magistrats (1 1er VPI et 3 VPI)
 
-### 🕐 Au siège correctionnel :
+### Au siège correctionnel :
 
 - 3 magistrats (3 VP) et 3 MTT exerçant à temps plein au sein des chambres économique et financières, outre une dizaine d’assesseurs se relayant pour compléter les formations.
 
 #### Bastia :
 
-### 🕐 Au parquet :
+### Au parquet :
 
 - 2 magistrats (1 PRA et 1 VPR)
 

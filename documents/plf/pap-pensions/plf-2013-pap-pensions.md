@@ -42,11 +42,11 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d’affectation spéciale, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
+- les évaluations de recettes annuelles du compte ;
 
-### – les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
+- les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
 
-### – un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
+- un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
 
 - présentation stratégique du PAP du programme ;
 
@@ -2062,9 +2062,7 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 
 Ce programme est composé de deux ensembles de dépenses de pensions et autres avantages à vocation viagère :
 
-- celui regroupant les pensions dues au titre du code des pensions militaires d’invalidité et des victimes de guerre
-
-(PMIVG) ;
+- celui regroupant les pensions dues au titre du code des pensions militaires d’invalidité et des victimes de guerre (PMIVG) ;
 
 - celui relatif à d’autres régimes ou équivalents versant des pensions dont l’État est directement redevable.
 
@@ -2336,9 +2334,9 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 Cette action retrace les dépenses afférentes :
 
-• à la retraite du combattant ;
+- à la retraite du combattant ;
 
-• aux traitements attachés à la Légion d’honneur et à la médaille militaire. La retraite du combattant est accordée aux titulaires de la carte du combattant âgés de plus de 65 ans. Elle peut cependant être accordée à partir de l’âge de 60 ans, sous certaines conditions, aux bénéficiaires du Fonds national de solidarité ou d’une pension d’invalidité d’au moins 50 % ajoutée à une autre allocation d’ordre social, ainsi qu’aux bénéficiaires d’une pension militaire d’invalidité au titre de faits de guerre. Cette retraite est cumulable avec la pension de base ou complémentaire à laquelle l’intéressé peut prétendre; elle n’est pas réversible. De plus, elle n’est pas imposable et n’est pas prise en compte dans le calcul des ressources pour l’obtention d’avantages sociaux.  Enfin, les bénéficiaires âgés de plus de 75 ans titulaires de la carte du combattant bénéficient d’une demi-part supplémentaire de quotient familial dans le calcul de leur impôt sur le revenu. Son montant annuel est, à compter du 1er juillet 2012, équivalent à 48 points d'indice servant au calcul des pensions militaires d’invalidité. La valeur du point  d'indice des PMI a été revalorisée à 13,87€, à compter du 1er juillet 2011, par arrêté du 26 juillet 2012 (JO du 15 août 2012). Les arrérages de la retraite du combattant sont payés semestriellement, à terme échu, à des dates fixées par référence à la date anniversaire de naissance du titulaire. La retraite du combattant est indexée sur l’évolution de l’indice d’ensemble des traitements bruts de la fonction publique d’État fournie par l’INSEE. Les bénéficiaires de la retraite du combattant étaient au nombre de 1 287 388 au 31 décembre 2011. Le programme n° 169 : « Reconnaissance et réparation en faveur du monde combattant », placé sous la responsabilité du ministre de la défense et des anciens combattants, prévoit les crédits nécessaires au financement de ces retraites. Les traitements attachés à la Légion d’honneur et à la médaille militaire résultent de la mise en œuvre de l’article R. 77 du code de la Légion d’honneur et de la médaille militaire qui prévoit que les décorations de l'ordre de la Légion d'honneur  attribuées aux militaires et assimilés, au titre de militaire actif, ainsi qu'aux personnes décorées pour faits de guerre, en considération de blessure de guerre ou de citation, donnent droit à un traitement. Les traitements annuels s'élèvent à 36,59 € pour un grand-croix, 24,39 € pour un grand officier, 12,20 € pour un commandeur, 9,15 € pour un officier et 6,10 € pour un chevalier. De même, l’article R. 150 du code précité prévoit que la concession de la médaille militaire donne droit à un traitement. Le montant annuel du traitement d’un médaillé militaire est de 4,57 €.
+- aux traitements attachés à la Légion d’honneur et à la médaille militaire. La retraite du combattant est accordée aux titulaires de la carte du combattant âgés de plus de 65 ans. Elle peut cependant être accordée à partir de l’âge de 60 ans, sous certaines conditions, aux bénéficiaires du Fonds national de solidarité ou d’une pension d’invalidité d’au moins 50 % ajoutée à une autre allocation d’ordre social, ainsi qu’aux bénéficiaires d’une pension militaire d’invalidité au titre de faits de guerre. Cette retraite est cumulable avec la pension de base ou complémentaire à laquelle l’intéressé peut prétendre; elle n’est pas réversible. De plus, elle n’est pas imposable et n’est pas prise en compte dans le calcul des ressources pour l’obtention d’avantages sociaux. Enfin, les bénéficiaires âgés de plus de 75 ans titulaires de la carte du combattant bénéficient d’une demi-part supplémentaire de quotient familial dans le calcul de leur impôt sur le revenu. Son montant annuel est, à compter du 1er juillet 2012, équivalent à 48 points d'indice servant au calcul des pensions militaires d’invalidité. La valeur du point d'indice des PMI a été revalorisée à 13,87€, à compter du 1er juillet 2011, par arrêté du 26 juillet 2012 (JO du 15 août 2012). Les arrérages de la retraite du combattant sont payés semestriellement, à terme échu, à des dates fixées par référence à la date anniversaire de naissance du titulaire. La retraite du combattant est indexée sur l’évolution de l’indice d’ensemble des traitements bruts de la fonction publique d’État fournie par l’INSEE. Les bénéficiaires de la retraite du combattant étaient au nombre de 1 287 388 au 31 décembre 2011. Le programme n° 169 : « Reconnaissance et réparation en faveur du monde combattant », placé sous la responsabilité du ministre de la défense et des anciens combattants, prévoit les crédits nécessaires au financement de ces retraites. Les traitements attachés à la Légion d’honneur et à la médaille militaire résultent de la mise en œuvre de l’article R. 77 du code de la Légion d’honneur et de la médaille militaire qui prévoit que les décorations de l'ordre de la Légion d'honneur attribuées aux militaires et assimilés, au titre de militaire actif, ainsi qu'aux personnes décorées pour faits de guerre, en considération de blessure de guerre ou de citation, donnent droit à un traitement. Les traitements annuels s'élèvent à 36,59 € pour un grand-croix, 24,39 € pour un grand officier, 12,20 € pour un commandeur, 9,15 € pour un officier et 6,10 € pour un chevalier. De même, l’article R. 150 du code précité prévoit que la concession de la médaille militaire donne droit à un traitement. Le montant annuel du traitement d’un médaillé militaire est de 4,57 €.
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2013 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 67 -->
@@ -2394,21 +2392,15 @@ DÉPENSES D’INTERVENTION
 
 Le régime des pensions d’Alsace-Lorraine est un héritage de la législation allemande de 1909, toujours en vigueur : les ministres des cultes catholiques, protestant luthérien, protestant réformé et israélite, dans le cadre du régime concordataire, sont rémunérés par l’État, lequel assure également leur régime de retraite. Si ce régime, pour certains aspects de son fonctionnement, est proche de celui du code des pensions civiles et militaires de retraite, ses règles de base s’en éloignent suffisamment pour que cette action soit rattachée au programme n° 743 (« PMIVG et autres ») plutôt qu'au programme n° 741 (« PCMR et ATI »). Les particularités de ce régime sont les suivantes :
 
-• il n’est pas cotisé, c’est-à-dire qu’il n’existe ni cotisation salariale, ni contribution employeur ;
+- il n’est pas cotisé, c’est-à-dire qu’il n’existe ni cotisation salariale, ni contribution employeur ;
 
-• les droits sont ouverts après au moins dix années d’exercice ;
+- les droits sont ouverts après au moins dix années d’exercice ;
 
-• l’admission à la retraite résulte en principe de la constatation de l’incapacité physique ou intellectuelle d’exercer
+- l’admission à la retraite résulte en principe de la constatation de l’incapacité physique ou intellectuelle d’exercer un ministère. Il n’y a donc pas d’âge légal de départ à la retraite ;
 
-un ministère. Il n’y a donc pas d’âge légal de départ à la retraite ;
+- les droits sont calculés au prorata des années de service : 20/60e des émoluments pour les dix premières années de service, 1/60e supplémentaire par année de service jusqu’à la trentième année révolue, 0,5/60e supplémentaire par année de services accomplie au-delà de trente ans dans la limite de 40 années d’exercice ; cela équivaut à une pension correspondant à 75 % du dernier traitement pour 40 ans de ministère ;
 
-• les droits sont calculés au prorata des années de service : 20/60e des émoluments pour les dix premières
-
-années de service, 1/60e supplémentaire par année de service jusqu’à la trentième année révolue, 0,5/60e supplémentaire par année de services accomplie au-delà de trente ans dans la limite de 40 années d’exercice ; cela équivaut à une pension correspondant à 75 % du dernier traitement pour 40 ans de ministère ;
-
-• comme pour le régime des fonctionnaires, la rémunération servant de base au calcul est celle des six derniers
-
-mois d’activité ; les règles de réversion sont également les mêmes que pour les fonctionnaires.
+- comme pour le régime des fonctionnaires, la rémunération servant de base au calcul est celle des six derniers mois d’activité ; les règles de réversion sont également les mêmes que pour les fonctionnaires.
 
 Ce régime bénéficie, au 31 décembre 2011, à 841 personnes pour 1 382 ministres des cultes gérés et rémunérés par le ministère de l’Intérieur, de l’outre-mer et des collectivités territoriales. Le programme n° 216 : « Conduite et pilotage des politiques intérieures », placé sous la responsabilité du ministre de l’intérieur, de l’outre-mer, des collectivités territoriales et de l'immigration, et inscrit au sein de la mission « Administration générale et territoriale de l’État », prévoit les crédits nécessaires au financement de ces pensions. ACTION n° 04 Allocations de reconnaissance des anciens supplétifs
 
@@ -2428,13 +2420,11 @@ Cette action retrace les dépenses relatives aux allocations de reconnaissance e
 
 Dans le cadre de la loi du 23 février 2005, les bénéficiaires ont pu opter pour :
 
-• une allocation trimestrielle dont le montant annuel a été porté à 3 125 € à compter du 1er octobre 2011 ;
+- une allocation trimestrielle dont le montant annuel a été porté à 3 125 € à compter du 1er octobre 2011 ;
 
-• une allocation trimestrielle dont le montant annuel est de 2 073 € à compter du 1er octobre 2011, assortie d’un
+- une allocation trimestrielle dont le montant annuel est de 2 073 € à compter du 1er octobre 2011, assortie d’un versement d’un capital unique de 20 000 € ;
 
-versement d’un capital unique de 20 000 € ;
-
-• un versement d’un capital unique de 30 000 €. Au 31 décembre 2011, 6214 rentes étaient attribuées par les services départementaux de l’office national des anciens combattants (ONAC), dont 598 pour la première option et 5 616 pour la seconde. L’action « Rapatriés », inscrite sur le programme n° 177 : « Prévention de l’exclusion et insertion des personnes vulnérables » de la mission « Ville et logement », comprend les crédits nécessaires au financement de ces dépenses. Le versement de cette allocation est réalisé par le CAS Pensions, qui procède à des appels de fonds auprès de la Mission interministérielle aux rapatriés (MIR), de façon à ce que les versements de la MIR au CAS Pensions équilibrent les dépenses de cette action. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- un versement d’un capital unique de 30 000 €. Au 31 décembre 2011, 6214 rentes étaient attribuées par les services départementaux de l’office national des anciens combattants (ONAC), dont 598 pour la première option et 5 616 pour la seconde. L’action « Rapatriés », inscrite sur le programme n° 177 : « Prévention de l’exclusion et insertion des personnes vulnérables » de la mission « Ville et logement », comprend les crédits nécessaires au financement de ces dépenses. Le versement de cette allocation est réalisé par le CAS Pensions, qui procède à des appels de fonds auprès de la Mission interministérielle aux rapatriés (MIR), de façon à ce que les versements de la MIR au CAS Pensions équilibrent les dépenses de cette action. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 ### DÉPENSES D’INTERVENTION
 

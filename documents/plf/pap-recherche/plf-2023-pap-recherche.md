@@ -3932,11 +3932,11 @@ Les moyens nouveaux de masse salariale (13 M€) seront consacrés au financeme
 
 ##### - crédits d’accompagnement (10,3 M€) :
 
-##### · Plan bibliothèques ouvertes + : 2,1 M€
+##### Plan bibliothèques ouvertes + : 2,1 M€
 
 Dans le cadre du plan national de vie étudiante, le plan « bibliothèques ouvertes + » a été lancé afin d’augmenter les plages d’ouverture des bibliothèques universitaires (ouverture en semaine de 19 à 22 heures, le samedi après-midi et le dimanche et accès pendant les périodes de révision des examens) et d’améliorer la qualité des services à destination des étudiants. Trente-quatre dossiers ont été retenus et bénéficient d’une aide depuis la rentrée 2016. Cet effort est prolongé pour favoriser l’ouverture de bibliothèques universitaires le dimanche à Paris et, parallèlement, le ministère examine les projets d’extension d’ouverture qui n’ont pu être soumis dans le cadre des appels à projet lancés jusqu’ici.
 
-##### · Soutien au réseau documentaire : 5,9 M€
+##### Soutien au réseau documentaire : 5,9 M€
 
 La politique nationale menée en faveur de la documentation et de l’information scientifique et technique repose sur une double orientation : le soutien aux politiques d’établissement et le soutien à des projets nationaux qui impliquent l’ensemble de la communauté universitaire et permettent de faire face aux mutations du domaine.
 
@@ -3949,11 +3949,11 @@ L’objectif est de consolider les réseaux thématiques et de compétence en co
 
 - Dotation au Centre technique du livre pour l’enseignement supérieur (CTLES) en charge de la conservation partagée des collections sur support papier (0,9 M€)
 
-##### · Soutien au Comité pour la Science Ouverte (COSO, ex-BSN) : 1,2 M€
+- Soutien au Comité pour la Science Ouverte (COSO, ex-BSN) : 1,2 M€
 
 Héritier du dispositif BSN, le COSO a pour objectif de permettre à tous les acteurs de l’enseignement supérieur et de la recherche d’accéder, sous forme numérique, à une offre de ressources scientifiques éditées abondante, de qualité et répondant aux standards internationaux. Cette offre constitue un instrument de travail indispensable pour les chercheurs et les étudiants. À ce titre, le soutien s’articule autour des axes suivants : acquisition de ressources, numérisation du patrimoine scientifique (notamment le programme Persée), archives ouvertes (notamment HAL), circulation et valorisation de la production scientifique et préservation des données numériques à long terme (en lien avec le CINES).
 
-##### · Soutien à la formation initiale et continue des personnels : 1,1 M€
+- Soutien à la formation initiale et continue des personnels : 1,1 M€
 
 L’objectif d’accompagner l’émergence de nouvelles compétences en matière d’information scientifique et technique (IST), notamment autour du numérique, nécessite d’organiser les structures régionales et nationales de formation des professionnels de l’information et de la documentation. Ainsi, cette action finance les centres de formation aux carrières des bibliothèques (12 CFCB) à hauteur de 0,7 M€ et les unités régionales de formation à l’IST (URFIST, au nombre de 7) pour 0,4 M€.
 
@@ -14553,8 +14553,6 @@ Elle repose sur trois grandes familles de dispositifs :
 
 - enfin, une partie du coût estimé de la JEI, correspondant à des exonérations indues, n’est pas compensée, pour un montant de 5 M€. Ces dépenses doivent faire l’objet d’un contrôle accru par les organismes sociaux.
 
-•
-
 - le LNE avec :
 
 - une subvention pour charge de service public de 16,9 M€ en AE et en CP est versée au LNE, pour le fonctionnement courant de ses activités;
@@ -14611,7 +14609,7 @@ Cette action est mise en œuvre par la Direction générale des entreprises (DGE
 
 En 2023, les crédits du FCE financeront :
 
-##### • le plan Nano 2022 pour 10,5 M€ en CP
+- le plan Nano 2022 pour 10,5 M€ en CP
 
 Lancé fin 2018, le plan Nano 2022 couvre la période 2018-2022 et vise à soutenir la recherche, le développement et la première industrialisation de nouvelles générations de semi-conducteurs ; il s’inscrit dans le cadre d’un Projet important d’intérêt européen commun (PIIEC). Le plan Nano 2022 constitue une action de politique industrielle majeure et structurante, visant à développer des technologies stratégiques pour la maîtrise de l’innovation dans la plupart des branches industrielles.
 
@@ -14627,7 +14625,7 @@ Le financement du plan sera complété en 2023 par un transfert en gestion du mi
 
 Le prochain plan Nano pour la période 2023-2027 sera soutenu par les crédits du programme d’investissements d’avenir.
 
-##### • le Fonds Unique Interministériel (FUI) pour 368 581 € en AE et CP
+- le Fonds Unique Interministériel (FUI) pour 368 581 € en AE et CP
 
 Le FUI finance des projets collaboratifs de recherche et de développement labellisés par les pôles de compétitivité (le programme 134 de la mission « Économie » soutient la gouvernance des pôles de compétitivité).
 
@@ -14637,7 +14635,7 @@ Depuis 2019, l’ensemble des projets du FUI sont couverts par le Programme d’
 
 Le programme 192 couvre donc, depuis 2019, uniquement les paiements des projets qui avaient été sélectionnés et engagés jusque fin 2018. Ces paiements sont opérés par BPI France. Les derniers décaissements à l’opérateur devraient être effectués d’ici la fin 2022. La dotation pour 2023 en AE et CP correspond ainsi exclusivement aux frais de gestion de BPI qui seront versés à Bpifrancepour son traitement des dossiers qui devrait s’étaler jusque fin 2024.
 
-##### • les autres dispositifs en extinction, pour 5 637 058 € en CP
+- les autres dispositifs en extinction, pour 5 637 058 € en CP
 
 Ces crédits de paiement seront consacrés à solder plusieurs dispositifs mis en gestion extinctive  tels que les projets des clusters du programme intergouvernemental européen Eurêka, les initiatives technologiques conjointes et la recherche et développement dite « stratégique sur le territoire » (maintien en France d’investissements technologiques ou de recherche et développement internationalement mobiles) ainsi que les actions sectorielles ciblées de soutien à la recherche et à l’innovation.
 

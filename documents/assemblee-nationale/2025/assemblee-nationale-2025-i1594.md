@@ -50,8 +50,6 @@ MME CHRISTINE PIRÈS BEAUNE ET M. DAVID AMIEL,
 
 Rapporteurs
 
-––––
-
 <!-- p. 3 -->
 <!-- entete-page: — 3 — -->
 
@@ -293,7 +291,7 @@ Source : rapports spéciaux sur la mission Remboursements et dégrèvements (pro
 
 - Le ralentissement du fonctionnement des services en charge de la publicité foncière (SPF) a aggravé les retards pris du fait de la situation des effectifs. Entre 2017 et 2022, les SPF ont en effet perdu 8,7 % de leurs agents.
 
-# – En 2023, le délai moyen de mise à jour du fichier immobilier est revenu à son niveau de 2012, soit moins de 53 jours. En 2024, il est estimé à 25
+- En 2023, le délai moyen de mise à jour du fichier immobilier est revenu à son niveau de 2012, soit moins de 53 jours. En 2024, il est estimé à 25
 
 <!-- p. 9 -->
 <!-- entete-page: — 9 — -->
@@ -319,13 +317,13 @@ LANCEMENT DIFFICILE DE GÉRER MES BIENS IMMOBILIERS
 
 - En lançant le service GMBI sans l’accompagner d’une pédagogie adaptée et sans prendre en compte la diversité des publics concernés, la DGFiP n’a toutefois pas réussi à organiser la campagne de déclaration d’occupation 2023 de manière compréhensible pour les propriétaires et sereine pour les agents des services des impôts des particuliers. En particulier, le lancement de GMBI a souffert de plusieurs défauts :
 
-● L’absence d’anticipation, de portage politique et de pilotage adapté ;
+- L’absence d’anticipation, de portage politique et de pilotage adapté ;
 
-● Une campagne de communication peu claire pour les usagers et peu efficace car essentiellement numérique ;
+- Une campagne de communication peu claire pour les usagers et peu efficace car essentiellement numérique ;
 
-● Des défaillances techniques sur l’application GMBI ;
+- Des défaillances techniques sur l’application GMBI ;
 
-● Une déclaration trop complexe pour les grands comptes (personnes physiques et morales propriétaires de plus de 200 biens).
+- Une déclaration trop complexe pour les grands comptes (personnes physiques et morales propriétaires de plus de 200 biens).
 
 - Les difficultés rencontrées lors du lancement de la campagne GMBI en 2023 ont perturbé les propriétaires. La campagne numérique a ainsi mis de côté les usagers éloignés d’Internet ou en situation d’illectronisme. Malgré les reports successifs de date finale de déclaration, seuls 77 % des locaux ont fait l’objet d’une déclaration à l’issue de la campagne (47 % des locaux pour les grands comptes). Enfin, les dysfonctionnements dans la gestion se sont traduits par des erreurs manifestes dans l’émission des avis d’imposition. En 2023, le nombre de procédures contentieuses relatives à la THRS, à la THLV et à la TLV a augmenté de 97 % par rapport à 2022.
 
@@ -993,7 +991,7 @@ En dehors de l’effet de la fin de la pandémie de covid-19, il apparaît que c
 
 # a. Les SPF ont été regroupés et bénéficient de services d’appui
 
-● Afin de réduire les délais de mise à jour du fichier immobilier, la DGFiP a entrepris de fusionner les SPF de manière à ce qu’il n’y en ait qu’un seul par département, sauf exceptions. La plupart d’entre eux assurent aussi la mission de l’enregistrement des déclarations et des actes, d’où la dénomination de service de la publicité foncière et de l’enregistrement (SPFE) (1).
+- Afin de réduire les délais de mise à jour du fichier immobilier, la DGFiP a entrepris de fusionner les SPF de manière à ce qu’il n’y en ait qu’un seul par département, sauf exceptions. La plupart d’entre eux assurent aussi la mission de l’enregistrement des déclarations et des actes, d’où la dénomination de service de la publicité foncière et de l’enregistrement (SPFE) (1).
 
 Ces regroupements ont été menés entre 2018 et 2022. Au 1er janvier 2025, il n’existait plus que 122 services en charge de la publicité foncière (100 SPFE et 22 SPF au sens strict), contre 354 en 2018. Certains SPF fusionnés conservent des sites distants (antennes) dans lesquels les agents situés loin du service de regroupement peuvent poursuivre leur travail à distance. Au total, plus d’une centaine de fusions ont ainsi été menées à partir de deux à six services par département.
 
@@ -1021,7 +1019,7 @@ La concentration des SPF a logiquement conduit à augmenter la taille moyenne de
 
 Les rapporteurs considèrent qu’il est, pour l’heure, difficile d’établir un lien entre le rythme des fusions de SPF et les retards de mise à jour du fichier immobilier.
 
-● Dans le cadre du nouveau réseau de proximité (NRP), le réseau de la DGFiP s’est progressivement doté de 18 services d’appui à la publicité foncière (SAPF) à compter du 1er janvier 2021. Toutefois, il faut rappeler que le lancement du NRP n’était pas une réponse à la volonté d’éliminer les erreurs d’attribution. Ce sont les difficultés de gestion des services de plus en plus limités en ressources humaines qui ont conduit l’administration à les regrouper. L’objectif premier était ainsi de compenser les suppressions de postes au sein de la DGFiP tout en limitant les effets sur les délais de publication autant que faire se peut.
+- Dans le cadre du nouveau réseau de proximité (NRP), le réseau de la DGFiP s’est progressivement doté de 18 services d’appui à la publicité foncière (SAPF) à compter du 1er janvier 2021. Toutefois, il faut rappeler que le lancement du NRP n’était pas une réponse à la volonté d’éliminer les erreurs d’attribution. Ce sont les difficultés de gestion des services de plus en plus limités en ressources humaines qui ont conduit l’administration à les regrouper. L’objectif premier était ainsi de compenser les suppressions de postes au sein de la DGFiP tout en limitant les effets sur les délais de publication autant que faire se peut.
 
 Le Nouveau Réseau de proximité (NRP)
 
@@ -1288,9 +1286,7 @@ Après une phase d’élaboration visant à préparer les modules et à assurer 
 
 - depuis le 17 novembre 2022, les propriétaires de locaux peuvent effectuer sur GMBI leur déclaration foncière et de taxes d’urbanisme (2), suivre leurs obligations déclaratives et répondre aux demandes de fiabilisation concernant des locaux existants. Ces déclarations nourrissent le contrôle et la mise à jour des propriétés bâties par les services fonciers de la DGFiP ;
 
-- enfin, le 18 janvier 2023 a marqué l’ouverture du module de GMBI permettant aux propriétaires de procéder en ligne à la déclaration obligatoire de la
-
-(1) Sur les 34 millions de propriétaires, 24,8 millions de personnes morales ou physiques sont soumis à l’obligation déclarative du fait des indivisions selon la Cour des comptes. (2) Depuis la réforme des taxes d’urbanisme mise en œuvre à compter du 1er septembre 2022, les déclarations foncières et de taxes d’urbanisme ont lieu à l’achèvement des constructions et des aménagements.
+- enfin, le 18 janvier 2023 a marqué l’ouverture du module de GMBI permettant aux propriétaires de procéder en ligne à la déclaration obligatoire de la (1) Sur les 34 millions de propriétaires, 24,8 millions de personnes morales ou physiques sont soumis à l’obligation déclarative du fait des indivisions selon la Cour des comptes. (2) Depuis la réforme des taxes d’urbanisme mise en œuvre à compter du 1er septembre 2022, les déclarations foncières et de taxes d’urbanisme ont lieu à l’achèvement des constructions et des aménagements.
 
 <!-- p. 48 -->
 <!-- entete-page: — 48 — -->
@@ -1490,7 +1486,7 @@ Les services fiscaux, qui peuvent être contactés par les citoyens au moyen de 
 
 À cet égard, les rapporteurs souhaitent souligner le professionnalisme et l’engagement des agents de la DGFiP et de ses services déconcentrés qui ont répondu consciencieusement aux très nombreuses demandes des propriétaires.
 
-# ● Les sollicitations par la messagerie sécurisée e-contact
+# Les sollicitations par la messagerie sécurisée e-contact
 
 Cette messagerie, accessible sur le site impots.gouv.fr, a d’abord été utilisée par les propriétaires au printemps, lors de la campagne déclarative des occupants des logements, à deux titres :
 
@@ -1541,7 +1537,7 @@ E-CONTACT AU SUJET DES IMPÔTS LOCAUX (*)
 
 (*) Rubriques : Je signale une erreur sur le calcul de mon impôt / J’ai une question sur mes impôts locaux (taxes d’habitation, foncières, d’aménagement, sur les logements vacants…) Source : DGFiP.
 
-# ● Les sollicitations téléphoniques au numéro national
+# Les sollicitations téléphoniques au numéro national
 
 Le nombre d’appels décrochés par les centres de contact a nettement augmenté entre 2022 et 2023, passant de 2,7 millions à 3,7 millions (+ 38 %). En 2023, 830 000 appels auxquels un conseiller a répondu étaient en lien avec les démarches GMBI (42 % pour de l’accompagnement, 58 % pour une saisie de la déclaration).
 
@@ -1559,7 +1555,7 @@ Source : DGFiP.
 
 Face à cette surcharge de travail, les organisations syndicales ont confié aux rapporteurs que certains services avaient été contraints de prendre l’initiative de couper leur ligne téléphonique pour se concentrer sur les réponses aux sollicitations écrites.
 
-# ● Les sollicitations dans le cadre de l’accueil physique
+# Les sollicitations dans le cadre de l’accueil physique
 
 Si ces sollicitations sont impossibles à chiffrer, la DGFiP assurant ne pas dénombrer les accueils physiques de manière exhaustive, les rapporteurs ont pu recueillir les témoignages d’agents de la DGFiP faisant état de files d’attente conséquentes et de quelques signalements d’incidents physiques dans les centres d’accueil.
 
@@ -1658,7 +1654,7 @@ RECOUVREMENT ET DÉGREVÉS ENTRE 2022 ET 2023 (*)
 
 i.  Il existe deux sortes de taxes relatives aux logements vacants
 
-● La taxe sur les logements vacants (TLV), instituée à l’article 232 du CGI, s’applique aux logements libres de toute occupation pendant au moins une année au 1er janvier de l’année d’imposition. Les logements vacants sont habitables (1) mais, contrairement aux résidences secondaires, ne sont pas meublés. Une occupation momentanée (inférieure à 91 jours consécutifs) ne remet pas en cause la vacance. La TLV n’est pas due en cas de vacance indépendante de la volonté du contribuable.
+- La taxe sur les logements vacants (TLV), instituée à l’article 232 du CGI, s’applique aux logements libres de toute occupation pendant au moins une année au 1er janvier de l’année d’imposition. Les logements vacants sont habitables (1) mais, contrairement aux résidences secondaires, ne sont pas meublés. Une occupation momentanée (inférieure à 91 jours consécutifs) ne remet pas en cause la vacance. La TLV n’est pas due en cas de vacance indépendante de la volonté du contribuable.
 
 La TLV est affectée au budget général de l’État. L’assiette est la valeur locative du logement. Le débiteur est le propriétaire, l’usufruitier, le preneur à bail à construction ou à réhabilitation ou l’emphytéote. La loi de finances pour 2023 (2) a modifié les taux de TLV qui s’élèvent à 17 % la première année d’imposition et à
 
@@ -1675,7 +1671,7 @@ La TLV est affectée au budget général de l’État. L’assiette est la valeu
 
 Ce périmètre correspond aux zones dites tendues pour l’accès au logement. L’urbanisation continue est appréciée sur la base des unités urbaines au sens de l’Insee. La loi de finances pour 2023 (2) a élargi ce zonage à d’autres communes, en particulier les communes touristiques « tendues », notamment sur les façades atlantiques et méditerranéennes, en Corse et dans les zones de montagne. Cet élargissement a été rendu effectif par le décret du 25 août 2023 (3) pour les impositions applicables à compter de 2024.
 
-● La taxe d’habitation sur les logements vacants (THLV), prévue par l’article 1407 bis du CGI, peut être instituée sur délibération du conseil municipal dans les communes où ne s’applique pas la TLV, c’est-à-dire celles « hors zonage ». Un même logement ne peut donc pas être imposé à la fois à la TLV et à la THLV. La vacance du logement est définie comme pour la TLV, à ceci près que la THLV ne s’applique qu’à compter de deux années de vacance (contre une pour la TLV).
+- La taxe d’habitation sur les logements vacants (THLV), prévue par l’article 1407 bis du CGI, peut être instituée sur délibération du conseil municipal dans les communes où ne s’applique pas la TLV, c’est-à-dire celles « hors zonage ». Un même logement ne peut donc pas être imposé à la fois à la TLV et à la THLV. La vacance du logement est définie comme pour la TLV, à ceci près que la THLV ne s’applique qu’à compter de deux années de vacance (contre une pour la TLV).
 
 À titre subsidiaire, un établissement public de coopération intercommunale (EPCI) peut aussi instituer la THLV sur le territoire de celles de ses communes membres qui n’ont pas déjà institué la taxe et qui ne relèvent pas de la TLV. Le taux applicable est celui de la TH de la commune ou celui de l’EPCI à fiscalité propre. Elle est perçue par la commune ou l’EPCI qui l’a instituée.
 
@@ -2134,7 +2130,7 @@ Le Foncier innovant est un projet qui permet de faciliter le contrôle de potent
 
 \1.  Le recours à l’intelligence artificielle pour détecter les constructions non assujetties
 
-● L’outil Foncier innovant fait appel à l’intelligence artificielle (IA) pour exploiter les données fournies par des prises de vues aériennes et ainsi détecter d’éventuels éléments non déclarés au titre de l’imposition du foncier bâti.
+- L’outil Foncier innovant fait appel à l’intelligence artificielle (IA) pour exploiter les données fournies par des prises de vues aériennes et ainsi détecter d’éventuels éléments non déclarés au titre de l’imposition du foncier bâti.
 
 Concrètement, des algorithmes extraient les contours des constructions des photographies prises par la flotte aérienne de l’Institut national de l’information géographique et forestière (IGN). En effet, cet établissement public est chargé de « réaliser et renouveler périodiquement la couverture en imagerie aérienne ou satellitaire de l’ensemble du territoire national » (1). À ce titre, l’IGN photographie, par avion, la totalité du pays à une résolution de 25 centimètres tous les trois ans (2).
 
@@ -2147,7 +2143,7 @@ Chaque discordance fait l’objet d’une vérification manuelle par un agent de
 
 En cas de non-déclaration avérée, le propriétaire est invité à régulariser sa situation, notamment par le biais de la plateforme GMBI, conduisant à la taxation de la construction détectée.
 
-● Pour la DGFiP, « ce projet constitue un axe de fiabilisation massive des bases foncières, dont le caractère industriel permet de l’appliquer de façon homogène sur l’ensemble du territoire, et de manière régulière et pérenne » (3).
+- Pour la DGFiP, « ce projet constitue un axe de fiabilisation massive des bases foncières, dont le caractère industriel permet de l’appliquer de façon homogène sur l’ensemble du territoire, et de manière régulière et pérenne » (3).
 
 Pour les organisations syndicales, le Foncier innovant pourrait induire une qualité moindre des travaux topographiques. Ils soulignent l’imprécision des reports au plan cadastral par l’IA et s’inquiètent de la transformation du rôle à venir des géomètres dont le travail pourrait désormais essentiellement consister à effectuer des vérifications sur ordinateur et aurait un impact négatif sur l’expertise qu’ils seraient susceptibles de fournir lors des commissions communales des impôts directs (CCID).
 
@@ -2155,9 +2151,7 @@ Pour les rapporteurs, le Foncier innovant permet aussi d’assurer l’égalité
 
 \2.  Des résultats satisfaisants mais qui demeurent modestes
 
-● Le Foncier innovant a d’abord fait l’objet d’une expérimentation à compter de l’automne 2021, dont l’objectif était la détection des piscines non
-
-(1) Décret n° 2011-1371 du 27 octobre 2011 relatif à l’Institut national de l’information géographique et forestière. (2) Ces prises de vues sont publiques et consultables sur le site internet www.geoportail.gouv.fr. (3) Réponses au questionnaire adressé à la DGFiP.
+- Le Foncier innovant a d’abord fait l’objet d’une expérimentation à compter de l’automne 2021, dont l’objectif était la détection des piscines non (1) Décret n° 2011-1371 du 27 octobre 2011 relatif à l’Institut national de l’information géographique et forestière. (2) Ces prises de vues sont publiques et consultables sur le site internet www.geoportail.gouv.fr. (3) Réponses au questionnaire adressé à la DGFiP.
 
 <!-- p. 81 -->
 <!-- entete-page: — 81 — -->
@@ -2185,7 +2179,7 @@ Concernant les départements et régions d’outre-mer (DROM), le recours au Fon
 
 prise en compte des difficultés techniques propres à ces territoires. En effet, la DGFiP évoquait « la spécificité de certains bâtis, notamment comme les toits bleus, induisant des cas particuliers que l’algorithme a dû apprendre à ne pas identifier comme des piscines » (1). D’après elle, ces problèmes ont été résolus et ont permis l’utilisation du Foncier innovant à partir de la fin de l’année 2024.
 
-● Enfin, le projet est en cours d’élargissement à l’ensemble des bâtis non déclarés ou incorrectement imposés et pas seulement aux bassins artificiels destinés à la baignade ou à la natation. Ce nouveau volet du projet aura ainsi pour objet d’améliorer la représentation du bâti au plan cadastral.
+- Enfin, le projet est en cours d’élargissement à l’ensemble des bâtis non déclarés ou incorrectement imposés et pas seulement aux bassins artificiels destinés à la baignade ou à la natation. Ce nouveau volet du projet aura ainsi pour objet d’améliorer la représentation du bâti au plan cadastral.
 
 D’après la DGFiP, un tiers des départements a fait l’objet de nouveaux travaux dans le cadre de ce projet depuis 2024 :
 
@@ -2216,7 +2210,7 @@ En effet, la mise à jour du cadastre grâce aux techniques éprouvées dans la 
 
 \1.  Le recours à l’intelligence artificielle doit compléter et faciliter le travail des agents publics
 
-● Les rapporteurs considèrent que le recours à l’IA pour assurer l’équité fiscale et fiabiliser les bases cadastrales est une avancée importante pour l’administration fiscale. Néanmoins, ils rappellent que cette technologie novatrice ne saurait complètement remplacer le travail des agents des finances publiques et, plus particulièrement, des géomètres du cadastre.
+- Les rapporteurs considèrent que le recours à l’IA pour assurer l’équité fiscale et fiabiliser les bases cadastrales est une avancée importante pour l’administration fiscale. Néanmoins, ils rappellent que cette technologie novatrice ne saurait complètement remplacer le travail des agents des finances publiques et, plus particulièrement, des géomètres du cadastre.
 
 Comme expliqué précédemment, une intervention humaine demeure en effet indispensable pour déceler une construction imposable non déclarée. Toute surface rectangulaire bleue ou verte vue du ciel ne s’avère pas nécessairement être une piscine privée. C’est d’ailleurs la raison pour laquelle la DGFiP avait préféré retarder le recours au Foncier innovant en outre-mer (cf. supra).
 
@@ -2233,15 +2227,15 @@ Au regard de la propension importante de l’algorithme à relever des élément
 
 en se consacrant à des tâches à plus grande valeur ajoutée ». C’est également l’analyse de France Urbaine qui considère que « l’appréciation de ce dispositif ne doit pas se faire “dans l’absolu” mais au regard de ce que la mise en œuvre de moyens budgétaires identiques aurait permis par la voie traditionnelle de contrôles “physiques” ». Les rapporteurs sont également de cet avis.
 
-● Au-delà de la question de la finesse de la détection du Foncier innovant, il ressort des auditions menées par les rapporteurs que la campagne de contrôle des piscines non déclarées se heurte à des enjeux de définition. Comme indiqué précédemment, le CGI, en son annexe III, se borne à considérer les « piscines privées » comme des « éléments de pur agrément » (au même titre que les terrains de jeu) appartenant à la catégorie des « dépendances bâties et éléments bâtis formant dépendances » qui entrent, à ce titre, dans la détermination de la valeur locative cadastrale. Le caractère bâti d’un tel bassin artificiel est avéré dès lors qu’il est fixé au sol et qu’il n’est pas possible de le déplacer sans le démolir d’après les informations publiées par l’administration fiscale (1). Ainsi, la nature des matériaux ayant servi à la construction n’est pas déterminante en elle-même, ni le fait que le bassin soit rempli d’eau.
+- Au-delà de la question de la finesse de la détection du Foncier innovant, il ressort des auditions menées par les rapporteurs que la campagne de contrôle des piscines non déclarées se heurte à des enjeux de définition. Comme indiqué précédemment, le CGI, en son annexe III, se borne à considérer les « piscines privées » comme des « éléments de pur agrément » (au même titre que les terrains de jeu) appartenant à la catégorie des « dépendances bâties et éléments bâtis formant dépendances » qui entrent, à ce titre, dans la détermination de la valeur locative cadastrale. Le caractère bâti d’un tel bassin artificiel est avéré dès lors qu’il est fixé au sol et qu’il n’est pas possible de le déplacer sans le démolir d’après les informations publiées par l’administration fiscale (1). Ainsi, la nature des matériaux ayant servi à la construction n’est pas déterminante en elle-même, ni le fait que le bassin soit rempli d’eau.
 
 Les rapporteurs notent que ces subtilités impliquent que le travail des agents ne se limite pas à une vérification visuelle des détections de l’algorithme. En effet, des échanges contradictoires avec le propriétaire s’avèrent souvent nécessaires pour définir le caractère imposable ou non d’une piscine.
 
-● Par ailleurs, les rapporteurs considèrent que la bonne foi d’un certain nombre de contribuables ne doit pas être négligée, dans la mesure où ils peuvent être mal informés au moment de la construction, voire victimes de pratiques commerciales trompeuses par lesquelles un constructeur assure que la piscine ne sera pas imposable.
+- Par ailleurs, les rapporteurs considèrent que la bonne foi d’un certain nombre de contribuables ne doit pas être négligée, dans la mesure où ils peuvent être mal informés au moment de la construction, voire victimes de pratiques commerciales trompeuses par lesquelles un constructeur assure que la piscine ne sera pas imposable.
 
 Proposition n° 16 – Instaurer une obligation pour les professionnels de la piscine d’informer leurs clients de l’incidence fiscale des installations qu’ils proposent.
 
-● De manière générale, les rapporteurs considèrent qu’il est encore trop tôt pour dresser un bilan du Foncier innovant dans la mesure où la détection des piscines non déclarées ne constitue que la première phase du dispositif et que celle-ci n’a que récemment été mise en œuvre sur le territoire métropolitain.
+- De manière générale, les rapporteurs considèrent qu’il est encore trop tôt pour dresser un bilan du Foncier innovant dans la mesure où la détection des piscines non déclarées ne constitue que la première phase du dispositif et que celle-ci n’a que récemment été mise en œuvre sur le territoire métropolitain.
 
 Comme indiqué supra, les autres objectifs du projet, notamment la détection de l’ensemble des bâtiments non déclarés et la mise à jour du cadastre n’ont commencé à être poursuivis en 2024 que pour une première série d’une trentaine de départements ; un autre tiers des départements est concerné par cette deuxième phase du dispositif en 2025 tandis que la dernière série sera couverte en 2026.
 
@@ -2378,7 +2372,7 @@ L’article 111 de la loi de finances pour 2025 (2) a par ailleurs élargi le ch
 
 Cette taxe est composée de plusieurs parts (3).
 
-# ● Une part communale ou intercommunale, instituée :
+- Une part communale ou intercommunale, instituée :
 
 (1) Il existe également, pour les locaux situés en Île-de-France, une taxe sur la création de locaux à usage de bureaux, de locaux commerciaux et de locaux de stockage (TCBCS) considérée comme une taxe d’urbanisme mais non traitée dans cette section car n’étant pas liquidée par la DGFiP. (2) Article 111 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025. (3) Article 1635 quater A du CGI.
 
@@ -2389,7 +2383,7 @@ Cette taxe est composée de plusieurs parts (3).
 
 - par délibération du conseil municipal – ou de l’organe délibérant de l’EPCI compétent en matière de PLU – dans les autres communes.
 
-● Une part départementale, instituée par délibération du conseil départemental.
+- Une part départementale, instituée par délibération du conseil départemental.
 
 Si toutes les parts de la taxe d’aménagement sont affectées au financement des actions et opérations d’urbanisme visant à atteindre des objectifs urbanistiques en accord avec le respect des objectifs du développement durable (ODD) (1), la part départementale de cette taxe est plus particulièrement affectée à deux postes de dépense (2) :
 
@@ -2397,7 +2391,7 @@ Si toutes les parts de la taxe d’aménagement sont affectées au financement d
 
 - les dépenses des conseils d’architecture, d’urbanisme et de l’environnement.
 
-● Une part régionale (pour la seule région Île-de-France), instituée par délibération du conseil régional.
+- Une part régionale (pour la seule région Île-de-France), instituée par délibération du conseil régional.
 
 Cette part est instituée en vue de financer des équipements collectifs, principalement des infrastructures de transport, rendus nécessaires par l'urbanisation.
 
@@ -2581,9 +2575,7 @@ En outre, la RAP n’est pas due pour les aménagements situés, en tout ou part
 
 Le fait générateur de cette redevance est :
 
-- pour la composante « logement » de la RAP, le même que celui de la taxe d’aménagement, c’est-à-dire la délivrance de l’autorisation de construire ou d’aménager, la délivrance du permis modificatif, la naissance d’une autorisation tacite de construire ou d’aménager, la décision de non-opposition à une déclaration préalable ou, en cas de construction sans autorisation ou en infraction aux
-
-(1) Loi n° 2001-44 du 17 janvier 2001 relative à l’archéologie préventive. (2) Article 235 ter ZG du CGI. (3) Article L. 524-2 du code du patrimoine. (4) Il s’agit des constructions et aménagements mentionnés aux 1° à 4° et 8° à 11° du I de l'article 1635 quater D du CGI. (5) Article L. 524-3 du code du patrimoine. (6) Article L. 524-6 du code du patrimoine.
+- pour la composante « logement » de la RAP, le même que celui de la taxe d’aménagement, c’est-à-dire la délivrance de l’autorisation de construire ou d’aménager, la délivrance du permis modificatif, la naissance d’une autorisation tacite de construire ou d’aménager, la décision de non-opposition à une déclaration préalable ou, en cas de construction sans autorisation ou en infraction aux (1) Loi n° 2001-44 du 17 janvier 2001 relative à l’archéologie préventive. (2) Article 235 ter ZG du CGI. (3) Article L. 524-2 du code du patrimoine. (4) Il s’agit des constructions et aménagements mentionnés aux 1° à 4° et 8° à 11° du I de l'article 1635 quater D du CGI. (5) Article L. 524-3 du code du patrimoine. (6) Article L. 524-6 du code du patrimoine.
 
 <!-- p. 97 -->
 <!-- entete-page: — 97 — -->
@@ -2602,9 +2594,9 @@ Pour les travaux correspondant à la composante « logement » de la RAP, la red
 
 - pour les aménagements réalisés dans le domaine public maritime en pleine mer, le tarif est fixé à 0,10 euro par mètre carré, sur l’assiette suivante :
 
-● pour les installations de production et de transport d’énergie, la surface constituée d’une bande de 100 mètres de part et d’autre des câbles ou canalisations de transport d’énergie multipliée par la longueur des câbles ou canalisations ;
+- pour les installations de production et de transport d’énergie, la surface constituée d’une bande de 100 mètres de part et d’autre des câbles ou canalisations de transport d’énergie multipliée par la longueur des câbles ou canalisations ;
 
-● pour les autres types de travaux, dont les travaux d’extraction de matériaux, la surface au sol des travaux nécessaires à la réalisation de l’exploitation autorisée.
+- pour les autres types de travaux, dont les travaux d’extraction de matériaux, la surface au sol des travaux nécessaires à la réalisation de l’exploitation autorisée.
 
 # c. Liquidation et paiement
 
@@ -2656,7 +2648,7 @@ Si ce schéma de transfert répond à une logique pertinente à laquelle souscri
 
 Le transfert de la liquidation de la taxe d’aménagement et de la composante « logement » de la RAP à la DGFiP a été entrepris pour répondre aux difficultés posées par l’organisation antérieure. L’évaluation préalable de la loi de finances pour 2021 en soulignait les principaux écueils.
 
-● Tout d’abord, le faible degré d’automatisation et de dématérialisation du processus de liquidation entraînait d’importants retards dans la gestion des dossiers et mobilisait des effectifs croissants.
+- Tout d’abord, le faible degré d’automatisation et de dématérialisation du processus de liquidation entraînait d’importants retards dans la gestion des dossiers et mobilisait des effectifs croissants.
 
 L’évaluation préalable rapporte que le système d’information utilisé par les DDTM, ADS 2007, présentait des défauts techniques provoquant des coûts supplémentaires. En outre, le processus de récupération des informations relatives aux redevables et aux paramètres de taxation était hétérogène selon les régions.
 
@@ -2664,11 +2656,11 @@ Selon la mission menée entre octobre 2019 et mars 2020 par le Conseil général
 
 Ces difficultés ont également entraîné une hausse des effectifs consacrés à ces tâches au sein des DDTM (2). Ceux-ci ont crû de 11,5 % entre 2016 et 2020, passant de 564,3 équivalents temps plein à 629,1. Malgré ces hausses, les retards accumulés sont demeurés importants : en décembre 2019, plus de 67 500 dossiers étaient en instance au titre de l’année 2019, soit près de 15 % du flux annuel, et 97 779 dossiers étaient en instance de plus d’un an.
 
-● En outre, les relations entre l’administration et le redevable se caractérisaient par une certaine lourdeur et une indéniable complexité.
+- En outre, les relations entre l’administration et le redevable se caractérisaient par une certaine lourdeur et une indéniable complexité.
 
 De fait, l’omniprésence du circuit papier et la multiplicité des interlocuteurs – la liquidation et le recouvrement étant assurés par des services différents – contribuaient à complexifier les interactions entre le redevable et l’administration.
 
-● Enfin, la singularité des modalités de perception de la taxe d’aménagement contribuait à alourdir le processus de liquidation.
+- Enfin, la singularité des modalités de perception de la taxe d’aménagement contribuait à alourdir le processus de liquidation.
 
 (1) Conditions de mise en œuvre du transfert de la liquidation de la taxe d’aménagement à la Direction générale des Finances publiques, IGF et CGEDD, mars 2020. (2) En Île-de-France, c’est la direction régionale et interdépartementale de l’équipement et de l’aménagement
 
@@ -2800,19 +2792,19 @@ ii.  Les nombreuses limites techniques des applications de gestion qui affectent
 
 La plupart des usagers des nouvelles applications mises en place rencontrés par les rapporteurs ont fait état des limites techniques de ces outils.
 
-● À cet égard, l’automatisation permise par certaines applications est encore circonscrite à des actions basiques, ce qui limite les gains d’efficacité qu’elles apportent. Ainsi, le module Gestion TU conçu pour automatiser la gestion et la liquidation des taxes d’urbanisme requiert l’intervention d’agents pour certains dossiers complexes ou nécessitant une expertise particulière.
+- À cet égard, l’automatisation permise par certaines applications est encore circonscrite à des actions basiques, ce qui limite les gains d’efficacité qu’elles apportent. Ainsi, le module Gestion TU conçu pour automatiser la gestion et la liquidation des taxes d’urbanisme requiert l’intervention d’agents pour certains dossiers complexes ou nécessitant une expertise particulière.
 
-● Certaines situations particulières ne peuvent par ailleurs pas être traitées par les outils existants. L’association France Urbaine soulignait par exemple au cours de son audition l’impossibilité de gérer directement les constructions en copropriété dans Surf.
+- Certaines situations particulières ne peuvent par ailleurs pas être traitées par les outils existants. L’association France Urbaine soulignait par exemple au cours de son audition l’impossibilité de gérer directement les constructions en copropriété dans Surf.
 
-● Surf est particulièrement mis en cause par les organisations syndicales de la DGFiP qui estiment que l’outil préexistant, Lascot, assurait un suivi efficace des opérations de construction et remplissait son rôle de relance, de contrôle et de liaison avec les géomètres. À l’inverse, Surf ne semble pas pouvoir permettre de faire des extractions et des recherches multicritères pourtant essentielles à la vérification des autorisations d’urbanisme.
+- Surf est particulièrement mis en cause par les organisations syndicales de la DGFiP qui estiment que l’outil préexistant, Lascot, assurait un suivi efficace des opérations de construction et remplissait son rôle de relance, de contrôle et de liaison avec les géomètres. À l’inverse, Surf ne semble pas pouvoir permettre de faire des extractions et des recherches multicritères pourtant essentielles à la vérification des autorisations d’urbanisme.
 
 Le caractère complètement automatisé des relances des propriétaires réalisées par Surf empêche un contrôle manuel des informations fournies par les propriétaires et laisse perdurer des erreurs qui passent inaperçues.
 
-● De nombreuses d’anomalies émaillent par ailleurs les données transférées par le MTE une fois intégrées à GesLoc. La DGFiP estime ainsi qu’environ 10 % des autorisations d’urbanisme (soit près de 300 000) présentent des anomalies.
+- De nombreuses d’anomalies émaillent par ailleurs les données transférées par le MTE une fois intégrées à GesLoc. La DGFiP estime ainsi qu’environ 10 % des autorisations d’urbanisme (soit près de 300 000) présentent des anomalies.
 
 L’organisation syndicale Solidaires Finances publiques estime quant à elle que les données transférées de la base statistique Sitadel (comportant les informations relatives aux autorisations d’urbanisme renseignées par les collectivités) vers les applications de la DGFiP seraient perdues dans une proportion « significative », que l’organisation estime dans une fourchette de 30 % à 60 % selon les communes.
 
-● Le module de GMBI dédié à la liquidation automatique des grands projets urbanistiques (supérieurs à 5 000 m²) n’a toujours pas été mis en place par la DGFiP qui estime qu’il devrait être opérationnel à compter de juillet 2025. Dans l’attente de ce développement informatique, les agents doivent traiter
+- Le module de GMBI dédié à la liquidation automatique des grands projets urbanistiques (supérieurs à 5 000 m²) n’a toujours pas été mis en place par la DGFiP qui estime qu’il devrait être opérationnel à compter de juillet 2025. Dans l’attente de ce développement informatique, les agents doivent traiter
 
 <!-- p. 106 -->
 <!-- entete-page: — 106 — -->

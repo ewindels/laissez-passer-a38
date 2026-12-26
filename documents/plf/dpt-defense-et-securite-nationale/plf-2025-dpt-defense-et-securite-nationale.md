@@ -121,7 +121,7 @@ Cette stratégie oriente la mise en œuvre de la politique transverse de « Déf
 
 #### Ce document vise deux objectifs :
 
-#### • présenter un panorama de l’organisation et des moyens consacrés par l’État à la défense et à la sécurité nationale ;
+- présenter un panorama de l’organisation et des moyens consacrés par l’État à la défense et à la sécurité nationale ;
 
 - décrire les grands axes de la politique transversale de défense et de sécurité nationale et les décliner selon une gamme d’objectifs auxquels peuvent se rattacher des indicateurs de performance des programmes concernés.
 

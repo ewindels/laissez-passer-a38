@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2016 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2016 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -722,11 +728,17 @@ Source des données : Audit externe, Agence France Trésor
 
 Nombre d’incidents ou infractions au cadre général d’activité Ce sous-indicateur permet un suivi qualitatif et quantitatif des différents incidents classés selon les trois catégories suivantes :
 
-– non-respect des règles d’habilitation et de délégation ; – dépassement des limites de risques ; – non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
+- non-respect des règles d’habilitation et de délégation ;
+- dépassement des limites de risques ;
+- non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
 
 Notation externe du contrôle interne Cette notation repose sur un regard extérieur et professionnel, celui des auditeurs réalisant chaque année l’audit des opérations de l’agence. Elle vise à vérifier l’adéquation des procédures aux activités de l’agence et aux risques associés en prenant comme référence les dispositions réglementaires en vigueur dans les établissements financiers. Elle porte sur les domaines suivants :
 
-– système de contrôle des opérations et des procédures internes ; – organisation comptable et traitement de l’information ; – système de mesure des risques et des résultats ; – système de surveillance et de maîtrise des risques ; – système de documentation et d’information.
+- système de contrôle des opérations et des procédures internes ;
+- organisation comptable et traitement de l’information ;
+- système de mesure des risques et des résultats ;
+- système de surveillance et de maîtrise des risques ;
+- système de documentation et d’information.
 
 Cette évaluation est retranscrite par une note allant de 1 à 4 :
 
@@ -1050,11 +1062,11 @@ Conformément à l’article 28 de la loi organique n° 2001-692 relative aux lo
 
 En ce qui concerne la charge de la dette, ces deux comptabilités aboutissent à des résultats différents. Les écarts entre les deux approches tiennent :
 
-– au traitement différent des intérêts : la comptabilité budgétaire repose sur des paiements ponctuels (versement des intérêts à chaque date anniversaire du titre obligataire, par exemple). La comptabilité générale enregistre les charges en continu et étale les versements ponctuels d’intérêt sur toute la période pendant laquelle ils ont couru ;
+- au traitement différent des intérêts : la comptabilité budgétaire repose sur des paiements ponctuels (versement des intérêts à chaque date anniversaire du titre obligataire, par exemple). La comptabilité générale enregistre les charges en continu et étale les versements ponctuels d’intérêt sur toute la période pendant laquelle ils ont couru ;
 
-– au retraitement des primes et décotes à l’émission : les primes et décotes sont ignorées dans le calcul de la charge budgétaire (conformément à l’article 25 de la loi organique n°2001-692 relative aux lois de finances, les primes et décotes sont considérées comme des ressources et charges de trésorerie). Les primes et décotes font l’objet en comptabilité générale d’un étalement sur la durée de vie des titres venant, selon le cas, alléger ou alourdir les charges faciales. Ainsi, pour un titre portant 3 % d’intérêt facial et émis au taux actuariel de 1 %, la charge budgétaire annuelle sera de 3 % alors que la charge en droits constatés sera in fine de 1 %, correspondant à 3 % de charge faciale moins 2 % d’allégement lié à la prime d’émission ;
+- au retraitement des primes et décotes à l’émission : les primes et décotes sont ignorées dans le calcul de la charge budgétaire (conformément à l’article 25 de la loi organique n°2001-692 relative aux lois de finances, les primes et décotes sont considérées comme des ressources et charges de trésorerie). Les primes et décotes font l’objet en comptabilité générale d’un étalement sur la durée de vie des titres venant, selon le cas, alléger ou alourdir les charges faciales. Ainsi, pour un titre portant 3 % d’intérêt facial et émis au taux actuariel de 1 %, la charge budgétaire annuelle sera de 3 % alors que la charge en droits constatés sera in fine de 1 %, correspondant à 3 % de charge faciale moins 2 % d’allégement lié à la prime d’émission ;
 
-– à des références différentes pour le calcul des provisions pour charge d’indexation du capital des titres indexés : en comptabilité budgétaire, sont retenues les références d’inflation aux dates de paiement de coupon, soit essentiellement le 25 juillet. En comptabilité générale, sont retenues les références d’inflation en fin d’exercice, soit le 31 décembre (les références au 25 juillet et au 31 décembre correspondent, à peu de choses près, aux glissements annuels des indices de prix de mai et d’octobre).
+- à des références différentes pour le calcul des provisions pour charge d’indexation du capital des titres indexés : en comptabilité budgétaire, sont retenues les références d’inflation aux dates de paiement de coupon, soit essentiellement le 25 juillet. En comptabilité générale, sont retenues les références d’inflation en fin d’exercice, soit le 31 décembre (les références au 25 juillet et au 31 décembre correspondent, à peu de choses près, aux glissements annuels des indices de prix de mai et d’octobre).
 
 Le calcul des déficits publics en comptabilité nationale, ou comptabilité maastrichtienne, retient pour la charge de la dette le chiffrage établi conformément à la comptabilité générale.
 
@@ -1113,9 +1125,9 @@ Les crédits évaluatifs alloués au programme 117 « Charge de la dette et tré
 
 Les révisions ont porté essentiellement sur la dette négociable, pour tenir compte notamment :
 
-– d’une inflation plus forte qu’anticipé : en LFI, l’estimation de charge d’indexation du capital des titres indexés reposait sur un rythme d’augmentation des prix de +0,8 % en France et de +1,0 % en zone euro ; en moyenne annuelle, les indices ont finalement augmenté de +1,0 % pour la France et de +1,5 % pour la zone euro, entraînant une charge budgétaire de 2,3 Md€, au lieu de 1,6 Md€ anticipé ;
+- d’une inflation plus forte qu’anticipé : en LFI, l’estimation de charge d’indexation du capital des titres indexés reposait sur un rythme d’augmentation des prix de +0,8 % en France et de +1,0 % en zone euro ; en moyenne annuelle, les indices ont finalement augmenté de +1,0 % pour la France et de +1,5 % pour la zone euro, entraînant une charge budgétaire de 2,3 Md€, au lieu de 1,6 Md€ anticipé ;
 
-– du maintien à un niveau très bas des taux d’intérêt à court terme : la LFI était bâtie sur une hypothèse de relèvement progressif des taux courts, le taux à 3 mois se redressant de -0,40 % fin 2016 à -0,10 % fin 2017. Or en 2017 les taux des BTF se sont maintenus à très bas niveau (taux à l’émission de -0,62 % en moyenne sur 2017 après -0,53 % en 2016). Ceci se traduit par un allègement de la charge de 0,4 Md€ par rapport à la LFI, du fait des BTF. Par ailleurs, du fait de la stabilisation des taux courts, la dépense nette résultant des placements de trésorerie a été plus élevée que prévu, à hauteur de +0,1 Md€.
+- du maintien à un niveau très bas des taux d’intérêt à court terme : la LFI était bâtie sur une hypothèse de relèvement progressif des taux courts, le taux à 3 mois se redressant de -0,40 % fin 2016 à -0,10 % fin 2017. Or en 2017 les taux des BTF se sont maintenus à très bas niveau (taux à l’émission de -0,62 % en moyenne sur 2017 après -0,53 % en 2016). Ceci se traduit par un allègement de la charge de 0,4 Md€ par rapport à la LFI, du fait des BTF. Par ailleurs, du fait de la stabilisation des taux courts, la dépense nette résultant des placements de trésorerie a été plus élevée que prévu, à hauteur de +0,1 Md€.
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
@@ -1195,7 +1207,7 @@ Au total, la charge de la dette négociable au sens strict (OAT et BTF) a augmen
 <!-- p. 40 -->
 <!-- entete-page: 40 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-– une variation de -0,3 Md€ de la charge sur les émissions de l’année.
+- une variation de -0,3 Md€ de la charge sur les émissions de l’année.
 
 Charge de la dette négociable (OAT et BTF) évolution d’une année à l’autre et décomposition ( Md€)
 

@@ -1842,16 +1842,16 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 Le programme comprend 91 064 ETPT : — L’action n° 01 « Fiscalité des grandes entreprises » comporte 1 314 ETPT qui correspondent à 1,44 % de l’ensemble des ETPT du programme. — L’action n° 02 « Fiscalité des PME » comporte 18 255 ETPT qui correspondent à 20,05 % de l’ensemble des ETPT du programme.
 
-— L’action n° 03 « Fiscalité des particuliers et fiscalité directe locale » comporte 27 490 ETPT qui correspondent à 30,19 % de l’ensemble des ETPT du programme. — L’action n° 05 « Gestion financière de l’État hors fiscalité » comporte 13 092 ETPT qui correspondent à 14,38 % de l’ensemble des ETPT du programme. — L’action n° 06 « Gestion des pensions » comporte 1 086 ETPT qui correspondent à 1,19 % de l’ensemble des ETPT du programme.
+- L’action n° 03 « Fiscalité des particuliers et fiscalité directe locale » comporte 27 490 ETPT qui correspondent à 30,19 % de l’ensemble des ETPT du programme. — L’action n° 05 « Gestion financière de l’État hors fiscalité » comporte 13 092 ETPT qui correspondent à 14,38 % de l’ensemble des ETPT du programme. — L’action n° 06 « Gestion des pensions » comporte 1 086 ETPT qui correspondent à 1,19 % de l’ensemble des ETPT du programme.
 
-— L’action n° 07 « Gestion financière du secteur public local hors fiscalité » comporte 17 235 ETPT qui correspondent à 18,93 % de l’ensemble des ETPT du programme.
+- L’action n° 07 « Gestion financière du secteur public local hors fiscalité » comporte 17 235 ETPT qui correspondent à 18,93 % de l’ensemble des ETPT du programme.
 
 <!-- p. 52 -->
 <!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
-— L’action n° 08 « Gestion des fonds déposés » comporte 781 ETPT qui correspondent à 0,86 % de l’ensemble des ETPT du programme.
+- L’action n° 08 « Gestion des fonds déposés » comporte 781 ETPT qui correspondent à 0,86 % de l’ensemble des ETPT du programme.
 
-— L’action n° 09 « Soutien » comporte 11 612 ETPT qui correspondent à 12,75 % de l’ensemble des ETPT du programme.
+- L’action n° 09 « Soutien » comporte 11 612 ETPT qui correspondent à 12,75 % de l’ensemble des ETPT du programme.
 
 - L’action n° 10 « Élaboration de la législation fiscale » comporte 199 ETPT qui correspondent à 0,21 % de l’ensemble des ETPT du programme.
 
@@ -1875,18 +1875,21 @@ Unités de mesure : Les unités de gestionnaires sont exprimées en ETP : l’é
 
 ##### Descriptifs des grandes catégories d’effectifs de gestionnaires :
 
-— Effectifs administrant et gérant : gestion des carrières administratives, actes de pré-liquidation de la paye, gestion des positions, gestion du temps de travail et des congés, gestion de l’indemnitaire et de la NBI, gestion des frais de mission, gestion des recrutements, organisation des élections professionnelles et gestion des droits syndicaux, constitution et réunion des commissions administratives paritaires et des comités techniques paritaires ; — Effectifs organisant la formation : organisation de la formation continue, organisation de la formation initiale, préparation des reclassements et des reconversions hors du ministère ou de la fonction publique ;
+- Effectifs administrant et gérant : gestion des carrières administratives, actes de pré-liquidation de la paye, gestion des positions, gestion du temps de travail et des congés, gestion de l’indemnitaire et de la NBI, gestion des frais de mission, gestion des recrutements, organisation des élections professionnelles et gestion des droits syndicaux, constitution et réunion des commissions administratives paritaires et des comités techniques paritaires ;
+- Effectifs organisant la formation : organisation de la formation continue, organisation de la formation initiale, préparation des reclassements et des reconversions hors du ministère ou de la fonction publique ;
 
 <!-- p. 53 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
-— Effectifs consacrés aux conditions de travail : gestion de l’action sociale, insertion et gestion des travailleurs handicapés, organisation de l’hygiène et de la sécurité, gestion de la médecine de prévention ;
+- Effectifs consacrés aux conditions de travail : gestion de l’action sociale, insertion et gestion des travailleurs handicapés, organisation de l’hygiène et de la sécurité, gestion de la médecine de prévention ;
 
-— Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d’emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins et prévision des évolutions quantitatives et qualitatives, détermination des emplois type, anticipation des recrutements et des formations, conseil individuel des agents, élaboration des parcours professionnels.
+- Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d’emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins et prévision des évolutions quantitatives et qualitatives, détermination des emplois type, anticipation des recrutements et des formations, conseil individuel des agents, élaboration des parcours professionnels.
 
 Périmètre retenu pour les effectifs gérés : Le périmètre retenu intègre :
 
-— les agents en position d’activité et imputés sur le plafond d’emplois des ministères (dont agents en réorientation professionnelle, Berkani de droit privé et de droit public) ; — les contractuels ; — les agents des ministères financiers faisant l’objet d’une gestion partagée, et imputés sur le PAE des ministères :
+- les agents en position d’activité et imputés sur le plafond d’emplois des ministères (dont agents en réorientation professionnelle, Berkani de droit privé et de droit public) ;
+- les contractuels ;
+- les agents des ministères financiers faisant l’objet d’une gestion partagée, et imputés sur le PAE des ministères :
 
 - agents MAD sortants ;
 
@@ -2574,11 +2577,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 558 734 805 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5330,11 +5329,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 195 916 645 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7463,13 +7458,9 @@ La rubrique « GVT solde » s’élève à 5,86 M€, soit une économie de 0,39
 
 La rubrique « rebasage des dépenses au profil atypique » (hors GIPA) s’élève à 10,49 M€, soit une baisse de 13,77 M€ par rapport à la LFI qui résulte principalement des éléments suivants :
 
-- 6,5 M€ au titre de la monétisation des jours du compte épargne-temps (CET). Cet écart s’explique par
+- 6,5 M€ au titre de la monétisation des jours du compte épargne-temps (CET). Cet écart s’explique par les modalités dérogatoires appliquées aux agents mobilisés dans le cadre des Jeux Olympiques qui offrent la possibilité d’épargner davantage de jours de congés sur le compte épargne-temps, entraînant un moindre recours aux options de rachat de jours de CET ;
 
-les modalités dérogatoires appliquées aux agents mobilisés dans le cadre des Jeux Olympiques qui offrent la possibilité d’épargner davantage de jours de congés sur le compte épargne-temps, entraînant un moindre recours aux options de rachat de jours de CET ;
-
-- 2,2 M€ au titre des mesures de restructuration et ruptures conventionnelle, la prévision ayant été
-
-supérieure à l’exécution effective ;
+- 2,2 M€ au titre des mesures de restructuration et ruptures conventionnelle, la prévision ayant été supérieure à l’exécution effective ;
 
 - 0,20 M€ au titre de l’indemnité de télétravail ;
 
@@ -7480,9 +7471,7 @@ La rubrique « autres variations des dépenses de personnel » s’élève à 1,
 <!-- p. 190 -->
 <!-- entete-page: 190 PLRG – RAP – Budget général / Budget annexe -->
 
-- -1,10 M€ au titre de la mesure de la fonction publique visant à n’indemniser qu’à hauteur de 90 % les
-
-jours de congés maladie ordinaire (CMO) jusqu’à 3 mois ;
+- -1,10 M€ au titre de la mesure de la fonction publique visant à n’indemniser qu’à hauteur de 90 % les jours de congés maladie ordinaire (CMO) jusqu’à 3 mois ;
 
 - -0,52 M€ au titre de la réserve opérationnelle dont la mise en œuvre est décalée en raison des délais de mise en œuvre réglementaire et d’opérationnalisation du dispositif.
 
@@ -7668,11 +7657,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 232 644 262 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

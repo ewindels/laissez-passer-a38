@@ -2477,9 +2477,7 @@ La mise en œuvre de la stratégie nationale pour la biodiversité et l’adopti
 
 ## OBJECTIF 2 : Renforcer l’implication des acteurs dans les programmes nationaux ou locaux améliorant la qualité de l’eau
 
-- INDICATEUR 2.1 : Pourcentage de territoire couvert par les schémas d’aménagement et de gestion des eaux
-
-(SAGE) approuvés et délai moyen d’approbation
+- INDICATEUR 2.1 : Pourcentage de territoire couvert par les schémas d’aménagement et de gestion des eaux (SAGE) approuvés et délai moyen d’approbation
 
 ## OBJECTIF 3 : Améliorer l’efficacité scientifique et l’efficience du réseau des espaces protégés au titre de la nature et des paysages
 

@@ -2552,11 +2552,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 796 248 994 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2981,7 +2977,7 @@ La sous-action « Gestion des moyens » concerne les activités centrées sur 
 <!-- p. 80 -->
 <!-- entete-page: 80 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### ♦ DEPENSES DE FONCTIONNEMENT
+### DEPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement (titre 3) de la police nationale regroupent le fonctionnement courant des services, l’entretien des moyens mobiles, les équipements des fonctionnaires de police, la modernisation technologique et des systèmes d’information, les dépenses immobilières ainsi que les dépenses d’action sociale et les subventions.
 
@@ -3192,7 +3188,7 @@ En 2019, la subvention à la fédération sportive de la police nationale (FSPN)
 
 Les subventions sont allouées au titre des charges de service public à l’école nationale de la police nationale (ENSP) pour un montant total de 24,05 M€ en AE et CP, ainsi qu’à l’institut national de la police scientifique (INPS) pour un montant total de 8,43 M€ en AE et CP.
 
-### ♦DÉPENSES D’INVESTISSEMENT
+### DÉPENSES D’INVESTISSEMENT
 
 En 2019, les dépenses d’investissement du programme « Police nationale » s’élèvent au total à 267,24 M€ en AE et 219,81 M€ en CP contre 230,59 M€ en AE et 205,85 M€ en CP en 2018, soit une augmentation de 36,65 M€ en AE (répartie sur l’ensemble des dépenses) et une baisse de 13,96 M€ en CP (sur les moyens mobiles). Ces crédits sont destinés à financer les dépenses d’informatique, d’immobilier, de moyens mobiles et d’équipements.
 
@@ -3260,7 +3256,7 @@ Le solde des dépenses (0,14 M€ en AE et 0,07 M€) correspond à des erreur
 
 En outre, des dépenses de fonctionnement courant ont été exécutées à tort en titre 5 pour un montant de 0,48  M€ en AE et 0,79 M€ en CP.
 
-### ♦DÉPENSES D’INTERVENTION
+### DÉPENSES D’INTERVENTION
 
 Les dépenses d’intervention ont été exécutées à hauteur de 41,07 M€ en AE et 37,06 M€ en CP.
 
@@ -3287,7 +3283,7 @@ Par ailleurs, un montant de 4,41 M€ en AE et 3,61 m€ en CP, destinés aux 
 <!-- p. 88 -->
 <!-- entete-page: 88 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### ♦DÉPENSES D’OPÉRATIONS FINANCIÈRES
+### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 Les dépenses d’opérations financières exécutées à hauteur de 8,14 M€ en AE et 7,52 M€ en CP comprennent :
 
@@ -6175,11 +6171,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 1 242 313 265 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7353,11 +7345,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 2 227 536 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8137,7 +8125,7 @@ Commentaires techniques
 
 Pourcentage des incendies ne dépassant pas 5 hectares  :
 
-- – Numérateur : nombre d’incendies parcourant moins de 5 ha en été dans les départements méditerranéens ;
+- Numérateur : nombre d’incendies parcourant moins de 5 ha en été dans les départements méditerranéens ;
 
 - Dénominateur : nombre d’incendies recensés en été dans les départements méditerranéens.
 
@@ -9381,11 +9369,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 307 762 054 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

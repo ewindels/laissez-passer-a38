@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1170,9 +1176,9 @@ Depuis quelques années, la valorisation de la recherche et le transfert de tech
 
 Les autorisations d’engagement (AE) correspondant au PIA 3 ouvertes en 2017, et reportées en 2018 à hauteur de 2,12 Md€ en raison de l’adoption tardive des conventions ont été intégralement consommées. Le montant de 227 M€ de crédits de paiement (CP) prévu en loi de finances pour 2018 a été consommé conformément à la prévision initiale et intégralement versé aux quatre opérateurs du PIA 3. Des mouvements de fin de gestion ont également été effectués dans le cadre de la loi n° 2018-1104 du 10 décembre 2018 de finances rectificative pour 2018 :
 
-·      une ouverture de 250 M€ d’AE liée au financement du plan Nano 2022 à partir des actions « Filières » (50 M€) et « Industrie du futur - Fonds de garantie » (200 M€) du programme 423 ;
+- une ouverture de 250 M€ d’AE liée au financement du plan Nano 2022 à partir des actions « Filières » (50 M€) et « Industrie du futur - Fonds de garantie » (200 M€) du programme 423 ;
 
-·      un redéploiement de crédits à hauteur de 105 M€ d’AE du volet « Instituts hospitalo-universitaire » de l’action « Nouveaux écosystèmes d’innovation » vers le volet « Recherche hospitalo-universitaire » de l’action « Accélération du développement des écosystèmes d’innovation performants » (ADEIP).
+- un redéploiement de crédits à hauteur de 105 M€ d’AE du volet « Instituts hospitalo-universitaire » de l’action « Nouveaux écosystèmes d’innovation » vers le volet « Recherche hospitalo-universitaire » de l’action « Accélération du développement des écosystèmes d’innovation performants » (ADEIP).
 
 ### TABLEAU PRÉVISIONNEL ACTUALISE DES INTERVENTIONS DES DIFFÉRENTS OPÉRATEURS DU PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIENT L’ÉTAT ET LES OPÉRATEURS
 

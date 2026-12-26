@@ -255,17 +255,11 @@ Recommandation n° 1 : mener une revue des dépenses fiscales existantes en vue 
 
 Dans le cadre de cette revue, plusieurs aménagements du crédit d’impôt recherche pourront être évalués, en s’inspirant des bonnes pratiques européennes :
 
-- Recommandation n° 1.1 : évaluer l’opportunité d’adopter pour le CIR, sur le
+- Recommandation n° 1.1 : évaluer l’opportunité d’adopter pour le CIR, sur le modèle de la déduction espagnole au titre des activités de recherche et développement, une structure de taux qui tienne compte aussi bien du volume des dépenses que de leur accroissement, afin de mieux cibler le soutien public sur les dépenses de recherche supplémentaires (Gouvernement).
 
-modèle de la déduction espagnole au titre des activités de recherche et développement, une structure de taux qui tienne compte aussi bien du volume des dépenses que de leur accroissement, afin de mieux cibler le soutien public sur les dépenses de recherche supplémentaires (Gouvernement).
+- Recommandation n° 1.2 : sur le modèle notamment des dispositifs allemands et néerlandais, évaluer le recentrage de l’avantage fiscal sur les PME, dans une perspective de maîtrise du coût du dispositif. Apprécier notamment le plafond de dépenses éligibles au taux plein à l’échelle du groupe, afin d’éviter la démultiplication des créances (Gouvernement).
 
-- Recommandation n° 1.2 : sur le modèle notamment des dispositifs allemands et
-
-néerlandais, évaluer le recentrage de l’avantage fiscal sur les PME, dans une perspective de maîtrise du coût du dispositif. Apprécier notamment le plafond de dépenses éligibles au taux plein à l’échelle du groupe, afin d’éviter la démultiplication des créances (Gouvernement).
-
-- Recommandation n° 1.3 : étudier la prise en compte de la défense de l’emploi
-
-dans l’octroi d’aides fiscales en faveur des entreprises, et l’opportunité d’introduire un plafond sur le modèle du PAYE cap britannique, ou de clauses de remboursement, sur le modèle du crédit d’impôt pour les investissements dans le Mezzogiorno (Gouvernement).
+- Recommandation n° 1.3 : étudier la prise en compte de la défense de l’emploi dans l’octroi d’aides fiscales en faveur des entreprises, et l’opportunité d’introduire un plafond sur le modèle du PAYE cap britannique, ou de clauses de remboursement, sur le modèle du crédit d’impôt pour les investissements dans le Mezzogiorno (Gouvernement).
 
 Recommandation n° 2 : mieux communiquer sur le nombre et le coût des allègements fiscaux « structurels », considérés par la France comme inclus dans sa norme fiscale de référence, en particulier ceux qui bénéficient aux groupes de sociétés et aux holdings (Gouvernement).
 
@@ -1969,7 +1963,7 @@ La commission a adopté les recommandations du rapporteur spécial et a autoris�
 
 *  *
 
-## – Contributions écrites –
+## Contributions écrites –
 
 - Services économiques régionaux (SER) d’Allemagne, du Royaume-Uni, d’Italie, d’Espagne, des Pays-Bas, de Belgique, de Suède et de Pologne
 

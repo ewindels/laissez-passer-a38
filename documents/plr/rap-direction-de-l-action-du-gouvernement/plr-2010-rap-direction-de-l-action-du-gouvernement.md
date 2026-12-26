@@ -1603,9 +1603,7 @@ Le montant total des engagements non couverts par des paiements au 31 décembre 
 
 - le programme de conception et de réalisation d’un système d’hypervision générale des réseaux et systèmes d’information et de communication sécurisés de l’État et de leur interconnexion, dont le contrat a été notifié fin 2010 (4,3 M€) ;
 
-- le développement du système interministériel de messagerie sécurisée pour le traitement des messages classifiés
-
-(1,9 M€) ;
+- le développement du système interministériel de messagerie sécurisée pour le traitement des messages classifiés (1,9 M€) ;
 
 - l’acquisition d'équipements du centre de transmission mobile gouvernemental (1,2 M€) ;
 
@@ -4027,11 +4025,7 @@ Sur le plan international, la contribution de la CNCDH revêt les formes suivant
 
 - un avis ou une note sur les rapports que la France présente devant les organisations intergouvernementales au titre de ses obligations conventionnelles dans le domaine des droits de l’homme ;
 
-- une audition par les organes conventionnels ou de contrôle des Nations Unies ou du Conseil de l’Europe. Numérateur : du 1
-
-er janvier au 31 décembre de l’année N, nombre d’avis rendus par la CNCDH sur les rapports gouvernementaux soumis aux organisations intergouvernementales ; Dénominateur : du 1
-
-er janvier au 31 décembre de l’année N, nombre total de rapports soumis par la France aux organisations intergouvernementales dans le domaine des droits de l’homme. Sous-indicateur 3 : « contribution du CCNE au débat sur la bioéthique »
+- une audition par les organes conventionnels ou de contrôle des Nations Unies ou du Conseil de l’Europe. Numérateur : du 1 er janvier au 31 décembre de l’année N, nombre d’avis rendus par la CNCDH sur les rapports gouvernementaux soumis aux organisations intergouvernementales ; Dénominateur : du 1 er janvier au 31 décembre de l’année N, nombre total de rapports soumis par la France aux organisations intergouvernementales dans le domaine des droits de l’homme. Sous-indicateur 3 : « contribution du CCNE au débat sur la bioéthique »
 
 Sources des données : Les données sont fournies par le secrétariat général du CCNE.
 

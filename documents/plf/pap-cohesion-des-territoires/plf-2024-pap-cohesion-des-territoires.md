@@ -8074,8 +8074,6 @@ améliorer la connaissance des phénomènes explicatifs liés aux évolutions de
 
 - la gestion quantitative de l’eau et Projet de Territoire pour la Gestion de l’Eau (PTGE) :
 
-◦
-
 faisabilité d’améliorer la recharge de nappes, basée sur des solutions fondées sur la nature.
 
 L’agence de l’eau Loire-Bretagne est sollicitée pour contribuer à cette enveloppe.

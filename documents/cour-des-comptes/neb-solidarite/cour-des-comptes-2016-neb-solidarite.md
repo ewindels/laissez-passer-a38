@@ -394,9 +394,7 @@ Ce chiffre est donc à considérer avec précaution. Sous cette réserve, l’or
 
 La Cour a recensé une dépense nouvelle principale et une économie :
 
-- La mesure nouvelle, pérenne, concerne la mise en place de l’ARFS
-
-(60 M€ en LFI), qui ne constitue pas une mesure de périmètre comme mentionné plus haut ;
+- La mesure nouvelle, pérenne, concerne la mise en place de l’ARFS (60 M€ en LFI), qui ne constitue pas une mesure de périmètre comme mentionné plus haut ;
 
 - La sous-budgétisation de l’AAH (cf. partie 2.3.3), qui peut être estimée à 446 M€ en 2016, constitue au stade de la LFI une mesure d’économie non reconductible.
 
@@ -461,9 +459,7 @@ La mise en réserve de précaution a été constituée conformément aux disposi
 
 - Les crédits consacrés au dispositif « aide alimentaire » ;
 
-- Les dépenses de frais de gestion de l’Agence de service des paiements
-
-(ASP) pour le versement de la garantie de revenus pour les travailleurs handicapés (GRTH) ;
+- Les dépenses de frais de gestion de l’Agence de service des paiements (ASP) pour le versement de la garantie de revenus pour les travailleurs handicapés (GRTH) ;
 
 [^6]: 6 Les réserves s’élevaient à 1,19 Md€ en AE/CP en gestion 2015.
 
@@ -1720,9 +1716,7 @@ Sur un périmètre de dix dépenses fiscales, représentant 60 % du montant des 
 
 Aucune analyse des évolutions notables constatées sur certaines de ces dépenses n’est davantage disponible. Sur la période 2008-2015, on peut par exemple relever que :
 
-- pour l’abattement de 10 % sur le montant des pensions et des retraites
-
-(IR ; n°120401 ; 2 480 M€ en 2008, 4 030 M€ en 2015), le montant unitaire par bénéficiaire a augmenté de 55 % ;
+- pour l’abattement de 10 % sur le montant des pensions et des retraites (IR ; n°120401 ; 2 480 M€ en 2008, 4 030 M€ en 2015), le montant unitaire par bénéficiaire a augmenté de 55 % ;
 
 - le taux de 5,5 % pour la fourniture de logement et de nourriture dans les établissements d’accueil des personnes âgées et handicapées (TVA ; n°730219 ; 340 M€ en 2008, 730 M€ en 2015) a concerné 500 entreprises bénéficiaires de plus (+21 %), et son coût par entreprise a augmenté de 78 % ;
 
@@ -1919,7 +1913,7 @@ Ces dépenses fiscales sont toutes relatives à l’impôt sur le revenu, et rat
 
 - Réduction d’impôt au titre des frais de dépendance et d’hébergement pour les personnes dépendantes accueillies en établissement spécialisé (n°110213) : 300 M€ ;
 
-– Exonération de l’allocation personnalisée d’autonomie (n°120205) : 140 M€ ;
+- Exonération de l’allocation personnalisée d’autonomie (n°120205) : 140 M€ ;
 
 - Exonération de la prestation de compensation servie aux personnes handicapées (n°120206) : 63 M€ ;
 

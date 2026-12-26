@@ -169,13 +169,13 @@ La présentation des charges identifie, sur une ligne distincte, la dotation aux
 
 Malgré une augmentation des taux de contribution aux pensions civiles (+8,3 %) et militaires (+3,72 %), les dépenses de personnel – hors paiement des allocations d’aide au retour à l’emploi – ont diminué de 0,24 % par rapport à 2012 (66,9 M€ en 2013 contre 67,07 M€ en 2012). Cette exécution s’explique par :
 
-### – La décélération des effectifs
+### La décélération des effectifs
 
 Les effectifs de la présidence de la République sont passés de 858 équivalents temps plein (ETP) au 31 décembre 2012 à 836 ETP au 31 décembre 2013, soit −2,6 % après la réduction de 2,7 % réalisée en 2012. Au total, les ETP ont été réduits de 5,2 % depuis fin 2011.
 
 Cette décélération a dans un premier temps porté sur les proches collaborateurs du Président, moins nombreux que sous la mandature précédente. Elle s’est poursuivie en analysant de façon détaillée l’organisation des missions de la présidence de la République, pour l’adapter le plus rationnellement possible aux besoins en maintenant la qualité des services et prestations réalisés. Le nombre de chauffeurs a ainsi été réduit et certaines fonctions support administratives ont été mutualisées. Cette réduction des effectifs intervient dans le cadre des mutations et départs naturels des personnels de la présidence de la République.
 
-### – La poursuite d’une politique d’encadrement salarial
+### La poursuite d’une politique d’encadrement salarial
 
 La réduction, dès 2012 de 30 % de la rémunération du président de la République et le plafonnement à 13 000 € des rémunérations les plus élevées depuis cette date, ainsi que la maîtrise des évolutions salariales sous la responsabilité de la présidence de la République permettent de compenser la croissance des facteurs exogènes liés aux cotisations et au GVT positif des personnels mis à disposition.
 
@@ -223,13 +223,13 @@ Les dépenses relatives au fonctionnement courant s’élèvent à 14,71 M€, s
 
 Cette très forte réduction affecte tous les postes de dépenses et concrétise la politique conduite depuis le début de la mandature en matière :
 
-### – d’élargissement des procédures de mise en concurrence à travers les marchés publics
+- d’élargissement des procédures de mise en concurrence à travers les marchés publics
 
 Au total, pour les trois services support de la présidence de la République (intendance, informatique et entretien des bâtiments), qui représentent 68 % des dépenses de fonctionnement, la couverture des dépenses par des marchés publics est passée de 30 % à 59 % entre 2012 et 2013. Pour le seul service de l’administration et de la conservation des résidences présidentielles (SACRP), elle est passée de 29 % à 80 %.
 
 Ce quasi doublement du taux de couverture (plus de 50 marchés ou contrats ont été notifiés en 2013) va de pair avec une stratégie de mutualisation dans le cadre des marchés interministériels et de recours, chaque fois que c’est possible, à l’UGAP. Il se traduit par une optimisation des achats, qu’il s’agisse de fournitures ou de prestations, tant en termes de prix que de meilleure adaptation aux besoins de la présidence de la République.
 
-### – de recherche systématique de gains d’efficience à travers l’amélioration des organisations et processus
+- de recherche systématique de gains d’efficience à travers l’amélioration des organisations et processus
 
 L’ensemble des missions et activités de la présidence de la République s’inscrit dans une démarche d’objectivation des déterminants des coûts au regard des prestations attendues, illustrée dans la présentation par grands postes de dépenses.
 

@@ -3819,11 +3819,11 @@ Parmi ces crédits de fonctionnement récurrent, sont intégrés les crédits re
 
 ### - crédits d’accompagnement (10,3 M€)
 
-### · Plan bibliothèques ouvertes + : 2 M€
+### Plan bibliothèques ouvertes + : 2 M€
 
 Dans le cadre du plan national de vie étudiante, le plan « bibliothèques ouvertes + » a été lancé afin d’augmenter les plages d’ouverture des bibliothèques universitaires et d’améliorer la qualité des services à destination des étudiants. Un effort particulier a été recherché pour développer l’ouverture en semaine de 19 à 22 heures, le samedi après-midi et le dimanche, ainsi que l’accès pendant les périodes de révision pour les examens, en incitant la recherche de synergie entre établissements. Trente-quatre dossiers ont été au total retenus et bénéficient d’une aide depuis la rentrée 2016. Cet effort est prolongé pour favoriser l’ouverture de bibliothèques universitaires le dimanche à Paris, qui souffre d’un déficit chronique d’offre de places de lecture le dimanche pour les étudiants. Parallèlement, le MESRI examine les projets d’extension d’ouverture qui n’ont pu être soumis dans le cadre des appels à projet lancés jusqu’ici.
 
-### · Soutien au réseau documentaire : 6,3 M€
+### Soutien au réseau documentaire : 6,3 M€
 
 La politique nationale menée en faveur de la documentation et de l’information scientifique et technique repose sur une double orientation : le soutien aux politiques d’établissement et le soutien à des projets nationaux qui impliquent l’ensemble de la communauté universitaire et permettent de faire face aux mutations du domaine.
 
@@ -3835,11 +3835,11 @@ Face aux enjeux, le choix est fait de consolider les réseaux thématiques et de
 
 - le Centre technique du livre pour l’enseignement supérieur (CTLES), en charge de la conservation partagée des collections sur support papier ;
 
-### · Soutien au Comité pour la Science Ouverte (COSO, ex-BSN) : 1 M€
+- Soutien au Comité pour la Science Ouverte (COSO, ex-BSN) : 1 M€
 
 Le dispositif BSN a pour objectif majeur de permettre à l’ensemble des acteurs de l’enseignement supérieur et de la recherche d’accéder, sous forme numérique, à une offre de ressources scientifiques éditées abondante, de qualité et répondant aux standards internationaux. Cette offre constitue un indispensable instrument de travail pour tous les chercheurs et les étudiants du territoire. À ce titre, sont accompagnés les axes suivants : acquisition de ressources, numérisation du patrimoine scientifique (notamment le programme Persée), archives ouvertes (notamment HAL), circulation et valorisation de la production scientifique, préservation des données numériques à long terme (avec le CINES).
 
-### · Soutien à la formation initiale et continue des personnels : 1 M€
+- Soutien à la formation initiale et continue des personnels : 1 M€
 
 L’objectif d’accompagner l’émergence de nouvelles compétences en matière d’information scientifique et technique (IST), notamment autour du numérique, nécessite d’organiser les structures régionales et nationales de formation des professionnels de l’information et de la documentation. Ainsi, cette action finance les centres de formation aux carrières des bibliothèques (CFCB, au nombre de 12) pour 0,6 M€, les unités régionales de formation à l’IST (URFIST, au nombre de 7) pour 0,4 M€.
 
@@ -4836,7 +4836,7 @@ La catégorie des « Autres opérateurs d'enseignement supérieur et de recherc
 
 Cette catégorie comprend 36 établissements assurant des missions d’enseignement supérieur et de recherche sous différents statuts :
 
-#### · 22 établissements publics à caractère scientifique, culturel et professionnel (EPSCP) :
+- 22 établissements publics à caractère scientifique, culturel et professionnel (EPSCP) :
 
 - 5 écoles françaises à l’étranger : École française d’Athènes, École française de Rome, École française d’Extrême-Orient, la Casa de Velasquez et l’Institut français d’archéologie orientale du Caire ;
 
@@ -4844,7 +4844,7 @@ Cette catégorie comprend 36 établissements assurant des missions d’enseignem
 
 - 13 grands établissements : l’École nationale supérieure des sciences de l'information et des bibliothèques (ENSSIB) ; l'École pratique des hautes études (EPHE); l’École des hautes études en sciences sociales (EHESS) ; l’Institut national des langues et civilisations orientales (INALCO) ; l’Institut national d’histoire de l’art (INHA) ; l’Institut de physique du globe de Paris (IPGP) ; le Muséum national d'histoire naturelle (MNHN) ; l’Observatoire de Paris ; l’Université de Paris-Dauphine ; l’École nationale des Chartes ; le Collège de France ; le Conservatoire national des arts et métiers (CNAM) ; l’Institut d'études politiques de Paris (IEP de Paris).
 
-#### · 12 établissements publics à caractère administratifs (EPA) :
+- 12 établissements publics à caractère administratifs (EPA) :
 
 - L'Institut national supérieur de formation et de recherche pour l'éducation des jeunes handicapés et les enseignements adaptés (INSHEA) ;
 
@@ -4863,7 +4863,7 @@ Cette catégorie comprend 36 établissements assurant des missions d’enseignem
 <!-- p. 127 -->
 <!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 127 -->
 
-#### · 2 fondations reconnues d’utilité publique :
+- 2 fondations reconnues d’utilité publique :
 
 - La Fondation Maison des Sciences de l’Homme (FMSH) ;
 
@@ -5767,11 +5767,11 @@ La masse salariale représente en 2018 56,1% des dépenses de fonctionnement et 
 
 Hypothèses de travail :
 
-· Un GVT de 1% annuel a été retenu.
+- Un GVT de 1% annuel a été retenu.
 
-· L’impact de l’évolution de la PPCR a été inscrit selon le rythme révisé en début d’année 2019.
+- L’impact de l’évolution de la PPCR a été inscrit selon le rythme révisé en début d’année 2019.
 
-· L’impact de la fonctionnarisation n’a pas été pris en compte à ce stade.
+- L’impact de la fonctionnarisation n’a pas été pris en compte à ce stade.
 
 ### Denrées alimentaires
 
@@ -8882,15 +8882,15 @@ L’article L. 328-2 du code de la recherche lui confie la mission de conduire d
 
 Pour l’accomplissement de ses missions, l’Académie des technologies :
 
-·  mène, en toute indépendance, ses travaux dans un cadre interdisciplinaire et au bénéfice d'un large public notamment en contribuant à l'amélioration des enseignements professionnels et technologiques ;
+- mène, en toute indépendance, ses travaux dans un cadre interdisciplinaire et au bénéfice d'un large public notamment en contribuant à l'amélioration des enseignements professionnels et technologiques ;
 
-·  publie des avis et des rapports, organise des colloques et décerne des prix ;
+- publie des avis et des rapports, organise des colloques et décerne des prix ;
 
-·  participe au développement des réflexions menées au niveau international ou européen ;
+- participe au développement des réflexions menées au niveau international ou européen ;
 
-·  travaille en relation étroite avec les autres Académies en France comme à l’étranger ;
+- travaille en relation étroite avec les autres Académies en France comme à l’étranger ;
 
-·  associe à ses travaux le secteur de la production, les milieux de la recherche scientifique, le monde politique et social et les acteurs socio-économiques.
+- associe à ses travaux le secteur de la production, les milieux de la recherche scientifique, le monde politique et social et les acteurs socio-économiques.
 
 L’Académie compte 316 membres depuis l’élection de nouveaux membres le 7 décembre 2016 (175 titulaires et 141 émérites).
 
@@ -10187,13 +10187,13 @@ Responsable du programme n° 193 : Recherche spatiale
 
 Le programme « Recherche spatiale » a pour finalité d’assurer à la France et à l’Europe la maîtrise des technologies et des systèmes spatiaux nécessaires pour faire face aux défis de recherche scientifique, de sécurité, de développement économique, d’aménagement du territoire ou encore d’environnement qui se posent ou qui sont susceptibles de se poser à elles. La stratégie du programme est mise en œuvre pour l’essentiel par son opérateur principal, le Centre National d’Etudes Spatiales (CNES), dans le cadre du contrat pluriannuel  d’objectifs et de performance État-CNES « Innovation & Inspiration » signé le 15 décembre 2015 avec ses ministères de tutelle. Elle est résolument tournée vers :
 
-· l’essor économique d’un secteur porteur de croissance et créateur d’emplois en utilisant le levier de l’international pour soutenir le développement des entreprises françaises ;
+- l’essor économique d’un secteur porteur de croissance et créateur d’emplois en utilisant le levier de l’international pour soutenir le développement des entreprises françaises ;
 
-· l’innovation permettant de relever le défi de la compétitivité ;
+- l’innovation permettant de relever le défi de la compétitivité ;
 
-· le développement de l’usage du spatial au service du citoyen, de la société et de l’État, en apportant, grâce aux solutions satellitaires, des réponses de plus en plus efficaces et nombreuses aux enjeux de notre société et aux besoins régaliens ;
+- le développement de l’usage du spatial au service du citoyen, de la société et de l’État, en apportant, grâce aux solutions satellitaires, des réponses de plus en plus efficaces et nombreuses aux enjeux de notre société et aux besoins régaliens ;
 
-· l’amélioration de la connaissance, sur les grandes questions scientifiques en sciences de l’Univers et sur le fonctionnement du système terrestre, notamment pour la compréhension et le suivi du réchauffement climatique. A cet égard, l’amélioration du contenu des données, de leur traitement et de la diffusion de produits assimilables est majeure.
+- l’amélioration de la connaissance, sur les grandes questions scientifiques en sciences de l’Univers et sur le fonctionnement du système terrestre, notamment pour la compréhension et le suivi du réchauffement climatique. A cet égard, l’amélioration du contenu des données, de leur traitement et de la diffusion de produits assimilables est majeure.
 
 Le programme 193 finance également la contribution française à l’Organisation européenne pour l’exploitation des satellites météorologiques (Eumetsat), qui développe et opère une flotte de satellites météorologiques européens en orbite géostationnaire (Meteosat) et en orbite polaire (Metop et EPS), les exploite et en diffuse les résultats.  Par ailleurs, les techniques spatiales étant fortement duales, la coopération avec le ministère des armées est particulièrement importante ; le CNES est ainsi également subventionné par le programme 191, en étroite coordination avec le 193.
 
@@ -11454,11 +11454,11 @@ NB : Les variations de l’indicateur sont lentes. C’est son évolution au cou
 
 Limites et biais connus :
 
-→ Toutes les citations n'ont pas la même valeur ;
+- Toutes les citations n'ont pas la même valeur ;
 
-→ Deux ans est un laps de temps très court pour mesurer l'utilité scientifique d'une publication. Seule une partie des citations est décomptée et l'indice d'impact est, en ce sens, une mesure indirecte de l'utilité scientifique des publications, utile notamment pour comparer entre eux des acteurs comparables et observer l'évolution de leurs performances au cours du temps ;
+- Deux ans est un laps de temps très court pour mesurer l'utilité scientifique d'une publication. Seule une partie des citations est décomptée et l'indice d'impact est, en ce sens, une mesure indirecte de l'utilité scientifique des publications, utile notamment pour comparer entre eux des acteurs comparables et observer l'évolution de leurs performances au cours du temps ;
 
-→ La base de données utilisée, le Web of Science® (WOS) de Thomson Reuters, est l’une des bases faisant référence au niveau international pour la bibliométrie. C'est une base qui recense en priorité les journaux scientifiques les plus influents au niveau international. Cependant, elle est plutôt orientée vers l'activité scientifique académique et représentative pour les disciplines bien internationalisées. Sa représentativité est moins bonne dans les disciplines appliquées, de « terrain », à forte tradition nationale, ou encore dont la taille de la communauté est faible. Elle est également limitée dans les disciplines (comme l'informatique ou l’ingénierie) où une part importante des informations passe par d'autres canaux que les journaux scientifiques internationaux, où des journaux à orientation nationale et les livres peuvent jouer un rôle important dans l'avancée des connaissances.
+- La base de données utilisée, le Web of Science® (WOS) de Thomson Reuters, est l’une des bases faisant référence au niveau international pour la bibliométrie. C'est une base qui recense en priorité les journaux scientifiques les plus influents au niveau international. Cependant, elle est plutôt orientée vers l'activité scientifique académique et représentative pour les disciplines bien internationalisées. Sa représentativité est moins bonne dans les disciplines appliquées, de « terrain », à forte tradition nationale, ou encore dont la taille de la communauté est faible. Elle est également limitée dans les disciplines (comme l'informatique ou l’ingénierie) où une part importante des informations passe par d'autres canaux que les journaux scientifiques internationaux, où des journaux à orientation nationale et les livres peuvent jouer un rôle important dans l'avancée des connaissances.
 
 Disponibilité :
 

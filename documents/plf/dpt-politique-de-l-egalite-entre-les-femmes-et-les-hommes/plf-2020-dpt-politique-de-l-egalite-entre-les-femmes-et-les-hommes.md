@@ -154,11 +154,11 @@ L’Égalité entre les femmes et les hommes a franchi des étapes importantes c
 
 ## Malgré des avancées significatives, d’importantes inégalités entre les femmes et les hommes persistent [1] :
 
-## • Les femmes continuent d’être moins rémunérées que les hommes et les écarts de rémunération dits « inexpliqués » se maintiennent autour de 10 % ;
+- Les femmes continuent d’être moins rémunérées que les hommes et les écarts de rémunération dits « inexpliqués » se maintiennent autour de 10 % ;
 
-## • Après une naissance, seul un homme sur neuf réduit, ou cesse temporairement, son activité contre une femme sur deux ;
+- Après une naissance, seul un homme sur neuf réduit, ou cesse temporairement, son activité contre une femme sur deux ;
 
-## • Près d’un tiers des femmes travaillent à temps partiel contre 8,1% des hommes ;
+- Près d’un tiers des femmes travaillent à temps partiel contre 8,1% des hommes ;
 
 - Au foyer, elles effectuent encore 72 % du « cœur » des tâches domestiques (cuisine, ménage, soins aux enfants, entretien du linge, gestion du ménage)[2]. En 30 ans, le temps qu’elles consacrent chaque semaine aux tâches domestiques a faiblement diminué tandis que celui des hommes n’a pas varié. Une autre donnée doit aussi nous alerter : dès l’âge de 10 ans, les filles réalisent chaque semaine 3 heures de tâches domestiques tandis que les garçons en font deux ;
 
@@ -205,15 +205,15 @@ Le développement de la culture de l’égalité doit pouvoir agir sur les diff�
 
 - L’engagement de lancer une négociation avec les partenaires sociaux et les employeurs publics visant à réduire les inégalités entre les femmes et les hommes en matière de rémunération et de parcours professionnels ;
 
-## • L’engagement de chaque ministère dans la démarche de labellisation « Égalité » ;
+- L’engagement de chaque ministère dans la démarche de labellisation « Égalité » ;
 
-## • Des nominations plus équilibrées dans les emplois de direction de l’État, en élargissant aux établissements publics de l’État le dispositif de nominations équilibrées ;
+- Des nominations plus équilibrées dans les emplois de direction de l’État, en élargissant aux établissements publics de l’État le dispositif de nominations équilibrées ;
 
 - Le développement d’une approche intégrée de l'égalité dans le fonctionnement de l’État : expérimenter puis généraliser le principe Budget Intégrant l’Égalité[4](BIE) dans toutes les administrations, pour faire des financements publics un levier de promotion des droits des femmes et de l’égalité femmes/hommes. Le bilan de cette expérimentation et des préconisations seront remis à la secrétaire d'État et au ministre chargé du Budget à l'automne 2019 ;
 
-## • La mise en place d’un dispositif de signalement et de traitement des violences sexuelles et sexistes dans toutes les administrations, collectivités territoriales et établissements publics hospitaliers ;
+- La mise en place d’un dispositif de signalement et de traitement des violences sexuelles et sexistes dans toutes les administrations, collectivités territoriales et établissements publics hospitaliers ;
 
-## • Le déploiement d’un plan de formation à l’égalité entre les femmes et les hommes et à la prévention des violences sexuelles et sexistes dans la fonction publique et toutes les écoles de service public
+- Le déploiement d’un plan de formation à l’égalité entre les femmes et les hommes et à la prévention des violences sexuelles et sexistes dans la fonction publique et toutes les écoles de service public
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
@@ -240,7 +240,7 @@ En sa qualité de déléguée interministérielle aux droits des femmes et à l�
 
 ## Elle assure à ce titre :
 
-## • La participation aux travaux d’élaboration des normes touchant à l’égalité entre les femmes et les hommes tant au niveau national que sur le plan international ;
+- La participation aux travaux d’élaboration des normes touchant à l’égalité entre les femmes et les hommes tant au niveau national que sur le plan international ;
 
 - La préparation et le suivi des travaux interministériels destinés à la prise en compte, à tous les niveaux et dans toutes les politiques publiques, de l’égalité entre les femmes et les hommes, notamment les comités interministériels ;
 
@@ -255,7 +255,7 @@ En sa qualité de déléguée interministérielle aux droits des femmes et à l�
 <!-- p. 13 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique de l'égalité entre les femmes et les hommes DPT 13 -->
 
-## • La mise en place d’études d’impact prenant en compte la dimension sexuée dans les projets de lois et les projets de textes réglementaires[9] ;
+- La mise en place d’études d’impact prenant en compte la dimension sexuée dans les projets de lois et les projets de textes réglementaires[9] ;
 
 - L’expérimentation d’un budget intégrant l’égalité (ou budget sensible au genre) [10]: il s’agit de développer une approche intégrée de l’égalité dans le fonctionnement de l’État d’abord en expérimentant le principe du « budget intégrant l’égalité » autour de quelques programmes budgétaires pour le PLF 2020, en évaluant la démarche et en l’étendant progressivement à d’autres programmes. Ce chantier est piloté conjointement par le ministère chargé des comptes publics et le secrétariat d’État chargé de l’égalité entre les femmes et les hommes.
 
@@ -377,15 +377,15 @@ Par ailleurs, le fort engagement du ministère de l’Intérieur dans la lutte c
 
 ## Des évolutions à la hausse sont à noter entre l’exécution 2018 et le PLF 2020 :
 
-## • Enseignement du second degré (P. 141), de 58 M€ à 65 M€ ;
+- Enseignement du second degré (P. 141), de 58 M€ à 65 M€ ;
 
-## • Sport (P. 219), de 7 M€ à 8 M€ ;
+- Sport (P. 219), de 7 M€ à 8 M€ ;
 
-## • Fonction publique (P. 148), de 59 M€ à 63 M€ ;
+- Fonction publique (P. 148), de 59 M€ à 63 M€ ;
 
-## • Solidarité à l'égard des pays en développement (P. 209), de 37 M€ à 66 M€ ;
+- Solidarité à l'égard des pays en développement (P. 209), de 37 M€ à 66 M€ ;
 
-## • Aide économique et financière au développement (P. 110), de 101 M€ à 209 M€.
+- Aide économique et financière au développement (P. 110), de 101 M€ à 209 M€.
 
 ## La mesure exacte de l’exécution intervient en N+1.
 
@@ -395,9 +395,9 @@ Par ailleurs, le fort engagement du ministère de l’Intérieur dans la lutte c
 
 - 69,57 M€ du programme 177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables » en faveur de l’hébergement des femmes victimes de violences (contre 26 M€ prévisionnels comptés dans le DPT annexé au PLF 2018) ;
 
-## • 4 M€ du programme 147 « Politique de la ville » (actions spécifiques en matière d’égalité femmes-hommes, prévention et lutte contre le sexisme, repérage des femmes à la recherche d’emploi) ;
+- 4 M€ du programme 147 « Politique de la ville » (actions spécifiques en matière d’égalité femmes-hommes, prévention et lutte contre le sexisme, repérage des femmes à la recherche d’emploi) ;
 
-## • 2,6 M€ du programme 304 « inclusion sociale et protection des personnes » (aide alimentaire au bénéfice de femmes).
+- 2,6 M€ du programme 304 « inclusion sociale et protection des personnes » (aide alimentaire au bénéfice de femmes).
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
@@ -516,7 +516,7 @@ La politique d’égalité menée par le ministère de l’Éducation nationale 
 
 La mise en œuvre de ces engagements dans l’École se traduit par des mesures concrètes :
 
-## • Nomination d’un référent « égalité » dans chaque établissement du second degré
+- Nomination d’un référent « égalité » dans chaque établissement du second degré
 
 Le ministère met en œuvre depuis la rentrée 2018 la mesure annoncée lors du CIEFH consistant en la nomination d’un référent « égalité » dans chaque collège et dans chaque lycée. Ces référents ont pour mission principale de développer à l’échelle de l’établissement des actions de prévention et d’éducation à l’égalité en direction des élèves :
 
@@ -530,7 +530,7 @@ Le ministère met en œuvre depuis la rentrée 2018 la mesure annoncée lors du 
 
 Les référents « égalité » contribuent également à la sensibilisation et à l’information de l’ensemble de la communauté éducative sur les enjeux de la lutte contre les discriminations liées au genre (formation, diffusion de ressources). Ils peuvent s’appuyer, dans leur académie, sur la personne chargée de mission « égalité filles-garçons » au sein du rectorat et articulent leur action avec celle, dans les établissements, d’autres référents aux enjeux connexes (harcèlement, éducation à la sexualité, notamment). La dernière « Convention interministérielle pour l'égalité entre les filles et les garçons, les femmes et les hommes dans le système éducatif » fixe un socle commun à l’action de ce nouveau réseau de référents.
 
-## • Renforcement de l’effort de formation des personnels enseignants et d’éducation
+- Renforcement de l’effort de formation des personnels enseignants et d’éducation
 
 - En 2019 étaient inscrites au plan national de formation (PNF) deux journées de séminaire consacrées au thème suivant : « Lutter contre le sexisme et les LGBT phobies : un enjeu pédagogique et de pilotage au quotidien ». Ce séminaire s’est tenu à Paris en mars et a réuni plus de 90 participants et participantes (cadres académiques, chargés de mission égalité, formateurs). Il a permis d’aborder différents aspects des discriminations et violences de genre et de dresser des pistes d’action pour les équipes éducatives : répondre à la banalisation de l’injure sexiste et homophobe, lutter contre les stéréotypes de sexe et l’invisibilisation des femmes et des personnes LGBT dans toutes les disciplines, mener une politique d’établissement inclusive, etc. Cette action de formation a vocation à être déclinée dans les plans académiques de formation (PAF) et, au sein des établissements, via le déploiement de formations d’initiative locale ;
 
@@ -539,11 +539,11 @@ Les référents « égalité » contribuent également à la sensibilisation e
 
 - Cet effort de formation sera poursuivi en 2019-2020 avec l’inscription au PNF de séminaires thématiques plus transversaux – sur l’éducation à la citoyenneté, la culture de l’engagement ou encore la lutte contre les haines en ligne – mais intimement liés à la politique d’égalité et de prévention des discriminations et violences sexistes.
 
-## • Lutte contre les violences sexistes et sexuelles
+## Lutte contre les violences sexistes et sexuelles
 
 La lutte contre le harcèlement reste une priorité du ministère, qui renforce la prise en compte de ses expressions en ligne et en particulier le cyber-harcèlement à caractère sexiste et sexuel. La dernière journée annuelle « Non au harcèlement », qui a eu lieu le 8 novembre 2018, y était consacrée, avec le lancement d’un clip alertant sur le problème du « sexting non consenti ».
 
-## • Orientation : un cadre rénové intégrant l’enjeu de mixité des filières
+- Orientation : un cadre rénové intégrant l’enjeu de mixité des filières
 
 - Un nouveau cadre d’intervention pour les différents acteurs en charge de l’orientation qui donne une place nouvelle aux régions. Depuis 2019, en référence à la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel (article 10), la région organise des actions d’information sur les métiers et les formations aux niveaux régional, national et européen ainsi que sur la mixité des métiers et l’égalité professionnelle entre les femmes et les hommes en direction des élèves et de leurs familles, des apprentis ainsi que des étudiants, notamment dans les établissements scolaires et universitaires ;
 
@@ -551,15 +551,15 @@ La lutte contre le harcèlement reste une priorité du ministère, qui renforce 
 
 - Le stage d’observation en milieu professionnel réalisé par tous les élèves de troisième, est un moment clef de la construction du projet d’orientation. Il doit permettre aux élèves – filles et garçons – de découvrir des métiers et notamment des secteurs peu mixtes auxquels ils n’auraient pas pensé.
 
-## • Information et mobilisation des parents
+## Information et mobilisation des parents
 
 La « mallette des parents » – ensemble de ressources destiné à faciliter et à renforcer le dialogue entre l’institution scolaire et les familles disposant d’un site dédié lamallettedesparents.education.gouv.fr – permet aux parents de mieux appréhender les enjeux de l’égalité entre les filles et les garçons et le rôle de l’école en la matière. Cette ressource permet par exemple de sensibiliser les familles au risque d’exposition des jeunes aux images pornographiques ou encore aux dangers du cyber-harcèlement à caractère sexiste et sexuel.
 
-## • Accompagnement de l’engagement collégien et lycéen en faveur de l’égalité filles-garçons
+- Accompagnement de l’engagement collégien et lycéen en faveur de l’égalité filles-garçons
 
 La parité entre les femmes et les hommes parmi les représentants des lycéens au Conseil national de la vie lycéenne et aux conseils académiques de la vie lycéenne a été instaurée par le décret n° 2017-642 du 26 avril 2017. Elle est désormais la règle dans ces instances. La parité est également encouragée dans les conseils de la vie collégienne.
 
-## • Soutien à la société civile : consolidation des crédits dédiés à l’éducation à l’égalité filles-garçons
+- Soutien à la société civile : consolidation des crédits dédiés à l’éducation à l’égalité filles-garçons
 
 - Le soutien aux divers partenaires de la société civile qui interviennent pour promouvoir l’éducation à l’égalité et au respect mutuel entre les sexes, la mixité et l’égalité professionnelle, se traduit par une politique de subventionnements attribués, pour une année, aux soumissionnaires de projets. Cette politique a été poursuivie et amplifiée depuis 2018, la lutte contre les discriminations figurant comme l’une des trois priorités définies par le ministère pour l’attribution de subventions.
 
@@ -5735,7 +5735,7 @@ En matière de lutte contre les violences intrafamiliales, l’action de la poli
 
 - la généralisation du dispositif de télé-protection baptisé « Téléphone Grave Danger » (TGD) : ce dispositif national permet de renforcer la protection des victimes de violences conjugales, en leur mettant à disposition des téléphones en cas d’alerte et/ou de réitération de violences de la part des auteurs. La mise en application de ce dispositif nommé « téléprotection grave danger » (TGD) est déclinée localement par le biais d’une convention signée entre le tribunal de grande instance , l’opérateur téléphonique, le télésurveilleur, les associations d’aide aux victimes et les forces de sécurité, ces dernières devant intervenir pour porter secours lors d’appels faisant état d’un danger avéré. Au 31 décembre 2018, on dénombrait 106 conventions signées dans 99 départements. Sur le périmètre de la préfecture de police, 66 téléphones sont actifs depuis 2017, dont 25 à Paris et 31 en Seine-Saint-Denis.
 
-- – Le protocole-cadre relatif au traitement des mains courantes en matière de violences conjugales . Mis en place en 2013, le protocole consiste à systématiser le dépôt de plaintes des victimes de violences, et à organiser le suivi immédiat et la prise en charge de chaque femme victime par les intervenants sociaux et/ou psychologues en commissariat.
+- Le protocole-cadre relatif au traitement des mains courantes en matière de violences conjugales . Mis en place en 2013, le protocole consiste à systématiser le dépôt de plaintes des victimes de violences, et à organiser le suivi immédiat et la prise en charge de chaque femme victime par les intervenants sociaux et/ou psychologues en commissariat.
 
 Depuis le 1er avril 2015, le Logiciel de rédaction des procédures de la police nationale (LRPPN), utilisé par l’ensemble des services, constitue la source des données statistiques relatives à l’activité de la police. Sur la base de cet outil a été élaboré par le service statistique ministériel de la sécurité intérieure (SSMSI) un indicateur ciblant les violences conjugales et intrafamiliales portées à la connaissance des forces de sécurité intérieure. Cet indicateur repose sur les informations relatives aux natures d’infraction (au sens pénal) et à l’identification des auteurs et victimes. Il rend possible une analyse sexuée des données.
 
@@ -6632,9 +6632,7 @@ Inscriptions
 
 - Externe 38,18
 
-- 3e
-
-concours 40,41
+- 3e concours 40,41
 
 Admissibilité
 
@@ -6642,9 +6640,7 @@ Admissibilité
 
 - Externe 30,52
 
-- 3e
-
-concours 47,36
+- 3e concours 47,36
 
 Admission
 
@@ -6652,9 +6648,7 @@ Admission
 
 - Externe 37,50
 
-- 3e
-
-concours 37,50
+- 3e concours 37,50
 
 Global promo 35,00
 

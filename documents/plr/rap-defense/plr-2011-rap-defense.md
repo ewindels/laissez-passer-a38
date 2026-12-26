@@ -2003,9 +2003,7 @@ DÉPENSES D’INTERVENTION
 
 L’année 2011 a été marquée par :
 
-- la montée en puissance du Comité de cohérence de la recherche stratégique et de la prospective de défense
-
-(CCRP), sur la base notamment de ses travaux préparatoires à la réactualisation du Livre blanc sur la défense et la sécurité nationale ;
+- la montée en puissance du Comité de cohérence de la recherche stratégique et de la prospective de défense (CCRP), sur la base notamment de ses travaux préparatoires à la réactualisation du Livre blanc sur la défense et la sécurité nationale ;
 
 - en parallèle, sous la direction du CCRP, la montée en puissance de l’Institut de recherche stratégique de l’école militaire (IRSEM) ;
 
@@ -6252,9 +6250,7 @@ En ce qui concerne les régimes indemnitaires du personnel militaire, et outre l
 
 - la création de l’indemnité proportionnelle de reconversion (IPR) pour compenser les effets de la réduction importante des pensions liquidées des personnels non officiers ayant une carrière courte ou moins de 15 ans de service suite à la récente réforme des retraites ;
 
-- l’extension du régime indemnitaire des militaires mariés aux militaires qui ont conclu un pacte civil de solidarité
-
-(PACS), programmée initialement en 2007 puis reportée en 2010, et finalement mise en œuvre en 2011 en raison de la publication tardive des textes réglementaires d’application. L’annuité 2011 a ainsi dû supporter, pour l’ensemble des programmes du ministère, des dépenses à hauteur de 13,11 M€ dont 10 M€ non inscrits au titre des mesures catégorielles programmées mais issus d’un plan catégoriel programmé antérieurement. 12,46 M€ ont pesé à ce titre sur le programme 178. Au total, compte-tenu de Louvois, le coût des mesures indemnitaires civiles et militaires de la mission « Défense » retenu dans le présent document est de 34,55 M€ (dont 25,03 M€ pour le programme 178), bien qu’il se soit établi en exécution budgétaire à 31,65 M€. Ces dépenses sont inférieures à la programmation inscrite en loi de finances initiale en raison des économies supplémentaires réalisées en cours d’année 2011, dont une partie (environ 18 M€) s’explique par le décalage de la mise en œuvre de plusieurs mesures catégorielles (prime de réengagement ultérieur pour les militaires du rang et prime de fonction et de résultats en faveur des ingénieurs d’études et de fabrication).
+- l’extension du régime indemnitaire des militaires mariés aux militaires qui ont conclu un pacte civil de solidarité (PACS), programmée initialement en 2007 puis reportée en 2010, et finalement mise en œuvre en 2011 en raison de la publication tardive des textes réglementaires d’application. L’annuité 2011 a ainsi dû supporter, pour l’ensemble des programmes du ministère, des dépenses à hauteur de 13,11 M€ dont 10 M€ non inscrits au titre des mesures catégorielles programmées mais issus d’un plan catégoriel programmé antérieurement. 12,46 M€ ont pesé à ce titre sur le programme 178. Au total, compte-tenu de Louvois, le coût des mesures indemnitaires civiles et militaires de la mission « Défense » retenu dans le présent document est de 34,55 M€ (dont 25,03 M€ pour le programme 178), bien qu’il se soit établi en exécution budgétaire à 31,65 M€. Ces dépenses sont inférieures à la programmation inscrite en loi de finances initiale en raison des économies supplémentaires réalisées en cours d’année 2011, dont une partie (environ 18 M€) s’explique par le décalage de la mise en œuvre de plusieurs mesures catégorielles (prime de réengagement ultérieur pour les militaires du rang et prime de fonction et de résultats en faveur des ingénieurs d’études et de fabrication).
 
 ### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
@@ -6691,9 +6687,7 @@ Les évènements majeurs ayant affecté les activités de la sous-action 10 « e
 
 - la création de l’état-major interarmées des forces françaises aux Émirats arabes unis (EMIA des FFEAU), issu de la mise à terre de l’état-major ALINDIEN, organisme à vocation interarmées (OVIA) de la marine ;
 
-- l’intégration du centre de coordination du transit maritime (CCTM) au 519e groupement de transit maritime
-
-(519e GTM), OVIA de l’armée de terre.
+- l’intégration du centre de coordination du transit maritime (CCTM) au 519e groupement de transit maritime (519e GTM), OVIA de l’armée de terre.
 
 ### OPÉRATION STRATÉGIQUE : AFA (ACTIVITÉS ET FONCTIONNEMENT DES ARMÉES)
 
@@ -11439,9 +11433,7 @@ AE CP
 
 - à l’entretien courant du parc immobilier incluant le nettoyage, le gardiennage, la collecte des déchets et l’entretien des espaces verts (0,53 M€ en AE et 0,32 M€ en CP) ;
 
-- ainsi que le fonctionnement des bâtiments comprenant les dépenses d’eau, de gaz, d’électricité et de chauffage
-
-(0,28 M€ en AE et 0,22 M€). L’écart constaté en CP résulte de la signature tardive d’avenants au marché initial qui a entraîné un délai dans la mise en paiement des factures de 2011 sur 2012.
+- ainsi que le fonctionnement des bâtiments comprenant les dépenses d’eau, de gaz, d’électricité et de chauffage (0,28 M€ en AE et 0,22 M€). L’écart constaté en CP résulte de la signature tardive d’avenants au marché initial qui a entraîné un délai dans la mise en paiement des factures de 2011 sur 2012.
 
 ### OPÉRATION STRATÉGIQUE : DISSUASION
 
@@ -13170,9 +13162,7 @@ La consommation par activités se décompose de la manière suivante :
 
 - Ressources humaines : 60.35 M€ (dont 17,28M€ sur tranches fonctionnelles) en AE et 36,27 M€ en CP. Le recours accru aux contrats d’assistance à maîtrise d’ouvrage sur les SIRH, la généralisation de la gestion administrative de la paie (GA-PAIE) au niveau local dans le cadre d’ALLIANCE (non programmée à l'origine en 2011), ainsi que le décalage de la mise en œuvre de LOUVOIS (solde des militaires) ont conduit à augmenter de manière très significative la ressource budgétaire allouée à l'activité pour la gestion 2011. Six sous-groupes de dépenses peuvent être distingués au sein de cette activité :
 
-- l'opération de convergence des systèmes des ressources humaines du ministère vers un système unique
-
-(SIRH_MINISTERIEL), dont la notification de la tranche ferme du marché est intervenue en novembre 2011, a consommé environ un tiers de la ressource allouée à l’activité ;
+- l'opération de convergence des systèmes des ressources humaines du ministère vers un système unique (SIRH_MINISTERIEL), dont la notification de la tranche ferme du marché est intervenue en novembre 2011, a consommé environ un tiers de la ressource allouée à l’activité ;
 
 - la maintenance corrélative des systèmes d’information des ressources humaines (SIRH) existants pour les personnels civils (ALLIANCE) et militaires (CONCERTO pour l’armée de terre, RH@PSODIE pour la marine, ORCHESTRA, l’armée de l’air, @RHMONIE pour le service de santé des armées) a surconsommé des crédits à hauteur de 13,3 M€ ;
 
@@ -14084,13 +14074,9 @@ La sous-consommation d’AE constatée entre la prévision LFI et la consommatio
 
 Exemples les plus significatifs :
 
-- le report de la rénovation des réseaux d’eaux usées, d’eaux pluviales et de chauffage de la base aérienne de Tours
+- le report de la rénovation des réseaux d’eaux usées, d’eaux pluviales et de chauffage de la base aérienne de Tours (6,25 M€) ;
 
-(6,25 M€) ;
-
-- le report de la construction de l’atelier véhicule de l’avant blindé (VAB) à la 12è base de soutien du matériel
-
-(BSMAT) de Gien (4,32 M€) en raison d’études techniques complémentaires à mener.
+- le report de la construction de l’atelier véhicule de l’avant blindé (VAB) à la 12è base de soutien du matériel (BSMAT) de Gien (4,32 M€) en raison d’études techniques complémentaires à mener.
 
 De plus, l’implantation de la section technique de l’armées de terre (STAT) sur le site de DGA techniques terrestres (DGA-TT), initialement programmée en 2011 à hauteur de 36 M€, a été différée au profit d’un projet aujourd’hui moins ambitieux, non encore formellement validé, qui se déroulera sur les années 2012 et 2013 à hauteur d’environ 20 M€. Les retards pris sur certaines opérations ne remettent toutefois pas en cause le calendrier de redéploiement des unités concernées par le nouveau plan de stationnement. Ils concernent pour l’essentiel des infrastructures techniques d’unités du matériel de l’armée de terre (atelier VAB et aire de stockage de matériel à Gien, zone de démantèlement des matériels en fin de vie et atelier de grenaillage et de peinture à Clermont-Ferrand). Exemples les plus significatifs des engagements juridiques concernant des opérations lancées ou poursuivies en 2011 : Armée de terre
 
@@ -23886,11 +23872,7 @@ L’organisation territoriale de la STAT comprend une implantation centrale à S
 
 En 2011, l’activité a été marquée par :
 
-- le soutien direct aux forces en opérations extérieures pour la mise en place et l’appropriation de nouveaux équipements (49 personnes projetées), – le soutien à l’export de matériels, – la participation à 5 évaluations tactiques (imagerie active, simulation embarquée Scorpion, formation à l’interception GSM, station mobile de micro-drone, moyen robotisé de reconnaissance et de destruction d’EEI - Minirogen-), – les évaluations et audits réalisés dans le cadre du suivi de la sécurité des systèmes d’information (SSI) des programmes en vue de leur future homologation, – les travaux menés dans le cadre de l’adaptation réactive qui se concrétise par des évaluations, des écrits
-
-(9 fiches d’expression de besoin), des actions d’appropriation au profit des forces et des opérations particulières, – la réalisation de prototypes et d’équipements par l’atelier de soutien  des expérimentations (support amovible pour projecteur IL et câblage électrique associé sur le VBCI, supports universels FAMAS…), – les actions de communication au profit de l’armée de Terre (salon IDEX, IHEDN « jeunes », SIGEM, participation
-
-au stand « Innovation » réalisé à l’occasion du 14 juillet). Au total, la STAT a rédigé 21 fiches d’expression de besoin (FEB) et 8 fiches de caractéristiques militaires (FCM). Elle a en outre proposé 34 adoptions et 10 mises en service opérationnelle (MSO).
+- le soutien direct aux forces en opérations extérieures pour la mise en place et l’appropriation de nouveaux équipements (49 personnes projetées), – le soutien à l’export de matériels, – la participation à 5 évaluations tactiques (imagerie active, simulation embarquée Scorpion, formation à l’interception GSM, station mobile de micro-drone, moyen robotisé de reconnaissance et de destruction d’EEI - Minirogen-), – les évaluations et audits réalisés dans le cadre du suivi de la sécurité des systèmes d’information (SSI) des programmes en vue de leur future homologation, – les travaux menés dans le cadre de l’adaptation réactive qui se concrétise par des évaluations, des écrits (9 fiches d’expression de besoin), des actions d’appropriation au profit des forces et des opérations particulières, – la réalisation de prototypes et d’équipements par l’atelier de soutien des expérimentations (support amovible pour projecteur IL et câblage électrique associé sur le VBCI, supports universels FAMAS…), – les actions de communication au profit de l’armée de Terre (salon IDEX, IHEDN « jeunes », SIGEM, participation au stand « Innovation » réalisé à l’occasion du 14 juillet). Au total, la STAT a rédigé 21 fiches d’expression de besoin (FEB) et 8 fiches de caractéristiques militaires (FCM). Elle a en outre proposé 34 adoptions et 10 mises en service opérationnelle (MSO).
 
 <!-- p. 576 -->
 <!-- entete-page: 576 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLR 2011 -->

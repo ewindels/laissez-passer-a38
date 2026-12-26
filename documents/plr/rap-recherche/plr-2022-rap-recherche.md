@@ -3345,8 +3345,6 @@ Le projet immobilier, implanté sur la cité scientifique de Villeneuve d’Ascq
 
 - la construction de l’institut Chevreul (2 700 m²) au profit des activités de recherche et d’innovation dans le domaine de la chimie et des matériaux.
 
-•
-
 Le coût global de l’investissement augmenté du dédit a été couvert en 2016 par une AE d’un montant de 39,54  M€. Les frais de procédure ont été engagés et payés en 2016 pour un montant de 1,26 M€. Des crédits complémentaires d’ingénierie ont été versés en 2019 à hauteur de 0,36 M€.
 
 La mise à disposition des locaux a été échelonnée entre 2018 et 2019. Le versement des premières redevances est intervenu à partir de 2018.
@@ -3724,11 +3722,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 713 774 507 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7147,9 +7141,7 @@ Réalisation 2022
 
 (2)
 
-- rémunérés par d'autres collectivités ou organismes 1
-
-(1) La réalisation reprend la présentation du RAP 2021.
+- rémunérés par d'autres collectivités ou organismes 1 (1) La réalisation reprend la présentation du RAP 2021.
 
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
@@ -8640,11 +8632,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 13 835 630 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9891,7 +9879,7 @@ Au niveau national, l’effort pour soutenir les recherches afférentes aux prio
 
 - le renforcement du financement des établissements et des laboratoires avec une nouvelle augmentation du taux du préciput, qui passe de 19 % en 2020 à 25 % en 2021 et 28 % en 2022, soit en 2022 un montant d’environ 192 M€ et de 170 M€ en 2021, contre moins de 100 M€ en 2020. Le préciput est un abondement financier directement versé aux établissements pour soutenir les laboratoires et les unités de recherche. Le préciput inclut, outre les frais généraux, des moyens permettant de développer les capacités d’action en matière de politique scientifique ;
 
-##### • le renforcement du soutien à la recherche partenariale entre les acteurs de la recherche publique et le secteur privé.
+- le renforcement du soutien à la recherche partenariale entre les acteurs de la recherche publique et le secteur privé.
 
 Le programme 172 a également comme objectif fondamental l’amélioration de la valorisation de la recherche publique et de sa contribution à l’innovation dans les entreprises, qu’il s’agisse d’accroître la valorisation et le transfert des résultats des laboratoires publics vers les partenaires économiques ou de favoriser directement la recherche et l’innovation au sein des entreprises. Cette volonté de contribuer à la compétitivité des entreprises et à la croissance est également le fil conducteur du programme d’investissements d’avenir (PIA) dont bénéficient les opérateurs du programme.
 
@@ -11088,11 +11076,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 36 358 815 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -14227,11 +14211,7 @@ Au regard des axes précités, l’ensemble des anciens projets a été réinter
 
 Biofonderie, plateforme de biologie de synthèse, lieu de production de démonstrateurs pour solutions d’ingénierie des systèmes biologiques. Ce projet, qui s’inscrit dans le projet régional francilien de création de quatre biofonderies au sein du DIM BioConvS (Domaine d’intérêt majeur BioConvergence pour la Santé), a fait l’objet d’une délibération de l’Assemblée générale du GIP le 25 novembre 2022 et de la signature d’un Bail emphythéotique avec la SEM Genopole le 29 novembre 2022.
 
-✇
-
 Protopia, ouverture d’un FoodTech Lab dans le domaine des protéines alternatives. Ce projet a été approuvé́ lors de l’Assemblée générale du 23 juin 2022, et doit être progressivement déployé en 2023 pour une mise en service en 2024.
-
-✇
 
 - Genopole a par ailleurs poursuivi les projets d’aménagement des bâtiments G1 et G2, avec la passation des marchés de travaux. Les travaux d’aménagement de G1 ont fait l’objet d’une réception fin 2022 et ceux concernant G2 ont été engagés en octobre 2022, pour une réception prévue en mars 2023.
 
@@ -17083,11 +17063,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -18879,11 +18855,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 287 694 989 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -21221,11 +21193,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 182 714 215 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -22628,11 +22596,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -23774,11 +23738,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

@@ -3854,9 +3854,7 @@ Les crédits de dévolution sont destinés à financer la contribution récurren
 
 Trois universités (Clermont 1, Toulouse 1 et Poitiers) ont obtenu en 2011 le transfert de propriété dans le cadre fixé par la loi du 10 août 2007 relative aux libertés et responsabilités des universités. Elles bénéficieront en 2014 des dotations de dévolution suivantes :
 
-- université Clermont 1 :6,14 M€ - université Toulouse 1 :5,00 M€ - université de Poitiers :10,80 M€
-
-soit un total de : 21,94 M€ Le montant en dépenses de fonctionnement consacré au financement de la dévolution du patrimoine est de 21,94 M€ en AE et en CP. DESAMIANTAGE, REHABILITATION ET MISE EN SECURITE DU CAMPUS DE JUSSIEU : 24,95 M€ en AE et 128,28 M€ en CP
+- université Clermont 1 :6,14 M€ - université Toulouse 1 :5,00 M€ - université de Poitiers :10,80 M€ soit un total de : 21,94 M€ Le montant en dépenses de fonctionnement consacré au financement de la dévolution du patrimoine est de 21,94 M€ en AE et en CP. DESAMIANTAGE, REHABILITATION ET MISE EN SECURITE DU CAMPUS DE JUSSIEU : 24,95 M€ en AE et 128,28 M€ en CP
 
 L’Établissement public d’aménagement universitaire de la région Île-de-France (EPAURIF), créé par décret n°2010-965 du 26 août 2010, est chargé de mettre en œuvre le schéma d’implantation immobilière universitaire en Île-de-France et d’assurer des missions de maîtrise d’ouvrage pour des établissements d’enseignement supérieur situés dans cette région. Il assure également la continuité des missions qu’exerçait l’établissement public du campus de Jussieu (EPCJ), auquel il s’est substitué, pour Jussieu et l’îlot Cuvier.
 
@@ -3960,9 +3958,7 @@ Les dépenses d’intervention sur cette action s’élèvent à 7,9 M€ dont :
 
 - 2,9 M€ sont destinés au fonctionnement de l’Institut de France ;
 
-- 1,8 M€ sont destinés à renforcer les capacités de gouvernance, de pilotage et de gestion du système universitaire
-
-(Conférence des présidents d’université et l’association Conférence permanente (Conférence des directeurs des écoles françaises d’ingénieurs, Conseil national des universités).
+- 1,8 M€ sont destinés à renforcer les capacités de gouvernance, de pilotage et de gestion du système universitaire (Conférence des présidents d’université et l’association Conférence permanente (Conférence des directeurs des écoles françaises d’ingénieurs, Conseil national des universités).
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2014 -->
@@ -6354,9 +6350,7 @@ Cette action concerne essentiellement le logement étudiant et la restauration u
 
 Dans le cadre de la subvention pour charges de service public versée par l’État au réseau des œuvres, 150,46 M€ en AE et CP sont destinés à financer les dépenses relatives à la gestion du logement et de la restauration universitaires, selon la répartition suivante. Le fonctionnement et les rémunérations des personnels : 148,68 M€ - les dépenses de fonctionnement du réseau des œuvres (105,14 M€) ;
 
-- la rémunération des personnels administratifs des CROUS chargés des résidences et des restaurants universitaires
-
-(43,54 M€ intégrant les pensions civiles).
+- la rémunération des personnels administratifs des CROUS chargés des résidences et des restaurants universitaires (43,54 M€ intégrant les pensions civiles).
 
 ### Autres dépenses liées aux aides indirectes : 1,78 M€
 
@@ -6770,9 +6764,7 @@ Plusieurs établissements et organismes apportent leur concours au financement d
 
 - de l’ASP (l’Agence de services et de paiement) pour 0,36 M€ en accompagnement des recrutements de personnels sous contrat de droit privé tels que les contrats uniques d’insertion ;
 
-- des universités à hauteur de 0,88 M€ parmi lesquelles les aides accordées par les CROUS au titre du FSDIE
-
-(0,09 M€) ;
+- des universités à hauteur de 0,88 M€ parmi lesquelles les aides accordées par les CROUS au titre du FSDIE (0,09 M€) ;
 
 - des collectivités territoriales à hauteur de 5,13 M€, dont 5,07 M€ au titre des bourses et aides accordées sur critères sociaux.
 
@@ -9142,9 +9134,7 @@ Le budget initial 2013 du CNRS se présente avec deux objectifs principaux : aug
 
 - le maintien du taux de promotion au niveau atteint suite au « plan Carrières » du MESR. Les moyens des unités de recherche progressent sous l’effet du rééquilibrage, décidé par le Gouvernement entre subventions récurrentes des organismes et financement sur projets de l’ANR, se traduisant par une augmentation visible des dotations globales des laboratoires (+19,6 % par rapport au budget voté de 2012). Le budget primitif du CNRS, proposé à 3 415,329 M€ en dépenses et en recettes (+94,406 M€, +2,8 %), est construit avec les moyens de l’État suivants : une subvention « récurrente » du MESR portée à 2 609,626 M€ (+76,101 M€, +3,0 %), une dotation versée au titre du dispositif post-doctoral, reconduite à 3,316 M€. Le budget primitif du CNRS intègre les mesures budgétaires prévues en LFI 2013 suivantes :
 
-- la hausse du taux de cotisation aux pensions civiles et à l’ATI, porté à 74,6 % au 1er janvier 2013
-
-(+51,449 M€) ;
+- la hausse du taux de cotisation aux pensions civiles et à l’ATI, porté à 74,6 % au 1er janvier 2013 (+51,449 M€) ;
 
 - un redéploiement de crédits ANR au bénéfice des moyens des laboratoires, dans le cadre du rééquilibrage entre financements récurrents et financements sur projets décidé par le gouvernement (+24,750 M€);
 
@@ -10777,9 +10767,7 @@ Cet objectif et ses deux indicateurs sont communs avec le programme 172 :
 
 - l’indicateur 5.1 mesure deux niveaux :
 
-- la participation aux projets sélectionnés par le programme cadre européen de recherche et développement
-
-(PCRD), qui traduit l’existence de collaborations européennes pour la réalisation de projets de recherche de qualité ;
+- la participation aux projets sélectionnés par le programme cadre européen de recherche et développement (PCRD), qui traduit l’existence de collaborations européennes pour la réalisation de projets de recherche de qualité ;
 
 - la coordination des projets sélectionnés, qui marque une prééminence dans la conception et la conduite du projet ;
 
@@ -11607,9 +11595,7 @@ Au tableau de financement, les emplois sont ramenés à 5,820 M€ (-0,284 M€)
 
 L’enveloppe d’investissement, soit 5,820 M€ en emplois, prévoit de nouvelles opérations et la continuité d’opérations en cours :
 
-- pour 2,000 M€, la SCSP permettra l’acquisition d’équipements scientifiques (0,600 M€) et informatiques
-
-(0,700 M€), ainsi que de certaines opérations de construction et d’aménagement immobilier (soit 0,700 M€) ;
+- pour 2,000 M€, la SCSP permettra l’acquisition d’équipements scientifiques (0,600 M€) et informatiques (0,700 M€), ainsi que de certaines opérations de construction et d’aménagement immobilier (soit 0,700 M€) ;
 
 - selon la présentation historique du CIRAD, les crédits ouverts sur SCSP « antérieures » et fléchés à hauteur de 2,698 M€ permettront la poursuite des opérations liées aux infrastructures et équipements de recherche (pour 1,200 M€), au système d’information (pour 1,000 M€) et aux constructions et aménagements (pour 0,498 M€) ;
 
@@ -12070,9 +12056,7 @@ FINANCEMENT DE L’ÉTAT
 
 L’IRD s’inscrit depuis 2009 dans une trajectoire de renforcement continu de la qualité budgétaire et comptable, d’amélioration des instruments de pilotage et de suivi financier et de rationalisation des fonctions support, dans un contexte marqué par le déménagement du siège de l’institut à Marseille et le changement de progiciel de gestion. Le budget initial témoigne de ce souci d’efficience et d’économie, le redéploiement de crédits ANR inscrit en LFI étant perçu par l’IRD comme un soutien supplémentaire au profit de son ambition de la recherche pour le développement. Le budget initial est voté à 234,373 M€ (+3,011 M€, +1,3 %), s’appuyant sur une subvention du MESR (programme 187) portée à 206,638 M€ (+4,344 M€, +2,1 %). Il tient compte des éléments suivants :
 
-- le financement par l’État de la hausse du taux de cotisation (part employeur) aux pensions civiles et à l’ATI
-
-(+3,235 M€) ;
+- le financement par l’État de la hausse du taux de cotisation (part employeur) aux pensions civiles et à l’ATI (+3,235 M€) ;
 
 - le redéploiement de crédits ANR au bénéfice des moyens des laboratoires (+1,109 M€). La SCSP du programme 187 représente 88,2 % des financements, en hausse sensible par rapport à 2012 (87,4 %). La dotation correspondant à la répartition du dispositif post-doctoral ministériel (programme 172) qui s’établit à 3 contrats (-3 par rapport à 2012), soit 36 « mois post-docs » et 0,105 M€ (-0,105 M€). Le budget est bâti avec une réserve de précaution dérogatoire notifiée par le MESR aux taux réduits (0,25 % sur l’assiette « masse salariale limitative » et 3,00 % sur l’assiette « autres dépenses ») de 1,586 M€, contre 1,637 M€ au budget primitif 2012. Les ressources propres s’affichent en régression par à 2012, à 27,630 M€ (-1,228 M€, -4,3 %) et représentent 11,8 % des financements (contre 12,5 % en 2012). Elles sont issues des contrats et soutiens finalisés à la recherche (22,000 M€, -12,0 %), des produits de l’activité de recherche et prestations de services (2,280 M€, +36,6 %) et des autres subventions et produits (3,350 M€, +53,1 %). Concernant les dépenses, la masse salariale totale s’élève (réserve comprise) à 170,707 M€ (+3,183 M€, +1,9 %) et représente 72,8 % des crédits ouverts au budget. Le tableau des emplois retrace 2 077,2 ETPT :
 
@@ -12085,9 +12069,7 @@ L’IRD s’inscrit depuis 2009 dans une trajectoire de renforcement continu de 
 
 Les moyens fléchés sur les opérations d’investissement programmé sont portés 4,641 M€ en CP (+4,285 M€, +1 203,7 %), au prix cependant d’une mise à zéro des dépenses d’investissement non programmé (logique de globalisation avec le fonctionnement courant). Au titre des opérations 2013, l’IRD prévoit notamment l’inscription de 0,600 M€ pour l'entretien des centres et représentations et le projet « OSE Guyamapa » (Observation spatiale de l'environnement, Guyane-Amapa). Au titre des opérations 2012 ou antérieures sont inscrits 2,741 M€ pour les principales opérations suivantes :
 
-- schéma directeur du système d'information et des télécommunications (1,000 M€), - schéma pluriannuel de stratégie immobilière (0,600 M€), - « Geosud » (équipement pour l'extension de la maison de télédétection, 0,050 M€), - extension du Laboratoire « 233 VIH-Sida » (0,047 M€), création et aménagement d'un insectarium I3/P3
-
-(« Vectopole », 0,100 M€), - ravalement de la façade nord du bâtiment principal du Centre de Bondy (dernière tranche, 0,079 M€),
+- schéma directeur du système d'information et des télécommunications (1,000 M€), - schéma pluriannuel de stratégie immobilière (0,600 M€), - « Geosud » (équipement pour l'extension de la maison de télédétection, 0,050 M€), - extension du Laboratoire « 233 VIH-Sida » (0,047 M€), création et aménagement d'un insectarium I3/P3 (« Vectopole », 0,100 M€), - ravalement de la façade nord du bâtiment principal du Centre de Bondy (dernière tranche, 0,079 M€),
 
 « Oceanomed » (regroupement d’unités d'enseignement et de recherche en océanologie sur le campus de Luminy, 2ème tranche, 0,400 M€).
 
@@ -19738,9 +19720,7 @@ Les crédits concernent :
 
 - des crédits à hauteur de 0,68 M€ en AE=CP destinés à la valorisation et la publication de la recherche, avec le soutien d’une dizaine d’éditeurs scientifiques et de recherche, à l’inventaire général, et au financement de recherches archéologiques sur le terrain, destinées à des associations ou à des collectivités territoriales. Ces crédits sont notamment affectés à la mise en œuvre de la politique du patrimoine culturel immatériel en France et à la réalisation d’opérations de recherche transversales sur les patrimoines ;
 
-- une subvention de 0,2 M€ en AE=CP au centre interrégional de conservation et de restauration du patrimoine
-
-(CICRP). Le Centre interdisciplinaire de conservation et restauration du patrimoine (CICRP) assure des missions de service public contribuant à la connaissance, la préservation et la restauration de biens culturels. Il intervient dans les domaines de la conservation préventive, de la conservation curative et de la restauration du patrimoine culturel relevant du domaine public ou du domaine privé protégé au titre des Monuments Historiques. Ses missions s'exercent notamment sous forme de conseil et d'assistance scientifique et technique auprès des responsables de collections publiques et des collectivités locales. Le CICRP est géré par un groupement d'intérêt public à caractère culturel constitué de l'État (ministère de la culture et de la communication), de la Ville de Marseille, du Conseil régional de Provence-Alpes-Côte-D’azur et du Conseil général des Bouches-du-Rhône. Créé par décision d'un comité interministériel d'aménagement du territoire, il est implanté sur 7 500 m2 des anciennes Manufactures des tabacs de Marseille.
+- une subvention de 0,2 M€ en AE=CP au centre interrégional de conservation et de restauration du patrimoine (CICRP). Le Centre interdisciplinaire de conservation et restauration du patrimoine (CICRP) assure des missions de service public contribuant à la connaissance, la préservation et la restauration de biens culturels. Il intervient dans les domaines de la conservation préventive, de la conservation curative et de la restauration du patrimoine culturel relevant du domaine public ou du domaine privé protégé au titre des Monuments Historiques. Ses missions s'exercent notamment sous forme de conseil et d'assistance scientifique et technique auprès des responsables de collections publiques et des collectivités locales. Le CICRP est géré par un groupement d'intérêt public à caractère culturel constitué de l'État (ministère de la culture et de la communication), de la Ville de Marseille, du Conseil régional de Provence-Alpes-Côte-D’azur et du Conseil général des Bouches-du-Rhône. Créé par décision d'un comité interministériel d'aménagement du territoire, il est implanté sur 7 500 m2 des anciennes Manufactures des tabacs de Marseille.
 
 <!-- p. 575 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 186 Recherche culturelle et culture scientifique 575 -->

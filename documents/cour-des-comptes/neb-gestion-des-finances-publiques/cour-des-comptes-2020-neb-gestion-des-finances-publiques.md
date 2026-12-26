@@ -158,9 +158,11 @@ La mission Gestion des finances publiques et des ressources humaines (GFPRH), do
 
 Elle se compose de quatre programmes qui peuvent être regroupés comme suit :
 
-● les programmes opérationnels de politique fiscale, comptable et douanière, mis en œuvre par les deux grandes directions à réseaux du MEFR, qui regroupent l’essentiel des CP de la mission (88,9 %) :
+- les programmes opérationnels de politique fiscale, comptable et douanière, mis en œuvre par les deux grandes directions à réseaux du MEFR, qui regroupent l’essentiel des CP de la mission (88,9 %) :
 
--le programme 156 Gestion fiscale et financière de l’État et du secteur public local dont le responsable est le directeur général des finances publiques ; - le programme 302 Facilitation et sécurisation des échanges dont le responsable est la directrice générale des douanes et des droits indirects ; ● les programmes correspondant à des actions à dimension interministérielle ou à des fonctions de soutien sur le périmètre ministériel (11,1 % des CP de la mission) :
+-le programme 156 Gestion fiscale et financière de l’État et du secteur public local dont le responsable est le directeur général des finances publiques ; - le programme 302 Facilitation et sécurisation des échanges dont le responsable est la directrice générale des douanes et des droits indirects ;
+
+- les programmes correspondant à des actions à dimension interministérielle ou à des fonctions de soutien sur le périmètre ministériel (11,1 % des CP de la mission) :
 
 -le programme 218 Conduite et pilotage des politiques économiques et financières7 dont la responsable est la secrétaire générale du MEFR, regroupe les crédits de plusieurs directions et services d’état-major du MEFR, dont certains animent des chantiers interministériels (Chorus et Chorus Portail Pro pour l’AIFE ; le système d'information de gestion des ressources humaines RenoiRH pour le CISIRH) ; - le programme 148 Fonction publique, placé sous la responsabilité du directeur général de l’administration et de la fonction publique, porte les crédits alloués à la formation des fonctionnaires de l’État, à l’action sociale interministérielle et à l’appui dans le domaine des ressources humaines.
 

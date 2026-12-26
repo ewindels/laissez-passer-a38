@@ -534,9 +534,7 @@ La grille AGGIR (autonomie, gérontologie, groupe iso-ressources) évalue la dé
 
 - le GIR 5 est composé des personnes qui sont capables de s'alimenter, s'habiller et se déplacer seules. Elles peuvent nécessiter une aide ponctuelle pour la toilette, la préparation des repas et le ménage ;
 
-- le GIR 6 regroupe les personnes qui n'ont pas perdu leur autonomie pour les actes discriminants de la vie quotidienne. Seules les personnes en GIR 1 à 4 sont éligibles à l’APA. Les personnes en GIR 5 et 6 peuvent bénéficier de l’action sociale des caisses d’assurance vieillesse ou de l’aide ménagère du département. Les données APA citées sont issues de l'enquête annuelle sur les bénéficiaires de l’aide sociale départementale réalisée par la DREES auprès des conseils généraux. Les données portant sur le mois de décembre 2012 sont des données provisoires, en partie estimées. Pour l’élaboration de la carte, le nombre de bénéficiaires de l’APA a été rapporté à l’effectif des personnes âgées de 75 ans et plus au 1
-
-er janvier 2012 (données arrêtées en janvier 2013). Pour plus de précisions sur l’allocation personnalisée d’autonomie, se référer, sur le site de la DREES, à :
+- le GIR 6 regroupe les personnes qui n'ont pas perdu leur autonomie pour les actes discriminants de la vie quotidienne. Seules les personnes en GIR 1 à 4 sont éligibles à l’APA. Les personnes en GIR 5 et 6 peuvent bénéficier de l’action sociale des caisses d’assurance vieillesse ou de l’aide ménagère du département. Les données APA citées sont issues de l'enquête annuelle sur les bénéficiaires de l’aide sociale départementale réalisée par la DREES auprès des conseils généraux. Les données portant sur le mois de décembre 2012 sont des données provisoires, en partie estimées. Pour l’élaboration de la carte, le nombre de bénéficiaires de l’APA a été rapporté à l’effectif des personnes âgées de 75 ans et plus au 1 er janvier 2012 (données arrêtées en janvier 2013). Pour plus de précisions sur l’allocation personnalisée d’autonomie, se référer, sur le site de la DREES, à :
 
 - Ėtudes et Résultats « Les bénéficiaires de l’aide sociale départementale en 2012 », à paraître fin septembre 2013 - Document de travail, série statistiques, n°176, février 2013 « Les bénéficiaires de l’aide sociale départementale en 2011 ».
 
@@ -930,9 +928,7 @@ Précisions méthodologiques : Les lits ou places pris en compte concernent les 
 
 - enfants handicapés : établissements pour déficients mentaux, établissements pour polyhandicapés, établissements pour troubles du comportement, établissements pour handicapés moteurs, établissements pour déficients sensoriels, services d’éducation spéciale et de soins à domicile (SESSAD) ;
 
-- adultes handicapés : maisons d’accueil spécialisées (MAS), foyers d’accueil médicalisés (FAM), établissements et services de réinsertion professionnelle, services de soins à domicile (SSIAD) et services d‘accompagnement médico-social pour adultes handicapés (SAMSAH). Les taux d’équipement départementaux sont calculés en rapportant le nombre de places ou de lits installés à la population par tranche d’âge (0 - 19 ans pour les enfants et 20 - 59 ans pour les adultes), au 1
-
-er janvier 2009, multiplié par 1 000 habitants.
+- adultes handicapés : maisons d’accueil spécialisées (MAS), foyers d’accueil médicalisés (FAM), établissements et services de réinsertion professionnelle, services de soins à domicile (SSIAD) et services d‘accompagnement médico-social pour adultes handicapés (SAMSAH). Les taux d’équipement départementaux sont calculés en rapportant le nombre de places ou de lits installés à la population par tranche d’âge (0 - 19 ans pour les enfants et 20 - 59 ans pour les adultes), au 1 er janvier 2009, multiplié par 1 000 habitants.
 
 <!-- p. 40 -->
 <!-- entete-page: 38 Partie I – Données de cadrage -->

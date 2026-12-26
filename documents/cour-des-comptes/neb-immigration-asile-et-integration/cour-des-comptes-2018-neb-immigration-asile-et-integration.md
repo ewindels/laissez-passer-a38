@@ -370,21 +370,21 @@ Le programme 303 a été abondé de 0,77 M€ d’AE non engagés et de 1,75 M�
 
 La mission Immigration Asile et Intégration bénéficie, pour une part significative, de fonds de concours destinés principalement à financer les actions relevant :
 
-• du programme 303
+- du programme 303
 
-• 02 « Garantie de l’exercice du droit d’asile » ;
+- 02 « Garantie de l’exercice du droit d’asile » ;
 
-• 03 « Lutte contre l’immigration irrégulière » ;
+- 03 « Lutte contre l’immigration irrégulière » ;
 
-• 04 « Soutien ».
+- 04 « Soutien ».
 
-• du programme 104
+- du programme 104
 
-• 11 « Accueil des étrangers primo-arrivant »
+- 11 « Accueil des étrangers primo-arrivant »
 
-• 12 « Accompagnement des étrangers primo-arrivants » ;
+- 12 « Accompagnement des étrangers primo-arrivants » ;
 
-• 15 « Accompagnement des réfugiés ».
+- 15 « Accompagnement des réfugiés ».
 
 Ces fonds de concours sont abondés principalement par les fonds européens dédiés aux thématiques de l’immigration, de l’asile et de l’intégration (FAMI et FSI15) et par des fonds britanniques soutenant l’accueil des demandeurs d’asile.
 
@@ -575,14 +575,12 @@ Source : DGEF, février 2019
 
 L’action 03, « Lutte contre l’immigration irrégulière », connaît une sur-exécution de 0,6 M€ en AE et 3,6 M€ en CP (hors fonds de concours). Par UB, cet écart résulte principalement des facteurs suivants :
 
-• La sur-exécution la plus importante concerne les dépenses de
-
-fonctionnement hôtelier des centres de rétention administrative (CRA – UB8) (+ 6,2 en AE et + 3,3 en CP). Elle résulte d’un nombre plus important de personnes, placées en CRA, et de dépenses liées à des mesures d’accompagnement des migrants dans le Calaisis et le Dunkerquois à la suite d’une décision du 31 juillet 2017 du Conseil d’État (n°412125). L’écart entre AE et CP s’explique par la signature de contrats ayant donné lieu à des engagements mais sans paiements à ce stade.
+- La sur-exécution la plus importante concerne les dépenses de fonctionnement hôtelier des centres de rétention administrative (CRA – UB8) (+ 6,2 en AE et + 3,3 en CP). Elle résulte d’un nombre plus important de personnes, placées en CRA, et de dépenses liées à des mesures d’accompagnement des migrants dans le Calaisis et le Dunkerquois à la suite d’une décision du 31 juillet 2017 du Conseil d’État (n°412125). L’écart entre AE et CP s’explique par la signature de contrats ayant donné lieu à des engagements mais sans paiements à ce stade.
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 31 -->
 
-• Les dépenses d’éloignement connaissent une sous-exécution significative (- 8,2 M€ en AE et - 8,7 M€ en CP) en raison des difficultés de déploiement d’un nouveau marché de prestations de billetterie qui ont engendré un nombre important de factures en attente de paiement. Ces factures seront payées sur l’exercice 2019 et financées par un report de crédit.
+- Les dépenses d’éloignement connaissent une sous-exécution significative (- 8,2 M€ en AE et - 8,7 M€ en CP) en raison des difficultés de déploiement d’un nouveau marché de prestations de billetterie qui ont engendré un nombre important de factures en attente de paiement. Ces factures seront payées sur l’exercice 2019 et financées par un report de crédit.
 
 Les ressources issues des fonds de concours rattachés à l’action 03 sont sous-exécutées en 2018, en particulier celles rattachés à la gestion des CRA (- 6,5 M€ en AE et en CP) résultant d’une ouverture tardive (octobre 2018) qui a contraint leur exécution. Sur l’UB « éloignement », ces ressources ont, à l’image des crédits de droit commun, pâti des dysfonctionnements du marché de billetterie.
 
@@ -837,15 +835,13 @@ Source : DGEF février 2019
 
 Pour le programme 303, l’échéancier des CP à couvrir porte sur :
 
-• Le financement des programmes immobiliers et du fonctionnement des
+- Le financement des programmes immobiliers et du fonctionnement des
 
 CRA ;
 
-• Le paiement du marché PRAHDA engagé en 2017 pour une durée de
+- Le paiement du marché PRAHDA engagé en 2017 pour une durée de cinq ans ;
 
-cinq ans ;
-
-• Les investissements informatiques de l’action 04 du programme.
+- Les investissements informatiques de l’action 04 du programme.
 
 Le volume des AE non engagées (AENE) au 31 décembre 2018 est marginal (1,5 M€).
 
@@ -884,13 +880,11 @@ En effet, le PAP 2019 souligne que la programmation des crédits présente un é
 
 Cet écart est essentiellement justifié par :
 
-• Des mesures nouvelles : la volonté d’augmenter le nombre de places en
+- Des mesures nouvelles : la volonté d’augmenter le nombre de places en
 
 CRA (+ 48 M€) et la prise en compte de mesures arbitrées lors du comité interministériel à l’intégration du 5 juin 2018 (89,2M€) ;
 
-• Un tendanciel en hausse : l’actualisation des besoins d’ADA et
-
-d’hébergement en raison de la croissance de la demande d’asile (+ 64,5 M€) ;
+- Un tendanciel en hausse : l’actualisation des besoins d’ADA et d’hébergement en raison de la croissance de la demande d’asile (+ 64,5 M€) ;
 
 A ces mesures nouvelles s’ajoutent des mesures de périmètre : en effet la gestion des centres d’hébergement d’urgence – migrants (CHUM) d’Ile-de-France a été transférée en 2019 du programme 177 vers les programme 303 (+99,7 M€) et 104 (+19,1 M€).
 
@@ -1043,21 +1037,13 @@ Source : SI asile
 
 Quatre facteurs sont avancés par la DGEF pour expliquer l’écart constaté en 2018 entre prévision et la réalité de la demande d’asile, sans que cette direction soit en mesure d’évaluer le poids de chacun d’entre eux :
 
-• L’ouverture de nouveaux créneaux de rendez-vous au sein des guichets
+- L’ouverture de nouveaux créneaux de rendez-vous au sein des guichets uniques permettant à un volume plus important de demandeurs de déposer leur demande d’asile. Il s’agit d’opérations dites de « déstockage » des GUDA ;
 
-uniques permettant à un volume plus important de demandeurs de déposer leur demande d’asile. Il s’agit d’opérations dites de « déstockage » des GUDA ;
+- L’augmentation des mouvements secondaires de demandeurs d’asile ayant effectué leur première demande en Allemagne ;
 
-• L’augmentation des mouvements secondaires de demandeurs d’asile
+- L’essor de la route migratoire via l’Espagne pour les demandeurs issus d’Afrique de l’Ouest ;
 
-ayant effectué leur première demande en Allemagne ;
-
-• L’essor de la route migratoire via l’Espagne pour les demandeurs issus
-
-d’Afrique de l’Ouest ;
-
-• L’accélération de l’arrivée en France de demandeurs d’asile en
-
-provenance d’Italie.
+- L’accélération de l’arrivée en France de demandeurs d’asile en provenance d’Italie.
 
 La complexité de l’évaluation des flux de demandeurs d’asile conduit à considérer que les prévisions, telles qu’elles sont produites actuellement, ne sont pas fiables. Elle devrait conduire le responsable de programme à retenir des hypothèses plus prudentes. Ainsi, en l’absence d’informations robustes permettant d’anticiper un fléchissement de la demande d’asile, la DGEF pourrait s’appuyer sur la croissance annuelle moyenne des exercices précédents. Cela permettrait de limiter les conséquences budgétaires de la sous-estimation des flux (Cf. 2.3.).
 
@@ -1097,17 +1083,11 @@ Cette difficulté s’ajoute à la complexité du dispositif d’hébergement d�
 
 Selon la DGEF, une structuration du dispositif d’hébergement est en cours. Elle vise à organiser le parc autour de trois niveaux de prise en charge, en fonction du statut des personnes :
 
-• les centres d’accueil et d’examen des situations (CAES) destinés à une
+- les centres d’accueil et d’examen des situations (CAES) destinés à une mise à l’abri avec évaluation immédiate des situations ;
 
-mise à l’abri avec évaluation immédiate des situations ;
+- l’hébergement d’urgence des demandeurs d’asile (ATSA, HUDA déconcentré, CAO, PRAHDA, cf. encadré ci-après) dont l’objectif serait d’accueillir en priorité les demandeurs d’asile sous procédure accélérée et sous procédure Dublin, moyennant un « rapprochement des normes d’accueil entre ces sous-catégories » ;
 
-• l’hébergement d’urgence des demandeurs d’asile (ATSA, HUDA
-
-déconcentré, CAO, PRAHDA, cf. encadré ci-après) dont l’objectif serait d’accueillir en priorité les demandeurs d’asile sous procédure accélérée et sous procédure Dublin, moyennant un « rapprochement des normes d’accueil entre ces sous-catégories » ;
-
-• les centres d’accueil des demandeurs d’asile (CADA) destinés à un
-
-accompagnement renforcé pour les demandeurs d’asile en procédure normale.
+- les centres d’accueil des demandeurs d’asile (CADA) destinés à un accompagnement renforcé pour les demandeurs d’asile en procédure normale.
 
 [^30]: 30 Cf. référé du premier président au premier ministre n° S 2015 0977 1, en date du 30 juillet 2015 sur l’accueil et l’hébergement des demandeurs d’asile.
 
@@ -1221,13 +1201,13 @@ La différence entre le budget global et le montant de la SCSP résulte notammen
 
 La subvention notifiée s’élève à 173,9 M€, inférieure à la première notification de 174,62 M€. Elle a été versée en quatre fois :
 
-• février 2018 (25 % de la SCSP – 43,6 M€) ;
+- février 2018 (25 % de la SCSP – 43,6 M€) ;
 
-• mai 2018 (35 % de la SCSP – 61,1 M€) ;
+- mai 2018 (35 % de la SCSP – 61,1 M€) ;
 
-• septembre 2018 (30 % de la SCSP -  52,4 M€) ;
+- septembre 2018 (30 % de la SCSP - 52,4 M€) ;
 
-• décembre 2018 (10% de la SCSP -  16,7 M€).
+- décembre 2018 (10% de la SCSP - 16,7 M€).
 
 L’évolution à moyen terme des subventions pour charges de service public des deux opérateurs de la mission est présentée en annexe n°4.
 
@@ -1305,16 +1285,16 @@ La mission développe cinq objectifs et sept indicateurs associés. Ces objectif
 
 3.2.1.1 L’évaluation du programme 303 est organisée autour de trois objectifs et cinq indicateurs :
 
-• optimiser la prise en charge des demandeurs d’asile ;
+- optimiser la prise en charge des demandeurs d’asile ;
 
 [^34]: 34 Art. L. 741-2-1.- « Lors de l'enregistrement de sa demande d'asile, l'étranger est informé des langues dans lesquelles il peut être entendu lors de l'entretien personnel mené par l'Office français de protection des réfugiés et apatrides en application de l'article L. 723-6. Il indique celle dans laquelle il préfère être entendu. Il est informé que ce choix lui est opposable pendant toute la durée d'examen de sa demande, y compris en cas de recours devant la Cour nationale du droit d'asile, et que, à défaut de choix de sa part ou dans le cas où sa demande ne peut être satisfaite, il peut être entendu dans une langue dont il a une connaissance suffisante. Le présent article ne fait pas obstacle à ce que, à tout instant, l'étranger puisse à sa demande être entendu en français. La contestation du choix de la langue de procédure ne peut intervenir qu'à l'occasion du recours devant la Cour nationale du droit d'asile contre la décision de l'office, dans les conditions fixées à l'article L. 733-5. Les modalités d'application du présent article sont définies par décret en Conseil d'Etat. »
 
 <!-- p. 57 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 57 -->
 
-• réduire les délais de traitement de la demande d’asile ;
+- réduire les délais de traitement de la demande d’asile ;
 
-• améliorer l’efficacité de la lutte contre l’immigration irrégulière.
+- améliorer l’efficacité de la lutte contre l’immigration irrégulière.
 
 Les indicateurs de l’objectif n°1 (1.1 : part des demandeurs d’asile hébergés et 1.2 : part des places occupées par les demandeurs d’asile et autres personnes autorisées) ont évolué en 2018.
 
@@ -1328,9 +1308,9 @@ L’objectif 3 « améliorer l’efficacité de la lutte contre l’immigration 
 
 3.2.1.2 Le programme 104 organise ses indicateurs autour de l’atteinte de deux objectifs :
 
-• améliorer les conditions d’accueil et d’intégration des étrangers ;
+- améliorer les conditions d’accueil et d’intégration des étrangers ;
 
-• améliorer l’efficacité du traitement des dossiers de naturalisation.
+- améliorer l’efficacité du traitement des dossiers de naturalisation.
 
 [^35]: 35 Article R. 744-12 du CESEDA alinéa 1 et 2. 36 Plan d’action « garantir le droit d’asile, mieux maîtriser les flux migratoires » 12 juillet 2017.
 
@@ -1420,17 +1400,11 @@ Cet objectif a été réaffirmé dans son principe et renforcé dans ses modalit
 
 Plusieurs délais peuvent être utilisé pour évaluer la performance de l’OFPRA :
 
-• Le délai moyen d’instruction des dossiers qui représente le nombre de
+- Le délai moyen d’instruction des dossiers qui représente le nombre de jours écoulés entre la date d’introduction de la demande et la date de décision, rapporté au total des décisions prises, toutes procédures confondues, au cours de la période donnée. Il s’agit de l’indicateur officiel de la mission concernant les délais.
 
-jours écoulés entre la date d’introduction de la demande et la date de décision, rapporté au total des décisions prises, toutes procédures confondues, au cours de la période donnée. Il s’agit de l’indicateur officiel de la mission concernant les délais.
+- Le délai médian d’instruction des dossiers qui prend en compte le déstockage (lequel fait automatiquement augmenter le premier délai sans rendre compte de l’effort fait pour traiter les dossiers anciens). L’opérateur considère qu’il rend mieux compte du travail de l’Office.
 
-• Le délai médian d’instruction des dossiers qui prend en compte le
-
-déstockage (lequel fait automatiquement augmenter le premier délai sans rendre compte de l’effort fait pour traiter les dossiers anciens). L’opérateur considère qu’il rend mieux compte du travail de l’Office.
-
-• Le délai théorique décompte le niveau du stock rapporté à la capacité de
-
-traitement par mois.
+- Le délai théorique décompte le niveau du stock rapporté à la capacité de traitement par mois.
 
 En 2018, l’indicateur officiel de la mission n’est pas renseigné : la DGEF indique que l’opérateur n’a pas communiqué la donnée depuis juillet 2018. Ce délai était de 185 jours en 2017. La prévision actualisée pour 2018 figurant dans le PAP 2019 est de 115 jours. Elle est bâtie sur la moyenne du premier semestre, qui était de 140 jours. Il n’est pas possible de connaitre la donnée réalisée.
 
@@ -1515,9 +1489,9 @@ Deux mouvements sociaux ont par ailleurs durablement entravé les travaux de la 
 
 En conséquence, les délais moyens, prévisibles et constatés augmentent37 :
 
-• 9 mois et 10 jours pour le premier contre 6 mois et 12 jours en 2017 ;
+- 9 mois et 10 jours pour le premier contre 6 mois et 12 jours en 2017 ;
 
-• 6 mois et 15 jours pour le deuxième contre 5 mois et 6 jours en 2017.
+- 6 mois et 15 jours pour le deuxième contre 5 mois et 6 jours en 2017.
 
 En 2018, la CNDA a bénéficié d’un renforcement supplémentaire de ses effectifs. Ils atteignent 491 agents permanents (contre 367 en 2016 (exécuté) et 410 en 2017) : un renfort de 51 ETP avait été prévu en LFI mais il a été multiplié par deux en cours d’exercice.
 

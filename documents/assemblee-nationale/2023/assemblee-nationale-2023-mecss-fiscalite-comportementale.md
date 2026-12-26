@@ -61,9 +61,7 @@ Il faut également ajouter la taxe sur les boissons dites « prémix » (6), ins
 
 Exemptées d’accise, les boissons ne contenant pas d’alcool sont soumises à plusieurs contributions, en plus d’un taux de TVA à 5,5 % (7) :
 
-- la contribution prévue par le code général des impôts (8) avec deux composantes, l’une frappant certains produits liquides (eaux à boire, boissons autres que les jus de fruits et de légumes avec un titre alcoolémique volumique n’excédant pas 0,6 % en volume, eaux
-
-(1) La dénomination de « bière » ne couvre, sur les plans douanier et fiscal, que les bières de malt et leurs mélanges avec d’autres boissons (panachés), en excluant donc les bières de gingembre, les bières d’herbes ou les boissons dites « malton ». Cf. BOI-TCA-BNA-10, §40 à 100.
+- la contribution prévue par le code général des impôts (8) avec deux composantes, l’une frappant certains produits liquides (eaux à boire, boissons autres que les jus de fruits et de légumes avec un titre alcoolémique volumique n’excédant pas 0,6 % en volume, eaux (1) La dénomination de « bière » ne couvre, sur les plans douanier et fiscal, que les bières de malt et leurs mélanges avec d’autres boissons (panachés), en excluant donc les bières de gingembre, les bières d’herbes ou les boissons dites « malton ». Cf. BOI-TCA-BNA-10, §40 à 100.
 
 (2) Le droit européen établit le régime général d’accise, arrête la définition des produits soumis aux accises en précisant la structure de ces droits d’accise et fixe les niveaux d’accises minimaux qui doivent être appliqués à chaque catégorie de boisson alcoolique. Au total, si le droit européen fixe de faibles taux minimaux, les États membres ont toute capacité pour appliquer des taux d’accise supérieurs. À l’inverse, les boissons qui ne contiennent pas d’alcool ne sont pas encadrées par le droit européen, même si des principes des traités peuvent s’y appliquer. Cf. directive 2020/262 du 19 décembre 2019 ; directive 2020/1151 du 29 juillet 2020 ; directive 92/84/CEE du 19 octobre 1992.
 

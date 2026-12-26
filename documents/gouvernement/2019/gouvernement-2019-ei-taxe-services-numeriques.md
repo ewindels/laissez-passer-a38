@@ -108,9 +108,8 @@ La France travaille activement avec l’ensemble de ses partenaires au sein de l
 
 Elle a également activement soutenu la Commission européenne afin d’obtenir la mise en œuvre de solutions à l’échelle européenne. Cette dernière a ainsi soumis au Conseil européen, le 21 mars 2018, deux propositions de directive :
 
-➢ Un premier projet3 ayant pour objet de modifier, à terme, la répartition entre États membres des revenus des sociétés ayant une présence numérique significative, tels qu’ils sont appréhendés pour les besoins de l’impôt sur les sociétés. Toutefois, la mise en œuvre d’une telle solution dépend étroitement des travaux conduits au sein de l’OCDE, de façon que les règles adoptées en matière d’impôt sur les sociétés entre États membres soient cohérentes avec celles appliquées par les États tiers, s’agissant d’entreprises multinationales ; ➢ Un second projet4 ayant pour objet de mettre en place rapidement, et de façon intérimaire,
-
-une taxe sur le chiffre d’affaires tiré de certains services numériques réalisés par des entreprises appartenant à des groupes de grande envergure. Cette option permet de répondre partiellement à la problématique soulevée et s’appliquerait de manière transitoire, le temps qu’un compromis soit trouvé sur le premier projet.
+- Un premier projet3 ayant pour objet de modifier, à terme, la répartition entre États membres des revenus des sociétés ayant une présence numérique significative, tels qu’ils sont appréhendés pour les besoins de l’impôt sur les sociétés. Toutefois, la mise en œuvre d’une telle solution dépend étroitement des travaux conduits au sein de l’OCDE, de façon que les règles adoptées en matière d’impôt sur les sociétés entre États membres soient cohérentes avec celles appliquées par les États tiers, s’agissant d’entreprises multinationales ;
+- Un second projet4 ayant pour objet de mettre en place rapidement, et de façon intérimaire, une taxe sur le chiffre d’affaires tiré de certains services numériques réalisés par des entreprises appartenant à des groupes de grande envergure. Cette option permet de répondre partiellement à la problématique soulevée et s’appliquerait de manière transitoire, le temps qu’un compromis soit trouvé sur le premier projet.
 
 À ce jour, aucun accord au niveau européen sur un périmètre satisfaisant dont la mise en œuvre interviendrait dès 2019 n’a pu être conclu. En effet, seule une harmonisation européenne des taxes sur le chiffre d’affaires frappant les services de publicité ciblée, à compter de 2022, paraît accessible, l’atteinte d’un consensus restant toutefois très incertaine.
 
@@ -125,9 +124,8 @@ une taxe sur le chiffre d’affaires tiré de certains services numériques réa
 
 Aujourd’hui, les revenus tirés des services numériques font l’objet d’une taxation spécifique au niveau national uniquement lorsque ces services participent de la diffusion de contenus audiovisuels. Ainsi, l’article 1609 sexdecies B du code général des impôts institue une taxe « sur la diffusion en vidéo physique et en ligne de contenus audiovisuels » qui frappe notamment :
 
-➢ Le prix d’achat par des utilisateurs de services de vidéo à la demande (à l’unité ou par abonnement) ; ➢ Les revenus publicitaires des plateformes qui mettent gratuitement à la disposition du
-
-public des vidéos à la demande.
+- Le prix d’achat par des utilisateurs de services de vidéo à la demande (à l’unité ou par abonnement) ;
+- Les revenus publicitaires des plateformes qui mettent gratuitement à la disposition du public des vidéos à la demande.
 
 Le taux de la taxe est de 2%, un abattement de 2/3 étant appliqué sur les revenus publicitaires des plateformes qui permettent le partage de contenus audiovisuels créés par des utilisateurs privés. Son produit, évalué à 25 millions d’euros en 2018, est essentiellement issu de la vente de vidéos à la demande et affecté au Centre national du cinéma et de l’image animée.
 
@@ -164,7 +162,7 @@ Conformément à l’article 34 de la Constitution, la loi fixe les règles conc
 
 La mesure proposée a pour objectifs :
 
-➢ De produire de nouvelles recettes, à hauteur d’environ 400 millions d’euros au titre de
+- De produire de nouvelles recettes, à hauteur d’environ 400 millions d’euros au titre de
 
 2019, auprès des grandes entreprises du secteur numérique qui tirent des revenus élevés de l’activité des internautes localisés en France ; ➢ De répondre à un impératif d’équité fiscale dans un contexte où le secteur numérique
 
@@ -191,9 +189,8 @@ L’option retenue, en cohérence avec l’approche retenue par la Commission da
 
 Sont donc retenues deux catégories de services taxables caractérisés par la part importante de la participation des internautes à la création de valeur :
 
-➢ L’intermédiation entre internautes : cette prestation met en relation deux utilisateurs qui partagent des intérêts complémentaires (par exemple, un acheteur et un vendeur). Les utilisateurs peuvent être indifféremment des professionnels (BtoB) ou des particuliers (CtoC) ou les deux (BtoC). Lorsque l’intermédiation permet la réalisation d’une opération économique (achat d’un bien ou d’un service, physique ou numérique), seule la prestation d’intermédiation est taxée, à l’exclusion de l’opération économique sous-jacente ; ➢ La fourniture de prestations de ciblage publicitaire : ces prestations permettent à des
-
-annonceurs de placer un message publicitaire ou un lien commercial sur une page internet en fonction des données individuelles5, à l’instar des mots-clefs qu’il a renseignés dans des moteurs de recherche, de l’internaute qui la consulte. Elle leur permet de personnaliser les messages qui lui sont transmis, afin de permettre une adéquation parfaite entre sa préférence et la mise en avant d’un produit ou d’un service.
+- L’intermédiation entre internautes : cette prestation met en relation deux utilisateurs qui partagent des intérêts complémentaires (par exemple, un acheteur et un vendeur). Les utilisateurs peuvent être indifféremment des professionnels (BtoB) ou des particuliers (CtoC) ou les deux (BtoC). Lorsque l’intermédiation permet la réalisation d’une opération économique (achat d’un bien ou d’un service, physique ou numérique), seule la prestation d’intermédiation est taxée, à l’exclusion de l’opération économique sous-jacente ;
+- La fourniture de prestations de ciblage publicitaire : ces prestations permettent à des annonceurs de placer un message publicitaire ou un lien commercial sur une page internet en fonction des données individuelles5, à l’instar des mots-clefs qu’il a renseignés dans des moteurs de recherche, de l’internaute qui la consulte. Elle leur permet de personnaliser les messages qui lui sont transmis, afin de permettre une adéquation parfaite entre sa préférence et la mise en avant d’un produit ou d’un service.
 
 [^5]: 5 Ces données peuvent être ou non des données personnelles. Le principal modèle de collecte de ces données est celui des moteurs de recherche, généralistes ou spécialisés (y compris les comparateurs), pour lesquels les mots-clefs renseignés sont une information directe sur l’intérêt immédiat du consommateur, qui est valorisable. Le modèle qui croît le plus est celui des réseaux sociaux, reposant sur le principe d’un partage par l’utilisateur d’informations le caractérisant. Enfin, de manière plus générale, le fonctionnement d’internet permet à tout éditeur d’un site internet de recueillir (ou de permettre à des tiers de recueillir) des informations sur le comportement d’un internaute qui consulte son site (cookies, pixels invisibles, …). Les données recueillies séparément sur chaque site peuvent être coordonnées pour suivre le comportement de l’internaute et adapter un contenu publicitaire sur la base de ce comportement.
 
@@ -204,9 +201,10 @@ La vente à des tiers des données des internautes, qui permet d’améliorer l�
 
 3.1.1.2 Au contraire, les autres services numériques sont caractérisés par des mécanismes de création de valeur plus classiques et peuvent être appréhendés au moyen des outils fiscaux traditionnels. Ils sont donc hors du champ de la nouvelle taxe. Tel est en particulier le cas :
 
-➢ De la fourniture directe de contenus numériques (vidéos, audios, applications et logiciels, y compris les jeux) ; ➢ De la fourniture de services de stockage de données en ligne ; ➢ De la vente de biens en ligne ; ➢ Des services de publicité en ligne non ciblés (apparition de la même publicité pour tous
-
-les internautes consultant la même page internet).
+- De la fourniture directe de contenus numériques (vidéos, audios, applications et logiciels, y compris les jeux) ;
+- De la fourniture de services de stockage de données en ligne ;
+- De la vente de biens en ligne ;
+- Des services de publicité en ligne non ciblés (apparition de la même publicité pour tous les internautes consultant la même page internet).
 
 Par ailleurs, une taxation de ces autres services aurait été susceptible d’avoir un impact direct sur les prix appliqués aux consommateurs finaux.
 
@@ -222,16 +220,14 @@ Afin de caractériser l’activité d’internautes situés en France, la simple
 
 Pour cette raison, des règles de rattachement au territoire national plus directement liées à cette valorisation et adaptées à chacune des catégories de services, sont retenues :
 
-➢ Un service de publicité sera regardé comme fourni en France au cours d’une année donnée
-
-si au moins un message publicitaire est affiché, au cours de cette même année, auprès d’un internaute localisé en France, quelles que soient les nationalités respectives de l’acheteur et du vendeur du service de publicité ;
+- Un service de publicité sera regardé comme fourni en France au cours d’une année donnée si au moins un message publicitaire est affiché, au cours de cette même année, auprès d’un internaute localisé en France, quelles que soient les nationalités respectives de l’acheteur et du vendeur du service de publicité ;
 
 <!-- p. 10 -->
 <!-- pied-page: 10 -->
 
-➢ Un service de vente de données d’utilisateurs sera regardé comme fourni en France si cette vente porte sur des données générées ou collectées à partir de l’activité d’au moins un internaute localisé en France ; ➢ Un service d’intermédiation permettant de réaliser, au moyen d’une interface numérique, des transactions entre utilisateurs sera regardé comme fourni en France au cours d’une année donnée si au moins l’une des transactions réalisées au cours de cette année implique un utilisateur localisé en France (acheteur ou vendeur) ; ➢ Un service d’intermédiation ne permettant pas la réalisation de transaction au moyen
-
-d’une interface numérique6 sera regardé comme fourni en France au cours d’une année donnée si un au moins internaute dispose, lors de cette année, d’un compte actif ouvert depuis la France auprès de ce service.
+- Un service de vente de données d’utilisateurs sera regardé comme fourni en France si cette vente porte sur des données générées ou collectées à partir de l’activité d’au moins un internaute localisé en France ;
+- Un service d’intermédiation permettant de réaliser, au moyen d’une interface numérique, des transactions entre utilisateurs sera regardé comme fourni en France au cours d’une année donnée si au moins l’une des transactions réalisées au cours de cette année implique un utilisateur localisé en France (acheteur ou vendeur) ;
+- Un service d’intermédiation ne permettant pas la réalisation de transaction au moyen d’une interface numérique6 sera regardé comme fourni en France au cours d’une année donnée si un au moins internaute dispose, lors de cette année, d’un compte actif ouvert depuis la France auprès de ce service.
 
 Dès lors qu’un service sera, au regard de ces règles, considéré comme étant fourni en France au cours d’une année donnée, il sera soumis à l’impôt, sous réserve du respect des seuils d’assujettissement (3.1.4). La proportion de l’activité des utilisateurs de ce service qui sont localisés en France par rapport à l’activité de l’ensemble des utilisateurs du service sera prise en compte dans le calcul de la base imposable (3.3.2).
 
@@ -317,7 +313,11 @@ Seront redevables les personnes qui encaissent des sommes en contrepartie de la 
 
 Compte tenu de la complexité du marché de la publicité en ligne et du nombre d’intermédiaires, le projet précise, au-delà de ce que prévoit le projet de directive, quels acteurs seront redevables dans l’optique, d’une part, d’éviter une taxation en cascade et, d’autre part, d’appréhender l’ensemble des revenus directement tirés du ciblage publicitaire. Sont ainsi spécifiquement visés les prestataires qui commercialisent auprès des annonceurs, ou des personnes que ces derniers mandatent, des solutions techniques permettant d’acheter des espaces publicitaires situés sur la page d’un internaute particulier ou d’optimiser ces achats, à savoir notamment :
 
-➢ Les services d’achat des grandes entreprises du secteur numérique offrant des espaces ciblés positionnés sur les sites qu’ils éditent, en particulier les moteurs de recherche et les réseaux sociaux, ou sur les sites de leurs clients ; ➢ Les services des plateformes d’achat21 via les bourses automatisées d’achat/vente d’espaces publicitaires ciblés ; ➢ Les services des serveurs publicitaires22, qui hébergent les créations publicitaires et permettent techniquement leur diffusion de manière ciblée à un internaute identifié ; ➢ Les services des plateformes de gestion de données et de ventes de données fournis aux acheteurs de ces espaces ; ➢ Les services de contrôle publicitaire et de mesure de performance des campagnes23.
+- Les services d’achat des grandes entreprises du secteur numérique offrant des espaces ciblés positionnés sur les sites qu’ils éditent, en particulier les moteurs de recherche et les réseaux sociaux, ou sur les sites de leurs clients ;
+- Les services des plateformes d’achat21 via les bourses automatisées d’achat/vente d’espaces publicitaires ciblés ;
+- Les services des serveurs publicitaires22, qui hébergent les créations publicitaires et permettent techniquement leur diffusion de manière ciblée à un internaute identifié ;
+- Les services des plateformes de gestion de données et de ventes de données fournis aux acheteurs de ces espaces ;
+- Les services de contrôle publicitaire et de mesure de performance des campagnes23.
 
 Il résulte de ces choix que ne seront pas imposés lorsqu’ils ne commercialisent pas les services susmentionnés :
 
@@ -332,9 +332,8 @@ Il résulte de ces choix que ne seront pas imposés lorsqu’ils ne commercialis
 <!-- p. 15 -->
 <!-- pied-page: 15 -->
 
-➢ Les éditeurs des sites et les personnes qui leur fournissent des services publicitaires24 ainsi que les intermédiaires techniques qui ne sont pas en relation directe avec les annonceurs ou les éditeurs25. En effet, sur le plan économique, les revenus de ces acteurs sont imputés sur les sommes versées par les annonceurs ou leurs mandataires et taxés entre les mains des prestataires auxquels ils recourent ; ➢ Les annonceurs et les agences médias, qui accompagnent ces derniers dans la définition et
-
-la mise en œuvre de leur stratégie de communication et interviennent en tant que mandataire.
+- Les éditeurs des sites et les personnes qui leur fournissent des services publicitaires24 ainsi que les intermédiaires techniques qui ne sont pas en relation directe avec les annonceurs ou les éditeurs25. En effet, sur le plan économique, les revenus de ces acteurs sont imputés sur les sommes versées par les annonceurs ou leurs mandataires et taxés entre les mains des prestataires auxquels ils recourent ;
+- Les annonceurs et les agences médias, qui accompagnent ces derniers dans la définition et la mise en œuvre de leur stratégie de communication et interviennent en tant que mandataire.
 
 ### 3.3. CALCUL DE L’IMPÔT
 
@@ -346,9 +345,9 @@ L’assiette taxable envisagée est constituée par l’ensemble du chiffre d’
 
 Dès lors qu’un même service fait intervenir une multitude d’internautes pouvant être potentiellement localisés dans des pays différents, les règles définies au 3.1.2 conduisent à ce qu’un même service puisse être regardé comme fourni dans plusieurs pays. Dans ces situations, il est cohérent de ne taxer qu’une proportion, représentative de l’activité des internautes depuis la France, des revenus tirés de ce service. Par cohérence avec les règles définies au 3.1.2, cette proportion sera déterminée en utilisant les mêmes critères :
 
-➢ pour les services de publicité : proportion des messages publicitaires26 réalisés auprès d’internautes localisés en France ; ➢ pour la vente de données : proportion des internautes ayant, depuis la France, eu une activité sur une interface numérique à partir de laquelle les données vendues ont été collectées ou générées ; ➢ pour les services d’intermédiation permettant de réaliser des transactions entre
-
-utilisateurs : proportion des transactions impliquant un utilisateur localisé en France ;
+- pour les services de publicité : proportion des messages publicitaires26 réalisés auprès d’internautes localisés en France ;
+- pour la vente de données : proportion des internautes ayant, depuis la France, eu une activité sur une interface numérique à partir de laquelle les données vendues ont été collectées ou générées ;
+- pour les services d’intermédiation permettant de réaliser des transactions entre utilisateurs : proportion des transactions impliquant un utilisateur localisé en France ;
 
 [^24]: 24 Serveurs publicitaires des éditeurs (Ad serveur côté offre), fournisseurs de données aux éditeurs, régies des éditeurs, plateformes d’achats via les bourses automatisées d’achat/vente d’espaces (SSP).
 
@@ -359,7 +358,7 @@ utilisateurs : proportion des transactions impliquant un utilisateur localisé e
 <!-- p. 16 -->
 <!-- pied-page: 16 -->
 
-➢ pour les autres services d’intermédiation : proportion des comptes actifs ouverts depuis la
+- pour les autres services d’intermédiation : proportion des comptes actifs ouverts depuis la
 
 France. Cette proportion sera évaluée, pour chaque service, sur une base annuelle, de manière indépendante des revenus tirés du service.
 
@@ -373,9 +372,8 @@ Le taux retenu est un taux uniforme de 3%, fixé par cohérence avec celui de la
 
 Comme pour les autres taxes sur le chiffre d’affaires, il est prévu que les modalités de contrôle et de sanction soient identiques à celles en vigueur pour la TVA. Les modalités de recouvrement seront également, dans une optique de limitation des charges de gestion pour l’administration et les entreprises, mutualisées avec celles de la TVA :
 
-➢ La taxe fera l’objet d’une déclaration annuelle, intervenant, pour les personnes identifiées à la TVA en France, concomitamment à la déclaration de la TVA effectuée au titre du mois de mars29 de l’année suivant l’année d’imposition, et, pour les personnes non identifiées à la TVA en France, avant le 25 avril de cette même année ; ➢ Deux acomptes seront versés au cours de l’année d’imposition, chacun égal à la moitié des
-
-montants dus au titre de l’année précédente. Le premier acompte interviendra lors de la déclaration de la taxe due au titre de l’année précédente et le second au mois d’octobre de cette même année. Le cas échéant, les montants versés en trop ou restant dus seront régularisés lors de la déclaration l’année suivante, par imputation sur les acomptes ultérieurs et les redevables disposeront de la possibilité de minorer leur acompte si leur activité diminue. Ce système d’acomptes n’est pas applicable aux redevables soumis au régime simplifié d’imposition de la TVA (RSI). Un dispositif dérogatoire de déclaration et d’acquittement est prévu en cas de cessation d’activité en cours d’année afin de préciser les modalités de calcul de l’impôt.
+- La taxe fera l’objet d’une déclaration annuelle, intervenant, pour les personnes identifiées à la TVA en France, concomitamment à la déclaration de la TVA effectuée au titre du mois de mars29 de l’année suivant l’année d’imposition, et, pour les personnes non identifiées à la TVA en France, avant le 25 avril de cette même année ;
+- Deux acomptes seront versés au cours de l’année d’imposition, chacun égal à la moitié des montants dus au titre de l’année précédente. Le premier acompte interviendra lors de la déclaration de la taxe due au titre de l’année précédente et le second au mois d’octobre de cette même année. Le cas échéant, les montants versés en trop ou restant dus seront régularisés lors de la déclaration l’année suivante, par imputation sur les acomptes ultérieurs et les redevables disposeront de la possibilité de minorer leur acompte si leur activité diminue. Ce système d’acomptes n’est pas applicable aux redevables soumis au régime simplifié d’imposition de la TVA (RSI). Un dispositif dérogatoire de déclaration et d’acquittement est prévu en cas de cessation d’activité en cours d’année afin de préciser les modalités de calcul de l’impôt.
 
 [^27]: 27 Une place de marché sera taxée au même niveau, qu’elle perçoive ses revenus auprès des acheteurs ou auprès des vendeurs (ou toute combinaison des deux).
 
@@ -433,16 +431,14 @@ La taxe envisagée cible des services en ligne bien définis et est acquittée p
 
 Par ailleurs, elle ne fait pas partie du champ des taxes indirectes interdites par le cadre européen harmonisé :
 
-➢ Elle ne présente aucun caractère discriminatoire, au sens de l’article 110 du traité sur le fonctionnement de l’Union européenne, et n’induit aucune formalité liée au passage d’une frontière par un produit ; ➢ Dans la mesure où l’ensemble des éléments de la taxe sont définis de façon à traiter de
-
-manière identique des personnes placées dans des situations comparables au regard de l’objectif de l’impôt, la mesure ne présente pas le caractère sélectif d’une aide d’État ou d’une discrimination cachée proscrite par les articles 49 et 56 du traité susmentionné ;
+- Elle ne présente aucun caractère discriminatoire, au sens de l’article 110 du traité sur le fonctionnement de l’Union européenne, et n’induit aucune formalité liée au passage d’une frontière par un produit ;
+- Dans la mesure où l’ensemble des éléments de la taxe sont définis de façon à traiter de manière identique des personnes placées dans des situations comparables au regard de l’objectif de l’impôt, la mesure ne présente pas le caractère sélectif d’une aide d’État ou d’une discrimination cachée proscrite par les articles 49 et 56 du traité susmentionné ;
 
 <!-- p. 19 -->
 <!-- pied-page: 19 -->
 
-➢ Dès lors qu’elle n’a pas pour objet d’appréhender l’ensemble des opérations économiques réalisées en France, elle n’a pas le caractère d’une taxe sur le chiffre d’affaires assimilable à la taxe sur la valeur ajoutée, au sens de l’article 401 de la directive 2006/112/CE relative au système commun de la taxe sur la valeur ajoutée30 ; ➢ A partir du moment où elle ne frappe pas, même indirectement, des produits soumis à
-
-accises (produits énergétiques, tabac, alcools), elle est compatible avec le régime général d’accise européen31. En effet, l’intermédiation pour la vente de ces produits fait l’objet d’une exonération expresse32 et les dépenses de publicité afférentes à ces produits ne présentent pas un lien direct et indissociable avec les quantités ou prix de ces derniers33.
+- Dès lors qu’elle n’a pas pour objet d’appréhender l’ensemble des opérations économiques réalisées en France, elle n’a pas le caractère d’une taxe sur le chiffre d’affaires assimilable à la taxe sur la valeur ajoutée, au sens de l’article 401 de la directive 2006/112/CE relative au système commun de la taxe sur la valeur ajoutée30 ;
+- A partir du moment où elle ne frappe pas, même indirectement, des produits soumis à accises (produits énergétiques, tabac, alcools), elle est compatible avec le régime général d’accise européen31. En effet, l’intermédiation pour la vente de ces produits fait l’objet d’une exonération expresse32 et les dépenses de publicité afférentes à ces produits ne présentent pas un lien direct et indissociable avec les quantités ou prix de ces derniers33.
 
 Enfin, le projet de directive susmentionné (cf. 1.1.1) n’est pas adopté et l’état des négociations permet d’anticiper, au mieux, un compromis sur la base d’un périmètre restreint et d’une entrée en vigueur en 2022. L’obligation de coopération loyale n’oblige pas les États membres à transposer par anticipation les règles européennes, ni ne les empêche de prendre des mesures qui seraient différentes de celles d’un cadre futur harmonisé.
 
@@ -541,9 +537,7 @@ En outre, afin de permettre aux redevables d’acquitter l’impôt au niveau du
 
 Conformément aux textes régissant leur statut, la nouvelle taxe :
 
-➢ Sera applicable dans les collectivités relevant de l’article 73 de la Constitution
-
-(Guadeloupe, Guyane, Martinique, La Réunion, Mayotte) ; ➢ Ne sera pas applicable dans les autres collectivités ultramarines.
+- Sera applicable dans les collectivités relevant de l’article 73 de la Constitution (Guadeloupe, Guyane, Martinique, La Réunion, Mayotte) ; ➢ Ne sera pas applicable dans les autres collectivités ultramarines.
 
 <!-- p. 23 -->
 <!-- pied-page: 23 -->

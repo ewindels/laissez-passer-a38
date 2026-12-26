@@ -2387,11 +2387,11 @@ Les mesures de transfert correspondent aux transferts mis en œuvre en LFI 2024 
 
 - et du décalage de prise en paie des CEA (3,2 M€ HCAS)
 
-##### • La variation du point de la fonction publique
+##### La variation du point de la fonction publique
 
 Le point d’indice de la fonction publique a été revalorisé de 1,5 % au 1er juillet 2023. L’effet d’extension en année pleine de cette mesure est évalué à 41,93 M€.
 
-##### • Les mesures dites « Bas salaires »
+##### Les mesures dites « Bas salaires »
 
 Les revalorisations du SMIC au 1er janvier 2024 (+1,13 %) et au 1er novembre 2024 (+2 %) ont concerné :
 
@@ -2789,11 +2789,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 435 616 353 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6026,11 +6022,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 2 598 478 148 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6709,7 +6701,7 @@ Les données fournies pour 2024 sont des estimations, considérées comme des r�
 
 Pour mémoire, les résultats définitifs seront connus en mai 2025 à l’issue de la phase de consolidation de la base de données de l’ONISR.
 
-##### • sous-indicateur « Nombre annuel des tués en France métropolitaine »
+- sous-indicateur « Nombre annuel des tués en France métropolitaine »
 
 Les résultats quasi-définitifs de l’accidentalité routière en 2024 établis par l’ONISR font état de 3190 personnes décédées sur les routes de France métropolitaine, soit 54 personnes de moins qu’en 2019 (soit une baisse de 1,7 %) mais 23 personnes de plus qu’en 2023 (soit +0,7 %). La part des hommes dans la mortalité routière reste prépondérante (77,7 % contre 77,6 % en 2023, 77,3 % en 2019 et 76,7 % en 2018).
 
@@ -7158,11 +7150,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 21 978 711 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7324,9 +7312,11 @@ Des enveloppes spécifiques sont dédiées à l’ONISR pour assurer ses mission
 
 L’ONISR confie à des partenaires publics et privés la conduite d’études permettant d’approfondir et de développer les connaissances sur la sécurité routière sous différents aspects (économique, comportemental, sociologique, juridique, technologique). Plusieurs études menées dans le cadre de l’appel à projets de 2023 et de ces dernières années ont fait l’objet de subventions, imputées sur le programme 207 :
 
-· le projet VISTA visant à quantifier l’impact de la vitesse sur la nature des blessures et leur sévérité : 290 000 € en AE et 203 000 € en CP ; · le projet VitAVélo s’intéressant aux vitesses pratiquées par les cyclistes et comment elles varient selon les aménagements : 306 739 € en AE et 184 043 € en CP ; · le projet PERCEPT-PIETON pour produire des connaissances sur les interactions entre piétons et automobilistes et plus précisément sur la perception que les automobilistes ont des cyclistes : 293 595 € en AE et 176 157 € en CP ;
+- le projet VISTA visant à quantifier l’impact de la vitesse sur la nature des blessures et leur sévérité : 290 000 € en AE et 203 000 € en CP ;
+- le projet VitAVélo s’intéressant aux vitesses pratiquées par les cyclistes et comment elles varient selon les aménagements : 306 739 € en AE et 184 043 € en CP ;
+- le projet PERCEPT-PIETON pour produire des connaissances sur les interactions entre piétons et automobilistes et plus précisément sur la perception que les automobilistes ont des cyclistes : 293 595 € en AE et 176 157 € en CP ;
 
-· le projet ESSC visant à contribuer et à définir la place d’une évaluation sur simulateur de conduite pour l’aide à la décision d’une aptitude médicale à la conduite : 382 000 € en AE et 191 000 € en CP ; . le projet Sérénos visant à mieux comprendre l’impact de l’éclairage nocturne sur les accidents corporels dans le but d’adapter les stratégies d’éclairage public : 132 622 € en AE et 92 835 € en CP.
+- le projet ESSC visant à contribuer et à définir la place d’une évaluation sur simulateur de conduite pour l’aide à la décision d’une aptitude médicale à la conduite : 382 000 € en AE et 191 000 € en CP ; . le projet Sérénos visant à mieux comprendre l’impact de l’éclairage nocturne sur les accidents corporels dans le but d’adapter les stratégies d’éclairage public : 132 622 € en AE et 92 835 € en CP.
 
 ##### 3. Études de recherche du réseau scientifique et technique : 1 050 000 € en AE et 900 000 € en CP
 
@@ -7644,7 +7634,7 @@ Les données ci-dessus ne tiennent pas compte des erreurs d’imputation comptab
 
 Ces dépenses liées aux dernières épreuves des mentions du BEPECASER se sont déroulées fin 2020. Ils couvrent les frais d’organisation des épreuves d’admission et d’admissibilité du brevet pour l’exercice de la profession d’enseignant de la conduite automobile et de la sécurité routière (BEPECASER), le principal poste étant les frais de déplacement des examinateurs. Les dépenses effectuées sur 2024 sont les restes à payer.
 
-##### – Organisation des commissions médicales : 101 997 € en AE et 102 882 € en CP
+- Organisation des commissions médicales : 101 997 € en AE et 102 882 € en CP
 
 Ces crédits permettent de financer les coûts de fonctionnement liés à l’organisation des visites médicales d’aptitude à la conduite des personnes handicapées dans le cadre des commissions médicales situées dans les préfectures, ainsi que les honoraires des médecins de ville agréés pour contrôler l’aptitude à la conduite des personnes handicapées hors commission médicale.
 
@@ -7663,7 +7653,7 @@ Il s’agit des dépenses relatives à la formation initiale post-concours des D
 
 Le coût moyen de la formation initiale pour un DPCSR est de 41 825 € et pour un IPCSR de 34 801 €. Ces coûts n’intègrent pas les frais de déplacement des stagiaires qui sont comptabilisés ci-dessus dans les frais de déplacement des cellules éducation routière des services déconcentrés d’affectation. Le coût moyen de la formation initiale pour un examinateur B est de 19 228 €. Ce coût est toutefois partagé à parts égales entre la DSR et le groupe la Poste, ce qui revient donc à 9614 € par examinateur pour la DSR notamment.
 
-##### – Formation continue des personnels des services déconcentrés : 1 075 098 € en AE et 882 730 € en CP
+- Formation continue des personnels des services déconcentrés : 1 075 098 € en AE et 882 730 € en CP
 
 Sous maîtrise d’ouvrage de la DSR, l’INSERR a organisé des formations destinées aux DPCSR et IPCSR déjà en poste.
 
@@ -9078,11 +9068,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 595 324 422 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

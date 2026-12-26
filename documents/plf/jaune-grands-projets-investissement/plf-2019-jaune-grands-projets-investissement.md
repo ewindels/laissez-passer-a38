@@ -290,20 +290,20 @@ Figure 6 : Répartition des investissements publics par sous-secteur en 2017
 
 Le plan Campus est un programme d’investissement immobilier universitaire lancé en 2010, visant à réaliser des regroupements et réhabilitations en vue de faire émerger des pôles de recherche et d’enseignement supérieur. Deux enveloppes, l’une extrabudgétaire et l’autre budgétaire, ont été ouvertes :
 
-– 5 Md€ de dotation non consomptible, (dont 3,7 Md€ issus de la cession de participations financières de l’État auprès d’EDF et 1,3 Md€ du PIA) répartie entre dix sites (dont Saclay). Les dotations non consomptibles constituent un capital dont seuls les intérêts peuvent être dépensés, générant un revenu annuel de 200 M€ ;
+- 5 Md€ de dotation non consomptible, (dont 3,7 Md€ issus de la cession de participations financières de l’État auprès d’EDF et 1,3 Md€ du PIA) répartie entre dix sites (dont Saclay). Les dotations non consomptibles constituent un capital dont seuls les intérêts peuvent être dépensés, générant un revenu annuel de 200 M€ ;
 
-– 1 Md€ de subventions affecté au projet Paris-Saclay ;
+- 1 Md€ de subventions affecté au projet Paris-Saclay ;
 
-– 700 M€ de crédits budgétaires répartis entre onze sites, financés par le P150 du budget général de l’État.
+- 700 M€ de crédits budgétaires répartis entre onze sites, financés par le P150 du budget général de l’État.
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2019 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS DÉJÀ FINANCÉS 11 -->
 
 Les projets peuvent être réalisés :
 
-– en contrat de partenariat (CP), montage qui repose sur un financement privé, des redevances étant payées sur la durée du contrat ;
+- en contrat de partenariat (CP), montage qui repose sur un financement privé, des redevances étant payées sur la durée du contrat ;
 
-– en maîtrise d’ouvrage publique (MOP), en substitution de plusieurs contrats de partenariat abandonnés en 2013 ; pour les sites bénéficiant d’une dotation non consomptible, le financement est assuré grâce à la souscription d’un emprunt auprès de la Banque européenne d’investissement et de la Caisse des dépôts et consignation.
+- en maîtrise d’ouvrage publique (MOP), en substitution de plusieurs contrats de partenariat abandonnés en 2013 ; pour les sites bénéficiant d’une dotation non consomptible, le financement est assuré grâce à la souscription d’un emprunt auprès de la Banque européenne d’investissement et de la Caisse des dépôts et consignation.
 
 <!-- tableau id=p011-t276 pages=11 -->
 Tableau 1 : Répartition des CP destinés à l’investissement ouverts en PLF 20191
@@ -642,9 +642,9 @@ Tableau 5 : Nombre et types d’études disponibles ou annoncées pour les proje
 
 Source : Inventaire 2018 du SGPI En se limitant aux ministères pour lesquels les projets sont les plus nombreux, et donc pour lesquels la « normalisation » du dossier d’évaluation socio-économique est plus urgente, deux profils se distinguent nettement :
 
-• S’agissant des transports, l’évaluation socio-économique et l’évaluation environnementale, généralement obligatoires, sont réalisées, notamment pour les projets de développement. En revanche, les évaluations financières ne sont généralement pas disponibles au moment de l’enquête publique, et le choix du mode de réalisation et de la programmation financière se fait par la suite.
+- S’agissant des transports, l’évaluation socio-économique et l’évaluation environnementale, généralement obligatoires, sont réalisées, notamment pour les projets de développement. En revanche, les évaluations financières ne sont généralement pas disponibles au moment de l’enquête publique, et le choix du mode de réalisation et de la programmation financière se fait par la suite.
 
-• S’agissant de l’enseignement supérieur comme des hôpitaux, aucune évaluation socio-économique complète n’a jamais été réalisée, mais le dossier d’évaluation socio-économique comporte cependant des éléments plus ou moins normés depuis 2013 pour les hôpitaux et depuis 2015 pour les établissements d’enseignement supérieur dépendant du ministère du même nom. L’évaluation est de mise en ce qui concerne les aspects financiers et les coûts induits de fonctionnement ; l’évaluation environnementale n’est pas systématique. Pour sa part, le secteur des hôpitaux se distingue nettement du fait que les projets doivent se conformer à de très nombreux référentiels établis à l’aide de nombreux benchmarks. Rien de semblable n’existe à ce jour pour l’enseignement supérieur.
+- S’agissant de l’enseignement supérieur comme des hôpitaux, aucune évaluation socio-économique complète n’a jamais été réalisée, mais le dossier d’évaluation socio-économique comporte cependant des éléments plus ou moins normés depuis 2013 pour les hôpitaux et depuis 2015 pour les établissements d’enseignement supérieur dépendant du ministère du même nom. L’évaluation est de mise en ce qui concerne les aspects financiers et les coûts induits de fonctionnement ; l’évaluation environnementale n’est pas systématique. Pour sa part, le secteur des hôpitaux se distingue nettement du fait que les projets doivent se conformer à de très nombreux référentiels établis à l’aide de nombreux benchmarks. Rien de semblable n’existe à ce jour pour l’enseignement supérieur.
 
 [^16]: 16 Les projets à l’étude ont fait l’objet d’une décision de lancement des études mais sont encore en attente d’une décision d’approbation.
 
@@ -722,7 +722,8 @@ Le secteur des transports présente la particularité qu’il peut s’écouler 
 
 Les infrastructures de transport pourraient sembler le domaine le plus pourvoyeur de contre-expertises, mais cette impression est à relativiser du fait que les autres ministères ont des horizons de programmation nettement moins longs. Depuis cinq ans, c’est d’ailleurs le secteur des hôpitaux qui s’est trouvé de loin le plus contributeur de contre-expertises. Si l’on s’intéresse aux projets qui, du fait de leur montant prévisionnel de financement public, sont susceptibles d’être présentés à la contre-expertise à partir de l’été 2018, on trouve notamment
 
-• 21 projets immobiliers (4 projets de bureaux, 2 liés à la culture, 2 à l’enseignement supérieur, 11 hôpitaux et 2 établissements pénitentiaires) et • 21 infrastructures (2 de recherche, 1 liée à l’énergie, 1 à la route, 1 à un métro, 1 à un port, 15 au ferroviaire).
+- 21 projets immobiliers (4 projets de bureaux, 2 liés à la culture, 2 à l’enseignement supérieur, 11 hôpitaux et 2 établissements pénitentiaires) et
+- 21 infrastructures (2 de recherche, 1 liée à l’énergie, 1 à la route, 1 à un métro, 1 à un port, 15 au ferroviaire).
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2019 Évaluation des grands projets d’investissements publics INVENTAIRE DES PROJETS D’INVESTISSEMENT 29 -->
@@ -850,9 +851,9 @@ Les contre-experts rappellent fréquemment les recommandations du rapport Quinet
 
 Deux avancées substantielles ont été apportées cette année.
 
-• Conformément à une recommandation du rapport de l’IGF, la Direction générale du Trésor et France Stratégie ont rédigé un Guide de l’évaluation socio-économique à l’intention des non-économistes ou des non-spécialistes. Après un temps de consultation auprès des ministères et des établissements publics principalement concernés, ce guide a été publié ici : http://www.strategie.gouv.fr/publications/guide-de-levaluation-socioeconomique-investissements-publics et il est progressivement complété d’annexes opérationnelles préparées par le comité d’expert des méthodes d’évaluation socio-économique.
+- Conformément à une recommandation du rapport de l’IGF, la Direction générale du Trésor et France Stratégie ont rédigé un Guide de l’évaluation socio-économique à l’intention des non-économistes ou des non-spécialistes. Après un temps de consultation auprès des ministères et des établissements publics principalement concernés, ce guide a été publié ici : http://www.strategie.gouv.fr/publications/guide-de-levaluation-socioeconomique-investissements-publics et il est progressivement complété d’annexes opérationnelles préparées par le comité d’expert des méthodes d’évaluation socio-économique.
 
-• Le SGPI a par ailleurs publié sur son site internet quelques pages qui donnent un accès organisé à de nombreuses ressources. Pour en savoir plus sur l’évaluation socio-économique des projets d’investissements publics, le lecteur est invité à consulter les pages dédiées aux méthodes d’évaluation socio-économique, aux colloques dédiées au calcul socio-économique, à une sélection de rapports de contre-expertise. Le porteur de projet susceptible de bénéficier de financement public trouvera aussi des informations précises pour l’aider à déclarer son projet à l’inventaire, constituer son dossier d’évaluation socio-économique, se préparer à une contre-expertise ou consulter des rapports utiles et les textes de référence. Pour en savoir plus :
+- Le SGPI a par ailleurs publié sur son site internet quelques pages qui donnent un accès organisé à de nombreuses ressources. Pour en savoir plus sur l’évaluation socio-économique des projets d’investissements publics, le lecteur est invité à consulter les pages dédiées aux méthodes d’évaluation socio-économique, aux colloques dédiées au calcul socio-économique, à une sélection de rapports de contre-expertise. Le porteur de projet susceptible de bénéficier de financement public trouvera aussi des informations précises pour l’aider à déclarer son projet à l’inventaire, constituer son dossier d’évaluation socio-économique, se préparer à une contre-expertise ou consulter des rapports utiles et les textes de référence. Pour en savoir plus :
 
 #### s’adresser à contre-expertise@pm.gouv.fr consulter http://www.gouvernement.fr/ESE
 

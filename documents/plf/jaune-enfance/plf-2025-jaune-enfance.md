@@ -138,7 +138,9 @@ La stratégie interministérielle de mobilisation contre les conduites addictive
 <!-- p. 6 -->
 <!-- pied-page: 6 -->
 
-▪ les compétences psycho-sociales des jeunes (facilitation de la prise de décision, notamment le refus, capacité à se situer dans un groupe, estime de soi) et de favoriser un continuum dans leur parcours de santé (développement de la réduction des risques, amélioration de l’expression des questions de santé, orientation des jeunes les plus éloignés vers les dispositifs de prévention et de soins les plus adaptés) ; ▪ l’autonomie des professionnels dans la prise en charge des addictions : sensibilisation/ formation/ transferts de compétences/ co-construction d’actions individuelles et collectives ; ▪ les capacités d’agir de l’entourage familial via des méthodes de santé communautaire : soutenir l’amélioration du lien parents/enfants et la fonction parentale par le renforcement des CPS des parents.
+- les compétences psycho-sociales des jeunes (facilitation de la prise de décision, notamment le refus, capacité à se situer dans un groupe, estime de soi) et de favoriser un continuum dans leur parcours de santé (développement de la réduction des risques, amélioration de l’expression des questions de santé, orientation des jeunes les plus éloignés vers les dispositifs de prévention et de soins les plus adaptés) ;
+- l’autonomie des professionnels dans la prise en charge des addictions : sensibilisation/ formation/ transferts de compétences/ co-construction d’actions individuelles et collectives ;
+- les capacités d’agir de l’entourage familial via des méthodes de santé communautaire : soutenir l’amélioration du lien parents/enfants et la fonction parentale par le renforcement des CPS des parents.
 
 Par ailleurs, en 2020 et pour une durée de 3 ans, la MILDECA a engagé une expérimentation visant à accompagner des territoires souhaitant se mobiliser pour limiter l’implication des mineurs dans les trafics de stupéfiants (dispositif baptisé LIMIT’S). Les enseignements tirés du travail mené avec les trois collectivités (Lille, Loos et Sarcelles), ainsi que les conclusions de l’évaluation menée par le Centre de Recherche sociologique sur le droit et les institutions pénales (CESDIP), ont permis de montrer que les réseaux attirent principalement les jeunes les plus vulnérables (décrochage scolaire, précarité économique et sociale, difficultés familiales) et que des mesures spécifiques pouvaient être mises en œuvre à l’échelle locale à leur intention et celle de leurs parents. En 2024, la MILDECA a décidé de lancer un appel à projet national sur cette thématique spécifique visant à accompagner une quinzaine de collectivités dans une démarche LIMIT’S. La démarche LIMIT’s peut notamment intégrer la mise en œuvre du Programme de Soutien aux Familles et à la Parentalité (PSFP). PSFP est un programme international de prévention primaire, visant à augmenter les compétences familiales. Destiné aux parents, aux enfants et aux familles, il peut être mis en œuvre depuis la petite enfance jusqu’à l’adolescence. Il a fait la preuve de son efficacité pour l’amélioration de la résilience familiale, de la communication intrafamiliale, mais aussi la réduction de la consommation substances psychoactives (alcool, tabac, drogues illicites) chez les jeunes et les parents, l’augmentation de la confiance et du sentiment d’efficacité en matière de parentalité et d’amélioration des résultats scolaires. En 2024, la MILDECA a fait le choix d’accompagner spécifiquement plusieurs collectivités dans la mise en place de ce programme. La MILDECA soutient également le dispositif TAPAJ (Travail Alternatif Payé à la Journée). TAPAJ est un programme porté par des structures d’addictologie, qui propose aux jeunes de 16 à 25 ans en situation de précarité un accompagnement global et une activité professionnelle payés à la journée ne les engageant pas immédiatement sur la durée. L’objectif est de permettre à ces jeunes de répondre immédiatement à leurs besoins économiques et de s’engager dans un processus de réinsertion sociale et professionnelle sur la durée. Une des forces de ce dispositif consiste en sa modalité singulière fondée sur l’immédiateté (contact par un professionnel pour travailler dès le lendemain sur un chantier de 4h rémunéré le jour-même). Cette singularité constitue un fort atout pour des jeunes qui peuvent être méfiants ou hostiles vis-à-vis de toute forme d’engagement.
 
@@ -611,9 +613,7 @@ Dans le cadre d’un volet éducation-jeunesse, le MSJOP contribue à la politiq
 
 - la mise en œuvre effective de la généralisation du programme « 30 minutes d’activité physique quotidienne » (30’ APQ) dans l’enseignement scolaire du premier degré (action 1), en plus des 3 heures d’APS. Cette politique prioritaire, pilotée par le ministère de l’Éducation nationale, vise à faire bouger davantage les jeunes et à favoriser le développement des capacités motrices et des aptitudes physiques des enfants. Le MSJVA intervient essentiellement en soutien, en mobilisant notamment les sportifs de haut niveau dans le cadre de l’Équipe de France des 30’ et en étant associé à la conception des divers kits et support de communication ;
 
-### • Le dispositif « 2 heures supplémentaires de sport au collège » (action 1) a été étendu à
-
-l’ensemble du territoire dans 700 collèges à partir de la rentrée scolaire 2023. L’objectif est de promouvoir une pratique sportive, la santé et le bien-être des collégiens par l’activité physique. Les collèges volontaires sont invités à faciliter l'accès des collégiens de tous les niveaux, de la classe de 6e à la classe de 3e, vers les structures sportives de leur territoire. De même, le dispositif contribue à mieux apprendre, à limiter le décrochage des jeunes filles dans le sport et à modifier les représentations des collégiens les plus éloignés de la pratique sportive. En 2024, 14,6 M€ en AE et CP sont consacrés à ce dispositif ;
+- Le dispositif « 2 heures supplémentaires de sport au collège » (action 1) a été étendu à l’ensemble du territoire dans 700 collèges à partir de la rentrée scolaire 2023. L’objectif est de promouvoir une pratique sportive, la santé et le bien-être des collégiens par l’activité physique. Les collèges volontaires sont invités à faciliter l'accès des collégiens de tous les niveaux, de la classe de 6e à la classe de 3e, vers les structures sportives de leur territoire. De même, le dispositif contribue à mieux apprendre, à limiter le décrochage des jeunes filles dans le sport et à modifier les représentations des collégiens les plus éloignés de la pratique sportive. En 2024, 14,6 M€ en AE et CP sont consacrés à ce dispositif ;
 
 - le Pass’Sport (action 1), permet de soutenir la pratique d’une activité sportive chez des jeunes sur critères social (de 6 à 18 ans bénéficiaires de l’allocation de rentrée scolaire ou étudiants boursiers de l’enseignement supérieur ayant une bourse sur critères sociaux jusqu’à 28 ans) ainsi que des bénéficiaires des allocations à destination des personnes en situation de handicap (AEEH ou AAH entre 6 et 30 ans) éloignés d’une pratique sportive. Le public étudiant, très en retrait du dispositif 2022, fait l’objet d’une attention particulière compte tenu de leur situation sociale et sanitaire. Ce dispositif est doté de 85,4 M€ en LFI 2024, avec une cible à 1,8 million de jeunes accueillis. En 2023, ce sont 1 377 510 jeunes qui ont bénéficié de cette aide auprès de 57 000 clubs sportifs sur l’ensemble du territoire ;
 
@@ -882,7 +882,7 @@ L’action 24 « Accès aux droits et égalité professionnelle » du programme 
 
 ### l’égalité dès le plus jeune âge, avec pour objectifs de déconstruire les stéréotypes sexistes, de favoriser la mixité des métiers et des orientations professionnelles. Elle permet notamment de financer :
 
-### • Les Espaces vie affective, relationnelle et sexuelle (EVARS) – 5 M€
+- Les Espaces vie affective, relationnelle et sexuelle (EVARS) – 5 M€
 
 ### L’éducation à la vie affective, relationnelle et sexuelle est également un facteur clé de l’égalité entre les filles et les garçons et vise à informer les jeunes sur leur corps et leurs droits, ainsi qu’à favoriser le respect de soi, d'autrui et l'acceptation des différences.
 
@@ -896,7 +896,7 @@ A ce jour, il existe 151 EVARS agréés ou en cours de préfiguration. En 2023, 
 
 En 2022, près de 160 000 personnes ont été reçues dans les EVARS ; 14 000 interventions liées à l’éducation à la vie affective, relationnelle et sexuelle ont été réalisées auprès de 175 000 élèves et étudiants ; plus de 15 000 entretiens pré- ou post- IVG ont été menés, dont 11% auprès de mineures.
 
-### • La transmission de la culture de l’égalité : 3,65 M€
+### La transmission de la culture de l’égalité : 3,65 M€
 
 ### Sur le champ de la culture de l’égalité, la Convention interministérielle pour l’égalité entre les filles et les garçons dans le système éducatif, signée en 2019 pour une durée de cinq ans, par les ministères en charge de l’Égalité entre les femmes et les hommes, de l’Éducation nationale,
 
@@ -924,7 +924,7 @@ Pour l’année 2023-2024, 24 833 élèves (filles et garçons) ont été sensib
 
 ### Enfin, l’action 25 « Lutte contre les violences et la prostitution » du programme 137 permet de financer les actions suivantes :
 
-### • Contribution à la politique en faveur des mineurs vulnérables : actions en direction des jeunes visant à prévenir le risque prostitutionnel
+- Contribution à la politique en faveur des mineurs vulnérables : actions en direction des jeunes visant à prévenir le risque prostitutionnel
 
 Le système prostitutionnel évolue avec l'essor des réseaux sociaux et des plateformes de location en ligne, rendant l'exploitation plus discrète et difficile à détecter. Cela touche particulièrement les mineures françaises. Pour contrer cette menace croissante, une stratégie nationale de lutte contre le système prostitutionnel et l’exploitation sexuelle a été élaborée sous l’égide du ministère chargé de l’Egalité, après une vaste concertation avec les acteurs institutionnels et associatifs.
 
@@ -932,7 +932,7 @@ Elle a pour objectif de renforcer les commissions départementales et d'amélior
 
 En 2024, l’enveloppe du P137 consacrée à la lutte contre la prostitution s’élève à 5,25 M€, à laquelle s’ajoute le fonds AGRASC de 2M€ qui a financé 35 projets nationaux et régionaux dans le cadre d’un appel à projets. Une partie de ces financements permettent d’organiser des maraudes numériques, de former les professionnels en contact avec les jeunes (professeurs, éducateurs etc.) et sensibiliser les jeunes au phénomène prostitutionnel.
 
-### • Contribution à la politique en faveur des mineurs vulnérables : actions en faveur de la prévention et de la lutte contre les violences faites aux femmes – 0,52 M€
+- Contribution à la politique en faveur des mineurs vulnérables : actions en faveur de la prévention et de la lutte contre les violences faites aux femmes – 0,52 M€
 
 <!-- p. 52 -->
 <!-- pied-page: 52 -->
@@ -1039,7 +1039,7 @@ Il convient de souligner que près d’un patient sur 5 accueilli en PASS en 201
 
 Enfin, certaines PASS ont des activités spécifiques : psychiatriques, mère-enfants, dentaires, ou des actions « d’aller-vers ». La DGOS souhaite poursuivre le développement de PASS mères enfants ou pédiatriques. Les PASS sont financées dans le cadre du fonds d’intervention régionale des ARS depuis 2022.
 
-### • Enfance en danger
+### Enfance en danger
 
 Conformément aux engagements du plan de lutte contre les violences faites aux enfants 2020-2022 et de l’instruction du 3 novembre 2021 relative aux parcours de soins des enfants victimes de violences, les unités pédiatriques d’accueil enfants en danger (UAPED) ont été déployées sur l’ensemble du territoire, avec un accompagnement financier correspondant à une UAPED par département à ce stade. Les UAPED regroupent, dans un centre hospitalier, des ressources soignantes spécialisées en santé de l’enfant et de l’adolescent (pédiatrie, urgences pédiatriques, pédopsychiatrie) et une salle d’audition adaptée. L’objectif poursuivi dans le nouveau plan de lutte contre les violences faites aux enfants 2023-2027 est désormais d’une unité par juridiction, soit 164. À ce jour 1457 UAPED sont ouvertes ou en projet. L’État a ainsi mobilisé en 2023 plus de 22,5M€ (ONDAM-FIR et P304 piloté par la DGCS), auxquels viennent s’ajouter des moyens nouveaux à hauteur de 2,8M€ pour 2024 afin d’accompagner la création de 17 nouvelles unités.
 
@@ -1050,7 +1050,7 @@ L’instruction du 3 novembre 2021 précitée prévoit également le déploiemen
 
 Par ailleurs, conformément à la circulaire du 12 avril 2022 relative au protocole-type de prise en charge des enfants présents lors d’un féminicide ou homicide au sein du couple, ces protocoles sont en cours de déploiement sur l’ensemble du territoire national, l’objectif poursuivi étant un protocole par région pour la fin 2023 et deux protocoles par région pour la fin 2024. L’intérêt de ce protocole est d’organiser une hospitalisation de l’enfant victime dans un service de pédiatrie dans le cadre d’un protocole de soins conjointement défini entre services de pédiatrie et de pédopsychiatrie. Il prévoit ainsi une prise en charge systématique et immédiate pour les enfants témoins présents sur le lieu des faits. L’instruction recommande également cette prise en charge pour les enfants absents de la scène de crime, l’application du dispositif étant alors laissée à l’appréciation du procureur de la République qui pourra le déclencher à tout moment. A ce jour, 57 protocoles sont signés ou en cours de signatures. Des crédits ont été attribués de manière pérenne, à hauteur de 2,340M€ en 2023, et d’1M€ en 2024 (ONDAM-ES).
 
-### • Mineurs de retour de zones d’opérations de groupement terroriste
+- Mineurs de retour de zones d’opérations de groupement terroriste
 
 L’instruction du 23 février 2018 relative à la prise en charge des mineurs à leur retour de zone d'opérations de groupements terroristes (notamment la zone irako-syrienne) définit les modalités de prise en charge et d’accompagnement adaptées à la situation des mineurs de retour de zones d’opérations de groupements terroristes intégrant le bilan somatique et médico-psychologique le suivi le cas échéant.
 
@@ -1058,7 +1058,7 @@ Plusieurs mineurs ont été pris en charge et poursuivent désormais un suivi sp
 
 555K € non reconductibles ont été délégués en 2022, 2023, et 2024 (ONDAM-ES). Ces crédits correspondent aux bilans et aux suivis médico-psychologiques au long cours de ces mineurs.
 
-### • Accès à la santé des mineurs en situation de handicap
+### Accès à la santé des mineurs en situation de handicap
 
 L’accès à la santé des mineurs en situation de handicap est un engagement rappelé lors de la Conférence Nationale du Handicap du 26 avril 2023, sous l’autorité du président de la République. Il se traduit par des mesures en faveur de l’accès aux soins dans le parcours dit “ordinaire” ainsi que par le soutien au déploiement de dispositifs spécifiques dédiés.
 
@@ -1702,13 +1702,9 @@ d’habitations en se mettant dans la peau d’un architecte…) ;
 
 exemple :
 
-### ▪ un pentathlon des arts de février à juin, en partenariat avec les académies d’Ile-de-France ; la reconduction du projet d’accueil « 5 000 collégiens » ou le déploiement d’une offre dédiée pour les 0-3 ans au
+- un pentathlon des arts de février à juin, en partenariat avec les académies d’Ile-de-France ; la reconduction du projet d’accueil « 5 000 collégiens » ou le déploiement d’une offre dédiée pour les 0-3 ans au château de Versailles ;
 
-château de Versailles ;
-
-### ▪ « Monument jeu d’enfant », « Contes & Histoires » et « Noël au pays des châteaux », actions de découverte divertissantes et originales, dans les
-
-sites du CMN ;
+- « Monument jeu d’enfant », « Contes & Histoires » et « Noël au pays des châteaux », actions de découverte divertissantes et originales, dans les sites du CMN ;
 
 o journées dédiées organisées chaque année au sein des musées de France,
 
@@ -2027,7 +2023,7 @@ En charge de la gestion de la branche de sécurité sociale dédiée au soutien 
 
 - Stratégie nationale de prévention et protection de l’enfance (ASE) Les crédits de l’objectif global de dépenses de 49M€ (15 M€ en 2020, puis 15 M€ en 2021 et 19 M€ en 2022) ont été mobilisés pour développer, dans le cadre de ces contrats, des dispositifs d’intervention souples, portés en fonctionnement par des ESMS, et adaptés aux besoins des enfants et des jeunes qui relèvent simultanément d’un accompagnement au titre du handicap et de l’aide sociale à l’enfance (ASE), dans le respect des compétences de chaque acteur.
 
-### • École inclusive
+### École inclusive
 
 <!-- p. 117 -->
 <!-- pied-page: 117 -->
@@ -2038,7 +2034,7 @@ Les crédits de l’objectif global de dépenses (10,2M€ en 2020, 48,4M€ en 
 
 - Renforcement CAMSP-CMPP En 2023, des crédits de 10 M€ sont octroyés afin de renforcer les CAMSP et CMPP dans une logique de rééquilibrage territorial de l’offre, d’amélioration des parcours et de la qualité des accompagnements. Le renforcement des moyens à destination des CAMSP et des CMPP doit permettre la diminution des délais d’attente, selon les besoins du territoire.
 
-### • Stratégie Nationale pour l’Autisme au sein des troubles du neuro-développement
+- Stratégie Nationale pour l’Autisme au sein des troubles du neuro-développement
 
 Au terme de la stratégie nationale pour l’autisme au sein des troubles du neuro-développement 2018-2022, des concertations ont été engagées afin de co-construire une nouvelle stratégie pluriannuelle. Le renforcement de l’offre se poursuit néanmoins dans cette période de transition.
 

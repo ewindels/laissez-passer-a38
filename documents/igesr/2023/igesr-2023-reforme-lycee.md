@@ -79,17 +79,11 @@ du sport et de la recherche
 
 Force a été de constater, et c’est l’un des enseignements les plus visibles de cette mission, que cette communauté ne porte pas de vision partagée, même a minima, de la réforme. L’existence de ces discours et des ces visions parallèles n’empêche pas le travail au quotidien mais elle constitue un obstacle aux initiatives et à l’expérimentation quand, comme la mission a pu l’observer, cohabitent dans un même établissement :
 
-- un chef d’établissement qui porte une réforme dont il estime qu’elle témoigne d’une évolution
+- un chef d’établissement qui porte une réforme dont il estime qu’elle témoigne d’une évolution positive ;
 
-positive ;
+- une majorité des enseignants qui considèrent au contraire que plusieurs des choix qui la fondent sont erronés ;
 
-- une majorité des enseignants qui considèrent au contraire que plusieurs des choix qui la fondent
-
-sont erronés ;
-
-- des élèves qui apprécient la liberté de choix qui leur est offerte mais souffrent d’un cadre
-
-inadapté, héritier de l’ancienne organisation.
+- des élèves qui apprécient la liberté de choix qui leur est offerte mais souffrent d’un cadre inadapté, héritier de l’ancienne organisation.
 
 Il convient d’ajouter à ces difficultés locales, un pilotage marqué – en partie à cause de l’épidémie de Covid – par une communication souvent menée dans un contexte d’urgence. De fait, les acteurs rencontrés se retrouvent sur un point, à savoir un mécontentement profond sur la méthode utilisée par l’institution pour mettre en place cette réforme telle qu’elle est perçue sur le terrain.
 
@@ -139,9 +133,7 @@ Suivre l’évolution des inscriptions au CNED réglementé, en documentant les 
 
 Mesurer au niveau national l’impact du calendrier des épreuves de spécialités en mars sur le travail des élèves :
 
-- en objectivant l’évolution de l’absentéisme par rapport aux années précédentes pour construire
-
-un indicateur robuste ;
+- en objectivant l’évolution de l’absentéisme par rapport aux années précédentes pour construire un indicateur robuste ;
 
 - en analysant les résultats aux épreuves de philosophie et du grand oral.
 
@@ -149,13 +141,9 @@ un indicateur robuste ;
 
 Au niveau national, assurer la connaissance et la transparence des résultats des élèves :
 
-- collecter l’ensemble des notes des élèves de la troisième à la terminale dans un infocentre
+- collecter l’ensemble des notes des élèves de la troisième à la terminale dans un infocentre national, afin d’analyser le parcours des élèves en lien avec leur choix de spécialités, en particulier en seconde ;
 
-national, afin d’analyser le parcours des élèves en lien avec leur choix de spécialités, en particulier en seconde ;
-
-- publier chaque année un bilan des notes d’EDS obtenus lors de l’épreuve terminale et lors du
-
-cycle terminal avec moyenne, médiane et écart type pour en faire un levier dans un optique d’amélioration continue de l’évaluation.
+- publier chaque année un bilan des notes d’EDS obtenus lors de l’épreuve terminale et lors du cycle terminal avec moyenne, médiane et écart type pour en faire un levier dans un optique d’amélioration continue de l’évaluation.
 
 #### Recommandation 5 :
 
@@ -175,9 +163,7 @@ Concernant les épreuves de spécialité :
 
 entre les sujets de J1 et J2 lors de la conception des sujets dans les académies ;
 
-- effectuer, sous l’égide de l’IGÉSR, un travail de convergence des moyennes et de la distribution
-
-des notes entre disciplines du même domaine.
+- effectuer, sous l’égide de l’IGÉSR, un travail de convergence des moyennes et de la distribution des notes entre disciplines du même domaine.
 
 - Pour le niveau académique
 
@@ -194,13 +180,9 @@ Au sein des académies, formaliser un « réseau d’échanges » regroupant plu
 
 Proposer de nouvelles modalités pour le suivi individuel des élèves :
 
-- dans le cadre réglementaire existant du conseil de classe, en proposant des outils de suivi aux
+- dans le cadre réglementaire existant du conseil de classe, en proposant des outils de suivi aux délégués et un rôle renforcé du conseil d’enseignement pour la préparation du conseil de classe ;
 
-délégués et un rôle renforcé du conseil d’enseignement pour la préparation du conseil de classe ;
-
-- en encourageant la mise en place de professeurs référents d’un groupe d’élèves, en complément
-
-ou à la place des professeurs principaux ;
+- en encourageant la mise en place de professeurs référents d’un groupe d’élèves, en complément ou à la place des professeurs principaux ;
 
 - en ouvrant la possibilité réglementaire de mener des expérimentations avec le soutien des
 
@@ -212,9 +194,7 @@ Développer les lieux propices au travail coopératif et en autonomie des élèv
 
 - renforçant le travail avec les collectivités territoriales sur le bâti ;
 
-- proposant un projet de politique documentaire rénovée prenant en compte le nouvel équilibre
-
-entre temps de cours et hors cours pour organiser l’accès aux ressources (y compris numériques), l’espace, les temps d’ouverture des CDI, sous l’impulsion des IA-IPR établissement et vie scolaire (EVS) et piloté par les chefs d’établissement ;
+- proposant un projet de politique documentaire rénovée prenant en compte le nouvel équilibre entre temps de cours et hors cours pour organiser l’accès aux ressources (y compris numériques), l’espace, les temps d’ouverture des CDI, sous l’impulsion des IA-IPR établissement et vie scolaire (EVS) et piloté par les chefs d’établissement ;
 
 - valorisant les lieux d’échanges comme la maison des lycéens.
 
@@ -236,9 +216,7 @@ Repenser la position du tronc commun par rapport aux enseignements de spécialit
 
 - Rééquilibrer les coefficients des épreuves terminales ;
 
-- Faire valoir les enjeux de la culture partagée mise en œuvre par le tronc commun, en renforçant
-
-les modalités collectives de travail des élèves, et en identifiant sa plus-value pour la poursuite d’études dans le supérieur.
+- Faire valoir les enjeux de la culture partagée mise en œuvre par le tronc commun, en renforçant les modalités collectives de travail des élèves, et en identifiant sa plus-value pour la poursuite d’études dans le supérieur.
 
 #### Orientation
 
@@ -433,21 +411,17 @@ Cette évolution fait apparaitre une dégradation dès 2021, qui se poursuit en 
 
 Les trois analyses qui précèdent doivent évidemment être précisées et confortées et il importe de signaler deux enquêtes en cours de dépouillement qui pourront apporter un éclairage sur cette question :
 
-- l’enquête nationale de climat scolaire, menée par la DEPP auprès de lycéens en 2023, dont les
+- l’enquête nationale de climat scolaire, menée par la DEPP auprès de lycéens en 2023, dont les résultats pourront être comparés à ceux de l’enquête de 2018 ;
 
-résultats pourront être comparés à ceux de l’enquête de 2018 ;
-
-- l’enquête Enclass 2022, qui suit en particulier la santé mentale et le bien-être chez les collégiens
-
-et les lycéens. Là aussi, les résultats pourront être comparés à ceux de 2018.
+- l’enquête Enclass 2022, qui suit en particulier la santé mentale et le bien-être chez les collégiens et les lycéens. Là aussi, les résultats pourront être comparés à ceux de 2018.
 
 #### Recommandation 1 :
 
-#### – au niveau national, assurer un suivi régulier de l’état psychologique des lycéens au travers
+- au niveau national, assurer un suivi régulier de l’état psychologique des lycéens au travers
 
 #### d’enquêtes par échantillon ;
 
-#### – suivre l’évolution des inscriptions au CNED réglementé, en documentant les raisons des
+- suivre l’évolution des inscriptions au CNED réglementé, en documentant les raisons des
 
 #### inscriptions.
 
@@ -462,17 +436,13 @@ Le baromètre du bien-être des personnels confirme l’insatisfaction des ensei
 
 de l’orientation. Toutefois, plusieurs éléments ont ces dernières années bouleversé les deux processus et renforcé leurs liens :
 
-- l’apparition d’APB en 2009, qui rationalise la place accordée aux résultats scolaires pour
-
-l’admission dans les filières sélectives, suivie de celle de Parcoursup en 2018, qui systématise la prise en compte des résultats du contrôle continu pour toutes les formations ;
+- l’apparition d’APB en 2009, qui rationalise la place accordée aux résultats scolaires pour l’admission dans les filières sélectives, suivie de celle de Parcoursup en 2018, qui systématise la prise en compte des résultats du contrôle continu pour toutes les formations ;
 
 - l’attribution d’une part minoritaire mais conséquente au contrôle continu (40 % de la note finale)
 
 dans la réforme du baccalauréat, qui vise à mieux prendre en compte la régularité du travail et à ne pas jouer son année sur une seule épreuve terminale par enseignement, mais aussi à affirmer l’exigence et l’importance d’un socle commun, indépendant du choix de poursuite d’études ;
 
-- le déplacement des épreuves de spécialité en mars et leur intégration dans Parcoursup, qui n’ont
-
-pu, pour cause de crise sanitaire, être effectives que lors de la session 2023.
+- le déplacement des épreuves de spécialité en mars et leur intégration dans Parcoursup, qui n’ont pu, pour cause de crise sanitaire, être effectives que lors de la session 2023.
 
 - Une évaluation dont le double rôle appelle plus que jamais une régulation
 
@@ -493,25 +463,15 @@ De fait, l’orientation est apparue, dans tous les entretiens menés par la mis
 
 Les entretiens montrent en tout cas clairement que le rôle de chacun et les limites de ce rôle peinent encore à être bien définis. Si l’information technique sur l’orientation (calendrier, modalités, spécialités proposées par l’établissement) est organisée de manière efficace par la direction et la vie scolaire, la charge du conseil et de l’accompagnement est moins bien clairement attribuée et repose de fait de manière forte sur les enseignants, qu’ils soient ou non professeurs principaux, ce qui n’est pas sans poser quelques questions :
 
-- ils peuvent être confrontés à un conflit d’intérêt en classe de seconde entre l’accompagnement
+- ils peuvent être confrontés à un conflit d’intérêt en classe de seconde entre l’accompagnement des élèves dans leurs choix et le souci de préservation des postes de leur discipline, ou plus largement l’intérêt profond, voire la passion, qu’ils ont pour leur discipline ;
 
-des élèves dans leurs choix et le souci de préservation des postes de leur discipline, ou plus largement l’intérêt profond, voire la passion, qu’ils ont pour leur discipline ;
+- ils n’ont pas de connaissance exhaustive du champ des possibles, ni surtout de tous les prérequis réels des formations du supérieur, et surestiment souvent la précision des attentes de ces formations en termes de choix de spécialités. Finalement, alors que les enseignants ne se sont sans doute jamais autant renseignés sur le post-bac, nombre d’entre eux ont confié leur inquiétude, voire leur angoisse, à l’idée de donner de mauvais conseils aux élèves, angoisse renforcée par la divergence d’attendus pour une même formation entre différents établissements d’enseignement supérieur24 ;
 
-- ils n’ont pas de connaissance exhaustive du champ des possibles, ni surtout de tous les prérequis
+- ils n’ont pas non plus une formation suffisante à l’accompagnement à l’orientation, processus complexe qui comporte des aspects de maturation psychologique de leurs élèves que les enseignants ne maitrisent pas forcément ;
 
-réels des formations du supérieur, et surestiment souvent la précision des attentes de ces formations en termes de choix de spécialités. Finalement, alors que les enseignants ne se sont sans doute jamais autant renseignés sur le post-bac, nombre d’entre eux ont confié leur inquiétude, voire leur angoisse, à l’idée de donner de mauvais conseils aux élèves, angoisse renforcée par la divergence d’attendus pour une même formation entre différents établissements d’enseignement supérieur24 ;
+- la disparition du groupe classe en première et terminale générales rend plus difficile pour le professeur principal le fait de s’adresser à un groupe constitué pour faire passer des messages ;
 
-- ils n’ont pas non plus une formation suffisante à l’accompagnement à l’orientation, processus
-
-complexe qui comporte des aspects de maturation psychologique de leurs élèves que les enseignants ne maitrisent pas forcément ;
-
-- la disparition du groupe classe en première et terminale générales rend plus difficile pour le
-
-professeur principal le fait de s’adresser à un groupe constitué pour faire passer des messages ;
-
-- la place des PsyEN est souvent apparue comme peu identifiée, dépendant en fait directement de
-
-la réalité de leur présence dans l’établissement.
+- la place des PsyEN est souvent apparue comme peu identifiée, dépendant en fait directement de la réalité de leur présence dans l’établissement.
 
 En dehors du lycée, depuis la réforme territoriale et la loi 2018-771 du 5 septembre 2018 (loi sur la liberté de choisir son avenir professionnel)25, l’organisation et le pilotage de la politique de l’orientation donnent aux DRAIO un rôle central dans le pilotage des dispositifs d’orientation en région académique, en liaison avec l’enseignement supérieur et les services dédiés des conseils régionaux.
 
@@ -609,11 +569,11 @@ Finalement, par rapport au temps restant dans ce trimestre réduit, les enseigna
 
 #### Recommandation 2 : mesurer, au niveau national, l’impact du calendrier des épreuves de spécialités en mars sur le travail des élèves :
 
-#### – en objectivant l’évolution de l’absentéisme par rapport aux années précédentes pour construire
+- en objectivant l’évolution de l’absentéisme par rapport aux années précédentes pour construire
 
 #### un indicateur robuste ;
 
-#### – en analysant les résultats aux épreuves de philosophie et du grand oral.
+- en analysant les résultats aux épreuves de philosophie et du grand oral.
 
 <!-- p. 28 -->
 <!-- pied-page: 22 -->
@@ -653,13 +613,9 @@ Les personnes auditionnées regrettent également un manque de concertation et o
 
 Un autre point, pourtant essentiel, qui est apparu comme ne faisant guère l’objet d’expérimentation, est l’organisation du contrôle continu. Nombre d’enseignants se sont exprimés sur les effets négatifs du contrôle continu qui « stresse » les élèves mais peu se sont emparés de la liberté de prendre en compte ou pas toutes les notes, de les coefficienter différemment. Il serait notamment possible de donner plus de poids aux évaluations orales dans l’optique du grand oral, et pas uniquement en spécialités. Plusieurs lycées rencontrés ont organisé au retour des vacances de printemps des oraux blancs, pas toujours évalués, et les élèves comme les enseignants ont tiré un bilan très positif de cet entrainement alors que certains étaient sceptiques au départ. Sur le troisième trimestre, face à l’absentéisme annoncé, la mission a relevé quelques initiatives prises pour maintenir l’attention des élèves, qui sont autant de pistes de réflexion dans un contexte malgré tout contraint par l’achèvement des programmes :
 
-- la préparation d’un projet : les spécialités rencontrées, au sein desquelles un projet de fin d’année
+- la préparation d’un projet : les spécialités rencontrées, au sein desquelles un projet de fin d’année est réalisé telles que les spécialités artistiques ou les spécialités de certaines filières technologiques (S2TMD, STL ou SPCL), semblent moins désertées que les autres matières ;
 
-est réalisé telles que les spécialités artistiques ou les spécialités de certaines filières technologiques (S2TMD, STL ou SPCL), semblent moins désertées que les autres matières ;
-
-- l’adaptation pédagogique : la préparation du grand oral (avec parfois en complément des
-
-intervenants extérieurs) ou l’organisation de conférences dans le cadre d’un enseignement de SES ;
+- l’adaptation pédagogique : la préparation du grand oral (avec parfois en complément des intervenants extérieurs) ou l’organisation de conférences dans le cadre d’un enseignement de SES ;
 
 - l’organisation de journées à thème : journée éco-citoyenne par exemple ou création d’un « club
 
@@ -691,11 +647,11 @@ Dans cette perspective de produire des indicateurs désormais indispensables, la
 
 #### Recommandation 3 : au niveau national, assurer la connaissance et la transparence des résultats des élèves :
 
-#### – collecter l’ensemble des notes des élèves de la troisième à la terminale dans un infocentre
+- collecter l’ensemble des notes des élèves de la troisième à la terminale dans un infocentre
 
 #### national, afin d’analyser le parcours des élèves en lien avec leur choix de spécialités, en particulier en seconde ;
 
-#### – publier chaque année un bilan des notes d’EDS obtenus lors de l’épreuve terminale et lors du
+- publier chaque année un bilan des notes d’EDS obtenus lors de l’épreuve terminale et lors du
 
 #### cycle terminal avec moyenne, médiane et écart type pour en faire un levier dans un optique d’amélioration continue de l’évaluation.
 
@@ -732,13 +688,9 @@ Le premier choix suppose de réunir en amont les conditions pour rendre compatib
 
 Une fois la priorité définie, différentes options peuvent être explorées :
 
-- pour le premier scénario, et compte tenu des difficultés rencontrées cette année, si la priorité est
+- pour le premier scénario, et compte tenu des difficultés rencontrées cette année, si la priorité est de fournir des notes issues de devoirs nationaux, la réflexion pourrait être poussée et conduire à s’interroger sur le type d’épreuve attendu. A-t-on besoin d’évaluer les élèves sur les compétences attendues en fin de terminale, par définition difficilement acquises aux deux tiers de l’année ou peut-on envisager un autre type d’épreuves, sur un format harmonisé entre disciplines et mesurant des acquisitions partielles ? Dans ce cas ce type d’épreuves pourrait se tenir en janvier de terminale, sous la forme de partiels comme dans le supérieur, ou en fin de première, en complément de l’épreuve anticipée de français, calendrier plus compatible avec le rythme annuel du lycée. L’idée ici n’est bien sûr pas d’aller à rebours de l’insatisfaction générale des épreuves de mars jugées prématurées en proposant d’autres prenant place encore plus tôt mais de bien calibrer le type d’épreuves avec des attentes réalistes et une logistique adaptée en fonction du calendrier retenu. Il est évident que cette option nécessiterait un temps de maturation important pour la rendre opérationnelle ;
 
-de fournir des notes issues de devoirs nationaux, la réflexion pourrait être poussée et conduire à s’interroger sur le type d’épreuve attendu. A-t-on besoin d’évaluer les élèves sur les compétences attendues en fin de terminale, par définition difficilement acquises aux deux tiers de l’année ou peut-on envisager un autre type d’épreuves, sur un format harmonisé entre disciplines et mesurant des acquisitions partielles ? Dans ce cas ce type d’épreuves pourrait se tenir en janvier de terminale, sous la forme de partiels comme dans le supérieur, ou en fin de première, en complément de l’épreuve anticipée de français, calendrier plus compatible avec le rythme annuel du lycée. L’idée ici n’est bien sûr pas d’aller à rebours de l’insatisfaction générale des épreuves de mars jugées prématurées en proposant d’autres prenant place encore plus tôt mais de bien calibrer le type d’épreuves avec des attentes réalistes et une logistique adaptée en fonction du calendrier retenu. Il est évident que cette option nécessiterait un temps de maturation important pour la rendre opérationnelle ;
-
-- pour le deuxième scénario, les épreuves peuvent être positionnées en mai, comme en 2021-2022
-
-ou en juin avec les autres épreuves terminales. En mai, cela maintient un décalage entre les épreuves avec un temps dédié de préparation pour chacune. En juin, le temps des apprentissages est optimisé.
+- pour le deuxième scénario, les épreuves peuvent être positionnées en mai, comme en 2021-2022 ou en juin avec les autres épreuves terminales. En mai, cela maintient un décalage entre les épreuves avec un temps dédié de préparation pour chacune. En juin, le temps des apprentissages est optimisé.
 
 Quelle que soit l’option retenue, la discussion doit être menée en concertation avec les acteurs de l’enseignement supérieur, afin de préciser les attentes respectives de chacun et les articuler au mieux. Si l’objectif du supérieur est d’avoir les moyens d’objectiver le niveau des élèves candidats et que les épreuves de spécialités sont à cet effet positionnées dans un calendrier compatible avec leur prise en compte dans les dossiers Parcoursup, la question du maintien des épreuves de sélection (écrits et/ou oraux) organisées par 41 La mission a raisonné en partant du principe que le calendrier des vacances scolaires était fixe mais le système de zones conduit à neutraliser un mois complet au printemps pour l’organisation de procédures nationales, que ce soit pour la phase de vœux Parcoursup ou pour les épreuves de spécialités.
 
@@ -806,17 +758,13 @@ Ces deux notions, dont le lien a été renforcé par les réformes récentes (vo
 
 Le poids renforcé de l’évaluation sur l’organisation de la vie scolaire des élèves et sur le travail des enseignants a été abordé en première partie, au travers de trois évolutions majeures :
 
-- l’introduction d’une part conséquente de contrôle continu de première et de terminale dans le
-
-baccalauréat ;
+- l’introduction d’une part conséquente de contrôle continu de première et de terminale dans le baccalauréat ;
 
 - la part croissante du contrôle continu dans l’accession à l’enseignement supérieur, d’abord via
 
 APB pour les filières sélectives, puis via la plateforme Parcoursup pour toutes les filières ;
 
-- l’importance prise par les épreuves de spécialités par rapport aux anciennes épreuves terminales,
-
-du fait de leur coefficient et de leur intégration aux éléments pris en compte dans les dossiers Parcoursup.
+- l’importance prise par les épreuves de spécialités par rapport aux anciennes épreuves terminales, du fait de leur coefficient et de leur intégration aux éléments pris en compte dans les dossiers Parcoursup.
 
 À cela s’ajoute aussi l’effet probable des évaluations de seconde sur les choix de spécialités de première, à la fois parce que le fait de bien réussir dans un enseignement peut guider vers un choix de spécialité, et à l’inverse, parce que certaines spécialités peuvent apparaître comme des disciplines cumulatives et donc, comme exigeant d'indispensables acquis préalables, ce qui peut dissuader des élèves pourtant intéressés de les suivre44.
 
@@ -839,9 +787,7 @@ Pour la mission, il est indispensable de lancer une nouvelle étape concernant l
 
 - engager l’ensemble de l’établissement et ne peut être à la discrétion de chacun ;
 
-- autoriser et même encourager la mise en œuvre de pratiques diversifiées mais harmonisées et
-
-cohérentes dans chaque établissement.
+- autoriser et même encourager la mise en œuvre de pratiques diversifiées mais harmonisées et cohérentes dans chaque établissement.
 
 Deux axes doivent pour ce faire être bien distingués dans la rédaction de ces projets.
 
@@ -851,13 +797,9 @@ Le deuxième concerne la partie plus sommative, qui va à la fois alimenter le b
 
 Ainsi, l’évaluation des épreuves de spécialité, peut constituer un élément de régulation et de stabilité du système et ne pas créer de perturbation à condition de rectifier deux éléments dès la session prochaine47 :
 
-- la disparité apparente entre J1 et J2, si ce n’est au niveau des moyennes, au niveau des
+- la disparité apparente entre J1 et J2, si ce n’est au niveau des moyennes, au niveau des thématiques et de la forme des sujets, car au niveau des moyennes il n’y a pas eu de différence significative grâce au travail d’harmonisation des commissions d’ententes (mais la non publication de ces moyennes n’a pas permis de le voir) ;
 
-thématiques et de la forme des sujets, car au niveau des moyennes il n’y a pas eu de différence significative grâce au travail d’harmonisation des commissions d’ententes (mais la non publication de ces moyennes n’a pas permis de le voir) ;
-
-- les écarts de moyenne entre les EDS des différentes disciplines appartenant au même champ, qui
-
-peuvent entrainer des phénomènes de choix stratégiques d’élèves abandonnant ou poursuivant certaine manière l’effet de la plateforme Parcoursup, dont les progrès constants pour informer sur les offres de formation et permettre d’y candidater facilement peuvent avoir comme corollaire d’augmenter la préoccupation liée au choix.
+- les écarts de moyenne entre les EDS des différentes disciplines appartenant au même champ, qui peuvent entrainer des phénomènes de choix stratégiques d’élèves abandonnant ou poursuivant certaine manière l’effet de la plateforme Parcoursup, dont les progrès constants pour informer sur les offres de formation et permettre d’y candidater facilement peuvent avoir comme corollaire d’augmenter la préoccupation liée au choix.
 
 [^46]: 46 Voir par exemple la conférence de consensus du CNESCO sur l’évaluation en classe : https://www.cnesco.fr/evaluation-en-classe/ 47 En fonction du calendrier retenu, et sur du moyen terme, la suppression des J1 / J2 des EDS pourrait être envisagée, et pas seulement sur l’option 1bis (voir supra). Une telle évolution entraînerait l’organisation des épreuves sur plus de demi-journées, mais pourrait être optimisée en homogénéisant la durée des épreuves afin de placer deux épreuves par journée. La tenue des oraux et épreuves complémentaires resterait néanmoins à positionner.
 
@@ -872,9 +814,7 @@ La question de l’orientation a donné lieu à de très nombreux rapports réce
 
 Chaque année de lycée correspond à une étape importante de choix, matérialisant pour chaque élève sa « progression » dans son parcours de formation pour préparer ses choix d’orientation :
 
-- en seconde, il s’agit de choisir trois spécialités pour la voie générale ou une série technologique
-
-pour la première ;
+- en seconde, il s’agit de choisir trois spécialités pour la voie générale ou une série technologique pour la première ;
 
 - en première, il s’agit de choisir les deux spécialités qui seront poursuivies en terminale ;
 
@@ -899,25 +839,17 @@ De même, la mission a constaté que la préparation à l’orientation post-bac
 
 Les chefs d’établissement se sont diversement engagés dans la structuration du parcours Avenir et dans la matérialisation des 54 h annuelles consacrées à l’orientation. Au cours de ses visites, la mission a relevé des initiatives intéressantes :
 
-- dans l’un des établissements visités, une semaine d’orientation est dorénavant organisée en
+- dans l’un des établissements visités, une semaine d’orientation est dorénavant organisée en décembre, celle-ci étant intégrée dans l’emploi du temps des élèves de seconde et de première, tandis qu’en terminale, l’information est plutôt axée sur les formations supérieures, également intégrée à l’emploi du temps des élèves ;
 
-décembre, celle-ci étant intégrée dans l’emploi du temps des élèves de seconde et de première, tandis qu’en terminale, l’information est plutôt axée sur les formations supérieures, également intégrée à l’emploi du temps des élèves ;
+- dans un autre établissement, le chef d’établissement a mis en place des stages de deux à cinq jours pour permettre aux élèves de découvrir des entreprises, par exemple au mois de juin pour les secondes ou pendant les vacances scolaires, grâce à la signature d’une convention avec la chambre de commerce et d’industrie (CCI) ;
 
-- dans un autre établissement, le chef d’établissement a mis en place des stages de deux à cinq
-
-jours pour permettre aux élèves de découvrir des entreprises, par exemple au mois de juin pour les secondes ou pendant les vacances scolaires, grâce à la signature d’une convention avec la chambre de commerce et d’industrie (CCI) ;
-
-- certains établissements mettent en place des immersions dans les cours de spécialité pour les
-
-élèves de seconde et de première, mais également des immersions dans le supérieur (« vis ma vie en université »51) ;
+- certains établissements mettent en place des immersions dans les cours de spécialité pour les élèves de seconde et de première, mais également des immersions dans le supérieur (« vis ma vie en université »51) ;
 
 - dans un autre établissement, la mission a également relevé un projet de structuration du parcours
 
 Avenir validé en conseil pédagogique, qui matérialise clairement les 54 h annuelles d’information et d’actions à l’orientation52 ;
 
-- enfin, certains élèves membres du CVL rencontrés témoignent également de leur engagement
-
-pour l’orientation, en organisant eux-mêmes des forums de l’orientation, en menant des actions sur les spécialités ou en faisant intervenir des anciens élèves. Certains lycéens retournent dans leur collège d’origine pour présenter leur lycée (élèves ambassadeurs), ce qui semble bien fonctionner.
+- enfin, certains élèves membres du CVL rencontrés témoignent également de leur engagement pour l’orientation, en organisant eux-mêmes des forums de l’orientation, en menant des actions sur les spécialités ou en faisant intervenir des anciens élèves. Certains lycéens retournent dans leur collège d’origine pour présenter leur lycée (élèves ambassadeurs), ce qui semble bien fonctionner.
 
 Pour autant, la mission a également visité des lycées qui se sont insuffisamment emparés du parcours Avenir comme d’un élément stratégique de l’éducation à l’orientation. Car c’est bien un parcours d’orientation des élèves, déclinaison du parcours Avenir au lycée, qui doit être stabilisé, en identifiant précisément le rôle des acteurs, notamment les enseignants, qui y apporteront leur expertise pédagogique pour faire acquérir aux élèves les compétences nécessaires pour s’orienter.
 
@@ -1038,11 +970,11 @@ Pour terminer, les élèves rencontrés, de tous niveaux, font souvent état de 
 
 #### Recommandations 11 :
 
-#### – renforcer la communication sur les filières technologiques scientifiques au collège, ainsi que la
+- renforcer la communication sur les filières technologiques scientifiques au collège, ainsi que la
 
 #### communication sur les poursuites d’étude facilitées par un cursus en voie technologique en particulier vers les IUT ;
 
-#### – faciliter l’accès à un lycée technologique scientifique dès la seconde si l’élève souhaite poursuivre
+- faciliter l’accès à un lycée technologique scientifique dès la seconde si l’élève souhaite poursuivre
 
 #### en filière technologique de l’établissement choisi en première.
 
@@ -1111,15 +1043,15 @@ Le proviseur regrette les appréciations trop laconiques de certains enseignants
 
 #### Recommandation 12 : proposer de nouvelles modalités pour le suivi individuel des élèves :
 
-#### – dans le cadre réglementaire existant du conseil de classe, en proposant des outils de suivi aux
+- dans le cadre réglementaire existant du conseil de classe, en proposant des outils de suivi aux
 
 #### délégués et un rôle renforcé du conseil d’enseignement pour la préparation du conseil de classe ;
 
-#### – en encourageant la mise en place de professeurs référents d’un groupe d’élèves, en complément
+- en encourageant la mise en place de professeurs référents d’un groupe d’élèves, en complément
 
 #### ou à la place des professeurs principaux ;
 
-#### – en ouvrant la possibilité réglementaire de mener des expérimentations avec le soutien des
+- en ouvrant la possibilité réglementaire de mener des expérimentations avec le soutien des
 
 #### CARDIE et des IEN-IO au sein des établissements.
 
@@ -1144,13 +1076,13 @@ En parallèle d’autres lieux sont à penser et valoriser comme la maison des l
 
 #### Recommandation 13 : développer les lieux propices au travail coopératif et en autonomie des élèves en :
 
-#### – renforçant le travail avec les collectivités territoriales sur le bâti ;
+- renforçant le travail avec les collectivités territoriales sur le bâti ;
 
-#### – proposant un projet de politique documentaire rénovée prenant en compte le nouvel équilibre
+- proposant un projet de politique documentaire rénovée prenant en compte le nouvel équilibre
 
 #### entre temps de cours et hors cours pour organiser l’accès aux ressources (y compris numériques), l’espace, les temps d’ouverture des CDI, sous l’impulsion des IA-IPR établissement et vie scolaire (EVS) et piloté par les chefs d’établissement ;
 
-#### – valorisant les lieux d’échanges comme la maison des lycéens.
+- valorisant les lieux d’échanges comme la maison des lycéens.
 
 #### 2.2.2. Enseignants : faire confiance à leur expertise et leur professionnalisme
 
@@ -1171,13 +1103,9 @@ Il semble alors à la mission plus intéressant d’explorer d’autres outils p
 
 Différentes pistes peuvent être envisagées concernant le troisième trimestre de terminale :
 
-- conditionner la validation du baccalauréat à l’obtention de la moyenne au contrôle continu du
+- conditionner la validation du baccalauréat à l’obtention de la moyenne au contrôle continu du tronc commun ;
 
-tronc commun ;
-
-- proposer d’autres modalités pédagogiques dans les enseignements de tronc commun orientées
-
-vers l’acquisition de compétences transversales indispensables pour l’entrée dans le supérieur (par exemple travail en mode projet68, ou introduction d’un module préparatoire à la méthodologie du travail universitaire conçu en partenariat avec des enseignants du supérieur).
+- proposer d’autres modalités pédagogiques dans les enseignements de tronc commun orientées vers l’acquisition de compétences transversales indispensables pour l’entrée dans le supérieur (par exemple travail en mode projet68, ou introduction d’un module préparatoire à la méthodologie du travail universitaire conçu en partenariat avec des enseignants du supérieur).
 
 Encadré n° 8 : l’enseignement scientifique (ES), un enseignement en souffrance malgré son importance pour la
 
@@ -1205,9 +1133,9 @@ Pour terminer, la réforme a renforcé le rôle des enseignants autour de l’or
 
 #### Recommandation 14 : repenser la position du tronc commun par rapport aux enseignements de spécialité :
 
-#### – rééquilibrer les coefficients des épreuves terminales ;
+- rééquilibrer les coefficients des épreuves terminales ;
 
-#### – faire valoir les enjeux de la culture partagée mise en œuvre par le tronc commun, en renforçant
+- faire valoir les enjeux de la culture partagée mise en œuvre par le tronc commun, en renforçant
 
 #### les modalités collectives de travail des élèves, et en identifiant sa plus-value pour la poursuite d’études dans le supérieur.
 
@@ -1517,44 +1445,42 @@ Liste des personnes auditionnées par la mission (Les fonctions indiquées sont 
 
 #### DGESCO
 
-– Rachel-Marie Pradeilles, cheffe du service de l’instruction publique et de l’action pédagogique – Philippe Lebreton, chef du bureau orientation et lutte contre le décrochage scolaire
+- Rachel-Marie Pradeilles, cheffe du service de l’instruction publique et de l’action pédagogique – Philippe Lebreton, chef du bureau orientation et lutte contre le décrochage scolaire
 
 #### DNE
 
-– Agnès Duwer, sous-directrice des services numériques – Ludovic Cavalier, adjoint à la sous-directrice – Catherine Brax, cheffe du bureau SN3 en charge notamment du pilotage et décisionnel – Fabienne Horn, adjointe au chef de bureau SN2 en charge des systèmes d’informations de la scolarité (notamment Cyclades, LSL et Siecle) – Lucien Leclerc, chef de projet national en charge notamment de SIECLE et du LSL – Robert Rouzaud, responsable du pôle décisionnel – Maëlis de Kervenoael – Lila Goumiri – Frédéric Akbik, DNE SN2 – Mathilde Da Cruz, DATA scientist – Ilan Bensadoun, assistant maitrise d’ouvrage dans l’équipe de Robert Rouzaud – Alexandre Riethmuller, démarche diagnostic autour du décisionnel
+- Agnès Duwer, sous-directrice des services numériques – Ludovic Cavalier, adjoint à la sous-directrice – Catherine Brax, cheffe du bureau SN3 en charge notamment du pilotage et décisionnel – Fabienne Horn, adjointe au chef de bureau SN2 en charge des systèmes d’informations de la scolarité (notamment Cyclades, LSL et Siecle) – Lucien Leclerc, chef de projet national en charge notamment de SIECLE et du LSL – Robert Rouzaud, responsable du pôle décisionnel – Maëlis de Kervenoael – Lila Goumiri – Frédéric Akbik, DNE SN2 – Mathilde Da Cruz, DATA scientist – Ilan Bensadoun, assistant maitrise d’ouvrage dans l’équipe de Robert Rouzaud – Alexandre Riethmuller, démarche diagnostic autour du décisionnel
 
 #### DEPP
 
-– Laurence Dauphin, responsable du bureau DEPP B1 – Fanny Thomas, statisticiennes, bureau DEPP B1
+- Laurence Dauphin, responsable du bureau DEPP B1 – Fanny Thomas, statisticiennes, bureau DEPP B1
 
 #### Banque des territoires
 
-– Alice Bouteloup, pôle éducation – Lila Sent-Loys, suivi financier des projets PIA3 territoires d’innovation pédagogique
+- Alice Bouteloup, pôle éducation – Lila Sent-Loys, suivi financier des projets PIA3 territoires d’innovation pédagogique
 
 #### ONISEP
 
-– Frédérique Alexandre-Bailly, directrice générale
+- Frédérique Alexandre-Bailly, directrice générale
 
 #### CNED
 
-– Jean-Noël Tronc, directeur général – Lionel Madec, directeur adjoint, Directeur du développement commercial, du marketing et de la Relation client – Jérôme Villot, directeur adjoint, en charge des apprentissages, de la pédagogie et du numérique – Jean-Michel Leclercq, directeur de cabinet
+- Jean-Noël Tronc, directeur général – Lionel Madec, directeur adjoint, Directeur du développement commercial, du marketing et de la Relation client – Jérôme Villot, directeur adjoint, en charge des apprentissages, de la pédagogie et du numérique – Jean-Michel Leclercq, directeur de cabinet
 
 #### IGÉSR
 
-– Frédérique Wexler – Brigitte Hazard
+- Frédérique Wexler – Brigitte Hazard
 
 - Académie de Bordeaux
 
 #### Rectorat de Bordeaux
 
-– Anne Bisagni-Faure, rectrice – Xavier Le Gall, secrétaire général d’académie – Philippe Michelin secrétaire général adjoint ressources humaines
+- Anne Bisagni-Faure, rectrice – Xavier Le Gall, secrétaire général d’académie – Philippe Michelin secrétaire général adjoint ressources humaines
 
 <!-- p. 70 -->
 <!-- pied-page: 64 -->
 
-- Steven Tanguy, secrétaire général adjoint – Delphine Dussert-Galinat, référente des zones d’activités pédagogiques – Olivier Harmel, directeur de la direction examens et concours (DEC) – Emilie Braneyre, directrice adjointe DEC – Muriel Nedjar, cheffe de bureau DEC – Pierre Lacueuille, directeur EAFC – Bruno Forestier, doyen IA-IPR – Clarisse Gauthier, IA-IPR en histoire-géographie – Félanzino Augusto, IA-IPR en mathématiques – Christophe Barnet, IA-IPR en mathématiques et NSI – Bruno Monbelli, CARDIE – Sébastien Gouleau, DRANE – Frédérique Colly, DAFPIC – Sébastien Fouchard, délégué régional académique à l’information, à l’orientation et à la lutte
-
-contre le décrochage scolaire – Sandra Castay, cheffe du service académique d’information et d’orientation – Dr Corine Heron-Rougier, médecin conseiller technique de la Rectrice – Marie-Hélène Garde, conseillère technique de service social de la rectrice – Marie-Laure Lasmi, infirmière conseillère technique, responsable départementale – Marc Duclos, directeur DEP (direction des études et de la prospective) – Lynda Meguenine, IEN IO 33
+- Steven Tanguy, secrétaire général adjoint – Delphine Dussert-Galinat, référente des zones d’activités pédagogiques – Olivier Harmel, directeur de la direction examens et concours (DEC) – Emilie Braneyre, directrice adjointe DEC – Muriel Nedjar, cheffe de bureau DEC – Pierre Lacueuille, directeur EAFC – Bruno Forestier, doyen IA-IPR – Clarisse Gauthier, IA-IPR en histoire-géographie – Félanzino Augusto, IA-IPR en mathématiques – Christophe Barnet, IA-IPR en mathématiques et NSI – Bruno Monbelli, CARDIE – Sébastien Gouleau, DRANE – Frédérique Colly, DAFPIC – Sébastien Fouchard, délégué régional académique à l’information, à l’orientation et à la lutte contre le décrochage scolaire – Sandra Castay, cheffe du service académique d’information et d’orientation – Dr Corine Heron-Rougier, médecin conseiller technique de la Rectrice – Marie-Hélène Garde, conseillère technique de service social de la rectrice – Marie-Laure Lasmi, infirmière conseillère technique, responsable départementale – Marc Duclos, directeur DEP (direction des études et de la prospective) – Lynda Meguenine, IEN IO 33
 
 #### Lycée Bertran-de-Born, Périgueux
 
@@ -1578,9 +1504,7 @@ contre le décrochage scolaire – Sandra Castay, cheffe du service académique 
 
 #### Rectorat
 
-- Karim Benmiloud, recteur – Nicolas Rocher, doyen IA-IPR – Tanguy Cave, SG académie – Suzel Prestaux, DASEN de l’Allier – Virginie Monney, conseillère technique infirmière du recteur – Marilyne Lutic, DASEN du Cantal – Marie-Hélène Aubry, DASEN de Haute-Loire – Stéphanie Tinayre, déléguée adjoint de région académique à l’information et l’orientation – Annie Ballarin, IA-IPR établissements et vie scolaire – Olivier Lopez, IA-IPR établissements et vie scolaire – Charles Moracchini, IA-IPR établissements et vie scolaire – Michel Rouquette, DASEN du Puy-de-Dôme – Rabia Degachi, secrétaire générale de la direction des services départementaux de l’éducation
-
-nationale (DSDEN) du Puy-de-Dôme – Laurence Amy, directrice académique adjointe des services de l’éducation nationale du Puy-de-
+- Karim Benmiloud, recteur – Nicolas Rocher, doyen IA-IPR – Tanguy Cave, SG académie – Suzel Prestaux, DASEN de l’Allier – Virginie Monney, conseillère technique infirmière du recteur – Marilyne Lutic, DASEN du Cantal – Marie-Hélène Aubry, DASEN de Haute-Loire – Stéphanie Tinayre, déléguée adjoint de région académique à l’information et l’orientation – Annie Ballarin, IA-IPR établissements et vie scolaire – Olivier Lopez, IA-IPR établissements et vie scolaire – Charles Moracchini, IA-IPR établissements et vie scolaire – Michel Rouquette, DASEN du Puy-de-Dôme – Rabia Degachi, secrétaire générale de la direction des services départementaux de l’éducation nationale (DSDEN) du Puy-de-Dôme – Laurence Amy, directrice académique adjointe des services de l’éducation nationale du Puy-de-
 
 Dôme
 
@@ -1670,19 +1594,11 @@ Dôme
 <!-- p. 78 -->
 <!-- pied-page: 72 -->
 
-- Nicole Castela, médecin conseillère technique de l’IA-DASEN des Alpes-Maritimes – Corinne Maincent, infirmière conseillère technique de la rectrice et auprès du DASEN des Alpes
-
-maritimes – Anne Zemmour, conseillère technique de service social auprès de la rectrice – Serge Schiano Di Colello, chef du département des examens et concours – Lise De Cillia, adjointe au chef du département des examens et concours – Marc Neiss, conseiller de la rectrice et directeur régional académique au numérique éducatif – Frédérique Cauchi-Bianchi, directrice de l’École académique de la formation continue IA-IPR de
-
-lettres et CARDIE – Annabel Dupuy, cheffe du service, adjointe au directeur régional académique de l’information et
-
-de l’orientation – Martine Delepine, IEN IO des Alpes-Maritimes – Dominique Vieux, IEN IO du Var – Sophie Vallouis, cheffe du service interacadémique des études et statistiques – Maud Coudene, adjointe à la cheffe du SIAES - responsable du pôle scolarité et jeunesse et sport
+- Nicole Castela, médecin conseillère technique de l’IA-DASEN des Alpes-Maritimes – Corinne Maincent, infirmière conseillère technique de la rectrice et auprès du DASEN des Alpes maritimes – Anne Zemmour, conseillère technique de service social auprès de la rectrice – Serge Schiano Di Colello, chef du département des examens et concours – Lise De Cillia, adjointe au chef du département des examens et concours – Marc Neiss, conseiller de la rectrice et directeur régional académique au numérique éducatif – Frédérique Cauchi-Bianchi, directrice de l’École académique de la formation continue IA-IPR de lettres et CARDIE – Annabel Dupuy, cheffe du service, adjointe au directeur régional académique de l’information et de l’orientation – Martine Delepine, IEN IO des Alpes-Maritimes – Dominique Vieux, IEN IO du Var – Sophie Vallouis, cheffe du service interacadémique des études et statistiques – Maud Coudene, adjointe à la cheffe du SIAES - responsable du pôle scolarité et jeunesse et sport
 
 #### Lycée Amiral de Grasse, Grasse
 
-- Élisabeth Lepage, proviseure – Sandrine Léon, proviseure adjointe – Maud Isnard, conseillère principale d’éducation – Anne Bizollon, conseillère principale d’éducation – Stéphanie Cerrato, professeure documentaliste – Mme Clastres, professeure documentaliste – Corinna Acksel, professeure d’allemand – Virginie Monnier, professeure d’anglais – Éric Massa, professeur de BTS – Franck Vermandère, professeur de cinéma audiovisuel – Isabelle Jarry, professeure d’éducation physique et sportive – Laurence Castanet, professeure d’économie et gestion – Marie-Christine Cardon, professeure d’espagnol – Christine Caradot, professeure d’histoire-géographie – Claudine Cossedu, professeure d’italien – Delphine Lorach, professeure de lettres modernes et classiques – Jean-Michel Giol, professeur de mathématiques – Timothée Darmon, professeur de philosophie – Virginie Genevet, professeure de physique-chimie – Sébastien Gruszka, référent numérique – Gilles Briquet-Laugier, professeur de sciences économiques et sociales – Laurent Petrault, professeur de sciences de la vie et de la Terre, référent école inclusive – Lucas Iaria, professeur de sciences numériques et technologie et numérique et sciences
-
-informatiques – Anne Bazin-Salder, professeure d’arts plastiques – Mme Bras, professeure d’anglais du tronc commun – Capucine Lafont, élève de seconde – Guilherme Guillon, élève de seconde – Clément Gayno, élève de seconde – Mila Pernot, élève de seconde – Salim Seghuier, élève de seconde – Leo Rey, élève de seconde
+- Élisabeth Lepage, proviseure – Sandrine Léon, proviseure adjointe – Maud Isnard, conseillère principale d’éducation – Anne Bizollon, conseillère principale d’éducation – Stéphanie Cerrato, professeure documentaliste – Mme Clastres, professeure documentaliste – Corinna Acksel, professeure d’allemand – Virginie Monnier, professeure d’anglais – Éric Massa, professeur de BTS – Franck Vermandère, professeur de cinéma audiovisuel – Isabelle Jarry, professeure d’éducation physique et sportive – Laurence Castanet, professeure d’économie et gestion – Marie-Christine Cardon, professeure d’espagnol – Christine Caradot, professeure d’histoire-géographie – Claudine Cossedu, professeure d’italien – Delphine Lorach, professeure de lettres modernes et classiques – Jean-Michel Giol, professeur de mathématiques – Timothée Darmon, professeur de philosophie – Virginie Genevet, professeure de physique-chimie – Sébastien Gruszka, référent numérique – Gilles Briquet-Laugier, professeur de sciences économiques et sociales – Laurent Petrault, professeur de sciences de la vie et de la Terre, référent école inclusive – Lucas Iaria, professeur de sciences numériques et technologie et numérique et sciences informatiques – Anne Bazin-Salder, professeure d’arts plastiques – Mme Bras, professeure d’anglais du tronc commun – Capucine Lafont, élève de seconde – Guilherme Guillon, élève de seconde – Clément Gayno, élève de seconde – Mila Pernot, élève de seconde – Salim Seghuier, élève de seconde – Leo Rey, élève de seconde
 
 <!-- p. 79 -->
 <!-- pied-page: 73 -->
@@ -1691,9 +1607,7 @@ informatiques – Anne Bazin-Salder, professeure d’arts plastiques – Mme Bra
 
 #### Lycée Massena, Nice
 
-- Gille Kleczek, proviseur – Xavier Cordier, proviseur adjoint – Véronique Dessauvages, professeure de philosophie – Jean-Louis Laveille, professeur de lettres – Gislaine Bacchi-Bertho, professeure de sciences économiques et sociales – Florence Granel, professeure de sciences de la vie et de la Terre – Matthias Binello, professeur de physique-chimie – Éric Breton, professeur d’histoire-géographie – André Gastin, professeur de mathématiques – Morgane Deutsch, professeure d’allemand – Cristina Vergnano, professeure d’italien – Isabelle Bourg, professeure d’espagnol – Olivier Pasquetti, professeur de NISSART – Claude Di Benedetto, professeur en sciences et techniques du théâtre de la musique et de la
-
-danse – Wilfrid Brossard, professeur d’éducation physique et sportive – Gaël Londiveau, professeur d’histoire-géographie – Nicolas Chataing, professeur de mathématiques – Nicolas Monnin, professeur d’anglais – Pascale Pougault, professeure documentaliste – Henri Reboul, professeur d’éducation physique et sportive – Sabrina Berreby, professeure d’anglais
+- Gille Kleczek, proviseur – Xavier Cordier, proviseur adjoint – Véronique Dessauvages, professeure de philosophie – Jean-Louis Laveille, professeur de lettres – Gislaine Bacchi-Bertho, professeure de sciences économiques et sociales – Florence Granel, professeure de sciences de la vie et de la Terre – Matthias Binello, professeur de physique-chimie – Éric Breton, professeur d’histoire-géographie – André Gastin, professeur de mathématiques – Morgane Deutsch, professeure d’allemand – Cristina Vergnano, professeure d’italien – Isabelle Bourg, professeure d’espagnol – Olivier Pasquetti, professeur de NISSART – Claude Di Benedetto, professeur en sciences et techniques du théâtre de la musique et de la danse – Wilfrid Brossard, professeur d’éducation physique et sportive – Gaël Londiveau, professeur d’histoire-géographie – Nicolas Chataing, professeur de mathématiques – Nicolas Monnin, professeur d’anglais – Pascale Pougault, professeure documentaliste – Henri Reboul, professeur d’éducation physique et sportive – Sabrina Berreby, professeure d’anglais
 
 <!-- p. 80 -->
 <!-- pied-page: 74 -->
@@ -1745,9 +1659,7 @@ Académie de Reims
 
 - Fatma Mabed, proviseure adjointe
 
-- Laurence Gandelin, directrice déléguée aux formations professionnelles et technologiques
-
-(DDFPT)
+- Laurence Gandelin, directrice déléguée aux formations professionnelles et technologiques (DDFPT)
 
 - Virginie Boizet-Daragon, allemand, PR TG
 
@@ -2089,9 +2001,7 @@ Académie de Reims
 
 - Région Grand Est
 
-- Claire Coudy, directrice générale adjointe de la région Grand Est, en charge du pôle
-
-développement et valorisation des potentiels
+- Claire Coudy, directrice générale adjointe de la région Grand Est, en charge du pôle développement et valorisation des potentiels
 
 - Marc Pétry, directeur de l’attractivité des métiers et des formations
 
@@ -2103,9 +2013,7 @@ développement et valorisation des potentiels
 
 - Benoît Verschaeve, secrétaire général
 
-- Catherine Fruchet, secrétaire générale adjointe, pôle budget, moyens et organisation scolaire
-
-(BMOS)
+- Catherine Fruchet, secrétaire générale adjointe, pôle budget, moyens et organisation scolaire (BMOS)
 
 - Sandrine Lair, IA-DASEN des Yvelines
 
@@ -2192,9 +2100,7 @@ développement et valorisation des potentiels
 
 - M. De Laage De Meux, professeur de lettres
 
-- Mme Danjou, professeure de mathématiques, professeure référente enseignement de spécialité
-
-mathématiques
+- Mme Danjou, professeure de mathématiques, professeure référente enseignement de spécialité mathématiques
 
 - Mme Dorize, professeure de philosophie, PP
 
@@ -2280,17 +2186,13 @@ Cette annexe liste les principales recommandations liées à l’objet de ce rap
 
 # 1. Les 54 h du parcours avenir
 
-- Rapport d’information du comité d’évaluation et de contrôle des politiques publiques de
-
-l’Assemblée nationale (2020). L’évaluation de l’accès à l’enseignement supérieur :
+- Rapport d’information du comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale (2020). L’évaluation de l’accès à l’enseignement supérieur :
 
 o « Garantir l’effectivité des 54 h auxquelles tous les élèves ont droit dans tous les
 
 établissements, par l’inscription dans les emplois du temps des lycées et la prise en compte dans la Dotation Horaire Globale des établissements ».
 
-- Rapport d’information du comité d’évaluation et de contrôle des politiques publiques de
-
-l’Assemblée nationale (2023). Mise en œuvre des conclusions du rapport d’information (n° 3232) du 22 juillet 2020 sur l’évaluation de l’accès à l’enseignement supérieur :
+- Rapport d’information du comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale (2023). Mise en œuvre des conclusions du rapport d’information (n° 3232) du 22 juillet 2020 sur l’évaluation de l’accès à l’enseignement supérieur :
 
 o « Assurer un service public d’accompagnement à l’orientation adapté à la nouvelle
 
@@ -2320,9 +2222,7 @@ o Au niveau académique, décliner des formations relatives à la procédure Par
 
 des membres des commissions d’examen des vœux ».
 
-- Rapport d’information fait au nom de la commission de la culture, de l’éducation et de la
-
-communication du Sénat (2023). Procédure Parcoursup :
+- Rapport d’information fait au nom de la commission de la culture, de l’éducation et de la communication du Sénat (2023). Procédure Parcoursup :
 
 o « Sur le modèle de la filière Staps, encourager l’élaboration d’une méthodologie commune
 
@@ -2371,17 +2271,11 @@ o « Préconisations 19 : Former les personnels enseignants à l’orientation. 
 
 modules de formation à l’orientation dans le cadre de la formation initiale et continue. Ces modules de formation donneront lieu à la délivrance d’une attestation qui sera prise en compte dans le déroulement de carrière des personnels ».
 
-- Rapport d’information du comité d’évaluation et de contrôle des politiques publiques de
-
-l’Assemblée nationale (2023). Mise en œuvre des conclusions du rapport d’information (n° 3232) du 22 juillet 2020 sur l’évaluation de l’accès à l’enseignement supérieur : o « … ; o Le renforcement de l’accompagnement à l’orientation avec la mise en place d’un module
-
-dédié dans la formation initiale de tous les professeurs et d’une offre de formation continue à l’orientation proposée chaque année aux professeurs principaux, avec une forte incitation pour qu’ils la suivent. L’offre de formation continue doit donc être renforcée sur cette thématique et le remplacement des professeurs assuré le temps de leur formation » ;
+- Rapport d’information du comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale (2023). Mise en œuvre des conclusions du rapport d’information (n° 3232) du 22 juillet 2020 sur l’évaluation de l’accès à l’enseignement supérieur : o « … ; o Le renforcement de l’accompagnement à l’orientation avec la mise en place d’un module dédié dans la formation initiale de tous les professeurs et d’une offre de formation continue à l’orientation proposée chaque année aux professeurs principaux, avec une forte incitation pour qu’ils la suivent. L’offre de formation continue doit donc être renforcée sur cette thématique et le remplacement des professeurs assuré le temps de leur formation » ;
 
 o … ».
 
-- Rapport d’information fait au nom de la commission de la culture, de l’éducation et de la
-
-communication du Sénat (2023). Procédure Parcoursup :
+- Rapport d’information fait au nom de la commission de la culture, de l’éducation et de la communication du Sénat (2023). Procédure Parcoursup :
 
 o « Assurer un service public d’accompagnement à l’orientation adapté à la nouvelle
 
@@ -2406,9 +2300,7 @@ destination des parents la nature et les modalités de l’accompagnement et de 
 
 # 6. Données et outils pour l’orientation
 
-- Rapport d’information du comité d’évaluation et de contrôle des politiques publiques de
-
-l’Assemblée nationale (2023). Mise en œuvre des conclusions du rapport d’information (n° 3232) du 22 juillet 2020 sur l’évaluation de l’accès à l’enseignement supérieur :
+- Rapport d’information du comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale (2023). Mise en œuvre des conclusions du rapport d’information (n° 3232) du 22 juillet 2020 sur l’évaluation de l’accès à l’enseignement supérieur :
 
 o « Mettre en place un outil d’aide à l’orientation fondé sur l’analyse des classements, afin
 

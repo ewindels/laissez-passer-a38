@@ -2747,9 +2747,7 @@ En 2012, le montant des autorisations d’engagement allouées à chaque composa
 
 - 45 M€ pour les subventions aux ONG (gérées par l’AFD depuis 2010) ;
 
-- 50 M€ pour les projets FSP dont 25M€ pour des projets à décaissement rapide en faveur des OMD 4 et 5
-
-(« engagement Muskoka »).
+- 50 M€ pour les projets FSP dont 25M€ pour des projets à décaissement rapide en faveur des OMD 4 et 5 (« engagement Muskoka »).
 
 En termes de crédits de paiement, la répartition, calculée sur le fondement d’une loi statistique sera la suivante :
 
@@ -2994,9 +2992,7 @@ Les crédits de cette ligne concourent également au financement de fonds fiduci
 
 - de fonds fiduciaires basés à l’OCDE, qui assurent la participation de la France à plusieurs organismes de développement appartenant à l’organisation ou hébergés par elle : le Club du Sahel et de l’Afrique de l’ouest, le forum pour le partenariat avec l’Afrique, le Centre de développement et le Comité d’aide au développement ;
 
-- du fonds fiduciaire pour le financement de l'étude du réseau informel d'évaluation des institutions multilatérales
-
-(Multilateral Organization Performance Assessment Network, MOPAN). Par ailleurs, depuis 2011, il a été choisi de mettre un terme à la prise en charge sur titre 2 des assistants techniques placés auprès de l’OMS (suite au refus de la Suisse de leur octroyer l’immunité diplomatique) et de verser le montant correspondant à l’organisation.
+- du fonds fiduciaire pour le financement de l'étude du réseau informel d'évaluation des institutions multilatérales (Multilateral Organization Performance Assessment Network, MOPAN). Par ailleurs, depuis 2011, il a été choisi de mettre un terme à la prise en charge sur titre 2 des assistants techniques placés auprès de l’OMS (suite au refus de la Suisse de leur octroyer l’immunité diplomatique) et de verser le montant correspondant à l’organisation.
 
 Contributions au Fonds mondial de lutte contre le VIH-Sida, la tuberculose et le paludisme (300 000 000 € en AE=CP)
 

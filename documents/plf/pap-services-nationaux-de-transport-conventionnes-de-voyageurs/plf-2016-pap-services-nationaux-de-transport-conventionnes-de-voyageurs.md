@@ -44,17 +44,17 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d’affectation spéciale, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
+- les évaluations de recettes annuelles du compte ;
 
-### – les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
+- les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
 
-### – un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
+- un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
 
 - présentation stratégique du PAP du programme ;
 
 - objectifs et indicateurs de performances du programme ;
 
-### – la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes.
+- la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
 
@@ -246,7 +246,8 @@ investissements relatifs à la maintenance de régénération du matériel roula
 
 Il retrace plus précisément en dépenses :
 
-– la part de la compensation nécessaire pour couvrir le déficit courant d’exploitation établi contractuellement entre SNCF Mobilités et l’État relatives à l’écart entre la somme des produits (soit les produits du trafic et les compensations tarifaires) et des charges d’exploitation (charges de circulation des trains, charges au sol, charges de maintenance courante des matériels roulants, charges de structure, charges de distribution, charges d’énergie, prestations spécifiques en gares et points d’arrêt, péages d’infrastructure, prestations communes des services en gare et points d’arrêt, locations de matériel roulant) ; – les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études, de fonctionnement et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice pour ce qui concerne l’exploitation des services nationaux de transport conventionnés de voyageurs.
+- la part de la compensation nécessaire pour couvrir le déficit courant d’exploitation établi contractuellement entre SNCF Mobilités et l’État relatives à l’écart entre la somme des produits (soit les produits du trafic et les compensations tarifaires) et des charges d’exploitation (charges de circulation des trains, charges au sol, charges de maintenance courante des matériels roulants, charges de structure, charges de distribution, charges d’énergie, prestations spécifiques en gares et points d’arrêt, péages d’infrastructure, prestations communes des services en gare et points d’arrêt, locations de matériel roulant) ;
+- les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études, de fonctionnement et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice pour ce qui concerne l’exploitation des services nationaux de transport conventionnés de voyageurs.
 
 Ce programme permet donc de contribuer au financement de l’exploitation des trains d’équilibre du territoire, en assurant la transparence nécessaire à la maîtrise des coûts d’exploitation de ces trains par l’exploitant et en garantissant le respect par l’exploitant des obligations de service public qui lui sont assignées.
 

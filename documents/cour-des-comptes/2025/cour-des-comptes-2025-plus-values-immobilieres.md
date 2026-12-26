@@ -76,8 +76,6 @@ errata: []
   - ANNEXES — p. 85
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: L'imposition des plus-values immobilières des particuliers - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -94,8 +92,6 @@ La contradiction implique que toutes les constatations et appréciations faites 
 Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement, la publication d’un rapport est nécessairement précédée par la communication du projet de texte, que la Cour se propose de publier, aux ministres et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Dans le rapport publié, leurs réponses sont présentées en annexe du texte de la Cour.
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
-
-⁂
 
 Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes, sur la base du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (commissions des finances), de l’article LO 132-3-1 du code des juridictions financières (commissions des affaires sociales) ou de l’article L. 132-6 du code des juridictions financières (présidents des assemblées).
 
@@ -115,15 +111,11 @@ Pour compléter ces échanges, des questionnaires ont été envoyés aux service
 
 Les données statistiques ont été extraites du centre d’accès sécurisé aux données (CASD) ou envoyées à la Cour au moyen de documents sécurisés. La Cour est la seule instance extérieure à les détenir de manière complète et à les avoir analysées avec des méthodes statistiques approfondies.
 
-⁂
-
 Le projet de rapport provisoire a été délibéré le 17 juillet 2025 par la première section de la première chambre présidée par M. Giannesini et composée de Mmes Bacache-Beauvallet et Rosenwald et de MM. Barbé, Soubeyran, Bichot et von Lennep, conseillers maîtres, ainsi que, en tant que rapporteures, Mmes Bouzanne des Mazery, conseillère maître, et Falzone, conseillère référendaire, et en tant que contre-rapporteur M. Blondy, conseiller maître. Les rapporteures ont bénéficié de l’appui de M. Genin, data scientist au sein de la Cour des comptes, et de la contribution de M. Mégy, conseiller référendaire.
 
 Au terme de la phase contradictoire avec les administrations concernées, les observations définitives ont été délibérées le 30 septembre 2025 par la même formation.
 
 Le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Hayez, rapporteur général du comité, Mme Camby, M. Bertucci, M. Cazé, M. Meddah, Mme Mercereau, M. Lejeune et Mme Thibault, présidentes et présidents de chambre de la Cour, M. Albertini, M. Strassel, M. Roux, Mme Daussin-Charpantier, Mme Mouysset, Mme Daam, présidentes et présidents de chambre régionale des comptes, ainsi que Mme Hamayon, Procureure générale, a été consulté sur le projet de rapport le 20 octobre 2025. Le Premier président a approuvé la transmission du texte définitif au Parlement le 17 novembre 2025.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -224,8 +216,6 @@ En sus de ce travail sur les données, le présent rapport présente une analyse
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 <!-- pied-page: L'imposition des plus-values immobilières des particuliers - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-•
 
 <!-- p. 15 -->
 <!-- pied-page: L'imposition des plus-values immobilières des particuliers - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
@@ -1353,8 +1343,6 @@ La Cour formule les recommandations suivantes :
 \5. renforcer la contribution du datamining à l’identification des résidences secondaires et au ciblage des dossiers à contrôler (objectif fin 2026) (ministre de l’action et des comptes publics) ;
 
 \6. automatiser l’accès par les DDFIP d’Alsace et de Moselle aux fichiers cadastraux et mettre en œuvre un raccordement des informations dans les SI de la DGFiP (objectif fin 2027) (ministre de l’action et des comptes publics).
-
-•
 
 <!-- p. 63 -->
 <!-- pied-page: L'imposition des plus-values immobilières des particuliers - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->

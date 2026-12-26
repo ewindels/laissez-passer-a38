@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 #### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -530,7 +533,12 @@ Sources des données :  outils de mesure d’audience Analyzer NXIII (société 
 
 Modalités de calcul : la méthode de calcul, qui se base sur la technologie de mesure d’audience fournie par AT Internet, comptabilise les appels des différents marqueurs présents sur les pages des sites. Les audiences ainsi fournies correspondent au nombre de visiteurs uniques mensuels sur la toile gouvernementale constaté en moyenne au cours de l’année.
 
-La base de calcul, composée précédemment de 730 sites, va évoluer. Suite à des fermetures/fusions/nettoyage de la base de données, elle comprend en 2018  631 sites de la toile gouvernementale répartis comme suit : ▪ 34 sites de ministères (sites portail de chaque ministère et des services du Premier ministre concernés) ; ▪ 26 sites de services (sites à dominante servicielle pouvant proposer des démarches en ligne ou des outils) ; ▪ 30 sites thématiques (sites traitant d'une thématique précise, pouvant être de nature interministérielle) ; ▪ 541 sites de services déconcentrés (ambassades, académies, préfectures départementales et régionales, etc.).
+La base de calcul, composée précédemment de 730 sites, va évoluer. Suite à des fermetures/fusions/nettoyage de la base de données, elle comprend en 2018  631 sites de la toile gouvernementale répartis comme suit :
+
+- 34 sites de ministères (sites portail de chaque ministère et des services du Premier ministre concernés) ;
+- 26 sites de services (sites à dominante servicielle pouvant proposer des démarches en ligne ou des outils) ;
+- 30 sites thématiques (sites traitant d'une thématique précise, pouvant être de nature interministérielle) ;
+- 541 sites de services déconcentrés (ambassades, académies, préfectures départementales et régionales, etc.).
 
 #### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2764,7 +2772,7 @@ La dotation de l'action 11 se répartit entre les dépenses de fonctionnement  (
 
 Un montant de 5,5 M€ en AE et en CP est prévu en 2019 au titre des dépenses de fonctionnement. Celles-ci comprennent :
 
-#### ●1 - Dépenses de fonctionnement liées au cœur de métier de l'institution :
+#### 1 - Dépenses de fonctionnement liées au cœur de métier de l'institution :
 
 Les quatre missions de France Stratégie  font appel à l'ensemble des activités concernées par les dépenses fixées ci-après en matière d'étude et de recherche scientifique, d'organisation de colloques et de séminaires.
 
@@ -2793,7 +2801,7 @@ Dans ce cadre, la  prévision (2,8 M€) porte sur les domaines suivants :
 
 - déplacements en métropole et à l'étranger : 0,2 M€. Ces dépenses concernent essentiellement la participation à des colloques et séminaires (agents ou intervenants extérieurs), la présentation d'articles auprès des divers organismes de recherche...
 
-#### ●2 - Dépenses de fonctionnement courant :
+#### 2 - Dépenses de fonctionnement courant :
 
 Les autres dépenses de fonctionnement courant pour un montant de 2,8 M€ en AE et CP recouvrent :
 
@@ -5455,7 +5463,7 @@ Les résultats sont obtenus à partir du quotient suivant :
 
 - des solutions d’impression qui correspondent aux services d’impression individuels ou partagés mis à disposition des utilisateurs individuels du système d’information ;
 
-- des télécommunications individuelles 🕐 c’est à dire les services de solutions de téléphonie fixe et mobile et audiovisuel (solutions de projection, visioconférences, etc.) mis à disposition des utilisateurs individuels et des services, que ce soit sous forme matérielle (téléphones fixes et portables, vidéoprojecteurs, câblage, etc.), d’abonnement ou de facturation individuelle ou collective. Ces dépenses correspondent à l’axe « service bureautique » du référentiel d’activité SIC mis en œuvre dans CHORUS.
+- des télécommunications individuelles c’est à dire les services de solutions de téléphonie fixe et mobile et audiovisuel (solutions de projection, visioconférences, etc.) mis à disposition des utilisateurs individuels et des services, que ce soit sous forme matérielle (téléphones fixes et portables, vidéoprojecteurs, câblage, etc.), d’abonnement ou de facturation individuelle ou collective. Ces dépenses correspondent à l’axe « service bureautique » du référentiel d’activité SIC mis en œuvre dans CHORUS.
 
 - Dénominateur : estimation du nombre de postes de travail bureautique (PC fixes et portables) des services du périmètre considéré d'après le nombre de licences informatiques en DDI.
 

@@ -1370,7 +1370,7 @@ Ces dégrèvements, accordés sur demande des contribuables ou d’office lors d
 
 L’action comprend en particulier :
 
-### · Le plafonnement de la contribution économique territoriale en fonction de la valeur ajoutée (article 1647B sexies du CGI),
+- Le plafonnement de la contribution économique territoriale en fonction de la valeur ajoutée (article 1647B sexies du CGI),
 
 Sur demande du redevable, la CET de chaque entreprise est plafonnée en fonction de sa valeur ajoutée. Le taux de plafonnement est actuellement fixé à 3 % de la valeur ajoutée. Ce projet de loi de finances propose l’abaissement de ce taux à 2 %.
 

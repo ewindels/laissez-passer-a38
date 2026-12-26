@@ -2214,7 +2214,7 @@ En conséquence, la stratégie du programme « Épargne » ne se limite pas au
 
 Cette stratégie a pour objectifs principaux :
 
-##### • de favoriser l’investissement dans le logement en préservant l’équilibre financier des dispositifs d’épargne réglementée :
+- de favoriser l’investissement dans le logement en préservant l’équilibre financier des dispositifs d’épargne réglementée :
 
 - d’une part, en donnant aux organismes de logement social accès à des dispositifs de financement de long terme attractifs grâce à l’épargne réglementée centralisée au Fonds d’épargne de la CDC ;
 

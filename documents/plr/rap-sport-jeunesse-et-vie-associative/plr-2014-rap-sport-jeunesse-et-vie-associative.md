@@ -603,7 +603,8 @@ Mode de calcul : La rigueur financière des fédérations sportives unisport et 
 
 - pour les fédérations unisport : 79 en réalisation 2013 et 76 en réalisation 2014 ;
 
-– pour les fédérations multisports : 24 en réalisation 2013 et 2014 ; – Les données financières des fédérations agréées bénéficiant d’un soutien financier du ministère des sports sont communiquées au ministère dans les 6 mois suivant la clôture de leur exercice comptable. Les données de synthèse ne sont pas disponibles avant la fin du mois de septembre n+1. Les données présentées en réalisation d’une année n sont élaborées à partir des comptes financiers de l’année n-1. Le nombre de fédérations sportives présentant une situation financière fragile ne peut baisser dans de fortes proportions sur la période. L’amélioration de l’indicateur passe avant tout par la baisse du nombre de fédérations présentant une situation dégradée. La situation financière des fédérations s’améliorant habituellement selon un processus continu, elles passent d’une situation dégradée à une situation fragile avant de se trouver dans une situation financière satisfaisante.
+- pour les fédérations multisports : 24 en réalisation 2013 et 2014 ;
+- Les données financières des fédérations agréées bénéficiant d’un soutien financier du ministère des sports sont communiquées au ministère dans les 6 mois suivant la clôture de leur exercice comptable. Les données de synthèse ne sont pas disponibles avant la fin du mois de septembre n+1. Les données présentées en réalisation d’une année n sont élaborées à partir des comptes financiers de l’année n-1. Le nombre de fédérations sportives présentant une situation financière fragile ne peut baisser dans de fortes proportions sur la période. L’amélioration de l’indicateur passe avant tout par la baisse du nombre de fédérations présentant une situation dégradée. La situation financière des fédérations s’améliorant habituellement selon un processus continu, elles passent d’une situation dégradée à une situation fragile avant de se trouver dans une situation financière satisfaisante.
 
 <!-- p. 23 -->
 <!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 23 -->
@@ -1278,9 +1279,7 @@ Aux crédits inscrits en LFI (230,32 M€ d'AE et 236,72 M€ de CP) se sont ajo
 
 - participation des collectivités territoriales aux investissements des CREPS et des Ecoles (2,50 M€ en CP) ;
 
-- contribution à la restructuration du réseau des opérateurs du ministère chargé des sports par les CREPS dissous
-
-(0,02 M€ en AE et CP).
+- contribution à la restructuration du réseau des opérateurs du ministère chargé des sports par les CREPS dissous (0,02 M€ en AE et CP).
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -1351,7 +1350,8 @@ Des critères de performance sont définis au contrat de partenariat pour les pr
 
 À la suite d’un recours, le tribunal administratif de Paris a considéré, par un jugement en date du 12 mars 2008, devenu définitif, que :
 
-– le contrat devait être signé tant par le ministère chargé des sports que par l’INSEP en tant qu’établissement associé ; – le comité technique paritaire de l’établissement ainsi que le comité technique paritaire ministériel de la jeunesse et des sports auraient dû être consultés sur la passation de ce contrat avant sa signature.
+- le contrat devait être signé tant par le ministère chargé des sports que par l’INSEP en tant qu’établissement associé ;
+- le comité technique paritaire de l’établissement ainsi que le comité technique paritaire ministériel de la jeunesse et des sports auraient dû être consultés sur la passation de ce contrat avant sa signature.
 
 Après avoir respecté ces formes, un premier avenant associant l’INSEP au contrat a donc été signé le 28 novembre 2008.
 
@@ -1392,9 +1392,7 @@ Le montant contractuel initial de 2,8 M€ pour les CPER 2007-2013 concerne deux
 
 Saumur. Cette subvention a été intégralement versée à l’établissement dès 2010 ;
 
-- 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre
-
-(Guadeloupe). Les opérations de restructuration du CREPS avaient été reportées de 2012 à 2013 dans l'attente de la signature de la convention prévoyant le versement de la contribution de la région Guadeloupe (par voie de fonds de concours). Cette signature est intervenue le 21 février 2013, ce qui a permis le rattachement du fonds de concours au programme 219 pour un montant de 2,75 M€ (en AE) courant 2013. Le retard pris sur ce programme d'opération explique la réalisation partielle de l'engagement de l'Etat à fin 2014, sachant que cette année 2014 a vu le rattachement en CP du fonds de concours (à hauteur de 2,50 M€). Les travaux engagés se poursuivent en 2015. Ils doivent permettre la livraison des hébergements dans le courant de l'année 2015 et de l'unité de restauration début 2016. Les travaux de la salle d'escrime seront engagés en 2015, la livraison devant intervenir en 2016 ou début 2017.
+- 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre (Guadeloupe). Les opérations de restructuration du CREPS avaient été reportées de 2012 à 2013 dans l'attente de la signature de la convention prévoyant le versement de la contribution de la région Guadeloupe (par voie de fonds de concours). Cette signature est intervenue le 21 février 2013, ce qui a permis le rattachement du fonds de concours au programme 219 pour un montant de 2,75 M€ (en AE) courant 2013. Le retard pris sur ce programme d'opération explique la réalisation partielle de l'engagement de l'Etat à fin 2014, sachant que cette année 2014 a vu le rattachement en CP du fonds de concours (à hauteur de 2,50 M€). Les travaux engagés se poursuivent en 2015. Ils doivent permettre la livraison des hébergements dans le courant de l'année 2015 et de l'unité de restauration début 2016. Les travaux de la salle d'escrime seront engagés en 2015, la livraison devant intervenir en 2016 ou début 2017.
 
 ### SUBVENTIONS AUX OPÉRATEURS
 
@@ -1479,7 +1477,10 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 Le solde des engagements non couverts par des paiements au 31/12/2014 (67,4 M€) provient principalement des échéanciers prévisionnels des dispositifs suivants :
 
-– le contrat de partenariat public-privé conclu en 2006 pour une période de 30 ans pour la rénovation de la partie Nord de l’INSEP, pour lequel il reste à payer 49 M€ de loyer d’investissement et 0,6 M€ de loyer de fonctionnement (ce dernier au titre de l’avenant n° 9) ; – les opérations d’investissements sportifs pour la modernisation et la rénovation de la zone Sud de l’INSEP (environ 10,3 M€) ; – les opérations de modernisation des CREPS et des Écoles nationales (de l’ordre de 7,1 M€) ; – pour le solde (environ 0,4 M€), des opérations pluriannuelles de fonctionnement ou d’intervention (contrats, conventions, marchés).
+- le contrat de partenariat public-privé conclu en 2006 pour une période de 30 ans pour la rénovation de la partie Nord de l’INSEP, pour lequel il reste à payer 49 M€ de loyer d’investissement et 0,6 M€ de loyer de fonctionnement (ce dernier au titre de l’avenant n° 9) ;
+- les opérations d’investissements sportifs pour la modernisation et la rénovation de la zone Sud de l’INSEP (environ 10,3 M€) ;
+- les opérations de modernisation des CREPS et des Écoles nationales (de l’ordre de 7,1 M€) ;
+- pour le solde (environ 0,4 M€), des opérations pluriannuelles de fonctionnement ou d’intervention (contrats, conventions, marchés).
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
@@ -2843,7 +2844,7 @@ TABLEAU DE SYNTHÈSE DES RÉSULTATS
 
 Le schéma de déversement du programme 219 « Sport » est identique à celui du PLF et de la LFI 2014. Les dépenses indirectes déversées sur le programme 219 pour reconstituer sa dépense complète proviennent des trois programmes contributeurs suivants :
 
-— le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » qui déverse des dépenses :
+- le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » qui déverse des dépenses :
 
 - de fonctionnement courant des services de l’administration sanitaire et sociale (action 10) ;
 
@@ -2859,9 +2860,9 @@ Le schéma de déversement du programme 219 « Sport » est identique à celui d
 
 Remarque : une spécificité propre aux ministères sociaux doit être soulignée. Une partie des agents de la direction de la sécurité sociale (DSS), de la direction générale de l’offre de soins (DGOS) et de la direction générale de la cohésion sociale (DGCS) travaillent à des missions dont le financement relève du projet de loi de financement de la sécurité sociale (PLFSS). La rémunération de ces agents ainsi que leurs coûts de fonctionnement ne sont donc déversés sur aucun programme de politique publique relevant du projet de loi de finances (PLF). Il en va de même des agents rémunérés par les Agences régionales de santé (ARS). Les crédits inscrits à l’action 17 « Financement des agences régionales de santé » ne font donc pas l’objet d’un déversement.
 
-— le programme 309 « Entretien des bâtiments de l’État » qui déverse des dépenses de fonctionnement et d’investissement relatifs à l’entretien des bâtiments dont l’État est le propriétaire.
+- le programme 309 « Entretien des bâtiments de l’État » qui déverse des dépenses de fonctionnement et d’investissement relatifs à l’entretien des bâtiments dont l’État est le propriétaire.
 
-— le programme 333 « Moyens mutualisés des administrations déconcentrées » qui déverse des dépenses de fonctionnement des directions départementales de la cohésion sociale (DDCS/DDCSPP), des dépenses immobilières des directions départementales de la cohésion sociale (DDCS/DDCSPP) et des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) ainsi que les rémunérations des directeurs des directions départementales de la cohésion sociale (DDCS/DDCSPP) et de leurs adjoints.
+- le programme 333 « Moyens mutualisés des administrations déconcentrées » qui déverse des dépenses de fonctionnement des directions départementales de la cohésion sociale (DDCS/DDCSPP), des dépenses immobilières des directions départementales de la cohésion sociale (DDCS/DDCSPP) et des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) ainsi que les rémunérations des directeurs des directions départementales de la cohésion sociale (DDCS/DDCSPP) et de leurs adjoints.
 
 Comme pour le PLF 2014 et la LFI 2014, les dépenses de fonctionnement et de personnels ont été réparties au prorata des ETPT du plafond d’emplois ministériel mobilisés par le programme 219 (cf. « Répartition du plafond d’emplois par actions », dans la partie JPE du RAP du programme 124). La quotité consacrée par les services au programme 219 est déterminée, en particulier, grâce à une enquête activités réalisée chaque année dans les services territoriaux.
 
@@ -4263,7 +4264,7 @@ TABLEAU DE SYNTHÈSE DES RÉSULTATS
 
 Le schéma de déversement du programme 163 « Jeunesse et vie associative » est identique à celui du PLF et de la LFI 2014. Les dépenses indirectes déversées sur le programme 163 pour reconstituer sa dépense complète proviennent des trois programmes contributeurs suivants :
 
-— le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » qui déverse des dépenses :
+- le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » qui déverse des dépenses :
 
 - de fonctionnement courant des services de l’administration sanitaire et sociale (action 10) ;
 
@@ -4279,9 +4280,9 @@ Le schéma de déversement du programme 163 « Jeunesse et vie associative » es
 
 Remarque : une spécificité propre aux ministères sociaux doit être soulignée. Une partie des agents de la direction de la sécurité sociale (DSS), de la direction générale de l’offre de soins (DGOS) et de la direction générale de la cohésion sociale (DGCS) travaillent à des missions dont le financement relève du projet de loi de financement de la sécurité sociale (PLFSS). La rémunération de ces agents ainsi que leurs coûts de fonctionnement ne sont donc déversés sur aucun programme de politique publique relevant du projet de loi de finances (PLF). Il en va de même des agents rémunérés par les Agences régionales de santé (ARS). Les crédits inscrits à l’action 17 « Financement des agences régionales de santé » ne font donc pas l’objet d’un déversement.
 
-— le programme 309 « Entretien des bâtiments de l’État » qui déverse des dépenses de fonctionnement et d’investissement relatifs à l’entretien des bâtiments dont l’État est le propriétaire.
+- le programme 309 « Entretien des bâtiments de l’État » qui déverse des dépenses de fonctionnement et d’investissement relatifs à l’entretien des bâtiments dont l’État est le propriétaire.
 
-— le programme 333 « Moyens mutualisés des administrations déconcentrées » qui déverse des dépenses de fonctionnement des directions départementales de la cohésion sociale (DDCS/DDCSPP), des dépenses immobilières des directions départementales de la cohésion sociale (DDCS/DDCSPP) et des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) ainsi que les rémunérations des directeurs des directions départementales de la cohésion sociale (DDCS/DDCSPP) et de leurs adjoints.
+- le programme 333 « Moyens mutualisés des administrations déconcentrées » qui déverse des dépenses de fonctionnement des directions départementales de la cohésion sociale (DDCS/DDCSPP), des dépenses immobilières des directions départementales de la cohésion sociale (DDCS/DDCSPP) et des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) ainsi que les rémunérations des directeurs des directions départementales de la cohésion sociale (DDCS/DDCSPP) et de leurs adjoints.
 
 Comme pour le PLF 2014 et la LFI 2014, les dépenses de fonctionnement et de personnels ont été réparties au prorata des ETPT du plafond d’emplois ministériel mobilisés par le programme 163 (cf. « Répartition du plafond d’emplois par actions », dans la partie JPE du RAP du programme 124). La quotité consacrée par les services au programme 163 est déterminée, en particulier, grâce à une enquête activités réalisée chaque année dans les services territoriaux.
 

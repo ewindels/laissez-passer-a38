@@ -1047,7 +1047,7 @@ Source des données : INDIA
 <!-- p. 40 -->
 <!-- entete-page: 40 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-#### • Les actions en faveur des gens du voyage, de la lutte contre l’illettrisme et relatives à la domiciliation
+- Les actions en faveur des gens du voyage, de la lutte contre l’illettrisme et relatives à la domiciliation
 
 En 2010, 2 830 000 € étaient inscrits en LFI (AE=CP). Les crédits consommés s’élèvent à 2 453 911 € en CP, dont 2 017 826 € pour les actions en faveur des gens du voyage, 158 955 € pour les actions de lutte contre l’illettrisme et 5 000 € au titre de la domiciliation des personnes sans domicile stable.
 
@@ -1059,7 +1059,7 @@ Ces actions visent également à soutenir la mise en œuvre des dispositions rel
 
 Source des données : INDIA
 
-#### • Les réserves parlementaires
+#### Les réserves parlementaires
 
 En 2010, 15 500 € étaient inscrits en LFI (AE=CP). 113 500 € ont été consommés.
 

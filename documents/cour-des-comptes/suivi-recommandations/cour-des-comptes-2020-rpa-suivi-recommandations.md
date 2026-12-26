@@ -31,8 +31,6 @@ errata: []
 
 ## Le suivi de la mise en œuvre des recommandations des juridictions financières
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
@@ -75,8 +73,6 @@ Troisième partie  Le suivi de la mise en œuvre des recommandations des juridic
 Le suivi des recommandations formulées par la Cour ........................... 251
 
 Le suivi des recommandations des chambres régionales et territoriales des comptes ........................................................................... 271
-
-• •
 
 <!-- p. 5 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
@@ -1475,7 +1471,7 @@ Grâce notamment à la mobilisation de l’Ordre et de toute la profession, des 
 
 Nous estimons que le rapport, qui résume les échanges que nous avons eus pendant six mois, permet d’en rendre compte de façon très documentée. À ce titre, nous rejoignons tout à fait les observations de la Cour sur les points-clés suivants :
 
-• Le recours au dossier pharmaceutique est particulièrement utile pour les patients qui consomment plusieurs médicaments ou qui sont atteints de maladies chroniques, et les personnes qui fréquentent plusieurs pharmacies, par exemple lors de déplacements ou d’achats de médicaments dans une pharmacie de garde. Il permet aussi de sécuriser la dispensation en cas d’oubli d’ordonnance.
+- Le recours au dossier pharmaceutique est particulièrement utile pour les patients qui consomment plusieurs médicaments ou qui sont atteints de maladies chroniques, et les personnes qui fréquentent plusieurs pharmacies, par exemple lors de déplacements ou d’achats de médicaments dans une pharmacie de garde. Il permet aussi de sécuriser la dispensation en cas d’oubli d’ordonnance.
 
 <!-- p. 87 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
@@ -1484,13 +1480,9 @@ LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 
 87
 
-• La diffusion du DP-Patient a été très rapide puisque 99,9 % des officines
+- La diffusion du DP-Patient a été très rapide puisque 99,9 % des officines sont raccordées aujourd’hui, contre 23 % en décembre 2008. Au 31 octobre 2019, il y a 45,2 millions de dossiers pharmaceutiques, dont 38,5 millions de dossiers actifs.
 
-sont raccordées aujourd’hui, contre 23 % en décembre 2008. Au 31 octobre 2019, il y a 45,2 millions de dossiers pharmaceutiques, dont 38,5 millions de dossiers actifs.
-
-• DP-Rappels est devenu le moyen de communication privilégié pour les
-
-retraits et rappels de lots de médicaments ou de produits de santé, avec une diffusion garantie vers 100 % des destinataires, et DP-Alertes permet aux autorités sanitaires de diffuser un message à caractère urgent sur tout ou partie du territoire national.
+- DP-Rappels est devenu le moyen de communication privilégié pour les retraits et rappels de lots de médicaments ou de produits de santé, avec une diffusion garantie vers 100 % des destinataires, et DP-Alertes permet aux autorités sanitaires de diffuser un message à caractère urgent sur tout ou partie du territoire national.
 
 Nous pensons, comme la Cour, que la montée en charge rapide du DP et l’extension de ses finalités s’expliquent notamment par le pilotage volontariste du CNOP et le développement d’un système informatique de qualité, reposant sur un budget progressivement équilibré. Dès la conception du dossier pharmaceutique, le CNOP a cherché à anticiper les différentes potentialités de l’outil et une vision stratégique de moyen terme des fonctionnalités et des usages possibles du DP a été élaborée. De plus, nous avons expérimenté chaque évolution majeure, pour évaluer sa faisabilité technique et son acceptabilité par les utilisateurs, et effectué un travail de conviction auprès des pharmaciens et des pouvoirs publics.
 
@@ -1498,13 +1490,9 @@ Enfin nous nous réjouissons qu’un audit informatique conduit par la Cour ait 
 
 ###### Nous souhaitons aussi revenir sur certaines observations de la Cour des comptes :
 
-• Sur le fait que la portée réelle de la procédure de recueil de
+- Sur le fait que la portée réelle de la procédure de recueil de consentement et son respect sont difficiles à documenter : nous ne cessons de rappeler les règles en tant que responsable de traitement et de mettre en place des mesures pour rendre toujours plus effectif l’exercice des droits des patients. Néanmoins, comme la Cour l’évoque dans sa recommandation n° 3 ci-après, une évolution du cadre nous apparaît souhaitable.
 
-consentement et son respect sont difficiles à documenter : nous ne cessons de rappeler les règles en tant que responsable de traitement et de mettre en place des mesures pour rendre toujours plus effectif l’exercice des droits des patients. Néanmoins, comme la Cour l’évoque dans sa recommandation n° 3 ci-après, une évolution du cadre nous apparaît souhaitable.
-
-• Sur le manque d’études sur la valeur ajoutée en matière de santé et de
-
-dépenses d’assurance maladie des différentes fonctionnalités du DP et sur celle de la BDA à des fins d’études épidémiologiques, nous voulons insister sur le fait que trois études ont été menées par des équipes scientifiques indépendantes de plusieurs CHU et de l’EHESP et constituent à notre connaissance des premières pour des systèmes d’information de santé d’envergure nationale. Ces études, qui ont selon nous montré des premiers résultats très encourageants, seront prochainement suivies par d’autres appels à projets auprès de la communauté scientifique.
+- Sur le manque d’études sur la valeur ajoutée en matière de santé et de dépenses d’assurance maladie des différentes fonctionnalités du DP et sur celle de la BDA à des fins d’études épidémiologiques, nous voulons insister sur le fait que trois études ont été menées par des équipes scientifiques indépendantes de plusieurs CHU et de l’EHESP et constituent à notre connaissance des premières pour des systèmes d’information de santé d’envergure nationale. Ces études, qui ont selon nous montré des premiers résultats très encourageants, seront prochainement suivies par d’autres appels à projets auprès de la communauté scientifique.
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
@@ -4157,13 +4145,9 @@ La Cour fait également le constat que la gouvernance actuelle des infrastructur
 
 - la constitution d'un comité national des données de l'enseignement supérieur et de la recherche, sous le patronage de l'administrateur ministériel des données, permettrait :
 
-• d'élaborer une politique nationale de gestion et de protection des
+- d'élaborer une politique nationale de gestion et de protection des données de l'enseignement supérieur et de la recherche ;
 
-données de l'enseignement supérieur et de la recherche ;
-
-• de définir une posture vis à vis des offres de services en ligne
-
-opérées par les entreprises du numérique, tenant compte de la sensibilité des données de la recherche, de la politique de protection du patrimoine scientifique et technique de la nation et du  règlement général de protection des données personnelles ;
+- de définir une posture vis à vis des offres de services en ligne opérées par les entreprises du numérique, tenant compte de la sensibilité des données de la recherche, de la politique de protection du patrimoine scientifique et technique de la nation et du règlement général de protection des données personnelles ;
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->

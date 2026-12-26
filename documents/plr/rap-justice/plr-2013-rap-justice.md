@@ -7776,9 +7776,9 @@ Commentaires techniques
 
 Source des données :
 
-– Pour les dépenses de personnels : direction des services judiciaires, à partir de l’application INDIA ODE.
+- Pour les dépenses de personnels : direction des services judiciaires, à partir de l’application INDIA ODE.
 
-– Pour l’activité des bureaux d’aide juridictionnelle : service support et moyens du ministère de la justice (sous-direction de la statistique et des études), à partir de l’application AJWIN renseignée par les BAJ.
+- Pour l’activité des bureaux d’aide juridictionnelle : service support et moyens du ministère de la justice (sous-direction de la statistique et des études), à partir de l’application AJWIN renseignée par les BAJ.
 
 Mode de calcul :
 
@@ -7807,13 +7807,13 @@ Source des données :
 
 - Pour le montant des sommes mises en recouvrement l’année n : Pôles Chorus rattachés aux BOP (montant des titres validés dans CHORUS pour transmission aux DDFIP ou DRFIP). Ces données sont contrôlées par l’administration centrale à partir de la restitution INF-RNF-11 de l’application CHORUS (montant des factures et annulations en cours et prises en charge TTC).
 
-– Pour les dépenses recouvrables de l’année n – 1 :
+- Pour les dépenses recouvrables de l’année n – 1 :
 
-○ en matières civile et administrative : Union nationale des caisses des règlements pécuniaires des avocats (UNCA) / état statistique consolidé des dépenses ;
+- en matières civile et administrative : Union nationale des caisses des règlements pécuniaires des avocats (UNCA) / état statistique consolidé des dépenses ;
 
-○ en matière d’assistance de partie civile : UNCA / Aide à l’intervention de l’avocat / Descriptif synthétique des données ;
+- en matière d’assistance de partie civile : UNCA / Aide à l’intervention de l’avocat / Descriptif synthétique des données ;
 
-○ dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution INF-BUD-05 comparaison dét prog/exé en dépense en AE/CP de l’application CHORUS.
+- dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution INF-BUD-05 comparaison dét prog/exé en dépense en AE/CP de l’application CHORUS.
 
 Mode de calcul :
 
@@ -8461,9 +8461,7 @@ Sur les 332 000 € de crédits ouverts en loi de finances initiale pour 2013, �
 
 leur création ;
 
-- 214 000 € étaient prévus pour l’équipement de cinq nouvelles MJD et de deux nouveaux points d’accès au droit
-
-(PAD) en bornes « contacts visio-justice » (CVJ) ;
+- 214 000 € étaient prévus pour l’équipement de cinq nouvelles MJD et de deux nouveaux points d’accès au droit (PAD) en bornes « contacts visio-justice » (CVJ) ;
 
 - 53 000 € étaient prévus pour le maintien à niveau des MJD existantes. L’année 2013 a été marquée par une pause dans l’effort de création des MJD, afin de procéder à une réflexion approfondie sur les services attendus de la part des nouvelles structures et sur l’optimisation de leurs lieux d’implantation. Une réflexion similaire a été engagée au sujet des bornes « contacts visio-justice ». Aussi les dépenses en 2013 n’ont-elles concerné que le maintien à niveau des MJD existantes (déménagements de deux MJD, pose de signalétique de sécurité ou urbaine, remplacement de matériel téléphonique ou bureautique, etc.).
 

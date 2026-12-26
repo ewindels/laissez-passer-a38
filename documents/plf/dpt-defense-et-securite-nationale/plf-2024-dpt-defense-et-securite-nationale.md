@@ -134,7 +134,7 @@ Sous l’autorité de la Première ministre, le Secrétariat général de la dé
 
 ##### Ce document vise deux objectifs :
 
-##### • présenter un panorama de l’organisation et des moyens consacrés par l’État à la défense et à la sécurité nationale ;
+- présenter un panorama de l’organisation et des moyens consacrés par l’État à la défense et à la sécurité nationale ;
 
 - décrire les grands axes de la politique transversale de défense et de sécurité nationale et les décliner selon une gamme d’objectifs auxquels peuvent se rattacher des indicateurs de performance des programmes concernés.
 
@@ -3361,7 +3361,7 @@ Parallèlement, le SDLP complète le dispositif en assurant la sécurité des si
 
 Afin de sécuriser les sites olympiques de Paris 2024, le centre national de certification CYNODEX, service à compétence nationale rattaché à l’Académie de police, a pour objectif la formation et la certification de 300 équipage de cyno détection des explosifs (tandem maîtres-chiens/chiens). Le centre a reçu les premières équipes le 6 mars 2023 et en l’espace de trois mois 20 équipes ont été certifiées.
 
-##### • Consolider sa capacité d’action pour lutter avec efficacité contre le terrorisme
+- Consolider sa capacité d’action pour lutter avec efficacité contre le terrorisme
 
 - La direction du renseignement de la Préfecture de Police (DRPP), composée de 778 effectifs au 31 décembre 2022, concourt pour l’agglomération parisienne à la prévention des actes de terrorisme et à la surveillance des individus, groupes ou organisations et phénomènes de société susceptibles, par leur caractère radical, leur inspiration et leurs modes d’action, de porter atteintes à la sécurité nationale. Elle est également chargée de la recherche, de la centralisation et de l’analyse des renseignements destinés à informer le Préfet de Police dans les domaines institutionnel, économique et social, ainsi qu’en matière de phénomènes urbains violents, et dans les domaines susceptibles d’intéresser l’ordre public et le fonctionnement des institutions. Elle concourt enfin aux enquêtes administratives et de sécurité. Au titre de ses missions, elle intervient dans la prévention de la radicalisation, de la délinquance, notamment la lutte contre l’économie souterraine et les trafics de produits stupéfiants. Les renseignements obtenus font, le cas échéant, l’objet d’une judiciarisation.
 

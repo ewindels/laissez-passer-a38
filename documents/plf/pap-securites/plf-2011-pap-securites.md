@@ -3269,9 +3269,7 @@ La gendarmerie participe activement à l’efficacité de l’action civile et m
 
 ### Son action sur le plan international est significative et porte notamment sur :
 
-- un engagement marqué sur les théâtres d'opérations extérieures (OPEX) principalement dans un cadre OTAN
-
-(Kosovo, Afghanistan), ONU (Kosovo, RDC, Haïti, Côte d'ivoire, Guinée Bissau, Liban) et Union européenne (EUFOR Bosnie, EUFOR Tchad, République de Centre Afrique) ;
+- un engagement marqué sur les théâtres d'opérations extérieures (OPEX) principalement dans un cadre OTAN (Kosovo, Afghanistan), ONU (Kosovo, RDC, Haïti, Côte d'ivoire, Guinée Bissau, Liban) et Union européenne (EUFOR Bosnie, EUFOR Tchad, République de Centre Afrique) ;
 
 - la gendarmerie nationale est également engagée dans la force de gendarmerie européenne (FGE), créée pour compléter la gamme des moyens militaires disponible pour la gestion militaire et civile de crises.
 
@@ -3992,9 +3990,7 @@ La mobilité comprend les moyens aériens et les véhicules divers. La dotation 
 
 Les crédits d’investissement consacrés aux dépenses immobilières de la gendarmerie couvrent :
 
-- la construction d’ensembles immobiliers neufs réalisées soit sous procédure de financement innovant AOT/LOA
-
-(Autorisation d’Occupation Temporaire / Location avec Option d’Achat), soit selon le mode classique de construction domaniale ;
+- la construction d’ensembles immobiliers neufs réalisées soit sous procédure de financement innovant AOT/LOA (Autorisation d’Occupation Temporaire / Location avec Option d’Achat), soit selon le mode classique de construction domaniale ;
 
 - les travaux de maintenance des casernes domaniales existantes, revêtant la forme d’opérations lourdes de réhabilitation ou de gros entretien. Le budget de titre 5 consacré à l’immobilier est prévu à hauteur de 103,05 M€ AE et 92,77 M€ CP en 2011, dont 67 M€ AE et 29,39 M€ CP au titre de la LOPPSI 2. Construction sous procédure de financement innovant AOT/LOA En 2011, 8,05 M€ AE et 11,10 M€ CP sont programmés pour couvrir les loyers d’investissement, de fonctionnement et de financement des opérations en AOT livrées en 2010 (Châteauroux et Laval) et en 2011 (Caen et Issy-les-Moulineaux). Constructions domaniales classiques En 2011, 58 M€ AE d’opérations nouvelles (dont 55 M€ LOPPSI 2) sont programmées et réparties de la manière suivante :
 

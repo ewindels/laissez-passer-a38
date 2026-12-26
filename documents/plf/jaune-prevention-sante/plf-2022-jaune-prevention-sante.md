@@ -567,13 +567,13 @@ JAUNE PRIORITE PREVENTION
 
 ### pour l’administration (SGA), rassemble les fonctions transverses de direction et de soutiens mutualisés au profit du ministère des Armées. Il regroupe les missions suivantes :
 
-### • Les politiques transverses du Ministère (finances, politique RH, immobilier, politique culturelle et éducative,
+- Les politiques transverses du Ministère (finances, politique RH, immobilier, politique culturelle et éducative,
 
 ### juridique, achats hors armement, systèmes d’information et de gestion) ;
 
-### • Des prestations de service (réalisation des infrastructures, action sociale, reconversion) ;
+- Des prestations de service (réalisation des infrastructures, action sociale, reconversion) ;
 
-### • La mission générale de modernisation de l’administration du Ministère en examinant l’ensemble des
+- La mission générale de modernisation de l’administration du Ministère en examinant l’ensemble des
 
 ### questions attachées aux projets relevant des responsabilités fonctionnelles du SGA.
 
@@ -651,15 +651,15 @@ Placé sous l’autorité du chef d’état-major des armées (CEMA), le program
 
 ### Le SSA réalise également d’importantes campagnes de vaccination auprès du personnel militaire. En 2020 la direction des approvisionnements en produits de santé des armées (DAPSA) a approvisionné la médecine des forces en vaccins pour une valeur totale de 5,05 M€. Cette somme inclut notamment :
 
-### • 42.933 doses de vaccin contre la fièvre typhoïde pour 1,2 M€, 17.820 doses contre la fièvre jaune pour
+- 42.933 doses de vaccin contre la fièvre typhoïde pour 1,2 M€, 17.820 doses contre la fièvre jaune pour
 
 ### 0,82 M€ ;
 
-### • 111.509 doses contre la grippe saisonnière pour une valeur de 0,57 M€ ;
+- 111.509 doses contre la grippe saisonnière pour une valeur de 0,57 M€ ;
 
-### • 50.887 doses contre les infections invasives à méningocoques ACYW pour 0,97 M€ ;
+- 50.887 doses contre les infections invasives à méningocoques ACYW pour 0,97 M€ ;
 
-### • 39.494 doses de vaccin contre la diphtérie, tétanos, poliomyélite pour 0,55 M€.
+- 39.494 doses de vaccin contre la diphtérie, tétanos, poliomyélite pour 0,55 M€.
 
 ### À noter que pour 2021, si le coût de l’achat des vaccins contre la COVID-19 n’est pas supporté par le ministère des
 
@@ -690,11 +690,11 @@ Placé sous l’autorité du chef d’état-major des armées (CEMA), le program
 
 ### En 2020, ses activités en la matière ont donné lieu à plusieurs enquêtes et publications :
 
-### • Enquête CoBEDef2 : une enquête sur l’impact du confinement sur le bien-être des militaires, de leur famille
+- Enquête CoBEDef2 : une enquête sur l’impact du confinement sur le bien-être des militaires, de leur famille
 
 ### et des retraités militaires, abordant les questions des usages de tabac, d’alcool et de psychotropes a été conduite en mai 2020, en collaboration avec la caisse nationale militaire de de sécurité sociale (CNMSS) et l’institut Ipsos, auprès d’un échantillon de plus de 30.000 affiliés à la CNMSS. Les données sont en cours d’analyse.
 
-### • Enquête DéCAMil-Terre : l’étude Déca Mil-Terre (Déterminants des conduites addictives chez les militaires)
+- Enquête DéCAMil-Terre : l’étude Déca Mil-Terre (Déterminants des conduites addictives chez les militaires)
 
 ### a été réalisée par le CESPA. Cofinancée par le ministère des Armées, le SSA et la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA), elle avait pour objectif d’étudier les relations entre facteurs psychosociaux et environnementaux (santé mentale, traits de personnalité, environnement social, familial et professionnel) et conduites à risques (usages de substances psychoactives, comportements sexuels à risque, non adhésion aux mesures de prévention chimioprophylaxie antipalustre, lutte antivectorielle). Cette enquête a obtenu l’avis favorable du comité de protection des personnes « Ile de France 1 » le 16 mai 2017. Le recueil des données s’est terminé en janvier
 
@@ -707,15 +707,15 @@ Placé sous l’autorité du chef d’état-major des armées (CEMA), le program
 <!-- p. 26 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 26 sur 334 -->
 
-### • Enquête DéCAMil-BSPP : un protocole d’étude DéCAMil-BSPP (Déterminants des conduites addictives chez
+- Enquête DéCAMil-BSPP : un protocole d’étude DéCAMil-BSPP (Déterminants des conduites addictives chez
 
 ### les militaires de la brigade des sapeurs-pompiers de Paris), fruit d’une collaboration entre le CESPA et le bureau santé prévention de la BSPP, a été finalisé mais retardé par la crise COVID-19. Il devrait être prochainement soumis en comité de protection des personnes (CPP).
 
-### • Enquête nouvelles drogues de synthèse : certaines entités militaires ont fait remonter une émergence des
+- Enquête nouvelles drogues de synthèse : certaines entités militaires ont fait remonter une émergence des
 
 ### usages de nouveaux produits de synthèse (NPS) au sein de leurs emprises. Une investigation du phénomène par le CESPA est à l’étude mais n’est pour le moment pas chiffrée.
 
-### • Le CESPA développe également ses propres recherches dans le champ des conduites addictives, en les
+- Le CESPA développe également ses propres recherches dans le champ des conduites addictives, en les
 
 ### intégrant dans une approche plus globale de la propension à la prise de risques, en collaboration avec certains organismes extérieurs tels que l’Institut national de la santé et de la recherche médicale (INSERM), l’observatoire français des drogues et des toxicomanies (OFDT) et l’agence nationale de santé publique
 
@@ -864,19 +864,19 @@ Par ailleurs, des travaux universitaires abordant cette thématique sont réguli
 
 ### L’enseignement agricole technique assure également la mise en œuvre de temps dédiés « prévention-santé » dans le cadre des formations qu’il dispense. Les méthodes pédagogiques s’appuient sur des référentiels de formation et à ce titre :
 
-### • Des semaines à thèmes « éducation à la santé et à la sexualité » (57 heures sur deux ans) sont mises en œuvre
+- Des semaines à thèmes « éducation à la santé et à la sexualité » (57 heures sur deux ans) sont mises en œuvre
 
 ### pour toutes les classes de 4e et de 3e de l’enseignement agricole ;
 
-### • Un stage collectif de 30 heures « éducation à la santé et au développement durable » est mis en œuvre en
+- Un stage collectif de 30 heures « éducation à la santé et au développement durable » est mis en œuvre en
 
 ### seconde professionnelle ;
 
-### • Un stage de 30 heures « éducation à la santé et au développement durable » est mis en œuvre au cours du
+- Un stage de 30 heures « éducation à la santé et au développement durable » est mis en œuvre au cours du
 
 ### cycle terminal du baccalauréat professionnel ;
 
-### • Un stage de 30 heures en « éducation à la santé et au développement durable » en cycle terminal du
+- Un stage de 30 heures en « éducation à la santé et au développement durable » en cycle terminal du
 
 ### baccalauréat technologique.
 
@@ -1024,13 +1024,13 @@ JAUNE PRIORITE PREVENTION
 
 ### Les missions du médecin de prévention sont multiples :
 
-### • il est chargé de la surveillance médicale des personnels affectés dans les services, les établissements et les écoles de l’académie, assure le suivi des personnels en difficulté à leur travail pour des raisons de santé, et préconise les adaptations du poste de travail, des techniques et des rythmes de travail permettant le maintien dans l’emploi ;
+- il est chargé de la surveillance médicale des personnels affectés dans les services, les établissements et les écoles de l’académie, assure le suivi des personnels en difficulté à leur travail pour des raisons de santé, et préconise les adaptations du poste de travail, des techniques et des rythmes de travail permettant le maintien dans l’emploi ;
 
-### • il assure un suivi médical particulier des personnels bénéficiaires de l’obligation d’emploi et des agents exposés à des risques professionnels et conseille le service de gestion des ressources humaines dans ses missions d’accueil des personnels en situation de handicap ou de reclassement ;
+- il assure un suivi médical particulier des personnels bénéficiaires de l’obligation d’emploi et des agents exposés à des risques professionnels et conseille le service de gestion des ressources humaines dans ses missions d’accueil des personnels en situation de handicap ou de reclassement ;
 
-### • il apporte une expertise sur l’environnement professionnel (accessibilité, hygiène, sécurité, aménagement, équipement matériel, etc.) ;
+- il apporte une expertise sur l’environnement professionnel (accessibilité, hygiène, sécurité, aménagement, équipement matériel, etc.) ;
 
-### • il contribue à la définition et à la mise œuvre de la politique de prévention de l’académie et conduit des études et enquêtes épidémiologiques.
+- il contribue à la définition et à la mise œuvre de la politique de prévention de l’académie et conduit des études et enquêtes épidémiologiques.
 
 ### L’action 6 « Politique des ressources humaines » assure le financement de la mise en œuvre de la politique générale de santé pour l’ensemble des personnels. Ainsi en 2020 :
 
@@ -1166,21 +1166,21 @@ Thématique Santé AE CP AE CP AE CP
 
 ### L’article L. 121-4-1 du code de l’éducation définit le champ de la mission de promotion de la santé à l’école qui comprend entres autres :
 
-### ➢ La mise en place d’un environnement scolaire favorable à la santé ;
+- La mise en place d’un environnement scolaire favorable à la santé ;
 
-### ➢ L’élaboration, la mise en œuvre et l'évaluation de programmes d'éducation à la santé destinés à développer
+- L’élaboration, la mise en œuvre et l'évaluation de programmes d'éducation à la santé destinés à développer
 
 ### les connaissances des élèves à l'égard de leur santé et de celle des autres et à l'égard des services de santé ;
 
-### ➢ La participation à la politique de prévention sanitaire mise en œuvre au niveau national, régional et
+- La participation à la politique de prévention sanitaire mise en œuvre au niveau national, régional et
 
 ### départemental et la promotion des liens entre services de santé scolaire, services de prévention territorialisée, services de santé ambulatoire et services hospitaliers ;
 
-### ➢ La réalisation des examens médicaux et des bilans de santé définis dans le cadre de la politique de la santé
+- La réalisation des examens médicaux et des bilans de santé définis dans le cadre de la politique de la santé
 
 ### en faveur des enfants et des adolescents ;
 
-### ➢ La participation à la veille épidémiologique par le recueil et l’exploitation de données statistiques.
+- La participation à la veille épidémiologique par le recueil et l’exploitation de données statistiques.
 
 ### La circulaire n° 2015-117 du 10 novembre 2015 énonce les orientations générales de la politique éducative sociale et de santé en faveur des élèves et la gouvernance aux échelons nationaux, académiques et départementaux. Cette politique vise aussi à réduire les inégalités sociales pour permettre la réussite de tous les élèves et promouvoir une école de la confiance plus juste et plus équitable.
 
@@ -1280,17 +1280,17 @@ Thématique Santé AE CP AE CP AE CP
 
 ### Plusieurs orientations, conformes aux textes suivants, ont été inscrites dans le code de l’éducation :
 
-### • De la loi EGALIM du 8 octobre 2018 issue des États généraux de l’alimentation. Deux mesures concernent
+- De la loi EGALIM du 8 octobre 2018 issue des États généraux de l’alimentation. Deux mesures concernent
 
 ### la restauration scolaire : un menu végétarien doit être instauré de manière hebdomadaire ; les repas servis comprendront 50 % de produits de qualité et durables, dont au moins 20 % de produits biologiques à compter du 1er janvier 2022 ;
 
-### • De la stratégie nationale de santé (SNS) 2018-2022 ;
+- De la stratégie nationale de santé (SNS) 2018-2022 ;
 
-### • Du programme national nutrition santé (PNNS 4) 2019-2023, porté par le ministère de la santé et des
+- Du programme national nutrition santé (PNNS 4) 2019-2023, porté par le ministère de la santé et des
 
 ### solidarités (MSS) ;
 
-### • Du programme national pour l’alimentation (PNA 3), porté par le ministère de l’agriculture et de
+- Du programme national pour l’alimentation (PNA 3), porté par le ministère de l’agriculture et de
 
 ### l’alimentation (MAA).
 
@@ -1298,18 +1298,18 @@ Thématique Santé AE CP AE CP AE CP
 
 ### L’éducation à l’alimentation est abordée dans le cadre des enseignements et des actions éducatives de la maternelle à la terminale dans ses différentes dimensions :
 
-### • Dimension sensorielle dès la maternelle avec l’acquisition de compétences langagières sur les odeurs-
+- Dimension sensorielle dès la maternelle avec l’acquisition de compétences langagières sur les odeurs-
 
 ### saveurs-textures des aliments ;
 
 <!-- p. 46 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 46 sur 334 -->
 
-### • Dimension nutritionnelle dans les disciplines scientifiques ;
+- Dimension nutritionnelle dans les disciplines scientifiques ;
 
-### • Dimension patrimoniale et culturelle en histoire-géographie, langues vivantes et français ;
+- Dimension patrimoniale et culturelle en histoire-géographie, langues vivantes et français ;
 
-### • Dimension environnementale et écologique en SVT et géographie.
+- Dimension environnementale et écologique en SVT et géographie.
 
 ### L’éducation à l’alimentation implique les élèves au sein des CESC par leur participation à l’élaboration du projet sur les actions éducatives de l’établissement d’enseignement scolaire et au sein du conseil de vie collégienne (CVC) ou lycéenne (CVL). Des ressources éducatives ont été mises en ligne sur le nouveau portail Eduscol (https://eduscol.education.fr/2089/comprendre-les-enjeux-de-l-education-l-alimentation-et-au-gout) dédié à l’éducation à l’alimentation et au goût. Un vadémécum a été diffusé à la rentrée de septembre 2020 à l’ensemble des équipes éducatives des écoles, collèges et lycées.
 
@@ -1418,66 +1418,66 @@ Thématique Santé AE CP AE CP AE CP
 
 ### Il en ressort que :
 
-### ➢ 12 % de ces conducteurs ou piétons ont fait usage de stupéfiants dont 80 % ont consommé du cannabis ;
+- 12 % de ces conducteurs ou piétons ont fait usage de stupéfiants dont 80 % ont consommé du cannabis ;
 
-### ➢ la majeure partie des conducteurs ou piétons ayant consommé des stupéfiants n’a pris qu’un seul produit ;
+- la majeure partie des conducteurs ou piétons ayant consommé des stupéfiants n’a pris qu’un seul produit ;
 
-### ➢ la moitié de ces conducteurs ou piétons a également consommé de l’alcool ;
+- la moitié de ces conducteurs ou piétons a également consommé de l’alcool ;
 
-### ➢ la moitié des usagers contrôlés positifs aux stupéfiants avaient entre 20 et 29 ans ;
+- la moitié des usagers contrôlés positifs aux stupéfiants avaient entre 20 et 29 ans ;
 
-### ➢ la part des conducteurs positifs aux stupéfiants est la plus forte chez les conducteurs de deux-roues motorisés
+- la part des conducteurs positifs aux stupéfiants est la plus forte chez les conducteurs de deux-roues motorisés
 
 ### (cyclomoteurs et motocyclettes) et de voitures de tourisme.
 
 ### Actuellement conduite par l’Université de Strasbourg et la Cour d’appel de Colmar, l’étude STAGEVAL s’intéresse aux stages de sensibilisation à la sécurité routière et aux stages de sensibilisation aux dangers de l’usage de produits stupéfiants. Les premières analyses relatives aux stages de sensibilisation à la sécurité routière et issues des réponses de 80 stagiaires sur les 250 interrogés montrent que :
 
-### ➢ 16 % d’entre eux effectuent leur stage à la suite d’une conduite d’un véhicule après usage de produits
+- 16 % d’entre eux effectuent leur stage à la suite d’une conduite d’un véhicule après usage de produits
 
 ### stupéfiants ;
 
-### ➢ 7 % ont déjà été poursuivis pour conduite après usage de produits stupéfiants ;
+- 7 % ont déjà été poursuivis pour conduite après usage de produits stupéfiants ;
 
-### ➢ 25 % admettent avoir pris le volant alors qu’ils avaient consommé des produits stupéfiants dans les cinq
+- 25 % admettent avoir pris le volant alors qu’ils avaient consommé des produits stupéfiants dans les cinq
 
 ### jours précédents ;
 
-### ➢ 75 % des répondants reconnaissent avoir acquis des connaissances sur la législation relative à la
+- 75 % des répondants reconnaissent avoir acquis des connaissances sur la législation relative à la
 
 ### consommation de produits psychoactifs au volant ;
 
-### ➢ 94 % ont appris la durée d’élimination des produits consommés par le corps ;
+- 94 % ont appris la durée d’élimination des produits consommés par le corps ;
 
-### ➢ 76 % ont appris des éléments sur le contrôle de la consommation de produits stupéfiants et plus
+- 76 % ont appris des éléments sur le contrôle de la consommation de produits stupéfiants et plus
 
 ### spécifiquement l'efficacité des tests salivaires et sanguins ;
 
-### ➢ 2/3 ont pris connaissance des effets liés à la consommation de produits stupéfiants et plus particulièrement
+- 2/3 ont pris connaissance des effets liés à la consommation de produits stupéfiants et plus particulièrement
 
 ### des effets du cannabis sur la conduite.
 
 ### Les premières analyses relatives aux stages de sensibilisation aux dangers de l’usage des produits stupéfiants issues des réponses des 100 stagiaires interrogés montrent que :
 
-### ➢ Parmi les 46% de personnes enquêtées ayant commis une ou des autre(s) infraction(s) avant l’infraction
+- Parmi les 46% de personnes enquêtées ayant commis une ou des autre(s) infraction(s) avant l’infraction
 
 ### ayant mené au stage, les infractions routières constituent le troisième groupe d’infractions les plus représentées (28%) -après les infractions liées aux stupéfiants en premier lieu et le vol-recel en second lieu ;
 
-### ➢ Avant leur interpellation, 33 % des personnes interrogées ont déjà pris le volant pour conduire une voiture
+- Avant leur interpellation, 33 % des personnes interrogées ont déjà pris le volant pour conduire une voiture
 
 ### en ayant consommé de l’alcool, 20 % avant de conduire un vélo et 12 % avant de conduire une moto ou un scooter ;
 
 <!-- p. 52 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 52 sur 334 -->
 
-### ➢ Avant leur interpellation, 38 % des stagiaires déclarent avoir déjà consommé du cannabis avant de prendre
+- Avant leur interpellation, 38 % des stagiaires déclarent avoir déjà consommé du cannabis avant de prendre
 
 ### le volant d’une voiture, 22 % d’un vélo et 18 % d’une moto ou d’un scooter ;
 
-### ➢ Depuis leur interpellation, ce taux de consommation d’alcool ou de cannabis avant de prendre la route
+- Depuis leur interpellation, ce taux de consommation d’alcool ou de cannabis avant de prendre la route
 
 ### (voiture, moto, vélo, engins) diminue : 26 % déclarent avoir consommé l’une de ces substances ;
 
-### ➢ L’apprentissage des risques de la consommation de drogues sur la conduite d’un véhicule (alcool,
+- L’apprentissage des risques de la consommation de drogues sur la conduite d’un véhicule (alcool,
 
 ### stupéfiants, médicaments) apparaît comme le thème qui incite le plus les stagiaires à modifier leur comportement, avant les notions de risque et de dépendance et les conséquences de l’usage de drogues sur la santé.
 
@@ -1514,11 +1514,11 @@ Thématique Santé AE CP AE CP AE CP
 
 ### Les conducteurs contrôlés positifs aux stupéfiants dans les accidents mortels sont :
 
-### ➢ À 67 % des conducteurs de véhicule de tourisme et à 18 % des conducteurs de motocyclette,
+- À 67 % des conducteurs de véhicule de tourisme et à 18 % des conducteurs de motocyclette,
 
-### ➢ À 93 % des hommes,
+- À 93 % des hommes,
 
-### ➢ À 31 % des conducteurs âgés de 18 à 24 ans, à 34 % des conducteurs âgés de 25 à 34 ans et à 18 % des
+- À 31 % des conducteurs âgés de 18 à 24 ans, à 34 % des conducteurs âgés de 25 à 34 ans et à 18 % des
 
 ### conducteurs âgés de 35 à 44 ans.
 
@@ -1538,11 +1538,11 @@ Thématique Santé AE CP AE CP AE CP
 
 ### Après extrapolation sur l’ensemble des accidents, on estime que 1 089 personnes ont été tuées en 2020 dans un accident impliquant un conducteur sous influence, contre 1 442 en 2019 :
 
-### ➢ La moitié des conducteurs concernés sont uniquement alcoolisés ;
+- La moitié des conducteurs concernés sont uniquement alcoolisés ;
 
-### ➢ Un sur cinq a fait usage de stupéfiants ;
+- Un sur cinq a fait usage de stupéfiants ;
 
-### ➢ Un quart cumule les deux.
+- Un quart cumule les deux.
 
 <!-- p. 54 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 54 sur 334 -->
@@ -1553,11 +1553,11 @@ Thématique Santé AE CP AE CP AE CP
 
 ### Dans les accidents mortels, la proportion de conducteurs alcoolisés parmi ceux positifs aux stupéfiants atteint :
 
-### ➢ 53 % pour les conducteurs âgés de 18 à 44 ans ;
+- 53 % pour les conducteurs âgés de 18 à 44 ans ;
 
-### ➢ 64 % pour les conducteurs âgés de 45 à 64 ans ;
+- 64 % pour les conducteurs âgés de 45 à 64 ans ;
 
-### ➢ 57 % pour les conducteurs de véhicules de tourisme quel que soit l’âge.
+- 57 % pour les conducteurs de véhicules de tourisme quel que soit l’âge.
 
 ### Parmi les 605 conducteurs alcoolisés impliqués dans les accidents mortels et dont le résultat du test aux stupéfiants est connu, 31 % sont également positifs à au moins un stupéfiant.
 
@@ -1571,11 +1571,11 @@ Thématique Santé AE CP AE CP AE CP
 
 ### Ces campagnes se décomposent en deux volets :
 
-### ➢ Un volet grand public, destiné à l’ensemble de la population, pour prévenir ce risque qui constitue l’une
+- Un volet grand public, destiné à l’ensemble de la population, pour prévenir ce risque qui constitue l’une
 
 ### des premières causes de mortalité sur la route. Ces campagnes sont particulièrement importantes en fin d’année, entre les fêtes de Noël et du nouvel an. Depuis quelques années, elles se concrétisent notamment par un partenariat avec les plus importantes chaînes de télévision et stations de radio, qui font intervenir leurs animateurs pour porter le message « Quand on tient à quelqu’un, on le retient ».
 
-### ➢ Un volet en direction des jeunes, pour qui la mortalité sur la route due à une consommation excessive
+- Un volet en direction des jeunes, pour qui la mortalité sur la route due à une consommation excessive
 
 ### d’alcool (parfois en combinaison avec la drogue) constitue un problème majeur. Ces campagnes sont signées « Sam, celui qui conduit c’est celui qui ne boit pas », et incitent les jeunes à désigner un conducteur sobre qui pourra les ramener en toute sécurité après leurs soirées. Elles se déclinent de différentes façons et passent toujours par des vecteurs populaires chez les jeunes : communication sur les festivals de musique en été (excepté cet été 2020, en raison de la crise sanitaire), partenariats avec les animateurs phares des radios jeunes et de jeunes artistes populaires, l’été et pendant les fêtes de fin d’année (Fun radio, NRJ,
 
@@ -1848,9 +1848,9 @@ JAUNE PRIORITE PREVENTION
 
 ### En complément de l’action des services de médecine de prévention (service de santé des armées pour les personnels militaires et médecine de prévention du ministère de l’intérieur pour les personnels civils), le dispositif de prévention de la santé en interne est organisé autour de deux piliers principaux :
 
-### • La chaîne de prévention des risques professionnels intégrée à la chaîne de décision et de commandement, chargée, au sein des 51 formations administratives, de décliner localement la politique de prévention définie par le directeur général de la gendarmerie nationale, notamment lors de la tenue de la commission nationale de prévention qu’il préside chaque année.
+- La chaîne de prévention des risques professionnels intégrée à la chaîne de décision et de commandement, chargée, au sein des 51 formations administratives, de décliner localement la politique de prévention définie par le directeur général de la gendarmerie nationale, notamment lors de la tenue de la commission nationale de prévention qu’il préside chaque année.
 
-### • Les instances représentatives des personnels militaires et civils en SST auxquelles s’ajoute la chaîne de concertation pour les militaires.
+- Les instances représentatives des personnels militaires et civils en SST auxquelles s’ajoute la chaîne de concertation pour les militaires.
 
 ### Tous ces acteurs et, en premier lieu les personnels eux-mêmes, participent à la promotion de la prévention au sein de l’institution.
 
@@ -2186,11 +2186,11 @@ Source : SSMSI - Cumul des index 55 (trafics et revente), 56 (usages et revente)
 
 ### (scolaires). Elle mobilise à titre principal les effectifs de la sécurité publique, les unités autoroutières et les unités motocyclistes spécialisées de la direction centrale des compagnies républicaines de sécurité (CRS) et les services de la préfecture de police ; elle se traduit par :
 
-### ▪ La prévention et l’information routière, qui porte sur les actions d'information routière auprès du
+- La prévention et l’information routière, qui porte sur les actions d'information routière auprès du
 
 ### public (établissements scolaires, entreprises propriétaires de flottes) et les campagnes de prévention sur les dangers de la route et de sensibilisation des usagers (quinzaines de la sécurité routière, notamment en Île-de-France, présence aux forums et salons) ; ces actions ont pour finalité d’améliorer le civisme routier et le respect des règles.
 
-### ▪ La surveillance, le contrôle et la régulation, qui concerne les interventions consécutives à des
+- La surveillance, le contrôle et la régulation, qui concerne les interventions consécutives à des
 
 ### accidents de la route et les contrôles routiers (vitesse, alcoolémie, conduite sous l’emprise de stupéfiants, port de la ceinture, téléphones portables).
 
@@ -2313,11 +2313,11 @@ En 2020, 4 970 atteintes à l’hygiène et à la salubrité ont été relevées
 
 ### Ce programme s’appuie sur des mesures de prévention primaire portant sur la réduction des facteurs de risque. Le budget dédié à ce programme de prévention s’élève à 1 M€ et permet de financer les mesures de prévention suivantes :
 
-### ▶ Le dispositif des sentinelles mis en œuvre au niveau national par le Groupement d’Etude sur la Prévention du
+- Le dispositif des sentinelles mis en œuvre au niveau national par le Groupement d’Etude sur la Prévention du
 
 ### Suicide :
 
-### ✔ Dans le cadre de l’axe 2 « Prévenir les situations de fragilité », le programme de mobilisation contre le
+- Dans le cadre de l’axe 2 « Prévenir les situations de fragilité », le programme de mobilisation contre le
 
 ### suicide prévoit la mise en place d’un réseau de sentinelles. Les sentinelles sont des « pairs éclairés », volontaires et qui sont, de par leur position professionnelle ou leurs qualités d’aidants naturels, susceptibles d’être en contact avec des personnes en détresse et vulnérables. Ce réseau participe à l’amélioration du repérage des personnels en souffrance et facilite l’orientation vers les professionnels de l’accompagnement.
 
@@ -2330,32 +2330,32 @@ En 2020, 4 970 atteintes à l’hygiène et à la salubrité ont été relevées
 
 ### L’action des sentinelles comportant une part de charge mentale, il est primordial qu’elles bénéficient d’une supervision. Cette supervision menée par des psychologues ou psychiatres, doit permettre aux sentinelles d’échanger et d’avoir une écoute « professionnelle » et adaptée. Compte tenu de la cible de 1 945 sentinelles, la supervision est évaluée à environ 350 000 € par an.
 
-### ▶ Des partenariats avec des professionnels de la santé mentale ✔ Le numéro vert d’écoute psychologue (70 000 € par an) : service d’écoute psychologique 24h sur 24 et
+- Des partenariats avec des professionnels de la santé mentale ✔ Le numéro vert d’écoute psychologue (70 000 € par an) : service d’écoute psychologique 24h sur 24 et
 
 ### 7 jours sur 7 par téléphone, destiné à tous les personnels de police, qui s’appuie sur un réseau territorial.
 
-### ✔ Des partenariats avec des réseaux de thérapeutes (psychiatres, psychologues), des structures
+- Des partenariats avec des réseaux de thérapeutes (psychiatres, psychologues), des structures
 
 ### hospitalières, des médiateurs (pour des thérapies de famille), pour créer ou maintenir des dispositifs de soutien :
 
-### ✔ Financement de 130 000 € à la Structure d’Accueil et de Lutte Contre les Addictions (SALCA)
+- Financement de 130 000 € à la Structure d’Accueil et de Lutte Contre les Addictions (SALCA)
 
 ### située dans les locaux de l’hôpital des gardiens de la paix, Paris 13è. La SALCA est un lieu d’écoute, d’accueil et d’orientation, mis en place afin de permettre à chaque agent de s’entretenir en toute confidentialité de ses problèmes d’addiction, de l’orienter si besoin vers une aide médicale, psychologique (consultation de médecins psychiatres addictologues), et/ou sociale. Cette collaboration permet une prise en charge prioritaire et adaptée à l'attention des agents volontaires pour entrer dans un parcours de soins en addictologie. Elle donne également la possibilité aux agents d’être reçus gratuitement, une fois par mois, en consultation avancée dans les locaux de la SALCA par un praticien hospitalier, médecin addictologue.
 
-### ✔ Autre exemple : Prise en charge des séances de médiation familiale pour agents estimée à
+- Autre exemple : Prise en charge des séances de médiation familiale pour agents estimée à
 
 ### 20 000 €.
 
-### ✔ Des séjours de cohésion et de reconstruction des personnels blessés en service. Ce dispositif novateur
+- Des séjours de cohésion et de reconstruction des personnels blessés en service. Ce dispositif novateur
 
 ### a pour vocation de proposer notamment des temps d’échanges entre blessés, des échanges avec les professionnels de soutien et de soin (nutritionniste, sophrologue, etc.), des activités ludiques et de contribuer ainsi à une meilleure reprise de service (80 000 €).
 
 <!-- p. 80 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 80 sur 334 -->
 
-### ▶ Des mesures pour améliorer les conditions de travail des policiers :
+- Des mesures pour améliorer les conditions de travail des policiers :
 
-### ✔ La prévention passe aussi par l’amélioration des conditions de travail. Cette préconisation
+- La prévention passe aussi par l’amélioration des conditions de travail. Cette préconisation
 
 ### doit permettre de lutter contre le délitement du lien social constaté dans certains services de police, confrontés à de fortes contingences opérationnelles. Le collectif de travail demeure un des facteurs majeurs de protection contre les risques psycho-sociaux. En 2021, la moitié des crédits du programme de mobilisation contre le suicide sont dédiés à ces mesures favorisant l’esprit de solidarité dans les services à hauteur de 500 000€.
 
@@ -2771,7 +2771,7 @@ motion de la santé (IREPS).
 
 ### Barthélemy de Marseille des personnes sortant de détention et à la sensibilisation des autres établissements médico-sociaux de la fondation à la prise en charge des personnes détenues en situation de perte d’autonomie.
 
-## ▶ Ce travail prévoit le paiement de 10 000 euros par an par la DAP à la Fondation St Jean de Dieu.
+- Ce travail prévoit le paiement de 10 000 euros par an par la DAP à la Fondation St Jean de Dieu.
 
 ### Les partenariats locaux entre SPIP et EHPAD vont être développés et des outils sont en cours d’élaboration pour faire évoluer les représentations et les réticences des EHPAD à cet accueil :
 
@@ -2796,7 +2796,7 @@ motion de la santé (IREPS).
 <!-- p. 94 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 94 sur 334 -->
 
-## ▶ Les crédits qui y sont consacrés sont les suivants :
+- Les crédits qui y sont consacrés sont les suivants :
 
 ### -Pour l’EPGV (éducation physique et gymnastique volontaire) : 15 000 euros par an
 
@@ -2827,7 +2827,7 @@ motion de la santé (IREPS).
 
 ### Programmée).
 
-## ▶ L’enveloppe dédiée à la mise en accessibilité des établissements est de 32 M€ sur le quinquennal
+- L’enveloppe dédiée à la mise en accessibilité des établissements est de 32 M€ sur le quinquennal
 
 ## 2018-2022, dont 14,3 M€ en 2020.
 
@@ -2897,13 +2897,13 @@ JAUNE PRIORITE PREVENTION
 
 ### Objectif : inscrire les maisons des adolescents parmi les « dispositifs ressources », en particulier pour accompagner le personnel de la PJJ sur les situations complexes.
 
-### • Financement : 10 000 euros par an.
+- Financement : 10 000 euros par an.
 
 ## Évaluation de la démarche PJJ promotrice de santé par le cabinet Quadrant conseil
 
 ### Objectif : élaborer des recommandations permettant de poursuivre l’inscription de la démarche PJJ promotrice de santé dans les politiques publiques.
 
-### • Financement : 40 000 euros en 2021
+### Financement : 40 000 euros en 2021
 
 ## Convention pluriannuelle FNES (fédération nationale d’éducation et de promotion de la santé) PJJ 2019-2021
 
@@ -2911,7 +2911,7 @@ JAUNE PRIORITE PREVENTION
 
 ### PJJ promotrice de santé.
 
-### • Financement : 40 000 euros en 2021, 120 000 euros au total.
+- Financement : 40 000 euros en 2021, 120 000 euros au total.
 
 <!-- p. 98 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 98 sur 334 -->
@@ -2920,7 +2920,7 @@ JAUNE PRIORITE PREVENTION
 
 ### Objectif de l’enquête : mieux connaître l’état de santé des mineurs dont leurs déterminants de santé. Les résultats permettront également d’adapter au mieux leurs prises en charge en lien avec le secteur sanitaire et médico-social.
 
-### • Financement : il est tripartite. Le montant global estimé est de 551 564 euros pour 2 500 enquêtés. Les
+- Financement : il est tripartite. Le montant global estimé est de 551 564 euros pour 2 500 enquêtés. Les
 
 ### quotes-parts financières sont les suivantes : 130 000 euros pour la DGS ; 291 564 euros pour la DPJJ ; 130 000 euros pour la MILDECA.
 
@@ -2928,7 +2928,7 @@ JAUNE PRIORITE PREVENTION
 
 ### Objectif : prévenir l’isolement et le suicide des jeunes LGBT+, de 18 à 25 ans, victimes d’homophobie ou de transphobie, et en situation de rupture familiale mais aussi dans le cadre de leur propre cellule familiale.
 
-### • Financement : 7 500 euros par an pendant 3 ans.
+- Financement : 7 500 euros par an pendant 3 ans.
 
 ## Expérimentation (2019-2023) sur le parcours de soins coordonné des adolescents de la PJJ en Loire Atlantique.
 
@@ -2940,7 +2940,7 @@ JAUNE PRIORITE PREVENTION
 
 ### Atlantique.
 
-### • Financement : les prestations de soins sont assurées par l’assurance maladie, les coûts de fonctionnement
+- Financement : les prestations de soins sont assurées par l’assurance maladie, les coûts de fonctionnement
 
 ### par la PJJ dès 2021, jusqu’en 2023 inclus. L’évaluation de ce financement par la PJJ est en cours.
 
@@ -3129,11 +3129,11 @@ sport.
 
 ## Les crédits de l’axe 4 du programme 123 « conditions de vie outre-mer » visent ainsi à :
 
-### • améliorer l’état de santé des populations des outre-mer, par le développement d’actions d’information et
+- améliorer l’état de santé des populations des outre-mer, par le développement d’actions d’information et
 
 ### de prévention auprès des populations et du soutien des patients et de leurs familles ;
 
-### • améliorer les conditions de vie des populations d’outre-mer par l’offre d’une protection sociale adaptée,
+- améliorer les conditions de vie des populations d’outre-mer par l’offre d’une protection sociale adaptée,
 
 ### et par le développement des moyens de prévention et de lutte contre les exclusions, les discriminations et les addictions.
 
@@ -3141,17 +3141,17 @@ sport.
 
 ### Un montant de 272 100 € a ainsi permis de répondre favorablement aux propositions d’actions émanant essentiellement du tissu associatif local. Les thématiques concernées étaient les suivantes :
 
-### • prévention et lutte contre les conduites addictives (20 000 €) ;
+- prévention et lutte contre les conduites addictives (20 000 €) ;
 
-### • prévention contre les infections sexuellement transmissibles (155 000 €) ;
+- prévention contre les infections sexuellement transmissibles (155 000 €) ;
 
-### • prévention, dépistage et accompagnement des personnes atteintes de cancer (34 100 €) ;
+- prévention, dépistage et accompagnement des personnes atteintes de cancer (34 100 €) ;
 
-### • sensibilisation à la drépanocytose (8 000 €) ;
+- sensibilisation à la drépanocytose (8 000 €) ;
 
-### • surveillance de l’état de santé des populations (50 000 €) ;
+- surveillance de l’état de santé des populations (50 000 €) ;
 
-### • nutrition, prévention de l’obésité et sport-santé (5 000 €).
+- nutrition, prévention de l’obésité et sport-santé (5 000 €).
 
 <!-- p. 104 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 104 sur 334 -->
@@ -3306,13 +3306,13 @@ JAUNE PRIORITE PREVENTION
 
 ### Pour la mesure tarification sociale des cantines : Près de 14 500 élèves dans 200 communes sont ciblés ;
 
-### ✔ Depuis le début du déploiement, 745 276 repas servis à un tarif inférieur ou égal à 1 €.
+- Depuis le début du déploiement, 745 276 repas servis à un tarif inférieur ou égal à 1 €.
 
-### ✔ Au 1er janvier 2021, le montant de la subvention de l’État a été augmenté de 2 € à 3 € par repas
+- Au 1er janvier 2021, le montant de la subvention de l’État a été augmenté de 2 € à 3 € par repas
 
 ### pour accélérer le déploiement de la mesure.
 
-### ✔ Afin d’améliorer la connaissance des publics de l’aide alimentaire, une enquête en face-à-face
+- Afin d’améliorer la connaissance des publics de l’aide alimentaire, une enquête en face-à-face
 
 ### auprès des bénéficiaires sera réalisée au cours du 4ème trimestre 2021 dans les centres
 
@@ -3392,17 +3392,17 @@ JAUNE PRIORITE PREVENTION
 
 ### Quelques exemples d’actions ayant été financées les années précédentes :
 
-### ▶ Favoriser l’accès à la santé des populations migrantes (Bas-Rhin, Migration santé, 2 K€) ;
+- Favoriser l’accès à la santé des populations migrantes (Bas-Rhin, Migration santé, 2 K€) ;
 
-### ▶ Organisation d’un forum santé (Gard, Codes 30, 1,5 K€) ;
+- Organisation d’un forum santé (Gard, Codes 30, 1,5 K€) ;
 
-### ▶ Agir pour la santé globale des femmes des quartiers et lutte contre la précarité (Oise, Femmes sans frontières, 2,5 K€) ;
+- Agir pour la santé globale des femmes des quartiers et lutte contre la précarité (Oise, Femmes sans frontières, 2,5 K€) ;
 
-### ▶ Via des ateliers, améliorer la participation aux dépistages des cancers des habitantes des QPV et leurs connaissances en matière de prévention (Cher, CCAS, à définir) ;
+- Via des ateliers, améliorer la participation aux dépistages des cancers des habitantes des QPV et leurs connaissances en matière de prévention (Cher, CCAS, à définir) ;
 
-### ▶ Faciliter l'information sur les risques liés à la sexualité en proposant un café des parents et des séances d'information pour un public de plus de 15 ans (La Réunion, ARPS, à définir) ;
+- Faciliter l'information sur les risques liés à la sexualité en proposant un café des parents et des séances d'information pour un public de plus de 15 ans (La Réunion, ARPS, à définir) ;
 
-### ▶ Rencontres éducatives avec des collégiens de QPV dans le cadre de la prévention des risques sexuels et de l’éducation à la mixité (Hérault, APARSA, 2 K€).
+- Rencontres éducatives avec des collégiens de QPV dans le cadre de la prévention des risques sexuels et de l’éducation à la mixité (Hérault, APARSA, 2 K€).
 
 ## 5.1.11.1.3.2 Santé sexuelle
 
@@ -3415,7 +3415,7 @@ JAUNE PRIORITE PREVENTION
 
 ### Enfin, le programme 137, grâce à ses crédits leviers, permet d’impulser des travaux sur de nouveaux sujets. C’est par exemple le cas en matière de précarité menstruelle.
 
-## • Mouvement français pour le planning familial (MFPF), dont le numéro vert national « sexualités, contraceptions, IVG » (372 K€ annuels dont : 300 K€ pour les fonctions de tête de réseau et 72 K€ pour le fonctionnement du numéro vert)
+- Mouvement français pour le planning familial (MFPF), dont le numéro vert national « sexualités, contraceptions, IVG » (372 K€ annuels dont : 300 K€ pour les fonctions de tête de réseau et 72 K€ pour le fonctionnement du numéro vert)
 
 ### Le MFPF mène un travail essentiel dans le champ des droits des femmes.
 
@@ -3432,7 +3432,7 @@ JAUNE PRIORITE PREVENTION
 <!-- p. 113 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 113 sur 334 -->
 
-## • Établissements d’information, de consultation ou de conseil familial (EICCF) (3 343 168 € - augmentation de l’enveloppe en 2021)
+- Établissements d’information, de consultation ou de conseil familial (EICCF) (3 343 168 € - augmentation de l’enveloppe en 2021)
 
 ### Créés par la loi « Neuwirth » en 1967, les établissements d'information, de consultation ou de conseil familial (EICCF)
 
@@ -3467,11 +3467,11 @@ JAUNE PRIORITE PREVENTION
 
 ### EVARS en difficulté ;
 
-## • Autres subventions
+## Autres subventions
 
 ### En 2021, l’Association nationale des centres d’interruption de grossesse et de contraception (ANCIC) sera subventionnée à hauteur de 10 K€ pour ses travaux relatifs à la contraception masculine. Cette action est cofinancée par la DGS.
 
-## • Expérimentation précarité menstruelle
+## Expérimentation précarité menstruelle
 
 ### Comme en 2020, 300 000 € du programme 137 sont dédiés en 2021 à la mise en place d’expérimentations de mise à disposition de protections menstruelles dans les établissements scolaires. L’expérimentation de lutte contre la précarité menstruelle, lancée conjointement par le ministère de l’éducation nationale et de la jeunesse, dans l’académie de Lille est poursuivie à hauteur de 80 000 €. D’autres expérimentations sont en cours de construction dans les départements suivants :
 
@@ -3489,7 +3489,7 @@ JAUNE PRIORITE PREVENTION
 
 ## 5.1.11.1.3.3 Violence sexuelle
 
-## • Groupes pour l'abolition des mutilations sexuelles (GAMS) (42 K€ annuels)
+- Groupes pour l'abolition des mutilations sexuelles (GAMS) (42 K€ annuels)
 
 ### Le GAMS a pour objectif la lutte contre toutes les formes de violences faites aux femmes, aux adolescentes et aux fillettes, ainsi que la promotion de la santé maternelle et infantile en direction des populations immigrées et issues des immigrations.
 
@@ -3669,13 +3669,13 @@ JAUNE PRIORITE PREVENTION
 
 ### La Stratégie nationale sport santé copilotée avec le ministère des sports est fondée sur une collaboration interministérielle forte et s’articule autour de 4 axes :
 
-### ➢ La promotion de la santé et du bien-être par l’activité physique et sportive ;
+- La promotion de la santé et du bien-être par l’activité physique et sportive ;
 
-### ➢ Le développement et le recours à l’activité physique adaptée (APA) à visée thérapeutique ;
+- Le développement et le recours à l’activité physique adaptée (APA) à visée thérapeutique ;
 
-### ➢ La protection de la santé des sportifs et le renforcement de la sécurité des pratiques et des pratiquants ;
+- La protection de la santé des sportifs et le renforcement de la sécurité des pratiques et des pratiquants ;
 
-### ➢ Le renforcement et la diffusion des connaissances.
+- Le renforcement et la diffusion des connaissances.
 
 <!-- p. 122 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 122 sur 334 -->
@@ -3719,11 +3719,11 @@ JAUNE PRIORITE PREVENTION
 
 ### Dans ce domaine, les crédits du programme 204 financent les actions mises en œuvre dans le cadre du Programme national nutrition santé, en particulier :
 
-### • L’observatoire de l’alimentation (OQALI) afin de suivre les évolutions qualitatives de l’offre alimentaire, de
+- L’observatoire de l’alimentation (OQALI) afin de suivre les évolutions qualitatives de l’offre alimentaire, de
 
 ### disposer de paramètres socio-économiques dans un contexte de lutte contre les inégalités sociales, ainsi que d’évaluer l’impact des engagements contractuels pris par le secteur agroalimentaire en matière d’amélioration de la qualité de l’offre alimentaire et l’impact de la mise en œuvre de l’étiquetage nutritionnel (Nutri-Score),
 
-### • Des actions recherche interventionnelle et de prévention, notamment l’adaptation du Nutri-Score à la
+- Des actions recherche interventionnelle et de prévention, notamment l’adaptation du Nutri-Score à la
 
 ### restauration collective et aux produits en vracs transformés (action 18 du PNSP), l’élaboration d’outils (site internet) et de formation pour favoriser la diffusion de bonnes pratiques dans les collectivités territoriales.
 
@@ -3868,27 +3868,27 @@ JAUNE PRIORITE PREVENTION
 
 ### Les crédits sont utilisés pour la prévention dans les domaines suivants :
 
-### • La mise en œuvre progressive du Plan National Santé Environnement 4 (PNSE4) (Cf. point spécifique
+- La mise en œuvre progressive du Plan National Santé Environnement 4 (PNSE4) (Cf. point spécifique
 
 ### PNSE4 infra) ;
 
-### • Les actions du troisième plan Chlordécone (2014 - 2020) et de la feuille de route gouvernementale 2019-
+- Les actions du troisième plan Chlordécone (2014 - 2020) et de la feuille de route gouvernementale 2019-
 
 ### 2020 pour veiller à la réduction de l’exposition de la population à ce toxique et renforcer la surveillance de ses effets sur la santé (Cf. point spécifique plan chlordécone infra) ;
 
-### • La deuxième stratégie nationale sur les perturbateurs endocriniens (SNPE) pour le développement de la
+- La deuxième stratégie nationale sur les perturbateurs endocriniens (SNPE) pour le développement de la
 
 ### recherche, la surveillance sanitaire et environnementale, la caractérisation des dangers, la gestion des risques, la formation, l’information de la population et des professionnels (Cf. point sur les PE supra) ;
 
-### • La qualité des eaux, au regard des questions qui se posent vis-à-vis de la détection de substances
+- La qualité des eaux, au regard des questions qui se posent vis-à-vis de la détection de substances
 
 ### émergentes, l’élaboration de référentiels partagés entre les pouvoirs publics et les acteurs de l’eau et des dispositions spécifiques aux installations qui distribuent l’eau auprès des usagers, la promotion des plans de gestion de la sécurité sanitaire des eaux et de l’accès équitable à l’eau et à l’assainissement en lien avec les orientations proposées par l’OMS ;
 
-### • L’acquisition de connaissances en matière d’exposition de la population aux fibres d’amiante : le Plan
+- L’acquisition de connaissances en matière d’exposition de la population aux fibres d’amiante : le Plan
 
 ### d’action interministériel amiante (PAIA) a pour ambition d’améliorer la prévention des risques liés à l’amiante et de rendre visible la politique interministérielle sur ce sujet ;
 
-### • Les actions de prévention menées par Fredon France concernant les espèces nuisibles à la santé humaine
+- Les actions de prévention menées par Fredon France concernant les espèces nuisibles à la santé humaine
 
 ### [financement DGS : 150 k€] ; le financement du réseau national de surveillance aérobiologique (RNSA)
 
@@ -3896,11 +3896,11 @@ JAUNE PRIORITE PREVENTION
 
 ### DGS : 10 k€] qui délivrent des messages d’alerte et des recommandations sur les pollens et les allergies polliniques;
 
-### • La lutte contre l’insalubrité et de la promotion d’un habitat favorable à la santé, la prévention des
+- La lutte contre l’insalubrité et de la promotion d’un habitat favorable à la santé, la prévention des
 
 ### expositions au monoxyde de carbone et du saturnisme reste indispensable ;
 
-### • La promotion des mobilités actives (marche, vélo…) prévue dans les plans nutrition-santé, santé-
+- La promotion des mobilités actives (marche, vélo…) prévue dans les plans nutrition-santé, santé-
 
 ### environnement et cancer (Cf. point sur l’activité physique et sportive supra).
 
@@ -3925,19 +3925,19 @@ JAUNE PRIORITE PREVENTION
 
 ### 2019 avec l’ensemble des parties prenantes. Il poursuit quatre objectifs ambitieux pour les cinq prochaines années :
 
-### • Permettre à chacun, jeunes, citoyens, élus, professionnels, d’être mieux informé et d’agir pour protéger sa
+- Permettre à chacun, jeunes, citoyens, élus, professionnels, d’être mieux informé et d’agir pour protéger sa
 
 ### santé et celle de son environnement ;
 
-### • Réduire les expositions environnementales aux agents chimiques, physiques et biologiques et leur impact
+- Réduire les expositions environnementales aux agents chimiques, physiques et biologiques et leur impact
 
 ### sur la santé et celle des écosystèmes ;
 
-### • Impliquer davantage les collectivités, pour que la santé environnement se décline dans les territoires au
+- Impliquer davantage les collectivités, pour que la santé environnement se décline dans les territoires au
 
 ### plus près des besoins de chacun ;
 
-### • Grâce à la recherche, mieux connaître les expositions tout au long de la vie et comprendre les effets des
+- Grâce à la recherche, mieux connaître les expositions tout au long de la vie et comprendre les effets des
 
 ### pollutions de l’environnement sur la santé.
 
@@ -3950,45 +3950,45 @@ JAUNE PRIORITE PREVENTION
 <!-- p. 130 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 130 sur 334 -->
 
-### • La poursuite du développement du service numérique Recosanté pour permettre à chacun de connaître la
+- La poursuite du développement du service numérique Recosanté pour permettre à chacun de connaître la
 
 ### qualité de son environnement immédiat (qualité de l’air extérieur, risque allergique aux pollens, etc.) et les bons gestes à adopter ;
 
-### • L’amélioration de la lisibilité de l’étiquetage des produits ménagers pour réduire les risques liés à leur
+- L’amélioration de la lisibilité de l’étiquetage des produits ménagers pour réduire les risques liés à leur
 
 ### utilisation ;
 
-### • Le renforcement de la formation des professionnels de santé par la formation initiale et continue, en lien
+- Le renforcement de la formation des professionnels de santé par la formation initiale et continue, en lien
 
 ### avec le ministère de l’enseignement supérieur ;
 
-### • Le développement d’outils à destination des professionnels de santé permettant de mieux prendre en
+- Le développement d’outils à destination des professionnels de santé permettant de mieux prendre en
 
 ### charge les populations exposées à des polluants comme l’arsenic ou le cadmium, notamment à proximité de sites et sols pollués ;
 
-### • L’identification, l’évaluation et l’expérimentation de méthodes de détection et de lutte durable contre les
+- L’identification, l’évaluation et l’expérimentation de méthodes de détection et de lutte durable contre les
 
 ### punaises de lit ;
 
-### • L’extension des missions de l’Observatoire des ambroisies à d’autres espèces à enjeux pour la santé
+- L’extension des missions de l’Observatoire des ambroisies à d’autres espèces à enjeux pour la santé
 
 ### humaine, comme la chenille processionnaire du pin ou du chêne ;
 
-### • Le développement de sonomètres d’utilisation simplifiée pour faciliter le repérage des nuisances sonores
+- Le développement de sonomètres d’utilisation simplifiée pour faciliter le repérage des nuisances sonores
 
 ### dont les bruits de voisinage et contribuer à l’amélioration de la tranquillité des citoyens ;
 
-### • La surveillance de l’exposition de la population aux champs électromagnétiques liée au déploiement de la
+- La surveillance de l’exposition de la population aux champs électromagnétiques liée au déploiement de la
 
 ### technologie de communication « 5G » et les éventuels effets sanitaires associés ;
 
-### • La définition du futur programme national de biosurveillance (imprégnation aux substances chimiques), à
+- La définition du futur programme national de biosurveillance (imprégnation aux substances chimiques), à
 
 ### la suite du programme Esteban piloté par SpF et en coordination avec les travaux européens (programme
 
 ### PARC) ;
 
-### • Le renforcement de la surveillance de la santé animale dans le contexte de la crise sanitaire pour prévenir
+- Le renforcement de la surveillance de la santé animale dans le contexte de la crise sanitaire pour prévenir
 
 ### le développement des maladies infectieuses d’origine animale.
 
@@ -4179,7 +4179,7 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 - Call franco-allemand : Le premier appel à projets franco-allemand 2019-2020 sur la résistance antimicrobienne avait pour objectif de permettre aux scientifiques français et allemands de poursuivre ou de mettre en place des collaborations de recherche dans le domaine de la résistance aux antimicrobiens centrées sur les infections humaines. Huit projets ont été sélectionnés dont la qualité de trois d’entre eux a été soulignée.
 
 <!-- tableau id=p136-t306 pages=136 -->
-| • En 2019 et 2020 une priorité « AMR » était ciblé sur l’AAPG (appel à projet générique) et un partenariat européen (H2020), le |
+| En 2019 et 2020 une priorité « AMR » était ciblé sur l’AAPG (appel à projet générique) et un partenariat européen (H2020), le |
 | --- |
 | JPI-AMR publie chaque année un appel à projet de recherche. Dans le domaine de l’infection, en 2020, l’ANR est partenaire d’un appel sur les maladies infectieuses animales (ERA-Net ICRAD) et les projets de ce domaine sont également soumis à l’AAPG de l’ANR. • PPR (programme prioritaire de recherche) Antibiorésistance : en 2021, la priorité AMR de l’AAPG et l’appel franco-allemand disparaissent et sont remplacés par le lancement du PPR antibiorésistance, financé à hauteur de 40 millions d’euros sur 10 ans.* * 25 M€ (1er AAP) + 40 M€ (Plateformes réseaux et observatoires : 5 M€, Chaires Juniors et Chaires Seniors : 7.5 M€, Coordination d'un réseau de recherche avec les pays aux ressources limitées : 1.5M€) |
 | 11. Actions internationales : EU-JAMRAI • Participation active à la EU-JAMRAI (EU Joint Action on Antimicrobial Resistance and Healthcare-Associated Infections) : cette action conjointe, d’une durée de 3 ans, cofinancée par la Commission Européenne, se termine début 2021. Le travail fourni au sein de la EU-JAMRAI au niveau européen contribue également à alimenter les réflexions concernant la stratégie nationale française. |
@@ -4247,7 +4247,7 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 
 ## La prévention des infections et de l’antibiorésistance s’inscrit dans de nombreuses politiques nationales de prévention en santé :
 
-### • La Stratégie Nationale de santé (SNS) 2018-2022 mentionne explicitement l’antibiorésistance dans le 1er
+- La Stratégie Nationale de santé (SNS) 2018-2022 mentionne explicitement l’antibiorésistance dans le 1er
 
 ### axe « mettre en place une politique de promotion de la santé, incluant la prévention, dans tous les milieux et tout au long de la vie ». Pour ce faire, les actions menées sont aussi en lien avec le 3ème axe de la SNS
 
@@ -4255,18 +4255,18 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 
 ### Le 4ème axe « innover pour transformer notre système de santé en réaffirmant la place des usagers » est aussi en cohérence avec les actions recherche ainsi que celles au niveau européen et sur la scène internationale.
 
-### • Le plan national de santé publique (PNSP) 2018-2022, « priorité prévention » contient plusieurs actions en
+- Le plan national de santé publique (PNSP) 2018-2022, « priorité prévention » contient plusieurs actions en
 
 ### lien avec les actions prévention des infections et de l’antibiorésistance. L’outil e-bug s’inscrit dans l’action n°7 « l’école promotrice de santé » tandis que le développement de ressources sur antibiotiques, infections et antibiorésistance sur le site Santé.fr et l’inclusion de dimension prévention des infections communautaires dans le Service Sanitaire des étudiants en santé s’inscrivent respectivement dans le 4ème et 5ème volet du PNSP.
 
 <!-- p. 140 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 140 sur 334 -->
 
-### • Le programme 204 contient l’action n°16 « veille et sécurité sanitaire » qui mentionne la question du risque
+- Le programme 204 contient l’action n°16 « veille et sécurité sanitaire » qui mentionne la question du risque
 
 ### infectieux posé par les infections associées aux soins et l’antibiorésistance, ce qui est en lien direct avec nos actions sur la prévention des infections (communautaires comme associées aux soins) et la surveillance de l’antibiorésistance. Le TROD angine est une mesure phare du programme 204 en 2019.
 
-### • La feuille de route gouvernementale interministérielle pour la maîtrise de l’antibiorésistance se compose
+- La feuille de route gouvernementale interministérielle pour la maîtrise de l’antibiorésistance se compose
 
 ### de 40 actions réparties en 13 mesures phares et regroupées en 5 axes. Elle a pour objectif de réduire l’antibiorésistance et ses conséquences sanitaires. Il est attendu une réduction de la consommation d’antibiotiques de 25 % d’ici 2024 de manière à rejoindre la moyenne européenne.
 
@@ -4301,11 +4301,11 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 
 ### Appel d’offre dédié à la prévention de l’antibiorésistance prévu par l’ANDPC en 2021-2023 :
 
-### • Le développement professionnel continu (DPC) est un dispositif spécifique aux professionnels de santé
+- Le développement professionnel continu (DPC) est un dispositif spécifique aux professionnels de santé
 
 ### associant formation continue, évaluation des pratiques professionnelles et gestion des risques, afin de contribuer à l’amélioration continue de la qualité et de la sécurité des soins.
 
-### • En 2021, la prévention de l’antibiorésistance est toujours inscrite comme thématique prioritaire de formation :
+- En 2021, la prévention de l’antibiorésistance est toujours inscrite comme thématique prioritaire de formation :
 
 ### o Arrêté définissant les orientations pluriannuelles prioritaires de DPC pour les années 2020 à 2022, o Note d’information relative aux orientations retenues en 2020 en matière de développement des
 
@@ -4327,13 +4327,13 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 
 ### L’enjeu est ici de mettre en place une organisation assurant un maillage territorial optimal pour promouvoir la prévention des infections associées aux soins et le contrôle de la transmission croisée (CPias et EOH), ainsi que le bon usage des antibiotiques (CRAtb et EMA/référents) auprès des professionnels de santé, des patients et des usagers.
 
-### • Un financement FIR a été mis en place en 2020 et renouvelé en 2021 pour la création de centres régionaux en
+- Un financement FIR a été mis en place en 2020 et renouvelé en 2021 pour la création de centres régionaux en
 
 ### antibiothérapie dans toutes les régions. Une demande de financement FIR sera également faite pour l’année
 
 ### 2022, avec un montant équivalent à celui de 2021.
 
-### • Dans chaque région, sous l’égide de l’ARS, le centre régional en antibiothérapie doit travailler en synergie avec
+- Dans chaque région, sous l’égide de l’ARS, le centre régional en antibiothérapie doit travailler en synergie avec
 
 ### le centre d’appui pour la prévention des infections associées aux soins (CPias), financé chaque année par une
 
@@ -4342,7 +4342,7 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 <!-- p. 142 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 142 sur 334 -->
 
-### • Un renforcement des équipes multidisciplinaires en antibiothérapie (EMA) est en train d’être mis en place au
+- Un renforcement des équipes multidisciplinaires en antibiothérapie (EMA) est en train d’être mis en place au
 
 ### niveau territorial du groupement hospitalier de territoire (GHT). Le déploiement des EMA est un élément clé de la lutte contre l’antibiorésistance pour l’amélioration des pratiques et du bon usage des antibiotiques dans les trois secteurs de soins. Une demande de financement FIR a été soumise pour 2022, en attente d’arbitrage.
 
@@ -4350,15 +4350,15 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 
 ### En complément de la possibilité donnée aux médecins depuis de nombreuses années d’utiliser les TROD angine (tests mis à disposition gratuitement par l’Assurance Maladie), il a été décidé en mars 2019 de mettre en place un double circuit additionnel de réalisation des TROD angine en pharmacie d’officine permettant d’assurer un large recours aux TROD et d’inciter à la pertinence des prescriptions, tout en s'adaptant aux habitudes des patients :
 
-### • Initiation par le pharmacien : une réalisation directe du test par le pharmacien, qui oriente le patient vers son
+- Initiation par le pharmacien : une réalisation directe du test par le pharmacien, qui oriente le patient vers son
 
 ### médecin en cas de test positif. En cas de résultat négatif, le pharmacien délivre des conseils,
 
-### • Initiation par le médecin : le TROD est prescrit par le médecin (s’il le souhaite), et les antibiotiques sont alors
+- Initiation par le médecin : le TROD est prescrit par le médecin (s’il le souhaite), et les antibiotiques sont alors
 
 ### délivrés sous réserve de la positivité du test réalisé en pharmacie. Le prescripteur pourra avoir recours à une ordonnance dite de dispensation conditionnelle,
 
-### • La mesure TROD angine en pharmacie d’officine, opérationnelle au 1er février 2020, a dû être temporairement
+- La mesure TROD angine en pharmacie d’officine, opérationnelle au 1er février 2020, a dû être temporairement
 
 ### suspendue du fait de la crise Covid-19. La levée de cette suspension a eu lieu le 1er juillet 2021.
 
@@ -4385,17 +4385,17 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 
 ### Associées aux Soins (RePias : https://www.preventioninfection.fr/) constitué des missions nationales des centres d’appui pour la prévention des infections associées aux soins (CPias) :
 
-### • Mission Primo : Surveillance et prévention de la résistance bactérienne aux antibiotiques et des infections
+- Mission Primo : Surveillance et prévention de la résistance bactérienne aux antibiotiques et des infections
 
 ### associées aux soins en soin de ville et en secteur médico-social,
 
-### • Mission SPARES : Surveillance et Prévention de l’Antibiorésistance en Etablissement de Santé,
+- Mission SPARES : Surveillance et Prévention de l’Antibiorésistance en Etablissement de Santé,
 
-### • Mission SPIADI : Surveillance et Prévention des Infections Associées aux Dispositifs Invasifs,
+- Mission SPIADI : Surveillance et Prévention des Infections Associées aux Dispositifs Invasifs,
 
-### • Mission SPICMI : Surveillance et prévention du risque infectieux en chirurgie et médecine interventionnelle,
+- Mission SPICMI : Surveillance et prévention du risque infectieux en chirurgie et médecine interventionnelle,
 
-### • Mission Matis : Mission d'Appui Transversal à la prévention des Infections associées aux Soins.
+- Mission Matis : Mission d'Appui Transversal à la prévention des Infections associées aux Soins.
 
 ### Les données de surveillance sont accessibles sur l'observatoire cartographique de Santé publique France :
 
@@ -4804,15 +4804,15 @@ SANTE / ENVIRONNEMENT
 
 ### Son financement est assuré par :
 
-### • 41 M€ issus de la redevance pour pollutions diffuses recouvrée par les agences de l’eau et reversée à l’Office
+- 41 M€ issus de la redevance pour pollutions diffuses recouvrée par les agences de l’eau et reversée à l’Office
 
 ### français de la biodiversité (OFB) qui engage ces crédits au profit de cette politique,
 
-### • 30 M€ des programmes d’intervention des agences de l’eau pour accompagner les agriculteurs à réduire
+- 30 M€ des programmes d’intervention des agences de l’eau pour accompagner les agriculteurs à réduire
 
 ### l’utilisation des produits phytosanitaires,
 
-### • Ainsi que des fonds provenant de la politique agricole (budget ministère de l’agriculture et de
+- Ainsi que des fonds provenant de la politique agricole (budget ministère de l’agriculture et de
 
 ### l’alimentation, fonds européen agricole pour le développement rural, conseils régionaux).
 
@@ -4911,28 +4911,28 @@ Présentation des crédits budgétaires concourant à la politique transversale
 
 ## Le programme 181 « Prévention des risques » élabore et met en œuvre les politiques relatives :
 
-### • à la connaissance, l’évaluation, la prévention et la réduction des risques industriels et miniers, ainsi que celles relatives aux pollutions chimiques, biologiques, sonores, électromagnétiques, lumineuses et radioactives ;
+- à la connaissance, l’évaluation, la prévention et la réduction des risques industriels et miniers, ainsi que celles relatives aux pollutions chimiques, biologiques, sonores, électromagnétiques, lumineuses et radioactives ;
 
-### • à la connaissance, l’évaluation, la prévention et la prévision des risques naturels (inondations et séismes aux Antilles notamment) et à la sécurité des ouvrages hydrauliques ;
+- à la connaissance, l’évaluation, la prévention et la prévision des risques naturels (inondations et séismes aux Antilles notamment) et à la sécurité des ouvrages hydrauliques ;
 
-### • à l’évaluation et la gestion des sols pollués ;
+- à l’évaluation et la gestion des sols pollués ;
 
-### • à la prévention et la gestion des déchets et au développement de l’économie circulaire (prévention, valorisation et traitement) ;
+- à la prévention et la gestion des déchets et au développement de l’économie circulaire (prévention, valorisation et traitement) ;
 
-### • à l’évaluation des risques en matière de santé/environnement, notamment ceux que présentent les produits chimiques ou les organismes génétiquement modifiés (OGM).
+- à l’évaluation des risques en matière de santé/environnement, notamment ceux que présentent les produits chimiques ou les organismes génétiquement modifiés (OGM).
 
 <!-- p. 161 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 161 sur 334 -->
 
 ### Le programme porte le financement de l’Agence de la transition écologique (ADEME), un acteur majeur pour la mise en œuvre d’interventions importantes pour soutenir :
 
-### • les économies d’énergie et le développement des énergies renouvelables, notamment par l’intermédiaire du fonds chaleur ;
+- les économies d’énergie et le développement des énergies renouvelables, notamment par l’intermédiaire du fonds chaleur ;
 
-### • le développement de l’économie circulaire par l’intermédiaire du fonds économie circulaire, le renforcement du suivi de l’atteinte des objectifs des éco-organismes des filières à responsabilité élargie des producteurs, tel que prévu par la loi relative à la lutte contre le gaspillage et à l’économie circulaire ;
+- le développement de l’économie circulaire par l’intermédiaire du fonds économie circulaire, le renforcement du suivi de l’atteinte des objectifs des éco-organismes des filières à responsabilité élargie des producteurs, tel que prévu par la loi relative à la lutte contre le gaspillage et à l’économie circulaire ;
 
-### • le soutien à la recherche et l’innovation dans ces domaines ;
+- le soutien à la recherche et l’innovation dans ces domaines ;
 
-### • des interventions pour la mise en sécurité des sites pollués à responsable défaillant.
+- des interventions pour la mise en sécurité des sites pollués à responsable défaillant.
 
 ## 5.1.12.2.2 La prévention des risques technologiques et des pollutions (action n° 01)
 
@@ -4940,20 +4940,20 @@ Présentation des crédits budgétaires concourant à la politique transversale
 
 ### Elle met en œuvre :
 
-### • des dispositifs de contrôle s’agissant de la prévention des accidents ou des émissions diffuses, liés notamment aux installations classées pour la protection de l’environnement (ICPE), aux explosifs, au transport de matières dangereuses, aux appareils à pression, aux canalisations de transport de fluides dangereux, notamment le gaz, mais également aux industries extractives ;
+- des dispositifs de contrôle s’agissant de la prévention des accidents ou des émissions diffuses, liés notamment aux installations classées pour la protection de l’environnement (ICPE), aux explosifs, au transport de matières dangereuses, aux appareils à pression, aux canalisations de transport de fluides dangereux, notamment le gaz, mais également aux industries extractives ;
 
-### • des réformes des cadres réglementaires ayant pour objectif la simplification des procédures (comme l’autorisation environnementale unique ou la révision de la nomenclature des ICPE afin de rééquilibrer la part des installations soumises à autorisation au profit de celles soumises à enregistrement), une meilleure prévention (endommagements liés aux travaux à proximité de réseaux, canalisations de transport, distribution et utilisation domestique du gaz, plan de modernisation des installations industrielles) et l’accroissement des contrôles sur place ;
+- des réformes des cadres réglementaires ayant pour objectif la simplification des procédures (comme l’autorisation environnementale unique ou la révision de la nomenclature des ICPE afin de rééquilibrer la part des installations soumises à autorisation au profit de celles soumises à enregistrement), une meilleure prévention (endommagements liés aux travaux à proximité de réseaux, canalisations de transport, distribution et utilisation domestique du gaz, plan de modernisation des installations industrielles) et l’accroissement des contrôles sur place ;
 
-### • des mesures d’investigation environnementale visant à prévenir et remédier aux conséquences des pollutions de sols suite à une activité industrielle dont le responsable est défaillant ou ne peut plus être recherché pour financer les coûts de dépollution ;
+- des mesures d’investigation environnementale visant à prévenir et remédier aux conséquences des pollutions de sols suite à une activité industrielle dont le responsable est défaillant ou ne peut plus être recherché pour financer les coûts de dépollution ;
 
 <!-- p. 162 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 162 sur 334 -->
 
-### • l’action gouvernementale en matière de santé environnement, notamment pour les produits chimiques (stratégie nationale sur les perturbateurs endocriniens, nanoparticules, produits phytosanitaires…) et la mise en œuvre du 4ème plan national Santé Environnement pour la période 2021-2025 ;
+- l’action gouvernementale en matière de santé environnement, notamment pour les produits chimiques (stratégie nationale sur les perturbateurs endocriniens, nanoparticules, produits phytosanitaires…) et la mise en œuvre du 4ème plan national Santé Environnement pour la période 2021-2025 ;
 
-### • des actions de prévention et de réduction du bruit (cartographies, plans de prévention du bruit dans l’environnement…), des nuisances lumineuses et de l’exposition aux ondes électromagnétiques ;
+- des actions de prévention et de réduction du bruit (cartographies, plans de prévention du bruit dans l’environnement…), des nuisances lumineuses et de l’exposition aux ondes électromagnétiques ;
 
-### • des mesures de réduction de la production de déchets et de développement de leur valorisation (réutilisation, recyclage, valorisation énergétique), avec en particulier la poursuite de la concertation et de la publication des textes réglementaires d’application de la loi relative à la lutte contre le gaspillage et à l’économie circulaire promulguée en février 2020.
+- des mesures de réduction de la production de déchets et de développement de leur valorisation (réutilisation, recyclage, valorisation énergétique), avec en particulier la poursuite de la concertation et de la publication des textes réglementaires d’application de la loi relative à la lutte contre le gaspillage et à l’économie circulaire promulguée en février 2020.
 
 ### La DGPR assure par ailleurs l’instruction des « transferts transfrontaliers de déchets », dans un pôle à compétence nationale. Le décret du 25 mars 2021 relatif à la traçabilité des déchets, des terres excavées et des sédiments fixe la date du 1er janvier 2022 pour la généralisation de l’usage du registre électronique et de la dématérialisation des bordereaux de déchets dangereux à tous les déchets grâce à la plateforme « Trackdéchets ».
 
@@ -4982,21 +4982,21 @@ Présentation des crédits budgétaires concourant à la politique transversale
 
 ### Cette politique s’articule autour de plusieurs leviers d’actions complémentaires :
 
-### • améliorer la connaissance des risques et des enjeux sur le territoire français par des études confiées à des organismes publics ou privés ;
+- améliorer la connaissance des risques et des enjeux sur le territoire français par des études confiées à des organismes publics ou privés ;
 
-### • assurer et développer la prévision des crues et des inondations (Vigicrues, Vigicrues Flash) ;
+- assurer et développer la prévision des crues et des inondations (Vigicrues, Vigicrues Flash) ;
 
-### • assurer et promouvoir l’information du public (notamment via Géorisques) et développer la culture du risque, avec des campagnes d’information sur les crues cévenoles, particulièrement dangereuses pour les vies humaines, et pour la prévention des incendies de forêt ;
+- assurer et promouvoir l’information du public (notamment via Géorisques) et développer la culture du risque, avec des campagnes d’information sur les crues cévenoles, particulièrement dangereuses pour les vies humaines, et pour la prévention des incendies de forêt ;
 
-### • déterminer des principes d’aménagement intégrant les risques et les faire appliquer dans les documents d’urbanisme des collectivités et, pour les territoires les plus exposés, élaborer des plans de prévention des risques naturels (PPRN) ;
+- déterminer des principes d’aménagement intégrant les risques et les faire appliquer dans les documents d’urbanisme des collectivités et, pour les territoires les plus exposés, élaborer des plans de prévention des risques naturels (PPRN) ;
 
-### • promouvoir auprès des collectivités les actions de réduction de la vulnérabilité en mettant en place des cadres d’intervention adaptés (Plan séisme Antilles (PSA), Programmes d’action de prévention des inondations (PAPI), opérations inscrites dans les volets inondation des 5 plans grands fleuves ou contractualisées dans le cadre des Contrats de Plans État-Régions (CPER), suivi des phénomènes telluriques en particulier à Mayotte, démarches de délocalisations de biens…) ;
+- promouvoir auprès des collectivités les actions de réduction de la vulnérabilité en mettant en place des cadres d’intervention adaptés (Plan séisme Antilles (PSA), Programmes d’action de prévention des inondations (PAPI), opérations inscrites dans les volets inondation des 5 plans grands fleuves ou contractualisées dans le cadre des Contrats de Plans État-Régions (CPER), suivi des phénomènes telluriques en particulier à Mayotte, démarches de délocalisations de biens…) ;
 
-### • accompagner les collectivités pour la gestion des milieux aquatiques et prévention des inondations (GEMAPI) ;
+- accompagner les collectivités pour la gestion des milieux aquatiques et prévention des inondations (GEMAPI) ;
 
-### • consolider et ou renforcer la sécurité des ouvrages hydrauliques ;
+- consolider et ou renforcer la sécurité des ouvrages hydrauliques ;
 
-### • tirer les conséquences des catastrophes naturelles par des retours d’expérience.
+- tirer les conséquences des catastrophes naturelles par des retours d’expérience.
 
 ### Cette stratégie se décline à l’ensemble des risques naturels susceptibles de survenir sur le territoire : inondations, submersions marines, mouvements de terrain, avalanches, feux de forêt, séismes, éruptions volcaniques, cyclones et tempêtes.
 
@@ -5025,11 +5025,11 @@ Présentation des crédits budgétaires concourant à la politique transversale
 
 ### Basée sur le triptyque « anticipation, prévention et traitement », l’action de l’État s’appuie sur :
 
-### • GEODERIS, groupement d’intérêt public (GIP) entre l’État, le bureau des recherches géologiques et minières (BRGM)
+- GEODERIS, groupement d’intérêt public (GIP) entre l’État, le bureau des recherches géologiques et minières (BRGM)
 
 ### et l’Institut national de l’environnement industriel et des risques (INERIS) pour évaluer les risques présentés par les anciennes exploitations minières ;
 
-### • le Département de Prévention et de Sécurité Minière (DPSM), département spécifique au sein du BRGM, pour la surveillance des anciens sites miniers, la gestion des installations hydrauliques de sécurité et la réalisation de travaux de mise en sécurité.
+- le Département de Prévention et de Sécurité Minière (DPSM), département spécifique au sein du BRGM, pour la surveillance des anciens sites miniers, la gestion des installations hydrauliques de sécurité et la réalisation de travaux de mise en sécurité.
 
 <!-- p. 165 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 165 sur 334 -->
@@ -5216,11 +5216,11 @@ JAUNE PRIORITE PREVENTION
 
 ### Les éléments présentés figurent dans :
 
-### • Source des données : Le budget de l’Agence de financement des infrastructures de France (AFITF) qui est
+- Source des données : Le budget de l’Agence de financement des infrastructures de France (AFITF) qui est
 
 ### un opérateur du programme 203.
 
-### • Mode de calcul : La méthodologie retenue est de compter l’ensemble des crédits relatifs à cette politique
+- Mode de calcul : La méthodologie retenue est de compter l’ensemble des crédits relatifs à cette politique
 
 ### en tant que dépense valorisée.
 
@@ -5267,13 +5267,13 @@ Présentation des crédits budgétaires concourant à la politique transversale
 
 ### C’est un levier essentiel de la politique du travail qui se déploie dans le cadre de 4 actions :
 
-### • la santé et sécurité au travail ;
+- la santé et sécurité au travail ;
 
-### • la qualité et l’effectivité du droit ;
+- la qualité et l’effectivité du droit ;
 
-### • le dialogue social et la démocratie sociale ;
+- le dialogue social et la démocratie sociale ;
 
-### • la lutte contre le travail illégal.
+- la lutte contre le travail illégal.
 
 ### La responsabilité du programme incombe au directeur général du travail qui s’appuie tout à la fois sur les services centraux de la direction générale du travail (DGT), les services déconcentrés (directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS), mises en place le 1er avril 2021 dans le cadre de la nouvelle organisation territoriale de l’État), ainsi que sur les opérateurs du programme (Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail – ANSES et Agence nationale pour l’amélioration des conditions de travail
 
@@ -5401,15 +5401,15 @@ JAUNE PRIORITE PREVENTION
 
 ### Les dépenses directement engendrées par la crise sont évaluées à 18,4 M€ en AE et 17,4 M€ en CP. Elles relèvent principalement des projets suivants :
 
-### • Activation du numéro vert 24/7 durant la première vague de l’épidémie (mars à juin) : 8,8 M€ en AE et
+- Activation du numéro vert 24/7 durant la première vague de l’épidémie (mars à juin) : 8,8 M€ en AE et
 
 ### CP (cette dépense a ensuite été prise en charge par le ministère de la santé et des solidarités) ;
 
-### • Création et diffusion de supports de communication dédiés à la Covid-19: 8 M€ en AE et 7,07 M€ en
+- Création et diffusion de supports de communication dédiés à la Covid-19: 8 M€ en AE et 7,07 M€ en
 
 ### CP. Le différentiel entre AE et CP s’explique par la finalisation de la création de la campagne « Tenir ensemble » en fin d’année 2020 ;
 
-### • Réalisation de sondages consacrés au suivi de l’adoption des gestes barrières, à la connaissance des
+- Réalisation de sondages consacrés au suivi de l’adoption des gestes barrières, à la connaissance des
 
 ### français sur l’épidémie et au besoin d’informations qui en découle : 1,6 M€ en AE et CP.
 
@@ -5418,11 +5418,11 @@ JAUNE PRIORITE PREVENTION
 
 ### En 2021, la crise sanitaire a également engendré des dépenses non programmées afin de poursuivre l’effort de lutte contre la Covid-19. Au 8 juillet 2021, le SIG a engagé 1,5 M€ et consommé 1,3 M€ en CP. Ces dépenses relèvent principalement des projets suivants :
 
-### • Création et diffusion de supports de communication dédiés à la COVID 19 : 1 M€ en AE et 0,9 M€ en
+- Création et diffusion de supports de communication dédiés à la COVID 19 : 1 M€ en AE et 0,9 M€ en
 
 ### CP. Le différentiel s’explique par la finalisation de la création de la campagne ;
 
-### • Réalisation de sondages consacrés au suivi de l’adoption des gestes barrières à la connaissance des
+- Réalisation de sondages consacrés au suivi de l’adoption des gestes barrières à la connaissance des
 
 ### français sur l’épidémie et au besoin d’informations qui en découle : 0,5 M€ en AE et 0,4 M€ en CP.
 
@@ -5594,21 +5594,21 @@ Présentation des crédits budgétaires concourant à la politique transversale
 
 ### Par ailleurs, l’Agence contribue :
 
-### • A la caractérisation des dangers de substances chimiques ou de procédés cancérogènes, tant au niveau
+- A la caractérisation des dangers de substances chimiques ou de procédés cancérogènes, tant au niveau
 
 ### national que dans le cadre de travaux en lien avec les agences européennes (ECHA, EFSA) ;
 
-### • A la définition de valeurs de références sanitaires pour certaines substances cancérogènes et/ou muta-
+- A la définition de valeurs de références sanitaires pour certaines substances cancérogènes et/ou muta-
 
 ### gènes ;
 
-### • A l’évaluation de risques liés à des expositions à ces substances ;
+- A l’évaluation de risques liés à des expositions à ces substances ;
 
-### • Dans le champ des expositions professionnelles, à l’identification de substituts à l’usage de ces substances,
+- Dans le champ des expositions professionnelles, à l’identification de substituts à l’usage de ces substances,
 
 ### notamment en milieu professionnel (ex. formaldéhyde) ;
 
-### • À l’expertise préalable à la création ou la modification des tableaux de maladies professionnelles (cancer
+- À l’expertise préalable à la création ou la modification des tableaux de maladies professionnelles (cancer
 
 ### de la prostate en lien avec les expositions aux pesticides, cancer des ovaires et du larynx en lien avec les expositions à l’amiante, etc.). A noter que cette dernière action relève plus du champ de la réparation que de la prévention des risques.
 
@@ -5676,17 +5676,17 @@ Présentation des crédits budgétaires concourant à la politique transversale
 
 ### enjeu fondamental pour les pouvoirs publics et les consommateurs. Cette maîtrise des dangers sanitaires passe né- cessairement par une démarche d’évaluation des risques qui est menée à différents niveaux :
 
-## • Identifier et caractériser les dangers avec des techniques de pointe (amélioration des méthodes ana-
+- Identifier et caractériser les dangers avec des techniques de pointe (amélioration des méthodes ana-
 
 ### lytiques, caractérisation des dangers, relations hôte-pathogène, antibiorésistance, …)
 
-## • Structurer la surveillance et le recueil de données
+## Structurer la surveillance et le recueil de données
 
-### • Documenter les expositions et évaluer les risques sanitaires (en particulier grâce aux grandes études de l’alimen-
+- Documenter les expositions et évaluer les risques sanitaires (en particulier grâce aux grandes études de l’alimen-
 
 ### tation : EAT3 en 2021, Chlorexpo aux Antilles dans le cadre du plan Chlordécone IV)
 
-## • Poursuite de la démarche de hiérarchisation des dangers et des aliments à risque
+- Poursuite de la démarche de hiérarchisation des dangers et des aliments à risque
 
 <!-- p. 185 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 185 sur 334 -->
@@ -5699,23 +5699,23 @@ Présentation des crédits budgétaires concourant à la politique transversale
 
 ### publique. L’épidémie d’obésité en reste un signal d’alarme particulièrement préoccupant et les situations de séden- tarité se sont accrues durant la période de confinement en lien avec la crise sanitaire. Dans ce domaine, les actions et propositions de l’Anses sont variées :
 
-## • Éclairer les compositions des aliments et l’offre alimentaire : OQALI et CIQUAL
+- Éclairer les compositions des aliments et l’offre alimentaire : OQALI et CIQUAL
 
-## • Documenter l’influence des comportements et des déterminants culturels
+- Documenter l’influence des comportements et des déterminants culturels
 
-## • Apports nutritionnels inadéquats : évaluer les risques et contribuer au PNNS
+- Apports nutritionnels inadéquats : évaluer les risques et contribuer au PNNS
 
 ## AXE 3 - Anticiper les nouveaux risques et tendances pour une évaluation évolutive et intégrée
 
-## • Construire la méthodologie des évaluations des risques du futur
+- Construire la méthodologie des évaluations des risques du futur
 
-## • Connaître les nouveaux facteurs de risque et ajuster les évaluations des risques
+- Connaître les nouveaux facteurs de risque et ajuster les évaluations des risques
 
-### • Vigilances et émergences (nutrivigilance, toxicovigilance, phytopharmacovigilance, …)
+- Vigilances et émergences (nutrivigilance, toxicovigilance, phytopharmacovigilance, …)
 
-## • Coordination des alertes sanitaires
+## Coordination des alertes sanitaires
 
-## • Aller vers une évaluation intégrative : l’alimentation « saine, sûre et durable »
+- Aller vers une évaluation intégrative : l’alimentation « saine, sûre et durable »
 
 ## AXE 4 - Échanger et collaborer en France, en Europe et à l’international :
 
@@ -5736,7 +5736,7 @@ Présentation des crédits budgétaires concourant à la politique transversale
 
 ### Dans ce cadre, l’agence contribue plus précisément :
 
-### • A la caractérisation des dangers de substances chimiques, tant au niveau national que dans le cadre de tra-
+- A la caractérisation des dangers de substances chimiques, tant au niveau national que dans le cadre de tra-
 
 ### vaux en lien avec les agences européennes (ECHA, EFSA) à différents stades :
 
@@ -5754,7 +5754,7 @@ Présentation des crédits budgétaires concourant à la politique transversale
 
 ### niveau européen ou un contributeur. Elle a également la possibilité de commenter les dossiers préparés par d’autres agences.
 
-### • A la définition de valeurs de références sanitaires (valeurs toxicologiques de référence) pour différentes subs-
+- A la définition de valeurs de références sanitaires (valeurs toxicologiques de référence) pour différentes subs-
 
 ### tances.
 
@@ -5888,11 +5888,11 @@ Prévention en santé 2022 - Présentation des crédits et des programmes concou
 
 ## Le bâtiment « décent »
 
-### • Produire/rénover et maintenir des bâtiments dont le confort et la sécurité sanitaire sont satisfaisants en
+- Produire/rénover et maintenir des bâtiments dont le confort et la sécurité sanitaire sont satisfaisants en
 
 ### regard du seuil de la « décence ».
 
-### • Faire en sorte de réduire la part de bâtiments indécents avec un focus particulier sur les logements.
+- Faire en sorte de réduire la part de bâtiments indécents avec un focus particulier sur les logements.
 
 ### Les travaux du CSTB contribuent à mettre à jour les freins et les leviers d’une mise à niveau d’une part plus impor- tante de bâtiments et notamment de logements du parc privé. Ils reposent les bases du bâtiment « décent » ou envisager la ré-interrogation des standards socialement et politiquement acceptables dans un modèle économique soutenable.
 
@@ -5901,9 +5901,9 @@ Prévention en santé 2022 - Présentation des crédits et des programmes concou
 
 ### Dans le domaine de prévention en santé, les priorités du CSTB des années à venir au vu de ces finalités sont donc les suivantes :
 
-### • Préserver la qualité des Environnement intérieurs
+### Préserver la qualité des Environnement intérieurs
 
-### • Assurer la Sécurité Sanitaire dans les bâtiments
+### Assurer la Sécurité Sanitaire dans les bâtiments
 
 ## La Qualité des Environnements Intérieurs « QEI »
 
@@ -5911,19 +5911,19 @@ Prévention en santé 2022 - Présentation des crédits et des programmes concou
 
 ## Les objectifs de cet axe de recherche sont notamment de :
 
-### • Structurer et enrichir des bases de données QAI/QEI permettant d’alimenter les codes de calcul existant
+- Structurer et enrichir des bases de données QAI/QEI permettant d’alimenter les codes de calcul existant
 
 ### ou en développement, et que nous pourrions mettre à disposition de la communauté scientifique et des acteurs économiques,
 
-### • Définir des indicateurs agrégés de Qualité des Environnements Intérieurs,
+- Définir des indicateurs agrégés de Qualité des Environnements Intérieurs,
 
-### • Définir des méthodes de diagnostic et d’aide à la décision,
+- Définir des méthodes de diagnostic et d’aide à la décision,
 
-### • Consolider les modèles prédictifs notamment dans le domaine de la Qualité de l’Air Intérieur, et faire en
+- Consolider les modèles prédictifs notamment dans le domaine de la Qualité de l’Air Intérieur, et faire en
 
 ### sorte qu’ils soient disponibles pour l’ingénierie,
 
-### • Constituer un Observatoire de la QEI succédant et enrichissant l’OQAI.
+- Constituer un Observatoire de la QEI succédant et enrichissant l’OQAI.
 
 ### Cet axe héberge et s’appuie sur de grands projets cofinancés faisant le lien entre le confort, la santé et la perfor- mance énergétique des bâtiments.
 
@@ -5931,18 +5931,18 @@ Prévention en santé 2022 - Présentation des crédits et des programmes concou
 
 ### Il s'agit ici de poursuivre les travaux relatifs à la sécurité sanitaire des espaces construits engagés depuis plusieurs années au CSTB en les structurant autour des thèmes suivants :
 
-### • Caractérisation : Identification des polluants et des sources, Développements métrologiques, Influence des
+- Caractérisation : Identification des polluants et des sources, Développements métrologiques, Influence des
 
 ### conditions environnementales
 
 <!-- p. 192 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 192 sur 334 -->
 
-### • Prévention/remédiation : Développement de matériaux fonctionnalisés et innovations technologiques,
+- Prévention/remédiation : Développement de matériaux fonctionnalisés et innovations technologiques,
 
 ### Accompagnement au déploiement des solutions, utilisation du jumeau numérique pour l’analyse, la pres- cription.
 
-### • Surveillance : Nouvelles méthodes de détection (indices de contamination) et outils de mesure, Stratégie
+- Surveillance : Nouvelles méthodes de détection (indices de contamination) et outils de mesure, Stratégie
 
 ### de gestion globale
 
@@ -6009,25 +6009,25 @@ Prévention en santé 2022 - Présentation des crédits et des programmes concou
 
 ### En matière de prévention primaire, secondaire et tertiaire, l’action de l’Institut national du cancer porte principa- lement sur :
 
-### • Le maintien d’un haut niveau d’expertise (réalisation de benchmarks, mise en place de veille scientifique inter-
+- Le maintien d’un haut niveau d’expertise (réalisation de benchmarks, mise en place de veille scientifique inter-
 
 ### nationale, publication de recommandations et conseils) ;
 
-### • L’optimisation de l’organisation des différents programmes de dépistages pour une plus grande efficacité ;
+- L’optimisation de l’organisation des différents programmes de dépistages pour une plus grande efficacité ;
 
-### • La prise en compte de l’innovation (pour faciliter l’accès au dépistage, la réalisation des examens, leur interpré-
+- La prise en compte de l’innovation (pour faciliter l’accès au dépistage, la réalisation des examens, leur interpré-
 
 ### tation, ainsi que la participation des usagers), le cas échéant via des appels à projets ;
 
-### • L’identification, le déploiement et l’accompagnement d’actions probantes sur les territoires le cas échéant par
+- L’identification, le déploiement et l’accompagnement d’actions probantes sur les territoires le cas échéant par
 
 ### le biais d’appels à projets ;
 
-### • La mobilisation de l’ensemble des acteurs de la prévention des cancers (y compris nouveaux acteurs, notamment
+- La mobilisation de l’ensemble des acteurs de la prévention des cancers (y compris nouveaux acteurs, notamment
 
 ### de terrain, tels que les collectivités territoriales) : identification, sensibilisation, formation, mise à disposition d’outils transposables ;
 
-### • La diffusion du savoir auprès de la population générale afin d’inciter nos concitoyens à adopter des comporte-
+- La diffusion du savoir auprès de la population générale afin d’inciter nos concitoyens à adopter des comporte-
 
 ### ments favorables à la santé ; un effort très significatif est réalisé dès 2021 dans le cadre de la stratégie décennale, avec plusieurs mesures visant à augmenter la fréquence et l'impact de la communication, dénormaliser totale- ment l’image du tabac, mettre en place un dispositif de lutte contre les fake-news.
 
@@ -6040,11 +6040,11 @@ Prévention en santé 2022 - Présentation des crédits et des programmes concou
 
 ### Enfin, dans le cadre de la stratégie décennale de lutte contre les cancers, dont la prévention est un axe prioritaire, de nouveaux appels à projets ont été lancés dès 2021 concernant :
 
-### • Les apports de la biologie à la recherche en prévention ;
+- Les apports de la biologie à la recherche en prévention ;
 
-### • La prévention des séquelles ;
+- La prévention des séquelles ;
 
-### • La mise en place de réseaux de recherche en prévention primaire des cancers.
+- La mise en place de réseaux de recherche en prévention primaire des cancers.
 
 ### Le tableau ci-après résume les contributions de l’institut national du cancer à la politique transversale de prévention en Santé :
 
@@ -6231,11 +6231,11 @@ JAUNE PRIORITE PREVENTION
 
 ### Ces registres, au nombre de 13 actuellement, sont majeurs dans les missions de surveillance, d’évaluation, de pré- vention des pathologies et troubles couverts par les registres que l’ISP soutient. Ils intéressent principalement :
 
-### • Les thématiques de la périnatalité, naissance, enfance (4 registres de malformations congénitales et 2 re-
+- Les thématiques de la périnatalité, naissance, enfance (4 registres de malformations congénitales et 2 re-
 
 ### gistres du handicap de l’enfant soutenus) ;
 
-### • La thématique des pathologies (pour l’ensemble des registres, malformations, handicaps, cardiopathies, AVC,
+- La thématique des pathologies (pour l’ensemble des registres, malformations, handicaps, cardiopathies, AVC,
 
 ### MICI).
 
@@ -6283,9 +6283,9 @@ JAUNE PRIORITE PREVENTION
 
 ## Plan Cancer 3 géré par l’Inserm pour ITMO Cancer Aviesan
 
-### • INSERM (avec financement sur Programme État IRESP) :
+- INSERM (avec financement sur Programme État IRESP) :
 
-### • Financeur : Plan Cancer 3 géré par l’Inserm pour ITMO Cancer Aviesan
+- Financeur : Plan Cancer 3 géré par l’Inserm pour ITMO Cancer Aviesan
 
 ### La recherche contre le cancer en France s’appuie les Plans Cancer successifs et dorénavant par la Stratégie Décennale
 
@@ -6468,17 +6468,17 @@ JAUNE PRIORITE PREVENTION
 
 ### psychiques. Il s’inscrit dans la feuille de route santé mentale et psychiatrie (2018) et repose principalement sur trois axes de travail :
 
-### ▪ Le renforcement des facteurs de protection et la promotion de la santé mentale positive via le développement
+- Le renforcement des facteurs de protection et la promotion de la santé mentale positive via le développement
 
 ### des compétences psychosociales chez les enfants et les jeunes. Les travaux conduits visent à identifier, évaluer et déployer des interventions probantes (évaluation et suivi du déploiement des programmes Unplugged et
 
 ### GBG en milieu scolaire ainsi que du programme de soutien aux familles et à la parentalité à l’échelle des communes ; élaboration en cours d’un référentiel sur le développement des compétences psychosociales notamment pour outiller les partenaires institutionnels) ;
 
-### ▪ La prévention du suicide avec l’évaluation du dispositif Vigilans qui consiste à assurer une veille et un suivi des
+- La prévention du suicide avec l’évaluation du dispositif Vigilans qui consiste à assurer une veille et un suivi des
 
 ### patients suicidants (prévention de la récidive) ainsi que le soutien aux opérateurs de la téléphonie santé dont le projet de numéro national de prévention du suicide porté par le CHU de Lille ;
 
-### ▪ L’information et la communication en direction du grand public (dispositifs de marketing social ; convention de
+- L’information et la communication en direction du grand public (dispositifs de marketing social ; convention de
 
 ### partenariat avec le Psycom pour mettre à disposition une information validée et de qualité sur la santé mentale et avec PSSM France pour le déploiement du programme de formation aux premiers secours en santé mentale.
 
@@ -7232,21 +7232,21 @@ tions œuvrent notamment au développement d’une offre de services en ligne à
 
 ### Dans le cadre de son programme national de prévention, la MSA contribue à la mise en œuvre des actions déclinant les priorités définies par les pouvoirs publics en :
 
-### • renforçant le rôle du médecin traitant et des équipes de soins primaires (vaccinations, dépistages organisés…),
+- renforçant le rôle du médecin traitant et des équipes de soins primaires (vaccinations, dépistages organisés…),
 
-### • développant des actions ciblées et adaptées aux besoins des assurés notamment vers les jeunes, les non-consommants de soins et de prévention et les publics les plus précaires,
+- développant des actions ciblées et adaptées aux besoins des assurés notamment vers les jeunes, les non-consommants de soins et de prévention et les publics les plus précaires,
 
-### • intégrant des stratégies de prévention innovantes et multi-canales dans son offre en s’appuyant fortement sur son guichet unique,
+- intégrant des stratégies de prévention innovantes et multi-canales dans son offre en s’appuyant fortement sur son guichet unique,
 
-### • prenant en compte les futurs contrats territoriaux de santé pilotés par les Agences Régionales de Santé (ARS) dans les projets d’actions d’initiative locale.
+- prenant en compte les futurs contrats territoriaux de santé pilotés par les Agences Régionales de Santé (ARS) dans les projets d’actions d’initiative locale.
 
 ### Le programme national de prévention, de la MSA est financé par le Fonds National de Prévention d’Education d’Information Sanitaire des Professions Agricoles (FNPEISA).
 
 ## Il est composé d’actions regroupées au sein trois grands chapitres :
 
-### • Les actions pilotées par l’État ou de nature conventionnelle. Elles regroupent notamment les campagnes de dépistages organisés des cancers (sein, colorectal, col de l’utérus), la campagne de vaccination contre la grippe, les actions de lutte contre les addictions liées aux substances psychoactives, le dispositif conventionnel de prévention bucco-dentaire des jeunes de 3, 9, 12, 15, 18, 21 et 24 ans (M’Tdents), l’examen bucco-dentaire de la femme enceinte, les rendez-vous prévention.
+- Les actions pilotées par l’État ou de nature conventionnelle. Elles regroupent notamment les campagnes de dépistages organisés des cancers (sein, colorectal, col de l’utérus), la campagne de vaccination contre la grippe, les actions de lutte contre les addictions liées aux substances psychoactives, le dispositif conventionnel de prévention bucco-dentaire des jeunes de 3, 9, 12, 15, 18, 21 et 24 ans (M’Tdents), l’examen bucco-dentaire de la femme enceinte, les rendez-vous prévention.
 
-### • Les actions institutionnelles d’accompagnement de la politique de santé publique. Elles répondent aux besoins spécifiques des populations agricoles et sont en adéquation avec les objectifs de santé publique. Elles comportent notamment :
+- Les actions institutionnelles d’accompagnement de la politique de santé publique. Elles répondent aux besoins spécifiques des populations agricoles et sont en adéquation avec les objectifs de santé publique. Elles comportent notamment :
 
 ### 1. le dispositif Instants santé composé d’un bilan pré-médical et d’une consultation de prévention avec un médecin généraliste qui prescrit des actions de prévention et d’éducation à la santé telles que le parcours nutrition santé, le bilan bucco-dentaire… Il est proposé aux adhérents âgés de 25 à 74 ans qui sont sous-consommants de soins et à tous les jeunes assurés agricoles de 16 à 24 ans,
 
@@ -7265,7 +7265,7 @@ tions œuvrent notamment au développement d’une offre de services en ligne à
 
 ### 6. le parcours de prévention santé / social pour les personnes en situation de précarité qui est une réponse opérationnelle à l’objectif national de réduction des inégalités sociales de santé.
 
-### • L’information des assurés et actions d’accompagnement. Ces actions œuvrent notamment au développement d’une
+- L’information des assurés et actions d’accompagnement. Ces actions œuvrent notamment au développement d’une
 
 ### offre de services en ligne à destination des assurés
 
@@ -7682,7 +7682,7 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 | ›››› |  | Actions Recherche |  |  |  |  |  |  |  |  |
 | ›››› MSS - Ministère des | DGS - Direction générale de la | 11. Actions internationales : EU- | PATHOLOGIES |  |  |  |  |  |  |  |
 | ›››› Solidarités et de la Santé | santé / Projet Na-tional à l'Antibio-résistance | JAMRAI | (TRANSMISSIBLES et NON-TRANSMISSIBLES) | ° | 52 997 € | ° | ° | ° | ° | P204 |
-| ›››› MSS - Ministère des | DGS - Direction générale de la | 12. Actions internationales : DAEI • Une contribution volontaire de 40 000 euros du MSS sur 2021 | PATHOLOGIES |  |  |  |  |  |  |  |
+| ›››› MSS - Ministère des | DGS - Direction générale de la | - 12. Actions internationales : DAEI<br>- Une contribution volontaire de 40 000 euros du MSS sur 2021 | PATHOLOGIES |  |  |  |  |  |  |  |
 | ›››› Solidarités et de la Santé | santé / Projet Na-tional à l'Antibio-résistance | pour l’OECD pour un projet por-tant sur les politiques de lutte contre l’antibiorésistance dans les EHPAD. | (TRANSMISSIBLES et NON-TRANSMISSIBLES) | ° | ° | 40 000 € | ° | ° | ° | P204 |
 | ›››› MSS - Ministère des | DGS / SP - Santé |  | PATHOLOGIES |  |  |  |  |  |  |  |
 | ›››› Solidarités et de la Santé | des populations et prévention de ma-ladies chroniques | Action [14-2] [Cancer] | (TRANSMISSIBLES et NON-TRANSMISSIBLES) | 39 830 000 € | 39 830 000 € | 40 520 000 € | 40 520 000 € | 40 517 959 € | 40 517 959 € | P204 |
@@ -9087,248 +9087,248 @@ Cette indisponibilité des données prospectives pour l’assurance maladie et l
 
 ## A
 
-### • AAPG : Appel à projet générique
+### AAPG : Appel à projet générique
 
-### • AAF : Association Addictions France (Anciennement : ANPAA, « Association nationale de prévention en
+- AAF : Association Addictions France (Anciennement : ANPAA, « Association nationale de prévention en
 
 ### alcoologie et addictologie »)
 
-### • AAP : Appel à projet
+### AAP : Appel à projet
 
-### • AAP ou APPR : Appel à projet de recherche
+### AAP ou APPR : Appel à projet de recherche
 
-### • AC : Administration centrale
+### AC : Administration centrale
 
-### • ACT : Appartements de Coordination Thérapeutique
+### ACT : Appartements de Coordination Thérapeutique
 
-### • Ad’AP : Agenda d’Accessibilité Programmée
+### Ad’AP : Agenda d’Accessibilité Programmée
 
-### • ADEME : Agence de la transition écologique
+### ADEME : Agence de la transition écologique
 
-### • AE : Autorisation d‘engagement
+### AE : Autorisation d‘engagement
 
-### • AFITF : Agence de financement des infrastructures de France
+### AFITF : Agence de financement des infrastructures de France
 
-### • AFN : Actions de formation nationale
+### AFN : Actions de formation nationale
 
-### • AMN : Association Médicale Mondiale
+### AMN : Association Médicale Mondiale
 
-### • ANMDA : Association nationale des maisons des adolescents
+### ANMDA : Association nationale des maisons des adolescents
 
-### • ANPAA : Association nationale de prévention en alcoologie et addictologie (Ancien nom de l’AAF : cf.
+- ANPAA : Association nationale de prévention en alcoologie et addictologie (Ancien nom de l’AAF : cf.
 
 ### AAF)
 
-### • AMR : Antimicrobial Resistance (abréviation et terminologie anglaises)
+- AMR : Antimicrobial Resistance (abréviation et terminologie anglaises)
 
-### • ANAH : Agence nationale de l’habitat
+### ANAH : Agence nationale de l’habitat
 
-### • ANDPC : Agence nationale du Développement Professionnel Continu
+- ANDPC : Agence nationale du Développement Professionnel Continu
 
-### • ANFH : Association nationale pour la formation permanente du personnel hospitalier
+- ANFH : Association nationale pour la formation permanente du personnel hospitalier
 
-### • ANIA : Association nationale des industries alimentaires
+### ANIA : Association nationale des industries alimentaires
 
-### • APA : Activité physique adaptée
+### APA : Activité physique adaptée
 
-### • APR : Association Prévention Routière
+### APR : Association Prévention Routière
 
-### • APS : Activité physique et sportive
+### APS : Activité physique et sportive
 
-### • APSF : Association des Pollinariums Sentinelles de France
+### APSF : Association des Pollinariums Sentinelles de France
 
-### • ARPP : Autorité de régulation professionnelle de la publicité
+- ARPP : Autorité de régulation professionnelle de la publicité
 
-### • ARS : Agences régionales en Santé
+### ARS : Agences régionales en Santé
 
-### • ASN : Autorité de sûreté nucléaire
+### ASN : Autorité de sûreté nucléaire
 
-### • AVC : Accident vasculaire cérébral
+### AVC : Accident vasculaire cérébral
 
 <!-- p. 327 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 327 sur 334 -->
 
 ## B
 
-### • BAAC : Bulletin d’analyse d’accidents corporels de la circulation
+- BAAC : Bulletin d’analyse d’accidents corporels de la circulation
 
-### • BETA.GOUV : Site Internet aidant les administrations publiques à construire des services numériques
+- BETA.GOUV : Site Internet aidant les administrations publiques à construire des services numériques
 
 ### utiles, simples, faciles à utiliser et répondant aux besoins des usagers.
 
-### • BSST : Bureau de la Santé et de la Sécurité au Travail
+### BSST : Bureau de la Santé et de la Sécurité au Travail
 
 ## C
 
-### • CAMERUP : Coordination des associations et mouvements d’entraide reconnus d’utilité publique
+- CAMERUP : Coordination des associations et mouvements d’entraide reconnus d’utilité publique
 
-### • CAPTV : Centres antipoison et de toxicovigilance
+### CAPTV : Centres antipoison et de toxicovigilance
 
-### • CCMSA : Caisse centrale de la mutualité sociale agricole
+### CCMSA : Caisse centrale de la mutualité sociale agricole
 
-### • CE : Communauté européenne
+### CE : Communauté européenne
 
-### • CEMA : Chef d’état-major des armées
+### CEMA : Chef d’état-major des armées
 
-### • CES : Centres d’examens de santé
+### CES : Centres d’examens de santé
 
-### • CEPIDC : Centre d'épidémiologie sur les causes médicales de Décès
+- CEPIDC : Centre d'épidémiologie sur les causes médicales de Décès
 
-### • CETAF : Centre Technique d’Appui et de Formation des Centres d’examens de santé de l’Assurance
+- CETAF : Centre Technique d’Appui et de Formation des Centres d’examens de santé de l’Assurance
 
 ### maladie
 
-### • CF : Confer / Se reporter à
+### CF : Confer / Se reporter à
 
-### • CFCV : Collectif féministe cotre le viol
+### CFCV : Collectif féministe cotre le viol
 
-### • CH : Centre hospitalier
+### CH : Centre hospitalier
 
-### • CHRU : Centre hospitalier régional universitaire
+### CHRU : Centre hospitalier régional universitaire
 
-### • CHU : Centre hospitalier universitaire
+### CHU : Centre hospitalier universitaire
 
-### • CIBU : Cellule d'Intervention Biologique d'Urgence
+### CIBU : Cellule d'Intervention Biologique d'Urgence
 
-### • CIM : Classification Internationale des Maladies
+### CIM : Classification Internationale des Maladies
 
-### • CIQUAL : Table de composition nutritionnelle des aliments
+### CIQUAL : Table de composition nutritionnelle des aliments
 
-### • CIRFA : Centre d’information et de recrutement des forces armées
+- CIRFA : Centre d’information et de recrutement des forces armées
 
-### • CIS : Comité interministériel pour la santé
+### CIS : Comité interministériel pour la santé
 
-### • CISR : Comité interministériel de la sécurité routière
+### CISR : Comité interministériel de la sécurité routière
 
-### • CLP : Classification, à l'étiquetage et à l'emballage (des substances et mélanges)
+- CLP : Classification, à l'étiquetage et à l'emballage (des substances et mélanges)
 
-### • CNAV : Caisse nationale d’assurance vieillesse des travailleurs salariés
+- CNAV : Caisse nationale d’assurance vieillesse des travailleurs salariés
 
-### • CPIAS : Centre d’appui pour la prévention des infections associés aux soins
+- CPIAS : Centre d’appui pour la prévention des infections associés aux soins
 
 <!-- p. 328 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 328 sur 334 -->
 
-### • CNCT : Comité national contre le tabagisme
+### CNCT : Comité national contre le tabagisme
 
-### • CNOSP : Comité national olympique et sportif français
+### CNOSP : Comité national olympique et sportif français
 
-### • COCOLUPA : Comité national de coordination de la lutte contre la précarité alimentaire
+- COCOLUPA : Comité national de coordination de la lutte contre la précarité alimentaire
 
-### • COG : Conventions d'Objectifs et de Gestion
+### COG : Conventions d'Objectifs et de Gestion
 
-### • CP : Crédits de paiement
+### CP : Crédits de paiement
 
-### • CPSF : Comité paralympique et sportif français
+### CPSF : Comité paralympique et sportif français
 
-### • CRATB : Centres régionaux en antibiothérapie
+### CRATB : Centres régionaux en antibiothérapie
 
-### • CRD : Conventions de recherche et développement
+### CRD : Conventions de recherche et développement
 
-### • CRPP : Centres de consultation régionaux en pathologies professionnelles
+- CRPP : Centres de consultation régionaux en pathologies professionnelles
 
-### • CRPPE : Centres de consultation en pathologies professionnelles et environnementales
+- CRPPE : Centres de consultation en pathologies professionnelles et environnementales
 
-### • CSAPA : Centre de Soin, d'Accompagnement et de Prévention en Addictologie
+- CSAPA : Centre de Soin, d'Accompagnement et de Prévention en Addictologie
 
-### • CSO : Centre Spécialisé Obésité
+### CSO : Centre Spécialisé Obésité
 
-### • CSP « - » : Catégories socioprofessionnelles moins favorisées
+- CSP « - » : Catégories socioprofessionnelles moins favorisées
 
-### • CSP : Catégories socioprofessionnelles
+### CSP : Catégories socioprofessionnelles
 
-### • CRS : Compagnies républicaines de sécurité
+### CRS : Compagnies républicaines de sécurité
 
-### • CU : Contraception d’urgence
+### CU : Contraception d’urgence
 
-### • CVEC : Contribution de Vie Étudiante et de Campus
+### CVEC : Contribution de Vie Étudiante et de Campus
 
 ## D
 
-### • DAC : Direction d’administration centrale
+### DAC : Direction d’administration centrale
 
-### • DCSMM : Directive cadre « Stratégie pour le milieu marin »
+### DCSMM : Directive cadre « Stratégie pour le milieu marin »
 
-### • DERU : Directive eaux résiduaires urbaines
+### DERU : Directive eaux résiduaires urbaines
 
-### • DITP : Direction interministérielle de la transformation publique
+- DITP : Direction interministérielle de la transformation publique
 
-### • DOFP : Débat d’orientation des finances publiques
+### DOFP : Débat d’orientation des finances publiques
 
-### • DPC : Développement professionnel continu
+### DPC : Développement professionnel continu
 
 ## E
 
-### • EAT : Étude Alimentation Totale
+### EAT : Étude Alimentation Totale
 
-### • ECHA : Agence Européenne des produits chimiques
+### ECHA : Agence Européenne des produits chimiques
 
-### • EFSA : Agence européenne de Sécurité Alimentaire
+### EFSA : Agence européenne de Sécurité Alimentaire
 
-### • EICCF : Établissements d'information, de consultation ou de conseil familial
+- EICCF : Établissements d'information, de consultation ou de conseil familial
 
-### • EINCA : Étude individuelle nationale des consommations alimentaires
+- EINCA : Étude individuelle nationale des consommations alimentaires
 
-### • EMA : Équipes multidisciplinaires en antibiothérapie
+### EMA : Équipes multidisciplinaires en antibiothérapie
 
 <!-- p. 329 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 329 sur 334 -->
 
-### • EMPP : Équipes mobiles psychiatrie précarité
+### EMPP : Équipes mobiles psychiatrie précarité
 
-### • ENAP : École nationale d'administration pénitentiaire
+### ENAP : École nationale d'administration pénitentiaire
 
-### • EOH : Équipes opérationnelles d’hygiène
+### EOH : Équipes opérationnelles d’hygiène
 
-### • EPICOV : Épidémiologie et Conditions de vie sous le Covid-19
+### EPICOV : Épidémiologie et Conditions de vie sous le Covid-19
 
-### • ERS : Étudiants relais santé
+### ERS : Étudiants relais santé
 
-### • ESSMS : Établissements et services sociaux et médico-sociaux
+### ESSMS : Établissements et services sociaux et médico-sociaux
 
-### • ETP : Emploi temps plein
+### ETP : Emploi temps plein
 
-### • ETPT : Équivalent Temps Plein annuel Travaillé
+### ETPT : Équivalent Temps Plein annuel Travaillé
 
-### • ETSC : Conseil Européen de la Sécurité des Transports
+### ETSC : Conseil Européen de la Sécurité des Transports
 
-### • EU-JAMRAI : European Union Joint Action on Antimicrobial Resistance & Healthcare-Associated Infections
+- EU-JAMRAI : European Union Joint Action on Antimicrobial Resistance & Healthcare-Associated Infections
 
-### • EX : Exécuté
+### EX : Exécuté
 
 ## F
 
-### • FAS : Fonds d’actions sociales
+### FAS : Fonds d’actions sociales
 
-### • FDRO : Feuille de route
+### FDRO : Feuille de route
 
-### • FDRO : Formation développement et recherche en ophtalmologie
+### FDRO : Formation développement et recherche en ophtalmologie
 
-### • FLCA : Fonds de lutte contre les addictions
+### FLCA : Fonds de lutte contre les addictions
 
-### • FLCT : Fonds de lutte contre le tabac
+### FLCT : Fonds de lutte contre le tabac
 
-### • FMESPP : Fonds d'investissement pour la modernisation des structures sanitaires et médico-sociales
+- FMESPP : Fonds d'investissement pour la modernisation des structures sanitaires et médico-sociales
 
-### • FMIS : Fonds pour la modernisation et l’investissement en santé
+- FMIS : Fonds pour la modernisation et l’investissement en santé
 
-### • FNADEPA : Fédération nationale des associations de directeurs d’établissements et services pour
+- FNADEPA : Fédération nationale des associations de directeurs d’établissements et services pour
 
 ### personnes âgées
 
-### • FNAP : Fonds national des aides à la pierre
+### FNAP : Fonds national des aides à la pierre
 
-### • FNES : Fédération nationale d’éducation et de promotion de la santé
+- FNES : Fédération nationale d’éducation et de promotion de la santé
 
-### • FNPEIS : Fonds national de prévention, d'éducation et d'information sanitaire
+- FNPEIS : Fonds national de prévention, d'éducation et d'information sanitaire
 
 ## G
 
-### • GISCOP : Groupement d’intérêt scientifique sur les cancers d’origine professionnelle
+- GISCOP : Groupement d’intérêt scientifique sur les cancers d’origine professionnelle
 
-### • GT : Groupe de travail
+### GT : Groupe de travail
 
-### • GRATH : Groupe de Réflexion et Réseau pour l'Accueil Temporaire des Personnes en situation de
+- GRATH : Groupe de Réflexion et Réseau pour l'Accueil Temporaire des Personnes en situation de
 
 ### Handicap
 
@@ -9337,280 +9337,280 @@ Cette indisponibilité des données prospectives pour l’assurance maladie et l
 
 ## H
 
-### • HCSP : Haut conseil de la santé publique
+### HCSP : Haut conseil de la santé publique
 
-### • HIA : Hôpital d’instruction des armées
+### HIA : Hôpital d’instruction des armées
 
-### • HPV : Papilloma Virus Humain
+### HPV : Papilloma Virus Humain
 
 ## I
 
-### • ICPE : Installations classées pour la protection de l’environnement
+- ICPE : Installations classées pour la protection de l’environnement
 
-### • IFAQ : Incitation financière à l’amélioration de la qualité
+### IFAQ : Incitation financière à l’amélioration de la qualité
 
-### • IRD : Institut de recherche pour le développement
+### IRD : Institut de recherche pour le développement
 
-### • ISP : Institut thématique santé publique ou Institut de Santé Publique
+- ISP : Institut thématique santé publique ou Institut de Santé Publique
 
-### • ITMO CANCER : Institut Thématique Multi-Organisme Cancer
+### ITMO CANCER : Institut Thématique Multi-Organisme Cancer
 
-### • IVG : Interruption volontaire de grossesse
+### IVG : Interruption volontaire de grossesse
 
 ## J
 
-### • JAF : Juge des affaires familiales
+### JAF : Juge des affaires familiales
 
-### • JA : Joint Action
+### JA : Joint Action
 
 ## L
 
-### • LAV : Lutte antivectorielle
+### LAV : Lutte antivectorielle
 
-### • LAM : Établissements avec « Lits d'Accueil Médicalisés »
+### LAM : Établissements avec « Lits d'Accueil Médicalisés »
 
-### • LGBT : Lesbiennes, gays, bisexuels et transgenres.
+- LGBT : Lesbiennes, gays, bisexuels et transgenres.
 
-### • LGBT+ : Lesbiennes, gays, bisexuels et transgenres (avec « + » afin d’inclure : Identité de genre,
+- LGBT+ : Lesbiennes, gays, bisexuels et transgenres (avec « + » afin d’inclure : Identité de genre,
 
 ### caractéristiques sexuelle, asexualité, pansexualité ou bispiritualité)
 
-### • LHSS : Établissements de type « Lits halte soins santé »
+### LHSS : Établissements de type « Lits halte soins santé »
 
-### • LFI : Lois de finances initiales
+### LFI : Lois de finances initiales
 
-### • LOM : Loi n° 2019-1428 du 24 décembre 2019 d'orientation des mobilités
+- LOM : Loi n° 2019-1428 du 24 décembre 2019 d'orientation des mobilités
 
 ## M
 
-### • MICAF : Mission interministérielle de coordination anti-fraude
+- MICAF : Mission interministérielle de coordination anti-fraude
 
-### • MICI : Maladies inflammatoires chroniques de l'intestin
+### MICI : Maladies inflammatoires chroniques de l'intestin
 
-### • MIES : Missions interministérielles « enseignement scolaire »
+- MIES : Missions interministérielles « enseignement scolaire »
 
-### • MIRES : Missions interministérielles de « recherche et de l’enseignement supérieur »
+- MIRES : Missions interministérielles de « recherche et de l’enseignement supérieur »
 
 <!-- p. 331 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 331 sur 334 -->
 
-### • MFPF : Mouvement français pour le planning familial
+### MFPF : Mouvement français pour le planning familial
 
-### • MND : Maladie neurodégénérative
+### MND : Maladie neurodégénérative
 
-### • MOBCO : Mobilisation des connaissances
+### MOBCO : Mobilisation des connaissances
 
-### • MSJVA : Mission « sport, jeunesse et vie associative »
+### MSJVA : Mission « sport, jeunesse et vie associative »
 
-### • MSS : Maisons sport-santé
+### MSS : Maisons sport-santé
 
-### • MST : Maladie sexuellement transmissible
+### MST : Maladie sexuellement transmissible
 
 ## N
 
-### • NA : Non-approprié
+### NA : Non-approprié
 
-### • NACRE : Réseau national alimentation cancer recherche
+### NACRE : Réseau national alimentation cancer recherche
 
-### • NATINF : Le NATINF désigne une nature d’infraction : La nature d’infraction est un code numérique qui
+- NATINF : Le NATINF désigne une nature d’infraction : La nature d’infraction est un code numérique qui
 
 ### permet de classifier les infractions de la route. Chaque infraction détient sa propre définition et sa propre identité numérologique. Le mot se compose du préfixe « NAT » pour nature et du suffixe « INF » pour infraction
 
-### • NC : Non concerné
+### NC : Non concerné
 
-### • ND : Non-déterminé ou Non-défini
+### ND : Non-déterminé ou Non-défini
 
-### • NR : Non-renseigné
+### NR : Non-renseigné
 
-### • NRBC : Menaces ou protections « Nucléaire, radiologique, biologique et chimique »
+- NRBC : Menaces ou protections « Nucléaire, radiologique, biologique et chimique »
 
-### • NSP : Ne se prononce pas
+### NSP : Ne se prononce pas
 
-### • N° : Numéro
+### N° : Numéro
 
 ## O
 
-### • OFB : Office français de la biodiversité
+### OFB : Office français de la biodiversité
 
-### • OGM : Organisme génétiquement modifié
+### OGM : Organisme génétiquement modifié
 
-### • OMS : Organisation mondiale de la santé
+### OMS : Organisation mondiale de la santé
 
-### • OP ou OPE : Opérateur
+### OP ou OPE : Opérateur
 
-### • OQALI : Observatoire de la Qualité de l’Alimentation
+### OQALI : Observatoire de la Qualité de l’Alimentation
 
-### • OQEI : Observatoire de la Qualité des Environnements Intérieurs
+- OQEI : Observatoire de la Qualité des Environnements Intérieurs
 
-### • OQAI : Observatoire de la Qualité de l’Air Intérieur
+### OQAI : Observatoire de la Qualité de l’Air Intérieur
 
 ## P
 
-### • P : Programme
+### P : Programme
 
 <!-- p. 332 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 332 sur 334 -->
 
-### • PAIA : Plan d’action interministériel amiante
+### PAIA : Plan d’action interministériel amiante
 
-### • PASS : Permanences d’accès aux soins
+### PASS : Permanences d’accès aux soins
 
-### • PAT : Projets alimentaires territoriaux
+### PAT : Projets alimentaires territoriaux
 
-### • PCPSO : Prise en charge des personnes en situation d’obésité (2019-2022)
+- PCPSO : Prise en charge des personnes en situation d’obésité (2019-2022)
 
-### • PDASR : Plans départementaux d’actions de sécurité routière
+### PDASR : Plans départementaux d’actions de sécurité routière
 
-### • PDLHI : Pôles départementaux de lutte contre l’habitat indigne
+- PDLHI : Pôles départementaux de lutte contre l’habitat indigne
 
-### • PE : Perturbateur endocrinien
+### PE : Perturbateur endocrinien
 
-### • PEMS : Parcours emploi mobilité sport
+### PEMS : Parcours emploi mobilité sport
 
-### • PFAD : Policiers formateurs antidrogues
+### PFAD : Policiers formateurs antidrogues
 
-### • PJJ : Protection Judiciaire de la Jeunesse
+### PJJ : Protection Judiciaire de la Jeunesse
 
-### • PLF : Projet de Lois de Finance
+### PLF : Projet de Lois de Finance
 
-### • PLFSS : Projet de loi de financement de la sécurité sociale
+### PLFSS : Projet de loi de financement de la sécurité sociale
 
-### • PMI : Protection maternelle et infantile
+### PMI : Protection maternelle et infantile
 
-### • PMR : Personnes à mobilité réduite
+### PMR : Personnes à mobilité réduite
 
-### • PNA : Programme national pour l’alimentation
+### PNA : Programme national pour l’alimentation
 
-### • PNLT : Programme national de lutte contre le tabac (2018-2022)
+- PNLT : Programme national de lutte contre le tabac (2018-2022)
 
-### • PNMCA : Plan national de mobilisation contre les addictions
+### PNMCA : Plan national de mobilisation contre les addictions
 
-### • PNME : Plan national micropolluants de l'eau
+### PNME : Plan national micropolluants de l'eau
 
-### • PNNS : Programme national nutrition santé
+### PNNS : Programme national nutrition santé
 
-### • PNR EST : Programme National de Recherche en Environnement-Santé-Travail
+- PNR EST : Programme National de Recherche en Environnement-Santé-Travail
 
-### • PNSE : Plan National Santé Environnement
+### PNSE : Plan National Santé Environnement
 
-### • PNSP : Programme national nutrition santé 2019-2023, suivi de façon interministérielle par la DGS/MSS
+- PNSP : Programme national nutrition santé 2019-2023, suivi de façon interministérielle par la DGS/MSS
 
-### • PPR : Programme prioritaire de recherche
+### PPR : Programme prioritaire de recherche
 
-### • PPRT : Plans de prévention des risques technologiques
+### PPRT : Plans de prévention des risques technologiques
 
-### • PPSMJ : Personnes placées sous main de justice
+### PPSMJ : Personnes placées sous main de justice
 
-### • PRSE : Plan Régional Santé Environnement
+### PRSE : Plan Régional Santé Environnement
 
-### • PSSM : Premiers secours en santé mentale
+### PSSM : Premiers secours en santé mentale
 
-### • PST : Plan national santé au travail
+### PST : Plan national santé au travail
 
 ## Q
 
-### • QAI : Qualité de l’Air Intérieur
+### QAI : Qualité de l’Air Intérieur
 
-### • QEI : Qualité des Environnement Intérieurs
+### QEI : Qualité des Environnement Intérieurs
 
-### • QPV : Quartiers prioritaires de la ville
+### QPV : Quartiers prioritaires de la ville
 
 <!-- p. 333 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 333 sur 334 -->
 
-### • QVT : Qualité de vie au travail
+### QVT : Qualité de vie au travail
 
 ## R
 
-### • REACH : Règlements européens « EnRegistrement, Evaluation et Autorisation des produits Chimiques »
+- REACH : Règlements européens « EnRegistrement, Evaluation et Autorisation des produits Chimiques »
 
-### • REP : Réseau d’éducation prioritaire
+### REP : Réseau d’éducation prioritaire
 
-### • RFVAA : Réseau Francophone Ville amies des aînées
+### RFVAA : Réseau Francophone Ville amies des aînées
 
-### • RH : Ressources humaines
+### RH : Ressources humaines
 
-### • RHI : Résorption de l’habitat insalubre
+### RHI : Résorption de l’habitat insalubre
 
-### • RIEP : Régie Industrielle des Établissements Pénitentiaires
+### RIEP : Régie Industrielle des Établissements Pénitentiaires
 
-### • RNBP : Reconquête de la biodiversité, de la nature et des paysages
+- RNBP : Reconquête de la biodiversité, de la nature et des paysages
 
-### • RNSA : Réseau national de surveillance aérobiologique
+### RNSA : Réseau national de surveillance aérobiologique
 
-### • RPE : Règles pénitentiaires européennes
+### RPE : Règles pénitentiaires européennes
 
-### • RSI : Régime social des indépendants
+### RSI : Régime social des indépendants
 
 ## S
 
-### • SAPRIS : Santé, pratiques, relations et inégalités sociales en population générale pendant la crise COVID-19
+- SAPRIS : Santé, pratiques, relations et inégalités sociales en population générale pendant la crise COVID-19
 
-### • SAAD : Services d’aide et d’accompagnement à domicile
+### SAAD : Services d’aide et d’accompagnement à domicile
 
-### • SARS-CoV-2 : Severe acute respiratory syndrome coronavirus 2 (soit coronavirus 2 du syndrome
+- SARS-CoV-2 : Severe acute respiratory syndrome coronavirus 2 (soit coronavirus 2 du syndrome
 
 ### respiratoire aigu sévère)
 
-### • SCL : Service commun des laboratoires
+### SCL : Service commun des laboratoires
 
-### • SDAGE : Schéma directeur d'aménagement et de gestion des eaux
+- SDAGE : Schéma directeur d'aménagement et de gestion des eaux
 
-### • SGAE : Secrétariat général des affaires européennes (auprès du Premier Ministre)
+- SGAE : Secrétariat général des affaires européennes (auprès du Premier Ministre)
 
-### • SGH : Système général harmonisé de classification et d’étiquetage des produits chimiques
+- SGH : Système général harmonisé de classification et d’étiquetage des produits chimiques
 
-### • SIUMPPS : Services interuniversitaires de Médecine Préventive et de Promotion de la Santé
+- SIUMPPS : Services interuniversitaires de Médecine Préventive et de Promotion de la Santé
 
-### • SNPE : Stratégie nationale sur les perturbateurs endocriniens
+- SNPE : Stratégie nationale sur les perturbateurs endocriniens
 
-### • SNPS : Service national de police scientifique
+### SNPS : Service national de police scientifique
 
-### • SNSS : Stratégie nationale sport santé
+### SNSS : Stratégie nationale sport santé
 
-### • SSA : Service de santé des armées
+### SSA : Service de santé des armées
 
-### • SSIAD : Services de soins infirmiers à domicile
+### SSIAD : Services de soins infirmiers à domicile
 
-### • SSR : Soins de suite et de réadaptation
+### SSR : Soins de suite et de réadaptation
 
-### • SRMP : Section Maîtrise des Risques Professionnels
+### SRMP : Section Maîtrise des Risques Professionnels
 
-### • SRU (Loi) : Loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains
+- SRU (Loi) : Loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains
 
 <!-- p. 334 -->
 <!-- pied-page: PLF 2022 : Prévention en santé − page 334 sur 334 -->
 
-### • SST : Santé et sécurité au travail
+### SST : Santé et sécurité au travail
 
-### • SSU : Services de santé universitaires
+### SSU : Services de santé universitaires
 
-### • SUMPPS : Services universitaires de Médecine Préventive et de Promotion de la Santé
+- SUMPPS : Services universitaires de Médecine Préventive et de Promotion de la Santé
 
 ## T
 
-### • THIRORI : Traitement de l’Habitat Insalubre, Remédiable ou dangereux, et des Opérations de
+- THIRORI : Traitement de l’Habitat Insalubre, Remédiable ou dangereux, et des Opérations de
 
 ### Restructuration Immobilière
 
-### • TROD : Tests rapides d’orientation diagnostique
+### TROD : Tests rapides d’orientation diagnostique
 
 ## U
 
-### • UE : Union européenne
+### UE : Union européenne
 
-### • UHSA : Unités hospitalières spécialement aménagées (accueillant des personnes détenues atteintes de
+- UHSA : Unités hospitalières spécialement aménagées (accueillant des personnes détenues atteintes de
 
 ### troubles mentaux
 
-### • UMS : Unité mixte de service (Entité administrative créée par la signature d'un contrat d'association entre
+- UMS : Unité mixte de service (Entité administrative créée par la signature d'un contrat d'association entre
 
 ### un établissement d'enseignement supérieur et un organisme de recherche)
 
 ## V
 
-### • VAA : Ville amie des aînées
+### VAA : Ville amie des aînées
 
-### • VIH : Virus de l'immunodéficience humaine
+### VIH : Virus de l'immunodéficience humaine
 
-### • VHC : Virus de l'hépatite C
+### VHC : Virus de l'hépatite C

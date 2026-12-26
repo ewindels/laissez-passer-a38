@@ -1430,9 +1430,7 @@ Les crédits de paiement (CP) consommés en 2010 ont été destinés, pour 85 % 
 
 - les subventions et autres actions de soutiens aux syndicats agricoles : 18,9 M€ ;
 
-- les dotations aux associations départementales pour l’aménagement des structures des exploitations agricoles
-
-(ADASEA) : 14,7 M€ ;
+- les dotations aux associations départementales pour l’aménagement des structures des exploitations agricoles (ADASEA) : 14,7 M€ ;
 
 - une partie des aides à la pêche et à l’aquaculture. Plusieurs dispositifs mis en œuvre par le MAAPRAT sont pluriannuels et génèrent le plus souvent des besoins de CP sur une période allant de 2 à 5 ans (les charges de bonification se caractérisent cependant par des échéanciers de paiement beaucoup plus étalés, pouvant aller jusqu’à 15 années pour les engagements les plus anciens). Le solde des engagements non couverts par des paiements au 31 décembre 2010 (cellule 8) concernent notamment, pour un montant total de 1 873,4 M€, les dispositifs suivants :
 
@@ -1554,9 +1552,7 @@ Les crédits réellement exécutés s’élèvent à 1 300 000 € en AE et 1 52
 
 Ces crédits correspondent au versement des aides de minimis destinées à compenser l’application d’un stabilisateur sur les aides de programme d’options spécifiques à l’éloignement et à l’insularité (POSEI) 2009 :
 
-- 1 300 000 € en AE=CP pour l’Agence de services et de paiement (ASP) au titre des aides d’État à montant limité
-
-(AML), financées à partir des crédits mis en place dans le cadre du comité interministériel de l'Outre-mer (CIOM).
+- 1 300 000 € en AE=CP pour l’Agence de services et de paiement (ASP) au titre des aides d’État à montant limité (AML), financées à partir des crédits mis en place dans le cadre du comité interministériel de l'Outre-mer (CIOM).
 
 Par ailleurs, des crédits ont été versés pour le paiement de restes à payer :
 
@@ -2259,9 +2255,7 @@ Ces crédits financent le soutien apporté à certaines catégories d'opération
 
 Les crédits ont été exécutés de la manière suivante :
 
-- 4 409 975 € en AE et 4 709 975 € en CP versés à l’ASP pour les SAFER de métropole, - 210 000 € en AE=CP versés à l’ODARC pour la SAFER de Corse, - 370 000 € en AE=CP au titre des opérations foncières (achats de terre, rétrocessions de terres, opérations de développement rural) réalisées par l'Agence de développement rural et d'aménagement foncier (ADRAF) de Nouvelle Calédonie, - 197 100 € en AE=CP versés aux TPG pour financer les SAFER de Martinique (9 100 € en AE=CP), de Guadeloupe
-
-(60 000 € en AE=CP) et de La Réunion (128 000 € en AE=CP), - 8 000 € en AE=CP pour le financement de l’opération de « mise en valeur des terres incultes » à La Réunion (étude parcellaire), - 180 600 € AE et CP au titre des réserves parlementaires.
+- 4 409 975 € en AE et 4 709 975 € en CP versés à l’ASP pour les SAFER de métropole, - 210 000 € en AE=CP versés à l’ODARC pour la SAFER de Corse, - 370 000 € en AE=CP au titre des opérations foncières (achats de terre, rétrocessions de terres, opérations de développement rural) réalisées par l'Agence de développement rural et d'aménagement foncier (ADRAF) de Nouvelle Calédonie, - 197 100 € en AE=CP versés aux TPG pour financer les SAFER de Martinique (9 100 € en AE=CP), de Guadeloupe (60 000 € en AE=CP) et de La Réunion (128 000 € en AE=CP), - 8 000 € en AE=CP pour le financement de l’opération de « mise en valeur des terres incultes » à La Réunion (étude parcellaire), - 180 600 € AE et CP au titre des réserves parlementaires.
 
 Suivant la nature des dépenses engagées en 2010, les crédits relatifs à l’appui aux SAFER sont également imputés en catégorie « dépenses de fonctionnement » ou « transferts aux collectivités territoriales ».
 
@@ -2290,9 +2284,7 @@ Ces crédits permettent au MAAPRAT de compenser les moindres recettes perçues p
 
 Au titre des mesures d’exonérations de charges sociales la CCMSA a perçu :
 
-- 476 160 000 € en AE=CP au titre des taux réduits pour l'emploi de travailleurs occasionnels et demandeurs d’emploi (TO-DE) y compris l’extension à 119 jours de la durée d'exonération, - 13 620 000 € en AE=CP pour les contrats vendanges, - 6 790 000 € en AE=CP au titre des taux réduits pour l'emploi de travailleurs occasionnels et demandeurs d’emploi
-
-(TO-DE)et leur extension aux entreprises de travaux agricoles ruraux et forestiers, - 6 740 000 € en AE=CP pour la transformation de CDD en CDI par les groupements de main d'œuvre agricole, - 2 100 000 € en AE=CP au titre de l’embauche de jeunes de moins de 26 ans, - 1 240 000 € en AE=CP pour l’embauche de salariés sous CDI par les groupements de main d'œuvre agricole.
+- 476 160 000 € en AE=CP au titre des taux réduits pour l'emploi de travailleurs occasionnels et demandeurs d’emploi (TO-DE) y compris l’extension à 119 jours de la durée d'exonération, - 13 620 000 € en AE=CP pour les contrats vendanges, - 6 790 000 € en AE=CP au titre des taux réduits pour l'emploi de travailleurs occasionnels et demandeurs d’emploi (TO-DE)et leur extension aux entreprises de travaux agricoles ruraux et forestiers, - 6 740 000 € en AE=CP pour la transformation de CDD en CDI par les groupements de main d'œuvre agricole, - 2 100 000 € en AE=CP au titre de l’embauche de jeunes de moins de 26 ans, - 1 240 000 € en AE=CP pour l’embauche de salariés sous CDI par les groupements de main d'œuvre agricole.
 
 - 150 000 € en AE=CP au titre de la prise charge des cotisations patronales du Plan de soutien exceptionnel à l’agriculture (PSEA).
 
@@ -6282,9 +6274,7 @@ LFI : 9 903 648 € en AE=CP Détection et surveillance des risques sanitaires e
 
 - à la surveillance du territoire : cette surveillance permet notamment aux producteurs de mener une lutte préventive raisonnée ainsi qu’une lutte collective curative efficace ;
 
-- à la surveillance renforcée des végétaux, notamment au titre de la recherche d'organismes génétiquement modifiés
-
-(OGM) dans les semences à l'importation.
+- à la surveillance renforcée des végétaux, notamment au titre de la recherche d'organismes génétiquement modifiés (OGM) dans les semences à l'importation.
 
 <!-- p. 186 -->
 <!-- entete-page: 186 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
@@ -6845,9 +6835,7 @@ Subvention de l’Agence nationale chargée de la sécurité sanitaire de l’al
 
 Cette subvention intègre les crédits correspondant au fonctionnement du laboratoire de Lyon et à la masse salariale des laboratoires de Lyon et de Rungis, pour un montant global de 1 020 000 €. L’écart avec la LFI correspond :
 
-- à l’application, au moment de la programmation initiale des crédits, de la mise en réserve de précaution
-
-(- 1 190 313 € en AE=CP) - au versement complémentaire de 500 000 € en AE=CP au titre du transfert du laboratoire national vétérinaire de
+- à l’application, au moment de la programmation initiale des crédits, de la mise en réserve de précaution (- 1 190 313 € en AE=CP) - au versement complémentaire de 500 000 € en AE=CP au titre du transfert du laboratoire national vétérinaire de
 
 Rungis à l’ANSES. Situé sur le marché d'intérêt national de Rungis, il s'agit d'un laboratoire d'analyses chimiques et microbiologiques dans le domaine de l'agroalimentaire. Les éléments de présentation et de justification de la subvention pour charges de service public figurent dans la partie « Opérateurs » du présent rapport annuel de performances. Retrait d’engagement sur AE antérieures à 2010 : AE : - 780 154 €
 
@@ -6868,9 +6856,7 @@ LFI : 0 € en AE=CP Maintien de la fiabilité des réseaux de laboratoires d’
 
 Les dépenses correspondent au soutien apporté aux laboratoires nationaux de référence suivants :
 
-- Ecole nationale vétérinaire de Nantes/Laboratoire d’étude des résidus et des contaminants dans les aliments
-
-(LABERCA) : analyses des substances anabolisantes, substances non autorisées et dioxines (843 000 € en AE=CP)
+- Ecole nationale vétérinaire de Nantes/Laboratoire d’étude des résidus et des contaminants dans les aliments (LABERCA) : analyses des substances anabolisantes, substances non autorisées et dioxines (843 000 € en AE=CP)
 
 - Institut de radioprotection et de sûreté nucléaire (IRSN) : LNR radionucléïdes (260 000 € en AE et 208 000 € en CP).
 

@@ -2857,9 +2857,7 @@ Les principaux organismes éligibles aux subventions de l'État sont les organis
 
 - la création d’un télé-service à destination des usagers qui leur permettra de créer et de renouveler leur demande directement par Internet. Le télé-service permettant le renouvellement en ligne est d’ores et déjà actif sur le territoire ;
 
-- la création d’un groupement d’intérêt public (GIP) financé par l’Etat et la Caisse de garantie du logement social
-
-(CGLLS) qui aura pour vocation de porter l’exploitation et la gestion du système national d’enregistrement et l’ensemble des actions d’accompagnement auprès des gestionnaires départementaux nécessaire à la tenue exhaustive du fichier de la demande de logement social ; la création de ce GIP est prévue par l’article 97 de la loi ALUR. Enfin, cette enveloppe permet également de subventionner les actions d’accompagnement de la politique de production de logements très sociaux telles que les actions de maîtrise d’œuvre urbaine et sociale (MOUS). Ces crédits financent l’ingénierie technique sociale et financière destinée à faciliter par exemple le plan de traitement des foyers de travailleurs migrants, les opérations de sédentarisation des gens du voyage.
+- la création d’un groupement d’intérêt public (GIP) financé par l’Etat et la Caisse de garantie du logement social (CGLLS) qui aura pour vocation de porter l’exploitation et la gestion du système national d’enregistrement et l’ensemble des actions d’accompagnement auprès des gestionnaires départementaux nécessaire à la tenue exhaustive du fichier de la demande de logement social ; la création de ce GIP est prévue par l’article 97 de la loi ALUR. Enfin, cette enveloppe permet également de subventionner les actions d’accompagnement de la politique de production de logements très sociaux telles que les actions de maîtrise d’œuvre urbaine et sociale (MOUS). Ces crédits financent l’ingénierie technique sociale et financière destinée à faciliter par exemple le plan de traitement des foyers de travailleurs migrants, les opérations de sédentarisation des gens du voyage.
 
 #### Accueil des gens du voyage : 5 M€ en AE et 11,4 M€ en CP
 

@@ -235,9 +235,11 @@ L’exonération d’impôt sur le revenu concerne le même champ que la mesure 
 <!-- p. 13 -->
 <!-- pied-page: 13 -->
 
-• Les heures supplémentaires telles que définies aux articles L.3121-28 à L.3121-39 du code du travail : heures de travail accomplies, à la demande de l'employeur, au-delà de la durée légale, heures de travail accomplies au-delà de la durée applicable à l’entreprise en application d’une convention ou d’un accord d’entreprise, etc. ; • lorsqu'est mis en place un dispositif d'aménagement du temps de travail sur une période de référence supérieure à la semaine, les heures supplémentaires décomptés à l’issue de cette période de référence (article L. 3121-41 du même code) ; • les heures supplémentaires incluses dans des conventions de forfait, et celles effectuées au-delà de ces forfaits, dans la limite de 1 607 heures pour les forfaits annuels (article L. 3123-56 du même code) ; • les heures complémentaires (articles L. 3123-17 et suivants du même code) ; • les heures supplémentaires effectuées par les salariés bénéficiant d’un temps réduit
-
-pour raisons personnelles (article L. 3123-2 du même code).
+- Les heures supplémentaires telles que définies aux articles L.3121-28 à L.3121-39 du code du travail : heures de travail accomplies, à la demande de l'employeur, au-delà de la durée légale, heures de travail accomplies au-delà de la durée applicable à l’entreprise en application d’une convention ou d’un accord d’entreprise, etc. ;
+- lorsqu'est mis en place un dispositif d'aménagement du temps de travail sur une période de référence supérieure à la semaine, les heures supplémentaires décomptés à l’issue de cette période de référence (article L. 3121-41 du même code) ;
+- les heures supplémentaires incluses dans des conventions de forfait, et celles effectuées au-delà de ces forfaits, dans la limite de 1 607 heures pour les forfaits annuels (article L. 3123-56 du même code) ;
+- les heures complémentaires (articles L. 3123-17 et suivants du même code) ;
+- les heures supplémentaires effectuées par les salariés bénéficiant d’un temps réduit pour raisons personnelles (article L. 3123-2 du même code).
 
 Elle porte également sur la majoration de rémunération liée à la renonciation, par le salarié au forfait en jours sur l’année, de jours de repos au-delà de 218 jours de travail sur l’année.
 
@@ -264,7 +266,7 @@ Cette mesure a vocation à renforcer la valeur travail, afin de stimuler l’act
 <!-- p. 14 -->
 <!-- pied-page: 14 -->
 
-## • Pour les actifs du secteur privé (données hors secteur agricole)
+- Pour les actifs du secteur privé (données hors secteur agricole)
 
 La part des salariés ayant effectué des heures supplémentaires ou complémentaires rémunérées varie fortement selon le niveau de revenus et la catégorie socio-professionnelle et elle est d’autant plus élevée que les salaires versés sont faibles. Par conséquent, cette mesure bénéficiera prioritairement aux salariés qui ont le plus recours aux heures supplémentaires, c’est-à-dire principalement ceux percevant une rémunération inférieure au salaire médian, et de manière prépondérante aux employés et ouvriers.
 
@@ -352,7 +354,7 @@ Estimation des gains pour différents niveaux de rémunération (secteur privé)
 
 Notes de lecture : le tableau présente les gains de la mesure d’exonération de cotisations salariales et d’impôt sur le revenu des rémunérations afférentes aux heures supplémentaires et complémentaires réalisés par un salarié relevant du secteur privé. Les gains fiscaux présentés sont calculés pour un célibataire n’ayant que des revenus d’activité pour source de revenus. Le gain d’impôt de 516 € au niveau de rémunération de 1,5 SMIC est lié à la prise en compte de l’effet de la décote à l’impôt sur le revenu. Source : calculs DSS et DG Trésor
 
-## • Pour les actifs du secteur public, au titre des seules exonérations sociales
+- Pour les actifs du secteur public, au titre des seules exonérations sociales
 
 Le taux de recours aux heures supplémentaires est sensiblement moins élevé dans la fonction publique que dans le secteur privé. Des différences sensibles existent pour les différentes composantes de la fonction publique considérées (fonction publique territoriale, hospitalière, d’État), mais également au sein de chacun de ses versants.
 

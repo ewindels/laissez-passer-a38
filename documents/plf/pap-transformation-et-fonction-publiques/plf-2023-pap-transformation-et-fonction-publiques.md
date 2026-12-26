@@ -2402,11 +2402,11 @@ L’action de la DGAFP couvre donc l’ensemble de la politique conduite en mati
 
 Les moyens financiers alloués portent, en effet, uniquement sur les trois actions interministérielles suivantes :
 
-· la formation des fonctionnaires ;
+- la formation des fonctionnaires ;
 
-· l’action sociale interministérielle ;
+- l’action sociale interministérielle ;
 
-· l’appui aux politiques de ressources humaines.
+- l’appui aux politiques de ressources humaines.
 
 La DGAFP conduit la modernisation du statut des fonctionnaires pour permettre aux agents et aux administrations d’exercer pleinement leurs missions. Elle accompagne les employeurs publics sur tous les champs de la politique RH et, en qualité de DRH de l’État, pilote les politiques de ressource humaines.
 
@@ -2420,11 +2420,11 @@ Les chantiers prioritaires de la DGAFP pour 2023 visent à poursuivre la transfo
 
 - les instances de dialogue social seront renouvelées à la suite des élections professionnelles qui se tiendront du 1er décembre au 8 décembre 2022. Ces élections tireront les conséquences de la loi de transformation de la fonction publique en rénovant les instances et leur mode de fonctionnement. Elles permettront également d’évaluer la généralisation du vote électronique notamment sur son coût et sur son éventuelle incidence en matière de participation électorale ;
 
-##### • la poursuite du développement de l’apprentissage permettra de renforcer l’insertion professionnelles des jeunes ;
+- la poursuite du développement de l’apprentissage permettra de renforcer l’insertion professionnelles des jeunes ;
 
 - la formation continue des agents publics constituera une priorité de la politique de ressources humaines des agents publics. Le développement de certaines formations thématiques telles que la formation aux enjeux de la transition énergétique sera renforcé ;
 
-##### • l’exercice de codification du statut général de la fonction publique mené sur le volet législatif se poursuivra afin d’intégrer l’ensemble des dispositions réglementaires ;
+- l’exercice de codification du statut général de la fonction publique mené sur le volet législatif se poursuivra afin d’intégrer l’ensemble des dispositions réglementaires ;
 
 - dans la continuité de la signature de l’accord unanime de janvier 2022, la protection sociale complémentaire fera l’objet de négociations ministérielles et la DGAFP organisera la mise en place d’un dispositif d’accompagnement et de suivi des ministères.
 

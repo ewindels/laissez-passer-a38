@@ -3810,8 +3810,6 @@ Les conducteurs contrôlés positifs aux stupéfiants dans les accidents mortels
 
 - à 27 % des conducteurs âgés de 18 à 24 ans, à 30 % des conducteurs âgés de 25 à 34 ans et à 22 % des conducteurs âgés de 35 à 44 ans.
 
-•
-
 Parmi les 25-34 ans, 21 % des conducteurs contrôlés dans les accidents mortels sont positifs. Cette proportion est de 18 % pour les 18-24 ans. Elle baisse fortement à partir de 45 ans (7 % pour les 45-64 ans).
 
 En 2022, dans les accidents mortels où l’information sur la nature des stupéfiants est connue, 84 % des conducteurs positifs aux stupéfiants le sont au cannabis (le cannabis seul concerne 2 conducteurs sur 3), 13 % sont positifs à 1 produit hors cannabis et 3 % sont positifs à plusieurs produits hors cannabis.

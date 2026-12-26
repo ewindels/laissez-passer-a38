@@ -29,8 +29,6 @@ errata: []
 
 ##### Mars 2024
 
-•
-
 <!-- p. 3 -->
 
 # Sommaire
@@ -123,13 +121,9 @@ de l’article L. 143-6 du code des juridictions financières qui permet à la C
 
 La présente enquête a été conduite par la deuxième chambre de la Cour des comptes. L’enquête a été notifiée en février 2023 à une quinzaine de parties prenantes, parmi lesquelles des administrations, des autorités indépendantes, ainsi qu’EDF. Des entretiens et des recueils de documents et de données ont été organisés avec ces entités. Des entretiens ont aussi été tenus avec des représentants professionnels des secteurs pétroliers, du gaz et d’électricité et des associations de consommateurs. Enfin, des comparaisons internationales ont été effectuées au niveau européen sur la base des travaux de l’ACER, des données d’Eurostat et de diverses autres sources, portant en particulier sur l’Allemagne, l’Espagne, l’Italie et le Royaume-Uni.
 
-⁂
-
 Le projet de rapport a été préparé, puis délibéré le 20 décembre 2023, par la deuxième chambre, présidée par Mme Podeur, présidente de chambre et composée de M. Albertini, président de section, et de Mme Darragon, conseillère-maître, MM. Guéroult et Dahan, conseillers maîtres, et Mme Roche, conseillère maître, ainsi que, en tant que rapporteurs, M. Richard, conseiller maître et M. de Mombynes, conseiller référendaire, et, en tant que contre-rapporteur, M. Dahan, conseiller maître.
 
 Il a été examiné le 16 janvier 2024 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général, Mme Podeur, M. Charpy, Mmes Camby et Démier, M. Bertucci, Mme Hamayon et M. Meddah, présidentes et présidents de chambre de la Cour, Mme Renet, MM. Strassel, Lejeune et Serre, présidente et présidents de chambre régionale des comptes, M. Gautier, procureur général, entendu en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -1705,8 +1699,6 @@ Sur ces différents aspects, la Cour formule les recommandations suivantes :
 
 \4. préserver les signaux prix sur les énergies fossiles en privilégiant les aides ciblées sur les consommateurs les plus vulnérables (ministère de la transition écologique et de la cohésion des territoires, ministère de l’économie, des finances et de la souveraineté industrielle et numérique, 2024).
 
-•
-
 <!-- p. 115 -->
 
 # Conclusion générale
@@ -2083,9 +2075,7 @@ L’encadrement prévoit des aides spécifiquement destinées à couvrir les sur
 
 De premiers assouplissements à cet encadrement temporaire ont été apportés le 21 juillet 2022 par la Commission :
 
-- plafond des aides limités (section 2.1) porté à 500 000 € par entreprise
-
-(62 000 € pour l’agriculture et 70 000 € pour la pêche)
+- plafond des aides limités (section 2.1) porté à 500 000 € par entreprise (62 000 € pour l’agriculture et 70 000 € pour la pêche)
 
 - le volet général des aides ciblées prévoit à partir de septembre 2022 que les volumes pris en compte pour le calcul des coûts admissibles ne dépassent pas 70% des volumes de la période équivalent 2021.
 
@@ -5025,9 +5015,7 @@ Mesure 2023 :
 
 - Décret n° 2022-1314 du 13 octobre 2022 pris en application de l’article 14 de la loi n°2022-1157 du 16 août 2022 de finances rectificative pour 2022
 
-- Article 113 de la loi n°2022-1726 du 30 décembre 2022 de finances pour 2023 - Décret n°2023-462 du 15 juin 2023 pris en application de l'article 113
-
-de la loi n°2022-1726 du 30 décembre 2022 de finances pour 2023
+- Article 113 de la loi n°2022-1726 du 30 décembre 2022 de finances pour 2023 - Décret n°2023-462 du 15 juin 2023 pris en application de l'article 113 de la loi n°2022-1726 du 30 décembre 2022 de finances pour 2023
 
 Fonds d’aide aux universités
 

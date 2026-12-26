@@ -560,7 +560,7 @@ Les prévisions de recettes pour 2026 s’appuient sur une légère hausse du pr
 
 - La fraction de TVA affectée à la sécurité sociale atteindrait, conformément au projet de loi de finances, 27,36 %. Le montant effectivement transféré sera toutefois ramené à un peu plus de 54,8 Md€ après la restitution au budget de l’État de 4,1 Md€ d’excédents de l’Unédic. La fraction tient compte du transfert au budget de l’État du gain attendu de la réforme des allègements généraux de cotisations patronales, estimé à 3,1 Md€ pour l’ensemble des administrations publiques par rapport aux paramètres 2024.
 
-### • Le tableau ci-après détaille la dynamique pluriannuelle, de l’ensemble des impôts et taxes entièrement ou partiellement affectés à la sécurité sociale.
+- Le tableau ci-après détaille la dynamique pluriannuelle, de l’ensemble des impôts et taxes entièrement ou partiellement affectés à la sécurité sociale.
 
 ### Le tableau en annexe 1 rappelle les principaux fondements juridiques de l’attribution et de la répartition des impôts et taxes entre organismes de protection sociale ainsi que leurs attributaires.
 

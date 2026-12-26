@@ -2094,11 +2094,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 380 106 500 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2990,7 +2986,7 @@ Le COP 2021-2023 a été élaboré et a été approuvé par le conseil d’admin
 
 - du rapport annuel d’activité : le rapport 2020 est présenté au premier conseil d’administration de l’année 2021.
 
-### • de la lettre d’objectifs du directeur.
+- de la lettre d’objectifs du directeur.
 
 - du comité stratégique : le comité stratégique annuel fixe les priorités d’action de l’agence pour l’année.
 
@@ -3844,11 +3840,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 14 924 328 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5972,11 +5964,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 544 533 335 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

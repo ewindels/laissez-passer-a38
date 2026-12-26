@@ -328,9 +328,7 @@ Ils se ventilent en :
 
 - des reprises sur liquidation de charges à payer pour rémunérations à rembourser, après des évaluations trop larges en début de mandat (2 011 471,69 € pour 2008 et 639 700,61 € pour 2009). Le niveau de remboursement des salaires a été calé depuis.
 
-- une reprise sur provision constatée en 2010 pour les travaux relatifs à la Grille du Coq, pour utilisation
-
-(784 087,14 €) et pour solde du montant provisionné et non utilisé (715 902,86 €).
+- une reprise sur provision constatée en 2010 pour les travaux relatifs à la Grille du Coq, pour utilisation (784 087,14 €) et pour solde du montant provisionné et non utilisé (715 902,86 €).
 
 <!-- p. 17 -->
 <!-- entete-page: PLR 2011 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 17 -->

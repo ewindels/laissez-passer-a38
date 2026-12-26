@@ -2420,8 +2420,6 @@ Le décret n° 2020-1667 du 22 décembre 2020 élargit le périmètre du service
 
 - Le texte dispose également que « le service sanitaire peut exceptionnellement inclure la participation encadrée à des actions de dépistage, […], et en garantissant aux étudiants un temps de formation théorique et pratique d’une durée équivalente et en favorisant l’interprofessionnalité et l’interdisciplinarité ́ de l’apprentissage théorique et pratique ».
 
-•
-
 <!-- p. 95 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 

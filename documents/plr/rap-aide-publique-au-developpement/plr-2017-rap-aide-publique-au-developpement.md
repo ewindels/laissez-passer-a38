@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2016 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2016 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1699,7 +1705,7 @@ Des transferts ont par ailleurs été effectués en cours de gestion, notamment 
 
 ### En dépit des contraintes propres à l'année 2017, le cap a été maintenu dans la mise en œuvre des objectifs du programme :
 
-### • Lutter contre la pauvreté, les inégalités et les vulnérabilités
+- Lutter contre la pauvreté, les inégalités et les vulnérabilités
 
 L'engagement de la France à lutter contre la pauvreté se traduit d'abord par une concentration des ressources en subventions vers 17 pays prioritaires définis en novembre 2016, tous inclus dans la liste des pays les moins avancés (16 pays africains et Haïti).
 
@@ -1720,7 +1726,7 @@ En 2017, le programme 209 a été au centre des efforts pour construire ce conti
 
 Il convient également de souligner le lancement en 2017 de la Facilité d'atténuation des vulnérabilités (FAV), mise en œuvre par l'AFD, également connue sous le nom de facilité « Paix et résilience » abondée par des ressources de la taxe sur les transactions financières (TTF) pour un montant de 100 M€. La FAV intervient dans des contextes de fragilité, suivant des circuits courts et flexibles, au plus près des populations, avec un objectif de prévention et de réduction des vulnérabilités. Elle est actuellement mobilisée sur quatre théâtres d'opération : le Sahel, le Lac Tchad, la Centrafrique et le pourtour de la crise syrienne et irakienne. Une partie des crédits de la TTF ayant été transférés en fin d’année, l’évaluation des projets lancés sur l’année sera réalisée en 2018 . Le CICID de février 2018 a décidé du doublement de cette facilité en 2020.
 
-### • Protéger la planète et mettre en œuvre les ODD
+### Protéger la planète et mettre en œuvre les ODD
 
 L'année 2016 a marqué le début de la mise en œuvre des objectifs de développement durable à la suite de l’adoption par la communauté internationale, pour la première fois, d’une feuille de route commune vers un monde délivré de l’extrême pauvreté et dont la croissance ne se fait pas au détriment de la planète. En 2017, les priorités du programme 209 se sont pleinement intégrées dans l'engagement pris dans le cadre du CICID du 30 novembre 2016 de mettre en œuvre les ODD et l'Accord de Paris sur le climat de manière déterminée et cohérente, tant sur le plan national qu’à travers sa politique de développement et de solidarité internationale.
 
@@ -1730,7 +1736,7 @@ Le « One Planet Summit », organisé à Paris le 12 décembre 2017 sous l'égid
 
 L'engagement du ministère de l'Europe et des Affaires étrangères en faveur de la santé (ODD3) a continué de s'illustrer par la contribution du Fonds de solidarité pour le développement (hors budget) aux fonds multilatéraux dans ce domaine, en particulier pour le Fonds mondial de lutte contre le sida, la tuberculose et le paludisme (FMSTP), et UNITAID. La France intervient également en faveur de l'égalité femmes-hommes, à travers la stratégie « genre et développement » pour la période 2013-2017, ainsi que l’inscription de l’égalité de genre comme axe transversal de sa politique de développement dans la loi du 7 juillet 2014. Une nouvelle stratégie pour la période 2018-2022 a été présentée le 8 mars 2018.
 
-### • Promouvoir les partenariats, la transparence et agir dans le multilatéralisme
+- Promouvoir les partenariats, la transparence et agir dans le multilatéralisme
 
 La France situe son engagement dans un cadre collectif, celui des enjeux globaux. La capacité à fédérer des acteurs et à agir dans un cadre multilatéral constitue en effet un levier important pour le développement durable.
 
@@ -2583,7 +2589,8 @@ Le rebasade de dépenses au profil atypique hors GIPA s'établit respectivement 
 
 La ligne « Autres » regroupe les autres facteurs explicatifs de variation de la masse salariale hors CAS et notamment :
 
-– la perte au change-prix des rémunérations des personnels expatriés enregistrée entre la période de préparation du PLF 2017 en 2016 et la fin de gestion 2017, ainsi que la perte au change des rémunérations des agents de droit local, soit un solde de 12,3 M€ pour le périmètre ministériel, dont 2,71 M€ pour le programme 209 ; – la variation des dépenses de la catégorie 23 (prestations sociales et allocations diverses), à hauteur de -0,05 M€ pour l’ensemble des programmes du périmètre ministériel et de -0,04 M€ au titre du programme 105.
+- la perte au change-prix des rémunérations des personnels expatriés enregistrée entre la période de préparation du PLF 2017 en 2016 et la fin de gestion 2017, ainsi que la perte au change des rémunérations des agents de droit local, soit un solde de 12,3 M€ pour le périmètre ministériel, dont 2,71 M€ pour le programme 209 ;
+- la variation des dépenses de la catégorie 23 (prestations sociales et allocations diverses), à hauteur de -0,05 M€ pour l’ensemble des programmes du périmètre ministériel et de -0,04 M€ au titre du programme 105.
 
 Par ailleurs, la moindre dépense découlant de la mise en oeuvre de l'indemnité dégressive, qui s'est substituée à l'indemnité exceptionnelle aux termes du décret n° 2015-492 du 29 avril 2015, s'élève à -1,61 M€ pour le ministère et -0,28 M€ pour le programme 209.
 
@@ -3093,16 +3100,18 @@ Le montant d’exécution s'élève à 17 279 671 € en AE=CP. Il est supérieu
 
 #### Détail de la consommation :
 
-– les crédits d'intervention alloués à Expertise France pour un montant de 3 129 521€, conformément au montant LFI, après application de la mise en réserve de 8 %;
+- les crédits d'intervention alloués à Expertise France pour un montant de 3 129 521€, conformément au montant LFI, après application de la mise en réserve de 8 %;
 
-– le financement des ETI par Expertise France (postes transférés en 2016 et inscrit en LFI 2017) : 7 898 921 € en AE=CP ;
+- le financement des ETI par Expertise France (postes transférés en 2016 et inscrit en LFI 2017) : 7 898 921 € en AE=CP ;
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-– le financement du transfert des ETI vers Expertise France en gestion (vague 2017 non encore intégrée à la LFI) :5 651 229 € : – transfert de la masse salariale : 5 162 183 € ; – transfert des coûts annexes : 489 046 €.
+- le financement du transfert des ETI vers Expertise France en gestion (vague 2017 non encore intégrée à la LFI) :5 651 229 € :
+- transfert de la masse salariale : 5 162 183 € ;
+- transfert des coûts annexes : 489 046 €.
 
-– le versement d'une subvention d'équilibre de 600 000 € en AE=CP.
+- le versement d'une subvention d'équilibre de 600 000 € en AE=CP.
 
 ### Canal France International
 
@@ -3203,7 +3212,9 @@ Les crédits versés au titre des dons-projets des ONG s'élèvent à 64 831 984
 
 L'exécution au titre des FSP/FSPI s'élève à 22 445 890 € en AE et 29 434 647 € en CP :
 
-– FSP Paris : 10 167 166 € en AE et 12 252 776 € en CP (dont 10 000 000 € au titre des engagements Muskoka sur la santé maternelle et infantile); – FSP Postes : 7 829 598 € en AE et 12 793 825 € en CP ; – FSPI : 4 449 126 € en AE et 4 388 046 € en CP.
+- FSP Paris : 10 167 166 € en AE et 12 252 776 € en CP (dont 10 000 000 € au titre des engagements Muskoka sur la santé maternelle et infantile);
+- FSP Postes : 7 829 598 € en AE et 12 793 825 € en CP ;
+- FSPI : 4 449 126 € en AE et 4 388 046 € en CP.
 
 ### Aide alimentaire
 
@@ -3267,7 +3278,11 @@ Au niveau de l'administration centrale, ces crédits ont permis de financer des 
 
 Dans ce contexte, plusieurs mouvements de fongibilité ont impacté, à la hausse, la programmation de cette ligne, ce qui explique le dépassement du montant LFI:
 
-– 1 270 000 € en AE et 1 620 000 € en CP au titre des projets AFPAK ; – 0,6 M€ en AE=CP pour la création de la Fondation « La France s'engage » et d'une plateforme informatique ; – 0,6 M€ en AE=CP en AE=CP de crédits de soutien aux ONG mis en œuvre par le MEAE ; – 0,2 M€ au titre du financement du projet « Afrique numérique » ; – 0,2 M€ pour l'évaluation des projets FSP dans le domaine de la sécurité et de développement.
+- 1 270 000 € en AE et 1 620 000 € en CP au titre des projets AFPAK ;
+- 0,6 M€ en AE=CP pour la création de la Fondation « La France s'engage » et d'une plateforme informatique ;
+- 0,6 M€ en AE=CP en AE=CP de crédits de soutien aux ONG mis en œuvre par le MEAE ;
+- 0,2 M€ au titre du financement du projet « Afrique numérique » ;
+- 0,2 M€ pour l'évaluation des projets FSP dans le domaine de la sécurité et de développement.
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
@@ -3695,7 +3710,10 @@ Autres contributions volontaires
 
 En cours de gestion, un certain nombre de redéploiements ont été décidés compte tenu de l'évolution des priorités politiques, qui intègrent cette rubrique budgétaire notamment :
 
-– 3 M€ alloués au Partenariat mondial pour l'éducation (PME) sur le programme 209 (8 M€ versés au total au PME en prenant en compte 5 M€ via le canal du FSD). Le PME réalise près de 50 % de ses activités dans des pays francophones. L'éducation des filles et la formation des enseignants comptent parmi ses priorités principales ; – 2 M€ en faveur d'Education Cannot Wait, un fonds hébergé par l'UNICEF et répondant aux défis de l'éducation en situation de crise. Pour répondre à l'impact de la crise syrienne sur le système éducatif libanais, notre contribution a été fléchée sur ce pays. Début 2018, le Liban préparait son plan d'action pour mettre en œuvre le financement  ECW ; – 1 M€ au Fonds des Nations unies pour la population (UNFPA) ; – 0,2 M€ au Club du Sahel (OCDE).
+- 3 M€ alloués au Partenariat mondial pour l'éducation (PME) sur le programme 209 (8 M€ versés au total au PME en prenant en compte 5 M€ via le canal du FSD). Le PME réalise près de 50 % de ses activités dans des pays francophones. L'éducation des filles et la formation des enseignants comptent parmi ses priorités principales ;
+- 2 M€ en faveur d'Education Cannot Wait, un fonds hébergé par l'UNICEF et répondant aux défis de l'éducation en situation de crise. Pour répondre à l'impact de la crise syrienne sur le système éducatif libanais, notre contribution a été fléchée sur ce pays. Début 2018, le Liban préparait son plan d'action pour mettre en œuvre le financement ECW ;
+- 1 M€ au Fonds des Nations unies pour la population (UNFPA) ;
+- 0,2 M€ au Club du Sahel (OCDE).
 
 ### Contributions à la Francophonie
 

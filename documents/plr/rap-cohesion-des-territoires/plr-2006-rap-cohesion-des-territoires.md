@@ -2063,9 +2063,7 @@ Le programme « Aide à l’accès au logement » regroupe les aides dites à la
 
 ## OBJECTIF 2 : Favoriser l’insertion par le logement des personnes en grande difficulté
 
-- INDICATEUR 2.1 : pourcentage d’assignations en justice conduisant à une décision d’expulsion - INDICATEUR 2.2 : pourcentage des ménages sortant des centres d’hébergement et de réinsertion sociale
-
-(CHRS) ayant accédé à un logement autonome
+- INDICATEUR 2.1 : pourcentage d’assignations en justice conduisant à une décision d’expulsion - INDICATEUR 2.2 : pourcentage des ménages sortant des centres d’hébergement et de réinsertion sociale (CHRS) ayant accédé à un logement autonome
 
 <!-- p. 81 -->
 <!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 109 Aide à l’accès au logement 81 -->

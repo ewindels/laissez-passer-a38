@@ -1385,9 +1385,7 @@ Cancer 56 434 117 € Ces crédits servent à la mise en œuvre de la dernière 
 
 - 6 455 000 € réservés aux autres actions du Plan national de lutte contre le cancer. Parmi ces crédits :
 
-- 3 165 000 € sont dédiés aux actions de lutte contre l’alcool et le tabac : ils servent à financer les sept principales associations de lutte contre le tabac (notamment celles les plus mobilisées pour l'adoption de dispositions efficaces de prévention du tabagisme, en particulier l’interdiction de fumer) et à soutenir les travaux de la conférence des parties à la convention-cadre internationale antitabac de l'OMS, au titre de la contribution de la France pour la période 2008-2009. Ces crédits permettent également de soutenir l'activité d'acteurs nationaux du champ de la prévention du risque alcool, dont les deux têtes de réseau des dispositifs de soins et de prévention spécialisés en alcoologie ainsi que trois associations ou mutuelles étudiantes intervenant sur la question de la consommation d’alcool chez les jeunes. 2008 sera l’année de la mise en œuvre de l’interdiction de fumer dans tous les lieux à usage collectif, y compris
-
-les lieux dits de convivialité (bars, restaurants, discothèques…). L’accompagnement au plan local de cette seconde phase, justifie des crédits complémentaires en régions.
+- 3 165 000 € sont dédiés aux actions de lutte contre l’alcool et le tabac : ils servent à financer les sept principales associations de lutte contre le tabac (notamment celles les plus mobilisées pour l'adoption de dispositions efficaces de prévention du tabagisme, en particulier l’interdiction de fumer) et à soutenir les travaux de la conférence des parties à la convention-cadre internationale antitabac de l'OMS, au titre de la contribution de la France pour la période 2008-2009. Ces crédits permettent également de soutenir l'activité d'acteurs nationaux du champ de la prévention du risque alcool, dont les deux têtes de réseau des dispositifs de soins et de prévention spécialisés en alcoologie ainsi que trois associations ou mutuelles étudiantes intervenant sur la question de la consommation d’alcool chez les jeunes. 2008 sera l’année de la mise en œuvre de l’interdiction de fumer dans tous les lieux à usage collectif, y compris les lieux dits de convivialité (bars, restaurants, discothèques…). L’accompagnement au plan local de cette seconde phase, justifie des crédits complémentaires en régions.
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
@@ -1408,9 +1406,7 @@ les lieux dits de convivialité (bars, restaurants, discothèques…). L’accom
 
 - 500 000 € pour l’administration centrale pour l’action sur les déterminants nutritionnels du cancer – autres que la consommation d’alcool – qui sont la consommation de fruits et légumes, la pratique d’une activité physique, et la réduction de l’obésité. 200 000 € financeront l’étude SUVIMAX (poursuite de l'analyse des déterminants nutrition - alimentation et activité physique - sur l'incidence des divers types de cancers et la mortalité par cancers d'une cohorte de plus de 10 000 personnes adultes suivies depuis 1995). 300 000 € seront consacrés à promouvoir, encourager et mutualiser les actions développées par les collectivités locales pour la prévention des cancers : développement d'expérimentations et de réseaux d’acteurs sur l’accessibilité et la consommation de fruits et légumes, l’accessibilité et la pratique d'une activité physique, la prévention, le dépistage du surpoids et de l'obésité.
 
-- 900 000 € pour le financement d’expérimentations de dépistage organisé du cancer du col de l’utérus, le
-
-remboursement depuis 2007 du vaccin contre le HPV (devant être complété par le dépistage par frottis vaginal des femmes). Il s’agit de permettre l’accès de 35% de femmes à ce dépistage.
+- 900 000 € pour le financement d’expérimentations de dépistage organisé du cancer du col de l’utérus, le remboursement depuis 2007 du vaccin contre le HPV (devant être complété par le dépistage par frottis vaginal des femmes). Il s’agit de permettre l’accès de 35% de femmes à ce dépistage.
 
 - 500 000 € sur la problématique des cancers professionnels :
 

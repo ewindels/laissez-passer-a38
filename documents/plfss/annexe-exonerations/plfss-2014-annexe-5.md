@@ -1985,7 +1985,7 @@ Les ZRR sont constituées de communes reconnues comme fragiles et bénéficiant 
 
 - Public visé : sont concernées par l’exonération les rémunérations versées à des salariés embauchés dans un établissement situé dans une ZRR ou une ZRU. Les salariés doivent être salariés au regard du droit du travail, sous CDI ou CDD d’au moins 12 mois.
 
-#### • Employeurs concernés :
+- Employeurs concernés :
 
 -- entreprises du secteur privé employant 50 salariés au plus (activités artisanales, industrielles,
 
@@ -2757,7 +2757,7 @@ Encourager l’emploi dans les territoires d’outre-mer par l’abaissement du 
 
 Description de l’avantage social
 
-#### • Pour la Guadeloupe, la Guyane, la Martinique, la Réunion, Saint-Barthélemy et Saint-Martin :
+- Pour la Guadeloupe, la Guyane, la Martinique, la Réunion, Saint-Barthélemy et Saint-Martin :
 
 1/ Pour les employeurs de onze salariés et plus et satisfaisant aux critères d’éligibilité fixés aux 2°, 3° ou 4° du II de l’article L. 752-3-2 CSS) : exonération totale des cotisations patronales de sécurité sociale, sauf ATMP, jusqu’à 1,4 Smic, puis exonération dégressive et s’annulant à 3,8 Smic ;
 
@@ -2810,7 +2810,7 @@ renforcée actuelle
 
 Smic
 
-#### • Régime particulier applicable à Saint-Pierre-et-Miquelon
+#### Régime particulier applicable à Saint-Pierre-et-Miquelon
 
 Pour Saint-Pierre-et-Miquelon, l’exonération consiste en une franchise de cotisations patronales de sécurité sociale hors AT-MP dont le niveau (de 1,3 à 1,5 smic) varie en fonction du secteur et de la taille de l’entreprise.
 

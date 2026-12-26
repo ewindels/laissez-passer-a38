@@ -33,8 +33,6 @@ errata: []
 
 #### Septembre 2024
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -59,8 +57,6 @@ errata: []
 - Chapitre II Résultats de l’enquête réalisée auprès des propriétaires de « logements Pinel » — p. 27
 - Chapitre III Résultats de l’enquête réalisée auprès des locataires de « logements Pinel » — p. 33
 <!-- /sommaire -->
-
-•
 
 <!-- p. 5 -->
 <!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->

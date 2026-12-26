@@ -1809,9 +1809,7 @@ Au cours de la gestion 2011, les décisions suivantes ont modifié les crédits 
 
 - l’annulation par la LFR précitée des crédits de la réserve à hauteur de 1 546 307 € en AE et en CP ;
 
-- l’annulation par la LFR n° 2011-1117 du 19 septembre 2011 des crédits de la réserve d’un montant de 3 272 000 €
-
-(AE=CP) ;
+- l’annulation par la LFR n° 2011-1117 du 19 septembre 2011 des crédits de la réserve d’un montant de 3 272 000 € (AE=CP) ;
 
 - l’annulation de 1 000 000 € par décret d’avance n° 2011-1695 du 30 novembre 2011.
 
@@ -2093,9 +2091,7 @@ PRINCIPALES MESURES CATÉGORIELLES
 
 Les principales mesures catégorielles mises en œuvre en gestion 2011 représentent un montant total de 3,9 M€ (hors CAS et y compris l’extension en année pleine des mesures lancées en 2010) : Elles concernent notamment :
 
-- les mesures directionnelles de la DGCCRF incluant pour une très large part la réforme statutaire de la catégorie B
-
-(NES) ;
+- les mesures directionnelles de la DGCCRF incluant pour une très large part la réforme statutaire de la catégorie B (NES) ;
 
 - la revalorisation de l’ACF et de l’IMT ;
 

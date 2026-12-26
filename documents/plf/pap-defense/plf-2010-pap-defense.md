@@ -1918,9 +1918,7 @@ La dotation de cette opération budgétaire est destinée à couvrir :
 
 - l’entretien courant et le fonctionnement du parc immobilier (15,6 M€) ;
 
-- l’approvisionnement et le maintien en condition des matériels de télématique, informatique et bureautique
-
-(7,9 M€) ;
+- l’approvisionnement et le maintien en condition des matériels de télématique, informatique et bureautique (7,9 M€) ;
 
 - les loyers de certaines emprises (0,65 M€). OB - Formation et instruction
 
@@ -2348,9 +2346,7 @@ La dotation couvre les frais :
 
 - d’impression ;
 
-- de la documentation technique et des abonnements supportés par le centre de documentation de l'armement
-
-(CEDOCAR) ;
+- de la documentation technique et des abonnements supportés par le centre de documentation de l'armement (CEDOCAR) ;
 
 - relatifs au fonds documentaire non refacturé aux autres entités de la DGA par le CEDOCAR ;
 
@@ -6458,9 +6454,7 @@ b. Activités principales des forces prévues en 2010 - après la remontée en p
 
 - participation aux opérations extérieures OEF, CORYMBE et ATALANTE depuis la terre grâce aux capacités de détection en mer et à terre des aéronefs de patrouille et surveillance maritimes, ainsi qu’aux missions FRONTEX dans le cadre du contrôle des frontières extérieures de l’Union européenne ;
 
-- entraînement des pilotes et équipages conformément à la norme d'entraînement requise par la LPM. Sous-action 44 - Activités de la force des fusiliers marins et commandos
-
-a. Unités et effectifs concernés 6 commandos marine, 2 groupements de fusiliers marins, 7 compagnies de fusiliers marins et l'état-major. Les effectifs de cette sous-action sont de 2 216 personnes (dont 128 civils).
+- entraînement des pilotes et équipages conformément à la norme d'entraînement requise par la LPM. Sous-action 44 - Activités de la force des fusiliers marins et commandos a. Unités et effectifs concernés 6 commandos marine, 2 groupements de fusiliers marins, 7 compagnies de fusiliers marins et l'état-major. Les effectifs de cette sous-action sont de 2 216 personnes (dont 128 civils).
 
 b. Activités principales des forces incluses dans la sous-action prévues en 2010 - Opérations spéciales sur les théâtres actifs (Afghanistan, Côte d'Ivoire) ;
 
@@ -9258,9 +9252,7 @@ Le plafond des emplois autorisés du programme 212 en 2010 s’élève à 11 663
 
 - des transferts à destination ou en provenance des programmes de la mission Défense et de la mission Anciens combattants, mémoire et lien avec la Nation pour un solde de + 1 163 ETPT (+ 1 187 entrées et - 24 sorties). A ce titre, les principaux transferts concernent la mise en œuvre des réformes du ministère avec :
 
-- la création de l’institut de recherche stratégique de l’école militaire (- 23 ETPT au profit du programme 178), - la création de l'agence de reconversion de la Défense (ARD), (+ 623 ETPT en provenance d’autres programmes de la mission Défense dont + 613 ETPT en provenance du programme 178 et + 10 ETPT en provenance du programme 169) ; il faut noter le transfert au sein du programme 212 de 113 ETPT pour la constitution de cette agence, - la création du service parisien de soutien de l’administration centrale (SPAC) et la suppression de l’établissement central de soutien (ECS) de la DGA (+ 390 ETPT transférés en provenance du programme 146), - la participation du centre de formation de Bourges à la constitution d’un pôle de formation ministériel pour le personnel civil (+ 89 ETPT transférés en provenance du programme 146), - le transfert à la DRH-MD des effectifs et des crédits nécessaires à la reprise des missions de la DSPRS
-
-(+ 73 ETPT en provenance du programme 169) ;
+- la création de l’institut de recherche stratégique de l’école militaire (- 23 ETPT au profit du programme 178), - la création de l'agence de reconversion de la Défense (ARD), (+ 623 ETPT en provenance d’autres programmes de la mission Défense dont + 613 ETPT en provenance du programme 178 et + 10 ETPT en provenance du programme 169) ; il faut noter le transfert au sein du programme 212 de 113 ETPT pour la constitution de cette agence, - la création du service parisien de soutien de l’administration centrale (SPAC) et la suppression de l’établissement central de soutien (ECS) de la DGA (+ 390 ETPT transférés en provenance du programme 146), - la participation du centre de formation de Bourges à la constitution d’un pôle de formation ministériel pour le personnel civil (+ 89 ETPT transférés en provenance du programme 146), - le transfert à la DRH-MD des effectifs et des crédits nécessaires à la reprise des missions de la DSPRS (+ 73 ETPT en provenance du programme 169) ;
 
 - des transferts à destination ou en provenance d’autres programmes n’appartenant pas au ministère de la défense à hauteur de - 49 ETPT (+ 7 entrées et - 56 sorties) dont :
 
@@ -21085,9 +21077,7 @@ DÉPENSES D’INTERVENTION
 
 L’année sera caractérisée par les transferts de crédits budgétaires suivants :
 
-- le transfert du soutien de la DGA en région parisienne au service parisien de soutien de l’administration Centrale
-
-(SPAC) pour des montants de 25,1 M€ en AE et de 20,8 M€ en CP ;
+- le transfert du soutien de la DGA en région parisienne au service parisien de soutien de l’administration Centrale (SPAC) pour des montants de 25,1 M€ en AE et de 20,8 M€ en CP ;
 
 - le transfert du soutien du centre d’électronique de l’armement (CELAR) de Bruz par la base de défense de
 

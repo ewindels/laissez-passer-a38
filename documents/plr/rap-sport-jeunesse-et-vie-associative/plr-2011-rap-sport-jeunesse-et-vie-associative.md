@@ -1163,7 +1163,8 @@ L’indicateur est calculé en divisant le volume d’activité de formation cor
 
 - Les formations relatives à des secteurs en tension :
 
-• soit parce qu’il n’existe pas, au niveau national, d’offre alternative suffisante portée par d’autres opérateurs de formation que les établissements du ministère pour des raisons réglementaires, techniques et économiques. Le critère d’appréciation retenu est que le nombre de stagiaires inscrits chaque année dans les établissements du ministère dépasse significativement le nombre de diplômes délivrés par an ; • soit parce que le secteur correspond à une niche économiquement peu intéressante. Le critère retenu est que le nombre de stagiaires par an est inférieur à 20 et/ou que le nombre de diplômés par an est inférieur à 20.
+- soit parce qu’il n’existe pas, au niveau national, d’offre alternative suffisante portée par d’autres opérateurs de formation que les établissements du ministère pour des raisons réglementaires, techniques et économiques. Le critère d’appréciation retenu est que le nombre de stagiaires inscrits chaque année dans les établissements du ministère dépasse significativement le nombre de diplômes délivrés par an ;
+- soit parce que le secteur correspond à une niche économiquement peu intéressante. Le critère retenu est que le nombre de stagiaires par an est inférieur à 20 et/ou que le nombre de diplômés par an est inférieur à 20.
 
 - Les autres activités prioritaires : nouveaux diplômes de niveau III et II (DE/DES JEPS) ; formations biqualifiantes, formations préparatoires à des diplômes délivrés par d’autres ministères ayant trait aux activités physiques et sportives (permis mer, secourisme, BNSSA…) ; formations préparatoires à la délivrance des diplômes fédéraux, formations non diplômantes telles que la préparations aux sélections et aux examens du champ jeunesse et sport et le recyclages ; préparations aux concours de la fonction publique ; stages inscrits aux plans national et régionaux de formation des personnels (PNF/PRF) ainsi que ceux à destination des cadres techniques ; formation initiale statutaire ; journées d'accueil et les regroupements des dirigeants, des cadres de direction, des cadres sportifs ou animateurs ainsi que l’accompagnement des candidats à la validation des acquis de l’expérience.
 
@@ -1365,9 +1366,7 @@ Le montant contractuel initial pour les CPER 2007-2013 de 2,8 M€ concerne deux
 
 - 0,6 M€ pour l’Institut français du cheval et de l’équitation (IFCE) de Saumur, ex-École nationale d’équitation (ENE), cette subvention ayant été intégralement versée à l’établissement en 2010 ;
 
-- 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre
-
-(Guadeloupe). La restructuration du CREPS suit son cours mais à un rythme moins rapide que prévu. L’objectif demeure d’avoir engagé fin 2013 les opérations prévues au contrat.
+- 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre (Guadeloupe). La restructuration du CREPS suit son cours mais à un rythme moins rapide que prévu. L’objectif demeure d’avoir engagé fin 2013 les opérations prévues au contrat.
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
@@ -1674,9 +1673,7 @@ Le ministère a accordé une subvention à l’Institut national du sport, de l�
 
 - 3,5 M€ en AE = CP correspondant à la conduite des missions traditionnelles de l’établissement relatives au sport de haut niveau ;
 
-- 1,1 M€ d’AE et de CP consacrés à la mise en œuvre en 2011 du plan pluriannuel d’investissement mobilier
-
-(2010-2013) décidé par l’établissement ;
+- 1,1 M€ d’AE et de CP consacrés à la mise en œuvre en 2011 du plan pluriannuel d’investissement mobilier (2010-2013) décidé par l’établissement ;
 
 - 0,5 M€ d’AE et 0,9 M€ de CP au titre d’une ligne spécifique « recherche sur la performance sportive – INSEP ».
 

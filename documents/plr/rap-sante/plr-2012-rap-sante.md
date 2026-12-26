@@ -1999,9 +1999,7 @@ DEPENSES DE FONCTIONNEMENT COURANT Actions relatives à la politique des pratiqu
 
 - la convention de coopération avec le Comité Français d’Accréditation (COFRAC), dans le cadre de la réforme de biologie médicale s’est poursuivie : mise en place d’un biologiste au sein de l’équipe permanente de la section santé humaine, recrutement et formation initiale de 50 évaluateurs techniques, formation continue des évaluateurs de techniques et location de locaux pour accueillir la section santé humaine (81 466 € en AE et CP).En raison de difficultés de paiement fin 2011, le montant correspondant à l’avenant n°6 du COFRAC pour la réforme de la biologie médicale a été payé en 2012 (5 726 € en CP);
 
-- la poursuite de la maîtrise d’ouvrage, pour la mise en place d’un système d’information relatif à la biologie médicale
-
-(26 327€ en CP) ;
+- la poursuite de la maîtrise d’ouvrage, pour la mise en place d’un système d’information relatif à la biologie médicale (26 327€ en CP) ;
 
 - une étude a été confiée à l’INSERM, pour réaliser une classification des rayonnements ultrasons utilisés pour des actes à visée esthétique en fonction de leurs caractéristiques physiques à l’image de ce qui est déjà réalisé pour les lasers médicaux (13 670 € en AE et CP) ;
 

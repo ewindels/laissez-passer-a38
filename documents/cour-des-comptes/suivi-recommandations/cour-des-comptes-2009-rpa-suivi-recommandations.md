@@ -1213,11 +1213,11 @@ Je rappelle enfin que les « surplus » de recettes calculés par la Cour dans s
 
 - de la croissance différente du trafic en fonction des différentes sections : en particulier en raison des phénomènes de montée en charge du trafic, la croissance du trafic a tendance à être plus élevée sur les sections les plus récentes, qui sont aussi les plus chères au kilomètre, indépendamment de la hausse tarifaire accordée ;
 
-###### • des variations de la politique commerciale applicable tant aux poids-lourds qu'aux véhicules légers, au-delà du seul effet « Eurovignette 2 » ;
+- des variations de la politique commerciale applicable tant aux poids-lourds qu'aux véhicules légers, au-delà du seul effet « Eurovignette 2 » ;
 
-###### • des effets calendaires, dans la mesure où les cycles tarifaires ne correspondent pas à une année civile ;
+- des effets calendaires, dans la mesure où les cycles tarifaires ne correspondent pas à une année civile ;
 
-###### • d'une distribution différente du trafic par classes de véhicules au sein des catégories identifiées ;
+- d'une distribution différente du trafic par classes de véhicules au sein des catégories identifiées ;
 
 - d'une croissance plus importante du trafic sur les sections qui ont le plus augmenté en tarifs. Les effets précités compliquent singulièrement l’interprétation de ces « surplus », qui doivent donc être relativisés. L'ordre de grandeur de ces
 
@@ -1250,7 +1250,7 @@ Je rappelle à ce stade qu'un contrôle par l'administration des recettes des co
 
 - que l'administration, en total accord avec la Cour sur ce point, entend bien réduire les distorsions de tarifs kilométriques par rapport à la moyenne, conformément aux dispositions contractuelles en vigueur. Cette harmonisation progressive, qui sera inscrite dans les contrats de plan quinquennaux (et l'est d'ores et déjà pour ESCOTA), ne peut s'opérer en une fois, puisque cela supposerait une augmentation très importante de certains trajets parallèlement à la diminution d'autres ;
 
-###### • enfin, et surtout, que le strict contrôle désormais en vigueur de l'absence de foisonnement des grilles approuvées par l'Etat évite que l'usage de ces modulations se fasse dans une logique d'optimisation financière.
+- enfin, et surtout, que le strict contrôle désormais en vigueur de l'absence de foisonnement des grilles approuvées par l'Etat évite que l'usage de ces modulations se fasse dans une logique d'optimisation financière.
 
 Par ailleurs, les calculs visant à quantifier sur les années civiles 2006 et 2007 les effets de foisonnement que l'Etat aurait continué d'accepter à la suite du contrôle de la Cour, se fondent pour l'essentiel sur les grilles tarifaires antérieures à ce contrôle et à la remise en ordre opérée par l'Etat depuis la fin 2007. Ils ne sont donc pas pertinents pour évaluer la persistance du foisonnement et l'inertie supposée de l'administration à l'issue du contrôle de la Cour.
 
@@ -1258,19 +1258,19 @@ Par ailleurs, les calculs visant à quantifier sur les années civiles 2006 et 2
 
 ###### La Cour indique dans son projet d'insertion qu'elle avait successivement préconisé :
 
-###### • une procédure de consultation de personnalités qualifiées et de représentants des usagers avant toute décision concernant les péages ;
+- une procédure de consultation de personnalités qualifiées et de représentants des usagers avant toute décision concernant les péages ;
 
-###### • que la publicité des tarifs soit imposée aux sociétés concessionnaires, au moins sur Internet ;
+- que la publicité des tarifs soit imposée aux sociétés concessionnaires, au moins sur Internet ;
 
-###### • la publication, sous la responsabilité des services de l'Etat, d'un rapport annuel sur l'évolution des péages et sur ses raisons.
+- la publication, sous la responsabilité des services de l'Etat, d'un rapport annuel sur l'évolution des péages et sur ses raisons.
 
 ###### Je confirme qu'un texte réglementaire sera publié dans les prochaines semaines, et qu'il :
 
-###### • constituera un comité des usagers du réseau routier national concédé et non concédé, qui servira d'organe de consultation sur toutes les questions, en particulier de tarification, afférentes au secteur ;
+- constituera un comité des usagers du réseau routier national concédé et non concédé, qui servira d'organe de consultation sur toutes les questions, en particulier de tarification, afférentes au secteur ;
 
-###### • obligera les sociétés concessionnaires à mettre à la disposition des usagers les tarifs kilométriques de tous les trajets ;
+- obligera les sociétés concessionnaires à mettre à la disposition des usagers les tarifs kilométriques de tous les trajets ;
 
-###### • obligera l'administration à publier un rapport annuel de contrôle des concessions autoroutières, qui mettra en particulier l'accent sur la
+- obligera l'administration à publier un rapport annuel de contrôle des concessions autoroutières, qui mettra en particulier l'accent sur la
 
 <!-- p. 70 -->
 
@@ -1527,17 +1527,17 @@ Enfin, elles soulignent que l’existence de système de péages ouverts en cert
 
 ###### Enfin, les sociétés du groupe Sanef ont mis en œuvre de multiples actions en faveur des poids lourds :
 
-###### • Remplacement de la carte magnétique par un badge de télépéage permettant l’acquittement du péage plus rapidement et dans de meilleures conditions de confort.
+- Remplacement de la carte magnétique par un badge de télépéage permettant l’acquittement du péage plus rapidement et dans de meilleures conditions de confort.
 
 - Depuis 2007, doublement de la capacité de traitement à distance des requêtes des clients en créant un nouveau centre d’appels à Rouen et en engageant une force commerciale dédiée pour aider les clients à optimiser les coûts d’exploitation de leurs flottes.
 
-###### • Configuration sur tout le réseau des voies de télépéage avec amélioration de la signalisation et multiplication des chenaux accessibles aux poids lourds.
+- Configuration sur tout le réseau des voies de télépéage avec amélioration de la signalisation et multiplication des chenaux accessibles aux poids lourds.
 
-###### • Expérimentation sur l’autoroute A29 d’un télépéage sans arrêt, permettant d’économiser environ 1 litre de carburant à chaque passage.
+- Expérimentation sur l’autoroute A29 d’un télépéage sans arrêt, permettant d’économiser environ 1 litre de carburant à chaque passage.
 
 - Report de facturation entre juin et septembre 2008, correspondant à un allongement de 30 jours des délais de paiement pour les transporteurs, pour une coût de mise en ouvre de 1 M€ et un risque sur les encours péage de 11,8 M€ pour les sociétés du groupe.
 
-###### • Mise en place sur l’autoroute A13 d’une information dynamique sur la disponibilité des places de stationnement poids lourds sur les aires.
+- Mise en place sur l’autoroute A13 d’une information dynamique sur la disponibilité des places de stationnement poids lourds sur les aires.
 
 <!-- p. 81 -->
 
@@ -1742,7 +1742,7 @@ Cette nouvelle organisation introduit la notion de territoires, composés de deu
 
 - les sept centres météorologiques interrégionaux des directions interrégionales qui sont les interlocuteurs privilégiés des sept zones de défense pour les missions de sécurité de personnes et des biens et qui réalisent la carte de vigilance météorologique ;
 
-###### • trente centres destinés à couvrir les trente territoires sur lesquels ne se trouvent pas les sept centres interrégionaux ;
+- trente centres destinés à couvrir les trente territoires sur lesquels ne se trouvent pas les sept centres interrégionaux ;
 
 - neuf centres ayant une vocation aéronautique spécifique et situés sur des zones aéroportuaires ; il devrait y avoir au total vingt-trois centres ayant une activité aéronautique et situés sur des aéroports sur lesquels la présence de services opérationnels est souvent nécessaire, tant pour la sécurité que pour l’efficacité de la gestion du trafic aérien ;
 
@@ -1765,7 +1765,7 @@ Dans la réponse de Météo-France figurant dans le rapport annuel 2007 de la Co
 
 - de céder l’ensemble immobilier situé à proximité directe du Pont de l’Alma dans l’un des quartiers aux prix les plus élevés de la capitale, ce qui devrait permettre de dégager des ressources pour le financement des projets immobiliers de Météo-France tout en contribuant au désendettement de l’Etat ;
 
-###### • de réaliser une opération exemplaire sur le plan du développement durable avec un bâtiment respectant les objectifs du Grenelle environnement.
+- de réaliser une opération exemplaire sur le plan du développement durable avec un bâtiment respectant les objectifs du Grenelle environnement.
 
 ###### Cette opération avance selon le calendrier établi et devrait effectivement conduire à un déménagement à la mi-2011.
 
@@ -2257,7 +2257,7 @@ Ce projet répond à une évolution sociétale assez récente mais de plus en pl
 
 ###### Il ne se situe pas en dehors du champ fixé par le décret 70-239 qui fixe la mission de l’Onisep :
 
-###### • 1° D'élaborer et de mettre à la disposition des utilisateurs la documentation nécessaire à l'information et à l'orientation par une meilleure connaissance des moyens d'éducation et des activités professionnelles ;
+- 1° D'élaborer et de mettre à la disposition des utilisateurs la documentation nécessaire à l'information et à l'orientation par une meilleure connaissance des moyens d'éducation et des activités professionnelles ;
 
 Cet article ni le reste du décret ne fixent les modalités exclusives d’action de l’Office et ne lui interdisent d’évoluer comme la société l’exige. En particulier, alors que l’usager réclame de plus en plus une information personnalisée et individualisée, l’Office se doit de répondre à cette demande, faute de ne plus remplir sa mission.
 
@@ -5074,11 +5074,11 @@ En ce qui concerne la réforme tarifaire des EHPAD, j’entends les critiques de
 
 ###### La loi de financement de la sécurité sociale pour 2009 complètera ce dispositif :
 
-###### • en autorisant le ministre à fixer des règles de convergence tarifaire ;
+- en autorisant le ministre à fixer des règles de convergence tarifaire ;
 
 - en prévoyant qu’à partir de 2010, la tarification de ces établissements s’effectuera « à la ressource », ce qui limitera les écarts de coûts entre établissements ;
 
-###### • en prévoyant l’expérimentation de l’intégration des médicaments dans les forfaits soins des établissements.
+- en prévoyant l’expérimentation de l’intégration des médicaments dans les forfaits soins des établissements.
 
 3 – En ce qui concerne le pilotage (point II-A), je vous remercie de souligner que l’intervention de la Caisse nationale de solidarité pour l’autonomie (CNSA) et la création des Programmes interdépartementaux d’accompagnement du handicap et de la perte d’autonomie (PRIAC) constituent des avancées ayant permis d’améliorer le pilotage et la programmation de l’offre globale. Vous soulignez les faiblesses de l’articulation entre le champ sanitaire et le champ médico-social. La création des Agences régionales de santé (ARS) devrait permettre de réaliser une coordination essentielle entre ces deux secteurs.
 
@@ -5657,7 +5657,7 @@ La fiabilité et la rationalisation de la remontée d’information sur  le thé
 
 - Dès 2009, sera mis en place un tableau de bord de la masse salariale des établissements de santé s’appuyant sur les données comptables : le suivi des rémunérations et des ETP par catégorie de personnel dans l’EPRD initial, les états quadrimestriels et le compte financier.
 
-###### • L’enquête « coûts et carrières » évoluera vers les déclarations annuelles de données sociales (DADS), avec un recueil au niveau de l’individu (résultat fin 2009).
+- L’enquête « coûts et carrières » évoluera vers les déclarations annuelles de données sociales (DADS), avec un recueil au niveau de l’individu (résultat fin 2009).
 
 <!-- p. 300 -->
 

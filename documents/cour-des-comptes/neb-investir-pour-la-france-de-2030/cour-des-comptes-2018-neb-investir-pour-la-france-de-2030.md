@@ -1414,121 +1414,73 @@ L’année 2017 a été consacrée à la préparation des conventions et avenant
 
 ###### Conventions État - Caisse des dépôts et consignations :
 
-• Convention du 10 mai 2017 entre l'État et la Caisse des dépôts et
+- Convention du 10 mai 2017 entre l'État et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action « Territoires d'innovation de grande ambition »)
 
-consignations relative au programme d'investissements d'avenir (action « Territoires d'innovation de grande ambition »)
+- Avenant n° 1 du 28 décembre 2017 à la convention du 22 décembre 2014 entre l'État et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action « Nano 2017 »)
 
-• Avenant n° 1 du 28 décembre 2017 à la convention du 22 décembre 2014
+- Convention du 29 décembre 2017 entre l'État et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action « Territoires d'innovation pédagogique »)
 
-entre l'État et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action « Nano 2017 »)
+- Convention du 29 décembre 2017 entre l'État et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action « Adaptation et qualification de la main-d'œuvre » - volet « Ingénierie de formations professionnelles d'offres d'accompagnement innovantes [IFPAI] »)
 
-• Convention du 29 décembre 2017 entre l'État et la Caisse des dépôts et
+- Convention du 29 décembre 2017 entre l'État et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action « Accélération du développement des écosystèmes d'innovation performants - volet « Technologies numériques »)
 
-consignations relative au programme d'investissements d'avenir (action « Territoires d'innovation pédagogique »)
-
-• Convention du 29 décembre 2017 entre l'État et la Caisse des dépôts et
-
-consignations relative au programme d'investissements d'avenir (action « Adaptation et qualification de la main-d'œuvre » - volet « Ingénierie de formations professionnelles d'offres d'accompagnement innovantes [IFPAI] »)
-
-• Convention du 29 décembre 2017 entre l'État et la Caisse des dépôts et
-
-consignations relative au programme d'investissements d'avenir (action « Accélération du développement des écosystèmes d'innovation performants - volet « Technologies numériques »)
-
-• Convention du 29 décembre 2017 entre l'État et la Caisse des dépôts et
-
-consignations relative au programme d'investissements d'avenir (action « Sociétés universitaires et de recherche »)
+- Convention du 29 décembre 2017 entre l'État et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action « Sociétés universitaires et de recherche »)
 
 ###### Conventions État – ANR :
 
-• Convention du 14 février 2017 entre l'État et l'Agence nationale de la
-
-recherche relative au Programme d'investissements d'avenir (action « Écoles universitaires de recherche »)
+- Convention du 14 février 2017 entre l'État et l'Agence nationale de la recherche relative au Programme d'investissements d'avenir (action « Écoles universitaires de recherche »)
 
 <!-- p. 73 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 73 -->
 
-• Convention du 14 février 2017 entre l'État et l'Agence nationale de la
+- Convention du 14 février 2017 entre l'État et l'Agence nationale de la recherche relative au Programme d'investissements d'avenir (action « Nouveaux cursus à l'université »)
 
-recherche relative au Programme d'investissements d'avenir (action « Nouveaux cursus à l'université »)
+- Convention du 21 mars 2017 entre l'État et l'Agence nationale de la recherche relative au programme d'investissements d'avenir (action : « Instituts hospitalo-universitaires 2 »)
 
-• Convention du 21 mars 2017 entre l'État et l'Agence nationale de la
+- Convention du 21 septembre 2017 entre l'État et l'Agence nationale de la recherche relative au Programme d'investissements d'avenir (action « Programmes prioritaires de recherche »)
 
-recherche relative au programme d'investissements d'avenir (action : « Instituts hospitalo-universitaires 2 »)
+- Convention du 22 décembre 2017 entre l'État et l'Agence nationale de la recherche relative au programme d'investissements d'avenir (action « Équipements structurants pour la recherche »)
 
-• Convention du 21 septembre 2017 entre l'État et l'Agence nationale de
+- Convention du 22 décembre 2017 entre l'État et l'Agence nationale de la recherche relative au programme d'investissements d'avenir (action « Grandes universités de recherche »)
 
-la recherche relative au Programme d'investissements d'avenir (action « Programmes prioritaires de recherche »)
+- Avenant n° 5 du 27 décembre 2017 à la convention du 29 juillet 2010 entre l'État et l'ANR relative au programme d'investissements d'avenir (action « Valorisation - Fonds national de valorisation »)
 
-• Convention du 22 décembre 2017 entre l'État et l'Agence nationale de la
+- Avenant n° 6 du 28 décembre 2017 à la convention du 29 juillet 2010 entre l'État et l'ANR relative au programme d'investissements d'avenir (action « Valorisation - Fonds national de valorisation »)
 
-recherche relative au programme d'investissements d'avenir (action « Équipements structurants pour la recherche »)
-
-• Convention du 22 décembre 2017 entre l'État et l'Agence nationale de la
-
-recherche relative au programme d'investissements d'avenir (action « Grandes universités de recherche »)
-
-• Avenant n° 5 du 27 décembre 2017 à la convention du 29 juillet 2010
-
-entre l'État et l'ANR relative au programme d'investissements d'avenir (action « Valorisation - Fonds national de valorisation »)
-
-• Avenant n° 6 du 28 décembre 2017 à la convention du 29 juillet 2010
-
-entre l'État et l'ANR relative au programme d'investissements d'avenir (action « Valorisation - Fonds national de valorisation »)
-
-• Convention du 29 décembre 2017 entre l'État et l'Agence nationale de la
-
-recherche relative au programme d'investissements d'avenir (action « Démonstrateurs et territoires d'innovation de grande ambition » - volet « Nucléaire de demain »)
+- Convention du 29 décembre 2017 entre l'État et l'Agence nationale de la recherche relative au programme d'investissements d'avenir (action « Démonstrateurs et territoires d'innovation de grande ambition » - volet « Nucléaire de demain »)
 
 ###### Conventions État – Bpifrance :
 
-• Convention du 7 avril 2017 entre l'État et Bpifrance relative au
+- Convention du 7 avril 2017 entre l'État et Bpifrance relative au programme d'investissements d'avenir (action « Accompagnement et transformation des filières »)
 
-programme d'investissements d'avenir (action « Accompagnement et transformation des filières »)
+- Convention du 7 avril 2017 entre l'État et Bpifrance relative au programme d'investissements d'avenir (action « Concours d'innovation »)
 
-•  Convention du 7 avril 2017 entre l'État et Bpifrance relative au
-
-programme d'investissements d'avenir (action « Concours d'innovation »)
-
-• Convention du 29 décembre 2017 entre l'État et Bpifrance relative au
-
-programme d'investissements d'avenir (Action : « Industrie du futur » - volet « Industrie du futur - développement de l'offre »)
+- Convention du 29 décembre 2017 entre l'État et Bpifrance relative au programme d'investissements d'avenir (Action : « Industrie du futur » - volet « Industrie du futur - développement de l'offre »)
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-• Convention du 28 décembre 2017 entre l'État et Bpifrance relative au
+- Convention du 28 décembre 2017 entre l'État et Bpifrance relative au programme d'investissements d'avenir (action « Multicap Croissance n° 2 [MC2] »)
 
-programme d'investissements d'avenir (action « Multicap Croissance n° 2 [MC2] »)
+- Convention du 28 décembre 2017 entre l'État et Bpifrance relative au programme d'investissements d'avenir (action « Fonds national post-maturation « Frontier venture »)
 
-• Convention du 28 décembre 2017 entre l'État et Bpifrance relative au
+- Convention du 28 décembre 2017 entre l'État et Bpifrance relative au programme d'investissements d'avenir (action « Fonds national d'amorçage n° 2 [FNA 2] »)
 
-programme d'investissements d'avenir (action « Fonds national post-maturation « Frontier venture »)
+- Convention du 2 juillet 2018 entre l'État et Bpifrance relative au programme d'investissements d'avenir (action « Adaptation et qualification de la main-d'œuvre » volet « French Tech ticket et diversité »)
 
-• Convention du 28 décembre 2017 entre l'État et Bpifrance relative au
-
-programme d'investissements d'avenir (action « Fonds national d'amorçage n° 2 [FNA 2] »)
-
-• Convention du 2 juillet 2018 entre l'État et Bpifrance relative au
-
-programme d'investissements d'avenir (action « Adaptation et qualification de la main-d'œuvre » volet « French Tech ticket et diversité »)
-
-• Convention du 20 décembre 2018 entre l’État et Bpifrance relative au
-
-programme d’investissements d’avenir (action « Intégration des SATT, incubateurs et accélérateurs »)
+- Convention du 20 décembre 2018 entre l’État et Bpifrance relative au programme d’investissements d’avenir (action « Intégration des SATT, incubateurs et accélérateurs »)
 
 ###### Conventions État – ADEME :
 
-• Convention du 4 mai 2017 entre l'État et l'ADEME relative au
+- Convention du 4 mai 2017 entre l'État et l'ADEME relative au
 
 Programme d'investissements d'avenir (action « Concours d'innovation »)
 
-• Convention du 15 décembre 2017 entre l'État et l'ADEME relative au
+- Convention du 15 décembre 2017 entre l'État et l'ADEME relative au
 
 Programme d'investissements d'avenir (action « Accélération du développement des écosystèmes d'innovation performants » volet « transports et mobilité durable »)
 
-• Convention du 29 décembre 2017 entre l'État et l'ADEME relative au
-
-programme d'investissements d'avenir (action « Démonstrateurs et territoires d'innovation de grande ambition »)
+- Convention du 29 décembre 2017 entre l'État et l'ADEME relative au programme d'investissements d'avenir (action « Démonstrateurs et territoires d'innovation de grande ambition »)
 
 <!-- p. 75 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 75 -->

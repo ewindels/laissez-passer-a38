@@ -3387,9 +3387,7 @@ MESURES CATÉGORIELLES
 
 Une enveloppe de 31,5 M€ (hors CAS pensions) est prévue pour les mesures catégorielles statutaires et indemnitaires des effectifs du programme « Gendarmerie nationale ». Cette enveloppe répond à trois objectifs :
 
-- le financement de l’extension année pleine (EAP) du Plan d’adaptation des grades aux responsabilités exercées
-
-(PAGRE) 2012 (22 M€) ;
+- le financement de l’extension année pleine (EAP) du Plan d’adaptation des grades aux responsabilités exercées (PAGRE) 2012 (22 M€) ;
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
@@ -4033,9 +4031,7 @@ Le programme 207 « Sécurité et éducation routières » retrace l'action et l
 
 - l’action n ° 03 « Éducation routière » regroupe les dépenses relatives à la mise en œuvre d’une formation continue à la sécurité routière pour l’ensemble de nos concitoyens (épreuves du permis de conduire, permis probatoire, enseignements et attestations délivrés en milieu scolaire…). Les acteurs concernés sont les agents de l’État répartis entre l’administration centrale, en particulier la délégation à la sécurité et à la circulation routières (DSCR), en charge de la mise en œuvre de la politique de sécurité routière arrêtée par le CISR, et les services déconcentrés, à savoir :
 
-- les préfectures, - les directions départementales des territoires (DDT) et les directions départementales des territoires et de la mer
-
-(DDTM), - les directions départementales de la protection des populations (DDPP), - les directions régionales de l’environnement, de l’aménagement et du logement (DREAL et DEAL en outre-mer).
+- les préfectures, - les directions départementales des territoires (DDT) et les directions départementales des territoires et de la mer (DDTM), - les directions départementales de la protection des populations (DDPP), - les directions régionales de l’environnement, de l’aménagement et du logement (DREAL et DEAL en outre-mer).
 
 Les autres acteurs de ce programme sont regroupés dans le réseau scientifique et technique du ministère de l’écologie, du développement durable et de l’énergie (centres d’études techniques de l’équipement, service d’études sur les transports, les routes et leurs aménagements, centre d’études sur les réseaux, les transports, l’urbanisme et les constructions publiques). Le programme contribue aux efforts conduits en matière de sécurité routière, qui ont permis de sauver 26 800 vies sur les routes de France depuis 2002.
 
@@ -4786,9 +4782,7 @@ Ces dépenses couvrent :
 
 - 0,70 M€ en AE et en CP pour le fonctionnement des observatoires locaux de l’accidentologie routière ;
 
-- 0,09 M€ en AE et en CP pour le fonctionnement de l’observatoire national interministériel de sécurité routière
-
-(ONISR) ;
+- 0,09 M€ en AE et en CP pour le fonctionnement de l’observatoire national interministériel de sécurité routière (ONISR) ;
 
 - 0,50 M€ en AE et en CP pour les études confiées par la DSCR à des partenaires publics et privés, afin d’approfondir et de développer les connaissances en matière de sécurité routière, notamment sous les aspects économique, comportemental, sociologique, juridique, technologique, etc.
 
@@ -5100,9 +5094,7 @@ b) d’autre part, les dépenses consacrées à l’entretien courant des centre
 
 Ces crédits sont délégués aux services déconcentrés (directions départementales des territoires, directions départementales des territoires et de la mer, préfectures) afin de couvrir les coûts liés à l’organisation :
 
-- des examens du brevet professionnel pour l’enseignement à la conduite automobile et de la sécurité routière
-
-(BEPECASER) pour un montant prévu de 0,6 M€ en 2013 ;
+- des examens du brevet professionnel pour l’enseignement à la conduite automobile et de la sécurité routière (BEPECASER) pour un montant prévu de 0,6 M€ en 2013 ;
 
 - des visites médicales dans le cadre des commissions médicales d’aptitude et des visites des personnes handicapées pour un montant prévu de 0,3 M€ en 2013.
 

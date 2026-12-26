@@ -726,11 +726,11 @@ Nota : Les écarts constatés par rapport aux données présentées dans le DPT 
 
 ### L’accord fixe les principes d’une coopération renforcée et d’une action commune, lesquels s’organisent autour de plusieurs objectifs :
 
-### • Le premier objectif est de préserver, d’enrichir et de mettre en valeur le patrimoine du ministère des Armées. La préservation du patrimoine monumental se trouvait déjà au centre des protocoles de 1983, 1990 et 1994.
+- Le premier objectif est de préserver, d’enrichir et de mettre en valeur le patrimoine du ministère des Armées. La préservation du patrimoine monumental se trouvait déjà au centre des protocoles de 1983, 1990 et 1994.
 
-### • Le deuxième objectif est l’extension, décidée par les deux ministères, du principe d’action à l’ensemble des patrimoines des Armées (musées, archives, etc.) ;
+- Le deuxième objectif est l’extension, décidée par les deux ministères, du principe d’action à l’ensemble des patrimoines des Armées (musées, archives, etc.) ;
 
-### • Le troisième objectif vise à renforcer la professionnalisation des métiers culturels.
+- Le troisième objectif vise à renforcer la professionnalisation des métiers culturels.
 
 ### Le premier objectif comprend un programme pluriannuel de restauration d’immeubles classés au titre des monuments historiques appartenant à l’Etat et mis à disposition du ministère des armées.
 
@@ -776,15 +776,15 @@ Nota : Les écarts constatés par rapport aux données présentées dans le DPT 
 
 ### Le SHD va poursuivre son activité culturelle à travers :
 
-### • l’organisation d’une grande exposition et d’une petite ;
+- l’organisation d’une grande exposition et d’une petite ;
 
-### • l’enrichissement des collections (acquisitions en salles de vente) ;
+- l’enrichissement des collections (acquisitions en salles de vente) ;
 
-### • l’édition d’ouvrages ;
+- l’édition d’ouvrages ;
 
-### • l’édition de la Revue historique des Armées ;
+- l’édition de la Revue historique des Armées ;
 
-### • l’organisation d’actions pédagogiques (JEP, Nuit des Musées, invitation de classes d’écoles).
+- l’organisation d’actions pédagogiques (JEP, Nuit des Musées, invitation de classes d’écoles).
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2024 – Effort financier de l’État dans le domaine de la culture et de la communication -->
@@ -792,21 +792,21 @@ Nota : Les écarts constatés par rapport aux données présentées dans le DPT 
 
 ### Outre le financement du fonctionnement et des investissements des musées, les actions et priorités de la politique culturelle seront les suivantes :
 
-### • la mise en valeur de la politique culturelle et des soutiens accordées par le ministère des armées à travers la participation en régions à des salons réservés à des professionnels de la création animée (Marché international du documentaire et des expériences narratives de la Rochelle, Festival international du Film d’Histoire de Pessac) et grand public (Festival du Livre de Paris, Salon de la bande dessinée Quai des Bulles à Saint-Malo, Salon « Histoire de Lire », Festival du livre militaire international à Saint-Cyr-Coëtquidan) ;
+- la mise en valeur de la politique culturelle et des soutiens accordées par le ministère des armées à travers la participation en régions à des salons réservés à des professionnels de la création animée (Marché international du documentaire et des expériences narratives de la Rochelle, Festival international du Film d’Histoire de Pessac) et grand public (Festival du Livre de Paris, Salon de la bande dessinée Quai des Bulles à Saint-Malo, Salon « Histoire de Lire », Festival du livre militaire international à Saint-Cyr-Coëtquidan) ;
 
-### • la réalisation d’ouvrages en coéditions et de productions audiovisuelles dans le cadre du programme commémoratif ;
+- la réalisation d’ouvrages en coéditions et de productions audiovisuelles dans le cadre du programme commémoratif ;
 
-### • le développement de la politique archivistique en accompagnant la déclassification des documents confidentiels de plus de 50 ans, conformément aux prescriptions de la loi PATR1, exerçant le contrôle scientifique et technique notamment sur les services d’archives intermédiaires, et en prévoyant une politique d’inventaire et de versement des SAI vers le services d’archives définitifs ;
+- le développement de la politique archivistique en accompagnant la déclassification des documents confidentiels de plus de 50 ans, conformément aux prescriptions de la loi PATR1, exerçant le contrôle scientifique et technique notamment sur les services d’archives intermédiaires, et en prévoyant une politique d’inventaire et de versement des SAI vers le services d’archives définitifs ;
 
-### • la poursuite du développement et du déploiement de systèmes de gestion et d’information des archives et des bibliothèques (Archipel pour les archives, CLADE pour les bibliothèques) ;
+- la poursuite du développement et du déploiement de systèmes de gestion et d’information des archives et des bibliothèques (Archipel pour les archives, CLADE pour les bibliothèques) ;
 
-### • la transformation numérique du SHD ;
+- la transformation numérique du SHD ;
 
-### • l’enrichissement du site Mémoire des hommes dans le cadre de la politique d’ouverture (poursuite de la campagne d’indexation collaborative des registres matricules, numérisation de registres de recensement des troupes de la période révolutionnaire à des fins de mise en ligne) ;
+- l’enrichissement du site Mémoire des hommes dans le cadre de la politique d’ouverture (poursuite de la campagne d’indexation collaborative des registres matricules, numérisation de registres de recensement des troupes de la période révolutionnaire à des fins de mise en ligne) ;
 
-### • la participation à des évènements du calendrier culturel, tels que les « Journées européennes du patrimoine » (les 10 sites du SHD), la « nuit des musées », les « Rendez-vous de l'histoire » de Blois, la Fête de la Musique ;
+- la participation à des évènements du calendrier culturel, tels que les « Journées européennes du patrimoine » (les 10 sites du SHD), la « nuit des musées », les « Rendez-vous de l'histoire » de Blois, la Fête de la Musique ;
 
-### • le soutien à la création et à la mise en valeur artistique à travers l’accompagnement de la production littéraire (remise du prix de la bande dessinée du ministère des
+- le soutien à la création et à la mise en valeur artistique à travers l’accompagnement de la production littéraire (remise du prix de la bande dessinée du ministère des
 
 #### 1 Loi n° 2021-998 du 30 juillet 2021 relative à la prévention d'actes de terrorisme et au renseignement
 
@@ -816,11 +816,11 @@ Nota : Les écarts constatés par rapport aux données présentées dans le DPT 
 
 ### Armées Les Galons de la BD, participation à l’attribution du prix Capitaine Thomas
 
-### – Gauvin de l’association des écrivains combattants), de cycles cinéma (remise du prix sur le film d’histoire à Blois), de la création musicale et du chantier de restauration des tableaux de la chapelle de l’Ecole militaire ;
+- Gauvin de l’association des écrivains combattants), de cycles cinéma (remise du prix sur le film d’histoire à Blois), de la création musicale et du chantier de restauration des tableaux de la chapelle de l’Ecole militaire ;
 
-### • le soutien à la recherche historique à travers l’attribution de 6 allocations pour les thèses et des financements pour 5 contrats doctoraux, du prix d’histoire militaire, l’organisation de colloques et le développement de partenariats avec les universités françaises et étrangères ;
+- le soutien à la recherche historique à travers l’attribution de 6 allocations pour les thèses et des financements pour 5 contrats doctoraux, du prix d’histoire militaire, l’organisation de colloques et le développement de partenariats avec les universités françaises et étrangères ;
 
-### • l’enrichissement des collections de la bibliothèque militaire, ainsi que des fonds d’archives et de la symbolique militaire.
+- l’enrichissement des collections de la bibliothèque militaire, ainsi que des fonds d’archives et de la symbolique militaire.
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2024 – Effort financier de l’État dans le domaine de la culture et de la communication -->
@@ -2333,7 +2333,7 @@ L’EAC s’applique désormais dans huit domaines :
 
 - Musique : le dispositif de chant choral à l’école mis en place en 2019 se poursuit et renforce les actions chorales sur le territoire (actions de formation, pratique et création de nombreuses chorales d’élèves et de chœurs d’enseignants). Des partenaires nationaux tels que la SACEM, les centres de musique ruraux, Radio France ou la Philharmonie de Paris participent à des projets portés par les établissements scolaires et forment les enseignants à l’EAC.
 
-#### • Livre et lecture :
+- Livre et lecture :
 
 -soutien de nombreux prix de lecture (« Goncourt des lycéens », « Fauve des lycéens », « Sciences pour tous ») ;
 
@@ -2438,7 +2438,7 @@ Les crédits du programme 163 « Jeunesse et vie associative » contribuant à l
 
 Enfin, d’autres actions, mentionnées ci-dessous, sont menées par le ministère :
 
-#### • Vie associative
+#### Vie associative
 
 De nombreuses associations agréées jeunesse et éducation populaire, partenaires du ministère de l’Éducation nationale et de la jeunesse (MENJ), œuvrent dans le champ de la culture : accès à la culture, notamment pour les publics éloignés et ayant le moins d’opportunités, préservation et mise en valeur du patrimoine naturel et architectural, sensibilisation et transmission de savoirs artistiques, pratiques culturelles, découverte de la culture scientifique, sensibilisation et accompagnement au plaisir de la lecture.
 
@@ -2502,7 +2502,7 @@ L’engagement des bénévoles est soutenu et valorisé sur l’ensemble du terr
 
 Dans ce cadre, plus de 3 030 associations du secteur culturel ont été soutenues ce qui représentent 19,6 % des soutiens du FDVA.
 
-#### • Jeunesse et éducation populaire
+#### Jeunesse et éducation populaire
 
 Le paysage des temps éducatifs des mineurs est caractérisé par une diversité des organisations du temps scolaire et par une hétérogénéité des politiques éducatives territoriales. Les débats autour de l’organisation du temps scolaire ont mis en évidence l’importance des loisirs éducatifs qui, en contribuant à l’épanouissement de l’enfant, à sa socialisation et à sa réussite scolaire.
 
@@ -2514,7 +2514,7 @@ apprenantes permettent de mettre en avant. Le programme 163 finance le dispositi
 
 o social, en favorisant le départ en vacances de mineurs notamment de milieux modestes ; o éducatif, en permettant aux jeunes d’acquérir ou de consolider des connaissances et des compétences par des démarches et des méthodes d’éducation populaire ; o culturel par la découverte de territoires et d’activités proposées dans le cadre sécurisé des accueils collectifs de mineurs.
 
-#### • Le Fonds d’expérimentation pour la jeunesse
+#### Le Fonds d’expérimentation pour la jeunesse
 
 Le ministère de l’Éducation nationale et de la Jeunesse, et l’Institut national de la jeunesse et de l’éducation populaire (INJEP) en son sein, apportent via le Fonds d’Expérimentation pour la Jeunesse (FEJ), « un soutien à des programmes expérimentaux visant à favoriser la réussite scolaire des élèves, à contribuer à l’égalité des chances et à améliorer l’insertion sociale et professionnelle durable des jeunes de moins de vingt-cinq ans ». Certaines expérimentations financées présentent une dimension culturelle, soit parce qu’elles favorisent le développement d’une offre culturelle sur le territoire par et pour les jeunes, soit parce qu’elles favorisent la pratique culturelle ou artistique de jeunes de différents milieux sociaux.
 
@@ -3583,7 +3583,7 @@ Martinique, La Réunion et Mayotte) ainsi que Saint-Pierre-et-Miquelon.
 
 Les principaux projets financés en 2022 sont les suivants :
 
-► Pour la Guyane :
+- Pour la Guyane :
 
 - Association la tête dans les images - FCR alloué : 8 000 €
 
@@ -3601,7 +3601,7 @@ Les rencontres musicales du Maroni, réunissent plusieurs groupes de musique tra
 
 aussi l’occasion de valoriser l’artisanat local traditionnel les démonstrations des savoir-faire traditionnels.
 
-► Pour La Réunion :
+- Pour La Réunion :
 
 - Indian Ocean Choreographic Arts Network – FCR alloué : 50 000 €
 
@@ -3611,7 +3611,7 @@ aussi l’occasion de valoriser l’artisanat local traditionnel les démonstrat
 
 #### Comores, Seychelles, Maurice), Mozambique, Inde, Afrique du sud
 
-► Pour La Martinique :
+- Pour La Martinique :
 
 - Association Yes you can – Partenariat : Alliance française de Sainte-Lucie - FCR alloué :
 

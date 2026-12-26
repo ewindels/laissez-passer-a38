@@ -2900,13 +2900,11 @@ Les autres grands domaines de compétence, à sollicitation moindre, sont resté
 
 - les "traces technologiques", traitées par le laboratoire de Lyon pour les systèmes de communication (téléphones portables, fax, GPS, etc.), et de Marseille pour les images et les supports informatiques, ont connu 25 % d’augmentation avec 276 dossiers traités ;
 
-### – les « documents-traces papillaires » ont augmenté de 32 %, passant de 1 400 à 1 800 dossiers entre 2010 et
+- les « documents-traces papillaires » ont augmenté de 32 %, passant de 1 400 à 1 800 dossiers entre 2010 et
 
 2011 ;
 
-### – les 1 821 dossiers de stupéfiants (+6 % par rapport à 2010) ont amené la création de 3 368 fiches nouvelles
-
-dans la base nationale STUPS2, soit 96 % de l'incrémentation de 2011 (112 fiches par l'IRCGN) ;
+- les 1 821 dossiers de stupéfiants (+6 % par rapport à 2010) ont amené la création de 3 368 fiches nouvelles dans la base nationale STUPS2, soit 96 % de l'incrémentation de 2011 (112 fiches par l'IRCGN) ;
 
 - les balisticiens ont traité 1 775 dossiers, volume voisin de celui de 2010, débouchant, au-delà des conclusions internes à chaque procédure, sur 19 rapprochements avec des affaires antérieures grâce à l'utilisation du système CIBLE, dont l'INPS est gestionnaire. Ce fichier spécialisé a reçu 6 182 fiches nouvelles en 2011. Le génotypage des mis en cause : autosuffisance et réponse à brefs délais
 
@@ -3913,9 +3911,7 @@ Ce premier objectif consiste à réduire l’insécurité, sous toutes ses forme
 
 - création de groupes ou cellules d’enquêtes de lutte contre les cambriolages ;
 
-- renforts de la gendarmerie mobile (+ 3 509 patrouilles en 2011 par rapport à 2010), de la garde républicaine
-
-(+ 354 patrouilles équestres de prévention de proximité en 2011 par rapport à 2010) et de la réserve opérationnelle dans les zones les plus exposées ;
+- renforts de la gendarmerie mobile (+ 3 509 patrouilles en 2011 par rapport à 2010), de la garde républicaine (+ 354 patrouilles équestres de prévention de proximité en 2011 par rapport à 2010) et de la réserve opérationnelle dans les zones les plus exposées ;
 
 - développement du dispositif « voisin vigilant », des référents sûreté, de la protection technique de la malveillance. Cette mobilisation s’est traduite en 2011 par une augmentation de 3,70 % de mises en cause de personnes, soit de 3 604 auteurs présumés supplémentaires par rapport à 2010. Le taux de délinquance en matière d’atteintes aux biens pour 1 000 habitants connait une stabilité (+ 0,01 point), malgré la légère augmentation des atteintes aux biens. Ce résultat est principalement dû au fait que 291 570 habitants supplémentaires résident en zone gendarmerie en métropole en 2011 par rapport à 2010 (données INSEE). Indicateur n°1.2 Les atteintes volontaires à l’intégrité physique des personnes augmentent de 1,3 %, soit 1 274 faits, alors que l’objectif fixé en 2011 était de - 0,5 %. Ce résultat doit toutefois être mis en perspective avec les hausses affichées ces dernières années (+ 5,9 % en 2006, + 4,3 % en 2007, + 8,2 % en 2008, + 1 % en 2009). En 2011, les violences physiques non crapuleuses demeurent contenues (+ 0,2 %), alors que le phénomène des violences crapuleuses augmente légèrement (+ 2,5 %). Cet indicateur reflète le degré de violence individuelle d’une société. Cette violence s’exerce notamment envers les personnes les plus vulnérables ou dans la sphère familiale (40 152 faits de violences intra-familiales en 2011, soit une augmentation annuelle de 11,6 %). Tout au long de l’année, la gendarmerie intervient pour empêcher ou faire cesser la commission de ce type d’infractions : en 2011, le nombre d’interventions pour différend ou violence dans la sphère familiale a augmenté de 14,5 % par rapport à 2010 et celui pour trouble à la tranquillité publique ou problème de voisinage a progressé de 4,8 %. Indicateur n°1.3 Les escroqueries et infractions économiques et financières progressent de 3,1 % (soit + 3 534 faits) pour un objectif fixé à - 1,5 % pour 2011. Le bilan détaillé révèle une légère hausse des escroqueries de 2,9 % (+ 2 062 faits), des infractions économiques et financières de 3,1 % (+ 132 faits) et des infractions relatives à la législation sur les chèques et les cartes de crédit de 2,2 % (+ 630 faits). Le développement des escroqueries sur internet (pour lesquelles il est difficile d’interpeler les auteurs qui opèrent souvent depuis l’étranger) participe à cette tendance à la hausse de l’indicateur. Indicateur n°1.4 En 2011, le bilan des infractions révélées par l’action des services (IRAS) est très favorable, avec une hausse de 7 886 faits (+ 10 % par rapport en 2010). Les infractions à la législation sur les stupéfiants, qui constituent 55,4 % des IRAS, connaissent la même évolution (+ 10 %, soit + 4 550 faits), démontrant l’engagement des militaires de la gendarmerie contre ce type de délinquance. Le nombre de personnes mises en cause dans ces affaires progresse de 15,1 % par rapport à 2010, ce qui représente 12 206 personnes supplémentaires. Ces résultats permettent de mesurer l’évolution du niveau de l’activité judiciaire à l’initiative des unités de gendarmerie (sans plainte préalable de la part d’une présumée victime). Ils témoignent de la mobilisation des unités et de l’investissement des personnels dans la lutte contre l’insécurité, sous une forme qui n’impose pas que les faits délictueux soient portés à leur connaissance mais qui nécessite une volonté d’agir et de constater des infractions particulières. Le bilan 2011 en matière de réduction de l’insécurité doit aussi s’inscrire dans la perspective des différentes actions développées tout au long de l’année :
 
@@ -5028,9 +5024,7 @@ Systèmes d’information et moyens de télécommunications – dépenses immobi
 
 En 2011, 100 nouveaux lecteurs automatiques des plaques d’immatriculation (LAPI) ont été commandés pour 2,0 M€ AE et CP, portant à 220 le nombre d’appareils en service dans les unités de gendarmerie départementale. 14 dispositifs d’interception des communications ont été livrés (3 M€ CP). 30 brouilleurs de fréquences destinés à équiper les véhicules de l’avant blindés (VAB) et les véhicules civils blindés (VCB) sur le théâtre afghan ont été livrés pour 2,2 M€ CP. Ces dispositifs permettent d'opérer une bulle de protection autour des véhicules en brouillant les ondes radios des IED (Improvised Explosive Device) qui pourraient être déclenchées par les insurgés. En complément :
 
-- 5,1 M€ CP ont été réglés pour le développement et l’évolution de la Base de Données de Sécurité Publique
-
-(BDSP) ;
+- 5,1 M€ CP ont été réglés pour le développement et l’évolution de la Base de Données de Sécurité Publique (BDSP) ;
 
 - 3,6 M€ CP ont été réglés pour la remise à niveau du réseau Rubis ;
 

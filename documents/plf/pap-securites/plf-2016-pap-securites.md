@@ -3122,7 +3122,12 @@ Périmètre National (métropole, outre-mer, gendarmeries spécialisées).
 
 Définition Les « missions périphériques » correspondent à des missions qui ne concernent pas directement la sécurité des personnes et des biens. Il s’agit concrètement des missions suivantes :
 
-– concours au ministère de la justice ; – garde des bâtiments publics ; – gardes, escortes et services d’ordre ; – procurations électorales ; – participations aux commissions administratives de sécurité et d’accessibilité ; – contrôles techniques des véhicules légers.
+- concours au ministère de la justice ;
+- garde des bâtiments publics ;
+- gardes, escortes et services d’ordre ;
+- procurations électorales ;
+- participations aux commissions administratives de sécurité et d’accessibilité ;
+- contrôles techniques des véhicules légers.
 
 Mode de calcul Sous indicateur 2.51 = volume horaire annuel d’activité consacré par la gendarmerie aux missions périphériques. Sous indicateur 2.52 = volume horaire annuel d’activité consacré par la gendarmerie aux missions périphériques, rapporté au volume horaire annuel d’activité opérationnelle.
 
@@ -3918,9 +3923,9 @@ Par rapport à 2015, le plafond d’emplois fait l’objet d’une augmentation 
 
 - + 184 ETPT correspondant à l’impact du schéma d’emplois pour 2016 : + 200 ETPT en création d'emplois sur le terrain, – 71 ETPT pour les suppressions de postes en administration centrale et + 55 ETPT au titre de l'annuité 2016 du plan lutte anti-terrorisme ;
 
-- – 1 ETPT au titre de l’actualisation de la mesure de périmètre visant à intégrer dans le plafond d’emplois du programme 152 les effectifs mis à la disposition de divers organismes extérieurs (+ 1 ETPT pour EDF et – 2 ETPT pour la Banque de France) ;
+- 1 ETPT au titre de l’actualisation de la mesure de périmètre visant à intégrer dans le plafond d’emplois du programme 152 les effectifs mis à la disposition de divers organismes extérieurs (+ 1 ETPT pour EDF et – 2 ETPT pour la Banque de France) ;
 
-- – 154 ETPT correspondant aux transferts : + 1 ETPT transféré depuis le programme 216 « Conduite et pilotage des politiques de l’intérieur » dans le cadre de la finalisation du transfert de l'application RAMSES ; + 1 ETPT transféré depuis le programme 176 « Police nationale » pour la mutualisation du maintien en condition opérationnelle (MCO) des bateaux GN et PN à Mayotte ; + 2 ETPT transférés depuis le programme 176 « Police nationale » dans le cadre du renforcement de la sous-direction des réseaux radio (SDR2) du service des technologies et des systèmes d'information de la sécurité intérieure (ST(SI)²) ; + 1 ETPT transféré depuis le programme 176 « Police nationale » dans le cadre du déplacement de l'hôpital de Belfort ; + 1 ETPT transféré depuis le programme 176 « Police nationale » dans le cadre de la sécurisation du système Schengen ; + 5 ETPT transférés depuis le programme 176 « Police nationale » pour les applications de la PN ;
+- 154 ETPT correspondant aux transferts : + 1 ETPT transféré depuis le programme 216 « Conduite et pilotage des politiques de l’intérieur » dans le cadre de la finalisation du transfert de l'application RAMSES ; + 1 ETPT transféré depuis le programme 176 « Police nationale » pour la mutualisation du maintien en condition opérationnelle (MCO) des bateaux GN et PN à Mayotte ; + 2 ETPT transférés depuis le programme 176 « Police nationale » dans le cadre du renforcement de la sous-direction des réseaux radio (SDR2) du service des technologies et des systèmes d'information de la sécurité intérieure (ST(SI)²) ; + 1 ETPT transféré depuis le programme 176 « Police nationale » dans le cadre du déplacement de l'hôpital de Belfort ; + 1 ETPT transféré depuis le programme 176 « Police nationale » dans le cadre de la sécurisation du système Schengen ; + 5 ETPT transférés depuis le programme 176 « Police nationale » pour les applications de la PN ;
 
 - 11 ETPT transférés au profit du programme 216 « Conduite et pilotage des politiques de l’intérieur » dans le cadre de la maîtrise d’œuvre des infrastructures de téléphonie, des réseaux fixes et du poste de travail ;
 

@@ -53,11 +53,14 @@ La mission fait apparaître un bilan stratégique.
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP) de même montant, sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories) ; – les crédits 2017.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP) de même montant, sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories) ;
+- les crédits 2017.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 

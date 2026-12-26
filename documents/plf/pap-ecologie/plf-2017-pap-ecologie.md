@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1640,11 +1644,11 @@ c) Les coûts de fonctionnement, que l’État finance seul : ces coûts sont é
 
 Outre le programme fonctionnel, les objectifs principaux de performance assignés au titulaire sont les suivants :
 
-·         entretenir, maintenir et renouveler les ouvrages et les équipements de l’autoroute L2  afin d’assurer la disponibilité, la sécurité et la pérennité de l’infrastructure ;
+- entretenir, maintenir et renouveler les ouvrages et les équipements de l’autoroute L2 afin d’assurer la disponibilité, la sécurité et la pérennité de l’infrastructure ;
 
-·         respecter les engagements pris par l’État dans le cadre des procédures de déclaration d’utilité publique, notamment sur les enjeux de développement durable ;
+- respecter les engagements pris par l’État dans le cadre des procédures de déclaration d’utilité publique, notamment sur les enjeux de développement durable ;
 
-·         faciliter l’exercice des missions de service public par l’exploitant.
+- faciliter l’exercice des missions de service public par l’exploitant.
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
@@ -1692,13 +1696,9 @@ Le financement de ces contrats, de même que les moyens de paiement couvrant les
 
 Le présent projet annuel de performance permet néanmoins de bien identifier les flux financiers concernés de deux façons :
 
-- ces crédits reviennent sur le programme « Infrastructures et services de transport » par voie de fonds
+- ces crédits reviennent sur le programme « Infrastructures et services de transport » par voie de fonds de concours et sont donc évalués à ce titre au niveau de chaque action concernée (actions 10 et 11) ;
 
-de concours et sont donc évalués à ce titre au niveau de chaque action concernée (actions 10 et 11) ;
-
-- l’AFITF étant un opérateur du programme 203, une présentation détaillée de son financement figure
-
-dans le volet « opérateurs » du projet annuel de performances. Concernant l’exécution financière des contrats de plan 2007-2013, prolongé en 2014, fin 2014, le taux final global de mise en place des ressources État des CPER atteint 86 %, les autorisations d’engagement mises en place au titre de la programmation 2015, n’ayant été que des reports de ressources 2014 des crédits CPER de l’AFITF au programme 203 et relevant donc du budget 2014 de l’AFITF. Le taux de mise en place des crédits (en AE) est compris entre 57% à 93% pour les régions métropolitaines.  En termes de crédits de paiement, le montant total, national restant à payer au titre des engagements de l’État, au titre des CPER 2007-2013, d’un montant total national de 2787,17 M€, s’élève à 742,9 M€ au 1er janvier 2016 (soit environ 26,6% des montants engagés au titre des crédits transports).
+- l’AFITF étant un opérateur du programme 203, une présentation détaillée de son financement figure dans le volet « opérateurs » du projet annuel de performances. Concernant l’exécution financière des contrats de plan 2007-2013, prolongé en 2014, fin 2014, le taux final global de mise en place des ressources État des CPER atteint 86 %, les autorisations d’engagement mises en place au titre de la programmation 2015, n’ayant été que des reports de ressources 2014 des crédits CPER de l’AFITF au programme 203 et relevant donc du budget 2014 de l’AFITF. Le taux de mise en place des crédits (en AE) est compris entre 57% à 93% pour les régions métropolitaines. En termes de crédits de paiement, le montant total, national restant à payer au titre des engagements de l’État, au titre des CPER 2007-2013, d’un montant total national de 2787,17 M€, s’élève à 742,9 M€ au 1er janvier 2016 (soit environ 26,6% des montants engagés au titre des crédits transports).
 
 ### Contrats de plan Etat-Régions 2015-2020 – Volet mobilité multimodale – programme 203
 
@@ -2937,7 +2937,14 @@ En effet, en remplacement de l’écotaxe poids lourds puis du péage de transit
 
 Les engagements pour 2017 ne sont pas encore connus. Le montant cumulé de restes à payer qui était de 11,8 Md€ à fin 2015 doit diminuer en 2016 (environ 11,4 Md€, du fait que le montant d’AE est inférieur au montant de CP), comme cela a déjà été le cas en 2014 et en 2015. Concernant les paiements, le budget 2017 de l’Agence devraient permettre d’assurer le financement des grandes opérations d’infrastructures lancées depuis 2005, notamment les lignes à grande vitesse en cours de construction et la poursuite des contrats de plan État-régions 2015-2020, ainsi que d’un certain nombre d’investissements de développement ou de sécurité dans les domaines routier, ferroviaire, portuaire, fluvial, multimodal et des transports collectifs d’agglomération. En 2017, les ressources prévisionnelles de l’AFITF ont vocation à financer :
 
-·         les travaux de construction des LGV Est Européenne (seconde phase), Sud-Europe-Atlantique (Tours-Bordeaux), Bretagne-Pays de la Loire (Le Mans-Rennes) et du contournement ferroviaire de Nîmes-Montpellier, ainsi que les travaux de reconnaissance préalables au tunnel Euralpin Lyon-Turin ; ·         la poursuite de la modernisation et la régénération du réseau fluvial ; ·         les appels à projet en cours pour les transports collectifs urbains, des contrats spécifiques à la modernisation du réseau de transports collectifs francilien (hors Grand Paris), des infrastructures routières et ferroviaires prévues dans le cadre du plan exceptionnel d’investissement (PEI) pour la Corse ; ·         les contrats de plan État-régions (volet ferroviaire, routier, portuaire et littoral, transports collectifs) ; ·         la dette Dailly dans le cadre de la clôture du contrat avec Écomouv ; ·         les travaux de réalisation la nouvelle route du littoral à La Réunion, de la liaison autoroutière L2 à Marseille, et d’amélioration de la sécurité de la route Centre Europe Atlantique ; ·         la poursuite du soutien au programme d’équipement du réseau ferré national en radiotéléphonie GSM-R, du financement des programmes de mise en sécurité des tunnels routiers et ferroviaires, des suppressions de passages à niveau, des mises aux normes des infrastructures pour leur accessibilité aux personnes à mobilité réduite, ainsi que des aménagements de régénération, de sécurité et de gestion de trafic sur le réseau routier national et de mise en sécurité des tunnels ; ·         la poursuite de la modernisation des matériels roulants des trains d’équilibre du territoire. Ces moyens et leur répartition traduisent à la fois l’orientation du Gouvernement en faveur d’une remise à niveau de toutes les infrastructures de transport, d’une meilleure desserte du territoire national et d’un niveau de service élevé en faveur des déplacements du quotidien, mais aussi sa volonté de rééquilibrage effectif entre les différents modes de transport, au profit des modes alternatifs à la route, dans le cadre de la transition écologique.
+- les travaux de construction des LGV Est Européenne (seconde phase), Sud-Europe-Atlantique (Tours-Bordeaux), Bretagne-Pays de la Loire (Le Mans-Rennes) et du contournement ferroviaire de Nîmes-Montpellier, ainsi que les travaux de reconnaissance préalables au tunnel Euralpin Lyon-Turin ;
+- la poursuite de la modernisation et la régénération du réseau fluvial ;
+- les appels à projet en cours pour les transports collectifs urbains, des contrats spécifiques à la modernisation du réseau de transports collectifs francilien (hors Grand Paris), des infrastructures routières et ferroviaires prévues dans le cadre du plan exceptionnel d’investissement (PEI) pour la Corse ;
+- les contrats de plan État-régions (volet ferroviaire, routier, portuaire et littoral, transports collectifs) ;
+- la dette Dailly dans le cadre de la clôture du contrat avec Écomouv ;
+- les travaux de réalisation la nouvelle route du littoral à La Réunion, de la liaison autoroutière L2 à Marseille, et d’amélioration de la sécurité de la route Centre Europe Atlantique ;
+- la poursuite du soutien au programme d’équipement du réseau ferré national en radiotéléphonie GSM-R, du financement des programmes de mise en sécurité des tunnels routiers et ferroviaires, des suppressions de passages à niveau, des mises aux normes des infrastructures pour leur accessibilité aux personnes à mobilité réduite, ainsi que des aménagements de régénération, de sécurité et de gestion de trafic sur le réseau routier national et de mise en sécurité des tunnels ;
+- la poursuite de la modernisation des matériels roulants des trains d’équilibre du territoire. Ces moyens et leur répartition traduisent à la fois l’orientation du Gouvernement en faveur d’une remise à niveau de toutes les infrastructures de transport, d’une meilleure desserte du territoire national et d’un niveau de service élevé en faveur des déplacements du quotidien, mais aussi sa volonté de rééquilibrage effectif entre les différents modes de transport, au profit des modes alternatifs à la route, dans le cadre de la transition écologique.
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2017 Infrastructures et services de transports OPÉRATEURS Programme n° 203 97 -->
@@ -5030,7 +5037,7 @@ Pour protéger la ressource, la directive cadre sur l'eau (DCE) a fixé un objec
 
 La gestion intégrée de la ressource en eau est organisée en premier lieu par l'intervention des opérateurs du programme (les agences de l’eau en métropole, les offices de l’eau en outre-mer ainsi que l’office national de l'eau et des milieux aquatiques – ONEMA). Les agences et les offices de l'eau  :
 
-– assurent la perception de redevances pour le financement de projets selon les principes de « pollueur payeur » et « l’eau paye l’eau », – procèdent à la bancarisation et à la mise à disposition de certaines données, – participent à la planification en liaison avec les directions régionales de l’environnement, de l’aménagement et du logement (DREAL) compétentes sur les bassins hydrographiques, – sont chargés d’aider les collectivités territoriales à appliquer la directive « eaux résiduaires urbaines » (DERU), notamment pour le maintien du niveau d’efficacité des systèmes d’assainissement pour le temps sec et l’amélioration des performances en matière de gestion et de traitement des eaux collectées par temps de pluie pour les années à venir. L'ONEMA développe les savoirs sur l’eau et les milieux aquatiques (orientation des programmes de recherche), informe sur l'état des ressources, des milieux aquatiques et leurs usages, acquiert des données de terrain et assure des missions de contrôle des usages de l'eau en collaborant avec les services de l’État en département.
+- assurent la perception de redevances pour le financement de projets selon les principes de « pollueur payeur » et « l’eau paye l’eau », – procèdent à la bancarisation et à la mise à disposition de certaines données, – participent à la planification en liaison avec les directions régionales de l’environnement, de l’aménagement et du logement (DREAL) compétentes sur les bassins hydrographiques, – sont chargés d’aider les collectivités territoriales à appliquer la directive « eaux résiduaires urbaines » (DERU), notamment pour le maintien du niveau d’efficacité des systèmes d’assainissement pour le temps sec et l’amélioration des performances en matière de gestion et de traitement des eaux collectées par temps de pluie pour les années à venir. L'ONEMA développe les savoirs sur l’eau et les milieux aquatiques (orientation des programmes de recherche), informe sur l'état des ressources, des milieux aquatiques et leurs usages, acquiert des données de terrain et assure des missions de contrôle des usages de l'eau en collaborant avec les services de l’État en département.
 
 Pour maintenir ou restaurer le bon état des eaux, atteindre les objectifs des directives sectorielles (ex : Nitrates), une police de l’environnement avec des prérogatives adaptées et des compétences techniques reconnues est nécessaire. Celle-ci s’appuie sur des outils de police administrative et de police judiciaire en application de l'ordonnance n° 2012-34 du 11 janvier 2012 portant simplification, réforme et harmonisation des dispositions de police administrative et de police judiciaire du code de l'environnement.
 
@@ -5423,23 +5430,23 @@ Génération CPER 2015-2020
 
 Dans le prolongement de la circulaire du Premier ministre en date du 2 août 2013 qui commente les orientations prises par le gouvernement pour conduire le plan « Investir pour la France », la nouvelle génération de contrats de projets État-régions (CPER) 2015-2020 qui s’ouvre s’inscrit dans le cadre de la politique d’égalité des territoires. Elle se veut innovante et résolument axée sur la transition écologique qui, pour ce qui concerne le volet territorial, représente l’un des cinq axes majeurs retenus pour conduire la contractualisation avec les régions. Les neuf grandes thématiques suivantes, socle d’élaboration d’une future stratégie nationale, peuvent caractériser les actions en faveur de la transition écologique déclinées sur les territoires :
 
-·         développer des territoires durables et résilients ;
+- développer des territoires durables et résilients ;
 
-·         s’engager dans l’économie circulaire et sobre en carbone ;
+- s’engager dans l’économie circulaire et sobre en carbone ;
 
-·         inventer de nouveaux modèles économiques et financiers ;
+- inventer de nouveaux modèles économiques et financiers ;
 
-·         orienter la production de connaissances, la recherche et l’innovation vers la transition écologique ;
+- orienter la production de connaissances, la recherche et l’innovation vers la transition écologique ;
 
-·         éduquer, former et sensibiliser à la transition écologique, ainsi qu’à la préservation des patrimoines et paysages culturels et naturels ;
+- éduquer, former et sensibiliser à la transition écologique, ainsi qu’à la préservation des patrimoines et paysages culturels et naturels ;
 
-·         accompagner la mutation écologique des activités économiques ;
+- accompagner la mutation écologique des activités économiques ;
 
-·         protéger les populations, atténuer les impacts et accompagner la transformation des modes de vie ;
+- protéger les populations, atténuer les impacts et accompagner la transformation des modes de vie ;
 
-·         mobiliser les acteurs à toutes les échelles ;
+- mobiliser les acteurs à toutes les échelles ;
 
-·         promouvoir le développement durable au niveau communautaire et international.
+- promouvoir le développement durable au niveau communautaire et international.
 
 Par ailleurs, la dimension patrimoniale est aussi prise en compte pour aborder la nouvelle génération de contrats. De fait, le patrimoine culturel contribue à l’émergence d’un sentiment d’appartenance pour les populations autour de l’identité d’un territoire. La préservation d’un patrimoine très riche (ressources naturelles, paysagères, culturelles) et sa valorisation constituent donc un enjeu majeur en termes d’aménagement durable et d'adaptation aux changements climatiques. La recherche de la qualité architecturale, urbaine et paysagère y contribue fortement.
 
@@ -5796,7 +5803,9 @@ Au titre de la politique de préservation de la biodiversité, cette action vise
 
 Trois leviers d’actions sont privilégiés :
 
-✔ développer et renforcer les missions d’animation et de pilotage des opérateurs par la mise en œuvre des contrats d’objectifs ainsi que la création et la diffusion d’outils et de procédures ; ✔ développer des systèmes d’informations environnementaux en renforçant la connaissance du patrimoine naturel et de son évolution. La mise en œuvre du système d’information sur la nature et les paysages (SINP), tel qu’identifié dans la SNB, et la poursuite des inventaires et de la cartographie naturalistes s’inscrivent dans cette perspective ; ✔ perfectionner les processus partenariaux aptes à produire des consensus et à intégrer la préservation de la biodiversité dans les politiques publiques. De tels processus assurent la mise en œuvre de la SNB et permettent de mobiliser davantage les partenaires, y compris les collectivités territoriales et les entreprises privées.
+- développer et renforcer les missions d’animation et de pilotage des opérateurs par la mise en œuvre des contrats d’objectifs ainsi que la création et la diffusion d’outils et de procédures ;
+- développer des systèmes d’informations environnementaux en renforçant la connaissance du patrimoine naturel et de son évolution. La mise en œuvre du système d’information sur la nature et les paysages (SINP), tel qu’identifié dans la SNB, et la poursuite des inventaires et de la cartographie naturalistes s’inscrivent dans cette perspective ;
+- perfectionner les processus partenariaux aptes à produire des consensus et à intégrer la préservation de la biodiversité dans les politiques publiques. De tels processus assurent la mise en œuvre de la SNB et permettent de mobiliser davantage les partenaires, y compris les collectivités territoriales et les entreprises privées.
 
 Les politiques de l’eau et de la biodiversité disposent d’un outil commun avec la mise en place d’un pilotage unifié des polices de l’eau et de la nature, sous l’autorité des préfets de département, grâce au rapprochement des services de l’État et des établissements publics dont les missions comprennent la recherche et la constatation des infractions (Office National de la Chasse et de la Faune Sauvage – ONCFS, Office National de l’Eau et des Milieux Aquatiques – ONEMA, Parcs nationaux, Office National des Forêts – ONF, etc.).
 
@@ -5863,7 +5872,9 @@ Les fonds de concours et d’attribution de produits attendus (10,58 M€) pourr
 
 Les actions conduites renvoient en grande partie :
 
-✔ aux obligations internationales de la France aux termes des conventions internationales de protection d’espèces marines ; ✔ à la réglementation communautaire (directive cadre sur l’eau – DCE, directive cadre stratégie milieu marin – DCSMM) ; ✔ à la convention relative à la lutte contre les pollutions marines accidentelles.
+- aux obligations internationales de la France aux termes des conventions internationales de protection d’espèces marines ;
+- à la réglementation communautaire (directive cadre sur l’eau – DCE, directive cadre stratégie milieu marin – DCSMM) ;
+- à la convention relative à la lutte contre les pollutions marines accidentelles.
 
 Les crédits programmés dans le cadre du triennal sont en légère hausse en particulier du fait des engagements pris au niveau européen (DCSMM) mais également du fait d’engagements de niveau national issus notamment de la table-ronde « biodiversité marine, mers et océans » de la conférence environnementale de 2013.
 
@@ -5929,7 +5940,9 @@ Le comité national de suivi pour la mise en œuvre de la stratégie nationale d
 
 Par ailleurs, l’État apportera également son soutien aux partenaires associatifs suivants :
 
-✔ Rivages de France, qui regroupe les gestionnaires de terrains du Conservatoire de l’espace littoral et des rivages lacustres (CELRL) ; ✔ l’Association nationale des élus du littoral (ANEL), acteur majeur de la stratégie nationale pour la mer et le littoral ; ✔ et enfin EUCC – France, le Réseau Européen des Littoraux, association qui a pour objet de promouvoir une gestion intégrée des espaces côtiers en rapprochant élus, scientifiques, experts, gestionnaires, praticiens et représentants de la société civile.
+- Rivages de France, qui regroupe les gestionnaires de terrains du Conservatoire de l’espace littoral et des rivages lacustres (CELRL) ;
+- l’Association nationale des élus du littoral (ANEL), acteur majeur de la stratégie nationale pour la mer et le littoral ;
+- et enfin EUCC – France, le Réseau Européen des Littoraux, association qui a pour objet de promouvoir une gestion intégrée des espaces côtiers en rapprochant élus, scientifiques, experts, gestionnaires, praticiens et représentants de la société civile.
 
 <!-- tableau id=p187-t288 pages=187 -->
 c) Études et connaissances sur les milieux marins
@@ -8508,11 +8521,12 @@ Les sujets de recherche et développement de l’IGN sont motivés par des quest
 
 À cette fin, la recherche de l’Institut porte sur deux champs principaux :
 
-– les référentiels, méthodes et outils de référencement pour l’emploi conjoint d’informations de différentes sources ; – les méthodes d’analyse et de dérivation de représentations exploitables par un utilisateur dans le cadre de thématiques en aval de ces données.
+- les référentiels, méthodes et outils de référencement pour l’emploi conjoint d’informations de différentes sources ;
+- les méthodes d’analyse et de dérivation de représentations exploitables par un utilisateur dans le cadre de thématiques en aval de ces données.
 
 Les objectifs de recherche énoncés viseront ainsi :
 
-– à l’enrichissement des référentiels, soit :
+- à l’enrichissement des référentiels, soit :
 
 - améliorer la référence géodésique internationale ITRF (International Terrestrial Reference Frame) et ainsi renforcer le rôle central de l’IGN sur le plan international en la matière pour les applications scientifiques, la caractérisation régionale (notamment européenne) des références d’altitude et de leur relation avec le champ de pesanteur terrestre, ainsi que les procédés relatifs aux observations ou combinaisons d’observations qui concourent à l’élaboration de ces référentiels ;
 
@@ -8525,19 +8539,26 @@ Les objectifs de recherche énoncés viseront ainsi :
 <!-- p. 258 -->
 <!-- entete-page: 258 Expertise, information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-– à la contribution aux services qui facilitent l’emploi de ces référentiels (visualisation, comparaison et fusion de schémas de données, saisie d’information, etc.).
+- à la contribution aux services qui facilitent l’emploi de ces référentiels (visualisation, comparaison et fusion de schémas de données, saisie d’information, etc.).
 
 Par ailleurs, une unité de recherche visant à optimiser le dispositif d’inventaire et à accroître les capacités de production d’informations dans le champ forestier a été constituée, le laboratoire d’inventaire forestier (LIF), basé à Nancy. Ce dernier a vocation à travailler en lien étroit avec les acteurs de recherche du campus nancéien. En matière de développement, l’institut a pour objectif de mener les actions nécessaires à la refonte de son système d’information métier, en vue de répondre aux enjeux d’évolution des données d’autorité et de développement de nouveaux produits et de services dérivés. En effet, des services applicatifs de toute nature s’appuient sur les informations géographiques et forestières. Il existe une forte attente dans ce domaine, tant au niveau des professionnels (du secteur public et du secteur privé) pour accroître l’efficacité de leurs activités liées au territoire qu’au niveau des particuliers pour améliorer leur quotidien au travers d’applications tirant profit de la géolocalisation des informations. Par ailleurs, la mise en place de processus collaboratifs (« community sourcing » et « crowdsourcing ») permettant, via Internet et les moyens de communication mobiles, aux professionnels et aux citoyens d’être acteurs de la satisfaction de leurs propres besoins et ainsi de mieux s’approprier les données.
 
 La refonte globale du système d’information métier de l’institut consiste ainsi à passer :
 
-– d’une logique de filières de collecte dédiées (en fonction des capteurs utilisés) à celle d’un système d’observation couvrant l’ensemble des besoins induits par les activités de production ; – d’une logique de bases de données réparties à celle d’une infrastructure de données, unifiée et partagée ; – d’une logique d’outils spécifiques à celle d’un système de production intégré, garantissant la maîtrise des produits et facilitant la réactivité pour de nouveaux produits et services ; – d’une logique de moyens de diffusion hétérogènes à celle d’un système de diffusion adapté multi-utilisateurs ; – d’une logique de processus essentiellement séquentiel et organisé en cycles à un système d’information dynamique, connecté en boucles réactives avec un ensemble d’acteurs partenaires.
+- d’une logique de filières de collecte dédiées (en fonction des capteurs utilisés) à celle d’un système d’observation couvrant l’ensemble des besoins induits par les activités de production ;
+- d’une logique de bases de données réparties à celle d’une infrastructure de données, unifiée et partagée ;
+- d’une logique d’outils spécifiques à celle d’un système de production intégré, garantissant la maîtrise des produits et facilitant la réactivité pour de nouveaux produits et services ;
+- d’une logique de moyens de diffusion hétérogènes à celle d’un système de diffusion adapté multi-utilisateurs ;
+- d’une logique de processus essentiellement séquentiel et organisé en cycles à un système d’information dynamique, connecté en boucles réactives avec un ensemble d’acteurs partenaires.
 
 Enfin, l’IGN a déjà démontré son aptitude à valoriser des technologies nouvelles, obtenir des gains de productivité ou proposer des données de qualité accrue. Le contexte actuel, marqué par la croissance exponentielle et la diversification des usages de l’information géographique et forestière ainsi que par la complexification des besoins à satisfaire, renforce à la fois le besoin d’innovation –en particulier d’innovation produit– et la nécessité de raccourcissement des délais associés. L’institut s’est donc résolument engagé dans une démarche d’accélération de son adaptation au contexte en offrant des prestations de pointe en réponse aux enjeux nouveaux dans le domaine de la géomatique appliquée, et en mettant en place une politique de partenariat avec l’industrie plus active et plus structurée, notamment avec les petites et moyennes entreprises ou les « jeunes pousses ».
 
 ### Cette démarche d’innovation renforcée consiste, pour l’Institut :
 
-– à identifier et à analyser des résultats de recherche et de développement pour lesquels une valorisation interne ou via des partenaires peut être envisagée ; – à mettre en place des moyens techniques et méthodologiques fluidifiant les interactions entre les acteurs ; – à développer une politique de partenariats industriels. À titre d’exemple, l’Institut développe un partenariat industriel pour la fabrication d’une caméra photogrammétrique légère embarquée sur drones ; – à faire monter en puissance le dispositif IGNfab qui propose d’aider les petites et moyennes entreprises à développer des produits et services innovants utilisant la description du territoire et la géolocalisation dans les secteurs de l’environnement, de l’aménagement du territoire, de l’urbanisme, de l’agriculture, de l’exploitation de la forêt, de l’énergie, des transports, de la défense et de la sécurité, de l’éducation, de la santé, du tourisme, de la culture, etc. Au moyen d’appels à projets, l’Institut sélectionne des PME afin de les aider dans le développement de leurs projets en mettant à leur disposition, son conseil, son expertise, ses développeurs, en donnant accès à ses données, à ses plate-formes de développement et à des matériels spécifiques ; ainsi qu’en leur offrant une ouverture vers son réseau institutionnel et commercial. Par ailleurs, IGNfab s’inscrit dans la démarche GreenTech verte mise en place par le ministère de l’environnement, de l’énergie et de la mer.
+- à identifier et à analyser des résultats de recherche et de développement pour lesquels une valorisation interne ou via des partenaires peut être envisagée ;
+- à mettre en place des moyens techniques et méthodologiques fluidifiant les interactions entre les acteurs ;
+- à développer une politique de partenariats industriels. À titre d’exemple, l’Institut développe un partenariat industriel pour la fabrication d’une caméra photogrammétrique légère embarquée sur drones ;
+- à faire monter en puissance le dispositif IGNfab qui propose d’aider les petites et moyennes entreprises à développer des produits et services innovants utilisant la description du territoire et la géolocalisation dans les secteurs de l’environnement, de l’aménagement du territoire, de l’urbanisme, de l’agriculture, de l’exploitation de la forêt, de l’énergie, des transports, de la défense et de la sécurité, de l’éducation, de la santé, du tourisme, de la culture, etc. Au moyen d’appels à projets, l’Institut sélectionne des PME afin de les aider dans le développement de leurs projets en mettant à leur disposition, son conseil, son expertise, ses développeurs, en donnant accès à ses données, à ses plate-formes de développement et à des matériels spécifiques ; ainsi qu’en leur offrant une ouverture vers son réseau institutionnel et commercial. Par ailleurs, IGNfab s’inscrit dans la démarche GreenTech verte mise en place par le ministère de l’environnement, de l’énergie et de la mer.
 
 <!-- p. 259 -->
 <!-- entete-page: PLF 2017 Expertise, information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 259 -->
@@ -8548,7 +8569,9 @@ Enfin, l’IGN a déjà démontré son aptitude à valoriser des technologies no
 
 Ces crédits sont consacrés au développement des usages de l’information géographique, notamment dans le cadre de la mise en œuvre des exigences de la directive européenne INSPIRE pour laquelle un pré-contentieux a été ouvert fin 2015 par la Commission européenne contre la France. Les dépenses correspondent à la poursuite ou à la mise en œuvre de diverses actions :
 
-– le fonctionnement du Géocatalogue, mis en œuvre par le Bureau de recherches géologiques et minières (BRGM), permettant de cataloguer les métadonnées et donc de rechercher les informations géographiques sur Internet grâce à un moteur de recherche, conformément aux obligations de la directive européenne Inspire. Cette action concerne notamment la maintenance corrective et évolutive du Géocatalogue et de l’outil Géosource (logiciel de catalogage, version française du produit libre international Geonetwork). Elle fait l’objet d’une convention entre le ministère et le BRGM, par laquelle le ministère s’engage à financer la prestation réalisée par le BRGM à hauteur de 354 000 € en AE et 424 000 € en CP ; – l’organisation de la conférence européenne Inspire 2017. Cette conférence technique est organisée par chaque Etat membre à tour de rôle ; pour 2017, il a été proposé d’organiser cette conférence en commun avec l’Allemagne ce qui permet de réduire le montant demandé à 50 000 € en AE = CP en 2017 ; – l’animation du projet national Prodige concernant la mise en œuvre des plate-formes régionales de partage et de mutualisation de l’information géographique, permettant ainsi de respecter les exigences de la directive Inspire. Cette action concerne notamment la maintenance corrective et évolutive de l’outil Prodige. Elle nécessite un financement de 109 800 € en AE = CP en 2017.
+- le fonctionnement du Géocatalogue, mis en œuvre par le Bureau de recherches géologiques et minières (BRGM), permettant de cataloguer les métadonnées et donc de rechercher les informations géographiques sur Internet grâce à un moteur de recherche, conformément aux obligations de la directive européenne Inspire. Cette action concerne notamment la maintenance corrective et évolutive du Géocatalogue et de l’outil Géosource (logiciel de catalogage, version française du produit libre international Geonetwork). Elle fait l’objet d’une convention entre le ministère et le BRGM, par laquelle le ministère s’engage à financer la prestation réalisée par le BRGM à hauteur de 354 000 € en AE et 424 000 € en CP ;
+- l’organisation de la conférence européenne Inspire 2017. Cette conférence technique est organisée par chaque Etat membre à tour de rôle ; pour 2017, il a été proposé d’organiser cette conférence en commun avec l’Allemagne ce qui permet de réduire le montant demandé à 50 000 € en AE = CP en 2017 ;
+- l’animation du projet national Prodige concernant la mise en œuvre des plate-formes régionales de partage et de mutualisation de l’information géographique, permettant ainsi de respecter les exigences de la directive Inspire. Cette action concerne notamment la maintenance corrective et évolutive de l’outil Prodige. Elle nécessite un financement de 109 800 € en AE = CP en 2017.
 
 #### Dépenses d’intervention :
 
@@ -9034,21 +9057,21 @@ Tableau de financement abrégé (en milliers d’euros)
 
 La subvention pour charges de service public a été inscrite au budget initial 2016 à 92,7 M€. S’y ajoutent 7,5 M€ de prévision de financements publics attachés à des projets réalisés en partenariats, qui représentent une part non négligeable des ressources propres de l’établissement. Pour nouer ces partenariats l’IGN a mis en place de nouvelles instances d’écoute des besoins dans les régions auprès des acteurs nationaux. Ces financements proviennent ainsi :
 
-· des collectivités territoriales (incluant une part FEDER) pour des projets de création d’un référentiel d’occupation du sol à grande échelle (OCS-GE), de réalisation d’une ortho-image à haute résolution et de levée LIDAR en milieu forestier ;
+- des collectivités territoriales (incluant une part FEDER) pour des projets de création d’un référentiel d’occupation du sol à grande échelle (OCS-GE), de réalisation d’une ortho-image à haute résolution et de levée LIDAR en milieu forestier ;
 
-· de la part de l’agence nationale de la recherche (ANR) notamment à travers le projet GEOSUD ;
+- de la part de l’agence nationale de la recherche (ANR) notamment à travers le projet GEOSUD ;
 
-· de l’office nationale de l’eau et des milieux aquatiques (ONEMA) pour la réalisation des bases de données de référentiels hydrographiques à grande et moyenne échelle : TOPAGE et CARTHAGE ;
+- de l’office nationale de l’eau et des milieux aquatiques (ONEMA) pour la réalisation des bases de données de référentiels hydrographiques à grande et moyenne échelle : TOPAGE et CARTHAGE ;
 
-· de l’État pour 3,75 M€ avec différents projets : CARHAB avec le Ministère de l’environnement de l’énergie et de la mer concernant une cartographie des végétations naturelles et semi-naturelles du territoire métropolitain, le RGFOR avec le ministère de l’agriculture de l’agroalimentaire et de la foret pour la poursuite d’un référentiel géographique forestier, avec le ministère de l’éducation nationale pour la maintenance annuelle du service EDUGEO ;
+- de l’État pour 3,75 M€ avec différents projets : CARHAB avec le Ministère de l’environnement de l’énergie et de la mer concernant une cartographie des végétations naturelles et semi-naturelles du territoire métropolitain, le RGFOR avec le ministère de l’agriculture de l’agroalimentaire et de la foret pour la poursuite d’un référentiel géographique forestier, avec le ministère de l’éducation nationale pour la maintenance annuelle du service EDUGEO ;
 
-· des opérateurs du PIA pour six projets retenus au titre de l’appel à projet du programme investissement d’avenir.
+- des opérateurs du PIA pour six projets retenus au titre de l’appel à projet du programme investissement d’avenir.
 
 Pour 2016, les ressources propres sont quant à elles en léger retrait, 75,89 M€ contre 76,54 M€ constaté au compte financier 2015. Cette baisse des ressources propres, tient notamment à la baisse des recettes issues de deux grands contrats conclus avec les ministères en charge de l’agriculture, d’une part pour la refonte du registre parcellaire graphique (RPG) qui sert de support pour les déclarations annuelles des exploitants agricoles et pour l’instruction et les contrôles des aides de la politique agricole commune (PAC), d’autre part avec le projet TOPOBASE qui arrive à son terme. Réalisé à hauteur de 15,64 M€ en 2015 pour le RPG, les prévisions de recettes en 2016 pour le même projet n’étaient que de 11,9 M€ au moment du vote du budget initial. Pour TOPOBASE, les recettes 2015 sont de 10,26 M€ contre une prévision de 6,25 M€ inscrits au BI 2016. Cette baisse important est en partie compensée par la signature d’un contrat important avec le ministère en charge de la défense dans le cadre du projet GEOMAPS pour un montant de recettes prévisionnelles de 13,97 M€ au BI 2016.
 
 Concernant les activités traditionnelles, la prévision budgétaire 2016 en matière de recettes tient compte des évolutions observées dans le secteur, aussi bien pour le grand public que chez les professionnels.
 
-· S’agissant du marché grand public, sa plus grande part est encore réalisée sur la carte papier, dont le marché recule de 7 à 10 % par an en volume. Des hausses tarifaires et le développement de convergences entre la carte et le support numérique contribuent à compenser en partie cette érosion structurelle des ventes. À ce titre, l’institut pour son BI 2016 affiche un objectif de stabilisation des recettes issues du marché grand public à hauteur de 11,49 M€ contre 10,97 M€ constaté au compte financier 2015. · Concernant le marché professionnel, il est pour l’essentiel un marché de vente de données géographiques, lesquelles connaissent une perte de valeur commerciale. Pour freiner la perte de valeur des données brutes, l’IGN poursuivra ses efforts d’adaptation afin de favoriser un élargissement d’utilisations et le développement de services associés aux données (actualisation, croisements, etc,). Cet effort constituera un test de la capacité de l’IGN à s’adapter. Dans ce contexte, pour 2016, l’IGN anticipe donc des recettes commerciales à hauteur de 12,76 M€. · Pour 2016, le chiffre d’affaires issu du marché Défense Espace est attendu en baisse à hauteur de 10,1 M€ en 2016 contre 14,68 M€ inscrit au compte financier 2015. Cette baisse est compensée par la hausse de recettes attendues sur le projet Geomaps.
+- S’agissant du marché grand public, sa plus grande part est encore réalisée sur la carte papier, dont le marché recule de 7 à 10 % par an en volume. Des hausses tarifaires et le développement de convergences entre la carte et le support numérique contribuent à compenser en partie cette érosion structurelle des ventes. À ce titre, l’institut pour son BI 2016 affiche un objectif de stabilisation des recettes issues du marché grand public à hauteur de 11,49 M€ contre 10,97 M€ constaté au compte financier 2015. · Concernant le marché professionnel, il est pour l’essentiel un marché de vente de données géographiques, lesquelles connaissent une perte de valeur commerciale. Pour freiner la perte de valeur des données brutes, l’IGN poursuivra ses efforts d’adaptation afin de favoriser un élargissement d’utilisations et le développement de services associés aux données (actualisation, croisements, etc,). Cet effort constituera un test de la capacité de l’IGN à s’adapter. Dans ce contexte, pour 2016, l’IGN anticipe donc des recettes commerciales à hauteur de 12,76 M€. · Pour 2016, le chiffre d’affaires issu du marché Défense Espace est attendu en baisse à hauteur de 10,1 M€ en 2016 contre 14,68 M€ inscrit au compte financier 2015. Cette baisse est compensée par la hausse de recettes attendues sur le projet Geomaps.
 
 Les charges de personnel inscrites au budget initial 2016 (114,81 M€) sont en hausse de 1,6 % par rapport au compte financier 2015 (112,98 M€). Cette évolution s’explique notamment par une hausse prévisionnelle due au GVT (0,66 M€) ainsi que des prévisions de dépenses liées à la relocalisation des activités aériennes pour 0,9 M€.
 
@@ -12167,7 +12190,7 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 ### Action 1 « prévention des risques technologiques et des pollutions » :
 
-– « Installations classées » et « risques chroniques » :
+- « Installations classées » et « risques chroniques » :
 
 - surveillance et métrologie des polluants dans les environnements ouverts et intérieurs, y compris sur les matériaux de taille nanométrique ; modélisation des expositions dues aux transferts environnementaux (Modu l'ERS) ; prévision d’épisodes de pollution de l’air (Prev’air) ; biodisponibilité pour l’homme et biomonito-ring des espèces ; amélioration des outils et procédures d’analyse et de détection des polluants ; interopérabi-lité des données spatialisées (INS : Inventaire National Spatialisé), des émissions de polluants industriels (ICPE) et autres (naturels et anthropiques) ; inégalités environnementales et plans nationaux santé-environne-ment (PNSE) successifs, expérimentations pilotes, notamment pour la mise en œuvre des directives ;
 
@@ -12177,7 +12200,7 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 - cellule d’aide aux situations d’urgence (CASU) ; poursuite de l’adaptation et de la mise en œuvre de la poli-tique de prévention des risques technologiques : amélioration de l’appui à la gestion de situations acciden-telles locales.
 
-– « Sécurité industrielle » :
+- « Sécurité industrielle » :
 
 - études pour adapter la réglementation de l'hygiène et de la sécurité au travail dans les industries extrac-tives ; analyse et gestion des risques liés à la présence d'anciennes exploitations minières ; risque profession-nel sur les poussières de carrières ; études de sécurité industrielle sur les stockages souterrains (hydrocar-bures, CO2, déchets) en phase d'exploitation et après abandon, veille technologique sur les risques liés aux hydrocarbures non conventionnels,
 
@@ -12188,7 +12211,7 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 - accompagnement des technologies émergentes de stockage de l’énergie tant à des fins de mobilité (batte-ries et piles à combustible pour véhicules) que stationnaire (super-capacités, stockage souterrain d’air compri - mé ou d’hydrogène, STEP…) et tout au long du cycle de vie, y compris recyclage.
 
-– « Substances et produits chimiques » :
+- « Substances et produits chimiques » :
 
 - appui scientifique et technique à la détection et à la gestion des risques émergents (perturbateurs endocri-niens, radiofréquences, nanotechnologies…) ; appui à la reconnaissance de méthodes permettant de caracté-riser ces risques émergents tant en termes chroniques qu’accidentels ; appui à la validation de méthodes al-ternatives en expérimentation animale ;
 
@@ -12196,7 +12219,7 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 ### Action 10 « prévention des risques naturels et hydrauliques » :
 
-– « travaux de prévention des risques naturels » : travaux d’évaluation et de maîtrise des risques naturels liés aux mouvements de terrain et aux anciennes exploitations des ressources du sous-sol (mouvements de terrain, gaz, eau) ; appui à la mise en œuvre du récent Plan National Cavités (pilotage du groupe R&D inter-établissements, appui au lancement des PAPRICA (plans d’action pour la prévention du risque cavités)) ;
+- « travaux de prévention des risques naturels » : travaux d’évaluation et de maîtrise des risques naturels liés aux mouvements de terrain et aux anciennes exploitations des ressources du sous-sol (mouvements de terrain, gaz, eau) ; appui à la mise en œuvre du récent Plan National Cavités (pilotage du groupe R&D inter-établissements, appui au lancement des PAPRICA (plans d’action pour la prévention du risque cavités)) ;
 
 - appui technique au service de l’énergie électrique, des grands barrages et de l’hydraulique (ouvrages hy-drauliques, conduites forcées…) ;
 
@@ -12210,15 +12233,15 @@ Sont financées par ce programme les activités du LCSQA sur la qualité de l’
 
 Le contrat d’objectifs 2016-2020 de l’INERIS décline l’activité de recherche suivant les cinq objectifs suivants :
 
-– viser l’excellence et la pertinence de la recherche appliquée ;
+- viser l’excellence et la pertinence de la recherche appliquée ;
 
-– développer les connaissances sur la sécurité, l’impact et l’efficacité environnementale des innovations technologiques nécessaires à la transition énergétique et au développement de l’économie circulaire ;
+- développer les connaissances sur la sécurité, l’impact et l’efficacité environnementale des innovations technologiques nécessaires à la transition énergétique et au développement de l’économie circulaire ;
 
-– sécuriser l’innovation en enrichissant, dès les premiers signaux, les connaissances sur les questions émergentes ;
+- sécuriser l’innovation en enrichissant, dès les premiers signaux, les connaissances sur les questions émergentes ;
 
-– analyser et spatialiser les expositions et les risques pour aider à la décision à l’échelle d’un site industriel ou d’un territoire ;
+- analyser et spatialiser les expositions et les risques pour aider à la décision à l’échelle d’un site industriel ou d’un territoire ;
 
-– développer les connaissances sur les propriétés et le comportement des substances et produits dans les organismes et les milieux.
+- développer les connaissances sur les propriétés et le comportement des substances et produits dans les organismes et les milieux.
 
 <!-- p. 355 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Prévention des risques Programme n° 181 355 -->
@@ -16005,7 +16028,8 @@ Elle s’organise autour des  projets suivants  :
 
 - des projets essentiellement « métier » :
 
-·          sur la base de la feuille de route de modernisation du SI RH et des objectifs à atteindre, mise en œuvre des premières étapes de la trajectoire de transformation en vue de la simplification et de l’optimisation des processus RH  ; ·           poursuite des travaux sur l’intégration du  réglementaire via la convergence vers le noyau RH FPE (niveau ministériel).
+- sur la base de la feuille de route de modernisation du SI RH et des objectifs à atteindre, mise en œuvre des premières étapes de la trajectoire de transformation en vue de la simplification et de l’optimisation des processus RH ;
+- poursuite des travaux sur l’intégration du réglementaire via la convergence vers le noyau RH FPE (niveau ministériel).
 
 - des projets de nature plus technique :
 

@@ -1257,9 +1257,7 @@ ou d’autres agences comme l’Institut National du Cancer (INCa) et l’ANRS-M
 
 Infectieuses émergentes (ANRS- MIE). En complément, d’autres programmes contribuent au financement via des appels à projets pour la recherche, comme par exemple, les appels à projets du programme national de recherche environnement-santé-travail (PNR EST) dont l’Anses est l’opérateur pour le compte des ministères chargés de l’environnement et du travail, afin de développer les connaissances en appui aux politiques publiques et aux travaux d’évaluation des risques sanitaires,
 
-- la recherche clinique, impliquant des volontaires sains ou patients, est financée sur le budget de la sécurité sociale par les missions d’enseignement, de recherche, de référence et d’innovation (MERRI) qui font partie des missions d’intérêt général d’aide à la contractualisation (MIGAC). La majeure partie du financement de la recherche clinique passe par les appels à projets gérés par la DGOS au ministère en charge de la santé, et en particulier le PHRC (Programme hospitalier de recherche clinique). Deux agences sont à même de coordonner ces deux premiers types de financements : d’une part, l’Institut national du cancer
-
-(INCa) pour la recherche en cancérologie, d’autre part, l’ANRS-Mie, agence autonome de l’Inserm (ex-ANRS) dans le champ du VIH-SIDA et des hépatites et, depuis janvier 2021, des maladies infectieuses émergentes (MIE) ;
+- la recherche clinique, impliquant des volontaires sains ou patients, est financée sur le budget de la sécurité sociale par les missions d’enseignement, de recherche, de référence et d’innovation (MERRI) qui font partie des missions d’intérêt général d’aide à la contractualisation (MIGAC). La majeure partie du financement de la recherche clinique passe par les appels à projets gérés par la DGOS au ministère en charge de la santé, et en particulier le PHRC (Programme hospitalier de recherche clinique). Deux agences sont à même de coordonner ces deux premiers types de financements : d’une part, l’Institut national du cancer (INCa) pour la recherche en cancérologie, d’autre part, l’ANRS-Mie, agence autonome de l’Inserm (ex-ANRS) dans le champ du VIH-SIDA et des hépatites et, depuis janvier 2021, des maladies infectieuses émergentes (MIE) ;
 
 - certaines thématiques ou certaines actions structurantes pour la recherche académique ou partenariale public-privé sont financées par les instruments des programmes d’investissements d’avenir (PIA) dont France 2030. Fin 2022, a été créée l’Agence de l’innovation en santé (AIS)
 
@@ -2073,9 +2071,7 @@ L’objectif du PNDB est de faire progresser la consolidation des connaissances 
 
 Par ailleurs, face à l’ampleur des défis environnementaux et de santé, la France déploie une série de stratégies et de plans nationaux pour mieux comprendre, protéger et restaurer la biodiversité, améliorer la santé environnementale et répondre aux pollutions persistantes :
 
-- la stratégie nationale biodiversité 2030 s’attache au recensement, à la compréhension et à la mise en évidence de l’évolution de la biodiversité. Elle a joué un rôle structurant en déclenchant la création de la Plateforme intergouvernementale sur la biodiversité et les services écosystémiques
-
-(IPBES), qui s’appuie sur des évaluations internationales de l’évolution de la biodiversité et des contributions de la nature aux sociétés humaines ;
+- la stratégie nationale biodiversité 2030 s’attache au recensement, à la compréhension et à la mise en évidence de l’évolution de la biodiversité. Elle a joué un rôle structurant en déclenchant la création de la Plateforme intergouvernementale sur la biodiversité et les services écosystémiques (IPBES), qui s’appuie sur des évaluations internationales de l’évolution de la biodiversité et des contributions de la nature aux sociétés humaines ;
 
 - le plan national santé environnement 4, PNSE 4 (2021 – 2025) reflète l’engagement fort de la France, qui compte parmi les pays européens les plus mobilisés en matière de santé-environnement. Depuis la Conférence de Budapest en 2004, elle élabore, tous les 5 ans, un Plan National Santé
 
@@ -2908,9 +2904,7 @@ Source : MESR-DGRI-Sittar, avril 2025 (données provisoires).
 
 Champ : entreprises ayant déclaré des dépenses de R&D. Seules les dépenses de recherche sont représentées sur ce graphique.
 
-- le crédit d’impôt collection (CIC), créé en 1992, dont les dépenses éligibles sont liées à l’élaboration de nouvelles collections (travaux liés à la mise au point d’une gamme nouvelle de produits qui, conformément aux pratiques du secteur commercial, doit être renouvelée à intervalles réguliers connus à l’avance). Pour en bénéficier, les entreprises doivent relever du secteur textile- habillement-cuir (THC) et exercer une activité industrielle. Le crédit d’impôt qui résulte de la prise en compte des dépenses ci-dessus obéit à la règle de minimis et est plafonné pour chaque
-
-entreprise à 200 0 0 0 € par période de trois ans consécutifs. Le taux est de 30 % 7 jusqu’à
+- le crédit d’impôt collection (CIC), créé en 1992, dont les dépenses éligibles sont liées à l’élaboration de nouvelles collections (travaux liés à la mise au point d’une gamme nouvelle de produits qui, conformément aux pratiques du secteur commercial, doit être renouvelée à intervalles réguliers connus à l’avance). Pour en bénéficier, les entreprises doivent relever du secteur textile- habillement-cuir (THC) et exercer une activité industrielle. Le crédit d’impôt qui résulte de la prise en compte des dépenses ci-dessus obéit à la règle de minimis et est plafonné pour chaque entreprise à 200 0 0 0 € par période de trois ans consécutifs. Le taux est de 30 % 7 jusqu’à
 
 100 M€ de dépenses, 5 % au-delà ;
 
@@ -3790,9 +3784,7 @@ Plusieurs axes de travail communs aux directions générales en charge de l’en
 
 - impulsion du pilotage du continuum -3/+3 auprès des rectorats de région académique ;
 
-- élaboration de contenus pour accompagner les élèves et leurs familles en lien avec l’opérateur public office national d’information sur les enseignements et les professions
-
-(ONISEP) ;
+- élaboration de contenus pour accompagner les élèves et leurs familles en lien avec l’opérateur public office national d’information sur les enseignements et les professions (ONISEP) ;
 
 - formation des enseignants dans le cadre de programmes académiques ou nationaux de formation ;
 
@@ -3831,13 +3823,9 @@ Enfin, les lycéens ont dit leur intérêt pour les journées portes ouvertes po
 
 Le ministère conduit plusieurs actions :
 
-- l’accompagnement de démarches d’orientation déployées par les établissements, ainsi que la mise en place de classes passerelles et de diplômes d’établissements PaRéO
+- l’accompagnement de démarches d’orientation déployées par les établissements, ainsi que la mise en place de classes passerelles et de diplômes d’établissements PaRéO (Parcours pour réussir et s’orienter). Proposé dans 22 universités en 2024, avec 86 % des diplômés qui valident leur première année d’études supérieures, ce dispositif sera amplifié progressivement ;
 
-(Parcours pour réussir et s’orienter). Proposé dans 22 universités en 2024, avec 86 % des diplômés qui valident leur première année d’études supérieures, ce dispositif sera amplifié progressivement ;
-
-- le soutien de projets pour aider à l’orientation des jeunes et en particulier des filles
-
-(Cordées de la réussite, TechPourToutes, etc.), en lien avec le Plan Filles et Maths lancé par la ministre de l’Education nationale, de l’Enseignement supérieur et de la recherche en mai 2025 ; le financement par appels à manifestation d’intérêt ;
+- le soutien de projets pour aider à l’orientation des jeunes et en particulier des filles (Cordées de la réussite, TechPourToutes, etc.), en lien avec le Plan Filles et Maths lancé par la ministre de l’Education nationale, de l’Enseignement supérieur et de la recherche en mai 2025 ; le financement par appels à manifestation d’intérêt ;
 
 - « Nouveaux cursus à l’Université » et « Compétences et métiers d’avenir – France 2030 » :
 
@@ -5642,9 +5630,7 @@ Bienvenue en France  :
 
 France ;
 
-- les stratégies à l’international des différents acteurs ont été modifiées par les crises (stratégies étatiques ou d’établissements) : développement de l’enseignement à distance
-
-(EAD) de la part des universités anglo-saxonnes et des grands pays de l’attractivité universitaire ;
+- les stratégies à l’international des différents acteurs ont été modifiées par les crises (stratégies étatiques ou d’établissements) : développement de l’enseignement à distance (EAD) de la part des universités anglo-saxonnes et des grands pays de l’attractivité universitaire ;
 
 <!-- p. 185 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2026 183 -->
@@ -6270,9 +6256,7 @@ Par ailleurs, la nouvelle prime d’enseignement supérieur et de recherche (PES
 
 La mise en œuvre de plusieurs dispositifs issus de la LPR se poursuit et s’élargit en 2026 :
 
-- après le succès rencontré auprès des employeurs lors des premiers appels à manifestation
-
-d’intérêt pour créer des chaires de professeur junior (CPJ), (le nombre de postes ouverts a augmenté de manière continue : 92 CPJ en 2021, 137 en 2022, 177 en 2023 puis 200 en 2024).
+- après le succès rencontré auprès des employeurs lors des premiers appels à manifestation d’intérêt pour créer des chaires de professeur junior (CPJ), (le nombre de postes ouverts a augmenté de manière continue : 92 CPJ en 2021, 137 en 2022, 177 en 2023 puis 200 en 2024).
 
 Un nouvel appel à candidatures portant également sur 200 CPJ a été lancé en 2025. Ces campagnes ont confirmé la capacité du nouvel outil constitué par les CPJ à attirer des chercheurs étrangers et à faire revenir des chercheurs français de l’étranger. Les premières titularisations dans les corps de professeurs des universités ou de directeurs de recherche interviendront en 2025 ;
 
@@ -6280,9 +6264,7 @@ Un nouvel appel à candidatures portant également sur 200 CPJ a été lancé en
 
 Cette refonte vise à placer les utilisateurs au centre de l’outil informatique avec un dossier unique qui permettra d’accéder aux différentes procédures (recrutement, promotion, avancement, primes, suivi de carrière, etc.). La procédure de qualification 2025 a été menée dans Odyssée à compter d’octobre 2024 et a été suivie par la procédure de recrutement des enseignants-chercheurs à partir de janvier 2025. En 2026, des travaux de compléments et d’améliorations sur ces deux procédures sont prévus, comme la qualification suite à l’appel au groupe ;
 
-- par ailleurs, le nouveau système d’informatique décisionnel, SUPERH, continue d’être alimenté
-
-en 2025 avec des données plus récentes, ce qui devrait améliorer la qualité des analyses. La mise en production de nouveaux indicateurs et représentations graphiques est prévue prochainement.
+- par ailleurs, le nouveau système d’informatique décisionnel, SUPERH, continue d’être alimenté en 2025 avec des données plus récentes, ce qui devrait améliorer la qualité des analyses. La mise en production de nouveaux indicateurs et représentations graphiques est prévue prochainement.
 
 ##### 5.1.3. Poursuivre le dialogue social et préparer le renouvellement des instances
 
@@ -7221,9 +7203,7 @@ Par ailleurs, ces nouveaux dispositifs s’accompagnent également d’une profe
 <!-- p. 245 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2026 243 -->
 
-- Animation renforcée de réseau par le département handicap et insertion professionnelle
-
-(DHIP)
+- Animation renforcée de réseau par le département handicap et insertion professionnelle (DHIP)
 
 Ainsi, une animation de réseau renforcée des établissements d’enseignement supérieur est mise en place depuis le Comité interministériel du handicap - CIH - du 16 novembre 2020. Cette animation de réseau renforcée s’appuie sur les travaux du groupe d’échange et de proximité (GEP) de l’enseignement supérieur composé d’une dizaine d’établissements de l’enseignement supérieur, chargé de réfléchir et de proposer des thématiques de travail et des outils. L’objectif est de favoriser l’animation du réseau et les échanges de pratiques, dans une visée de professionnalisation des acteurs.
 
@@ -7720,9 +7700,7 @@ Afin d’accompagner cette transformation majeure, qui impose aux établissement
 
 La loi n° 2007-1199 du 10 août 2007 relative aux libertés et responsabilités des universités (LRU) a permis aux universités d’acquérir des responsabilités et compétences élargies, parmi lesquelles la possibilité d’un transfert gratuit et en pleine propriété des biens appartenant à l’État et précédemment affectés ou mis à disposition aux universités. En application de ce texte codifié dans le code de l’éducation sous l’article L. 719-14, une première vague de dévolution a été mise en œuvre avec le transfert en 2011 du patrimoine immobilier de l’État au profit de trois universités : Toulouse I, Clermont 1 et Poitiers. À la suite du rapport conjoint des inspections IGAENR et IGF de septembre 2016 qui dresse un bilan positif de l’expérimentation de dévolution, une deuxième vague de dévolution a été engagée en mars 2017. Les quatre universités retenues ont obtenu la dévolution : Aix-Marseille et Bordeaux en 2019, Caen en 2020 et Tours en 2021. Dans cette dynamique, un appel à manifestation d’intérêt pour une nouvelle vague de dévolution a été lancée le 13 décembre 2021 auquel 13 établissements ont candidaté. Sur les établissements ayant candidaté, 12 ont fait l’objet d’un audit pré-dévolution de l’IGÉSR et 1 établissement, l’université Lyon 2 n’a pas encore fait l’objet d’un audit, celui-ci ayant différé en raison d’un projet de fusion avec l’université Lyon 1. Les audits pré-dévolution ont été menés en 2 périodes, en 2022 pour 8 établissements et en 2023- 2024 pour les 4 autres. Sur les 12 établissements audités :
 
-- 4 établissements sont entrés dans le processus de dévolution après la signature d’un protocole de dévolution en 2024 : l’Université Polytechnique des Hauts-de-France
-
-(UPHF), CentraleSupelec, l’université Rennes 1 et l’université Clermont-Auvergne ;
+- 4 établissements sont entrés dans le processus de dévolution après la signature d’un protocole de dévolution en 2024 : l’Université Polytechnique des Hauts-de-France (UPHF), CentraleSupelec, l’université Rennes 1 et l’université Clermont-Auvergne ;
 
 - 3 établissements, qui ont bénéficié d’un audit pré-dévolution en 2023-2024, ont fait l’objet d’un avis favorable avec des réserves : l’université de Lorraine dont l’entrée dans le processus de dévolution est conditionnée à la validation d’un schéma pluriannuel de stratégie immobilière (SPSI), l’université d’Angers dont l’entrée dans le processus de dévolution est reportée à 2026 en raison de la situation financière fragile de l’université,
 
@@ -10936,7 +10914,7 @@ ANNEXES
 
 ##### La politique d’enseignement supérieur au sein du MTE
 
-##### • La relation du ministère avec les établissements
+##### La relation du ministère avec les établissements
 
 Par les thématiques de formation et de recherche, le réseau des établissements d’enseignement supérieur du développement durable (RESDD) contribue à la transition écologique dans un contexte de compétition international très fort. Il constitue un potentiel pour construire le monde d’aujourd’hui et de demain, créer de la richesse et de l’emploi. Pour contribuer à cette politique, le RESDD intègre la transition énergétique, écologique et numérique et les enjeux de durabilité dans ses thématiques de formation et de recherche.
 
@@ -10948,13 +10926,13 @@ Les orientations prônées par le ministère aux écoles sont explicitées à tr
 
 Le ministère de l’Enseignement supérieur et de la recherche est membre de conseils d’administration de certains établissements, apportant ainsi son expertise en matière de pédagogie et de recherche.
 
-##### • La politique d’orientation et d’insertion professionnelle
+##### La politique d’orientation et d’insertion professionnelle
 
 S’agissant de l’intégration professionnelle, les établissements d’enseignement supérieur du MTE ont un résultat très satisfaisant avec plus de 90 % des jeunes ayant un emploi dans les six mois suivant leur sortie, à un niveau de salaire élevé. Ce résultat est atteint grâce à la participation à la formation de nombreux professionnels qui transfèrent leurs connaissances et leur expérience professionnelle aux étudiants formés dans ces écoles.
 
 Certaines écoles développent un soutien des étudiants dans leur démarche à l’entrepreneuriat à travers diverses aides tant matérielles (locaux, communication, etc.) que financières (bourses, etc.).
 
-##### • La mise en œuvre de l’évaluation au sein du ministère
+##### La mise en œuvre de l’évaluation au sein du ministère
 
 Les établissements d’enseignement supérieur du MTE sont évalués régulièrement par des instances comme le Haut conseil de l’évaluation de la recherche et de l’enseignement supérieur (Hcéres) ou la Commission des titres d’ingénieurs (CTI).
 
@@ -10965,7 +10943,7 @@ Les chargés de recherche et directeurs de recherche font par ailleurs l’objet
 <!-- p. 366 -->
 <!-- entete-page: 364 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2026 -->
 
-##### • Les partenariats inter-établissements
+##### Les partenariats inter-établissements
 
 Les écoles ayant un statut d’établissement public à caractère scientifique, culturel et professionnel sont membres ou associées aux communautés d’universités et d’établissements créées à la suite de la loi du 22 juillet 2013 (ComUE Université de Lyon pour l’ENTPE), à des établissements publics expérimentaux (Institut polytechnique de Paris pour l’ENPC) ou à des groupements d’écoles d’ingénieur (Groupe ISAE pour l’ENAC).
 
@@ -11435,7 +11413,7 @@ Trois idées force ressortent de ce document. D’abord, il vient conforter une 
 
 La stratégie est répartie en quatre objectifs et un peu plus de 150 propositions dont quelques-unes sont présentées ici :
 
-### • 01 Enseigner la mer de toutes nos forces
+### 01 Enseigner la mer de toutes nos forces
 
 Intégrer de nouvelles matières et parcours notamment liés à la transition énergétique, au digital et au management, développer les supports de cours communs, renforcer l’importance de la formation d’ingénieur en génie maritime, amélioration des conditions de travail et de vie à l’ENSM et meilleure efficience dans l’organisation.
 
@@ -11646,9 +11624,7 @@ Le Groupe Mines-Télécom est composé de l’Ecole nationale supérieure des mi
 
 - la transition énergétique et écologique, l’économie circulaire ;
 
-- l’industrie du futur, notamment en partenariat avec l’Université Technique de Munich
-
-au sein de l’académie franco-allemande pour l’industrie du futur ;
+- l’industrie du futur, notamment en partenariat avec l’Université Technique de Munich au sein de l’académie franco-allemande pour l’industrie du futur ;
 
 - et, plus récemment, l’ingénierie pour la santé.
 
@@ -11706,13 +11682,9 @@ Créée en 1982, l’ENSCI a le statut d’établissement public à caractère i
 
 L’école est principalement rattachée à l’action « Soutien à l’enseignement supérieur et l’insertion professionnelle » du programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture ». Elle est financée à titre secondaire par le programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » au travers de l’action 1 « Organismes de formation supérieure et de recherche ». L’ENSCI délivre deux types de diplômes valant grade de master, formations délivrées en 3 ou 5 ans suivant le niveau d’entrée.
 
-- Créateur industriel : recherche artistique sur les formes et les couleurs, connaissance
+- Créateur industriel : recherche artistique sur les formes et les couleurs, connaissance des moyens de production et des matériaux, ouverture aux méthodes d’analyse de la valeur, procédures qualités et approche marketing ;
 
-des moyens de production et des matériaux, ouverture aux méthodes d’analyse de la valeur, procédures qualités et approche marketing ;
-
-- Designer textile : exploration des techniques de croisements et d’assemblages des fils
-
-et des fibres (le tissage, la maille, le tressage) et des techniques innovantes comme l’impression 3D, la découpe laser, le textile connecté.
+- Designer textile : exploration des techniques de croisements et d’assemblages des fils et des fibres (le tissage, la maille, le tressage) et des techniques innovantes comme l’impression 3D, la découpe laser, le textile connecté.
 
 L’ENSCI demeure au 1er rang des établissements français de formation – Art et Design –   selon le classement annuel mondial QS (QS world University Rankings), l’un des trois classements les
 
@@ -12490,9 +12462,7 @@ Université par le décret n° 2018-757 du 28 août 2018 ;
 <!-- p. 411 -->
 <!-- entete-page: PLF 2026 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 409 -->
 
-- l’école de biologie industrielle, l’école d’électricité, de production et management industriel ainsi que l’école supérieure des sciences économiques et commerciales
-
-(ESSEC) respectivement associées à CY Cergy Paris Université par le décret n° 2020- 1478 du 30 novembre 2020 ;
+- l’école de biologie industrielle, l’école d’électricité, de production et management industriel ainsi que l’école supérieure des sciences économiques et commerciales (ESSEC) respectivement associées à CY Cergy Paris Université par le décret n° 2020- 1478 du 30 novembre 2020 ;
 
 - la Fédération universitaire et pluridisciplinaire de Lille associée à l’Université polytechnique Hauts-de-France par le décret n° 2022-304 du 1er mars 2022.
 
@@ -12763,7 +12733,7 @@ Représentativité en pourcentage des activités formations relevant de la PNFO 
 
 - masculin : 21 435 soit 69 % des effectifs. Le volume annuel d’heures stagiaires est de 2 906 013 avec une moyenne de 93,17 heures de formation par stagiaire. Sur les 2 104 sessions de formation organisées par les établissements, 540 relèvent de la filière JEPS (diplômes d’État). Les formations en environnement spécifique regroupent quant à elles 459 sessions pour 12 443 stagiaires (pour un total de 894 213 heures de formation). Les stagiaires des diplômes de la montagne sont de 7 083. L’analyse comparative des données sur la période 2021-2022 à 2024-2025 permet de constater que, si le nombre de sessions de formation a diminué, le nombre d’apprenants en formation a augmenté. Cela signifie que le taux de remplissage, des formations dispensées par les EPF, a progressé et traduit une meilleure sensibilisation des équipes de direction au pilotage administratif et financier.
 
-##### ➢ Déploiement de la formation
+##### Déploiement de la formation
 
 <!-- p. 421 -->
 <!-- entete-page: PLF 2026 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 419 -->
@@ -12834,7 +12804,7 @@ N.B : il s’agit du nombre de sessions.
 <!-- p. 423 -->
 <!-- entete-page: PLF 2026 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 421 -->
 
-##### ➢ Perspectives et enjeux
+##### Perspectives et enjeux
 
 Des travaux interministériels (Sports, Enseignement supérieur et Recherche, Travail) ont été menés en collaboration avec des acteurs de terrain afin d’améliorer les parcours de formation vers les métiers du sport ont été menés. Cette coopération a abouti à la signature d’une charte d’engagement réciproque sur les diplômes du champ sportif et à la rédaction d’un référentiel commun des métiers, des compétences et des qualifications, fruit d’un travail collaboratif entre ministères, fédérations et professionnels. Une nouvelle feuille de route 2025-2030 pour aller vers une politique publique partagée au service de l’attractivité, de la qualité et de la structuration de l’emploi sportif a été dévoilée en juin 2025 en présence des ministres en charge de l’Enseignement supérieur et de la recherche, des Sports et de la Jeunesse et de la Vie associative. Le travail conjoint entre le ministère des sports et l’enseignement supérieur se portera plus spécifiquement sur l’axe 4 « simplifier et structurer l’accès aux emplois et aux formations ». Ainsi, une évolution vers un développement de passerelles entre différents parcours de formation afin de faciliter le passage d’un parcours de formation à un autre, les réorientations, etc. est envisagée (ex : étudiants en difficulté en licence STAPS vers un diplôme JEPS, titulaire d’un diplôme JEPS vers un parcours universitaire). La question de l’hybridation des formations est plus que jamais d’actualité, avec le nécessaire monté en compétence de l’ensemble des équipes pédagogiques, ainsi que l’outillage des établissements. 3. La recherche
 
@@ -12872,7 +12842,7 @@ L’INSEP conçoit et développe des dispositifs de formations universitaire (ma
 
 - L’ENVSN propose aux étudiants de licence 2 en STAPS à Rennes 2 de suivre sur le temps universitaire les blocs 1 et 2 et une partie du bloc 3 du BP JEPS spécialité éducateur sportif mention canoë-kayak et disciplines associées. En 2024, les CREPS ont poursuivi le développement de partenariats structurants avec les établissements d’enseignement supérieur, notamment les universités et des écoles d’ingénieurs. Ces partenariats visent à créer des passerelles entre les cursus universitaires et les diplômes Jeunesse et Sport, en cohérence avec les préconisations du Grenelle de l’emploi et des métiers du sport. Ces collaborations permettent de renforcer la professionnalisation des parcours, de mutualiser les ressources pédagogiques et scientifiques, et de favoriser l’insertion des jeunes dans les métiers du sport et de l’animation.
 
-### ➢ Le dispositif Parcoursup
+### Le dispositif Parcoursup
 
 L’offre sous statut étudiant proposée par les EPF bénéficie d’une position spécifique :
 
@@ -13020,9 +12990,7 @@ Les axes prioritaires de son action dans ce domaine sont les suivants :
 
 - constituer des réseaux d’influence à travers les réseaux d’alumni étudiants et chercheurs étrangers ayant suivi un cursus au sein de nos institutions. Les grands chantiers en cours, suivis par le MEAE en lien avec le ministère de l’Enseignement supérieur et de la recherche (MESR), le ministère de la Santé et de la Prévention (MSP), le ministère de la Culture et, le cas échéant, le ministère de l’Intérieur sont :
 
-##### ➢ le passage à l’acte II de la stratégie « Bienvenue en France » (2018) : alors que les
-
-objectifs quantitatifs sont presque atteints (cible de 500 000 étudiants internationaux inscrits en France en 2027, nous sommes à 430 000 en 2024), le cap doit être mis sur les objectifs qualitatif, dans contexte de concurrence marquée : amélioration de la chaîne de l’accueil, de la promotion de l’offre de formation au FLE – français langue étrangère – et en anglais dans les établissements, ciblage de l’excellence des étudiants étrangers, renforcement des critères d’admission, priorité donnée aux niveaux Master et Doctorat,  amélioration de la qualité de la délivrance des visas pour études, généralisation du « passeport Talent » pour les chercheurs, amélioration de la visibilité et des prestations pour les boursiers du gouvernement français) ;
+- le passage à l’acte II de la stratégie « Bienvenue en France » (2018) : alors que les objectifs quantitatifs sont presque atteints (cible de 500 000 étudiants internationaux inscrits en France en 2027, nous sommes à 430 000 en 2024), le cap doit être mis sur les objectifs qualitatif, dans contexte de concurrence marquée : amélioration de la chaîne de l’accueil, de la promotion de l’offre de formation au FLE – français langue étrangère – et en anglais dans les établissements, ciblage de l’excellence des étudiants étrangers, renforcement des critères d’admission, priorité donnée aux niveaux Master et Doctorat, amélioration de la qualité de la délivrance des visas pour études, généralisation du « passeport Talent » pour les chercheurs, amélioration de la visibilité et des prestations pour les boursiers du gouvernement français) ;
 
 - l’inscription de la diplomatie universitaire et scientifique dans le cadre de la feuille de route de l’influence du ministère de l’Europe et des Affaires étrangères, qui passe par un effort coordonné de communication (MEAE/MESR) sur nos résultats ainsi que par le développement de la culture de l’impact au sein des ministères, comme des établissements et des organismes de recherche
 
@@ -15317,9 +15285,7 @@ Une action déterminée de valorisation et de diffusion des travaux réalisés (
 
 Au plan scientifique, la volonté de l’État de tirer le meilleur parti possible de l’évolution du paysage français de la recherche conduit à :
 
-- conforter les partenariats des opérateurs du programme avec les laboratoires de la
-
-recherche privée ;
+- conforter les partenariats des opérateurs du programme avec les laboratoires de la recherche privée ;
 
 - renforcer les liens et les coopérations et collaborations avec les nouvelles entités issues des dispositifs de la loi de programmation de la recherche (pôles de compétitivité et communautés d’universités et d’établissements (COMUE) notamment).
 
@@ -15379,13 +15345,9 @@ Les opérateurs financés par le programme sont des établissements publics :
 
 -des organismes de recherche et d’expertise :
 
-❑  certains de ces organismes sont rattachés au programme 190, tel que l’IFPEN,
+- certains de ces organismes sont rattachés au programme 190, tel que l’IFPEN, établissement public à caractère industriel et commercial (EPIC) ;
 
-établissement public à caractère industriel et commercial (EPIC) ;
-
-❑  d’autres organismes sont des opérateurs rattachés à d’autres programmes chef de file,
-
-tel que le programme 172 « Recherches scientifiques et technologies pluridisciplinaires » pour le CEA. Leurs contrats quadriennaux permettent d’arrêter les priorités de recherche, fournissant le cadre d’un suivi de l’activité par objectifs et indicateurs de l’activité des laboratoires et des équipes de recherche. Ils disposent chacun d’un conseil scientifique intervenant sur la programmation des recherches de l’établissement.
+- d’autres organismes sont des opérateurs rattachés à d’autres programmes chef de file, tel que le programme 172 « Recherches scientifiques et technologies pluridisciplinaires » pour le CEA. Leurs contrats quadriennaux permettent d’arrêter les priorités de recherche, fournissant le cadre d’un suivi de l’activité par objectifs et indicateurs de l’activité des laboratoires et des équipes de recherche. Ils disposent chacun d’un conseil scientifique intervenant sur la programmation des recherches de l’établissement.
 
 La DGAC s’appuie sur deux acteurs : l’Office national d’études et de recherches aérospatiales
 

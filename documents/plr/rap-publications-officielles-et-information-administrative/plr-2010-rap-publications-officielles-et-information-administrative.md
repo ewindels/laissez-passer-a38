@@ -1068,17 +1068,13 @@ L’impact du schéma d’emploi se décompose comme suit :
 
 2010 suite aux départs non remplacés en 2009 représente -1 143 022,56 € ;
 
-- les mesures générales correspondent à l’augmentation du point d’indice de la fonction publique en 2010
-
-(115 511,28 €) ;
+- les mesures générales correspondent à l’augmentation du point d’indice de la fonction publique en 2010 (115 511,28 €) ;
 
 - le GVT solde correspond au GVT positif des promotions et avancements (échelon, grade, corps) pour
 
 743 266,62 € ;
 
-- la rubrique « autres » (-358 019,95 €) est composée des incidences causées par les variations de quotité de travail
-
-(-16 572,45 €), des éléments variables et des régularisations diverses (313 494,73 €) et aux remboursements effectués par les organismes de Sécurité Sociale dans le cadre de la subrogation (- 654 942,23 €). L’écart (-133 232,53 €) entre le total des éléments salariaux pris en compte pour 2010 (29 558 086,17 €) et le résultat de l’exécution budgétaire T2 hors CAS Pension (29 696 418,70 €) s’explique par le paiement en 2010 des indemnités versées aux agents mis à disposition du centre d’appel interministériel de Metz (138 332,53 €) sur le programme 623 alors qu’en 2009, elles figurent dans l’exécution du programme 624 retraité au format 2009. Cette dépense constitue l’unique poste du bloc des dépenses de personnel hors plafond d’emplois. Tous les chiffres sont exprimés hors CAS Pension. Les valorisations du schéma d’emploi et des mesures catégorielles pour 2010 sont détaillées dans les deux tableaux ci-dessous. Les dépenses hors plafond d’emploi du programme 632 sont les indemnités versées aux agents mis à disposition du centre d’Appel Interministériel de Metz (138 332,53 €). Le tableau ci-dessous présente la réalisation des coûts d’entrée et des coûts de sortie totaux par catégorie d’emplois.
+- la rubrique « autres » (-358 019,95 €) est composée des incidences causées par les variations de quotité de travail (-16 572,45 €), des éléments variables et des régularisations diverses (313 494,73 €) et aux remboursements effectués par les organismes de Sécurité Sociale dans le cadre de la subrogation (- 654 942,23 €). L’écart (-133 232,53 €) entre le total des éléments salariaux pris en compte pour 2010 (29 558 086,17 €) et le résultat de l’exécution budgétaire T2 hors CAS Pension (29 696 418,70 €) s’explique par le paiement en 2010 des indemnités versées aux agents mis à disposition du centre d’appel interministériel de Metz (138 332,53 €) sur le programme 623 alors qu’en 2009, elles figurent dans l’exécution du programme 624 retraité au format 2009. Cette dépense constitue l’unique poste du bloc des dépenses de personnel hors plafond d’emplois. Tous les chiffres sont exprimés hors CAS Pension. Les valorisations du schéma d’emploi et des mesures catégorielles pour 2010 sont détaillées dans les deux tableaux ci-dessous. Les dépenses hors plafond d’emploi du programme 632 sont les indemnités versées aux agents mis à disposition du centre d’Appel Interministériel de Metz (138 332,53 €). Le tableau ci-dessous présente la réalisation des coûts d’entrée et des coûts de sortie totaux par catégorie d’emplois.
 
 <!-- tableau id=p038-t426 pages=38 -->
 | Catégorie d’emplois | Coûts d’entrée (1) Prévision | Réalisation | Coûts de sortie (1) Prévision | Réalisation |
@@ -1876,9 +1872,7 @@ L’impact du schéma d’emplois se décompose comme suit :
 
 - L’effet en année pleine du schéma d’emplois 2009 sur 2010 correspondant aux départs non remplacés en 2009 pour -2 195 445,20 € ;
 
-- Le schéma d’emplois 2010 qui représente les incidences des arrivées par rapport aux incidences des sorties
-
-(708 713,95 €) ;
+- Le schéma d’emplois 2010 qui représente les incidences des arrivées par rapport aux incidences des sorties (708 713,95 €) ;
 
 - Les mesures catégorielles sont décrites dans le tableau situé plus loin (753 068,47 €) ;
 
@@ -1890,17 +1884,13 @@ L’impact du schéma d’emplois se décompose comme suit :
 
 2010 (échelon, grade, corps) ;
 
-- La rubrique « Autres » (274 198,13 €) se compose des incidences liées aux variations de quotité de travail
-
-(11 438,90 €), des éléments variables et des régularisations diverses (444 323,38 €) et des remboursements effectués par les organismes de Sécurité Sociale au titre de la subrogation (-181 564,15 €). L’écart entre la masse salariale hors CAS Pensions 2010 du programme 624 ainsi reconstituée (37 929 183,46 €) et l’exécution T2 2010 hors CAS Pensions (38 588 808,79 €) est de -659 625,33 €. Cet écart s’explique par la hausse entre 2009 et 2010 des dépenses de personnel qui ne sont pas des dépenses de titre 2 mais qui relèvent du titre 3. Cela concerne la restauration administrative des agents des sites du Quai Voltaire et d’Aubervilliers et les subventions versées au comité d’entreprise et aux différentes associations présentes à la DILA. Les dépenses 2010 hors du périmètre du plafond d’emplois pour le programme 624 se composent des éléments suivants :
+- La rubrique « Autres » (274 198,13 €) se compose des incidences liées aux variations de quotité de travail (11 438,90 €), des éléments variables et des régularisations diverses (444 323,38 €) et des remboursements effectués par les organismes de Sécurité Sociale au titre de la subrogation (-181 564,15 €). L’écart entre la masse salariale hors CAS Pensions 2010 du programme 624 ainsi reconstituée (37 929 183,46 €) et l’exécution T2 2010 hors CAS Pensions (38 588 808,79 €) est de -659 625,33 €. Cet écart s’explique par la hausse entre 2009 et 2010 des dépenses de personnel qui ne sont pas des dépenses de titre 2 mais qui relèvent du titre 3. Cela concerne la restauration administrative des agents des sites du Quai Voltaire et d’Aubervilliers et les subventions versées au comité d’entreprise et aux différentes associations présentes à la DILA. Les dépenses 2010 hors du périmètre du plafond d’emplois pour le programme 624 se composent des éléments suivants :
 
 - le financement de la caisse des pensions des agents de droits privés de l’ex DJO (9 162 580,47 €) ;
 
 - les cotisations aux mutuelles (659 317,66 €) ;
 
-- le financement du plan de départ en retraite anticipée dit « CAAPAT » débuté en 2007 et qui s’achèvera en 2011
-
-(3 745 764,85 €) ;
+- le financement du plan de départ en retraite anticipée dit « CAAPAT » débuté en 2007 et qui s’achèvera en 2011 (3 745 764,85 €) ;
 
 - les indemnités chômage (272 398,43 €) ;
 

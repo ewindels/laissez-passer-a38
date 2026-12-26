@@ -452,8 +452,6 @@ ___________
 
 ##### Juillet 2022
 
-•
-
 <!-- p. 33 -->
 
 ## Sommaire
@@ -489,8 +487,6 @@ ___________
   - ANNEXES — p. 53
 <!-- /sommaire -->
 
-•
-
 <!-- p. 35 -->
 
 ## Procédures et méthodes
@@ -504,8 +500,6 @@ L’indépendance institutionnelle des juridictions financières et l’indépen
 La contradiction implique que toutes les constatations et appréciations faites lors d’un contrôle ou d’une enquête, de même que toutes les observations et recommandations formulées ensuite, sont systématiquement soumises aux responsables des administrations ou organismes concernés ; elles ne peuvent être rendues définitives qu’après prise en compte des réponses reçues et, s’il y a lieu, après audition des responsables concernés.
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
-
-⁂
 
 Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes, sur le fondement du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (commissions des finances), de l’article LO 132-3-1 du code des juridictions financières (commissions des affaires sociales) ou de l’article L. 132-6 du code des juridictions financières (présidents des assemblées).
 
@@ -522,13 +516,9 @@ Des échanges sont également intervenus avec l’ensemble des parties prenantes
 
 grandes familles de complémentaires santé (FNMF, France Assureurs et CTIP), syndicats de professionnels de santé des secteurs dentaire, optique et de l’audioprothèse, association des réseaux de soins (APFS), représentants des fabricants des trois secteurs susmentionnés (Snitem, Gifo et Comident) et représentants des patients (FAS) et des consommateurs (Que-Choisir).
 
-⁂
-
 Le projet de communication a été préparé, puis délibéré le 05 juillet 2022, par la sixième chambre, présidée par M. Denis Morin, président de chambre, et composée de MM.  Stéphane Seiller, Luc Machard, Frédéric Chastenet de Géry, Yves Colcombet, conseillers maîtres, ainsi que, en tant que rapporteurs, Mme Anne Fichen, conseillère référendaire et M. Erwan Samyn, conseiller référendaire en service extraordinaire et, en tant que contre-rapporteur, M. François de la Guéronnière, conseiller maître.
 
 Le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, Mme Camby, rapporteure générale du comité, MM. Morin, Andréani, Charpy, Mme Podeur, M. Gautier, Mme Démier et M. Bertucci, présidents de chambre de la Cour, MM. Martin, Meddah, Advielle, Lejeune et Mme Renet, présidents de chambre régionale des comptes, ainsi que Mme Hirsch, Procureure générale, a été consulté sur le projet de communication le 6 juillet 2022. Le Premier président a approuvé la transmission du texte définitif au Parlement le 20 juillet 2022.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -1605,39 +1595,15 @@ ANNEXES
 
 ###### Direction de la sécurité sociale
 
-- M. Franck Von Lennep, directeur - M. Harry Partouche, sous-directeur des études et des prévisions financières - M. Jean-Philippe Perret, chef du bureau « Economie de la santé » au sein de la sous- direction des études et des prévisions financières - Mme Stéphanie Gilardin, sous-directrice de l’accès aux soins, des prestations familiales et
-
-des accidents du travail - Mme Marion Muscat, adjointe à la sous-directrice de l’accès aux soins, des prestations
-
-familiales et des accidents du travail - Mme Fanny Chauviré, cheffe du bureau « Accès aux soins et prestations de santé » au sein de
-
-la sous-direction de l’accès aux soins, des prestations familiales et des accidents du travail - Mme Marion Mathieu, chargée de mission 100 % santé au sein du bureau « accès aux soins
-
-et prestations de santé »
+- M. Franck Von Lennep, directeur - M. Harry Partouche, sous-directeur des études et des prévisions financières - M. Jean-Philippe Perret, chef du bureau « Economie de la santé » au sein de la sous- direction des études et des prévisions financières - Mme Stéphanie Gilardin, sous-directrice de l’accès aux soins, des prestations familiales et des accidents du travail - Mme Marion Muscat, adjointe à la sous-directrice de l’accès aux soins, des prestations familiales et des accidents du travail - Mme Fanny Chauviré, cheffe du bureau « Accès aux soins et prestations de santé » au sein de la sous-direction de l’accès aux soins, des prestations familiales et des accidents du travail - Mme Marion Mathieu, chargée de mission 100 % santé au sein du bureau « accès aux soins et prestations de santé »
 
 ###### Caisse nationale d’assurance maladie
 
-- M. Yves Canevet, coordinateur 100 % santé et tiers-payant (direction des
-
-services de la maîtrise d’ouvrage informatique à la direction déléguée à la gestion et à l’organisation des soin – DDGOS-) - Mme Marie Massemin, chirurgien-dentiste conseil (DDGOS) - M. Frédéric Giraudet, référent professionnels de santé (Direction de l’offre de soins -DOS-
-
-à la DDGOS) - M. Emmanuel Gomez, directeur des services de la maîtrise d’ouvrage informatique (DDGOS) - M. Arnaud Gollandeau, économiste à la direction des professionnels de santé
-
-(DProf/DOS/DDGOS) - M. Christophe Chaignot, statisticien à la DOS (DDGOS) - Mme Julie Pougheon, directrice de l’offre de soins (DOS/DDGOS) - Mme Claire Traon, responsable adjointe de la direction des professionnels de santé
-
-(DProf/DOS/DDGOS) - M. Grégoire de la Lagasnerie, responsable des produits de santé (DOS/DDGOS) - M. Mikaël Benzaqui, responsable de la direction des professionnels de santé
-
-(DProf/DOS/DDGOS)
+- M. Yves Canevet, coordinateur 100 % santé et tiers-payant (direction des services de la maîtrise d’ouvrage informatique à la direction déléguée à la gestion et à l’organisation des soin – DDGOS-) - Mme Marie Massemin, chirurgien-dentiste conseil (DDGOS) - M. Frédéric Giraudet, référent professionnels de santé (Direction de l’offre de soins -DOS- à la DDGOS) - M. Emmanuel Gomez, directeur des services de la maîtrise d’ouvrage informatique (DDGOS) - M. Arnaud Gollandeau, économiste à la direction des professionnels de santé (DProf/DOS/DDGOS) - M. Christophe Chaignot, statisticien à la DOS (DDGOS) - Mme Julie Pougheon, directrice de l’offre de soins (DOS/DDGOS) - Mme Claire Traon, responsable adjointe de la direction des professionnels de santé (DProf/DOS/DDGOS) - M. Grégoire de la Lagasnerie, responsable des produits de santé (DOS/DDGOS) - M. Mikaël Benzaqui, responsable de la direction des professionnels de santé (DProf/DOS/DDGOS)
 
 ###### Direction de la recherche, des études, de l’évaluation et des statistiques
 
-- Mme Catherine Pollak, cheffe du bureau « Assurance maladie et études sur les dépenses de
-
-santé » au sein de la sous-direction « Observation de la santé et de l’assurance maladie » - M. Franck Arnaud, sous-directeur « Observation de la santé et de l’assurance maladie » - M. Geoffrey Lefebvre, chef du bureau « Analyse des comptes sociaux », au sein de la sous-
-
-direction « Observation de la santé et de l’assurance maladie » - M. Cyril de Williencourt, responsable du pôle « organismes complémentaires » au sein du
-
-bureau « Analyse des comptes sociaux ».
+- Mme Catherine Pollak, cheffe du bureau « Assurance maladie et études sur les dépenses de santé » au sein de la sous-direction « Observation de la santé et de l’assurance maladie » - M. Franck Arnaud, sous-directeur « Observation de la santé et de l’assurance maladie » - M. Geoffrey Lefebvre, chef du bureau « Analyse des comptes sociaux », au sein de la sous- direction « Observation de la santé et de l’assurance maladie » - M. Cyril de Williencourt, responsable du pôle « organismes complémentaires » au sein du bureau « Analyse des comptes sociaux ».
 
 <!-- p. 88 -->
 

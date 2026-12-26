@@ -213,7 +213,7 @@ Axe 2 : La santé des femmes L’objectif de ce deuxième axe est de proposer un
 <!-- p. 11 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
-#### • L’amélioration de la prise en charge des fausses couches ;
+- L’amélioration de la prise en charge des fausses couches ;
 
 - Le lancement d’une campagne de vaccination contre le HPV gratuite généralisée dans les collèges, pour tous les élèves (filles et garçons) en classe de 5e ;
 
@@ -229,7 +229,7 @@ Axe 2 : La santé des femmes L’objectif de ce deuxième axe est de proposer un
 
 Les mesures de cet axe visent à garantir l’accès des femmes aux mêmes opportunités professionnelles et aux mêmes niveaux de rémunération que les hommes, en renforçant l’engagement des entreprises et de la fonction publique en faveur de l’égalité salariale et de l’égal accès aux postes à responsabilité. Elles ont aussi pour objectif de soutenir les publics les plus fragiles dans la parentalité et l’accès à l’emploi, mais aussi d’engager les femmes dans les métiers d’avenir et d’accompagner leurs projets de création ou de reprise d’entreprise. Parmi les mesures phares figurent notamment :
 
-#### • L’exclusion de l’accès aux marchés publics des entreprises ayant obtenu un score insuffisant à l’Index égalité femmes-hommes ;
+- L’exclusion de l’accès aux marchés publics des entreprises ayant obtenu un score insuffisant à l’Index égalité femmes-hommes ;
 
 - La déclinaison de l’Index égalité femmes-hommes dans les trois versants de la fonction publique ;
 
@@ -237,7 +237,7 @@ Les mesures de cet axe visent à garantir l’accès des femmes aux mêmes oppor
 
 - Le renforcement de l’insertion professionnelle des femmes éloignées de l’emploi par le déploiement de services emploi dans tous les CIDFF ;
 
-#### • L’individualisation du taux de d’imposition sur le revenu.
+- L’individualisation du taux de d’imposition sur le revenu.
 
 Axe 4 : La culture de l’égalité Il s’agit d’agir sur les représentations, conscientes ou inconscientes, afin de faire reculer les stéréotypes sexistes et d’éduquer à l’égalité dès le plus jeune âge. Cette ambition implique de diffuser la culture de l’égalité à l’école, autour et en dehors de l’école, de promouvoir la mixité dans les filières d’avenir, ou encore de faire des médias un vecteur de cette culture de l’égalité. Parmi les mesures phares figurent notamment :
 
@@ -295,7 +295,7 @@ Concernant le déploiement de la politique d’égalité sur le territoire natio
 
 #### Trois programmes font leur entrée au DPT Égalité 2025 sans toutefois valoriser de crédits :
 
-#### • P134 – Développement des entreprises et régulations ;
+- P134 – Développement des entreprises et régulations ;
 
 - P175 – Patrimoines ;
 
@@ -323,7 +323,7 @@ Concernant le déploiement de la politique d’égalité sur le territoire natio
 
 #### Les dix plus forts contributeurs au DPT Égalité en 2025 sont, en matière d’intervention sur le territoire national, les programmes (en CP) :
 
-#### • P157 – Handicap et dépendance : 1 598,58 M€ ;
+- P157 – Handicap et dépendance : 1 598,58 M€ ;
 
 - P103 - Accompagnement des mutations économiques et développement de l’emploi : 1 546,10 M€ ;
 
@@ -404,7 +404,7 @@ Cette politique s’inscrit en cohérence avec les conventions européennes et i
 
 Un nouvel élan a été donné à cette politique lors du Grenelle de lutte contre les violences conjugales en 2019. Cet événement a structuré les efforts pour lutter contre les violences conjugales, rassemblant 4 550 acteurs, dont des associations, des élus, des professionnels de la justice, des experts et des victimes. Plus de 50 mesures sont issues de cette mobilisation parmi lesquelles :
 
-#### • L’extension des horaires de la ligne d’écoute 3919, accessible 24h/24, 7 jours sur 7, y compris pour les personnes en situation de handicap ;
+- L’extension des horaires de la ligne d’écoute 3919, accessible 24h/24, 7 jours sur 7, y compris pour les personnes en situation de handicap ;
 
 - La levée du secret médical en cas de danger immédiat pour la victime ;
 
@@ -418,7 +418,7 @@ Un nouvel élan a été donné à cette politique lors du Grenelle de lutte cont
 
 - La formation renforcée des forces de l’ordre sur l’accueil des victimes de violences ;
 
-#### • Le dépôt de plainte dans les hôpitaux, grâce à des conventions signées avec 541 établissements de santé.
+- Le dépôt de plainte dans les hôpitaux, grâce à des conventions signées avec 541 établissements de santé.
 
 #### Une stratégie interministérielle renouvelée En 2023, le gouvernement a lancé le Plan interministériel pour l’égalité entre les femmes et les hommes 2023-2027, dont le premier axe est entièrement consacré à la lutte contre les violences faites aux femmes. Ce plan vise à :
 
@@ -439,7 +439,7 @@ Le mouvement #MeToo, lancé en 2017, a entraîné une prise de conscience collec
 <!-- p. 17 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 17 -->
 
-#### • Renforcer l’application de la loi de 2016 pour mieux protéger les victimes et punir les proxénètes ;
+- Renforcer l’application de la loi de 2016 pour mieux protéger les victimes et punir les proxénètes ;
 
 - Adapter les mesures d’application de la loi aux nouvelles réalités de la prostitution, notamment pour cibler la prostitution en ligne ;
 
@@ -449,7 +449,7 @@ Le mouvement #MeToo, lancé en 2017, a entraîné une prise de conscience collec
 
 #### Depuis 2018, l’adoption d’un ensemble conséquent de mesures législatives et règlementaires ont considérablement fait avancer la lutte contre violences faites aux femmes, parmi lesquelles :
 
-#### • La loi du 3 août 2018 renforçant la lutte contre les violences sexistes et sexuelles ;
+- La loi du 3 août 2018 renforçant la lutte contre les violences sexistes et sexuelles ;
 
 - La loi du 28 décembre 2019 visant à agir contre les violences au sein de la famille ;
 
@@ -471,7 +471,7 @@ Le mouvement #MeToo, lancé en 2017, a entraîné une prise de conscience collec
 
 #### Afin d’offrir une réponse globale et efficace face aux violences faites aux femmes et à garantir une protection renforcée pour les victimes, cette politique s’appuie sur une étroite collaboration entre acteurs institutionnels et associatifs. Les dispositifs mis en place sont variés :
 
-#### • Les centres d’information des droits des femmes et des familles (CIDFF), permettant un soutien juridique aux victimes de violences.
+- Les centres d’information des droits des femmes et des familles (CIDFF), permettant un soutien juridique aux victimes de violences.
 
 - Les lieux d’écoute, d’accueil et d’orientation (LEAO) et accueils de jour permettant d’offrir un accompagnement de proximité pour les femmes en difficulté.
 
@@ -5753,22 +5753,22 @@ Les actions suivantes ont aussi un lien direct avec la mise en œuvre de la poli
 <!-- tableau id=p219-t182 pages=219 -->
 |  |
 | --- |
-| • Avis 23-03 du 23 février 2023 sur la proposition de loi relative au régime juridique des actions de groupe |
-| • Avis 23-06 du 13 novembre 2023 relatif à la proposition de loi visant à lutter contre les discriminations par la pratique de tests individuels et statistiques |
-| • Diffusion du kit de communication sur la plateforme antidiscriminations.fr auprès de l’ensemble des partenaires |
-| • Décisions sur des situations de discriminations fondées sur le sexe ou sur des atteintes aux droits impliquant les enjeux de genre : Par exemple : • Décision 2023-035 du 15 mars 2023 relative à des faits de harcèlement sexuel et sexiste et au manquement à l’obligation de sécurité (Fonction Publique) • Règlement amiable RA-2023-010 du 14 mars 2023 relatif à refus d’embauche discriminatoire supposé en raison de la situation de famille • Décision 2022-182 du 23 janvier 2023 relative aux difficultés rencontrées par un enfant de quatre ans au sein de son école privée sous contrat d’association avec l’État en raison des demandes de la direction de modifier son apparence physique, en l’occurrence sa coupe de cheveux de type « afro » pour poursuivre sa scolarité au sein de l’établissement ; • Décision 2022-230 du 21 février 2023 relative au harcèlement sexuel subi par une militaire de la part d’un supérieur hiérarchique, aux lacunes dans la conduite de l’enquête administrative et à l’absence de mesures de réparation du préjudice. • Décision 2022-231 du 15 mars 2023 relative à des faits de harcèlement sexuel subis par une fonctionnaire d’État dans l’exercice de ses fonctions • Décision 2023-131 du 20 juillet 2023 relative à des faits de harcèlement sexuel subis par une professeure des écoles et à l’absence de protection de la part du rectorat • Décision 2022-230 du 21 février 2023 relative au harcèlement sexuel subi par une militaire de la part d’un supérieur hiérarchique, aux lacunes dans la conduite de l’enquête administrative et à l’absence de mesures de réparation du préjudice • Décision 2023-042 du 5 mai 2023 relative au défaut de valorisation comme période d’affiliation, par l’assurance chômage, des jours de congé paternité pris par des intermittents du spectacle, contrairement aux jours de congé maternité ou de congé d’adoption • Règlement amiable RA-2023-036 du 24 juillet 2023 relatif à une discrimination supposée en raison de l’état de grossesse et/ou du sexe • Règlement amiable RA-2023-007 du 8 mars 2023 relatif à une discrimination supposée en raison de l’état de grossesse • Décision 2022-015 du 28 janvier 2022 relative au traitement discriminatoire pratiqué à l’égard des jeunes filles intégrant un centre de formation de football et pour lesquelles la signature d’une convention de formation, proposé aux jeunes garçons, leur est refusée. Par jugement en date du 29 novembre 2023, le tribunal judiciaire de Lyon a jugé que la discrimination à l’égard de la jeune fille est établie et condamne le club sportif à verser 3 000 € de dommages et intérêts en réparation du préjudice moral et 500 € en réparation du préjudice résultant d’une perte de chance. • Décision n° 2023-280 du 27 décembre 2023 relative à des propos discriminatoires à connotation sexiste tenus par le maire dans le cadre d’une procédure de recrutement |
+| Avis 23-03 du 23 février 2023 sur la proposition de loi relative au régime juridique des actions de groupe |
+| Avis 23-06 du 13 novembre 2023 relatif à la proposition de loi visant à lutter contre les discriminations par la pratique de tests individuels et statistiques |
+| Diffusion du kit de communication sur la plateforme antidiscriminations.fr auprès de l’ensemble des partenaires |
+| Décisions sur des situations de discriminations fondées sur le sexe ou sur des atteintes aux droits impliquant les enjeux de genre : Par exemple : • Décision 2023-035 du 15 mars 2023 relative à des faits de harcèlement sexuel et sexiste et au manquement à l’obligation de sécurité (Fonction Publique) • Règlement amiable RA-2023-010 du 14 mars 2023 relatif à refus d’embauche discriminatoire supposé en raison de la situation de famille • Décision 2022-182 du 23 janvier 2023 relative aux difficultés rencontrées par un enfant de quatre ans au sein de son école privée sous contrat d’association avec l’État en raison des demandes de la direction de modifier son apparence physique, en l’occurrence sa coupe de cheveux de type « afro » pour poursuivre sa scolarité au sein de l’établissement ; • Décision 2022-230 du 21 février 2023 relative au harcèlement sexuel subi par une militaire de la part d’un supérieur hiérarchique, aux lacunes dans la conduite de l’enquête administrative et à l’absence de mesures de réparation du préjudice. • Décision 2022-231 du 15 mars 2023 relative à des faits de harcèlement sexuel subis par une fonctionnaire d’État dans l’exercice de ses fonctions • Décision 2023-131 du 20 juillet 2023 relative à des faits de harcèlement sexuel subis par une professeure des écoles et à l’absence de protection de la part du rectorat • Décision 2022-230 du 21 février 2023 relative au harcèlement sexuel subi par une militaire de la part d’un supérieur hiérarchique, aux lacunes dans la conduite de l’enquête administrative et à l’absence de mesures de réparation du préjudice • Décision 2023-042 du 5 mai 2023 relative au défaut de valorisation comme période d’affiliation, par l’assurance chômage, des jours de congé paternité pris par des intermittents du spectacle, contrairement aux jours de congé maternité ou de congé d’adoption • Règlement amiable RA-2023-036 du 24 juillet 2023 relatif à une discrimination supposée en raison de l’état de grossesse et/ou du sexe • Règlement amiable RA-2023-007 du 8 mars 2023 relatif à une discrimination supposée en raison de l’état de grossesse • Décision 2022-015 du 28 janvier 2022 relative au traitement discriminatoire pratiqué à l’égard des jeunes filles intégrant un centre de formation de football et pour lesquelles la signature d’une convention de formation, proposé aux jeunes garçons, leur est refusée. Par jugement en date du 29 novembre 2023, le tribunal judiciaire de Lyon a jugé que la discrimination à l’égard de la jeune fille est établie et condamne le club sportif à verser 3 000 € de dommages et intérêts en réparation du préjudice moral et 500 € en réparation du préjudice résultant d’une perte de chance. • Décision n° 2023-280 du 27 décembre 2023 relative à des propos discriminatoires à connotation sexiste tenus par le maire dans le cadre d’une procédure de recrutement |
 <!-- /tableau -->
 
 <!-- tableau id=p219-t546 pages=219 -->
 |  |
 | --- |
-| • Étude REACTAsie sur l’expérience du racisme et des discriminations des personnes originaires d’Asie de l’Est et du Sud-Est en France, étude qui montre que le racisme ne se manifeste pas de la même façon selon le sexe de la victime (dans le monde du travail, par exemple, les femmes asiatiques doivent faire face à l’imbrication du racisme et du sexisme) |
-| • Étude « Discriminations économiques des ménages pauvres dans le parc locatif social » (enjeu des familles monoparentales) |
-| • Réunions annuelles du comité d’entente égalité femmes/hommes (x2) et du collège « lutte contre les discriminations et promotion de l’égalité » (x3) |
-| • Contribution du Défenseur des droits concernant le suivi de la Convention sur l’élimination de toutes les formes de discrimination à l’égard des femmes (CEDAW) |
-| • Contribution au Rapport bi-annuel de la DGAFP sur la diversité et la lutte contre les discriminations dans la fonction publique (rapport 2023 à publier par la DGAFP) |
-| • Colloque « Précarité et pauvreté : l’enjeu de l’accès aux droits. Obstacles et leviers d’action » du 19 octobre 2023 |
-| • Rapport annuel dédié aux droits de l’enfant : Édition 2023 sur le droit au repos, aux loisirs qui traite notamment des enjeux de discriminations et d’égalité filles/garçons dans l’accès aux sports et à la culture (+ consultation nationale et événement du 15 novembre) |
+| Étude REACTAsie sur l’expérience du racisme et des discriminations des personnes originaires d’Asie de l’Est et du Sud-Est en France, étude qui montre que le racisme ne se manifeste pas de la même façon selon le sexe de la victime (dans le monde du travail, par exemple, les femmes asiatiques doivent faire face à l’imbrication du racisme et du sexisme) |
+| Étude « Discriminations économiques des ménages pauvres dans le parc locatif social » (enjeu des familles monoparentales) |
+| Réunions annuelles du comité d’entente égalité femmes/hommes (x2) et du collège « lutte contre les discriminations et promotion de l’égalité » (x3) |
+| Contribution du Défenseur des droits concernant le suivi de la Convention sur l’élimination de toutes les formes de discrimination à l’égard des femmes (CEDAW) |
+| Contribution au Rapport bi-annuel de la DGAFP sur la diversité et la lutte contre les discriminations dans la fonction publique (rapport 2023 à publier par la DGAFP) |
+| Colloque « Précarité et pauvreté : l’enjeu de l’accès aux droits. Obstacles et leviers d’action » du 19 octobre 2023 |
+| Rapport annuel dédié aux droits de l’enfant : Édition 2023 sur le droit au repos, aux loisirs qui traite notamment des enjeux de discriminations et d’égalité filles/garçons dans l’accès aux sports et à la culture (+ consultation nationale et événement du 15 novembre) |
 <!-- /tableau -->
 
 La mise en œuvre du dispositif « place aux droits » qui s’est déployé sur Trappes avec la tenue de différents événements animés par les équipes de l’institution (stands, rencontres avec les acteurs locaux –institutionnels, associatifs) sur l’ensemble des champs du Défenseur des droits et en particulier sur les enjeux de discrimination, doit être signalée également.
@@ -9202,9 +9202,7 @@ Note :
 
 - Les crédits budgétaires engagés au titre de l’année 2023 en faveur de l’action 1 du P109 s’élèvent à 13 282 M€ ;
 
-- Les charges du FNAL, c’est-à-dire les dépenses de prestations dont frais de gestion de 2 %, s’élèvent à 15 921 M€
-
-(Source : Compte financier 2023 du FNAL)
+- Les charges du FNAL, c’est-à-dire les dépenses de prestations dont frais de gestion de 2 %, s’élèvent à 15 921 M€ (Source : Compte financier 2023 du FNAL)
 
 ### PROGRAMME P138 – Emploi outre-mer
 
@@ -10468,8 +10466,6 @@ Par ailleurs, Campus France s’engage à poursuivre ses efforts en matière de 
 
 2025 : Mise en œuvre d’au moins 80 % des actions prévu
 
-•
-
 <!-- p. 387 -->
 
 #### CANAL France INTERNATIONAL (CFI) CONTRAT D’OBJECTIFS 2024-2028
@@ -10478,7 +10474,7 @@ Le nouveau contrat d’objectifs 2024-2028 a été validé lors du dernier conse
 
 Objectif général 1 : Déployer les actions de CFI dans le cadre de la politique de développement solidaire de la France Objectif spécifique 2 : Agir au service des objectifs prioritaires de la stratégie de développement solidaire de la France et de l’Union européenne
 
-#### •Développement par les médias
+#### Développement par les médias
 
 CFI renforcera les médias dans leurs capacités à faire émerger dans les débats les enjeux du développement durable et de la gouvernance démocratique. CFI approchera les médias en tant que leviers puissants de transformation et de changement des perceptions, des représentations collectives et des comportements. Dans ce cadre, l’agence contribuera à l’atteinte de l’ensemble des objectifs de la politique de solidarité française mais donnera une priorité particulière au renforcement du traitement par les médias des thématiques suivantes :
 

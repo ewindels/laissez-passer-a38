@@ -464,9 +464,7 @@ Action n°01 « Développement des infrastructures routières » ; Action n°10 
 
 Ces effectifs, représentant 16 316 ETP à fin 2011, sont inscrits au programme n° 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ». Hormis le secteur routier, une grande partie du programme est mise en œuvre par des opérateurs et délégataires sur lesquels l'État exerce son contrôle :
 
-- les gestionnaires d’infrastructures : sociétés concessionnaires d'autoroutes ou de tunnels, Réseau ferré de France
-
-(RFF), Voies navigables de France (VNF), les grands ports maritimes métropolitains, les ports autonomes maritimes et fluviaux, ainsi que la Compagnie nationale du Rhône (CNR). Ces gestionnaires d’infrastructures sont, généralement, maîtres d’ouvrage des nouveaux projets et, systématiquement, responsables de la maintenance et de la performance des réseaux et ouvrages existants ;
+- les gestionnaires d’infrastructures : sociétés concessionnaires d'autoroutes ou de tunnels, Réseau ferré de France (RFF), Voies navigables de France (VNF), les grands ports maritimes métropolitains, les ports autonomes maritimes et fluviaux, ainsi que la Compagnie nationale du Rhône (CNR). Ces gestionnaires d’infrastructures sont, généralement, maîtres d’ouvrage des nouveaux projets et, systématiquement, responsables de la maintenance et de la performance des réseaux et ouvrages existants ;
 
 - les organismes délégataires de prérogatives régaliennes : l'Établissement public de sécurité ferroviaire (EPSF), opérateur de l’État, et l’Autorité de régulation des activités ferroviaires (ARAF), autorité administrative indépendante ;
 
@@ -2924,9 +2922,7 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de service public versée à VNF participe au financement :
 
-- des opérations d’investissement, conformément aux objectifs fixés par le contrat d’objectifs et de performance
-
-(COP) 2011-2013 de l’établissement ;
+- des opérations d’investissement, conformément aux objectifs fixés par le contrat d’objectifs et de performance (COP) 2011-2013 de l’établissement ;
 
 - du fonctionnement de l’établissement y compris l’impact du transfert à l’établissement, à compter du 1er janvier
 
@@ -4595,8 +4591,8 @@ Parmi l’ensemble de ses missions pour le secteur de la pêche et de l’aquacu
 | Actions structurelles de la pêche (suivi et contrôle) | 2,4 | 1,2 | 13,1 | 3,1 | 2,9 | 7,4 | 3,0 | 2,6 | 2,5 | 2,5 | 2,5 |
 | Autres | 0,2 | 0,2 | 0,6 | 1,5 | 2,5 | 1,9 | 1,5 | 0 | 0 | 0 | 0 |
 | Total | 33,2 | 56,0 | 65,50 | 47,7 | 54,7 | 59,6 | 52,6 | 28 | 13,4 | 19,5 | 19,5 |
-| • dont FEOGA – G, FEAGA à partir de 2008 | 7,6 | 9,6 | 13,4 | 11,6 | 9 | 15,7 | 9 | 11,4 | 8,8 | 8,8 | 8,8 |
-| • dont IFOP, FEP à partir de 2008 | 25,6 | 46,4 | 52,1 | 36,0 | 45,7 | 43,9 | 43,6 | 16,6 | 4,6 | 10,7 | 10,7 |
+| dont FEOGA – G, FEAGA à partir de 2008 | 7,6 | 9,6 | 13,4 | 11,6 | 9 | 15,7 | 9 | 11,4 | 8,8 | 8,8 | 8,8 |
+| dont IFOP, FEP à partir de 2008 | 25,6 | 46,4 | 52,1 | 36,0 | 45,7 | 43,9 | 43,6 | 16,6 | 4,6 | 10,7 | 10,7 |
 <!-- /tableau -->
 
 Les chiffres indiqués pour 2011 et 2012 sont les montants prévisionnels transmis à la Commission européenne
@@ -9168,9 +9164,7 @@ Inspire. Cette action concerne notamment la maintenance corrective et évolutive
 
 - la mise en œuvre des dispositions de la directive européenne Inspire : il s’agit d’études et de développements visant la mise en conformité aux prescriptions de cette directive des données géographiques françaises et des outils permettant de les créer, les transformer, les diffuser et les utiliser. Ces opérations correspondent à un besoin de 30 000 € en AE = CP en 2013 ;
 
-- le financement du fonctionnement du secrétariat permanent du Conseil national de l’information géographique
-
-(CNIG), pour un montant de 5 000 € en AE = CP en 2013. Il est chargé d'éclairer le Gouvernement dans le domaine de l'information géographique, notamment pour ce qui concerne la coordination des contributions de tous les acteurs concernés et l’amélioration des interfaces entre eux, en tenant compte des besoins qu’ils expriment et en particulier des besoins des utilisateurs de l'information géographique ;
+- le financement du fonctionnement du secrétariat permanent du Conseil national de l’information géographique (CNIG), pour un montant de 5 000 € en AE = CP en 2013. Il est chargé d'éclairer le Gouvernement dans le domaine de l'information géographique, notamment pour ce qui concerne la coordination des contributions de tous les acteurs concernés et l’amélioration des interfaces entre eux, en tenant compte des besoins qu’ils expriment et en particulier des besoins des utilisateurs de l'information géographique ;
 
 - le pilotage du Géocatalogue, partie du Géoportail national mise en œuvre par le Bureau de recherches géologiques et minières (BRGM), permettant de cataloguer les métadonnées et donc de rechercher les informations géographiques sur Internet grâce à un moteur de recherche, conformément aux orientations de la directive européenne Inspire. Cette action concerne notamment la maintenance corrective et évolutive du Géocatalogue et de l’outil Géosource (logiciel de catalogage, version française du produit libre international Geonetwork). Elle fait l’objet d’une convention pluriannuelle entre le ministère et le BRGM, par laquelle le ministère s’engage à financer la prestation réalisée par le BRGM à hauteur de 430 000 € en AE = CP chaque année.
 
@@ -9668,7 +9662,10 @@ Précisions méthodologiques
 
 Les facteurs d’accidents sont multiples. Ils peuvent aussi bien provenir de travaux effectués par des tiers près des canalisations de gaz, d’un enchaînement de circonstances, d’événements non prévisibles (mouvements de terrains par exemple) ou d’une défaillance technique. L’expérience montre que ce genre d’accidents est peu fréquent : pour que l’indicateur ait un sens, il est donc nécessaire de suivre l’évolution des accidents avec un pas de temps suffisamment long. Une période de trois ans paraît convenir. L’indicateur a été mis en place en 2006. L’action de l’inspection vise à réduire le nombre d’accidents mais elle est contrecarrée notamment par le vieillissement des installations, d’où un plancher à prévoir dans la cible pour 2015. Sources des données Les données (nombres d'accidents) sont collectées auprès des services déconcentrés de l’Etat (DREAL, DEAL et DRIEE-IDF), du bureau d’analyse des risques et pollutions industrielles (BARPI), des fournisseurs et distributeurs de gaz, ainsi que des organismes professionnels tel que le comité français du butane et du propane (CFBP). Il est à noter que le processus de collecte d’information a été fiabilisé début 2011, non seulement en encadrant plus précisément les événements comptabilisés, mais également en augmentant le nombre de sources d’informations et en les croisant systématiquement. Ceci a pu conduire à une augmentation du nombre d’accidents recensés en 2011. De fait, les valeurs cibles établies pour les années à venir visent une stabilisation du nombre d’accidents à court terme dans l’attente des bénéfices attendus des actions d’ampleur engagées par l’État, dans le domaine telles que :
 
-– la mise en œuvre de la réforme de la réglementation sur les travaux réalisés à proximité des réseaux afin de diminuer le nombre d’endommagements. Les textes réglementaires ont prévu que la consultation du guichet unique prévu par ce nouveau cadre soit obligatoire à partir de l’automne 2012 ; – la refonte de l’arrêté du 2 août 1977 qui définit les règles de sécurité pour les installations et les matériels à gaz, dont la concertation est en cours ; – la révision de la directive européenne n°2009/142/CE du 30 novembre 2009 relative aux appareils à gaz initiée notamment par la France et visant à élargir le champ d’application du texte aux flexibles et détendeurs de gaz dont les travaux débutent ; – la réalisation d’opérations de surveillance du marché des appareils à gaz. OBJECTIF n° 2 : Réduire l’impact des déchets et des produits sur les personnes, les biens et l’environnement
+- la mise en œuvre de la réforme de la réglementation sur les travaux réalisés à proximité des réseaux afin de diminuer le nombre d’endommagements. Les textes réglementaires ont prévu que la consultation du guichet unique prévu par ce nouveau cadre soit obligatoire à partir de l’automne 2012 ;
+- la refonte de l’arrêté du 2 août 1977 qui définit les règles de sécurité pour les installations et les matériels à gaz, dont la concertation est en cours ;
+- la révision de la directive européenne n°2009/142/CE du 30 novembre 2009 relative aux appareils à gaz initiée notamment par la France et visant à élargir le champ d’application du texte aux flexibles et détendeurs de gaz dont les travaux débutent ;
+- la réalisation d’opérations de surveillance du marché des appareils à gaz. OBJECTIF n° 2 : Réduire l’impact des déchets et des produits sur les personnes, les biens et l’environnement
 
 Le MEDDE évalue en amont la dangerosité et l’impact des substances et produits chimiques puis définit et met en œuvre, le cas échéant, des mesures d’interdiction ou de restriction d’usage de certaines substances, s’agissant des déchets. Il veille à développer la prévention, le recyclage, en particulier, par la création de filières de traitement de produits en fin de vie, et d’autre part, il veille à maîtriser les impacts du traitement des déchets. Outre les moyens d’actions déjà évoqués plus haut s’agissant des installations de traitement, afin de limiter l’exposition des personnes, des biens et de l’environnement aux risques et aux nuisances liés aux produits et déchets, le MEDDE dispose de plusieurs moyens d’action, parmi lesquels:
 
@@ -9815,9 +9812,7 @@ Mode de calcul de l’indice de succès critique de la vigilance « crues »
 
 - numérateur = nombre de tronçons publiés avec une couleur orange ou rouge pertinente (N1) ;
 
-- dénominateur = nombre total de tronçons publiés avec une couleur orange ou rouge, ou qui auraient dû être publiés avec de telles couleurs
-
-(N2 = N1+ N3 + N4, où N3 est le nombre de tronçons publiés avec une couleur orange ou rouge non pertinentes, c’est-à-dire les fausse alertes et N4 le nombre de tronçons qui auraient dû être publiés en orange ou en rouge, c’est-à-dire les non détections).
+- dénominateur = nombre total de tronçons publiés avec une couleur orange ou rouge, ou qui auraient dû être publiés avec de telles couleurs (N2 = N1+ N3 + N4, où N3 est le nombre de tronçons publiés avec une couleur orange ou rouge non pertinentes, c’est-à-dire les fausse alertes et N4 le nombre de tronçons qui auraient dû être publiés en orange ou en rouge, c’est-à-dire les non détections).
 
 Source des données : Données publiées par les 22 services de prévision des crues et le SCHAPI.
 
@@ -11492,9 +11487,7 @@ L’ADEME dotée de moyens incitatifs de 590 M€ (en autorisations d’engageme
 
 - des actions à l’international qui passent par des actions de coopération bilatérale et d’aide à la construction de politiques publiques « environnement énergie » dans des pays accompagnés traditionnellement par la France en matière d’aide au développement. L’ADEME accompagne également les actions des pouvoirs publics, mais aussi des industriels, à l’international pour promouvoir les éco technologies et aider au déploiement de politiques de développement durable. Outre ses interventions dans le cadre d’accords bi ou multi latéraux, l’ADEME conduit enfin des études comparatives entre politiques innovantes ;
 
-### – des actions d’études et d’expertise, d’observation et de mise en œuvre d’outils qui permettent de mutualiser
-
-les expériences, de diffuser les bonnes pratiques, et d’élaborer des méthodes et bases de données. L’ADEME anime ainsi des dispositifs d’observation et de collecte de données, développe des méthodologies et des référentiels, contribue à élaborer des réglementations techniques. Elle remplit par ailleurs une fonction de conseil et d’expertise, notamment auprès des pouvoirs publics. L’essentiel des crédits reste toutefois orienté vers la mission de l’ADEME de soutien à l’investissement et de mise en œuvre de projets, avec :
+- des actions d’études et d’expertise, d’observation et de mise en œuvre d’outils qui permettent de mutualiser les expériences, de diffuser les bonnes pratiques, et d’élaborer des méthodes et bases de données. L’ADEME anime ainsi des dispositifs d’observation et de collecte de données, développe des méthodologies et des référentiels, contribue à élaborer des réglementations techniques. Elle remplit par ailleurs une fonction de conseil et d’expertise, notamment auprès des pouvoirs publics. L’essentiel des crédits reste toutefois orienté vers la mission de l’ADEME de soutien à l’investissement et de mise en œuvre de projets, avec :
 
 - la maîtrise d’ouvrage des sites pollués. Cette mission vise la réhabilitation de sites pollués à responsables défaillants. L’ADEME assure la maîtrise d’ouvrage des travaux de mise en sécurité des sites pollués lorsque le responsable est reconnu économiquement défaillant, afin de placer ces sites dans un état tel qu’ils ne portent pas atteinte à l’environnement et à la santé humaine. L’Agence incite également à la réhabilitation de friches industrielles urbaines polluées en vue de les rendre aménageables ;
 
@@ -15935,9 +15928,7 @@ Les crédits de personnel inscrits à l’action 5 couvrent trois types de dépe
 
 - les dépenses facultatives d’action sociale à titre individuel pour un montant de 2,5 M€ ;
 
-- la contribution du MEDDTL au Fonds spécial des pensions des ouvriers des établissements industriels de l’État
-
-(FSPOEIE) pour un montant s’élevant à 116,7€ ;
+- la contribution du MEDDTL au Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) pour un montant s’élevant à 116,7€ ;
 
 - les dépenses de prévention et indemnisation des risques professionnels liées aux accidents du travail pour les fonctionnaires pour un montant de 7,5 M€ qui se décomposent comme suit :
 

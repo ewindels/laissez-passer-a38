@@ -19,9 +19,7 @@ errata: []
 
 <!-- p. 1 -->
 
-—
-
-—  1  —
+- 1 —
 
 # N
 
@@ -136,8 +134,6 @@ URE ACCÉ s et modif
 # pporteur g
 
 # général
-
-——
 
 Voir
 
@@ -319,9 +315,9 @@ Les quinze actions du projet « BEPS » sont présentées ci-dessous. Celles app
 
 - action n° 4 : limiter l’érosion de la base d’imposition faisant intervenir les déductions d’intérêts et d’autres frais financiers ;
 
-## – action n° 5 : lutter plus efficacement contre les pratiques fiscales dommageables, en prenant en compte la transparence et la substance ;
+- action n° 5 : lutter plus efficacement contre les pratiques fiscales dommageables, en prenant en compte la transparence et la substance ;
 
-## – action n° 6 : empêcher l’utilisation abusive des conventions fiscales lorsque les circonstances ne s’y prêtent pas ;
+- action n° 6 : empêcher l’utilisation abusive des conventions fiscales lorsque les circonstances ne s’y prêtent pas ;
 
 - action n° 7 : empêcher les mesures visant à éviter artificiellement le statut d’établissement stable ;
 
@@ -331,9 +327,9 @@ Les quinze actions du projet « BEPS » sont présentées ci-dessous. Celles app
 
 - action n° 12 : règles de communication obligatoire d’informations ;
 
-## – action n° 13 : documentation des prix de transfert et déclaration pays par pays ;
+- action n° 13 : documentation des prix de transfert et déclaration pays par pays ;
 
-## – action n° 14 : accroître l’efficacité des mécanismes de règlement des différends ;
+- action n° 14 : accroître l’efficacité des mécanismes de règlement des différends ;
 
 - action n° 15 : convention multilatérale pour la mise en œuvre des mesures relatives aux conventions fiscales pour prévenir le BEPS.
 
@@ -354,13 +350,13 @@ La convention prévue par l’action n° 5 a été signée à Paris le 7 juin 20
 
 # L’économie numérique répond à plusieurs caractéristiques qui expliquent, eu égard au cadre normatif actuel, la difficile appréhension par les États des bénéfices qu’elle génère, les plus saillantes (1) étant :
 
-# – une très grande mobilité, notamment s’agissant des actifs incorporels ;
+- une très grande mobilité, notamment s’agissant des actifs incorporels ;
 
-# – la place stratégique des données des utilisateurs et de leur exploitation ;
+- la place stratégique des données des utilisateurs et de leur exploitation ;
 
-# – l’effet de réseau, qui conditionne le succès d’une activité ou d’un modèle économique au nombre d’utilisateurs et à la participation de ces derniers ;
+- l’effet de réseau, qui conditionne le succès d’une activité ou d’un modèle économique au nombre d’utilisateurs et à la participation de ces derniers ;
 
-# – des modèles d’affaires à plusieurs faces (modèles bifaces ou multifaces), les entreprises du numérique jouant le rôle d’intermédiaire entre des acteurs présents sur les différentes faces du modèle.
+- des modèles d’affaires à plusieurs faces (modèles bifaces ou multifaces), les entreprises du numérique jouant le rôle d’intermédiaire entre des acteurs présents sur les différentes faces du modèle.
 
 (1) Pour une présentation complète des caractéristiques de l’économie numérique, voir notamment :
 
@@ -368,9 +364,7 @@ MM. Pierre Collin et Nicolas Colin, Mission d’expertise sur la fiscalité de l
 
 <!-- p. 12 -->
 
-—
-
-—  12  —
+- 12 —
 
 ILLU
 
@@ -664,22 +658,22 @@ Le caractère multiface des modèles économiques numériques accentue ce décal
 
 # b. Une charge fiscale des entreprises du numérique en moyenne plus légère que celle des entreprises traditionnelles
 
-● L’obsolescence des règles fiscales actuelles face à l’économie numérique ne permet pas d’appréhender correctement les bénéfices que tire de ses activités numériques une entreprise. Ce constat est insatisfaisant en lui-même et milite pour une amélioration du cadre fiscal international.
+- L’obsolescence des règles fiscales actuelles face à l’économie numérique ne permet pas d’appréhender correctement les bénéfices que tire de ses activités numériques une entreprise. Ce constat est insatisfaisant en lui-même et milite pour une amélioration du cadre fiscal international.
 
 L’obsolescence des règles est en outre propice à des stratégies de planification fiscale agressive qui induisent d’importantes distorsions de concurrence. Si les stratégies fiscales dommageables sont, par elles-mêmes, des facteurs de rupture d’une concurrence loyale et équitable et ne sont pas propres à l’économie numérique, les modèles économiques numériques accentuent cet état de fait :
 
-# – les actifs incorporels sont plus aisément localisables dans des pays à régime fiscal attractif que les actifs physiques ;
+- les actifs incorporels sont plus aisément localisables dans des pays à régime fiscal attractif que les actifs physiques ;
 
-# – les revenus tirés des actifs incorporels font souvent l’objet de régimes fiscaux avantageux (« patent box ») ;
+- les revenus tirés des actifs incorporels font souvent l’objet de régimes fiscaux avantageux (« patent box ») ;
 
 (1) Pierre Collin et Nicolas Colin, rapport précité, page 26.
 
 <!-- p. 15 -->
 <!-- entete-page: — 15 — -->
 
-# – les flux financiers associés à ces actifs, notamment les redevances, peuvent faire l’objet de manipulations (qui s’exposent toutefois à des rectifications sur le fondement de prix de transfert abusifs).
+- les flux financiers associés à ces actifs, notamment les redevances, peuvent faire l’objet de manipulations (qui s’exposent toutefois à des rectifications sur le fondement de prix de transfert abusifs).
 
-● L’impact fiscal de pratiques dommageables par des entreprises au modèle économique numérique est clairement illustré par les différences de taux effectif d’imposition sur les bénéfices mises en avant par la Commission européenne dans l’étude d’impact accompagnant le paquet sur la fiscalité numérique du 21 mars 2018 (1), et synthétisées dans le tableau suivant.
+- L’impact fiscal de pratiques dommageables par des entreprises au modèle économique numérique est clairement illustré par les différences de taux effectif d’imposition sur les bénéfices mises en avant par la Commission européenne dans l’étude d’impact accompagnant le paquet sur la fiscalité numérique du 21 mars 2018 (1), et synthétisées dans le tableau suivant.
 
 <!-- tableau id=p015-t205 pages=15 -->
 TAUX EFFECTIFS MOYENS D’IMPOSITION DES BÉNÉFICES
@@ -707,13 +701,13 @@ Si certains montages peuvent être illégaux, se situer à la frontière de ce q
 
 # Rappelons que le redressement de Google annulé par le tribunal administratif de Paris en juillet 2017 portait sur un montant supérieur à un milliard d’euros.
 
-● L’insuffisance de la contribution des multinationales aux recettes fiscales nationales, surtout au regard des profits qu’elles dégagent, est difficilement compréhensible, ce d’autant plus que ces entreprises utilisent des réseaux et infrastructures financés par de l’argent public ou des investissements d’entreprises qui acquittent leur juste part d’impôt.
+- L’insuffisance de la contribution des multinationales aux recettes fiscales nationales, surtout au regard des profits qu’elles dégagent, est difficilement compréhensible, ce d’autant plus que ces entreprises utilisent des réseaux et infrastructures financés par de l’argent public ou des investissements d’entreprises qui acquittent leur juste part d’impôt.
 
 # Il arrive que des accords soient conclus avec l’administration fiscale, permettant de contrebalancer en partie cet état de fait :
 
-# – le 5 février 2018, était dévoilée par la presse l’existence d’un accord conclu avec Amazon, dans le cadre du redressement de l’ordre de 200 millions d’euros dont la société faisait l’objet ;
+- le 5 février 2018, était dévoilée par la presse l’existence d’un accord conclu avec Amazon, dans le cadre du redressement de l’ordre de 200 millions d’euros dont la société faisait l’objet ;
 
-# – le 5 février 2019, c’est l’accord de 500 millions d’euros conclu avec Apple en décembre 2018 au titre des exercices 2008-2017 qui était révélé par la presse, la firme américaine n’ayant pas confirmé le montant.
+- le 5 février 2019, c’est l’accord de 500 millions d’euros conclu avec Apple en décembre 2018 au titre des exercices 2008-2017 qui était révélé par la presse, la firme américaine n’ayant pas confirmé le montant.
 
 De tels accords, également conclus par des administrations fiscales étrangères, sont bienvenus en ce qu’ils contribuent à la participation des multinationales concernées aux recettes publiques. Ils permettent également d’éviter des contentieux parfois longs et à l’issue souvent incertaine – voire malheureuse pour l’État, comme le jugement sur le redressement de Google en atteste. Néanmoins, ces accords restent insuffisants dans l’optique d’un renforcement de l’équité fiscale et pour que chacun paie sa juste part d’impôt.
 
@@ -761,7 +755,7 @@ C’est pour apporter une réponse à ce problème que la Commission européenne
 
 Au-delà du projet « ACCIS » et du paquet numérique présenté le 21 mars 2018 par la Commission, l’Union européenne, particulièrement depuis une communication de la Commission européenne du 17 juin 2015, a lancé de nombreuses initiatives contre l’évasion et la fraude fiscales.
 
-● En matière d’impôt sur les sociétés, peuvent être mentionnées :
+- En matière d’impôt sur les sociétés, peuvent être mentionnées :
 
 - la directive « ATAD » du 12 juillet 2016, dont certaines dispositions ont été transposées par la loi de finances pour 2019 ;
 
@@ -775,13 +769,11 @@ Au-delà du projet « ACCIS » et du paquet numérique présenté le 21 mars 201
 
 - la proposition de directive sur la publicité de la déclaration pays par pays, adoptée par le Parlement européen le 4 juillet 2017.
 
-● En matière de taxe sur la valeur ajoutée (TVA), la Commission a proposé un plan d’action le 7 avril 2016, articulé en quatre piliers présentés dans le schéma ci-dessous.
+- En matière de taxe sur la valeur ajoutée (TVA), la Commission a proposé un plan d’action le 7 avril 2016, articulé en quatre piliers présentés dans le schéma ci-dessous.
 
 <!-- p. 19 -->
 
-—
-
-—  19  —
+- 19 —
 
 Sourc
 
@@ -895,7 +887,7 @@ ation.
 
 # entaires :
 
-# – la pre ficative, te me étant
+- la pre ficative, te me étant
 
 # emière pr end à con
 
@@ -929,7 +921,7 @@ rs la noti ion l’étab me pour nales num
 
 # fices des m
 
-# – la sec oraire, co
+- la sec oraire, co
 
 # conde prop onsiste en
 
@@ -1070,26 +1062,26 @@ Par ailleurs, l’ESV ne saurait à lui seul constituer la panacée en matière 
 
 (5) Bénédicte Peyrol, rapport précité, pages 82 et 189-190.
 
-● La présence numérique significative dans un État membre, qui concerne les activités de fourniture de services numériques par l’intermédiaire d’une interface numérique (sites internet, applications, etc.), suppose la satisfaction, d’au moins un des trois critères suivants, appréciés pour chaque État :
+- La présence numérique significative dans un État membre, qui concerne les activités de fourniture de services numériques par l’intermédiaire d’une interface numérique (sites internet, applications, etc.), suppose la satisfaction, d’au moins un des trois critères suivants, appréciés pour chaque État :
 
-# – des revenus supérieurs à 7 millions d’euros ;
+- des revenus supérieurs à 7 millions d’euros ;
 
 <!-- p. 21 -->
 <!-- entete-page: — 21 — -->
 
-# – un nombre d’utilisateurs supérieur à 100 000 ;
+- un nombre d’utilisateurs supérieur à 100 000 ;
 
-# – la conclusion de plus de 3 000 contrats.
+- la conclusion de plus de 3 000 contrats.
 
 # La situation des utilisateurs est appréciée en fonction de la localisation de l’appareil permettant d’accéder à l’interface numérique ou, s’agissant des contrats conclus, en fonction de la résidence fiscale de l’utilisateur au regard de l’IS.
 
-# ● La proposition de directive tient compte des écueils auxquels le concept d’ESV peut se heurter s’agissant, d’une part, du volume de l’assiette, d’autre part, des conventions fiscales :
+- La proposition de directive tient compte des écueils auxquels le concept d’ESV peut se heurter s’agissant, d’une part, du volume de l’assiette, d’autre part, des conventions fiscales :
 
 - les bénéfices attribuables à l’ESV sont déterminés à partir d’une analyse fonctionnelle liée aux fonctions exercées, aux actifs utilisés et aux risques assumés, s’inspirant des recommandations de l’OCDE tout en s’adaptant aux spécificités des activités numériques ; cette analyse permet « d’attribuer une partie de la valeur ainsi créée (…) à l’État où se trouvent les utilisateurs de l’interface numérique, au lieu de l’attribuer au pays de l’entité qui détient (les) actifs incorporels » (1) ;
 
 - si l’ESV pourra s’appliquer aux États membres indépendamment des conventions fiscales qui les lient entre eux, la Commission européenne recommande de modifier les conventions conclues avec des pays tiers – tâche plus aisée à évoquer qu’à concrétiser.
 
-● Le principe de l’ESV a été repris par le Parlement européen lors de son examen des propositions de directives « ACCIS », en l’intégrant dans le volet « ACIS » et en incluant dans la formule de répartition de l’assiette (volet « ACCIS ») un nouveau facteur reposant sur les données (2).
+- Le principe de l’ESV a été repris par le Parlement européen lors de son examen des propositions de directives « ACCIS », en l’intégrant dans le volet « ACIS » et en incluant dans la formule de répartition de l’assiette (volet « ACCIS ») un nouveau facteur reposant sur les données (2).
 
 # L’ESV constitue la solution de long terme pour l’Union européenne, la TSN n’ayant vocation à s’appliquer que dans l’attente de son aboutissement.
 
@@ -1110,30 +1102,30 @@ Par ailleurs, l’ESV ne saurait à lui seul constituer la panacée en matière 
 
 L’économie générale de la TSN réside dans la participation des utilisateurs à la création de valeur. Elle vise donc à imposer les revenus dégagés des services dans lesquels cette participation, ce « travail gratuit » pour reprendre les termes de MM. Pierre Collin et Nicolas Colin, est essentielle et déterminante dans la génération de profits.
 
-# ● Trois catégories de services sont concernées par la TSN, la troisième pouvant en réalité être vue comme constituant une sous-catégorie de la première :
+- Trois catégories de services sont concernées par la TSN, la troisième pouvant en réalité être vue comme constituant une sous-catégorie de la première :
 
-# – services de mise à disposition d’espaces de publicités ciblées ;
+- services de mise à disposition d’espaces de publicités ciblées ;
 
-# – services d’intermédiation entre utilisateurs, catégorie qui inclue les sites de rencontre ou encore les services permettant à leurs utilisateurs de réaliser entre eux des transactions (places de marché, ou « marketplaces ») ;
+- services d’intermédiation entre utilisateurs, catégorie qui inclue les sites de rencontre ou encore les services permettant à leurs utilisateurs de réaliser entre eux des transactions (places de marché, ou « marketplaces ») ;
 
-# – fourniture de données des utilisateurs à titre onéreux.
+- fourniture de données des utilisateurs à titre onéreux.
 
-# ● Certains services sont expressément exclus du champ de la TSN européenne dans la mesure où la participation des utilisateurs n’y est pas jugée déterminante.
+- Certains services sont expressément exclus du champ de la TSN européenne dans la mesure où la participation des utilisateurs n’y est pas jugée déterminante.
 
 Il s’agit notamment des services de communication électronique et de paiement, de la fourniture par l’entreprise – et non par les utilisateurs – de contenus numériques, de certains services financiers réglementés ainsi que du commerce en ligne dans lequel les biens ou services fournis le sont directement par l’entreprise (« e-commerce »).
 
-# ● Afin que ne soient concernées que les entreprises disposant d’une forte empreinte numérique dans l’Union européenne, la TSN prévoit deux seuils d’assujettissement cumulatifs reposant sur le chiffre d’affaires :
+- Afin que ne soient concernées que les entreprises disposant d’une forte empreinte numérique dans l’Union européenne, la TSN prévoit deux seuils d’assujettissement cumulatifs reposant sur le chiffre d’affaires :
 
-# – réaliser un chiffre d’affaires mondial global dépassant 750 millions d’euros ;
+- réaliser un chiffre d’affaires mondial global dépassant 750 millions d’euros ;
 
-# – tirer des services imposables réalisés dans l’Union européenne des revenus supérieurs à 50 millions d’euros.
+- tirer des services imposables réalisés dans l’Union européenne des revenus supérieurs à 50 millions d’euros.
 
 <!-- p. 23 -->
 <!-- entete-page: — 23 — -->
 
 # Ces seuils sont appréciés au niveau de chaque entreprise ou, pour celles faisant partie d’un groupe consolidé à des fins de comptabilité financière, au niveau dudit groupe.
 
-● Les conclusions du Conseil de l’Union européenne en formation ECOFIN du 12 mars 2019, au cours duquel une proposition de compromis du texte initial a été débattue, montrent qu’il n’existe pas, en l’état, d’unanimité sur le dispositif, malgré le soutien d’une très large majorité d’États membres.
+- Les conclusions du Conseil de l’Union européenne en formation ECOFIN du 12 mars 2019, au cours duquel une proposition de compromis du texte initial a été débattue, montrent qu’il n’existe pas, en l’état, d’unanimité sur le dispositif, malgré le soutien d’une très large majorité d’États membres.
 
 ## 3. Les initiatives d’États membres inspirées par le projet de taxe européenne
 
@@ -1147,7 +1139,7 @@ La loi de finances pour 2019, tirant les conséquences de la proposition de dire
 
 - l’assiette porte sur les revenus tirés des services de mise à disposition d’espaces publicitaires en ligne, des services d’intermédiation permettant aux utilisateurs d’interagir entre eux et de faciliter la fourniture de biens et services, et de la transmission de données des utilisateurs (§ 37 de l’article 1er de la loi de finances italienne pour 2019) ;
 
-# – le taux est de 3 % (§ 41) ;
+- le taux est de 3 % (§ 41) ;
 
 - les assujettis sont les entreprises qui réalisent, individuellement ou au niveau du groupe, un chiffre d’affaires mondial égal ou supérieur à 750 millions d’euros et dont les revenus tirés des services numériques visés sont égaux ou supérieurs à 5,5 millions d’euros (§ 36).
 
@@ -1172,9 +1164,9 @@ L’assiette de la DST repose sur les services de fourniture de réseaux sociaux
 
 La DST britannique, dont le taux serait de 2 %, toucherait les entreprises dont les revenus tirés des activités situées dans le champ de la taxe dépasseraient 500 millions de livres sterling à l’échelle mondiale et 25 millions de livres au Royaume-Uni. Deux dispositifs, dont la compatibilité avec les conventions fiscales et l’interdiction des discriminations indirectes paraît hasardeuse, sont prévus pour ne pas pénaliser excessivement les entités assujetties à raison de l’appartenance à un groupe ou les entreprises peu ou pas bénéficiaires :
 
-# – un abattement de 25 millions d’euros ;
+- un abattement de 25 millions d’euros ;
 
-# – une clause de sauvegarde (« Safe Harbour ») permettant aux entreprises déficitaires ou aux marges étroites de calculer un montant alternatif de DST en fonction du niveau de marge.
+- une clause de sauvegarde (« Safe Harbour ») permettant aux entreprises déficitaires ou aux marges étroites de calculer un montant alternatif de DST en fonction du niveau de marge.
 
 # Le produit attendu est estimé à 440 millions de livres sterling par an à compter de la période budgétaire 2023-2024, après une montée en puissance du dispositif.
 
@@ -1220,7 +1212,7 @@ C.  LA RÉFLEXION INTERNATIONALE : LES PISTES ÉTUDIÉES PAR L’OCDE ET LA PERS
 
 - le deuxième groupe estimait que le cadre fiscal international est compromis, non seulement par la numérisation de l’économie, mais plus généralement par la mondialisation des échanges, militant pour une refonte des règles fiscales à travers une meilleure prise en compte des marchés de consommation ;
 
-# – enfin, le troisième groupe considérait que le système fiscal existant est satisfaisant, les évolutions permises par le projet « BEPS » étant suffisantes.
+- enfin, le troisième groupe considérait que le système fiscal existant est satisfaisant, les évolutions permises par le projet « BEPS » étant suffisantes.
 
 ## 2. Les progrès réalisés en 2019 et la perspective d’un accord ambitieux à un horizon temporel proche
 
@@ -1232,9 +1224,7 @@ Ainsi, en marge du Forum économique mondial tenu à Davos du 22 au 25 janvier d
 
 Cette annonce a rapidement été suivie par un communiqué de l’OCDE indiquant l’accord de principe de 95 juridictions fiscales et 12 organisations observatrices pour trouver une « solution coordonnée », les discussions s’articulant autour de deux « piliers centraux » :
 
-- au titre du premier pilier, est prévue une réflexion sur la répartition des droits d’imposition à travers la question du lien fiscal entre entreprises et juridictions, notamment lorsque la participation à la création de valeur n’est pas reconnue dans les règles existantes, pouvant conduire à réformer les lignes
-
-(1) Projet OCDE/G20 sur l’érosion de la base d’imposition et le transfert de bénéfices – Cadre inclusif sur le
+- au titre du premier pilier, est prévue une réflexion sur la répartition des droits d’imposition à travers la question du lien fiscal entre entreprises et juridictions, notamment lorsque la participation à la création de valeur n’est pas reconnue dans les règles existantes, pouvant conduire à réformer les lignes (1) Projet OCDE/G20 sur l’érosion de la base d’imposition et le transfert de bénéfices – Cadre inclusif sur le
 
 BEPS, Les défis fiscaux soulevés par la numérisation de l’économie – Rapport intérimaire 2018, pages 196-197. Les trois groupes sont mentionnés en reprenant l’ordre figurant dans le rapport. (2) Interview de M. Gurriá parue sur la plateforme Euractiv le 23 janvier 2019.
 
@@ -1249,15 +1239,13 @@ Comme le soulignait le 29 janvier dernier M. Pascal Saint-Amans, directeur du Ce
 
 Quatre propositions figurent dans le document de consultation publique lancée par l’OCDE entre le 13 février et le 1er mars 2019, trois révisant les règles relatives au droit d’imposer (le « lien ») et à la répartition des bénéfices, une dernière portant plus globalement sur la lutte contre les pratiques d’érosion de la base fiscale (2) :
 
-# – une proposition reposant sur la participation des utilisateurs, notamment soutenue par le Royaume-Uni et portant sur les modèles d’affaires numériques visés par le projet de DST britannique ;
+- une proposition reposant sur la participation des utilisateurs, notamment soutenue par le Royaume-Uni et portant sur les modèles d’affaires numériques visés par le projet de DST britannique ;
 
 - une proposition plus large, car non cantonnées aux modèles d’affaires numériques, reposant sur les biens incorporels de commercialisation, renforçant le droit d’imposer et la part de bénéfices allouée aux pays de consommation – proposition logiquement portée par les grands marchés de consommation tels que la Chine et l’Inde, mais aussi les États-Unis (dont le soutien à une solution multilatérale constitue un revirement notable principalement due à la réforme fiscale américaine de décembre 2017, qui a permis aux États-Unis d’adopter plusieurs dispositifs visant à attirer les actifs incorporels et les bénéfices sur son sol et sécuriser son assiette imposable) ;
 
-# – une proposition reposant sur la présence numérique significative, moins développée que les deux précédentes eu égard à son émergence plus récente ;
+- une proposition reposant sur la présence numérique significative, moins développée que les deux précédentes eu égard à son émergence plus récente ;
 
-- enfin, une proposition destinée à lutter contre le transfert de bénéfices vers des juridictions à fiscalité faible ou nulle, à travers la consécration d’un niveau d’impôt minimal et d’un refus de certains avantages fiscaux en cas d’imposition insuffisante à l’étranger – cette proposition de « plancher fiscal » est notamment portée par la France et l’Allemagne, et a reçu à la fin du mois de
-
-(1) Interview de M. Saint-Amans parue dans Les Échos le 29 janvier 2019. (2) OCDE, Projet OCDE/G20 sur l’érosion de la base d’imposition et le transfert de bénéfices, Relever les défis fiscaux soulevés par la numérisation de l’économie – Document de consultation publique – 13 février-1er mars 2019, février 2019.
+- enfin, une proposition destinée à lutter contre le transfert de bénéfices vers des juridictions à fiscalité faible ou nulle, à travers la consécration d’un niveau d’impôt minimal et d’un refus de certains avantages fiscaux en cas d’imposition insuffisante à l’étranger – cette proposition de « plancher fiscal » est notamment portée par la France et l’Allemagne, et a reçu à la fin du mois de (1) Interview de M. Saint-Amans parue dans Les Échos le 29 janvier 2019. (2) OCDE, Projet OCDE/G20 sur l’érosion de la base d’imposition et le transfert de bénéfices, Relever les défis fiscaux soulevés par la numérisation de l’économie – Document de consultation publique – 13 février-1er mars 2019, février 2019.
 
 <!-- p. 28 -->
 <!-- entete-page: — 28 — -->
@@ -1276,9 +1264,9 @@ S’agissant des entreprises, cette réforme, qui peut être vue comme traduisan
 
 - deux mesures de « patent box » concernant l’imposition des revenus tirés d’actifs incorporels :
 
-● la « carotte », à travers l’imposition à taux réduit des revenus tirés d’actifs logés aux États-Unis (« Foreign derived Intangible Income », ou « FDII ») ;
+- la « carotte », à travers l’imposition à taux réduit des revenus tirés d’actifs logés aux États-Unis (« Foreign derived Intangible Income », ou « FDII ») ;
 
-● le « bâton », par la taxation forfaitaire aux États-Unis des revenus tirés d’actifs détenus par des filiales étrangères, s’ils sont insuffisamment imposés localement (« Global Intangible low Tax Income », plus connu sous l’acronyme évocateur « GILTI »).
+- le « bâton », par la taxation forfaitaire aux États-Unis des revenus tirés d’actifs détenus par des filiales étrangères, s’ils sont insuffisamment imposés localement (« Global Intangible low Tax Income », plus connu sous l’acronyme évocateur « GILTI »).
 
 Ces différentes mesures incitent fortement les entreprises américaines à reloger leurs bénéfices aux États-Unis.
 
@@ -1357,11 +1345,11 @@ La latitude dont dispose le législateur français, eu égard aux normes interna
 
 Le dispositif proposé faisant l’objet d’une analyse approfondie et exhaustive dans le commentaire de l’article 1er du présent projet de loi, il est renvoyé à celui-ci pour tout complément jugé utile (cf. infra article 1er, III). Seuls les principaux aspects de la nouvelle taxe seront ici présentés.
 
-# • L’assiette : les services numériques dans lesquels la participation des utilisateurs est déterminante
+- L’assiette : les services numériques dans lesquels la participation des utilisateurs est déterminante
 
-# ● La TSN française, comme son inspiration européenne, sera assise sur les revenus tirés des services numériques dans lesquels la participation des utilisateurs à la création de valeur revêt un caractère déterminant, à savoir :
+- La TSN française, comme son inspiration européenne, sera assise sur les revenus tirés des services numériques dans lesquels la participation des utilisateurs à la création de valeur revêt un caractère déterminant, à savoir :
 
-# – les services d’intermédiation qui mettent en relation des utilisateurs, qu’il s’agisse de sites de rencontre comme Meetic ou de places de marché permettant la réalisation de transactions telles qu’Amazon Marketplace, Uber ou encore Airbnb ;
+- les services d’intermédiation qui mettent en relation des utilisateurs, qu’il s’agisse de sites de rencontre comme Meetic ou de places de marché permettant la réalisation de transactions telles qu’Amazon Marketplace, Uber ou encore Airbnb ;
 
 <!-- p. 32 -->
 <!-- entete-page: — 32 — -->
@@ -1372,17 +1360,17 @@ Le commerce en ligne, en revanche, ne sera pas inclus dans le champ de la TSN : 
 
 # Les services visés par la TSN seront ceux fournis en France, la localisation de cette fourniture reposant sur celle de l’utilisateur du service.
 
-● L’assiette de la TSN sera déterminée de façon originale, mais cohérente avec l’économie générale du dispositif – qui repose sur la création de valeur par les utilisateurs – et qui reprend également sur ce point le contenu de la proposition de directive européenne.
+- L’assiette de la TSN sera déterminée de façon originale, mais cohérente avec l’économie générale du dispositif – qui repose sur la création de valeur par les utilisateurs – et qui reprend également sur ce point le contenu de la proposition de directive européenne.
 
 Plutôt que d’être assise sur le détail des sommes effectivement encaissées en contrepartie des services, ce qui pourrait dans certaines hypothèses se révéler difficile – voire impossible – à suivre opération par opération, la TSN sera déterminée en appliquant aux recettes mondiales un coefficient représentant la proportion des utilisateurs français.
 
-# • Les redevables : les multinationales à forte empreinte numérique
+- Les redevables : les multinationales à forte empreinte numérique
 
 Toutes les entreprises fournissant des services inclus dans le champ de la nouvelle taxe n’en seront pas nécessairement redevables : à l’instar de ce que prévoyait le projet de TSN européenne, seules les plus grandes entreprises, déterminées en fonction de l’importance de leurs revenus et de leur empreinte numérique mondiale et française, seront touchées. Pour ce faire, deux seuils de chiffre d’affaires cumulatifs dont le dépassement conditionne l’assujettissement à la TSN sont prévus, le chiffre d’affaires considéré étant celui dégagé par les services numériques imposables :
 
-# – 750 millions d’euros au niveau mondial ;
+- 750 millions d’euros au niveau mondial ;
 
-# – 25 millions d’euros en France.
+- 25 millions d’euros en France.
 
 # Ce double seuil prémunit le dispositif de grever de façon excessive le développement et la croissance des « start-up » et « licornes », françaises ou étrangères. Il renforce la cohérence d’ensemble du dispositif en assurant que ce dernier touchera les entreprises bénéficiant des effets de réseau les plus importants.
 
@@ -1393,13 +1381,13 @@ La seule hypothèse dans laquelle l’une de ces sociétés pourrait être redev
 
 # Une trentaine de groupes devraient ainsi être concernés par la taxe.
 
-# • Un taux fixe de 3 % dégageant un produit annuel de plusieurs centaines de millions d’euros
+- Un taux fixe de 3 % dégageant un produit annuel de plusieurs centaines de millions d’euros
 
 # La TSN reposera sur un taux de 3 % applicable aux revenus tirés des services imposables réalisés en France.
 
 # Il s’agit là aussi d’une reprise du dispositif européen, qui devrait dégager 400 millions d’euros de recettes fiscales dès 2019, le rendement devant croître rapidement en raison de la dynamique de l’assiette.
 
-# • Des formalités administratives adossées sur celles de la de TVA
+- Des formalités administratives adossées sur celles de la de TVA
 
 # Les modalités de déclaration et de paiement de la TSN seront adossées au régime de TVA dont relèvent ses redevables : elles présentent donc une certaine simplicité malgré leur apparente complexité et ne surprendront pas les entreprises.
 
@@ -1416,7 +1404,7 @@ Ce dispositif ad hoc permettra l’encaissement de recettes dès la première an
 
 # a. Une taxe sur le chiffre d’affaires imparfaite mais nécessaire dans l’attente d’une solution internationale
 
-● Taxer le chiffre d’affaires n’est pas une solution optimale, le Gouvernement comme le Rapporteur général – et la Commission européenne s’agissant de son projet – en ont tout à fait conscience. Le chiffre d’affaires, à la différence du bénéfice, ne reflète pas la profitabilité d’une entreprise qui peut, malgré d’importants revenus, ne dégager que de faibles marges, voire se trouver en situation déficitaire.
+- Taxer le chiffre d’affaires n’est pas une solution optimale, le Gouvernement comme le Rapporteur général – et la Commission européenne s’agissant de son projet – en ont tout à fait conscience. Le chiffre d’affaires, à la différence du bénéfice, ne reflète pas la profitabilité d’une entreprise qui peut, malgré d’importants revenus, ne dégager que de faibles marges, voire se trouver en situation déficitaire.
 
 Aussi, pour éviter le plus possible de faire peser sur les redevables de la TSN une charge fiscale trop lourde, surtout s’agissant des entreprises qui acquittent leur juste part d’IS, la TSN sera déductible de l’assiette de ce dernier, conformément au droit commun.
 
@@ -1426,7 +1414,7 @@ Si la TSN n’est pas idéale, elle n’en reste pas moins nécessaire dans l’
 
 L’adoption du dispositif proposé ne doit donc pas être vue comme un aboutissement, mais plutôt comme un premier pas sur le chemin d’une fiscalité internationale plus juste et en adéquation avec les réalités économiques et les attentes des populations et des contribuables.
 
-# ● Un rapprochement pourrait ainsi être fait, non sur le fond mais dans la logique d’action, avec la taxe sur les transactions financières (TTF).
+- Un rapprochement pourrait ainsi être fait, non sur le fond mais dans la logique d’action, avec la taxe sur les transactions financières (TTF).
 
 Codifiée à l’article 235 ter ZD du CGI, cette taxe a vu augmenter son taux de 50 % entre 2012 et 2017 (de 0,2 % à 0,3 %), sans que cela n’ait eu les conséquences désastreuses que prévoyaient plusieurs observateurs fustigeant l’unilatéralisme de la France.
 
@@ -1455,7 +1443,7 @@ Or, la justification de l’action européenne en ce domaine ne reposait nulleme
 
 # a. La TSN française est compatible avec le droit primaire de l’Union
 
-# ● En premier lieu, la TSN, compte tenu de ses caractéristiques, ne saurait être qualifiée d’aide d’État prohibée en vertu de l’article 107 du traité sur le fonctionnement de l’Union européenne (TFUE).
+- En premier lieu, la TSN, compte tenu de ses caractéristiques, ne saurait être qualifiée d’aide d’État prohibée en vertu de l’article 107 du traité sur le fonctionnement de l’Union européenne (TFUE).
 
 (1) Commission européenne, Proposition de directive du Conseil concernant le système commun de taxe sur les services numériques applicable aux produits tirés de la fourniture de certains services numériques, 21 mars 2018, COM(2018) 148 final, 2018/0073 (CNS), point 2, page 5.
 
@@ -1470,7 +1458,7 @@ L’importance des effets de réseau directs et indirects qui fournissent aux gr
 
 La Cour de justice de l’Union européenne (CJUE) a d’ailleurs expressément exclu, dans un arrêt rendu en avril 2018, la qualification d’aide d’État incompatible avec le droit européen s’agissant d’un impôt catalan qui ne touchait que les établissements commerciaux d’une superficie d’au moins 2 500 m² : le critère d’assujettissement « fondé sur la superficie […] conduit à distinguer des catégories d’établissements qui ne se trouvent pas dans une situation comparable au regard des objectifs poursuivis » (3). Il en va de même, pour la TSN, des seuils d’assujettissement reposant sur le montant des recettes.
 
-● En second lieu, les libertés d’établissement et de prestation de service ne sont pas, elles non plus, méconnues par le dispositif proposé dans la mesure où, ainsi que cela sera développé de façon plus détaillée plus loin (cf. infra, 2), aucune discrimination, même indirecte, n’est induite par la TSN.
+- En second lieu, les libertés d’établissement et de prestation de service ne sont pas, elles non plus, méconnues par le dispositif proposé dans la mesure où, ainsi que cela sera développé de façon plus détaillée plus loin (cf. infra, 2), aucune discrimination, même indirecte, n’est induite par la TSN.
 
 # Sur ce terrain aussi, le Conseil d’État a conclu à la conformité de la TSN au droit primaire européen (4).
 
@@ -1489,13 +1477,13 @@ La Cour de justice de l’Union européenne (CJUE) a d’ailleurs expressément 
 
 En effet, l’interdiction par la directive TVA des TCA nationales vise à éviter de compromettre le système commun de TVA (1). C’est donc nécessairement à l’aune de cet objectif que l’interdiction doit être appréciée. À cet égard, la jurisprudence de la Cour de justice retient une définition stricte des TCA prohibées, qui doivent présenter les quatre caractéristiques essentielles de la TVA, qui sont cumulatives :
 
-# – application « de manière générale aux transactions ayant pour objet des biens ou des services » ;
+- application « de manière générale aux transactions ayant pour objet des biens ou des services » ;
 
-# – proportionnalité « au prix de ces biens et de ces services » ;
+- proportionnalité « au prix de ces biens et de ces services » ;
 
-# – perception « à chaque stade du processus de production et de distribution » ;
+- perception « à chaque stade du processus de production et de distribution » ;
 
-# – application « sur la valeur ajoutée des biens et des services, la taxe due lors d’une transaction étant calculée après déduction de celle qui a été payée lors de la transaction précédente » (2).
+- application « sur la valeur ajoutée des biens et des services, la taxe due lors d’une transaction étant calculée après déduction de celle qui a été payée lors de la transaction précédente » (2).
 
 # La TSN ne remplit pas au moins deux de ces quatre caractéristiques :
 
@@ -1518,7 +1506,7 @@ Les États-Unis ont ainsi indiqué qu’ils envisageaient de saisir l’Organisa
 
 S’il est exact qu’un grand nombre de redevables de la TSN devraient être américains, c’est-à-dire des entreprises établies aux États-Unis, cette circonstance ne paraît pas susceptible de consommer le caractère discriminatoire de la taxe mis en avant par M. Harter.
 
-# ● En premier lieu, le dispositif repose sur des critères objectifs et rationnels.
+- En premier lieu, le dispositif repose sur des critères objectifs et rationnels.
 
 Les seuils d’assujettissement, qui reprennent la logique de la proposition de directive, visent à cibler les entreprises disposant d’une empreinte numérique importante, en cohérence avec l’assiette de la TSN dans la mesure où les revenus tirés des services imposables sont fonction de l’ampleur de cette empreinte.
 
@@ -1526,7 +1514,7 @@ Le seuil national de 25 millions d’euros est certes plus élevé que celui pr�
 
 # Les services imposables, eux aussi, présentent une cohérence indéniable et constituent ici encore la reprise du champ de la proposition de directive.
 
-● En deuxième lieu, la circonstance que de nombreux redevables devraient être américains ne traduit aucun ciblage reposant sur la nationalité : il s’agit du simple reflet du paysage économique des services numériques. Les grandes entreprises fournissant des services dans lesquels la participation des utilisateurs est déterminante sont en effet majoritairement américaines – du moins pour leurs sociétés mères.
+- En deuxième lieu, la circonstance que de nombreux redevables devraient être américains ne traduit aucun ciblage reposant sur la nationalité : il s’agit du simple reflet du paysage économique des services numériques. Les grandes entreprises fournissant des services dans lesquels la participation des utilisateurs est déterminante sont en effet majoritairement américaines – du moins pour leurs sociétés mères.
 
 Au demeurant, des entreprises européennes – y compris françaises – et asiatiques seront directement concernées par la TSN, démontrant l’absence de ciblage particulier du dispositif sur une nationalité d’entreprises et, incidemment, le caractère réducteur et inexact d’une appellation de « taxe GAFA » – cette appellation, stigmatisant les champions américains, ayant d’ailleurs pu contribuer à d’éventuelles crispations de la part des États-Unis.
 
@@ -1535,21 +1523,21 @@ Au demeurant, des entreprises européennes – y compris françaises – et asia
 <!-- p. 39 -->
 <!-- entete-page: — 39 — -->
 
-# ● En troisième lieu, des entreprises pourront être redevables de la TSN en raison, non d’un dépassement individuel des seuils d’assujettissement à la taxe, mais du fait de leur appartenance à un groupe.
+- En troisième lieu, des entreprises pourront être redevables de la TSN en raison, non d’un dépassement individuel des seuils d’assujettissement à la taxe, mais du fait de leur appartenance à un groupe.
 
 # Dans cette configuration, le nombre d’entreprises non-américaines, et singulièrement françaises, devrait être substantiellement plus important que parmi les redevables « directs ».
 
-● Enfin, le fait que les États-Unis envisagent de saisir l’OMC de la TSN française peut sembler paradoxal ou, à tout le moins, quelque peu surprenant. Certaines mesures contenues dans la réforme fiscale américaine de décembre 2017 ont en effet été identifiées comme contraires aux règles commerciales mondiales de l’OMC et aux standards internationaux de l’OCDE.
+- Enfin, le fait que les États-Unis envisagent de saisir l’OMC de la TSN française peut sembler paradoxal ou, à tout le moins, quelque peu surprenant. Certaines mesures contenues dans la réforme fiscale américaine de décembre 2017 ont en effet été identifiées comme contraires aux règles commerciales mondiales de l’OMC et aux standards internationaux de l’OCDE.
 
 Tel est notamment le cas de la « BEAT », qui réintègre dans l’assiette imposable américaine certains versements faits à des entités étrangères, du « FDII », qui prévoit l’imposition réduite des profits tirés de l’exploitation d’actifs incorporels américains qui ont contribué à des exportations, mais aussi du « GILTI », qui impose aux États-Unis les bénéfices dégagés d’actifs incorporels par des filiales étrangères de sociétés américaines s’ils sont jugés insuffisamment imposés et excessifs.
 
 Ces dispositifs ont pour effet d’inciter un rapatriement des actifs incorporels aux États-Unis, avantagent les entreprises américaines et, à l’inverse, pénalisent fortement les entreprises étrangères ou celles qui ont des relations avec elles :
 
-# – le « FDII » peut être vu comme une subvention à l’export, prohibée par l’OMC ;
+- le « FDII » peut être vu comme une subvention à l’export, prohibée par l’OMC ;
 
 - la « BEAT » semble manifestement contraire aux règles de l’OMC en ce qu’elle conduirait à imposer des achats faits auprès d’entreprises étrangères là où ceux réalisés auprès d’entreprises américaines seraient exemptés, et grèvent les filiales américaines d’entreprises étrangères en imposant les versements qu’elles feraient à leurs sociétés mères ;
 
-# – la « patent box » créée par le duo « FDII-GILTI » paraît méconnaître l’action 5 du projet « BEPS » sur les régimes fiscaux préférentiels.
+- la « patent box » créée par le duo « FDII-GILTI » paraît méconnaître l’action 5 du projet « BEPS » sur les régimes fiscaux préférentiels.
 
 # Cette appréciation est d’ailleurs partagée par la Commission européenne, comme a pu l’indiquer au Parlement européen le commissaire européen M. Pierre Moscovici le 22 mars 2018 (1).
 
@@ -1564,19 +1552,19 @@ Ces dispositifs ont pour effet d’inciter un rapatriement des actifs incorporel
 
 # Pourrait se poser la question de la conservation des données au regard des réglementations européenne et nationale en matière de protection des données personnelles. Cette inquiétude appelle les éléments de réponse suivants.
 
-● En premier lieu, et contrairement à ce que certains redevables ont pu sembler croire, aucune disposition de la nouvelle taxe n’impose expressément aux entreprises de mettre en place un traitement des données personnelles portant sur une période antérieure à l’entrée en vigueur de la loi.
+- En premier lieu, et contrairement à ce que certains redevables ont pu sembler croire, aucune disposition de la nouvelle taxe n’impose expressément aux entreprises de mettre en place un traitement des données personnelles portant sur une période antérieure à l’entrée en vigueur de la loi.
 
-● En deuxième lieu, si des redevables ont indiqué ne pas disposer des données et éléments utiles à l’établissement de la TSN, une telle affirmation peut laisser sceptique eu égard, non seulement aux informations obtenues par le Rapporteur général lors d’auditions ou de la part de l’administration et d’autres acteurs, mais aussi compte tenu du modèle économique des redevables.
+- En deuxième lieu, si des redevables ont indiqué ne pas disposer des données et éléments utiles à l’établissement de la TSN, une telle affirmation peut laisser sceptique eu égard, non seulement aux informations obtenues par le Rapporteur général lors d’auditions ou de la part de l’administration et d’autres acteurs, mais aussi compte tenu du modèle économique des redevables.
 
 En tout état de cause, à supposer que certains éléments fassent défaut pour la période de 2019 précédant l’entrée en vigueur de la loi qui résulterait de l’adoption du présent texte, il devrait être possible pour les redevables d’apprécier la proportion des utilisateurs français dans leurs services sur la période restant à courir en 2019 une fois la loi entrée en vigueur.
 
-● En troisième lieu, les modalités de détermination de l’assiette de la TSN sont beaucoup moins intrusives que ce qui prévaut en matière de TVA. Là où, pour cette dernière, toute une série de renseignements sont exigés pour chaque facture, y compris des éléments personnels, la TSN, à travers le système de répartition globale, repose sur des ratios statistiques.
+- En troisième lieu, les modalités de détermination de l’assiette de la TSN sont beaucoup moins intrusives que ce qui prévaut en matière de TVA. Là où, pour cette dernière, toute une série de renseignements sont exigés pour chaque facture, y compris des éléments personnels, la TSN, à travers le système de répartition globale, repose sur des ratios statistiques.
 
-# ● Enfin, la conservation des données ne sera pas illimitée et fera l’objet d’un encadrement garantissant le respect des obligations nationales et européennes en matière de protection des données :
+- Enfin, la conservation des données ne sera pas illimitée et fera l’objet d’un encadrement garantissant le respect des obligations nationales et européennes en matière de protection des données :
 
-# – la conservation n’est requise que pour la période couverte par le droit de reprise de l’administration ;
+- la conservation n’est requise que pour la période couverte par le droit de reprise de l’administration ;
 
-# – elle est justifiée par l’objectif poursuivi par le législateur, qui est de garantir le bon établissement et le correct recouvrement de l’impôt et d’éviter des pratiques d’évasion fiscales ;
+- elle est justifiée par l’objectif poursuivi par le législateur, qui est de garantir le bon établissement et le correct recouvrement de l’impôt et d’éviter des pratiques d’évasion fiscales ;
 
 - la conservation devrait prendre la forme d’un archivage intermédiaire distinct de la base active des entreprises – soit dans une base d’archivage spécifique, soit dans la base active mais avec séparation logique rendant les données inaccessibles aux personnes non habilitées. Les données ainsi conservées ne pourront donc être utilisées par les redevables ou l’administration à des fins autres que celles relatives à la TSN.
 
@@ -1697,9 +1685,9 @@ Ce constat est exact ; c’est l’un des éléments qui fait d’une taxe assis
 
 # À titre d’exemple, parmi les nombreuses taxes en vigueur, peuvent être mentionnées :
 
-# – la taxe sur la publicité diffusée par les chaînes de télévisions, due par les éditeurs de services de télévision et prévue à l’article 302 bis KG du CGI ;
+- la taxe sur la publicité diffusée par les chaînes de télévisions, due par les éditeurs de services de télévision et prévue à l’article 302 bis KG du CGI ;
 
-# – la taxe sur les services fournis par les opérateurs de communications électroniques, due par ces opérateurs et prévue à l’article 302 bis KH du CGI ;
+- la taxe sur les services fournis par les opérateurs de communications électroniques, due par ces opérateurs et prévue à l’article 302 bis KH du CGI ;
 
 - la taxe sur les surfaces commerciales (TASCOM) due par les grandes surfaces et prévue à l’article 3 de la loi du 13 juillet 1972 instituant des mesures en faveur de certaines catégories de commerçants et artisans âgés (1), et qui fait l’objet d’une taxe additionnelle prévue à l’article 302 bis ZA du CGI ;
 
@@ -1708,7 +1696,7 @@ Ce constat est exact ; c’est l’un des éléments qui fait d’une taxe assis
 <!-- p. 46 -->
 <!-- entete-page: — 46 — -->
 
-# – ou encore la taxe sur la diffusion en vidéo physique et en ligne de contenus audiovisuels, surnommée depuis 2016 la « taxe YouTube » et prévue à l’article 1609 sexdecies B du CGI.
+- ou encore la taxe sur la diffusion en vidéo physique et en ligne de contenus audiovisuels, surnommée depuis 2016 la « taxe YouTube » et prévue à l’article 1609 sexdecies B du CGI.
 
 Plusieurs entreprises françaises doivent donc déjà payer, en plus de l’IS, une ou plusieurs taxes sectorielles sur le chiffre d’affaires. Sur ce point, les redevables de la TSN qui acquittent déjà l’IS ne seront donc pas dans une situation inédite ni frappée par une rupture d’égalité.
 
@@ -1743,15 +1731,15 @@ Il ne paraît pas inutile de noter que les craintes de cette répercussion éman
 
 # Si une répercussion de la taxe ne peut être écartée péremptoirement, plusieurs éléments doivent néanmoins être pris en considération.
 
-# ● S’agissant des services gratuits, elle constituerait une négation de leur économie générale et de leur principe de fonctionnement.
+- S’agissant des services gratuits, elle constituerait une négation de leur économie générale et de leur principe de fonctionnement.
 
 Le seul moyen pour y arriver serait un changement radical dans le modèle d’affaires de ces services, en les rendant payants. Une telle démarche semble inenvisageable pour des réseaux sociaux ou des plateformes de diffusion de contenus numériques dont la gratuité est l’un des principaux facteurs d’attractivité. Alors que la page d’accueil de Facebook porte l’inscription « C’est gratuit (et ça le restera toujours) », on imagine mal le groupe californien soumettre subitement l’accès à son réseau social au paiement de droits d’entrée.
 
-● Pour les services qui, tout en étant gratuits dans leur accès, conduisent à la perception d’une commission sur les transactions réalisées, il est possible que certains redevables de la TSN décident d’augmenter ces prélèvements. Une telle pratique reste toutefois incertaine et serait en tout état de cause limitée par des raisons pratiques (la répercussion augmenterait marginalement la commission, elle-même marginale au regard du prix global) et économique.
+- Pour les services qui, tout en étant gratuits dans leur accès, conduisent à la perception d’une commission sur les transactions réalisées, il est possible que certains redevables de la TSN décident d’augmenter ces prélèvements. Une telle pratique reste toutefois incertaine et serait en tout état de cause limitée par des raisons pratiques (la répercussion augmenterait marginalement la commission, elle-même marginale au regard du prix global) et économique.
 
 Une répercussion forte exposerait en effet les redevables de la TSN à d’importants risques de perte de compétitivité. La sensibilité au prix des utilisateurs en ligne est en effet prononcée, comme le relève l’étude d’impact publiée par la Commission européenne sur ses deux propositions de directive du 21 mars 2018 (1).
 
-# ● D’une manière générale, tous services imposables confondus, les occurrences d’une répercussion sur les clients et utilisateurs, a fortiori d’une répercussion massive, devraient être limitées.
+- D’une manière générale, tous services imposables confondus, les occurrences d’une répercussion sur les clients et utilisateurs, a fortiori d’une répercussion massive, devraient être limitées.
 
 (1) Commission européenne, étude d’impact précitée, page 75.
 
@@ -1774,7 +1762,7 @@ Le fait que la France, à travers la TSN, décide d’imposer unilatéralement c
 
 # Si ce postulat n’est pas dénué de tout fondement, il appelle néanmoins plusieurs observations.
 
-# ● D’une part, s’il est exact que la TSN alourdira le montant des impôts payés par les entreprises qui lui seront assujetties, la charge restera raisonnable et sera en outre déductible du résultat soumis à l’IS.
+- D’une part, s’il est exact que la TSN alourdira le montant des impôts payés par les entreprises qui lui seront assujetties, la charge restera raisonnable et sera en outre déductible du résultat soumis à l’IS.
 
 # La taxe ne devrait donc pas empêcher les investissements et, partant, la croissance des entreprises concernées, ni l’éventuel versement de dividendes.
 
@@ -1785,7 +1773,7 @@ Le fait que la France, à travers la TSN, décide d’imposer unilatéralement c
 
 Verser des dividendes ne correspond au demeurant pas aux pratiques typiques des entreprises du numérique. Comme le soulignaient MM. Collin et Colin en 2013, « les entreprises de l’économie numérique ne versent généralement pas de dividendes à leurs actionnaires » et « rémunèrent massivement leurs cadres dirigeants et salariés par le biais de stock-options », ce qui a pour effet de multiplier le nombre de parts et « diluer les autres actionnaires » (1).
 
-● D’autre part, la fiscalité n’est pas, loin de là, le seul élément pris en compte par les entreprises et les investisseurs pour décider de leurs actions (2). La qualité de la main-d’œuvre et de sa formation, celle des infrastructures ou encore le cadre institutionnel et juridique sont autant de considérations attentivement retenues pour un choix économique. S’agissant des entreprises du numérique, la nature du projet, de l’activité réalisée, leurs perspectives économiques et sociales et leur caractère inédit jouent un rôle déterminant dans le processus décisionnel d’investissement.
+- D’autre part, la fiscalité n’est pas, loin de là, le seul élément pris en compte par les entreprises et les investisseurs pour décider de leurs actions (2). La qualité de la main-d’œuvre et de sa formation, celle des infrastructures ou encore le cadre institutionnel et juridique sont autant de considérations attentivement retenues pour un choix économique. S’agissant des entreprises du numérique, la nature du projet, de l’activité réalisée, leurs perspectives économiques et sociales et leur caractère inédit jouent un rôle déterminant dans le processus décisionnel d’investissement.
 
 Au demeurant, si la pression fiscale était si cruciale et susceptible à elle seule de freiner, voire de bloquer, des investissements, le taux facial de l’IS français aurait eu des conséquences négatives beaucoup plus importantes que celles qu’il peut avoir. La Hongrie, avec un taux d’IS de 9 %, ou Malte qui propose un taux de 5 % pour les bénéfices tirés d’activités offshore, seraient alors beaucoup plus prisées des investisseurs.
 
@@ -1808,11 +1796,11 @@ Certaines organisations professionnelles des entreprises du numérique considèr
 
 # Si ces préoccupations sont légitimes, le dispositif proposé par le Gouvernement permet de les dissiper, puisqu’il a été conçu pour éviter de tels écueils.
 
-● En premier lieu, s’agissant de la question liée à l’évasion fiscale, la TSN n’a pas pour ambition de résoudre toutes les difficultés actuellement rencontrées, notamment sur l’imposition des bénéfices. Cela relève des négociations internationales au sein de l’OCDE et des propositions en cours de discussion au sein de l’Union européenne.
+- En premier lieu, s’agissant de la question liée à l’évasion fiscale, la TSN n’a pas pour ambition de résoudre toutes les difficultés actuellement rencontrées, notamment sur l’imposition des bénéfices. Cela relève des négociations internationales au sein de l’OCDE et des propositions en cours de discussion au sein de l’Union européenne.
 
 En revanche, c’est précisément pour prémunir le dispositif des problèmes touchant l’imposition des bénéfices et éviter une neutralisation par les conventions fiscales que la TSN est assise sur les recettes brutes, difficilement délocalisables à la différence des bénéfices qui, par la manipulation abusive des prix de transfert, peuvent être logés ailleurs que là où ils sont effectivement réalisés.
 
-● En second lieu, le lieu d’établissement des redevables qui encaissent les sommes comme le lieu de facturation des prestations sont indifférents : la TSN est due au titre des services réalisés en France, peu importe où le prestataire se trouve ou l’endroit dans lequel la prestation est juridiquement conclue ou facturée.
+- En second lieu, le lieu d’établissement des redevables qui encaissent les sommes comme le lieu de facturation des prestations sont indifférents : la TSN est due au titre des services réalisés en France, peu importe où le prestataire se trouve ou l’endroit dans lequel la prestation est juridiquement conclue ou facturée.
 
 # Par ailleurs, la localisation du service en France dépend de celle des utilisateurs – qui se trouvent en France –, écartant là aussi les risques de manipulation ou la difficulté à identifier ceux des services réalisés en France.
 
@@ -1831,15 +1819,15 @@ Ici aussi, la nuance est de mise. Si l’étude d’impact accompagnant le proje
 
 # transposable à la taxe française, la première prévoyant des obligations d’informations pesant sur les redevables similaires à celles du dispositif proposé.
 
-● D’une part, les seuils d’assujettissement à la TSN française assurent que ne seront concernées que les plus grandes entreprises ou les entreprises appartenant à d’importants groupes, c’est-à-dire des entreprises capables de faire face à une nouvelle charge administrative.
+- D’une part, les seuils d’assujettissement à la TSN française assurent que ne seront concernées que les plus grandes entreprises ou les entreprises appartenant à d’importants groupes, c’est-à-dire des entreprises capables de faire face à une nouvelle charge administrative.
 
-● D’autre part, la réunion des données exigées ne devrait pas se révéler difficile compte tenu de l’objet des activités des redevables, surtout s’agissant des entreprises établies dans l’Union européenne : la législation européenne leur impose en effet déjà des obligations informatives correspondant à celles visées par le dispositif (1).
+- D’autre part, la réunion des données exigées ne devrait pas se révéler difficile compte tenu de l’objet des activités des redevables, surtout s’agissant des entreprises établies dans l’Union européenne : la législation européenne leur impose en effet déjà des obligations informatives correspondant à celles visées par le dispositif (1).
 
 Au demeurant, et même en l’absence d’obligations juridiques, il existe de nombreux exemples de coopération volontaire des entreprises du numérique avec les administrations fiscales sur l’échange de données. Ce type de pratique démontre d’ailleurs que les informations souhaitées existent et peuvent être obtenues relativement aisément.
 
 La disponibilité des données pertinentes pour l’établissement de la TSN, notamment celles relative à localisation des utilisateurs, devrait également être assurée par les modèles économiques taxés, qui supposent pour l’entreprise de connaître des données.
 
-# ● Enfin, en ce qui concerne le surcoût éventuel de mise en conformité avec la nouvelle TSN, le document européen indique que celui-ci devrait être très substantiellement inférieur à 0,1 % du chiffre d’affaires (2).
+- Enfin, en ce qui concerne le surcoût éventuel de mise en conformité avec la nouvelle TSN, le document européen indique que celui-ci devrait être très substantiellement inférieur à 0,1 % du chiffre d’affaires (2).
 
 D’une manière générale, la simplicité de fonctionnement de la TSN (un taux unique applicable aux revenus bruts à travers une répartition globale dispensant d’un suivi par opération et même par pays) est en elle-même un élément de minimisation de la charge administrative.
 
@@ -1849,7 +1837,7 @@ D’une manière générale, la simplicité de fonctionnement de la TSN (un taux
 
 # Si une telle hypothèse ne peut être exclue a priori, ne serait-ce que parce qu’elle dépend des autorités politiques américaines et non de la France, sa réalisation n’apparaît pas pour autant certaine.
 
-● En premier lieu, l’impact de la taxe sur les entreprises américaines doit être relativisé : son montant restera somme toute plutôt modeste au regard de leurs (1) Ibid. (2) Ibid.
+- En premier lieu, l’impact de la taxe sur les entreprises américaines doit être relativisé : son montant restera somme toute plutôt modeste au regard de leurs (1) Ibid. (2) Ibid.
 
 <!-- p. 52 -->
 <!-- entete-page: — 52 — -->
@@ -1858,19 +1846,19 @@ D’une manière générale, la simplicité de fonctionnement de la TSN (un taux
 
 À cet égard, les géants américains prêtent certainement une attention plus marquée vis-à-vis des sanctions que la Commission européenne adopte sur le terrain du droit de la concurrence qu’à l’endroit d’une taxe dont le rendement pour 2019 est évalué à 400 millions d’euros. Pour mémoire, et sans que la liste ne soit exhaustive :
 
-# – l’Irlande avait été sanctionnée pour des rescrits opaques abusifs sur des prix de transfert concernant Apple, la somme devant être récupérée auprès de l’entreprise étant de 13 milliards d’euros (1) ;
+- l’Irlande avait été sanctionnée pour des rescrits opaques abusifs sur des prix de transfert concernant Apple, la somme devant être récupérée auprès de l’entreprise étant de 13 milliards d’euros (1) ;
 
-# – Google a été sanctionné à trois reprises en moins de deux ans par la Commission européenne pour violation des règles concurrentielles, pour un total de plus de 8 milliards d’euros :
+- Google a été sanctionné à trois reprises en moins de deux ans par la Commission européenne pour violation des règles concurrentielles, pour un total de plus de 8 milliards d’euros :
 
-# • une première amende de 2,42 milliards d’euros avait été infligée en juin 2017 pour le comparateur de prix Google Shopping (2),
+- une première amende de 2,42 milliards d’euros avait été infligée en juin 2017 pour le comparateur de prix Google Shopping (2),
 
-# • une deuxième amende de 4,34 milliards d’euros avait été prononcée contre l’entreprise en juillet 2018 concernant le marché de la recherche générale à travers le système d’exploitation Android (3) ;
+- une deuxième amende de 4,34 milliards d’euros avait été prononcée contre l’entreprise en juillet 2018 concernant le marché de la recherche générale à travers le système d’exploitation Android (3) ;
 
-# • enfin, une troisième amende de 1,49 milliard d’euros a été infligée le 20 mars dernier pour abus de position dominante concernant la régie publicitaire AdSense (4).
+- enfin, une troisième amende de 1,49 milliard d’euros a été infligée le 20 mars dernier pour abus de position dominante concernant la régie publicitaire AdSense (4).
 
 Ainsi, dans quatre affaires seulement concernant deux des géants américains du numérique, plus de 21 milliards d’euros ont été réclamés par la Commission européenne, soit directement (pour Google), soit indirectement (pour Apple, à travers l’Irlande).
 
-# ● D’autre part, ainsi qu’il a été vu, la France n’est pas le seul État nourrissant l’ambition d’une TSN nationale.
+- D’autre part, ainsi qu’il a été vu, la France n’est pas le seul État nourrissant l’ambition d’une TSN nationale.
 
 # À cet égard, l’Italie dispose dans son droit d’une telle taxe depuis l’entrée en vigueur de sa loi de finances pour 2019, et avait créé dès 2017 un prélèvement sur les transactions numériques – auquel la taxe s’est substituée. Le Royaume-Uni,
 
@@ -1891,7 +1879,7 @@ Il serait donc pour le moins étonnant que seule l’initiative française fasse
 
 Notons également que, depuis 2016, existe en Inde une taxe de péréquation touchant la rémunération de prestations de publicité ciblée fournies par des non-résidents, avec un taux de 6 % – soit le double de celui prévu par la TSN française ou italienne (1).
 
-# ● Enfin, répétons-le, la TSN n’a pas vocation à être pérenne mais est bien un outil temporaire dans l’attente d’une solution internationale. Cette circonstance est, elle aussi, de nature à grandement réduire les risques de rétorsion.
+- Enfin, répétons-le, la TSN n’a pas vocation à être pérenne mais est bien un outil temporaire dans l’attente d’une solution internationale. Cette circonstance est, elle aussi, de nature à grandement réduire les risques de rétorsion.
 
 ## II. LE GEL DE LA BAISSE DU TAUX DE L’IMPÔT SUR LES SOCIÉTÉS EN 2019 POUR LES PLUS GRANDES ENTREPRISES : UN OUTIL DE FINANCEMENT DES MESURES EN FAVEUR DU POUVOIR D’ACHAT
 
@@ -2861,19 +2849,19 @@ Deux modèles régissent l’imposition des bénéfices des entreprises : la mon
 <!-- p. 109 -->
 <!-- entete-page: — 109 — -->
 
-● Pour l’impôt sur les sociétés (IS), la France retient le principe de territorialité, consacré au premier alinéa du I de l’article 209 du CGI aux termes duquel « les bénéfices passibles de l’impôt sur les sociétés sont déterminés (…) en tenant compte uniquement des bénéfices réalisés dans les entreprises exploitées en France (…) ».
+- Pour l’impôt sur les sociétés (IS), la France retient le principe de territorialité, consacré au premier alinéa du I de l’article 209 du CGI aux termes duquel « les bénéfices passibles de l’impôt sur les sociétés sont déterminés (…) en tenant compte uniquement des bénéfices réalisés dans les entreprises exploitées en France (…) ».
 
 Il découle de ce principe que les bénéfices d’une société française provenant de l’exploitation d’une entreprise à l’étranger ne seront pas assujettis à l’IS, et les éventuelles pertes rattachables à cette entreprise ne seront pas imputables sur l’assiette de l’IS. À l’inverse, les bénéfices d’une société étrangère rattachables à une entreprise exploitée en France seront passibles de l’IS français.
 
 La notion d’exploitation au sens du I de l’article 209, à défaut de définition légale, a été précisée par la jurisprudence et la doctrine et s’applique aussi bien aux entreprises exploitées en France qu’à celles exploitées à l’étranger. Elle suppose l’exercice habituel d’une activité selon l’une des modalités suivantes (1) :
 
-# – l’existence d’un établissement autonome, qui suppose un certain degré de permanence et une autonomie de gestion ;
+- l’existence d’un établissement autonome, qui suppose un certain degré de permanence et une autonomie de gestion ;
 
-# – la réalisation d’opérations par des agents dépendants (la dépendance pouvant être juridique ou, selon les modalités de rémunération et la nature de l’activité exercée, économique) ;
+- la réalisation d’opérations par des agents dépendants (la dépendance pouvant être juridique ou, selon les modalités de rémunération et la nature de l’activité exercée, économique) ;
 
 - ou la réalisation d’opérations formant un cycle commercial complet, défini comme « une série d’opérations commerciales, industrielles ou artisanales, dirigées vers un but déterminé et dont l’ensemble forme un tout cohérent » (2) (l’exemple classique étant l’activité d’achat de produits suivie de leur revente).
 
-# ● Par ailleurs, et indépendamment de l’existence d’une entreprise exploitée en France au sens du I de l’article 209, certains bénéfices réalisés par des entreprises étrangères, aux termes de ce même I, sont imposables à l’IS français.
+- Par ailleurs, et indépendamment de l’existence d’une entreprise exploitée en France au sens du I de l’article 209, certains bénéfices réalisés par des entreprises étrangères, aux termes de ce même I, sont imposables à l’IS français.
 
 # Il s’agit des bénéfices tirés d’immeubles situés en France mentionnés aux a, e, e bis et e ter du I de l’article 164 B du CGI : revenus d’immeubles, notamment d’activités d’achat-vente, plus-values de cession d’immeubles et plus-values de cession de parts de sociétés immobilières.
 
@@ -2902,7 +2890,7 @@ Enfin et surtout, les conventions fiscales, qui répartissent entre deux juridic
 
 (1) Conseil des prélèvements obligatoires, Adapter l’impôt sur les sociétés à une économie ouverte, décembre 2016 – Rapport particulier n° 4 : Le principe de territorialité de l’impôt sur les sociétés, pages 18 et suivantes.
 
-# ● Enfin, les stipulations des conventions fiscales conclues entre la France et d’autres juridictions peuvent attribuer à notre pays le droit d’imposer certains bénéfices, par dérogation au principe de territorialité.
+- Enfin, les stipulations des conventions fiscales conclues entre la France et d’autres juridictions peuvent attribuer à notre pays le droit d’imposer certains bénéfices, par dérogation au principe de territorialité.
 
 Plus généralement, les conventions fiscales peuvent neutraliser l’application des règles nationales françaises en vertu de la supériorité des traités internationaux sur la loi consacrée à l’article 55 de la Constitution.
 
@@ -2948,7 +2936,7 @@ Plus connue sous l’appellation de « taxe YouTube », elle figure ainsi, dans 
 
 # En réalité, et bien que cette taxe comporte un volet propre à certains modèles d’affaires numériques, il s’agit d’un instrument relativement ancien dont l’assiette et les modalités ont été adaptées aux évolutions technologiques.
 
-# ● Créée par la loi de finances pour 1993 (2) et applicable aux ventes et locations de vidéogrammes, la taxe, codifiée à l’article 302 bis KE du CGI en 2003 puis à l’article 1609 sexdecies B en 2009 (3), a ensuite été étendue :
+- Créée par la loi de finances pour 1993 (2) et applicable aux ventes et locations de vidéogrammes, la taxe, codifiée à l’article 302 bis KE du CGI en 2003 puis à l’article 1609 sexdecies B en 2009 (3), a ensuite été étendue :
 
 (1) Projet OCDE/G20 sur l’érosion de la base d’imposition et le transfert de bénéfices – Cadre inclusif sur le
 
@@ -2959,19 +2947,19 @@ relative à la rémunération au titre du prêt en bibliothèque et renforçant 
 <!-- p. 113 -->
 <!-- entete-page: — 113 — -->
 
-# – aux services de vidéo à la demande par la loi du 9 juillet 2004 relative aux communications électroniques et aux services de communication audiovisuelle (1) ;
+- aux services de vidéo à la demande par la loi du 9 juillet 2004 relative aux communications électroniques et aux services de communication audiovisuelle (1) ;
 
-# – à la diffusion en ligne de contenus audiovisuels gratuits par la loi de finances rectificative pour 2016 (2).
+- à la diffusion en ligne de contenus audiovisuels gratuits par la loi de finances rectificative pour 2016 (2).
 
-# ● L’assiette varie selon le service concerné :
+- L’assiette varie selon le service concerné :
 
-# – pour la vente et la location de vidéogrammes sur supports physiques et pour les services de vidéo à la demande, il s’agit du prix de la prestation ;
+- pour la vente et la location de vidéogrammes sur supports physiques et pour les services de vidéo à la demande, il s’agit du prix de la prestation ;
 
-# – pour la diffusion de contenus audiovisuels en ligne, il s’agit des recettes publicitaires, c’est-à-dire des sommes versées par les annonceurs et parrains pour que leurs messages soient diffusés sur l’interface numérique (3).
+- pour la diffusion de contenus audiovisuels en ligne, il s’agit des recettes publicitaires, c’est-à-dire des sommes versées par les annonceurs et parrains pour que leurs messages soient diffusés sur l’interface numérique (3).
 
 Un abattement de 66 % est prévu sur les sommes incluses dans le troisième volet de l’assiette s’agissant des services permettant d’accéder à des contenus audiovisuels créés par des utilisateurs à des fins de partage et d’échange (3° du III de l’article 1609 sexdecies B), tandis qu’un abattement de 100 000 euros sur l’assiette est prévu par le V de l’article.
 
-# ● Le taux de la taxe est de 2 %, majoré à 10 % s’agissant des contenus pornographiques ou incitant à la violence.
+- Le taux de la taxe est de 2 %, majoré à 10 % s’agissant des contenus pornographiques ou incitant à la violence.
 
 # Le produit de cette taxe est affecté au Centre national du cinéma et de l’image animée (CNC).
 
@@ -3013,7 +3001,7 @@ Il est renvoyé à l’exposé général pour une présentation détaillée des 
 
 # L’Union européenne envisage plusieurs réformes des règles fiscales existantes à partir d’initiatives lancées par la Commission européenne :
 
-# – le projet d’assiette commune consolidée pour l’impôt sur les sociétés (« ACCIS ») relancé en 2016 et qui, bien que n’étant pas cantonnée à l’économie numérique, s’inscrit dans ce cadre ;
+- le projet d’assiette commune consolidée pour l’impôt sur les sociétés (« ACCIS ») relancé en 2016 et qui, bien que n’étant pas cantonnée à l’économie numérique, s’inscrit dans ce cadre ;
 
 - le paquet sur la fiscalité numérique présenté le 21 mars 2018 et reposant sur deux propositions de directive, l’une portant sur la présence numérique (1) Cf. supra exposé général, I, C.
 
@@ -3032,17 +3020,15 @@ La TSN ne concerne pas l’ensemble des activités numériques, mais certains se
 
 Concrètement, la TSN prévue par la proposition de directive s’appliquerait aux revenus tirés de trois types de services numériques détaillés à l’article 3 du texte : vente d’espaces publicitaires (a du 1 de cet article), intermédiation entre utilisateurs (b du 1) et vente de données (c du 1). Les transactions intragroupes relevant des services concernés sont exclues du champ de la TSN, ainsi qu’en dispose le 7 de l’article 3 de la proposition de directive.
 
-# • Les services de placement de publicités ciblées
+# Les services de placement de publicités ciblées
 
 # Le premier service est le placement de publicités ciblant les utilisateurs.
 
 # Seul le prestataire du service de publicité est redevable de la TSN, y compris lorsqu’il n’est pas propriétaire de l’interface numérique sur laquelle les publicités sont placées.
 
-# • Les services d’intermédiation
+# Les services d’intermédiation
 
-● La deuxième catégorie de services couvre les services d’intermédiation, c’est-à-dire les interfaces multifaces permettant aux utilisateurs de trouver d’autres utilisateurs et d’interagir entre eux et les interfaces multifaces
-
-(1) Commission européenne, 21 mars 2018, Proposition de directive du Conseil concernant le système commun de taxe sur les services numériques applicable aux produits tirés de la fourniture de certains services numériques, COM(2018) 148 final, 2018/0073 (CNS). (2) Proposition de directive sur la TSN, exposé des motifs, point 5, page 7.
+- La deuxième catégorie de services couvre les services d’intermédiation, c’est-à-dire les interfaces multifaces permettant aux utilisateurs de trouver d’autres utilisateurs et d’interagir entre eux et les interfaces multifaces (1) Commission européenne, 21 mars 2018, Proposition de directive du Conseil concernant le système commun de taxe sur les services numériques applicable aux produits tirés de la fourniture de certains services numériques, COM(2018) 148 final, 2018/0073 (CNS). (2) Proposition de directive sur la TSN, exposé des motifs, point 5, page 7.
 
 <!-- p. 116 -->
 <!-- entete-page: — 116 — -->
@@ -3051,9 +3037,9 @@ Concrètement, la TSN prévue par la proposition de directive s’appliquerait a
 
 S’agissant de la fourniture de produits ou services entre utilisateurs, les revenus perçus par ces derniers dans le cadre des transactions sont naturellement en dehors du champ de la TSN, qui touche l’entreprise d’intermédiation. Les revenus que peuvent ainsi percevoir les utilisateurs obéissent aux règles fiscales de droit commun et, selon la nature de la transaction, peuvent être imposés ou exonérés.
 
-● Sont exclus du champ de la TSN un certain nombre de services qui peuvent, en apparence, relever de l’intermédiation, mais dans lesquels la création de valeur repose en réalité plus sur le développement et la nature des produits fournis que sur la participation des utilisateurs :
+- Sont exclus du champ de la TSN un certain nombre de services qui peuvent, en apparence, relever de l’intermédiation, mais dans lesquels la création de valeur repose en réalité plus sur le développement et la nature des produits fournis que sur la participation des utilisateurs :
 
-# – les services de communication ou de paiement (exclusion prévue au a du 4 de l’article 3) ;
+- les services de communication ou de paiement (exclusion prévue au a du 4 de l’article 3) ;
 
 - la fourniture par une entreprise de contenus numériques, audio ou textuels qu’elle détient ou dont elle a acquis les droits d’exploitation. Si, toutefois, ce sont les utilisateurs qui mettent en ligne le contenu et le partagent, le service entre dans le champ de la TSN (même a) ;
 
@@ -3061,7 +3047,7 @@ S’agissant de la fourniture de produits ou services entre utilisateurs, les re
 
 L’exclusion du e-commerce est cohérente : dans ce secteur, ce ne sont pas les utilisateurs qui, par leur travail gratuit, permettent au service de créer de la valeur, mais les stocks des vendeurs et les services et produits fournis. Il n’y a pas, fondamentalement, de différence dans le processus de vente avec le commerce physique, si ce n’est qu’il est dématérialisé. Les effets de réseaux ne sont en outre pas comparables avec les services visés par la TSN.
 
-● Sont également en dehors du champ de la TSN certains services financiers fournis par un marché réglementé, une entreprise d’investissement négociant pour compte propre lorsqu’elle exécute des ordres en dehors d’un marché réglementé (« internalisateur systématique ») ou un prestataire de services de financement participatif réglementés soumis à autorisation et surveillance au titre de mesures d’harmonisation des législations (points 4 à 6 de l’article 3) (1).
+- Sont également en dehors du champ de la TSN certains services financiers fournis par un marché réglementé, une entreprise d’investissement négociant pour compte propre lorsqu’elle exécute des ordres en dehors d’un marché réglementé (« internalisateur systématique ») ou un prestataire de services de financement participatif réglementés soumis à autorisation et surveillance au titre de mesures d’harmonisation des législations (points 4 à 6 de l’article 3) (1).
 
 # Les services concernés sont ceux consistant en la réception et la transmission d’ordres portant sur des instruments financiers et la fourniture d’un
 
@@ -3078,17 +3064,17 @@ La logique est la même s’agissant du financement participatif, puisque les en
 
 # En revanche, la directive précise bien que les services de financement participatif qui ne revêtent pas le caractère d’investissements ou de prêts, tels que ceux prenant la forme de dons, sont dans le champ de la TSN (1).
 
-# • La vente de données
+# La vente de données
 
 # Le troisième service consiste en la transmission à titre onéreux de données résultant de l’activité des utilisateurs sur une interface numérique.
 
 # Certaines données ou activités sont exclues :
 
-# – les données transmises à titre gratuit ;
+- les données transmises à titre gratuit ;
 
-# – les données recueillies par une entreprise pour une exploitation purement interne ;
+- les données recueillies par une entreprise pour une exploitation purement interne ;
 
-# – les données transmises dans le cadre de certaines transactions financières.
+- les données transmises dans le cadre de certaines transactions financières.
 
 Si la vente de données apparaît formellement comme une catégorie à part entière de services imposables, elle n’est en réalité pas dissociable, dans la proposition de directive, des services publicitaires. C’est donc bien la vente de données à des fins publicitaires ou dans le cadre de contrats de placement de publicités ciblées qui est visée par la TSN européenne, comme l’illustre d’ailleurs la présentation des modèles économiques taxables figurant dans l’étude d’impact (2).
 
@@ -3101,9 +3087,9 @@ Si la vente de données apparaît formellement comme une catégorie à part enti
 
 # Aux termes de l’article 4 de la proposition de directive, deux seuils de chiffre d’affaires conditionnent l’assujettissement d’une entreprise à la TSN :
 
-# – le chiffre d’affaires mondial est supérieur à 750 millions d’euros ;
+- le chiffre d’affaires mondial est supérieur à 750 millions d’euros ;
 
-# – les revenus tirés des services sur lesquels la TSN est assise et générés dans l’Union européenne dépassent 50 millions d’euros.
+- les revenus tirés des services sur lesquels la TSN est assise et générés dans l’Union européenne dépassent 50 millions d’euros.
 
 # Le seuil de chiffre d’affaires mondial inclut l’ensemble des produits, et non pas seulement ceux imposables au titre de la TSN (1).
 
@@ -3117,38 +3103,38 @@ Ces deux seuils sont appréciés au niveau de l’entreprise ou, si elle fait pa
 
 # La TSN s’appliquerait aussi bien aux transactions nationales, au sein d’un même État membre, qu’aux transactions transfrontières, qu’elles associent deux États membres ou un État membre et un pays tiers.
 
-● Cette taxe serait due dans le ou les États membres où les utilisateurs se trouvent, reflétant ainsi la logique qui sous-tend l’assiette de la taxe : la création de valeur est due à la participation des utilisateurs, que ces derniers contribuent financièrement ou non à générer les revenus de l’entreprise. Cette logique est traduite à l’article 5 de la proposition de directive :
+- Cette taxe serait due dans le ou les États membres où les utilisateurs se trouvent, reflétant ainsi la logique qui sous-tend l’assiette de la taxe : la création de valeur est due à la participation des utilisateurs, que ces derniers contribuent financièrement ou non à générer les revenus de l’entreprise. Cette logique est traduite à l’article 5 de la proposition de directive :
 
-# – le 1 de cet article 5 pose le principe du critère de la localisation des utilisateurs ;
+- le 1 de cet article 5 pose le principe du critère de la localisation des utilisateurs ;
 
-# – son 2 définit les modalités d’appréciation de la localisation des utilisateurs dans un État membre donné, variables selon les services imposables considérés :
+- son 2 définit les modalités d’appréciation de la localisation des utilisateurs dans un État membre donné, variables selon les services imposables considérés :
 
 (1) Ainsi qu’il ressort de l’exposé des motifs de la proposition de directive, pages 11-12, et de l’étude d’impact accompagnant les deux propositions de directives, pages 66-67.
 
 <!-- p. 119 -->
 <!-- entete-page: — 119 — -->
 
-# • pour les services de publicité, c’est l’apparition de la publicité sur l’appareil de l’utilisateur utilisé dans l’État (a du 2) ;
+- pour les services de publicité, c’est l’apparition de la publicité sur l’appareil de l’utilisateur utilisé dans l’État (a du 2) ;
 
-# • pour les services d’intermédiation permettant des transactions entre utilisateurs, c’est l’utilisation dans l’État de l’appareil permettant l’accès à l’interface (i du b du 2) ;
+- pour les services d’intermédiation permettant des transactions entre utilisateurs, c’est l’utilisation dans l’État de l’appareil permettant l’accès à l’interface (i du b du 2) ;
 
-# • pour les autres services d’intermédiation, c’est le fait d’avoir ouvert dans l’État un compte permettant d’accéder à l’interface (ii du b du 2) ;
+- pour les autres services d’intermédiation, c’est le fait d’avoir ouvert dans l’État un compte permettant d’accéder à l’interface (ii du b du 2) ;
 
-# • enfin, pour la vente de données, c’est l’utilisation dans l’État d’un appareil qui a conduit à la génération de données (c du 2) ;
+- enfin, pour la vente de données, c’est l’utilisation dans l’État d’un appareil qui a conduit à la génération de données (c du 2) ;
 
-# – le 3 de l’article 5 précise les modalités de répartition des revenus lorsque les utilisateurs du service sont dans plusieurs États membres ou pays tiers à l’Union européenne. Là aussi, les modalités varient selon le service considéré :
+- le 3 de l’article 5 précise les modalités de répartition des revenus lorsque les utilisateurs du service sont dans plusieurs États membres ou pays tiers à l’Union européenne. Là aussi, les modalités varient selon le service considéré :
 
-# • pour les services de publicité, la répartition est faite à proportion du nombre de fois où une publicité apparaît dans l’État ;
+- pour les services de publicité, la répartition est faite à proportion du nombre de fois où une publicité apparaît dans l’État ;
 
-# • pour les services d’intermédiation, elle est faite à proportion du nombre d’utilisateurs de l’État ayant réalisé des transactions ou du nombre de comptes ouverts dans l’État ;
+- pour les services d’intermédiation, elle est faite à proportion du nombre d’utilisateurs de l’État ayant réalisé des transactions ou du nombre de comptes ouverts dans l’État ;
 
-# • enfin, pour la vente de données, la répartition est faite à proportion du nombre d’utilisateurs ayant utilisé dans l’État un appareil.
+- enfin, pour la vente de données, la répartition est faite à proportion du nombre d’utilisateurs ayant utilisé dans l’État un appareil.
 
 La justification de ces clefs de répartition, selon l’exposé des motifs de la proposition de directive, réside dans le fait que c’est la participation des utilisateurs qui permet de générer un revenu, et qu’il serait donc cohérent que le critère de répartition soit le nombre d’utilisateurs – ou éléments assimilés tels que le nombre d’apparitions publicitaires ou de comptes (1).
 
 # L’appréciation de la localisation de l’utilisateur, aux termes du 5 de l’article 5 de la proposition de directive, se fait à partir de l’adresse IP (protocole internet) ou « de toute autre méthode de géolocalisation ».
 
-● Un système de guichet unique est prévu afin de faciliter le recouvrement, à charge pour l’État d’identification – celui auprès duquel la TSN est déclarée et payée – de répartir ensuite le produit avec les autres États, selon des modalités définies au chapitre 3 de la proposition de directive.
+- Un système de guichet unique est prévu afin de faciliter le recouvrement, à charge pour l’État d’identification – celui auprès duquel la TSN est déclarée et payée – de répartir ensuite le produit avec les autres États, selon des modalités définies au chapitre 3 de la proposition de directive.
 
 (1) Proposition de directive précitée, exposé des motifs, pages 12-13.
 
@@ -3159,9 +3145,9 @@ La justification de ces clefs de répartition, selon l’exposé des motifs de l
 
 # Avec son taux de 3 %, la TSN devrait dégager un produit annuel à l’échelle de l’Union européenne de l’ordre de 5 milliards d’euros :
 
-# – 0,8 milliard d’euros au titre des services publicitaires ;
+- 0,8 milliard d’euros au titre des services publicitaires ;
 
-# – 3,9 milliards d’euros au titre des services d’intermédiation.
+- 3,9 milliards d’euros au titre des services d’intermédiation.
 
 Le produit tiré de la vente de données n’est pas mentionné, mais cette absence s’explique notamment par le fait que la vente de données constitue en réalité une sous-catégorie des services publicitaires et non une catégorie en tant que telle, ainsi qu’il a été vu (1).
 
@@ -3171,7 +3157,7 @@ Le montant de TSN acquitté par les entreprises redevables devrait être déduct
 
 # En revanche, la TSN ne serait pas déductible du montant de l’IS dû, malgré le souhait manifesté en ce sens par la commission des finances du Sénat (2) :
 
-# – rien n’est prévu en ce sens dans la proposition de directive, s’agissant des relations fiscales entre États membres ;
+- rien n’est prévu en ce sens dans la proposition de directive, s’agissant des relations fiscales entre États membres ;
 
 - l’imputation de la TSN sur l’IS, d’une manière générale, ne serait pas possible au regard des conventions fiscales : un impôt ou une taxe hors du champ d’une convention ne peut s’imputer sur l’impôt sur les bénéfices traité par la convention.
 
@@ -3194,13 +3180,13 @@ Après un texte de compromis proposé par la présidence du Conseil de l’Union
 
 Cette déclaration, destinée à accroître les chances d’adoption d’une TSN européenne, prévoyait de recentrer l’assiette de la taxe sur la seule publicité, excluant les autres types de services initialement visés. Elle subordonnait également l’application de la TSN à un éventuel accord international au niveau de l’OCDE :
 
-# – en l’absence d’accord, la TSN s’appliquerait, entrant en vigueur à compter du 1er janvier 2021 et jusqu’en 2025 ;
+- en l’absence d’accord, la TSN s’appliquerait, entrant en vigueur à compter du 1er janvier 2021 et jusqu’en 2025 ;
 
-# – si un accord était conclu avant 2021, la TSN serait retirée ;
+- si un accord était conclu avant 2021, la TSN serait retirée ;
 
-# – la TSN resserrée ne ferait pas obstacle à ce que les États membres adoptent des dispositifs nationaux plus larges.
+- la TSN resserrée ne ferait pas obstacle à ce que les États membres adoptent des dispositifs nationaux plus larges.
 
-● Réuni en formation ECOFIN le 12 mars 2019, le Conseil de l’Union européenne n’a cependant pu aboutir à l’accord unanime requis pour adopter la proposition soumise, malgré une large majorité d’États membres soutenant le texte – 23 sur 27 hors Royaume-Uni, les pays réticents étant le Danemark, la Finlande, l’Irlande et la Suède.
+- Réuni en formation ECOFIN le 12 mars 2019, le Conseil de l’Union européenne n’a cependant pu aboutir à l’accord unanime requis pour adopter la proposition soumise, malgré une large majorité d’États membres soutenant le texte – 23 sur 27 hors Royaume-Uni, les pays réticents étant le Danemark, la Finlande, l’Irlande et la Suède.
 
 # Si les États membres n’ont pu se mettre d’accord sur le projet européen de taxation du numérique, l’Union européenne devrait prendre une part active aux négociations en cours au sein de l’OCDE.
 
@@ -3221,9 +3207,9 @@ minimale, 4 décembre 2018.
 
 # De façon simplifiée, la TSN s’appliquera aux revenus tirés des services numériques :
 
-# – dans lesquels la participation des utilisateurs est déterminante pour créer de la valeur ;
+- dans lesquels la participation des utilisateurs est déterminante pour créer de la valeur ;
 
-# – et qui sont fournis par des personnes disposant d’une surface numérique importante dans le monde et en France, indépendamment de leur lieu d’établissement.
+- et qui sont fournis par des personnes disposant d’une surface numérique importante dans le monde et en France, indépendamment de leur lieu d’établissement.
 
 # La principale différence entre le dispositif ici proposé et le texte européen réside dans les seuils d’assujettissement à la taxe, qui reposent pour la TSN française sur le chiffre d’affaires tiré des seuls services numériques imposables.
 
@@ -3270,22 +3256,22 @@ Comme la proposition de directive européenne, la TSN française cible des servi
 
 # Ceux-ci couvrent le même champ que celui de la proposition de directive du 21 mars 2018, et consistent en les services de mise à disposition d’une interface numérique permettant des interactions entre utilisateurs.
 
-# ● Sont ainsi visés :
+- Sont ainsi visés :
 
 - les sites ou applications permettant de rencontrer d’autres utilisateurs, comme les sites de rencontre ou des plateformes qui, tout en rendant possible la rencontre entre un acheteur et un vendeur, ne permettent pas le paiement de la transaction ;
 
-# – les services permettant une interaction destinée à la fourniture de biens et services directement entre utilisateurs, c’est-à-dire les places de marché (« marketplaces »), que la transaction sous-jacente porte sur la vente d’un bien (livres, DVD, etc.), la location d’un appartement ou d’une maison ou encore des prestations de service ;
+- les services permettant une interaction destinée à la fourniture de biens et services directement entre utilisateurs, c’est-à-dire les places de marché (« marketplaces »), que la transaction sous-jacente porte sur la vente d’un bien (livres, DVD, etc.), la location d’un appartement ou d’une maison ou encore des prestations de service ;
 
 <!-- p. 124 -->
 <!-- entete-page: — 124 — -->
 
 # Sont inclus parmi les services d’intermédiation ceux qui permettent à une personne, particulier ou entreprise, de fournir un service à une autre, tels que :
 
-# – la conduite privée ;
+- la conduite privée ;
 
-# – la réservation de nuitées auprès de professionnels de l’hébergement, contre commission de l’entreprise auprès de ces derniers ;
+- la réservation de nuitées auprès de professionnels de l’hébergement, contre commission de l’entreprise auprès de ces derniers ;
 
-# – la réservation de billets de transport.
+- la réservation de billets de transport.
 
 Doivent également être mentionnés les services de vente en ligne d’applications qui, malgré l’apparence d’un commerce direct, peuvent relever de l’intermédiation. Tel est le cas lorsque le fournisseur du service collecte les sommes payées par les utilisateurs clients, puis les reverse aux éditeurs d’applications (qui sont donc eux aussi utilisateur du service) moyennant le prélèvement d’une commission.
 
@@ -3332,9 +3318,9 @@ La publicité sur internet s’est profondément développée pour concurrencer 
 
 # Elle est généralement scindée en deux catégories :
 
-# – la publicité « Search », qui correspond aux liens apparaissant sur des moteurs de recherche en fonction des requêtes des utilisateurs ;
+- la publicité « Search », qui correspond aux liens apparaissant sur des moteurs de recherche en fonction des requêtes des utilisateurs ;
 
-# – la publicité « Display », ou affichée, qui correspond aux affichages graphiques sur les pages consultées par les utilisateurs (habillage de pages, bannières, « gratte-ciel », vidéos, etc.).
+- la publicité « Display », ou affichée, qui correspond aux affichages graphiques sur les pages consultées par les utilisateurs (habillage de pages, bannières, « gratte-ciel », vidéos, etc.).
 
 (1) Autorité de la concurrence, Avis portant sur l’exploitation des données dans le secteur de la publicité sur internet, n° 18-A-03, 6 mars 2018, page 16. (2) Ibid. (3) Syndicat des régies internet, 21e observatoire de l’e-pub, 31 janvier 2019.
 
@@ -3373,13 +3359,11 @@ Autres leviers
 
 Source : Syndicat des régies internet.
 
-● L’une des caractéristiques de la publicité en ligne réside dans sa potentialité programmatique : de plus en plus souvent, « l’achat d’espaces publicitaires, la mise en place des campagnes et leur diffusion sont réalisées de façon automatique » (1), que la forme de la publicité soit « Search » ou « Display ». En 2018, la publicité programmatique représentait plus de 1,3 milliard d’euros de chiffre d’affaires (2).
+- L’une des caractéristiques de la publicité en ligne réside dans sa potentialité programmatique : de plus en plus souvent, « l’achat d’espaces publicitaires, la mise en place des campagnes et leur diffusion sont réalisées de façon automatique » (1), que la forme de la publicité soit « Search » ou « Display ». En 2018, la publicité programmatique représentait plus de 1,3 milliard d’euros de chiffre d’affaires (2).
 
 # La publicité programmatique repose sur une mise en relation automatique et inclus différents modèles de ventes automatisés : à prix fixes ou par enchères en temps réel, sur des places privées ou par enchères ouvertes, etc.
 
-● Les enchères automatiques en temps réel consistent en l’allocation d’espaces publicitaires disponibles, en temps réels, à des annonceurs en fonction des enchères effectuées : il s’agit du « Real Time Bidding », ou RTB (système d’enchère en temps réel). En moins de 100 millisecondes, grâce à cette
-
-(1) Autorité de la concurrence, avis précité, page 18. (2) Syndicat des régies internet, étude précitée.
+- Les enchères automatiques en temps réel consistent en l’allocation d’espaces publicitaires disponibles, en temps réels, à des annonceurs en fonction des enchères effectuées : il s’agit du « Real Time Bidding », ou RTB (système d’enchère en temps réel). En moins de 100 millisecondes, grâce à cette (1) Autorité de la concurrence, avis précité, page 18. (2) Syndicat des régies internet, étude précitée.
 
 <!-- p. 127 -->
 <!-- entete-page: — 127 — -->
@@ -3390,21 +3374,19 @@ Source : Syndicat des régies internet.
 
 - les éditeurs, sur les interfaces desquels les publicités s’afficheront ; à chaque support publicitaire (comme une page web) correspond un « inventaire publicitaire », qui désigne l’ensemble des espaces publicitaires disponibles à un instant donné et qui représente la surface publicitaire d’une page internet multipliée par le nombre de fois où cette page est ouverte par un utilisateur ;
 
-# – les annonceurs, de l’autre côté de la chaîne, qui sont les commanditaires des campagnes publicitaires (pour valoriser leurs produits ou services) et qui achètent les espaces publicitaires ;
+- les annonceurs, de l’autre côté de la chaîne, qui sont les commanditaires des campagnes publicitaires (pour valoriser leurs produits ou services) et qui achètent les espaces publicitaires ;
 
 - les régies publicitaires, chargées de la commercialisation des espaces publicitaires. Sont apparus les réseaux publicitaires (« Ad Network »), qui correspondent schématiquement à des régies qui commercialisent les espaces d’éditeurs sans régie et ne disposant pas d’une masse critique suffisante pour être, sans eux, des acteurs efficients sur le marché publicitaire en ligne ;
 
-# – les « Ad Exchanges », qui sont des places de marché mettant en relation les vendeurs d’espaces publicitaires et les acheteurs ;
+- les « Ad Exchanges », qui sont des places de marché mettant en relation les vendeurs d’espaces publicitaires et les acheteurs ;
 
 - les plateformes côté offre, plus connues sous l’acronyme SSP (« Supply-Side Platform »), dont l’objet et d’automatiser et d’optimiser, pour les éditeurs, la vente d’espaces publicitaires. Comme l’indique l’Autorité de la concurrence, les SSP permettent aux éditeurs d’y définir leurs conditions de mise en vente d’espaces (telles que le prix plancher, les annonceurs exclus, les formats des publicités) pour que la plateforme décrive les « caractéristiques des audiences et individus qui peuvent être atteints par les espaces publicitaires » mis en vente par l’éditeur (1) ;
 
 - les plateformes côté demande, plus connues sous l’acronyme DSP (pour « Demand-Side Platform »), qui automatisent et optimisent l’achat d’espaces publicitaires proposées par les Ad Exchanges : la DSP procède aux enchères en fonction des critères définis par l’annonceur ;
 
-# – les « Trading Desks », plateformes spécialisées dans l’achat d’espaces pour les annonceurs sur les Ad Exchanges : un Trading Desk fait ainsi office d’intermédiaire entre l’annonceur et la DSP ;
+- les « Trading Desks », plateformes spécialisées dans l’achat d’espaces pour les annonceurs sur les Ad Exchanges : un Trading Desk fait ainsi office d’intermédiaire entre l’annonceur et la DSP ;
 
-# – les plateformes de gestion de données, elles aussi mieux connues par leur acronyme anglo-saxon DMP (pour « Data Management Platform »), qui fournissent leurs services aux éditeurs et aux annonceurs et qui, par une
-
-(1) Id., page 121.
+- les plateformes de gestion de données, elles aussi mieux connues par leur acronyme anglo-saxon DMP (pour « Data Management Platform »), qui fournissent leurs services aux éditeurs et aux annonceurs et qui, par une (1) Id., page 121.
 
 <!-- p. 128 -->
 <!-- entete-page: — 128 — -->
@@ -3417,9 +3399,7 @@ intégration automatique de données, enrichissent et recoupent ces dernières p
 
 <!-- p. 129 -->
 
-—
-
-—  129  —
+- 129 —
 
 FON
 
@@ -3486,17 +3466,17 @@ concurrence.
 
 # b. Les services publicitaires visés : les services fournis aux annonceurs et à leurs mandataires
 
-# ● Dans le détail, les services publicitaires ciblés taxables au titre de la TSN sont ceux qu’une entreprise commercialise auprès d’annonceurs – ou de leurs mandataires –, afin que ceux-ci puissent acheter des espaces publicitaires en ligne en vue d’y placer des publicités ciblant les utilisateurs grâce aux données de ces derniers.
+- Dans le détail, les services publicitaires ciblés taxables au titre de la TSN sont ceux qu’une entreprise commercialise auprès d’annonceurs – ou de leurs mandataires –, afin que ceux-ci puissent acheter des espaces publicitaires en ligne en vue d’y placer des publicités ciblant les utilisateurs grâce aux données de ces derniers.
 
 # Sont inclus dans cette catégorie ;
 
-# – les services permettant d’acheter des espaces de publicités ciblées ;
+- les services permettant d’acheter des espaces de publicités ciblées ;
 
-# – les services de reciblage publicitaire ;
+- les services de reciblage publicitaire ;
 
-# – les services permettant l’optimisation des achats publicitaires en améliorant leur performance : analyse de la visibilité des publicités, du contexte dans lequel elles apparaissent, etc. ;
+- les services permettant l’optimisation des achats publicitaires en améliorant leur performance : analyse de la visibilité des publicités, du contexte dans lequel elles apparaissent, etc. ;
 
-# – les services relatifs aux données des utilisateurs.
+- les services relatifs aux données des utilisateurs.
 
 # Le ciblage publicitaire reposant sur les données des utilisateurs de l’interface sur laquelle apparaissent les publicités, la catégorie inclut tout ce qui a trait à la gestion et à la transmission de données à titre onéreux.
 
@@ -3504,11 +3484,11 @@ concurrence.
 
 # La TSN portant sur les services publicitaires ciblés commercialisés auprès des annonceurs (ou de leurs mandataires), sont exclus de son champ :
 
-# – les services de publicité non ciblée ;
+- les services de publicité non ciblée ;
 
 - les services commercialisés auprès des éditeurs ou, plus généralement, qui ne sont pas fournis aux annonceurs.
 
-● L’exclusion des services vendus aux éditeurs se justifie par la volonté de cibler spécifiquement « les prestataires qui commercialisent auprès des annonceurs […] des solutions techniques permettant d’acheter des espaces publicitaires […] ou d’optimiser ces achats » (1) pour éviter, eu égard à la complexité du marché de la publicité en ligne, une taxation en cascade.
+- L’exclusion des services vendus aux éditeurs se justifie par la volonté de cibler spécifiquement « les prestataires qui commercialisent auprès des annonceurs […] des solutions techniques permettant d’acheter des espaces publicitaires […] ou d’optimiser ces achats » (1) pour éviter, eu égard à la complexité du marché de la publicité en ligne, une taxation en cascade.
 
 # En effet, et là aussi l’étude d’impact est sans équivoque, « les revenus de ces acteurs [les éditeurs] sont imputés sur les sommes versées par les annonceurs […] et taxées entre les mains des prestataires auxquels ils recourent » (2).
 
@@ -3518,9 +3498,7 @@ concurrence.
 
 <!-- p. 131 -->
 
-—
-
-—  131  —
+- 131 —
 
 # qu’il f côté a écono
 
@@ -3542,7 +3520,7 @@ concurrence.
 
 # taxer deu
 
-# ● Pour e publicita
+# Pour e publicita
 
 synthétise aire progra schéma su et les pres
 
@@ -3642,7 +3620,7 @@ s.
 
 # :
 
-# – aux ermédiatio
+- aux ermédiatio
 
 # prestation n par une nonceurs e
 
@@ -3672,7 +3650,7 @@ s.
 
 # res de ces
 
-# – aux se
+- aux se
 
 # ervices fou
 
@@ -3686,7 +3664,7 @@ s.
 
 # ;
 
-# – aux s ées, côté d
+- aux s ées, côté d
 
 # ervices d’ demande.
 
@@ -3747,7 +3725,7 @@ SP et SSP e manière, ux éditeur que ces de
 
 Il y a cependant lieu de souligner le fait que la présentation qui précède est simplifiée et isole chaque acteur et service. Si une même entreprise fournit des services à la fois aux éditeurs et aux annonceurs, elle pourra être taxée au titre de ces derniers. À cet égard, si les régies sont en principe hors du champ de la TSN en ce qu’elles sont censées fournir des services aux éditeurs, leurs prestations ciblées seront taxées si elles sont réalisées auprès d’annonceurs.
 
-● Enfin, témoignage de l’interconnexion des services, des entreprises exploitant des plateformes d’intermédiation pourront être redevables de la TSN au titre de la publicité ciblée. Tel sera par exemple le cas pour la vente à des annonceurs d’espaces publicitaires ciblés touchant des utilisateurs en fonction de critères de localisation géographique prédéfinis.
+- Enfin, témoignage de l’interconnexion des services, des entreprises exploitant des plateformes d’intermédiation pourront être redevables de la TSN au titre de la publicité ciblée. Tel sera par exemple le cas pour la vente à des annonceurs d’espaces publicitaires ciblés touchant des utilisateurs en fonction de critères de localisation géographique prédéfinis.
 
 ## 3. L’inclusion de la vente de données lorsqu’elle est réalisée à des fins publicitaires
 
@@ -3770,11 +3748,11 @@ La vente de données en tant que telle, sans finalité publicitaire, n’appara�
 
 # a. L’exclusion du champ des services d’intermédiation imposables des services de communication, de paiement et de fourniture de contenu numérique
 
-● Les services de communication ou de paiement ainsi que la fourniture par l’entreprise, depuis une interface numérique, de contenus numériques ne seront pas dans le champ de la taxe, pour les mêmes motifs que ceux ayant conduit à leur exclusion dans la proposition de directive. Cette exclusion résulte de la seconde phrase du premier alinéa du 1° du II de l’article 299.
+- Les services de communication ou de paiement ainsi que la fourniture par l’entreprise, depuis une interface numérique, de contenus numériques ne seront pas dans le champ de la taxe, pour les mêmes motifs que ceux ayant conduit à leur exclusion dans la proposition de directive. Cette exclusion résulte de la seconde phrase du premier alinéa du 1° du II de l’article 299.
 
 De tels services, en effet, ne reposent pas, ou du moins pas avec la même intensité que ceux visés par la TSN, sur la participation des utilisateurs, et s’appuient surtout, pour dégager des revenus, sur les produits ou services qu’ils fournissent. C’est d’ailleurs ce que relève le Conseil d’État dans son avis en soulignant que le modèle économique de ce type d’interfaces « repose essentiellement soit sur la mise à disposition d’un produit ou d’un service déterminé, soit sur la finalisation d’une mise en relation préalablement engagée » (1).
 
-● Il est toutefois précisé que toute fourniture de contenu numérique n’est pas nécessairement exemptée de la TSN. Si ce type de services est exclu des services d’intermédiation imposables, leurs revenus peuvent néanmoins être taxés s’ils résultent de la fourniture de services de publicités ciblées.
+- Il est toutefois précisé que toute fourniture de contenu numérique n’est pas nécessairement exemptée de la TSN. Si ce type de services est exclu des services d’intermédiation imposables, leurs revenus peuvent néanmoins être taxés s’ils résultent de la fourniture de services de publicités ciblées.
 
 L’exclusion de la fourniture de contenu numérique n’est en effet pas commune à tous les services imposables au titre de la TSN : elle ne porte que sur les services d’intermédiation, ainsi qu’en atteste le fait qu’elle figure au 1° du II de l’article 299 consacré à ces services.
 
@@ -3787,7 +3765,7 @@ La même architecture se retrouvait d’ailleurs dans la proposition de directiv
 <!-- p. 134 -->
 <!-- entete-page: — 134 — -->
 
-● Il y a au demeurant lieu de noter que les revenus tirés de services de fourniture de contenu numérique tels que la vidéo à la demande peuvent déjà être imposés au titre de la « taxe YouTube » prévue à l’article 1609 sexdecies B du CGI ; c’est notamment le cas des services fournis par Netflix.
+- Il y a au demeurant lieu de noter que les revenus tirés de services de fourniture de contenu numérique tels que la vidéo à la demande peuvent déjà être imposés au titre de la « taxe YouTube » prévue à l’article 1609 sexdecies B du CGI ; c’est notamment le cas des services fournis par Netflix.
 
 # b. L’exclusion du champ des services d’intermédiation des services financiers réglementés
 
@@ -3814,7 +3792,7 @@ Le maintien de l’exemption des services financiers réglementés fournis par d
 
 # Cette exclusion, qui s’inscrit là aussi dans la volonté de coller le plus possible à la proposition de directive européenne, procède également d’un souci de cohérence et de logique d’ensemble du dispositif.
 
-● Ainsi qu’il a été vu, la TSN repose sur le principe selon lequel, dans certains services, ce sont les utilisateurs qui occupent une place déterminante dans la création de valeur et que des effets de réseaux massifs renforcent la position des services concernés. De telles caractéristiques ne se retrouvent pas, ou du moins pas aussi intensément, dans l’e-commerce.
+- Ainsi qu’il a été vu, la TSN repose sur le principe selon lequel, dans certains services, ce sont les utilisateurs qui occupent une place déterminante dans la création de valeur et que des effets de réseaux massifs renforcent la position des services concernés. De telles caractéristiques ne se retrouvent pas, ou du moins pas aussi intensément, dans l’e-commerce.
 
 La valeur du e-commerce, qu’il s’agisse de vendre des biens ou des services, se trouve pour l’essentiel dans l’inventaire, les stocks ou le catalogue du vendeur, dont les produits et prestations présentent une valeur que l’utilisateur consent à acquitter.
 
@@ -3822,11 +3800,11 @@ Pour le dire autrement, ce ne sont pas les données des clients qui vont monéti
 
 Les effets de réseaux, centraux dans les services visés par la TSN, n’ont pas la même ampleur pour le commerce, qu’il soit physique ou en ligne. Si la dématérialisation permet la conquête de nouveaux marchés à moindre coût et de toucher de nouveaux clients, les produits restent cruciaux et le fait d’avoir des clients n’a pas pour effet automatique, voire mathématique, d’accroître leur nombre ou d’en attirer de nouveaux.
 
-● Enfin, traiter différemment, dans le cadre de la TSN, le commerce en ligne avec le commerce physique pourrait présenter de sérieuses difficultés juridiques : si les moyens technologiques sont distincts, l’action de vente et le contenu de celle-ci sont les mêmes.
+- Enfin, traiter différemment, dans le cadre de la TSN, le commerce en ligne avec le commerce physique pourrait présenter de sérieuses difficultés juridiques : si les moyens technologiques sont distincts, l’action de vente et le contenu de celle-ci sont les mêmes.
 
 # Taxer le chiffre d’affaires du commerce en ligne sans inclure le commerce physique traditionnel pourrait ainsi entraîner une rupture d’égalité entre contribuables.
 
-● Au demeurant, l’inclusion du e-commerce, indépendamment des éléments précédemment évoqués sur la rupture avec l’économie générale de la taxe qu’elle causerait, serait source d’importants effets de bord indésirables de la part de ceux qui pourraient souhaiter un tel enrichissement. En effet, cela inclurait dans le champ de la TSN toutes les entreprises qui vendent leurs produits à la fois
+- Au demeurant, l’inclusion du e-commerce, indépendamment des éléments précédemment évoqués sur la rupture avec l’économie générale de la taxe qu’elle causerait, serait source d’importants effets de bord indésirables de la part de ceux qui pourraient souhaiter un tel enrichissement. En effet, cela inclurait dans le champ de la TSN toutes les entreprises qui vendent leurs produits à la fois
 
 <!-- p. 136 -->
 <!-- entete-page: — 136 — -->
@@ -3856,7 +3834,7 @@ Cette exclusion est motivée par le souci d’éviter toute contrariété entre 
 
 ## 5. Synthèse de l’assiette : situation des services numériques au regard de la TSN
 
-● Le tableau ci-après propose une synthèse du type d’activités dans le champ de la TSN et de celles qui n’y sont pas incluses, en fournissant dans certaines hypothèses des illustrations concrètes. Les entreprises mentionnées à titre d’exemple le sont eu égard à la nature de leur activité, sans présumer un assujettissement effectif à la TSN eu égard aux seuils de chiffre d’affaires (cf. infra, C).
+- Le tableau ci-après propose une synthèse du type d’activités dans le champ de la TSN et de celles qui n’y sont pas incluses, en fournissant dans certaines hypothèses des illustrations concrètes. Les entreprises mentionnées à titre d’exemple le sont eu égard à la nature de leur activité, sans présumer un assujettissement effectif à la TSN eu égard aux seuils de chiffre d’affaires (cf. infra, C).
 
 <!-- tableau id=p137-t203 pages=137 -->
 Fourniture de services de publicités ciblées
@@ -3885,7 +3863,7 @@ Source : commission des finances.
 <!-- p. 138 -->
 <!-- entete-page: — 138 — -->
 
-● Dans un souci de lisibilité et pour illustrer la proximité évidente entre le dispositif proposé de la TSN française et celui de la proposition de directive européenne du 21 mars 2018, le tableau suivant fait état de la correspondance des dispositions de chaque texte relatives à l’assiette.
+- Dans un souci de lisibilité et pour illustrer la proximité évidente entre le dispositif proposé de la TSN française et celui de la proposition de directive européenne du 21 mars 2018, le tableau suivant fait état de la correspondance des dispositions de chaque texte relatives à l’assiette.
 
 CORRESPONDANCE DES SERVICES INCLUS OU NON DANS L’ASSIETTE
 
@@ -3911,9 +3889,9 @@ Sources : proposition de directive COM(2018)148 final et projet de loi déposé 
 
 # La territorialité de l’assiette obéit à une approche en deux temps :
 
-# – d’abord, déterminer si le service est réalisé en France ;
+- d’abord, déterminer si le service est réalisé en France ;
 
-# – ensuite, déterminer l’assiette imposable à partir d’un coefficient destiné à représenter la part des utilisateurs français dans la valeur totale générée par le service.
+- ensuite, déterminer l’assiette imposable à partir d’un coefficient destiné à représenter la part des utilisateurs français dans la valeur totale générée par le service.
 
 # En toute rigueur, l’assiette de la TSN est constituée des sommes encaissées en contrepartie de la fourniture en France d’un service taxable,
 
@@ -3938,28 +3916,26 @@ Pour la publicité ciblée, les données de géolocalisation font partie des inf
 
 # b. Les critères d’appréciation de la réalisation en France des services taxables
 
-# ● Les II et III de l’article 299 bis définissent les critères d’appréciation de la réalisation des services en France. Ces critères reposent sur la localisation des utilisateurs ou le lieu d’ouverture d’un compte d’accès, selon la nature des
-
-(1) Autorité de la concurrence, avis précité, page 29. (2) Id., page 31.
+- Les II et III de l’article 299 bis définissent les critères d’appréciation de la réalisation des services en France. Ces critères reposent sur la localisation des utilisateurs ou le lieu d’ouverture d’un compte d’accès, selon la nature des (1) Autorité de la concurrence, avis précité, page 29. (2) Id., page 31.
 
 <!-- p. 140 -->
 <!-- entete-page: — 140 — -->
 
 # services fournis, et reprennent les modalités prévues au 2 de l’article 5 de la proposition de directive du 21 mars 2018.
 
-# ● Pour les services d’intermédiation, les critères de localisation du lieu de réalisation des services varient selon la nature de ces derniers :
+- Pour les services d’intermédiation, les critères de localisation du lieu de réalisation des services varient selon la nature de ces derniers :
 
-# – pour les services d’intermédiation permettant la fourniture de biens ou services entre utilisateurs (places de marché), au moins un des utilisateurs parties à la transaction est localisé en France (1° du II) ;
+- pour les services d’intermédiation permettant la fourniture de biens ou services entre utilisateurs (places de marché), au moins un des utilisateurs parties à la transaction est localisé en France (1° du II) ;
 
-# – pour les autres services d’intermédiation – tels que ceux fournis par un site de rencontre –, le compte permettant d’accéder aux services de l’interface numérique est ouvert depuis la France (c’est-à-dire que le compte a été ouvert avec un appareil utilisé en France) (2° du II) ;
+- pour les autres services d’intermédiation – tels que ceux fournis par un site de rencontre –, le compte permettant d’accéder aux services de l’interface numérique est ouvert depuis la France (c’est-à-dire que le compte a été ouvert avec un appareil utilisé en France) (2° du II) ;
 
-# ● Une distinction est également faite pour les services de publicités ciblées :
+- Une distinction est également faite pour les services de publicités ciblées :
 
-# – pour la vente de données des utilisateurs, le service sera considéré comme ayant été réalisé en France si l’utilisateur, dont les données vendues résultent de la consultation d’une interface, est localisé en France (c’est-à-dire qu’il a consulté l’interface depuis la France) (2° du III) ;
+- pour la vente de données des utilisateurs, le service sera considéré comme ayant été réalisé en France si l’utilisateur, dont les données vendues résultent de la consultation d’une interface, est localisé en France (c’est-à-dire qu’il a consulté l’interface depuis la France) (2° du III) ;
 
 - pour les autres services liés à la publicité ciblée, il faut que la publicité apparaisse sur une interface consultée par un utilisateur en France (1° du III). Le fait que l’utilisateur ait effectivement vu la publicité ou cliqué dessus est indifférent.
 
-● Le critère retenu dans le cadre de services d’intermédiation permettant des transactions pourrait conduire à des doubles impositions dans certaines hypothèses. En effet, si un utilisateur était en France et un autre se trouvait dans un pays ayant également une TSN et retenant les mêmes critères (tels que le Royaume-Uni, en l’état de son projet), la même opération se trouverait taxée deux fois, en France et dans l’autre pays.
+- Le critère retenu dans le cadre de services d’intermédiation permettant des transactions pourrait conduire à des doubles impositions dans certaines hypothèses. En effet, si un utilisateur était en France et un autre se trouvait dans un pays ayant également une TSN et retenant les mêmes critères (tels que le Royaume-Uni, en l’état de son projet), la même opération se trouverait taxée deux fois, en France et dans l’autre pays.
 
 # Il appartiendra donc au pouvoir exécutif français de négocier avec les autres pays les modalités permettant d’éviter de telles situations, par exemple à travers le partage à parts égales du produit imposable au titre de l’opération.
 
@@ -3980,13 +3956,13 @@ La solution est certes originale mais revêt une cohérence évidente avec la lo
 
 La solution proposée correspond également, comme le reste de la TSN française, à ce que prévoyait la proposition de directive européenne. Son article 5, ainsi qu’il a été vu, proposait la même logique en deux temps : localisation du service par la présence des utilisateurs ; répartition de l’assiette taxable en fonction de la proportion des utilisateurs d’un État membre.
 
-● Concrètement, le dispositif repose sur la relation entre, d’une part, le total des sommes encaissées par le redevable en contrepartie de la fourniture du service taxable (c’est-à-dire le chiffre d’affaires mondial tiré du service) et, d’autre part, un « pourcentage représentatif » de la part dudit service fournie en France. Il s’agit donc d’appliquer aux revenus tirés du service un coefficient représentant la part des utilisateurs dans la valeur créée.
+- Concrètement, le dispositif repose sur la relation entre, d’une part, le total des sommes encaissées par le redevable en contrepartie de la fourniture du service taxable (c’est-à-dire le chiffre d’affaires mondial tiré du service) et, d’autre part, un « pourcentage représentatif » de la part dudit service fournie en France. Il s’agit donc d’appliquer aux revenus tirés du service un coefficient représentant la part des utilisateurs dans la valeur créée.
 
 # De façon simplifiée, la formule de détermination de l’assiette de la TSN correspond à l’équation suivante :
 
 Assiette ൌݎ݁ܿ݁ ݐݐ݁ݏ ݉ ݋݈݊݀݅ܽ݁ ݏൈ݊݋ܾ݉ ݎ݁ ݀ ᇱݑݐ݈݅݅ ݏܽݐ݁ݑݎݏ ݁݊ ܨݎܽ݊ܿ݁݊ ݋ܾ݉ ݎ݁ ݐ݋ݐ݈ܽ ݀ ᇱݑݐ݈݅݅ ݏܽݐ݁ݑݎݏ
 
-# ● La détermination du pourcentage représentatif, tout comme celle du lieu de réalisation du service, varie selon la nature de ce dernier :
+- La détermination du pourcentage représentatif, tout comme celle du lieu de réalisation du service, varie selon la nature de ce dernier :
 
 - pour les services d’intermédiation permettant des transactions entre utilisateurs (places de marché), le pourcentage correspondra à la proportion, dans le total des transactions, de celles auxquelles au moins un utilisateur localisé en France est partie (1° du IV). Il y a ici une différence avec la proposition de directive, qui reposait sur la proportion des utilisateurs nationaux dans le total des utilisateurs et qui conduirait donc à partager en deux les revenus tirés d’une transaction impliquant deux utilisateurs de pays différents. Cette différence est cependant logique dans la mesure où la proposition de directive visait à répartir l’assiette entre plusieurs États membres, supposant donc un partage ;
 
@@ -3999,7 +3975,7 @@ Assiette ൌݎ݁ܿ݁ ݐݐ݁ݏ ݉ ݋݈݊݀݅ܽ݁ ݏൈ݊݋ܾ݉ ݎ݁ ݀ ᇱݑݐ݅�
 
 - pour les services liés à la publicité ciblée autres que la vente de données, le pourcentage sera égal à la proportion, parmi la totalité des messages publicitaires placés sur une interface par le redevable, de ceux placés sur une interface consultée depuis la France par un utilisateur (c’est-à-dire des publicités qui s’affichent sur l’interface lorsqu’un utilisateur en France la consulte, peu importe qu’il clique dessus ou regarde réellement le message) (3° du IV) ;
 
-# – enfin, pour la vente à des fins publicitaires de données d’utilisateurs générées ou collectées lors de la consultation d’une interface, le pourcentage correspondra à la proportion des utilisateurs qui ont consulté depuis la France cette interface parmi le total des utilisateurs ayant consulté l’interface et dont les données ont ainsi été récupérées (4° du IV).
+- enfin, pour la vente à des fins publicitaires de données d’utilisateurs générées ou collectées lors de la consultation d’une interface, le pourcentage correspondra à la proportion des utilisateurs qui ont consulté depuis la France cette interface parmi le total des utilisateurs ayant consulté l’interface et dont les données ont ainsi été récupérées (4° du IV).
 
 Les règles de territorialisation qui viennent d’être présentées permettront également d’inclure les services fournis à des touristes – et plus généralement aux personnes de passage en France, y compris en transit dans une zone aéroportuaire française.
 
@@ -4036,7 +4012,7 @@ Avec la solution consistant à appliquer aux recettes mondiales un coefficient r
 
 # c. Des modalités cohérentes avec l’économie générale de la TSN
 
-# ● Dans certaines hypothèses, le montant de l’assiette ainsi déterminée pourrait ne pas correspondre exactement aux sommes encaissées en contrepartie de prestations associant des utilisateurs français.
+- Dans certaines hypothèses, le montant de l’assiette ainsi déterminée pourrait ne pas correspondre exactement aux sommes encaissées en contrepartie de prestations associant des utilisateurs français.
 
 Tel peut être le cas pour des services d’intermédiation se rémunérant par des commissions en pourcentage du prix de la transaction sous-jacente, comme une location d’immeuble : les sommes encaissées dépendent non directement du nombre de transactions, mais du montant des loyers proposés.
 
@@ -4049,7 +4025,7 @@ Ce décalage, difficile à connaître de façon précise pour chaque entreprise,
 <!-- p. 144 -->
 <!-- entete-page: — 144 — -->
 
-● C’est la cohérence d’ensemble de la TSN et ses modalités inédites de détermination de l’assiette en fonction de la part des utilisateurs français qui conduisent à écarter une possible évolution spécifique pour les immeubles. En l’état, le dispositif proposé conduit à ne pas retenir une transaction portant sur un immeuble situé en France (par exemple une location meublée) si les deux parties à la transaction sont hors de France, configuration qui n’a rien d’un cas d’école. Néanmoins, modifier les règles actuellement prévues pour ajouter aux services fournis en France une telle situation présenterait trois inconvénients importants, le dernier constituant un obstacle très difficilement surmontable.
+- C’est la cohérence d’ensemble de la TSN et ses modalités inédites de détermination de l’assiette en fonction de la part des utilisateurs français qui conduisent à écarter une possible évolution spécifique pour les immeubles. En l’état, le dispositif proposé conduit à ne pas retenir une transaction portant sur un immeuble situé en France (par exemple une location meublée) si les deux parties à la transaction sont hors de France, configuration qui n’a rien d’un cas d’école. Néanmoins, modifier les règles actuellement prévues pour ajouter aux services fournis en France une telle situation présenterait trois inconvénients importants, le dernier constituant un obstacle très difficilement surmontable.
 
 D’une part, se fonder sur la localisation de l’immeuble plutôt que sur celle des utilisateurs romprait avec la logique consistant à considérer que la valeur des services fournis repose sur la participation des utilisateurs. C’est en effet plus la situation de l’immeuble qui génère de la valeur, même si celle-ci est indépendante de l’entreprise qui fournit le service d’intermédiation.
 
@@ -4072,9 +4048,9 @@ Il faudrait donc introduire une assiette spécifique fondée sur le suivi des so
 
 ## 3. Une taxe assise sur les revenus hors TVA encaissés durant l’année
 
-● Aux termes du I de l’article 299 quater, la TSN est assise sur le montant hors TVA des revenus perçus en contrepartie des services dans le champ de la taxe fournis en France qui ont été encaissés pendant l’année au cours de laquelle la TSN est devenue exigible.
+- Aux termes du I de l’article 299 quater, la TSN est assise sur le montant hors TVA des revenus perçus en contrepartie des services dans le champ de la taxe fournis en France qui ont été encaissés pendant l’année au cours de laquelle la TSN est devenue exigible.
 
-● S’agissant des sommes encaissées dans une monnaie autre que l’euro, le nouvel article 299 quinquies prévoit la conversion de leurs montants en euros, en retenant le taux de change publié au Journal officiel de l’Union européenne (JOUE) le premier jour de l’année pendant laquelle les sommes ont été encaissées.
+- S’agissant des sommes encaissées dans une monnaie autre que l’euro, le nouvel article 299 quinquies prévoit la conversion de leurs montants en euros, en retenant le taux de change publié au Journal officiel de l’Union européenne (JOUE) le premier jour de l’année pendant laquelle les sommes ont été encaissées.
 
 # Ici aussi, il s’agit de modalités inspirées de la proposition de directive du 21 mars 2018, dont le 2 de l’article 4 prévoit de retenir le dernier taux de change publié au JOUE pendant l’exercice.
 
@@ -4103,11 +4079,11 @@ D’autre part, et comme le précise le premier alinéa du III du nouvel article
 
 ## 1. L’exigence de dépasser deux seuils de chiffre d’affaires tirés des services numériques imposables
 
-# ● Comme la proposition de directive, le dispositif proposé subordonne l’assujettissement à la TSN au dépassement de deux seuils de chiffre d’affaires, précisés au III du nouvel article 299 du CGI :
+- Comme la proposition de directive, le dispositif proposé subordonne l’assujettissement à la TSN au dépassement de deux seuils de chiffre d’affaires, précisés au III du nouvel article 299 du CGI :
 
-# – 750 millions d’euros au titre des services fournis dans le monde ;
+- 750 millions d’euros au titre des services fournis dans le monde ;
 
-# – 25 millions d’euros au titre des services fournis en France.
+- 25 millions d’euros au titre des services fournis en France.
 
 # a. Des seuils aisés à déterminer
 
@@ -4151,17 +4127,17 @@ La solution proposée pourrait conduire à une situation paradoxale : celle dans
 
 # Les deux seuils proposés, celui apprécié au niveau mondial et l’autre portant sur les revenus nationaux, sont cohérents avec d’autres dispositifs et pertinents au regard de l’objectif de la TSN.
 
-# ● Le seuil mondial de 750 millions d’euros est celui retenu par la proposition de directive sur la TSN mais aussi par le projet « ACCIS ».
+- Le seuil mondial de 750 millions d’euros est celui retenu par la proposition de directive sur la TSN mais aussi par le projet « ACCIS ».
 
 # Il s’agit également du seuil d’assujettissement à la déclaration pays par pays prévu par le droit français à l’article 223 quinquies C du CGI et préconisé par l’OCDE.
 
-● Le seuil national de 25 millions d’euros, s’il est manifestement plus élevé que ceux prévus ou envisagés par l’Italie (5,5 millions d’euros) ou l’Espagne (3 millions d’euros), est similaire – et inférieur – au seuil national britannique de 25 millions de livres sterling et identique à celui finalement annoncé par l’Autriche dans son projet de taxe sur les revenus publicitaires le 3 avril 2019, après qu’un seuil de 10 millions d’euros eut été envisagé.
+- Le seuil national de 25 millions d’euros, s’il est manifestement plus élevé que ceux prévus ou envisagés par l’Italie (5,5 millions d’euros) ou l’Espagne (3 millions d’euros), est similaire – et inférieur – au seuil national britannique de 25 millions de livres sterling et identique à celui finalement annoncé par l’Autriche dans son projet de taxe sur les revenus publicitaires le 3 avril 2019, après qu’un seuil de 10 millions d’euros eut été envisagé.
 
 # Son niveau permet un bon équilibre entre deux éléments :
 
-# – assurer que les entreprises assujetties à la TSN sont celles disposant d’une empreinte numérique en France suffisamment significative ;
+- assurer que les entreprises assujetties à la TSN sont celles disposant d’une empreinte numérique en France suffisamment significative ;
 
-# – prémunir les petites entreprises de devenir redevable de la taxe – sauf si elles font partie d’un groupe plus large.
+- prémunir les petites entreprises de devenir redevable de la taxe – sauf si elles font partie d’un groupe plus large.
 
 Il s’agit donc d’un niveau qui garantit que la nouvelle taxe atteindra sa cible sans toucher de façon excessive des « jeunes pousses » dont la croissance est essentielle, et qui ne disposent pas des mêmes avantages que les redevables de la TSN en termes d’effets de réseau.
 
@@ -4195,11 +4171,11 @@ dispositif un important risque au regard des règles en matière de concurrence.
 
 # Un tel contrôle exclusif résulte, de manière alternative :
 
-# – de la détention de la majorité des droits de vote ;
+- de la détention de la majorité des droits de vote ;
 
 - de la désignation, deux exercices consécutifs, de la majorité des organes d’administration, de direction ou de surveillance, condition présumée satisfaite en cas de détention de plus de 40 % des droits de vote en l’absence d’une détention supérieure par un autre actionnaire ;
 
-# – ou du droit d’exercer une influence dominante en vertu d’un contrat ou des statuts.
+- ou du droit d’exercer une influence dominante en vertu d’un contrat ou des statuts.
 
 Le critère du contrôle exclusif est classique ; il a d’ailleurs été récemment retenu, à travers la consolidation des comptes, par l’article 34 de la loi de finances pour 2019 (2) transposant le dispositif d’encadrement de la déductibilité des charges financières prévu par la directive « ATAD » contre l’évasion fiscale (3).
 
@@ -4272,7 +4248,7 @@ Ces éléments sont d’ailleurs corroborés par les données chiffrées de la C
 <!-- p. 152 -->
 <!-- entete-page: — 152 — -->
 
-# – la croissance annuelle des revenus des entreprises du numérique est de l’ordre de 14,2 % contre 0,2 % pour les autres entreprises ;
+- la croissance annuelle des revenus des entreprises du numérique est de l’ordre de 14,2 % contre 0,2 % pour les autres entreprises ;
 
 - l’empreinte internationale, qui démontre la surface mondiale d’une entreprise et repose sur le ratio entre les ventes étrangères sur les ventes totales, d’une part, et les actifs étrangers sur les actifs totaux, d’autre part, est elle aussi significativement plus élevée pour les multinationales du numérique : 2,1 au lieu de 1,1 pour les autres entreprises.
 
@@ -4344,7 +4320,7 @@ Alors que ces derniers portent sur le chiffre d’affaires passé (N – 1), un 
 
 # b. Un barème progressif ou un mécanisme de lissage, pistes juridiquement risquées
 
-● D’autre part, un barème comprenant différents taux en fonction de l’assiette imposable ou un dispositif de lissage, aurait inévitablement fait peser sur les plus grandes entreprises une charge fiscale plus lourde. Or, les redevables de la TSN dégageant les revenus les plus importants ne sont pas français. Le barème aurait ainsi pu conduire à établir une différence de traitement indirecte reposant sur la nationalité des redevables, exposant ainsi le dispositif à un sérieux risque juridique.
+- D’autre part, un barème comprenant différents taux en fonction de l’assiette imposable ou un dispositif de lissage, aurait inévitablement fait peser sur les plus grandes entreprises une charge fiscale plus lourde. Or, les redevables de la TSN dégageant les revenus les plus importants ne sont pas français. Le barème aurait ainsi pu conduire à établir une différence de traitement indirecte reposant sur la nationalité des redevables, exposant ainsi le dispositif à un sérieux risque juridique.
 
 Dans une décision de 2016 relative à la taxe hongroise sur les recettes publicitaires, la Commission européenne relevait qu’une taxe sur le chiffre d’affaires est conforme aux règles en matière d’aides d’État si, d’une part, son taux est unique et, d’autre part, si elle n’accorde pas d’avantage sélectif à des entreprises placées dans une situation juridique et factuelle comparable (2).
 
@@ -4361,7 +4337,7 @@ chiffre d’affaires ne peut être justifié que par la nature du système fisca
 
 Un dispositif de lissage s’apparentant à un barème progressif eu égard à ses effets, sa mise en place exposerait la TSN à un fort risque juridique, pour ne pas dire plus, au regard des principes rappelés par la Commission européenne dans ses décisions précitées.
 
-● La même objection vaut pour un système tenant compte du niveau de profitabilité des entreprises assujetties pour déterminer le taux. Si le Royaume-Uni, ainsi qu’il ressort de son document soumis à consultation publique (2), paraît envisager une telle option, le risque de contrariété avec le droit primaire de l’Union européenne est tout sauf nul.
+- La même objection vaut pour un système tenant compte du niveau de profitabilité des entreprises assujetties pour déterminer le taux. Si le Royaume-Uni, ainsi qu’il ressort de son document soumis à consultation publique (2), paraît envisager une telle option, le risque de contrariété avec le droit primaire de l’Union européenne est tout sauf nul.
 
 Par ailleurs, un mécanisme reposant sur l’importance des bénéfices (incluant l’éventuel caractère déficitaire de l’entreprise) pourrait conduire à faire tomber le dispositif dans le champ d’application des conventions fiscales même si la taxe est assise sur le chiffre d’affaires, privant d’effectivité l’ensemble de la démarche qui, rappelons-le, a pour mérite d’éviter toute neutralisation par les conventions contre la double imposition des bénéfices.
 
@@ -4388,13 +4364,13 @@ pages 24-26.
 
 En dehors du régime simplifié de l’agriculture, la TVA prévoit un régime normal et un régime simplifié. Ce dernier, prévu à l’article 302 septies A du CGI, s’applique aux redevables dont le chiffre d’affaires n’excède pas 789 000 euros pour les activités de vente et de fourniture de logement ou 238 000 euros pour les autres activités, et dont la TVA annuelle est inférieure à 15 000 euros.
 
-● Dans le cadre du régime normal, et en application du 2 de l’article 287 du CGI, la déclaration et le paiement sont mensuels : la TVA devenue exigible au titre d’un mois N est déclarée et payée le mois N + 1.
+- Dans le cadre du régime normal, et en application du 2 de l’article 287 du CGI, la déclaration et le paiement sont mensuels : la TVA devenue exigible au titre d’un mois N est déclarée et payée le mois N + 1.
 
 Les redevables dont la TVA annuelle est inférieure à 4 000 euros peuvent cependant déclarer la taxe par trimestre.
 
 Les dates limites sont précisées à l’article 39 de l’annexe IV du CGI. Elles sont fixées entre le 15 et le 24 du mois suivant, selon la forme de la société, le département de résidence et le patronyme de l’exploitant individuel ou le numéro d’identification de l’entreprise.
 
-● Dans le cadre du régime simplifié, et en application du 3 de l’article 287, la TVA est déclarée annuellement :
+- Dans le cadre du régime simplifié, et en application du 3 de l’article 287, la TVA est déclarée annuellement :
 
 - si l’exercice correspond à l’année civile, au plus tard le deuxième jour ouvré qui suit le 1er mai (article 242 sexies de l’annexe II du CGI) ;
 
@@ -4408,16 +4384,16 @@ Le paiement, quant à lui, fait l’objet de deux acomptes versés au cours de l
 
 - si le redevable de la TSN relève du régime normal de TVA, la déclaration de la TSN due au titre d’une année N est déposée en avril N + 1, en même temps que la déclaration de la TVA due au titre du mois de mars N +1 pour les déclarations mensuelles, ou que la déclaration de la TVA due au titre du premier semestre N + 1 pour les déclarations trimestrielles (1° du I de l’article 300) ;
 
-# – si le redevable de la TSN relève du régime simplifié de TVA, la déclaration de la TSN due au titre d’une année N est déposée en même temps que la déclaration de TVA due au titre de l’exercice durant lequel la TSN est devenue exigible (2° du I), c’est-à-dire :
+- si le redevable de la TSN relève du régime simplifié de TVA, la déclaration de la TSN due au titre d’une année N est déposée en même temps que la déclaration de TVA due au titre de l’exercice durant lequel la TSN est devenue exigible (2° du I), c’est-à-dire :
 
 <!-- p. 157 -->
 <!-- entete-page: — 157 — -->
 
-# • le deuxième jour ouvré qui suit le 1er mai N + 1 ;
+- le deuxième jour ouvré qui suit le 1er mai N + 1 ;
 
-# • ou, si l’exercice ne coïncide pas avec l’année civile, dans les trois mois suivant sa clôture ;
+- ou, si l’exercice ne coïncide pas avec l’année civile, dans les trois mois suivant sa clôture ;
 
-# – si le redevable de la TSN ne relève pas de ces régimes – pas d’établissement en France et pas redevable de la TVA –, la déclaration de la TSN due au titre d’une année N est déposée au plus tard le 25 avril N + 1 (3° du I).
+- si le redevable de la TSN ne relève pas de ces régimes – pas d’établissement en France et pas redevable de la TVA –, la déclaration de la TSN due au titre d’une année N est déposée au plus tard le 25 avril N + 1 (3° du I).
 
 b.  L’obligation d’accréditation d’un représentant pour certains redevables étrangers
 
@@ -4440,27 +4416,27 @@ L’obligation de désigner un représentant concerne l’ensemble des redevable
 <!-- p. 158 -->
 <!-- entete-page: — 158 — -->
 
-# ● S’il relève du régime simplifié de TVA, le paiement intervient en une fois, lors de la liquidation de la TSN (en mai N + 1 ou, si l’exercice ne coïncide pas avec l’année civile, dans les trois mois suivant sa clôture), en application de l’article 1692 du CGI auquel renvoie l’article 300 et aux termes duquel les taxes sur le chiffre d’affaires sont acquittées au moment du dépôt de la déclaration.
+- S’il relève du régime simplifié de TVA, le paiement intervient en une fois, lors de la liquidation de la TSN (en mai N + 1 ou, si l’exercice ne coïncide pas avec l’année civile, dans les trois mois suivant sa clôture), en application de l’article 1692 du CGI auquel renvoie l’article 300 et aux termes duquel les taxes sur le chiffre d’affaires sont acquittées au moment du dépôt de la déclaration.
 
 # Il y a ici une différence avec le régime simplifié de TVA, pour le paiement de laquelle deux acomptes sont prévus.
 
-# ● Pour les autres redevables, les modalités de paiement sont définies par deux nouveaux articles 1693 quater et 1693 quater B du CGI réunis dans un II quater de la section II du chapitre Ier du livre II du CGI.
+- Pour les autres redevables, les modalités de paiement sont définies par deux nouveaux articles 1693 quater et 1693 quater B du CGI réunis dans un II quater de la section II du chapitre Ier du livre II du CGI.
 
 # En application du I de l’article 1693 quater, le paiement de la TSN due au titre d’une année N fait l’objet de deux acomptes, chacun « au moins » égal à 50 % de la TSN due au titre de l’année N – 1, et versés l’année N :
 
-# – le premier acompte est versé lors de la déclaration de la TSN due au titre de l’année N – 1, donc en avril N ;
+- le premier acompte est versé lors de la déclaration de la TSN due au titre de l’année N – 1, donc en avril N ;
 
-# – le second acompte est versé en octobre N :
+- le second acompte est versé en octobre N :
 
-# • si le redevable relève du régime normal de TVA et déclare celle-ci mensuellement, le second acompte est versé lors du dépôt de la déclaration de la TVA due au titre du mois de septembre ;
+- si le redevable relève du régime normal de TVA et déclare celle-ci mensuellement, le second acompte est versé lors du dépôt de la déclaration de la TVA due au titre du mois de septembre ;
 
-# • s’il relève du régime normal de TVA et déclare celle-ci trimestriellement, cet acompte est versé lors du dépôt de la déclaration de la TVA due au titre du troisième semestre ;
+- s’il relève du régime normal de TVA et déclare celle-ci trimestriellement, cet acompte est versé lors du dépôt de la déclaration de la TVA due au titre du troisième semestre ;
 
-# • s’il ne relève pas du régime normal, le second acompte est versé au plus tard le 25 octobre.
+- s’il ne relève pas du régime normal, le second acompte est versé au plus tard le 25 octobre.
 
 Le paiement des acomptes supposant d’avoir déjà acquitté la TSN l’année précédente, aucun acompte n’est dû au titre de la première année d’assujettissement à la taxe (sauf en 2019, cf. infra e). Il s’agit ici d’un dispositif comparable à celui prévu en matière d’IS, dans lequel les nouvelles entreprises sont dispensées du versement d’acomptes pour le premier exercice.
 
-# ● Le tableau suivant dresse la synthèse des échéances déclaratives et de paiement en fonction de la situation des redevables de la TSN au regard de la TVA.
+- Le tableau suivant dresse la synthèse des échéances déclaratives et de paiement en fonction de la situation des redevables de la TSN au regard de la TVA.
 
 <!-- p. 159 -->
 <!-- entete-page: — 159 — -->
@@ -4477,7 +4453,7 @@ SYNTHÈSE DU CALENDRIER DE DÉCLARATION ET DE PAIEMENT DE LA TSN
 | ›››› | Solde | Avril N+1 | Avril N+1 | 2e jour ouvré suivant le 1er mai N+1 | Dans les trois mois suivant la clôture de l’exercice | 25 avril N+1 |
 <!-- /tableau -->
 
-● Malgré l’apparente complexité du régime de déclaration et de paiement de la TSN, lié au régime de TVA dont le redevable relève, il est probable que les échéances qui seront effectivement appliquées par les redevables de la TSN sont celles figurant dans les deuxième et dernières colonnes du tableau précédent, qui concernent respectivement les redevables relevant du régime normal de TVA et déclarant celle-ci chaque mois et ceux ne relevant ni du régime normal, ni du régime simplifié.
+- Malgré l’apparente complexité du régime de déclaration et de paiement de la TSN, lié au régime de TVA dont le redevable relève, il est probable que les échéances qui seront effectivement appliquées par les redevables de la TSN sont celles figurant dans les deuxième et dernières colonnes du tableau précédent, qui concernent respectivement les redevables relevant du régime normal de TVA et déclarant celle-ci chaque mois et ceux ne relevant ni du régime normal, ni du régime simplifié.
 
 En effet, il est rappelé que la déclaration trimestrielle concerne les assujettis à la TVA dont la TVA exigible annuellement est inférieure à 4 000 euros, tandis que le régime simplifié de TVA suppose que le chiffre d’affaires ne dépasse pas, selon l’activité, 789 000 euros ou 238 000 euros, et que la TVA annuelle soit inférieure à 15 000 euros. Compte tenu des seuils de chiffre d’affaires retenus pour apprécier l’assujettissement à la TSN, les hypothèses dans lesquelles une entreprise assujettie à cette nouvelle taxe puisse relever du régime simplifié de TVA ou de la déclaration trimestrielle de celle-ci paraissent réduites, sinon inexistantes.
 
@@ -4498,7 +4474,7 @@ Source : commission des finances.
 <!-- p. 160 -->
 <!-- entete-page: — 160 — -->
 
-# ● Le III de l’article 1693 quater du CGI précise les modalités de régularisation de la TSN. Lorsque celle-ci est déclarée (en avril N + 1), le solde que le redevable, le cas échéant, doit acquitter, est versé.
+- Le III de l’article 1693 quater du CGI précise les modalités de régularisation de la TSN. Lorsque celle-ci est déclarée (en avril N + 1), le solde que le redevable, le cas échéant, doit acquitter, est versé.
 
 # Si, à l’inverse, les acomptes versés en N ont été supérieurs au montant final de la taxe, le montant à restituer est imputé sur le premier acompte de la TSN due au titre de l’année N + 1 et payé en avril N + 1.
 
@@ -4506,7 +4482,7 @@ Source : commission des finances.
 
 # Si le montant cumulé des acomptes est insuffisant pour une imputation totale du montant à restituer, le solde est remboursé. Il en va de même en cas d’absence d’acompte, s’il s’agit de la première année de paiement de la TSN.
 
-# ● L’exemple suivant illustre le paiement de la TSN due au titre d’une année N pour trois entreprises X, Y et Z ne relevant pas du régime simplifié de TVA.
+- L’exemple suivant illustre le paiement de la TSN due au titre d’une année N pour trois entreprises X, Y et Z ne relevant pas du régime simplifié de TVA.
 
 <!-- tableau id=p160-t313 pages=160 unite="(en millions d’euros)" -->
 ILLUSTRATION DU PAIEMENT DE LA TSN DUE AU TITRE D’UNE ANNÉE N
@@ -4524,11 +4500,11 @@ Source : commission des finances.
 
 # Les redevables auront la possibilité de moduler le montant des acomptes :
 
-# – une modulation à la hausse, très libre ;
+- une modulation à la hausse, très libre ;
 
-# – une modulation à la baisse, plus encadrée.
+- une modulation à la baisse, plus encadrée.
 
-# • La modulation à la hausse
+# La modulation à la hausse
 
 Le principe de la modulation à la hausse ne ressort pas de dispositions offrant expressément aux redevables une telle faculté. Il résulte du dispositif de droit commun prévu pour le paiement des acomptes, le I du nouvel article 1693 quater A du CGI précisant que le montant de chaque acompte est au moins égal à la moitié de la TSN de l’année précédente.
 
@@ -4539,13 +4515,13 @@ Le principe de la modulation à la hausse ne ressort pas de dispositions offrant
 
 # Pour poursuivre l’exemple précédent relatif au paiement de la TSN, l’entreprise X pourrait décider de verser, sans que ces hypothèses soient limitatives :
 
-# – deux acomptes de 40 chacun, pour un solde de 20 (aucune modulation) ;
+- deux acomptes de 40 chacun, pour un solde de 20 (aucune modulation) ;
 
-# – deux acomptes de 45 chacun, pour un solde de 10 ;
+- deux acomptes de 45 chacun, pour un solde de 10 ;
 
-# – ou encore un acompte de 40 et un de 45, pour un solde de 15.
+- ou encore un acompte de 40 et un de 45, pour un solde de 15.
 
-# • La modulation à la baisse : dispense ou réduction des acomptes
+- La modulation à la baisse : dispense ou réduction des acomptes
 
 # La possibilité de moduler à la baisse le montant des acomptes est expressément consacrée au II de l’article 1693 quater A.
 
@@ -4553,15 +4529,15 @@ Ce dispositif n’est pas inédit en matière de taxes sur le chiffre d’affair
 
 # Il peut, en outre, être rapproché d’autres dispositifs voisins existants pour d’autres impositions, tels que :
 
-# – celui prévu à l’article 204 J du CGI dans le cadre du prélèvement à la source de l’impôt sur le revenu ;
+- celui prévu à l’article 204 J du CGI dans le cadre du prélèvement à la source de l’impôt sur le revenu ;
 
 - celui prévu au 4 bis de l’article 1668 du CGI sur le paiement des acomptes d’IS, en application duquel une entreprise peut se dispenser de payer un ou plusieurs acomptes d’IS ou d’en réduire les montants, si elle considère que ceux déjà versés couvrent ou dépassent l’IS qui sera finalement dû.
 
-● Si un redevable de la TSN estime, au regard des revenus qu’il encaisse au cours d’une année N, que les acomptes qu’il doit verser cette année N (et assis sur la TSN due au titre de N – 1) sont trop élevés au regard de la TSN qui sera finalement due au titre de l’année N, il peut décider :
+- Si un redevable de la TSN estime, au regard des revenus qu’il encaisse au cours d’une année N, que les acomptes qu’il doit verser cette année N (et assis sur la TSN due au titre de N – 1) sont trop élevés au regard de la TSN qui sera finalement due au titre de l’année N, il peut décider :
 
-# – de minorer le montant d’un ou des acomptes ;
+- de minorer le montant d’un ou des acomptes ;
 
-# – de surseoir au paiement.
+- de surseoir au paiement.
 
 # Le recours à la souplesse offerte par le dispositif suppose une diminution des revenus d’une année sur l’autre, le fait de surseoir au paiement signifiant d’ailleurs une chute massive des revenus (au moins de l’ordre de 50 %). Compte
 
@@ -4570,13 +4546,13 @@ Ce dispositif n’est pas inédit en matière de taxes sur le chiffre d’affair
 
 tenu de la croissance générale des activités et des recettes des grandes multinationales du numérique, le recours au dispositif de modulation ne devrait pas connaître beaucoup d’occurrences, mais le principe de son existence est opportun.
 
-# ● Pour éviter tout abus et préserver les recettes fiscales, un encadrement est prévu.
+- Pour éviter tout abus et préserver les recettes fiscales, un encadrement est prévu.
 
 # Le recours à la modulation à la baisse est en effet libre, mais si la TSN finalement due excède de plus de 20 % le montant des acomptes effectivement versés, le redevable devra acquitter, en plus du solde de la TSN due :
 
-# – l’intérêt de retard de 0,20 % par mois, prévu à l’article 1727 du CGI ;
+- l’intérêt de retard de 0,20 % par mois, prévu à l’article 1727 du CGI ;
 
-# – la majoration de 5 % pour retard dans le paiement de certains impôts, prévue à l’article 1731 du CGI.
+- la majoration de 5 % pour retard dans le paiement de certains impôts, prévue à l’article 1731 du CGI.
 
 # L’écart de 20 % correspond à ce qui existe déjà pour les dispositifs de modulation de taxes sur le chiffre d’affaires, ainsi qu’il ressort des articles 1693 quinquies et 1693 sexies précédemment mentionnés.
 
@@ -4601,7 +4577,7 @@ Un régime optionnel de consolidation du paiement de la TSN est prévu au nouvel
 
 L’option pour le régime optionnel prévu pour la TSN exclut – logiquement – l’application du dispositif prévu à l’article 1693 ter. Ce dernier reste en revanche ouvert dans son principe, s’agissant de la TSN : les redevables ont le choix entre les deux.
 
-# ● Aux termes du I de l’article 1693 quater B du CGI, un redevable de la TSN ne relevant pas du régime simplifié de TVA peut s’ériger seul déclarant et payeur de la TSN due par l’ensemble des redevables de son groupe.
+- Aux termes du I de l’article 1693 quater B du CGI, un redevable de la TSN ne relevant pas du régime simplifié de TVA peut s’ériger seul déclarant et payeur de la TSN due par l’ensemble des redevables de son groupe.
 
 À la différence du régime prévu à article 1693 ter, seule la tête de groupe ne doit pas relever du régime simplifié, la situation des autres membres étant indifférente. Cela se justifie par le fait que le dispositif proposé concerne à la fois la déclaration et le paiement, alors que le dispositif actuel ne porte que sur le paiement, et en raison de la présence potentielle dans le groupe de redevables non assujettis à la TVA. Dès lors, la consolidation est pertinente pour tout le monde, ne serait-ce que pour faciliter les obligations déclaratives.
 
@@ -4613,9 +4589,9 @@ En conséquence, une demande faite en année N concernera les paiements et rembo
 
 En application du IV de cet article 1693 quater B, chaque membre du groupe est solidairement responsable du paiement de la TSN et des éventuels intérêts de retard et pénalités dus par les autres membres, dans la limite de ce qu’il aurait dû en l’absence d’option pour le régime.
 
-● Le régime optionnel de consolidation suppose l’accord de tous les redevables appartenant au groupe. Un redevable faisant son entrée dans le groupe peut s’opposer à la consolidation, mais cela entraîne automatiquement renonciation au régime.
+- Le régime optionnel de consolidation suppose l’accord de tous les redevables appartenant au groupe. Un redevable faisant son entrée dans le groupe peut s’opposer à la consolidation, mais cela entraîne automatiquement renonciation au régime.
 
-● L’apparente rigidité de ce principe de « tout ou rien » et la brutalité potentielle du terme du mécanisme de consolidation en cas de refus d’un seul membre du groupe peuvent paraître excessives, mais elles sont en réalité adaptées à la TSN.
+- L’apparente rigidité de ce principe de « tout ou rien » et la brutalité potentielle du terme du mécanisme de consolidation en cas de refus d’un seul membre du groupe peuvent paraître excessives, mais elles sont en réalité adaptées à la TSN.
 
 <!-- p. 164 -->
 <!-- entete-page: — 164 — -->
@@ -4630,11 +4606,11 @@ Enfin, il est rappelé que la consolidation qui existe pour la TVA peut s’appl
 
 # Les III et IV du présent article prévoient des modalités particulières de paiement de la TSN pour l’année 2019.
 
-● Il est rappelé que les acomptes de la TSN due au titre d’une année N que verse un redevable en N sont assis sur la TSN due au titre de l’année précédente N – 1. Dans ces conditions, et en l’absence de mesures spécifiques, aucun versement n’aurait pu intervenir en 2019, première année au titre de laquelle la TSN sera due, faute d’assiette pour les acomptes. Une telle situation aurait eu les conséquences suivantes :
+- Il est rappelé que les acomptes de la TSN due au titre d’une année N que verse un redevable en N sont assis sur la TSN due au titre de l’année précédente N – 1. Dans ces conditions, et en l’absence de mesures spécifiques, aucun versement n’aurait pu intervenir en 2019, première année au titre de laquelle la TSN sera due, faute d’assiette pour les acomptes. Une telle situation aurait eu les conséquences suivantes :
 
-# – une absence de recettes fiscales au titre de la TSN en 2019 ;
+- une absence de recettes fiscales au titre de la TSN en 2019 ;
 
-# – une lourde concentration pour les redevables en avril 2020, chargés d’acquitter la totalité de la TSN 2019 et le premier acompte de la TSN 2020.
+- une lourde concentration pour les redevables en avril 2020, chargés d’acquitter la totalité de la TSN 2019 et le premier acompte de la TSN 2020.
 
 Pour éviter cette configuration préjudiciable, le III du présent article précise que la TSN 2019 fera l’objet d’un acompte dont le versement interviendra en octobre 2019 (par renvoi aux conditions de paiement de droit commun prévues pour le second acompte).
 
@@ -4658,7 +4634,7 @@ N.B. : le chiffre d’affaires présenté est le chiffre d’affaires tiré des 
 
 Le dispositif ad hoc prévu pour 2019 permet aux entreprises A et B d’anticiper dès 2019 le paiement de l’essentiel de la TSN due au titre de cette année, le solde acquitté en 2020 correspondant à la différence entre le montant réellement dû et l’acompte versé.
 
-# ● Le IV du présent article prévoit également des modalités particulières pour 2019 s’agissant du régime optionnel de consolidation.
+- Le IV du présent article prévoit également des modalités particulières pour 2019 s’agissant du régime optionnel de consolidation.
 
 Ce dernier, en principe et en vertu du II de l’article 1693 quater B du CGI, prend effet lors du dépôt de la déclaration de TSN faite l’année suivant l’exercice de l’option. En suivant ces modalités, seul le paiement du solde de la TSN 2019 aurait pu bénéficier du régime de consolidation, à supposer qu’une option soit exercée en 2019.
 
@@ -4666,7 +4642,7 @@ Ce dernier, en principe et en vertu du II de l’article 1693 quater B du CGI, p
 
 # f. Une imposition des revenus 2019 qui ne paraît pas présenter de difficulté juridique ou pratique
 
-● La TSN concernera les revenus perçus sur l’intégralité de l’année 2019, alors que son adoption ne devrait intervenir qu’au cours de cette année. Cette circonstance n’a pour autant pas pour effet de rendre la taxe juridiquement rétroactive et de l’exposer à un risque constitutionnel.
+- La TSN concernera les revenus perçus sur l’intégralité de l’année 2019, alors que son adoption ne devrait intervenir qu’au cours de cette année. Cette circonstance n’a pour autant pas pour effet de rendre la taxe juridiquement rétroactive et de l’exposer à un risque constitutionnel.
 
 En effet, le fait générateur de la TSN est l’achèvement de l’année civile durant laquelle des revenus en contrepartie de la fourniture de services numériques ont été perçus, ainsi qu’en dispose le premier alinéa du nouvel article 299 ter du CGI. Dès lors, sous réserve de la promulgation de la loi qui résulterait de l’adoption du présent projet dans le courant de l’année 2019, le fait générateur sera postérieur à l’entrée en vigueur du dispositif, nonobstant le fait qu’une partie de l’assiette aura été perçue antérieurement à celle-ci.
 
@@ -4679,7 +4655,7 @@ L’adoption en cours d’année d’un dispositif fiscal assis sur des élémen
 
 En tout état de cause, une atteinte au principe de confiance légitime ne saurait être soulevée dans la mesure où l’annonce gouvernementale de la création de la TSN française applicable sur l’ensemble des revenus perçus en 2019 a été faite par le ministre de l’économie et des finances dès le 6 décembre 2018.
 
-# ● Certaines inquiétudes ont pu naître au regard des conséquences pratiques en matière de données à collecter qu’aurait l’application de la TSN à une période antérieure à l’entrée en vigueur du texte.
+- Certaines inquiétudes ont pu naître au regard des conséquences pratiques en matière de données à collecter qu’aurait l’application de la TSN à une période antérieure à l’entrée en vigueur du texte.
 
 # Cependant, de nombreux acteurs ont confirmé au Rapporteur général que les données utiles pour l’établissement de la taxe sont déjà à la disposition des redevables.
 
@@ -4691,7 +4667,7 @@ En tout état de cause, une atteinte au principe de confiance légitime ne saura
 
 # Le dispositif proposé impose aux redevables de la TSN plusieurs productions documentaires :
 
-# – une obligation de conservation des informations pertinentes relatives aux sommes encaissées (III de l’article 300 du CGI) ;
+- une obligation de conservation des informations pertinentes relatives aux sommes encaissées (III de l’article 300 du CGI) ;
 
 - une obligation de justification auprès de l’administration de tout élément retenu par le redevable pour calculer la TSN due, et dont la méconnaissance est sanctionnée (nouveaux articles L. 16 C et L. 70 A du livre des procédures fiscales – LPF).
 
@@ -4704,15 +4680,15 @@ En tout état de cause, une atteinte au principe de confiance légitime ne saura
 
 Le III de l’article 300 du CGI impose aux redevables de la TSN la conservation de toutes les informations relatives aux montants perçus chaque mois en contrepartie des services numériques fournis, afin de les transmettre à l’administration sur demande de cette dernière.
 
-# ● Ces informations portent sur les sommes encaissées en contrepartie de chacun des services taxables, mentionnés au II de l’article 299, en précisant :
+- Ces informations portent sur les sommes encaissées en contrepartie de chacun des services taxables, mentionnés au II de l’article 299, en précisant :
 
-# – les montants correspondant à un service fourni en France au sens des II et III de l’article 299 bis ;
+- les montants correspondant à un service fourni en France au sens des II et III de l’article 299 bis ;
 
-# – les montants correspondant aux services exclus en application de l’article 299 quater (produits soumis à accises) ;
+- les montants correspondant aux services exclus en application de l’article 299 quater (produits soumis à accises) ;
 
-# – les données permettant de calculer le coefficient représentatif de la proportion d’utilisateurs français défini au IV de l’article 299 bis.
+- les données permettant de calculer le coefficient représentatif de la proportion d’utilisateurs français défini au IV de l’article 299 bis.
 
-● L’ensemble des informations ainsi réunies doit être conservé pendant toute la période durant laquelle le droit de reprise de l’administration peut s’exercer, c’est-à-dire, aux termes de l’article L. 176 du LPF, pendant les trois années qui suivent celle durant laquelle la TSN est devenue exigible.
+- L’ensemble des informations ainsi réunies doit être conservé pendant toute la période durant laquelle le droit de reprise de l’administration peut s’exercer, c’est-à-dire, aux termes de l’article L. 176 du LPF, pendant les trois années qui suivent celle durant laquelle la TSN est devenue exigible.
 
 # Ainsi, les informations relatives à la TSN due au titre d’une année N – et qui devient exigible à l’achèvement de cette année N – devront être conservées jusqu’au terme de l’année N + 3.
 
@@ -4720,7 +4696,7 @@ Le III de l’article 300 du CGI impose aux redevables de la TSN la conservation
 
 # Parallèlement à leur obligation de conservation documentaire, les redevables de la TSN peuvent être amenés à justifier les éléments qu’ils ont retenu pour calculer la TSN due.
 
-● Cette justification, prévue à un article L. 16 C rétabli du LPF inséré dans le chapitre du LPF sur le droit de contrôle de l’administration par le 1° du II du présent article, n’intervient que si l’administration en fait la demande et, dans une telle hypothèse, ne porte que sur les points expressément spécifiés par l’administration.
+- Cette justification, prévue à un article L. 16 C rétabli du LPF inséré dans le chapitre du LPF sur le droit de contrôle de l’administration par le 1° du II du présent article, n’intervient que si l’administration en fait la demande et, dans une telle hypothèse, ne porte que sur les points expressément spécifiés par l’administration.
 
 Si les éléments fournis par le redevable de la TSN sont jugés insuffisants par l’administration, celle-ci adresse une mise en demeure de produire dans un délai de trente jours les compléments nécessaires, que l’administration doit indiquer dans la mise en demeure.
 
@@ -4731,26 +4707,26 @@ Si les éléments fournis par le redevable de la TSN sont jugés insuffisants pa
 
 L’absence de mise en demeure préalable à la taxation d’office en cas d’absence totale de réponse est régulière, une telle mise en demeure n’étant pas requise en matière de taxes sur le chiffre d’affaires, ainsi qu’il ressort des dispositions combinées des articles L. 66 à L. 68 du LPF.
 
-# ● La taxation d’office constitue un régime suffisamment dissuasif, avec les pénalités qui l’accompagnent, pour être efficace sans nécessiter d’autres sanctions telles qu’une pénalité financière.
+- La taxation d’office constitue un régime suffisamment dissuasif, avec les pénalités qui l’accompagnent, pour être efficace sans nécessiter d’autres sanctions telles qu’une pénalité financière.
 
 En effet, il est rappelé que la procédure de taxation d’office permet à l’administration d’établir elle-même l’assiette imposable au regard des éléments dont elle dispose, dès lors que le chiffre finalement retenu correspond à une « approximation suffisante » (1).
 
 Par ailleurs, en plus de l’établissement de la base selon ces modalités, la taxation d’office prévoit l’application de l’intérêt de retard de 0,20 % par mois prévu à l’article 1727 du CGI et des majorations prévues à l’article 1728 du même code en cas de défaut ou retard dans la souscription d’une déclaration ou la présentation d’un acte sur lequel sont indiqués des éléments à retenir pour l’établissement de l’assiette d’un impôt (2).
 
-● Le fait pour l’administration de solliciter les justifications souhaitées n’est pas constitutif du début d’une procédure de vérification de comptabilité ou d’examen de comptabilité du redevable, comme le précise expressément et opportunément le deuxième alinéa de l’article L. 16 C du LPF.
+- Le fait pour l’administration de solliciter les justifications souhaitées n’est pas constitutif du début d’une procédure de vérification de comptabilité ou d’examen de comptabilité du redevable, comme le précise expressément et opportunément le deuxième alinéa de l’article L. 16 C du LPF.
 
 Pour mémoire, la vérification de comptabilité, prévue à l’article L. 13 du LPF, est un ensemble d’opérations de contrôle sur place destinées à examiner la comptabilité d’une entreprise et de la confronter à certaines données extracomptables, tandis que l’examen de comptabilité prévu aux articles L. 13 G et L. 47 AA du LPF permet la réalisation d’un contrôle sans déplacement dans les locaux de l’entreprise.
 
 # Comme pour toute opération de contrôle, la vérification et l’examen de comptabilité sont assorties de plusieurs garanties, telles que :
 
-# – l’information du contribuable par l’envoi d’un avis de vérification ou d’examen assorti de la charte des droits et obligations du contribuable vérifié et l’assistance du contribuable par un conseil ;
+- l’information du contribuable par l’envoi d’un avis de vérification ou d’examen assorti de la charte des droits et obligations du contribuable vérifié et l’assistance du contribuable par un conseil ;
 
 - la limitation de la durée de la vérification ou de l’examen, en principe à trois mois pour la vérification de comptabilité (article L. 52 du LPF) et à six mois pour l’examen de comptabilité (4 de l’article L. 47 AA du LPF) ; (1) Bulletin officiel des finances publiques, BOI-CF-IOR-50-20, § 220. (2) Id., § 290-310.
 
 <!-- p. 169 -->
 <!-- entete-page: — 169 — -->
 
-# – l’impossibilité pour l’administration de renouveler une vérification ou un examen de comptabilité sur la même période et ayant le même objet que les opérations déjà effectuées (article L. 51 du LPF).
+- l’impossibilité pour l’administration de renouveler une vérification ou un examen de comptabilité sur la même période et ayant le même objet que les opérations déjà effectuées (article L. 51 du LPF).
 
 La précision apportée par le dispositif sur la nature de la demande de justification est donc bienvenue en ce qu’elle écarte tout risque de limitation excessive des possibilités de contrôle, tout en préservant les garanties des contribuables dans l’hypothèse où un tel contrôle interviendrait.
 
@@ -4793,7 +4769,7 @@ D’une manière générale, les échanges de renseignements entre administratio
 
 # a. La déductibilité de l’assiette imposable à l’IS en vertu du droit commun
 
-# ● La TSN sera déductible de l’assiette de l’IS, même en l’absence de précision expresse dans le dispositif et sans qu’il soit besoin pour cela de faire évoluer ce dernier : ce principe – que prévoyait également la proposition de directive européenne – n’est que la traduction du droit commun.
+- La TSN sera déductible de l’assiette de l’IS, même en l’absence de précision expresse dans le dispositif et sans qu’il soit besoin pour cela de faire évoluer ce dernier : ce principe – que prévoyait également la proposition de directive européenne – n’est que la traduction du droit commun.
 
 # En effet, le 4° du 1 de l’article 39 du CGI inclut, parmi les charges déductibles du résultat, les impôts à la charge de l’entreprise, dès lors que cette déductibilité n’est pas expressément interdite par une disposition législative (à titre d’exemple, figurent parmi les impôts dont la déduction est exclue l’IS, l’impôt sur le revenu ou encore certaines contributions assises sur l’IS).
 
@@ -4824,23 +4800,23 @@ Une fois le taux normal de l’IS fixé à 25 %, pour les exercices ouverts à c
 
 (1) Par hypothèse, les modifications prévues à l’article 2 du présent projet de loi s’appliquent à l’exemple.
 
-# ● Les modalités d’imputation de la TSN sur l’assiette imposable à l’IS obéiront elles aussi au droit commun applicable en la matière.
+- Les modalités d’imputation de la TSN sur l’assiette imposable à l’IS obéiront elles aussi au droit commun applicable en la matière.
 
 # En conséquence, la TSN sera déductible du résultat de l’exercice au cours duquel intervient la mise en recouvrement de la TSN, c’est-à-dire de l’exercice pendant lequel la TSN sera déclarée et le solde réglé.
 
 ## Illustrations des modalités d’imputation de la TSN sur l’assiette de l’IS
 
-● L’exercice fiscal d’une entreprise A coïncide avec l’année civile.
+- L’exercice fiscal d’une entreprise A coïncide avec l’année civile.
 
 La TSN due au titre d’une année N fait l’objet de deux acomptes en avril et octobre N. Elle est déclarée en avril N + 1, et le solde est réglé à ce moment.
 
 La TSN sera donc déductible du résultat de l’exercice N + 1, dont le solde sera réglé début mai N + 2.
 
-● L’entreprise B ouvre son exercice le 1er juillet N et le clôt le 30 juin N + 1.
+- L’entreprise B ouvre son exercice le 1er juillet N et le clôt le 30 juin N + 1.
 
 La mise en recouvrement de la TSN due au titre de l’année N interviendra en avril N + 1, soit pendant l’exercice entre N et N + 1. La TSN sera déductible du résultat de cet exercice, dont le solde sera réglé au plus tard le 15 octobre N + 1.
 
-● Si seul l’IS a été évoqué dans les développements qui précèdent, dans les débats sur le projet de loi et dans certains des documents l’accompagnant, la déductibilité de la TSN concernera naturellement aussi la catégorie des bénéfices industriels et commerciaux (BIC) relevant de l’impôt sur le revenu. Les règles sont en effet communes : l’article 39 du CGI porte sur les BIC et est applicable à l’IS en vertu du I de l’article 209 du CGI.
+- Si seul l’IS a été évoqué dans les développements qui précèdent, dans les débats sur le projet de loi et dans certains des documents l’accompagnant, la déductibilité de la TSN concernera naturellement aussi la catégorie des bénéfices industriels et commerciaux (BIC) relevant de l’impôt sur le revenu. Les règles sont en effet communes : l’article 39 du CGI porte sur les BIC et est applicable à l’IS en vertu du I de l’article 209 du CGI.
 
 <!-- p. 172 -->
 <!-- entete-page: — 172 — -->
@@ -4851,7 +4827,7 @@ La mise en recouvrement de la TSN due au titre de l’année N interviendra en a
 
 Ce point avait déjà été soulevé par la commission des finances du Sénat dans son rapport sur la proposition de résolution européenne relative au paquet sur la fiscalité numérique de la Commission européenne du 21 mars 2018 (1) et par la mission d’information de la commission des finances de l’Assemblée nationale relative à l’évasion fiscale internationale des entreprises (2).
 
-● L’idée d’une imputation de la TSN non sur le résultat imposable à l’IS, mais directement sur ce dernier, avait alors été avancée. Cette piste concernait toutefois la TSN européenne, et ne pourrait trouver de traduction juridique opérationnelle dans le dispositif français ici proposé : les conventions fiscales liant la France y feraient obstacle. Telle était d’ailleurs la conclusion des développements consacrés à ce sujet par la commission des finances du Sénat (3).
+- L’idée d’une imputation de la TSN non sur le résultat imposable à l’IS, mais directement sur ce dernier, avait alors été avancée. Cette piste concernait toutefois la TSN européenne, et ne pourrait trouver de traduction juridique opérationnelle dans le dispositif français ici proposé : les conventions fiscales liant la France y feraient obstacle. Telle était d’ailleurs la conclusion des développements consacrés à ce sujet par la commission des finances du Sénat (3).
 
 # En effet, et comme le souligne l’OCDE, « un impôt qui n’entre pas dans le champ d’une convention fiscale ne devrait pas pouvoir être imputé sur l’impôt prélevé » couvert par la convention, tel que l’IS (4).
 
@@ -4859,7 +4835,7 @@ Ce point avait déjà été soulevé par la commission des finances du Sénat da
 
 Dans ces conditions, prévoir l’imputation – et donc la déduction – de la TSN sur l’IS, et non sur l’assiette de ce dernier, serait contraire aux conventions fiscales et dès lors sans effet. Si une telle démarche avait été suggérée s’agissant de la proposition européenne, c’est en raison de la primauté des directives européennes sur les stipulations conventionnelles.
 
-● Des mécanismes équivalents à une imputation directe comme un aménagement du taux en fonction de la profitabilité ou une déductibilité de l’assiette triplée si l’IS est payé, s’exposeraient aux mêmes obstacles juridiques. En effet, cela reviendrait à lier la TSN aux bénéfices, et donc à l’IS sur lesquels cet impôt est assis.
+- Des mécanismes équivalents à une imputation directe comme un aménagement du taux en fonction de la profitabilité ou une déductibilité de l’assiette triplée si l’IS est payé, s’exposeraient aux mêmes obstacles juridiques. En effet, cela reviendrait à lier la TSN aux bénéfices, et donc à l’IS sur lesquels cet impôt est assis.
 
 (1) Albéric de Montgolfier, rapport précité, pages 30-35. (2) Bénédicte Peyrol, rapport précité, pages 201-202. La question de la limitation de la double imposition des redevables de la TSN faisait par ailleurs l’objet de la recommandation n° 25 de la mission, reprise dans la première proposition de cette dernière. (3) Albéric de Montgolfier, rapport précité, pages 32-34. (4) OCDE (2018), Les défis fiscaux soulevés par la numérisation de l’économie – Rapport intérimaire 2018,
 
@@ -4893,7 +4869,7 @@ Le 4° du I du présent article prévoit que le montant de TSN dû au titre des 
 
 ## A. UN PRODUIT ANNUEL DE PLUSIEURS CENTAINES DE MILLIONS D’EUROS BÉNÉFICIANT D’UNE IMPORTANTE DYNAMIQUE DE L’ASSIETTE
 
-# ● D’après les éléments figurant dans l’étude d’impact du présent projet de loi, le taux de 3 % devrait permettre de dégager un rendement de 400 millions d’euros en 2019, première année d’application de la taxe.
+- D’après les éléments figurant dans l’étude d’impact du présent projet de loi, le taux de 3 % devrait permettre de dégager un rendement de 400 millions d’euros en 2019, première année d’application de la taxe.
 
 # Ce rendement connaîtrait ensuite une importante croissance compte tenu de la dynamique élevée de l’assiette de la TSN, qui bénéficie de la forte croissance des grandes entreprises du numérique.
 
@@ -4911,7 +4887,7 @@ Le 4° du I du présent article prévoit que le montant de TSN dû au titre des 
 
 Source : étude d’impact du projet de loi.
 
-● Entre 2019 et 2022, la croissance du produit de la TSN serait ainsi de 62,5 % tandis que la croissance moyenne d’une année sur l’autre, sur la même période, s’établirait à 17,6 %. À ce rythme, le produit de la taxe dépasserait le milliard d’euros dès 2025, dans l’hypothèse où la TSN ne serait pas supprimée avant en raison de la mise en œuvre d’une solution internationale aux défis posés par la fiscalité numérique.
+- Entre 2019 et 2022, la croissance du produit de la TSN serait ainsi de 62,5 % tandis que la croissance moyenne d’une année sur l’autre, sur la même période, s’établirait à 17,6 %. À ce rythme, le produit de la taxe dépasserait le milliard d’euros dès 2025, dans l’hypothèse où la TSN ne serait pas supprimée avant en raison de la mise en œuvre d’une solution internationale aux défis posés par la fiscalité numérique.
 
 # Le graphique ci-après illustre cette trajectoire théorique.
 
@@ -4948,7 +4924,7 @@ JUSQU’EN 2025 (en millions d’euros)
 
 # Ces données attestent de la dynamique particulièrement forte de l’assiette de la TSN et donc du niveau de croissance des revenus des grandes multinationales du numérique.
 
-# ● Le fait que la chronique budgétaire fournie dans l’étude d’impact n’aille pas au-delà de 2022 n’est pas étonnant.
+- Le fait que la chronique budgétaire fournie dans l’étude d’impact n’aille pas au-delà de 2022 n’est pas étonnant.
 
 # D’une part, les évaluations préalables des articles des projets de loi de finances ne présentent, elles aussi, que des chroniques limitées à quelques années.
 
@@ -5033,7 +5009,7 @@ PAR QUARTILE DE REDEVABLES
 
 Les thèmes relatifs à la possible imposition à la TSN d’entreprises acquittant déjà l’IS et, le cas échéant, d’autres impôts, et plus généralement d’entreprises ne se livrant pas à des pratiques d’évasion fiscale, ont été abordés à la fin de l’exposé général du présent rapport (1). Les développements qui suivent en constituent une synthèse.
 
-● Si l’imposition à travers la TSN d’entreprises françaises qui acquittent normalement leur IS peut apparaître regrettable à certains, il s’agit d’un élément incontournable au regard des règles juridiques applicables, qu’il s’agisse des normes constitutionnelles, du droit européen primaire ou des règles sur le commerce international (2).
+- Si l’imposition à travers la TSN d’entreprises françaises qui acquittent normalement leur IS peut apparaître regrettable à certains, il s’agit d’un élément incontournable au regard des règles juridiques applicables, qu’il s’agisse des normes constitutionnelles, du droit européen primaire ou des règles sur le commerce international (2).
 
 (1) Cf. infra, Exposé général, E. (2) Cf. infra, Exposé général, E, 1 et 2.
 
@@ -5044,15 +5020,15 @@ Les thèmes relatifs à la possible imposition à la TSN d’entreprises acquitt
 
 # Le dispositif constitue donc un équilibre entre l’exigence de ne pas introduire de discrimination et la volonté de ne pas pénaliser l’écosystème français numérique.
 
-● Il sera au demeurant rappelé que, si la TSN a pour objectif une meilleure imposition des multinationales du numérique, ce n’est pas seulement pour lutter contre les pratiques fiscales dommageables, mais également pour participer à l’amélioration des règles fiscales internationales et à l’adaptation de celles-ci aux évolutions technologiques modernes.
+- Il sera au demeurant rappelé que, si la TSN a pour objectif une meilleure imposition des multinationales du numérique, ce n’est pas seulement pour lutter contre les pratiques fiscales dommageables, mais également pour participer à l’amélioration des règles fiscales internationales et à l’adaptation de celles-ci aux évolutions technologiques modernes.
 
 L’ambition de la France n’est en effet pas de taxer le chiffre d’affaires de ces entreprises, solution imparfaite, mais bien de pouvoir, dans les meilleurs délais, disposer d’un corpus de règles fiscales internationales qui soit plus juste et cohérent avec la numérisation et la mondialisation de l’économie.
 
 # Dans l’attente de la concrétisation de cet objectif, à laquelle le Gouvernement travaille intensément, la TSN permet deux choses :
 
-# – éviter de laisser perdurer une situation insatisfaisante par une inaction qui n’a que trop duré ;
+- éviter de laisser perdurer une situation insatisfaisante par une inaction qui n’a que trop duré ;
 
-# – faire en sorte que les négociations internationales au sein de l’OCDE aboutissent le plus rapidement possible.
+- faire en sorte que les négociations internationales au sein de l’OCDE aboutissent le plus rapidement possible.
 
 # De façon sans doute paradoxale, les imperfections de la TSN peuvent en faire sa principale force : pour faire disparaître cette taxe, les parties intéressées ont tout intérêt à ce que les négociations soient le plus rapide possible.
 
@@ -5060,13 +5036,13 @@ L’ambition de la France n’est en effet pas de taxer le chiffre d’affaires 
 
 # En plus de huit amendements du Rapporteur général tendant à améliorer la rédaction du dispositif sur plusieurs points (1), la commission des finances a adopté un certain nombre d’amendements substantiels relatifs :
 
-# – au champ et à l’assiette de la TSN ;
+- au champ et à l’assiette de la TSN ;
 
-# – aux modalités administratives de déclaration et de paiement de la taxe ;
+- aux modalités administratives de déclaration et de paiement de la taxe ;
 
-# – au contrôle des redevables par l’administration ;
+- au contrôle des redevables par l’administration ;
 
-# – à l’inscription de la TSN dans le contexte des négociations internationales en cours.
+- à l’inscription de la TSN dans le contexte des négociations internationales en cours.
 
 (1) Amendements n°s CF62, CF65, CF66, CF145, CF71, CF72, CF73 et CF74 du Rapporteur général.
 
@@ -5102,15 +5078,15 @@ Comme le soulignait l’exposé des motifs de cette proposition, certains servic
 
 - les services de post-marché mentionnés à l’article L. 314-1 du CMF qui se limitent à finaliser une transaction déjà établie dans des conditions particulières de qualité et de sécurité (systèmes de règlements interbancaires ou de règlement et de livraison d’instruments financiers) ;
 
-# – les services qui assurent la sécurité, la qualité et la transparence de transactions sur des actifs financiers, tels que :
+- les services qui assurent la sécurité, la qualité et la transparence de transactions sur des actifs financiers, tels que :
 
-# • les plateformes de négociation mentionnées à l’article L. 420-1 du
+- les plateformes de négociation mentionnées à l’article L. 420-1 du
 
 CMF (marchés réglementés, systèmes multilatéraux de négociation et systèmes organisés de négociation – il s’agit là aussi de la reprise du contenu de la proposition de directive, en renvoyant au droit national plutôt qu’à la directive sur les instruments financiers de 2014 précitée) ;
 
-# • les internalisateurs systématiques définis à l’article L. 533-32 du CMF, qui négocient pour compte propre de façon fréquente, organisée, systématique et substantielle en exécutant les ordres de clients ;
+- les internalisateurs systématiques définis à l’article L. 533-32 du CMF, qui négocient pour compte propre de façon fréquente, organisée, systématique et substantielle en exécutant les ordres de clients ;
 
-• les services d’intermédiation en financement participatifs (article L. 548-1 du CMF) et de conseil en investissements participatifs (article L. 547-1 du même code).
+- les services d’intermédiation en financement participatifs (article L. 548-1 du CMF) et de conseil en investissements participatifs (article L. 547-1 du même code).
 
 # Il est par ailleurs renvoyé à un arrêté du ministre chargé de l’économie le soin de préciser les services futurs qui répondront aux mêmes caractéristiques que ceux exclus.
 
@@ -5120,9 +5096,9 @@ Enfin, l’amendement du Rapporteur général exclut du champ de la TSN, à trav
 
 # Cette exclusion est motivée par le légitime souci d’éviter que la même valeur soit imposée deux fois au titre de la TSN. Sans cette précaution, la chaîne de valeur de la publicité se trouverait en effet taxée deux fois :
 
-# – au titre de l’assiette « publicité ciblée » de la TSN, la valeur dégagée par un « Ad Exchange » étant incluse dans le prix facturé à l’annonceur et taxé à ce titre ;
+- au titre de l’assiette « publicité ciblée » de la TSN, la valeur dégagée par un « Ad Exchange » étant incluse dans le prix facturé à l’annonceur et taxé à ce titre ;
 
-# – au titre de l’assiette « intermédiation ».
+- au titre de l’assiette « intermédiation ».
 
 <!-- p. 181 -->
 <!-- entete-page: — 181 — -->
@@ -5131,7 +5107,7 @@ Enfin, l’amendement du Rapporteur général exclut du champ de la TSN, à trav
 
 ## 2. L’amélioration des modalités de conversion des sommes en euro : le passage d’un taux annuel à un taux mensuel
 
-# ● Le fait, pour la conversion en euro des sommes encaissées dans une autre monnaie, de retenir le taux de change du premier jour de l’année d’encaissement, n’est pas idéal.
+- Le fait, pour la conversion en euro des sommes encaissées dans une autre monnaie, de retenir le taux de change du premier jour de l’année d’encaissement, n’est pas idéal.
 
 En effet, le taux de change peut connaître d’importantes variations au cours de l’année considérée, à la hausse comme à la baisse. Une telle situation, qui n’a rien de théorique eu égard à la volatilité des taux, pourrait dès lors conduire à retenir un taux qui ne serait plus représentatif de la réalité des sommes encaissées, les majorant ou les minorant de façon artificielle.
 
@@ -5157,7 +5133,7 @@ Le total effectif est donc de 2,2 milliards d’euros, soit un milliard d’euro
 
 L’inverse est également possible en cas de chute du cours. Dans une telle hypothèse, l’assiette de la TSN se trouverait majorée, et la charge pesant sur l’entreprise redevable accrue par rapport aux sommes réellement encaissées au regard du taux de change applicable lors de l’encaissement.
 
-# ● En matière de TVA, le 1 bis de l’article 266 du CGI prévoit de retenir le dernier taux publié par la Banque centrale européenne à la date d’exigibilité de la taxe, qui correspond à celle de livraison du bien ou service en application du 2 de l’article 269 du même code.
+- En matière de TVA, le 1 bis de l’article 266 du CGI prévoit de retenir le dernier taux publié par la Banque centrale européenne à la date d’exigibilité de la taxe, qui correspond à celle de livraison du bien ou service en application du 2 de l’article 269 du même code.
 
 <!-- p. 182 -->
 <!-- entete-page: — 182 — -->
@@ -5166,7 +5142,7 @@ L’inverse est également possible en cas de chute du cours. Dans une telle hyp
 
 Toutefois, des solutions existent, comme s’appuyer sur le taux de change moyen pendant une période donnée ou le taux publié le premier jour de chaque mois. Retenir le taux moyen annuel peut sembler séduisant, l’exemple précédent pouvant aller dans ce sens. Cependant, une telle solution serait très imparfaite dans l’hypothèse d’encaissements saisonniers, par exemple en décembre (fortes transactions pour la période des fêtes de fin d’année) ou pendant l’été (accentuation du nombre de locations meublées). Dans ces conditions, la solution optimale pour concilier simplicité et pertinence du taux retenu semble être de prévoir une conversion des sommes encaissées sur une base mensuelle.
 
-● La commission a ainsi adopté un amendement du Rapporteur général modifiant l’article 299 quinquies et prévoyant que le taux de change applicable serait le dernier taux publié connu au début du mois de l’encaissement des sommes (1).
+- La commission a ainsi adopté un amendement du Rapporteur général modifiant l’article 299 quinquies et prévoyant que le taux de change applicable serait le dernier taux publié connu au début du mois de l’encaissement des sommes (1).
 
 Pour garantir une effectivité totale de ces modalités, l’amendement a également enrichi l’obligation de conservation d’informations prévue au III de l’article 300 du CGI pour y faire figurer les montants encaissés dans une monnaie autre que l’euro, le taux de change retenu et les montants résultant de la conversion en euro.
 
@@ -5189,9 +5165,9 @@ Dans ces conditions, à l’initiative du Rapporteur général, la commission, a
 
 Concrètement, en application de la nouvelle rédaction du III du présent article résultant de cet amendement, le coefficient représentatif de la proportion des utilisateurs français d’un service taxable, au sens du IV de l’article 299 bis, sera apprécié :
 
-# – pour l’acompte unique dû en octobre 2019, sur la période courant de l’entrée en vigueur de la loi au 30 septembre 2019 ;
+- pour l’acompte unique dû en octobre 2019, sur la période courant de l’entrée en vigueur de la loi au 30 septembre 2019 ;
 
-# – pour la régularisation de la TSN 2019, intervenant en avril 2020, sur la période courant de l’entrée en vigueur de la loi au 31 décembre 2019.
+- pour la régularisation de la TSN 2019, intervenant en avril 2020, sur la période courant de l’entrée en vigueur de la loi au 31 décembre 2019.
 
 ## B. LES AMÉNAGEMENTS APPORTÉS AUX MODALITÉS DÉCLARATIVES ET DE PAIEMENT DE LA TSN
 
@@ -5222,11 +5198,11 @@ l’obligation de désigner un représentant légal s’ils remplissent les cond
 
 # La commission, en adoptant un amendement du Rapporteur général, a apporté d’utiles précisions aux pénalités prévues au II de l’article 1693 quater du CGI en cas de modulation à la baisse excessive des acomptes de la TSN (2).
 
-● En premier lieu, si les pénalités – intérêt de retard et majoration de 5 % – n’ont vocation qu’à jouer en cas de modulation excessive, une lecture littérale du dispositif pourrait conduire à ce qu’elles s’appliquent à chaque fois que la TSN finalement due excède de 20 % le montant des acomptes payés. Dans la mesure où les acomptes sont assis sur la TSN de l’année précédente et eu égard à la forte croissance du secteur numérique, une telle rédaction pourrait avoir d’importants effets indésirables.
+- En premier lieu, si les pénalités – intérêt de retard et majoration de 5 % – n’ont vocation qu’à jouer en cas de modulation excessive, une lecture littérale du dispositif pourrait conduire à ce qu’elles s’appliquent à chaque fois que la TSN finalement due excède de 20 % le montant des acomptes payés. Dans la mesure où les acomptes sont assis sur la TSN de l’année précédente et eu égard à la forte croissance du secteur numérique, une telle rédaction pourrait avoir d’importants effets indésirables.
 
 # Une clarification rédactionnelle a été apportée afin de lier expressément les pénalités à la modulation.
 
-● En second lieu, l’amendement précise dans la loi l’assiette des pénalités, à l’image de ce qui est déjà prévu aux articles 1731 A à 1731 B du CGI pour le « cinquième acompte » d’IS, l’ancienne contribution additionnelle à l’IS plus connue sous le nom de « surtaxe Fillon » et la cotisation foncière des entreprises.
+- En second lieu, l’amendement précise dans la loi l’assiette des pénalités, à l’image de ce qui est déjà prévu aux articles 1731 A à 1731 B du CGI pour le « cinquième acompte » d’IS, l’ancienne contribution additionnelle à l’IS plus connue sous le nom de « surtaxe Fillon » et la cotisation foncière des entreprises.
 
 Si, pour certaines taxes sur le chiffre d’affaires prévues aux articles 302 bis KG et 302 bis KH du CGI, l’assiette des pénalités ne figure pas dans la loi mais est précisée par la doctrine (3), une telle situation ne paraît guère satisfaisante.
 
@@ -5289,18 +5265,18 @@ Le présent article créant un nouveau groupe consolidé aux fins de déclaratio
 
 En adoptant un amendement du Rapporteur général, la commission a supprimé le 4° du I du présent article prévoyant la possibilité de déduire la TSN du volet publicitaire de l’assiette de la « taxe YouTube » prévue à l’article 1609 sexdecies B du CGI (2).
 
-● Le produit de la « taxe YouTube » étant, aux termes du VI de l’article 1609 sexdecies B du CGI, affecté au Centre national du cinéma et de l’image animée (CNC), il est apparu inopportun de risquer une diminution des ressources de ce centre qu’aurait entraînée la déductibilité initialement envisagée.
+- Le produit de la « taxe YouTube » étant, aux termes du VI de l’article 1609 sexdecies B du CGI, affecté au Centre national du cinéma et de l’image animée (CNC), il est apparu inopportun de risquer une diminution des ressources de ce centre qu’aurait entraînée la déductibilité initialement envisagée.
 
 # Cette suppression ne va au demeurant pas se traduire, pour les redevables de la TSN concernés, par une hausse de la charge fiscale qu’ils supportent susceptible de les pénaliser.
 
-● D’une part, d’après les informations obtenues du Rapporteur général auprès de l’administration fiscale, seuls des redevables qui disposent d’une très importante capacité financière et de marges étendues seront touchés par cette mesure.
+- D’une part, d’après les informations obtenues du Rapporteur général auprès de l’administration fiscale, seuls des redevables qui disposent d’une très importante capacité financière et de marges étendues seront touchés par cette mesure.
 
 (1) Amendement n° CF77 du Rapporteur général. (2) Amendement n° CF75 du Rapporteur général.
 
 <!-- p. 188 -->
 <!-- entete-page: — 188 — -->
 
-● D’autre part, l’impact individuel de la non-déductibilité de la TSN restera très limité. À titre d’exemple, pour une assiette imposable de 100, le montant dû au titre de la TSN est de 3 (taux de 3 %) et celui dû au titre de la « taxe YouTube » de 2 (taux de 2 %).
+- D’autre part, l’impact individuel de la non-déductibilité de la TSN restera très limité. À titre d’exemple, pour une assiette imposable de 100, le montant dû au titre de la TSN est de 3 (taux de 3 %) et celui dû au titre de la « taxe YouTube » de 2 (taux de 2 %).
 
 Déduire la première de l’assiette de la seconde conduit à un gain de 0,06 dans l’exemple, soit un gain général de 0,06 % : l’assiette imposable de la « taxe YouTube », une fois la TSN déduite, s’établirait à 97 (100 – 3), soit un montant de taxe de 1,94 au lieu de 2.
 
@@ -5310,7 +5286,7 @@ Encore faut-il préciser que ces calculs sont faits sans tenir compte de l’aba
 
 # La TSN est conçue comme étant provisoire, l’objectif final étant d’aboutir au niveau international à une solution concertée permettant de moderniser les règles d’imposition des bénéfices des entreprises et de renforcer la justice fiscale.
 
-● De nombreuses entreprises auditionnées par le Rapporteur général ont sollicité l’inscription dans le dispositif d’une « sunset clause », ou clause extinctive, indiquant que la TSN cesserait de s’appliquer une fois une solution internationale trouvée.
+- De nombreuses entreprises auditionnées par le Rapporteur général ont sollicité l’inscription dans le dispositif d’une « sunset clause », ou clause extinctive, indiquant que la TSN cesserait de s’appliquer une fois une solution internationale trouvée.
 
 En apparence séduisante, une telle inscription n’aurait pas été satisfaisante d’un point de vue juridique. Le législateur français ne peut en effet lier l’application d’une loi nationale à l’adoption future d’un accord international pour l’heure inexistant et au contenu inconnu, sous peine de porter une atteinte grave au principe de souveraineté.
 
@@ -5318,18 +5294,18 @@ En apparence séduisante, une telle inscription n’aurait pas été satisfaisan
 
 # Il est néanmoins apparu utile à la commission des finances de mentionner dans le texte proposé le fait qu’un accord international avait vocation à remplacer la TSN, tout en tenant compte des limites précédemment mentionnées.
 
-# ● Ont ainsi été adoptés trois amendements identiques du Rapporteur général, de la commission des affaires étrangères – saisie pour avis –, et de notre
+- Ont ainsi été adoptés trois amendements identiques du Rapporteur général, de la commission des affaires étrangères – saisie pour avis –, et de notre
 
 <!-- p. 189 -->
 <!-- entete-page: — 189 — -->
 
 collègue Jean-Noël Barrot (Modem) (1) complétant le présent article d’un nouveau V et tendant à ce que le Gouvernement, au plus tard le 30 septembre de chaque année et dès 2019, remette au Parlement un rapport complet sur les négociations internationales en cours à l’OCDE – mais également au sein de l’Union européenne ou de tout autre cadre pertinent –, précisant :
 
-# – les propositions étudiées, en faisant état pour chacune d’elles de la position des pays et organisations participant aux négociations et de leur impact pour la France et ses entreprises ;
+- les propositions étudiées, en faisant état pour chacune d’elles de la position des pays et organisations participant aux négociations et de leur impact pour la France et ses entreprises ;
 
-# – l’incidence des négociations sur la TSN française, inscrivant cette dernière dans le contexte international dont elle est indissociable ;
+- l’incidence des négociations sur la TSN française, inscrivant cette dernière dans le contexte international dont elle est indissociable ;
 
-# – un échéancier sur la substitution à la TSN de la solution internationale future, une fois celle-ci arrêtée ou en bonne voie de finalisation.
+- un échéancier sur la substitution à la TSN de la solution internationale future, une fois celle-ci arrêtée ou en bonne voie de finalisation.
 
 Ce rapport annuel pourra faire l’objet d’un débat au sein de chacune des deux assemblées, et ce dès l’automne prochain. Ainsi, la bonne information du Parlement sera garantie et les députés et les sénateurs pourront prendre toute la mesure de l’avancement des négociations internationales.
 
@@ -6804,19 +6780,19 @@ L’IS ne connaît pas un taux unique : à côté du taux « normal » existent 
 
 # a. Le taux normal et les taux réduits
 
-# ● Le taux normal de l’IS, fixé au deuxième alinéa du I de l’article 219 du code général des impôts (CGI), est de 31 % pour les exercices ouverts à compter du 1er janvier 2019. Il était auparavant de 33 1/3 %.
+- Le taux normal de l’IS, fixé au deuxième alinéa du I de l’article 219 du code général des impôts (CGI), est de 31 % pour les exercices ouverts à compter du 1er janvier 2019. Il était auparavant de 33 1/3 %.
 
 # Par ailleurs :
 
-# – la fraction du bénéfice inférieure ou égale à 500 000 euros est imposée à un taux de 28 %, en application du 2° du c du I de l’article 219, pour l’ensemble des entreprises ;
+- la fraction du bénéfice inférieure ou égale à 500 000 euros est imposée à un taux de 28 %, en application du 2° du c du I de l’article 219, pour l’ensemble des entreprises ;
 
 - la fraction du bénéfice inférieure ou égale à 38 120 euros est imposée à hauteur de 15 %, pour les petites et moyennes entreprises (PME) dont le chiffre d’affaires est inférieur à 7,63 millions d’euros et dont 75 % du capital est détenu directement ou indirectement par des personnes physiques (b du I de l’article 219).
 
-# ● En outre, différents taux réduits sont prévus en fonction de la nature du bénéfice réalisé. Peuvent ainsi être mentionnés :
+- En outre, différents taux réduits sont prévus en fonction de la nature du bénéfice réalisé. Peuvent ainsi être mentionnés :
 
-# – le taux réduit de 15 % applicable aux plus-values à long terme, en vertu du premier alinéa du a du I de l’article 219 ;
+- le taux réduit de 15 % applicable aux plus-values à long terme, en vertu du premier alinéa du a du I de l’article 219 ;
 
-# – le taux réduit de 19 % pour les plus-values à long terme tirées de la cession de titres de sociétés à prépondérance immobilière cotées, en application du troisième alinéa du a du I et du IV de l’article 219 ;
+- le taux réduit de 19 % pour les plus-values à long terme tirées de la cession de titres de sociétés à prépondérance immobilière cotées, en application du troisième alinéa du a du I et du IV de l’article 219 ;
 
 - le « taux réduit brevets » de 10 %, portant sur les bénéfices dégagés de la cession ou de la concession de certains produits de la propriété intellectuelle, en application du deuxième alinéa du a du I de l’article 219. Ce taux a été ramené de 15 % à 10 % par la loi de finances pour 2018, parallèlement aux importantes modifications apportées à la détermination de l’assiette éligible à ce taux réduit (1).
 
@@ -6893,18 +6869,18 @@ La loi de finances pour 2018 a prévu une ambitieuse baisse du taux normal de l�
 
 L’article 11 de la loi de finances pour 2017 prévoyait une baisse du taux normal de l’IS. Plutôt qu’une réduction progressive du taux normal, le dispositif consistait en une extension du champ d’application du taux de 28 % entre 2017 et 2020 (chaque taux s’applique aux exercices ouverts à compter du 1er janvier de l’année concernée) :
 
-# – en 2017, le taux de 28 % s’appliquait aux PME dans la limite de 75 000 euros de bénéfice, la part supérieure à cette limite et l’ensemble des autres entreprises étant imposées au taux de 33 1/3 % ;
+- en 2017, le taux de 28 % s’appliquait aux PME dans la limite de 75 000 euros de bénéfice, la part supérieure à cette limite et l’ensemble des autres entreprises étant imposées au taux de 33 1/3 % ;
 
-# – en 2018, le taux de 28 % s’appliquait dans la limite de 500 000 euros de bénéfice, pour l’ensemble des entreprises, la part supérieure restant imposée à 33 1/3 % ;
+- en 2018, le taux de 28 % s’appliquait dans la limite de 500 000 euros de bénéfice, pour l’ensemble des entreprises, la part supérieure restant imposée à 33 1/3 % ;
 
-# – en 2019, le taux de 28 % avait vocation à s’appliquer à l’ensemble du bénéfice pour les entreprises dont le chiffre d’affaires n’excédait pas un milliard d’euros, la situation des autres ne changeant pas par rapport à 2018 ;
+- en 2019, le taux de 28 % avait vocation à s’appliquer à l’ensemble du bénéfice pour les entreprises dont le chiffre d’affaires n’excédait pas un milliard d’euros, la situation des autres ne changeant pas par rapport à 2018 ;
 
 (1) Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, article 84. (2) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, article 11.
 
 <!-- p. 249 -->
 <!-- entete-page: — 249 — -->
 
-# – en 2020, le taux de 28 % devait s’appliquer à l’ensemble du bénéfice de toutes les entreprises.
+- en 2020, le taux de 28 % devait s’appliquer à l’ensemble du bénéfice de toutes les entreprises.
 
 # La trajectoire prévue par la loi de finances pour 2017 est synthétisée dans le tableau suivant.
 
@@ -6931,17 +6907,17 @@ NB : l’application du taux indiqué est sans préjudice du bénéfice du taux 
 
 L’article 84 de la loi de finances pour 2018 précitée a accru la baisse du taux normal de l’IS, fixant le taux cible à 25 % à compter de 2022 selon la chronique suivante – les taux mentionnés s’appliquant aux exercices ouverts à compter du 1er janvier de l’année concernée :
 
-# – l’année 2017 était en dehors du champ de la mesure, qui n’était pas rétroactive ;
+- l’année 2017 était en dehors du champ de la mesure, qui n’était pas rétroactive ;
 
-# – pour 2018, aucun changement n’a été apporté à la trajectoire prévue dans la loi de finances pour 2017, afin de ne pas modifier brutalement celle-ci ;
+- pour 2018, aucun changement n’a été apporté à la trajectoire prévue dans la loi de finances pour 2017, afin de ne pas modifier brutalement celle-ci ;
 
-# – pour 2019, toutes les entreprises devaient être imposée à 31 % pour la part de leur bénéfice supérieur à 500 000 euros ;
+- pour 2019, toutes les entreprises devaient être imposée à 31 % pour la part de leur bénéfice supérieur à 500 000 euros ;
 
-# – pour 2020, le taux de 31 % sera ramené à 28 % et portera sur l’intégralité du bénéfice ;
+- pour 2020, le taux de 31 % sera ramené à 28 % et portera sur l’intégralité du bénéfice ;
 
-# – pour 2021, le taux normal sera de 26,5 %, là encore pour la totalité des entreprises et de leurs bénéfices ;
+- pour 2021, le taux normal sera de 26,5 %, là encore pour la totalité des entreprises et de leurs bénéfices ;
 
-# – enfin, à compter de 2022, le taux normal sera fixé à 25 %.
+- enfin, à compter de 2022, le taux normal sera fixé à 25 %.
 
 <!-- p. 250 -->
 <!-- entete-page: — 250 — -->
@@ -7032,24 +7008,24 @@ Le relevé de solde doit être déposé au plus tard le 15 du quatrième mois qu
 
 La déclaration de résultat de l’exercice, quant à elle et en application du deuxième alinéa du 1 de l’article 223 du CGI, doit être déposée dans les trois mois qui suivent sa clôture ou, si l’exercice est clos le 31 décembre ou qu’aucun exercice n’a été clos durant l’année, au plus tard le deuxième jour ouvré qui suit le 1er mai de l’année suivante
 
-● En application de l’article 359 de l’annexe III du CGI, chaque acompte est égal au quart de l’IS dû au titre du dernier exercice clos. Le troisième alinéa de cet article précise toutefois que si l’échéance de paiement du premier acompte est antérieure à la date limite du dépôt de la déclaration de résultat, le montant de cet acompte est calculé sur la base de l’avant-dernier exercice clos, une régularisation intervenant lors du paiement du deuxième acompte.
+- En application de l’article 359 de l’annexe III du CGI, chaque acompte est égal au quart de l’IS dû au titre du dernier exercice clos. Le troisième alinéa de cet article précise toutefois que si l’échéance de paiement du premier acompte est antérieure à la date limite du dépôt de la déclaration de résultat, le montant de cet acompte est calculé sur la base de l’avant-dernier exercice clos, une régularisation intervenant lors du paiement du deuxième acompte.
 
 # Une telle situation est typiquement celle des exercices coïncidant avec l’année civile, le premier acompte devant être payé au plus tard le 15 mars alors que la date limite pour la déclaration de résultat est fixée début mai.
 
 <!-- p. 252 -->
 <!-- entete-page: — 252 — -->
 
-● La baisse progressive du taux normal de l’IS influe sur le montant de chaque acompte. Ce montant correspond aux parts suivantes – il s’agit du montant moyen tenant compte de la régularisation du premier acompte lors du paiement du deuxième :
+- La baisse progressive du taux normal de l’IS influe sur le montant de chaque acompte. Ce montant correspond aux parts suivantes – il s’agit du montant moyen tenant compte de la régularisation du premier acompte lors du paiement du deuxième :
 
-# – 8 1/3 % du bénéfice imposé à 33 1/3 % ;
+- 8 1/3 % du bénéfice imposé à 33 1/3 % ;
 
-# – 7,75 % du bénéfice imposé à 31 % ;
+- 7,75 % du bénéfice imposé à 31 % ;
 
-# – 7 % du bénéfice imposé à 28 % ;
+- 7 % du bénéfice imposé à 28 % ;
 
-# – 6,625 % du bénéfice imposé à 26,5 % (exercices ouverts en 2021) ;
+- 6,625 % du bénéfice imposé à 26,5 % (exercices ouverts en 2021) ;
 
-# – 6,25 % du bénéfice imposé à 25 % (exercices ouverts à compter de 2022).
+- 6,25 % du bénéfice imposé à 25 % (exercices ouverts à compter de 2022).
 
 ## Illustration du calcul des acomptes et du solde (exercice ouvert en 2019)
 
@@ -7061,7 +7037,7 @@ Les taux d’IS applicables au titre de l’exercice 2019 sont :
 
 - 31 % pour le reste du bénéfice ; la part à retenir pour chaque acompte est donc de 7,75 % du bénéfice concerné.
 
-● Le premier acompte A1 est assis sur le résultat 2017, soit 1,8 million d’euros. Il est donc égal à :
+- Le premier acompte A1 est assis sur le résultat 2017, soit 1,8 million d’euros. Il est donc égal à :
 
 A1 = (500 000 × 7 %) + [(1 800 000 – 500 000) × 7,75 %]
 
@@ -7071,7 +7047,7 @@ A1 = 35 000 + 100 750
 
 A1 = 135 750 euros.
 
-● Le deuxième acompte A2 est assis sur le résultat 2017, soit 2 millions d’euros. Son montant propre est de :
+- Le deuxième acompte A2 est assis sur le résultat 2017, soit 2 millions d’euros. Son montant propre est de :
 
 A2 = (500 000 × 7 %) + [(2 000 000 – 500 000) × 7,75 %]
 
@@ -7085,14 +7061,14 @@ S’y ajoute la régularisation du premier acompte, soit 151 250 – 135 750 = 1
 
 Le montant total à verser lors du paiement du deuxième acompte est donc de 151 250 + 15 000 = 166 750 euros.
 
-● Les troisième et quatrième acomptes sont chacun égal à 151 250 euros.
+- Les troisième et quatrième acomptes sont chacun égal à 151 250 euros.
 
 Le montant total versé au titre des acomptes est de 605 000 euros.
 
 <!-- p. 253 -->
 <!-- entete-page: — 253 — -->
 
-● En 2019, l’entreprise dégage un bénéfice de 2,2 millions d’euros. L’IS dû au titre de l’exercice 2019 est donc de :
+- En 2019, l’entreprise dégage un bénéfice de 2,2 millions d’euros. L’IS dû au titre de l’exercice 2019 est donc de :
 
 IS(2019) = 500 000 × 28 % + (2 200 000 – 500 000) × 31 %
 
@@ -7136,17 +7112,17 @@ Afin d’apporter un soutien au pouvoir d’achat des ménages et de renforcer, 
 
 # Les différentes mesures adoptées en décembre en faveur des ménages français sont :
 
-# – la possibilité pour l’employeur de verser une prime exceptionnelle de pouvoir d’achat exonérée socialement et fiscalement ;
+- la possibilité pour l’employeur de verser une prime exceptionnelle de pouvoir d’achat exonérée socialement et fiscalement ;
 
-# – l’exonération sociale et fiscale des heures supplémentaires ;
+- l’exonération sociale et fiscale des heures supplémentaires ;
 
-# – le rétablissement du taux de la contribution sociale généralisée (CSG) à 6,6 % pour près de 4 millions de foyers ;
+- le rétablissement du taux de la contribution sociale généralisée (CSG) à 6,6 % pour près de 4 millions de foyers ;
 
-# – l’augmentation de la prime d’activité ;
+- l’augmentation de la prime d’activité ;
 
-# – le gel de la fiscalité énergétique ;
+- le gel de la fiscalité énergétique ;
 
-# – l’extension du chèque énergie et le renforcement de la « prime à la casse ».
+- l’extension du chèque énergie et le renforcement de la « prime à la casse ».
 
 Pour une présentation détaillée de ces mesures, il est renvoyé au rapport et à l’avis présentés par les commissions des affaires sociales et des finances de l’Assemblée nationale sur le projet de loi portant mesures d’urgence économiques et sociales (3).
 
@@ -7208,17 +7184,17 @@ Pour dégager des recettes participant au financement des mesures en faveur du p
 
 # Le cœur du dispositif réside au I du présent article, qui modifie la trajectoire de baisse du taux normal de l’IS prévue par la loi de finances pour 2018 précitée.
 
-● À cet effet, ce I complète le deuxième alinéa du I de l’article 219, qui fixe le taux normal de l’IS applicable aux exercices ouverts entre 2019 et 2021 inclus et précise le taux applicable chaque année (31 % en 2019, 28 % en 2020 et 26,5 % en 2021).
+- À cet effet, ce I complète le deuxième alinéa du I de l’article 219, qui fixe le taux normal de l’IS applicable aux exercices ouverts entre 2019 et 2021 inclus et précise le taux applicable chaque année (31 % en 2019, 28 % en 2020 et 26,5 % en 2021).
 
 # Le complément apporté par le dispositif proposé prévoit que le taux sera de 33 1/3 % pour :
 
-# – les entreprises dont le chiffre d’affaires est égal ou supérieur à 250 millions d’euros ;
+- les entreprises dont le chiffre d’affaires est égal ou supérieur à 250 millions d’euros ;
 
-# – et dont l’exercice est ouvert en 2019, entre le 1er janvier et le 31 décembre.
+- et dont l’exercice est ouvert en 2019, entre le 1er janvier et le 31 décembre.
 
 # Le III du présent article, qui modifie l’article 84 de la loi de finances pour 2018 précitée, procède à une coordination requise par la nouvelle rédaction du deuxième alinéa du I de l’article 219 qui résulte du I du présent article.
 
-# ● Trois précisions doivent être apportées pour lever toute ambiguïté éventuelle.
+- Trois précisions doivent être apportées pour lever toute ambiguïté éventuelle.
 
 # D’une part, le taux de 31 %, et non de 33 1/3 %, sera bien applicable aux exercices ouverts en 2019 dès lors que la condition tenant au chiffre d’affaires n’est pas remplie.
 
@@ -7282,12 +7258,12 @@ Projet de loi
 
 25%
 
-● Le maintien à 33 1/3 % du taux normal aura également pour conséquence d’augmenter le montant dû au titre de la contribution sociale de 3,3 % sur l’IS, qui restera à 1,1 % du bénéfice pour les entreprises concernées par le dispositif (pour un taux facial de l’IS de 34,43 %), contre 1,02 % pour les autres entreprises (et un taux facial de 32,02 %).
+- Le maintien à 33 1/3 % du taux normal aura également pour conséquence d’augmenter le montant dû au titre de la contribution sociale de 3,3 % sur l’IS, qui restera à 1,1 % du bénéfice pour les entreprises concernées par le dispositif (pour un taux facial de l’IS de 34,43 %), contre 1,02 % pour les autres entreprises (et un taux facial de 32,02 %).
 
 <!-- p. 258 -->
 <!-- entete-page: — 258 — -->
 
-● La modification du taux normal applicable aux exercices ouverts en 2019 par les entreprises dont le chiffre d’affaires est égal ou supérieur à 250 millions d’euros n’exige pas de procéder aux nombreuses coordinations qu’avait rendu nécessaires la trajectoire de baisse du taux normal de l’IS prévue à l’article 84 de la loi de finances pour 2018 précitée.
+- La modification du taux normal applicable aux exercices ouverts en 2019 par les entreprises dont le chiffre d’affaires est égal ou supérieur à 250 millions d’euros n’exige pas de procéder aux nombreuses coordinations qu’avait rendu nécessaires la trajectoire de baisse du taux normal de l’IS prévue à l’article 84 de la loi de finances pour 2018 précitée.
 
 Ces coordinations portaient sur différents mécanismes faisant référence au taux normal de 33 1/3 %, comme l’imputation des moins-values de long terme sur le résultat imposable ou l’encadrement de la déductibilité de certaines charges financières.
 
@@ -7303,11 +7279,9 @@ La prise en compte du chiffre d’affaires mondial aurait pu être retenue : tel
 
 # Néanmoins, prendre en compte le chiffre d’affaires français correspond à l’état du droit et aux dernières impositions comparables créées :
 
-# – la contribution sociale sur l’IS, depuis l’actualisation du Bulletin officiel des finances publiques intervenue le 1er août 2018, retient le chiffre d’affaires français ;
+- la contribution sociale sur l’IS, depuis l’actualisation du Bulletin officiel des finances publiques intervenue le 1er août 2018, retient le chiffre d’affaires français ;
 
-# – les contributions exceptionnelle et additionnelle créées par la première loi de finances rectificative pour 2017 précitée, reposaient elles aussi sur le chiffre
-
-(1) Bulletin officiel des finances publiques, BOI-IS-AUT-10-10, § 20. (2) Conseil d’État, 9 décembre 2016, Société SEB Investment GmbH, n° 395015 ; Conseil d’État, 9 décembre
+- les contributions exceptionnelle et additionnelle créées par la première loi de finances rectificative pour 2017 précitée, reposaient elles aussi sur le chiffre (1) Bulletin officiel des finances publiques, BOI-IS-AUT-10-10, § 20. (2) Conseil d’État, 9 décembre 2016, Société SEB Investment GmbH, n° 395015 ; Conseil d’État, 9 décembre
 
 2016, Office de coordination bancaire et financière, n° 395160. Les deux affaires portaient sur la « surtaxe Fillon ».
 
@@ -7320,7 +7294,7 @@ Une telle approche (chiffre d’affaires français) est également un facteur de
 
 # b. Le chiffre d’affaires sera celui de l’exercice 2019, consolidé pour les groupes fiscalement intégrés
 
-● Le chiffre d’affaires à retenir, pour apprécier si l’entreprise entre ou non dans le champ du présent article et est donc concernée par le maintien du taux à 31 1/3, est celui réalisé durant l’exercice ou la période d’imposition ouvert en 2019.
+- Le chiffre d’affaires à retenir, pour apprécier si l’entreprise entre ou non dans le champ du présent article et est donc concernée par le maintien du taux à 31 1/3, est celui réalisé durant l’exercice ou la période d’imposition ouvert en 2019.
 
 # Si l’exercice porte sur une durée différente de douze mois, le chiffre d’affaires réalisé est ajusté prorata temporis.
 
@@ -7338,7 +7312,7 @@ CA = 256 millions d’euros.
 
 Le chiffre d’affaires ajusté dépassant 250 millions d’euros, l’entreprise est concernée par le maintien du taux à 33 1/3 %.
 
-● Il est également prévu que, dans le cas des groupes fiscalement intégrés, le chiffre d’affaires retenu pour apprécier le dépassement ou non du seuil correspond à la somme des chiffres d’affaires des sociétés membres du groupe. Pour mémoire, un groupe fiscalement intégré est constitué d’une société tête de groupe et des sociétés assujetties à l’IS qu’elle détient, directement ou indirectement, à hauteur d’au moins 95 %. Cette société s’érige seule redevable de l’IS dû par l’ensemble du groupe, les résultats des membres étant consolidés.
+- Il est également prévu que, dans le cas des groupes fiscalement intégrés, le chiffre d’affaires retenu pour apprécier le dépassement ou non du seuil correspond à la somme des chiffres d’affaires des sociétés membres du groupe. Pour mémoire, un groupe fiscalement intégré est constitué d’une société tête de groupe et des sociétés assujetties à l’IS qu’elle détient, directement ou indirectement, à hauteur d’au moins 95 %. Cette société s’érige seule redevable de l’IS dû par l’ensemble du groupe, les résultats des membres étant consolidés.
 
 (1) Bulletin officiel des finances publiques, BOI-IS-AUT-35, § 130.
 
@@ -7398,9 +7372,9 @@ Compte tenu des dates de paiement des acomptes, le maintien du taux normal à 33
 
 # Il y a lieu de préciser que la régularisation requise ne saurait être vue comme portant une quelconque atteinte à la confiance légitime, que les entreprises sont en droit d’attendre, ou à une mauvaise manière faite aux entreprises :
 
-# – d’une part, le projet de loi a été adopté en Conseil des ministres le 6 mars 2019, soit avant la date de paiement du premier acompte ;
+- d’une part, le projet de loi a été adopté en Conseil des ministres le 6 mars 2019, soit avant la date de paiement du premier acompte ;
 
-# – d’autre part, l’annonce du principe du maintien à 33 1/3 % du taux normal pour les plus grandes entreprises remonte à décembre 2018, y compris s’agissant du seuil de chiffre d’affaires.
+- d’autre part, l’annonce du principe du maintien à 33 1/3 % du taux normal pour les plus grandes entreprises remonte à décembre 2018, y compris s’agissant du seuil de chiffre d’affaires.
 
 (1) Conseil d’État, Assemblée générale, Avis sur un projet de loi portant création d’une taxe sur les services numériques et modification de la trajectoire de baisse de l’impôt sur les sociétés, 28 février 2019, page 10.
 
@@ -7456,13 +7430,13 @@ L’essentiel du gain budgétaire (95 %) portera sur l’année 2019. La plupart
 
 # Le maintien du taux normal de 33 1/3 % en 2019, en ce qu’il est ciblé sur les entreprises réalisant un chiffre d’affaires d’au moins 250 millions d’euros qui dégagent un bénéfice, ne concernera qu’une minorité d’entreprises françaises.
 
-● D’après les informations obtenues par le Rapporteur général, 765 entreprises devraient entrer dans le champ du présent article. Si parmi elles figurent une majorité d’entreprises de taille intermédiaire (ETI), l’impact budgétaire de la mesure se concentre en réalité sur les grandes entreprises, c’est-à-dire les entreprises dont le chiffre d’affaires excède 1,5 milliard d’euros et qui emploient plus de 5 000 personnes :
+- D’après les informations obtenues par le Rapporteur général, 765 entreprises devraient entrer dans le champ du présent article. Si parmi elles figurent une majorité d’entreprises de taille intermédiaire (ETI), l’impact budgétaire de la mesure se concentre en réalité sur les grandes entreprises, c’est-à-dire les entreprises dont le chiffre d’affaires excède 1,5 milliard d’euros et qui emploient plus de 5 000 personnes :
 
-# – 0,58 milliard d’euros de rendement porteront sur 621 ETI ;
+- 0,58 milliard d’euros de rendement porteront sur 621 ETI ;
 
-# – 1,18 milliard d’euros de rendement porteront sur 144 grandes entreprises.
+- 1,18 milliard d’euros de rendement porteront sur 144 grandes entreprises.
 
-● Le tableau ci-après précise la répartition du nombre d’entreprises par tranche de chiffre d’affaires et indique, pour chacune d’entre elles, l’estimation du rendement associé. Le graphique qui accompagne le tableau illustre la répartition du rendement.
+- Le tableau ci-après précise la répartition du nombre d’entreprises par tranche de chiffre d’affaires et indique, pour chacune d’entre elles, l’estimation du rendement associé. Le graphique qui accompagne le tableau illustre la répartition du rendement.
 
 DÉMOGRAPHIE DES ENTREPRISES CONCERNÉES PAR L’ARTICLE 2
 
@@ -7512,11 +7486,11 @@ Plus de la moitié du rendement estimé (54,5 %), soit 960 millions d’euros su
 
 La répartition du rendement est plus équilibrée entre les autres tranches de chiffre d’affaires. En le rapportant aux effectifs concernés, il ressort que 70 % des entreprises dans le champ du présent article, celles dont le chiffre d’affaires est inférieur à un milliard d’euros, vont contribuer à hauteur de 21 % au rendement global de la mesure.
 
-# ● Si la répartition du rendement par tranche de chiffre d’affaires montrait une concentration sur la dernière tranche, la ventilation par décile accentue cette concentration :
+- Si la répartition du rendement par tranche de chiffre d’affaires montrait une concentration sur la dernière tranche, la ventilation par décile accentue cette concentration :
 
-# – les sept premiers déciles représentent 20,5 % du rendement ;
+- les sept premiers déciles représentent 20,5 % du rendement ;
 
-# – le dernier décile produit à lui seul près de 57 % du rendement estimé.
+- le dernier décile produit à lui seul près de 57 % du rendement estimé.
 
 # Le tableau et le graphique suivants illustrent la ventilation par décile d’entreprises concernées par le présent article.
 
@@ -7935,11 +7909,11 @@ Puis elle adopte l’ensemble du projet de loi modifié.
 
 # Ministère de l’économie et des finances :
 
-# – Direction générale des finances publiques – service du contrôle fiscal : M. Jean-Philippe Espic, chef du bureau CF-1C, Mme Christine Bianco (bureau CF-2A) ;
+- Direction générale des finances publiques – service du contrôle fiscal : M. Jean-Philippe Espic, chef du bureau CF-1C, Mme Christine Bianco (bureau CF-2A) ;
 
-# – Direction de la législation fiscale : M. Martin Klam, sous-directeur, M. Matthieu Deconinck, chef de bureau, Mme Julia Devillers, rédactrice, sous-direction D ;
+- Direction de la législation fiscale : M. Martin Klam, sous-directeur, M. Matthieu Deconinck, chef de bureau, Mme Julia Devillers, rédactrice, sous-direction D ;
 
-# – Direction générale du Trésor : M. Geoffroy Cailloux, chef du bureau FINENT 1.
+- Direction générale du Trésor : M. Geoffroy Cailloux, chef du bureau FINENT 1.
 
 # Commission européenne – Direction générale fiscalité et union douanière (TAXUD) – Direction D : M. Valère Moutarlier, directeur fiscalité directe, coordination fiscale, analyse économique et évaluation.
 

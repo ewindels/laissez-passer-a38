@@ -6961,13 +6961,17 @@ LES DISPOSITIFS MÉDICAUX : UNE DÉPENSE NON MAÎTRISÉE
 
 ###### Schéma n° 1 : demande d’inscription par le fabricant en « nom de marque »
 
-• Dépôt du dossier de demande d’inscription, par le fabricant ou le distributeur, auprès du CEPS et de la CNEDiMTS • Produits concernés : produits présentant un caractère innovant et/ou dont l’impact sur les dépenses d’assurance maladie, les impératifs de santé publique, ou le contrôle des spécificités techniques nécessitent un suivi particulier • Durée d’inscription : cinq ans renouvelables
+- Dépôt du dossier de demande d’inscription, par le fabricant ou le distributeur, auprès du CEPS et de la CNEDiMTS
+- Produits concernés : produits présentant un caractère innovant et/ou dont l’impact sur les dépenses d’assurance maladie, les impératifs de santé publique, ou le contrôle des spécificités techniques nécessitent un suivi particulier
+- Durée d’inscription : cinq ans renouvelables
 
 Dossier du fabricant ou du distributeur transmis :
 
 À la Haute Autorité de santé (HAS) :
 
-• Analyse dossier fabricant • Analyse de la littérature scientifique • Recours à une expertise externe (le cas échéant)
+- Analyse dossier fabricant
+- Analyse de la littérature scientifique
+- Recours à une expertise externe (le cas échéant)
 
 CNEDiMTS Évaluation du service attendu (SA) et de l’amélioration du service attendu (ASA)
 
@@ -6975,9 +6979,15 @@ Vote après délibération de la CNEDiMTS dans chaque
 
 indication
 
-SA insuffisant : • Avis défavorable à la prise en charge par l’assurance maladie
+SA insuffisant :
 
-SA suffisant : la CNEDiMTS détermine : • La place du produit dans la stratégie thérapeutique, ses modalités de prescription et d’utilisation • La population cible • L’ASA par rapport à un produit un acte ou une prestation comparable (comparateur)
+- Avis défavorable à la prise en charge par l’assurance maladie
+
+SA suffisant : la CNEDiMTS détermine :
+
+- La place du produit dans la stratégie thérapeutique, ses modalités de prescription et d’utilisation
+- La population cible
+- L’ASA par rapport à un produit un acte ou une prestation comparable (comparateur)
 
 <!-- tableau id=p315-t492 pages=315 -->
 |  |
@@ -6998,7 +7008,9 @@ Au Comité économique des produits de
 
 santé (CEPS) :
 
-• Examen du dossier par le Comité • Négociation avec l’entreprise • Accord avec l’entreprise sur le tarif
+- Examen du dossier par le Comité
+- Négociation avec l’entreprise
+- Accord avec l’entreprise sur le tarif
 
 Convention entre le CEPS et le fabricant
 

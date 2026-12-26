@@ -942,11 +942,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 1 305 000 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1742,11 +1738,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 418 675 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2492,11 +2484,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 448 500 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2952,7 +2940,7 @@ Le programme 424 a fait l'objet d'une mise en œuvre très rapide au cours de l'
 
 - Toutes les conventions encadrant les règles de mise en œuvre des actions au service de ces stratégies nationales ont fait l'objet d'une publication au Journal officiel de la République française au premier semestre 2021.
 
-##### • 23 stratégies ont ainsi été validées par la gouvernance mise en place et sont à présent en cours de déploiement ;
+- 23 stratégies ont ainsi été validées par la gouvernance mise en place et sont à présent en cours de déploiement ;
 
 - Les appels à projets rattachés aux stratégies validées ont ainsi pu être lancés au sein de chaque action et, pour certains, déjà donné lieu à la sélection de projets et d'engagements opérationnels auprès de bénéficiaires. Au 31 décembre 2021, ce sont 1,3 Md€ qui ont été engagés formellement auprès de premiers lauréats.
 
@@ -3206,11 +3194,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 7 500 000 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3797,11 +3781,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 2 689 420 716 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

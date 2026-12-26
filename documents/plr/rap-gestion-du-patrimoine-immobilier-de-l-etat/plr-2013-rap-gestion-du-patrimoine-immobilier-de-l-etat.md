@@ -1283,9 +1283,7 @@ L'article 144 de la loi de finances pour 2010 prévoit que le Gouvernement joint
 
 Le recensement des acquisitions et des prises à bail s’inscrit dans la stratégie de l'État pour améliorer la connaissance et la gestion de son patrimoine immobilier. L'État a engagé une action de professionnalisation de la gestion de ses baux privés articulée autour de trois axes :
 
-- le premier axe consiste, dans le cadre de la mise en œuvre des schémas pluriannuels de stratégie immobilière
-
-(SPSI) à abandonner prioritairement les sites pris en location ;
+- le premier axe consiste, dans le cadre de la mise en œuvre des schémas pluriannuels de stratégie immobilière (SPSI) à abandonner prioritairement les sites pris en location ;
 
 - le deuxième axe consiste en la renégociation des baux privés conclus par l'État avec l’appui de prestataires sélectionnés dans le cadre de marchés publics. Après avoir renégocié ses baux franciliens avec le concours de cinq prestataires, l'État a confié la renégociation de ses baux privés en Rhône-Alpes à deux prestataires recrutés selon la même méthode ;
 

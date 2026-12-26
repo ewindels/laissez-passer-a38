@@ -43,8 +43,6 @@ Rapporteur Général,
 
 Député.
 
-——
-
 # ANNEXE N° 34
 
 # RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
@@ -276,7 +274,7 @@ Le pilotage par appel à projet, largement pratiqué aux États-Unis ou au Royau
 
 Ce nouvel effort de pilotage prend deux formes.
 
-# – D’abord, la création, puis la montée en puissance de l’Agence nationale de la recherche (ANR)
+- D’abord, la création, puis la montée en puissance de l’Agence nationale de la recherche (ANR)
 
 <!-- p. 15 -->
 <!-- entete-page: — 15 — -->
@@ -314,7 +312,7 @@ Les dépenses de rémunération (46,71 %) constituent la première destination d
 
 Les moyens de l’ANR augmenteront de 45 millions d’euros en 2009, et il est prévu de faire progresser, en particulier, de 25 %, les financements des programmes « blancs », sélectionnés en vertu de leur excellence.
 
-# – Mais aussi, le rôle d’agences de moyens désormais affirmés par les grands organismes tels que le CNRS ou l’INSERM et qui témoigne également, selon des procédures différentes, de ce souci de meilleur pilotage.
+- Mais aussi, le rôle d’agences de moyens désormais affirmés par les grands organismes tels que le CNRS ou l’INSERM et qui témoigne également, selon des procédures différentes, de ce souci de meilleur pilotage.
 
 J’observe, cependant, qu’une certaine clarification est aujourd’hui nécessaire dans la définition de ce pilotage. Les grands organismes accusent parfois l’ANR de définir de véritables programmes de recherche et, qui plus est, de le faire sans tenir compte des programmes qu’ils ont eux-mêmes définis. L’ANR répond qu’elle s’appuie sur sa propre expertise et qu’elle n’a pas pour finalité d’être subordonnée aux grands organismes. S’agissant de démarches très neuves, il convient certes de laisser à chaque institution le temps et la latitude nécessaire pour se situer, mais je pense qu’une définition plus précise du mandat de chacune d’entre elles, en matière de pilotage, sera assez rapidement nécessaire.
 

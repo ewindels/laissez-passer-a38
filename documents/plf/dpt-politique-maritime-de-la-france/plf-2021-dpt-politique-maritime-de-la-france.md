@@ -140,15 +140,15 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 Ces espaces maritimes dont dispose la France se traduisent en enjeux économiques, environnementaux, sécuritaires et géostratégiques sur la plupart des mers de la planète. Le mouvement vers une ambition maritime en France est né il y a une trentaine d’années et s’est renforcé à l’occasion du Grenelle de la mer (juillet 2009), puis au travers de la mobilisation française sur la thématique Océan à l’occasion de la COP21. Il s'est traduit en 2017 par l'adoption de la stratégie nationale pour la mer et le littoral (SNML) et les propositions d'actions élaborées par Conseil national de la mer et des littoraux et, en juillet 2020,  par la refondation d'un Ministère de la mer.  Ce nouveau ministère est chargé d'élaborer et de mettre en œuvre la politique du Gouvernement dans le domaine de la mer sous ses divers aspects, nationaux et internationaux, notamment en matière d'économie maritime, de rayonnement et d'influence maritimes. Le décret d'attribution du ministre de la mer indique qu'il doit travailler en lien ou conjointement avec les ministres suivants, en partageant avec eux une partie des moyens budgétaires dont ils disposent :
 
-## • ministre de l'économie, des finances et de la relance
+- ministre de l'économie, des finances et de la relance
 
-## • ministre de la transition écologique
+- ministre de la transition écologique
 
-## • ministre de l'agriculture et de l'alimentation
+- ministre de l'agriculture et de l'alimentation
 
-## • ministre de l'Europe et des affaires étrangères
+- ministre de l'Europe et des affaires étrangères
 
-## • ministre de l'éducation nationale, de la jeunesse et des sports.
+- ministre de l'éducation nationale, de la jeunesse et des sports.
 
 ## Ce Document de Politique Transversale (DPT) "Politique maritime de la France", qui fait partie des 22 documents de politique transversale présentés en annexes du projet de loi de finances 2021, prend donc une importance particulière pour éclairer l'action de ce nouveau ministère très "transversal".
 
@@ -173,35 +173,35 @@ Ces actions concernent directement la protection sociale et la formation des mar
 
 ## Les principales contributions budgétaires des ministères (AE LFI 2020) à la politique maritime de la France sont :
 
-## • Ministère de la mer : 965 millions d’euros, représentant 43,8 % du montant total du DPT maritime
+- Ministère de la mer : 965 millions d’euros, représentant 43,8 % du montant total du DPT maritime
 
-## • Recherche Enseignement supérieur et Innovation : 370 millions d’euros d’AE, représentant 16,8 % du montant total du DPT maritime
+- Recherche Enseignement supérieur et Innovation : 370 millions d’euros d’AE, représentant 16,8 % du montant total du DPT maritime
 
-## • Transition écologique : 355 millions d’euros d’AE, représentant 16,1 % du montant total du DPT maritime
+- Transition écologique : 355 millions d’euros d’AE, représentant 16,1 % du montant total du DPT maritime
 
-## • Action et comptes publics : 142 millions d’euros d’AE, représentant 6,4 % du montant total du DPT maritime
+- Action et comptes publics : 142 millions d’euros d’AE, représentant 6,4 % du montant total du DPT maritime
 
-## • Armées : 103 millions d’euros d’AE, représentant 4,7 % du montant total du DPT maritime
+- Armées : 103 millions d’euros d’AE, représentant 4,7 % du montant total du DPT maritime
 
-## • Intérieur : 102 millions d’euros d’AE, représentant 4,6 % du montant total du DPT maritime
+- Intérieur : 102 millions d’euros d’AE, représentant 4,6 % du montant total du DPT maritime
 
-## • Agriculture et alimentation : 60 millions d’euros d’AE, représentant 2,7 % du montant total du DPT maritime
+- Agriculture et alimentation : 60 millions d’euros d’AE, représentant 2,7 % du montant total du DPT maritime
 
-## • le restant des autres ministères contribuant, au total, pour 108 millions d’euros d’AE, représentant 4,9 % du montant total du DPT maritime
+- le restant des autres ministères contribuant, au total, pour 108 millions d’euros d’AE, représentant 4,9 % du montant total du DPT maritime
 
 ## Le total des programmes contribuant au présent DPT (2,205 milliards d’euros d'AE en 2020) se répartit sur les six thèmes d’action suivants, de façon inégale :
 
-## • Retraite et sécurité sociale des marins (809 millions d’euros d’AE en 2020), représentant 36,7% du DPT maritime.
+- Retraite et sécurité sociale des marins (809 millions d’euros d’AE en 2020), représentant 36,7% du DPT maritime.
 
-## • Recherche, Formation et Culture (416 millions d’euros d’AE en 2020), représentant 18,9% du DPT maritime.
+- Recherche, Formation et Culture (416 millions d’euros d’AE en 2020), représentant 18,9% du DPT maritime.
 
-## • Administration, gouvernance (338 millions d’euros d’AE en 2020), représentant 15,3% du DPT maritime.
+- Administration, gouvernance (338 millions d’euros d’AE en 2020), représentant 15,3% du DPT maritime.
 
-## • Soutien à l’économie bleue (341 millions d’euros d’AE en 2020) représentant 15,5% du DPT maritime.
+- Soutien à l’économie bleue (341 millions d’euros d’AE en 2020) représentant 15,5% du DPT maritime.
 
-## • Contrôles d’activité et sûreté maritime (246 millions d’euros d’AE en 2020, dont une partie au titre de la lutte contre les pollutions marines et contre les pêches illégales), représentant 11,2% du DPT maritime.
+- Contrôles d’activité et sûreté maritime (246 millions d’euros d’AE en 2020, dont une partie au titre de la lutte contre les pollutions marines et contre les pêches illégales), représentant 11,2% du DPT maritime.
 
-## • Protection de l’environnement marin et littoral (54 millions d’euros d’AE en 2020), représentant 2,5% du DPT maritime)
+- Protection de l’environnement marin et littoral (54 millions d’euros d’AE en 2020), représentant 2,5% du DPT maritime)
 
 Il est à noter que ce document de politique transversale ne prend pas en compte la dépense fiscale représentée par les exonérations fiscales diverses adoptées en soutien de l’économie bleue, comme la dépense fiscale de 600 millions d’euros en 2019 (estimation 2020 non disponible) représentée par l’exonération de taxe intérieure de consommation pour les produits pétroliers utilisés par le transport maritime et la pêche, en forte augmentation (2017 = 472 M€; 2018 = 577 M€ ;  2019 = 658 M€ /source : page 248 du  PLF 2019 / Annexes Évaluation des Voies et Moyens II/ Chiffrages des mesures considérées comme des modalités de calcul de l’impôt).
 

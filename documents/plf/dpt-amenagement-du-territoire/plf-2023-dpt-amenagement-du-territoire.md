@@ -138,15 +138,15 @@ Le ministère de la Transition écologique et de la Cohésion des territoires es
 
 ##### La politique d’aménagement du territoire est construite autour de cinq principes fondamentaux :
 
-##### • le principe de répartition : assurer la meilleure distribution possible des richesses sur le territoire ;
+- le principe de répartition : assurer la meilleure distribution possible des richesses sur le territoire ;
 
-##### • le principe de création : instaurer, sur l’ensemble du territoire, les conditions et les mécanismes locaux qui favorisent le développement des activités et des emplois ;
+- le principe de création : instaurer, sur l’ensemble du territoire, les conditions et les mécanismes locaux qui favorisent le développement des activités et des emplois ;
 
-##### • le principe de compensation : corriger les inégalités territoriales en soutenant les espaces en difficulté ;
+- le principe de compensation : corriger les inégalités territoriales en soutenant les espaces en difficulté ;
 
-##### • le principe de protection : préserver les richesses environnementales et culturelles des atteintes potentielles ;
+- le principe de protection : préserver les richesses environnementales et culturelles des atteintes potentielles ;
 
-##### • le principe de coopération : construire la politique d’aménagement du territoire avec l’ensemble des acteurs concernés.
+- le principe de coopération : construire la politique d’aménagement du territoire avec l’ensemble des acteurs concernés.
 
 ##### Les axes stratégiques de la politique d’égalité et de cohésion des territoires
 
@@ -158,11 +158,11 @@ Ces deux orientations expriment la volonté de l’État d’harmoniser, dans un
 
 Ces programmes ne sont pas tous spécifiquement consacrés à la politique d’aménagement, de développement et de cohésion des territoires mais certains de leurs dispositifs y concourent. Au sein de chaque programme, une analyse a été conduite pour identifier, parmi les objectifs et indicateurs de performance et les crédits inscrits sur les actions et sous-actions, les données directement concernées et à ce titre devant être intégrées au DPT, à partir des trois critères suivants :
 
-##### • cofinancement d’une politique conduite par la DGCL et l’ANCT ;
+- cofinancement d’une politique conduite par la DGCL et l’ANCT ;
 
-##### • mise en œuvre d’une politique discriminante entre territoires selon leurs caractéristiques ;
+- mise en œuvre d’une politique discriminante entre territoires selon leurs caractéristiques ;
 
-##### • impact important sur la structuration des territoires en termes d’occupation de l’espace, de localisation des activités économiques et des populations, de mobilité, de préservation des paysages et des milieux naturels.
+- impact important sur la structuration des territoires en termes d’occupation de l’espace, de localisation des activités économiques et des populations, de mobilité, de préservation des paysages et des milieux naturels.
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2023 Présentation stratégique de la politique transversale Aménagement du territoire DPT 9 -->
@@ -4259,7 +4259,7 @@ Dans le cadre de la préparation de la génération 2021-2027 des contrats de pl
 
 - Une démarche ascendante qui part des attentes et des besoins des territoires ;
 
-##### • Un élargissement du périmètre de contractualisation à de nouvelles thématiques ;
+- Un élargissement du périmètre de contractualisation à de nouvelles thématiques ;
 
 - La mise en œuvre de la différenciation territoriale avec des CPER dont le contenu et la maquette seront différents en fonction des enjeux régionaux ;
 
@@ -4300,8 +4300,6 @@ Pour l’élaboration de leur CRTE, près de 400 territoires ont bénéficié en
 - 847 périmètres CRTE ont été définis, dont 80 % portés à l’échelle d’un établissement public de coopération intercommunale (EPCI) à fiscalité propre et 20 % à l’échelle d’un groupement d’EPCI ;
 
 - 828 CRTE ont été signés, soit un taux d’avancement de 97 %.
-
-•
 
 L’objectif est dorénavant que tous les CRTE encore en préparation soient signés dans les meilleurs délais.
 

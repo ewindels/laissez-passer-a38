@@ -2507,11 +2507,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 4 793 704 478 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5820,11 +5816,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 48 811 616 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7774,11 +7766,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 60 970 914 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9750,9 +9738,9 @@ Ces actions de l’OFB en 2024 montrent un engagement fort pour protéger la bio
 
 Chiffres-clés 2024 (hors police) : · Publications d’articles scientifiques : Plus de 100 articles par an dans des revues à comité de lecture.
 
-· Cartographie des habitats : 60 départements couverts pour une couverture nationale attendue en 2026. · Données partagées par les citoyens via l’application INPN-Espèces : Plus de 1 million de données. · Visites annuelles du portail INPN : 4 millions de visites.
+- Cartographie des habitats : 60 départements couverts pour une couverture nationale attendue en 2026. · Données partagées par les citoyens via l’application INPN-Espèces : Plus de 1 million de données. · Visites annuelles du portail INPN : 4 millions de visites.
 
-· Visites annuelles du portail Eaufrance : 800 000 visites. · Portails de données lancés : Data.ofb.fr, Cartotheque.ofb.fr, et Wxs.ofb.fr pour la diffusion des jeux de données, cartes géographiques, et données géographiques sous forme de webservices. · Données sur l’inventaire du patrimoine naturel (SINP) : Plus de 30 millions de nouvelles données sur les espèces en 2024, et plus de 610 millions de données sur les habitats.
+- Visites annuelles du portail Eaufrance : 800 000 visites. · Portails de données lancés : Data.ofb.fr, Cartotheque.ofb.fr, et Wxs.ofb.fr pour la diffusion des jeux de données, cartes géographiques, et données géographiques sous forme de webservices. · Données sur l’inventaire du patrimoine naturel (SINP) : Plus de 30 millions de nouvelles données sur les espèces en 2024, et plus de 610 millions de données sur les habitats.
 
 Concernant la rationalisation des fonctions supports, notamment au niveau des sites immobiliers, on peut noter une réduction de 62 sites entre début 2020 et fin 2024 conformément au SPSI de l’établissement, pour une cible prévue à 245 implantations à horizon fin 2025. Quelques grands projets de travaux ont été menés en 2024 grâce à l’aide de la DIE et du ministère chargé de l’environnement pour regrouper des équipes, rénover et entretenir des bâtis vieillissants, et améliorer leur performance énergétique (livraison de la rénovation de l’ancienne trésorerie de Rochefort, travaux bien avancés à Argelès-sur-Mer pour le futur site du parc naturel marin ou encore la vente du bâtiment boulevard Wagram à Paris). Par ailleurs, un travail important a été réalisé depuis fin 2022 pour répondre à l’exigence de sobriété énergétique des propriétés (ou biens domaniaux exclusifs) de l’OFB, en réponse à la demande de la DIE, notamment s’agissant des deux centres de formation, etc. Par ailleurs plus d’une cinquantaine de véhicules électriques et une centaine de vélos à assistance électrique ont été acquis en 2024.
 
@@ -11357,11 +11345,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 6 982 026 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -11896,11 +11880,11 @@ Cinq axes prioritaires ont été identifiés dans ce nouveau COP :
 
 - Contribuer de manière déterminante à la sécurité des personnes et des biens, en particulier en progressant dans l’anticipation des phénomènes météorologiques dangereux.
 
-##### ► Accompagner les partenaires et clients de Météo-France dans leurs démarches d’adaptation au changement climatique.
+- Accompagner les partenaires et clients de Météo-France dans leurs démarches d’adaptation au changement climatique.
 
 - Innover et anticiper les nouveaux besoins de services. Météo-France continue à automatiser certaines de ses productions afin de permettre aux prévisionnistes de l’établissement de se consacrer aux expertises aux enjeux les plus importants et aux interactions avec ses usagers et clients. L’établissement poursuivra sa politique de données publiques au service de la croissance et de l’innovation.
 
-##### ► Stimuler la réactivité et l’innovation.
+- Stimuler la réactivité et l’innovation.
 
 - Affirmer la responsabilité sociétale de l’établissement. En 2024, les principales réalisations de l’établissement ont été les suivantes :
 
@@ -12988,8 +12972,6 @@ Mode de calcul :
 
 - dénominateur = nombre total de passage en vigilance crues jaune, orange ou rouge (N2) ;
 
-•
-
 Source des données : service central Vigicrues.
 
 ##### ANALYSE DES RESULTATS
@@ -14027,11 +14009,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 584 661 149 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -16723,11 +16701,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 2 896 113 085 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -18979,11 +18953,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 222 645 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -20986,11 +20956,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 414 605 530 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -23077,11 +23043,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 1 826 429 432 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

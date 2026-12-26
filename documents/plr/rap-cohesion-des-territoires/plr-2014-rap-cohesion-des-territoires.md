@@ -691,9 +691,7 @@ Sous indicateur 4 : Ratio des crédits couverts par un contrat pluriannuel
 
 Mode de calcul :
 
-- Numérateur : montant total des crédits versés par le programme aux opérateurs ayant signé avec les services de l’Etat un contrat pluriannuel
-
-(CPOM ; CPO)
+- Numérateur : montant total des crédits versés par le programme aux opérateurs ayant signé avec les services de l’Etat un contrat pluriannuel (CPOM ; CPO)
 
 - Dénominateur : montant total des crédits versés par le programme aux opérateurs AHI (crédits déconcentrés dédiés aux dispositifs de veille sociale, d’hébergement d’urgence et de logement adapté)
 
@@ -2078,7 +2076,9 @@ La totalité de la réserve de précaution d’un montant de 357 327 828 €, a 
 
 Compte tenu des besoins de financement au titre des dépenses d’aides personnelles au logement, il a été nécessaire d’augmenter le montant de la subvention d’équilibre prévue pour le FNAL. Ont ainsi été mobilisés :
 
-– 21 974 € de crédits non consommés en fin d’année de l’action 3 « garantie des risques locatifs » ; – 18 006 000 € ouverts en LFR du 8 août 2014 ; – 69 828 707 € ouverts en LFR du 29 décembre 2014.
+- 21 974 € de crédits non consommés en fin d’année de l’action 3 « garantie des risques locatifs » ;
+- 18 006 000 € ouverts en LFR du 8 août 2014 ;
+- 69 828 707 € ouverts en LFR du 29 décembre 2014.
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Aide à l'accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLR 2014 -->

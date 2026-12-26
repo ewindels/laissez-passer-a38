@@ -19,9 +19,7 @@ errata: []
 
 <!-- p. 1 -->
 
-—
-
-—  1  —
+- 1 —
 
 # Nos 13
 
@@ -160,8 +158,6 @@ RIS
 Député
 
 és
-
-——
 
 TOME I
 
@@ -587,9 +583,7 @@ Pour mener à bien la concertation, le ministère de la Justice a ouvert cinq ch
 
 - le deuxième, relatif à l’amélioration et à la simplification de la procédure pénale, confié à MM. Jacques Beaume, procureur général honoraire, et Franck Natali, avocat au barreau de l’Essonne et ancien bâtonnier, en vue d’accroître l’efficacité de la procédure pénale au profit du justiciable, des magistrats et des enquêteurs mais dans le respect des droits et libertés (3) ;
 
-- le troisième, dédié à l’amélioration et à la simplification de la procédure civile, dont les référents étaient Mme Frédérique Agostini, présidente du tribunal de grande instance de Melun, et M. Nicolas Molfessis, professeur de droit privé à l’université Panthéon-Assas, visant à simplifier la procédure civile en première
-
-(1) Rapport (n° 808, XVe législature) fait par les groupes de travail sur la détention au nom de la commission des Lois de l’Assemblée nationale, Repenser la prison pour mieux réinsérer, mars 2018. (2) J-F. Beynel et D. Casas, Transformation numérique. (3) J. Beaume et F. Natali, Amélioration et simplification de la procédure pénale.
+- le troisième, dédié à l’amélioration et à la simplification de la procédure civile, dont les référents étaient Mme Frédérique Agostini, présidente du tribunal de grande instance de Melun, et M. Nicolas Molfessis, professeur de droit privé à l’université Panthéon-Assas, visant à simplifier la procédure civile en première (1) Rapport (n° 808, XVe législature) fait par les groupes de travail sur la détention au nom de la commission des Lois de l’Assemblée nationale, Repenser la prison pour mieux réinsérer, mars 2018. (2) J-F. Beynel et D. Casas, Transformation numérique. (3) J. Beaume et F. Natali, Amélioration et simplification de la procédure pénale.
 
 <!-- p. 22 -->
 <!-- entete-page: — 22 — -->
@@ -1145,7 +1139,7 @@ Lors de l’examen en séance, un amendement présenté par les rapporteurs cont
 <!-- p. 50 -->
 <!-- entete-page: — 50 — -->
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Deux amendements ont été adoptés à l’article 1er à l’initiative du Gouvernement, tendant à rétablir la version initiale de cet article, et 16 sur le rapport annexé – 14 à l’initiative du Gouvernement et deux à l’initiative de M. Philippe Gosselin (LR).
 
@@ -1254,18 +1248,18 @@ Article 1er bis Programmation de la progression du nombre des conciliateurs de j
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à programmer la hausse annuelle du recrutement de conciliateurs de justice afin de porter leur nombre à 3 420 en 2022.
 
 <!-- p. 54 -->
 <!-- entete-page: — 54 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a été introduit par un amendement adopté lors de l’examen en commission à l’initiative des rapporteurs. Un amendement de coordination présenté par les rapporteurs afin d’ajuster la période de programmation de 2019 à 2022 a été adopté lors de l’examen en séance, contre l’avis du Gouvernement. Le Gouvernement a également présenté un amendement, rejeté par le Sénat, tendant à supprimer cet article.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement, un amendement tendant à supprimer cet article a été adopté.
 
@@ -1312,7 +1306,7 @@ Article 1er ter Rapport annuel au Parlement sur l’exécution de la présente l
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à prévoir jusqu’à 2022 la présentation au Parlement d’un rapport annuel du Gouvernement sur l’exécution de la présente loi de programmation, préalablement au débat d’orientation des finances publiques, afin d’assurer chaque année le suivi régulier de l’exécution de celle-ci.
 
@@ -1321,11 +1315,11 @@ Le présent article vise à prévoir jusqu’à 2022 la présentation au Parleme
 <!-- p. 56 -->
 <!-- entete-page: — 56 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a été introduit par un amendement adopté lors de l’examen en commission à l’initiative des rapporteurs.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de la Présidente de la Commission Mme Yaël Braun-Pivet, deux amendements ont été adoptés tendant à prévoir la présentation au Parlement de deux rapports du Gouvernement relatifs, d’une part, à la mise en place des structures d’accompagnement vers la sortie et, d’autre part, à l’évaluation de la récidive selon le parcours des personnes détenues.
 
@@ -1347,7 +1341,7 @@ Article 2 (art. 22-1, 22-2 et 22-3 de la loi n° 95-125 du 8 février 1995 relat
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à :
 
@@ -1362,17 +1356,17 @@ Le présent article vise à :
 
 - prévoir une obligation de tentative préalable d’une conciliation, médiation ou procédure participative avant la saisine du tribunal de grande instance, à peine d’irrecevabilité, pour les litiges inférieurs à un certain montant et ceux relatifs à un conflit de voisinage.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 L’article 4 de la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle a instauré une obligation de tentative préalable de conciliation avant la saisine du tribunal d’instance, à peine d’irrecevabilité.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 À l’initiative des rapporteurs, deux amendements ont été adoptés lors de l’examen en commission afin, d’une part, de maintenir l’interdiction faite au juge de désigner un médiateur pour procéder aux tentatives préalables de conciliation dans le cadre de la procédure de divorce et de séparation de corps, et, d’autre part, de supprimer l’extension de la tentative préalable obligatoire de conciliation, médiation, et procédure participative avant la saisine du tribunal de grande instance.
 
 Lors de l’examen en séance publique, le Gouvernement a présenté un amendement, rejeté par le Sénat, tendant à rétablir les dispositions supprimées en commission.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement, deux amendements ont été adoptés afin de rétablir la version initiale de cet article.
 
@@ -1468,11 +1462,11 @@ du XXIe siècle) Encadrement juridique et certification des services en ligne de
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article confère un cadre juridique à l’activité des services en ligne de résolution des litiges et prévoit une certification facultative de ces derniers en fonction du respect de plusieurs obligations tenant à leur fonctionnement.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 À l’initiative des rapporteurs, trois amendements, dont un de précision, ont été adoptés lors de l’examen de cet article en commission afin notamment de procéder à une distinction entre l’arbitrage et les autres modes de règlement amiable des litiges, d’étendre l’encadrement juridique aux services en ligne d’aide à la saisine des juridictions, de prévoir que les sentences arbitrales peuvent être rendues sous forme électronique et de rendre obligatoire la certification préalable des plateformes par le ministère de la justice.
 
@@ -1483,7 +1477,7 @@ Le Gouvernement a présenté un amendement, rejeté par le Sénat, visant à ré
 <!-- p. 62 -->
 <!-- entete-page: — 62 — -->
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de la rapporteure, cinq amendements ont été adoptés visant notamment à encadrer plus précisément l’activité des services en ligne et à rétablir le caractère facultatif de leur certification.
 
@@ -1558,19 +1552,19 @@ modernisation de la justice du XXIe siècle) Extension de la représentation obl
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 4 étend le principe de la représentation obligatoire du justiciable par un avocat en matière civile, devant le tribunal paritaire des baux ruraux et en appel s’agissant du contentieux de la sécurité sociale et de l’aide sociale.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques, dite « loi Macron », a institué le défenseur syndical, salarié autorisé à assister ou représenter un autre salarié engagé dans une procédure contentieuse en première instance comme en appel. Il intervient à titre gratuit.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a exclu l’extension de la représentation obligatoire au contentieux des baux ruraux. Il a également procédé à diverses codifications du droit en vigueur dans les domaines commercial et prud’homal.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement, la Commission a apporté diverses modifications à l’article 4, revenant sur l’inscription dans la loi des règles de représentation devant le tribunal de commerce et prévoyant des modalités particulières de représentation en matière de contentieux de l’aide et de la sécurité sociales.
 
@@ -1617,7 +1611,7 @@ Enfin, le principe selon lequel le ministère d’avocat est obligatoire devant 
 
 - en matière commerciale pour les entreprises qui relèvent du tribunal de grande instance (8) dans le contentieux des baux commerciaux (9) et dans le cadre de procédures collectives (10) ;
 
-# – dans le contentieux de l’exécution de première instance (11) ;
+- dans le contentieux de l’exécution de première instance (11) ;
 
 - dans les contentieux fiscaux (12), douaniers (13) et de l’expropriation (14), en première instance comme en appel.
 
@@ -1710,9 +1704,7 @@ Outre deux amendements rédactionnels, la Commission a adopté trois amendements
 
 - sur les suggestions du Gouvernement et de Mme Nadia Ramassamy (LR), elle a souhaité maintenir au rang règlementaire le principe de libre assistance et représentation des parties en matière commerciale, principe permettant aux parties de se défendre elles-mêmes ou d’être assistées ou représentées par toute personne de leur choix qu’énoncent les articles 853 du code de procédure civile et R. 662-2 du code de commerce. Cette position est conforme à la jurisprudence du Conseil constitutionnel (1) ;
 
-- enfin, sur proposition du Gouvernement, elle a modifié l’article L. 142-9 du code de la sécurité sociale aux termes duquel, en première instance, les parties se défendent elles-mêmes (2). En effet, cette disposition ne mentionne pas la possibilité pour les autorités administratives parties à l’instance – maison départementale des personnes handicapées (MDPH) ou président du conseil départemental – d’être représentées par un de leurs agents. Même si elle n’a jusqu’à aujourd’hui pas conduit les tribunaux du contentieux de l’incapacité à écarter une telle représentation, la Commission a préféré en faire mention
-
-(1) Ces dispositions sont antérieures à la loi n° 71-1130 du 31 décembre 1971 portant réforme de certaines professions judiciaires et juridiques. Dans sa décision n° 85-139 L du 8 août 1985, Nature juridique de dispositions contenues dans des textes relatifs à la sécurité sociale, le Conseil constitutionnel a indiqué, concernant les règles d’assistance et de représentation devant les conseils régionaux de discipline, que celles-ci s’inscrivent dans le cadre des exceptions au monopole des avocats défini par la loi du 31 décembre 1971 : « la désignation des personnes ou organismes autorisés à agir devant les conseils régionaux de discipline concerne une procédure administrative et est de nature réglementaire ; (…) les règles de représentation devant ces conseils qui s’inscrivent dans le cadre des exceptions au monopole des avocats défini par la loi du 31 décembre 1971 sont de nature réglementaire ». Le même raisonnement prévaut devant le tribunal de commerce : les dérogations au monopole de représentation par avocat sont antérieures à la loi de 1971 et ont vocation à rester de niveau réglementaire. (2) Cette rédaction est issue de la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du
+- enfin, sur proposition du Gouvernement, elle a modifié l’article L. 142-9 du code de la sécurité sociale aux termes duquel, en première instance, les parties se défendent elles-mêmes (2). En effet, cette disposition ne mentionne pas la possibilité pour les autorités administratives parties à l’instance – maison départementale des personnes handicapées (MDPH) ou président du conseil départemental – d’être représentées par un de leurs agents. Même si elle n’a jusqu’à aujourd’hui pas conduit les tribunaux du contentieux de l’incapacité à écarter une telle représentation, la Commission a préféré en faire mention (1) Ces dispositions sont antérieures à la loi n° 71-1130 du 31 décembre 1971 portant réforme de certaines professions judiciaires et juridiques. Dans sa décision n° 85-139 L du 8 août 1985, Nature juridique de dispositions contenues dans des textes relatifs à la sécurité sociale, le Conseil constitutionnel a indiqué, concernant les règles d’assistance et de représentation devant les conseils régionaux de discipline, que celles-ci s’inscrivent dans le cadre des exceptions au monopole des avocats défini par la loi du 31 décembre 1971 : « la désignation des personnes ou organismes autorisés à agir devant les conseils régionaux de discipline concerne une procédure administrative et est de nature réglementaire ; (…) les règles de représentation devant ces conseils qui s’inscrivent dans le cadre des exceptions au monopole des avocats défini par la loi du 31 décembre 1971 sont de nature réglementaire ». Le même raisonnement prévaut devant le tribunal de commerce : les dérogations au monopole de représentation par avocat sont antérieures à la loi de 1971 et ont vocation à rester de niveau réglementaire. (2) Cette rédaction est issue de la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du
 
 XXIe siècle. Elle reprend les dispositions de l’actuel article L. 144-3 du code de la sécurité sociale qui précise qui peut assister ou représenter les parties devant les tribunaux des affaires de sécurité sociale (TASS) et les tribunaux du contentieux de l’incapacité (TCI).
 
@@ -1742,21 +1734,21 @@ preuve des actes de l’état civil dressés en Algérie) Compétence des notair
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 5 confère aux notaires le traitement des demandes de délivrance de certains actes de notoriété et leur attribue de manière exclusive le recueil du consentement en matière d’assistance à la procréation avec tiers donneur.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 L’article 317 du code civil, relatif à la délivrance d’actes de notoriété constatant la possession d’état établissant la filiation, a été modifié pour la dernière fois par la loi n° 2011-1862 du 13 décembre 2011 relative à la répartition des contentieux et à l’allégement de certaines procédures juridictionnelles, afin de préciser que la demande doit être formulée auprès du tribunal d’instance du lieu de naissance de l’enfant ou du domicile des parents.
 
 L’article 311-20 du code civil, relatif au recueil, par le juge ou le notaire, du consentement en cas d’assistance médicale à la procréation avec un tiers donneur, a été modifié en dernier lieu par l’ordonnance n° 2005-759 du 4 juillet 2005, pour en actualiser la rédaction.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a supprimé les dispositions qui prévoient que seul le notaire est compétent pour recueillir le consentement en matière d’assistance à la procréation avec tiers donneur.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement et avec l’avis favorable de votre rapporteure, la Commission a rétabli la compétence exclusive des notaires en matière de recueil de consentement à l’assistance médicale à la procréation en cas de recours à un tiers donneur et l’a étendue à la procédure d’accueil d’embryon. À l’initiative de votre rapporteure et avec l’avis favorable du Gouvernement, la Commission a également exonéré de droits d’enregistrement ces deux procédures.
 
@@ -1872,7 +1864,7 @@ Le I de l’article 5 modifie l’article 317 du code civil afin de confier aux 
 
 Les II à V de l’article 5 transfèrent aux notaires l’établissement des actes de notoriété destinés à suppléer les actes de l’état civil dont les originaux ont été détruits ou sont disparus à la suite d’un sinistre ou de faits de guerre.
 
-● Le III abroge la loi du 20 juin 1920 tandis que le II intègre certaines de ses dispositions au sein de l’article 46 du code civil, relatif aux preuves à fournir en l’absence de registres (2).
+- Le III abroge la loi du 20 juin 1920 tandis que le II intègre certaines de ses dispositions au sein de l’article 46 du code civil, relatif aux preuves à fournir en l’absence de registres (2).
 
 (1) 2 382 couples ayant fait appel à un donneur et 818 couples à une donneuse. (2) Créé par la loi 1803-03-11 du 21 mars 1803, l’article 46 du code civil prévoit que « lorsqu’il n’aura pas existé de registres, ou qu’ils seront perdus, la preuve en sera reçue tant par titres que par témoins ; et, dans ces cas, les mariages, naissances et décès pourront être prouvés tant par les registres et papiers émanés des pères et mères décédés, que par témoins ».
 
@@ -1883,9 +1875,9 @@ Il prévoit que jusqu’à ce que la reconstitution ou la restitution des regist
 
 L’échelle des peines encourues par les requérants et les témoins est par ailleurs aggravée puisqu’ils sont passibles des peines prévues à l’article 441-4 du code pénal (dix ans d’emprisonnement et 150 000 euros d’amende).
 
-● Le IV modifie l’article 4 de la loi n° 68-671 du 25 juillet 1968 afin de transférer aux notaires la compétence de délivrer les actes supplétifs dans les mêmes conditions que celles prévues à l’article 317 du code civil précité, tel que modifié par le projet de loi.
+- Le IV modifie l’article 4 de la loi n° 68-671 du 25 juillet 1968 afin de transférer aux notaires la compétence de délivrer les actes supplétifs dans les mêmes conditions que celles prévues à l’article 317 du code civil précité, tel que modifié par le projet de loi.
 
-● Le V procède enfin aux coordinations nécessaires au sein de l’ordonnance n° 62-800 du 16 juillet 1962 facilitant la preuve des actes de l’état civil dressés en Algérie et de la loi n° 68-671 du 25 juillet 1968 relative à l’état civil des Français ayant vécu en Algérie ou dans les anciens territoires français d’outre-mer ou sous tutelle devenus indépendants, dont la suppression de la référence à la loi du 20 juin 1920.
+- Le V procède enfin aux coordinations nécessaires au sein de l’ordonnance n° 62-800 du 16 juillet 1962 facilitant la preuve des actes de l’état civil dressés en Algérie et de la loi n° 68-671 du 25 juillet 1968 relative à l’état civil des Français ayant vécu en Algérie ou dans les anciens territoires français d’outre-mer ou sous tutelle devenus indépendants, dont la suppression de la référence à la loi du 20 juin 1920.
 
 \2.  Le recueil du consentement à l’assistance médicale à la procréation dévolu aux seuls notaires
 
@@ -1916,11 +1908,11 @@ Article 6 Modalités de révision des pensions alimentaires
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 6 simplifie, à titre expérimental, la modification du montant d’une pension alimentaire en permettant, sous conditions et dans les situations les plus simples, aux caisses d’allocations familiales ou à des officiers publics et ministériels de statuer sur les demandes qui leur sont soumises par l’application d’un barème. L’objectif poursuivi consiste à réduire le délai de traitement des demandes et à permettre au juge de se consacrer aux cas les plus délicats.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les modalités de fixation et de modification des pensions alimentaires ont été modifiées par deux fois au cours des deux dernières années.
 
@@ -1931,11 +1923,11 @@ D’une part, la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la ju
 
 D’autre part, la loi n° 2016-1827 du 23 décembre 2016 de financement de la sécurité sociale pour 2017 a étendu les missions et pouvoirs des caisses d’allocations familiales en matière de recouvrement des impayés de pensions alimentaire.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Plutôt qu’habiliter le Gouvernement à légiférer par ordonnance, le Sénat a préféré rédiger l’intégralité du dispositif dans la loi et confier au pouvoir réglementaire le soin de déterminer les modalités de temps et de lieu de l’expérimentation, qu’il a par ailleurs restreinte à la seule compétence des caisses d’allocation familiales aux cas dans lesquels les parents ont trouvé un accord sur le montant révisé de la pension alimentaire.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Si la Commission a approuvé la position du Sénat privilégiant une disposition législative à l’habilitation à légiférer par ordonnance initialement sollicitée par le projet de loi, elle a adopté une série d’amendements du Gouvernement revenant sur les autres modifications apportées par les sénateurs.
 
@@ -2072,22 +2064,22 @@ Article 7 (art. 1397 du code civil) Allégement des conditions dans lesquelles l
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 7 allège les conditions dans lesquelles les époux peuvent changer de régime matrimonial en supprimant la durée minimale requise avant toute modification et l’exigence d’homologation judiciaire en présence d’enfants mineurs. L’objectif est de moderniser des règles qui ne sont plus en adéquation avec les aspirations et le rythme de vie des couples et de recentrer l’office du juge sur les seuls dossiers sensibles ou problématiques.
 
 <!-- p. 89 -->
 <!-- entete-page: — 89 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Après la déjudiciarisation de la procédure de modification des régimes matrimoniaux opérée par la loi n° 2006-728 du 23 juin 2006 portant réforme des successions, qui a pratiquement supprimé l’homologation judiciaire du changement de régime matrimonial, la loi n° 2007-308 du 5 mars 2007 portant réforme de la protection juridique des majeurs a soumis à l’autorisation préalable du juge des tutelles le changement de régime matrimonial d’une personne majeure protégée.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a maintenu l’exigence d’homologation judiciaire du changement de régime matrimonial en présence d’un enfant mineur.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Ne partageant pas les craintes exprimées par le Sénat, la Commission a rétabli la déjudiciarisation du changement de régime matrimonial en présence d’un enfant mineur sous le contrôle du notaire.
 
@@ -2183,11 +2175,11 @@ Article 8 (art. 116, 427, 431, 459, 500, 501, 507, 507-1 et 836 du code civil ; 
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Afin de recentrer l’autorité judiciaire sur ses missions essentielles, l’article 8 allège ou supprime le contrôle préalable du juge des tutelles pour certains actes de gestion patrimoniale concernant des mineurs et majeurs en tutelle dès lors que ces actes relèvent de la responsabilité du tuteur ou du devoir de conseil renforcé du professionnel intervenant à l’opération.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les règles applicables aux actes de gestion matrimoniale concernant des mineurs et majeurs en tutelle ont fait l’objet de mesures récentes de simplification et de déjudiciarisation :
 
@@ -2200,11 +2192,11 @@ Les règles applicables aux actes de gestion matrimoniale concernant des mineurs
 <!-- p. 94 -->
 <!-- entete-page: — 94 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a refusé que, en l’absence de conseil de famille, le tuteur puisse procéder seul à l’intégration dans le budget de la tutelle de la rémunération des administrateurs particuliers et la conclusion d’un contrat de gestion des valeurs mobilières
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a pleinement soutenu la démarche visant à réduire le contrôle a priori du juge des tutelles sur les personnes protégées. Non seulement elle est revenue sur la modification effectuée par le Sénat, mais elle a enrichi l’article 8 de nouveaux éléments concourant à son objectif général.
 
@@ -2384,11 +2376,11 @@ Article 8 bis (art. 63, 174, 175, 249, 249-1 [abrogé], 249-3, 249-4, 460 et 462
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Afin de garantir aux personnes protégées l’exercice de leurs droits fondamentaux, l’article 8 bis, issu d’un amendement de M. Jean Terlier et du groupe La République en marche adopté par la Commission avec le soutien du Gouvernement, leur octroie la liberté de contracter mariage. La personne chargée de la protection a qualité pour former opposition. Des conditions comparables régissent la procédure de divorce. Le choix du régime matrimonial est laissé à la discrétion de la personne chargée de la protection.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2007-308 du 5 mars 2007 portant réforme de la protection juridique des majeurs a consacré les principes de nécessité, subsidiarité et proportionnalité, conduisant à ne prononcer une mesure de protection judiciaire qu’au regard du degré d’altération des facultés personnelles des majeurs protégés.
 
@@ -2444,11 +2436,11 @@ Article 8 ter (art. L. 5 [abrogé], L. 64, L. 72-1 [nouveau], L. 111, L. 387-1 [
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu d’un amendement de M. Jean Terlier et du groupe La République en marche adopté par la Commission avec le soutien du Gouvernement, l’article 8 ter retire au juge des tutelles la possibilité de priver du droit de vote les personnes protégées. Il énonce également des conditions restrictives en matière de procuration électorale afin que le droit de suffrage des personnes protégées ne soit pas objet d’abus.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées a mis fin à l’interdiction d’inscrire les personnes sous tutelle sur les listes électorales sous condition d’autorisation par le juge.
 
@@ -2486,11 +2478,11 @@ droit et des procédures dans les domaines de la justice et des affaires extéri
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu d’un amendement de Mme Caroline Abadie (LaREM) adopté par la Commission avec le soutien du Gouvernement, l’article 8 ter repousse à 2035 la date à laquelle les mesures de protection édictées au plus tard en 2015 devront faire l’objet d’une révision.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2007-308 du 5 mars 2007 portant réforme de la protection juridique des majeurs a posé le principe d’une révision périodique des mesures de protection.
 
@@ -2534,19 +2526,19 @@ Article 9 Compétence de la Caisse des dépôts et consignations pour la gestion
 
 Rétabli par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 9 transfère à la Caisse des dépôts et consignations la gestion des sommes provenant de saisies de rémunérations et des consignations pour expertise. Cette tâche est assurée actuellement par les régies des greffes des tribunaux.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les modalités de gestion et de répartition des sommes saisies sur des rémunérations et des consignations pour expertise relèvent principalement de dispositions réglementaires.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a supprimé l’article 9.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a rétabli l’article 9.
 
@@ -2669,18 +2661,18 @@ Article 9 bis (art. L. 125-1, L. 311-5, L. 322-1, L. 322-4 et L. 433-2 du code d
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu d’un amendement du Gouvernement adopté en séance publique par le Sénat, l’article 9 bis modifie la procédure de saisie immobilière en favorisant la vente au meilleur prix. Il permet de procéder dans un même mouvement à la saisie de plusieurs immeubles. Il autorise également la vente de gré à gré de l’immeuble après que sa vente forcée a été ordonnée par le juge.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les articles visés du code des procédures civiles d’exécution n’ont pas été modifiés depuis la création dudit code par l’ordonnance n° 2011-1895 du 19 décembre 2011.
 
 <!-- p. 113 -->
 <!-- entete-page: — 113 — -->
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement de Mme Typhanie Degois (LaREM) facilitant la mise en œuvre de la procédure simplifiée de recouvrement des petites créances.
 
@@ -2751,13 +2743,13 @@ art. L. 151 A du livre des procédures fiscales) Transmission électronique des 
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu d’un amendement de la rapporteure adopté par la Commission avec le soutien du Gouvernement, l’article 9 ter améliore l’efficacité des procédures de saisie-attribution et de saisie conservatoire des créances de sommes d’argent en imposant aux établissements bancaires la transmission électronique des actes de ces procédures.
 
 Il met aussi la loi en conformité avec le règlement européen n° 655/2014 du 15 mai 2014 portant création d’une procédure d’ordonnance européenne de saisie conservatoire des comptes bancaires.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Aucune.
 
@@ -2797,19 +2789,19 @@ Article 10 Modernisation des modalités de délivrance des apostilles et légali
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 10 habilite le Gouvernement à légiférer par ordonnance pour décharger le ministère public de tâches de nature administrative consistant à garantir la véracité de la signature et la qualité de la personne signataire de documents établis par les autorités françaises (apostilles et légalisations).
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Le régime des légalisations a été modifié par la loi n° 2009-526 du 12 mai 2009 de simplification et de clarification du droit et d’allégement des procédures, qui a supprimé la mention dans la loi du principe de légalisation des actes publics étrangers.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a adopté sans modification l’habilitation demandée par le Gouvernement. Il s’est borné à disjoindre le III de l’article 10, comportant une mesure sans rapport et dont il a fait un article 10 bis autonome.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a apporté à l’article 10 une modification de nature rédactionnelle.
 
@@ -2880,19 +2872,19 @@ Article 10 bis (art. L. 651-2 du code de la construction et de l’habitation) A
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Dans la rédaction initiale du projet de loi, le III de l’article 10 dispensait le ministère public de déposer des conclusions dans les procédures de changement irrégulier d’usage de locaux d’habitation jugées par le président du tribunal de grande instance.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle a transféré au maire ou à l’Agence nationale de l’habitat (ANAH) la compétence qui était auparavant dévolue au ministère public dans le cadre de la procédure de remise en usage de logement des locaux irrégulièrement transformés.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Si le Sénat n’a apporté aucune modification de fond au dispositif proposé par le Gouvernement au III de l’article 10, il a estimé que celui-ci était dépourvu de lien avec les autres dispositions de l’article en question et qu’il convenait d’en faire un nouvel article 10 bis.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Aucune.
 
@@ -2942,11 +2934,11 @@ Article 10 ter (art. L. 3332-3 et L. 3332-4-1 du code de la santé publique)
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu d’un amendement de la rapporteure adopté par la Commission avec le soutien du Gouvernement, l’article 10 ter retire au procureur de la République la mission de contrôle des débits de boissons que lui attribue le code de la santé publique.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2017-86 du 27 janvier 2017 relative à l’égalité et à la citoyenneté a mis fin à l’exigence de nationalité française ou européenne pesant sur l’exploitant d’un débit de boissons.
 
@@ -2973,22 +2965,22 @@ Article 11 (art. L. 444-2, L. 444-7 et L. 950-1 du code de commerce) Révision d
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 11 modifie les règles de fixation des tarifs des professions réglementées du droit. Il est proposé qu’ils soient désormais fixés sur la base d’un objectif de taux de résultat moyen. Des remises peuvent être consenties pour certaines prestations et au-delà d’un certain montant d’émolument.
 
 <!-- p. 125 -->
 <!-- entete-page: — 125 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques, dite « loi Macron », a instauré un dispositif de régulation tarifaire des professions réglementées du droit basé sur le principe d’orientation des tarifs vers les coûts.
 
-# ➢ Modifications apportées par le Sénat
+# Modifications apportées par le Sénat
 
 Le Sénat a apporté à cet article des modifications de nature rédactionnelle.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté l’article 11 sans modification.
 
@@ -3069,11 +3061,11 @@ officiers ministériels) Prestation de serment des officiers publics et ministé
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu d’un amendement de la rapporteure adopté par la Commission avec le soutien du Gouvernement, l’article 11 bis simplifie et modernise le régime des prestations de serment des officiers publics et ministériels.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les dispositions visées par le présent article n’ont connu aucune modification depuis la loi n° 73-546 du 25 juin 1973 relative à la discipline et au statut des notaires et de certains officiers ministériels.
 
@@ -3125,21 +3117,21 @@ publique) Réforme de la procédure de divorce contentieux
 
 Rétabli par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 12 supprime au sein du corpus des règles communes aux divorces de nature contentieuse la phase préliminaire, relative à la tentative de conciliation, et propose de favoriser le recours au divorce accepté.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Le régime procédural du divorce a été modifié en dernier lieu par la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle, qui a introduit le divorce par consentement mutuel conventionnel.
 
 S’agissant des divorces contentieux, leur régime a été modifié par la loi n° 2004-439 du 26 mai 2004 relative au divorce, avec comme objectif de mieux faire coïncider la procédure choisie par les époux avec la réalité de leur situation conjugale, de favoriser les accords entre les époux, d’unifier la procédure de la phase préliminaire et de concentrer autant que possible le règlement des conséquences pécuniaires et patrimoniales du divorce au moment de son prononcé.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a supprimé cet article.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement et avec, sous réserve d’un sous-amendement, l’avis favorable de votre rapporteure, la Commission a rétabli l’article 12 en le modifiant afin de prévoir la tenue systématique d’une audience de fixation des mesures provisoires en début de procédure.
 
@@ -3384,7 +3376,7 @@ Aussi, afin de mieux répondre aux attentes des justiciables en termes de réduc
 
 Il est proposé que cette section, divisée en cinq paragraphes consacrés, respectivement, à la requête initiale (article 251), à la conciliation (articles 252 à 253), aux mesures provisoires (articles 254 à 257), à l’introduction de l’instance en divorce (articles 257-1 à 258) et aux preuves (articles 259 à 259-3), soit désormais composée de trois paragraphes relatifs à l’introduction de la demande en divorce, aux mesures provisoires et aux preuves.
 
-● Dans l’organisation ainsi définie, le premier paragraphe, relatif à l’introduction de la demande en divorce, est composé des articles 251, 252 et 253 qui font l’objet d’une nouvelle rédaction qui, tout en supprimant toute référence à la conciliation, reprend et complète celle des articles 257-1, 257-2 et 258.
+- Dans l’organisation ainsi définie, le premier paragraphe, relatif à l’introduction de la demande en divorce, est composé des articles 251, 252 et 253 qui font l’objet d’une nouvelle rédaction qui, tout en supprimant toute référence à la conciliation, reprend et complète celle des articles 257-1, 257-2 et 258.
 
 L’article 251 reprend ainsi la disposition selon laquelle un époux peut introduire l’instance ou former une demande reconventionnelle pour acceptation du principe de la rupture du mariage, pour altération définitive du lien conjugal ou pour faute, en y supprimant toute référence à la conciliation.
 
@@ -3403,7 +3395,7 @@ Si l’introduction de la mention du recours possible à ces modes de règlement
 
 L’article 253 reprend la disposition selon laquelle lorsqu’il rejette définitivement la demande en divorce, le juge peut statuer sur la contribution aux charges du mariage, la résidence de la famille et les modalités de l’exercice de l’autorité parentale.
 
-● Le deuxième paragraphe, consacré aux mesures provisoires, est composé des articles 254 à 256.
+- Le deuxième paragraphe, consacré aux mesures provisoires, est composé des articles 254 à 256.
 
 Tirant les conséquences de la suppression de la tentative de conciliation, l’article 254 est modifié afin de prévoir la possibilité pour le juge de prendre des mesures provisoires non plus lors de l’audience de conciliation mais à la demande d’une des parties.
 
@@ -3411,7 +3403,7 @@ L’article 257, consacré aux mesures d’urgence qui peuvent être prises dès
 
 En revanche, les articles 255, qui dresse la liste des mesures provisoires pouvant être prises par le juge, et 256, propre aux mesures provisoires relatives à aux enfants, ne sont pas modifiés.
 
-● Le troisième paragraphe, relatif aux preuves, qui comprend les articles 259 à 259-3, n’est pas davantage modifié.
+- Le troisième paragraphe, relatif aux preuves, qui comprend les articles 259 à 259-3, n’est pas davantage modifié.
 
 <!-- p. 143 -->
 <!-- entete-page: — 143 — -->
@@ -3514,15 +3506,13 @@ Article 12 bis A (art. 238 du code civil) Réduction du délai de séparation re
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu d’un amendement de M. Jean Terlier et des membres du groupe La République en marche, ayant bénéficié d’un avis favorable du Gouvernement et de votre rapporteure, le présent article réduit de deux à un an le délai de séparation requis pour constater la cessation de la communauté de vie entre les époux, dans le cas du divorce pour altération définitive du lien conjugal prévu à l’article 238 du code civil.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La rédaction de l’article 238 n’a pas été modifiée, depuis son introduction dans le code civil par la loi n° 2004-439 du 26 mai 2004 relative au divorce.
-
-–
 
 Adopté à l’initiative du groupe La République en marche, avec l’avis favorable du Gouvernement et de votre rapporteure, et destiné à tenir compte des évolutions de la société, l’article 12 bis A réduit de deux à un an le délai de séparation requis pour constater la cessation de la communauté de vie entre les époux, dans le cas du divorce pour altération définitive du lien conjugal prévu à l’article 238 du code civil.
 
@@ -3534,18 +3524,18 @@ Article 12 bis (art. 296, 298, 301, 303 et 307 du code civil) Alignement du rég
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu d’un amendement de M. André Reichardt et plusieurs de ses collègues adopté en séance publique par le Sénat avec le soutien du Gouvernement et un avis de sagesse des rapporteurs, l’article 12 bis déjudiciarise la procédure de séparation de corps par consentement mutuel.
 
 <!-- p. 148 -->
 <!-- entete-page: — 148 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2004-439 du 26 mai 2004 relative au divorce, qui a notamment créé la procédure de divorce pour altération définitive du lien conjugal, a peu modifié les dispositions régissant la séparation de corps. Elle a limité à deux ans le délai à l’issue duquel une séparation de corps peut être convertie en divorce.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a apporté à l’article 12 bis des modifications d’ordre rédactionnel.
 
@@ -3616,15 +3606,15 @@ Article 12 ter (art. 1175 du code civil) Autorisation de la signature électroni
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu de deux amendements identiques respectivement déposés par Mme Muriel Jourda et M. André Reichardt et plusieurs de leurs collègues adoptés en séance publique par le Sénat avec le soutien des rapporteurs et contre l’avis du Gouvernement, l’article 12 ter permet que les conventions de divorce et de séparation de corps par consentement mutuel puissent être conclues par signature électronique des parties.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle a ouvert la possibilité d’un divorce sans intervention du juge, par une convention prenant la forme d’un acte sous signature privée signé par les époux, contresigné par leurs avocats et déposé au rang des minutes d’un notaire.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a précisé que la signature électronique de la convention de divorce par consentement mutuel ne dispense pas les parties d’une présence physique auprès de leurs avocats.
 
@@ -3670,19 +3660,19 @@ Article 13 (art. L. 212-5-1 et L. 212-5-2 [nouveaux] du code de l’organisation
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 13 introduit, au sein de la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle, deux nouveaux articles prévoyant le règlement de certains litiges sans audience et la création d’une procédure dématérialisée de règlement des litiges de faible montant.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Aucune.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a codifié les dispositions inscrites à l’article 13 au sein du code de l’organisation judiciaire. Il a également prévu que la procédure sans audience ne pourrait être mise en œuvre qu’à l’initiative des parties et l’a complétée avec la comparution des parties à l’audience, si le juge l’estime nécessaire ou si l’une des parties le demande. Il a enfin précisé que la procédure dématérialisée pour le règlement des litiges de faible montant serait soumise à l’accord exprès des parties et a supprimé la faculté offerte au tribunal de refuser une demande de retour à l’audience formulée par l’une des parties.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement de votre rapporteure avec l’avis favorable du Gouvernement qui vise à inclure dans le champ de la procédure dématérialisée les oppositions aux ordonnances portant injonction de payer. Elle a par ailleurs rétabli, à l’initiative du Gouvernement et avec l’avis favorable de votre rapporteure, la possibilité offerte au tribunal de rejeter la demande d’une des parties en faveur de la tenue d’une audience.
 
@@ -3790,13 +3780,13 @@ A.  LE PROJET DE LOI INITIAL
 
 S’inscrivant dans la même volonté de mieux répondre aux attentes des citoyens que la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle, l’article 13 du projet de loi en complète le chapitre II du titre Ier consacré à l’accès à la justice en y insérant deux articles, 2-1 et 2-2, afin de prévoir la possibilité de régler certains litiges sans audience et de mettre en place une procédure dématérialisée de règlement des petits litiges.
 
-● L’article 2-1 a pour objet d’étendre la possibilité du règlement d’un litige sans audience, aujourd’hui restreinte à un nombre limité de cas, à tous les contentieux portés devant le tribunal de grande instance, sous réserve de l’accord des parties. La procédure est, dans ce cas, exclusivement écrite.
+- L’article 2-1 a pour objet d’étendre la possibilité du règlement d’un litige sans audience, aujourd’hui restreinte à un nombre limité de cas, à tous les contentieux portés devant le tribunal de grande instance, sous réserve de l’accord des parties. La procédure est, dans ce cas, exclusivement écrite.
 
 Cette disposition devrait s’appliquer aussi bien en procédure écrite – où les avocats peuvent déjà être autorisés par le juge à se limiter à déposer leurs conclusions (1) –, qu’en procédure orale, où les parties doivent actuellement comparaître à une première audience avant d’être dispensées de comparaître à celle des débats (2).
 
 Il s’agit ainsi de mettre en œuvre la proposition 17 du rapport sur l’amélioration et la simplification de la procédure civile remis par Mme Frédérique Agostini et M. Nicolas Molfessis à la garde des Sceaux le 15 janvier 2018.
 
-● L’article 2-2 ouvre la possibilité d’un règlement des litiges du quotidien, autrement dénommés « petits litiges », par voie dématérialisée et sans audience.
+- L’article 2-2 ouvre la possibilité d’un règlement des litiges du quotidien, autrement dénommés « petits litiges », par voie dématérialisée et sans audience.
 
 Il s’agit de permettre la mise en œuvre de l’engagement pris par le Président de la République lors de la campagne électorale en faveur de la création d’« une procédure simple, exclusivement numérique et rapide pour le règlement des litiges de la vie quotidienne » et de traduire les propositions formulées en ce sens par le groupe de travail dirigé par M. Guy Canivet pour l’Institut Montaigne et celui conduit par Mme Frédérique Agostini et M. Nicolas Molfessis consacré au chantier de l’amélioration et de la simplification de la procédure civile.
 
@@ -3848,22 +3838,22 @@ Article 14 (art. L. 211-17 et L. 211-18 [nouveaux] du code de l’organisation j
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article prévoit le traitement dématérialisé des injonctions de payer ainsi que la désignation d’une juridiction nationale à cet effet.
 
 <!-- p. 162 -->
 <!-- entete-page: — 162 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Aucune.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a rendu la saisine dématérialisée optionnelle et a exclu du champ de compétence du tribunal national les requêtes qui relèvent des juridictions commerciales.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition du Gouvernement et avec l’avis favorable de votre rapporteure, la Commission a rétabli le caractère obligatoire du recours à la saisine dématérialisée s’agissant de la requête en injonction de payer, tout en prévoyant des exceptions pour les personnes physiques n’agissant pas à titre professionnel et non représentées par un mandataire et pour la procédure européenne d’injonction de payer. La Commission a également centralisé les contestations tendant à l’obtention de délais de paiement tout en prévoyant que les contestations au fond seront transmises au tribunal de grande instance territorialement compétent.
 
@@ -3957,7 +3947,7 @@ afin de permettre une instruction rapide des procédures d’injonction de payer
 
 Il s’agit ainsi de mettre en œuvre les propositions formulées dans le rapport dirigé par M. Guy Canivet pour l’Institut Montaigne (1) et le rapport d’amélioration et de simplification de la procédure civile présenté par Mme Frédérique Agostini et M. Nicolas Molfessis (proposition n° 7). Partant du constat selon lequel, depuis 2011, la saisine du tribunal d’instance par voie dématérialisée est juridiquement possible mais réservée aux huissiers de justice, Mme Agostini et M. Molfessis concluent en effet que cette hypothèse de saisine et de traitement dématérialisés des requêtes en injonctions de payer pourrait être étendue aux avocats et aux particuliers.
 
-● Le I de l’article 14 enrichit la sous-section 2 de la section 1 du chapitre Ier du titre Ier du livre II du code de l’organisation judiciaire, intitulée « Compétence particulière à certains tribunaux de grande instance », en y insérant un nouvel article L. 211-17 qui vise à confier à un tribunal de grande instance unique pour tout le territoire la compétence en matière de traitement des injonctions de payer.
+- Le I de l’article 14 enrichit la sous-section 2 de la section 1 du chapitre Ier du titre Ier du livre II du code de l’organisation judiciaire, intitulée « Compétence particulière à certains tribunaux de grande instance », en y insérant un nouvel article L. 211-17 qui vise à confier à un tribunal de grande instance unique pour tout le territoire la compétence en matière de traitement des injonctions de payer.
 
 Ce tribunal de grande instance spécialement désigné, qui devrait être celui de Strasbourg, connaîtra des demandes d’injonction de payer nationales et européennes.
 
@@ -3965,7 +3955,7 @@ Il connaîtra également des oppositions aux ordonnances portant injonction de p
 
 Le ministère de la Justice estime que le traitement de ce contentieux repose aujourd’hui sur 20 postes de magistrats, 3 500 vacations de magistrats à titre temporaire et 202 postes de fonctionnaires de greffe. Une des options avancées est de déléguer le traitement de ces requêtes à des greffiers expérimentés. Sur une moyenne de 50 dossiers, la Chancellerie estime que cela reviendrait à occuper une vingtaine de greffiers environ.
 
-● Le II de l’article 14 prévoit par ailleurs que les demandes d’injonctions de payer sont formées par voie dématérialisée.
+- Le II de l’article 14 prévoit par ailleurs que les demandes d’injonctions de payer sont formées par voie dématérialisée.
 
 Il précise également que les oppositions aux ordonnances portant injonction de payer sont traitées sans audience lorsque l’opposition tend exclusivement à l’obtention de délais de paiement. Il s’agit ainsi de pousser à son terme la logique posée par l’article 847-2 du code procédure civile qui permet déjà de dispenser de comparution la personne qui présente une demande incidente tendant à l’octroi de délais de paiement (2).
 
@@ -3978,7 +3968,7 @@ Montaigne, novembre 2017. (2) Sur ce sujet, voir commentaire de l’article 13.
 
 Il dispose enfin que les oppositions aux ordonnances portant injonction de payer autres que celles qui tendent à l’obtention de délais de paiement relèveront des juridictions matériellement et territorialement compétentes. Une contestation sur le droit du créancier justifie en effet que la procédure soit confiée à un juge proche des plaideurs.
 
-● En application de l’article 56 du projet de loi, l’article 14 doit entrer en vigueur à compter d’une date définie par décret en Conseil d’État et au plus tard le 1er janvier 2021.
+- En application de l’article 56 du projet de loi, l’article 14 doit entrer en vigueur à compter d’une date définie par décret en Conseil d’État et au plus tard le 1er janvier 2021.
 
 B.  LES MODIFICATIONS OPÉRÉES PAR LE SÉNAT
 
@@ -4013,19 +4003,19 @@ Article 15 Habilitation à légiférer par voie d’ordonnance pour harmoniser l
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article habilite, sur le fondement de l’article 38 de la Constitution, le Gouvernement à prendre des mesures législatives par voie d’ordonnance afin d’unifier et harmoniser le traitement des procédures d’urgences au fond, dites « comme en matière de référés » ou « en la forme des référés ».
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Si ces procédures relèvent principalement de dispositions de nature réglementaire, elles sont prévues dans la partie législative de treize codes et par six lois différentes.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a adopté un amendement rédactionnel.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Aucune.
 
@@ -4094,11 +4084,11 @@ Article 16 (art. 428, 483, 494-1, 494-3, 494-5 à 494-11 du code civil)
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article prévoit plusieurs mesures destinées à faciliter le recours à l’habilitation familiale et à étendre son champ d’application.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 L’habilitation familiale est une mesure de protection juridique des majeurs vulnérables qui n’a pas été modifiée depuis sa création par l’ordonnance n° 2015-1288 du 15 octobre 2015 portant simplification et modernisation du droit des personnes et de la famille, prise en application de la loi n° 2015-177 du
 
@@ -4107,15 +4097,13 @@ L’habilitation familiale est une mesure de protection juridique des majeurs vu
 
 16 février 2015 relative à la modernisation et à la simplification du droit et des procédures dans les domaines de la justice et des affaires intérieures.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat n’a apporté aucune modification.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement et avec l’avis favorable de votre rapporteure, la Commission a affermi les règles de subsidiarité relatives au mandat de protection future en faisant de ce dernier le premier dispositif de protection, les autres mesures, conventionnelles, légales ou judiciaires, n’ayant vocation à intervenir qu’à défaut de mise en œuvre du mandat voulu par le majeur à protéger. La Commission a par ailleurs, avec l’avis favorable de votre rapporteure, adopté un amendement déposé par le Gouvernement qui permet, dans les cas où une mesure d’habilitation familiale a été ordonnée, à toute personne intéressée, de saisir le juge des tutelles en cas de difficulté.
-
-–
 
 Introduite par l’ordonnance n° 2015-1288 du 15 octobre 2015 aux articles 494-1 à 494-12 du code civil, l’habilitation familiale est une nouvelle mesure de protection juridique des majeurs qui permet au juge des tutelles d’habiliter un ou plusieurs proches (1) d’une personne majeure qui ne peut pas manifester sa volonté (2) à la représenter ou à passer des actes en son nom.
 
@@ -4291,19 +4279,19 @@ Article 17 (art. 486, 503, 511 à 513, 513-1 [nouveau] et 514 du code civil) Ré
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article renforce les sanctions à l’égard du tuteur défaillant dans la transmission de l’inventaire et réforme les modalités du contrôle des comptes de gestion des mesures de tutelle.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les mesures relatives à l’établissement, à la vérification et à l’approbation des comptes de gestion ont été introduites dans le code civil par la loi n° 2007-308 du 5 mars 2007 portant réforme de la protection juridique des majeurs. À l’exception du changement de dénomination de « greffier en chef » en « directeur des services de greffe judiciaires » opéré par la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle, ces mesures n’ont pas été modifiées.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a prévu une gradation et un encadrement plus rigoureux du mécanisme de sanction en cas de défaillance du tuteur dans l’établissement de l’inventaire. S’agissant par ailleurs du contrôle des comptes de gestion, le Sénat a prévu un dispositif qui maintient un contrôle par défaut du greffe et a réservé la dispense d’établissement et de contrôle des comptes de gestion aux seuls mandataires familiaux.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Suivant l’avis favorable de la rapporteure, la Commission a adopté plusieurs amendements proposés par le Gouvernement qui prévoient :
 
@@ -4321,8 +4309,6 @@ Suivant l’avis favorable de la rapporteure, la Commission a adopté plusieurs 
 - le rétablissement du principe de désignation, par le juge, à défaut de contrôle interne et dès lors que la personne sous tutelle dispose d’un patrimoine important, d’un professionnel qualifié chargé de la vérification de ses comptes ;
 
 - la présentation, dans un article distinct, des modalités de transmission des comptes au juge.
-
-–
 
 Parmi les 78 397 régimes de protection ouverts en 2016, 56 % l’ont été sous la forme d’une gestion professionnelle, la gestion familiale intervenant à hauteur de 44 %. Toutefois, la répartition entre gestion professionnelle et familiale varie selon le type de mesure : la gestion professionnelle est largement majoritaire pour les curatelles (75 %) tandis qu’il est davantage fait appel à la gestion familiale en cas de tutelle (59 %) et de sauvegarde de justice (88 %).
 
@@ -4615,7 +4601,7 @@ Article 18 (art. 373-2, 373-2-6 et 373-2-10 du code civil) Renforcement de l’e
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à renforcer les pouvoirs du juge aux affaires familiales afin d’assurer l’exécution de ses décisions lorsqu’il statue sur les modalités d’exercice de l’autorité parentale. Il lui permet ainsi :
 
@@ -4625,13 +4611,13 @@ Le présent article vise à renforcer les pouvoirs du juge aux affaires familial
 
 - de saisir, au même titre que le parent intéressé, le procureur de la République aux fins de requérir le concours de la force publique pour assurer l’exécution de sa décision ou d’un accord fixant les modalités d’exercice de l’autorité parentale.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2010-769 du 9 juillet 2010 relative aux violences faites spécifiquement aux femmes, aux violences au sein des couples et aux incidences de ces dernières sur les enfants a complété l’article 373-2-6 du code civil afin de préciser que l’interdiction de sortie du territoire sans l’autorisation des deux parents susceptible d’être prononcée par le juge aux affaires familiales est inscrite au fichier des personnes recherchées par le procureur de la République.
 
 La loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle a modifié l’article 373-2-10 afin de préciser que l’injonction de rencontrer un médiateur familial prononcée par le juge à l’encontre des parents n’est pas autorisée en cas de violences commises par l’un des parents sur l’autre parent ou sur l’enfant.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a été modifié par un amendement adopté lors de l’examen en commission à l’initiative des rapporteurs afin de supprimer la possibilité de saisir le procureur de la République aux fins de requérir le concours de la force publique.
 
@@ -4640,7 +4626,7 @@ Lors de l’examen en séance, un amendement présenté par Mme Muriel Jourda (g
 <!-- p. 193 -->
 <!-- entete-page: — 193 — -->
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement, un amendement a été adopté dans le but de supprimer l’obligation préalable d’engager une démarche auprès d’un officier de police judiciaire avant de saisir le procureur de la République pour requérir le concours de la force publique.
 
@@ -4740,19 +4726,19 @@ Article 18 bis (art. 373-2-9-1 [nouveau] du code civil) Attribution du logement 
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à permettre au juge aux affaires familiales de statuer sur la jouissance du domicile, dans le cadre de la définition des modalités d’exercice de l’autorité parentale, en cas de séparation des parents non-mariés.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2016-297 du 14 mars 2016 relative à la protection de l’enfant a complété l’article 373-2-9 du code civil en précisant que la décision relative à l’exercice du droit de visite du parent qui n’héberge pas son enfant requiert une motivation spéciale lorsque ce droit de visite s’exerce dans un espace de rencontre désigné par le juge.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article est issu d’un amendement identique présenté en séance par les groupes LR, LaREM et RDSE qui a recueilli un avis favorable de la commission et de sagesse du Gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement, la Commission a adopté un amendement qui apporte plusieurs clarifications rédactionnelles et précise que le juge aux affaires familiales peut constater l’accord des parents sur le montant de l’indemnité d’occupation susceptible d’être versée par le parent occupant le logement en faveur de son ex-conjoint.
 
@@ -4821,19 +4807,19 @@ n° 78-17 du 6 janvier 1978 relative à l’informatique, aux fichiers et aux li
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à mieux définir les conditions de la mise à disposition du public des décisions de justice, en conciliant l’objectif d’ouverture de ces décisions avec la nécessaire préservation de la vie privée des personnes concernées et des secrets protégés, en harmonisant les règles applicables aux deux ordres de juridiction et en adaptant les dispositions relatives à l’accès des tiers à ces décisions par l’intermédiaire des greffes.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Le cadre juridique de la mise à disposition des décisions de justice et de leur réutilisation a été fixé par la loi du 7 octobre 2016 pour une République numérique, qui a renvoyé à un décret le soin d’en définir les modalités pratiques, et a été mis en conformité avec les règles européennes par la loi du 20 juin 2018 relative à la protection des données personnelles.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a substantiellement modifié ces conditions, en particulier en substituant à l’obligation d’occulter les seuls éléments identifiants en cas de risque pour la sécurité ou la vie privée des personnes un principe général de respect de la vie privée ainsi que de prévention de tout risque de ré-identification et d’atteinte à la liberté d’appréciation des magistrats et à l’impartialité des juridictions.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de votre rapporteure et avec l’avis favorable du Gouvernement, la Commission a remanié la rédaction de cet article, en rétablissant notamment une obligation d’occultation préalable, de principe pour les nom et prénoms des parties et des tiers et possible, en cas de risque sur la sécurité ou la vie privée, pour les autres éléments susceptibles d’identifier ces personnes et ceux susceptibles de se rapporter aux magistrats et personnels de greffe.
 
@@ -4909,7 +4895,7 @@ S’agissant des règles relatives aux débats et jugements devant les juridicti
 
 - d’une part, en supprimant cette possibilité pour les matières mettant en cause le secret des affaires, la loi n° 2018-670 du 30 juillet 2018 relative à la protection du secret des affaires ayant déjà prévu des dispositions de nature à préserver les informations protégées par le secret des affaires devant toutes les juridictions civiles et administratives ;
 
-# – d’autre part, en transformant en principe la faculté ainsi ouverte dans les matières, déterminées par décret, intéressant la vie privée.
+- d’autre part, en transformant en principe la faculté ainsi ouverte dans les matières, déterminées par décret, intéressant la vie privée.
 
 Enfin, sur le plan formel, elle a codifié, dans le code de l’organisation judiciaire, les règles relatives à la publicité des débats et du prononcé des jugements devant les juridictions civiles et, au sein du code de justice administrative, le renvoi à un décret en Conseil d’État concernant la mise à disposition du public des décisions des juridictions administratives ainsi que la délivrance de copies individuelles de ces décisions.
 
@@ -4940,22 +4926,22 @@ Article 19 bis (art. 713-7, 713-11, 723-4 et 723-7 du code de commerce) Élargis
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à étendre le corps électoral des tribunaux de commerce aux agriculteurs et professionnels indépendants. Il porte également à cinq mandats consécutifs le nombre maximal de mandats qu’un juge consulaire peut accomplir.
 
 <!-- p. 206 -->
 <!-- entete-page: — 206 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle a étendu aux artisans le corps électoral des tribunaux de commerce et l’éligibilité aux fonctions de juge consulaire.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a été introduit par un amendement présenté par les rapporteurs et adopté lors de l’examen en commission. Le Gouvernement a présenté un amendement, rejeté par le Sénat, tendant à supprimer cet article.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement, la Commission a adopté un amendement tendant à supprimer cet article.
 
@@ -5001,19 +4987,19 @@ Article 19 ter (art. 234-1, 611-2, 611-2-1 [abrogé], 611-3, 611-4, 611-5, 621-2
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à élargir le champ de compétence des tribunaux de commerce afin que ces derniers puissent statuer sur toutes les procédures collectives concernant l’ensemble des entreprises et les personnes morales non commerçantes. Cette évolution se conjugue à une nouvelle appellation des juridictions consulaires, dénommées tribunaux des affaires économiques, plus représentative de leur nouveau périmètre d’activité.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2015-1268 du 14 octobre 2015 d’actualisation du droit des outre-mer a complété l’article 611-2 du code de commerce afin de préciser que le président de l’observatoire des prix situé dans certaines collectivités ultramarines peut saisir le président du tribunal de commerce afin d’enjoindre sous astreinte les dirigeants d’une société commerciale de procéder au dépôt de leurs comptes annuels dans les délais prévus par les textes applicables.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a été introduit par un amendement présenté par les rapporteurs et adopté lors de l’examen en commission. À l’initiative du rapporteur François-Noël Buffet, un amendement de coordination a également été adopté en séance. Le Gouvernement a présenté un amendement, rejeté par le Sénat, tendant à supprimer cet article.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement, la Commission a adopté un amendement tendant à supprimer cet article.
 
@@ -5070,15 +5056,15 @@ Article 19 quater (art. 145-56, 622-14-1 [nouveau] et 721-3-2 [nouveau] du code 
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à octroyer au tribunal de commerce la compétence pour connaître des litiges entre entreprises relatifs aux baux commerciaux qui relèvent, en l’état actuel du droit, de la compétence du tribunal de grande instance.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a été introduit par un amendement présenté par les rapporteurs et adopté lors de l’examen en commission. Le Gouvernement a présenté un amendement, rejeté par le Sénat, tendant à supprimer cet article.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement et de M. Ugo Bernalicis (LFI), la Commission a adopté deux amendements tendant à supprimer cet article.
 
@@ -5128,15 +5114,15 @@ Article 20 A (art. 54 A [nouveau] de la loi n° 71-1130 du 31 décembre 1971)
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à définir la notion de consultation juridique dont le cadre d’exercice est établi par l’article 54 de la loi n° 71-1130 du 31 décembre 1971 portant réforme de certaines professions judiciaires et juridiques.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a été introduit par un amendement adopté en séance publique, contre l’avis du gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement et de la rapporteure, la Commission a adopté deux amendements tendant à supprimer cet article.
 
@@ -5174,11 +5160,11 @@ Article 20 (art. 5 de la loi n° 2016-1547 du 18 novembre 2016) Allongement de l
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à repousser au 31 décembre 2021 la date à laquelle prendra fin l’expérimentation de la médiation préalable obligatoire dans certains litiges de la fonction publique et divers litiges sociaux.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Cette expérimentation est prévue par l’article 5 de la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIè siècle et relève des conditions d’application précisées par le décret n° 2018-101 du 16 février 2018.
 
@@ -5219,22 +5205,22 @@ Article 21 (art. 222-2-2, 222-2-3, 222-5, 222-6 [nouveaux] et 222-2-1 du code de
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à assouplir les conditions de recours à des magistrats honoraires au sein des tribunaux administratifs et des cours administratives d’appel en élargissant les fonctions susceptibles de leur être confiées et en renforçant l’encadrement statutaire régissant leur activité.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 L’article 50 de la loi n° 2011-672 du 16 juin 2011 relative à l’immigration, à l’intégration et à la nationalité a modifié l’article 222-2-1 du code de justice administrative en étendant aux recours en annulation contre les décisions de placement en rétention administrative et en assignation à résidence les contentieux sur lesquels peuvent statuer les magistrats honoraires.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Lors de l’examen en commission, cet article a été modifié par un amendement présenté par le rapporteur M. Yves Détraigne (groupe UC) précisant que c’est uniquement à la demande des magistrats honoraires que ces derniers pourront être désignés par les chefs de juridiction afin d’exercer des fonctions d’aide à la décision au profit de magistrats en exercice.
 
 <!-- p. 217 -->
 <!-- entete-page: — 217 — -->
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de la rapporteure, la Commission a adopté deux amendements de nature rédactionnelle.
 
@@ -5298,7 +5284,7 @@ Article 22 (art. 122-3 et 228-1 du code de justice administrative) Création d�
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à créer une fonction de juriste assistant confiée à des personnels contractuels de catégorie A au sein des juridictions administratives.
 
@@ -5307,7 +5293,7 @@ Le présent article vise à créer une fonction de juriste assistant confiée à
 <!-- p. 220 -->
 <!-- entete-page: — 220 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 L’article 24 de la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle a créé l’article 123-4 du code de l’organisation judiciaire qui détermine le cadre d’exercice des juristes assistants au sein des juridictions judiciaires.
 
@@ -5354,14 +5340,14 @@ Article 22 bis (art. 213-5 du code de justice administrative) Assouplissement de
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à assouplir les conditions de mobilité administrative des conseillers des tribunaux administratifs et cours administratives d’appel en élargissant les fonctions qu’ils sont susceptibles d’exercer au sein d’administrations déconcentrées ou territoriales situées dans le ressort de leur juridiction.
 
 <!-- p. 222 -->
 <!-- entete-page: — 222 — -->
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Cet article est issu d’un amendement adopté à l’initiative de la rapporteure.
 
@@ -5398,15 +5384,15 @@ Article 23 (art. 133-7 [nouveau], 233-7, 233-8 du code de justice administrative
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à prendre en considération l’intérêt du service et l’aptitude des magistrats administratifs présentant une demande de maintien en activité lorsqu’ils ont atteint l’âge limite fixé pour l’exercice de ses fonctions.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 L’article 45 de la loi organique n° 2016-1090 du 8 août 2016 relative aux garanties statutaires, aux obligations déontologiques et au recrutement des magistrats ainsi qu’au Conseil supérieur de la magistrature a modifié l’article 76-1-1 de l’ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature afin de soumettre les demandes de maintien en activité des magistrats judiciaires à la prise en compte de l’intérêt du service et de l’aptitude des intéressés.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de la rapporteure, la Commission a adopté deux amendements de nature rédactionnelle.
 
@@ -5452,11 +5438,11 @@ Article 24 (art. 511-2 du code de justice administrative) Possibilité de recour
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article autorise le renvoi de recours en référés précontractuels et contractuels devant une formation collégiale composée de trois magistrats.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2016-483 du 20 avril 2016 relative à la déontologie et aux droits et obligations des fonctionnaires a complété l’article 551-2 du code de justice administrative en précisant que les contentieux des référés « urgence » pouvaient être renvoyés à une formation collégiale composée de trois magistrats.
 
@@ -5501,7 +5487,7 @@ Article 25 (art. 911-1, 911-2, 911-3, 911-4, 911-5 du code de justice administra
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à renforcer l’effectivité des décisions prononcées par la juridiction administrative. Il permet notamment au juge de prescrire d’office des mesures d’exécution qu’il peut au besoin définir lui-même, de déterminer un délai dans lequel ces mesures doivent être exécutées et d’assortir d’office ses décisions d’une astreinte.
 
@@ -5510,11 +5496,11 @@ Le présent article vise à renforcer l’effectivité des décisions prononcée
 
 Le présent article renforce également les pouvoirs dévolus à la commission du contentieux du stationnement payant.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Créée par la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles (loi dite « MAPTAM »), la commission du contentieux du stationnement payant est une juridiction administrative spécialisée à compétence nationale dont la fonction est de juger les litiges portant sur le stationnement payant.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement du Gouvernement tendant notamment à simplifier l’activité et le fonctionnement de la commission du contentieux du stationnement payant.
 
@@ -5576,22 +5562,20 @@ Article 25 bis A (art. 611-1, 77-13-1, 77-13-2 [abrogé] et 775-2 [abrogé] du c
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article prévoit le caractère suspensif du recours devant la juridiction administrative dirigé contre une ordonnance exigeant la communication d’une pièce couverte par le secret des affaires.
 
 <!-- p. 230 -->
 <!-- entete-page: — 230 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 L’article 3 de la loi n° 2018-670 du 30 juillet 2018 relative à la protection du secret des affaires a créé les articles 611-1 et 77-13-2 du code de justice administrative. L’article 611-1 adapte les règles du contradictoire à celles protégeant le secret des affaires, et l’article 77-13-2 prévoit le caractère suspensif de recours contentieux circonscrits à la prévention, la cessation ou la réparation d’une atteinte au secret des affaires et aux contentieux indemnitaires du fait des pratiques anticoncurrentielles.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Cet article est issu d’un amendement adopté à l’initiative de M. Jean Terlier (LaREM).
-
-–
 
 Dans le cadre des procédures engagées devant le juge administratif, le présent article consacre le caractère suspensif du recours dirigé contre une ordonnance qui exige la communication d’une pièce couverte par le secret des affaires, quelle que soit la nature du litige sur lequel statue le juge administratif.
 
@@ -5610,23 +5594,21 @@ L. 773-10 [nouveau] du code de justice administrative) Contestation devant le ju
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article tire les conséquences de deux décisions du Conseil constitutionnel, du 16 février et du 29 mars 2018, relatives aux modalités de contrôle par le juge administratif des mesures individuelles de contrôle et de surveillance prises par le ministre de l’intérieur à l’encontre d’une personne représentant une menace terroriste grave.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Ces mesures ont été instituées par la loi du 30 octobre 2017 renforçant la sécurité intérieure et la lutte contre le terrorisme.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du Gouvernement, sous-amendé par sa commission des Lois contre l’avis de ce dernier.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition de votre rapporteur et avec l’avis favorable du Gouvernement, la Commission a supprimé cet article pour le déplacer après l’article 42, au sein d’un nouveau chapitre dédié au terrorisme et au crime organisé.
-
-–
 
 Votre rapporteur renvoie au commentaire de l’article 42 bis AB pour plus de précisions.
 
@@ -5641,23 +5623,21 @@ Article 25 ter (art. L. 229-1, L. 229-4 et L. 229-5 du code de la sécurité int
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article tire les conséquences de la décision du Conseil constitutionnel du 29 mars 2018 qui a censuré les règles applicables à la saisie, l’exploitation, la conservation et la restitution de documents et d’objets saisis à l’occasion d’une visite administrative aux fins de prévention d’un acte de terrorisme.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Ces règles ont été créées par la loi du 30 octobre 2017 renforçant la sécurité intérieure et la lutte contre le terrorisme.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du Gouvernement, avec l’avis favorable de sa commission des Lois.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition de votre rapporteur et avec l’avis favorable du Gouvernement, la Commission a supprimé cet article pour le déplacer après l’article 42, au sein d’un nouveau chapitre dédié au terrorisme et au crime organisé.
-
-–
 
 Votre rapporteur renvoie au commentaire de l’article 42 bis AC pour plus de précisions.
 
@@ -5672,19 +5652,17 @@ Article 25 quater (art. L. 285-1, L. 286-1, L. 287-1 et L. 288-1 du code de la s
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article rend applicables outre-mer les modifications apportées au droit existant par les deux articles précédents.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du Gouvernement, avec l’avis favorable de sa commission des Lois.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition de votre rapporteur et avec l’avis favorable du Gouvernement, la Commission a supprimé cet article pour en inscrire les dispositions à l’article 57, qui règle les modalités d’entrée en vigueur outre-mer du projet de loi.
-
-–
 
 Votre rapporteur renvoie au commentaire de l’article 57 pour plus de précisions.
 
@@ -5707,19 +5685,19 @@ pénale) Amélioration du parcours judiciaire de la victime
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à faciliter certaines démarches judiciaires des victimes, en ouvrant la possibilité de dématérialiser le dépôt de plainte ou la constitution de partie civile avant une audience, en assouplissant les conditions dans lesquelles certaines victimes peuvent déclarer leur adresse professionnelle dans une procédure pénale et en permettant le renvoi de l’affaire sur l’action civile quand la victime n’a pas été informée de l’audience.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La liste des droits des victimes au cours de la procédure pénale résulte de la loi du 17 août 2015 portant adaptation de la procédure pénale au droit de l’Union européenne, qui a regroupé et précisé les dispositions éparses relatives aux victimes qui figuraient auparavant dans le code de procédure pénale.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Tout en approuvant cette facilitation des démarches des victimes, le Sénat a exclu la possibilité de déposer plainte en ligne pour les crimes et délits commis contre les personnes, prévu que soit expressément fait mention, au moment du dépôt de la plainte par voie électronique, des poursuites encourues en cas de dénonciation calomnieuse et interdit que la plainte par voie électronique soit imposée à la victime. Par ailleurs, il a supprimé la possibilité de renvoyer l’affaire sur l’action civile quand la victime n’a pas été informée de l’audience.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Avec le soutien du Gouvernement, la Commission a adopté des amendements revenant sur des modifications opérées par le Sénat, clarifier l’obligation pour les forces de sécurité de recevoir une plainte et préciser les modalités d’audition et d’accompagnement de la victime après un dépôt de plainte en ligne.
 
@@ -5871,23 +5849,21 @@ Article 26 bis (art. 707 du code de procédure pénale) Information de la victim
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article modifie les conditions d’information de la victime au stade de l’exécution de la peine afin de l’aviser des conditions de sortie de prison de la personne condamnée pour les faits qu’elle a subis.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Le cadre applicable aux droits de la victime au cours de l’exécution de la peine, dont les intérêts sont pris en compte depuis la loi du 10 mars 2010 tendant à amoindrir le risque de récidive criminelle, résulte de l’adoption de la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales, qui a consacré l’ensemble des principes ayant vocation à régir l’exécution des peines prononcées par les juridictions pénales.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement Les Républicains avec l’avis favorable de sa commission des Lois mais contre celui du Gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté cet article sans modification.
-
-–
 
 Le présent article résulte de l’adoption par le Sénat d’un amendement de M. Henri Leroy et plusieurs sénateurs du groupe Les Républicains, suivant l’avis favorable de sa commission des Lois mais contre celui du Gouvernement.
 
@@ -5943,7 +5919,7 @@ du code de procédure pénale et L. 422-1-1 [nouveau] et L. 422-2 du code des as
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à simplifier et sécuriser le parcours procédural d’indemnisation des victimes d’actes de terrorisme :
 
@@ -5960,19 +5936,17 @@ Sénat.
 
 - en renforçant les garanties d’impartialité du médecin appelé à intervenir, durant la phase amiable, pour l’évaluation du préjudice subi et en dotant le Fonds de garantie des victimes des actes de terrorisme et d’autres infractions (FGTI) des moyens de remplir sa mission.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les dernières modifications législatives intervenues dans cette matière concernent, d’une part, l’extension de la prise en charge des frais de santé des victimes d’actes de terrorisme par la loi du 23 décembre 2016 de financement de la sécurité sociale pour 2017 et, d’autre part, l’attribution d’une nouvelle ressource au FGTI – la part des valeurs pécuniaires d’une personne détenue affectée à l’indemnisation des parties civiles qui n’a pas été réclamée – par la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du Gouvernement, suivant l’avis favorable de sa commission des Lois.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition de votre rapporteur et avec l’avis favorable du Gouvernement, la Commission a supprimé cet article pour le déplacer après l’article 42, au sein d’un nouveau chapitre dédié au terrorisme et au crime organisé.
-
-–
 
 Votre rapporteur renvoie au commentaire de l’article 42 bis AA pour plus de précisions.
 
@@ -6034,23 +6008,21 @@ Article 27 (art. 60-4, 77-1-4 [nouveaux], 100, 100-1, 230-32 à 230-35, 230-45,
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article apporte de la cohérence aux conditions dans lesquelles il peut être recouru, au stade de l’enquête et de l’instruction, à deux techniques d’enquête, les interceptions de correspondances électroniques et la géolocalisation, en fixant à trois ans le seuil d’emprisonnement encouru permettant leur mise en œuvre.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Le cadre applicable à ces deux techniques a été modifié, d’une part, par la loi du 28 mars 2014 relative à la géolocalisation, visant à remédier au vide juridique consécutif à deux arrêts de la Cour de cassation du 22 octobre 2013 interprétant la jurisprudence de la Cour européenne des droits de l’homme, et, d’autre part, la loi du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement, qui a renforcé les moyens des services de police et de justice en matière de lutte contre la délinquance et la criminalité organisées.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a approuvé certaines des évolutions portées par cet article mais est revenu sur le seuil d’emprisonnement unique permettant les interceptions au stade de l’enquête, en le relevant de trois à cinq ans, et supprimé la procédure d’autorisation en urgence pour la mise en place de ces interceptions.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition du Gouvernement et de parlementaires et suivant l’avis favorable de votre rapporteur, la Commission a maintenu le seuil de peine encourue de trois ans pour les interceptions susceptibles d’être mises en œuvre au stade de l’enquête et rétabli la possibilité pour le procureur de la République de les autoriser seul en cas d’urgence, dans des conditions cependant mieux définies.
-
-–
 
 Les services enquêteurs peuvent, en vue de constater des infractions, d’en rassembler les preuves et d’en rechercher les auteurs, utiliser plusieurs techniques. L’usage de ces techniques, susceptible de porter atteinte aux droits et libertés des personnes, est encadré par le code de procédure pénale en fonction de la nature et de la gravité de l’infraction en cause d’une part, et du cadre procédural dans lequel la technique est sollicitée d’autre part. Parmi ces techniques figurent les interceptions de correspondances émises par la voie des communications électroniques et la géolocalisation. L’article 27 du projet de loi vise à répondre aux difficultés soulevées par l’état du droit en la matière qui, d’une part, réserve les interceptions au cours de l’enquête aux faits de délinquance et criminalité organisées alors que tel n’est pas le cas à l’instruction, et, d’autre part, comporte deux seuils de recours à la géolocalisation, assortis de deux exceptions.
 
@@ -6092,7 +6064,7 @@ L’abaissement du seuil d’emprisonnement permettant les interceptions au stad
 
 La commission des Lois du Sénat a accepté l’extension des possibilités de recours aux interceptions judiciaires et leur utilisation lors d’enquêtes portant sur des infractions de droit commun, sous les réserves suivantes, adoptées à l’initiative de ses rapporteurs :
 
-# – fixer le seuil d’emprisonnement permettant les interceptions au stade de l’enquête de flagrance à cinq ans au lieu de trois ;
+- fixer le seuil d’emprisonnement permettant les interceptions au stade de l’enquête de flagrance à cinq ans au lieu de trois ;
 
 - exiger une ordonnance motivée du juge d’instruction lorsque les interceptions seraient autorisées dans le cadre d’une information judiciaire ;
 
@@ -6188,19 +6160,19 @@ Article 28 (art. 230-46 [nouveau] du code de procédure pénale, 706-2-2, 706-2-
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article sécurise le régime applicable à l’enquête sous pseudonyme en unifiant les dispositions aujourd’hui éparses et hétérogènes qui la régissent, en étendant le champ des infractions pour lesquelles cette technique peut être utilisée et en encadrant la possibilité pour les enquêteurs d’acquérir ou de transmettre des contenus, produits, substances ou services illicites.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Introduite par la loi du 5 mars 2007 relative à la prévention de la délinquance afin de mieux lutter contre la mise en péril de mineurs, l’enquête sous pseudonyme a été progressivement élargie à d’autres domaines, notamment la loi du 14 mars 2011 d’orientation et de programmation pour la performance de la sécurité intérieure, la loi du 13 novembre 2014 renforçant les dispositions relatives à la lutte contre le terrorisme et la loi du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Tout en approuvant l’harmonisation du cadre applicable à l’enquête sous pseudonyme, le Sénat a limité le recours à cette technique aux infractions commises par voie numérique punies d’au moins trois ans de prison et complété les exigences entourant sa mise en œuvre (interdiction de recourir à des procédés frauduleux ou stratagèmes, contrôle de l’autorité judiciaire…).
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition de votre rapporteur et de parlementaires, avec l’avis favorable du Gouvernement, la Commission a rétabli le recours à cette technique aux délits punis d’emprisonnement.
 
@@ -6284,22 +6256,22 @@ Article 29 (art. 230-45, 706-95-1, 706-95-2, 706-95-4, 706-95-11 à 706-95-20 [n
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article, dans un souci de clarté et d’opérationnalité, harmonise les conditions d’autorisation, de durée et de mise en œuvre de trois techniques spéciales d’enquête faisant aujourd’hui l’objet de dispositions hétérogènes et éclatées (le recueil de données techniques de connexion, la sonorisation et la captation d’images et la captation de données informatiques) ainsi que les modalités de conservation des données ainsi recueillies. Il étend la possibilité d’y recourir aux enquêtes et instructions relatives aux crimes.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Le régime applicable à ces techniques ainsi qu’à l’accès à distance aux correspondances électroniques stockées, également modifié par le présent article, a été substantiellement revu par la loi du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement.
 
 <!-- p. 256 -->
 <!-- entete-page: — 256 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat, sur proposition des rapporteurs de sa commission des Lois, a rejeté l’extension du recours à ces techniques spéciales d’enquête aux enquêtes et instructions relatives aux crimes mais approuvé l’uniformisation du régime applicable à ces techniques, en complétant les garanties prévues.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition du Gouvernement et suivant l’avis favorable de votre rapporteur, la Commission a rétabli l’extension du recours à ces techniques aux procédures criminelles et est revenue sur certaines des modifications apportées par le Sénat à leur cadre de mise en œuvre.
 
@@ -6313,9 +6285,7 @@ Parmi les techniques spéciales d’enquête susceptibles d’être utilisées p
 
 - la sonorisation et la captation d’images (articles 706-96 à 706-102), qui permettent de capter, fixer, transmettre et enregistrer des paroles et images dans des lieux ou véhicules publics ou privés ;
 
-- et la captation de données informatiques (articles 706-102-1 à 706-102-9), par l’utilisation de logiciels espions (Chevaux de Troie), de type
-
-(1) International Mobile Subscriber Identity : il s’agit d’un numéro identifiant unique contenu dans la carte
+- et la captation de données informatiques (articles 706-102-1 à 706-102-9), par l’utilisation de logiciels espions (Chevaux de Troie), de type (1) International Mobile Subscriber Identity : il s’agit d’un numéro identifiant unique contenu dans la carte
 
 SIM. (2) Équipement terminal utilisé ; date, horaire et durée de chaque communication ; destinataire de la
 
@@ -6445,19 +6415,19 @@ pénale ; art. 365-1 du code des douanes ; art. L. 130-7 du code de la route)
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 30 du projet de loi simplifie les démarches que doivent accomplir les officiers de police judiciaire pour être habilités par les parquets généraux et pour agir en dehors de la circonscription dans laquelle ils exercent habituellement leur mission. Certains actes de la seule compétence d’un officier de police judiciaire pourront désormais être accomplis par un agent de police judiciaire. Les modalités de supervision du parquet sont allégées pour les actes d’enquête les plus courants et les plus simples.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La supervision des officiers et des agents de police judiciaire a été partiellement confiée à la chambre de l’instruction par la loi n° 2016-731 du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement, et améliorant l’efficacité et les garanties de la procédure pénale.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a souhaité conférer la qualité d’agent de police judiciaire aux officiers et sous-officiers de réserve de la gendarmerie nationale dans l’exercice de fonctions le justifiant.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé la disposition ajoutée par le Sénat faisant de tous les réservistes de la gendarmerie nationale des agents de police judiciaire. Elle a également facilité les modalités de co-saisine de différents services exerçant des missions de police judiciaire. Elle a enfin permis aux agents des douanes et des administrations qui disposent de pouvoirs de police judiciaire de délivrer des convocations en justice.
 
@@ -6634,19 +6604,19 @@ Article 31 (art. 63, 63-4-3-1, 706-112-1 [nouveau] et 706-113 du code de procéd
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 31 renverse le principe selon lequel la prolongation de la garde à vue suppose, sauf exception, une présentation au procureur de la République. La présentation aura désormais lieu sur demande expresse du parquet. Par ailleurs, l’information de l’avocat en cas de déplacement de son client gardé à vue est réduite aux cas dans lesquels ce déplacement précède une audition, une reconstitution ou une séance d’identification.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2016-731 du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement, et améliorant l’efficacité et les garanties de la procédure pénale impose aux enquêteurs de prévenir l’avocat du gardé à vue avant tout transport.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat s’est opposé à la modification des règles de présentation au parquet à fin de prolongation de la garde à vue. Il a également souhaité que l’avocat demeure prévenu des déplacements effectués par les enquêteurs pour effectuer de nouvelles constatations ou procéder à une saisie.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a rétabli le principe d’une prolongation de la mesure de garde à vue sans présentation systématique au procureur, sauf à ce que ce dernier en décide autrement. Elle a également réduit l’avis à l’avocat en cas de transport du gardé à vue aux cas prévus par le droit de l’Union européenne. Enfin, elle a édicté des règles spéciales applicables à la garde à vue des personnes bénéficiant d’une mesure de protection juridique.
 
@@ -6739,15 +6709,15 @@ Article 31 bis (art. 10-4, 15-3 et 61-2 du code de procédure pénale) Assistanc
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu d’un amendement de M. Henri Leroy et plusieurs de ses collègues adopté par le Sénat en séance publique avec le soutien de la Commission et contre l’avis du Gouvernement, l’article 31 bis prévoit l’assistance de la victime par son avocat dès le dépôt de plainte.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2011-392 du 14 avril 2011 relative à la garde à vue prévoit la présence de l’avocat auprès de son client dès le début de sa garde à vue. La loi n° 2015-993 du 17 août 2015 portant adaptation de la procédure pénale au droit de l’Union européenne a créé au sein du code de procédure pénale une subdivision relative aux droits des victimes.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé l’article 31 bis.
 
@@ -6809,22 +6779,22 @@ art. L. 16 B et L. 38 du livre des procédures fiscales)
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 32 accroît les pouvoirs des enquêteurs par diverses modifications : il allonge l’enquête de flagrance, étend les possibilités de perquisition lors d’une enquête préliminaire, autorise la police judiciaire à pénétrer dans un domicile pour l’exécution d’une comparution forcée et permet la fouille systématique de navires. En contrepartie, il ouvre au justiciable un droit au recours pour contester la régularité d’une perquisition.
 
 <!-- p. 278 -->
 <!-- entete-page: — 278 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2016-731 du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement, et améliorant l’efficacité et les garanties de la procédure pénale, a modernisé le régime des perquisitions.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a donné à la personne dont le logement est perquisitionné la possibilité de solliciter l’assistance de son avocat. Le régime juridique des visites douanières au domicile ou au cabinet d’un avocat est aligné sur celui des perquisitions. La pénétration au domicile pour l’exécution d’une comparution forcée est supprimée. Un encadrement de la fouille des navires est ajouté, avec un délai maximal d’immobilisation de douze heures et la remise d’un procès-verbal. Le recours à l’encontre d’une perquisition est jugé par le président de la chambre de l’instruction plutôt que par le juge des libertés et de la détention.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement et avec l’avis favorable du rapporteur, la Commission est revenue sur les modifications apportées par le Sénat. Elle a également unifié le régime des perquisitions et des visites domiciliaires effectuées au cabinet ou au domicile d’un avocat.
 
@@ -7024,9 +6994,7 @@ Si elle a apporté plusieurs améliorations rédactionnelles à l’article 32 �
 
 - supprimer l’exigence d’établissement d’un procès-verbal lors de la visite de navires, cette formalité n’étant exigée que dans le cas de locaux spécialement aménagés à usage d’habitation et effectivement utilisés comme résidence et, par ailleurs, n’étant pas prévue pour la fouille des véhicules régie par l’article 78-2-2 du code de procédure pénale ;
 
-- rétablir la compétence du juge des libertés et de la détention pour contrôler les perquisitions, ce qui permet un recours à l’encontre de ses décisions devant le président de la chambre de l’instruction. La solution retenue par le Sénat confiant d’emblée la compétence de premier ressort audit président de la chambre de l’instruction, avec un recours de ses décisions devant cette même chambre, soulève d’importantes difficultés puisqu’un magistrat présiderait la formation statuant sur le recours formé contre sa propre décision. Au contraire, la
-
-(1) L’amendement du Gouvernement en ce sens a été adopté en même temps qu’un amendement identique présenté par Mme Isabelle Florennes et les membres du groupe du Mouvement démocrate et apparentés.
+- rétablir la compétence du juge des libertés et de la détention pour contrôler les perquisitions, ce qui permet un recours à l’encontre de ses décisions devant le président de la chambre de l’instruction. La solution retenue par le Sénat confiant d’emblée la compétence de premier ressort audit président de la chambre de l’instruction, avec un recours de ses décisions devant cette même chambre, soulève d’importantes difficultés puisqu’un magistrat présiderait la formation statuant sur le recours formé contre sa propre décision. Au contraire, la (1) L’amendement du Gouvernement en ce sens a été adopté en même temps qu’un amendement identique présenté par Mme Isabelle Florennes et les membres du groupe du Mouvement démocrate et apparentés.
 
 <!-- p. 287 -->
 <!-- entete-page: — 287 — -->
@@ -7043,15 +7011,15 @@ Article 32 bis (art. 66, 155 [abrogé], 495-2, 530-6,706-57 et 801-1 du code de 
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu d’un amendement de M. François Grosdidier et plusieurs de ses collègues du groupe Les Républicains adopté en séance publique au Sénat avec le soutien de la Commission et contre l’avis du Gouvernement, l’article 32 bis prévoit d’expérimenter un moindre recours à l’écrit dans la procédure pénale en répression de certaines infractions au code de la route.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Aucune modification législative n’est intervenue en la matière.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a remanié le dispositif de l’article 32 bis. Elle a limité l’oralisation de la procédure à l’étape de notification des droits. Elle a également posé les bases d’une numérisation accrue de la procédure pénale.
 
@@ -7121,11 +7089,11 @@ Article 32 ter Rapport sur le recours aux données issues des objets connectés 
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu d’un amendement de M. Dany Wattebled et de plusieurs de ses collègues adopté par le Sénat en séance public avec le soutien des rapporteurs et contre l’avis du Gouvernement, l’article 32 ter sollicite la production d’un rapport gouvernemental sur le recours aux données issues des objets connectés dans le cadre du traitement juridique d’une affaire.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé l’article 32 ter.
 
@@ -7177,19 +7145,19 @@ du code de la route) Dispositions diverses de simplification
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 33 comporte diverses mesures destinées à réduire la complexité de la procédure pénale. Il prévoit une nouvelle possibilité de dépayser une enquête, la modification des règles de placement sous scellés et la simplification des conditions dans lesquelles s’exerce le contrôle d’un conducteur suspecté de se trouver sous l’emprise de l’alcool ou de produits stupéfiants.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La possibilité pour le procureur de la République de dépayser une enquête a été ouverte par la loi n° 2004-204 du 9 mars 2004 portant adaptation de la justice aux évolutions de la criminalité. Les règles relatives au contrôle routier et au dépistage de la consommation d’alcool par un conducteur ont été peu modifiées depuis la loi n° 2001-1062 du 15 novembre 2001 relative à la sécurité quotidienne.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a transformé en obligation la faculté de dépayser une enquête offerte au procureur général en cas de relation entre l’auteur ou la victime de l’infraction avec un magistrat ou un fonctionnaire de la cour d’appel. En matière de contrôle routier, le Sénat a souhaité que la police judiciaire puisse librement privilégier un examen médical ou une analyse biologique pour établir de façon probante l’alcoolisation du conducteur contrôlé.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a rétabli la simple faculté de dépaysement d’une enquête dont dispose le procureur général en cas de danger pour l’apparence d’impartialité de la cour d’appel.
 
@@ -7290,19 +7258,19 @@ Article 34 (art. 80-5 [nouveau], 85, 86, 173, 392-1 et 706-24-2 [abrogé] du cod
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 34 comporte deux dispositions tout à fait distinctes. Il généralise la possibilité de poursuivre certaines opérations postérieurement à l’ouverture d’une information judiciaire. Il modifie également la procédure de dépôt de plainte avec constitution de partie civile en allongeant le délai de réponse imparti au procureur de la République, en créant un recours obligatoire à l’encontre de sa décision devant le procureur général et en permettant au juge d’instruction de ne pas informer pour orienter le plaignant vers une citation directe devant le tribunal.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2016-731 du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement, et améliorant l’efficacité et les garanties de la procédure pénale, a permis aux mesures ordonnées par le procureur de la République de ne pas s’interrompre pendant les 48 heures suivant le réquisitoire introductif lorsque l’infraction concernée relève du terrorisme.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a limité la possibilité de perpétuer les mesures de l’enquête dans les premiers jours de l’information judiciaire à quarante-huit heures et aux seules infractions relevant de la délinquance et de la criminalité organisées. Il a également supprimé le recours hiérarchique obligatoire devant le procureur général.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a recherché une voie médiane pour la perpétuation des mesures de l’enquête dans les premiers jours de l’instruction, décidant que celle-ci serait limitée à quarante-huit heures comme le souhaitait le Sénat, mais concernerait l’ensemble des crimes et des délits punis d’une peine d’emprisonnement supérieure ou égale à trois ans.
 
@@ -7330,7 +7298,7 @@ La durée de ce sas serait doublement limitée puisqu’elle ne pourrait :
 <!-- p. 300 -->
 <!-- entete-page: — 300 — -->
 
-# – excéder sept jours à compter du réquisitoire introductif ;
+- excéder sept jours à compter du réquisitoire introductif ;
 
 - dépasser de plus de quarante-huit heures le terme légal dans le cadre de l’enquête, c’est-à-dire les huit ou seize jours de l’enquête de flagrance suivant les circonstances de l’espèce (1).
 
@@ -7468,19 +7436,19 @@ du 29 juillet 1881 sur la liberté de la presse) Mesures diverses de simplificat
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 35 contient plusieurs dispositions de simplification relatives au déroulement de l’instruction : communication avec le juge, règles relatives à l’ouverture des scellés, assignation à résidence avec surveillance électronique, visioconférence et mise en examen pour diffamation.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2011-267 du 14 mars 2011 d’orientation et de programmation pour la performance de la sécurité intérieure a ouvert à la personne concernée la possibilité de refuser une visioconférence relative à sa détention provisoire, sauf risque de graves troubles à l’ordre public ou d’évasion.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a maintenu le droit du justiciable d’exiger de comparaître en personne avant son placement en détention provisoire ou la prolongation de celle-ci.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté une série d’amendements du Gouvernement permettant au mis en cause de refuser qu’une audience de placement initial en détention provisoire se déroule par visioconférence. Elle a également aligné les régimes procéduraux de la diffamation et de l’injure.
 
@@ -7651,11 +7619,11 @@ Article 35 bis (art. 145-4-2 [nouveau] du code de procédure pénale ; art. 40 d
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu d’un amendement du Gouvernement adopté par la Commission avec l’avis favorable du rapporteur, l’article 35 bis ouvre une voie de recours devant le président de la chambre de l’instruction à l’encontre des décisions d’opposition au droit de correspondance d’un prévenu placé en détention provisoire.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 L’article 40 de la loi n° 2009-1436 du 24 novembre 2009 pénitentiaire, qui autorise l’autorité judiciaire à s’opposer au droit de correspondance d’un prévenu en détention provisoire, a été déclaré contraire à la Constitution par la décision du Conseil constitutionnel n° 2018-715 QPC du 22 juin 2018, Section française de l’Observatoire international des prisons.
 
@@ -7691,23 +7659,23 @@ Article 36 (art. 41-4, 41-6, 84-1, 89-1, 116, 170-1 [nouveau], 173, 175, 175-1, 
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 36 réduit le délai dans lequel le juge d’instruction peut rendre son ordonnance de règlement, favorise le recours à la comparution sur reconnaissance préalable de culpabilité à la fin de l’instruction et autorise le président de la chambre de l’instruction à statuer à juge unique sur certains contentieux.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2011-1862 du 13 décembre 2011 relative à la répartition des contentieux et à l’allégement de certaines procédures juridictionnelles a autorisé le recours à la comparution sur reconnaissance préalable de culpabilité à la fin de l’instruction.
 
 La loi n° 2016-731 du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement, et améliorant l’efficacité et les garanties de la procédure pénale, a renforcé le rôle des chambres de l’instruction dans le contrôle des décisions de saisie au cours de l’enquête et de l’information judiciaire.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a porté de dix à quinze jours le délai accordé aux parties pour faire savoir au juge d’instruction qu’elles souhaitent présenter des observations ou formuler des requêtes avant qu’il rende son ordonnance de règlement.
 
 Le Sénat a également supprimé les dispositions du présent article relatives à la comparution sur reconnaissance préalable de culpabilité à la fin de l’instruction et à la capacité octroyée au président de la chambre de l’instruction de juger seul certains contentieux.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a rétabli la capacité octroyée au président de la chambre de l’instruction de juger seul certains contentieux ainsi que la possibilité, pour le procureur de la République, d’opter dans le cadre d’une information pour une comparution sur reconnaissance préalable de culpabilité. Elle a également prévu que la date de l’audience devant la juridiction de jugement puisse figurer dans l’ordonnance de renvoi du juge d’instruction, celle-ci valant alors convocation des parties à l’audience.
 
@@ -7860,11 +7828,11 @@ Article 37 A (art. 559 du code de procédure pénale)
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu d’un amendement du rapporteur adopté par la Commission avec le soutien du Gouvernement, l’article 37 A substitue un procès-verbal à la procédure de citation à parquet préalable au jugement d’un justiciable par défaut.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Aucune modification législative n’est intervenue récemment en la matière.
 
@@ -7898,19 +7866,19 @@ code des transports ; art. 495-17, 495-19, 495-20, 495-21, 495-23 [abrogé], 530
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 37 étend le champ d’application de l’amende forfaitaire à trois délits : l’usage illicite de stupéfiants ; la vente et l’offre d’alcool à un mineur ; le transport routier en violation des règles relatives au chronotachygraphe.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle a également instauré une amende forfaitaire en répression d’infractions délictuelles, en l’occurrence la conduite sans assurance ou sans permis de conduire.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a généralisé la procédure de l’amende forfaitaire à l’ensemble des délits prévus par le code pénal et réprimés seulement d’une peine d’amende.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission est revenue sur la généralisation de l’amende forfaitaire délictuelle votée par le Sénat. Elle a également soumis à cette procédure le délit de vente à la sauvette et réduit les sanctions encourues en répression de la consommation de stupéfiants. Elle a enfin précisé les modalités de mise en œuvre de la procédure par le Procureur de la République ainsi que les conditions d’inscription des amendes forfaitaires au casier judiciaire.
 
@@ -8072,21 +8040,21 @@ Article 38 (art. 41-1, 41-1-1 [abrogé], 41-2, 41-3-1 A [nouveau], 495-8, 495-10
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 38 comporte diverses dispositions relatives aux alternatives aux poursuites, à la composition pénale et à la comparution sur reconnaissance préalable de culpabilité.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2004-204 du 9 mars 2004 portant adaptation de la justice aux évolutions de la criminalité, dite « loi Perben II », a institué la comparution sur reconnaissance préalable de culpabilité.
 
 La loi n° 2014-896 du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales a créé la transaction pénale.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a porté à trois ans, contre cinq dans le projet de loi initial, la peine d’emprisonnement maximale qui peut être prononcée dans le cadre d’une comparution sur reconnaissance préalable de culpabilité.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté l’article 38 sans modification.
 
@@ -8232,22 +8200,22 @@ pénale) Dispositions relatives au tribunal correctionnel
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 39 du projet de loi a pour objet de créer une nouvelle procédure de comparution à délai différé, de faciliter le regroupement de plusieurs affaires au cours d’une même audience, de fixer un délai avant une audition devant le président du tribunal correctionnel et d’élargir la possibilité de demander un supplément d’information.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2014-535 du 27 mai 2014 portant transposition de la directive 2012/13/UE du Parlement européen et du Conseil, du 22 mai 2012, relative au droit à l’information dans le cadre des procédures pénales, a autorisé le tribunal correctionnel à ordonner un supplément d’information dans le cadre d’une convocation par procès-verbal.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat s’est opposé à la création d’une procédure de comparution différée. Il a également adopté un amendement portant de trois à cinq jours la durée maximale de la détention provisoire d’une personne déférée en comparution immédiate dans l’hypothèse où le tribunal ne pourrait siéger le jour même.
 
 <!-- p. 339 -->
 <!-- entete-page: — 339 — -->
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission est revenue sur les principales modifications opérées par le Sénat.
 
@@ -8376,19 +8344,19 @@ financier) Extension du champ d’application de la procédure de jugement à ju
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 40 étend la compétence de la formation à juge unique du tribunal correctionnel et le champ d’application de la procédure de l’ordonnance pénale.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Seize extensions de la compétence de la formation du tribunal correctionnel statuant à juge unique sont intervenues depuis 1995. La loi n° 2002-1138 du 9 septembre 2002 d’orientation et de programmation pour la justice a institué l’ordonnance pénale en matière délictuelle.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a adopté une disposition prévoyant la compétence de principe du juge unique pour tous les délits du code pénal punis d’une peine d’emprisonnement n’excédant pas cinq ans. Une disposition similaire a été retenue en matière d’ordonnance pénale.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a souhaité que les infractions donnant lieu à un jugement par un juge unique demeurent énumérées par la loi, de préférence à la disposition générale privilégiée par le Sénat. Elle a également ouvert la voie d’une répression des injures et diffamations raciales commises en ligne par ordonnance pénale.
 
@@ -8488,7 +8456,7 @@ En séance publique, ces dispositions ont fait l’objet d’un amendement réda
 
 La Commission ne partage pas l’avis du Sénat quant à l’opportunité de substituer à la liste des infractions susceptibles d’être jugées à juge unique une disposition générale visant tous les délits réprimés d’une peine d’emprisonnement n’excédant pas cinq ans. En conséquence, elle a adopté plusieurs amendements du rapporteur rétablissant la liste contenue dans le projet de loi initial et lui adjoignant :
 
-# – le recours à la prostitution (1) ;
+- le recours à la prostitution (1) ;
 
 - le voyeurisme, qui n’existait pas au moment du dépôt du projet de loi sur le bureau du Sénat (2) ;
 
@@ -8511,11 +8479,11 @@ Article 41 (art. 502, 509, 510 et 512 du code de procédure pénale) Effet dévo
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 41 précise la possibilité pour une personne condamnée de faire un appel partiel de sa condamnation correctionnelle. Il instaure, en matière d’appel, une formation à juge unique pour les délits relevant de la formation à juge unique en première instance.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2016-731 du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement, et améliorant l’efficacité et les garanties de la procédure pénale, a créé les appels partiels, portant exclusivement sur la peine ou sur ses modalités d’exécution, non sur le jugement de culpabilité.
 
@@ -8524,11 +8492,11 @@ La loi n° 2016-731 du 3 juin 2016 renforçant la lutte contre le crime organis�
 <!-- p. 350 -->
 <!-- entete-page: — 350 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Sur proposition des rapporteurs, le Sénat s’est opposé au principe du juge unique en appel.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a rétabli la possibilité de juger à juge unique en appel.
 
@@ -8598,11 +8566,11 @@ Article 42 (art. 281, 316-1 [nouveau], 331, 332, 365-1, 371-1 [nouveau], 380-2-1
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 42 comporte plusieurs dispositions de réforme et d’aménagement de la procédure criminelle. Il procède surtout à la création, par voie d’expérimentation, du tribunal criminel départemental appelé à juger les crimes réprimés de peines de réclusion inférieures n’excédant pas vingt ans.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La décision du Conseil constitutionnel n° 2017-964 QPC du 2 mars 2018 impose que le choix de la peine soit motivé par la cour d’assises.
 
@@ -8611,11 +8579,11 @@ La décision du Conseil constitutionnel n° 2017-964 QPC du 2 mars 2018 impose q
 <!-- p. 353 -->
 <!-- entete-page: — 353 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a refusé que le président de la cour d’assises puisse statuer seul sur l’action civile. Il a également adopté un amendement élargissant la compétence des tribunaux français pour le jugement des crimes de guerre, génocides et crimes contre l’humanité commis à l’étranger. Il a enfin permis aux jurés de la cour d’assises de consulter, sur demande, une pièce du dossier.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission est revenue sur l’aménagement du principe d’oralité des débats au bénéfice des jurés. Elle a également permis que le président de la cour d’assises puisse interrompre les témoins et statuer seul sur l’action civile. Elle a enfin renommé le tribunal criminel départemental « cour criminelle », en lui donnant la possibilité de décerner mandat de dépôt et en précisant que l’évaluation de l’expérimentation devrait associer l’ensemble des acteurs judiciaires.
 
@@ -8748,9 +8716,7 @@ La Commission a approuvé la majorité des dispositions de l’article 42 dans l
 
 - par amendement du rapporteur soutenu par le Gouvernement, la Commission a autorisé le président de la cour d’assises à interrompre la déclaration initiale d’un témoin et à lui poser des questions dans le courant de celle-ci, dès lors que cela lui paraît nécessaire à la clarté et au bon déroulement des débats. Cette disposition, cohérente avec l’exercice de la police de l’audience par le président, permettra d’éviter les longues déclarations sans lien avec les débats ou teintées d’une coloration politique sans rapport avec l’affaire en jugement (2) ;
 
-- par amendement du rapporteur soutenu par le Gouvernement, la Commission a rétabli la possibilité, pour la cour d’assises, de renvoyer sa décision sur l’action civile devant son président siégeant à la cour d’appel. Cette disposition est une simplification attendue, considérant que la décision sur l’action civile est aujourd’hui d’ores et déjà prise par les magistrats professionnels de la cour d’assises hors la présence du jury, ce qui s’apparente à une forme de
-
-(1) Proposition de loi tendant à modifier l’article 689-11 du code de procédure pénale relatif à la compétence territoriale du juge français concernant les infractions visées par le statut de la Cour pénale internationale. (2) Pour un exemple récent : « Au ‘procès Méric’, Serge Ayoub, figure de l’extrême droite radicale, s’offre une tribune », Le Monde, 12 septembre 2018.
+- par amendement du rapporteur soutenu par le Gouvernement, la Commission a rétabli la possibilité, pour la cour d’assises, de renvoyer sa décision sur l’action civile devant son président siégeant à la cour d’appel. Cette disposition est une simplification attendue, considérant que la décision sur l’action civile est aujourd’hui d’ores et déjà prise par les magistrats professionnels de la cour d’assises hors la présence du jury, ce qui s’apparente à une forme de (1) Proposition de loi tendant à modifier l’article 689-11 du code de procédure pénale relatif à la compétence territoriale du juge français concernant les infractions visées par le statut de la Cour pénale internationale. (2) Pour un exemple récent : « Au ‘procès Méric’, Serge Ayoub, figure de l’extrême droite radicale, s’offre une tribune », Le Monde, 12 septembre 2018.
 
 <!-- p. 359 -->
 <!-- entete-page: — 359 — -->
@@ -8780,7 +8746,7 @@ l’aide juridique) Simplification et sécurisation du parcours procédural
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à simplifier et sécuriser le parcours procédural d’indemnisation des victimes d’actes de terrorisme :
 
@@ -8790,11 +8756,11 @@ Le présent article vise à simplifier et sécuriser le parcours procédural d�
 
 - en renforçant les garanties d’impartialité du médecin appelé à intervenir, durant la phase amiable, pour l’évaluation du préjudice subi et en dotant le Fonds de garantie des victimes des actes de terrorisme et d’autres infractions (FGTI) des moyens de remplir sa mission.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les dernières modifications législatives intervenues dans cette matière concernent, d’une part, l’extension de la prise en charge des frais de santé des victimes d’actes de terrorisme par la loi du 23 décembre 2016 de financement de la sécurité sociale pour 2017 et, d’autre part, l’attribution d’une nouvelle ressource au FGTI – la part des valeurs pécuniaires d’une personne détenue affectée à l’indemnisation des parties civiles qui n’a pas été réclamée – par la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Le présent article résulte de l’adoption d’un amendement de votre rapporteur avec l’avis favorable du Gouvernement, reprenant les dispositions de l’article 26 ter auxquelles votre rapporteur a souhaité apporter des modifications visant à mieux encadrer les pouvoirs du FGTI.
 
@@ -8967,15 +8933,15 @@ L. 773-10 [nouveau] du code de justice administrative) Contestation devant le ju
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article tire les conséquences de deux décisions du Conseil constitutionnel, du 16 février et du 29 mars 2018, relatives aux modalités de contrôle par le juge administratif des mesures individuelles de contrôle et de surveillance prises par le ministre de l’intérieur à l’encontre d’une personne représentant une menace terroriste grave.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Ces mesures ont été instituées par la loi du 30 octobre 2017 renforçant la sécurité intérieure et la lutte contre le terrorisme.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Le présent article résulte de l’adoption d’un amendement de votre rapporteur avec l’avis favorable du Gouvernement, reprenant les dispositions de l’article 25 bis auxquelles le Gouvernement a souhaité apporter, par sous-amendement, des modifications destinées à clarifier le régime contentieux de ces mesures.
 
@@ -9094,15 +9060,15 @@ Article 42 bis AC (art. L. 229-1, L. 229-4 et L. 229-5 du code de la sécurité 
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article tire les conséquences de la décision du Conseil constitutionnel du 29 mars 2018 qui a censuré les règles applicables à la saisie, l’exploitation, la conservation et la restitution de documents et d’objets saisis à l’occasion d’une visite administrative aux fins de prévention d’un acte de terrorisme.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Ces règles ont été créées par la loi du 30 octobre 2017 renforçant la sécurité intérieure et la lutte contre le terrorisme.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Le présent article résulte de l’adoption d’un amendement de votre rapporteur avec l’avis favorable du Gouvernement, reprenant, sans les modifier, les dispositions de l’article 25 ter.
 
@@ -9167,7 +9133,7 @@ Article 42 bis A (art. 421-2-6 du code pénal) Modification de la définition du
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article tire les conséquences d’une décision du Conseil constitutionnel du 6 avril 2017 qui a partiellement censuré la liste des éléments matériels
 
@@ -9178,15 +9144,15 @@ Le présent article tire les conséquences d’une décision du Conseil constitu
 
 susceptibles de constituer un acte préparatoire constitutif, à côté d’autres éléments, du délit d’entreprise individuelle terroriste.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Ce délit a été institué par la loi du 13 novembre 2014 renforçant les dispositions relatives à la lutte contre le terrorisme.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du Gouvernement, avec l’avis favorable de sa commission des Lois.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté cet article sans lui apporter de modification.
 
@@ -9198,7 +9164,7 @@ Le législateur avait défini cette infraction à l’article 421-2-6 du code p�
 
 - un élément intentionnel : la préparation de la commission de certains actes de terrorisme d’une particulière gravité (1) « dès lors que la préparation (…) est intentionnellement en relation avec une entreprise individuelle ayant pour but de troubler gravement l’ordre public par l’intimidation ou la terreur » ;
 
-# – un premier élément matériel, caractérisé par le « fait de détenir, de rechercher, de se procurer ou de fabriquer des objets ou des substances de nature à créer un danger pour autrui » ;
+- un premier élément matériel, caractérisé par le « fait de détenir, de rechercher, de se procurer ou de fabriquer des objets ou des substances de nature à créer un danger pour autrui » ;
 
 (1) Sont visés :
 
@@ -9242,7 +9208,7 @@ pénale et 67 bis, 67 bis-3 [nouveau] et 67 bis-4 [nouveau] du code des douanes)
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Afin d’améliorer et de sécuriser la lutte contre la criminalité et la délinquance organisées, le présent article :
 
@@ -9250,15 +9216,15 @@ Afin d’améliorer et de sécuriser la lutte contre la criminalité et la déli
 
 - encadre la mise en œuvre des opérations de surveillance d’individus et de produits suspects en exigeant une autorisation préalable de l’autorité judiciaire pour que les enquêteurs puissent demander à d’autres services de ne pas procéder à l’interpellation de ces suspects ou à la saisie de ces produits le temps nécessaire à la poursuite de leurs investigations et puissent livrer, à la place des services postaux et des opérateurs de fret, les produits du crime.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les opérations de surveillance susceptibles d’être conduites par les enquêteurs en matière de délinquance et de criminalité organisées ont été instituées par la loi du 9 mars 2004 portant adaptation de la justice aux évolutions de la criminalité et n’ont pas fait l’objet de modifications législatives de fond depuis cette date.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du Gouvernement, avec l’avis favorable de sa commission des Lois.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté cet article sous réserve de modifications rédactionnelles.
 
@@ -9327,7 +9293,7 @@ Article 42 bis C (art. L. 122-3, L. 213-12 [nouveau], L. 217-1 à L. 217-4 et L.
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article modifie l’organisation judiciaire en matière de lutte contre le terrorisme afin d’en améliorer l’efficacité :
 
@@ -9340,15 +9306,15 @@ Le présent article modifie l’organisation judiciaire en matière de lutte con
 
 - en permettant aux magistrats de la section antiterroriste du parquet de Paris de représenter le ministère public auprès de la cour d’assises spéciale chargée de juger les crimes terroristes.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 L’organisation judiciaire antiterroriste a été adaptée par la loi du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement, qui a rendu les juridictions parisiennes de l’application des peines compétentes pour le suivi des personnes condamnées en matière de terrorisme à Paris, et la loi du 28 février 2017 relative à la sécurité publique, qui a allégé la composition de la cour d’assises spéciale chargée de juger les crimes terroristes.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement de sa commission des Lois, contre l’avis du Gouvernement qui avait déposé un amendement concurrent visant à créer un parquet national antiterroriste.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission, suivant l’avis favorable de votre rapporteur, a adopté un amendement du Gouvernement instituant un parquet national antiterroriste, susceptible de bénéficier d’un mécanisme d’adaptation de ses effectifs aux évolutions de la menace et, sur l’ensemble du territoire national, du relais de magistrats délégués à la lutte contre le terrorisme.
 
@@ -9502,15 +9468,15 @@ dans les territoires d’outre-mer) Représentation obligatoire devant la chambr
 
 Adopté par la Commission sans modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat, l’article 42 bis rend obligatoire la représentation par avocat devant la chambre criminelle de la Cour de cassation.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Aucune.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté l’article 42 bis sans modification.
 
@@ -9558,11 +9524,11 @@ Article 42 ter (art. 230-19, 694-31, 695-26, 696-9-1, 696-47-1 [nouveau] et 696-
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à simplifier et améliorer la procédure applicable en matière d’entraide pénale internationale afin de lever des difficultés d’application et de se mettre en conformité avec certaines règles européennes.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les règles relatives à l’entraine judiciaire internationale ont été récemment modifiées à trois reprises :
 
@@ -9577,11 +9543,9 @@ Les règles relatives à l’entraine judiciaire internationale ont été récem
 
 - par l’ordonnance n° 2016-1636 du 1er décembre 2016 relative à la décision d’enquête européenne en matière pénale, prise en application de la loi du 3 juin 2016 renforçant la lutte contre le terrorisme et le crime organisé afin de transposer la directive du 3 avril 2014 concernant la décision d’enquête européenne en matière pénale.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Le présent article a été adopté par la Commission à l’initiative du Gouvernement, suivant l’avis favorable de votre rapporteur.
-
-–
 
 Le présent article procède à quatre séries de modifications relatives à la procédure d’entraide judiciaire internationale.
 
@@ -9643,7 +9607,7 @@ Article 43 (art. 131-3, 131-4-1, 131-5-1, 131-6 à 131-8, 131-9, 131-16, 131-22,
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Compte tenu du caractère parfois inefficace ou injustifié de l’emprisonnement ferme et afin de redonner une cohérence et une réelle efficacité à l’échelle des peines encourues en matière délictuelle, le présent article :
 
@@ -9658,11 +9622,11 @@ Compte tenu du caractère parfois inefficace ou injustifié de l’emprisonnemen
 
 - facilite le prononcé d’une peine de travail d’intérêt général (TIG).
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La dernière modification d’envergure de l’échelle des peines correctionnelles date de la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales, qui a créé la contrainte pénale en vue de revaloriser la place de la probation dans la lutte contre la récidive.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat est substantiellement revenu sur le dispositif proposé :
 
@@ -9670,7 +9634,7 @@ Le Sénat est substantiellement revenu sur le dispositif proposé :
 
 - il a approuvé l’essentiel des dispositions relatives à l’unification des peines de stage et à la facilitation du prononcé des peines de TIG, en supprimant cependant la liste des stages susceptibles d’être ordonnés par les juridictions afin de les laisser libres d’en définir le contenu et en revenant sur la possibilité de recueillir le consentement différé de la personne lors de sa condamnation à une peine de TIG.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement et de votre rapporteur, la Commission a rétabli le texte initial de cet article et significativement enrichi les dispositions relatives à la peine de TIG.
 
@@ -9840,9 +9804,7 @@ Le chantier de la justice consacré au sens et à l’efficacité des peines, co
 
 Parmi ces recommandations figurent quatre évolutions notables :
 
-- l’instauration « d’une peine de probation combinant ce qu’il y a de meilleur dans l’actuel sursis avec mise à l’épreuve (…) et dans la contrainte
-
-(1) Pour une refonte du droit des peines, rapport de la commission présidée par M. Bruno Cotte, décembre 2015. (2) B. Cotte et J. Minkowski, Sens et efficacité des peines, p. 12.
+- l’instauration « d’une peine de probation combinant ce qu’il y a de meilleur dans l’actuel sursis avec mise à l’épreuve (…) et dans la contrainte (1) Pour une refonte du droit des peines, rapport de la commission présidée par M. Bruno Cotte, décembre 2015. (2) B. Cotte et J. Minkowski, Sens et efficacité des peines, p. 12.
 
 <!-- p. 400 -->
 <!-- entete-page: — 400 — -->
@@ -9888,7 +9850,7 @@ Il est procédé, en premier lieu, à une réécriture partielle de l’échelle
 
 - le TIG, qui figurait jusqu’alors à la sixième place, devient la troisième peine correctionnelle (3° et 4°) ;
 
-# – la peine de stage de citoyenneté est remplacée par des « peines de stages » au régime unifié (5°) ;
+- la peine de stage de citoyenneté est remplacée par des « peines de stages » au régime unifié (5°) ;
 
 - la référence aux peines complémentaires dans la liste des peines délictuelles est supprimée au bénéfice d’un alinéa final précisant que « ces peines ne sont pas exclusives des peines complémentaires » (6° et 7°).
 
@@ -9929,9 +9891,7 @@ Il est par ailleurs proposé d’étendre les peines de stage encourues en regro
 
 - la peine de stage pourra être prononcée non seulement à la place mais aussi en même temps que la peine d’emprisonnement (premier alinéa) ;
 
-- les règles relatives au déroulement du stage et aux frais qu’il génère, figurant aux articles 131-35-1 et 131-35-2 du code pénal, sont regroupées et
-
-(1) Articles 142-5 à 142-13 du code de procédure pénale. (2) Articles 723-7 à 723-13-1 du même code. (3) Ces règles sont fondées sur l’atténuation de la responsabilité pénale des mineurs en fonction de l’âge ainsi que la nécessité de rechercher le relèvement éducatif et moral des enfants délinquants par des mesures adaptées à leur âge et à leur personnalité, prononcées par une juridiction spécialisée ou selon des procédures appropriées.
+- les règles relatives au déroulement du stage et aux frais qu’il génère, figurant aux articles 131-35-1 et 131-35-2 du code pénal, sont regroupées et (1) Articles 142-5 à 142-13 du code de procédure pénale. (2) Articles 723-7 à 723-13-1 du même code. (3) Ces règles sont fondées sur l’atténuation de la responsabilité pénale des mineurs en fonction de l’âge ainsi que la nécessité de rechercher le relèvement éducatif et moral des enfants délinquants par des mesures adaptées à leur âge et à leur personnalité, prononcées par une juridiction spécialisée ou selon des procédures appropriées.
 
 <!-- p. 403 -->
 <!-- entete-page: — 403 — -->
@@ -10038,19 +9998,19 @@ Article 43 bis (art. 131-30-3 [nouveau] du code pénal) Peine obligatoire compl�
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à rendre obligatoire le prononcé de la peine complémentaire d’interdiction du territoire français pour les étrangers reconnus coupables d’une infraction punie d’au moins cinq ans de prison.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La liste des infractions dont les auteurs encourent cette peine a été élargie par la loi du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie, et le prononcé de cette peine rendu obligatoire pour les auteurs étrangers d’actes de terrorisme par la loi du 21 juillet 2016 prorogeant l’application de la loi du 3 avril 1955 relative à l’état d’urgence.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du groupe Les Républicains, suivant l’avis favorable de sa commission des Lois mais contre celui du Gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de votre rapporteur et du groupe La République en marche, suivant l’avis favorable du Gouvernement, la Commission a supprimé cet article.
 
@@ -10107,19 +10067,19 @@ Article 43 ter (art. 132-16-5 du code pénal) Systématisation de l’aggravatio
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article rend systématique l’aggravation de la peine à raison de l’état de récidive légale afin de renforcer la réponse pénale à l’égard des récidivistes.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi du 12 décembre 2005 relative au traitement de la récidive des infractions pénales, mettant un terme à une jurisprudence jusqu’alors instable, a consacré dans le code pénal la faculté pour la juridiction de jugement de relever d’initiative la circonstance aggravante de récidive sans l’accord du prévenu.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du groupe Les Républicains, suivant l’avis favorable de sa commission des Lois mais contre celui du Gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de votre rapporteur et du groupe La République en marche, suivant l’avis favorable du Gouvernement, la Commission a supprimé cet article.
 
@@ -10193,19 +10153,19 @@ et 735 et 735-1 du code de procédure pénale) Révocation automatique et intég
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article rétablit la révocation automatique et intégrale du sursis simple et modifie les règles de révocation du sursis avec mise à l’épreuve (SME) pour les aligner partiellement sur celles applicables au sursis simple.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales a supprimé la révocation automatique du sursis simple et la règle n’autorisant la révocation partielle d’un SME qu’une seule fois.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du groupe Les Républicains, suivant l’avis favorable de sa commission des Lois mais contre celui du Gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de votre rapporteur et suivant l’avis favorable du Gouvernement, la Commission a substitué à ces dispositions de nouvelles dispositions permettant à la juridiction d’assortir la révocation du sursis simple de l’exécution provisoire afin de permettre l’incarcération immédiate de la personne.
 
@@ -10301,11 +10261,11 @@ Article 44 (art. 41 et 81 du code de procédure pénale et 132-70-1 du code pén
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Afin d’améliorer la connaissance qu’a le tribunal de la personne dans la perspective d’une meilleure individualisation de la peine et d’un développement des alternatives à la détention, le présent article vise à étendre les enquêtes pré-sentencielles et à faciliter la mise en œuvre de la procédure d’ajournement aux fins d’investigations sur la personnalité ou la situation du condamné.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Deux lois ont récemment modifié les règles applicables en la matière :
 
@@ -10313,14 +10273,14 @@ Deux lois ont récemment modifié les règles applicables en la matière :
 
 - la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales a créé la procédure d’ajournement aux fins d’investigations, qui permet à une juridiction de reporter le prononcé de la peine, le temps nécessaire à une meilleure connaissance du condamné.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a approuvé cet article sous réserve, d’une part, de maintenir le recours par priorité au secteur associatif pour les enquêtes pré-sentencielles et, d’autre part, d’étendre la mise en œuvre de la procédure d’ajournement aux fins d’investigations pour permettre le prononcé de toutes les peines, sans limitation.
 
 <!-- p. 418 -->
 <!-- entete-page: — 418 — -->
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition de votre rapporteur et avec l’avis favorable du Gouvernement, la Commission a adopté une solution de compromis sur l’organisation de la phase pré-sentencielle, conservant la place prééminente du secteur associatif mais permettant l’intervention plus large du service pénitentiaire d’insertion et de probation.
 
@@ -10405,9 +10365,9 @@ Aujourd’hui possible lorsque la juridiction l’estime « nécessaire », l’
 
 Sur proposition de ses rapporteurs, la commission des Lois du Sénat a approuvé la plupart de ces propositions, sous trois réserves :
 
-# – maintenir le recours par priorité au secteur associatif pour la réalisation des enquêtes pré-sentencielles ;
+- maintenir le recours par priorité au secteur associatif pour la réalisation des enquêtes pré-sentencielles ;
 
-# – élargir l’objet de ces enquêtes à la vérification de la faisabilité matérielle de certaines peines ou aménagements de peine ;
+- élargir l’objet de ces enquêtes à la vérification de la faisabilité matérielle de certaines peines ou aménagements de peine ;
 
 - étendre l’assouplissement de la procédure d’ajournement aux fins d’investigations en vue de prononcer toute « peine adaptée » et non seulement la peine de détention à domicile sous surveillance électronique, la peine de travail d’intérêt général, une peine d’emprisonnement avec sursis probatoire ou une peine d’emprisonnement aménagée.
 
@@ -10449,7 +10409,7 @@ Article 45 (art. 132-1, 132-17, 132-19 et 132-25 à 132-27 du code pénal, 464-2
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Afin de renforcer l’effectivité des peines et de les rendre plus conformes aux objectifs de prévention de la récidive et de réinsertion sociale, le présent article modifie les conditions du prononcé des peines d’emprisonnement ferme :
 
@@ -10459,7 +10419,7 @@ Afin de renforcer l’effectivité des peines et de les rendre plus conformes au
 
 - il supprime l’aménagement systématique des peines d’une durée comprise entre un an et deux ans.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les règles applicables au prononcé et à l’aménagement des peines de prison ont été modifiées, à titre principal, par deux lois :
 
@@ -10470,13 +10430,13 @@ Les règles applicables au prononcé et à l’aménagement des peines de prison
 
 - la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales, qui a réaffirmé le principe d’individualisation des peines par l’abrogation des « peines planchers » et renforcé l’obligation de motivation des peines d’emprisonnement sans sursis ainsi que des refus d’aménagement.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a maintenu la possibilité de prononcer des peines d’emprisonnement d’une durée inférieure ou égale à un mois, proposé un dispositif unique faisant de l’aménagement un principe pour toutes les peines d’une durée inférieure ou égale à un an, étendu la procédure du mandat de dépôt à effet différé aux peines d’une durée inférieure ou égale à six mois et supprimé la saisine automatique du juge de l’application des peines postérieurement au jugement.
 
 S’agissant du mandat de dépôt à effet différé, il en a étendu l’application aux peines d’emprisonnement ferme d’une durée supérieure à un an et prévu que le procureur de la République pourrait donner connaissance au condamné de la date d’incarcération à l’issue de l’audience et que le mandat ne pourrait être mis à exécution en cas d’appel, sauf si la décision est assortie de l’exécution provisoire.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition de votre rapporteur, du groupe La République en marche, de M. Erwan Balanant (Modem) et du Gouvernement, la Commission a rétabli plusieurs dispositions du texte initial et est revenue sur certaines des modifications opérées par le Sénat, en particulier l’interdiction des peines de prison de moins d’un mois et le double mécanisme d’aménagement des peines de moins d’un an.
 
@@ -10526,9 +10486,7 @@ Si seulement 19 % des peines d’emprisonnement prononcées en matière correcti
 
 <!-- p. 427 -->
 
-—
-
-—  427  —
+- 427 —
 
 ÉVO
 
@@ -10674,9 +10632,7 @@ national.
 
 <!-- p. 428 -->
 
-—
-
-—  428  —
+- 428 —
 
 É COMP
 
@@ -10968,7 +10924,7 @@ Le renforcement des exigences applicables à l’obligation de motivation spéci
 
 Le champ des peines d’emprisonnement ferme susceptibles d’être aménagées sera étendu :
 
-# – l’aménagement en totalité de la peine d’emprisonnement ferme d’une durée égale ou inférieure à six mois deviendra obligatoire, « sauf impossibilité résultant de la personnalité ou de la situation du condamné » ;
+- l’aménagement en totalité de la peine d’emprisonnement ferme d’une durée égale ou inférieure à six mois deviendra obligatoire, « sauf impossibilité résultant de la personnalité ou de la situation du condamné » ;
 
 - le droit actuel, qui prévoit l’aménagement de la peine, en totalité ou en partie, « si la personnalité et la situation du condamné le permettent, et sauf impossibilité matérielle », est maintenu pour les peines de six mois à un an.
 
@@ -11041,7 +10997,7 @@ La commission des Lois du Sénat, suivant ses rapporteurs, est revenue sur nombr
 
 - tout en en approuvant le principe, elle a étendu la procédure du mandat de dépôt à effet différé aux peines d’une durée inférieure ou égale à six mois ;
 
-# – elle a supprimé la saisine automatique du juge de l’application des peines dans le cadre de la procédure d’aménagement des peines de
+- elle a supprimé la saisine automatique du juge de l’application des peines dans le cadre de la procédure d’aménagement des peines de
 
 <!-- p. 434 -->
 <!-- entete-page: — 434 — -->
@@ -11077,11 +11033,11 @@ Article 45 bis A (art. 717-1, 721 à 721-2, 723-29 du code de procédure pénale
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à supprimer le caractère « automatique » de l’attribution d’un crédit de réduction de peines, prévu à l’article 721 du code de procédure pénale, pour ne retenir que le régime de la réduction de peine en cas d’efforts sérieux de réadaptation sociale, dont l’octroi serait conditionné à une demande du condamné.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Le régime applicable aux réductions de peines a fait l’objet de deux modifications récentes :
 
@@ -11092,11 +11048,11 @@ Le régime applicable aux réductions de peines a fait l’objet de deux modific
 <!-- p. 436 -->
 <!-- entete-page: — 436 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du groupe Les Républicains, suivant l’avis favorable de sa commission des Lois mais contre celui du Gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de votre rapporteur ainsi que des groupes La République en marche et La France insoumise, suivant l’avis favorable du Gouvernement, la Commission a supprimé cet article.
 
@@ -11169,23 +11125,21 @@ Article 45 bis B (art. 785 du code de procédure pénale) Allongement du délai 
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article allonge d’un an à vingt ans après le décès d’une personne condamnée le délai dans lequel ses ayants droit peuvent former une demande de réhabilitation judiciaire.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les règles applicables à la réhabilitation judiciaire d’une personne condamnée n’ont pas fait l’objet de modifications législatives récentes.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du groupe Socialiste et républicain, suivant l’avis favorable de sa commission des Lois mais contre celui du Gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement et suivant l’avis favorable de votre rapporteur, la Commission a supprimé cet article.
-
-–
 
 Le titre IX du livre V du code de procédure pénale permet la réhabilitation de toute personne condamnée par un tribunal français à une peine criminelle, correctionnelle ou contraventionnelle. La réhabilitation a notamment pour effet d’effacer la condamnation des bulletins nos 2 et 3, voire du bulletin n° 1, du casier judiciaire national.
 
@@ -11212,7 +11166,7 @@ Article 45 bis (art. 709-2 du code de procédure pénale) Élargissement du cont
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Afin d’améliorer la connaissance des magistrats sur l’état réel des conditions de détention ainsi que d’exécution et d’aménagement des peines dans le ressort de leur juridiction, le présent article étend le contenu du rapport annuel public du procureur de la République sur l’état et les délais de l’exécution des peines afin d’y inclure notamment une présentation de la politique pénale et d’aménagement des peines du parquet et de la jurisprudence en matière de peines de prison.
 
@@ -11221,19 +11175,17 @@ Afin d’améliorer la connaissance des magistrats sur l’état réel des condi
 <!-- p. 441 -->
 <!-- entete-page: — 441 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Le rapport annuel sur l’exécution des peines a été instauré par loi du 9 mars 2004 portant adaptation de la justice aux évolutions de la criminalité et a seulement fait l’objet de modifications législatives mineures depuis lors.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par la commission des Lois du Sénat d’un amendement de ses rapporteurs et a été complété en séance par un amendement du groupe Socialiste et républicain.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement et suivant l’avis favorable de votre rapporteur, la Commission a supprimé cet article.
-
-–
 
 Le présent article, qui résulte de l’adoption par la commission des Lois du Sénat d’un amendement de ses rapporteurs, vise à renforcer le dialogue au sein de l’institution judiciaire et entre celle-ci et l’administration pénitentiaire sur la question de l’exécution et de l’aménagement des peines. À cette fin, il élargit le contenu du rapport annuel public du procureur de la République sur l’état et les délais de l’exécution des peines, prévu à l’article 709-2 du code de procédure pénale.
 
@@ -11262,23 +11214,21 @@ Article 45 ter A (art. L. 132-5 du code de la sécurité intérieure) Débat sur
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article permet aux conseils locaux de sécurité et de prévention de la délinquance (CLSPD) de s’auto-saisir des questions relatives à l’exécution des peines et à la prévention de la récidive.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales a permis à l’autorité judiciaire de saisir les CLSPD afin qu’ils traitent de ces questions.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du groupe Socialiste et républicain, suivant l’avis favorable de sa commission des Lois et du Gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté cet article sans modification.
-
-–
 
 <!-- p. 443 -->
 <!-- entete-page: — 443 — -->
@@ -11295,11 +11245,11 @@ Article 45 ter B (art. L. 132-13 du code de la sécurité intérieure) Débat su
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article permet aux conseils intercommunaux de sécurité et de prévention de la délinquance (CISPD) de s’auto-saisir des questions relatives à l’exécution des peines et à la prévention de la récidive.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales a permis à l’autorité judiciaire de saisir les CISPD afin qu’ils traitent de ces questions.
 
@@ -11308,15 +11258,13 @@ La loi du 15 août 2014 relative à l’individualisation des peines et renforç
 <!-- p. 444 -->
 <!-- entete-page: — 444 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du groupe Socialiste et républicain, suivant l’avis favorable de sa commission des Lois et du Gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté cet article sans modification.
-
-–
 
 Par cohérence avec les dispositions adoptées à l’égard des conseils locaux de sécurité et de prévention de la délinquance, le présent article modifie l’article L. 132-13 du code de la sécurité intérieure afin de permettre aux conseils intercommunaux de sécurité et de prévention de la délinquance de traiter, à la demande de leurs membres et plus seulement celle de l’autorité judiciaire, des questions relatives à l’exécution des peines et à la prévention de la récidive.
 
@@ -11326,22 +11274,22 @@ Article 45 ter (art. 131-36-1 à 131-36-4, 221-9-1, 221-15, 222-48-1, 222-65, 22
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article généralise la possibilité de prononcer une mesure de suivi socio-judiciaire à l’ensemble des auteurs d’infractions délictuelles et criminelles afin de renforcer le suivi de ces personnes à leur sortie de détention.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Créé par la loi du 17 juin 1998 relative à la prévention et à la répression des infractions sexuelles, le suivi socio-judiciaire a vu son champ d’application s’élargir au fil des années pour concerner également, depuis la loi du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement, les personnes condamnées pour actes de terrorisme.
 
 <!-- p. 445 -->
 <!-- entete-page: — 445 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par la commission des Lois du Sénat d’un amendement de ses rapporteurs, reprenant une disposition que cette assemblée avait adoptée lors de la discussion de la proposition de loi d’orientation et de programmation pour le redressement de la justice en octobre 2017.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de votre rapporteur et du groupe La République en marche, suivant l’avis favorable du Gouvernement, la Commission a supprimé ces dispositions pour les remplacer par une amélioration des règles actuelles sur le suivi socio-judiciaire.
 
@@ -11393,26 +11341,24 @@ Article 45 quater (art. 731-1 du code de procédure pénale) Assouplissement des
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article assouplit les conditions dans lesquelles une personne condamnée pour une infraction pour laquelle le suivi socio-judiciaire est encouru peut être placée sous surveillance électronique mobile dans le cadre d’une libération conditionnelle.
 
 <!-- p. 448 -->
 <!-- entete-page: — 448 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi du 10 août 2011 sur la participation des citoyens au fonctionnement de la justice pénale et le jugement des mineurs a supprimé la condition d’un examen de dangerosité préalable au prononcé d’un placement sous surveillance électronique mobile dans le cadre d’une libération conditionnelle et limité son champ d’application aux personnes condamnées à une peine d’au moins sept ans d’emprisonnement.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article résulte de l’adoption par le Sénat d’un amendement de M. Henri Leroy (groupe Les Républicains), suivant l’avis favorable de sa commission des Lois et de sagesse du Gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté cet article sans modification.
-
-–
 
 Le présent article assouplit les conditions dans lesquelles une mesure de placement sous surveillance électronique mobile peut être mise en œuvre dans le cadre d’une libération conditionnelle.
 
@@ -11433,19 +11379,19 @@ Article 46 (art. 131-4-1, 131-4-2 à 131-4-8 [nouveaux], 132-40 à 132-57 et 132
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article fusionne, au sein d’un « sursis probatoire », le sursis avec mise à l’épreuve, le sursis assorti d’un travail d’intérêt général et la contrainte pénale, trois peines probatoires proches mais dont les régimes juridiques distincts freinent la mise en œuvre, en permettant que cette probation prenne la forme d’un « suivi renforcé, pluridisciplinaire et évolutif » lorsque c’est nécessaire.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La contrainte pénale est la dernière peine probatoire à avoir été créée, par la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a procédé à une réécriture d’ensemble de cet article afin de remplacer le « sursis probatoire » par une nouvelle peine de probation, érigée en peine autonome mais empruntant largement aux sursis avec mise à l’épreuve et sursis assorti d’un travail d’intérêt général ainsi qu’à la contrainte pénale.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition du Gouvernement et avec l’avis favorable de votre rapporteur, la Commission a rétabli le texte initial de cet article, sous réserve de plusieurs modifications destinées à améliorer le sursis probatoire.
 
@@ -11594,19 +11540,19 @@ et 739 à 747-2 du code de procédure pénale) Rôle du service pénitentiaire d
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article précise la procédure applicable, au stade de l’exécution de la peine, lorsque la juridiction a ordonné un sursis probatoire sous la forme d’un « suivi renforcé, pluridisciplinaire et évolutif ».
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les conditions d’exécution du sursis avec mise à l’épreuve, appelé à devenir le sursis probatoire, ont été modifiées pour la dernière fois par la loi du 10 août 2011 sur la participation des citoyens au fonctionnement de la justice pénale et le jugement des mineurs, qui a amélioré la continuité du suivi des condamnés par les services pénitentiaires d’insertion et de probation et prévu l’information de la victime de la date de fin d’une mesure de mise à l’épreuve lorsque celle-ci comporte une interdiction de la rencontrer.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a procédé à une réécriture d’ensemble de cet article tirant les conséquences du remplacement, à l’article 46 du projet de loi, du sursis probatoire par une nouvelle peine de probation.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition du Gouvernement et avec l’avis favorable de votre rapporteur, la Commission a rétabli le texte initial de cet article, sous réserve de plusieurs modifications destinées à améliorer le sursis probatoire renforcé.
 
@@ -11677,19 +11623,19 @@ Article 48 (art. 713-42 à 713-49 du code de procédure pénale)
 
 Rétabli par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article précise les modalités d’exécution de la nouvelle peine de détention à domicile sous surveillance électronique créée par les articles 43 et 45 du projet de loi : soumise aux mêmes règles que celles prévues pour l’actuel placement sous surveillance électronique, elle pourra être levée de manière anticipée en cas de bonne conduite pendant une durée au moins égale à la moitié de la peine prononcée ou interrompue en cas de mauvaise conduite.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Le régime d’exécution du placement sous surveillance électronique n’a fait l’objet, au cours des dernières années, que de modifications mineures de la part du législateur.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a supprimé cet article par cohérence avec son rejet, à l’article 43 du projet de loi, de la nouvelle peine de détention à domicile sous surveillance électronique.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission, à l’initiative du Gouvernement et suivant l’avis favorable de votre rapporteur, a rétabli cet article dans une version améliorée.
 
@@ -11739,16 +11685,14 @@ Sur proposition du Gouvernement et avec l’avis favorable de votre rapporteur, 
 
 Le texte adopté est cependant amélioré afin de permettre au juge de l’application des peines :
 
-- dans un souci de prévention de la récidive, lorsqu’il met fin de manière anticipée à la surveillance électronique en raison de la bonne conduite du condamné, de soumettre celui-ci jusqu’à la date de fin de peine aux mesures de contrôle de l’article 132-44 du code pénal ainsi qu’à certaines obligations ou
-
-(1) Voir supra, le commentaire des articles 43, 46 et 47.
+- dans un souci de prévention de la récidive, lorsqu’il met fin de manière anticipée à la surveillance électronique en raison de la bonne conduite du condamné, de soumettre celui-ci jusqu’à la date de fin de peine aux mesures de contrôle de l’article 132-44 du code pénal ainsi qu’à certaines obligations ou (1) Voir supra, le commentaire des articles 43, 46 et 47.
 
 <!-- p. 461 -->
 <!-- entete-page: — 461 — -->
 
 interdictions spéciales prévues à l’article 132-45 du même code, telles que par exemple l’interdiction de contact avec la victime ou encore l’obligation de soins ;
 
-# – d’ordonner l’emprisonnement du condamné pour la durée de la peine restant à exécuter si celui-ci ne respecte pas ces obligations.
+- d’ordonner l’emprisonnement du condamné pour la durée de la peine restant à exécuter si celui-ci ne respecte pas ces obligations.
 
 * *     *
 
@@ -11756,23 +11700,21 @@ Article 48 bis (art. 733 du code de procédure pénale) Modification des conditi
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article rend impossible l’octroi d’une seconde libération conditionnelle après l’échec d’une première.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi du 10 mars 2010 tendant à amoindrir le risque de récidive criminelle et portant diverses dispositions de procédure pénale a précisé qu’était susceptible de constituer un motif de révocation d’une libération conditionnelle le fait, pour le condamné, de refuser de commencer ou de poursuivre le traitement médical qui lui a été proposé dans le cadre d’une injonction de soins.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du groupe Les Républicains avec l’avis favorable de sa commission des Lois mais contre celui du Gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de votre rapporteur, de Mme Nicole Dubré-Chirat ainsi que des autres membres du groupe La République en marche, avec l’avis favorable du Gouvernement, la Commission a supprimé cet article.
-
-–
 
 Le présent article, issu de l’adoption par le Sénat d’un amendement de M. Henri Leroy et plusieurs sénateurs du groupe Les Républicains, suivant l’avis favorable de sa commission des Lois mais contre celui du Gouvernement, empêche l’octroi d’une seconde libération conditionnelle après l’échec d’une première.
 
@@ -11795,22 +11737,22 @@ Article 49 (art. 720 du code de procédure pénale) Systématisation de la libé
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article systématise le prononcé d’une libération sous contrainte au bénéfice de toute personne ayant purgé les deux tiers d’une peine de prison de moins de cinq ans, sauf décision spécialement motivée du juge de l’application des peines, afin de réduire au maximum les « sorties sèches » de détention.
 
 <!-- p. 463 -->
 <!-- entete-page: — 463 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La libération sous contrainte a été instituée par la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales et n’a pas fait l’objet de modifications depuis lors.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat est revenu sur la systématisation proposée du prononcé d’une libération sous contrainte.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition du Gouvernement et avec l’avis favorable de votre rapporteur, la Commission a rétabli le texte initial de cet article dans une version améliorée.
 
@@ -11824,9 +11766,7 @@ Cette procédure était destinée à pallier les insuffisances observées en mat
 
 Aux termes de l’article 720 du code de procédure pénale, le juge de l’application des peines, après l’examen de la situation du condamné en commission d’application des peines (1), décide :
 
-- soit de prononcer une mesure de libération sous contrainte, ce qui entraîne l’exécution du reliquat de peine sous le régime de la semi-liberté, du
-
-(1) La commission de l’application des peines, présidée par le juge de l’application des peines et composée du procureur, du chef d’établissement ainsi que des membres du personnel de surveillance et du service pénitentiaire d’insertion et de probation, est chargée de donner son avis sur les aménagements de peine.
+- soit de prononcer une mesure de libération sous contrainte, ce qui entraîne l’exécution du reliquat de peine sous le régime de la semi-liberté, du (1) La commission de l’application des peines, présidée par le juge de l’application des peines et composée du procureur, du chef d’établissement ainsi que des membres du personnel de surveillance et du service pénitentiaire d’insertion et de probation, est chargée de donner son avis sur les aménagements de peine.
 
 <!-- p. 464 -->
 <!-- entete-page: — 464 — -->
@@ -11877,19 +11817,17 @@ Article 49 bis A (art 723-6-1 [nouveau] du code de procédure pénale) Agrément
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article pose le cadre général de l’agrément et du conventionnement des structures accueillant et accompagnant des personnes faisant l’objet d’une mesure de placement à l’extérieur, afin de sécuriser l’existence de ces structures et d’en développer le nombre.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les modalités d’intervention des structures faisant du placement à l’extérieur n’ont pas fait l’objet de modifications législatives récentes.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Le présent article a été adopté par la Commission à l’initiative de sa présidente, Mme Yaël Braun-Pivet, avec l’avis favorable de votre rapporteur et du Gouvernement.
-
-–
 
 En l’état du droit, les peines d’emprisonnement d’une durée égale ou inférieure à deux ans peuvent être aménagées sous le régime de la semi-liberté́, du placement sous surveillance électronique ou du placement à l’extérieur.
 
@@ -11902,7 +11840,7 @@ Le présent article complète les dispositions du code de procédure pénale par
 <!-- p. 467 -->
 <!-- entete-page: — 467 — -->
 
-# – elles seraient agréées par l’État ;
+- elles seraient agréées par l’État ;
 
 - une convention pourrait être conclue entre l’État et ces structures pour une durée de trois ans renouvelable, définissant la nature du projet de réinsertion proposé, les conditions d’accueil et d’accompagnement ainsi que les droits et obligations de la personne accueillie et les modalités de financement de la mesure de placement ;
 
@@ -11918,7 +11856,7 @@ Article 49 bis (art. 723-19 du code de procédure pénale) Rétablissement de la
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article permet au juge de l’application des peines de prononcer, à l’égard d’une personne détenue arrivant en fin de peine et n’ayant bénéficié d’aucun aménagement, un placement sous surveillance électronique, à la demande de cette personne, sous réserve de présenter un projet sérieux d’insertion ou de réinsertion et assortie de mesures de contrôle et d’obligations.
 
@@ -11927,15 +11865,15 @@ Le présent article permet au juge de l’application des peines de prononcer, �
 <!-- p. 468 -->
 <!-- entete-page: — 468 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La surveillance électronique de fin de peine, créée en 2009, avait été abrogée par la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du groupe Les Républicains, suivant l’avis favorable de sa commission des Lois mais contre celui du Gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de votre rapporteur et suivant l’avis favorable du Gouvernement, la Commission a supprimé cet article.
 
@@ -11991,19 +11929,19 @@ Article 50 (art. 48-1, 706-54, 706-54-1 [nouveau], 706-56-1-1, 710, 711, 712-4-1
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article procède à plusieurs simplifications et harmonisations des règles procédurales applicables à l’exécution des peines en vue d’alléger le fonctionnement des commissions d’application des peines (CAP), de simplifier le régime des permissions de sortir et d’accélérer le traitement des requêtes post-sentencielles.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Ces règles ont fait l’objet de modifications récentes par deux lois, celle du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales (clarification des critères de confusion des peines, présence obligatoire des services pénitentiaires d’insertion et de probation dans les CAP …) et celle du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement (allégement de la procédure des rectifications d’erreurs matérielles).
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a approuvé cet article en supprimant cependant la possibilité de dématérialiser les échanges au sein des CAP et en apportant une précision à la simplification du régime des permissions de sortir.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a procédé à plusieurs modifications :
 
@@ -12017,8 +11955,6 @@ La Commission a procédé à plusieurs modifications :
 <!-- entete-page: — 471 — -->
 
 - à l’initiative de votre rapporteur et avec l’avis favorable du Gouvernement, elle a modifié les règles relatives au fichier national automatisé des empreintes génétiques afin d’en améliorer le fonctionnement et de renforcer la garantie des droits des personnes qui y figurent.
-
-–
 
 La procédure d’exécution des peines est fixée par le livre V du code de procédure pénale, auquel le présent article apporte plusieurs modifications visant à en simplifier et à en harmoniser les règles, notamment pour recentrer les commissions de l’application des peines sur les requêtes les plus importantes. Nombre de ces modifications sont la traduction de demandes formulées dans le cadre du chantier de la justice consacré au sens et à l’efficacité des peines (1).
 
@@ -12089,7 +12025,7 @@ Suivant ses rapporteurs, la commission des Lois du Sénat a approuvé l’essent
 <!-- p. 474 -->
 <!-- entete-page: — 474 — -->
 
-# – elle a supprimé la possibilité de fixer par décret des règles de quorum ainsi que les cas et modalités dans lesquels la CAP pourrait délibérer par voie dématérialisée ;
+- elle a supprimé la possibilité de fixer par décret des règles de quorum ainsi que les cas et modalités dans lesquels la CAP pourrait délibérer par voie dématérialisée ;
 
 - elle a précisé que la délégation de pouvoir du juge de l’application des peines au chef d’établissement pénitentiaire pour la délivrance de nouvelles permissions de sortir ne concernerait que celles destinées à préparer la réinsertion du condamné ou à maintenir ses lieux familiaux.
 
@@ -12149,18 +12085,18 @@ Article 50 bis A (art. 147-1, 720-1-1 et 729 du code de procédure pénale) Susp
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article ouvre la possibilité aux personnes détenues placées en hospitalisation sans leur consentement de solliciter une remise en liberté médicale ou une suspension de peine pour raison médicale, afin d’améliorer la continuité de la prise en charge dont elles doivent faire l’objet.
 
 <!-- p. 477 -->
 <!-- entete-page: — 477 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales a facilité l’octroi d’une suspension de peine pour raison médicale, notamment en visant expressément l’existence de troubles mentaux, et autorisé la remise en liberté de personnes prévenues pour la même raison.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Le présent article a été adopté par la Commission à l’initiative de M. Stéphane Mazars et des membres du groupe La République en marche, suivant l’avis favorable de votre rapporteur et du Gouvernement.
 
@@ -12212,19 +12148,19 @@ Article 50 bis (art. 707-1-1 [nouveau] du code de procédure pénale) Création 
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article tend à créer une Agence de l’exécution des peines afin de centraliser et faciliter le traitement des demandes d’exécution des peines d’amende, de confiscation ou d’emprisonnement présentant une certaine complexité en raison de leur dimension internationale.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les modalités d’exécution des peines comportant une dimension internationale ont été modifiées par la loi du 9 juillet 2010 visant à faciliter la saisie et la confiscation en matière pénale, qui a institué une procédure de coopération internationale aux fins d’exécution des décisions de confiscation.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par la commission des Lois du Sénat d’un amendement de ses rapporteurs.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement et suivant l’avis favorable de votre rapporteur, la Commission a supprimé cet article.
 
@@ -12266,19 +12202,19 @@ Article 50 ter Expérimentation du droit de vote des détenus par correspondance
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à expérimenter le vote par correspondance des personnes détenues lors des élections européennes de mai 2019.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les conditions d’exercice du droit de vote des détenus n’ont pas fait l’objet de modifications législatives récentes.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement de sénateurs du groupe Les Indépendants – République et territoires, avec l’avis favorable de sa commission des Lois mais contre celui du Gouvernement qui avait proposé un dispositif alternatif.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative conjointe de votre rapporteur, du groupe La République en marche et du Gouvernement, la Commission a remplacé le dispositif adopté par le Sénat par celui initialement envisagé par le Gouvernement et présentant des garanties supérieures en termes de secret du vote, de sincérité du scrutin et de sécurité.
 
@@ -12370,22 +12306,22 @@ Article 50 quater (art. 714, 717 et 726-2 du code de procédure pénale) Conditi
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à permettre l’affectation dans les établissements pénitentiaires les plus sécurisés de certains détenus particulièrement signalés, quel que soit leur statut pénal de prévenu ou de condamné, le cas échéant au sein d’une unité dédiée d’évaluation et de prise en charge spécifique.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les règles applicables à l’incarcération des personnes prévenues n’ont pas fait l’objet de modifications législatives récentes. La loi du 3 juin 2016 renforçant la lutte contre le crime organisé, le terrorisme et leur financement a consacré dans la loi l’existence de ces unités dédiées, en les réservant aux personnes condamnées.
 
 <!-- p. 486 -->
 <!-- entete-page: — 486 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption d’un amendement du Gouvernement par le Sénat avec l’avis favorable de sa commission des Lois.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition du Gouvernement et avec l’avis favorable de votre rapporteur, la Commission a complété cet article par des dispositions destinées à modifier les règles applicables à l’affectation de personnes détenues au sein de quartiers spécifiques de prise en charge de la radicalisation.
 
@@ -12445,7 +12381,7 @@ Article 51 (art. 100 de la loi n° 2009-1436 du 24 novembre 2009 pénitentiaire)
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article adapte les règles d’urbanisme applicables aux opérations d’extension ou de construction d’établissements pénitentiaires afin de rendre possible la livraison, d’ici 2022, de 7 000 nouvelles places de prison : dérogation à l’obligation de réaliser une enquête publique, recours à la procédure d’expropriation d’extrême urgence, mise en compatibilité accélérée des documents d’urbanisme, autorisation des cessions gratuites ou avec décote des terrains des collectivités territoriales.
 
@@ -12454,17 +12390,17 @@ Il repousse en conséquence à 2022 la mise en œuvre effective du principe d’
 <!-- p. 489 -->
 <!-- entete-page: — 489 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Plusieurs lois récentes ont déjà modulé certaines règles d’urbanisme afin de tenir compte de la nécessité ou de l’urgence de procéder à certaines opérations d’intérêt général, notamment la loi du 26 mars 2018 relative à l’organisation des Jeux Olympiques et Paralympiques de 2024 et la loi portant évolution du logement, de l’aménagement et du numérique.
 
 Le moratoire sur l’encellulement individuel a été repoussé pour la dernière fois, de cinq années, par la loi du 29 décembre 2014 de finances rectificative pour 2014.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a supprimé la possibilité de recourir à la procédure d’expropriation d’extrême urgence. Tout en approuvant les autres dispositions, il en a limité l’application aux opérations entrées en phase d’études avant le 31 décembre 2022, au lieu de 2026, et a renforcé les exigences d’impartialité en cas de dérogation à l’obligation de réaliser une enquête publique. Il a enfin prolongé l’information du Parlement sur l’encellulement individuel jusqu’à la fin du moratoire.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Sur proposition du Gouvernement et avec l’avis favorable de votre rapporteur, la Commission a rétabli la possibilité de recourir à la procédure d’expropriation d’extrême urgence et supprimé la limitation de l’application des dispositions du présent article aux seuls projets en phase d’études opérationnelles.
 
@@ -12482,29 +12418,9 @@ La construction de nouvelles structures pénitentiaires est soumise à un certai
 
 <!-- p. 490 -->
 
-—
+- 490 —
 
-—  490  —
-
-- une d s de conce
-
-dernière ét
-
-tape, corr ur une dur
-
-respondan rée de dou
-
-nt à la no
-
-tification
-
-du march
-
-hé et aux
-
-études
-
-eption, pou
+- une d s de conce dernière ét tape, corr ur une dur respondan rée de dou nt à la no tification du march hé et aux études eption, pou
 
 # uze mois.
 
@@ -12701,9 +12617,9 @@ prendre 12
 
 |  |
 | --- |
-| • P Publication n de l’avis d d’enquête publique |
-| • O Ouverture et conduit te de l’enq uête publi ique |
-| • R Remise du rapport du u commiss saire enqu êteur • R Réunions p publiques |
+| P Publication n de l’avis d d’enquête publique |
+| O Ouverture et conduit te de l’enq uête publi ique |
+| R Remise du rapport du u commiss saire enqu êteur • R Réunions p publiques |
 <!-- /tableau -->
 
 jours avant ouverture
@@ -12828,9 +12744,7 @@ Le présent article vise à adapter ces règles de construction et d’urbanisme
 
 <!-- p. 493 -->
 
-—
-
-—  493  —
+- 493 —
 
 - le déf uses opér uses que ipement et ersonnes d
 
@@ -12966,7 +12880,7 @@ La commission des Lois du Sénat, sur proposition de ses rapporteurs, est revenu
 
 - s’agissant de la possibilité de déroger à l’obligation de réaliser une enquête publique, elle a renforcé les exigences d’impartialité des garants chargés de la synthèse des observations et propositions déposées par le public ;
 
-# – elle a supprimé le recours à la procédure d’expropriation d’extrême urgence ;
+- elle a supprimé le recours à la procédure d’expropriation d’extrême urgence ;
 
 - elle a remplacé l’enquête publique nécessaire pour mener la procédure intégrée de mise en conformité des documents d’urbanisme par un dispositif de participation du public par voie électronique, comme c’est le cas pour la préparation des Jeux Olympiques et Paralympiques de 2024 ;
 
@@ -12993,19 +12907,19 @@ Article 51 bis (art. 4, 39 et 40 de la loi n° 2009-1436 du 24 novembre 2009 pé
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article inscrit dans la loi l’interdiction pour les détenus de disposer d’un terminal mobile ou de terminaux de connexion à internet dans leur cellule et restreint leur droit de communiquer avec l’extérieur aux seules correspondances postales.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les conditions dans lesquelles les personnes détenues ont accès au téléphone et peuvent correspondre par écrit avec l’extérieur et les modalités de surveillance de ces communications ont été consacrées pour la première fois au niveau législatif par la loi pénitentiaire du 24 novembre 2009.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du groupe Les Républicains, suivant l’avis favorable de sa commission des Lois mais contre celui du Gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative du Gouvernement et avec l’avis favorable de votre rapporteur, la Commission a supprimé cet article.
 
@@ -13068,23 +12982,21 @@ Article 51 ter (art. 35 de la loi n° 2009-1436 du 24 novembre 2009 pénitentiai
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article autorise l’administration pénitentiaire à soumettre les personnes titulaires d’un permis de visite à « toute mesure de contrôle jugée nécessaire à la sécurité et au bon ordre de l’établissement » avant leur entrée en détention, ce qui permet notamment des palpations systématiques.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les modalités de contrôle des visiteurs en prison n’ont pas fait l’objet de modifications législatives.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par le Sénat d’un amendement du groupe Les Républicains, suivant l’avis favorable de sa commission des Lois mais contre celui du Gouvernement.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de votre rapporteur, du groupe La France insoumise et du Gouvernement, la Commission a supprimé cet article.
-
-–
 
 Les modalités selon lesquelles les personnes détenues, condamnées ou prévenues, peuvent faire l’objet de visites en détention sont déterminées par l’article 35 de la loi pénitentiaire du 24 novembre 2009.
 
@@ -13117,22 +13029,22 @@ Article 52 (art. 33 et 40 de l’ordonnance n° 45-174 du 2 février 1945 relati
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article améliore les outils de la protection judiciaire de la jeunesse pour préparer la réinsertion des mineurs délinquants, en autorisant l’accueil temporaire à l’extérieur d’un mineur placé en centre éducatif fermé (CEF) afin de préparer sa sortie du centre ou gérer certaines situations de crise, en prévoyant un droit de visite et d’hébergement pour les parents à l’égard d’un mineur placé et en expérimentant une nouvelle mesure d’accueil de jour, intermédiaire entre les actuelles activités de jour, qui n’offrent pas une prise en charge assez intensive, et le placement.
 
 <!-- p. 503 -->
 <!-- entete-page: — 503 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi d’orientation et de programmation pour la justice du 9 septembre 2002, qui a créé les CEF, les avait réservés aux mineurs de 13 à 18 ans ayant commis des crimes ou délits et placés sous contrôle judiciaire ou condamnés à une peine assortie d’un sursis avec mise à l’épreuve. La loi du 9 mars 2004 portant adaptation de la justice aux évolutions de la criminalité puis celle du 5 mars 2007 relative à la prévention de la délinquance ont ajouté, à ces hypothèses de placement, les mineurs en libération conditionnelle et ceux en placement extérieur.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a été adopté par le Sénat sans modification.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté cet article en ne lui apportant que des modifications rédactionnelles.
 
@@ -13144,9 +13056,7 @@ En vertu de l’article 2 de cette ordonnance, les magistrats peuvent prononcer,
 
 - des mesures de protection, d’assistance, de surveillance et d’éducation appropriées ;
 
-- lorsque les circonstances et sa personnalité l’exigent, une sanction éducative s’il est âgé de plus de 10 ans ou, s’il a plus de 13 ans, une peine
-
-(1) Décision n° 2002-461 DC du 29 août 2002, Loi d’orientation et de programmation pour la justice, cons. 26.
+- lorsque les circonstances et sa personnalité l’exigent, une sanction éducative s’il est âgé de plus de 10 ans ou, s’il a plus de 13 ans, une peine (1) Décision n° 2002-461 DC du 29 août 2002, Loi d’orientation et de programmation pour la justice, cons. 26.
 
 <!-- p. 504 -->
 <!-- entete-page: — 504 — -->
@@ -13230,11 +13140,11 @@ Article 52 bis (art. 1635 bis Q du code général des impôts) Rétablissement d
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article rétablit une contribution pour l’aide juridique, acquittée par tout justiciable introduisant une instance devant une juridiction judiciaire ou administrative, à l’exclusion de certaines procédures, et modulable de 20 à 50 euros.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Créée par la loi du 29 juillet 2011 de finances rectificative pour 2011 afin de financer l’aide juridique, cette contribution a été supprimée par la loi du 29 décembre 2013 de finances pour 2014.
 
@@ -13243,11 +13153,11 @@ Créée par la loi du 29 juillet 2011 de finances rectificative pour 2011 afin d
 <!-- p. 508 -->
 <!-- entete-page: — 508 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par la commission des Lois du Sénat d’un amendement de ses rapporteurs.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de votre rapporteure et avec l’avis favorable du Gouvernement, la Commission a supprimé cet article.
 
@@ -13342,26 +13252,24 @@ Article 52 ter (art. 18-1 [nouveau] de la loi n° 91-647 du 10 juillet 1991 rela
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à rendre obligatoire, sauf exceptions, la consultation d’un avocat préalablement au dépôt d’une demande d’aide juridictionnelle, afin que celui-ci vérifie le bien-fondé de l’action et prévienne l’attribution indue de l’aide pour des affaires manifestement irrecevables ou dénuées de fondement.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Le principe du filtrage des demandes d’aide juridictionnelle pour des actions manifestement irrecevables ou dénuées de fondement existe depuis l’adoption de la loi du 10 juillet 1991 relative à l’aide juridique et n’a pas fait l’objet de modification depuis lors.
 
 <!-- p. 512 -->
 <!-- entete-page: — 512 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par la commission des Lois du Sénat d’un amendement de ses rapporteurs. Le Sénat a rejeté un amendement de suppression de cet article déposé par le Gouvernement en séance.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de votre rapporteure et avec l’avis favorable du Gouvernement, la Commission a supprimé cet article.
-
-–
 
 Le présent article, qui résulte de l’adoption par la commission des Lois du Sénat d’un amendement de ses rapporteurs, insère un nouvel article 18-1 au sein de la loi du 10 juillet 1991 relative à l’aide juridique prévoyant la consultation obligatoire d’un avocat avant toute demande d’aide juridictionnelle afin que celui-ci « vérifie que l’action envisagée n’apparaît pas manifestement irrecevable ou dénuée de fondement ».
 
@@ -13390,23 +13298,21 @@ Article 52 quater (art. 21 de la loi n° 91-647 du 10 juillet 1991 relative à l
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article rend obligatoire la faculté aujourd’hui donnée aux bureaux d’aide juridictionnelle (BAJ) d’interroger certains services et organismes sociaux afin de rendre plus effectif et rapide le contrôle des ressources prises en compte pour apprécier l’éligibilité de l’intéressé à l’aide.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les conditions dans lesquelles les BAJ procèdent à ce contrôle n’ont pas fait l’objet de modifications de nature législative depuis leur instauration par la loi du 10 juillet 1991 relative à l’aide juridique.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par la commission des Lois du Sénat d’un amendement de ses rapporteurs. Le Sénat a rejeté un amendement de suppression de cet article déposé par le Gouvernement en séance.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de votre rapporteure et avec l’avis favorable du Gouvernement, la Commission a supprimé cet article.
-
-–
 
 <!-- p. 514 -->
 <!-- entete-page: — 514 — -->
@@ -13438,19 +13344,19 @@ Article 52 quinquies (art. 44 de la loi n° 91-647 du 10 juillet 1991 relative �
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article confie au Trésor public le soin de recouvrer les sommes versées au bénéficiaire de l’aide juridictionnelle à la suite d’une décision de retrait de l’aide ou auprès de la partie – non bénéficiaire de l’aide juridictionnelle – condamnée aux dépens ou qui perd son procès afin d’améliorer l’effectivité du recouvrement.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 Les modalités de recouvrement de ces sommes, initialement organisées comme en matière d’amendes ou de condamnations pécuniaires, ont été modifiées par la loi du 29 décembre 2010 de finances pour 2011 qui a prévu qu’elles se feraient comme en matière de recettes non fiscales.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le présent article est issu de l’adoption par la commission des Lois du Sénat d’un amendement de ses rapporteurs. Le Sénat a rejeté un amendement de suppression de cet article déposé par le Gouvernement en séance.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 À l’initiative de votre rapporteure et avec l’avis favorable du Gouvernement, la Commission a supprimé cet article.
 
@@ -13508,7 +13414,7 @@ Article 53 (art. 121-1, 121-3, 121-4, 122-1, 123-1, 123-4, 211-1, 211-3, 211-4, 
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à :
 
@@ -13522,14 +13428,14 @@ Le présent article vise à :
 
 - garantir la présence d’au moins un juge d’instruction et juge d’application des peines à l’échelle départementale.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle a modifié les articles 211-1 et 221-1 du code de l’organisation judiciaire afin de retirer la compétence pénale exercée par le tribunal d’instance en tant que tribunal de police au profit du tribunal de grande instance et créé l’article 123-3 qui institue un service d’accueil unique du justiciable (SAUJ).
 
 <!-- p. 518 -->
 <!-- entete-page: — 518 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Lors de l’examen en commission, plusieurs amendements ont été adoptés à l’initiative des rapporteurs, afin de :
 
@@ -13549,7 +13455,7 @@ Lors de l’examen en commission, plusieurs amendements ont été adoptés à l�
 
 Lors de l’examen en séance, le Sénat a rejeté un amendement de réécriture globale de l’article présenté par le Gouvernement, et a adopté plusieurs amendements rédactionnels ou de coordination.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement de réécriture globale présenté par le Gouvernement dans le but, d’une part, de rétablir la version initiale des dispositions modifiées par le Sénat et, d’autre part, d’instaurer une nouvelle dénomination de « tribunal judiciaire », de préciser les conditions de spécialisation des contentieux à l’échelle départementale et de créer la fonction statutaire de juge des contentieux de la protection.
 
@@ -13709,15 +13615,13 @@ portant réforme de la représentation devant les cours d’appel) Suppression d
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à supprimer ou réduire la participation de magistrats administratifs et judiciaires ainsi que de membres du Conseil d’État ou de la Cour des comptes au sein de diverses commissions administratives.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Cet article est issu d’un amendement adopté à l’initiative du Gouvernement.
-
-–
 
 Cet article permet de recentrer l’action des magistrats de l’ordre judiciaire et de l’ordre administratif ainsi que les membres du Conseil d’État et de la Cour des comptes sur leurs missions initiales, en allégeant voire en supprimant leur participation au sein de plusieurs dizaines de commissions administratives pour lesquelles leur présence n’apparaît pas nécessaire.
 
@@ -13738,15 +13642,13 @@ Article 53 bis B (art. 121-5 et 124-2 [nouveaux] du code de l’organisation jud
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à renforcer les capacités organisationnelles des juridictions face à une surcharge d’activité ou à la survenue de crises majeures empêchant le bon fonctionnement de l’ensemble de leurs services.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Cet article est issu d’un amendement adopté à l’initiative de M. Jean Terlier (LaREM).
-
-–
 
 Le présent article crée l’article 121-5 du code de l’organisation judiciaire qui prévoit un mécanisme de délégation, au sein de la cour d’appel, de magistrats exerçant à titre temporaire et de magistrats honoraires exerçant des fonctions juridictionnelles, conformément au régime de délégations de magistrats du siège (article L. 121-4 du code de l’organisation judiciaire) et de magistrats du parquet (articles R. 122-2 et R. 122-3 du code de l’organisation judiciaire). Dans un souci de bonne administration de la justice, cette réforme renforcera les capacités d’organisation des tribunaux judiciaires, en leur permettant de bénéficier du renfort de ces magistrats en cas de surcharge importante d’activité. Les possibilités de délégation sont par ailleurs encadrées afin d’apporter des garanties minimales de stabilité en faveur des magistrats concernés.
 
@@ -13763,15 +13665,15 @@ Article 53 bis (art. 21 du code civil et art. 2 de la loi n° 2002-306 du 4 mars
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à permettre l’informatisation des registres des associations et des associations coopératives de droit local en Alsace-Moselle.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion a modifié la loi n° 2002-306 du 4 mars 2002 portant réforme de la loi du 1er juin 1924 mettant en vigueur la législation civile française dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, dans ses dispositions relatives à la publicité foncière, afin d’autoriser l’établissement public d’exploitation du livre foncier informatisé (EPELFI) à procéder à l’enregistrement électronique des requêtes dont il est saisi.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a été adopté lors de l’examen en séance par un amendement présenté par le Gouvernement auquel les rapporteurs ont émis un avis favorable.
 
@@ -13815,15 +13717,15 @@ Article 54 Expérimentation de fonctions d’animation et de coordination attrib
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Sur le fondement de l’article 37-1 de la Constitution, le présent article prévoit l’expérimentation de deux dispositions relatives aux cours d’appel, sur le territoire de deux régions et pour une durée de trois ans. D’une part, il autorise la désignation par décret de chefs de cour d’appel chargés d’accomplir des missions d’animation et de coordination vis-à-vis des autres chefs de cour au sein d’une même région. D’autre part, il permet de déterminer par décret des cours d’appel spécialisées pour connaître de certains contentieux civils.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a été supprimé par un amendement des rapporteurs adopté lors de l’examen en commission. Le Gouvernement a présenté un amendement, rejeté par le Sénat, tendant à rétablir cet article.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement de rétablissement de cet article présenté par le Gouvernement. Cet amendement a fait l’objet d’un sous-amendement à l’initiative de la rapporteure afin d’étendre de deux à cinq régions le périmètre géographique concerné par cette expérimentation.
 
@@ -13898,15 +13800,15 @@ Article 55 Habilitation du Gouvernement à légiférer par ordonnance pour tirer
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à habiliter le Gouvernement à prendre par ordonnance les mesures relevant du domaine de la loi afin d’adapter et de mettre en cohérence l’ensemble des dispositions prévues par tous les codes et textes en vigueur à la suite de la réforme de l’organisation judiciaire résultant de l’article 53.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a fait l’objet de deux amendements de précision présentés par les rapporteurs lors de l’examen en commission.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement de coordination présenté par le Gouvernement.
 
@@ -13950,15 +13852,15 @@ Article 55 bis (art. 111-5 du code des procédures civiles d’exécution) Force
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à assouplir les conditions permettant de conférer le caractère exécutoire à un acte notarié établi en Alsace-Moselle par lequel le paiement d’une somme d’argent est exigé.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 L’ordonnance n° 2011-1895 du 19 décembre 2011 intègre les dispositions prévues par l’article 794-5 du code local des procédures civiles applicable en Alsace-Moselle à l’article 111-5 du code des procédures civiles d’exécution.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a été introduit par un amendement présenté par M. André Reichardt (groupe LR) lors de l’examen en commission. À l’initiative du rapporteur
 
@@ -14000,15 +13902,15 @@ Article 56 Modalités particulières d’entrée en vigueur de certains articles
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à préciser les délais à partir desquels plusieurs dispositions du projet de loi entreront en vigueur.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a été modifié par plusieurs amendements des rapporteurs lors de l’examen en commission et en séance pour lesquels le gouvernement a émis un avis défavorable. Ces amendements visent principalement à reporter la date d’entrée en vigueur de certaines dispositions, notamment en matière pénale.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté trois amendements de coordination présentés par le Gouvernement tendant à prévoir l’entrée en vigueur différée de certaines dispositions du projet de loi.
 
@@ -14022,9 +13924,7 @@ Ainsi, il est précisé que :
 
 - l’article 12 réformant le régime procédural de divorce entrera en vigueur à une date fixée par décret en Conseil d’État et au plus tard le 1er septembre 2020 ;
 
-- l’article 14 qui prévoit le traitement dématérialisé des requêtes en injonction de payer par un tribunal de grande instance à compétence nationale
-
-(1) À l’exception des V et VI.
+- l’article 14 qui prévoit le traitement dématérialisé des requêtes en injonction de payer par un tribunal de grande instance à compétence nationale (1) À l’exception des V et VI.
 
 <!-- p. 538 -->
 <!-- entete-page: — 538 — -->
@@ -14089,19 +13989,17 @@ presse et 44 de l’ordonnance n° 45-174 du 2 février 1945 relative à l’enf
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 57 effectue des coordinations pour l’application outre-mer des dispositions du projet de loi.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Le Sénat a adopté sept amendements de coordination au cours de l’examen du projet de loi en séance publique.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté trois amendements de coordination.
-
-–
 
 L’article 57 procède à des coordinations pour l’application des dispositions du projet de loi en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et dans les Terres australes et antarctiques françaises.
 
@@ -14126,15 +14024,15 @@ Article 1er A (art. 2 de l’ordonnance n° 58-1270 du 22 décembre 1958 portant
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 1er A du projet de loi organique a pour objet d’instituer une durée minimale et une durée maximale d’affectation des magistrats au sein d’une même juridiction.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé cet article.
 
@@ -14167,7 +14065,7 @@ portant loi organique relative au statut de la magistrature) Règle de mobilité
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 1er B du projet de loi organique a pour objet de fixer les règles de mobilité des magistrats au terme de leur durée maximale d’affectation au sein d’une même juridiction.
 
@@ -14178,11 +14076,11 @@ libertés et de la détention, juge chargé du service d’un tribunal d’insta
 <!-- p. 543 -->
 <!-- entete-page: — 543 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé cet article.
 
@@ -14215,15 +14113,15 @@ portant loi organique relative au statut de la magistrature) Suppression de la f
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à tirer les conséquences de la suppression du tribunal d’instance prévue par l’article 53 du projet de loi ordinaire en supprimant les mentions du premier vice-président chargé du service d’un tribunal d’instance aux articles 3 et 3-1 de l’ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a fait l’objet d’un amendement rédactionnel adopté lors de l’examen en commission à l’initiative des rapporteurs.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement de coordination présenté par le Gouvernement tendant à prévoir la création de la fonction statutaire de juge des contentieux de la protection.
 
@@ -14238,15 +14136,15 @@ portant loi organique relative au statut de la magistrature) Nouvelles possibili
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 1er bis, en lien avec l’article 1er quinquies, vise à mettre en place de nouvelles possibilités de collaboration entre magistrats du siège, pour le traitement de contentieux particuliers ou pour la préparation de décisions complexes.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé cet article.
 
@@ -14275,15 +14173,15 @@ portant loi organique relative au statut de la magistrature) Articulation entre 
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 1er ter du projet de loi organique a pour objet de prévoir la prise en compte, lors de l’évaluation des chefs de juridiction, des critères devant présider à leur nomination et à celle des chefs de cour.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé cet article.
 
@@ -14312,15 +14210,15 @@ portant loi organique relative au statut de la magistrature) Obligation de forma
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 1er quater du projet de loi organique a pour objet d’instituer une obligation de formation pour les chefs de cour et de juridiction.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé cet article.
 
@@ -14349,18 +14247,18 @@ portant loi organique relative au statut de la magistrature) Nouvelles possibili
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 1er quinquies, en lien avec l’article 1er bis, vise à mettre en place de nouvelles possibilités de collaboration entre magistrats du siège, pour le traitement de contentieux particuliers ou pour la préparation de décisions complexes
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
 <!-- p. 549 -->
 <!-- entete-page: — 549 — -->
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé cet article.
 
@@ -14386,18 +14284,18 @@ portant loi organique relative au statut de la magistrature) Durée minimale d�
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 1er sexies du projet de loi organique a pour objet d’instituer une durée minimale d’exercice des fonctions de conseiller référendaire ou d’avocat général référendaire à la Cour de cassation.
 
 <!-- p. 550 -->
 <!-- entete-page: — 550 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé cet article.
 
@@ -14426,15 +14324,15 @@ portant loi organique relative au statut de la magistrature) Critères de nomina
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 1er septies du projet de loi organique a pour objet d’instituer de nouveaux critères de nomination des chefs de juridiction, afin notamment de prendre davantage en compte les compétences d’administration et d’encadrement.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé cet article.
 
@@ -14465,15 +14363,15 @@ portant loi organique relative au statut de la magistrature) Durée minimale d�
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 1er octies du projet de loi organique a pour objet d’instituer une durée minimale d’exercice des fonctions de chef de juridiction, pour les magistrats du premier grade.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé cet article.
 
@@ -14504,22 +14402,22 @@ portant loi organique relative au statut de la magistrature) Suppression de la f
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article vise à tirer les conséquences de la suppression du tribunal d’instance prévue par l’article 53 du projet de loi ordinaire en supprimant les mentions de la fonction spécialisée de juge d’instance prévue à l’article 28-3 de l’ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi organique n° 2016-1090 du 8 août 2016 relative aux garanties statutaires, aux obligations déontologiques et au recrutement des magistrats ainsi qu’au Conseil supérieur de la magistrature a modifié l’article 28-3 en insérant les fonctions de juge de la liberté et de la détention parmi les fonctions spécialisées.
 
 <!-- p. 554 -->
 <!-- entete-page: — 554 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a fait l’objet d’un amendement adopté lors de l’examen en commission à l’initiative des rapporteurs afin d’introduire une durée minimale de quatre années pour l’exercice de fonctions spécialisées au sein d’une même juridiction. Lors de l’examen en séance, le Gouvernement a présenté un amendement, rejeté par le Sénat, tendant à supprimer cette disposition.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement présenté par le Gouvernement afin de prendre en compte la création de la fonction statutaire de juge des contentieux de la protection et de supprimer la durée minimale d’exercice de fonctions spécialisées au sein d’une même juridiction introduite par le Sénat.
 
@@ -14533,15 +14431,15 @@ portant loi organique relative au statut de la magistrature) Durée minimale d�
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 2 bis du projet de loi organique a pour objet d’instituer une durée minimale d’exercice des fonctions de premier président d’une même cour d’appel.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé cet article.
 
@@ -14572,18 +14470,18 @@ portant loi organique relative au statut de la magistrature)
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 2 ter du projet de loi organique a pour objet d’instituer de nouveaux critères de nomination des chefs de cour, afin notamment de prendre davantage en compte les compétences d’administration et d’encadrement.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
 <!-- p. 556 -->
 <!-- entete-page: — 556 — -->
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé cet article.
 
@@ -14614,15 +14512,15 @@ portant loi organique relative au statut de la magistrature) Durée minimale d�
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 2 quater du projet de loi organique a pour objet d’instituer une durée minimale d’exercice des fonctions de procureur général près une même cour d’appel.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé cet article.
 
@@ -14653,15 +14551,15 @@ portant loi organique relative au statut de la magistrature) Durée minimale d�
 
 Supprimé par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 2 quinquies du projet de loi organique a pour objet d’instituer une durée minimale d’exercice des fonctions de chef de juridiction, pour les magistrats hors hiérarchie.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article est issu d’un amendement des rapporteurs adopté par la commission des Lois du Sénat et dont le Gouvernement n’est pas parvenu à obtenir la suppression en séance publique.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a supprimé cet article.
 
@@ -14692,11 +14590,11 @@ portant loi organique relative au statut de la magistrature) Impossibilité pour
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article complète l’article 41-10 A de l’ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature afin de préciser que les magistrats honoraires ou les magistrats exerçant des fonctions à temps partiel ne peuvent être majoritaires au sein d’une formation collégiale de leur juridiction, conformément à la décision n° 2016-732 DC du Conseil constitutionnel rendue le 28 juillet 2016.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi organique n° 2016-1090 du 8 août 2016 relative aux garanties statutaires, aux obligations déontologiques et au recrutement des magistrats ainsi qu’au Conseil supérieur de la magistrature a créé l’article 41-10 A qui prévoit que les magistrats précités ne peuvent exercer qu’une part limitée de la compétence de la juridiction dans laquelle ils sont nommés.
 
@@ -14713,21 +14611,21 @@ portant loi organique relative au statut de la magistrature) Possibilité pour l
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article tire les conséquences de la suppression du tribunal d’instance prévue par l’article 53 du projet de loi ordinaire et modifie par cohérence l’article 41-10 de l’ordonnance n° 58-1270 du 22 décembre 1958. Il prévoit ainsi que les magistrats à titre temporaire pourront être nommés au sein des nouvelles chambres détachées des tribunaux de grande instance.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi organique n° 2016-1090 du 8 août 2016 relative aux garanties statutaires, aux obligations déontologiques et au recrutement des magistrats ainsi qu’au Conseil supérieur de la magistrature a modifié l’article 41-10 qui détermine les conditions de nomination et d’exercice des magistrats à titre temporaire pour exercer des fonctions de juge d’instance, d’assesseur dans les formations collégiales des tribunaux de grande instance, de juge du tribunal de police ou de juge chargé de valider les compositions pénales afin d’élargir les fonctions susceptibles d’être exercées par ces derniers et d’établir une limite d’âge fixée à 75 ans.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a fait l’objet d’un amendement adopté lors de l’examen en commission à l’initiative des rapporteurs, afin de procéder à une simple coordination rendue nécessaire par la création du tribunal de première instance prévue par l’article 53 du projet de loi ordinaire.
 
 Lors de l’examen en séance, le Gouvernement a présenté un amendement, rejeté par le Sénat, afin que les magistrats à titre temporaire puissent être nommés pour connaître d’une part limitée des compétences matérielles pouvant être dévolues par voie réglementaire aux chambres détachées.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement du Gouvernement visant, d’une part, à assurer une coordination avec la création de la fonction de juge des contentieux de la protection, et, d’autre part, à préciser que les magistrats à titre temporaire puissent être nommés pour connaître d’une part limitée des compétences matérielles pouvant être dévolues par voie réglementaire aux chambres de proximité.
 
@@ -14744,19 +14642,19 @@ portant loi organique relative au statut de la magistrature) Coordination des di
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article modifie par cohérence l’article 41-11 de l’ordonnance n° 58-1270 du 22 décembre 1958 afin de tirer les conséquences de la suppression du tribunal d’instance prévue par l’article 53 du projet de loi ordinaire et des précisions apportées par l’article 3 du projet de loi organique. En outre, le présent article précise que les magistrats à titre temporaire ne peuvent assurer plus du tiers des services au sein des nouvelles chambres détachées du tribunal de grande instance.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi organique n° 2016-1090 du 8 août 2016 relative aux garanties statutaires, aux obligations déontologiques et au recrutement des magistrats ainsi qu’au Conseil supérieur de la magistrature a modifié l’article 41-11 afin notamment de porter à un tiers, contre un quart précédemment, la part des services pouvant être assurés par des magistrats à titre temporaire au sein de la juridiction à laquelle ils sont affectés.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a fait l’objet d’un amendement adopté lors de l’examen en commission à l’initiative des rapporteurs, contre l’avis du Gouvernement, afin de procéder à une simple coordination rendue nécessaire par la création du tribunal de première instance prévue par l’article 53 du projet de loi ordinaire.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement du Gouvernement visant à assurer une coordination des dispositions relatives à l’encadrement de l’activité des magistrats à titre temporaire avec la création de la fonction de juge des contentieux de la protection.
 
@@ -14773,11 +14671,11 @@ portant loi organique relative au statut de la magistrature) Coordination des di
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article modifie par cohérence l’article 41-11 de l’ordonnance n° 58-1270 du 22 décembre 1958 relatif aux conditions de cumul d’activité professionnelle des magistrats à titre temporaire afin de tirer les conséquences de la suppression du tribunal d’instance prévue par l’article 53 du projet de loi ordinaire.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi organique n° 2016-1090 du 8 août 2016 relative aux garanties statutaires, aux obligations déontologiques et au recrutement des magistrats ainsi qu’au Conseil supérieur de la magistrature a modifié l’article 41-14 afin de préciser que les magistrats à titre temporaire ne peuvent effectuer aucun acte de leur profession dans le ressort de la juridiction à laquelle ils sont affectés ni se prévaloir de leur qualité dans le cadre de l’exercice de leur activité professionnelle.
 
@@ -14791,14 +14689,14 @@ portant loi organique relative au statut de la magistrature) Possibilité pour u
 
 Adopté par la Commission sans modification
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article modifie par cohérence l’article 41-26 de l’ordonnance n° 58-1270 du 22 décembre 1958 afin de tirer les conséquences des précisions apportées par l’article 3 du projet de loi organique en supprimant les dispositions relatives au nombre maximal de magistrats honoraires susceptibles d’exercer des fonctions d’assesseur au sein d’une formation collégiale de la cour d’appel ou du tribunal de grande instance.
 
 <!-- p. 563 -->
 <!-- entete-page: — 563 — -->
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 La loi organique n° 2016-1090 du 8 août 2016 relative aux garanties statutaires, aux obligations déontologiques et au recrutement des magistrats ainsi qu’au Conseil supérieur de la magistrature a créé l’article 41-26 afin de préciser les conditions d’exercice des magistrats honoraires affectés en qualité d’assesseurs au sein d’une formation collégiale de la cour d’appel ou du tribunal de grande instance.
 
@@ -14808,15 +14706,15 @@ Article 7 bis (art. 2, 3, 3-1, 12-1, 13, 28, 28-2, 28-3, 32, 38-2, 41-10, 41-13,
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article tire les conséquences de la suppression du tribunal de grande instance et de la création concomitante du tribunal de première instance prévue par l’article 53 du projet de loi afin de modifier, par cohérence, l’ensemble des dispositions de l’ordonnance n° 58-1270 du 22 décembre 1958 dans lesquelles apparaît la mention du tribunal de grande instance.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a été introduit par un amendement adopté lors de l’examen en commission à l’initiative des rapporteurs, afin de procéder à l’ensemble des coordinations formelles résultant de la création du tribunal de première instance prévue à l’article 53 du projet de loi ordinaire. Lors de l’examen en séance, le Gouvernement a présenté un amendement, rejeté par le Sénat, afin de supprimer cet article.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement de coordination du Gouvernement relatif à la création du tribunal judiciaire.
 
@@ -14831,11 +14729,11 @@ de la magistrature) Coordination relative à la création du parquet national an
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article tire les conséquences de la création du parquet national antiterroriste prévue par le projet de loi ordinaire.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 Cet article a été introduit par un amendement présenté par le Gouvernement.
 
@@ -14849,18 +14747,18 @@ organique n° 2011-333 du 29 mars 2011 relative au Défenseur des droits) Coordi
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article tire les conséquences de la suppression du tribunal de grande instance et de la création concomitante du tribunal de première instance prévue par l’article 53 du projet de loi afin de modifier, par cohérence, l’ensemble des dispositions de la loi organique n° 94-100 du 5 février 1994 sur le Conseil supérieur de la magistrature dans lesquelles apparaît la mention du tribunal de grande instance.
 
 <!-- p. 565 -->
 <!-- entete-page: — 565 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a été introduit par un amendement adopté lors de l’examen en commission à l’initiative des rapporteurs afin de procéder à l’ensemble des coordinations formelles résultant de la création du tribunal de première instance prévue à l’article 53 du projet de loi ordinaire. Lors de l’examen en séance, le Gouvernement a présenté un amendement, rejeté par le Sénat, afin de supprimer cet article.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement présenté par le Gouvernement tendant à réaliser plusieurs coordinations au sein du code électoral et de la loi organique du 29 mars 2011 relative au Défenseur des droits rendues nécessaires par la création du tribunal judiciaire.
 
@@ -14876,22 +14774,22 @@ loi organique n° 2016-1047 du 1er août 2016 rénovant les modalités d’inscr
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article tire les conséquences de la suppression du tribunal d’instance prévue par l’article 53 du projet de loi ordinaire et de la fusion des vingt tribunaux d’instance d’arrondissement de Paris en un seul tribunal d’instance telle qu’opérée par le décret n° 2017-1643 du 30 novembre 2017 afin de prévoir la compétence du tribunal de grande instance de Paris pour connaître des contestations relatives aux inscriptions d’un électeur sur le registre des Français établis hors de France.
 
-# ➢ Dernières modifications législatives intervenues
+# Dernières modifications législatives intervenues
 
 L’article 9 de la loi organique n° 76-97 du 31 janvier 1976 relative aux listes électorales consulaires et au vote des Français établis hors de France pour l’élection du Président de la République a été modifié par la loi organique n° 2016-506 du 25 avril 2016 de modernisation des règles applicables à l’élection présidentielle qui précise que la radiation d’un Français du registre des Français établis hors de France entraîne de plein droit sa radiation de la liste électorale consulaire, sauf opposition de sa part.
 
 <!-- p. 566 -->
 <!-- entete-page: — 566 — -->
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a fait l’objet d’un amendement adopté lors de l’examen en commission à l’initiative des rapporteurs afin, d’une part, de procéder à une coordination rendue nécessaire par la création du tribunal de première instance prévue par l’article 53 du projet de loi ordinaire, et, d’autre part, de réaliser une correction légistique à l’article 1er de la loi organique n° 2016-1047 du 1er août 2016 rénovant les modalités d’inscription sur les listes électorales des Français établis hors de France. Lors de l’examen en séance, le Gouvernement a présenté un amendement, rejeté par le Sénat, afin de supprimer les coordinations relatives à la création du tribunal de première instance.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement de coordination du Gouvernement relatif à la création du tribunal judiciaire.
 
@@ -14901,15 +14799,15 @@ Article 9 Coordination pour l’expérimentation du tribunal criminel départeme
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 9 effectue une coordination permettant aux magistrats à titre temporaire et aux magistrats honoraires de prendre part, avec des fonctions d’assesseur, à l’expérimentation du tribunal criminel départemental.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Aucune.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement de coordination.
 
@@ -14945,7 +14843,7 @@ Article 9 bis Coordination avec la création du juge des contentieux de la prote
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 9 bis, issu d’un amendement du Gouvernement adopté par la Commission avec l’avis favorable de la rapporteure, permet aux juges d’instance de continuer à exercer leurs fonctions au sein d’un tribunal de proximité ou du tribunal de grande instance devenu tribunal judiciaire, afin qu’ils conservent leur affectation dans l’ensemble des implantations judiciaires.
 
@@ -14976,7 +14874,7 @@ Article 9 ter Situation des magistrats exerçant à titre temporaire à la suite
 
 Introduit par la Commission
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 L’article 9 ter, issu d’un amendement du Gouvernement adopté par la Commission avec l’avis favorable de la rapporteure, édicte une disposition transitoire au bénéfice des magistrats exerçant à titre temporaire à la suite de la suppression des fonctions de juge d’instance et de la fusion des tribunaux d’instance et de grande instance.
 
@@ -15001,15 +14899,15 @@ Article 10 Entrée en vigueur différée de certaines dispositions du projet de 
 
 Adopté par la Commission avec modifications
 
-# ➢ Résumé du dispositif et effets principaux
+# Résumé du dispositif et effets principaux
 
 Le présent article prévoit l’entrée en vigueur au 1er janvier 2020 des articles 1er, 2, 4, 5, 6 et du 1° du II de l’article 8 de la présente loi organique.
 
-# ➢ Modifications apportées au Sénat
+# Modifications apportées au Sénat
 
 Cet article a fait l’objet d’un amendement adopté lors de l’examen en commission à l’initiative des rapporteurs, afin de prévoir, par cohérence, l’entrée en vigueur différée au 1er janvier 2020 des nouveaux articles 7 bis et 8 A, ainsi que du II de l’article 8 de la présente loi organique. Un amendement de coordination relatif à l’entrée en vigueur de l’article 2 présenté par les rapporteurs, contre l’avis du Gouvernement, a également été adopté lors de l’examen en séance. Le Gouvernement a également présenté un amendement, rejeté par le Sénat, afin de procéder à diverses coordinations.
 
-# ➢ Modifications apportées par la Commission
+# Modifications apportées par la Commission
 
 La Commission a adopté un amendement de coordination du Gouvernement rendu nécessaire par la modification de l’article 2 du projet de loi organique.
 
@@ -15020,645 +14918,585 @@ La Commission a adopté un amendement de coordination du Gouvernement rendu néc
 
 # JEUDI 4 OCTOBRE 2018
 
-# • Conférence des premiers présidents de cours d’appel
+# Conférence des premiers présidents de cours d’appel
 
-— M. Jean-François Beynel, président, premier président de la cour d’appel
+- M. Jean-François Beynel, président, premier président de la cour d’appel de Grenoble
 
-de Grenoble
-
-— M. Gilles Accomando, membre, premier président de la cour d’appel de
+- M. Gilles Accomando, membre, premier président de la cour d’appel de
 
 Pau
 
-# • Conférence nationale des procureurs généraux
+# Conférence nationale des procureurs généraux
 
-— M. Jean-François Thony, président, procureur général près la cour
+- M. Jean-François Thony, président, procureur général près la cour d’appel de Rennes
 
-d’appel de Rennes
-
-— M. Frédéric Fèvre, membre, procureur général près la cour d’appel de
+- M. Frédéric Fèvre, membre, procureur général près la cour d’appel de
 
 Nancy
 
-# • Conférence nationale des procureurs de la République
+# Conférence nationale des procureurs de la République
 
-— M. Marc Cimamonti, président, procureur de la République près le
+- M. Marc Cimamonti, président, procureur de la République près le tribunal de grande instance (TGI) de Lyon
 
-tribunal de grande instance (TGI) de Lyon
-
-— M. Nicolas Jacquet, vice-président, procureur de la République près le
+- M. Nicolas Jacquet, vice-président, procureur de la République près le
 
 TGI de Rennes
 
-# • Syndicat national pénitentiaire FO-Direction
+# Syndicat national pénitentiaire FO-Direction
 
-— M. Sébastien Nicolas, secrétaire général
+- M. Sébastien Nicolas, secrétaire général
 
-— M. Ivan Gombert, secrétaire national
+- M. Ivan Gombert, secrétaire national
 
-# • CGT Insertion Probation
+# CGT Insertion Probation
 
-— M. Pierre Yves Lapresle, secrétaire national
+- M. Pierre Yves Lapresle, secrétaire national
 
-— M. Julien Magnier, secrétaire national
+- M. Julien Magnier, secrétaire national
 
-# • Syndicat national de l’ensemble des personnels de l’administration pénitentiaire – Fédération syndicale unitaire
+- Syndicat national de l’ensemble des personnels de l’administration pénitentiaire – Fédération syndicale unitaire
 
-— Mme Aurélie Demmer, secrétaire générale adjointe
+- Mme Aurélie Demmer, secrétaire générale adjointe
 
-— M. Gautier Schont, secrétaire national
+- M. Gautier Schont, secrétaire national
 
-# • Union syndicale des magistrats
+# Union syndicale des magistrats
 
-— Mme Céline Parisot, présidente
+- Mme Céline Parisot, présidente
 
-— M. Jacky Coulon, secrétaire national
+- M. Jacky Coulon, secrétaire national
 
-— M. Florent Boitard, chargé de mission
+- M. Florent Boitard, chargé de mission
 
 <!-- p. 572 -->
 <!-- entete-page: — 572 — -->
 
-# • Syndicat de la magistrature
+# Syndicat de la magistrature
 
-— Mme Katia Dubreuil, présidente
+- Mme Katia Dubreuil, présidente
 
-— M. Vincent Charmoillaux, secrétaire national
+- M. Vincent Charmoillaux, secrétaire national
 
-— Mme Juliane Pinsard, secrétaire nationale
+- Mme Juliane Pinsard, secrétaire nationale
 
-# • Union nationale interfédérale des œuvres et organismes privés non lucratifs sanitaires et sociaux (UNIOPSS)
+- Union nationale interfédérale des œuvres et organismes privés non lucratifs sanitaires et sociaux (UNIOPSS)
 
-— M. Jérôme Voiturier, directeur général de l’UNIOPSS
+- M. Jérôme Voiturier, directeur général de l’UNIOPSS
 
-— Mme Marie Lambert-Muyard, conseillère technique Enfances-familles-
+- Mme Marie Lambert-Muyard, conseillère technique Enfances-familles- jeunesses de l’UNIOPSS
 
-jeunesses de l’UNIOPSS
-
-— Mme Sophie Diehl, conseillère technique Justice des enfants et des
-
-adolescents de Citoyens et Justice, membre de l’UNIOPSS
+- Mme Sophie Diehl, conseillère technique Justice des enfants et des adolescents de Citoyens et Justice, membre de l’UNIOPSS
 
 # LUNDI 8 OCTOBRE 2018
 
-# • Fédération nationale des associations tutélaires
+# Fédération nationale des associations tutélaires
 
-— M. Hadeel Chamson, délégué général
+- M. Hadeel Chamson, délégué général
 
-— M. Antoine Peraldi, administrateur
+- M. Antoine Peraldi, administrateur
 
-# • Fédération nationale des mandataires judiciaires indépendants à la protection des majeurs
+- Fédération nationale des mandataires judiciaires indépendants à la protection des majeurs
 
-— Mme Sandrine Schwob, déléguée générale
+- Mme Sandrine Schwob, déléguée générale
 
-# • Union nationale des associations familiales
+# Union nationale des associations familiales
 
-— Mme Guillemette Leneveu, directrice générale
+- Mme Guillemette Leneveu, directrice générale
 
-— Mme Lauriane Sochon, chargée de mission protection juridique des
+- Mme Lauriane Sochon, chargée de mission protection juridique des majeurs
 
-majeurs
+- Mme Claire Ménard, chargée des relations parlementaires
 
-— Mme Claire Ménard, chargée des relations parlementaires
+# Association française contre les abus tutélaires
 
-# • Association française contre les abus tutélaires
+- M. Claude Petit, président
 
-— M. Claude Petit, président
-
-— Mme Valérie Albou Pavlik, conseil de l’association, déléguée Paris
+- Mme Valérie Albou Pavlik, conseil de l’association, déléguée Paris
 
 Île-de-France
 
-— M. Jacques Vivien, conseil de l’association, délégué Provence-Alpes-
+- M. Jacques Vivien, conseil de l’association, délégué Provence-Alpes-
 
 Côte-D’azur
 
 # MARDI 9 OCTOBRE 2018
 
-# • Unité magistrats SNM-FO
+# Unité magistrats SNM-FO
 
-— Mme Béatrice Brugère, secrétaire générale
+- Mme Béatrice Brugère, secrétaire générale
 
-— M. Marc Lifchitz, secrétaire général adjoint
+- M. Marc Lifchitz, secrétaire général adjoint
 
 <!-- p. 573 -->
 <!-- entete-page: — 573 — -->
 
-— Mme Claire Danko, membre du bureau national
+- Mme Claire Danko, membre du bureau national
 
-— M. Philippe Ferlet, avocat général à la cour d’appel de Paris
+- M. Philippe Ferlet, avocat général à la cour d’appel de Paris
 
-# • Cour de cassation – Tribunal de grande instance de Paris
+# Cour de cassation – Tribunal de grande instance de Paris
 
-— M. François Molins, procureur de la République près le TGI de Paris et
+- M. François Molins, procureur de la République près le TGI de Paris et procureur général en cours de nomination (à la date de l’audition)
 
-procureur général en cours de nomination (à la date de l’audition)
+- M. Philippe Ingall-Montagnier, doyen des premiers avocats généraux, procureur général par intérim près la Cour de cassation (à la date de l’audition)
 
-— M. Philippe Ingall-Montagnier, doyen des premiers avocats généraux,
+- Mme Delphine Legoherel, avocate générale, chargée de mission au cabinet du procureur général près la Cour de cassation
 
-procureur général par intérim près la Cour de cassation (à la date de l’audition)
+- M. Olivier Christen, procureur-adjoint près le TGI de Paris
 
-— Mme Delphine Legoherel, avocate générale, chargée de mission au
+- Mme Aurélia Devos, vice-procureure et cheffe de la section « Pôle crimes contre l’humanité - crimes et délits de guerre » au TGI de Paris
 
-cabinet du procureur général près la Cour de cassation
+# Association nationale des visiteurs de prison
 
-— M. Olivier Christen, procureur-adjoint près le TGI de Paris
+- M. Paul Marconot, président
 
-— Mme Aurélia Devos, vice-procureure et cheffe de la section « Pôle
+- M. Didier Baudoin, vice-président
 
-crimes contre l’humanité - crimes et délits de guerre » au TGI de Paris
+- Mme Laurence Fayet, déléguée générale
 
-# • Association nationale des visiteurs de prison
+# Direction générale de la police nationale
 
-— M. Paul Marconot, président
+- Mme Stéphanie Cherbonnier, contrôleure générale, conseillère judiciaire au cabinet du directeur général
 
-— M. Didier Baudoin, vice-président
+# Direction générale de la gendarmerie nationale
 
-— Mme Laurence Fayet, déléguée générale
+- M. Jean-Philippe Lecouffe, sous-directeur de la police judiciaire
 
-# • Direction générale de la police nationale
+- Mme Sandrine Guillon, conseillère juridique et judiciaire du directeur général
 
-— Mme Stéphanie Cherbonnier, contrôleure générale, conseillère judiciaire
+- Mme Céline Michta, cheffe d’escadron du bureau de la police judiciaire
 
-au cabinet du directeur général
+# Association Chantiers-Passerelles
 
-# • Direction générale de la gendarmerie nationale
-
-— M. Jean-Philippe Lecouffe, sous-directeur de la police judiciaire
-
-— Mme Sandrine Guillon, conseillère juridique et judiciaire du directeur
-
-général
-
-— Mme Céline Michta, cheffe d’escadron du bureau de la police judiciaire
-
-# • Association Chantiers-Passerelles
-
-— M. Sylvain Lhuissier, délégué général
+- M. Sylvain Lhuissier, délégué général
 
 # MERCREDI 10 OCTOBRE 2018
 
-# • Conseil national des barreaux (*)
+# Conseil national des barreaux (*)
 
-— Mme Christiane Féral-Schuhl, présidente
+- Mme Christiane Féral-Schuhl, présidente
 
-— Mme Géraldine Cavaillé, directrice du pôle juridique
+- Mme Géraldine Cavaillé, directrice du pôle juridique
 
-— Mme Françoise Louis-Tréfouret, directrice des relations institutionnelles
+- Mme Françoise Louis-Tréfouret, directrice des relations institutionnelles
 
 <!-- p. 574 -->
 <!-- entete-page: — 574 — -->
 
-# • Barreau de Paris
+# Barreau de Paris
 
-— Mme Marie-Aimée Peyron, bâtonnier de Paris
+- Mme Marie-Aimée Peyron, bâtonnier de Paris
 
-# • Conférence des bâtonniers (*)
+# Conférence des bâtonniers (*)
 
-— M. Jérôme Gavaudan, président
+- M. Jérôme Gavaudan, président
 
-# • Confédération nationale des avocats
+# Confédération nationale des avocats
 
-— M. Roy Spitz, président
+- M. Roy Spitz, président
 
-# • Syndicat des avocats de France
+# Syndicat des avocats de France
 
-— Mme Laurence Roques, présidente
+- Mme Laurence Roques, présidente
 
-# • Fédération nationale des unions de jeunes avocats
+# Fédération nationale des unions de jeunes avocats
 
-— Mme Aminata Niakate, présidente
+- Mme Aminata Niakate, présidente
 
-# • Conférence nationale des présidents TGI
+# Conférence nationale des présidents TGI
 
-— Mme Joëlle Munier, présidente, présidente du TGI d’Albi
+- Mme Joëlle Munier, présidente, présidente du TGI d’Albi
 
-— M. Benjamin Deparis, vice-président, président du TGI d’Évry
+- M. Benjamin Deparis, vice-président, président du TGI d’Évry
 
-— M. Christophe Mackowiak, vice-président, président du TGI de Blois
+- M. Christophe Mackowiak, vice-président, président du TGI de Blois
 
-# • Syndicat national des personnels de l’éducation et du social
+# Syndicat national des personnels de l’éducation et du social
 
-— M. Vito Fortunato, secrétaire national
+- M. Vito Fortunato, secrétaire national
 
-— Mme Alexia Peyre, secrétaire nationale
+- Mme Alexia Peyre, secrétaire nationale
 
-# • Association France-Victimes
+# Association France-Victimes
 
-— M. Jérôme Bertin, directeur général
+- M. Jérôme Bertin, directeur général
 
-— Mme Isabelle Sadowski, directrice juridique et de la coordination de
+- Mme Isabelle Sadowski, directrice juridique et de la coordination de l’aide aux victimes
 
-l’aide aux victimes
+# Cour des comptes
 
-# • Cour des comptes
+- Mme Mireille Faugère, conseillère maître
 
-— Mme Mireille Faugère, conseillère maître
+# Conseil supérieur du notariat (*)
 
-# • Conseil supérieur du notariat (*)
+- M. Jean François Humbert, premier vice-président
 
-— M. Jean François Humbert, premier vice-président
+- M. François Devos, directeur des affaires juridiques
 
-— M. François Devos, directeur des affaires juridiques
-
-— Mme Christine Mandelli, chargée des relations institutionnelles
+- Mme Christine Mandelli, chargée des relations institutionnelles
 
 # JEUDI 11 OCTOBRE 2018
 
-# • Cour de cassation
+# Cour de cassation
 
-— M. Bertrand Louvel, premier président
+- M. Bertrand Louvel, premier président
 
-— Mme Isabelle Goanvic, secrétaire générale de la Cour de cassation
+- Mme Isabelle Goanvic, secrétaire générale de la Cour de cassation
 
 <!-- p. 575 -->
 <!-- entete-page: — 575 — -->
 
-# • Mission interministérielle sur l’évolution de la protection juridique des personnes
+- Mission interministérielle sur l’évolution de la protection juridique des personnes
 
-— Mme Anne Caron-Déglise, avocate générale près la 1ère chambre civile
+- Mme Anne Caron-Déglise, avocate générale près la 1ère chambre civile de la Cour de cassation
 
-de la Cour de cassation
+# Demanderjustice.com
 
-# • Demanderjustice.com
+- M. Léonard Sellem, directeur général
 
-— M. Léonard Sellem, directeur général
+- M. Thomas Cailleau, consultant
 
-— M. Thomas Cailleau, consultant
+# Open Law*, le droit ouvert
 
-# • Open Law*, le droit ouvert
+- M. Benjamin Jean, président
 
-— M. Benjamin Jean, président
+- M. Bertrand Cassar, secrétaire général
 
-— M. Bertrand Cassar, secrétaire général
+# Ledroitpourmoi.fr
 
-# • Ledroitpourmoi.fr
+- M. Guillaume Kaltenbach
 
-— M. Guillaume Kaltenbach
+# Doctrine
 
-# • Doctrine
+- M. Antoine Dusséaux, directeur général
 
-— M. Antoine Dusséaux, directeur général
-
-— Mme Clémence Arto, directrice juridique et affaires publiques
+- Mme Clémence Arto, directrice juridique et affaires publiques
 
 # VENDREDI 12 OCTOBRE 2018
 
-# • Chantier de la justice sur l’adaptation du réseau des juridictions
+- Chantier de la justice sur l’adaptation du réseau des juridictions
 
-— M. Philippe Houillon, référent, avocat, ancien député et président de la
+- M. Philippe Houillon, référent, avocat, ancien député et président de la commission des Lois de l’Assemblée nationale
 
-commission des Lois de l’Assemblée nationale
+- M. Dominique Raimbourg, référent, avocat, ancien député et président de la commission des Lois de l’Assemblée nationale
 
-— M. Dominique Raimbourg, référent, avocat, ancien député et président
+# Association nationale des médiateurs
 
-de la commission des Lois de l’Assemblée nationale
+- M. Didier Morfoisse, président
 
-# • Association nationale des médiateurs
+- Mme Gabrielle Planes, présidente d’honneur
 
-— M. Didier Morfoisse, président
+# Fédération nationale de la médiation des espaces familiaux
 
-— Mme Gabrielle Planes, présidente d’honneur
+- M. Jean-Louis Coquin, président
 
-# • Fédération nationale de la médiation des espaces familiaux
+- Mme Sophie Lassalle, secrétaire générale
 
-— M. Jean-Louis Coquin, président
+# Syndicat de la juridiction administrative
 
-— Mme Sophie Lassalle, secrétaire générale
+- M. Robin Mulot, président
 
-# • Syndicat de la juridiction administrative
+- Mme Muriel Le Barbier, membre du conseil syndical
 
-— M. Robin Mulot, président
+# Union syndicale des magistrats administratifs
 
-— Mme Muriel Le Barbier, membre du conseil syndical
-
-# • Union syndicale des magistrats administratifs
-
-— M. Ivan Pertuy, président
+- M. Ivan Pertuy, président
 
 <!-- p. 576 -->
 <!-- entete-page: — 576 — -->
 
-# • Conseil d’État
+# Conseil d’État
 
-— Mme Catherine Bergeal, secrétaire générale
+- Mme Catherine Bergeal, secrétaire générale
 
 # LUNDI 15 OCTOBRE 2018
 
-# • Alliance police nationale
+# Alliance police nationale
 
-— M. Stéphane Achab, chargé de mission communication
+- M. Stéphane Achab, chargé de mission communication
 
-— M. David Olivier, conseiller technique investigation
+- M. David Olivier, conseiller technique investigation
 
-# • Synergie-Officiers
+# Synergie-Officiers
 
-— M. David Alberto, conseiller technique
+- M. David Alberto, conseiller technique
 
-— M. Benjamin Iseli, conseiller technique
+- M. Benjamin Iseli, conseiller technique
 
-# • Syndicat indépendant des commissaires de police
+# Syndicat indépendant des commissaires de police
 
-— M. Jean-Paul Mégret, secrétaire national
+- M. Jean-Paul Mégret, secrétaire national
 
-# • Unité SGP Police
+# Unité SGP Police
 
-— M. Jérôme Moisant, secrétaire National aux conditions de travail
+- M. Jérôme Moisant, secrétaire National aux conditions de travail
 
-— M. Yann Bastière, référent investigation
+- M. Yann Bastière, référent investigation
 
-# • Syndicat des commissaires de la police nationale
+# Syndicat des commissaires de la police nationale
 
-— M. Grégory Cornillon, commissaire de police
+- M. Grégory Cornillon, commissaire de police
 
-# • Syndicat des cadres de la sécurité intérieure
+# Syndicat des cadres de la sécurité intérieure
 
-— M. Guillaume Ryckewaert, secrétaire national chargé des commissaires de
+- M. Guillaume Ryckewaert, secrétaire national chargé des commissaires de police
 
-police
+# Conseil de la fonction militaire de la gendarmerie
 
-# • Conseil de la fonction militaire de la gendarmerie
+- M. Francois Dufour, secrétaire général adjoint
 
-— M. Francois Dufour, secrétaire général adjoint
+- M. Emmanuel Franchet, secrétaire
 
-— M. Emmanuel Franchet, secrétaire
+- M. Philippe Antoni, membre
 
-— M. Philippe Antoni, membre
+- M. Sébastien Baudoux, membre
 
-— M. Sébastien Baudoux, membre
+- M. Jérôme Gallet, membre
 
-— M. Jérôme Gallet, membre
+- M. Frédéric Guaignier, membre
 
-— M. Frédéric Guaignier, membre
+- Mme Hélène L’Hôtelier, membre
 
-— Mme Hélène L’Hôtelier, membre
+- M. Alain Mouline, membre
 
-— M. Alain Mouline, membre
+- M. Franck Potier, membre
 
-— M. Franck Potier, membre
-
-— M. Gregory Rivière, membre
+- M. Gregory Rivière, membre
 
 <!-- p. 577 -->
 <!-- entete-page: — 577 — -->
 
 # MARDI 16 OCTOBRE 2018
 
-# • Chantier de la justice sur la transformation numérique
+# Chantier de la justice sur la transformation numérique
 
-— M. Jean-François Beynel, référent, premier président de la cour d’appel
+- M. Jean-François Beynel, référent, premier président de la cour d’appel de Grenoble
 
-de Grenoble
+- M. Didier Casas, référent, directeur général adjoint Bouygues Telecom
 
-— M. Didier Casas, référent, directeur général adjoint Bouygues Telecom
+# Citoyens et justice
 
-# • Citoyens et justice
+- Mme Géraldine Duchemin, présidente de la commission nationale Pré- sentencielle majeurs
 
-— Mme Géraldine Duchemin, présidente de la commission nationale Pré-
+- Mme Stéphanie Lassalle, conseillère technique Post-sentenciel
 
-sentencielle majeurs
+- Mme Véronique Dandonneau, juriste, chargée de projets
 
-— Mme Stéphanie Lassalle, conseillère technique Post-sentenciel
+- Association de politique criminelle appliquée et de réinsertion sociale
 
-— Mme Véronique Dandonneau, juriste, chargée de projets
+- M. Frédéric Lauféron, directeur général
 
-# • Association de politique criminelle appliquée et de réinsertion sociale
+# Commission nationale consultative des droits de l’Homme
 
-— M. Frédéric Lauféron, directeur général
+- Mme Renée Koering-Joulin, personnalité qualifiée, conseillère honoraire à la Cour de cassation
 
-# • Commission nationale consultative des droits de l’Homme
+- Mme Ophélie Marrel, conseillère juridique
 
-— Mme Renée Koering-Joulin, personnalité qualifiée, conseillère honoraire
+- Chantier de la justice sur le sens et l’efficacité des peines
 
-à la Cour de cassation
+- M. Bruno Cotte, référent, président honoraire de la chambre criminelle de la Cour de cassation
 
-— Mme Ophélie Marrel, conseillère juridique
+- Chantier de la justice sur l’amélioration et la simplification de la procédure pénale
 
-# • Chantier de la justice sur le sens et l’efficacité des peines
+- M. Franck Natali, référent, avocat au barreau de l’Essonne, président honoraire de la Conférence des bâtonniers
 
-— M. Bruno Cotte, référent, président honoraire de la chambre criminelle
+# Syndicat des greffiers de France FO
 
-de la Cour de cassation
+- Mme Sophie Grimault, secrétaire générale adjointe
 
-# • Chantier de la justice sur l’amélioration et la simplification de la procédure pénale
+- M. Jean-Jacques Pieron, membre
 
-— M. Franck Natali, référent, avocat au barreau de l’Essonne, président
+- Syndicat national CGT des chancelleries et services judiciaires
 
-honoraire de la Conférence des bâtonniers
+- Mme Martine Motard, secrétaire générale adjointe
 
-# • Syndicat des greffiers de France FO
+- Mme Dominique Dutemps, secrétaire nationale, trésorière
 
-— Mme Sophie Grimault, secrétaire générale adjointe
-
-— M. Jean-Jacques Pieron, membre
-
-# • Syndicat national CGT des chancelleries et services judiciaires
-
-— Mme Martine Motard, secrétaire générale adjointe
-
-— Mme Dominique Dutemps, secrétaire nationale, trésorière
-
-# • Conseil national des administrateurs judiciaires et des mandataires
+- Conseil national des administrateurs judiciaires et des mandataires
 
 # judiciaires (*)
 
-— M. Christophe Thevenot, président
+- M. Christophe Thevenot, président
 
-— M. Christophe Basse, vice-président
+- M. Christophe Basse, vice-président
 
-— M. Alexandre de Montesquiou, consultant
+- M. Alexandre de Montesquiou, consultant
 
 <!-- p. 578 -->
 <!-- entete-page: — 578 — -->
 
-# • Chambre nationale des huissiers de justice (*)
+# Chambre nationale des huissiers de justice (*)
 
-— M. Thierry Bary, délégué général
+- M. Thierry Bary, délégué général
 
-— M. Gabriel Mecarelli, directeur des affaires juridiques
+- M. Gabriel Mecarelli, directeur des affaires juridiques
 
-# • Conseil national des greffiers de tribunaux de commerce (*)
+# Conseil national des greffiers de tribunaux de commerce (*)
 
-— M. Jean-Marc Bahans, vice-président
+- M. Jean-Marc Bahans, vice-président
 
-— M. Thomas Denfer, chargé de mission
+- M. Thomas Denfer, chargé de mission
 
-# • Chambre nationale des commissaires-priseurs judiciaires
+# Chambre nationale des commissaires-priseurs judiciaires
 
-— Mme Agnès Carlier, vice-présidente
+- Mme Agnès Carlier, vice-présidente
 
-— M. Georges Decocq, conseil, professeur d’université
+- M. Georges Decocq, conseil, professeur d’université
 
-# • SOS Papa
+# SOS Papa
 
-— M. Jean Latizeau, président
+- M. Jean Latizeau, président
 
-— Mme Catherine Chesseboeuf, militante
+- Mme Catherine Chesseboeuf, militante
 
-# • SOS Exclusion parentale
+# SOS Exclusion parentale
 
-— M. Claude Néris, président
+- M. Claude Néris, président
 
-— Mme Virginie Bardet, vice-présidente, responsable du pôle juridique
+- Mme Virginie Bardet, vice-présidente, responsable du pôle juridique
 
-# • SOS les Mamans
+# SOS les Mamans
 
-— Mme Carole Lapanouse, présidente
+- Mme Carole Lapanouse, présidente
 
-— Mme Claire Lallemand
+- Mme Claire Lallemand
 
 # JEUDI 18 OCTOBRE 2018
 
-# • Association nationale des avocats de victimes de dommages corporels
+- Association nationale des avocats de victimes de dommages corporels
 
-— Mme Claudine Bernfeld, présidente
+- Mme Claudine Bernfeld, présidente
 
-— M. Frédéric Bibal, administrateur
+- M. Frédéric Bibal, administrateur
 
-# • Association nationale des juges de l’application des peines
+# Association nationale des juges de l’application des peines
 
-— Mme Cécile Dangles, présidente
+- Mme Cécile Dangles, présidente
 
-# • Direction des libertés publiques et des affaires juridiques
+# Direction des libertés publiques et des affaires juridiques
 
-— M. Thomas Campeaux, directeur des libertés publiques et des affaires
+- M. Thomas Campeaux, directeur des libertés publiques et des affaires juridiques
 
-juridiques
-
-— M. Vincent Plumas, chef du bureau des questions pénales
+- M. Vincent Plumas, chef du bureau des questions pénales
 
 <!-- p. 579 -->
 <!-- entete-page: — 579 — -->
 
 # VENDREDI 19 OCTOBRE 2018
 
-# • Centre national de médiation des avocats
+# Centre national de médiation des avocats
 
-— Mme Carine Denoit-Benteux, élue chargée du Centre national de
+- Mme Carine Denoit-Benteux, élue chargée du Centre national de médiation des avocats, présidente de la commission « Textes » du Conseil national des barreaux (CNB)
 
-médiation des avocats, présidente de la commission « Textes » du Conseil national des barreaux (CNB)
+- Mme Géraldine Cavaillé, directrice du pôle juridique, membre du CNB
 
-— Mme Géraldine Cavaillé, directrice du pôle juridique, membre du CNB
+- Mme Emilie Pistorio, juriste, membre du CNB
 
-— Mme Emilie Pistorio, juriste, membre du CNB
+# Conciliateurs de France
 
-# • Conciliateurs de France
+- M. Claude Brugel, membre du bureau exécutif, chargé des études juridiques
 
-— M. Claude Brugel, membre du bureau exécutif, chargé des études
+# Conférence générale des juges consulaires de France
 
-juridiques
+- M. Georges Richelme, président
 
-# • Conférence générale des juges consulaires de France
+# Association nationale des juges d’instance
 
-— M. Georges Richelme, président
-
-# • Association nationale des juges d’instance
-
-— M. Paul Barincou, président
+- M. Paul Barincou, président
 
 # LUNDI 22 OCTOBRE 2018
 
-• Mme Soraya Amrani Mekki, professeure des universités Paris-Ouest
+- Mme Soraya Amrani Mekki, professeure des universités Paris-Ouest
 
-# • Institut national de la consommation / 60 millions de consommateurs
+- Institut national de la consommation / 60 millions de consommateurs
 
-— M. Olivier Dailly, directeur général adjoint
+- M. Olivier Dailly, directeur général adjoint
 
-— Mme Patricia Foucher, cheffe du service économique, juridique et de la
+- Mme Patricia Foucher, cheffe du service économique, juridique et de la documentation
 
-documentation
+- CLCV - Association nationale de défense des consommateurs et usagers
 
-# • CLCV - Association nationale de défense des consommateurs et usagers
+- M. David Rodrigues, juriste
 
-— M. David Rodrigues, juriste
+- Mme Sandrine Perrois, juriste
 
-— Mme Sandrine Perrois, juriste
+# UFC Que choisir
 
-# • UFC Que choisir
+- M. Raphaël Bartlomé, responsable du service juridique
 
-— M. Raphaël Bartlomé, responsable du service juridique
+- M. Guilhem Fenieys, chargé de mission relations institutionnelles
 
-— M. Guilhem Fenieys, chargé de mission relations institutionnelles
+# Mme Hélène Poivey-Leclerc, avocate au barreau de Paris
 
-# • Mme Hélène Poivey-Leclerc, avocate au barreau de Paris
+# Mme Bruno Ancel, avocat au barreau de Paris
 
-# • Mme Bruno Ancel, avocat au barreau de Paris
+- Chantier de la justice sur l’amélioration et la simplification de la procédure civile
 
-# • Chantier de la justice sur l’amélioration et la simplification de la procédure civile
-
-— Mme Frédérique Agostini, référente, présidente du TGI de Melun
+- Mme Frédérique Agostini, référente, présidente du TGI de Melun
 
 <!-- p. 580 -->
 <!-- entete-page: — 580 — -->
 
 # MERCREDI 24 OCTOBRE 2018
 
-# • Défenseur des droits
+# Défenseur des droits
 
-— M. Jacques Toubon, Défenseur des droits
+- M. Jacques Toubon, Défenseur des droits
 
-— Mme Claudine Jacob, directrice de la protection des droits et des affaires
+- Mme Claudine Jacob, directrice de la protection des droits et des affaires judiciaires
 
-judiciaires
+- M. Pascal Montfort, chef du pôle Justice et libertés
 
-— M. Pascal Montfort, chef du pôle Justice et libertés
-
-— Mme France de Saint-Martin, attachée parlementaire
+- Mme France de Saint-Martin, attachée parlementaire
 
 # JEUDI 25 OCTOBRE 2018
 
-# • Life for Paris : 13 novembre 2015
+# Life for Paris : 13 novembre 2015
 
-— M. Olivier Laplaud, vice-président
+- M. Olivier Laplaud, vice-président
 
-— Mme Marine Gauchy-Nieto, juriste
+- Mme Marine Gauchy-Nieto, juriste
 
-# • Association française des victimes du terrorisme
+# Association française des victimes du terrorisme
 
-— M. Guillaume Denoix de Saint Marc, fondateur et directeur général
+- M. Guillaume Denoix de Saint Marc, fondateur et directeur général
 
-— Mme Marie-Cécile Castel, responsable de l’aide aux victimes
+- Mme Marie-Cécile Castel, responsable de l’aide aux victimes
 
-# • Fédération nationale des victimes d’attentats et d’accidents collectifs
+- Fédération nationale des victimes d’attentats et d’accidents collectifs
 
-— Mme Yasmine Chaouchi, responsable Affaires Publiques et territoires
+- Mme Yasmine Chaouchi, responsable Affaires Publiques et territoires
 
-— Mme Sophia Ben Azib Seco, co-directrice
+- Mme Sophia Ben Azib Seco, co-directrice
 
-# • Promenade des anges : 14 juillet 2016
+# Promenade des anges : 14 juillet 2016
 
-— M. Yassine Bourouais, président
+- M. Yassine Bourouais, président
 
-# • Déléguée interministérielle à l’aide aux victimes
+# Déléguée interministérielle à l’aide aux victimes
 
-— Mme Elisabeth Pelsez, déléguée interministérielle
+- Mme Elisabeth Pelsez, déléguée interministérielle
 
-— M. Abdel-Akim Mahi, chef du pôle de la coordination de la politique
+- M. Abdel-Akim Mahi, chef du pôle de la coordination de la politique publique d’aide aux victimes
 
-publique d’aide aux victimes
-
-— Mme Anne Rivière, cheffe de bureau au service de l’accès au droit et à
-
-la justice et de l’aide aux victimes
+- Mme Anne Rivière, cheffe de bureau au service de l’accès au droit et à la justice et de l’aide aux victimes
 
 # VENDREDI 26 OCTOBRE 2018
 
-# • M. Loïc Cadiet, professeur à l’école de droit de la Sorbonne, auteur du rapport sur l’open data des décisions de justice
+- M. Loïc Cadiet, professeur à l’école de droit de la Sorbonne, auteur du rapport sur l’open data des décisions de justice
 
 <!-- p. 581 -->
 <!-- entete-page: — 581 — -->
 
 # MARDI 13 NOVEMBRE 2018
 
-# • Association française des magistrats instructeurs (AFMI)
+# Association française des magistrats instructeurs (AFMI)
 
-— M. Pascal Gastineau, président de l’AFMI, vice-président chargé de
+- M. Pascal Gastineau, président de l’AFMI, vice-président chargé de l’instruction au pôle financier du TGI de Paris
 
-l’instruction au pôle financier du TGI de Paris
+- M. Marc-Emmanuel Gounot, secrétaire général de l’AFMI, vice-président chargé de l’instruction à la JIRS de Lyon
 
-— M. Marc-Emmanuel Gounot, secrétaire général de l’AFMI, vice-président chargé de l’instruction à la JIRS de Lyon
-
-— Mme Lucie Delaporte, vice-présidente de l’instruction au TGI de
+- Mme Lucie Delaporte, vice-présidente de l’instruction au TGI de
 
 Bobigny
 
@@ -15666,13 +15504,13 @@ Bobigny
 
 ## Contributions écrites reçues par les rapporteurs de la part de personnes qui n’ont pas été auditionnées :
 
-# • Union syndicale des services judiciaires
+# Union syndicale des services judiciaires
 
-# • Association nationale des délégués et personnels des services mandataires à la protection juridique des majeurs
+- Association nationale des délégués et personnels des services mandataires à la protection juridique des majeurs
 
-• M. Serge Guinchard, professeur émérite de l’Université Panthéon-Assas, recteur honoraire des académies de la Guadeloupe et de Rennes
+- M. Serge Guinchard, professeur émérite de l’Université Panthéon-Assas, recteur honoraire des académies de la Guadeloupe et de Rennes
 
-# • Sherpa (*)
+# Sherpa (*)
 
 (*) Ces représentants d’intérêts ont procédé à leur inscription sur le registre de la Haute Autorité pour la transparence de la vie publique, s’engageant ainsi dans une démarche de transparence et de respect du code de conduite établi par le Bureau de l’Assemblée nationale.
 
@@ -15797,7 +15635,7 @@ Une accélération de la procédure pénale serait en outre encouragée par l’
 
 <!-- p. 588 -->
 
-—  588  —
+- 588 —
 
 CHANTIER RELATIF À LA SIMPLIFICATION DE LA PROCÉDURE CIVILE
 
@@ -15821,7 +15659,7 @@ Ils préconisent par ailleurs le recours aux modes alternatifs de règlement des
 
 <!-- p. 589 -->
 
-—  589  —
+- 589 —
 
 \2. Repenser les droits et devoirs des acteurs du procès
 

@@ -727,7 +727,7 @@ Placé sous la tutelle de la DSR, il voit cependant son activité se diversifier
 
 Les délégués à la sécurité routière, qui se sont succédé en 2020 ont exercé, comme les années précédentes, une tutelle rigoureuse de l’agence. Quatre réunions du conseil d’administration se sont tenues. Le contrat d’objectifs et de performance (COP) de l’agence établi pour la période 2016-2019 étant arrivé à échéance, un nouveau contrat a été adopté le 18 juin 2020. Il structure la démarche stratégique de l’ANTAI, sur la durée quadriennale 2020-2023, autour de quatre axes stratégiques :
 
-✔ Axe 1 : Poursuivre la modernisation et la sécurisation de la chaine de traitement automatisé. ✔ Axe 2 : Répondre aux nouveaux besoins de l’État et des collectivités publiques. ✔ Axe 3 : Améliorer la relation de service dans un contexte de dématérialisation croissante. ✔ Axe 4 : Garantir l’exemplarité budgétaire et opérationnelle de l’agence.
+- Axe 1 : Poursuivre la modernisation et la sécurisation de la chaine de traitement automatisé. ✔ Axe 2 : Répondre aux nouveaux besoins de l’État et des collectivités publiques. ✔ Axe 3 : Améliorer la relation de service dans un contexte de dématérialisation croissante. ✔ Axe 4 : Garantir l’exemplarité budgétaire et opérationnelle de l’agence.
 
 <!-- p. 45 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE « CONTROLE DE LA CIRCULATION -->

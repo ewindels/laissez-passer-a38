@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -467,7 +470,11 @@ Entre le PLF 2017 et le PLF 2018, la méthodologie de déversement est modifiée
 
 Les crédits de soutien de l’action 05 « Pilotage et soutien » du programme 220 sont ventilés sur les cinq actions métier du programme au prorata des ETPT par action :
 
-·  36,11 % pour l’action 01 « Infrastructure statistique » ; ·  16,33 % pour l’action 02 « Information sur les entreprises et synthèses économiques » ; ·  27,24 % pour l’action 03 « Information démographique et sociale » ; ·  17,55 % pour l’action 06 « Action régionale » ; ·  2,77 % pour l’action 07 « Formation initiale » .
+- 36,11 % pour l’action 01 « Infrastructure statistique » ;
+- 16,33 % pour l’action 02 « Information sur les entreprises et synthèses économiques » ;
+- 27,24 % pour l’action 03 « Information démographique et sociale » ;
+- 17,55 % pour l’action 06 « Action régionale » ;
+- 2,77 % pour l’action 07 « Formation initiale » .
 
 Modalité de ventilation interne au programme 134 « Développement des entreprises et régulations » pour les actions de politiques publiques de la Direction générale des entreprises (DGE) et vers le programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la Mission « Recherche et enseignement supérieur »
 

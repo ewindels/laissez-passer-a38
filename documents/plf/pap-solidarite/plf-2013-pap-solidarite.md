@@ -833,9 +833,7 @@ Prévue par l’article L. 5133-8 du code du travail, l’APRE est destinée à 
 
 L’aide personnalisée de retour à l’emploi est financée par le Fonds national des solidarités actives (FNSA). L’article R. 5133-9 du code du travail prévoit qu’une fraction des crédits du FNSA, définie chaque année par arrêté des ministres chargés du budget, de l’action sociale et de l’emploi, est consacrée à l’APRE. Cette fraction est ensuite répartie par le président du conseil de gestion du FNSA entre deux enveloppes :
 
-- une enveloppe déléguée à Pôle emploi, dite « APRE nationale » pour abonder les aides et mesures attribuées par
-
-cet organisme aux bénéficiaires du RSA qu’il accompagne vers la reprise d’activité ;
+- une enveloppe déléguée à Pôle emploi, dite « APRE nationale » pour abonder les aides et mesures attribuées par cet organisme aux bénéficiaires du RSA qu’il accompagne vers la reprise d’activité ;
 
 - une enveloppe dite « APRE déconcentrée », que le président du FNSA répartit encore entre départements en fonction du nombre prévisionnel de bénéficiaires du RSA tenus à l’obligation d’insertion. L’enveloppe départementale est ensuite déléguée entre les organismes au sein desquels sont désignés les référents, conformément aux dispositions de la convention d’orientation, sous la responsabilité du représentant de l’État dans le département.
 

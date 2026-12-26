@@ -146,29 +146,17 @@ En résumé, l’évaluation apparemment correcte des crédits de la mission mas
 
 Au titre de l’exercice 2011, la Cour formule six nouvelles recommandations principales.
 
-- La mission Santé ne reprenant qu’une partie des crédits
+- La mission Santé ne reprenant qu’une partie des crédits budgétaires affectés aux politiques de santé publique, établir un document de politique transversale ;
 
-budgétaires affectés aux politiques de santé publique, établir un document de politique transversale ;
+- Articuler de manière claire et transparente les financements par crédits budgétaires et par l’assurance maladie5 ;
 
-- Articuler de manière claire et transparente les financements par
+- Suivre attentivement l’impact sur les dépenses AME de la modification de la tarification servant de base aux remboursements ;
 
-crédits budgétaires et par l’assurance maladie5 ;
+- Améliorer encore la budgétisation du programme 183 dès lors que les marges de redéploiement entre les programmes de la mission sont épuisées ;
 
-- Suivre attentivement l’impact sur les dépenses AME de la
+- Mettre en cohérence la liste des objectifs et indicateurs de la mission avec celle du PQE « maladie », en rétablissant parmi ceux du programme 204 un indicateur pertinent en matière de tabagisme; et ajouter aux indicateurs de la mission au moins un indicateur du programme 183.
 
-modification de la tarification servant de base aux remboursements ;
-
-- Améliorer encore la budgétisation du programme 183 dès lors
-
-que les marges de redéploiement entre les programmes de la mission sont épuisées ;
-
-- Mettre en cohérence la liste des objectifs et indicateurs de la
-
-mission avec celle du PQE « maladie », en rétablissant parmi ceux du programme 204 un indicateur pertinent en matière de tabagisme; et ajouter aux indicateurs de la mission au moins un indicateur du programme 183.
-
-- Contractualiser avec le Fonds CMU comme avec les autres
-
-opérateurs de la mission.
+- Contractualiser avec le Fonds CMU comme avec les autres opérateurs de la mission.
 
 [^4]: 4 Et est susceptible de porter atteinte aux principes d’unité et d’universalité. 5 Sur ce thème, voir les recommandations déjà formulées par la Cour dans le rapport remis en novembre à la commission des affaires sociales du Sénat sur « les dépenses de l’assurance maladie (régime général) hors prise en charge des soins. »
 

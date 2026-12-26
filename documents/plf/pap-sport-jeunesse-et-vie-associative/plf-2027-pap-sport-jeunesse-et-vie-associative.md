@@ -1596,7 +1596,7 @@ Des éléments de présentation complémentaires figurent dans la partie « Opé
 
 Les crédits d’investissement concernent notamment l’amortissement du contrat PPP de l’INSEP qui permet la réalisation des travaux relatifs à la partie Sud de l’établissement et les subventions pour charges d’investissement des Écoles nationales du sport et de l’INSEP.
 
-##### • Loyer PPP et travaux dans la zone Nord de l’INSEP (0,74 M€ en AE et 4,92 M€ en CP) :
+- Loyer PPP et travaux dans la zone Nord de l’INSEP (0,74 M€ en AE et 4,92 M€ en CP) :
 
 <!-- p. 55 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
@@ -1605,7 +1605,7 @@ Pour 2027, l’amortissement du loyer d’investissement/financement (dit L1) en
 
 Le montant de l’enveloppe dédiée aux travaux de la zone Nord de l’INSEP est de 2,4 M€ en CP. Dans le cadre du contrat PPP, signé fin 2006, la rénovation de la partie Nord du site, qui comprend les locaux d’hébergement, de formation et d’administration, a été confiée à la société Sport Partenariat. Selon les termes du contrat, le ministère doit verser à la société titulaire un loyer destiné à compenser l’investissement, son financement et la maintenance/exploitation du bâtiment (s’agissant de la prestation de maintenance/exploitation, le loyer est assimilé d’un point de vue comptable à une dépense de fonctionnement, de même que la somme due au titre des charges financières – voir supra).
 
-##### • Subventions pour charges d’investissement (4,04 M€ en AE=CP) :
+- Subventions pour charges d’investissement (4,04 M€ en AE=CP) :
 
 Cette enveloppe de 4,04 M€ en AE=CP permet le financement des opérations d’investissement immobilier dont la maîtrise d’ouvrage est assurée directement par les établissements concernés au titre de leurs investissements. En 2027, 2,45 M€ seront versés aux Écoles nationales du sport et 1,59 M€ à l’INSEP pour de nouvelles opérations de rénovation. Il s’agit notamment des travaux de rénovation du bâtiment principal du site du Centre national de ski nordique et de moyenne montagne (CNSNMM) de Prémanon, d’extension du centre de documentation de l’École nationale de ski et d’alpinisme (ENSA) et de gros entretien et renouvellement (GER) pour l’INSEP.
 

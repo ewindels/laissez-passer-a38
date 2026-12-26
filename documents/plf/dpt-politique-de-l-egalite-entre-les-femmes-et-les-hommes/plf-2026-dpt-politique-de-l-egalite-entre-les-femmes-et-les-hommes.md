@@ -257,7 +257,7 @@ D’une part, une identification plus fine et plus exacte des crédits de la par
 
 #### D’autre part, une évolution de l’engagement de certains programmes, dont le niveau, par rapport à la LFI 2025, est mécaniquement impacté par les arbitrages budgétaires globaux du projet de loi de finances pour 2026. Les plus significatifs sont (en CP) :
 
-#### • P103 – Accompagnement des mutations économiques et développement de l’emploi : -31,4 % (soit -495,01 M€), ce programme demeurant le premier contributeur au DPT Égalité 2026 ;
+- P103 – Accompagnement des mutations économiques et développement de l’emploi : -31,4 % (soit -495,01 M€), ce programme demeurant le premier contributeur au DPT Égalité 2026 ;
 
 - P102 – Accès et retour à l’emploi : -18,8 % (soit -95,45 M€), ce programme demeurant le quatrième contributeur au DPT Égalité 2026 ;
 
@@ -292,7 +292,7 @@ D’une part, une identification plus fine et plus exacte des crédits de la par
 
 #### En matière d’intervention sur le territoire national, les quinze programmes budgétaires concourant le plus à la mise en œuvre de la politique égalité au titre du DPT 2026 sont (en CP) :
 
-#### • P103 - Accompagnement des mutations économiques et développement de l’emploi : 1 079,80 M€ ;
+- P103 - Accompagnement des mutations économiques et développement de l’emploi : 1 079,80 M€ ;
 
 - P157 – Handicap et dépendance : 592,07 M€ ;
 
@@ -332,7 +332,7 @@ D’une part, une identification plus fine et plus exacte des crédits de la par
 
 #### Enfin, 11 programmes participent au DPT Égalité sans valorisation budgétaire :
 
-#### • P166 – Justice judiciaire ;
+- P166 – Justice judiciaire ;
 
 - P231 – Vie étudiante ;
 
@@ -445,7 +445,7 @@ En parallèle, et afin d’accompagner cette innovation, une mission a été con
 
 #### Dans son rapport remis aux ministres en juin 2024, la mission formule des recommandations qui s’articulent autour de six piliers :
 
-#### • L’application de l’obligation d’études d’impact ex ante aux mesures affectant la situation individuelle de personnes, couplée à une amélioration de leur qualité ;
+- L’application de l’obligation d’études d’impact ex ante aux mesures affectant la situation individuelle de personnes, couplée à une amélioration de leur qualité ;
 
 - La mise en œuvre d’une démarche analytique visant à identifier et corriger les biais défavorables à l’égalité entre les femmes et les hommes au sein de dépenses de l’État et de la Sécurité sociale en apparence neutres ;
 

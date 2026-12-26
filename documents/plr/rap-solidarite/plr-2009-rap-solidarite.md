@@ -936,9 +936,7 @@ Sur les 3,5 M€ prévus en LFI, 1,52 M€ en AE=CP ont été consommés dont :
 
 #### AUTRE DÉPENSES
 
-- un versement d’une subvention de 50 000 € en AE=CP à l’observatoire national de l’action sociale décentralisée
-
-(ODAS) dans le cadre d’un appui à l’évaluation du RSA.
+- un versement d’une subvention de 50 000 € en AE=CP à l’observatoire national de l’action sociale décentralisée (ODAS) dans le cadre d’un appui à l’évaluation du RSA.
 
 - un versement de 100 000 € en CP, au titre des reports, à un conseil général, dans le cadre d’une convention relative à l’accompagnement des dispositifs départementaux d’aide à la mobilité des personnes reprenant un emploi Sources : Tableau de bord interne programme 304 et données INDIA ACTION n° 02 : Autres expériences en matière sociale et d’économie sociale
 
@@ -965,9 +963,7 @@ Dans le PAP 2009, sur les 300 000 € prévus :
 
 - 270 000 € étaient destinés à couvrir les frais de déplacement, d’animation et de communication des 26 correspondants régionaux de la DIIESES ;
 
-- 30 000 € étaient destinés à couvrir les frais liés aux groupes de travail du Conseil supérieur de l’économie sociale
-
-(CSES).
+- 30 000 € étaient destinés à couvrir les frais liés aux groupes de travail du Conseil supérieur de l’économie sociale (CSES).
 
 La consommation des AE (affichée comme négative) a été touchée par la clôture des marchés conclus pour l’organisation du Grenelle de l’insertion pour un montant de 0,73 M€. Au-delà de cette clôture, les crédits consommés rapportés à la prévision du PAP sont de 245 675 € en AE et 183 275 € en CP dont :
 

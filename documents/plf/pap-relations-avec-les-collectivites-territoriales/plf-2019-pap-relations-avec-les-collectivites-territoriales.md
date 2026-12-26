@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1431,9 +1434,7 @@ L’indicateur traduit l’effort spécifique fourni en faveur de la redistribut
 
 Explications sur la construction de l’indicateur :
 
-- pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés au numérateur le montant des dotations de péréquation
-
-(DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée aux communes et aux EPCI ;
+- pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés au numérateur le montant des dotations de péréquation (DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée aux communes et aux EPCI ;
 
 - pour le sous-indicateur relatif à la péréquation verticale départementale, sont comptabilisées au numérateur les dotations de péréquation (dotation de péréquation urbaine et dotation de fonctionnement minimale) et au dénominateur le montant total de la DGF notifiée aux départements ;
 

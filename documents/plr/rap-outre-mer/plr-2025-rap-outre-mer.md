@@ -147,7 +147,7 @@ Les ressources mobilisées ont permis de poursuivre et d’amplifier les actions
 <!-- p. 9 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
-##### • L’accompagnement et la gestion de crises majeures. Le budget 2025 a été mobilisé pour faire face aux conséquences de différentes crises dans les territoires ultramarins :
+- L’accompagnement et la gestion de crises majeures. Le budget 2025 a été mobilisé pour faire face aux conséquences de différentes crises dans les territoires ultramarins :
 
 - Fonds de reconstruction (103 M€ en AE), dispositif « cas par cas » de soutien aux entreprises en situation de fragilité (5 M€) et dispositif exceptionnel de prêts garantis pour les entreprises (9 M€) en Nouvelle Calédonie suite aux émeutes de mai 2024 ;
 
@@ -1411,11 +1411,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 37 310 371 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3327,11 +3323,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 2 105 720 549 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

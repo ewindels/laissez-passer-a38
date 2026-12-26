@@ -1593,7 +1593,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 1) numéro II-10  −13 150 000 € en AE et CP  +10 500 € en AE et CP à titre non reconductible et conformément au souhait de la commission des finances au titre de la réserve parlementaire.
 
-### 2) numéro II-458 – Ajustement du transfert des services de navigation de l’Etat à l’établissement public Voies navigables de France (VNF) à compter du 1er janvier 2013 
+### 2) numéro II-458 – Ajustement du transfert des services de navigation de l’Etat à l’établissement public Voies navigables de France (VNF) à compter du 1er janvier 2013
 
 +15 399 166 € en AE et CP
 
@@ -3164,9 +3164,7 @@ Les engagements vis-à-vis de tiers autres que l’État, principalement RFF, on
 
 Les crédits consommés en 2013 ont notamment permis de financer :
 
-- le lancement de la réalisation de la rocade L2 à Marseille, - le programme de renouvellement du matériel roulant des trains d’équilibre du territoire, - la poursuite des travaux de la seconde phase de la LGV Est Européenne et de la LGV Sud-Europe Atlantique
-
-(Tours-Bordeaux) ;
+- le lancement de la réalisation de la rocade L2 à Marseille, - le programme de renouvellement du matériel roulant des trains d’équilibre du territoire, - la poursuite des travaux de la seconde phase de la LGV Est Européenne et de la LGV Sud-Europe Atlantique (Tours-Bordeaux) ;
 
 - la poursuite des contrats de projets État-Régions 2007-2013 relatifs aux volets transport ferroviaire, combiné, fluvial, maritime ou collectif, des « plans rail » signés avec certaines régions, des programmes de modernisation des itinéraires routiers (PDMI) et des infrastructures routières et ferroviaires prévues dans le cadre du plan exceptionnel d’investissement (PEI) pour la Corse ;
 
@@ -3947,7 +3945,7 @@ Cet indicateur s’appuie, en ce qui concerne la flotte de commerce, sur le déc
 
 Le mécanisme de la taxe au tonnage s’applique à l’ensemble des navires exploités par une entreprise, ou un groupe d'entreprises, ayant opté pour ce dispositif, quel que soit le pavillon des navires (dans les limites fixées par les orientations communautaires C(43)-2004 relatives aux aides d'État au transport maritime). L’indicateur 2.3 concerne uniquement les navires battant pavillon français exploités par des entreprises ayant opté pour le régime de la taxe au tonnage. * À compter de 2010, le périmètre de l'indicateur portant sur les navires exploités sous pavillon français a été élargi afin de mieux rendre compte de la réalité de la flotte française qui est fortement présente sur les services rendus en mer (câbliers, services aux plates-formes off-shore, recherche...). Le décompte portera ainsi sur l'ensemble des navires immatriculés au RIF d’une capacité supérieure à 100 UMS, quel que soit le type de navigation (transport ou services) et sur l'ensemble des navires de transport maritime de plus de 100 UMS enregistrés aux autres registres français. Au 31 décembre 2013, la flotte de commerce sous pavillon français se compose de 282 navires et se répartit de la manière suivante : – 82 navires de transport immatriculés au RIF ; – 92 navires de services (y compris grande plaisance) immatriculés au RIF ; – 67 navires de transport au premier registre métropolitain ;
 
-– 41 navires de transport aux registres d’outre-mer.
+- 41 navires de transport aux registres d’outre-mer.
 
 Source des données : Direction des affaires maritimes et direction de la législation fiscale.
 
@@ -4821,9 +4819,7 @@ CP ;
 
 - la subvention à l’institut national de la plongée professionnelle (0,02 M€ en AE et en CP) ;
 
-- la réserve parlementaire : soutien des associations UHAINA, APPVA, et de la coopérative des pêcheurs de Wallis
-
-(0,01 M€ en AE et en CP). Gens de mer
+- la réserve parlementaire : soutien des associations UHAINA, APPVA, et de la coopérative des pêcheurs de Wallis (0,01 M€ en AE et en CP). Gens de mer
 
 #### Transferts aux ménages
 
@@ -10168,9 +10164,7 @@ Les dépenses correspondent à la poursuite ou à la mise en œuvre des actions 
 
 - la mise en œuvre des dispositions de la directive européenne Inspire : il s’agit d’études et de développements visant la mise en conformité aux prescriptions de cette directive des données géographiques françaises et des outils permettant de les créer, les transformer, les diffuser et les utiliser (articles L. 127-2 et L. 127-4 du code de l’environnement). Ce projet, dénommé Géo-IDE (IDE pour infrastructure de données électroniques), a utilisé, en 2013, 17 788 € en AE et 71 646 € en CP;
 
-- le financement du fonctionnement du secrétariat permanent du Conseil national de l’information géographique
-
-(CNIG), chargé d'éclairer le Gouvernement dans le domaine de l'information géographique, notamment pour ce qui concerne la coordination des contributions de tous les acteurs concernés et l’amélioration des interfaces entre eux, en tenant compte des besoins qu’ils expriment et en particulier des besoins des utilisateurs de l'information géographique. Le CNIG a été réorganisé par le décret n° 2011-127 du 31 janvier 2011 et est ainsi devenu la structure de coordination nationale prévue par les articles 18 et 19 de la directive Inspire. En 2013, le fonctionnement de son secrétariat permanent a utilisé 4 632 € en AE=CP ;
+- le financement du fonctionnement du secrétariat permanent du Conseil national de l’information géographique (CNIG), chargé d'éclairer le Gouvernement dans le domaine de l'information géographique, notamment pour ce qui concerne la coordination des contributions de tous les acteurs concernés et l’amélioration des interfaces entre eux, en tenant compte des besoins qu’ils expriment et en particulier des besoins des utilisateurs de l'information géographique. Le CNIG a été réorganisé par le décret n° 2011-127 du 31 janvier 2011 et est ainsi devenu la structure de coordination nationale prévue par les articles 18 et 19 de la directive Inspire. En 2013, le fonctionnement de son secrétariat permanent a utilisé 4 632 € en AE=CP ;
 
 - le pilotage du Géocatalogue, partie du Géoportail national mise en œuvre par le Bureau de recherches géologiques et minières (BRGM), permettant de cataloguer les métadonnées et donc de rechercher les informations géographiques sur Internet grâce à un moteur de recherche, conformément aux orientations de la directive européenne Inspire (articles L. 127-2, L. 127-4 et L. 127-7 du code de l’environnement). Cette action concerne notamment la maintenance corrective et évolutive du Géocatalogue et de l’outil Géosource (logiciel de catalogage, version française du produit libre international Geonetwork). Elle fait l’objet d’une convention pluriannuelle entre le ministère et le BRGM, par laquelle le ministère s’engage à financer la prestation réalisée. En 2013, 430 000 € en AE et 333 374 € en CP ont été utilisés.
 
@@ -10310,9 +10304,7 @@ Tableau de financement abrégé (en milliers d’euros)
 
 (1) voté S’agissant du compte de résultat, et plus particulièrement des produits, le montant des subventions reçues de l’État par l’IGN s’est élevé à 97,10 M€, dont 93,74 M€ de subvention pour charges de service public au titre du programme 159 et 3,37 M€ au titre de subventions dans le cadre de partenariats. Ces dernières subventions se répartissent en 1,83 M€ au titre de conventions de partenariat avec le MEDDE et les DREAL, 0,98 M€ au titre de partenariats avec des services déconcentrés de l’Etat, 0,41 M€ au titre d’une subvention de fonctionnement de la DAFI pour financer le relogement des services de l’IGN sur le site de Saint-Mandé et 0,15 M€ dans le cadre de conventions avec d’autres partenaires. Les autres subventions sont constitués de recettes issues de subventions de partenariats externes au ministère de tutelle pour 4,36 M€ (notamment cofinancements en provenance de collectivités territoriales, sur leurs budgets propres ou via des fonds européens, mais aussi d’organismes de recherche et d’établissements publics tels que l’ONEMA, l’ANR ou l’IRSTEA). Les ressources propres ou autres comprennent :
 
-- les recettes issues des activités commercialisées pour 41,3 M€, dont les recettes sur le marché grand public
-
-(11,82 M€), sur le marché professionnel (15,95 M€) et sur le marché défense et espace (13,13 M€) ;
+- les recettes issues des activités commercialisées pour 41,3 M€, dont les recettes sur le marché grand public (11,82 M€), sur le marché professionnel (15,95 M€) et sur le marché défense et espace (13,13 M€) ;
 
 - le produit des ressources affectées sur le projet TopoBase V2 financé par le ministère de la défense, pour
 
@@ -11905,9 +11897,7 @@ Le centre d’information et de documentation sur le bruit (CIDB) intervient dan
 
 Dans le domaine des risques chroniques, la DGPR a consacré 1 075 516 € en AE et 1 213 064 € en CP. Ces crédits ont concerné les opérations suivantes :
 
-- une subvention de 429 610 € en AE et 425 008 € en CP a été allouée à l’association française de normalisation
-
-(AFNOR) pour la poursuite de ses travaux de normalisation dans le domaine des pollutions d’origine industrielle ;
+- une subvention de 429 610 € en AE et 425 008 € en CP a été allouée à l’association française de normalisation (AFNOR) pour la poursuite de ses travaux de normalisation dans le domaine des pollutions d’origine industrielle ;
 
 - 130 125 € de CP ont été consacrés à des actions d’amélioration du contrôle de la qualité de l’air avec le CITEPA ;
 

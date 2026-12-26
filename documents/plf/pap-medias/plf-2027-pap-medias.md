@@ -213,7 +213,7 @@ Cet objectif peut se mesurer à travers deux indicateurs :
 
 - Le premier mesure la fréquentation physique, d’une part, des deux grandes bibliothèques nationales dont l’État a la charge directe – la Bibliothèque nationale de France (BnF) et la Bibliothèque publique d’information (Bpi) – et, d’autre part, des bibliothèques municipales et intercommunales, que l’État soutient à travers différents dispositifs techniques et financiers et dont il assure l’évaluation de l’activité, dans le cadre du contrôle technique de l’État prévu au code du patrimoine ;
 
-##### • Le second évalue les conditions de l’accès en ligne au patrimoine culturel de la bibliothèque numérique Gallica de la BnF.
+- Le second évalue les conditions de l’accès en ligne au patrimoine culturel de la bibliothèque numérique Gallica de la BnF.
 
 Le premier indicateur est décliné dans la partie relative à la mission « Médias, livre et industries culturelles » tandis que le second l’est dans la partie relative au programme 334 « Livre et industries culturelles ».
 

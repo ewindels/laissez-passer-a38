@@ -826,11 +826,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 1 061 000 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1575,11 +1571,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 385 675 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2154,11 +2146,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 356 000 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2840,11 +2828,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 29 048 028 959 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2875,7 +2859,9 @@ ACTION 01 – Programmes et équipements prioritaires de recherche
 
 L’action « Programmes et équipements prioritaires de recherche » (PEPR), dotée de 3 Md€ pour une période de 5 ans, est mise en œuvre dans le cadre de la convention du 2 juin 2021 entre l’État et l’Agence nationale de la recherche (ANR). Bâtie sur les enseignements tirés des actions « Équipements structurant pour la recherche » et « Programmes prioritaires de recherche » du PIA 3, elle vise à consolider l’excellence de la recherche française au sein de la compétition internationale, selon plusieurs modalités, éventuellement combinables, et en s’appuyant particulièrement sur les organismes nationaux de recherche. Ses objectifs se déclinent de la manière suivante :
 
-Sélectionner et financer, sur des champs de recherche circonscrits et dont l’impact socio-économique potentiel est documenté, des projets contribuant à construire ou consolider le leadership de la recherche française ; • Identifier et sélectionner des chercheurs de rang international, à même de porter des projets de recherche de rupture pour une meilleure attractivité de la recherche ;
+Sélectionner et financer, sur des champs de recherche circonscrits et dont l’impact socio-économique potentiel est documenté, des projets contribuant à construire ou consolider le leadership de la recherche française ;
+
+- Identifier et sélectionner des chercheurs de rang international, à même de porter des projets de recherche de rupture pour une meilleure attractivité de la recherche ;
 
 Identifier et soutenir des équipements et infrastructures de recherche d’envergure nationale, fortement mutualisés, qui soient les plus nécessaires et les plus structurants pour les communautés scientifiques. Un modèle économique reposant sur des co-financements et des recettes ou sur la capacité à contribuer à des innovations valorisables dans d’autres secteurs d’activité, seront recherchés. En particulier, sont visés des équipements reposant sur les technologies du traitement de l’information et leur intégration, incluant matériaux et composants (de la production de données, à leur stockage, leur exploitation, leur traitement et leur appariement). L’enveloppe de 3 Md€ a été intégralement affectée à l’ANR, opérateur unique de cette action, par décision du Premier ministre. Un montant de 100 M€ en CP a été versé à l’ANR sur l’action 424-1 contre 200 M€ prévus initialement en raison du rythme de décaissement constaté et de l’existence d’une trésorerie suffisante sur le compte de l’opérateur pour faire face aux paiements.
 
@@ -3652,11 +3638,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 5 523 792 517 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

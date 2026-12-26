@@ -48,7 +48,8 @@ La présente annexe au projet de loi de règlement est prévue aux 4° et 5° de
 
 Elle comporte :
 
-– les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2014 ; – le développement et la justification des recettes constatées pour le compte.
+- les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2014 ;
+- le développement et la justification des recettes constatées pour le compte.
 
 ### Pour chacun des programmes du compte, la présente annexe :
 

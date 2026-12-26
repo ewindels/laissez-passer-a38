@@ -94,13 +94,9 @@ La Cour des comptes rappelle en annexe les 12 principales recommandations formul
 
 - 21,8 Md€ de financements publics en faveur de la formation professionnelle des salariés et de l’alternance :
 
-- Ministère du travail, du plein emploi et de l’insertion : 11,3 Md€ de dépenses
+- Ministère du travail, du plein emploi et de l’insertion : 11,3 Md€ de dépenses budgétaires et fiscales, dont 4 Md€ de dotations exceptionnelles à France compétences ;
 
-budgétaires et fiscales, dont 4 Md€ de dotations exceptionnelles à France compétences ;
-
-- France compétences : 14,5 Md€ de charges, principalement financées par
-
-les entreprises (10,3 Md€) ;
+- France compétences : 14,5 Md€ de charges, principalement financées par les entreprises (10,3 Md€) ;
 
 - dont 16,8 Md€ en faveur de l’alternance :
 
@@ -257,7 +253,7 @@ Il importe cependant, conformément aux objectifs qui ont présidé à la créat
 
 ###### 1. Une dynamique de la dépense portée par l’apprentissage et, dans une moindre mesure, par le CPF
 
-###### • Des dépenses d’apprentissage insuffisam­ ment régulées
+###### Des dépenses d’apprentissage insuffisam­ ment régulées
 
 Sous les premiers effets des mesures de régulation prises par France compétences et par la Caisse des dépôts et consignations (cf. infra), le coût du CPF pour les finances publiques a diminué, passant de 2,9 Md€ en 2021 à 2,5 Md€ en 2022 (hors abondements).
 
@@ -445,7 +441,7 @@ La régulation de l’offre de formation repose principalement sur deux leviers 
 
 - d’autre part, par l’imposition aux organismes de formation de conditions à remplir pour pouvoir être financés par des fonds publics : l’obtention du label Qualiopi depuis le 1er janvier 2022 et, pour ceux qui souhaitent pouvoir être financés par le CPF, l’acceptation des conditions générales d’utilisation de la plateforme Mon compte formation, que la Caisse des dépôts et consignations a complétée depuis novembre 2022 d’un processus d’« accompagnement » des nouveaux organismes souhaitant être référencés sur la plateforme.
 
-###### • Un resserrement des certifications professionnelles enregistrées par France compétences à poursuivre
+- Un resserrement des certifications professionnelles enregistrées par France compétences à poursuivre
 
 La nouvelle procédure d’enregistrement des certifications professionnelles mise en place avec la réforme de 2018 est plus exigeante. Elle a notamment permis à partir de la fin de l’année 2021 de ne pas renouveler nombre de certifications inscrites au répertoire spécifique arrivées à échéance dont l’utilité n’était pas démontrée. Ce resserrement des formations éligibles au CPF a notamment porté sur les langues, l’informatique, la bureautique et l’accompagnement à la création ou la reprise d’entreprise.
 
@@ -456,7 +452,7 @@ Entre 2019 et 2022, cette nouvelle exigence de qualité a eu pour conséquence u
 
 Les certifications devant être réexaminées au plus tard tous les cinq ans, il convient de poursuivre l’examen de celles non encore parvenues à échéance avec le même degré d’exigence, y compris vis-à-vis des ministères certificateurs dont les demandes sont examinées selon une procédure distincte. En février 2023, la Première ministre a confié à France compétences la mission de mieux harmoniser et de rendre plus cohérents les processus de construction des certifications professionnelles enregistrées au répertoire national des certifications professionnelles, délivrées par l’État, par les branches professionnelles ou par d’autres organismes certificateurs. Cette initiative va dans le sens des préconisations de la Cour, qui vont cependant plus loin : la mise en cohérence des processus de construction des certifications professionnelles et des critères appliqués doit rendre possible à terme l’unification des procédures d’enregistrement.
 
-###### • Une démarche qualité imposée aux organismes de formation pour bénéficier de fonds publics qui souffre encore de lacunes
+- Une démarche qualité imposée aux organismes de formation pour bénéficier de fonds publics qui souffre encore de lacunes
 
 Le cadre est certes devenu plus exigeant en 2022, mais la démarche qualité présente encore des lacunes importantes :
 
@@ -506,7 +502,7 @@ La réforme de 2018 a laissé l’État, seul, assurer la coordination et le pil
 
 ###### 1. Rénover la gouvernance pour un pilotage plus efficace
 
-###### • Une capacité d’évaluation in itinere à développer.
+- Une capacité d’évaluation in itinere à développer.
 
 Les acteurs économiques ont certes besoin de visibilité, mais la bonne gestion des deniers publics implique de pouvoir adapter les dispositifs pour limiter autant que faire se peut les effets d’aubaine et les dépenses sans valeur ajoutée réelle. Malgré les incertitudes liées à la crise sanitaire et à l’évolution de la conjoncture économique, il aurait été possible de remettre à plat plus tôt certains dispositifs ou modalités de financement, en :
 
@@ -555,7 +551,7 @@ Allemagne Union européenne à 27 France Italie Espagne
 
 Source : Eurostat
 
-###### • Un cadre pérenne de concertation entre l’État et les partenaires sociaux à mettre en place.
+- Un cadre pérenne de concertation entre l’État et les partenaires sociaux à mettre en place.
 
 Il importe aussi de mettre en place un cadre permettant à l’État et aux partenaires sociaux de se concerter régulièrement sur les grandes orientations du système de formation professionnelle et d’alternance pour tenir compte des besoins de l’économie et de la société (sur la question de la transition professionnelle, notamment), de l’évolution de la conjoncture économique et de la soutenabilité financière du système. Le conseil d’administration de France compétences ne peut aujourd’hui en tenir lieu.
 
@@ -572,7 +568,7 @@ L’État doit également mieux articuler les financements qu’il gère directe
 
 Des mesures pour assurer la soutenabilité financière du système de formation professionnelle et d’alternance devraient à la fois jouer sur les dépenses (diminution pérenne de la dotation de France compétences participant au financement de la formation des demandeurs d’emploi, recentrage du compte personnel de formation sur les formations les plus qualifiantes et instauration de restes à charge sur certains dispositifs, redéfinition des aides à l’embauche en contrat d’apprentissage et en contrat de professionnalisation) et sur les recettes (essentiellement par le biais d’une dotation annuelle pérenne à France compétences pour contribuer au financement de l’apprentissage).
 
-###### • Un ajustement du niveau de financement des contrats d’apprentissage à poursuivre
+- Un ajustement du niveau de financement des contrats d’apprentissage à poursuivre
 
 Avec un déséquilibre budgétaire de 1,6 Md€ malgré 4 Md€ de dotations exceptionnelles en 2022, France compétences a cherché à mobiliser les leviers très limités dont il dispose pour maîtriser l’évolution de sa principale dépense  : le financement des centres de formation des apprentis. L’augmentation considérable de son coût au cours des dernières années résulte à la fois d’un effet volume (évolution du nombre de nouveaux contrats) et d’un effet prix (évolution du coût moyen par contrat par rapport à la situation prévalant avant la réforme).
 
@@ -589,7 +585,7 @@ d’apprentissage en deux temps  : - 5  % en moyenne au 1er septembre 2022 et 
 
 Compte tenu de la moindre valeur ajoutée de l’apprentissage dans l’enseignement supérieur en matière d’insertion dans l’emploi, il serait utile d’étudier la possibilité de faire contribuer directement les employeurs d’apprentis préparant des diplômes de niveau bac + 3 et plus, au financement de la formation de leurs apprentis.
 
-###### • Un reste à charge sur les formations financées par le CPF à mettre en place de façon effective.
+- Un reste à charge sur les formations financées par le CPF à mettre en place de façon effective.
 
 La loi de finances pour 2023 a instauré un reste à charge pour les titulaires de formations financées par le CPF. Le décret d’application de cette disposition n’a cependant pas encore été pris, la mesure, contestée, devant faire l’objet d’une concertation préalable du ministère avec les partenaires sociaux.
 
@@ -643,22 +639,20 @@ En effet, la combinaison atypique d’une libéralisation poussée du système e
 
 ###### Les principales recommandations issues de ces travaux visant à améliorer la qualité et la maîtrise de la dépense publique dans le champ de la formation professionnelle et de l’alternance ont porté sur :
 
-###### • l’élaboration d’une stratégie avec des priorités pilotées, plutôt que la seule fixation d’objectifs quantitatifs globaux :
+- l’élaboration d’une stratégie avec des priorités pilotées, plutôt que la seule fixation d’objectifs quantitatifs globaux :
 
 - « définir une stratégie nationale de l’alternance identifiant les objectifs prioritaires de développement et en déduire la stratégie de financement correspondante » (ministère du travail, du plein emploi et de l’insertion, ministère de l’éducation nationale et de la jeunesse, ministère de l’enseignement supérieur et de la recherche, ministère de l’agriculture et de la souveraineté alimentaire, ministère délégué chargé des comptes publics) ;
 
 <!-- p. 28 -->
 <!-- entete-page: 28 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
-- « mieux associer les partenaires sociaux à la définition d’objectifs stratégiques
-
-nationaux en matière de formation professionnelle » (ministère du travail, du plein emploi et de l’insertion) ;
+- « mieux associer les partenaires sociaux à la définition d’objectifs stratégiques nationaux en matière de formation professionnelle » (ministère du travail, du plein emploi et de l’insertion) ;
 
 - « mettre en place au niveau national un pilotage stratégique de la transition professionnelle et assurer sa déclinaison territoriale » (ministère du travail, du plein emploi et de l’insertion) ;
 
 - « recentrer les financements au titre du compte personnel de formation sur les formations les plus qualifiantes pour répondre à l’objectif initial du dispositif » (ministère du travail, du plein emploi et de l’insertion) ;
 
-###### • le développement de mécanismes de régulation pour améliorer la qualité des prestations de formation et lutter contre la fraude :
+- le développement de mécanismes de régulation pour améliorer la qualité des prestations de formation et lutter contre la fraude :
 
 - « mettre en place un plan d’action pour assurer le contrôle de la qualité pédagogique des formations en apprentissage » (ministère du travail, du plein emploi et de l’insertion, ministère de l’éducation nationale et de la jeunesse, ministère de l’enseignement supérieur et de la recherche) ;
 
@@ -669,7 +663,7 @@ nationaux en matière de formation professionnelle » (ministère du travail, du
 <!-- p. 29 -->
 <!-- entete-page: COUR DES COMPTES 29 -->
 
-###### • les actions directes sur la maîtrise de la dépense :
+- les actions directes sur la maîtrise de la dépense :
 
 - « redéfinir […] les niveaux de prise en charge des contrats d’apprentissage,
 
@@ -679,11 +673,11 @@ nationaux en matière de formation professionnelle » (ministère du travail, du
 
 - « instaurer une participation modulable des bénéficiaires des formations financées dans le cadre du compte personnel de formation » (ministère du travail, du plein emploi et de l’insertion) ;
 
-###### • l’ajustement des recettes pour stabiliser le financement des priorités :
+- l’ajustement des recettes pour stabiliser le financement des priorités :
 
 - « instaurer une dotation pérenne de l’État à France compétences affectée au financement de l’apprentissage afin de redonner des marges de manœuvre à son conseil d’administration pour financer des priorités cohérentes avec la transformation des métiers » (ministère du travail, du plein emploi et de l’insertion, ministère délégué chargé des comptes publics).
 
-###### • la fixation d’une trajectoire financière pluriannuelle soutenable pour France compétences :
+- la fixation d’une trajectoire financière pluriannuelle soutenable pour France compétences :
 
 - « inscrire dans la prochaine convention d’objectifs et de performance (2023-
 

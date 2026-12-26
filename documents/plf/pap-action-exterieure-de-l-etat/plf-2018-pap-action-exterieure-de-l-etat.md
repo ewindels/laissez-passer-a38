@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -5594,7 +5597,7 @@ Action 1 Dépenses de fonctionnement
 
 - Frais de tournées et de représentation consulaires : 2 575 000 € Dans le cadre de leurs fonctions, les agents en poste peuvent effectuer des tournées consulaires et assurer des permanences pour apporter un service de proximité utile aux ressortissants français résidant dans leur circonscription consulaire et faisant face à des difficultés particulières de déplacement (éloignement autonomie). Il s’agit aussi bien d’assurer la protection consulaire (cas des détenus par exemple) que de faciliter l’accès aux services pour nos compatriotes (demandes et remises de documents d’identité et de voyage notamment). Avec la mise en place du dispositif mobile de recueil des données Itinera dans plusieurs postes, les agents consulaires vont au-devant des administrés qui peuvent économiser des frais de déplacement au consulat parfois élevés (lorsque cela est toutefois possible et que le retrait du guichet de l’agent en tournée ne se traduit pas par des pertes de productivité) . S’agissant des frais de représentation, les chefs de poste consulaire et leurs proches collaborateurs sont appelés, dans le cadre de leurs relations de travail, à recevoir les autorités locales, leurs homologues du corps consulaire et certains de nos compatriotes. La nature de ces réceptions est souvent perçue par les personnes invitées comme le reflet de la considération qui leur est accordée par les autorités françaises.
 
-### • Activité du service central d’état civil (SCEC) : 900 000 €
+### Activité du service central d’état civil (SCEC) : 900 000 €
 
 La généralisation des échanges dématérialisés entre le SCEC d’une part et les notaires et les préfectures d’autre part permet désormais d’envisager une baisse significative du budget consacré à l’affranchissement en 2018, qui s'établit à à 900 000 € soit une réduction de plus de 13 % par rapport à 2017 (dépenses prévisionnelles 1 036 000 €) et une baisse de 26,8 % par rapport à la consommation de l’année 2016. En tenant compte d’une augmentation probable des tarif postaux de l’ordre de 2 %, ces dépenses qui constituent toujours plus de 80 % du budget total du SCEC, ne devraient pas dépasser 770 000 €. Les dépenses annuelles incompressibles  sont d’un montant total de 55 400 €. Il s’agit des frais de traitement du courrier (notamment la location des machines) pour un montant de 36 000 € et des autres contrats (entretien scanners, frais de reliures des actes d’état civil, chemises numérotées spécifiques au SCEC) pour un montant de 19 400 €. Les autres dépenses (fournitures de bureau, papier, enveloppes diverses), dépendantes de la demande des usagers devraient diminuer sensiblement du fait de la dématérialisation. Même si elle reste difficile à chiffrer, l’économie réalisée devrait permettre de contenir les dépenses à hauteur de 74 600 € en 2018.
 
@@ -5603,15 +5606,15 @@ La généralisation des échanges dématérialisés entre le SCEC d’une part e
 <!-- p. 160 -->
 <!-- entete-page: 160 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### • Communication et Information sur l’expatriation : 100 000 €
+### Communication et Information sur l’expatriation : 100 000 €
 
 Des efforts importants ont été faits ces dernières années sur le budget communication, par rapport à ce qu’était le budget de la  Maison des Français de l'étranger (150 000 €). Le budget alloué sera prioritairement utilisé pour assurer l’information des candidats à l’expatriation, par l’actualisation et la diffusion de guides pratiques et la participation à des salons spécialisés. La dotation servira également à conduire des actions de communication en direction des Français résidant à l’étranger et à renforcer, par une présence accrue sur les réseaux sociaux, l’information régulière des usagers dans les domaines relevant de l’action consulaire. L’actualisation, l’hébergement, la maintenance et le suivi statistiques d’un portail individualisé « retour en France » seront également financés sur ces crédits.
 
-### • Agences consulaires : 1 400 000 €
+### Agences consulaires : 1 400 000 €
 
 Le réseau comprend actuellement 510 agences consulaires situées dans 103 pays. En complément de leur rôle d’influence, de représentation et de soutien aux intérêts français à l’étranger, les consuls honoraires assurent un réel travail de gestion administrative parfois lourd (remise des passeports, tenue de bureaux de vote). 391 consuls honoraires sont actuellement autorisés par arrêté à remettre les passeports biométriques et à terme les cartes nationales d’identité à leur titulaire. Les recettes des droits de chancellerie que les consuls honoraires sont autorisés à conserver (pour une partie d’entre elles) ne suffisent pas toujours à assurer le fonctionnement de leurs agences. Les subventions versées par le ministère de l’Europe et des Affaires étrangères, destinées à la prise en charge totale ou partielle des dépenses incompressibles de fonctionnement (charges locatives, communications téléphoniques, etc.) permettent donc d’assurer la bonne marche de ce réseau.
 
-### • Entretien des cimetières civils français : 290 000 €
+### Entretien des cimetières civils français : 290 000 €
 
 Le programme 151 prend en charge l’entretien courant et la réhabilitation des cimetières civils français à l’étranger. Outre l’entretien courant, le ministère de l’Europe et des Affaires étrangères doit achever la seconde phase du plan d’action et de coopération relatif aux sépultures civiles françaises en Algérie et procéder à des opérations de sauvegarde et de regroupement de cimetières civils particulièrement dégradés. De 2005 à 2016, 201 cimetières ont été regroupés et d’importantes opérations d’entretien et de réhabilitation ont eu lieu pour un montant de plus de 4,6 M€. En 2017, 269 000 € ont été alloués pour l’Algérie afin de procéder au regroupement de 9 cimetières et à des opérations d’entretien et de rénovation. Les travaux de regroupement sur Alger seront finalisés fin 2017 en amont des prévisions initiales. L’enveloppe 2018 permettra de terminer la seconde phase du plan d’action pour l’Algérie (2 cimetières à regrouper dans la circonscription consulaire d’Annaba et des travaux d’entretien et de rénovation dans plusieurs cimetières des circonscriptions consulaires d’Alger, Annaba et Oran), ce qui nécessitera 182 000 €, auxquels s’ajoutera une somme de 108 000 € pour l’entretien et la réhabilitation des autres cimetières civils français situés dans le monde, soit un total de 290 000 €.
 
@@ -5664,7 +5667,7 @@ Dépenses d’intervention
 | Total |  |  | 17 597 568 € |
 <!-- /tableau -->
 
-### • Adoption internationale : Subventions :380 000 €
+### Adoption internationale : Subventions :380 000 €
 
 Ces crédits ont vocation à soutenir et à professionnaliser les opérateurs privés de l’adoption internationale dont la mission de l'adoption internationale (MAI) assure la tutelle et le pilotage. Les organismes autorisés pour l’adoption (OAA) connaissent des difficultés importantes, notamment financières, dans un contexte de baisse et de complexification de l’adoption internationale (majorité d’enfants à besoin spécifiques, besoins d’une préparation, d’un accompagnement et d’un suivi post-adoption toujours croissants). La dotation de 380 000 € vise, par des subventions annuelles et des conventions d’objectifs et de moyens triennales, à :
 
@@ -5674,7 +5677,7 @@ Ces crédits ont vocation à soutenir et à professionnaliser les opérateurs pr
 
 - renforcer la présence et la pertinence de nos opérateurs par des missions dans les pays d’origine.
 
-### • Aide aux personnes : 15 217 568 €
+### Aide aux personnes : 15 217 568 €
 
 Ces crédits sont destinés à dispenser des aides sociales à nos compatriotes à l’étranger dans le besoin à travers les divers conseils consulaires pour la protection et l’action sociale (CCPAS). Cette enveloppe permet de :
 
@@ -5697,7 +5700,7 @@ Ces crédits sont destinés à dispenser des aides sociales à nos compatriotes 
 
 La dotation de 408 000 €, en hausse de 10 000 € par rapport à 2017, permet d’assurer le versement de subventions, tout en adaptant ce soutien financier à la nature des activités des organismes qui les sollicitent.
 
-### • Caisse des Français de l’Étranger (CFE) : 382 000 €
+### Caisse des Français de l’Étranger (CFE) : 382 000 €
 
 Régie par le code de la sécurité sociale, la caisse des Français de l’étranger est une caisse de sécurité sociale qui, à l’instar des caisses primaires d’assurance maladie métropolitaines, est un organisme de droit privé assurant une mission de service public. La loi de modernisation sociale du 17 janvier 2002 a institué un dispositif d’aide à l’accès à la CFE en créant une « troisième catégorie » pour nos compatriotes résidant à l’étranger (hors Espace Économique Européen) dont les ressources sont inférieures à la moitié du plafond fixé par la Sécurité Sociale. Cette aide est jusqu’à présent fixée à une réduction d’un tiers de leur cotisation. Le financement de ce dispositif (qui concernait 2 381 adhérents fin 2016, chiffre en baisse régulière, et qui représentait un coût global annuel d’environ 1,98 M€) est assuré - conformément à l’article L.766-9 du code de la sécurité sociale - par la caisse des Français de l’étranger sur ses fonds propres et par un concours de l’État.
 
@@ -5705,7 +5708,7 @@ Régie par le code de la sécurité sociale, la caisse des Français de l’étr
 
 Les organismes d’aide subventionnés sont des associations œuvrant en France, dont les actions participent à l'assistance aux Français de l'étranger, en complément de celles que le ministère met directement en œuvre, en matière de rapatriement notamment. La dotation en PLF 2018  est en diminution au profit de celle des OLES. Elle permet de soutenir des associations, œuvrant directement en faveur de nos ressortissants à l’étranger, comme France Horizon (anciennement CEFR - Comité d’entraide aux Français rapatriés), partenaire historique et principal du ministère pour l’accueil de Français rapatriés aux frais de l’État ou à leurs frais, soit en raison de situations de crise, soit pour indigence.
 
-### • Rapatriements et hospitalisation d’urgence : 1 000 000 €
+### Rapatriements et hospitalisation d’urgence : 1 000 000 €
 
 L’enveloppe inscrite au PLF 2018 permet au ministère de faire face à l’augmentation régulière du nombre de rapatriements pour indigence et sanitaires ainsi qu’à l’augmentation du coût moyen d’un rapatriement sanitaire. Le financement d’hospitalisation d’urgence sur place peut, dans certains pays, constituer une solution de substitution aux rapatriements sanitaires. Cette enveloppe été été renforcée de plus de 90 000 € afin de pouvoir faire face à un possible accroissement du nombre de rapatriements suite à la transposition à partir de mai 2018 de la directive UE (2015/637) sur la protection des citoyens de l'UE non représentés dans des pays tiers. C es dépenses feront l'objet d'un remboursement a posteriori par les pays concernés. De manière générale un certain nombre de facteurs concourt à l’augmentation constante des besoins en termes de rapatriements, notamment :
 
@@ -5728,7 +5731,7 @@ L’enveloppe inscrite au PLF 2018 permet au ministère de faire face à l’aug
 
 Les efforts entrepris en 2015, pour une amélioration du recouvrement des dépenses de rapatriement par l’État, seront poursuivis en 2018.
 
-### • Subventions aux centres médico-sociaux : 200 000 €
+### Subventions aux centres médico-sociaux : 200 000 €
 
 La dotation de 200 000 € permettra le versement de subventions aux centres médico-sociaux situés dans des pays défavorisés sur le plan des structures sanitaires, en Afrique, dans l’Océan Indien et à Pékin. L’objectif de ces centres médico-sociaux est de renforcer la sécurité sanitaire de nos compatriotes résidant dans des pays où les structures locales ne permettent pas d’assurer les soins de la vie quotidienne et/ou la préparation d'évacuations sanitaires dans des conditions satisfaisantes.
 

@@ -2298,9 +2298,7 @@ Il s’agit notamment des applications suivantes :
 
 - ILIAD qui gère l’assiette, le contrôle et le contentieux de l’impôt sur le revenu et de la taxe d’habitation des personnes physiques (36,4 millions de contribuables) ;
 
-- MAJIC 3 qui gère l’assiette, le contrôle et le contentieux des taxes foncières des contribuables propriétaires
-
-(47,8 M€ de locaux répertoriés) ;
+- MAJIC 3 qui gère l’assiette, le contrôle et le contentieux des taxes foncières des contribuables propriétaires (47,8 M€ de locaux répertoriés) ;
 
 - BNDP qui maintient la base nationale des données patrimoniales pour les conservations des hypothèques et les centres des impôts fonciers.
 
@@ -3475,9 +3473,7 @@ Le programme est structuré en six actions, inchangées par rapport à la LFI 20
 
 - action n° 02 « Politique des finances publiques et analyse de la performance des politiques publiques », conduite par la direction du budget. Cette action a pour objectif d’assurer le financement soutenable des politiques publiques dans le cadre de la politique économique du Gouvernement et de veiller à l’amélioration de l’efficacité de la dépense publique ;
 
-- action n° 04 « Modernisation de l’État », qui est menée par la direction générale de la modernisation de l’État
-
-(DGME) avec l’appui de la Mission d’évaluation des politiques publiques (MEPP). Cette action vise à rendre un meilleur service public au meilleur coût, dans l’intérêt des usagers, des contribuables et des agents du service public. La révision générale des politiques publiques décidée par le Gouvernement à l’été 2007 constitue le nouveau cadre qui définit les actions de modernisation à mettre en œuvre dans les années à venir ;
+- action n° 04 « Modernisation de l’État », qui est menée par la direction générale de la modernisation de l’État (DGME) avec l’appui de la Mission d’évaluation des politiques publiques (MEPP). Cette action vise à rendre un meilleur service public au meilleur coût, dans l’intérêt des usagers, des contribuables et des agents du service public. La révision générale des politiques publiques décidée par le Gouvernement à l’été 2007 constitue le nouveau cadre qui définit les actions de modernisation à mettre en œuvre dans les années à venir ;
 
 - action n° 05 « Information financière de l’État », qui recouvre l’activité réalisée par l’Agence pour l’informatique financière de l’État (AIFE) et celle réalisée par le Conseil de normalisation des comptes publics (CNoCP) ;
 
@@ -3485,9 +3481,7 @@ Le programme est structuré en six actions, inchangées par rapport à la LFI 20
 
 - action n° 07 « Politique de la fonction publique et modernisation de la gestion des ressources humaines », action conduite par la direction générale de l’administration et de la fonction publique (DGAFP) ;
 
-- action n° 08 « Régulation des jeux en ligne », mise en œuvre par l’Autorité de régulation des jeux en ligne
-
-(ARJEL).
+- action n° 08 « Régulation des jeux en ligne », mise en œuvre par l’Autorité de régulation des jeux en ligne (ARJEL).
 
 <!-- p. 109 -->
 <!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 221 Stratégie des finances publiques et modernisation de l’État 109 -->
@@ -3566,9 +3560,7 @@ Le programme Chorus comporte trois étapes de réalisation auxquelles sont assoc
 
 - le choix du PGI et des outils associés a été réalisé en 2006 et le marché éditeur a été notifié en mars au titulaire retenu après appel d’offre, SAP ;
 
-- le choix des intégrateurs a été opéré en avril 2007 et le marché d’intégration, qui se décline en quatre lots
-
-(Système cœur Chorus, Infocentre, Système d’échange et Architecture technique), porte sur la construction de la solution Chorus, l’expérimentation dans le cadre de « pilotes », la maintenance sur la durée du marché « Construction, pilotes et maintenance (CPM) » ;
+- le choix des intégrateurs a été opéré en avril 2007 et le marché d’intégration, qui se décline en quatre lots (Système cœur Chorus, Infocentre, Système d’échange et Architecture technique), porte sur la construction de la solution Chorus, l’expérimentation dans le cadre de « pilotes », la maintenance sur la durée du marché « Construction, pilotes et maintenance (CPM) » ;
 
 - le choix des prestataires chargés du déploiement de Chorus sur l’ensemble du territoire national à partir d’un accord cadre notifié le 31 octobre 2008 qui a pour objet l’accompagnement et l’assistance au déploiement et à la conduite du changement permettant la mise en œuvre de l’application Chorus auprès des utilisateurs ministériels. Cet accord-cadre est composé de quatre lots couvrant l’ensemble des prestations de déploiement de la solution Chorus (Déploiement interministériel, Assistance opérationnelle au déploiement, Raccordement technique, Formation et assistance au démarrage). Le programme Chorus est déployé progressivement dans l’ensemble des services de l’État depuis le 30 juin 2008, avec une mise en production de la dernière version programmée pour le début de l’année 2011. L’exécution et le paiement des dépenses de tous les ministères doivent se faire dans Chorus au 1er janvier 2011.
 
@@ -8068,9 +8060,7 @@ en cours et initiées en 2011 ;
 
 Le montant d’AE demandé par la DGDDI pour 2011, qui diffère du niveau des CP souhaités (hors titre 2), résulte essentiellement :
 
-- des dépenses d’investissement : le besoin d’AE pour 2011 (52,43 M€) est inférieur à celui des CP souhaités
-
-(57,91M€) ;
+- des dépenses d’investissement : le besoin d’AE pour 2011 (52,43 M€) est inférieur à celui des CP souhaités (57,91M€) ;
 
 - des dépenses de fonctionnement : le besoin d’AE pour 2011 (144,34 M€) est supérieur à celui de CP (140,65 M€).
 

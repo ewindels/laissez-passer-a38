@@ -82,8 +82,6 @@ errata: []
   - ANNEXES — p. 101
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
@@ -100,8 +98,6 @@ La contradiction implique que toutes les constatations et appréciations faites 
 Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement, la publication d’un rapport est nécessairement précédée par la communication du projet de texte, que la Cour se propose de publier, aux ministres et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Dans le rapport publié, leurs réponses sont présentées en annexe du texte de la Cour.
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
-
-⁂
 
 Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes, sur la base du 2° de l’article 58 de la loi organique du 1er août 2001 relative aux lois de finances (commissions des finances), de l’article LO 132-3-1 du code des juridictions financières (commissions des affaires sociales) ou de l’article L. 132-6 du code des juridictions financières (présidents des assemblées).
 
@@ -121,13 +117,9 @@ Des questionnaires ont été transmis aux principaux interlocuteurs. Plus de 70 
 
 Les données budgétaires ont été analysées pour établir un chiffrage exhaustif et inédit de l’ensemble des soutiens publics. Un travail d’analyse des données de la filière et de la situation financière des entreprises a été mené en se fondant notamment sur le secteur 29 de la nomenclature des activités française pour appréhender l’ensemble de la filière de production de véhicules automobiles (particuliers et véhicules utilitaires légers), incluant les constructeurs, les sous-traitants, fournisseurs et prestataires de services. Les activités situées en aval de la production, telles que les concessions automobiles, ne sont pas incluses dans le périmètre.
 
-⁂
-
 Le projet de rapport a été préparé, puis délibéré le 2 février 2026, par la 1ère chambre, présidée par Mme Camby, présidente de chambre et composée de Mme Lignot-Leloup, conseillère maître, de M. Soubeyran et M. Gobelet, conseillers maîtres, de M. Linquier, conseiller maître, Mme Delpech-Colonna d’Istria, conseillère référendaire en service extraordinaire, Mme Souty, conseillère référendaire en service extraordinaire, en tant que rapporteurs, Mme Martin-Vidal, en tant que vérificatrice, et Mme Bacache-Beauvallet, conseillère maître en tant que contre-rapporteure.
 
 Il a été examiné et approuvé, le 24 février 2026, par le comité du rapport public et des programmes de la Cour des comptes, composé de Mme de Montchalin, Première présidente, M. Hayez, Rapporteur général, Mme Camby, M. Meddah, Mme Mercereau, M. Lejeune, M. Cazé, présidentes et présidents de chambre de la Cour, M. Glimet, président par intérim de la chambre du contentieux, M. Oseredczuk, président de section représentant Mme Thibault, présidente de la cinquième chambre, M. Albertini, M. Vught, M. Roux, Mme Daussin-Charpantier, Mme Renet et Mme Daam, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -311,8 +303,6 @@ INTRODUCTION
 la demande (ménages, flottes d’entreprises) que des entreprises de la filière (soutiens à l’offre, y compris dispositifs de droit commun comme les aides à l’emploi ou le crédit impôt recherche mais hors allègements de cotisations sociales), pour en établir le montant, identifier les effets et les améliorations qui pourraient être apportées.
 
 Après avoir rappelé l’état de l’industrie et du marché automobile en France en 2025 (chapitre I), ce rapport dresse un panorama des soutiens publics et examine leur cohérence (chapitre II), avant d’en apprécier l’efficacité au regard des objectifs d’accompagnement des mutations de la filière et de la transition écologique (chapitre III).
-
-•
 
 <!-- p. 21 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
@@ -1413,8 +1403,6 @@ La Cour formule les recommandations suivantes :
 \1.  d’ici 2027, rendre publique la stratégie de l’État vis-à-vis de la filière automobile et hiérarchiser les priorités de politique publique (Premier ministre) ;
 
 \2. dès 2026, privilégier les avances remboursables pour les projets présentant un risque technologique et s’assurer du respect des conditions fixées au versement des aides (Premier ministre – secrétariat général pour l’investissement ministre chargé de l’industrie).
-
-•
 
 <!-- p. 71 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->

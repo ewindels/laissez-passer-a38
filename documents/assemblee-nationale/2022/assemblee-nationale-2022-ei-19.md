@@ -2381,7 +2381,11 @@ Les présentes dispositions ne requièrent aucune mesure d’application.
 
 o Allocations familiales o Complément familial et complément familial majoré o Allocation de soutien familial o Prestation d’accueil du jeune enfant :
 
-▪ Prime de naissance ▪ Prime d’adoption ▪ Allocation de base ▪ Complément de libre choix du mode de garde ▪ Prestation partagée d’éducation de l’enfant o Allocation d’éducation de l’enfant handicapé o Allocation de rentrée scolaire o Allocation forfaitaire versée en cas de décès d’un enfant
+- Prime de naissance
+- Prime d’adoption
+- Allocation de base
+- Complément de libre choix du mode de garde
+- Prestation partagée d’éducation de l’enfant o Allocation d’éducation de l’enfant handicapé o Allocation de rentrée scolaire o Allocation forfaitaire versée en cas de décès d’un enfant
 
 <!-- p. 94 -->
 <!-- pied-page: 94 -->
@@ -2417,7 +2421,8 @@ La revalorisation est fixée au niveau législatif : L. 823-4 du code de la cons
 
 Les paramètres de ressources sont :
 
-• Les forfaits de ressources étudiant ; • Le montant forfaitaire R0 du barème locatif ordinaire.
+- Les forfaits de ressources étudiant ;
+- Le montant forfaitaire R0 du barème locatif ordinaire.
 
 Le R0 est revalorisé au 1er janvier selon l’indice des prix à la consommation hors tabac (IPC HT) calculé sur les 12 derniers mois (d’octobre à octobre).
 
@@ -3001,9 +3006,9 @@ La résiliation des contrats d’assurance couvrant des particuliers constitue d
 
 Ainsi, depuis près de vingt ans, de nombreuses lois ont été prises pour encadrer la résiliation des contrats d’assurance :
 
-• la loi n° 2005-67 du 28 janvier 2005, dite loi « Châtel », oblige les assureurs à rappeler la faculté de dénonciation de la tacite reconduction du contrat et impose un délai de dénonciation glissant (résiliation permise pendant les 20 jours à compter de l’envoi de l’avis d’échéance et à tout moment en cas d’absence d’envoi de l’avis d’échéance) ; • la loi n° 2014-344 du 17 mars 2014, dite loi « Hamon », instaurant la résiliation à tout moment, après la première année de souscription, pour l’assurance habitation (locataire-copropriétaire), l’assurance automobile (responsabilité civile) et l’assurance affinitaire, et imposant à l'assureur de motiver sa résiliation. • la loi n° 2019-733 du 14 juillet 2019 introduisant la résiliation à tout moment après la
-
-première année de souscription pour les contrats de complémentaire santé et la simplification des modalités de résiliation, l’assuré pouvant résilier par lettre simple ou sur tout autre support durable. Cette dernière loi a par ailleurs prévu, à la différence du droit général de la consommation, un principe de symétrie des modalités de souscription et de résiliation des contrats d’assurance. Autrement dit, l’assureur est obligé d’offrir un mode de résiliation similaire à celui de la souscription. Pour parachever cet édifice, et dans la mesure où désormais sur 150 millions de contrats d’assurance, environ 10% des contrats sont souscrits entièrement en ligne, il apparaît nécessaire d’imposer des obligations renforcées aux assureurs dans la droite ligne de ce qui sera prévue par le droit général de la consommation, mais adaptées aux particularismes du secteur de l’assurance. En particulier, les assurés consommateurs peuvent se heurter à des difficultés pratiques pour résilier leur contrat en ligne compte tenu des multiples canaux de souscription des contrats d’assurances. La mesure impose ainsi un accès facile et permanent à un « bouton » de résiliation pour les contrats d’assurance conclus par voie électronique, et ce, dans l’ambition que l’assuré consommateur puisse résilier, dès lors qu’il en a le droit, aussi facilement qu’il a souscrit son contrat.
+- la loi n° 2005-67 du 28 janvier 2005, dite loi « Châtel », oblige les assureurs à rappeler la faculté de dénonciation de la tacite reconduction du contrat et impose un délai de dénonciation glissant (résiliation permise pendant les 20 jours à compter de l’envoi de l’avis d’échéance et à tout moment en cas d’absence d’envoi de l’avis d’échéance) ;
+- la loi n° 2014-344 du 17 mars 2014, dite loi « Hamon », instaurant la résiliation à tout moment, après la première année de souscription, pour l’assurance habitation (locataire-copropriétaire), l’assurance automobile (responsabilité civile) et l’assurance affinitaire, et imposant à l'assureur de motiver sa résiliation.
+- la loi n° 2019-733 du 14 juillet 2019 introduisant la résiliation à tout moment après la première année de souscription pour les contrats de complémentaire santé et la simplification des modalités de résiliation, l’assuré pouvant résilier par lettre simple ou sur tout autre support durable. Cette dernière loi a par ailleurs prévu, à la différence du droit général de la consommation, un principe de symétrie des modalités de souscription et de résiliation des contrats d’assurance. Autrement dit, l’assureur est obligé d’offrir un mode de résiliation similaire à celui de la souscription. Pour parachever cet édifice, et dans la mesure où désormais sur 150 millions de contrats d’assurance, environ 10% des contrats sont souscrits entièrement en ligne, il apparaît nécessaire d’imposer des obligations renforcées aux assureurs dans la droite ligne de ce qui sera prévue par le droit général de la consommation, mais adaptées aux particularismes du secteur de l’assurance. En particulier, les assurés consommateurs peuvent se heurter à des difficultés pratiques pour résilier leur contrat en ligne compte tenu des multiples canaux de souscription des contrats d’assurances. La mesure impose ainsi un accès facile et permanent à un « bouton » de résiliation pour les contrats d’assurance conclus par voie électronique, et ce, dans l’ambition que l’assuré consommateur puisse résilier, dès lors qu’il en a le droit, aussi facilement qu’il a souscrit son contrat.
 
 <!-- p. 120 -->
 <!-- pied-page: 120 -->
@@ -3062,7 +3067,10 @@ En revanche, des discussions pourront être menées dans le cadre du Comité con
 
 Dans l’ambition de couvrir l’ensemble des contrats d’assurance qui peuvent être souscrits par des consommateurs, la mesure nécessite la modification de quatre dispositions prévues par trois codes distincts :
 
-• l’article L. 113-14 du code des assurances ; • l’article L. 221-10-3 du code de la mutualité ; • l’article L. 932-12-2 du code de la sécurité sociale. • L’article L. 932-21-3 du code de la sécurité sociale
+- l’article L. 113-14 du code des assurances ;
+- l’article L. 221-10-3 du code de la mutualité ;
+- l’article L. 932-12-2 du code de la sécurité sociale.
+- L’article L. 932-21-3 du code de la sécurité sociale
 
 Seront ainsi concernés par ce dispositif, les contrats d’assurance couvrant des consommateurs, conclus avec les entreprises d’assurance, les mutuelles ou encore les institutions de prévoyance.
 

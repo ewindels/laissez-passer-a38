@@ -869,8 +869,6 @@ d’emploi des entreprises Aubry I et des entre-prises restées à 39 heures, m�
 
 Au terme de cette analyse, il reste encore diffi-cile de parvenir à une explication à la fois com-plète et simple des différentiels d’évolution
 
-■
-
 BIBLIOGRAPHIE
 
 Brodaty T., Crépon B. et Fougère D. (2002), « Les méthodes micro-économétriques d’évalua-tion : développements récents et applications aux politiques actives de l’emploi », à paraître dans Économie et Prévision.

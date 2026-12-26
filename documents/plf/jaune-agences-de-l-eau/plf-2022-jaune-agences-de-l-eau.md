@@ -338,23 +338,23 @@ Les contrats d’objectifs et de performance des six agences de l’eau ont ét�
 
 Les axes stratégiques auxquels doivent répondre les six agences de l’eau sur cette période sont les suivants :
 
-• Renforcer les partenariats avec les acteurs locaux et les collectivités territoriales dans une logique de contractualisation et poursuivre les synergies existantes avec les services de l’État et les autres opérateurs de l’eau et de la biodiversité, notamment l’Office français de la biodiversité, afin d’accroître l’efficience de l’action collective au service d’une meilleure qualité de l’eau et de la protection des écosystèmes.
+- Renforcer les partenariats avec les acteurs locaux et les collectivités territoriales dans une logique de contractualisation et poursuivre les synergies existantes avec les services de l’État et les autres opérateurs de l’eau et de la biodiversité, notamment l’Office français de la biodiversité, afin d’accroître l’efficience de l’action collective au service d’une meilleure qualité de l’eau et de la protection des écosystèmes.
 
-• Agir pour améliorer l’état des eaux et le fonctionnement des écosystèmes aquatiques, humides et marins côtiers dans le cadre des 11ᵉ programmes d’intervention en priorisant et en ciblant les actions les plus efficaces, pour atteindre les objectifs des directives cadre sur l'eau et la stratégie marine et contribuer à l’adaptation des territoires au changement climatique, à la reconquête de la biodiversité et à la prévention des impacts de l’environnement sur la santé.
+- Agir pour améliorer l’état des eaux et le fonctionnement des écosystèmes aquatiques, humides et marins côtiers dans le cadre des 11ᵉ programmes d’intervention en priorisant et en ciblant les actions les plus efficaces, pour atteindre les objectifs des directives cadre sur l'eau et la stratégie marine et contribuer à l’adaptation des territoires au changement climatique, à la reconquête de la biodiversité et à la prévention des impacts de l’environnement sur la santé.
 
-• Faire vivre les solidarités : solidarité territoriale entre zones urbaines et zones rurales, solidarité au sein des EPCI, solidarité amont-aval à l’échelle du bassin versant et avec les façades littorales, en accompagnant les collectivités dans la structuration des compétences eaux potable et assainissement et gestion des milieux aquatiques et prévention des inondations, solidarité internationale en aidant des projets en faveur de pays moins favorisés en matière d’accès à la ressource en eau et d'assainissement.
+- Faire vivre les solidarités : solidarité territoriale entre zones urbaines et zones rurales, solidarité au sein des EPCI, solidarité amont-aval à l’échelle du bassin versant et avec les façades littorales, en accompagnant les collectivités dans la structuration des compétences eaux potable et assainissement et gestion des milieux aquatiques et prévention des inondations, solidarité internationale en aidant des projets en faveur de pays moins favorisés en matière d’accès à la ressource en eau et d'assainissement.
 
-• Optimiser l’organisation et le fonctionnement des agences de l’eau notamment via le déploiement des chantiers de mutualisations inter-agences, et la simplification et la dématérialisation des procédures tant pour les usagers que pour les équipes.
+- Optimiser l’organisation et le fonctionnement des agences de l’eau notamment via le déploiement des chantiers de mutualisations inter-agences, et la simplification et la dématérialisation des procédures tant pour les usagers que pour les équipes.
 
 # 3-1-2/ Objectifs opérationnels et indicateurs
 
 Ces axes ont été développés et déclinés sous forme d’objectifs opérationnels dans les cinq activités qui constituent le cœur de métier des établissements. Des indicateurs de suivi ou de résultats ont été définis pour chaque objectif.
 
-## • Gouvernance, planification, international : 3 objectifs, 2 indicateurs :
+- Gouvernance, planification, international : 3 objectifs, 2 indicateurs :
 
 En réponse aux orientations nationales, la stratégie de mise en œuvre de la politique de l’eau en France s’élabore de manière participative à l’échelle des grands bassins hydrographiques, à travers les comités de bassin qui rassemblent toutes les parties prenantes, et les différentes instances, spécialisées par sous-bassin ou par thématique, qui leurs sont associées. Le bon fonctionnement de l’ensemble de ces instances est une nécessité pour la dynamique de la gestion locale de l’eau qui doit permettre une prise de décision adaptée au regard des enjeux du bassin. Les agences de l’eau assurent le secrétariat de ces instances et leur animation.
 
-## • Connaissance (milieux, pressions) : 4 objectifs, 3 indicateurs (dont 2 de suivi) :
+- Connaissance (milieux, pressions) : 4 objectifs, 3 indicateurs (dont 2 de suivi) :
 
 Le suivi de l’état des milieux aquatiques est mis en œuvre à travers les programmes de surveillance issus de la directive cadre européenne sur l’eau (DCE) de chaque bassin hydrographique et de la directive cadre stratégie pour le milieu marin (DCSMM). Ce sont des programmes collectifs de production de données émanant des services déconcentrés de l’État et des établissements publics. Les agences de l’eau sont productrices de données sur l’eau et sur les milieux marins et gestionnaires de réseaux de surveillance de la qualité des eaux naturelles aux côtés de l’OFB, établissement public chargé du pilotage et de la mise en œuvre des systèmes nationaux d’information sur l’eau, la biodiversité et les milieux marins, et des DREAL.
 
@@ -364,19 +364,19 @@ Le suivi de l’état des milieux aquatiques est mis en œuvre à travers les pr
 
 Les redevances et les mesures de rejets de pollution, à travers notamment la mise en place de l’auto surveillance sur les stations d’épuration et les réseaux d’assainissement, constituent une source d’informations à disposition de l’agence de l’eau. Ces données permettent d’évaluer les pressions sur les milieux aquatiques dues aux pollutions et aux prélèvements d’eau.
 
-• Pilotage et mise en œuvre des politiques d’intervention : 6 objectifs, 16 indicateurs (dont 5 de suivi) : Les 11es programmes d’intervention des agences de l’eau, validés fin octobre 2018 et en cours de révision afin de permettre de consolider la dynamique engagée, répondent à deux priorités du Gouvernement :
+- Pilotage et mise en œuvre des politiques d’intervention : 6 objectifs, 16 indicateurs (dont 5 de suivi) : Les 11es programmes d’intervention des agences de l’eau, validés fin octobre 2018 et en cours de révision afin de permettre de consolider la dynamique engagée, répondent à deux priorités du Gouvernement :
 
 - un recentrage des interventions sur les actions de connaissance, de planification, de gouvernance et de solidarité territoriale vis-à-vis principalement des territoires ruraux, dans le cadre du « petit cycle de l’eau » (usages domestiques), - la poursuite et le renforcement des interventions en faveur de la préservation des milieux aquatiques, de la biodiversité et des milieux marins, autrement dit le « grand cycle de l’eau ». Celles-ci poursuivent l’objectif de reconquête du bon état des eaux, fondement des textes européens relatifs à la politique de l’eau. Seront par conséquent prioritaires les projets contribuant à l’adaptation au changement climatique, à la lutte contre l’érosion de la biodiversité et à la prévention des impacts de l’environnement sur la santé.
 
 Par ailleurs, ces programmes intègrent la contribution des agences de l’eau aux mesures issues des Assises de l’eau (première et deuxième séquences) et du Plan biodiversité.
 
-## • Redevances : 2 objectifs, 1 indicateur :
+- Redevances : 2 objectifs, 1 indicateur :
 
 Les redevances des agences de l’eau sont des recettes fiscales perçues auprès des usagers (industriels, agriculteurs et usagers domestiques). Il existe plusieurs types de redevances : pollution de l’eau, pollution diffuse, modernisation des réseaux de collecte, prélèvement sur la ressource en eau, …
 
 L’article 46 de la loi de finances pour 2012 plafonne le montant total des redevances encaissées dans l’année. Au 1er janvier 2020, ce montant était fixé à 2 156 M€ (réhaussé à 2 197 en 2021).
 
-## • Pilotage de l’établissement et fonctions support : 5 objectifs, 6 indicateurs (dont 1 de suivi) :
+- Pilotage de l’établissement et fonctions support : 5 objectifs, 6 indicateurs (dont 1 de suivi) :
 
 La maîtrise des coûts continue à être un objectif des agences de l’eau. Elles poursuivent leurs efforts de recherche d’efficacité, de sélectivité, de simplicité et de lisibilité des différents dispositifs d’aides mis en place. Par ailleurs, les objectifs d’optimisation de leurs moyens, en termes de dépenses propres de fonctionnement et de personnel, mais également de modernisation de leur fonctionnement, déjà largement engagés sur les six années passées, sont poursuivis sur la période 2019-2024.
 
@@ -475,29 +475,30 @@ support
 
 ## De manière synthétique, le bilan 2020 de leurs contrats d’objectifs et de performance ainsi que leurs rapports d’activité mettent plus particulièrement en avant les résultats suivants :
 
-➢ Malgré les impacts de l’état d’urgence sanitaire, la poursuite d’une mise œuvre dynamique des
+- Malgré les impacts de l’état d’urgence sanitaire, la poursuite d’une mise œuvre dynamique des
 
 11es programmes d’intervention 2019-2024 qui a très fortement mobilisé les équipes, notamment au travers du travail de pédagogie mis en œuvre auprès des partenaires pour expliciter les nouvelles priorités des modalités d’intervention ;
 
-➢ La poursuite des travaux préparatoires à la révision des schémas directeurs d’aménagement des eaux (SDAGE) et des programmes de mesures (PDM) dans un contexte de tension croissante autour des enjeux relatifs à l’eau ; ➢ Le travail technique engagé sur la refonte des redevances pour pollution domestique et modernisation des réseaux de collecte ; ➢ La mise en œuvre du suivi du plafond annuel de redevances et du reversement du dépassement au budget général de l’État. En effet, l’abaissement du plafond de redevances affectées aux agences de l’eau, introduit par la loi de finances pour 2018 et effectif à compter de l’année d’activité 2019, a affecté la gestion des redevances par les services des agences. Il a notamment conduit à une diminution des taux appliqués à certaines redevances et ce afin d’éviter un dépassement trop important du plafond de recettes imposé aux agences de l’eau et par voie de conséquence, un reversement conséquent au budget général de l’État ; ➢ Malgré les impacts de l’état d’urgence sanitaire, la mobilisation forte dans la mise en œuvre du
-
-plan de mutualisations inter agences, notamment pendant la période de reprise à compter de septembre 2020. Le chantier le plus emblématique, car structurant pour l'ensemble des métiers des agences de l'eau, est celui de direction des systèmes d'information et des usages numériques commune aux six agences de l’eau. ' Après une phase de préfiguration, un rapport pose les jalons de la future structure et le détail son fonctionnement. Les réflexions se sont poursuivies en 2019 en lien avec les agents et leurs représentants. Une convention est venue cadrer la mise en place l’expérimentation de cette nouvelle structure à compter de septembre 2020. Par ailleurs, la rationalisation des achats des agences s’est accentuée en 2020, avec la création d’un poste d’acheteur spécialisé dans les technologies de l’information et la mise à disposition d’une offre de service interne proposant un certain nombre d’outils et de conseils pratiques (guide, rétroplanning, etc.) facilitant les achats inter- agences, au service, de façon transversale à tous les chantiers de mutualisation. En ce qui concerne la surveillance, les agences ont préparé entre autres des marchés visant à mutualiser sur quatre bassins les pratiques et les marchés de surveillance de paramètres physico-chimiques, sur le biote poisson ; sur tous les bassins les activités d’audits de prestataires en charge des prélèvements et des analyses ; et sur trois bassins les pratiques et les marchés d’inventaire des poissons dans les estuaires de la façade atlantique, de la Manche et de la mer du Nord. Ces quelques exemples n'épuisent pas la liste des avancées des agences en terme de mutualisation mais en donnent quelques illustrations. Concernant plus spécifiquement la mise en œuvre des politiques d’intervention, on peut noter les résultats suivants en 2020 selon les grandes priorités fixées dans les 11es programmes d’intervention (en s’attachant à retenir que certains indicateurs représentatifs des thématiques prioritaires). Les 11es programmes d’intervention (sur la période 2019-2024) comportent les grandes priorités d’intervention des agences de l’eau dans leurs bassins. Depuis désormais 2 ans de mise en œuvre, ceux-ci montrent d’ores-et-déjà des résultats positifs que ce soit en matière d’adaptation au changement climatique, de préservation de la qualité des milieux aquatiques, de gestion quantitative de l’eau, de protection des eaux littorales, de réduction des pollutions domestiques, industrielles et agricoles ainsi que de protection des territoires les plus fragiles.
+- La poursuite des travaux préparatoires à la révision des schémas directeurs d’aménagement des eaux (SDAGE) et des programmes de mesures (PDM) dans un contexte de tension croissante autour des enjeux relatifs à l’eau ;
+- Le travail technique engagé sur la refonte des redevances pour pollution domestique et modernisation des réseaux de collecte ;
+- La mise en œuvre du suivi du plafond annuel de redevances et du reversement du dépassement au budget général de l’État. En effet, l’abaissement du plafond de redevances affectées aux agences de l’eau, introduit par la loi de finances pour 2018 et effectif à compter de l’année d’activité 2019, a affecté la gestion des redevances par les services des agences. Il a notamment conduit à une diminution des taux appliqués à certaines redevances et ce afin d’éviter un dépassement trop important du plafond de recettes imposé aux agences de l’eau et par voie de conséquence, un reversement conséquent au budget général de l’État ;
+- Malgré les impacts de l’état d’urgence sanitaire, la mobilisation forte dans la mise en œuvre du plan de mutualisations inter agences, notamment pendant la période de reprise à compter de septembre 2020. Le chantier le plus emblématique, car structurant pour l'ensemble des métiers des agences de l'eau, est celui de direction des systèmes d'information et des usages numériques commune aux six agences de l’eau. ' Après une phase de préfiguration, un rapport pose les jalons de la future structure et le détail son fonctionnement. Les réflexions se sont poursuivies en 2019 en lien avec les agents et leurs représentants. Une convention est venue cadrer la mise en place l’expérimentation de cette nouvelle structure à compter de septembre 2020. Par ailleurs, la rationalisation des achats des agences s’est accentuée en 2020, avec la création d’un poste d’acheteur spécialisé dans les technologies de l’information et la mise à disposition d’une offre de service interne proposant un certain nombre d’outils et de conseils pratiques (guide, rétroplanning, etc.) facilitant les achats inter- agences, au service, de façon transversale à tous les chantiers de mutualisation. En ce qui concerne la surveillance, les agences ont préparé entre autres des marchés visant à mutualiser sur quatre bassins les pratiques et les marchés de surveillance de paramètres physico-chimiques, sur le biote poisson ; sur tous les bassins les activités d’audits de prestataires en charge des prélèvements et des analyses ; et sur trois bassins les pratiques et les marchés d’inventaire des poissons dans les estuaires de la façade atlantique, de la Manche et de la mer du Nord. Ces quelques exemples n'épuisent pas la liste des avancées des agences en terme de mutualisation mais en donnent quelques illustrations. Concernant plus spécifiquement la mise en œuvre des politiques d’intervention, on peut noter les résultats suivants en 2020 selon les grandes priorités fixées dans les 11es programmes d’intervention (en s’attachant à retenir que certains indicateurs représentatifs des thématiques prioritaires). Les 11es programmes d’intervention (sur la période 2019-2024) comportent les grandes priorités d’intervention des agences de l’eau dans leurs bassins. Depuis désormais 2 ans de mise en œuvre, ceux-ci montrent d’ores-et-déjà des résultats positifs que ce soit en matière d’adaptation au changement climatique, de préservation de la qualité des milieux aquatiques, de gestion quantitative de l’eau, de protection des eaux littorales, de réduction des pollutions domestiques, industrielles et agricoles ainsi que de protection des territoires les plus fragiles.
 
 <!-- p. 26 -->
 <!-- entete-page: Agences de l'eau -->
 <!-- pied-page: 26 -->
 
-• L’adaptation au changement climatique
+- L’adaptation au changement climatique
 
 En parallèle de l’adoption par la France de son premier plan national d’adaptation au changement climatique (PNACC) en 2011 puis d’un deuxième plan national en 2018, les sept bassins hydrographiques métropolitains se sont dotés de plans de bassin d’adaptation au changement climatique. Ces derniers mettent l’accent sur les enjeux liés à la baisse prévisible des débits des cours d’eau et de la recharge des nappes. Ils encouragent ainsi la sobriété des usages et le recours aux solutions fondées sur la nature, telles que l’aménagement des bassins versants et la restauration des zones humides - pour favoriser l’infiltration de l’eau et le ralentissement dynamique lors de crues – ainsi que la désimperméabilisation des territoires urbains denses - pour gérer la pluie à la source et lutter contre les îlots de chaleur urbains. La bonne prise en compte de l’adaptation au changement climatique est un enjeu majeur sur l’ensemble des bassins. Ainsi, c’est plus de 53 % des subventions accordées dans le cadre des programmes d’interventions des agences de l’eau qui sont y consacrées.
 
-• Qualité et richesse des milieux aquatiques
+- Qualité et richesse des milieux aquatiques
 
 Les agences de l’eau accompagnent techniquement et financièrement des porteurs de projets qui souhaitent restaurer la fonctionnalité des milieux aquatiques. Le bon fonctionnement physique des cours d’eau permet de lutter contre les pollutions en augmentant leur capacité d’autoépuration – leur capacité à améliorer la qualité chimique et hydrobiologique de l’eau – et permet aussi de favoriser le bon développement de la faune et de la flore aquatiques ou riveraines. En ce sens, en 2020, les agences de l’eau ont participé à la restauration de 3512 km de cours d’eau, soit 7 625 km depuis le lancement des 11es programmes d’intervention (2019-2024).
 
 La restauration de milieux aquatiques passe également par la restauration de la continuité écologique des cours d’eau. De nombreux barrages ou seuils ont été construits par le passé et entraînent des effets néfastes sur la qualité de l’eau (ils conduisent à un ralentissement important des écoulements souvent synonyme de réchauffement de l’eau et de diminution de son oxygénation, de développement d’algues, diminuant également les capacités d’autoépuration des cours d’eau) mais aussi sur la biodiversité en empêchant la libre circulation des poissons notamment et donc en limitant l’accès aux habitats dont ils ont besoin pour accomplir leur cycle de vie. Ainsi, les agences de l’eau luttent pour la restauration de la continuité écologique en rendant franchissables certains ouvrages. En 2020, elles ont pu aider au franchissement de 276 ouvrages en liste 2 sur le territoire métropolitain (soit 629 ouvrages en liste 2 depuis 2019). Les agences de l’eau portent également une attention particulière aux zones humides qui ont des fonctions essentielles pour le vivant dans sa globalité (hydrologiques pour recevoir, stocker et restituer l’eau, physiques et biogéochimiques, car ces milieux sont des filtres naturels et écologiques favorisant le développement d’un écosystème riche, tant pour la faune que pour la flore). En 2020, elles ont contribué à préserver 57 307 ha de zones humides (37 624 ha d’entretien, 17 772 ha de restauration et 1 911 ha d’acquisition), ce qui correspond à l’équivalent de plus de 80 000 terrains de football.
 
-• Réduction des pollutions domestiques
+- Réduction des pollutions domestiques
 
 La protection de l’environnement passe aussi par la prévention des pollutions. Pour reconquérir le bon état des masses d’eau, les agences de l’eau concentrent leurs efforts, dans les 11es programmes d’interventions, sur une réduction significative des pressions domestiques et le traitement des eaux usées et pluviales. En ce sens, les collectivités sont incitées, par les aides que les agences leurs octroient, à favoriser les actions de lutte contre les pollutions domestiques et pluviales par la construction, réhabilitation et aménagement de stations de traitement des eaux usées, par la création de réseau de transfert pour transférer une pollution collectée vers un ouvrage de traitement ou encore par la réhabilitation des réseaux de collecte des eaux usées et mise en séparatif des réseaux eaux pluviales/eaux usées. A titre d’exemple, les agences ont aidé 195 stations de traitement des eaux usées sur l’année 2020, soit 454 sur 2019-2020. Par ailleurs, les agences financent aussi des projets permettant de limiter les rejets dans la nature. Ces travaux sont particulièrement nécessaires par temps de pluie, quand les eaux usées et pluviales chargées de polluants entrent dans les réseaux de collectes. Elles privilégient les techniques alternatives, dites vertes, et les travaux de désimperméabilisation ou renaturation des sols. En 2020, elles ont contribué à désimperméabiliser ou déraccorder du réseau public d’assainissement plus de 204 ha, soit l’équivalent de 286 terrains de football.
 
@@ -505,15 +506,15 @@ La protection de l’environnement passe aussi par la prévention des pollutions
 <!-- entete-page: Agences de l'eau -->
 <!-- pied-page: 27 -->
 
-• Soutien aux territoires les plus fragiles
+- Soutien aux territoires les plus fragiles
 
 Les agences de l’eau assurent une mission de solidarité avec les territoires ruraux dans le cadre de la solidarité urbain-rural. Les territoires ruraux sont confrontés à des difficultés spécifiques en terme de gestion de l’eau. Les coûts d’infrastructure en matière d’assainissement et d’eau potable y sont plus élevés du fait de l’étalement de l’habitat, et inversement, leurs ressources financières y sont généralement plus faibles. Dans ce contexte, les agences de l’eau octroient des aides spécifiques en faveur notamment de la production de l’eau potable et de la sécurisation de sa distribution ou encore du remplacement des canalisations en PVC, qui émettent du chlorure de vinyle monomère (classé cancérogène certain par le Centre international de recherche sur le cancer). En 2020, elles ont engagé près de 289 M€ sur le renouvellement des installations d’eau potable et d’assainissement auprès des collectivités situées en zones de revitalisation rurale – soit 525 M€ depuis le lancement des 11es programmes d’intervention (2019-2024). Cette solidarité entre les territoires urbains et ruraux s’illustre également par les contrats de progrès que les agences encouragent. Le contrat de progrès, mis en place à la suite des Assises de l’eau, est un outil de gestion et de protection des milieux aquatiques contractualisé entre les agences et « des collectivités de taille moyenne qui disposent d’une capacité d’autofinancement réelle, mais qui font face à un retard d’investissement trop lourd », qui vise à améliorer et maintenir l’état écologique des cours d’eau, par la mise en œuvre d’actions ciblées. En 2020, 1 457 contrats de progrès ont été signés par les agences de l’eau (3 174 depuis 2019).
 
-• Réduction des pollutions industrielles
+- Réduction des pollutions industrielles
 
 Les 11es programmes confirment l’engagement des agences de l’eau en matière de lutte contre les pollutions industrielles et artisanales. Elles concentrent leurs actions sur la réduction des effluents riches en macropolluants et micropolluants émis par les industriels et les artisans, y compris les activités portuaires et nautiques. Pour diminuer ces pressions industrielles, les agences orientent principalement leurs actions sur la fiabilisation d’ouvrages existants, la promotion d’aménagements internes, l’amélioration du traitement des effluents ou encore la prévention des risques de pollutions accidentelles. Elles sensibilisent l’ensemble des opérateurs économiques à ces types de pollutions et privilégient la mise en œuvre d’actions collectives, qui associent plusieurs entreprises d’un territoire ou d’un secteur d’activités. Par ailleurs, elles financent également les projets d’adaptation au changement climatique et, ainsi, accompagnent la réduction des pollutions à la source, les technologies propres ou encore la gestion des eaux pluviales. En 2020, les agences de l’eau ont engagé près de 80 M€ sur ces sujets, soit 150 M€ sur 2019-2020.
 
-• Réduction des pollutions agricoles
+- Réduction des pollutions agricoles
 
 Les agences de l’eau interviennent en matière de réduction des pollutions diffuses agricoles en finançant des projets portés par des collectivités ou des usagers du monde agricole. Elles financent d’une part, des mesures individuelles aux exploitants agricoles (mesures agro-environnementales et climatiques ou MAEC, aides à l’agriculture biologique, aides aux investissements, aides au conseil stratégique) – pour certaines qui rentrent dans le cadre du programme Ecophyto régional de 30 M€ qu’elles financent – et, d’autre part, des mesures collectives (aides à l’animation, aides aux filières). Certaines agences financent également des mesures de lutte contre le ruissellement et l’érosion des sols. Ces aides ont vocation à inciter les agriculteurs à adopter des pratiques agricoles plus respectueuses de l’environnement, réduire l’utilisation d’intrants et se diriger vers une agriculture plus pérenne. En 2020, les agences ont engagé 184 M€ en faveur des aides individuelles aux agriculteurs, soit près de 326 M€ depuis 2019. L’effort consenti par les agences pour accompagner la transition écologique du monde agricole est très conséquent et s’accentue avec les 11es programmes. Les agences concentrent leurs actions en la matière sur les zones à enjeux prioritaires telles que les aires d’alimentation de captage d’eau potable, les zones nouvellement classées vulnérables ou encore les zones à masses d’eau superficielles dégradées par l’impact des pratiques agricoles.
 
@@ -523,13 +524,13 @@ Les agences de l’eau interviennent en matière de réduction des pollutions di
 
 En 2020, 967 captages dits « prioritaires » identifiés dans le SDAGE ont reçu un financement des agences de l’eau pour la mise en œuvre d’un plan d’action, soit 27 de plus que prévu par la cible.
 
-• Gestion quantitative
+- Gestion quantitative
 
 Les sécheresses répétitives de ces dernières années ont eu des impacts sévères sur les milieux aquatiques mais a également entraîné des défaillances d’approvisionnement en eau potable. Au niveau national, de nombreux départements ont ponctuellement disposé d’une ressource insuffisante pour l’approvisionnement en eau potable et certains ont connu des ruptures de ressource en eau (tarissement, baisse importante des niveaux de nappes). Certains de ces départements ont même connu des ruptures de longue durée sur les ressources d’alimentation en eau potable allant de 28 à plus de 100 jours. Ces tensions ou ruptures ont également des incidences sur la dégradation de la qualité de l’eau distribuée et se répètent, voire s’accentuent, au fil des années. Pour remédier à ces difficultés, les agences de l’eau accompagnent les collectivités, les opérateurs économiques pour assurer des économies d’eau (conseils, diagnostic, investissement, changements de pratiques), une optimisation de la gestion et de l’efficience (réutilisation d’eau, recyclage, utilisation de réserves ou ouvrages existants, accords de déstockages) ou encore la création de retenues collectives multi-usages. Au-delà des actions qu’elles engagent avec les acteurs du territoire, les agences poursuivent également les chantiers d’interconnexions de réseau d’eau potable ou d’autre nature (lutte contre les fuites dans les réseaux d’alimentation en eau potable notamment) afin de garantir et sécuriser l’approvisionnement. A titre d’exemple, en 2020, les agences de l’eau ont permis d’économiser près de 26 millions de m3 d’eau au travers des projets qu’elles ont aidés et près de 68 millions de m3 depuis le lancement des 11es programmes d’intervention.
 
 Pour atteindre un équilibre entre les besoins et les ressources disponibles, l’ensemble des usagers (usagers domestiques, agriculture, industrie, navigation, énergie, pêches, usagers récréatifs) sont invités à se concerter, au sein de projets de territoires pour la gestion de l’eau (PTGE). En 2020, les agences de l’eau ont d’ores et déjà initié l’accompagnement de 87 projets de territoires sur les 105 envisagés sur les 11es programmes d’intervention (2019-2024). En conséquence, l’objectif des Assises de l’eau d’élaborer au moins 50 projets de territoires pour la gestion de l’eau (PTGE) d’ici 2022 est dépassé, et les 100 d’ici 2027 devrait également être atteint.
 
-• Protection des eaux littorales
+- Protection des eaux littorales
 
 Le littoral français est sujet à de nombreuses menaces telles que la pollution, l’artificialisation du littoral, les arrivées d’espèces exotiques envahissantes ou encore les effets du changement climatique. Les agences de l’eau accompagnent des porteurs de projets afin de réduire ces pressions, notamment en limitant le rejet de polluants à la source (par le changement des pratiques agricoles ou la mise en place d’une gestion intégrée des eaux pluviales par exemple) pour éviter qu’ils se déversent dans les eaux littorales. Les agences de l’eau financent également des actions de surveillance des eaux littorales au titre de la directive cadre de stratégie pour les milieux marins, contribuant à accroître la connaissance et favoriser les actions pertinentes de préservation à opérer.
 
@@ -775,13 +776,13 @@ Le volume annuel prélevé est de 7 554 Mm3 (7 498 Mm3 en 2019) avec une part im
 
 # Pilotage et mise en œuvre des politiques d’intervention
 
-• L’adaptation au changement climatique
+- L’adaptation au changement climatique
 
 L’agence s’est dotée d’un plan d’adaptation au changement climatique (PACC) qui a permis de cibler les enjeux du changement climatique sur l’eau et les milieux aquatiques dans le bassin Adour-Garonne et de préciser les mesures à mettre en œuvre pour y remédier. Pour répondre aux objectifs ambitieux qui sont fixés, elle a consacré en 2020, 61% de sa capacité d’intervention sur ce volet (contre 57% en 2019).
 
 Les actions qu’elle accompagne couvrent plusieurs domaines tels que la protection des zones humides, le développement des économies d’eau, la désimperméabilisation des sols ou encore la réutilisation des eaux usées traitées.
 
-• Qualité et richesse des milieux aquatiques
+- Qualité et richesse des milieux aquatiques
 
 L’agence a participé à la restauration morphologique de 662 km de cours d’eau en 2020 sur les 120 000 km de cours d’eau que comprend le bassin Adour-Garonne (pour un objectif de 1 000 km de cours d’eau restaurés). Elle a également contribué à l’entretien de 34 571 ha de zones humides, en a restauré 1427 ha et acquis 453 ha (soit au total 36 451ha, dépassant la cible de 32 000 ha). Ainsi, en cumul 2019-2020, 69 159 ha de zones humides ont bénéficié d’une aide de l’agence au titre de leur entretien, restauration et acquisition.
 
@@ -789,7 +790,7 @@ Par ailleurs, la continuité écologique est un des facteurs essentiels à l’a
 
 A ce titre, l’agence de l’eau a contribué à rendre 41 ouvrages en liste 2 franchissables en 2020, et a financé des études pour 74 ouvrages. Depuis le lancement du 11e programme en 2019, 107 ouvrages en liste 2 ont été rendus franchissables et 135 au total.
 
-• Réduction des pollutions domestiques
+- Réduction des pollutions domestiques
 
 L’agence de l’eau contribue financièrement à la réduction des pollutions domestiques et assimilées pour atteindre le bon état des masses d’eau. En 2020, elle a aidé 33 stations de traitement des eaux usées pour répondre aux objectifs environnementaux du SDAGE ou à des objectifs liés à des usages sensibles (baignades, conchyliculture, production d’eau potable), atteignant presque la cible fixée à 35. Ce chiffre pourrait être porté à 61 si on comptabilisait l’ensemble des systèmes d’assainissement (stations et réseaux).
 
@@ -801,19 +802,19 @@ Depuis le lancement du 11e programme en 2019, 49 stations de traitement d’eau 
 
 Par ailleurs, l’agence soutient les travaux qui visent à préserver les usages spécifiques de l’eau (eau potable, baignade, conchyliculture, pêche à pied), travaux qui ont un effet direct sur les pollutions en traitant et en limitant les rejets dans l’environnement. Dans ce cadre-là, l’agence privilégie les techniques alternatives (telles que les noues par exemples) et les travaux de désimperméabilisation ou renaturation des sols. En 2020, 7,3 ha de surfaces ont été désimperméabilisées ou déraccordées du réseau public d’assainissement (contre 3,9 ha en 2019).
 
-• Soutien aux territoires les plus fragiles
+- Soutien aux territoires les plus fragiles
 
 L’Agence de l’eau Adour-Garonne accompagne les territoires les plus fragiles dans la gestion de l’eau potable et de l’assainissement. A ce titre, elle a octroyé 86,56 M€ d’aides en 2020 à des collectivités situées dans des zones défavorisées pour la réalisation de travaux d’assainissement et d’eau potable, soit 29,3 M€ supplémentaires par rapport à 2019. Ainsi, depuis le lancement du 11e programme, 115,86 M€ ont été versé aux territoires ruraux qui font face à des difficultés d’investissement pour renouveler leurs installations d’eau potable et d’assainissement.
 
 Par ailleurs, la mesure 4 de la première séquence des Assises de l’eau prévoit la mise en place de contrats de progrès pour les collectivités de taille moyenne qui disposent d’une capacité d’autofinancement réelle, mais qui font face à un retard d’investissement. En 2020, 152 contrats ont été signés à ce titre, soit au total 257 depuis 2019.
 
-• Réduction des pollutions industrielles
+- Réduction des pollutions industrielles
 
 Sur le bassin Adour-Garonne, 41 masses d’eau sont identifiées en pression significative et 47 industriels (chimie, agroalimentaire) sont implantés sur ce territoire. L’agence oriente prioritairement ses actions sur la réduction des pollutions à la source par la promotion des aménagements internes, la fiabilisation des ouvrages existants et l’amélioration du traitement des effluents, la réduction des micropolluants, la prévention des risques de pollutions accidentelles ou encore la gestion des eaux pluviales (techniques alternatives, désimperméabilisation). Ces actions sont menées en synergie avec les nouvelles prescriptions réglementaires de la directive cadre sur l’eau (DCE) et émission industrielle (IED) et en cohérence avec la stratégie d’adaptation au changement climatique.
 
 A ce titre, elle a engagé 15 M€ en 2020 sur la lutte contre les pollutions issues des activités économiques et artisanales, soit 27 M€ sur la période 2019-2020.
 
-• Réduction des pollutions agricoles
+- Réduction des pollutions agricoles
 
 L’agriculture est une activité majeure sur le bassin Adour-Garonne avec 50% de la surface du bassin exploitée, soit 5 millions d’hectares avec 92 000 exploitations, de 60 hectares en moyenne.
 
@@ -831,7 +832,7 @@ En 2020, elle a engagé 19,3 M€ pour des aides individuelles aux agriculteurs 
 
 Par ailleurs, l’agence a apporté un financement pour la mise en œuvre d’un plan d’action sur 61 captages dits « prioritaire » identifiés dans le SDAGE, soit 1 supplémentaire par rapport à la cible annuelle.
 
-• Gestion quantitative
+- Gestion quantitative
 
 Sur le bassin Adour-Garonne, les prélèvements en eau sont supérieurs à la ressource disponible à l’étiage. Le déficit est actuellement de l’ordre de 220 millions de m3 et devrait atteindre 1 à 1,2 milliard en 2050.  Les tensions sur l’eau impactent la qualité de la ressource (pollutions, température, baisse d’oxygène, etc.) tout comme la biodiversité et les milieux (reproduction, habitats). Elles engendrent des conséquences socio-économiques sur différents usages de l’eau (irrigation, élevage, industrie, tourisme, activités aquacoles et halieutiques), sur la santé (eau potable). Les conflits d’usages risquent donc de se renforcer avec les effets du changement climatique.
 
@@ -1091,7 +1092,7 @@ Le volume annuel prélevé est de 769 Mm3 (812 Mm3 en 2019), les principaux usag
 
 # Pilotage et mise en œuvre des politiques d’intervention
 
-• L’adaptation au changement climatique
+- L’adaptation au changement climatique
 
 L’agence a consacré 34,8% de ses aides en 2020 pour lutter contre les conséquences du changement climatique, dépassant l’objectif initial de 28%.
 
@@ -1099,7 +1100,7 @@ Au-delà des aides accordées pour la protection de la ressource et des milieux 
 
 L’agence s’investit également au niveau national en poursuivant sa participation aux travaux du groupe technique piloté par le ministère de la transition écologique et solidaire. Elle suit également le Plan national d’adaptation au changement climatique ainsi que le projet Reexplore 2070 qui a pour objectifs de mettre à jour les prévisions climatiques à la lumière des derniers retours du GIECC et de mieux répondre aux attentes des utilisateurs via de nouveaux indicateurs.
 
-• Qualité et richesse des milieux aquatiques
+- Qualité et richesse des milieux aquatiques
 
 En 2020, l’agence a contribué à la restauration de plus de 74 km de cours d’eau, sur les 8 000 km de cours d’eau du bassin, en agissant sur la mise en défense des berges, en réalisant des aménagements favorables aux habitats piscicoles ou encore en luttant contre les espèces invasives. Elle a largement dépassé sa prévision initiale de 10 km de cours d’eau restaurés. Par ailleurs, elle a également agi sur la restauration de la continuité écologique en rendant franchissable 46 ouvrages au total, dont 35 ouvrages placés en liste 2 (sur les 20 envisagés initialement).
 
@@ -1113,25 +1114,25 @@ Elle assure la maîtrise d’ouvrage directe de certains projets de restauration
 
 L’agence intervient aussi pour la préservation des milieux naturels humides avec pour objectif de préserver la biodiversité et de maintenir sur ces territoires, des activités d’agriculture et d’élevage respectueuses de l’environnement. Ainsi, elle a participé financièrement à la réalisation d’études, de travaux de rétablissement des fonctions des zones humides, de travaux d’aménagement en vue de l’accueil et de la sensibilisation du public ou encore pour l’acquisition de sites.  Au total, 11 498 ha de zones humides ont bénéficié en 2020 d’une aide en vue de leur entretien, de leur restauration ou de leur acquisition pour un objectif initial de 4 550 ha.
 
-• Réduction des pollutions domestiques
+- Réduction des pollutions domestiques
 
 L’agence contribue aux actions des collectivités territoriales et des industriels, notamment en les soutenant techniquement et financièrement dans la création et l’amélioration de branchements sur le réseau d’assainissement, de stations d’épuration, des équipements le traitement et le stockage des boues ou encore dans le déraccordement de surfaces imperméabilisées. En 2020, près de 96 ha ont été désimperméabilisés ou déraccordés du réseau public d’assainissement, dont 33,2 ha au titre des collectivités et 62,3 ha au titre des industriels.
 
 L’agence tente également de sensibiliser les acteurs des territoires à la gestion intégrée des eaux pluviales. En 2020, elle a contribué avec ses différents partenaires à la tenue de trois manifestations sur cette thématiques : une matinée de sensibilisation et d’information coorganisée le 5 mars 2020 avec la direction aménagement de la Région Hauts-de-France ; une conférence sur la gestion intégrée des eaux pluviales à Lambres-lez-Douai mise en œuvre le 13 octobre 2020 par l’association Nord Nature Chico Mendes ; et une conférence sur le thème « les eaux pluviales : un véritable atout pour le cadre de vie », qui s’est déroulée le 24 novembre 2020 en visioconférence.
 
-• Soutien aux territoires les plus fragiles
+- Soutien aux territoires les plus fragiles
 
 L’agence accompagne les territoires les plus fragiles en octroyant des aides complémentaires dans le domaine de l’eau et de l’assainissement aux communes situées en zones de revitalisation rurale. Sur le bassin Artois-Picardie, 1 146 communes sont éligibles à ces aides. L’agence a engagé près de 40 M€ pour le renouvellement des installations d’eau potable et d’assainissement auprès de ces collectivités et signé 80 contrats de progrès, à destination des collectivités de taille moyenne en 2020.
 
 A titre d’exemple, la Communauté de communes de Terre-de-Picardie a bénéficié d’une aide de l’agence pour la réhabilitation de son réseau d’assainissement. La commune de Rosières-en-Santerre, classée en zone de revitalisation rurale, a bénéficié, en plus de 0,448 M€ de participations financières par l’agence, d’une subvention complémentaire de 15% du montant finançables des travaux, soit dans ce cas 0,134 M€.
 
-• Réduction des pollutions industrielles
+- Réduction des pollutions industrielles
 
 L’agence accompagne techniquement et financièrement les acteurs économiques qui souhaitent réduire leurs rejets de substances dangereuses au-delà des exigences réglementaires. Ainsi, en 2020, elle a engagé près de 20 M€ essentiellement sur des opérations de mise en place de prétraitement des effluents, de gestion des eaux pluviales, d’amélioration des traitements biologiques et d’économies d’eau.
 
 A titre d’exemple, une brasserie située dans les Flandres a bénéficié d’une aide de l’agence à hauteur de 1,485 M€ pour l’amélioration de son dispositif d’assainissement. Une fois mise en service, cette nouvelle installation de traitement biologique permettra de réduire les rejets de polluants classiques (matières en suspension, matières oxydables, azote et phosphore).
 
-• Réduction des pollutions agricoles
+- Réduction des pollutions agricoles
 
 L’agence a engagé 2,3 M€ pour des aides individuelles octroyées aux agriculteurs pour la mise en place d’agriculture biologique, de paiements pour services environnementaux et de mesures agro-environnementales et climatiques en 2020. La cible de 4 M€ n’a pas été atteinte du fait d’un retard pris dans l’engagement des paiements pour services environnementaux. 2,6 M€ ont été engagés en plus en faveur d’aides collectives à l’agriculture biologique.
 
@@ -1143,7 +1144,7 @@ L’accompagnement de la création d’une filière de sucre bio permet d’illu
 
 Par ailleurs, l’agence veille également à la protection des captages d’eau potable en sécurisant les périmètres de protection rapprochée ou en boisant des parcelles sur lesquels la vulnérabilité de la ressource en eau est la plus forte. L’agence a apporté un financement à 60 captages en 2020 (atteignant la cible de 60 fixée initialement), identifiés comme prioritaires dans le SDAGE.
 
-• Gestion quantitative
+- Gestion quantitative
 
 Le bassin Artois-Picardie connait désormais ponctuellement des tensions en matière de disponibilité de la ressource en eau, ce qui a nécessité la mise en place d’arrêtés sècheresses ces dernières années afin de limiter les consommations. Dans ce contexte, l’agence promeut une gestion quantitative durable et économe en finançant l’installation de bassin de réemploi d’eaux pluviales ou de remplacement de canalisation vétustes. En 2020, 0,76 million de m3 d’eau a été économisé ou substitué au travers de projets qu’elle a aidés, soit près de 2,5 millions de m3 d’eau économisés depuis le lancement du 11e programme d’intervention (2019-2024).
 
@@ -1441,7 +1442,7 @@ Le volume annuel prélevé est de 3 211 Mm3 (3 612 Mm3 en 2019), les principaux 
 
 # Pilotage et mise en œuvre des politiques d’intervention
 
-• L’adaptation au changement climatique
+- L’adaptation au changement climatique
 
 Le comité de bassin Loire-Bretagne a adopté un plan d’adaptation au changement climatique et l’agence poursuit les objectifs qui y figurent. En 2020, 42,7% des aides financières de l’Agence de l’eau Loire-Bretagne ont été consacrées à l’adaptation au changement climatique. Cela passe par la gestion durable des eaux de pluie, la préservation des milieux aquatiques, l’entretien des cours d’eau, la végétalisation en milieu urbain, le soutien à l’agriculture biologique ou encore la préservation de zones humides. L’objectif est de rendre plus résilient le bassin aux effets du changement climatique, et plus largement l’ensemble du territoire.
 
@@ -1455,7 +1456,7 @@ L’Agence de l’eau Loire-Bretagne favorise les solutions fondées sur la natu
 
 L’agence de l’eau a également lancé en 2020 un appel à projet sur le thème des « économies d’eau consommée pour s’adapter au changement climatique ».
 
-• Qualité et richesse des milieux aquatiques
+- Qualité et richesse des milieux aquatiques
 
 L’agence recentre ses aides sur les masses d’eau dégradées et propose des aides incitatives pour la restauration morphologique des cours d’eau afin d’atteindre le bon état des eaux.
 
@@ -1467,7 +1468,7 @@ Par ailleurs, pour contribuer au rétablissement de la continuité écologique d
 
 Dans le cadre de son plan de reprise, l’agence a également lancé un appel à projets « continuité écologique ». Des entreprises, des particuliers et des collectivités volontaires ont ainsi été aidé pour restaurer la libre circulation des sédiments et des espèces aquatiques.
 
-• Réduction des pollutions domestiques
+- Réduction des pollutions domestiques
 
 Pour réduire les pollutions domestiques, l’agence de l’eau oriente ses aides financières, en matière d’amélioration de la qualité de l’eau, là où les bénéfices sont importants et pour préserver les usages sensibles à cette pollution (baignade, pêche à pied, conchyliculture).
 
@@ -1477,7 +1478,7 @@ Par ailleurs, elle a accompagné 112 systèmes d’assainissement en 2020, dont 
 
 À titre d’illustration, en septembre 2020, après 18 mois de travaux, une nouvelle station d’épuration intercommunale a été inaugurée à Lailly-en-Val. L’agence de l’eau a financé à hauteur de 60% les travaux de reconstruction de la station avec une subvention de 1,5 M€.
 
-• Soutien aux territoires les plus fragiles
+- Soutien aux territoires les plus fragiles
 
 La solidarité urbain-rural est au cœur du 11e programme de l’agence de l’eau. Les collectivités situées en zone de revitalisation rurale bénéficient de davantage d’aides pour mettre à niveau leurs équipements d’eau potable et d’épuration des eaux usées.
 
@@ -1491,7 +1492,7 @@ En juillet 2020, l’agence de l’eau a lancé un appel à projets réservé au
 
 Elle a également lancé un appel à projets « Réduire les rejets des réseaux d’assainissement » qui permet d’aider 32 opérations en zones de revitalisation rurale à hauteur de 7,8 M€ pour améliorer les systèmes d’assainissement des collectivités.
 
-• Réduction des pollutions industrielles
+- Réduction des pollutions industrielles
 
 L’agence propose des solutions de financement aux entreprises pour réduire, par un traitement ou par une technologie propre, les pollutions dues aux micropolluants.
 
@@ -1501,7 +1502,7 @@ Au total, en 2020, 55 études et 45 projets d’investissement visant la réduct
 
 À titre d’illustration, l’agence de l’eau a soutenu, techniquement et financièrement, le site Aalberts dans la suppression de ses rejets en micropolluants via la mise en place du « rejet zéro ». Afin de réduire ses rejets en matières organiques, ce site de Saint-Denis-de-l ’Hôtel (Loiret), spécialisé dans la fabrication de raccords de cuivre, a fait le choix de remplacer son système de traitement physico-chimique des eaux usées par un évapoconcentrateur permettant à la fois de recycler l’intégralité des eaux usées traitées sur le process et de supprimer les rejets en Loire.
 
-• Réduction des pollutions agricoles
+- Réduction des pollutions agricoles
 
 L’agence contribue à la réduction de la pression de l’activité agricole sur le milieu en dynamisant l’évolution vers des pratiques agricoles plus respectueuse de l’environnement telles que l’agriculture biologique, les paiements pour services environnementaux, ou encore les mesures agro-environnementales et climatiques. En 2020, elle a octroyé près de 20 M€ d’aides individuelles aux agriculteurs pour la mise en place de ces pratiques.
 
@@ -1511,7 +1512,7 @@ La dynamique de conversion à l’agriculture biologique dans les Deux-Sèvres e
 
 Par ailleurs, l’agence a engagé en 2020 des aides sur 166 captages dit « prioritaires » identifiés dans SDAGE comme dégradés par les pollutions diffuses (notamment nitrates et pesticides) par la mise en œuvre d’un plan d’action (165 comme objectif initial). Ainsi, 79% des 210 captages prioritaires (objectif 2024) ont fait l’objet d’une aide depuis le lancement du 11e programme.
 
-• Gestion quantitative
+- Gestion quantitative
 
 La gestion quantitative de la ressource en eau est un enjeu de plus en plus prégnant dans le bassin Loire-Bretagne comme le révèle l’état des lieux 2019 en la matière. Au regard de la quantité d’eau disponible, les prélèvements sont trop importants, en particulier dans les zones de répartition des eaux. Plus de la moitié des cours d’eau du bassin Loire-Bretagne sont en déficit hydrique.
 
@@ -1525,7 +1526,7 @@ Par ailleurs, l’agence de l’eau incite les collectivités et les activités 
 
 Au total, tous usages confondus, au travers des projets aidés par l’agence, 3,1 millions de m3 d’eau ont pu être économisés et/ou substitués, en précisant que l’objectif à l’horizon 2024 est de 5 millions de m3 économisés et substitués.
 
-• Protection des eaux littorales
+- Protection des eaux littorales
 
 Le littoral fait l’objet d’une attention particulière sur le bassin Loire-Bretagne. Six grands enjeux ont structuré la mise en œuvre de cette politique en 2020 : restaurer la qualité microbiologique des eaux estuariennes et côtières, lutter contre l’eutrophisation des eaux littorales et marines, lutter contre la pollution des eaux et des sédiments dans les ports, restaurer la morphologie des espaces côtiers, gérer l’équilibre de la ressource en eau, améliorer la connaissance et la communication sur ces enjeux.
 
@@ -1773,7 +1774,7 @@ Le volume annuel prélevé est de 4 467 Mm3 (4 624 Mm3 en 2019), avec une part i
 
 # Pilotage et mise en œuvre des politiques d’intervention
 
-• L’adaptation au changement climatique
+- L’adaptation au changement climatique
 
 L’agence a consacré 62% de ses aides en 2020 (contre 47% en 2019) à l’atteinte des objectifs ambitieux de son plan d’adaptation au changement climatique. Ces aides ciblent principalement des solutions fondées sur la nature dont l’objectif est de protéger, restaurer et gérer de manière durable les écosystèmes aquatiques de façon à favoriser leur capacité de résilience ainsi que des actions pour faire face à la raréfaction des ressources en eau en qualité et quantité, à l’assèchement des sols et pour prévenir les événements extrêmes.
 
@@ -1787,7 +1788,7 @@ Cette dynamique est également portée à travers les contrats de territoire « 
 <!-- entete-page: Agences de l'eau -->
 <!-- pied-page: 92 -->
 
-• Qualité et richesse des milieux aquatiques
+- Qualité et richesse des milieux aquatiques
 
 Dans le domaine de préservation de la biodiversité et de la restauration de la fonctionnalité des écosystèmes, le bilan 2020 reste mitigé avec des résultats, bien que supérieurs à 2019, en deçà des objectifs. L’explication se trouve notamment dans la crise sanitaire qui a contribué à ralentir la réalisation effective des travaux.
 
@@ -1799,7 +1800,7 @@ Par ailleurs, en 2020, 597 ha de zones humides ont d’ores et déjà bénéfici
 
 Toutefois, la gouvernance régionale, représentée par le collectif constitué de la Région Grand-Est, de la DREAL, de l’OFB et des agences de l’eau Rhin-Meuse, Rhône-Méditerranée Corse et Seine-Normandie, propose une stratégie d’ensemble de préservation de la biodiversité qui porte ses fruits et permet d’optimiser les financements. Le dispositif d’appel à manifestation « Trames Verte et Bleue » déployé depuis 2017 en est un parfait exemple. Les projets soutenus sont cohérents et présentent des résultats et effets positifs au regard des enjeux stratégiques : 75% intègrent une composante concrète de restauration des continuités écologiques, 62% ciblent les milieux ouverts et 40% les milieux aquatiques et humides. Au total, 96 projets ont été soutenus de 2017 à 2020 pour un montant total d’aides de 13,5 M€ dont 43% subventionnés par l’Agence de l’eau Rhin-Meuse.
 
-• Réduction des pollutions domestiques
+- Réduction des pollutions domestiques
 
 Le plan triennal d’assainissement voté en 2018 et qui s’est achevé en 2020 aura mobilisé 88 M€ sur 3 ans et bénéficié à 112 maîtres d’ouvrages. Ce programme aura permis de flécher les projets prioritaires pour l’atteinte du bon état des eaux. La priorisation de l’assainissement se poursuit dans le cadre des plans d’actions opérationnels territorialisés (PAOT) partagés avec les services de l’État.
 
@@ -1809,13 +1810,13 @@ De plus, près de 18 ha ont été désimperméabilisées ou déraccordées du r�
 
 Il est important de noter que les interventions liées à l’aménagement urbain ont poursuivi leur croissance et leur diversification, avec en particulier des projets portés par de nouveaux maîtres d’ouvrages (35 projets sur 37 en 2020), notamment par des acteurs économiques (aménageurs privés, bailleurs sociaux, industriels ou artisans).
 
-• Soutien aux territoires les plus fragiles
+- Soutien aux territoires les plus fragiles
 
 En 2020, dans le cadre de la politique de solidarité urbain/rural, près de 17 M€ ont été engagés par l’Agence de l’eau Rhin-Meuse pour le renouvellement des installations d’eau potable et d’assainissement dans des collectivités situées au sein des zones de revitalisation rurale ou d’un zone équivalente. Celles-ci bénéficient de taux d’aides majorés et un élargissement de l’accès à certains financements. De plus, 122 contrats de progrès ont été aidés par l’agence de l’eau auprès de collectivités de taille moyenne faisant l’objet d’un retard d’investissement.
 
 L’année 2020 aura vu également les premières signatures de contrats « Eau et climat » sur des territoires ruraux. Cette contractualisation facilite un travail concerté sur des sujets pour la plupart nouveaux : économies d’eau, sécurisation de l’approvisionnement en eau potable, biodiversité, lien durable entre protection de l’eau et pratiques agricoles respectueuses de l’environnement.
 
-• Réduction des pollutions industrielles
+- Réduction des pollutions industrielles
 
 En 2020, 5,6 M€ d’aides ont été attribués à la lutte contre les pollutions issues des activités économiques et artisanales. Au total, 64 dossiers ont été aidés, dont 49 pour la réduction et l’élimination de substances toxiques.
 
@@ -1829,13 +1830,13 @@ Par ailleurs, l’agence de l’eau propose une version « industrielle » de so
 
 En complément, et à titre d’illustration, l’agence de l’eau a accompagné financièrement, en 2020, l’Institut de recherche technologique matériaux métallurgie et procédés (IRTM2P) à hauteur de 271 000 € (soit 40% du montant des travaux) pour son projet ESTRAIME. Il exploite à Duppigheim (67) une installation pilote industrielle pour ses activités de traitement de surface. Son projet vise à développer et à optimiser un procédé permettant de recycler les éléments métalliques présents dans les eaux usées. Les solutions ainsi épurées verront leur durée de vie fortement augmenter et les rejets dépourvus d’éléments indésirables. Il représente une démarche de transition écologique exemplaire par la régénération des bains, la récupération et la valorisation des métaux extraits et l’écoconception de la technologie.
 
-• Réduction des pollutions agricoles
+- Réduction des pollutions agricoles
 
 En matière de réduction des pollutions diffuses d’origine agricole, l’action de l’Agence de l’eau Rhin-Meuse s’est concentrée sur la protection des captages d’eau potable identifiés comme prioritaires. A fin 2020, l’agence de l’eau a accompagné la mise en place de plan d’actions sur 128 captages sur les 135 ciblés à fin 2024.
 
 Cet accompagnement se traduit par une offre de services qui s’est diversifiée avec pour objectif d’impliquer tous les acteurs, collectivités et agriculteurs. Ces derniers ont bénéficié en 2020 de 9,5 M€ d’aides individuelles pour pratiques agricoles les plus vertueuses d’un point de vue environnemental : conversion à l’agriculture biologique, mesures agro-environnementales et climatiques et paiements pour services environnementaux.
 
-• Gestion quantitative
+- Gestion quantitative
 
 L’enjeu « économiser et mieux partager les ressources en eau » reste un enjeu majeur du plan d’adaptation et d’atténuation au changement climatique du bassin Rhin-Meuse qui a notamment pour objectif de réduire de 20% les prélèvements en eau en 2030.
 
@@ -2131,7 +2132,7 @@ Le volume annuel prélevé en 2020 est de 17 015 Mm3 (16 999 Mm3 en 2019), avec 
 
 # Pilotage et mise en œuvre des politiques d’intervention
 
-• L’adaptation au changement climatique
+- L’adaptation au changement climatique
 
 En 2020, 57,3% des aides accordées par l’agence de l’eau contribuent directement à des mesures d’adaptation au changement climatique telles que l’organisation le partage de la ressource, le déploiement des économies d’eau pour réduire la dépendance à une ressource en tension, la limitation des pratiques et aménagements qui favorisent l’assèchement des sols, la désimperméabilisation des sols, ou encore la restauration des zones humides.
 
@@ -2143,7 +2144,7 @@ L’objectif de 40% fixé par le 11e programme est donc dépassé et cette part 
 
 Les collectivités se mobilisent également sur le bassin et engagent des réflexions pour préciser leurs actions pour lutter contre le changement climatique. Pour exemple, les départements du Gard et de l’Ardèche interrogent la stratégie à adopter pour la ressource en eau. Le schéma de cohérence territoriale de l’agglomération de Grenoble précise la sensibilité de son territoire pour les enjeux d’alimentation en eau potable et de fonctionnement des milieux aquatiques. La Région Bourgogne-Franche-Comté, avec le soutien des agences de l’eau Seine-Normandie, Loire-Bretagne et Rhône-Méditerranée-Corse, de l’ADEME, de la DREAL et de l’ARS, a lancé en 2020 une étude afin d’établir un état des lieux des connaissances sur les effets du changement climatique sur la qualité et la quantité de la ressource en eau du territoire. Cette étude servira dans les prochains mois à identifier avec ses partenaires les actions à mettre en œuvre pour mettre aux territoires de s’adapter.
 
-• Qualité et richesse des milieux aquatiques
+- Qualité et richesse des milieux aquatiques
 
 Fin 2020, le cumul des linéaires de cours d’eau restaurés sur le bassin Rhône-Méditerranée-Corse représente 43,5 km, légèrement en deçà de la cible de 50 km. Au total, en cumul 2019-2020, 139 km de linéaire ont été restaurés, soit près de la moitié des 300 km visés par le 11e programme 2019-2024.
 
@@ -2153,7 +2154,7 @@ La restauration de la continuité écologique des cours d’eau a également ét
 
 Par ailleurs, l’objectif ambitieux de 1800 ha de zones humides devant bénéficier d’une aide de l’agence au titre de leur entretien, restauration et acquisition a été atteint grâce à l’engagement de projets d’envergure, notamment dans les régions Occitanie et PACA. Le renouvellement des partenariats a été un levier important pour préserver et restaurer des zones humides, en particulier le nouvel accord-cadre avec le Conservatoire du littoral qui a fortement contribué à l’atteinte des objectifs (487 ha de zones humides actives).
 
-• Réduction des pollutions domestiques
+- Réduction des pollutions domestiques
 
 Dans la lutte contre les pollutions domestiques, l’enjeu pour les collectivités est de déconnecter les eaux pluviales et désimperméabiliser les sols pour laisser l’eau s’infiltrer là où elle tombe et désengorger les systèmes d’assainissement qui polluent les rivières par temps de pluie.
 
@@ -2167,7 +2168,7 @@ Au total, l’agence a versé 106,5 M€ d’aides aux investissements versées 
 <!-- entete-page: Agences de l'eau -->
 <!-- pied-page: 110 -->
 
-• Soutien aux territoires les plus fragiles
+- Soutien aux territoires les plus fragiles
 
 La solidarité entre les territoires est un principe majeur de la politique dans le domaine de l’eau potable et l’assainissement. En écho aux Assises de l’eau, dans le cadre de son 11e programme (2019-2024), l’agence a recentré ses aides consacrées à la solidarité entre territoires urbains et ruraux vers les collectivités rurales à faibles capacités budgétaires. Cela permet aux territoires ruraux à potentiel fiscal faible de bénéficier de davantage d’aides pour mettre à niveau leurs équipements d’eau potable et d’épuration des eaux usées. En 2020, le montant engagé par l’Agence Rhône-méditerranée-Corse pour les collectivités situées en zones de revitalisation rurale ou d’un zonage équivalent est de 58 M€ (contre 43,7 M€ en 2019).
 
@@ -2175,7 +2176,7 @@ A titre d’exemple, la Communauté de communes Ventoux-Sud, constituée de 11 c
 
 L’agence a par ailleurs aidé 95 contrats de progrès, en légère baisse par rapport à 2019 (140).
 
-• Réduction des pollutions industrielles
+- Réduction des pollutions industrielles
 
 La réduction des émissions de substances dangereuses reste une des priorités de l’agence de l’eau et correspond, en 2020, à 92% des opérations financées auprès des industriels et près des deux-tiers des montants d’aides attribués.
 
@@ -2185,7 +2186,7 @@ Au total, elle a engagé 8,3 M€ d’aides pour la lutte contre les pollutions 
 
 Les projets d’ampleurs qui ont été financé sont notamment ceux-ci : le projet de construction d’une nouvelle station d’épuration présenté par la SCAF Fruitière du Mont Rivel pour un montant d’aide de plus de 620 000 € ; la mise en place d’un dispositif d’évaporation au sein de la Société Nouvelle Revêtis qui permettra de supprimer les rejets de traitement de surface dans la Cuisance pour un montant d’aide d’environ 760 000 € ainsi que le projet de mise en place d’un traitement des eaux de carénage par La Ciotat Shipyards pour un montant d’aide de plus de 850 000 €. En 2020, un seul exploitant industriel, l’usine Virbac implantée à Carros, a présenté un dossier d’aide dans le cadre de l’anticipation des normes IED (issues de la directive relative aux émissions industrielles), pour la mise en place d’un pré-traitement de ses effluents.
 
-• Réduction des pollutions agricoles
+- Réduction des pollutions agricoles
 
 La lutte contre les pollutions diffuses agricole est une priorité de l’Agence de l’eau Rhône-Méditerranée-Corse. La dynamique pour réduire les pollutions par les pesticides s’est encore confirmée en 2020, avec un montant d’aides de 43,9 M€. Cette enveloppe est à la hausse du fait du démarrage de l’expérimentation des paiements pour services environnementaux (PSE) ou encore de l’accompagnement de filières à bas niveau d’intrants mais surtout de la forte demande d’aide en faveur de l’agriculture biologique (+3 M€ par rapport à 2019) et d’équipements agricoles permettant de réduire la pression pesticides (+1,3 M€ par rapport à 2019).
 
@@ -2199,7 +2200,7 @@ Par ailleurs, fin 2020, l’agence de l’eau a apporté un financement pour la 
 <!-- entete-page: Agences de l'eau -->
 <!-- pied-page: 111 -->
 
-• Gestion quantitative
+- Gestion quantitative
 
 En 2020, seuls 15,5 millions de m3 d’eau ont pu être économisés et substitués au travers de projets aidés par l’agence. Il s’agit du volume le plus faible depuis 8 ans, et bien en deçà de la cible annuelle fixé à 30 millions de m3.
 
@@ -2211,7 +2212,7 @@ Néanmoins, l’agence a mobilisé depuis plusieurs années les 72 territoires i
 
 Fin 2020, 58 PGRE sont adoptés et deux PGRE ont été validés et signés (PGRE du Buech et Issole-Caramy). Tous les secteurs cibles en Occitanie et en Bourgogne-Franche-Comté bénéficient désormais d’un PGRE adopté. La dynamique se poursuit sur les territoires et cinq nouveaux PGRE pourraient être adopté en 2021.
 
-• Protection des eaux littorales
+- Protection des eaux littorales
 
 Le 11e programme de l’agence identifie la préservation et la restauration de la qualité de la Méditerranée comme une des priorités, avec notamment des actions de lutte contre les pollutions domestiques et industrielles par temps de pluie, de diminution de la pression de mouillage sur les habitats sensibles dont l’herbier de Posidonie, de restauration de la fonction de nurserie dans les zones portuaires.
 
@@ -2467,7 +2468,7 @@ Le volume annuel prélevé est de 3 980 Mm3 (3 910 Mm3 en 2019). Les principaux 
 
 # Pilotage et mise en œuvre des politiques d’intervention
 
-• L’adaptation au changement climatique
+- L’adaptation au changement climatique
 
 Le programme de l’Agence de l’eau Seine-Normandie vise à renforcer la capacité des territoires à s’adapter aux conséquences du changement climatique telles que la baisse des débits, les sécheresses durables, les inondations ou encore l’augmentation du niveau de la température et de la mer.
 
@@ -2482,7 +2483,7 @@ Toutefois, les investissements dans les solutions fondées sur la nature se main
 
 Par ailleurs, l’agence a instauré dans son bassin les contrats « Eau et Climat 2019-2024 » qui fédèrent les acteurs de l’eau d’un territoire autour d’actions communes. Elle finance prioritairement les actions qui sont inscrites dans ces contrats. En 2020, 29 contrats ont d’ores et déjà été signés, portant à 43 le nombre de ces contrats sur le bassin : 3 sur le sous-bassin Vallées-de-Marne, 4 sur le sous-bassin Seine-Amont, 4 sur le sous-bassin Vallées-d’Oise, 3 sur celui de Seine-Aval et 15 en Seine Francilienne.
 
-• Qualité et richesse des milieux aquatiques
+- Qualité et richesse des milieux aquatiques
 
 L’agence de l’eau accompagne financièrement des actions visant à restaurer le bon fonctionnement des milieux aquatiques pour la préservation des espèces. Les travaux portent souvent sur d’importants tronçons et sont réalisés dans le cadre de programmes pluriannuels de restauration.
 
@@ -2494,7 +2495,7 @@ Cette même année, 111 barrages et seuils ont été rendus franchissables pour 
 
 En revanche, la superficie de zones humides ayant bénéficié d’une aide de l’agence en 2020 est de 4 651 ha, largement supérieur à la cible fixée (1600 ha).
 
-• Réduction des pollutions domestiques
+- Réduction des pollutions domestiques
 
 L’agence de l’eau contribue à la réduction des pollutions domestiques en orientant ses aides sur la gestion des eaux usées qui doivent faire l’objet d’un traitement d’épuration et la gestion des eaux pluviales.
 
@@ -2509,7 +2510,7 @@ Par ailleurs, afin de réduire les rejets de polluants par temps de pluie, 64 pr
 
 En complément, dans le cadre de la mise en œuvre d’une note technique ministérielle du 12 août 2016, l’agence a accompagné 16 dossiers de collectivités pour la recherche des micropolluants dans les eaux brutes et les eaux traitées de STEU, ainsi que les boues d’épuration. La restitution de travaux et les échanges avec l’Observatoire des polluants urbains (OPUR), ont permis d’orienter les recherches sur les émissions de polluants émergents, sur les biocides (revêtements urbains, tours aéroréfrigérantes), et sur le développement de méthodes de recherche innovantes.
 
-• Soutien aux territoires les plus fragiles
+- Soutien aux territoires les plus fragiles
 
 L’Agence de l’eau Seine-Normandie octroie des aides financières plus importantes aux communes situées en zones de revitalisation rurale dans le domaine de l’assainissement, des réseaux et de l’eau potable.
 
@@ -2519,7 +2520,7 @@ Par ailleurs, sur le bassin, 799 conventions d’aides valant contrats de progr�
 
 Il est donc à noter une dynamique assez faible des investissements en dehors des grandes agglomérations, cela probablement en lien au contexte sanitaire particulier de 2020 couplé au renouvellement des exécutifs municipaux plus long que d’ordinaire.
 
-• Réduction des pollutions industrielles
+- Réduction des pollutions industrielles
 
 Malgré le contexte de la crise sanitaire en 2020, l’agence a continué d’accompagner les acteurs économiques afin qu’ils concilient mieux le développement de leur activité et la préservation de l’environnement, notamment en permettant la réduction des rejets et fiabilisation et la dépollution des établissements industriels du bassin. L’agence a ainsi accordé 26 M€ d’aides (soit une augmentation de 23% par rapport à l’année 2019) à 356 entreprises pour la réalisation de 73 M€ de travaux.
 
@@ -2529,7 +2530,7 @@ En 2020, le nombre de projets industriels visant la réduction des émissions de
 
 À titre d’illustration, l’agence de l’eau a signé, en juillet 2020, un contrat de partenariat de 5 ans avec le Conseil national des professions de l’automobile (CNPA). Ce contrat prévoit l’accompagnement de 300 entreprises dans leur mise en conformité et des actions de sensibilisation auprès des professionnels et des centres de formation autour de trois axes prioritaires : la gestion des eaux de pluie, les économies d’eau et la réduction des rejets de substances dangereuses.
 
-• Réduction des pollutions agricoles
+- Réduction des pollutions agricoles
 
 L’Agence de l’eau Seine-Normandie accompagne les agriculteurs qui s’engagent dans des mesures agro-environnementales et climatiques (MAEC), ainsi que dans la mise en place de bandes enherbées le long des cours d’eau, la restauration des haies et du bocage ou encore convertissent leur exploitation à l’agriculture biologique. En 2020, les aides individuelles aux agriculteurs pour la mise en place de pratiques conformes au cahier des charges de l’agriculture biologique, de paiements pour services environnementaux (PSE) et de MAEC ont atteint 100 M€, dépassant l’objectif fixé de 60 M€.
 
@@ -2540,7 +2541,7 @@ L’Agence de l’eau Seine-Normandie accompagne les agriculteurs qui s’engage
 
 Par ailleurs, sur le bassin Seine-Normandie, 379 captages sont identifiés comme prioritaires dans le cadre du SDAGE 2016-2021 et doivent, à ce titre, faire l’objet de plans d’actions élaborés avec les collectivités pour préserver leur ressource en eau destinées à l’alimentation en eau potable. Fin 2020, 342 captages prioritaires ont été accompagnés par l’agence (au-delà des 339 ciblés initialement). Ainsi, 53% des captages prioritaires sont dotés d’un programme d’action sur le bassin.
 
-• Gestion quantitative
+- Gestion quantitative
 
 En 2020, les économies d’eau sur le bassin représentent un volume de 1,2 million de m3, dont 64% due aux engagements des entreprises (768 087 m3). Le 11e programme d’intervention permet de faire émerger des projets auprès des industriels avec la suppression de certaines conditions d’éligibilité. Malgré la crise sanitaire, les acteurs économiques ont continué à investir dans ce domaine.
 
@@ -2548,7 +2549,7 @@ Les investissements des collectivités principalement sur la lutte contre les fu
 
 Par ailleurs, l’instruction du gouvernement du 7 mai 2019 mobilise les acteurs d’un territoire pour trouver des solutions locales à travers la mise en place de projets de territoire pour la gestion de l’eau (PTGE). Le premier PTGE du bassin Seine-Normandie est mis en place sur les bassins versants du Puiseaux et du Vernisson (45).
 
-• Protection des eaux littorales
+- Protection des eaux littorales
 
 La lutte contre les pollutions chimiques et la réduction des apports en nutriments dans les eaux côtières s’appuient sur une politique globale des actions menées à l’échelle de l’ensemble du bassin. Cependant, au regard des activités (baignade, conchyliculture) qui s’exercent sur le littoral, zone particulièrement sensible aux pollutions, des actions spécifiques sont également engagées avec les collectivités.
 

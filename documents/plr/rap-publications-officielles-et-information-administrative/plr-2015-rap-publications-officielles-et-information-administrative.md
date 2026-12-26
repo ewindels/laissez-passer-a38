@@ -1779,7 +1779,11 @@ ACTION SOCIALE – HORS TITRE 2
 
 Au titre de l’action sociale, la DILA a subventionné les associations suivantes pour un total 345 148 € en AE et 356 448 € en CP :
 
-· la commission de gestion des œuvres sociales (CGOS) pour 324 408€ en AE et CP ; · l’association sportive des Journaux officiels (ASJO) pour 11 300 € en CP ; · l’association « culture et loisirs » des services du Premier ministre pour 2 375 € en AE et CP ; · l’association pour la promotion des activités sportives et socioculturelles interministérielle (APASSI) pour 4 500 € en AE et en CP ; · l’association Éducation Plein Air Finances (EPAF) pour 13 865 € en AE et en CP.
+- la commission de gestion des œuvres sociales (CGOS) pour 324 408€ en AE et CP ;
+- l’association sportive des Journaux officiels (ASJO) pour 11 300 € en CP ;
+- l’association « culture et loisirs » des services du Premier ministre pour 2 375 € en AE et CP ;
+- l’association pour la promotion des activités sportives et socioculturelles interministérielle (APASSI) pour 4 500 € en AE et en CP ;
+- l’association Éducation Plein Air Finances (EPAF) pour 13 865 € en AE et en CP.
 
 De plus, la participation de la DILA aux frais de restauration des agents des sites Mirabeau et du Quai Voltaire s’est élevée à 188 353 € en AE et 179 801 € en CP.
 

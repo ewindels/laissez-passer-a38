@@ -2111,7 +2111,7 @@ mission ........................................................................
 
 Les publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB figurent ci-dessous.
 
-➢ Cour des comptes, Note d’exécution budgétaire 2017 MIRES, disponible sur www.ccomptes.fr ➢ Cour des comptes, Rapport sur les droits d’inscription dans l’enseignement supérieur, novembre 2018, , disponible sur www.ccomptes.fr ➢ Cour des comptes, Référé sur les initiatives d’excellence et politique de regroupement universitaire, juin 2018, disponible sur www.ccomptes.fr ➢ Cour des comptes, Référé sur la mise en place des écoles supérieures du professorat et de l’éducation, juin 2018, disponible sur www.ccomptes.fr . ➢ Cour des comptes, Référé les instituts d’études politiques en
+- Cour des comptes, Note d’exécution budgétaire 2017 MIRES, disponible sur www.ccomptes.fr ➢ Cour des comptes, Rapport sur les droits d’inscription dans l’enseignement supérieur, novembre 2018, , disponible sur www.ccomptes.fr ➢ Cour des comptes, Référé sur les initiatives d’excellence et politique de regroupement universitaire, juin 2018, disponible sur www.ccomptes.fr ➢ Cour des comptes, Référé sur la mise en place des écoles supérieures du professorat et de l’éducation, juin 2018, disponible sur www.ccomptes.fr . ➢ Cour des comptes, Référé les instituts d’études politiques en
 
 <!-- tableau id=p114-t486 pages=114 -->
 | région, 13 mars 2017, disponible sur www.ccomptes.fr. |
@@ -2123,21 +2123,15 @@ Les publications récentes de la Cour des comptes en lien avec les politiques pu
 <!-- p. 115 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 115 -->
 
-➢ Cour des comptes, Référé sur l’insertion professionnelle des jeunes docteurs, mars 2016, disponible sur www.ccomptes.fr ➢ Cour des comptes, Rapport sur la valorisation de la recherche
+- Cour des comptes, Référé sur l’insertion professionnelle des jeunes docteurs, mars 2016, disponible sur www.ccomptes.fr ➢ Cour des comptes, Rapport sur la valorisation de la recherche civile du CEA, 2 décembre 2015, disponible sur www.ccomptes.fr
 
-civile du CEA, 2 décembre 2015, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport sur le programme d’investissements d’avenir, 30 septembre 2015, disponible sur www.ccomptes.fr
 
-➢  Cour des comptes, Rapport sur le programme d’investissements
-
-d’avenir, 30 septembre 2015, disponible sur www.ccomptes.fr
-
-➢ Cour des comptes, Rapport l’autonomie financière des universités
+- Cour des comptes, Rapport l’autonomie financière des universités
 
 : une réforme à poursuivre, 30 septembre 2015, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Rapport sur l'office national d’études et de
-
-recherches aérospatiales (ONERA), 7 septembre 2015 disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport sur l'office national d’études et de recherches aérospatiales (ONERA), 7 septembre 2015 disponible sur www.ccomptes.fr
 
 <!-- tableau id=p115-t414 pages=115 -->
 ➢ Cour des comptes, Référé l’allocation des moyens de l’État aux
@@ -2149,7 +2143,7 @@ recherches aérospatiales (ONERA), 7 septembre 2015 disponible sur www.ccomptes.
 | ➢ Cour des comptes, Rapport public Thématique, Sciences po : une forte ambition, une gestion défaillante, disponible sur www.ccomptes.fr |
 <!-- /tableau -->
 
-➢ Cour des comptes, Rapport public annuel 2015, Le réseau des œuvres universitaires et scolaires : une modernisation indispensable, disponible sur www.ccomptes.fr ➢ Cour des comptes, Rapport public annuel 2019, La politique des lanceurs spatiaux : d’importants défis à relever, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport public annuel 2015, Le réseau des œuvres universitaires et scolaires : une modernisation indispensable, disponible sur www.ccomptes.fr ➢ Cour des comptes, Rapport public annuel 2019, La politique des lanceurs spatiaux : d’importants défis à relever, disponible sur www.ccomptes.fr
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
@@ -2234,13 +2228,9 @@ En 2018, le périmètre et l’architecture des programmes 186 et 190 restent in
 
 S’agissant du programme 142, la loi de finances pour 2018 a acté le transfert de 1 168 175 €, en AE et en CP, dont :
 
-• 1 211 040 € de crédits T2 reçus du programme 150 pour la consolidation
+- 1 211 040 € de crédits T2 reçus du programme 150 pour la consolidation des emplois dans les établissements d’enseignement supérieur agricole au titre du schéma d'emploi 2017.
 
-des emplois dans les établissements d’enseignement supérieur agricole au titre du schéma d'emploi 2017.
-
-• 42 865 € de crédits HT2 vers le programme 149, destinés au financement
-
-de la prestation d’appui pour SDTPS dans la santé et la sécurité des travailleurs agricoles.
+- 42 865 € de crédits HT2 vers le programme 149, destinés au financement de la prestation d’appui pour SDTPS dans la santé et la sécurité des travailleurs agricoles.
 
 [^75]: 75 les COMUE « Lille Nord de France » et « Université de Lyon » et l'École nationale de céramique industrielle de Limoges qui fusionne avec l'École nationale supérieure d'ingénieurs de Limoges.
 
@@ -2269,9 +2259,7 @@ Le détail des mesures de périmètre et de transfert figure ci-après, avec not
 
 Le programme 150 est affecté par de nombreux mouvements en LFI 2018 :
 
-- une mesure de périmètre entrante de 80 postes de chefs de cliniques
-
-(+ 1,95 M €) ;
+- une mesure de périmètre entrante de 80 postes de chefs de cliniques (+ 1,95 M €) ;
 
 - des transferts sur le hors titre 2 (- 2 M € en AE/CP) ;
 
@@ -2448,9 +2436,7 @@ Les interventions de l’action 3 (titre 6) relèvent intégralement du Fonds de
 
 L’évolution des crédits de l’action 3 s’est traduite :
 
-- s’agissant des autorisations d’engagement,
-
-o par une diminution  des crédits du Fonds unique interministériel (passés de 80,5 M€ d’AE en 2017 à 50 M€ en 2018), pour la 6ème année de la phase 3 de la politique des pôles de compétitivité ; o par une baisse de 19,4 % de la dotation destinée au Fonds de compétitivité des entreprises (FCE) hors FUI, qui est passée de 30,2 M€ à 24,4 M€.
+- s’agissant des autorisations d’engagement, o par une diminution des crédits du Fonds unique interministériel (passés de 80,5 M€ d’AE en 2017 à 50 M€ en 2018), pour la 6ème année de la phase 3 de la politique des pôles de compétitivité ; o par une baisse de 19,4 % de la dotation destinée au Fonds de compétitivité des entreprises (FCE) hors FUI, qui est passée de 30,2 M€ à 24,4 M€.
 
 - s’agissant des crédits de paiements, o par une baisse de 10,7 % de la dotation destinée au Fonds unique interministériel, qui passe de 75 M€ à 67 M€ ; o par une baisse de 3,6 % de la dotation destinée au Fonds de compétitivité des entreprises (FCE) hors FUI, qui est passée de 49,2 M€ à 47,5 M€.
 
@@ -2893,20 +2879,14 @@ S’agissant du programme 192, quatre décrets de transferts entrants ont opér�
 
 ###### Programme 190
 
-• Report de 8 724 € en AE de 2017 à 2018 sur l’action 13 « Recherche
-
-partenariale dans le développement de l’aménagement durables ». Ces crédits sont des fonds de concours versés à titre de participation de la Commission européenne au financement du projet Era-net.
+- Report de 8 724 € en AE de 2017 à 2018 sur l’action 13 « Recherche partenariale dans le développement de l’aménagement durables ». Ces crédits sont des fonds de concours versés à titre de participation de la Commission européenne au financement du projet Era-net.
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
 
-• Abondement en 2018 de 125 166 € en AE et CP, par transfert de crédits,
+- Abondement en 2018 de 125 166 € en AE et CP, par transfert de crédits, issus du programme 148, pour la mise en application du décret n°2018-663 du 26 juillet 2018 portant transfert de crédits afin d’assurer le financement de l’apprentissage dans la fonction publique de l’État.
 
-issus du programme 148, pour la mise en application du décret n°2018-663 du 26 juillet 2018 portant transfert de crédits afin d’assurer le financement de l’apprentissage dans la fonction publique de l’État.
-
-• Enfin, la loi de finance rectificative n°2018-1104 du 10 décembre 2018
-
-a annulé les crédits à hauteur de 14 114 094 € en AE et 14 264 094 € en CP correspondant aux crédits mis en réserve hormis pour les fonds du CEA dédiés au démantèlement. En effet, la réserve de l’action 15 « charges nucléaires de long terme des installations du CEA » a été levée afin de permettre à l’établissement de mener à bien les opérations d’assainissement et de démantèlement suivant le plan à moyen et long terme établi pour la période de 2017-2027.
+- Enfin, la loi de finance rectificative n°2018-1104 du 10 décembre 2018 a annulé les crédits à hauteur de 14 114 094 € en AE et 14 264 094 € en CP correspondant aux crédits mis en réserve hormis pour les fonds du CEA dédiés au démantèlement. En effet, la réserve de l’action 15 « charges nucléaires de long terme des installations du CEA » a été levée afin de permettre à l’établissement de mener à bien les opérations d’assainissement et de démantèlement suivant le plan à moyen et long terme établi pour la période de 2017-2027.
 
 ###### Programme 186
 
@@ -2982,13 +2962,11 @@ Tableau n° 15 :  Ouvertures de crédits au titre des reports et fonds de concou
 
 #### Annexe n° 7 : Origine et utilisation de la « marge de gestion »
 
-• La « marge de gestion » est affectée aux opérateurs dès la pré-
-
-notification de la SCSP :
+- La « marge de gestion » est affectée aux opérateurs dès la pré- notification de la SCSP :
 
 Source : Extraits de la pré-notification d’emplois et de financement pour la construction du budget 2018 du CNRS, 27 octobre 2017
 
-• Un suivi des crédits est prévu en 2019 :
+- Un suivi des crédits est prévu en 2019 :
 
 Source : Extrait du courrier du directeur général de la recherche et de l’innovation du 20 décembre 2018 aux directeurs d’organismes de recherche.
 
@@ -3396,7 +3374,9 @@ Depuis la loi de finances précitée du 29 décembre 2015, le périmètre des so
 
 Par ailleurs, les sociétés éligibles doivent répondre, depuis le 1er janvier 2016, à l’une des trois conditions suivantes :
 
-• n’exercer son activité sur aucun marché ; • exercer son activité sur un marché depuis moins de 10 ans après la première vente commerciale ; • avoir besoin d’un investissement en faveur du financement des risques supérieur à 50 % de son chiffre d’affaires annuel moyen des cinq années précédentes.
+- n’exercer son activité sur aucun marché ;
+- exercer son activité sur un marché depuis moins de 10 ans après la première vente commerciale ;
+- avoir besoin d’un investissement en faveur du financement des risques supérieur à 50 % de son chiffre d’affaires annuel moyen des cinq années précédentes.
 
 Le coût de la mesure a nettement diminué après la réduction du taux à 18 % en 2012 (au lieu de 22 % au titre des revenus de l’année 2011 et 25 % précédemment) et dans la mesure où le plafonnement global des niches fiscales par foyer fiscal s’élève désormais à 10 000 €. Le nombre de bénéficiaires est en nette diminution (de 80 000 à moins de 28 000 sur la période 2009/2016). Le coût est estimé à 32 millions d’euros au titre de 2018.
 
@@ -3444,7 +3424,9 @@ Cette dotation a été reconduite dans les subventions initiales 2019.
 
 Concernant le financement des hausses de la valeur du point d’indice du 1er juillet 2016 et du 1er février 2017, le MESRI a chiffré leur impact à hauteur de 122,6 M€ en année pleine, dont :
 
-• 30,3 M€ au titre de l’impact sur 2016, financés sur dégel de la réserve de précaution en 2016 ; • 86,9 M€ au titre de 2017, avec une ressource LFI de 117,2 M€ couvrant les impacts sur 2016 et 2017, • 5,4 M€ au titre de 2018, inscrits en LFI 2018.
+- 30,3 M€ au titre de l’impact sur 2016, financés sur dégel de la réserve de précaution en 2016 ;
+- 86,9 M€ au titre de 2017, avec une ressource LFI de 117,2 M€ couvrant les impacts sur 2016 et 2017,
+- 5,4 M€ au titre de 2018, inscrits en LFI 2018.
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->

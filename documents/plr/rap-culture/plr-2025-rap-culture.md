@@ -1532,11 +1532,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 741 291 914 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7476,7 +7472,7 @@ Le programme 131 « Création » soutient la diversité et le renouvellement de 
 
 En 2025, plus de 800 festivals ont été soutenus sur tout le territoire national, avec un renforcement des moyens accordés aux festivals ruraux, qui représentent 34 % des festivals aidés. Dans le cadre de la mise en œuvre du plan Culture et ruralité, 600 000 € de moyens nouveaux ont ainsi été mobilisés pour permettre à 67 festivals de développer leur présence à l’année dans les territoires ruraux, de mettre en place des actions d’ingénierie et de conseil auprès des collectivités territoriales et de soutenir l’émergence et la professionnalisation des artistes locaux. Le déploiement d’un programme d’artothèques s’est également poursuivi en 2025, afin faciliter l’accessibilité de tous aux œuvres d’art contemporain dans les territoires ruraux, par leur circulation et leur mise à disposition, tout en affirmant un soutien fort à la création par des commandes et des acquisitions. 50 projets d’artothèques ont été retenus dans le cadre de l’appel à manifestation d’intérêt lancé en mars 2025, qui vont se déployer dans 43 départements et 15 régions.
 
-##### • Poursuite de la mise en œuvre de la stratégie nationale en faveur des métiers d’art (SNMA)
+- Poursuite de la mise en œuvre de la stratégie nationale en faveur des métiers d’art (SNMA)
 
 Le ministère de la Culture a poursuivi en 2025 la mise en œuvre de la Stratégie nationale en faveur des métiers d’art (SNMA) lancée en 2023, qui constitue la première politique publique transversale dédiée à la promotion et la valorisation des métiers d’art. La création, au 1er janvier 2025, de l’établissement public Manufactures nationales – Sèvres & Mobilier national constitue l’une des réalisations majeures de cette stratégie. Ce pôle public réunit désormais les manufactures, ateliers de création, ateliers de restauration, collections patrimoniales et deux musées nationaux. L’année 2025 a été consacrée notamment à la création d’un CFA des métiers d’art au sein de ce nouvel établissement pour former de futurs artisans d’art.
 
@@ -7485,7 +7481,7 @@ Le ministère de la Culture a poursuivi en 2025 la mise en œuvre de la Stratég
 
 La nouvelle aide à l’installation et à la modernisation des ateliers des artisans d’art (AIMA) instituée en 2024 a été reconduite en 2025 ; cette aide a permis de soutenir plus de 150 projets sur les deux éditions avec une priorité donnée aux très petites entreprises d’artisanat d’art dont les métiers sont rares et menacés.
 
-##### • Lancement d’un plan de soutien en faveur du cabaret
+##### Lancement d’un plan de soutien en faveur du cabaret
 
 Lancé en janvier 2025, le premier plan de soutien au cabaret s’est déployé en trois objectifs :
 
@@ -7499,7 +7495,7 @@ Lancé en janvier 2025, le premier plan de soutien au cabaret s’est déployé 
 
 - Le soutien aux opérateurs nationaux et établissements assimilés 363 M€ de crédits ont été versés aux 14 opérateurs nationaux de la création au titre de leur fonctionnement et pour assurer le financement de leurs projets d’investissements. Institutions structurantes pour le secteur du spectacle vivant et des arts visuels, ces établissements contribuent au rayonnement national et international de la création artistique.
 
-##### • La poursuite d’une politique d’investissements pour la création
+- La poursuite d’une politique d’investissements pour la création
 
 Le ministère a poursuivi les chantiers de travaux en cours, notamment s’agissant de la rénovation complète de la salle Jean Vilar au Théâtre national de Chaillot, visant à améliorer les conditions d’accueil des artistes, le confort des spectateurs et les performances énergétiques dans le respect patrimonial du Palais de Chaillot. Les travaux de relocalisation du Centre national des arts plastiques (Cnap) ont été poursuivis en 2025 et devrait s’achever en 2027 afin de regrouper, en un lieu unique, le siège de l’établissement ainsi que les réserves abritant les 100 000 œuvres de la collection nationale du Cnap.
 
@@ -8339,11 +8335,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 70 571 986 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -13889,11 +13881,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 56 223 853 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -18957,11 +18945,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 13 614 105 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

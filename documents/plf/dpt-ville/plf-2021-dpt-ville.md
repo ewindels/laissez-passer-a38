@@ -163,7 +163,7 @@ Elle fait partie des priorités d’action de l’État et du Gouvernement, avec
 
 La politique de la ville intervient de manière territorialisée et mobilise autour d’elle de nombreux acteurs publics et privés ainsi que la société civile. La loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine prévoit diverses dispositions permettant d’outiller ce cadre d’intervention :
 
-### • Une géographie prioritaire qui définit les périmètres d’intervention (1 514 quartiers prioritaires de la politique de la ville - QPV) basés sur un quadrillage fin des territoires.
+- Une géographie prioritaire qui définit les périmètres d’intervention (1 514 quartiers prioritaires de la politique de la ville - QPV) basés sur un quadrillage fin des territoires.
 
 - Une contractualisation : 435 contrats de ville, pour la plupart intercommunaux, signés en 2015 et prorogés jusqu’en 2022 par la loi de finances 2019. Bâti sur trois piliers (cohésion sociale ; cadre de vie et renouvellement urbain ; développement économique et emploi), le contrat de ville constitue le cadre unique de l’intervention des pouvoirs publics dans les QPV. Conclu entre l’État et ses établissements publics, l’intercommunalité, les communes, le département et la région, ainsi que les autres acteurs institutionnels (organismes de protection sociale, acteurs du logement, acteurs économiques,...), ils formalisent l’ensemble des engagements des signataires au bénéfice des habitants des quartiers.
 

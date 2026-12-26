@@ -515,9 +515,7 @@ ouest
 
 modeste
 
-- 35 ans
-
-sud ouest
+- 35 ans sud ouest
 
 70
 
@@ -592,11 +590,7 @@ sud est
 
 modeste
 
-- 35 ans
-
-sud ouest
-
-ménages avec enfants
+- 35 ans sud ouest ménages avec enfants
 
 80
 
@@ -636,11 +630,7 @@ nord
 
 120
 
-- 35 ans
-
-est
-
-modeste
+- 35 ans est modeste
 
 35 - 49 ans
 
@@ -719,9 +709,7 @@ ménages avec enfants
 
 120
 
-- 35 ans
-
-est
+- 35 ans est
 
 Indice 100
 

@@ -315,13 +315,9 @@ Au titre de l’année 2017, la mise en réserve initiale des crédits (506 M€
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-- un taux de 0,5 % a été appliqué aux crédits de titre 2 (dépenses de
+- un taux de 0,5 % a été appliqué aux crédits de titre 2 (dépenses de personnel) ;
 
-personnel) ;
-
-- un taux de 8 % a été appliqué aux crédits hors titre 2. Cependant,
-
-comme les années précédentes  le taux de mise en réserve de 0,5 % a été, à juste titre, appliqué aux dotations assimilables à des dépenses de personnel8qui représentent 52 % des crédits de hors titre 2.
+- un taux de 8 % a été appliqué aux crédits hors titre 2. Cependant, comme les années précédentes le taux de mise en réserve de 0,5 % a été, à juste titre, appliqué aux dotations assimilables à des dépenses de personnel8qui représentent 52 % des crédits de hors titre 2.
 
 La réserve de précaution initiale a été complétée, pour les crédits de hors titre 2, par un surgel de 107,84 M€ en AE et 121,7 M€ en CP M€. Le surgel complémentaire décidé en mai 2017 dans le cadre du plan de réduction des dépenses des ministères pèse à lui seul pour 85 M€ du total des surgels.
 
@@ -374,17 +370,11 @@ De manière plus marginale, des crédits devenus sans emploi ont également ét�
 
 Pour les seuls programmes relevant du ministère de l’éducation nationale, 467,3 M€ en AE et en CP ont été ouverts au titre des dépenses de personnel. La nécessité d’ajuster les crédits de masse salariale résulte de la combinaison de plusieurs facteurs :
 
-- une exécution 2016 supérieure au niveau prévisionnel qui a été retenu
+- une exécution 2016 supérieure au niveau prévisionnel qui a été retenu et utilisé comme socle de la préparation de la loi de finances 2017 (143 M€) ;
 
-et utilisé comme socle de la préparation de la loi de finances 2017 (143 M€) ;
+- le coût, en 2017, de la mesure de transformation de contrats aidés en emplois d’AESH (183 M€);
 
-- le coût, en 2017, de la mesure de transformation de contrats aidés en
-
-emplois d’AESH (183 M€);
-
-- diverses mesures engendrant des dépenses supplémentaires en 2017
-
-(94 M€), notamment :
+- diverses mesures engendrant des dépenses supplémentaires en 2017 (94 M€), notamment :
 
 - l’incidence de l’assujettissement au 1er janvier 2017 des fonctionnaires affectés dans les départements d’outre-mer (DOM) aux cotisations famille (60 M€) ;
 
@@ -392,13 +382,9 @@ emplois d’AESH (183 M€);
 
 - un coût moyen de l’emploi plus élevé que prévu, y compris dans sa composante GVT (+ 23 M€ soit un GVT de 284,5 M€ contre 261,7 prévu en LFI) ;
 
-- divers aléas de gestion, notamment sur les dépenses d’heures
+- divers aléas de gestion, notamment sur les dépenses d’heures supplémentaires ou sur la dépense de GIPA (31 M€) ;
 
-supplémentaires ou sur la dépense de GIPA (31 M€) ;
-
-- l’augmentation du coût des heures supplémentaires consécutive à la
-
-mise en œuvre du protocole « Parcours professionnels, carrières et rémunérations » (16 M€).
+- l’augmentation du coût des heures supplémentaires consécutive à la mise en œuvre du protocole « Parcours professionnels, carrières et rémunérations » (16 M€).
 
 La réalité des besoins identifiés par le ministère et l’impossibilité de les financer par redéploiement de crédits n’est pas discutable, comme l’atteste le niveau très élevé d’exécution des crédits de titre 2 observé lors des exercices antérieurs. En revanche, le caractère imprévisible de la dépense ne semble pas avéré.
 

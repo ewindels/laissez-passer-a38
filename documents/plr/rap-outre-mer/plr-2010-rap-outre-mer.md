@@ -1742,9 +1742,7 @@ a) Sept déversements du programme 216 « Conduite et pilotage des politiques de
 
 - des crédits de formation ;
 
-- des crédits immobiliers et fonctionnement de la direction de l’évaluation de la performance, des affaires financières et immobilières
-
-(DEPAFI) ;
+- des crédits immobiliers et fonctionnement de la direction de l’évaluation de la performance, des affaires financières et immobilières (DEPAFI) ;
 
 - et des crédits de contentieux.
 
@@ -2320,25 +2318,17 @@ Action n°09 (5,45%)
 
 La finalité de ce programme est d’améliorer les conditions de vie des populations ultra-marines en facilitant l'accès au logement, en participant à l’aménagement des territoires et en concrétisant le principe de continuité territoriale. L’amélioration des conditions de vie se traduit aussi par la définition d’un environnement sanitaire et social adapté et d’un environnement culturel valorisé. Ce programme s’inscrit dans la réalité géographique et économique des collectivités territoriales d’outre-mer, différente de celle des régions métropolitaines en raison notamment de leur isolement, de leur éloignement et de leur dimension réduite. Ces particularités territoriales, associées à une croissance démographique forte, génèrent un certain nombre de déséquilibres qu’il convient de réduire. Ainsi, par exemple, l’offre de logements demeure insuffisante au regard de besoins croissants. De même, l’éloignement représente un handicap structurel, qui peut restreindre l’accès aux services publics, aux échanges éducatifs, sportifs et culturels. Les mesures en faveur de la continuité territoriale répondent dans ce contexte à une attente forte des populations. Ce programme, dont le responsable est le délégué général à l’outre-mer, est géré au travers de 11 budgets opérationnels de programme (BOP) dont 1 BOP central et 10 BOP territoriaux. Le présent programme se décline en huit actions. Il est à noter que la huitième, « Action n°09 - Appui à l’accès aux financements bancaires », ne figure pas au PAP 2010. Sa création fait suite aux décisions du conseil interministériel de l’outre-mer (CIOM) qui s’est tenu le 6 novembre 2009.
 
-- Action n°01 « Logement » : cette action vise à accroître qualitativement et quantitativement l’offre de logements
+- Action n°01 « Logement » : cette action vise à accroître qualitativement et quantitativement l’offre de logements sociaux, à accompagner les politiques d’aménagement et de rénovation urbains, à résorber l’habitat insalubre et à améliorer la sécurité du parc social antillais à l’égard du risque sismique ;
 
-sociaux, à accompagner les politiques d’aménagement et de rénovation urbains, à résorber l’habitat insalubre et à améliorer la sécurité du parc social antillais à l’égard du risque sismique ;
+- Action n°02 « Aménagement du territoire » : cette action inclut les mesures relatives à l’animation et au suivi des contrats de projet et des conventions de développement avec les territoires ainsi que la participation de l’État au financement d’opérations d’infrastructures et d’aménagement ;
 
-- Action n°02 « Aménagement du territoire » : cette action inclut les mesures relatives à l’animation et au suivi des
-
-contrats de projet et des conventions de développement avec les territoires ainsi que la participation de l’État au financement d’opérations d’infrastructures et d’aménagement ;
-
-- Action n°03 « Continuité territoriale » : cette action regroupe des mesures relatives à la continuité territoriale
-
-avec la métropole, aux liaisons entre les collectivités d’une même zone géographique et aux dessertes internes à une même collectivité ;
+- Action n°03 « Continuité territoriale » : cette action regroupe des mesures relatives à la continuité territoriale avec la métropole, aux liaisons entre les collectivités d’une même zone géographique et aux dessertes internes à une même collectivité ;
 
 ### - Action n°04 « Sanitaire, social, culture, jeunesse et sports » : cette action regroupe des dispositifs de
 
 prévention et d’éducation en matière sanitaire et sociale, ainsi que d’aides aux personnes âgées et aux associations intervenant dans ces domaines. Le financement des services de santé dans les collectivités d’outre-mer concerne principalement l’agence de santé des îles Wallis-et-Futuna. En matière de protection sociale, l’action vise notamment à assurer un dispositif d’accès aux soins pour les plus démunis à Mayotte. Elle regroupe également les interventions en faveur de la jeunesse, de l’éducation, de la culture et du sport ;
 
-- Action n°06 « Collectivités territoriales » : cette action comporte diverses mesures d'accompagnement financier
-
-et de dotations au profit des collectivités territoriales d'outre-mer. Elle finance également des mesures de secours et d'indemnisation au profit des populations, des entreprises et des infrastructures victimes de catastrophes naturelles ;
+- Action n°06 « Collectivités territoriales » : cette action comporte diverses mesures d'accompagnement financier et de dotations au profit des collectivités territoriales d'outre-mer. Elle finance également des mesures de secours et d'indemnisation au profit des populations, des entreprises et des infrastructures victimes de catastrophes naturelles ;
 
 ### - Action n°07 « Insertion économique et coopération régionales » : cette action permet la mise en place de
 
@@ -2776,9 +2766,7 @@ Dans ce cadre, la soixantaine d’opérations mises en œuvre en 2009 a été po
 
 construction d’un établissement pour personnes âgées à Saint Barthélémy, construction d’un restaurant scolaire à Saint Martin et à La Réunion (4,06 M€ de CP), mise aux normes des écoles à Mayotte, construction d’un médipôle en Nouvelle-Calédonie (3,75 M€ de CP), restructuration du campus universitaire du camp Jacob en Guadeloupe (1,76 M€ CP) par exemple) ; nouvelle opération engagée en 2010, portant sur la réalisation d’une cuisine centrale (Communauté de communes Nord Grande Terre en Guadeloupe) pour 0,3 M€ en AE ; subvention exceptionnelle d’investissement accordée en 2010 à l’ARS de Wallis et Futuna pour 1,1 M€ en AE et CP ;
 
-- l’accélération du désenclavement des territoires ultra-marins (réalisation et réfection d’infrastructures routières
-
-(6,3 M€ de CP), réalisation de l’appontement du bac international en Guyane par exemple). A ce titre, l’opération nouvelle de la rue des Fontaines sur la ZAC Saint-Maurice à Saint-Laurent du Maroni en Guyane a fait l’objet d’engagements à hauteur de 2 M€ ;
+- l’accélération du désenclavement des territoires ultra-marins (réalisation et réfection d’infrastructures routières (6,3 M€ de CP), réalisation de l’appontement du bac international en Guyane par exemple). A ce titre, l’opération nouvelle de la rue des Fontaines sur la ZAC Saint-Maurice à Saint-Laurent du Maroni en Guyane a fait l’objet d’engagements à hauteur de 2 M€ ;
 
 - la promotion du développement durable et des énergies renouvelables : elle se poursuit au travers des opérations engagées en 2009 (pose de chauffe-eau solaire dans les crèches de Martinique, mise en place de centrales photovoltaïques en Martinique et en Polynésie, projets relatifs à l’énergie thermique et à la pression houlomotrice à La Réunion, isolation des logements dans les TAAF par exemple) ;
 
@@ -3619,9 +3607,7 @@ Elle s’élevait à 0,464 M€ en 2010 et concernait diverses actions, notammen
 
 - le festival international du cinéma de Guadeloupe (20 000 €) ;
 
-- le soutien à la demande d’inscription du site du marae Taputapuatea au Patrimoine mondial de l'Unesco
-
-(65 000 €) ;
+- le soutien à la demande d’inscription du site du marae Taputapuatea au Patrimoine mondial de l'Unesco (65 000 €) ;
 
 - les Trophées Mix-Art de la diversité culturelle à l'Ecole en Martinique (23 000 €). Année de l’outre-mer AE = CP : 0,5 M€
 

@@ -1614,13 +1614,13 @@ Deux lois de finances rectificatives sont venues modifier les crédits suivants 
 
 En matière de titre 2, la ressource du programme a évolué au regard des mouvements suivants :
 
-##### • Reports de crédits
+##### Reports de crédits
 
 Par arrêté du 1er février 2022 portant report de crédits, les ressources en gestion du programme 354 ont été ajustées à la hausse de 6 446 617 € hors CAS. Ces crédits ont été rattachés via le fonds de concours permettant le remboursement des rémunérations de certains agents du programme participant à la gestion du Fonds européen de développement régional (FEDER).
 
 Le montant reporté en 2022 correspond au report de droit acté en 2021, avec le rattachement effectué en cours d’exercice 2021 à hauteur de 1 511 213 €.
 
-##### • Décrets de transferts et décrets de virements
+##### Décrets de transferts et décrets de virements
 
 Les mouvements réglementaires en matière de dépenses de personnels font ressortir une évolution positive de la ressource du programme pour 15 M€ dont 11 M€ hors CAS.
 
@@ -2221,11 +2221,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 338 941 055 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3037,17 +3033,17 @@ DOC’VERIF : le développement de l’utilisation de cet outil de lutte contre
 
 L’ANTS contribue à la réalisation de l’objectif du programme 354 « Administration territoriale de l’État » visant à améliorer les conditions de délivrance de titres fiables et l’efficience des services de délivrance de titres. Elle s’attache, dans ce cadre, à suivre l’indicateur de performance du programme relatif aux délais de délivrance des titres dont elle est chargée. Conformément à la circulaire du Premier ministre du 23 juin 2015 relative au pilotage des opérateurs et organismes publics contrôlés par l’État, l’exercice de la tutelle sur l’ANTS s’exerce notamment dans le cadre :
 
-##### • du contrat d’objectifs et de performance (COP) : le COP 2021-2023
+- du contrat d’objectifs et de performance (COP) : le COP 2021-2023
 
-##### • du rapport annuel d’activité
+- du rapport annuel d’activité
 
-##### • de la lettre d’objectifs de la directrice.
+- de la lettre d’objectifs de la directrice.
 
-##### • du comité stratégique
+- du comité stratégique
 
-##### • du schéma pluriannuel de stratégie immobilière (SPSI)
+- du schéma pluriannuel de stratégie immobilière (SPSI)
 
-##### • de la qualité comptable
+- de la qualité comptable
 
 ##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
@@ -3936,11 +3932,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 15 455 068 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6284,11 +6276,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 790 526 100 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

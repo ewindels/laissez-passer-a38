@@ -130,9 +130,7 @@ Les indicateurs synthétisent les grands enjeux de la mission en termes de perfo
 
 - l’objectif de l’action 3 vise l’optimisation du coût d’exploitation de la flotte du groupement d’hélicoptères. Pour atteindre cet objectif, la DSC veille à optimiser le taux de disponibilité de cette flotte. C’est l’objet de l’indicateur 3.1 ;
 
-- l’objectif de l’action 4 vise à réduire le délai moyen de satisfaction des demandes d’intervention sur les
-
-engins explosifs. L’indicateur 4.2 permet de suivre l’évolution des délais d’intervention sur les colis piégés. Ces engins étant susceptibles de causer des dommages à des personnes ou des constructions ainsi que de fortes perturbations sur les transports, cet indicateur est particulièrement suivi. Une réflexion est actuellement en cours sur la définition de nouveaux indicateurs permettant de mieux appréhender la performance du service du déminage et la qualité du service rendu. S’agissant du programme « Coordination des moyens de secours », les objectifs des actions 1 « Préparation et gestion des crises » et 2 « Coordination des acteurs de la sécurité civile » sont représentés :
+- l’objectif de l’action 4 vise à réduire le délai moyen de satisfaction des demandes d’intervention sur les engins explosifs. L’indicateur 4.2 permet de suivre l’évolution des délais d’intervention sur les colis piégés. Ces engins étant susceptibles de causer des dommages à des personnes ou des constructions ainsi que de fortes perturbations sur les transports, cet indicateur est particulièrement suivi. Une réflexion est actuellement en cours sur la définition de nouveaux indicateurs permettant de mieux appréhender la performance du service du déminage et la qualité du service rendu. S’agissant du programme « Coordination des moyens de secours », les objectifs des actions 1 « Préparation et gestion des crises » et 2 « Coordination des acteurs de la sécurité civile » sont représentés :
 
 - l’objectif de l’action 1 vise l’optimisation des mesures de prévention et de lutte contre les feux de forêts.
 
@@ -536,9 +534,7 @@ Afin d'assurer principalement le secours à personne par hélicoptère, le group
 
 Cette action couvre toutes les activités de collecte, neutralisation et destruction de tous types d’engins explosifs (résiduels des dernières guerres, suspects ou improvisés). Ces interventions sont réalisées par le service du déminage. Ce service, qui compte 318 démineurs, a une compétence nationale (sauf pour Paris et la petite couronne, qui relèvent de la préfecture de police et les enceintes militaires). Il dispose d’un bureau central, de 25 centres, 1 antenne, 4 sites de déminage et d’un centre de formation. La neutralisation des engins explosifs comprend  trois grands types de missions :
 
-- la collecte et la neutralisation des engins de guerre laissés sur le territoire français au cours des derniers conflits
-
-(« désobusage » / « débombage ») ;
+- la collecte et la neutralisation des engins de guerre laissés sur le territoire français au cours des derniers conflits (« désobusage » / « débombage ») ;
 
 - l’intervention sur objets suspects (engins explosifs improvisés notamment) ;
 
@@ -914,9 +910,7 @@ Au total, le schéma d’emploi de la mission s’établit à -22 ETP. Parmi les
 
 - 258 contrats, dont 257 militaires et 1 personnel technique ;
 
-- 71 arrivées par voie de mutation, dont 9 personnels administratifs, 1 personnel technique, 10 fonctionnaires de
-
-police CEA, 4 hauts fonctionnaires des corps de conception et de direction et de commandement de la police nationale et 47 militaires ;
+- 71 arrivées par voie de mutation, dont 9 personnels administratifs, 1 personnel technique, 10 fonctionnaires de police CEA, 4 hauts fonctionnaires des corps de conception et de direction et de commandement de la police nationale et 47 militaires ;
 
 - 5 arrivées par voie de concours, dont 3 administratifs et 2 techniques. La date moyenne d’arrivée des personnels techniques est fixée au 1er août et celle des personnels relevant du corps des hauts fonctionnaires, corps de conception et de direction et corps de commandement et des personnels du corps d’encadrement et d’application de la police nationale au 1er septembre.
 
@@ -1167,9 +1161,7 @@ Le fonctionnement courant, l'achat de véhicules, l'habillement et le matériel 
 
 - 38% pour l’action 1 relative à la participation de l'État à la lutte contre les feux de forêts (2,99 M€) ;
 
-- 62% pour l’action 2 relative aux interventions spécialisées sur les autres catastrophes naturelles et technologiques
-
-(4,87 M€).
+- 62% pour l’action 2 relative aux interventions spécialisées sur les autres catastrophes naturelles et technologiques (4,87 M€).
 
 ### Fonctionnement courant (6,37 M€ en AE = CP, dont 2,42 M€ sur l’action 1 et 3,95 M€ sur l’action 2)
 
@@ -2345,13 +2337,9 @@ Dans l’attente de la mise en place du nouveau système d’alerte aux populati
 
 Le programme d'études et d'exercices liés à la préparation et gestion des crises est fixé à 482 690 € :
 
-- 0,17 M€ sont destinés à financer les exercices de défense et de sécurité civile dans les préfectures. Le coût moyen
+- 0,17 M€ sont destinés à financer les exercices de défense et de sécurité civile dans les préfectures. Le coût moyen d’un exercice s’établit à 488 € pour une moyenne de 350 exercices par an ;
 
-d’un exercice s’établit à 488 € pour une moyenne de 350 exercices par an ;
-
-- 0,31 M€ permettront de financer des études confiées à différents organismes spécialisés, comme l’institut national
-
-de l’environnement industriel et des risques (INERIS), et des campagnes d’information préventive et de sensibilisation relatives aux risques et menaces, à destination de l’ensemble de la population, notamment des enfants en âge scolaire.
+- 0,31 M€ permettront de financer des études confiées à différents organismes spécialisés, comme l’institut national de l’environnement industriel et des risques (INERIS), et des campagnes d’information préventive et de sensibilisation relatives aux risques et menaces, à destination de l’ensemble de la population, notamment des enfants en âge scolaire.
 
 ### Réserve nationale (0,08 M€ AE= CP)
 

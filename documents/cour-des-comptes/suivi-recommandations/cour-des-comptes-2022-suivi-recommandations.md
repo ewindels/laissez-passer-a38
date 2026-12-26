@@ -683,9 +683,7 @@ Sans objet 3%
 
 Source : Cour des comptes Note de lecture : le taux est constitué par le rapport entre :
 
-- au numérateur : la somme des recommandations de la Cour des comptes ayant été mises en œuvre (totale, partielle
-
-ou en cours) parmi les recommandations figurant dans les publications de la Cour de l’année n-3 ;
+- au numérateur : la somme des recommandations de la Cour des comptes ayant été mises en œuvre (totale, partielle ou en cours) parmi les recommandations figurant dans les publications de la Cour de l’année n-3 ;
 
 - au dénominateur : la somme des recommandations suivies par la Cour des comptes, correspondant aux recommandations figurant dans les publications de la Cour de l’année n-3 et ayant pu faire l’objet d’un suivi.
 
@@ -1322,9 +1320,9 @@ Source : Cour des comptes
 
 Deux bonnes pratiques, qui s’étaient diffusées avant la crise, doivent à nouveau se renforcer.
 
-→ Les rapports adressés aux chambres gagneraient tout d’abord à être systématiquement appuyés des pièces étayant les actions mises en œuvre (documents budgétaires, délibérations, notes internes, tableaux de bord), même si la loi n’impose pas de produire ces documents à l’appui du rapport de suite présenté à l’assemblée délibérante. Si la production de justificatifs s’était largement répandue avant la crise, tel n’est plus le cas depuis deux ans. Les collectivités de certaines régions (Hauts-de-France ou Occitanie) continuent de les fournir, alors que d’autres (Nouvelle-Aquitaine ou Provence-Alpes-Côte d’Azur par exemple) transmettent moins de justificatifs que lors des campagnes précédentes.
+- Les rapports adressés aux chambres gagneraient tout d’abord à être systématiquement appuyés des pièces étayant les actions mises en œuvre (documents budgétaires, délibérations, notes internes, tableaux de bord), même si la loi n’impose pas de produire ces documents à l’appui du rapport de suite présenté à l’assemblée délibérante. Si la production de justificatifs s’était largement répandue avant la crise, tel n’est plus le cas depuis deux ans. Les collectivités de certaines régions (Hauts-de-France ou Occitanie) continuent de les fournir, alors que d’autres (Nouvelle-Aquitaine ou Provence-Alpes-Côte d’Azur par exemple) transmettent moins de justificatifs que lors des campagnes précédentes.
 
-→ De même, si plusieurs organismes ont entendu rendre compte du suivi des principales observations qui leur avaient été adressées, en explicitant notamment la logique d’ensemble des actions mises en œuvre, la plupart des réponses se focalisent sur les seules recommandations prises séparément, ce qui limite la portée des analyses.
+- De même, si plusieurs organismes ont entendu rendre compte du suivi des principales observations qui leur avaient été adressées, en explicitant notamment la logique d’ensemble des actions mises en œuvre, la plupart des réponses se focalisent sur les seules recommandations prises séparément, ce qui limite la portée des analyses.
 
 ###### 3 - Un taux de mise en œuvre complète ou partielle assez stable, autour de 79 %
 

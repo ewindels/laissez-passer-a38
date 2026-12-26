@@ -204,7 +204,7 @@ En 2018, les crédits consacrés à la prévention de la radicalisation se sont 
 
 ## Le budget de 69 M€ en AE/CP prévu pour le FIPD au PLF 2020 est basé sur les éléments suivants :
 
-## • D’une part, le niveau de financement des actions de prévention de la délinquance sera maintenu – 42,6 M€ en AE et CP - dans l’attente de l’actualisation en cours de la stratégie nationale de prévention de la délinquance.
+- D’une part, le niveau de financement des actions de prévention de la délinquance sera maintenu – 42,6 M€ en AE et CP - dans l’attente de l’actualisation en cours de la stratégie nationale de prévention de la délinquance.
 
 - D’autre part, le financement des actions prévues par le PNPR sera poursuivi à hauteur de 15,3 M€ - lutte contre le discours radical notamment sur internet et dans le domaine du sport et prise en charge des mineurs de retour des zones de conflits, tout comme les actions de sécurisation des sites sensibles, essentiellement lieux de culte, et des établissements scolaires à hauteur de 11,1 M€ en AE et CP, soit au total 26,4 M€ en AE et CP sur la prévention de la radicalisation au sens large.
 

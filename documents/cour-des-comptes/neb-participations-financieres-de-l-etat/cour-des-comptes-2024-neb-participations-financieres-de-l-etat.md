@@ -31,8 +31,6 @@ errata: []
 
 ##### Avril 2025
 
-•
-
 <!-- p. 3 -->
 
 ## Sommaire
@@ -65,8 +63,6 @@ errata: []
   - B - Une révision d’ensemble à engager — p. 48
   - ANNEXES — p. 51
 <!-- /sommaire -->
-
-•
 
 <!-- p. 5 -->
 
@@ -237,8 +233,6 @@ Tableau n° 1 :  évolution du solde comptable en 2024 (M€)
 <!-- /tableau -->
 
 Source : données APE
-
-•
 
 <!-- p. 15 -->
 
@@ -1174,9 +1168,7 @@ Face à ces constats, le rapport de la Cour de juillet 2024 sur les exercices 20
 
 - la transformation du CAS PFE en compte de commerce. Cette formule, encadrée par l’article 22 de la LOLF52, est déjà utilisée pour la gestion de la dette et de la trésorerie de l'État, qui présente des similarités avec la gestion des opérations financières, du fait notamment de l’incertitude associée tant aux prévisions de recettes que de dépenses. Néanmoins, les opérations d'investissement financier, de prêts ou d'avances, ainsi que des opérations d'emprunt ne pouvant être exécutées en principe sur un compte de commerce, une dérogation expresse en loi de finances serait nécessaire pour mettre en œuvre cette option, ce qui paraît peu compatible avec la continuité nécessaire à certaines de ces opérations ;
 
-- la spécialisation du CAS PFE pour les opérations contrôlées effectivement par l’APE
-
-(« CAS APE »), en sortant du CAS les autres opérations qui demeureraient retracées dans leurs programmes budgétaires d’origine. Ceci permettrait de clarifier les responsabilités du
+- la spécialisation du CAS PFE pour les opérations contrôlées effectivement par l’APE (« CAS APE »), en sortant du CAS les autres opérations qui demeureraient retracées dans leurs programmes budgétaires d’origine. Ceci permettrait de clarifier les responsabilités du
 
 [^52]: 52 Selon l’article 22 de la LOLF, les comptes de commerce « retracent des opérations de caractère industriel et commercial effectuées à titre accessoire par des services de l’État non dotés de la personnalité morale ». La loi de finances fixe un plafond de découvert et les prévisions de dépenses sont évaluatives. Ils concernent, par exemple, des opérations de gestion de la dette et de la trésorerie de l’État, les armées (approvisionnement en produits pétroliers) ou les établissements pénitentiaires (cantine et travail des détenus dans le cadre pénitentiaire, régie industrielle des établissements pénitentiaires).
 

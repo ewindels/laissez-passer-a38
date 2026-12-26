@@ -3988,9 +3988,7 @@ Le plafond d'emplois du programme 141 a fait l'objet de plusieurs corrections en
 <!-- p. 113 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 113 -->
 
-- correction liée à la mise en œuvre de Chorus, qui modifie les modalités de décompte des agents rémunérés sur une base non indiciaire
-
-(+1 044 ETPT) La colonne "effet des mesures des corrections techniques" est ici renseignée à partir des constats de consommation d'emplois 2011. Les principaux facteurs d'explication de l'écart à la LFI sur la catégorie enseignants du second degré (-4 398 ETPT) sont :
+- correction liée à la mise en œuvre de Chorus, qui modifie les modalités de décompte des agents rémunérés sur une base non indiciaire (+1 044 ETPT) La colonne "effet des mesures des corrections techniques" est ici renseignée à partir des constats de consommation d'emplois 2011. Les principaux facteurs d'explication de l'écart à la LFI sur la catégorie enseignants du second degré (-4 398 ETPT) sont :
 
 - une importante sous-consommation des emplois de stagiaires en responsabilité, à hauteur de 2 558 ETPT. Comme dans le premier degré, cette situation s'explique par le démarrage de ce nouveau dispositif, et sa montée en charge progressive à compter de la rentrée 2010.
 

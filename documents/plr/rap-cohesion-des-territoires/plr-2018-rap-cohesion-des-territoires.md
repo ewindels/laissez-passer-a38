@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -2601,9 +2607,7 @@ Sous-indicateur 6-2-2  « Création de logements au sein de ces pôles »
 
 Source des données : Ministère de la transition écologique et solidaire / CGDD, base de données SITADEL (autorisations d’urbanisme délivrées) et INSEE (population municipale) Mode de calcul : le sous-indicateur vise à chiffrer le nombre de logements créés pour 1 000 habitants dans les territoires de développement d’intérêt national. Il est établi de la manière suivante :
 
-- Numérateur : nombre de logements autorisés (issus des permis de construire délivrés) pour l’année n, sur le territoire des communes couvertes en
-
-tout ou partie par le territoire de compétence d’un établissement public d’aménagement (EPA) ;
+- Numérateur : nombre de logements autorisés (issus des permis de construire délivrés) pour l’année n, sur le territoire des communes couvertes en tout ou partie par le territoire de compétence d’un établissement public d’aménagement (EPA) ;
 
 - Dénominateur : population INSEE pour l’année n-2 (soit l’année la plus récemment connue), sur le même périmètre divisé par 1000. Le périmètre concerné porte sur les communes relevant en tout ou partie des 10 pôles existant actuellement. Depuis 2017, leur nombre de communes est passé de 200 à 172 suite notamment à la fusion de l’EPA Plaine de France avec Grand Paris Aménagement (retrait de 40 communes), à l’extension du périmètre d’intervention de l’EPA Marne (ajout de 17 communes) et à la transformation de l’EPADESA en un établissement public local Paris La Défense (retrait de 4 communes). En s’étalonnant à 1 000 habitants, ce sous-indicateur permet de comparer le résultat des communes dotées d’un EPA à celui constaté ou visé sur la France entière (soit 500 000 logements rapportés à la population, correspondant à 7,7 logements pour 1000 habitants). Pour les EPA franciliens, il est également possible de prendre en compte le résultat moyen en Île-de-France (soit, pour les 70 000 logements 5,9 logements pour 1000 habitants).
 
@@ -3621,13 +3625,16 @@ POPSU Territoires du PUCA, et d’apporter un appui au réseau national des amé
 
 La dépense s’est établie à 1,48 M€ en AE et 1,02 M€ en CP. En 2018, la mobilisation des crédits sur cette action a été indispensable pour développer plusieurs axes stratégiques :
 
-·       Mieux faire connaître l’ensemble des dispositifs et la réglementation applicable aux publics. Cette communication se déploie à travers des campagnes média et des actions digitales qui s’ajoutent à la communication institutionnelle (relations presse, web, salons, reportages vidéo et photographiques, édition de brochures) ; ·      Communiquer en direction du secteur HLM à travers notamment notre présence au Congrès de l’Union sociale de l’habitat ; ·      Accompagner les territoires en matière d’urbanisme. Les dépenses ont porté sur la communication des projets EcoQuartiers et EcoCités à travers des événements, notamment la remise des prix Écoquartier
+- Mieux faire connaître l’ensemble des dispositifs et la réglementation applicable aux publics. Cette communication se déploie à travers des campagnes média et des actions digitales qui s’ajoutent à la communication institutionnelle (relations presse, web, salons, reportages vidéo et photographiques, édition de brochures) ;
+- Communiquer en direction du secteur HLM à travers notamment notre présence au Congrès de l’Union sociale de l’habitat ;
+- Accompagner les territoires en matière d’urbanisme. Les dépenses ont porté sur la communication des projets EcoQuartiers et EcoCités à travers des événements, notamment la remise des prix Écoquartier
 
 ### Formations nationales et inter-régionales
 
 L’offre de formation nationale a essentiellement pour objectif de consolider les compétences des agents en poste (formations dites de perfectionnement) ou de former de nouveaux agents lors de leur prise de poste. Les actions en maîtrise d’ouvrage locale complètent utilement l’offre nationale en prenant mieux en compte les problématiques locales. Les crédits ont été consommés à hauteur de 0,79 M€ en AE et 0,73 M€ en CP. L’ensemble des actions de formations réalisées en 2018, au nombre de 174, correspondent à 397 sessions de formation dont :
 
-·         106 actions et 291 sessions en maîtrise d’ouvrage nationale, pour 4 645 agents formés et 11 225 journées-stagiaires ; ·         68 actions et 106 sessions en maîtrise d’ouvrage déconcentrée, pour 2 481 agents et 3 220 journées/stagiaires. Soit, un total de plus de 7100 agents formés, pour près de 14 500 journées/stagiaires.
+- 106 actions et 291 sessions en maîtrise d’ouvrage nationale, pour 4 645 agents formés et 11 225 journées-stagiaires ;
+- 68 actions et 106 sessions en maîtrise d’ouvrage déconcentrée, pour 2 481 agents et 3 220 journées/stagiaires. Soit, un total de plus de 7100 agents formés, pour près de 14 500 journées/stagiaires.
 
 <!-- p. 118 -->
 <!-- entete-page: 118 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
@@ -3806,7 +3813,7 @@ La réalisation des opérations d’aménagement prévues dans les OIN métropol
 
 L’État apporte son soutien, dans le cadre du projet du Grand Paris, à la réalisation des grandes opérations d’urbanisme de Seine Amont, de Seine Aval, du Plateau de Saclay et du Val d’Europe- Marne-la-Vallée. La dotation versée en 2018, à hauteur de 13,9 M€ en AE et 13,3 M€ en CP, a notamment permis de financer :
 
-·         les missions d’ingénierie conduites par les EPA sur les territoires de l’EPA ORSA et Seine Aval pour 1,67 M€ en AE=CP ·         le programme national de requalification des quartiers anciens dégradés(PNRQAD) mené par l’EPA ORSA à hauteur de 1 M€ en AE et 0,5 M€ en CP ·         3 M€ pour le projet de ZAC des Ardoines et 2 M€ en CP pour la ZAC Seine Gare Vitry, conduites par l’EPA ORSA. ·         La ZAC Polytechnique conduite par l’EPA Paris Saclay pour 2,6 M€ d’AE et 3,4 M€ en CP.
+- les missions d’ingénierie conduites par les EPA sur les territoires de l’EPA ORSA et Seine Aval pour 1,67 M€ en AE=CP · le programme national de requalification des quartiers anciens dégradés(PNRQAD) mené par l’EPA ORSA à hauteur de 1 M€ en AE et 0,5 M€ en CP · 3 M€ pour le projet de ZAC des Ardoines et 2 M€ en CP pour la ZAC Seine Gare Vitry, conduites par l’EPA ORSA. · La ZAC Polytechnique conduite par l’EPA Paris Saclay pour 2,6 M€ d’AE et 3,4 M€ en CP.
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Urbanisme, territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
@@ -7402,34 +7409,36 @@ Les réalisations de l’année 2018 se répartissent comme suit :
 
 Les engagements sur les mesures « eau brute », « eau potable » et « NTIC » pour un montant total de 10 397 903,50€ ont concerné :
 
-– la régulation et la télégestion de l'alimentation en eau brute de la station de traitement en eau potable de Porto-Vecchio (283 500 €) – la sécurisation et la mise en conformité de la prise du Golo (1 660 255 €) – l’amélioration des rendements des réseaux d'eau brute du Sud-Est de la Corse (945 000 €) – la réalisation d'une station de traitement des eaux prélevées sur le Lamitu et la Melaghjia à Bonifato en Balagne (408 000 €) – les réseaux d'eau potable de la commune d'Oletta, travaux d'urgence suite à l'actualisation du diagnostic et du schéma directeur (537 947 €) – la réalisation des infrastructures d'eau potable suite aux préconisations du schéma directeur de la commune de Poggio d'Oletta (190 169 €) – la réhabilitation du réseau d'alimentation en eau potable de la commune de Tasso (185 630 €) – la restructuration du réseau d'alimentation en eau potable, 2ème tranche du SIVU des Eaux de Linguizzetta (787 463 €) – la réhabilitation et restructuration du réseau d'eau potable, 1ère tranche 2ème phase du Syndicat Intercommunal de la Casinca (1 283 640 €) – les travaux d'aménagement des captages et du stockage avec réhabilitation du réseau de distribution d'eau potable de la commune de Vero (336 300 €) – le projet de montée en débit et d'opticalisation de sites stratégiques en Corse, 1ère tranche (3 780 000 €)
+- la régulation et la télégestion de l'alimentation en eau brute de la station de traitement en eau potable de Porto-Vecchio (283 500 €) – la sécurisation et la mise en conformité de la prise du Golo (1 660 255 €) – l’amélioration des rendements des réseaux d'eau brute du Sud-Est de la Corse (945 000 €) – la réalisation d'une station de traitement des eaux prélevées sur le Lamitu et la Melaghjia à Bonifato en Balagne (408 000 €) – les réseaux d'eau potable de la commune d'Oletta, travaux d'urgence suite à l'actualisation du diagnostic et du schéma directeur (537 947 €) – la réalisation des infrastructures d'eau potable suite aux préconisations du schéma directeur de la commune de Poggio d'Oletta (190 169 €) – la réhabilitation du réseau d'alimentation en eau potable de la commune de Tasso (185 630 €) – la restructuration du réseau d'alimentation en eau potable, 2ème tranche du SIVU des Eaux de Linguizzetta (787 463 €) – la réhabilitation et restructuration du réseau d'eau potable, 1ère tranche 2ème phase du Syndicat Intercommunal de la Casinca (1 283 640 €) – les travaux d'aménagement des captages et du stockage avec réhabilitation du réseau de distribution d'eau potable de la commune de Vero (336 300 €) – le projet de montée en débit et d'opticalisation de sites stratégiques en Corse, 1ère tranche (3 780 000 €)
 
 <!-- p. 221 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 221 -->
 
 Les mandatements de l’année pour cet axe se sont élevés à 2 846 508 € :
 
-– eau brute : 856 645 € – eau potable : 1 240 508 € – lutte contre les inondations : 460 831 € – traitement des déchets : 288 525 €
+- eau brute : 856 645 € – eau potable : 1 240 508 € – lutte contre les inondations : 460 831 € – traitement des déchets : 288 525 €
 
 ### Axe 2 : Renforcer les infrastructures de mise en valeur du territoire insulaire
 
 Les engagements pour cet axe se sont élevés à 26 930 025 €, dont :
 
-– 22 980 218 € (dont 8 805 218 € à partir d’AE recyclés) dédiés aux routes, fer et ports, pour : – l’aménagement d’un carrefour giratoire au lieu-dit « A-Balisaccia » (1 050 000 €) – l’aménagement de la traversée de Caldaniccia (4 200 000 €) – l’aménagement d’un giratoire au col de Listinconu (1 050 000 €) – la rectification et mise en sécurité du col de Saint Eustache au col de Tana (1 050 000 €) – les travaux d’aménagement des PK 38.180 à 54.510 et au PK 61.130 (2 345 000 €) – l’aménagement d’un accès direct entre l’aéroport et les entrées Est et Ouest de Figari (6 020 000€) – la régénération du pont ferroviaire du Vecchio (2 625 000€) – la régénération des ouvrages d’art de Ascu, Muzelle, Albanu, Prunelli, et Casamozza (4 358 737 €) – l’aménagement des systèmes d’amarrage du môle croisière au port d’Ajaccio (281 481 €) – 4 577 000 € dédiés à l’aéroport d’Ajaccio – 6 069 125 € dédiés au développement urbain et au logement social pour : – le parc de stationnement de l’espace Gaudin sur la commune de Bastia (3 016 000 €) – l’aménagement et la construction sur dalle de l’espace Gaudin (2 569 000 €) – le PRU Bastia – place publique P2 (484 126 €) – 1 208 900 € ont été dédiés à l’agriculture notamment dans la cadre de la poursuite des investissements structurels du SMAC – 900 000 € ont été consacrés à la maîtrise du foncier pour le fonctionnement du GIRTEC.
+- 22 980 218 € (dont 8 805 218 € à partir d’AE recyclés) dédiés aux routes, fer et ports, pour :
+- l’aménagement d’un carrefour giratoire au lieu-dit « A-Balisaccia » (1 050 000 €) – l’aménagement de la traversée de Caldaniccia (4 200 000 €) – l’aménagement d’un giratoire au col de Listinconu (1 050 000 €) – la rectification et mise en sécurité du col de Saint Eustache au col de Tana (1 050 000 €) – les travaux d’aménagement des PK 38.180 à 54.510 et au PK 61.130 (2 345 000 €) – l’aménagement d’un accès direct entre l’aéroport et les entrées Est et Ouest de Figari (6 020 000€) – la régénération du pont ferroviaire du Vecchio (2 625 000€) – la régénération des ouvrages d’art de Ascu, Muzelle, Albanu, Prunelli, et Casamozza (4 358 737 €) – l’aménagement des systèmes d’amarrage du môle croisière au port d’Ajaccio (281 481 €) – 4 577 000 € dédiés à l’aéroport d’Ajaccio – 6 069 125 € dédiés au développement urbain et au logement social pour :
+- le parc de stationnement de l’espace Gaudin sur la commune de Bastia (3 016 000 €) – l’aménagement et la construction sur dalle de l’espace Gaudin (2 569 000 €) – le PRU Bastia – place publique P2 (484 126 €) – 1 208 900 € ont été dédiés à l’agriculture notamment dans la cadre de la poursuite des investissements structurels du SMAC – 900 000 € ont été consacrés à la maîtrise du foncier pour le fonctionnement du GIRTEC.
 
 Les mandatements de l’année pour cet axe se sont élevés à 31 979 538 € :
 
-– mesures routes-fer-port (reports de fonds de concours de l’AFIFT) : 25 346 250€ – aéroports : 765 906€ – développement urbain et le logement social : 5 027 054 € – agriculture et le développement durable : 130 412 € – maîtrise du foncier : 709 916 €
+- mesures routes-fer-port (reports de fonds de concours de l’AFIFT) : 25 346 250€ – aéroports : 765 906€ – développement urbain et le logement social : 5 027 054 € – agriculture et le développement durable : 130 412 € – maîtrise du foncier : 709 916 €
 
 ### Axe 3 : Résorber le déficit en services collectifs
 
 Les engagements pour cet axe se sont élevés à 3 446 596,65€ répartis de la manière suivante :
 
-– 595 000 € dédiés à l’enseignement supérieur pour les études sur la réhabilitation du bâtiment Robert Alberti de l’université de Corse et la création d'un centre d'examens – 59 549 € pour la formation professionnelle – 292 047 € dédiés à la culture pour l‘assistance à maîtrise d'ouvrage pour les travaux de rénovation du conservatoire au sein du théâtre municipal de Bastia et la construction de trois salles de musique sur la commune de Pigna – 2 500 000€ pour les aides aux TPE et PME
+- 595 000 € dédiés à l’enseignement supérieur pour les études sur la réhabilitation du bâtiment Robert Alberti de l’université de Corse et la création d'un centre d'examens – 59 549 € pour la formation professionnelle – 292 047 € dédiés à la culture pour l‘assistance à maîtrise d'ouvrage pour les travaux de rénovation du conservatoire au sein du théâtre municipal de Bastia et la construction de trois salles de musique sur la commune de Pigna – 2 500 000€ pour les aides aux TPE et PME
 
 Les mandatements de l’année pour cet axe ont atteint la somme de 10 718 594,85€ dont :
 
-– enseignement supérieur : 488 663 € – enseignement secondaire : 6 402 422 € – formation professionnelle : 99 371 € – culture et le patrimoine : 1 328 140 € – financement des TPE : 2 400 000€
+- enseignement supérieur : 488 663 € – enseignement secondaire : 6 402 422 € – formation professionnelle : 99 371 € – culture et le patrimoine : 1 328 140 € – financement des TPE : 2 400 000€
 
 <!-- p. 222 -->
 <!-- entete-page: 222 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2018 -->

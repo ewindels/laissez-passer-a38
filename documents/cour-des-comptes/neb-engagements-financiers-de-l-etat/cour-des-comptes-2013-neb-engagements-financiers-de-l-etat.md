@@ -679,9 +679,7 @@ Pour la première fois, l’encours total des dettes garanties par l’Etat dép
 
 - de la stabilité, à un niveau élevé, de l’encours de la garantie accordée à la Société de financement de l’économie française (SFEF) qui s’établit à 24,1 Md€ au 31 décembre 201318 ;
 
-- de l’octroi de nouvelles garanties au Crédit immobilier de France
-
-(+12,2 Md€) et à la Banque PSA Finances (1,2 Md€).
+- de l’octroi de nouvelles garanties au Crédit immobilier de France (+12,2 Md€) et à la Banque PSA Finances (1,2 Md€).
 
 Ne garantissant plus d’encours depuis la fin du 1er trimestre 2013, le Fonds de sécurisation du crédit interentreprises a été clôturé le 20 décembre 201319. La direction générale du Trésor indique que les textes régissant son fonctionnement pourraient être prochainement abrogés20.
 
@@ -1047,9 +1045,7 @@ La situation actuelle n’en appelle pas moins à la vigilance :
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-- Les mises en place successives du fonds européen de stabilité financière
-
-(FESF) puis du mécanisme européen de stabilité (MES) ont abouti à une plus grande mutualisation des risques budgétaires entre Etats membres de la zone euro. Tout en s’assurant du soutien éventuel de ses partenaires, la France se trouve ainsi davantage exposée qu’autrefois aux difficultés budgétaires qu’ils pourraient rencontrer. La mise en jeu de la garantie de l’Etat, que ce soit au titre de la dette garantie du fonds européen de stabilité financière (FESF) ou au titre de la garantie de passif accordée au mécanisme européen de stabilité (MES), apparait toutefois improbable à brève échéance54.
+- Les mises en place successives du fonds européen de stabilité financière (FESF) puis du mécanisme européen de stabilité (MES) ont abouti à une plus grande mutualisation des risques budgétaires entre Etats membres de la zone euro. Tout en s’assurant du soutien éventuel de ses partenaires, la France se trouve ainsi davantage exposée qu’autrefois aux difficultés budgétaires qu’ils pourraient rencontrer. La mise en jeu de la garantie de l’Etat, que ce soit au titre de la dette garantie du fonds européen de stabilité financière (FESF) ou au titre de la garantie de passif accordée au mécanisme européen de stabilité (MES), apparait toutefois improbable à brève échéance54.
 
 #### 3 - Les autres programmes de la mission
 

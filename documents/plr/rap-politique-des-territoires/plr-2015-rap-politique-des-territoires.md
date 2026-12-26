@@ -2295,7 +2295,7 @@ Le pourcentage de stations d’épurations aux normes en équivalent habitants e
 
 L’année 2015 a permis de poursuivre la mise en conformité des stations concernées par le contentieux ERU 2005 (de plus de 2 000 équivalent habitants et moins de 15 000 équivalent habitants). Grâce à la mise en conformité de trois stations, le pourcentage de stations d’épurations aux normes en équivalent habitants pour 2015 atteint désormais 93,5 %.
 
-– pour la Haute-Corse : Aregno (9 500 équivalent habitants) et Borgo Nord 2 (8 560 équivalent habitants) – pour la Corse du Sud : Bastelica (2 500 équivalent habitants).
+- pour la Haute-Corse : Aregno (9 500 équivalent habitants) et Borgo Nord 2 (8 560 équivalent habitants) – pour la Corse du Sud : Bastelica (2 500 équivalent habitants).
 
 En 2016, la mise en conformité de quatre stations d’épurations devrait permettre d’atteindre un niveau de conformité de 96,5 %  :
 
@@ -2749,7 +2749,7 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 La réserve du programme s'est construite de la manière suivante :
 
-– Réserve de précaution initiale : 2 367 223 € en AE et  2 647 509 € en CP – Surgel d'avril 2015 : 270 000 € en AE et CP – Surgel de novembre 2015 :   958 315 € en AE et  20 373 670 € en CP.
+- Réserve de précaution initiale : 2 367 223 € en AE et 2 647 509 € en CP – Surgel d'avril 2015 : 270 000 € en AE et CP – Surgel de novembre 2015 : 958 315 € en AE et 20 373 670 € en CP.
 
 Ces crédits ont été annulés en gestion, à l'exception du surgel de fin d'année.
 
@@ -4307,17 +4307,11 @@ Sur le périmètre du programme 147, le montant des engagements antérieurs à 2
 
 - les restes à payer relatifs au programme de rénovation des collèges dégradés pour un montant de 946 000€ ;
 
-- les restes à payer relatifs à une convention passé avec Pôle emploi pour la gestion du dispositif emplois
+- les restes à payer relatifs à une convention passé avec Pôle emploi pour la gestion du dispositif emplois francs, pour un montant de 2 290 000€ qui sera achevée en 2016 et ne fera plus l’objet de paiements, le dispositif expérimental ayant été arrêté en 2015 ;
 
-francs, pour un montant de 2 290 000€ qui sera achevée en 2016 et ne fera plus l’objet de paiements, le dispositif expérimental ayant été arrêté en 2015 ;
+- les restes à payer relatifs à une convention portant sur la contribution française au programme Urbact, pour un montant de 236 000 € ;
 
-- les restes à payer relatifs à une convention portant sur la contribution française au programme Urbact, pour un
-
-montant de 236 000 € ;
-
-- Les engagements non couverts au titre de l’ex fonds d’intervention pour la ville (FIV) et des grands projets de
-
-ville (GPV), pour un montant de 430 836 € ;
+- Les engagements non couverts au titre de l’ex fonds d’intervention pour la ville (FIV) et des grands projets de ville (GPV), pour un montant de 430 836 € ;
 
 - le solde correspond à des engagements juridiques du CGET (marchés et conventions en cours).
 
@@ -4454,7 +4448,8 @@ Le soutien aux médias de proximité pour 1,63 M€ au plan national et régiona
 
 5) Les moyens consacrés au volet des contrats de ville regroupant les actions relevant du lien social et du développement de la citoyenneté se sont élevés à 124,95 M€. A/ La médiation sociale, et en particulier le dispositif des adultes relais a mobilisé les moyens de l’agence pour 64,26 M€. Depuis le 2 octobre 2015, l’aide allouée aux employeurs par poste d’adulte-relais a été revalorisée. Elle est désormais de 18 823 €/an. Les frais de gestion de l’agence de services et de paiement (ASP) sont financés sur cette ligne. Le dispositif des adultes-relais concerne 3 346 postes en fin d’année 2015. Afin de renforcer l’objectif d’insertion du dispositif, tout en améliorant la professionnalisation des adultes-relais, un plan d’accompagnement professionnel du programme adultes-relais a été mis en place, piloté par les DRJSCS depuis 2010 et portant sur deux niveaux d’intervention :
 
-·     former les adultes-relais aux métiers de la médiation par l’accès à des modules spécifiques relatifs à la prise de poste ; ·     organiser la mobilité des adultes-relais en fin de contrat, par la réalisation d’un bilan professionnel pour tous les adultes-relais en poste depuis plus de 6 ans et l’entrée dans une démarche de mobilité (accompagnement, validation des acquis de l’expérience, congés individuel de formation, recherche directe d’emploi …). La mise en place de ce plan a déjà produit des effets positifs, puisqu’une large partie du retard de formation des adultes-relais a été désormais rattrapée. Plus l’adulte-relais est ancien dans la structure, plus il est accompagné (86 % lorsqu’il est dans l’organisme depuis 8 ans ou plus contre seulement 57 % pour ceux qui ont commencé en 2014). Plus généralement, 72 % des adultes-relais ont bénéficié de formations depuis 2010 (dont près de deux tiers de formations de plus de 20 heures), 21 % d’un bilan de compétences, 17 % d’un accompagnement à la validation des acquis de l’expérience (VAE) et 29 % d'une formation qualifiante (hors médiation sociale) B/ Par ailleurs, la médiation sociale et culturelle, ainsi que la prévention et la gestion des conflits, sont financées à hauteur de 2,69 M€. C/ Le programme Ville Vie Vacances (VVV) a été financé à hauteur de 7,77 M€. 2 967 projets locaux ont été soutenus sur des territoires en politique de la ville. Ces projets portés par 1 461 organismes différents ont concerné en majorité des enfants et des jeunes en difficulté, âgés de 11 à 18 ans. Ils ont été consacrés à des activités à dominante éducative, culturelle et sportive. Par ailleurs, une convention de partenariat a été signée entre le CGET et l’agence nationale pour les chèques vacances (ANCV). Celle-ci a permis de lancer un appel à projets commun. 178 projets ont été financés à ce titre pour un montant de 0,5 M€ et ont concerné environ 1 720 jeunes dans 22 départements afin de favoriser le départ de jeunes de 16 à 25 ans en Europe et en France pour des séjours d’une durée de 4 à 14 jours.
+- former les adultes-relais aux métiers de la médiation par l’accès à des modules spécifiques relatifs à la prise de poste ;
+- organiser la mobilité des adultes-relais en fin de contrat, par la réalisation d’un bilan professionnel pour tous les adultes-relais en poste depuis plus de 6 ans et l’entrée dans une démarche de mobilité (accompagnement, validation des acquis de l’expérience, congés individuel de formation, recherche directe d’emploi …). La mise en place de ce plan a déjà produit des effets positifs, puisqu’une large partie du retard de formation des adultes-relais a été désormais rattrapée. Plus l’adulte-relais est ancien dans la structure, plus il est accompagné (86 % lorsqu’il est dans l’organisme depuis 8 ans ou plus contre seulement 57 % pour ceux qui ont commencé en 2014). Plus généralement, 72 % des adultes-relais ont bénéficié de formations depuis 2010 (dont près de deux tiers de formations de plus de 20 heures), 21 % d’un bilan de compétences, 17 % d’un accompagnement à la validation des acquis de l’expérience (VAE) et 29 % d'une formation qualifiante (hors médiation sociale) B/ Par ailleurs, la médiation sociale et culturelle, ainsi que la prévention et la gestion des conflits, sont financées à hauteur de 2,69 M€. C/ Le programme Ville Vie Vacances (VVV) a été financé à hauteur de 7,77 M€. 2 967 projets locaux ont été soutenus sur des territoires en politique de la ville. Ces projets portés par 1 461 organismes différents ont concerné en majorité des enfants et des jeunes en difficulté, âgés de 11 à 18 ans. Ils ont été consacrés à des activités à dominante éducative, culturelle et sportive. Par ailleurs, une convention de partenariat a été signée entre le CGET et l’agence nationale pour les chèques vacances (ANCV). Celle-ci a permis de lancer un appel à projets commun. 178 projets ont été financés à ce titre pour un montant de 0,5 M€ et ont concerné environ 1 720 jeunes dans 22 départements afin de favoriser le départ de jeunes de 16 à 25 ans en Europe et en France pour des séjours d’une durée de 4 à 14 jours.
 
 <!-- p. 133 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 133 -->
@@ -4473,17 +4468,11 @@ D/ L’État finance les actions relevant du lien social et de la citoyenneté p
 
 - le financement d’activités physiques et sportives pour 6,1 M€. 6) La lutte contre les discriminations : 6,6 M€. Les actions de prévention et de lutte contre les discriminations dans le cadre de la politique de la ville consistent notamment :
 
-- à mettre à disposition des acteurs locaux des formations et des outils d’ingénierie, tels que les diagnostics
+- à mettre à disposition des acteurs locaux des formations et des outils d’ingénierie, tels que les diagnostics territoriaux préalables à la mise en place des plans territoriaux de prévention des discriminations intégrés aux contrats de ville ;
 
-territoriaux préalables à la mise en place des plans territoriaux de prévention des discriminations intégrés aux contrats de ville ;
+- à soutenir l’activité des associations spécialisées, visant à lutter contre le racisme et le sexisme, à garantir l’accès aux droits et à accompagner les victimes ;
 
-- à soutenir l’activité des associations spécialisées, visant à lutter contre le racisme et le sexisme, à garantir
-
-l’accès aux droits et à accompagner les victimes ;
-
-- à promouvoir l’histoire et la mémoire de l’immigration et des territoires de la politique de la ville, permettant de
-
-favoriser l’inscription dans une histoire partagée, notamment pour les habitants les plus jeunes.
+- à promouvoir l’histoire et la mémoire de l’immigration et des territoires de la politique de la ville, permettant de favoriser l’inscription dans une histoire partagée, notamment pour les habitants les plus jeunes.
 
 II-             Pilier développement économique et emploi 1) Les moyens consacrés au volet emploi et développement économique se sont élevés à 40,27 M€, déployés notamment dans le cadre de plusieurs programmes nationaux :
 

@@ -6240,7 +6240,7 @@ Ces actions s’inscrivent dans les objectifs des politiques publiques conduites
 
 Ces associations sont des partenaires directs de diverses priorités ministérielles dont la scolarisation des élèves handicapés, la lutte contre le décrochage et la réforme des rythmes scolaires.
 
-##### – Les autres associations, les groupements d’intérêt public et établissements publics : 8 276 565 €
+- Les autres associations, les groupements d’intérêt public et établissements publics : 8 276 565 €
 
 Cette dotation permet, entre autres, d’assurer un appui financier plus ponctuel à diverses associations ou établissements dont les actions s’inscrivent dans les objectifs des politiques publiques conduites par le MENJ. Le pass Culture : 61 797 025 €
 

@@ -25,8 +25,6 @@ errata: []
 
 ##### Février 2025
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -77,8 +75,6 @@ LISTE DES ABRÉVIATIONS ET DÉFINITIONS ........................................
 
 ANNEXES ............................................................................................................................................................ 83
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -96,8 +92,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-⁂
-
 Par une lettre datée du 20 janvier 2025, le Premier ministre a confié à la Cour des comptes une mission sur la situation financière du système de retraites et ses perspectives à court, moyen et long termes. En application des dispositions de l’article L. 132-7 du code des juridictions financières, la Cour a transmis le présent rapport le 20 février 2025 au Premier ministre, qui en a autorisé la publication.
 
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
@@ -112,13 +106,9 @@ l’ensemble du système de retraites (régimes de base et complémentaires, ré
 
 L’instruction a mobilisé les première, cinquième et sixième chambres de la Cour. L’équipe de contrôle était constituée d’un rapporteur général, M. Fourrier, conseiller maître, appuyé par MM. Guégano et Brouillet, conseillers maîtres, M. Sapène, conseiller référendaire, MM. Chevrier, Dalmais et Le Ru, conseillers référendaires en service extraordinaire et M. Maybon, auditeur, rapporteurs. Mme Lignot-Leloup, conseillère maître, en a assuré le contre-rapport.
 
-⁂
-
 Le projet de rapport a été délibéré le 14 février 2025 par une formation interchambres présidée par M. Moscovici, Premier président, et composée de Mmes Camby et Thibault et M. Lejeune, présidentes et président de chambre, MM. Machard, Fulachier, Giannesini et Mmes Soussia, Régis, Lignot-Leloup et de Coincy, conseillères et conseillers maîtres, présidentes et présidents de section.
 
 Il a ensuite été examiné et approuvé le 18 février 2025 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général, M. Charpy, Mme Camby, M. Meddah, Mme Mercereau, M. Lejeune et Mme Thibault, présidentes et présidents de chambre de la Cour, MM. Strassel et Roux, Mmes Mouysset, Daussin-Charpantier et Daam, présidentes et présidents de chambre régionale des comptes, présidents de chambre, et Mme Hamayon, Procureure générale, entendue en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -259,8 +249,6 @@ L’effet négatif d’une telle mesure sur l’économie serait relativement fa
 
 Plus généralement, la règle d’indexation annuelle actuellement en vigueur n’est pas adaptée au pilotage des dépenses de retraite en cas d’évolutions défavorables. Par comparaison, les régimes des retraites complémentaires en France ou le système de retraite en Allemagne disposent de règles qui permettent de mieux moduler la revalorisation des pensions lorsque la progression des salaires n’est pas suffisante pour équilibrer le système.
 
-⁂
-
 Le pilotage à long terme du système de retraites suppose, en tout état de cause, une combinaison entre ces différents leviers afin de mettre en œuvre un effort équilibré porté par l’ensemble des acteurs, tout en garantissant des moyens d’existence suffisants et sécurisés à tous les retraités à l’issue de leur vie professionnelle. Il n’appartient pas à la Cour de formuler des propositions détaillées pour déterminer les conditions de cet équilibre mais seulement de donner à chacun, et d’abord aux partenaires sociaux, les données incontestables de compréhension des enjeux et les outils principaux pour l’action.
 
 Conformément à la lettre de mission du Premier ministre, les effets des différents leviers sur la compétitivité de l’économie française et sur l’emploi seront expertisés dans un prochain rapport de la Cour des comptes.
@@ -312,8 +300,6 @@ INTRODUCTION
 Il n’entre pas dans le champ du présent rapport, tel que défini par la lettre de mission du Premier ministre, de porter un jugement sur la réforme de 2023, notamment sur ses conséquences pour les salariés à carrière longue ou pour les femmes. Le rapport se borne à apprécier les perspectives financières futures du système de retraites pour les vingt prochaines années après l’adoption de la réforme. Les effets des réformes des retraites sur l’emploi et sur la compétitivité feront l’objet de d’un rapport distinct, qui sera remis mi-avril 2025, conformément à la lettre de mission.
 
 La Cour a analysé en 2023, c’est-à-dire avant la dernière réforme, la situation financière du système de retraites obligatoires dans son ensemble et pour six groupes de régimes identifiés (chapitre I). À partir d’un cadrage macro-économique actualisé par la direction générale du Trésor et en s’appuyant sur les outils de projection et sur l’expertise du secrétariat général du conseil d’orientation des retraites (COR), elle a analysé l’équilibre du système et de ses composantes, et l’impact financier de la réforme des retraites d’avril 2023 à l’horizon 2045 (chapitre II). Enfin, à l’aide des outils de simulation de la caisse nationale d’assurance vieillesse (Cnav), elle a décrit l’effet que pourraient avoir différents leviers paramétriques sur les soldes financiers du système (chapitre III).
-
-•
 
 <!-- p. 17 -->
 <!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
@@ -777,8 +763,6 @@ Depuis 1993, les partenaires sociaux, qui gèrent l’Agirc-Arrco, ont décidé 
 <!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Outre ces réformes, les régimes complémentaires ont aussi bénéficié des réformes paramétriques des régimes de base ainsi que des produits financiers de leurs réserves financières qui au total leur ont permis de dégager un excédent croissant atteignant 9,9 Md€ en 2023. Pour l’Agirc-Arrco, l’excédent de 6 Md€ en 2023 a pu être réalisé malgré un ratio démographique qui se dégrade de 1,64 cotisant par retraité en 2017 à 1,59 en 2023, tendance appelée à se poursuivre81.
-
-⁂
 
 Après un excédent en 2023 permis par une succession de réformes qui ont notamment eu pour effet de repousser l’âge effectif de départ à la retraite, la situation financière du système de retraites commence à se dégrader, dès 2024. Cette perspective est liée, en particulier, à la hausse des pensions, à la dégradation continue du ratio démographique de plusieurs régimes (dont celui des salariés du secteur privé), aux perspectives économiques peu favorables en termes de productivité et de croissance et au risque maintenu de chômage. La projection à horizon 2045 permet de constater que, malgré la mise en œuvre de la réforme de 2023, cette dégradation va s’amplifier durant cette période, avec des effets majeurs sur les finances publiques.
 

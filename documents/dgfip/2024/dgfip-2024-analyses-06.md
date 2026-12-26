@@ -630,21 +630,19 @@ La probabilité de donner (oui/non) peut être expliquée par une combinaison li
 
 Pour relier cette probabilité de Dons à l’influence de ces différents facteurs, on associe à chacun de ces k facteurs, un coefficient (βk). Par exemple, dans le cas des particuliers, pour tout foyer fiscal i, la variable binaire Dons (oui/non)T, valant 1 quand le foyer déclare un don l’année T et 0 sinon, s’exprime alors :
 
-#  =  +  ∗
+# =  +  ∗
 
-#  +  ∗  ! " + # ∗  $  + % ∗&'()é + + ∗)!(,é + - ∗ . !'/ 010 + 2 ∗034é0  + 5
-
-# 
+# +  ∗  ! " + # ∗  $  + % ∗&'()é + + ∗)!(,é + - ∗ . !'/ 010 + 2 ∗034é0  + 5
 
 où ε est l’erreur représentant les écarts d’ajustement du modèle pour l’observation i.
 
 Dans cette modélisation linéaire de la probabilité de donner, les coefficients ont été estimés par la méthode des moindres carrés. Un modèle de régression linéaire a été préféré à un modèle de régression logistique afin de pouvoir interpréter facilement les coefficients et ordonner simplement l’importance des différents facteurs.
 
-• Interprétation des coefficients Chaque coefficient mesure simplement et directement l’effet moyen des facteurs explicatifs sur la probabilité de donner. Ainsi la variation moyenne de la proportion de donateurs dans la population quand la variable explicative associée au coefficient varie d’une unité si elle est continue. Si la variable explicative continue est exprimée en logarithme (chiffre d’affaires d’une entreprise ou revenu d’un foyer), alors le coefficient estimé doit être est divisé par 100 pour obtenir une variation en points de pourcentage. Si le coefficient est associé à une variable catégorielle (par exemple avec des modalités oui/non, marié/célibataire/divorcé) alors il indique la variation moyenne de proportion de donateur quand une modalité considérée se réalise par rapport à la modalité de référence.
+- Interprétation des coefficients Chaque coefficient mesure simplement et directement l’effet moyen des facteurs explicatifs sur la probabilité de donner. Ainsi la variation moyenne de la proportion de donateurs dans la population quand la variable explicative associée au coefficient varie d’une unité si elle est continue. Si la variable explicative continue est exprimée en logarithme (chiffre d’affaires d’une entreprise ou revenu d’un foyer), alors le coefficient estimé doit être est divisé par 100 pour obtenir une variation en points de pourcentage. Si le coefficient est associé à une variable catégorielle (par exemple avec des modalités oui/non, marié/célibataire/divorcé) alors il indique la variation moyenne de proportion de donateur quand une modalité considérée se réalise par rapport à la modalité de référence.
 
-• Précisions dans le cas des dons des particuliers L’âge et le revenu sont log-transformés dans les modèles. Le modèle est estimé à partir d’un un échantillon d’un million de foyers tirés au hasard ayant déclaré leurs revenus en 2021. Nous comparons un premier modèle sans retard, c’est-à-dire sans savoir si le foyer a déclaré un don l’an passé, et un second avec. Les résultats présentés restent qualitativement inchangés dans le temps.
+- Précisions dans le cas des dons des particuliers L’âge et le revenu sont log-transformés dans les modèles. Le modèle est estimé à partir d’un un échantillon d’un million de foyers tirés au hasard ayant déclaré leurs revenus en 2021. Nous comparons un premier modèle sans retard, c’est-à-dire sans savoir si le foyer a déclaré un don l’an passé, et un second avec. Les résultats présentés restent qualitativement inchangés dans le temps.
 
-• Précisions dans le cas du mécénat Les secteurs d’activité des entreprises sont conservés comme variables de contrôle, ils sont distingués par 10 sections de la NAF rev. 2. La < générosité = personnelle des actionnaires ou associés est intégrée au modèle dans une variable. Celle-ci est élaborée à partir de l’information sur la détention du capital social des entreprises (liasses 2033F et 2059F) qui identifie les actionnaires et les associés. Les dons qu’ils ont pu faire à l’IR peut alors être connu aussi. Pour les autres catégories d’entreprises comme les ETI et les GE, les liens capitalistiques et les centres décisionnaires sont plus difficiles à déterminer du fait de structures complexes de groupe (filialisation sur plusieurs rangs, holding, contrôle étranger du groupe) ou encore par l’importance du nombre d’actionnaires pour celles ayant fait appel à l’épargne publique.
+- Précisions dans le cas du mécénat Les secteurs d’activité des entreprises sont conservés comme variables de contrôle, ils sont distingués par 10 sections de la NAF rev. 2. La < générosité = personnelle des actionnaires ou associés est intégrée au modèle dans une variable. Celle-ci est élaborée à partir de l’information sur la détention du capital social des entreprises (liasses 2033F et 2059F) qui identifie les actionnaires et les associés. Les dons qu’ils ont pu faire à l’IR peut alors être connu aussi. Pour les autres catégories d’entreprises comme les ETI et les GE, les liens capitalistiques et les centres décisionnaires sont plus difficiles à déterminer du fait de structures complexes de groupe (filialisation sur plusieurs rangs, holding, contrôle étranger du groupe) ou encore par l’importance du nombre d’actionnaires pour celles ayant fait appel à l’épargne publique.
 
 <!-- tableau id=p014-t536 pages=14 -->
 |  |
@@ -660,11 +658,11 @@ Retraitement des dons des particuliers Dans les déclarations des particuliers, 
 
 Trois critères d’identification automatique sont retenus dans une première phase pour sélectionner des observations extrêmes potentiellement aberrantes :
 
-• Ces observations doivent appartenir au dernier percentile d’ordre 10 000 de la distribution ;
+- Ces observations doivent appartenir au dernier percentile d’ordre 10 000 de la distribution ;
 
-• Le ratio de ces observations rapportées au RFR du foyer fiscal est supérieur au dernier centile de la distribution des ratios ;
+- Le ratio de ces observations rapportées au RFR du foyer fiscal est supérieur au dernier centile de la distribution des ratios ;
 
-• Ces observations ont un écart à l’observation directement inférieure supérieur à 100 %, ou être l’observation de rang le plus élevé.
+- Ces observations ont un écart à l’observation directement inférieure supérieur à 100 %, ou être l’observation de rang le plus élevé.
 
 Dans une deuxième phase, un filtrage raisonné de cette sélection automatique permet d’écarter les valeurs qui ne sont pas aberrantes compte tenu de certaines caractéristiques des foyers, et donc ne méritent pas de traitement particulier. Pour les autres, le montant du don est remplacé par une valeur d’imputation déterminée grâce à la médiane des dons rapportés au revenu déclaré.
 

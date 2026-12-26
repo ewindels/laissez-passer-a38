@@ -2921,9 +2921,9 @@ Sont concernés : les EPCI, les réservataires de logements sociaux parmi lesque
 
 Par ailleurs, l’article 86 de la loi de finances pour 2024 modifie certaines dispositions du code de la construction et de l’habitation et prévoit que ne s’appliquent pas aux locataires de logements qui étaient situés au moment de leur emménagement dans un quartier classé en quartier prioritaire de la politique de la ville (QPV sortants) :
 
-- • Le paiement d’un supplément de loyer de solidarité (CCH, art. L. 4413)
+- Le paiement d’un supplément de loyer de solidarité (CCH, art. L. 4413)
 
-- • La perte du droit au maintien dans les lieux (CCH, art. L. 4423-1 et L. 442-3-3)
+- La perte du droit au maintien dans les lieux (CCH, art. L. 4423-1 et L. 442-3-3)
 
 ### PROGRAMME P203 – Infrastructures et services de transports
 

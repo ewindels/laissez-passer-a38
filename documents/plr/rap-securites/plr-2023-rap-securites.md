@@ -2825,11 +2825,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 451 956 596 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6033,11 +6029,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 3 277 315 872 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6658,7 +6650,7 @@ Les données fournies pour 2023 sont des estimations, considérées comme des r�
 
 Pour mémoire, les résultats définitifs seront connus en mai 2024 à l’issue de la phase de consolidation de la base de données de l’ONISR.
 
-##### • sous-indicateur « Nombre annuel des tués en France métropolitaine »
+- sous-indicateur « Nombre annuel des tués en France métropolitaine »
 
 Les résultats quasi-définitifs de l’accidentalité routière en 2023 établis par l’ONISR font état de 3 170 personnes décédées sur les routes de France métropolitaine, soit 74 personnes de moins qu’en 2019 (soit une baisse de -2,3 %) et 97 personnes de moins qu’en 2022 (soit -3 %). La part des hommes reste similaire à celle des années passées avec 77,9 % des personnes tuées (comme en 2022). Depuis la crise sanitaire, la part des usagers vulnérables (piétons, cyclistes, usagers d’EDPm et de deux-roues motorisés) dans la mortalité est devenue prépondérante par rapport à celle des automobilistes, lesquels représentent désormais moins de la moitié des usagers tués (1 525 occupants de véhicules de tourisme, soit 48 %).
 
@@ -6674,7 +6666,7 @@ Enfin la mortalité des piétons diminue en 2023, avec 440 piétons tués (contr
 
 - les 25-34 ans avec 61 tués par million d’habitants de cette classe d’âge. Les classes d’âges connaissant les plus fortes hausses sont les 14-17 ans, avec 117 adolescents tués (25 de plus qu’en 2019), et les 65-74 ans avec 377 tués (60 de plus qu’en 2019). A l’inverse, les 25-34 ans connaissent un recul de la mortalité routière (55 tués de moins qu’en 2019) mais marquent une stabilité par rapport à 2022.
 
-##### • sous-indicateur « Nombre annuel des tués dans les départements d’outre-mer »
+- sous-indicateur « Nombre annuel des tués dans les départements d’outre-mer »
 
 D’après les résultats provisoires, 136 personnes sont décédées sur les routes des départements d’outre-mer, soit 36 de moins qu’en 2022 (-21 %) et 26 de moins qu’en 2019 (-16 %). Les évolutions varient selon les classes d’âge. Entre 2019 et 2023, on observe une légère baisse de la mortalité chez les moins de 18 ans et les 45-54 ans, et une baisse très importante chez les jeunes de 18-24 ans (-69 %). La baisse globale est atténuée par la hausse de la mortalité chez les 25-44 ans et les seniors de 75 ans et plus.
 
@@ -7058,11 +7050,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7438,7 +7426,7 @@ Après correction de ces éléments et hors AENE, le montant des dépenses relev
 
 Les données ci-dessus ne tiennent pas compte des erreurs d’imputation comptable commises en gestion 2023, ni de l’impact des retraits d’AE opérés après clôture d’engagements juridiques antérieurs à 2022. Après corrections et hors AENE, le montant des dépenses de fonctionnement relevant de l’action 03 est de 17 238 272 € en AE et de 16 535 893 € en CP. 1. Examen du permis de conduire : 12 486 690 € en AE et 11 683 279 € en CP
 
-##### – Organisation des examens du permis de conduire : 12 218 911 € en AE et 11 386 334 € en CP
+- Organisation des examens du permis de conduire : 12 218 911 € en AE et 11 386 334 € en CP
 
 Ces dépenses couvrent :
 
@@ -7475,7 +7463,7 @@ Il s’agit des dépenses relatives à la formation initiale post-concours des D
 
 Le coût moyen de la formation initiale pour un DPCSR est de 35 081 € et pour un IPCSR de 34 486 €. Ces coûts n’intègrent pas les frais de déplacement des stagiaires qui sont comptabilisés ci-dessus dans les frais de déplacement des cellules éducation routière des services déconcentrés d’affectation. Le coût moyen de la formation initiale pour un examinateur B est de 15 179 €.
 
-##### – Formation continue des personnels des services déconcentrés : 701 706 € en AE et 679 020 € en CP
+- Formation continue des personnels des services déconcentrés : 701 706 € en AE et 679 020 € en CP
 
 Sous maîtrise d’ouvrage de la DSR, l’INSERR a organisé des formations destinées aux DPCSR et IPCSR déjà en poste.
 
@@ -8891,11 +8879,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 590 789 841 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

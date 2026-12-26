@@ -49,8 +49,6 @@ M. MICKAËL NOGAL et M. JEAN-MARC ZULESI,
 
 Rapporteurs thématiques
 
-——
-
 # TOME II Commentaires des articles
 
 Voir le numéro : 3875 rect.
@@ -548,7 +546,7 @@ CONSOMMATEUR SUR L’IMPACT ENVIRONNEMENTAL DES PRODUITS
 
 Plusieurs dispositifs visent à accroître l’information du consommateur en matière d’impact environnemental des produits et services.
 
-● Les mentions légales, qui permettent d’informer les consommateurs et de les inciter à mieux décrypter un message publicitaire, concernent aujourd’hui de nombreux produits (alimentation, alcool, jeux de hasard…). En matière environnementale, un décret du 28 novembre 2006 (1) prévoit que toute publicité effectuée pour une entreprise du secteur énergétique comporte un message faisant la promotion de l’utilisation rationnelle de l’énergie et incitant aux économies d’énergie (ce message, « l’énergie est notre avenir, économisons-la ! », figure dans l’arrêté du 28 novembre 2006 relatif à la publicité dans le domaine de l’énergie (2)).
+- Les mentions légales, qui permettent d’informer les consommateurs et de les inciter à mieux décrypter un message publicitaire, concernent aujourd’hui de nombreux produits (alimentation, alcool, jeux de hasard…). En matière environnementale, un décret du 28 novembre 2006 (1) prévoit que toute publicité effectuée pour une entreprise du secteur énergétique comporte un message faisant la promotion de l’utilisation rationnelle de l’énergie et incitant aux économies d’énergie (ce message, « l’énergie est notre avenir, économisons-la ! », figure dans l’arrêté du 28 novembre 2006 relatif à la publicité dans le domaine de l’énergie (2)).
 
 (1) Décret n° 2006-1464 du 28 novembre 2006 relatif à la promotion des économies d’énergie dans les messages publicitaires des entreprises du secteur énergétique. (https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000610775/) (2) https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000462516
 
@@ -557,7 +555,7 @@ Plusieurs dispositifs visent à accroître l’information du consommateur en ma
 
 Par ailleurs, l’article 75 de la loi du 24 décembre 2019 d’orientation des mobilités (1) impose un message promotionnel en faveur des mobilités actives pour toute publicité concernant des véhicules terrestres à moteur. Un décret en Conseil d’État fixe les conditions d’application de cette obligation et un arrêté précise les messages diffusés. D’après les informations communiquées à la rapporteure, ces deux textes sont en cours de signature et devraient être publiés très prochainement, au cours du premier trimestre 2021.
 
-● L’information du consommateur concernant les caractéristiques environnementales des produits a été améliorée par la loi du 10 février 2020 relative à la lutte contre le gaspillage et à l’économie circulaire (2), afin de mettre fin aux pratiques commerciales encourageant la surconsommation et le gaspillage. Cette loi prévoit ainsi :
+- L’information du consommateur concernant les caractéristiques environnementales des produits a été améliorée par la loi du 10 février 2020 relative à la lutte contre le gaspillage et à l’économie circulaire (2), afin de mettre fin aux pratiques commerciales encourageant la surconsommation et le gaspillage. Cette loi prévoit ainsi :
 
 - une information obligatoire du consommateur sur les qualités et caractéristiques environnementales des produits, notamment l’incorporation de matière recyclée, l’emploi de ressources renouvelables, la durabilité, la compostabilité, la réparabilité, les possibilités de réemploi, la recyclabilité et la présence de substances dangereuses, de métaux précieux ou de terres rares, à compter du 1er janvier 2022 (article L. 541-9-1 du code de l’environnement) ;
 
@@ -565,7 +563,7 @@ Par ailleurs, l’article 75 de la loi du 24 décembre 2019 d’orientation des 
 
 - la mise en place d’un dispositif d’affichage environnemental des produits et des services (article 15 de la loi du 10 février 2020, modifié par l’article 1er du présent projet de loi). Ce dispositif, qui fait actuellement l’objet d’une expérimentation, doit être renforcé par l’article 1er du présent projet de loi.
 
-● Enfin, les pratiques commerciales déloyales sont interdites, en application de l’article L. 121-1 du code de la consommation. Il s’agit de toute pratique « contraire aux exigences de la diligence professionnelle et [qui] altère ou est susceptible d’altérer de manière substantielle le comportement économique du consommateur normalement informé et raisonnablement attentif et avisé, à l’égard d’un bien ou d’un service ». Cet article permet notamment de lutter contre le « greenwashing » (verdissement), qui consiste à utiliser abusivement des arguments environnementaux faux ou non prouvés pour vendre un produit.
+- Enfin, les pratiques commerciales déloyales sont interdites, en application de l’article L. 121-1 du code de la consommation. Il s’agit de toute pratique « contraire aux exigences de la diligence professionnelle et [qui] altère ou est susceptible d’altérer de manière substantielle le comportement économique du consommateur normalement informé et raisonnablement attentif et avisé, à l’égard d’un bien ou d’un service ». Cet article permet notamment de lutter contre le « greenwashing » (verdissement), qui consiste à utiliser abusivement des arguments environnementaux faux ou non prouvés pour vendre un produit.
 
 En septembre 2016, le tribunal de grande instance (TGI) de Versailles a ainsi condamné la société FMC Automobiles (enseigne Ford) pour pratique commerciale trompeuse, à la suite de la diffusion sur son site internet de
 
@@ -1181,7 +1179,7 @@ Le dispositif « Stop pub » visant à apposer une mention de refus de réceptio
 <!-- p. 56 -->
 <!-- entete-page: — 56 — -->
 
-● La loi du 10 février 2020 relative à la lutte contre le gaspillage et à l’économie circulaire, dite loi « AGEC », a renforcé la réglementation relative aux imprimés publicitaires :
+- La loi du 10 février 2020 relative à la lutte contre le gaspillage et à l’économie circulaire, dite loi « AGEC », a renforcé la réglementation relative aux imprimés publicitaires :
 
 - depuis le 1er janvier 2021, le non-respect du dispositif « Stop pub » est passible de l’amende prévue pour les contraventions de cinquième classe, à savoir 1 500 euros pour les personnes physiques et 7 500 euros pour les personnes morales, en application de l’article L. 541-15-15 du code de l’environnement ;
 
@@ -1193,7 +1191,7 @@ Le dispositif « Stop pub » visant à apposer une mention de refus de réceptio
 
 Il conviendrait de réaliser un bilan des nouvelles sanctions entrées en vigueur afin d’en mesurer les impacts quant au respect de la volonté des particuliers de ne pas recevoir des publicités non adressées.
 
-● En 2020, l’Agence de la transition écologique (ADEME) a réalisé une enquête en ligne concernant les imprimés publicitaires sans adresse et le dispositif « Stop pub ». Les principales parties prenantes – collectivités, annonceurs, papetiers, imprimeurs, acteurs de la distribution en boîte aux lettres, acteurs du recyclage, organisations non-gouvernementales et associations environnementales – ont été associées à cette enquête au sein d’un groupe de travail.
+- En 2020, l’Agence de la transition écologique (ADEME) a réalisé une enquête en ligne concernant les imprimés publicitaires sans adresse et le dispositif « Stop pub ». Les principales parties prenantes – collectivités, annonceurs, papetiers, imprimeurs, acteurs de la distribution en boîte aux lettres, acteurs du recyclage, organisations non-gouvernementales et associations environnementales – ont été associées à cette enquête au sein d’un groupe de travail.
 
 Il est apparu que les imprimés publicitaires sans adresse présentent un intérêt pour une majorité de répondants et que le dispositif « Stop pub » constitue un outil globalement efficace, répondant aux attentes des particuliers. Toutefois, l’enquête a également mis en avant que ces imprimés contribuent à susciter, chez la moitié des personnes interrogées, des envies d’achat ne pouvant être concrétisées pour des raisons financières. Environ 40 % des personnes interrogées considèrent recevoir une quantité trop importante de publicités, indiquent les jeter sans y avoir prêté attention au moins une fois par semaine et considèrent qu’ils constituent une source de gaspillage inutile. Par ailleurs, trois répondants sur cinq ayant apposé un dispositif « Stop pub » continuent à en recevoir. S’agissant d’un système reposant sur la publicité acceptée (type « Oui pub »), 70 % des répondants étaient favorables à ce qu’un tel dispositif soit testé et appliqué dans leur commune.
 
@@ -1324,9 +1322,9 @@ III.  LES TRAVAUX DE LA COMMISSION SPÉCIALE
 
 - préciser que l’interdiction de fournir un échantillon à un consommateur s’applique uniquement lorsque celui-ci n’en fait pas la demande. Il supprime donc le terme de « demande expresse », qui pose des difficultés en termes de traçabilité et de recueil des données ;
 
-# – exclure du dispositif les échantillons contenus dans la presse ;
+- exclure du dispositif les échantillons contenus dans la presse ;
 
-# – préciser que les publications de presse ne constituent pas un échantillon ;
+- préciser que les publications de presse ne constituent pas un échantillon ;
 
 - renvoyer les modalités d’application de l’article à un décret.
 
@@ -1601,9 +1599,7 @@ De nouvelles dispositions applicables à certaines catégories de biens meubles 
 
 - pour les équipements électriques et électroniques (EEE) et les éléments d’ameublement, les pièces détachées indispensables à l’utilisation du bien sont réputées non disponibles lorsque cette information n’est pas fournie au vendeur par le fabricant ou l’importateur ;
 
-- pour les producteurs d’équipements électroménagers, de petits équipements informatiques et de télécommunications, d’écrans et de moniteurs, les pièces détachées « doivent être disponibles pendant une durée fixée
-
-(1) Les règlements d’exécution de la directive 2009/125/CE du Parlement européen et du Conseil du 21 octobre
+- pour les producteurs d’équipements électroménagers, de petits équipements informatiques et de télécommunications, d’écrans et de moniteurs, les pièces détachées « doivent être disponibles pendant une durée fixée (1) Les règlements d’exécution de la directive 2009/125/CE du Parlement européen et du Conseil du 21 octobre
 
 2009 établissant un cadre pour la fixation d’exigences en matière d’écoconception applicables aux produits liés à l’énergie prévoient un délai de livraison des pièces détachées par le fabricant de 15 jours ouvrables pour certaines catégories de produits (appareils de réfrigération, lave-linge, lave-vaisselle ménagers). Ces dispositions entrent en vigueur le 1er mars 2021.
 
@@ -1888,9 +1884,7 @@ L’article L. 2152-7 du code de la commande publique dispose que le marché est
 
 - soit il se fonde sur un critère unique qui peut être soit le prix, sous certaines conditions, soit le coût, « déterminé selon une approche globale qui peut être fondée sur le coût du cycle de vie » ;
 
-- soit il se fonde sur une pluralité de critères non discriminatoires, parmi lesquels figurent le critère du prix ou du coût et un ou plusieurs autres critères
-
-(1) https://www.lecese.fr/sites/default/files/pdf/Etudes/2018/2018_06_commande_publique_responsable.pdf comprenant des aspects qualitatifs, environnementaux ou sociaux. Les performances en matière de protection de l’environnement figurent dans la liste non exhaustive d’exemples de critères donnés par cet article R. 2152-7.
+- soit il se fonde sur une pluralité de critères non discriminatoires, parmi lesquels figurent le critère du prix ou du coût et un ou plusieurs autres critères (1) https://www.lecese.fr/sites/default/files/pdf/Etudes/2018/2018_06_commande_publique_responsable.pdf comprenant des aspects qualitatifs, environnementaux ou sociaux. Les performances en matière de protection de l’environnement figurent dans la liste non exhaustive d’exemples de critères donnés par cet article R. 2152-7.
 
 <!-- p. 89 -->
 <!-- entete-page: — 89 — -->
@@ -2168,9 +2162,7 @@ Certaines dispositions législatives permettent déjà la prise en compte des en
 
 - l’article L. 2315-45 du code du travail dispose qu’un accord d’entreprise peut prévoir la mise en place de commissions pour l’examen de problèmes particuliers au sein du CSE, en plus de certaines commissions obligatoirement mises en place au-delà d’un certain effectif. Les CSE peuvent dès lors créer des commissions affectées aux questions environnementales ;
 
-- selon les dispositions supplétives applicables, les sociétés soumises à la déclaration de performance extra-financière doivent intégrer dans leur BDES les informations en matière environnementale présentées dans cette même déclaration ainsi que transmettre le rapport de gestion contenant ladite déclaration
-
-(1) Article L. 2312-21 du code du travail (2) Article L. 2312-36 du code du travail. Ces dispositions sont complétées par voie réglementaire dans le cadre de l’information-consultation relative à la situation économique et financière de l’entreprise (1).
+- selon les dispositions supplétives applicables, les sociétés soumises à la déclaration de performance extra-financière doivent intégrer dans leur BDES les informations en matière environnementale présentées dans cette même déclaration ainsi que transmettre le rapport de gestion contenant ladite déclaration (1) Article L. 2312-21 du code du travail (2) Article L. 2312-36 du code du travail. Ces dispositions sont complétées par voie réglementaire dans le cadre de l’information-consultation relative à la situation économique et financière de l’entreprise (1).
 
 <!-- p. 101 -->
 <!-- entete-page: — 101 — -->
@@ -3091,7 +3083,7 @@ Le deuxième axe affiché par la demande d’habilitation est d’« améliorer 
 
 Il s’agit de répondre aux principales critiques qui se sont élevées depuis dix ans contre le code minier, en introduisant de nouvelles garanties dans le droit actuel.
 
-● La plus importante de ces innovations serait la prise en compte de tous les enjeux et tous les intérêts à protéger au bon moment, c’est-à-dire à chacun des stades de la vie juridique d’une mine, et ce, dès le premier titre minier sollicité. La nouvelle procédure pourrait se dérouler ainsi :
+- La plus importante de ces innovations serait la prise en compte de tous les enjeux et tous les intérêts à protéger au bon moment, c’est-à-dire à chacun des stades de la vie juridique d’une mine, et ce, dès le premier titre minier sollicité. La nouvelle procédure pourrait se dérouler ainsi :
 
 - L’octroi, l’extension ainsi que la prolongation d’un titre de recherches ou d’un titre d’exploitation seraient systématiquement précédés d’une « analyse environnementale, économique et sociale ». (« (c) Imposant la réalisation d’une analyse environnementale, économique et sociale préalablement aux décisions individuelles »).
 
@@ -3123,7 +3115,7 @@ En informant mieux les populations concernées sur les enjeux, les effets de l�
 
 Enfin, un projet minier mieux concerté est aussi une mine mieux encadrée.
 
-● Une autre innovation forte serait de permettre à l’autorité compétente de tirer toutes les conséquences de ces évaluations préalables. (« a) Révisant les conditions d’octroi, de prolongation ou de refus des demandes de titres miniers, de recherches ou d’exploitation, afin, notamment, de pouvoir refuser une demande de titre en cas de doute sérieux sur la possibilité de conduire l’exploration ou l’exploitation du gisement sans porter une atteinte grave aux intérêts protégés au titre de la réglementation minière »).
+- Une autre innovation forte serait de permettre à l’autorité compétente de tirer toutes les conséquences de ces évaluations préalables. (« a) Révisant les conditions d’octroi, de prolongation ou de refus des demandes de titres miniers, de recherches ou d’exploitation, afin, notamment, de pouvoir refuser une demande de titre en cas de doute sérieux sur la possibilité de conduire l’exploration ou l’exploitation du gisement sans porter une atteinte grave aux intérêts protégés au titre de la réglementation minière »).
 
 Elle pourrait ainsi :
 
@@ -3135,7 +3127,7 @@ Le code minier actuel interdit en effet le recours aux techniques par fracturati
 
 Présenter les capacités techniques et financières pour faire ne suffirait donc plus ; en revanche, une raison environnementale pourrait justifier le refus de délivrer un titre minier. Cela représente une véritable révolution culturelle pour le secteur minier. Les professionnels auditionnés préféreraient la référence à « un risque avéré », plus facile à cerner – et plus improbable. Mais la notion de doute sérieux existe en droit et elle imposera en tout état de cause à l’autorité administrative de motiver sa décision e de la fonder sur des raisons sérieuses.
 
-● Comme aujourd’hui, l’instruction de la demande d’autorisation des travaux miniers (AOT) devra prendre en compte leurs impacts sur les intérêts protégés.
+- Comme aujourd’hui, l’instruction de la demande d’autorisation des travaux miniers (AOT) devra prendre en compte leurs impacts sur les intérêts protégés.
 
 <!-- p. 146 -->
 <!-- entete-page: — 146 — -->
@@ -3192,7 +3184,7 @@ L’étude d’impact du projet de loi précise que l’habilitation permettra n
 
 Elle a surtout deux axes principaux de réforme : simplifier les procédures pour les petits projets miniers ultramarins et accentuer encore la lutte contre l’orpaillage illégal en Guyane.
 
-● « 3° e) Révisant les régimes juridiques applicables aux autorisations et aux permis d’exploitation dans les collectivités d’outre-mer, notamment en ce qui concerne les projets miniers de petite taille et en révisant l’encadrement juridique des projets miniers comportant l’utilisation du domaine public ou privé de l’État ».
+- « 3° e) Révisant les régimes juridiques applicables aux autorisations et aux permis d’exploitation dans les collectivités d’outre-mer, notamment en ce qui concerne les projets miniers de petite taille et en révisant l’encadrement juridique des projets miniers comportant l’utilisation du domaine public ou privé de l’État ».
 
 Lorsque le code minier a été étendu aux départements d’outre-mer (Guyane, Guadeloupe, Martinique, La Réunion et plus tard Mayotte), la loi avait distingué deux régimes : celui des autorisations d’exploitation (AEX) et des permis d’exploitation (PEX), destinés aux artisans et aux PMI, et le droit commun des procédures nationales (PER et concessions) applicables aux autres opérateurs.
 
@@ -3211,7 +3203,7 @@ Toutefois, ces évolutions seront définitivement arrêtées quand seront connus
 
 Auditionnée par le rapporteur, l’Association des communes et collectivités d’outre-Mer (ACCD’OM) observe que les PME auraient également besoin d’une aide pour réaliser des études de qualité.
 
-● « 4° Adopter des mesures destinées à mieux encadrer l’activité minière en matière d’or »
+- « 4° Adopter des mesures destinées à mieux encadrer l’activité minière en matière d’or »
 
 - « a) Révisant les dispositions relatives au schéma départemental d’orientation minière de Guyane, et en renforçant l’association des communautés d’habitants aux décisions sur les demandes de titres ou d’autorisations miniers en Guyane »
 
@@ -3265,7 +3257,7 @@ Il s’agit de favoriser ces réhabilitations mais non d’inscrire dans la loi 
 
 \4.  Moderniser le code minier
 
-● « 3° Moderniser le droit minier »
+- « 3° Moderniser le droit minier »
 
 - « a) Révisant la terminologie des titres et autorisations miniers ainsi que les modalités d’instruction des demandes »
 
@@ -3336,7 +3328,7 @@ La redevance tréfoncière est due par le concessionnaire aux propriétaires de 
 
 Le rapporteur relève toutefois que cette réforme devrait être l’occasion d’interroger les actuels dispositifs de taxes et redevances (redevances départementale et communale, taxe spéciale sur l’or en Guyane au Conseil régional) qui sont censés apporter une forme de compensation ou de participation financière aux communes riveraines. Leur insuffisance et leur répartition déséquilibrée ont été dénoncées par toutes les collectivités auditionnées par votre rapporteur.
 
-● « 5° Clarifier certaines dispositions du code minier »
+- « 5° Clarifier certaines dispositions du code minier »
 
 - « a) Révisant et harmonisant les modalités de prorogation des droits miniers »
 
@@ -3378,7 +3370,7 @@ La disposition parle d’elle-même.
 <!-- p. 156 -->
 <!-- entete-page: — 156 — -->
 
-● Enfin, les derniers alinéas du présent projet d’habilitation proposent de :
+- Enfin, les derniers alinéas du présent projet d’habilitation proposent de :
 
 - prendre les mesures nécessaires à l’adaptation de la réforme aux outre-mer et à leurs spécificités juridiques ;
 
@@ -3630,7 +3622,7 @@ L’ordonnance n° 2021-236 rappelle enfin que l’activité d’autoconsommatio
 <!-- p. 168 -->
 <!-- entete-page: — 168 — -->
 
-# – et l’ordonnance n° 2021-237 transposant la directive (UE) 2019/944 et prenant des mesures d’adaptation au règlement (UE) 2019/943.
+- et l’ordonnance n° 2021-237 transposant la directive (UE) 2019/944 et prenant des mesures d’adaptation au règlement (UE) 2019/943.
 
 Elle introduit d’abord plusieurs dispositions intéressantes pour les consommateurs, relatives à l’information sur les tarifs, aux conditions de changement de fournisseur, à la création d’offres de tarification dynamique, qui refléteront les variations de prix sur les marchés, mais resteront encadrées (surveillance de la Commission de régulation de l’énergie, information préalable sur les coûts et les risques liés à ces offres, dispositif d’alerte en cas de variation significative des prix).
 
@@ -3877,9 +3869,7 @@ Le I de l’article 73 de la loi d’orientation des mobilités (LOM) a fixé un
 
 Pour parvenir à cet objectif, le II de l’article 73 de la LOM fixe deux objectifs intermédiaires :
 
-- une hausse de la part des véhicules à faibles et très faibles émissions parmi les ventes de voitures particulières et de véhicules utilitaires légers neufs, permettant, en 2030, de remplir les objectifs fixés par la réglementation
-
-(1) Dans le calcul des émissions spécifiques moyennes, ces voitures comptent :
+- une hausse de la part des véhicules à faibles et très faibles émissions parmi les ventes de voitures particulières et de véhicules utilitaires légers neufs, permettant, en 2030, de remplir les objectifs fixés par la réglementation (1) Dans le calcul des émissions spécifiques moyennes, ces voitures comptent :
 
 - pour 2 voitures particulières en 2020 ;
 
@@ -4383,15 +4373,15 @@ Certains acteurs du secteur des transports, dont les véhicules sont immatricul�
 
 - des exploitants de transport public routier en commun de voyageurs qui, en application de l’article 265 octies du code des douanes, bénéficient du remboursement d’une fraction de TICPE correspondant :
 
-● soit à la différence entre le tarif général de TICPE applicable et un tarif sectoriel de 39,19 euros par hectolitre de gazole ;
+- soit à la différence entre le tarif général de TICPE applicable et un tarif sectoriel de 39,19 euros par hectolitre de gazole ;
 
-● soit à un taux moyen de remboursement calculé par pondération des différents taux votés par les régions. Cette solution permet un remboursement simplifié pour les transporteurs ayant acquis leur carburant dans au moins trois régions différentes du territoire, un taux forfaitaire unique s’appliquant alors, qui correspond à la moyenne pondérée des remboursements régionalisés au titre de l’année de consommation ;
+- soit à un taux moyen de remboursement calculé par pondération des différents taux votés par les régions. Cette solution permet un remboursement simplifié pour les transporteurs ayant acquis leur carburant dans au moins trois régions différentes du territoire, un taux forfaitaire unique s’appliquant alors, qui correspond à la moyenne pondérée des remboursements régionalisés au titre de l’année de consommation ;
 
 - des transporteurs routiers de marchandises ayant un poids total en charge autorisé au moins égal à 7,5 tonnes qui, en application de l’article 265 septies du code des douanes, bénéficient du remboursement d’une fraction de TICPE correspondant :
 
-● soit à la différence entre le tarif général de TICPE applicable et un tarif sectoriel de 45,19 euros par hectolitre de gazole ;
+- soit à la différence entre le tarif général de TICPE applicable et un tarif sectoriel de 45,19 euros par hectolitre de gazole ;
 
-● soit à un taux moyen de remboursement calculé, comme pour le transport public routier en commun de voyageurs, par pondération des différents taux votés par les régions.
+- soit à un taux moyen de remboursement calculé, comme pour le transport public routier en commun de voyageurs, par pondération des différents taux votés par les régions.
 
 Jusqu’au 31 décembre 2014, le tarif du gazole professionnel était de 39,19 euros par hectolitre pour le transport de voyageurs et de marchandises ; ce tarif a augmenté pour le seul transport de marchandises de 4 euros par hectolitre en 2015 – passant à 43,19 euros par hectolitre – dans l’objectif de compenser l’abandon de l’écotaxe poids lourds. Le tarif a augmenté à nouveau dans la loi de finances pour 2020 de 2 euros par hectolitre – passant à 45,19 euros – dans l’objectif d’augmenter le plafond de la fraction de TICPE affectée à l’AFITF.
 
@@ -5653,7 +5643,7 @@ L’article 1er de la loi n° 2010-788 du 12 juillet 2010 portant engagement nat
 
 Ces obligations figurent aujourd’hui à l’article L. 126-31 du code de la construction et de l’habitation. Celui-ci prévoit les règles suivantes :
 
-# – les bâtiments équipés d’une installation collective de chauffage ou de refroidissement sont globalement soumis à l’obligation d’établir un DPE ;
+- les bâtiments équipés d’une installation collective de chauffage ou de refroidissement sont globalement soumis à l’obligation d’établir un DPE ;
 
 - pour les bâtiments d’habitation collective en copropriété de cinquante lots ou plus, dont la date de dépôt de demande de permis de construire est antérieure au 1er juin 2001, l’obligation de DPE est remplacée par une obligation, plus contraignante, d’établir un audit énergétique. Initialement, le projet de loi de la loi Grenelle 2 prévoyait simplement une obligation globale de réaliser un DPE dans l’ensemble des bâtiments équipés d’une installation collective de chauffage ou de refroidissement. Dans l’objectif de renforcer la qualité des informations obtenues en matière de performance énergétique dans les grandes copropriétés, un amendement de la commission des affaires économiques de l’Assemblée nationale a apporté une distinction entre les obligations de DPE et les obligations de d’audit énergétique. À l’époque, cette modification avait été motivée du fait de la fiabilité insuffisante du DPE.
 
@@ -6302,7 +6292,7 @@ Les alinéas 6 à 20 substituent à la rédaction actuelle de l’article 14-2 d
 
 Il est ainsi prévu que, dans un délai de quinze ans à compter de la date de réception des travaux de construction de l’immeuble, un projet de PPT est élaboré dans les immeubles à destination partielle ou totale d’habitation (alinéa 7). Ce projet de PPT comprend, à partir de l’analyse du bâti et des équipements de l’immeuble ainsi qu’à partir du DPE collectif prévu à l’article 40 du présent projet de loi, 3 types d’information (alinéas 7 à 11) :
 
-# – la liste des travaux nécessaires à la sauvegarde de l’immeuble, à la préservation de la santé et de la sécurité des occupants et à la réalisation d’économies d’énergie ;
+- la liste des travaux nécessaires à la sauvegarde de l’immeuble, à la préservation de la santé et de la sécurité des occupants et à la réalisation d’économies d’énergie ;
 
 - une estimation sommaire du coût de ces travaux et leur hiérarchisation ;
 
@@ -6344,7 +6334,7 @@ Les alinéas 23 à 26 prévoient les dépenses auxquelles ce fonds peut concouri
 
 - les travaux décidés en cas d’urgence par le syndic en vertu des dispositions prévues au troisième alinéa de l’article 18 de la loi de 1965 ;
 
-# – les travaux nécessaires à la sauvegarde de l’immeuble, à la préservation de la santé et de la sécurité des occupants et à la réalisation d’économie d’énergie non prévus dans le PPT.
+- les travaux nécessaires à la sauvegarde de l’immeuble, à la préservation de la santé et de la sécurité des occupants et à la réalisation d’économie d’énergie non prévus dans le PPT.
 
 Il convient de relever que cette liste est davantage précise et resserrée que la version actuelle prévue à l’article 14-2, selon laquelle le fonds de travaux permet de financer toute dépense liée aux obligations légales ou réglementaires ainsi que toutes dépenses pour travaux décidées par l’assemblée générale des copropriétaires. L’objectif est de corréler plus directement le fonds de travaux à l’éventuel plan pluriannuel de travaux adopté en recentrant ses dépenses sur les travaux relatifs à la sécurité, à la salubrité et à la réduction de la consommation d’énergie.
 
@@ -7150,9 +7140,7 @@ Son objectif est de parvenir à un équilibre qui vise l’effectivité de la me
 
 A.  LES MODIFICATIONS APPORTÉES AUX DOCUMENTS D’AMÉNAGEMENT RÉGIONAUX
 
-• Insertion au nombre des objectifs du SRADDET de la lutte contre
-
-l’artificialisation des sols
+- Insertion au nombre des objectifs du SRADDET de la lutte contre l’artificialisation des sols
 
 Le a du 1° du I insère la « lutte contre l’artificialisation des sols » parmi les matières, énumérées au deuxième alinéa de l’article L. 4251-1 du code général des
 
@@ -7161,9 +7149,7 @@ Le a du 1° du I insère la « lutte contre l’artificialisation des sols » pa
 <!-- p. 331 -->
 <!-- entete-page: — 331 — -->
 
-• Insertion au SRADDET d’une trajectoire et d’un objectif chiffré
-
-maximal d’artificialisation
+- Insertion au SRADDET d’une trajectoire et d’un objectif chiffré maximal d’artificialisation
 
 Le b du 1° du I insère deux nouveaux éléments au SRADDET :
 
@@ -7175,9 +7161,7 @@ Le 1° du III détermine que la première période décennale retenue pour les d
 
 Le 2° du III précise que sur cette période, le rythme maximal d’artificialisation des sols défini par le SRADDET ne peut dépasser la moitié de la consommation d’espace observée sur les années 2011-2021.
 
-• Insertion au PADDUC, aux SAR et au SDRIF d’une trajectoire et
-
-d’un objectif décennal de réduction du rythme de l’artificialisation
+- Insertion au PADDUC, aux SAR et au SDRIF d’une trajectoire et d’un objectif décennal de réduction du rythme de l’artificialisation
 
 Le 2° du I intègre, dans les dispositions qui régissent le contenu du PADDUC, une trajectoire permettant d’atteindre l’absence de toute artificialisation nette ainsi qu’un objectif de réduction du rythme de l’artificialisation défini par périodes décennales.
 
@@ -7187,9 +7171,7 @@ Le 1° du II intègre des dispositions identiques au SDRIF.
 
 B.  LES MODIFICATIONS APPORTÉES AUX DOCUMENTS DE PLANIFICATION TERRITORIAUX
 
-• Insertion au SCoT d’une trajectoire et d’un objectif chiffré maximal
-
-d’artificialisation
+- Insertion au SCoT d’une trajectoire et d’un objectif chiffré maximal d’artificialisation
 
 Le 2° du II concerne les dispositions relatives au SCoT dans leur rédaction résultant des ordonnances nos 2020-744 et 2020-745 du 17 juin 2020, qui entrera en vigueur le 1er avril 2021.
 
@@ -7202,9 +7184,7 @@ Il est intégré au sein du projet d’aménagement stratégique (PAS), qui cons
 
 Le taux de réduction du rythme est calculé par rapport à la consommation d’espace constatée sur la période décennale précédente. Il tient compte – et peut donc être rehaussé, dans des modalités qui seront déterminées par voie réglementaire – de la vacance de locaux et de la disponibilité de zones déjà artificialisées.
 
-• Subordination dans le SCoT de l’ouverture à l’urbanisation de
-
-nouveaux secteurs à une double condition
+- Subordination dans le SCoT de l’ouverture à l’urbanisation de nouveaux secteurs à une double condition
 
 Le 3° du II complète les dispositions qui précèdent en précisant dans le document d’orientation et d’objectifs (DOO) du SCoT les modalités concrètes pour l’application des dispositions intégrées à son projet d’aménagement stratégique (PAS).
 
@@ -7216,9 +7196,7 @@ L’article L. 141-8 du code de l’urbanisme dans sa rédaction devant entrer e
 
 L’étude de densification est un nouveau document qui devra être réalisé par l’autorité compétente pour l’élaboration du PLU. Pour rappel (cf. supra), les dispositions du DOO sont opposables au PLU dans un lien de compatibilité. Le DOO a donc vocation à définir les secteurs préférentiels pour l’ouverture à l’urbanisation nouvelle. Le PLU pourra s’appuyer sur ces secteurs pour déployer sa stratégie de développement territorial, après avoir précisé les besoins et évalué les capacités de construction au sein des espaces déjà urbanisés.
 
-• Encadrement de la détermination dans le PLU des objectifs de
-
-modération de la consommation de l’espace et de lutte contre l’étalement urbain
+- Encadrement de la détermination dans le PLU des objectifs de modération de la consommation de l’espace et de lutte contre l’étalement urbain
 
 Le a du 4° du II précise les modalités de la détermination des objectifs de modération de la consommation de l’espace et de lutte contre l’étalement urbain qui doit être effectuée par la commune ou l’établissement public de coopération intercommunale compétent au moment où il élabore le projet d’aménagement et de développement durables (PADD) de son plan local d’urbanisme, le cas échéant intercommunal [PLU(i)].
 
@@ -7227,7 +7205,7 @@ Le a du 4° du II précise les modalités de la détermination des objectifs de 
 
 C’est par rapport à l’objectif de réduction du rythme de l’artificialisation des sols fixé par le SCoT ou, en l’absence de SCoT, par le document régional pertinent (cf. supra), que seront fixés ces objectifs : l’article détermine qu’ils devront permettre d’atteindre le taux de réduction.
 
-• Subordination dans le PLU(i) de l’ouverture à l’urbanisation de sols
+- Subordination dans le PLU(i) de l’ouverture à l’urbanisation de sols
 
 ENAF à la justification que la capacité de construire et d’aménager est déjà mobilisée dans les espaces urbanisés
 
@@ -7235,13 +7213,11 @@ Le b du 4° du II impose que le PADD du PLU contienne une obligation de subordon
 
 L’autorité qui élabore le PADD tient compte, pour justifier l’ouverture à urbanisation d’un nouvel espace, de la capacité à mobiliser les locaux vacants, les friches et les espaces déjà urbanisés.
 
-• Insertion de dispositions similaires dans la carte communale
+- Insertion de dispositions similaires dans la carte communale
 
 Le 5° du II intègre aux dispositions sur la carte communale, qui figurent à l’article L. 161-3 du code l’urbanisme, des dispositions similaires à celles qui concernent le PLU.
 
-• Dispositions portant modification de tous les documents mentionnés
-
-à l’article afin de les amener à satisfaire l’objectif d’absence de toute artificialisation nette
+- Dispositions portant modification de tous les documents mentionnés à l’article afin de les amener à satisfaire l’objectif d’absence de toute artificialisation nette
 
 Le 1° du IV organise la modification des SRADDET dans les six mois à compter de l’entrée en vigueur de la loi.
 
@@ -7262,7 +7238,7 @@ Le 6° du IV organise l’engagement de la modification du PLU(i) dans un délai
 
 Le 7° du IV organise l’engagement de la modification de la carte communale dans un délai de trois mois à compter de l’entrée en vigueur du SCoT modifié. En l’absence de SCoT, l’engagement de la modification de la carte communale doit avoir lieu dans un délai de trois mois à compter de l’entrée en vigueur du document d’aménagement régional modifié.
 
-• Dispositions de sanction en cas d’absence de modification
+- Dispositions de sanction en cas d’absence de modification
 
 Le 8° du IV organise les modalités d’intégration des objectifs aux documents territoriaux en cas d’absence d’adaptation des documents d’aménagement régionaux. Si ces documents n’ont pas été adaptés dans les dix mois à compter de la publication de la présente loi, les documents territoriaux (SCoT, PLU(i), carte communale) doivent intégrer directement les objectifs décrits.
 
@@ -7776,23 +7752,17 @@ Le présent article modifie l’article L. 752-6 du code de commerce, qui préci
 
 Il insère audit article un nouveau principe général de l’appréciation de la CDAC, selon lequel elle ne peut délivrer une autorisation d’exploitation commerciale lorsque l’implantation ou l’extension de surface commerciale envisagée engendre une artificialisation des sols.
 
-• Impossibilité de l’octroi d’une AEC pour les projets commerciaux
-
-ayant une surface totale de vente supérieure à 10 000 m² et entraînant une artificialisation des sols
+- Impossibilité de l’octroi d’une AEC pour les projets commerciaux ayant une surface totale de vente supérieure à 10 000 m² et entraînant une artificialisation des sols
 
 En vertu de l’alinéa 8, cette impossibilité de délivrer une AEC est absolue en ce qui concerne les projets ayant une surface de vente supérieure à 10 000 mètres carrés (m²). Cette disposition signifie donc notamment la fin, pour l’avenir, des centres régionaux classés comme « régionaux » (surface de vente supérieure à 40 000 m²) et « super-régionaux » (surface de vente supérieure à 80 000 m²).
 
-• Conditionnement de l’octroi d’une AEC pour les projets
-
-commerciaux ayant une surface totale de vente inférieure à 10 000 m² et entraînant une artificialisation des sols
+- Conditionnement de l’octroi d’une AEC pour les projets commerciaux ayant une surface totale de vente inférieure à 10 000 m² et entraînant une artificialisation des sols
 
 En vertu des alinéas 3 à 7, l’AEC peut être délivrée, pour les projets ayant une surface de vente inférieure à 10 000 m² et qui répondent à un ou plusieurs critères suivants :
 
 - le projet s’insère dans le périmètre d’une opération de revitalisation du territoire (ORT) ou dans un quartier prioritaire de la politique de la ville (QPV) ;
 
-- le projet est adéquat au type d’urbanisation du secteur, c’est-à-dire à la morphologie urbaine du secteur d’implantation, et s’inscrit en continuité avec le
-
-(1) En effet, la faculté d’auto-saisine de la Commission nationale de l’aménagement commercial repose quant à elle uniquement sur la surface totale de vente de l’équipement commercial à réaliser. Or celle-ci n’est pas systématiquement corrélée à la quantité totale de foncier que consomme le projet, puisque la surface commerciale peut intégrer une densité élevée de bâti ou la mutualisation des espaces.
+- le projet est adéquat au type d’urbanisation du secteur, c’est-à-dire à la morphologie urbaine du secteur d’implantation, et s’inscrit en continuité avec le (1) En effet, la faculté d’auto-saisine de la Commission nationale de l’aménagement commercial repose quant à elle uniquement sur la surface totale de vente de l’équipement commercial à réaliser. Or celle-ci n’est pas systématiquement corrélée à la quantité totale de foncier que consomme le projet, puisque la surface commerciale peut intégrer une densité élevée de bâti ou la mutualisation des espaces.
 
 <!-- p. 358 -->
 <!-- entete-page: — 358 — -->
@@ -7938,13 +7908,11 @@ Le dispositif proposé vise à mieux assurer l’intégration des zones d’acti
 
 Le 1° du I crée une nouvelle section 4 dans le code de l’urbanisme relatif aux zones d’activité économique :
 
-• Définition de la zone d’activité économique
+- Définition de la zone d’activité économique
 
 L’article L. 318-8-1 (nouveau) définit la catégorie des zones d’activité économique, qui comprend les zones d’activité industrielle, commerciale, tertiaire, artisanale, touristique, portuaire ou aéroportuaire, qui sont évoquées dans plusieurs dispositions du code général des collectivités territoriales (2) (alinéa 5).
 
-• Création d’une obligation, à la charge de l’EPCI, d’établir un
-
-inventaire des ZAE relevant de sa compétence
+- Création d’une obligation, à la charge de l’EPCI, d’établir un inventaire des ZAE relevant de sa compétence
 
 L’article L. 318-8-2 (nouveau) confie, à l’EPCI chargée de la création, de l’aménagement et de la gestion des ZAE, la charge obligatoire d’en établir l’inventaire (alinéa 6). L’inventaire, qui est actualisé au minimum tous les six ans (alinéa 12), est mis en consultation auprès des propriétaires et occupants de la zone, puis transmis aux autorités compétentes en matière de SCoT, de PLU et de PLH
 
@@ -7961,17 +7929,13 @@ L’article L. 318-8-2 (nouveau) confie, à l’EPCI chargée de la création, d
 
 3° le taux de vacance au sein de la zone, calculé en rapportant au nombre total d’unités foncières dans la zone celui des unités foncières non affectées à une activité entrant dans le champ de la cotisation foncière des entreprises (alinéa 10).
 
-• Insertion de l’organisation de la mutation des activités économiques
-
-parmi les opérations d’aménagement
+- Insertion de l’organisation de la mutation des activités économiques parmi les opérations d’aménagement
 
 Le 3° du I modifie l’article L. 300-1 du code de l’urbanisme, qui définit les principes généraux de l’aménagement et constitue un socle pour de nombreux articles qui se réfèrent à son champ. En effet, les opérations d’aménagement peuvent concerner une série de domaines ici énumérés : la mise en œuvre d’un projet urbain, la politique locale de l’habitat, le maintien, l’extension ou l’accueil d’activités économiques, le développement des loisirs et du tourisme, la réalisation d’équipements collectifs, la réalisation de locaux de recherche ou d’enseignement supérieur, la lutte contre l’insalubrité et l’habitat indigne ou dangereux, le renouvellement urbain, et la sauvegarde et la mise en valeur du patrimoine bâti ou non bâti et des espaces naturels.
 
 Le présent alinéa y ajoute l’organisation de la mutation des activités économiques (alinéa 14).
 
-• Octroi au préfet, au maire et au président d’EPCI de la faculté
-
-d’imposer des travaux d’office pour la réhabilitation des locaux vacants aux propriétaires dans une ZAE située dans le périmètre d’un PPA ou d’une ORT, sous peine d’expropriation
+- Octroi au préfet, au maire et au président d’EPCI de la faculté d’imposer des travaux d’office pour la réhabilitation des locaux vacants aux propriétaires dans une ZAE située dans le périmètre d’un PPA ou d’une ORT, sous peine d’expropriation
 
 Le 4° du I insère un article L. 300-8 (nouveau) au code de l’urbanisme (alinéa 15). Cet article crée une faculté supplémentaire qui peut être exercée dans le périmètre d’un projet partenarial d’aménagement (PPA) ou d’une convention d’opération de revitalisation du territoire (ORT). C’est le préfet, le maire après avis du conseil municipal ou le président d’intercommunalité après avis de l’organe délibérant qui l’exerce.
 
@@ -7982,7 +7946,7 @@ Dans une zone d’activité économique, lorsque l’absence d’entretien d’u
 
 Si le propriétaire n’obtempère pas dans un délai d’un an, l’expropriation des locaux peut être engagée par l’autorité qui a procédé à la mise en demeure, au profit de l’autorité qui la prononce (alinéa 17).
 
-• Clarification des dispositions permettant la constitution d’associations foncières urbaines et confirmation de la possibilité d’y associer des personnes publiques propriétaires
+- Clarification des dispositions permettant la constitution d’associations foncières urbaines et confirmation de la possibilité d’y associer des personnes publiques propriétaires
 
 Le III et le IV (alinéas 20 à 22) concernent l’hypothèque légale. Ces dispositions visent à faciliter la participation des personnes publiques aux opérations de requalification des zones d’activité. Par modification introduite à l’article 6 de l’ordonnance n° 2004-632 du 1er juillet 2004 relative aux associations syndicales de propriétaires, il est disposé que lorsque les personnes publiques sont membres d’une copropriété, l’hypothèque légale ne peut s’appliquer à ceux de leurs immeubles qui appartiennent au domaine public.
 
@@ -8286,9 +8250,7 @@ Au niveau européen, le réseau de sites écologique Natura 2000 résulte des ef
 
 - les sites Natura 2000, qui sont des zones de protection spéciale (ZPS) ou des zones spéciales de conservation (ZSC) ;
 
-- des zones délimitées par la France en application d’instruments conventionnels internationaux : les sites « Ramsar », qui désignent des zones humides d’importance internationale inscrites sur la liste établie par la convention
-
-(1) Directive 92/43/CEE du Conseil du 21 mai 1992 concernant la conservation des habitats naturels ainsi que de la faune et de la flore sauvages (2) Directive 79/409/CEE du Conseil du 2 avril 1979 concernant la conservation des oiseaux sauvages, remplacée par la directive 2009/47/CE du Parlement européen et du Conseil du 30 novembre 2009 du même nom de Ramsar, les biens inscrits sur la liste du patrimoine mondial de l’Organisation des Nations unies pour l’éducation, la science et la culture (UNESCO), et les réserves de biosphère.
+- des zones délimitées par la France en application d’instruments conventionnels internationaux : les sites « Ramsar », qui désignent des zones humides d’importance internationale inscrites sur la liste établie par la convention (1) Directive 92/43/CEE du Conseil du 21 mai 1992 concernant la conservation des habitats naturels ainsi que de la faune et de la flore sauvages (2) Directive 79/409/CEE du Conseil du 2 avril 1979 concernant la conservation des oiseaux sauvages, remplacée par la directive 2009/47/CE du Parlement européen et du Conseil du 30 novembre 2009 du même nom de Ramsar, les biens inscrits sur la liste du patrimoine mondial de l’Organisation des Nations unies pour l’éducation, la science et la culture (UNESCO), et les réserves de biosphère.
 
 <!-- p. 377 -->
 <!-- entete-page: — 377 — -->
@@ -8933,9 +8895,7 @@ Les situations juridiques des propriétaires de biens menacés par le recul du t
 
 - lorsque le bien soumis à l’érosion littorale est protégé, son propriétaire bénéficie directement de l’investissement public dans l’équipement de protection. Les conditions du financement par les propriétaires de la construction et de l’entretien des ouvrages de protection ne sont pas évidentes, en dépit du régime de l’article 29 de la loi du 16 septembre 1807 (2) relative au dessèchement des marais, qui prévoit que les coûts de la construction des équipements de défense sont supportés par les propriétaires des biens protégées. Ce sont les intercommunalités qui, dans le cadre de leur compétence de gestion des milieux aquatiques et de prévention des inondations (GEMAPI) (3), sont chargées de la défense contre la mer ;
 
-- lorsque le bien se situe en zone de submersion marine ou fluviale, cette situation le rend éligible au système assurantiel et indemnitaire qui existe au titre des risques naturels majeurs. Le risque de submersion peut, dans ces zones, justifier
-
-(1) Cf. le guide méthodologique du Conseil général de l’environnement et du développement durable, Digues du littoral et paysage, 2017 (2) Cet article est toujours en vigueur. (3) Compétence transférée en vertu des dispositions de la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique et d’affirmation des métropoles (MAPTAM)
+- lorsque le bien se situe en zone de submersion marine ou fluviale, cette situation le rend éligible au système assurantiel et indemnitaire qui existe au titre des risques naturels majeurs. Le risque de submersion peut, dans ces zones, justifier (1) Cf. le guide méthodologique du Conseil général de l’environnement et du développement durable, Digues du littoral et paysage, 2017 (2) Cet article est toujours en vigueur. (3) Compétence transférée en vertu des dispositions de la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique et d’affirmation des métropoles (MAPTAM)
 
 <!-- p. 403 -->
 <!-- entete-page: — 403 — -->
@@ -9068,9 +9028,7 @@ III.  LES TRAVAUX DE LA COMMISSION SPÉCIALE
 
 La commission spéciale a adopté un amendement de rédaction globale déposé par le Gouvernement (CS5015). Cet amendement a réduit le champ de l’habilitation à légiférer par ordonnance. Cette habilitation concerne à présent quatre axes principaux :
 
-- la création d’un nouveau régime de contrat de bail réel immobilier de longue durée, adapté aux besoins des zones exposées au recul du trait de côte ou à des risques naturels aggravés par le changement climatique ainsi que l’articulation entre ce nouveau régime de bail réel immobilier de longue durée et l’obligation de
-
-(1) Cet instrument comprend plusieurs espèces de baux, dont les dispositions sont définies aux articles L. 251-1 à L. 255-19 du code de la construction et de l’habitation. (2) Conseil général de l’environnement et du développement durable, Conseil général de l’alimentation, de l’agriculture et des espaces ruraux, « Les cinquante pas géométriques naturels des outre-mer : préservation de la biodiversité et maîtrise foncière », novembre 2015 démolition et de remise en état prévue à l’article L. 121‑22‑5 du code de l’urbanisme créé par la présente loi ;
+- la création d’un nouveau régime de contrat de bail réel immobilier de longue durée, adapté aux besoins des zones exposées au recul du trait de côte ou à des risques naturels aggravés par le changement climatique ainsi que l’articulation entre ce nouveau régime de bail réel immobilier de longue durée et l’obligation de (1) Cet instrument comprend plusieurs espèces de baux, dont les dispositions sont définies aux articles L. 251-1 à L. 255-19 du code de la construction et de l’habitation. (2) Conseil général de l’environnement et du développement durable, Conseil général de l’alimentation, de l’agriculture et des espaces ruraux, « Les cinquante pas géométriques naturels des outre-mer : préservation de la biodiversité et maîtrise foncière », novembre 2015 démolition et de remise en état prévue à l’article L. 121‑22‑5 du code de l’urbanisme créé par la présente loi ;
 
 <!-- p. 410 -->
 <!-- entete-page: — 410 — -->
@@ -9542,9 +9500,7 @@ L’article L. 230-5-1 du code rural et de la pêche maritime issu de l’articl
 
 - les produits issus de l’agriculture biologique (à hauteur de 20 % minimum) dont les produits végétaux issus d’une exploitation en conversion depuis plus d’un an (1) ;
 
-- les produits bénéficiant des autres signes officiels d’identification de la qualité et de l’origine (SIQO) ou des mentions valorisantes suivants : le Label rouge, l’appellation d’origine (AOC/AOP), l’indication géographique (IGP), la spécialité traditionnelle garantie (STG), la mention « issu d’une exploitation à Haute Valeur Environnementale » (HVE), la mention « fermier » ou « produit de la
-
-(1) Les produits végétaux étiquetés « en conversion » entrent également dans le décompte. Il ne peut s’agir que de produits bruts ou transformés composés d’un seul ingrédient d’origine végétale et issus d’une exploitation qui est en conversion depuis plus d’un an, conformément au règlement (UE) 2018/848 du Parlement européen et du Conseil du 30 mai 2018 relatif à la production biologique ferme » ou « produit à la ferme », uniquement pour les produits pour lesquels existe une définition réglementaire des conditions de production (1) ;
+- les produits bénéficiant des autres signes officiels d’identification de la qualité et de l’origine (SIQO) ou des mentions valorisantes suivants : le Label rouge, l’appellation d’origine (AOC/AOP), l’indication géographique (IGP), la spécialité traditionnelle garantie (STG), la mention « issu d’une exploitation à Haute Valeur Environnementale » (HVE), la mention « fermier » ou « produit de la (1) Les produits végétaux étiquetés « en conversion » entrent également dans le décompte. Il ne peut s’agir que de produits bruts ou transformés composés d’un seul ingrédient d’origine végétale et issus d’une exploitation qui est en conversion depuis plus d’un an, conformément au règlement (UE) 2018/848 du Parlement européen et du Conseil du 30 mai 2018 relatif à la production biologique ferme » ou « produit à la ferme », uniquement pour les produits pour lesquels existe une définition réglementaire des conditions de production (1) ;
 
 <!-- p. 425 -->
 <!-- entete-page: — 425 — -->
@@ -9751,9 +9707,7 @@ Trois PNA se sont succédé depuis 2010 :
 
 - le premier PNA (2010-2014) ciblait quatre thèmes : l’accès de tous à une alimentation de qualité, l’amélioration de l’offre alimentaire, l’amélioration de la connaissance et de l’information sur l’alimentation et la promotion du patrimoine alimentaire et culinaire français ;
 
-- le deuxième PNA (2015-2017) était centré sur l’éducation à l’alimentation, la lutte contre le gaspillage alimentaire et la justice sociale avec des déclinaisons régionales à travers notamment les plans régionaux de l’agriculture durable (PRAD). Il s’est enrichi de projets alimentaires territoriaux (PAT) afin de
-
-(1) Étude d’impact (janvier 2010) de la loi n° 2010-834 modernisation de l’agriculture et de la pêche
+- le deuxième PNA (2015-2017) était centré sur l’éducation à l’alimentation, la lutte contre le gaspillage alimentaire et la justice sociale avec des déclinaisons régionales à travers notamment les plans régionaux de l’agriculture durable (PRAD). Il s’est enrichi de projets alimentaires territoriaux (PAT) afin de (1) Étude d’impact (janvier 2010) de la loi n° 2010-834 modernisation de l’agriculture et de la pêche
 
 <!-- p. 434 -->
 <!-- entete-page: — 434 — -->
@@ -9984,9 +9938,7 @@ L’amendement CS5297 de la rapporteure prévoit que le rapport envisageant les 
 
 Trois autres amendements adoptés par la commission spéciale précisent le contenu de ce rapport :
 
-- Les amendements CS5448 et CS5467 précisent qu’il envisage la mise en œuvre de taux différenciés en fonction des facteurs d’émission d’ammoniac des différents types d’engrais et établit un inventaire des outils d’aide à la décision et à l’exploitation, ainsi que la liste des financements publics destinés à la recherche, à l’acquisition de matériel, à la formation, à l’accompagnement et plus largement à toute démarche permettant la réduction des quantités d’engrais azotés minéraux
-
-(1) Étude d’impact du projet de loi, pages 592 et 593.
+- Les amendements CS5448 et CS5467 précisent qu’il envisage la mise en œuvre de taux différenciés en fonction des facteurs d’émission d’ammoniac des différents types d’engrais et établit un inventaire des outils d’aide à la décision et à l’exploitation, ainsi que la liste des financements publics destinés à la recherche, à l’acquisition de matériel, à la formation, à l’accompagnement et plus largement à toute démarche permettant la réduction des quantités d’engrais azotés minéraux (1) Étude d’impact du projet de loi, pages 592 et 593.
 
 <!-- p. 444 -->
 <!-- entete-page: — 444 — -->
@@ -10315,15 +10267,15 @@ Ce plan est structuré autour de trois objectifs généraux : favoriser une agri
 
 - rééquilibrer les pouvoirs dans la chaîne d’approvisionnement alimentaire ;
 
-# – agir contre le changement climatique ;
+- agir contre le changement climatique ;
 
 - protéger les ressources naturelles dans un objectif de développement durable ;
 
-# – préserver les paysages et la biodiversité ;
+- préserver les paysages et la biodiversité ;
 
-# – soutenir le renouvellement des générations ;
+- soutenir le renouvellement des générations ;
 
-# – dynamiser et soutenir le développement économique des zones rurales ;
+- dynamiser et soutenir le développement économique des zones rurales ;
 
 - garantir la qualité des denrées alimentaires et la santé en réponse aux attentes de la société ;
 
@@ -10792,9 +10744,9 @@ Il ajoute à la liste des peines complémentaires encourues par les personnes re
 
 - la dissolution, qui peut être prononcée :
 
-● lorsque la personne morale a été créée pour commettre les faits incriminés ;
+- lorsque la personne morale a été créée pour commettre les faits incriminés ;
 
-● lorsque la personne morale a été détournée de son objet pour commettre les faits incriminés (dans ce cas, la dissolution ne peut être prononcée que si le délit est puni d’une peine d’emprisonnement supérieure ou égale à trois ans, pour les personnes physiques) ;
+- lorsque la personne morale a été détournée de son objet pour commettre les faits incriminés (dans ce cas, la dissolution ne peut être prononcée que si le délit est puni d’une peine d’emprisonnement supérieure ou égale à trois ans, pour les personnes physiques) ;
 
 - l’interdiction, pour une durée de cinq ans au plus, de percevoir toute aide publique attribuée par l’État, les collectivités territoriales, leurs établissements ou leurs groupements ainsi que toute aide financière versée par une personne privée chargée d’une mission de service public.
 

@@ -4415,9 +4415,7 @@ Explications sur la construction de l'indicateur : l’indicateur compare le nom
 
 - pour l’armée de terre, pour chacun de ses postes de commandement ;
 
-- pour la marine, par exploitation des indicateurs de son pilotage interne en ce qui concerne l’aptitude du “High Response Force/Head Quarter ”
-
-(HRF/(HQ), l’efficience des exercices, le niveau d’activité ;
+- pour la marine, par exploitation des indicateurs de son pilotage interne en ce qui concerne l’aptitude du “High Response Force/Head Quarter ” (HRF/(HQ), l’efficience des exercices, le niveau d’activité ;
 
 - pour l’armée de l’air : un taux par poste de commandement projetable.
 
@@ -4618,9 +4616,7 @@ Le premier sous-indicateur identifie de façon la plus simple possible, sur l'en
 
 - les crédits de fonctionnement classés sous la fonction « activité » ;
 
-- les crédits de fonctionnement des sous-actions «commandement – forces» et des sous-actions 11 (DRM), 13 (commandement interarmées), 14
-
-(DIRISI), 80 (SSA), 81 (SEA) et 83 (complémentaire) classées sous l’attribut « activité » ;
+- les crédits de fonctionnement des sous-actions «commandement – forces» et des sous-actions 11 (DRM), 13 (commandement interarmées), 14 (DIRISI), 80 (SSA), 81 (SEA) et 83 (complémentaire) classées sous l’attribut « activité » ;
 
 - les crédits liés aux munitions (agrégat LPM).
 
@@ -7616,13 +7612,9 @@ La ligne "Entretien programmé du matériel (EPM)" : concerne principalement l�
 
 Les principales commandes passées concernent principalement :
 
-- le MCO des avions Mirage 2000 (181 M€), le MCO des avions Mirage F1 (40 M€), le MCO des avions Rafale
+- le MCO des avions Mirage 2000 (181 M€), le MCO des avions Mirage F1 (40 M€), le MCO des avions Rafale (201 M€), le MCO des avions Alphajet (26 M€) ;
 
-(201 M€), le MCO des avions Alphajet (26 M€) ;
-
-- le MCO des avions ravitailleurs K/C135 (16 M€), le MCO du système de détection et de commandement aéroporté
-
-(45 M€), le MCO des avions A310 (8 M€) ;
+- le MCO des avions ravitailleurs K/C135 (16 M€), le MCO du système de détection et de commandement aéroporté (45 M€), le MCO des avions A310 (8 M€) ;
 
 - le MCO des avions C130 (25 M€), le MCO des avions C160 (82 M€) ;
 
@@ -16683,7 +16675,7 @@ Une partie des commandes 2008 du déploiement SIC 21 a été repoussée afin de 
 | PLF(a) 24,9 |  | 13,0 |  |  |  | 37,9 |
 | PLR (b) 33,3 |  | 12,4 |  |  |  | 45,7 |
 | Écart (b) – (a) 8,4 |  | -0,6 |  |  |  | 7,8 |
-| • Engagements – paiements effectués au 31/12/2007 2008 |  |  | 2009 | 2010 | Ult. | Total |
+| Engagements – paiements effectués au 31/12/2007 2008 |  |  | 2009 | 2010 | Ult. | Total |
 | PLF | Paiements associés aux engagements à fin 2008 (a) 24,5 |  | 5,2 | 3,7 | 4,4 | 37,9 |
 | PLR | Paiements associés aux engagements à fin 2008 (b) 14,6 |  | 16,7 | 10,0 | 4,3 | 45,7 |
 | Ecart | (b) - (a) -9,9 |  | 11,5 | 6,4 | -0,2 | 7,8 |
@@ -22112,7 +22104,7 @@ Cette rubrique représente 12,8 M€ contre 6,4 M€ en 2007, soit une augmentat
 
 #### I - BESOINS OPERATIONNELS
 
-- – Nature L’objectif est de fournir à la DGA les moyens d’exécuter ses missions de conduite des programmes d’armement en exécutant des prestations de différentes natures et en assurant la pérennité de ses capacités d’expertise. Les opérations concernent :
+- Nature L’objectif est de fournir à la DGA les moyens d’exécuter ses missions de conduite des programmes d’armement en exécutant des prestations de différentes natures et en assurant la pérennité de ses capacités d’expertise. Les opérations concernent :
 
 - le soutien divers aux programmes : rénovation des infrastructures informatiques de la DGA (réseaux, serveurs) ; soutien aux coopérations et exportations ; investissements de la gendarmerie de l’armement ;
 

@@ -454,9 +454,7 @@ Les responsables administratifs portant à titre principal les politiques sous-j
 
 - Madame Anne-Marie Armanteras de Saxcé, directrice générale de l’organisation des soins (DGOS) ;
 
-- Monsieur Benoît Vallet, directeur général de la santé
-
-(DGS) ;
+- Monsieur Benoît Vallet, directeur général de la santé (DGS) ;
 
 - Monsieur Thomas Fatome, directeur de la Sécurité sociale (DSS) ;
 

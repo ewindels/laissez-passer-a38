@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -568,7 +574,7 @@ Mode de calcul : Sous-indicateur 1.2.1 « Pourcentage de relecture des fiches �
 
 En 2018 Le MEAE a poursuivi son action en faveur du traitement des principales crises :
 
-·         En Afrique du Nord et Moyen-Orient : Syrie : soutien à la médiation des Nations unies, accroissement de nos efforts pour une solution politique à la crise syrienne, une lutte efficace contre le terrorisme et une réponse durable à la crise des réfugiés :
+- En Afrique du Nord et Moyen-Orient : Syrie : soutien à la médiation des Nations unies, accroissement de nos efforts pour une solution politique à la crise syrienne, une lutte efficace contre le terrorisme et une réponse durable à la crise des réfugiés :
 
 soutien à la médiation onusienne, y compris par des contacts avec les partenaires internationaux au plus haut niveau (Sommet d’Istanbul avec l’Allemagne, la Russie et la Turquie le 27 octobre) ; organisation à Paris d’une réunion ministérielle restreinte le 23 janvier et d’une ministérielle du small group le 26 avril, puis à New-York en marge de l’Assemblée générale des Nations unies (AGNU) ; soutien à l’action des organisations internationales et des ONG en en faveur des populations civiles syriennes (en Syrie et dans les pays voisins) ; soutien à la stabilisation des territoires repris à Daech dans le Nord-Est syrien ; lutte contre l’impunité des crimes de guerre et crimes contre l’humanité, y compris l’usage d’armes chimiques ;
 
@@ -597,7 +603,7 @@ organisation à Paris en juin 2018 d’une réunion internationale de hauts fonc
 
 création d’un mécanisme innovant permettant la poursuite des relations commerciales avec l’Iran (INSTEX) malgré le retour de sanctions américaines et mise en place de dialogues sur les autres défis posés par l’Iran, dans le cadre de l’approche globale ;
 
-·         En Amériques et Caraïbes :
+- En Amériques et Caraïbes :
 
 poursuite d’un dialogue étroit avec l’administration des États-Unis sur tous les grands sujets internationaux.
 
@@ -607,9 +613,7 @@ Manuel López Obrador ; soutien à l’intégration régionale des collectivité
 
 l’élection à la présidence de la république fédérative du Brésil de M. Jair Bolsonaro ;
 
-·         En Europe centrale et orientale : fort rôle d’impulsion pour le règlement du conflit russo-ukrainien au niveau européen, avec l’adoption de
-
-sanctions suite aux « élections » dans les territoires sous contrôle séparatiste (11 novembre) et l’incident naval de Kertch (25 novembre) ;
+- En Europe centrale et orientale : fort rôle d’impulsion pour le règlement du conflit russo-ukrainien au niveau européen, avec l’adoption de sanctions suite aux « élections » dans les territoires sous contrôle séparatiste (11 novembre) et l’incident naval de Kertch (25 novembre) ;
 
 entrée en novembre 2018 dans sa phase opérationnelle du dialogue entre les sociétés civiles française et
 
@@ -627,9 +631,7 @@ efforts pour mettre en œuvre l’accord de Prespa (entré en vigueur en févrie
 
 appui constant au dialogue entre la Serbie et le Kosovo visant à parvenir à un règlement de leur différend ;
 
-·         En Afrique : en République démocratique du Congo, la forte pression internationale a abouti à ce que le scrutin présidentiel, auquel le président Kabila avait renoncé à se présenter en août,  se tienne finalement le 30 décembre 2018 et débouche sur la défaite du candidat du pouvoir, battu par un opposant de longue date, M. Félix Tshisekedi. Même si elle résulte d’un processus électoral peu crédible (le vainqueur était un autre opposant, plus radical, Martin Fayulu), cette première alternance politique en RDC doit permettre d’éviter que le pays ne replonge dans le chaos, avec le soutien de l’ensemble de ses partenaires ; en République centrafricaine, le soutien français et européen à l’Initiative africaine de Paix portée par l’UA a permis de contrer les menées déstabilisatrices de la Russie et de parvenir, en janvier, à la signature d’un nouvel accord de paix entre le gouvernement et 14 groupes armés qui ouvre une perspective, fragile, d’apaisement des violences et de renforcement de l’État centrafricain, que les partenaires doivent contribuer à consolider sur la durée (MINUSCA, EUTM, France, USA, ….).. ; au Sahel, bien que contrée par les efforts des partenaires (dont Barkhane et la MINUSMA), la menace
-
-djihadiste reste vive et s’étend même au centre du Mali et au Burkina Faso, où elle alimente les conflits communautaires. Au Mali, la mise en œuvre de l’accord de paix progresse avec le nouveau Premier ministre. Les engagements de soutiens internationaux à la Force conjointe du G5 Sahel se concrétisent et ont permis la reprise des opérations contre les terroristes ; la France travaille au maintien de ce soutien sur la durée.
+- En Afrique : en République démocratique du Congo, la forte pression internationale a abouti à ce que le scrutin présidentiel, auquel le président Kabila avait renoncé à se présenter en août, se tienne finalement le 30 décembre 2018 et débouche sur la défaite du candidat du pouvoir, battu par un opposant de longue date, M. Félix Tshisekedi. Même si elle résulte d’un processus électoral peu crédible (le vainqueur était un autre opposant, plus radical, Martin Fayulu), cette première alternance politique en RDC doit permettre d’éviter que le pays ne replonge dans le chaos, avec le soutien de l’ensemble de ses partenaires ; en République centrafricaine, le soutien français et européen à l’Initiative africaine de Paix portée par l’UA a permis de contrer les menées déstabilisatrices de la Russie et de parvenir, en janvier, à la signature d’un nouvel accord de paix entre le gouvernement et 14 groupes armés qui ouvre une perspective, fragile, d’apaisement des violences et de renforcement de l’État centrafricain, que les partenaires doivent contribuer à consolider sur la durée (MINUSCA, EUTM, France, USA, ….).. ; au Sahel, bien que contrée par les efforts des partenaires (dont Barkhane et la MINUSMA), la menace djihadiste reste vive et s’étend même au centre du Mali et au Burkina Faso, où elle alimente les conflits communautaires. Au Mali, la mise en œuvre de l’accord de paix progresse avec le nouveau Premier ministre. Les engagements de soutiens internationaux à la Force conjointe du G5 Sahel se concrétisent et ont permis la reprise des opérations contre les terroristes ; la France travaille au maintien de ce soutien sur la durée.
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
@@ -638,7 +640,7 @@ Promouvant l’efficacité de l’aide au développement au profit des populatio
 
 réadmissions de clandestins et des visas) liée à l’actualité électorale comorienne. Les deux pays se sont engagés dans l’élaboration d’un plan de développement ambitieux et novateur, à finaliser en début d’année 2019, qui vise à traiter enfin durablement les causes profondes de l’immigration irrégulière des Comoriens vers Mayotte qui alimente la contestation sociale dans le 101e département français ;
 
-·         en Asie : suivi et réflexions sur les principales crises concernant la zone, notamment Afghanistan, Corée du Nord et
+- en Asie : suivi et réflexions sur les principales crises concernant la zone, notamment Afghanistan, Corée du Nord et
 
 Birmanie (Rohingyas) ; élaboration d’une « Stratégie française 2030 en Asie-Océanie », en liaison avec l’ensemble des ambassades
 
@@ -648,14 +650,21 @@ et les services d’administration centrale concernés.
 
 Au cours de l’année 2018, la direction des affaires stratégiques, de sécurité et du désarmement a porté une attention particulière aux évènements suivants :
 
-·         sécurité et défense de l’Europe : opérationnalisation des initiatives de l’UE dans le domaine de la défense. Participation active aux travaux sur l’adaptation de la posture de dissuasion et de défense de l’OTAN, dont les grands axes ont été actés au sommet de Bruxelles les 11 et 12 juillet 2018. Lancement, le 25 juin 2018, de l’Initiative européenne d’intervention autour de huit partenaires européens les plus capables et désireux de s’engager en opération ; ·         armes légères et de petit calibre (ALPC) : la France a présidé la troisième conférence d’examen du programme d’action des Nations unies (PoA) en vue de prévenir, combattre et éradiquer le commerce illicite des ALPC à New York du 18 au 29 juin 2018 qui a permis l’adoption à l’unanimité d’un document final ambitieux. Conformément aux annonces du Président de la République, la France a également lancé, conjointement avec l’Allemagne, une initiative de lutte contre le trafic d’armes à feu dans les Balkans occidentaux dont la première réunion ministérielle s’est tenue à Paris le 11 décembre 2018 ; ·         armes de destruction massive : le 23 janvier 2018, la France a organisé la réunion ministérielle fondatrice du Partenariat contre l’impunité d’utilisation d’armes chimiques (PICIAC). A la suite des attaques à l’arme chimique perpétrées à Salisbury, une seconde réunion ministérielle suivie d’une réunion d’experts du PICIAC a été organisée à Paris les 17 et 18 mai 2018 ; ·         nucléaire / balistique : réaffirmation de la détermination de la France en faveur du désarmement nucléaire pragmatique, progressif et fonction du contexte sécuritaire. Adaptation de notre stratégie diplomatique au nouveau contexte créé par l’accession possible de la Corée du Nord à un arsenal nucléaire opérationnel et vectorisé. Poursuite du travail de sensibilisation de nos partenaires à l’évolution de l’arsenal balistique iranien. Une réunion politique de haut niveau de l’initiative de sécurité contre la prolifération (PSI) s’est tenue à Paris le 15 mai 2018 ; ·         cybersécurité : implication dans la mise en œuvre de la revue stratégique de cyberdéfense publiée en février 2018. Organisation et pilotage des dialogues stratégiques conduits par la France en matière de cybersécurité ; promotion du modèle et des positions françaises au sein de l’UE, OTAN, OSCE, ONU, etc.. Lancement de (i) la première « Cyber Defence Pledge Conference » de l’OTAN à Paris le 15 mai 2018, (ii) la semaine numérique de Paris en novembre 2018 qui a lancé un « Appel de Paris pour la confiance et la sécurité dans le cyberespace », (iii) une première réunion du « Forum mondial de l’OCDE sur la sécurité numérique », en décembre 2018. En 2018, les efforts de la DCSD ont porté sur :
+- sécurité et défense de l’Europe : opérationnalisation des initiatives de l’UE dans le domaine de la défense. Participation active aux travaux sur l’adaptation de la posture de dissuasion et de défense de l’OTAN, dont les grands axes ont été actés au sommet de Bruxelles les 11 et 12 juillet 2018. Lancement, le 25 juin 2018, de l’Initiative européenne d’intervention autour de huit partenaires européens les plus capables et désireux de s’engager en opération ;
+- armes légères et de petit calibre (ALPC) : la France a présidé la troisième conférence d’examen du programme d’action des Nations unies (PoA) en vue de prévenir, combattre et éradiquer le commerce illicite des ALPC à New York du 18 au 29 juin 2018 qui a permis l’adoption à l’unanimité d’un document final ambitieux. Conformément aux annonces du Président de la République, la France a également lancé, conjointement avec l’Allemagne, une initiative de lutte contre le trafic d’armes à feu dans les Balkans occidentaux dont la première réunion ministérielle s’est tenue à Paris le 11 décembre 2018 ;
+- armes de destruction massive : le 23 janvier 2018, la France a organisé la réunion ministérielle fondatrice du Partenariat contre l’impunité d’utilisation d’armes chimiques (PICIAC). A la suite des attaques à l’arme chimique perpétrées à Salisbury, une seconde réunion ministérielle suivie d’une réunion d’experts du PICIAC a été organisée à Paris les 17 et 18 mai 2018 ;
+- nucléaire / balistique : réaffirmation de la détermination de la France en faveur du désarmement nucléaire pragmatique, progressif et fonction du contexte sécuritaire. Adaptation de notre stratégie diplomatique au nouveau contexte créé par l’accession possible de la Corée du Nord à un arsenal nucléaire opérationnel et vectorisé. Poursuite du travail de sensibilisation de nos partenaires à l’évolution de l’arsenal balistique iranien. Une réunion politique de haut niveau de l’initiative de sécurité contre la prolifération (PSI) s’est tenue à Paris le 15 mai 2018 ;
+- cybersécurité : implication dans la mise en œuvre de la revue stratégique de cyberdéfense publiée en février 2018. Organisation et pilotage des dialogues stratégiques conduits par la France en matière de cybersécurité ; promotion du modèle et des positions françaises au sein de l’UE, OTAN, OSCE, ONU, etc.. Lancement de (i) la première « Cyber Defence Pledge Conference » de l’OTAN à Paris le 15 mai 2018, (ii) la semaine numérique de Paris en novembre 2018 qui a lancé un « Appel de Paris pour la confiance et la sécurité dans le cyberespace », (iii) une première réunion du « Forum mondial de l’OCDE sur la sécurité numérique », en décembre 2018. En 2018, les efforts de la DCSD ont porté sur :
 
-·         le soutien prioritaire à la lutte contre le terrorisme dans les bassins de menace identifiés (bande sahélo-saharienne, Afrique du Nord et Proche-Orient) compte tenu des besoins urgents exprimés par les pays partenaires et des incidences directes sur la sécurité nationale ; ·         la poursuite de la mise en œuvre des décisions du Sommet de l’Élysée pour la paix et la sécurité en Afrique (gestion intégrée des frontières et sécurisation de la zone sahélienne, sécurité maritime dans le golfe de Guinée, soutien à l’Architecture africaine de paix et de sécurité) ; ·         le soutien aux exportations ciblé sur certains États clés (pays du Golfe, Malaisie, Brésil, Maroc) ;
+- le soutien prioritaire à la lutte contre le terrorisme dans les bassins de menace identifiés (bande sahélo-saharienne, Afrique du Nord et Proche-Orient) compte tenu des besoins urgents exprimés par les pays partenaires et des incidences directes sur la sécurité nationale ;
+- la poursuite de la mise en œuvre des décisions du Sommet de l’Élysée pour la paix et la sécurité en Afrique (gestion intégrée des frontières et sécurisation de la zone sahélienne, sécurité maritime dans le golfe de Guinée, soutien à l’Architecture africaine de paix et de sécurité) ;
+- le soutien aux exportations ciblé sur certains États clés (pays du Golfe, Malaisie, Brésil, Maroc) ;
 
 <!-- p. 27 -->
 <!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 27 -->
 
-·         le rayonnement de la France et de la francophonie dans le cadre de la préparation des opérations de maintien de la paix et du réseau des écoles de maintien de la paix ; ·         l’élargissement du champ des pays bénéficiant de la coopération structurelle, en particulier vers l'Asie et en faveur de pays émergents :
+- le rayonnement de la France et de la francophonie dans le cadre de la préparation des opérations de maintien de la paix et du réseau des écoles de maintien de la paix ;
+- l’élargissement du champ des pays bénéficiant de la coopération structurelle, en particulier vers l'Asie et en faveur de pays émergents :
 
 lancement de projets de coopération dans des secteurs innovants (école de formation à la cyber-sécurité, académie internationale de lutte contre le terrorisme, équipement en drones de surveillance) ; pour l’ensemble de ces actions, recherche de financements innovants, au profit des actions conduites par la DCSD, au travers de l’élaboration de partenariats multilatéraux (notamment avec l’UE) et avec les opérateurs publics (CIVIPOL, EF) / privés.
 
@@ -1314,9 +1323,9 @@ PASSAGE DU PLF À LA LFI
 
 Les crédits de titre 2 du programme 105 inscrits en PLF ont été majorés, par deux amendements parlementaires, d’un montant de 0,78 M€ de crédits (dont 2 M€ HCAS et -1,2 M€ CAS), comprenant :
 
-·         3,1 M€ de majoration de crédits correspondant à la création d’une indemnité compensatrice de la hausse de la CSG mise en œuvre au 1er janvier 2018 ;
+- 3,1 M€ de majoration de crédits correspondant à la création d’une indemnité compensatrice de la hausse de la CSG mise en œuvre au 1er janvier 2018 ;
 
-·         -2,3 M€ d’annulation liée à la moindre dépense du fait du décalage du calendrier de mise en œuvre du protocole Parcours professionnels, carrières et rémunérations (PPCR) de 2018 à 2019, dont 1,1 M€ de crédits HCAS et 1,2 M€ de crédits CAS Pensions.
+- -2,3 M€ d’annulation liée à la moindre dépense du fait du décalage du calendrier de mise en œuvre du protocole Parcours professionnels, carrières et rémunérations (PPCR) de 2018 à 2019, dont 1,1 M€ de crédits HCAS et 1,2 M€ de crédits CAS Pensions.
 
 Afin de gager par des économies complémentaires ces dépenses notamment sur le programme 105, les crédits hors titre 2 du P105 inscrits en PLF 2018 ont été minorés, par amendement gouvernemental, d’un montant net de -1 610 880 € en autorisations d’engagement et en crédits de paiement.
 
@@ -1429,18 +1438,18 @@ La correction technique tient compte du décalage entre le transfert en gestion 
 
 Par catégorie LOLF, l’exécution 2018 s’établit comme suit :
 
-·         En catégorie G1, la consommation se situe à ETPT, soit 96,7% du plafond ;
+- En catégorie G1, la consommation se situe à ETPT, soit 96,7% du plafond ;
 
-·         En catégorie G2, la consommation se situe à ETPT, soit 99,8% du plafond ;
+- En catégorie G2, la consommation se situe à ETPT, soit 99,8% du plafond ;
 
-·         En catégorie G3, la consommation se situe à ETPT, soit 103% du plafond ;
+- En catégorie G3, la consommation se situe à ETPT, soit 103% du plafond ;
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-·         En catégorie G4, la consommation se situe à ETPT, soit 100% du plafond ;
+- En catégorie G4, la consommation se situe à ETPT, soit 100% du plafond ;
 
-·         En catégorie G5, la consommation se situe à ETPT, soit 100% du plafond.
+- En catégorie G5, la consommation se situe à ETPT, soit 100% du plafond.
 
 La consommation du programme 105 s’établit au total à 7791 ETPT pour un plafond de 7 793 ETPT en LFI (soit 99,9% de la dotation initiale et 100,2% du plafond après correction technique).
 
@@ -3413,7 +3422,7 @@ L’Institut français assure également le conseil et la formation professionne
 
 La diplomatie économique consiste à mobiliser le réseau diplomatique français, sa capacité d'influence et ses outils au service des intérêts économiques français. Elle poursuit trois objectifs complémentaires : soutenir nos entreprises sur les marchés extérieurs, promouvoir l’attractivité de notre territoire (attirer des investissements étrangers créateurs d’emplois, des touristes et des talents étrangers), mieux adapter le cadre de régulation européen et international à nos intérêts économiques défensifs et offensifs et garantir une concurrence équitable.
 
-### ● Refonder le dispositif d'accompagnement à l'export et renforcer le pilotage du réseau
+- Refonder le dispositif d'accompagnement à l'export et renforcer le pilotage du réseau
 
 Le Premier ministre a présenté le 23 février 2018 à Roubaix la stratégie du Gouvernement relative à la réforme du dispositif de soutien à l’internationalisation de nos entreprises.
 
@@ -4440,9 +4449,16 @@ Bourses et assimilés(53,8 M€ ) Les bourses du gouvernement français (BGF),at
 
 A ces crédits s’ajoutent :
 
-· 3 907 000 € au titre de la subvention à l’université franco-allemande (UFA), permettant pour l’essentiel de financer son programme d’aides à la mobilité d’étudiants ainsi que d’échanges de chercheurs ; · 3 549 096 € de bourses mises en œuvre par l’AEFE dans le cadre du programme Excellence Major, destiné aux meilleurs élèves étrangers diplômés du bac français dans les établissements français à l’étranger ; · 2 193 908 € de bourses dans le cadre du programme « Make our planet great again » (MOPGA) ; · 2 M€ de cofinancements de bourses dites « locales » mises en œuvre directement par les postes à l’étranger, parmi lesquels peuvent être cités :
+- 3 907 000 € au titre de la subvention à l’université franco-allemande (UFA), permettant pour l’essentiel de financer son programme d’aides à la mobilité d’étudiants ainsi que d’échanges de chercheurs ;
+- 3 549 096 € de bourses mises en œuvre par l’AEFE dans le cadre du programme Excellence Major, destiné aux meilleurs élèves étrangers diplômés du bac français dans les établissements français à l’étranger ;
+- 2 193 908 € de bourses dans le cadre du programme « Make our planet great again » (MOPGA) ;
+- 2 M€ de cofinancements de bourses dites « locales » mises en œuvre directement par les postes à l’étranger, parmi lesquels peuvent être cités :
 
-· le programme de bourses Raman-Charpak en Inde (140 K€) : cofinancé avec le Department of Science and Technology du gouvernement Indien, ce programme permet aux doctorants indiens d’exercer leurs travaux de recherche en France, et réciproquement ; · les programmes FITEC (France Ingénieurs TEChnologie), mis en œuvre avec le Brésil, l’Argentine et le Mexique (près de 350 K€), qui soutiennent les projets de coopération entre les établissements d’enseignement supérieur français et brésilien, argentin ou mexicain, dans le domaine de la formation des ingénieurs, à travers notamment des programmes d’échanges d’étudiants et d’enseignants ; · 575 159 € au titre du programme de bourses franco-algérien PROFAS B+ (300 boursiers algériens soutenus depuis 2014) ; · 420 000 € de bourses attribuées par la commission franco-américaine « Fulbright » (22000 lauréats financés depuis 1948); · 0,2 M€ de bourses liées à d’autres programmes spécifiques, dont le programme nationald’aide à l’accueil en urgence des scientifiques en exil (PAUSE), créé  en 2017 (0,15 M€).
+- le programme de bourses Raman-Charpak en Inde (140 K€) : cofinancé avec le Department of Science and Technology du gouvernement Indien, ce programme permet aux doctorants indiens d’exercer leurs travaux de recherche en France, et réciproquement ;
+- les programmes FITEC (France Ingénieurs TEChnologie), mis en œuvre avec le Brésil, l’Argentine et le Mexique (près de 350 K€), qui soutiennent les projets de coopération entre les établissements d’enseignement supérieur français et brésilien, argentin ou mexicain, dans le domaine de la formation des ingénieurs, à travers notamment des programmes d’échanges d’étudiants et d’enseignants ;
+- 575 159 € au titre du programme de bourses franco-algérien PROFAS B+ (300 boursiers algériens soutenus depuis 2014) ;
+- 420 000 € de bourses attribuées par la commission franco-américaine « Fulbright » (22000 lauréats financés depuis 1948);
+- 0,2 M€ de bourses liées à d’autres programmes spécifiques, dont le programme nationald’aide à l’accueil en urgence des scientifiques en exil (PAUSE), créé en 2017 (0,15 M€).
 
 Répartition géographique des bourses En 2018, les 10 077 bourses du gouvernement français se répartissent comme suit :
 
@@ -4481,7 +4497,8 @@ Les missions et invitations dans le cadre d’échanges d’expertise ou scienti
 
 En 2018, le MEAE a financé la mise en œuvre de nombreusesactions de partenariat, à travers la mobilisation d’aides à la mobilité d'étudiants et d'experts dans les domaines culturels et scientifiques et notamment : des séjours de chercheurs (étudiants en doctorat ou post-doctorat) ou de scientifiques et d'experts de haut niveau ; des programmes d’échanges scientifiques, en particulier dans le cadre de projets de recherche conjoints ; c’est notamment le cas des partenariats Hubert Curien (8,55 M€ en 2018) : mis en œuvre par Campus France, ils sont au nombre de 64 et ont notamment permis à 3 997 chercheurs d’effectuer une mobilité. Ces programmes permettent, sur une base bilatérale ou parfois régionale (PHC Danube et Maghreb) d’amorcer les échanges entre équipes de recherche. Ils favorisent :· la formation à la recherche (et par la recherche) ;
 
-· des coopérations scientifiques pérennes parfois de grande ampleur, ouvrant vocation aux financements européens Horizon 2020 ; · l’attractivité de la France auprès des chercheurs étrangers, notamment les jeunes chercheurs ;
+- des coopérations scientifiques pérennes parfois de grande ampleur, ouvrant vocation aux financements européens Horizon 2020 ;
+- l’attractivité de la France auprès des chercheurs étrangers, notamment les jeunes chercheurs ;
 
 le fonctionnement des 27 unités mixtes des instituts français de recherche à l’étranger (UMIFRE), structures
 

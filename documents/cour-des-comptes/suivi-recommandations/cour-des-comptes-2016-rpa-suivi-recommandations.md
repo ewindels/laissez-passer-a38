@@ -38,15 +38,11 @@ Elle s’y attache en généralisant, dans ses travaux, la formulation de recomm
 
 L’examen par la Cour des suites données à ses interventions repose sur l’organisation suivante, dont les principes sont repris dans les normes professionnelles dont elle s’est dotée :
 
-• au début de chaque contrôle, une analyse approfondie des suites
+- au début de chaque contrôle, une analyse approfondie des suites auxquelles ont donné lieu les observations formulées à l’issue du contrôle précédent ;
 
-auxquelles ont donné lieu les observations formulées à l’issue du contrôle précédent ;
+- entre deux contrôles périodiques, si le besoin s’en fait sentir, la réalisation d’un contrôle dit de suite, circonscrit à l’examen des suites du contrôle précédent, ou l’anticipation du prochain contrôle approfondi ;
 
-• entre deux contrôles périodiques, si le besoin s’en fait sentir, la
-
-réalisation d’un contrôle dit de suite, circonscrit à l’examen des suites du contrôle précédent, ou l’anticipation du prochain contrôle approfondi ;
-
-• enfin, le législateur a institutionnalisé le suivi des interventions de la
+- enfin, le législateur a institutionnalisé le suivi des interventions de la
 
 Cour, en fixant dans le nouvel article L. 143-10-1, introduit dans le code des juridictions financières par la loi de finances rectificative du 29 juillet 2011, des obligations à la charge des destinataires des observations et de la Cour elle-même :
 
@@ -129,13 +125,9 @@ Le suivi systématique assuré par la Cour permet de vérifier la mise en œuvre
 
 Pour la campagne 2015 de suivi des recommandations, la Cour a décidé de mieux prendre en compte la variété des situations couvertes par la catégorie des recommandations partiellement mises en œuvre qui pouvaient aller d’une mise en œuvre effectivement partielle, voire très partielle (expérimentation) à une mise en œuvre en cours dans la perspective d’une mise en œuvre totale. Ainsi, cette année, les recommandations autrefois cotées « partiellement mises en œuvre » ont été classées sous deux nouvelles cotations :
 
-• la cotation « mise en œuvre en cours » qui s’applique aux
+- la cotation « mise en œuvre en cours » qui s’applique aux recommandations pour lesquelles une mise en œuvre a été engagée avec un calendrier de réalisation étalé dans le temps. La perspective est ici clairement la mise en œuvre totale ;
 
-recommandations pour lesquelles une mise en œuvre a été engagée avec un calendrier de réalisation étalé dans le temps. La perspective est ici clairement la mise en œuvre totale ;
-
-• la cotation « mise en œuvre incomplète » qui s’applique aux
-
-recommandations pour lesquelles la mise en œuvre n’est que partielle dans son contenu.
+- la cotation « mise en œuvre incomplète » qui s’applique aux recommandations pour lesquelles la mise en œuvre n’est que partielle dans son contenu.
 
 Ces deux nouvelles cotations permettent de refléter le plus étroitement possible la réalité du processus de mise en œuvre des recommandations par les administrations concernées et de mieux appréhender le degré de mise en œuvre de chaque recommandation au cours des trois années consécutives de suivi.
 

@@ -869,9 +869,7 @@ L’augmentation de la dépense de T2 peut être décomposée en quatre volets p
 
 - les mesures générales interministérielles, dont le relèvement du point d’indice ;
 
-- l’impact des mouvements structurels, en particulier le glissement vieillesse technicité
-
-(GVT).
+- l’impact des mouvements structurels, en particulier le glissement vieillesse technicité (GVT).
 
 Comme en 2022, les mouvements structurels et de périmètre ont eu un impact très inférieur aux diverses mesures générales et catégorielles.
 

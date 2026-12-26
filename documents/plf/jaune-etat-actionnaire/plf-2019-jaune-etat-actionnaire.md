@@ -184,167 +184,167 @@ Au sein de chaque secteur, la taille des cercles est proportionnelle à la capit
 
 ###### 81 ENTITÉS RELEVANT DU PÉRIMÈTRE DE L’AGENCE DES PARTICIPATIONS DE L’ÉTAT
 
-###### • Aéroport de Bâle-Mulhouse
+###### Aéroport de Bâle-Mulhouse
 
-###### • France Télévisions
+###### France Télévisions
 
-###### • Semmaris
+###### Semmaris
 
-###### • Aéroport de Bordeaux Mérignac
+###### Aéroport de Bordeaux Mérignac
 
-###### • FSI Equation
+###### FSI Equation
 
-###### • SFIL
+###### SFIL
 
-###### • Aéroport de Montpellier méditerranée
+###### Aéroport de Montpellier méditerranée
 
-###### • Geast
+###### Geast
 
-###### • SNCF
+###### SNCF
 
-###### • Aéroport de la Réunion Roland Garros
+###### Aéroport de la Réunion Roland Garros
 
-###### • Giat Industries
+###### Giat Industries
 
-###### • SNCF Mobilités
+###### SNCF Mobilités
 
-###### • Aéroport de Strasbourg-Entzheim
+###### Aéroport de Strasbourg-Entzheim
 
-###### • Grand port maritime de Bordeaux
+###### Grand port maritime de Bordeaux
 
-###### • SNCF Réseau
+###### SNCF Réseau
 
-###### • Aéroport Marseille Provence
+###### Aéroport Marseille Provence
 
-###### • Grand port maritime de Dunkerque
+###### Grand port maritime de Dunkerque
 
-###### • SNPE
+###### SNPE
 
-###### • Aéroport Toulouse-Blagnac
+###### Aéroport Toulouse-Blagnac
 
-###### • Grand port maritime de la Guadeloupe
+###### Grand port maritime de la Guadeloupe
 
-###### • Société aéroport Martinique Aimé Césaire
+###### Société aéroport Martinique Aimé Césaire
 
-###### • Aéroports de Paris (ADP)
+###### Aéroports de Paris (ADP)
 
-###### • Grand port maritime de la Guyane
+###### Grand port maritime de la Guyane
 
-###### • Société aéroportuaire Guadeloupe pôle Caraïbes
+###### Société aéroportuaire Guadeloupe pôle Caraïbes
 
-###### • Air France-KLM
+###### Air France-KLM
 
-###### • Grand port maritime de Marseille
+###### Grand port maritime de Marseille
 
 - Société concessionnaire française pour la construction et l’exploitation du tunnel routier sous le mont-blanc (ATMB - autoroutes et tunnel du Mont-Blanc)
 
-###### • Airbus SE
+###### Airbus SE
 
-###### • Grand port maritime de la Martinique
+###### Grand port maritime de la Martinique
 
-###### • Areva
+###### Areva
 
-###### • Grand port maritime de la Réunion
+###### Grand port maritime de la Réunion
 
-###### • Arte France
+###### Arte France
 
-###### • Grand port maritime de la Rochelle
+###### Grand port maritime de la Rochelle
 
-###### • Société de gestion de garanties et de participations (SGGP)
+###### Société de gestion de garanties et de participations (SGGP)
 
-###### • Bpifrance
+###### Bpifrance
 
-###### • Grand port maritime de Nantes - Saint Nazaire
+###### Grand port maritime de Nantes - Saint Nazaire
 
-###### • Société de prise de participation de l’etat (SPPE)
+###### Société de prise de participation de l’etat (SPPE)
 
-###### • Caisse Nationale des Autoroutes
+###### Caisse Nationale des Autoroutes
 
-###### • Grand port maritime de Rouen
+###### Grand port maritime de Rouen
 
-###### • Casino d’Aix-les-Bains
+###### Casino d’Aix-les-Bains
 
-###### • Grand port maritime du Havre
+###### Grand port maritime du Havre
 
-###### • Société de valorisation foncière et immobilière (SOVAFIM)
+###### Société de valorisation foncière et immobilière (SOVAFIM)
 
-###### • Chantiers de l’Atlantique
+###### Chantiers de l’Atlantique
 
-###### • Imprimerie Nationale (IN Groupe)
+###### Imprimerie Nationale (IN Groupe)
 
-###### • Charbonnages de France (CDF)
+###### Charbonnages de France (CDF)
 
-###### • KNDS N.V.
+- KNDS N.V.
 
-###### • Société des chemins de fer luxembourgeois
+###### Société des chemins de fer luxembourgeois
 
-###### • Civi.Pol conseil
+###### Civi.Pol conseil
 
-###### • La Française des Jeux
+###### La Française des Jeux
 
-###### • Société française d’exportation de systèmes avancés (SOFRESA)
+- Société française d’exportation de systèmes avancés (SOFRESA)
 
-###### • CNP-assurances
+###### CNP-assurances
 
-###### • La Monnaie de Paris
+###### La Monnaie de Paris
 
-###### • Société française du tunnel routier du Fréjus (SFTRF)
+###### Société française du tunnel routier du Fréjus (SFTRF)
 
-###### • Compagnie générale maritime et financière (CGMF)
+###### Compagnie générale maritime et financière (CGMF)
 
-###### • La Poste
+###### La Poste
 
-###### • Laboratoire français du fractionnement et des biotechnologies (LFB)
+- Laboratoire français du fractionnement et des biotechnologies (LFB)
 
-###### • Société internationale de la Moselle
+###### Société internationale de la Moselle
 
-###### • Consortium de réalisation (CDR)
+###### Consortium de réalisation (CDR)
 
-###### • Société nationale maritime Corse Méditerranée (SNCM)
+###### Société nationale maritime Corse Méditerranée (SNCM)
 
-###### • Défense conseil international (DCI)
+###### Défense conseil international (DCI)
 
-###### • Naval Group
+###### Naval Group
 
-###### • Dexia
+###### Dexia
 
-###### • Odas
+###### Odas
 
-###### • Société pour le logement intermediaire (SLI)
+###### Société pour le logement intermediaire (SLI)
 
-###### • Electricité de France (EDF)
+###### Electricité de France (EDF)
 
-###### • Orange
+###### Orange
 
-###### • Sogepa
+###### Sogepa
 
-###### • Engie
+###### Engie
 
-###### • Orano
+###### Orano
 
-###### • Thales
+###### Thales
 
-###### • Epic Bpifrance
+###### Epic Bpifrance
 
-###### • Port autonome de Paris
+###### Port autonome de Paris
 
-###### • Technicatome
+###### Technicatome
 
-###### • Eramet
+###### Eramet
 
-###### • Radio France
+###### Radio France
 
-###### • TSA
+###### TSA
 
-###### • Fonds pour le développement d’une politique intermodale des transports dans le massif alpin (FDPITMA)
+- Fonds pour le développement d’une politique intermodale des transports dans le massif alpin (FDPITMA)
 
-###### • Régie autonome des transports parisiens (RATP)
+###### Régie autonome des transports parisiens (RATP)
 
-###### • Renault
+###### Renault
 
-###### • Safran
+###### Safran
 
-###### • France Médias Monde
+###### France Médias Monde
 
 <!-- p. 13 -->
 <!-- entete-page: LES CHIFFRES CLÉS | 13 -->
@@ -400,11 +400,11 @@ En 2017, l’APE a directement participé à près de 1 000 réunions d’instan
 
 ###### Plus généralement, le taux de féminisation de l’ensemble des conseils d’admi-nistration et de surveillance des entreprises du portefeuille de l’APE a plus que doublé en 6 ans, passant de 16,2 % en 2012 à 35 % en septembre 2017 :
 
-###### • pour les 12 entreprises cotées du portefeuille, ce taux atteint 42 % à l’issue des assemblées générales 2018 (45 % hors Dexia et Airbus qui ne sont pas soumises au droit français) ;
+- pour les 12 entreprises cotées du portefeuille, ce taux atteint 42 % à l’issue des assemblées générales 2018 (45 % hors Dexia et Airbus qui ne sont pas soumises au droit français) ;
 
 35 %
 
-###### • pour les entreprises non cotées, ce taux est de 33 %.
+- pour les entreprises non cotées, ce taux est de 33 %.
 
 ###### À titre de comparaison, la part des femmes dans les conseils d’administration des entreprises du CAC 40 était, à l’issue des AG 2018, de 42,7 %.
 
@@ -650,15 +650,15 @@ Grâce à la modernisation du cadre de gouver-nance permise par l’ordonnance d
 
 #### GÉNÉRAL
 
-###### • les entreprises stratégiques qui contribuent à la souveraineté de notre pays (défense et nucléaire),
+- les entreprises stratégiques qui contribuent à la souveraineté de notre pays (défense et nucléaire),
 
-###### • Possibilité pour l’État de proposer des adminis-trateurs issus d’un vivier élargi, afin de pouvoir bénéficier de leur expérience ;
+- Possibilité pour l’État de proposer des adminis-trateurs issus d’un vivier élargi, afin de pouvoir bénéficier de leur expérience ;
 
 - les entreprises participant à des missions de service public ou d’intérêt général natio-nal ou local pour lesquelles l’État ne détient pas de leviers non actionnariaux suffisants pour préserver les intérêts publics,
 
 - Tout en préservant certaines spécificités consti-tutives des entreprises à participation publique, en particulier la garantie d’une plus grande représentation des salariés dans les organes de gouvernance et l’existence de dispositifs de protection des intérêts stratégiques de l’État.
 
-###### • les entreprises dans lesquelles il existe un risque systémique.
+- les entreprises dans lesquelles il existe un risque systémique.
 
 ###### UNE LOGIQUE PATRIMONIALE DE LONG TERME
 
@@ -668,7 +668,7 @@ La création de l’APE en 2004 a été une étape déterminante dans l’identi
 
 - L’État est favorable à une gouvernance disso-ciant les fonctions de président du conseil d’administration et de directeur général, ce qui permet de clarifier les rôles respectifs et démontre son efficacité au sein du portefeuille de participations de l’État.
 
-###### • Proposer au Gouvernement la position de l’État actionnaire, en sollicitant si nécessaire les com-pétences des autres administrations intéressées ;
+- Proposer au Gouvernement la position de l’État actionnaire, en sollicitant si nécessaire les com-pétences des autres administrations intéressées ;
 
 - Défendre la création de valeur dans l’intérêt social des participations de l’État en soutenant les projets de croissance rentable et durable des entreprises du portefeuille au sein des conseils et des comités afin d’accroître sur le long terme la valeur des participations de l’État dans une logique d’investisseur avisé (examen de la stratégie, des comptes, et des principaux programmes d’investissement et de finance-ment ainsi que les grands projets d’acquisition ou de cession), promouvoir les valeurs de res-ponsabilité sociale et environnementale ;
 
@@ -682,7 +682,7 @@ La création de l’APE en 2004 a été une étape déterminante dans l’identi
 
 La création de l’APE a permis de moderniser et de rénover les procédures de nomination des dirigeants des entreprises du portefeuille et de clarifier leur mandat en début d’exercice (feuille de route stratégique).
 
-###### • Promouvoir l’exemplarité en matière de gou-vernance (rémunération des dirigeants, égalité hommes-femmes).
+- Promouvoir l’exemplarité en matière de gou-vernance (rémunération des dirigeants, égalité hommes-femmes).
 
 <!-- p. 20 -->
 <!-- entete-page: 20 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
@@ -737,9 +737,9 @@ La plupart de ces mécanismes reposent sur le droit commun : pactes d’actionn
 
 Trois entreprises du portefeuille sont concer-nées : le groupe ADP, la Française des Jeux et Engie. Une modification législative est en effet nécessaire pour lever l’obligation de participa-tion de l’État au capital de ces entreprises.
 
-###### • Agir en employeur responsable ;
+- Agir en employeur responsable ;
 
-###### • Générer une « empreinte sociale et sociétale » positive.
+- Générer une « empreinte sociale et sociétale » positive.
 
 ###### La démarche vise plus généralement à renforcer
 
@@ -772,7 +772,7 @@ ADP : 1,7 % du capital Airbus : 2 % du capital Air France-KLM : 3,9 % du c
 
 ###### Chantiers de l’Atlantique : 2,4 % du capital FDJ : 5 % du capital Naval Group : 1,8 % du capital
 
-###### • Engie possède des infrastructures essentielles quant à la continuité et à la sécurité d’approvi-sionnement en gaz.
+- Engie possède des infrastructures essentielles quant à la continuité et à la sécurité d’approvi-sionnement en gaz.
 
 ###### L’ACTIONNARIAT SALARIÉ
 
@@ -780,7 +780,7 @@ L’État actionnaire promeut le développement de l’actionnariat salarié dan
 
 ###### Par ailleurs, l’État détient une action de préfé-rence dans plusieurs entreprises :
 
-###### • ArianeGroup SAS conçoit et fabrique les mis-siles balistiques et les lanceurs Ariane, essen-
+- ArianeGroup SAS conçoit et fabrique les mis-siles balistiques et les lanceurs Ariane, essen-
 
 <!-- p. 22 -->
 <!-- entete-page: 22 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
@@ -1185,11 +1185,11 @@ Les comptes présentés dans le rapport État actionnaire sont des comptes combi
 
 L’année 2017 a été marquée par plusieurs opéra-tions d’envergure concernant des participations relatives à des sociétés contrôlées (Areva et EDF dans le cadre de la refondation de la filière nucléaire et de la sécurisation du service public de l’énergie) comme à des sociétés mises en équiva-lence qui ont modifié le périmètre du portefeuille :
 
-###### • Le retrait de la cote des actions Areva SA en date du 18 août ;
+- Le retrait de la cote des actions Areva SA en date du 18 août ;
 
 - La participation de l’État à hauteur de 3Md à l’augmentation de capital de 4Md d’EDF et l’en-gagement de l’État à percevoir son dividende en actions au titre des exercices 2016 et 2017 ;
 
-###### • L’acquisition par PSA des activités euro-péennes de Général Motors (Opel) en février ;
+- L’acquisition par PSA des activités euro-péennes de Général Motors (Opel) en février ;
 
 ###### (I) Des opérations de cessions de titres :
 
@@ -1209,13 +1209,13 @@ L’année 2017 a été marquée par plusieurs opéra-tions d’envergure concer
 
 - La cession, le 2 novembre, de 14 millions de titres Renault. Cette opération a rapporté à l’État 1,21Md€ et fait apparaître une plus-va-lue de 55M€ (incidence dans les comptes combinés : variation de capitaux propres d’un montant de 1,5Md€).
 
-###### • L’acquisition par Aéroports de Paris de l’inté-gralité des titres de TAV Airports.
+- L’acquisition par Aéroports de Paris de l’inté-gralité des titres de TAV Airports.
 
 ###### (II) La poursuite de la stratégie d’accompagne-ment des entreprises du portefeuille :
 
 ###### (III) La mise en œuvre de projets de développe-ments industriels :
 
-###### • L’acquisition de Zodiac Aerospace par Safran ;
+- L’acquisition de Zodiac Aerospace par Safran ;
 
 - La refondation de la filière nucléaire au travers de la filialisation des activités du cycle com-bustible nucléaire, la prise de contrôle de Fra-matome (ex Areva NP) par EDF, et celle de Technicatome (ex Areva TA) par un consortium
 
@@ -1514,11 +1514,11 @@ L’année 2017 a été marquée par l’accélération du développement du gro
 
 - Deuxième électricien mondial, le groupe EDF est l’acteur principal du marché français, il dispose également de positions fortes en Europe, en particulier au Royaume Uni, en Italie et en Belgique.
 
-###### • La puissance électrique installée du groupe EDF (capacité nette) s’élève à 129 GW au 31 décembre 2017, pour une production de 581 TWh en 2017.
+- La puissance électrique installée du groupe EDF (capacité nette) s’élève à 129 GW au 31 décembre 2017, pour une production de 581 TWh en 2017.
 
 Les résultats de l’année 2017 ont été marqués par une baisse organique de l’EBITDA de –14,8  % à 13,7Md€, qui s’explique principale-ment par la baisse des prix de marché et par un moindre productible nucléaire et hydraulique. Le résultat net part du groupe s’établit à 3,2Md€, et son endettement financier net représente 2,4x l’EBITDA. Le recul de la production nucléaire en France à 379,1  TWh, soit –1,3  % (4,9 TWh) par rapport à 2016, s’explique par des indisponibilités techniques et par la mise à l’ar-rêt provisoire des quatre réacteurs de Tricastin, suite à la demande de l’Autorité de sûreté nucléaire, au dernier trimestre 2017. La produc-tion hydraulique a également été orientée à la baisse à 37,1 TWh, soit –5,3 TWh par rapport à 2016 du fait de conditions hydrologiques parti-culièrement défavorables, 2017 étant l’année la plus sèche depuis 2011. Les perspectives finan-cières d’EDF sont en hausse pour 2018, soute-nues en particulier par des conditions hydrolo-giques favorables au premier semestre de l’année, et par des prix de gros de l’électricité en nette augmentation depuis le début de l’année.
 
-###### • Au 31 décembre 2017, les effectifs consolidés du groupe EDF s’élevaient à près de 151 000 personnes.
+- Au 31 décembre 2017, les effectifs consolidés du groupe EDF s’élevaient à près de 151 000 personnes.
 
 2017 a également été marquée par la prise de contrôle majoritaire de Framatome par EDF, qui est désormais le chef de file de la filière nucléaire française, et par la création de la société Edvance, qui permet un rapprochement des ingénieries d’EDF et de Framatome afin de gagner en effica-cité et en compétitivité, ce qui doit en particulier permettre de conforter l’offre française à l’export.
 
@@ -1545,13 +1545,13 @@ RTE a ainsi consacré plus de la moitié des inves-tissements au renfort de la s
 
 Les équilibres financiers de RTE sont préservés, avec une dette financière nette en légère hausse, à 8,9Md€, et une notation financière inchangée (à perspective stable chez S&P).
 
-###### • RTE, société anonyme, est détenue, depuis le 31 mars 2017, à 49,9 % par la Caisse des Dépôts (CDC) et CNP Assurances et à 50,1 % par EDF.
+- RTE, société anonyme, est détenue, depuis le 31 mars 2017, à 49,9 % par la Caisse des Dépôts (CDC) et CNP Assurances et à 50,1 % par EDF.
 
 Le tarif de transport a augmenté de 3  % au 1er août 2018, sous l’effet conjugué de l’inflation et des ajustements induits par la régulation, après une hausse de 6,76 % au 1er août 2017 lié à la mise en place du nouveau tarif TURPE5.
 
 ###### Pour répondre aux enjeux de la transition éner-gétique, RTE a maintenu un niveau d’investisse-
 
-###### • RTE emploie environ 8 500 collaborateurs.
+- RTE emploie environ 8 500 collaborateurs.
 
 ###### POUR EN SAVOIR PLUS www.rte-france.com
 
@@ -1572,9 +1572,9 @@ Les bénéfices des compteurs Linky pour la col-lectivité sont importants, nota
 
 Les volumes acheminés sont en baisse de 2 TWh en 2017 par rapport à l’année précédente (1 TWh hors effet année bissextile de 2016). L’ef-fet volume lié au climat est moins favorable qu’en 2016. Les volumes soutirés depuis le réseau de transport connaissent une baisse, qui n’est pas entièrement compensée par la hausse de la production décentralisée. Les raccorde-ments de producteurs sont en hausse sensible.
 
-###### • ENEDIS est une société anonyme détenue à 100 % par EDF.
+- ENEDIS est une société anonyme détenue à 100 % par EDF.
 
-###### • ENEDIS emploie plus de 38 000 personnes à fin 2017 et alimente 36,2 millions de clients.
+- ENEDIS emploie plus de 38 000 personnes à fin 2017 et alimente 36,2 millions de clients.
 
 En 2017, 3,8Md€ ont été investis par ENEDIS, dont 1,4Md€ correspondant essentiellement aux raccordements des nouveaux clients et des pro-ducteurs, ainsi qu’au renforcement du réseau.
 
@@ -1607,15 +1607,15 @@ La réalisation de la seconde augmentation de capital d’Orano, réservée à J
 
 ###### Le groupe déploie désormais son nouveau plan d’action stratégique, construit autour de 3 objectifs :
 
-###### • Générer un cash-flow net des activités de l’en-treprise positif à partir de 2018
+- Générer un cash-flow net des activités de l’en-treprise positif à partir de 2018
 
 Cette opération a constitué la dernière étape majeure de la restructuration de la filière nucléaire française, engagée en 2015. Avec une structure financière renforcée, des partenariats stratégiques solides, Orano dispose désormais des ressources financières lui permettant d’as-surer son développement au service de ses clients et de se financer à moyen terme de manière autonome sur les marchés.
 
-###### • Mobiliser plus d’1 salarié sur 2 sur les métiers de services dès 2020
+- Mobiliser plus d’1 salarié sur 2 sur les métiers de services dès 2020
 
-###### • Orano emploie 16 000 salariés.
+- Orano emploie 16 000 salariés.
 
-###### • Réaliser 30 % du chiffre d’affaires en Asie en 2020
+###### Réaliser 30 % du chiffre d’affaires en Asie en 2020
 
 ###### POUR EN SAVOIR PLUS www.orano.fr
 
@@ -1640,7 +1640,7 @@ es derniers mois ont été marqués par le fran-chissement de plusieurs étapes 
 
 - Poursuite du plan de cessions d’actifs d’Areva, avec notamment la cession à Gamesa de la parti-cipation dans Adwen, filiale dédiée aux activités dans l’éolien en mer, et la cession d’Areva TA (désormais TechnicAtome) à un consortium d’acheteurs composé de l’État (50,32 % du capi-tal), du Commissariat à l’énergie atomique et aux énergies alternatives (CEA) (20,32 % du capital), de Naval Group (20,32 % du capital) et d’EDF (9,03 % du capital).
 
-###### • Cession le 31 décembre 2017 de Framatome à EDF (75,5 %), à Mitsubishi Heavy Industries (19,5 %) et à Assystem (5 %).
+- Cession le 31 décembre 2017 de Framatome à EDF (75,5 %), à Mitsubishi Heavy Industries (19,5 %) et à Assystem (5 %).
 
 En outre, le contentieux opposant le consortium formé par Areva NP, Areva GmbH et Siemens d’un côté, et leur client finlandais TVO de l’autre, dans le cadre du projet OL3, a été soldé par la signature, intervenue le 11 mars 2018, d’un accord global de médiation. Cet accord met fin à l’ensemble des litiges entre les par-ties, en particulier la procédure d’arbitrage engagée depuis plusieurs années devant la Chambre de Commerce Internationale de Londres et le recours intenté par TVO contre la décision de la Commission européenne du 10 janvier 2017 autorisant l’aide à la restructura-tion du groupe Areva.
 
@@ -1648,7 +1648,7 @@ En outre, le contentieux opposant le consortium formé par Areva NP, Areva GmbH 
 
 - Réalisation de l’augmentation de capital d’Areva le 12 juillet 2017, à la suite de la levée des condi-tions préalables fixées par la décision de la Com-mission européenne du 10 janvier 2017. L’Etat y a souscrit seul à hauteur de 2Md€.
 
-###### • L’effectif consolidé d’Areva à fin mars 2018 était de 427 personnes.
+- L’effectif consolidé d’Areva à fin mars 2018 était de 427 personnes.
 
 - Réalisation de la première augmentation de capital de New Areva (devenue Orano) le 26 juil-let 2017. Cette augmentation de capital, sous-crite par l’État, en tant qu’actionnaire avisé, à hauteur de 2,5Md€, accompagnée d’une seconde augmentation de capital souscrite par MHI et JNFL, décidée début 2018 dans le cadre des accords d’actionnaires d’Areva, intervenue en février 2018, a eu pour conséquence la perte de contrôle d’Areva sur Orano (dilution du taux de participation d’Areva de 100 % à 44,4 %).
 
@@ -1675,7 +1675,7 @@ Les résultats financiers 2017 du groupe sont conformes à la guidance. L’EBIT
 
 Le déploiement de cette stratégie s’appuie sur un plan de rotation du portefeuille portant sur 15Md€ de cessions (impact dette nette) sur la période, et sur 22Md€ d’investissements (dont 7Md€ de main-tenance). Au 31 décembre 2017, ENGIE a cédé pour 13,2Md€ d’actifs et a investi à hauteur de 13,9Md€ (hors maintenance). Un programme ambitieux de performance, Lean 2018, est également mis en œuvre dont l’objectif de réduction des coûts a été rehaussé, passant de 1Md€ d’impact net sur l’EBITDA sur 2016-2018 à 1,3Md€. Enfin, le divi-dende au titre de l’exercice 2017 a été confirmé à 0,70 € par action, et sera augmenté au titre de l’exercice 2018 à 0,75 € par action.
 
-###### • M. Jean-Pierre CLAMADIEU a été nommé président non exécutif du conseil d’administration en mai 2018, succédant à M. Gérard MESTRALLET.
+- M. Jean-Pierre CLAMADIEU a été nommé président non exécutif du conseil d’administration en mai 2018, succédant à M. Gérard MESTRALLET.
 
 ###### POUR EN SAVOIR PLUS www.engie.com
 
@@ -1704,11 +1704,11 @@ En 2017, le groupe Eramet a lancé un programme de transformation stratégique e
 
 - L’amélioration pérenne de la rentabilité des actifs les moins performants au travers de leur redressement et/ou de leur repositionnement stratégique (SLN, Erasteel et Aubert & Duval),
 
-###### • La croissance organique et/ou externe dans les métiers où le groupe a un avantage compétitif réel,
+- La croissance organique et/ou externe dans les métiers où le groupe a un avantage compétitif réel,
 
 Le chiffre d’affaires des sociétés de la branche Nickel progresse de 8  %, à 644M€, dans un contexte de cours restés bas en 2017. Les objectifs de coût cash de production (cash cost) de la SLN (à conditions économiques constantes de début 2016) pour la fin de l’année 2017 ont été atteints (4,5 USD/lb) grâce à la mise en œuvre d’un plan de productivité. Les objectifs de productivité de la branche ont été renforcés, avec désormais un
 
-###### • Mme Christel Bories a été nommée PDG du groupe Eramet en mai 2017.
+- Mme Christel Bories a été nommée PDG du groupe Eramet en mai 2017.
 
 - Le développement sur de nouveaux marchés fortement créateurs de valeur, notamment les métaux pour la transition énergétique, en se déve-loppant à la fois dans la production primaire et le recyclage ; à ce titre, le groupe Eramet développe actuellement un projet lithium en Argentine.
 
@@ -1727,7 +1727,7 @@ e LFB est un laboratoire biopharmaceutique, spécialisé dans les protéines th�
 
 le domaine des immunoglobulines. Le LFB a toute-fois connu des difficultés de production qui ont généré des tensions d’approvisionnement du mar-ché français sur plusieurs de ses spécialités ; la correction rapide de ces difficultés constitue la prio-rité des équipes du LFB. Une injonction de l’ANSM* en date du 3 mai 2018 fait l’objet d’un plan de remé-diation de la part du LFB afin de pouvoir répondre précisément aux exigences formulées par l’ANSM, qui constitue la priorité absolue pour l’entreprise.
 
-###### • La société LFB, détenue à 100 % par l’État, a été créée le 7 juillet 2006.
+- La société LFB, détenue à 100 % par l’État, a été créée le 7 juillet 2006.
 
 - L’article L5124-14 du code de la santé publique confie à une filiale du LFB, (LFB Biomédicaments), la mission de fractionner en priorité le plasma issu de la collecte de sang ou de ses composants par l’Établissement français du sang (EFS). Pour satisfaire les besoins nationaux, notamment ceux liés au traitement des maladies rares, le LFB commercialise, prioritairement sur le territoire français, les médicaments qui en sont issus.
 
@@ -1737,11 +1737,11 @@ le domaine des immunoglobulines. Le LFB a toute-fois connu des difficultés de p
 
 - du développement de son activité historique dans les protéines plasmatiques, pour laquelle la construction d’une nouvelle usine a été initiée en 2016 à Arras. L’année 2017 a été marquée par la signature d’une convention d’approvisionnement de plasma avec l’EFS. Le LFB a gagné un appel d’offres organisé par la centrale d’achats des centres hospi-taliers universitaires français représentant 35 à 60 % du marché national selon les produits. L’entre-prise a également signé un accord pour la distribu-tion de ses produits au Mexique et remporté un appel d’offres en Angleterre et Irlande du Nord dans
 
-###### • Le groupe compte 2 339 collaborateurs au 31 décembre 2017.
+- Le groupe compte 2 339 collaborateurs au 31 décembre 2017.
 
 ###### L’État a contribué à la mise en œuvre de cette stra-tégie à travers la souscription en 2015 d’une aug-mentation de capital de 230M€.
 
-###### • Le 18 décembre 2017, par décret du Président de la République, M. Denis DELVAL a été nommé Président-Directeur général (PDG) de LFB SA.
+- Le 18 décembre 2017, par décret du Président de la République, M. Denis DELVAL a été nommé Président-Directeur général (PDG) de LFB SA.
 
 ###### POUR EN SAVOIR PLUS www.groupe-lfb.com
 
@@ -1842,9 +1842,9 @@ Les excellents résultats financiers de Thales attestent de la pertinence de la 
 
 - L’État contrôle conjointement la société (25,8 % du capital et 35,8 % des droits de vote) avec Dassault Aviation (24,7 % du capital et 28,4 % des droits de vote), grâce à un pacte d’actionnaires concertant. Des mécanismes juridiques garantissent la protection des activités stratégiques de l’entreprise en lien avec la souveraineté nationale (action spécifique et convention de protection des intérêts stratégiques).
 
-###### • En 2017, les résultats financiers de Thales ont atteint un niveau record, avec un chiffre d’affaires de 15,8Md€ (+7 %) et une marge opérationnelle de 9,8 % (+16 %).
+- En 2017, les résultats financiers de Thales ont atteint un niveau record, avec un chiffre d’affaires de 15,8Md€ (+7 %) et une marge opérationnelle de 9,8 % (+16 %).
 
-###### • Le mandat de Patrice Caine, PDG de Thales, a été renouvelé pour 4 ans à l’occasion de l’assemblée générale de mai 2018.
+- Le mandat de Patrice Caine, PDG de Thales, a été renouvelé pour 4 ans à l’occasion de l’assemblée générale de mai 2018.
 
 ###### POUR EN SAVOIR PLUS
 
@@ -1871,7 +1871,7 @@ Enfin, un projet de rapprochement stratégique avec Fincantieri dans le domaine 
 
 - En 2017, Naval Group a amélioré pour la 3e année consécutive sa rentabilité, avec un chiffre d’affaires de 3,7Md€ (+16 %), dont 35 % à l’international, des prises de commandes de 4Md€ (+51 %), portant le carnet de commandes à près de 12Md€, et un EBITDA de 172,7M€ (+68 %), soit une marge opérationnelle de 4,7 % du chiffre d’affaires.
 
-###### • Naval Group emploie 13 400 collaborateurs, essentiellement en France.
+- Naval Group emploie 13 400 collaborateurs, essentiellement en France.
 
 ###### POUR EN SAVOIR PLUS www.naval-group.com
 
@@ -1896,7 +1896,7 @@ TechnicAtome a démontré, au cours de l’année 2017, sa capacité à opérer 
 
 - TechnicAtome emploie plus de 1 500 personnes, exclusivement en France. L’entreprise réalise un chiffre d’affaires de 372M€, pour une marge d’exploitation de 12,8 % et une marge nette de 11,8 % en 2017.
 
-###### • Loïc Rocard est PDG de TechnicAtome depuis le 5 mai 2017.
+- Loïc Rocard est PDG de TechnicAtome depuis le 5 mai 2017.
 
 ###### POUR EN SAVOIR PLUS www.technicatome.com
 
@@ -1990,7 +1990,7 @@ L’effort d’internationalisation déjà largement engagé par Renault se pour
 
 Face à ces défis, l’État, actionnaire de référence de l’entreprise, accompagne les évolutions de Renault. En juin 2018, il a apporté son plein sou-tien au renouvellement du mandat de Carlos Ghosn, qui aura pour priorité d’assurer le déve-loppement de l’Alliance et sa pérennisation dans les années à venir.
 
-###### • Depuis novembre 2017 et la cession par l’État des 4,73 % du capital acquis en 2015, la participation de l’État dans Renault s’établit à nouveau à 15,01 %.
+- Depuis novembre 2017 et la cession par l’État des 4,73 % du capital acquis en 2015, la participation de l’État dans Renault s’établit à nouveau à 15,01 %.
 
 ###### POUR EN SAVOIR PLUS www.renault.fr
 
@@ -2015,7 +2015,7 @@ Dans le cadre de cette transaction, Alstom a cédé les parts qu’il possédait
 
 L’État a veillé à ce que le nouveau groupe dispose d’un actionnariat stable, avec un ancrage fran-co-allemand solide, un projet stratégique clair et des positions et technologies reconnues. Des engagements importants ont été négociés avec
 
-###### • L’année 2017 aura été marquée par l’annonce du projet de rapprochement avec la division mobilité de Siemens.
+- L’année 2017 aura été marquée par l’annonce du projet de rapprochement avec la division mobilité de Siemens.
 
 ###### POUR EN SAVOIR PLUS www.alstom.com
 
@@ -2044,7 +2044,7 @@ L’année 2018 a débuté sous de bons auspices pour la Monnaie de Paris, avec 
 
 ###### L’exercice financier 2017 a été marqué par des effets comptables liés au provisionnement de
 
-###### • Aurélien Rousseau a été nommé Président-directeur général de l’établissement en avril 2017.
+- Aurélien Rousseau a été nommé Président-directeur général de l’établissement en avril 2017.
 
 ###### POUR EN SAVOIR PLUS www.monnaiedeparis.fr
 
@@ -2100,7 +2100,7 @@ S’agissant du pôle Investissement, qui gère égale-ment des fonds pour le co
 
 S’agissant du pôle Financement, 7,2Md€ d’en-gagements sur des prêts moyen-long termes ont été réalisés en 2017 (6,8Md€ en 2016) et ont per-mis d’atteindre un encours de 28,2Md€ de finan-cements. Pour les financements court terme, Bpifrance a par ailleurs autorisé 3,6Md€ au titre de la mobilisation de créances (3,6Md€ en 2016) et 4,9Md€ au titre du préfinancement du CICE en nette augmentation (4,1Md€ en 2016).
 
-###### • Le capital de Bpifrance SA, maison-mère du groupe Bpifrance, est détenu à parité par l’État, via l’EPIC Bpifrance, et par la Caisse des Dépôts et des Consignations (CDC).
+- Le capital de Bpifrance SA, maison-mère du groupe Bpifrance, est détenu à parité par l’État, via l’EPIC Bpifrance, et par la Caisse des Dépôts et des Consignations (CDC).
 
 - Bpifrance SA a trois filiales détenues respectivement à 100 %, 89,7 % et 100 % : Bpifrance Participations, fonds d’investissement, Bpifrance Financement, établissement de crédit et Bpifrance Assurance Export, opérant l’activité de garantie publique à l’exportation.
 
@@ -2296,7 +2296,7 @@ n 2017, le groupe La Poste a réalisé de bonnes performances témoignant de la 
 
 ###### active de croissance externe notamment en Rus-sie, par la prise de contrôle de SPSR, et en Italie, par l’acquisition de 37,5 % du capital de BRT.
 
-###### • La loi n°2010-123 du 9 février 2010 relative à l’entreprise publique La Poste et aux activités postales a transformé La Poste « exploitant public » en société anonyme.
+- La loi n°2010-123 du 9 février 2010 relative à l’entreprise publique La Poste et aux activités postales a transformé La Poste « exploitant public » en société anonyme.
 
 Dans un environnement économique pourtant durablement défavorable aux banques de détail, la Banque Postale a enregistré un produit net bancaire de 5,7Md€, en progression de 1,5  %, essentiellement porté par le pôle Banque de détail et dans une moindre mesure par la perfor-mance du pôle assurances. La Banque Postale a acquis 100 % de KissKissBankBank lui permet-tant d’élargir son offre digitalisée.
 
@@ -2337,7 +2337,7 @@ Depuis 2015, première année d’exécution du plan stratégique Essentiels2020
 
 En France, le groupe a ainsi confirmé en 2017 sa place de n°1 des réseaux mobile selon les résul-tats de l’enquête annuelle d’évaluation de la qua-lité de service des opérateurs mobiles métropoli-tains de l’Autorité de régulation des
 
-###### • Stéphane Richard a été renouvelé dans ses fonctions de Président-directeur général pour un nouveau mandat de quatre ans par l’Assemblée générale du 4 mai 2018.
+- Stéphane Richard a été renouvelé dans ses fonctions de Président-directeur général pour un nouveau mandat de quatre ans par l’Assemblée générale du 4 mai 2018.
 
 ###### POUR EN SAVOIR PLUS www.orange.fr
 
@@ -2362,7 +2362,7 @@ En 2017, FDJ a ainsi proposé une offre enrichie et digitalisée (Amigo Live, Il
 
 L’entreprise a par ailleurs renforcé sa politique d’innovation en accélérant sa collaboration avec les start-ups comme en témoignent l’enga-gement de FDJ dans le programme d’accéléra-tion de Techstars et les expérimentations menées avec nombre de start-ups (parmi les-quelles Botfuel avec laquelle a été développé le chatbot sur les paris sportifs). Cette politique active a été reconnue dans le baromètre French Tech sur la collaboration entre les grands groupes et les start-ups.
 
-###### • Elle s’appuie sur près de 2 000 collaborateurs, un réseau de proximité de près de 31 000 points de vente et un canal multimédia utilisé par 1,6 million de joueurs.
+- Elle s’appuie sur près de 2 000 collaborateurs, un réseau de proximité de près de 31 000 points de vente et un canal multimédia utilisé par 1,6 million de joueurs.
 
 - Le jeu responsable est le socle de la politique de responsabilité sociétale d’entreprise de la Française des Jeux qui est une référence internationale en la matière avec la note maximale de la certification European Lotteries.
 
@@ -2379,7 +2379,7 @@ L’entreprise a par ailleurs renforcé sa politique d’innovation en accélér
 
 En Europe hors France, le chiffre d’affaires s’élève à 4Md€, soit une hausse de 8,6 %. La progression de la part des produits en unités de compte a été nette pour CNP UniCredit Vita et CNP Partners. Le partenariat avec UniCredit a été renouvelé fin 2017.
 
-###### • CNP Assurances est un leader de l’assurance et de la protection des personnes en Europe et en Amérique du Sud.
+- CNP Assurances est un leader de l’assurance et de la protection des personnes en Europe et en Amérique du Sud.
 
 - Société cotée à capitaux majoritairement publics, elle est détenue à 41 % par la Caisse des Dépôts et Consignations, à 36 % par Sopassure (co-entreprise regroupant les participations de La Banque Postale et de BPCE) et à 1 % par l’État. 22 % de son capital est flottant.
 
@@ -2389,7 +2389,7 @@ Le chiffre d’affaires progresse de 1,9 % pour s’éta-blir à 32,1Md€ tand
 
 En France, le chiffre d’affaires est en baisse de 5,9  % à 22,8Md€ principalement sous l’effet de l’arrêt des nouvelles souscriptions de contrats des Caisses d’Epargne. CNP Assurances a développé son activité d’épargne patrimoniale en modèle ouvert, portée par CNP Patrimoine, et qui enre-gistre un chiffre d’affaires de 958M€, en hausse de 121 %.
 
-###### • CNP Assurances a réalisé un chiffre d’affaires 2017 de 32,1Md€ pour un résultat net de 1,3Md€ et une taille de bilan au 31 décembre 2017 de 423Md€.
+- CNP Assurances a réalisé un chiffre d’affaires 2017 de 32,1Md€ pour un résultat net de 1,3Md€ et une taille de bilan au 31 décembre 2017 de 423Md€.
 
 Le résultat net part du groupe ressort à 1,3Md€, en progression de 7 %. La situation de solvabilité de l’entreprise, avec un taux de couverture Solvabilité 2 qui atteint 190 % en formule standard, s’est ren-forcée et traduit une gestion du bilan adaptée au nouveau cadre prudentiel européen.
 
@@ -2429,7 +2429,7 @@ a vocation de SFIL est d’assurer aux collectivi-tés territoriales et aux éta
 
 SFIL. Ainsi, avec LBP, SFIL est aujourd’hui le pre-mier financeur du secteur public local en France. Plus de la moitié des financements accordés ont des maturités supérieures à 15 ans. CAFFIL a réa-lisé un volume d’émissions de 6Md€ en 2017, en ligne avec les émissions réalisées en 2016.
 
-###### • SFIL est un établissement de crédit dont le capital est détenu par l’État (75 %), la Caisse des Dépôts et Consignations (20 %) et La Banque Postale (5 %).
+- SFIL est un établissement de crédit dont le capital est détenu par l’État (75 %), la Caisse des Dépôts et Consignations (20 %) et La Banque Postale (5 %).
 
 Par ailleurs, la stratégie de désensibilisation de l’encours de SFIL a franchi une étape décisive en s’appuyant sur les actions du fonds de soutien aux collectivités locales et du dispositif de soutien aux établissements publics de santé, mis en place par l’État et devenus pleinement opérationnels en 2015. En 5 ans, l’encours sensible a diminué de plus de 86 % sur l’ensemble des emprunteurs concer-nés et de 91 % pour les seules collectivités locales.
 
@@ -2458,17 +2458,17 @@ Le modèle économique de SFIL repose sur le refi-nancement par la Caisse franç
 
 2016 ; le développement de son offre de fiction ; enfin un accroissement de l’effort de transfor-mation numérique, avec notamment la refonte de la plateforme numérique « France.tv », lan-cée en mai 2017, qui réunit la télévision de rat-trapage gratuite et la VOD payante, les pro-grammes dans leur intégralité, des extraits, le direct mais aussi des avant-premières.
 
-###### • France Télévisions est une société nationale de programme, dont l’organisation et les missions ont été fixées par la loi du 30 septembre 1986 relative à la liberté de communication.
+- France Télévisions est une société nationale de programme, dont l’organisation et les missions ont été fixées par la loi du 30 septembre 1986 relative à la liberté de communication.
 
 L’année 2017 a également été riche pour France Télévision avec la couverture de la séquence élec-torale des présidentielles et des élections législa-tives puis sénatoriales.
 
-###### • France Télévisions est le premier groupe audiovisuel français (part d’audience de 28,3 % en 2017).
+- France Télévisions est le premier groupe audiovisuel français (part d’audience de 28,3 % en 2017).
 
 Au-delà de l’horizon de ce plan, France Télévi-sions sera au cœur de la réforme de l’audiovi-suel public annoncée par le gouvernement en juin 2018 et qui sera mise en œuvre jusqu’en 2022. Les différentes antennes seront réorgani-sées et France 5 se verra confier un rôle élargi permettant la libération du canal actuellement occupé par France 4. Un accent particulier sera mis sur le développement des programmes régionaux de France 3, en coopération étroite avec le réseau France Bleu. Enfin, France Télé-visions participera activement au développe-ment de plusieurs plateformes numériques associant les différents médias publics.
 
 L’entreprise a poursuivi la mise en œuvre du plan stratégique 2016-2020, qui a fait l’objet d’une contractualisation avec l’État (contrat d’objectifs et de moyens). Ce plan stratégique permet d’assurer durablement l’équilibre économique de France Télévisions, tout en le maintenant dans le paysage audiovisuel comme le groupe de référence, appor-tant au citoyen une offre de service public de qua-lité, et en l’adaptant aux évolutions contemporaines, notamment la forte croissance de la consommation numérique des contenus audiovisuels.
 
-###### • France Télévisions édite six chaînes nationales (France 2, France 3, France 4, France 5, France Ô et Franceinfo) et neuf chaînes Outre-mer 1re.
+- France Télévisions édite six chaînes nationales (France 2, France 3, France 4, France 5, France Ô et Franceinfo) et neuf chaînes Outre-mer 1re.
 
 ###### POUR EN SAVOIR PLUS www.francetelevisions.fr
 
@@ -2487,15 +2487,15 @@ Au plan financier, France Télévisions a rempli ses objectifs en 2017, en déga
 
 étroite des antennes locales de France Bleu avec France Télévisions afin de renforcer fortement la production audiovisuelle de programmes régio-naux ancrés dans les territoires.
 
-###### • Radio France est une société nationale de programme, dont l’organisation et les missions ont été fixées par la loi du 30 septembre 1986 relative à la liberté de communication.
+- Radio France est une société nationale de programme, dont l’organisation et les missions ont été fixées par la loi du 30 septembre 1986 relative à la liberté de communication.
 
 Dans le domaine de l’information, l’année 2017 a été marquée à la fois par une mobilisation très forte des rédactions nationales et locales de Radio France pour couvrir une actualité nationale marquée par le calendrier électoral (élections présidentielle et législatives) et une actualité internationale soute-nue, mais également par le développement de la nouvelle offre publique d’information « franceinfo », premier média global d’information – radio, TV et numérique – en partenariat avec France Télévi-sions, France Médias Monde et l’INA.
 
 En 2017, Radio France a réalisé des performances d’audience très satisfaisantes, avec une audience cumulée de 26,9 %, meilleure qu’en 2016, et des audiences numériques en forte progression. Le travail engagé par Radio France depuis 2014 pour renforcer la diversité de son offre afin de toucher tous les publics a permis un profond renouvelle-ment des structures d’audience des stations de Radio France avec un rajeunissement et un élar-gissement de l’auditoire des antennes. La pro-chaine étape de transformation de la société s’ins-crira dans la réforme globale de l’audiovisuel public annoncée par le gouvernement en juin 2018 ; Radio France y jouera un rôle majeur, notam-ment par la mise en place d’une coopération
 
-###### • Radio France conçoit et diffuse 6 programmes nationaux (France Inter, France Info, France Culture, FIP, Mouv’ et France Musique) et 44 programmes régionaux (réseau France Bleu).
+- Radio France conçoit et diffuse 6 programmes nationaux (France Inter, France Info, France Culture, FIP, Mouv’ et France Musique) et 44 programmes régionaux (réseau France Bleu).
 
-###### • Radio France compte également quatre formations musicales (Orchestre National de France, Orchestre Philarmonique de Radio France, le Chœur et la Maîtrise de Radio France).
+- Radio France compte également quatre formations musicales (Orchestre National de France, Orchestre Philarmonique de Radio France, le Chœur et la Maîtrise de Radio France).
 
 ###### Le chantier de réhabilitation de la Maison de la Radio s’est poursuivi.
 
@@ -2522,7 +2522,7 @@ L’année 2017, première année d’application du nouveau contrat d’objecti
 
 ARTE clôture l’exercice avec un résultat net positif (+0,94M€), en progression par rapport à 2016 et tiré notamment par les bons résultats d’ARTE France. La totalité de la hausse des res-sources a été affectée aux investissements directs dans les programmes qui ont été portés en priorité vers la création.
 
-###### • Le 25 juin 2018, le Conseil de surveillance a désigné Régine Hatchondo comme membre du directoire et directrice générale d’Arte à compter du 1er août 2018.
+- Le 25 juin 2018, le Conseil de surveillance a désigné Régine Hatchondo comme membre du directoire et directrice générale d’Arte à compter du 1er août 2018.
 
 ###### POUR EN SAVOIR PLUS www.arte.tv
 
@@ -2602,13 +2602,13 @@ N Groupe délivre à des acteurs privés et publics, en France comme à l’inte
 
 Dans ce contexte de très forte croissance du mar-ché mondial, IN Groupe, avec le soutien de l’État actionnaire, poursuit un plan de développement ambitieux, visant 330 M€ de chiffre d’affaires d’ici 2021. Pour cela, le groupe s’appuie sur une straté-gie fortement orientée vers l’export (25 % du chiffre d’affaires pour les titres d’identité à l’export d’ici 2018), vers des partenariats industriels et commer-ciaux (consortium avec Gemalto au Pérou) mais aussi vers des projets de croissance externe  : rachat en 2014 de SPS (société développant des composants électroniques innovants pour cartes à puces et titres identitaires) et en 2017 des activi-tés d’identité biométrique du groupe Thales. La récente refonte de son site industriel de Douai per-met de donner au groupe les moyens de la crois-sance tout en améliorant sa compétitivité et le service rendu aux clients. La nouvelle marque commerciale IN Groupe, introduite en 2018, traduit l’ambition internationale et l’orientation technolo-gique retenues par le groupe qui, tout en conti-nuant de s’appuyer sur ses racines régaliennes, poursuit le développement de produits et solutions technologiques de pointe à forte valeur ajoutée.
 
-###### • L’Imprimerie Nationale, renommée IN Groupe a été transformée en société anonyme par la loi n°93-1419 du 31 décembre 1993 ; son capital est détenu à 100 % par l’État.
+- L’Imprimerie Nationale, renommée IN Groupe a été transformée en société anonyme par la loi n°93-1419 du 31 décembre 1993 ; son capital est détenu à 100 % par l’État.
 
 Historiquement concentrée sur les activités de fabrication de titres régaliens en France et d’im-pression, IN Groupe poursuit la diversification de ses activités organisées en trois branches : Identité (titres et systèmes, identités numé-riques, solutions biométriques, contrôle aux frontières), e-Services (gestions de droits et services associés, opérateurs de cartes, impression et éditique), Connect (Inlay et com-posants pour les cartes à puces avec ou sans contact).
 
 - L’article 2 de la loi de 1993 lui confère un monopole sur la réalisation de documents régaliens (passeports, cartes d’identité, …), dont le champ est limité par le décret n°2006-1436 du 24 novembre 2006.
 
-###### • Le groupe emploie 828 salariés et a réalisé un chiffre d’affaires de 283M€ en 2017.
+- Le groupe emploie 828 salariés et a réalisé un chiffre d’affaires de 283M€ en 2017.
 
 Le développement de l’électronique et de la bio-métrie dans les documents favorise la crois-sance du marché mondial de l’identité sur lequel se positionnent quelques acteurs clefs aux parts de marché comparables à celle de IN Groupe. Sur ce marché, IN Groupe a pour ambi-tion de continuer d’élargir son positionnement sur la chaîne de valeurs, par exemple sur le
 
@@ -2663,7 +2663,7 @@ Les indicateurs financiers du groupe ont progressé en 2017  : le résultat d�
 
 La demande (mesurée en kilomètres-passagers payants) a augmenté de 7,6 % en 2017 et cette dynamique se poursuivra durablement selon l’As-sociation internationale du transport aérien (IATA). Air France-KLM continue d’évoluer dans un environnement particulièrement concurren-tiel, tant sur le court et moyen-courrier (avec la concurrence des compagnies low cost) que sur celui du long-courrier (avec celle des nouvelles compagnies low cost long-courrier et des com-pagnies du Golfe). Cette concurrence se traduit par une pression sur les prix qui contraint la recette unitaire du groupe. Parallèlement, les restructurations des compagnies aériennes rivales se sont accompagnées, pour la plupart, de nouveaux efforts de productivité, renforçant ainsi la nécessité pour le groupe Air France-KLM de poursuivre ses propres chantiers de compétiti-vité, notamment chez Air France.
 
-###### • L’État, qui détient 14,3 % du capital du groupe, est actionnaire de référence du groupe Air France KLM et dispose de 22,7 % des droits de vote.
+- L’État, qui détient 14,3 % du capital du groupe, est actionnaire de référence du groupe Air France KLM et dispose de 22,7 % des droits de vote.
 
 Toutefois, le résultat négatif d’une consultation auprès de l’ensemble des salariés d’Air France sur l’accord salarial pluriannuel ouvert à la signa-ture a conduit le président-directeur général du groupe à démissionner de son mandat le 15 mai 2018. Suite à cette démission, Anne-Marie Cou-derc a été nommée présidente des conseils d’ad-ministration d’Air France-KLM et d’Air France pour une période transitoire.
 
@@ -2701,7 +2701,7 @@ Enfin, le gouvernement a décidé, le 18 juin 2018, dans le projet de loi Pacte,
 
 - En 2017, les plateformes parisiennes exploitées par le groupe ADP ont accueilli 101,5 millions de passa-gers, soit une hausse de 4,5 % par rapport à 2016. Paris-CDG, avec 69,5 millions de passagers est ainsi le deuxième aéroport européen derrière Londres-­Heathrow.
 
-###### • Le groupe ADP a réalisé en 2017 un chiffre d’affaires consolidé de 3,6Md€ (en hausse de 670M par rapport à 2016) son EBITDA a atteint 1,6Md€.
+- Le groupe ADP a réalisé en 2017 un chiffre d’affaires consolidé de 3,6Md€ (en hausse de 670M par rapport à 2016) son EBITDA a atteint 1,6Md€.
 
 ###### POUR EN SAVOIR PLUS
 
@@ -2793,7 +2793,7 @@ que les conditions d’exploitation des différents réseaux. Le contrat fixe en
 
 La RATP a engagé un niveau d’investissement en Ile-de-France de 1,56Md€. Les dépenses sur la ligne 11 (Rosny-Bois-Perrier) ainsi que sur la ligne 4 (à Bagneux) ont constitué des priorités. Le groupe a contribué à consolider sa situation financière : l’endettement net a ainsi décru de 206M€, à 5,16Md€, pour un ratio d’endettement (gearing) de 1,13. Cet effort est en avance d’un an sur la trajectoire financière du contrat avec IDF Mobilités, qui prévoyait une réduction de la dette financière nette à partir de 2018.
 
-###### • Le groupe RATP a réalisé un chiffre d’affaires consolidé de 5,49Md€ en 2017, dont 20,3 % pour les filiales, et son effectif était de 57 326 personnes pour cet exercice.
+- Le groupe RATP a réalisé un chiffre d’affaires consolidé de 5,49Md€ en 2017, dont 20,3 % pour les filiales, et son effectif était de 57 326 personnes pour cet exercice.
 
 - La principale filiale, RATP Dev, porte les activités d’exploitation de services de transport en dehors du périmètre historique francilien ; en 2017, elle a réalisé un chiffre d’affaires de 1,1Md€ et a remporté plusieurs appels d’offres importants. Par ailleurs, la RATP détient conjointement avec la SNCF la filiale d’ingénierie Systra.
 
@@ -2801,7 +2801,7 @@ La RATP a mis en œuvre en 2017 le plan straté-gique «  Défis 2025  » arti
 
 L’année 2017 a été la deuxième année du contrat IDF Mobilités-RATP 2016-2020. Ce contrat qua-driennal détermine en particulier la consistance et la qualité du service attendu de la RATP ainsi
 
-###### • Catherine Guillouard est PDG du groupe RATP depuis le 2 août 2017.
+- Catherine Guillouard est PDG du groupe RATP depuis le 2 août 2017.
 
 ###### POUR EN SAVOIR PLUS www.ratp.fr
 
@@ -2822,7 +2822,7 @@ Cet accroissement général de l’activité a pour effet une hausse du chiffre 
 
 L’activité conteneurs, tout d’abord, a largement progressé avec 28,49 millions de tonnes (+16 %) représentant 2,875 millions EVP1 (+14  %). Au Havre, cette dynamique est portée par une offre logistique qui continue de s’étoffer et par la montée en puissance des modes multimodaux. Face au gigantisme grandissant des navires, Port 20002 est un des seuls ports nord-euro-péens capable d’accueillir les plus grands porte-conteneurs, tels que le MOL Triumph en mai dernier (20 000 EVP). Au total, le GPMH a contribué à faire de 2017 une année exception-nelle pour HAROPA, qui signe la plus forte crois-sance du range nord-européen dans cette filière conteneurs.
 
-###### • L’effectif du GPMH est d’environ 1 200 personnes en 2017, pour un chiffre d’affaires de près de 190M€.
+- L’effectif du GPMH est d’environ 1 200 personnes en 2017, pour un chiffre d’affaires de près de 190M€.
 
 ###### POUR EN SAVOIR PLUS www.haropa.fr
 
@@ -2849,7 +2849,7 @@ Le chiffre d’affaires a connu une progression de l’ordre de 7,3 % entre 201
 
 En fin d’année 2017, dans le cadre du comité interministériel de la mer, une mission a été confiée à Jean-Christophe Baudouin, délégué interministériel au développement de l’axe por-tuaire et logistique Méditerranée-Rhône-Saône, pour améliorer l’intégration de l’axe Rhô-ne-Saône-Méditerranée.
 
-###### • L’effectif du GPMM est de 1 000 personnes en 2017, pour un chiffre d’affaires 2017 de 159,5M€.
+- L’effectif du GPMM est de 1 000 personnes en 2017, pour un chiffre d’affaires 2017 de 159,5M€.
 
 ###### POUR EN SAVOIR PLUS www.gpmm.fr
 
@@ -2864,7 +2864,7 @@ e Grand Port Maritime de Dunkerque a pour-suivi en 2017 la mise en place des nou
 
 ###### charges et à une meilleure compensation des coûts de dragage par l’État.
 
-###### • Le Grand Port Maritime de Dunkerque (GPMD) est le troisième port français en termes de tonnage total.
+- Le Grand Port Maritime de Dunkerque (GPMD) est le troisième port français en termes de tonnage total.
 
 2017 marque le retour d’une période de forts investissements (fin des travaux RORO3, lance-ment du quai de Flandre, démarrage de l’aména-gement de DLI Sud…) avec une progression de 15 % du montant des travaux à 48M€.
 
@@ -2876,7 +2876,7 @@ L’année 2017 a été marquée par le retour de la confiance industrielle avec
 
 Dans le cadre du comité interministériel de la mer, une mission a été confiée au préfet de la région des Hauts-de-France pour renforcer la complémentarité du trafic de conteneurs de Dunkerque avec l’axe Rhône-Saône-Méditer-ranée.
 
-###### • L’effectif du GPMD est de 400 personnes en 2017, pour un chiffre d’affaires de 77,8M€.
+- L’effectif du GPMD est de 400 personnes en 2017, pour un chiffre d’affaires de 77,8M€.
 
 ###### POUR EN SAVOIR PLUS www.dunkerque-port.fr
 
@@ -3722,7 +3722,7 @@ PRINCIPALES OPÉRATIONS CONDUITES PAR L’APE DEPUIS 200911
 |  | CESSIONS PAR L’ÉTAT | PRINCIPALES AUGMENTATIONS DE CAPITAL ET PRISES DE PARTICIPATIONS |
 | --- | --- | --- |
 |  | – apport au FSI, pour une valeur de 6,86Md€, de : | – augmentation de capital de RFI pour 16,9M€ (février) |
-| 2009 | • 13,5 % de France Télécom ; • 8 % d’ADP ; • 33,34 % de STX France (ex-Chantiers de l’Atlantique) | – FSI : augmentation de capital de 1Md€, dont 490M€ pour l’État (février) – souscription « d’Oceane » émises par Air France-KLM (juin) |
+| 2009 | - 13,5 % de France Télécom ;<br>- 8 % d’ADP ;<br>- 33,34 % de STX France (ex-Chantiers de l’Atlantique) | – FSI : augmentation de capital de 1Md€, dont 490M€ pour l’État (février) – souscription « d’Oceane » émises par Air France-KLM (juin) |
 | › 2010 |  | – Renault/Daimler : achat d’actions d’auto contrôle dans le cadre d’une alliance stratégique pour 60M€ (avril) – augmentation de capital d’Areva pour 900M€, dont 300M€ pour l’État et 600M€ pour KIA (décembre) |
 | › | – 66 % d’Adit pour 13M€ (février) | – libération de la première tranche de l’augmentation de capital de La Poste, réalisée |
 | › 2011 | – intégralité de la participation dans TNAB, soit 100 %, pour 3M€ (mars) | conjointement avec la CDC pour 1,05Md€, dont 466M€ pour l’État (avril) |

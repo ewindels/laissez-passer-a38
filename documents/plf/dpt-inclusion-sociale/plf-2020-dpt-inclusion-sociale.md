@@ -146,27 +146,27 @@ Elle entend s’attaquer tout particulièrement à la reproduction de la pauvret
 
 ### La stratégie de prévention et de lutte contre la pauvreté s’articule ainsi autour de cinq engagements :
 
-### • L’égalité des chances dès les premiers pas pour rompre la reproduction de la pauvreté ;
+- L’égalité des chances dès les premiers pas pour rompre la reproduction de la pauvreté ;
 
-### • Garantir au quotidien les droits fondamentaux de tous les enfants ;
+- Garantir au quotidien les droits fondamentaux de tous les enfants ;
 
-### • Un parcours de formation garanti pour tous les jeunes ;
+- Un parcours de formation garanti pour tous les jeunes ;
 
-### • Assurer l’émancipation sociale par l’activité ;
+- Assurer l’émancipation sociale par l’activité ;
 
-### • Rendre les minima sociaux plus simples, plus lisibles et plus incitatifs à l’activité.
+- Rendre les minima sociaux plus simples, plus lisibles et plus incitatifs à l’activité.
 
 ### Elle s’appuie sur 5 leviers de transformation :
 
-### • Un choc de participation ;
+- Un choc de participation ;
 
-### • La rénovation du travail social ;
+- La rénovation du travail social ;
 
-### • Un pilotage de la stratégie à partir des territoires ;
+- Un pilotage de la stratégie à partir des territoires ;
 
-### • Un nouvel engagement des entreprises ;
+- Un nouvel engagement des entreprises ;
 
-### • Un fonds d’investissement social et des indicateurs transparents.
+- Un fonds d’investissement social et des indicateurs transparents.
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Inclusion sociale DPT 11 -->
@@ -2357,11 +2357,11 @@ La masse salariale représente en 2018 56,1% des dépenses de fonctionnement et 
 
 Hypothèses de travail :
 
-· Un GVT de 1% annuel a été retenu.
+- Un GVT de 1% annuel a été retenu.
 
-· L’impact de l’évolution de la PPCR a été inscrit selon le rythme révisé en début d’année 2019.
+- L’impact de l’évolution de la PPCR a été inscrit selon le rythme révisé en début d’année 2019.
 
-· L’impact de la fonctionnarisation n’a pas été pris en compte à ce stade.
+- L’impact de la fonctionnarisation n’a pas été pris en compte à ce stade.
 
 ### Denrées alimentaires
 

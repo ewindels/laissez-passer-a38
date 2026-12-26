@@ -135,7 +135,7 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 ###### Destiné aux jeunes de 15 à 17 ans, le « parcours citoyen » du Service national universel est articulé autour de trois étapes :
 
-###### • Le séjour de cohésion qui se déroule pendant 12 jours dans un territoire différent du lieu de résidence du jeune. Il se compose de temps individuels et collectifs favorisant l’acquisition de savoirs, savoir-être et savoir-faire par les jeunes et contribuant à l’identification de difficultés sociales ou liées aux compétences de base.
+- Le séjour de cohésion qui se déroule pendant 12 jours dans un territoire différent du lieu de résidence du jeune. Il se compose de temps individuels et collectifs favorisant l’acquisition de savoirs, savoir-être et savoir-faire par les jeunes et contribuant à l’identification de difficultés sociales ou liées aux compétences de base.
 
 [^1]: 1 Francou Q., James S., Kerivel A., Defasy A., Grousson P., Desjonqueres T., 2020, Évaluation de la phase de préfiguration du Service national universel. Enseignements de l’étude des séjours de cohésion de juin 2019, INJEP/Notes & rapports ; Defasy A., Desjonqueres T., Hervieu N., Leplaideur M., 2022, Déploiement du Service national universel sur l’ensemble du territoire français en 2021. Enseignements de l’évaluation des séjours de cohésion, avec les contributions de l’INJEP (Anne-Sophie Cousteaux et Samuel James) et des équipes des cabinets Pluricité et Itinere Conseil, INJEP/Notes & rapports ; Chevallier M., Defasy A., Leplaideur M., 2022, Déploiement du Service national universel sur l’ensemble du territoire français. Évaluation qualitative des séjours de cohésion de février 2022, INJEP/Notes & rapports.
 
@@ -147,9 +147,9 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
 <!-- pied-page: 6 ◼ ◼ ◼ -->
 
-###### • La mission d’intérêt général (MIG) est ensuite effectuée par le jeune auprès d’une structure de son choix (association, service public, corps en uniforme, établissement de santé, entreprise solidaire d’utilité sociale agréée) dans les 12 mois suivant le séjour de cohésion pour une durée de 12 jours ou 84 heures dans l’année, de façon ponctuelle ou régulière. Cette mission peut s’inscrire dans différents domaines : solidarité, santé, éducation, défense, environnement, sport, etc. Elle vise à développer la culture de l’engagement des jeunes, à favoriser leur insertion dans la société à travers un accompagnement autour de leur projet personnel et professionnel et enfin à renforcer leur responsabilité et leur autonomie. À partir de 2021, un engagement antérieur au séjour de cohésion peut être reconnu comme MIG (par exemple la participation à une préparation militaire, ou une réserve, aux cadets de gendarmerie ou des armées, à une mission de service civique ou brevet d’aptitude aux fonctions d’animateur).
+- La mission d’intérêt général (MIG) est ensuite effectuée par le jeune auprès d’une structure de son choix (association, service public, corps en uniforme, établissement de santé, entreprise solidaire d’utilité sociale agréée) dans les 12 mois suivant le séjour de cohésion pour une durée de 12 jours ou 84 heures dans l’année, de façon ponctuelle ou régulière. Cette mission peut s’inscrire dans différents domaines : solidarité, santé, éducation, défense, environnement, sport, etc. Elle vise à développer la culture de l’engagement des jeunes, à favoriser leur insertion dans la société à travers un accompagnement autour de leur projet personnel et professionnel et enfin à renforcer leur responsabilité et leur autonomie. À partir de 2021, un engagement antérieur au séjour de cohésion peut être reconnu comme MIG (par exemple la participation à une préparation militaire, ou une réserve, aux cadets de gendarmerie ou des armées, à une mission de service civique ou brevet d’aptitude aux fonctions d’animateur).
 
-###### • L’engagement volontaire constitue enfin la troisième étape du SNU. Elle est facultative et peut être effectuée de l’âge de 16 à 25 ans. Elle prend la forme d’un engagement civique ou militaire de trois mois à un an, réalisé dans des dispositifs existants (par exemple le service civique ou les cadets de gendarmerie) ou nouveaux, proposés par des partenaires labellisés.
+- L’engagement volontaire constitue enfin la troisième étape du SNU. Elle est facultative et peut être effectuée de l’âge de 16 à 25 ans. Elle prend la forme d’un engagement civique ou militaire de trois mois à un an, réalisé dans des dispositifs existants (par exemple le service civique ou les cadets de gendarmerie) ou nouveaux, proposés par des partenaires labellisés.
 
 ###### En raison de l’envergure du dispositif du Service national universel, le scénario d’un déploiement territorial progressif a été retenu jusqu’à la généralisation prévue initialement pour 2024. En juin 2019,
 
@@ -163,15 +163,15 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 ###### L’INJEP a mené une enquête statistique auprès de 8 000 jeunes tirés au sort parmi ceux ayant participé au séjour de cohésion de 2021. Les jeunes de cet échantillon ont été recontactés entre août et septembre 2022. Le questionnement était centré sur trois principaux axes thématiques :
 
-###### • le retour sur l’appréciation du séjour de cohésion un an plus tard : messages clefs retenus, éléments marquants du séjour un an après, valorisation de l’expérience, contacts entre les volontaires post séjour, etc. ;
+- le retour sur l’appréciation du séjour de cohésion un an plus tard : messages clefs retenus, éléments marquants du séjour un an après, valorisation de l’expérience, contacts entre les volontaires post séjour, etc. ;
 
-###### • la mission d’intérêt général : construction du projet, orientation et réalisation de la MIG, satisfaction lors de celle-ci ;
+- la mission d’intérêt général : construction du projet, orientation et réalisation de la MIG, satisfaction lors de celle-ci ;
 
 <!-- p. 9 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
 <!-- pied-page: ◼ ◼ ◼ 7 -->
 
-###### • le SNU et le parcours personnel : les effets de l’engagement sur le parcours scolaire, les projets de formation/insertion professionnelle, l’estime de soi, la vie en société, les valeurs de la
+- le SNU et le parcours personnel : les effets de l’engagement sur le parcours scolaire, les projets de formation/insertion professionnelle, l’estime de soi, la vie en société, les valeurs de la
 
 ###### République.
 
@@ -237,19 +237,19 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 ###### Cinq types de MIG peuvent être distingués :
 
-###### • Les missions réalisées auprès des militaires durant lesquelles les participants sont invités à se familiariser avec la vie sur les bases, le maniement des armes et la participation à des activités sportives.
+- Les missions réalisées auprès des militaires durant lesquelles les participants sont invités à se familiariser avec la vie sur les bases, le maniement des armes et la participation à des activités sportives.
 
-###### • Les missions qui se déroulent auprès des autres corps en uniforme en gendarmerie ou en caserne de pompiers durant lesquelles les participants découvrent les métiers et les activités de la prévention et de la sécurité.
+- Les missions qui se déroulent auprès des autres corps en uniforme en gendarmerie ou en caserne de pompiers durant lesquelles les participants découvrent les métiers et les activités de la prévention et de la sécurité.
 
-###### • Les missions relatives à l’encadrement d’enfants ou d’adolescents dans le cadre d’activités sportives ou de loisirs.
+- Les missions relatives à l’encadrement d’enfants ou d’adolescents dans le cadre d’activités sportives ou de loisirs.
 
 <!-- p. 12 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
 <!-- pied-page: 10 ◼ ◼ ◼ -->
 
-###### • Les missions qui portent sur des activités d’aide à la personne ou d’accueil dans les services publics ou les associations
+- Les missions qui portent sur des activités d’aide à la personne ou d’accueil dans les services publics ou les associations
 
-###### • Et enfin les missions réalisées auprès d’associations visant à lutter contre la pauvreté et consistant à collecter, tirer et distribuer de la nourriture ou des vêtements.
+- Et enfin les missions réalisées auprès d’associations visant à lutter contre la pauvreté et consistant à collecter, tirer et distribuer de la nourriture ou des vêtements.
 
 ###### Environ 15 % des jeunes dont la MIG est en cours ou achevée ont cumulé plusieurs MIG pour atteindre les 84 heures (un choix souvent contraint) et dans les mêmes proportions, certains ont fait reconnaître un engagement réalisé avant le séjour de cohésion.
 
@@ -267,17 +267,17 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 ###### Du côté des organismes qui ont expérimenté l’accueil de jeunes en MIG en 2022, le retour d’expérience se révèle très encourageant. L’intérêt est perçu à plusieurs niveaux :
 
-###### • une opportunité pour faire connaître le secteur associatif et favoriser l’engagement bénévole des jeunes ;
+- une opportunité pour faire connaître le secteur associatif et favoriser l’engagement bénévole des jeunes ;
 
 <!-- p. 13 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
 <!-- pied-page: ◼ ◼ ◼ 11 -->
 
-###### • un levier intéressant pour familiariser les jeunes avec le service public, comprendre les enjeux de l’action publique locale et sensibiliser autour des instances participatives ;
+- un levier intéressant pour familiariser les jeunes avec le service public, comprendre les enjeux de l’action publique locale et sensibiliser autour des instances participatives ;
 
-###### • une initiative pertinente pour découvrir des métiers, codes professionnels et nourrir la réflexion autour d’un projet personnel ;
+- une initiative pertinente pour découvrir des métiers, codes professionnels et nourrir la réflexion autour d’un projet personnel ;
 
-###### • une occasion de s’impliquer dans une équipe et de développer des apprentissages, davantage que durant les stages d’observation de 3e du fait du volume horaire plus conséquent et de la maturité plus grande des participants.
+- une occasion de s’impliquer dans une équipe et de développer des apprentissages, davantage que durant les stages d’observation de 3e du fait du volume horaire plus conséquent et de la maturité plus grande des participants.
 
 ###### Certaines interrogations liées à la généralisation sont néanmoins soulevées par ces acteurs et portent principalement sur la capacité d’accueil et d’encadrement qui reste, à ce stade, limitée. Certaines structures ont d’ailleurs déjà mis en place des processus de sélection, parfois exigeants en particulier chez les corps en uniforme (recrutement sur lettre de motivation, entretien et mise en situation).
 
@@ -341,19 +341,19 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 ###### Le SNU est centré sur quatre objectifs visant à rendre les jeunes acteurs de leur citoyenneté :
 
-###### • Faire vivre les valeurs et principes républicains
+###### Faire vivre les valeurs et principes républicains
 
-###### • Renforcer la cohésion nationale
+###### Renforcer la cohésion nationale
 
-###### • Développer une culture de l'engagement
+###### Développer une culture de l'engagement
 
-###### • Accompagner l'insertion sociale et professionnelle
+###### Accompagner l'insertion sociale et professionnelle
 
 ###### Destiné aux jeunes de 15 à 17 ans, le parcours citoyen du Service national universel est articulé autour de trois étapes.
 
-###### • Le séjour de cohésion qui se déroule pendant 12 jours dans un territoire différent du lieu de résidence du jeune. Celui-ci se compose de temps individuels et collectifs qui visent à favoriser l’acquisition de savoir-être et savoir-faire par les jeunes, ainsi que de contribuer à l’identification de difficultés sociales ou liées aux compétences de base. Quatre ambitions sont fixées à cette première étape obligatoire : 1) accroître la cohésion et la résilience de la Nation en développant une culture de l’engagement ; 2) garantir un brassage social et territorial de l’ensemble d’une classe d’âge ; 3) renforcer l’orientation et l’accompagnement des jeunes dans la construction de leur parcours personnel et professionnel ; 4) valoriser les territoires, leurs dynamiques et leur patrimoine culturel et naturel.
+- Le séjour de cohésion qui se déroule pendant 12 jours dans un territoire différent du lieu de résidence du jeune. Celui-ci se compose de temps individuels et collectifs qui visent à favoriser l’acquisition de savoir-être et savoir-faire par les jeunes, ainsi que de contribuer à l’identification de difficultés sociales ou liées aux compétences de base. Quatre ambitions sont fixées à cette première étape obligatoire : 1) accroître la cohésion et la résilience de la Nation en développant une culture de l’engagement ; 2) garantir un brassage social et territorial de l’ensemble d’une classe d’âge ; 3) renforcer l’orientation et l’accompagnement des jeunes dans la construction de leur parcours personnel et professionnel ; 4) valoriser les territoires, leurs dynamiques et leur patrimoine culturel et naturel.
 
-###### • La mission d’intérêt général est effectuée par le jeune auprès d’une association, d’une collectivité territoriale ou d’un corps en uniforme, de manière continue ou non dans les 12 mois suivant le séjour de cohésion, pour une durée de 12 jours et/ou 84h minimum. Cette étape vise également à favoriser l’insertion des volontaires dans la société à travers un accompagnement dans la construction de leur projet personnel et professionnel. Depuis 2021, il est possible de faire reconnaitre un engagement réalisé avant le séjour de cohésion (préparation militaire, réserve, cadets de la gendarmerie ou des armées, missions de service civique ou encore brevet d'aptitude aux fonctions d'animateur [BAFA]).
+- La mission d’intérêt général est effectuée par le jeune auprès d’une association, d’une collectivité territoriale ou d’un corps en uniforme, de manière continue ou non dans les 12 mois suivant le séjour de cohésion, pour une durée de 12 jours et/ou 84h minimum. Cette étape vise également à favoriser l’insertion des volontaires dans la société à travers un accompagnement dans la construction de leur projet personnel et professionnel. Depuis 2021, il est possible de faire reconnaitre un engagement réalisé avant le séjour de cohésion (préparation militaire, réserve, cadets de la gendarmerie ou des armées, missions de service civique ou encore brevet d'aptitude aux fonctions d'animateur [BAFA]).
 
 [^4]: 4 Rapport d’information de la Commission de la Défense nationale et des forces armées, « Sur le service national universel », enregistré le 14 février 2018 (p. 23).
 
@@ -361,7 +361,7 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
 <!-- pied-page: 14 ◼ ◼ ◼ -->
 
-###### • L’engagement volontaire constitue une étape facultative, à effectuer par les jeunes jusqu’à leurs 25 ans. Il prend la forme d’un engagement civique ou militaire de 3 mois à un an, pouvant être effectué dans des dispositifs existants (par exemple le service civique ou les cadets de la gendarmerie) ou nouveaux, proposés par des partenaires labellisés.
+- L’engagement volontaire constitue une étape facultative, à effectuer par les jeunes jusqu’à leurs 25 ans. Il prend la forme d’un engagement civique ou militaire de 3 mois à un an, pouvant être effectué dans des dispositifs existants (par exemple le service civique ou les cadets de la gendarmerie) ou nouveaux, proposés par des partenaires labellisés.
 
 ##### Illustration 1. S’informer, s’inscrire, s’engager
 
@@ -650,11 +650,11 @@ Champ : participants aux séjours de cohésion de 2021.
 
 ###### Les volontaires interrogés lors de l’enquête qualitative se livrent volontiers au récit détaillé de leur expérience du SNU, et racontent souvent dans ce cadre que leur séjour de cohésion a constitué un événement significatif. En effet, la quasi-totalité d’entre eux (64 sur 68), bien qu’issus de 14 sites différents, a une appréciation a posteriori positive, voire très positive, de leur séjour de cohésion. Ils valorisent notamment à travers le récit de leurs souvenirs :
 
-###### • La dimension collective et socialisante de l’expérience du séjour de cohésion, matérialisée par la vie en collectivité et les échanges qu’ils ont pu avoir avec les autres volontaires, voire certains encadrants, sur des temps formels (rituels et démocratie interne) ou informels (temps de pause, vie de maisonnée). Sur ce point, l’absence de téléphone et le port de l’uniforme ont été soulignés comme des vecteurs de socialisation.
+- La dimension collective et socialisante de l’expérience du séjour de cohésion, matérialisée par la vie en collectivité et les échanges qu’ils ont pu avoir avec les autres volontaires, voire certains encadrants, sur des temps formels (rituels et démocratie interne) ou informels (temps de pause, vie de maisonnée). Sur ce point, l’absence de téléphone et le port de l’uniforme ont été soulignés comme des vecteurs de socialisation.
 
-###### • La diversité des activités proposées, avec un intérêt réitéré pour 1) les modules autour de la défense, sécurité et résilience et 2) les activités sportives et de plein air.
+- La diversité des activités proposées, avec un intérêt réitéré pour 1) les modules autour de la défense, sécurité et résilience et 2) les activités sportives et de plein air.
 
-###### • La rencontre avec des professionnels et la découverte de secteurs d’activité méconnus.
+- La rencontre avec des professionnels et la découverte de secteurs d’activité méconnus.
 
 ###### Illustration – M., participante de 17 ans, Haute-Vienne
 
@@ -812,13 +812,13 @@ Champ : participants aux séjours de cohésion de 2021.
 
 ###### (90 % des cas de figure) ou une autre structure (établissement social, association sportive). Quatre types d’initiative sont ainsi recensés :
 
-###### • Participation à la campagne d’affichage et de communication au sein de l’établissement scolaire [cas de figure le plus fréquent]
+- Participation à la campagne d’affichage et de communication au sein de l’établissement scolaire [cas de figure le plus fréquent]
 
-###### • Participation à une réunion d’information, en logique « témoignage » et retour d’expérience. [Si de nombreux jeunes « devaient » participer à ce type de réunion, dans les faits très peu ont été réellement organisées]
+- Participation à une réunion d’information, en logique « témoignage » et retour d’expérience. [Si de nombreux jeunes « devaient » participer à ce type de réunion, dans les faits très peu ont été réellement organisées]
 
-###### • Valorisation de l’expérience SNU dans le cadre d’un projet scolaire (exposé, atelier d’éducation civique et citoyenne…) [1 cas sur 68]
+- Valorisation de l’expérience SNU dans le cadre d’un projet scolaire (exposé, atelier d’éducation civique et citoyenne…) [1 cas sur 68]
 
-###### • Représentation du Service national universel dans le cadre d’un forum lycéen des associations et de l’engagement [2 cas sur 68]
+- Représentation du Service national universel dans le cadre d’un forum lycéen des associations et de l’engagement [2 cas sur 68]
 
 ###### Illustration – H., participant de 17 ans, Hauts-de-Seine
 
@@ -1997,11 +1997,11 @@ Champs : participants du SNU dont la mission d’intérêt général est termin�
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
 <!-- pied-page: 68 ◼ ◼ ◼ -->
 
-###### • Scolaires : Incompatibilité avec un emploi du temps scolaire décrit comme « chargé » et une priorisation des examens de fin d’année. La moitié des participants sans projet de MIG disent ainsi que le manque de temps les a empêchés de valider la phase 2 du SNU.
+- Scolaires : Incompatibilité avec un emploi du temps scolaire décrit comme « chargé » et une priorisation des examens de fin d’année. La moitié des participants sans projet de MIG disent ainsi que le manque de temps les a empêchés de valider la phase 2 du SNU.
 
-###### • Pratiques : la mobilité s’est posée comme un vrai frein pour des jeunes en particulier des territoires ruraux (« je devais trouver une MIG dans mon village parce que je n’ai pas le permis et que mes parents ne pouvaient pas faire des allers-retours, mais il n’y avait rien… »)
+- Pratiques : la mobilité s’est posée comme un vrai frein pour des jeunes en particulier des territoires ruraux (« je devais trouver une MIG dans mon village parce que je n’ai pas le permis et que mes parents ne pouvaient pas faire des allers-retours, mais il n’y avait rien… »)
 
-###### • Juridiques : des associations ont refusé d’accueillir des MIG estimant que le cadre actuel n’offrait pas suffisamment de garanties quant à l’accueil de mineurs.
+- Juridiques : des associations ont refusé d’accueillir des MIG estimant que le cadre actuel n’offrait pas suffisamment de garanties quant à l’accueil de mineurs.
 
 ###### Illustration – M., participante de 17 ans, Deux-Sèvres
 

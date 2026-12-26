@@ -1485,11 +1485,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 1 170 137 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3313,11 +3309,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 3 098 038 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3767,7 +3759,7 @@ En 2021, le ministère en charge de l’Égalité a amplifié ces efforts avec l
 
 - d’accroître le soutien financier aux associations informant les femmes sur leurs droits ainsi qu’aux lieux accueillant et accompagnant les femmes victimes de violences au plus près de leur domicile ;
 
-- • de pérenniser les dispositifs de prévention des actes violents dans la sphère conjugale mis en place durant la période d’urgence sanitaire et de les compléter par l’ouverture au total de 30 centres de prise en charge des auteurs de violences conjugales.
+- de pérenniser les dispositifs de prévention des actes violents dans la sphère conjugale mis en place durant la période d’urgence sanitaire et de les compléter par l’ouverture au total de 30 centres de prise en charge des auteurs de violences conjugales.
 
 ##### L’AUTONOMIE ÉCONOMIQUE DES FEMMES
 
@@ -4320,11 +4312,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 3 839 108 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6185,11 +6173,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 32 008 415 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7842,11 +7826,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

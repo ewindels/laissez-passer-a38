@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -779,15 +782,15 @@ La DGD est stabilisée en valeur depuis 2009.
 
 Ainsi, pour les communes, les transferts de compétences ont été compensés dans les domaines suivants :
 
-– au titre de l’élaboration des documents d’urbanisme (23,3 M€) : les crédits sont répartis entre les communes et les groupements de communes qui réalisent des documents d’urbanisme (schémas de cohérence territoriale et schémas de secteurs, plans locaux d’urbanisme, cartes communales). La compensation financière de l’État vise à couvrir les dépenses nouvelles entraînées par les études et par l’établissement des documents d’urbanisme ;
+- au titre de l’élaboration des documents d’urbanisme (23,3 M€) : les crédits sont répartis entre les communes et les groupements de communes qui réalisent des documents d’urbanisme (schémas de cohérence territoriale et schémas de secteurs, plans locaux d’urbanisme, cartes communales). La compensation financière de l’État vise à couvrir les dépenses nouvelles entraînées par les études et par l’établissement des documents d’urbanisme ;
 
-– au titre du financement des services communaux d’hygiène et de santé (90,6 M€) ;
+- au titre du financement des services communaux d’hygiène et de santé (90,6 M€) ;
 
-– au titre de l’entretien de la voirie nationale de la ville de Paris (15,4 M€) ;
+- au titre de l’entretien de la voirie nationale de la ville de Paris (15,4 M€) ;
 
-– au titre des transferts des monuments historiques (0,6 M€) ;
+- au titre des transferts des monuments historiques (0,6 M€) ;
 
-– au titre du transfert de compétence prévu à l’article L.631-7-1 du code de la construction et de l'habitat (0,5 M€).
+- au titre du transfert de compétence prévu à l’article L.631-7-1 du code de la construction et de l'habitat (0,5 M€).
 
 ACTION N° 03 5,9 %
 
@@ -889,16 +892,16 @@ Dans le cadre de la réforme des concours financiers initiée en 2004, tout comm
 
 Elle comprend notamment :
 
-– la DGD Corse qui correspond à une partie de la compensation des charges résultant des transferts de compétences inscrits dans la loi n° 2002-92 du 22 janvier 2002 relative à la Corse, pour 187 M€. La diminution du montant par rapport à 2017 s'explique par la suppression de la dotation de continuité territoriale de la Corse (90,1 M€), incluse dans sa DGD jusqu'en 2017, qui est compensée à partir de 2018 par la fraction de TVA qui lui sera allouée au même titre que les autres régions ;
+- la DGD Corse qui correspond à une partie de la compensation des charges résultant des transferts de compétences inscrits dans la loi n° 2002-92 du 22 janvier 2002 relative à la Corse, pour 187 M€. La diminution du montant par rapport à 2017 s'explique par la suppression de la dotation de continuité territoriale de la Corse (90,1 M€), incluse dans sa DGD jusqu'en 2017, qui est compensée à partir de 2018 par la fraction de TVA qui lui sera allouée au même titre que les autres régions ;
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-– la DGD versée au STIF en compensation du transfert des charges exposées au titre des transports scolaires en Île-de-France, par la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales et des transferts des services participant à l’exercice des compétences transférées au STIF par la loi du 13 août 2004 précitée, dont le montant définitif s’élève à 128,1 M€ ;
+- la DGD versée au STIF en compensation du transfert des charges exposées au titre des transports scolaires en Île-de-France, par la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales et des transferts des services participant à l’exercice des compétences transférées au STIF par la loi du 13 août 2004 précitée, dont le montant définitif s’élève à 128,1 M€ ;
 
-– la compensation aux régions des charges résultant de divers transferts, extensions ou créations de compétences. La compensation annuelle au titre de la redevance de quai est transférée vers le programme 119 à partir de 2018 (cf. supra dans la partie « Mesures de transferts ») ; elle représente 4,5 M€.
+- la compensation aux régions des charges résultant de divers transferts, extensions ou créations de compétences. La compensation annuelle au titre de la redevance de quai est transférée vers le programme 119 à partir de 2018 (cf. supra dans la partie « Mesures de transferts ») ; elle représente 4,5 M€.
 
-– la prise en compte, pour les seules régions d’outre-mer, de la compensation de certains transferts de compétences. En effet, la régionalisation en 2006 de l’assiette de TICPE, préalable à la modulation de cette taxe par les régions en 2007, ne permet plus d’attribuer une part de TICPE aux régions d’outre-mer. En revanche, depuis la LFI 2016, les régions d’outre-mer peuvent percevoir une fraction de TICPE allouée en compensation des charges transférées par la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles du 27 janvier 2014 et la loi portant nouvelle organisation territoriale de la République du 7 août 2015 (TICPE dite « MAPTAM-NOTRe »). Seules les mesures compensées en métropole sous forme de TICPE non régionalisable (hors « MAPTAM-NOTRe ») sont donc compensées sous forme de DGD et sont retracées dans l’action n° 05 du programme 119.
+- la prise en compte, pour les seules régions d’outre-mer, de la compensation de certains transferts de compétences. En effet, la régionalisation en 2006 de l’assiette de TICPE, préalable à la modulation de cette taxe par les régions en 2007, ne permet plus d’attribuer une part de TICPE aux régions d’outre-mer. En revanche, depuis la LFI 2016, les régions d’outre-mer peuvent percevoir une fraction de TICPE allouée en compensation des charges transférées par la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles du 27 janvier 2014 et la loi portant nouvelle organisation territoriale de la République du 7 août 2015 (TICPE dite « MAPTAM-NOTRe »). Seules les mesures compensées en métropole sous forme de TICPE non régionalisable (hors « MAPTAM-NOTRe ») sont donc compensées sous forme de DGD et sont retracées dans l’action n° 05 du programme 119.
 
 ACTION N° 06 6,3 %
 
@@ -951,9 +954,9 @@ Ce concours particulier de la DGD ne s'apparente pas à une compensation financi
 
 Le concours particulier de la DGD relatif aux bibliothèques comprend désormais deux fractions :
 
-– une première fraction dédiée aux projets de petite et moyenne importance (la gestion de cette première part est déconcentrée au niveau régional) ;
+- une première fraction dédiée aux projets de petite et moyenne importance (la gestion de cette première part est déconcentrée au niveau régional) ;
 
-– une deuxième fraction, plafonnée à 15 % du montant du concours particulier, qui est mobilisable pour les projets structurants d’intérêt régional ou national permettant le développement d’actions de coopération avec les différents organismes en charge du livre et de la lecture. Si l’attribution de crédits est soumise à des conditions de population et de surface (cf. article R. 1614-89 du CGCT), elle relève directement de la responsabilité des ministres de l’intérieur et de la culture.
+- une deuxième fraction, plafonnée à 15 % du montant du concours particulier, qui est mobilisable pour les projets structurants d’intérêt régional ou national permettant le développement d’actions de coopération avec les différents organismes en charge du livre et de la lecture. Si l’attribution de crédits est soumise à des conditions de population et de surface (cf. article R. 1614-89 du CGCT), elle relève directement de la responsabilité des ministres de l’intérieur et de la culture.
 
 ### DGD – Concours particulier relatif au domaine public fluvial (2 M€ en AE=CP)
 
@@ -1464,9 +1467,7 @@ L’indicateur traduit l’effort spécifique fourni en faveur de la redistribut
 
 Explications sur la construction de l’indicateur :
 
-- pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés au numérateur le montant des dotations de péréquation
-
-(DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée aux communes et aux EPCI ;
+- pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés au numérateur le montant des dotations de péréquation (DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée aux communes et aux EPCI ;
 
 - pour le sous-indicateur relatif à la péréquation verticale départementale, sont comptabilisées au numérateur les dotations de péréquation (dotation de péréquation urbaine et dotation de fonctionnement minimale) et au dénominateur le montant total de la DGF notifiée aux départements ;
 
@@ -1515,9 +1516,9 @@ L’émiettement communal français pose la question de la mise en commun des mo
 
 Il s’agit de veiller à ce que les groupements à fiscalité propre soient effectivement des acteurs centraux du développement local. Pour illustrer cet objectif, deux indicateurs ont été retenus :
 
-– le niveau du coefficient d’intégration fiscale (CIF) : cet indicateur permet de mesurer la part des compétences effectivement exercées par le groupement ;
+- le niveau du coefficient d’intégration fiscale (CIF) : cet indicateur permet de mesurer la part des compétences effectivement exercées par le groupement ;
 
-– le rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI. Les groupements à FPU constituent la forme la plus intégrée de groupements. En effet, à la mutualisation des dépenses s’ajoute une mutualisation de la fiscalité professionnelle, qui constitue la principale ressource des communes. Cette mutualisation est le signe d’une solidarité renforcée et se traduit par la disparition de la concurrence fiscale entre communes au titre de la fiscalité professionnelle. L’indicateur proposé vise à mesurer le rôle incitatif des mécanismes et règles de répartition de la dotation globale de fonctionnement des EPCI sur l’intégration des groupements.
+- le rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI. Les groupements à FPU constituent la forme la plus intégrée de groupements. En effet, à la mutualisation des dépenses s’ajoute une mutualisation de la fiscalité professionnelle, qui constitue la principale ressource des communes. Cette mutualisation est le signe d’une solidarité renforcée et se traduit par la disparition de la concurrence fiscale entre communes au titre de la fiscalité professionnelle. L’indicateur proposé vise à mesurer le rôle incitatif des mécanismes et règles de répartition de la dotation globale de fonctionnement des EPCI sur l’intégration des groupements.
 
 ### INDICATEUR 3.1
 

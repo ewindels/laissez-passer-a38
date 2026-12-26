@@ -1008,11 +1008,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1525,11 +1521,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2146,11 +2138,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2400,11 +2388,11 @@ Pour France 24, l’indicateur d’appréciation globale est mesuré pour la cat
 
 *Mesure effectuée sur la cible cadres et dirigeants.
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24
 
-→ Maghreboscope
+- Maghreboscope
 
 <!-- p. 81 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 81 -->
@@ -2415,7 +2403,7 @@ RFI
 
 Pour RFI, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus), public cible de la radio.
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de RFI.
 
@@ -3027,11 +3015,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3344,9 +3328,9 @@ Mode de calcul :  Cumul annuel des vidéos vues sur chaque plateforme.
 
 Source des données :  Les différentes sources de données sont :
 
-·  pour les vidéos du domaine *.ina.fr : les logs des serveurs de vidéos mp4.ina.fr
+- pour les vidéos du domaine *.ina.fr : les logs des serveurs de vidéos mp4.ina.fr
 
-·  pour les vidéos des plateformes externes : les reporting fournis par chacune de ces plateformes
+- pour les vidéos des plateformes externes : les reporting fournis par chacune de ces plateformes
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
@@ -3355,7 +3339,7 @@ Source des données :  Les différentes sources de données sont :
 
 Le présent objectif, qui correspond à la mission que l’INA s’est vu confier par la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, est évalué à l’aune de deux indicateurs de performance :
 
-### – Part des fonds menacés de dégradation, sauvegardés en numérique
+- Part des fonds menacés de dégradation, sauvegardés en numérique
 
 Fin 2002, une cartographie des fonds en danger avait été élaborée par le cabinet Veritas, qui a servi de base à l’élaboration des COM 1 et 2 tout en fixant la fin du plan de sauvegarde et de numérisation (PSN) à l’horizon 2015. Le « périmètre initial » de ce plan de sauvegarde couvrait les fonds télévisuels ainsi que les fonds radiophoniques conservés sur des supports obsolètes.
 
@@ -3367,7 +3351,7 @@ Dans le prolongement de 2018, le périmètre révisé du PSN intègre les object
 
 Au 31 décembre 2019, le taux de numérisation des archives s’élève à 93,68 % soit 1 884 276 heures cumulées de fonds sauvegardées.
 
-### – Nombre de vidéos vues en ligne par le grand public
+### Nombre de vidéos vues en ligne par le grand public
 
 Au-delà de la mission patrimoniale de l’Institut et pour tenir compte des nouveaux modes d’accès aux contenus audiovisuels sur le numérique, l’INA s’est adapté et a développé la mise à disposition de ses contenus sur différentes plateformes. Aujourd’hui, l’offre de l’INA se décline sur tous les écrans, sur les plateformes vidéo, sur les réseaux sociaux, sur de nombreux sites internet partenaires et sous la forme de services proposés par les principaux fournisseurs d’accès. Cette nouvelle orientation stratégique a permis à l’INA d’atteindre de nouveaux publics et de se positionner sur les réseaux sociaux – l’un des enjeux majeurs du COM 4 est en effet de favoriser un accès facilité et augmenté aux contenus de l’INA, notamment à travers des propositions adaptées aux nouveaux usages numériques.
 
@@ -3485,7 +3469,7 @@ L’objectif de cet indicateur est double : maîtriser l’évolution des charge
 
 Deux indicateurs de performance permettent d’en mesurer l’atteinte :
 
-### – Maîtrise des charges et des effectifs : cet indicateur se compose de deux volets :
+- Maîtrise des charges et des effectifs : cet indicateur se compose de deux volets :
 
 - Montant des charges de personnel
 
@@ -3495,7 +3479,7 @@ L’Institut s’est engagé à poursuivre l’effort de maîtrise de sa masse s
 
 L’objectif est de limiter le poids des frais généraux. L’effort de maîtrise affirmé dans les précédents COM doit être poursuivi et consolidé comme indiqué dans le COM actuel.
 
-### – Part des ressources propres rapportées aux ressources totales
+- Part des ressources propres rapportées aux ressources totales
 
 Cet indicateur doit permettre de vérifier que l’intensification et la diversification des activités de l’INA visent bien à accroître de manière maîtrisée ses ressources propres. Cet indicateur est complété par le suivi du chiffre d’affaires des activités de formation et de cessions des droits, qui sont les deux activités les plus génératrices de ressources propres pour l’Institut.
 
@@ -3697,11 +3681,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4341,11 +4321,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

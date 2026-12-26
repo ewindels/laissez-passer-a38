@@ -134,13 +134,9 @@ Enfin l’APE participe à la création du Fonds nucléaire, dont l’État est 
 
 ###### S’agissant des activités de défense, l’État actionnaire dispose de deux leviers :
 
-###### – d’une part des participations
+- d’une part des participations importantes, majoritaires ou non, dans le capital des principales entreprises de l’industrie de défense française ou ayant des branches d’activité défense où il est en général le premier actionnaire ou co-actionnaire (Naval Group, KNDS, Thales, Airbus, Safran) ;
 
-importantes, majoritaires ou non, dans le capital des principales entreprises de l’industrie de défense française ou ayant des branches d’activité défense où il est en général le premier actionnaire ou co-actionnaire (Naval Group, KNDS, Thales, Airbus, Safran) ;
-
-- d’autre part des actions spécifiques
-
-(« Golden share ») qui lui accordent des prérogatives exorbitantes du droit commun au capital d’une entreprise, lorsque la protection des intérêts essentiels du pays en matière d’ordre public, de santé publique, de sécurité publique ou de défense nationale est en jeu. Ce régime a été étendu par la loi PACTE tout en conservant la conformité aux principes du droit européen.
+- d’autre part des actions spécifiques (« Golden share ») qui lui accordent des prérogatives exorbitantes du droit commun au capital d’une entreprise, lorsque la protection des intérêts essentiels du pays en matière d’ordre public, de santé publique, de sécurité publique ou de défense nationale est en jeu. Ce régime a été étendu par la loi PACTE tout en conservant la conformité aux principes du droit européen.
 
 Enfin, d’autres dispositifs existent tels que des conventions ad hoc avec certaines entreprises ou bien le dispositif de contrôle des investissements étrangers en France (IEF).
 
@@ -268,27 +264,27 @@ Cette première étape a permis de doter l’État d’une structure incarnant e
 
 ##### Cinq missions de l’État actionnaire
 
-###### – INCARNER les intérêts patrimoniaux de l’État dans sa politique de gestion
+- INCARNER les intérêts patrimoniaux de l’État dans sa politique de gestion
 
-###### – FAVORISER la performance économique des
+###### FAVORISER la performance économique des
 
 - les entreprises en difficulté dont la disparition pourrait entraîner un risque systémique.
 
 ###### entreprises, leur rentabilité et leur valorisation sur le long terme
 
-###### – PROMOUVOIR le rôle d’actionnaire avisé de
+###### PROMOUVOIR le rôle d’actionnaire avisé de
 
 Avec 83 entreprises dans son portefeuille, l’Agence est présente dans différents secteurs : l’énergie, l’industrie, les services et la finance, les transports.
 
 ###### l’État dans les instances de gouvernance des entreprises
 
-###### – GÉRER le portefeuille de participations à travers
+###### GÉRER le portefeuille de participations à travers
 
 La crise du Covid-19 a naturellement infléchi cette doctrine. L’APE est intervenue en fonds propres et quasi fonds propres pour assurer la sécurisation financière à long terme d’entreprises vulnérables et renforcer la souveraineté économique française.
 
 ###### les opérations d’acquisition, de fusion ou de rapprochement actionnariaux
 
-###### – ENCOURAGER l’exemplarité en matière de rémunération, d’égalité et de responsabilité sociale et environnementale
+- ENCOURAGER l’exemplarité en matière de rémunération, d’égalité et de responsabilité sociale et environnementale
 
 <!-- p. 15 -->
 
@@ -579,7 +575,7 @@ Nombre d’entités suivies par l’Agence des participations de l’État. L’
 
 ###### Montant des opérations de cessions réalisées entre juillet 2020 et juin 2021 dont :
 
-###### – Cession de 500 000 actions de la société
+###### Cession de 500 000 actions de la société
 
 SOVAFIM dans le cadre d’une réduction de capital de la SOVAFIM réalisée par voie de rachat d’actions en vue de les annuler pour 50 M€ ;
 
@@ -587,7 +583,7 @@ SOVAFIM dans le cadre d’une réduction de capital de la SOVAFIM réalisée par
 
 - Près de 75 % du capital de la SFIL pour 300 M€ ;
 
-###### – Complément de prix suite à la cession de
+###### Complément de prix suite à la cession de
 
 Nombre d’administrateurs élus en AG. En tant qu’actionnaire, l’État participe à la nomination de près de 720 administrateurs qui siègent actuellement aux conseils des entités du périmètre APE, dont 300 représentent ou sont proposés par l’État. S’y ajoutent 90 personnalités qualifiées proposées par diverses institutions, l’État et les collectivités locales. Sur les 136 administrateurs nommés en AG sur proposition de l’État, la majorité ne sont pas des fonctionnaires en activité. 67%
 
@@ -613,27 +609,23 @@ Plus généralement, le taux de féminisation de l’ensemble des conseils d’a
 
 ###### Montant des opérations de prise de participation, augmentations de capital et souscription à des instruments de quasi fonds propres entre juin 2020 et juin 2021.
 
-###### – pour les 11 entreprises cotées du
-
-portefeuille, ce taux atteint 43 % à l’issue des assemblées générales 2021 (45 % hors Airbus qui n’est pas soumis au droit français). Près de la moitié des administrateurs représentant ou proposés par l’État (48 %) dans l’ensemble de ces entreprises sont des femmes.
+- pour les 11 entreprises cotées du portefeuille, ce taux atteint 43 % à l’issue des assemblées générales 2021 (45 % hors Airbus qui n’est pas soumis au droit français). Près de la moitié des administrateurs représentant ou proposés par l’État (48 %) dans l’ensemble de ces entreprises sont des femmes.
 
 ###### Augmentations de capital :
 
-###### – quatre libérations à la souscription au capital de la SLI de 2015 pour 61 M€ ; – dotation complémentaire du Fonds pour l’Innovation pour 1 900 M€ ; – augmentation de capital de la SNCF pour 4 050 M€ ;
+- quatre libérations à la souscription au capital de la SLI de 2015 pour 61 M€ ; – dotation complémentaire du Fonds pour l’Innovation pour 1 900 M€ ; – augmentation de capital de la SNCF pour 4 050 M€ ;
 
-###### – augmentation de capital d’Air France KLM pour 593 M€ ;
+- augmentation de capital d’Air France KLM pour 593 M€ ;
 
 - pour les entreprises non cotées, ce taux
 
-###### – augmentation de capital du Laboratoire Français
-
-est de 37 %. Le taux de féminisation des administrateurs directement proposés par l’État (PQ/AE/RE) dans les organes de gouvernance des entreprises non cotées est de 37 %.
+- augmentation de capital du Laboratoire Français est de 37 %. Le taux de féminisation des administrateurs directement proposés par l’État (PQ/AE/RE) dans les organes de gouvernance des entreprises non cotées est de 37 %.
 
 ###### du Fractionnement et des Biotechnologies pour 210 M€.
 
 ###### Opérations de prise de participations :
 
-###### – souscription à 87 831 655 « OCEANEs » émises par EDF pour 1 027 M€ ; – souscription à 207 541 « OCEANEs » émises par SAFRAN
+- souscription à 87 831 655 « OCEANEs » émises par EDF pour 1 027 M€ ; – souscription à 207 541 « OCEANEs » émises par SAFRAN
 
 À titre de comparaison, la part des femmes dans les conseils d’administration ou de surveillance des entreprises du SBF 120 était, à l’issue des AG 2021, de 45,7 %.
 
@@ -641,7 +633,7 @@ est de 37 %. Le taux de féminisation des administrateurs directement proposé
 
 ###### 105 M€ et libérations partielles de la souscription à hauteur de 31,5 M€ ; – achat de 10 566 111 actions ORANO pour 224,8 M€;
 
-###### – souscription à 30 000 titres super subordonnés à durée indéterminée (TSDI) émis par la société Air France-KLM pour 3 000 M€.
+- souscription à 30 000 titres super subordonnés à durée indéterminée (TSDI) émis par la société Air France-KLM pour 3 000 M€.
 
 <!-- p. 22 -->
 <!-- entete-page: 20 Rapport d’activité 2020 – 2021 de l’APE -->
@@ -758,7 +750,7 @@ Après avoir fait un état des lieux des émissions de gaz à effet de serre et 
 
 ##### Zoom sur… l’éco-conditionnalité
 
-###### – mesurer leur impact carbone direct et
+- mesurer leur impact carbone direct et
 
 La loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 dispose que, pour certaines entreprises soumises à l’obligation de déclaration de performance extra-financière, la prise de participations par l’intermédiaire de l’APE au moyen des crédits exceptionnels est subordonnée à la souscription par ces entreprises d’engagements en matière de réduction de leurs émissions de gaz à effet de serre.
 
@@ -1126,15 +1118,11 @@ Les comptes combinés présentés infra, résultant d’une mise en commun d’i
 
 ###### généré les impacts suivants sur les comptes du groupe La Poste :
 
-###### – une augmentation de capitaux
-
-propres consolidés de 4 027 M€ correspondant à l’apport de 288 262 094 actions CNP Assurances valorisées au cours de bourse du 4 mars 2020 (13,97 €) ;
+- une augmentation de capitaux propres consolidés de 4 027 M€ correspondant à l’apport de 288 262 094 actions CNP Assurances valorisées au cours de bourse du 4 mars 2020 (13,97 €) ;
 
 ###### À noter :
 
-###### – comme pour les exercices précédents,
-
-les comptes de GIAT sont pris en compte sur le fondement de données provisoires ;
+- comme pour les exercices précédents, les comptes de GIAT sont pris en compte sur le fondement de données provisoires ;
 
 - le reclassement en résultat net des réserves de conversion en gain latents de CNP Assurances pour la quote-part du groupe, avant l’opération, générant un produit de 594 M€, classé sur la ligne « quote-part de résultat des autres sociétés mises en équivalence » du compte de résultat ;
 
@@ -2599,15 +2587,15 @@ Marie-Christine Saragosse est présidente-directrice générale depuis le 7 o
 
 En dépit de la crise sanitaire, FMM a réussi à préserver en 2020 ses missions et objectifs stratégiques avec :
 
-– le développement de la coopération internationale, notamment européenne, portée par des partenariats noués avec la Deutsche Welle : poursuite de l’édition du portail numérique « Infomigrants » en français, anglais, arabe, pachtoun et dari à destination des populations migrantes, participation de France 24 à une chaîne numérique en langue turque, élaboration du projet ENTR d’offre numérique d’information à destination des jeunes européens en six langues, lancé le 17 mai 2021.
+- le développement de la coopération internationale, notamment européenne, portée par des partenariats noués avec la Deutsche Welle : poursuite de l’édition du portail numérique « Infomigrants » en français, anglais, arabe, pachtoun et dari à destination des populations migrantes, participation de France 24 à une chaîne numérique en langue turque, élaboration du projet ENTR d’offre numérique d’information à destination des jeunes européens en six langues, lancé le 17 mai 2021.
 
-– le renforcement des langues africaines de RFI, notamment à travers le déploiement du projet Afrik’ibaaru soutenu par un financement de l’Agence française de développement (AFD) et opéré à partir du centre implanté à Dakar par FMM en 2019 : création d’une rédaction quotidienne en fulfulde (peul), doublement de la production d’informations en mandenkan, enrichissement de l’offre en haoussa ;
+- le renforcement des langues africaines de RFI, notamment à travers le déploiement du projet Afrik’ibaaru soutenu par un financement de l’Agence française de développement (AFD) et opéré à partir du centre implanté à Dakar par FMM en 2019 : création d’une rédaction quotidienne en fulfulde (peul), doublement de la production d’informations en mandenkan, enrichissement de l’offre en haoussa ;
 
 Pour l’année 2020, le résultat net de l’entreprise est positif de 5,3 M€.
 
-– la poursuite de la transformation numérique : certaines rédactions en langues de RFI basculent progressivement en 100 % numérique ;
+- la poursuite de la transformation numérique : certaines rédactions en langues de RFI basculent progressivement en 100 % numérique ;
 
-– le renforcement de la chaîne France 24 en espagnol qui diffuse 12 heures de programmation quotidienne depuis décembre 2019. À l’occasion de la crise sanitaire, une programmation spécifique a été mise en place, permettant d’étendre le volume horaire à 16 heures continues de 6h à 22h ;
+- le renforcement de la chaîne France 24 en espagnol qui diffuse 12 heures de programmation quotidienne depuis décembre 2019. À l’occasion de la crise sanitaire, une programmation spécifique a été mise en place, permettant d’étendre le volume horaire à 16 heures continues de 6h à 22h ;
 
 <!-- p. 83 -->
 
@@ -2782,11 +2770,11 @@ Comme l’ensemble des transporteurs aériens, Air France-KLM a été très dure
 
 participant massivement à la première étape de recapitalisation annoncée et mise en œuvre par le Groupe en avril 2021, composée de deux volets :
 
-– une augmentation de capital d’un volume de 1,036 Md€, à laquelle l’État a souscrit à hauteur de 593 M€. Cette souscription conforte le rôle d’actionnaire de référence de l’État, premier actionnaire du Groupe ;
+- une augmentation de capital d’un volume de 1,036 Md€, à laquelle l’État a souscrit à hauteur de 593 M€. Cette souscription conforte le rôle d’actionnaire de référence de l’État, premier actionnaire du Groupe ;
 
 Pour remédier à l’urgence de la situation de trésorerie d’Air France, l’État français et des institutions bancaires ont accordé en avril 2020 un mécanisme de soutien d’urgence. Ce soutien, validé par la Commission européenne, est constitué d’un prêt bancaire garanti par l’État de 4 Md€ et d’un prêt d’actionnaire de l’État de 3 Md€. En complément, le conseil d’administration du groupe Air France-KLM a approuvé le 25 juin 2020 un financement pour KLM d’un montant de 3,4 Md€ soutenu par l’État néerlandais.
 
-– la conversion du prêt d’actionnaire de 3 Md€ accordé par l’État en 2020 en fonds propres, à travers un instrument obligataire hybride à durée indéterminée. Cette conversion permet d’améliorer le bilan de l’entreprise et de faciliter son accès aux marchés financiers.
+- la conversion du prêt d’actionnaire de 3 Md€ accordé par l’État en 2020 en fonds propres, à travers un instrument obligataire hybride à durée indéterminée. Cette conversion permet d’améliorer le bilan de l’entreprise et de faciliter son accès aux marchés financiers.
 
 L’intervention de l’État français à cette opération a fait l’objet d’une autorisation de la Commission européenne. Différentes mesures de soutien se sont accompagnées d’engagements du Groupe, incluant la mise en œuvre d’un plan de transformation, amorcé dès l’été 2020 et visant le redressement de la compétitivité du Groupe pour assurer sa soutenabilité économique et financière, et des engagements environnementaux ambitieux, incluant la réduction de 50 % des émissions de CO2 sur le réseau domestique à horizon 2024, la fermeture de routes présentant une alternative ferroviaire en moins de 2 h 30 ou le développement de l’usage des carburants alternatifs durables.
 
@@ -2819,15 +2807,15 @@ Depuis 2020, SNCF est la maison-mère de l’un des premiers groupes mondiaux de
 
 la lutte contre l’épidémie, avec par exemple les TGV sanitaires et l’acheminement de masques ;
 
-– la relance du secteur ferroviaire auquel l’État consacre 4,7 Md€ via le plan France Relance ainsi que de nouveaux moyens de soutien à l’exploitation de fret ferroviaire en loi de finances 2021. En décembre 2020, l’État a souscrit à une augmentation de capital de SNCF de plus de 4 Md€ pour soutenir les investissements de SNCF Réseau en faveur de la régénération du réseau ferré national, du renforcement de la sécurité et du développement durable de ses activités. En contrepartie, le groupe SNCF intègre de manière exemplaire des objectifs de responsabilité sociale, sociétale et environnementale dans sa stratégie avec en particulier une réduction de ses émissions de gaz à effet de serre. Ce soutien financier massif s’ajoute à l’engagement pris lors du nouveau pacte ferroviaire de reprise de 35 Md€ de dette par l’État. France Relance financera également les investissements nécessaires à la relance de deux lignes de trains de nuit dont Paris-Nice.
+- la relance du secteur ferroviaire auquel l’État consacre 4,7 Md€ via le plan France Relance ainsi que de nouveaux moyens de soutien à l’exploitation de fret ferroviaire en loi de finances 2021. En décembre 2020, l’État a souscrit à une augmentation de capital de SNCF de plus de 4 Md€ pour soutenir les investissements de SNCF Réseau en faveur de la régénération du réseau ferré national, du renforcement de la sécurité et du développement durable de ses activités. En contrepartie, le groupe SNCF intègre de manière exemplaire des objectifs de responsabilité sociale, sociétale et environnementale dans sa stratégie avec en particulier une réduction de ses émissions de gaz à effet de serre. Ce soutien financier massif s’ajoute à l’engagement pris lors du nouveau pacte ferroviaire de reprise de 35 Md€ de dette par l’État. France Relance financera également les investissements nécessaires à la relance de deux lignes de trains de nuit dont Paris-Nice.
 
-– la poursuite des efforts de transformation du groupe pour rendre son modèle compétitif et ses activités durables, accompagnés par les changements de statut, de direction et de gouvernance mis en œuvre conformément au nouveau pacte ferroviaire en 2020 ;
+- la poursuite des efforts de transformation du groupe pour rendre son modèle compétitif et ses activités durables, accompagnés par les changements de statut, de direction et de gouvernance mis en œuvre conformément au nouveau pacte ferroviaire en 2020 ;
 
-– l’ouverture à la concurrence des activités de transport ferroviaire de voyageurs en France avec de premiers appels d’offres organisés par les Régions. Dans ce nouvel univers concurrentiel, SNCF fait valoir ses atouts et bénéficie également de nouvelles opportunités avec le lancement d’une offre TGV Ouigo en Espagne ;
+- l’ouverture à la concurrence des activités de transport ferroviaire de voyageurs en France avec de premiers appels d’offres organisés par les Régions. Dans ce nouvel univers concurrentiel, SNCF fait valoir ses atouts et bénéficie également de nouvelles opportunités avec le lancement d’une offre TGV Ouigo en Espagne ;
 
 En 2020, l’EBITDA s’élève à 1,9 Md€ soit 6,5 % du CA (contre 5,7 Md€ soit 16,1 % du CA en 2019) ; le résultat net part du Groupe est de -3,0 Md€ (contre -0,8 Md€ en 2019) ; les cash-flows libres sont de -2,8 Md€ ; la dette nette s’élève à 38,1 Md€ à fin 2020 (contre 60,3 Md€ à fin 2019) grâce notamment à la reprise de 25 Md€ de dette par l’État au 1er janvier 2020.
 
-– les impacts opérationnels et économiques majeurs de la crise du Covid-19. Les activités du groupe SNCF ont fait preuve d’une très forte adaptabilité et ont contribué à la continuité de la vie du pays et des approvisionnements ainsi qu’à
+- les impacts opérationnels et économiques majeurs de la crise du Covid-19. Les activités du groupe SNCF ont fait preuve d’une très forte adaptabilité et ont contribué à la continuité de la vie du pays et des approvisionnements ainsi qu’à
 
 <!-- p. 91 -->
 

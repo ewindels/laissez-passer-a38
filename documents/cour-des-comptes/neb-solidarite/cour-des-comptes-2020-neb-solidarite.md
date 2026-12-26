@@ -227,9 +227,7 @@ Les autres mesures concernent le programme 124 - Conduite et soutien des politiq
 
 Le programme 124 a également supporté :
 
-- Dix transferts sortants pour un montant supplémentaire de – 12,95 M€
-
-(-  9,72 M€ en T2 et – 3,23 M€ en hors T2), - Trois transferts entrants pour un montant de + 270 000 € en titre 2.
+- Dix transferts sortants pour un montant supplémentaire de – 12,95 M€ (- 9,72 M€ en T2 et – 3,23 M€ en hors T2), - Trois transferts entrants pour un montant de + 270 000 € en titre 2.
 
 Enfin, un transfert sortant de 25 700 €5 a impacté le programme 137 - Égalité entre les femmes et les hommes.
 
@@ -380,9 +378,7 @@ Les crédits consommés en 2020 s’élèvent à 29 082,95 M€ en AE et 29 019,
 
 L’écart entre les crédits initiaux et les crédits consommés en CP s’explique par les facteurs suivants :
 
-- Des ouvertures nettes de 2 738,23 M€, pour couvrir essentiellement l’allocation exceptionnelle de solidarité créée pour faire face à la crise (cf. 2.1.1.) et l’AAH, - Des crédits non consommés en fin de gestion à hauteur de 49,4 M€
-
-(0,2 % des crédits disponibles), - Des mouvements en gestion limités à + 48 M€.
+- Des ouvertures nettes de 2 738,23 M€, pour couvrir essentiellement l’allocation exceptionnelle de solidarité créée pour faire face à la crise (cf. 2.1.1.) et l’AAH, - Des crédits non consommés en fin de gestion à hauteur de 49,4 M€ (0,2 % des crédits disponibles), - Des mouvements en gestion limités à + 48 M€.
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
@@ -778,9 +774,7 @@ Les dépenses liées au Covid (40,91 M€) du programme 124 - Conduite et soutie
 
 - Les systèmes d’information (+ 10,87 M€) ;
 
-- Les études et statistiques (+ 2,64 M€22) et la communication
-
-(+ 2,09 M€) ;
+- Les études et statistiques (+ 2,64 M€22) et la communication (+ 2,09 M€) ;
 
 - Les recrutements pour la cellule de crise (+ 1 M€) et les astreintes et les primes Covid (+ 2,7 M€).
 

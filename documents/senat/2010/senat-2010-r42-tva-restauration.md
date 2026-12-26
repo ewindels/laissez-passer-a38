@@ -2469,7 +2469,7 @@ Source : Insee, enquête budget de famille 2006
 
 - Union des métiers et des industries de l’hôtellerie (UMIH) : MM. Roland Heguy, président, Hervé Bécam, vice-président, et Jean-Philppe Daniel, directeur ;
 
-## – Cabinet VAE-SOLIS : M. Arnaud Dupui-Casteres ;
+- Cabinet VAE-SOLIS : M. Arnaud Dupui-Casteres ;
 
 - Groupement national des chaînes hôtelières (GNC) : MM. Jacques Barré, président, et Vincent Dollé, délégué général ;
 
@@ -2477,11 +2477,11 @@ Source : Insee, enquête budget de famille 2006
 
 ### Jeudi 9 septembre 2010
 
-## – Groupe Flo : M. Dominique Giraudier, président ;
+- Groupe Flo : M. Dominique Giraudier, président ;
 
 - Confédération des professionnels indépendants de l’hôtellerie (CPIH) : MM. Gérard Guy, président, et Robert Touchet, président des restaurateurs ;
 
-## – M. Jean-Marc Banquet d’Orx, restaurateur ;
+- M. Jean-Marc Banquet d’Orx, restaurateur ;
 
 - Syndicat national de l’alimentation et de la restauration rapide (SNARR) : MM. Hubert Vilmer, président, et Dominique Benezet, délégué général ;
 

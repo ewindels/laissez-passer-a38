@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -4935,9 +4941,7 @@ Base de données de l'agence nationale de sécurité sanitaire de l'alimentation
 
 Mode de calcul de l’indicateur :
 
-- Numérateur : nombre de saisines urgentes déposées par le ministère chargé de l'agriculture traitées dans les délais contractuels proposés par la
-
-tutelle et acceptés par l'Anses ;
+- Numérateur : nombre de saisines urgentes déposées par le ministère chargé de l'agriculture traitées dans les délais contractuels proposés par la tutelle et acceptés par l'Anses ;
 
 - Dénominateur : nombre de saisines urgentes déposées par le ministère chargé de l'agriculture traitées au cours de l'exercice.
 
@@ -4965,9 +4969,7 @@ Applications ministérielles SIGAL etRESYTAL (systèmes d’information de la Di
 
 Mode de calcul de l’indicateur :
 
-- Numérateur : nombre d’inspections validées au cours de l'exercice dont la note globale est "non-conformité moyenne" ou "non-conformité majeure" et
-
-qui ont une suite associée ;
+- Numérateur : nombre d’inspections validées au cours de l'exercice dont la note globale est "non-conformité moyenne" ou "non-conformité majeure" et qui ont une suite associée ;
 
 - Dénominateur : nombre d’inspections validées au cours de l'exercice dont la note globale est "non-conformité moyenne" ou "non-conformité majeure".
 
@@ -5039,9 +5041,7 @@ Application ministérielle SIGAL (système d’information de la Direction gén�
 
 Mode de calcul de l’indicateur :
 
-- numérateur : nombre de départements ayant réalisé un exercice interministériel portant sur la gestion d’une épizootie sur la période de mise en
-
-œuvre du plan (2018-2021) ;
+- numérateur : nombre de départements ayant réalisé un exercice interministériel portant sur la gestion d’une épizootie sur la période de mise en œuvre du plan (2018-2021) ;
 
 - dénominateur : nombre de départements.
 
@@ -5091,9 +5091,7 @@ Applications ministérielles SIGAL (système d’information de la Direction gé
 
 Mode de calcul de l’indicateur :
 
-- Numérateur : nombre de prélèvements réalisés au cours de l'exercice dans le cadre des plans de surveillance et de contrôle accompagnés des
-
-données attendues ;
+- Numérateur : nombre de prélèvements réalisés au cours de l'exercice dans le cadre des plans de surveillance et de contrôle accompagnés des données attendues ;
 
 - Dénominateur : nombre de prélèvements réalisés au cours de l'exercice dans le cadre des plans de surveillance et de contrôle.
 

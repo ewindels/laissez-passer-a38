@@ -3619,9 +3619,7 @@ La décomposition des crédits de rémunération en 2013 s’établit de la faç
 
 - supplément familial de traitement : 187,8 M€, - indemnité de résidence : 127,2 M€, - bonification indiciaire et nouvelle bonification indiciaire : 51,6 M€. . Indemnités : 1 306,9 M€ se répartissant principalement ainsi :
 
-- indemnité de suivi et d’orientation des élèves : 641,6 M€, - prime de fonctions et de résultats, Indemnité d’administration et de technicité, indemnité forfaitaire pour travaux supplémentaires : 138,3 M€, - indemnité d’éloignement COM : 80 M€, - indemnités allouées aux chefs d’établissement : 70,9 M€, - indemnité de sujétions spéciales « Zone d’éducation prioritaire » : 29,2 M€, - indemnité de congé formation : 31 M€, - indemnité pour l’accueil et l’accompagnement des étudiants se destinant aux métiers de l’enseignement créée à
-
-la rentrée 2010 : 30 M€, - indemnité de garantie individuelle du pouvoir d’achat : 26,7 M€ (hors cotisations sociales), - prime spéciale pour les enseignants assurant au moins trois HSA : 25,2 M€, - indemnité attribuée dans les collèges et lycées relevant du dispositif ECLAIR : 26,84 M€, - indemnité de sujétions spéciales de remplacement : 22 M€, - indemnité de charges administratives aux vice-recteurs et aux personnels d'inspection : 16,5 M€, - prime d’entrée dans le métier : 11,4 M€, - indemnité pour fonctions d’intérêt collectif : 11,2 M€, - indemnité de caisse et de responsabilité allouées aux comptables d’EPLE : 10,6 M€, - indemnisation du contrôle en cours de formation pour le baccalauréat professionnel : 9,8 M€. . Heures supplémentaires d’enseignement et crédits de vacations et de suppléances : 1 010,7 M€.
+- indemnité de suivi et d’orientation des élèves : 641,6 M€, - prime de fonctions et de résultats, Indemnité d’administration et de technicité, indemnité forfaitaire pour travaux supplémentaires : 138,3 M€, - indemnité d’éloignement COM : 80 M€, - indemnités allouées aux chefs d’établissement : 70,9 M€, - indemnité de sujétions spéciales « Zone d’éducation prioritaire » : 29,2 M€, - indemnité de congé formation : 31 M€, - indemnité pour l’accueil et l’accompagnement des étudiants se destinant aux métiers de l’enseignement créée à la rentrée 2010 : 30 M€, - indemnité de garantie individuelle du pouvoir d’achat : 26,7 M€ (hors cotisations sociales), - prime spéciale pour les enseignants assurant au moins trois HSA : 25,2 M€, - indemnité attribuée dans les collèges et lycées relevant du dispositif ECLAIR : 26,84 M€, - indemnité de sujétions spéciales de remplacement : 22 M€, - indemnité de charges administratives aux vice-recteurs et aux personnels d'inspection : 16,5 M€, - prime d’entrée dans le métier : 11,4 M€, - indemnité pour fonctions d’intérêt collectif : 11,2 M€, - indemnité de caisse et de responsabilité allouées aux comptables d’EPLE : 10,6 M€, - indemnisation du contrôle en cours de formation pour le baccalauréat professionnel : 9,8 M€. . Heures supplémentaires d’enseignement et crédits de vacations et de suppléances : 1 010,7 M€.
 
 #### MESURES CATÉGORIELLES
 
@@ -9829,11 +9827,7 @@ Les crédits dédiés aux dépenses juridiques s’élèvent à 6 128 658 € en
 
 Cette action regroupe :
 
-- les crédits de rémunération des personnels en charge de cette activité, - des crédits de formation professionnelle et d’actions de promotion au titre, d’une part, des échanges d’élèves dans le cadre de conventions internationales et, d’autre part, des affaires européennes, internationales et de coopération (francophonie…), - les crédits de fonctionnement de la direction des relations européennes et internationales et de la coopération
-
-(DREIC), qui coordonne le développement des échanges et de la coopération avec les systèmes scolaires, universitaires et de recherche étrangers, - la subvention pour charge de service public du Centre international d’études pédagogiques (CIEP) qui, en tant
-
-qu’opérateur du programme, contribue à la mise en œuvre des programmes de coopération en éducation, assure la formation et le perfectionnement des spécialistes de l’enseignement du français langue étrangère (FLE) et favorise le développement des échanges pédagogiques internationaux. Une description détaillée de ses missions et de son budget est présentée dans la partie « Opérateurs ».
+- les crédits de rémunération des personnels en charge de cette activité, - des crédits de formation professionnelle et d’actions de promotion au titre, d’une part, des échanges d’élèves dans le cadre de conventions internationales et, d’autre part, des affaires européennes, internationales et de coopération (francophonie…), - les crédits de fonctionnement de la direction des relations européennes et internationales et de la coopération (DREIC), qui coordonne le développement des échanges et de la coopération avec les systèmes scolaires, universitaires et de recherche étrangers, - la subvention pour charge de service public du Centre international d’études pédagogiques (CIEP) qui, en tant qu’opérateur du programme, contribue à la mise en œuvre des programmes de coopération en éducation, assure la formation et le perfectionnement des spécialistes de l’enseignement du français langue étrangère (FLE) et favorise le développement des échanges pédagogiques internationaux. Une description détaillée de ses missions et de son budget est présentée dans la partie « Opérateurs ».
 
 - les subventions octroyées par le ministère à des associations, institutions internationales ou opérateurs au titre de la réalisation de projets éducatifs à dimension internationale. Ces actions de coopération relèvent, pour l’essentiel, de la mise en œuvre d’accords intergouvernementaux bilatéraux ou multilatéraux.
 
@@ -9886,9 +9880,7 @@ DÉPENSES D’INTERVENTION
 
 #### Un montant de 2 425 962 € en AE et CP est prévu pour financer :
 
-- la contribution aux activités des instances de la francophonie : association internationale des maires francophones
-
-(AIMF), conférence des ministres francophones de l’éducation (CONFEMEN) ;
+- la contribution aux activités des instances de la francophonie : association internationale des maires francophones (AIMF), conférence des ministres francophones de l’éducation (CONFEMEN) ;
 
 - la contribution aux activités des instances européennes et internationales : OCDE, UNESCO, Conseil de l’Europe… ;
 
@@ -10591,9 +10583,7 @@ En raison de sa double tutelle, le CEREQ reçoit une subvention pour charges de 
 
 La subvention pour charges de service public versée par le MEN, augmente globalement entre la LFI  2012 et le PLF 2013 de +0,08 M€. Cette augmentation s’explique par :
 
-- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont soumis les opérateurs de l’État
-
-(-0,09 M€) : une mesure de suppression d’emplois (-0,04 M€) et une mesure d’économie sur le fonctionnement (-0,05 M€);
+- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont soumis les opérateurs de l’État (-0,09 M€) : une mesure de suppression d’emplois (-0,04 M€) et une mesure d’économie sur le fonctionnement (-0,05 M€);
 
 - la revalorisation de la contribution au CAS pension (+0,17 M€). Le plafond d’emplois de l’établissement est diminué d’un ETP.
 
@@ -10734,9 +10724,7 @@ Les ressources de cet établissement sont composées à 36 % de la subvention po
 
 La subvention pour charges de service public évolue globalement entre LFI  2012 et le PLF 2013 de -0,268 M€. Cette diminution s’explique par :
 
-- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont associés les opérateurs de l’État
-
-(-0,37 M€) : une mesure de suppressions d’emplois (-0,08 M€) et une mesure d’économie sur le fonctionnement (-0,29 M€) ;
+- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont associés les opérateurs de l’État (-0,37 M€) : une mesure de suppressions d’emplois (-0,08 M€) et une mesure d’économie sur le fonctionnement (-0,29 M€) ;
 
 - la revalorisation du CAS pensions (+0,14 M€) ;
 
@@ -10852,9 +10840,7 @@ Les ressources de cet établissement sont composées à 52 % de la subvention po
 
 La subvention pour charges de service public évolue globalement entre LFI 2012 et le PLF 2013 de +1,11M€. Cette augmentation s’explique par :
 
-- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont associés les opérateurs de l’État
-
-(-1,12 M€) : une mesure de suppression d’emplois (-0,58 M€) et une mesure d’économie sur le fonctionnement (-0,54 M€) ;
+- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont associés les opérateurs de l’État (-1,12 M€) : une mesure de suppression d’emplois (-0,58 M€) et une mesure d’économie sur le fonctionnement (-0,54 M€) ;
 
 - la revalorisation de la contribution au CAS pensions (+2,23 M€). Au PLF 2013, le plafond d’emplois de l’opérateur est diminué de 14 ETP.
 
@@ -10986,9 +10972,7 @@ Les ressources de cet établissement sont composées à 74 % de la subvention po
 
 La subvention pour charges de service public est quasiment stable entre la LFI 2012  et le PLF 2013. Cette stabilité s’explique par :
 
-- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont associés les opérateurs de l’État
-
-(-0,55 M€) : une mesure de suppression d’emplois (- 0,16 M€) et une mesure d’économie sur le fonctionnement (-0,39 M€) ;
+- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont associés les opérateurs de l’État (-0,55 M€) : une mesure de suppression d’emplois (- 0,16 M€) et une mesure d’économie sur le fonctionnement (-0,39 M€) ;
 
 - la revalorisation de la contribution au CAS pensions (+0,55 M€). Au PLF 2013, le plafond d’emplois de l’opérateur diminue de 4 ETP.
 
@@ -11116,9 +11100,7 @@ Les dépenses de fonctionnement décaissables sont stables entre le compte finan
 
 La subvention pour charges de service public augmente globalement entre LFI 2012 et le PLF 2013 de + 0,32 M€. Cette évolution procède de :
 
-- mesures liées à l’effort de maîtrise des dépenses publiques auxquelles sont soumis les opérateurs de l’État
-
-(-1,59 M€) : une mesure de suppression d’emplois (-0,53 M€) et une mesure d’économie sur le fonctionnement (-1,05 M€) ;
+- mesures liées à l’effort de maîtrise des dépenses publiques auxquelles sont soumis les opérateurs de l’État (-1,59 M€) : une mesure de suppression d’emplois (-0,53 M€) et une mesure d’économie sur le fonctionnement (-1,05 M€) ;
 
 - la revalorisation de la contribution au CAS pensions (+1,9 M€).
 

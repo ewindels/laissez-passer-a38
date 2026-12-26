@@ -1107,9 +1107,7 @@ Des évolutions positives sont observées entre la LFI 2024 et la LFI 2025, en c
 
 - d’une part, les dépenses de la mission EDMD défavorables à l’environnement enregistrent une baisse sensible, passant de 5,19 Md€ en 2024 à 3,83 Md€ en 2025 (soit – 26 %) ;
 
-- d’autre part, les dépenses favorables à l’environnement augmentent de 16 % entre 2024
-
-(17,07 Md€) et 2025 (19,77 Md€). Comme en 2024 ces dépenses sont majoritaires au sein de la mission : elles représentent 60 % des crédits. Elles sont principalement portées par le soutien aux mobilités durables, aux énergies bas-carbone et le financement de la protection de la biodiversité. La croissance de ces dépenses est directement liée à celle du soutien aux énergies renouvelables tirés par une effet volume et un effet prix (cf. infra) ;
+- d’autre part, les dépenses favorables à l’environnement augmentent de 16 % entre 2024 (17,07 Md€) et 2025 (19,77 Md€). Comme en 2024 ces dépenses sont majoritaires au sein de la mission : elles représentent 60 % des crédits. Elles sont principalement portées par le soutien aux mobilités durables, aux énergies bas-carbone et le financement de la protection de la biodiversité. La croissance de ces dépenses est directement liée à celle du soutien aux énergies renouvelables tirés par une effet volume et un effet prix (cf. infra) ;
 
 - Les crédits budgétaires jugés défavorables à l’environnement (0,65 Md€ en LFI 2025)
 
@@ -3732,9 +3730,7 @@ Comme prévu par l’article L. 1512-20 du code des transports, l’AFITF est de
 
 - la taxe de solidarité sur les billets d’avion, depuis 2020, une part, intercalée entre celles versées au Fonds de solidarité pour le développement et au budget annexe « Contrôle et exploitation aériens », connue sous le nom « d’écocontribution sur les billets d’avion », est affectée à l’AFITF. Du fait de l’impact de la crise sanitaire sur le trafic aérien, l’agence n’a toutefois été effectivement bénéficiaire de cette taxe qu’à compter de l’exercice 2022. La LFI 2025 a relevé le plafond d’affectation à l’agence de 252 M€ à 270 M€ ;
 
-- la nouvelle taxe sur l’exploitation des infrastructures de transport de longue distance
-
-(TEILD) instaurée par la loi de finances pour 2024 et acquittée majoritairement par les sociétés d’autoroute et les aéroports. Son rendement, estimé au départ à 600 M€, s’est établi à un peu moins de 550 M€ en 2024 et a atteint son plafond abaissé à 500 M€ en 2025.
+- la nouvelle taxe sur l’exploitation des infrastructures de transport de longue distance (TEILD) instaurée par la loi de finances pour 2024 et acquittée majoritairement par les sociétés d’autoroute et les aéroports. Son rendement, estimé au départ à 600 M€, s’est établi à un peu moins de 550 M€ en 2024 et a atteint son plafond abaissé à 500 M€ en 2025.
 
 Outre les taxes affectées, l’AFITF bénéficie également d’une partie du produit des amendes des radars automatiques du réseau routier national (135,6 M€ en 2025, en légère remontée mais inférieure à l’estimation initiale) ainsi que de recettes acquittées par les sociétés concessionnaires d’autoroutes, d’une part au titre de leur occupation du domaine public (434 M€ en 2025) et, d’autre part, à travers une Contribution au Service Public de l’Autoroute dite « contribution volontaire exceptionnelle » (CVE) instaurée en 2015. Les titres de perception de la CVE 2024 ont fait l'objet de recours par les sociétés concessionnaires d’autoroutes (SCA) auprès des tribunaux administratifs et judiciaires, avec des décisions variées, tandis que des recours pour la CVE 2025 ont été déposés fin 2025, et un jugement en appel concernant l'indexation de la Taxe d'Aménagement des Transports (TAT) a été rendu en mai 2025, rejetant les requêtes des SCA, et fin 2025, 137 millions d'euros de produits à recevoir au titre de la CVE 2024 et 2025 ont été enregistrés.
 

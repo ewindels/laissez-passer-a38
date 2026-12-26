@@ -157,9 +157,7 @@ Outre les quatre programmes budgétaires (110, 209, 365 et 370), deux ressources
 
 - la taxe de solidarité sur les billets d’avion (TSBA), instaurée en 2006, qui maintient en 2023 son niveau de 2022 (210 M€), après une forte chute liée à la crise sanitaire ;
 
-- la taxe sur les transactions financières (TTF), instaurée en 2012, dont le montant est stable
-
-(528 M€ en 2023, comme en 2022).
+- la taxe sur les transactions financières (TTF), instaurée en 2012, dont le montant est stable (528 M€ en 2023, comme en 2022).
 
 Ces deux taxes alimentent un fonds sans personnalité juridique, le Fonds de solidarité pour le développement (FSD), qui finance des dépenses multilatérales en matière de santé et de climat.
 
@@ -455,9 +453,7 @@ Ces dépenses nouvelles ont concerné :
 
 En plus des nouvelles dépenses financées par l’enveloppe de « réponse aux crises » (cf. infra), le programme 110 indique avoir financé deux nouvelles dépenses en cours de gestion :
 
-- la participation de la France au dispositif Food and Agriculture Resilience Mission
-
-(FARM), annoncée par le Président de la République en mars 2023 (16 M€ en AE = CP)32 ;
+- la participation de la France au dispositif Food and Agriculture Resilience Mission (FARM), annoncée par le Président de la République en mars 2023 (16 M€ en AE = CP)32 ;
 
 - 0,375 M€ pour financer l’hébergement du Secrétariat du Pacte de Paris pour les peuples et la planète au sein de l’OCDE, faisant suite à un engagement dans le cadre du Sommet de Paris de juin 2023, à parts égales avec le MEAE (cf. infra).
 
@@ -1223,9 +1219,7 @@ Les dépenses vertes exécutées en 2023 représentent 38 % des dépenses de la 
 
 - 25,1 M€ sur les contributions volontaires ;
 
-- 75,3 M€ sur la part climat de la contribution allouée au Fonds européen de développement
-
-(FED). Ce recalibrage de la dépense sur le FED opéré à la hausse en 2023 s’explique par l’intégration d’une part de dépenses vertes de l’exécution 2022 (20,7%). Le même ratio a ainsi été appliqué pour l’exercice 2023.
+- 75,3 M€ sur la part climat de la contribution allouée au Fonds européen de développement (FED). Ce recalibrage de la dépense sur le FED opéré à la hausse en 2023 s’explique par l’intégration d’une part de dépenses vertes de l’exécution 2022 (20,7%). Le même ratio a ainsi été appliqué pour l’exercice 2023.
 
 #### B - Des cotations encore peu utilisées en gestion
 
@@ -1701,9 +1695,7 @@ La Cour formule les recommandations suivantes :
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
-- Cour des comptes, Les interventions de l'Agence française de développement
-
-(AFD) en outre-mer, 14 décembre 2023 - Cour des comptes, L’Agence française de développement et les organisations de la société civile (OSC), 22 juin 2023 - Cour des comptes, L’aide apportée par l'État au Liban depuis 2020, 19 juin
+- Cour des comptes, Les interventions de l'Agence française de développement (AFD) en outre-mer, 14 décembre 2023 - Cour des comptes, L’Agence française de développement et les organisations de la société civile (OSC), 22 juin 2023 - Cour des comptes, L’aide apportée par l'État au Liban depuis 2020, 19 juin
 
 2023 - Cour des comptes, Comparaison des politiques française, allemande et britannique d'aide publique au développement, 13 avril 2023 - Cour des comptes, Rapport sur le budget de l’État en 2022, Note d’analyse de l’exécution budgétaire, « Aide publique au développement », 13 avril 2023 - Cour des comptes, L’aide publique au développement dans le domaine de la santé et la présence de la France dans les organisations internationales en santé, référé à la Première ministre n° S2022 - 2114 du 16 décembre 2022 - Cour des comptes, Les actions civiles et militaires de la France dans les pays du G5 Sahel et leur relation avec l’aide publique au développement, référé au Premier ministre, 22 avril 2021 - Cour des comptes, Les relations entre l’État et ses opérateurs, 27 janvier 2021 - Cour des comptes, Le pilotage stratégique par le ministère de l’Europe et des affaires étrangères des opérateurs de l’action extérieure de l’État, communication au Parlement, 10 juin 2020 - Cour des comptes, La contribution de la France au Fonds vert pour le climat, référé au Premier ministre, 9 octobre 2019 L’ensemble de ces publications sont disponibles sur le site internet www.ccomptes.fr.
 

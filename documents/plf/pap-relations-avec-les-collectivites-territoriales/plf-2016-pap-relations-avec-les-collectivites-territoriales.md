@@ -1471,7 +1471,8 @@ L’objectif de péréquation des ressources financières des collectivités loc
 
 Cette péréquation peut être verticale (de l’échelon national vers l’échelon local) ou horizontale (entre collectivités de même niveau). Pour illustrer l’objectif de cette double péréquation, deux indicateurs ont été retenus :
 
-– Les volumes financiers relatifs consacrés à la péréquation verticale : il se décline en trois sous-indicateurs, chacun affecté à un niveau de collectivités (communes et EPCI, départements, régions) ; – Les volumes financiers relatifs consacrés à la péréquation horizontale : cet indicateur se compose également de trois sous-indicateurs, chacun d’entre eux correspondant à un niveau de collectivités.
+- Les volumes financiers relatifs consacrés à la péréquation verticale : il se décline en trois sous-indicateurs, chacun affecté à un niveau de collectivités (communes et EPCI, départements, régions) ;
+- Les volumes financiers relatifs consacrés à la péréquation horizontale : cet indicateur se compose également de trois sous-indicateurs, chacun d’entre eux correspondant à un niveau de collectivités.
 
 ### INDICATEUR 2.1 Volumes financiers relatifs consacrés à la péréquation verticale
 
@@ -1496,9 +1497,7 @@ L’indicateur traduit l’effort spécifique fourni en faveur de la redistribut
 
 Explications sur la construction de l’indicateur :
 
-- pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés au numérateur le montant des dotations de péréquation
-
-(DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée aux communes et aux EPCI ;
+- pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés au numérateur le montant des dotations de péréquation (DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée aux communes et aux EPCI ;
 
 - pour le sous-indicateur relatif à la péréquation verticale départementale, sont comptabilisées au numérateur les dotations de péréquation (dotation de péréquation urbaine et dotation de fonctionnement minimale) et au dénominateur le montant total de la DGF notifiée aux départements ;
 
@@ -1551,7 +1550,8 @@ Parallèlement à ce premier objectif, il s’agit également de veiller à ce q
 
 Pour illustrer cet objectif, deux indicateurs ont été retenus :
 
-– Le niveau du coefficient d’intégration fiscale (CIF) : cet indicateur permet de mesurer la part des compétences effectivement exercées par le groupement ; – Le rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI. Les groupements à FPU constituent la forme la plus intégrée de groupements. En effet, à la mutualisation des dépenses s’ajoute une mutualisation de la fiscalité professionnelle, qui constitue la principale ressource des communes. Cette mutualisation est le signe d’une solidarité renforcée et se traduit par la disparition de la concurrence fiscale entre communes au titre de la fiscalité professionnelle. L’indicateur proposé vise à mesurer le rôle incitatif des mécanismes et règles de répartition de la dotation globale de fonctionnement des EPCI sur l’intégration des groupements.
+- Le niveau du coefficient d’intégration fiscale (CIF) : cet indicateur permet de mesurer la part des compétences effectivement exercées par le groupement ;
+- Le rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI. Les groupements à FPU constituent la forme la plus intégrée de groupements. En effet, à la mutualisation des dépenses s’ajoute une mutualisation de la fiscalité professionnelle, qui constitue la principale ressource des communes. Cette mutualisation est le signe d’une solidarité renforcée et se traduit par la disparition de la concurrence fiscale entre communes au titre de la fiscalité professionnelle. L’indicateur proposé vise à mesurer le rôle incitatif des mécanismes et règles de répartition de la dotation globale de fonctionnement des EPCI sur l’intégration des groupements.
 
 ### INDICATEUR 3.1 Proportion de la population et des communes couvertes par l’intercommunalité
 

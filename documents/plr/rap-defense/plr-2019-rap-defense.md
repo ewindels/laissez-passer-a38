@@ -1255,11 +1255,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 835 587 122 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4858,11 +4854,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 8 540 032 296 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -10256,11 +10248,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 2 227 209 931 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -12629,15 +12617,15 @@ PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 Le niveau du schéma d'emploi 2019 des opérateurs du programme 212 (+17 ETPT) est lié à l'évolution des effectifs :
 
-·  du musée national de la marine (-5 ETPT) suite à son déménagement le temps de sa rénovation ;
+- du musée national de la marine (-5 ETPT) suite à son déménagement le temps de sa rénovation ;
 
-·  du service hydrographique et océanographique de la marine (+10 ETPT) ;
+- du service hydrographique et océanographique de la marine (+10 ETPT) ;
 
-·  du musée de l'armée (+10 ETPT) ;
+- du musée de l'armée (+10 ETPT) ;
 
-·  du musée de l'air et de l'espace (+1 ETPT)
+- du musée de l'air et de l'espace (+1 ETPT)
 
-·  de l'établissement de communication et de production audiovisuelle de la défense (+5 ETPT)
+- de l'établissement de communication et de production audiovisuelle de la défense (+5 ETPT)
 
 <!-- p. 325 -->
 <!-- entete-page: PLR 2019 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 325 -->
@@ -13413,9 +13401,9 @@ Le montant de la subvention pour charges de service public (SCSP) versé à l'é
 
 Le montant de la dotation en fonds propres (DFP) versé à l'établissement (17 588 k€) a vocation à contribuer au financement :
 
-· des travaux de rénovation du Palais de Chaillot pilotés par l’OPPIC (17 195 k€) ;
+- des travaux de rénovation du Palais de Chaillot pilotés par l’OPPIC (17 195 k€) ;
 
-· de l’entretien courant des ports (393 k€).
+- de l’entretien courant des ports (393 k€).
 
 <!-- p. 341 -->
 <!-- entete-page: PLR 2019 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 341 -->
@@ -15187,11 +15175,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 29 792 589 971 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

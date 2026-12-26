@@ -720,7 +720,9 @@ Source des données : Agence France Trésor Mode de calcul : L’indicateur repo
 
 La très nette décrue du nombre total d’incidents recensés en 2014 est principalement due à la baisse des événements affectés à la rubrique « autres incidents » qui avait fortement augmenté en 2013. Parmi ces « autres incidents », qui n’ont pas forcément de lien avec les flux financiers, on distingue notamment :
 
-– les incidents informatiques des partenaires notamment de la Banque de France dont on constate une nette dégradation de la performance. Le nombre d’incidents qui lui est imputable a sensiblement crû, mais c’est surtout leur criticité qui a augmenté ; – le dépouillement tardif des opérations de pensions livrées a connu une nette amélioration, conséquence d’une pédagogie efficace à l’adresse des opérateurs comme des contreparties ; – les erreurs de saisie, efficacement interceptées par les équipes et corrigées, ont vu leur nombre croître du fait d’un recensement plus systématique.
+- les incidents informatiques des partenaires notamment de la Banque de France dont on constate une nette dégradation de la performance. Le nombre d’incidents qui lui est imputable a sensiblement crû, mais c’est surtout leur criticité qui a augmenté ;
+- le dépouillement tardif des opérations de pensions livrées a connu une nette amélioration, conséquence d’une pédagogie efficace à l’adresse des opérateurs comme des contreparties ;
+- les erreurs de saisie, efficacement interceptées par les équipes et corrigées, ont vu leur nombre croître du fait d’un recensement plus systématique.
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
@@ -1069,7 +1071,9 @@ La comptabilité budgétaire repose, conformément à l’article 28 de la loi o
 
 En ce qui concerne la charge de la dette, ces deux comptabilités peuvent aboutir à des résultats différents. Les écarts entre les deux approches tiennent :
 
-– au traitement différent des intérêts : alors que la comptabilité budgétaire repose sur des enregistrements ponctuels (versement des intérêts à chaque date anniversaire, par exemple), la comptabilité générale conduit à enregistrer les charges en continu et donc à étaler les versements ponctuels d’intérêt sur toute la période pendant laquelle ils ont couru) ; – au retraitement des primes et décotes à l’émission : ignorées dans le calcul de la charge budgétaire (ces primes et décotes sont considérées, conformément à l’article 25 de la loi organique n°2001-692 relative aux lois de finances, comme des ressources et charges de trésorerie), ces primes et décotes font l’objet en comptabilité générale d’un étalement venant, selon le cas, alléger ou alourdir les charges faciales (pour un titre portant 4 % d’intérêt facial et émis au taux actuariel de 2 %, la charge budgétaire annuelle sera de 4 % alors que la charge en droits constatés sera in fine de 2 %, soit 4 % de charge faciale moins 2 % d’allègement lié à la prime d’émission) ; – à des références différentes pour le calcul des provisions pour charge d’indexation du capital des titres indexés : en comptabilité budgétaire, on retient les références d’inflation aux dates anniversaire, soit le 25 juillet, alors qu’en comptabilité générale on retient les références d’inflation en fin d’exercice, soit le 31 décembre (les références au 25 juillet et au 31 décembre correspondent, à peu de choses près, aux indices de prix de mai et d’octobre). Il convient de noter que, pour la charge de la dette, l’approche en comptabilité générale est très proche de celle retenue pour le calcul des déficits publics en comptabilité nationale.
+- au traitement différent des intérêts : alors que la comptabilité budgétaire repose sur des enregistrements ponctuels (versement des intérêts à chaque date anniversaire, par exemple), la comptabilité générale conduit à enregistrer les charges en continu et donc à étaler les versements ponctuels d’intérêt sur toute la période pendant laquelle ils ont couru) ;
+- au retraitement des primes et décotes à l’émission : ignorées dans le calcul de la charge budgétaire (ces primes et décotes sont considérées, conformément à l’article 25 de la loi organique n°2001-692 relative aux lois de finances, comme des ressources et charges de trésorerie), ces primes et décotes font l’objet en comptabilité générale d’un étalement venant, selon le cas, alléger ou alourdir les charges faciales (pour un titre portant 4 % d’intérêt facial et émis au taux actuariel de 2 %, la charge budgétaire annuelle sera de 4 % alors que la charge en droits constatés sera in fine de 2 %, soit 4 % de charge faciale moins 2 % d’allègement lié à la prime d’émission) ;
+- à des références différentes pour le calcul des provisions pour charge d’indexation du capital des titres indexés : en comptabilité budgétaire, on retient les références d’inflation aux dates anniversaire, soit le 25 juillet, alors qu’en comptabilité générale on retient les références d’inflation en fin d’exercice, soit le 31 décembre (les références au 25 juillet et au 31 décembre correspondent, à peu de choses près, aux indices de prix de mai et d’octobre). Il convient de noter que, pour la charge de la dette, l’approche en comptabilité générale est très proche de celle retenue pour le calcul des déficits publics en comptabilité nationale.
 
 <!-- p. 33 -->
 <!-- entete-page: PLR 2014 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 33 -->
@@ -1124,13 +1128,14 @@ Les crédits évaluatifs alloués au programme 117 « Charge de la dette et tré
 
 En première loi de finances rectificative, les révisions ont porté uniquement sur la dette négociable au sens strict (OAT, BTAN et BTF), tenant compte essentiellement :
 
-– d’une inflation plus faible qu’anticipé : en LFI, l’estimation de charge d’indexation du capital des titres indexés reposait sur un rythme d’augmentation des prix de 1,4 % en France et de 1,7 % en zone euro ; à mi-2014, ces rythmes étant devenus irréalistes, la charge d’indexation anticipée fut allégée de 1 Md€ sur la base de taux d’inflation ramenés à 1 % ; – du maintien à très bas niveau des taux d’intérêt à court terme : en LFI, l’estimation de charge pour les BTF reposait sur un scénario de retour progressif du taux à 3 mois vers le taux de refinancement de la BCE (0,50 % à l’époque du dépôt du PLF), ce qui correspondait à un niveau moyen de 0,3 % en 2014 ; à mi-2014, la BCE avait réduit à deux reprises ses taux directeurs (le taux de refinancement était à 0,15%) et la faible activité économique augurait le maintien de taux courts très bas, si bien qu’un allègement de 0,5 Md€ fut acté lors du dépôt de la loi de finances rectificative.
+- d’une inflation plus faible qu’anticipé : en LFI, l’estimation de charge d’indexation du capital des titres indexés reposait sur un rythme d’augmentation des prix de 1,4 % en France et de 1,7 % en zone euro ; à mi-2014, ces rythmes étant devenus irréalistes, la charge d’indexation anticipée fut allégée de 1 Md€ sur la base de taux d’inflation ramenés à 1 % ;
+- du maintien à très bas niveau des taux d’intérêt à court terme : en LFI, l’estimation de charge pour les BTF reposait sur un scénario de retour progressif du taux à 3 mois vers le taux de refinancement de la BCE (0,50 % à l’époque du dépôt du PLF), ce qui correspondait à un niveau moyen de 0,3 % en 2014 ; à mi-2014, la BCE avait réduit à deux reprises ses taux directeurs (le taux de refinancement était à 0,15%) et la faible activité économique augurait le maintien de taux courts très bas, si bien qu’un allègement de 0,5 Md€ fut acté lors du dépôt de la loi de finances rectificative.
 
 En seconde loi de finances rectificative, les révisions ont à nouveau essentiellement porté sur la dette négociable :
 
-– la charge d’indexation, établie pour l’exercice 2014 avec les relevés au 25 juillet, donnait lieu à un allègement supplémentaire de 0,9 Md€ ; – l’enfoncement des taux autorisait un allègement supplémentaire de 0,5 Md€ de la charge sur BTF et de 0,2 Md€ de la charge sur OAT et BTAN (en dépit de sa faible sensibilité aux émissions de l’année) ; – les rémunérations des dépôts des correspondants d’un côté, et les recettes des placements de l’autre,
-
-diminuaient de quelques dizaines de M€ par rapport aux estimations initiales, pour un solde s’écartant assez peu de celui prévu en LFI.
+- la charge d’indexation, établie pour l’exercice 2014 avec les relevés au 25 juillet, donnait lieu à un allègement supplémentaire de 0,9 Md€ ;
+- l’enfoncement des taux autorisait un allègement supplémentaire de 0,5 Md€ de la charge sur BTF et de 0,2 Md€ de la charge sur OAT et BTAN (en dépit de sa faible sensibilité aux émissions de l’année) ;
+- les rémunérations des dépôts des correspondants d’un côté, et les recettes des placements de l’autre, diminuaient de quelques dizaines de M€ par rapport aux estimations initiales, pour un solde s’écartant assez peu de celui prévu en LFI.
 
 <!-- p. 35 -->
 <!-- entete-page: PLR 2014 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 35 -->
@@ -1208,7 +1213,8 @@ BTF. La charge budgétaire a été quasiment stable d’une année à l’autre 
 
 Au total, la charge de la dette négociable au sens strict (OAT, BTAN et BTF) a diminué de 1,6 Md€ entre 2013 et 2014, cette évolution globale se décomposant comme suit :
 
-– un « effet volume » défavorable (impact de +1,2 Md€ sur la charge), lié à l’augmentation de la dette à moyen et long terme ; – un « effet taux » et un « effet inflation » très favorables (impacts respectifs de -1,9 Md€ et de -0,9 Md€ sur la charge), concentrés sur la dette à moyen et long terme.
+- un « effet volume » défavorable (impact de +1,2 Md€ sur la charge), lié à l’augmentation de la dette à moyen et long terme ;
+- un « effet taux » et un « effet inflation » très favorables (impacts respectifs de -1,9 Md€ et de -0,9 Md€ sur la charge), concentrés sur la dette à moyen et long terme.
 
 Charge de la dette négociable (OAT, BTAN et BTF) évolution d’une année à l’autre et décomposition (Md€)
 
@@ -1460,11 +1466,11 @@ Le programme « Appels en garantie de l’État » regroupe l’ensemble des dis
 
 Plusieurs considérations ont guidé la rédaction du rapport annuel de performances :
 
-– les objectifs de performance doivent être maîtrisables par le responsable de programme sur le plan budgétaire et dans la durée. Certaines garanties peuvent en effet être la conséquence d’engagements internationaux ou avoir été directement créées par le législateur. En outre, les garanties accordées présentent la particularité d’être irrévocablement acquises au profit de leurs bénéficiaires et la dépense budgétaire est automatique sitôt la garantie appelée ;
+- les objectifs de performance doivent être maîtrisables par le responsable de programme sur le plan budgétaire et dans la durée. Certaines garanties peuvent en effet être la conséquence d’engagements internationaux ou avoir été directement créées par le législateur. En outre, les garanties accordées présentent la particularité d’être irrévocablement acquises au profit de leurs bénéficiaires et la dépense budgétaire est automatique sitôt la garantie appelée ;
 
-– les garanties sont des instruments au service de politiques sectorielles extrêmement variées qui relèvent pour la plupart d’autorités administratives différentes du responsable de ce programme. La performance d’une garantie doit donc être évaluée au regard de la politique sectorielle qui la sous-tend. L’objectif du responsable de programme est de définir les conditions de la garantie afin de maximiser son effet de levier tout en limitant le risque financier encouru par l’État ;
+- les garanties sont des instruments au service de politiques sectorielles extrêmement variées qui relèvent pour la plupart d’autorités administratives différentes du responsable de ce programme. La performance d’une garantie doit donc être évaluée au regard de la politique sectorielle qui la sous-tend. L’objectif du responsable de programme est de définir les conditions de la garantie afin de maximiser son effet de levier tout en limitant le risque financier encouru par l’État ;
 
-– par ailleurs, les garanties ayant généralement une durée longue, leur efficacité est difficile à apprécier sur une durée limitée. Les objectifs d’efficacité socio-économique de ce programme se rapportent aux dispositifs toujours actifs et aux garanties nouvellement octroyées.
+- par ailleurs, les garanties ayant généralement une durée longue, leur efficacité est difficile à apprécier sur une durée limitée. Les objectifs d’efficacité socio-économique de ce programme se rapportent aux dispositifs toujours actifs et aux garanties nouvellement octroyées.
 
 Les leviers d’intervention du responsable de programme sont dans la définition des conditions de la garantie lorsqu’elle est octroyée, ainsi que dans la sécurisation des dispositifs dont il a la responsabilité. Certains dispositifs qui présentent des enjeux des plus significatifs pour les finances publiques sont par ailleurs sécurisés par des mécanismes prudentiels.
 
@@ -3300,9 +3306,7 @@ Foncier ;
 
 - le versement des frais de gestion supportés par le Crédit Foncier de France à l’occasion du versement de primes concourant à l’amélioration de l’habitat rural ;
 
-- le versement de frais de gestion à la Société de gestion du fonds de garantie à l’accession sociale à la propriété
-
-(SGFGAS) pour  le contrôle des prêts conventionnés.
+- le versement de frais de gestion à la Société de gestion du fonds de garantie à l’accession sociale à la propriété (SGFGAS) pour le contrôle des prêts conventionnés.
 
 Le montant des crédits votés en LFI 2014 au titre des dépenses de fonctionnement s’élève à 1,37 M€ pour un montant exécuté de 1,11 M€, soit un taux de réalisation de 82 % des crédits votés. Par ailleurs, les frais de fonctionnement au titre de 2014 enregistrent une baisse globale de 15 % par rapport à l’exécution 2013.
 

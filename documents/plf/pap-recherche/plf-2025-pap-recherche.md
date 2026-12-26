@@ -3174,11 +3174,11 @@ En outre, une mesure de transfert (0,08 M€) vient abonder ces crédits au titr
 
 - crédits d’accompagnement (10,3 M€)
 
-##### · Plan bibliothèques ouvertes + : 2,1 M€
+##### Plan bibliothèques ouvertes + : 2,1 M€
 
 Dans le cadre du plan national de vie étudiante, le plan « bibliothèques ouvertes + » a été lancé afin d’augmenter les plages d’ouverture des bibliothèques universitaires (ouverture en semaine de 19 à 22 heures, le samedi après-midi et le dimanche et accès pendant les périodes de révision des examens) et d’améliorer la qualité des services à destination des étudiants. Trente-quatre dossiers ont été retenus et bénéficient d’une aide depuis la rentrée 2016. Cet effort est prolongé pour favoriser l’ouverture de bibliothèques universitaires le dimanche à Paris et, parallèlement, le ministère examine les projets d’extension d’ouverture qui n’ont pu être soumis dans le cadre des appels à projet lancés jusqu’ici.
 
-##### · Soutien au réseau documentaire : 5,9 M€
+##### Soutien au réseau documentaire : 5,9 M€
 
 La politique nationale menée en faveur de la documentation et de l’information scientifique et technique repose sur une double orientation : le soutien aux politiques d’établissement et le soutien à des projets nationaux qui impliquent l’ensemble de la communauté universitaire et permettent de faire face aux mutations du domaine.
 
@@ -3193,7 +3193,7 @@ Héritier du dispositif BSN, le COSO a pour objectif de permettre à tous les ac
 <!-- p. 89 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
-##### · Soutien à la formation initiale et continue des personnels : 1,1 M€
+- Soutien à la formation initiale et continue des personnels : 1,1 M€
 
 L’objectif d’accompagner l’émergence de nouvelles compétences en matière d’information scientifique et technique (IST), notamment autour du numérique, nécessite d’organiser les structures régionales et nationales de formation des professionnels de l’information et de la documentation. Ainsi, cette action finance les centres de formation aux carrières des bibliothèques (12 CFCB) à hauteur de 0,7 M€ et les unités régionales de formation à l’IST (URFIST, au nombre de 7) pour 0,4 M€. Ces différentes structures, qui fonctionnent en réseaux parallèles, sont engagées dans une démarche de coopération renforcée y compris avec les organismes de recherche, tant sur les programmes de formation que sur les actions de veille scientifique.
 
@@ -4461,7 +4461,7 @@ Le ministère de l’Enseignement supérieur et de la Recherche (MESR) œuvre po
 
 Dans le cadre d’un budget du programme 231, ces priorités d’action sont réaffirmées.
 
-##### • Lutter contre la précarité et soutenir le pouvoir d’achat des étudiants
+- Lutter contre la précarité et soutenir le pouvoir d’achat des étudiants
 
 La réforme des bourses sur critères sociaux mise en œuvre à la rentrée 2023-2024 avait permis :
 
@@ -4471,7 +4471,7 @@ La réforme des bourses sur critères sociaux mise en œuvre à la rentrée 2023
 
 - l’attribution de 4 points de charge pour les étudiants en situation de handicap ou aidant un proche en situation de handicap. Au 31 décembre 2023, près de 692.000 étudiants bénéficiaient d’une bourse du MESR. Cela représentait 14.000 étudiants boursiers supplémentaires en net par rapport au 31 décembre 2022. On estime ainsi que sans la réforme des bourses à la rentrée 2023, il y aurait eu 30.000 étudiants boursiers en moins. Pour 2025, une baisse du nombre de boursiers est attendue du fait notamment de la poursuite du développement de l’apprentissage. La refonte du système d’information permettant le dépôt des dossiers de demande de bourse est en cours pour permettre d’améliorer l’accès aux droits, le constat étant posé – à travers l’analyse des dossiers de demande d’accès au repas à un euro – qu’une proportion significative de ces étudiants n’osent pas ou n’ont pas les bonnes informations pour déposer leur dossier.
 
-##### • Améliorer le bien-être et les conditions de vie des étudiants au travers de la santé, de l’accès au logement et de l’accès aux droits en général
+- Améliorer le bien-être et les conditions de vie des étudiants au travers de la santé, de l’accès au logement et de l’accès aux droits en général
 
 Le dispositif Santé Psy Étudiant sera conforté. Depuis le 1er juillet 2024, ce dispositif permet en effet aux étudiants de bénéficier de 12 séances de consultation psychologique gratuites et sans avance de frais par année universitaire, au lieu de 8 auparavant. Depuis le lancement, plus de 70 000 étudiants ont pu en bénéficier. En matière de logement étudiant, une feuille de route interministérielle a été publiée en décembre 2023. Outre la réhabilitation de 12 000 logements d’ici la fin du quinquennat, y sont prévus la création de 35 000 nouveaux logements abordables pour les étudiants d’ici à la fin du quinquennat, mais aussi la poursuite des travaux sur l’amélioration et la simplification de l’accès aux droits et à l’information sur le logement.
 
@@ -4480,13 +4480,13 @@ Le dispositif Santé Psy Étudiant sera conforté. Depuis le 1er juillet 2024, c
 
 Les travaux lancés par le 7e CITP sur le moment de vie « Je deviens étudiant » vont mener à la synergie des outils numériques existants permettant de répondre à la problématique d’un meilleur accès aux droits et à l’information sur le logement étudiant.
 
-##### • Améliorer l’accueil des étudiants en situation de handicap ou à besoins particuliers
+- Améliorer l’accueil des étudiants en situation de handicap ou à besoins particuliers
 
 Afin d’améliorer la progression du niveau de qualification des personnes en situation de handicap, le MESR poursuit une action volontariste en favorisant un accompagnement adapté à chaque situation. 59 000 étudiants étaient ainsi accompagnés par une mission handicap en 2022-2023, soit une multiplication par 7 en 15 ans. Pour renforcer cette action, le ministère s’est engagé lors de la conférence nationale du handicap du 26 avril 2023 à mettre en œuvre un plan global visant à renforcer l’accessibilité du bâti comme des formations, du numérique et des services à l’étudiant dont ceux dédiés à la vie étudiante. La création d’un comité national de suivi de l’université inclusive présidé par les ministres en charge de l’enseignement supérieur et du handicap permet d’assurer un pilotage régulier de cette politique. Afin d’encourager et d’identifier des pratiques exemplaires en matière d’inclusion et d’accessibilité, un appel à projet « universités inclusives démonstratrices » visant à accompagner des universités ou établissements pour être exemplaires en matière d’accueil et de formation d’étudiants en situation de handicap a été annoncé lors de la conférence nationale du handicap d’avril 2023 et lancé en mai 2024. 6 universités ont été sélectionnées à l’été 2024. Cette mesure est poursuivie en 2025.
 
 Au-delà, le MESR poursuivra le déploiement des démarches visant à accompagner l’ensemble des étudiants à besoins particuliers, via un accompagnement spécifique ou des aménagements d’études (sportifs de haut niveau, étudiants artistes, étudiants aidants, etc.).
 
-##### • Conforter le réseau des œuvres dans ses missions et ses moyens
+- Conforter le réseau des œuvres dans ses missions et ses moyens
 
 Afin de poursuivre les actions de réhabilitation, de modernisation et de mise aux normes d’hygiène et de sécurité des restaurants et logements universitaires du réseau des CROUS, 25 M€ supplémentaires ont été prévus en investissement par la LFI 2024 et seront reconduits en 2025. En matière de logement, la dynamique engagée les années précédentes visant à réhabiliter les logements existants et construire de nouvelles places sera ainsi poursuivie et consolidée. Entre 2018 et 2022, environ 30 000 logements à caractère social pour les étudiants ont été construits, dont 12 000 par les Crous. Ainsi, 2 605 nouveaux logements auront été construits ou pris en gestion par le réseau des œuvres en 2024. Le réseau des Crous poursuit par ailleurs le déploiement de son programme de réhabilitation lourde des derniers logements du parc demeurant à rénover (un peu plus de 7 000 places demeurant à réhabiliter).
 
@@ -4503,7 +4503,7 @@ Le réseau des œuvres universitaires et scolaires s’est vu allouer 51 M€ en
 
 La loi du 13 avril 2023 visant à favoriser l’accès de tous les étudiants à une offre de restauration à tarif modéré a récemment posé le principe que tous les étudiants puissent bénéficier d’une offre de restauration à tarif modéré à proximité de leur lieu d’études ou d’une aide financière dans le cas contraire. Le développement de la contractualisation avec des structures partenaires pour proposer aux étudiants une offre équilibrée et à tarif social est ainsi une priorité pour le réseau des œuvres, en complément des quelques 800 implantations actuelles de restauration. Une enveloppe complémentaire de 13 M€ est prévue en loi de finances pour 2025 ce qui porte le financement de la mesure sur une année civile à 38 M€ pour renforcer le déploiement de la démarche de conventionnements et mettre en œuvre l’aide individuelle.
 
-##### • Poursuivre la dynamique d’animation territoriale de la vie étudiante
+- Poursuivre la dynamique d’animation territoriale de la vie étudiante
 
 Les rectorats ont eu un rôle majeur pendant la crise sanitaire en matière de vie étudiante, en coordonnant les acteurs. Ils ont également investi ce champ par la loi « Orientation et réussite des étudiants » qui leur donne pour mission d’assurer la cohérence de l’emploi de la Contribution de Vie Étudiante et de Campus (CVEC) à l’échelle d’un territoire. La mise en place par la loi ORE de la CVEC, d’un montant de 103 € pour la rentrée 2024, en raison de son indexation sur l’inflation prévue par la loi, permet de financer l’accueil des étudiants avec un accompagnement social et sanitaire renforcé, un accès facilité aux services médicaux et sociaux, ainsi que l’organisation d’événements culturels et d’activités sportives. Elle assure aux établissements des ressources significatives dans le cadre de leur politique de vie étudiante.
 
@@ -7433,7 +7433,7 @@ Dotations allouées à des associations : 0,63 M€ – Centre international de 
 
 Unité mixte de service placée sous la responsabilité conjointe du CNRS et de la Société mathématique de France (SMF), en partenariat avec Aix-Marseille Université, le CIRM, créé en 1970, est un des grands instruments de la recherche en mathématiques en France. Doté d’une structure d’hébergement, il est dédié à l’accueil de rencontres dans le domaine des mathématiques et organise à ce titre des conférences et séminaires en proposant un environnement de très haut niveau.
 
-##### – Centre international de mathématiques pures et appliquées (CIMPA) : 0,25 M€
+- Centre international de mathématiques pures et appliquées (CIMPA) : 0,25 M€
 
 Centre de l’UNESCO, le CIMPA est une association internationale créée à Nice en 1978 et hébergée par Université Côte d’Azur. Son objectif est de promouvoir la coopération internationale au profit des pays en développement, dans le domaine de l’enseignement supérieur et la recherche en mathématiques et dans les disciplines connexes, l’informatique notamment.
 
@@ -12163,9 +12163,11 @@ L’Ensae-Ensai Formation continue forme entre 700 et 1 000 stagiaires par an. S
 
 ###### Principaux axes stratégiques de développement
 
-— L’Ensae est membre de l’Institut Polytechnique de Paris comprenant l’École polytechnique, l’École nationale supérieure des techniques avancées (Ensta Paris), Télécom Paris et Télécom SudParis. Cet établissement expérimental est rattaché au programme 144 (ministère des armées), le programme 192 via le Genes et le GMT participe à son financement (4,2 M€ prévus en 2023) ; — La poursuite du développement de l’Ensai par la mise en place de partenariats avec les grandes écoles et les universités de la métropole rennaise (co-accréditation de mastères ; conventions de partenariat), et au niveau international, en développant les coopérations avec les écoles et les universités étrangères ;
+- L’Ensae est membre de l’Institut Polytechnique de Paris comprenant l’École polytechnique, l’École nationale supérieure des techniques avancées (Ensta Paris), Télécom Paris et Télécom SudParis. Cet établissement expérimental est rattaché au programme 144 (ministère des armées), le programme 192 via le Genes et le GMT participe à son financement (4,2 M€ prévus en 2023) ;
+- La poursuite du développement de l’Ensai par la mise en place de partenariats avec les grandes écoles et les universités de la métropole rennaise (co-accréditation de mastères ; conventions de partenariat), et au niveau international, en développant les coopérations avec les écoles et les universités étrangères ;
 
-— Pour le centre de formation continue du Genes, le développement des certificats, des partenariats opérationnels avec d’autres acteurs intervenant dans le domaine, le renforcement des investissements dans les technologies de la formation et la diffusion d’une offre de formation inter-entreprises en Europe, notamment au travers du programme « European Statistical Training Program » (ESTP) ; — La croissance des ressources propres du Genes grâce à la poursuite et à l’amplification de la stratégie de développement de ses activités de recherche, d’enseignement et de formation continue.
+- Pour le centre de formation continue du Genes, le développement des certificats, des partenariats opérationnels avec d’autres acteurs intervenant dans le domaine, le renforcement des investissements dans les technologies de la formation et la diffusion d’une offre de formation inter-entreprises en Europe, notamment au travers du programme « European Statistical Training Program » (ESTP) ;
+- La croissance des ressources propres du Genes grâce à la poursuite et à l’amplification de la stratégie de développement de ses activités de recherche, d’enseignement et de formation continue.
 
 ##### Gouvernance et pilotage stratégique
 

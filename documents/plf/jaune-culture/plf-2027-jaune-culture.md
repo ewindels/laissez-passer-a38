@@ -1145,7 +1145,7 @@ o Arts visuels : pour des projets comme la relocalisation du CNAP à Pantin, la 
 
 ### Transition écologique du secteur culturel
 
-## • Plan « Mieux produire, mieux diffuser » :
+- Plan « Mieux produire, mieux diffuser » :
 
 o Lancé en 2024, ce plan vise à réduire l’empreinte écologique du secteur culturel en :
 
@@ -1157,7 +1157,7 @@ o Lancé en 2024, ce plan vise à réduire l’empreinte écologique du secteur 
 
 o Ce dispositif fonctionne avec une logique de cofinancement (1 € de l’État pour 1 € des collectivités).
 
-## • Pôles internationaux de production et de diffusion (PIPD) :
+- Pôles internationaux de production et de diffusion (PIPD) :
 
 o Créés en 2025, ces pôles (12 établissements leaders et 50 partenaires) renforcent la visibilité des créateurs français à l’international tout en intégrant des critères de durabilité dans leurs projets.
 
@@ -3263,7 +3263,7 @@ Guyane, de La Réunion et de Saint-Pierre-et-Miquelon. Il a été étendu ensuit
 
 - le Groupe de recherche et essais cinématographiques pour leur résidence d’écriture de scénarios pour un montant de 10 000€. Le ministère a également soutenu la fondation nationale « Mémoire de l’esclavage » (0,25 M€). En 2025, le ministère des outre-mer a participé au Festival du livre de Paris et mis un stand à la disposition d’éditeurs ultramarins. La location de ce stand s’est élevée à 62 400€. En outre, le Mémorial ACTe a été inauguré en 2015 à Pointe-à-Pitre sous le statut d’établissement public de coopération culturelle. Il abrite un mémorial, un musée, un centre d'arts vivants et de congrès dédié à la mémoire collective de l'esclavage et de la traite. La contribution annuelle de l’État de 0,5 M€ au budget de fonctionnement de l'établissement est assurée à parité par le ministère des outre-mer et le ministère de la Culture, soit 0,25 M€ par contributeur. Au total, l’effort de l’État au profit des opérations culturelles s’élève en 2025 à 1,51 M€ en AE et 1,72 M€ en CP sur l’action 4 (BOP central). L’action 7 « Insertion économique et coopération régionales » du programme 123 finance des projets facilitant l’insertion des territoires ultramarins dans leurs régions géographiques, via le fonds de coopération régionale (FCR). Il couvre les cinq collectivités d’outre-mer régies par l’article 73 de la Constitution (la Guadeloupe, la Guyane, la Martinique, La Réunion et Mayotte). Le montant des crédits du FCR consacrés au financement de projets à vocation culturelle s’est élevé en 2025 à 0,15 M€ pour une dotation totale de 0,89 M€, soit 17,2% du total de l’enveloppe. En 2024, ce montant s’élevait à 0,23 M€, soit 26,6 % du montant total de l’enveloppe. Les projets retenus par les comités de gestion en 2025 sont les suivants :
 
-► Pour la Guyane :
+- Pour la Guyane :
 
 - « Barocco & Co » – Projet de coopération musicale entre la Guyane et les États de l’Amapá et du Pará (Brésil), avec des résidences artistiques et concerts à Macapá, Santarém, Bélem, Cacao, Régina et St-Georges. Porteur : Ensemble philharmonique de l’île de Cayenne – Partenaires : CEPM Walkiria Lima, Orquestra Amazonica Primavera, Coral Cantares, UFPA Bélem (montant alloué : 3 000 €) ;
 
@@ -3280,11 +3280,11 @@ Guyane, de La Réunion et de Saint-Pierre-et-Miquelon. Il a été étendu ensuit
 
 - « Touka Danses – Carte blanche au Brésil » – Accueil d’artistes brésiliens en Guyane (7-19 juillet 2025), avec résidence de création et ateliers. Porteur : Touka Danses – Partenaires : Cena contemporanea brasilis, Cena cumplicidade – (montant alloué : 5 000 €).
 
-► Pour La Réunion :
+- Pour La Réunion :
 
 - Le projet de Plateforme chorégraphique océan Indien / Indian ocean choreographic arts network (IOCAN) porté par Lalanbik permet le renforcement des capacités techniques et économiques des acteurs et permettant la circulation des œuvres chorégraphiques autant que des savoirs techniques. Le projet inclut la mise en place en réseau permettant le regroupement de ressources autant financières que matérielles pour une meilleure production des œuvres et donc le renforcement de leur exportabilité. Cette coopération inclut Mayotte, Madagascar, le Mozambique, Maurice, les Comores et l’Inde (montant alloué : 50 000 €).
 
-► Pour La Martinique :
+- Pour La Martinique :
 
 - « Vivre et faire vivre la francophonie par le créole » – Porteur de projet : D’Antilles et D’ailleurs (montant alloué : 32 408 €) ;
 

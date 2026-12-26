@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 #### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -4381,7 +4385,7 @@ Cette catégorie regroupe des établissements dont le fonctionnement et les miss
 <!-- p. 130 -->
 <!-- entete-page: 130 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2017 -->
 
-● 22 établissements publics à caractère scientifique, culturel et professionnel (EPSCP) :
+- 22 établissements publics à caractère scientifique, culturel et professionnel (EPSCP) :
 
 - 5 écoles françaises à l’étranger (École française d’Athènes, École française de Rome, École française d’Extrême-Orient, la Casa Velasquez et l’Institut français d’archéologie orientale du Caire) ;
 
@@ -4389,7 +4393,7 @@ Cette catégorie regroupe des établissements dont le fonctionnement et les miss
 
 - 13 grands établissements, à savoir : l’École nationale supérieure des sciences de l'information et des bibliothèques (ENSSIB) ; l'École pratique des hautes études (EPHE); l’École des hautes études en sciences sociales (EHESS) ; l’Institut national des langues et civilisations orientales (INALCO) ; l’Institut national d’histoire de l’art (INHA) ; l’Institut de physique du globe de Paris (IPGP) ; le Muséum national d'histoire naturelle (MNHN) ; l’Observatoire de Paris ; l’Université de Paris-Dauphine ; l’École nationale des Chartes ; le Collège de France ; le Conservatoire national des arts et métiers (CNAM) ; l’Institut d'études politiques de Paris (IEP de Paris).
 
-● 12 établissements publics à caractère administratifs (EPA) :
+- 12 établissements publics à caractère administratifs (EPA) :
 
 - L'Institut national supérieur de formation et de recherche pour l'éducation des jeunes handicapés et les enseignements adaptés (INSHEA) ;
 
@@ -8672,15 +8676,22 @@ Le budget prévisionnel  2016 global intégrant les activités civiles et milita
 
 Les financements civils de l’État, hors fond dédiés, regroupent :
 
-·         une « subvention civile » (globalisation, au PLF 2016, des SCSP récurrentes inscrites aux programmes 172, 190 et 191 de la MIRES) et de la dotation spécifique au titre des post-doctorants ministériels (action 1 du programme 172) : 971,9 M€  ; ·         un transfert du programme 172 : 57,0 M€, affiché net de mise en réserve, représentant la contribution directe de l’État au projet ITER, versée par le CEA à l’Agence ITER-France chargée de rassembler l’ensemble des financements nationaux (État, CEA, collectivités locales) ; un transfert (Titre 6) à hauteur de 25,1 M€ est également prévu pour le TGIR ; ·         une subvention relevant du programme 329 « Nucléaire de demain » dans le cadre du programme « Investissements d’avenir », PIA : 127,2 M€ ; Pour mémoire, le périmètre des recettes externes est défini comme la somme des financements par les industriels, les collectivités locales, l’Europe, les fonds incitatifs nationaux et le PIA, dont le CEA n’est pas opérateur direct. Le budget 2016 du CEA confirme la consolidation des crédits issus du PIA ; outre la subvention de 127,2 M€ , destinée à financer les projets « RJH » et « Astrid » à partir du programme 329 « Nucléaire de demain », les recettes externes intègrent 107,3 M€  (-10,4 M€) de financements attendus des partenaires IA. Parmi l’ensemble des ressources externes, certaines sont envisagées à la baisse, notamment les fonds provenant : des industriels (-39,6 M€), des collectivités locales (-12,9 M€).
+- une « subvention civile » (globalisation, au PLF 2016, des SCSP récurrentes inscrites aux programmes 172, 190 et 191 de la MIRES) et de la dotation spécifique au titre des post-doctorants ministériels (action 1 du programme 172) : 971,9 M€ ;
+- un transfert du programme 172 : 57,0 M€, affiché net de mise en réserve, représentant la contribution directe de l’État au projet ITER, versée par le CEA à l’Agence ITER-France chargée de rassembler l’ensemble des financements nationaux (État, CEA, collectivités locales) ; un transfert (Titre 6) à hauteur de 25,1 M€ est également prévu pour le TGIR ;
+- une subvention relevant du programme 329 « Nucléaire de demain » dans le cadre du programme « Investissements d’avenir », PIA : 127,2 M€ ; Pour mémoire, le périmètre des recettes externes est défini comme la somme des financements par les industriels, les collectivités locales, l’Europe, les fonds incitatifs nationaux et le PIA, dont le CEA n’est pas opérateur direct. Le budget 2016 du CEA confirme la consolidation des crédits issus du PIA ; outre la subvention de 127,2 M€ , destinée à financer les projets « RJH » et « Astrid » à partir du programme 329 « Nucléaire de demain », les recettes externes intègrent 107,3 M€ (-10,4 M€) de financements attendus des partenaires IA. Parmi l’ensemble des ressources externes, certaines sont envisagées à la baisse, notamment les fonds provenant : des industriels (-39,6 M€), des collectivités locales (-12,9 M€).
 
 Les  Fonds dédiés (civil et défense) à l’assainissement et au démantèlement des installations nucléaires à l’arrêté bénéficient d’un financement de l’État (programme 190 - titre 3) de 740,0 M€ depuis la LFI 2016. Par destination, les dépenses prévisionnelles des programmes civils hors fonds dédiés, affichées à  2 128,1 M€ , se répartissent ainsi :
 
-·         segment « Énergie bas carbone et activités associées »  : 571,7 M€  dont  199,3 M€ pour le RJH ; ·         segment « Technologies de l’information et de la santé »  : 729,7 M€ (-35,2 M€, -6,4 %) ; · ·         enseignement relevant de l’Institut national des sciences et techniques nucléaires, INSTN  : 30,0 M€ (-1,1 M€, -3,5%) ; ·         programme « NRBC » de lutte contre le terrorisme nucléaire, radiologique, biologique et chimique  : 9,2 M€ (-2,2, -3,5 %). Les autres dépenses par segment recouvrent :
+- segment « Énergie bas carbone et activités associées » : 571,7 M€ dont 199,3 M€ pour le RJH ;
+- segment « Technologies de l’information et de la santé » : 729,7 M€ (-35,2 M€, -6,4 %) ;
+- · enseignement relevant de l’Institut national des sciences et techniques nucléaires, INSTN : 30,0 M€ (-1,1 M€, -3,5%) ;
+- programme « NRBC » de lutte contre le terrorisme nucléaire, radiologique, biologique et chimique : 9,2 M€ (-2,2, -3,5 %). Les autres dépenses par segment recouvrent :
 
-·         le soutien général (incluant les coûts de structure, d’entretien du patrimoine et les comptes centraux), à 519,0 M€ (-8,8 M€, -1,6%) et 18,9 % du budget ; ·         la sous-traitance (interne) des activités défense par les unités civiles, à -1,7 M€ ; ·         le projet ITER, à 57,5 M€ et 2,1% du budget ;
+- le soutien général (incluant les coûts de structure, d’entretien du patrimoine et les comptes centraux), à 519,0 M€ (-8,8 M€, -1,6%) et 18,9 % du budget ;
+- la sous-traitance (interne) des activités défense par les unités civiles, à -1,7 M€ ;
+- le projet ITER, à 57,5 M€ et 2,1% du budget ;
 
-##### · les très grands équipements d'accueil TGCC ,TGIRet Cratanem à 212,7 M€ et
+- les très grands équipements d'accueil TGCC ,TGIRet Cratanem à 212,7 M€ et
 
 Par nature, les dépenses du secteur civil, y compris fond dédié civil, évoluent ainsi : (i) Les dépenses de personnels, totalisées à 1.147,0 M€ progressent (+15,8 M€, +1,4%) essentiellement du fait de la hausse de la masse salariale à 946,0 M€ (+12,0 M€, +1,3%). Cette évolution est liée à la variation de la rémunération moyenne des personnels en place (RMPP), à la différence de niveau salarial entre les flux d’effectifs arrivants et sortants (« effet noria »), à l’incidence des évolutions de dispositifs tels que l’intéressement, le compte épargne temps et l’épargne salariale (plan d’épargne entreprise et Perco). En outre, les départs en retraite qui doivent intervenir en 2016, dont des cessations anticipées d’activité (CAA), ont un coût prévisionnel de 47,6 M€ (+3,7%).
 
@@ -8689,7 +8700,10 @@ Par nature, les dépenses du secteur civil, y compris fond dédié civil, évolu
 
 L’effectif physique engagé du CEA prévu pour 2014 s’établit à 15.849 agents au total : 11.402 pour les unités civiles et 4.447 pour les unités Défense. (ii) Les dépenses de fonctionnement sont comptabilisées à 1.137,3 M€ (-125,1 M€, -9,6%). Ce chiffre correspond à la différence entre le total des charges de fonctionnement du budget civil (1 183,8 M€) et le solde des flux civil-défense (-46,5 M€) La charge fiscale civile est « négative », à -29,1 M€. (iii) Les dépenses d’investissement se stabilisent pour s’établir à 446,8 M€ (-18,1 M€, -3,9 %). Le budget 2016 comprend des dépenses d’investissements sur lesprogrammes à hauteur de 413,3 M€, et sur le soutien à hauteur de 33,5 M€. Les principales opérations patrimoniales sont les suivantes :
 
-·         construction d’un nouveau réacteur d’irradiation (RJH, tranche 2016 à 135,6 M€) à Cadarache qui remplacera le réacteur OSIRIS. Mi-2016, les objectifs sont les suivants : le montage des échangeurs primaires, la mise en eau du bâtiment des annexes nucléaires et le début du montage bloc-piles ; ·         l’installation CHEOPS (circuits et halls d’essai des gros composants sodium) qui répond aux besoins de qualifications du système de conversation énergie gaz et d’études R&D en sodium statique ou dynamique et en température. Le CEA a pour objectif (fin du T1) la fin des travaux de viabilité du site, la revue de conception détaillée et le lancement des études d’exécution (en 2016, 28,6 M€) ; ·         la poursuite des travaux de génie civil avec mise à disposition du niveau R-1 puis des niveaux supérieurs du projet DIADEM (installation d’entreposage de déchets hautement irradiants) est prévue pour 2016 (14,5 M€) ; ·         la signature des marchés et le démarrage des travaux de gros œuvre ainsi que la démolition du bâtiment 30 sont prévues en 2016 pour le projet IDMIT (12,4 M€).
+- construction d’un nouveau réacteur d’irradiation (RJH, tranche 2016 à 135,6 M€) à Cadarache qui remplacera le réacteur OSIRIS. Mi-2016, les objectifs sont les suivants : le montage des échangeurs primaires, la mise en eau du bâtiment des annexes nucléaires et le début du montage bloc-piles ;
+- l’installation CHEOPS (circuits et halls d’essai des gros composants sodium) qui répond aux besoins de qualifications du système de conversation énergie gaz et d’études R&D en sodium statique ou dynamique et en température. Le CEA a pour objectif (fin du T1) la fin des travaux de viabilité du site, la revue de conception détaillée et le lancement des études d’exécution (en 2016, 28,6 M€) ;
+- la poursuite des travaux de génie civil avec mise à disposition du niveau R-1 puis des niveaux supérieurs du projet DIADEM (installation d’entreposage de déchets hautement irradiants) est prévue pour 2016 (14,5 M€) ;
+- la signature des marchés et le démarrage des travaux de gros œuvre ainsi que la démolition du bâtiment 30 sont prévues en 2016 pour le projet IDMIT (12,4 M€).
 
 ##### PERSPECTIVES 2017
 
@@ -9190,9 +9204,7 @@ Les autres ressources sont estimées à 3,673 M€ (-0,018M€, soit -0,5% par r
 
 - la reconduction de la subvention de l’Association française contre les myopathies (AFM) : 0,270 M€ ;
 
-- les produits attendus de l’activité du Centre d'exploration et de recherche fonctionnelle expérimentale
-
-(CERFE) : 1,850 M€ (-0,050 M€, soit -2,6%) ;
+- les produits attendus de l’activité du Centre d'exploration et de recherche fonctionnelle expérimentale (CERFE) : 1,850 M€ (-0,050 M€, soit -2,6%) ;
 
 - d’autres ressources: 1,553 M€ (+0,032 M€, soit +2,1%).
 
@@ -9913,7 +9925,8 @@ En dépenses : La masse salariale totale est évaluée à 628,444 M€ (73,4% de
 
 Les opérations d’investissement programmé recouvrent les opérations immobilières et les moyens informatiques communs. Les autorisations budgétaires sont programmées à hauteur de 20,016 M€ en AE et 17,500 M€ en CP:
 
-·         6,869 M€ en AE et 11,585 M€ en CP sur les opérations immobilières ; ·         13,147 M€ en AE et 5,919 M€ en CP.
+- 6,869 M€ en AE et 11,585 M€ en CP sur les opérations immobilières ;
+- 13,147 M€ en AE et 5,919 M€ en CP.
 
 ##### II- Equilibre financier
 
@@ -10291,7 +10304,9 @@ Le contexte démographique pour les cinq prochaines années montre une volumétr
 
 - Enveloppe de fonctionnement : 370,020 M€ (+4,27 M€ par rapport à 2015) Les crédits ouverts en fonctionnement et investissement non programmé s’élèvent à :
 
-·          261,87 M€ en agrégat 1 (-0,95 M€, -1,4%) ; ·          82,82 M€ en agrégat 2(+4,70 M€, +8 %) ; ·          25,32 M€ en agrégat 3(+0,53 M€, -6,8%).
+- 261,87 M€ en agrégat 1 (-0,95 M€, -1,4%) ;
+- 82,82 M€ en agrégat 2(+4,70 M€, +8 %) ;
+- 25,32 M€ en agrégat 3(+0,53 M€, -6,8%).
 
 <!-- p. 301 -->
 <!-- entete-page: PLF 2017 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 301 -->
@@ -10322,14 +10337,21 @@ La dotation correspondant à la répartition du dispositif post-doctoral minist�
 
 Les ressources propres représentent 258,07 M€. Le montant des ressources propres atteint une proportion de 29,8% de l'ensemble des ressources. Par rapport au budget 2015, les prévisions de ressources propres diminuent nettement. La prévision de recettes est en forte diminution en raison de l'application des nouvelles règles de comptabilisation prévue par le GBCP. L'inscription ne correspond plus aux prévisions d'émissions de titres de recettes à l'échéance mais aux prévisions d'encaissement des moyens versés par les financeurs. On note également une diminution des encaissements sur prestations de service puisque les prestations internes ne donnent pas lieu à un encaissement. Les ressources propres sont issues :
 
-·         des contrats et soutiens finalisés à la recherche (catégorie « R2 »), pour 236,16 M€ (-36,63 M€) ; ·         des produits de l’activité de recherche et prestations de services (catégorie « R3 »), pour 14,01 M€ (-5,22 M€) ;
+- des contrats et soutiens finalisés à la recherche (catégorie « R2 »), pour 236,16 M€ (-36,63 M€) ;
+- des produits de l’activité de recherche et prestations de services (catégorie « R3 »), pour 14,01 M€ (-5,22 M€) ;
 
 <!-- p. 302 -->
 <!-- entete-page: 302 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2017 -->
 
-·         des autres subventions et produits (catégorie « R4 »), pour 7,30 M€ (-1,78 M€). Elles recouvrent principalement :
+- des autres subventions et produits (catégorie « R4 »), pour 7,30 M€ (-1,78 M€). Elles recouvrent principalement :
 
-·          les appels à projets de l’ANR, pour 39,86 M€ (- 4,64 M€) ; ·          l’Union européenne, en lien avec l’importante participation des laboratoires de l’INSERM  aux  appels d’offre du programme « Horizon 2020 » et « ERC », pour 45,80 M€ (-21,00 M€) ; ·          les soutiens issus des associations et fondations, dont l’origine se concentre sur les partenaires historiques (FRM, LNCC, AFM, ARC, la Fondation de France, Fondation Ela), pour 34,80 M€ (-3,65 M€) ; ·          les collectivités territoriales et les établissements publics locaux, pour 35,570 M€ (-15,90 M€) ; ·          les établissements publics et agences de financement, hors ANR, pour 23,84 M€ (+0,64 M€) ; ·          le programme « Investissements d’avenir », PIA, pour 34,80 M€ (+0,53 M€) ; ·          les partenaires industriels, pour 24,09 M€ (+6,60 M€).
+- les appels à projets de l’ANR, pour 39,86 M€ (- 4,64 M€) ;
+- l’Union européenne, en lien avec l’importante participation des laboratoires de l’INSERM aux appels d’offre du programme « Horizon 2020 » et « ERC », pour 45,80 M€ (-21,00 M€) ;
+- les soutiens issus des associations et fondations, dont l’origine se concentre sur les partenaires historiques (FRM, LNCC, AFM, ARC, la Fondation de France, Fondation Ela), pour 34,80 M€ (-3,65 M€) ;
+- les collectivités territoriales et les établissements publics locaux, pour 35,570 M€ (-15,90 M€) ;
+- les établissements publics et agences de financement, hors ANR, pour 23,84 M€ (+0,64 M€) ;
+- le programme « Investissements d’avenir », PIA, pour 34,80 M€ (+0,53 M€) ;
+- les partenaires industriels, pour 24,09 M€ (+6,60 M€).
 
 ********
 
@@ -11915,7 +11937,8 @@ Le Centre national d’études spatiales (CNES) est un établissement public à 
 
 - des objectifs opérationnels :
 
-· réussir l’étape décisionnelle de fin 2016 afin d’atteindre l’objectif du premier lancement d’Ariane 6 en 2020 et concourir au développement de Vega C ; · scientifiquement : réussir les projets Microscope et Taranis ; conduire ou poursuivre le développement des contributions françaises aux missions communes avec des partenaires étrangers tels que la Chine pour Space Variable Object Monitor (SVOM) ou l’ESA pour Juice et Plato ; poursuivre les développements des nouvelles filières avancées en observation de la Terre (optique active) et en télécoms (satellite électrique, charge utile THD numérique). Concernant la sécurité et la défense, le CNES poursuivra son rapprochement avec la direction générale de l’armement dans les domaines de l’observation de la terre, l’écoute électromagnétique, les télécommunications par satellites, la navigation, l’alerte avancée, la R&T (recherche et technologie) ainsi que les démonstrateurs et développera, dans un cadre européen, des projets destinés à la sécurité et le plein usage de la dualité des technologies. Les programmes d’avenir sont : Composante Spatiale Optique (CSO) Musis, Capacité de renseignement électronique spatial (CERES), Comsat NG ou encore Telemak. Dans les deux domaines que constituent l’accès à l’espace et son utilisation, le CNES se positionne dorénavant au sein d’une stratégie globale impliquant l’Union européenne et l’ESA.
+- réussir l’étape décisionnelle de fin 2016 afin d’atteindre l’objectif du premier lancement d’Ariane 6 en 2020 et concourir au développement de Vega C ;
+- scientifiquement : réussir les projets Microscope et Taranis ; conduire ou poursuivre le développement des contributions françaises aux missions communes avec des partenaires étrangers tels que la Chine pour Space Variable Object Monitor (SVOM) ou l’ESA pour Juice et Plato ; poursuivre les développements des nouvelles filières avancées en observation de la Terre (optique active) et en télécoms (satellite électrique, charge utile THD numérique). Concernant la sécurité et la défense, le CNES poursuivra son rapprochement avec la direction générale de l’armement dans les domaines de l’observation de la terre, l’écoute électromagnétique, les télécommunications par satellites, la navigation, l’alerte avancée, la R&T (recherche et technologie) ainsi que les démonstrateurs et développera, dans un cadre européen, des projets destinés à la sécurité et le plein usage de la dualité des technologies. Les programmes d’avenir sont : Composante Spatiale Optique (CSO) Musis, Capacité de renseignement électronique spatial (CERES), Comsat NG ou encore Telemak. Dans les deux domaines que constituent l’accès à l’espace et son utilisation, le CNES se positionne dorénavant au sein d’une stratégie globale impliquant l’Union européenne et l’ESA.
 
 <!-- p. 344 -->
 <!-- entete-page: 344 Recherche spatiale Programme n° 193 OPÉRATEURS PLF 2017 -->

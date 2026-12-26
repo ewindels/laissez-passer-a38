@@ -163,9 +163,9 @@ Aux termes de l’article 312 TFUE : « les catégories de dépenses, d'un nombr
 
 -rubrique 1 : Croissance intelligente et inclusive :
 
-▪ sous-rubrique 1a : Compétitivité pour la croissance et l’emploi ;
+- sous-rubrique 1a : Compétitivité pour la croissance et l’emploi ;
 
-▪ sous-rubrique 1b : Cohésion économique, sociale et territoriale ;
+- sous-rubrique 1b : Cohésion économique, sociale et territoriale ;
 
 -rubrique 2 : Croissance durable : ressources naturelles ;
 
@@ -3462,11 +3462,11 @@ Plus précisément, le taux de retour du volet Transport du MIE diminue de 20,6 
 
 Il convient toutefois de souligner que la sous-rubrique est sensible à certains biais méthodologiques inhérents à la comptabilisation des retours :
 
-▪ les dépenses - et donc les retours associés - de la plupart des programmes inclus dans cette sous-rubrique ont une dimension pluriannuelle forte : un même engagement peut donner lieu à plusieurs paiements, répartis sur plusieurs années. Le taux de retour, apprécié annuellement, est ainsi susceptible de varier de façon importante du seul fait des dynamiques individuelles de projets ayant déjà donné lieu à des engagements les années précédentes ;
+- les dépenses - et donc les retours associés - de la plupart des programmes inclus dans cette sous-rubrique ont une dimension pluriannuelle forte : un même engagement peut donner lieu à plusieurs paiements, répartis sur plusieurs années. Le taux de retour, apprécié annuellement, est ainsi susceptible de varier de façon importante du seul fait des dynamiques individuelles de projets ayant déjà donné lieu à des engagements les années précédentes ;
 
-▪ certains projets financés au titre d’Horizon 2020 ou d’Euratom ont pour objectif de redistribuer les financements versés par la Commission à des bénéficiaires finaux dans toute l’Europe, toutefois le retour est comptabilisé comme bénéficiant uniquement au pays de résidence de l’entité gestionnaire du projet.
+- certains projets financés au titre d’Horizon 2020 ou d’Euratom ont pour objectif de redistribuer les financements versés par la Commission à des bénéficiaires finaux dans toute l’Europe, toutefois le retour est comptabilisé comme bénéficiant uniquement au pays de résidence de l’entité gestionnaire du projet.
 
-▪ les trois programmes relatifs aux grands projets d’infrastructures sont également particulièrement sujets à ce biais de comptabilisation des retours auprès du pays de résidence de l’entité gestionnaire du programme. Ainsi, la France accueille le siège de l’Agence spatiale européenne, qui met en œuvre une part importante des programmes Galileo et Copernicus, ce qui se traduit par des taux de retour très importants pour ces programmes, qui toutefois ne bénéficient in fine pas seulement à la France.
+- les trois programmes relatifs aux grands projets d’infrastructures sont également particulièrement sujets à ce biais de comptabilisation des retours auprès du pays de résidence de l’entité gestionnaire du programme. Ainsi, la France accueille le siège de l’Agence spatiale européenne, qui met en œuvre une part importante des programmes Galileo et Copernicus, ce qui se traduit par des taux de retour très importants pour ces programmes, qui toutefois ne bénéficient in fine pas seulement à la France.
 
 <!-- p. 95 -->
 <!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 95 -->

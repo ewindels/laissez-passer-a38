@@ -724,9 +724,7 @@ UNE EXÉCUTION 2025 MARQUÉE PAR UNE DIMINUTION DES CRÉDITS PROGRAMMÉS SUR LA 
 
 - Le programme 190, surtout composé de subventions aux opérateurs, est presque intégralement exécuté en AE et l’est entièrement en CP. L’exécution est en fort repli par rapport à 2024, du fait d’une baisse de la dotation attribuée au CEA (hors fonds dédiés), de la sortie de l’IRSN du programme et d’un ralentissement des décaissements au titre du plan de recherche aéronautique ;
 
-- Seul le programme 192 affiche en première analyse une consommation plus faible en CP
-
-(93,6 %), qui s’explique surtout par l’exécution inférieure à la prévision des CP du plan Nano 2022 issus de fonds de concours. Le programme exécute 45% de crédits en moins qu’en 2024 du fait de l’absence de budgétisation de la compensation JEI/JEC.
+- Seul le programme 192 affiche en première analyse une consommation plus faible en CP (93,6 %), qui s’explique surtout par l’exécution inférieure à la prévision des CP du plan Nano 2022 issus de fonds de concours. Le programme exécute 45% de crédits en moins qu’en 2024 du fait de l’absence de budgétisation de la compensation JEI/JEC.
 
 ###### Tableau n° 2 : exécution budgétaire en AE/CP (en M€)
 

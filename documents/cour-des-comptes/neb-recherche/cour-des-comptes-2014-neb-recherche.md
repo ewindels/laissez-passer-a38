@@ -559,7 +559,7 @@ Pour les cinq programmes du MENESR, 186,67 M€ de CP sont ainsi « pilotés ».
 
 - Programme 190 : sur le BOP AERO, report de 20,2 M€ de CP préenregistrés mais non comptabilisés en raison d’une insuffisance de crédits. Ce ratio est particulièrement surveillé compte tenu du niveau important des restes à payer et dans le contexte de décroissance des CP.
 
-###### • Programme 142, la levée partielle de la réserve a permis de diminuer de 0,7 M€ la « dette » de l’Etat vis-à-vis des établissements
+- Programme 142, la levée partielle de la réserve a permis de diminuer de 0,7 M€ la « dette » de l’Etat vis-à-vis des établissements
 
 13 La loi TEPA prévoyait que les rémunérations d’heures supplémentaires soient exonérées de l’impôt sur le revenu et ouvrent droit à une réduction des cotisations salariales de sécurité sociale. Chaque année, le MENESR a centralisé les déclarations des établissements sur les heures effectuées relevant de ce dispositif complexe. 41,8 M€ ont ainsi été remboursés entre 2010 et 2014. Cette disposition a été abrogée en août 2012, mais une « dette » du ministère de 31,5 M€ demeure.
 

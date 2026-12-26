@@ -1280,9 +1280,7 @@ Les opérateurs de la mission Justice sont les suivants.
 
 - Pour le programme 310- Conduite et pilotage de la politique de la justice :
 
-- le Groupement d’intérêt public Institut des études et de la recherche sur le droit et la justice
-
-(IERDJ) ;
+- le Groupement d’intérêt public Institut des études et de la recherche sur le droit et la justice (IERDJ) ;
 
 - l’agence publique pour l’immobilier de la justice (APIJ) ;
 

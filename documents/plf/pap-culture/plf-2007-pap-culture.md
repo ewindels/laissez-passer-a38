@@ -6177,12 +6177,12 @@ Trois projets d'applications métier d'un montant total de plus d'1M€ immobili
 | ›› Durée moyenne des stages | 3,5 jours | 3,1 jours |
 <!-- /tableau -->
 
-→ Les formations, du fait de la généralisation des consultations et de la mise en concurrence des organismes de formation externes, présentent un meilleur rapport qualité/prix. → La durée moyenne des stages organisés par les services de formation de la DAG et des DT est de 3,5 jours contre une moyenne de 3,1 jours pour l’ensemble des ministères.
+- Les formations, du fait de la généralisation des consultations et de la mise en concurrence des organismes de formation externes, présentent un meilleur rapport qualité/prix. → La durée moyenne des stages organisés par les services de formation de la DAG et des DT est de 3,5 jours contre une moyenne de 3,1 jours pour l’ensemble des ministères.
 
 <!-- p. 207 -->
 <!-- entete-page: PLF 2007 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 207 -->
 
-→ En revanche, du fait d’un effectif budgétaire relativement faible, les dépenses pédagogiques, rapportées au nombre de stagiaires (8734), donnent un coût individuel par stagiaire plus élevé que le ratio moyen calculé pour tous les ministères.
+- En revanche, du fait d’un effectif budgétaire relativement faible, les dépenses pédagogiques, rapportées au nombre de stagiaires (8734), donnent un coût individuel par stagiaire plus élevé que le ratio moyen calculé pour tous les ministères.
 
 - Crédits du département de l’information et de la communication
 

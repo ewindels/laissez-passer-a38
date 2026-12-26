@@ -89,11 +89,11 @@ Le plan « 1 jeune 1 solution » a été mis en place en juillet 2020, avec l’
 
 Les dispositifs composant le plan « 1 jeune 1 solution » sont pour la plupart une extension de mesures existantes, émanant notamment de la Loi pour la liberté de choisir son avenir professionnel de 2018. Le plan s’articule autour de trois axes principaux :
 
-• Faciliter l’entrée des jeunes sur le marché du travail, en soutenant l’apprentissage et l’emploi des jeunes. Le recours à l’alternance est encouragé par la mise en place de l’aide exceptionnelle à l’apprentissage et aux contrats de professionnalisation. L’embauche des jeunes est également facilitée par une aide à l’embauche des jeunes (AEJ) ouverte jusqu’à mai 2021, et par la création de nouveaux contrats aidés à destination des secteurs marchands et non marchands.
+- Faciliter l’entrée des jeunes sur le marché du travail, en soutenant l’apprentissage et l’emploi des jeunes. Le recours à l’alternance est encouragé par la mise en place de l’aide exceptionnelle à l’apprentissage et aux contrats de professionnalisation. L’embauche des jeunes est également facilitée par une aide à l’embauche des jeunes (AEJ) ouverte jusqu’à mai 2021, et par la création de nouveaux contrats aidés à destination des secteurs marchands et non marchands.
 
-• Accompagner les jeunes éloignés de l’emploi, en étendant les programmes de retour vers l’emploi de Pôle emploi (Accompagnement intensif des jeunes [AIJ]) et des missions locales (Garantie jeunes).
+- Accompagner les jeunes éloignés de l’emploi, en étendant les programmes de retour vers l’emploi de Pôle emploi (Accompagnement intensif des jeunes [AIJ]) et des missions locales (Garantie jeunes).
 
-• Améliorer l’orientation et la formation des jeunes, en permettant à davantage de jeunes de recourir à des formations, en augmentant le nombre de places ouvertes sur différents programmes initialement destinés à des effectifs réduits. Ce volet du dispositif s’articule au sein du Plan d’investissement dans les compétences.
+- Améliorer l’orientation et la formation des jeunes, en permettant à davantage de jeunes de recourir à des formations, en augmentant le nombre de places ouvertes sur différents programmes initialement destinés à des effectifs réduits. Ce volet du dispositif s’articule au sein du Plan d’investissement dans les compétences.
 
 #### La tendance du recours massif à l’alternance se poursuit, dans un contexte favorable à l’emploi des jeunes
 
@@ -522,9 +522,9 @@ Le contrat d’apprentissage repose sur le principe de l’alternance entre form
 
 L’embauche d’un apprenti via un contrat d’apprentissage peut donner lieu au versement d’aides pour les employeurs. Ainsi, du 1er juillet 2020 au 31 décembre 2022, les entreprises éligibles pouvaient bénéficier de deux dispositifs d’aides à l’embauche des apprentis distincts.
 
-• D’une part, l’aide exceptionnelle à l’apprentissage (prévue par la loi du 30 juillet 2020 de finances rectificatives pour 2020 du plan « 1 jeune 1 solution »), fixée à 8 000 euros pour un alternant majeur et 5 000 euros pour un alternant mineur, pour l’ensemble des entreprises de moins de 250 salariés, et pour les entreprises de plus de 250 salariés à condition de respecter des conditions d’insertion1.
+- D’une part, l’aide exceptionnelle à l’apprentissage (prévue par la loi du 30 juillet 2020 de finances rectificatives pour 2020 du plan « 1 jeune 1 solution »), fixée à 8 000 euros pour un alternant majeur et 5 000 euros pour un alternant mineur, pour l’ensemble des entreprises de moins de 250 salariés, et pour les entreprises de plus de 250 salariés à condition de respecter des conditions d’insertion1.
 
-• D’autre part, l’aide unique aux employeurs d’apprentis (AUEA), d’un montant de 2 000 euros la deuxième année d’exécution du contrat, et de 1 200 euros pour les éventuelles années successives, pour les entreprises de moins de 250 salariés, et pour les apprentis préparant un diplôme de niveau inférieur au baccalauréat.
+- D’autre part, l’aide unique aux employeurs d’apprentis (AUEA), d’un montant de 2 000 euros la deuxième année d’exécution du contrat, et de 1 200 euros pour les éventuelles années successives, pour les entreprises de moins de 250 salariés, et pour les apprentis préparant un diplôme de niveau inférieur au baccalauréat.
 
 À partir du 1er janvier 2023, l’aide exceptionnelle est fixée à 6 000 euros, uniquement pour la première année de contrat2 des alternants. Elle concerne toutes les entreprises de moins de 250 salariés, ainsi que les entreprises de plus de 250 salariés qui vérifient des objectifs d’insertion. Elle se substitue à l’aide unique, qui prend fin au 31 décembre 20223.
 
@@ -702,7 +702,7 @@ L’aide unique aux employeurs d’apprentis (AUEA) est un dispositif prévu par
 
 Dans le cadre du plan « 1 jeune 1 solution », la loi du 30 juillet 2020 de finances rectificatives pour 2020 remplace3, pour la première année de contrat, l’AUEA par une aide exceptionnelle à la fois de montant supérieur (5 000 euros pour un apprenti mineur, 8 000 euros pour un majeur4) et aux conditions d’accès élargies aux apprentis de l’enseignement supérieur (jusqu’à un niveau équivalent au master), et aux entreprises de plus de 250 salariés1, à condition qu’elles respectent l’une des deux conditions suivantes :
 
-• 5 % des effectifs embauchés avec un contrat d’insertion (apprentissage, contrat de professionnalisation, conventions industrielles de formation par la recherche - CIFRE, volontariat international en entreprise - VIE) ;
+- 5 % des effectifs embauchés avec un contrat d’insertion (apprentissage, contrat de professionnalisation, conventions industrielles de formation par la recherche - CIFRE, volontariat international en entreprise - VIE) ;
 
 [^1]: 1 IPP (2024), Évaluation du plan « 1 jeune 1 solution », par Chouc P.-H Chouc, Filippucci F., Garrouste M., Messi E., Rain A. et Uhlendorff A., Rapport IPP, n° 51, janvier.
 
@@ -716,7 +716,7 @@ Dans le cadre du plan « 1 jeune 1 solution », la loi du 30 juillet 2020 de fin
 <!-- entete-page: Le plan 1 jeune 1 solution Chapitre 11 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 23 JANVIER 2024 -->
 
-• 3 % des effectifs embauchés en contrat d’insertion, si la progression du taux d’emploi en alternance ou en contrat de professionnalisation est supérieure à 10 %.
+- 3 % des effectifs embauchés en contrat d’insertion, si la progression du taux d’emploi en alternance ou en contrat de professionnalisation est supérieure à 10 %.
 
 Ces deux cibles sont calculées en rapportant le nombre d’apprentis embauchés l’année de signature du contrat d’apprentissage à l’effectif de l’entreprise lors de l’année de référence1.
 
@@ -1143,9 +1143,9 @@ La suite de cette partie apporte de nouveaux éléments, tirés d’un apparieme
 
 Pour estimer l’effet de l’apprentissage sur les trajectoires des élèves, on compare deux groupes préparant le même type de diplôme (CAP, baccalauréat professionnel et BTS) :
 
-• d’une part, les élèves de lycée professionnel ;
+- d’une part, les élèves de lycée professionnel ;
 
-• d’autre part, les élèves de centre de formation d’apprentis (CFA), qui alternent période d’immersion en entreprise et période d’enseignement au sein du CFA (au minimum 25 % du temps passé en entreprise).
+- d’autre part, les élèves de centre de formation d’apprentis (CFA), qui alternent période d’immersion en entreprise et période d’enseignement au sein du CFA (au minimum 25 % du temps passé en entreprise).
 
 Les données sont fournies par la Direction de l’évaluation, de la prospective et de la performance (DEPP) et permettent de suivre et de caractériser les élèves préparant un diplôme en lycée professionnel (données SYSCA) ou dans un CFA (données SIFA). Les données sont disponibles à partir de l’année scolaire 2017-2018, jusqu’à l’année scolaire 2021-2022. Elles présentent l’ensemble des élèves inscrits dans une formation préparant à l’obtention d’un diplôme professionnel de l’enseignement secondaire et renseignent leurs caractéristiques sociodémographiques, leur parcours scolaire avant de préparer le diplôme concerné (le collège dans lequel l’élève a étudié ou une autre formation suivie) et le déroulement de la formation suivie. Il est entre autres possible d’observer la durée effective de la formation, la probabilité d’interrompre la formation, la probabilité d’obtenir le diplôme préparé et de poursuivre des études par la suite.
 
@@ -1678,9 +1678,9 @@ La méthode utilisée ici consiste à « instrumenter » la probabilité d’ent
 
 La stratégie d’identification envisagée exploite donc la diminution de la distance moyenne au CFA le plus proche des établissements scolaires dont sont originaires les élèves, permise par la réforme de 2018 et visible en Graphique 20 (et qui ne concerne pas les lycées professionnels). En pratique :
 
-• en première étape, la probabilité d’être apprenti est estimée à partir de la distance au lieu de formation ou d’inscription en CFA ;
+- en première étape, la probabilité d’être apprenti est estimée à partir de la distance au lieu de formation ou d’inscription en CFA ;
 
-• en deuxième étape, cette probabilité ainsi prédite sert « d’instrument » pour estimer l’effet de l’apprentissage sur le taux d’emploi, en plus d’un ensemble d’autres variables de contrôle.
+- en deuxième étape, cette probabilité ainsi prédite sert « d’instrument » pour estimer l’effet de l’apprentissage sur le taux d’emploi, en plus d’un ensemble d’autres variables de contrôle.
 
 Cette approche par « variable instrumentale » permet d’exploiter le choc exogène d’offre de CFA pour mesurer l’impact causal de l’apprentissage, en s’affranchissant des effets de sélection complexes qui peuvent jouer dans la décision de suivre une formation en apprentissage ou en lycée professionnel.
 

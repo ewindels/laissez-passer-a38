@@ -1330,7 +1330,12 @@ L’exécution budgétaire retraitée des erreurs d’imputation est retracée d
 
 Les dépenses de fonctionnement courant en soutien aux services se sont élevées à 2,4 M€ en AE et 2,2 M€ en CP dont notamment :
 
-– les frais liés aux locaux et gardiennage : 0,76 M€ en AE ; – les frais de déplacement et de réception : 0,43 M€ en AE ; – les frais de formation et d’action sociale : 0,53 M€ en AE ; – les frais d’études, documentation et communication : 0,29 M€ en AE ; – les frais par automobile 0,12 M€ en AE ; – les dépenses diverses de fonctionnement : 0,30 M€  en AE.
+- les frais liés aux locaux et gardiennage : 0,76 M€ en AE ;
+- les frais de déplacement et de réception : 0,43 M€ en AE ;
+- les frais de formation et d’action sociale : 0,53 M€ en AE ;
+- les frais d’études, documentation et communication : 0,29 M€ en AE ;
+- les frais par automobile 0,12 M€ en AE ;
+- les dépenses diverses de fonctionnement : 0,30 M€ en AE.
 
 La sous-consommation s’explique notamment par une mise en réserve de 0,4 M€ et par la faible consommation sur les dépenses d’études et d’enquêtes statistiques reportées sur 2015.
 

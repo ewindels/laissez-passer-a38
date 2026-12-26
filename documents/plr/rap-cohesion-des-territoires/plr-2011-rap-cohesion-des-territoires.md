@@ -5771,9 +5771,7 @@ En 2011, le FIPD a été doté de 50 M€ dont 35 M€ prélevés sur le produit
 
 - des crédits issus du programme 147 à hauteur de 3,5 M€ ;
 
-- des transferts en gestion venant du ministère de l’intérieur (9 M€ en AE et 1 M€ en CP), du ministère de la justice
-
-(1 M€ en AE et en CP), du ministère de l’éducation nationale (1 M€ en AE et en CP) et du ministère des solidarités et de la cohésion sociale (0,5 M€ en AE et en CP) ;
+- des transferts en gestion venant du ministère de l’intérieur (9 M€ en AE et 1 M€ en CP), du ministère de la justice (1 M€ en AE et en CP), du ministère de l’éducation nationale (1 M€ en AE et en CP) et du ministère des solidarités et de la cohésion sociale (0,5 M€ en AE et en CP) ;
 
 - ne ouverture de 8 M€ en crédits de paiement en loi de finances rectificative du 29 juillet 2011.
 
@@ -6180,9 +6178,7 @@ Enfin, l’année 2011 a vu la poursuite de l’expérimentation portant sur la 
 
 5) Le volet culturel  des CUCS totalise 16 M€. Ces crédits ont permis le financement de 3 programmes nationaux :
 
-- le soutien à la production d'œuvres audiovisuelles ou cinématographiques mettant en valeur la diversité pour
-
-(2,1 M€ dans le cadre de la commission "images de la diversité") ;
+- le soutien à la production d'œuvres audiovisuelles ou cinématographiques mettant en valeur la diversité pour (2,1 M€ dans le cadre de la commission "images de la diversité") ;
 
 - l’accès à l’offre et aux équipements culturels (1,7 M€ dont 0,18 M€ pour les portes du temps) ;
 

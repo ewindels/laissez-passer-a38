@@ -341,7 +341,7 @@ Tableau n° 3 : Programmation et exécution du programme 200 (en Md€ et en %, 
 
 Source : documentation budgétaires ; extractions Chorus
 
-###### • Des REIS plus élevés que prévu de +1,4 Md€
+###### Des REIS plus élevés que prévu de +1,4 Md€
 
 Les remboursements d’excédents d’impôt sur les sociétés (REIS) sont supérieurs à la prévision de 1,4 Md€. Depuis 2010, l’écart entre prévision et exécution est en moyenne de 1,6 Md€, cet écart dépassant 2 Md€ certaines années. L’année 2018 n’est donc pas spécifique.
 
@@ -420,7 +420,7 @@ Source : documents budgétaires
 
 Les comportements des entreprises sont par nature difficiles à anticiper. Celui des grandes entreprises est déterminant sur l’IS : les 15 premières entreprises contribuables ont versé en 2018 11 Md€ sur un total d’IS brut de 64 Md€.
 
-###### • Des RCTVA supérieurs à la prévision de +1,1 Md€
+###### Des RCTVA supérieurs à la prévision de +1,1 Md€
 
 Les restitutions de crédits de TVA sont légèrement supérieures à la prévision de 1,1 Md€ (soit 2 %). Cet écart n’est pas inhabituel au vu des données historiques.
 
@@ -469,7 +469,7 @@ Tableau n° 5 : Chronique du taux de croissance des Remboursements de crédits d
 
 Source : documentation budgétaire ; extractions Chorus
 
-###### • Des décharges d’IS exceptionnelles (+ 2,4 Md€)
+###### Des décharges d’IS exceptionnelles (+ 2,4 Md€)
 
 L’action « gestion des impôts » qui retrace notamment les dépenses de contentieux est exécutée à un niveau supérieur à la prévision : elle s’établit à 3,2 Md€ au lieu de 0,8 Md€ prévu en LFI. Cet écart est spécifique à cet exercice et au précédent. En effet, les contentieux à l’IS se sont établis à un niveau élevé en 2017 et 2018 sans être liés à des actions de série.
 
@@ -519,7 +519,7 @@ L’administration a indiqué à la Cour qu’elle entendait procéder à une te
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### • Une exécution plus faible que prévu des dépenses de contentieux concernant les autres impôts directs (-1,8 Md€)
+- Une exécution plus faible que prévu des dépenses de contentieux concernant les autres impôts directs (-1,8 Md€)
 
 L’action relative à la gestion des autres impôts directs est exécutée à hauteur de 4,9 Md€, au lieu de 6,8 Md€ prévus en LFI. S’agissant de la seule taxe sur les dividendes, les remboursements prévus étaient de 4,7 Md€. L’exécution s’est finalement élevée à 3,7 Md€3. Cet écart s’explique par un rythme de décaissement plus faible et un taux de rejet plus élevé que prévus.
 
@@ -692,7 +692,7 @@ Mécanique de l'impôt Politiques publiques Gestion des produits de l'Eta
 
 Source : documentation budgétaire, extraction Chorus ; synthèse Cour des Comptes
 
-• Les R&D liés à la mécanique de l’impôt sont dynamiques et augmentent de 4,6 Md€.
+- Les R&D liés à la mécanique de l’impôt sont dynamiques et augmentent de 4,6 Md€.
 
 Les RCTVA ont été un peu plus élevés qu’en 2017 (+1,6 Md€), ces mouvements pouvant résulter d’évolutions macroéconomiques et de comportements des entreprises. L’administration constate le niveau des demandes de remboursements mais ne les explique pas. Elle concentre en effet son analyse économique sur le niveau net de recettes de TVA.
 
@@ -719,7 +719,7 @@ Tableau n° 9 : Décomposition des remboursements d’excédents d’IS (estimat
 
 Source : documentation budgétaires ; extractions Chorus
 
-• Les R&D liés aux politiques publiques augmentent (+5,7 Md€) sous l’effet du crédit d’impôt pour l’emploi d’un salarié à domicile et du CICE.
+- Les R&D liés aux politiques publiques augmentent (+5,7 Md€) sous l’effet du crédit d’impôt pour l’emploi d’un salarié à domicile et du CICE.
 
 L’augmentation forte des R&D d’IR au titre des politiques publiques est lié à la transformation de la réduction d’impôt pour l’emploi d’un salarié à domicile en crédit d’impôt. Le coût de cette dépense fiscale est évalué par la DGFIP à environ 4,7 Md€ à la date de l’instruction, dont 1,5 Md€ est restitué (au lieu de 2,1 Md€ en 2017 dont 0,3 Md€ était restitué). Le reste de la dépense est pour l’essentiel constitué des restitutions résultant du crédit d’impôt pour la transition énergétique (0,8 Md€), du prélèvement forfaitaire obligatoire (0,5 Md€), du crédit d’impôt pour frais de garde (0,5 Md€) et du CICE qui a également une incidence sur l’IR.
 
@@ -747,7 +747,7 @@ Les R&D d’IS au titre des politiques publiques augmentent fortement de 3,9 Md�
 
 Les R&D liés à la TICPE augmentent aussi nettement, sous l’effet des hausses de tarifs. Cette ligne qui s’élève à 1,6 Md€ en 2018 porte les remboursements de TICPE consommées par les véhicules routiers de 7,5 tonnes et plus (1,1 Md€), aux exploitants agricoles (0,2 Md€), aux exploitants de réseaux de transports publics (0,2 Md€).
 
-###### • Les R&D liés à la gestion des impôts (contentieux) sont stables mais à un niveau élevé
+- Les R&D liés à la gestion des impôts (contentieux) sont stables mais à un niveau élevé
 
 L’action est exécutée à hauteur de 17,9 Md€, niveau élevé (cf. graphique infra n°10). Par rapport à 2017, la composition de la dépense a évolué : les contentieux à l’IR et à l’IS ont augmenté, en particulier pour l’IS.
 

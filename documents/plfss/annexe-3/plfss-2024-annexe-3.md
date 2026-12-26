@@ -1550,7 +1550,7 @@ Les charges financières correspondent aux dépenses engagées par les régimes 
 <!-- tableau id=p040-t470 pages=40 -->
 Les autres charges recouvrent des dépenses de nature diverse, notamment les charges exceptionnelles ou encore d’autres charges techniques.
 
-| Tableau 14 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses | Tableau 14 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses | Tableau 14 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses | Tableau 14 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses | Tableau 14 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses | Tableau 14 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses | Tableau 14 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses |
+| Tableau 14 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses | - Tableau 14<br>- Répartition des charges nettes des régimes de base et du FSV par type de dépenses | - Tableau 14<br>- Répartition des charges nettes des régimes de base et du FSV par type de dépenses | - Tableau 14<br>- Répartition des charges nettes des régimes de base et du FSV par type de dépenses | - Tableau 14<br>- Répartition des charges nettes des régimes de base et du FSV par type de dépenses | - Tableau 14<br>- Répartition des charges nettes des régimes de base et du FSV par type de dépenses | - Tableau 14<br>- Répartition des charges nettes des régimes de base et du FSV par type de dépenses |
 | --- | --- | --- | --- | --- | --- | --- |
 | (M€) |  |  |  |  |  |  |
 |  | 2020 | 2021 | 2022 % | Structure 2022 | 2023 (p) % | 2024 (p) % |
@@ -1582,7 +1582,7 @@ L’évolution des prestations dépend de déterminants différents selon le ris
 <!-- p. 42 -->
 
 <!-- tableau id=p042-t071 pages=42 -->
-| Tableau 15 ● Répartition des prestations légales par branche (Md€) | Tableau 15 ● Répartition des prestations légales par branche (Md€) | Tableau 15 ● Répartition des prestations légales par branche (Md€) | Tableau 15 ● Répartition des prestations légales par branche (Md€) | Tableau 15 ● Répartition des prestations légales par branche (Md€) | Tableau 15 ● Répartition des prestations légales par branche (Md€) |
+| Tableau 15 ● Répartition des prestations légales par branche (Md€) | - Tableau 15<br>- Répartition des prestations légales par branche (Md€) | - Tableau 15<br>- Répartition des prestations légales par branche (Md€) | - Tableau 15<br>- Répartition des prestations légales par branche (Md€) | - Tableau 15<br>- Répartition des prestations légales par branche (Md€) | - Tableau 15<br>- Répartition des prestations légales par branche (Md€) |
 | --- | --- | --- | --- | --- | --- |
 |  | 2020 | 2021 % | 2022 % | 2023 (p) % | 2024 (p) % |
 | Prestations légales nettes versées par les régimes de base | 505 652 | 528 951 4,6 | 551 389 4,2 | 570 789 3,5 | 600 737 5,2 |

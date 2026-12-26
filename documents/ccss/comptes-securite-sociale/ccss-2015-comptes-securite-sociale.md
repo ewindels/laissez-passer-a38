@@ -1441,7 +1441,7 @@ montants en millions d’euros, évolutions en %
 * Ce tableau présente les recettes de l’ensemble des attributaires de la CSG, y compris le FSV, la CNSA et la CADES, les montants de CSG par attributaires sont détaillés dans la fiche 1.4. La CSG prise en charge dans le cadre de la PAJE est consolidée dans ce tableau ** Cette ligne indique les charges (frais d’assiette, de recouvrement et de dégrèvement) sur la CSG prélevée sur les revenus du capital, pour l’ensemble des attributaires Source : DSS/SDEPF/6A
 
 <!-- tableau id=p037-t260 pages=37 -->
-| leau 4 ● Valeurs de points de la CSG › i ié › Actvt Remplacement Capital Patrimoine Placement eux | leau 4 ● Valeurs de points de la CSG › 2013 › 8 630 2 560 1 210 570 640 40 | leau 4 ● Valeurs de points de la CSG › 2014 › 8 770 2 690 1 160 540 620 40 | leau 4 ● Valeurs de points de la CSG › 2015 (p) › 8 970 2 800 880 400 480 20 | leau 4 ● Valeurs de points de la CSG › 2016 (p) 12 › 9 0 2 870 900 410 490 20 | Graphique 3 ● Evolution de la répartition des recettes de CSG selon l’assiette |
+| leau 4 ● Valeurs de points de la CSG › i ié › Actvt Remplacement Capital Patrimoine Placement eux | - leau 4<br>- Valeurs de points de la CSG › 2013 › 8 630 2 560 1 210 570 640 40 | - leau 4<br>- Valeurs de points de la CSG › 2014 › 8 770 2 690 1 160 540 620 40 | - leau 4<br>- Valeurs de points de la CSG › 2015 (p) › 8 970 2 800 880 400 480 20 | - leau 4<br>- Valeurs de points de la CSG › 2016 (p) 12 › 9 0 2 870 900 410 490 20 | - Graphique 3<br>- Evolution de la répartition des recettes de CSG selon l’assiette |
 | --- | --- | --- | --- | --- | --- |
 | CSG totale | 12 440 | 12 660 | 12 670 | 12 910 |  |
 | :DSS/SDEPF/6A |  |  |  |  |  |
@@ -1696,13 +1696,13 @@ Les exonérations de cotisations ciblées font, pour la plupart, l’objet d’u
 
 Les exonérations compensées par des dotations budgétaires de l’Etat ont diminué pour tous les risques, sauf pour la branche vieillesse :
 
-● Pour la branche maladie (1,36 Md€), elles ont représenté 42% des exonérations totales en 2014. Après une diminution de 1,2% en 2014, elles devraient repartir à la hausse en 2015 (+12,2%). La baisse observée en 2014 s’explique par la diminution des allégements en faveur de certaines catégories de salariés et en faveur de certaines zones géographiques ; elle est néanmoins atténuée par la hausse des exonérations portant sur les jeunes entreprises innovantes (31%).
+- Pour la branche maladie (1,36 Md€), elles ont représenté 42% des exonérations totales en 2014. Après une diminution de 1,2% en 2014, elles devraient repartir à la hausse en 2015 (+12,2%). La baisse observée en 2014 s’explique par la diminution des allégements en faveur de certaines catégories de salariés et en faveur de certaines zones géographiques ; elle est néanmoins atténuée par la hausse des exonérations portant sur les jeunes entreprises innovantes (31%).
 
-● Seule la branche vieillesse a vu le montant des cotisations prises en charge par l’Etat croître en 2014 (41% des exonérations compensées).
+- Seule la branche vieillesse a vu le montant des cotisations prises en charge par l’Etat croître en 2014 (41% des exonérations compensées).
 
-● Les cotisations prises en charge par l’Etat pour la branche famille (16,1% des exonérations compensées) ont diminué de 8,3% et s’établissent à 514 M€. Elles devraient diminuer en 2015 et 2016 en raison de la baisse des taux de cotisation famille.
+- Les cotisations prises en charge par l’Etat pour la branche famille (16,1% des exonérations compensées) ont diminué de 8,3% et s’établissent à 514 M€. Elles devraient diminuer en 2015 et 2016 en raison de la baisse des taux de cotisation famille.
 
-● La branche accidents du travail est très peu concernée par les exonérations prises en charge par l’Etat (2,8 M€ soit 0,1% des exonérations compensées). Elles sont en baisse par rapport à 2013 (-0,5%). Elles devraient fortement augmenter en 2015 et 2016 pour s’établir respectivement à 91 M€ et 92 M€ en raison de la prise en charge par l’Etat, à partir de 2015, du montant des exonérations au titre des heures supplémentaires qui étaient compensées par de la TVA nette jusqu’en 2014.
+- La branche accidents du travail est très peu concernée par les exonérations prises en charge par l’Etat (2,8 M€ soit 0,1% des exonérations compensées). Elles sont en baisse par rapport à 2013 (-0,5%). Elles devraient fortement augmenter en 2015 et 2016 pour s’établir respectivement à 91 M€ et 92 M€ en raison de la prise en charge par l’Etat, à partir de 2015, du montant des exonérations au titre des heures supplémentaires qui étaient compensées par de la TVA nette jusqu’en 2014.
 
 #### 1.2 • Les cotisations
 
@@ -4475,7 +4475,7 @@ Note de lecture : La condition d’âge de début d’activité est d’avoir co
 <!-- tableau id=p099-t654 pages=99 -->
 | avant 2012 | depuis juillet 2012 | à compter du 1er avril 2014 |  |
 | --- | --- | --- | --- |
-| 0 trimestre maternité spécifique* | 2 trimestres maternité spécifique | tous les trimestres maternité | 2.6 • Les prestations de retraite |
+| 0 trimestre maternité spécifique* | 2 trimestres maternité spécifique | tous les trimestres maternité | - 2.6<br>- Les prestations de retraite |
 | › 0 trimestre de chômage | 2 trimestres de chômage | 4 trimestres de chômage |  |
 | ›› 0 trimestre invalidité | 0 trimestre invalidité | 2 trimestres invalidité |  |
 | › 4 trimestres de service national | 4 trimestres de service national | 4 trimestres de service national |  |
@@ -4684,41 +4684,29 @@ Après avoir atteint 10,07 Md€ en 2014, en recul significatif par rapport à 2
 
 L’évolution maîtrisée des dépenses de gestion au cours des exercices 2014 et 2015 reflète la mise en œuvre des paramètres de gestion prévus par les COG, en particulier :
 
-• un encadrement des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le
+- un encadrement des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, et à 1,7% en moyenne sur 2015 et 2016 ;
 
-taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, et à 1,7% en moyenne sur 2015 et 2016 ;
+- la réduction progressive des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
 
-• la réduction progressive des effectifs, à un rythme modulé en fonction de la situation de chaque
-
-branche ;
-
-• l’encadrement des autres dépenses de fonctionnement courant, qui doivent diminuer de 15% sur
-
-la période conventionnelle (à l’exception de celles concourant à la réalisation des projets informatiques).
+- l’encadrement des autres dépenses de fonctionnement courant, qui doivent diminuer de 15% sur la période conventionnelle (à l’exception de celles concourant à la réalisation des projets informatiques).
 
 Pour faire face à ces contraintes, le maintien d’un haut niveau de qualité de service et la réponse aux besoins des assurés et des cotisants nécessitent de renforcer l’efficience des organismes. Les conventions négociées entre l’Etat et les caisses nationales mobilisent à cet égard des leviers variés :
 
-• le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion
+- le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF) ;
 
-des rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF) ;
-
-• la rénovation du maillage territorial, dans un contexte de fort développement des échanges
+- la rénovation du maillage territorial, dans un contexte de fort développement des échanges
 
 #### 2.8 • La gestion administrative
 
 dématérialisés, en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
 
-• la capitalisation des gains générés par le resserrement des réseaux de caisses, en particulier dans
+- la capitalisation des gains générés par le resserrement des réseaux de caisses, en particulier dans les URSSAF ;
 
-les URSSAF ;
-
-• l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la
+- l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la
 
 LMDE à la CNAMTS ;
 
-• la modernisation de la relation avec les usagers et des processus de production, reposant sur la
-
-dématérialisation et l’acquisition à la source des informations.
+- la modernisation de la relation avec les usagers et des processus de production, reposant sur la dématérialisation et l’acquisition à la source des informations.
 
 ##### L’investissement, en soutien de ces évolutions, connaît un rebond en 2015, à 531 M€ (+12%)
 
@@ -5752,9 +5740,9 @@ Les prestations en espèces peuvent être allouées en cas d’incapacité tempo
 
 Dans ce dernier cas, la victime a droit :
 
-● à une indemnité forfaitaire en capital, variable selon le taux d’incapacité1, lorsque le taux de cette incapacité permanente est inférieur à 10 %,
+- à une indemnité forfaitaire en capital, variable selon le taux d’incapacité1, lorsque le taux de cette incapacité permanente est inférieur à 10 %,
 
-● à une rente viagère, lorsque ce taux est égal ou supérieur à ce seuil (en cas de décès de l’assuré, les ayants-droit peuvent également percevoir une rente).
+- à une rente viagère, lorsque ce taux est égal ou supérieur à ce seuil (en cas de décès de l’assuré, les ayants-droit peuvent également percevoir une rente).
 
 Les prestations versées par la branche AT-MP assurent une meilleure prise en charge comparativement à celles de la branche maladie.
 
@@ -6660,7 +6648,7 @@ Tableau 1  ● Répartition des bénéficiaires, montant moyen des CMG et reste 
 <!-- tableau id=p135-t535 pages=135 -->
 CMG rém : CMG rémunération – CMG cot : CMG cotisation (*) Reste à charge avant déduction du crédit d’impôt
 
-| ompl Tableau 2 ● Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | ompl Tableau 2 ● Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | ompl Tableau 2 ● Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | ompl Tableau 2 ● Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | ompl Tableau 2 ● Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | ompl Tableau 2 ● Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | ompl Tableau 2 ● Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | ompl Tableau 2 ● Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | ompl Tableau 2 ● Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | ompl Tableau 2 ● Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | ompl Tableau 2 ● Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu |
+| ompl Tableau 2 ● Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | - ompl Tableau 2<br>- Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | - ompl Tableau 2<br>- Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | - ompl Tableau 2<br>- Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | - ompl Tableau 2<br>- Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | - ompl Tableau 2<br>- Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | - ompl Tableau 2<br>- Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | - ompl Tableau 2<br>- Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | - ompl Tableau 2<br>- Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | - ompl Tableau 2<br>- Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu | - ompl Tableau 2<br>- Répartition des bénéficiaires, montant moyen des CMG et reste à charge moyen – par type de CMG et selon le niveau de revenu |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | CMG "emploi direct" |  |  |  |  |  | CMG "structure" |  | CMG Ensemble | du c |
 |  | Assistant(e) maternel(le) |  |  | Garde à domicile |  |  |  |  |  |  |
@@ -7134,7 +7122,7 @@ en milliards d’€
 | ›› Autres charges 0,01 -39,4% 0,00 0,00 -0,3% | 48,8% |
 | Total des recettes 7,71 0,8% 3,14 2,78 -11,6% | 36,0% |
 | › Cotisations sociales 4,34 7,2% 2,10 1,74 -17,1% Cotisations prises en charge 0,08 -27,4% 0,03 0,03 -23,3% par l'Etat C3S 0,00 -100,0% 0,00 0,00 n.s. | 40,2% 29,9% n.s. |
-| › Transferts 3,25 70,3% 0,99 1,00 0,8% Autres produits 0,04 -55,6% 0,01 0,01 -32,0% SOLDE 0,00 -0,62 -1,01 * : Prévisions du rapport de la CCSS de septembre 2015 Source : DSS/SDEPF/6A, ACOSS et RSI Graphique 4 ● RSI : Branche Vieillesse Profil mensuel des soldes depuis janvier 2013 1,0 2013 2014 2015 0,8 0,6 0,4 0,2 0,0 -0,1 -0,2 -0,4 -0,2 -0,6 -0,4 -0,6 -0,6 -0,8 -1,0 -1,0 -1,2 -1,4 janv. févr. mars avr. mai juin juil. août sept. oct. nov. Source : DSS/SDEPF/6A, ACOSS et RSI | 30,8% 21,1% MSA la de et RSI du mensuels comptes Les déc. • 3.8 |
+| › Transferts 3,25 70,3% 0,99 1,00 0,8% Autres produits 0,04 -55,6% 0,01 0,01 -32,0% SOLDE 0,00 -0,62 -1,01 * : Prévisions du rapport de la CCSS de septembre 2015 Source : DSS/SDEPF/6A, ACOSS et RSI Graphique 4 ● RSI : Branche Vieillesse Profil mensuel des soldes depuis janvier 2013 1,0 2013 2014 2015 0,8 0,6 0,4 0,2 0,0 -0,1 -0,2 -0,4 -0,2 -0,6 -0,4 -0,6 -0,6 -0,8 -1,0 -1,0 -1,2 -1,4 janv. févr. mars avr. mai juin juil. août sept. oct. nov. Source : DSS/SDEPF/6A, ACOSS et RSI | - 30,8% 21,1% MSA la de et RSI du mensuels comptes Les déc.<br>- 3.8 |
 <!-- /tableau -->
 
 <!-- tableau id=p141-t333 pages=141 -->
@@ -8338,7 +8326,7 @@ Tableau 2 ● Population couverte par les autres régimes de base en 2014
 | › Banque de France | Personnel titulaire de la Banque de France |  | ● | ● |  |
 | › Fonds commun des accidents du travail (FCAT) | Salariés des professions non agricoles |  | ● |  |  |
 | › Service de l'allocation spéciale aux personnes âgées (SASPA) | Français résidents de 65 ans et plus, non affiliés à un régime de base |  |  | ● |  |
-| Sous total régimes spéciaux et assimilés | 13 régimes | 7 ● / 4 ○ | 7 ● / 1 ○ | 11 |  |
+| Sous total régimes spéciaux et assimilés | 13 régimes | - 7<br>- / 4 ○ | - 7<br>- / 1 ○ | 11 |  |
 | SEITA | Employés de l'industrie des tabacs et allumettes |  |  | ● | égimes de base |
 | Opéra de Paris | Personnel de l'Opéra de Paris |  |  | ● |  |
 | Comédie Française | Personnel de la Comédie Française |  |  | ● |  |
@@ -8353,7 +8341,7 @@ Tableau 2 ● Population couverte par les autres régimes de base en 2014
 | CRCFE (agents des chemins de fer d'éthiopie) |  |  |  | ● |  |
 | CRRFOM (agents des chemins de fer d'outre-mer) |  |  |  | ● |  |
 | Sous total autres régimes spéciaux | 13 régimes | 1 | 4 ○ | 8 | r |
-| Total autres régimes de base** d * Certains régimes vieillesse servent des pensions d'invalidité ou des rentes (des pensions de réforme). Lorsque ce sont les seules prestations incluent dans | 34 régimes | 11 ● / 4 ○ | 10 ● / 5 ○ | 25 | es |
+| Total autres régimes de base** d * Certains régimes vieillesse servent des pensions d'invalidité ou des rentes (des pensions de réforme). Lorsque ce sont les seules prestations incluent dans | 34 régimes | - 11<br>- / 4 ○ | - 10<br>- / 5 ○ | 25 | es |
 <!-- /tableau -->
 
 #### 5.1 • Vue d’ensemble des régimes de base
@@ -9974,7 +9962,11 @@ par l’État
 
 2%
 
-Encadré  2 ● Les déterminants de la progression des cotisations nettes La croissance des cotisations nettes dépend, d’une part, de la progression des cotisations brutes et, d’autre part, de l’évolution des charges nettes liées au recouvrement. En 2013, ces dernières se sont fortement contractées, soutenant ainsi la hausse des cotisations nettes. La progression des cotisations brutes s’explique par des effets conjoncturels (variation de l’assiette de prélèvement, évolution des effectifs) et par les modifications réglementaires suivantes : ● effets des lois de financement de la sécurité sociale, et notamment celle de 2013, qui a apporté plusieurs modifications à l’assiette de revenu à partir de laquelle sont déterminées les cotisations des travailleurs indépendants ; ● effets des lois portant réforme des retraites, qui ont modifié les taux de cotisations en 2012 et 2014 ; ● effets de la loi sur l’artisanat, le commerce et les TPE, qui a modifié les modalités de calcul des cotisations minimales.
+Encadré  2 ● Les déterminants de la progression des cotisations nettes La croissance des cotisations nettes dépend, d’une part, de la progression des cotisations brutes et, d’autre part, de l’évolution des charges nettes liées au recouvrement. En 2013, ces dernières se sont fortement contractées, soutenant ainsi la hausse des cotisations nettes. La progression des cotisations brutes s’explique par des effets conjoncturels (variation de l’assiette de prélèvement, évolution des effectifs) et par les modifications réglementaires suivantes :
+
+- effets des lois de financement de la sécurité sociale, et notamment celle de 2013, qui a apporté plusieurs modifications à l’assiette de revenu à partir de laquelle sont déterminées les cotisations des travailleurs indépendants ;
+- effets des lois portant réforme des retraites, qui ont modifié les taux de cotisations en 2012 et 2014 ;
+- effets de la loi sur l’artisanat, le commerce et les TPE, qui a modifié les modalités de calcul des cotisations minimales.
 
 <!-- tableau id=p207-t662 pages=207 -->
 Impact des mesures en M€
@@ -13024,7 +13016,10 @@ En points
 
 Source : DSS/SDEPF/6A
 
-Encadré 2 ● Présentation et estimation des effets des mesures visant à rééquilibrer  la CNAVPL ● Sur la tranche des revenus inférieurs ou égaux à 85% du plafond annuel de la sécurité sociale (PSS), le taux de cotisation est passé de 8,63% à 9,75% en 2013, puis à 10,10% en 2014. ● A compter de 2015, le plafond de cette première tranche est relevé à 100% du PSS. Alors que jusqu’en 2014 la cotisation maximale permettait d’acquérir 450 points, 525 points sont désormais attribués au nouveau plafond. ● Sur la tranche des revenus supérieurs à ce seuil de 85% du PSS, dans la limite de cinq fois le plafond, le taux de cotisation est passé de 1,60% à 1,81% en 2013, puis à 1,87% en 2014.  En 2015, le plancher de cette tranche passe de 85% du PSS à 0%. La cotisation maximale sur la deuxième tranche permet d’acquérir 100 points.
+Encadré 2 ● Présentation et estimation des effets des mesures visant à rééquilibrer  la CNAVPL ● Sur la tranche des revenus inférieurs ou égaux à 85% du plafond annuel de la sécurité sociale (PSS), le taux de cotisation est passé de 8,63% à 9,75% en 2013, puis à 10,10% en 2014.
+
+- A compter de 2015, le plafond de cette première tranche est relevé à 100% du PSS. Alors que jusqu’en 2014 la cotisation maximale permettait d’acquérir 450 points, 525 points sont désormais attribués au nouveau plafond.
+- Sur la tranche des revenus supérieurs à ce seuil de 85% du PSS, dans la limite de cinq fois le plafond, le taux de cotisation est passé de 1,60% à 1,81% en 2013, puis à 1,87% en 2014. En 2015, le plancher de cette tranche passe de 85% du PSS à 0%. La cotisation maximale sur la deuxième tranche permet d’acquérir 100 points.
 
 #### 6.17 • Caisse nationale d’assurance vieillesse des professions libérales
 
@@ -13399,7 +13394,7 @@ En millions d’euros
 | CHARGES NETTES | 75,5 | -6,4 | 71,5 | -5,3 | 67,1 -6,2 | 63,1 | -5,9 | t |
 | Prestations sociales nettes Prestations légales Salariés Exploitants Rentes Reprise sur provisions pour paiement des rentes (nette) Diverses charges techniques nettes Charges financières Charges de gestion courante Charges exceptionnelles | 72,7 -7,1 72,9 -7,3 57,0 -7,6 15,5 -6,0 0,4 -20,1 -0,2 -43,8 0,7 0,2 0,0 1,6 0,6 0,5 ++ |  | 69,2 -4,8 69,5 -4,6 54,2 -5,0 14,9 -3,7 0,4 11,2 -0,3 35,8 0,7 -8,3 0,0 1,6 1,5 0,0 -- |  | 64,9 -6,3 65,2 -6,2 50,8 -6,2 14,0 -6,2 0,4 -6,2 -0,3 -2,3 0,6 -14,3 0,0 1,6 0,6 0,0 | 60,9 -6,1 61,2 -6,1 47,7 -6,1 13,1 -6,1 0,4 -6,1 -0,3 -6,5 0,5 -5,3 0,0 1,7 0,8 0,0 |  | mun des acciden |
 | PRODUITS NETS | 74,6 | -9,1 | 66,9 | -10,4 | 67,4 0,7 | 63,1 | -6,3 |  |
-| Cotisations, impôts et produits affectés Contribution forfaitaire sur contrats d'assurance Produits techniques Transferts entre organismes Contributions CCMSA - salariés agricoles au FCATA Contributions CCMSA - exploitants agricoles au FCATA Autres produits techniques Produits financiers Produits exceptionnels | 12,2 -8,4 12,2 -8,4 61,8 -9,6 61,8 -9,6 57,2 -10,4 4,6 1,6 0,0 --0,0 ++ 0,7 42,1 |  | 7,9 -34,9 7,9 -34,9 58,9 -4,8 58,9 -4,8 50,6 -11,5 8,3 ++ 0,0 --0,1 ++ 0,0 -- |  | 8,6 8,7 8,6 8,7 58,7 -0,3 58,7 -0,3 51,6 1,9 7,1 -13,9 0,0 ++ 0,1 -42,5 0,0 | 5,3 -38,8 5,3 -38,8 57,8 -1,6 57,8 -1,6 48,4 -6,2 9,4 32,0 0,0 0,0 0,1 4,3 0,0 |  | • Fonds com |
+| Cotisations, impôts et produits affectés Contribution forfaitaire sur contrats d'assurance Produits techniques Transferts entre organismes Contributions CCMSA - salariés agricoles au FCATA Contributions CCMSA - exploitants agricoles au FCATA Autres produits techniques Produits financiers Produits exceptionnels | 12,2 -8,4 12,2 -8,4 61,8 -9,6 61,8 -9,6 57,2 -10,4 4,6 1,6 0,0 --0,0 ++ 0,7 42,1 |  | 7,9 -34,9 7,9 -34,9 58,9 -4,8 58,9 -4,8 50,6 -11,5 8,3 ++ 0,0 --0,1 ++ 0,0 -- |  | 8,6 8,7 8,6 8,7 58,7 -0,3 58,7 -0,3 51,6 1,9 7,1 -13,9 0,0 ++ 0,1 -42,5 0,0 | 5,3 -38,8 5,3 -38,8 57,8 -1,6 57,8 -1,6 48,4 -6,2 9,4 32,0 0,0 0,0 0,1 4,3 0,0 |  | Fonds com |
 | RESULTAT NET | -0,8 |  | -4,6 |  | 0,3 | 0,0 |  | 0 |
 | .2 Source:DSS/SDEPF/6A/Caissedesdépôtsetconsignations |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
@@ -13797,7 +13792,7 @@ en points
 | › Cotisations nettes | 0,9 | 1,3 | 2,4 | 2,0 |  |
 | ›› Cotisations sociales salariés | 1,5 | 1,8 | 2,1 | 2,0 |  |
 | ›› Charges liées au recouvrement | -0,6 | -0,5 | 0,3 | 0,0 |  |
-| › Prises en charge de cotisations au titre du chômage | 0,4 | 0,2 | 0,5 | 0,2 | 7.2 • ARRCO |
+| › Prises en charge de cotisations au titre du chômage | 0,4 | 0,2 | 0,5 | 0,2 | - 7.2<br>- ARRCO |
 | › Transferts reçus de l'AGFF | 1,0 | 0,5 | 0,7 | 0,7 |  |
 | ›› Prise en charge de l'ASF | -1,0 | -1,5 | -0,8 | -0,8 |  |
 | ›› Versement par l'AGFF de ses excédents | 2,0 | 2,0 | 1,6 | 1,6 |  |
@@ -14656,7 +14651,7 @@ montants en millions d’euros, évolutions en %
 | › Cotisations sociales C.S.S.S. Transfert d'équilibrage | 0 - 32 -4,4 0 - | 0 - 30 -5,7 0 - | 0 - 0 --29 - | 0 - 0 - 27 -5,6 | comp |
 | › AUTRES PRODUITS NETS | 0,1 -21,9 | 0,1 -22,9 | 0,1 0,0 | 0,1 0,0 | SI |
 | › RESULTAT NET | 0 | 0 | 0 | 0 | R |
-| • Source : DSS/SDEPF/6A |  |  |  |  |  |
+| Source : DSS/SDEPF/6A |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 312 -->
@@ -14664,7 +14659,11 @@ montants en millions d’euros, évolutions en %
 
 ### 7.7 Caisse CNAVPL complémentaire vieillesse et invalidité - décès
 
-Présentation générale Trois types de régimes viennent compléter la pension de retraite de base servie par les sections professionnelles de la CNAVPL : ● Des régimes d'assurance vieillesse complémentaire obligatoire dans toutes les sections ; ● Des régimes d'assurance invalidité-décès pour toutes les sections à l’exception de la section des notaires (CRN). Ces régimes obligatoires comportent des avantages en faveur des malades, des invalides, des veuves et des orphelins ; ● Des régimes supplémentaires obligatoires, dits ASV (avantages sociaux vieillesse), pour les professionnels de santé conventionnés, applicables aux médecins, aux chirurgiens-dentistes, aux sages-femmes, aux auxiliaires médicaux et aux directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie.
+Présentation générale Trois types de régimes viennent compléter la pension de retraite de base servie par les sections professionnelles de la CNAVPL :
+
+- Des régimes d'assurance vieillesse complémentaire obligatoire dans toutes les sections ;
+- Des régimes d'assurance invalidité-décès pour toutes les sections à l’exception de la section des notaires (CRN). Ces régimes obligatoires comportent des avantages en faveur des malades, des invalides, des veuves et des orphelins ;
+- Des régimes supplémentaires obligatoires, dits ASV (avantages sociaux vieillesse), pour les professionnels de santé conventionnés, applicables aux médecins, aux chirurgiens-dentistes, aux sages-femmes, aux auxiliaires médicaux et aux directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie.
 
 ###### Données générales ● CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
 
@@ -14945,7 +14944,7 @@ En millions d’euros
 | Pertes sur créances irrécouvrables sur prestations et dotations nettes | 0,0 | \++ | 0 | -20 | 0 | -- | 0 | - |  |
 | AUTRES CHARGES | 27 | -22,7 | 32 | 19,1 | 17 | -47,6 | 17 | 2,0 |  |
 | › Charges techniques | 0,4 | 48,6 | 0,2 | -- | 0,2 | 2,0 | 0,2 | 2,0 |  |
-| › Charges financières | 0,4 | -- | 1 | \++ | 0 | -- | 0 | - | 7.7 • Caisse CNAVPL complémentaire vieillesse et invalidité - décès |
+| › Charges financières | 0,4 | -- | 1 | \++ | 0 | -- | 0 | - | - 7.7<br>- Caisse CNAVPL complémentaire vieillesse et invalidité - décès |
 | › Charges exceptionnelles | 11 | -44,2 | 15 | 35,3 | 0 | -- | 0 | - |  |
 | › Charges de gestion courante | 15 | 7,3 | 16 | 7,0 | 17 | 2,0 | 17 | 2,0 |  |
 | PRODUITS NETS | 951 | 5,6 | 1 043 | 9,7 | 1 143 | 9,6 | 1 237 | 8,2 |  |
@@ -15363,7 +15362,7 @@ En plus de l’achat de billets de trésorerie, certains acteurs de la sphère s
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2015 • 331 -->
 
 <!-- tableau id=p331-t054 pages=331 -->
-| Tableau 3 ● Structure de financement depuis le début de l’année › Montants mobilisés en milliards d'euros › Encours maximum Encours minimum | Tableau 3 ● Structure de financement depuis le début de l’année › Depuis le 1er janvier 2015 › BT sphère Dépôts sphère Prêt CDC BT CT CDC ECP BT Marché sociale et sociale publique › 6,0 2,5 17,3 10,6 15,3 2,0 0,0 0,0 7,1 0,2 0,0 0,9 | Tableau 3 ● Structure de financement depuis le début de l’année › Tous financements › 34,2 21,5 |
+| Tableau 3 ● Structure de financement depuis le début de l’année › Montants mobilisés en milliards d'euros › Encours maximum Encours minimum | - Tableau 3<br>- Structure de financement depuis le début de l’année › Depuis le 1er janvier 2015 › BT sphère Dépôts sphère Prêt CDC BT CT CDC ECP BT Marché sociale et sociale publique › 6,0 2,5 17,3 10,6 15,3 2,0 0,0 0,0 7,1 0,2 0,0 0,9 | - Tableau 3<br>- Structure de financement depuis le début de l’année › Tous financements › 34,2 21,5 |
 | --- | --- | --- |
 | Encours moyen | 3,6 0,6 14,8 4,5 3,1 1,4 | 28,0 |
 | Part du financement | 13% 2% 53% 16% 11% 5% | 100% |
@@ -15589,7 +15588,7 @@ Le transfert de l’ONDAM médico-social des régimes maladie et AT-MP à la CNS
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2015 • 337 -->
 
 <!-- tableau id=p337-t054 pages=337 -->
-| Tableau 1 ● Présentation détaillée des consolidations | Tableau 1 ● Présentation détaillée des consolidations | Tableau 1 ● Présentation détaillée des consolidations | Tableau 1 ● Présentation détaillée des consolidations | Tableau 1 ● Présentation détaillée des consolidations | Tableau 1 ● Présentation détaillée des consolidations |
+| Tableau 1 ● Présentation détaillée des consolidations | - Tableau 1<br>- Présentation détaillée des consolidations | - Tableau 1<br>- Présentation détaillée des consolidations | - Tableau 1<br>- Présentation détaillée des consolidations | - Tableau 1<br>- Présentation détaillée des consolidations | - Tableau 1<br>- Présentation détaillée des consolidations |
 | --- | --- | --- | --- | --- | --- |
 |  |  | Position dans les comptes | Consolidation |  | Ligne de de la présentation économique affectée |
 | › |  |  | intra-branche | inter-branche |  |
@@ -15677,7 +15676,7 @@ Encadré ● Les agrégats des régimes de base La construction d’agrégats de
 #### 8.3 • Les consolidations
 
 <!-- tableau id=p339-t639 pages=339 -->
-| Tableau 3 | ● Dépenses, recettes et résultat net des régimes de base en Md€ et en proportion du PIB en valeur | ● Dépenses, recettes et résultat net des régimes de base en Md€ et en proportion du PIB en valeur › 2013 | ● Dépenses, recettes et résultat net des régimes de base en Md€ et en proportion du PIB en valeur › 2014 | ● Dépenses, recettes et résultat net des régimes de base en Md€ et en proportion du PIB en valeur › 2015 (p) | ● Dépenses, recettes et résultat net des régimes de base en Md€ et en proportion du PIB en valeur › 2016 (p) |
+| Tableau 3 | Dépenses, recettes et résultat net des régimes de base en Md€ et en proportion du PIB en valeur | Dépenses, recettes et résultat net des régimes de base en Md€ et en proportion du PIB en valeur › 2013 | Dépenses, recettes et résultat net des régimes de base en Md€ et en proportion du PIB en valeur › 2014 | Dépenses, recettes et résultat net des régimes de base en Md€ et en proportion du PIB en valeur › 2015 (p) | Dépenses, recettes et résultat net des régimes de base en Md€ et en proportion du PIB en valeur › 2016 (p) |
 | --- | --- | --- | --- | --- | --- |
 |  | Dépenses des régimes de base | 463,0 | 472,1 | 475,9 | 486,8 |
 |  | en % du PIB | 22,2% | 22,3% | 22,3% | 22,4% |
@@ -15848,7 +15847,7 @@ Tableau 3 ●Passif (en M€)
 | FSV | 265 | 39 |  |
 | CADES | 43 | 0 |  |
 | PASSIF FINANCIER | 179 895 | 173 409 |  |
-| Dettes représentées par un titre (obligations, billets de trésorerie, ECP) ACOSS (échéance < 1 an) CADES (échéance < 1 an) CADES (échéance > 1an) Dettes à l'égard d'établissements de crédit ACOSS (prêts CDC) Régime général (ordres de paiement en attente au 31/12) Autres régimes CADES Dépôts reçus ACOSS Dettes nettes au titre des instruments financiers ACOSS Autres Régime général Autres régimes CADES | 162 464 24 221 27 465 110 778 12 360 6 000 4 565 792 1 003 1 919 1 919 169 169 2 983 0 79 2 905 | 159 776 20 502 29 842 109 432 11 243 3 000 4 603 2 637 1 003 2 188 2 188 0 0 202 6 79 117 | 8.4 • La situation patrimoniale des organismes de sécurité sociale |
+| Dettes représentées par un titre (obligations, billets de trésorerie, ECP) ACOSS (échéance < 1 an) CADES (échéance < 1 an) CADES (échéance > 1an) Dettes à l'égard d'établissements de crédit ACOSS (prêts CDC) Régime général (ordres de paiement en attente au 31/12) Autres régimes CADES Dépôts reçus ACOSS Dettes nettes au titre des instruments financiers ACOSS Autres Régime général Autres régimes CADES | 162 464 24 221 27 465 110 778 12 360 6 000 4 565 792 1 003 1 919 1 919 169 169 2 983 0 79 2 905 | 159 776 20 502 29 842 109 432 11 243 3 000 4 603 2 637 1 003 2 188 2 188 0 0 202 6 79 117 | - 8.4<br>- La situation patrimoniale des organismes de sécurité sociale |
 | › PASSIF CIRCULANT | 51 026 | 43 775 |  |
 | › Dettes à l'égard des bénéficiaires de prestations (yc CAP) | 27 135 | 19 993 |  |
 | › Dettes à l'égard des cotisants (yc CAP) | 1 216 | 1 241 |  |
@@ -16114,7 +16113,11 @@ Source : DSS
 
 Note de lecture : Le montant cumulé de dette reprise a été corrigé en 2014 suite à un changement de méthode comptable qui a abouti à une modification du report à nouveau pour 142 M€ opérée dans le cadre de la clôture des comptes 2014. Ce montant vient détériorer la situation nette de la CADES et en ce sens majorer le montant global de dette reprise par la CADES.
 
-Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été, jusqu’en 2008, la ressource exclusive de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles permettant de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été en outre affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011 s’accompagne également d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger au-delà de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agit de : ● 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ; ● 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ; ● Un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. Au total, les ressources de la caisse se sont élevées à 16 Md€ pour l’année 2014 :
+Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été, jusqu’en 2008, la ressource exclusive de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles permettant de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été en outre affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011 s’accompagne également d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger au-delà de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agit de :
+
+- 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ;
+- 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ;
+- Un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. Au total, les ressources de la caisse se sont élevées à 16 Md€ pour l’année 2014 :
 
 #### 8.6 • Les comptes de la CADES
 

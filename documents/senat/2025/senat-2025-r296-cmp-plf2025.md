@@ -73,7 +73,7 @@ Sénat : Première lecture : 143, 144 et T.A. 39 (2024-2025). Commission mixte p
 
 <!-- p. 3 -->
 
-—  3  —
+- 3 —
 
 SOMMAIRE
 
@@ -89,7 +89,7 @@ ___
 
 <!-- p. 5 -->
 
-—  5  —
+- 5 —
 
 MESDAMES, MESSIEURS,
 
@@ -99,27 +99,27 @@ L’Assemblée nationale et le Sénat ont désigné :
 
 - Membres titulaires :
 
-•  Pour l’Assemblée nationale :
+- Pour l’Assemblée nationale :
 
 MM. Jean-Philippe Tanguy, Matthias Renault, David Amiel, Éric Coquerel, Philippe Brun, Philippe Juvin, Jean-Paul Mattei.
 
-•  Pour le Sénat :
+- Pour le Sénat :
 
 MM. Claude Raynal, Jean-François Husson, Mme Christine Lavarde, MM. Stéphane Sautarel, Thierry Cozic, Vincent Capo-Canellas, Didier Rambaud.
 
 - Membres suppléants :
 
-•  Pour l’Assemblée nationale :
+- Pour l’Assemblée nationale :
 
 Mme Claire Marais-Beuil, MM.  Jean-René Cazeneuve, Aurélien Le Coq, Boris Vallaud, Mme Eva Sas, MM. Charles de Courson, Emmanuel Maurel.
 
-•  Pour le Sénat :
+- Pour le Sénat :
 
 MM. Albéric de Montgolfier, Laurent Somon, Patrick Kanner, Bernard Delcros, Pascal Savoldelli, Emmanuel Capus, Raphaël Daubet.
 
 <!-- p. 6 -->
 
-—  6  —
+- 6 —
 
 La commission mixte paritaire s’est réunie les jeudi 30 et vendredi 31 janvier 2025, au Palais-Bourbon. Elle a désigné :
 
@@ -137,7 +137,7 @@ La commission mixte paritaire s’est réunie les jeudi 30 et vendredi 31 janvie
 
 <!-- p. 7 -->
 
-—  7  —
+- 7 —
 
 # DISCUSSION GÉNÉRALE
 
@@ -155,7 +155,7 @@ A priori, et sauf à ce que les rapporteurs expriment un souhait inverse, la ré
 
 <!-- p. 8 -->
 
-—  8  —
+- 8 —
 
 Compte tenu de l’ampleur de la tâche et du fait que cette réunion ne fait pas l’objet d’une retransmission, qui pourrait légitimement conduire à tourner les interventions vers l’extérieur aussi, nous proposons, Claude Raynal et moi, aux membres de la CMP d’essayer de limiter leur temps de parole, au-delà de la discussion générale, à une minute. Nous souhaitons également, dans la mesure du possible, qu’il n’y ait pas plus d’une intervention par groupe, chacun d’entre eux étant entendu comme une même formation à l’Assemblée nationale et au Sénat, cela hors moment majeur – nous en déciderons à deux – qui nécessiterait un débat plus approfondi.
 
@@ -167,9 +167,7 @@ Nous constatons tous concrètement depuis le début de l’année à quel point 
 
 <!-- p. 9 -->
 
-—  9  —
-
-du gouvernement ou de celui voté par le Sénat – recettes fiscales supplémentaires, plafonds d’emplois de l’État et de ses opérateurs ou coups de rabot bien trop importants sur certaines missions.
+- 9 — du gouvernement ou de celui voté par le Sénat – recettes fiscales supplémentaires, plafonds d’emplois de l’État et de ses opérateurs ou coups de rabot bien trop importants sur certaines missions.
 
 Nous allons entendre les rapporteurs de nos deux assemblées. Je souhaite que cette commission mixte paritaire se déroule dans les meilleures conditions, en particulier le respect des procédures et des convictions de chacun, ce qui implique de prendre le temps de discuter de chaque mesure qui pourrait figurer dans un texte susceptible d’être ensuite adopté par nos deux assemblées – je ne veux pas dire par là prendre trop de temps, comme le président Coquerel l’a expliqué.
 
@@ -187,9 +185,7 @@ Nous ne réglerons pas tous les problèmes par cette CMP, mais il est de notre d
 
 <!-- p. 10 -->
 
-—  10  —
-
-responsabilité de participer au redressement des comptes, en retrouvant notamment une trajectoire budgétaire plus vertueuse qui nous permette de réduire le déficit alors que la dette est devenue abyssale. Nous devons également faire attention à ne pas aggraver la situation politique et les difficultés institutionnelles. Pour cela, nous devons avoir pour ambition de réaliser un effort collectif, ce qui implique de mettre de côté certains de nos différends de manière à faire aboutir cette commission mixte paritaire et, comme le demandent fortement nos concitoyens, à donner rapidement un budget à la France.
+- 10 — responsabilité de participer au redressement des comptes, en retrouvant notamment une trajectoire budgétaire plus vertueuse qui nous permette de réduire le déficit alors que la dette est devenue abyssale. Nous devons également faire attention à ne pas aggraver la situation politique et les difficultés institutionnelles. Pour cela, nous devons avoir pour ambition de réaliser un effort collectif, ce qui implique de mettre de côté certains de nos différends de manière à faire aboutir cette commission mixte paritaire et, comme le demandent fortement nos concitoyens, à donner rapidement un budget à la France.
 
 Quelques mots au sujet du texte adopté par le Sénat. Du fait du rejet de la première partie du PLF par l’Assemblée, le Sénat a été amené à se prononcer sur le texte initial du projet de loi de finances. Je ne reviendrai pas en détail sur nos votes, puisque nous allons en discuter au cours de cette CMP, mais je ferai quelques remarques sur certains points saillants.
 
@@ -207,9 +203,7 @@ Quant aux dépenses, je me réjouis que le Sénat ait fait preuve d’une grande
 
 <!-- p. 11 -->
 
-—  11  —
-
-résultant parfois d’amendements du Gouvernement mais aussi et souvent d’initiatives de notre commission, qu’il s’agisse de la surbudgétisation de l’éducation nationale, des aides à l’apprentissage, recentrées sur les publics qui en ont le plus besoin, du Pass culture, des mesures concernant le service national universel ou de prélèvements sur de la trésorerie qui dort parfois dans les comptes de certains opérateurs, pour plusieurs centaines de millions d’euros. Il est essentiel de mettre fin à la gabegie des années antérieures.
+- 11 — résultant parfois d’amendements du Gouvernement mais aussi et souvent d’initiatives de notre commission, qu’il s’agisse de la surbudgétisation de l’éducation nationale, des aides à l’apprentissage, recentrées sur les publics qui en ont le plus besoin, du Pass culture, des mesures concernant le service national universel ou de prélèvements sur de la trésorerie qui dort parfois dans les comptes de certains opérateurs, pour plusieurs centaines de millions d’euros. Il est essentiel de mettre fin à la gabegie des années antérieures.
 
 Nous avons su, en produisant pour ce PLF une copie que je qualifierai de sérieuse, participer au redressement et préserver l’exercice de missions régaliennes telles que la défense et les forces de sécurité, mais aussi le sport, qui ne doit pas être le grand perdant du PLF après l’année, un peu magique pour le sport français, des Jeux olympiques et paralympiques de Paris ; nous nous sommes aussi efforcés d’aider davantage certains secteurs essentiels, comme l’agriculture et l’outre-mer, en particulier la Nouvelle-Calédonie et Mayotte.
 
@@ -223,9 +217,7 @@ Deuxième élément central, ce budget doit permettre de réduire les déficits.
 
 <!-- p. 12 -->
 
-—  12  —
-
-le même état d’esprit pour faire un certain nombre de propositions communes visant à assurer le rétablissement progressif des comptes publics en étant conscients qu’il existe peu de marges de sécurité. Nous devrons tous l’avoir en tête durant cette commission mixte paritaire qui ne doit pas être inflationniste du point de vue de notre solde public.
+- 12 — le même état d’esprit pour faire un certain nombre de propositions communes visant à assurer le rétablissement progressif des comptes publics en étant conscients qu’il existe peu de marges de sécurité. Nous devrons tous l’avoir en tête durant cette commission mixte paritaire qui ne doit pas être inflationniste du point de vue de notre solde public.
 
 Si l’effort proposé par le Gouvernement dans le projet de finances initial puis par le Sénat est très ambitieux en matière de réduction des dépenses de l’État, il conviendra de ne pas sacrifier les investissements d’avenir pour notre pays. C’est la raison pour laquelle, tout en continuant à respecter les engagements pris dans les domaines régaliens, particulièrement dans le cadre des lois de programmation, nous proposerons pour différentes missions des ajustements tenant en compte des alertes lancées lors des débats parlementaires, sur tous les bancs, en matière d’éducation, d’écologie, d’enseignement supérieur et de recherche ou encore de sport.
 
@@ -239,7 +231,7 @@ Si le texte initial du Gouvernement était mauvais, le budget l’est encore plu
 
 <!-- p. 13 -->
 
-—  13  —
+- 13 —
 
 Solidarité, insertion et égalité des chances ou Santé – sont sabrées par rapport à la loi de finances initiale (LFI) pour 2024, ce qui aura un impact sur la vie des Français.
 
@@ -257,7 +249,7 @@ La commission mixte paritaire a ensuite procédé à l’examen de l’ensemble 
 
 <!-- p. 15 -->
 
-—  15  —
+- 15 —
 
 # EXAMEN DES ARTICLES
 

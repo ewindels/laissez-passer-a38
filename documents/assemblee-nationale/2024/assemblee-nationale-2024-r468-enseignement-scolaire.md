@@ -41,8 +41,6 @@ BUDGÉTAIRE SUR LE PROJET DE loi de finances pour 2025 (n° 324),
 
 # Rapporteur général Député
 
-# ——
-
 # ANNEXE N° 24
 
 # ENSEIGNEMENT SCOLAIRE
@@ -114,7 +112,7 @@ C’est pourquoi il s’est abstenu sur le vote des crédits de la mission Ensei
 
 En 2025, les crédits de la mission Enseignement scolaire s’élèveraient à 88,83 milliards d’euros en autorisations d’engagement et à 88,82 milliards d’euros en crédits de paiement. Les autorisations d’engagement et les crédits de paiement augmenteraient de 2 % par rapport à la loi de finances initiale pour 2024. Les dépenses de personnel représenteraient 83,3 milliards d’euros en autorisations d’engagement et en crédits de paiement, soit 94 % de la mission Enseignement scolaire.
 
-## • Évolution des crédits de la mission Enseignement scolaire
+## Évolution des crédits de la mission Enseignement scolaire
 
 ÉVOLUTION DES CRÉDITS DE LA MISSION ENSEIGNEMENT SCOLAIRE
 
@@ -151,7 +149,7 @@ Les crédits de personnel, figurant au titre 2, représenteraient 83,3 milliards
 <!-- p. 8 -->
 <!-- entete-page: — 8 — -->
 
-## • Évolution des emplois de la mission Enseignement scolaire
+## Évolution des emplois de la mission Enseignement scolaire
 
 Le Gouvernement a annoncé que le présent projet conduirait, à la rentrée 2025, à la suppression de 4 000 emplois d’enseignants et à la création de 2 000 postes d’accompagnants d’élèves en situation de handicap (AESH). Ces mesures se traduiraient dans l’évolution des plafonds d’emplois des différents programmes.
 
@@ -161,7 +159,7 @@ En revanche, le plafond d’emplois du programme 230 (qui porte les AESH) serait
 
 Pour le programme 143 Enseignement technique agricole, le plafond d’emplois augmenterait de 282 ETPT (1,8 %). Cette augmentation serait due au passage sur le titre 2 des AED dont le contrat a été transformé en CDI et au basculement sur le titre 2 des AESH.
 
-## • Opérateurs de l’État rattachés à la mission
+## Opérateurs de l’État rattachés à la mission
 
 Il existe cinq opérateurs relevant de la mission Enseignement scolaire. Ils sont tous rattachés au programme 214 Soutien de la politique de l’éducation nationale. Il s’agit :
 
@@ -173,7 +171,7 @@ Il existe cinq opérateurs relevant de la mission Enseignement scolaire. Ils son
 
 - du Centre d’études et de recherches sur les qualifications (CERQ), destinataire de 7,24 millions d’euros en autorisations d’engagement et en crédits de paiement du programme ;
 
-## – de France Éducation international (FEi), auquel le programme apporterait
+- de France Éducation international (FEi), auquel le programme apporterait
 
 ### 4,34 millions d’euros en autorisations d’engagement et en crédits de paiement.
 
@@ -244,11 +242,11 @@ Les crédits de personnel, au titre 2, représenteraient 94 % des crédits de pa
 
 - le « glissement vieillesse technicité » (2), qui représenterait 382 millions d’euros (hors CAS Pensions) ;
 
-# – les mesures catégorielles, qui représenteraient 96 millions d’euros (hors CAS pensions). (Il s’agit notamment du Pacte enseignant, qui représentait 65,7 millions d’euros en 2025) ;
+- les mesures catégorielles, qui représenteraient 96 millions d’euros (hors CAS pensions). (Il s’agit notamment du Pacte enseignant, qui représentait 65,7 millions d’euros en 2025) ;
 
-# – le passage sur le titre 2 de tous les accompagnants des élèves en situation de handicap (AESH) antérieurement rémunérés hors titre 2, qui représenterait 336,5 millions d’euros ;
+- le passage sur le titre 2 de tous les accompagnants des élèves en situation de handicap (AESH) antérieurement rémunérés hors titre 2, qui représenterait 336,5 millions d’euros ;
 
-# – le passage analogue sur le titre 2 des assistants d’éducation (AED) qui signent un contrat à durée indéterminée avec le rectorat, ce qui représenterait 80,2 millions d’euros (3).
+- le passage analogue sur le titre 2 des assistants d’éducation (AED) qui signent un contrat à durée indéterminée avec le rectorat, ce qui représenterait 80,2 millions d’euros (3).
 
 En revanche, le schéma d’emplois est négatif. En effet, si le Gouvernement propose de créer 2 000 postes d’AESH (accompagnants d’élèves en situation de handicap), ce qui est une excellente mesure, à la rentrée 2025, il prévoit aussi de supprimer 4 000 postes d’enseignants. Le schéma d’emplois évoluerait de la manière suivante :
 
@@ -708,15 +706,15 @@ programme. Les crédits de personnel du titre 2 représenteraient pas moins de 7
 
 L’action 7 Établissements d’appui de la politique éducative serait dotée en 2025 de 151,44 millions d’euros en autorisations d’engagement et en crédits de paiement et représenterait 5 % des crédits du programme. Elle comprendrait 150,09 millions d’euros de subventions pour charges de service public versées aux établissements publics administratif nationaux qui participent à la mise en œuvre de la politique éducative, ce qui recouvre :
 
-# – 85,04 millions d’euros pour le Réseau Canopé (1) ;
+- 85,04 millions d’euros pour le Réseau Canopé (1) ;
 
-# – 31,79 millions d’euros pour le Centre national d’enseignement à distance ;
+- 31,79 millions d’euros pour le Centre national d’enseignement à distance ;
 
-# – 22,67 millions d’euros pour l’Office national d’information sur les enseignements et les professions ;
+- 22,67 millions d’euros pour l’Office national d’information sur les enseignements et les professions ;
 
-# – 7,24 millions d’euros pour le Centre d’études et de recherches sur les qualifications (2) ;
+- 7,24 millions d’euros pour le Centre d’études et de recherches sur les qualifications (2) ;
 
-# – 3,34 millions d’euros pour l’établissement public du Palais de la Porte Dorée (qui est placé sous la tutelle principale du ministère chargé de la culture).
+- 3,34 millions d’euros pour l’établissement public du Palais de la Porte Dorée (qui est placé sous la tutelle principale du ministère chargé de la culture).
 
 L’action 8 Logistique, système d’information, immobilier serait dotée en 2025 de 847,03 millions d’euros en autorisations d’engagement et de 828,68 millions d’euros en crédits de paiement. Elle représenterait près de 28 % des crédits du programme. Cette action finance la rémunération des personnels de l’administration centrale et des services déconcentrés chargés de la logistique, des systèmes d’information et de l’immobilier. Elle finance aussi les frais de fonctionnement courant des services centraux et déconcentrés, les loyers des services centraux et déconcentrés, les frais d’investissement immobilier et les dépenses informatiques.
 
@@ -748,9 +746,9 @@ Le Parisien, 28 octobre 2024, https://www.leparisien.fr/economie/achats-publics-
 
 En 2025, les dépenses de personnel, au titre 2, représenteraient 1,18 milliard d’euros en autorisations d’engagement comme en crédits de paiement, soit près de 68 % des crédits du programme. Le plafond d’emplois du programme 143 passerait de 15 605 ETPT en 2024 à 15 887 ETPT en 2025 (1). Il augmenterait de près de 2 % (282 ETPT). Cette évolution s’explique par une mesure de périmètre analogue à celle affectant le programme 230 Vie de l’élève de l’Éducation nationale, qui conduit à intégrer dans le titre 2 :
 
-# – la rémunération des AESH auparavant rémunérés hors titre 2 ;
+- la rémunération des AESH auparavant rémunérés hors titre 2 ;
 
-# – la rémunération des AED dont le contrat a été transformé en CDI.
+- la rémunération des AED dont le contrat a été transformé en CDI.
 
 Le nombre d’enseignants resterait inchangé, ce qui est bien le moins car le nombre d’élèves dans l’enseignement technique agricole augmente. L’enseignement agricole technique a formé près de 200 000 apprenants, de la quatrième au BTS agricole, durant l’année scolaire 2023-2024 (environ 154 000 élèves et étudiants au titre de la formation initiale scolaire et près de 45 000 apprentis). Ces effectifs sont en progression par rapport à l’année précédente de 0,9 % et on constate une hausse cumulée des effectifs de près de 5 % sur cinq ans (2).
 
@@ -782,7 +780,7 @@ L’action 2 Mise en œuvre des enseignements dans les établissements privés s
 
 # Par ailleurs, cette action comprendrait 374,01 millions d’euros de dépenses d’intervention, qui recouvrent notamment :
 
-# – 146,30 millions d’euros de subvention de fonctionnement pour les établissements privés du temps plein ;
+- 146,30 millions d’euros de subvention de fonctionnement pour les établissements privés du temps plein ;
 
 - 223,35 millions d’euros de subvention aux établissements dits « du rythme approprié », c’est-à-dire les maisons familiales rurales (qui proposent un rythme alternant sous statut scolaire) et les établissements rattachés à l’Union nationale rurale d’éducation et de promotion, à dominante médico-sociale. Ces subventions sont destinées à la rémunération des personnels des établissements (enseignants et non enseignants) et leur fonctionnement.
 
@@ -1858,86 +1856,86 @@ La commission adopte l’amendement.
 
 # Association des parents d’élèves de l’enseignement libre
 
-# – Mme Hélène Laubignat, présidente
+# Mme Hélène Laubignat, présidente
 
-# – M. Christophe Abraham, secrétaire général
+# M. Christophe Abraham, secrétaire général
 
 # Institut des hautes études de l’éducation et de la formation
 
-# – M. Charles Torossian, directeur
+# M. Charles Torossian, directeur
 
-# – M. Nicolas Genre, secrétaire général
+# M. Nicolas Genre, secrétaire général
 
 # Mairie de Méru (Oise)
 
-# – Mme Nathalie Ravier, maire de Méru
+# Mme Nathalie Ravier, maire de Méru
 
-# – M. Philippe Kiessamesso, maire adjoint en charge des affaires scolaires
+- M. Philippe Kiessamesso, maire adjoint en charge des affaires scolaires
 
-# – Mme Catherine Lebrun, cheffe de cabinet de la maire
+# Mme Catherine Lebrun, cheffe de cabinet de la maire
 
 # Ministère de l’Agriculture, de la Souveraineté alimentaire et de la Forêt – Direction générale de l’enseignement et de la recherche du ministère de l’Agriculture
 
-# – M. Benoît Bonaimé, directeur général
+# M. Benoît Bonaimé, directeur général
 
-# – M. Luc Maurer, directeur général adjoint, chef de service de l’enseignement technique
+- M. Luc Maurer, directeur général adjoint, chef de service de l’enseignement technique
 
-# – M. Denis Debat, adjoint à la cheffe du département des affaires transversales
+- M. Denis Debat, adjoint à la cheffe du département des affaires transversales
 
 # Ministère de l’Éducation nationale – Direction générale de l’enseignement scolaire
 
-# – Mme Caroline Pascal, directrice générale
+# Mme Caroline Pascal, directrice générale
 
-# – M. Christophe Géhin, chef du service du budget et des politiques éducatives territoriales
+- M. Christophe Géhin, chef du service du budget et des politiques éducatives territoriales
 
 <!-- p. 76 -->
 <!-- entete-page: — 76 — -->
 
 # Ministère de l’Éducation nationale – Secrétariat général et direction des affaires financières
 
-# – M. Thierry Le Goff, secrétaire général
+# M. Thierry Le Goff, secrétaire général
 
-# – Mme Marie-Hélène Perrin, cheffe de service de l’action administrative et des moyens
+- Mme Marie-Hélène Perrin, cheffe de service de l’action administrative et des moyens
 
-# – M. Thomas Lepage, sous-directeur du pilotage et du dialogue de gestion
+- M. Thomas Lepage, sous-directeur du pilotage et du dialogue de gestion
 
-# – Mme Marine Camiade, directrice des affaires financières
+# Mme Marine Camiade, directrice des affaires financières
 
-# – M. Lionel Leycuras, sous-directeur de l’enseignement privé
+# M. Lionel Leycuras, sous-directeur de l’enseignement privé
 
 # Ministère de l’Éducation nationale – Direction de l’évaluation, de la prospective et de la performance
 
-# – Mme Magda Tomasini, directrice
+# Mme Magda Tomasini, directrice
 
-# – M. Thierry Rocher,
+- M. Thierry Rocher,
 
 # Réseau des Instituts nationaux supérieurs du professorat et de l’éducation
 
-# – Mme Anne-Lise Rotureau, déléguée générale et conseillère du président
+- Mme Anne-Lise Rotureau, déléguée générale et conseillère du président
 
-# – Mme Nathalie Catellani, vice-présidente en charge de la formation
+- Mme Nathalie Catellani, vice-présidente en charge de la formation
 
 # Secrétariat général de l’enseignement catholique
 
-# – M. Philippe Delorme, directeur
+# M. Philippe Delorme, directeur
 
-# – M. Stéphane Gouraud, adjoint au directeur, sous-directeur des évaluations et de la performance scolaire
+- M. Stéphane Gouraud, adjoint au directeur, sous-directeur des évaluations et de la performance scolaire
 
 # SNALC
 
-# – M. Jean-Rémi Girard, président national
+# M. Jean-Rémi Girard, président national
 
 # Snec-CFTC
 
-# – Mme Véronique Cotrelle, présidente
+# Mme Véronique Cotrelle, présidente
 
-# – Mme Laurène Joannic, membre du bureau national
+# Mme Laurène Joannic, membre du bureau national
 
 # Union nationale des associations autonomes de parents d’élèves (UNAAPE)
 
-# – Mme Lydie Benay, membre du conseil d’administration
+# Mme Lydie Benay, membre du conseil d’administration
 
-# – Mme Sylvie Cormouls-Houlès.
+- Mme Sylvie Cormouls-Houlès.
 
 # *
 

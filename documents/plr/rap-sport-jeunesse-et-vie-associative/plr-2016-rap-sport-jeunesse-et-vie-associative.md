@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1382,9 +1388,7 @@ Le montant contractuel initial de 2,80 M€ pour les CPER 2007-2014 concerne deu
 
 Saumur. Cette subvention a été intégralement versée à l’établissement dès 2010 ;
 
-- 2,20 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre
-
-(Guadeloupe). Les opérations de restructuration du CREPS avaient été reportées de 2012 à 2013 dans l'attente de la signature de la convention prévoyant le versement de la contribution de la région Guadeloupe (par voie de fonds de concours). Cette signature est intervenue le 21 février 2013, ce qui a permis le rattachement du fonds de concours au programme 219 pour un montant de 2,75 M€ (en AE) courant 2013. Le retard pris sur ce programme d'opération explique que l‘engagement de l’État (consommation des AE) ne se soit réalisé intégralement qu’à fin 2015. En application de la loi NOTRe, le CPER continuera à s’exécuter selon les dispositions contractuelles pour les opérations engagées avant 2016. S’agissant des CP, le rattachement du fonds de concours a été effectif à hauteur de 2,20 M€ courant 2014, le rattachement du solde (0,55 M€) étant prévu courant 2017. Les hébergements ont été ouverts pour la Coupe Davis 2016 et, pour ce qui concerne le bâtiment de restauration, la réception des travaux et l’ouverture sont prévues mi-février 2017. Quant aux travaux de la salle d'escrime, dont le permis de construire devrait enfin pouvoir être obtenu avant l’été 2017, ils devraient démarrer en fin d’année 2017 pour s’achever en 2018, ce qui induit un nouveau retard sur la consommation des CP pour l’ensemble des opérations.
+- 2,20 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre (Guadeloupe). Les opérations de restructuration du CREPS avaient été reportées de 2012 à 2013 dans l'attente de la signature de la convention prévoyant le versement de la contribution de la région Guadeloupe (par voie de fonds de concours). Cette signature est intervenue le 21 février 2013, ce qui a permis le rattachement du fonds de concours au programme 219 pour un montant de 2,75 M€ (en AE) courant 2013. Le retard pris sur ce programme d'opération explique que l‘engagement de l’État (consommation des AE) ne se soit réalisé intégralement qu’à fin 2015. En application de la loi NOTRe, le CPER continuera à s’exécuter selon les dispositions contractuelles pour les opérations engagées avant 2016. S’agissant des CP, le rattachement du fonds de concours a été effectif à hauteur de 2,20 M€ courant 2014, le rattachement du solde (0,55 M€) étant prévu courant 2017. Les hébergements ont été ouverts pour la Coupe Davis 2016 et, pour ce qui concerne le bâtiment de restauration, la réception des travaux et l’ouverture sont prévues mi-février 2017. Quant aux travaux de la salle d'escrime, dont le permis de construire devrait enfin pouvoir être obtenu avant l’été 2017, ils devraient démarrer en fin d’année 2017 pour s’achever en 2018, ce qui induit un nouveau retard sur la consommation des CP pour l’ensemble des opérations.
 
 S’agissant du CNDS, la délibération n° 2014-19 du 19 novembre 2014 du conseil d’administration de l’établissement avait donné un avis favorable sur les dispositions prévues dans le CPER 2015-2020 des Pays de la Loire visant à, contribuer à hauteur de 5,50 M€ afin que le CREPS puisse disposer d’un complexe sportif pour mener ses différentes missions. Le paiement, qui devait intervenir initialement en 2016 avec une convention d’attribution de subvention prévoyant l’échéancier de versement, est reporté aux années ultérieures.
 
@@ -3053,15 +3057,15 @@ Source des données : FONJEP et DJEPVA (recueil des informations permettant de r
 
 Mode de calcul : Sous indicateur 2.1.1 :
 
-·        numérateur : nombre d’associations employant au plus deux salariés parmi celles qui bénéficient d’au moins une unité de subvention « jeunesse et éducation populaire » (JEP) versée par l’intermédiaire du FONJEP au titre d’actions figurant dans les priorités fixées par la directive nationale d’orientation (DNO) ;
+- numérateur : nombre d’associations employant au plus deux salariés parmi celles qui bénéficient d’au moins une unité de subvention « jeunesse et éducation populaire » (JEP) versée par l’intermédiaire du FONJEP au titre d’actions figurant dans les priorités fixées par la directive nationale d’orientation (DNO) ;
 
-·        dénominateur : nombre total des associations bénéficiant d’unités de subvention attribuées par l’intermédiaire du FONJEP.
+- dénominateur : nombre total des associations bénéficiant d’unités de subvention attribuées par l’intermédiaire du FONJEP.
 
 Sous indicateur 2.1.2
 
-·        numérateur : nombre d’associations employant au plus deux salariés parmi celles qui bénéficient d’au moins une subvention au titre du fonds pour le développement de la vie associative (FDVA) ;
+- numérateur : nombre d’associations employant au plus deux salariés parmi celles qui bénéficient d’au moins une subvention au titre du fonds pour le développement de la vie associative (FDVA) ;
 
-·        dénominateur : nombre total d’associations ayant bénéficié d’une subvention au titre du FDVA.
+- dénominateur : nombre total d’associations ayant bénéficié d’une subvention au titre du FDVA.
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->

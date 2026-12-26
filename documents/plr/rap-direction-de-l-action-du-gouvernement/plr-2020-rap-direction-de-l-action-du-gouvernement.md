@@ -2353,15 +2353,11 @@ CP consommés en 2020
 
 sur engagements antérieurs à 2020
 
-–
-
 101 924 405 =
 
 (P3 = P2 – P4)
 
 CP consommés en 2020 sur engagements 2020
-
-–
 
 (P4) 302 722 716 =
 
@@ -6025,13 +6021,9 @@ CP consommés en 2020
 
 sur engagements antérieurs à 2020
 
-–
-
 (P3 = P2 – P4)
 
 CP consommés en 2020 sur engagements 2020
-
-–
 
 (P4) 48 560 938 =
 

@@ -900,7 +900,9 @@ Le programme 117 comprend trois actions : l’action « Dette négociable », l�
 
 Pour assurer la bonne information du Parlement, un suivi extracomptable permet de désagréger les versements entre les deux actions et de retracer ainsi la consommation des crédits :
 
-– l’action « Dette négociable » retrace le cumul des dépenses de la seule dette financière négociable nettes des recettes correspondantes ; – l’action « Dette non négociable » retrace le cumul des dépenses de la dette financière non négociable ; – l’action « Trésorerie de l’État » retrace le cumul des dépenses de la seule trésorerie nettes des recettes correspondantes. Ce suivi extracomptable aboutit aux résultats suivants pour les exercices 2009 et 2010.
+- l’action « Dette négociable » retrace le cumul des dépenses de la seule dette financière négociable nettes des recettes correspondantes ;
+- l’action « Dette non négociable » retrace le cumul des dépenses de la dette financière non négociable ;
+- l’action « Trésorerie de l’État » retrace le cumul des dépenses de la seule trésorerie nettes des recettes correspondantes. Ce suivi extracomptable aboutit aux résultats suivants pour les exercices 2009 et 2010.
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2010 -->

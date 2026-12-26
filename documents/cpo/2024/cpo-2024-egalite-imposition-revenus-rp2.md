@@ -4485,9 +4485,7 @@ A cet égard, il apparaît que l’imposition des sociétés constitue en tout �
 
 #### Administrations
 
-- Direction Générale du Trésor
-
-o M. Stéphane Sorbe, chef du service des Politiques Publiques ;
+- Direction Générale du Trésor o M. Stéphane Sorbe, chef du service des Politiques Publiques ;
 
 o M. Clovis Kerdrain, sous-directeur des Finances Publiques ;
 

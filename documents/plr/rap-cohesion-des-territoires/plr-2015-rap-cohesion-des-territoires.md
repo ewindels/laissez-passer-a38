@@ -2389,7 +2389,10 @@ Source des données : Centre d’études et de recherches économiques sur l’�
 
 Même si les variations de consommation énergétique sont nécessairement liées à la conjoncture économique, les résultats observés pour les années 2013, 2014 et 2015 suivent une trajectoire encourageante, à la fois pour atteindre la cible 2017 de consommation énergétique globale des logements et pour atteindre la cible 2017 de consommation d’énergie pour le chauffage. Plusieurs évolutions réglementaires et incitatives peuvent expliquer cette baisse :
 
-– l’entrée en vigueur de la RT 2012, quel que soit le type de bâtiment neuf, au 1 er janvier 2013 ; – la mise en place du plan de rénovation énergétique de l’habitat (PREH) pour inciter à la rénovation énergétique des logements en mars 2013 ainsi que l’ensemble des nouvelles mesures sur le bâtiment dans le cadre de la loi pour la transition énergétique relative à la croissance verte ; – la mise en place de dispositifs incitatifs encourageant les ménages à enclencher des travaux de rénovation énergétique qui visent à accélérer et amplifier les travaux de rénovation énergétique des bâtiments afin de réduire la consommation et les factures énergétiques des ménages ; – des campagnes de communication et de sensibilisation des ménages aux économies d’énergie menées courant 2013, 2014 et 2015.
+- l’entrée en vigueur de la RT 2012, quel que soit le type de bâtiment neuf, au 1 er janvier 2013 ;
+- la mise en place du plan de rénovation énergétique de l’habitat (PREH) pour inciter à la rénovation énergétique des logements en mars 2013 ainsi que l’ensemble des nouvelles mesures sur le bâtiment dans le cadre de la loi pour la transition énergétique relative à la croissance verte ;
+- la mise en place de dispositifs incitatifs encourageant les ménages à enclencher des travaux de rénovation énergétique qui visent à accélérer et amplifier les travaux de rénovation énergétique des bâtiments afin de réduire la consommation et les factures énergétiques des ménages ;
+- des campagnes de communication et de sensibilisation des ménages aux économies d’énergie menées courant 2013, 2014 et 2015.
 
 ### OBJECTIF N° 6
 
@@ -2926,7 +2929,8 @@ Plusieurs mouvements réglementaires et une loi de finances rectificative ont mo
 
 Le programme 135 a bénéficié d’un montant de reports de 191 569 893 € en AE et 190 604 100 € en CP se répartissant comme suit :
 
-– report d’autorisations d’engagement affectées mais non engagées (AEANE) de 421 096 € ; – report de 191 148 797 € en AE et 190 604 100 € en CP au titre des fonds de concours.
+- report d’autorisations d’engagement affectées mais non engagées (AEANE) de 421 096 € ;
+- report de 191 148 797 € en AE et 190 604 100 € en CP au titre des fonds de concours.
 
 #### Décrets d’avance et d’annulation
 
@@ -2934,11 +2938,13 @@ L’exercice 2015 a été marqué par des annulations pour un total de 129 863 2
 
 Le montant des crédits annulés par décret d’avance s’élève à 90 836 390 € en autorisations d’engagement et 86 764 149 € en crédits de paiement, qui résultent des annulations prévues par : Le décret n°2015-402 du 9 avril 2015 pour un montant de 15 M€ (AE=CP) ;
 
-– Le décret n°2015-1347 du 23 octobre 2015 pour un montant de 10 M€ (AE=CP) ; – Le décret n°2015-1545 du 27 novembre 2015 pour un montant de 65 836 390 € en AE et de 61 764 149 € en CP.
+- Le décret n°2015-1347 du 23 octobre 2015 pour un montant de 10 M€ (AE=CP) ;
+- Le décret n°2015-1545 du 27 novembre 2015 pour un montant de 65 836 390 € en AE et de 61 764 149 € en CP.
 
 Le montant des crédits annulés par décrets d’annulation s’élève à 39 026 829 € (AE=CP), qui se décomposent comme suit :
 
-– Le décret n°2015-639 du 9 juin 2015 pour un montant d’annulation de 39 M€ (AE=CP) ; – Le décret n°2015-195 du 26 février 2016 pour un montant de 26 829 € (AE=CP).
+- Le décret n°2015-639 du 9 juin 2015 pour un montant d’annulation de 39 M€ (AE=CP) ;
+- Le décret n°2015-195 du 26 février 2016 pour un montant de 26 829 € (AE=CP).
 
 #### Ouverture
 
@@ -2946,7 +2952,12 @@ Le montant des crédits annulés par décrets d’annulation s’élève à 39 0
 
 #### Fonds de concours :
 
-– par arrêté du 23 février 2015, ouverture de 256 € en AE=CP ; – par arrêté du 17 septembre 2015, ouverture de 460 000 € en AE=CP ; – par arrêté du 25 septembre 2015, ouverture de 15 000 € en AE=CP ; – par arrêté du 2 octobre 2015, ouverture de 10 000 € en AE=CP ; – par arrêté du 17 novembre 2015, ouverture de 103 058 787 € en AE=CP , issus de versements du fonds de péréquation prévu à l'article L. 452-1-1 du code de la construction et de l'habitation et du fonds national pour le développement d’une offre de logements locatifs très sociaux (FNDOLLTS) ; – par arrêté du 15 décembre 2015, ouverture de 120 000 000 € en AE=CP, issus d’un versement du fonds de péréquation prévu à l'article L. 452-1-1 du code de la construction et de l'habitation ;
+- par arrêté du 23 février 2015, ouverture de 256 € en AE=CP ;
+- par arrêté du 17 septembre 2015, ouverture de 460 000 € en AE=CP ;
+- par arrêté du 25 septembre 2015, ouverture de 15 000 € en AE=CP ;
+- par arrêté du 2 octobre 2015, ouverture de 10 000 € en AE=CP ;
+- par arrêté du 17 novembre 2015, ouverture de 103 058 787 € en AE=CP , issus de versements du fonds de péréquation prévu à l'article L. 452-1-1 du code de la construction et de l'habitation et du fonds national pour le développement d’une offre de logements locatifs très sociaux (FNDOLLTS) ;
+- par arrêté du 15 décembre 2015, ouverture de 120 000 000 € en AE=CP, issus d’un versement du fonds de péréquation prévu à l'article L. 452-1-1 du code de la construction et de l'habitation ;
 
 Il en résulte, pour 2015, une ouverture de crédits par voie de fonds de concours de 223 544 043 € en AE et CP.
 
@@ -2969,7 +2980,8 @@ La majorité des fonds de concours rattachés en 2015 proviennent du fonds de p�
 
 Un montant de 218,3 M€ a ainsi été rattaché par la voie de ce fonds de concours dont :
 
-– 98,3 M€ en AE=CP (dont les AE ont été bloquées en gestion) ; – 120 M€ en AE=CP rattachés en fin de gestion (dont les AE ont également été bloquées).
+- 98,3 M€ en AE=CP (dont les AE ont été bloquées en gestion) ;
+- 120 M€ en AE=CP rattachés en fin de gestion (dont les AE ont également été bloquées).
 
 En outre, 4,7 M€ en AE et CP ont été rattachés au programme par arrêté du 17 novembre 2015 au titre du Fonds national de développement d’une offre de logements locatifs très sociaux prévu par l’article L. 302-9-3 du code de la construction et de l’habitation ainsi que 25 000 € au titre de la participation des partenaires du ministère chargé du logement à la mise en œuvre de la politique du logement.
 
@@ -3042,7 +3054,8 @@ En 2015, 25,19 M€ en AE et 15,36 M€ en CP ont été mobilisés pour financer
 
 en Île-de-France :
 
-– les missions d’ingénierie conduites par les EPA de Plaine de France, Seine Amont et Seine Aval pour 3 M€ en AE et CP, auxquels s’ajoute 0,5 M€ en AE pour l’Atelier international du Grand Paris (AIGP) ; – des projets structurants et d’infrastructures d’accompagnement sur Plaine de France, Seine Amont, Saclay et Val d’Europe pour 10,73 M€ en AE et 2,16 M€ en CP ;
+- les missions d’ingénierie conduites par les EPA de Plaine de France, Seine Amont et Seine Aval pour 3 M€ en AE et CP, auxquels s’ajoute 0,5 M€ en AE pour l’Atelier international du Grand Paris (AIGP) ;
+- des projets structurants et d’infrastructures d’accompagnement sur Plaine de France, Seine Amont, Saclay et Val d’Europe pour 10,73 M€ en AE et 2,16 M€ en CP ;
 
 dans les autres régions : les EPA ont bénéficié de financements en AE=CP à hauteur de 2,23 M€ pour Bordeaux-Euratlantique, 0,09 M€ pour d'Alzette-Belval, 1,45 M€ pour Plaine du Var et 3,07 M€ pour Euromed. 4,1 M€ en AE et 3,36 M€ en CP ont par ailleurs été versés à l’EPA Saint-Étienne.
 
@@ -3397,7 +3410,10 @@ La consommation de la catégorie « transferts aux ménages » doit être minor�
 
 Dans le cadre des redéploiements de crédits du programme d’investissements d’avenir, 171,8 M€ en AE et CP ont été versés au fonds d’aide à la rénovation thermique (FART) géré par l’Agence nationale de l’habitat (ANAH) au titre du programme « Habiter mieux ». Ces redéploiements ont donné lieu à quatre versements :
 
-– 90 000 000 € ayant fait l’objet au préalable d’un rétablissement de crédits sur le programme 135 par décision du Premier ministre du 19 janvier 2015 ; – 28 000 000 € ayant fait l’objet au préalable d’un rétablissement de crédits sur le programme 135 par décision du Premier ministre du 10 juin 2015 ; – 3 772 629 € ayant fait l’objet au préalable d’un rétablissement de crédits sur le programme 135 par décision du Premier ministre du 30 juillet 2015 ; – 50 000 000 € par décision du Premier ministre du 5 novembre 2015 dont 7 M€ ayant fait l’objet d’un rétablissement de crédits sur le programme 135 et 43 M€ ouverts sur le programme 135 par la loi de finances rectificative n°2015-1786 du 29 décembre 2015.
+- 90 000 000 € ayant fait l’objet au préalable d’un rétablissement de crédits sur le programme 135 par décision du Premier ministre du 19 janvier 2015 ;
+- 28 000 000 € ayant fait l’objet au préalable d’un rétablissement de crédits sur le programme 135 par décision du Premier ministre du 10 juin 2015 ;
+- 3 772 629 € ayant fait l’objet au préalable d’un rétablissement de crédits sur le programme 135 par décision du Premier ministre du 30 juillet 2015 ;
+- 50 000 000 € par décision du Premier ministre du 5 novembre 2015 dont 7 M€ ayant fait l’objet d’un rétablissement de crédits sur le programme 135 et 43 M€ ouverts sur le programme 135 par la loi de finances rectificative n°2015-1786 du 29 décembre 2015.
 
 Seuls les crédits versés à l’ANAH suite à l’ouverture de crédits en loi de finances rectificative (43 M€) ont eu pour conséquence une augmentation de la consommation du programme 135, compensée par une annulation de même montant sur la mission « Écologie, développement et mobilité durables ».
 

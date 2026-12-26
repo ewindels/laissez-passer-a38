@@ -992,9 +992,7 @@ Ce dispositif exceptionnel, d’un montant total de 30 M€, devait, selon la r�
 
 - le report sur 2023 des crédits ouverts en fin de gestion 2022 ;
 
-- la mobilisation des importants reliquats du plan d’accompagnement Réseau Imprimerie
-
-(PRIM) financé dans le cadre du plan de relance ;
+- la mobilisation des importants reliquats du plan d’accompagnement Réseau Imprimerie (PRIM) financé dans le cadre du plan de relance ;
 
 - l’ouverture de crédits nouveaux en gestion 2023.
 
@@ -1596,9 +1594,7 @@ En octobre 2021, le Président de la République a annoncé un nouveau Plan inte
 
 La réalisation de cette ambition se décline selon trois volets :
 
-- une stratégie d’accélération pour l’innovation dans les industries culturelles et créatives
-
-(ICC) ;
+- une stratégie d’accélération pour l’innovation dans les industries culturelles et créatives (ICC) ;
 
 - la Grande Fabrique de l’image, dédié aux studios de production et aux formations dans les domaines de l’image et du son ;
 
@@ -1804,11 +1800,7 @@ En 2021, la Cour a publié deux audits flash :
 
 - Les mesures spécifiques de l’État au secteur du cinéma pendant la crise sanitaire.
 
-- Le soutien du ministère de la culture au spectacle vivant pendant la crise sanitaire
-
-https://www.ccomptes.fr/fr/publications/trois-audits-flash-sur-les-mesures-de-soutien-
-
-dans-le-secteur-de-la-culture-pendant-la
+- Le soutien du ministère de la culture au spectacle vivant pendant la crise sanitaire https://www.ccomptes.fr/fr/publications/trois-audits-flash-sur-les-mesures-de-soutien- dans-le-secteur-de-la-culture-pendant-la
 
 Enfin, la Cour a contrôlé les comptes et la gestion du Centre national du Cinéma et de l’image animée (CNC) pour la période 2011-2022. Ce contrôle a donné lieu à la publication en septembre 2023 d’un référé à la Première ministre, ainsi que des observations définitives.
 

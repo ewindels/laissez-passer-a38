@@ -58,7 +58,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -3422,7 +3425,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 Pour 2019, le plafond d’emplois du programme s’élève à 5 496 ETPT, dont 15,9 % de catégorie A+, 37,5 % de catégorie A, 31,2% de catégorie B et 15,4 % de catégorie C. La catégorie C est en diminution entre 2018 et 2019 au profit de la catégorie A. Cette évolution est due à plusieurs facteurs. La création de la Direction interministérielle de la transformation publique (DITP), la montée en puissance de TRACFIN et de l’agence française anticorruption (AFA)pour lesquelles les missions sont principalement exercées par des agents de catégories A. A ce jour, les recrutements par concours d’agents de catégorie C sont très faibles. Enfin, la spécialisation de certaines fonctions qui nécessitent une expertise propre aux cadres B et A. Le solde des corrections techniques de +23 ETPT correspond au changement de décompte en ETPT des médecins de prévention effectué en 2018 (1 dossier = 1 ETPT). Le plafond d’emplois a été construit sur les hypothèses suivantes :
 
-·         la suppression de -74 ETPT correspondant, compte tenu de la quotité de travail des agents et de leur durée de présence sur l’année civile, à -67 suppressions en ETP au titre de 2019 ; ·         l’extension année pleine du schéma d’emplois 2018 (-50 ETP) s’établit en prévision à -25 ETPT ; ·         un solde des transferts de +69 ETPT résultant des mouvements suivants :
+- la suppression de -74 ETPT correspondant, compte tenu de la quotité de travail des agents et de leur durée de présence sur l’année civile, à -67 suppressions en ETP au titre de 2019 ;
+- l’extension année pleine du schéma d’emplois 2018 (-50 ETP) s’établit en prévision à -25 ETPT ;
+- un solde des transferts de +69 ETPT résultant des mouvements suivants :
 
 <!-- tableau id=p093-t498 pages=93 -->
 |  | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
@@ -6625,7 +6630,7 @@ L’action de la DGAFP couvre donc l’ensemble de la politique conduite en mati
 
 Les moyens financiers alloués portent en effet uniquement, dans leur dimension interministérielle, sur les trois actions suivantes, afin de tenir compte des nouvelles missions de la DGAFP :
 
-· formation des fonctionnaires · action sociale · appui RH. S’agissant de la formation des fonctionnaires, les crédits portés par le programme correspondent essentiellement aux subventions pour charge de service public versées aux opérateurs en charge de la formation initiale des futurs cadres supérieurs de l’État - l’École nationale d’administration (ENA) ainsi que celle des futurs attachés d’administration formés dans les instituts régionaux d’administration (IRA). Une part des crédits est, par ailleurs, consacrée à la formation continue des agents afin de favoriser, notamment par l’échelon interministériel déconcentré, le développement des politiques de professionnalisation selon une logique de « métiers ». Cette politique est complétée par de nouveaux instruments de coordination de l’utilisation des crédits ministériels en matière de formation continue transverse.
+- formation des fonctionnaires · action sociale · appui RH. S’agissant de la formation des fonctionnaires, les crédits portés par le programme correspondent essentiellement aux subventions pour charge de service public versées aux opérateurs en charge de la formation initiale des futurs cadres supérieurs de l’État - l’École nationale d’administration (ENA) ainsi que celle des futurs attachés d’administration formés dans les instituts régionaux d’administration (IRA). Une part des crédits est, par ailleurs, consacrée à la formation continue des agents afin de favoriser, notamment par l’échelon interministériel déconcentré, le développement des politiques de professionnalisation selon une logique de « métiers ». Cette politique est complétée par de nouveaux instruments de coordination de l’utilisation des crédits ministériels en matière de formation continue transverse.
 
 S’agissant des crédits couvrant les dépenses de l’action sociale interministérielle, ils représentent une part importante des dépenses portées par le programme et s’articulent autour de dispositifs permettant de financer : · des prestations individuelles, définies dans le cadre du comité interministériel de l’action sociale (chèques vacances, chèque emploi service universel – CESU garde d’enfants). Elles visent une conciliation facilitée entre la vie professionnelle et la vie personnelle ou un soutien financier à la mobilité via l’aide à l’installation des personnels de l’État (AIP) ; · des prestations collectives (réservation de places en crèches, réservation de logement, opérations d’investissement destinées à la mise aux normes des restaurants interministériels administratifs).
 

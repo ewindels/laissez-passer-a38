@@ -1427,9 +1427,7 @@ Après une hausse de 4,5 % en 2012, les encaissements du secteur privé ont augm
 
 - en vertu du décret du 2 juillet 2012 portant sur la retraite anticipée, les taux de cotisations plafonnées d’assurance vieillesse ont augmenté de 0,2 point au 1er novembre 2012, contribuant pour 0,3 point à la hausse des encaissements du secteur privé ;
 
-- l’assiette du forfait social a été élargie aux indemnités de rupture conventionnelle à compter du 1er janvier 2013
-
-(LFSS 2013), expliquant 0,1 point de l’augmentation des encaissements du secteur privé ;
+- l’assiette du forfait social a été élargie aux indemnités de rupture conventionnelle à compter du 1er janvier 2013 (LFSS 2013), expliquant 0,1 point de l’augmentation des encaissements du secteur privé ;
 
 - la hausse du taux de cotisation moyen des accidents du travail de 0,05 point à compter du 1er janvier 2013 (LFSS
 

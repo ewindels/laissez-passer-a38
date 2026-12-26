@@ -610,7 +610,7 @@ La composante TVA de l'indicateur 1.1 a été mise en place au cours de l'année
 
 Les taux calculés correspondent aux parts de crédits de TVA ayant eu un impact budgétaire au cours de l'année :
 
-· en imputation comme moyen de paiement · en restitution au titre des excédents remboursés (figurant au Programme 200) - Restitutions d'acomptes d'IS : montant des versements réalisés par les entreprises au moment de la régularisation en raison du trop faible montant des acomptes versés (solde brut).
+- en imputation comme moyen de paiement · en restitution au titre des excédents remboursés (figurant au Programme 200) - Restitutions d'acomptes d'IS : montant des versements réalisés par les entreprises au moment de la régularisation en raison du trop faible montant des acomptes versés (solde brut).
 
 <!-- tableau id=p027-t607 pages=27 -->
 | Années | En millions d’euros |

@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -556,11 +559,17 @@ Précisions méthodologiques
 
 Nombre d’incidents ou infractions au cadre général d’activité Ce sous-indicateur permet un suivi qualitatif et quantitatif des différents incidents classés selon les trois catégories suivantes :
 
-– non-respect des règles d’habilitation et de délégation ; – dépassement des limites de risques ; – non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
+- non-respect des règles d’habilitation et de délégation ;
+- dépassement des limites de risques ;
+- non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
 
 Notation externe du contrôle interne Cette notation repose sur un regard extérieur et professionnel, celui des auditeurs réalisant chaque année l’audit des opérations de l’agence. Elle vise à vérifier l’adéquation des procédures aux activités de l’agence et aux risques associés en prenant comme référence les dispositions réglementaires en vigueur dans les établissements financiers. Elle porte sur les domaines suivants :
 
-– système de contrôle des opérations et des procédures internes ; – organisation comptable et traitement de l’information ; – système de mesure des risques et des résultats ; – système de surveillance et de maîtrise des risques ; – système de documentation et d’information.
+- système de contrôle des opérations et des procédures internes ;
+- organisation comptable et traitement de l’information ;
+- système de mesure des risques et des résultats ;
+- système de surveillance et de maîtrise des risques ;
+- système de documentation et d’information.
 
 Cette évaluation est retranscrite par une note allant de 1 à 4 :
 
@@ -2014,7 +2023,7 @@ En conséquence, la stratégie du programme Épargne ne se limite pas aux dispos
 
 #### Cette stratégie a pour objectifs principaux de :
 
-### • favoriser l’investissement dans le logement en préservant l’équilibre financier des dispositifs d’épargne réglementée :
+- favoriser l’investissement dans le logement en préservant l’équilibre financier des dispositifs d’épargne réglementée :
 
 - d’une part, en donnant accès aux organismes de logement social à des dispositifs attractifs de financement qui reposent sur l’épargne réglementée centralisée au fonds d’épargne de la Caisse des dépôts et consignations ;
 
@@ -2990,13 +2999,9 @@ Conformément à l’avis d’Eurostat en date du 7 avril 2011, l’impact budg�
 
 - les versements des cinq tranches de la souscription de la France aux parts libérées du capital autorisé du MES (ainsi que les éventuels versements ultérieurs dès lors qu’ils n’auraient pas vocation à couvrir des pertes du MES) sont considérés comme des opérations financières au sens maastrichtien et de la comptabilité nationale. De ce fait, ces versements (i) sont comptabilisés dans la dette brute au sens de Maastricht mais pas dans la dette nette et (ii) sont comptabilisés dans le déficit budgétaire mais pas dans le déficit public au sens de Maastricht ;
 
-- les éventuels versements ultérieurs, s’ils ont vocation à couvrir des pertes du MES, seront considérés
+- les éventuels versements ultérieurs, s’ils ont vocation à couvrir des pertes du MES, seront considérés comme des dépenses des administrations publiques (transferts en capital). De ce fait, ces versements (i) seront comptabilisés dans la dette brute au sens de Maastricht ainsi que dans la dette nette et (ii) seront comptabilisés dans le déficit budgétaire ainsi que dans le déficit public au sens de Maastricht ;
 
-comme des dépenses des administrations publiques (transferts en capital). De ce fait, ces versements (i) seront comptabilisés dans la dette brute au sens de Maastricht ainsi que dans la dette nette et (ii) seront comptabilisés dans le déficit budgétaire ainsi que dans le déficit public au sens de Maastricht ;
-
-- le capital appelable non libéré est traité comme un passif contingent des États et n’a aucun impact sur
-
-les comptes de l’État s’il n’est pas appelé.
+- le capital appelable non libéré est traité comme un passif contingent des États et n’a aucun impact sur les comptes de l’État s’il n’est pas appelé.
 
 Enfin, la dette du MES, compte tenu de son importante capitalisation, n’est pas imputée aux États membres qui en sont actionnaires (seul le capital appelé a un impact sur la dette au sens de Maastricht).
 
@@ -3523,7 +3528,7 @@ Enfin, au titre de ses compétences, et comme l'y autorise l'article 92 de la lo
 
 - d’instruire les dossiers de demande d’aide déposés auprès du représentant de l’État dans le département ou dans la collectivité d’outre-mer au plus tard le 30 avril 2015 ;
 
-### • de procéder au calcul des montants d’aide.
+- de procéder au calcul des montants d’aide.
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 

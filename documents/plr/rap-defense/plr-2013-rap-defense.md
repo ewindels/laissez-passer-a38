@@ -6688,9 +6688,7 @@ Total
 
 * Les effectifs militaires « Terre » regroupent le personnel militaire de l’armée de terre servant au sein du ministère de la défense. OB Activités et entraînement des forces : La surconsommation en AE (+1,3 M€) observée sur cette OB s’explique par :
 
-- l’augmentation des dépenses de communications satellitaires dans le cadre de l’opération Harpie en Guyane
-
-(+0,6 M€) ;
+- l’augmentation des dépenses de communications satellitaires dans le cadre de l’opération Harpie en Guyane (+0,6 M€) ;
 
 - les dépenses d’entraînement des unités du centre d’instruction des réservistes parachutistes non-prévues en construction (+0,6 M€) ;
 
@@ -7921,9 +7919,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 L’année 2013 constitue une année charnière entre la fin du projet de transformation du SSA initié en 2008 et le nouveau projet de service « SSA 2020 » présenté le 25 novembre 2013. Le projet de transformation conduit depuis 2008 a permis de déployer de nouveaux outils ainsi que de mettre en œuvre des réformes conséquentes. Les dernières opérations majeures de restructuration ont conduit :
 
-- à la restructuration du Centre d’épidémiologie et de santé publique des armées (CESPA) concentré sur un seul site
-
-(Marseille) à compter du 1er juillet 2013 ;
+- à la restructuration du Centre d’épidémiologie et de santé publique des armées (CESPA) concentré sur un seul site (Marseille) à compter du 1er juillet 2013 ;
 
 - au lancement de la construction de « l’établissement de constitution et de maintenance des unités médicales opérationnelles » (ECM UMO), sur le camp de Chanteau à Orléans qui s’inscrit dans le processus de rationalisation de la fonction ravitaillement sanitaire du SSA entamée en 2008 ;
 
@@ -8440,9 +8436,7 @@ OB « soutien munitions – activités » En matière d’engagements, l’écar
 
 - financer les besoins liés à l’évolution du système d’information logistique (SIL) afin de répondre à de nouveaux besoins des états-majors d’armées et à la nécessité de mise en conformité de l’application avec les requis comptables de la LOLF (0,3 M€) ;
 
-- assurer le maintien en condition opérationnel des PAP 104 (poissons autopropulsés) de la marine nationale
-
-(0,2 M€).
+- assurer le maintien en condition opérationnel des PAP 104 (poissons autopropulsés) de la marine nationale (0,2 M€).
 
 La hausse de la consommation de crédits de paiement de 2,6 M€ est liée principalement à la résorption d’une partie du reste à payer, mécaniquement généré par la réalisation tardive de procédures d’achat en 2012. OB « déplacements et transports » Ce poste a fait l’objet d’une action de maîtrise et de réduction des dépenses (visioconférences, sensibilisation des personnels), qui ont permis de diminuer celles-ci de 0,1 M€. SOUS-ACTION n° 85 : Service du commissariat aux armées
 
@@ -8487,9 +8481,7 @@ OB « Déplacements et transports » L’écart constaté en engagements (+ 2,3 
 
 - prise en compte par le SCA des frais de déplacement des commissaires (évolution du corps) et des différents corps techniques afin de présenter la politique d’intégration dans le corps unique du commissariat aux armées, action de communication orientée vers les GSBdD et inscrite dans le cadre du plan de transformation (+1,3 M€);
 
-- augmentation du volume des commandes par correspondance des colis d’habillement et d’effets règlementaires
-
-(+0,8 M€). L’écart de la consommation en CP (+2 M€) est une conséquence de l’augmentation du volume en AE.
+- augmentation du volume des commandes par correspondance des colis d’habillement et d’effets règlementaires (+0,8 M€). L’écart de la consommation en CP (+2 M€) est une conséquence de l’augmentation du volume en AE.
 
 ### OPERATION STRATEGIQUE : FONCTIONNEMENT ET ACTIVITÉS SPÉCIFIQUES
 
@@ -10761,9 +10753,7 @@ Montant Le montant total du contrat, c'est-à-dire le cumul des redevances sur v
 
 - des loyers acquittés pour la DGA à Bagneux (16 M€ par an) ;
 
-- des dépenses de personnel hors pensions correspondant aux activités de soutien de l’administration centrale
-
-(34 M€ par an) ;
+- des dépenses de personnel hors pensions correspondant aux activités de soutien de l’administration centrale (34 M€ par an) ;
 
 - des loyers budgétaires des emprises parisiennes du ministère, hors Balard, pouvant être affectés au financement de l’opération (13 M€ par an) ;
 
@@ -12313,9 +12303,7 @@ En revanche, le périmètre n’englobe pas les opérations de réhabilitation d
 
 Les objectifs poursuivis sont les suivants :
 
-- accompagnement de la délégation pour le regroupement des états-majors et services centraux de la défense
-
-(DRESD) ;
+- accompagnement de la délégation pour le regroupement des états-majors et services centraux de la défense (DRESD) ;
 
 - relogement des entités déménagées sur d’autres sites (Arcueil, Balard (parcelle Est), Villacoublay) tout en respectant le calendrier imposé. II - CONTENU PHYSIQUE
 
@@ -12329,9 +12317,7 @@ Les performances attendues permettront l'accueil échelonné du personnel démé
 
 - Arcueil : accueil du Pôle Graphique de Paris, installation de structures modulaires pour 500 personnes, construction d'une crèche pour 60 berceaux notamment. 3.2 - Aspects industriels et commerciaux
 
-- maitre de l'ouvrage : délégation pour le regroupement des états-majors et services centraux de la défense
-
-(DRESD), placée sous l’autorité directe du secrétaire général pour l’administration ;
+- maitre de l'ouvrage : délégation pour le regroupement des états-majors et services centraux de la défense (DRESD), placée sous l’autorité directe du secrétaire général pour l’administration ;
 
 - représentant du pouvoir adjudicateur des marchés : ESID Ile-de-France, SPAC ;
 
@@ -16435,9 +16421,7 @@ Le programme 146 "Equipement des forces" représente 4% du plafond ministériel 
 
 - des transferts internes, à destination ou en provenance d’autres programmes de la mission "Défense" et de la mission "Anciens combattants, mémoire et lien avec la Nation" pour un solde de - 175 ETPT. A ce titre, les principaux transferts concernent :
 
-- le rattachement du service administration et rémunération (SAR) au profit du service parisien de soutien de l'administration centrale
-
-(SPAC) du secrétariat général pour l'administration (programme 212) (-155 ETPT).
+- le rattachement du service administration et rémunération (SAR) au profit du service parisien de soutien de l'administration centrale (SPAC) du secrétariat général pour l'administration (programme 212) (-155 ETPT).
 
 - la reprise par le SPAC de l'activité déplacements des services extérieurs de la DGA (-20 ETPT).
 
@@ -19768,9 +19752,7 @@ TLRA et CASA 235 ;
 
 - assurer les évolutions des avions de transport de la gamme civile dont les appareils gouvernementaux notamment chargés du transport des plus hautes autorités de l’Etat ;
 
-- permettre de mener le combat avec les unités parachutistes à l’aide de l’ensemble de parachutage du combattant
-
-(EPC).
+- permettre de mener le combat avec les unités parachutistes à l’aide de l’ensemble de parachutage du combattant (EPC).
 
 Quatre missions lui sont associées : la participation à la projection des forces par voie aérienne, la participation au soutien logistique et au renforcement des forces pré positionnées, des forces de souveraineté et de maintien de l'ordre outre-mer, la participation à l'assistance immédiate aux opérations humanitaires et le transport médicalisé.
 
@@ -20983,9 +20965,7 @@ Cette sous-action regroupe les opérations permettant de fournir aux forces les 
 
 - l’acquisition de pods de désignation laser DAMOCLES ;
 
-- les études préparatoires aux travaux de rénovation du système de croisière à longue portée d’emploi général
-
-(SCALP EG).
+- les études préparatoires aux travaux de rénovation du système de croisière à longue portée d’emploi général (SCALP EG).
 
 <!-- tableau id=p480-t536 pages=480 -->
 L’opération CAESAR est close depuis 2010. 1.2 - Cible

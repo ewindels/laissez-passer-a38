@@ -2426,16 +2426,16 @@ ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2018-2019
 |  | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2020 | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2021 | Autres impôts › Situation au 31/12/2020* | Autres impôts › Situation au 31/12/2021 | Total › Situation au 31/12/2020 | Total › Situation au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| › • Émissions | 2 910 | 2 910 | 77 | 77 | 2 987 | 2 987 |
-| › • Majorations et frais de poursuites | 233 | 233 | 1 | 1 | 234 | 234 |
+| › Émissions | 2 910 | 2 910 | 77 | 77 | 2 987 | 2 987 |
+| › Majorations et frais de poursuites | 233 | 233 | 1 | 1 | 234 | 234 |
 | Total A | 3 143 | 3 143 | 78 | 78 | 3 221 | 3 221 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › • en % | 27,39 | 24,94 | 1,32 | 0,98 | 26,76 | 24,36 |
-| › • en montant (en millions €) | 861 | 784 | 1 | 1 | 862 | 785 |
+| › en % | 27,39 | 24,94 | 1,32 | 0,98 | 26,76 | 24,36 |
+| › en montant (en millions €) | 861 | 784 | 1 | 1 | 862 | 785 |
 | Total B | 861 | 784 | 1 | 1 | 862 | 785 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › • Paiements effectifs | 897 | 989 | 74 | 56 | 970 | 1 045 |
-| › • Dégrèvements et admissions en non-valeur | 334 | 546 | 2 | 20 | 336 | 566 |
+| › Paiements effectifs | 897 | 989 | 74 | 56 | 970 | 1 045 |
+| › Dégrèvements et admissions en non-valeur | 334 | 546 | 2 | 20 | 336 | 566 |
 | Total C | 1 231 | 1 535 | 76 | 76 | 1 307 | 1 611 |
 | D. Restes à recouvrer (en millions €) | 1 912 | 1 608 | 3 | 2 | 1 914 | 1 610 |
 | E. Taux de recouvrement brut C/A ( %) | 39,17 | 48,83 | 96,68 | 97,58 | 40,57 | 50,01 |
@@ -2485,12 +2485,12 @@ Ces impositions pour lesquelles le recouvrement est légalement suspendu s’él
 | A. Cotes émises : | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 |
 | B. Cotes entièrement soldées | 64,97 | 48,83 | 93,10 | 97,58 | 65,89 | 50,01 |
 | C. Cotes restant à solder | 35,03 | 51,17 | 6,90 | 2,42 | 34,11 | 49,99 |
-| • Réclamations suspensives | 27,70 | 44,31 | 32,93 | 40,46 | 27,73 | 44,31 |
-| • Productions aux redressements et liquidations judiciaires | 5,91 | 4,43 | 0,60 | 0,14 | 5,87 | 4,43 |
-| • Admissions en non-valeur | 2,09 | 3,69 | 0,00 | 0,00 | 2,08 | 3,68 |
-| • Dégrèvements en instance | 0,24 | 0,11 | 0,60 | 0,10 | 0,25 | 0,11 |
-| • Moratoires imposés | 2,34 | 1,41 | 0,60 | 0,06 | 2,33 | 1,41 |
-| • Poursuites et délais en cours | 61,72 | 46,05 | 65,27 | 59,24 | 61,75 | 46,07 |
+| Réclamations suspensives | 27,70 | 44,31 | 32,93 | 40,46 | 27,73 | 44,31 |
+| Productions aux redressements et liquidations judiciaires | 5,91 | 4,43 | 0,60 | 0,14 | 5,87 | 4,43 |
+| Admissions en non-valeur | 2,09 | 3,69 | 0,00 | 0,00 | 2,08 | 3,68 |
+| Dégrèvements en instance | 0,24 | 0,11 | 0,60 | 0,10 | 0,25 | 0,11 |
+| Moratoires imposés | 2,34 | 1,41 | 0,60 | 0,06 | 2,33 | 1,41 |
+| Poursuites et délais en cours | 61,72 | 46,05 | 65,27 | 59,24 | 61,75 | 46,07 |
 <!-- /tableau -->
 
 Globalement, le poids des restes à recouvrer dans les émissions est plus important en montant qu’en nombre, avec 50 % du montant des cotes restant à recouvrer, représentant 34,1 % du nombre des émissions. Pour l’impôt sur le revenu et les prélèvements sociaux, 51,2 % du montant des cotes restent à recouvrer, ce qui représente 35 % du nombre des émissions. Pour les autres impôts, 2,4 % du montant des cotes restent à recouvrer, ce qui représente 6,9 % du nombre des émissions.
@@ -2506,16 +2506,16 @@ Globalement, le poids des restes à recouvrer dans les émissions est plus impor
 |  | Impôt sur le revenu, prélèvements sociaux et impôt sur la fortune immobilière › Situation au 31/12/2020 | Impôt sur le revenu, prélèvements sociaux et impôt sur la fortune immobilière › Situation au 31/12/2021 | Autres impôts › Situation au 31/12/2020 | Autres impôts › Situation au 31/12/2021 | Total › Situation au 31/12/2020 | Total › Situation au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| › • Émissions | 754 | 754 | 4 | 4 | 758 | 758 |
-| › • Majorations et frais de poursuites | 40 | 61 | 0 | 0 | 40 | 62 |
+| › Émissions | 754 | 754 | 4 | 4 | 758 | 758 |
+| › Majorations et frais de poursuites | 40 | 61 | 0 | 0 | 40 | 62 |
 | Total A | 794 | 816 | 4 | 4 | 799 | 820 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › • en % | 15,78 | 29,60 | 4,84 | 10,07 | 15,72 | 29,50 |
-| › • en montant (en millions €) | 125 | 241 | 0 | 0 | 126 | 242 |
+| › en % | 15,78 | 29,60 | 4,84 | 10,07 | 15,72 | 29,50 |
+| › en montant (en millions €) | 125 | 241 | 0 | 0 | 126 | 242 |
 | Total B | 125 | 241 | 0 | 0 | 126 | 242 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › • Paiements effectifs (C1) | 138 | 224 | 2 | 3 | 141 | 227 |
-| › • Dégrèvements et admissions en non-valeur | 18 | 67 | 0 | 1 | 18 | 67 |
+| › Paiements effectifs (C1) | 138 | 224 | 2 | 3 | 141 | 227 |
+| › Dégrèvements et admissions en non-valeur | 18 | 67 | 0 | 1 | 18 | 67 |
 | › dont dégrèvements (C2) | 18 | 51 | 0 | 0 | 18 | 51 |
 | Total C | 157 | 291 | 3 | 3 | 159 | 294 |
 | D. Taux de recouvrement brut C/A ( %) | 19,71 | 35,68 | 57,64 | 77,87 | 19,92 | 35,90 |
@@ -2542,16 +2542,16 @@ En écartant les suspensions légales de paiements des émissions 2020, sur lesq
 |  | Situation au 31/12/2021 › Impôt sur le revenu, prélèvements sociaux et impôt sur la fortune immobilière | Situation au 31/12/2021 › Autres impôts | Total › Montant | Total › En % |
 | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |
-| › • Émissions | 1 098 | 5 | 1 102 |  |
-| › • Majorations et frais de poursuites | 63 | 0 | 63 |  |
+| › Émissions | 1 098 | 5 | 1 102 |  |
+| › Majorations et frais de poursuites | 63 | 0 | 63 |  |
 | Total A | 1 161 | 5 | 1 166 |  |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |
-| › • en % | 16,05 | 0,0 |  | 15,98 |
-| › • en montant (en millions €) | 186 | 0 | 186 |  |
+| › en % | 16,05 | 0,0 |  | 15,98 |
+| › en montant (en millions €) | 186 | 0 | 186 |  |
 | Total B | 186 | 0 | 186 |  |
 | C. Apurement (en millions €) : |  |  |  |  |
-| › • Paiements effectifs (C1) | 238 | 0 | 238 | 91,83 |
-| › • Dégrèvements et admissions en non-valeur | 21 | 0 | 21 | 8,17 |
+| › Paiements effectifs (C1) | 238 | 0 | 238 | 91,83 |
+| › Dégrèvements et admissions en non-valeur | 21 | 0 | 21 | 8,17 |
 | › dont dégrèvements (C2) | 20 | 0 | 20 |  |
 | Total C | 259 | 0 | 259 | 100,00 |
 | D. Taux de recouvrement brut C/A ( %) | 22,30 | 7,83 |  | 22,24 |

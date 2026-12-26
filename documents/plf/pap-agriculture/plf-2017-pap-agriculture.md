@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1742,24 +1746,24 @@ Cette action englobe les trois actions de l’ancien programme 149 « forêt » 
 
 Quatre acteurs majeurs contribuent à la mise en œuvre effective de la politique forestière française : — L’Office national des forêts (ONF), établissement public à caractère industriel et commercial (EPIC)est le gestionnaire des forêts publiques (État et collectivités territoriales) et joue un rôle central en matière d’application de la politique forestière de l’État par le biais d’un régime spécifique – le régime forestier – qui assure à la fois la protection et la valorisation des forêts publiques, selon des principes de gestion durable. Il vise également à assurer, selon les enjeux et les potentialités de chaque forêt, les fonctions économiques, sociales et environnementales de ces espaces. L’ONF est chargé de la gestion foncière, de l’établissement des documents de gestion (plans d’aménagement), de la réalisation des programmes de travaux et de coupes, et de la surveillance. Il assure également, pour le compte de l’État, l’entretien et les travaux en forêt domaniale et certaines missions d’intérêt général (MIG). Il fournit en outre des prestations dans le domaine concurrentiel (travaux pour les collectivités, prestations pour les grands comptes, études écologiques entre autres). L’Office national des forêts fait l’objet d’un financement lui permettant d’assurer ses missions dans un cadre pérenne.
 
-— Les forêts privées représentent la grande majorité des forêts françaises, avec 75 % des surfaces et la valorisation du bois reste la principale source de financement de la gestion durable des forêts pour un propriétaire. Cependant, le morcellement de la propriété lié au nombre important de propriétaires, l’organisation économique peu développée, et la faible rentabilité des forêts sont d’autant de handicaps pour une gestion dynamique de ce patrimoine. La mission du centre national de la propriété forestière (CNPF), établissement public est d’orienter la gestion des forêts privées en France afin d’améliorer et dynamiser la mobilisation du bois dans le respect des conditions de gestion durable. L’établissement fait l’objet d’un financement lui permettant d’assurer ses missions.
+- Les forêts privées représentent la grande majorité des forêts françaises, avec 75 % des surfaces et la valorisation du bois reste la principale source de financement de la gestion durable des forêts pour un propriétaire. Cependant, le morcellement de la propriété lié au nombre important de propriétaires, l’organisation économique peu développée, et la faible rentabilité des forêts sont d’autant de handicaps pour une gestion dynamique de ce patrimoine. La mission du centre national de la propriété forestière (CNPF), établissement public est d’orienter la gestion des forêts privées en France afin d’améliorer et dynamiser la mobilisation du bois dans le respect des conditions de gestion durable. L’établissement fait l’objet d’un financement lui permettant d’assurer ses missions.
 
-— Contribuent également à faire avancer la recherche forestière, l’Institut national de l’information géographique et forestière (IGN) qui fournit des données permettant de mieux connaître le milieu forestier français et l’Institut technologique forêt, cellulose, bois-construction (FCBA) devenu un établissement incontournable en matière de recherche, de développement et d’innovation en appui aux entreprises de la filière forêt bois.
+- Contribuent également à faire avancer la recherche forestière, l’Institut national de l’information géographique et forestière (IGN) qui fournit des données permettant de mieux connaître le milieu forestier français et l’Institut technologique forêt, cellulose, bois-construction (FCBA) devenu un établissement incontournable en matière de recherche, de développement et d’innovation en appui aux entreprises de la filière forêt bois.
 
 Au-delà des soutiens financiers aux activités des établissements cités ci-dessus, des moyens budgétaires sont mis en place :
 
-— une part de ces crédits est affectée au titre du plan de solidarité nationale pour la reconstitution des surfaces forestières sinistrées suite à la tempête Klaus survenue le 24 janvier 2009 dans le Sud-Ouest ;
+- une part de ces crédits est affectée au titre du plan de solidarité nationale pour la reconstitution des surfaces forestières sinistrées suite à la tempête Klaus survenue le 24 janvier 2009 dans le Sud-Ouest ;
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Économie et développement durable des entreprises agricoles, agroalimentaires et forestières Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-— des crédits sont également affectés à la restauration des terrains de montagne. En effet, la forêt a également un rôle de protection des sols et de régulation du régime des eaux dans les zones sensibles à l’érosion, particulièrement en montagne. Certains périmètres particulièrement concernés par ces phénomènes ont fait l’objet, surtout au XIXe siècle, de reboisements et de construction d’ouvrages de fixation des torrents. Ce rôle reste déterminant : les forêts dédiées et les ouvrage sont gérés, entretenus et renouvelés dans le cadre de la restauration de terrains de montagne (RTM). Un travail de protection parallèle et des crédits sont mis en œuvre pour la fixation du cordon dunaire dans la majeure partie du littoral atlantique ;
+- des crédits sont également affectés à la restauration des terrains de montagne. En effet, la forêt a également un rôle de protection des sols et de régulation du régime des eaux dans les zones sensibles à l’érosion, particulièrement en montagne. Certains périmètres particulièrement concernés par ces phénomènes ont fait l’objet, surtout au XIXe siècle, de reboisements et de construction d’ouvrages de fixation des torrents. Ce rôle reste déterminant : les forêts dédiées et les ouvrage sont gérés, entretenus et renouvelés dans le cadre de la restauration de terrains de montagne (RTM). Un travail de protection parallèle et des crédits sont mis en œuvre pour la fixation du cordon dunaire dans la majeure partie du littoral atlantique ;
 
-— si la forêt a un rôle protecteur essentiel, elle est aussi vulnérable aux incendies (particulièrement en zone méditerranéenne et en Aquitaine). Le ministère chargé des forêts conduit et finance la politique de prévention des incendies, qui passe par la diminution de la combustibilité des forêts, leur meilleure valorisation économique, la recherche d’un équilibre entre zones agricoles et forestières, le contrôle de l’urbanisation, la réalisation et l’entretien d’équipements de prévention au sein des massifs forestiers (points d’eau, tours de guet, voies d’accès), la surveillance et l’information du public dans le cadre de la défense contre les incendies (DFCI) ;
+- si la forêt a un rôle protecteur essentiel, elle est aussi vulnérable aux incendies (particulièrement en zone méditerranéenne et en Aquitaine). Le ministère chargé des forêts conduit et finance la politique de prévention des incendies, qui passe par la diminution de la combustibilité des forêts, leur meilleure valorisation économique, la recherche d’un équilibre entre zones agricoles et forestières, le contrôle de l’urbanisation, la réalisation et l’entretien d’équipements de prévention au sein des massifs forestiers (points d’eau, tours de guet, voies d’accès), la surveillance et l’information du public dans le cadre de la défense contre les incendies (DFCI) ;
 
-— la protection de la forêt est indissociable de celle des éléments remarquables de la biodiversité. Des procédures spéciales sont mises en œuvre pour la sauvegarde des milieux naturels remarquables (forêt de protection) ;
+- la protection de la forêt est indissociable de celle des éléments remarquables de la biodiversité. Des procédures spéciales sont mises en œuvre pour la sauvegarde des milieux naturels remarquables (forêt de protection) ;
 
-— enfin, le fonds stratégique de la forêt et du bois créé en 2015 regroupe les ressources financières allouées à la filière bois (investissements forestiers, modernisation des scieries, animation de filières : études et recherche)renforcé par un transfert d’une part de la taxe additionnelle à la TATFNB perçue sur les surfaces forestières au profit du financement des chambres d’agriculture et par le produit de l’indemnité de défrichement (taxe affectée à l’agence de service et de paiement – ASP).
+- enfin, le fonds stratégique de la forêt et du bois créé en 2015 regroupe les ressources financières allouées à la filière bois (investissements forestiers, modernisation des scieries, animation de filières : études et recherche)renforcé par un transfert d’une part de la taxe additionnelle à la TATFNB perçue sur les surfaces forestières au profit du financement des chambres d’agriculture et par le produit de l’indemnité de défrichement (taxe affectée à l’agence de service et de paiement – ASP).
 
 Le fonds stratégique de la forêt et du bois est destiné aux interventions de développement et d’accompagnement de l’investissement dans la filière, prioritairement en forêt.
 
@@ -1848,7 +1852,9 @@ L’ONF est un opérateur de l’État, une description plus détaillée de ses 
 
 Les MIG regroupent les activités confiées à l’Office par voie de conventions spécifiques en conformité avec le code forestier. Elles concernent notamment :
 
-— la défense des forêts contre les incendies en région méditerranéenne (DFCI) ; — la restauration des terrains de montagne (RTM) pour prévenir les risques naturels en montagne ; — les travaux d’investissement nécessaires pour contenir le mouvement des dunes domaniales littorales sur la côte atlantique. Par ailleurs, dans le cadre des MIG, l’ONF assure également l’appui aux directions de l’agriculture, de l’agroalimentaire et de la forêt (DAAF) des départements d’Outre-mer pour la mise en œuvre de la politique forestière de l’État ainsi que – en métropole – la gestion des pépinières administratives, la gestion de l’Arboretum des Barres de Nogent-sur-Vernisson (Arbofolia) et la gestion des vergers à graines de l’État.
+- la défense des forêts contre les incendies en région méditerranéenne (DFCI) ;
+- la restauration des terrains de montagne (RTM) pour prévenir les risques naturels en montagne ;
+- les travaux d’investissement nécessaires pour contenir le mouvement des dunes domaniales littorales sur la côte atlantique. Par ailleurs, dans le cadre des MIG, l’ONF assure également l’appui aux directions de l’agriculture, de l’agroalimentaire et de la forêt (DAAF) des départements d’Outre-mer pour la mise en œuvre de la politique forestière de l’État ainsi que – en métropole – la gestion des pépinières administratives, la gestion de l’Arboretum des Barres de Nogent-sur-Vernisson (Arbofolia) et la gestion des vergers à graines de l’État.
 
 ### Centre national de la propriété forestière (CNPF) : AE = 15 065898 € CP = 15 065898 €
 
@@ -3694,9 +3700,9 @@ Source des données : FranceAgriMer et ministère de l’éducation nationale.
 
 Mode de calcul : l’opération s’étend à l’ensemble des élèves du premier et du second degré, y compris les apprentis, soit 12 747 800 élèves pour l’année scolaire 2013/2014. Un élève est inscrit au dispositif s’il reçoit au moins 6 fruits pendant un trimestre.
 
-— numérateur : nombre inscrits ;
+- numérateur : nombre inscrits ;
 
-— dénominateur : nombre d’élèves ciblés.
+- dénominateur : nombre d’élèves ciblés.
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3743,9 +3749,9 @@ Source des données : applications ministérielles SIGAL et RESYTAL (système d�
 
 Mode de calcul :
 
-— numérateur : nombre de re-contrôle réalisés suite à une inspection avec mise en demeure ;
+- numérateur : nombre de re-contrôle réalisés suite à une inspection avec mise en demeure ;
 
-— dénominateur : nombre d’inspections avec mise en demeure.
+- dénominateur : nombre d’inspections avec mise en demeure.
 
 Taux de suivi renforcé des établissements agréés ayant fait l’objet d’une inspection défavorable :
 
@@ -3753,9 +3759,9 @@ Source des données : application ministérielle RESYTAL (système d’informati
 
 Mode de calcul :
 
-— numérateur : nombre d’interventions en établissements bénéficiant d’un agrément sanitaire avec un rapport d’inspection validé dont la note globale est D pour lesquelles une suite est enregistrée ;
+- numérateur : nombre d’interventions en établissements bénéficiant d’un agrément sanitaire avec un rapport d’inspection validé dont la note globale est D pour lesquelles une suite est enregistrée ;
 
-— dénominateur : nombre d’interventions en établissements bénéficiant d’un agrément sanitaire avec un rapport d’inspection validé dont la note globale est D.
+- dénominateur : nombre d’interventions en établissements bénéficiant d’un agrément sanitaire avec un rapport d’inspection validé dont la note globale est D.
 
 Taux de prélèvements de végétaux révélant une non-conformité :
 
@@ -3763,9 +3769,9 @@ Source des données : application ministérielle GEUDI (système d’information
 
 Mode de calcul :
 
-— numérateur : nombre de prélèvements de végétaux révélant une non-conformité au regard de la limite maximale de résidus (LMR) ou une non-conformité liée aux pratiques agricoles ;
+- numérateur : nombre de prélèvements de végétaux révélant une non-conformité au regard de la limite maximale de résidus (LMR) ou une non-conformité liée aux pratiques agricoles ;
 
-— dénominateur : nombre de prélèvements de végétaux effectués.
+- dénominateur : nombre de prélèvements de végétaux effectués.
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3820,9 +3826,9 @@ Source des données : application ministérielle SIGAL (système d’information
 
 Mode de calcul :
 
-— numérateur : nombre de départements ayant réalisé au moins un exercice de gestion d’épizootie majeur de niveau 3 sur la période 2013-2017 ;
+- numérateur : nombre de départements ayant réalisé au moins un exercice de gestion d’épizootie majeur de niveau 3 sur la période 2013-2017 ;
 
-— dénominateur : nombre de départements.
+- dénominateur : nombre de départements.
 
 Taux de levée des mesures de surveillance en cas de suspicion de maladie :
 
@@ -3830,9 +3836,9 @@ Source des données : application ministérielle SIGAL (système d’information
 
 Mode de calcul :
 
-— numérateur : nombre d’APMS de suspicion pris dans l’année N qui ont été levés dans le délai préconisé ;
+- numérateur : nombre d’APMS de suspicion pris dans l’année N qui ont été levés dans le délai préconisé ;
 
-— dénominateur : nombre d’APMS de suspicion pris dans l’année N.
+- dénominateur : nombre d’APMS de suspicion pris dans l’année N.
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3865,9 +3871,9 @@ Source des données : Applications ministérielles du système d’information d
 
 Mode de calcul : L’indicateur « coût d’une inspection » prend en compte le déversement du programme 215 (« Conduite et pilotage des politiques de l’agriculture ») en plus de celui du programme 333 (« Moyens mutualisés des administrations déconcentrées »).
 
-— numérateur : coût environné des inspections ;
+- numérateur : coût environné des inspections ;
 
-— dénominateur : nombre d’inspections réalisées.
+- dénominateur : nombre d’inspections réalisées.
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4498,7 +4504,7 @@ Principalement exécutées en services déconcentrés, les dépenses concernent 
 
 Les cofinancements européens rattachés à ces actions s’élèvent à 4,1 M€ en AE et en CP (influenza aviaire pour 3,5 M€ et FCO pour 0,6 M€).
 
-### — La gestion des encéphalopathies spongiformes subaiguës transmissibles (ESST) :
+- La gestion des encéphalopathies spongiformes subaiguës transmissibles (ESST) :
 
 AE = 14 100 000 € CP = 14 099 000 € complétés par un cofinancement européen de 2,3 M€
 
@@ -4513,13 +4519,16 @@ Les mesures de gestion de la tremblante représentent 2,8 M€ en AE et CP, prin
 <!-- p. 126 -->
 <!-- entete-page: 126 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### — Les plans d’urgence contre les épizooties et les visites sanitaires : AE = 15 461 633 € CP = 14 448 000 €
+- Les plans d’urgence contre les épizooties et les visites sanitaires : AE = 15 461 633 € CP = 14 448 000 €
 
 La refonte des plans d’intervention sanitaire d’urgence (PISU) contre les épizooties majeures s’inscrit dans le dispositif ORSEC conformément à la loi de modernisation de la sécurité civile de 2004. La maîtrise d’une épizootie se déclarant sur le territoire national nécessite une très grande réactivité, non seulement des services vétérinaires des directions départementales en charge de la protection des populations et de tous les services de l’État, mais également des éleveurs et des vétérinaires sanitaires, au travers de la mise en œuvre d’un plan d’actions préétabli dénommé « plan d’urgence ». Le dispositif de formation des vétérinaires sanitaires participe à cette réactivité. La mise en place de banques d’antigènes permettant l’élaboration rapide de vaccins contre la fièvre aphteuse et la fièvre catarrhale ovine (sérotypes 1 et 4) constitue un élément essentiel de ce dispositif de préparation à la gestion de crises sanitaires. Les visites sanitaires organisées dans les élevages sont un élément du dispositif d’épidémiosurveillance vétérinaire. Elles contribuent au maintien du maillage territorial des vétérinaires sanitaires et visent à améliorer le niveau sanitaire des élevages ainsi que la connaissance que les services de l’État en ont. Les modalités de rémunération pour la réalisation de ces visites sanitaires sont fixées par l’arrêté du 24 septembre 2015 mettant en place les visites sanitaires dans les élevages.
 
 La campagne de visites sanitaires bovines 2017 porte sur la thématique « biosécurité ». Le choix de cette thématique est à mettre en lien avec la sortie en 2016 du nouveau règlement UE 2016/429 « santé animale » citant explicitement (article 9) la responsabilité de l’éleveur en termes de biosécurité. L’objectif de cette campagne est de poursuivre les efforts de sensibilisation des acteurs sur les enjeux liés à la biosécurité en élevage en matière de prévention contre les maladies contagieuses pour l’animal parfois transmissibles à l’homme. Les visites sanitaires avicoles sont un élément du programme pilote porté par la France à la Commission européenne pour un allègement de l’inspection en abattoirs de volailles. Les campagnes de visites sanitaires avicoles sont biennales et le cycle 2016-2017 se poursuit. Son objectif reste la collecte de données à des fins d’analyse de risque du cheptel aussi bien en terme sanitaire que de protection animale. Les visites sanitaires porcines sont mises en œuvre depuis 2015. Elles contribuent à la reconnaissance officielle du statut « conditions d’hébergement contrôlées » des sites d’élevage hors-sol vis-à-vis des risques sanitaires liés à la trichine, un parasite pathogène pour l’homme. Conformément à la réglementation européenne, les carcasses de porcs issus d’élevages qui ne sont pas qualifiés, doivent faire l’objet de test de recherche systématique de ce parasite. Ce dispositif permet de faire une économie estimée entre 60 M€ et 80 M€ d’analyses, que nécessiterait un dispositif de recherche systématique de trichines à l’abattoir. Les visites sanitaires ovines et caprines seront mises en œuvre à compter de 2017 sur un rythme biennal. Pour cette première campagne 2017-2018, la thématique retenue est celle des avortements. Ce choix permettra de sensibiliser les éleveurs de petits ruminants sur ce sujet d’importance pour l’économie des filières et pour la santé publique (des agents pathogènes responsables d’avortement chez les petits ruminants sont transmissibles à l’homme). Cette thématique avait été retenue en 2013 pour la campagne de visites sanitaires en filière bovine. Dans le contexte de mortalité importante des colonies d’abeilles et du risque qui en découle en matière de pollinisation des végétaux, le dispositif d’épidémiosurveillance des ruchers disséminés sur le territoire national doit être renforcé. À cet effet, un dispositif de visites sanitaires apicoles devrait être déployé à compter de 2016 à titre expérimental puis étendu à tout le territoire national. Le montant des crédits alloués aux plans d’urgence contre les épizooties et aux visites sanitaires se décompose ainsi en 2017 :
 
-— Préparation et gestion des suspicions et foyers de maladies animales : 0,7 M€ en AE et en CP ; — Banques d’antigènes (fièvre aphteuse et FCO) : 122 k€ en AE et en CP ; — Formation obligatoire des vétérinaires sanitaires : 0,6 M€ en AE et en CP ; — Visites sanitaires obligatoires : 14,1 M€ en AE et 13,1 M€ en CP ;
+- Préparation et gestion des suspicions et foyers de maladies animales : 0,7 M€ en AE et en CP ;
+- Banques d’antigènes (fièvre aphteuse et FCO) : 122 k€ en AE et en CP ;
+- Formation obligatoire des vétérinaires sanitaires : 0,6 M€ en AE et en CP ;
+- Visites sanitaires obligatoires : 14,1 M€ en AE et 13,1 M€ en CP ;
 
 - dont filière bovine : 10,6 M€ en AE et 9,8 M€ en CP ;
 
@@ -4534,17 +4543,17 @@ La campagne de visites sanitaires bovines 2017 porte sur la thématique « bios�
 <!-- p. 127 -->
 <!-- entete-page: PLF 2017 Sécurité et qualité sanitaires de l’alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 127 -->
 
-— La protection des animaux : AE = 348 000 € CP = 348 000 €
+- La protection des animaux : AE = 348 000 € CP = 348 000 €
 
 Il s’agit d’un sujet dont la sensibilité médiatique est reconnue et pour lequel le citoyen est de plus en plus exigeant à l’égard de l’implication des pouvoirs publics. Les conditions d’élevage, d’abattage, de transport et d’expérimentation animale font l’objet de règles relatives à la bien-traitance des animaux au travers de textes harmonisés à l’échelle européenne. Les crédits de fonctionnement, principalement exécutés en services déconcentrés, concernent les frais liés à la mise en refuge des animaux maltraités. Cette ligne est en hausse de 0,1 M€ par rapport à 2016, notamment pour prendre en compte la mesure visant à mandater les vétérinaires sanitaires pour qu’ils interviennent, au nom de l’État, dans les cas de maltraitance animale, notamment dans les élevages d’animaux de rente. Cette mesure entre dans le cadre de la stratégie « Bien-être animal » portée et présentée par le ministre en 2016.
 
-### — Le contrôle de l’alimentation animale et du médicament vétérinaire : AE = 10 303 000 € CP = 9 790 000 €
+- Le contrôle de l’alimentation animale et du médicament vétérinaire : AE = 10 303 000 € CP = 9 790 000 €
 
 Pour assurer la sécurité des aliments, la réglementation européenne prescrit pour les États membres la mise en place de plans de contrôle (PC) pour la recherche de résidus de substances interdites (activateurs de croissance, certains antibiotiques) ou de résidus de médicaments vétérinaires chez l’animal et dans les denrées d’origine animale (viandes, lait, œufs). Des plans de surveillance (PS) des substances indésirables (résidus de médicaments, résidus chimiques) sont également réalisés dans les aliments pour animaux (320 k€ en AE et en CP).
 
 Au total, ce sont près de 20 000 prélèvements qui sont effectués chaque année dans ce cadre.
 
-— Le plan Ecoantibio : AE = 2 000 000 € CP = 1 500 000 €
+- Le plan Ecoantibio : AE = 2 000 000 € CP = 1 500 000 €
 
 Le plan Ecoantibio vise à réduire les risques d’antibiorésistance en médecine vétérinaire. Une attention particulière est portée au recours aux antibiotiques dits d’importance critique en santé animale, car ils constituent souvent la seule alternative pour le traitement de certaines maladies d’origine bactérienne. Il a pour objectif de réduire l’usage des antibiotiques critiques en médecine vétérinaire de 25 % entre janvier 2012 et décembre 2016.
 
@@ -4562,16 +4571,16 @@ Par ailleurs, suite aux décisions du Conseil d’État du 14 novembre 2011 (n°
 
 Les autres dispositifs portés par cette action sont :
 
-— le financement des actions conduites par les groupements de défense sanitaire régionaux, qui constituent les sections départementales des organismes à vocation sanitaire, dans le cadre de la surveillance des dangers de catégorie 1 : AE = 5 600 000 € CP = 5 600 000 € Ce financement est en hausse de +0,5 M€ par rapport à 2016 pour prendre en compte l’accroissement du périmètre des missions confiées aux OVS animaux.
+- le financement des actions conduites par les groupements de défense sanitaire régionaux, qui constituent les sections départementales des organismes à vocation sanitaire, dans le cadre de la surveillance des dangers de catégorie 1 : AE = 5 600 000 € CP = 5 600 000 € Ce financement est en hausse de +0,5 M€ par rapport à 2016 pour prendre en compte l’accroissement du périmètre des missions confiées aux OVS animaux.
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-— des dépenses consacrées à l’identification des animaux qui concernent la gestion et l’évolution des systèmes d’identification en administration centrale : AE = 4 615 000 € CP = 4 615 000 €
+- des dépenses consacrées à l’identification des animaux qui concernent la gestion et l’évolution des systèmes d’identification en administration centrale : AE = 4 615 000 € CP = 4 615 000 €
 
 Elles correspondent, en matière de crédits déconcentrés, aux subventions annuelles accordées aux établissements départementaux de l’élevage pour l’exercice de leurs missions de service public (saisie et traitement des notifications de mouvements d’animaux, distribution des repères d’identification, visites d’élevage, actions de communication locales relatives à l’identification et à la traçabilité des animaux de rente) (3 250 000 € AE et en CP). En administration centrale, ces dépenses correspondent à des subventions accordées, notamment, à l’Institut de l’élevage pour l’agrément, la gestion et l’observation des repères d’identification et projets d’évolution (805 000 € en AE et en CP) et pour la dématérialisation des documents de circulation des animaux (560 000 € en AE et en CP).
 
-— des dépenses dédiées à la protection des animaux de rente et des animaux de compagnie :
+- des dépenses dédiées à la protection des animaux de rente et des animaux de compagnie :
 
 AE = 350 000 € CP = 350 000 €
 
@@ -4628,9 +4637,9 @@ Cette action est menée par les directions départementales en charge de la prot
 
 DÉPENSES DE FONCTIONNEMENT : AE = 13 415 000 € CP = 13 413 000 € Les dépenses de fonctionnement concourent au financement des actions suivantes :
 
-— L’inspection dans les abattoirs (hors frais courants, cf. ci-dessous) : AE = 3 098 000 € CP = 3 098 000 € Elle mobilise une part importante des moyens des services de contrôle sanitaire vétérinaires (35 % des effectifs relevant du programme 206) affectés à l’inspection dans ces établissements. Il s’agit d’un point de passage obligé permettant la détection de pathologies, ou de lésions rendant la viande impropre à la consommation humaine, garantissant la qualité sanitaire au premier stade de la transformation et offrant la possibilité d’un suivi épidémiologique de certaines maladies animales. L’abattoir est également le dernier point de contrôle des maladies animales et son impact en termes de bientraitance animale est fondamental. Pour toutes ces raisons, et conformément à la réglementation sanitaire de l’Union européenne, l’inspection vétérinaire y est permanente et obligatoire.
+- L’inspection dans les abattoirs (hors frais courants, cf. ci-dessous) : AE = 3 098 000 € CP = 3 098 000 € Elle mobilise une part importante des moyens des services de contrôle sanitaire vétérinaires (35 % des effectifs relevant du programme 206) affectés à l’inspection dans ces établissements. Il s’agit d’un point de passage obligé permettant la détection de pathologies, ou de lésions rendant la viande impropre à la consommation humaine, garantissant la qualité sanitaire au premier stade de la transformation et offrant la possibilité d’un suivi épidémiologique de certaines maladies animales. L’abattoir est également le dernier point de contrôle des maladies animales et son impact en termes de bientraitance animale est fondamental. Pour toutes ces raisons, et conformément à la réglementation sanitaire de l’Union européenne, l’inspection vétérinaire y est permanente et obligatoire.
 
-### — L’inspection dans les autres établissements de la « chaîne alimentaire »(hors frais courants, cf. ci-dessous) :
+- L’inspection dans les autres établissements de la « chaîne alimentaire »(hors frais courants, cf. ci-dessous) :
 
 AE = 542 000 € CP = 541 000 €
 
@@ -4638,14 +4647,14 @@ Elle permet une approche globale qui suit la chaîne d’élaboration et de comm
 
 Pour l’ensemble de ces inspections, les dépenses en équipements de protection individuelle et les frais de blanchissage sont stabilisées, notamment grâce à la passation d’un marché public mutualisé de blanchisserie qui permet de réaliser des économies d’échelle : AE = 1 780 000 € CP = 1 780 000 €
 
-— La lutte contre les zoonoses dans la chaîne alimentaire : AE = 1 500 000 € CP = 1 500 000 €
+- La lutte contre les zoonoses dans la chaîne alimentaire : AE = 1 500 000 € CP = 1 500 000 €
 
 Les zoonoses concernées sont les maladies animales transmissibles à l’homme par voie alimentaire. À ce titre, les toxi-infections alimentaires collectives (TIAC) dues à la contamination par Salmonella enteritidis et Salmonella typhimurium de produits alimentaires à base d’œufs de consommation sont un phénomène préoccupant en santé humaine. C’est la raison pour laquelle la prophylaxie sanitaire des salmonelles dans les élevages avicoles par dépistage et élimination des troupeaux infectés constitue une priorité s’inscrivant dans les objectifs du règlement européen « zoonoses » qui prévoit une généralisation et une extension progressive de ces mesures. Les dépenses de fonctionnement concernant les salmonelloses sont des dépenses de surveillance, via le dépistage officiel des salmonelles en élevage et les aides au dépistage réglementaire des salmonelles pour les adhérents à la charte sanitaire. Les dépenses de fonctionnement couvrent aussi les frais de prélèvements et d’analyses exécutés par les services déconcentrés en cas de suspicion de foyer de salmonellose aviaire.
 
 <!-- p. 130 -->
 <!-- entete-page: 130 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### — La surveillance de la contamination des denrées et la gestion des alertes :
+- La surveillance de la contamination des denrées et la gestion des alertes :
 
 AE = 2 046 000 € CP = 2 045 000 €
 
@@ -4659,7 +4668,7 @@ Les dépenses se répartissent de la manière suivante :
 
 - gestion des alertes : 0,8 M€ en AE et en CP.
 
-— IFREMER : AE = 3 999 000 € CP = 3 999 000 €
+- IFREMER : AE = 3 999 000 € CP = 3 999 000 €
 
 Dans le cadre de l’appui à la gestion des risques sanitaires liés aux aliments, la qualité sanitaire des ressources conchylicoles est contrôlée grâce aux conventions établies avec l’Institut français de recherche pour l’exploitation de la mer (IFREMER), qui assure la surveillance littorale des zones conchylicoles, pour le compte de l’État, avec ses laboratoires côtiers et le laboratoire national de référence (LNR).
 
@@ -4667,7 +4676,7 @@ Par ailleurs, dans le cadre du plan interministériel d’actions sur les polych
 
 Enfin, la Commission européenne va rendre obligatoire en 2016 une étude de la prévalence de norovirus dans les huîtres. La France étant le principal pays producteur, elle va être particulièrement touchée par ce plan, dont seules les analyses seront cofinancées par l’Union européenne à hauteur de 50 %. Cette étude représente un coût de 440 k€ par an.
 
-— Section sanitaire de l’observatoire de l’alimentation : AE = 450 000 € CP = 450 000 €
+- Section sanitaire de l’observatoire de l’alimentation : AE = 450 000 € CP = 450 000 €
 
 Ces crédits doivent permettre le financement de la constitution d’une plate-forme de surveillance de la sécurité sanitaire des aliments et des zoonoses alimentaires, conformément aux dispositions de l’ordonnance n°2015-1242 du 7 octobre 2015, prise en application de la loi n°2014-1170 du 13 octobre 2014 d’avenir pour l’alimentation, l’agriculture et la forêt. Ces crédits correspondent à une subvention pour charge de service public versée à l’ANSES.
 
@@ -4912,11 +4921,11 @@ Pour cet axe, l’objectif est de laisser la place aux initiatives de terrain qu
 
 Au niveau local, les actions menées constituent la déclinaison régionale du PNA. Elles s’articulent, notamment, autour de :
 
-— l’aide aux populations les plus démunies, avec notamment le soutien des projets d’éducation alimentaire en faveur des personnes bénéficiant de l’aide alimentaire ou visant à inciter les bénéficiaires de cette aide à diversifier et à consommer plus de produits frais (fruits et légumes, viandes, poissons), la promotion des ateliers d’insertion en milieu rural, des ateliers-cuisine ;
+- l’aide aux populations les plus démunies, avec notamment le soutien des projets d’éducation alimentaire en faveur des personnes bénéficiant de l’aide alimentaire ou visant à inciter les bénéficiaires de cette aide à diversifier et à consommer plus de produits frais (fruits et légumes, viandes, poissons), la promotion des ateliers d’insertion en milieu rural, des ateliers-cuisine ;
 
-— l’éducation à l’alimentation : il s’agit d’actions visant à renforcer dès le plus jeune âge une éducation au fait alimentaire (nutrition, goût et plaisir, cultures, connaissances de modes de production et des produits, initiation culinaire, développement durable) par la mise en place d’ateliers d’éveil sensoriel et de visites d’exploitations agricoles, etc. ;
+- l’éducation à l’alimentation : il s’agit d’actions visant à renforcer dès le plus jeune âge une éducation au fait alimentaire (nutrition, goût et plaisir, cultures, connaissances de modes de production et des produits, initiation culinaire, développement durable) par la mise en place d’ateliers d’éveil sensoriel et de visites d’exploitations agricoles, etc. ;
 
-— la lutte contre le gaspillage alimentaire, au travers d’actions de sensibilisation dans les écoles (pesées des déchets à la fin du repas), d’incitation aux dons entre les grandes et moyennes surfaces et les associations d’aide alimentaire, etc. L’ancrage territorial de l’alimentation prend la forme notamment de projets alimentaires territoriaux (PAT), qui sont élaborés de manière concertée avec l’ensemble des acteurs d’un territoire et visent à rapprocher les producteurs, les transformateurs, les distributeurs, les collectivités territoriales et les consommateurs et à développer l’agriculture sur les territoires et la qualité de l’alimentation, en garantissant un retour de valeur économique, sociale et environnementale sur le territoire. Le PNA et notamment l’appel à projet soutiendra en 2017 le développement et l’émergence des PAT, dans la lignée des mesures annoncées au comité interministériel aux ruralités (CIR) de mai 2016, et l’objectif de 100 PAT (1 par département) à l’horizon 2017.
+- la lutte contre le gaspillage alimentaire, au travers d’actions de sensibilisation dans les écoles (pesées des déchets à la fin du repas), d’incitation aux dons entre les grandes et moyennes surfaces et les associations d’aide alimentaire, etc. L’ancrage territorial de l’alimentation prend la forme notamment de projets alimentaires territoriaux (PAT), qui sont élaborés de manière concertée avec l’ensemble des acteurs d’un territoire et visent à rapprocher les producteurs, les transformateurs, les distributeurs, les collectivités territoriales et les consommateurs et à développer l’agriculture sur les territoires et la qualité de l’alimentation, en garantissant un retour de valeur économique, sociale et environnementale sur le territoire. Le PNA et notamment l’appel à projet soutiendra en 2017 le développement et l’émergence des PAT, dans la lignée des mesures annoncées au comité interministériel aux ruralités (CIR) de mai 2016, et l’objectif de 100 PAT (1 par département) à l’horizon 2017.
 
 <!-- p. 137 -->
 <!-- entete-page: PLF 2017 Sécurité et qualité sanitaires de l’alimentation OPÉRATEURS Programme n° 206 137 -->
@@ -5333,9 +5342,9 @@ Le sous-indicateur « Taux de dématérialisation des enquêtes statistiques » 
 
 L’actualisation 2016 est supérieure aux prévisions et confirme l’engagement du ministère de l’agriculture, de l’agroalimentaire et de la forêt dans le développement des téléprocédures. Concernant les aides de la PAC, 2016 marque l’achèvement de la suppression progressive des envois des dossiers imprimés aux exploitants, l’utilisation de la télédéclaration des demandes d’aides PAC ayant été rendue obligatoire. L’ouverture de la téléprocédure de délivrance des agréments aux établissements concernés par le programme Expadon subit un nouveau report : le déploiement de la téléprocédure de demande d’agrément se fera progressivement par filière courant 2017. Les retards concernant la partie agrément se reportent sur la téléprocédure de délivrance des certificats. L’ouverture de ce service est attendue pour 2018. La prévision 2017 révisée est de 93 % pour 10 téléprocédures suivies. Par ailleurs, la feuille de route de la dématérialisation des dispositifs d’interrogation auprès des entreprises agroalimentaires sera achevée fin 2017, avec le passage en collecte par internet de l’enquête annuelle de branche « matières premières » actuellement gérée directement par une organisation professionnelle agréée, sous visa statistique (enquête portant sur 184 unités). À noter que ne seront pas dématérialisées :
 
-— l’enquête concernant la production de sucre à la Réunion, car elle ne porte que sur une seule entreprise ;
+- l’enquête concernant la production de sucre à la Réunion, car elle ne porte que sur une seule entreprise ;
 
-— les enquêtes annuelles de branche « Conserves de légumes » conduites par une organisation professionnelle agréée qui ne contribuent ni au dispositif Prodcom ni à la construction de l’IPI, et qui sortiront définitivement du dispositif d’enquête statistique fin 2018 (29 enquêtes portant sur 107 unités).
+- les enquêtes annuelles de branche « Conserves de légumes » conduites par une organisation professionnelle agréée qui ne contribuent ni au dispositif Prodcom ni à la construction de l’IPI, et qui sortiront définitivement du dispositif d’enquête statistique fin 2018 (29 enquêtes portant sur 107 unités).
 
 ### OBJECTIF N° 2
 

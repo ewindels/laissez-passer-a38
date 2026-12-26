@@ -46,7 +46,8 @@ La présente annexe au projet de loi de règlement est prévue aux 4° et 5° de
 
 Elle comporte :
 
-– les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2017 ; – le développement et la justification des recettes constatées pour le compte.
+- les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2017 ;
+- le développement et la justification des recettes constatées pour le compte.
 
 ### Pour chacun des programmes du compte, la présente annexe :
 
@@ -58,7 +59,10 @@ associées Les crédits consommés (autorisations d’engagement [AE] et crédit
 
 ### Intègre le rapport annuel de performances (RAP) qui comporte les éléments suivants :
 
-– le bilan stratégique du programme ; – les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ; – le tableau de suivi des CP associés aux AE ; – la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
+- le bilan stratégique du programme ;
+- les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ;
+- le tableau de suivi des CP associés aux AE ;
+- la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
 
@@ -264,7 +268,7 @@ Lutter contre le dérèglement climatique et réduire la facture énergétique d
 
 Le programme « Soutien à la transition énergétique » s’articule autour de plusieurs finalités :
 
-### • Soutenir le développement des énergies renouvelables
+### Soutenir le développement des énergies renouvelables
 
 Le soutien au développement des énergies renouvelables (EnR) est un axe majeur de la loi relative à la transition énergétique pour la croissance verte, qui a notamment acté l’objectif de porter à 32 % la part des EnR dans la consommation énergétique finale en 2030.
 
@@ -274,7 +278,7 @@ Concernant le gaz naturel, l’objectif fixé par la loi relative à la transiti
 
 Les travaux de préparation de la programmation pluriannuelle de l’énergie ont montré que l’atteinte de cet objectif nécessite l’injection annuelle d’environ 6,1 TWh de biométhane à l’horizon 2023.
 
-### • Soutenir le développement des effacements de consommation
+### Soutenir le développement des effacements de consommation
 
 Les effacements de consommation d'électricité représentent des moyens efficaces et respectueux de l’environnement pour répondre notamment à la pointe de consommation constatée en hiver, en évitant la construction de moyens de production de pointe émetteurs de CO2.
 

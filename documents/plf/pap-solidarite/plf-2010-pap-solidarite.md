@@ -1627,7 +1627,8 @@ L’État contribue également au financement du GIPED, groupement d’intérêt
 
 - ligne de partage entre mesures judiciaires et mesures d'action sociale :
 
-● d'une part, pour les personnes en difficulté sociale, mise en œuvre préalable d'une mesure d'accompagnement social personnalisé (également en aval du dispositif judiciaire) ● d'autre part, nécessité d'un certificat médical circonstancié pour constater une altération des facultés personnelles en vue de l'ouverture d'une tutelle ou d'une curatelle, ainsi que la suppression de motifs sociaux pour l'ouverture de la curatelle ;
+- d'une part, pour les personnes en difficulté sociale, mise en œuvre préalable d'une mesure d'accompagnement social personnalisé (également en aval du dispositif judiciaire)
+- d'autre part, nécessité d'un certificat médical circonstancié pour constater une altération des facultés personnelles en vue de l'ouverture d'une tutelle ou d'une curatelle, ainsi que la suppression de motifs sociaux pour l'ouverture de la curatelle ;
 
 - création d'une nouvelle mesure conventionnelle, le mandat de protection future ;
 

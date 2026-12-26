@@ -3859,7 +3859,7 @@ Le FDVA est un fonds destiné à accompagner le secteur associatif, aux plans na
 
 Le FDVA s’adresse à l’ensemble des secteurs associatifs, à l'exception du champ sportif pour l’axe «  formations » (ANS).
 
-· Formation des bénévoles - Fonds de développement de la vie associative (FDVA) : 8 075 852 € (AE=CP)
+- Formation des bénévoles - Fonds de développement de la vie associative (FDVA) : 8 075 852 € (AE=CP)
 
 Le fonds participe au financement des plans de formation que les associations conçoivent selon leurs besoins, pour encourager l'engagement, la motivation, les compétences et la prise de responsabilités des bénévoles engagés régulièrement (bénévoles ou responsables d'activité). Les actions de formation soutenues peuvent être tournées vers l’objet au cœur du projet associatif ou liées à son fonctionnement (formations juridique, comptable, en gestion des ressources humaines, en informatique…). Les subventions sont accordées au niveau national ou au niveau régional.
 
@@ -3867,7 +3867,7 @@ En 2020, le FDVA Formations a permis le financement annuel de près de 1 900 ass
 
 En 2022, il est prévu une stabilité de l'enveloppe.
 
-· Fonctionnement et innovations – Fonds de développement de la vie associative (FDVA) : 25 000 000 € (AE=CP)
+- Fonctionnement et innovations – Fonds de développement de la vie associative (FDVA) : 25 000 000 € (AE=CP)
 
 Le FDVA s’est vu confier, par la LFI 2018, la responsabilité d’attribuer aux associations sur les territoires une part (25 M€) des fonds anciennement versés au titre de la réserve parlementaire. Le FDVA doit permettre le financement global du fonctionnement d’une association ou la mise en œuvre de projets ou d’activités qu’elle a créées dans le cadre du développement de nouveaux services à la population. Les associations de tous les secteurs, peuvent en bénéficier. Les projets retenus sont destinés à irriguer le tissu associatif local. En 2020, 9 668 associations et 10 042 actions (une association peut présenter plusieurs demandes) ont été soutenues.
 
@@ -3904,7 +3904,7 @@ Les financements sont accordés aux associations par le biais de conventions ann
 
 ### L’animation de la vie associative locale et les centres de ressources et d’information des bénévoles (CRIB) : 2 772 724 € (AE=CP)
 
-· Les CRIB (1 175 355 €) :
+- Les CRIB (1 175 355 €) :
 
 Afin de répondre aux besoins d’information des dirigeants et bénévoles associatifs, les pouvoirs publics ont labellisé des centres de ressources et d’information des bénévoles (CRIB). Leurs missions prioritaires sont les suivantes :
 
@@ -3918,7 +3918,7 @@ Afin de répondre aux besoins d’information des dirigeants et bénévoles asso
 
 Tous les départements sont dotés d’un ou plusieurs CRIB. L’intervention de l’État se traduit par l’octroi de subventions participant à la rémunération d’un salarié associatif versées par l’intermédiaire du FONJEP (160  centres devraient être soutenus à ce titre en 2022).
 
-### · L’animation de la vie associative locale (1 597 369 €) :
+- L’animation de la vie associative locale (1 597 369 €) :
 
 Le temps d'accompagnement individualisé des associations paraît devoir être renforcé au regard des besoins.
 
@@ -4003,7 +4003,7 @@ Ces crédits (104 248 438 €) financent sept dispositifs en faveur de la jeune
 
 L’éducation populaire constitue une démarche qui vise à assurer à chacun une formation tout au long de la vie, en dehors des institutions de formation classique initiale ou continue, en complément de l’enseignement formel. Elle ouvre l’accès à l’autonomie, développe la citoyenneté et repose sur un enseignement par les pairs.
 
-### · Fonds de coopération de la jeunesse et de l’éducation Populaire (FONJEP) : 37 385 127 €
+- Fonds de coopération de la jeunesse et de l’éducation Populaire (FONJEP) : 37 385 127 €
 
 Le FONJEP est un instrument partenarial qui assure le versement de subventions d’appui au secteur associatif, dites « postes FONJEP ». Cette subvention est destinée à la rémunération d’un personnel qualifié chargé prioritairement de la mise en œuvre de l’action associative ou de l’animation du projet associatif. La subvention annuelle pour un « poste » s’élève à 7 164 € et est attribuée pour une durée de trois ans.
 
@@ -4020,7 +4020,7 @@ Les postes FONJEP « Cohésion sociale » (subventions attribuées aux centres 
 <!-- p. 118 -->
 <!-- entete-page: 118 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### · Subventions accordées aux associations dans le cadre de politiques partenariales locales : 9 943 828 €
+- Subventions accordées aux associations dans le cadre de politiques partenariales locales : 9 943 828 €
 
 Les associations et fédérations agréées « jeunesse et éducation populaire » (JEP) interviennent dans un champ très large (loisirs, insertion, handicap, environnement, citoyenneté, prévention des conduites à risque…) et leur action d’éducation populaire concerne toutes les classes d’âge. Elles constituent un secteur assez fragile mais déterminant au sein de la société civile, notamment pour répondre aux exigences de cohésion et d’insertion sociale, d’engagement des jeunes et de valorisation des actions de volontariat.
 
@@ -4115,7 +4115,7 @@ Au-delà de la délivrance de diplômes, le ministère souhaite favoriser l’in
 
 ### Le soutien aux activités de jeunesse, d’éducation populaire et de vie associative : 1 218 673 € (AE=CP)
 
-### · Études et observations – INJEP : 956 255 €
+### Études et observations – INJEP : 956 255 €
 
 L’Institut national de la jeunesse et de l’éducation populaire (INJEP) est un service à compétence nationale de la Direction de la jeunesse, de l’éducation populaire et de la vie associative (DJEPVA). L’Institut comprend le service statistique ministériel en charge de la jeunesse et du sport.
 
@@ -4125,7 +4125,7 @@ Les missions de l’INJEP se décomposent en deux axes principaux :
 
 - constituer un pôle de ressources et d’expertise pour l’ensemble des acteurs dans ces domaines et participer à diffuser les connaissances auprès de ces publics.
 
-### · Soutien logistique aux activités de jeunesse : 262 418 €
+### Soutien logistique aux activités de jeunesse : 262 418 €
 
 Ces crédits (fonctionnement) seront consacrés à diverses dépenses liées aux achats nécessaires à la vie des services de l’administration centrale : communication, abonnements, organisation de colloques et séminaires, développements et maintenance informatiques liés aux dispositifs de vie associative, de jeunesse et d’éducation populaire.
 
@@ -4498,7 +4498,7 @@ Depuis le début de l’année 2021 se sont tenus deux conseils d’administrati
 
 - l’approbation de la convention d’objectifs relative à la construction du Pôle de Référence Inclusif Sportif Métropolitain (PRISME) à Bobigny. Cet ouvrage paralympique inédit et innovant, conçu pour la pratique du sport pour tous les publics, valides et handicapés, incarnera le principal héritage des Jeux paralympiques en matière d’équipement sportif ;
 
-### • l’approbation d’un nouveau budget après prise en compte des coûts d’actualisation (cf.supra) ;
+- l’approbation d’un nouveau budget après prise en compte des coûts d’actualisation (cf.supra) ;
 
 - le lancement des travaux sur les principaux ouvrages olympiques cette année : le Centre aquatique olympique en juin 2021 et l’Arena Porte de la Chapelle en juillet, et d’une trentaine d’autres chantiers avant la fin de l’année.
 

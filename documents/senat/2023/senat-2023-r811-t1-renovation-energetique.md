@@ -1120,7 +1120,7 @@ Des enjeux de formation aux nouvelles pratiques de rénovation énergétique s�
 <!-- p. 50 -->
 <!-- entete-page: - 50 - -->
 
-## • La formation continue
+## La formation continue
 
 La formation continue semble s’être saisie de cet enjeu de formation des professionnels de la construction aux exigences de la rénovation énergétique.
 
@@ -1130,7 +1130,7 @@ Le plan bâtiment durable, l’Ademe et le Centre scientifique et technique du b
 
 La formation en rénovation énergétique reste toutefois minoritaire dans l’ensemble des formations dispensées dans le secteur de la construction. À titre d’exemple, Constructys, opérateur de compétences de la construction et pourvoyeur de formations continues aux professionnels, indique avoir formé 15 000 professionnels à la rénovation énergétique sur 367 000 formations dispensées, soit seulement 4,1 % du total des formations.
 
-## • La formation initiale
+## La formation initiale
 
 La formation initiale reste cependant moins bien dotée concernant la rénovation énergétique.
 
@@ -1141,7 +1141,7 @@ Certaines formations initiales sectorielles indispensables à la conduite d’un
 <!-- p. 51 -->
 <!-- entete-page: - 51 - -->
 
-## • La formation au bâti ancien
+## La formation au bâti ancien
 
 La formation, tant initiale que continue, aux spécificités du bâti ancien et du patrimoine en matière de rénovation énergétique est peu courante.
 
@@ -1158,7 +1158,7 @@ S’agissant des architectes, l’école d’architecture de Chaillot, centre de
 <!-- p. 52 -->
 <!-- entete-page: - 52 - -->
 
-## • L’offre de formation RGE
+## L’offre de formation RGE
 
 L’offre de formation nécessaire à la qualification « reconnu garant de l’environnement » ne parvient pas à enrayer la baisse du nombre d’entreprises qualifiées.
 
@@ -1389,15 +1389,15 @@ Source : Division de la législation comparée du Sénat
 
 f) Les principaux dispositifs fiscaux
 
-## • La TVA à taux réduit
+## La TVA à taux réduit
 
 Pour les travaux d’amélioration de la performance énergétique, le taux de TVA est à 5,5 %, alors qu’il est généralement de 10 % pour les autres travaux de rénovation. Les types de travaux éligibles sont mentionnés à l’article 18 bis de l’annexe IV du code général des impôts, et ils incluent notamment l’installation d’une ventilation ou des travaux de plomberie qui font suite à des travaux d’isolation des murs par l’intérieur.
 
-## • Exonération de taxe foncière
+## Exonération de taxe foncière
 
 Certaines collectivités territoriales proposent une exonération de taxe foncière sur les propriétés bâties (TFPB) pour les logements rénovés. Cette exonération peut aller de 50 à 100 % de la taxe, pour une durée de 3 ans. Le montant des travaux doit être supérieur à 10 000 euros l’année précédant l’année d’application de l’exonération, ou supérieur à 15 000 euros au cours des trois années qui précèdent. Les logements doivent avoir été achevés avant le 1er janvier 1989.
 
-## • Le crédit d’impôt transition énergétique (CITE)
+## Le crédit d’impôt transition énergétique (CITE)
 
 Le crédit d’impôt pour la transition énergétique est supprimé pour l’ensemble des dépenses effectuées depuis le 1er janvier 2021. Toutefois, des ménages continuent de manière résiduelle de bénéficier du CITE pour des travaux réalisés avant le 1er janvier 2021. La dépense fiscale du CITE a ainsi encore représenté 100 millions d’euros en 2022.
 
@@ -3708,7 +3708,7 @@ Issus de la sylviculture, de l’agriculture ou du recyclage, douze produits iso
 
 La filière d’isolants biosourcés devient de plus en plus compétitive par rapport aux matériaux manufacturés. Alors que le surcoût était estimé entre 25 et 30 % il y a une dizaine d’années, il est aujourd’hui estimé entre 7 % et 10 % pour la construction neuve. L’intensification de la production et l’industrialisation des filières ont été déterminantes dans cette réduction de l’écart de prix avec la filière classique, et doivent être poursuivies.
 
-## • La filière chanvre : un acteur majeur de la production de matériaux biosourcés
+- La filière chanvre : un acteur majeur de la production de matériaux biosourcés
 
 La filière chanvre réunit 1 500 producteurs, 140 salariés et six chanvrières : il s’agit d’une des filières de production de matériaux d’isolation biosourcée parmi les plus dynamiques en France et au sein de l’Union européenne, la France produisant 50 % du volume de matériaux produit au niveau européen. Les six chanvrières françaises gèrent 17 000 hectares de chanvre par an en moyenne, qui constituent 100 000 tonnes de paille et 40 000 tonnes de granulat.
 
@@ -3721,7 +3721,7 @@ Les bénéfices du chanvre comme matériau d’isolation sont multiples : le cha
 
 Le chanvre est une alternative économique aux isolants traditionnels : son coût de construction est équivalent aux matériaux classiques et sa performance thermique permet de réaliser de grandes économies d’énergie.
 
-## • La filière paille, l’isolation du champ au chantier
+## La filière paille, l’isolation du champ au chantier
 
 La filière paille se distingue des autres filières d’isolants biosourcés en ce qu’elle valorise un matériau brut, non transformé : la botte de paille. La filière paille s’est originellement positionnée sur le secteur de la construction de logements et de bâtiments tertiaires, mais se tourne également vers la rénovation, en raison des propriétés isolantes du produit. La représentante du Réseau français de la construction paille, Coralie Garcia, indique que depuis quelques années la filière essaie de développer l’isolation par l’extérieur, utilisation de la paille la plus pérenne dans un chantier de rénovation. De nombreux chantiers démonstrateurs ont vu le jour, mais les ressources financières de la filière sont limitées. Coralie Garcia précise aux sénateurs de la commission que les « bottes de paille font entre 22 et 37 centimètres d’épaisseur : nos isolations en paille ont vocation à tenir au minimum cent ans. Le premier bâtiment isolé en paille, en France, date d’ailleurs de 1920 : ce recul concret, nous l’avons… »
 
@@ -3729,7 +3729,7 @@ La paille à l’avantage d’être un matériau abondant, et présent sur l’i
 
 La filière se heurte cependant à des difficultés techniques et assurantielles. La reconnaissance des nouvelles formations par France compétence est tardive, alors que plus de 5 000 professionnels et 2 000 architectes ont suivi la formation « Pro-paille » développée il y a une douzaine d’années. La paille comme matériau isolant n’est également pas certifiée Acermi, le matériau n’étant pas transformé en usine. Ce manque de certification freine le développement de la filière, les normes, certifications et avis techniques étant indispensables pour assurer la garantie décennale des produits. Si des règles professionnelles existent depuis 2021 pour la construction paille, celles de la filière isolation sont toujours en cours de rédaction, annonce Coralie Garcia.
 
-## • Le développement de la filière terre crue
+## Le développement de la filière terre crue
 
 La terre est un matériau géosourcé qui affiche un faible bilan carbone, dispose de qualités hygrométriques et d’une inertie qui permettent une bonne régulation de l’humidité et de la chaleur.
 
@@ -3738,7 +3738,7 @@ La terre est un matériau géosourcé qui affiche un faible bilan carbone, dispo
 
 Le projet Cycle Terre développé en Île-de-France valorise les déchets issus de déblais et d’excavation non pollués : il a pour objectif de valoriser 8 000 tonnes de terre pendant sa phase démonstrateur, sachant que les déblais en Île-de-France vont représenter entre 20 et 35 millions de tonnes entre 2020 et 2026, notamment en raison des travaux du Grand Paris. Le projet a pour ambition de lancer une chaîne de production de matériaux de construction à partir de sols excavés, notamment des briques, des panneaux d’argile et du mortier. Les références techniques nécessaires à la certification des matériaux sont toutefois encore à construire afin de faire bénéficier ces produits de la garantie décennale.
 
-## • Une valorisation de l’utilisation des matériaux biosourcés à la main des collectivités territoriales
+- Une valorisation de l’utilisation des matériaux biosourcés à la main des collectivités territoriales
 
 Certaines régions proposent aujourd’hui des aides supplémentaires à la rénovation énergétique lors de l’utilisation de produits biosourcés dans les projets de rénovation. Il s’agit par exemple du cas de la Drôme, qui offre une aide de 1 000 € dans le cadre d’un « bonus matériaux biosourcés recyclés » pour les rénovations performantes, de la métropole de Lyon qui propose un bonus « Eco Rénov’ » ou encore de l’agglomération de Lorient qui propose une aide plafonnée à 1 500 € pour l’intégration de matériaux biosourcés. Ces aides sont à la discrétion des collectivités locales : il n’existe pas de bonus national de MaPrimeRénov’ incitant à l’intégration de matériaux biosourcés dans un projet de rénovation.
 
@@ -3763,7 +3763,7 @@ Un projet est porté par la Fédération des entreprises d’outre-mer (Fedom), 
 
 Source : Compte rendu de l’audition du 22 mai 2023
 
-## • La filière de produits biosourcés se heurte à des difficultés techniques et assurantielles
+- La filière de produits biosourcés se heurte à des difficultés techniques et assurantielles
 
 ## La filière est structurée autour de deux labels qui garantissent transparence et visibilité pour les acteurs du produit biosourcé :
 
@@ -4366,31 +4366,23 @@ PERSONNES ENTENDUES PAR LA COMMISSION D’ENQUÊTE
 
 - Table ronde d’associations agissant dans le domaine de la rénovation énergétique :
 
-• M. Lucas CHABALIER, responsable plaidoyer et membre du
+- M. Lucas CHABALIER, responsable plaidoyer et membre du conseil d’administration d’Agir pour le climat ;
 
-conseil d’administration d’Agir pour le climat ;
+- Mme Suzanne de CHEVEIGNÉ, présidente de l’Association nationale des Compagnons bâtisseurs ;
 
-• Mme Suzanne de CHEVEIGNÉ, présidente de l’Association
+- Mme Françoise THIÉBAULT, coordinatrice du secteur de l’énergie au Conseil national pour les associations familiales laïques (Cnafal) ;
 
-nationale des Compagnons bâtisseurs ;
+- M. Bertrand CALTAGIRONE, Dernière rénovation ;
 
-• Mme Françoise THIÉBAULT, coordinatrice du secteur de
-
-l’énergie au Conseil national pour les associations familiales laïques (Cnafal) ;
-
-## • M. Bertrand CALTAGIRONE, Dernière rénovation ;
-
-• MM. Olivier SIDLER, expert bâtiment et porte-parole de
-
-l’association négaWatt, et Raphael CLAUSTRE, expert bâtiment et membre de la Compagnie des négaWatts.
+- MM. Olivier SIDLER, expert bâtiment et porte-parole de l’association négaWatt, et Raphael CLAUSTRE, expert bâtiment et membre de la Compagnie des négaWatts.
 
 - Cler - Réseau pour la transition énergétique : Mme Marie-Laure LAMY, vice-présidente, M. Danyel DUBREUIL, coordinateur des initiatives Rénovons et Efficacité énergétique, et Mme Isabelle GASQUET, responsable de projet Efficacité énergétique au Cler.
 
 - Audition conjointe
 
-• Plan Bâtiment durable : M. Philippe PELLETIER, président.
+- Plan Bâtiment durable : M. Philippe PELLETIER, président.
 
-• Collectif Effinergie : Mme Marie GRACIA, directrice.
+- Collectif Effinergie : Mme Marie GRACIA, directrice.
 
 ### Lundi 27 mars 2023
 
@@ -4411,11 +4403,9 @@ l’association négaWatt, et Raphael CLAUSTRE, expert bâtiment et membre de la
 
 - Audition conjointe
 
-• Institut du développement durable et des relations internationales
+- Institut du développement durable et des relations internationales (Iddri) : M. Andreas RÜDINGER, coordinateur – transition énergétique France.
 
-(Iddri) : M. Andreas RÜDINGER, coordinateur – transition énergétique France.
-
-• Agence de la transition écologique (Ademe) : Mme Albane
+- Agence de la transition écologique (Ademe) : Mme Albane
 
 GASPARD, animatrice de secteur – prospective du bâtiment et de l’immobilier.
 
@@ -4423,37 +4413,35 @@ GASPARD, animatrice de secteur – prospective du bâtiment et de l’immobilier
 
 - Table ronde sur la précarité énergétique :
 
-## • Mmes Isolde DEVALIÈRE, chef de projets, et Lise-Marie
+## Mmes Isolde DEVALIÈRE, chef de projets, et Lise-Marie
 
 DAMBRINE, chargée de mission à l’Observatoire national de la précarité énergétique ;
 
-• M. Gilles BERHAULT, délégué général de l’association
+- M. Gilles BERHAULT, délégué général de l’association
 
 « Stop Exclusion Énergétique » ;
 
-• M. Guillaume MACHER, directeur général, et Mme Claire
+- M. Guillaume MACHER, directeur général, et Mme Claire
 
 DAGNONO, directrice de l’engagement et des relations institutionnelles de Procivis ;
 
-• Mme Juliette LAGANIER, directrice générale, et Mme Cécile
+- Mme Juliette LAGANIER, directrice générale, et Mme Cécile
 
 GUÉRIN-DELAUNAY, responsable du pôle réhabilitation de la fédération Soliha ;
 
-• M. Manuel DOMERGUE, directeur des études, et Mme Maïder OLIVIER, chargée de plaidoyer et de mobilisation, à la Fondation Abbé Pierre.
+- M. Manuel DOMERGUE, directeur des études, et Mme Maïder OLIVIER, chargée de plaidoyer et de mobilisation, à la Fondation Abbé Pierre.
 
 ### Mercredi 12 avril 2023
 
 - Table ronde sur les fraudes à la rénovation énergétique :
 
-• M. Romain ROUSSEL, sous-directeur Industrie, santé et
+- M. Romain ROUSSEL, sous-directeur Industrie, santé et logement et Mme Miyako GUY, chef du bureau Immobilier, bâtiment et travaux publics à la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) ;
 
-logement et Mme Miyako GUY, chef du bureau Immobilier, bâtiment et travaux publics à la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) ;
+- M. Oussama DJEDDI, président et cofondateur de Spekty ;
 
-• M. Oussama DJEDDI, président et cofondateur de Spekty ;
+- M. Pierre PICHÈRE, journaliste au Moniteur ;
 
-## • M. Pierre PICHÈRE, journaliste au Moniteur ;
-
-• M. David RODRIGUES, juriste secteur habitat à l’association
+- M. David RODRIGUES, juriste secteur habitat à l’association
 
 Consommation, logement, cadre de vie (CLCV).
 
@@ -4466,31 +4454,29 @@ Consommation, logement, cadre de vie (CLCV).
 
 - Table ronde autour de fédérations de diagnostiqueurs immobiliers :
 
-• M. Yannick AINOUCHE, président de la Chambre des
+- M. Yannick AINOUCHE, président de la Chambre des diagnostiqueurs immobiliers Fnaim ;
 
-diagnostiqueurs immobiliers Fnaim ;
-
-## • MM. Jean-Christophe PROTAIS, président, et Raphaël
+## MM. Jean-Christophe PROTAIS, président, et Raphaël
 
 EULRY, délégué général du Syndicat interprofessionnel du diagnostic immobilier, de l’analyse et de la numérisation de l’existant (Sidiane) ;
 
-• M. Lionel JANOT, président de la Fédération interprofessionnelle du diagnostic immobilier (Fidi) ;
+- M. Lionel JANOT, président de la Fédération interprofessionnelle du diagnostic immobilier (Fidi) ;
 
-• M. Frédéric MIRABEL-CHAMBAUD, président de l’association nationale Les Diagnostiqueurs indépendants (LDI).
+- M. Frédéric MIRABEL-CHAMBAUD, président de l’association nationale Les Diagnostiqueurs indépendants (LDI).
 
 ### Mercredi 3 mai 2023
 
 - Table ronde sur la certification et la qualification :
 
-## • MM. Gérard SENIOR, président, et Éric JOST, directeur
+## MM. Gérard SENIOR, président, et Éric JOST, directeur
 
 général de Qualibat ;
 
-## • Mme Alexandra DEL MEDICO, déléguée générale de
+## Mme Alexandra DEL MEDICO, déléguée générale de
 
 Qualifelec ;
 
-• MM. Richard LOYEN, président de la commission Communication et délégué aux affaires publiques, et Teddy PUAUD, délégué général, de Qualit’EnR.
+- MM. Richard LOYEN, président de la commission Communication et délégué aux affaires publiques, et Teddy PUAUD, délégué général, de Qualit’EnR.
 
 ### Jeudi 4 mai 2023
 
@@ -4500,17 +4486,13 @@ Qualifelec ;
 
 - Table ronde sur le thème de la construction :
 
-• M. Franck PERRAUD, vice-président de la Fédération
+- M. Franck PERRAUD, vice-président de la Fédération française du bâtiment (FFB), président du conseil des professions ;
 
-française du bâtiment (FFB), président du conseil des professions ;
-
-## • MM. Jean-Christophe REPON, président, et Henry HALNA
+## MM. Jean-Christophe REPON, président, et Henry HALNA
 
 DU FRETAY, secrétaire général, de la Confédération de l’artisanat et des petites entreprises du bâtiment (Capeb) ;
 
-• M. Christophe CARESCHE, président du Conseil supérieur
-
-de la construction et de l’efficacité énergétique (CSCEE).
+- M. Christophe CARESCHE, président du Conseil supérieur de la construction et de l’efficacité énergétique (CSCEE).
 
 <!-- p. 221 -->
 <!-- entete-page: - 221 - -->
@@ -4519,17 +4501,11 @@ de la construction et de l’efficacité énergétique (CSCEE).
 
 - Table ronde sur le thème de la rénovation du parc social :
 
-• Mme Emmanuelle COSSE, présidente de l’Union sociale
+- Mme Emmanuelle COSSE, présidente de l’Union sociale pour l’habitat (USH) ;
 
-pour l’habitat (USH) ;
+- Mme Anne-Claire MIALOT, directrice générale de l’Agence nationale pour la rénovation urbaine (Anru) ;
 
-• Mme Anne-Claire MIALOT, directrice générale de l’Agence
-
-nationale pour la rénovation urbaine (Anru) ;
-
-• M. Simon MOLESIN, directeur du patrimoine à la Régie
-
-immobilière de la ville de Paris (RIVP).
+- M. Simon MOLESIN, directeur du patrimoine à la Régie immobilière de la ville de Paris (RIVP).
 
 - Schneider Electric France : M. Gilles VERMOT DESROCHES, directeur du développement durable.
 
@@ -4537,92 +4513,74 @@ immobilière de la ville de Paris (RIVP).
 
 - Table ronde sur le rôle des collectivités territoriales dans la rénovation énergétique :
 
-• M. Jean-Patrick MASSON, vice-président de Dijon métropole
+- M. Jean-Patrick MASSON, vice-président de Dijon métropole et conseiller municipal délégué de Dijon, représentant France Urbaine ;
 
-et conseiller municipal délégué de Dijon, représentant France Urbaine ;
+- Mme Anne HÉBERT, vice-présidente en charge du développement durable et de la mobilité de la Communauté de communes Côte Ouest Centre Manche, représentant Intercommunalités de France ;
 
-• Mme Anne HÉBERT, vice-présidente en charge du développement durable et de la mobilité de la Communauté de communes Côte Ouest Centre Manche, représentant Intercommunalités de France ;
+- M. Guy GEOFFROY, maire de Combs-la-Ville, président des maires de Seine-et-Marne, vice-président de l’Association des maires de France (AMF) ;
 
-• M. Guy GEOFFROY, maire de Combs-la-Ville, président des
-
-maires de Seine-et-Marne, vice-président de l’Association des maires de France (AMF) ;
-
-• M. Nicolas GARNIER, délégué général d’Amorce.
+- M. Nicolas GARNIER, délégué général d’Amorce.
 
 - Table ronde sur l’ingénierie locale :
 
-## • Mme Maryse COMBES, présidente, et M. Franck SENTIER,
+- Mme Maryse COMBES, présidente, et M. Franck SENTIER, délégué général, de la Fédération des agences locales énergie climat (Flame) ;
 
-délégué général, de la Fédération des agences locales énergie climat (Flame) ;
-
-• M. Pascal BERTEAUD, directeur général, et Mme Annabelle
+- M. Pascal BERTEAUD, directeur général, et Mme Annabelle
 
 FERRY, directrice Territoires et ville, du Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (Cerema) ;
 
 - Table ronde sur le rôle des architectes dans la rénovation énergétique :
 
-• M. Raphaël LABRUNYE, directeur de l’Ensa de Normandie,
+- M. Raphaël LABRUNYE, directeur de l’Ensa de Normandie, représentant du Collège des directeurs d’écoles d’architecture ;
 
-représentant du Collège des directeurs d’écoles d’architecture ;
-
-• Mme Marjan HESSAMFAR, vice-présidente, et M. Stéphane
+- Mme Marjan HESSAMFAR, vice-présidente, et M. Stéphane
 
 LUTARD, chargé de mission Transition écologique et maquette numérique, du Conseil national de l’ordre des architectes (CNOA) ;
 
 <!-- p. 222 -->
 <!-- entete-page: - 222 - -->
 
-• Mmes Valérie CHAROLLAIS, directrice, et Éléonore CHAMBRAS LAFUENTE, chargée de mission, de la Fédération nationale des conseils d’architecture, d’urbanisme et de l’environnement (FNCAUE).
+- Mmes Valérie CHAROLLAIS, directrice, et Éléonore CHAMBRAS LAFUENTE, chargée de mission, de la Fédération nationale des conseils d’architecture, d’urbanisme et de l’environnement (FNCAUE).
 
 ### Lundi 15 mai 2023
 
 - Table ronde sur le thème de l’isolation :
 
-• M. André DOT, président de Promotoit ;
+- M. André DOT, président de Promotoit ;
 
-• M. Philippe BOUSSEMART, président du groupement du
+- M. Philippe BOUSSEMART, président du groupement du
 
 Mur Manteau ;
 
-• Mme Élisabeth BARDET, présidente du Syndicat national
+- Mme Élisabeth BARDET, présidente du Syndicat national des fabricants d’isolants en laines minérales manufacturées (Filmm) ;
 
-des fabricants d’isolants en laines minérales manufacturées (Filmm) ;
-
-• M. Olivier SERVANT, porte-parole du collectif Isolons la
+- M. Olivier SERVANT, porte-parole du collectif Isolons la
 
 Terre
 
-• M. Jean-Claude BARBANT, directeur des affaires publiques
-
-de l’Association des industries de produits de construction (AIMCC).
+- M. Jean-Claude BARBANT, directeur des affaires publiques de l’Association des industries de produits de construction (AIMCC).
 
 - Table ronde sur le thème de l’isolation par les matériaux biosourcés :
 
-• M. Philippe LAMARQUE, président de Construire en
+- M. Philippe LAMARQUE, président de Construire en chanvre, représentant Interchanvre ;
 
-chanvre, représentant Interchanvre ;
+- MM. Olivier JOREAU, président, Jacques KNEPFLER, vice-président, et Yves HUSTACHE, secrétaire général de l’Association des industriels de la construction biosourcée (AICB) ;
 
-• MM. Olivier JOREAU, président, Jacques KNEPFLER, vice-président, et Yves HUSTACHE, secrétaire général de l’Association des industriels de la construction biosourcée (AICB) ;
-
-• Mme Coralie GARCIA, représentant le Réseau français de
-
-construction paille (RFCP).
+- Mme Coralie GARCIA, représentant le Réseau français de construction paille (RFCP).
 
 - Table ronde sur le thème des énergies :
 
-• M. Bruno CAPDORDY, vice-président, et Mme Anne-Sophie
+- M. Bruno CAPDORDY, vice-président, et Mme Anne-Sophie
 
 PERRISSIN-FABERT, déléguée générale, d’Ignes ;
 
-• Mme Cindy DEMICHEL, présidente et co-fondatrice de
+- Mme Cindy DEMICHEL, présidente et co-fondatrice de
 
 Celsius Energy, représentant le collectif France Géoénergie ;
 
-• M. Pierre DE MONTLIVAULT, président de la Fédération
+- M. Pierre DE MONTLIVAULT, président de la Fédération des services énergie environnement (Fedene) ;
 
-des services énergie environnement (Fedene) ;
-
-## • Mme Christine GOUBET-MILHAUD, présidente de l’Union
+## Mme Christine GOUBET-MILHAUD, présidente de l’Union
 
 française de l’électricité (UFE).
 
@@ -4641,43 +4599,31 @@ française de l’électricité (UFE).
 
 - Table ronde autour de sociétés d’accompagnement à la rénovation énergétique :
 
-• Mme Florence LIEVYN, responsable des affaires publiques
+- Mme Florence LIEVYN, responsable des affaires publiques chez Sonergia et membre du bureau du Groupement des professionnels des certificats d’économies d’énergie (GPCEE) ;
 
-chez Sonergia et membre du bureau du Groupement des professionnels des certificats d’économies d’énergie (GPCEE) ;
-
-• M. Pierre-Marie PERRIN, directeur des affaires publiques de
+- M. Pierre-Marie PERRIN, directeur des affaires publiques de
 
 Hellio ;
 
-• Mme Audrey ZERMATI, directrice stratégie, et M. Romain
+- Mme Audrey ZERMATI, directrice stratégie, et M. Romain
 
 RYON, directeur des affaires publiques, d’Effy ;
 
-• M. Jean-Baptiste DEVALLAND, directeur général de Teksial ;
+- M. Jean-Baptiste DEVALLAND, directeur général de Teksial ;
 
-• Mme Sylvie CHARBONNIER, secrétaire générale du syndicat Symbiote ;
+- Mme Sylvie CHARBONNIER, secrétaire générale du syndicat Symbiote ;
 
-## • M. Vincent LEGRAND, président, et Mme Leana MSIKA,
-
-responsable affaires publiques, de Dorémi.
+- M. Vincent LEGRAND, président, et Mme Leana MSIKA, responsable affaires publiques, de Dorémi.
 
 - Table ronde sur le thème de la rénovation énergétique en Outre-mer :
 
-• M. Frédéric CHANFIN, directeur du Centre d’innovation et
+- M. Frédéric CHANFIN, directeur du Centre d’innovation et de recherche du bâti tropical (Cirbat) ;
 
-de recherche du bâti tropical (Cirbat) ;
+- M. Maxence LEFÈVRE, président du Conseil régional de l’Ordre des architectes de la Réunion-Mayotte ;
 
-• M. Maxence LEFÈVRE, président du Conseil régional de
+- Mme Sabrina MATHIOT, directrice de l’Union sociale d’organismes HLM d’Outre-mer (Ushom) ;
 
-l’Ordre des architectes de la Réunion-Mayotte ;
-
-• Mme Sabrina MATHIOT, directrice de l’Union sociale
-
-d’organismes HLM d’Outre-mer (Ushom) ;
-
-• MM. Brayen SOORANNA, directeur aux Outre-mer à
-
-l’Union sociale pour l’habitat (USH), et Remy VASSEUR, responsable du département Énergie et bas carbone au sein de la direction de la maîtrise d’ouvrage de l’Union sociale pour l’habitat.
+- MM. Brayen SOORANNA, directeur aux Outre-mer à l’Union sociale pour l’habitat (USH), et Remy VASSEUR, responsable du département Énergie et bas carbone au sein de la direction de la maîtrise d’ouvrage de l’Union sociale pour l’habitat.
 
 ### Mardi 23 mai 2023
 
@@ -4694,49 +4640,41 @@ l’Union sociale pour l’habitat (USH), et Remy VASSEUR, responsable du dépar
 
 - Table ronde Innovation et start-up :
 
-• M. Hervé CHARRUE, directeur général adjoint chargé de la
+- M. Hervé CHARRUE, directeur général adjoint chargé de la recherche et du développement du Centre scientifique et technique du bâtiment (CSTB) ;
 
-recherche et du développement du Centre scientifique et technique du bâtiment (CSTB) ;
+- M. Christophe PHILIPPONNEAU, directeur général de Tipee ;
 
-• M. Christophe PHILIPPONNEAU, directeur général de Tipee ;
-
-• M. Nicolas DURAND, président-directeur général de Cozynergy.
+- M. Nicolas DURAND, président-directeur général de Cozynergy.
 
 ### Mardi 30 mai 2023
 
 - Table ronde sur le patrimoine :
 
-• M. Jean-François HÉBERT, directeur général des Patrimoines
+- M. Jean-François HÉBERT, directeur général des Patrimoines et de l’architecture ;
 
-et de l’architecture ;
+- Mme Françoise GATEL, présidente de Petites cités de caractère de France, et M. Guirec ARHANT, maire de Tréguier ;
 
-• Mme Françoise GATEL, présidente de Petites cités de
+- MM. Martin MALVY, président de Sites et cités remarquables de France, et Jacky CRUCHON, expert ;
 
-caractère de France, et M. Guirec ARHANT, maire de Tréguier ;
-
-• MM. Martin MALVY, président de Sites et cités remarquables
-
-de France, et Jacky CRUCHON, expert ;
-
-• M. Gilles ALGLAVE, président de Maisons paysannes de
+- M. Gilles ALGLAVE, président de Maisons paysannes de
 
 France ;
 
-## • M. Christophe BLANCHARD-DIGNAC, président de la
+## M. Christophe BLANCHARD-DIGNAC, président de la
 
 fédération Patrimoine-environnement ;
 
-• M. Raphaël GASTEBOIS, vice-président de l’association
+- M. Raphaël GASTEBOIS, vice-président de l’association
 
 Vieilles maisons françaises (VMF) ;
 
-• M. Christian LAPORTE, président de l’association des
+- M. Christian LAPORTE, président de l’association des
 
 Architectes du patrimoine ;
 
-• MM. Marc LOUAIL et Gabriel DE BEAUREGARD, architectes des bâtiments de France, représentant l’Association nationale des architectes des bâtiments de France;
+- MM. Marc LOUAIL et Gabriel DE BEAUREGARD, architectes des bâtiments de France, représentant l’Association nationale des architectes des bâtiments de France;
 
-• M. Julien LACAZE, président de Sites et monuments.
+- M. Julien LACAZE, président de Sites et monuments.
 
 <!-- p. 225 -->
 <!-- entete-page: - 225 - -->
@@ -4745,35 +4683,23 @@ Architectes du patrimoine ;
 
 - Table ronde sur la rénovation du parc privé et des copropriétés :
 
-• M. Alexis LAGARDE, président de l’Union nationale des
+- M. Alexis LAGARDE, président de l’Union nationale des propriétaires immobiliers (UNPI) Pays de la Loire ;
 
-propriétaires immobiliers (UNPI) Pays de la Loire ;
+- M. Loïc CANTIN, président de la Fédération nationale de l’immobilier (Fnaim) ;
 
-• M. Loïc CANTIN, président de la Fédération nationale de
+- MM. Etienne DEQUIREZ, président, et Pierre HAUTUS, délégué général, de Plurience ;
 
-l’immobilier (Fnaim) ;
+- M. Olivier SAFAR, président-adjoint de l’Union des syndicats de l’immobilier (Unis) et président de l’Unis-Grand-Paris ;
 
-## • MM. Etienne DEQUIREZ, président, et Pierre HAUTUS,
+- M. Gilles FRÉMONT, président de l’Association nationale des gestionnaires de copropriétés (ANGC) ;
 
-délégué général, de Plurience ;
+- Mme Karine OLIVIER, directrice générale du pôle services aux particuliers de Nexity ;
 
-• M. Olivier SAFAR, président-adjoint de l’Union des syndicats de l’immobilier (Unis) et président de l’Unis-Grand-Paris ;
+- Mme Laurence BATLLE, présidente de Foncia ADB France ;
 
-• M. Gilles FRÉMONT, président de l’Association nationale
+- Mme Delphine HERMAN, directrice des relations extérieures du réseau Guy Hoquet l’immobilier ;
 
-des gestionnaires de copropriétés (ANGC) ;
-
-• Mme Karine OLIVIER, directrice générale du pôle services
-
-aux particuliers de Nexity ;
-
-• Mme Laurence BATLLE, présidente de Foncia ADB France ;
-
-• Mme Delphine HERMAN, directrice des relations extérieures
-
-du réseau Guy Hoquet l’immobilier ;
-
-• MM. Pierre VITAL, président de la Fédération des promoteurs immobiliers (FPI) Nouvelle-Aquitaine, président de la commission FPI France « Réhabilitation-Extension-Rénovation » et Frank HOVORKA, directeur technique et innovation de la FPI France.
+- MM. Pierre VITAL, président de la Fédération des promoteurs immobiliers (FPI) Nouvelle-Aquitaine, président de la commission FPI France « Réhabilitation-Extension-Rénovation » et Frank HOVORKA, directeur technique et innovation de la FPI France.
 
 - Mme Agnès PANNIER-RUNACHER, ministre de la transition énergétique.
 
@@ -4819,33 +4745,29 @@ DÉPLACEMENT EN ISÈRE
 
 - Visite du chantier de l’ensemble immobilier « Triforium », L’Isle d’Abeau, en présence de :
 
-• M. Philippe Fracchiolla, directeur Transformation et prospective, Société dauphinoise pour l’habitat (SDH)
+- M. Philippe Fracchiolla, directeur Transformation et prospective, Société dauphinoise pour l’habitat (SDH)
 
-• Mme Caroline Gadou, sous-préfète de La Tour du Pin
+- Mme Caroline Gadou, sous-préfète de La Tour du Pin
 
 - Déjeuner de travail en présence de :
 
-• M. Olivier Pyot, vice-président de la Capeb 38
+- M. Olivier Pyot, vice-président de la Capeb 38
 
-• M. Thibault Richard, ancien président de la fédération BTP 38
+- M. Thibault Richard, ancien président de la fédération BTP 38
 
-• M. Pierre-Olivier Boyer, directeur des partenariats stratégiques
+- M. Pierre-Olivier Boyer, directeur des partenariats stratégiques du groupe Vicat
 
-du groupe Vicat
+- Mme Marie Wozniak, directrice de l’école nationale d’architecture de Grenoble
 
-• Mme Marie Wozniak, directrice de l’école nationale d’architecture de Grenoble
-
-• Mme Isabelle Dieu, présidente de l’ordre des architectes
+- Mme Isabelle Dieu, présidente de l’ordre des architectes
 
 Auvergne-Rhône-Alpes
 
-• M. Cyril Marion, maire de L’Isle d’Abeau.
+- M. Cyril Marion, maire de L’Isle d’Abeau.
 
 - Table ronde au Bâtiment ESP’ACE (Air climat énergie), espace de travail mutualisé entre Atmo Aura, Ageden et la SPL Alec de la grande région grenobloise et visite d’une copropriété rénovée à Saint-Martin-d’Hères, en présence de :
 
-• M. Bruno Besançon, responsable relations institutionnelles
-
-de l’Ageden
+- M. Bruno Besançon, responsable relations institutionnelles de l’Ageden
 
 -Table ronde en présence de :
 
@@ -4878,93 +4800,73 @@ DÉPLACEMENT DANS LES ALPES-MARITIMES
 
 ## - Réunion de travail avec les services préfectoraux, en présence de :
 
-• M. Philippe Loos, secrétaire général de la préfecture des
+- M. Philippe Loos, secrétaire général de la préfecture des
 
 Alpes-Maritimes – sous-préfet de Nice
 
-• M. Mathieu Eyrard, directeur adjoint délégué à la mer et au
+- M. Mathieu Eyrard, directeur adjoint délégué à la mer et au littoral (DDTM 06)
 
-littoral (DDTM 06)
+- M. Pierre-Gil Flory, directeur adjoint de la direction des interventions et de la coordination de l’État (préfecture des Alpes-Maritimes/Dice)
 
-• M. Pierre-Gil Flory, directeur adjoint de la direction des
+- Mme Sophie Le Garrec, cheffe de l’unité Air climat transition énergétique, service Énergie logement (Dreal PACA - SEL)
 
-interventions et de la coordination de l’État (préfecture des Alpes-Maritimes/Dice)
+- Mme Agnès Molines, responsable du pôle privé - habitat indigne, délégation locale de l’Anah, service Habitat et rénovation urbain (DDTM 06-SHRU)
 
-• Mme Sophie Le Garrec, cheffe de l’unité Air climat transition
-
-énergétique, service Énergie logement (Dreal PACA - SEL)
-
-• Mme Agnès Molines, responsable du pôle privé - habitat
-
-indigne, délégation locale de l’Anah, service Habitat et rénovation urbain (DDTM 06-SHRU)
-
-• Mme Armelle Simonnet-Delettre, référente Transition énergétique et climatique de la DDTM 06 (DDTM 06-Direction).
+- Mme Armelle Simonnet-Delettre, référente Transition énergétique et climatique de la DDTM 06 (DDTM 06-Direction).
 
 - Visite du Guichet énergétique de la Métropole Nice Côte d’Azur
 
 - Réunion de travail en présence des services de la Métropole Nice Côte d’Azur, en présence de :
 
-• M. Anthony Borré, 1er adjoint au maire de Nice
+- M. Anthony Borré, 1er adjoint au maire de Nice
 
 <!-- p. 229 -->
 <!-- entete-page: - 229 - -->
 
-• MM. Florian Aymonin-Roux, directeur général adjoint Transition écologique, Félix Gravel, directeur de l’environnement, Luc Bezzina, architecte, guichet métropolitain de la rénovation énergétique, Mme Mélanie Dutrieux, guichet métropolitain de la rénovation énergétique, MM. Luc Anthoons, architecte, guichet métropolitain de la rénovation énergétique, et Lionel Astrella, ingénieur, guichet métropolitain de la rénovation énergétique
+- MM. Florian Aymonin-Roux, directeur général adjoint Transition écologique, Félix Gravel, directeur de l’environnement, Luc Bezzina, architecte, guichet métropolitain de la rénovation énergétique, Mme Mélanie Dutrieux, guichet métropolitain de la rénovation énergétique, MM. Luc Anthoons, architecte, guichet métropolitain de la rénovation énergétique, et Lionel Astrella, ingénieur, guichet métropolitain de la rénovation énergétique
 
-• Mme Hélène Delmotte, directrice générale adjointe, MM. Florent Paroli, direction Habitat et territoires prioritaires, et Benoît Trescartes, service Logement à la direction de l’habitat.
+- Mme Hélène Delmotte, directrice générale adjointe, MM. Florent Paroli, direction Habitat et territoires prioritaires, et Benoît Trescartes, service Logement à la direction de l’habitat.
 
 ## - Déjeuner de travail en présence de :
 
-• M. Joseph Segura, maire de Saint-Laurent-du-Var, conseiller
+- M. Joseph Segura, maire de Saint-Laurent-du-Var, conseiller départemental
 
-départemental
+- M. Thomas Berettoni, 1er adjoint au maire de Saint-Laurent-du-Var, conseiller régional Sud
 
-• M. Thomas Berettoni, 1er adjoint au maire de Saint-Laurent-du-Var, conseiller régional Sud
+- M. Christophe Bousquet de la FPI
 
-• M. Christophe Bousquet de la FPI
+- M. Cyril Messika - co-président de la Fnaim Côte d’Azur
 
-• M. Cyril Messika - co-président de la Fnaim Côte d’Azur
+- M. Matthieu Marin, vice-président du SACA
 
-• M. Matthieu Marin, vice-président du SACA
-
-• M. Sylvain Locci, présidente de la Capeb 06.
+- M. Sylvain Locci, présidente de la Capeb 06.
 
 ## - Visite de chantier en présence de :
 
-• M. Louis Nègre, maire de Cagnes-sur-mer, 1er vice-président
+- M. Louis Nègre, maire de Cagnes-sur-mer, 1er vice-président de la Métropole
 
-de la Métropole
+- Mme Fanny Pellegrinelli, référente Sare, chargée de développement économique à la direction Stratégie et développement des entreprises à la chambre de métiers et de l’artisanat de la région Provence-Alpes-Côte d’Azur
 
-• Mme Fanny Pellegrinelli, référente Sare, chargée de développement économique à la direction Stratégie et développement des entreprises à la chambre de métiers et de l’artisanat de la région Provence-Alpes-Côte d’Azur
+- M. André Rosello, entreprise Côté face
 
-• M. André Rosello, entreprise Côté face
-
-• M. et Mme Asselin, propriétaires de la maison objet de
-
-travaux au 35 chemin du Pin de Sucre, Cagnes-sur-mer.
+- M. et Mme Asselin, propriétaires de la maison objet de travaux au 35 chemin du Pin de Sucre, Cagnes-sur-mer.
 
 - Réunion à la chambre des métiers et de l’artisanat, Saint-Laurent-du-Var en présence de :
 
-• M. Gilles Dutto, président de la chambre de niveau
+- M. Gilles Dutto, président de la chambre de niveau départemental des Alpes-Maritimes
 
-départemental des Alpes-Maritimes
+- Mme Frédérique Martin du Theil-Simonneau, responsable de section Logement et rénovation
 
-• Mme Frédérique Martin du Theil-Simonneau, responsable de
-
-section Logement et rénovation
-
-• M. Thibault Chevrier, conseiller France Renov’
+- M. Thibault Chevrier, conseiller France Renov’
 
 <!-- p. 230 -->
 <!-- entete-page: - 230 - -->
 
-• M. Patrick Nonde, coordinateur technique et partenariats
+- M. Patrick Nonde, coordinateur technique et partenariats régionaux Rénover +
 
-régionaux Rénover +
+- MM. Nicolas Domece et Anthony Schmidt, conseillers Sare
 
-• MM. Nicolas Domece et Anthony Schmidt, conseillers Sare
-
-• Mme Delphine Giagnoni-Dostert, directrice déléguée à l’économie et au territoire.
+- Mme Delphine Giagnoni-Dostert, directrice déléguée à l’économie et au territoire.
 
 ### Lundi 5 juin 2023
 

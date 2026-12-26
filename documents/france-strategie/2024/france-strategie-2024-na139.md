@@ -363,49 +363,27 @@ On définit quatre catégories de ménages, qui diffèrent selon leur RFR/part, 
 
 ### ménages « très modestes » au RFR/part inférieur à 7 100 euros/an ;
 
-### •
-
-### •
-
 ménages « modestes » au RFR/part compris entre 7 100 euros et 15 400 euros/an — à noter que les ménages modestes « gros rouleurs » bénéficient du même montant de prime à la conversion que les ménages très modestes ; ménages « intermédiaires » au RFR/part compris entre 15 400 euros et 24 900 euros/an ;
 
-### •
-
 ### ménages « supérieurs » au RFR/part supérieur à 24 900 euros/an33.
-
-### •
 
 ### Les dispositifs de soutien intégrés à l’analyse sont ceux en vigueur en mars 2024 : bonus écologique, prime à la conversion, malus sur les émissions de CO2, crédit d’impôt pour l’installation d’une borne de recharge.
 
 ### Le calcul de coûts totaux de possession tient compte des principales hypothèses suivantes :
 
-### •
-
 ### revente du véhicule au bout de dix ans, à un taux de décote identique quelle que soit la motorisation, de 80 % de la valeur d’acquisition ;
-
-### •
 
 ### taux d’actualisation privé des ménages de 10 % ;
 
 ### contenu carbone des émissions à l’échappement : 2,21 kgCO2e/L34 pour un moteur thermique, 0 kgCO2e/L pour un moteur électrique ;
 
-### •
-
-### •
-
 ### prix de l’essence à la pompe : 1,85 €/L35 (hypothèse de non-anticipation d’évolution des prix : prix maintenu constant) ;
-
-### •
 
 prix de l’électricité à domicile : 0,251 6 €/kWh, en consi-dérant que 85 % des recharges sont réalisées à domi-cile en heure creuse, à partir des tarifs réglementés de l’électricité en mai 202436 (prix maintenu constant sous hypothèse de non-anticipation de leur évolution) ;
 
 coûts d’entretien : les coûts d’entretien des véhicules électriques pourraient être 20 % à 60 % moins chers selon les sources ; nous retenons comme hypothèse -30 %, avec un coût moyen de 530 euros par an.
 
-### •
-
 coûts de l’assurance : depuis début 2024, l’avantage fiscal d’exonération de la taxe spéciale sur les conven-tions d’assurance dont bénéficiaient les voitures élec-triques a pris fin. Des coûts de réparation de l’élec-trique potentiellement supérieurs (du fait d’un poids plus élevé et des technologies plus récentes que les voitures thermiques37) pourraient se répercuter sur les contrats d’assurance. Ce surcoût devrait néanmoins être réduit à mesure que le poids des batteries dimi-nue38. Compte tenu de l’incertitude, les coûts de l’as-surance sont considérés comme équivalents quelle que soit la motorisation (630 euros/an).
-
-### •
 
 \30. Robinet A. et Gérardin M. (2022), « Voiture électrique : à quel coût ? », La Note d’analyse, n° 115, France Stratégie, novembre. 31. Pas de prise en compte de la possibilité pour les ménages de recharger leur voiture en milieu professionnel. 32. Un couple ou une personne seule sans enfants à charge correspond à une part. Chaque enfant représente 0,5 part, puis 1 part à partir du troisième. Par exemple, un couple avec deux enfants a trois parts fiscales. En 2023, le RFR correspondant à un Smic pour une personne seule est d’environ 16 000 euros (toutsurmesfi-nances.com, janvier 2024). 33. Les ménages dont le RFR/part est supérieur à 24 900 euros par an ne sont plus éligibles à la prime à la conversion mais restent éligibles au bonus écologique. Ainsi, même si en théorie les deux derniers déciles de revenu entrent dans cette catégorie, ils n’en sont pas représentatifs et sont plus susceptibles de se tourner vers des véhicules plus onéreux, et par conséquent hors du périmètre du bonus. 34. Bilan GES, Ademe. 35. À partir de Insee (2024), Prix moyens mensuels de vente au détail en métropole – Supercarburant sans plomb 95-E10 (1 litre), mai. 36. Hellowatt, mai 2024. 37. Entraînant une usure prématurée des pneus de voitures électriques et un surcoût de la main-d’oeuvre employée. 38. Et il resterait du second ordre par rapport aux économies de carburant générées par l’électrique.
 

@@ -363,9 +363,7 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 
 Ces recommandations viennent compléter les recommandations déjà émises par les juridictions financières en 2022 à l’issue de l’enquête sur la formation en alternance et du contrôle de France compétences7 pour contribuer à atteindre l’équilibre financier du système d’alternance et de formation. Les principales recommandations formulées qui n’ont pas été mises en œuvre et restent d’actualité sont les suivantes :
 
-- inscrire dans la prochaine convention d’objectifs et de performance
-
-(2023-2025) de France compétences une trajectoire financière pluriannuelle soutenable, assortie des principaux leviers pour y parvenir en dépenses et en recettes (ministère du travail, du plein emploi et de l’insertion) ;
+- inscrire dans la prochaine convention d’objectifs et de performance (2023-2025) de France compétences une trajectoire financière pluriannuelle soutenable, assortie des principaux leviers pour y parvenir en dépenses et en recettes (ministère du travail, du plein emploi et de l’insertion) ;
 
 - définir une stratégie nationale de l’alternance identifiant les objectifs prioritaires de développement et en déduire la stratégie de financement correspondante (ministères chargés du travail, de l’éducation nationale, de l’enseignement supérieur, de l’agriculture et des comptes publics) ;
 

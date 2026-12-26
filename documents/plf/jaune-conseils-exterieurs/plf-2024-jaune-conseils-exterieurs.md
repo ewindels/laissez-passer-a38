@@ -1050,13 +1050,9 @@ Le ministère de la Culture s’est doté le 10 janvier 2023 d’une nouvelle in
 
 L’instruction ministérielle précitée du 10 janvier 2023 organise, outre la définition du périmètre du dispositif d’encadrement du recours aux prestations intellectuelles par des consultants extérieurs :
 
-- Le contrôle amont du recours aux prestations intellectuelles mis en place
+- Le contrôle amont du recours aux prestations intellectuelles mis en place o au niveau des directions et services, o au niveau ministériel via la réunion d’un Comité ministériel d’engagement (CME), o et au regard du cas particulier des besoins relevant du groupe de marchandises « Conseil en stra-tégie et organisation » et/ou des accords-cadres interministériels relevant de la DITP.
 
-o au niveau des directions et services, o au niveau ministériel via la réunion d’un Comité ministériel d’engagement (CME), o et au regard du cas particulier des besoins relevant du groupe de marchandises « Conseil en stra-tégie et organisation » et/ou des accords-cadres interministériels relevant de la DITP.
-
-- Le contrôle aval des réceptions et des livrables, ainsi que l’évaluation par les bénéficiaires et les presta-
-
-taires des prestations intellectuelles réalisées.
+- Le contrôle aval des réceptions et des livrables, ainsi que l’évaluation par les bénéficiaires et les presta- taires des prestations intellectuelles réalisées.
 
 - Le pilotage et le suivi des autorisations d’engagement et des dépenses réalisées sur le périmètre du dis-positif.
 
@@ -1984,7 +1980,7 @@ Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le m
 | THE BOSTON CONSULTING GROUP ET CIE SIREN n° 722055738 Montant 324 000 € | THE BOSTON CONSULTING GROUP ET CIE SIREN n° 722055738 Montant 324 000 € |
 | --- | --- |
 | Programme | 107 |
-| Objet de la prestation | La prestation consiste à accompagner la direction de l’administration pénitentiaire en vue de : envisager les redéploiements d’effectifs qui pourraient permettre diminuer ▪ le nombre d’extractions judiciaires non-réalisées ; définir précisément les moyens en ressources humaines à mobiliser pour ▪ réaliser l’ensemble des extractions judiciaires ; proposer des pistes d’amélioration de l’organisation permettant d’optimi-▪ ser le pilotage et la gestion des extractions judiciaires ; concevoir les indicateurs permettant d’assurer un suivi renforcé de l’acti-▪ vité. |
+| Objet de la prestation | - La prestation consiste à accompagner la direction de l’administration pénitentiaire en vue de : envisager les redéploiements d’effectifs qui pourraient permettre diminuer<br>- le nombre d’extractions judiciaires non-réalisées ; définir précisément les moyens en ressources humaines à mobiliser pour<br>- réaliser l’ensemble des extractions judiciaires ; proposer des pistes d’amélioration de l’organisation permettant d’optimi-▪ ser le pilotage et la gestion des extractions judiciaires ; concevoir les indicateurs permettant d’assurer un suivi renforcé de l’acti-▪ vité. |
 | Service bénéficiaire | La Direction de l’administration pénitentiaire |
 | Date de notification | Le bon de commande a été notifié le 20 avril 2022 |
 | Date d’exécution | Du 20 avril 2022 à juillet 2022 |

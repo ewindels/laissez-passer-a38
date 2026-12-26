@@ -508,11 +508,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -992,11 +988,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1024,7 +1016,11 @@ L’État garantit ainsi aux collectivités territoriales, par le moyen de cette
 
 Par ailleurs, la loi prévoit de nombreux dispositifs en application desquels les collectivités locales et les établissements publics de coopération intercommunale à fiscalité propre sont mis à contribution par le biais de prélèvements sur leurs avances de fiscalité directe locale.
 
-Ces dispositifs, très nombreux, peuvent être classés en trois catégories en fonction de leur objet : • les prélèvements effectués au titre de dégrèvements d’impôts mis à la charge des collectivités ; • les prélèvements effectués en application d’un mécanisme de péréquation visant à réduire des écarts de ressources entre les collectivités ; • les prélèvements appliqués en vertu d’un principe général de participation des collectivités à l’équilibre des finances publiques.
+Ces dispositifs, très nombreux, peuvent être classés en trois catégories en fonction de leur objet :
+
+- les prélèvements effectués au titre de dégrèvements d’impôts mis à la charge des collectivités ;
+- les prélèvements effectués en application d’un mécanisme de péréquation visant à réduire des écarts de ressources entre les collectivités ;
+- les prélèvements appliqués en vertu d’un principe général de participation des collectivités à l’équilibre des finances publiques.
 
 Ces prélèvements, représentant un montant global d’environ 7,6 Md€, sont sans incidence sur le solde du compte d’avances. Une description des principaux prélèvements sur fiscalité est présentée au sein du rapport organique sur la situation des finances publiques locales, annexé chaque année au projet de loi de finances.
 
@@ -1362,11 +1358,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

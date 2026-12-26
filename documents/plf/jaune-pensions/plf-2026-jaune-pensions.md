@@ -1510,9 +1510,7 @@ Durée de référenc e
 
 - La durée de référence permettant d’obtenir le taux plein est identique à celle du régime général, depuis 2008 (169 trimestres - soit 42 ans et trois mois - pour la génération née en 1962, qui a atteint 62 ans en 2024). Cette durée de référence augmente depuis la génération née entre le 1er janvier et le 31 août 1961, selon un rythme accéléré par la LFRSS pour 2023, d’un trimestre supplémentaire pour les générations nées entre le 1er septembre 1961 et le 31 décembre 1962, puis d’un trimestre supplémentaire par génération jusqu’à la génération 1965, pour laquelle elle atteindra 172 trimestres (soit 43 ans). La durée de services et bonifications exigée des fonctionnaires qui remplissent les conditions de liquidation d'une pension avant l'âge d’ouverture des droits est celle exigée des fonctionnaires atteignant cet âge l'année à compter de laquelle la liquidation anticipée peut intervenir.
 
-- La durée de liquidation est égale à la durée de service réalisée en tant que fonctionnaire,
-
-augmentée des éventuelles bonifications.
+- La durée de liquidation est égale à la durée de service réalisée en tant que fonctionnaire, augmentée des éventuelles bonifications.
 
 Décote et surcote
 
@@ -2002,9 +2000,7 @@ En matière de retraite, les règles sont très largement alignées sur celles a
 
 Le montant de la pension des ouvriers rémunérés sur la base d’un salaire national (moins de 4 % des cas) est égal à :
 
-- 75 % × (nombre de trimestres acquis en durée de services et bonifications / nombre de trimestres requis pour sa génération) × traitement indiciaire brut effectivement détenu pendant 6 mois avant radiation des contrôles ×
-
-éventuellement décote ou surcote ;
+- 75 % × (nombre de trimestres acquis en durée de services et bonifications / nombre de trimestres requis pour sa génération) × traitement indiciaire brut effectivement détenu pendant 6 mois avant radiation des contrôles × éventuellement décote ou surcote ;
 
 Pour les ouvriers rémunérés en fonction des salaires pratiqués dans l’industrie, le montant de la pension est égal à :
 
@@ -2141,12 +2137,12 @@ I. Données juridiques
 <!-- tableau id=p082-t159 pages=82 -->
 56 Le décret n°2023-435 du 3 juin 2023 transpose les dispositions de la LFRSS pour 2023 au régime du FPSOEIE.
 
-|  | • Pour les ouvriers rémunérés sur la base d’un salaire national : 75 % |  |  |  |  |
+|  | Pour les ouvriers rémunérés sur la base d’un salaire national : 75 % |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  | × (durée de services et bonifications / durée de référence) × |  | Recettes : | 2 | 112 M€ |
 |  | traitement indiciaire effectivement détenu au moins pendant 6 | 0,9% |  |  | Cotisations salariales |
 | Formule de calcul de la | mois avant la radiation des contrôles. | 4,5% | 3,4% |  |  |
-|  | • Pour les ouvriers rémunérés en fonction des salaires pratiqués dans | 2,6% | 11,1% |  | Contributions |
+|  | Pour les ouvriers rémunérés en fonction des salaires pratiqués dans | 2,6% | 11,1% |  | Contributions |
 | pension | l’industrie : 75 % × (durée de services et bonifications / durée de référence) × 1,759 × salaire horaire à la date de radiation des contrôles × coefficient de majoration (art. 14 du décret n° 2004- |  |  |  | employeurs Subvention (BG + BA) |
 | › | 1056). |  | 77,5% |  | RATOCEM |
 | ›› Revalorisation des pensions | Revalorisation en 2024 : + 5,3 % au 1er janvier pour les pensions de retraite ; + 4,6 % au 1er avril pour les pensions d’invalidité. |  |  |  | Compensation |
@@ -2180,9 +2176,7 @@ Le régime couvre un champ très étendu puisqu’il s’adresse à :
 
 - les agents titulaires sans droit à pension (TSD) qui quittent leur emploi sans remplir les conditions requises pour bénéficier d’une pension du régime spécial auprès duquel ils étaient affiliés ;
 
-- les agents non titulaires ou les salariés de certaines entreprises publiques ou semi-publiques
-
-(La Poste59, industries électriques et gazières, secteur audiovisuel public, Banque de France,
+- les agents non titulaires ou les salariés de certaines entreprises publiques ou semi-publiques (La Poste59, industries électriques et gazières, secteur audiovisuel public, Banque de France,
 
 [^58]: 58 Les fonctionnaires titulaires des collectivités locales sont affiliés à la CNRACL. En l’état de la réglementation, s’ils ont une activité réduite, en dessous de 28 heures par semaine, ils sont affiliés à la Cnav et à l’Ircantec.
 
@@ -2550,11 +2544,19 @@ Figure 31 : Panorama des réformes conduites jusqu’en 2023
 
 Réforme de 1993
 
-▪ Passage de 37,5 à 40 ans entre 1993 et 2003 de la durée d’assurance minimale pour obtenir une retraite au taux plein (sans décote) au rythme d’un trimestre supplémentaire par an ▪ Passage au calcul du salaire moyen de carrière des 10 aux 25 meilleures années en 2008 (au rythme de +1 année par an) ▪ Indexation des pensions et des salaires portés au compte sur l’inflation au lieu de la progression du salaire moyen, plus dynamique.
+- Passage de 37,5 à 40 ans entre 1993 et 2003 de la durée d’assurance minimale pour obtenir une retraite au taux plein (sans décote) au rythme d’un trimestre supplémentaire par an
+- Passage au calcul du salaire moyen de carrière des 10 aux 25 meilleures années en 2008 (au rythme de +1 année par an)
+- Indexation des pensions et des salaires portés au compte sur l’inflation au lieu de la progression du salaire moyen, plus dynamique.
 
-▪ Initialisation de la conv ergence des régimes spéciaux (SNCF, RATP, IEG…) sur la fonction publique (passage à 40 puis 41 annuités, instauration de la décote / surcote, suppression de certains départs anticipés et bonifications pour les nouveaux recrutements, indexation des pensions sur les prix …) ▪ Autres mesures (cumul emploi retraite au-delà de 65 ans, âge de la mise à la retraite d’officerepoussé à 70 ans etc.)
+- Initialisation de la conv ergence des régimes spéciaux (SNCF, RATP, IEG…) sur la fonction publique (passage à 40 puis 41 annuités, instauration de la décote / surcote, suppression de certains départs anticipés et bonifications pour les nouveaux recrutements, indexation des pensions sur les prix …)
+- Autres mesures (cumul emploi retraite au-delà de 65 ans, âge de la mise à la retraite d’officerepoussé à 70 ans etc.)
 
-▪ Allongement de la durée d’assurance au-delà de 2020 pour la porter à 43 ans dès la génération 1973 ▪ Hausse des taux de cotisation et fiscalisationdes majorations de pensions de 10% pour 3 enfants ▪ Décalage de la date de rev alorisation des pensions d’avril à octobre ▪ Mise en place du compte pénibilité (secteur privé) ▪ Elargissementdes périodes réputées cotiséespour le bénéfice de la retraite anticipéepour longue carrière ▪ Approfondissement du  droit  à  l’information et extension de la retraite anticipée pour handicap (cf. partie III.3.b.3)
+- Allongement de la durée d’assurance au-delà de 2020 pour la porter à 43 ans dès la génération 1973
+- Hausse des taux de cotisation et fiscalisationdes majorations de pensions de 10% pour 3 enfants
+- Décalage de la date de rev alorisation des pensions d’avril à octobre
+- Mise en place du compte pénibilité (secteur privé)
+- Elargissementdes périodes réputées cotiséespour le bénéfice de la retraite anticipéepour longue carrière
+- Approfondissement du droit à l’information et extension de la retraite anticipée pour handicap (cf. partie III.3.b.3)
 
 Plan de réforme prév oyant notamment l’alignement des retraites du secteur public et des régimes spéciaux sur celles du priv é, réformées en
 
@@ -2562,11 +2564,23 @@ Plan de réforme prév oyant notamment l’alignement des retraites du secteur p
 
 Réforme de 2023
 
-▪ Instauration d’une règle d’augmentation de la durée d’assurance minimale en fonction des gains d’espérance de v ie : partage un tiers / deux tiers des gains de longévité entre le temps passé à la retraite (1/3) et le temps passé en activité(2/3). Hausse de la DAR à 41 annuités en 2012, puis stabilité du ratio durée d’activité/duréede retraite. ▪ Introduction de la surcote en 2003 pour inciter au report de l’âge de la retraite ▪ Instauration de la décote pour les fonctionnaires et réduction du taux de décote au régime général ▪ Ouv erture du départ anticipé pour carrière longue et régularisation de trimestres travaillés anciens (aide familialou rachat d’années d’études) ▪ Logique de conv ergence du régime de la fonction publique av ec le régime général (alignement de la durée d’assurance, des règles de revalorisation, mécanismede décote/surcote).
+- Instauration d’une règle d’augmentation de la durée d’assurance minimale en fonction des gains d’espérance de v ie : partage un tiers / deux tiers des gains de longévité entre le temps passé à la retraite (1/3) et le temps passé en activité(2/3). Hausse de la DAR à 41 annuités en 2012, puis stabilité du ratio durée d’activité/duréede retraite.
+- Introduction de la surcote en 2003 pour inciter au report de l’âge de la retraite
+- Instauration de la décote pour les fonctionnaires et réduction du taux de décote au régime général
+- Ouv erture du départ anticipé pour carrière longue et régularisation de trimestres travaillés anciens (aide familialou rachat d’années d’études)
+- Logique de conv ergence du régime de la fonction publique av ec le régime général (alignement de la durée d’assurance, des règles de revalorisation, mécanismede décote/surcote).
 
-▪ Recul progressif de l’âge de départ en retraite : à partir du 1er juillet2011 , l’âge de de départ en retraite augmente de 4 mois par génération jusqu’à62 ans (en 2017) ▪ Passage de l’âge du départ au taux plein de 65 ans à 67 ans ▪ Fixation par décret de la durée d’assurance requise pour assurer le respect de la règle fixée en 2003 à partir des assurés nés en 1953 ▪ Prise en compte de la pénibilité du trav ail : départ anticipé à 60 ans au taux plein lorsque l’incapacité physiqueest égale ou supérieure à 10% ▪ Dispositif « Carrières longues » prolongé et élargi pour les personnes qui ont commencé à travailler tôt avec une durée d’assuranceélevée ▪ Poursuite de la logique de conv ergence de la fonction publique av ec le régime général (extinction du dispositif de départ anticipé pour les parents de trois enfants, réforme du minimum garanti et hausse du taux de cotisationsalarial de 7,85% à 10,55%).
+- Recul progressif de l’âge de départ en retraite : à partir du 1er juillet2011 , l’âge de de départ en retraite augmente de 4 mois par génération jusqu’à62 ans (en 2017)
+- Passage de l’âge du départ au taux plein de 65 ans à 67 ans
+- Fixation par décret de la durée d’assurance requise pour assurer le respect de la règle fixée en 2003 à partir des assurés nés en 1953
+- Prise en compte de la pénibilité du trav ail : départ anticipé à 60 ans au taux plein lorsque l’incapacité physiqueest égale ou supérieure à 10%
+- Dispositif « Carrières longues » prolongé et élargi pour les personnes qui ont commencé à travailler tôt avec une durée d’assuranceélevée
+- Poursuite de la logique de conv ergence de la fonction publique av ec le régime général (extinction du dispositif de départ anticipé pour les parents de trois enfants, réforme du minimum garanti et hausse du taux de cotisationsalarial de 7,85% à 10,55%).
 
-▪ Recul progressif de l’âge de départ en retraite: à partir du 1er septembre 2023, l’âge de départ en retraite augmente de trois mois par génération jusqu’à 64 ans (pour les générations 1968 et suivantes) ▪ Accélération de la hausse de la durée d’assurance prév ue en 2014: la durée d’assurancede 43 ans pour le taux plein est atteinte dès la génération 1965 ▪ Dispositif  «  carrières longues  » adapté et élargi, avec la création de nouvelles bornes : départ possibleà 58, 60, 62 ou 63 ans pour un début d’activité avant 16, 18, 20 ou 21 ans. Elargissement des trimestres réputés cotiséspour bénéficierdu dispositif ▪ Extension de la retraite progressiv e à tous les régimes et possibilité de constituer des droits à retraite en cumul emploi -retraite
+- Recul progressif de l’âge de départ en retraite: à partir du 1er septembre 2023, l’âge de départ en retraite augmente de trois mois par génération jusqu’à 64 ans (pour les générations 1968 et suivantes)
+- Accélération de la hausse de la durée d’assurance prév ue en 2014: la durée d’assurancede 43 ans pour le taux plein est atteinte dès la génération 1965
+- Dispositif « carrières longues » adapté et élargi, avec la création de nouvelles bornes : départ possibleà 58, 60, 62 ou 63 ans pour un début d’activité avant 16, 18, 20 ou 21 ans. Elargissement des trimestres réputés cotiséspour bénéficierdu dispositif
+- Extension de la retraite progressiv e à tous les régimes et possibilité de constituer des droits à retraite en cumul emploi -retraite
 
 ###### La fermeture de dispositifs spécifiques à la fonction publique et le
 
@@ -3056,7 +3070,7 @@ Cette dernière réforme a par ailleurs supprimé la clause d’achèvement, per
 
 À l’instar du régime général, la loi du 21 août 2003 a instauré un double mécanisme de modulation du montant de la pension en fonction de la durée d’assurance tous régimes, qui a pour finalité d’inciter les fonctionnaires à prolonger leur durée d’activité, tout en assurant une liberté de choix individuel de la date de départ en retraite qui soit neutre financièrement pour le régime : une minoration (décote) et une majoration (surcote).
 
-#### • La décote
+#### La décote
 
 <!-- p. 115 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 115 -->
@@ -3122,7 +3136,7 @@ Le dispositif de la surcote dans les régimes de la fonction publique est donc a
 
 Il est à noter que ce mécanisme de surcote n’est pas ouvert aux militaires, eu égard à leurs limites d’âge plus basses.
 
-#### • La « surcote famille »
+#### La « surcote famille »
 
 Le III de l’article 11 de la loi de financement rectificative de la sécurité sociale pour 2023 crée à l’article L. 14 du CPCMR, une surcote ouverte dès l’année précédant l’âge d’ouverture des droits des fonctionnaires sédentaires, lorsque celui-ci est égal ou supérieur à 63 ans, pour l’ensemble des fonctionnaires ayant bénéficié d’une bonification de durée de services ou d’une majoration de durée d’assurance au titre de la naissance, de l’adoption ou de l’éducation d’enfants et ayant acquis une durée d’assurance au moins égale à celle requise pour obtenir le taux plein.
 
@@ -3132,7 +3146,7 @@ Après plusieurs modifications quant aux dates de revalorisation des pensions (a
 
 Les revalorisations des pensions de retraite et d’invalidité sur la période récente sont explicitées en partie V.3.a du présent rapport.
 
-#### • Le départ anticipé pour carrière longue, dispositif applicable aux salariés du régime général comme aux fonctionnaires
+- Le départ anticipé pour carrière longue, dispositif applicable aux salariés du régime général comme aux fonctionnaires
 
 La retraite anticipée pour les « carrières longues », dispositif ouvert aux salariés du régime général comme aux fonctionnaires, permet aux assurés ayant démarré leur activité très jeune de partir à la retraite avant l’âge normal d’ouverture des droits (64 ans pour les générations 1968 et suivantes), sous réserve d’avoir validé une durée d’assurance suffisamment longue auprès des régimes d’assurance vieillesse.
 
@@ -3172,7 +3186,7 @@ La durée d’assurance (cotisée ou réputée cotisée) nécessaire pour béné
 
 Sont désormais pris en compte au titre des trimestres cotisés, dans la limite de 4 trimestres les trimestres au cours desquels le fonctionnaire a été affilié à l’assurance vieillesse du parent au foyer ou à l’assurance vieillesse pour les aidants, ou au cours desquels il remplissait les conditions d’affiliation à celles-ci tout en demeurant affilié à son régime spécial ;
 
-#### • Création d’un nouvel âge de liquidation anticipé à 63 ans pour un début d’activité avant
+- Création d’un nouvel âge de liquidation anticipé à 63 ans pour un début d’activité avant
 
 21 ans pour les générations nées à compter du 1er janvier 1965.78
 
@@ -3305,7 +3319,7 @@ aucune demande de rachat ne peut intervenir après la date de mise à la retrait
 
 La loi du 20 janvier 2014 a introduit, quant à elle, la possibilité de réduire le coût du rachat de trimestres au titre des années d’études. En fonction de la formule de rachat choisie, une réduction forfaitaire par trimestre de 440 €, 930 € ou 1 380 € est appliquée si la demande porte sur une période de formation initiale et qu'elle est présentée au plus tard le 31 décembre de la dixième année civile suivant la fin des études auxquelles cette période se rattache. Cette dernière condition a toutefois été remplacée par une condition d’âge par la LFSS pour 2024 : le coût du rachat de trimestres au titre des années d’études peut être abaissé si la demande de rachat est effectuée avant un âge80que le pouvoir réglementaire a fixé au quarantième anniversaire.
 
-#### • La possibilité de cotiser au-delà de la quotité travaillée pour les agents à temps partiel
+- La possibilité de cotiser au-delà de la quotité travaillée pour les agents à temps partiel
 
 La possibilité de cotiser sur une assiette de rémunération équivalente à un temps plein a été ouverte dès 1993 pour les salariés du secteur privé employés à temps plein, qui passaient à temps partiel. Elle permet d’augmenter le salaire pris en compte dans le calcul de la pension lors de la liquidation.
 
@@ -3458,7 +3472,7 @@ Les régimes de retraite des fonctionnaires conservent des spécificités, en ra
 
 Les réformes engagées depuis 2003 ont progressivement aligné les conditions d’âge d’ouverture des droits sur celles du régime général (cf. partie III.1). Quelques spécificités demeurent pour certaines catégories de fonctionnaires, qui peuvent bénéficier de départs à la retraite anticipés (cf. partie III.3). En outre, à l’inverse des salariés affiliés au régime général, les fonctionnaires sont soumis à des limites d’âge au-delà desquelles ils sont, hors exception, mis à la retraite d’office.
 
-#### • Âges d’ouverture des droits à pension de retraite
+#### Âges d’ouverture des droits à pension de retraite
 
 Le bénéfice d’une pension du régime de la fonction publique est subordonné à une condition d’âge, fixée à l’article L. 24 du CPCMR.
 
@@ -3475,7 +3489,7 @@ les fonctionnaires civils de catégorie « super-active », sous-ensemble de la 
 
 les militaires ne sont pas soumis à une condition d’âge stricto sensu mais doivent avoir accompli 27 ans de services effectifs pour les officiers ou 17 ans de services effectifs pour les militaires du rang et les sous-officiers (pour les départs à la retraite postérieurs au 1er janvier 2015).
 
-#### • Limite d’âge dans les régimes de la fonction publique
+#### Limite d’âge dans les régimes de la fonction publique
 
 La limite d’âge des fonctionnaires est régie par la section 1 « Limite d’âge » du chapitre VI du livre 5 du code général de la fonction publique (CGFP). Pour les fonctionnaires sédentaires, son article L. 556-1 la fixe à 67 ans.
 
@@ -3907,7 +3921,7 @@ La bonification d’un an par enfant (articles L. 12 b du CPCMR et 15-2° du dé
 
 La bonification est accordée à l’agent qui a réduit son activité dans le cadre d’un temps partiel de droit pour élever un enfant (article R. 13 du CPCMR, modifié par le décret n° 2010-1741 du 30 décembre 2010). Dans ce cas, la réduction d'activité est valable pour la bonification si la durée continue de service à temps partiel est d'au moins 4 mois pour une quotité de temps de travail de 50 %, 5 mois pour une quotité de 60 %, 7 mois pour une quotité de 70 %.
 
-#### • Majoration de durée d’assurance d’un semestre et validation gratuite des périodes d’interruption pour les enfants nés à compter du 1er janvier 2004
+- Majoration de durée d’assurance d’un semestre et validation gratuite des périodes d’interruption pour les enfants nés à compter du 1er janvier 2004
 
 S’agissant des enfants nés ou adoptés après le 1er janvier 2004, la bonification d’un an par enfant est remplacée :
 
@@ -3917,7 +3931,7 @@ pour les pères et les mères, par un nouveau dispositif de validation, à titre
 
 L’article L. 9 ter du CPCMR prévoit toutefois un mécanisme de coordination entre ces deux dispositifs : la majoration de durée d’assurance ne peut se cumuler avec la durée d’assurance validée à titre gratuit lorsque cette dernière est supérieure ou égale à six mois.
 
-#### • Majoration de durée d’assurance des parents d’un enfant handicapé
+- Majoration de durée d’assurance des parents d’un enfant handicapé
 
 Les parents élevant à leur domicile un enfant handicapé de moins de 20 ans, dont l’invalidité est d’au moins 80 %, bénéficient d’une majoration de durée d’assurance d’un trimestre par période d’éducation de 30 mois, dans la limite de 4 trimestres (article L. 12 ter CPCMR ou l’article 21-II du décret n°2003-1306 du 26 décembre 2003).
 
@@ -4083,7 +4097,7 @@ gain moyen associé, dans les 3 fonctions publiques
 
 Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL
 
-###### • Les majorations du montant de la pension
+###### Les majorations du montant de la pension
 
 1) La majoration de pension des parents d’au moins trois enfants
 
@@ -4309,7 +4323,7 @@ L’article 201 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 20
 
 compenser la mise en extinction de l’indemnité temporaire de retraite. Par ailleurs, est introduit sous certaines conditions un dispositif de montant garanti pour ces territoires si l’agent en poste dans ces territoires au 1er janvier 2024, s’il a adhéré à la sur-cotisation de sorte que la somme de la liquidation de la sur-cotisation volontaire additionnée du montant d’ITR éventuellement perçu ne puisse être inférieure à 4 000 € annuels.
 
-###### • Le cumul emploi-retraite
+###### Le cumul emploi-retraite
 
 Les personnes titulaires d’une pension civile ou militaire ne sont pas soumises aux dispositions de droit commun relatives au cumul emploi-retraite (CER) prévues par le code de la sécurité sociale (article L. 161-22). Elles bénéficient d’un régime autonome et spécifique de cumul, dont les modalités sont prévues par les articles L. 84 et suivants du CPCMR.
 
@@ -4390,7 +4404,7 @@ Des données statistiques plus détaillées sont présentés dans le focus thém
 
 Pensions annexé au projet de loi de finances pour 2014 (partie V.3) : il présente les caractéristiques des pensionnés en situation de cumul et des indications sur les nouveaux droits à retraite acquis par le CER.
 
-###### • La prise en charge des ayants cause : la pension de réversion
+- La prise en charge des ayants cause : la pension de réversion
 
 Lors du décès d’un fonctionnaire en activité ou retraité, ses ayants cause (conjoint survivant, ex-conjoint divorcé et/ou enfants) peuvent prétendre, sous certaines conditions, à une pension de réversion ou d’orphelin (articles L. 38 et suivants du CPCMR et articles 40 et suivants du décret n° 2003-1306 du 26 décembre 2003).
 
@@ -4400,7 +4414,7 @@ Ce dispositif est plafonné. Ainsi, le total des pensions attribuées au conjoin
 
 Depuis la loi n° 2013-404 du 17 mai 2013 ouvrant le mariage aux couples de personnes de même sexe, les enfants orphelins adoptés par un couple de même sexe peuvent bénéficier d'une fraction de la pension de retraite revenant à un parent ou conjoint décédé.
 
-#### • Les droits du conjoint survivant
+#### Les droits du conjoint survivant
 
 La prise en charge des conjoints survivants par le régime de retraite de la fonction publique obéit à une logique différente de celle du régime général : une logique de redistribution ou de solidarité pour le régime général, une logique patrimoniale pour la fonction publique.
 
@@ -4447,7 +4461,7 @@ L’article 162 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 20
 
 La retraite des militaires est régie, tout comme celle des fonctionnaires de l’État, par le CPCMR. Toutefois, la pension militaire connaît certains aménagements, historiquement dus aux particularités du métier et notamment à la nécessité de conserver une moyenne d'âge basse au sein des unités opérationnelles. La rotation relativement rapide des effectifs est ainsi favorisée par des conditions de départ en retraite qui peuvent faciliter la reprise d’une seconde carrière.
 
-#### • La possibilité de liquider une pension à jouissance immédiate
+- La possibilité de liquider une pension à jouissance immédiate
 
 Contrairement aux fonctionnaires civils, les militaires ont la possibilité de liquider leur pension avant d’atteindre l’âge d’ouverture des droits (AOD), sous réserve qu’ils justifient d’une certaine durée de services.
 
@@ -4474,7 +4488,7 @@ En vertu des 2°, 3° et 4° de l’article L. 25 du CPCMR, les militaires qui n
 <!-- p. 161 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 161 -->
 
-#### • Le calcul de la pension
+#### Le calcul de la pension
 
 Le calcul de la pension des militaires est identique à celui des fonctionnaires civils, à savoir pour une carrière complète, 75 % de la solde correspondant au grade détenu depuis 6 mois au moins avant le départ en retraite.
 
@@ -4527,7 +4541,7 @@ Enfin, sur la base de l’autorisation à légiférer par ordonnance prévue à 
 
 ###### Les départs anticipés dans de multiples situations
 
-#### • Le maintien d’âges de départ anticipé pour certaines catégories dites actives
+- Le maintien d’âges de départ anticipé pour certaines catégories dites actives
 
 Sont classés dans la catégorie active les emplois présentant un risque particulier (dangerosité, insalubrité…) ou des fatigues exceptionnelles.
 
@@ -5023,7 +5037,7 @@ PARTIE IV : PRINCIPALES DONNEES
 
 ### Montant moyen des pensions : une progression supérieure à celle des prix
 
-#### • Évolution globale
+#### Évolution globale
 
 ###### 1) L’évolution de la pension moyenne du stock est supérieure à l’évolution des prix
 
@@ -8503,7 +8517,12 @@ Vérification des droits acquis et calcul du montant de la retraite d'un assuré
 <!-- p. 277 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique ANNEXES 277 -->
 
-• En cas de radiation des cadres par atteinte de la limite d'âge (65 ans (67 ans à terme) pour les catégories sédentaires, 60 ans (62 ans) pour un certain nombre de corps classés en catégorie active et 55 ans (57 ans) pour des corps particuliers) ; • En cas d'admission à la retraite à la demande de l'agent sous condition de l’atteinte de l'âge d'ouverture des droits (60 ans pour les sédentaires, 55 ou 50 ans pour les agents ayant accomplis 15 ans de services actifs) ; • En cas de départ anticipé pour carrière longue, avant soixante ans, possible lorsqu'un fonctionnaire justifie, dans ce régime et le cas échéant dans les autres régimes obligatoires, d'une durée cotisée égale à la durée d’assurance exigée pour atteindre le taux plein l’année de ses 60 ans, augmentée de 0 à 8 trimestres selon l'âge de l'agent ; • En cas de départ à la retraite anticipé pour cause d'invalidité, possible lorsque le fonctionnaire n'a pas pu être reclassé dans un emploi compatible avec son état de santé ; • En cas de départ anticipé, possible sous certaines conditions pour les fonctionnaires handicapés atteints d’une incapacité permanente d’au moins 50 % ; • En cas de départ anticipé, possible lorsque le fonctionnaire civil est parent de trois enfants vivants, ou décédés par faits de guerre, ou d'un enfant vivant, âgé de plus d'un an et atteint d'une invalidité égale ou supérieure à 80 %, à condition qu'il ait, pour chaque enfant, interrompu son activité dans certaines conditions. Ce dispositif est fermé pour les titulaires ne respectant pas ces conditions au 1er janvier 2012.
+- En cas de radiation des cadres par atteinte de la limite d'âge (65 ans (67 ans à terme) pour les catégories sédentaires, 60 ans (62 ans) pour un certain nombre de corps classés en catégorie active et 55 ans (57 ans) pour des corps particuliers) ;
+- En cas d'admission à la retraite à la demande de l'agent sous condition de l’atteinte de l'âge d'ouverture des droits (60 ans pour les sédentaires, 55 ou 50 ans pour les agents ayant accomplis 15 ans de services actifs) ;
+- En cas de départ anticipé pour carrière longue, avant soixante ans, possible lorsqu'un fonctionnaire justifie, dans ce régime et le cas échéant dans les autres régimes obligatoires, d'une durée cotisée égale à la durée d’assurance exigée pour atteindre le taux plein l’année de ses 60 ans, augmentée de 0 à 8 trimestres selon l'âge de l'agent ;
+- En cas de départ à la retraite anticipé pour cause d'invalidité, possible lorsque le fonctionnaire n'a pas pu être reclassé dans un emploi compatible avec son état de santé ;
+- En cas de départ anticipé, possible sous certaines conditions pour les fonctionnaires handicapés atteints d’une incapacité permanente d’au moins 50 % ;
+- En cas de départ anticipé, possible lorsque le fonctionnaire civil est parent de trois enfants vivants, ou décédés par faits de guerre, ou d'un enfant vivant, âgé de plus d'un an et atteint d'une invalidité égale ou supérieure à 80 %, à condition qu'il ait, pour chaque enfant, interrompu son activité dans certaines conditions. Ce dispositif est fermé pour les titulaires ne respectant pas ces conditions au 1er janvier 2012.
 
 Limite d’âge
 

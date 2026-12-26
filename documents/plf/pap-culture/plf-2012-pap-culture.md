@@ -946,9 +946,7 @@ Les rapports d’opérations archéologiques (programmées et préventives) cont
 
 Le titre II du livre V du code du patrimoine organise l'archéologie préventive en deux étapes :
 
-- les diagnostics, financés par la redevance d'archéologie préventive (RAP) et confiés à des opérateurs publics
-
-(INRAP ou services agréés de collectivités territoriales), visent à attester l'existence de vestiges sur l'emprise des travaux projetés et à évaluer la nécessité ou non de leurs fouilles préalables ;
+- les diagnostics, financés par la redevance d'archéologie préventive (RAP) et confiés à des opérateurs publics (INRAP ou services agréés de collectivités territoriales), visent à attester l'existence de vestiges sur l'emprise des travaux projetés et à évaluer la nécessité ou non de leurs fouilles préalables ;
 
 - les fouilles archéologiques, financées par les aménageurs au prix du marché, peuvent être confiées à l'INRAP ou à d'autres opérateurs publics ou privés agréés.
 
@@ -7573,9 +7571,7 @@ Après opérations de déversements en provenance de l’action 224.07 « Foncti
 
 Les principales évolutions entre crédits directs et crédits en coût complet pour 2012 sont les suivantes :
 
-- l’action 131.01 passe de 718,94 M€ à 751,14 M€. Ceci est dû notamment au déversement de l’action 224.07
-
-(32,02 M€) qui comprend les personnels de la DGCA et des DRAC, et les crédits de fonctionnement des DRAC contribuant à la réalisation de cette politique ;
+- l’action 131.01 passe de 718,94 M€ à 751,14 M€. Ceci est dû notamment au déversement de l’action 224.07 (32,02 M€) qui comprend les personnels de la DGCA et des DRAC, et les crédits de fonctionnement des DRAC contribuant à la réalisation de cette politique ;
 
 - l’action 131.02 passe de 69,35 M€ à 111,79 M€. Cette augmentation s’explique principalement par le déversement des coûts de fonctions de soutien de l’action (42,09 M€ en provenance de l’action 224.07).
 
@@ -7967,15 +7963,11 @@ Les 115 établissements d'enseignement supérieur placés sous sa tutelle ou son
 
 - l'architecture, le patrimoine et les musées : 19 874 étudiants, dont les 18 360 étudiants des 20 écoles d'architecture, qui constituent le secteur le plus important en termes d'effectifs, et de l'école de Chaillot (département formation de la cité de l’architecture et du patrimoine) (100 étudiants) ; 1 514 étudiants pour le patrimoine et les musées : institut national du patrimoine (141 étudiants) ; école du Louvre (1 373 étudiants). L'enseignement de l'architecture, aligné sur le LMD depuis 2005, connaît une évolution rapide et structurante grâce à de nombreux partenariats universitaires et à la vitalité du secteur recherche des écoles d’architecture. Le doctorat en architecture est ainsi proposé dans 11 des 20 écoles d'architecture et concerne 120 doctorants en 2010-2011. Le diplôme de restaurateur du patrimoine délivré par l'institut national du patrimoine (INP), reconnu au grade de master en 2005, et le diplôme de seconde année de deuxième cycle de l’école du Louvre en 2006, ont été renouvelés à ce grade en 2010, à l'issue de l'expertise de l'agence d’évaluation de la recherche et de l'enseignement supérieur (AERES) ;
 
-- les arts plastiques : 10 524 étudiants. Ce réseau compte désormais 45 établissements dont les 5 écoles
-
-(1 501 étudiants) préparant à des diplômes spécifiques (ENSBA, ENSAD, ENSCI, ENSP à Arles, Le Fresnoy) ; 6 écoles nationales supérieures d’art en région (1 049 étudiants) et 10 établissements publics nationaux, l’école multimédia du Fresnoy, 31 EPCC (créés en 2010 par regroupement d’établissements) et 3 écoles restées territoriales à ce jour. Par ailleurs, 47 écoles territoriales accueillent 7 974 étudiants. S'agissant des diplômes de sortie des écoles d'art, l’AERES a organisé en 2010 plusieurs campagnes d'évaluation des formations dispensées dans les écoles. Chaque établissement concerné a vu les formations qu’il a présentées reconnues au grade de master ;
+- les arts plastiques : 10 524 étudiants. Ce réseau compte désormais 45 établissements dont les 5 écoles (1 501 étudiants) préparant à des diplômes spécifiques (ENSBA, ENSAD, ENSCI, ENSP à Arles, Le Fresnoy) ; 6 écoles nationales supérieures d’art en région (1 049 étudiants) et 10 établissements publics nationaux, l’école multimédia du Fresnoy, 31 EPCC (créés en 2010 par regroupement d’établissements) et 3 écoles restées territoriales à ce jour. Par ailleurs, 47 écoles territoriales accueillent 7 974 étudiants. S'agissant des diplômes de sortie des écoles d'art, l’AERES a organisé en 2010 plusieurs campagnes d'évaluation des formations dispensées dans les écoles. Chaque établissement concerné a vu les formations qu’il a présentées reconnues au grade de master ;
 
 - le spectacle vivant : 3 550 étudiants, avec les deux conservatoires nationaux supérieurs de musique et danse (Paris et Lyon, respectivement 1 319 et 552 étudiants) ; le conservatoire national supérieur d'art dramatique (90) et l'école du théâtre national de Strasbourg (49) ; l'école du ballet de l'Opéra de Paris (155) ; le centre national des arts du cirque (32) ; les 10 centres de formation des enseignants de la musique et de la danse (665 étudiants) ; les 9 centres de formation de musiciens intervenants (310) ; les 9 écoles supérieures de théâtre (200) et les écoles supérieures de danse (178). Plusieurs de ces organismes dans les domaines du théâtre, de la musique et de la danse ont été habilités, par la commission nationale mise en place par le ministère, à délivrer les diplômes nationaux supérieurs professionnels de musicien, comédien et danseur créés en 2007. Les diplômes de musicien interprète des deux CNSMD ont été reconnus au grade de master en 2010 ;
 
-- le cinéma et l’audiovisuel : 236 étudiants dont 173 à l’école nationale supérieure des métiers de l’image et du son
-
-(ENSMIS) pour le cinéma et 63 à l'école supérieure de l'audiovisuel et du numérique située au sein de l'institut national de l'audiovisuel (INA), qui a ouvert en 2007 une formation de niveau master en deux options (production audiovisuelle et gestion du patrimoine audiovisuel et numérique) et créé depuis un diplôme de documentaliste multimédias ;
+- le cinéma et l’audiovisuel : 236 étudiants dont 173 à l’école nationale supérieure des métiers de l’image et du son (ENSMIS) pour le cinéma et 63 à l'école supérieure de l'audiovisuel et du numérique située au sein de l'institut national de l'audiovisuel (INA), qui a ouvert en 2007 une formation de niveau master en deux options (production audiovisuelle et gestion du patrimoine audiovisuel et numérique) et créé depuis un diplôme de documentaliste multimédias ;
 
 <!-- p. 225 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 224 Transmission des savoirs et démocratisation de la culture 225 -->
@@ -9326,9 +9318,7 @@ Plusieurs organisations internationales soutenues par le ministère de la cultur
 
 - la participation et le soutien aux réseaux professionnels susceptibles d’accroître l’influence et le rayonnement de la culture française dans le monde (0,2 M€ environ). On citera ainsi l'ICOM, qui promeut la visibilité de musées et favorise les échanges entre professionnels des musées au plan international, ou encore l'ICOMOS qui œuvre à la conservation des monuments et des sites historiques dans le monde ;
 
-- l'accompagnement des acteurs culturels qui se structurent au plan européen à travers des réseaux professionnels,
-
-(Pépinières européennes pour jeunes artistes, Réseau européen de musiques anciennes, plate-forme internationale de ressources pour les lieux et les projets de créativité artistique et sociale « Artfactories », etc.) ;
+- l'accompagnement des acteurs culturels qui se structurent au plan européen à travers des réseaux professionnels, (Pépinières européennes pour jeunes artistes, Réseau européen de musiques anciennes, plate-forme internationale de ressources pour les lieux et les projets de créativité artistique et sociale « Artfactories », etc.) ;
 
 - l'accompagnement des porteurs de projets qui recherchent des financements communautaires. Pour accompagner cette recherche, le Relais Culture Europe, point de contact en France pour le programme « Culture » de l'Union européenne, est soutenu à hauteur de 0,44 M€. Il conseille et oriente les professionnels français dans leurs recherches de financements communautaires. Diffusion des cultures étrangères en France et accueil des professionnels de la culture et des artistes étrangers en France (6,06 M€) - Diffusion des cultures étrangères en France
 

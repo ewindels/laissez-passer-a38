@@ -2016,13 +2016,13 @@ Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution b
 |  |  |  |  | (travaux de rénovation énergétique, isolation). |  |  |  |  |
 | › |  |  |  | À l’issue de travaux menés conjointement par la Direction du |  |  |  |  |
 | › |  |  |  | Budget et par le groupe de travail interministériel du budget vert, la méthodologie suivante a été adoptée à compter du PLF 2024 : |  |  |  |  |
-| › |  |  |  | • les dépenses du propriétaire sont cotées à 20% défavorablement (quote-part théorique de l’artificialisation des sols), les 80% restant sont inscrites en neutre ; |  |  |  |  |
-| › |  |  |  | • les dépenses liées au numérique sont actuellement non cotées ; |  |  |  |  |
-| › |  |  |  | • les dépenses liées au carburant sont cotées défavorablement. |  |  |  |  |
+| › |  |  |  | les dépenses du propriétaire sont cotées à 20% défavorablement (quote-part théorique de l’artificialisation des sols), les 80% restant sont inscrites en neutre ; |  |  |  |  |
+| › |  |  |  | les dépenses liées au numérique sont actuellement non cotées ; |  |  |  |  |
+| › |  |  |  | les dépenses liées au carburant sont cotées défavorablement. |  |  |  |  |
 | › |  |  |  | Par ailleurs, la DGPN rappelle, comme l’an passé, que les fonctionnalités |  |  |  |  |
 | › |  |  |  | Chorus ne permettent toujours pas d’effectuer une cotation des dépenses selon si elles sont favorables, neutres ou défavorables. |  |  |  |  |
 | › |  |  |  | La DGGN répète sa réponse de l’an passé, à savoir que, dès le PLF 2024, la direction du budget met en œuvre la méthodologie suivante : |  |  |  |  |
-|  |  |  |  | • les dépenses du propriétaire sont cotées à 20% défavorablement |  |  |  |  |
+|  |  |  |  | les dépenses du propriétaire sont cotées à 20% défavorablement |  |  |  |  |
 |  |  |  |  | (quotepart théorique de |  |  |  |  |
 <!-- /tableau -->
 
@@ -2035,8 +2035,8 @@ ANNEXES
 <!-- tableau id=p077-t114 pages=77 -->
 | N ° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2023 | Réponse de l’administration | Réponse de l’administration › l’artificialisation des sols), les 80% restant sont inscrites en neutre ; | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | • les dépenses liées au numérique sont actuellement non cotées ; |  |  |  |
-|  |  |  |  | • les dépenses liées au carburant sont cotées défavorablement |  |  |  |
+|  |  |  |  | les dépenses liées au numérique sont actuellement non cotées ; |  |  |  |
+|  |  |  |  | les dépenses liées au carburant sont cotées défavorablement |  |  |  |
 |  |  |  |  | (part carburant/total titre 3 de la brique fonctionnement moyens mobiles) |  |  |  |
 |  |  |  |  | En revanche, comme le P 176, le P 152 est toujours dans l’attente de la méthodologie pour la prise en compte des dépenses favorables relevant de l’immobilier mais aussi celles relevant du verdissement du parc automobile. |  |  |  |
 |  |  |  |  | En outre, le P152 est favorable à l’évolution d’une cotation qui permettrait la prise en compte des investissements réalisés par le programme sur le verdissement de son parc automobile, ainsi que sur les efforts fournis pour l’amélioration de la performance énergétique de son parc immobilier. |  |  |  |

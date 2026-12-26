@@ -3689,9 +3689,7 @@ Le programme est structuré en six actions, inchangées depuis la LFI 2009 :
 
 - action n° 02 « Politique des finances publiques et analyse de la performance des politiques publiques », conduite par la direction du budget. Cette action a pour objectif d’assurer le financement soutenable des politiques publiques dans le cadre de la politique économique du Gouvernement et de veiller à l’amélioration de l’efficacité de la dépense publique ;
 
-- action n° 04 « Modernisation de l’État », qui est menée par la direction générale de la modernisation de l’État
-
-(DGME). Cette action vise à rendre un meilleur service public au meilleur coût, dans l’intérêt des usagers, des contribuables et des agents du service public. La révision générale des politiques publiques décidée par le Gouvernement à l’été 2007 constitue le cadre de référence pour les actions de modernisation à mettre en œuvre dans les années à venir ;
+- action n° 04 « Modernisation de l’État », qui est menée par la direction générale de la modernisation de l’État (DGME). Cette action vise à rendre un meilleur service public au meilleur coût, dans l’intérêt des usagers, des contribuables et des agents du service public. La révision générale des politiques publiques décidée par le Gouvernement à l’été 2007 constitue le cadre de référence pour les actions de modernisation à mettre en œuvre dans les années à venir ;
 
 - action n° 05 « Information financière de l’État », qui recouvre l’activité réalisée par l’Agence pour l’informatique financière de l’État (AIFE) et celle réalisée par le Conseil de normalisation des comptes publics (CNoCP) ;
 
@@ -3699,9 +3697,7 @@ Le programme est structuré en six actions, inchangées depuis la LFI 2009 :
 
 - action n° 07 « Politique de la fonction publique et modernisation de la gestion des ressources humaines », action conduite par la direction générale de l’administration et de la fonction publique (DGAFP) ;
 
-- action n° 08 « Régulation des jeux en ligne », mise en œuvre par l’Autorité de régulation des jeux en ligne
-
-(ARJEL).
+- action n° 08 « Régulation des jeux en ligne », mise en œuvre par l’Autorité de régulation des jeux en ligne (ARJEL).
 
 <!-- p. 113 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 221 Stratégie des finances publiques et modernisation de l’État 113 -->
@@ -3768,9 +3764,7 @@ Le programme Chorus a été construit et déployé selon trois étapes auxquelle
 
 - le choix du progiciel de gestion intégré (PGI) et des outils associés a été réalisé en 2006 et le marché éditeur a été notifié en mars au titulaire retenu après appel d’offres, SAP ;
 
-- le choix des intégrateurs a été opéré en avril 2007, par le biais d’un marché d’intégration, décliné en quatre lots
-
-(Système cœur Chorus, Infocentre, Système d’échange et Architecture technique) et portant sur la construction de la solution Chorus, l’expérimentation dans le cadre de « pilotes », la maintenance sur la durée du marché « Construction, pilotes et maintenance (CPM) » ;
+- le choix des intégrateurs a été opéré en avril 2007, par le biais d’un marché d’intégration, décliné en quatre lots (Système cœur Chorus, Infocentre, Système d’échange et Architecture technique) et portant sur la construction de la solution Chorus, l’expérimentation dans le cadre de « pilotes », la maintenance sur la durée du marché « Construction, pilotes et maintenance (CPM) » ;
 
 - le choix des prestataires chargés du déploiement de Chorus sur l’ensemble du territoire national à partir d’un accord cadre notifié le 31 octobre 2008, dont l’objet est l’accompagnement et l’assistance au déploiement et à la conduite du changement permettant la mise en œuvre de l’application Chorus auprès des utilisateurs ministériels.
 
@@ -5524,9 +5518,7 @@ La poursuite des finalités mentionnées ci-dessus conduit les acteurs du progra
 
 Placé sous la responsabilité du secrétaire général, le programme, qui comprend l’ensemble des services communs aux ministères économique et financier regroupe :
 
-- les cabinets des ministres et des secrétaires d’État, y compris celui du ministère de la fonction publique, - les services du secrétariat général, reconfiguré en mai 2010 et intégrant désormais le service de la communication
-
-(SIRCOM) et les services de l’ex-direction des personnels et de l’adaptation de l’environnement professionnel (DPAEP). Sont également rattachés au secrétaire général le délégué interministériel à l’intelligence économique, un coordonnateur ministériel à l’intelligence économique et une mission « Parlement européen ». Le Secrétaire général exerce personnellement les fonctions de Haut fonctionnaire de défense et de sécurité (HFDS), -   le service du médiateur, -   des corps d’inspection et de contrôle : inspection générale des finances (IGF) et contrôle général économique et financier (CGEFI), -   la direction des affaires juridiques (DAJ).
+- les cabinets des ministres et des secrétaires d’État, y compris celui du ministère de la fonction publique, - les services du secrétariat général, reconfiguré en mai 2010 et intégrant désormais le service de la communication (SIRCOM) et les services de l’ex-direction des personnels et de l’adaptation de l’environnement professionnel (DPAEP). Sont également rattachés au secrétaire général le délégué interministériel à l’intelligence économique, un coordonnateur ministériel à l’intelligence économique et une mission « Parlement européen ». Le Secrétaire général exerce personnellement les fonctions de Haut fonctionnaire de défense et de sécurité (HFDS), - le service du médiateur, - des corps d’inspection et de contrôle : inspection générale des finances (IGF) et contrôle général économique et financier (CGEFI), - la direction des affaires juridiques (DAJ).
 
 <!-- p. 168 -->
 <!-- entete-page: 168 Conduite et pilotage des politiques économique et financière Programme n° 218 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
@@ -7279,9 +7271,7 @@ Dans la continuité des exercices précédents, les déversements se concentrent
 
 En particulier, s’agissant de l’action 01 « état-major, médiation et politiques transversales » du programme, seuls les crédits relatifs à la politique ministérielle d’action sociale, de santé et de sécurité au travail donnent lieu à déversement. Ne sont donc pas déversés :
 
-- les crédits alloués aux fonctions d’état-major et de pilotage : cabinets ministériels, service des achats de l’État
-
-(SAE), médiateur des ministères économique et financier, agence du patrimoine immatériel de l’État (APIE), le service à compétence nationale TRACFIN, la délégation nationale de lutte contre la fraude (DNLF) et certains services du secrétariat général des ministères économique et financier ;
+- les crédits alloués aux fonctions d’état-major et de pilotage : cabinets ministériels, service des achats de l’État (SAE), médiateur des ministères économique et financier, agence du patrimoine immatériel de l’État (APIE), le service à compétence nationale TRACFIN, la délégation nationale de lutte contre la fraude (DNLF) et certains services du secrétariat général des ministères économique et financier ;
 
 - le remboursement des personnels mis à disposition d’autres administrations.
 

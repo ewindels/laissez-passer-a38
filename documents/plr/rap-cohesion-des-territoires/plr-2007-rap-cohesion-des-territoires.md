@@ -1836,9 +1836,7 @@ Cette sous-action recouvre :
 
 a- au titre des crédits fongibles délégués à l’ACSE pour être affectés à cet objet dans les contrats urbains de cohésion sociale : 100,2M€ en AE 95,3M€ en CP (Transferts aux collectivités territoriales et aux autres collectivités) Les projets visent à réduire la vulnérabilité sociale des habitants par une adaptation de l’offre de services à leurs besoins.
 
-- 89 M€ en autorisations d’engagement et à 84M€ en crédits de paiement ont été consacrés au financement
-
-des volets liés à cette sous-action dans les contrats urbains de cohésion sociale (79,6 M€ ont été délégués à l’Acsé dans ce sens). Ces financements visent à accompagner des actions portées par les communes et les associations dans les champs de l’éducation et de la culture, de la santé, de l’habitat ou en faveur du développement social des habitants :
+- 89 M€ en autorisations d’engagement et à 84M€ en crédits de paiement ont été consacrés au financement des volets liés à cette sous-action dans les contrats urbains de cohésion sociale (79,6 M€ ont été délégués à l’Acsé dans ce sens). Ces financements visent à accompagner des actions portées par les communes et les associations dans les champs de l’éducation et de la culture, de la santé, de l’habitat ou en faveur du développement social des habitants :
 
 - Concernant le champ éducatif et culturel, ces crédits viennent en sus des moyens spécifiques consacrés aux projets de réussite éducative (ou dans les territoires qui n’en disposent pas), ils permettent de soutenir en particulier des actions d’accompagnement scolaire, de médiation parents/ école ou de rapprochement des jeunes des établissements culturels (telles que « les portes du temps »).
 
@@ -2440,9 +2438,7 @@ Enfin, en 2007, l’Etat a continué, en liaison avec l’agence nationale pour 
 
 #### OBJECTIF 2 : Favoriser l’insertion par le logement des personnes en grande difficulté
 
-- INDICATEUR 2.1 : pourcentage d’assignations en justice conduisant à une décision de justice prononçant l’expulsion - INDICATEUR 2.2 : pourcentage des personnes sortant des centres d’hébergement et de réinsertion sociale
-
-(CHRS) ayant accédé à un logement social
+- INDICATEUR 2.1 : pourcentage d’assignations en justice conduisant à une décision de justice prononçant l’expulsion - INDICATEUR 2.2 : pourcentage des personnes sortant des centres d’hébergement et de réinsertion sociale (CHRS) ayant accédé à un logement social
 
 #### OBJECTIF 3 : Veiller à une bonne information du public dans le domaine du logement
 
@@ -3142,9 +3138,7 @@ Les premiers éléments de bilan sur 2007, montrent que les EPCI délégataires 
 
 #### OBJECTIF 1 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues
 
-- INDICATEUR 1.1 : pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue - INDICATEUR 1.2 : pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue - INDICATEUR 1.3 : pourcentage de logements privés à loyers maîtrisés aidés par l’agence nationale de l’habitat
-
-(ANAH) par zones (en zone tendue, moyennement tendue et détendue) - INDICATEUR 1.4 : pourcentage de logements conventionnés sans travaux par zone
+- INDICATEUR 1.1 : pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue - INDICATEUR 1.2 : pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue - INDICATEUR 1.3 : pourcentage de logements privés à loyers maîtrisés aidés par l’agence nationale de l’habitat (ANAH) par zones (en zone tendue, moyennement tendue et détendue) - INDICATEUR 1.4 : pourcentage de logements conventionnés sans travaux par zone
 
 #### OBJECTIF 2 : Mieux répartir les logements sociaux au sein des agglomérations
 

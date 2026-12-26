@@ -3952,9 +3952,7 @@ Ce domaine d’activités regroupe les travaux d’assistance et de support à l
 <!-- p. 114 -->
 <!-- entete-page: 114 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-- l’assistance au maintien et au déploiement de la politique de sécurité des systèmes d’information financière
-
-de l’État (2,33 M€), - des prestations annuelles d’assistance destinées à couvrir toutes les diligences juridiques nécessaires à la passation et à l’exécution des marchés de l’AIFE et plus particulièrement ceux afférents au programme Chorus (0,14 M€), - des dépenses de petites infrastructures techniques et logicielles (0,58 M€), - des travaux divers d’assistance et d’expertise (0,26 M€). Les engagements juridiques passés en 2008 pour ce domaine d’activités se sont élevés à 0,87 M€. Maintien de l’existant / Accord LOLF
+- l’assistance au maintien et au déploiement de la politique de sécurité des systèmes d’information financière de l’État (2,33 M€), - des prestations annuelles d’assistance destinées à couvrir toutes les diligences juridiques nécessaires à la passation et à l’exécution des marchés de l’AIFE et plus particulièrement ceux afférents au programme Chorus (0,14 M€), - des dépenses de petites infrastructures techniques et logicielles (0,58 M€), - des travaux divers d’assistance et d’expertise (0,26 M€). Les engagements juridiques passés en 2008 pour ce domaine d’activités se sont élevés à 0,87 M€. Maintien de l’existant / Accord LOLF
 
 <!-- tableau id=p114-t266 pages=114 -->
 | Accord LOLF (en millions d’euros) › Postes de dépenses | Autorisations d’engagement › AE engagées en 2008 | Autorisations d’engagement › AE engagées sur années antérieures à 2008 | Crédits de paiement › CP consommés sur des engagements 2008 | Crédits de paiement › CP consommés sur des engagements antérieurs à 2008 |

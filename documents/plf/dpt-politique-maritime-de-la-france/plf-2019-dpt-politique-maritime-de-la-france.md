@@ -156,13 +156,13 @@ La SNML donne une direction aux politiques publiques sur la mer et le littoral e
 
 ### Ce Document de Politique Transversale "Politique maritime de la France" reprend les orientations générales de la SNML, organisées selon 4 axes transversaux :
 
-### • Axe 1 : S’appuyer sur la connaissance et l'innovation ;
+- Axe 1 : S’appuyer sur la connaissance et l'innovation ;
 
-### • Axe 2 : Développer des territoires maritimes et littoraux durables et résilients ;
+- Axe 2 : Développer des territoires maritimes et littoraux durables et résilients ;
 
-### • Axe 3 : Soutenir et valoriser les initiatives et lever les freins ;
+- Axe 3 : Soutenir et valoriser les initiatives et lever les freins ;
 
-### • Axe 4 : Promouvoir une vision française au sein de l’Union européenne et dans les négociations internationales et porter les enjeux nationaux.
+- Axe 4 : Promouvoir une vision française au sein de l’Union européenne et dans les négociations internationales et porter les enjeux nationaux.
 
 Ces orientations générales s’appliquent également aux outre-mer, qui apportent une contribution à leur mise en œuvre avec leurs spécificités : positionnement géographique autour du monde, biodiversité, situations îliennes, potentiels pour les énergies marines et l’aquaculture, etc. Elles seront déclinées au travers de documents stratégiques de façade et de documents stratégiques de bassins maritimes ultramarins. Il est à noter que les douze objectifs de performance qui sont présentés dans ce DPT ont été élaborés au sein de chacun des programmes concourant à la Politique maritime de la France. La SNML, élaborée plus récemment, disposent d’orientations différentes. A l’avenir, le DPT politique maritime de la France pourrait bénéficier d’objectifs de performanceprenant davantage en compte les actions des différents programmes en lien avec la SNML.
 

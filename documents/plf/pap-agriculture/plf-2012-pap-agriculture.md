@@ -960,9 +960,7 @@ Le PVE a été mis en place en 2006 pour réaliser des investissements à vocati
 
 - Les aides à la réinsertion professionnelle (ARP) sont versées aux agriculteurs justifiant de cinq années d'activité agricole et dont l'exploitation est reconnue en difficulté et sans perspective de redressement par la Commission départementale d'orientation en agriculture (CDOA). La mesure comporte une prime forfaitaire et, éventuellement, une aide à la formation pour ceux qui ne peuvent bénéficier d'une formation rémunérée au niveau régional.
 
-- Volet essentiel de la politique de restructuration agricole des 40 dernières années, l'indemnité viagère de départ
-
-(IVD) continue à donner lieu à des paiements, pour les dossiers approuvés avant 1990. ACTION n° 14 Gestion équilibrée et durable des territoires
+- Volet essentiel de la politique de restructuration agricole des 40 dernières années, l'indemnité viagère de départ (IVD) continue à donner lieu à des paiements, pour les dossiers approuvés avant 1990. ACTION n° 14 Gestion équilibrée et durable des territoires
 
 43,7 %
 
@@ -1038,8 +1036,8 @@ La plupart des mesures de cette action sont cofinancées par le budget européen
 | Actions structurelles de la pêche (suivi et contrôle) | 13,1 | 3,1 | 2,9 | 7,4 | 3,0 | 3,1 | 3,5 | 3,6 |
 | Autres | 0,6 | 1,5 | 2,5 | 1,9 | 1,5 | 0 | 0 | 0 |
 | Total | 65,50 | 47,7 | 54,7 | 59,6 | 52,6 | 28,3 | 28,0 | 24,5 |
-| • dont FEOGA – G, FEAGA à partir de 2008 | 13,4 | 11,6 | 9 | 15,7 | 9 | 11,9 | 12,3 | 12,9 |
-| • dont IFOP, FEP à partir de 2008 | 52,1 | 36,0 | 45,7 | 43,9 | 43,6 | 16,4 | 15,7 | 11,1 |
+| dont FEOGA – G, FEAGA à partir de 2008 | 13,4 | 11,6 | 9 | 15,7 | 9 | 11,9 | 12,3 | 12,9 |
+| dont IFOP, FEP à partir de 2008 | 52,1 | 36,0 | 45,7 | 43,9 | 43,6 | 16,4 | 15,7 | 11,1 |
 <!-- /tableau -->
 
 Les chiffres indiqués pour 2011 et 2012 sont les montants prévisionnels transmis à la Commission européenne Sources : MAAPRAT – SAFSL - Les concours publics aux pêches maritimes et aux cultures marines ; MAAPRAT – DPMA pour les prévisions.
@@ -1635,9 +1633,7 @@ L’ODEADOM oriente ses crédits vers les opérateurs, les investissements et, d
 
 - des investissements : 2 M€ ;
 
-- des aides à la recherche et au développement, à l’assistance technique, au logo des Régions ultrapériphériques
-
-(RUP), à l’élevage et à la qualité… : 2M€. Plans stratégiques en faveur des filières : AE = 46 200 000 € CP = 39 000 000 €
+- des aides à la recherche et au développement, à l’assistance technique, au logo des Régions ultrapériphériques (RUP), à l’élevage et à la qualité… : 2M€. Plans stratégiques en faveur des filières : AE = 46 200 000 € CP = 39 000 000 €
 
 Le programme 154 intègre une dotation de 60 M€ d’AE et 48 M€ de CP en 2012 au titre des plans stratégiques en faveur des filières. Cette dotation permet notamment de financer l’aide à la réinsertion professionnelle (ARP) et la poursuite du plan de performance énergétique (PPE) mis en œuvre par l’Agence de services et de paiement. Ces crédits sont complétés par le produit de la taxe sur la cessation à titre onéreux de terrains nus rendus constructibles introduite par la loi de modernisation de l’agriculture et de la pêche (LMAP) du 27 juillet 2010.
 
@@ -7717,9 +7713,7 @@ Sources des données : les données sont issues du suivi d'activité des service
 
 - au numérateur : pour se conformer à la définition interministérielle des fonctions support, il exclut la fonction de pilotage. Les fonctions retenues comprennent les fonctions support du répertoire interministériel des métiers de l'État suivantes : les fonctions RH, les fonctions budgétaires et comptables, les fonctions logistiques et immobilières, les fonctions informatiques, les fonctions d'accueil de l'usager, les fonctions juridiques et de communication. Dans le souci de poursuivre les mutualisations, il intègre pour l'échelon régional les effectifs locaux de FranceAgriMer, en charge de fonctions support ;
 
-- au dénominateur, pour l'échelon régional, il intègre l'ensemble des effectifs des services régionaux (y compris ceux des services régionaux de
-
-l'alimentation (SRAL) et les effectifs locaux de FranceAgrimer. Explication des prévisions : les valeurs cibles retenues sont cohérentes avec celles fixées dans le cadre des travaux et orientations RGPP de juin 2010.
+- au dénominateur, pour l'échelon régional, il intègre l'ensemble des effectifs des services régionaux (y compris ceux des services régionaux de l'alimentation (SRAL) et les effectifs locaux de FranceAgrimer. Explication des prévisions : les valeurs cibles retenues sont cohérentes avec celles fixées dans le cadre des travaux et orientations RGPP de juin 2010.
 
 <!-- p. 231 -->
 <!-- entete-page: PLF 2012 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 231 -->
@@ -8653,9 +8647,7 @@ Ainsi, plusieurs opérations d’investissements immobiliers ont été lancées 
 
 Les autres opérations immobilières couvertes par ce poste de dépense sont :
 
-- le paiement d’une part de la contribution du ministère aux dépenses d’investissement dans les cités administratives
-
-(CIPI) ;
+- le paiement d’une part de la contribution du ministère aux dépenses d’investissement dans les cités administratives (CIPI) ;
 
 - l’opération de réhabilitation du pôle Varenne qui nécessite une remise à niveau en terme réglementaire (travaux de sécurité incendie et accessibilité).
 

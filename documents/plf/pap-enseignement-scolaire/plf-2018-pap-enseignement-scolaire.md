@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -542,11 +545,11 @@ Les actions de politique publique qui bénéficient des déversements les plus i
 <!-- p. 23 -->
 <!-- entete-page: PLF 2018 ANALYSE DES COÛTS Enseignement scolaire Mission 23 -->
 
-·      en majorité, des actions transversales de la mission, telles que le remplacement des enseignants, l’orientation des élèves, le forfait d’externat, l’encadrement pédagogique ;
+- en majorité, des actions transversales de la mission, telles que le remplacement des enseignants, l’orientation des élèves, le forfait d’externat, l’encadrement pédagogique ;
 
-·      des actions support, dont notamment les subventions versées aux opérateurs pour charges de service public, les examens et concours, les systèmes d’information, l’entretien immobilier. Les moyens de soutien représentent moins de 5 % des prévisions de dépenses complètes inscrites sur la totalité des actions de politique publique ;
+- des actions support, dont notamment les subventions versées aux opérateurs pour charges de service public, les examens et concours, les systèmes d’information, l’entretien immobilier. Les moyens de soutien représentent moins de 5 % des prévisions de dépenses complètes inscrites sur la totalité des actions de politique publique ;
 
-·      pour une très faible proportion, des missions « Gestion des finances publiques et des ressources humaines » et « Direction de l’action du gouvernement » qui redéploient les moyens consacrés à l’entretien lourd des bâtiments et des cités administratives.
+- pour une très faible proportion, des missions « Gestion des finances publiques et des ressources humaines » et « Direction de l’action du gouvernement » qui redéploient les moyens consacrés à l’entretien lourd des bâtiments et des cités administratives.
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
@@ -6014,7 +6017,7 @@ L’État prend en charge la rémunération des maîtres d’internat et des sur
 
 Cette enveloppe va permettre de financer les deux dispositifs suivants :
 
-### – Comités d’éducation à la santé et à la citoyenneté : 1 020 000 €
+- Comités d’éducation à la santé et à la citoyenneté : 1 020 000 €
 
 Créés par la circulaire n° 98-108 du 1er juillet 1998, les comités d’éducation à la santé et à la citoyenneté (CESC) présidés par les chefs d’établissement et associant notamment les membres de la communauté éducative, définissent et mettent en œuvre l’éducation préventive en matière de conduites à risques et de dépendances. Le décret n° 2005-1145 du 9 septembre 2005 inscrit le CESC dans la politique éducative de tous les établissements.
 
@@ -6023,7 +6026,7 @@ Les crédits consacrés aux CESC permettent notamment de financer des actions d�
 <!-- p. 182 -->
 <!-- entete-page: 182 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### – Fonds de vie lycéenne : 3 000 000 €
+### Fonds de vie lycéenne : 3 000 000 €
 
 Institué dans chaque lycée, le fonds de vie lycéenne (FVL) permet de soutenir les initiatives des élèves dans l’animation de leur établissement. En application de la circulaire n°2014-092 du 16 juillet 2014 relative à la vie lycéenne visant à redynamiser l’engagement et la participation des lycéens au sein de l’établissement, l’engagement des élèves est favorisé notamment par le déploiement des mesures suivantes :
 
@@ -10586,9 +10589,7 @@ Les crédits dédiés aux dépenses juridiques s’élèvent à 5 979 908 € en
 
 - aux paiements versés au titre de la protection fonctionnelle (article 11 de la loi n° 83-634 du 13 juillet 1983 portant droits et obligations des fonctionnaires) ;
 
-- à l’indemnisation des victimes de l’amiante, par le biais de versements au fonds d’indemnisation des victimes de l’amiante
-
-(FIVA).
+- à l’indemnisation des victimes de l’amiante, par le biais de versements au fonds d’indemnisation des victimes de l’amiante (FIVA).
 
 <!-- p. 300 -->
 <!-- entete-page: 300 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
@@ -10612,9 +10613,7 @@ Cette action regroupe :
 
 - les crédits de formation professionnelle et d’actions de promotion au titre, d’une part, des échanges d’élèves dans le cadre de conventions internationales et, d’autre part, des affaires européennes, internationales et de coopération (francophonie…) ;
 
-- les crédits de fonctionnement de la délégation aux relations européennes et internationales et à la coopération
-
-(DREIC), qui coordonne le développement des échanges et de la coopération avec les systèmes scolaires universitaires et de recherche étrangers ;
+- les crédits de fonctionnement de la délégation aux relations européennes et internationales et à la coopération (DREIC), qui coordonne le développement des échanges et de la coopération avec les systèmes scolaires universitaires et de recherche étrangers ;
 
 - la subvention pour charges de service public du Centre international d’études pédagogiques (CIEP) qui, en tant qu’opérateur du programme, contribue à la mise en œuvre des programmes de coopération en matière d’éducation, assure la formation et le perfectionnement des spécialistes de l’enseignement du français langue étrangère (FLE) et favorise le développement des échanges pédagogiques internationaux. Une description détaillée de ses missions et de son budget est présentée dans la partie « Opérateurs » du présent programme ;
 
@@ -12973,7 +12972,7 @@ Cette action regroupe les moyens humains et financiers affectés à la mise en �
 
 - Moyens d’appui et de modernisation du système d’enseignement public (5 900 500 € en hors titre 2): financement de l’établissement public national de Rambouillet, moyens attribués aux établissements nationaux pour l’appui aux EPLEFPA et la modernisation du système d’information de l’enseignement agricole. Sont également concernés les moyens de fonctionnement, d’équipement et de construction des établissements des collectivités et territoires d’outre-mer, qui sont à la charge de l’État.
 
-### • Réparation des accidents du travail des élèves et des étudiants (2 296 109 € en AE=CP en hors titre 2).
+- Réparation des accidents du travail des élèves et des étudiants (2 296 109 € en AE=CP en hors titre 2).
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

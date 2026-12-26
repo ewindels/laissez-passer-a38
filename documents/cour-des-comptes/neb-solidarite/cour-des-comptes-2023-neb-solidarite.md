@@ -148,9 +148,7 @@ La mission Solidarité, insertion et égalité des chances (désignée dans la s
 
 La mission Solidarité comprend quatre programmes, gérés par deux responsables distincts :
 
-- trois d’entre eux sont gérés par la direction générale de la cohésion sociale
-
-(DGCS) : le programme 157 Handicap et dépendance, le programme 304 Inclusion sociale et protection des personnes, et le programme 137 Égalité entre les femmes et les hommes ;
+- trois d’entre eux sont gérés par la direction générale de la cohésion sociale (DGCS) : le programme 157 Handicap et dépendance, le programme 304 Inclusion sociale et protection des personnes, et le programme 137 Égalité entre les femmes et les hommes ;
 
 - le programme 124 Conduite et soutien des politiques sanitaires et sociales3 relève de la direction des finances, des achats et des services (DFAS) du secrétariat général des ministères chargés des affaires sociales. Il constitue le programme support de la mission Solidarité, mais également de la mission Santé. Le programme 371 Prise en charge par l’État du financement de l’indemnité inflation issu de la LFR de décembre 2021 a été supprimé en 2023.
 
@@ -1475,9 +1473,7 @@ Compte tenu de l’importance budgétaire de cet enjeu, le pilotage des dépense
 
 Dix-neuf opérateurs sont rattachés à la mission Solidarité, insertion et égalité des chances :
 
-- dix-huit agences régionales de santé (ARS), dont les ressources proviennent de
-
-la subvention pour charges de service public (inscrite au programme 124), de
+- dix-huit agences régionales de santé (ARS), dont les ressources proviennent de la subvention pour charges de service public (inscrite au programme 124), de
 
 [^71]: 71 Extrait de la réponse de la DGCS au questionnaire de la Cour : « Par manque de moyens humains et techniques, aucune action n’a été menée pour répondre à la recommandation n° 2 de la Cour. D’autant plus que la mise en œuvre d’un travail aussi important ne répondait à aucune commande ou volonté politique de modifier la fiscalité applicable aux pensions de retraites, à l’imposition des prestations familiales et de l’AAH ou des frais de garde des enfants dans un contexte de mise en œuvre politique de la déconjugalisation de l’AAH et de la gestion de l’inflation et de son impact sur le pouvoir d’achat. ».
 
@@ -1489,9 +1485,7 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE SOLIDARITÉ, D’INSERTION ET
 
 l’assurance-maladie et de la Caisse nationale de solidarité pour l’autonomie (CNSA)72 ;
 
-- et le groupement d’intérêt public « France Enfance Protégée » (GIP FEP), dont
-
-la subvention est inscrite sur le programme 304.
+- et le groupement d’intérêt public « France Enfance Protégée » (GIP FEP), dont la subvention est inscrite sur le programme 304.
 
 Aucune taxe n’est affectée au financement de ces opérateurs.
 

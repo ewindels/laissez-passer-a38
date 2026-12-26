@@ -250,7 +250,7 @@ Parmi les recommandations de ce rapport :
 <!-- p. 14 -->
 <!-- entete-page: 14 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
-### • Un renforcement de la mobilisation de la société civile et du secteur privé, par la rationalisation des dispositifs de volontariat et la création d’un « PASS engagement» ;
+- Un renforcement de la mobilisation de la société civile et du secteur privé, par la rationalisation des dispositifs de volontariat et la création d’un « PASS engagement» ;
 
 - La modernisation du « narratif » autour de la politique de développement, pour mieux refléter le partenariat avec les pays bénéficiaires et valoriser les autres sources de financements en dehors de l’aide publique au développement (secteur privé, ressources internes, notamment fiscales, des pays en développement…), qui formeront l’essentiel du financement du développement au cours des prochaines décennies.
 
@@ -1445,8 +1445,6 @@ Sont exclues du périmètre :
 - Association des maires de France, Cités Unies France et Association française du Conseil des communes et des régions d'Europe) et leurs associations thématiques (Fédération nationale des parcs naturels régionaux, PS-Eau, etc.) sur budget DAECT ;
 
 L'APD transitant par les associations faîtières de collectivités (Régions de France, France urbaine, Assemblée des départements de France,
-
-➢
 
 Les délégations de la DAECT aux postes diplomatiques pour organiser des assises bilatérales de la coopération décentralisée ;
 

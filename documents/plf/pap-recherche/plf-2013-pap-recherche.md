@@ -2315,7 +2315,7 @@ Dans les contrats de projets État Régions 2007-2013, le renforcement de l’ef
 
 L’enveloppe prévue au titre des CPER 2007-2013 pour l’enseignement supérieur est de 2 261,8 M€ répartis de la façon suivante : immobilier universitaire : 2 122,9 M€, équipements scientifiques de la recherche universitaire : 138,9 M€.
 
-### – volet immobilier universitaire
+- volet immobilier universitaire
 
 L’ambition du volet immobilier universitaire des CPER est de moderniser les bâtiments universitaires par la mise au standard international. Cet objectif se traduit par :
 
@@ -2336,7 +2336,7 @@ Le taux d’exécution global en AE du volet immobilier des CPER 2007-2013 s’�
 
 En 2013, les crédits ouverts pour l’exécution des CPER 2007-2013 s’élèvent à 172,7 M€ en AE (165,3 M€ sur le P150 et 7,4 M€ sur le P231) et à 173,7 M€ en CP (153,5 M€ sur le P150 et 20,2 M€ sur le P231). N’y sont pas inclus les crédits relevant des CPER des DOM à hauteur de 6,7 M€ en AE et 5,3 M€ en CP qui figurent depuis 2011 sur le programme 123 « Conditions de vie outre-mer » et peuvent en tout ou partie être transférés en gestion sur le programme 150 en vue de leur affectation aux BOP académiques ultramarins.
 
-### – volet équipements scientifiques
+- volet équipements scientifiques
 
 Le taux d’exécution du volet équipements scientifiques des CPER 2007-2013 sera de 66 % à fin 2012 (90,8 M€ en AE et CP exécutés sur le programme 150 de 2007 à 2012).
 
@@ -8067,13 +8067,9 @@ Les bourses sur critères sociaux se répartissent en 7 échelons à chacun desq
 
 - échelon 3 = 56 755 boursiers (8,96 %) - échelon 4 = 54 672 boursiers (8,63 %) - échelon 5 = 103 250 boursiers (16,30 %) - échelon 6 = 119 931 boursiers (18,93 %) Il ressort de cette ventilation que les échelons 5 et 6 concentrent plus de 35,2 % de la population boursière. Les taux annuels des bourses sur critères sociaux, augmentés de 2,1 % à la rentrée 2012, sont les suivants :
 
-- échelon 0 (*) …………………… 0 € - échelon 1 ………………………..1 640 € - échelon 2………………………...2 470 € - échelon 3………………………...3 165 € - échelon 4………………………...3 858 € - échelon 5………………………...4 430 € - échelon 6………………………...4 697 €
+- échelon 0 (*) …………………… 0 € - échelon 1 ………………………..1 640 € - échelon 2………………………...2 470 € - échelon 3………………………...3 165 € - échelon 4………………………...3 858 € - échelon 5………………………...4 430 € - échelon 6………………………...4 697 € (*) Exonération des droits d’inscription et de sécurité sociale En tenant compte du report de charges lié aux dossiers complets remis tardivement, la dépense prévisionnelle de bourses sur critères sociaux pour le 1er semestre 2013 (janvier à août 2013 - année universitaire 2012-2013) s’élève à 1 069,48 M€. Ce montant comprend également la dépense au titre du 4e terme de bourse pour les étudiants boursiers qui ne peuvent rentrer chez eux durant les vacances universitaires (par exemple les boursiers ultramarins). Pour l’année universitaire 2013-2014, la dépense prévisionnelle se base sur une hypothèse d’augmentation, à la rentrée 2013, des effectifs boursiers de 1,6 % et sur une revalorisation des taux au niveau de l’inflation prévisionnelle (+1,75 %). Les taux annuels prévisionnels des bourses sur critères sociaux seront les suivants à la rentrée 2013 :
 
-(*) Exonération des droits d’inscription et de sécurité sociale En tenant compte du report de charges lié aux dossiers complets remis tardivement, la dépense prévisionnelle de bourses sur critères sociaux pour le 1er semestre 2013 (janvier à août 2013 - année universitaire 2012-2013) s’élève à 1 069,48 M€. Ce montant comprend également la dépense au titre du 4e terme de bourse pour les étudiants boursiers qui ne peuvent rentrer chez eux durant les vacances universitaires (par exemple les boursiers ultramarins). Pour l’année universitaire 2013-2014, la dépense prévisionnelle se base sur une hypothèse d’augmentation, à la rentrée 2013, des effectifs boursiers de 1,6 % et sur une revalorisation des taux au niveau de l’inflation prévisionnelle (+1,75 %). Les taux annuels prévisionnels des bourses sur critères sociaux seront les suivants à la rentrée 2013 :
-
-- échelon 0 (*) ………………… 0 € - échelon 1 …………………….. 1 668 € - échelon 2…………………….. 2 513 € - échelon 3…………………….. 3 220 € - échelon 4…………………….. 3 926 € - échelon 5…………………….. 4 508 € - échelon 6…………………….. 4 779 €
-
-(*) Exonération des droits d’inscription et de sécurité sociale Pour le premier quadrimestre, soit de septembre à décembre 2013, il est néanmoins tenu compte des dossiers de demandes de bourses dont l’instruction à l’issue de l’année civile n’est pas achevée pour divers motifs (dossiers incomplets, justificatifs non fournis par le demandeur ou en attente de traitement) ; les bourses correspondantes à ces dossiers ne sont mises en paiement qu’au cours du 1er semestre de l’exercice budgétaire suivant. Ainsi, la dépense prévisionnelle pour le second semestre 2013 calibrée à hauteur de 692,83 M€ s'appuie sur des hypothèses de mise en paiement, pour le second semestre 2013, de 643 635 bourses réparties entre les échelons selon la même structure qu’au premier semestre 2013.
+- échelon 0 (*) ………………… 0 € - échelon 1 …………………….. 1 668 € - échelon 2…………………….. 2 513 € - échelon 3…………………….. 3 220 € - échelon 4…………………….. 3 926 € - échelon 5…………………….. 4 508 € - échelon 6…………………….. 4 779 € (*) Exonération des droits d’inscription et de sécurité sociale Pour le premier quadrimestre, soit de septembre à décembre 2013, il est néanmoins tenu compte des dossiers de demandes de bourses dont l’instruction à l’issue de l’année civile n’est pas achevée pour divers motifs (dossiers incomplets, justificatifs non fournis par le demandeur ou en attente de traitement) ; les bourses correspondantes à ces dossiers ne sont mises en paiement qu’au cours du 1er semestre de l’exercice budgétaire suivant. Ainsi, la dépense prévisionnelle pour le second semestre 2013 calibrée à hauteur de 692,83 M€ s'appuie sur des hypothèses de mise en paiement, pour le second semestre 2013, de 643 635 bourses réparties entre les échelons selon la même structure qu’au premier semestre 2013.
 
 ### Les aides au mérite : 39,20 M€
 
@@ -8132,9 +8128,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Dans le cadre de la subvention pour charges de service public versée par l’État au réseau des œuvres, 157,08 M€ en AE et CP sont destinés à financer les dépenses relatives à la gestion du logement et de la restauration universitaires, selon la répartition suivante. Le fonctionnement et les rémunérations des personnels : 155,30 M€ 155,30 M€ concernent :
 
-- les dépenses de fonctionnement du réseau des œuvres (111,76 M€) - la rémunération des personnels administratifs des CROUS chargés des résidences et des restaurants universitaires
-
-(43,54 M€ intégrant les pensions civiles).
+- les dépenses de fonctionnement du réseau des œuvres (111,76 M€) - la rémunération des personnels administratifs des CROUS chargés des résidences et des restaurants universitaires (43,54 M€ intégrant les pensions civiles).
 
 ### Autres dépenses liées aux aides indirectes : 1,78 M€
 
@@ -8319,9 +8313,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Cette action regroupe les crédits :
 
-- de rémunérations des personnels administratifs du Centre national des œuvres universitaires et scolaires
-
-(69,99 M€) et d’actions spécifiques menées en direction du réseau des œuvres universitaires et scolaires (informatisation: 2,27 M€), formation continue: 1,21 M€, communication...) pour un montant de 73,47 M€ ;
+- de rémunérations des personnels administratifs du Centre national des œuvres universitaires et scolaires (69,99 M€) et d’actions spécifiques menées en direction du réseau des œuvres universitaires et scolaires (informatisation: 2,27 M€), formation continue: 1,21 M€, communication...) pour un montant de 73,47 M€ ;
 
 - de fonctionnement du CNOUS (Observatoire de la vie étudiante (OVE) inclus) pour un montant de 14,24 M€. Dans le cadre du transfert des activités internationales du CNOUS vers l’EPIC Campus France, 2,396 M€ sont transférés vers le programme 185 « Diplomatie culturelle et d’influence ». Ces activités couvrent pour l’essentiel les conventions passées entre les gouvernements étrangers et le gouvernement français pour la gestion des bourses. Le transfert concerne 25 équivalents temps plein valorisés en année pleine à 1,468 M€ en AE=CP et sur une enveloppe de fonctionnement de 0,928 M€ en AE=CP.
 
@@ -8597,9 +8589,7 @@ Plusieurs établissements et organismes apportent leur concours au financement d
 
 - de l’ASP (l’Agence de services et de paiement) pour 0,51 M€ en accompagnement des recrutements de personnels sous contrat de droit privé tels que les contrats uniques d’insertion ;
 
-- des universités à hauteur de 0,75 M€ parmi lesquelles les aides accordées par les CROUS au titre du FNAU
-
-(0,22 M€) ;
+- des universités à hauteur de 0,75 M€ parmi lesquelles les aides accordées par les CROUS au titre du FNAU (0,22 M€) ;
 
 - des collectivités locales à hauteur de 5,53 M€ au titre des bourses et aides accordés sur critères sociaux.
 
@@ -8613,9 +8603,7 @@ La subvention du ministère de l’enseignement supérieur et de la recherche se
 
 - 76,22 M€ qui correspondent à des dotations en fonds propres (titre 7) allouées par le MESR pour l’investissement des établissements dans le logement étudiant et la restauration ;
 
-- 11,46 M€ sont des crédits d’intervention (titre 6) en accompagnement de certaines opérations d’investissement
-
-(CPER) et d’autres crédits d’investissement inscrits au BP 2012. Le ministère de l’éducation nationale alloue 1,01 M€ au CROUS de Lyon pour la construction d’un restaurant universitaire. Les autres ressources : 39,91 M€
+- 11,46 M€ sont des crédits d’intervention (titre 6) en accompagnement de certaines opérations d’investissement (CPER) et d’autres crédits d’investissement inscrits au BP 2012. Le ministère de l’éducation nationale alloue 1,01 M€ au CROUS de Lyon pour la construction d’un restaurant universitaire. Les autres ressources : 39,91 M€
 
 Les autres ressources se composent comme suit :
 
@@ -9285,9 +9273,7 @@ L’activité de recherche est aujourd’hui de plus en plus internationalisée 
 <!-- p. 221 -->
 <!-- entete-page: PLF 2013 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 221 -->
 
-- intensifier les échanges et les coopérations avec la Chine, l’Inde, le Brésil, la Russie et les pays développés d’Asie
-
-(Japon, Corée du Sud, Taïwan et Singapour) ;
+- intensifier les échanges et les coopérations avec la Chine, l’Inde, le Brésil, la Russie et les pays développés d’Asie (Japon, Corée du Sud, Taïwan et Singapour) ;
 
 - favoriser la circulation internationale des étudiants, des enseignants-chercheurs et des chercheurs ;
 
@@ -10958,9 +10944,7 @@ Sur le périmètre de l’ensemble des activités du CEA au format de présentat
 
 Par rapport à l’an passé, la hausse observée provient essentiellement des subventions civiles notifiées, hors ITER (+12,200 M€, +1,1 %), des financements externes civils (+37,100 M€, +4,7 %) et des crédits notifiés dans le cadre du PIA « Nucléaire de demain » pour 201,500 M€ (+33,300 M€, +19,8 %). L’EPRD distingue traditionnellement les programmes à finalité et à financement civil, et les programmes « défense » recouvrant l’ensemble des actions financées par des crédits du ministère de la Défense ou sur des ressources propres liées à ces programmes. Le budget civil s’établit à 2.680,4 M€ en ressources (+43,9 M€, +1,7 %) et à 2.678,1 M€ en emplois (+37,4 M€, +1,4 %), et dégage un solde de gestion prévisionnel positif (+2,3 M€). Les financements civils de l’État sont totalisés à 1.341 M€ (+45,5 M€, +3,5 %) et regroupent :
 
-- une « subvention civile » globalisant, au PLF 2012, les SCSP inscrites au titre de la MIRES aux programmes 172
-
-(MESR ; 526,9 M€), 190 (MEDDE ; 513,7 M€) et 191 (ministère de la Défense ; 33,5 M€), soit 1.074,1 M€ (+1,1 %) ;
+- une « subvention civile » globalisant, au PLF 2012, les SCSP inscrites au titre de la MIRES aux programmes 172 (MESR ; 526,9 M€), 190 (MEDDE ; 513,7 M€) et 191 (ministère de la Défense ; 33,5 M€), soit 1.074,1 M€ (+1,1 %) ;
 
 - une dotation spécifique au titre des post-doctorants (action 1 du programme 172) : 0,5 M€ ;
 
@@ -11011,9 +10995,7 @@ Sur un périmètre comprenant les recherches dans le domaine de l’énergie él
 
 +9,8 %) ;
 
-- programme « NRBC » (lutte contre le terrorisme nucléaire, radiologique, biologique et chimique) : 11,3 M€
-
-(+0,4 M€, +3,7 %).
+- programme « NRBC » (lutte contre le terrorisme nucléaire, radiologique, biologique et chimique) : 11,3 M€ (+0,4 M€, +3,7 %).
 
 ### PERSPECTIVES 2013
 
@@ -12861,9 +12843,7 @@ C’est également l’espace dans lequel se construit une grande part de la pol
 
 - l’indicateur 5.1 mesure deux niveaux :
 
-- la participation aux projets sélectionnés par le programme cadre européen de recherche et développement
-
-(PCRD), qui traduit l’existence de collaborations européennes pour la réalisation de projets de recherche de qualité ; le taux de participation progresse légèrement depuis quelques années, malgré un contexte peu favorable (voir les RAP 2010 et 2011) ; prévisions et cibles reposent sur l’hypothèse que l’évolution positive va se confirmer ;
+- la participation aux projets sélectionnés par le programme cadre européen de recherche et développement (PCRD), qui traduit l’existence de collaborations européennes pour la réalisation de projets de recherche de qualité ; le taux de participation progresse légèrement depuis quelques années, malgré un contexte peu favorable (voir les RAP 2010 et 2011) ; prévisions et cibles reposent sur l’hypothèse que l’évolution positive va se confirmer ;
 
 - la coordination des projets sélectionnés, qui marque une prééminence dans la conception et la conduite du projet : le taux de coordination 2011 (0,74), en baisse par rapport à celui de 2010 (0,76), a probablement également souffert du contexte mais la prévision 2012 montre une amélioration.
 
@@ -15117,9 +15097,7 @@ Les souscriptions de la France se répartissent de la façon suivante :
 
 - 168 M€ de participation au budget de fonctionnement de l’ESA, soit la part relative de son PNB (15,49 %) ;
 
-- 360 M€ de participation au programme scientifique obligatoire de l’ESA, soit la part relative de son PNB
-
-(15,49 %).
+- 360 M€ de participation au programme scientifique obligatoire de l’ESA, soit la part relative de son PNB (15,49 %).
 
 Le total de la part française des dépenses prévisionnelles 2012 des programmes de l'ESA s'établit à 803,384 M€ pour une contribution française de 770,036 M€. Par conséquent, compte tenu d’une dette de 317,075 M€ au 31 janvier 2011, la dette de la France s'établirait à 350,423 M€ au 31 décembre 2012. La contribution française pour 2012 de 803,384 M€ (dont 607,076 M€ pour les nouveaux programmes et l’adaptation du CSG décidés au Conseil ministériel 2008 de La Haye) a été ajustée comme suit à l’occasion de la première décision modificative à l’EPRD 2012, présentée par l’établissement à son Conseil d’administration du 21 juin 2012 :
 
@@ -19099,9 +19077,7 @@ Les crédits d’intervention permettent d’octroyer des bourses sur critères 
 
 - 2,92 M€ pour les écoles des mines et 1,27 M€ pour l’institut Mines-Télécom, soit environ 35 % de l’effectif total des élèves-ingénieurs en formation dans ces écoles ;
 
-- 0,43 M€ pour les écoles du GENES. Pour l’année 2011-2012, 28 % des élèves ont obtenu une bourse du GENES
-
-(20 % à l’ENSAE Paris Tech et 40 % à l’ENSAI).
+- 0,43 M€ pour les écoles du GENES. Pour l’année 2011-2012, 28 % des élèves ont obtenu une bourse du GENES (20 % à l’ENSAE Paris Tech et 40 % à l’ENSAI).
 
 <!-- p. 489 -->
 <!-- entete-page: PLF 2013 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 489 -->
@@ -19191,20 +19167,14 @@ Les 363,8 M€ (AE =CP) de crédits d’intervention se décomposent en trois di
 
 ### 1) Une dotation de fonctionnement d’un montant de 45,4 M€ (AE=CP) est destinée à financer :
 
-### – le fonctionnement d’OSÉO pour l’activité « Innovation », pour 42,2 M€. Près de 70 % de la dotation sont
+- le fonctionnement d’OSÉO pour l’activité « Innovation », pour 42,2 M€. Près de 70 % de la dotation sont consacrés à la couverture des charges de personnel (environ 440 ETP pour un total de 1 640 sur l’ensemble du groupe). La majorité de l’effectif est affectée, au niveau des délégations régionales, à l’instruction et au suivi des financements sur projet, ainsi qu’aux actions de soutien au tissu économique. Les effectifs du siège d’OSÉO exercent au niveau national, d’une part, des fonctions support ainsi que des missions d’expertise et de veille nationale et européenne, d’autre part, des fonctions d’instruction des dossiers les plus structurants. La dotation de fonctionnement permet de faire face aux charges liées à la mise en œuvre du programme « aides à l’innovation » (AI), correspondant à l’activité historique de l’agence (ex-ANVAR) et du programme « innovation stratégique industrielle » (ISI), mis en place suite à la fusion au 1er janvier 2008 de l’ex-Agence de l’innovation industrielle avec OSÉO innovation. Elle contribue également à financer la gestion des aides aux projets de R&D des pôles de compétitivité soutenus par le Fonds unique interministériel (FUI).
 
-consacrés à la couverture des charges de personnel (environ 440 ETP pour un total de 1 640 sur l’ensemble du groupe). La majorité de l’effectif est affectée, au niveau des délégations régionales, à l’instruction et au suivi des financements sur projet, ainsi qu’aux actions de soutien au tissu économique. Les effectifs du siège d’OSÉO exercent au niveau national, d’une part, des fonctions support ainsi que des missions d’expertise et de veille nationale et européenne, d’autre part, des fonctions d’instruction des dossiers les plus structurants. La dotation de fonctionnement permet de faire face aux charges liées à la mise en œuvre du programme « aides à l’innovation » (AI), correspondant à l’activité historique de l’agence (ex-ANVAR) et du programme « innovation stratégique industrielle » (ISI), mis en place suite à la fusion au 1er janvier 2008 de l’ex-Agence de l’innovation industrielle avec OSÉO innovation. Elle contribue également à financer la gestion des aides aux projets de R&D des pôles de compétitivité soutenus par le Fonds unique interministériel (FUI).
-
-### – les réseaux régionaux de développement technologique (RDT), instruments de coopération essentiels au
-
-niveau régional en matière d’innovation, cofinancés par l’État à hauteur de 2,5 M€ et les collectivités territoriales. L’essentiel de la dotation de l’État couvre des frais de fonctionnement et, à hauteur de 5 %, est affectée à la couverture de coûts externes nationaux (supports et outils communs des RDT). Le fonctionnement des RDT, les coûts salariaux de l’animation et du pilotage sont inclus dans le budget de fonctionnement de l’activité innovation d’OSEO ;
+- les réseaux régionaux de développement technologique (RDT), instruments de coopération essentiels au niveau régional en matière d’innovation, cofinancés par l’État à hauteur de 2,5 M€ et les collectivités territoriales. L’essentiel de la dotation de l’État couvre des frais de fonctionnement et, à hauteur de 5 %, est affectée à la couverture de coûts externes nationaux (supports et outils communs des RDT). Le fonctionnement des RDT, les coûts salariaux de l’animation et du pilotage sont inclus dans le budget de fonctionnement de l’activité innovation d’OSEO ;
 
 <!-- p. 491 -->
 <!-- entete-page: PLF 2013 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 491 -->
 
-### – le secrétariat français d’Eurêka, pour un montant estimé à environ 0,8 M€. Les dépenses sont constituées de
-
-frais de personnel et des frais de fonctionnement associés.
+- le secrétariat français d’Eurêka, pour un montant estimé à environ 0,8 M€. Les dépenses sont constituées de frais de personnel et des frais de fonctionnement associés.
 
 La répartition effective de la dotation sera fixée en fin d’année 2012. Les montants indiqués ne sont donc, à ce stade, qu’indicatifs. 2) Une dotation de 218,55 M€ en AE/CP est destinée à financer les interventions de l’activité « Innovation » d’OSÉO.
 
@@ -19260,9 +19230,7 @@ Le soutien à la recherche se concentre sur le dépassement de véritables verro
 
 Cette action est mise en œuvre par la DGCIS dans le cadre de deux dispositifs :
 
-### – le Fonds de compétitivité des entreprises (FCE), qui subventionne des projets des clusters du programme
-
-intergouvernemental européen Eurêka, les initiatives technologiques conjointes et la R&D dite « stratégique sur le territoire » (maintien en France d’investissements technologiques ou de R&D internationalement mobiles) ;
+- le Fonds de compétitivité des entreprises (FCE), qui subventionne des projets des clusters du programme intergouvernemental européen Eurêka, les initiatives technologiques conjointes et la R&D dite « stratégique sur le territoire » (maintien en France d’investissements technologiques ou de R&D internationalement mobiles) ;
 
 - les pôles de compétitivité, qui rassemblent des entreprises de toutes tailles, des unités de recherche et des centres de formations, et dont les projets de R&D sont sélectionnés à partir d’appels à projets interministériels et financés par un Fonds unique interministériel (FUI) logé au sein du FCE. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -19280,9 +19248,7 @@ DÉPENSES D’INTERVENTION
 
 Les interventions de cette action relèvent intégralement du Fonds de compétitivité des entreprises (FCE), sous la responsabilité de la DGCIS. Il permet de soutenir, par le biais de subventions, la recherche et le développement réalisés au sein de projets partenariaux public/privé, dont la vocation est de faire sauter des verrous technologiques. Il intervient dans deux domaines :
 
-### – pour des projets de recherche et développement stratégiques, relevant du secteur industriel. Le FCE finance
-
-les partenaires français participant aux projets du programme européen Eurêka, au titre de clusters organisés par grands domaines stratégiques : micro et nano électronique (CATRENE), micro systèmes, interconnexion et packaging (EURIPIDES), logiciel middleware (ITEA 2), télécommunications (CELTIC), énergie (EUROGIA+) et protection de l’eau (ACQUEAU). Ce dispositif est complété, depuis 2008, par les initiatives technologiques conjointes (ITC), nouvelles formes de partenariats public-privé associant les industriels, les États membres et la Commission européenne, dans les secteurs de la nanoélectronique (ENIAC) et des systèmes informatiques embarqués (ARTEMIS). Des soutiens exceptionnels sont également apportés, soit dans le cadre d’appels à projets sur des thématiques spécifiques (écotechnologies en 2009), soit à des projets de R&D dite « stratégique sur le territoire », comme la nanoélectronique à Crolles (Isère) ;
+- pour des projets de recherche et développement stratégiques, relevant du secteur industriel. Le FCE finance les partenaires français participant aux projets du programme européen Eurêka, au titre de clusters organisés par grands domaines stratégiques : micro et nano électronique (CATRENE), micro systèmes, interconnexion et packaging (EURIPIDES), logiciel middleware (ITEA 2), télécommunications (CELTIC), énergie (EUROGIA+) et protection de l’eau (ACQUEAU). Ce dispositif est complété, depuis 2008, par les initiatives technologiques conjointes (ITC), nouvelles formes de partenariats public-privé associant les industriels, les États membres et la Commission européenne, dans les secteurs de la nanoélectronique (ENIAC) et des systèmes informatiques embarqués (ARTEMIS). Des soutiens exceptionnels sont également apportés, soit dans le cadre d’appels à projets sur des thématiques spécifiques (écotechnologies en 2009), soit à des projets de R&D dite « stratégique sur le territoire », comme la nanoélectronique à Crolles (Isère) ;
 
 <!-- p. 493 -->
 <!-- entete-page: PLF 2013 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 493 -->
@@ -19382,9 +19348,7 @@ L’évolution des emplois des opérateurs s’explique :
 
 - par un effort de réduction fixé à 2,4 % des ETP ouverts en LFI 2012, soit -55 ETP, contribuant ainsi à la maîtrise des finances publiques. Cet effort est modulé en fonction des opérateurs afin de prendre en compte des éléments de contexte propres à chaque établissement (mise en place progressive du GENES…). Les efforts de rationalisation et de mutualisation porteront notamment sur les fonctions support ;
 
-- par un transfert de 54 ETP en provenance du titre 2 au profit du GENES (+40 ETP) et des écoles des mines
-
-(+14 ETP).
+- par un transfert de 54 ETP en provenance du titre 2 au profit du GENES (+40 ETP) et des écoles des mines (+14 ETP).
 
 <!-- p. 496 -->
 <!-- entete-page: 496 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2013 -->
@@ -20399,9 +20363,7 @@ Les principaux projets individualisés  financés par le programme 191 sont suiv
 
 - TARANIS : le projet TARANIS (Tool for the Analysis of RAdiation from lightNIng and Sprites) a pour objectif d’emporter sur un satellite de la famille Myriade un ensemble d’instruments scientifiques permettant de caractériser le couplage atmosphère-ionosphère-magnétosphère lors des épisodes orageux. Cette mission est à finalité scientifique, mais les résultats scientifiques de la mission ainsi que les caractéristiques techniques de certains instruments sont de nature à intéresser la Défense nationale. Le projet est en phase de définition (revue critique de définition prévue fin 2012) pour un lancement prévu en 2016.
 
-### – Au titre des activités de recherche et technologie (R&T) : on peut signaler en particulier deux démonstrateurs
-
-en cours de définition et de prototypage : CXCI est un démonstrateur de technologies innovantes dans le domaine du renseignement d'origine image (miroirs semi rigides avec correction active des déformations résiduelles, détecteurs CMOS) ; GRANDIR est un démonstrateur de détecteur infrarouge grand format. En 2013, les études relatives à deux nouveaux démonstrateurs devraient être lancées pour lever les risques technologiques et techniques de la prochaine génération de satellites de télécommunication d’une part, et de systèmes d’observation de la terre d’autre part. Les autres activités de recherche et études duales concernent principalement les lanceurs, les télécommunications par satellites et les missions des domaines « environnement » et « climat ». En application de la circulaire budgétaire et comptable des opérateurs de l'État et des établissements publics nationaux pour 2012 du 21 juillet 2011, compte tenu de l'emploi des crédits (acquisition ou production de biens détenus en pleine propriété par le CNES sur financement identifié de l'État), la subvention versée au CNES en 2013 est imputée sur le titre 7, catégorie 72 (dotation en fonds propres). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- Au titre des activités de recherche et technologie (R&T) : on peut signaler en particulier deux démonstrateurs en cours de définition et de prototypage : CXCI est un démonstrateur de technologies innovantes dans le domaine du renseignement d'origine image (miroirs semi rigides avec correction active des déformations résiduelles, détecteurs CMOS) ; GRANDIR est un démonstrateur de détecteur infrarouge grand format. En 2013, les études relatives à deux nouveaux démonstrateurs devraient être lancées pour lever les risques technologiques et techniques de la prochaine génération de satellites de télécommunication d’une part, et de systèmes d’observation de la terre d’autre part. Les autres activités de recherche et études duales concernent principalement les lanceurs, les télécommunications par satellites et les missions des domaines « environnement » et « climat ». En application de la circulaire budgétaire et comptable des opérateurs de l'État et des établissements publics nationaux pour 2012 du 21 juillet 2011, compte tenu de l'emploi des crédits (acquisition ou production de biens détenus en pleine propriété par le CNES sur financement identifié de l'État), la subvention versée au CNES en 2013 est imputée sur le titre 7, catégorie 72 (dotation en fonds propres). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 <!-- p. 525 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 191 Recherche duale (civile et militaire) 525 -->
@@ -21171,9 +21133,7 @@ Les crédits concernent :
 
 - des crédits à hauteur de 0,68 M€ en AE=CP destinés à la valorisation et la publication de la recherche, avec le soutien d’une dizaine d’éditeurs scientifiques et de recherche, à l’inventaire général, et au financement de recherches archéologiques sur le terrain, destinées à des associations ou à des collectivités territoriales. Ces crédits sont notamment affectés à la mise en œuvre de la politique du patrimoine culturel immatériel et à la réalisation d’opérations de recherche transversales sur les patrimoines ;
 
-- une subvention de 0,2 M€ en AE=CP au Centre interrégional de conservation et de restauration du patrimoine
-
-(CICRP).
+- une subvention de 0,2 M€ en AE=CP au Centre interrégional de conservation et de restauration du patrimoine (CICRP).
 
 Le Centre interrégional de conservation et de restauration du patrimoine (CICRP) assure des missions de service public contribuant à la connaissance, la préservation et la restauration de biens culturels. Il intervient dans les domaines de la conservation préventive, de la conservation curative et de la restauration du patrimoine culturel relevant du domaine public ou du domaine privé protégé au titre des Monuments Historiques. Ses missions s'exercent notamment sous forme de conseil et d'assistance scientifique et technique auprès des responsables de collections publiques et des collectivités locales. Le CICRP est géré par un groupement d'intérêt public à caractère culturel constitué de l'État (ministère de la culture et de la communication), de la Ville de Marseille, du Conseil Régional de Provence-Alpes-Côte-d’Azur et du Conseil Général des Bouches-du-Rhône. Créé par décision d'un comité interministériel d'aménagement du territoire, il est implanté sur 7 500 m2 des anciennes Manufactures des tabacs de Marseille.
 

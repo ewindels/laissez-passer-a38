@@ -1070,13 +1070,13 @@ Les dispositifs financés par cette action se décomposent comme suit :
 
 Les allocations et aides sociales relevant de cette sous-action sont destinées à la prise en charge financière de prestations d’aide sociale pour personnes âgées et personnes handicapées relevant des critères spécifiques précités.
 
-### · Les allocations et aides sociales versées aux personnes âgées sont constituées :
+- Les allocations et aides sociales versées aux personnes âgées sont constituées :
 
 - principalement de la prise en charge des frais de séjour en établissement d’hébergement pour personnes âgées dépendantes (EHPAD) des personnes âgées sans domicile fixe, ainsi que des prestations d’aide-ménagère et de frais de repas. Selon les données de l’enquête annuelle conduite par la DGCS auprès des services déconcentrés, le nombre de bénéficiaires dont les frais d’hébergement étaient pris en charge par l’État s’élevait à 1 295 fin 2018 (en baisse par rapport à l’année précédente), auxquels s’ajoutaient 348 bénéficiaires de prestations d’aide sociale ;
 
 - d’une allocation simple d’aide à domicile pour les personnes âgées dont le montant est égal, à taux plein, au montant de l’allocation de solidarité aux personnes âgées (ASPA) versée à des personnes sans droit à une pension ou à un avantage de retraite. Le nombre de bénéficiaires était de 305 fin 2018 (contre 334 fin 2017). Le montant mensuel de l’aide a bénéficié d’une revalorisation exceptionnelle au 1er janvier 2019. Le montant de l’allocation est désormais fixé à 868,20 € mensuels pour une personne seule (contre 833,20 € avant cette date) et à 1 402,22 € mensuels pour un couple (contre 1 293,5 €).
 
-### · Les allocations et aides sociales versées aux personnes handicapées sont constituées :
+- Les allocations et aides sociales versées aux personnes handicapées sont constituées :
 
 - principalement de la prise en charge de frais de séjour en établissement d’hébergement pour personnes handicapées sans domicile fixe ainsi qu’éventuellement d’allocation compensatrice pour tierce personne et de frais de repas. Le nombre de bénéficiaires s’élevait fin 2018 à 497, dont 391 bénéficiaires au titre de la prise en charge des frais d’hébergement ;
 
@@ -1201,7 +1201,7 @@ Conformément aux orientations de la stratégie du logement d’abord, cette env
 
 ### L’hébergement d’urgence et les CHRS :
 
-### · L’hébergement d’urgence : 760,6 M€ AE et 784,8 M€ en CP
+### L’hébergement d’urgence : 760,6 M€ AE et 784,8 M€ en CP
 
 Les crédits financent le fonctionnement du parc d’hébergement pour les personnes sans domicile, dans le respect des principes d’inconditionnalité de l’accueil et de continuité de la prise en charge (article L. 345-2-2 du code de l’action sociale et des familles). Ces places accueillent tous les publics sans condition autre que le fait d’être dans une situation de détresse médicale, psychologique ou sociale (publics en situation de rupture récente, grands exclus, travailleurs pauvres, etc.).
 
@@ -1258,7 +1258,7 @@ Pour répondre à la diversité des besoins, les mesures de développement des s
 
 Ainsi les crédits dédiés à ces différentes formes de logement sont ainsi en hausse de 11,9 % en AE et 12,4  % en CP par rapport à la LFI 2019 (soit + 39 M€ en AE et + 40,6 M€ en CP).
 
-### · Les maisons-relais et pensions de famille : 125,9 M€
+### Les maisons-relais et pensions de famille : 125,9 M€
 
 Structures de taille réduite comportant une vingtaine de logements, combinant logements privatifs et espaces collectifs, les maisons relais et pensions de famille sont destinées à l’accueil sans limitation de durée de personnes en forte exclusion sociale. Forme de logement autonome, les maisons-relais et les pensions de famille offrent un cadre de vie convivial et chaleureux, grâce à la présence quotidienne d’un hôte. Elles permettent une réadaptation à la vie sociale et visent à faire retrouver durablement tous les aspects de la citoyenneté à des personnes en situation de grande exclusion. Les crédits contribuent à financer le fonctionnement de ces maisons et rémunèrent l’hôte (ou le couple d’hôtes) à hauteur de 16 € par jour et par place (montant plafond correspondant à un coût annuel par place de 5 840 €).
 
@@ -1279,7 +1279,7 @@ Dans le cadre de la stratégie du logement d’abord, la montée en charge de l�
 
 Enfin, est pris en compte, uniquement en CP, le financement du contrat à impact social dans le cadre du programme AILSI, soit 1,6M€. Conformément au protocole d’engagement signé le 5 mai 2017, la quote-part du programme 177   de 1,6 M€  est destinée à financer des places en intermédiation locative.
 
-### · Les résidences sociales et l’aide à la gestion locative sociale (AGLS) : 26 M€
+- Les résidences sociales et l’aide à la gestion locative sociale (AGLS) : 26 M€
 
 L’aide à la gestion locative sociale est une aide de l’État aux gestionnaires de résidences sociales, nouvelles ou issues de la transformation des foyers de jeunes travailleurs (FJT) ou des foyers de travailleurs migrants (FTM), pour prendre en compte les dépenses adaptées aux besoins des personnes accueillies (accueil, médiation…). Cette aide est conditionnée à la mise en place d’un projet social par la structure apportant des réponses adaptées (retour à l’autonomie, accompagnement dans le parcours résidentiel ou aide à l’accès au logement de droit commun) aux besoins des résidents, lesquels peuvent être très divers (personnes isolées, jeunes en insertion professionnelle, travailleurs migrants…). Les montants d’aide versés sont calculés en fonction d’un barème prenant en compte le nombre de logements de la résidence sociale (12 200 € pour moins de 50 logements, 20 400 € entre 50 et 100 logements et 25 000 € pour plus de 100 logements). Toutes les résidences sociales ne sont cependant pas bénéficiaires de cette aide : l’attribution est fonction des publics accueillis et des actions effectivement mises en œuvre.
 
@@ -1290,7 +1290,7 @@ En 2019, le montant prévu pour l’AGLS est stable par rapport à la LFI 2018. 
 
 Au niveau national, au 31 décembre 2018, il existe 1 465 résidences sociales qui offrent plus de 128 016 places, auxquelles s’ajoutent 48 002 places en foyers (foyers de travailleurs migrants et foyers de jeunes travailleurs) qui ont vocation à moyen terme à être transformés en résidences sociales.
 
-### · L’aide aux organismes qui logent temporairement des personnes défavorisées (ALT1) : 73,5 M€
+- L’aide aux organismes qui logent temporairement des personnes défavorisées (ALT1) : 73,5 M€
 
 Ces crédits recouvrent l’allocation versée aux organismes logeant à titre temporaire des personnes défavorisées qui ne peuvent être hébergées en CHRS. Elle est destinée à couvrir, au moins partiellement, le loyer et les charges. Elle est forfaitaire, selon un barème variant en fonction de la taille du logement et de son implantation (3 zones).
 
@@ -1298,13 +1298,13 @@ Dans le cadre de la stratégie du logement d’abord, les financements 2020 sont
 
 Au 31 décembre 2018, parmi les places d’hébergement en hôtel ou en centres hors CHRS, 15  311 places d’hébergement bénéficiaient d’un co-financement ALT1. Par ailleurs, 21 152 places d’hébergement sont financées exclusivement par ALT1.
 
-### · Autres actions : 9 M€
+### Autres actions : 9 M€
 
 Cette action porte le dispositif des appels à manifestation d’intérêt « AMI » pour un montant de 4 M€, dispositif piloté par la DIHAL et visant à accélérer le plan logement d’abord sur 23 territoires sélectionnés dans le cadre d’un appel à manifestation d’intérêt (AMI).
 
 De plus, dans le cadre des actions d’accompagnement vers le logement en faveur de publics ciblés par la Stratégie Pauvreté, une enveloppe de 5 M€ permettra de renforcer les crédits d’accompagnement vers et dans le logement des ménages hébergés et sans-abris dans les territoires de mise en œuvre accélérée du plan " logement d’abord ", ainsi que dans les métropoles de Rennes et d'Aix-Marseille-Provence. Ce ciblage vise à accélérer des parcours d’accès au logement. Les publics concernés sont les ménages sans-domicile : hébergés en structure ou à l'hôtel, à la rue, en risque de rupture avéré, DALO ou non DALO.
 
-### · Accompagnement des réfugiés : 11,3 M€
+### Accompagnement des réfugiés : 11,3 M€
 
 Cette enveloppe de crédits est dédiée au financement d’actions spécifiques d’accompagnement et d’aide à l’installation en faveur de certains publics réfugiés. Le montant de cette enveloppe est stable par rapport à l’année 2019.
 
@@ -1356,7 +1356,7 @@ Un montant de 0,3 M€ est inscrit en dépense de fonctionnement au titre, notam
 
 Les dépenses d’intervention se décomposent quant à elle de la façon suivante :
 
-### · Le pilotage et l’animation du secteur AHI (accueil, hébergement et insertion) : 8,5 M€ (AE=CP)
+- Le pilotage et l’animation du secteur AHI (accueil, hébergement et insertion) : 8,5 M€ (AE=CP)
 
 Les crédits d’intervention pour le financement de la conduite et l’animation des politiques de l’hébergement et de l’inclusion sociale sont stables par rapport à la LFI 2019. Ces crédits contribuent aux actions de pilotage et d’animation, qui représentent un levier indispensable permettant d’accompagner le changement et la modernisation du secteur.
 
@@ -1377,7 +1377,7 @@ Un montant de 5,5 M€ permettra en outre d’apporter un soutien financier aux 
 
 Le montant inscrit en 2020 est stable par rapport à la LFI 2019 conformément aux orientations nationales de réduction globale des dépenses discrétionnaires.
 
-### · Le soutien financier aux fédérations locales des centres sociaux : 0,4 M€ (AE=CP)
+- Le soutien financier aux fédérations locales des centres sociaux : 0,4 M€ (AE=CP)
 
 Les crédits permettent d’accompagner la démarche, coordonnée par la Fédération nationale des centres sociaux, de développement des centres et d’amélioration de la qualité de leur projet social : aide à la définition du projet social, appui au diagnostic, aide méthodologique, développement de l’ingénierie de formation des acteurs bénévoles et professionnels responsables des centres sociaux, maillage territorial, mobilisation des habitants.
 
@@ -1943,8 +1943,6 @@ Conformément à l’article L. 813-1 du code de la construction et de l’habit
 - de la réforme portant sur l’actualisation de la base de ressources servant pour le calcul des aides personnelles au logement, qui sera mise en œuvre en janvier 2020 ;
 
 - de la revalorisation à un taux forfaitaire de 0,3% de l’ensemble des paramètres du barème.
-
-•
 
 <!-- tableau id=p066-t201 pages=66 -->
 Les modalités d’équilibre du FNAL pour 2020 sont détaillées dans le tableau ci-après :

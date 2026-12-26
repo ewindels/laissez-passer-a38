@@ -812,7 +812,9 @@ Par ailleurs, certaines économies indirectes sont partiellement induites par le
 
 En second lieu, la sous-exécution par rapport à la programmation initiale s’explique par le report en 2021 de l’entrée en vigueur de mesures catégorielles du protocole de 2016, retardée pour améliorer les dispositifs envisagés, à hauteur de 22 M€ dont :
 
-• 10,82 M€ pour le report de la mesure d'avancement semi-automatique dès 25 ans d'ancienneté sur 2021, au sein de la réforme des voies d’avancement du CE, • 2,2 M€ pour le report de la mise en œuvre de la revalorisation de la prime des officiers de police judiciaire, • 1,96 M€ pour le report de la mise en œuvre des reclassements au sein de la police technique et scientifique.
+- 10,82 M€ pour le report de la mesure d'avancement semi-automatique dès 25 ans d'ancienneté sur 2021, au sein de la réforme des voies d’avancement du CE,
+- 2,2 M€ pour le report de la mise en œuvre de la revalorisation de la prime des officiers de police judiciaire,
+- 1,96 M€ pour le report de la mise en œuvre des reclassements au sein de la police technique et scientifique.
 
 Le décalage de l’entrée en vigueur de ces mesures aura un effet sur la soutenabilité des crédits de dépense de personnel en 2021.
 
@@ -1696,7 +1698,8 @@ La note d’exécution budgétaire pour 2019 recommandait à la police et à la 
 
 Consciente des limites de l’indicateur, la police nationale indique qu’une réflexion est en cours sur son remplacement, en tenant compte des systèmes d’information existants et des priorités opérationnelles. Cette réflexion s’articule autour de deux axes :
 
-• Un indicateur portant sur trois critères non cumulatifs : les missions conduites hors des locaux, au contact de la population, dans le but d’assurer la sécurité des personnes et des biens ou le traitement judiciaire des infractions. Cet indicateur couvrirait les activités de sécurité publique, de la préfecture de police, de la police aux frontières et des compagnies républicaines de sécurité. La mesure porterait sur l’évolution des heures réalisées en N par rapport à N-1. • Un indicateur recentré sur les patrouilles sur la voie publique, mesurant l’évolution des heures effectuées par les effectifs de la sécurité publique, de la préfecture de police et des CRS.
+- Un indicateur portant sur trois critères non cumulatifs : les missions conduites hors des locaux, au contact de la population, dans le but d’assurer la sécurité des personnes et des biens ou le traitement judiciaire des infractions. Cet indicateur couvrirait les activités de sécurité publique, de la préfecture de police, de la police aux frontières et des compagnies républicaines de sécurité. La mesure porterait sur l’évolution des heures réalisées en N par rapport à N-1.
+- Un indicateur recentré sur les patrouilles sur la voie publique, mesurant l’évolution des heures effectuées par les effectifs de la sécurité publique, de la préfecture de police et des CRS.
 
 La direction générale de la police nationale (DGPN) souhaite faire aboutir ces travaux d’ici la prochaine conférence de performance, en lien avec la direction générale de la gendarmerie nationale et le responsable de la fonction financière ministérielle, afin de présenter un indicateur commun aux deux forces de sécurité intérieure.
 

@@ -1799,9 +1799,7 @@ La stratégie du programme « jeunesse & vie associative » s’est organisée e
 
 ## OBJECTIF 3 : Soutenir les collectivités locales dans la réalisation de leurs projets éducatifs locaux en dehors de l’école
 
-- INDICATEUR 3.1 : Pourcentage de crédits dévolus aux communes éligibles à la Dotation de solidarité urbaine
-
-(DSU) ou à la Dotation de solidarité rurale (DSR-1) par rapport à l’enveloppe budgétaire totale (à enveloppe budgétaire constante).
+- INDICATEUR 3.1 : Pourcentage de crédits dévolus aux communes éligibles à la Dotation de solidarité urbaine (DSU) ou à la Dotation de solidarité rurale (DSR-1) par rapport à l’enveloppe budgétaire totale (à enveloppe budgétaire constante).
 
 - INDICATEUR 3.2 : Nombre de jeunes (11-17 ans) pratiquant au moins une activité régulière dans les territoires éligibles à la DSU et/ou à la DSR-1 par rapport au nombre de jeunes de la même tranche d’âge habitant ces mêmes territoires.
 
@@ -4112,15 +4110,15 @@ Le ministère a organisé en 2006 des concours de recrutement pour les corps don
 
 Le ministère développe dans le cadre de trois plans distincts des actions de formation en faveur de ses personnels :
 
-● Le plan national de formation (PNF) qui comprend deux volets :
+- Le plan national de formation (PNF) qui comprend deux volets :
 
 - Un volet relatif à la formation continue dont l’objectif est d’adapter les compétences professionnelles des agents à leur poste de travail, aux évolutions des métiers (LOLF, modernisation….) et à leur projet professionnel.
 
 - Un volet relatif à la formation initiale dédié aux fonctionnaires stagiaires, lauréats des concours organisés par le ministère.
 
-● Les plans régionaux de formation (PRF) qui ne concernent que la formation continue et sont plus particulièrement ciblés sur les problématiques de formations locales.
+- Les plans régionaux de formation (PRF) qui ne concernent que la formation continue et sont plus particulièrement ciblés sur les problématiques de formations locales.
 
-● Le plan de formation de l’administration centrale qui est davantage orienté vers des actions spécifiques en faveur des personnels de l’administration centrale. Pour l’ensemble de ces formations, le ministère a bénéficié en LFI 2006 d’un crédit de 3,183 M€ (AE = CP). Ce montant résulte :
+- Le plan de formation de l’administration centrale qui est davantage orienté vers des actions spécifiques en faveur des personnels de l’administration centrale. Pour l’ensemble de ces formations, le ministère a bénéficié en LFI 2006 d’un crédit de 3,183 M€ (AE = CP). Ce montant résulte :
 
 -de la réserve de précaution : - 0,376 M€ ; - d’un redéploiement au sein du programme, au profit de l’action 05 de - 0,177 M€ ; - d’une économie en LFR de - 0,25 M€ sur des crédits disponibles en fin de gestion ;
 

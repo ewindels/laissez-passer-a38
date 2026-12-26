@@ -1605,9 +1605,7 @@ pluriannuels. En préambule, il convient de souligner que la surface indiquée p
 
 Cette augmentation est liée notamment :
 
-- aux immeubles accueillant les tribunaux d’instance, de commerce et des conseils de prud’hommes de Montpellier
-
-(+4 302 m²), et de Brest (+1 200 m²) ;
+- aux immeubles accueillant les tribunaux d’instance, de commerce et des conseils de prud’hommes de Montpellier (+4 302 m²), et de Brest (+1 200 m²) ;
 
 - à la modification de l’organisation judiciaire effectuée dans le cadre de la départementalisation de Mayotte qui a nécessité une augmentation des surfaces des bâtiments judiciaires de 1 100 m² ;
 
@@ -2916,9 +2914,7 @@ Action n° 04 (5,55 %)
 
 Le service public pénitentiaire participe à l’exécution des décisions et sentences pénales et au maintien de la sécurité publique. Il est organisé de façon à assurer la garde des personnes qui lui sont confiées par l’autorité judiciaire et à favoriser leur réinsertion sociale et à prévenir la récidive, au moyen de programmes adaptés en établissements pénitentiaires et en milieu ouvert. Les mesures prononcées à l’égard des personnes placées sous main de justice interviennent avant ou après jugement et sont exécutées soit en milieu fermé, dans les établissements pénitentiaires, soit en milieu ouvert, avec ou sans emprisonnement préalable, sous l’autorité des services pénitentiaires d’insertion et de probation (SPIP) et dans le cadre du mandat judiciaire. Le directeur de l’Administration pénitentiaire, responsable du programme, a autorité sur neuf directions interrégionales couvrant l’ensemble du territoire métropolitain et une mission des services pénitentiaires de l’Outre-mer. Chaque direction interrégionale regroupe de deux à trois régions administratives. Le directeur interrégional a en charge la politique pénitentiaire et dans ce cadre il anime, contrôle et coordonne l’activité de 15 à 25 établissements pénitentiaires auxquels s’ajoute un service pénitentiaire d’insertion et de probation par département (SPIP). Les détenus sont répartis en fonction de leur profil pénal et de leur origine géographique dans les 189 établissements pénitentiaires fonctionnant au 1er janvier 2011 :
 
-- les maisons d’arrêt (MA) reçoivent les prévenus et les condamnés dont le reliquat de peine est inférieur à un an
-
-(101 maisons d’arrêt et 39 quartiers MA) ;
+- les maisons d’arrêt (MA) reçoivent les prévenus et les condamnés dont le reliquat de peine est inférieur à un an (101 maisons d’arrêt et 39 quartiers MA) ;
 
 - les centres de détention (CD) accueillent les condamnés présentant les perspectives de réinsertion les plus favorables (25 centres de détention et 37 quartiers CD) ;
 
@@ -3230,7 +3226,10 @@ Mode de calcul : le numérateur est la moyenne des 12 relevés mensuels du nombr
 
 Favoriser le maintien des liens familiaux des personnes détenues fait partie des missions assurées par l’administration pénitentiaire au titre de la réinsertion sociale. L’administration pénitentiaire s’efforce d’améliorer l’accueil des familles en attente de parloirs. Elle met à leur disposition un local animé par des bénévoles associatifs. Il est équipé de bornes informatiques permettant la prise de rendez-vous pour les parloirs.
 
-Commentaires sur le choix des sous-indicateurs. ● Sous indicateur n° 1 : Taux d’occupation des unités de visites familiales (UVF). Les unités de visites familiales permettent aux personnes incarcérées pour de longues ou moyennes peines ne bénéficiant pas de permissions de sortir de rencontrer leurs proches et de partager des moments d’intimité sans surveillance. L’UVF est un appartement meublé de type F3 situé dans l’enceinte pénitentiaire, à l’extérieur de l’espace de détention et conçu pour y mener une vie autonome. La durée et l’organisation des visites sont fixées et peuvent varier de 6 heures à 72 heures. Au 1er janvier 2011 on compte 48 UVF réparties sur 17 établissements. ● Sous indicateur n° 2 : Taux d’occupation des parloirs familiaux. Les parloirs familiaux des maisons centrales, sont des dispositifs de parloirs sans surveillance directe permettant l’intimité de la rencontre entre la personne détenue et la ou les personne(s) venue(s) lui rendre visite pour une demi-journée. Au 1er janvier 2011 on compte 31 PF répartis sur 9 établissements. L’accès aux soins en milieu pénitentiaire (unité de consultations et de soins ambulatoires - UCSA - et services médico-psychologiques régionaux - SMPR) et en milieu hospitalier est l’élément déterminant du maintien et de l’amélioration de la santé des personnes détenues. La réactualisation du guide méthodologique Santé Justice sur les directives à suivre en milieu pénitentiaire en matière d’organisation des soins ambulatoires et la mise en œuvre du schéma national d’hospitalisation (hospitalisation en chambres sécurisées, en hôpital de proximité et en unités hospitalières interrégionales sécurisées – UHSI ou en unités hospitalières spécialement aménagées - UHSA) sont les deux axes permettant d’atteindre cet objectif. La prise en charge sanitaire des personnes détenues est organisée autour du principe d’accès aux soins comparables, tant au niveau de leur qualité que de leur continuité, à ceux dispensés en milieu libre.
+Commentaires sur le choix des sous-indicateurs.
+
+- Sous indicateur n° 1 : Taux d’occupation des unités de visites familiales (UVF). Les unités de visites familiales permettent aux personnes incarcérées pour de longues ou moyennes peines ne bénéficiant pas de permissions de sortir de rencontrer leurs proches et de partager des moments d’intimité sans surveillance. L’UVF est un appartement meublé de type F3 situé dans l’enceinte pénitentiaire, à l’extérieur de l’espace de détention et conçu pour y mener une vie autonome. La durée et l’organisation des visites sont fixées et peuvent varier de 6 heures à 72 heures. Au 1er janvier 2011 on compte 48 UVF réparties sur 17 établissements.
+- Sous indicateur n° 2 : Taux d’occupation des parloirs familiaux. Les parloirs familiaux des maisons centrales, sont des dispositifs de parloirs sans surveillance directe permettant l’intimité de la rencontre entre la personne détenue et la ou les personne(s) venue(s) lui rendre visite pour une demi-journée. Au 1er janvier 2011 on compte 31 PF répartis sur 9 établissements. L’accès aux soins en milieu pénitentiaire (unité de consultations et de soins ambulatoires - UCSA - et services médico-psychologiques régionaux - SMPR) et en milieu hospitalier est l’élément déterminant du maintien et de l’amélioration de la santé des personnes détenues. La réactualisation du guide méthodologique Santé Justice sur les directives à suivre en milieu pénitentiaire en matière d’organisation des soins ambulatoires et la mise en œuvre du schéma national d’hospitalisation (hospitalisation en chambres sécurisées, en hôpital de proximité et en unités hospitalières interrégionales sécurisées – UHSI ou en unités hospitalières spécialement aménagées - UHSA) sont les deux axes permettant d’atteindre cet objectif. La prise en charge sanitaire des personnes détenues est organisée autour du principe d’accès aux soins comparables, tant au niveau de leur qualité que de leur continuité, à ceux dispensés en milieu libre.
 
 Commentaires sur le choix des sous-indicateurs : Les premiers UHSA ayant ouverts en 2010, l’administration pénitentiaire suit désormais de façon différenciée, le taux d’occupation des UHSI et des UHSA. Ce plus grand niveau de détail permet une meilleure évaluation de la performance en fonction du dispositif de soins proposé.
 
@@ -4158,9 +4157,7 @@ Les crédits de paiement demandés au titre de l’année 2012 (215,7 M€) corr
 
 - extension du CP de Ducos : 14,3 M€ - extension du CP de Majicavo : 10,7 M€
 
-- Etudes préalables et acquisition foncières du NPI : 7,7 M€
-
-c) Le programme de rénovation du centre de détention de Nantes sous convention de mandat (AE : 0 M€, CP : 8,35 M€)
+- Etudes préalables et acquisition foncières du NPI : 7,7 M€ c) Le programme de rénovation du centre de détention de Nantes sous convention de mandat (AE : 0 M€, CP : 8,35 M€)
 
 Le centre de détention de Nantes fait l’objet d’un programme de rénovation initié en 2001, visant à la réalisation d’aménagements fonctionnels et à des remises aux normes techniques, afin d’offrir aux personnes détenues ainsi qu’au personnel pénitentiaire des conditions de vie et de travail répondant aux nouvelles normes en vigueur.
 
@@ -4333,9 +4330,7 @@ Initiés en 1989, pour assurer le fonctionnement courant des 27 établissements 
 
 - les EPM, dès l’expiration du marché initial couvrant leur fonctionnement courant ;
 
-- les établissements pénitentiaires pour majeurs du programme « 13 200 » dont les livraisons interviendront en 2012
-
-(MA Rodez, MC Condé sur Sarthe) et ultérieurement (MA Nice, CP Ajaccio et MC Vendin-le-Vieil).
+- les établissements pénitentiaires pour majeurs du programme « 13 200 » dont les livraisons interviendront en 2012 (MA Rodez, MC Condé sur Sarthe) et ultérieurement (MA Nice, CP Ajaccio et MC Vendin-le-Vieil).
 
 <!-- p. 127 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 127 -->
@@ -6267,9 +6262,7 @@ Exécution 2010 (RAP 2010)
 
 Ces coûts de fonctionnement représentent 7 881 525 €. Ils sont financés, en autorisations d’engagement et crédits de paiement, comme suit :
 
-- 7 181 525 € pour l’école nationale de protection judiciaire de la jeunesse (ENPJJ) et les pôles territoriaux de formation
-
-(PTF), dont 7 174 700 € inscrits en titre 3 et 6 825 € en titre 5. Le budget de l’ENPJJ est en baisse en raison du transfert de certaines charges de formation vers les directions interrégionales et de la réforme de la formation initiale. A partir de septembre 2012, les stagiaires seront pré affectés durant leur deuxième année de formation.
+- 7 181 525 € pour l’école nationale de protection judiciaire de la jeunesse (ENPJJ) et les pôles territoriaux de formation (PTF), dont 7 174 700 € inscrits en titre 3 et 6 825 € en titre 5. Le budget de l’ENPJJ est en baisse en raison du transfert de certaines charges de formation vers les directions interrégionales et de la réforme de la formation initiale. A partir de septembre 2012, les stagiaires seront pré affectés durant leur deuxième année de formation.
 
 - 700 000 € qui correspondent aux frais de déplacement liés à la formation continue des agents de la PJJ à l’ENPJJ et dans les PTF. Cette dépense est prise en charge par les directions interrégionales.
 

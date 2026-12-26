@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2016 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2016 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -581,11 +587,11 @@ La LFR pour 2017 a également permis la mise en place d’un jeu de loto « patr
 
 L’année 2017 a été marquée par le retour du public dans les musées et monuments nationaux, après une baisse importante en 2016 due aux attentats de janvier et novembre 2015 et de juillet 2016 ainsi qu’aux crues exceptionnelles du printemps 2016 :
 
-### • la fréquentation totale des institutions patrimoniales et architecturales, avec 42,8 millions de visites, enregistre une progression de 10,5 % par rapport à 2016 ;
+- la fréquentation totale des institutions patrimoniales et architecturales, avec 42,8 millions de visites, enregistre une progression de 10,5 % par rapport à 2016 ;
 
-### • la fréquentation des publics de moins de 18 ans, dont les scolaires, enregistre une hausse de 4,1 % par rapport à 2016 ;
+- la fréquentation des publics de moins de 18 ans, dont les scolaires, enregistre une hausse de 4,1 % par rapport à 2016 ;
 
-### • la fréquentation des publics de 18 à 25 ans est aussi en hausse de 6 %.
+- la fréquentation des publics de 18 à 25 ans est aussi en hausse de 6 %.
 
 - plusieurs actions de promotion des musées et monuments auprès des touristes, en particulier étrangers, ont été conduites en 2017, qui ont participé à la redynamisation de la fréquentation. En partenariat avec la ville de Paris et la Région Île-de-France et avec le soutien actif d’Atout France, l’ensemble des programmations des établissements culturels de la capitale et de l’Île-de-France a notamment fait l’objet, pour la première fois, d’une campagne de promotion intitulée « Saison culturelle 2017 » en France et à l’étranger. Le partenariat « Escales Culture », mis en place avec Air France, permet de diffuser sur les 40 000 écrans des avions long-courriers de sa flotte des films produits par le ministère présentant les lieux emblématiques du patrimoine français.
 
@@ -2485,11 +2491,11 @@ DÉPENSES D’INTERVENTION
 
 ### DÉPENSES D’INTERVENTION : 4,66 M€ en AE 9,31 M€ en CP
 
-### • Crédits centraux : 0,68 M€ en AE=CP
+### Crédits centraux : 0,68 M€ en AE=CP
 
 Ces crédits ont majoritairement permis d’aider des associations agissant en faveur de la conservation et de la diffusion des archives, ainsi qu’à la célébration des anniversaires officiels.
 
-### • Crédits déconcentrés : 3,98 M€ en AE et 8,63 M€ en CP
+### Crédits déconcentrés : 3,98 M€ en AE et 8,63 M€ en CP
 
 Transferts en fonctionnement : 1,26 M€ en AE et 1,78 M€ en CP
 
@@ -2695,11 +2701,11 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### Dépenses de fonctionnement : 4,73 M€ en AE et 4,06 M€ en CP
 
-### • Crédits centraux : 0,15 M€ en AE et 0,12 M€ en CP
+### Crédits centraux : 0,15 M€ en AE et 0,12 M€ en CP
 
 Ces crédits ont été consacrés au fonctionnement du centre national de la préhistoire à Périgueux.
 
-### • Crédits déconcentrés : 4,58 M€ en AE et 3,93 M€ en CP
+### Crédits déconcentrés : 4,58 M€ en AE et 3,93 M€ en CP
 
 Ces crédits correspondent aux dépenses de fonctionnement des services régionaux d’archéologie (études, inventaires, analyses, ouvrages, équipements, entretien des dépôts et des mobiliers archéologiques).
 
@@ -7659,11 +7665,11 @@ Les associations professionnelles et les structures ressources ont bénéficié 
 
 Comme pour l’action 01, la moindre exécution s’explique principalement par le fait que l’État n’exerce pas la maîtrise d’ouvrage sur les opérations d’investissement déconcentrées. Le suivi des calendriers de réalisation des travaux ainsi que l’engagement et les paiements des subventions qui en découlent, connaissent de ce fait une forte variabilité. Cette situation s’est accrue en 2017 avec les difficultés financières rencontrées par certaines collectivités et le retard dans les prises de décisions pour finaliser le tour de table financier concernant le lancement de certains projets.
 
-### • Crédits consommés dans le cadre du CPER
+### Crédits consommés dans le cadre du CPER
 
 La consommation des crédits CPER s’est élevée à 2,28 M€ en CP et il n'y a pas eu de consommation d'AE, contre une prévision de 3,76 M€ en AE et 3,48 M€ en CP. L’écart se justifie par un rythme différé de facturation de la part des collectivités territoriales et en AE, principalement parle décalage du lancement de l’opération des réserves du FRAC île-de-France (2,4 M€ en AE). La faible consommation des CP s’explique aussi par le retard pris dans la réalisation de certaines opérations comme l’espace de l’art concret à Mouans-Sartoux ou le FRAC de Limoges. Dans le cadre des précédents contrats de projets État-Région (2007-2014), les CP ont été consommés à hauteur de 2,28 M€. Le FRAC de Bordeaux, celui de Caen, le Signe - centre international du graphisme de Chaumont en région Grand Est, la friche Transpalette à Bourges ont bénéficié de ces crédits. Dans le cadre des actuels contrats de plans État-Région (2015-2020), il n'y a eu qu’une consommation de 18 000 € en CP pour le centre régional de la photographie régional de Douchy-les-Mines.
 
-### • Crédits consommés hors CPER
+### Crédits consommés hors CPER
 
 - en AE : 3,30 M€ exécutés pour une prévision de 3,85 M€.
 

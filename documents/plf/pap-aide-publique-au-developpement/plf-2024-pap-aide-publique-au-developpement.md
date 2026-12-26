@@ -4280,8 +4280,8 @@ Pour l’année 2024, les prévisions de décaissement s’élèvent à un total
 | OCDE – Académie fiscale | 0,3 |
 | CNUCED – SYGADE | 0,3 |
 | Partenariats hors OI | 0,25 |
-| › • IGF | 0,2 |
-| › • CREDAF | 0,05 |
+| › IGF | 0,2 |
+| › CREDAF | 0,05 |
 | Banque Mondiale - PCT | 0,1 |
 | Appels à contribution | 0,04 |
 | TOTAL ANNUEL (M€) | 1,91 |
@@ -4361,7 +4361,7 @@ Les engagements de la Commission européenne et de la BEI pour des programmes du
 
 ##### contributions des États membres au 11e FED devraient a priori s’étendre jusqu’en 2026 selon les dernières estimations de la Commission en juin 2023.
 
-→ Cette contribution via le FED présentait plusieurs points d’intérêts pour la France
+- Cette contribution via le FED présentait plusieurs points d’intérêts pour la France
 
 La cohérence entre l’aide européenne au développement dans le cadre du FED et celle de la France était mise en évidence par le fait que cinq des 19 pays prioritaires de l’aide française tels que définis par le Comité interministériel de la coopération internationale et du développement (CICID) de 2018 figuraient parmi les six
 

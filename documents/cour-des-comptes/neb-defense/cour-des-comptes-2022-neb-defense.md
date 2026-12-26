@@ -276,9 +276,7 @@ Les principaux objets financés dans le cadre de la LFI 2022 sont les suivants :
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
-- 4,4 Md€ (soit + 328 M€) sur l’opération stratégique entretien programmé des matériels
-
-(EPM) ;
+- 4,4 Md€ (soit + 328 M€) sur l’opération stratégique entretien programmé des matériels (EPM) ;
 
 - 1,5 Md€ de crédits pour le financement de l’opération stratégique infrastructures (+ 3 %), concernant l’ensemble des programmes depuis 2020 à la suite de la nouvelle répartition des crédits d’infrastructure ;
 

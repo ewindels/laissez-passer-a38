@@ -29,8 +29,6 @@ errata: []
 
 ##### Juin 2022
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2021 – juin 2022 -->
 
@@ -147,8 +145,6 @@ Si l’on excepte les rapports demandés par le Parlement ou par le Premier mini
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Leur rapport d’instruction, comme leurs projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une chambre ou une autre formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles. Il en va de même pour les projets de rapports publics.
 
-⁂
-
 Le projet de rapport soumis à la chambre du conseil a été préparé par une formation interchambres présidée par M. Charpy, président de chambre, et composée de MM. Guibert, Viola, Laboureix, Glimet, Mme Périn, M. Rolland, Mme Soussia, MM. Giannesini, Bouvard, Boullanger, Mme Lignot-Leloup, M. Fourrier, conseillers maîtres. Mme Bossière, avocat général, représentait la Procureure générale.
 
 <!-- p. 7 -->
@@ -165,8 +161,6 @@ service extraordinaire, M. Vareille, conseiller référendaire, assistés de Mme
 Le contre-rapporteur était M. Laboureix, conseiller maître.
 
 Le projet de rapport a été examiné et approuvé, le 28 avril 2022, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Pierre Moscovici, Premier président, Mme Camby, rapporteure générale, MM. Morin et Andréani, Mme Podeur, M. Charpy, Mme Démier, et M. Bertucci présidents de chambre, MM. Martin, Meddah, et Lejeune , présidents de chambre régionale des comptes, Mme Bossière, avocate générale, représentant la procureure générale, entendue en ses avis.
-
-⁂
 
 Le présent rapport repose notamment sur 59 notes d’exécution budgétaire (NEB) qui constituent des analyses par mission et par programme de l’exécution des crédits, trois analyses de l’exécution des recettes fiscales, des recettes non fiscales et des dépenses fiscales, et deux analyses de l’exécution des prélèvements sur recettes au profit des collectivités territoriales et de l’Union européenne.
 
@@ -1627,8 +1621,6 @@ Contrepartie du ralentissement dans le traitement des dossiers en 2020, la crois
 La crise est donc indirectement responsable d’un contrecoup positif très important : sous l’hypothèse que le rendement de ces impôts patrimoniaux aurait pu rester stable en l’absence de crise sur la période 2019-2021, ces effets seraient de l’ordre de 5 Md€, soit la moitié de l’évolution spontanée des autres recettes fiscales nettes.
 
 La forte croissance des autres recettes fiscales nettes résulte aussi d’un effet transitoire, lié à un moindre coût des contentieux fiscaux en 2021, après une année 2020 au cours de laquelle les décaissements de contentieux de séries avaient été particulièrement élevés. Ce ralentissement est cependant temporaire : des montants importants sont encore provisionnés dans les comptes de l’État et le contentieux « précompte » fait encore l’objet de jugements en cours.
-
-⁂
 
 [^79]: 79 En neutralisant des effets transitoires. 80 Les grandes entreprises ayant bénéficié d’un report d’échéances fiscales et sociales ou d’un prêt garanti par l’État se sont en effet engagées à ne pas verser de dividendes à leurs actionnaires : les retenues à la source sur dividendes distribués à des non-résidents ont baissé de - 1,4 Md€ entre 2019 et 2020. 81 En tenant compte de la réforme des paiements fractionnés et différés qui date de 2015 mais dont la montée en charge aurait été progressive si bien qu’un contrecoup de - 0,3 Md€ serait encore observé en 2021.
 

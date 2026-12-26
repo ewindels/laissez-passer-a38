@@ -4454,21 +4454,21 @@ De même, les structures en région, cofinancées avec les collectivités territ
 <!-- p. 119 -->
 <!-- entete-page: PLF 2024 Présentation stratégique Programme n° 131 Création 119 -->
 
-##### • La mise en œuvre de la stratégie nationale en faveur des métiers d’art
+- La mise en œuvre de la stratégie nationale en faveur des métiers d’art
 
 Lancé en mai 2023, le plan de soutien aux métiers d’art bénéficiera de mesures nouvelles à hauteur de 3 M€ sur le programme 131, afin de soutenir et structurer la filière des métiers d’art autour de cinq grands axes : jeunesse, formation, territoires, innovation et international. Les manufactures nationales ainsi que l’Institut National des Métiers d’Art (INMA) sont appelés à jouer un rôle central dans la mise en œuvre de ce plan. Le Mobilier National va ainsi développer un Pôle public de formations à ses métiers d’art et lancera une campagne de restauration de son mobilier ; il visera également à promouvoir les savoir-faire français sur les principales scènes internationales du design et des métiers d’art. L’INMA s’engagera à mobiliser des délégués au service des artisans d’art dans les territoires, à faire évoluer le dispositif de transmission « Maître d’art – Élève » et à valoriser les lauréats du Prix Avenir Métiers d’art. Par ailleurs, des aides à l’installation d’atelier pour les artisans d’art seront créées.
 
-##### • Le soutien à l’emploi artistique et aux artistes-auteurs
+##### Le soutien à l’emploi artistique et aux artistes-auteurs
 
 En 2024, le ministère de la Culture poursuivra et renforcera son soutien à l’emploi artistique et aux artistes-auteurs. En soutien à l’emploi artistique, 5 M€ de mesures nouvelles seront attribuées au Fonds national pour l’emploi pérenne dans le spectacle (Fonpeps), portant ainsi l’enveloppe prévisionnelle à 39 M€. Ces moyens complémentaires permettront d’accompagner le dispositif, récemment prolongé jusqu’en 2025, qui vise à favoriser les embauches à durée indéterminée et l’allongement des contrats des artistes et techniciens du spectacle vivant et enregistré. Ces crédits supplémentaires traduisent la volonté du ministère de favoriser et structurer l’emploi dans les secteurs du spectacle vivant et enregistré.
 
 4 M€ supplémentaires seront également affectés à la prise en charge d’une fraction des cotisations sociales des artistes-auteurs décidée en compensation de l’augmentation de la contribution sociale généralisée (CSG) en 2019, ainsi qu’à la prise en charge d’une fraction de la contribution diffuseur. Ils permettront de renforcer le soutien apporté dans la durée par le ministère au pouvoir d’achat des créateurs en cohérence avec le plan artistes-auteurs.
 
-##### • Le renforcement des moyens des opérateurs nationaux et établissements assimilés
+- Le renforcement des moyens des opérateurs nationaux et établissements assimilés
 
 15 M€ viendront accompagner les opérateurs nationaux de la création et les établissements assimilés. L’Opéra national de Paris fera l’objet d’un accompagnement renforcé, dans un contexte de contractualisation avec l’État sur sa trajectoire financière. Au-delà, les crédits viendront d’une part rehausser les subventions dédiées aux investissements courants (Centre national de la Danse, Comédie Française, Opéra-Comique, Odéon, Théâtre national de Strasbourg) et d’autre part contribuer à la préservation des marges artistiques de ces établissements (Centre national de la Danse, la Villette (EPPGHV), Théâtre national de Chaillot, Opéra-Comique, Odéon, Colline, Centre national de la danse, Théâtre national de Strasbourg).
 
-##### • La poursuite d’une politique volontariste d’investissements pour la création
+- La poursuite d’une politique volontariste d’investissements pour la création
 
 Afin de soutenir les acteurs de la sphère culturelle, et en premier chef les opérateurs, dans l’entretien, la sécurisation et la transition écologique de leur patrimoine, le programme d’investissement du ministère montera en puissance en 2024. Le chantier de rénovation des façades du Centre national de la danse, lancé en 2023, se poursuivra. Dans le domaine des arts visuels, le chantier emblématique de relocalisation du Centre national des arts plastiques (CNAP) verra le démarrage des travaux en 2024, pour une livraison prévue en 2027. A terme, le site regroupera en un lieu unique le siège de l’établissement ainsi que les réserves abritant les 100 000 œuvres de la collection nationale du Cnap.
 
@@ -4477,7 +4477,7 @@ Enfin, l’État accompagnera également des projets d’investissements structu
 <!-- p. 120 -->
 <!-- entete-page: 120 Création Programme n° 131 Présentation stratégique PLF 2024 -->
 
-##### • Le budget 2024 intégrera les objectifs d’égalité femmes-hommes de manière transversale
+- Le budget 2024 intégrera les objectifs d’égalité femmes-hommes de manière transversale
 
 Le ministère de la culture poursuit ainsi la mise en œuvre de ses actions en faveur de l’égalité professionnelle des femmes et des hommes, telles que prévues dans la feuille de route Égalité pour la Culture. Dans le cadre de la lutte contre les violences et le harcèlement sexistes et sexuels (VHSS), le ministère a ainsi instauré depuis 2022 la conditionnalité des aides du P131 à la mise en œuvre d’actions contre les VHSS par les bénéficiaires de subventions, sur le champ du spectacle vivant et des arts visuels. Ce plan vise notamment à inciter les demandeurs de subventions à former leurs responsables à ce sujet, sensibiliser leurs équipes et mettre en place des procédures de signalement et de traitement des cas éventuels de VHSS dans leurs structures.
 

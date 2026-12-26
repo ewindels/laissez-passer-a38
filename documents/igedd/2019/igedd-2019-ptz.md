@@ -402,11 +402,11 @@ La loi du 13 août 2004 relative aux libertés et responsabilités locales offre
 
 Il convient toutefois de relativiser l’importance de ces dispositifs locaux :
 
-◆ Ils ne font pas l’objet d’un recensement exhaustif permettant une connaissance précise du nombre de bénéficiaires de chacune de ces aides (d’autant plus qu’elles peuvent se cumuler).
+- Ils ne font pas l’objet d’un recensement exhaustif permettant une connaissance précise du nombre de bénéficiaires de chacune de ces aides (d’autant plus qu’elles peuvent se cumuler).
 
-◆ Malgré leur diversité, ces aides complémentaires au PTZ, restent, en nombre, marginales et semblent mobilisées par un nombre très limité de ménages au regard du nombre de bénéficiaires du PTZ (plus de 85 000 ménages aidés en 2018).
+- Malgré leur diversité, ces aides complémentaires au PTZ, restent, en nombre, marginales et semblent mobilisées par un nombre très limité de ménages au regard du nombre de bénéficiaires du PTZ (plus de 85 000 ménages aidés en 2018).
 
-◆ Les aides personnelles au logement, autre dispositif national, étaient davantage mobilisées par les nouveaux accédants avant la quasi extinction du dispositif au 1er février 2018 (en 2017, on comptabilise 411 000 ménages aidés en accession). En 2017, un bénéficiaire du PTZ sur quatre percevait l’APL ou l’AL accession pour une aide représentant 5,4% de son revenu en moyenne.
+- Les aides personnelles au logement, autre dispositif national, étaient davantage mobilisées par les nouveaux accédants avant la quasi extinction du dispositif au 1er février 2018 (en 2017, on comptabilise 411 000 ménages aidés en accession). En 2017, un bénéficiaire du PTZ sur quatre percevait l’APL ou l’AL accession pour une aide représentant 5,4% de son revenu en moyenne.
 
 ### 2. Le PTZ, financé par l’État et distribué par les banques, est destiné à faciliter l’achat d’un premier logement choisi par les ménages en tenant compte de leurs revenus, de la localisation et de la nature du bien
 
@@ -424,11 +424,15 @@ Le prêt à taux zéro a été remplacé en 2005 par le « nouveau PTZ » qui su
 
 Ces évolutions mettent en évidence la complexité et l’instabilité des objectifs poursuivis (cf. encadré 1). Il est toutefois possible d’en dégager quelques lignes de force :
 
-◆ Objectifs constants : • Le PTZ a d’abord pour vocation de soutenir les ménages qui acquièrent leur premier logement. La réservation aux primo-accédants qui a atténué à partir de 1997 le caractère d’aide à la construction du premier PTZ, n’a plus jamais été remise en cause depuis. • Le PTZ vise les ménages des classes moyennes et modestes ; il est modulé suivant les caractéristiques du ménage. Les plafonds de ressources sont certes fixés à des niveaux élevés et ils ont même temporairement disparus en 2011 et 2012, mais les niveaux d’aide ont toujours été plus élevés pour les revenus les plus modestes et les familles plus nombreuses. La cible privilégiée exclut toutefois implicitement les ménages très modestes, faute de pouvoir porter l’aide au niveau qui rendrait leurs ressources compatibles avec le prix des logements et par souci d’éviter d’encourager l’accession à la propriété de ménages qui n’auraient pas les moyens d’en assumer le coût sur la durée. Il ne vise pas non plus à aider tous les primo-accédants à revenus modestes ou moyens puisqu’il ne finance pas l’acquisition de logements existants sans rénovation, dont les prix sont les plus accessibles aux revenus modestes. L’ouverture en 2005 du PTZ à l’acquisition de tout logement existant a en effet été abandonnée depuis 2012.
+- Objectifs constants :
+- Le PTZ a d’abord pour vocation de soutenir les ménages qui acquièrent leur premier logement. La réservation aux primo-accédants qui a atténué à partir de 1997 le caractère d’aide à la construction du premier PTZ, n’a plus jamais été remise en cause depuis.
+- Le PTZ vise les ménages des classes moyennes et modestes ; il est modulé suivant les caractéristiques du ménage. Les plafonds de ressources sont certes fixés à des niveaux élevés et ils ont même temporairement disparus en 2011 et 2012, mais les niveaux d’aide ont toujours été plus élevés pour les revenus les plus modestes et les familles plus nombreuses. La cible privilégiée exclut toutefois implicitement les ménages très modestes, faute de pouvoir porter l’aide au niveau qui rendrait leurs ressources compatibles avec le prix des logements et par souci d’éviter d’encourager l’accession à la propriété de ménages qui n’auraient pas les moyens d’en assumer le coût sur la durée. Il ne vise pas non plus à aider tous les primo-accédants à revenus modestes ou moyens puisqu’il ne finance pas l’acquisition de logements existants sans rénovation, dont les prix sont les plus accessibles aux revenus modestes. L’ouverture en 2005 du PTZ à l’acquisition de tout logement existant a en effet été abandonnée depuis 2012.
 
-◆ Objectif récurrent : le développement qualitatif du parc de logements est visé par intermittence avec l’ouverture à l’acquisition de logements anciens avec travaux (de 1995 à 2005 puis de nouveau en 2015 pour un nombre limité de communes en zone C, en 2016 pour tout le territoire et à compter de 2018 exclusivement en zones B2 et C).
+- Objectif récurrent : le développement qualitatif du parc de logements est visé par intermittence avec l’ouverture à l’acquisition de logements anciens avec travaux (de 1995 à 2005 puis de nouveau en 2015 pour un nombre limité de communes en zone C, en 2016 pour tout le territoire et à compter de 2018 exclusivement en zones B2 et C).
 
-◆ Objectifs évolutifs : • Le soutien conjoncturel au secteur du bâtiment reste présent en arrière-plan. Il est particulièrement incarné par le doublement conjoncturel du PTZ en 2009, au plus fort de la crise financière et immobilière. • Une incitation au développement des performances énergétiques des logements par la modulation des barèmes a été en vigueur de 2011 à 2014.
+- Objectifs évolutifs :
+- Le soutien conjoncturel au secteur du bâtiment reste présent en arrière-plan. Il est particulièrement incarné par le doublement conjoncturel du PTZ en 2009, au plus fort de la crise financière et immobilière.
+- Une incitation au développement des performances énergétiques des logements par la modulation des barèmes a été en vigueur de 2011 à 2014.
 
 L’objectif du PTZ est donc aujourd’hui d’aider des ménages à revenus modestes ou moyens à acquérir leur premier logement à la condition supplémentaire que leurs opérations contribuent à un objectif d’intérêt général consistant à développer ou améliorer le parc de logements. En 2018, l’orientation du PTZ vers la construction neuve en zone tendue et la réhabilitation sur le reste du territoire institue pour la première fois une différenciation des types d’opérations financées selon les zones.
 
@@ -452,19 +456,19 @@ Source : Mission.
 
 Le prêt à taux zéro permet de financer9 une partie de l'achat ou de la construction de la future résidence principale d’un ménage primo-accédant10 (en y incluant, le cas échéant, les honoraires de négociation des agences immobilières) dans le cadre de :
 
-◆ l’achat d'un logement neuf ;
+- l’achat d'un logement neuf ;
 
-◆ l’achat d'un logement dans lequel ont été effectués, ou sont effectués lors de l'acquisition, des travaux d'une importance telle qu'il est assimilé ensuite à un logement neuf ;
+- l’achat d'un logement dans lequel ont été effectués, ou sont effectués lors de l'acquisition, des travaux d'une importance telle qu'il est assimilé ensuite à un logement neuf ;
 
-◆ l’achat et l'amélioration d'un logement ancien : les travaux doivent alors correspondre à 25 % du coût total de l'opération ;
+- l’achat et l'amélioration d'un logement ancien : les travaux doivent alors correspondre à 25 % du coût total de l'opération ;
 
-◆ la construction et l'achat d'un terrain, la transformation en local d'habitation, etc. ;
+- la construction et l'achat d'un terrain, la transformation en local d'habitation, etc. ;
 
-◆ l’achat d'un logement ancien du parc social par son locataire dans le cadre du dispositif dit de « vente HLM » ;
+- l’achat d'un logement ancien du parc social par son locataire dans le cadre du dispositif dit de « vente HLM » ;
 
-◆ la levée de l’option d'achat par un locataire-accédant dans le cadre d’un contrat de location-accession) : l’accédant bénéficie alors du PTZ dans les conditions en vigueur (plafond d'opération, quotité, durée du prêt, zonage et plafond de ressources) au moment de la signature du contrat de location-accession ;
+- la levée de l’option d'achat par un locataire-accédant dans le cadre d’un contrat de location-accession) : l’accédant bénéficie alors du PTZ dans les conditions en vigueur (plafond d'opération, quotité, durée du prêt, zonage et plafond de ressources) au moment de la signature du contrat de location-accession ;
 
-◆ l’achat des murs d’un logement sans le sol dans le cadre d’un bail réel solidaire dissociant le bâti du foncier.
+- l’achat des murs d’un logement sans le sol dans le cadre d’un bail réel solidaire dissociant le bâti du foncier.
 
 Depuis 2018, l’achat d’un logement ancien en zone A et B1 n’est plus éligible au PTZ. À partir du 1er janvier 2020, l’achat ou la construction de logements neufs en zone B2 ou C devient également inéligible.
 
@@ -488,9 +492,9 @@ C'est la banque qui analyse la solvabilité du ménage, les garanties nécessair
 
 L’État fait bénéficier les banques délivrant le PTZ d’un crédit d’impôt destiné à compenser l’absence d’intérêt des prêts à taux zéro délivrés au cours d’une année. Ce crédit d’impôt est étalé sur cinq ans. La compensation dont bénéficie la banque pour une génération de prêts accordés recouvre :
 
-◆ le coût de la ressource pour les établissements de crédit, c’est-à-dire le coût auquel leur revient le prêt accordé : il est calculé à partir de la courbe des taux zéro-coupon interbancaires ;
+- le coût de la ressource pour les établissements de crédit, c’est-à-dire le coût auquel leur revient le prêt accordé : il est calculé à partir de la courbe des taux zéro-coupon interbancaires ;
 
-◆ la marge qui est accordée aux établissements de crédit pour délivrer des PTZ : elle couvre les frais de gestion, les risques de défaillance des emprunteurs et la rémunération des capitaux immobilisés ; elle est de 75 points de base pour la tranche 1 et de 55 points de base pour les tranches 2 et 3 ;
+- la marge qui est accordée aux établissements de crédit pour délivrer des PTZ : elle couvre les frais de gestion, les risques de défaillance des emprunteurs et la rémunération des capitaux immobilisés ; elle est de 75 points de base pour la tranche 1 et de 55 points de base pour les tranches 2 et 3 ;
 
 La dépense fiscale réelle est calculée après imposition du crédit d’impôt, qui constitue un « revenu » pour les établissements de crédit, à l’impôt sur les sociétés (IS).
 
@@ -502,11 +506,11 @@ Il est déterminé en appliquant un pourcentage, appelé quotité, au coût de l
 
 Les conditions de remboursement du PTZ12 sont fixées en fonction :
 
-◆ des ressources du ménage ;
+- des ressources du ménage ;
 
-◆ de sa composition : l'accès à chaque tranche est fonction du revenu du ménage divisé par un coefficient fonction du nombre de personnes ;
+- de sa composition : l'accès à chaque tranche est fonction du revenu du ménage divisé par un coefficient fonction du nombre de personnes ;
 
-◆ de la zone géographique où le futur logement est acquis et de son éventuel déséquilibre entre l’offre et la demande de logement.
+- de la zone géographique où le futur logement est acquis et de son éventuel déséquilibre entre l’offre et la demande de logement.
 
 La période de remboursement s’étend de 20 à 25 ans selon les cas. Elle peut comprendre une période de différé de remboursement du PTZ d’autant plus longue (cinq, dix ou quinze ans) que la tranche de revenus est basse (tranche 3, 2 ou 1). Le PTZ est alors remboursé après le prêt principal, selon la tranche pendant une période de dix, douze ou quinze ans.
 
@@ -566,13 +570,13 @@ Source : Mission.
 
 Le zonage A / B / C a été créé en 2003  dans le cadre du dispositif d'aide fiscale à l’investissement locatif pour caractériser la tension du marché du logement (différence entre l’offre de logements disponibles et la demande de logements, pour l’achat et la location). Il a été révisé en 2006, 2009 et 201417. Pour le PTZ, il découpe le territoire en zones (cf. Carte 1) allant de la plus tendue (zone A) à la plus détendue (zone C).
 
-▪ Zone A : 650 communes de l’agglomération de Paris, la Côte d’Azur, la partie française de l’agglomération genevoise, certaines agglomérations ou communes où les loyers et les prix des logements sont très élevés comme Lyon, Marseille, Lille et Montpellier ;
+- Zone A : 650 communes de l’agglomération de Paris, la Côte d’Azur, la partie française de l’agglomération genevoise, certaines agglomérations ou communes où les loyers et les prix des logements sont très élevés comme Lyon, Marseille, Lille et Montpellier ;
 
-▪ Zone B1 : comprend certaines grandes agglomérations de plus de 250 000 habitants (Nantes, Toulouse, Bordeaux…) dont les loyers et le prix des logements sont élevés, une partie de la grande couronne parisienne non située en zone A, quelques villes chères comme La Rochelle, Bayonne ou Annecy, les départements d’Outre-Mer ;
+- Zone B1 : comprend certaines grandes agglomérations de plus de 250 000 habitants (Nantes, Toulouse, Bordeaux…) dont les loyers et le prix des logements sont élevés, une partie de la grande couronne parisienne non située en zone A, quelques villes chères comme La Rochelle, Bayonne ou Annecy, les départements d’Outre-Mer ;
 
-▪ Zone B2 : villes-centre de certaines grandes agglomérations, grande couronne autour de Paris non située en zones A et B1, certaines communes où les loyers et les prix des logements sont assez élevés, communes de Corse non situées en zones A ou B1 ;
+- Zone B2 : villes-centre de certaines grandes agglomérations, grande couronne autour de Paris non située en zones A et B1, certaines communes où les loyers et les prix des logements sont assez élevés, communes de Corse non situées en zones A ou B1 ;
 
-▪ Zone C : reste du territoire.
+- Zone C : reste du territoire.
 
 Carte 1: Découpage du territoire en zones A, B1, B2 et C
 
@@ -704,11 +708,11 @@ Les ménages bénéficiaires du PTZ sont plus jeunes et de plus petite taille qu
 
 Selon l’enquête logement de l’INSEE, en 2013 (cf. Tableau 8) :
 
-◆ la personne de référence des ménages primo-accédants est en moyenne âgée de 34,5 ans, contre 32,5 ans pour les ménages bénéficiaires du PTZ la même année ;
+- la personne de référence des ménages primo-accédants est en moyenne âgée de 34,5 ans, contre 32,5 ans pour les ménages bénéficiaires du PTZ la même année ;
 
-◆ le nombre moyen de personnes dans le logement s’établit à 2,8 pour les primo-accédants, contre 2,6 pour les bénéficiaires du PTZ ;
+- le nombre moyen de personnes dans le logement s’établit à 2,8 pour les primo-accédants, contre 2,6 pour les bénéficiaires du PTZ ;
 
-◆ 62 % des ménages primo-accédants sont des couples avec enfant(s), tandis que 51 % des ménages bénéficiaires du PTZ en 2013 comptaient deux personnes ou moins.
+- 62 % des ménages primo-accédants sont des couples avec enfant(s), tandis que 51 % des ménages bénéficiaires du PTZ en 2013 comptaient deux personnes ou moins.
 
 <!-- tableau id=p028-t235 pages=28 -->
 Tableau 8 : âge et composition des ménages bénéficiaires du PTZ
@@ -757,13 +761,13 @@ Source : SGFGAS, périmètre et calculs mission24.
 
 L’examen par catégorie de l’équivalent-subvention annuel (cf. Graphique 6) montre que celui-ci s’est concentré depuis 2012 sur six catégories : logements neufs individuels et collectifs en zones A et B1, logements individuels neufs en zones B2 et C, qui ont représenté une part diminuant de 97 % à 73 %. On notera que :
 
-◆ le montant équivalent-subvention augmente fortement en 2016 dans toutes les zones (réforme de 2016) ;
+- le montant équivalent-subvention augmente fortement en 2016 dans toutes les zones (réforme de 2016) ;
 
-◆ le montant alloué au collectif neuf en zone tendue a fluctué entre 170 et 350 M€ ;
+- le montant alloué au collectif neuf en zone tendue a fluctué entre 170 et 350 M€ ;
 
-◆ le montant alloué à l’individuel neuf en zone tendue a été également fluctué entre 160 et 340 M€ ;
+- le montant alloué à l’individuel neuf en zone tendue a été également fluctué entre 160 et 340 M€ ;
 
-◆ le montant alloué à l’individuel neuf en zones détendues (B2 et C) a varié entre 140 et 690 M€ et a baissé en 2018 de 520 M€ par rapport à 2017.
+- le montant alloué à l’individuel neuf en zones détendues (B2 et C) a varié entre 140 et 690 M€ et a baissé en 2018 de 520 M€ par rapport à 2017.
 
 Graphique 6 : Montant d’équivalent-subvention ventilé par zone et nature de logement, pour les
 
@@ -1004,9 +1008,9 @@ L’impact du PTZ est décisif lorsqu’une réduction significative du taux d�
 
 Cet indicateur d’impact décisif présumé est défini comme la proportion d’opérations qui cumulent un taux d’effort hors PTZ et un certain seuil. Pour ce seuil, deux valeurs sont prises en compte :
 
-◆ La borne basse de l’indicateur correspond à une réduction d’au moins 2 % du revenu mensuel,
+- La borne basse de l’indicateur correspond à une réduction d’au moins 2 % du revenu mensuel,
 
-◆ La borne haute correspond à une réduction d’au moins 1 % du revenu mensuel, ce qui inclut mécaniquement un plus grand nombre de bénéficiaires.
+- La borne haute correspond à une réduction d’au moins 1 % du revenu mensuel, ce qui inclut mécaniquement un plus grand nombre de bénéficiaires.
 
 Un échange avec des professionnels a permis à la mission de vérifier que cette définition tirait le meilleur parti possible des informations disponibles dans la base de la SGFGAS. Cet échange a notamment conduit à exclure l’APL du calcul du taux d’effort, cette aide n’étant pas prise en compte dans la majorité des cas pour ce calcul.
 
@@ -1203,9 +1207,9 @@ La simplicité et l’importance de cette évolution du PTZ, son ciblage territo
 
 Il faut pour cela disposer d’informations sur le nombre de dossiers PTZ, mais aussi sur l’accession à la propriété ainsi que sur la qualité des logements acquis. En l’absence de données sur l’accession, la mission a choisi de s’appuyer sur l’octroi des permis de construire de logements individuels « purs », c’est-à-dire hors projets de lotissements. C’est sur ce périmètre que l’effet d’une restriction du PTZ doit être le plus visible si ce dispositif a un effet déclencheur :
 
-◆ le nombre de PTZ  représentant en 2016 et 2017 plus de 30 % des permis de construire octroyés pour des maisons individuelles, son effet est donc bien moins dilué que pour les logements collectifs, où il ne pèse que 10 % des permis de construire ;
+- le nombre de PTZ représentant en 2016 et 2017 plus de 30 % des permis de construire octroyés pour des maisons individuelles, son effet est donc bien moins dilué que pour les logements collectifs, où il ne pèse que 10 % des permis de construire ;
 
-◆ les permis de construire pour l’individuel pur sont généralement obtenus après l’accord de prêt, selon les banques interrogées, alors que les permis de construire pour l’individuel groupé sont déposés avant la commercialisation des maisons. Une raréfaction du PTZ sera donc plus rapidement transmise à la production, de l’individuel pur qu’à celle de l’individuel groupé.
+- les permis de construire pour l’individuel pur sont généralement obtenus après l’accord de prêt, selon les banques interrogées, alors que les permis de construire pour l’individuel groupé sont déposés avant la commercialisation des maisons. Une raréfaction du PTZ sera donc plus rapidement transmise à la production, de l’individuel pur qu’à celle de l’individuel groupé.
 
 #### 4.2. L’évolution des volumes de production de PTZ en 2016 et 2018 reflète logiquement les réformes introduites
 
@@ -1221,9 +1225,9 @@ La réforme de 2016 a intensifié l’aide que représente le PTZ dans toutes le
 
 En outre, l’impact de la réforme de 2018 est clairement différencié selon les zones en matière de logement neuf (cf. Tableau 15) :
 
-◆ pour les logements individuels, une baisse d’environ 20 % est enregistrée en zone A et B1 contre une diminution d’environ 47 % en B2 et C ;
+- pour les logements individuels, une baisse d’environ 20 % est enregistrée en zone A et B1 contre une diminution d’environ 47 % en B2 et C ;
 
-◆ pour les logements collectifs, le nombre de PTZ est stable en zone A et B1 alors qu’il baisse de 24 % en zone B2 et C.
+- pour les logements collectifs, le nombre de PTZ est stable en zone A et B1 alors qu’il baisse de 24 % en zone B2 et C.
 
 Les modifications du taux d’aide du PTZ affectent ainsi le volume de production du PTZ conformément aux attentes.
 
@@ -1269,11 +1273,11 @@ Source : Données SGFGAS, calculs mission. Lecture : le nombre de PTZ accordés 
 
 Si le PTZ permettait effectivement des investissements qui n’auraient pas été réalisés en son absence, la réforme de 2018 devrait se traduire par une réduction de la construction de maisons individuelles spécifiquement dans les zones B2 et C. En effet :
 
-◆ la baisse du nombre de PTZ en 2018 est deux fois importante en zones B2 et C (-48 % et - 46 %) qu’en zone B1 (-21 %, cf. Tableau 15) ;
+- la baisse du nombre de PTZ en 2018 est deux fois importante en zones B2 et C (-48 % et - 46 %) qu’en zone B1 (-21 %, cf. Tableau 15) ;
 
-◆ le PTZ finance une proportion plus importante des maisons neuves en zone B2 et C en 2017 (31 % et 38 %, cf. Tableau 16) qu’en zone B1 (21 %) ;
+- le PTZ finance une proportion plus importante des maisons neuves en zone B2 et C en 2017 (31 % et 38 %, cf. Tableau 16) qu’en zone B1 (21 %) ;
 
-◆ aucun choc spécifique aux zones B1, B2 ou C affectant l’offre ou la demande de maisons individuelles ne s’est a priori produit en 2016, 2017 ou 2018.
+- aucun choc spécifique aux zones B1, B2 ou C affectant l’offre ou la demande de maisons individuelles ne s’est a priori produit en 2016, 2017 ou 2018.
 
 <!-- p. 43 -->
 <!-- entete-page: Rapport -->
@@ -1296,11 +1300,11 @@ Source : Données Sit@del2, SGFGAS, calculs mission. Lecture : en 2018, le nombr
 
 Le nombre de permis de construire relatifs à des logements individuels purs29 connait cependant une évolution similaire dans les zones B1, B2 et C (cf. Tableau 17) :
 
-◆ en 2018, les trois zones enregistrent une diminution de 13 à 14 % par rapport à l’année 2017 ;
+- en 2018, les trois zones enregistrent une diminution de 13 à 14 % par rapport à l’année 2017 ;
 
-◆ par rapport à l’année 2016, les trois zones connaissent une diminution comprise entre 3 % (zone C) et 8 % (zone B1) ;
+- par rapport à l’année 2016, les trois zones connaissent une diminution comprise entre 3 % (zone C) et 8 % (zone B1) ;
 
-◆ par rapport à 2015, les trois zones sont en hausse de 2 % (zone B1) à 8 % (zone B1).
+- par rapport à 2015, les trois zones sont en hausse de 2 % (zone B1) à 8 % (zone B1).
 
 Tableau 17 : Évolution annuelle du nombre de permis de construire octroyés par an en métropole
 
@@ -1346,19 +1350,19 @@ Source : Sit@del2, calculs mission.
 
 La mission a cherché à évaluer si la division par deux de la quotité du PTZ en zone B2 et C s’est traduite par une modification des principales caractéristiques des biens acquis par les ménages. Elle a pour cela évalué la qualité des biens au travers de trois indicateurs :
 
-◆ le coût de l’opération d’acquisition ;
+- le coût de l’opération d’acquisition ;
 
-◆ la surface du bien acquis ;
+- la surface du bien acquis ;
 
-◆ la qualité de la localisation, appréciée au travers du ratio entre le prix au m² de la commune du bien acquis et le prix au m² moyen de son aire urbaine. Plus ce ratio est bas, plus le prix de l’immobilier dans la commune du bien acquis est faible par rapport à l’ensemble des communes dans lesquelles le ménage peut choisir de se loger sans changer d’emploi.
+- la qualité de la localisation, appréciée au travers du ratio entre le prix au m² de la commune du bien acquis et le prix au m² moyen de son aire urbaine. Plus ce ratio est bas, plus le prix de l’immobilier dans la commune du bien acquis est faible par rapport à l’ensemble des communes dans lesquelles le ménage peut choisir de se loger sans changer d’emploi.
 
 La répartition par déciles des PTZ selon ces différentes caractéristiques a été analysée par la mission (cf. Tableau 19). La réforme de 2018 s’est bien traduite par une réduction de moitié du taux d’aide30, passé d’une médiane de 7 % en 2016 et 2017 dans l’individuel neuf en zone C (8 % en zone B2) à une médiane de 3 % en 2018 (4 % en zone B2). Cette réduction n’a cependant entraîné aucune modification notable des caractéristiques des biens acquis avec le PTZ :
 
-◆ le montant total de l’opération a continué à croître, sa médiane passant en zone C de 189 k€ en 2016 à 193 k€ en 2017 puis 194 k€ en 2018 (respectivement 207 k€, 211 k€ puis 2016 k€ en zone B2) ;
+- le montant total de l’opération a continué à croître, sa médiane passant en zone C de 189 k€ en 2016 à 193 k€ en 2017 puis 194 k€ en 2018 (respectivement 207 k€, 211 k€ puis 2016 k€ en zone B2) ;
 
-◆ la surface médiane est restée stable, de même que les limites de chacun des déciles ;
+- la surface médiane est restée stable, de même que les limites de chacun des déciles ;
 
-◆ l’indicateur d’éloignement médian est également resté stable, de même que les limites de chacun des déciles.
+- l’indicateur d’éloignement médian est également resté stable, de même que les limites de chacun des déciles.
 
 [^30]: 30 Le taux d’aide est calculé en rapportant l’équivalent-subvention du PTZ au montant total de l’opération.
 
@@ -1445,9 +1449,9 @@ Source : Données SGFGAS, PTZ et CGDD/SDES, Sit@del2, calculs mission.
 
 La mission a également recherché si les communes où s’implantent les logements neufs financés par le PTZ présentaient des caractéristiques qui les distinguent en matière d’étalement urbain ou d’artificialisation. À cette fin, les indicateurs suivants ont été associés à chacune des communes :
 
-◆ pour l’étalement urbain : la densité et son évolution35 ainsi que la distance au lieu de travail36 ;
+- pour l’étalement urbain : la densité et son évolution35 ainsi que la distance au lieu de travail36 ;
 
-◆ pour l’artificialisation des sols : le nombre de mètres carrés artificialisés rapporté au nombre de nouveaux logements.
+- pour l’artificialisation des sols : le nombre de mètres carrés artificialisés rapporté au nombre de nouveaux logements.
 
 Il en ressort par rapport à l’ensemble de la construction de logements collectifs que les appartements financés en PTZ sont construits dans des communes légèrement plus centrales, plus denses et avec une moindre consommation de surface artificialisée (cf. Tableau 20).
 
@@ -1557,11 +1561,11 @@ Ces éléments synthétiques correspondent à l’ensemble du territoire et ne p
 
 Trois études présentent des résultats apparemment contradictoires sur l’effet inflationniste du PTZ dans le neuf sur les prix de l’immobilier :
 
-◆ la première étude39 s’intéresse aux effets sur les prix du foncier du doublement du prêt à taux zéro décidé en 2009 pour soutenir le marché immobilier dans le contexte de la crise, et prolongé en 2010. Elle compare les écarts de tendance de prix entre des communes aux caractéristiques similaires, mais bénéficiant d’aides différentes et en ciblant l’analyse sur des petites et moyennes agglomérations. Elle conclut à un effet inflationniste significatif mais transitoire du PTZ, suggérant qu’une partie de l’aide accordée par les pouvoirs publics n’a pas profité aux nouveaux acquéreurs, mais a contribué à ce que les prix du foncier résistent mieux à la baisse des prix de l’immobilier dans les zones ayant le plus bénéficié des mesures de relance ;
+- la première étude39 s’intéresse aux effets sur les prix du foncier du doublement du prêt à taux zéro décidé en 2009 pour soutenir le marché immobilier dans le contexte de la crise, et prolongé en 2010. Elle compare les écarts de tendance de prix entre des communes aux caractéristiques similaires, mais bénéficiant d’aides différentes et en ciblant l’analyse sur des petites et moyennes agglomérations. Elle conclut à un effet inflationniste significatif mais transitoire du PTZ, suggérant qu’une partie de l’aide accordée par les pouvoirs publics n’a pas profité aux nouveaux acquéreurs, mais a contribué à ce que les prix du foncier résistent mieux à la baisse des prix de l’immobilier dans les zones ayant le plus bénéficié des mesures de relance ;
 
-◆ la deuxième étude40 s’intéresse aux effets inflationnistes possibles du financement du logement neuf par le PTZ pendant la période de deux ans encadrant le 1er octobre 2014, date à laquelle est intervenue une modification du zonage régissant les barèmes du PTZ. Elle conclut à l’absence d’effet inflationniste significatif dans les communes reclassées ;
+- la deuxième étude40 s’intéresse aux effets inflationnistes possibles du financement du logement neuf par le PTZ pendant la période de deux ans encadrant le 1er octobre 2014, date à laquelle est intervenue une modification du zonage régissant les barèmes du PTZ. Elle conclut à l’absence d’effet inflationniste significatif dans les communes reclassées ;
 
-◆ la troisième étude41 conclut à l’absence d’un effet inflationniste net du montant de l’aide sur les prix des logements acquis avec un PTZ sans toutefois clore la question de l’existence d’un effet inflationniste du prêt à taux zéro, la comparaison des transactions ayant fait l’objet d’un prêt à taux zéro à celles financées sans cette aide publique n’ayant pas été mise en œuvre.
+- la troisième étude41 conclut à l’absence d’un effet inflationniste net du montant de l’aide sur les prix des logements acquis avec un PTZ sans toutefois clore la question de l’existence d’un effet inflationniste du prêt à taux zéro, la comparaison des transactions ayant fait l’objet d’un prêt à taux zéro à celles financées sans cette aide publique n’ayant pas été mise en œuvre.
 
 Ces éléments ne permettent pas de conclure avec certitude, toutefois ils semblent indiquer que le PTZ n’a pas d’effet significatif durable sur les prix des logements et du foncier.
 
@@ -1627,25 +1631,27 @@ Au regard de son objectif de primo-accession à la propriété des publics modes
 
 Enfin, l’effet du PTZ au regard de son objectif de primo-accession de ménages modestes, dans les cas où il est présumé décisif, est ambigu :
 
-◆ en zone A et B1, l’accédant aurait sans doute pu devenir propriétaire d’un logement ancien, moins cher à l’acquisition qu’un logement neuf (mais avec des travaux à prévoir dans les années suivantes) ;
+- en zone A et B1, l’accédant aurait sans doute pu devenir propriétaire d’un logement ancien, moins cher à l’acquisition qu’un logement neuf (mais avec des travaux à prévoir dans les années suivantes) ;
 
-◆ les ménages sur lesquels le PTZ est présumé avoir un impact décisif sont plus jeunes en moyenne de trois ans que les primo-accédants. Les revenus progressant plus rapidement aux alentours de 31 ans, il est probable qu’une partie d’entre eux auraient pu faire l’acquisition d’un logement à 34 ans, l’âge moyen des primo-accédants (au moins dans les secteurs où les prix immobiliers n'auront pas été trop dynamiques).
+- les ménages sur lesquels le PTZ est présumé avoir un impact décisif sont plus jeunes en moyenne de trois ans que les primo-accédants. Les revenus progressant plus rapidement aux alentours de 31 ans, il est probable qu’une partie d’entre eux auraient pu faire l’acquisition d’un logement à 34 ans, l’âge moyen des primo-accédants (au moins dans les secteurs où les prix immobiliers n'auront pas été trop dynamiques).
 
 ***
 
 Pour ces raisons, la mission recommande de ne pas prolonger le PTZ sous sa forme actuelle au-delà du terme actuellement prévu. Une politique de soutien à l’accession devrait, le cas échéant, viser à plus d’efficacité et de sélectivité :
 
-◆ rechercher un meilleur ciblage social ;
+- rechercher un meilleur ciblage social ;
 
-◆ réduire au maximum l’effet d’aubaine, ce qui nécessitera une réflexion nouvelle ;
+- réduire au maximum l’effet d’aubaine, ce qui nécessitera une réflexion nouvelle ;
 
-◆ inciter davantage à l’acquisition dans l’ancien avec travaux (y compris avec rénovation lourde) dans toute la France, en prévoyant une réflexion sur les coûts de réhabilitation et les garanties à offrir pour les particuliers dans les contrats de rénovation.
+- inciter davantage à l’acquisition dans l’ancien avec travaux (y compris avec rénovation lourde) dans toute la France, en prévoyant une réflexion sur les coûts de réhabilitation et les garanties à offrir pour les particuliers dans les contrats de rénovation.
 
 Plusieurs options pourraient à cet égard être envisagées, qui doivent être expertisées en distinguant deux approches : une aide à l’allègement des charges de remboursement des emprunts comme le fait l’actuel PTZ ou une subvention :
 
-◆ dans la première hypothèse, deux dispositifs sont envisageables pour alléger de façon significative les mensualités d’emprunt dans un contexte de taux d’intérêts bas : • un prêt du modèle du PTZ dont le taux pourrait être négatif ; • un dispositif d’allègement des mensualités globales comme pouvait l’être l’APL accession mais dont les modalités seraient intégralement fixées lors de l’octroi des prêts et dont le coût pour la banque pourrait continuer à être pris en charge comme pour le PTZ par un crédit d’impôt sur les sociétés étalé sur cinq ans ;
+- dans la première hypothèse, deux dispositifs sont envisageables pour alléger de façon significative les mensualités d’emprunt dans un contexte de taux d’intérêts bas :
+- un prêt du modèle du PTZ dont le taux pourrait être négatif ;
+- un dispositif d’allègement des mensualités globales comme pouvait l’être l’APL accession mais dont les modalités seraient intégralement fixées lors de l’octroi des prêts et dont le coût pour la banque pourrait continuer à être pris en charge comme pour le PTZ par un crédit d’impôt sur les sociétés étalé sur cinq ans ;
 
-◆ dans la seconde hypothèse, l’aide pourrait prendre la forme d’une subvention versée à l’acquéreur d’un logement.
+- dans la seconde hypothèse, l’aide pourrait prendre la forme d’une subvention versée à l’acquéreur d’un logement.
 
 En ce qui concerne la lutte contre l’artificialisation des sols, France Stratégie42 propose de réserver le PTZ aux opérations sur des parcelles déjà artificialisées. Cette option, pertinente par rapport à l’objectif de zéro artificialisation nette (ZAN), n’est toutefois pas applicable dans les conditions actuelles faute d’une définition juridiquement précise et opposable de l’artificialisation et d’une base fiable recensant le caractère artificialisé ou non de chaque parcelle.  La suppression de l’éligibilité de la construction neuve en zone B2 et C va fortement réduire l’importance du sujet.
 
@@ -1657,11 +1663,11 @@ En ce qui concerne la lutte contre l’artificialisation des sols, France Strat�
 
 La question de dérogations pour l’acquisition de logements neufs dans des petits pôles urbains dynamiques en zones B2 et C a été posée. La mission n’a pas expertisé ce sujet, toutefois les risques en la matière lui semblent importants :
 
-◆ le dynamisme local constaté aujourd’hui est susceptible de ne pas durer ;
+- le dynamisme local constaté aujourd’hui est susceptible de ne pas durer ;
 
-◆ la construction dans des zones peu denses est particulièrement susceptible d’entraîner une artificialisation des sols ;
+- la construction dans des zones peu denses est particulièrement susceptible d’entraîner une artificialisation des sols ;
 
-◆ le niveau des prix sur ces pôles urbains, cohérents avec leur zone de rattachement, ne paraît pas justifier une aide spécifique dans le neuf qui ne saurait favoriser l’amélioration souhaitable de l’efficience du dispositif.
+- le niveau des prix sur ces pôles urbains, cohérents avec leur zone de rattachement, ne paraît pas justifier une aide spécifique dans le neuf qui ne saurait favoriser l’amélioration souhaitable de l’efficience du dispositif.
 
 De telles ouvertures, que la mission ne recommande pas, devraient en tout état de cause être strictement encadrées, temporaires et conditionnées à l’existence de documents d’urbanisme garantissant le respect effectif de l’objectif de ZAN.
 

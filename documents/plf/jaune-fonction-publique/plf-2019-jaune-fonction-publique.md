@@ -5852,20 +5852,20 @@ Source : Volet AT/MP, Bilan de l'application des dispositions relatives à l'hyg
 | Aide à la famille Allocation aux parents séjournant en maison de repos avec leur enfant | 23,07 | 1,4 | 1,0 |
 | Subventions pour séjours d'enfants |  |  |  |
 | › En colonie de vacances (par jour) |  |  |  |
-| › • enfants de moins de 13 ans | 7,41 | 1,4 | 1,0 |
-| › • enfants de 13 à 18 ans | 11,21 | 1,4 | 1,0 |
+| › enfants de moins de 13 ans | 7,41 | 1,4 | 1,0 |
+| › enfants de 13 à 18 ans | 11,21 | 1,4 | 1,0 |
 | › En centre de loisirs sans hébergement |  |  |  |
-| › • journée complète | 5,34 | 1,3 | 1,0 |
-| › • demi-journée | 2,70 | 1,5 | 1,0 |
+| › journée complète | 5,34 | 1,3 | 1,0 |
+| › demi-journée | 2,70 | 1,5 | 1,0 |
 | › En maison familiale de vacances et gîte (par jour) |  |  |  |
-| › • séjours en pension complète | 7,79 | 1,3 | 1,0 |
-| › • autre formule | 7,41 | 1,0 | 1,0 |
+| › séjours en pension complète | 7,79 | 1,3 | 1,0 |
+| › autre formule | 7,41 | 1,0 | 1,0 |
 | › Séjours mis en œuvre dans le cadre éducatif |  |  |  |
-| › • forfait pour vingt et un jours ou plus | 76,76 | 1,3 | 1,0 |
-| › • pour les séjours d'une durée inférieure (par jour) | 3,65 | 1,4 | 1,0 |
+| › forfait pour vingt et un jours ou plus | 76,76 | 1,3 | 1,0 |
+| › pour les séjours d'une durée inférieure (par jour) | 3,65 | 1,4 | 1,0 |
 | › Séjours linguistiques (par jour) |  |  |  |
-| › • enfants de moins de 13 ans | 7,41 | 1,4 | 1,0 |
-| › • enfants de 13 à 18 ans | 11,22 | 1,4 | 1,0 |
+| › enfants de moins de 13 ans | 7,41 | 1,4 | 1,0 |
+| › enfants de 13 à 18 ans | 11,22 | 1,4 | 1,0 |
 | Enfants handicapés |  |  |  |
 | › Allocation aux parents d'enfant handicapé de moins de 20 ans (montant mensuel) | 161,39 | 1,4 | 1,0 |
 | › Allocation pour enfant infirme poursuivant des études ou un apprentissage entre 20 et 27 ans (montant mensuel) | 122,35 | 0,0 | 0,5 |

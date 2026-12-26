@@ -505,27 +505,19 @@ Les interventions spécialisées sur les autres catastrophes naturelles ou techn
 
 Afin d'assurer principalement le secours à personne par hélicoptère, le groupement des moyens aériens de la sécurité civile dispose actuellement d'un groupement d’hélicoptères composé :
 
-- d’un échelon central (ECGH) situé à Nîmes. Son rôle est de pourvoir à la préparation et à la formation des
+- d’un échelon central (ECGH) situé à Nîmes. Son rôle est de pourvoir à la préparation et à la formation des équipages, à la maintenance de premier et deuxième niveau des appareils et au soutien des bases ;
 
-équipages, à la maintenance de premier et deuxième niveau des appareils et au soutien des bases ;
-
-- de 22 bases opérationnelles, mettant en œuvre chacune un ou deux appareils, en charge d’assurer la disponibilité
-
-de ces moyens de secours héliportés 24h sur 24, 365 jours par an. En plus de ces missions de transport héliporté d’urgence, les autorités d’emploi peuvent faire appel à ces moyens pour d’autres types de missions (lutte contre les feux de forêts, participation à la lutte anti-pollution, assistance technique au profit d’administrations, missions de police). ACTION n° 04 Neutralisation des engins explosifs
+- de 22 bases opérationnelles, mettant en œuvre chacune un ou deux appareils, en charge d’assurer la disponibilité de ces moyens de secours héliportés 24h sur 24, 365 jours par an. En plus de ces missions de transport héliporté d’urgence, les autorités d’emploi peuvent faire appel à ces moyens pour d’autres types de missions (lutte contre les feux de forêts, participation à la lutte anti-pollution, assistance technique au profit d’administrations, missions de police). ACTION n° 04 Neutralisation des engins explosifs
 
 12,9 %
 
 Service à compétence nationale depuis l’intégration des artificiers de la police nationale en mai 2004, le service du déminage de la sécurité civile a pour mission la neutralisation des engins explosifs. Cette mission se décline en trois grands types d’interventions :
 
-- la collecte et la neutralisation des engins de guerre laissés sur le territoire français au cours des derniers conflits
-
-(“désobusage - débombage ”) ;
+- la collecte et la neutralisation des engins de guerre laissés sur le territoire français au cours des derniers conflits (“désobusage - débombage ”) ;
 
 - la détection, l'enlèvement, le désamorçage ou la destruction d'objets suspects ou de colis piégés ;
 
-- la sécurisation de sites (permanente pour certains aéroports ou gares, ou ponctuelle dans le cadre de voyages
-
-officiels) ou de manifestations de grande ampleur (G8, grands rassemblements, etc.). Ces deux derniers types d’interventions s’inscrivent dans le cadre du dispositif anti-terroriste. Pour remplir sa mission, le service du déminage dispose d’un bureau central en charge de gérer et de coordonner les centres (24) et antennes (2) répartis sur l'ensemble du territoire métropolitain et outre-mer (compétence nationale, sauf pour Paris et la petite couronne, qui dépendent de la préfecture de police et les emprises militaires, qui relèvent du ministère de la défense). ACTION n° 05 Pilotage de la politique de sécurité civile
+- la sécurisation de sites (permanente pour certains aéroports ou gares, ou ponctuelle dans le cadre de voyages officiels) ou de manifestations de grande ampleur (G8, grands rassemblements, etc.). Ces deux derniers types d’interventions s’inscrivent dans le cadre du dispositif anti-terroriste. Pour remplir sa mission, le service du déminage dispose d’un bureau central en charge de gérer et de coordonner les centres (24) et antennes (2) répartis sur l'ensemble du territoire métropolitain et outre-mer (compétence nationale, sauf pour Paris et la petite couronne, qui dépendent de la préfecture de police et les emprises militaires, qui relèvent du ministère de la défense). ACTION n° 05 Pilotage de la politique de sécurité civile
 
 6,2 %
 
@@ -824,9 +816,7 @@ HYPOTHÈSES DE SORTIES 280 sorties (agents quittant le programme) sont prévues 
 
 HYPOTHÈSES D’ENTRÉES 266 entrées (agents entrant sur le programme) sont prévues en 2010 qui se décomposent de la manière suivante :
 
-- 189 contrats, dont 178 militaires et 11 personnels techniques - 73 arrivées par voie de mutation, dont 2 personnels techniques, 8 personnels administratifs, 21 policiers et 42
-
-militaires.
+- 189 contrats, dont 178 militaires et 11 personnels techniques - 73 arrivées par voie de mutation, dont 2 personnels techniques, 8 personnels administratifs, 21 policiers et 42 militaires.
 
 - 4 arrivées par voie de concours, dont 3 administratifs et 1 technique Par ailleurs, il faut intégrer l’arrivée par transfert du programme 128 « Coordination des moyens de secours » de 410 agents (130 personnels administratifs, 74 personnels techniques, 108 militaires, 94 ouvriers d’état, 3 hauts fonctionnaires des corps de conception et de direction et corps de commandement de la police nationale, ainsi qu’un agent des corps d’encadrement et d’application de la police nationale). Le plafond du programme « Coordination des moyens de secours » ainsi transféré comprend le schéma d’emploi de 2010 (-4 ETPT par rapport au plafond de 2009).
 
@@ -1019,9 +1009,7 @@ Les prestations sociales et allocations diverses (congés de fin d’activité, 
 
 Le programme "Intervention des services opérationnels" regroupe les dépenses de fonctionnement et d’investissement des services opérationnels de la sécurité civile. Ces dépenses peuvent se décomposer en trois blocs :
 
-- l’activité des services opérationnels, qui comprend le fonctionnement courant des services (y compris les frais de
-
-déplacement, la maintenance des véhicules et les travaux d’aménagement et d’entretien), l'achat de carburant aérien et de produit retardant, la location d’un hélicoptère bombardier d'eau et le financement des moyens militaires mis à la disposition de la sécurité civile par le ministère de la défense dans le cadre de la lutte contre les feux de forêts ;
+- l’activité des services opérationnels, qui comprend le fonctionnement courant des services (y compris les frais de déplacement, la maintenance des véhicules et les travaux d’aménagement et d’entretien), l'achat de carburant aérien et de produit retardant, la location d’un hélicoptère bombardier d'eau et le financement des moyens militaires mis à la disposition de la sécurité civile par le ministère de la défense dans le cadre de la lutte contre les feux de forêts ;
 
 - la maintenance des aéronefs (avions et hélicoptères) ;
 
@@ -1029,9 +1017,7 @@ déplacement, la maintenance des véhicules et les travaux d’aménagement et d
 
 - 38% pour l’action 1 relative à la participation de l'État à la lutte contre les feux de forêts (3,155 M€) ;
 
-- 62% pour l’action 2 relative aux interventions spécialisées sur les autres catastrophes naturelles et technologiques
-
-(5,147 M€).
+- 62% pour l’action 2 relative aux interventions spécialisées sur les autres catastrophes naturelles et technologiques (5,147 M€).
 
 ### Fonctionnement courant (6,737 M€ en AE = CP, dont 2,56 M€ sur l’action 1 et 4,177 M€ sur l’action 2)
 
@@ -1436,9 +1422,7 @@ Les crédits d'investissement de l'action 4 couvrent l'acquisition de matériels
 
 Le programme de renouvellement et de modernisation des équipements (matériels spécifiques, consommables…) qui est réalisé chaque année, se décompose pour 2010 de la façon suivante :
 
-- 5 M€ financeront la poursuite de la modernisation des centres de déminage par l'acquisition de 10 tenues lourdes
-
-(0,5 M€) et de divers systèmes de neutralisation (10 brouilleurs, 10 dislocateurs et 2 appareils de découpe au jet d’eau) ;
+- 5 M€ financeront la poursuite de la modernisation des centres de déminage par l'acquisition de 10 tenues lourdes (0,5 M€) et de divers systèmes de neutralisation (10 brouilleurs, 10 dislocateurs et 2 appareils de découpe au jet d’eau) ;
 
 - 275 M€ correspondent au renouvellement de l’habillement des démineurs (combinaisons pour interventions) et à la mise aux normes des EPI (équipements de protection individuelle) ;
 
@@ -1859,9 +1843,7 @@ ACTION n° 03 : Soutien à la politique de sécurité civile
 
 La préparation et la gestion des crises consistent en :
 
-- l’identification des risques et menaces potentiels, émergents ou avérés (menaces nucléaire, radiologique,
-
-biologique et chimique notamment) ;
+- l’identification des risques et menaces potentiels, émergents ou avérés (menaces nucléaire, radiologique, biologique et chimique notamment) ;
 
 - l’anticipation des crises (préparation et diffusion des plans d’alerte et d’intervention, conception d’exercices) ;
 
@@ -2051,36 +2033,24 @@ Le programme ANTARES a pour objectif de fournir les bases d’une modernisation 
 <!-- p. 70 -->
 <!-- entete-page: 70 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-- fonction d’alerte, afin que la population se mette immédiatement à l’abri du danger et se porte à l’écoute de la radio
+- fonction d’alerte, afin que la population se mette immédiatement à l’abri du danger et se porte à l’écoute de la radio ou de la télévision (action réflexe) ;
 
-ou de la télévision (action réflexe) ;
-
-- fonction d’information, pour préciser à la population les consignes de sécurité à suivre en urgence et donner des
-
-indications sur l’évolution de l’événement. Reposant sur une logique de bassins de risques, le SAIP est un dispositif d’alerte de proximité à base de sirènes mises en réseau (État, collectivités territoriales, entreprises soumises à l’élaboration d’un Plan Particulier d’Intervention) renforcé par d’autres moyens d’alerte comme par exemple les automates d’appel, les panneaux à message variable ou les SMS. Il s’appuie également sur le dispositif partenarial élaboré avec les radios et télévisions du service public (Radio France et France Télévisions).
+- fonction d’information, pour préciser à la population les consignes de sécurité à suivre en urgence et donner des indications sur l’évolution de l’événement. Reposant sur une logique de bassins de risques, le SAIP est un dispositif d’alerte de proximité à base de sirènes mises en réseau (État, collectivités territoriales, entreprises soumises à l’élaboration d’un Plan Particulier d’Intervention) renforcé par d’autres moyens d’alerte comme par exemple les automates d’appel, les panneaux à message variable ou les SMS. Il s’appuie également sur le dispositif partenarial élaboré avec les radios et télévisions du service public (Radio France et France Télévisions).
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 71 -->
 
 Le nouveau système, tel qu’il a été conçu et expérimenté avec succès en juin 2009 sur quatre bassins à risques et trois départements, s’appuie sur :
 
-- le déclenchement de plusieurs outils d’alerte et d’information en même temps à partir d’un même point, le centre
-
-opérationnel départemental, zonal, ou le centre opérationnel de gestion interministérielle des crises (COGIC) ;
+- le déclenchement de plusieurs outils d’alerte et d’information en même temps à partir d’un même point, le centre opérationnel départemental, zonal, ou le centre opérationnel de gestion interministérielle des crises (COGIC) ;
 
 - l’utilisation du réseau ANTARES ;
 
-- l’utilisation de moyens d’alerte redondants, en réseau (sirènes, panneaux à messages variables, automates
+- l’utilisation de moyens d’alerte redondants, en réseau (sirènes, panneaux à messages variables, automates d’appels, partenaires des radios et télévisions de service public et, à horizon de 3 ans, envoi de messages SMS, radio numérique…). Le projet doit être réalisé sur 5 ans. Si l’expérimentation a permis de valider les produits issus de deux appels d’offres (boîtier de déclenchement et interfaces pour chaque vecteur d’alerte), une assistance à maîtrise d’ouvrage (AMO) a été choisie en avril 2009 avec pour objectif d’entamer le déploiement du nouveau système à compter de 2011. Par ailleurs, le littoral méditerranéen, fortement peuplé, ne dispose pas d’un système d’alerte précoce au tsunami, risque naturel auquel il est pourtant exposé. Pour pallier cette carence, le Commissariat à l’Énergie Atomique (CEA) a été désigné par une lettre d’intention commune des ministres de l’intérieur et de l’écologie pour réaliser, à l’horizon 2012, un centre régional d’alerte aux tsunamis pour l’Atlantique nord-est et la Méditerranée (CRATANEM) et le faire fonctionner. Trois objectifs majeurs ont été assignés au CRATANEM :
 
-d’appels, partenaires des radios et télévisions de service public et, à horizon de 3 ans, envoi de messages SMS, radio numérique…). Le projet doit être réalisé sur 5 ans. Si l’expérimentation a permis de valider les produits issus de deux appels d’offres (boîtier de déclenchement et interfaces pour chaque vecteur d’alerte), une assistance à maîtrise d’ouvrage (AMO) a été choisie en avril 2009 avec pour objectif d’entamer le déploiement du nouveau système à compter de 2011. Par ailleurs, le littoral méditerranéen, fortement peuplé, ne dispose pas d’un système d’alerte précoce au tsunami, risque naturel auquel il est pourtant exposé. Pour pallier cette carence, le Commissariat à l’Énergie Atomique (CEA) a été désigné par une lettre d’intention commune des ministres de l’intérieur et de l’écologie pour réaliser, à l’horizon 2012, un centre régional d’alerte aux tsunamis pour l’Atlantique nord-est et la Méditerranée (CRATANEM) et le faire fonctionner. Trois objectifs majeurs ont été assignés au CRATANEM :
+- alerter, dans les 15 minutes qui suivent un événement sismique potentiellement tsunamigène en Atlantique nord-est ou en Méditerranée occidentale, les autorités de sécurité civile françaises ;
 
-- alerter, dans les 15 minutes qui suivent un événement sismique potentiellement tsunamigène en Atlantique nord-est
-
-ou en Méditerranée occidentale, les autorités de sécurité civile françaises ;
-
-- informer, dans le même délai de la survenue de l’événement, en tant que centre à vocation régionale, les centres
-
-d’alerte nationaux et régionaux étrangers ;
+- informer, dans le même délai de la survenue de l’événement, en tant que centre à vocation régionale, les centres d’alerte nationaux et régionaux étrangers ;
 
 - confirmer ou infirmer l’occurrence éventuelle d’un tsunami dans les 20 minutes suivantes. La gouvernance du projet est assurée conjointement par le ministre de l’intérieur et le ministre chargé de l’écologie dans le cadre d’un comité de pilotage. Le CEA assure pour sa part la coordination technique du projet, de sa création à son exploitation dans le cadre d’une convention dont la mise en œuvre est prévue en septembre 2009. En 2010, 0,78 M€ en CP sont inscrits afin de financer l’AMO du projet de modernisation du réseau des sirènes et 1 M€ en AE et 2,2 M€ en CP sont destinés à la création du CRATANEM et au financement des études d’analyse des risques. Il s’agit de crédits financés par la LOPPSI. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -2092,9 +2062,7 @@ Le programme "Coordination des moyens de secours" regroupe les dépenses de fonc
 
 - aides de l'État à d'autres acteurs de la sécurité civile ;
 
-- pensions, prestations rattachées et indemnités versées aux sapeurs-pompiers volontaires accidentés et à leurs
-
-ayants droit ;
+- pensions, prestations rattachées et indemnités versées aux sapeurs-pompiers volontaires accidentés et à leurs ayants droit ;
 
 - activité de l'état-major et des services centraux. Aucune de ces dépenses ne présente un caractère transversal. Elles seront donc traitées dans chacune des trois actions du programme.
 
@@ -2246,13 +2214,9 @@ Dans l’attente de la mise en place du nouveau système d’alerte aux populati
 
 Le programme d'études et d'exercices liés à la préparation et gestion des crises est fixé à 482 690 € :
 
-- 0,171 M€ sont destinés à financer les exercices de défense et de sécurité civile dans les préfectures. Le coût
+- 0,171 M€ sont destinés à financer les exercices de défense et de sécurité civile dans les préfectures. Le coût moyen d’un exercice s’établit à 488 € pour une moyenne de 350 exercices par an ;
 
-moyen d’un exercice s’établit à 488 € pour une moyenne de 350 exercices par an ;
-
-- 0,312 M€ permettront de financer des études confiées à différents organismes spécialisés, comme l’institut national
-
-de l’environnement industriel et des risques (INERIS), et des campagnes d’information préventive et de sensibilisation relatives aux risques et menaces, à destination de l’ensemble de la population, notamment des enfants en âge scolaire.
+- 0,312 M€ permettront de financer des études confiées à différents organismes spécialisés, comme l’institut national de l’environnement industriel et des risques (INERIS), et des campagnes d’information préventive et de sensibilisation relatives aux risques et menaces, à destination de l’ensemble de la population, notamment des enfants en âge scolaire.
 
 ### Réserve nationale (0,085 M€ AE= CP)
 
@@ -2308,13 +2272,9 @@ Afin de répondre rapidement aux dommages occasionnés par des calamités publiq
 
 En application de la loi de modernisation de la sécurité civile d’août 2004, l'État prend en charge la mobilisation de ses propres moyens ainsi que l’engagement des moyens publics ou privés extérieurs au département dès lors qu’ils ont été mobilisés par le préfet, tels que les colonnes de renforts. En période de risques soutenus, lorsque les moyens locaux sont fortement sollicités, ces colonnes peuvent être mobilisées et acheminées à titre prévisionnel. Il en va essentiellement ainsi en zone Sud, pendant la saison feux. Conformément à la circulaire du 29 juin 2005, cosignée par le ministre de l’intérieur et de l’aménagement du territoire et le ministre délégué au budget et à la réforme de l’État, sont prises en charge :
 
-- les dépenses de personnel calculées sur la base de vacations versées aux sapeurs-pompiers volontaires en
+- les dépenses de personnel calculées sur la base de vacations versées aux sapeurs-pompiers volontaires en application des dispositions de l’arrêté du 21 juin 2004 ;
 
-application des dispositions de l’arrêté du 21 juin 2004 ;
-
-- les dépenses liées aux trajets effectués par les détachements de renforts (carburant, péages, repas, pneumatiques,
-
-transports routiers, ferroviaires, maritimes vers la Corse). La dotation peut faire l’objet d’abondements en fonction de l’intensité de la saison feux de forêts. Elle permet de financer un nombre d’interventions correspondant à 12 062 hommes-jours au coût unitaire de 270 €.
+- les dépenses liées aux trajets effectués par les détachements de renforts (carburant, péages, repas, pneumatiques, transports routiers, ferroviaires, maritimes vers la Corse). La dotation peut faire l’objet d’abondements en fonction de l’intensité de la saison feux de forêts. Elle permet de financer un nombre d’interventions correspondant à 12 062 hommes-jours au coût unitaire de 270 €.
 
 ### Subventions aux organismes de recherche (0,278 M€ AE = CP)
 
@@ -2386,15 +2346,11 @@ DÉPENSES D’INTERVENTION
 
 Les crédits d'intervention de l'action 2 relative à la coordination des acteurs de la sécurité civile couvrent :
 
-- les dépenses de pensions, les prestations rattachées et les indemnités versées aux sapeurs-pompiers volontaires
-
-et anciens agents de la défense passive victimes d’accidents et à leurs ayants droit ;
+- les dépenses de pensions, les prestations rattachées et les indemnités versées aux sapeurs-pompiers volontaires et anciens agents de la défense passive victimes d’accidents et à leurs ayants droit ;
 
 - la participation de l’État au fonds d’aide à l’investissement des SDIS (FAI) ;
 
-- la participation de l’État au budget spécial de la ville de Paris, au titre des dépenses de la brigade des sapeurs-
-
-pompiers de Paris, de la protection civile et du service des installations classées de la préfecture de police ;
+- la participation de l’État au budget spécial de la ville de Paris, au titre des dépenses de la brigade des sapeurs- pompiers de Paris, de la protection civile et du service des installations classées de la préfecture de police ;
 
 - des subventions à des associations et organismes concourant à la mission de sécurité civile. Ces crédits s’élèvent à 115,337 M€ en autorisations d’engagement et en crédits de paiement. Pensions, prestations rattachées et indemnités aux victimes d’accidents (sapeurs-pompiers volontaires et anciens agents de la défense passive) (13,189 M€ en AE=CP) Un régime d’indemnisation spécifique aux sapeurs-pompiers volontaires (RISP) a été instauré par la loi n°75-1358 du 27 décembre 1975, qui a rapproché les indemnités des sapeurs-pompiers volontaires de celles perçues par les sapeurs-pompiers professionnels et permis aux titulaires des diverses pensions d’opter ou non pour le changement de régime. A ce jour, le RISP gère donc des pensions d’invalidité et de réversion (loi de 1962), des allocations et des rentes d’invalidité, des rentes de réversion et des pensions temporaires d’orphelins (loi de 1975). Par ailleurs, le préjudice fonctionnel empêche parfois la reprise de l’activité professionnelle. La loi du 3 mai 1996 et ses décrets d’application (n°99-697 et 99-698 du 03/08/99) prévoient une compensation financière en instaurant une nouvelle base de calcul. Enfin, l’article 131 de la loi n°2002-276 du 27 février 2002 accorde une majoration de 40% sur les prestations versées aux ayants droit de sapeurs-pompiers volontaires décédés antérieurement au 1er janvier 1983. Cette mesure a été prise afin de rétablir la justice entre les rentes de réversion majorées par des citations à l’ordre de la Nation à compter du 1er janvier 1983 et celles attribuées antérieurement à cette date. Le tableau ci-dessous fournit une ventilation estimative des prévisions de dépenses pour 2010.
 

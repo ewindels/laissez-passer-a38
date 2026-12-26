@@ -225,9 +225,7 @@ L’évolution entre la LFI 2020 et la LFI 2021 se décompose de la manière sui
 
 - Une diminution de 413,39 M€ correspondant à des modifications de périmètre : le volume le plus important est le transfert à l’assurance maladie du financement de l’allocation supplémentaire d’invalidité (ASI),
 
-- Une augmentation tendancielle des dépenses de 197,30 M€
-
-(+ 386,10 M€ portée par le programme 157 – Handicap et dépendance et + 17,22 M€ pour le programme 124 – Conduite des politiques sanitaires et sociales, – 206,01 M€ par le programme 304 – Inclusion sociale et protection des personnes),
+- Une augmentation tendancielle des dépenses de 197,30 M€ (+ 386,10 M€ portée par le programme 157 – Handicap et dépendance et + 17,22 M€ pour le programme 124 – Conduite des politiques sanitaires et sociales, – 206,01 M€ par le programme 304 – Inclusion sociale et protection des personnes),
 
 - Parmi les autres actions, on observe des dépenses exceptionnelles et des nouvelles dépenses pérennes pour un total de 190,75 M€ et des économies pour 3,62 M€.
 
@@ -496,9 +494,7 @@ S’agissant du programme 304, les ouvertures de crédits sont contenues (+ 137,
 
 - L’aide alimentaire (+ 12 M€), permettant d’une part, le versement de subventions aux associations du fonds européen d’aide aux plus démunis (FEAD) pour l’achat de denrées dans un contexte de hausse du nombre de bénéficiaires (cf. 2.1.7) et d’autre part, l’abondement de crédits déconcentrés pour les sept régions les plus en difficulté. Ces nouveaux crédits représentent 18 % des crédits initiaux de l’action 14.
 
-- La prise en charge des jeunes confiés à l’aide sociale à l’enfance
-
-(ASE) devenant majeurs pendant la crise sanitaire (+ 20 M€), pour couvrir les dépenses engagées par les départements qui ont mis en œuvre cette mesure.
+- La prise en charge des jeunes confiés à l’aide sociale à l’enfance (ASE) devenant majeurs pendant la crise sanitaire (+ 20 M€), pour couvrir les dépenses engagées par les départements qui ont mis en œuvre cette mesure.
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -593,7 +589,7 @@ Le projet de loi présentait un exercice 2021 marqué par la poursuite de la ré
 
 En 2021, la baisse du plafond d’emplois se décomposait ainsi :
 
-- – 109 ETPT pour la contribution à l’effort de maîtrise des effectifs de l’État (contre 199 ETPT en 2020) correspondant :
+- 109 ETPT pour la contribution à l’effort de maîtrise des effectifs de l’État (contre 199 ETPT en 2020) correspondant :
 
 - D’une part, à l’extension en année pleine du schéma d’emplois 2020 sur 2021 soit – 124 ETPT,
 
@@ -602,7 +598,7 @@ En 2021, la baisse du plafond d’emplois se décomposait ainsi :
 
 - D’autre part, à une hausse du schéma d’emplois 2021 de + 15 ETPT, marquant ainsi une rupture par rapport aux années précédentes qui présentaient des schémas d’emplois avec un solde négatif.
 
-- – 2 523 ETPT conséquence des transferts entrants et des transferts sortants présentés dans l’annexe n°3. Ainsi, 2 350 ETPT ont été transférés vers le programme 214 - Soutien de la politique de l’éducation nationale et 78 ETPT ont été transférés vers le programme 354 – Administration territoriale de l’État.
+- 2 523 ETPT conséquence des transferts entrants et des transferts sortants présentés dans l’annexe n°3. Ainsi, 2 350 ETPT ont été transférés vers le programme 214 - Soutien de la politique de l’éducation nationale et 78 ETPT ont été transférés vers le programme 354 – Administration territoriale de l’État.
 
 - + 1 ETPT suite à une mesure de périmètre transférant les missions du fonds de la complémentaire santé solidaire à la mission Solidarité.
 

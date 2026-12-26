@@ -366,9 +366,7 @@ P. 134 -  Développement des entreprises et régulations de la mission « Écono
 
 Commissariat aux communications électroniques de défense (CCED).
 
-- Un transfert positif de 2,07 M€ au bénéfice des programmes 182
-
-(1,45 M€), 107 (0,54 M€) et 166 (0,07 M€)10 issus du programme 147 - Politique de la ville (mission cohésion des territoires) correspondant au remboursement, par le ministère chargé de la ville, des agents mis à disposition dans le cadre du dispositif des délégués du préfet.
+- Un transfert positif de 2,07 M€ au bénéfice des programmes 182 (1,45 M€), 107 (0,54 M€) et 166 (0,07 M€)10 issus du programme 147 - Politique de la ville (mission cohésion des territoires) correspondant au remboursement, par le ministère chargé de la ville, des agents mis à disposition dans le cadre du dispositif des délégués du préfet.
 
 ### 1.3 Analyse de l’évolution de la dépense et de ses composantes
 
@@ -730,12 +728,15 @@ En LFI, la fonction informatique (brique budgétaire) a bénéficié de 166,5 M�
 
 Le plan de transformation numérique a ainsi permis en 2019 de poursuivre le développement des grands projets SI du ministère :
 
-• Le projet ASTREA (6,7 M€ en AE et 3,8 M€ en CP) : le casier judiciaire national dispose actuellement d’une application développée au début des années 1990 et qui nécessite d’être remplacée. L’objet du projet ASTREA est de refondre cette application et d’assurer ainsi l’enregistrement des condamnations pénales et de certaines décisions judiciaires, la gestion de ces données et la délivrance des bulletins de casier judiciaire. Les travaux, lancés en 2014, ont connu de nombreux ralentissements pendant les deux premières années compte tenu de la réforme pénale de 2014 et d’une évolution importante des échanges avec les casiers judiciaires européens mais sont montés en puissance en 2019 avec la préparation de la mise en service de la demande et réception en ligne des extraits de casier judiciaire. • L’application Cassiopée (10,5 M€ en AE et 7,8 M€ en CP) : elle constitue le support du bureau d’ordre national, permettant le partage entre les différentes juridictions, d’informations essentielles à la conduite de la mission. Elle couvre l’ensemble des services de la chaîne pénale des tribunaux de grande instance, à l’exception de l’application des peines qui dispose de son propre système d’information, mais qui récupère automatiquement des données issues de Cassiopée. Le projet, dans son périmètre initial visant l’ensemble des TGI est terminé, à l’exception de Papeete lancé en 2019. Le déploiement de Cassiopée aux cours d’appel, chambres correctionnelles et chambre spéciale des mineurs devrait se faire en 2020. • L’application Genesis (10,4 M€ en AE et 7,4 M€ en CP) : cette application de gestion nationale des personnes écrouées qui a fini d’être déployée fin 2016, n’a cessé d’évoluer ces dernières années. En 2019, la construction d’une nouvelle version a été initiée, afin de rendre l’application plus modulaire et ainsi répondre aux besoins des différents utilisateurs (renseignement pénitentiaire et potentiels échanges avec le secteur médical et hospitalier).
+- Le projet ASTREA (6,7 M€ en AE et 3,8 M€ en CP) : le casier judiciaire national dispose actuellement d’une application développée au début des années 1990 et qui nécessite d’être remplacée. L’objet du projet ASTREA est de refondre cette application et d’assurer ainsi l’enregistrement des condamnations pénales et de certaines décisions judiciaires, la gestion de ces données et la délivrance des bulletins de casier judiciaire. Les travaux, lancés en 2014, ont connu de nombreux ralentissements pendant les deux premières années compte tenu de la réforme pénale de 2014 et d’une évolution importante des échanges avec les casiers judiciaires européens mais sont montés en puissance en 2019 avec la préparation de la mise en service de la demande et réception en ligne des extraits de casier judiciaire.
+- L’application Cassiopée (10,5 M€ en AE et 7,8 M€ en CP) : elle constitue le support du bureau d’ordre national, permettant le partage entre les différentes juridictions, d’informations essentielles à la conduite de la mission. Elle couvre l’ensemble des services de la chaîne pénale des tribunaux de grande instance, à l’exception de l’application des peines qui dispose de son propre système d’information, mais qui récupère automatiquement des données issues de Cassiopée. Le projet, dans son périmètre initial visant l’ensemble des TGI est terminé, à l’exception de Papeete lancé en 2019. Le déploiement de Cassiopée aux cours d’appel, chambres correctionnelles et chambre spéciale des mineurs devrait se faire en 2020.
+- L’application Genesis (10,4 M€ en AE et 7,4 M€ en CP) : cette application de gestion nationale des personnes écrouées qui a fini d’être déployée fin 2016, n’a cessé d’évoluer ces dernières années. En 2019, la construction d’une nouvelle version a été initiée, afin de rendre l’application plus modulaire et ainsi répondre aux besoins des différents utilisateurs (renseignement pénitentiaire et potentiels échanges avec le secteur médical et hospitalier).
 
 <!-- p. 40 -->
 <!-- entete-page: MISSION JUSTICE 40 -->
 
-• Le SI Harmonie (6,4 M€ en AE et 6,7 M€ en CP) : avec le déploiement d'Harmonie, achevé depuis 2012, le ministère de la justice est doté d’un système d’information en matière de gestion des ressources humaines pour l’ensemble de ses agents, en capacité de s'interfacer avec le système de paye et de retraite de l'État. La déclaration mensuelle du compte individuel de retraite est opérationnelle depuis janvier 2019, le ministère étant l’un des pilotes du service des retraites de l’Etat (SRE). Enfin, un nouveau portail a été mis en service en juillet 2019 avec le lancement de la fonctionnalité « ma demande RH » qui permet aux agents de formuler une demande dématérialisée de gestion personnelle ou administrative. • Le programme Portalis (15,5 M€ en AE et 10,4 M€ en CP) : ce programme vise notamment à dématérialiser les interactions entre les acteurs de la chaîne judiciaire civile via le portail du service d'accueil unique du justiciable (SAUJ). Il est déployé depuis avril 2019 sur le territoire métropolitain.
+- Le SI Harmonie (6,4 M€ en AE et 6,7 M€ en CP) : avec le déploiement d'Harmonie, achevé depuis 2012, le ministère de la justice est doté d’un système d’information en matière de gestion des ressources humaines pour l’ensemble de ses agents, en capacité de s'interfacer avec le système de paye et de retraite de l'État. La déclaration mensuelle du compte individuel de retraite est opérationnelle depuis janvier 2019, le ministère étant l’un des pilotes du service des retraites de l’Etat (SRE). Enfin, un nouveau portail a été mis en service en juillet 2019 avec le lancement de la fonctionnalité « ma demande RH » qui permet aux agents de formuler une demande dématérialisée de gestion personnelle ou administrative.
+- Le programme Portalis (15,5 M€ en AE et 10,4 M€ en CP) : ce programme vise notamment à dématérialiser les interactions entre les acteurs de la chaîne judiciaire civile via le portail du service d'accueil unique du justiciable (SAUJ). Il est déployé depuis avril 2019 sur le territoire métropolitain.
 
 #### 1.3.4 Les dépenses d’intervention
 
@@ -1099,7 +1100,9 @@ Aucun indicateur de performance n’est associé aux dépenses fiscales.
 
 Les documents budgétaires communiqués au Parlement mentionnent quatre opérateurs :
 
-• Pour le programme 166 - Justice judiciaire : l’école nationale de la magistrature (ENM) ; • Pour le programme 107 - Administration pénitentiaire : l’école nationale de l’administration pénitentiaire ; • Pour le programme 310 - Conduite et pilotage de la politique de la justice : l’agence publique pour l’immobilier de la justice (APIJ) ; l’établissement public du palais de justice de Paris (EPPJP) et le GIP « mission de recherche Droit et justice ».
+- Pour le programme 166 - Justice judiciaire : l’école nationale de la magistrature (ENM) ;
+- Pour le programme 107 - Administration pénitentiaire : l’école nationale de l’administration pénitentiaire ;
+- Pour le programme 310 - Conduite et pilotage de la politique de la justice : l’agence publique pour l’immobilier de la justice (APIJ) ; l’établissement public du palais de justice de Paris (EPPJP) et le GIP « mission de recherche Droit et justice ».
 
 L’établissement public du Palais de justice de Paris (EPPJP) a été dissous par le décret n°2018-1281 du 27 décembre 2018. L’établissement avait été créé en 2004 afin de concevoir et réaliser le nouveau tribunal de grande instance de Paris sur le site des Batignolles. Le bâtiment ayant été livré en août 2017 puis mis en service en avril 2018, l’EPPJP a cessé son activité́ en raison de l’achèvement de l’objet de sa mission. Le contrat de partenariat est désormais géré́ par le secrétariat général du ministère de la justice.
 
@@ -1212,7 +1215,17 @@ Source : Chorus
 
 #### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
-• « L’inadaptation des ressorts des cours d’appel » (référé du 30/04/2019) • « Approche méthodologique des coûts de la justice » Enquête sur la mesure de l’activité et l’allocation des moyens des juridictions judiciaires (Communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, décembre 2018) • « La politique immobilière du ministère de la justice : mettre fin à la fuite en avant » Rapport public thématique (Décembre 2017) • « Les services de sécurité et de justice dans les départements d’outre-mer » (référé du 13/11/2017) • Les interceptions judiciaires et la PNIJ (référé du 18/02/2016) • L’agence de recouvrement des avoirs saisis et confisqués (AGRASC) (référé du 28/06/2016) • Rapport « Les frais de justice depuis 2011 » (communication à la commission des finances du sénat article 58-2° de la loi organique du 1er aout 2001 relative aux lois de finances du 28/10/2014) • La Caisse des dépôts et consignations, banque du service public de la justice (référé du 12/02/2015) • La fonction d'inspection au ministère de la justice (référé du 30/04/2015) • Les écoles de formation du ministère de la justice (référé du 22/12/2014) • Organisation et fonctionnement de la justice commerciale (Référé du 13/05/2013)
+- « L’inadaptation des ressorts des cours d’appel » (référé du 30/04/2019)
+- « Approche méthodologique des coûts de la justice » Enquête sur la mesure de l’activité et l’allocation des moyens des juridictions judiciaires (Communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, décembre 2018)
+- « La politique immobilière du ministère de la justice : mettre fin à la fuite en avant » Rapport public thématique (Décembre 2017)
+- « Les services de sécurité et de justice dans les départements d’outre-mer » (référé du 13/11/2017)
+- Les interceptions judiciaires et la PNIJ (référé du 18/02/2016)
+- L’agence de recouvrement des avoirs saisis et confisqués (AGRASC) (référé du 28/06/2016)
+- Rapport « Les frais de justice depuis 2011 » (communication à la commission des finances du sénat article 58-2° de la loi organique du 1er aout 2001 relative aux lois de finances du 28/10/2014)
+- La Caisse des dépôts et consignations, banque du service public de la justice (référé du 12/02/2015)
+- La fonction d'inspection au ministère de la justice (référé du 30/04/2015)
+- Les écoles de formation du ministère de la justice (référé du 22/12/2014)
+- Organisation et fonctionnement de la justice commerciale (Référé du 13/05/2013)
 
 <!-- p. 66 -->
 

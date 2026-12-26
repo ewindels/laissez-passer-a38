@@ -44,11 +44,11 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte de concours financiers, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
+- les évaluations de recettes annuelles du compte ;
 
-### – les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
+- les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
 
-### – un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
+- un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
 
 - présentation stratégique du PAP du programme ;
 

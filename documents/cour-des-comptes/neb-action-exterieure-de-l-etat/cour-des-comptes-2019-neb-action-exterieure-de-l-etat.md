@@ -653,7 +653,7 @@ Pour l’ensemble des programmes, le périmètre des dépenses est stable depuis
 
 - Globalement, les crédits d’intervention du programme 185 diminuent de 9 % en 2019 (+ 1,6 % en 2018, - 2 en 2017, + 4 % en 2016). Cette baisse s’explique notamment par des mesures nouvelles et économies de constatations (cf. supra).
 
-•   Enfin, s’agissant du programme 347, les crédits d’intervention d’un montant de 171 000€ ont concerné des contributions versées pour des séminaires préparatoires au sommet du G7.
+- Enfin, s’agissant du programme 347, les crédits d’intervention d’un montant de 171 000€ ont concerné des contributions versées pour des séminaires préparatoires au sommet du G7.
 
 ###### 1.3.4.4 Les dépenses d’investissement
 
@@ -984,7 +984,7 @@ S’agissant du programme 151, les résultats des indicateurs sont positifs, not
 
 ###### 2.2.1.4 Les autres outils de suivi de la performance
 
-###### • Programme 105 :
+- Programme 105 :
 
 Il existe d’autres types d’indicateurs, en dehors des documents budgétaires :
 
@@ -992,11 +992,11 @@ Il existe d’autres types d’indicateurs, en dehors des documents budgétaires
 
 -des études de coût réalisées par la cellule ministérielle de contrôle de gestion pour mesurer le dispositif de performance mais également aider à la décision (ex : étude sur le coût du visa, étude sur la téléphonie mobile à étranger…).
 
-###### • Programme 151 :
+- Programme 151 :
 
 Les indicateurs de performance mesurent notamment les coûts de production et les délais de délivrance des actes d’état civil, des titres d’identité et de voyage et des visas. Si ces indicateurs permettent d’ajuster, à la marge, quelques lignes de la programmation budgétaire (achats de documents consulaires et acheminement des passeports), ils servent davantage à adapter les dispositifs et les effectifs dans les postes consulaires.
 
-###### • Programme 185 :
+- Programme 185 :
 
 Le suivi de la performance implique l’administration centrale, le réseau de coopération et d’action culturelle à l’étranger (SCAC, EAF), le réseau des alliances françaises et les opérateurs (LOLF et non LOLF). Il permet de s’assurer de l’avancement et de l’effectivité des mises en œuvre, de consolider une vision globale et transversale des crédits utilisés et des actions menées, et de fournir une base documentée à la définition des orientations par secteur et par pays.
 

@@ -1719,9 +1719,7 @@ Comparativement à l’exécution 2011, on constate une amélioration des taux �
 
 Ceci a eu pour effet :
 
-- de sortir du dispositif un nombre important de mandataires qui exerçaient à titre bénévole avant la réforme
-
-(90 % des mandataires individuels exerçaient moins de 10 mesures avant la réforme) ;
+- de sortir du dispositif un nombre important de mandataires qui exerçaient à titre bénévole avant la réforme (90 % des mandataires individuels exerçaient moins de 10 mesures avant la réforme) ;
 
 - de rendre attractif ce secteur à des personnes qui souhaitaient exercer cette activité à temps plein ;
 
@@ -2292,9 +2290,7 @@ Cette évolution a entraîné un surcoût de 1,95 M€ pour 2012 ainsi qu’une 
 
 Les crédits utilisés pour le financement des mandataires judiciaires à la protection des majeurs s’élèvent donc en 2012 à 217 926 747 € en AE et 217 954 391 € en CP :
 
-#### – Les crédits alloués aux services tutélaires, soit 197 482 404 € en AE et 197 514 070 € en CP, ont permis
-
-d’améliorer et d’optimiser l’allocation du financement public grâce à la mise en place d’indicateurs tenant compte de la charge de travail des services.
+- Les crédits alloués aux services tutélaires, soit 197 482 404 € en AE et 197 514 070 € en CP, ont permis d’améliorer et d’optimiser l’allocation du financement public grâce à la mise en place d’indicateurs tenant compte de la charge de travail des services.
 
 Parmi les indicateurs applicables au secteur, trois sont particulièrement représentatifs et permettent d’identifier les évolutions :
 

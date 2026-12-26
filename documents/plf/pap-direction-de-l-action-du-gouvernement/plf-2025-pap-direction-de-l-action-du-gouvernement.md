@@ -159,7 +159,7 @@ Le programme 129 « Coordination du travail gouvernemental » regroupe les créd
 
 En 2025, la stratégie de la mission « Direction de l’action du Gouvernement » s’articulera autour des priorités suivantes :
 
-##### • Garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens.
+- Garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens.
 
 Le secrétariat général du Gouvernement (SGG) veille, sous l’autorité du Premier ministre, à l’organisation du travail interministériel et à sa coordination, ainsi qu’à la programmation de l’activité normative, à sa qualité et à sa cohérence. Il consacre ainsi un soin particulier, dès le stade de rédaction des projets de lois, à la préparation et au suivi des mesures réglementaires d’application des textes adoptés par le Parlement.
 
@@ -167,20 +167,20 @@ Le secrétariat général des affaires européennes (SGAE) assure la coordinatio
 
 Le secrétariat général de la défense et de la sécurité nationale (SGDSN) poursuivra son travail de coordination interministérielle en matière de sécurité, de défense et de renforcement de la politique de sécurité des systèmes d’information.
 
-##### • Coordonner la planification écologique.
+- Coordonner la planification écologique.
 
 <!-- p. 9 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 Le secrétariat à la planification écologique (SGPE), créé auprès du Premier ministre par le décret n° 2022-990 du 7 juillet 2022, coordonne l’élaboration des stratégies nationales en matière de climat, d’énergie, de biodiversité et d’économie circulaire, en s’assurant du respect des engagements européens et internationaux de la France. Il veille à la mise en œuvre de ces stratégies par l’ensemble des ministères concernés et à leur déclinaison en plans d’actions. Il s’assure de la cohérence de l’ensemble des politiques publiques et de leur évaluation régulière.
 
-##### • Lutter contre les ingérences numériques étrangères.
+- Lutter contre les ingérences numériques étrangères.
 
 Le service de vigilance et de protection contre les ingérences numériques étrangères (VIGINUM), créé par le décret n° 2021-922 du 13 juillet 2021, a pour mission de détecter, analyser et caractériser les opérations d’ingérence numérique étrangères aux fins de manipulation de l’information sur les réseaux sociaux. Il est également chargé de l’animation et la coordination au niveau interministériel des actions de protection de l’État face à de telles opérations. Rattaché au SGDSN, ce service à compétence nationale est pleinement opérationnel depuis 2022.
 
 - Lutte contre le terrorisme et le risque Cyber et assurer la coordination de la politique de sécurité et de défense nationale. L’Agence nationale de la sécurité des systèmes d’information (ANSSI) et le Groupement interministériel de contrôle (GIC) dont les moyens sont maintenus à haut niveau, poursuivront leur action de renforcement de nos capacités technologiques dans le respect du cadre législatif et réglementaire.
 
-##### • Assurer la diffusion et le bon usage des technologies numériques, au service de la transformation des services publics et des droits des citoyens.
+- Assurer la diffusion et le bon usage des technologies numériques, au service de la transformation des services publics et des droits des citoyens.
 
 La direction interministérielle du numérique (DINUM) poursuivra la mise en œuvre de sa nouvelle feuille de route qui vise à faire du numérique public un levier puissant pour rendre l’État plus efficace, plus simple et plus souverain. Un des enjeux est de renforcer les compétences numériques au sein de l’État en attirant, en recrutant et en fidélisant les talents. Un autre axe sera de préserver la souveraineté numérique de l’État en investissant dans des outils numériques mutualisés. Enfin, la question de l’exploitation des données publiques restera au cœur des priorités de la DINUM.
 
@@ -195,7 +195,7 @@ Les moyens et les effectifs de la Haute autorité pour la transparence de la vie
 <!-- p. 10 -->
 <!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
-##### • Améliorer le recrutement, la formation et la gestion de l’encadrement supérieur de l’État
+- Améliorer le recrutement, la formation et la gestion de l’encadrement supérieur de l’État
 
 La Délégation interministérielle à l’encadrement supérieur de l’État (DIESE) a été créée par le décret n° 2021-1775 du 24 décembre 2021. Placée sous l’autorité du Premier ministre, elle est chargée, d’une part, de définir, coordonner et animer la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’État et, d’autre part, de participer à une gestion des ressources humaines individualisée de certains de ces personnels. Les crédits concourant à son action sont retracés dans une nouvelle action du programme 129, qui porte également la subvention pour charges de service public de l’Institut national du service public, opérateur de l’État désormais rattaché aux services du Premier ministre et dont la tutelle est exercée par la DIESE.
 
@@ -1349,17 +1349,17 @@ Source des données :
 
 Les différentes données sont issues de plusieurs dispositifs :
 
-● Via une page de statistiques d’usage et d’impact spécifique à chaque produit numérique ;
+- Via une page de statistiques d’usage et d’impact spécifique à chaque produit numérique ;
 
-● Via le comité d’investissement semestriel ou annuel ;
+- Via le comité d’investissement semestriel ou annuel ;
 
-● Via des outils de mesure de la satisfaction utilisateur comme le bouton « Je Donne mon Avis » ;
+- Via des outils de mesure de la satisfaction utilisateur comme le bouton « Je Donne mon Avis » ;
 
-● Via des outils d’analytiques web, par exemple via stats.data.gouv.fr ;
+- Via des outils d’analytiques web, par exemple via stats.data.gouv.fr ;
 
-● Via des indicateurs de qualité produit, suivis par le tableau de bord https ://dashlord.incubateur.net
+- Via des indicateurs de qualité produit, suivis par le tableau de bord https ://dashlord.incubateur.net
 
-● Via l’observatoire « vos démarches essentielles pour les fonds relatifs à l’accessibilité.
+- Via l’observatoire « vos démarches essentielles pour les fonds relatifs à l’accessibilité.
 
 Mode de calcul
 

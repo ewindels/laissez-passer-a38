@@ -4775,7 +4775,7 @@ Le MEAE soutient également, sur crédits mis en œuvre en centrale, des program
 
 - Formule Short Stay qui consiste à financer des séjours en France de 14 jours à 5 mois. 68 Short Stay sont prévus ;
 
-- • l’UFA, qui concourt au travers de ses actions (et principalement de bourses de mobilité) à la structuration de cursus intégrés entre établissements d’enseignement supérieur français et allemands. Le MEAE lui apporte, comme le MESRI, 3,4 M€, financement à parité avec l’Allemagne. 6 369 étudiants sont inscrits dans une formation UFA parmi lesquels 3 090 bénéficient d’une bourse de mobilité en 2018/2019, contribuant ainsi, comme le rappelle le traité d’Aix-la-Chapelle à la construction d’un espace franco-allemand et européen de l’enseignement supérieur.
+- l’UFA, qui concourt au travers de ses actions (et principalement de bourses de mobilité) à la structuration de cursus intégrés entre établissements d’enseignement supérieur français et allemands. Le MEAE lui apporte, comme le MESRI, 3,4 M€, financement à parité avec l’Allemagne. 6 369 étudiants sont inscrits dans une formation UFA parmi lesquels 3 090 bénéficient d’une bourse de mobilité en 2018/2019, contribuant ainsi, comme le rappelle le traité d’Aix-la-Chapelle à la construction d’un espace franco-allemand et européen de l’enseignement supérieur.
 
 Par ailleurs, afin de suivre au plus près l’actualité internationale des moyens devront être dégagés afin de soutenir la mobilité des étudiants provenant de zones en crise (Syrie, Liban).
 
@@ -5013,15 +5013,15 @@ Créée par la loi n° 90-588 du 6 juillet 1990, l’Agence pour l’enseigneme
 
 L’agence a pour objet :
 
-·  d’assurer les missions de service public relatives à l’éducation en faveur des enfants de nationalité française résidant à l’étranger ;
+- d’assurer les missions de service public relatives à l’éducation en faveur des enfants de nationalité française résidant à l’étranger ;
 
-·  de contribuer au renforcement des relations de coopération entre les systèmes éducatifs français et étrangers au bénéfice des élèves français et étrangers ;
+- de contribuer au renforcement des relations de coopération entre les systèmes éducatifs français et étrangers au bénéfice des élèves français et étrangers ;
 
-·  de contribuer au rayonnement de la langue et de la culture françaises, notamment par l’accueil d’élèves étrangers ;
+- de contribuer au rayonnement de la langue et de la culture françaises, notamment par l’accueil d’élèves étrangers ;
 
-· d’aider les familles des élèves français ou étrangers à supporter les frais liés à l’enseignement élémentaire, secondaire ou supérieur de ceux-ci, tout en veillant à la stabilisation des frais de scolarité ;
+- d’aider les familles des élèves français ou étrangers à supporter les frais liés à l’enseignement élémentaire, secondaire ou supérieur de ceux-ci, tout en veillant à la stabilisation des frais de scolarité ;
 
-·  d’accorder des bourses aux enfants de nationalité française scolarisés dans les établissements d’enseignement français à l’étranger dont la liste est fixée par arrêté conjoint du ministre chargé de l’éducation nationale, du ministre de l'Europe et des affaires étrangères.
+- d’accorder des bourses aux enfants de nationalité française scolarisés dans les établissements d’enseignement français à l’étranger dont la liste est fixée par arrêté conjoint du ministre chargé de l’éducation nationale, du ministre de l'Europe et des affaires étrangères.
 
 L’AEFE est l’opérateur pivot dans le dispositif d’enseignement à programme français à l’étranger. A la rentrée 2019/2020, ce dispositif, présent dans 139 pays, comptait 522 établissements scolaires français homologués. Sur ces 522 établissements, l’AEFE gère directement 71 d’entre eux dits « établissements en gestion directe » (EGD) et a passé des conventions avec 156 autres établissements dits « conventionnés ». Les premiers sont des services déconcentrés de l’agence, les seconds sont des entités juridiquement distinctes de l’agence avec lesquelles celle-ci entretient des liens contractuels. Ces 227 établissements (en gestion directe et conventionnés) forment le réseau qui entretient les relations les plus étroites avec l’AEFE (gestion des personnels détachés, attribution de subventions d’équipement et de fonctionnement). La Mission laïque française, principal partenaire associatif, gère 112 établissements homologués implantés dans 39 pays.
 
@@ -5299,11 +5299,11 @@ Une lettre de mission à l’attention de la directrice générale, co-rédigée
 
 Le contrat d’objectifs et de moyens (COM) 2018-2020 a été adopté lors du conseil d'administration du 19 mars 2018. Il s’inscrit dans le cadre des missions légales de l’opérateur et insiste sur l’évaluation non seulement quantitative mais également qualitative de ses activités, ainsi que sur la proposition de nouveaux services. Trois objectifs sont assignés à Campus France et détaillés dans le COM :
 
-·  promouvoir et valoriser l’enseignement supérieur et la recherche français à l’international ;
+- promouvoir et valoriser l’enseignement supérieur et la recherche français à l’international ;
 
-·  se positionner, en France et au-delà, comme un acteur central de la mobilité à l’international ;
+- se positionner, en France et au-delà, comme un acteur central de la mobilité à l’international ;
 
-·  améliorer l’efficience de sa gestion administrative et financière.
+- améliorer l’efficience de sa gestion administrative et financière.
 
 Les ministères de tutelles engageront en fin d’année 2020 les discussions avec l’opérateur sur le prochain contrat d'objectifs en vue de son adoption au 1er semestre 2021.
 
@@ -6423,7 +6423,7 @@ DÉPENSES D'INTERVENTION
 <!-- p. 185 -->
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 185 -->
 
-### • Adoption internationale - subventions : 350 000 €
+### Adoption internationale - subventions : 350 000 €
 
 Ces crédits ont vocation à soutenir et à professionnaliser les opérateurs privés de l’adoption internationale dont la mission de l'adoption internationale (MAI) assure la tutelle et le pilotage, ainsi que le service social international, ONG sise à Genève, la fédération française des OAA et l’association Enfance et Famille d’adoption, partenaires privilégiés de la MAI.
 
@@ -6441,7 +6441,7 @@ Une première part de la dotation (310 000 €) vise, par des subventions annuel
 
 L’autre partie de la dotation (40 000 €) vise à appuyer notre action en faveur d’une adoption internationale plus sécurisée auprès du service social international, pour apporter son expertise dans les questions relatives à la protection de l’enfance et à l’adoption internationale (analyses thématiques, analyses pays, organisation de séminaires de formation, etc.).
 
-### • Adoption internationale - projets de coopération : 250 000 €
+### Adoption internationale - projets de coopération : 250 000 €
 
 Le décret n° 2009-407 du 14 avril 2009 relatif à l’autorité centrale pour l’adoption internationale prévoit dans son article 1er, que l’autorité centrale française conduit des missions de coopération internationale, bilatérale ou multilatérale, en matière d’adoption ou de protection de l’enfance.
 
@@ -6456,7 +6456,7 @@ Les projets sont de deux natures :
 <!-- p. 186 -->
 <!-- entete-page: 186 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### • Aide aux personnes : 16 200 000 €
+### Aide aux personnes : 16 200 000 €
 
 Ces crédits sont destinés à dispenser des aides sociales à nos compatriotes à l’étranger dans le besoin à travers les divers conseils consulaires pour la protection et l’action sociale (CCPAS). Cette enveloppe permet de :
 
@@ -6472,7 +6472,7 @@ Indépendamment de la crise sanitaire, une partie des Français résidant à l�
 
 En ce sens, et en raison des incertitudes qui pèsent sur l’évolution de la crise sanitaire 2021 et de son impact financier sur les Français de l’étranger, il a été décidé de porter l’enveloppe de l’aide sociale à 16,2 M€ en 2021. Cette augmentation prend aussi en compte les effets anticipés de l’inflation mondiale.
 
-### • Organismes locaux d’entraide et de solidarité (OLES) : 410 000 €
+- Organismes locaux d’entraide et de solidarité (OLES) : 410 000 €
 
 Les OLES, associations locales de bienfaisance, sont des relais et des partenaires indispensables de l'action de l’État en faveur de nos compatriotes les plus démunis à l'étranger. Le plus souvent dirigés par des bénévoles, ils jouent un rôle complémentaire par rapport à l'action de nos consulats en répondant à des situations qui, par leur urgence ou leur nature, ne peuvent trouver de solution dans le cadre des conseils consulaires pour la protection et l’action sociale (CCPAS).
 
@@ -6480,7 +6480,7 @@ La dotation de 410 000 €, stable par rapport à 2020, permet d’assurer le ve
 
 Les OLES ont été fortement mobilisés pour venir en aide à nos compatriotes fragilisés par la crise sanitaire et il est souhaitable de maintenir le soutien financier qui leur est apporté.
 
-### • Caisse des Français de l’Étranger : 380 000 €
+### Caisse des Français de l’Étranger : 380 000 €
 
 Régie par le code de la sécurité sociale, la Caisse des Français de l’étranger (CFE) est une caisse de sécurité sociale qui, à l’instar des caisses primaires d’assurance maladie métropolitaines, est un organisme de droit privé assurant une mission de service public. La loi de modernisation sociale du 17 janvier 2002 a institué un dispositif d’aide à l’accès à la CFE en créant une « troisième catégorie » pour nos compatriotes résidant à l’étranger (hors espace économique européen) dont les ressources sont inférieures à la moitié du plafond fixé par la sécurité sociale.
 
@@ -6491,13 +6491,13 @@ La CFE a réformé sa tarification en 2019 (basée sur l'âge et non plus sur le
 <!-- p. 187 -->
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 187 -->
 
-### • Organismes d’aide en France : 10 000 €
+### Organismes d’aide en France : 10 000 €
 
 Les organismes d’aide subventionnés sont des associations œuvrant en France, dont les actions participent à l'assistance aux Français de l'étranger, en complément de celles que le ministère met directement en œuvre, en matière de rapatriement notamment.
 
 La dotation prévue par le PLF pour 2021 est stable par rapport à 2020. Elle permet de soutenir des associations œuvrant directement en faveur de nos ressortissants à l’étranger, comme France horizon (anciennement CEFR, comité d’entraide aux Français rapatriés), partenaire historique et principal du ministère pour l’accueil de Français rapatriés aux frais de l’État ou à leurs frais, soit en raison de situations de crise, soit pour indigence.
 
-### • Rapatriements et hospitalisation d’urgence : 800 000 €
+### Rapatriements et hospitalisation d’urgence : 800 000 €
 
 La crise sanitaire et économique mondiale liée à la pandémie de covid-19 fragilise la situation socio-économique des Français à l’étranger. L’enveloppe inscrite dans le PLF pour 2021 permettra au ministère de faire face à une augmentation de la demande d’assistance dans des cas extrêmes d’indigence et d’urgence sanitaire ainsi qu’à l’augmentation du coût moyen d’un rapatriement dans un contexte où le trafic aérien est ralenti et où certaines liaisons sont interrompues. Le financement d’hospitalisations d’urgence sur place peut, dans certains pays, constituer une solution de substitution aux rapatriements sanitaires.
 
@@ -6523,14 +6523,14 @@ L’hospitalisation d’urgence sur place concerne les Français résidant à l�
 
 La prise en charge porte uniquement sur la partie résiduelle de la dette hospitalière après participation des assurances et mutuelles, ainsi que des familles.
 
-### • Subventions aux centres médico-sociaux : 200 000 €
+### Subventions aux centres médico-sociaux : 200 000 €
 
 La dotation de 200 000 € permettra le versement de subventions aux centres médico-sociaux situés dans des pays défavorisés sur le plan des structures sanitaires, en Afrique, dans l’Océan Indien et à Pékin. L’objectif de ces centres médico-sociaux est de renforcer la sécurité sanitaire de nos compatriotes résidant dans des pays où les structures locales ne permettent pas d’assurer les soins de la vie quotidienne et/ou la préparation d'évacuations sanitaires dans des conditions satisfaisantes.
 
 <!-- p. 188 -->
 <!-- entete-page: 188 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### • Soutien au tissu associatif des Français de l'étranger (STAFE) : 2 000 000 €
+- Soutien au tissu associatif des Français de l'étranger (STAFE) : 2 000 000 €
 
 Mis en place en 2018, ce dispositif est destiné à soutenir les projets portés par des associations de Français de l'étranger, dont l’objet doit être de nature éducative, caritative, culturelle, d’insertion socio-économique et/ou contribuer au rayonnement de la France et/ou au soutien des Français à l’étranger.
 

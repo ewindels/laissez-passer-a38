@@ -2244,8 +2244,6 @@ Sont exclues du périmètre :
 
 L'APD transitant par les associations faîtières de collectivités (Régions de France, France urbaine, Assemblée des départements de France,
 
-➢
-
 Les délégations de la DAECT aux postes diplomatiques pour organiser des assises bilatérales de la coopération décentralisée ;
 
 - l'AFD sur du budget « taxe sur les transactions financières » et non sur le P. 209. A titre d'information, ce montant s'élevait à 4,8M€ en 2018.
@@ -3912,7 +3910,7 @@ Les engagements de la Commission européenne et de la Banque européenne d'inves
 <!-- p. 127 -->
 <!-- entete-page: PLF 2021 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 127 -->
 
-→ Points d’intérêts pour la France
+- Points d’intérêts pour la France
 
 - La cohérence entre l’aide européenne au développement et celle de la France est mise en évidence par le fait que 5 pays prioritaires de l’aide française figurent parmi les 6 premiers récipiendaires du 11 ème FED : Ethiopie (815 M€), Niger (686 M€), Mali (665M€), Burkina Faso (628 M€) et République démocratique du Congo (620M€). Les 19 pays prioritaires concentrent 24,8% du montant total du 11ème FED (enveloppes nationales, régionales et intra-ACP) ou encore 48,6% des programmes indicatifs nationaux (PIN). De plus, bien que dotée d’une allocation faible comparée à l’enveloppe totale du 11 ème FED, la coopération entre l’UE et les PTOM revêt une importance politique pour la France car elle vise, entre autres, à contribuer à une meilleure intégration des PTOM dans leur environnement régional.
 
@@ -3922,7 +3920,7 @@ Les engagements de la Commission européenne et de la Banque européenne d'inves
 
 - Enfin, les retombées économiques pour les entreprises et opérateurs français sont globalement très positives. Elles sont traçables dans le FED à travers deux rubriques en gestion directe : les subventions et les passations de marchés de services, fournitures et travaux.
 
-→ Perspectives à partir de 2021
+- Perspectives à partir de 2021
 
 La Commission européenne a présenté en juin 2018 un projet de règlement pour le prochain cadre financier 2021-2027, l'actuel cadre financier pluriannuel (2014-2020) et le 11ème FED arrivant à échéance fin 2020. Elle propose une restructuration majeure des instruments d’action extérieure, au nom de la cohérence, de la simplification et de l’efficacité. La plupart des instruments existants (FED, ICD géographique et thématique, IEV) seront regroupés dans un instrument global dit « de voisinage, de développement et de coopération internationale - NDICI ». Cette refonte de l’aide européenne prévoit également une montée en puissance des instruments financiers (mixage et garanties) à travers la mise en place d’une plateforme dédiée, le Fonds Européen de Développement Durable élargi (FEDD+). Suite à l'adoption de la position du Parlement européen en mars 2019, et du mandat partiel du Conseil de l’Union européenne en novembre 2019, les trilogues (négociations entre la Commission, le Parlement européen et le Conseil) ont été engagés à l’automne 2019.
 

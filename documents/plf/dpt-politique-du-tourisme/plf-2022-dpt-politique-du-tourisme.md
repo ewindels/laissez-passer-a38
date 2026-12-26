@@ -390,13 +390,13 @@ Mode de calcul de l’indicateur : [temps cumulé des retards générés par les
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
-## • Pourcentage de vols retardés pour cause ATC (Air Traffic Control)
+- Pourcentage de vols retardés pour cause ATC (Air Traffic Control)
 
 Cet indicateur mesure la part des retards aériens attribués à la navigation aérienne parmi les autres causes de retard aérien. Le ratio des vols retardés pour cause ATC est calculé sur le périmètre de tous les vols retardés d’au moins 15 minutes au départ des principaux aéroports français par l’observatoire des retards en lien avec les compagnies aériennes.
 
 Dans l’attente d’une visibilité suffisante sur la sortie de crise de Covid-19, il est proposé de maintenir cette cible à 12 %.
 
-## • Retard ATC moyen par vol contrôlé
+## Retard ATC moyen par vol contrôlé
 
 Cet indicateur s’applique aux retards « en-route » et « en approche ». Cette cible à 1 minute par vol en moyenne sur l’année comprend tous les retards imputables à la navigation aérienne, y compris les grèves et les évènements météo. Elle permet de jauger très rapidement la performance de la navigation aérienne.
 
@@ -1529,13 +1529,9 @@ Quelques actions favorisant le tourisme :
 
 - les résidences d'artistes où les artistes sont invités à partager avec les populations résidentes ou touristiques le processus de réalisation de leurs œuvres, puis leur diffusion ou leur monstration ;
 
-- les concerts, spectacles ou grandes expositions organisés par les grandes institutions dédiées à
+- les concerts, spectacles ou grandes expositions organisés par les grandes institutions dédiées à la création, qu'elles soient en région (labels de la création) ou à Paris (Opéra national, théâtres nationaux, Palais de Tokyo, Jeu de Paume, Opéra comique, Palais de Chaillot, Cité de la céramique-Sèvres, Mobilier national, …) ;
 
-la création, qu'elles soient en région (labels de la création) ou à Paris (Opéra national, théâtres nationaux, Palais de Tokyo, Jeu de Paume, Opéra comique, Palais de Chaillot, Cité de la céramique-Sèvres, Mobilier national, …) ;
-
-- les festivals, qu'ils soient de musique classique ou de musiques actuelles, de danse, théâtre
-
-ou des arts de la rue et du cirque, ou encore de la photographie, sans omettre les grands festivals à dimension internationale ou implantés en zones transfrontalières (ex : dans le domaine chorégraphique Montpellier danse ou la Biennale de la danse de Lyon ; dans le domaine du théâtre et de la musique les festivals d'Aix et d'Avignon ou encore les chorégies d'Orange, le ballet-Biarritz / Espagne, le ballet du Rhin-Mulhouse et le ballet de Lorraine-Nancy / Luxembourg, Allemagne, Festival Latitudes contemporaines-Lille / Belgique, ...).
+- les festivals, qu'ils soient de musique classique ou de musiques actuelles, de danse, théâtre ou des arts de la rue et du cirque, ou encore de la photographie, sans omettre les grands festivals à dimension internationale ou implantés en zones transfrontalières (ex : dans le domaine chorégraphique Montpellier danse ou la Biennale de la danse de Lyon ; dans le domaine du théâtre et de la musique les festivals d'Aix et d'Avignon ou encore les chorégies d'Orange, le ballet-Biarritz / Espagne, le ballet du Rhin-Mulhouse et le ballet de Lorraine-Nancy / Luxembourg, Allemagne, Festival Latitudes contemporaines-Lille / Belgique, ...).
 
 - Action n° 02 : Soutien à la création, à la production et à la diffusion des arts visuels
 

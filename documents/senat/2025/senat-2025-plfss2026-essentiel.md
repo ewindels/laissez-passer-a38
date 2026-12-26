@@ -60,7 +60,7 @@ Les règles applicables en cas de non-respect du délai de 50 jours ou d’absen
 |  | Si le Parlement ne se prononce pas dans le délai constitutionnel |  |  |
 | › | Délai | Art. 47 C et 40 LOLF : 70 jours | Art. 47-1 C : 50 jours |
 | ›› Procédure |  | Art. 47 C et 40 LOLF : mise en œuvre par ordonnance | Art. 47-1 C : mise en œuvre par ordonnance |
-| › Si le texte ne peut être promulgué avant le début de l’exercice |  | Art. 47 C et 45 LOLF : autorisation de percevoir les impôts (1re partie PLF ou loi spéciale) et ouverture par décret des services votés | • Pas de procédure prévue • Domaine exclusif de la LFSS : autorisation de recourir à l’emprunt • 2025 : « loi spéciale » |
+| › Si le texte ne peut être promulgué avant le début de l’exercice |  | Art. 47 C et 45 LOLF : autorisation de percevoir les impôts (1re partie PLF ou loi spéciale) et ouverture par décret des services votés | - Pas de procédure prévue<br>- Domaine exclusif de la LFSS : autorisation de recourir à l’emprunt<br>- 2025 : « loi spéciale » |
 <!-- /tableau -->
 
 #### B. DES DIFFICULTÉS EXPÉRIMENTÉES LORS DE L’EXAMEN DU PLFSS POUR 2025
@@ -214,25 +214,25 @@ La commission relève que dans une récente communication2 à la commission des 
 
 ##### Les principaux amendements adoptés par la commission à l’initiative de la rapporteure générale (première et deuxième parties du PLFSS)
 
-● Articles liminaire et 1er (supprimés) : rétablissement.
+- Articles liminaire et 1er (supprimés) : rétablissement.
 
-● Article 2 (supprimé) : rétablissement et, dans le cas de l’objectif national de dépenses d’assurance maladie (Ondam) pour 2025, majoration du sous-objectif relatif aux établissements de santé et minoration du 6e sous-objectif.
+- Article 2 (supprimé) : rétablissement et, dans le cas de l’objectif national de dépenses d’assurance maladie (Ondam) pour 2025, majoration du sous-objectif relatif aux établissements de santé et minoration du 6e sous-objectif.
 
-● Article 6 (supprimé) : rétablissement du gel du barème de la CSG, pour la seule année 2026.
+- Article 6 (supprimé) : rétablissement du gel du barème de la CSG, pour la seule année 2026.
 
-● Article 6 bis : suppression de l’article, qui porte de 9,2 % à 10,6 % le taux de la CSG sur les revenus du capital.
+- Article 6 bis : suppression de l’article, qui porte de 9,2 % à 10,6 % le taux de la CSG sur les revenus du capital.
 
-● Article 7 (supprimé) : rétablissement de la taxe exceptionnelle sur les complémentaires santé, pour un montant d’un milliard d’euros.
+- Article 7 (supprimé) : rétablissement de la taxe exceptionnelle sur les complémentaires santé, pour un montant d’un milliard d’euros.
 
-● Article 10 : suppression de la nouvelle contribution applicable aux industriels du médicament et diminution du seuil de la clause de sauvegarde en contrepartie.
+- Article 10 : suppression de la nouvelle contribution applicable aux industriels du médicament et diminution du seuil de la clause de sauvegarde en contrepartie.
 
-● Article 12 : suppression des réaffectations de recettes entre branches en conséquence de la réduction de 3 milliards d’euros par l’article 40 du PLF de la TVA affectée à la sécurité sociale (le Gouvernement devant ensuite effectuer par coordination la modification à l’article 40 du PLF).
+- Article 12 : suppression des réaffectations de recettes entre branches en conséquence de la réduction de 3 milliards d’euros par l’article 40 du PLF de la TVA affectée à la sécurité sociale (le Gouvernement devant ensuite effectuer par coordination la modification à l’article 40 du PLF).
 
-● Article 12 bis : suppression de l’article, qui transfère à terme 1,4 milliard d’euros de CSG de la branche autonomie vers les départements.
+- Article 12 bis : suppression de l’article, qui transfère à terme 1,4 milliard d’euros de CSG de la branche autonomie vers les départements.
 
-● Article 12 septies : suppression de l’article, et donc rétablissement pour le Gouvernement de la possibilité de réduire par arrêté le montant de la compensation des allégements généraux à l’Unédic.
+- Article 12 septies : suppression de l’article, et donc rétablissement pour le Gouvernement de la possibilité de réduire par arrêté le montant de la compensation des allégements généraux à l’Unédic.
 
-● Article 16 bis : suppression de l’article, qui vise à réduire la capacité de la sécurité sociale à se financer sur les marchés.
+- Article 16 bis : suppression de l’article, qui vise à réduire la capacité de la sécurité sociale à se financer sur les marchés.
 
 [^1]: 1 Élisabeth Doineau, Raymonde Poncet Monge, Sécurité sociale : la boîte à outils du Sénat, rapport d’information n° 901 (2024-2025), Mission d’évaluation et de contrôle de la sécurité sociale (Mecss) du Sénat, commission des affaires sociales, 23 septembre 2025.
 
@@ -411,9 +411,7 @@ L’article 50 du PLFSS pour 2025 prévoit une baisse du transfert au Fonds d’
 
 - Plus de 60 tableaux de maladies professionnelles (MP) comportent des modalités de diagnostic obligatoires pour accéder à la reconnaissance, parfois obsolètes, peu accessibles voire dangereuses compte tenu de la vétusté de certains tableaux. En arrimant désormais leur définition aux recommandations des autorités sanitaires, l’article 39 introduit une approche évolutive qui fluidifiera utilement la reconnaissance des MP, en conformité avec l’état de la science. Fidèle au paritarisme, la commission entend soumettre à avis des partenaires sociaux les textes réglementaires d’application de la mesure, afin de garantir leur adhésion à la réforme.
 
-- Les comités régionaux de reconnaissance des maladies professionnelles (CRRMP) instruisent aujourd’hui les dossiers ne répondant pas à toutes les conditions d’un tableau (alinéa 6) ou
-
-n’y figurant pas (alinéa 7). Confrontés à la démographie défavorable des professionnels qui les composent, les CRRMP ont par ailleurs vu leur charge de travail doubler en dix ans. Face à l’engorgement prévisible à court terme malgré les efforts déployés, le législateur est tenu d’agir afin de garantir l’accès à la reconnaissance dans les délais réglementaires. L’article 39 réserve l’action des CRRMP aux procédures de l’alinéa 7, et confie plutôt à un binôme de médecins conseils celles de l’alinéa 6, réputées moins complexes. Soucieuse de la qualité de l’instruction et du respect du contradictoire, la commission souhaite restreindre la mesure aux seules procédures relatives au délai de prise en charge, où l’expertise médicale requise demeure plus limitée. Les autres dossiers de l’alinéa 6 continueraient de relever des CRRMP.
+- Les comités régionaux de reconnaissance des maladies professionnelles (CRRMP) instruisent aujourd’hui les dossiers ne répondant pas à toutes les conditions d’un tableau (alinéa 6) ou n’y figurant pas (alinéa 7). Confrontés à la démographie défavorable des professionnels qui les composent, les CRRMP ont par ailleurs vu leur charge de travail doubler en dix ans. Face à l’engorgement prévisible à court terme malgré les efforts déployés, le législateur est tenu d’agir afin de garantir l’accès à la reconnaissance dans les délais réglementaires. L’article 39 réserve l’action des CRRMP aux procédures de l’alinéa 7, et confie plutôt à un binôme de médecins conseils celles de l’alinéa 6, réputées moins complexes. Soucieuse de la qualité de l’instruction et du respect du contradictoire, la commission souhaite restreindre la mesure aux seules procédures relatives au délai de prise en charge, où l’expertise médicale requise demeure plus limitée. Les autres dossiers de l’alinéa 6 continueraient de relever des CRRMP.
 
 ## X 16
 

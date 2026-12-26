@@ -1449,11 +1449,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 606 247 149 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1545,15 +1541,15 @@ Au total, l’exécution de l’action 1 s’élève à 671,42 M€ en AE et 68
 
 ##### Ces crédits correspondent aux crédits de fonctionnement courant à hauteur de 26,19 M€ en AE et 24,97 M€ en CP et se décomposent comme suit :
 
-##### • Les crédits centraux : 10,58 M€ en AE et 10,26 M€ en CP, principalement au titre de l’entretien des monuments historiques de l’État réalisé par l’OPPIC ;
+- Les crédits centraux : 10,58 M€ en AE et 10,26 M€ en CP, principalement au titre de l’entretien des monuments historiques de l’État réalisé par l’OPPIC ;
 
-##### • Les crédits déconcentrés : 15,61 M€ en AE et 14,71 M€ en CP au titre de l’entretien des monuments historiques appartenant à l’État répartis sur l’ensemble du territoire.
+- Les crédits déconcentrés : 15,61 M€ en AE et 14,71 M€ en CP au titre de l’entretien des monuments historiques appartenant à l’État répartis sur l’ensemble du territoire.
 
 Les autres crédits de fonctionnement sont constitués des subventions pour charges de service public pour le financement des travaux d’entretien du musée du Louvre (0,47 M€).
 
 ##### 2. Dépenses d’investissement : 71,46 M€ en AE et 82,79 M€ en CP
 
-##### • Les crédits centraux : 19,02 M€ en AE et 28,62 M€ en CP
+##### Les crédits centraux : 19,02 M€ en AE et 28,62 M€ en CP
 
 Ces crédits, principalement versés à l’OPPIC, ont notamment permis de couvrir les besoins en matière de rénovation des monuments occupés par les services à compétence nationale (SCN) ainsi que des établissements publics abrités dans des monuments historiques.
 
@@ -1565,7 +1561,7 @@ Ces crédits, principalement versés à l’OPPIC, ont notamment permis de couvr
 
 - travaux de restauration des corniches en couronnement des façades et étanchéité du parvis bas du Palais de Chaillot (2,87 M€ en CP).
 
-##### • Les crédits déconcentrés : 52,44 M€ en AE et 54,17 M€ en CP
+##### Les crédits déconcentrés : 52,44 M€ en AE et 54,17 M€ en CP
 
 Il s’agit des crédits déconcentrés d’investissement finançant la restauration des monuments historiques sous maîtrise d’ouvrage de l’État en région. Peuvent être cités, à titre d’exemples, les travaux de restauration de la cathédrale de Dijon (0,42 M€ en et 1,55 M€ en CP), la restauration de l’orgue de la cathédrale de Reims (0,72 M€ en CP) ou encore la restauration de la cathédrale de Bordeaux (0,71 M€ en CP).
 
@@ -1627,11 +1623,11 @@ Le financement de ces travaux de sécurisation a été permis par le rattachemen
 
 ##### 1. Dépenses de fonctionnement : 4,52 M€ en AE et 3,4 M€ en CP
 
-##### • Les crédits centraux : 2,84 M€ en AE et 1,73 M€ en CP
+##### Les crédits centraux : 2,84 M€ en AE et 1,73 M€ en CP
 
 Les crédits de fonctionnement courant centraux correspondent aux dépenses de fonctionnement des services à compétence nationale (Médiathèque de l’architecture et du patrimoine, laboratoire de recherche des monuments historiques), ainsi qu’à diverses études et prestations de service.
 
-##### • Les crédits déconcentrés : 1,68 M€ en AE et 1,67 M€ en CP
+##### Les crédits déconcentrés : 1,68 M€ en AE et 1,67 M€ en CP
 
 Ces dépenses ont permis l’organisation de manifestations publiques destinées à la promotion du patrimoine monumental et le financement de plusieurs études associées.
 
@@ -1652,19 +1648,19 @@ L’écart entre la LFI et l’exécution des crédits s’élève à 58,34 M�
 
 ##### 3. Dépenses d’investissement : 0,76 M€ en AE et CP
 
-##### • Les crédits centraux : 0,7 M€ en AE et CP ont été exécutés au titre des investissements courants des SCN du champ patrimonial (conservation, restauration des collections et numérisation de documents d’archives).
+- Les crédits centraux : 0,7 M€ en AE et CP ont été exécutés au titre des investissements courants des SCN du champ patrimonial (conservation, restauration des collections et numérisation de documents d’archives).
 
-##### • Les crédits déconcentrés : 0,06 M€ en CP.
+- Les crédits déconcentrés : 0,06 M€ en CP.
 
 ##### 4. Dépenses d’intervention : 8,2 M€ en AE et CP
 
-##### • Les crédits centraux : 6,76 M€ en AE et CP
+##### Les crédits centraux : 6,76 M€ en AE et CP
 
 ##### Ce poste de dépense intègre la subvention de fonctionnement versée à l’établissement public du château et domaine de Chambord, pour un montant de 0,96 M€ en AE=CP ainsi que la subvention à l’Institut de France pour le domaine de Chantilly (3,5 M€).
 
 ##### Ce poste de dépenses intègre par ailleurs diverses subventions liées à la promotion du patrimoine monumental comme Union Rempart (0,2 M€) et l’ICCROM (0,17 M€).
 
-##### • Les crédits déconcentrés : 1,44 M€ en AE et CP
+##### Les crédits déconcentrés : 1,44 M€ en AE et CP
 
 Ces subventions, versées aux associations sur l’ensemble du territoire, visent à soutenir et à promouvoir le patrimoine monumental.
 
@@ -1809,7 +1805,7 @@ ACTION 03 – Patrimoine des musées de France
 
 ###### Dépenses de fonctionnement courant : 28,68 M€ en AE et 24,09 M€ CP
 
-##### • Crédits centraux : 28,25 M€ en AE et 23,81 M€ en CP
+##### Crédits centraux : 28,25 M€ en AE et 23,81 M€ en CP
 
 Les dépenses de fonctionnement courant de l’action 03 « Patrimoine des musées de France » correspondent, pour 18,53 M€ en AE et 16,79 M€ en CP, aux moyens de fonctionnement alloués aux musées nationaux et autres institutions disposant du statut de service à compétence nationale relevant du service des musées de France (fonctionnement des services, entretien des bâtiments, conservation et connaissance scientifique des œuvres, accueil du public). Ces dépenses sont réparties par structure comme suit :
 
@@ -1823,7 +1819,7 @@ Au regard de la LFI 2021, l’exécution présentée ci-dessus intègre des cré
 
 - 7,3 M€ en AE et 4,58 M€ en CP ont été versés à la société Chenue au titre du gardiennage des collections de certains opérateurs nationaux, et notamment pour assurer le renouvellement du bail.
 
-##### • Crédits déconcentrés : 0,43 M€ en AE et 0,28 M€ en CP
+##### Crédits déconcentrés : 0,43 M€ en AE et 0,28 M€ en CP
 
 Ces crédits ont été exécutés en DRAC pour des dépenses de fonctionnement spécifiques et ponctuelles.
 
@@ -1879,7 +1875,7 @@ L’écart entre la LFI et l’exécution, d’un montant de 19,73 M€ en AE=C
 
 - Les dépenses d’investissement s’élèvent à 6,48 M€ en AE et 11,9 M€ en CP.
 
-##### • Crédits centraux :5,98 M€ en AE et 11,66 M€ en CP
+##### Crédits centraux :5,98 M€ en AE et 11,66 M€ en CP
 
 Ces crédits correspondent aux opérations d’investissement pilotées en administration centrale détaillées ci-dessous :
 
@@ -1891,13 +1887,13 @@ Ces crédits correspondent aux opérations d’investissement pilotées en admin
 
 - diverses dépenses effectuées en matière de valorisation et de promotion des collections muséales (0,2 M€ en AE et 0,12 M€ en CP).
 
-##### • Crédits déconcentrés : 0,51 M€ en AE et 0,24 M€ en CP
+##### Crédits déconcentrés : 0,51 M€ en AE et 0,24 M€ en CP
 
 Ces crédits ont notamment été exécutés au titre de l’opération d’aménagement de l’hôtel Lantin (musée Magnin) à Dijon.
 
 - Les dépenses d’intervention s’élèvent à 32,52 M€ en AE et 34,66 M€ en CP
 
-##### • Crédits centraux : 7,59 M€ en AE=CP
+##### Crédits centraux : 7,59 M€ en AE=CP
 
 Ces crédits correspondent :
 
@@ -1912,7 +1908,7 @@ Ces crédits correspondent :
 
 - à diverses subventions, à hauteur de 0,79 M€, dont le musée Ibrahim Sursock (0,5 M€).
 
-##### • Crédits déconcentrés : 24,93 M€ en AE et 27,07 M€ en CP
+##### Crédits déconcentrés : 24,93 M€ en AE et 27,07 M€ en CP
 
 Dans le cadre de la politique territoriale du ministère, ces crédits ont notamment été utilisés au titre :
 
@@ -2007,21 +2003,21 @@ Comme chaque année, la subvention pour charges de service public versée à la 
 
 ##### Les dépenses d’investissement de l’action 04 s’élèvent à 14,62 M€ en AE et 2,52 M€ en CP et se répartissent comme suit :
 
-##### • SCN Archives nationales (AN) : 1,56 M€ en AE et 1,34 M€ en CP ;
+- SCN Archives nationales (AN) : 1,56 M€ en AE et 1,34 M€ en CP ;
 
-##### • SCN des ANOM et des ANMT à hauteur de 0,51 M€ en AE et 0,54 M€ en CP ;
+- SCN des ANOM et des ANMT à hauteur de 0,51 M€ en AE et 0,54 M€ en CP ;
 
-##### • OPPIC : 12,34 M€ en AE et 0,45 M€ en CP pour plusieurs opérations de travaux portant sur les sites archivistiques, dont principalement, l’extension du site de Pierrefitte-sur-Seine ;
+- OPPIC : 12,34 M€ en AE et 0,45 M€ en CP pour plusieurs opérations de travaux portant sur les sites archivistiques, dont principalement, l’extension du site de Pierrefitte-sur-Seine ;
 
-##### • 0,21 M€ en AE et 0,19 M€ en CP au titre du système d’information archivistique.
+- 0,21 M€ en AE et 0,19 M€ en CP au titre du système d’information archivistique.
 
 Les dépenses d’intervention de l’action 04 s’élèvent à 10,18 M€ en AE 7,5 M€ en CP.
 
-##### • Crédits centraux : 0,69 M€ en AE=CP
+##### Crédits centraux : 0,69 M€ en AE=CP
 
 Ces crédits ont majoritairement permis d’aider des associations agissant en faveur de la conservation et de la diffusion des archives.
 
-##### • Crédits déconcentrés : 9,49 M€ en AE et 6,81 M€ en CP
+##### Crédits déconcentrés : 9,49 M€ en AE et 6,81 M€ en CP
 
 ##### Interventions en fonctionnement : 1,65 M€ en AE et 1,66 M€ en CP
 
@@ -2168,11 +2164,11 @@ ACTION 09 – Patrimoine archéologique
 
 ##### Dépenses de fonctionnement : 6,89 M€ en AE et 5,66 M€ en CP
 
-##### • Crédits centraux : 0,1 M€ en AE et 0,28 M€ en CP
+##### Crédits centraux : 0,1 M€ en AE et 0,28 M€ en CP
 
 Ces crédits ont notamment été consacrés au fonctionnement du centre national de la préhistoire à Périgueux.
 
-##### • Crédits déconcentrés : 6,79 M€ en AE et 5,38 M€ en CP
+##### Crédits déconcentrés : 6,79 M€ en AE et 5,38 M€ en CP
 
 Ces crédits correspondent aux dépenses de fonctionnement des services régionaux d’archéologie (études, inventaires, analyses, ouvrages, équipements, entretien des dépôts et des mobiliers archéologiques).
 
@@ -6044,8 +6040,6 @@ Sur le programme 175 « Patrimoines », l’écart de +309 k€ en fonctionne
 
 - le versement d’une subvention complémentaire de 500 k€ en AE=CP au titre du soutien apporté à l’établissement dans le contexte de la crise sanitaire.
 
-•
-
 En investissement, l’écart de +579 k€ s’explique par :
 
 - le versement complémentaire en gestion d’une subvention de 79 k€ compte tenu de la diminution de la réserve de précaution au niveau du programme ;
@@ -7301,7 +7295,7 @@ L’année 2021 a été marquée par la poursuite de la crise sanitaire qui a fo
 
 Des moyens financiers complémentaires ont également été mobilisés sur le P131 par le ministère de la Culture pour prolonger le soutien aux institutions, équipes, artistes et créateurs les plus fragilisés, et maintenir l’emploi artistique. Dans ce contexte très défavorable à la création, le ministère de la Culture a néanmoins poursuivi en 2021 son action en faveur du spectacle vivant et des arts visuels.
 
-##### • La prolongation en 2021 du soutien en faveur du secteur de la création pour faire face à la crise sanitaire
+- La prolongation en 2021 du soutien en faveur du secteur de la création pour faire face à la crise sanitaire
 
 Plus de 188 M€ de crédits ont été ouverts en gestion sur le programme 131 pour continuer d’accompagner les secteurs du spectacle vivant et des arts visuels fortement touchés par la crise sanitaire qui s’est prolongée tout au long de l’année 2021. A ces crédits se sont également ajoutés 38 M€ ouverts sur le programme 334 pour le soutien au secteur du spectacle vivant musical et plus de 170 M€ mobilisés sur le Plan de relance pour accompagner la reprise de l’activité des acteurs la création.
 
@@ -7326,7 +7320,7 @@ Les opérateurs nationaux de la création ont connu également des pertes massiv
 
 Enfin, le ministère de la Culture a accompagné les professionnels tout au long de l’année 2021 pour préciser les modalités de mise en œuvre des mesures sanitaires applicables pour le secteur du spectacle vivant et des arts visuels.
 
-##### • La poursuite des politiques en faveur du spectacle vivant et des arts visuels
+- La poursuite des politiques en faveur du spectacle vivant et des arts visuels
 
 Au-delà des mesures d’urgence mises en œuvre pour lutter contre la crise, le ministère a poursuivi son action pour renforcer la présence des artistes dans tous les territoires.
 
@@ -8193,11 +8187,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 133 029 065 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8813,7 +8803,7 @@ Par ailleurs, des écarts constatés entre la LFI et les crédits exécutés con
 
 Les dépenses déconcentrées d’intervention en investissement ont été exécutées à hauteur de 6,03 M€ en AE et 6,55 M€ en CP, contre 7,33 M€ en AE et 5,47 M€ en CP prévus dans la LFI.
 
-##### • Crédits consommés dans le cadre du CPER
+##### Crédits consommés dans le cadre du CPER
 
 La consommation des crédits CPER s’est élevée à 0,44 M€ en CP, contre une prévision de 4,63 M€ en AE et 2,77 M€ en CP.
 
@@ -8839,7 +8829,7 @@ Les CP ont été engagés pour les travaux du FRAC d’Auvergne.
 
 La définition du projet du Mémorial Acte en Guadeloupe n’ayant pas été stabilisée dans les délais, cette opération devrait être inscrite dans le prochain CCT.
 
-##### • Crédits consommés hors CPER
+##### Crédits consommés hors CPER
 
 La consommation de ces crédits s’est élevée à 6,03 M€ en AE et 6,11 M€ en CP contre une prévision en LFI de 2,4 M€ en AE et en CP.
 
@@ -13361,11 +13351,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 67 035 293 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -18258,11 +18244,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 28 019 241 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

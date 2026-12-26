@@ -179,9 +179,7 @@ D’autres mesures ont été mises en œuvre selon un calendrier adapté aux con
 
 23 juillet 2010 relative aux réseaux consulaires, au commerce, à l’artisanat et aux services renforce l’échelon régional afin d’accroître l’efficacité des deux réseaux consulaires et prévoit une baisse de la taxe payée par les entreprises pour financer les chambres ;
 
-- le traitement des dossiers d’aides relevant du fonds d’intervention pour les services, l’artisanat et le commerce
-
-(FISAC) a été transféré des préfectures aux DIRECCTE le 1er janvier 2011 avec pour objectif la réduction des délais de traitement ;
+- le traitement des dossiers d’aides relevant du fonds d’intervention pour les services, l’artisanat et le commerce (FISAC) a été transféré des préfectures aux DIRECCTE le 1er janvier 2011 avec pour objectif la réduction des délais de traitement ;
 
 - un centre statistique nouveau a été créé à Metz, par transfert d’activités de l’INSEE ;
 
@@ -1323,9 +1321,7 @@ A partir de 2013, le programme 134 est renommé « Développement des entreprise
 
 - de l’aide au transport de presse (143 M€), qui ont été transférés au programme 180 « Presse » afin de regrouper l’intégralité des moyens dédiés au soutien au transport postal de presse.
 
-- des moyens de fonctionnement et de personnel de la délégation générale à l’emploi et à la formation professionnelle
-
-(23,1 M€), qui ont été transférés au programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail ».
+- des moyens de fonctionnement et de personnel de la délégation générale à l’emploi et à la formation professionnelle (23,1 M€), qui ont été transférés au programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail ».
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2013 -->

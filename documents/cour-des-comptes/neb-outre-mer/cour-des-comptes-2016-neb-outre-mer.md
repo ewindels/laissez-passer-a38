@@ -620,9 +620,7 @@ Pour les autres dispositifs de programme 123, les restes à payer au 31 décembr
 
 1 M€ ;
 
-- action n° 8 « Fonds exceptionnel d’investissement » : 111 M€
-
-(+ 10 % par rapport à 2015 dus à un report de projet de construction d’école à la Réunion) ;
+- action n° 8 « Fonds exceptionnel d’investissement » : 111 M€ (+ 10 % par rapport à 2015 dus à un report de projet de construction d’école à la Réunion) ;
 
 - action n° 9 « Appui à l’accès aux financements bancaires » : 133 M€ (- 4 % par rapport à 2015).
 

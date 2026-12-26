@@ -4090,9 +4090,7 @@ Autres emplois en fonction dans l’opérateur :
 
 - rémunérés par l'État par d’autres programmes
 
-- rémunérés par d'autres collectivités ou organismes
-
-(1) LFI et LFR le cas échéant
+- rémunérés par d'autres collectivités ou organismes (1) LFI et LFR le cas échéant
 
 ### SGP - SOCIÉTÉ DU GRAND PARIS
 

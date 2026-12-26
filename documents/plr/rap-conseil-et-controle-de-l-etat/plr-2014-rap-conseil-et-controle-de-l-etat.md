@@ -2300,11 +2300,11 @@ Ces avis s’ajoutent à ceux adoptés sur autosaisine toujours dans le champ du
 
 - Une présence accrue du CESE sur les réseaux sociaux et les réseaux sociaux professionnels Le CESE bénéficie au 31 décembre 2014 de 10 783 « followers » sur Twitter. Les supports de présentation des rapporteurs lors des plénières sont mis en ligne et partagés sur la plateforme « Slideshare ». Au total, le nombre de vues de vidéos (CESE, Dailymotion, Youtube) est passé de 45 000 en 2012 à 100 000 en 2013, à 153 304 en 2014. Le nombre de visites sur le site internet du CESE atteint 295 482 pour l’année 2014. Le CESE est également présent sur LinkedIn et Viadeo. Notre assemblée a enfin ouvert un compte sur la plateforme de curation Storify pour promouvoir ses travaux.
 
-### • La retransmission en direct des séances plénières
+### La retransmission en direct des séances plénières
 
 Les assemblées plénières sont diffusées en direct et en différé sur le site du CESE depuis le 25 septembre 2012. Cette démarche, qui rejoint celle du Sénat et de l'Assemblée Nationale, vise à valoriser et promouvoir davantage le CESE, dans un souci constant d'ouverture et de transparence. Au 31 décembre 2014, les plénières ont été suivies en direct par 37 950 internautes.
 
-### • Le développement des publications du CESE
+### Le développement des publications du CESE
 
 Une réflexion est actuellement menée sur la périodicité et le contenu du « Fil d’Iéna » pour mieux répondre aux usages de lecture des cibles de notre institution. « Le Fil d’Iéna », magazine du CESE distribué à 13 000 exemplaires parait 10 fois par an. Gratuit, il est envoyé au Parlement, Gouvernement, institutions, grands corps de l’État, collectivités territoriales, associations, think tanks, fondations, universités, ordres professionnels, syndicats …
 

@@ -601,7 +601,7 @@ L’année 2024 a également été marquée par la transformation des missions f
 
 ##### II. Les objectifs fixés dans le PAP 2024 du programme 156 atteints pour la grande majorité des indicateurs 1 - Améliorer l’efficacité de la lutte contre la fraude fiscale et du traitement des dépenses publiques et contribuer à l’accessibilité et à la clarté de la norme fiscale
 
-##### • Améliorer l’efficacité de la lutte contre la fraude fiscale
+##### Améliorer l’efficacité de la lutte contre la fraude fiscale
 
 Conformément aux orientations fixées dans son cadre d’objectifs et de moyens 2023-2027, la DGFiP a renforcé en 2024 ses travaux de lutte contre la fraude fiscale. Des dispositions juridiques et pénales ont été prises, avec la publication des décrets d’application des nouvelles procédures d’injonction de mise en conformité fiscale et de recherche de manquements, ainsi que les premières saisines de l’autorité judiciaire concernant le nouveau délit de mise à disposition de moyens frauduleux créé par la loi de finances pour 2024. D’autres dispositions de la feuille de route se sont concrétisées en 2024, notamment la transformation du service d’enquête judiciaire des finances (SEJF) en office national anti-fraude (ONAF) dont le champ de compétences a été élargi aux fraudes aux aides publiques. En outre, l’utilisation de l’IA pour le ciblage des contrôles est de mieux en mieux maîtrisé par les services, tant pour ce qui concerne les professionnels que les particuliers. De même l’activité fiscale à l’international de la DGFiP s’est intensifiée en 2024 et la DGFiP s’est dotée d’un plan d’actions pour détecter plus efficacement la fraude en matière de commerce en ligne. L’amélioration du recouvrement amorcée en 2023 s’est intensifiée dans le sillage de la dynamique de la lutte contre les fraudes. Ainsi, les encaissements des amendes ont augmenté de 12 % par rapport aux très bons résultats déjà enregistrés en 2023, et promettent de croître encore sur les années à venir grâce à la mise en place du dispositif « Stop fraude ». Par ailleurs, des efforts ont été réalisés en matière de recouvrement des créances hospitalières et de coopération avec l’union de recouvrement des cotisations de sécurité sociale et d’allocations familiales (URSSAF). En outre, l’unification du recouvrement amorcée les années précédentes a continué avec le transfert à la DGFiP de l’accise sur les tabacs et les alcools précédemment recouvrée par la direction générale des douanes et des droits indirects (DGDDI). Enfin, le projet de facturation électronique progresse, avec désormais plus de 80 plateformes de dématérialisation partenaires immatriculées.
 
@@ -1818,11 +1818,11 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 Le programme comprend 91 313 ETPT : — L’action n° 01 « Fiscalité des grandes entreprises » comporte 1 300 ETPT qui correspondent à 1,42 % de l’ensemble des ETPT du programme.
 
-— L’action n° 02 « Fiscalité des PME » comporte 18 473 ETPT qui correspondent à 20,23 % de l’ensemble des ETPT du programme. — L’action n° 03 « Fiscalité des particuliers et fiscalité directe locale » comporte 28 006 ETPT qui correspondent à 30,67 % de l’ensemble des ETPT du programme.
+- L’action n° 02 « Fiscalité des PME » comporte 18 473 ETPT qui correspondent à 20,23 % de l’ensemble des ETPT du programme. — L’action n° 03 « Fiscalité des particuliers et fiscalité directe locale » comporte 28 006 ETPT qui correspondent à 30,67 % de l’ensemble des ETPT du programme.
 
-— L’action n° 05 « Gestion financière de l’État hors fiscalité » comporte 12 891 ETPT qui correspondent à 14,12 % de l’ensemble des ETPT du programme. — L’action n° 06 « Gestion des pensions » comporte 1 073 ETPT qui correspondent à 1,18 % de l’ensemble des ETPT du programme. — L’action n° 07 « Gestion financière du secteur public local hors fiscalité » comporte 17 297 ETPT qui correspondent à 18,94 % de l’ensemble des ETPT du programme.
+- L’action n° 05 « Gestion financière de l’État hors fiscalité » comporte 12 891 ETPT qui correspondent à 14,12 % de l’ensemble des ETPT du programme. — L’action n° 06 « Gestion des pensions » comporte 1 073 ETPT qui correspondent à 1,18 % de l’ensemble des ETPT du programme. — L’action n° 07 « Gestion financière du secteur public local hors fiscalité » comporte 17 297 ETPT qui correspondent à 18,94 % de l’ensemble des ETPT du programme.
 
-— L’action n° 08 « Gestion des fonds déposés » comporte 815 ETPT qui correspondent à 0,89 % de l’ensemble des ETPT du programme. — L’action n° 09 « Soutien » comporte 11 255 ETPT qui correspondent à 12,33 % de l’ensemble des ETPT du programme.
+- L’action n° 08 « Gestion des fonds déposés » comporte 815 ETPT qui correspondent à 0,89 % de l’ensemble des ETPT du programme. — L’action n° 09 « Soutien » comporte 11 255 ETPT qui correspondent à 12,33 % de l’ensemble des ETPT du programme.
 
 <!-- p. 52 -->
 <!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
@@ -1849,9 +1849,10 @@ Les unités de gestionnaires sont exprimées en ETP : l’équivalent temps plei
 
 Descriptifs des grandes catégories d’effectifs de gestionnaires : — Effectifs administrant et gérant : gestion des carrières administratives, actes de pré-liquidation de la paye, gestion des positions, gestion du temps de travail et des congés, gestion de l’indemnitaire et de la NBI, gestion des frais de mission, gestion des recrutements, organisation des élections professionnelles et gestion des droits syndicaux, constitution et réunion des commissions administratives paritaires et des comités techniques paritaires ;
 
-— Effectifs organisant la formation : organisation de la formation continue, organisation de la formation initiale, préparation des reclassements et des reconversions hors du ministère ou de la fonction publique ; — Effectifs consacrés aux conditions de travail : gestion de l’action sociale, insertion et gestion des travailleurs handicapés, organisation de l’hygiène et de la sécurité, gestion de la médecine de prévention ;
+- Effectifs organisant la formation : organisation de la formation continue, organisation de la formation initiale, préparation des reclassements et des reconversions hors du ministère ou de la fonction publique ;
+- Effectifs consacrés aux conditions de travail : gestion de l’action sociale, insertion et gestion des travailleurs handicapés, organisation de l’hygiène et de la sécurité, gestion de la médecine de prévention ;
 
-— Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d’emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins et prévision des évolutions quantitatives et qualitatives, détermination des emplois type, anticipation des recrutements et des formations, conseil individuel des agents, élaboration des parcours professionnels.
+- Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d’emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins et prévision des évolutions quantitatives et qualitatives, détermination des emplois type, anticipation des recrutements et des formations, conseil individuel des agents, élaboration des parcours professionnels.
 
 <!-- p. 53 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
@@ -1860,7 +1861,8 @@ Descriptifs des grandes catégories d’effectifs de gestionnaires : — Effecti
 
 Le périmètre retenu intègre : — les agents en position d’activité et imputés sur le plafond d’emplois des ministères (dont agents en réorientation professionnelle, Berkani de droit privé et de droit public) ;
 
-— les contractuels ; — les agents des ministères financiers faisant l’objet d’une gestion partagée, et imputés sur le PAE des ministères :
+- les contractuels ;
+- les agents des ministères financiers faisant l’objet d’une gestion partagée, et imputés sur le PAE des ministères :
 
 - agents MAD sortants ;
 
@@ -2429,11 +2431,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 544 463 461 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5319,11 +5317,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 147 306 422 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7837,11 +7831,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 198 353 703 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

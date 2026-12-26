@@ -3836,9 +3836,7 @@ Il est essentiel que l’information obtenue à l’occasion des appels à proje
 
 ## OBJECTIF 1 : Développer et renforcer les partenariats entre les organismes de recherche, les établissements d’enseignement supérieur et technique et les organismes de développement et de transfert de technologie, par la création d’unités mixtes technologiques (UMT) au service de l’innovation
 
-- INDICATEUR 1.1 : Financements impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique
-
-(RMT), rapportés aux financements du programme « Innovation et prospective »
+- INDICATEUR 1.1 : Financements impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique (RMT), rapportés aux financements du programme « Innovation et prospective »
 
 <!-- p. 153 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 776 Innovation et partenariat 153 -->

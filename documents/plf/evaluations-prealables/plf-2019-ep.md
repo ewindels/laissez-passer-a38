@@ -12739,9 +12739,7 @@ Les pertes de recettes constatées par l’Unédic et l’Agirc-Arrco du fait de
 
 - une affectation de recettes fiscales à l’Agence centrale des organismes de sécurité sociale (ACOSS) est prévue, par le présent article, afin qu’elle puisse assurer la compensation intégrale des pertes de recettes à l’Agirc-Arrco ;
 
-- une affectation de recettes fiscales à la Caisse nationale d’assurance maladie des travailleurs salariés
-
-(CNAMTS) est prévue de manière à lui permettre de garantir, en 2019, la compensation intégrale des pertes de recettes à l’assurance chômage, suivant les modalités prévues dans le cadre du PLFSS pour 2019.
+- une affectation de recettes fiscales à la Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) est prévue de manière à lui permettre de garantir, en 2019, la compensation intégrale des pertes de recettes à l’assurance chômage, suivant les modalités prévues dans le cadre du PLFSS pour 2019.
 
 Par ailleurs, le schéma financier retenu doit être neutre pour la CNAMTS et pour l’ACOSS compte tenu de la volonté du Gouvernement d’assurer la prise en charge par l’État du coût de la transformation du CICE en allégements de cotisations sociales.
 
@@ -15365,7 +15363,7 @@ L’article 1740-00 AB du CGI prévoit que le non-respect des obligations mentio
 
 ###### 1.2.1 Aides fiscales historiques en faveur de l'investissement productif outre-mer
 
-#### – Réduction d’impôt prévue à l’article 199 undecies B du CGI
+#### Réduction d’impôt prévue à l’article 199 undecies B du CGI
 
 Des dispositifs fiscaux d’incitation à l’investissement ont tout d'abord été mis en place dans le cadre d'agréments et/ou de plans de développement à la suite de la départementalisation de 1946. Ces dispositifs, initialement réservés aux entreprises soumises à l'IS, ont ensuite également pris la forme de réductions d'IR dès 1952. Ces dispositifs ont successivement été modifiés en 1986 (loi n° 86-824 du 11 juillet 1986 de finances rectificative pour 1986, dite « Loi Pons »), 2000 (loi n° 2000-1352 du 30 décembre 2000 de finances pour 2001, dite « Loi Paul »), 2003 (loi de programme pour l’outre-mer n° 2003-660 du 21 juillet 2003, dite « Loi Girardin ») et 2009 (loi n° 2009-594 du 27 mai 2009 pour le développement économique des outre-mer dite « LODEOM »).
 
@@ -15398,7 +15396,7 @@ L’article 110 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 20
 
 Par ailleurs, ce même article diminue progressivement le seuil de chiffre d’affaires permettant aux entreprises exerçant leur activité dans un département d’outre-mer de bénéficier de la réduction d’impôt. Cette diminution progressive a été ensuite aménagée par l'article 72 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018 : il le fixe à 20 millions d'euros, 15 millions d'euros et 10 millions d'euros pour les investissements que l'entreprise réalise au cours des exercices respectivement ouverts à compter du 1er janvier 2018, du 1er janvier 2019 et du  er janvier 2020.
 
-#### – Déduction fiscale prévue à l’article 217 undecies du CGI
+#### Déduction fiscale prévue à l’article 217 undecies du CGI
 
 La déduction d'assiette en faveur des investissements réalisés en outre-mer par les sociétés soumises à l'IS trouve également son origine dans le dispositif d'aide fiscale mis en place dans les années qui ont suivi la départementalisation en 1946, puis dans un décret de 1952.
 
@@ -15433,7 +15431,7 @@ Il est ainsi apparu que les schémas de défiscalisation comportaient un coût �
 
 Pour répondre à ces critiques, l’article 21 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 a mis en place, dans une perspective de substitution à terme, deux crédits d’impôt applicables dans les départements d’outre-mer : l’un en faveur des investissements productifs (CGI, article 244 quater W), l’autre en faveur du logement social (CGI, article 244 quater X).
 
-#### – Crédit d’impôt en faveur des investissements productifs prévu à l’article 244 quater W du CGI
+- Crédit d’impôt en faveur des investissements productifs prévu à l’article 244 quater W du CGI
 
 Le dispositif a été modifié par l'article 67 de la loi de finances rectificative pour 2014 déjà cité afin de le rendre compatible avec le RGEC (cf. supra).
 
@@ -15443,7 +15441,7 @@ L’article 132 de la loi de programmation relative à l'égalité réelle outre
 
 Enfin, l’article 21 de la loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017 prévoit la mise en place d’un agrément simplifié concernant les investissements comportant l'acquisition, l'installation ou l'exploitation d'équipements de production d'énergie renouvelable.
 
-#### – Crédit d’impôt en faveur du logement social prévu à l’article 244 quater X du CGI
+- Crédit d’impôt en faveur du logement social prévu à l’article 244 quater X du CGI
 
 Le dispositif a été modifié par l'article 67 de la loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014 afin de le rendre compatible avec la décision 2012/21/UE de la Commission, du 20 décembre 2011, relative à l'application de l'article 106, paragraphe 2, du traité sur le fonctionnement de l'Union européenne aux aides d’État sous forme de compensations de service public octroyées à certaines entreprises chargées de la gestion de services d'intérêt économique général (SIEG).
 
@@ -18805,7 +18803,9 @@ De manière à concilier consolidation des finances publiques et mise en œuvre 
 
 - de ne pas procéder à la revalorisation légale prévue au 1er avril au titre de l’article L. 161-25 du code de la sécurité sociale s’agissant :
 
-·       de l’ensemble des pensions de retraite de droit propre et de droit dérivé des régimes de base (y compris les régimes dits intégrés) et du régime complémentaire des indépendants, ainsi que leurs majorations (minimum contributif et minimum de réversion) ; ·       de l’ensemble des prestations familiales (hors allocation de logement familiale) ; ·       des prestations AT-MP (rentes, indemnités en capital, prestation complémentaire pour recours à tierce personne et majoration pour tierce personne) ainsi que le salaire minimum des rentes, les pensions d’invalidité, la majoration pour tierce personne. La prime d’activité et l’allocation aux adultes handicapés (AAH), quant à elles, évolueront en vertu des revalorisations exceptionnelles annoncées – l’AAH faisant, par ailleurs, l’objet d’une revalorisation complémentaire de 0,3 % au 1er avril 2020.
+- de l’ensemble des pensions de retraite de droit propre et de droit dérivé des régimes de base (y compris les régimes dits intégrés) et du régime complémentaire des indépendants, ainsi que leurs majorations (minimum contributif et minimum de réversion) ;
+- de l’ensemble des prestations familiales (hors allocation de logement familiale) ;
+- des prestations AT-MP (rentes, indemnités en capital, prestation complémentaire pour recours à tierce personne et majoration pour tierce personne) ainsi que le salaire minimum des rentes, les pensions d’invalidité, la majoration pour tierce personne. La prime d’activité et l’allocation aux adultes handicapés (AAH), quant à elles, évolueront en vertu des revalorisations exceptionnelles annoncées – l’AAH faisant, par ailleurs, l’objet d’une revalorisation complémentaire de 0,3 % au 1er avril 2020.
 
 Il convient de préciser que :
 
@@ -18881,13 +18881,9 @@ L’augmentation maîtrisée des prestations sociales devrait avoir un effet mac
 
 - la baisse des cotisations salariales maladies et à l’assurance chômage de 2,2 points au 1er janvier 2018 puis de 0,95 point à la rentrée de septembre. Au niveau microéconomique, cette décision engendrera un gain de pouvoir d’achat moindre par rapport aux règles de revalorisation légale (par exemple, de l’ordre de 15 euros par mois en 2019 pour une retraite de base de 1 500 €) :
 
-- concernant les APL, cette mesure conduit à une revalorisation moyenne des APL pour chaque allocataire de
+- concernant les APL, cette mesure conduit à une revalorisation moyenne des APL pour chaque allocataire de l’ordre de 1,40 € sur l’année 2019. Elle ne tient pas compte des situations particulières très diverses (en termes de revenus et de loyers notamment) ;
 
-l’ordre de 1,40 € sur l’année 2019. Elle ne tient pas compte des situations particulières très diverses (en termes de revenus et de loyers notamment) ;
-
-- concernant la prime d’activité, l’incitation à la reprise d’activité qui tient à la revalorisation exceptionnelle de la PPA
-
-reste forte. Pour une personne seule (sans prise en compte du forfait logement), le montant forfaitaire de la prime d’activité sera fixé à 551,51 € par le décret de revalorisation exceptionnelle du 1er août 2018. À partir d’octobre 2020, il y aura été ajouté un bonus de + 40 € qui portera le montant servi au niveau du SMIC à 590,51€. La dernière revalorisation du bonus de + 20 € en 2021 viendra renforcer cet effet.
+- concernant la prime d’activité, l’incitation à la reprise d’activité qui tient à la revalorisation exceptionnelle de la PPA reste forte. Pour une personne seule (sans prise en compte du forfait logement), le montant forfaitaire de la prime d’activité sera fixé à 551,51 € par le décret de revalorisation exceptionnelle du 1er août 2018. À partir d’octobre 2020, il y aura été ajouté un bonus de + 40 € qui portera le montant servi au niveau du SMIC à 590,51€. La dernière revalorisation du bonus de + 20 € en 2021 viendra renforcer cet effet.
 
 ###### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -21969,9 +21965,7 @@ a) Modification des règles d’écrêtement de la dotation forfaitaire des dép
 
 - Option n°1 : augmenter le plafond actuel de l’écrêtement exprimé en pourcentage de la dotation forfaitaire
 
-- Option n°2 : opter pour un plafonnement à 1 % des recettes réelles de fonctionnement
-
-b) Débasage de la dotation forfaitaire de Mayotte
+- Option n°2 : opter pour un plafonnement à 1 % des recettes réelles de fonctionnement b) Débasage de la dotation forfaitaire de Mayotte
 
 - Option n°1 : ne pas minorer la dotation forfaitaire du département de Mayotte.
 

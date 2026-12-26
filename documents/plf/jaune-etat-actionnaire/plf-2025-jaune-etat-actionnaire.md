@@ -352,7 +352,7 @@ L’APE suit également les filiales des grands groupes dont uniquement l’enti
 
 ###### Montant des opérations de cession réalisées entre juillet 2023 et juin 2024 dont :
 
-###### – Cession de 1 112 parts sociales de la société Croissance
+###### Cession de 1 112 parts sociales de la société Croissance
 
 ###### Foot SARL pour 1, 250 M€ ; – Cession de 271 595 actions Defense Conseil
 
@@ -360,7 +360,7 @@ d’actions Air France KLM par attribution d’une action ordinaire nouvelle con
 
 ###### International (DCI) pour 46,171 M€ ; – Cession de 112 actions Sofema pour 2 248,96 € ;
 
-###### – Versement d’une soulte en espèces suite à la conversion en actions de 1 037 624 OCEANEs Safran pour 19,99 € ; – Indemnisation du rompu suite au regroupement
+- Versement d’une soulte en espèces suite à la conversion en actions de 1 037 624 OCEANEs Safran pour 19,99 € ; – Indemnisation du rompu suite au regroupement
 
 Nombre d’administrateurs élus en Assemblée générale. En tant qu’actionnaire, l’État participe à la nomination de près de 720 administrateurs qui siègent actuellement aux conseils des entités du périmètre APE, dont 350 représentent ou sont proposés par l’État. S’y ajoutent 90 personnalités qualifiées proposées par diverses institutions, l’État et les collectivités locales. Sur les 136 administrateurs nommés en AG sur proposition de l’État, la majorité ne sont pas des fonctionnaires en activité. 100 %
 
@@ -395,7 +395,7 @@ Montant des opérations de prises de participations, augmentations de capital et
 
 ###### Augmentations de capital :
 
-###### – Souscription à une augmentation de capital de Radio France avec libération totale à hauteur de 6,52 M€ (juillet 2023) ; – Trois libérations à hauteur de 156 M€ à la souscription au capital de la SLI de 750 M€ de
+- Souscription à une augmentation de capital de Radio France avec libération totale à hauteur de 6,52 M€ (juillet 2023) ; – Trois libérations à hauteur de 156 M€ à la souscription au capital de la SLI de 750 M€ de
 
 ###### 2015; – Souscription à une augmentation de capital de la SLI pour 250 M€ (décembre 2023)
 
@@ -403,7 +403,7 @@ Montant des opérations de prises de participations, augmentations de capital et
 
 ###### Opérations de prise de participations :
 
-###### – Souscription à 4 055 titres super subordonnés à durée indéterminée (TSDI) de la Société
+- Souscription à 4 055 titres super subordonnés à durée indéterminée (TSDI) de la Société
 
 Le Nickel-SLN dont 800 TSDI souscrits par règlement en numéraire à hauteur de 80 M€ et 3 255 TSDI souscrits par conversion de prêts consentis en 2016 et 2023 à hauteur de 325,5 M€ (avril 2024) ;
 
@@ -804,7 +804,7 @@ Figure 10. Indicateurs agrégés de performance financière du portefeuille de l
 
 Le tableau ci-dessus présente les principaux indicateurs de la performance financière du portefeuille, agrégés selon 3 méthodes distinctes :
 
-###### – Méthode économique : cette méthode
+###### Méthode économique : cette méthode
 
 consiste à utiliser les comptes combinés en réintégrant les quotes-parts de participation dans les entreprises mises en équivalence.
 
@@ -1118,7 +1118,7 @@ En 2023-2024, l’APE a révisé le suivi des données extra-financières des en
 
 Sur les cibles de décarbonation, l’APE veille à ce que les entreprises (i) se dotent de cibles qui soient alignées sur la trajectoire fixée par l’Accord de Paris (bien en deçà de 2°C, idéalement 1,5°C) ; (ii) que ces cibles couvrent l’intégralité du bilan carbone ; et (iii) qu’elles soient déclinées à horizon court, moyen et long terme.
 
-###### – Le nombre d’entreprises avec un objectif
+###### Le nombre d’entreprises avec un objectif
 
 de décarbonation est en progression sur le portefeuille non coté passant de 45 % en 2021 à 54 % en 2023 ;
 
@@ -1372,7 +1372,7 @@ Dexia, Engie, Orano, Chantiers de l’Atlantique et Orange), à l’image du CAC
 
 ###### La nomination des dirigeants et administrateurs
 
-###### – Clarification du rôle des administrateurs
+###### Clarification du rôle des administrateurs
 
 désignés ou proposés par l’État. Le « représentant de l’État » représente l’État actionnaire, assimilé à un administrateur « personne morale » ; l’État régulateur est représenté par un commissaire du gouvernement non membre du conseil ;
 
@@ -1500,7 +1500,7 @@ l’actionnariat salarié : soit sur le pourcentage de détention (aligné sur 
 
 En matière d’actionnariat salarié, le pourcentage augmente légèrement sur le portefeuille coté (3,9 % en 2023 vs 3,7 % en 2022). La moitié des entreprises du portefeuille se sont dotées d’un objectif quantifié, et trois entreprises ont été distinguées par la Fédération de l’Actionnariat salarié lors du Grand Prix FAS 2023 de l’actionnariat salarié :
 
-###### – De renforcer l’adhésion des salariés à
+###### De renforcer l’adhésion des salariés à
 
 la vision et au projet stratégique portés par le management et les instances de gouvernance de l’entreprise. L’association des collaborateurs aux résultats de l’entreprise aligne les intérêts des salariés avec ceux des actionnaires, stabilise l’actionnariat à moyen terme, et améliore la performance financière ;
 
@@ -1518,7 +1518,7 @@ L’APE soutient le développement de l’actionnariat salarié, principalement 
 
 - Airbus qui a reçu le prix CAC all tradable pour son plan ESOP 2022 qui s’est démarqué pour ses modalités de souscriptions et son abondement significatif.
 
-###### – Définir une stratégie en matière d’actionnariat salarié qui s’articule à la stratégie de partage de la valeur et soit
+- Définir une stratégie en matière d’actionnariat salarié qui s’articule à la stratégie de partage de la valeur et soit
 
 <!-- p. 58 -->
 
@@ -1636,7 +1636,10 @@ L’année 2023 a été marquée par une baisse de la consommation d’électric
 
 ###### Quelques faits notables en 2023-2024 :
 
-– Le bilan prévisionnel de RTE a été publié en septembre 2023. Il actualise les trajectoires de « Futurs énergétiques 2050 » sur la période 2023-2035 ; – Les travaux des projets d’interconnexion Celtic avec l’Irlande et Golfe de Gascogne avec l’Espagne ont commencé respectivement en juillet et décembre 2023. Leur mise en service est prévue en 2027 et 2028 ; – Les deux liaisons de raccordement du parc éolien en mer de Courseulles-sur-Mer ont été mises à disposition en décembre 2023. La mise en service du parc est prévue l’année prochaine ; – Les premières consultations publiques du dossier tarifaire TURPE 7 et du Schéma de décennal de développement du réseau ont été réalisées respectivement en décembre-janvier 2023 et en mars-avril 2024.
+- Le bilan prévisionnel de RTE a été publié en septembre 2023. Il actualise les trajectoires de « Futurs énergétiques 2050 » sur la période 2023-2035 ;
+- Les travaux des projets d’interconnexion Celtic avec l’Irlande et Golfe de Gascogne avec l’Espagne ont commencé respectivement en juillet et décembre 2023. Leur mise en service est prévue en 2027 et 2028 ;
+- Les deux liaisons de raccordement du parc éolien en mer de Courseulles-sur-Mer ont été mises à disposition en décembre 2023. La mise en service du parc est prévue l’année prochaine ;
+- Les premières consultations publiques du dossier tarifaire TURPE 7 et du Schéma de décennal de développement du réseau ont été réalisées respectivement en décembre-janvier 2023 et en mars-avril 2024.
 
 Les investissements ont augmenté de 21 % en 2023, dans un contexte de montée en puissance des raccordements des parcs éoliens en mer, des travaux d’interconnexion et du renouvellement du réseau.
 
@@ -1675,7 +1678,10 @@ Les volumes d’électricité acheminés par Enedis s’établissent à 374 TWh 
 
 ###### Quelques faits notables en 2023-2024 :
 
-– Les tempêtes ont causé d’importants dommages au réseau fin 2023, et ont fortement mobilisé les équipes d’ENEDIS. La tempête Ciaran a privé d’électricité 1,2 million de clients. ENEDIS a rétabli le courant en moins de 5 jours pour 95 % d’entre eux ; – Enedis a poursuivi ses travaux de sécurisation de l’alimentation des points de livraison des JOP de Paris 2024, qui constituent une échéance importante pour l’entreprise ; – Enedis a été reconnue première grande entreprise à mission du secteur de l’énergie en juin 2023 ; – Le renouvellement des contrats de concession s’est poursuivi, et de nouveaux contrats ont été conclus sur la base du modèle signé en 2017 entre la Fédération nationale des collectivités concédantes et régies (FNCCR), France Urbaine, EDF et Enedis.
+- Les tempêtes ont causé d’importants dommages au réseau fin 2023, et ont fortement mobilisé les équipes d’ENEDIS. La tempête Ciaran a privé d’électricité 1,2 million de clients. ENEDIS a rétabli le courant en moins de 5 jours pour 95 % d’entre eux ;
+- Enedis a poursuivi ses travaux de sécurisation de l’alimentation des points de livraison des JOP de Paris 2024, qui constituent une échéance importante pour l’entreprise ;
+- Enedis a été reconnue première grande entreprise à mission du secteur de l’énergie en juin 2023 ;
+- Le renouvellement des contrats de concession s’est poursuivi, et de nouveaux contrats ont été conclus sur la base du modèle signé en 2017 entre la Fédération nationale des collectivités concédantes et régies (FNCCR), France Urbaine, EDF et Enedis.
 
 Le chiffre d’affaires s’élève à 15,8 Md€ en hausse de +3,7 %, l’indexation de la grille tarifaire du TURPE 6 faisant plus que compenser la baisse des volumes acheminés.
 
@@ -2521,7 +2527,7 @@ Bpifrance a été placée au cœur des grands plans d’investissement du Gouver
 
 Philippe Wahl est président directeur général depuis le 28 septembre 2013. Il a été renouvelé pour la troisième fois dans ses fonctions le 5 mars 2020.
 
-###### – le service universel
+- le service universel
 
 ###### Effectifs
 
@@ -2533,7 +2539,7 @@ En plus de son activité historique de courrier-colis, La Poste propose des serv
 
 ###### du territoire ; – l’accessibilité bancaire ;
 
-###### – le transport et la distribution de la presse.
+- le transport et la distribution de la presse.
 
 Son capital est entièrement public, partagé entre l’État (34 %) et la Caisse des dépots (66 %) qui a pris, en mars 2020, le contrôle majoritaire.
 
@@ -2803,15 +2809,15 @@ franco-allemand basé à Strasbourg qui définit la programmation et assure la d
 
 ###### Bruno Patino est président du directoire depuis juillet 2020.
 
-###### – 45 % France Télévisions ;
+- 45 % France Télévisions ;
 
-###### – 25 % État ;
+- 25 % État ;
 
 Bernard-Henri Lévy est président du conseil de surveillance depuis août 2000.
 
-###### – 15 % INA ;
+- 15 % INA ;
 
-###### – 15 % Radio France.
+- 15 % Radio France.
 
 Le groupe ARTE est notamment composé d’ARTE France, ARTE GEIE (groupement
 
@@ -2854,7 +2860,7 @@ Marie-Christine Saragosse est présidente-directrice générale depuis le 7 o
 
 En 2023, tous médias et toutes langues confondues, FMM a enregistré 255,5 millions de contacts hebdomadaires, audience globalement en stabilité par rapport à l’année précédente.
 
-###### • La poursuite de la mobilisation de l’entreprise autour de ses offres en langue arabe ;
+- La poursuite de la mobilisation de l’entreprise autour de ses offres en langue arabe ;
 
 - La poursuite de la transformation numérique autour des axes suivants : développement de l’innovation notamment autour de l’intelligence artificielle et de la virtualisation, production de contenus innovants dans les formats adaptés à la réalité des nouveaux usages, renforcement de la polyvalence des journalistes du groupe pour produire sur le « broadcast » et le numérique, dans une dynamique de production de contenus à 360 degrés. En 2023, FMM a lancé des chaines sur Whatsapp qui enregistrent d’importants succès d’audience (5,5 millions d’abonnés cumulés sur les 8 millions d’abonnés au global que cumulent les chaines ouvertes par les différents médias français). FMM a également poursuivi le développement de deux offres 100 % numériques en coopération avec Deutsche Welle, majoritairement sur financement européens : InfoMigrants, site d’information à destination des migrants pour lutter contre les manipulations de l’information dont ils sont victimes, et l’offre ENTR, offre numérique plurilingue à destination des jeunes européens composée de contenus d’actualités conçus pour une diffusion sur les réseaux sociaux.
 
@@ -2864,7 +2870,7 @@ En 2023, tous médias et toutes langues confondues, FMM a enregistré 255,5 mill
 
 - Un contexte de tensions internationales toujours plus fortes fragilisant la diffusion des médias de FMM : suspension de la diffusion de France 24 au Burkina Faso, suspension de RFI et France 24 au Niger, au Mali, en Russie, à Tripoli en Libye, à Khartoum au Soudan et à Gaza ;
 
-###### • La poursuite de la lutte contre les infox et toutes formes de désinformation ;
+- La poursuite de la lutte contre les infox et toutes formes de désinformation ;
 
 - Le renforcement des langues africaines de RFI, avec notamment la 3e année de déploiement du projet Afri’Kibaaru, lancé en janvier 2021 depuis Dakar sur financements de l’Agence française de développement ;
 

@@ -1741,9 +1741,7 @@ Les dépenses d’intervention inscrites en LFI intègrent 7 500 € de réserve
 
 - la défense des droits de l’homme (300 000 € soit 17 % des crédits) ;
 
-- le renforcement de l’action diplomatique de la France dans le cadre de relations bilatérales ou multilatérales
-
-(274 415 € soit 15 % des crédits) ;
+- le renforcement de l’action diplomatique de la France dans le cadre de relations bilatérales ou multilatérales (274 415 € soit 15 % des crédits) ;
 
 - les associations représentatives des expatriés (258 000 € soit 14 % des crédits). Le volume financier absorbé par les aides et secours est resté comparable à celui de 2007 (25 020 €). Les crédits d’intervention du CAP ont représenté 1 025 671 € en AE et en CP (1 582 052 € étaient prévus en LFI avant application de la réserve légale de 6%). La part consacrée aux subventions a été portée à 574 624 € (les 3 principaux instituts soutenus sont l’IFRI, le CERI, et la Fondation pour la Recherche Stratégique). Les dépenses du Programme d’invitation des personnalités d’avenir (PIPA) ne se sont en revanche établies qu’à 451 046 €, au lieu des 1 100 000 € prévus, en raison de la concentration de l’effort d’invitation sur la présidence française de l’Union européenne et de la diminution du coût des prestations de l’opérateur EGIDE.
 

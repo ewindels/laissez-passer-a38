@@ -470,11 +470,7 @@ Directement partie prenante dans les objectifs de cohésion sociale du programme
 
 ##### OBJECTIF 8 : Accroître l’insertion des personnes les plus défavorisées relevant d’un dispositif d’accompagnement social adapté : insertion sociale, insertion professionnelle, sortie vers le logement
 
-- INDICATEUR 8.1 : Part de personnes ayant bénéficié d’une mesure d’accompagnement social renforcé
-
-(Accompagnement social individualisé (ASI) et accompagnement social dans les structures d’insertion par l’activité économique (SIAE)) accédant à une insertion professionnelle ou sociale - INDICATEUR 8.2 : Part des personnes sortant de CHRS bénéficiant d’une insertion en matière de logement ou d’emploi - INDICATEUR 8.3 : Part des personnes hébergées grâce à l’ALT1 (Allocation logement temporaire) dont le séjour
-
-est inférieur à six mois
+- INDICATEUR 8.1 : Part de personnes ayant bénéficié d’une mesure d’accompagnement social renforcé (Accompagnement social individualisé (ASI) et accompagnement social dans les structures d’insertion par l’activité économique (SIAE)) accédant à une insertion professionnelle ou sociale - INDICATEUR 8.2 : Part des personnes sortant de CHRS bénéficiant d’une insertion en matière de logement ou d’emploi - INDICATEUR 8.3 : Part des personnes hébergées grâce à l’ALT1 (Allocation logement temporaire) dont le séjour est inférieur à six mois
 
 ##### OBJECTIF 9 : Améliorer la qualité et l’efficience de l’offre de services pour les personnes les plus vulnérables
 
@@ -502,9 +498,7 @@ intervenant auprès des publics défavorisés, incluant des indicateurs d’éva
 
 ##### OBJECTIF 14 : Accroître la veille sur l’innovation et la capacité d’expérimentation sociale aux fins de renforcer la cohésion sociale en s’appuyant sur le développement du secteur de l’économie sociale
 
-- INDICATEUR 14.1 : Taux de satisfaction des acteurs de l’économie sociale sur les missions de la DIIESES
-
-(Délégation interministérielle à l’innovation, à l’expérimentation sociale et à l’économie sociale)
+- INDICATEUR 14.1 : Taux de satisfaction des acteurs de l’économie sociale sur les missions de la DIIESES (Délégation interministérielle à l’innovation, à l’expérimentation sociale et à l’économie sociale)
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Prévention de l’exclusion et insertion des personnes vulnérables Programme n° 177 CRÉDITS DU PROGRAMME PLR 2007 -->

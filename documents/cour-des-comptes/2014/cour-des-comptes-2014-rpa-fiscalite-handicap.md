@@ -838,9 +838,9 @@ Aussi, afin d’assurer à ce système une plus grande cohérence et permettre q
 
 - que le système soit repensé globalement, non comme une accumulation de petites mesures disparates mais comme un outil complémentaire au service de la politique du handicap ; - que les conditions d’accès aux différents avantages fiscaux existants soient lissées et permettent une égalité des contribuables en situation de handicap, peu important l’origine de leur handicap et les modalités de sa reconnaissance ; - qu’une fois la reconnaissance du handicap acquise,
 
-○ les foyers fiscaux concernés puissent bénéficier de l’ensemble des dispositifs fiscaux existants sur ce point, tant s’agissant de l’impôt sur le revenu que des impôts fonciers, sans avoir à apporter de preuve de handicap à chaque fois ;
+- les foyers fiscaux concernés puissent bénéficier de l’ensemble des dispositifs fiscaux existants sur ce point, tant s’agissant de l’impôt sur le revenu que des impôts fonciers, sans avoir à apporter de preuve de handicap à chaque fois ;
 
-○ et que les personnes puissent bénéficier d’une information claire tant sur les dispositifs avantageux existants que sur les obligations, notamment déclaratives, qui sont les leurs ;
+- et que les personnes puissent bénéficier d’une information claire tant sur les dispositifs avantageux existants que sur les obligations, notamment déclaratives, qui sont les leurs ;
 
 - que les réductions d’impôt (pour l’emploi d’un salarié à domicile, les primes des contrats « rente survie » et contrat « d’épargne handicap » et les dépenses afférentes à la dépendance pour les personnes hébergées dans certains établissements) soient désormais des crédits d’impôts afin que les foyers fiscaux à faible revenu imposable puissent en bénéficier ;
 

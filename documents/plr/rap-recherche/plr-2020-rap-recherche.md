@@ -3458,11 +3458,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 854 119 065 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8044,11 +8040,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 23 033 649 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -10205,11 +10197,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 10 301 810 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -15957,11 +15945,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -17766,11 +17750,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 236 140 647 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -19971,31 +19951,31 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 (2) : Gestion des agents des ministères financiers faisant l'objet d'une gestion partagée, et imputés sur le PAE des ministères :
 
-→ agents MAD sortants
+- agents MAD sortants
 
-→ agents détachés entrants
+- agents détachés entrants
 
-→ agents en position normale d'activité entrants
+- agents en position normale d'activité entrants
 
-→ militaires
+- militaires
 
-→ agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations de gestion).
+- agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations de gestion).
 
 (3) : Dans le cadre de la présente enquête, sont retenus les effectifs payés au sens du bilan social ministériel. Sont donc exclus :
 
-→ les agents MAD "entrants" dont la rémunération n'est pas imputée sur un programme ministériel
+- les agents MAD "entrants" dont la rémunération n'est pas imputée sur un programme ministériel
 
-→ les agents MAD "sortants" dont la rémunération n'est pas imputée sur un programme ministériel
+- les agents MAD "sortants" dont la rémunération n'est pas imputée sur un programme ministériel
 
-→ les agents détachés sortants
+- les agents détachés sortants
 
-→ agents en position normale d'activité sortants
+- agents en position normale d'activité sortants
 
-→ les agents en disponibilité
+- les agents en disponibilité
 
-→ les agents en position hors cadre
+- les agents en position hors cadre
 
-→ les agents en congés longue durée ou de grave maladie, en congé parental, en congés formation (non fractionné)
+- les agents en congés longue durée ou de grave maladie, en congé parental, en congés formation (non fractionné)
 
 (a) Gestion administrative : gestion des carrières administratives, actes de pré-liquidation de la paye, gestion des positions, gestion du temps de travail et des congés, gestion de l'indemnitaire et de la NBI, gestion des frais de mission, gestion des recrutements organisation des élections professionnelles et gestion des droits syndicaux, constitution et réunion des commissions administratives paritaires et des comités techniques paritaires.
 
@@ -20181,11 +20161,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 605 206 723 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -21736,11 +21712,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -22662,11 +22634,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 2 909 715 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -23996,11 +23964,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 5 349 157 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

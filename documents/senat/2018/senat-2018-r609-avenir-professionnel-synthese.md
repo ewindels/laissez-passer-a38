@@ -56,9 +56,7 @@ réformant le financement et la gouvernance de la formation professionnelle le j
 
 - du dépôt par le Gouvernement d’un grand nombre d’amendements sur des sujets relevant de concertations en cours, comme l’emploi des travailleurs handicapés ou la fonction publique ;
 
-- du manque d’information du Parlement sur les mesures d’application des dispositions emblématiques du texte. II. Les apports de la commission des affaires sociales du Sénat
-
-les femmes et les hommes ;
+- du manque d’information du Parlement sur les mesures d’application des dispositions emblématiques du texte. II. Les apports de la commission des affaires sociales du Sénat les femmes et les hommes ;
 
 - la mobilité dans la fonction publique.
 

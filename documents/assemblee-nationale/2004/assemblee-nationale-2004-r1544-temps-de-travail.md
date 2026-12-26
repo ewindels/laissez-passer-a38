@@ -21,7 +21,7 @@ errata: []
 
 <!-- p. 1 -->
 
-— 1 —
+- 1 —
 
 N°1544 ______
 
@@ -49,8 +49,6 @@ Rapporteur M. Hervé NOVELLI,
 
 Députés.
 
-——
-
 # TOME I
 
 # RAPPORT
@@ -61,13 +59,13 @@ Députés.
 
 <!-- p. 2 -->
 
-— 2 —
+- 2 —
 
 La mission d’évaluation sur les conséquences économiques et sociales de la législation sur le temps de travail, est composée de : M. Patrick OLLIER, Président ; M. Nicolas PERRUCHOT, Vice-Président ; MM. Jean-Paul ANCIAUX, Maxime GREMETZ, Secrétaires ; M. Hervé NOVELLI, Rapporteur ; MM. Jacques BOBE, Yves BOISSEAU, Mme Chantal BRUNEL, MM. François CALVET, Pierre COHEN, Christian DECOCQ, Mme Catherine GENISSON, MM. Franck GILARD, Joël GIRAUD, Maurice GIRO, Louis GISCARD d’ESTAING, Gaëtan GORCE, Gérard HAMEL, François LAMY, Robert LAMY, Jean LE GARREC, Daniel MACH, Alain MADELIN, Pierre MORANGE, Martial SADDIER, Jean-Charles TAUGOURDEAU, Philippe TOURTELIER, Alfred TRASSY-PAILLOGUES, Francis VERCAMER, Philippe VUILQUE.
 
 <!-- p. 3 -->
 
-— 3 —
+- 3 —
 
 SOMMAIRE
 
@@ -129,7 +127,7 @@ A.– LE CONSTAT DE LA COMPLEXITE DES REGLES DU DROIT DU TRAVAIL
 
 <!-- p. 4 -->
 
-— 4 —
+- 4 —
 
 B.– DES CAUSES SPECIFIQUES S’AGISSANT DES REGLES DU DROIT DU TRAVAIL
 
@@ -205,9 +203,7 @@ A.— LA MISE EN CAUSE DES CAPACITES DE CROISSANCE DE L’ECONOMIE FRANÇAISE
 
 <!-- p. 5 -->
 
-— 5 —
-
-du nombre des heures travaillées
+- 5 — du nombre des heures travaillées
 
 2.— L’exception française en matière de productivité : les gains réalisés en termes de productivité horaire n’ont pu qu’imparfaitement compenser la baisse du nombre d’heures travaillées par tête
 
@@ -263,7 +259,7 @@ I.— LES 35 HEURES IMPREGNENT LA SOCIÉTÉ FRANÇAISE : LA FRANCE RYTHMEE PAR L
 
 <!-- p. 6 -->
 
-— 6 —
+- 6 —
 
 A.— LES 35 HEURES ONT-ELLES ACCENTUE LES TRAITS DE LA SOCIETE DE LOISIRS ?
 
@@ -335,7 +331,7 @@ II.— PREPARER L’AVENIR : REPENSER LE PARTAGE DES COMPETENCES ENTRE LA LOI ET
 
 <!-- p. 7 -->
 
-— 7 —
+- 7 —
 
 A.— REPENSER LE PARTAGE DES COMPETENCES ENTRE LA LOI ET LA NEGOCIATION
 
@@ -399,9 +395,7 @@ SUR LES FINANCES PUBLIQUES.
 
 <!-- p. 8 -->
 
-— 8 —
-
-bouclage des 35 heures doit être envisagée et non pas dans un cadre strictement comptable.
+- 8 — bouclage des 35 heures doit être envisagée et non pas dans un cadre strictement comptable.
 
 2) Il est clair que la déconnexion des allègements de la RTT va réduire en revanche l'effet emploi et augmenter le coût pour la collectivité de chaque emploi créé.
 
@@ -453,7 +447,7 @@ CONCLUSION : 70 % DES ENTREPRISES SOUHAITENT UNE REFORME PLUS IMPORTANTE DES
 
 <!-- p. 9 -->
 
-— 9 —
+- 9 —
 
 INTRODUCTION
 
@@ -950,7 +944,7 @@ Finalement, la loi Fillon n’aura pu entièrement revenir sur l’infinie compl
 
 <!-- p. 40 -->
 
-— 40 —
+- 40 —
 
 <!-- tableau id=p040-t124 pages=40 -->
 TABLEAU 1 : LE BENEFICE DES ALLEGEMENTS DANS LES DIFFERENTES LOIS RELATIVES A LA REDUCTION DU TEMPS DE TRAVAIL
@@ -976,7 +970,7 @@ TABLEAU 1 : LE BENEFICE DES ALLEGEMENTS DANS LES DIFFERENTES LOIS RELATIVES A LA
 
 <!-- p. 42 -->
 
-— 42 —
+- 42 —
 
 <!-- tableau id=p042-t133 pages=42 -->
 TABLEAU 2 : MODULATION, TEMPS DE TRAVAIL DES CADRES ET POLITIQUE SALARIALE DANS LES DIFFERENTES LOIS RELATIVES A LA REDUCTION DU TEMPS DE TRAVAIL
@@ -6085,7 +6079,7 @@ M. François Chérèque, secrétaire général de la CFDT a conclu sur ce sujet 
 
 - La majorité est tout d'abord fort mal placée pour se poser en donneur de leçons sur la question des salaires : une rapide comparaison entre les périodes 1993-1997 et 1997-2000 permet d'établir la vérité. Dans cette période, le pouvoir d'achat du salaire net par tête dans le secteur concurrentiel avait progressé d'à peine 1 %. A cette différence près qu'il avait enregistré une perte de 4,1 % entre 1993 et 1997 et une progression de 5,1 % au cours des 4 années suivantes (Cf. DARES) soit un taux de progression plus fort que le reste de l'Union européenne, Grande Bretagne exceptée.
 
-# – Il est par ailleurs faux de dire que la RTT s'est faite au détriment des salaires :
+- Il est par ailleurs faux de dire que la RTT s'est faite au détriment des salaires :
 
 ╪ Tout d'abord, parce que s'agissant du SMIC, la loi avait expressément prévu le maintien de la même rémunération en dépit de la réduction du temps de travail mais l'avait par ailleurs assortie d'un mécanisme d'indexation associée à la croissance.
 

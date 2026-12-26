@@ -4389,9 +4389,7 @@ Une dotation de 2,8 M€ en AE et CP a été consacrée au fonctionnement notamm
 
 - 5,1 M€ pour le renforcement du dispositif pour l’accueil des baccalauréats professionnels et technologiques du plan pour la réussite en Licence ;
 
-- 0,6 M€ destinés au financement de l’ouverture de nouveaux départements des instituts universitaires de technologie
-
-(IUT) ;
+- 0,6 M€ destinés au financement de l’ouverture de nouveaux départements des instituts universitaires de technologie (IUT) ;
 
 - 14,3 M€ destinés au remboursement des charges salariales sur les heures complémentaires, en application de la loi en faveur du travail, de l’emploi et du pouvoir d’achat (TEPA) ;
 
@@ -9854,9 +9852,7 @@ Les bourses sur critères sociaux se répartissent en 7 échelons auxquels corre
 
 Il ressort de cette ventilation que les échelons 5 et 6 concentrent à eux seuls plus de 36 % de la population boursière. Pour ce semestre, les taux annuels des différentes bourses et aides, qui avaient été revalorisés de 1,5 % à la rentrée universitaire 2009-2010 pour les échelons 1 à 5 et de 3 % pour l’échelon 6, sont les suivants :
 
-- échelon 0 (*) …………………………… 0 € - échelon 1 ……………………………….. 1 445 € - échelon 2……………………………….. 2 177 € - échelon 3……………………………….. 2 790 € - échelon 4……………………………….. 3 401 € - échelon 5……………………………….. 3 905 € - échelon 6……………………………….. 4 140 €
-
-(*) Exonération des droits d’inscription et de sécurité sociale Pour l’année universitaire 2010-2011, les mises en paiement pour le dernier trimestre 2010 s’appuient sur un effectif de boursiers de 592 317 se ventilant comme suit :
+- échelon 0 (*) …………………………… 0 € - échelon 1 ……………………………….. 1 445 € - échelon 2……………………………….. 2 177 € - échelon 3……………………………….. 2 790 € - échelon 4……………………………….. 3 401 € - échelon 5……………………………….. 3 905 € - échelon 6……………………………….. 4 140 € (*) Exonération des droits d’inscription et de sécurité sociale Pour l’année universitaire 2010-2011, les mises en paiement pour le dernier trimestre 2010 s’appuient sur un effectif de boursiers de 592 317 se ventilant comme suit :
 
 <!-- tableau id=p237-t747 pages=237 -->
 |  |  |
@@ -9873,9 +9869,7 @@ Il ressort de cette ventilation que les échelons 5 et 6 concentrent à eux seul
 
 - échelon 5 = 99 060 boursiers - échelon 6 = 110 052 boursiers Pour ce trimestre, les taux annuels des différentes bourses et aides sont les suivants :
 
-- échelon 0 (*) …………………………… 0 € - échelon 1 ………………………………. 1 525 € - échelon 2……………………………….. 2 298 € - échelon 3……………………………….. 2 945 € - échelon 4……………………………….. 3 590 € - échelon 5……………………………….. 4 122 € - échelon 6……………………………….. 4 370 €
-
-(*) Exonération des droits d’inscription et de sécurité sociale
+- échelon 0 (*) …………………………… 0 € - échelon 1 ………………………………. 1 525 € - échelon 2……………………………….. 2 298 € - échelon 3……………………………….. 2 945 € - échelon 4……………………………….. 3 590 € - échelon 5……………………………….. 4 122 € - échelon 6……………………………….. 4 370 € (*) Exonération des droits d’inscription et de sécurité sociale
 
 Ces taux annuels intègrent le demi 10ème mois de bourses payé en septembre 2010 (cf. arrêté relatif aux taux et plafonds de ressources concernant les bourses d’enseignement supérieur pour l’année universitaire 2010-2011 du 4 août 2010).
 
@@ -13716,9 +13710,7 @@ La masse salariale limitative est exécutée à hauteur de 2.022,679 M€ (+43,8
 
 La masse salariale indicative (« colonne 2 », hors plafond) est arrêtée à 232,684 M€ (contre 211,287 M€ en 2009). Elle connaît une augmentation plus marquée (+10,1% en 2010) que celle de la masse salariale des personnels permanents. S’agissant des dotations annuelles de fonctionnement et d’investissement (937,995 M€ contre 888,793 M€ en 2009), les dépenses mandatées se répartissent en :
 
-- 664,893 M€ sur l’agrégat 1 (consommation de 70,7% des crédits ouverts) : 45,399 M€ pour le groupe de discipline
-
-(GD1) « Biologie cellulaire et moléculaire » ; 37,777 M€ pour le GD 2 « Biologie intégrative et neurosciences » ; 20,689 M€ pour le GD 3 « Génétique » ; 5,371 M€ pour le GD 4 « Mathématiques » ; 33,234 M€ pour le GD 5 «STIC » ; 30,791 M€ pour le GD 6 « Physique » ; 50,014 M€ pour le GD 7 « Chimie » ; 28,910 M€ pour le GD 8 « Sciences pour l'ingénieur » ; 41,678 M€ pour le GD 9 « Physique nucléaire et des hautes énergies » ; 45,536 M€ pour le GD 10 « Sciences de la planète et de l'Univers » ; 84,501 M€ pour le GD 11 « Sciences de l'environnement » ; 27,532 M€ pour le GD 12 « Sciences de l'homme et de la société » ; 177,734 M€ pour le GD 13 « Interdisciplinaire » et 35,723 M€ « Opérations scientifiques réalisées hors du CNRS » ;
+- 664,893 M€ sur l’agrégat 1 (consommation de 70,7% des crédits ouverts) : 45,399 M€ pour le groupe de discipline (GD1) « Biologie cellulaire et moléculaire » ; 37,777 M€ pour le GD 2 « Biologie intégrative et neurosciences » ; 20,689 M€ pour le GD 3 « Génétique » ; 5,371 M€ pour le GD 4 « Mathématiques » ; 33,234 M€ pour le GD 5 «STIC » ; 30,791 M€ pour le GD 6 « Physique » ; 50,014 M€ pour le GD 7 « Chimie » ; 28,910 M€ pour le GD 8 « Sciences pour l'ingénieur » ; 41,678 M€ pour le GD 9 « Physique nucléaire et des hautes énergies » ; 45,536 M€ pour le GD 10 « Sciences de la planète et de l'Univers » ; 84,501 M€ pour le GD 11 « Sciences de l'environnement » ; 27,532 M€ pour le GD 12 « Sciences de l'homme et de la société » ; 177,734 M€ pour le GD 13 « Interdisciplinaire » et 35,723 M€ « Opérations scientifiques réalisées hors du CNRS » ;
 
 - 187,017 M€ sur l’agrégat 2 (92,9% des crédits ouverts), dont 107,285 M€ couvrant une partie du coût global pour les très grandes infrastructures de recherche (TGIR), le solde étant réparti en agrégat 1 entre Instituts nationaux), 18,568 M€ pour les actions d’IST, 18,787 M€ consacrés à la valorisation de la recherche, 11,779 M€ consacrés à la formation permanente, et 1,920 M€ pour les échanges internationaux ;
 
@@ -13863,9 +13855,7 @@ La diffusion des connaissances issues de la recherche en démographie constitue 
 
 11 numéros du bulletin Population et Sociétés, 1 fiche d’actualité, 2 ouvrages dans les Collections de l’INED ;
 
-- organisations de nombreux séminaires et colloques : 27 « Lundis de l’INED », 4 journées de valorisation de la recherche
-
-(« Politique migratoire », « TeO », « Portraits de familles », « Du genre et de l’Afrique »), 3 journées de rencontres de statistiques appliquées («  Outils de la statistique textuelle », « Etudes de trajectoires : méthodologies, outils, applications », « Analyse de tableaux de contingence et de tableaux disjonctifs complets »), 18 autres séminaires ou colloques sur les thématiques de la migration, éducation, santé mentale, mortalité, les réseaux, la sexualité des adolescents, les discriminations et les vulnérabilités sociales.
+- organisations de nombreux séminaires et colloques : 27 « Lundis de l’INED », 4 journées de valorisation de la recherche (« Politique migratoire », « TeO », « Portraits de familles », « Du genre et de l’Afrique »), 3 journées de rencontres de statistiques appliquées (« Outils de la statistique textuelle », « Etudes de trajectoires : méthodologies, outils, applications », « Analyse de tableaux de contingence et de tableaux disjonctifs complets »), 18 autres séminaires ou colloques sur les thématiques de la migration, éducation, santé mentale, mortalité, les réseaux, la sexualité des adolescents, les discriminations et les vulnérabilités sociales.
 
 L’activité internationale a été également importante en 2010 (développement des partenariats internationaux, coordination de 3 projets européens dans le cadre du PCRDT, mise à disposition de chercheurs dans les équipes de recherche à l’étranger, accueil de 60 chercheurs étrangers dont 40 ont bénéficié d’un soutien financier). Il est important de citer la part toujours croissante des publications en anglais et l’amélioration de la visibilité des publications de l’INED référencées dans le « Web of Science » (le nombre d’articles publiés par les chercheurs permanents de l’Institut a plus doublé entre 2004 et 2009). Par ailleurs, l’INED s’est impliqué à part entière dans le Campus Condorcet aux côtés de l’EHESS, de l’EPHE, de l’École nationale des chartes, des Universités de Paris I, Paris VIII et Paris XIII, le CNRS et la Fondation MSH. Les partenariats sont d’ores et déjà étroits entre l’INED et deux des membres fondateurs du Campus : l’université Paris I et l’École des hautes études en sciences sociales (EHESS). Ils ont vocation à se développer avec les autres partenaires (EHPE et université Paris XIII notamment) à travers le développement des grands axes de coopération scientifiques, notamment sur le vieillissement, le genre et les migrations.
 
@@ -13896,9 +13886,7 @@ Les ressources propres proviennent de sources de financement variées. Les recet
 
 Le volet « dépenses » se répartit par nature entre :
 
-- 13,531 M€ de masse salariale (71,7% des dépenses mandatées), dont 12,263 M€ de masse salariale limitative
-
-(181,6 ETP) et 1,268 M€ de masse salariale indicative (30,8 ETP) ;
+- 13,531 M€ de masse salariale (71,7% des dépenses mandatées), dont 12,263 M€ de masse salariale limitative (181,6 ETP) et 1,268 M€ de masse salariale indicative (30,8 ETP) ;
 
 - 5,333 M€ de charges de fonctionnement et d’investissement annuel (28,3% des dépenses, contre 27,1% en 2009).
 
@@ -16680,9 +16668,7 @@ Comme en 2009, l’année 2010 a été particulièrement marquée par des surmor
 
 - le caractère infectieux et transmissible du phénomène ;
 
-- la présence toxique de l’herpes virus OsHV-1 µvariant en synergie plus ou moins évidente avec des vibrios
-
-(V.splendidus) ;
+- la présence toxique de l’herpes virus OsHV-1 µvariant en synergie plus ou moins évidente avec des vibrios (V.splendidus) ;
 
 - la diffusion horizontale de cette épidémie par des courants touche également les huîtres sauvages.
 
@@ -16720,9 +16706,7 @@ Le compte de résultat 2010 de l’IFREMER arrête un montant de produits de 224
 
 Au titre des subventions pour charges de service public, et en regard des moyens alloués en 2009, les SCSP s’établissent à 158,177 M€. Il est constaté :
 
-- une progression de la subvention au titre du programme 187 (147,816 M€), placée sous l’égide du MESR
-
-(+1,235 M€, +0,8%) ;
+- une progression de la subvention au titre du programme 187 (147,816 M€), placée sous l’égide du MESR (+1,235 M€, +0,8%) ;
 
 - une relative stabilité des subventions allouées par le MAAPRAT sur les programmes 154 « Economie et développement durable de l’agriculture, de la pêche et des territoires », à hauteur de 4,321 M€ (+0,934 M€, +27,6 %) et 3,431 M€ au titre du programme 206 « Sécurité et qualité sanitaires de l’alimentation » (-0,707 M€, -17,1 %) ;
 
@@ -16945,9 +16929,7 @@ Les subventions pour charges de service public (SCSP) relevant des programmes 14
 
 - des produits valorisés de l’activité de recherche et des prestations de service (redevances pour brevets et licences, produits des analyses et expertises, des ventes de produits et colloques : 38,899 M€ (4,8%), contre 36,796 M€ en 2009 ;
 
-- des autres subventions et produits (produits de gestion courante, financiers et exceptionnels, divers : 10,402 M€
-
-(1,3%), contre 8,528 M€ en 2009. Le taux de réalisation des recettes propres s’établit à 88,5%. Elles s’élèvent globalement à 153,132 M€ (19,1% des recettes nettes de l’exercice). S’agissant des contrats de recherche, le montant des titres émis s’élève à 97,437 M€, soit 63,6% du total des ressources propres. Les recettes provenant des projets soutenus par l’ANR (23,229 M€) placent celle-ci au premier rang des financeurs. L’Union européenne (20,967 M€), en progression par rapport à 2009, se classe au second rang, très proche des collectivités territoriales (20,752 M€). Elles sont suivies par les autres partenaires publics français (19,464 M€). Ces quatre sources de financement représentent 86,6% des recettes liées aux contrats de recherche. Par nature, les dépenses de l’Institut se répartissent entre :
+- des autres subventions et produits (produits de gestion courante, financiers et exceptionnels, divers : 10,402 M€ (1,3%), contre 8,528 M€ en 2009. Le taux de réalisation des recettes propres s’établit à 88,5%. Elles s’élèvent globalement à 153,132 M€ (19,1% des recettes nettes de l’exercice). S’agissant des contrats de recherche, le montant des titres émis s’élève à 97,437 M€, soit 63,6% du total des ressources propres. Les recettes provenant des projets soutenus par l’ANR (23,229 M€) placent celle-ci au premier rang des financeurs. L’Union européenne (20,967 M€), en progression par rapport à 2009, se classe au second rang, très proche des collectivités territoriales (20,752 M€). Elles sont suivies par les autres partenaires publics français (19,464 M€). Ces quatre sources de financement représentent 86,6% des recettes liées aux contrats de recherche. Par nature, les dépenses de l’Institut se répartissent entre :
 
 - 577,663 M€ de masse salariale (soit 70,5% des dépenses), dont 542,213 M€ au titre des dépenses limitatives et
 
@@ -16957,9 +16939,7 @@ Les subventions pour charges de service public (SCSP) relevant des programmes 14
 
 - 34,960 M€ pour les opérations d’investissement programmé (4,3%). Par destination de dépenses, entre :
 
-- 626,448 M€ de dépenses pour les activités conduites par les unités de recherche et les unités expérimentales
-
-(76,4%) ;
+- 626,448 M€ de dépenses pour les activités conduites par les unités de recherche et les unités expérimentales (76,4%) ;
 
 - 39,880 M€ au titre des actions communes (4,9%) ;
 
@@ -18554,9 +18534,7 @@ Au compte de résultat, le total des produits (1.352,655 M€, soit +31,225 M€
 
 -4,873 M€ et -2,8%) et les ressources contractuelles et diverses (676,923 M€, soit +56,878 M€ et +9,2%) ;
 
-- les produits d’exploitation (1.267,599 M€, soit -46,900 M€), financiers (0,861 M€, soit -0,897 M€) et exceptionnels
-
-(84,195 M€, soit +81,720 M€).
+- les produits d’exploitation (1.267,599 M€, soit -46,900 M€), financiers (0,861 M€, soit -0,897 M€) et exceptionnels (84,195 M€, soit +81,720 M€).
 
 S’agissant des produits d’exploitation, réalisés à hauteur de 96,0%, l’écart défavorable s’explique principalement par :
 
@@ -18567,9 +18545,7 @@ S’agissant des produits d’exploitation, réalisés à hauteur de 96,0%, l’
 <!-- p. 474 -->
 <!-- entete-page: 474 Recherche spatiale Programme n° 193 OPÉRATEURS PLR 2010 -->
 
-- une hausse des produits liés aux subventions d’investissement et reprises des provisions pour risques et charges
-
-(165,604 M€, soit +17,500 M€), dont le principal (pour 17,200 M€) résulte d’une augmentation de la quote-part des subventions d’investissement virée au résultat, montant évoluant en fonction des mises en service intervenues durant l’exercice. La variation importante des produits exceptionnels (84,195 M€, soit +81,720 M€) s’explique par la quote-part de subvention d’investissement virée au résultat destinée à couvrir la dépréciation des titres d’Arianespace, des régularisations d’immobilisations et de cessions d’actifs réalisées en cours d’exercice et l’exonération de TVA de la « composante spatiale » pour les projets traités en production interne immobilisée  (PII) lors des années 2008 et 2009. Pour mémoire, la Direction de la législation fiscale a précisé au CNES, en 2010, les règles applicables en matière de TVA lors de la livraison à soi même (LASM) de ses propres satellites, qui permettent une exonération de taxe à payer (en particulier les LASM des satellites « Pléiades ») dès lors que le lieu de ces livraisons se situe en Guyane. Le CNES régularise donc, par inscription d’un produit exceptionnel en 2010 (+22,812 M€), la TVA appliquée à tort sur les LASM en 2008 (pour 11,203 M€) et 2009 (pour 11,609 M€). Le total des charges (1.338,881 M€, soit -5,948 M€ et -0,4%) se répartit entre :
+- une hausse des produits liés aux subventions d’investissement et reprises des provisions pour risques et charges (165,604 M€, soit +17,500 M€), dont le principal (pour 17,200 M€) résulte d’une augmentation de la quote-part des subventions d’investissement virée au résultat, montant évoluant en fonction des mises en service intervenues durant l’exercice. La variation importante des produits exceptionnels (84,195 M€, soit +81,720 M€) s’explique par la quote-part de subvention d’investissement virée au résultat destinée à couvrir la dépréciation des titres d’Arianespace, des régularisations d’immobilisations et de cessions d’actifs réalisées en cours d’exercice et l’exonération de TVA de la « composante spatiale » pour les projets traités en production interne immobilisée (PII) lors des années 2008 et 2009. Pour mémoire, la Direction de la législation fiscale a précisé au CNES, en 2010, les règles applicables en matière de TVA lors de la livraison à soi même (LASM) de ses propres satellites, qui permettent une exonération de taxe à payer (en particulier les LASM des satellites « Pléiades ») dès lors que le lieu de ces livraisons se situe en Guyane. Le CNES régularise donc, par inscription d’un produit exceptionnel en 2010 (+22,812 M€), la TVA appliquée à tort sur les LASM en 2008 (pour 11,203 M€) et 2009 (pour 11,609 M€). Le total des charges (1.338,881 M€, soit -5,948 M€ et -0,4%) se répartit entre :
 
 - les dépenses de personnel (223,048 M€, soit +5,753 M€ et +2,6%) et les autres dépenses directement liées aux missions et au fonctionnement du CNES (1.115,833 M€, soit -11,701 M€ et -1,0%) ;
 
@@ -20193,9 +20169,7 @@ En matière de sécurité routière, de ferroviaire et d’efficacité des struc
 
 - le projet PREDIT SARI (2005–2010) relatif à la surveillance automatisée des routes pour l’information des conducteurs et des gestionnaires. Un nouvel élan a par ailleurs été donné aux opérations de recherche lancées en 2009 dans le domaine ferroviaire. Le LCPC bénéficie également de cinq projets ANR, dont trois qu’il pilote. Au titre du fonds unique interministériel (FUI), dans le cadre des appels à projets R&D des pôles de compétitivité, le LCPC participe au projet retenu « MICAD’EAU » relatif aux micro-capteurs pour la télésurveillance en continu des eaux et porté par Advitam. En outre, dans le cadre du 7e programme cadre de recherche et développement (PCRD), une proposition soumise par le LCPC a été retenue début 2010. Dans le cadre des Investissements d’avenir, le LCPC est porteur d’un des projets Equipex sélectionnés, « Sense-city », relatif aux nano-capteurs pour la ville (conception, prototypage et validation à grande échelle). Outre les nombreuses instances nationales ou internationales auxquelles il participe traditionnellement, le LCPC est également impliqué dans :
 
-- le PRES Université Paris-Est (UPE) à Marne-la-Vallée et prochainement Université Nantes, Angers et Le Mans
-
-(UNALM) pour le centre nantais ;
+- le PRES Université Paris-Est (UPE) à Marne-la-Vallée et prochainement Université Nantes, Angers et Le Mans (UNALM) pour le centre nantais ;
 
 - les Pôles de compétitivité : « Advancity » sur la ville et la mobilité durables à Marne-la-Vallée, le Pôle Génie civil
 

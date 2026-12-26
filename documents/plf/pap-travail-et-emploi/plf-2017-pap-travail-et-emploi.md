@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -129,7 +133,7 @@ TRAVAIL ET EMPLOI
 
 La mission « Travail et emploi » traduit les liens étroits entre les questions d’emploi et de formation professionnelle et celles relevant de la réglementation et des conditions de travail des salariés. Elle est le reflet d’une articulation entre la mobilisation renforcée en faveur de l’emploi et de la promotion de la qualité au travail pour l’ensemble des salariés. La mission est composée de 4 programmes budgétaires :
 
-### — la déléguée générale à l’emploi et à la formation professionnelle est la responsable des programmes 102 –
+- la déléguée générale à l’emploi et à la formation professionnelle est la responsable des programmes 102 –
 
 ### Accès et retour à l’emploi et 103- Accompagnement des mutations économiques et développement de l’emploi ; — le directeur général du travail est responsable du programme 111 : amélioration de la qualité de l’emploi et des
 
@@ -141,19 +145,11 @@ Les politiques publiques financées par la mission sont mises en œuvre par le r
 
 La mission s’adresse en premier lieu aux demandeurs d’emploi :
 
-### — en favorisant l’accès à l’emploi des primo demandeurs d’emploi et le retour à l’emploi des personnes sans
+- en favorisant l’accès à l’emploi des primo demandeurs d’emploi et le retour à l’emploi des personnes sans emploi, notamment celles qui rencontrent des difficultés particulières (jeunes sans qualification, seniors, chômeurs de longue et très longue durée, travailleurs handicapés, bénéficiaires de minima sociaux), par des structures ou des dispositifs spécifiques (missions locales, entreprises adaptées, structures de l’insertion par l’activité économique) ; — en finançant l’indemnisation des demandeurs d’emploi au titre du régime de solidarité ; — en favorisant l’embauche de certaines catégories de demandeurs d’emploi via les contrats aidés ou les exonérations de charges. La mission s’adresse également aux jeunes et personnes désireuses de mettre en œuvre un projet de formation, notamment les apprentis :
 
-emploi, notamment celles qui rencontrent des difficultés particulières (jeunes sans qualification, seniors, chômeurs de longue et très longue durée, travailleurs handicapés, bénéficiaires de minima sociaux), par des structures ou des dispositifs spécifiques (missions locales, entreprises adaptées, structures de l’insertion par l’activité économique) ; — en finançant l’indemnisation des demandeurs d’emploi au titre du régime de solidarité ; — en favorisant l’embauche de certaines catégories de demandeurs d’emploi via les contrats aidés ou les
+- en développant la formation professionnelle et l’alternance afin de favoriser l’insertion des jeunes sur le marché de l’emploi et l’accès de la majorité d’entre eux à un premier niveau de qualification ; — en déployant l’information, l’orientation et la formation professionnelle tout au long de la vie, afin de faciliter les ajustements des parcours professionnels ; — en renforçant la coordination entre l’État, les collectivités locales et les partenaires sociaux. La mission s’adresse également aux entreprises et aux salariés :
 
-exonérations de charges. La mission s’adresse également aux jeunes et personnes désireuses de mettre en œuvre un projet de formation, notamment les apprentis :
-
-### — en développant la formation professionnelle et l’alternance afin de favoriser l’insertion des jeunes sur le marché de l’emploi et l’accès de la majorité d’entre eux à un premier niveau de qualification ; — en déployant l’information, l’orientation et la formation professionnelle tout au long de la vie, afin de faciliter les
-
-ajustements des parcours professionnels ; — en renforçant la coordination entre l’État, les collectivités locales et les partenaires sociaux. La mission s’adresse également aux entreprises et aux salariés :
-
-### — en favorisant la mise en place de bonnes conditions de travail et un dialogue social de qualité ; — en assurant la mise en place d’outils de reclassement permettant de répondre aux mutations ou crises
-
-économiques ; — en finançant des outils conjoncturels d’aide au maintien dans l’emploi comme l’activité partielle.
+- en favorisant la mise en place de bonnes conditions de travail et un dialogue social de qualité ; — en assurant la mise en place d’outils de reclassement permettant de répondre aux mutations ou crises économiques ; — en finançant des outils conjoncturels d’aide au maintien dans l’emploi comme l’activité partielle.
 
 ### II Le programme 111 – Amélioration de la qualité de l’emploi et des relations du travail
 
@@ -433,13 +429,13 @@ Le programme 111 bénéficie en plus d’un déversement spécifique au titre d�
 
 #### Déversements extérieurs sortants :
 
-— Mission « Immigration, asile et intégration » (programme 303 « Asile et intégration ») : ce déversement du programme 155 vers le programme 303 correspond à l’activité des agents des services de la main d’œuvre étrangère (SMOE) au sein des DIRECCTE qui instruisent et délivrent des autorisations de travail pour les ressortissants étrangers. Il correspond également à la partie de l’activité des agents de la direction générale du travail (DGT) et des services déconcentrés en charge de la lutte contre le travail illégal qui est consacrée aux employés étrangers sans titre de travail.
+- Mission « Immigration, asile et intégration » (programme 303 « Asile et intégration ») : ce déversement du programme 155 vers le programme 303 correspond à l’activité des agents des services de la main d’œuvre étrangère (SMOE) au sein des DIRECCTE qui instruisent et délivrent des autorisations de travail pour les ressortissants étrangers. Il correspond également à la partie de l’activité des agents de la direction générale du travail (DGT) et des services déconcentrés en charge de la lutte contre le travail illégal qui est consacrée aux employés étrangers sans titre de travail.
 
 - Pour les services de la main d’œuvre étrangère (SMOE), le montant déversé est composé d’une partie en crédits de titre 2 issus de l’action 14 « Personnels mettant en œuvre les politiques d’accès et retour à l’emploi » du programme 155. Cette partie est calculée à partir des résultats d’une enquête « affectation opérationnelle » (EAO) dans les DIRECCTE qui permet de déterminer le nombre des agents qui travaillent dans les SMOE (enquête réalisée en 2016 sur la base des ETP présents au 31/12/2015). La masse salariale correspondante est ensuite calculée à partir du coût moyen des personnels de catégories B et C qui correspondent aux catégories de personnels majoritairement présentes dans ces services. Le déversement comprend, en outre, une partie de crédits hors titre 2 (issus de l’action 8 « Fonctionnement des services » du programme 155) calculée au prorata du nombre des agents qui travaillent dans les SMOE concernés.
 
 - Pour le déversement en rapport avec la lutte contre le travail illégal concernant des ressortissants étrangers, le montant se compose d’une partie en crédits de titre 2 issus de l’action 16 « Personnels mettant en œuvre les politiques d’amélioration de la qualité de l’emploi et des relations du travail » du programme 155. Pour ce déversement, la masse salariale a été estimée à un sixième de celle de l’ensemble des agents qui se consacrent à la lutte contre le travail illégal. Ce ratio s’appuie sur le fait que la lutte contre le travail illégal en rapport avec des ressortissants étrangers ne représente qu’une catégorie d’infraction dans le code du travail parmi les six catégories relatives à la lutte contre le travail illégal (art. L8211-1 du code du travail). Le déversement comprend, en outre, une partie de crédits hors titre 2 (issue de l’action 8 « Fonctionnement des services » du programme 155) calculée au prorata du nombre des agents concernés.
 
-— Mission « Économie » (programmes 134 « Développement des entreprises et du tourisme » et 305 « Stratégie économique et fiscale ») : les crédits déversés proviennent de l’action 08 (« Fonctionnement des services ») du programme 155 et correspondent aux crédits de fonctionnement courant des DIECCTE en Outre-Mer é tant donné que les crédits de fonctionnement courant des DIRECCTE sont transférés vers le programme 333 « Moyens mutualisés des administrations déconcentrées » au PLF 2017. Le montant a été déterminé à partir des résultats d’une enquête « affectation opérationnelle » (EAO) (enquête réalisée en 2016 sur la base des ETP présents au 31/12/2015) qui permettent de connaître la part des effectifs financée par les programmes 134 et 305 et celle financée par le programme 155 dans les DIECCTE.
+- Mission « Économie » (programmes 134 « Développement des entreprises et du tourisme » et 305 « Stratégie économique et fiscale ») : les crédits déversés proviennent de l’action 08 (« Fonctionnement des services ») du programme 155 et correspondent aux crédits de fonctionnement courant des DIECCTE en Outre-Mer é tant donné que les crédits de fonctionnement courant des DIRECCTE sont transférés vers le programme 333 « Moyens mutualisés des administrations déconcentrées » au PLF 2017. Le montant a été déterminé à partir des résultats d’une enquête « affectation opérationnelle » (EAO) (enquête réalisée en 2016 sur la base des ETP présents au 31/12/2015) qui permettent de connaître la part des effectifs financée par les programmes 134 et 305 et celle financée par le programme 155 dans les DIECCTE.
 
 <!-- p. 21 -->
 <!-- entete-page: PROGRAMME 102 -->
@@ -830,7 +826,7 @@ Précisions méthodologiques
 
 Source des données : ASP/DARES (enquête effectuée par voie postale auprès de tous les salariés sortant de contrats aidés au cours de l’année, 6 mois après leur sortie). Pour tenir compte du taux élevé de non-réponse à l’enquête de l’ASP, la DARES procède à un traitement statistique de la non-réponse. Mode de calcul : — Sous-indicateurs CUI autres que « travailleurs handicapés » : Le sous-indicateur CUI marchand comprend les sorties de CUI-CIE. Le sous-indicateur CUI non marchand comprend les sorties de CUI-CAE (hors contrats en ACI). Numérateur : Emploi durable : nombre de personnes en CDI, CDD de plus de 6 mois, en poste dans la fonction publique ou ayant la qualité de travailleur indépendant, 6 mois après la sortie du contrat aidé. Emploi : nombre de personnes en emploi durable, en contrats aidés, en intérim / vacation, en CDD de moins de 6 mois, 6 mois après la sortie du contrat aidé. Dénominateur : Nombre total de sortants de contrats aidés au cours de l’année. Les données de base de l’indicateur sont issues de l’enquête auprès des sortants de contrats aidés réalisée par l’Agence de services et de paiement (ASP) et exploitée par la DARES.
 
-— Sous indicateur « travailleurs handicapés » : Les précisions méthodologiques sont similaires. Pour les travailleurs handicapés, le Cerfa permet d’identifier les personnes qui déclarent être bénéficiaires d’une allocation pour adulte handicapé (AAH) ou qui déclarent être bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH).
+- Sous indicateur « travailleurs handicapés » : Les précisions méthodologiques sont similaires. Pour les travailleurs handicapés, le Cerfa permet d’identifier les personnes qui déclarent être bénéficiaires d’une allocation pour adulte handicapé (AAH) ou qui déclarent être bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH).
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1134,13 +1130,18 @@ Cette action vise, d’une part, à mobiliser les moyens d’action du service p
 
 La convention pluriannuelle 2015-2018 entre l’État, l’Unédic et Pôle emploi fixe à l’opérateur quatre priorités, déclinées dans le plan stratégique de l’opérateur « Pôle emploi 2020 » :
 
-·  Accélérer l’accès et le retour à l’emploi des demandeurs d’emploi ; ·  Améliorer le fonctionnement du marché du travail et faciliter l’accès et le retour à l’emploi en répondant pleinement aux besoins de toutes les entreprises ; ·  Renforcer l’ancrage territorial de Pôle emploi et développer les partenariats dans une logique de complémentarité des offres de service ; ·  Orienter la gouvernance de Pôle emploi vers le pilotage, la performance et l’évaluation.
+- Accélérer l’accès et le retour à l’emploi des demandeurs d’emploi ;
+- Améliorer le fonctionnement du marché du travail et faciliter l’accès et le retour à l’emploi en répondant pleinement aux besoins de toutes les entreprises ;
+- Renforcer l’ancrage territorial de Pôle emploi et développer les partenariats dans une logique de complémentarité des offres de service ;
+- Orienter la gouvernance de Pôle emploi vers le pilotage, la performance et l’évaluation.
 
 Elle vise à une amélioration des performances et des résultats de Pôle Emploi dans ses missions d’accompagnement des demandeurs d’emploi et des employeurs et d’intermédiation du marché du travail par :
 
-·  Le rapprochement des entreprises, avec le déploiement de 4 000 conseillers exclusivement dédiés à la relation avec les entreprises, notamment les PME ; ·  Le renforcement de l’accompagnement des demandeurs d’emploi : avec le doublement d’ici à 2017 du nombre de demandeurs d’emploi bénéficiant d’un accompagnement intensif, et le redéploiement de 2000 ETP d’ici à 2018 pour augmenter le temps de travail effectivement consacré au placement des demandeurs d’emploi et des entreprises ; ·  Le déploiement du « Nouveau parcours du demandeur d’emploi » depuis avril 2016 permettant de généraliser la dématérialisation de la demande d’inscription et d’allocation et, ainsi, de renforcer la qualité de l’entretien de diagnostic et permettre un démarrage plus rapide de l’accompagnement ;
+- Le rapprochement des entreprises, avec le déploiement de 4 000 conseillers exclusivement dédiés à la relation avec les entreprises, notamment les PME ;
+- Le renforcement de l’accompagnement des demandeurs d’emploi : avec le doublement d’ici à 2017 du nombre de demandeurs d’emploi bénéficiant d’un accompagnement intensif, et le redéploiement de 2000 ETP d’ici à 2018 pour augmenter le temps de travail effectivement consacré au placement des demandeurs d’emploi et des entreprises ;
+- Le déploiement du « Nouveau parcours du demandeur d’emploi » depuis avril 2016 permettant de généraliser la dématérialisation de la demande d’inscription et d’allocation et, ainsi, de renforcer la qualité de l’entretien de diagnostic et permettre un démarrage plus rapide de l’accompagnement ;
 
-·  Le renforcement des services d’accompagnement digitaux proposés aux demandeurs d’emploi et aux entreprises, tout particulièrement dans le cadre de l’emploi store qui dispose notamment d’une rubrique dédiée aux créateurs ou repreneurs d’entreprise.
+- Le renforcement des services d’accompagnement digitaux proposés aux demandeurs d’emploi et aux entreprises, tout particulièrement dans le cadre de l’emploi store qui dispose notamment d’une rubrique dédiée aux créateurs ou repreneurs d’entreprise.
 
 Cette action assure également le financement de toutes les allocations de solidarité, qu’elles transitent par le fonds de solidarité comme l’allocation de solidarité spécifique, ou qu’elles fassent l’objet d’une relation directe entre la DGEFP et Pôle emploi, lequel assure un versement au bénéficiaire final pour le compte de l’État.
 
@@ -1206,13 +1207,9 @@ DÉPENSES D’INTERVENTION
 
 Un montant de 1 502,205 4 M€ en autorisations d’engagement et en crédits de paiement est prévu au titre des crédits d’intervention de cette action. Ils couvrent la participation de l’État :
 
-● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » : —  au financement du régime de solidarité d’indemnisation du chômage (1 336 333 M€ en autorisations
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » : — au financement du régime de solidarité d’indemnisation du chômage (1 336 333 M€ en autorisations d’engagement et en crédits de paiement) ; — au financement de la rémunération de fin de formation (41 M€ en autorisations d’engagement et en crédits de paiement) ; — au financement de l’allocation équivalent retraite (19 M€ en autorisations d’engagement et en crédits de paiement) ; — au financement de la prime temporaire de solidarité (46,2 M€ en autorisations d’engagement et en crédits de paiement) ; — au financement des allocations temporaires d’attente (45,2 M€ en autorisations d’engagement et en crédits de paiement) ; — à l’indemnisation de certaines catégories de publics : allocation complémentaire et intermittents (8 M€ en autorisations d’engagement et en crédits de paiement).
 
-d’engagement et en crédits de paiement) ; —  au financement de la rémunération de fin de formation (41 M€ en autorisations d’engagement et en crédits de paiement) ; —  au financement de l’allocation équivalent retraite (19 M€ en autorisations d’engagement et en crédits de paiement) ; —  au financement de la prime temporaire de solidarité (46,2 M€ en autorisations d’engagement et en crédits de paiement) ; —  au financement des allocations temporaires d’attente (45,2 M€ en autorisations d’engagement et en crédits de paiement) ; —  à l’indemnisation de certaines catégories de publics : allocation complémentaire et intermittents (8 M€ en
-
-autorisations d’engagement et en crédits de paiement).
-
-● au niveau de la sous-action 2 « coordination du service public de l’emploi » : —  au financement des maisons de l’emploi (10 21 M€ en autorisations d’engagement et en crédits de paiement).
+- au niveau de la sous-action 2 « coordination du service public de l’emploi » : — au financement des maisons de l’emploi (10 21 M€ en autorisations d’engagement et en crédits de paiement).
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 45 -->
@@ -1225,7 +1222,7 @@ Le fonds de solidarité rassemble les moyens de financement des allocations de s
 
 dont l’estimation s’élève à 1 473M€. Dans le contexte de la mise en œuvre de la prime d’activité, le PLF pour 2017 prévoit la rebudgétisation intégrale sur le budget de l’État des dépenses afférentes et la suppression du Fonds National des Solidarités Actives. En conséquence, le produit de la contribution exceptionnelle de solidarité est désormais intégralement affecté au Fonds de Solidarité (depuis 2015, une fraction de 15,2 % du produit était affectée au Fonds National des Solidarités Actives).
 
-—  d’une subvention d’équilibre de l’État d’un montant de 1 333 M€, dont l’évolution par rapport à la LFI 2016
+- d’une subvention d’équilibre de l’État d’un montant de 1 333 M€, dont l’évolution par rapport à la LFI 2016
 
 ### s’explique principalement par l’évolution du périmètre des recettes du Fonds de Solidarité (affectation supplémentaire de 15,2 % du produit de la contribution exceptionnelle de solidarité réduisant à due proportion le besoin de subvention d’équilibre de l’État).
 
@@ -1248,7 +1245,7 @@ Les prévisions de dépenses du fonds de solidarité retenues pour la constructi
 <!-- p. 46 -->
 <!-- entete-page: 46 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ● (A) Allocation de solidarité spécifique (ASS)
+### (A) Allocation de solidarité spécifique (ASS)
 
 <!-- tableau id=p046-t151 pages=46 -->
 ASS
@@ -1266,7 +1263,7 @@ Suite aux préconisations du rapport de Christophe Sirugue (« Repenser les mini
 
 Cette règle de non-cumul ne sera appliquée que pour les futurs ayant droits au 1 er janvier 2017 ; afin de ne pas remettre en cause les situations actuelles, les allocataires qui, au 31 décembre 2016, sont en situation de cumul continueront à bénéficier des allocations dans les conditions antérieures, tant qu’ils en remplissent les conditions légales. Son impact estimé est une baisse de 35 000du nombre de bénéficiaires de l’ASS au terme de la réforme.
 
-### ● (B) Allocation équivalent retraite (AER)
+### (B) Allocation équivalent retraite (AER)
 
 <!-- tableau id=p046-t493 pages=46 -->
 AER
@@ -1280,7 +1277,7 @@ Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre 
 
 La loi de finances initiale pour 2002 a institué, sous conditions de ressources, l’allocation équivalent retraite (AER) qui garantit un niveau minimum de ressources aux demandeurs d’emploi qui ne peuvent percevoir leur pension de retraite, faute d’avoir 60 ans, alors qu’ils ont validé 160 trimestres au titre de l’assurance vieillesse. Ce dispositif n’est financé par le Fonds de solidarité que pour les cohortes antérieures au 31 décembre 2008.
 
-### ● (C) Allocation de solidarité spécifique formation (ASS-F)
+### (C) Allocation de solidarité spécifique formation (ASS-F)
 
 <!-- tableau id=p046-t744 pages=46 -->
 ASS – F
@@ -1297,9 +1294,9 @@ Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre 
 
 L’Allocation de Solidarité Spécifique-Formation (ASS-F) est versée au bénéficiaire de :
 
-·  l’ASS qui suit une formation inscrite dans son Projet Personnalisé d’Accès à l’Emploi (PPAE) et ne peut bénéficier d’aucune autre rémunération de formation. ·  l’Allocation d’Aide au Retour à l’Emploi Formation (AREF) qui se voit refuser ou a épuisé ses droits à la rémunération de fin de formation et qui remplit les conditions d’attribution de l’ASS.
+- l’ASS qui suit une formation inscrite dans son Projet Personnalisé d’Accès à l’Emploi (PPAE) et ne peut bénéficier d’aucune autre rémunération de formation. · l’Allocation d’Aide au Retour à l’Emploi Formation (AREF) qui se voit refuser ou a épuisé ses droits à la rémunération de fin de formation et qui remplit les conditions d’attribution de l’ASS.
 
-### ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
+- (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 <!-- tableau id=p047-t337 pages=47 -->
 ASS-ACCRE
@@ -1315,7 +1312,7 @@ L’ASS-ACCRE permet aux bénéficiaires de l’ASS créateurs ou repreneurs d�
 
 6 353 personnes pourraient bénéficier de cette mesure en 2017, pour un coût de 37,8 M€.
 
-### ● (E) Intéressement ASS
+### (E) Intéressement ASS
 
 <!-- tableau id=p047-t612 pages=47 -->
 Intéressement ASS
@@ -1334,7 +1331,7 @@ Suite aux préconisations du rapport de Christophe Sirugue, de nouvelles modalit
 
 L’impact de cette réforme, sur la base d’ une hypothèse mise en œuvre au 1er juillet 2017[1], est estimé à -9,1 M€ en 2017 1] La date d’entrée en vigueur sera fixée par décret, au plus tard le 1er septembre 2017, en fonction de la mise en place effective des échanges de données entre CAF et Pôle emploi qui permettront l’accès automatique à la prime d’activité. Près de 32 000 personnes pourraient ainsi en bénéficier en 2017, pour un coût d’environ 56,8M€.
 
-### ● (F) Allocation fonds intermittents
+### (F) Allocation fonds intermittents
 
 Allocations fonds intermittents
 
@@ -1368,7 +1365,7 @@ Le dispositif d’indemnisation des intermittents du spectacle comprend en 2017 
 
 durée de 2, 3 ou 6 mois et un montant journalier de 30 € par jour.
 
-### ● (G) Participation à l’indemnisation chômage de certaines catégories de publics – intermittents
+- (G) Participation à l’indemnisation chômage de certaines catégories de publics – intermittents
 
 Le Gouvernement a décidé de transposer dans la convention d’assurance chômage l’accord unanime du 28 avril 2016 conclu par les partenaires sociaux du secteur du spectacle relatif à l’indemnisation du chômage dans les branches du spectacle.
 
@@ -1379,9 +1376,9 @@ Ainsi, le décret n°2016-961 du 13 juillet 2016 relatif au régime d’assuranc
 
 Afin de mettre en œuvre pleinement l’accord du 28 avril 2016, le Premier ministre a également annoncé la prise en charge, au titre du fonds de professionnalisation et de solidarité, de deux mesures prévues dans l’accord :
 
-·  Le différentiel entre l’allocation journalière minimale servie en application des règles définies dans l’accord du 28 avril relatif à l’assurance-chômage des artistes et des techniciens du spectacle, et l’allocation journalière minimale servie en application de la convention actuelle (prévue au 1° du A de l’article 3 de l’accord du 28 avril précisé par l’avenant du 23 mai) soit l’application d’une allocation plancher d’un montant de 38 euros pour l’annexe 8 et 44 euros pour l’annexe 10.
+- Le différentiel entre l’allocation journalière minimale servie en application des règles définies dans l’accord du 28 avril relatif à l’assurance-chômage des artistes et des techniciens du spectacle, et l’allocation journalière minimale servie en application de la convention actuelle (prévue au 1° du A de l’article 3 de l’accord du 28 avril précisé par l’avenant du 23 mai) soit l’application d’une allocation plancher d’un montant de 38 euros pour l’annexe 8 et 44 euros pour l’annexe 10.
 
-·  L’assimilation à du temps de travail des périodes d’arrêt maladie suite à une affection de longue durée (prévue au 3° du A de l’article 2 de l’accord du 28 avril).
+- L’assimilation à du temps de travail des périodes d’arrêt maladie suite à une affection de longue durée (prévue au 3° du A de l’article 2 de l’accord du 28 avril).
 
 La prise en charge de ces deux mesures conduisent à une dépense de 8 M€ en AE et en CP pour 2017. Elles sont portées par le Fonds de solidarité.
 
@@ -1393,7 +1390,7 @@ Dans l’attente des résultats des travaux dévaluation du dispositif et de ses
 
 ### 3- Allocation équivalent retraite (AER) 2009 et 2010 – Allocation transitoire de solidarité (ATS)- Prime transitoire de solidarité (PTS)
 
-### ●L’allocation équivalent retraite (AER)
+### L’allocation équivalent retraite (AER)
 
 L’AER a été rétablie (les restes à payer des cohortes antérieures à cette réactivation sont financés par le Fonds de solidarité – cf. supra) à titre exceptionnel en 2009, puis en 2010, afin de tenir compte des difficultés économiques subies par de nombreux demandeurs d’emploi ayant validé tous leurs trimestres au titre de l’assurance vieillesse mais ne pouvant percevoir leur pension de retraite, faute d’avoir 60 ans.
 
@@ -1424,7 +1421,7 @@ AER (stock 2010)
 
 Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture entre dispositifs. Les bénéficiaires de l’AER 2010 en 2017 passeront 372 jours en moyenne dans le dispositif, soit 948 allocataires mandatés. Cette dépense constitue un transfert aux ménages.
 
-### ●Allocation transitoire de solidarité et Prime transitoire de solidarité (PTS)
+### Allocation transitoire de solidarité et Prime transitoire de solidarité (PTS)
 
 Le dispositif d’AER n’enregistre plus d’entrées depuis le 1er janvier 2011. Toutefois, la loi du 9 novembre 2010 portant réforme des retraites prévoit (article 106) que les demandeurs d’emploi qui bénéficient au 31 décembre 2010 de l’AER continuent d’en bénéficier jusqu’au nouvel âge de la retraite. A ce titre, le décret du 2 novembre 2011 a instauré l’allocation transitoire de solidarité (ATS), à titre dérogatoire et ciblé, en faveur des demandeurs d’emplois nés en 1951, 1952 et 1953. La mise en place de ce dispositif (« ATS 2011 ») visait en effet à prendre en compte la situation des seules générations qui pouvaient espérer liquider leur retraite à taux plein à l’âge de 60 ans à l’expiration de leurs droits à l’ARE avant la réforme des retraites.
 
@@ -1496,7 +1493,8 @@ L’allocation complémentaire est versée à des demandeurs d’emploi âgés d
 
 Un montant de 0,1 M€ en AE et en CP est prévu en PLF 2017 pour le financement :
 
-— d’une part, de l’allocation à hauteur de 95 000 € en autorisations d’engagement et en crédits de paiement ; — d’autre part, des frais de gestion estimés à 5 000 € en autorisations d’engagement et en crédits de paiement (soit 5 % des dépenses d’intervention) retracés dans la partie « dépenses de fonctionnement ».
+- d’une part, de l’allocation à hauteur de 95 000 € en autorisations d’engagement et en crédits de paiement ;
+- d’autre part, des frais de gestion estimés à 5 000 € en autorisations d’engagement et en crédits de paiement (soit 5 % des dépenses d’intervention) retracés dans la partie « dépenses de fonctionnement ».
 
 Cette dépense constitue un transfert aux ménages.
 
@@ -1616,13 +1614,9 @@ Aucun crédit n’est inscrit en PLF au titre des dépenses de fonctionnement co
 
 Le montant des crédits prévus s’élève à 107,84 M€ en autorisations d’engagement et en crédits de paiement. Il recouvre :
 
-—  d’une part, la subvention pour charges de service public de 53,26 M€ en autorisations d’engagement et en crédits
+- d’une part, la subvention pour charges de service public de 53,26 M€ en autorisations d’engagement et en crédits de paiement versée à l’Agence de services et de paiement (ASP) au titre des dispositifs qu’elle gère pour le compte de l’État ;
 
-de paiement versée à l’Agence de services et de paiement (ASP) au titre des dispositifs qu’elle gère pour le compte de l’État ;
-
-—  d’autre part, la subvention pour charges de service public de 54,58 M€ en autorisations d’engagement et en
-
-crédits de paiement versée à l’établissement public d’insertion de la Défense (EPIDe).
+- d’autre part, la subvention pour charges de service public de 54,58 M€ en autorisations d’engagement et en crédits de paiement versée à l’établissement public d’insertion de la Défense (EPIDe).
 
 Des éléments de justification complémentaires figurent dans la partie « opérateurs » de la justification au premier euro.
 
@@ -1645,15 +1639,16 @@ DÉPENSES D’INTERVENTION
 
 Un montant de 3 923,14 M€ en autorisations d’engagement et 4 475,39 M€ en crédits de paiement est prévu au titre des crédits d’intervention de cette action. Ils couvrent la participation de l’État au titre des dispositifs suivants :
 
-### ● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 1 785,61 M€ en autorisations d’engagement et 2 416,30 M€ en crédits de paiement :
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 1 785,61 M€ en autorisations d’engagement et 2 416,30 M€ en crédits de paiement :
 
-— les contrats uniques d’insertion (1 175,47 M€ en autorisations d’engagement et 1 472,74 M€ en crédits de paiement) ; — les emplois d’avenir (610,14 M€ en autorisations d’engagement et 943,56 M€ en crédits de paiement dont
+- les contrats uniques d’insertion (1 175,47 M€ en autorisations d’engagement et 1 472,74 M€ en crédits de paiement) ;
+- les emplois d’avenir (610,14 M€ en autorisations d’engagement et 943,56 M€ en crédits de paiement dont
 
 10M€ dédiés à l’accompagnement).
 
-### ● au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » d’un montant de 2 137,53 M€ en autorisations d’engagement et de 2 059,09 M€ en crédits de paiement :
+- au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » d’un montant de 2 137,53 M€ en autorisations d’engagement et de 2 059,09 M€ en crédits de paiement :
 
-— l’accompagnement renforcé des jeunes vers l’emploi (757,94 M€ en autorisations d’engagement et
+- l’accompagnement renforcé des jeunes vers l’emploi (757,94 M€ en autorisations d’engagement et
 
 679,50 M€ en crédits de paiement); — mesures en faveur de l’emploi des personnes handicapées (366,20 M€ en autorisations d’engagement et en crédits de paiement) ; — mesures en faveur de l’insertion par l’activité économique (986,89 M€ en autorisations d’engagement et en crédits de paiement) ; — le soutien de l’État au secteur de l’aide sociale (11,58 M€ en autorisations d’engagement et en crédits de paiement). — l’expérimentation territoriale visant à résorber le chômage de longue durée (14,93 M€ en autorisations
 
@@ -1665,11 +1660,9 @@ Les crédits d’intervention de cette sous-action couvrent le financement des m
 
 1 785,61 M€ en autorisation d’engagement et 2 416,30 M€ en crédits de paiement sont prévus en PLF 2017 afin de couvrir les dépenses liées aux dispositifs suivants :
 
-— les contrats uniques d’insertion (1 175,47 M€ en autorisations d’engagement et 1 472,74 M€ en crédits de
+- les contrats uniques d’insertion (1 175,47 M€ en autorisations d’engagement et 1 472,74 M€ en crédits de paiement) ;
 
-paiement) ;
-
-— les emplois d’avenir (610,14 M€ en autorisations d’engagement et 943,56 M€ en crédits de paiement dont
+- les emplois d’avenir (610,14 M€ en autorisations d’engagement et 943,56 M€ en crédits de paiement dont
 
 10M€ dédiés à l’accompagnement).
 
@@ -1679,7 +1672,8 @@ L’association de gestion du fonds pour l’insertion professionnelle des perso
 
 La loi n° 2008-1249 du 1er décembre 2008 généralisant le RSA et réformant les politiques d’insertion, a décliné le contrat unique d’insertion en deux versions :
 
-— le contrat d’accompagnement dans l’emploi (CUI-CAE) dans le secteur non marchand ; — le contrat initiative emploi (CUI-CIE) dans le secteur marchand.
+- le contrat d’accompagnement dans l’emploi (CUI-CAE) dans le secteur non marchand ;
+- le contrat initiative emploi (CUI-CIE) dans le secteur marchand.
 
 L’aide versée à l’employeur correspond à une fraction de la rémunération brute des bénéficiaires de ces contrats. Ce taux de prise en charge ne peut excéder 95 % du SMIC horaire pour les contrats uniques du secteur non marchand et 47 % du SMIC horaire pour ceux du secteur marchand. Pour les bénéficiaires du RSA, l’aide versée à l’employeur fait l’objet d’un cofinancement par les conseils généraux, à hauteur d’une contribution forfaitaire équivalent à 88 % du montant du RSA pour une personne isolée sans activité.
 
@@ -1688,7 +1682,7 @@ L’aide versée à l’employeur correspond à une fraction de la rémunératio
 
 Au niveau régional, le préfet et les services de l’emploi disposent d’une enveloppe physico-financière qui leur est notifiée en début d’année ou à chaque semestre.
 
-### ● Le contrat unique d’insertion du secteur non marchand : le contrat d’accompagnement dans l’emploi (CUI-CAE)
+- Le contrat unique d’insertion du secteur non marchand : le contrat d’accompagnement dans l’emploi (CUI-CAE)
 
 Les crédits prévus pour le financement des CUI-CAE en 2017 s’élèvent à 1 064,06 M€ en autorisations d’engagement et 1 387,85 M€ en crédits de paiement, permettant de financer le coût des entrées de 2015 et 2016 ainsi que le coût des nouveaux flux d’entrées prévus pour 2017.
 
@@ -1742,7 +1736,7 @@ CUI – CAE : coût en 2017 des entrées 2017 – AE ≠CP
 
 En nomenclature, cette dépense constitue un transfert aux collectivités territoriales et aux autres collectivités.
 
-### ● Le contrat unique d’insertion du secteur marchand : le contrat initiative emploi (CUI-CIE)
+- Le contrat unique d’insertion du secteur marchand : le contrat initiative emploi (CUI-CIE)
 
 Les crédits prévus en PLF 2017 s’élèvent à 169,41 M€ en autorisations d’engagement et 142,89 M€ en crédits de paiement, permettant de financer le coût des entrées de 2015 et de 2016 ainsi que le coût des nouveaux flux d’entrées en 2017.
 
@@ -1793,7 +1787,9 @@ Le coût en 2017 des entrées 2014est de 109,36 M€ en CP. Il repose sur la con
 
 ### Le coût en 2017 des entrées 2015 repose sur :
 
-— sur une durée moyenne des emplois d’avenir de 19,2 mois ; — sur une durée moyenne hebdomadaire de 33,7 heures ; — sur un taux de prise en charge moyen de 65,6 % du SMIC horaire brut.
+- sur une durée moyenne des emplois d’avenir de 19,2 mois ;
+- sur une durée moyenne hebdomadaire de 33,7 heures ;
+- sur un taux de prise en charge moyen de 65,6 % du SMIC horaire brut.
 
 <!-- tableau id=p060-t576 pages=60 -->
 EAv : coût en 2017 des entrées du 1er semestre 2015 – CP uniquement
@@ -1855,7 +1851,7 @@ En nomenclature, cette dépense constitue un transfert aux entreprises, aux coll
 
 Les crédits d’intervention de cette sous-action couvrent le financement par la mission « Travail et emploi » des dispositifs d’accompagnement vers et dans l’emploi des publics les plus en difficulté. Ces crédits correspondent à 2 137,53 M€ en autorisations d’engagement et de 2 059,09 M€ en crédits de paiement. Ils se répartissent en moyens consacrés au financement de :
 
-— l’accompagnement renforcé des jeunes vers l’emploi (757,94 M€ en autorisations d’engagement et
+- l’accompagnement renforcé des jeunes vers l’emploi (757,94 M€ en autorisations d’engagement et
 
 679,50 M€ en crédits de paiement); — des mesures en faveur de l’emploi des personnes handicapées (366,20 M€ en autorisations d’engagement et en crédits de paiement) ; — mesures en faveur de l’insertion par l’activité économique (966,09 M€ en autorisations d’engagement et en crédits de paiement) ; — du soutien de l’État au secteur de l’aide sociale (11,58 M€ en autorisations d’engagement et en crédits de
 
@@ -1871,7 +1867,7 @@ d’engagement et 943,56 M€ en crédits de paiement, présentés au niveau de 
 
 ### 1 – L’accompagnement renforcé des jeunes vers l’emploi
 
-### ● Missions locales et permanences d’accueil, d’information et d’orientation (PAIO)
+- Missions locales et permanences d’accueil, d’information et d’orientation (PAIO)
 
 Le réseau des missions locales et des permanences d’accueil, d’information et d’orientation est chargé d’informer, d’orienter et de mettre en œuvre des parcours personnalisés d’insertion au profit des jeunes confrontés à des difficultés d’ordre social ou professionnel, notamment au travers du nouveau parcours contractualisé vers l’autonomie et l’emploi.
 
@@ -1882,13 +1878,13 @@ Les crédits de l’État pour le financement des actions d’accompagnement des
 <!-- p. 63 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 63 -->
 
-● Parcours contractualisé vers l’emploi et l’autonomie (PACE) Le parcours contractualisé vers l’autonomie et l’emploi a été créé par la loi n° 2016-1088 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels (modifications des articles L. 5131.3 à L.5131-8 du code du travail).
+- Parcours contractualisé vers l’emploi et l’autonomie (PACE) Le parcours contractualisé vers l’autonomie et l’emploi a été créé par la loi n° 2016-1088 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels (modifications des articles L. 5131.3 à L.5131-8 du code du travail).
 
 Ce nouveau parcours constitue le nouveau cadre contractuel de l’accompagnement de jeunes par les missions locales. Il constitue une réponse à l’enjeu de décloisonnement des dispositifs d’accompagnement des jeunes en proposant un socle unique et adaptable de l’action du service public de l’emploi vis-à-vis des jeunes
 
 La Garantie jeunes devient une modalité spécifique du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie.
 
-### — Allocation aux bénéficiaires d’un parcours contractualisé vers l’emploi et l’autonomie (Allocation PACE)
+- Allocation aux bénéficiaires d’un parcours contractualisé vers l’emploi et l’autonomie (Allocation PACE)
 
 Cette allocation est prévue au nouvel article L. 5131-5 du code du travail. Elle est versée aux jeunes s’engageant dans un parcours contractualisé d’accompagnement vers l’emploi et l’autonomie.
 
@@ -1896,7 +1892,7 @@ Le total de crédits prévus en PLF 2017 au titre de cette allocation est de 22,
 
 En nomenclature, cette dépense constitue un transfert aux ménages.
 
-### — La Garantie jeunes
+### La Garantie jeunes
 
 La « Garantie jeunes » a pour objet d’amener les jeunes de 16 à 25 ans révolus en situation de grande précarité qui ne sont ni étudiants, ni en emploi, ni en formation, à l’autonomie par l’organisation d’un parcours intensif individuel et collectif visant un accès à de premières expériences professionnelles et de formation, avec l’appui d’une garantie de ressources.
 
@@ -1955,7 +1951,7 @@ Un cofinancement communautaire (Fonds social européens (FSE) et Initiative pour
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### ● Les écoles de la deuxième chance
+### Les écoles de la deuxième chance
 
 Afin de soutenir les programmes de formation pour les jeunes sortis sans diplôme ni qualification du système scolaire, l’État contribue, depuis 2009, au dispositif des écoles de la deuxième chance (E2C). Ce dispositif est également financé par les collectivités locales et notamment les conseils régionaux, le Fonds social européen (FSE), l’Agence nationale pour la cohésion sociale et l’égalité des chances (Acsé) et, le cas échéant, par la taxe d’apprentissage.
 
@@ -1982,17 +1978,17 @@ Cette dépense constitue un transfert aux autres collectivités.
 
 Le financement par l’État des mesures en faveur de l’emploi des personnes handicapées s’élève à 366,20 M€ en autorisations d’engagement et en crédits de paiement, répartis de la façon suivante :
 
-— l’aide au poste dans les entreprises adaptées pour un montant de 319,27 M€ en autorisations d’engagement et en crédits de paiement ; — la subvention spécifique versée aux entreprises adaptées pour un montant de 40,93 M€ en autorisations d’engagement et en crédits de paiement ; — les mesures en faveur de l’emploi des travailleurs handicapés (programmes régionaux pour l’insertion des
+- l’aide au poste dans les entreprises adaptées pour un montant de 319,27 M€ en autorisations d’engagement et en crédits de paiement ;
+- la subvention spécifique versée aux entreprises adaptées pour un montant de 40,93 M€ en autorisations d’engagement et en crédits de paiement ;
+- les mesures en faveur de l’emploi des travailleurs handicapés (programmes régionaux pour l’insertion des travailleurs handicapés et aides individuelles) pour un montant de 6 M€ en autorisations d’engagement et en crédits de paiement.
 
-travailleurs handicapés et aides individuelles) pour un montant de 6 M€ en autorisations d’engagement et en crédits de paiement.
-
-### ● L’aide au poste dans les entreprises adaptées (EA)
+### L’aide au poste dans les entreprises adaptées (EA)
 
 L’aide au poste dans les EA est une compensation salariale liée à l’emploi des personnes handicapées. Elle a été instaurée par la loi n°2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Elle s’est substituée à la garantie de ressources des travailleurs handicapés (GRTH).
 
 Depuis 2012, le budget dédié aux entreprises adaptées a augmenté d’environ 24 %, soit 3 000 nouvelles aides au poste, de 2012 à 2016. 22 536 ETP sont désormais financés en 2016 contre 19 536 ETP en 2012. Cette évolution à la hausse a été initiée dans le cadre :
 
-·  du Pacte pour l’emploi des personnes handicapées en entreprises adaptées signé en décembre 2011 (+1 000 aides au poste en 2012 +1 000 en 2013) ·  de la Conférence Nationale du handicap du 12 décembre 2014 (+ 500 aides au poste en 2015 +500 en 2016)
+- du Pacte pour l’emploi des personnes handicapées en entreprises adaptées signé en décembre 2011 (+1 000 aides au poste en 2012 +1 000 en 2013) · de la Conférence Nationale du handicap du 12 décembre 2014 (+ 500 aides au poste en 2015 +500 en 2016)
 
 22 536 aides au poste sont prévues en 2017 correspondant au financement de la volumétrie 2016. Le coût total des aides au poste, dont la gestion est confiée à l’Agence de services et de paiement, s’élève à 319,27 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -2010,7 +2006,7 @@ allocations
 
 En nomenclature, cette dépense constitue un transfert aux entreprises.
 
-### ● La subvention d’accompagnement et de développement versée aux entreprises adaptées
+- La subvention d’accompagnement et de développement versée aux entreprises adaptées
 
 La subvention spécifique versée aux entreprises adaptées a été instituée par la loi n°2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Elle a pour vocation de compenser le surcoût lié à l’emploi très majoritaire de personnes handicapées. Elle complète l’aide au poste.
 
@@ -2023,7 +2019,7 @@ Un montant de 40,93 M€ en autorisations d’engagement et en crédits de paiem
 
 Cette dépense constitue un transfert aux entreprises et un transfert aux autres collectivités.
 
-### ● Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
+- Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
 
 Cette ligne est consacrée au financement de la coordination des PRITH dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 
@@ -2045,9 +2041,11 @@ En nomenclature, cette dépense constitue un transfert aux ménages et un transf
 
 Le financement par l’État du secteur de l’insertion par l’activité économique s’élève à 809,89 M€ en autorisations d’engagement et en crédits de paiement, répartis entre les différentes structures de l’IAE :
 
-— les entreprises d’insertion (EI) à hauteur de 133,84 M€ en AE et en CP ; — les entreprises de travail temporaire d’insertion (ETTI) à hauteur de 37,01 M€ en AE et en CP ; — les associations intermédiaires (AI) à hauteur de 23,05 M€ en AE et en CP ; — les ateliers et chantiers d’insertion (ACI) à hauteur de 593,14 M€ en AE et en CP ; — la mise en œuvre de l’IAE à Mayotte à hauteur de 2,05 M€ en AE et en CP — le fonds départemental d’insertion qui peut être mobilisé pour différents types d’actions (aide au démarrage, d’une
-
-structure nouvelle, aide au développement, aide à l’appui-conseil, aide à la professionnalisation, évaluation…) à hauteur de 20,80 M€ en AE et en CP
+- les entreprises d’insertion (EI) à hauteur de 133,84 M€ en AE et en CP ;
+- les entreprises de travail temporaire d’insertion (ETTI) à hauteur de 37,01 M€ en AE et en CP ;
+- les associations intermédiaires (AI) à hauteur de 23,05 M€ en AE et en CP ;
+- les ateliers et chantiers d’insertion (ACI) à hauteur de 593,14 M€ en AE et en CP ;
+- la mise en œuvre de l’IAE à Mayotte à hauteur de 2,05 M€ en AE et en CP — le fonds départemental d’insertion qui peut être mobilisé pour différents types d’actions (aide au démarrage, d’une structure nouvelle, aide au développement, aide à l’appui-conseil, aide à la professionnalisation, évaluation…) à hauteur de 20,80 M€ en AE et en CP
 
 Les dotations pour 2017 prévoient le financement des mêmes effectifs qu’en 2016, soit 65 985 ETP et prennent en compte l’impact de la réforme du financement des SIAE, intervenue en 2014 (généralisation notamment d’une seule modalité de financement : l’aide au poste). Les coûts unitaires incluent une modulation moyenne de 5 % ainsi qu’une revalorisation du niveau du SMIC anticipé :
 
@@ -2063,7 +2061,7 @@ Les dotations pour 2017 prévoient le financement des mêmes effectifs qu’en 2
 <!-- p. 67 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l’emploi Programme n° 102 67 -->
 
-### ● Les entreprises d’insertion (EI) et les entreprises de travail temporaire d’insertion (ETTI)
+- Les entreprises d’insertion (EI) et les entreprises de travail temporaire d’insertion (ETTI)
 
 Les entreprises d’insertion bénéficient d’une aide au poste (article R. 5132-7 à 10 du code du travail) et les entreprises de travail temporaire d’insertion d’une aide au poste d’accompagnement.
 
@@ -2083,7 +2081,7 @@ Au total, 170,84M€ en autorisations d’engagement et en crédits de paiement 
 
 Cette dépense constitue un transfert aux entreprises.
 
-● Les associations intermédiaires (AI) accueillent et mettent à disposition d’entreprises, de collectivités ou de particuliers, des salariés en insertion. Elles accompagnent ces salariés dans la résolution de difficultés sociales et professionnelles spécifiques.
+- Les associations intermédiaires (AI) accueillent et mettent à disposition d’entreprises, de collectivités ou de particuliers, des salariés en insertion. Elles accompagnent ces salariés dans la résolution de difficultés sociales et professionnelles spécifiques.
 
 Les AI bénéficient également d’une exonération de cotisations patronales d’assurances sociales et d’allocations familiales dans la limite de 750 heures par salarié et par an, sans plafond de rémunération.
 
@@ -2099,7 +2097,7 @@ AI
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### ● Les ateliers et chantiers d’insertion (ACI)
+### Les ateliers et chantiers d’insertion (ACI)
 
 Les ACI s’adressent aux publics les plus éloignés de l’emploi. L’aide est attribuée aux structures conventionnées porteuses d’ACI, pour renforcer la qualité des actions d’accompagnement réalisées pour les salariés en insertion. La réforme du mode de financement des ateliers chantiers d’insertion (ACI) intervenue au second semestre 2014 ne permet plus de financer des CAE en ACI. Désormais, les ACI sont financées sous la forme d’aides au poste à l’instar des autres structures de l’IAE. À ce titre 593,14 M€ en autorisations d’engagement et en crédits de paiement sont prévus pour 2017 correspondant au financement de 28 829 aides au poste.
 
@@ -2116,13 +2114,18 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 <!-- p. 68 -->
 <!-- entete-page: 68 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ● Le fonds départemental de l’insertion par l’activité économique (FDI)
+- Le fonds départemental de l’insertion par l’activité économique (FDI)
 
 Le FDI est destiné à soutenir et à développer les structures d’insertion par l’activité économique (EI, ETTI, AI et ACI).
 
 À ce titre, il peut être mobilisé pour différents types d’actions :
 
-— aide au démarrage d’une structure nouvelle ; — aide au développement, à l’adaptation et à la diversification des activités ; — aide à l’appui – conseil ; — aide à la professionnalisation ; — évaluation / expérimentation ; — aide exceptionnelle à la consolidation financière.
+- aide au démarrage d’une structure nouvelle ;
+- aide au développement, à l’adaptation et à la diversification des activités ;
+- aide à l’appui – conseil ;
+- aide à la professionnalisation ;
+- évaluation / expérimentation ;
+- aide exceptionnelle à la consolidation financière.
 
 La dotation prévisionnelle du FDI pour 2017 est de 20,80 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -2130,11 +2133,11 @@ Le FDI bénéficie d’un cofinancement du FSE.
 
 Cette dépense constitue un transfert aux entreprises.
 
-### ● Insertion par l’activité économique à Mayotte
+### Insertion par l’activité économique à Mayotte
 
 Conformément aux dispositions du décret n° 2015-1220 du 1er octobre 2015 relatif à l’insertion par l’activité économique et aux règles relatives à l’organisation et au fonctionnement de Pôle emploi à Mayotte : un montant de 2,05 M€ en autorisations d’engagement et en crédits de paiement est prévu en 2017 pour la mise en œuvre de l’IAE à Mayotte.
 
-### ● Exonération associations intermédiaires
+### Exonération associations intermédiaires
 
 La mesure « associations intermédiaires », instaurée par la loi du 27 janvier 1987, vise à favoriser l’embauche de personnes sans emploi, rencontrant des difficultés sociales et professionnelles.
 
@@ -2155,7 +2158,7 @@ Une dotation de 69,1M€ en autorisations d’engagement et en crédits de paiem
 
 Cette dépense constitue en nomenclature un transfert aux entreprises.
 
-### ● Exonération Associations et chantiers d’insertion
+### Exonération Associations et chantiers d’insertion
 
 Cette mesure d’exonération vise à favoriser l’embauche de personnes sans emploi, rencontrant des difficultés sociales et professionnelles. En outre, son objectif est de renforcer les structures de l’insertion par l’activité économique et d’améliorer l’efficacité de leur action.
 
@@ -2279,7 +2282,10 @@ Rappel du schéma d’emplois 2017 en ETP +78
 
 L’ASP a pour objet d’assurer, lorsque la mission lui en est confiée par décret ou dans le cadre d’une convention, la mise en œuvre, pour le compte de l’État, de l’Union européenne, des collectivités territoriales ou de toute autre personne morale chargée d’une mission de service public, d’aides publiques et d’actions d’accompagnement concourant notamment :
 
-·  à l’aménagement et la modernisation des structures des exploitations agricoles, au développement et à l’aménagement rural et à la protection de la nature ; ·  aux politiques structurelles dans le domaine de la pêche maritime ; ·  à la formation professionnelle, à l’emploi et à l’insertion sociale et professionnelle ; ·  à l’aménagement du territoire et au développement local.
+- à l’aménagement et la modernisation des structures des exploitations agricoles, au développement et à l’aménagement rural et à la protection de la nature ;
+- aux politiques structurelles dans le domaine de la pêche maritime ;
+- à la formation professionnelle, à l’emploi et à l’insertion sociale et professionnelle ;
+- à l’aménagement du territoire et au développement local.
 
 S’agissant de la mission Travail et emploi, l’ASP procède au paiement des bénéficiaires des aides dont l’État décide de lui confier le traitement dans le cadre des politiques qu’il conduit en matière d’emploi et de formation professionnelle. La gestion de ces aides publiques lui est confiée dans le cadre de conventions. Elle assure notamment : — la gestion des dossiers des bénéficiaires des aides ; — la mise en œuvre des paiements et le recouvrement des indus ; — la mise en œuvre d’un dispositif de contrôle interne des procédures et des droits des bénéficiaires ; — la mise à disposition, pour chaque dispositif, de circuits d’informations physiques et financières avec le ministère chargé de l’emploi et de la formation professionnelle, à des fins de pilotage, de contrôle de gestion et d’exploitation statistique. Les modalités de la gestion par l’ASP de chaque dispositif d’aide sont précisées dans la convention qui lui est associée.
 
@@ -2482,9 +2488,11 @@ L’allocation de solidarité spécifique (ASS) et l’allocation équivalent re
 
 Le périmètre des allocations de solidarité a évolué au fil des ans :
 
-·  la LFI pour 1997 a instauré une aide aux chômeurs pour la création ou la reprise d’entreprise pour les bénéficiaires de l’ASS (A.C.C.R.E – ASS) ;
+- la LFI pour 1997 a instauré une aide aux chômeurs pour la création ou la reprise d’entreprise pour les bénéficiaires de l’ASS (A.C.C.R.E – ASS) ;
 
-·  la loi n°2006-339 du 23 mars 2006 relative au retour à l’emploi et sur les droits et devoirs des bénéficiaires de minima sociaux a confié au Fonds de solidarité la charge de la prime de retour à l’emploi et des primes forfaitaires mensuelles d’intéressement, versées aux bénéficiaires de l’allocation de solidarité spécifique (ASS) qui reprennent sous certaines conditions une activité professionnelle ; ·  la LFI pour 2007 a confié au Fonds de solidarité la charge des allocations en faveur des artistes, ouvriers et techniciens du spectacle qui ne peuvent bénéficier de l’allocation de solidarité spécifique à la fin de leur indemnisation au titre de l’assurance chômage. Il s’agit de l’allocation de professionnalisation et de solidarité (APS) versée à compter du 1er avril 2007, de l’allocation transitoire versée depuis le 1er avril 2007 et attribuée jusqu’au 31 décembre 2008. À compter du 1er janvier 2009, l’allocation transitoire a été remplacée par l’allocation de fin de droits (AFD) ; ·  le Fonds de solidarité a également à sa charge le financement résiduel de l’allocation de fin de formation (AFF), pour ceux de ses bénéficiaires qui ont acquis un droit à cette allocation avant le 31 décembre 2008.
+- la loi n°2006-339 du 23 mars 2006 relative au retour à l’emploi et sur les droits et devoirs des bénéficiaires de minima sociaux a confié au Fonds de solidarité la charge de la prime de retour à l’emploi et des primes forfaitaires mensuelles d’intéressement, versées aux bénéficiaires de l’allocation de solidarité spécifique (ASS) qui reprennent sous certaines conditions une activité professionnelle ;
+- la LFI pour 2007 a confié au Fonds de solidarité la charge des allocations en faveur des artistes, ouvriers et techniciens du spectacle qui ne peuvent bénéficier de l’allocation de solidarité spécifique à la fin de leur indemnisation au titre de l’assurance chômage. Il s’agit de l’allocation de professionnalisation et de solidarité (APS) versée à compter du 1er avril 2007, de l’allocation transitoire versée depuis le 1er avril 2007 et attribuée jusqu’au 31 décembre 2008. À compter du 1er janvier 2009, l’allocation transitoire a été remplacée par l’allocation de fin de droits (AFD) ;
+- le Fonds de solidarité a également à sa charge le financement résiduel de l’allocation de fin de formation (AFF), pour ceux de ses bénéficiaires qui ont acquis un droit à cette allocation avant le 31 décembre 2008.
 
 D’autres dispositifs relevant du régime de solidarité ont été financés par le Fonds de solidarité de façon plus temporaire : allocation forfaitaire du contrat « nouvelles embauches », prime de retour à l’emploi, aides aux contrats d’insertion conclus avec les bénéficiaires de l’ASS, l’allocation d’insertion, participation de l’État à l’indemnisation chômage de certaines catégories de publics, notamment les intermittents en 2017.
 
@@ -2492,7 +2500,8 @@ Dans le cadre de la mise en œuvre du rapport Sirugue d’avril 2016 et du premi
 
 Pour financer l’ensemble de ces mesures, le Fonds de solidarité reçoit :
 
-·  la contribution exceptionnelle de solidarité de 1 % perçue sur le traitement des fonctionnaires, dont l’estimation s’élève à 1 473 M€ pour l’exercice 2017 ; ·  une subvention d’équilibre de l’État d’un montant de 1 333 M€ pour l’exercice 2017.
+- la contribution exceptionnelle de solidarité de 1 % perçue sur le traitement des fonctionnaires, dont l’estimation s’élève à 1 473 M€ pour l’exercice 2017 ;
+- une subvention d’équilibre de l’État d’un montant de 1 333 M€ pour l’exercice 2017.
 
 La LFI 2015 avait prévu un transfert d’une fraction (15,2 %) de la contribution exceptionnelle de solidarité vers le Fonds national des solidarités actives (FNSA), transfert qui n’a pas été reconduit en 2017 en raison de la suppression du FNSA.
 
@@ -2664,13 +2673,20 @@ Le budget de fonctionnement, d’intervention et d’investissement de Pôle emp
 
 La convention tripartite, signée le 18 décembre 2014, couvrant la période 2015-2018, définit des avancées majeures telles que : un accompagnement plus personnalisé des demandeurs d’emploi, sur la base d’un diagnostic plus approfondi de leur situation. Elle prévoit aussi le redéploiement de l’équivalent de 2 000 ETP supplémentaires vers l’accompagnement des demandeurs d’emploi et une part plus importante du temps de travail des conseillers dédiée à l’accompagnement des demandeurs d’emploi. Ces changements sont permis par un effort portant notamment sur l’organisation de l’accueil, la dématérialisation de l’inscription et de l’indemnisation et les fonctions support et d’encadrement. Ils se traduisent notamment par :
 
-·  une demande d’inscription et d’indemnisation plus simple, plus rapide et plus fiable, qui sera réalisée en ligne avant l’entretien de diagnostic ; ·  un démarrage plus rapide de l’accompagnement et une ambition forte sur le conseil en évolution professionnelle ; ·  un doublement du nombre de demandeurs d’emploi en « accompagnement intensif » d’ici fin 2017 ; ·  un développement rapide de l’offre de service digitale aux demandeurs d’emploi et aux entreprises, pour simplifier et accélérer la recherche d’emploi et les recrutements ; ·  un conseil expert et plus spécialisé aux employeurs pour répondre à leurs attentes et faire correspondre au mieux l’offre et la demande d’emploi ; ·  des moyens confortés au service de l’accompagnement des demandeurs d’emploi et des entreprises ; ·  une gouvernance renforcée, qui fixera le cadre de deux évaluations (à mi-parcours et en fin de convention). L’IGAS et l’IGF conduisent donc une évaluation à mi-convention durant le 2nd semestre 2016, dont les conclusions sont attendues en fin d’année.
+- une demande d’inscription et d’indemnisation plus simple, plus rapide et plus fiable, qui sera réalisée en ligne avant l’entretien de diagnostic ;
+- un démarrage plus rapide de l’accompagnement et une ambition forte sur le conseil en évolution professionnelle ;
+- un doublement du nombre de demandeurs d’emploi en « accompagnement intensif » d’ici fin 2017 ;
+- un développement rapide de l’offre de service digitale aux demandeurs d’emploi et aux entreprises, pour simplifier et accélérer la recherche d’emploi et les recrutements ;
+- un conseil expert et plus spécialisé aux employeurs pour répondre à leurs attentes et faire correspondre au mieux l’offre et la demande d’emploi ;
+- des moyens confortés au service de l’accompagnement des demandeurs d’emploi et des entreprises ;
+- une gouvernance renforcée, qui fixera le cadre de deux évaluations (à mi-parcours et en fin de convention). L’IGAS et l’IGF conduisent donc une évaluation à mi-convention durant le 2nd semestre 2016, dont les conclusions sont attendues en fin d’année.
 
 En termes de conduite opérationnelle, Pôle emploi se dote en parallèle de plans d’action stratégiques visant notamment à assurer la déclinaison des objectifs fixés via les conventions tripartites. Le plan stratégique actuel est intitulé « Pôle emploi 2020 ».
 
 En application des mesures d’urgence annoncées par le Président de la République le 18 janvier 2016, visant notamment à doubler en 2016 le nombre d’entrées en formation constatées en 2015, Pôle emploi est fortement mobilisé. Son engagement s’inscrit dans le cadre :
 
-·  d’une convention financière État – Pôle emploi du 29 juillet 2016 fixant un effort de 123 102 formations supplémentaires pour une enveloppe de 336,6 M€ ; ·  de conventions avec les conseils régionaux fixant un effort de 81 370 formations supplémentaires pour une enveloppe 208,5 M€.
+- d’une convention financière État – Pôle emploi du 29 juillet 2016 fixant un effort de 123 102 formations supplémentaires pour une enveloppe de 336,6 M€ ;
+- de conventions avec les conseils régionaux fixant un effort de 81 370 formations supplémentaires pour une enveloppe 208,5 M€.
 
 Enfin, la subvention pour charges de service public versée par l’État est budgétée à 1 507M€ en autorisation d’engagement et crédits de paiement en 2017.
 
@@ -2804,17 +2820,17 @@ L’action 2 vise l’amélioration de l’insertion dans l’emploi par l’ada
 
 Pour soutenir cette priorité, diverses mesures ont été prises, notamment : l’affectation plus efficiente du produit de la taxe d’apprentissage afin de dégager davantage de ressources en faveur de l’apprentissage, l’attribution directe aux régions d’une ressource fiscale sécurisée et d’une ressource dynamique leur permettant d’assumer pleinement leur responsabilité. Cette réforme a été complétée par un plan de relance de l’apprentissage qui vise à renforcer son attractivité pour les employeurs, améliorer les conditions d’emploi de l’apprenti et adapter l’offre d’orientation et de formation. Dans ce cadre, quatre chantiers ont été considérés comme prioritaires :
 
-— la mise en place d’une offre de services numériques complète pour permettre aux employeurs et aux apprentis de consulter les offres de contrats d’apprentissage disponibles dans chaque territoire, disposer d’informations et de services d’aide à la décision en matière de recrutement, solliciter les aides existantes et enregistrer les contrats d’apprentissage.C’est l’objet de la nouvelle version du portail de l’alternance, livrée en juillet 2016 ;
+- la mise en place d’une offre de services numériques complète pour permettre aux employeurs et aux apprentis de consulter les offres de contrats d’apprentissage disponibles dans chaque territoire, disposer d’informations et de services d’aide à la décision en matière de recrutement, solliciter les aides existantes et enregistrer les contrats d’apprentissage.C’est l’objet de la nouvelle version du portail de l’alternance, livrée en juillet 2016 ;
 
-— sans attendre le résultat des travaux visant à rénover la grille de rémunération des apprentis, l’État prendra à sa charge une aide en vue d’améliorer dès le début 2017 la rémunération des jeunes en apprentissage. Une enveloppe budgétaire de 80 millions d’euros est prévue à cet effet en 2017 ;
+- sans attendre le résultat des travaux visant à rénover la grille de rémunération des apprentis, l’État prendra à sa charge une aide en vue d’améliorer dès le début 2017 la rémunération des jeunes en apprentissage. Une enveloppe budgétaire de 80 millions d’euros est prévue à cet effet en 2017 ;
 
-— le lancement d’une démarche nationale d’engagements de services dans le domaine de l’appui aux employeurs d’apprentis et aux jeunes en apprentissage, qui concernera notamment des centres de formation des apprentis (CFA). Sur la base du rapport des inspections générales de juin 2015, des outils d’auto-évaluation permettant aux CFA de s’engager dans des démarches d’évaluation de la qualité seront proposés en septembre 2016.
+- le lancement d’une démarche nationale d’engagements de services dans le domaine de l’appui aux employeurs d’apprentis et aux jeunes en apprentissage, qui concernera notamment des centres de formation des apprentis (CFA). Sur la base du rapport des inspections générales de juin 2015, des outils d’auto-évaluation permettant aux CFA de s’engager dans des démarches d’évaluation de la qualité seront proposés en septembre 2016.
 
 Enfin, afin de dynamiser les entrées en apprentissage, deux nouveaux dispositifs ont été mobilisés depuis la rentrée 2015 :
 
-— l’aide « TPE jeune apprenti », qui traduit la reconnaissance de l’investissement de l’entreprise dans la formation d’un apprenti. Ainsi, toute entreprise de moins de 11 salariés, qui a recruté, à compter du 1 er juin 2015, un apprenti mineur, perçoit une aide de 1 100 euros par trimestre qui permet de compenser la rémunération légale et les charges sociales résiduelles. Après une année de mise en œuvre, l’aide TPE jeune apprenti a fait l’objet de 50 000 demandes d’aides par voie dématérialisée ;
+- l’aide « TPE jeune apprenti », qui traduit la reconnaissance de l’investissement de l’entreprise dans la formation d’un apprenti. Ainsi, toute entreprise de moins de 11 salariés, qui a recruté, à compter du 1 er juin 2015, un apprenti mineur, perçoit une aide de 1 100 euros par trimestre qui permet de compenser la rémunération légale et les charges sociales résiduelles. Après une année de mise en œuvre, l’aide TPE jeune apprenti a fait l’objet de 50 000 demandes d’aides par voie dématérialisée ;
 
-— la prestation « réussite apprentissage », ciblée sur des territoires prioritaires, qui permettra à 10 000 jeunes de se préparer à l’apprentissage, et à l’employeur de les aider à s’intégrer durablement dans leur milieu de travail. L’action 3 finance le développement de l’emploi.
+- la prestation « réussite apprentissage », ciblée sur des territoires prioritaires, qui permettra à 10 000 jeunes de se préparer à l’apprentissage, et à l’employeur de les aider à s’intégrer durablement dans leur milieu de travail. L’action 3 finance le développement de l’emploi.
 
 Le plan « Tout pour l’emploi en faveur des TPE et PME » détaillé par le Premier Ministre le 9 juin 2015 prévoit notamment des mesures visant à doubler le nombre de demandeurs d’emploi accompagnés à la création d’entreprise par Pôle emploi dès le 2e semestre 2015 et à augmenter le nombre de créateurs accompagnés dans le cadre du programme nouvel accompagnement à la création ou la reprise d’entreprise (Nacre). Ce plan vise également à favoriser la création d’un partenariat global avec les conseils régionaux pour structurer des parcours d’appui à la création d’entreprise pour les demandeurs d’emploi et les jeunes en recherche d’insertion.
 
@@ -3455,7 +3471,8 @@ Dans la perspective d’une réponse transversale et sectorielle aux problémati
 <!-- p. 111 -->
 <!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 111 -->
 
-— sécuriser les parcours professionnels des personnes fragilisées sur le marché du travail ; — identifier et accompagner les entreprises concernées par les mutations économiques ; -accompagner le déploiement des accords de branche nationaux et des accords régionaux de gestion prévisionnelle des emplois et des compétences.
+- sécuriser les parcours professionnels des personnes fragilisées sur le marché du travail ;
+- identifier et accompagner les entreprises concernées par les mutations économiques ; -accompagner le déploiement des accords de branche nationaux et des accords régionaux de gestion prévisionnelle des emplois et des compétences.
 
 Une partie des crédits des CPER permet donc de financer des actions visant à assurer une conduite de projet en matière de gestion prévisionnelle de l’emploi et des compétences (GPEC) territoriale et d’accompagner les entreprises soumises à des mutations économiques. Ces crédits sont rattachés à l’action 1 du programme, « Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi ».
 
@@ -3491,9 +3508,9 @@ La création d’un établissement public reprenant les activités de l’AFPA e
 
 L’opérateur exercera directement trois types d’activités :
 
-—  Des activités relevant des missions de service public qui lui seront directement confiées par l’État et feront l’objet de compensations financières ; —  Des actions de service public liées notamment à sa mission de qualification et de formation professionnelle des personnes les plus éloignées de l’emploi dont les demandeurs d’emploi, dont la compétence d’organisation a été transférée aux régions. L’EPIC interviendra en tant qu’opérateur prestataire des Régions dans le cadre de procédures de marchés publics, de délégation de service public ou par convention de financement au titre d’un service d’intérêt économique général (SIEG) régional, dans le respect des dispositions prévues à ce titre par la réglementation, notamment par le décret n° 2014-1390 du 21 novembre 2014 relatif à la procédure d’habilitation des organismes chargés d’actions d’insertion et de formation professionnelle ; —  Des activités de formation des salariés ne relevant pas des missions de service public et mises en œuvre dans
-
-le cadre d’une filiale.
+- Des activités relevant des missions de service public qui lui seront directement confiées par l’État et feront l’objet de compensations financières ;
+- Des actions de service public liées notamment à sa mission de qualification et de formation professionnelle des personnes les plus éloignées de l’emploi dont les demandeurs d’emploi, dont la compétence d’organisation a été transférée aux régions. L’EPIC interviendra en tant qu’opérateur prestataire des Régions dans le cadre de procédures de marchés publics, de délégation de service public ou par convention de financement au titre d’un service d’intérêt économique général (SIEG) régional, dans le respect des dispositions prévues à ce titre par la réglementation, notamment par le décret n° 2014-1390 du 21 novembre 2014 relatif à la procédure d’habilitation des organismes chargés d’actions d’insertion et de formation professionnelle ;
+- Des activités de formation des salariés ne relevant pas des missions de service public et mises en œuvre dans le cadre d’une filiale.
 
 Au titre du programme 103, seront financées par l’État les missions confiées au futur opérateur, lesquelles reposent sur quatre piliers :
 
@@ -3806,7 +3823,7 @@ Instauré par la loi n° 2013-185 en date du 1er mars 2013, le contrat de géné
 
 Le contrat de génération s’adresse à l’ensemble des entreprises et de leurs salariés selon deux modalités différentes d’incitation : — L’aide : d’un montant de 4 000 euros par an pendant 3 ans pour les recrutements en CDI de jeunes de moins de 26 ans (ou moins de 30 ans pour les travailleurs reconnus handicapés) et le maintien en emploi des salariés de 57 ans et plus (ou recrutés à partir de 55 ans) ou de 55 ans et plus pour les travailleurs reconnus handicapés. L’aide peut également être versée à un chef d’une entreprise de moins de 50 salariés, âgé d’au moins 57 ans, qui embauche un jeune de moins de 30 ans, dans la perspective de lui transmettre l’entreprise. L’aide est portée à 8 000 euros pour les entreprises qui recrutent un jeune de moins de 26 ans en CDI et embauchent, simultanément ou au plus tôt six mois avant ce recrutement, un salarié âgé d’au moins 55 ans.
 
-— L’incitation à négocier un accord collectif sur le contrat de génération : elle vise à créer une dynamique collective de valorisation des salariés âgés, à travers le repérage et la transmission de leurs compétences clés, et d’intégration durable de jeunes dans l’emploi ; ces entreprises sont invitées à négocier un accord d’entreprise reprenant ces enjeux, ou à défaut à établir un plan d’action.
+- L’incitation à négocier un accord collectif sur le contrat de génération : elle vise à créer une dynamique collective de valorisation des salariés âgés, à travers le repérage et la transmission de leurs compétences clés, et d’intégration durable de jeunes dans l’emploi ; ces entreprises sont invitées à négocier un accord d’entreprise reprenant ces enjeux, ou à défaut à établir un plan d’action.
 
 <!-- tableau id=p121-t424 pages=121 -->
 Ces deux types d’incitations fonctionnent de manière différente selon la taille de l’entreprise :
@@ -3887,7 +3904,7 @@ Une dotation de 3 M€ en autorisations d’engagement et en crédits de paiemen
 
 Les actions de reclassement des salariés dont les crédits prévus dans le PLF 2017 s’élèvent à 225,03 M€ en autorisations d’engagement et en crédits de paiement regroupent : — l’activité partielle, pour un montant de 101 M€ en autorisations d’engagement et en crédits de paiement ; — la dotation globale de restructuration, les cellules d’appui à la sécurisation professionnelle et le dispositif d’accompagnement renforcé (DAR), pour un montant consolidé de 25,5 M€ en autorisations d’engagement et en crédits de paiement ; — l’allocation temporaire dégressive (ATD) pour un montant de 6 M€ en autorisations d’engagement et en crédits de paiement ; — le contrat de sécurisation professionnelle (CSP) pour un montant de 67,5 M€ en autorisations d’engagement et en crédits de paiement. — les dispositifs d’exonérations de cotisations sociales en bassins d’emploi à redynamiser (BER) et en zones de restructuration de la Défense (ZRD), pour un montant de 25,03 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● L’activité partielle
+### L’activité partielle
 
 L’activité partielle est un dispositif qui permet aux entreprises, confrontées à une conjoncture économique difficile ou à des circonstances exceptionnelles (sinistre, intempéries, etc.) de réduire ou suspendre temporairement leur activité, et de maintenir dans l’emploi des salariés le temps que l’entreprise retrouve une situation plus favorable.
 
@@ -3898,9 +3915,9 @@ L’entreprise assure aux salariés une indemnisation en compensation de la pert
 
 L’allocation d’activité partielle est cofinancée par l’État et l’Unedic selon la répartition suivante :
 
-— l’Unedic finance 2,90 € par heure chômée ;
+- l’Unedic finance 2,90 € par heure chômée ;
 
-— la prise en charge par l’État s’établit à 4,84 € par l’heure chômée pour les entreprises de moins de 250 salariés et 4,33 € par heure chômée pour les entreprises de 250 salariés et plus.
+- la prise en charge par l’État s’établit à 4,84 € par l’heure chômée pour les entreprises de moins de 250 salariés et 4,33 € par heure chômée pour les entreprises de 250 salariés et plus.
 
 Le remboursement à l’employeur atteint ainsi un montant total de 7,74 € par heure chômée pour les entreprises de moins de 250 salariés et 7,23 € pour les entreprises de 250 salariés et plus.
 
@@ -3912,7 +3929,7 @@ Cela permettra de financer environ 25 millions d’heures d’activité partiell
 
 En nomenclature, cette dépense constitue un transfert aux ménages et un transfert aux entreprises.
 
-### ● L’allocation temporaire dégressive (ATD)
+### L’allocation temporaire dégressive (ATD)
 
 L’allocation temporaire dégressive (ATD) favorise le reclassement extérieur d’un salarié qui accepte un emploi dont la rémunération est inférieure à son salaire antérieur, au moyen d’une compensation différentielle dégressive octroyée sur deux ans et cofinancée par l’ancienne entreprise au minimum à 25 % sous forme de fonds de concours, sauf décision d’exonération dans certains cas de redressement et en cas de liquidation judiciaire. L’ensemble des crédits de ce dispositif est délégué aux DIRECCTE.
 
@@ -3926,7 +3943,7 @@ Une dotation de 6 M€ en autorisations d’engagement et en crédits de paiemen
 
 Cette dépense constitue un transfert aux ménages.
 
-### ● La dotation globale de restructuration (dotation globale déconcentrée – DGD / FNE-Formation)
+- La dotation globale de restructuration (dotation globale déconcentrée – DGD / FNE-Formation)
 
 La dotation globale de restructuration permet de prévenir les conséquences sociales des restructurations d’entreprise en favorisant le reclassement des salariés dont le licenciement n’a pas pu être évité.
 
@@ -3941,7 +3958,7 @@ Une dotation de 24 M€ en autorisations d’engagement et en crédits de paieme
 
 Cette dépense constitue un transfert aux ménages, aux entreprises et aux autres collectivités.
 
-### ● Les cellules d’appui à la sécurisation professionnelle (CASP)
+- Les cellules d’appui à la sécurisation professionnelle (CASP)
 
 Les cellules d’appui à la sécurisation professionnelle (CASP), qui complètent l’offre de service du contrat de sécurisation professionnelle (CSP), interviennent en amont des licenciements économiques. Elles sont réservées aux entreprises de plus de 50 salariés en redressement ou en liquidation judiciaire qui envisagent le licenciement d’au moins 20 salariés dans le cadre d’un plan de sauvegarde de l’emploi (PSE). Ces salariés, dont le licenciement pour motif économique est envisagé, bénéficient le plus en amont possible d’un appui administratif et psychologique et se voient aider à initier leur projet professionnel dès l’annonce du PSE. Le dispositif est géré par Pôle Emploi, à qui l’État rembourse le montant de la rémunération forfaitaire fixée par le prestataire. Ces crédits sont gérés directement par la DGEFP.
 
@@ -3955,7 +3972,7 @@ Une dotation de 1,5 M€ en autorisations d’engagement et en crédits de paiem
 
 Cette dépense constitue un transfert aux ménages, aux entreprises et aux autres collectivités.
 
-### ● Le contrat de sécurisation professionnelle (CSP)
+### Le contrat de sécurisation professionnelle (CSP)
 
 Le contrat de sécurisation professionnelle, qui a pris le relais de la convention de reclassement personnalisé (CRP) et du contrat de transition professionnelle (CTP) depuis 2011, est un dispositif d’accompagnement visant à favoriser le reclassement professionnel des salariés des entreprises de moins de 1 000 salariés, licenciés pour motif économique.
 
@@ -3967,16 +3984,14 @@ Pendant la durée de ce contrat, et en dehors des périodes durant lesquelles il
 
 Compte tenu du nouvel accord national interprofessionnel du 8 décembre 2014 relatif au contrat de sécurisation professionnelle, le financement du dispositif est assuré par :
 
-— l’employeur, qui contribue au financement de l’allocation de sécurisation professionnelle (ASP) versée aux bénéficiaires en s’acquittant du paiement d’une somme correspondant à l’indemnité de préavis de l’intéressé, dans la limite de 3 mois de salaire ;
+- l’employeur, qui contribue au financement de l’allocation de sécurisation professionnelle (ASP) versée aux bénéficiaires en s’acquittant du paiement d’une somme correspondant à l’indemnité de préavis de l’intéressé, dans la limite de 3 mois de salaire ;
 
 <!-- p. 125 -->
 <!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 125 -->
 
-— l’État et les partenaires sociaux. La répartition des financements entre l’État et les partenaires sociaux a également été modifiée dans le cadre de la nouvelle convention :
+- l’État et les partenaires sociaux. La répartition des financements entre l’État et les partenaires sociaux a également été modifiée dans le cadre de la nouvelle convention :
 
-—  l’ASP est financée par l’Unedic au-delà de la participation de l’employeur pour les bénéficiaires ayant plus de 2 ans d’ancienneté au moment du licenciement. Pour ceux ayant entre 1 et 2 ans d’ancienneté, l’État compense à l’Unedic le surcoût de l’ASP par rapport à l’allocation d’aide au retour à l’emploi (ARE), déduction faite de 80 % des préavis appelés. L’État prend en charge le surcoût d’allocation par rapport à l’ARE au-delà de 80 % des préavis appelés pour les bénéficiaires ayant entre 1 et 2 ans d’ancienneté au moment de leur licenciement. —  l’accompagnement demeure pris en charge à parité entre l’État et l’Unedic et l’ensemble des opérateurs sera
-
-rémunéré à la performance.
+- l’ASP est financée par l’Unedic au-delà de la participation de l’employeur pour les bénéficiaires ayant plus de 2 ans d’ancienneté au moment du licenciement. Pour ceux ayant entre 1 et 2 ans d’ancienneté, l’État compense à l’Unedic le surcoût de l’ASP par rapport à l’allocation d’aide au retour à l’emploi (ARE), déduction faite de 80 % des préavis appelés. L’État prend en charge le surcoût d’allocation par rapport à l’ARE au-delà de 80 % des préavis appelés pour les bénéficiaires ayant entre 1 et 2 ans d’ancienneté au moment de leur licenciement. — l’accompagnement demeure pris en charge à parité entre l’État et l’Unedic et l’ensemble des opérateurs sera rémunéré à la performance.
 
 <!-- tableau id=p125-t276 pages=125 -->
 CSP : volet allocation
@@ -4026,7 +4041,7 @@ Ces dépenses constituent, en nomenclature, un transfert aux entreprises.
 <!-- p. 126 -->
 <!-- entete-page: 126 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ● L’exonération de cotisations sociales en bassins d’emploi à redynamiser (BER)
+- L’exonération de cotisations sociales en bassins d’emploi à redynamiser (BER)
 
 Cette exonération, créée par l’article 130 de la loi de finances rectificative pour 2006, vise à relancer l’emploi dans les bassins à redynamiser (deux bassins d’emplois concernés, un en Champagne-Ardenne et un en Midi-Pyrénées), définis par des critères précis (fort taux de chômage, déperdition de population et d’emploi).
 
@@ -4036,7 +4051,7 @@ Les établissements des entreprises exerçant une activité industrielle, artisa
 
 Une dotation de 22,13 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF pour financer ce dispositif d’exonération.
 
-### ● L’exonération de cotisations sociales en zone de restructuration de la défense (ZRD)
+- L’exonération de cotisations sociales en zone de restructuration de la défense (ZRD)
 
 Les zones de restructuration de la défense (ZRD) ont été instaurées afin d’accompagner les conséquences économiques de la réorganisation de la carte militaire, par le biais d’exonérations fiscales et sociales accordées aux entreprises qui s’installent et créent de l’activité dans ces zones en reconversion. Afin de tenir compte des dispositions de la loi de programmation militaire 2014-2019, la loi de finances rectificative pour 2013 a prolongé jusqu’en 2019 la possibilité de délimiter par arrêté pour chaque année les zones d’emploi et les communes concernées par les restructurations des armées à venir.
 
@@ -4142,7 +4157,7 @@ Les crédits d’intervention de l’action « Amélioration de l’insertion da
 
 Afin de réduire les inégalités dans l’accès à la formation et à la qualification, l’État finance la validation des acquis de l’expérience (VAE).
 
-### ●La validation des acquis de l’expérience (VAE)
+### La validation des acquis de l’expérience (VAE)
 
 La validation des acquis de l’expérience, instituée par la loi n° 2002-73 du 17 janvier 2002 de modernisation sociale, permet à toute personne de faire valider les acquis de son expérience en vue de l’obtention d’un diplôme ou d’un titre.
 
@@ -4159,9 +4174,11 @@ Ces dépenses constituent, en nomenclature, un transfert aux entreprises et aux 
 <!-- p. 130 -->
 <!-- entete-page: 130 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-— de l’exonération pour les contrats de professionnalisation, pour un montant de 15 M€ en autorisations d’engagement et en crédits de paiement ; — de l’aide TPE-Jeunes apprentis pour un montant de 204,34 M€ en autorisations d’engagement et de 164,84 M€ en crédits de paiement ; — d’une nouvelle aide pour l’amélioration du pouvoir d’achat des jeunes apprentis pour un montant de 80 M€ en autorisations d’engagement et en crédits de paiement., annoncée par le Premier ministre le 11 avril 2016.
+- de l’exonération pour les contrats de professionnalisation, pour un montant de 15 M€ en autorisations d’engagement et en crédits de paiement ;
+- de l’aide TPE-Jeunes apprentis pour un montant de 204,34 M€ en autorisations d’engagement et de 164,84 M€ en crédits de paiement ;
+- d’une nouvelle aide pour l’amélioration du pouvoir d’achat des jeunes apprentis pour un montant de 80 M€ en autorisations d’engagement et en crédits de paiement., annoncée par le Premier ministre le 11 avril 2016.
 
-### ● Les exonérations pour les contrats d’apprentissage
+### Les exonérations pour les contrats d’apprentissage
 
 Les contrats d’apprentissage permettent d’acquérir une qualification professionnelle sanctionnée par un diplôme ou un titre à finalité professionnelle, dans les conditions prévues à l’article L335-6 du code de l’éducation et l’article L6221-1 du code du travail. Les contrats d’apprentissage associent des enseignements généraux, théoriques et pratiques dispensés dans des centres de formation d’apprentis ou grâce à des sections d’apprentissage avec l’acquisition d’une compétence professionnelle par l’exercice en entreprise d’une ou plusieurs activités professionnelles en relation directe avec les qualifications acquises par ce biais. Ils s’adressent à des jeunes âgés de seize à vingt-cinq ans inscrits dans des parcours de formation allant du niveau V à I. Il existe toutefois des dérogations, par exemple, pour les créateurs d’entreprise, ou les personnes handicapées pour lesquels la limite d’âge ne s’applique pas.
 
@@ -4182,7 +4199,7 @@ Une dotation de 1 254,48 M€ en autorisations d’engagement et en crédits de 
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
-● Les exonérations pour les contrats de professionnalisation Les contrats de professionnalisation, créées par la loi n° 2004-391 du 4 mai 2004 relative à la formation professionnelle tout au long de la vie et au dialogue social, permettent à leurs bénéficiaires d’acquérir une qualification professionnelle et de favoriser leur insertion professionnelle en associant enseignements généraux, professionnels et technologiques.
+- Les exonérations pour les contrats de professionnalisation Les contrats de professionnalisation, créées par la loi n° 2004-391 du 4 mai 2004 relative à la formation professionnelle tout au long de la vie et au dialogue social, permettent à leurs bénéficiaires d’acquérir une qualification professionnelle et de favoriser leur insertion professionnelle en associant enseignements généraux, professionnels et technologiques.
 
 Les contrats de professionnalisation qui bénéficient d’exonérations spécifiques de cotisations sociales sont : — les contrats conclus par tout employeur avec des demandeurs d’emploi de plus de 45 ans : exonération totale des cotisations patronales de sécurité sociale, à l’exclusion des cotisations accident du travail – maladie professionnelle (ATMP), dans la limite du produit du SMIC par le nombre d’heures rémunérées (limité à la durée légale mensuelle du temps de travail, soit 151,67 heures, ou à la durée conventionnelle si elle est inférieure), sans plafond de rémunération ; — les contrats de professionnalisation bénéficiant aux jeunes de moins de 26 ans ou aux demandeurs d’emploi de plus de 45 ans conclus par des groupements d’employeurs pour l’insertion et la qualification (GEIQ) : exonération totale de cotisations patronales (y compris ATMP), dans les mêmes limites que l’exonération hors-GIEQ.
 
@@ -4193,7 +4210,7 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 <!-- p. 131 -->
 <!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 131 -->
 
-● L’aide TPE – Jeunes apprentis Cette aide, annoncée par le Président de la République le 9 juin 2015 dans le cadre d’un plan de mobilisation pour l’apprentissage, a été mise en œuvre par le décret n° 2015-773 du 29 juin 2015 portant création d’une aide en faveur des très petites entreprises embauchant des jeunes apprentis. Elle permet de couvrir la totalité de la rémunération et des cotisations sociales pendant la première année de contrat des apprentis mineurs et concerne l’ensemble des embauches de ces apprentis effectuées par les entreprises de moins de 11 salariés à compter du 1 er juin 2015. L’aide est versée à chaque trimestre échu du contrat d’apprentissage par l’agence de service et de paiement (ASP), à qui la gestion de l’aide est confiée.
+- L’aide TPE – Jeunes apprentis Cette aide, annoncée par le Président de la République le 9 juin 2015 dans le cadre d’un plan de mobilisation pour l’apprentissage, a été mise en œuvre par le décret n° 2015-773 du 29 juin 2015 portant création d’une aide en faveur des très petites entreprises embauchant des jeunes apprentis. Elle permet de couvrir la totalité de la rémunération et des cotisations sociales pendant la première année de contrat des apprentis mineurs et concerne l’ensemble des embauches de ces apprentis effectuées par les entreprises de moins de 11 salariés à compter du 1 er juin 2015. L’aide est versée à chaque trimestre échu du contrat d’apprentissage par l’agence de service et de paiement (ASP), à qui la gestion de l’aide est confiée.
 
 Une dotation de 204,34 M€ en autorisations d’engagement et de 164,84 M€ en crédits de paiement est prévue en PLF pour financer ce dispositif. Cette budgétisation s’appuie sur les hypothèses suivantes :
 
@@ -4212,7 +4229,7 @@ Une dotation de 204,34 M€ en autorisations d’engagement et de 164,84 M€ en
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
-### ● La mesure « pouvoir d’achat des jeunes apprentis »
+### La mesure « pouvoir d’achat des jeunes apprentis »
 
 Le Premier ministre a annoncé le 11 avril 2016 des mesures en faveur de la jeunesse, dont plusieurs concernent les apprentis. C’est ainsi que, sans attendre les résultats d’un travail de fond à conduire sur la grille de rémunération, l’Etat prendra à sa charge début 2017 une aide pour améliorer le pouvoir d’achat des jeunes apprentis. Le supplément de rémunération sera intégralement financé par l’État. Une dotation de 80 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF pour financer ce dispositif et couvrir les frais de gestion associés.
 
@@ -4222,7 +4239,7 @@ Cette dépense constitue un transfert aux ménages.
 
 Afin de réduire les inégalités dans l’accès à la formation et à la qualification, l’État finance les dispositifs et organismes suivants, pour un montant total de 38,46 M€ en autorisations d’engagement et en crédits de paiement : — la rémunération des stagiaires de la formation professionnelle, pour un montant de 16,18 M€ en autorisations d’engagement et en crédits de paiement, — les organismes de formation qualifiante dans le cadre des CPER, pour un montant de 21,02 M€ en autorisations d’engagement et en crédits de paiement, — l’aide à la mobilité des jeunes pour un montant de 0,7 M€ en autorisations d’engagement et en crédits de paiement, — le groupement d’intérêt public « Erasmus + France / Éducation Formation » (ex-2E2F), pour un montant de 0,33 M€ en autorisations d’engagement et en crédits de paiement, — le groupement d’intérêt public « Agence nationale de lutte contre l’illettrisme » (ANLCI), pour un montant de 0,23 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● La rémunération des stagiaires de la formation professionnelle
+- La rémunération des stagiaires de la formation professionnelle
 
 L’État assurait jusqu’en 2015 la rémunération de certains demandeurs d’emploi non indemnisés par le régime d’assurance chômage (handicapés, administration pénitentiaire, protection judiciaire de la jeunesse, programme Droit des femmes…) ainsi que la rémunération des publics dits spécifiques poursuivant une formation agréée par l’État (articles L6341-1 à L6341-8 du code du travail).
 
@@ -4233,9 +4250,9 @@ Depuis 2015, conformément aux dispositions de la loi n° 2014-288 du 5 mars 201
 
 En outre, en 2016, une partie des crédits relatifs aux publics qui restent de la responsabilité de l’État a été transférée au ministère de la justice. C’est le cas :
 
-— des crédits relatifs aux publics suivis par la protection judiciaire de la jeunesse (PJJ),
+- des crédits relatifs aux publics suivis par la protection judiciaire de la jeunesse (PJJ),
 
-— des crédits relatifs aux publics suivis par l’administration pénitentiaire dans les établissements à gestion déléguée.
+- des crédits relatifs aux publics suivis par l’administration pénitentiaire dans les établissements à gestion déléguée.
 
 À compter de 2016, le ministère du travail ne conserve donc plus que les crédits relatifs aux travailleurs handicapés non suivis dans un centre de rééducation professionnelle.
 
@@ -4243,15 +4260,15 @@ Une dotation de 16,18 M€ en autorisations d’engagement et en crédits de pai
 
 Cette dépense constitue, en nomenclature, un transfert aux ménages.
 
-### ● Les subventions aux organismes (CPER)
+### Les subventions aux organismes (CPER)
 
 Une partie des crédits des contrats de plan État-régions (CPER) permettent de subventionner différentes associations qui interviennent dans le champ de la formation professionnelle :
 
-— des centres d’animation et de ressources de l’information sur la formation (CARIF),
+- des centres d’animation et de ressources de l’information sur la formation (CARIF),
 
-— des observatoires régionaux de l’emploi et de la formation (OREF),
+- des observatoires régionaux de l’emploi et de la formation (OREF),
 
-— des associations régionales d’amélioration des conditions de travail (ARACT).
+- des associations régionales d’amélioration des conditions de travail (ARACT).
 
 Cette dépense fait l’objet de plus amples développements dans la partie « Contrats de plan État-région (CPER) ».
 
@@ -4259,7 +4276,7 @@ Une dotation de 21,02 M€ en autorisations d’engagement et en crédits de pai
 
 Cette dépense constitue, en nomenclature, un transfert aux autres collectivités.
 
-### ● L’aide à la mobilité des jeunes
+### L’aide à la mobilité des jeunes
 
 Le programme franco-allemand d’échanges de jeunes et d’adultes en formation professionnelle initiale et continue, créé par la convention intergouvernementale du 5 février 1980, a pour objectif de contribuer au développement de la mobilité entre la France et l’Allemagne en permettant à des jeunes en cours de formation et à des adultes déjà engagés dans la vie active d’effectuer une partie de leur formation dans le pays partenaire.
 
@@ -4267,7 +4284,7 @@ Une dotation de 0,7 M€ en autorisations d’engagement et en crédits de paiem
 
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
-### ● L’agence « Erasmus + France / Éducation Formation »
+### L’agence « Erasmus + France / Éducation Formation »
 
 Ce groupement d’intérêt public (GIP), créé en août 2000 et auparavant dénommé « Agence Socrate – Leonardo da Vinci », est chargé d’assurer la promotion et la mise en œuvre : — des deux programmes d’actions de l’Union européenne en matière d’éducation et de formation professionnelle ; le programme Socrates et le programme Leonardo da Vinci, — du dispositif Europass-formation, — du programme Erasmus Mundus, — du « Label européen des langues ». Il est placé sous la double tutelle du ministère chargé de l’enseignement supérieur et du ministère chargé de l’emploi.
 
@@ -4278,7 +4295,7 @@ Une dotation de 0,33 M€ en autorisations d’engagement et en crédits de paie
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### ● L’Agence nationale de lutte contre l’illettrisme (ANLCI)
+### L’Agence nationale de lutte contre l’illettrisme (ANLCI)
 
 Ce groupement d’intérêt public (GIP), créé en 2000, a pour objectifs : — de fédérer et d’optimiser les moyens affectés par l’État, les collectivités territoriales, les entreprises et la société civile à la lutte contre l’illettrisme ; — de promouvoir, au niveau national et local, toutes les actions de prévention dans ce domaine et de sensibiliser le grand public ; — d’accompagner et de professionnaliser les acteurs concernés par la lutte contre l’illettrisme ; — de produire des données objectivées sur cette problématique. Bien que les dispositifs « Compétences-clés » et les centres de ressources sur l’illettrisme soient décentralisés depuis le 1er janvier 2015, l’ANLCI est restée sous compétence nationale.
 
@@ -4299,7 +4316,9 @@ Lors des vœux aux acteurs de l’entreprise et de l’emploi le 18Lors des vœu
 
 Le volet « formation » de ce plan prévoit la réalisation en 2016 de 500 000 actions de formation de plus qu’en 2015 pour les personnes en recherche d’emploi, soit un doublement de l’effort par rapport à l’année dernière. L’objectif est de :
 
-·  développer le niveau de qualification des personnes en recherche d’emploi peu ou pas qualifiées en leur proposant une formation. ; ·  pourvoir les emplois disponibles et qui ne trouvent pas preneurs faute de personnels qualifiés en nombre suffisant (enjeu : métiers en tension, bâtiment, sécurité, tourisme, service à la personne.) ; ·  saisir de nouvelles opportunités liées aux secteurs en expansion : le numérique, la transition énergétique.
+- développer le niveau de qualification des personnes en recherche d’emploi peu ou pas qualifiées en leur proposant une formation. ;
+- pourvoir les emplois disponibles et qui ne trouvent pas preneurs faute de personnels qualifiés en nombre suffisant (enjeu : métiers en tension, bâtiment, sécurité, tourisme, service à la personne.) ;
+- saisir de nouvelles opportunités liées aux secteurs en expansion : le numérique, la transition énergétique.
 
 Dans le respect de la répartition des compétences prévues par la loi et dans l’esprit du quadripartisme, il a été proposé aux conseils régionaux volontaires de coordonner la mise en œuvre territoriale du plan, sous réserve qu’ils s’engagent à reconduire leur effort propre de formation 2015, en volume et en montant. L’État, de son côté, assure une compensation à hauteur de 3 000 € pour chaque formation supplémentaire. Le Fonds Paritaire de Sécurisation des Parcours Professionnels a apporté un concours de 119 millions d’euros au financement de ce plan par l’augmentation de son effort financier à destination de la formation des demandeurs d’emploi en 2016. Les conseils régionaux ont confié à Pôle emploi la réalisation opérationnelle d’une partie des formations, tout en en gardant une autre partie en gestion directe. Les inscriptions pouvant avoir lieu jusqu’au 31 décembre 2016, les entrées en formation se poursuivront sur les tout premiers mois de 2017. L’aide de l’État au titre du plan se décompose en quatre versements, dont une première avance versée dès l’été 2016, et un solde définitif, qui ne pourra intervenir qu’en cours d’année 2017, et qui sera ajusté au vu des entrées effectives en formation et des dépenses réellement engagées par les régions., Les paiements correspondants interviendront en cours d’exercice, pour partie sur des ressources 2017, pour partie sur des crédits reportés, en fonction du degré d’exécution des conventions régionales constaté à la fin de l’année 2016.
 
@@ -4400,20 +4419,20 @@ Le dispositif consiste en :
 
 L’exonération est accordée, quelles que soient la forme et la durée du contrat de travail, aux employeurs fragiles au sens de l’article L. 241-10 du code de la sécurité sociale :
 
-— les personnes âgées de 70 ans ou plus ;
+- les personnes âgées de 70 ans ou plus ;
 
-— les parents d’enfant handicapé ouvrant droit au complément de l’allocation d’éducation de l’enfant handicapé ;
+- les parents d’enfant handicapé ouvrant droit au complément de l’allocation d’éducation de l’enfant handicapé ;
 
-— les personnes titulaires de la prestation de compensation du handicap (PCH) ;
+- les personnes titulaires de la prestation de compensation du handicap (PCH) ;
 
 <!-- p. 137 -->
 <!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 137 -->
 
-— les personnes percevant une majoration pour tierce personne au titre d’une invalidité ;
+- les personnes percevant une majoration pour tierce personne au titre d’une invalidité ;
 
-— les personnes âgées bénéficiant de la prestation spécifique dépendance – PSD (prestation versée aux personnes dépendantes avant la mise en place de l’ allocation personnalisée d’autonomie – APA) ;
+- les personnes âgées bénéficiant de la prestation spécifique dépendance – PSD (prestation versée aux personnes dépendantes avant la mise en place de l’ allocation personnalisée d’autonomie – APA) ;
 
-— les personnes remplissant la condition de perte d’autonomie requise pour prétendre à l’APA, indépendamment de l’âge et des ressources (GIR 1 à 4).
+- les personnes remplissant la condition de perte d’autonomie requise pour prétendre à l’APA, indépendamment de l’âge et des ressources (GIR 1 à 4).
 
 L’exonération est non cumulable avec la déduction forfaitaire patronale (2 € par heure de travail effectuée) accordée aux particuliers employeurs ainsi qu’avec le complément de libre choix du mode de garde de la prestation d’accueil du jeune enfant (PAJE) versé au titre de la garde à domicile.
 
@@ -4454,7 +4473,7 @@ Cette dépense constitue en nomenclature un transfert aux entreprises ou aux col
 
 Les crédits prévus, soit 23,1 M€ en autorisations d’engagement et 23,1 M€ en crédits de paiement, doivent permettre de financer les dispositifs suivants : — le nouvel accompagnement pour la création et la reprise d’entreprise (NACRE), pour un montant de 1,1 M€ en autorisations d’engagement et de 1,1, M€ en crédits de paiement ; — le fonds de cohésion sociale pour un montant de 22 M€ en autorisations d’engagement et en crédits de paiement,
 
-### ● Le nouvel accompagnement pour la création et la reprise d’entreprise (NACRE)
+- Le nouvel accompagnement pour la création et la reprise d’entreprise (NACRE)
 
 L’article 7 de la loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République prévoit le transfert aux régions, au 1er janvier 2017, des droits et obligations attachés aux actions d’accompagnement à la création et à la reprise d’entreprise, prévues aux articles L. 5 141-5 et L. 5 522-21 du code du travail.
 
@@ -4462,7 +4481,7 @@ La dotation budgétaire au PLF 2017 d’un montant de 1,1 M€ en autorisations 
 
 Ces dépenses constituent un transfert aux entreprises.
 
-### ● Le fonds de cohésion sociale
+### Le fonds de cohésion sociale
 
 Le fonds de cohésion sociale (FCS) a été créé par la loi de programmation pour la cohésion sociale (article 80-III) du 18 janvier 2005 dans le cadre du volet emploi du plan de cohésion sociale. Il a pour objet de « garantir à des fins sociales des prêts à des personnes physiques ou morales et des prêts à des chômeurs ou titulaires des minima sociaux créant leur entreprise » dans le but de faciliter l’accès au crédit bancaire des publics en difficulté. La gestion des crédits affectés au FCS est confiée par mandat à la Caisse des Dépôts et Consignations (CDC).
 
@@ -4472,18 +4491,17 @@ Le FCS intervient, soit en dotant des fonds de garantie existants soit par engag
 
 Les crédits prévus en PLF 2017 s’élèvent à 22 M€ en autorisations d’engagement et en crédits de paiement répartis comme suit :
 
-—  8,7 M€ au titre de la garantie pour les prêts associés au dispositif Nacre ainsi que la garantie qui peut être mise en
-
-place pour les prêts accordés dans le cadre des actions d’accompagnement et de conseil prévues aux articles L. 5 141-5 et L. 5 522-21 du code du travail ;
+- 8,7 M€ au titre de la garantie pour les prêts associés au dispositif Nacre ainsi que la garantie qui peut être mise en place pour les prêts accordés dans le cadre des actions d’accompagnement et de conseil prévues aux articles L. 5 141-5 et L. 5 522-21 du code du travail ;
 
 <!-- p. 139 -->
 <!-- entete-page: PLF 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l’emploi 139 -->
 
-—  11,3 M€ au titre de la garantie des microcrédits professionnels ; —  2 M€ au titre de la garantie des microcrédits sociaux.
+- 11,3 M€ au titre de la garantie des microcrédits professionnels ;
+- 2 M€ au titre de la garantie des microcrédits sociaux.
 
 Ces dépenses constituent, en nomenclature, un transfert aux entreprises.
 
-### ● Aide aux chômeurs créateurs ou repreneurs d’entreprise (ACCRE)
+- Aide aux chômeurs créateurs ou repreneurs d’entreprise (ACCRE)
 
 L’ACCRE est un dispositif de soutien à la création et à la reprise d’entreprise par des demandeurs d’emploi.
 
@@ -4495,19 +4513,19 @@ La personne qui relève du régime micro-social prévu à l’article L. 133-6-8
 
 Le public visé est le suivant :
 
-— demandeurs d’emploi indemnisés par un régime d’assurance ou susceptibles de l’être ;
+- demandeurs d’emploi indemnisés par un régime d’assurance ou susceptibles de l’être ;
 
-— demandeurs d’emploi non indemnisés inscrits à Pôle emploi pendant six mois au cours des dix-huit derniers mois ;
+- demandeurs d’emploi non indemnisés inscrits à Pôle emploi pendant six mois au cours des dix-huit derniers mois ;
 
-— bénéficiaires de minima sociaux ou leurs conjoints, pacsés ou concubins : revenu de solidarité active (RSA), allocation de solidarité spécifique (ASS) ;
+- bénéficiaires de minima sociaux ou leurs conjoints, pacsés ou concubins : revenu de solidarité active (RSA), allocation de solidarité spécifique (ASS) ;
 
-— salariés reprenant leur entreprise en redressement, liquidation judiciaire ou sauvegarde ;
+- salariés reprenant leur entreprise en redressement, liquidation judiciaire ou sauvegarde ;
 
-— bénéficiaires d’un contrat d’appui au projet d’entreprise ;
+- bénéficiaires d’un contrat d’appui au projet d’entreprise ;
 
-— personnes physiques créant une entreprise implantée en zones urbaines sensibles ;
+- personnes physiques créant une entreprise implantée en zones urbaines sensibles ;
 
-— bénéficiaires du complément de libre choix d’activité (CLCA).
+- bénéficiaires du complément de libre choix d’activité (CLCA).
 
 Jusqu’à présent, cette exonération ne faisait pas l’objet d’une compensation par l’État. Or, s’agissant d’une exonération ciblée de cotisations sociales à visée d’emploi et conformément aux principes structurant les relations entre l’État et la sécurité sociale, cette mesure sera intégrée, à compter du 1er janvier 2017, au champ des exonérations faisant l’objet d’une compensation aux régimes de sécurité sociale.
 
@@ -4524,7 +4542,7 @@ Les crédits prévus pour le développement des nouvelles formes d’emploi s’
 <!-- p. 140 -->
 <!-- entete-page: 140 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ● Les conventions pour la promotion de l’emploi (CPE)
+### Les conventions pour la promotion de l’emploi (CPE)
 
 Elles visent à soutenir la création d’un environnement favorable au développement : — des services et activités d’appui à la création d’entreprises ; — du secteur de l’insertion par l’activité économique ; — des formes atypiques ou novatrices d’emplois d’activités ou d’organisation du travail.
 
@@ -4532,7 +4550,7 @@ Les bénéficiaires des interventions retenues sont en priorité les publics fra
 
 Les crédits prévus en PLF pour 2017 sont de 4,36 M€ en autorisations d’engagement et en crédits de paiement et se répartissent de la manière suivante : — 1,36 M€ en autorisations d’engagement et en crédits de paiement des associations têtes de réseaux ; — 3 M€ en autorisations d’engagement et en crédits de paiement au titre du financement de l’aide versée aux groupements d’employeurs pour l’insertion et la qualification qui organisent, dans le cadre du contrat de professionnalisation, des parcours d’insertion et de qualification (cf. article D. 6325-23 du code du travail relatif au contrat de professionnalisation)
 
-### ● Les dispositifs locaux d’accompagnement (DLA)
+### Les dispositifs locaux d’accompagnement (DLA)
 
 Les DLA sont des structures qui assurent des services d’accompagnement professionnel destinés à la consolidation technique et financière des employeurs associatifs et de l’insertion par l’activité économique. L’activité du DLA, délimitée dans sa durée, comporte cinq étapes : l’accueil, le diagnostic, l’élaboration d’un plan d’accompagnement, la mise en œuvre de l’accompagnement et le suivi de l’accompagnement.
 
@@ -4542,7 +4560,7 @@ Les crédits prévus en PLF pour 2017 s’établissent à 10,4 M€ en autorisat
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### ● Les crédits d’ingénierie et de conseil en promotion de l’emploi
+- Les crédits d’ingénierie et de conseil en promotion de l’emploi
 
 Ces crédits permettent le financement d’actions spécifiques auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi, ainsi que le financement d’études ou de conseils réalisées pour la délégation générale à l’emploi et à la formation professionnelle.
 
@@ -4550,7 +4568,7 @@ Les crédits prévus en PLF 2017 sont de 0,43 M€ en autorisations d’engageme
 
 Ces dépenses constituent un transfert aux entreprises.
 
-### ● Les subventions de promotion de l’emploi
+### Les subventions de promotion de l’emploi
 
 Les subventions de promotion de l’emploi ont pour objet de permettre le financement d’actions spécifiques et ponctuelles (mobilisation des partenaires, expérimentation d’actions innovantes) auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi, de la lutte contre la précarité et la promotion de l’emploi.
 
@@ -4567,7 +4585,7 @@ Les dispositifs relatifs à la création d’entreprise outre-mer sont les suiva
 
 Les crédits prévus au titre de ces dispositifs s’élèvent à 1 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● Le projet initiative jeune (PIJ création)
+### Le projet initiative jeune (PIJ création)
 
 Le dispositif du PIJ-création bénéficie aux jeunes âgés de dix-huit à trente ans qui créent ou reprennent une entreprise dont le siège ou l’établissement principal se trouve dans un département d’outre-mer, à Saint-Barthélemy, à Saint Martin, Saint Pierre-et-Miquelon et Mayotte et dont ils assurent la direction effective. Il consiste en une aide financière en capital, exonérée de charges sociales ou fiscales. Le montant maximum de l’aide est de 7 317 €. Ce montant est déterminé en fonction des caractéristiques financières du projet et du nombre de personnes physiques bénéficiaires de l’aide (plusieurs associés peuvent, s’ils remplissent les conditions, bénéficier chacun de l’aide). Le dispositif est géré par l’ASP, sauf pour Saint-Pierre-et-Miquelon, où les crédits sont directement versés par l’État.
 
@@ -4575,7 +4593,7 @@ Une dotation de 0,5 M€ en autorisations d’engagement et en crédits de paiem
 
 Ces dépenses constituent un transfert aux autres collectivités
 
-### ● Les primes à la création d’emploi et les primes à la création d’emploi des jeunes (PEJ) de Mayotte
+- Les primes à la création d’emploi et les primes à la création d’emploi des jeunes (PEJ) de Mayotte
 
 Les primes à la création d’emploi sont versées aux employeurs dans les départements d’outre-mer, à Saint-Pierre-et-Miquelon et à Mayotte, après agrément préfectoral, pour chaque emploi créé par les entreprises remplissant les conditions d’entrée dans le dispositif. Le montant total de l’aide est de 34 650 € avec des versements dégressifs sur dix ans.
 
@@ -4658,13 +4676,13 @@ Il a pour mission d’élaborer, de capitaliser et de diffuser l’information e
 
 La tutelle de l’État sur Centre INFFO prend la forme d’une contractualisation pluri-annuelle. Un nouveau contrat d’objectifs et de moyens (COM) a été signé début 2016. Ce nouveau COM s’articule autour de quatre axes stratégiques :
 
-— contribuer au développement de la formation sur l’ensemble du territoire national,
+- contribuer au développement de la formation sur l’ensemble du territoire national,
 
-— accompagner la dématérialisation du secteur de la formation,
+- accompagner la dématérialisation du secteur de la formation,
 
-— participer activement à l’information et au soutien des personnes bénéficiaires finales de la formation et du développement des compétences,
+- participer activement à l’information et au soutien des personnes bénéficiaires finales de la formation et du développement des compétences,
 
-— renforcer la professionnalisation et l’information des acteurs des ressources humaines, de l’emploi, de l’orientation et de la formation.
+- renforcer la professionnalisation et l’information des acteurs des ressources humaines, de l’emploi, de l’orientation et de la formation.
 
 Le COM 2016-2019 prévoit également le développement des ressources propres de Centre INFFO, ainsi que la poursuite des efforts de modernisation de son organisation interne et de ses outils de gestion et de performance. Centre INFFO doit également continuer à maîtriser sa dette sociale et à réduire le niveau de ses charges.
 
@@ -5282,9 +5300,7 @@ En 2017, les crédits du programme 111 comprennent un transfert de crédits de 8
 
 Le programme SI Représentativité regroupe 3 projets nécessaires à la mesure des audiences syndicale et patronale :
 
-— le projet « MARS » mesure l’audience de la représentativité syndicale qui repose sur le traitement et l’agrégation des résultats des procès verbaux d’élections aux instances représentatives du personnel (IRP) dans les entreprises de 11 salariés et plus, — le projet « TPE » mesure l’audience syndicale avec un scrutin dans les très petites entreprises et employés à domicile, — le projet « Représentativité patronale » mesure l’audience patronale au travers des adhésions des entreprises
-
-aux organisations patronales.
+- le projet « MARS » mesure l’audience de la représentativité syndicale qui repose sur le traitement et l’agrégation des résultats des procès verbaux d’élections aux instances représentatives du personnel (IRP) dans les entreprises de 11 salariés et plus, — le projet « TPE » mesure l’audience syndicale avec un scrutin dans les très petites entreprises et employés à domicile, — le projet « Représentativité patronale » mesure l’audience patronale au travers des adhésions des entreprises aux organisations patronales.
 
 <!-- p. 165 -->
 <!-- entete-page: PLF 2017 Amélioration de la qualité de l’emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 165 -->
@@ -5646,7 +5662,7 @@ Durant l’exercice 2017, l’ANACT poursuivra la mise en œuvre des orientation
 
 #### L’ANACT concentrera principalement son action sur les priorités suivantes :
 
-— L’amélioration des conditions de travail au travers des 3 thématiques prioritaires fixées par les pouvoirs publics :
+- L’amélioration des conditions de travail au travers des 3 thématiques prioritaires fixées par les pouvoirs publics :
 
 \1. Favoriser et accompagner les expérimentations en matière de qualité de vie au travail (QVT). Il s’agit, quel que soit le sujet travaillé, d’intégrer les questions de conditions de travail dans une approche large et ouverte qui invite à faire le lien entre la performance des organisations du travail et amélioration des conditions de travail. Pour rappel, l’accord national interprofessionnel (ANI) QVT du 19 juin 2013 a fait de l’ANACT un acteur clé de sa mise en œuvre, notamment en matière de sensibilisation des acteurs régionaux, d’identification des terrains propices et d’évaluation de la démarche QVT.
 
@@ -5661,7 +5677,7 @@ Il s’agit de promouvoir des méthodologies, d’élaborer des solutions opéra
 
 Il s’agira de valoriser des démarches de prévention de l’exposition à des facteurs de pénibilité afin de contribuer à la promotion d’un travail de qualité et à la qualité des parcours professionnels. L’évaluation de l’expérimentation menée depuis deux ans en partenariat avec la branche AT-MP (CNAMTS, CARSAT et INRS) et la CNAV dans des entreprises combinant une forte sinistralité et un taux élevé de travailleurs seniors permettra de développer la capitalisation et le déploiement d’une offre de services globale, en cohérence avec une des actions du PST 3. Cette offre de services devrait permettre aux entreprises de pouvoir faire un état des lieux, d’identifier des pistes de progrès et d’élaborer un plan d’action pour le développement d’une politique de prévention durable.
 
-— La montée en compétence des acteurs de l’entreprise sur les questions de management de travail : L’amélioration des conditions de travail passe nécessairement par la montée en compétence des acteurs de l’entreprise sur les questions de management du travail. La diffusion de connaissances et d’une culture de la prévention des risques professionnels et de l’amélioration des conditions de travail constitue, grâce à la formation, la seule garantie de l’appropriation réelle de la réglementation en santé sécurité au travail. Dans ce cadre, l’ANACT poursuivra le développement de l’initiative intitulée « Faire école » qui vise à outiller les managers et d’une ingénierie de formation visant à la fois la formation initiale et la formation continue.
+- La montée en compétence des acteurs de l’entreprise sur les questions de management de travail : L’amélioration des conditions de travail passe nécessairement par la montée en compétence des acteurs de l’entreprise sur les questions de management du travail. La diffusion de connaissances et d’une culture de la prévention des risques professionnels et de l’amélioration des conditions de travail constitue, grâce à la formation, la seule garantie de l’appropriation réelle de la réglementation en santé sécurité au travail. Dans ce cadre, l’ANACT poursuivra le développement de l’initiative intitulée « Faire école » qui vise à outiller les managers et d’une ingénierie de formation visant à la fois la formation initiale et la formation continue.
 
 Au-delà des priorités rappelées ci-dessus, l’ANACT interviendra surles autres objectifs recensés dans le COP : Orienter le processus de production des méthodes et outils pour mieux répondre aux attentes des cibles, notamment les TPE/PME. Il s’agit de démultiplier l’action du réseau ANACT-ARACT visant à rompre l’isolement des entreprises, par la mutualisation des efforts, la recherche d’acteurs-relais, le choix d’approches sectorielles et territoriales. Poursuivre l’accompagnement du réseau dans son repositionnement : pour rappel depuis 2015, le réseau des ARACT s’est engagé dans une réforme territoriale, à l’instar de celle de l’État, qui deviendra effective au 01/01/2017 avec la création de 17 ARACT issues de la fusion des 26 associations. Il s’agit donc de viser un repositionnement stratégique du réseau, par la conclusion de partenariats (avec des acteurs institutionnels, des structures paritaires ou des acteurs privés) qui soient cohérents au niveau national et régional (dans le cadre de la mise en œuvre du PST et des PRST). Dans ce cadre, la notion de ‘faire réseau’ et le rôle d’animateur de réseau confié à l’ANACT sont au cœur de la rénovation du réseau.
 
@@ -5690,15 +5706,11 @@ Le 3 e  Plan Santé au Travail : Sollicitée en 2015 pour participer à l’éla
 
 -Impulser et piloter une offre régionale de services en matière de qualité de vie au travail, notamment en direction des TPE-PME.
 
-— Élaborer des solutions permettant le maintien en emploi des travailleurs atteints de maladies chroniques
-
-évolutives.
+- Élaborer des solutions permettant le maintien en emploi des travailleurs atteints de maladies chroniques évolutives.
 
 ### Axe 3 : Renforcer le dialogue social et les ressources de la politique de prévention en structurant un système d’acteurs, notamment en direction des TPE-PME
 
-— Développer à destination de toutes les régions une méthodologie de regroupement des données permettant
-
-d’établir un diagnostic territorial opérationnel et l’animer.
+- Développer à destination de toutes les régions une méthodologie de regroupement des données permettant d’établir un diagnostic territorial opérationnel et l’animer.
 
 ### L’action du réseau ANACT-ARACT se développe aussi à l’interface des champs travail et emploi
 
@@ -5708,12 +5720,12 @@ La DGT et la DGEFP ont un intérêt commun à mobiliser le réseau ANACT-ARACT p
 
 Indépendamment des activités conduites dans le cadre des partenariats conventionnés et des actions menées dans le cadre des politiques nationales, le réseau ANACT-ARACT s’attachera à investir deux grandes thématiques porteuses d’enjeux majeurs au cœur du monde du travail :
 
-— La transformation numérique : sujet émergent qui s’inscrit dans le cadre de la mise en œuvre du rapport Mettling (« Transformation numérique et vie au travail ») et de la feuille de route issue de la Conférence Sociale de 2015 qui désignent le réseau ANACT-ARACT pour appuyer les entreprises dans leurs réflexions sur les sujets d’organisation et de conditions de travail liés au numérique : appui à la construction de cadres juridiques, conventionnels et RH pour renouveler la réflexion sur le rapport entre la productivité du travail à l’heure du numérique et la santé-sécurité au travail ; explorer les possibilités offertes en matière d’innovation sociale et organisationnelle au travail par les nouvelles technologies de l’information ; appuyer la transformation numérique des TPE/PME ; travailler à l’usage des données dans l’action publique de prévention/promotion de la santé au travail (cartographies).
+- La transformation numérique : sujet émergent qui s’inscrit dans le cadre de la mise en œuvre du rapport Mettling (« Transformation numérique et vie au travail ») et de la feuille de route issue de la Conférence Sociale de 2015 qui désignent le réseau ANACT-ARACT pour appuyer les entreprises dans leurs réflexions sur les sujets d’organisation et de conditions de travail liés au numérique : appui à la construction de cadres juridiques, conventionnels et RH pour renouveler la réflexion sur le rapport entre la productivité du travail à l’heure du numérique et la santé-sécurité au travail ; explorer les possibilités offertes en matière d’innovation sociale et organisationnelle au travail par les nouvelles technologies de l’information ; appuyer la transformation numérique des TPE/PME ; travailler à l’usage des données dans l’action publique de prévention/promotion de la santé au travail (cartographies).
 
 <!-- p. 178 -->
 <!-- entete-page: 178 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OPÉRATEURS PLF 2017 -->
 
-— La conception des systèmes de travail : sujet corollaire à celui de la transformation numérique laquelle induit de fait la mutation des systèmes productifs et de l’organisation du travail.
+- La conception des systèmes de travail : sujet corollaire à celui de la transformation numérique laquelle induit de fait la mutation des systèmes productifs et de l’organisation du travail.
 
 ### FINANCEMENT DE L’ÉTAT
 
@@ -5889,11 +5901,11 @@ Le PST3 est structuré autour de 2 axes stratégiques principaux et d’1 axe «
 
 ### Axe 3 : Renforcer le dialogue social et les ressources de la politique de prévention en structurant un système d’acteurs, notamment en direction des TPE-PME
 
-— Recenser, rationaliser et harmoniser les données existantes en matière de veille, d’expertise et de vigilance en santé sécurité au travail afin d’en améliorer l’exploitation et la mise à disposition des acteurs de la prévention
+- Recenser, rationaliser et harmoniser les données existantes en matière de veille, d’expertise et de vigilance en santé sécurité au travail afin d’en améliorer l’exploitation et la mise à disposition des acteurs de la prévention
 
-— Poursuivre la mise en cohérence et le renforcement de la programmation stratégique de la recherche en santé au travail.
+- Poursuivre la mise en cohérence et le renforcement de la programmation stratégique de la recherche en santé au travail.
 
-— Développer la recherche sur plusieurs thèmes prioritaires
+- Développer la recherche sur plusieurs thèmes prioritaires
 
 Pour 2017, les orientations en santé travail s’inscrivent dans la continuité des travaux de recherche menés les années antérieures, on distingue trois types d’activités :
 
@@ -5967,11 +5979,11 @@ En 2017, dans le double contexte de maîtrise de la dépense publique et de mise
 
 Dans ce cadre, plusieurs priorités orienteront les actions en 2017 :
 
-— au titre du déploiement de la réforme des achats de l’État mise en place par le décret 2016-247 du 3 mars 2016, une nouvelle prévision d’économie d’achats ambitieuse a été fixée par la direction des achats de l’État pour la période 2016-2018 aux ministères sociaux. Sous l’égide du responsable ministériel des achats (RMA), celle-ci pourra être atteinte en optimisant les modes de gestion, en favorisant le caractère interministériel, le développement durable et le développement social ;
+- au titre du déploiement de la réforme des achats de l’État mise en place par le décret 2016-247 du 3 mars 2016, une nouvelle prévision d’économie d’achats ambitieuse a été fixée par la direction des achats de l’État pour la période 2016-2018 aux ministères sociaux. Sous l’égide du responsable ministériel des achats (RMA), celle-ci pourra être atteinte en optimisant les modes de gestion, en favorisant le caractère interministériel, le développement durable et le développement social ;
 
-— en matière de gestion des ressources humaines, 2017 marquera la poursuite de l’accompagnement de la réforme de l’inspection du travail, qui se traduira notamment par la poursuite et l’amplification du Plan de Transformation de l’Emploi des contrôleurs du travail. La réforme territoriale a eu des répercussions sur le réseau des DIRECCTE en 2016. Une attention toute particulière sera portée en 2017 sur l’accompagnement quant à son impact sur l’organisation, les conditions de travail et la formation des agents ;
+- en matière de gestion des ressources humaines, 2017 marquera la poursuite de l’accompagnement de la réforme de l’inspection du travail, qui se traduira notamment par la poursuite et l’amplification du Plan de Transformation de l’Emploi des contrôleurs du travail. La réforme territoriale a eu des répercussions sur le réseau des DIRECCTE en 2016. Une attention toute particulière sera portée en 2017 sur l’accompagnement quant à son impact sur l’organisation, les conditions de travail et la formation des agents ;
 
-— un accent particulier sera en outre porté sur les moyens d’études et de statistiques du ministère, dans un objectif d’amélioration de l’évaluation des politiques, ainsi que sur la poursuite de la modernisation et de la sécurisation des systèmes d’informations.
+- un accent particulier sera en outre porté sur les moyens d’études et de statistiques du ministère, dans un objectif d’amélioration de l’évaluation des politiques, ainsi que sur la poursuite de la modernisation et de la sécurisation des systèmes d’informations.
 
 <!-- p. 187 -->
 <!-- entete-page: PLF 2017 Conception, gestion et évaluation des politiques de l’emploi et du travail PROJET ANNUEL DE PERFORMANCES Programme n° 155 187 -->
@@ -6454,7 +6466,7 @@ En 2017, les crédits de fonctionnement du programme 155 intègrent : — un tra
 <!-- p. 202 -->
 <!-- entete-page: 202 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-— un transfert de 3 800 000 € vers le programme 150 « Formations supérieures et recherches universitaires » de la mission « Recherche et enseignement universitaire » correspondant au montant prévu pour la subvention pour charge de service public accordée au Centre d’études de l’emploi (CEE). Ce transfert s’explique par la dissolution du CEE au 1er octobre 2016 et le transfert de ses activités au Conservatoire national des arts et métiers (CNAM).
+- un transfert de 3 800 000 € vers le programme 150 « Formations supérieures et recherches universitaires » de la mission « Recherche et enseignement universitaire » correspondant au montant prévu pour la subvention pour charge de service public accordée au Centre d’études de l’emploi (CEE). Ce transfert s’explique par la dissolution du CEE au 1er octobre 2016 et le transfert de ses activités au Conservatoire national des arts et métiers (CNAM).
 
 En 2017, les crédits de titre 2 du programme 155 intègrent les transferts suivants : — un transfert sortant, à hauteur de 88 000 € (61 416 € hors CAS Pensions et 26 584 € CAS Pensions), au titre du détachement d’un membre de l’inspection du travail auprès du bureau international du travail (BIT) vers le programme 124 « Conduite et soutien des politiques sanitaires, du sport, de la jeunesse et de la vie associative » de la mission « Solidarité, insertion et égalité des chances » ; — un transfert sortant, à hauteur de 64 296 € (47 280 € hors CAS Pensions et 17 016 € CAS Pensions), au titre du renfort de la dimension interministérielle des politiques en faveur du handicap vers le programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement » ; — un transfert sortant, à hauteur de 1 031 484 € (722 017 € hors CAS Pensions et 309 467 € CAS Pensions), au titre de la compensation financière par l’État des emplois devenus vacants dans les maisons départementales des personnes handicapées (MDPH) à la suite des départs à la retraite et des retours des agents dans les services du ministère, vers le programme 157 « Handicap et dépendance » de la mission « Solidarité, insertion et égalité des chances ».
 
@@ -6483,9 +6495,7 @@ Cette baisse résulte de plusieurs facteurs :
 
 a) L’impact des schémas d’emplois 2016 et 2017 du Ministère : afin de contribuer aux créations d’emplois dans les secteurs prioritaires de l’éducation, de la sécurité et de la justice, le schéma d’emplois du Ministère du Travail, de l’emploi, de la formation professionnelle et du dialogue social a été réduit de 192 ETP dans la LFI 2016. Pour 2017, cette contribution est fixée à 164 ETPT. Cela se traduit de la manière suivante :
 
-— extension en année pleine du schéma d’emplois 2016 sur 2017 : -60 ETPT — impact du schéma d’emplois 2017 sur 2017 : -104 ETPT
-
-b) Un transfert d’emplois sortant d’1 ETPT au titre du renfort de la dimension interministérielle des politiques en faveur du handicap ; c) Une correction technique de -13 ETPT au titre de l’actualisation, par rapport à la LFI 2016, de l’extension en année pleine du schéma d’emplois 2016.
+- extension en année pleine du schéma d’emplois 2016 sur 2017 : -60 ETPT — impact du schéma d’emplois 2017 sur 2017 : -104 ETPT b) Un transfert d’emplois sortant d’1 ETPT au titre du renfort de la dimension interministérielle des politiques en faveur du handicap ; c) Une correction technique de -13 ETPT au titre de l’actualisation, par rapport à la LFI 2016, de l’extension en année pleine du schéma d’emplois 2016.
 
 ### ÉVOLUTION DES EMPLOIS
 
@@ -6573,7 +6583,10 @@ En 2017, les autorisations d’emplois de la mission « Travail et emploi » s�
 
 Ces agents contribuent à la conception et à la mise en œuvre des politiques du travail, de l’emploi et de la formation professionnelle qui visent à :
 
-— soutenir structurellement la création d’emplois ; — lutter contre le chômage et l’exclusion durable du marché du travail ; — prévoir et prévenir l’impact des restructurations et permettre aux personnes, aux entreprises et aux territoires de gérer au mieux leur reconversion ; — améliorer les conditions de l’emploi et de travail des salariés.
+- soutenir structurellement la création d’emplois ;
+- lutter contre le chômage et l’exclusion durable du marché du travail ;
+- prévoir et prévenir l’impact des restructurations et permettre aux personnes, aux entreprises et aux territoires de gérer au mieux leur reconversion ;
+- améliorer les conditions de l’emploi et de travail des salariés.
 
 Ils exercent ces missions soit directement pour les programmes de politiques publiques de la mission, soit en occupant des fonctions qui relèvent des activités mutualisées d’encadrement, de mise en œuvre et de soutien à ces mêmes programmes. Ils exercent également des activités de production et de mise en œuvre d’informations statistiques concernant l’emploi, le travail et la formation professionnelle, de conduite et de diffusion de travaux d’évaluation des politiques publiques de la mission et de développement de travaux de recherche et d’études.
 
@@ -6599,13 +6612,13 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 | FDC et ADP prévus |  |  |
 <!-- /tableau -->
 
-— CAS Pensions Les taux des contributions employeurs au compte d’affectation spéciale « Pensions » pour 2017 demeurent inchangés par rapport à ceux fixés pour 2016 (74,28 % pour les pensions de retraite des personnels civils, 126,07 % pour celles des militaires et 0,32 % pour le financement des allocations temporaires d’invalidité). L’augmentation de la contribution au CAS Pensions entre 2016 et 2017 (+1,2 M€) résulte notamment de la mise en œuvre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations (PPCR) et de la poursuite de la mise en œuvre de la loi n°2012-347 du 12 mars 2012relative à l’accès à l’emploi titulaire et à l’amélioration des conditions d’emploi des agents contractuels dans la fonction publique, à la lutte contre les discriminations et portant diverses dispositions relatives à la fonction publique.
+- CAS Pensions Les taux des contributions employeurs au compte d’affectation spéciale « Pensions » pour 2017 demeurent inchangés par rapport à ceux fixés pour 2016 (74,28 % pour les pensions de retraite des personnels civils, 126,07 % pour celles des militaires et 0,32 % pour le financement des allocations temporaires d’invalidité). L’augmentation de la contribution au CAS Pensions entre 2016 et 2017 (+1,2 M€) résulte notamment de la mise en œuvre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations (PPCR) et de la poursuite de la mise en œuvre de la loi n°2012-347 du 12 mars 2012relative à l’accès à l’emploi titulaire et à l’amélioration des conditions d’emploi des agents contractuels dans la fonction publique, à la lutte contre les discriminations et portant diverses dispositions relatives à la fonction publique.
 
-#### — CNAF
+#### CNAF
 
 Le montant de la cotisation employeur à la caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires rémunérés par le programme (taux de 5,25 %) est estimé à 14,1 M€ en 2017.
 
-#### — FNAL
+#### FNAL
 
 Le montant de la cotisation employeur au fonds national d’aide au logement (FNAL) est estimé à 1,4 M€ en 2017.
 
@@ -6698,7 +6711,10 @@ MESURES CATÉGORIELLES
 
 Les mesures catégorielles pour 2017, dont le montant total est estimé à 7,1 M €hors CAS « Pensions », concernent notamment :
 
-— le plan de requalification de l’inspection du travail, pour un coût estimé à 0,59 M€ ; — la création d’un grade à accès fonctionnel dans le corps de l’inspection du travail, pour un coût estimé à 0,01 M€ ; — la mise en œuvre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations (PPCR) pour un coût estimé à 2,77 M€ ; — l’inscription dès le PLF des crédits nécessaires au versement aux agents du Ministère d’un complément indemnitaire annuel (CIA) dans le cadre de la mise en œuvre du nouveau régime indemnitaire tenant compte des fonctions, des sujétions, de l’expertise et de l’engagement professionnel (RIFSEEP), permettant de sécuriser et d’améliorer les conditions d’attribution.
+- le plan de requalification de l’inspection du travail, pour un coût estimé à 0,59 M€ ;
+- la création d’un grade à accès fonctionnel dans le corps de l’inspection du travail, pour un coût estimé à 0,01 M€ ;
+- la mise en œuvre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations (PPCR) pour un coût estimé à 2,77 M€ ;
+- l’inscription dès le PLF des crédits nécessaires au versement aux agents du Ministère d’un complément indemnitaire annuel (CIA) dans le cadre de la mise en œuvre du nouveau régime indemnitaire tenant compte des fonctions, des sujétions, de l’expertise et de l’engagement professionnel (RIFSEEP), permettant de sécuriser et d’améliorer les conditions d’attribution.
 
 La présente répartition est indicative et pourra faire l’objet d’une actualisation en gestion dans le respect de l’enveloppe globale.
 
@@ -6729,9 +6745,9 @@ Les dépenses de titre 2 consacrées aux prestations sociales en 2017 sont estim
 
 L’item « Autres » regroupe :
 
-— les prestations d’action sociale, ministérielles et interministérielles, à hauteur de 1,7 M€. Il s’agit notamment des aides financières et secours versés à des agents rencontrant des difficultés financières exceptionnelles (montant plafonné et accord de la commission d’attribution des secours et des prêts après évaluation par un assistant social de la situation sociale de l’agent), des aides individuelles au logement, des prestations culturelles, sportives et de loisirs, des aides aux mères et aux familles, de l’allocation aux enfants handicapés et des aides individuelles aux personnes handicapées.
+- les prestations d’action sociale, ministérielles et interministérielles, à hauteur de 1,7 M€. Il s’agit notamment des aides financières et secours versés à des agents rencontrant des difficultés financières exceptionnelles (montant plafonné et accord de la commission d’attribution des secours et des prêts après évaluation par un assistant social de la situation sociale de l’agent), des aides individuelles au logement, des prestations culturelles, sportives et de loisirs, des aides aux mères et aux familles, de l’allocation aux enfants handicapés et des aides individuelles aux personnes handicapées.
 
-— d’autres prestations, notamment l’allocation de soutien familial, l’allocation de rentrée scolaire, les allocations d’invalidité temporaire et les autres risques maladie (indemnités journalières de sécurité sociale notamment).
+- d’autres prestations, notamment l’allocation de soutien familial, l’allocation de rentrée scolaire, les allocations d’invalidité temporaire et les autres risques maladie (indemnités journalières de sécurité sociale notamment).
 
 ### ACTION SOCIALE – HORS TITRE 2
 
@@ -6762,7 +6778,7 @@ Les crédits d’action sociale – hors titre 2- se composent de cinq postes :
 
 La Déclaration sociale nominative – DSN est un projet de simplification majeur qui comporte plusieurs enjeux stratégiques pour le ministère :
 
-— un enjeu de simplification pour les employeurs et les demandeurs d’emploi, — un enjeu de continuité des données récupérées par la DSN et de qualité de ces données, notamment pour la reconstitution des mouvements de main-d’œuvre et la production des statistiques d’emploi salarié (incluant l’emploi intérimaire produit par la Dares), -un enjeu pour la connaissance et l’analyse du marché du travail et pour l’évaluation des politiques publiques, — un enjeu de sécurité des flux.
+- un enjeu de simplification pour les employeurs et les demandeurs d’emploi, — un enjeu de continuité des données récupérées par la DSN et de qualité de ces données, notamment pour la reconstitution des mouvements de main-d’œuvre et la production des statistiques d’emploi salarié (incluant l’emploi intérimaire produit par la Dares), -un enjeu pour la connaissance et l’analyse du marché du travail et pour l’évaluation des politiques publiques, — un enjeu de sécurité des flux.
 
 Si sa mise en œuvre a été engagée dès l’année 2013 par le GIP Modernisation de la déclaration sociale, il est apparu qu’un effort supplémentaire pour le ministère du travail, de l’emploi, du dialogue social et de la formation professionnelle était requis pour sa généralisation. Les travaux conduits depuis 2013 ont permis de mieux évaluer les besoins nouveaux liés à un projet d’une telle ambition, en matière de traitements métiers à effectuer pour assurer la pleine substitution de la DSN aux déclarations précédentes comme en matière d’infrastructures et afin d’en garantir la bonne réception et le respect des normes de sécurité (stockage et manipulation de données personnelles et sensibles).
 
@@ -7081,15 +7097,15 @@ Cette action recouvre les dépenses de communication relevant du champ du minist
 
 Cette action regroupe trois types de dépenses.
 
-— Les dépenses de socle correspondant aux prestations venant en appui à l’activité des services. Les prestations venant en appui à l’activité des services recouvrent la production et la diffusion des supports réguliers et la gestion des vecteurs de communication transverses (sites internet et intranet, les outils de veille et abonnements à des agences de presse).
+- Les dépenses de socle correspondant aux prestations venant en appui à l’activité des services. Les prestations venant en appui à l’activité des services recouvrent la production et la diffusion des supports réguliers et la gestion des vecteurs de communication transverses (sites internet et intranet, les outils de veille et abonnements à des agences de presse).
 
 Ces dépenses de socle représentent environ 38 % de la dépense.
 
-— Les dépenses se rapportant à la conception et à la réalisation de campagnes nationales d’information.
+- Les dépenses se rapportant à la conception et à la réalisation de campagnes nationales d’information.
 
 Ces dépenses qui se rapportent à la conception et à la réalisation de campagnes nationales d’information représentent environ 50 % de la dépense.
 
-— Les dépenses relatives à l’organisation de manifestations publiques. Les principales manifestations publiques recouvrent des colloques techniques organisés par les services centraux des ministères à l’attention de publics internes ou externes et dont l’objet est de diffuser des études ou de partager des bonnes pratiques, ainsi que la participation du ministère à des salons ayant trait à l’accès à l’emploi, la création ou la reprise d’activité ou la formation professionnelle.
+- Les dépenses relatives à l’organisation de manifestations publiques. Les principales manifestations publiques recouvrent des colloques techniques organisés par les services centraux des ministères à l’attention de publics internes ou externes et dont l’objet est de diffuser des études ou de partager des bonnes pratiques, ainsi que la participation du ministère à des salons ayant trait à l’accès à l’emploi, la création ou la reprise d’activité ou la formation professionnelle.
 
 Ces dépenses représentent environ 12 % de la dépense.
 
@@ -7130,11 +7146,11 @@ Les crédits de fonctionnement (titre 31) financent les travaux menés d’une p
 
 Les crédits mobilisés en administration centrale permettent de couvrir deux grands types de dépenses :
 
-·  Dépenses du socle statistique (40 %)
+- Dépenses du socle statistique (40 %)
 
 Il s’agit des coûts de production et de diffusion de données statistiques conjoncturelles, utiles aux ministères comme aux acteurs économiques et sociaux (enquêtes sur l’activité et les conditions d’emploi de la main-d’œuvre, suivi des bénéficiaires des politiques de l’emploi et de la formation professionnelle, déclarations de mouvements de main-d’œuvre, suivi de l’emploi intérimaire, enquête sur le retour à l’emploi des demandeurs d’emploi…). En 2016, la DARES a engagé un effort important pour le déploiement de la Déclaration sociale nominative (DSN) qui vient se substituer à certaines modalités de collecte de données existantes. En 2017, elle poursuivra cet investissement majeur par la mobilisation des crédits de paiement correspondants.
 
-·  Dépenses destinées aux études et à la recherche sur le champ des politiques publiques du travail, de l’emploi et de la formation professionnelle (60 %)
+- Dépenses destinées aux études et à la recherche sur le champ des politiques publiques du travail, de l’emploi et de la formation professionnelle (60 %)
 
 Afin d’éclairer le débat économique et social et d’apporter un appui à la conception et la mise en œuvre des politiques publiques relevant des champs de compétence du ministère, la DARES conduit ou diligente des travaux d’évaluation, d’études et de recherche, dont certains s’appuient sur des enquêtes statistiques reconnues d’intérêt général. Ces crédits correspondent à des opérations dont la réalisation est pour tout ou partie confiée à des équipes de chercheurs ou à des prestataires. En 2017, les activités d’évaluation de politiques publiques porteront en particulier sur l’évaluation du Plan 500 000 formations, du Compte Personnel de Formation (CPF) et du Conseil en Evolution Professionnelle(CEP) et l’évaluation de l’expérimentation territoriale visant à résorber le chômage de longue durée. La DARES conduira la mise en œuvre du fichier TRAJAM qui vise notamment à suivre la Garantie européenne pour la Jeunesse. Un appel à projet de recherche sur les risques psychosociaux sera également lancé.
 
@@ -7162,7 +7178,9 @@ Politique des ressources humaines
 
 Cette action regroupe l’ensemble des dépenses de personnel hors masse salariale dont :
 
-— les dépenses de formation et d’action sociale de l’ensemble des personnels rémunérés par le programme ; — les frais liés à la médecine de prévention et actions liées aux conditions de travail ; — les dépenses de remboursement des personnels mis à disposition des ministères et de gratification des stagiaires.
+- les dépenses de formation et d’action sociale de l’ensemble des personnels rémunérés par le programme ;
+- les frais liés à la médecine de prévention et actions liées aux conditions de travail ;
+- les dépenses de remboursement des personnels mis à disposition des ministères et de gratification des stagiaires.
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7390,15 +7408,15 @@ Créé par le décret n°2005-1555, l’INTEFP est un établissement public de l
 
 Dans un contexte marqué par d’importantes réformes législative (loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels) et organisationnelles (réforme territoriale, poursuite du projet « Ministère fort »), un contrat d’objectifs et de performance, élaboré pour la période 2016-2018, définit les orientations stratégiques de l’INTEFP autour de cinq axes structurants :
 
-— Être acteur de la professionnalisation des agents et cadres du ministère en charge du travail, de l’emploi, de la formation professionnelle et du dialogue social, au niveau central comme déconcentré ;
+- Être acteur de la professionnalisation des agents et cadres du ministère en charge du travail, de l’emploi, de la formation professionnelle et du dialogue social, au niveau central comme déconcentré ;
 
-— Accompagner les politiques publiques en tant qu’opérateur de formation continue du ministère, en mettant en œuvre l’offre nationale de formation ;
+- Accompagner les politiques publiques en tant qu’opérateur de formation continue du ministère, en mettant en œuvre l’offre nationale de formation ;
 
-— Accompagner les processus de transformation internes et externes des services ;
+- Accompagner les processus de transformation internes et externes des services ;
 
-— Associer les partenaires contribuant aux politiques publiques auxquelles participe le ministère et devenir un opérateur de référence en renforçant les partenariats stratégiques et en développant une offre de service reconnue, y compris au niveau interministériel, interinstitutionnel et à l’international ;
+- Associer les partenaires contribuant aux politiques publiques auxquelles participe le ministère et devenir un opérateur de référence en renforçant les partenariats stratégiques et en développant une offre de service reconnue, y compris au niveau interministériel, interinstitutionnel et à l’international ;
 
-— Optimiser la gestion des moyens de l’établissement, notamment sur le plan immobilier, dans une démarche de modernisation du cadre financier et comptable de l’opérateur.
+- Optimiser la gestion des moyens de l’établissement, notamment sur le plan immobilier, dans une démarche de modernisation du cadre financier et comptable de l’opérateur.
 
 <!-- p. 224 -->
 <!-- entete-page: 224 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OPÉRATEURS PLF 2017 -->

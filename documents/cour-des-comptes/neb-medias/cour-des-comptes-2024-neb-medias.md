@@ -1433,9 +1433,7 @@ En octobre 2021, le Président de la République a annoncé un nouveau Plan inte
 
 La réalisation de cette ambition se décline selon trois volets :
 
-- une stratégie d’accélération pour l’innovation dans les industries culturelles et créatives
-
-(ICC) ;
+- une stratégie d’accélération pour l’innovation dans les industries culturelles et créatives (ICC) ;
 
 - la Grande Fabrique de l’image, dédié aux studios de production et aux formations dans les domaines de l’image et du son ;
 

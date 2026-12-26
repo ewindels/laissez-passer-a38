@@ -1709,11 +1709,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 503 378 677 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2282,7 +2278,9 @@ La consommation des crédits s’est élevée à -243 850,25 € en autorisation
 
 ##### 1.1.8. Expérimentations
 
-Depuis 2019, trois dispositifs expérimentaux, retenus dans le cadre de la Stratégie nationale de prévention et de lutte contre la pauvreté puis du Pacte des Solidarités depuis 2023, au sein de l’axe 2 « Amplifier la politique d’accès à l’emploi pour tous » dans l’objectif de renforcer la qualité des parcours et le ciblage des publics les plus éloignés de l’emploi, en lien notamment avec la réforme France Travail, bénéficient d’un appui financier spécifique du ministère chargé du travail et de l’emploi, visant à soutenir leur essaimage au niveau national. Les expérimentations ont poursuivi leur développement en 2025 dans un contexte de réflexion autour de leurs modalités de pérennisation. . • Convergence
+Depuis 2019, trois dispositifs expérimentaux, retenus dans le cadre de la Stratégie nationale de prévention et de lutte contre la pauvreté puis du Pacte des Solidarités depuis 2023, au sein de l’axe 2 « Amplifier la politique d’accès à l’emploi pour tous » dans l’objectif de renforcer la qualité des parcours et le ciblage des publics les plus éloignés de l’emploi, en lien notamment avec la réforme France Travail, bénéficient d’un appui financier spécifique du ministère chargé du travail et de l’emploi, visant à soutenir leur essaimage au niveau national. Les expérimentations ont poursuivi leur développement en 2025 dans un contexte de réflexion autour de leurs modalités de pérennisation. .
+
+- Convergence
 
 Cette expérimentation vise à adapter et renforcer l’accompagnement des personnes en situation de grande exclusion qui cumulent un nombre important de freins lourd à l’emploi (problèmes de logement, de santé, d’accès aux droits, absence de projet professionnel cohérent et crédible, inactivité prolongée, mauvaise maîtrise de la langue française). Cette expérimentation permet aux bénéficiaires d’accéder à l’IAE au sein d’ateliers et chantiers d’insertions (ACI) et de disposer d’un accompagnement global et renforcé, permettant d’améliorer de manière significative leur situation sociale et leur bien-être, préalable indispensable à leur insertion professionnelle.
 
@@ -2293,7 +2291,7 @@ En 2025, l’exécution Chorus de l’expérimentation Convergence est de 5,46 M
 <!-- p. 69 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
-##### • SEVE Emploi
+##### SEVE Emploi
 
 Il s’agit d’un dispositif porté au niveau national par la Fédération des Acteurs de la Solidarité (FAS) qui vise à renforcer le retour à l’emploi durable de salariés en insertion en passant par la formation-action de SIAE aux techniques de médiation active pour l’emploi. La médiation active repose sur la mise en situation professionnelle des salariés en insertion dans des entreprises de droit commun afin de valoriser in situ la qualité de leur travail et de favoriser l’expression de besoins réciproques d’emploi.
 
@@ -2303,7 +2301,7 @@ Le programme SEVE 3 a bénéficié à 33 SIAE en 2025. En 2025, l’exécution C
 
 Le dernier rapport d’évaluation, transmis par l’association en juillet 2023, démontre l’impact du programme SEVE sur les salariés en transition. Les SIAE formées à la méthode SEVE obtiennent un taux de sortie en emploi durable plus important que les SIAE non SEVE (4 à 5 points plus élevé). Ces résultats s’expliquent notamment par le fait que les structures engagées dans SEVE proposent en moyenne deux fois plus d’immersions en entreprise que les structures non SEVE.
 
-##### • Travail alternatif payé à la journée (TAPAJ)
+##### Travail alternatif payé à la journée (TAPAJ)
 
 TAPAJ est un programme d’insertion globale à seuils adaptés (approche graduelle et globale) à destination des jeunes entre 16 et 25 ans en situation de très grande précarité, désocialisés et souffrant de problèmes d’addiction. Ce programme est mis en place par des dispositifs médico-sociaux spécialisés en addictologie.
 
@@ -4825,11 +4823,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 4 304 191 699 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7632,11 +7626,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 10 692 556 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9670,11 +9660,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 215 465 293 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

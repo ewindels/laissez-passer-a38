@@ -372,7 +372,7 @@ janvier 2022, sous réserve de l’accord de la Commission européenne à qui ce
 
 - la régulation, en lien avec l’Arcep, de l’activité de portage de presse qui passera, dans un premier temps, par la signature d’un protocole avec les réseaux de portage et un conventionnement qui conditionnera les aides reçues ;
 
-### • la création d’un Observatoire de la qualité de la distribution de la presse abonnée, couvrant à la fois le postage et le portage, réunissant les représentants de la presse et de La Poste.
+- la création d’un Observatoire de la qualité de la distribution de la presse abonnée, couvrant à la fois le postage et le portage, réunissant les représentants de la presse et de La Poste.
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Presse et médias Programme n° 180 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
@@ -1036,7 +1036,7 @@ Les « aides à la modernisation » regroupent les dispositifs destinés à fa
 
 ### *SOUS-ACTION 01 : AIDES À LA DIFFUSION (101,7 M€)
 
-### • Sous-action n° 1-1 : Aide à la distribution de la presse (26,50 M€ +62,3 M€)
+- Sous-action n° 1-1 : Aide à la distribution de la presse (26,50 M€ +62,3 M€)
 
 Dans ses conclusions, remises au Gouvernement en avril 2020 Emmanuel Giannesini, conseiller maître à la Cour des comptes, saisi d’une mission sur la réforme du transport postal de la presse, a proposé une réforme globale du transport de la presse visant à la réduction des volumes de presse postés en J+1 au profit du portage, à la stabilisation des tarifs, ainsi qu’à la création d’une nouvelle aide à l’exemplaire à double barème. Sous réserve de l’accord des autorités européennes, cette réforme doit entrer en vigueur à compter du 1er janvier 2022.
 
@@ -1102,7 +1102,7 @@ En 2022, le montant de l’aide (liquidée sur la base des données de portage 2
 
 2 Définies sur les mêmes bases juridiques que l’aide à l’exemplaire posté.
 
-### • Sous-action n° 1-2 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse (12,89 M€)
+- Sous-action n° 1-2 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse (12,89 M€)
 
 En complément de l’aide au portage, le souhait de renforcer le soutien au développement de ce mode de distribution s’est traduit par l’adoption, en loi de finances rectificative du 20 avril 2009, d’un dispositif d’appui à l’activité des vendeurs-colporteurs (VCP) et porteurs de presse. La mesure conduit à compenser à la Sécurité sociale l’exonération de charges patronales sur les rémunérations des VCP et porteurs, ce qui permet de mettre fin aux situations de « travail dissimulé » et d’accompagner l’aide au portage.
 
@@ -1125,7 +1125,7 @@ L’exonération de cotisations patronales représente pour 2022 un taux de 20,9
 
 ### SOUS-ACTION 02 : AIDES AU PLURALISME (22,03 M€)
 
-### • Sous-action n° 2-1 : Aide aux publications nationales d’information politique et générale à faibles ressources publicitaires (13,16 M€)
+- Sous-action n° 2-1 : Aide aux publications nationales d’information politique et générale à faibles ressources publicitaires (13,16 M€)
 
 L’aide aux publications nationales d’information politique et générale à faibles ressources publicitaires vise à soutenir, d’une part, les titres qui bénéficient structurellement de recettes publicitaires faibles compte tenu de leur positionnement éditorial et, d’autre part, les titres qui traversent de façon conjoncturelle des difficultés financières.
 
@@ -1186,7 +1186,7 @@ Le montant de crédits alloués en totalité en 2022 aux deux sections du fonds 
 | TOTAL | 47 | 4 000 000 € | 85 106 € |
 <!-- /tableau -->
 
-### • Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces (1,40 M€)
+- Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces (1,40 M€)
 
 L’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces (QFRPA) a pour objet de concourir au maintien du pluralisme et à la préservation de l’indépendance des titres concernés.
 
@@ -1213,7 +1213,7 @@ Le nombre de titres bénéficiaires s’est établi à 13 en 2020, comme en 2019
 <!-- p. 44 -->
 <!-- entete-page: 44 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### • Sous-action n° 2-3 : Aide au pluralisme de la presse périodique régionale et locale (1,47 M€)
+- Sous-action n° 2-3 : Aide au pluralisme de la presse périodique régionale et locale (1,47 M€)
 
 L’aide au pluralisme de la presse périodique régionale et locale (PPR) est destinée à conforter les titres de la presse d’information politique et générale (IPG) dont le maintien est utile au pluralisme d’expression et à la cohésion du tissu économique et social.
 
@@ -1251,7 +1251,7 @@ Pour les deux premières sections, le nombre de bénéficiaires prévus devrait 
 | TOTAL |  | 251 |  | 1 470 000 € | 5 857 € |
 <!-- /tableau -->
 
-### • Sous-action n° 2-4 : Aide au pluralisme des titres ultramarins (2,00 M€)
+- Sous-action n° 2-4 : Aide au pluralisme des titres ultramarins (2,00 M€)
 
 L’aide au pluralisme des titres ultramarins est un nouveau dispositif, créé en LFI 2021 et reconduit pour 2022, avec une dotation annuelle de 2 M€. Elle permet de répondre à la situation particulière de la presse ultramarine et concerne les entreprises de presse écrite imprimée ou bi-médias des collectivités de l’article 73 de la Constitution, de Saint-Martin, de Nouvelle-Calédonie et de la Polynésie française. Elle vise exclusivement les publications papier et bi-médias payantes d’information politique et générale (IPG) de toute périodicité.
 
@@ -1270,7 +1270,7 @@ Les montants attribués sont encadrés par un double plafonnement : d’une par
 
 Le décret n°2021-1067 instituant l’aide au pluralisme des titres ultramarins a été publié le 10 août 2021. L’aide devrait être liquidée fin 2021 et bénéficier à une vingtaine de titres.
 
-### • Sous-action n° 2-5 : Aide aux services de presse en ligne (4,00 M€)
+- Sous-action n° 2-5 : Aide aux services de presse en ligne (4,00 M€)
 
 L’aide aux services de presse en ligne est un nouveau dispositif créé en LFI 2021 dans le cadre du plan de filière et reconduit en 2022, avec une dotation annuelle de 4 M€.
 
@@ -1286,7 +1286,7 @@ La publication du décret devrait intervenir au cours du second semestre 2021, l
 
 ### SOUS-ACTION 03 : AIDES À LA MODERNISATION (55,47 M€)
 
-### • Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale (0,15 M€)
+- Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale (0,15 M€)
 
 L’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, mise en place par l’article 135 de la loi de finances rectificative pour 2004, a pour objet d’accompagner le processus de modernisation professionnelle et sociale engagé dans les imprimeries de la presse quotidienne nationale, régionale et départementale. Il est destiné à lui permettre de surmonter ses difficultés structurelles et conjoncturelles. Il s’agit d’une dépense de guichet qui diminue progressivement avec la démographie des départs en retraite de ses bénéficiaires.
 
@@ -1297,7 +1297,7 @@ Les crédits demandés en 2022 au titre de la participation de l’État au coû
 
 Depuis 2006, 434 salariés de la presse quotidienne nationale (PQN) ont adhéré au dispositif et 1  334 salariés pour la presse quotidienne régionale (PQR) et départementale (PQD). L’entrée dans le dispositif est close depuis le 31 décembre 2011.
 
-### • Sous-action n° 3-2 : Aide à la modernisation de la distribution de la presse (27,85 M€)
+- Sous-action n° 3-2 : Aide à la modernisation de la distribution de la presse (27,85 M€)
 
 L’aide à la distribution de la presse a été réformée et divisée en deux sections par le décret n°  2012-484 du 13 avril 2012 relatif à la réforme des aides à la presse et au fonds stratégique pour le développement de la presse.
 
@@ -1307,11 +1307,11 @@ Dans le cadre du protocole de conciliation homologué par le Tribunal de commerc
 
 La 2e section de l’aide à la distribution de la presse, qui sera dotée de 0,85 M€ en 2022, correspond à l’aide à la distribution de la presse française à l’étranger. Elle a pour objet d’encourager la réduction du coût de transport à l’étranger des titres diffusés par vente au numéro. Afin de renforcer son impact, cette section est prioritairement ciblée sur des zones géographiques déterminées par le directeur général des médias et des industries culturelles (Afrique sub-saharienne, Europe hors UE et Maghreb) et ne concerne désormais que la seule presse d’information politique et générale.
 
-### • Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse (6 M€)
+- Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse (6 M€)
 
 Instituée par l’article 134 de la loi de finances rectificative pour 2004, l’aide à la modernisation des diffuseurs de presse est une subvention directe, accordée sous certaines conditions aux diffuseurs qui souhaitent informatiser ou moderniser le mobilier de leur point de vente. Ce dispositif a pour objet d’accompagner le réseau des diffuseurs de presse, dont la situation reste préoccupante, dans l’effort de modernisation qu’ils doivent accomplir pour améliorer leur performance commerciale, dont dépend directement la diffusion de la presse vendue au numéro. Les conditions d’accès à l’aide ont été assouplies en 2015. La dotation prévue pour ce dispositif sur les crédits du programme 180 inscrits au PLF 2022 s’élève à 6 M€, en reconduction par rapport à l’année précédente (environ 1 800 subventions sont accordées avec une aide moyenne de 2 700 € par projet). Le doublement de l’aide aux diffuseurs prévu dans le cadre du plan de relance (avec 6 M€ inscrits au programme 363 « Compétitivité » en complément des 6 M€ inscrits au programme 180) permet de rehausser jusqu’en 2022 les taux et plafonds de l’aide à la modernisation. En outre, les dépenses éligibles à l’aide ont été élargies afin d’accroître les efforts de modernisation engagés par le réseau de marchands de presse.
 
-### • Sous-action n° 3-4 : Fonds stratégique pour le développement de la presse (16,47 M€)
+- Sous-action n° 3-4 : Fonds stratégique pour le développement de la presse (16,47 M€)
 
 Créé par le décret n° 2012-484 du 13 avril 2012, le fonds stratégique pour le développement de la presse (FSDP) a notamment été modernisé par le décret n° 2020-1552 du 9 décembre 2020.
 
@@ -1326,7 +1326,7 @@ L’ensemble des dossiers d’aide antérieurs issus soit de l’ancien fonds d�
 
 La dotation prévue pour le FSDP sur les crédits du programme 180 inscrits au PLF 2022 est équivalente à celle de 2021 et s’élève à 16,47 M€ en AE et en CP. Cette enveloppe doit permettre de couvrir, d’une part, les nouveaux projets sollicitant le soutien du fonds et, d’autre part, les paiements des projets des années antérieures selon le calendrier d’exécution de chaque projet. Un abondement supplémentaire de ce fonds à hauteur de 42 M€ sur 2021-2022 (crédits inscrits au programme 363 « Compétitivité ») a par ailleurs été arbitré dans le cadre du plan de relance et de filière de la presse.
 
-### • Sous-action n° 3-5 : Fonds de soutien à l’émergence et à l’innovation dans la presse (5 M€)
+- Sous-action n° 3-5 : Fonds de soutien à l’émergence et à l’innovation dans la presse (5 M€)
 
 Le décret n° 2012-484 du 13 avril 2012 a été modifié par le décret n° 2016-1161 du 26 août 2016 qui crée un fonds de soutien à l’émergence et à l’innovation dans la presse, doté d’une enveloppe de 5  M€ en AE et en CP en 2022, comme les cinq années précédentes.
 
@@ -2073,7 +2073,7 @@ Les crédits de l’action « Livre et lecture » sont répartis en 4 sous-act
 
 Ces crédits, inscrits aux sous-actions 3 « Développement de la lecture et des collections » et 4 « Économie du livre », correspondent principalement aux prévisions de dépenses liées :
 
-· à la participation au Salon du livre et de la presse jeunesse de Seine-Saint-Denis à Montreuil ;
+- à la participation au Salon du livre et de la presse jeunesse de Seine-Saint-Denis à Montreuil ;
 
 - à la réalisation et à la diffusion de publications annuelles, telles que les rapports annuels de synthèse de l’activité des bibliothèques municipales et départementales à partir des statistiques résultant de l’enquête annuelle effectuée auprès de ces services ou le baromètre des prêts de livres en bibliothèques, comme d’études ponctuelles sur le livre et la lecture ;
 

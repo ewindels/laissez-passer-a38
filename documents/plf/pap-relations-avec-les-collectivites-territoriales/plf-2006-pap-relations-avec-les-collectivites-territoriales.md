@@ -359,13 +359,13 @@ Leur efficacité présente un enjeu particulier dans la mesure où les communes 
 <!-- entete-page: PLF 2006 Programme 119 : Concours financiers aux communes et groupements de communes -->
 <!-- pied-page: 15 -->
 
-###### • Dotation globale d’équipement
+###### Dotation globale d’équipement
 
 Activités concernées : Investissements réalisés par les communes et les établissements publics de coopération intercommunale faisant l’objet d’une subvention au titre de la DGE.
 
 Finalité : Soutenir l’investissement des communes et de leurs groupements.
 
-###### • Dotation de développement rural
+###### Dotation de développement rural
 
 Activités concernées : Opérations réalisées par les établissements publics de coopération intercommunale faisant l’objet d’une subvention au titre de la DDR.
 

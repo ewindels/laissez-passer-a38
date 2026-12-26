@@ -1127,9 +1127,9 @@ Le deuxième objectif est mesuré par un unique indicateur qui est la part des p
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### • le nombre de subventions accordées à des collectivités de moins de 10 000 habitants (prévision de 163 au PAP, 177 en réalisé29) ;
+- le nombre de subventions accordées à des collectivités de moins de 10 000 habitants (prévision de 163 au PAP, 177 en réalisé29) ;
 
-###### • le montant des encours éligibles ayant bénéficié d’une intervention du fonds (6,03 Md€ au PAP, 4,48 Md€ en réalisé) ;
+- le montant des encours éligibles ayant bénéficié d’une intervention du fonds (6,03 Md€ au PAP, 4,48 Md€ en réalisé) ;
 
 - la part des interventions portant sur des emprunts classés hors charte Gissler (90,6 % au PAP, 92,65 % en réalisé). Cet objectif a été supprimé dans le PAP pour 2017, le ministère estimant que le résultat constaté fin 2016 constitue la performance « finale » qui n’évoluera plus dès lors que l’instruction des dossiers est achevée.
 

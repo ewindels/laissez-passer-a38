@@ -59,7 +59,7 @@ ADRIEN CHARLET Data scientist au pôle science des données de
 
 l’IGF
 
-##### – SEPTEMBRE 2026 –
+##### SEPTEMBRE 2026 –
 
 <!-- p. 5 -->
 <!-- entete-page: Rapport -->
@@ -146,11 +146,11 @@ Ces travaux avaient notamment vocation à alimenter la mission confiée à Mme E
 
 Les trois familles de scénarios que la lettre de mission charge d’étudier sont les suivantes :
 
-◆ une famille de scénarios de plafonnement du reste à charge après intervention de l’assurance-maladie obligatoire, dite de « bouclier sanitaire » ;
+- une famille de scénarios de plafonnement du reste à charge après intervention de l’assurance-maladie obligatoire, dite de « bouclier sanitaire » ;
 
-◆ une famille de scénarios de décroisement des paniers de soins ;
+- une famille de scénarios de décroisement des paniers de soins ;
 
-◆ un scénario dit à « architecture actuelle » de baisse des avantages sociaux et fiscaux des contrats collectifs et d’une baisse corrélative de la taxe de solidarité additionnelle (TSA) sur l’ensemble des contrats responsables.
+- un scénario dit à « architecture actuelle » de baisse des avantages sociaux et fiscaux des contrats collectifs et d’une baisse corrélative de la taxe de solidarité additionnelle (TSA) sur l’ensemble des contrats responsables.
 
 Ce rapport présente ces scénarios et les principaux résultats des chiffrages du bouclier sanitaire, détaillés en annexe I, et du décroisement, détaillés en annexe II.  Il identifie les questions qui nécessiteront une expertise plus avancée que celle réalisée dans le cadre du présent rapport en cas de mise en œuvre d’un tel dispositif et présente de premiers éléments d’analyse de faisabilité technique, réalisés par la Caisse nationale d’assurance maladie (Cnam).
 
@@ -226,27 +226,27 @@ Dans plusieurs pays étrangers (Allemagne, Belgique, Suède), le bouclier sanita
 
 Il se distingue du dispositif de franchise à la base (qui consiste à décaler l’intervention de la prise en charge par l’assurance à un seuil de dépenses cumulées)5 par le fait qu’en-deçà du plafond, l’assuré ne prend pas en charge ses dépenses au premier euro : les règles actuelles de prise en charge des dépenses par l’AMO restent en vigueur. Il n’a donc un effet direct sur le reste à charge AMO que pour les derniers déciles des assurés (en fonction du niveau du bouclier défini). Si le principe du bouclier sanitaire est simple, les scénarios d’application peuvent porter sur des dispositifs et des périmètres très variés :
 
-◆ ce plafonnement peut s’appliquer à l’ensemble du panier de soins AMO, ou ne porter que sur une partie du panier de soins : le bouclier peut ainsi couvrir uniquement le champ des soins de ville, où les RAC sont les plus fréquents ou, à l’inverse, l’hôpital où les RAC sont les plus extrêmes ; la couverture par le bouclier de certains postes de soins qui sont actuellement peu ou pas couverts par l’assurance maladie se poserait également (exemple des postes du 100% santé, notamment l’optique, ou encore les dépassements d’honoraire) ;
+- ce plafonnement peut s’appliquer à l’ensemble du panier de soins AMO, ou ne porter que sur une partie du panier de soins : le bouclier peut ainsi couvrir uniquement le champ des soins de ville, où les RAC sont les plus fréquents ou, à l’inverse, l’hôpital où les RAC sont les plus extrêmes ; la couverture par le bouclier de certains postes de soins qui sont actuellement peu ou pas couverts par l’assurance maladie se poserait également (exemple des postes du 100% santé, notamment l’optique, ou encore les dépassements d’honoraire) ;
 
-◆ le plafond peut être soit identique pour tous les assurés, soit modulé en fonction du revenu.
+- le plafond peut être soit identique pour tous les assurés, soit modulé en fonction du revenu.
 
 Il peut par ailleurs impliquer une refonte plus ou moins importante des règles de remboursement de l’AMO :
 
-◆ les réflexions sur la mise en place d’un bouclier sanitaire en France ont toujours été associées à une suppression ou à une réforme en profondeur des motifs d’exonérations du ticket modérateur existant (en particulier, le plus coûteux d’entre eux, les ALD). Dans sa version la plus simplificatrice, il peut être associé à une suppression de l’ensemble des dispositifs d’exonérations, mais une partie des exonérations applicables aux actes ou aux catégories de risque ou de situations pourraient être maintenue (maternité, AT-MP) ;
+- les réflexions sur la mise en place d’un bouclier sanitaire en France ont toujours été associées à une suppression ou à une réforme en profondeur des motifs d’exonérations du ticket modérateur existant (en particulier, le plus coûteux d’entre eux, les ALD). Dans sa version la plus simplificatrice, il peut être associé à une suppression de l’ensemble des dispositifs d’exonérations, mais une partie des exonérations applicables aux actes ou aux catégories de risque ou de situations pourraient être maintenue (maternité, AT-MP) ;
 
-◆ il peut être associé à une simplification des règles de calcul du ticket modérateur, par exemple en prévoyant un ticket modérateur unique.
+- il peut être associé à une simplification des règles de calcul du ticket modérateur, par exemple en prévoyant un ticket modérateur unique.
 
 Enfin, selon leur calibrage, ces scénarios peuvent avoir des impacts financiers divers pour l’AMO, négatifs ou positifs.
 
 Conséquence de la variété des scénarios possibles, les objectifs d’un bouclier sanitaire sont multiples et non nécessairement compatibles entre eux :
 
-◆ quand il est modulé en fonction du revenu, davantage protéger les ménages modestes et opérer une forme de redistribution ;
+- quand il est modulé en fonction du revenu, davantage protéger les ménages modestes et opérer une forme de redistribution ;
 
-◆ mieux contenir la dépense de l’AMO, notamment à travers la suppression des exonérations pour ALD, dont la croissance n’est pas directement pilotable par les pouvoirs publics puisque dépendant des évolutions épidémiologiques. Un meilleur pilotage des dépenses d’assurance maladie suppose toutefois que le plafond soit régulièrement ajusté, en fonction de l’évolution des dépenses de santé ;
+- mieux contenir la dépense de l’AMO, notamment à travers la suppression des exonérations pour ALD, dont la croissance n’est pas directement pilotable par les pouvoirs publics puisque dépendant des évolutions épidémiologiques. Un meilleur pilotage des dépenses d’assurance maladie suppose toutefois que le plafond soit régulièrement ajusté, en fonction de l’évolution des dépenses de santé ;
 
-◆ rendre le système plus équitable en concentrant les dépenses de l’AMO sur les situations où les assurés subissent les RAC les plus élevés plutôt que dans une logique attachée à la pathologie ;
+- rendre le système plus équitable en concentrant les dépenses de l’AMO sur les situations où les assurés subissent les RAC les plus élevés plutôt que dans une logique attachée à la pathologie ;
 
-◆ en évitant les situations de RAC dits « catastrophiques »6 pour les assurés non couverts par une AMC, faciliter le recouvrement des créances par les établissements hospitaliers notamment ;
+- en évitant les situations de RAC dits « catastrophiques »6 pour les assurés non couverts par une AMC, faciliter le recouvrement des créances par les établissements hospitaliers notamment ;
 
 [^5]: 5 Ce mécanisme est mis en œuvre, en matière d’assurance-santé, en Suisse, aux Pays-Bas ou en Suède.
 
@@ -256,7 +256,7 @@ Conséquence de la variété des scénarios possibles, les objectifs d’un bouc
 <!-- entete-page: Rapport -->
 <!-- pied-page: - 5 - -->
 
-◆ quand il conduit à supprimer le dispositif ALD ou à simplifier le calcul des tickets modérateurs, il constitue une simplification des modalités de remboursement de l’AMO et des simplifications en gestion pour l’assurance maladie.
+- quand il conduit à supprimer le dispositif ALD ou à simplifier le calcul des tickets modérateurs, il constitue une simplification des modalités de remboursement de l’AMO et des simplifications en gestion pour l’assurance maladie.
 
 ###### 1.1.2. De nombreuses variantes du bouclier sanitaire ont été simulées par le passé, inspirées de modèles étrangers
 
@@ -268,15 +268,10 @@ mis en place en Belgique et en Allemagne
 
 En Belgique, un système de plafonnement du montant annuel de participations financières des assurés a été introduit en 1994, selon le principe du « maximum à facturer » (MAF). Le calcul du MAF varie selon la situation de l’assuré. Coexistent ainsi :
 
-▪ un MAF revenus : les plafonds sont fixés en fonction du revenu annuel net du ménage (avec cinq
-
-plafonds pour cinq tranches de revenus) ; ▪ un MAF pour les malades chroniques : leur plafond de MAF revenus est diminué de plus de 100 €
-
-par rapport à leur MAF revenus ; ▪ un MAF « social » permet à certains bénéficiaires de prestations sociales de type minima sociaux
-
-de voir leurs frais de santé plafonnés au-delà d’un certain montant (548,55 € par an en 2026) ; ▪ un MAF pour les enfants de moins de 19 ans : un plafond par enfant est fixé (792,35 € par an
-
-en 2026), quels que soient les revenus du ménage. Les différents MAF peuvent se combiner, le plus avantageux étant retenu.
+- un MAF revenus : les plafonds sont fixés en fonction du revenu annuel net du ménage (avec cinq plafonds pour cinq tranches de revenus) ;
+- un MAF pour les malades chroniques : leur plafond de MAF revenus est diminué de plus de 100 € par rapport à leur MAF revenus ;
+- un MAF « social » permet à certains bénéficiaires de prestations sociales de type minima sociaux de voir leurs frais de santé plafonnés au-delà d’un certain montant (548,55 € par an en 2026) ;
+- un MAF pour les enfants de moins de 19 ans : un plafond par enfant est fixé (792,35 € par an en 2026), quels que soient les revenus du ménage. Les différents MAF peuvent se combiner, le plus avantageux étant retenu.
 
 <!-- tableau id=p013-t447 pages=13 -->
 Barème du MAF revenus (2026)
@@ -293,11 +288,8 @@ Barème du MAF revenus (2026)
 
 À la différence du système français, le statut d’« affection chronique » et les avantages sociaux associés (plafond MAF plus bas, tiers payant, éventuelles aides directes) est accordé aux patients :
 
-▪ ayant un montant minimum de dépenses de santé (y compris le ticket modérateur officiel mais pas
-
-les surfacturations) de 387,27 € en 2024 par trimestre pendant huit trimestres consécutifs ; ▪ bénéficiaires de paiements fixes pour les patients souffrant de maladies chroniques7 ou couvert
-
-par l'assurance maladie obligatoire et souffrant d'une maladie rare ou orpheline.
+- ayant un montant minimum de dépenses de santé (y compris le ticket modérateur officiel mais pas les surfacturations) de 387,27 € en 2024 par trimestre pendant huit trimestres consécutifs ;
+- bénéficiaires de paiements fixes pour les patients souffrant de maladies chroniques7 ou couvert par l'assurance maladie obligatoire et souffrant d'une maladie rare ou orpheline.
 
 Le statut d’affection chronique est octroyé pour deux ans, puis renouvelable d’année en année. S’agissant de l’organisation du système d’assurance maladie, les 44 organismes qui financent l’assurance maladie obligatoire en Belgique (« mutualités ») doivent également proposer à leurs assurés un second segment de financement, dont la souscription par ces derniers est également obligatoire. Le panier de soins de ce second segment varie d’une mutualité à l’autre, selon les priorités et sensibilités de leurs conseils d’administration. Ainsi, la grande majorité des mutualités couvrent à ce titre les tickets modérateurs et copaiements en dessous du plafond du « MAF » décrit supra. La plupart des mutualités proposent également le financement de prestations supplémentaires peu financées par l’assurance maladie obligatoire comme la kinésithérapie de confort, les soins psychologiques ou les orthophonistes. En Allemagne, depuis 2004, il existe un plafonnement des RAC fixé à 2 % du revenu annuel individuel (1 % pour les personnes souffrant de maladies chroniques), qui porte sur les dépenses remboursées par l’AMO. Ce mécanisme de plafonnement est applicable pour les assurés couverts par l’AMO (89 % de la population en 2025). Les restes à charge pris en compte pour calculer le plafond sont les participations financières sur les médicaments, prothèses dentaires, transport sanitaire en vue d’une hospitalisation et d’un traitement en ambulatoire, soins paramédicaux (kinésithérapie, infirmiers à domicile…), hospitalisation, thalassothérapie ou séjours en soins de suite et réadaptation non liés à une hospitalisation en amont. Contrairement à la Belgique, où les exonérations de participation financière aux soins se font automatiquement une fois le plafond atteint, l’assuré doit en faire la demande auprès de caisse d’assurance maladie. Pour les assurés couverts par l’assurance maladie privée, cette limitation des restes à charge ne s’applique pas puisque les assurés sont soumis aux conditions contractuelles spécifiques de leurs contrats d’assurance privés, y compris les franchises, les copaiements et les limites de couverture, qui peuvent varier en fonction du contrat.
 
@@ -311,11 +303,11 @@ Source : Mission, à partir du rapport IGF-IGAS relatif aux affections de longue
 
 ###### Depuis 2007, de multiples réformes du système français de financement des soins tendant à plafonner les restes à charges ont été étudiées :
 
-◆ en 2007, le rapport Briet-Fragonard8 propose un premier un schéma de suppression de l’ensemble des exonérations, avec un taux de ticket modérateur unique, et une modulation du taux de ticket modérateur en fonction du revenu, à coût constant pour l’assurance-maladie ;
+- en 2007, le rapport Briet-Fragonard8 propose un premier un schéma de suppression de l’ensemble des exonérations, avec un taux de ticket modérateur unique, et une modulation du taux de ticket modérateur en fonction du revenu, à coût constant pour l’assurance-maladie ;
 
-◆ en 2012, la direction générale du Trésor (DG Trésor) a étudié trois schémas de réforme, incluant  (1) la mise en place d’une franchise, d’un ticket modérateur (TM) unique de 30 % et d’un plafond de reste à charge opposable fixe ; (2) la mise en place d’une franchise, d’un ticket modérateur unique de 30 % et d’un plafond de reste à charge variant en proportion du revenu par unité de consommation (UC) ; (3) la mise en place d’une franchise, d’un TM unique de 30 % et d’un plafond de reste à charge variant en proportion du revenu, mais différencié en fonction des pathologies subies9 ;
+- en 2012, la direction générale du Trésor (DG Trésor) a étudié trois schémas de réforme, incluant (1) la mise en place d’une franchise, d’un ticket modérateur (TM) unique de 30 % et d’un plafond de reste à charge opposable fixe ; (2) la mise en place d’une franchise, d’un ticket modérateur unique de 30 % et d’un plafond de reste à charge variant en proportion du revenu par unité de consommation (UC) ; (3) la mise en place d’une franchise, d’un TM unique de 30 % et d’un plafond de reste à charge variant en proportion du revenu, mais différencié en fonction des pathologies subies9 ;
 
-◆ en 2022, le Haut conseil pour l’avenir de l’assurance maladie (Hcaam)10 a réalisé plusieurs chiffrages de plafonnement des restes à charge à l’hôpital uniquement, et en ville et à l’hôpital, sans modifier les règles d’exonération ou de calcul du ticket modérateur.
+- en 2022, le Haut conseil pour l’avenir de l’assurance maladie (Hcaam)10 a réalisé plusieurs chiffrages de plafonnement des restes à charge à l’hôpital uniquement, et en ville et à l’hôpital, sans modifier les règles d’exonération ou de calcul du ticket modérateur.
 
 Sur la période récente, deux nouvelles études ont conçu et chiffré des scénarios d’évolution tendant à la mise en place d’un bouclier sanitaire : la revue de dépenses IGF-IGAS relative aux ALD de 2024 d’une part, et la DG Trésor, également en 2024. Ces deux scénarios s’inscrivent dans une réflexion autour de l’évolution du dispositif d’affection de longue durée, avec les objectifs sous-jacents d’une simplification voire d’une suppression du régime des ALD d’une part, et de meilleure maîtrise des dépenses associées à ce dispositif d’autre part.
 
@@ -366,11 +358,11 @@ La mission a réalisé les chiffrages de différents scénarios de bouclier sani
 
 Les scénarios étudiés sont les suivants :
 
-◆ la mise en place d’un plafond unique pour tous, avec suppression de l’exonération ALD, à isocoût pour l’AMO (plafond de 740 €) et générant 2,9 Md€ d’économies pour l’AMO (plafond de 1300 €) ;
+- la mise en place d’un plafond unique pour tous, avec suppression de l’exonération ALD, à isocoût pour l’AMO (plafond de 740 €) et générant 2,9 Md€ d’économies pour l’AMO (plafond de 1300 €) ;
 
-◆ la mise en place d’un plafond modulé en fonction du revenu, avec suppression de l’exonération ALD, à isocoût pour l’AMO (plafond fixé à 2,8 % du niveau de vie par unité de consommation) et générant 3,8 Md€ d’économies pour l’AMO (plafond de 6 % du niveau de vie) ;
+- la mise en place d’un plafond modulé en fonction du revenu, avec suppression de l’exonération ALD, à isocoût pour l’AMO (plafond fixé à 2,8 % du niveau de vie par unité de consommation) et générant 3,8 Md€ d’économies pour l’AMO (plafond de 6 % du niveau de vie) ;
 
-◆ plusieurs scénarios de couplage entre un ticket modérateur unique (associé à la suppression de l’exonération ALD et de toutes les autres catégories d’exonérations) et un plafond, à isocoût pour l’AMO.
+- plusieurs scénarios de couplage entre un ticket modérateur unique (associé à la suppression de l’exonération ALD et de toutes les autres catégories d’exonérations) et un plafond, à isocoût pour l’AMO.
 
 Pour le premier scénario, la mission a également étudié une variante tenant compte de la spécificité des ALD, qui bénéficieraient alors d’un plafond équivalent à 50 % du plafond des personnes non ALD, à isocoût pour l’AMO.
 
@@ -447,15 +439,15 @@ L’annexe I présente l’ensemble des hypothèses retenues pour le chiffrage d
 
 ###### S’agissant du RAC AMO, les principales conclusions des scénarios à isocoût pour l’AMO sont les suivantes :
 
-◆ dans les deux scénarios de plafonnement sans modification des règles de ticket modérateur (TM) et sans prise en compte spécifique des ALD (scénarios 1 et 3), l’analyse montre que le nombre de personnes voyant leur RAC augmenter et baisser serait approximativement identique (entre 8,2 et 8,3 M de perdants uniquement parmi les ALD, entre 3, 6 et 3,8 M de gagnants). Cependant, les « gagnants » voient leurs restes à charge diminuer de manière beaucoup plus significative que les « perdants », ce qui correspond bien à l’un des objectifs d’une telle mesure de réduction des RAC extrêmes : alors que les perdants voient leur RAC augmenter environ de 350 €, les gagnants voient leur RAC diminuer de près du double de ce montant pour les patients hors ALD (entre 630 et 690 €) ;
+- dans les deux scénarios de plafonnement sans modification des règles de ticket modérateur (TM) et sans prise en compte spécifique des ALD (scénarios 1 et 3), l’analyse montre que le nombre de personnes voyant leur RAC augmenter et baisser serait approximativement identique (entre 8,2 et 8,3 M de perdants uniquement parmi les ALD, entre 3, 6 et 3,8 M de gagnants). Cependant, les « gagnants » voient leurs restes à charge diminuer de manière beaucoup plus significative que les « perdants », ce qui correspond bien à l’un des objectifs d’une telle mesure de réduction des RAC extrêmes : alors que les perdants voient leur RAC augmenter environ de 350 €, les gagnants voient leur RAC diminuer de près du double de ce montant pour les patients hors ALD (entre 630 et 690 €) ;
 
-◆ dans chacun de ces scénarios, les pertes et gains par classe d’âge sont également similaires : les ménages dont la personne la plus âgée a entre 60 et 79 ans voient leur RAC AMO moyen augmenter d’une trentaine d’euros, tandis que les plus de 80 ans voient leur RAC baisser d’environ 90 € ; l’effet est très faible pour les autres classes d’âge ;
+- dans chacun de ces scénarios, les pertes et gains par classe d’âge sont également similaires : les ménages dont la personne la plus âgée a entre 60 et 79 ans voient leur RAC AMO moyen augmenter d’une trentaine d’euros, tandis que les plus de 80 ans voient leur RAC baisser d’environ 90 € ; l’effet est très faible pour les autres classes d’âge ;
 
 <!-- p. 19 -->
 <!-- entete-page: Rapport -->
 <!-- pied-page: - 11 - -->
 
-◆ enfin, le scénario 3 a, par construction, un effet redistributif fort : le RAC AMO des ménages du premier décile baisserait en moyenne de 39 €, tandis que celui des ménages du dixième décile augmenterait de 64 € (cf. graphique 2 et graphique 3).
+- enfin, le scénario 3 a, par construction, un effet redistributif fort : le RAC AMO des ménages du premier décile baisserait en moyenne de 39 €, tandis que celui des ménages du dixième décile augmenterait de 64 € (cf. graphique 2 et graphique 3).
 
 Graphique 2  : Synthèse des variations des RAC AMO après réforme, scénario 1
 
@@ -477,21 +469,21 @@ Enfin, les scénarios prévoyant une fusion des tickets modérateurs assortis d�
 
 Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IGF
 
-◆ un TM bas (15 %) assorti d’un plafond élevé (2000 €, scénario 6) augmenterait massivement le RAC des personnes ALD perdantes (+ 582 € en moyenne). Il accroîtrait également le RAC des personnes de plus de 60 ans (entre 55 et 96 €). Il aurait également un effet anti-redistributif entre niveaux de vie (augmentation du RAC de 21 € en moyenne pour le premier décile, baisse de 39 € en moyenne pour le dixième décile) ;
+- un TM bas (15 %) assorti d’un plafond élevé (2000 €, scénario 6) augmenterait massivement le RAC des personnes ALD perdantes (+ 582 € en moyenne). Il accroîtrait également le RAC des personnes de plus de 60 ans (entre 55 et 96 €). Il aurait également un effet anti-redistributif entre niveaux de vie (augmentation du RAC de 21 € en moyenne pour le premier décile, baisse de 39 € en moyenne pour le dixième décile) ;
 
-◆ un TM élevé (40 %) assorti d’un plafond bas (460 €, scénario 8) pénaliserait à l’inverse moins les personnes en ALD perdantes (+268 € de RAC en moyenne), et augmenterait massivement celui des personnes âgées de plus de 80 ans (+ 200 €), sans effet notable par niveau de vie.
+- un TM élevé (40 %) assorti d’un plafond bas (460 €, scénario 8) pénaliserait à l’inverse moins les personnes en ALD perdantes (+268 € de RAC en moyenne), et augmenterait massivement celui des personnes âgées de plus de 80 ans (+ 200 €), sans effet notable par niveau de vie.
 
 Pour estimer l’impact de ces scénarios sur le RAC AMC et le montant des primes, la mission a retenu une méthode dans laquelle la prime de chaque assuré est entièrement recalculée, en utilisant un profil théorique d’assuré, construit sur la base de l’âge, du type de contrat de complémentaire (contrat collectif ou individuel), du niveau du bouclier sanitaire, et du niveau de couverture (nombre et qualité des garanties du contrat). À chaque profil est associé un niveau de consommation moyen, duquel est déduit le montant de la prime. Cette méthode repose sur des hypothèses et des simplifications fortes et ne prend pas en compte d’éventuelles évolutions comportementales liées à la mise en place du bouclier sanitaire (cf. infra). Les estimations présentées ci-dessous doivent donc être considérées avec précaution.
 
 Avec cette méthode, les résultats des deux scénarios centraux (scénario 1 et 3) montrent que :
 
-◆ pour le scénario 1, la variation du montant des primes suit globalement la variation du RAC AMO par classe d’âge. Une très légère baisse est constatée pour tous les déciles de revenus. En revanche, la variation à la hausse du RAC AMO pour les bALD n’est pas répercutée sur les primes, les complémentaires ignorant, dans le modèle, la situation de santé de l’assuré (cf. graphique 5). La variation des RAC après intervention de l’AMC est faible pour toutes les catégories de population considérées (au maximum de 20 € annuels, pour les profils ALD, cf. annexe I, graphique 9) ;
+- pour le scénario 1, la variation du montant des primes suit globalement la variation du RAC AMO par classe d’âge. Une très légère baisse est constatée pour tous les déciles de revenus. En revanche, la variation à la hausse du RAC AMO pour les bALD n’est pas répercutée sur les primes, les complémentaires ignorant, dans le modèle, la situation de santé de l’assuré (cf. graphique 5). La variation des RAC après intervention de l’AMC est faible pour toutes les catégories de population considérées (au maximum de 20 € annuels, pour les profils ALD, cf. annexe I, graphique 9) ;
 
 <!-- p. 21 -->
 <!-- entete-page: Rapport -->
 <!-- pied-page: - 13 - -->
 
-◆ pour le scénario 3, la variation du montant des primes présenterait globalement le même profil que celle du scénario 1, par classe d’âge et par statut ALD. En revanche, du fait de la mise en place d’un bouclier sanitaire, l’évolution du montant des primes serait fortement corrélée au revenu, avec une augmentation particulièrement forte pour le dernier décile (cf. graphique 6). Les variations des RAC AMC seraient, de la même manière que pour le scénario précédent, faibles (au maximum d’une quinzaine d’euros annuels, cf. annexe I, graphique 23).
+- pour le scénario 3, la variation du montant des primes présenterait globalement le même profil que celle du scénario 1, par classe d’âge et par statut ALD. En revanche, du fait de la mise en place d’un bouclier sanitaire, l’évolution du montant des primes serait fortement corrélée au revenu, avec une augmentation particulièrement forte pour le dernier décile (cf. graphique 6). Les variations des RAC AMC seraient, de la même manière que pour le scénario précédent, faibles (au maximum d’une quinzaine d’euros annuels, cf. annexe I, graphique 23).
 
 Graphique 5 : Variation des primes après réforme, scénario 1
 
@@ -539,11 +531,8 @@ La base ressources de la C2S comprend l’ensemble des ressources perçues par u
 
 Encadré 4 : La base ressources de la C2S
 
-▪ ce foyer se compose de l’auteur de la demande de C2S, de son conjoint ou concubin, ainsi que des
-
-enfants et autres personnes de moins de 25 ans soit rattachées au foyer fiscal du demandeur, soit ayant établi une déclaration d’impôt sur le revenu en leur nom propre mais vivant sous le même toit, soit recevant une pension alimentaire faisant l’objet d’une déduction fiscale, dont le versement ne fait pas suite à une décision judiciaire ; ▪ les ressources comprennent notamment l’ensemble des revenus d’activité et les prestations
-
-sociales perçues par le demandeur. Certaines peuvent cependant faire l’objet d’un abattement : ainsi, les revenus d’activité sont abattus de 30 % si la personne qui dépose sa demande est en arrêt de travail depuis plus de 6 mois, au chômage, ou allocataire de l’allocation de solidarité spécifique ; certains minima sociaux sont également pris en compte avec un abattement d’un montant forfaitaire (allocation supplémentaire d’invalidité, allocation adulte handicapé, allocation de solidarité aux personnes âgées). La prise en compte des aides au logement est plafonnée à hauteur d’un forfait variant en fonction de la composition du foyer. Enfin, certaines prestations sont exclues de la base ressources (par exemple, et de manière non exhaustive, certaines prestations visant à compenser le handicap, certaines prestations familiales, etc.) La majorité des informations relatives aux ressources sont récupérées automatiquement par l’assurance maladie, auprès des différents organismes qui les versent pour les prestations sociales, et via les déclarations des employeurs pour les salaires.
+- ce foyer se compose de l’auteur de la demande de C2S, de son conjoint ou concubin, ainsi que des enfants et autres personnes de moins de 25 ans soit rattachées au foyer fiscal du demandeur, soit ayant établi une déclaration d’impôt sur le revenu en leur nom propre mais vivant sous le même toit, soit recevant une pension alimentaire faisant l’objet d’une déduction fiscale, dont le versement ne fait pas suite à une décision judiciaire ;
+- les ressources comprennent notamment l’ensemble des revenus d’activité et les prestations sociales perçues par le demandeur. Certaines peuvent cependant faire l’objet d’un abattement : ainsi, les revenus d’activité sont abattus de 30 % si la personne qui dépose sa demande est en arrêt de travail depuis plus de 6 mois, au chômage, ou allocataire de l’allocation de solidarité spécifique ; certains minima sociaux sont également pris en compte avec un abattement d’un montant forfaitaire (allocation supplémentaire d’invalidité, allocation adulte handicapé, allocation de solidarité aux personnes âgées). La prise en compte des aides au logement est plafonnée à hauteur d’un forfait variant en fonction de la composition du foyer. Enfin, certaines prestations sont exclues de la base ressources (par exemple, et de manière non exhaustive, certaines prestations visant à compenser le handicap, certaines prestations familiales, etc.) La majorité des informations relatives aux ressources sont récupérées automatiquement par l’assurance maladie, auprès des différents organismes qui les versent pour les prestations sociales, et via les déclarations des employeurs pour les salaires.
 
 Le choix de la base ressources reposera aussi nécessairement en partie sur des contraintes techniques, notamment la capacité à récupérer automatiquement tout ou partie des données de ressources à échéance régulière afin de limiter les obligations déclaratives pesant sur les assurés et le risque d’erreurs et de fraude. De ce point de vue, s’appuyer sur les données fiscales supprime tout besoin de renseignement de ressources complémentaires.
 
@@ -557,9 +546,9 @@ Quoi qu’il en soit, la mise en place d’un bouclier sanitaire ne devrait pas 
 
 Par ailleurs, le périmètre des dépenses incluses dans le bouclier sanitaire devra être déterminé. La question se pose notamment pour des dépenses aujourd’hui largement prises en charge par les OC, notamment les équipements relevant du 100 % Santé ou les dépassements d’honoraires. Dans le cadre de ses chiffrages, la mission a retenu l’exclusion des dépassements d’honoraires, des médicaments remboursés à 15 et à 30 %, les remboursements des cures thermales, et, pour les équipements du 100 % Santé, le strict périmètre de la base de remboursement de la Sécurité sociale, soit un montant inférieur aux dépenses obligatoirement prises en charge par les OC dans le cadre du contrat responsable. D’autres options ont été écartées. En particulier :
 
-◆ il aurait pu être envisagé d’intégrer le montant total des équipements des paniers du 100 % Santé dans le bouclier, dans la limite des montants plafonds fixés par voie réglementaire ou conventionnelle14. Cette option présentait l’avantage de répliquer, avec le bouclier sanitaire, le périmètre des garanties minimales obligatoires du contrat responsable. Cependant, compte tenu de l’importance du RAC AMO de ces équipements, elle aurait conduit une grande partie des personnes équipées à atteindre rapidement le plafond du bouclier, alors même que l’on peut considérer que le BS a vocation à couvrir les assurés contre des RAC résultant de risques majeurs et imprévisibles, notamment les hospitalisations. Cette option aurait d’ailleurs conduit à rehausser considérablement le montant du bouclier15 ;
+- il aurait pu être envisagé d’intégrer le montant total des équipements des paniers du 100 % Santé dans le bouclier, dans la limite des montants plafonds fixés par voie réglementaire ou conventionnelle14. Cette option présentait l’avantage de répliquer, avec le bouclier sanitaire, le périmètre des garanties minimales obligatoires du contrat responsable. Cependant, compte tenu de l’importance du RAC AMO de ces équipements, elle aurait conduit une grande partie des personnes équipées à atteindre rapidement le plafond du bouclier, alors même que l’on peut considérer que le BS a vocation à couvrir les assurés contre des RAC résultant de risques majeurs et imprévisibles, notamment les hospitalisations. Cette option aurait d’ailleurs conduit à rehausser considérablement le montant du bouclier15 ;
 
-◆ à l’inverse, aurait pu être envisagée l’exclusion de l’ensemble des équipements du panier 100 % Santé (dentaire, optique, audioprothèses). Cette option, retenue dans le rapport IGF-IGAS relative aux ALD, constitue de facto un décroisement du panier de soins puisqu’elle exclut du périmètre AMO certains dispositifs médicaux aujourd’hui solvabilisés partiellement par l’assurance publique. Par volonté de distinguer clairement les différents scénarios de ce rapport (décroisement d’une part, bouclier sanitaire de l’autre), cette option a également été écartée.
+- à l’inverse, aurait pu être envisagée l’exclusion de l’ensemble des équipements du panier 100 % Santé (dentaire, optique, audioprothèses). Cette option, retenue dans le rapport IGF-IGAS relative aux ALD, constitue de facto un décroisement du panier de soins puisqu’elle exclut du périmètre AMO certains dispositifs médicaux aujourd’hui solvabilisés partiellement par l’assurance publique. Par volonté de distinguer clairement les différents scénarios de ce rapport (décroisement d’une part, bouclier sanitaire de l’autre), cette option a également été écartée.
 
 S’agissant des dépassements d’honoraires, la mission a fait le choix de ne pas les intégrer dans le bouclier sanitaire, ce qui aurait conduit à leur solvabilisation intégrale, en cohérence avec la situation actuelle (absence de remboursement par l’AMO).  La mission a enfin exclu la prise en charge des chambres particulières, qui s’apparente du point de vue de l’assuré à une prestation de confort, même si elles représentent au niveau macro une ressource significative pour les établissements de santé.
 
@@ -583,13 +572,13 @@ Le modèle d’estimation des RAC après AMC employé par la mission comprend de
 
 Le comportement des assurés en cas de mise en place d’un bouclier, et partant la taille du marché des complémentaires santé, est ainsi difficile à prévoir, avec un risque de désaffiliation d’une partie d’entre eux. Plusieurs effets peuvent contribuer ou au contraire limiter le phénomène de désaffiliation :
 
-◆ d’un côté, la définition d’un plafond peut d’abord inciter les souscripteurs d’une AMC dont le montant de primes annuel serait proche ou supérieur au montant du plafond à une désaffiliation ;
+- d’un côté, la définition d’un plafond peut d’abord inciter les souscripteurs d’une AMC dont le montant de primes annuel serait proche ou supérieur au montant du plafond à une désaffiliation ;
 
-◆ plus généralement, une partie des assurés pourrait considérer que la mise en place d’un bouclier les protège des risques extrêmes et limite l’intérêt de recourir à un dispositif assurantiel, le montant maximal des dépenses de santé encourues étant connu à l’avance ;
+- plus généralement, une partie des assurés pourrait considérer que la mise en place d’un bouclier les protège des risques extrêmes et limite l’intérêt de recourir à un dispositif assurantiel, le montant maximal des dépenses de santé encourues étant connu à l’avance ;
 
-◆ d’un autre côté, certaines dépenses resteraient vraisemblablement exclues du bouclier sanitaire (cf. 1.2.1), notamment les dépassements d’honoraires et au moins une partie du coût des équipements d’optique, d’audioprothèse et de prothèses dentaires. Le caractère potentiellement élevé des RAC liés à ces postes de soins devrait inciter les assurés à conserver une couverture ;
+- d’un autre côté, certaines dépenses resteraient vraisemblablement exclues du bouclier sanitaire (cf. 1.2.1), notamment les dépassements d’honoraires et au moins une partie du coût des équipements d’optique, d’audioprothèse et de prothèses dentaires. Le caractère potentiellement élevé des RAC liés à ces postes de soins devrait inciter les assurés à conserver une couverture ;
 
-◆ enfin, l’obligation de souscription à une complémentaire prévue par l’accord national interprofessionnel (ANI) de 2013 pour les salariés et par l’accord interministériel de 2022 dans la fonction publique d’État est de nature à limiter tout phénomène de désaffiliation massive des assurés.
+- enfin, l’obligation de souscription à une complémentaire prévue par l’accord national interprofessionnel (ANI) de 2013 pour les salariés et par l’accord interministériel de 2022 dans la fonction publique d’État est de nature à limiter tout phénomène de désaffiliation massive des assurés.
 
 ###### Dans le cas d’un bouclier sanitaire proportionnel au revenu, l’impact sur les contrats de complémentaire santé pose des questions juridiques et de gouvernance, notamment pour les contrats collectifs.
 
@@ -643,9 +632,9 @@ D’autres versions plus modestes pourraient inclure un décroisement complet su
 
 Quelle que soit l’option retenue, ce scénario pose la question des équilibres « macro » entre les financements AMO et les financements AMC. Afin de garantir un équilibre global, plusieurs options peuvent être envisagées :
 
-◆ soit le transfert vers l’AMC est compensé par un transfert en sens contraire, par exemple en diminuant ou en supprimant certains tickets modérateurs (par exemple sur le médicament à 65%, sur les paramédicaux, sur l’hôpital) ;
+- soit le transfert vers l’AMC est compensé par un transfert en sens contraire, par exemple en diminuant ou en supprimant certains tickets modérateurs (par exemple sur le médicament à 65%, sur les paramédicaux, sur l’hôpital) ;
 
-◆ soit ce transfert est compensé par une baisse du taux de la taxe de solidarité additionnelle (TSA, cf. encadré 5) : dans ce cas, le « gain » pour l’AMO est compensé par une baisse de ses recettes et le coût total des contrats d’AMC est diminué à due concurrence.
+- soit ce transfert est compensé par une baisse du taux de la taxe de solidarité additionnelle (TSA, cf. encadré 5) : dans ce cas, le « gain » pour l’AMO est compensé par une baisse de ses recettes et le coût total des contrats d’AMC est diminué à due concurrence.
 
 À l’inverse, ce transfert peut n’être pas compensé : il s’inscrit alors dans une trajectoire de limitation de la hausse des dépenses de l’AMO.
 
@@ -663,13 +652,13 @@ Source : Mission.
 
 ###### En premier lieu, un décroisement pourrait en théorie permettre d’améliorer la régulation des dépenses, via plusieurs effets :
 
-◆ la concurrence entre les organismes privés les inciterait à déployer des efforts de structuration de l’offre et de contractualisation avec les professionnels de santé, à travers notamment les réseaux de soins, voire à développer des offres de services concurrentielles ;
+- la concurrence entre les organismes privés les inciterait à déployer des efforts de structuration de l’offre et de contractualisation avec les professionnels de santé, à travers notamment les réseaux de soins, voire à développer des offres de services concurrentielles ;
 
-◆ il permettrait de faciliter les évolutions organisationnelles et tarifaires pouvant être bloquées par l’existence de deux payeurs, par exemple l’évolution vers un paiement à la capitation pour les médecins ou des modes de rémunération forfaitaires pour les professionnels de santé, même si de nouveaux modes de rémunération forfaitaire se développent actuellement, avec la contribution des OC, à l’instar des parcours coordonnés renforcés ;
+- il permettrait de faciliter les évolutions organisationnelles et tarifaires pouvant être bloquées par l’existence de deux payeurs, par exemple l’évolution vers un paiement à la capitation pour les médecins ou des modes de rémunération forfaitaires pour les professionnels de santé, même si de nouveaux modes de rémunération forfaitaire se développent actuellement, avec la contribution des OC, à l’instar des parcours coordonnés renforcés ;
 
-◆ il pourrait rendre la conduite d’actions de gestion des risques et de lutte contre la fraude plus efficiente en rendant chaque assureur responsable d’un unique panier de soins : à l’heure actuelle, le poids relativement faible de certains postes dans sa dépense totale peut ainsi désinciter l’un des co-payeurs à agir19 ;
+- il pourrait rendre la conduite d’actions de gestion des risques et de lutte contre la fraude plus efficiente en rendant chaque assureur responsable d’un unique panier de soins : à l’heure actuelle, le poids relativement faible de certains postes dans sa dépense totale peut ainsi désinciter l’un des co-payeurs à agir19 ;
 
-◆ il pourrait éventuellement permettre de réduire les frais de gestion du système de santé en réduisant le nombre de copaiements, même si les effets d’un décroisement sur les charges de chaque assureur sont difficiles à objectiver.
+- il pourrait éventuellement permettre de réduire les frais de gestion du système de santé en réduisant le nombre de copaiements, même si les effets d’un décroisement sur les charges de chaque assureur sont difficiles à objectiver.
 
 En deuxième lieu, un décroisement accroîtrait la lisibilité du système pour les patients : aujourd’hui, le principe de copaiement contribue notamment à rendre les contrats peu lisibles du fait de la complexité des règles de prise en charge par l’AMO (notions de base de remboursement de la sécurité sociale, de dépassements d’honoraires et d’Optam pour les médecins…). Les garanties couvertes par une assurance complémentaire couvrant un panier « décroisé » bien défini seraient ainsi plus compréhensibles qu’aujourd’hui.
 
@@ -681,11 +670,11 @@ En deuxième lieu, un décroisement accroîtrait la lisibilité du système pour
 <!-- entete-page: Rapport -->
 <!-- pied-page: - 21 - -->
 
-◆ une réforme allant vers un décroisement total des paniers de soins serait très difficilement acceptable par les professionnels de santé, qui souhaitent tous continuer à bénéficier d’une prise en charge AMO, même minoritaire ;
+- une réforme allant vers un décroisement total des paniers de soins serait très difficilement acceptable par les professionnels de santé, qui souhaitent tous continuer à bénéficier d’une prise en charge AMO, même minoritaire ;
 
 ###### Toutefois, certains de ces avantages théoriques doivent être considérés avec prudence :
 
-◆ la capacité des AMC à mieux réguler la dépense de soins en interagissant directement avec les professions de santé qu’elle finance n’est pas entièrement démontrée : le dernier rapport sur les réseaux de soins, réalisé par l’Igas en 2017, montrait que les prix des équipements des réseaux étaient inférieurs à ceux du marché, mais n’a pas pu, faute de données ou d’indicateurs probants, mettre en évidence leur impact sur la qualité des soins ou sur la dépense totale de santé.
+- la capacité des AMC à mieux réguler la dépense de soins en interagissant directement avec les professions de santé qu’elle finance n’est pas entièrement démontrée : le dernier rapport sur les réseaux de soins, réalisé par l’Igas en 2017, montrait que les prix des équipements des réseaux étaient inférieurs à ceux du marché, mais n’a pas pu, faute de données ou d’indicateurs probants, mettre en évidence leur impact sur la qualité des soins ou sur la dépense totale de santé.
 
 Encadré 6 : Les réseaux de soins et leur évaluation
 
@@ -732,9 +721,9 @@ Certains systèmes de santé excluent davantage de prestations du panier de soin
 
 ###### La mission a étudié deux scénarios de décroisement, dont les ambitions, les effets financiers et les logiques sont différentes :
 
-◆ un premier scénario prévoit le basculement des équipements d'optique, d’audioprothèses et de dentaire vers l'AMC ;
+- un premier scénario prévoit le basculement des équipements d'optique, d’audioprothèses et de dentaire vers l'AMC ;
 
-◆ un second scénario prévoit le basculement des équipements d’optique et d’audioprothèses, ainsi que des transports, vers l'AMC.
+- un second scénario prévoit le basculement des équipements d’optique et d’audioprothèses, ainsi que des transports, vers l'AMC.
 
 [^21]: 21 Health care coverage in OECD countries in 2012 (EN)
 
@@ -768,9 +757,9 @@ Ce scénario se justifie par le fait que les OC sont, sur ces trois postes de so
 
 Deux options peuvent être retenues :
 
-◆ soit le transfert de l’ensemble du panier de soins dentaire, de l’optique et des audioprothèses à l’AMC ;
+- soit le transfert de l’ensemble du panier de soins dentaire, de l’optique et des audioprothèses à l’AMC ;
 
-◆ soit le transfert des seules prothèses dentaires, ainsi que des dépenses d’optique et d’audioprothèse, dans un scénario plus minimaliste.
+- soit le transfert des seules prothèses dentaires, ainsi que des dépenses d’optique et d’audioprothèse, dans un scénario plus minimaliste.
 
 Dans le premier scénario, l’ensemble des dépenses de soins dentaires seraient transférées vers l’AMC, incluant les soins conservateurs, aux côtés de l’optique et des audioprothèses. Ce transfert complet des soins dentaires peut se justifier par le fait qu’il existe un « continuum » entre les soins dentaires conservateurs et les soins prothétiques : la qualité du parcours de soins dentaires conservateurs peut ainsi limiter le recours ultérieur à des prothèses. Conserver le même financeur de ces deux types de soins renforce ainsi, en théorie, son incitation à solvabiliser les soins conservateurs dans l’objectif de limiter les dépenses en prothèses.
 
@@ -793,9 +782,9 @@ Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IG
 
 En termes d’impact sur les RAC AMO, ce scénario aurait notamment les effets suivants :
 
-◆ l’impact serait plus fort pour les classes d’âge les plus élevées que pour les classes d’âge les plus jeunes : à titre d’exemple, le RAC moyen augmenterait d’environ 50 € pour les ménages dont le membre le plus âgé a entre 20 et 39 ans, contre environ 100 € pour les ménages dont le membre le plus âgé a plus de 70 ans ;
+- l’impact serait plus fort pour les classes d’âge les plus élevées que pour les classes d’âge les plus jeunes : à titre d’exemple, le RAC moyen augmenterait d’environ 50 € pour les ménages dont le membre le plus âgé a entre 20 et 39 ans, contre environ 100 € pour les ménages dont le membre le plus âgé a plus de 70 ans ;
 
-◆ il aurait un impact légèrement plus favorable pour les ménages les moins aisés (34 € de RAC supplémentaire pour le premier décile, 54 € pour le deuxième décile) que pour les ménages les plus aisés (82 € pour les huitième et neuvième déciles, 90 € pour le dixième décile).
+- il aurait un impact légèrement plus favorable pour les ménages les moins aisés (34 € de RAC supplémentaire pour le premier décile, 54 € pour le deuxième décile) que pour les ménages les plus aisés (82 € pour les huitième et neuvième déciles, 90 € pour le dixième décile).
 
 Alternativement, il pourrait être décidé de ne transférer que les dépenses de prothèses dentaires (en sus des dépenses d’équipements d’optique et d’audioprothèses), en conservant un financement partiel de l’AMO pour les soins conservateurs dentaires. Si cette partition peut éventuellement désinciter à investir dans la prévention dans les soins conservateurs, elle peut aussi se justifier par le fait qu’une intervention publique reste nécessaire pour au moins une partie de ces soins, à la fois du fait des besoins de certains publics (enfants), ou encore du fait de l’impact de la prise en charge bucco-dentaire sur certaines pathologies lourdes.
 
@@ -854,9 +843,9 @@ Source : INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’IG
 
 En termes d’impact sur le RAC AMO, ce scénario aurait notamment les effets suivants :
 
-◆ l’impact serait quasi-nul pour les ménages les plus jeunes (inférieur à 10 € pour tous les ménages dont le membre le plus âgé a moins de 39 ans) ; en revanche, il accroîtrait drastiquement le reste à charge pour les ménages les plus âgés (117 € pour les 60-69 ans, 136 € pour les 70-79 ans), principaux recourants aux transports sanitaires ;
+- l’impact serait quasi-nul pour les ménages les plus jeunes (inférieur à 10 € pour tous les ménages dont le membre le plus âgé a moins de 39 ans) ; en revanche, il accroîtrait drastiquement le reste à charge pour les ménages les plus âgés (117 € pour les 60-69 ans, 136 € pour les 70-79 ans), principaux recourants aux transports sanitaires ;
 
-◆ l’impact par niveau de vie est très hétérogène (suppléments de RAC allant de 13 à 60 €, sans corrélation avec la progression du niveau de vie).
+- l’impact par niveau de vie est très hétérogène (suppléments de RAC allant de 13 à 60 €, sans corrélation avec la progression du niveau de vie).
 
 #### 3. La suppression des avantages fiscaux et sociaux des contrats collectifs
 
@@ -866,9 +855,9 @@ Il a été demandé à la mission de chiffrer, pour les besoins du rapport des p
 
 Les primes d’assurance financées par les actifs (salariés et indépendants) et les employeurs bénéficient d’un traitement socio-fiscal avantageux qui permet de déduire tout ou partie de leur montant de l’assiette de l’impôt sur le revenu et des cotisations sociales :
 
-◆ la part salariale de la cotisation est exclue de l’assiette de l’impôt sur le revenu (IR)26. Pour les travailleurs non-salariés, la cotisation est entièrement déductible du revenu imposable ;
+- la part salariale de la cotisation est exclue de l’assiette de l’impôt sur le revenu (IR)26. Pour les travailleurs non-salariés, la cotisation est entièrement déductible du revenu imposable ;
 
-◆ la contribution employeur à la complémentaire santé est exclue de l’assiette des cotisations sociales et soumise uniquement à un forfait social à taux réduit (8 % contre 20 % au taux normal), les entreprises de moins de onze salariés n’en étant par ailleurs pas redevables.
+- la contribution employeur à la complémentaire santé est exclue de l’assiette des cotisations sociales et soumise uniquement à un forfait social à taux réduit (8 % contre 20 % au taux normal), les entreprises de moins de onze salariés n’en étant par ailleurs pas redevables.
 
 [^26]: 26 La part patronale n’est en revanche plus exclue de l’assiette de l’IR depuis la loi de finances pour 2015.
 
@@ -921,13 +910,13 @@ Source : Drees.
 
 Dès 2005, le Hcaam rappelait ainsi que certaines aides aux contrats de complémentaire pouvaient contribuer à financer l’offre de soins sans contribuer à son optimisation, en particulier en encourageant les producteurs de soins à tirer les tarifs vers le haut et en favorisant les dépassements d’honoraires, cette constatation visant notamment « certains contrats collectifs aidés ». En 2013, il s’inquiétait du montant des dépenses nouvelles liées à la généralisation de la couverture collective, et s’interrogeait sur la possibilité d’un redéploiement partiel des aides dédiées aux contrats collectifs au profit de la couverture individuelle des ménages31. Le rapport étudiait ainsi plusieurs pistes :
 
-◆ la création d’un plafond spécifique pour les exclusions d’assiette relatives à la participation des employeurs à la complémentaire santé ;
+- la création d’un plafond spécifique pour les exclusions d’assiette relatives à la participation des employeurs à la complémentaire santé ;
 
-◆ la forfaitisation des exclusions d’assiette relatives à la participation des employeurs à la complémentaire santé ;
+- la forfaitisation des exclusions d’assiette relatives à la participation des employeurs à la complémentaire santé ;
 
-◆ l’application d’un forfait social au taux standard de 20 % sur la participation des employeurs à la complémentaire santé ;
+- l’application d’un forfait social au taux standard de 20 % sur la participation des employeurs à la complémentaire santé ;
 
-◆ l’évolution des aides fiscales aux salariés couverts par des contrats collectifs, en particulier, a minima, l’inclusion de la participation de l’employeur dans l’assiette de l’impôt sur le revenu32.
+- l’évolution des aides fiscales aux salariés couverts par des contrats collectifs, en particulier, a minima, l’inclusion de la participation de l’employeur dans l’assiette de l’impôt sur le revenu32.
 
 Plus récemment, le rapport IGAS relatif à la protection sociale complémentaire33 en entreprise recommandait, à court terme, de limiter les soutiens publics aux seules garanties essentielles en complémentaire santé, de réformer l’exonération d’impôt sur le revenu, et d’appliquer le taux de droit commun au forfait social (20 %) aux primes.
 
@@ -1065,29 +1054,29 @@ Le bouclier sanitaire est un mécanisme de plafonnement qui consiste à définir
 
 La mission a chiffré 8 variantes de bouclier sanitaire, selon les paramètres suivants :
 
-◆ avec un plafond unique en euros, ou en fonction du revenu ; ce bouclier serait déterminé selon le niveau de vie du ménage et appliqué à chaque individu du ménage ;
+- avec un plafond unique en euros, ou en fonction du revenu ; ce bouclier serait déterminé selon le niveau de vie du ménage et appliqué à chaque individu du ménage ;
 
-◆ avec le maintien d’avantages pour les ALD ou non ;
+- avec le maintien d’avantages pour les ALD ou non ;
 
-◆ à isocoût pour l’AMO, ou générant des économies pour l’AMO ;
+- à isocoût pour l’AMO, ou générant des économies pour l’AMO ;
 
-◆ avec le maintien des règles actuelles de ticket modérateur, ou avec la mise en place d’un TM unique.
+- avec le maintien des règles actuelles de ticket modérateur, ou avec la mise en place d’un TM unique.
 
 Quels que soient les scénarios modélisés, les hypothèses suivantes ont été retenues :
 
-◆ suppression de l’exonération du ticket modérateur pour les assurés en affection de longue durée (ALD) ;
+- suppression de l’exonération du ticket modérateur pour les assurés en affection de longue durée (ALD) ;
 
-◆ maintien de l’exonération du ticket modérateur pour les bénéficiaires de la C2S et des autres motifs d’exonérations (AT-MP, invalidité…), en dehors des ALD ;
+- maintien de l’exonération du ticket modérateur pour les bénéficiaires de la C2S et des autres motifs d’exonérations (AT-MP, invalidité…), en dehors des ALD ;
 
-◆ maintien des franchises et des participations forfaitaires ;
+- maintien des franchises et des participations forfaitaires ;
 
-◆ les RAC AMO des cures thermales, des médicaments remboursés par l’AMO à hauteur de 15 %, ainsi que des médicaments remboursés à hauteur de 30 % ont été exclus du bouclier sanitaire ;
+- les RAC AMO des cures thermales, des médicaments remboursés par l’AMO à hauteur de 15 %, ainsi que des médicaments remboursés à hauteur de 30 % ont été exclus du bouclier sanitaire ;
 
-◆ pour les équipements d’optique, d’audioprothèse et les prothèses dentaires, seuls les biens du panier 100% santé sont intégrés à hauteur de la base de remboursement de la sécurité sociale (BRSS), les restes à charge liés à la liberté tarifaire, c’est-à-dire les sommes déboursées au-delà de la base de remboursement de la Sécurité sociale et en-deçà du prix limite de vente fixés pour les biens du 100 % Santé, étant exclus du panier. Les biens hors panier du 100 % Santé ne sont pas intégrés dans le bouclier.
+- pour les équipements d’optique, d’audioprothèse et les prothèses dentaires, seuls les biens du panier 100% santé sont intégrés à hauteur de la base de remboursement de la sécurité sociale (BRSS), les restes à charge liés à la liberté tarifaire, c’est-à-dire les sommes déboursées au-delà de la base de remboursement de la Sécurité sociale et en-deçà du prix limite de vente fixés pour les biens du 100 % Santé, étant exclus du panier. Les biens hors panier du 100 % Santé ne sont pas intégrés dans le bouclier.
 
 Dans le cas des patients en ALD qui ne sont pas reportés vers un autre motif d’exonération (AT/MP, acte lourd1), plusieurs façons d’imputer des dépenses auxquelles ils feraient face suite à la suppression du statut ALD sont retenues en fonction du lieu de la consommation des soins :
 
-◆ pour les soins de ville : calcul pour chaque poste de soin, parmi les personnes ne bénéficiant d’aucune exonération, du ratio entre les tickets modérateurs et les bases de remboursement. Ce taux est ensuite appliqué à la base de remboursement de chaque acte consommé par une personne ALD n’ayant droit à aucune forme d’exonération ;
+- pour les soins de ville : calcul pour chaque poste de soin, parmi les personnes ne bénéficiant d’aucune exonération, du ratio entre les tickets modérateurs et les bases de remboursement. Ce taux est ensuite appliqué à la base de remboursement de chaque acte consommé par une personne ALD n’ayant droit à aucune forme d’exonération ;
 
 [^1]: 1 Pour les actes dépassant un certain tarif, le ticket modérateur est remplacé par une participation forfaitaire de 32 €.
 
@@ -1095,11 +1084,11 @@ Dans le cas des patients en ALD qui ne sont pas reportés vers un autre motif d�
 <!-- entete-page: 2 Annexe I -->
 <!-- pied-page: - 2 - -->
 
-◆ pour les passages aux urgences : acquittement du forfait urgence défini au niveau national, à taux plein ;
+- pour les passages aux urgences : acquittement du forfait urgence défini au niveau national, à taux plein ;
 
-◆ pour les séjours en établissements publics : ticket modérateur égal à 20 % de la dépense pour les 30 premiers jours du séjour (ou forfait journaliser hospitalier de 20 € si le montant est plus élevé), auquel s’ajoute un forfait hospitalier journalier au-delà du 30ème jour ;
+- pour les séjours en établissements publics : ticket modérateur égal à 20 % de la dépense pour les 30 premiers jours du séjour (ou forfait journaliser hospitalier de 20 € si le montant est plus élevé), auquel s’ajoute un forfait hospitalier journalier au-delà du 30ème jour ;
 
-◆ pour les séjours en établissements privés : il n’y a pas de simulation, les patients étant basculés vers une situation d’exonération acte lourd dans la mesure où les séjours en établissements privés s’accompagnent quasi-systématiquement de l’accomplissement d’un acte lourd, particulièrement au titre de séjours en chirurgie2.
+- pour les séjours en établissements privés : il n’y a pas de simulation, les patients étant basculés vers une situation d’exonération acte lourd dans la mesure où les séjours en établissements privés s’accompagnent quasi-systématiquement de l’accomplissement d’un acte lourd, particulièrement au titre de séjours en chirurgie2.
 
 Ces chiffrages sont statiques et ne prennent ainsi pas en compte les effets de comportement qui pourraient être induits par la réforme, notamment la possible augmentation du non-recours aux soins.
 
@@ -3770,9 +3759,9 @@ D’autres versions plus modestes pourraient inclure un décroisement complet su
 
 Quelle que soit l’option retenue, un scénario de décroisement pose la question des équilibres « macro » entre les financements AMO et les financements AMC. Deux options peuvent se présenter :
 
-◆ soit le transfert vers l’AMC est compensé par un transfert en sens contraire, par exemple en diminuant certains tickets modérateurs (par exemple sur le médicament à 65%, sur les paramédicaux, sur l’hôpital) et/ou en abaissant le taux de la TSA ;
+- soit le transfert vers l’AMC est compensé par un transfert en sens contraire, par exemple en diminuant certains tickets modérateurs (par exemple sur le médicament à 65%, sur les paramédicaux, sur l’hôpital) et/ou en abaissant le taux de la TSA ;
 
-◆ soit ce transfert n’est pas compensé : il s’inscrit alors dans une trajectoire de maîtrise des dépenses et du solde de l’AMO. Dans les scénarios simulés infra, les ménages bénéficiaires de la complémentaire santé solidaire (C2S) ne sont pas concernés par le décroisement, leurs dépenses de santé sont ainsi toujours prises en charge par l’AMO, dans le cadre d’un panier de soins inchangé.
+- soit ce transfert n’est pas compensé : il s’inscrit alors dans une trajectoire de maîtrise des dépenses et du solde de l’AMO. Dans les scénarios simulés infra, les ménages bénéficiaires de la complémentaire santé solidaire (C2S) ne sont pas concernés par le décroisement, leurs dépenses de santé sont ainsi toujours prises en charge par l’AMO, dans le cadre d’un panier de soins inchangé.
 
 ##### 1.1. État des lieux
 

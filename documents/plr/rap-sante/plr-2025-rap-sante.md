@@ -1077,11 +1077,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 32 805 855 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1127,7 +1123,7 @@ Par nature très transversale, cette sous-action regroupe notamment une partie d
 <!-- p. 38 -->
 <!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
-##### • Partenariat associatif (0,92 M€ en AE et 0,80 M€ en CP)
+##### Partenariat associatif (0,92 M€ en AE et 0,80 M€ en CP)
 
 Par son caractère transversal et de proximité, le réseau associatif représente un partenaire déterminant dans la mise en œuvre des politiques de santé publique. En intervenant notamment auprès des publics les plus vulnérables et en participant à la réduction des inégalités sociales et territoriales de santé, le secteur associatif assure la déclinaison opérationnelle des orientations fixées par la DGS.
 
@@ -1137,7 +1133,7 @@ Enfin, le document précise le cadre du soutien financier apporté par la DGS, e
 
 A titre d’illustration, les partenariats prennent notamment la forme d’actions d’information et de sensibilisation, de promotion de comportements favorables à la santé, de développement des compétences psychosociales, d’animation de réseaux, de partage d’expériences, de formation et de démarches d’« aller vers ». Au-delà des financements thématiques inscrits au programme 204, la DGS soutient également, au titre de l’action 11 dédiée aux territoires, trois têtes de réseau à couverture nationale – Élus santé publique et territoires, le Réseau français des Villes-Santé de l’OMS et Fabrique Territoires Santé – présentes dans près de 120 villes ou intercommunalités, dont l’ensemble des capitales régionales, contribuant ainsi à la diffusion territoriale des priorités nationales de santé publique
 
-##### • Outre-mer (0,09 M€ en AE et 0,10 M€ en CP)
+##### Outre-mer (0,09 M€ en AE et 0,10 M€ en CP)
 
 Les territoires ultramarins présentent des difficultés spécifiques dont l’ampleur est presque constamment majorée par les conditions de vie, la précarité et les difficultés d’accès aux soins, qui concernent une part importante de la population. L’effort de rattrapage engagé à leur bénéfice est poursuivi afin de fournir un niveau de santé et de prise en charge comparable à ceux dont bénéficient les métropolitains.
 
@@ -1154,7 +1150,7 @@ L’action internationale en santé est mise en œuvre grâce à une stratégie 
 
 De plus, la France a contribué via la Délégations aux affaires européennes et internationales des ministères sociaux, aux activités de lutte contre les maladies non-transmissibles du bureau régional Europe de l’OMS (OMS Euro). La DGS s’est également engagée au sein du groupe de travail sur la santé et l’environnement de l’OMS Euro, ainsi que dans le cadre du Protocole Eau de l’OMS UNECE (Commission Économique des Nations Unies pour l’Europe).
 
-##### • Information et communication (0,03 M€ en AE et 0,04 M€ CP)
+##### Information et communication (0,03 M€ en AE et 0,04 M€ CP)
 
 L’information et la communication constituent des leviers déterminants pour la mise en œuvre des politiques de santé publique, et leur adhésion par le grand public et les professionnels de santé, notamment en termes de prévention et de promotion de la santé. Les crédits consacrés aux actions d’information et de communication en santé publique ont permis de valoriser des dispositifs et actions portées par toutes les entités de la DGS (direction générale, sous-directions et organismes rattachés), dont la santé des populations (prévention des addictions, santé sexuelle, santé mentale), les politiques des produits de santé, la qualité des pratiques et des soins, ainsi que la prévention des risques liés à l’environnement et l’alimentation. Le financement de ces actions a assuré notamment l’information des professionnels de santé, des partenaires institutionnels et associatifs, des médias et du grand public. Ces dispositifs concernent les thématiques suivantes :
 
@@ -1168,7 +1164,7 @@ L’information et la communication constituent des leviers déterminants pour l
 
 - prévention et gestion relative aux Infections respiratoires aiguës d’origine virale.
 
-##### • Études et recherches (0,62 M€ en AE et 0,62 M€ en CP)
+##### Études et recherches (0,62 M€ en AE et 0,62 M€ en CP)
 
 Ces crédits ont permis de financer l’observation en santé au niveau régional et local, en soutenant d’une part la mise à disposition sur Internet de la base « Score Santé » qui regroupe au niveau national l’ensemble des indicateurs disponibles au niveau régional ou infra régional, et d’autre part, l’amélioration de la qualité des travaux réalisés par les observatoires régionaux de santé en appui aux ARS et aux collectivités locales (Fédération nationale des observatoires régionaux de santé – FNORS).
 
@@ -1191,7 +1187,7 @@ Ces crédits ont financé le fonctionnement du Haut Conseil de la santé publiqu
 
 2) La valorisation des travaux scientifiques et techniques produits par le HCSP : Publication de 60 documents validés et mis en ligne en 2025 via le site (http ://www.hcsp.fr). Ces crédits permettent de financer les études nécessaires pour accompagner le HCSP dans son expertise.
 
-##### • Développement et exploitation des systèmes d’information de santé publique (10,88 M€ en AE et 12,11 M€ en CP)
+- Développement et exploitation des systèmes d’information de santé publique (10,88 M€ en AE et 12,11 M€ en CP)
 
 La stratégie du numérique en santé est pilotée par la délégation ministérielle au numérique en santé (DNS) qui guide depuis 2024 les orientations et investissements en matière de conduite de projets de systèmes d’information (SI). En 2025, la DGS a accompagné la DNS dans la gestion des dépenses sur le programme 204 relatives aux SI. Cet accompagnement recouvrait l’assistance à la maîtrise d’ouvrage (AMOA) auprès des métiers DGS concernés, la prise en compte des évolutions réglementaires, techniques et de sécurité, ainsi que la poursuite de la réduction des dépenses entreprises depuis en 2024 par la DGS.
 
@@ -1275,13 +1271,13 @@ Corriger les inégalités et garantir pour tous les meilleures chances face à l
 | Total | 919 887 | 835 070 | 919 887 | 835 070 |
 <!-- /tableau -->
 
-##### • Santé des populations en difficulté (0,67 M€ en AE/CP)
+##### Santé des populations en difficulté (0,67 M€ en AE/CP)
 
 Ces crédits ont financé principalement l’action nationale d’associations ainsi que d’autres structures jouant un rôle de centre de ressources, d’appui et d’évaluation concernant la santé de populations particulièrement vulnérables : migrants et étrangers en situation de précarité, personnes retenues et placées sous main de justice, population rom et jeunes en insertion.
 
 - Santé de la mère et de l’enfant (0,13 M€ en AE/CP) Ces crédits ont financé la coordination nationale des dispositifs spécifiques régionaux en périnatalité, ainsi que l’amélioration des connaissances relatives à la mortalité infantile. Des actions de prévention et de prise en charge de la douleur de l’enfant ont aussi été soutenues. Enfin, un premier financement a été réalisé en 2025 pour soutenir la réalisation en 2027 de la nouvelle enquête nationale périnatale mise en œuvre par l’Inserm.
 
-##### • Traumatismes et violences (0,9 M€ en AE/CP)
+##### Traumatismes et violences (0,9 M€ en AE/CP)
 
 Ces crédits ont financé des associations jouant un rôle de centre de ressources au bénéfice des publics confrontés à des violences et discriminations ayant un impact sur la santé physique et psychologique, ainsi que des professionnels amenés à repérer et prendre en charge ces situations. Des actions en faveur de la lutte contre les violences faites aux femmes ont aussi été financées.
 
@@ -1586,7 +1582,7 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 
 ##### Actions relatives à la politique des pratiques et des produits de santé (1,7 M€ en AE et 1,8 en CP)
 
-##### • Comités de protection des personnes
+##### Comités de protection des personnes
 
 Le financement alloué aux comités de protection des personnes (CPP) a permis à ces structures de veiller à la protection des personnes participant aux recherches impliquant la personne humaine en s’assurant du bien-fondé d’un projet de recherche d’un point de vue éthique. L’année 2025 a permis de consolider l’activité des comités à la suite de l’entrée en application du règlement européen relatif aux dispositifs médicaux, du règlement européen relative aux dispositifs médicaux de diagnostic médicaux et du règlement européen relatif aux essais cliniques de médicaments. Ainsi des actions ont été menées en matière de formation des rapporteurs, méthodologistes et experts des dossiers examinés par les comités pour permettre une émission d’avis de qualité, règlementairement indispensable et dans des délais adaptés et contraints. Des actions ont également été menées pour que chacun des CPP bénéficient effectivement de deux responsables administratifs ce qui est essentiel au bon fonctionnement des CPP. Enfin, ce budget permet le développement d’un système d’information efficace, garantissant le traitement des dossiers par les CPP et la protection des personnes volontaires pour participer aux recherches.
 
@@ -1676,7 +1672,7 @@ DÉPENSES DE PERSONNEL (1,3 M€ en AE et CP) Les dépenses de titre 2 sont dest
 
 DÉPENSES DE FONCTIONNEMENT (2,98 M€ en AE et 3,51 M€ en CP)
 
-##### • Conception des politiques d’offre de soins et actions de modernisation (0,58 M€ en AE et 1,11 M€ en CP)
+- Conception des politiques d’offre de soins et actions de modernisation (0,58 M€ en AE et 1,11 M€ en CP)
 
 Les dépenses de fonctionnement de l’action 19 ont contribué notamment à accompagner la modernisation du système de santé et optimiser l’offre de soins. Le financement d’études et d’expertises par le recours à des prestataires a permis d’accompagner la conduite de ces chantiers structurants pour moderniser et renforcer la qualité du système de santé au bénéfice des patients et des acteurs de l’offre de soins. Il s’agit principalement de marchés ayant pour objet l’évaluation des hôtels hospitaliers et la rénovation des référentiels métiers et des diplômes relevant du secteur sanitaire ainsi qu’un appui à l’organisation des appels à projets de recherche. Ces crédits concourent par ailleurs au développement de différents systèmes d’information (SI) dans le domaine de l’offre de soins compte tenu de l’usage des outils numériques devenu aujourd’hui indispensable (notamment un SI dédié à la dématérialisation de la gestion des étudiants en 3e cycle de médecine, odontologie et pharmacie – SIIMOP à hauteur de 0,3 M€ en 2025).
 
@@ -1690,7 +1686,7 @@ Ces crédits ont essentiellement permis de financer, en 2025, la dotation de fon
 
 Par ailleurs, dans le cadre du dispositif dit d’« amortisseur électricité » mis en place par la LFI pour 2023, il a été décidé d’octroyer, à titre exceptionnel, le versement forfaitaire d’une subvention de fonctionnement à six établissements hospitaliers concernés par cette aide. Le versement de cette subvention, d’un total de 21,6 M€ a été effectué en 2025 par redéploiements internes au sein du programme 204.
 
-##### • Agence de santé du territoire des îles Wallis-et-Futuna (59,44 M€ en AE et 60,77 M€ en CP)
+- Agence de santé du territoire des îles Wallis-et-Futuna (59,44 M€ en AE et 60,77 M€ en CP)
 
 Le système de santé à Wallis-et-Futuna repose exclusivement sur l’Agence de santé. Cet établissement public national à caractère administratif, qui regroupe deux hôpitaux et plusieurs dispensaires, est chargé notamment, au-delà de ses missions d’hospitalisation, de l’élaboration du programme de santé du territoire, de sa mise en œuvre sur le plan de la médecine, préventive et curative, et de la délivrance de médicaments. L’Agence de Santé présente une situation tout à fait particulière puisqu’elle ne bénéficie d’aucune ressource propre et dispose d’un financement intégralement pris en charge par l’État aussi bien pour son fonctionnement que pour son investissement.
 
@@ -2451,11 +2447,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2956,11 +2948,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

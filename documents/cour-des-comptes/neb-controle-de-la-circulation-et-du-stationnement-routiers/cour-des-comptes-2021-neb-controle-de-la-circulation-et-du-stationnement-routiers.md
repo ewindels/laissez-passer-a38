@@ -236,23 +236,15 @@ Le CAS se compose de deux sections et quatre programmes :
 
 -La première section est principalement consacrée aux radars :
 
-✓ Les recettes proviennent exclusivement des amendes
+- Les recettes proviennent exclusivement des amendes forfaitaires issues du contrôle automatisé, sans toutefois les comprendre toutes. Une partie de ces recettes alimente aussi la section 2 et une autre partie est attribuée en dehors du CAS à l’agence de financement des infrastructures de transport (AFITF) et au fonds de modernisation des établissements de santé publics et privés (FMESPP), devenu le fonds pour la modernisation et l’investissement en santé (FMIS) en application de l’article 49 de la loi du 14 décembre 2020 de financement de la sécurité sociale pour 2021.
 
-forfaitaires issues du contrôle automatisé, sans toutefois les comprendre toutes. Une partie de ces recettes alimente aussi la section 2 et une autre partie est attribuée en dehors du CAS à l’agence de financement des infrastructures de transport (AFITF) et au fonds de modernisation des établissements de santé publics et privés (FMESPP), devenu le fonds pour la modernisation et l’investissement en santé (FMIS) en application de l’article 49 de la loi du 14 décembre 2020 de financement de la sécurité sociale pour 2021.
-
-✓ Les dépenses sont celles de l’unique programme de la
-
-section, le programme 751 – Structures et dispositifs de sécurité routière, dont l’objet principal est la mise en œuvre de la politique de contrôle automatisé, mais également le traitement du fichier des permis de conduire.
+- Les dépenses sont celles de l’unique programme de la section, le programme 751 – Structures et dispositifs de sécurité routière, dont l’objet principal est la mise en œuvre de la politique de contrôle automatisé, mais également le traitement du fichier des permis de conduire.
 
 -La seconde section a un objet moins bien défini dans ses recettes comme ses dépenses :
 
-✓ Les recettes sont très majoritairement issues des
+- Les recettes sont très majoritairement issues des amendes forfaitaires majorées (AFM), quel que soit le mode de verbalisation, des amendes forfaitaires (AF) issues de la verbalisation par procès-verbal électronique (Pve) et de façon extrêmement marginale désormais par carnet à souche.
 
-amendes forfaitaires majorées (AFM), quel que soit le mode de verbalisation, des amendes forfaitaires (AF) issues de la verbalisation par procès-verbal électronique (Pve) et de façon extrêmement marginale désormais par carnet à souche.
-
-✓ Cette section comprend également une partie des
-
-recettes issues des amendes forfaitaires radars, qui est désormais répartie entre les trois programmes de la section : le programme 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers, essentiellement consacré à la gestion du Pve ; le programme 754 – Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routière et le programme 755 – Désendettement de l’Etat.
+- Cette section comprend également une partie des recettes issues des amendes forfaitaires radars, qui est désormais répartie entre les trois programmes de la section : le programme 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers, essentiellement consacré à la gestion du Pve ; le programme 754 – Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routière et le programme 755 – Désendettement de l’Etat.
 
 [^9]: 9 Article 45 loi n°2015-1785 du 29 décembre 2015 de finances pour 2016.
 
@@ -923,9 +915,7 @@ L’exécution est cependant inférieure au budget initial (155,4 M€) et au bu
 
 - le non-engagement de la provision au titre des projets de la loi d’Orientation des mobilités instaurant notamment le contrôle automatisé des zones à faible émission (-5 M€) ;
 
-- des décalages de facturations sur les dépenses informatiques
-
-(- 7,1 M€) ;
+- des décalages de facturations sur les dépenses informatiques (- 7,1 M€) ;
 
 - une baisse des dépenses d’éditique (- 8,2 M€) par rapport à la prévision.
 

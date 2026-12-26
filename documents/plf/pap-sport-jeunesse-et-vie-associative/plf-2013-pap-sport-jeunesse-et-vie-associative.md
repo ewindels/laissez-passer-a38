@@ -1146,9 +1146,7 @@ Le montant contractuel initial de 2,8 M€ concerne deux opérations de restruct
 
 Saumur. Cette subvention a été intégralement versée à l’établissement en 2010 pour la construction de la plate-forme de Terrefort, destinée à accueillir des écuries provisoires ainsi que le stationnement des vans lors de grandes compétitions ;
 
-- 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre
-
-(Guadeloupe). La restructuration du CREPS suit son cours mais à un rythme plus lent que prévu : l’objectif demeure d’avoir engagé fin 2013 les opérations prévues au contrat, les derniers paiements devant s’échelonner au moins jusqu’en 2014, voire 2015.
+- 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre (Guadeloupe). La restructuration du CREPS suit son cours mais à un rythme plus lent que prévu : l’objectif demeure d’avoir engagé fin 2013 les opérations prévues au contrat, les derniers paiements devant s’échelonner au moins jusqu’en 2014, voire 2015.
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 41 -->
@@ -2047,9 +2045,7 @@ La création d’un institut de formation et d’accès au sport de haut niveau 
 
 3) Équipements de sports de nature :
 
-- un effort en faveur des équipements sportifs pour le développement des sports de nature est prévu en Limousin
-
-(1,75 M€) et dans le bassin de la Loire (0,5 M€) ;
+- un effort en faveur des équipements sportifs pour le développement des sports de nature est prévu en Limousin (1,75 M€) et dans le bassin de la Loire (0,5 M€) ;
 
 - dans le massif alpin, l’effort de modernisation des refuges de montagne a été accompagné (financement du refuge du Gouter). Par ailleurs, l’État a annoncé une contribution publique nationale pour la réalisation ou la rénovation des stades de football nécessaires à l’organisation de l’Euro 2016. Il appartient au CNDS de mettre en œuvre cette disposition au cours de la période 2011-2015 ; un prélèvement complémentaire sur les mises de la Française des jeux hors paris sportifs a été affecté au CNDS à hauteur de 24 M€ par an pour cette période. Enfin, des conventions ont été signées avec la région Bretagne (5 M€ pour le vélodrome de Lorient et un grand équipement à proximité de Rennes) et la région Bourgogne (2 M€ dont 1 M€ pour financer la piscine olympique de Dijon), le plan exceptionnel d’investissement en Seine-Saint-Denis, approuvé par le Conseil d’administration de l’établissement, sera poursuivi (8 M€ de 2011 à 2013). ECOLES NATIONALES DES SPORTS
 
@@ -2520,13 +2516,9 @@ Le programme 219 « Sport » bénéficie de déversements de crédits en provena
 
 Des déversements internes sont opérés au sein du programme 219 :
 
-### – déversements depuis l’action 02 vers les actions 01, 03 et 04 d’une partie de la subvention pour charges
+- déversements depuis l’action 02 vers les actions 01, 03 et 04 d’une partie de la subvention pour charges de service public de l’INSEP et des CREPS, afin de tenir compte des activités de ces opérateurs consacrées au sport pour tous et aux actions de prévention et de formation. Les crédits sont déversés sur la base de la fraction de la masse salariale des opérateurs consacrée à ces activités ;
 
-de service public de l’INSEP et des CREPS, afin de tenir compte des activités de ces opérateurs consacrées au sport pour tous et aux actions de prévention et de formation. Les crédits sont déversés sur la base de la fraction de la masse salariale des opérateurs consacrée à ces activités ;
-
-### – déversements depuis l’action 04 vers l’action 02 d’une partie de la subvention pour charges de service
-
-public de l’ENSM et de l’ENVSN, afin de tenir compte des activités de ces opérateurs consacrées au sport de haut niveau. Les crédits sont déversés sur la base de la fraction de la masse salariale des opérateurs consacrée à ces activités. Déversements externes
+- déversements depuis l’action 04 vers l’action 02 d’une partie de la subvention pour charges de service public de l’ENSM et de l’ENVSN, afin de tenir compte des activités de ces opérateurs consacrées au sport de haut niveau. Les crédits sont déversés sur la base de la fraction de la masse salariale des opérateurs consacrée à ces activités. Déversements externes
 
 Les modalités de déversement ont été revues en lien avec la refonte en 2013 de la nomenclature par action du programme 124 : en particulier, les crédits relatifs aux personnels assurant des fonctions de pilotage et de contrôle (inspections générales, Secrétariat général des ministères, etc.), auparavant non déversés, sont désormais répartis entre l’ensemble des programmes de politique publique concernés.
 

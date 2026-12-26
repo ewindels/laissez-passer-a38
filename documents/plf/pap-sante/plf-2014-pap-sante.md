@@ -328,9 +328,7 @@ Dans l’attente de ces réformes structurelles, la continuité des actions sera
 
 Le travail au cours de l'année 2014 visera aussi à encourager les actions de formation des représentants d’usagers et à développer le processus de recueil des attentes et des besoins de tous les acteurs de santé :
 
-- soit par le biais de débats publics initiés par les instances de démocratie sanitaire (Conférence nationale de santé
-
-(CNS), Conférence régionale de santé et d’autonomie (CRSA), Conférences de territoires) ;
+- soit par le biais de débats publics initiés par les instances de démocratie sanitaire (Conférence nationale de santé (CNS), Conférence régionale de santé et d’autonomie (CRSA), Conférences de territoires) ;
 
 - soit par le recueil de la parole des usagers via les associations qui les représentent.
 
@@ -1798,9 +1796,7 @@ Cette action rassemble les crédits dédiés aux politiques publiques visant à 
 
 - le soutien aux travaux de l’INSERM (Unité 669) sur l’évaluation du jeûne et de l’hypnose ;
 
-- la contribution au financement d’un poste de biologiste médical au sein du comité français d’accréditation
-
-(COFRAC) pour poursuivre la mise en place de la réforme de la biologie médicale ;
+- la contribution au financement d’un poste de biologiste médical au sein du comité français d’accréditation (COFRAC) pour poursuivre la mise en place de la réforme de la biologie médicale ;
 
 0, 32 M€ en AE et 0,20 M€ en CP permettront de mener les actions suivantes :
 
@@ -3178,9 +3174,7 @@ L’Institut National du Cancer (INCa) a une mission générale de coordination 
 
 - produire des expertises, pour le compte des pouvoirs publics, sous forme de référentiels, recommandations et rapports, destinés aux professionnels de santé et à la population générale ;
 
-- définir la programmation de la recherche contre le cancer, en concertation avec l’institut thématique multi-organisme
-
-(ITMO) Cancer, et contribuer à la conduite de la politique de lutte contre le cancer (prévention, dépistage, organisation des soins, vie pendant et après le cancer) en lien avec les directions concernées du ministère de la Santé ;
+- définir la programmation de la recherche contre le cancer, en concertation avec l’institut thématique multi-organisme (ITMO) Cancer, et contribuer à la conduite de la politique de lutte contre le cancer (prévention, dépistage, organisation des soins, vie pendant et après le cancer) en lien avec les directions concernées du ministère de la Santé ;
 
 - développer et participer à des partenariats européens et internationaux dans la recherche et la lutte contre le cancer ;
 

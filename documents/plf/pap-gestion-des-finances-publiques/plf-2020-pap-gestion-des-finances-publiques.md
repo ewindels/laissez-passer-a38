@@ -7257,11 +7257,11 @@ L’action de la DGAFP couvre donc l’ensemble de la politique conduite en mati
 
 Les moyens financiers alloués portent, en effet, uniquement sur les trois actions interministérielles suivantes :
 
-· la formation des fonctionnaires ;
+- la formation des fonctionnaires ;
 
-· l’action sociale ;
+- l’action sociale ;
 
-· l’appui aux politiques de ressources humaines.
+- l’appui aux politiques de ressources humaines.
 
 Les crédits de l’action 1, formation des fonctionnaires, correspondent essentiellement aux subventions pour charge de service public versées à l’École nationale d’administration (ENA), opérateur en charge de la formation initiale des futurs cadres supérieurs de l’Etat et aux instituts régionaux d’administration (IRA) opérateurs en charge de la formation des futurs attachés d’administration de l’Etat. Une part des crédits est, par ailleurs, consacrée à la formation continue des agents afin de favoriser, notamment au niveau interministériel déconcentré, le développement des politiques de professionnalisation selon une logique de « métiers ». Cette politique est complétée par de nouveaux instruments de coordination de l’utilisation des crédits ministériels en matière de formation continue transverse.
 
@@ -7284,7 +7284,7 @@ Au-delà des crédits alloués au programme 148, les actions prioritaires de la 
 <!-- p. 184 -->
 <!-- entete-page: 184 Fonction publique Programme n° 148 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
-### • Le gouvernement a souhaité simplifier et garantir la transparence et l’équité du cadre de gestion des agents publics en améliorant le cadre de travail des agents publics, ainsi que leur santé et sécurité au travail.
+- Le gouvernement a souhaité simplifier et garantir la transparence et l’équité du cadre de gestion des agents publics en améliorant le cadre de travail des agents publics, ainsi que leur santé et sécurité au travail.
 
 - L’accompagnement des transitions professionnelles des agents publics entre la fonction publique et le secteur privé favorisera la mobilité des agents par la suppression des freins juridiques ou financiers. Au-delà, un dispositif global d’accompagnement des restructurations permettra de sécuriser les transitions professionnelles tout en favorisant l’accélération des transformations du service public.
 

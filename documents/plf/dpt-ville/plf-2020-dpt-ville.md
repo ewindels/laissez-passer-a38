@@ -164,7 +164,7 @@ Elle fait partie des priorités d’action de l’État et du Gouvernement, avec
 
 La politique de la ville intervient de manière territorialisée et mobilise autour d’elle de nombreux acteurs publics et privés ainsi que la société civile. La loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine prévoit diverses dispositions permettant d’outiller ce cadre d’intervention :
 
-### • Une géographie prioritaire qui définit les périmètres d’intervention (1 514 quartiers prioritaires de la politique de la ville - QPV) basés sur un quadrillage fin des territoires.
+- Une géographie prioritaire qui définit les périmètres d’intervention (1 514 quartiers prioritaires de la politique de la ville - QPV) basés sur un quadrillage fin des territoires.
 
 - Une contractualisation : 435 contrats de ville, pour la plupart intercommunaux, signés en 2015 et prorogés jusqu’en 2022 par la loi de finances 2019. Bâti sur trois piliers (cohésion sociale ; cadre de vie et renouvellement urbain ; développement économique et emploi), le contrat de ville constitue le cadre unique de l’intervention des pouvoirs publics dans les QPV. Conclu entre l’État et ses établissements publics, l’intercommunalité, les communes, le département et la région, ainsi que les autres acteurs institutionnels (organismes de protection sociale, acteurs du logement, acteurs économiques,...), ils formalisent l’ensemble des engagements des signataires au bénéfice des habitants des quartiers.
 
@@ -5260,17 +5260,17 @@ Régime des différentes aides ainsi que les montants estimés des exonérations
 |  |  |
 | --- | --- |
 | Exonération de CFE et de CVAE articles 1466 A I quater, quinquies et sexies du CGI article 1586 nonies III et V du CGI | Bénéficiaires, avantages, obligations |
-| › | • sont concernées les entreprises employant au plus 50 salariés au 1er janvier 2006 (ZFU-TE 1ère, 2e et 3e générations) ou à la date de leur création ou de leur implantation si elle est postérieure (art. 1466 A I sexies du CGI) ; • sont concernés les établissements créés ou étendus avant le 1er janvier 2015 ; • dans la limite, pour la CFE, d’un plafond annuel de base nette exonérée de 77 706 € pour 2018 et 78 561 € pour 2019 ; • dans la limite, pour la CVAE, d’un plafond de valeur ajoutée de 377 188 € pour 2017 et 382 469 € pour 2018. |
+| › | - sont concernées les entreprises employant au plus 50 salariés au 1er janvier 2006 (ZFU-TE 1ère, 2e et 3e générations) ou à la date de leur création ou de leur implantation si elle est postérieure (art. 1466 A I sexies du CGI) ;<br>- sont concernés les établissements créés ou étendus avant le 1er janvier 2015 ;<br>- dans la limite, pour la CFE, d’un plafond annuel de base nette exonérée de 77 706 € pour 2018 et 78 561 € pour 2019 ;<br>- dans la limite, pour la CVAE, d’un plafond de valeur ajoutée de 377 188 € pour 2017 et 382 469 € pour 2018. |
 | › | Coût estimé pour l’État |
-| ›› | CVAE : • ZFU-TE 97 : ε en 2018, 2019 et 2020. • ZFU-TE 2004 :ε en 2018, 2019 et 2020. • ZFU-TE 2006 : 1 M€ en 2018, 2019 et 2020. CFE : • ZFU-TE 97 : ε en 2018, 2019 et 2020. • ZFU-TE 2004 : ε en 2018, 2019 et 2020. • ZFU-TE 2006 : . ε en 2018, 2019 et 2020. |
+| ›› | CVAE :<br>- ZFU-TE 97 : ε en 2018, 2019 et 2020.<br>- ZFU-TE 2004 :ε en 2018, 2019 et 2020.<br>- ZFU-TE 2006 : 1 M€ en 2018, 2019 et 2020. CFE :<br>- ZFU-TE 97 : ε en 2018, 2019 et 2020.<br>- ZFU-TE 2004 : ε en 2018, 2019 et 2020.<br>- ZFU-TE 2006 : . ε en 2018, 2019 et 2020. |
 | › Exonération de TFPB article 1383 C bis du CGI | Bénéficiaires, avantages, obligations |
 | ›› | Sont concernés les immeubles situés en ZFU-TE rattachés entre le 1er janvier 2006 et le 31 décembre 2014 inclus à un établissement remplissant les conditions pour bénéficier de l’exonération de TP/CFE en ZFU-TE (article 1383 C bis du CGI). L’année 2019 constitue l’année de fin d’incidence budgétaire de cette exonération. |
 | › | Coût estimé pour l’État |
-| ›› | • ZFU-TE 2006 : 0 en 2018, 2019 et sans incidence à compter de 2020. |
+| ›› | ZFU-TE 2006 : 0 en 2018, 2019 et sans incidence à compter de 2020. |
 | › Exonération d’impôt sur les bénéfices (impôt sur les sociétés et impôt sur le revenu) articles 44 octies et 44 octies A du CGI | Bénéficiaires, avantages, obligations |
-| ›› | • sont concernées les entreprises employant au plus 50 salariés, créées ou implantées dans une ZFU-TE (article 44 octies A du CGI) ; • dans la limite d’un plafond de bénéfices exonérés fixé à 100 000 € (pour les activités créées en ZFU-TE jusqu'au 31 décembre 2014) ou 50 000 € (pour les activités créées en ZFU-TE à partir du 1er janvier 2015) par contribuable et par période de 12 mois, majorés de 5 000 € par nouveau salarié embauché à compter du 1er janvier 2006 domicilié dans une zone urbaine sensible (ZUS), un QPV ou une ZFU-TE (employé à temps plein pendant une durée d’au moins six mois), hors revenus financiers ou exceptionnels. |
+| ›› | - sont concernées les entreprises employant au plus 50 salariés, créées ou implantées dans une ZFU-TE (article 44 octies A du CGI) ;<br>- dans la limite d’un plafond de bénéfices exonérés fixé à 100 000 € (pour les activités créées en ZFU-TE jusqu'au 31 décembre 2014) ou 50 000 € (pour les activités créées en ZFU-TE à partir du 1er janvier 2015) par contribuable et par période de 12 mois, majorés de 5 000 € par nouveau salarié embauché à compter du 1er janvier 2006 domicilié dans une zone urbaine sensible (ZUS), un QPV ou une ZFU-TE (employé à temps plein pendant une durée d’au moins six mois), hors revenus financiers ou exceptionnels. |
 | › | Coût estimé pour l’État |
-| › | Exonération d’impôt sur les bénéfices : • 44 octies : 28 M€ en 2018, 25 M€ en 2019 et 15 M€ 2020. • 44 octies A : 175 M€ en 2018, 176 M€ en 2019 et 183 M€ en 2020. |
+| › | Exonération d’impôt sur les bénéfices :<br>- 44 octies : 28 M€ en 2018, 25 M€ en 2019 et 15 M€ 2020.<br>- 44 octies A : 175 M€ en 2018, 176 M€ en 2019 et 183 M€ en 2020. |
 <!-- /tableau -->
 
 Source : DGFIP
@@ -5542,13 +5542,13 @@ RÉGIME DES DIFFÉRENTES AIDES AINSI QUE LES MONTANTS ESTIMÉS DES EXONÉRATIONS
 |  |  |
 | --- | --- |
 | Exonération de CFE et de CVAE article 1466 A I septies du CGI article 1586 nonies III et V du CGI | Bénéficiaires, avantages, obligations |
-| › | Sont concernées les très petites entreprises qui : • exercent une activité commerciale ; • emploient moins de 50 salariés au 1er janvier 2017 ou à la date de création ; • ont réalisé un chiffre d'affaires annuel hors taxes inférieur à 10 M€ au cours de la période de référence ou ont un total de bilan inférieur à 10 M€. Sont concernés : • les établissements qui font l'objet d'une création ou d'une extension entre le 1er janvier 2017 et le 31 décembre 2020 dans les QPV ; • les établissements existant au 1er janvier 2017 situés dans le QPV. Dans la limite, pour la CFE, d’un plafond annuel de base nette exonérée de 78 561 € pour 2019. Dans la limite, pour la CVAE, d’un plafond de valeur ajoutée de 382 469 € pour 2018. |
+| › | Sont concernées les très petites entreprises qui :<br>- exercent une activité commerciale ;<br>- emploient moins de 50 salariés au 1er janvier 2017 ou à la date de création ;<br>- ont réalisé un chiffre d'affaires annuel hors taxes inférieur à 10 M€ au cours de la période de référence ou ont un total de bilan inférieur à 10 M€. Sont concernés :<br>- les établissements qui font l'objet d'une création ou d'une extension entre le 1er janvier 2017 et le 31 décembre 2020 dans les QPV ;<br>- les établissements existant au 1er janvier 2017 situés dans le QPV. Dans la limite, pour la CFE, d’un plafond annuel de base nette exonérée de 78 561 € pour 2019. Dans la limite, pour la CVAE, d’un plafond de valeur ajoutée de 382 469 € pour 2018. |
 | › | Coût estimé pour l’État |
-| ›› | CVAE : • 3 M€ en 2018, 3 M€ en 2019 et 3 M€ en 2020 CFE : • 4 M€ en 2018, 4 M€ en 2019 et 4 M€ en 2020 |
+| ›› | CVAE :<br>- 3 M€ en 2018, 3 M€ en 2019 et 3 M€ en 2020 CFE :<br>- 4 M€ en 2018, 4 M€ en 2019 et 4 M€ en 2020 |
 | › Exonération de TFPB article 1383 C ter du CGI | Bénéficiaires, avantages, obligations |
-| ›› | Sont concernés les immeubles situés en QPV : • existant au 1er janvier 2017 et rattachés à cette même date à un établissement remplissant les conditions pour bénéficier de l’exonération de CFE pour les activités commerciales en QPV ; • rattachés, entre le 1er janvier 2017 et le 31 décembre 2020, à un établissement remplissant les conditions pour bénéficier de l’exonération de CFE pour les activités commerciales en QPV. |
+| ›› | Sont concernés les immeubles situés en QPV :<br>- existant au 1er janvier 2017 et rattachés à cette même date à un établissement remplissant les conditions pour bénéficier de l’exonération de CFE pour les activités commerciales en QPV ;<br>- rattachés, entre le 1er janvier 2017 et le 31 décembre 2020, à un établissement remplissant les conditions pour bénéficier de l’exonération de CFE pour les activités commerciales en QPV. |
 | › | Coût estimé pour l’État |
-| › | • 3 M€ en 2018, 4 M€ en 2019 et 4 M€ en 2020 |
+| › | 3 M€ en 2018, 4 M€ en 2019 et 4 M€ en 2020 |
 <!-- /tableau -->
 
 <!-- p. 178 -->

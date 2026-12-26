@@ -441,10 +441,10 @@ Des erreurs ont été relevées après la publication initiale du rapport et ont
 | VERSION | DATE | MODIFICATION |
 | --- | --- | --- |
 | 1.0 | 13/10/2026 | Publication initiale |
-| 1.1 | 17/11/2026 | • Page 14 : La part des actifs non détenus à des fins de négociation est |
+| 1.1 | 17/11/2026 | Page 14 : La part des actifs non détenus à des fins de négociation est |
 |  |  | corrigée de 32 % à 35 % (391 Md€). |
-| › |  | • Pages 48 et 51 : La mention « VaR cumulée à horizon 10 jours » est corrigée en « VaR à horizon 1 jour ». |
-|  |  | • Page 102 : La part des primes cédées en réassurance est corrigée de |
+| › |  | Pages 48 et 51 : La mention « VaR cumulée à horizon 10 jours » est corrigée en « VaR à horizon 1 jour ». |
+|  |  | Page 102 : La part des primes cédées en réassurance est corrigée de |
 | › |  | 31 % à 19 % des primes brutes totales en 2025 et de 26 % à 15 % en |
 |  |  | 2021. La position nette de réassurance est corrigée de -6 % à -4 %, la part des primes brutes en non-vie réassurées par des organismes établis à l’étranger représentant ainsi environ 4 % et non 6 %. |
 <!-- /tableau -->
@@ -3359,9 +3359,9 @@ Tous les éléments ci-dessus sont détaillés, complétés par les références
 
 Liens internet :
 
-###### • Notice 2025
+###### Notice 2025
 
-###### • Pillar 2 requirement
+###### Pillar 2 requirement
 
 ###### Les catégories de fonds propres
 

@@ -331,7 +331,7 @@ Action n°03 (7,54%)
 
 ### Présentation du programme
 
-###### • Finalités générales du programme
+###### Finalités générales du programme
 
 Le programme, mis en œuvre par le Ministère de l'Economie, des Finances et de l'Industrie, participe à la politique transversale de l'aide publique au développement (APD). L'objectif principal de l'APD française est de réduire la pauvreté et de participer à l'atteinte des objectifs du millénaire pour le développement à l'horizon 2015 :
 
@@ -359,7 +359,7 @@ Ce programme s'inscrit dans le contexte des différents engagements de la France
 
 Il comprend des aides directes à caractère macro-économique et des contributions aux agences de développement.
 
-###### • Acteurs et pilotage
+###### Acteurs et pilotage
 
 Le responsable du programme est le directeur général du Trésor et de la politique économique, qui est gouverneur ou gouverneur suppléant des banques multilatérales de développement et qui assure la co-tutelle de l'Agence française de développement (AFD). Dans le cadre des accords de coopération monétaire, il est administrateur des banques centrales de la zone franc.
 
@@ -369,19 +369,19 @@ Le programme est mis en œuvre par le service des affaires financières internat
 
 L'Agence française de Développement, établissement pivot de l'APD française, participe à la mise en œuvre de l'action d'aide économique et financière bilatérale aux pays en développement.
 
-###### • Modalités de gestion
+###### Modalités de gestion
 
 Ce programme comporte un budget opérationnel de programme (BOP) unique.
 
-###### • Opérateurs du programme
+###### Opérateurs du programme
 
 Le seul opérateur du programme est le Groupement d'intérêt public Assistance au Développement des Echanges en Technologies Economiques et Financières (ADETEF), qui est en charge de la coopération technique économique et financière du MINEFI.
 
-###### • Document de politique transversale
+###### Document de politique transversale
 
 La mission « aide publique au développement » du budget général représente environ un tiers de l'effort total français d'aide au développement. Le programme « aide économique et financière » représente environ un quart du total de cette mission. Le document de politique transversale « politique française en faveur du développement » précise le cadre stratégique de l’aide publique au développement et recense les programmes qui y contribuent.
 
-###### • Présentation des actions
+###### Présentation des actions
 
 Le programme est organisé autour de trois actions complémentaires :
 
@@ -2246,13 +2246,13 @@ Indicateur n° 6 : Qualité des programmes de recherche associant des chercheurs
 
 ###### Source des données : Organisations chargées de la gestion des programmes (EGIDE, etc.)
 
-###### • Mode de calcul :
+- Mode de calcul :
 
 Numérateur : Nombre de projets bénéficiant de la meilleure note possible.
 
 Dénominateur : Nombre de projets éligibles à notation - Données recueillies par enquête auprès des opérateurs de programme (EGIDE pour les PAI, etc.).
 
-###### • Champ couvert :
+- Champ couvert :
 
 -Chine, Inde, Mexique, Algérie, Tunisie, Liban, Maroc : pays dans lesquels existent des programmes bilatéraux (PAI : programme d'actions intégrées ou PRA : programme de recherche avancée) ;
 
@@ -2654,13 +2654,13 @@ Le montant des crédits de titre 3 affecté à cette action pour 2006 est de 5,4
 
 Les dépenses de fonctionnement de l’action support ( 4,978 M€) recouvrent les domaines ci-dessous, mais ne peuvent donner lieu à ce stade à une justification pour 2006 pour chacun des domaines indiqués, car les programmations des postes et de la centrale ne sont pas encore achevées :
 
-● Communication : La DGCID organise la production des documentations afférentes à ses activités et des actions de communication telles que des séminaires et la diffusion de publications. Ces crédits de fonctionnement s’élèvent à 1,28 M€ en LFI 2005.
+- Communication : La DGCID organise la production des documentations afférentes à ses activités et des actions de communication telles que des séminaires et la diffusion de publications. Ces crédits de fonctionnement s’élèvent à 1,28 M€ en LFI 2005.
 
-● Évaluation : Des opérations d’évaluation des politiques menées par la DGCID sont conduites chaque année. En 2005, 18 évaluations transversales ou « pays » ont été programmées pour les programmes 185 et 209. 15 opérations d’évaluation ont été sélectionnées en 2006 en coordination avec la DGTPE et l’AFD. Certaines d’entre elles sont conduites avec nos partenaires européens ou nos partenaires de développement. Ces crédits de fonctionnement s’élèvent à 0,24 M€ en LFI 2005.
+- Évaluation : Des opérations d’évaluation des politiques menées par la DGCID sont conduites chaque année. En 2005, 18 évaluations transversales ou « pays » ont été programmées pour les programmes 185 et 209. 15 opérations d’évaluation ont été sélectionnées en 2006 en coordination avec la DGTPE et l’AFD. Certaines d’entre elles sont conduites avec nos partenaires européens ou nos partenaires de développement. Ces crédits de fonctionnement s’élèvent à 0,24 M€ en LFI 2005.
 
-● Contentieux, mutuelles et pertes d’emploi : Ces frais, qui concernent les personnels d’assistance technique, s’élèvent en 2005 à 0,5 M€. Ces dépenses ont été reconduites à titre prévisionnel en 2006.
+- Contentieux, mutuelles et pertes d’emploi : Ces frais, qui concernent les personnels d’assistance technique, s’élèvent en 2005 à 0,5 M€. Ces dépenses ont été reconduites à titre prévisionnel en 2006.
 
-● Frais de missions et de réceptions des services de la DGCID et frais de réception des services de coopération et d’action culturelle (SCAC). Ces crédits de fonctionnement s’élèvent à 2,22 M€ en LFI 2005.
+- Frais de missions et de réceptions des services de la DGCID et frais de réception des services de coopération et d’action culturelle (SCAC). Ces crédits de fonctionnement s’élèvent à 2,22 M€ en LFI 2005.
 
 ###### Subventions pour charges de service public
 

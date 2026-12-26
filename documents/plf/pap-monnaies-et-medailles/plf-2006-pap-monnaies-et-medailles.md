@@ -839,21 +839,21 @@ Afin de refléter l’ensemble des activités qu’il abrite, ce programme est s
 
 ##### Action n° 01 : Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Cette action tend à assurer la frappe de monnaies métalliques en euros pour la métropole et les départements d’outre-mer au profit de l’Etat français.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 Pourvus des effigies officielles et des attributs gravés sur les pièces, certifiés par les deux marques d’autorité publique que sont les « différents » apposés sur les faces nationales, ces signes monétaires sont dotés du cours légal et protégés par les textes législatifs réprimant la fausse monnaie dont les divers types saisis sur le territoire français sont analysés et classés par le Centre national d’analyse des pièces établi à l’établissement monétaire.
 
 A l’issue du processus industriel de fabrication des pièces, des simples rondelles de métal deviennent des signes monétaires conformes, quant à la gravure et à la composition, aux types des monnaies définis dans les règlements du Conseil et les textes réglementaires nationaux.
 
-###### • Description des bénéficiaires de l’action
+###### Description des bénéficiaires de l’action
 
 Le bénéficiaire de cette action est l’Etat français, via la direction générale du Trésor et de la politique économique (DGTPE).
 
-###### • Modalités d’action
+###### Modalités d’action
 
 Sur la base d’un programme de frappe établi chaque année en fonction de l’évolution de la circulation monétaire métallique, déterminée par la direction générale du Trésor et de la politique économique en concertation avec la Banque de France et l’Institut d’émission des départements d’outre-mer, la direction des Monnaies et médailles assure la production des monnaies courantes françaises.
 
@@ -867,11 +867,11 @@ Le volume du programme de frappe et le prix de cession, sont annexés au projet 
 
 ##### Action n° 02 : Frappe des monnaies métalliques pour les autres collectivités d’outre-mer
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Cette action tend à assurer la frappe de monnaies métalliques pour les collectivités d’outre-mer au profit de l’Etat français.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 Le traité instituant la Communauté européenne stipule que la France conservera le privilège d’émettre des monnaies dans ses collectivités d’outre-mer selon les modalités établies par sa législation nationale.
 
@@ -881,35 +881,35 @@ Calédonie, en Polynésie française et dans le territoire des îles Wallis-et-F
 
 A l’instar des pièces en euro métropolitaines, les francs C.F.P. sont frappés par la direction des Monnaies et médailles.
 
-###### • Description des bénéficiaires de l’action
+###### Description des bénéficiaires de l’action
 
 Le bénéficiaire de cette action est l’Etat français, via la direction générale du Trésor et de la politique économique (DGTPE).
 
 ##### Action n° 03 : Fabrication de flans utilisés pour la frappe de certaines monnaies
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Cette action vise à assurer la fabrication par la direction des Monnaies et médailles de flans utilisés pour la frappe de certaines monnaies.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 Pour être compétitive par rapport au marché, l’activité de fabrication de flans (disques de métal destinés à être frappés pour faire une monnaie ou une médaille) nécessite la mobilisation d’équipes en continu 7 jours sur 7.
 
-###### • Description des bénéficiaires de l’action
+###### Description des bénéficiaires de l’action
 
 Les bénéficiaires de cette action sont les Etats demandeurs auprès de la direction des Monnaies et médailles de la fabrication de flans.
 
-###### • Modalités d’action
+###### Modalités d’action
 
 Au titre de l’année 2006, il n’est pas prévu à ce stade de mobiliser les ressources nécessaires à la réalisation de cette action. Néanmoins, la direction des Monnaies et médailles n’exclut pas la possibilité de mettre en œuvre cette action en gestion, si l’évolution des conditions économiques ou de production devaient permettre de la réaliser dans des conditions acceptables.
 
 ##### Action n° 04 : Prestations de services liées à l’activité monétaire
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Dans le cadre de ses relations avec la direction générale du Trésor et de la politique économique, la direction des Monnaies et médailles est appelée à effectuer pour le compte de celle-ci des prestations de service de type industriel, telles que la destruction ou le reconditionnement des pièces.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 Cette action est organisée principalement à la demande de la direction générale du Trésor et de la politique économique (DGTPE).
 
@@ -917,17 +917,17 @@ Cette action est organisée principalement à la demande de la direction génér
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 <!-- pied-page: 34 -->
 
-###### • Description des bénéficiaires de l’action
+###### Description des bénéficiaires de l’action
 
 Le bénéficiaire unique de cette action est l’Etat français, via la direction générale du Trésor et de la politique économique (DGTPE).
 
 ##### Action n° 05 : Lutte contre la contrefaçon
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Dans la lutte contre la contrefaçon, la direction des Monnaies et médailles exerce deux missions distinctes, l’une au titre d’une obligation communautaire de lutte contre les contrefaçons détectées en France et l’autre au titre du dispositif international de lutte contre les contrefaçons.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 La première de ces missions appartient en propre à la direction des Monnaies et médailles au titre d’une obligation communautaire et est remplie par le Centre National d’Analyse des Pièces (C.N.A.P.) installé à l’établissement monétaire de Pessac depuis 2001.
 
@@ -941,7 +941,7 @@ Par ailleurs, la seconde mission liée à la mise en œuvre de cette action est 
 
 - de gérer et de classifier les classes communes de contrefaçons et les pièces suspectes issues des pays - tiers (avec la collaboration d’Europol et d’Interpol) ;
 
-###### • Modalités d’action
+###### Modalités d’action
 
 Les modalités d’organisation de cette activité sont définies par les deux directions (DGTPE et DMM) qui déterminent conjointement pour chaque opération le calendrier d’exécution et les modalités financières de l’intervention.
 
@@ -949,11 +949,11 @@ Les modalités d’organisation de cette activité sont définies par les deux d
 
 - d’assister, de coordonner et d’améliorer le système communautaire de lutte contre la contrefaçon des pièces en euro.
 
-###### • Description des bénéficiaires de l’action
+###### Description des bénéficiaires de l’action
 
 Les bénéficiaires de cette action sont l’État français ainsi que, indirectement, ses partenaires européens et leurs citoyens.
 
-###### • Modalités d’action
+###### Modalités d’action
 
 Pour mener à bien leurs missions, ces deux entités disposent d’installations et de moyens modernes. Le laboratoire d’analyses et d’essais de la direction des Monnaies et médailles et le professionnalisme des techniciens de la fabrication des monnaies métalliques permettent à ces deux centres d’assurer pleinement leurs missions respectives d’experts national et européen en matière d’analyse de contrefaçon des pièces.
 
@@ -961,11 +961,11 @@ Enfin, il est à noter que des séminaires rassemblant les experts européens sp
 
 ##### Action n° 07 : Conservation des collections du musée et présentations au public
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 La conservation des collections du Musée est l’une des activités patrimoniales de la direction des Monnaies et médailles. L’approche historique et technique de la monnaie métallique française y est privilégiée. La mise à la disposition du public de son exposition didactique permanente et l’accès à ses collections patrimoniales des chercheurs et des étudiants répondent à ses obligations de communications.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 La mise en œuvre de cette action concerne à la fois les collections du Musée de la Monnaie, les archives monétaires de la Monnaie et la bibliothèque.
 
@@ -981,11 +981,11 @@ Les collections conservées au sein du musée de la Monnaie sont constituées, p
 
 Les fonds conservés dans ce cadre ont été constitués par des achats, dons, échanges et dépôts des services de la Monnaie. Ils représentent 24 300 volumes imprimés, 98 400 publications, 1 454 volumes manuscrits, 18 227 dossiers en liasses.
 
-###### • Description des bénéficiaires de l’action
+###### Description des bénéficiaires de l’action
 
 Les bénéficiaires de cette action sont à la fois l’Etat français au nom duquel est assurée la conservation de ce patrimoine public et les citoyens français qui peuvent accéder à ces collections.
 
-###### • Modalités d’action
+###### Modalités d’action
 
 Le complètement de la collection du Musée est réalisé en participant aux ventes aux enchères de pièces historiques lors de ventes publiques.
 
@@ -993,11 +993,11 @@ Cette action s’effectue en collaboration avec la Réunion des Musées Nationau
 
 ##### Action n° 08 : Gestion du patrimoine et entretien de l’Hôtel de la monnaie
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 La direction des Monnaies et médailles et ses différentes composantes disposent d’un patrimoine immobilier historique dont la conservation nécessite un entretien constant.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 L’hôtel de la Monnaie est un monument majeur du paysage parisien dont la construction fut confiée par Louis XV à l’architecte Jacques Denis Antoine et achevée en 1775.
 
@@ -1005,11 +1005,11 @@ Situé en bord de Seine, face au Louvre, le prestigieux Hôtel de la Monnaie abr
 
 Le service affectataire de ce patrimoine immobilier est le Ministère de l’Économie, des Finances et de l’Industrie. Il appartient à la direction des Monnaies et médailles d’en assurer la gestion et l’entretien.
 
-###### • Description des bénéficiaires de l’action
+###### Description des bénéficiaires de l’action
 
 Cette action, qui poursuit un double objectif patrimonial et historique, est réalisée au profit de l’État.
 
-###### • Modalités d’action
+###### Modalités d’action
 
 Cette action est réalisée via les différentes opérations d’entretien et de rénovation de l’Hôtel des Monnaies.
 
@@ -2338,23 +2338,23 @@ Afin de refléter l’ensemble de ses activités, ce programme est structuré au
 
 ##### Action n° 01 : Frappe de monnaies métalliques pour le compte d’États étrangers
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Créée pour frapper les monnaies courantes françaises, la Monnaie de Paris fabrique des monnaies courantes étrangères pour le compte de banques centrales ou de gouvernements étrangers.
 
 Cette action tend à assurer la frappe de monnaies métalliques pour le compte d’Etats étrangers.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 La Monnaie de Paris doit remporter des appels d’offres internationaux dans un secteur d’activité où la concurrence est particulièrement vive.
 
 La certification ISO 9001 version 2000, l’exploitation du réseau constitué par les missions économiques et de manière générale, les services de l’Etat à l’étrangeri constituent ses principaux atouts.
 
-###### • Description des bénéficiaires de l’action
+###### Description des bénéficiaires de l’action
 
 Les bénéficiaires de cette action sont les Etats étrangers qui s’adressent à la direction des Monnaies et médailles afin de faire frapper leur monnaie métallique.
 
-###### • Modalités d’action
+###### Modalités d’action
 
 Depuis la fin de la période de production intensive correspondant à la fabrication de l’euro, les capacités de l’usine de Pessac ont été adaptées pour répondre à une demande de production annuelle d’1,2 milliard de pièces.
 
@@ -2364,11 +2364,11 @@ Depuis la fin de la période de production intensive correspondant à la fabrica
 
 ##### Action n° 02 : Frappe de monnaies de collection, françaises et étrangères
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Cette action tend à assurer la frappe de monnaies de collection à des fins de commercialisation.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 Pour satisfaire les numismates du monde entier, la Monnaie de Paris n’a cessé de faire évoluer les caractéristiques de ses produits pour répondre à leurs exigences :
 
@@ -2382,11 +2382,11 @@ Sept thématiques sont retenues : histoire, sport, Europe, numismatique, géogra
 
 ##### Action n° 03 : Frappe de jetons
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Cette action vise à assurer la frappe par la direction des Monnaies et médailles de jetons correspondants à une activité para-monétaire ou à un produit esthétique ou commémoratif.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 La Monnaie de Paris réalise dans un circuit de fabrication des frappes monétiformes :
 
@@ -2394,19 +2394,19 @@ La Monnaie de Paris réalise dans un circuit de fabrication des frappes monétif
 
 - des jetons touristiques ou médailles souvenirs destinés aux visiteurs de musées, de châteaux, de sites naturels mais également à des villes ou à des entreprises.
 
-###### • Description des bénéficiaires de l’action
+###### Description des bénéficiaires de l’action
 
 Cette action est mise en œuvre au profit des casinos, musées, châteaux, sites naturels, villes ou entreprises s’adressant à la direction des Monnaies et médailles pour faire frapper des jetons.
 
-###### • Modalités d’action
+###### Modalités d’action
 
 Le 16 avril 1996, était mis en place le premier distributeur de jetons touristiques ou également appelés "médailles souvenir". Le premier site à avoir accueilli ce distributeur était le département du Puy-de-Dôme. Plus de 302 sites touristiques ont été équipés depuis et ce sont des millions de médailles souvenir qui ont été frappées selon plus de 300 dessins différents. Le jeton touristique est aujourd'hui le deuxième produit touristique vendu en France après la précise sur la qualité et les quantités qui conditionnent le succès de ces émissions.
 
-###### • Description des bénéficiaires de l’action
+###### Description des bénéficiaires de l’action
 
 Les monnaies de collection sont traditionnellement réservées à un public de collectionneurs.
 
-###### • Modalités d’action
+###### Modalités d’action
 
 Afin d’obtenir une meilleure lisibilité de ses émissions, la Monnaie de Paris planifie désormais son programme de frappe de monnaies de collection sur plusieurs exercices et améliore leur conditionnement dans un souci de rentabilité et de communication autour de ses produits.
 
@@ -2424,7 +2424,7 @@ La variété des graphismes, la face commune, un prix modique et "l'obligation" 
 
 ##### Action n° 04 : Fabrication de médailles, décorations, bronzes d’art, bijoux et autres objets
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Cette action vise à assurer la frappe par la direction des Monnaies et médailles de médailles, décorations, bronzes d’art, bijoux et autres objets à des fins de commercialisation.
 
@@ -2442,7 +2442,7 @@ Les principales actions de la Monnaie de Paris visent, tout en maintenant son r�
 
 - renforcer la prospection au moyen d’un centre d’appels.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 Parmi les produits commerciaux de la Monnaie de Paris, les médailles et les décorations tiennent une place particulière tant par leurs références historiques et artistiques que par les processus de fabrication auxquels elles font appel.
 
@@ -2460,11 +2460,11 @@ Dans ce cadre sont fabriquées :
 
 - les médailles régionale, départementale et communale ;
 
-###### • Description des bénéficiaires de l’action
+###### Description des bénéficiaires de l’action
 
 Cette action est mise en œuvre au profit d’un public d’amateurs et de collectionneurs.
 
-###### • Modalités d’action
+###### Modalités d’action
 
 Pour assurer la commercialisation de ses produits dans ce secteur concurrentiel, la Monnaie de Paris s’appuie sur son réseau multi canal :
 
@@ -2480,21 +2480,21 @@ Pour assurer la commercialisation de ses produits dans ce secteur concurrentiel,
 
 ##### Action n° 05 : Fabrication d’instruments de marque et de garantie
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Cette action tend à assurer la fabrication par la direction des Monnaies et médailles d’instruments de marque et de garantie pour les commercialiser.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 La Monnaie de Paris travaille en concertation avec la direction de l’action régionale, de la qualité et de la sécurité industrielle (DARQSI) en charge de l’élaboration et de la mise en œuvre de la réglementation en matière de métrologie légale, ainsi que les Directions Régionales de l’Industrie, de la Recherche et de l’Environnement (DRIRE) pour le marquage sur les instruments de mesure et les appareils à pression réglementés.
 
 Parallèlement à ces débouchés nationaux, la Monnaie de Paris s’efforce de poursuivre l’internalisation de cette activité en proposant ses compétences aux administrations étrangères utilisatrices d’instruments de marque et de garantie.
 
-###### • Description des bénéficiaires de l’action
+###### Description des bénéficiaires de l’action
 
 Les bénéficiaires de cette action sont les États et leurs administrations recourant aux services de la direction des Monnaies et médailles pour la fabrication de ce type de produits.
 
-###### • Modalités d’action
+###### Modalités d’action
 
 Les modifications réglementaires intervenues depuis 2001 (relèvement du seuil de poinçonnage des bijoux en métaux précieux et délégation aux opérateurs) et la transposition des directives européennes dans le cadre des appareils à pression pèsent sur une activité répondant dorénavant à des critères concurrentiels.
 

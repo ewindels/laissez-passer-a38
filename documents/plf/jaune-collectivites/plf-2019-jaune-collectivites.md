@@ -151,7 +151,11 @@ Source : INSEE, Comptes nationaux - base 2014
 
 ###### Les administrations publiques
 
-Le secteur des administrations publiques (APU) comprend trois sous-secteurs : les administrations publiques centrales (APUC), les administrations publiques locales (APUL) et les administrations de sécurité sociale (ASSO). • Les APUC regroupent l'État et ses ministères ainsi que les organismes divers d'administration centrale (ODAC), catégorie qui regroupe essentiellement des établissements publics à caractère administratif exerçant une compétence fonctionnelle spécifique au niveau national (Météo France, ANRU, Pôle emploi, universités, CNRS etc.). • Les APUL incluent l’ensemble des collectivités territoriales (régions, départements, communes et groupements de communes) et les organismes divers d'administration locale (ODAL) qui regroupent les établissements publics locaux (centres communaux d'action sociale, caisses des écoles, services départementaux d'incendie et de secours), les associations récréatives et culturelles financées majoritairement par les collectivités territoriales et les chambres consulaires (commerce et industrie, agriculture et métiers). • Les ASSO regroupent les organismes dépendant des administrations de sécurité sociale (ODASS, principalement les hôpitaux), l’ensemble des régimes de Sécurité sociale (régimes généraux et régimes spéciaux) ainsi que les régimes de retraite complémentaire (AGIRC, ARRCO, IRCANTEC) et l’assurance chômage (Unedic).
+Le secteur des administrations publiques (APU) comprend trois sous-secteurs : les administrations publiques centrales (APUC), les administrations publiques locales (APUL) et les administrations de sécurité sociale (ASSO).
+
+- Les APUC regroupent l'État et ses ministères ainsi que les organismes divers d'administration centrale (ODAC), catégorie qui regroupe essentiellement des établissements publics à caractère administratif exerçant une compétence fonctionnelle spécifique au niveau national (Météo France, ANRU, Pôle emploi, universités, CNRS etc.).
+- Les APUL incluent l’ensemble des collectivités territoriales (régions, départements, communes et groupements de communes) et les organismes divers d'administration locale (ODAL) qui regroupent les établissements publics locaux (centres communaux d'action sociale, caisses des écoles, services départementaux d'incendie et de secours), les associations récréatives et culturelles financées majoritairement par les collectivités territoriales et les chambres consulaires (commerce et industrie, agriculture et métiers).
+- Les ASSO regroupent les organismes dépendant des administrations de sécurité sociale (ODASS, principalement les hôpitaux), l’ensemble des régimes de Sécurité sociale (régimes généraux et régimes spéciaux) ainsi que les régimes de retraite complémentaire (AGIRC, ARRCO, IRCANTEC) et l’assurance chômage (Unedic).
 
 Compte tenu de la répartition des compétences entre les différentes catégories de collectivités et de l’architecture territoriale, ce sont les collectivités du bloc communal (communes et EPCI) qui assurent plus de la moitié de la dépense locale (56 %).
 
@@ -282,7 +286,10 @@ Le rapport Laurent relatif au temps de travail dans la fonction publique, remis 
 
 ###### La mission a formulé 34 recommandations regroupées en quatre axes thématiques :
 
-• l’inscription dans les textes d’une obligation annuelle de travail (OAT) de 1607 heures lorsqu’aucune sujétion ne justifie un régime inférieur ; • la modernisation des organisations de travail pour mieux s’adapter aux besoins des usagers (annualisation, moins de cycles, forfait etc.) ; • une plus grande équité entre fonctions publiques et entre agents placés dans des situations comparables (astreintes, ASA, compensation des sujétions) ; • un meilleur suivi du temps de travail et une plus grande transparence (labellisation, bilans sociaux, etc.).
+- l’inscription dans les textes d’une obligation annuelle de travail (OAT) de 1607 heures lorsqu’aucune sujétion ne justifie un régime inférieur ;
+- la modernisation des organisations de travail pour mieux s’adapter aux besoins des usagers (annualisation, moins de cycles, forfait etc.) ;
+- une plus grande équité entre fonctions publiques et entre agents placés dans des situations comparables (astreintes, ASA, compensation des sujétions) ;
+- un meilleur suivi du temps de travail et une plus grande transparence (labellisation, bilans sociaux, etc.).
 
 ### 2. L’évolution des recettes des APUL depuis 1983
 
@@ -503,7 +510,8 @@ Selon l’Insee, les dépenses des APUL s’établissent à 255,4 Md€ en 2017 
 
 Les APUL dégagent donc un solde positif mais en nette baisse : +0,8 Md€ en 2017 (+2 Md€ hors SGP) contre +3 Md€ (+3,4 Md€ hors SGP) en 2016. La hausse des recettes liée au dynamisme des impôts locaux et à la moindre baisse des concours financiers de l’État en 2017 (-5,6% contre -8,0% en 2016) n’a donc pas été proportionnelle à la hausse des dépenses marquée par :
 
-• la forte croissance des dépenses d’investissement (+6,1 Md€ en 2017) après trois années de baisse, en lien avec le cycle électoral ; • la hausse de 1,6% des dépenses de fonctionnement, due en grande partie à l’augmentation des frais de personnel suite à la revalorisation du point d’indice de la fonction publique (rémunérations brutes : +2,7%) et à la poursuite de la mise en œuvre du dispositif Parcours professionnels, carrières et rémunérations (PPCR). La déclinaison de cette analyse par catégorie de collectivité donne les tendances suivantes :
+- la forte croissance des dépenses d’investissement (+6,1 Md€ en 2017) après trois années de baisse, en lien avec le cycle électoral ;
+- la hausse de 1,6% des dépenses de fonctionnement, due en grande partie à l’augmentation des frais de personnel suite à la revalorisation du point d’indice de la fonction publique (rémunérations brutes : +2,7%) et à la poursuite de la mise en œuvre du dispositif Parcours professionnels, carrières et rémunérations (PPCR). La déclinaison de cette analyse par catégorie de collectivité donne les tendances suivantes :
 
 Pour le bloc communal, les dépenses de fonctionnement progressent de +1,4% après une baisse en 2016, essentiellement due à l’augmentation des frais de personnel. Les dépenses d’investissement augmentent fortement (+8,2%), conformément au cycle électoral. Malgré la hausse des recettes de fonctionnement (+1,9%), l’année 2017 se termine sur une légère hausse de la dette du secteur communal qui atteint 90,2 Md€.
 
@@ -622,7 +630,8 @@ Source : OFGPL, Les finances des collectivités locales en 2018
 
 La mission « Finances locales », mandatée par le Premier Ministre et co-présidée par MM. Alain Richard et Dominique Bur, propose deux scénarios de compensation de la TH pour les collectivités :
 
-• le remplacement du produit de la TH par le transfert au bloc communal de la taxe foncière sur les propriétés bâties (TFPB) perçue par les départements (15,1 Md€ 2020, soit 57 % de la recette à rétablir), complétée par une attribution d’impôt national. Dans ce scénario, la part départementale de la TFPB peut être transférée intégralement aux communes, ou bien affectée aux communes et EPCI au prorata de leurs anciennes recettes de TH. • la compensation totale par une attribution d’impôt national aux communes et aux EPCI à fiscalité propre. Pour ce scénario, la mission privilégie le partage d’une fraction d’imposition nationale non territorialisée et sur laquelle les communes et les EPCI ne détiendraient pas de pouvoir de taux.
+- le remplacement du produit de la TH par le transfert au bloc communal de la taxe foncière sur les propriétés bâties (TFPB) perçue par les départements (15,1 Md€ 2020, soit 57 % de la recette à rétablir), complétée par une attribution d’impôt national. Dans ce scénario, la part départementale de la TFPB peut être transférée intégralement aux communes, ou bien affectée aux communes et EPCI au prorata de leurs anciennes recettes de TH.
+- la compensation totale par une attribution d’impôt national aux communes et aux EPCI à fiscalité propre. Pour ce scénario, la mission privilégie le partage d’une fraction d’imposition nationale non territorialisée et sur laquelle les communes et les EPCI ne détiendraient pas de pouvoir de taux.
 
 A l’occasion de la réunion de l’instance de dialogue de la CNT du 4 juillet 2018, le Premier ministre a confirmé que la réforme de la fiscalité locale serait introduite dans un projet de loi de finances rectificatives au premier semestre 2019. S’agissant de la compensation aux collectivités de la perte de recette induite par la suppression de la TH, le Premier ministre a notamment proposé que les « communes soient compensées de la suppression de la taxe d’habitation par la redescente de la taxe foncière sur les propriétés bâties aujourd’hui affectée aux départements », que les départements « soient compensés de la perte de la taxe foncière par l’affectation d’une fraction d’impôt national » et que les groupements intercommunaux « se voient affecter des ressources dynamiques, cohérentes avec leurs compétences économiques ».
 
@@ -959,7 +968,7 @@ Tableau 8: Montant des PSR au profit des collectivités territoriales en PLF 201
 
 Source : PLF pour 2019
 
-###### ▪ Mesures de périmètre dans le PLF pour 2019
+###### Mesures de périmètre dans le PLF pour 2019
 
 Dans le PLF pour 2019, le périmètre des PSR évolue légèrement en lien avec la recentralisation du RSA en Guyane et à Mayotte. Au titre de cette recentralisation, la DGF est débasée de la dotation forfaitaire perçue par le département de Mayotte (-5,8 M€), tandis que le Fonds de mobilisation départementale pour l’insertion (FMDI) se voit minorer de -8,1 M€ au titre des parts perçues sur ce fonds par la collectivité territoriale de Guyane et le Département de Mayotte.
 
@@ -1179,7 +1188,7 @@ C’est dans ce contexte que le Fonds de compensation pour la taxe sur la valeur
 
 Le FCTVA vise à compenser, de manière forfaitaire, la TVA supportée par les collectivités territoriales et certains établissements publics locaux sur leurs dépenses d’investissement. Il ne constitue pas un remboursement de la TVA, ce qui serait contraire à la directive 2006/112/CE du 28 novembre 2006 relative au système commun de TVA au sein de l’UE, mais un mécanisme de compensation partielle destiné à soutenir l’investissement local. Le FCTVA concourt activement à l’investissement des collectivités : en 2017, il s’est élevé à 5 Md€, à mettre en regard des 33,5 Md€ des dépenses d’équipement, hors subventions, des collectivités territoriales10. Ce PSR, basé sur les investissements des collectivités et fonctionnant comme un véritable « guichet ouvert », représente pour l’État une dépense non plafonnée qui a connu une forte hausse depuis le début des années 2000, même si la période la plus récente a été marquée par une baisse liée au repli de l’investissement local. Les attributions au titre du FCTVA sont calculées sur la base d’un taux forfaitaire appliqué aux dépenses d’investissement éligibles réalisées par les collectivités territoriales et certains établissements publics locaux. Les dépenses éligibles sont les dépenses réelles d'investissement et, depuis le 1er janvier 2016, les dépenses d’entretien sur les bâtiments publics et la voirie publique – sous réserve, notamment, que la TVA n’ait pas été récupérée par la voie fiscale, c'est-à-dire acquittée par un tiers. Le taux forfaitaire s’applique quel que soit le taux de TVA ayant grevé les opérations d’investissement, alors même que les collectivités territoriales bénéficient des taux réduits fixés par la loi ainsi que des taux particuliers applicables sur certains territoires (par exemple, taux normal de TVA de 8,5 % dans les DOM).
 
-▪ La détermination du taux de FCTVA
+- La détermination du taux de FCTVA
 
 Jusqu’au 31 décembre 2013, le taux était fixé à 15,482 %. Afin de tenir compte de la progression du taux normal de TVA de 19,6 % à 20 % au 1er janvier 2014, le Gouvernement a revu à la hausse le taux du FCTVA à 15,761 % pour les investissements réalisés à partir du 1er janvier 2014. Par ailleurs, le taux forfaitaire du FCTVA intègre une réfaction liée pour tenir compte de la part de TVA reversée par la France au titre de sa contribution au budget de l’Union européenne. Compte tenu de l’évolution de cette part, le taux forfaitaire a été remonté à 16,404 % pour les investissements réalisés à compter du 1er janvier 2015. La détermination de ces taux correspond à la prise en compte d’un investissement toutes taxes comprises (TTC) sur la base d’un taux forfaitaire retenu au taux normal de 20 %. Or, 20 % appliqué sur un montant hors taxes d’un investissement équivaut à 16,667 % de son montant TTC. Le taux de 16,667 % est ensuite diminué du montant de la part de TVA versée par la France au budget de l’Union européenne.
 
@@ -1191,7 +1200,7 @@ Jusqu’au 31 décembre 2013, le taux était fixé à 15,482 %. Afin de tenir co
 
 Ainsi, pour un investissement HT de 100 € réalisé après le 1er janvier 2015 au taux normal de TVA à 20 %, la dépense réelle d’investissement est de 120 €. Sur cette dépense réelle est appliqué le taux de FCVTA à 16,404 %, ce qui donne un droit au FCTVA de 19,6 €. L’écart de 0,4 € entre la TVA acquittée par la collectivité et le FCTVA qui lui sera versé, sert à couvrir une part du produit de la TVA reversée par la France au budget de l’Union européenne.
 
-###### ▪ Les régimes de versement du FCTVA
+###### Les régimes de versement du FCTVA
 
 Les bénéficiaires du fonds sont limitativement énumérés par l’article L. 1615-2 du CGCT. Le versement du FCTVA s’effectue selon trois régimes d’attribution : - Versement en année N+2 (bloc A) pour les collectivités ne bénéficiant pas de dérogations (régime de droit commun). - Versement en année N+1 (bloc B) pour les collectivités (autres que les communautés de communes et communautés d’agglomération) s’étant engagées en 2009 et 2010 à accroître leurs dépenses d’investissement dans le cadre du dispositif de versement accéléré du FCTVA et ayant respecté leurs engagements, ainsi que les communes membres d’EPCI appliquant le régime prévu à l’article L.5211-28-2 du CGCT (mise en commun de la dotation globale de fonctionnement). - Versement en année N (bloc C) pour les communautés de communes, les communautés d’agglomération, les communes nouvelles (issues de la fusion de  plusieurs entités communales), les métropoles issues d’une communauté d’agglomération, les communautés urbaines se substituant à une communauté d’agglomération, les établissements publics territoriaux et les collectivités bénéficiant d’une dérogation au titre des intempéries exceptionnelles.
 
@@ -1244,7 +1253,7 @@ L’automatisation de la gestion du FCTVA est confirmée mais sa mise en œuvre 
 
 ###### c) Une progression dynamique du FCTVA sur longue période
 
-▪ L’évolution de l’investissement des collectivités territoriales est le premier déterminant de la hausse du FCTVA Les fluctuations observées dans les dépenses d’investissement sont en partie liées au cycle électoral communal qui se répercute à la baisse sur l’investissement en année électorale, voire post-électorale et, à la hausse en année pré-électorale.
+- L’évolution de l’investissement des collectivités territoriales est le premier déterminant de la hausse du FCTVA Les fluctuations observées dans les dépenses d’investissement sont en partie liées au cycle électoral communal qui se répercute à la baisse sur l’investissement en année électorale, voire post-électorale et, à la hausse en année pré-électorale.
 
 La réduction des montants de FCTVA en 2015 et en 2016 s’explique donc par le ralentissement de l’investissement à partir de 2014 (année d’élections municipales) et de 2015 (scrutins départementaux et régionaux). Cet effet a pu être renforcé par les incertitudes liées à la refonte de la carte de l’intercommunalité à la suite de la loi NOTRe du 7 août 2015, et se prolonger sur l’année 2016. Le PLF pour 2019 évalue la hausse du FCTVA à +37 M€ par rapport à la LFI pour 2018, en lien avec la reprise de l’investissement local à partir de 2017 après trois années consécutives de baisse (+7 %). Cette hausse devrait se poursuivre jusqu’en 2019, avant une baisse à partir de 2020, année électorale.
 
@@ -1255,7 +1264,7 @@ Figure 32 : Évolution des investissements par catégorie de collectivités et p
 
 Source : direction du budget, sur la base de données de la DGFiP
 
-▪ Le dynamisme du FCTVA tient également à l’élargissement de son assiette. Le taux d’éligibilité au FCTVA (dépenses d’investissement des collectivités bénéficiaires éligibles à une attribution au titre du fonds) a fortement progressé pour atteindre un taux moyen de 83 % des dépenses d’équipement pour les années 2015 et 2016
+- Le dynamisme du FCTVA tient également à l’élargissement de son assiette. Le taux d’éligibilité au FCTVA (dépenses d’investissement des collectivités bénéficiaires éligibles à une attribution au titre du fonds) a fortement progressé pour atteindre un taux moyen de 83 % des dépenses d’équipement pour les années 2015 et 2016
 
 Par ailleurs, l’évolution du taux du FCTVA, dont la hausse du taux forfaitaire à compter du 1er janvier 2015, et l’accumulation des régimes de versement dérogatoires au régime de droit commun (N+2) ont également un impact sur le dynamisme du FCTVA.
 
@@ -1307,7 +1316,7 @@ Source : LFI pour 2018 et PLF pour 2019
 
 ### 2. Principales évolutions par rapport à la LFI pour 2018
 
-▪ Transformation de la dotation globale d’équipement des départements (DGE) des départements
+- Transformation de la dotation globale d’équipement des départements (DGE) des départements
 
 Le PLF pour 2019 introduit une réforme de la dotation globale d’équipement des départements (DGE). En effet, la DGE est une dotation complexe qui ne répond plus aux besoins des départements et qui s’avère particulièrement difficile à piloter budgétairement. Il est donc proposé de transformer la fraction principale de la DGE en une dotation de soutien à l’investissement des départements (pour un montant de 296 M€) qui permettra à l’État de soutenir plus efficacement les projets d’investissements prioritaires des départements dans leurs domaines de compétence. Cette dotation serait répartie en enveloppes régionales, sur la base de la population municipale des régions et de la population des communes situées en dehors des unités urbaines ou dans de petites unités urbaines. Le préfet de région serait chargé d’attribuer les crédits sous forme de subventions d’investissement aux projets structurants dans les domaines jugés prioritaires au niveau local. La transformation de la DGE des départements en une véritable dotation de soutien à l’investissement des départements (DSID) permettra de dépasser la logique de guichet régissant l’actuel dispositif, à une logique d’appel à projets.
 
@@ -1317,7 +1326,7 @@ Par ailleurs, les crédits de la DGE sont majorés de 84 M€ (en AE = CP) dans 
 
 Cette réforme de la DGE confirme la montée en charge des dotations d’investissement au sein de la mission RCT depuis 2014 (augmentation des crédits de la dotation d’équilibre des territoires ruraux et de la dotation politique de la ville, création de la dotation de soutien à l’investissement local). Les dotations d’investissement représentent ainsi 55% des crédits de la mission, contre 35% en 2015 et atteignent 2,1 Md€ dont 1,8 Md€ pour les communes (+1 Md€ par rapport à 2014)
 
-▪ Des mesures nouvelles par rapport aux plafonds fixés par la LPFP
+- Des mesures nouvelles par rapport aux plafonds fixés par la LPFP
 
 Le PLF pour 2019 prévoit plusieurs mesures nouvelles qui affectent les montants de la mission RCT, notamment :
 
@@ -1483,11 +1492,11 @@ Les compensations d’exonérations sont des allocations annuelles versées par 
 
 Dans le PLF pour 2019, l’État prévoit de dépenser 22,4 Md€ au titre des dégrèvements et compensations d’exonérations (à périmètre courant), soit environ 20% des transferts financiers de l’État en faveur des collectivités territoriales :
 
-• 19,9 Md€ au titre des dégrèvements législatifs ;
+- 19,9 Md€ au titre des dégrèvements législatifs ;
 
-• 2,2 Md€, au titre des compensations d’exonérations ;
+- 2,2 Md€, au titre des compensations d’exonérations ;
 
-• 0,6 Md€ au titre des dotations de compensation d’anciennes allocations compensatrices12.
+- 0,6 Md€ au titre des dotations de compensation d’anciennes allocations compensatrices12.
 
 [^12]: 12 Dotation pour transferts de compensations d'exonérations de fiscalité directe locale des départements et des régions (Dot²).
 
@@ -1599,20 +1608,20 @@ Les compensations d’exonérations et les dotations de compensation d’exonér
 
 Au total, la réforme de la fiscalité directe locale s’est traduite par une diminution de la prise en charge par l’État de la fiscalité directe locale (26 % des impôts locaux pris en charge par l’État en 2009 contre 17 % en 2017). En effet, cinq mouvements ont affecté le panier de ressources des collectivités dont seuls les trois premiers sont ici retracés en matière de fiscalité directe locale :
 
-▪ les transferts de fiscalité directe locale entre catégories de collectivités : part régionale de TFPB au profit des départements, part départementale de TH au profit du bloc communal (communes et leurs groupements dotés d’une fiscalité propre), et équivalent des parts non exonérées départementale et régionale de TFPNB au profit du bloc communal15 ;
+- les transferts de fiscalité directe locale entre catégories de collectivités : part régionale de TFPB au profit des départements, part départementale de TH au profit du bloc communal (communes et leurs groupements dotés d’une fiscalité propre), et équivalent des parts non exonérées départementale et régionale de TFPNB au profit du bloc communal15 ;
 
-▪ l’affectation des nouveaux impôts économiques locaux créés dès 2010 et perçus exceptionnellement en 2010 par l’État en contrepartie du versement de la compensation relais : la contribution économique territoriale (CET), d’une part, qui comprend un impôt sur rôle (CFE) représentant l’ancienne part foncière de la TP et un impôt auto-liquidé (CVAE) établi sur les fondements de la cotisation minimale de taxe professionnelle, et les IFER, d’autre part, qui comprennent neuf composantes dont l’une affectée à la Société du Grand Paris ;
+- l’affectation des nouveaux impôts économiques locaux créés dès 2010 et perçus exceptionnellement en 2010 par l’État en contrepartie du versement de la compensation relais : la contribution économique territoriale (CET), d’une part, qui comprend un impôt sur rôle (CFE) représentant l’ancienne part foncière de la TP et un impôt auto-liquidé (CVAE) établi sur les fondements de la cotisation minimale de taxe professionnelle, et les IFER, d’autre part, qui comprennent neuf composantes dont l’une affectée à la Société du Grand Paris ;
 
-▪ le surcroît de fiscalité directe locale résultant de l’abaissement des taux de frais d’assiette et de recouvrement et de frais de dégrèvements et de non-valeurs prélevés au profit de l’État sur les impôts directs locaux hors taxes annexes ;
+- le surcroît de fiscalité directe locale résultant de l’abaissement des taux de frais d’assiette et de recouvrement et de frais de dégrèvements et de non-valeurs prélevés au profit de l’État sur les impôts directs locaux hors taxes annexes ;
 
 [^14]: 14 La répartition a été réalisée au prorata des produits hors taxes annexes ou prévisions de produits, sauf en matière de ventilation des dégrèvements d’impôts économiques locaux en 2010 et 2011 pour lesquels la quote-part afférente à la taxe professionnelle et à la cotisation foncière des entreprises a été ventilée en fonction des produits de taxe professionnelle émis en 2009. Il s’agit des dégrèvements hors admissions en non-valeur et des restitutions d’excédents de CVAE. 15 Les parts départementale et régionale de TFPNB sont supprimées à compter de 2011. Toutefois, pour toutes les catégories de terrains non-exonérés des parts départementale et régionale de TFPNB, une taxe additionnelle à la TFPNB des communes est créée à compter de 2011 permettant d’assurer une neutralité de la réforme sur les contribuables.
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2019 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS 59 -->
 
-▪ les transferts de fiscalité nationale (fraction de droits d’enregistrement et de taxe de publicité foncière, taxe spéciale sur les conventions d’assurance, et taxe sur les surfaces commerciales16) ;
+- les transferts de fiscalité nationale (fraction de droits d’enregistrement et de taxe de publicité foncière, taxe spéciale sur les conventions d’assurance, et taxe sur les surfaces commerciales16) ;
 
-▪ les reversements issus des mécanismes de garantie de ressources de nature budgétaire (dotation de compensation de la réforme de la taxe professionnelle) et de nature fiscale (fonds national de garantie individuelle de ressources) créés dans le cadre de la réforme de la fiscalité locale par la loi de finances pour 2010.
+- les reversements issus des mécanismes de garantie de ressources de nature budgétaire (dotation de compensation de la réforme de la taxe professionnelle) et de nature fiscale (fonds national de garantie individuelle de ressources) créés dans le cadre de la réforme de la fiscalité locale par la loi de finances pour 2010.
 
 Par ailleurs, la part de la fiscalité locale prise en charge par l’État évolue également en fonction du type d’impôt local.
 
@@ -1864,7 +1873,10 @@ Source : direction du budget Comme le montre le graphique ci-dessous, l’évolu
 
 Figure 39 : Évolution de la répartition entre missions des subventions des ministères aux collectivités (CP consommés)
 
-Source : direction du budget Les crédits inscrits dans le PLF pour 2019 au titre de la catégorie 63 s’élèvent à : ● 3,7 Md€ en AE, soit une augmentation de 25 % par rapport au montant prévu par le PLF pour 2018 ; ● 3,4 Md€ d’euros en CP, soit une augmentation de 20 % par rapport au montant prévu par le PLF pour 2018.
+Source : direction du budget Les crédits inscrits dans le PLF pour 2019 au titre de la catégorie 63 s’élèvent à :
+
+- 3,7 Md€ en AE, soit une augmentation de 25 % par rapport au montant prévu par le PLF pour 2018 ;
+- 3,4 Md€ d’euros en CP, soit une augmentation de 20 % par rapport au montant prévu par le PLF pour 2018.
 
 Cette augmentation s’explique principalement par la mise en place du plan d’investissement dans les compétences (PIC), à hauteur de 848,7 M€ en AE et 387,7 M€ en CP.
 
@@ -1905,22 +1917,24 @@ Dans le PLF pour 2019 : 142,5 M€ en AE et 143,3 M€ en CP destinés aux colle
 | P217 | 1,2 |
 <!-- /tableau -->
 
-Les crédits de la mission sont répartis dans les programmes suivants : • Programme 113 « Paysages, eau et biodiversité »
+Les crédits de la mission sont répartis dans les programmes suivants :
+
+- Programme 113 « Paysages, eau et biodiversité »
 
 Le programme 113 a pour objectif de soutenir les politiques appréhendant de façon transversale les questions liées à la préservation et à la valorisation des paysages, des espaces naturels terrestres et marins et la biodiversité avec comme finalité un aménagement concerté et la protection des espaces, des sites et des paysages dans le cadre d’un développement équilibré et durable des territoires. Le programme 113 a versé 22,6 M€ d’AE et 23,7 M€ de CP aux collectivités territoriales en 2017. Dans le PLF 2019, les montants ouverts à ce titre s’élèvent à 29,9 M€ en AE et 29,2 M€ CP. Les crédits sont destinés, d’une part, à financer des opérations de protection et de gestion des sites et des paysages (1,43 M€ en AE et 1,27 M€ en CP) et, d’autre part, des actions de gestion des milieux et de la biodiversité (28,55 M€ en AE et 27,88 M€ en CP). Ces dernières intègrent notamment une enveloppe de 18,26 M€ en AE et 17,58 M€ en CP afin de soutenir le fonctionnement et l’investissement des 51 parcs naturels régionaux et la gestion des réserves naturelles nationales. Par ailleurs, dans le cadre de l’exécution des directives européennes « habitats-faune-flore » et « oiseaux », des crédits, à hauteur de 6,49 M€ en AE et 6,61 M€ en CP, sont destinés au financement de la politique Natura 2000. Enfin, 1,62 M€ en AE et 1,53 M€ en CP sont destinés d’une part à l’acquisition des connaissances, d’autre part à la protection des espèces terrestres et marines.
 
-##### • Programme 174 « Énergie, climat et après-mines »
+##### Programme 174 « Énergie, climat et après-mines »
 
 En 2017, les transferts aux collectivités territoriales se sont élevés à 3,3 M€ en AE et en CP au titre de l’enveloppe spéciale transition énergétique. Dans le PLF pour 2019, cette dépense n’est pas reconduite.
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2019 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 73 -->
 
-##### • Programme 181 « Prévention des risques »
+##### Programme 181 « Prévention des risques »
 
 Les principaux transferts versés par le programme 181 aux collectivités locales visent à financer la part État des mesures foncières dans le cadre des plans de prévention des risques technologiques (PPRT). Ils portent également sur les travaux de prévention et de protection contre les risques naturels ainsi que les programmes d’actions de prévention des inondations (PAPI). En 2017, le total de ces transferts s’est élevé à 29,3 M€ en AE et 5,6 M€ en CP. L’écart important par rapport aux crédits ouverts en LFI 2017 (37,4 M€ en AE et 13,5 M€ en CP) s’explique par les délais administratifs et judiciaires de mise en œuvre des mesures foncières des PPRT ainsi que par les annulations qui ont impacté le programme 181 en 2017. Les dernières années ont montré une croissance des besoins (exécution 2016 : 9,5 M€ en AE et 7,7 M€ en CP ; exécution 2017 : 29,3 M€ en AE et 5,6 M€ en CP). Cette augmentation en AE et CP va se poursuivre dans les prochaines années compte tenu de l’état d’avancement des procédures et des actions engagées pour faciliter et accélérer la mise en œuvre effective des mesures prévues par les PPRT approuvés. Au final, il reste une vingtaine de PPRT en cours d’approbation qui pourront nécessiter un accompagnement financier de l’État au-delà de 2019. En LFI 2018, 39,8 M€ en AE et 17,8 M€ en CP ont été prévus, essentiellement au titre des PPRT. En PLF 2019, 33,4 M€ d’AE et 21,3 M€ de CP sont programmés, dont 29,4 M€ d'AE et  17,3 M€ de CP au titre des PPRT, 3 M€ en AE et CP pour les PAPI et 1 M€ en AE et CP pour les travaux urgents de prévention et de protection contre les risques naturels.
 
-##### • Programme 203 « Infrastructures et services de transports »
+##### Programme 203 « Infrastructures et services de transports »
 
 En 2017, ces transferts aux collectivités territoriales se sont élevés à 96,8 M€ d’AE et 53 M€ de CP.
 
@@ -1936,7 +1950,7 @@ En 2017, ces transferts aux collectivités territoriales se sont élevés à 96,
 
 - 4,6 M€ de CP au titre des volets routiers des CPER.
 
-##### • Programme 205 « Affaires maritimes »
+##### Programme 205 « Affaires maritimes »
 
 En 2017, le programme a versé aux collectivités territoriales 4,5 M€ en AE et 4,3 M€ en CP.
 
@@ -1951,7 +1965,7 @@ Ces crédits ont notamment financé :
 <!-- p. 74 -->
 <!-- entete-page: 74 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2019 -->
 
-##### • Programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables »
+- Programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables »
 
 Ce programme sert de support à la mise en œuvre des politiques publiques des ministères de la transition écologique et solidaire (MTES) et de la cohésion des territoires (MCT). À ce titre, il a à sa charge le financement des activités « soutien » nécessaires aux services pour l'exercice de leurs missions. En 2017, les transferts aux collectivités territoriales se sont élevées à 0,9 M€ en AE et 1,2 M€ en CP. Ces crédits ont couvert deux types de dépenses : -0,05 M€ d’AE et 0,3 M€ de CP ont bénéficié aux collectivités territoriales dans le cadre des projets territoriaux de développement durable. Le soutien des ministères aux démarches territoriales de développement durable a en outre évolué pour mieux répondre aux défis liés à la transition écologique et énergétique en lien avec l’impulsion donnée par l’adoption des objectifs de développement durable (ODD) ; -0,9 M€ en AE et CP ont concerné l’accompagnement des réformes des filières « application du droit des sols » (ADS) et « assistance technique de l’État pour des raisons de solidarité et d’aménagement du territoire » (ATESAT). Cette dépense, qui fait l’objet chaque année d’une mesure de fongibilité asymétrique mise en œuvre en gestion, permet de compenser l’écart de taux des cotisations de pension entre la fonction publique territoriale et la fonction publique d’État, pour les agents de l’État détachés dans les collectivités locales. Ce dispositif a été institué afin de favoriser la mobilité des agents concernés. Pour 2019, les dépenses sont estimées à 1 M€ en AE et en CP au titre de l’accompagnement des réformes des filières ADS / ATESAT.
 
@@ -1970,7 +1984,9 @@ Récapitulatif des crédits en exécution 2017 La mission « Outre-mer » vise �
 
 ###### locales en 2017 (CP en M€)
 
-P123 485,5 Les crédits de la mission « Outre-mer » versés aux collectivités sont regroupés au sein du programme 123 : • Programme 123 « Conditions de vie outre-mer »
+P123 485,5 Les crédits de la mission « Outre-mer » versés aux collectivités sont regroupés au sein du programme 123 :
+
+- Programme 123 « Conditions de vie outre-mer »
 
 Les crédits du programme 123 sont mobilisés au travers de 8 actions au profit des collectivités ultramarines :
 
@@ -2017,7 +2033,9 @@ Récapitulatif des crédits en exécution 2017 La mission « Cohésion des terri
 | P162 | 37,4 |
 <!-- /tableau -->
 
-Quatre programmes concentrent les crédits de la mission « Cohésion des territoires » versés aux collectivités. • Programme 112 « Impulsion et coordination de la politique d´aménagement du territoire »
+Quatre programmes concentrent les crédits de la mission « Cohésion des territoires » versés aux collectivités.
+
+- Programme 112 « Impulsion et coordination de la politique d´aménagement du territoire »
 
 Ce programme vise à préparer et à mettre en œuvre les décisions du Gouvernement en matière d’aménagement et de compétitivité des territoires. Il se caractérise par une forte dimension interministérielle tant dans les réflexions préparatoires que dans la nature des actions engagées. Il concourt, dans le cadre d’une vision nationale, à la réalisation de deux objectifs :
 
@@ -2032,17 +2050,17 @@ Ce programme vise à préparer et à mettre en œuvre les décisions du Gouverne
 
 Ces crédits seront par ailleurs employés pour l’accompagnement de la redynamisation des territoires touchés par des fermetures d’implantations militaires, pour la revitalisation des centres-bourgs, ainsi que pour la montée en puissance du dispositif de soutien financier au fonctionnement des maisons de services au public (MSAP).
 
-##### • Programme 135 « Urbanisme, territoires et amélioration de l’habitat »
+- Programme 135 « Urbanisme, territoires et amélioration de l’habitat »
 
 Ce programme vise essentiellement à soutenir la construction et la rénovation de logements sociaux et d’aires d’accueil des gens du voyage. Il regroupe également les crédits de l’État dans le domaine de l’urbanisme. En 2017, 3,1 M€ d’AE et 22,2 M€ de CP ont été versés aux collectivités territoriales à partir de ce programme. Il est rappelé que les aides à la construction de logements, destinées aux organismes de logement social, qu’elles soient ou non déléguées aux collectivités territoriales, sont comptabilisées comme transfert aux entreprises, puisque les bailleurs sociaux sont les bénéficiaires finaux des subventions. Dans le PLF pour 2019, il est prévu d’ouvrir 24,4 M€ d’AE et 27,3 M€ de CP sous forme de transferts aux collectivités territoriales, qui concernent entre autres, les aires d’accueil en faveur des gens du voyage, les observatoires du logement et l’urbanisme et certaines dépenses au titre des villes et territoires durables.
 
-##### • Programme 147 « Politique de la ville »
+##### Programme 147 « Politique de la ville »
 
 Le programme 147 « Politique de la ville » est chargé d’assurer l’égalité entre les territoires, de réduire les écarts de développement entre les quartiers défavorisés et leurs unités urbaines et d’améliorer les conditions de vie de leurs habitants. Les contrats de ville 2015-2020 constituent le cadre unique de mobilisation de l’ensemble des politiques et outils au bénéfice des habitants des quartiers prioritaires. Ces contrats sont, pour la première fois, pilotés à l’échelle intercommunale et s’inscrivent dans le projet de territoire. Il s’agit, dans un objectif de réduction des écarts territoriaux, de conférer un caractère structurant à l’action déployée en faveur des quartiers et d’identifier l’ensemble des ressources, à l’échelle intercommunale, susceptibles de répondre à leurs problématiques particulières. Le portage intercommunal des contrats de ville est effectif, puisque, plus de 70% des 435 contrats de ville sont pilotés à l’échelle intercommunale, en associant les communes concernées. Les contrats de ville restant pilotés à l’échelon communal couvrent 246 QPV, soit 16% du total des QPV. Ces contrats se répartissent comme suit :
 
 -33% en Outre-mer (conformément à la dérogation prévue par la loi de programmation) ; - 29% en Ile-de-France : les contrats de ville ayant été signés en 2015, il s’agit majoritairement (plus de 60%) de communes isolées (avant leur rattachement à la métropole du Grand Paris à compter du 1er janvier 2016) ; - 38% de communes rattachées à des communautés de communes n’ayant pas fait le choix de se saisir de la compétence « politique de la ville ». Les contrats pilotés à l’échelle communale associent néanmoins l’EPCI auquel ces communes appartiennent. En 2017, 107 M€ en AE et en CP ont été versés aux collectivités territoriales à ce titre. Ces montants sont évalués à 146,4 M€ en AE et CP dans le PLF 2019.
 
-##### • Le programme 162 « Interventions territoriales de l'État » - PITE
+- Le programme 162 « Interventions territoriales de l'État » - PITE
 
 Le ministère de l’intérieur a été chargé de la gestion de ce programme composé d'actions régionales ou interrégionales de nature interministérielle, couvrant des projets d'envergure nationale. Le PITE est un programme contribuant à améliorer la conduite d’une action interministérielle territorialisée en mettant à la disposition du préfet une enveloppe budgétaire unique prélevée sur des programmes multiples. Le PITE a pour objectifs le financement et la réalisation de 5 actions :
 
@@ -2067,13 +2085,17 @@ La mission « Culture » est consacrée à la protection, la conservation et la 
 | › P224 | 41 M€ |
 <!-- /tableau -->
 
-Trois programmes concentrent les crédits de la mission « Culture » versés aux collectivités territoriales. • Programme 131 « Création »
+Trois programmes concentrent les crédits de la mission « Culture » versés aux collectivités territoriales.
+
+- Programme 131 « Création »
 
 Il s’agit de subventions versées par l’État en faveur de structures du spectacle vivant gérées soit en régie par les communes, soit par un groupement de communes ou par des centres d’art des collectivités. En 2017, 47 M€ d’AE et 50 M€ de CP ont été versés aux collectivités territoriales à partir de ce programme. En PLF 2019, il est prévu d’ouvrir 48 M€ d’AE et 51 M€ de CP à ce titre.
 
-##### • Programme 175 « Patrimoines »
+##### Programme 175 « Patrimoines »
 
-Diverses subventions sont versées par l’État aux collectivités territoriales afin de contribuer au financement des travaux d’entretien, de rénovation et de restauration des monuments historiques leur appartenant et des centres d’archives départementales et communales. Des subventions peuvent également être versées pour contribuer à l’enrichissement des collections publiques des musées des collectivités territoriales. En 2017, 128 M€ d’AE et 124 M€ de CP ont été versés aux collectivités territoriales à partir de ce programme. En PLF 2019, il est prévu d’ouvrir 197 M€ d’AE et 187 M€ de CP à ce titre. Le fonds créé en 2018 afin de renforcer le niveau d’intervention de l’État sur le territoire en matière de monuments historiques (MH), et consistant en un mécanisme partenarial et incitatif d’aides à la restauration des MH appartenant aux collectivités territoriales à faible potentiel financier en lien avec les Régions qui le souhaitent, est poursuivi en 2019. Doté de 15 M€ en AE et de 5 M€ en CP, ce fonds doit permettre, dès lors que la collectivité régionale s’engage, de bonifier les interventions du ministère pour mieux aider ces collectivités à préserver leur patrimoine MH. • Programme 224 « Transmission des savoirs et démocratisation de la culture »
+Diverses subventions sont versées par l’État aux collectivités territoriales afin de contribuer au financement des travaux d’entretien, de rénovation et de restauration des monuments historiques leur appartenant et des centres d’archives départementales et communales. Des subventions peuvent également être versées pour contribuer à l’enrichissement des collections publiques des musées des collectivités territoriales. En 2017, 128 M€ d’AE et 124 M€ de CP ont été versés aux collectivités territoriales à partir de ce programme. En PLF 2019, il est prévu d’ouvrir 197 M€ d’AE et 187 M€ de CP à ce titre. Le fonds créé en 2018 afin de renforcer le niveau d’intervention de l’État sur le territoire en matière de monuments historiques (MH), et consistant en un mécanisme partenarial et incitatif d’aides à la restauration des MH appartenant aux collectivités territoriales à faible potentiel financier en lien avec les Régions qui le souhaitent, est poursuivi en 2019. Doté de 15 M€ en AE et de 5 M€ en CP, ce fonds doit permettre, dès lors que la collectivité régionale s’engage, de bonifier les interventions du ministère pour mieux aider ces collectivités à préserver leur patrimoine MH.
+
+- Programme 224 « Transmission des savoirs et démocratisation de la culture »
 
 L’État verse des subventions aux écoles supérieures d’art et aux établissements d’enseignement spécialisé des collectivités territoriales placés sous le contrôle pédagogique du ministère de la culture, ainsi que des subventions destinées au soutien des actions de formation et d’insertion professionnelle et de la politique culturelle territoriale. En 2017, 40 M€ d’AE et 41 M€ de CP ont été versés aux collectivités territoriales à partir de ce programme. En PLF 2019, il est prévu d’ouvrir 63 M€ d’AE et  61 M€ en CP à ce titre.
 
@@ -2098,7 +2120,10 @@ La mission « Agriculture, alimentation, forêt et affaires rurales » a pour fi
 | P206 | 2,2 |
 <!-- /tableau -->
 
-Quatre programmes (principalement le programme 149) concentrent les crédits de la mission : • Programme 149 « Forêt » En 2017, sur les 156,7 M€ d’AE et les 155,4 M€ de CP ayant bénéficié aux collectivités territoriales, 153,7 M€ d’AE et 152,6 M€ de CP relevaient du programme 149. Les forêts publiques, appartenant à l’État et aux collectivités territoriales, représentent environ 25 % de la surface totale métropolitaine et près de 40 % de la récolte de bois. Ces forêts, qui relèvent d’un régime spécial de gestion – le régime forestier – concernent plus de 4,6 millions d’hectares et sont gérées par l’Office national des forêts (ONF), établissement public à caractère industriel et commercial. Comme évoqué plus haut, le montant des subventions aux collectivités territoriales du programme 149 est majoré, par rapport aux données comptables disponibles, par la prise en compte de la contribution de l’État à l’ONF au titre de la mise en œuvre du régime forestier des collectivités territoriales. Cette contribution, dite « versement compensateur », établie à 140,4 M€ par an dans le contrat d'objectifs et de moyens signé par l'ONF avec l'État pour la période 2016 à 2020 s’élèvera à 140,4 M€ en 2019. Conformément à l’article L. 121-3 du code forestier, elle correspond à la différence entre le coût pour l’établissement (frais de personnel notamment) de la mise en œuvre du régime forestier dans les forêts communales et les frais de garderie versés par les communes forestières, composés d’une contribution proportionnelle à l’ensemble des produits forestiers hors taxe de l’année précédente et d’une contribution forfaitaire de 2 € par hectare. Pour mémoire, en dehors du champ de la mise en œuvre du régime forestier des collectivités territoriales, 12,2 M€ de CP ont été versés en 2017 essentiellement afin de financer des actions de prévention des risques et de protection de la forêt à partir du programme 149 (défense des forêts contre l’incendie, restauration des terrains de montagne et santé des forêts et de lutte phytosanitaire). • Autres programmes Sur les autres programmes de la mission, les montants alloués aux collectivités territoriales correspondent principalement à une subvention au Gouvernement de la Polynésie (programme 215) et à des subventions du programme 206 (Sécurité et qualité sanitaires de l'alimentation).
+Quatre programmes (principalement le programme 149) concentrent les crédits de la mission :
+
+- Programme 149 « Forêt » En 2017, sur les 156,7 M€ d’AE et les 155,4 M€ de CP ayant bénéficié aux collectivités territoriales, 153,7 M€ d’AE et 152,6 M€ de CP relevaient du programme 149. Les forêts publiques, appartenant à l’État et aux collectivités territoriales, représentent environ 25 % de la surface totale métropolitaine et près de 40 % de la récolte de bois. Ces forêts, qui relèvent d’un régime spécial de gestion – le régime forestier – concernent plus de 4,6 millions d’hectares et sont gérées par l’Office national des forêts (ONF), établissement public à caractère industriel et commercial. Comme évoqué plus haut, le montant des subventions aux collectivités territoriales du programme 149 est majoré, par rapport aux données comptables disponibles, par la prise en compte de la contribution de l’État à l’ONF au titre de la mise en œuvre du régime forestier des collectivités territoriales. Cette contribution, dite « versement compensateur », établie à 140,4 M€ par an dans le contrat d'objectifs et de moyens signé par l'ONF avec l'État pour la période 2016 à 2020 s’élèvera à 140,4 M€ en 2019. Conformément à l’article L. 121-3 du code forestier, elle correspond à la différence entre le coût pour l’établissement (frais de personnel notamment) de la mise en œuvre du régime forestier dans les forêts communales et les frais de garderie versés par les communes forestières, composés d’une contribution proportionnelle à l’ensemble des produits forestiers hors taxe de l’année précédente et d’une contribution forfaitaire de 2 € par hectare. Pour mémoire, en dehors du champ de la mise en œuvre du régime forestier des collectivités territoriales, 12,2 M€ de CP ont été versés en 2017 essentiellement afin de financer des actions de prévention des risques et de protection de la forêt à partir du programme 149 (défense des forêts contre l’incendie, restauration des terrains de montagne et santé des forêts et de lutte phytosanitaire).
+- Autres programmes Sur les autres programmes de la mission, les montants alloués aux collectivités territoriales correspondent principalement à une subvention au Gouvernement de la Polynésie (programme 215) et à des subventions du programme 206 (Sécurité et qualité sanitaires de l'alimentation).
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2019 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 81 -->
@@ -2129,7 +2154,9 @@ La mission interministérielle « Enseignement scolaire » regroupe notamment l�
 | P230 | 347,7 |
 <!-- /tableau -->
 
-Parmi les cinq programmes de la mission interministérielle « Enseignement scolaire », le programme 230 concentre la part la plus importante des crédits versés aux collectivités territoriales (89,6%). • Programme 230 « Vie de l’élève » Les crédits relevant du programme 230 versés aux collectivités sont principalement constitués des aides du fonds de soutien au développement des activités périscolaires (FSDAP). Ce fonds a été institué par la loi n° 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République pour accompagner les communes dans la réforme des rythmes scolaires dans le premier degré. La loi de finances pour 2015, qui pérennise ce fonds, conditionne le bénéfice des aides aux communes et écoles privées sous contrat qui mettent en œuvre les nouveaux rythmes et qui inscrivent les activités périscolaires qu’elles organisent dans le cadre d’un projet éducatif territorial (PEDT). Les modalités de versement de l’aide sont définies par les décrets et l’arrêté publiés au Journal officiel du 18 août 2015. L’aide forfaitaire pour les communes est calculée en fonction du nombre d’élèves éligibles dans les écoles publiques ou privées sous contrat avec la grille suivante :
+Parmi les cinq programmes de la mission interministérielle « Enseignement scolaire », le programme 230 concentre la part la plus importante des crédits versés aux collectivités territoriales (89,6%).
+
+- Programme 230 « Vie de l’élève » Les crédits relevant du programme 230 versés aux collectivités sont principalement constitués des aides du fonds de soutien au développement des activités périscolaires (FSDAP). Ce fonds a été institué par la loi n° 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République pour accompagner les communes dans la réforme des rythmes scolaires dans le premier degré. La loi de finances pour 2015, qui pérennise ce fonds, conditionne le bénéfice des aides aux communes et écoles privées sous contrat qui mettent en œuvre les nouveaux rythmes et qui inscrivent les activités périscolaires qu’elles organisent dans le cadre d’un projet éducatif territorial (PEDT). Les modalités de versement de l’aide sont définies par les décrets et l’arrêté publiés au Journal officiel du 18 août 2015. L’aide forfaitaire pour les communes est calculée en fonction du nombre d’élèves éligibles dans les écoles publiques ou privées sous contrat avec la grille suivante :
 
 - 50 € par élève ;
 
@@ -2153,9 +2180,13 @@ Dans le PLF pour 2019 : 950,6 M€ en AE et 536,3 M€ en CP destinés aux colle
 | ›› |  | P103 |  | 277,7 |  |
 <!-- /tableau -->
 
-Deux programmes concentrent les crédits de la mission « Travail et Emploi » versés aux collectivités. • Programme 102 « Accès et retour à l’emploi »
+Deux programmes concentrent les crédits de la mission « Travail et Emploi » versés aux collectivités.
 
-Le programme 102 contribue au financement des contrats aidés dans le secteur non marchand. Deux types de contrats peuvent être distingués : les parcours emplois compétences (PEC) et les emplois d’avenir (EAV). En 2017, les collectivités territoriales ont recruté 20 % des bénéficiaires de PEC et 28 % des bénéficiaires d’EAV non marchands. Ce sont ainsi 470,6 M€ en AE et 593,9 M€ en CP qui ont été versés aux collectivités territoriales. En faisant l’hypothèse d’un maintien de cette ventilation en 2019, le PLF 2019 se traduirait par le versement de 87,9 M€ en AE et 134,6 M€ en CP. • Programme 103 « Accompagnement des mutations économiques et développement de l’emploi »
+- Programme 102 « Accès et retour à l’emploi »
+
+Le programme 102 contribue au financement des contrats aidés dans le secteur non marchand. Deux types de contrats peuvent être distingués : les parcours emplois compétences (PEC) et les emplois d’avenir (EAV). En 2017, les collectivités territoriales ont recruté 20 % des bénéficiaires de PEC et 28 % des bénéficiaires d’EAV non marchands. Ce sont ainsi 470,6 M€ en AE et 593,9 M€ en CP qui ont été versés aux collectivités territoriales. En faisant l’hypothèse d’un maintien de cette ventilation en 2019, le PLF 2019 se traduirait par le versement de 87,9 M€ en AE et 134,6 M€ en CP.
+
+- Programme 103 « Accompagnement des mutations économiques et développement de l’emploi »
 
 Le programme 103 regroupe depuis 2018, outre la contribution de l’État au financement des contrats de plan État-régions (CPER) et de la gestion prévisionnelle des effectifs (GPEC), le financement du plan d’investissement dans les compétences (PIC). En 2017, 118,9 M€ en AE et 277,7 M€ en CP ont été versés aux collectivités territoriales dans le cadre du « plan 500 000 formations supplémentaires », désormais éteint en 2019, et dont le plan d’investissement dans les compétences (PIC) prend la relève. Le PLF 2019 prévoit le versement de 862,7 M€ en AE et 401,7 M€ en CP afin de permettre : - Le financement du PIC, à hauteur de 848,7 M€ en AE et 387,7 M€ en CP ; - Le financement des contrats de plan État-régions (CPER) et de la gestion prévisionnelle des effectifs (GPEC), à hauteur de 14 M€ en AE et CP
 
@@ -2233,7 +2264,9 @@ En cas de transfert de compétences, l’État est tenu de consulter une instanc
 
 ###### La fiscalité transférée, le ratio d'autonomie financière et la notion de « ressources propres »
 
-Aux termes de l’article 72-2 de la Constitution, les recettes fiscales et les autres « ressources propres » des collectivités territoriales doivent représenter une « part déterminante » de l'ensemble de leurs ressources. Ces dispositions ont été précisées par la loi organique n° 2004-758 du 22 juillet 2004 relative à l'autonomie financière des collectivités territoriales, codifiée aux articles LO1114-1 et suivants du code général des collectivités territoriales (CGCT). ▪ « Ressources propres » et ratio d’autonomie financière La loi organique du 20 juillet 2004 a prévu que le respect des dispositions de l’article 72-2 de la Constitution s’appréciait au regard de ratios d’autonomie financière calculés, pour chaque catégorie de collectivités, en rapportant le montant des ressources propres à celui de la totalité de ses ressources. Le législateur organique a clarifié la notion de ressources propres en précisant que ces dernières « sont constituées du produit des impositions de toutes natures dont la loi les autorise à fixer l'assiette, le taux ou le tarif, ou dont elle détermine, par collectivité, le taux ou une part locale d'assiette, des redevances pour services rendus, des produits du domaine, des participations d'urbanisme, des produits financiers et des dons et legs ». Il a également précisé que le total des ressources à prendre en compte n’inclut ni les emprunts, ni les ressources correspondant au financement de compétences transférées à titre expérimental ou mises en œuvre par délégation, ni les transferts financiers entre collectivités d'une même catégorie (article LO1114-3 du CGCT).
+Aux termes de l’article 72-2 de la Constitution, les recettes fiscales et les autres « ressources propres » des collectivités territoriales doivent représenter une « part déterminante » de l'ensemble de leurs ressources. Ces dispositions ont été précisées par la loi organique n° 2004-758 du 22 juillet 2004 relative à l'autonomie financière des collectivités territoriales, codifiée aux articles LO1114-1 et suivants du code général des collectivités territoriales (CGCT).
+
+- « Ressources propres » et ratio d’autonomie financière La loi organique du 20 juillet 2004 a prévu que le respect des dispositions de l’article 72-2 de la Constitution s’appréciait au regard de ratios d’autonomie financière calculés, pour chaque catégorie de collectivités, en rapportant le montant des ressources propres à celui de la totalité de ses ressources. Le législateur organique a clarifié la notion de ressources propres en précisant que ces dernières « sont constituées du produit des impositions de toutes natures dont la loi les autorise à fixer l'assiette, le taux ou le tarif, ou dont elle détermine, par collectivité, le taux ou une part locale d'assiette, des redevances pour services rendus, des produits du domaine, des participations d'urbanisme, des produits financiers et des dons et legs ». Il a également précisé que le total des ressources à prendre en compte n’inclut ni les emprunts, ni les ressources correspondant au financement de compétences transférées à titre expérimental ou mises en œuvre par délégation, ni les transferts financiers entre collectivités d'une même catégorie (article LO1114-3 du CGCT).
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE PLF 2019 -->
@@ -2248,7 +2281,7 @@ Quant au caractère « déterminant » de la part des ressources propres dans le
 
 Chaque année, le Gouvernement remet au Parlement un rapport relatif à l’autonomie financière des collectivités territoriales (article LO1114-4 du CGCT). En outre, « si pour une catégorie de collectivités territoriales, la part des ressources propres ne répond pas aux règles fixées à l'article LO 1114-3, les dispositions nécessaires sont arrêtées, au plus tard, par une loi de finances pour la deuxième année suivant celle où ce constat a été fait » (mêmes dispositions).
 
-▪ Fiscalité transférée et autonomie financière
+- Fiscalité transférée et autonomie financière
 
 Dans sa décision n° 2004-500 DC du 29 juillet 2004 relative à la loi organique du 22 juillet 2004, le Conseil constitutionnel a jugé qu’il résultait de la combinaison de l’article 72-2 de la Constitution et de l’article LO1114-2 du CGCT que « les recettes fiscales qui entrent dans la catégorie des ressources propres des collectivités territoriales s'entendent (…) du produit des impositions de toutes natures non seulement lorsque la loi autorise ces collectivités à en fixer l'assiette, le taux ou le tarif, mais encore lorsqu'elle en détermine, par collectivité, le taux ou une part locale d'assiette ». En matière de fiscalité transférée, peuvent donc être qualifiées de ressources propres les impositions dont la loi :
 
@@ -2258,7 +2291,7 @@ Dans sa décision n° 2004-500 DC du 29 juillet 2004 relative à la loi organiqu
 
 - détermine, par collectivité, le taux.
 
-▪ Évolution des ratios d’autonomie financière Les ratios d’autonomie financière sont en augmentation quasi-constante depuis 2003 pour chaque catégorie de collectivité territoriale. En 2003, les ressources propres du bloc communal s’élevaient à 54,8 Md€ pour 90,2 Md€ de ressources totales (60,8%) tandis qu’en 2016, leurs ressources propres s’élevaient à 88,6 Md€ pour 126,5 Md€ de recettes totales (70%). Le bloc communal possède donc une marge financière de +11 Md€ en 2016 pour atteindre le ratio de référence de 2003. En 2016, la marge financière des départements était d’environ +10 Md€ et celle des régions de +7 Md€.
+- Évolution des ratios d’autonomie financière Les ratios d’autonomie financière sont en augmentation quasi-constante depuis 2003 pour chaque catégorie de collectivité territoriale. En 2003, les ressources propres du bloc communal s’élevaient à 54,8 Md€ pour 90,2 Md€ de ressources totales (60,8%) tandis qu’en 2016, leurs ressources propres s’élevaient à 88,6 Md€ pour 126,5 Md€ de recettes totales (70%). Le bloc communal possède donc une marge financière de +11 Md€ en 2016 pour atteindre le ratio de référence de 2003. En 2016, la marge financière des départements était d’environ +10 Md€ et celle des régions de +7 Md€.
 
 <!-- tableau id=p088-t491 pages=88 -->
 | Ratio constaté | Communes et EPCI* | Départements | Régions |
@@ -2288,13 +2321,13 @@ Dans sa décision n° 2004-500 DC du 29 juillet 2004 relative à la loi organiqu
 <!-- p. 89 -->
 <!-- entete-page: PLF 2019 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE 89 -->
 
-##### • Transferts de fiscalité au titre de l’acte I de la décentralisation19 : 13 Md€ dans le PLF pour 2019
+- Transferts de fiscalité au titre de l’acte I de la décentralisation19 : 13 Md€ dans le PLF pour 2019
 
 La loi du 7 janvier 1983 a prévu des transferts de fiscalité portant sur les impositions suivantes :
 
 -la taxe sur les certificats d’immatriculation des automobiles, aussi appelée taxe sur les « cartes grises », au profit des régions ; - les droits d’enregistrement sur les mutations immobilières à titre onéreux (DMTO) et la taxe de publicité foncière au profit des départements ; - la taxe différentielle sur les véhicules à moteur – communément dénommée « vignette » – qui a été transférée aux départements à compter du 1er janvier 1984. Cette ressource a été progressivement supprimée, entre 2000 et 2006, à travers trois mesures d’exonération partielle (article 6 de la LFI 2001, article 24 de la LFI 2002 et article 14 de la LFI 2006). Chaque mesure de suppression de cette recette a été intégralement compensée : les deux premières, par un abondement de la DGD des départements; la mesure de suppression définitive sous la forme d’un transfert d’une part du produit de la taxe spéciale sur les conventions d’assurance (TSCA) sur les véhicules à moteur.
 
-##### • Transferts de fiscalité au titre de l’acte II de la décentralisation20 : 12,8 Md€ dans le PLF pour 2019
+- Transferts de fiscalité au titre de l’acte II de la décentralisation20 : 12,8 Md€ dans le PLF pour 2019
 
 La LFI pour 2005 a prévu des transferts de fiscalité portant sur les impositions suivantes :
 
@@ -2321,7 +2354,7 @@ du 1er décembre 2008 susmentionnée en procédant à l’ajustement de la compe
 
 Dans le cadre de la recentralisation du RSA en Guyane et à Mayotte prévue par le PLF pour 2019, la reprise de la compétence par l’État entraîne logiquement la suppression des droits à compensation et du transfert de ressources correspondantes dont bénéficiaient les deux collectivités.
 
-###### • Les transferts de fiscalité réalisés depuis 2010 : 3,7 Md€ dans le PLF pour 2019
+- Les transferts de fiscalité réalisés depuis 2010 : 3,7 Md€ dans le PLF pour 2019
 
 À compter de 2010, de nouveaux transferts de fiscalité ont été effectués pour compenser les transferts de compétences suivants : - transfert d’une fraction de TSCA aux départements, d’une part, pour financer les services départementaux d’incendie et de secours auparavant financés à partir de la DGF, et à la commune de Marseille, d’autre part, pour financer le bataillon de marins-pompiers de la ville de Marseille23 ;
 
@@ -2497,7 +2530,7 @@ Dans ces conditions, l’asymétrie du mécanisme bénéficie à la collectivit�
 
 - Lorsque le produit de la fiscalité est supérieur au droit à compensation constitutionnellement garanti, le bénéfice en reste acquis aux collectivités qui bénéficient alors d’une surcompensation des charges transférées.
 
-▪ Des recettes dynamiques o En ce qui concerne les régions Les fractions de tarifs de TICPE versées aux régions permettent la couverture financière totale du droit à compensation tout en transférant aux régions une part de la dynamique inhérente à la ressource fiscale. Ainsi, les versements de fiscalité transférée aux régions ont augmenté de +1,6% entre 2015 et 2016, puis de +1,8% entre 2016 et 2017. En 2017, la dynamique propre de fiscalité transférée aux régions s’élève à environ 80 M€.
+- Des recettes dynamiques o En ce qui concerne les régions Les fractions de tarifs de TICPE versées aux régions permettent la couverture financière totale du droit à compensation tout en transférant aux régions une part de la dynamique inhérente à la ressource fiscale. Ainsi, les versements de fiscalité transférée aux régions ont augmenté de +1,6% entre 2015 et 2016, puis de +1,8% entre 2016 et 2017. En 2017, la dynamique propre de fiscalité transférée aux régions s’élève à environ 80 M€.
 
 Cette part de la dynamique résulte à la fois des quantités de carburants vendues au consommateur final, des tarifs pour chaque type de carburant fixés en loi de finances, et in fine, du rendement de la TICPE collectée par l’État.
 
@@ -2507,7 +2540,7 @@ Le montant total transféré aux départements a progressé de +3,8% entre 2015 
 
 Les montants inscrits dans la LFI pour 2018 et dans le PLF pour 2019 sont établis à partir des prévisions de recettes de TICPE calculées sur la base des facteurs connus ou anticipés lors de la préparation de la loi de finances. Les recettes réelles de TICPE permettent une correction a posteriori des montants le cas échéant, l’exécution pouvant ne pas correspondre précisément aux prévisions initiales (cf. supra). Cela est également le cas en ce qui concerne les transferts de frais de gestion relatifs aux différentes impositions directes locales.
 
-#### ▪ Des ressources transférées pouvant évoluer plus rapidement que la richesse nationale
+- Des ressources transférées pouvant évoluer plus rapidement que la richesse nationale
 
 La fiscalité transférée notamment au titre de l’acte I de la décentralisation (DMTO et « cartes grises ») augmente y compris à périmètre constant, c’est-à-dire en dehors de toute nouvelle mesure de décentralisation. Ainsi, depuis 2003, ces ressources ont crû beaucoup plus rapidement que le PIB comme le montre le graphique ci-dessous :
 
@@ -2882,9 +2915,11 @@ L’année 2010 a été marquée par la mise en œuvre de la réforme de la fisc
 
 2.1 Les conséquences du décalage entre le versement du produit des impositions directes locales aux collectivités territoriales et le recouvrement des impositions par l’État Le compte d’avances aux collectivités présente depuis sa création deux particularités pour les finances de l’État :
 
-###### • L’État assume une charge de trésorerie pluriannuelle appelée « effet culot »
+- L’État assume une charge de trésorerie pluriannuelle appelée « effet culot »
 
-Le « culot » est le décalage entre le reversement aux collectivités locales de la totalité du produit millésimé émis en année N et le recouvrement des impôts émis qui s’effectue sur plusieurs années. En effet, s’agissant des impôts sur rôles, le compte d’avances offre une garantie de versement aux collectivités des produits émis dans l’année alors que le taux de recouvrement sur titres courants est très nettement inférieur à 100 %. Le « culot » correspond comptablement aux restes à recouvrer par rapport aux rôles émis. Il inclut des montants de nature différente : - des paiements effectués tardivement par les contribuables ; - des admissions en non-valeurs sur les créances d’impôts directs locaux ; - et des montants finalement pris en charge par l’État liés aux dégrèvements législatifs d’impôts directs locaux qui du fait de la mécanique de l’impôt ne peuvent être enregistrés en recettes l’année d’émission des rôles. La majeure partie de ce montant sera recouvrée dans les deux ans qui suivent. La répétition du « culot » sur plusieurs années génère « l’effet culot ». • L’État prend en charge les avances des collectivités au cours de la gestion infra-annuelle dénommée « effet profil » En effet, alors que l’État verse chaque mois par douzièmes aux collectivités les recettes correspondant aux produits votés ou aux produits notifiés en début d’année s’agissant des impôts auto-liquidés, il ne recouvre les impôts locaux transitant par le compte d’avances qu’aux échéances fixées pour chaque impôt, essentiellement en mai, juin, septembre, octobre, novembre et décembre (cf. tableau ci-dessous). Ce décalage constitue une charge financière supportée par l’État. Ce système d’avances dont bénéficient les collectivités territoriales leur permet ainsi d’amoindrir leurs coûts de trésorerie et de réduire leurs stocks de dettes. Le graphique ci-après illustre, pour les années post-réforme de la fiscalité directe locale, le profil infra-annuel des recettes et des dépenses du compte d’avances : si le versement de la fiscalité aux collectivités s’effectue régulièrement tout au long de l’année, on constate que les recettes du compte d’avances progressent par paliers correspondants aux dates de versement des principaux acomptes.
+Le « culot » est le décalage entre le reversement aux collectivités locales de la totalité du produit millésimé émis en année N et le recouvrement des impôts émis qui s’effectue sur plusieurs années. En effet, s’agissant des impôts sur rôles, le compte d’avances offre une garantie de versement aux collectivités des produits émis dans l’année alors que le taux de recouvrement sur titres courants est très nettement inférieur à 100 %. Le « culot » correspond comptablement aux restes à recouvrer par rapport aux rôles émis. Il inclut des montants de nature différente : - des paiements effectués tardivement par les contribuables ; - des admissions en non-valeurs sur les créances d’impôts directs locaux ; - et des montants finalement pris en charge par l’État liés aux dégrèvements législatifs d’impôts directs locaux qui du fait de la mécanique de l’impôt ne peuvent être enregistrés en recettes l’année d’émission des rôles. La majeure partie de ce montant sera recouvrée dans les deux ans qui suivent. La répétition du « culot » sur plusieurs années génère « l’effet culot ».
+
+- L’État prend en charge les avances des collectivités au cours de la gestion infra-annuelle dénommée « effet profil » En effet, alors que l’État verse chaque mois par douzièmes aux collectivités les recettes correspondant aux produits votés ou aux produits notifiés en début d’année s’agissant des impôts auto-liquidés, il ne recouvre les impôts locaux transitant par le compte d’avances qu’aux échéances fixées pour chaque impôt, essentiellement en mai, juin, septembre, octobre, novembre et décembre (cf. tableau ci-dessous). Ce décalage constitue une charge financière supportée par l’État. Ce système d’avances dont bénéficient les collectivités territoriales leur permet ainsi d’amoindrir leurs coûts de trésorerie et de réduire leurs stocks de dettes. Le graphique ci-après illustre, pour les années post-réforme de la fiscalité directe locale, le profil infra-annuel des recettes et des dépenses du compte d’avances : si le versement de la fiscalité aux collectivités s’effectue régulièrement tout au long de l’année, on constate que les recettes du compte d’avances progressent par paliers correspondants aux dates de versement des principaux acomptes.
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2019 -->

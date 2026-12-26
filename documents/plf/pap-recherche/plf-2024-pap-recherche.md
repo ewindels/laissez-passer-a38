@@ -4992,7 +4992,7 @@ Le ministère de l’Enseignement supérieur et de la Recherche (MESR) œuvre po
 
 La stratégie en matière de vie étudiante se déploiera autour de la prévention de la précarité des étudiants, par le renforcement des aides, et l’amélioration de l’accès aux droits, notamment dans le domaine de la santé et du logement. Les conditions d’accueil et de soutien à la réussite des étudiants en situation de handicap et à besoins particuliers sont réaffirmés comme axe prioritaire transversal de la vie étudiante. Le réseau des œuvres sera conforté dans ses missions premières dans le domaine du logement et de la restauration. Participent à cette dynamique le développement d’une approche territoriale, grâce aux actions financées par la contribution vie étudiante et de campus (CVEC) et le déploiement des schémas directeurs de la vie étudiante par les établissements, et à l’action des rectorats.
 
-##### • Lutter contre la précarité et soutenir le pouvoir d’achat des étudiants
+- Lutter contre la précarité et soutenir le pouvoir d’achat des étudiants
 
 Dès la rentrée 2023-2024, une première étape de la réforme des bourses sur critères sociaux est mise en œuvre. Cette première étape fait suite à une concertation engagée en 2022 par le ministère de l’Enseignement supérieur et de la recherche. Cette réforme prévoit :
 
@@ -5007,7 +5007,7 @@ Le pouvoir d’achat des étudiants sera soutenu par le maintien de tarifs incha
 <!-- p. 139 -->
 <!-- entete-page: PLF 2024 Présentation stratégique Programme n° 231 Vie étudiante 139 -->
 
-##### • Améliorer l’expérience étudiante au travers de la santé, de l’accès au logement et de l’accès aux droits en général
+- Améliorer l’expérience étudiante au travers de la santé, de l’accès au logement et de l’accès aux droits en général
 
 Au travers du dispositif Santé Psy Étudiant, le ministère a proposé un suivi psychologique gratuit et sans avance de frais. Ce dispositif a permis à ce jour de réaliser près de 250 000 consultations pour plus de 50 000 étudiants dans toute la France, avec 1 200 psychologues mobilisés. Il est pérennisé pour l’année 2024. En outre, les renforts réalisés pendant la crise, de psychologues pour les SSE et de travailleurs sociaux supplémentaires dans les CROUS, sont maintenus.
 
@@ -5015,7 +5015,7 @@ En matière de logement, la Première ministre a annoncé, le 21 juin 2023, la r
 
 Le ministère ambitionne par ailleurs de renforcer les outils statistiques relatifs aux conditions de vie des étudiants afin d’assurer à ces derniers un accès facilité à leurs droits. Ceci passera notamment par l’extension de l’enquête triennale de l’Observatoire de la vie étudiante aux questions de santé étudiante.
 
-##### • Améliorer l’accueil des étudiants en situation de handicap ou présentant des à besoins particuliers
+- Améliorer l’accueil des étudiants en situation de handicap ou présentant des à besoins particuliers
 
 Afin d’améliorer la progression du niveau de qualification des personnes en situation de handicap, le MESR poursuit une action volontariste en favorisant un accompagnement adapté à chaque situation. Au cours des comités interministériels du handicap, il s’est notamment engagé à proposer un enseignement supérieur inclusif en renforçant l’accessibilité du bâti, des formations, du numérique et des services à l’étudiant dont ceux dédiés à la vie étudiante. La création d’un comité national de suivi de l’université inclusive présidé par les ministres en charge de l’enseignement supérieur et du handicap permettra d’assurer un pilotage régulier de cette politique.
 
@@ -5035,7 +5035,7 @@ Le projet de loi de finances pour 2024 contient ainsi une enveloppe additionnell
 
 La facilitation de l’accueil des étudiants ultramarins en métropole, au travers des dispositifs spécifiques reste un axe prioritaire.
 
-##### • Conforter le réseau des œuvres dans ses missions et ses moyens
+- Conforter le réseau des œuvres dans ses missions et ses moyens
 
 En sa responsabilité de tutelle du CNOUS et des CROUS, le MESR soutient le développement de l’offre d’hébergement et de restauration du réseau des œuvres universitaires et scolaires.
 
@@ -5050,7 +5050,7 @@ Les structures de restauration universitaires ont servi, en 2022, 35 millions d
 
 Au-delà des enveloppes additionnelles prévues pour financer le développement et l’amélioration de l’offre de restauration et d’hébergement, le PLF 2024 vise également à conforter les moyens de fonctionnement du réseau des œuvres universitaires et sociales et à préserver sa situation financière. L’impact financier de la pérennisation du repas à 1 € ou du prolongement du gel des loyers dans les résidences universitaires sera intégralement compensé au CNOUS, à hauteur de 70 M€ au total. De même, les surcoûts liés à l’application des mesures de revalorisation du « Rendez-vous salarial 2023 », évalués à 15 M€, seront compensés à l’opérateur. De même encore, les coûts de fonctionnement résultant des ouvertures de places de restauration prévues sur la nouvelle année universitaire feront l’objet d’un accompagnement financier, à hauteur de 2,7 M€.
 
-##### • Poursuivre la dynamique d’animation territoriale de la vie étudiante
+- Poursuivre la dynamique d’animation territoriale de la vie étudiante
 
 La mise en place par la loi « Orientation et réussite des étudiants » de la Contribution de Vie Étudiante et de Campus (CVEC), d’un montant de 100 € pour la rentrée 2023, en raison de son indexation sur l’inflation prévue dans la loi, permet de financer un meilleur accueil des étudiants avec un accompagnement social et sanitaire renforcé, un accès facilité aux services médicaux et sociaux, ainsi que l’organisation d’événements culturels plus nombreux et d’activités sportives plus diversifiées.
 
@@ -10384,8 +10384,6 @@ L’Institut polaire français est administré par une Assemblée Générale con
 
 - un représentant du CEA.
 
-•
-
 L’AG se réunit trois fois par an. Elle évalue les rapports d’activité et rapports de gestion annuels de l’Institut, contrôle le budget, statue sur les grands choix d’investissement et de pilotage, établit les grandes lignes stratégiques.
 
 Le GIP est dirigé par un directeur nommé par l’AG pour un mandat de quatre ans.
@@ -11890,9 +11888,7 @@ Pour mémoire, en 2022, l’Université Gustave Eiffel apparaissait dans le top 
 
 - Sciences de la Terre : 51-75e place mondiale et n° 8 en France
 
-- Mathématiques : 51-75e place mondiale et n° 10 en France
-
-et dans les classements thématiques 2022 suivants :
+- Mathématiques : 51-75e place mondiale et n° 10 en France et dans les classements thématiques 2022 suivants :
 
 - Génie civil : 101-150e place mondiale et n° 1 en France
 
@@ -14165,7 +14161,7 @@ Les établissements placés sous la tutelle principale du MEFSIN et présentés 
 
 - le Groupe Mines Télécom (GMT), regroupant les deux établissements publics à caractère scientifique, culturel et professionnel (EPSCP), l’Institut Mines-Télécom et l’École nationale supérieure des mines de Paris ;
 
-##### • le Groupe des écoles nationales d’économie et statistique (GENES).
+- le Groupe des écoles nationales d’économie et statistique (GENES).
 
 Leur financement par le programme 192 couvre :
 
@@ -14442,13 +14438,13 @@ L’Ensae-Ensai Formation continue forme environ 1 000 stagiaires par an. Sa mi
 
 ###### Principaux axes stratégiques de développement
 
-— L’Ensae est membre de l’Institut polytechnique de Paris comprenant l’École polytechnique, l’École nationale supérieure des techniques avancées (Ensta Paris), Télécom Paris et Télécom SudParis. Cet établissement expérimental est rattaché au programme 144 (ministère des armées), le programme 192 via le Genes et le GMT participe à son financement (4,2 M€ prévus en 2023);
+- L’Ensae est membre de l’Institut polytechnique de Paris comprenant l’École polytechnique, l’École nationale supérieure des techniques avancées (Ensta Paris), Télécom Paris et Télécom SudParis. Cet établissement expérimental est rattaché au programme 144 (ministère des armées), le programme 192 via le Genes et le GMT participe à son financement (4,2 M€ prévus en 2023);
 
-— La poursuite du développement de l’Ensai par la mise en place de partenariats avec les grandes écoles et les universités de la métropole rennaise (co-accréditation de mastères ; conventions de partenariat), et au niveau international, en développant les coopérations avec les écoles et les universités étrangères, notamment africaines ;
+- La poursuite du développement de l’Ensai par la mise en place de partenariats avec les grandes écoles et les universités de la métropole rennaise (co-accréditation de mastères ; conventions de partenariat), et au niveau international, en développant les coopérations avec les écoles et les universités étrangères, notamment africaines ;
 
-— Pour le centre de formation continue du Genes, le développement des certificats, des partenariats opérationnels avec d’autres acteurs intervenant dans le domaine, le renforcement des investissements dans les technologies de la formation et la diffusion d’une offre de formation inter-entreprises en Europe, notamment au travers du programme « European Statistical Training Program » (ESTP) ;
+- Pour le centre de formation continue du Genes, le développement des certificats, des partenariats opérationnels avec d’autres acteurs intervenant dans le domaine, le renforcement des investissements dans les technologies de la formation et la diffusion d’une offre de formation inter-entreprises en Europe, notamment au travers du programme « European Statistical Training Program » (ESTP) ;
 
-— La croissance des ressources propres du Genes grâce à la poursuite et à l’amplification de la stratégie de développement de ses activités de recherche, d’enseignement et de formation continue.
+- La croissance des ressources propres du Genes grâce à la poursuite et à l’amplification de la stratégie de développement de ses activités de recherche, d’enseignement et de formation continue.
 
 ##### Gouvernance et pilotage stratégique
 
@@ -14706,9 +14702,7 @@ Le programme finance des actions d’intérêt pour la défense, menées par deu
 
 - le centre national d’études spatiales (CNES) pour l’action « Recherche duale dans le domaine aérospatial » ;
 
-- le commissariat à l’énergie atomique et aux énergies alternatives (CEA), pour les actions « Recherche duale
-
-dans le domaine NRBC-E » et « Autres recherches et développements technologiques duaux ».
+- le commissariat à l’énergie atomique et aux énergies alternatives (CEA), pour les actions « Recherche duale dans le domaine NRBC-E » et « Autres recherches et développements technologiques duaux ».
 
 Les financements effectués via le P191 ont été recentrés sur des projets duaux intéressant directement le domaine de la défense, pour le CNES sur les activités labellisées d’intérêt sécurité et défense et, pour le CEA, sur le financement du programme interministériel NRBC-E (lutte contre les menaces nucléaire, radiologique, biologique, chimique et explosif) et la mise en œuvre de l’accord général de partenariat avec le ministère des armées relatif à l’innovation de défense.
 

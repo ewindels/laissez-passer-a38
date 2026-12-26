@@ -2098,9 +2098,7 @@ Dans l’architecture interministérielle de la sécurité civile, la préparati
 
 Trois grands projets d’équipement sont ici à l’œuvre :
 
-- en premier lieu, le centre national d’alerte aux tsunamis. Mis en œuvre par le commissariat à l’énergie atomique
-
-(CEA) dans le cadre d’une convention interministérielle, le centre est devenu opérationnel en 2012 ;
+- en premier lieu, le centre national d’alerte aux tsunamis. Mis en œuvre par le commissariat à l’énergie atomique (CEA) dans le cadre d’une convention interministérielle, le centre est devenu opérationnel en 2012 ;
 
 - en deuxième lieu, la capacité d’identification et de réaction aux risques nucléaires radiologiques, biologiques, chimiques et explosifs (NRBC-E) a été étendue par l’acquisition s'agissant du programme NRBC-E, d’un deuxième et d’un troisième véhicule, partiellement équipés en 2012. Le deuxième véhicule a été positionné à la BSPP, et le troisième au SDIS 69, de façon a élargir la couverture territoriale ;
 

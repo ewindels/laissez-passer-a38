@@ -6940,9 +6940,9 @@ L’utilité relative des périodes validées pour la durée d’assurance
 | ›› Régularisations d’arriérés de cotisations | oui | oui | oui | oui | oui |
 | ›› Versements pour la retraite – option taux seul | oui | non | non | non | non |
 | ›› Versements pour la retraite option taux et durée d’assurance : • demandés avant le 01/01/2006 | oui | oui | oui | oui | non |
-| ›› • demandés entre le 01/01/2006 et le 12/10/2008 | oui | oui | oui (2) | oui | non |
-| ›› • demandés entre le 13/10/08 et le 24/12/2008 | oui | oui | non | oui | non |
-| ›› • demandés après le 25/12/08. | oui | oui | non | oui | oui (3) |
+| ›› demandés entre le 01/01/2006 et le 12/10/2008 | oui | oui | oui (2) | oui | non |
+| ›› demandés entre le 13/10/08 et le 24/12/2008 | oui | oui | non | oui | non |
+| ›› demandés après le 25/12/08. | oui | oui | non | oui | oui (3) |
 <!-- /tableau -->
 
 Source :  Cour des comptes, à partir de la réglementation en vigueur. (1) : Dans la limite de 4 trimestres service national et 4 trimestres maladie, maternité et accident du travail. (2)  : Pour les versements correspondant aux seules périodes antérieures à la fin de l’année dans laquelle intervient le 17ème anniversaire. (3)  : Pour les personnes procédant au VPLR après leur 60ème anniversaire.
@@ -10989,9 +10989,7 @@ Elle s’y emploie depuis 2008 dans le cadre de la préparation de la mise en œ
 
 Il est également prévu qu’un Extranet mette à disposition des partenaires (conseils généraux, organismes instructeurs) les modules de gestion du premier contact, d’instruction et d’orientation, regroupés sous le terme générique @RSA, utilisés par les techniciens des CAF.
 
-- Sur les aides financières individuelles
-
-(Les observations de la Cour) rejoignent les orientations contenues dans la convention d’objectifs et de gestion signée entre la Cnaf et l’Etat 2009-2012 qui prévoit explicitement « d’améliorer la lisibilité des aides financières individuelles ». Elle précise que « les aides financières individuelles aux familles dont l’adaptation était déjà prévue dans la Cog 2005-2008 n’ont pas vocation à solvabiliser de manière systématique et pérenne les familles. Elles prennent en compte la complémentarité et la coordination avec les autres partenaires. Le conseil d’administration de la Cnaf définit des orientations nationales en matière d’aides financières individuelles en ayant pour objectif de renforcer leur lisibilité. Celles-ci, définies par les conseils d’administration des CAF, sont néanmoins adaptées à la diversité des contextes locaux ».
+- Sur les aides financières individuelles (Les observations de la Cour) rejoignent les orientations contenues dans la convention d’objectifs et de gestion signée entre la Cnaf et l’Etat 2009-2012 qui prévoit explicitement « d’améliorer la lisibilité des aides financières individuelles ». Elle précise que « les aides financières individuelles aux familles dont l’adaptation était déjà prévue dans la Cog 2005-2008 n’ont pas vocation à solvabiliser de manière systématique et pérenne les familles. Elles prennent en compte la complémentarité et la coordination avec les autres partenaires. Le conseil d’administration de la Cnaf définit des orientations nationales en matière d’aides financières individuelles en ayant pour objectif de renforcer leur lisibilité. Celles-ci, définies par les conseils d’administration des CAF, sont néanmoins adaptées à la diversité des contextes locaux ».
 
 - Sur le travail social
 

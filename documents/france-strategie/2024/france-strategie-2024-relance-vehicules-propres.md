@@ -489,11 +489,11 @@ La révision de la norme européenne sur les véhicules neufs et l’avancée de
 
 Pour accélérer la transition vers des mobilités propres et encourager le verdissement du parc automobile français, 1,6 milliard d’euros1 ont été investis dans le cadre du plan de relance sur la période 2020-2022, à travers trois mesures :
 
-• Le montant du bonus écologique à l’acquisition ou la location longue durée de véhicules propres a augmenté de 1 000 euros via le plan de relance.
+- Le montant du bonus écologique à l’acquisition ou la location longue durée de véhicules propres a augmenté de 1 000 euros via le plan de relance.
 
-• France Relance a étendu également le dispositif de la prime à la conversion aux véhicules Crit’Air 32, en lui allouant une nouvelle enveloppe de 795 millions d’euros3.
+- France Relance a étendu également le dispositif de la prime à la conversion aux véhicules Crit’Air 32, en lui allouant une nouvelle enveloppe de 795 millions d’euros3.
 
-• Le plan de relance comprend également 100 millions d’euros pour accélérer le déploiement des bornes de recharge sur les aires de services du réseau routier. Ces déploiements ont contribué à l’atteinte de l’objectif national de 100 000 bornes ouvertes au public en 2022.
+- Le plan de relance comprend également 100 millions d’euros pour accélérer le déploiement des bornes de recharge sur les aires de services du réseau routier. Ces déploiements ont contribué à l’atteinte de l’objectif national de 100 000 bornes ouvertes au public en 2022.
 
 ###### Le bonus écologique à l’acquisition ou à la location de véhicules propres (985 millions d’euros)
 
@@ -836,11 +836,11 @@ Le bonus écologique et la prime à la conversion doivent contribuer au respect 
 
 Ces deux dispositifs doivent également contribuer à l’atteinte des objectifs intermédiaires du plan énergie-climat1, soit :
 
-• 7 % de véhicules électriques et 7 % de véhicules hybrides rechargeables dans les ventes de véhicules particuliers neufs en 2023 (objectif atteint dès 2021 avec plus de 8 % entre septembre 2020 et août 2021 pour les véhicules électriques et hybrides rechargeables) ;
+- 7 % de véhicules électriques et 7 % de véhicules hybrides rechargeables dans les ventes de véhicules particuliers neufs en 2023 (objectif atteint dès 2021 avec plus de 8 % entre septembre 2020 et août 2021 pour les véhicules électriques et hybrides rechargeables) ;
 
-• 27 % de véhicules électriques et 11 % de véhicules hybrides rechargeables dans les ventes de véhicules particuliers neufs en 2028 ;
+- 27 % de véhicules électriques et 11 % de véhicules hybrides rechargeables dans les ventes de véhicules particuliers neufs en 2028 ;
 
-• interdiction des ventes de véhicules émettant des gaz à effet de serre en 2035.
+- interdiction des ventes de véhicules émettant des gaz à effet de serre en 2035.
 
 ##### 1.4. Comparaison européenne
 
@@ -982,11 +982,11 @@ Le bonus écologique prend de plus en plus d’ampleur avec une part croissante 
 
 En 2018, le barème du malus2 écologique s’est durci en s’appliquant désormais à toutes les voitures dont les émissions de CO2 sont supérieures ou égales à 120 g/km (en NEDC). Cela s’est ainsi traduit par une augmentation du nombre de véhicules affectés par le malus. Cette politique perdure avec l’article 55 de la loi de finances pour 2021 qui prévoit un durcissement du malus sur plusieurs années. Pour l’année 2022, les évolutions ont été les suivantes :
 
-• application du barème dès 128 gCO2/km (en norme WTP) ;
+- application du barème dès 128 gCO2/km (en norme WTP) ;
 
-• jusqu’à 4 000 euros au-delà de 223 gCO2/km, avec un plafonnement à 50 % du prix TTC du véhicule ;
+- jusqu’à 4 000 euros au-delà de 223 gCO2/km, avec un plafonnement à 50 % du prix TTC du véhicule ;
 
-• création d’un malus sur les véhicules de plus de 1 800 kg, où les kilogrammes excédant 1800 sont soumis à un malus de 10 €/kg les véhicules immatriculés pour la première fois en France, qu’ils soient neufs ou importés. Il est possible d’estimer le montant de cette taxe (dite « taxe sur la masse en ordre de marche » – TMOM) avec le simulateur de service-public.fr.
+- création d’un malus sur les véhicules de plus de 1 800 kg, où les kilogrammes excédant 1800 sont soumis à un malus de 10 €/kg les véhicules immatriculés pour la première fois en France, qu’ils soient neufs ou importés. Il est possible d’estimer le montant de cette taxe (dite « taxe sur la masse en ordre de marche » – TMOM) avec le simulateur de service-public.fr.
 
 [^1]: 1 Avere (2023), « Baromètre national des infrastructures de recharge ouvertes au public », octobre.
 
@@ -1986,15 +1986,15 @@ Comme mentionné précédemment, l’analyse menée dans ce chapitre poursuit tr
 
 De cette analyse, nous relevons les constats suivants :
 
-• Bien que la part de ventes des véhicules électriques en France a fortement augmenté à partir de 2019 en passant de 1,9 % à 13,1 % en 2022, en comparaison avec les autres pays européens, l’augmentation n’est pas plus forte et la position de la France reste médiane, et bien en dessous des pays les plus performants.
+- Bien que la part de ventes des véhicules électriques en France a fortement augmenté à partir de 2019 en passant de 1,9 % à 13,1 % en 2022, en comparaison avec les autres pays européens, l’augmentation n’est pas plus forte et la position de la France reste médiane, et bien en dessous des pays les plus performants.
 
-• Le système bonus-malus favorise les véhicules assemblés en France qui sont moins touchés par le malus, mais cette tendance diminue depuis 2020 et même s’inverse pour les constructeurs français. Pour ces derniers, en 2020, quand l’assemblage a été réalisé en partie en France, le malus net était de 138 euros en moyenne contre 95 euros pour les véhicules assemblés à l’étranger.
+- Le système bonus-malus favorise les véhicules assemblés en France qui sont moins touchés par le malus, mais cette tendance diminue depuis 2020 et même s’inverse pour les constructeurs français. Pour ces derniers, en 2020, quand l’assemblage a été réalisé en partie en France, le malus net était de 138 euros en moyenne contre 95 euros pour les véhicules assemblés à l’étranger.
 
-• En France, une hausse de 1 000 euros du malus serait associée, en moyenne, à une baisse des ventes des véhicules assujettis au malus d’environ 11 % au bout de quelques mois. On estime alors que les émissions des voitures neuves en 2021 seraient 7,9 % plus élevées sans système de malus.
+- En France, une hausse de 1 000 euros du malus serait associée, en moyenne, à une baisse des ventes des véhicules assujettis au malus d’environ 11 % au bout de quelques mois. On estime alors que les émissions des voitures neuves en 2021 seraient 7,9 % plus élevées sans système de malus.
 
-• Il n’a pas été possible d’estimer l’impact du bonus. Sous l’hypothèse de symétrie (c’est-à-dire qu’il génère des effets identiques, mais opposés, à ceux du malus), on estime qu’il contribuerait en 2021 à réduire de 4 % les émissions des voitures neuves en 2021, et à accroitre la part de marché des véhicules électriques de 3,3 points. On peut considérer, de manière approximative, que l’augmentation du bonus générée par le plan de relance représente un sixième (1 000 euros sur les 6 000 euros) du bonus.
+- Il n’a pas été possible d’estimer l’impact du bonus. Sous l’hypothèse de symétrie (c’est-à-dire qu’il génère des effets identiques, mais opposés, à ceux du malus), on estime qu’il contribuerait en 2021 à réduire de 4 % les émissions des voitures neuves en 2021, et à accroitre la part de marché des véhicules électriques de 3,3 points. On peut considérer, de manière approximative, que l’augmentation du bonus générée par le plan de relance représente un sixième (1 000 euros sur les 6 000 euros) du bonus.
 
-• La PAC ne semble pas augmenter la mise au rebut naturel des vieux véhicules, mais agirait sur le verdissement du parc automobile en réduisant la moyenne des émissions de CO2 des véhicules achetés et en augmentant la part des véhicules électriques achetés. En effet, une corrélation est mise en avant dans la régression descriptive, au niveau communal, entre le taux de recours à la PAC et les émissions moyennes de CO2 des véhicules neufs. En moyenne, une hausse de 10 points de pourcentage du taux de recours à la PAC est associée au niveau communal à une baisse de 1,1 g/km de la moyenne des émissions de CO2 des voitures neuves.
+- La PAC ne semble pas augmenter la mise au rebut naturel des vieux véhicules, mais agirait sur le verdissement du parc automobile en réduisant la moyenne des émissions de CO2 des véhicules achetés et en augmentant la part des véhicules électriques achetés. En effet, une corrélation est mise en avant dans la régression descriptive, au niveau communal, entre le taux de recours à la PAC et les émissions moyennes de CO2 des véhicules neufs. En moyenne, une hausse de 10 points de pourcentage du taux de recours à la PAC est associée au niveau communal à une baisse de 1,1 g/km de la moyenne des émissions de CO2 des voitures neuves.
 
 <!-- p. 61 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 61 JANVIER 2024 -->

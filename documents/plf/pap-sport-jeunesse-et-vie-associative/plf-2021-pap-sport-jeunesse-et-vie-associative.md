@@ -2904,9 +2904,7 @@ Tous les membres du groupement participent, par leurs représentants, aux décis
 
 - Le collège des représentants de l’État qui détient 30% des droits de vote ;
 
-- Le collège des représentants du
-
-mouvement sportif qui détient 30% des droits de vote ;
+- Le collège des représentants du mouvement sportif qui détient 30% des droits de vote ;
 
 - Le collège des associations représentant les collectivités territoriales qui détient 30% des droits de vote ;
 
@@ -4522,9 +4520,9 @@ Ses priorités stratégiques pour l’année en cours sont :
 
 - l’amplification du déploiement du label Terre de Jeux (plus de 1 000 communes ou intercommunalités, 76 départements et 7 régions labellisées à l’issue de la première année après son lancement), la labellisation des centres de préparation aux Jeux et le lancement du « club de Paris 2024 » pour mobiliser la population autour des Jeux ;
 
-- • la finalisation du programme des sports et du plan des sites, la définition des stratégies et du modèle de livraison des JOP ;
+- la finalisation du programme des sports et du plan des sites, la définition des stratégies et du modèle de livraison des JOP ;
 
-- • la mise en œuvre opérationnelle du fonds de dotation (pilotage, critères d’éligibilité des projets retenus), de la stratégie « bouger plus » (pour lutter contre la sédentarité) et de la stratégie responsable des achats (accent sur les pratiques les plus avancées en matière d’innovation sociale et environnementale) ;
+- la mise en œuvre opérationnelle du fonds de dotation (pilotage, critères d’éligibilité des projets retenus), de la stratégie « bouger plus » (pour lutter contre la sédentarité) et de la stratégie responsable des achats (accent sur les pratiques les plus avancées en matière d’innovation sociale et environnementale) ;
 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Jeux olympiques et paralympiques 2024 Programme n° 350 133 -->

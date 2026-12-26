@@ -27,8 +27,6 @@ errata: []
 
 # Résultats et gestion
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
@@ -120,8 +118,6 @@ errata: []
 - Annexes — p. 195
 <!-- /sommaire -->
 
-•
-
 <!-- p. 7 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
@@ -156,8 +152,6 @@ La contradiction implique que toutes les constatations et appréciations ressort
 Si l’on excepte les rapports demandés par le Parlement ou par le Premier ministre, la publication d’un rapport est nécessairement précédée par la communication du projet de texte que la Cour se propose de publier aux ministres et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Dans le rapport publié, leurs réponses accompagnent toujours le texte de la Cour.
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Leur rapport d’instruction, comme leurs projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une chambre ou une autre formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles. Il en va de même pour les projets de rapports publics.
-
-⁂
 
 Le projet de rapport soumis à la chambre du conseil a été préparé par une formation interchambres présidée par M. Charpy, président de chambre, puis par Mme Camby, présidente de chambre, et composée de MM. Guibert, Viola, Glimet, Mme Périn, M. Rolland, Mme Soussia, MM. Giannesini, Bouvard, Oseredczuk, Boullanger, Mme Lignot-Leloup, M. Fourrier, conseillers maîtres. Mme Bossière, avocat général, représentait le Procureur général.
 
@@ -293,9 +287,7 @@ La croissance des autres dépenses (+ 31,0 Md€ par rapport à 2021), qui ne re
 
 Enfin, le niveau des engagements n’ayant pas encore donné lieu à paiement rigidifie d’ores-et-déjà la programmation budgétaire et les marges de manœuvre des années à venir. Ce phénomène se caractérise par :
 
-- le recours encore significatif cette année aux reports de crédits
-
-(18,7 Md€ de crédits de paiement, dont 6,0 Md€ sur la mission Plan de relance, et 53,3 Md€ d’autorisations d’engagement sur l’ensemble du budget) ;
+- le recours encore significatif cette année aux reports de crédits (18,7 Md€ de crédits de paiement, dont 6,0 Md€ sur la mission Plan de relance, et 53,3 Md€ d’autorisations d’engagement sur l’ensemble du budget) ;
 
 - une nouvelle progression des restes à payer (214,9 Md€, soit
 
@@ -489,8 +481,6 @@ En l’espèce, au-delà de l’absence d’arrêté du montant définitif des r
 - en comptabilité budgétaire, le report automatique sur 2022 de leur solde pour tous les comptes spéciaux, conformément à l’article 20-I de la Lolf, alors que le projet de loi de règlement pour 2021 prévoyait un report partiel du solde de quatre comptes spéciaux3 qui n’a pas pu être mis en œuvre.
 
 Enfin, l’article 41 de la Lolf dispose : « Le projet de loi de finances de l'année ne peut être mis en discussion devant une assemblée avant le vote par celle-ci, en première lecture, sur le projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année afférent à l'année qui précède celle de la discussion dudit projet de loi de finances. » Dans sa décision n° 2022-847 DC du 29 décembre 2022 relative à la loi de finances pour 2023, le Conseil constitutionnel a considéré que cette disposition avait été respectée, puisque l’Assemblée nationale s’est prononcée par un vote en première lecture sur le projet de loi de règlement de 2021.
-
-•
 
 [^3]: 3 Compte de concours financiers Prêts à des États étrangers, compte de commerce Opérations commerciales des domaines, comptes d’opérations monétaires Émission des monnaies métalliques et Pertes et bénéfices de change.
 
@@ -698,9 +688,7 @@ Enfin, l’amélioration du solde par rapport à la seconde loi de finances rect
 
 + 7,5 Md€ au titre des seules recettes fiscales), principalement en raison d’un cinquième acompte d’impôt sur les sociétés plus élevé que prévu et d’une amélioration du taux de recouvrement de l’impôt sur le revenu ;
 
-- des dépenses du budget général moins élevées que prévu
-
-(- 7,5 Md€), avec une sous-consommation importante de crédits sur certaines missions ;
+- des dépenses du budget général moins élevées que prévu (- 7,5 Md€), avec une sous-consommation importante de crédits sur certaines missions ;
 
 - un solde positif des comptes spéciaux, plus de deux fois supérieur au montant prévu en LFR 2.
 
@@ -924,8 +912,6 @@ La croissance des autres dépenses (31,0 Md€) traduit une progression forte de
 ###### Graphique n° 4 : décomposition de l’évolution des dépenses du budget général de l’État entre 2021 et 2022
 
 Source : Cour des comptes. Note : il a été considéré qu’en 2022, contrairement à 2021, il n’y a pas de dépense de relance et de soutien hors des missions dédiées Plan de relance et Plan d’urgence face à la crise sanitaire
-
-⁂
 
 En trois ans (2019-2022), la progression des dépenses de l’État a atteint près de 110 Md€ (+ 32,6 %). Tandis que la pandémie, qui avait expliqué la forte croissance des dépenses en 2020, s’est considérablement atténuée en 2022, les dépenses du budget général n’ont pas reflué. Aux dépenses d’urgence et de relance de 2020 et 2021 se sont substituées en 2022 les dépenses de soutien aux ménages et aux entreprises pour faire face à l’inflation et à l’augmentation des prix de l’énergie. Elles s’ajoutent à l’augmentation des autres dépenses de l’État, dont la dynamique s’est poursuivie.
 
@@ -1301,8 +1287,6 @@ la BCE33 en 2022 ont provoqué une inversion de tendance. En effet, en 2022, du 
 ###### Graphique n° 11 : primes et décotes depuis 2016, Md€
 
 Source : AFT
-
-⁂
 
 L’année 2022 aura été marquée par des évolutions fortes sur le champ de la dette et de la charge y afférant. Le contexte géopolitique, l’inflation et le resserrement de la politique monétaire ont modifié les dynamiques de demande et engendré un fort ressaut du coût de la dette qui devrait continuer de se matérialiser au moins en 2023. En parallèle, le volume de titres émis sur le marché n’a pas baissé en 2022, compte tenu du maintien à un niveau élevé du déficit annuel à financer, et devrait encore augmenter en 2023, renforçant la question du coût d’opportunité que représente une charge de la dette croissante et de près de 50 Md€.
 
@@ -1813,8 +1797,6 @@ LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 En revanche, les retenues à la source sur les revenus distribués ainsi que les droits de donation diminuent fortement (respectivement - 22,3 % et - 13,4 %), après une année 2021 exceptionnelle au cours de laquelle un phénomène de rattrapage avait été observé après la pandémie.
 
-⁂
-
 La progression encore marquée des recettes fiscales nettes en 2022, mais surtout les écarts très importants entre les prévisions de la dernière loi de finances rectificative et l’exécution montrent la nécessité d’améliorer les prévisions de recettes fiscales. Ils appellent des précisions relatives aux sources des écarts d’estimations de recettes fiscales pour les principaux impôts, qui devront figurer à l’appui des prochaines lois de finances rectificatives. Plus généralement, des analyses détaillées des écarts entre prévisions et exécution devraient être publiées chaque année, comme la Cour l’avait déjà recommandé dans un référé de 2013.
 
 ## II - Des recettes non fiscales en augmentation, des recettes de fonds de concours et d’attributions de produits en légère diminution
@@ -1882,17 +1864,13 @@ L’évolution des recettes diverses (+ 1,1 Md€) résulte de plusieurs variati
 
 - l’augmentation du montant versé par l’UE au titre de la Facilité pour la reprise et la résilience (+ 2,3 Md€) ;
 
-- la rémunération de la garantie que l'État apporte au Fonds d’épargne
-
-(+ 0,3 Md€) ;
+- la rémunération de la garantie que l'État apporte au Fonds d’épargne (+ 0,3 Md€) ;
 
 - les reversements constatés dans le budget au titre des procédures de soutien financier au commerce extérieur (+ 0,3 Md€) ;
 
 - des reliquats perçus de la part du Fonds européen de développement régional (Feder) au titre d’anciennes programmations (+ 0,3 Md€) ;
 
-- l’absence de recette au titre de reversements prévus en loi de finances
-
-(- 1,0 Md€) ;
+- l’absence de recette au titre de reversements prévus en loi de finances (- 1,0 Md€) ;
 
 - et la diminution des recettes encaissées au titre des commissions des prêts garantis par l’État (PGE) par l’État (- 1,2 Md€).
 
@@ -1913,9 +1891,7 @@ Cet écart s’explique par des recettes supplémentaires rattachées aux progra
 
 - le programme 203 – Infrastructures et services de transports de la mission Écologie, développement et mobilités durables (+ 0,4 Md€), en particulier au titre des participations au financement d'études et d'infrastructures dans le domaine des transports ;
 
-- le programme 146 – Équipement des forces de la mission Défense
-
-(+ 0,2 Md€ avec notamment la vente d’avions Rafale) ;
+- le programme 146 – Équipement des forces de la mission Défense (+ 0,2 Md€ avec notamment la vente d’avions Rafale) ;
 
 - le programme 204 – Prévention, sécurité sanitaire et offre de soins de la mission Santé (+ 0,2 Md€ attribuables à la participation de Santé publique France au financement de la lutte contre la Covid-19) ;
 
@@ -3464,8 +3440,6 @@ L’État a par ailleurs fait bénéficier les communes, les EPCI et les départ
 Enfin, dans le contexte de l’accélération de l’inflation, la LFR 1 de 2022 a créé trois nouveaux PSR ayant notamment pour objet de procurer un soutien financier aux communes et aux EPCI pour faire face à l’augmentation des prix de l’énergie et à la revalorisation du point d’indice de la fonction publique, ainsi qu’aux départements pour la revalorisation exceptionnelle du RSA. Les dépenses correspondantes (soit 0,23 Md€) expliquent à elles seules le dépassement de la norme pluriannuelle de dépenses en 2022.
 
 En 2023, les concours de l’État relatifs au prix de l’énergie et à la revalorisation du point d’indice connaîtront une forte augmentation. La LFI 2023 a en effet prévu 1,93 Md€ de PSR à ce titre (dont 0,43 Md€ pour 2022 et 1,5 Md€ pour 2023). Ce soutien a été étendu des seules communes et EPCI à l’ensemble des collectivités. Les conditions d’éligibilité ont par ailleurs été assouplies. Les autres soutiens exceptionnels (Covid, revalorisation du RSA) n’ont pas été reconduits.
-
-⁂
 
 Dans son rapport public annuel de 2023 consacré à la décentralisation, la Cour a appelé à redéfinir le mode de financement des collectivités, qui apparaît inadapté à plusieurs titres (des produits fiscaux de moins en moins liés aux territoires et aux compétences exercées, des dotations de l’État complexes dont l’effet péréquateur entre collectivités est insuffisant). Dans cet objectif, elle a préconisé un recentrage de la totalité des impôts locaux sur les communes et leurs groupements afin d’en renforcer l’autonomie et la responsabilité, l’affectation aux départements d’une dotation d’action sociale et d’une part de la fiscalité nationale afin de leur permettre de mieux assumer leurs dépenses sociales et l’affectation aux régions d’une part accrue de la fiscalité nationale économique (TVA et impôt sur les sociétés), en phase avec leurs compétences.
 

@@ -308,14 +308,14 @@ La notion d’opérateur de l’État structure le cadre de gouvernance budgéta
 
 - un financement assuré majoritairement par l’État directement sous forme de subventions ou indirectement via des ressources affectées, notamment fiscales. Ceci n’exclut pas la possibilité pour l’opérateur d’exercer des activités marchandes à titre subsidiaire ;
 
-#### • un contrôle direct par l’État qui ne se limite pas à un contrôle budgétaire ou économique et financier mais doit relever de l’exercice d’une tutelle ayant capacité à orienter les décisions stratégiques, que cette faculté s’accompagne ou non de la participation au conseil d’administration.
+- un contrôle direct par l’État qui ne se limite pas à un contrôle budgétaire ou économique et financier mais doit relever de l’exercice d’une tutelle ayant capacité à orienter les décisions stratégiques, que cette faculté s’accompagne ou non de la participation au conseil d’administration.
 
 <!-- p. 13 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 13 -->
 
 #### Il est également possible de qualifier d’opérateur de l’État un organisme ne répondant pas à tous les critères ci-dessus, mais considéré comme porteur d’enjeux importants pour l’État. Ainsi, d’autres critères peuvent être pris en compte, tels que :
 
-#### • le poids de l’organisme dans les crédits ou la réalisation des objectifs du ou des programmes qui le financent ;
+- le poids de l’organisme dans les crédits ou la réalisation des objectifs du ou des programmes qui le financent ;
 
 - l’exploitation ou l’occupation de biens patrimoniaux remis en dotation ou mis à disposition par l’État ;
 
@@ -369,7 +369,7 @@ En 2025, le périmètre des opérateurs de l’État s’établit à 434 entité
 
 - le GIP « France enfance protégée », retiré de la liste des opérateurs du PLF 2025 à la suite d’un accord en ce sens entre le Gouvernement et l’Association des départements de France (ADF) ;
 
-#### • la communauté d’universités et d’établissements Paris-Lumières et la communauté d’universités et d’établissements HESAM (Hautes Études en Sciences Arts et Metiers), suite à leur dissolution.
+- la communauté d’universités et d’établissements Paris-Lumières et la communauté d’universités et d’établissements HESAM (Hautes Études en Sciences Arts et Metiers), suite à leur dissolution.
 
 #### DIVERSITE ET HETEROGENEITE DU PAYSAGE DES OPERATEURS DE L’ÉTAT
 

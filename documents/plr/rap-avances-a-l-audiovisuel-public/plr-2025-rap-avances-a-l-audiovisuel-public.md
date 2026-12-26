@@ -1210,11 +1210,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation des CP 2026 sur engagements non couverts au 31/12/2025 (P5) Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1733,11 +1729,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation des CP 2026 sur engagements non couverts au 31/12/2025 (P5) Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2378,11 +2370,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation des CP 2026 sur engagements non couverts au 31/12/2025 (P5) Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2557,11 +2545,11 @@ France 24
 
 Pour France 24, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus).
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
-→ Maghreboscope
+- Maghreboscope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
@@ -2569,7 +2557,7 @@ RFI
 
 Pour RFI, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus), public cible de la radio.
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables pour différentes propositions évaluant l’expertise, l’objectivité et la référence de RFI.
 
@@ -2648,7 +2636,7 @@ Le pourcentage de notoriété totale est obtenu en divisant le nombre de répond
 
 En 2025, tous médias et toutes langues confondues, France Médias Monde a enregistré 278,1 millions de contacts hebdomadaires en forte hausse par rapport à 2024 (+24,1 millions de contacts soit +9 % par rapport à 2024). Parmi ces 278,1 millions, le groupe enregistre 183,8 millions de téléspectateurs et auditeurs hebdomadaires (+4,7 millions par rapport à 2024) et 94,3 millions d’utilisateurs sur les offres numériques tous environnements confondus (+19,4 millions par rapport à 2024). La dynamique des audiences numériques, fruit de l’adaptation des contenus de FMM aux différents usages et plateformes (dont Facebook en nette reprise) permet au groupe de réaliser un record sur cet indicateur. Par média, la répartition se décompose comme suit :
 
-##### • 105,0 millions de contacts en broadcast et en numérique pour RFI contre 98,5 millions en 2024 ; • 153,7 millions de contacts en broadcast et en numérique pour France 24 contre 136,8 millions en 2024 ; • 10,7 millions de contacts en broadcast et en numérique pour MCD, stable par rapport à 2024 ;
+- 105,0 millions de contacts en broadcast et en numérique pour RFI contre 98,5 millions en 2024 ; • 153,7 millions de contacts en broadcast et en numérique pour France 24 contre 136,8 millions en 2024 ; • 10,7 millions de contacts en broadcast et en numérique pour MCD, stable par rapport à 2024 ;
 
 - auxquels s’ajoutent 13,3 millions de contacts numériques (contre 9,5 millions par rapport à 2024) pour les offres numériques InfoMigrants, ENTR et ZOA (nouvelle offre numérique panafricaine).
 
@@ -3211,11 +3199,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation des CP 2026 sur engagements non couverts au 31/12/2025 (P5) Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3768,11 +3752,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation des CP 2026 sur engagements non couverts au 31/12/2025 (P5) Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4351,11 +4331,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation des CP 2026 sur engagements non couverts au 31/12/2025 (P5) Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4629,11 +4605,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

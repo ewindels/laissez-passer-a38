@@ -1358,7 +1358,9 @@ DÉPENSES D’INTERVENTION
 
 Les crédits inscrits en LFI 2012 étaient de 1 107,6 M€ en autorisations d’engagement et de 1 112,6 M€ en crédits de paiement. L’exécution s’établit à 1 365 M€ en autorisations d’engagement et 1 372,1 M€ en crédits de paiement.
 
-Ces crédits couvrent la participation de l’État : ● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant de 1 216,7 M€ en autorisations d’engagement et en crédits de paiement au financement :
+Ces crédits couvrent la participation de l’État :
+
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant de 1 216,7 M€ en autorisations d’engagement et en crédits de paiement au financement :
 
 -du régime de solidarité d'indemnisation du chômage pour un montant de 851,6 M€ en autorisations d’engagement et en crédits de paiement au titre des seules dépenses d’intervention ; - des allocations en faveur des demandeurs d’emploi en formation (AFDEF) et de la rémunération de fin de formation (R2F) pour un montant de 179,6 M€ en autorisations d’engagement et en crédits de paiement ; - des allocations équivalent retraite (AER) et allocations transitoires de solidarité (ATS) pour un montant de 143,3 M€ en autorisations d’engagement et en crédits de paiement ;
 
@@ -1389,7 +1391,9 @@ Le Fonds de solidarité rassemble les moyens de financement des allocations de s
 
 * Cette dépense se base sur les prévisions de dépenses d’allocations établies par Pôle emploi au 7 décembre 2012. Les crédits inscrits en LFI 2012 s’élevaient à 905,9 M€ en autorisations d’engagement et en crédits de paiement. Les crédits versés en 2012 au Fonds de solidarité s’établissent au total à 851,6 M€. Cette dépense correspond au montant de la LFI minoré de la réserve de précaution constituée en début d’exercice.
 
-Les éléments de justification, par dispositif, de la participation de l'État au financement du régime de solidarité d'indemnisation du chômage sont détaillés ci-après. ● (A) L’allocation de solidarité spécifique (ASS)
+Les éléments de justification, par dispositif, de la participation de l'État au financement du régime de solidarité d'indemnisation du chômage sont détaillés ci-après.
+
+- (A) L’allocation de solidarité spécifique (ASS)
 
 <!-- tableau id=p042-t436 pages=42 -->
 | Allocation de solidarité spécifique (ASS) | LFI 2012 | Réalisé 2012 |
@@ -1399,7 +1403,9 @@ Les éléments de justification, par dispositif, de la participation de l'État 
 | Montants des allocations (3) = (1) x (2) x 365 | 2 150,66 M€ | 2 090,71 M€ |
 <!-- /tableau -->
 
-Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’ASS en 2012 ont passé 349 jours en moyenne dans le dispositif, soit 397 000 allocataires mandatés. La dépense réelle 2012 s’établit à 2 090,7 M€ soit environ 60 M€ en-deçà des crédits prévus en LFI. Cette sous-consommation s’explique principalement par une légère surestimation du nombre de bénéficiaires de l’allocation en prévision initiale. L’ASS connaît une progression du nombre de bénéficiaires par rapport à 2011, passant de 367 401 à 379 355 sur l’année, le rythme des admissions s’étant accéléré sur la fin de l’année. ● (B) L’allocation équivalent retraite (AER)
+Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’ASS en 2012 ont passé 349 jours en moyenne dans le dispositif, soit 397 000 allocataires mandatés. La dépense réelle 2012 s’établit à 2 090,7 M€ soit environ 60 M€ en-deçà des crédits prévus en LFI. Cette sous-consommation s’explique principalement par une légère surestimation du nombre de bénéficiaires de l’allocation en prévision initiale. L’ASS connaît une progression du nombre de bénéficiaires par rapport à 2011, passant de 367 401 à 379 355 sur l’année, le rythme des admissions s’étant accéléré sur la fin de l’année.
+
+- (B) L’allocation équivalent retraite (AER)
 
 <!-- tableau id=p042-t643 pages=42 -->
 | Allocation équivalent retraite (AER) (Stock antérieur à 2009 uniquement) | LFI 2012 | Réalisé 2012 |
@@ -1414,7 +1420,7 @@ Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’a
 <!-- p. 43 -->
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 43 -->
 
-### ● (C) L’allocation de fin de formation (AFF)
+### (C) L’allocation de fin de formation (AFF)
 
 <!-- tableau id=p043-t143 pages=43 -->
 ● (C) L’allocation de fin de formation (AFF)
@@ -1426,7 +1432,9 @@ Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’a
 | Montants des allocations (3) = (1) x (2) x 365 | 17,41 M€ | 11,2 M€ |
 <!-- /tableau -->
 
-Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’AFF en 2012 ont passé 283 jours en moyenne dans le dispositif, soit 2 370 allocataires mandatés. L’écart à la prévision initiale sur ce dispositif s’explique par un double phénomène. D’une part, une diminution plus lente que prévue du stock de bénéficiaires de l’AFF. En effet, il peut exister un délai important entre le fait générateur d’ouverture des droits (l’engagement ferme à suivre une formation) et l’entrée effective en AFF, qui n’a lieu qu’après extinction des droits à l’assurance chômage. Ce délai moyen, estimé à 9 mois, explique le niveau relativement important du stock de bénéficiaires un an après la suppression de la mesure. Une surestimation du taux journalier moyen des allocations payées aux bénéficiaires a toutefois compensé l’effet stock, générant in fine une moindre dépense sur cette allocation. ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
+Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’AFF en 2012 ont passé 283 jours en moyenne dans le dispositif, soit 2 370 allocataires mandatés. L’écart à la prévision initiale sur ce dispositif s’explique par un double phénomène. D’une part, une diminution plus lente que prévue du stock de bénéficiaires de l’AFF. En effet, il peut exister un délai important entre le fait générateur d’ouverture des droits (l’engagement ferme à suivre une formation) et l’entrée effective en AFF, qui n’a lieu qu’après extinction des droits à l’assurance chômage. Ce délai moyen, estimé à 9 mois, explique le niveau relativement important du stock de bénéficiaires un an après la suppression de la mesure. Une surestimation du taux journalier moyen des allocations payées aux bénéficiaires a toutefois compensé l’effet stock, générant in fine une moindre dépense sur cette allocation.
+
+- (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 <!-- tableau id=p043-t394 pages=43 -->
 | ASS-ACCRE | LFI 2012 | Réalisé 2012 |
@@ -1436,7 +1444,9 @@ Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’a
 | Montants des allocations (3) = (1) x (2) x 365 | 32,90 M€ | 39,52 M€ |
 <!-- /tableau -->
 
-Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’ASS-ACCRE en 2012 ont passé 346 jours en moyenne dans le dispositif, soit 7 322 allocataires mandatés. L’écart à la prévision initiale sur ce dispositif s’explique par une sous-estimation du nombre de bénéficiaires de ASS-ACCRE, dont la croissance constatée depuis la fin 2009 s’est poursuivie durant l’année 2011. ● (E) Intéressement ASS
+Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’ASS-ACCRE en 2012 ont passé 346 jours en moyenne dans le dispositif, soit 7 322 allocataires mandatés. L’écart à la prévision initiale sur ce dispositif s’explique par une sous-estimation du nombre de bénéficiaires de ASS-ACCRE, dont la croissance constatée depuis la fin 2009 s’est poursuivie durant l’année 2011.
+
+- (E) Intéressement ASS
 
 <!-- tableau id=p043-t565 pages=43 -->
 | Intéressement ASS | LFI 2012 | Réalisé 2012 |
@@ -1451,7 +1461,7 @@ Les effectifs (nombre d’allocataires mandatés) (1), le taux journalier moyen 
 <!-- p. 44 -->
 <!-- entete-page: 44 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-### ● (F) L’allocation fonds intermittents
+### (F) L’allocation fonds intermittents
 
 <!-- tableau id=p044-t143 pages=44 -->
 ● (F) L’allocation fonds intermittents
@@ -1468,7 +1478,9 @@ Les effectifs (nombre d’allocataires mandatés) (1), le taux journalier moyen 
 | Coût total Allocation fonds intermittents | 14,87 M€ | 8,35 M€ |
 <!-- /tableau -->
 
-Le taux journalier moyen (2) et (4) ainsi que le montant total versé au titre de l’allocation (3) et (6) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) et (4) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’APS en 2012 ont passé 257 jours en moyenne dans le dispositif, soit 120 allocataires mandatés. Les bénéficiaires de l’AFD en 2012 ont passé 164 jours en moyenne dans le dispositif, soit 1 474  allocataires mandatés. La sous-consommation des crédits concernant ces allocations tient à  la surévaluation du nombre de bénéficiaires. ● (G) La prime de Noël
+Le taux journalier moyen (2) et (4) ainsi que le montant total versé au titre de l’allocation (3) et (6) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) et (4) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’APS en 2012 ont passé 257 jours en moyenne dans le dispositif, soit 120 allocataires mandatés. Les bénéficiaires de l’AFD en 2012 ont passé 164 jours en moyenne dans le dispositif, soit 1 474  allocataires mandatés. La sous-consommation des crédits concernant ces allocations tient à  la surévaluation du nombre de bénéficiaires.
+
+- (G) La prime de Noël
 
 La prime de Noël 2012 concerne certains bénéficiaires de minima sociaux, notamment pour le programme 102 ceux percevant l’allocation de solidarité spécifique (ASS), l’allocation équivalent retraite (AER), et l’allocation transitoire de solidarité (ATS). La dépense s’est élevée à 74,53 M€ en 2012 dont 71,94 M€ relevant directement du périmètre du fonds de solidarité (l’AER 2009 et l’AER 2010 ainsi que l’ATS relevant d’une gestion directe de Pôle emploi).
 
@@ -1500,7 +1512,9 @@ L’écart entre LFI et l’exécution 2012 résulte notamment d’une actualisa
 
 Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI.
 
-Cette dépense constitue un transfert aux ménages. ● La rémunération de fin de formation (R2F)
+Cette dépense constitue un transfert aux ménages.
+
+- La rémunération de fin de formation (R2F)
 
 Le dispositif  AFDEF a été supprimé à compter du 31 décembre 2010. L’incitation des demandeurs d’emplois à entrer en formation a pris la forme, à compter du 1er janvier 2011 et pour la seule année 2011, d’une rémunération de fin de formation (R2F).
 
@@ -1556,7 +1570,9 @@ Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’a
 
 Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’AER en 2012 ont passé 362 jours en moyenne dans le dispositif, soit 9 715 allocataires mandatés.
 
-Cette dépense constitue un transfert aux ménages. ● L’allocation transitoire de solidarité (ATS)
+Cette dépense constitue un transfert aux ménages.
+
+- L’allocation transitoire de solidarité (ATS)
 
 Le dispositif d’AER n’enregistre plus d’entrées depuis le 1er janvier 2011. Toutefois, la loi du 9 novembre 2010 portant réforme des retraites (article 106) prévoit que les demandeurs d’emploi qui bénéficient au 31 décembre 2010 de l’AER continuent d’en bénéficier jusqu’au nouvel âge de la retraite. A ce titre, l’allocation transitoire de solidarité (ATS) a été mise en place, à titre dérogatoire et ciblé.
 
@@ -1577,7 +1593,7 @@ Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’a
 
 Cette dépense constitue un transfert aux ménages.
 
-### ● Prime de Noël
+### Prime de Noël
 
 Au-delà du volet de la prime de Noël financée par le fonds de solidarité (cf supra), un versement est intervenu au titre de cette prime pour deux allocations de solidarité :
 
@@ -1810,13 +1826,13 @@ DÉPENSES D’INTERVENTION
 
 La dotation inscrite en LFI pour 2012 s’établissait à 2 799,8 M€ en autorisations d’engagement et à 2 749,3 M€ en crédits de paiement au titre des crédits d’intervention de cette action du programme 102. La consommation finale au titre des dépenses d’intervention de cette action s’établit à 3 102,3 M€ en autorisations d’engagement et à 2 749,0 M en crédits de paiement. Toutefois, après retraitement des opérations de retrait d’engagement d’années antérieures et des erreurs d’imputation, la consommation s’élève à 3 103,6 M€ en autorisations d’engagement et 2 747,2 M€ en crédits de paiement. Ces crédits couvrent la participation de l’État :
 
-### ● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés »
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés »
 
 - aux contrats uniques d’insertion ;
 
 - aux contrats aidés en faveur des départements d’outre-mer ;
 
-### ● au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté »
+- au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté »
 
 - de l’accompagnement renforcé des jeunes vers l’emploi ;
 
@@ -1954,7 +1970,9 @@ Initialement prévue au 1er janvier 2013, la mise en œuvre du dispositif a ét�
 
 ### 4 - LES CONTRATS AIDÉS D’OUTRE-MER
 
-La gestion des contrats aidés d’outre-mer a été confiée au ministère chargé de l’emploi à compter du 1er janvier 2008. Les crédits prévus en LFI 2012 au titre de ces dispositifs s’établissaient à 44,5 M€ en autorisations d’engagement et 54,05 M€ en crédits de paiement. La dépense s’est élevée à 32,97 M€ en autorisations d’engagement et à 34,26 M€ en crédits de paiement. ● Le contrat d’accès à l’emploi (CAE DOM)
+La gestion des contrats aidés d’outre-mer a été confiée au ministère chargé de l’emploi à compter du 1er janvier 2008. Les crédits prévus en LFI 2012 au titre de ces dispositifs s’établissaient à 44,5 M€ en autorisations d’engagement et 54,05 M€ en crédits de paiement. La dépense s’est élevée à 32,97 M€ en autorisations d’engagement et à 34,26 M€ en crédits de paiement.
+
+- Le contrat d’accès à l’emploi (CAE DOM)
 
 Le CAE DOM est une mesure permettant aux employeurs des départements d’outre-mer (ainsi que de Saint-Martin, de Saint-Barthélemy et Saint-Pierre-et-Miquelon) de bénéficier, en contrepartie du recrutement de salariés provenant des publics prioritaires de la politique de l’emploi, d’une exonération des cotisations patronales de sécurité sociale et d’une prime mensuelle, dont le montant varie selon l’éloignement de l’emploi du bénéficiaire du contrat.
 
@@ -1964,13 +1982,17 @@ La consommation des crédits en 2012 s’élève à 14,2 M€ en autorisations d
 
 La dépense réelle de l’agence de service et de paiement (ASP), organisme gestionnaire du dispositif, à l’exception de St Pierre et Miquelon, s’établit à 13,26 M€ en 2012.
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le contrat emploi-solidarité (CES)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le contrat emploi-solidarité (CES)
 
 Le CES a été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand), sauf à Mayotte où il subsiste en vertu de l’article L.322-1 du code du travail applicable dans cette collectivité. Ce dispositif est remplacé en 2012 par le CAE de droit commun.
 
 La dépense s’élève en 2012 à 7,88 M€ en autorisations d’engagement et 9,34 M€ en crédits de paiement, pour une budgétisation initiale de 10,28 M€ en autorisations d’engagement et 13,82 M€ en crédits de paiement. La dépense de l’Agence de service et de paiement (ASP), organisme gestionnaire du dispositif, s’établit à 8,2 M€ en 2012.
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le contrat emploi-consolidé (CEC)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le contrat emploi-consolidé (CEC)
 
 Le CEC est maintenu applicable, d’une part, dans les DOM et Saint-Pierre-et-Miquelon par l'art 47-III de la loi du 18 janvier 2005, jusqu’au 31 décembre 2005, et, d’autre part, à Mayotte en vertu de l’article L.322-7 du code du travail applicable à cette collectivité. Ce contrat a également été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand), sauf à Mayotte, où il subsiste en vertu de l’article L.322-1 du code du travail applicable dans cette collectivité. Ce dispositif est remplacé en 2012 par le CAE de droit commun.
 
@@ -1979,13 +2001,17 @@ Le CEC est maintenu applicable, d’une part, dans les DOM et Saint-Pierre-et-Mi
 
 La dépense 2012 s’élève à 0,95 M€ en autorisations d’engagement et en crédits de paiement, pour une budgétisation initiale de 0,98 M€ en autorisations d’engagement et en crédits de paiement.
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le congé de solidarité
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le congé de solidarité
 
 Le congé de solidarité a été mis en place par l’article 15 de la loi n° 2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer modifié par la loi n°2003-660 du 21 juillet 2003 de programme pour l’outre-mer et a pour objectif de favoriser l’embauche de jeunes de moins de 30 ans par la cessation d’activité de salariés âgés de plus de 55 ans. Des conventions conclues, d’une part, entre l’État, les collectivités locales, les organisations syndicales d’employeurs et de salariés représentatives dans le département (convention-cadre), et, d’autre part, entre l’État et l’employeur, définissent les conditions de financement et de mise en œuvre de ce dispositif. Les entrées en congé de solidarité sont supprimées depuis le 1er janvier 2008.
 
 La dépense, qui relève d’une gestion déconcentrée, s’établit à 9,4 M€ en autorisations d’engagement et 9,2 M€ en crédits de paiement, soit un dépassement de l’enveloppe initiale, prévue en LFI pour 2012 à hauteur de 7,4 M€ en autorisations d’engagement et de 7,8 M€ en crédits de paiement. Elle concerne trois départements d’outre-mer : la Martinique, la Guadeloupe et La Réunion.
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le stage de formation et d’insertion professionnelle (SFIP)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le stage de formation et d’insertion professionnelle (SFIP)
 
 Le SFIP, applicable à Mayotte et à Saint-Pierre-et-Miquelon, est un stage d’insertion et de formation à l’emploi pour les publics éloignés de l’emploi.
 
@@ -4096,13 +4122,11 @@ Au-delà de la ressource de la loi de finances, cette dépense a été couverte 
 
 Elle couvre la participation de l’État aux dispositifs suivants:
 
-● au niveau de la sous action 1 : « : anticipation des mutations et gestion active des ressources humaines» :
+- au niveau de la sous action 1 : « : anticipation des mutations et gestion active des ressources humaines» :
 
-- développement de l’emploi et des ressources humaines à hauteur de 71,9 M€ en autorisations d’engagement
+- développement de l’emploi et des ressources humaines à hauteur de 71,9 M€ en autorisations d’engagement (67,7 M€ après prise en compte des retraits d’engagement) et 65 M€ en crédits de paiement.
 
-(67,7 M€ après prise en compte des retraits d’engagement) et 65 M€ en crédits de paiement.
-
-● au niveau de la sous action 2 : « implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés » :
+- au niveau de la sous action 2 : « implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés » :
 
 - les dispositifs de mesures d’âge à hauteur de 100,2 M€ en autorisations d’engagement et 100,3 M€ en crédits de paiement ;
 
@@ -4298,7 +4322,7 @@ L’écart entre prévision et exécution s’explique par un recours croissant 
 
 Au-delà des seules revalorisations des taux d’indemnisation de l’activité partielle (AS et APLD) mentionnées ci-dessus, deux réformes de l’activité partielle ont été lancées lors du 1er trimestre et 3e trimestre 2012.
 
-● Pour la réforme du premier trimestre, deux accords nationaux interprofessionnels et trois décrets ont été pris afin de :
+- Pour la réforme du premier trimestre, deux accords nationaux interprofessionnels et trois décrets ont été pris afin de :
 
 - supprimer l’autorisation administrative préalable. Désormais, l’employeur place ses salariés en activité partielle et ce n’est qu’a posteriori (lors de la 1ère demande d’indemnisation) que l’administration après instruction du dossier rend sa décision ;
 
@@ -4311,7 +4335,7 @@ Afin d’apprécier les effets de cette réforme, un rapport a été demandé à
 <!-- p. 116 -->
 <!-- entete-page: 116 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-● A l’issue d’une réunion organisée entre l’État et les partenaires sociaux le 1er octobre 2012, les deux mesures suivantes ont été prises :
+- A l’issue d’une réunion organisée entre l’État et les partenaires sociaux le 1er octobre 2012, les deux mesures suivantes ont été prises :
 
 - rétablir une autorisation administrative préalable pour sécuriser les entreprises dans le recours à l’activité partielle ;
 
@@ -4522,7 +4546,7 @@ Au-delà de la ressource de la loi de finances, cette dépense a été couverte 
 
 Ces crédits ont été utilisés pour couvrir la participation de l’État dans les dispositifs suivants :
 
-● au niveau de la sous action 1 : «reconnaissance des compétences acquises par les personnes » :
+- au niveau de la sous action 1 : «reconnaissance des compétences acquises par les personnes » :
 
 - la politique de certification mise en œuvre par l’AFPA, à hauteur de 2,3 M€ en autorisations d’engagement et 2,6 M€ en crédits de paiement ;
 
@@ -4531,7 +4555,7 @@ Ces crédits ont été utilisés pour couvrir la participation de l’État dans
 <!-- p. 121 -->
 <!-- entete-page: PLR 2012 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 121 -->
 
-### ● au niveau de la sous action 2 : « amélioration de l’accès à la qualification par le développement de l’alternance et de la certification » :
+- au niveau de la sous action 2 : « amélioration de l’accès à la qualification par le développement de l’alternance et de la certification » :
 
 - les dispositifs de développement de l’alternance à tous les âges, à hauteur de 1 122 M€ en autorisations d’engagement et 1 122,3 M€ en crédits de paiement ;
 
@@ -4720,7 +4744,9 @@ Les crédits prévus au titre de ce dispositif en LFI pour 2012 étaient de 7 M�
 
 La dépense s’est établie à 11 M€ en autorisations d’engagement et en crédits de paiement.
 
-Cette dépense constitue, en nomenclature, un transfert aux entreprises et aux autres collectivités. ● Compétences clés
+Cette dépense constitue, en nomenclature, un transfert aux entreprises et aux autres collectivités.
+
+- Compétences clés
 
 Les dépenses au titre des Compétences clés relèvent du titre 3 mais des erreurs dans l’imputation de cette dépense conduisent à une consommation en titre 6 à hauteur de 24 M€ en autorisations d’engagement et de 19 M€ en crédits de paiement.
 
@@ -4873,11 +4899,11 @@ Les dépenses d’intervention 2012 au titre de cette action se sont élevées �
 
 Ces crédits couvrent la participation de l’État aux dispositifs suivants :
 
-### ● au niveau de la sous action 1 : « baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emplois» :
+- au niveau de la sous action 1 : « baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emplois» :
 
 - les exonérations spécifiques en fonction des territoires ou des secteurs d’activité, à hauteur de 180,4 M€ en autorisations d’engagement et en crédits de paiement ;
 
-● au niveau de la sous action 2 : « promotion de l’activité » :
+- au niveau de la sous action 2 : « promotion de l’activité » :
 
 - les aides à la création et à la reprise d’entreprise à hauteur de 58,2 M€ en autorisations d’engagement et de
 
@@ -5085,7 +5111,7 @@ Les dispositifs relatifs à la création d’entreprise outre-mer sont les suiva
 
 L’exécution de la dépense 2012, en crédits d’intervention, s’élève à 2,2 M€ en autorisations d’engagement et 2,3 M€ en crédits de paiement pour une budgétisation initiale en LFI 2012 de 2,3 M€ en autorisations d’engagement et en crédits de paiement. Par type d’aide, la justification se décline de la façon suivante :
 
-### ● Le projet initiative jeune (PIJ création)
+### Le projet initiative jeune (PIJ création)
 
 Le dispositif du PIJ création consiste en une aide financière en capital, exonérée de charge sociale ou fiscale. Le montant maximum de l’aide est de 7 317 €. Le montant de l’aide est déterminé en fonction des caractéristiques financières du projet et du nombre de personnes physiques bénéficiaires de l’aide (plusieurs associés peuvent, s’ils remplissent les conditions, bénéficier chacun de l’aide).
 
@@ -5110,7 +5136,7 @@ Source données ASP
 <!-- p. 133 -->
 <!-- entete-page: PLR 2012 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 133 -->
 
-### ● Les primes à la création d’emploi (PCE)
+### Les primes à la création d’emploi (PCE)
 
 Ces primes sont versées aux employeurs dans les départements d’outre-mer, à Saint-Pierre et Miquelon et à Mayotte, après agrément préfectoral, pour chaque emploi créé par les entreprises remplissant les conditions d’entrée dans le dispositif. Le montant total de l’aide est de 34 650 € avec des versements dégressifs sur dix ans. La dépense s’établit à 0,4 M€ en autorisations d’engagement et en crédits de paiement pour une budgétisation initiale de 0,8 M€ en autorisations d’engagement et crédits de paiement.
 

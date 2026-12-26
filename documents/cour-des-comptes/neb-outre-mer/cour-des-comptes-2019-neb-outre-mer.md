@@ -249,7 +249,9 @@ Outre le P138 et la réforme des exonérations de charges patronales, cette ress
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-• le fonds exceptionnel d’investissement (FEI) est augmenté de 70 M€ en AE et 29 M€ en CP ; • les contrats de convergence et de transformation (CCT) – qui reprennent les engagements des contrats de plan État-région, des contrats de développement et des contrats de projets –sont dotés d’une enveloppe supplémentaire de 23 M€ en AE et 7 M€ en CP ; • le soutien de l’Agence française de développement (AFD) aux investissements des acteurs publics pour lutter contre le changement climatique (« fonds vert ») est augmenté de 15 M€ en AE et 12 M€ en CP.
+- le fonds exceptionnel d’investissement (FEI) est augmenté de 70 M€ en AE et 29 M€ en CP ;
+- les contrats de convergence et de transformation (CCT) – qui reprennent les engagements des contrats de plan État-région, des contrats de développement et des contrats de projets –sont dotés d’une enveloppe supplémentaire de 23 M€ en AE et 7 M€ en CP ;
+- le soutien de l’Agence française de développement (AFD) aux investissements des acteurs publics pour lutter contre le changement climatique (« fonds vert ») est augmenté de 15 M€ en AE et 12 M€ en CP.
 
 À noter enfin que la mesure de périmètre issue de la suppression des deux dépenses fiscales porte sur 170 M€ en AE, mais 120 M€ en CP. En effet, à compter du 1er janvier 2019 l’État a repris la gestion du RSA en Guyane, dont le coût pesait fortement sur les finances de la collectivité territoriale, le différentiel de 50 M€, a été affecté pour la seule année 2019 à la compensation de cette recentralisation du RSA Guyane.
 
@@ -929,8 +931,6 @@ P123 – Exécution de l’action 1
 | Total | 222,04 | 147,74 | -74,30 | 219,55 | 171,64 | -47,92 |
 <!-- /tableau -->
 
-➔
-
 Source : Cour des comptes, d'après Chorus
 
 Plusieurs déterminants des retards de consommation ont été identifiés. Des « plateformes d’ingénierie » ont été mises en place à Mayotte et en Guyane afin d’accompagner les collectivités locales présentant des insuffisances en matière d’ingénierie. Le PLF 2020 prévoit par ailleurs d’ouvrir 7 M€ sur le P123 en vue de renforcer les moyens d’ingénierie à disposition des directions de l'environnement, de l'aménagement et du logement.
@@ -1327,7 +1327,9 @@ Les avantages fiscaux des ZRR et ZFU ont été supprimés au 1er janvier 2019 po
 
 Outre la modification de nombreux paramètres ou dispositifs fiscaux, la loi de finances pour 2019 acte également :
 
-• La suppression de la défiscalisation pour le logement social à compter du 1er janvier 2019 dans les départements d’outre-mer (article 199 undecies C et 217 undecies C du CGI), dépenses fiscales 110256 et 320113 rattachées au programme 123 ; • La restriction du bénéfice du crédit d’impôt aux personnes morales exerçant une activité effective dans le DOM où est réalisé l’investissement (article 244 quater W du CGI), dépense fiscale 210325 rattachée au programme 123 ; • La rectification d’une erreur sur la date d’application en Guyane et à Mayotte des tarifs hexagonaux de la taxe générale sur les activités polluantes (article 266 quindecies du code des douanes).
+- La suppression de la défiscalisation pour le logement social à compter du 1er janvier 2019 dans les départements d’outre-mer (article 199 undecies C et 217 undecies C du CGI), dépenses fiscales 110256 et 320113 rattachées au programme 123 ;
+- La restriction du bénéfice du crédit d’impôt aux personnes morales exerçant une activité effective dans le DOM où est réalisé l’investissement (article 244 quater W du CGI), dépense fiscale 210325 rattachée au programme 123 ;
+- La rectification d’une erreur sur la date d’application en Guyane et à Mayotte des tarifs hexagonaux de la taxe générale sur les activités polluantes (article 266 quindecies du code des douanes).
 
 Enfin, l’effort des administrations porte également sur le chiffrage des dépenses fiscales. Ainsi, deux des quatre mesures qui n’étaient pas regardées auparavant comme des dépenses fiscales et ont fait l’objet d’un reclassement en 2018, sont chiffrées pour la première fois en 201932. C’est notamment le cas de la non applicabilité provisoire de la TVA en Guyane et à Mayotte (dépense fiscale 710105 rattachée au programme 138), évaluée à 200 M€ de non-recettes par an. Pour mémoire, la valeur zéro avait été retenue l’année dernière dans l’évaluation de son montant.
 
@@ -1348,7 +1350,9 @@ Seul un dispositif a fait l’objet d’une évolution dans la méthodologie de 
 
 Enfin, des écarts significatifs sont constatés entre le chiffrage initial et l’exécution constatée. La non-recette générée par une dépense fiscale en année N est en effet évaluée à trois reprises :
 
-• En année N en tant que prévision ; • En année N+1 en tant que prévision de réalisation ; • En année N+2 en tant que réalisation.
+- En année N en tant que prévision ;
+- En année N+1 en tant que prévision de réalisation ;
+- En année N+2 en tant que réalisation.
 
 Il faut donc attendre deux ans pour connaître le plus précisément possible la moins-value de recette générée par une dépense fiscale.
 
@@ -1602,19 +1606,19 @@ Enfin, il semble nécessaire de rappeler, comme le précise le ministère des ou
 
 ### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
-#### •La situation et les perspectives de l’agence de l’outre-mer pour la
+#### La situation et les perspectives de l’agence de l’outre-mer pour la
 
 mobilité – la nécessité d’un rapprochement avec Pôle emploi, référé du 9 janvier 2019, https://www.ccomptes.fr/system/files/2019-03/20190328-refere-Ladom.pdf
 
-#### •Le service militaire adapté, de bons résultats d’insertion, des coûts
+#### Le service militaire adapté, de bons résultats d’insertion, des coûts
 
 à maîtriser, rapport public annuel, février 2019, https://www.ccomptes.fr/system/files/2019-02/02-service-militaire-adapte-SMA-Tome-2.pdf
 
-#### •La gestion des fonds européens structurels et d’investissement
+#### La gestion des fonds européens structurels et d’investissement
 
 (FESI) en Outre-mer : des résultats inégaux, une démarche de performance à consolider, rapport public annuel, février 2019, https://www.ccomptes.fr/system/files/2019-02/09-gestion-fonds-europeens-structurels-investissement-FESI-outre-mer-Tome-1.pdf
 
-#### •La mise en œuvre des clauses financières du plan d’urgence
+#### La mise en œuvre des clauses financières du plan d’urgence
 
 Guyane, référé du 1er juillet 2019, https://www.ccomptes.fr/fr/publications/la-mise-en-oeuvre-des-clauses-financieres-du-plan-durgence-guyane
 

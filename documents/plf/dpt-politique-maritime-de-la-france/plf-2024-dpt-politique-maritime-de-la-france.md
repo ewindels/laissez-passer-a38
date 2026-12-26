@@ -150,45 +150,45 @@ Les actions menées dans le cadre de ces orientations générales mobilisent, no
 <!-- p. 9 -->
 <!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Politique maritime de la France DPT 9 -->
 
-##### • Axe 1 : S’appuyer sur la connaissance et l’innovation ;
+- Axe 1 : S’appuyer sur la connaissance et l’innovation ;
 
-##### • Axe 2 : Développer des territoires maritimes et littoraux durables et résilients ;
+- Axe 2 : Développer des territoires maritimes et littoraux durables et résilients ;
 
-##### • Axe 3 : Soutenir et valoriser les initiatives et lever les freins ;
+- Axe 3 : Soutenir et valoriser les initiatives et lever les freins ;
 
-##### • Axe 4 : Promouvoir une vision française au sein de l’Union européenne et dans les négociations internationales et porter les enjeux nationaux.
+- Axe 4 : Promouvoir une vision française au sein de l’Union européenne et dans les négociations internationales et porter les enjeux nationaux.
 
 ##### Le document de politique transversale « Politique maritime de la France » est ainsi structuré autour de ces 4 axes.
 
 ##### Le total des programmes contribuant au présent DPT se répartit sur les six principaux thèmes d’action suivants (montants PLF 2024 en CP) :
 
-##### • Retraite et sécurité sociale des marins (787 millions d’euros de CP) ;
+- Retraite et sécurité sociale des marins (787 millions d’euros de CP) ;
 
-##### • Contrôles d’activité et sûreté maritime (453 millions d’euros de CP) ;
+- Contrôles d’activité et sûreté maritime (453 millions d’euros de CP) ;
 
-##### • Administration, gouvernance (416 millions d’euros de CP) ;
+- Administration, gouvernance (416 millions d’euros de CP) ;
 
-##### • Soutien à l’économie bleue (393 millions d’euros de CP) ;
+- Soutien à l’économie bleue (393 millions d’euros de CP) ;
 
-##### • Recherche, Formation et Culture (374 millions d’euros de CP) ;
+- Recherche, Formation et Culture (374 millions d’euros de CP) ;
 
-##### • Protection de l’environnement marin et littoral (224 millions d’euros de CP).
+- Protection de l’environnement marin et littoral (224 millions d’euros de CP).
 
 ##### Les principales contributions budgétaires (montants PLF 2024 en CP) des ministères à cette politique maritime sont :
 
-##### • Services du Premier ministre : 1,1 Md€ (dont Secrétariat d’État à la Mer) ;
+- Services du Premier ministre : 1,1 Md€ (dont Secrétariat d’État à la Mer) ;
 
-##### • Ministère en charge de la recherche, de l’enseignement supérieur : 536 M€ ;
+- Ministère en charge de la recherche, de l’enseignement supérieur : 536 M€ ;
 
 - Ministères chargés de la transition écologique, énergétique et de l’aménagement du territoire : 410 M€ ;
 
-##### • Ministère des Armées : 258 M€ ;
+- Ministère des Armées : 258 M€ ;
 
-##### • Ministère de l’Intérieur : 183 M€ ;
+- Ministère de l’Intérieur : 183 M€ ;
 
-##### • Ministère de l’Économie et des Finances : 150 M€ ;
+- Ministère de l’Économie et des Finances : 150 M€ ;
 
-##### • Autres ministères : 30 M€.
+- Autres ministères : 30 M€.
 
 ##### Il est à noter que ce document de politique transversale ne prend pas en compte la dépense fiscale représentée par les exonérations fiscales diverses adoptées en soutien de l’économie bleue.
 

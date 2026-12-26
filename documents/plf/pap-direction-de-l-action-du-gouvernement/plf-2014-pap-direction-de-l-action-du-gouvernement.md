@@ -216,7 +216,7 @@ Les principales évolutions du titre 2 se présentent de la sorte :
 
 - le Défenseur des droits voit ses effectifs progresser de 8 ETPT en 2014, en raison du transfert de 10 emplois correspondant à des mises à dispositions contre remboursement. L’impact de ce transfert est minoré par la mise en œuvre du schéma d’emplois arbitré sur la période triennale, soit -2 ETPT en 2014 ;
 
-### – le Conseil supérieur de l’audiovisuel (CSA) voit ses effectifs diminuer de 6 ETPT en 2014. Hors titre 2
+- le Conseil supérieur de l’audiovisuel (CSA) voit ses effectifs diminuer de 6 ETPT en 2014. Hors titre 2
 
 Les crédits hors titre 2 diminuent également de 0,9 M€ sur la période, passant de 37,4 M€ de CP en LFI 2013 à 36,5 M€ en 2014. Cette évolution résulte d’ajustements de sens contraires :
 

@@ -1675,11 +1675,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 1 321 559 711 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1743,7 +1739,7 @@ Les crédits inscrits en LFI 2021 pour les dépenses d’intervention étaient d
 
 Ces crédits couvrent la participation de l’État :
 
-##### ● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant effectif de 2 294,11 M€ en autorisations d’engagement et en crédits de paiement :
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant effectif de 2 294,11 M€ en autorisations d’engagement et en crédits de paiement :
 
 - au régime de solidarité d’indemnisation du chômage pour un montant de 2 016,12 M€ en autorisations d’engagement et en crédits de paiement ;
 
@@ -1753,7 +1749,7 @@ Ces crédits couvrent la participation de l’État :
 
 - à la contribution exceptionnelle de solidarité pour un montant de 0,06 M€ en AE et 0,05 M€ en CP ;
 
-##### ● au niveau de la sous-action 2 « coordination du service public de l’emploi » :
+- au niveau de la sous-action 2 « coordination du service public de l’emploi » :
 
 - au financement des maisons de l’emploi pour un montant de 4,75 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -2251,19 +2247,19 @@ Les crédits prévus en LFI pour 2021 étaient de 24 M€ en autorisations d’
 
 Le niveau exceptionnel des crédits alloués au FDI avait pour but de consolider le modèle des entreprises sociales inclusives et d’accompagner le changement d’échelle des SIAE. En outre, depuis 2019, trois dispositifs expérimentaux, retenus dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté, bénéficient d’un appui financier spécifique du ministère du travail, de l’emploi et de l’insertion visant à soutenir leur essaimage au niveau national. Ces trois dispositifs expérimentaux sont financés sur la ligne budgétaire du FDI.
 
-##### • Convergence
+##### Convergence
 
 Cette expérimentation vise à adapter et renforcer l’accompagnement des personnes en situation de grande exclusion, notamment les sans-abris. Initialement uniquement mis en œuvre à Paris, dans cinq ateliers et chantiers d’insertion (ACI), ce dispositif a été déployé dans six territoires, au sein de 28 ACI, au bénéfice de 884 salariés (contre 735 prévus). Les objectifs initialement fixés (concernant le calendrier de déploiement et le nombre de salariés inclus dans l’expérimentation) dans la convention signée avec l’État ont été dépassés.
 
 En 2021, l’exécution des dépenses relatives à cette expérimentation est de 2,01 M€ en crédits de paiement uniquement.
 
-##### • SEVE Emploi
+##### SEVE Emploi
 
 Il s’agit d’un dispositif visant à renforcer le retour à l’emploi durable de salariés en insertion en passant par la formation-action de SIAE aux techniques de médiation active, qui vise la mise en lien entre des entreprises et les salariés de la SIAE. La SIAE joue ainsi le rôle de médiateur entre ces deux entités afin de faire correspondre les besoins en recrutement des entreprises et les objectifs d’emploi durable des salariés. Fin 2021, 3 SIAE ont quitté le programme SEVE 1 et une SIAE a quitté le programme SEVE 2. 87 SIAE ont donc bénéficié en intégralité du programme SEVE 1 et 29 SIAE du programme SEVE 2. Les objectifs initialement fixés dans la convention avec l’État ont globalement été atteints puisqu’ils étaient de 90 SIAE dans le programme SEVE 1 et de 30 SIAE dans le programme SEVE 2.
 
 En 2021, l’exécution des dépenses relatives à cette expérimentation est de 2,93 M€ en crédits de paiement uniquement.
 
-##### • Travail alternatif payé à la journée (TAPAJ)
+##### Travail alternatif payé à la journée (TAPAJ)
 
 TAPAJ est un programme d’insertion globale à seuils adaptés (3 phases permettent une augmentation progressive des heures de travail et du niveau d’accompagnement)  à destination des jeunes entre 16 et 25 ans en situation de très grande précarité, désocialisés et souffrant de problèmes d’addiction. En raison de l’impact de la crise sanitaire, le déploiement a pris du retard en 2020. Ce retard n’a pas pu être rattrapé en 2021, mais le déploiement du programme s’est amplifié, notamment en fin de l’année.
 
@@ -2358,7 +2354,7 @@ La dotation initiale inscrite en LFI pour 2021 était de 430,04 M€ en autoris
 
 L’exécution s’établit à 415,08 M€ en autorisations d’engagement et en crédits de paiement soit une sous-consommation de 64,96 M€ en autorisations d’engagement et en crédits de paiement par rapport aux crédits disponibles intégrant la contribution de l’Agefiph.
 
-##### ● L’aide au poste dans les entreprises adaptées (EA)
+##### L’aide au poste dans les entreprises adaptées (EA)
 
 Les aides versées aux EA s’inscrivent dans le cadre fixé par la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel dont la mise en œuvre progressive prévoyait :
 
@@ -2436,7 +2432,7 @@ Un premier état de lieux du nombre de demandes et de leur situation administrat
 
 Cette dépense constitue un transfert aux entreprises.
 
-##### ● Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
+- Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
 
 Cette ligne est consacrée au financement de la coordination des plans régionaux d’insertion professionnelle des travailleurs handicapés (PRITH) dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 
@@ -2455,7 +2451,7 @@ Cette dépense constitue, pour partie, une dépense de fonctionnement et, pour u
 
 ##### 4 – Accompagnement renforcé des jeunes vers l’emploi
 
-##### ● Actions de parrainage
+##### Actions de parrainage
 
 Le parrainage vise à faciliter l’accès ou le maintien dans l'emploi de demandeurs d’emploi rencontrant des difficultés d’insertion professionnelle, notamment les jeunes, en organisant leur accompagnement par des personnes bénévoles formées à cet effet. Il s’agit d’un dispositif cofinancé par l’État et mis en œuvre par différents acteurs, notamment les missions locales et d’autres associations.
 
@@ -2463,7 +2459,7 @@ La dépense s’élève à 4,76 M€ en autorisations d’engagement et 4,64 M
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-##### ● Missions locales
+##### Missions locales
 
 Le réseau des missions locales (440 structures) est chargé d’informer, d’orienter et de mettre en œuvre des parcours personnalisés d’insertion au profit des jeunes confrontés à des difficultés d’ordre social ou professionnel, notamment au travers du parcours contractualisé vers l’autonomie et l’emploi (PACEA).
 
@@ -2488,7 +2484,7 @@ Il est à noter que les dépenses 2021 en faveur des missions locales sont répa
 
 Les dépenses 2021 en faveur des missions locales s’élèvent donc à 724,13 M€ en autorisations d’engagement et 500,33 M€ en crédits de paiement.
 
-##### ● Aides exceptionnelles : accompagnement intensif de Pôle emploi, accompagnement APEC et aide jeunes diplômés
+- Aides exceptionnelles : accompagnement intensif de Pôle emploi, accompagnement APEC et aide jeunes diplômés
 
 En 2021, le bénéfice d’une allocation ponctuelle a été ouvert aux jeunes en accompagnement intensif auprès de Pôle emploi ou de l’agence pour l’emploi des cadres (APEC) par le décret n° 2020-1788 du 30 décembre 2020. Cette aide s’adresse aux jeunes qui recherchent un emploi et sont engagés dans un accompagnement individuel intensif, afin de les aider à faire face à des difficultés financières qui freinent l’accès ou le retour à l’emploi (besoin d’équipement professionnel, de mobilité, d’accès numérique…etc.) ou qui ont un impact sur la vie quotidienne (charges courantes, soins…etc.). Afin de bénéficier de ces aides, les jeunes doivent être inscrits auprès de Pôle emploi et ne pas percevoir plus de 300 € de revenus mensuels.
 
@@ -2536,7 +2532,7 @@ Cette dépense constitue un transfert aux autres collectivités.
 <!-- p. 68 -->
 <!-- entete-page: 68 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLR 2021 -->
 
-##### ● Expérimentations pour un service public de l’insertion et de l’emploi (SPIE)
+- Expérimentations pour un service public de l’insertion et de l’emploi (SPIE)
 
 La création d’un service public de l’insertion et de l’emploi (SPIE) a été annoncée dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté lancée par le Président de la République le 13 septembre 2018.
 
@@ -3373,7 +3369,7 @@ Dans la continuité des actions mises en place en 2020 afin de faire face à la 
 
 ##### Soutenir les actifs et les entreprises dans leurs phases de transition et dans leur montée en compétence
 
-##### • Prévenir les licenciements et accompagner les reclassements des salariés
+- Prévenir les licenciements et accompagner les reclassements des salariés
 
 Habituellement porté par le programme 103, le dispositif d’activité partielle a été financé sur l’année 2021 par le programme 356 « Prise en charge du dispositif exceptionnel d’activité partielle » créé par la loi n°2020-298 du 23 mars 2020 de finances rectificatives pour 2020. Ce dispositif s’inscrit néanmoins dans le cadre des mesures de soutien aux entreprises proposées par l’État pour faire face aux difficultés conjoncturelles voire exceptionnelles. Compte tenu de la persistance de la crise sanitaire en 2021, il a été nécessaire de maintenir un haut niveau de prise en charge pour les secteurs les plus affectés par les mesures de restriction sanitaire, tout en sortant progressivement de l’activité partielle de crise pour accompagner la reprise dans le cadre du plan de relance.
 
@@ -3388,7 +3384,7 @@ D’autre part, dans le cadre du plan de relance, le Gouvernement a accompagné 
 
 Au-delà des dispositifs de maintien dans l’emploi, l’État a contribué à renforcer l’accompagnement, l’animation et le pilotage du dispositif des fonds de revitalisation des territoires, au travers de la diffusion d’outils, de l’alimentation d’un système d’information dédié au suivi des conventions (SI Revitalisation) et de mesures d’appui au pilotage régional. L’année 2021 a été marquée par la forte volonté du Gouvernement de maintenir l’obligation de revitalisation tout en faisant usage si nécessaire des souplesses permises par le dispositif. L’instruction diffusée le 11 janvier 2021 aux services déconcentrés a ainsi rappelé la nécessaire prise en compte de la fragilité de l’entreprise, l’éventuelle modulation du taux d’assujettissement, la valorisation des actions anticipées lorsqu’elles existent, la possibilité d’inclure des actions de maintien dans l’emploi afin de soutenir la sortie de la crise et enfin, la possibilité de flécher, en accord avec les entreprises, une partie des fonds vers des actions de reconversion et de reclassement.
 
-##### • Anticiper et accompagner les conséquences des mutations économiques
+- Anticiper et accompagner les conséquences des mutations économiques
 
 Le programme 103 finance l’accompagnement des branches professionnelles et des entreprises afin de répondre aux besoins en compétences, liés notamment aux transitions numérique et écologique, dans le cadre d’engagements de développement de l’emploi et des compétences (EDEC) nationaux ou territoriaux, lesquels ont été renforcés par le Plan d’investissement dans les compétences (PIC). En 2021, les EDEC nationaux ont couverts notamment les branches professionnelles du numérique, du gaz ou du grand âge. Ces EDEC permettent d’adapter les outils de formation et les certifications aux nouvelles compétences attendues par les branches partenaires (numérique, transition écologique, RH, etc.), en prenant en compte les tensions liées à la crise sanitaire et à la reprise économique.
 
@@ -3396,7 +3392,7 @@ Par ailleurs, aux accords EDEC se sont ajoutés 33 diagnostics dans le cadre du 
 
 Le programme permet également de conforter les TPE/PME dans leur processus de recrutement via notamment la prestation « conseil en ressources humaines des TPE/PME », cofinancée par l’État. Ces démarches sont souvent innovantes, partenariales et apportent un appui significatif à des projets qui ne se réaliseraient pas sans l’appui ou l’incitation de l’État.
 
-##### • Le compte personnel de formation
+##### Le compte personnel de formation
 
 Affirmant le droit d’initiative individuelle à la formation, la loi du 5 septembre 2018 a fait évoluer les règles d’alimentation et les modalités d’utilisation du compte personnel de formation (CPF), dispositif estimé alors peu lisible, pour le simplifier et inciter les individus à être acteur de leur parcours professionnel.
 
@@ -3411,7 +3407,7 @@ Au 31 décembre 2021, plus de 3,5 millions de titulaires ont accepté une format
 
 Le CPF est financé par France compétences, opérateur soutenu par l’État dans le cadre du programme 103.
 
-##### • Édifier une société de compétences
+##### Édifier une société de compétences
 
 Annoncé en 2017 et lancé en 2018, le plan d’investissement dans les compétences (PIC) mobilise près de 14  Md€ entre 2018 et 2022 pour la formation à destination des jeunes et des demandeurs d’emploi faiblement qualifiés. Ce plan d’investissement constitue un instrument majeur au service de l’insertion professionnelle de ces publics, dans le cadre d’un effort financier coordonné sans précédent. Plus largement, le PIC répond aux besoins en compétences des entreprises et concourt à la transformation de l’offre de formation, grâce à un travail d’analyse territoriale et à une offre plus agile.
 
@@ -3421,13 +3417,13 @@ Par ailleurs, le "Plan de réduction des tensions de recrutement", mis en place 
 
 ##### Stimuler l’emploi et la productivité
 
-##### • Mobiliser les exonérations de cotisations en appui des priorités de politique publique
+- Mobiliser les exonérations de cotisations en appui des priorités de politique publique
 
 L'une des principales exonérations financées par le programme 103, l’aide aux créateurs et repreneurs d’entreprise, a été recentrée en 2020 sur le public initialement visé, c’est-à-dire les créateurs et repreneurs d’entreprise bénéficiant d’aides au retour à l’emploi et dont la microentreprise constitue réellement une activité économique nouvelle (en cas de création) ou susceptible de disparaître (en cas de reprise). En conséquence de ce recentrage, le montant compensé a entamé en 2021 une décrue sensible.
 
 L’année 2021 a par ailleurs été marquée par le dynamisme du nombre d’entrées en apprentissage, ce qui s’est traduit par une hausse notable des montants à compenser au titre des exonérations de cotisations et contributions sociales liées au dispositif.
 
-##### • Faciliter et renforcer l’insertion dans l’emploi par le développement de l’alternance
+- Faciliter et renforcer l’insertion dans l’emploi par le développement de l’alternance
 
 La sécurisation de l’entrée en apprentissage constitue un enjeu essentiel de la politique publique de formation et d’emploi. L’appel à projets Prépa apprentissage, lancé dans le cadre du plan d’investissement dans les compétences (PIC), a pour but d’offrir aux jeunes qui rencontrent des difficultés d’accès à cette voie de formation un accompagnement spécifique les préparant à intégrer une formation en alternance exigeante, à acquérir les compétences de bases nécessaires à toute formation et à intégrer le monde de l’entreprise en en maîtrisant les principaux codes. L’appel à projets vise également à prévenir les ruptures de contrat en agissant directement sur les conditions essentielles de réussite du parcours d’apprentissage. En effet, de nombreux rapports montrent que les ruptures sont souvent liées à des difficultés d’orientation, de conseil et de suivi des jeunes au sein des entreprises ou des centres de formation d’apprentis (CFA). Dès l’année 2019, 115 porteurs de projet ont pu mettre en place des accompagnements allant de quelques jours à plusieurs mois selon les profils des jeunes. En 2021, 18 porteurs de projets supplémentaires ont participé à ce projet, dans le cadre de deux nouvelles vagues organisées en mars et septembre.
 
@@ -3448,7 +3444,7 @@ Le taux d’insertion des apprentis six mois après leur sortie de formation ini
 
 La crise économique due à l’épidémie de Covid-19 a également eu un impact défavorable sur l’accès à l’emploi des personnes qui en étaient les plus éloignées, et notamment les demandeurs d’emploi de longue durée (DELD).
 
-##### • Intensifier l’action de l’État en direction des habitants des quartiers prioritaires de la ville par la généralisation des emplois francs
+- Intensifier l’action de l’État en direction des habitants des quartiers prioritaires de la ville par la généralisation des emplois francs
 
 L’année 2021 s’est à nouveau traduite par une intensification de l’action de l’État en direction des habitants des quartiers prioritaires de la politique de la ville (QPV) au travers de la montée en puissance des emplois francs. Lancée en 2018, cette aide à l'embauche de personnes résidentes en QPV en contrat à durée indéterminée (CDI) ou contrat à durée déterminée (CDD) de plus de 6 mois apporte une réponse aux barrières à l’emploi que peuvent rencontrer de nombreux habitants des quartiers populaires.
 
@@ -3459,7 +3455,7 @@ L’élan observé fin 2020 s’est maintenu en 2021 pour atteindre un total de 
 
 ##### Réformer les opérateurs de la formation professionnelle
 
-##### • France compétences
+##### France compétences
 
 La loi du 5 septembre 2018 a transformé la gouvernance nationale de la formation professionnelle par la création de France compétences. L’opérateur a repris, depuis le 1er janvier 2019, l’essentiel des missions jusqu’alors exercées par le Conseil national de l’emploi, de la formation et de l’orientation professionnelles (CNEFOP), le Fonds paritaire de sécurisation des parcours professionnels (FPSPP) et la Commission nationale de la certification professionnelle (CNCP). Il gère, avec les opérateurs de compétences (OCPO), un montant total d’environ 10  Md€ de dépenses publiques dédiées à l’alternance et à la formation professionnelle.
 
@@ -3483,7 +3479,7 @@ Au titre de 2021, France compétences a par ailleurs mis en place un mécanisme 
 
 Enfin, il est à noter que l’opérateur s’est mis en capacité au cours de l’année 2021 de percevoir la collecte des fonds de la formation professionnelle et de l’apprentissage provenant des URSSAF et de la MSA dès le début de l’année 2022.
 
-##### • Les opérateurs de compétences (OPCO)
+##### Les opérateurs de compétences (OPCO)
 
 La loi du 5 septembre 2018 a transformé le réseau des OPCA en un réseau de 11 opérateurs de compétences (OPCO) qui ont reçu un agrément du ministère le 1er avril 2019.
 
@@ -3500,7 +3496,7 @@ Cette refonte visait à :
 
 En 2021, comme en 2020, les OPCO ont connu une intense activité dans le financement et l’accompagnement des contrats d’apprentissage. Par ailleurs, les OPCO ont massivement accompagné les entreprises dans le cadre du plan de relance, notamment par la prise en charge d’actions de formation co-financées par l’État via le dispositif du FNE formation (388 M€).
 
-##### • L’Agence pour la formation professionnelle des adultes (Afpa)
+- L’Agence pour la formation professionnelle des adultes (Afpa)
 
 L’Afpa est un contributeur essentiel du service public de l’emploi orienté vers une société apprenante. L’État exerce, depuis sa transformation en établissement public industriel et commercial (EPIC) le 1 er janvier 2017, un contrôle administratif, stratégique et financier sur l’opérateur.
 
@@ -3519,7 +3515,7 @@ Le programme 103 permet le financement des missions de service public de l’age
 
 - l’appui aux opérateurs chargés du conseil en évolution professionnelle (CEP) et la contribution à l’égal accès sur l’ensemble du territoire aux services publics de l’emploi et de la formation professionnelle et à la promotion de la mixité des métiers. L’Afpa a continué de porter des dispositifs nationaux à destination des publics fragilisés face à l’emploi. Le programme Déclic pour l’action a accueilli, en 2021, 16 700 jeunes de 16 à 25 ans engagés dans un parcours d’insertion sociale et professionnelle. L’Agence a participé également à l’accompagnement et à l’insertion des réfugiés avec deux promotions « Hope » et le programme préparatoire « Start Hope ».
 
-##### • Centre Inffo
+##### Centre Inffo
 
 Centre Inffo est un opérateur du ministère du travail, qui a été créé sous la forme d’une association loi 1901 à but non lucratif. Ses effectifs sont notamment composés de spécialistes du droit, de la documentation, du marché et des pratiques de formation et de journalistes et professionnels de l’édition et de la publication.
 
@@ -4666,11 +4662,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 3 363 860 778 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7324,11 +7316,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 46 530 048 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9262,11 +9250,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 7 147 861 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9915,7 +9899,7 @@ Les dépenses de titre 2 à hauteur de 42 480€ en AE et CP, et de titre 6 à h
 
 Les dépenses de fonctionnement effectuées sur l’action n° 13 s’élèvent à 26,64 M€ en AE et 25,48 M€ en CP et se décomposent de la façon suivante :
 
-##### • Les dépenses de fonctionnement hors SCSP : 12,94 M€ en AE et 11,78 M€ en CP
+- Les dépenses de fonctionnement hors SCSP : 12,94 M€ en AE et 11,78 M€ en CP
 
 <!-- tableau id=p258-t566 pages=258 -->
 •  Les dépenses de fonctionnement hors SCSP : 12,94 M€ en AE et 11,78 M€ en CP
@@ -9952,7 +9936,7 @@ Les dépenses relatives à l’accompagnement à la gestion des ressources humai
 
 Un dispositif d’appui aux réorganisations et aux évolutions managériales en administration centrale et en services déconcentrés a été mis en place et piloté par un pôle d’accompagnement du management et des organisations au sein des ministères sociaux. Il propose des accompagnements collectifs (CODIR, nouvelles structures…) ou des accompagnements individuels (bilans de compétences, formations managériales, coaching…). En 2021, l’accompagnement des nouvelles structures issues de la réforme OTE s’est poursuivi. Les premiers accompagnements initiés en 2020 ont été complétés en fonction des premiers diagnostics réalisés. Mais, la mise en place des nouvelles directions conjuguée à la poursuite de la crise sanitaire a ralenti la programmation des différents accompagnements. Aussi, ce chantier va se poursuivre en 2022. En parallèle, il a été commencé un accompagnement des directions d’administration centrale impactées par une réorganisation (DAJ, DGT).
 
-##### • La SCSP versée à l’INTEFP : 13,7 M€ en AE et en CP
+##### La SCSP versée à l’INTEFP : 13,7 M€ en AE et en CP
 
 En 2021, cette SCSP s’est élevée à 13 706 800€ en AE et en CP.
 

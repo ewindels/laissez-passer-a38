@@ -1620,11 +1620,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 281 575 430 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1756,7 +1752,7 @@ Les crédits inscrits en LFI 2023 pour les dépenses de fonctionnement s’élev
 
 DÉPENSES D’INTERVENTION
 
-##### ● Les maisons de l’emploi
+##### Les maisons de l’emploi
 
 Les maisons de l’emploi (MDE) sont des structures ayant une double mission :
 
@@ -2101,7 +2097,7 @@ Il s’agit d’un dispositif qui vise à renforcer le retour à l’emploi dura
 
 En 2023, 60 SIAE ont bénéficié du programme SEVE 1 (délivrance d’une formation-action d’un an à la médiation active pour l’emploi à destination de l’ensemble des équipes permanentes des SIAE) et 70 SIAE du programme SEVE 2 (mise en place d’un service d’accompagnement dans l’emploi par des SIAE volontaires ayant suivi le programme SEVE 1). En 2023, SEVE Emploi a perçu des financements à hauteur de 3,8 M€ en AE et de 3,4 M€ en CP.
 
-##### • Travail alternatif payé à la journée (TAPAJ)
+##### Travail alternatif payé à la journée (TAPAJ)
 
 TAPAJ est un programme d’insertion globale à seuils adaptés à destination des jeunes entre 16 et 25 ans en situation de très grande précarité, désocialisés et souffrant de problèmes d’addiction. En raison de l’impact de la crise sanitaire, le déploiement a pris du retard en 2020, qui n’a pu être pleinement rattrapé depuis. Fin 2023, TAPAJ est déployé au sein de 70 sites (soit 7 nouveaux sites en 2023) au lieu de 85 sites fixés par la convention. En 2023, TAPAJ a perçu des financements à hauteur de 1,16 M€ en AE et de 1 M€ en CP.
 
@@ -2155,7 +2151,9 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 
 La dotation initiale inscrite en LFI pour 2023 au titre des entreprises adaptées et des programmes régionaux d’insertion des travailleurs handicapés (PRITH) était de 467,02 M€ en autorisations d’engagement et en crédits de paiement auxquels s’ajoutaient une prévision de ressource complémentaire de 50 M€ en autorisations d’engagement et en crédits de paiement versés par l’Agefiph pour le financement des aides versées aux entreprises adaptées (EA) par voie de fonds de concours.
 
-L’exécution s’établit à 427,28 M€ en autorisations d’engagement et 390,85 M€ en crédits de paiement soit un écart de 89,74 M€ en AE et de 126,17 M€ par rapport aux crédits prévus en LFI 2023 et de 13,91 M€ en autorisations d’engagement et de 50,35 M€ en crédits de paiement par rapport aux crédits disponibles. ● L’aide au poste dans les entreprises adaptées (EA)
+L’exécution s’établit à 427,28 M€ en autorisations d’engagement et 390,85 M€ en crédits de paiement soit un écart de 89,74 M€ en AE et de 126,17 M€ par rapport aux crédits prévus en LFI 2023 et de 13,91 M€ en autorisations d’engagement et de 50,35 M€ en crédits de paiement par rapport aux crédits disponibles.
+
+- L’aide au poste dans les entreprises adaptées (EA)
 
 La LFI 2023 a poursuivi la réforme du cadre des entreprises adaptées introduite par la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel qui notamment pour ambition de réaffirmer les entreprises adaptées dans leur rôle d’accompagnement des personnes en situation de handicap vers l’emploi tout en renforçant leur efficience. Les crédits finançant l’aide au poste s’élevaient en LFI 2023 à 462,41 M€ en autorisations d’engagement et en crédits de paiement, auxquels s’ajoutaient 50 M€ en autorisations d’engagement et crédits de paiement versés par l’Agefiph, pour financer 30 126 ETP, dont 26 526 ETP au titre du modèle « classique » des entreprises adaptées (emplois en CDI) et 3 450 ETP au titre des expérimentations de nouvelles formes de mise à l’emploi dont le « CDD tremplin », l’entreprise adaptée de travail temporaire (EATT) et la mise à disposition (MAD). Les crédits votés en LFI 2023 devaient également permettre le financement de 150 ETP pour l’entreprise adaptée en établissement pénitentiaire. Les aides aux postes sont versées par l’ASP aux entreprises adaptées à terme échu (à m + 1 avec toutefois des régularisations possibles) sur la base des réalisations (en ETP) déclarées par les EA.
 
@@ -2176,7 +2174,7 @@ Fin 2023, on recense la réalisation de 24 646 ETP en aides au poste classiques,
 
 Par ailleurs, il n’y a pas eu de nouvel appel à projets du Fonds d’accompagnement à la transformation des entreprises adaptées (FATEA) en 2023, malgré les 15 M€ en AE et CP prévus en LFI 2023. Cette orientation est justifiée par l’attente de résultats concrets après le déploiement des deux campagnes précédentes (FATEA exceptionnel de 2020 et FATEA 2021). Les décaissements assurés par l’ASP en 2023 à hauteur de 6,4 M€ au titre des FATEA 2020 et 2021 ont été entièrement financés sur la trésorerie de l’ASP en 2023. Il n’y a donc pas eu de dépenses budgétaires pour l’État pour ce dispositif.
 
-##### ● Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
+- Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
 
 Cette ligne est consacrée au financement de la coordination des plans régionaux d’insertion professionnelle des travailleurs handicapés (PRITH) dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 
@@ -2189,13 +2187,13 @@ Les crédits prévus en LFI 2023 s’élevaient à 4,61 M€ en autorisations d�
 
 ##### 4. Accompagnement renforcé des jeunes vers l’emploi
 
-##### ● Actions de parrainage
+##### Actions de parrainage
 
 Le parrainage vise à faciliter l’accès ou le maintien dans l’emploi de demandeurs d’emploi rencontrant des difficultés d’insertion professionnelle, en particulier les jeunes, en organisant leur accompagnement par des personnes bénévoles formées à cet effet.
 
 La dépense s’élève à 5,13 M€ en autorisations d’engagement et 5,11 M€ en crédits de paiement pour une dotation inscrite en LFI 2023 de 5,54 M€ en autorisations d’engagement et en crédits de paiement. Cette dépense constitue un transfert aux autres collectivités.
 
-##### ● Mentorat
+##### Mentorat
 
 Le mentorat consiste en l’accompagnement d’un jeune par un mentor. Le binôme se rencontre plusieurs heures par mois, pendant au moins six mois. Il est encadré par une structure, le plus souvent une association.
 
@@ -2224,7 +2222,7 @@ La sur-exécution par rapport aux crédits disponibles après mise en réserve s
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-● Allocation ponctuelle accompagnement Pôle emploi (AJPE) et au titre du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA) Dans le cadre de la réforme des modalités d’accompagnement des jeunes par Pôle emploi et les missions locales en lien avec la mise en place du contrat d’engagement jeune (CEJ), le droit à bénéficier d’une allocation ponctuelle pour faciliter l’insertion dans l’emploi a été ouvert pour les jeunes accueillis par Pôle emploi, tout comme pour les jeunes accompagnés en missions locales dans le cadre d’un parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA).
+- Allocation ponctuelle accompagnement Pôle emploi (AJPE) et au titre du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA) Dans le cadre de la réforme des modalités d’accompagnement des jeunes par Pôle emploi et les missions locales en lien avec la mise en place du contrat d’engagement jeune (CEJ), le droit à bénéficier d’une allocation ponctuelle pour faciliter l’insertion dans l’emploi a été ouvert pour les jeunes accueillis par Pôle emploi, tout comme pour les jeunes accompagnés en missions locales dans le cadre d’un parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA).
 
 L’allocation ponctuelle pouvant être versée aux jeunes accompagnés par les missions locales en PACEA ou par Pôle emploi est prévue à l’article L. 5131-5 du code du travail. Elle peut être versée aux jeunes s’engageant dans un PACEA ou en accompagnement Pôle emploi, en fonction de l’appréciation au cas par cas de leurs besoins et objectifs et selon le diagnostic réalisé en début de parcours par le conseiller mission locale ou Pôle emploi. Le montant maximum de l’aide est fixé à 528 € par mois, et plafonné à 3 168 € sur 12 mois.
 
@@ -2237,7 +2235,7 @@ L’exécution est de 87,95 M€ en autorisations d’engagement et en crédits 
 
 Pour les jeunes accompagnés par Pôle emploi, aucun versement n’a été effectué pour les jeunes que l’opérateur accompagne, dans la mesure où les demandes d’avance présentées par Pôle emploi indiquaient un solde en faveur de l’État. Pour autant, fin décembre 2023, Pôle emploi estime que les prestations versées pour l’allocation ponctuelle sur l’année 2023 s’élèvent à près de 1,2 M€ bénéficiant à environ 350 jeunes par mois.
 
-##### ● Marseille en grand
+##### Marseille en grand
 
 Lancé en septembre 2021, le volet « emploi-insertion » du plan Marseille en Grand prévoit la création de :
 
@@ -2249,11 +2247,11 @@ Lancé en septembre 2021, le volet « emploi-insertion » du plan Marseille en G
 
 Aucun crédit n’était prévu pour ce dispositif en LFI 2023. 0,40 M€ ont été engagés et 1,64 M€ ont été payés en 2023, financés par reports de crédits, pour lancer ces différentes actions qui se poursuivront en 2024.
 
-● Allocation Accompagnement individualisé des jeunes AIJ L’allocation ponctuelle de Pôle emploi a remplacé l’allocation accompagnement intensif des jeunes (AIJ) qui, dans le cadre du plan 1 jeune 1 solution, apportait un soutien financier aux jeunes recherchant un emploi et engagés dans un accompagnement individuel intensif par Pôle emploi ou l’APEC. Aucun crédit n’a été ouvert en LFI 2023, mais 7 M€ en autorisations d’engagement et en crédits de paiement étaient disponibles au titre des reports de crédits de l’exercice 2022 afin de couvrir les soldes de paiement. L’exécution 2023 s’élève à 8,27 M€ en autorisations d’engagement et en crédits de paiement.
+- Allocation Accompagnement individualisé des jeunes AIJ L’allocation ponctuelle de Pôle emploi a remplacé l’allocation accompagnement intensif des jeunes (AIJ) qui, dans le cadre du plan 1 jeune 1 solution, apportait un soutien financier aux jeunes recherchant un emploi et engagés dans un accompagnement individuel intensif par Pôle emploi ou l’APEC. Aucun crédit n’a été ouvert en LFI 2023, mais 7 M€ en autorisations d’engagement et en crédits de paiement étaient disponibles au titre des reports de crédits de l’exercice 2022 afin de couvrir les soldes de paiement. L’exécution 2023 s’élève à 8,27 M€ en autorisations d’engagement et en crédits de paiement.
 
 Cette dépense constitue un transfert aux ménages.
 
-##### ● EPIDE - Allocations
+##### EPIDE - Allocations
 
 L’État verse sur le programme 102 une contribution au titre des dépenses d’intervention de l’EPIDE, pour financer l’allocation versée aux jeunes volontaires pour l’insertion (article L. 130-3 du code du service national). En LFI 2023, les crédits s’élevaient à 9,76 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -2291,7 +2289,7 @@ Le CEJ est mis en œuvre par les missions locales et Pôle emploi dans un cadre 
 
 - un suivi par un conseiller référent dédié, jalonné de points réguliers. En 2023, un objectif de 300 000 entrées en contrat d’engagement jeune a été fixé, dont 200 000 entrées par le biais des missions locales et 100 000 entrées via Pôle emploi. Le nombre total d’entrées en CEJ en 2023 est supérieur à l’objectif initial, avec environ 210 000 jeunes accompagnés par les missions locales et plus de 103 000 jeunes accompagnés par Pôle emploi (chiffre définitif en cours de consolidation).
 
-##### ● CEJ-Allocation
+##### CEJ-Allocation
 
 La signature d’un contrat d’engagement jeune ouvre le bénéfice d’une allocation pour les jeunes accompagnés. Pouvant s’élever jusqu’à 528 € par mois, l’allocation est conditionnée à l’assiduité et à l’engagement du jeune dans son parcours. L’allocation est calculée en fonction de l’âge du jeune, de ses ressources ou de celles de son foyer :
 
@@ -2316,7 +2314,7 @@ Concernant Pôle emploi, plus de 103 000 entrées ont été réalisées, soit un
 
 En nomenclature, cette dépense constitue un transfert aux ménages.
 
-##### ● CEJ - Actions complémentaires d’accompagnement
+##### CEJ - Actions complémentaires d’accompagnement
 
 En plus des crédits alloués aux missions locales et à Pôle emploi pour l’accompagnement des jeunes en CEJ, des crédits complémentaires étaient prévus pour la mise en œuvre d’actions spécifiques en lien avec celui-ci, à hauteur de 117,10 M€ en autorisations d’engagement et en crédits de paiement en LFI 2023. L’exécution 2023 s’élève à 69,31 M€ en autorisations d’engagement et 45,60 M€ en crédits de paiement. CEJ-Parcours Pôle Emploi
 
@@ -2337,17 +2335,17 @@ Dans le cadre de la stratégie nationale de prévention et de lutte contre la pa
 
 79 territoires ont répondu aux appels à projets SPIE et conclu une convention avec l’État pour une durée déterminée. L’ensemble des conventions a pris fin au plus tard au 31 décembre 2023. L’année 2023 fut une année de transition en raison de la mise en œuvre progressive de France Travail.
 
-##### ● Développement de services numériques
+##### Développement de services numériques
 
 Depuis 2019, l’État a lancé et déployé de nouveaux services numériques portés par des startups d’État en lien avec des acteurs de l’insertion tels que Pôle emploi et les conseils départementaux. Des développements ont notamment été effectués par la Plateforme de l’inclusion, qui a construit et déployé plusieurs services numériques destinés à faciliter l’embauche dans des entreprises sociales inclusives, renforcer les échanges de pratiques entre acteurs de l’inclusion, produire des indicateurs de pilotage et développer un marché de l’inclusion. Afin de pérenniser la Plateforme de l’inclusion, permettre son évolution continue selon les besoins des utilisateurs et le déploiement des nouveaux services numériques à d’autres territoires, un groupement d’intérêt public (GIP) a été créé (voir la fiche opérateur dédiée).
 
-##### ● Déploiement territorial
+##### Déploiement territorial
 
 Après le lancement d’un premier appel à projets fin 2019 et son déploiement durant l’année 2020, différentes actions ont été lancées en 2021 et 2022, et notamment deux appels à manifestation d’intérêt pour le déploiement du SPIE dans de nouveaux territoires.
 
 En LFI 2023, un montant de 10,53 M€ était prévu en crédits de paiements, afin de prendre en charge les restes à payer au titre des projets engagés en 2021 et 2022. L’exécution 2023 s’élève à 0,17 M€ en autorisations d’engagement, obtenues en loi de finances rectificative de fin de gestion, et à 8,52 M€ en crédits de paiement. Cette dépense constitue un transfert aux autres collectivités et aux collectivités territoriales.
 
-##### ● Expérimentation France Travail en faveur des bénéficiaires du RSA
+- Expérimentation France Travail en faveur des bénéficiaires du RSA
 
 Dans le cadre de l’accompagnement rénové des bénéficiaires du revenu de solidarité active (RSA) visé par la réforme France Travail, des expérimentations ont été lancées en 2023 en lien avec les conseils départementaux. Les crédits ouverts en LFI 2023 s’élèvent à 20 M€ en autorisations d’engagement et en crédits de paiement. Les crédits disponibles fin 2023, après un redéploiement post-loi de finances rectificatives de fin de gestion, s’élèvent à 27,06 M€ en autorisations d’engagement et 11,17 M€ en crédits de paiement pour les expérimentations France Travail.
 
@@ -4432,11 +4430,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 4 394 370 290 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7328,11 +7322,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 7 735 523 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9201,11 +9191,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 9 685 356 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9818,7 +9804,7 @@ Les dépenses relatives à la gestion RH hors titre 2 s’élèvent à 3,24 M€
 
 Le dispositif d’appui aux réorganisations et aux évolutions managériales en administration centrale et en services déconcentrés, piloté par un pôle d’accompagnement du management et des organisations au sein des ministères sociaux, propose des accompagnements collectifs (CODIR, nouvelles structures…) ou des accompagnements individuels (bilans de compétences, formations managériales, coaching…). En 2023, l’accompagnement des nouvelles structures issues de la réforme OTE s’est poursuivi (notamment DREETS PACA, Corse, Grand-Est, Bourgogne Franche-Comté, Île-de-France et DEETS d’outre-mer). En parallèle, l’accompagnement des directions d’administration centrale impactées par une réorganisation se poursuit (DSS, DNUM, DICOM, DNS).
 
-##### • La SCSP versée à l’INTEFP : 13,503 M€ en AE et en CP
+##### La SCSP versée à l’INTEFP : 13,503 M€ en AE et en CP
 
 Opérateur de l’État, l’INTEFP est en charge de la formation initiale des inspecteurs du travail et de la formation continue des agents rémunérés sur le programme 155 et affectés dans les D(R)(I)EETS et, à ce titre, il bénéficie d’une subvention pour charges de service public destinée à financer chaque année son fonctionnement, sa masse salariale et son activité. En 2023, la SCSP allouée à ce titre s’élève à 13 502 916 € en AE et en CP dont une subvention complémentaire de 500 000 € versée en fin d’année pour le financement des dépenses liées à l’augmentation notoire des stagiaires inspecteurs élèves du travail. Au regard de l’instruction du 20 décembre 2023 relative aux « modalités d’imputation des subventions pour charges d’investissement, catégorie budgétaire 53 », il apparaît que l’INTEFP n’a pas vocation à réaliser d’investissement consécutif à l’exécution de politiques publiques confiées par l’État. Par conséquent, en application de cette instruction, les montants estimatifs inscrits à titre informatif en PLF (pour rappel, 1,25 M€ en AE et 1,103 M€ en CP) ne se sont pas confirmés en exécution 2023. Une seule subvention pour charges de service public a ainsi fait l’objet d’un versement à l’opérateur. DÉPENSES D’INTERVENTION
 

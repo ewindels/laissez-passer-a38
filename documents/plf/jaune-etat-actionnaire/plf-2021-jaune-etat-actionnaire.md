@@ -251,23 +251,23 @@ Cette première étape a permis de doter l’État d’une structure incarnant e
 
 ##### Cinq missions de l’État actionnaire
 
-###### – INCARNER les intérêts patrimoniaux de l’État dans sa politique de gestion
+- INCARNER les intérêts patrimoniaux de l’État dans sa politique de gestion
 
-###### – FAVORISER la performance économique des entreprises, leur rentabilité et leur valorisation sur le long terme
+- FAVORISER la performance économique des entreprises, leur rentabilité et leur valorisation sur le long terme
 
 - les entreprises en difficulté dont la disparition pourrait entraîner un risque systémique.
 
-###### – PROMOUVOIR le rôle d’actionnaire avisé de
+###### PROMOUVOIR le rôle d’actionnaire avisé de
 
 Avec 85 entreprises dans son portefeuille, l’Agence est présente dans différents secteurs : l’énergie, l’industrie, les transports, les services et la finance.
 
 ###### l’État dans les instances de gouvernance des entreprises
 
-###### – GÉRER le portefeuille de participations à travers les opérations d’acquisition, de fusion ou de rapprochement actionnariaux
+- GÉRER le portefeuille de participations à travers les opérations d’acquisition, de fusion ou de rapprochement actionnariaux
 
 La crise du Covid a naturellement infléchi cette doctrine. L’APE va intervenir à nouveau en fonds propres et quasi fonds propres pour assurer la sécurisation financière à long terme d’entreprises vulnérables et renforcer la souveraineté économique française.
 
-###### – ENCOURAGER l’exemplarité en matière de rémunération, d’égalité et de responsabilité sociale et environnementale
+- ENCOURAGER l’exemplarité en matière de rémunération, d’égalité et de responsabilité sociale et environnementale
 
 <!-- p. 15 -->
 
@@ -761,29 +761,29 @@ La loi PACTE, promulguée le 22 mai 2019, permet aux entreprises de définir leu
 
 ##### Des entreprises engagées dans la réduction des émissions de CO2
 
-###### – Développement des énergies renouvelables chez
+###### Développement des énergies renouvelables chez
 
 EDF (doublement de la capacité installée de 28GW en 2014 à 50GW en 2030), développement des capacités de stockage (5 GW déjà exploités et 10 GW de plus dans le monde en 2035) ;
 
 L’entreprise peut poursuivre, dans le respect de son objet social, un projet entrepreneurial répondant à un intérêt collectif et qui donne sens à l’action de l’ensemble des collaborateurs. La raison d’être est le projet de long terme dans lequel s’inscrit l’objet social de l’entreprise.
 
-###### – Commandes par la SNCF de 100 exemplaires
+###### Commandes par la SNCF de 100 exemplaires
 
 de « TGV du futur » (consommation d’énergie diminuée de 20%), développement des trains hybrides (avec des batteries qui récupèrent l’énergie du freinage), développement du train à l’hydrogène ;
 
 La loi introduit également la création d’un statut d’entreprise à mission. La mission est inscrite dans les statuts et un organe de suivi, où les salariés sont représentés, est chargé de vérifier la conformité des décisions de gestion de l’entreprise avec sa mission.
 
-###### – Flotte de 25 000 véhicules électriques à La Poste (2, 3 et 4 roues). À l’horizon 2025, ambition de livrer l’ensemble des grandes villes du monde en mode zéro émission sur le dernier kilomètre ;
+- Flotte de 25 000 véhicules électriques à La Poste (2, 3 et 4 roues). À l’horizon 2025, ambition de livrer l’ensemble des grandes villes du monde en mode zéro émission sur le dernier kilomètre ;
 
-###### – Plan Bus 2025 dans lequel la RATP s’est engagée à convertir l’ensemble des 25 centres bus à l’électrique et au biogaz ;
+- Plan Bus 2025 dans lequel la RATP s’est engagée à convertir l’ensemble des 25 centres bus à l’électrique et au biogaz ;
 
 L’État actionnaire a demandé aux entreprises de son portefeuille de définir une raison d’être cohérente avec leurs métiers et leur stratégie au sein des organes de gouvernance de l’entreprise, en vue de son inscription dans les statuts de la société. Un certain nombre de sociétés du portefeuille ont déjà intégré leur raison d’être dans leurs statuts et le travail se poursuit pour les autres.
 
-###### – « Accréditation carbone » des aéroports (une
+###### « Accréditation carbone » des aéroports (une
 
 certification des engagements de réduction volontaire des émissions de CO2, décernée par l’Airport Council International, 5 aéroports du portefeuille sont au niveau 3 (optimisation) sur 4 (neutralité), construction d’une aérogare bioclimatique à La Réunion ;
 
-###### – Plan d’électrification des quais de tous les ports prévus dans les plans stratégiques et proposition d’avitaillement en carburants alternatifs pour les ports (GNL).
+- Plan d’électrification des quais de tous les ports prévus dans les plans stratégiques et proposition d’avitaillement en carburants alternatifs pour les ports (GNL).
 
 ###### 1 – Il s’agit du cumul des émissions sur l’ensemble des pays où ces entreprises opèrent
 
@@ -3016,11 +3016,11 @@ Depuis 2020, la SNCF est devenue la maison-mère du 2e groupe de mobilités mon
 
 à la concurrence de ses activités historiques dès fin 2020. Elle découle de la loi pour un Nouveau pacte ferroviaire (27 juin 2018) et de l’ordonnance (3 juin 2019) fixant les conditions de création et de fonctionnement du nouveau Groupe. Les nouveaux collaborateurs ne sont ainsi plus recrutés au statut depuis le 1er janvier 2020.
 
-– Une dynamique de croissance (+5,4 % de CA par rapport à 2018), notamment sur le cœur d’activités ferroviaires, ainsi que de solides performances opérationnelles (sécurité, robustesse, information des usagers…). Cependant, le Groupe affiche des pertes en 2019, aggravées par la longue grève de fin 2019/début 2020.
+- Une dynamique de croissance (+5,4 % de CA par rapport à 2018), notamment sur le cœur d’activités ferroviaires, ainsi que de solides performances opérationnelles (sécurité, robustesse, information des usagers…). Cependant, le Groupe affiche des pertes en 2019, aggravées par la longue grève de fin 2019/début 2020.
 
 La période 2019-2020 a été notamment marquée par :
 
-– Le changement de statut, de direction et de gouvernance de la SNCF, qui engage une transformation profonde du groupe public, porteur d’un nouveau contrat social et disposant de marges de manœuvres renouvelées. La SNCF était anciennement composée d’EPIC. Elle a été transformée en un groupe unifié de sociétés anonymes. Cette réforme s’accompagne d’un engagement de reprise de 35 Md€ de dette par l’État dont 25 Md€ ont été repris au 1er janvier 2020 et 10 Md€ au 1er janvier 2022. L’objectif de cette réforme est de permettre à la SNCF d’atteindre une trajectoire financière soutenable et de gagner en compétitivité avant l’ouverture
+- Le changement de statut, de direction et de gouvernance de la SNCF, qui engage une transformation profonde du groupe public, porteur d’un nouveau contrat social et disposant de marges de manœuvres renouvelées. La SNCF était anciennement composée d’EPIC. Elle a été transformée en un groupe unifié de sociétés anonymes. Cette réforme s’accompagne d’un engagement de reprise de 35 Md€ de dette par l’État dont 25 Md€ ont été repris au 1er janvier 2020 et 10 Md€ au 1er janvier 2022. L’objectif de cette réforme est de permettre à la SNCF d’atteindre une trajectoire financière soutenable et de gagner en compétitivité avant l’ouverture
 
 Le contexte a été profondément bouleversé par la crise du coronavirus, qui a réduit le niveau et les conditions d’exploitation du Groupe. Au plus fort de la crise, seuls 7 % des TGV ont pu circuler et 15 % des trains régionaux. SNCF a cependant su mobiliser ses capacités de transport de voyageurs pour assurer la continuité des liaisons essentielles, la mise en place de trains médicalisés destinés au transport de patients gravement atteints, la logistique, à travers notamment ses filiales Fret SNCF et Géodis.
 

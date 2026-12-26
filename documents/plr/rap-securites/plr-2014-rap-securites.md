@@ -1773,9 +1773,7 @@ La catégorie « Autres variations des dépenses de personnels » comprend :
 
 - les dépenses liées à la baisse du taux de contribution aux allocations familiales (-4,7 M€) ;
 
-- la variation des versements liées aux règlements rétroactifs des dossiers d’avantage spécifique d’ancienneté
-
-(-3 M€) (consommation totale de 5,5 M€ au titre de l’ASA en 2014).
+- la variation des versements liées aux règlements rétroactifs des dossiers d’avantage spécifique d’ancienneté (-3 M€) (consommation totale de 5,5 M€ au titre de l’ASA en 2014).
 
 La consommation de masse salariale hors CAS pensions en 2014 s’est élevée à 5 745,5 M€ hors CAS contre une prévision de 5 838,3 M€ au PAP.
 
@@ -4992,9 +4990,7 @@ Les crédits consommés ont notamment permis le financement des besoins suivants
 
 - la mise à jour des données cartographiques de la plate-forme dédiée pour 0,2 M€ AE ;
 
-- le renouvellement des matériels de la plate-forme de l’infrastructure de production mutualisée et secourue
-
-(IPMS)pour 1,7 M€ AE ;
+- le renouvellement des matériels de la plate-forme de l’infrastructure de production mutualisée et secourue (IPMS)pour 1,7 M€ AE ;
 
 - le système d’information de gestion des ressources humaines Agorha pour 1,3 M€ AE ;
 

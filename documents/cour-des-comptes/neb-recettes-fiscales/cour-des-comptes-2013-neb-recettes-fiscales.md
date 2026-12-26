@@ -1502,9 +1502,9 @@ La Cour recommandait dans l’analyse de l’exécution budgétaire 2012 des rec
 
 En outre, d’autres recettes ne donnent pas lieu à des encaissements ou à des décaissements et peuvent être assimilées comme des recettes d’ordre. Il s’agit notamment :
 
-• des restitutions de contributions sociales de la part de la DRESG (cf. ci-dessus ; partie de la ligne « 2699. Autres produits divers », pour 259 M€ en exécution 2013),
+- des restitutions de contributions sociales de la part de la DRESG (cf. ci-dessus ; partie de la ligne « 2699. Autres produits divers », pour 259 M€ en exécution 2013),
 
-• des reversements de fonds sur les dépenses des ministères ne donnant pas lieu à rétablissement de crédits (ligne 2623 ; 63 M€ en exécution 2013)22. Cette dernière recette ne peut d’ailleurs pas être distinguée des autres recettes non fiscales dans le tome 1 des voies et moyens.
+- des reversements de fonds sur les dépenses des ministères ne donnant pas lieu à rétablissement de crédits (ligne 2623 ; 63 M€ en exécution 2013)22. Cette dernière recette ne peut d’ailleurs pas être distinguée des autres recettes non fiscales dans le tome 1 des voies et moyens.
 
 Ainsi, de manière générale, il apparait nécessaire de distinguer les recettes assimilables à des recettes d’ordre des autres recettes de manière à donner une image fidèle des comptes de l’Etat.
 
@@ -1521,15 +1521,15 @@ Certains versements de redevables, désignés comme des « amendes » dans le Co
 <!-- p. 62 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-• Les amendes perçues en vertu des articles 1737-I-4, 1784, 1785, 1787, 1788 et 1788 A du CGI23, relatives à la TVA, sont classées en recettes fiscales au sein des recettes de cette même taxe.
+- Les amendes perçues en vertu des articles 1737-I-4, 1784, 1785, 1787, 1788 et 1788 A du CGI23, relatives à la TVA, sont classées en recettes fiscales au sein des recettes de cette même taxe.
 
-• Les amendes perçues au titre des articles 1763 I et II du CGI sont classées en recettes non fiscales24.
+- Les amendes perçues au titre des articles 1763 I et II du CGI sont classées en recettes non fiscales24.
 
 Il en est de même des intérêts correspondant à des décalages de paiement de l’impôt par rapport à une échéance initiale de paiement :
 
-• l’intérêt en contrepartie du paiement différé ou fractionné des droits d'enregistrement est classé en recettes non fiscales25,
+- l’intérêt en contrepartie du paiement différé ou fractionné des droits d'enregistrement est classé en recettes non fiscales25,
 
-• l’intérêt de retard (article 1727 et suivants) est classé en recette fiscale (en pénalité) 26.
+- l’intérêt de retard (article 1727 et suivants) est classé en recette fiscale (en pénalité) 26.
 
 La caractérisation juridique du prélèvement ne conduit pas donc nécessairement à une classification comptable claire en comptabilité budgétaire.
 

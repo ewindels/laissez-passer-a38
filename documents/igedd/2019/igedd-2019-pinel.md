@@ -91,51 +91,56 @@ L’évaluation du dispositif a porté sur l’impact du dispositif sur l’offr
 
 Pour réaliser son évaluation, la mission a :
 
-◆ conduit des entretiens avec les représentants nationaux des parties prenantes concernées ;
+- conduit des entretiens avec les représentants nationaux des parties prenantes concernées ;
 
-◆ effectué des déplacements dans une dizaine de villes de France, pour conduire des entretiens avec des acteurs locaux concernés par le dispositif, tant élus locaux et administrations qu’acteurs privés du logement, qui ont permis d’élaborer des monographies ;
+- effectué des déplacements dans une dizaine de villes de France, pour conduire des entretiens avec des acteurs locaux concernés par le dispositif, tant élus locaux et administrations qu’acteurs privés du logement, qui ont permis d’élaborer des monographies ;
 
-◆ réalisé des analyses statistiques à partir des nombreuses bases de données relatives au dispositif (données fiscales d’impôt sur le revenu, fichiers fonciers, bases logements…).
+- réalisé des analyses statistiques à partir des nombreuses bases de données relatives au dispositif (données fiscales d’impôt sur le revenu, fichiers fonciers, bases logements…).
 
 Les principaux constats de la mission sont :
 
-◆ un dispositif difficile à piloter : • le ministère en charge de la politique du logement ne dispose pas des données fiscales permettant l’identification et la caractérisation des logements financés par le dispositif. La mission a travaillé avec la direction générale des finances publiques (DGFiP) et a éprouvé la qualité de ses données, qui devraient donc, à l’avenir, être transmises au ministère du logement pour traitement respectant les règles du secret fiscal et statistique ; • les traitements réalisés par la mission permettent, pour la première fois, de dénombrer les investissements et de décrire leurs caractéristiques (localisation, surface et prix) et celles des investisseurs (localisation, revenus) ;
+- un dispositif difficile à piloter :
+- le ministère en charge de la politique du logement ne dispose pas des données fiscales permettant l’identification et la caractérisation des logements financés par le dispositif. La mission a travaillé avec la direction générale des finances publiques (DGFiP) et a éprouvé la qualité de ses données, qui devraient donc, à l’avenir, être transmises au ministère du logement pour traitement respectant les règles du secret fiscal et statistique ;
+- les traitements réalisés par la mission permettent, pour la première fois, de dénombrer les investissements et de décrire leurs caractéristiques (localisation, surface et prix) et celles des investisseurs (localisation, revenus) ;
 
-◆ qui présente de nombreux effets négatifs : • pour l’habitant : la concurrence sur l’acquisition des fonciers pousse les promoteurs à concevoir les logements pour attirer les investisseurs, conduisant à une certaine standardisation des logements et parfois une faible qualité d’usage ; • pour l’État : outre les difficultés de pilotage, le dispositif n’atteint que faiblement son objectif de réduction des loyers. Seuls 9,3 % du montant accordé par l’État au titre de la réduction d’impôt se traduisent par des baisses de loyer ; • pour les collectivités : l’automaticité de la réduction fiscale ignore les priorités des politiques locales de l’habitat, notamment en termes de localisation fine, de nombre et de types de logements. Les collectivités rencontrées ont également signalé l’impact en matière de dégradation de copropriétés voire de quartiers ;
+- qui présente de nombreux effets négatifs :
+- pour l’habitant : la concurrence sur l’acquisition des fonciers pousse les promoteurs à concevoir les logements pour attirer les investisseurs, conduisant à une certaine standardisation des logements et parfois une faible qualité d’usage ;
+- pour l’État : outre les difficultés de pilotage, le dispositif n’atteint que faiblement son objectif de réduction des loyers. Seuls 9,3 % du montant accordé par l’État au titre de la réduction d’impôt se traduisent par des baisses de loyer ;
+- pour les collectivités : l’automaticité de la réduction fiscale ignore les priorités des politiques locales de l’habitat, notamment en termes de localisation fine, de nombre et de types de logements. Les collectivités rencontrées ont également signalé l’impact en matière de dégradation de copropriétés voire de quartiers ;
 
 <!-- p. 6 -->
 <!-- entete-page: Synthèse -->
 <!-- pied-page: - 2 - -->
 
-• pour le particulier : l’attrait de la réduction fiscale semble masquer dans la moitié des cas, un rendement net global négatif au bout de 9 ans hors effet de la hausse du prix de l’immobilier. Ce rendement s’explique notamment par une décote de 30 % des prix de l’ancien par rapport au neuf ;
+- pour le particulier : l’attrait de la réduction fiscale semble masquer dans la moitié des cas, un rendement net global négatif au bout de 9 ans hors effet de la hausse du prix de l’immobilier. Ce rendement s’explique notamment par une décote de 30 % des prix de l’ancien par rapport au neuf ;
 
-◆ mais ce dispositif a l’avantage majeur de jouer un rôle d’accélérateur, voire de déclencheur, des projets de logements collectifs en France, puisque la moitié des VEFA sont réalisées en le mobilisant. De l’avis des acteurs rencontrés, la réduction d’impôt Pinel constitue la motivation principale de 80 % des investisseurs. Ce dispositif a donc favorisé un développement important de l’offre locative privée.
+- mais ce dispositif a l’avantage majeur de jouer un rôle d’accélérateur, voire de déclencheur, des projets de logements collectifs en France, puisque la moitié des VEFA sont réalisées en le mobilisant. De l’avis des acteurs rencontrés, la réduction d’impôt Pinel constitue la motivation principale de 80 % des investisseurs. Ce dispositif a donc favorisé un développement important de l’offre locative privée.
 
 La mission ne préconise pas de supprimer toute aide aux particuliers investisseurs. En raison de l’importance des dispositifs d’aide à l’investissement locatif depuis plus de 30 ans dans les programmes immobiliers, une suppression du dispositif entraînerait des perturbations dans la capacité de construction d’une ampleur et d’une durée difficile à anticiper.
 
 La mission recommande un dispositif qui :
 
-◆ incite à la construction de logements répondant davantage aux besoins des habitants (localisation de l’offre locative, niveau des loyers, type et qualité du logement…) ;
+- incite à la construction de logements répondant davantage aux besoins des habitants (localisation de l’offre locative, niveau des loyers, type et qualité du logement…) ;
 
-◆ soit coordonné avec les politiques locales d’habitat et d’aménagement ;
+- soit coordonné avec les politiques locales d’habitat et d’aménagement ;
 
-◆ n’évince pas des projets et des acteurs qui ne s’appuient pas sur lui.
+- n’évince pas des projets et des acteurs qui ne s’appuient pas sur lui.
 
 Il est également nécessaire de renforcer la connaissance et le pilotage du dispositif par l’État.
 
 Pour répondre à ces objectifs, il conviendrait :
 
-◆ de maîtriser le volume d’investissement locatif aidé ;
+- de maîtriser le volume d’investissement locatif aidé ;
 
-◆ de pouvoir cibler les programmes éligibles de manière plus fine ;
+- de pouvoir cibler les programmes éligibles de manière plus fine ;
 
-◆ de conserver l’attrait de la réduction d’impôt pour le particulier investisseur.
+- de conserver l’attrait de la réduction d’impôt pour le particulier investisseur.
 
 À cette fin, deux pistes sont envisageables qui soulèvent toutes deux des questions juridiques et opérationnelles qui devront être approfondies :
 
-◆ à titre principal, contingenter la réduction fiscale avec l’introduction d’un agrément : l’exigence constitutionnelle d’égalité pourrait être satisfaite par la publicité accordée aux opérations éligibles ; la qualité de cette solution dépendra entièrement de la définition dans la loi des critères de répartition et d’attribution du contingent, qui devront être suffisamment flexibles pour permettre le pilotage effectif du dispositif sans obérer sa sécurité juridique ;
+- à titre principal, contingenter la réduction fiscale avec l’introduction d’un agrément : l’exigence constitutionnelle d’égalité pourrait être satisfaite par la publicité accordée aux opérations éligibles ; la qualité de cette solution dépendra entièrement de la définition dans la loi des critères de répartition et d’attribution du contingent, qui devront être suffisamment flexibles pour permettre le pilotage effectif du dispositif sans obérer sa sécurité juridique ;
 
-◆ à titre de solution de repli, transformer le dispositif en aide budgétaire, en étant attentif à en préserver l’attractivité pour des particuliers qui recherchent principalement à réduire leur impôt.
+- à titre de solution de repli, transformer le dispositif en aide budgétaire, en étant attentif à en préserver l’attractivité pour des particuliers qui recherchent principalement à réduire leur impôt.
 
 Dans les deux cas, le contingent aidé serait réparti au niveau infrarégional par les préfets sur la base des priorités nationales et locales.
 
@@ -238,27 +243,27 @@ Le dispositif d’aide Pinel consiste en une réduction d’impôt sur le revenu
 
 Pour réaliser son évaluation, la mission a :
 
-◆ mené des entretiens avec les représentants nationaux des parties prenantes concernées ;
+- mené des entretiens avec les représentants nationaux des parties prenantes concernées ;
 
-◆ effectué des déplacements dans une dizaine de villes de France, pour s’entretenir avec des acteurs locaux concernés par le dispositif, tant élus locaux et administrations qu’acteurs privés du logement, qui ont permis d’élaborer des monographies ;
+- effectué des déplacements dans une dizaine de villes de France, pour s’entretenir avec des acteurs locaux concernés par le dispositif, tant élus locaux et administrations qu’acteurs privés du logement, qui ont permis d’élaborer des monographies ;
 
-◆ réalisé des analyses statistiques à partir des nombreuses bases de données relatives au dispositif (données fiscales d’impôt sur le revenu, fichiers fonciers, bases logements…).
+- réalisé des analyses statistiques à partir des nombreuses bases de données relatives au dispositif (données fiscales d’impôt sur le revenu, fichiers fonciers, bases logements…).
 
 En raison des données disponibles ou informations recueillis dans les échanges, les analyses conduites par la mission concernent, soit le seul dispositif Pinel (analyses à partir de 2014), soit le dispositif Pinel et ses prédécesseurs (période antérieure à 2014).
 
 Après avoir rappelé le contexte du logement locatif et des dispositifs d’aide à l’investissement locatif, dont le dispositif Pinel, le présent rapport expose successivement les différents constats objectivés de la mission :
 
-◆ la description des logements et des investisseurs Pinel. Cette photographie n’avait jamais été produite faute jusqu’alors de données fiscales disponibles ;
+- la description des logements et des investisseurs Pinel. Cette photographie n’avait jamais été produite faute jusqu’alors de données fiscales disponibles ;
 
-◆ le Pinel du point de vue de l’État, présentant notamment l’estimation de la baisse de loyer pour les locataires permise par le dispositif ;
+- le Pinel du point de vue de l’État, présentant notamment l’estimation de la baisse de loyer pour les locataires permise par le dispositif ;
 
-◆ le Pinel du point de vue de l’investisseur, avec une estimation de la rentabilité de ces investissements pour le particulier ;
+- le Pinel du point de vue de l’investisseur, avec une estimation de la rentabilité de ces investissements pour le particulier ;
 
-◆ le Pinel du point de vue des collectivités territoriales, mesurant notamment l’adéquation des logements Pinel avec les objectifs locaux en matière de politique de l’habitat ;
+- le Pinel du point de vue des collectivités territoriales, mesurant notamment l’adéquation des logements Pinel avec les objectifs locaux en matière de politique de l’habitat ;
 
-◆ le Pinel du point de vue du promoteur, avec notamment l’impact en matière de pression sur la ressource foncière ;
+- le Pinel du point de vue du promoteur, avec notamment l’impact en matière de pression sur la ressource foncière ;
 
-◆ le rôle du crédit d’impôt dans le déclenchement de l’achat du particulier et dans le modèle de la promotion immobilière.
+- le rôle du crédit d’impôt dans le déclenchement de l’achat du particulier et dans le modèle de la promotion immobilière.
 
 À partir de ces différents constats, la mission esquisse des pistes d’évolution du dispositif. En raison du délai contraint de la mission, les propositions pourraient utilement bénéficier d’analyses complémentaires, pour préciser leurs modalités de mises en œuvre, tant juridiques et financières qu’organisationnelles.
 
@@ -300,17 +305,17 @@ Depuis le 1er janvier 2014, les investisseurs institutionnels bénéficient d’
 
 CDC Habitat a fourni plusieurs informations qualitatives à la mission confirmant l’intérêt croissant des investisseurs institutionnels pour le logement, qui s’explique par la baisse de rentabilité de l’immobilier de bureaux et de commerce ainsi que d’autres classes d’actifs en période de baisse de taux d’intérêt :
 
-◆ la première levée de fonds d’un milliard d’euros réalisée en 2014-2015 a permis d’investir 1,7 Md€ dans le logement intermédiaire. CDC Habitat a cependant indiqué que la levée de fonds avait été longue et difficile, du fait de la frilosité initiale des investisseurs à revenir dans le logement ;
+- la première levée de fonds d’un milliard d’euros réalisée en 2014-2015 a permis d’investir 1,7 Md€ dans le logement intermédiaire. CDC Habitat a cependant indiqué que la levée de fonds avait été longue et difficile, du fait de la frilosité initiale des investisseurs à revenir dans le logement ;
 
-◆ en revanche, fin 2018, la seconde levée de fonds a été rapide. CDC Habitat a clôturé la levée de fonds à 1,25 Md€, permettant d’investir 2 Md€, une fois l’effet de levier de l’emprunt intégré.
+- en revanche, fin 2018, la seconde levée de fonds a été rapide. CDC Habitat a clôturé la levée de fonds à 1,25 Md€, permettant d’investir 2 Md€, une fois l’effet de levier de l’emprunt intégré.
 
 La mission a principalement relevé cette dynamique au sein d’opérateurs tels que CDC Habitat et Action logement (IN’LI), voire certains bailleurs sociaux. Elle n’a pas eu connaissance d’investissements directs de la part des institutionnels privés (assurances, mutuelles…)
 
 Selon les entretiens conduits par la mission avec des promoteurs et des investisseurs institutionnels, plusieurs éléments peuvent en revanche ralentir la dynamique de ces derniers :
 
-◆ la concurrence avec les investisseurs particuliers au niveau des promoteurs : en raison de leur capacité de négociation des prix vis-à-vis des promoteurs7, il est possible que ceux-ci préfèrent vendre à des particuliers, malgré des coûts de commercialisation supérieurs ;
+- la concurrence avec les investisseurs particuliers au niveau des promoteurs : en raison de leur capacité de négociation des prix vis-à-vis des promoteurs7, il est possible que ceux-ci préfèrent vendre à des particuliers, malgré des coûts de commercialisation supérieurs ;
 
-◆ l’exonération de taxe foncière sur les propriétés bâties sur 20 ans dont ne bénéficient pas les investisseurs particuliers peut être un frein pour certaines collectivités locales, alors que certaines se concentrent sur l’atteinte de l’objectif de 25 % de logements sociaux8.
+- l’exonération de taxe foncière sur les propriétés bâties sur 20 ans dont ne bénéficient pas les investisseurs particuliers peut être un frein pour certaines collectivités locales, alors que certaines se concentrent sur l’atteinte de l’objectif de 25 % de logements sociaux8.
 
 #### Le taux d’effort des ménages locataires du parc privé a augmenté
 
@@ -336,9 +341,9 @@ En outre, le taux d’effort des ménages locataires du parc privé est supérie
 
 Au regard de l’offre existante, le besoin en logement intermédiaire s’observe sur les marchés tendus lorsqu’une part importante des ménages respecte les conditions cumulatives suivantes :
 
-◆ des revenus proches des plafonds de ressources du logement HLM de niveau PLS11 (prêt locatif social) mais la demande dans le parc social ne leur permet pas d’y accéder ;
+- des revenus proches des plafonds de ressources du logement HLM de niveau PLS11 (prêt locatif social) mais la demande dans le parc social ne leur permet pas d’y accéder ;
 
-◆ des revenus trop faibles pour leur permettre d’accéder au parc locatif privé.
+- des revenus trop faibles pour leur permettre d’accéder au parc locatif privé.
 
 Dans certaines communes situées en zones tendues, l’écart entre le plafond du parc social (loyer plafond PLS) et les loyers de marché (cf. tableau 1) est important et laisse une place pour le logement intermédiaire.
 
@@ -370,11 +375,11 @@ Source : Observatoires locaux des loyers.
 
 Les dispositifs d'investissement locatif permettent à un particulier souhaitant investir dans un logement, de déduire fiscalement une partie du montant de son investissement, à condition de le louer. Ces outils fiscaux ont pris des formes différentes et se sont précisés au fil des années :
 
-◆ amortissements accélérés ou réductions d’impôts ;
+- amortissements accélérés ou réductions d’impôts ;
 
-◆ engagements de location sur des durées qui ont évolué, sans contreparties, puis avec contreparties sociales (niveaux des loyers et des revenus des locataires) ;
+- engagements de location sur des durées qui ont évolué, sans contreparties, puis avec contreparties sociales (niveaux des loyers et des revenus des locataires) ;
 
-◆ application sur tout le territoire de manière uniforme puis éligibilité et paramètres dépendant d’un zonage de plus en plus précis.
+- application sur tout le territoire de manière uniforme puis éligibilité et paramètres dépendant d’un zonage de plus en plus précis.
 
 Ces mesures de défiscalisation en faveur de l’investissement locatif neuf ont attiré les bailleurs particuliers en masse sur le marché de l’immobilier locatif depuis 1984.
 
@@ -398,9 +403,9 @@ Le niveau de réduction d’impôt (pour une valeur d’achat plafonnée à 5 50
 
 Le dispositif Pinel a été recentré sur les zones tendues et quelques zones particulières :
 
-◆ à compter du 1er janvier 2018, il a été limité aux seules acquisitions ou constructions de logements réalisées dans les zones A, A bis et B1 du territoire (cf. carte 1), soit dans les zones géographiques où la tension entre l'offre et la demande de logements est la plus forte (exclusion des zones B2 et C éligibles auparavant sur agrément des préfets de région) ;
+- à compter du 1er janvier 2018, il a été limité aux seules acquisitions ou constructions de logements réalisées dans les zones A, A bis et B1 du territoire (cf. carte 1), soit dans les zones géographiques où la tension entre l'offre et la demande de logements est la plus forte (exclusion des zones B2 et C éligibles auparavant sur agrément des préfets de région) ;
 
-◆ depuis 2018, extension aux investissements réalisés dans des communes couvertes ou ayant été couvertes par un contrat de redynamisation des sites de défense (CRSD13).
+- depuis 2018, extension aux investissements réalisés dans des communes couvertes ou ayant été couvertes par un contrat de redynamisation des sites de défense (CRSD13).
 
 [^12]: 12 Sylvia Pinel a été ministre chargé du logement du 2 avril 2014 au 11 février 2016 dans les gouvernements Valls.
 
@@ -491,17 +496,17 @@ Source : Mission avec l’application Magrit.
 
 En matière de localisation des investissements Pinel par rapport au zonage :
 
-◆ 229 investissements sont localisés à Paris, soit moins de 1 % des logements ;
+- 229 investissements sont localisés à Paris, soit moins de 1 % des logements ;
 
-◆ 18 481 investissements localisés en zone A (et A bis), soit 29 % des logements ;
+- 18 481 investissements localisés en zone A (et A bis), soit 29 % des logements ;
 
-◆ 36 427 investissements localisés en zone B1, soit 57 % des logements ;
+- 36 427 investissements localisés en zone B1, soit 57 % des logements ;
 
-◆ 8 074 investissements localisés en zone B2, soit 13 % des logements ;
+- 8 074 investissements localisés en zone B2, soit 13 % des logements ;
 
-◆ 228 investissements sont en zone C, soit moins de 1 % des logements ;
+- 228 investissements sont en zone C, soit moins de 1 % des logements ;
 
-◆ 24 investissements n’ont pu être localisés selon les zonages en raison des fusions de communes.
+- 24 investissements n’ont pu être localisés selon les zonages en raison des fusions de communes.
 
 #### Les ménages qui bénéficient du dispositif Pinel ont des revenus qui les situent dans le dernier décile et la moitié d’entre eux investissent dans leur département de résidence
 
@@ -545,9 +550,9 @@ Il apparaît que 30 236 investisseurs, soit un peu moins de 50 % de l’échanti
 
 En matière de distance de l’investisseur par rapport au logement acheté :
 
-◆ les investisseurs qui investissent le plus fortement dans une région différente de celle de leur résidence principale sont majoritairement situés en Ile-de-France et en Bourgogne-Franche-Comté ;
+- les investisseurs qui investissent le plus fortement dans une région différente de celle de leur résidence principale sont majoritairement situés en Ile-de-France et en Bourgogne-Franche-Comté ;
 
-◆ au contraire, ceux qui investissent majoritairement dans leur région sont situés en Occitanie ou proche de la façade Atlantique.
+- au contraire, ceux qui investissent majoritairement dans leur région sont situés en Occitanie ou proche de la façade Atlantique.
 
 Carte 3 : Répartition des investisseurs et de la part de leurs investissements réalisés hors de
 
@@ -561,9 +566,9 @@ Source : Données DGFiP, calculs mission d’après les travaux du pôle science
 
 Pour déterminer la localisation des logements des particuliers achetant loin de leur domicile, la mission a fait les mêmes analyses en se plaçant du point de vue des logements Les départements dans lesquels résident moins de 40 % des particuliers qui y ont investi en Pinel :
 
-◆ dans un grand quart Sud-Ouest : Aude (22 %), Haute-Garonne (30,2 %), Pyrénées-Orientales (30,2 %), Gironde (32,3 %), Vaucluse (35,0 %), Hérault (35,2 %), Landes (37,3 %), Pyrénées-Atlantiques (38,0 %) et Charente-Maritime (38,4 %) ;
+- dans un grand quart Sud-Ouest : Aude (22 %), Haute-Garonne (30,2 %), Pyrénées-Orientales (30,2 %), Gironde (32,3 %), Vaucluse (35,0 %), Hérault (35,2 %), Landes (37,3 %), Pyrénées-Atlantiques (38,0 %) et Charente-Maritime (38,4 %) ;
 
-◆ trois départements d’Ile de France : Paris (21 %), Seine-Saint-Denis (33,3 %) et Val-de-Marne (39,6 %).
+- trois départements d’Ile de France : Paris (21 %), Seine-Saint-Denis (33,3 %) et Val-de-Marne (39,6 %).
 
 \2. Pour l’État, une dépense fiscale en expansion (estimée à 2 Md€ en régime de croisière), peu pilotable, plus élevée que l’aide fiscale aux bailleurs institutionnels et dont la contrepartie en économies de loyer est très faible
 
@@ -597,9 +602,9 @@ La mission a estimé par ailleurs, qu’en régime de croisière, le coût pour 
 
 Chaque dépense publique est susceptible de déclencher des actions générant à leur tour des recettes fiscales. Pour autant, le bilan ne saurait être positif pour les finances publiques que dans deux cas :
 
-◆ si ces actions ont un effet positif sur la croissance de l’économie dans son ensemble, cas le plus favorable ;
+- si ces actions ont un effet positif sur la croissance de l’économie dans son ensemble, cas le plus favorable ;
 
-◆ si elles conduisent à un report d’activités peu taxées vers des activités plus taxées, ce qui conduit toutefois à une augmentation du taux de prélèvement obligatoire.
+- si elles conduisent à un report d’activités peu taxées vers des activités plus taxées, ce qui conduit toutefois à une augmentation du taux de prélèvement obligatoire.
 
 Lors des entretiens conduits par la mission, les professionnels du secteur de la construction lui ont indiqué avoir commandé une étude20 selon laquelle « un euro investi par l’État dans un logement bénéficiant du dispositif Pinel rapporte 1,65 euro de revenus ».
 
@@ -617,11 +622,11 @@ Cette estimation compare le coût de l’avantage fiscal aux recettes de TVA li�
 
 La mission a réalisé une première estimation en comparant le rendement fiscal de l’ensemble des flux d’un investissement Pinel à ce que ces flux seraient devenus en l’absence d’investissement locatif. Elle signale que les hypothèses de comportements des bailleurs et locataires sont celles qui ont le plus d’impact sur le résultat de cette estimation. Aussi, la mission a effectué ces calculs avec plusieurs hypothèses :
 
-◆ l’effet d’aubaine pour les investisseurs a été testé à 20 et 40 % ;
+- l’effet d’aubaine pour les investisseurs a été testé à 20 et 40 % ;
 
-◆ la part des locataires qui auraient pu décohabiter, même en l’absence du nouveau logement, a été testée à 30, 50 et 80 % ;
+- la part des locataires qui auraient pu décohabiter, même en l’absence du nouveau logement, a été testée à 30, 50 et 80 % ;
 
-◆ la part des sommes investies que l’investisseur aurait consommée a été testée à 20, 50 et 70 %.
+- la part des sommes investies que l’investisseur aurait consommée a été testée à 20, 50 et 70 %.
 
 Aucune des combinaisons de ces hypothèses testées par la mission n’aboutit à un bilan positif pour les finances publiques.
 
@@ -649,19 +654,19 @@ Source : Mission.
 
 Il apparaît notamment que :
 
-◆ la part des appartements dont le plafond Pinel est inférieur au loyer de marché est variable selon les zones : 20 % en zone A bis, 30 % en zone B2, 54 % en zone A et 66 % en zone B1 ;
+- la part des appartements dont le plafond Pinel est inférieur au loyer de marché est variable selon les zones : 20 % en zone A bis, 30 % en zone B2, 54 % en zone A et 66 % en zone B1 ;
 
-◆ pour l’ensemble des zones, 18 596 logements sur 32 584, soit 57 % du total ont un loyer plafond inférieur au loyer de marché ;
+- pour l’ensemble des zones, 18 596 logements sur 32 584, soit 57 % du total ont un loyer plafond inférieur au loyer de marché ;
 
-◆ en zones A et B1, les écarts moyens et médians sont légèrement négatifs (-1 à -3 %).
+- en zones A et B1, les écarts moyens et médians sont légèrement négatifs (-1 à -3 %).
 
 Pour l’ensemble des zones, la comparaison de la baisse des loyers liée au plafonnement des loyers Pinel (sur neuf ans) par rapport au coût de la réduction d’impôt pour l’État (sur neuf ans également) fait ressortir que :
 
-◆ l’impact en termes d’économies de loyers est de 107 M€ ;
+- l’impact en termes d’économies de loyers est de 107 M€ ;
 
-◆ le coût total pour les finances publiques est de 1 147 M€ ;
+- le coût total pour les finances publiques est de 1 147 M€ ;
 
-◆ la réduction de loyer représente donc 9,3 % du coût de la réduction d’impôt.
+- la réduction de loyer représente donc 9,3 % du coût de la réduction d’impôt.
 
 Ainsi, la réduction de loyer permise par les plafonds de loyer des investissements Pinel représente moins de 10 % du coût du dispositif. Les neuf dixièmes de la dépense liée au Pinel ont donc pour seule contrepartie la construction d’un logement locatif.
 
@@ -743,9 +748,9 @@ Selon ces acteurs, la difficulté viendrait principalement de la concurrence des
 
 Aussi, certains élus de ces zones non éligibles ont indiqué qu’ils préféreraient :
 
-◆ dans l’idéal un contingentement du Pinel en nombre et localisation, octroyant à leur collectivité quelques unités, en lien avec leurs besoins ;
+- dans l’idéal un contingentement du Pinel en nombre et localisation, octroyant à leur collectivité quelques unités, en lien avec leurs besoins ;
 
-◆ dans le cas contraire, une suppression du Pinel pour l’ensemble de la France, plutôt que son extension à tout le territoire.
+- dans le cas contraire, une suppression du Pinel pour l’ensemble de la France, plutôt que son extension à tout le territoire.
 
 Les données d’ECLN permettent de mettre en avant des tendances de ventes des logements collectifs par zone (cf. graphique 5).
 
@@ -755,9 +760,9 @@ Source : Mission d’après ECLN.
 
 On note ainsi deux périodes distinctes :
 
-◆ jusqu’en 2009, les quatre zones suivent des tendances similaires avec une relative hausse entre 2005 et 2007 et une baisse marquée en 2008 et 2009 ;
+- jusqu’en 2009, les quatre zones suivent des tendances similaires avec une relative hausse entre 2005 et 2007 et une baisse marquée en 2008 et 2009 ;
 
-◆ depuis 2010, alors que les ventes ont repris en zones A et B1 pour dépasser, à partir de 2016, les ventes de l’année 2007, celles des zones B2 et C sont restées à un niveau faible. La zone B2 suit, toutefois, à un niveau plus faible qu’auparavant, les tendances des zones A et B1.
+- depuis 2010, alors que les ventes ont repris en zones A et B1 pour dépasser, à partir de 2016, les ventes de l’année 2007, celles des zones B2 et C sont restées à un niveau faible. La zone B2 suit, toutefois, à un niveau plus faible qu’auparavant, les tendances des zones A et B1.
 
 <!-- p. 29 -->
 <!-- entete-page: Rapport -->
@@ -809,9 +814,9 @@ Par ailleurs, une analyse de localisation fine des logements (hors plafonds de l
 
 S’il paraît pertinent de pouvoir affiner la localisation des logements au niveau du quartier ou de la ville, au sein d’un groupe de villes ayant le même zonage actuel, comme ceci est remonté dans les entretiens, alors :
 
-◆ la fixation de loyers plafond, fût-ce au niveau du quartier, n’est pas suffisante ;
+- la fixation de loyers plafond, fût-ce au niveau du quartier, n’est pas suffisante ;
 
-◆ la fixation d’un zonage national selon la maille communale pour déterminer l’éligibilité au dispositif ne paraît pas suffisante.
+- la fixation d’un zonage national selon la maille communale pour déterminer l’éligibilité au dispositif ne paraît pas suffisante.
 
 [^26]: 26 OLL pour les écarts de loyers, agents immobiliers pour les prix d’acquisition (site meilleursagents.com).
 
@@ -833,9 +838,13 @@ Enfin, certains élus de communes au parc de logements vétuste mettent en avant
 
 Les élus interrogés par la mission ont signalé que les copropriétés majoritairement composés d’appartements en investissement locatif défiscalisé 27 présentent des risques :
 
-◆ pour la qualité du logement initial, du fait de l’intérêt moindre des investisseurs pour ses caractéristiques ;
+- pour la qualité du logement initial, du fait de l’intérêt moindre des investisseurs pour ses caractéristiques ;
 
-◆ pour l’entretien du logement et de la copropriété, en raison : • de l’absence d’intérêt des propriétaires bailleurs, pour la gestion quotidienne de la copropriété ; • de l’absence d’intérêts pour la qualité de vie dans la copropriété, qui proviendrait majoritairement des propriétaires occupants ; • d’une relative frilosité à financer des travaux ; • d’un plus grand taux de rotation des locataires du fait de la qualité moindre des logements, notamment de leur localisation (éloignement des transports en commun) ou de leurs prestations (surface de rangement limitée, absence de balcon, mono-exposition…).
+- pour l’entretien du logement et de la copropriété, en raison :
+- de l’absence d’intérêt des propriétaires bailleurs, pour la gestion quotidienne de la copropriété ;
+- de l’absence d’intérêts pour la qualité de vie dans la copropriété, qui proviendrait majoritairement des propriétaires occupants ;
+- d’une relative frilosité à financer des travaux ;
+- d’un plus grand taux de rotation des locataires du fait de la qualité moindre des logements, notamment de leur localisation (éloignement des transports en commun) ou de leurs prestations (surface de rangement limitée, absence de balcon, mono-exposition…).
 
 Tous ces facteurs sont susceptibles d’aboutir à terme à un état de dégradation conduisant leur collectivité à mettre en œuvre et financer des actions réparatrices.
 
@@ -871,9 +880,9 @@ Pour estimer la décote du prix (en €/m²) des appartements anciens par rappor
 
 La décote moyenne de l’ancien par rapport au Pinel est ainsi estimée à 32 %, avec :
 
-◆ des écarts de prix légèrement plus importants au sein d’une section cadastrale que dans l’ensemble de la commune. Cela pourrait indiquer que les investissements se font dans des sections dont le prix moyen est plus faible que la moyenne de la commune, c’est-à-dire des quartiers moins cotés que la moyenne de la ville ;
+- des écarts de prix légèrement plus importants au sein d’une section cadastrale que dans l’ensemble de la commune. Cela pourrait indiquer que les investissements se font dans des sections dont le prix moyen est plus faible que la moyenne de la commune, c’est-à-dire des quartiers moins cotés que la moyenne de la ville ;
 
-◆ une décote médiane de 31 % à 33 % et un écart de prix moyen de 27 % à 29 %.
+- une décote médiane de 31 % à 33 % et un écart de prix moyen de 27 % à 29 %.
 
 Ce niveau de décote ne semble pas spécifique au Pinel. À titre d’illustration, le montant moyen des ventes d’appartements hors VEFA est inférieur en moyenne de 28 % aux transactions d’appartements en VEFA, dans la même section cadastrale.
 
@@ -985,21 +994,21 @@ La rentabilité de l’investissement Pinel (rendement sur neuf ans) est annulé
 
 Pour déterminer le prix maximal qu’il est susceptible de payer pour acquérir un terrain en vue d’y construire un programme immobilier, le promoteur effectue classiquement un calcul de type « compte à rebours » :
 
-◆ il doit dans un premier temps évaluer la recette qu’il peut escompter de la vente du programme réalisé ;
+- il doit dans un premier temps évaluer la recette qu’il peut escompter de la vente du programme réalisé ;
 
-◆ de cette recette attendue, il déduira ensuite les dépenses nécessaires pour réaliser le programme et le commercialiser ;
+- de cette recette attendue, il déduira ensuite les dépenses nécessaires pour réaliser le programme et le commercialiser ;
 
-◆ le solde qui apparaît après déduction de ces différentes dépenses des recettes attendues correspond à la charge foncière maximale que le programme est susceptible d’absorber et que le promoteur peut donc proposer au propriétaire du terrain.
+- le solde qui apparaît après déduction de ces différentes dépenses des recettes attendues correspond à la charge foncière maximale que le programme est susceptible d’absorber et que le promoteur peut donc proposer au propriétaire du terrain.
 
 ##### 5.1.2. Une hausse de 1 % du prix de vente permet d’augmenter de 4 % le montant que le promoteur peut proposer pour acquérir le foncier
 
 Les coûts relatifs au foncier représentent en moyenne 26 % de l’ensemble des coûts de promotion immobilière selon la FFB et la FPI, et ils se répartissent comme suit :
 
-◆ le terrain nu HT représente 14,4 % ;
+- le terrain nu HT représente 14,4 % ;
 
-◆ les aménagements HT représentent 7,2 % ;
+- les aménagements HT représentent 7,2 % ;
 
-◆ la TVA pour le terrain aménagé représente 4,3 %.
+- la TVA pour le terrain aménagé représente 4,3 %.
 
 La mission, appuyé par le pôle science des données de l’IGF, a estimé, sur les parcelles ayant conduit à des logements Pinel, le prix du foncier, d’une part en prix au m² de terrain, et, d’autre part en prix au m² des logements vendus (estimation de la charge foncière).
 
@@ -1009,9 +1018,9 @@ La mission, appuyé par le pôle science des données de l’IGF, a estimé, sur
 
 Les prix médians et moyens sont de :
 
-◆ 568 €/m² en moyenne et 457 €/m² en médiane pour les prix d’achat de terrain nu ;
+- 568 €/m² en moyenne et 457 €/m² en médiane pour les prix d’achat de terrain nu ;
 
-◆ 555 €/m² en moyenne et 460 €/m² en médiane pour les prix de terrain rapporté au nombre de m² des logements vendus, correspondant à l’estimation de la charge foncière, hors aménagement (graphique 8).
+- 555 €/m² en moyenne et 460 €/m² en médiane pour les prix de terrain rapporté au nombre de m² des logements vendus, correspondant à l’estimation de la charge foncière, hors aménagement (graphique 8).
 
 Le prix de vente TTC des appartements Pinel en France est en moyenne de 3 886 €/m². La part du foncier nu HT est donc comprise entre 12 et 14 %, légèrement inférieure par rapport à la moyenne estimée 14,4 % par la FPI.
 
@@ -1043,9 +1052,9 @@ Par ailleurs, les promoteurs rencontrés par la mission ont indiqué que les par
 
 Le bon déroulement d’une opération d’immobilier résidentiel est lié à la commercialisation rapide d’un certain nombre de lots de l’opération. Les acquéreurs qui s’engagent dans une procédure de vente en l’état futur d’achèvement (VEFA) sont, à ce titre, précieux car ils permettent d’en accélérer les étapes :
 
-◆ la signature du contrat de réservation en VEFA par les premiers acquéreurs constitue une rentrée financière pour le financement de la promotion immobilière ;
+- la signature du contrat de réservation en VEFA par les premiers acquéreurs constitue une rentrée financière pour le financement de la promotion immobilière ;
 
-◆ franchir un certain taux de pré-commercialisation (entre 30 et 50 % du chiffre d’affaires) est nécessaire pour obtenir la garantie financière d’achèvement (GFA), qui permet de signer les ventes correspondant aux contrats de réservation en sécurisant les acquéreurs.
+- franchir un certain taux de pré-commercialisation (entre 30 et 50 % du chiffre d’affaires) est nécessaire pour obtenir la garantie financière d’achèvement (GFA), qui permet de signer les ventes correspondant aux contrats de réservation en sécurisant les acquéreurs.
 
 ##### 5.2.2. 82 % des investissements Pinel sont réalisés en VEFA et 40 % à 60 % des VEFA sont des investissements Pinel
 
@@ -1065,9 +1074,9 @@ En tout état de cause, les investisseurs Pinel, représentent de l’ordre de 4
 
 En l’absence de particuliers bailleurs, le lancement des programmes immobiliers dans leur ensemble serait vraisemblablement plus compliqué. A minima, le délai pour atteindre le niveau plancher de réservations exigé par les banques, serait plus long. Deux autres effets pourraient également conduire à un ralentissement de la promotion immobilière, car un promoteur doit immobiliser des fonds propres pour lancer un programme :
 
-◆ une durée de commercialisation plus longue qui implique d’immobiliser plus longtemps les fonds propres du promoteur ;
+- une durée de commercialisation plus longue qui implique d’immobiliser plus longtemps les fonds propres du promoteur ;
 
-◆ une moindre pré-commercialisation qui implique de mobiliser plus de fonds propres du promoteur par programme.
+- une moindre pré-commercialisation qui implique de mobiliser plus de fonds propres du promoteur par programme.
 
 ### 6. Propositions
 
@@ -1079,17 +1088,17 @@ Le diagnostic du dispositif Pinel établi par la mission est contrasté.
 
 D’une part, il cumule de nombreux inconvénients :
 
-◆ il conduit à construire des logements très standardisés qui paraissent davantage répondre aux besoins des investisseurs qu’à ceux de leurs potentiels habitants ;
+- il conduit à construire des logements très standardisés qui paraissent davantage répondre aux besoins des investisseurs qu’à ceux de leurs potentiels habitants ;
 
-◆ il ne contribue que marginalement à l’offre de logements à loyer intermédiaire ;
+- il ne contribue que marginalement à l’offre de logements à loyer intermédiaire ;
 
-◆ la nature, la qualité et la localisation des constructions échappent largement à la coordination des collectivités locales, qui ont des objectifs variés (offre locative, qualité du parc, limitation des résidences secondaires...) ;
+- la nature, la qualité et la localisation des constructions échappent largement à la coordination des collectivités locales, qui ont des objectifs variés (offre locative, qualité du parc, limitation des résidences secondaires...) ;
 
-◆ il exerce très probablement deux effets d’éviction : un premier à l’encontre des communes qui n’y sont pas éligibles et qui parviennent difficilement à attirer des promoteurs pour leurs projets ; un second à l’encontre des investisseurs institutionnels auxquels les acteurs de la construction préfèrent les particuliers soutenus par le Pinel ;
+- il exerce très probablement deux effets d’éviction : un premier à l’encontre des communes qui n’y sont pas éligibles et qui parviennent difficilement à attirer des promoteurs pour leurs projets ; un second à l’encontre des investisseurs institutionnels auxquels les acteurs de la construction préfèrent les particuliers soutenus par le Pinel ;
 
-◆ l’attrait fiscal incite les particuliers à effectuer des choix d’investissement non rentables ;
+- l’attrait fiscal incite les particuliers à effectuer des choix d’investissement non rentables ;
 
-◆ il est peu pilotable pour l’État, du fait de sa nature fiscale (le secret fiscal s’oppose à la transmission des informations à la direction compétente) et du délai séparant le fait générateur de sa déclaration effective par le particulier ce qui entretient un halo d’incertitude autour de sa mobilisation effective.
+- il est peu pilotable pour l’État, du fait de sa nature fiscale (le secret fiscal s’oppose à la transmission des informations à la direction compétente) et du délai séparant le fait générateur de sa déclaration effective par le particulier ce qui entretient un halo d’incertitude autour de sa mobilisation effective.
 
 [^32]: 32 Cette proportion monte à 98 % et 167 % pour les années 2016 et 2017. Ceci tend à montrer que la fourchette haute des estimations du nombre de Pinel pour ces années est trop élevée.
 
@@ -1117,23 +1126,29 @@ La mission juge également nécessaire de rétablir les conditions d’une meill
 
 Pour répondre à ces objectifs il convient :
 
-◆ de maîtriser le volume d’investissement locatif aidé : • en fixant la proportion maximale dans un projet immobilier pour assurer une certaine mixité de statut d’occupation dans les copropriétés et les quartiers, en fonction des priorités locales ; • en plafonnant le nombre total de logements locatifs aidés dans une commune, de façon à pouvoir contenir leur multiplication dans les zones A et B1 et éviter qu’ils n’évincent des projets incluant des logements qui répondent mieux à des besoins locaux (des logements familiaux par exemple) même s’ils ne sont pas taillés pour la défiscalisation proposée à des particuliers investisseurs ; • en autorisant quelques projets ponctuels dans des communes des zones B2 et C ;
+- de maîtriser le volume d’investissement locatif aidé :
+- en fixant la proportion maximale dans un projet immobilier pour assurer une certaine mixité de statut d’occupation dans les copropriétés et les quartiers, en fonction des priorités locales ;
+- en plafonnant le nombre total de logements locatifs aidés dans une commune, de façon à pouvoir contenir leur multiplication dans les zones A et B1 et éviter qu’ils n’évincent des projets incluant des logements qui répondent mieux à des besoins locaux (des logements familiaux par exemple) même s’ils ne sont pas taillés pour la défiscalisation proposée à des particuliers investisseurs ;
+- en autorisant quelques projets ponctuels dans des communes des zones B2 et C ;
 
 <!-- p. 40 -->
 <!-- entete-page: Rapport -->
 <!-- pied-page: - 30 - -->
 
-◆ de pouvoir cibler les programmes éligibles de manière plus fine : • pour que les développements soient mieux coordonnés avec les projets des collectivités ; • pour fixer, le cas échéant, le plafond de loyer du logement intermédiaire en fonction de la tension du marché ; • pour fixer d’autres paramètres éventuels, en fonction des besoins et de la situation locale ;
+- de pouvoir cibler les programmes éligibles de manière plus fine :
+- pour que les développements soient mieux coordonnés avec les projets des collectivités ;
+- pour fixer, le cas échéant, le plafond de loyer du logement intermédiaire en fonction de la tension du marché ;
+- pour fixer d’autres paramètres éventuels, en fonction des besoins et de la situation locale ;
 
-◆ de conserver l’attrait de la réduction d’impôt pour le particulier investisseur.
+- de conserver l’attrait de la réduction d’impôt pour le particulier investisseur.
 
 Il s’agit ainsi de passer d’une logique de guichet ouvert de droit dans les communes tendues à un soutien maîtrisé et orienté au regard des besoins de logement des habitants et de l’impact des constructions nouvelles et passées sur l’habitat et l’espace urbain.
 
 Cette maîtrise nécessite de surmonter deux difficultés :
 
-◆ contingenter et allouer le contingent d’une réduction d’impôts ;
+- contingenter et allouer le contingent d’une réduction d’impôts ;
 
-◆ concilier la modulation locale (des loyers et des autres paramètres) avec l’intelligibilité de la situation pour les promoteurs et les investisseurs potentiellement répartis sur tout le territoire.
+- concilier la modulation locale (des loyers et des autres paramètres) avec l’intelligibilité de la situation pour les promoteurs et les investisseurs potentiellement répartis sur tout le territoire.
 
 La mission a étudié à titre principal l’hypothèse d’une évolution du dispositif qui conserverait sa nature fiscale et, à titre de solution de repli, sa transformation en dispositif budgétaire. Les aspects juridiques et opérationnels du dispositif retenu devront faire l’objet d’une analyse détaillée avant sa mise en œuvre.
 
@@ -1143,9 +1158,11 @@ Deux approches sont envisageables pour définir et allouer le contingent : parti
 
 La mission recommande d’écarter la seconde option pour deux raisons :
 
-◆ le dispositif est une réduction d’impôt sur le revenu, qui est un impôt national ;
+- le dispositif est une réduction d’impôt sur le revenu, qui est un impôt national ;
 
-◆ faire reposer la décision sur l’échelon local pourrait revenir : • soit, en l’absence de zonage national, à rendre potentiellement éligible l’ensemble du territoire, faisant renaître le risque de surinvestissement dans des zones détendues ; • soit à l’inverse, avec un zonage national strict, à exclure définitivement certains territoires qui peuvent avoir des besoins très ponctuels.
+- faire reposer la décision sur l’échelon local pourrait revenir :
+- soit, en l’absence de zonage national, à rendre potentiellement éligible l’ensemble du territoire, faisant renaître le risque de surinvestissement dans des zones détendues ;
+- soit à l’inverse, avec un zonage national strict, à exclure définitivement certains territoires qui peuvent avoir des besoins très ponctuels.
 
 <!-- p. 41 -->
 <!-- entete-page: Rapport -->
@@ -1183,9 +1200,9 @@ En dernier lieu, les contingents sont attribués selon les modalités retenues a
 
 Il conviendra de s’interroger sur la maille de la répartition territoriale et sur l’entité responsable de l’attribution, qui ne correspondent pas nécessairement :
 
-◆ la répartition peut être effectuée entre les EPCI, qui sont la maille de référence en matière d’habitat (ils produisent les PLH) ou entre les territoires de gestion (délégataires des aides à la pierre ou DDT(M), cf. encadré 2) qui attribuent les aides à la pierre ;
+- la répartition peut être effectuée entre les EPCI, qui sont la maille de référence en matière d’habitat (ils produisent les PLH) ou entre les territoires de gestion (délégataires des aides à la pierre ou DDT(M), cf. encadré 2) qui attribuent les aides à la pierre ;
 
-◆ l’attribution peut relever de la responsabilité du représentant de l’État (DDT(M)) ou des délégataires des aides à la pierre.
+- l’attribution peut relever de la responsabilité du représentant de l’État (DDT(M)) ou des délégataires des aides à la pierre.
 
 Encadré 2 : La délégation de la gestion des aides à la pierre de l’État aux EPCI et aux départements
 

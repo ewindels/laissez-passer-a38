@@ -1878,9 +1878,7 @@ Les résultats 2006 examinés à l’aune des objectifs du projet annuel de perf
 
 ## OBJECTIF 7 : Répondre aux dispositions de l’Union européenne et de l’accord "Sanitaire et Phytosanitaire" de l’Organisation mondiale du commerce, en matière de fiabilité des inspections des services de contrôle
 
-- INDICATEUR 7.1 : Taux de services déconcentrés de la DGAL ayant été soumis à une évaluation favorable
-
-(EN17020)
+- INDICATEUR 7.1 : Taux de services déconcentrés de la DGAL ayant été soumis à une évaluation favorable (EN17020)
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 CRÉDITS DU PROGRAMME PLR 2006 -->

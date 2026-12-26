@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -432,34 +436,26 @@ Par rapport au modèle de déversement du PLF 2016, celui pour le PLF 2017 est m
 
 Seuls les crédits des actions « État-major » et « Évaluation, contrôle études et recherche » du programme 310 « conduite et pilotage de la politique de la justice » ne sont pas ventilés vers les autres programmes. L’ensemble des autres actions du programme 310 sont ventilées suivants différentes modalités :
 
-— la clé de répartition utilisée pour les programmes 107, 166, 182 et 101 est l’ETPT. Les crédits de soutien du
+- la clé de répartition utilisée pour les programmes 107, 166, 182 et 101 est l’ETPT. Les crédits de soutien du programme 310 sont déversés directement sur le programme 101 « Accès au droit et à la justice » bien que ses ETPT soient inscrits sur une action spécifique du programme 166 « Justice judiciaire » ;
 
-programme 310 sont déversés directement sur le programme 101 « Accès au droit et à la justice » bien que ses ETPT soient inscrits sur une action spécifique du programme 166 « Justice judiciaire » ;
-
-— les crédits informatiques sont ventilés, selon leur destination finale réelle, sur les quatre programmes de politiques
-
-publiques de la mission « Justice ».
+- les crédits informatiques sont ventilés, selon leur destination finale réelle, sur les quatre programmes de politiques publiques de la mission « Justice ».
 
 ### Modalités de déversement internes des actions supports des programmes 166, 107, 182 et 310
 
 Pour les programmes 166, 107 et 310, les crédits des actions supports sont déversés en totalité sur les actions de politique publique au sein de chaque programme, principalement au prorata des ETPT de chaque action concernée :
 
-— programme 166 :
+- programme 166 :
 
-● les crédits de titre 2, de titre 6 et une partie des crédits de titre 3 de l’action 06 « soutien », hors déversement au profit du programme 101, sont répartis sur les actions 01 « Traitement et jugement des contentieux civils », 02 « Conduite de la politique pénale et jugement des affaires pénales », 03 « Cassation » et 05 « Enregistrement des décisions judiciaires » ;
+- les crédits de titre 2, de titre 6 et une partie des crédits de titre 3 de l’action 06 « soutien », hors déversement au profit du programme 101, sont répartis sur les actions 01 « Traitement et jugement des contentieux civils », 02 « Conduite de la politique pénale et jugement des affaires pénales », 03 « Cassation » et 05 « Enregistrement des décisions judiciaires » ;
 
-● l’ensemble des crédits de l’action 7 « Formation », hors déversement au profit du programme 101, sont répartis sur les actions 01, 02, 03 et 05 ;
+- l’ensemble des crédits de l’action 7 « Formation », hors déversement au profit du programme 101, sont répartis sur les actions 01, 02, 03 et 05 ;
 
-— l’action 04 « Soutien et formation » du programme 107 se déverse sur les actions 01 « Garde et contrôle des
-
-personnes placées sous main de justice » et 02 « Accueil et accompagnement des personnes placées sous main de justice » ;
+- l’action 04 « Soutien et formation » du programme 107 se déverse sur les actions 01 « Garde et contrôle des personnes placées sous main de justice » et 02 « Accueil et accompagnement des personnes placées sous main de justice » ;
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Justice Mission ANALYSE DES COÛTS PLF 2017 -->
 
-— 12 % des crédits de l’action 04 « Gestion de l’administration centrale » du programme 310, partie des dépenses se
-
-rapportant aux différents services centraux (SG, directions législatives, SAEI) et délocalisés de l’administration centrale, sont répartis sur les actions 01 « État-major » et 03 « Évaluation, contrôle, études et recherche ».
+- 12 % des crédits de l’action 04 « Gestion de l’administration centrale » du programme 310, partie des dépenses se rapportant aux différents services centraux (SG, directions législatives, SAEI) et délocalisés de l’administration centrale, sont répartis sur les actions 01 « État-major » et 03 « Évaluation, contrôle, études et recherche ».
 
 Une règle spécifique est utilisée pour les déversements de titre 5 de l’action 06 du programme 166 qui concernent le financement d’opérations d’investissement sur des bâtiments judiciaires non rattachables à une seule action de politique publique. Ils sont répartis sur les actions 01 et 02, suivant la répartition des surfaces (hors locaux communs) constatées en moyenne par l’activité civile et pénale, sur la base d’un programme type de surface d’un TGI, soit 32 % et 68 %.
 
@@ -750,15 +746,11 @@ Enfin, s’agissant de l’âge moyen du stock, la baisse constatée en 2014 de 
 
 Des leviers d’action permettant d’influer sur les volumes et durées de traitement sont utilisés tels que :
 
-– doublons, favoriser les mutualisations d’effectifs, développer la spécialisation des tâches, diffuser les bonnes
+- doublons, favoriser les mutualisations d’effectifs, développer la spécialisation des tâches, diffuser les bonnes pratiques, etc.
 
-pratiques, etc.
+- le recours aux nouvelles technologies : généralisation de la mise en état électronique et de la communication électronique avec les barreaux, numérisation des dossiers volumineux, etc.
 
-– le recours aux nouvelles technologies : généralisation de la mise en état électronique et de la communication
-
-électronique avec les barreaux, numérisation des dossiers volumineux, etc.
-
-– le déploiement des SAUJ (services d’accueil unique des justiciables) qui doit, après une phase d’expérimentation, permettre de traiter plus efficacement les procédures grâce à la centralisation de l’accueil en un point unique identifié, où des greffiers renseignent les justiciables qui pourront d’ores et déjà y accomplir un certain nombre de formalités. Ce dispositif facilite l’accès à la justice et permet le redéploiement d’effectifs d’accueils spécialisés dans les services.
+- le déploiement des SAUJ (services d’accueil unique des justiciables) qui doit, après une phase d’expérimentation, permettre de traiter plus efficacement les procédures grâce à la centralisation de l’accueil en un point unique identifié, où des greffiers renseignent les justiciables qui pourront d’ores et déjà y accomplir un certain nombre de formalités. Ce dispositif facilite l’accès à la justice et permet le redéploiement d’effectifs d’accueils spécialisés dans les services.
 
 S’agissant des perspectives de réforme d’ampleur, le projet de loi de modernisation de la justice du 21 e siècle (J21) comporte plusieurs mesures qui seront de nouveaux débattues et dont l’une des vocations premières est de recentrer l’intervention du juge sur sa mission essentielle.
 
@@ -824,9 +816,7 @@ Plusieurs points sont à considérer :
 
 -Le niveau de traitement est resté constant tout au long de ces années difficiles (entre 185 000 et 195 000 affaires), sans pourtant parvenir à afficher, comme en 2010 et 2011 un nombre d’affaires traitées proche des 205 000 affaires.
 
-— La baisse légère mais continue du nombre d’affaires terminées par une conciliation (11 600 en 2011 et
-
-seulement 9 600 en 2014), or la conciliation permet une réduction des délais de traitement, ainsi que du volume et de l’âge moyen du stock.
+- La baisse légère mais continue du nombre d’affaires terminées par une conciliation (11 600 en 2011 et seulement 9 600 en 2014), or la conciliation permet une réduction des délais de traitement, ainsi que du volume et de l’âge moyen du stock.
 
 Face à cette situation toujours extrêmement tendue en matière de délai de traitement, mais également de stock (volume et âge), des leviers existent, et devraient porter des fruits à compter de l’année 2016, et les années suivantes.
 
@@ -2001,37 +1991,37 @@ En outre, les effectifs concernant les assesseurs, les conseillers prud’homaux
 
 Le solde positif du schéma d’emplois à +600 ETP se décompose comme suit :
 
-— 568 emplois créés au titre du PLAT dont 205 magistrats, 136 greffiers, 100 assistants de justice spécialisés et 127 personnels administratifs ;
+- 568 emplois créés au titre du PLAT dont 205 magistrats, 136 greffiers, 100 assistants de justice spécialisés et 127 personnels administratifs ;
 
-— 32 emplois supplémentaires permettant de soutenir les actions prioritaires du programme 166. Ce solde additionnel de créations d’emplois résulte des évolutions suivantes :
+- 32 emplois supplémentaires permettant de soutenir les actions prioritaires du programme 166. Ce solde additionnel de créations d’emplois résulte des évolutions suivantes :
 
 - La création de 130 emplois prévus au triennal pour renforcer des juridictions pour le traitement de disposition en matière pénale (20 ETP), accentuer la prévention de la récidive (10 ETP), améliorer le fonctionnement général des juridictions (36 ETP), mettre en place la justice du XXIe siècle (37 ETP), créer la juridiction unifiée du brevet (12 ETP) et 15 ETP liés à la suppression de la juridiction de proximité.
 
 - Une économie de -237 emplois induits par certaines réformes du projet de loi de modernisation de la justice du XXIe siècle :
 
-— déjudiciarisation du divorce par consentement mutuel (-87 ETP) ;
+- déjudiciarisation du divorce par consentement mutuel (-87 ETP) ;
 
-— transfert de compétence sur les déclarations de PACS (-70 ETP) ;
+- transfert de compétence sur les déclarations de PACS (-70 ETP) ;
 
-— transferts de compétence sur les demandes de changements de prénom (-8 ETP) ;
+- transferts de compétence sur les demandes de changements de prénom (-8 ETP) ;
 
-— suppression de l’homologation des plans de surendettement (-38 ETP) ;
+- suppression de l’homologation des plans de surendettement (-38 ETP) ;
 
-— sanction systématique de certaines infractions routières par une peine forfaitaire (-34 ETP).
+- sanction systématique de certaines infractions routières par une peine forfaitaire (-34 ETP).
 
 - Une économie de -130 emplois prévues au triennal 2015-2017 et liées :
 
-— aux projets informatiques induisant des gains en emplois (-80 ETP) ;
+- aux projets informatiques induisant des gains en emplois (-80 ETP) ;
 
-— à la nouvelle cartographie des emplois issue de la réforme statutaire des greffes (-50 ETP).
+- à la nouvelle cartographie des emplois issue de la réforme statutaire des greffes (-50 ETP).
 
 - 269 emplois de mesures nouvelles qui viseront prioritairement à :
 
-— développer l’assistance du magistrat par les greffiers (+232 ETP) ;
+- développer l’assistance du magistrat par les greffiers (+232 ETP) ;
 
-— participer au plan de résorption des stocks dans les CPH, tribunaux pour enfants et tribunaux d’instance (+28 ETP);
+- participer au plan de résorption des stocks dans les CPH, tribunaux pour enfants et tribunaux d’instance (+28 ETP);
 
-— mettre en œuvre la réforme des modalités de désignation des conseillers prud’homaux (+9 ETP).
+- mettre en œuvre la réforme des modalités de désignation des conseillers prud’homaux (+9 ETP).
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 57 -->
@@ -3645,13 +3635,9 @@ Les prévisions actualisées 2016 ont été légèrement ajustées à la baisse 
 
 La DAP envisage toutefois le maintien d’un niveau élevé de cet indicateur au vu de la politique menée sur deux axes, qui devrait se poursuivre pour les années à venir :
 
-— sur le plan organisationnel : plusieurs actions ont été initiées par les SPIP durant les années passées visant à
+- sur le plan organisationnel : plusieurs actions ont été initiées par les SPIP durant les années passées visant à renforcer la mise en place des dispositions de la circulaire du 2 janvier 2012 telles que l’organisation de réunions de travail entre SPIP et établissements pénitentiaires pour déterminer le rôle et les missions des différents acteurs, l’identification des raisons de non présentation des PPSMJ aux convocations, la rédaction de protocoles entre SPIP et établissements, l’élaboration de procédures de service à destination des personnels des SPIP ;
 
-renforcer la mise en place des dispositions de la circulaire du 2 janvier 2012 telles que l’organisation de réunions de travail entre SPIP et établissements pénitentiaires pour déterminer le rôle et les missions des différents acteurs, l’identification des raisons de non présentation des PPSMJ aux convocations, la rédaction de protocoles entre SPIP et établissements, l’élaboration de procédures de service à destination des personnels des SPIP ;
-
-— sur le plan des méthodes, les travaux de refonte des pratiques professionnelles des SPIP, menés par la DAP,
-
-visent notamment, et conformément aux règles européennes relatives à la probation du Conseil de l’Europe, à développer des relations positives avec les personnes placées sous main de justice, favorisant leur implication dans l’exécution de leur peine. S’agissant de la continuité de service entre le milieu ouvert et le milieu fermé (article 741-1 du code de procédure pénale), la remise de convocation par les greffes des établissements pénitentiaires s’inscrit dès lors dans une démarche plus globale des SPIP cherchant à mobiliser les personnes sous main de justice et susciter leur adhésion.
+- sur le plan des méthodes, les travaux de refonte des pratiques professionnelles des SPIP, menés par la DAP, visent notamment, et conformément aux règles européennes relatives à la probation du Conseil de l’Europe, à développer des relations positives avec les personnes placées sous main de justice, favorisant leur implication dans l’exécution de leur peine. S’agissant de la continuité de service entre le milieu ouvert et le milieu fermé (article 741-1 du code de procédure pénale), la remise de convocation par les greffes des établissements pénitentiaires s’inscrit dès lors dans une démarche plus globale des SPIP cherchant à mobiliser les personnes sous main de justice et susciter leur adhésion.
 
 À plus long terme, c’est la stabilité de l’indicateur qui sera recherchée. En effet, le taux de 85 % apparaît comme un niveau maximum compte tenu des cas, non nuls, où les PPSMJ ne se présentent pas au SPIP à la date de convocation initiale.
 
@@ -3930,18 +3916,14 @@ Les taux d’occupation des UVF et des PF ont baissé de façon significative en
 
 Au regard des remontées statistiques encore parcellaires transmises à la direction de l’administration pénitentiaire par les DISP pour 2016, il n’est pas possible à ce jour de communiquer de chiffre fiable pour le premier semestre 2016. Cependant, il est très probable que l’on retrouve, en 2016, les mêmes facteurs faisant obstacle à une augmentation de ces taux nationaux :
 
-— une stagnation voire, une baisse, du taux d’occupation de certaines UVF ou PF. Plusieurs facteurs ont été avancés
-
-par les établissements concernés : une augmentation de l’accessibilité des UVF ou des PF sans augmentation corrélative du nombre de demandes, le départ de l’établissement de personnes détenues particulièrement demandeuses de PF ou d’UVF (et notamment d’UVF de longue durée), une augmentation du pourcentage de personnes détenues isolées sur le plan familial / un éloignement géographique accru des proches, un accroissement des difficultés matérielles des familles ;
+- une stagnation voire, une baisse, du taux d’occupation de certaines UVF ou PF. Plusieurs facteurs ont été avancés par les établissements concernés : une augmentation de l’accessibilité des UVF ou des PF sans augmentation corrélative du nombre de demandes, le départ de l’établissement de personnes détenues particulièrement demandeuses de PF ou d’UVF (et notamment d’UVF de longue durée), une augmentation du pourcentage de personnes détenues isolées sur le plan familial / un éloignement géographique accru des proches, un accroissement des difficultés matérielles des familles ;
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
-— une montée en charge très progressive des nouveaux dispositifs durant leur première année de mise en œuvre ;
+- une montée en charge très progressive des nouveaux dispositifs durant leur première année de mise en œuvre ;
 
-— une problématique particulière d’appropriation des dispositifs par la population pénale et leurs proches en Outre-
-
-mer (précisons que les taux d’occupation des UVF et PF ne sont comptabilisés que depuis août 2015 et font donc, depuis cette date seulement, fléchir les taux nationaux). La mission des services pénitentiaires d’Outre-mer (MSPOM) va commencer un travail d’analyse de ces difficultés et de recherche de solutions (un groupe de travail a été constitué et se réunira pour la première fois en septembre 2016).
+- une problématique particulière d’appropriation des dispositifs par la population pénale et leurs proches en Outre- mer (précisons que les taux d’occupation des UVF et PF ne sont comptabilisés que depuis août 2015 et font donc, depuis cette date seulement, fléchir les taux nationaux). La mission des services pénitentiaires d’Outre-mer (MSPOM) va commencer un travail d’analyse de ces difficultés et de recherche de solutions (un groupe de travail a été constitué et se réunira pour la première fois en septembre 2016).
 
 L’ensemble de ces éléments invite à revoir à la baisse les prévisions et cibles initialement envisagées en matière de taux d’occupation d’UVF et de PF (Cf. tableau indicateur 2.5 ci-dessus).
 
@@ -4492,13 +4474,13 @@ MESURES CATÉGORIELLES
 
 Les mesures catégorielles correspondent à :
 
-— la mise en œuvre du relevé de conclusions signé le 14 décembre 2015 par le ministre de la justice et les organisations syndicales pénitentiaires comprenant la revalorisation d’un point de la prime de sujétions spéciales au bénéfice des membres des corps en tenue, des personnels administratifs et techniques et des directeurs des services pénitentiaires, ainsi que la création d’une prime de fidélisation pour les surveillants de l’administration pénitentiaire ;
+- la mise en œuvre du relevé de conclusions signé le 14 décembre 2015 par le ministre de la justice et les organisations syndicales pénitentiaires comprenant la revalorisation d’un point de la prime de sujétions spéciales au bénéfice des membres des corps en tenue, des personnels administratifs et techniques et des directeurs des services pénitentiaires, ainsi que la création d’une prime de fidélisation pour les surveillants de l’administration pénitentiaire ;
 
-— la mise en œuvre du relevé de conclusions du 22 juillet 2016 pour la filière d’insertion et de probation qui prévoit une revalorisation indiciaire dans le cadre du protocole PPCR dès le 1 er janvier 2017 puis l’élaboration d’une grille spécifique, une revalorisation indemnitaire au 1er avril 2017 ;
+- la mise en œuvre du relevé de conclusions du 22 juillet 2016 pour la filière d’insertion et de probation qui prévoit une revalorisation indiciaire dans le cadre du protocole PPCR dès le 1 er janvier 2017 puis l’élaboration d’une grille spécifique, une revalorisation indemnitaire au 1er avril 2017 ;
 
-— la mise en œuvre de la réforme statutaire des directeurs des services pénitentiaires et la préparation d’une réforme de la filière technique ;
+- la mise en œuvre de la réforme statutaire des directeurs des services pénitentiaires et la préparation d’une réforme de la filière technique ;
 
-— la mise en œuvre des réformes interministérielles : protocole « Parcours professionnels, carrières et rémunérations » (PPCR) et adhésion au nouveau régime indemnitaire tenant compte des fonctions, des sujétions, de l’expertise et de l’engagement professionnel (RIFSEEP).
+- la mise en œuvre des réformes interministérielles : protocole « Parcours professionnels, carrières et rémunérations » (PPCR) et adhésion au nouveau régime indemnitaire tenant compte des fonctions, des sujétions, de l’expertise et de l’engagement professionnel (RIFSEEP).
 
 ### GLISSEMENT VIEILLESSE-TECHNICITÉ
 
@@ -4553,16 +4535,16 @@ Le lot 3, réalisé dans le cadre d’un contrat de partenariat conclu en applic
 
 ### Les AE engagées dans le cadre de ces contrats de partenariat se déclinent ainsi :
 
-— en 2006, 265,6 M€ ont été engagés pour la tranche ferme (site de Roanne pour 145,5 M€) et pour l’affermissement de la première tranche conditionnelle (site de Lyon Corbas pour 120,2 M€) du lot 1. La même année, 134,3 M€ ont été engagés pour la tranche ferme du lot 2 (site de Poitiers). Ces montants comprennent 121,1 M€ d’AE de dédit qui n’ont pas à être couvertes par des CP lorsque le contrat est mené à son terme ;
+- en 2006, 265,6 M€ ont été engagés pour la tranche ferme (site de Roanne pour 145,5 M€) et pour l’affermissement de la première tranche conditionnelle (site de Lyon Corbas pour 120,2 M€) du lot 1. La même année, 134,3 M€ ont été engagés pour la tranche ferme du lot 2 (site de Poitiers). Ces montants comprennent 121,1 M€ d’AE de dédit qui n’ont pas à être couvertes par des CP lorsque le contrat est mené à son terme ;
 
-— en 2007, 248,2 M€ d’AE ont été consommées pour engager les deux tranches conditionnelles restantes du lot 1 (site de Béziers pour 128,7 M€ et site de Nancy pour 119,5 M€). De plus, 219,8 M€ ont permis l’affermissement, s’agissant du lot 2, des tranches relatives à l’établissement du Mans (97,3 M€) et du Havre (122,5 M€). Les AE de dédit engagées en 2007 représentent 147,4 M€ ;
+- en 2007, 248,2 M€ d’AE ont été consommées pour engager les deux tranches conditionnelles restantes du lot 1 (site de Béziers pour 128,7 M€ et site de Nancy pour 119,5 M€). De plus, 219,8 M€ ont permis l’affermissement, s’agissant du lot 2, des tranches relatives à l’établissement du Mans (97,3 M€) et du Havre (122,5 M€). Les AE de dédit engagées en 2007 représentent 147,4 M€ ;
 
-— en 2008, 355,8 M€ d’AE ont été engagées pour les opérations du lot 3 afin d’affermir les sites de Nantes pour 191,9 M€ et de Lille-Annœullin pour 163,9 M€. Ces engagements comprennent 117,8 M€ d’AE de dédit ;
+- en 2008, 355,8 M€ d’AE ont été engagées pour les opérations du lot 3 afin d’affermir les sites de Nantes pour 191,9 M€ et de Lille-Annœullin pour 163,9 M€. Ces engagements comprennent 117,8 M€ d’AE de dédit ;
 
 <!-- p. 121 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 121 -->
 
-— enfin, en 2009, 180,8 M€ d’AE ont été engagées au titre de l’affermissement de la première tranche conditionnelle du lot 3 (établissement du Sud Francilien) dont 65,5 M€ d’AE de dédit. Par ailleurs, un retrait d’engagement de 4,6 M€ a été réalisé sur le lot 2 (avenant n°1).
+- enfin, en 2009, 180,8 M€ d’AE ont été engagées au titre de l’affermissement de la première tranche conditionnelle du lot 3 (établissement du Sud Francilien) dont 65,5 M€ d’AE de dédit. Par ailleurs, un retrait d’engagement de 4,6 M€ a été réalisé sur le lot 2 (avenant n°1).
 
 Fin 2009, l’ensemble des autorisations d’engagement correspondant aux lots 1 à 3 a été engagé, soit 1 399,8 M€ dont 454,3 M€ d’AE de dédit.
 
@@ -5087,7 +5069,9 @@ Une partie de ce marché arrive à échéance le 31 décembre 2015 et a été re
 <!-- p. 136 -->
 <!-- entete-page: 136 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-— lot 3 : 3 établissements du programme « 13 000 » (Laon, Villenauxe-la-Grande et Saint-Mihiel) et le CD de Liancourt du programme « 4 000 » ; — lot 7 : 3 établissements du programme « 13 000 » (Salon-de-Provence, Tarascon et Arles) et le CP Avignon-Le Pontet du programme « 4 000 » ; — lot 8 : 2 établissements du programme « 13 000 » (Aix-Luynes et Grasse), l’EPM de Marseille du programme « 13 200 » et Toulon-La Farlède du programme « 4 000 ».
+- lot 3 : 3 établissements du programme « 13 000 » (Laon, Villenauxe-la-Grande et Saint-Mihiel) et le CD de Liancourt du programme « 4 000 » ;
+- lot 7 : 3 établissements du programme « 13 000 » (Salon-de-Provence, Tarascon et Arles) et le CP Avignon-Le Pontet du programme « 4 000 » ;
+- lot 8 : 2 établissements du programme « 13 000 » (Aix-Luynes et Grasse), l’EPM de Marseille du programme « 13 200 » et Toulon-La Farlède du programme « 4 000 ».
 
 En 2017, 107,1 M€ seront nécessaires pour assurer leur fonctionnement.
 
@@ -5332,9 +5316,9 @@ L’établissement, opérateur de l’État, reçoit une dotation afin de couvri
 
 L’enveloppe dédiée à l’école comprend deux mesures nouvelles :
 
-— 3,2 M€ en AE=CP pour permettre l’évolution de la prise en charge financière des élèves, dont l’évolution de la résidence administrative des élèves, la fin de la pré-affectation des CPIP et la création d’un module d’adaptation à la fonction pour les élèves surveillants. Le coût réel de ces mesures est de 4,2 M€, mais la participation des élèves à la restauration minore ce coût de 1 M€ ;
+- 3,2 M€ en AE=CP pour permettre l’évolution de la prise en charge financière des élèves, dont l’évolution de la résidence administrative des élèves, la fin de la pré-affectation des CPIP et la création d’un module d’adaptation à la fonction pour les élèves surveillants. Le coût réel de ces mesures est de 4,2 M€, mais la participation des élèves à la restauration minore ce coût de 1 M€ ;
 
-— pour 5,1 M€ en AE et 1,8 M€ en CP prévus dans le cadre du PART pour la construction d’un nouveau bâtiment d’hébergement d’une capacité de 50 chambres (100 lits) (cette partie de la subvention sera versée sur la catégorie 72).
+- pour 5,1 M€ en AE et 1,8 M€ en CP prévus dans le cadre du PART pour la construction d’un nouveau bâtiment d’hébergement d’une capacité de 50 chambres (100 lits) (cette partie de la subvention sera versée sur la catégorie 72).
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLF 2017 -->
@@ -5667,9 +5651,9 @@ Précisions méthodologiques
 
 Mode de calcul :
 
-— Sous-indicateur 1 : nombre moyen de jours entre la date de réception de la décision au service (date d’arrivée du courrier au service) et la prise en charge effective par le service (désignation d’un éducateur référent).
+- Sous-indicateur 1 : nombre moyen de jours entre la date de réception de la décision au service (date d’arrivée du courrier au service) et la prise en charge effective par le service (désignation d’un éducateur référent).
 
-— Sous-indicateur 2 (pour les mesures soumises à l’article 12-3 de l’ordonnance de 45) : nombre moyen de jours entre la date de remise de convocation par le greffe et la prise en charge effective de la mesure (premier entretien ou désignation d’un référent au service PJJ en cas de non présentation du mineur).
+- Sous-indicateur 2 (pour les mesures soumises à l’article 12-3 de l’ordonnance de 45) : nombre moyen de jours entre la date de remise de convocation par le greffe et la prise en charge effective de la mesure (premier entretien ou désignation d’un référent au service PJJ en cas de non présentation du mineur).
 
 Le sous-indicateur 2 mesure la capacité des services judiciaires et du secteur public de la protection judiciaire de la jeunesse à mettre en œuvre la réforme de l’article 12-3 relative au délai à cinq jours. En effet, le point de départ du délai est le jour de la remise de convocation au jeune par le greffe lors de l’audience. Le calcul intègre les différents délais de présentation (première convocation et seconde convocation en cas de non présentation du jeune). Les analyses et commentaires préciseront les délais imputables à la juridiction ou aux services de la protection judiciaire de la jeunesse. La réalisation 2015 est établie sur les derniers résultats mesurés (9,2 jours dont 4,9 jours pour le délai tribunal et 4,3 jours pour le délai PJJ).
 
@@ -5681,9 +5665,9 @@ Source des données : GAME 2010 et IMAGES 7.
 
 L’indicateur 1.1 mesure la réactivité des services de la PJJ dans la mise en œuvre des décisions judiciaires. L’objectif concerne les délais strictement imputables aux services de la PJJ et ne tient pas compte du délai de transmission de la mesure au service éducatif par la juridiction. Cet indicateur recouvre non seulement les délais des services du secteur public mais aussi ceux du secteur associatif.
 
-— Le sous-indicateur 1 est relatif à l’ensemble des mesures de milieu ouvert et d’investigation. La cible est établie en tenant compte de la réforme de l’article 12-3 de l’ordonnance du 2 février 1945 (qui ne concerne toutefois qu’un quart de l’ensemble des mesures). Il est à noter que le sous-indicateur présenté ici est un agrégat qui porte sur une quinzaine de mesures, certaines étant mises en œuvre plus rapidement que d’autres. Les délais de prise en charge sont conformes à la cible pour les mises sous protection judiciaire, contrôle judiciaire, liberté surveillée, ainsi que les sursis avec mise à l’épreuve, suivis socio-judiciaires, travaux d’intérêt général, aménagements de peine et mesures d’activité de jour. Ils dépassent la cible pour les libertés surveillées préjudicielles, les réparations, sanctions éducatives et stages.
+- Le sous-indicateur 1 est relatif à l’ensemble des mesures de milieu ouvert et d’investigation. La cible est établie en tenant compte de la réforme de l’article 12-3 de l’ordonnance du 2 février 1945 (qui ne concerne toutefois qu’un quart de l’ensemble des mesures). Il est à noter que le sous-indicateur présenté ici est un agrégat qui porte sur une quinzaine de mesures, certaines étant mises en œuvre plus rapidement que d’autres. Les délais de prise en charge sont conformes à la cible pour les mises sous protection judiciaire, contrôle judiciaire, liberté surveillée, ainsi que les sursis avec mise à l’épreuve, suivis socio-judiciaires, travaux d’intérêt général, aménagements de peine et mesures d’activité de jour. Ils dépassent la cible pour les libertés surveillées préjudicielles, les réparations, sanctions éducatives et stages.
 
-— Le sous-indicateur 2 est relatif à l’ensemble des mesures de milieu ouvert et d’investigation prises dans un cadre pénal et soumises à l’article 12-3 de l’ordonnance du 2 février 1945 relative aux mineurs délinquants. L’objectif de cette nouvelle disposition législative est de renforcer la célérité et la qualité de l’action éducative menée à la suite du prononcé d’une décision de justice. Depuis le 1er janvier 2014, les services éducatifs ont vocation à recevoir et à prendre en charge le jeune et sa famille dans un délai de 5 jours à compter de la délivrance par le greffe d’une convocation au mineur et à sa famille. La mise en œuvre des mesures soumises à l’article 12-3 de l’ordonnance de 1945 n’a pas encore produit tous ses effets : les délais de mise à exécution des décisions des juges des enfants dépendent de la mise à disposition d’outils d’agendas partagés qui ne sont pas généralisés aujourd’hui.
+- Le sous-indicateur 2 est relatif à l’ensemble des mesures de milieu ouvert et d’investigation prises dans un cadre pénal et soumises à l’article 12-3 de l’ordonnance du 2 février 1945 relative aux mineurs délinquants. L’objectif de cette nouvelle disposition législative est de renforcer la célérité et la qualité de l’action éducative menée à la suite du prononcé d’une décision de justice. Depuis le 1er janvier 2014, les services éducatifs ont vocation à recevoir et à prendre en charge le jeune et sa famille dans un délai de 5 jours à compter de la délivrance par le greffe d’une convocation au mineur et à sa famille. La mise en œuvre des mesures soumises à l’article 12-3 de l’ordonnance de 1945 n’a pas encore produit tous ses effets : les délais de mise à exécution des décisions des juges des enfants dépendent de la mise à disposition d’outils d’agendas partagés qui ne sont pas généralisés aujourd’hui.
 
 <!-- p. 156 -->
 <!-- entete-page: 156 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
@@ -6379,7 +6363,8 @@ Les mesures d’investigation sont conduites sur ordonnance des magistrats. Ces 
 
 L’investigation est un acte d’instruction codifié (champ pénal) ou d’information (champ civil) qui entre dans le cadre de la procédure judiciaire, relevant ainsi de la compétence exclusive de l’État. Celui-ci assure le financement des mesures au civil comme au pénal. Les mesures d’investigation sont au nombre de deux, le recueil de renseignements socio-éducatifs (RRSE) et la mesure judiciaire d’investigation éducative (MJIE) :
 
-— le RRSE est une investigation rapide d’une durée limitée à 10 jours mise en œuvre par le seul secteur public et effectuée dans le cadre pénal ; — la MJIE a été créée par l’arrêté du 2 février 2011. Il s’agit d’une mesure unique mais modulable dans sa durée comme dans son contenu, et qui vise à cerner le plus complètement possible la situation et la personnalité du mineur selon les besoins d’information exprimés par les magistrats.
+- le RRSE est une investigation rapide d’une durée limitée à 10 jours mise en œuvre par le seul secteur public et effectuée dans le cadre pénal ;
+- la MJIE a été créée par l’arrêté du 2 février 2011. Il s’agit d’une mesure unique mais modulable dans sa durée comme dans son contenu, et qui vise à cerner le plus complètement possible la situation et la personnalité du mineur selon les besoins d’information exprimés par les magistrats.
 
 La MJIE est mise en œuvre par les services du secteur public comme ceux du secteur associatif, tant dans le champ pénal que civil. La mise en œuvre pluridisciplinaire de l’investigation est assurée par des éducateurs, des assistants de service social et des psychologues. Le respect du principe du débat contradictoire renforcé par le décret du 15 mars 2007 s’impose dans l’exercice de la mesure d’investigation.
 
@@ -6815,9 +6800,9 @@ Le premier indicateur concerne le coût de traitement d’un dossier d’aide ju
 
 Le second indicateur porte sur le recouvrement des sommes avancées par l’État au titre de l’aide juridictionnelle. Il répond au souci d’une bonne gestion des deniers de l’État. Il répond également à un souci de traitement équitable des justiciables. Cet indicateur mesure le taux des dépenses mises en recouvrement contre la partie condamnée aux dépens ou qui perd son procès dès lors que celle-ci n’est pas bénéficiaire de l’aide juridictionnelle, ou contre le bénéficiaire de l’aide juridictionnelle lorsque cette aide lui a été retirée par décision du BAJ ou de la juridiction saisie. Les dépenses d’aide juridictionnelle recouvrables contre la partie condamnée aux dépens correspondent à la rétribution des auxiliaires de justice prêtant leur concours au titre de l’aide juridictionnelle ou aux frais de procédure avancés par l’État en matières civile et administrative et d’assistance de parties civiles. Ne sont pas recouvrables :
 
-– les frais de justice criminelle, correctionnelle ou de police, selon les dispositions de l’article 43 de la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique,
+- les frais de justice criminelle, correctionnelle ou de police, selon les dispositions de l’article 43 de la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique,
 
-– la rétribution des auxiliaires de justice prêtant leur concours au bénéficiaire de l’aide juridictionnelle témoin assisté, mis en examen, prévenu, accusé, condamné ou lorsqu’il fait l’objet de la procédure de comparution sur reconnaissance préalable de culpabilité, selon les dispositions de l’article 47 de la loi précitée.
+- la rétribution des auxiliaires de justice prêtant leur concours au bénéficiaire de l’aide juridictionnelle témoin assisté, mis en examen, prévenu, accusé, condamné ou lorsqu’il fait l’objet de la procédure de comparution sur reconnaissance préalable de culpabilité, selon les dispositions de l’article 47 de la loi précitée.
 
 ### INDICATEUR 2.1 Coût de traitement d’une décision d’aide juridictionnelle
 
@@ -6856,13 +6841,13 @@ Précisions méthodologiques
 
 Source des données :
 
-— Pour le montant des sommes mises en recouvrement l’année n : pôles Chorus rattachés aux BOP – montant des titres validés dans Chorus pour transmission aux DDFIP ou DRFIP. Ces données sont contrôlées par l’administration centrale à partir de la restitution INF-RNF-11 de l’application Chorus (montant des factures et annulations en cours et prises en charge TTC).
+- Pour le montant des sommes mises en recouvrement l’année n : pôles Chorus rattachés aux BOP – montant des titres validés dans Chorus pour transmission aux DDFIP ou DRFIP. Ces données sont contrôlées par l’administration centrale à partir de la restitution INF-RNF-11 de l’application Chorus (montant des factures et annulations en cours et prises en charge TTC).
 
-— Pour les dépenses recouvrables de l’année n – 1 :
+- Pour les dépenses recouvrables de l’année n – 1 :
 
-○ dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / statistique chiffres-clés,
+- dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / statistique chiffres-clés,
 
-○ dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution de l’application Chorus sur la composition détaillée de la programmation / exécution des dépenses en AE et CP.
+- dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution de l’application Chorus sur la composition détaillée de la programmation / exécution des dépenses en AE et CP.
 
 Mode de calcul : Rapport du montant des titres validés dans Chorus pour transmission aux DDFiP ou DRFiP l’année n au montant des sommes recouvrables de l’année n – 1 issues des sources UNCA et Chorus.
 
@@ -7138,25 +7123,25 @@ La loi n° 91-647 a dévolu aux barreaux la gestion des fonds versés par l’É
 
 Fin 2014, en même temps qu’il rénovait dans le projet de loi de finances pour 2015 le financement de l’aide juridictionnelle en affectant au Conseil national des barreaux des ressources extra-budgétaires nouvelles, le ministère de la justice engageait une concertation avec les représentants des professionnels du droit et du secteur associatif, ainsi que des magistrats et directeurs des services de greffe judiciaires issus de juridictions de tailles différentes. Le 28 octobre 2015, le ministère de la justice et les représentants de la profession d’avocat ont signé un protocole d’accord dessinant les fondements d’une réforme de l’aide juridique. Ainsi, dans une première étape, la loi de finances pour 2016 a permis :
 
-— de relever le plafond d’admission à l’aide juridictionnelle, qui est passé pour une personne seule de 941 € à 1 000 € afin d’améliorer significativement l’accès à la justice, et aussi d’indexer ce plafond sur l’inflation ;
+- de relever le plafond d’admission à l’aide juridictionnelle, qui est passé pour une personne seule de 941 € à 1 000 € afin d’améliorer significativement l’accès à la justice, et aussi d’indexer ce plafond sur l’inflation ;
 
-— de revaloriser l’unité de valeur de référence dont le montant passait de 22,50 € HT à 26,50 € HT ;
+- de revaloriser l’unité de valeur de référence dont le montant passait de 22,50 € HT à 26,50 € HT ;
 
-— d’aménager la modulation géographique des unités de valeur, la catégorisation des barreaux passant de dix à trois groupes, avec pour effet de réduire les disparités entre barreaux ;
+- d’aménager la modulation géographique des unités de valeur, la catégorisation des barreaux passant de dix à trois groupes, avec pour effet de réduire les disparités entre barreaux ;
 
-— de poursuivre la diversification du financement de l’aide juridique, en prévoyant une augmentation des ressources extrabudgétaires de 20 M€ en 2016 et 20 M€ supplémentaires en 2017.
+- de poursuivre la diversification du financement de l’aide juridique, en prévoyant une augmentation des ressources extrabudgétaires de 20 M€ en 2016 et 20 M€ supplémentaires en 2017.
 
 Complétant ces mesures qui en 2017, première année pleine, coûtent 75,1 M€, le projet de loi de finances pour 2017 permettra en outre :
 
-— de poursuivre la revalorisation de l’unité de valeur de référence qui passera de 26,50 € HT à 30 € HT ;
+- de poursuivre la revalorisation de l’unité de valeur de référence qui passera de 26,50 € HT à 30 € HT ;
 
-— de supprimer toute modulation géographique des unités de valeur, ce qui rétablira complètement l’égalité entre les barreaux.
+- de supprimer toute modulation géographique des unités de valeur, ce qui rétablira complètement l’égalité entre les barreaux.
 
 Le volet réglementaire de la réforme permettra :
 
-— d’ajuster le barème qui, progressivement, sera rendu plus complet, cohérent et équitable grâce à un réexamen du nombre d’UV alloué à chaque procédure ;
+- d’ajuster le barème qui, progressivement, sera rendu plus complet, cohérent et équitable grâce à un réexamen du nombre d’UV alloué à chaque procédure ;
 
-— d’étendre le champ de la contractualisation au-delà de la défense pénale et de la garde à vue afin de mettre en place des actions organisationnelles ou de formation permettant de prendre en compte les contraintes locales sur la réalisation des missions, l’engagement particulier de barreaux d’avocats en faveur des plus démunis, la technicité de certains contentieux, la volonté de mettre l’accent sur tel ou tel type de contentieux, et de renforcer ainsi la qualité des interventions effectuées par les barreaux.
+- d’étendre le champ de la contractualisation au-delà de la défense pénale et de la garde à vue afin de mettre en place des actions organisationnelles ou de formation permettant de prendre en compte les contraintes locales sur la réalisation des missions, l’engagement particulier de barreaux d’avocats en faveur des plus démunis, la technicité de certains contentieux, la volonté de mettre l’accent sur tel ou tel type de contentieux, et de renforcer ainsi la qualité des interventions effectuées par les barreaux.
 
 La dépense totale de l’action 01 en 2017 atteindra 453,9 M€, financés par 370,9 M€ de crédits budgétaires (+40,1 M€ par rapport à la LFI de 2016) et 83 M€ de ressources extra-budgétaires (+ 20 M€ par rapport à 2016), conformément aux dispositions de la LFI pour 2016.
 
@@ -7207,7 +7192,7 @@ Nombre de personnes admises au bénéfice de l’aide juridictionnelle :
 
 Sur la longue durée de 2010 à 2015, le nombre d’admissions a été stable. À la suite des travaux d’évaluation menés dans le cadre de la politique de modernisation de l’action publique, des actions ont été entreprises pour maîtriser le nombre d’admissions et rationaliser les dépenses. On peut citer :
 
-— un renforcement du contrôle sur le traitement des commissions d’office, — l’accroissement de la mise en œuvre du principe de subsidiarité de l’aide juridictionnelle quand les frais de justice peuvent être pris en charge par une assurance de protection juridique, — un meilleur filtrage des demandes au regard de leur recevabilité.
+- un renforcement du contrôle sur le traitement des commissions d’office, — l’accroissement de la mise en œuvre du principe de subsidiarité de l’aide juridictionnelle quand les frais de justice peuvent être pris en charge par une assurance de protection juridique, — un meilleur filtrage des demandes au regard de leur recevabilité.
 
 Le relèvement du seuil d’admission à l’aide juridictionnelle le 1 er janvier 2016 entraîne mécaniquement une augmentation de la population éligible, de l’ordre de 11 %. L’impact du relèvement du plafond au 1er janvier 2017 en lien avec l’indexation sur l’inflation n’est pas chiffré à ce stade.
 
@@ -7242,9 +7227,9 @@ L’aide juridique prend en charge l’intervention de l’avocat au cours d’u
 
 Ce volet de l’aide juridique ouvert depuis le 1er janvier 2016 consiste à rétribuer les avocats et les médiateurs intervenant au cours d’une médiation dans l’un des deux cas suivants :
 
-— la médiation a été ordonnée par le juge ;
+- la médiation a été ordonnée par le juge ;
 
-— si la médiation n’a pas été ordonnée par le juge, celui-ci est néanmoins saisi aux fins d’homologation de l’accord intervenu au terme de la médiation.
+- si la médiation n’a pas été ordonnée par le juge, celui-ci est néanmoins saisi aux fins d’homologation de l’accord intervenu au terme de la médiation.
 
 ### 4 – AIDES ACCORDÉES AUX BARREAUX DANS LE CADRE D’UNE CONTRACTUALISATION LOCALE (dépense : 8,1 M€)
 
@@ -7322,13 +7307,13 @@ Les crédits mis à la disposition des cours d’appel sont destinés à souteni
 
 D’une part, une dotation de 4,872 M€ servira à maintenir, voire à améliorer, la qualité du service rendu aux usagers du service public de l’accès au droit par le réseau constitué de plus de 1 250 points d’accès au droit (PAD), dont 154 situés dans des établissements pénitentiaires. Les subventions de soutien à l’activité des CDAD et des deux associations, l’une en Nouvelle-Calédonie et l’autre en Polynésie française, palliant l’absence de structures équivalentes aux CDAD dans ces territoires, sont calculées en fonction du nombre de PAD dont ils doivent assurer le fonctionnement ; ce nombre varie selon les départements (population, structures d’accès au droit, participation financière des partenaires, etc.). Elles sont versées par les cours d’appel au vu du programme d’actions de chaque CDAD tel qu’approuvé par son conseil d’administration. Elles financeront notamment :
 
-— la création de nouveaux PAD et le fonctionnement des PAD existants ;
+- la création de nouveaux PAD et le fonctionnement des PAD existants ;
 
-— le maintien et le développement des consultations juridiques dispensées par les professions juridiques et judiciaires pour des publics particuliers, dans divers lieux de proximité et dans des établissements pénitentiaires ;
+- le maintien et le développement des consultations juridiques dispensées par les professions juridiques et judiciaires pour des publics particuliers, dans divers lieux de proximité et dans des établissements pénitentiaires ;
 
-— la mise en place de dispositifs partenariaux, de dispositifs pluridisciplinaires et de projets portés par des CDAD ;
+- la mise en place de dispositifs partenariaux, de dispositifs pluridisciplinaires et de projets portés par des CDAD ;
 
-— l’organisation d’actions de formation et de communication.
+- l’organisation d’actions de formation et de communication.
 
 D’autre part, une dotation de 2,5 M€ permettra de continuer à développer, au sein des juridictions, des consultations juridiques et des informations juridiques préalables ou alternatives à la saisine du juge. Ces consultations dispensées par des professionnels du droit et ces informations données par des associations spécialisées ont été instaurées à partir du début de l’année 2016 afin d’analyser le bien fondé de la demande du citoyen, de faciliter, le cas échéant, l’instruction de la prise en charge par l’aide juridictionnelle et de proposer, si nécessaire, une orientation vers d’autres intervenants, par exemple un médiateur ou un conciliateur.
 
@@ -7369,11 +7354,11 @@ Outre le numéro « 08 Victimes », service d’assistance téléphonique social
 <!-- p. 205 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 205 -->
 
-— La directive européenne du 25 octobre 2012, dite « directive victimes », établit des normes minimales concernant les droits, le soutien et la protection des victimes de la criminalité. Transposée par la loi n o 2015-993 du 17 août 2015, elle consacre notamment le droit de toutes les victimes, sous réserve de leur consentement exprès et préalable, de bénéficier d’une évaluation de leurs besoins particuliers de protection pour éviter représailles, intimidation et victimisation secondaire.
+- La directive européenne du 25 octobre 2012, dite « directive victimes », établit des normes minimales concernant les droits, le soutien et la protection des victimes de la criminalité. Transposée par la loi n o 2015-993 du 17 août 2015, elle consacre notamment le droit de toutes les victimes, sous réserve de leur consentement exprès et préalable, de bénéficier d’une évaluation de leurs besoins particuliers de protection pour éviter représailles, intimidation et victimisation secondaire.
 
-— L’article 36 de la loi no 2014-873 du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes a prévu de déployer le dispositif de téléprotection des personnes en grave danger, dit « TGD ». L’application de cet article suppose de soutenir un nombre croissant d’associations intervenant auprès des bénéficiaires de ce dispositif.
+- L’article 36 de la loi no 2014-873 du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes a prévu de déployer le dispositif de téléprotection des personnes en grave danger, dit « TGD ». L’application de cet article suppose de soutenir un nombre croissant d’associations intervenant auprès des bénéficiaires de ce dispositif.
 
-— L’article 18 de la loi no 2014-896 du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales consacre l’existence de mesures de « justice restaurative » permettant à une victime, ainsi qu’à l’auteur d’une infraction, de participer activement à la résolution des difficultés résultant de l’infraction et notamment à la réparation des préjudices de toute nature consécutifs à sa commission.
+- L’article 18 de la loi no 2014-896 du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales consacre l’existence de mesures de « justice restaurative » permettant à une victime, ainsi qu’à l’auteur d’une infraction, de participer activement à la résolution des difficultés résultant de l’infraction et notamment à la réparation des préjudices de toute nature consécutifs à sa commission.
 
 S’agissant des victimes d’actes de terrorisme, l’instruction interministérielle du Premier ministre du 13 avril 2016 met l’accent sur une prise en charge globale des victimes ou de leurs proches depuis la survenance des faits jusqu’à la période post-crise. Dès l’activation de la Cellule interministérielle d’aide aux victimes (CIAV), le secteur associatif contribue à cette prise en charge. La réactivité dans le temps de la gestion de la crise puis l’accompagnement dans la durée sous l’autorité du Comité interministériel de suivi des victimes présidé par le Secrétariat d’État chargé de l’aide aux victimes impliquent de disposer de professionnels qualifiés et aptes à agir avec les autres intervenants compétents, en lien avec le Service de l’accès au droit et à la justice et de l’aide aux victimes (SADJAV) du ministère de la justice. Le plan de lutte anti-terroriste inclut 10 millions d’euros pour les victimes. Une partie de ces crédits contribue à des actions duales comme la première orientation téléphonique, la mise en place sur tout le territoire de dispositifs pluridisciplinaires d’aide aux victimes en urgence, ou encore le renforcement des effectifs et des compétences du personnel associatif : en bénéficient les victimes d’attentats comme les autres victimes très gravement traumatisées. Simultanément, au-delà de la communauté d’intervenants aux métiers divers effectuant le suivi post-crise et sur le long terme des victimes des attentats passés, des dispositifs spécifiques, qu’ils soient humains (par exemple, le réseau de référents « actes de terrorisme » prêts à intervenir à tout moment, dont l’animation incombe au niveau central et dont la couverture est nationale, l’expérience ayant démontré que les victimes et leurs familles sont originaires de tout le territoire) ou techniques (partage d’information sur les victimes entre les différents intervenants), doivent être constitués de manière permanente pour être mobilisés le plus rapidement possible en cas de besoin. Le projet de loi de financement de la sécurité sociale pour 2017 complète ces mesures par la prise en charge immédiate par l’assurance maladie de tous les actes et prestations de santé rendus nécessaires par un acte de terrorisme, ainsi qu’une amélioration de l’articulation entre dispositifs (indemnisation par le FGTI, gratuité des soins attachée au bénéfice des pensions militaires d’invalidité).
 
@@ -7406,38 +7391,41 @@ Les dépenses d’intervention de l’action 03 concernent : 1/ le soutien des a
 
 Le financement du suivi des victimes par les associations locales se décompose comme suit :
 
-— 4,2 M€ pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribunaux de grande instance, des tribunaux de première instance ou qui suivent les victimes en cause d’appel ou lors de procès d’assises ;
+- 4,2 M€ pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribunaux de grande instance, des tribunaux de première instance ou qui suivent les victimes en cause d’appel ou lors de procès d’assises ;
 
-— 18,56 M€ pour :
+- 18,56 M€ pour :
 
-● pérenniser les actions menées actuellement par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentats, s’il s’en produit ;
+- pérenniser les actions menées actuellement par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentats, s’il s’en produit ;
 
-● suivre spécifiquement les victimes d’actes de terrorisme : ○ en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d’actes ; ○ en développant au sein de chaque cour d’appel un dispositif pluridisciplinaire d’aide aux victimes en urgence que ce soit sur les lieux des faits, à domicile, en hôpital ou dans les locaux de la police (ce type de dépenses concerne aussi bien les victimes d’attentats que celles d’accidents collectifs, d’agressions sexuelles, de violences conjugales, d’atteintes à l’intégrité physique ou d’autres actes traumatisants) ; ○ en consolidant le réseau national de référents départementaux « actes de terrorisme » et en étendant son champ de compétences (par mise en commun de pratiques, échanges d’expériences, développement de nouveaux partenariats, etc.).
+- suivre spécifiquement les victimes d’actes de terrorisme : ○ en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d’actes ; ○ en développant au sein de chaque cour d’appel un dispositif pluridisciplinaire d’aide aux victimes en urgence que ce soit sur les lieux des faits, à domicile, en hôpital ou dans les locaux de la police (ce type de dépenses concerne aussi bien les victimes d’attentats que celles d’accidents collectifs, d’agressions sexuelles, de violences conjugales, d’atteintes à l’intégrité physique ou d’autres actes traumatisants) ; ○ en consolidant le réseau national de référents départementaux « actes de terrorisme » et en étendant son champ de compétences (par mise en commun de pratiques, échanges d’expériences, développement de nouveaux partenariats, etc.).
 
-● développer les grandes thématiques d’aide aux victimes, qu’elles soient émergentes comme l’aide aux victimes de la radicalisation ou déjà identifiées (mineurs victimes, personnes vulnérables, victimes de violence routière, etc) ;
+- développer les grandes thématiques d’aide aux victimes, qu’elles soient émergentes comme l’aide aux victimes de la radicalisation ou déjà identifiées (mineurs victimes, personnes vulnérables, victimes de violence routière, etc) ;
 
-● expérimenter un renforcement de l’aide aux victimes dans le cadre des mesures alternatives aux poursuites (médiation pénale, réparation pénale, etc.) ou lors des comparutions à bref délai ;
+- expérimenter un renforcement de l’aide aux victimes dans le cadre des mesures alternatives aux poursuites (médiation pénale, réparation pénale, etc.) ou lors des comparutions à bref délai ;
 
-● accompagner des victimes étrangères ou résidant à l’étranger pour des fais commis en France ou bien des victimes françaises pour des faits commis à l’étranger ; cet accompagnement concerne, entre autres victimes, les victimes d’actes de terrorisme.
+- accompagner des victimes étrangères ou résidant à l’étranger pour des fais commis en France ou bien des victimes françaises pour des faits commis à l’étranger ; cet accompagnement concerne, entre autres victimes, les victimes d’actes de terrorisme.
 
 <!-- p. 207 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 207 -->
 
-— 2,7 M€ pour la montée en puissance :
+- 2,7 M€ pour la montée en puissance :
 
-● de l’évaluation des besoins particuliers de protection des victimes (EVVI) ;
+- de l’évaluation des besoins particuliers de protection des victimes (EVVI) ;
 
-● de l’accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD) ;
+- de l’accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD) ;
 
-● de l’équipement en matériel TGD dans les départements d’outre-mer ;
+- de l’équipement en matériel TGD dans les départements d’outre-mer ;
 
-● des mesures de « justice restaurative ».
+- des mesures de « justice restaurative ».
 
 ### 2 – Interventions en faveur des associations et fédérations intervenant au niveau national – Actions de dimension nationale (1,65 M€ en AE et CP)
 
 Il s’agira : — de renouveler pour un an, les conventions d’objectifs conclues par le ministère de la justice avec les fédérations et les associations nationales :
 
-● qui participent à des instances de concertation comme le conseil national de l’aide aux victimes ou à des groupes de travail chargés de faire des propositions d’amélioration de l’aide aux victimes, dont l’aide aux victimes d’attentats ; ● ou qui animent des réseaux locaux d’associations et contribuent ainsi à la diffusion des savoirs indispensables à la prise en charge des victimes d’actes de terrorisme ou de celles de la radicalisation ; ● ou qui participent à des travaux de réflexion sur le droit pénal et sur les victimes ; ● ou qui interviennent dans des domaines particuliers (ex : violence routière, violences faites aux femmes, discriminations, justice restaurative, etc.) ; — de mener des actions de modernisation de la politique d’aide aux victimes, y compris dans le domaine de la communication (communication sur les dispositifs existants, sur la justice restaurative, etc.).
+- qui participent à des instances de concertation comme le conseil national de l’aide aux victimes ou à des groupes de travail chargés de faire des propositions d’amélioration de l’aide aux victimes, dont l’aide aux victimes d’attentats ;
+- ou qui animent des réseaux locaux d’associations et contribuent ainsi à la diffusion des savoirs indispensables à la prise en charge des victimes d’actes de terrorisme ou de celles de la radicalisation ;
+- ou qui participent à des travaux de réflexion sur le droit pénal et sur les victimes ;
+- ou qui interviennent dans des domaines particuliers (ex : violence routière, violences faites aux femmes, discriminations, justice restaurative, etc.) ; — de mener des actions de modernisation de la politique d’aide aux victimes, y compris dans le domaine de la communication (communication sur les dispositifs existants, sur la justice restaurative, etc.).
 
 ACTION N° 04 1,1 %
 
@@ -7487,9 +7475,9 @@ Les crédits d’intervention en faveur des associations de médiation familiale
 
 1 – Le soutien (4,256 M€ en AE et CP) du réseau des associations locales de médiation familiale et des espaces de rencontre qui couvrent le territoire national :
 
-— 1,980 M€ en AE et CP pour les associations locales de médiation familiale financées par les comités départementaux des financeurs ; cette dotation inclut le financement de l’expérimentation en matière de tentative de médiation préalable obligatoire ;
+- 1,980 M€ en AE et CP pour les associations locales de médiation familiale financées par les comités départementaux des financeurs ; cette dotation inclut le financement de l’expérimentation en matière de tentative de médiation préalable obligatoire ;
 
-— 2,276 M€ en AE et CP pour les associations locales d’espaces de rencontre.
+- 2,276 M€ en AE et CP pour les associations locales d’espaces de rencontre.
 
 2 – Le partenariat (0,110 M€ en AE et CP) avec les fédérations et les associations nationales de médiation familiale et d’espaces de rencontre. En 2017, seront renouvelées les conventions avec les fédérations nationales de médiation familiale et d’espaces de rencontre, afin de dynamiser le réseau associatif et lui permettre de réaliser un travail de qualité dans l’intérêt des familles.
 
@@ -7755,17 +7743,17 @@ Les dépassements budgétaires et calendaires figurant dans la prévision estim�
 <!-- p. 216 -->
 <!-- entete-page: 216 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
-— GENESIS a démarré en 2010 par des études de conception technique et de sécurité car l’architecture de GENESIS est centralisée contrairement à celle de l’application GIDE (Gestion Informatique des Détenus en Établissement) qu’il remplace progressivement. Après une expérimentation sur sites pilotes dès le second semestre 2013, la première version de GENESIS est généralisée sur tous les établissements pénitentiaires depuis la fin du 1 er semestre 2016, y compris les établissements situés en Outre-mer. Son périmètre a dû évoluer avant déploiement, notamment afin d’intégrer dès la première version les règles pénitentiaires européennes, originellement prévues dans une version ultérieure. En outre, le retour d’expérience effectué suite aux premières implémentations de GENESIS sur sites pilotes a amené un enrichissement fonctionnel entraînant un report du calendrier initial de généralisation de onze mois ainsi qu’un surcoût financier. Nous pouvons noter que les écarts de calendrier et de coûts n’ont pas évolué sur la dernière année ;
+- GENESIS a démarré en 2010 par des études de conception technique et de sécurité car l’architecture de GENESIS est centralisée contrairement à celle de l’application GIDE (Gestion Informatique des Détenus en Établissement) qu’il remplace progressivement. Après une expérimentation sur sites pilotes dès le second semestre 2013, la première version de GENESIS est généralisée sur tous les établissements pénitentiaires depuis la fin du 1 er semestre 2016, y compris les établissements situés en Outre-mer. Son périmètre a dû évoluer avant déploiement, notamment afin d’intégrer dès la première version les règles pénitentiaires européennes, originellement prévues dans une version ultérieure. En outre, le retour d’expérience effectué suite aux premières implémentations de GENESIS sur sites pilotes a amené un enrichissement fonctionnel entraînant un report du calendrier initial de généralisation de onze mois ainsi qu’un surcoût financier. Nous pouvons noter que les écarts de calendrier et de coûts n’ont pas évolué sur la dernière année ;
 
-— ASTREA, refonte du Casier Judiciaire National, dont les spécifications ont débuté en 2013, devait être mise en œuvre au centre de production de Nantes en double commande fin 2015. La durée de la procédure de dialogue compétitif plus longue que prévu, la difficulté à constituer l’équipe projet interne impactant la réalisation des spécifications et la nécessité de conduire en 2014 d’importants travaux sur la version actuelle du casier pour prendre en compte les impacts de la nouvelle loi pénale votée à l’été entraînent un retard d’un an et demi dans l’avancement général du projet. Suite aux difficultés persistantes, une opération de sécurisation du projet a été lancée en collaboration avec la DINSIC qui a abouti à une révision de la stratégie mise en place sur ASTREA, soit une mise en service à fin 2017 d’une version partielle (la dématérialisation des demandes et réponses bulletin N°3) complétée d’une version déployée fin 2019 qui comprendrait toutes les autres fonctionnalités d’ASTREA. Ces dernières adaptations ont un impact important sur le calendrier mais respectent globalement le budget prévu ;
+- ASTREA, refonte du Casier Judiciaire National, dont les spécifications ont débuté en 2013, devait être mise en œuvre au centre de production de Nantes en double commande fin 2015. La durée de la procédure de dialogue compétitif plus longue que prévu, la difficulté à constituer l’équipe projet interne impactant la réalisation des spécifications et la nécessité de conduire en 2014 d’importants travaux sur la version actuelle du casier pour prendre en compte les impacts de la nouvelle loi pénale votée à l’été entraînent un retard d’un an et demi dans l’avancement général du projet. Suite aux difficultés persistantes, une opération de sécurisation du projet a été lancée en collaboration avec la DINSIC qui a abouti à une révision de la stratégie mise en place sur ASTREA, soit une mise en service à fin 2017 d’une version partielle (la dématérialisation des demandes et réponses bulletin N°3) complétée d’une version déployée fin 2019 qui comprendrait toutes les autres fonctionnalités d’ASTREA. Ces dernières adaptations ont un impact important sur le calendrier mais respectent globalement le budget prévu ;
 
-— Cassiopée est aujourd’hui implémentée dans l’ensemble des tribunaux de grande instance et son extension aux cours d’appel et aux cours d’assises permettra la complétude du traitement des données judiciaires pénales en finalisant l’alimentation du bureau d’ordre pénal national. Ce projet débuté en 2014 verra sa mise en service définitive en 2020. A ce jour, aucun écart n’est constaté pour ce projet. L’application sera déployée aux TGI et CA/CASS en 2016, à la chambre des appels correctionnels et la chambre spéciale des mineurs en 2017, à la chambre de l’instruction en 2018, aux cours d’assises et la gestion des jurés en 2019 ;
+- Cassiopée est aujourd’hui implémentée dans l’ensemble des tribunaux de grande instance et son extension aux cours d’appel et aux cours d’assises permettra la complétude du traitement des données judiciaires pénales en finalisant l’alimentation du bureau d’ordre pénal national. Ce projet débuté en 2014 verra sa mise en service définitive en 2020. A ce jour, aucun écart n’est constaté pour ce projet. L’application sera déployée aux TGI et CA/CASS en 2016, à la chambre des appels correctionnels et la chambre spéciale des mineurs en 2017, à la chambre de l’instruction en 2018, aux cours d’assises et la gestion des jurés en 2019 ;
 
-— la PNIJ, plate-forme des interceptions judiciaires, permet la mise à disposition d’un dispositif sécurisé et contrôlé afin d’offrir aux magistrats de procéder aux réquisitions nécessaires en matière de communication dans le respect de la protection des libertés publiques et du secret de l’enquête. Cette plate-forme technique est aujourd’hui en surcoût financier de près de 3,20 % du fait de la nécessité de procéder à des opérations complémentaires visant à protéger celle-ci face aux nouvelles formes d’attaque et à intégrer la possibilité d’intercepter de nouveaux protocoles. La fin du projet est décalée d’un an ;
+- la PNIJ, plate-forme des interceptions judiciaires, permet la mise à disposition d’un dispositif sécurisé et contrôlé afin d’offrir aux magistrats de procéder aux réquisitions nécessaires en matière de communication dans le respect de la protection des libertés publiques et du secret de l’enquête. Cette plate-forme technique est aujourd’hui en surcoût financier de près de 3,20 % du fait de la nécessité de procéder à des opérations complémentaires visant à protéger celle-ci face aux nouvelles formes d’attaque et à intégrer la possibilité d’intercepter de nouveaux protocoles. La fin du projet est décalée d’un an ;
 
-— HARMONIE, système intégré de gestion des ressources humaines mis en service dès 2012, a pour prochain objectif de sécuriser et de professionnaliser la paye. Ainsi il vise à permettre la poursuite de la modernisation de la chaîne RH-Paye en améliorant le pilotage stratégique RH et celui de la masse salariale. Initialement conçu sur la base d’événements de gestions à transmettre à l’ONP, l’arrêt de ce dernier en 2014 a obligé à revoir complètement l’architecture d’H@rmonie pour y intégrer un système de pré liquidation qui puisse s’interfacer avec le SI-Paie de la DGFIP. Le projet a ainsi vu son périmètre fonctionnel complètement modifié pour répondre à ces nouveaux objectifs. De fait, on constate un report de fin de projet de quatre ans et un surcoût financier de près de 38 %. L’année 2016 est consacrée aux tests des outils de pré liquidation de la paie et à leur mise en œuvre sur des sites pilotes de l’administration centrale, mai 2017 verra la mise en service de ces outils pour la DPJJ, décembre 2017 début du traitement de la DAP, en 2018 l’application sera déployée intégralement pour la DAP et la DSJ ;
+- HARMONIE, système intégré de gestion des ressources humaines mis en service dès 2012, a pour prochain objectif de sécuriser et de professionnaliser la paye. Ainsi il vise à permettre la poursuite de la modernisation de la chaîne RH-Paye en améliorant le pilotage stratégique RH et celui de la masse salariale. Initialement conçu sur la base d’événements de gestions à transmettre à l’ONP, l’arrêt de ce dernier en 2014 a obligé à revoir complètement l’architecture d’H@rmonie pour y intégrer un système de pré liquidation qui puisse s’interfacer avec le SI-Paie de la DGFIP. Le projet a ainsi vu son périmètre fonctionnel complètement modifié pour répondre à ces nouveaux objectifs. De fait, on constate un report de fin de projet de quatre ans et un surcoût financier de près de 38 %. L’année 2016 est consacrée aux tests des outils de pré liquidation de la paie et à leur mise en œuvre sur des sites pilotes de l’administration centrale, mai 2017 verra la mise en service de ces outils pour la DPJJ, décembre 2017 début du traitement de la DAP, en 2018 l’application sera déployée intégralement pour la DAP et la DSJ ;
 
-— PORTALIS, conçu initialement comme la simple réécriture d’applications civiles obsolètes, a depuis pris une ampleur considérable et sous-tend la modernisation de la justice, notamment en simplifiant les processus. A terme, il offrira un portail pour chaque acteur de la justice civile et pénale. A ce jour aucun retard ni surcoût n’est constaté. La première version du Portail informatif a été mis en ligne au 1er semestre 2016. Suite à la mise en place de l’équipe projet et d’une assistance maîtrise d’ouvrage, le marché de réalisation des différentes versions de PORTALIS a été lancé pour une initialisation en septembre 2016. La version du portail accessible au justiciable est attendue pour fin 2017.
+- PORTALIS, conçu initialement comme la simple réécriture d’applications civiles obsolètes, a depuis pris une ampleur considérable et sous-tend la modernisation de la justice, notamment en simplifiant les processus. A terme, il offrira un portail pour chaque acteur de la justice civile et pénale. A ce jour aucun retard ni surcoût n’est constaté. La première version du Portail informatif a été mis en ligne au 1er semestre 2016. Suite à la mise en place de l’équipe projet et d’une assistance maîtrise d’ouvrage, le marché de réalisation des différentes versions de PORTALIS a été lancé pour une initialisation en septembre 2016. La version du portail accessible au justiciable est attendue pour fin 2017.
 
 <!-- p. 217 -->
 <!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 217 -->
@@ -8033,15 +8021,15 @@ MESURES DE TRANSFERTS
 
 Le programme 310 bénéficie de 15 emplois transférés pour un montant total de 1 508 975 €, dont 502 647 € de CAS Pensions :
 
-— Fusion des inspections du ministère de la justice : transfert de +25 emplois pour un montant de 2 343 000 € (dont 711 993 € de CAS Pensions), soit 14 emplois en provenance du programme 107 « Administration pénitentiaire » correspondant à un montant de crédit T2 de 1 333 155 € (dont 389 245 € de CAS Pensions) et 11 emplois en provenance du programme 182 « Protection judiciaire de la jeunesse » correspondant à un montant de crédits T2 de 1 009 845 € (dont 322 748 € de CAS Pensions) ;
+- Fusion des inspections du ministère de la justice : transfert de +25 emplois pour un montant de 2 343 000 € (dont 711 993 € de CAS Pensions), soit 14 emplois en provenance du programme 107 « Administration pénitentiaire » correspondant à un montant de crédit T2 de 1 333 155 € (dont 389 245 € de CAS Pensions) et 11 emplois en provenance du programme 182 « Protection judiciaire de la jeunesse » correspondant à un montant de crédits T2 de 1 009 845 € (dont 322 748 € de CAS Pensions) ;
 
-— Régularisation de mises à disposition : transfert de +7 emplois pour un montant de 338 354 € (dont 124 485 € de CAS Pensions) en provenance du programme 166 « Justice judiciaire » ;
+- Régularisation de mises à disposition : transfert de +7 emplois pour un montant de 338 354 € (dont 124 485 € de CAS Pensions) en provenance du programme 166 « Justice judiciaire » ;
 
-— Création de l’Agence de lutte contre la corruption : transfert de -10 emplois pour un montant de 834 745 € (dont 227 457 € de CAS Pensions) au profit du programme 218 « Conduite et pilotage des politiques économiques et financières » ;
+- Création de l’Agence de lutte contre la corruption : transfert de -10 emplois pour un montant de 834 745 € (dont 227 457 € de CAS Pensions) au profit du programme 218 « Conduite et pilotage des politiques économiques et financières » ;
 
 -Extension des services facturiers Justice : transfert de -6 emplois pour un montant de 262 034 € (dont 85 774 € de CAS Pensions) au profit du programme 156 « Gestion fiscale et financière de l’État et du secteur public local » ;
 
-— Création de la direction des achats de l’État : transfert de -1 emploi pour un montant de 75 600 € (dont 20 600 € de CAS Pensions) au profit du programme 218 « Conduite et pilotage des politiques économiques et financières ».
+- Création de la direction des achats de l’État : transfert de -1 emploi pour un montant de 75 600 € (dont 20 600 € de CAS Pensions) au profit du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 225 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 225 -->
@@ -8872,13 +8860,14 @@ Les dépenses de fonctionnement courant comprennent les dépenses du propriétai
 
 La brique Immobilier « Dépenses du propriétaire » porte sur le périmètre des « sites propriétaires » soit :
 
-·  pour Paris : le site historique de Vendôme
+- pour Paris : le site historique de Vendôme
 
-·  pour les PFI : Bordeaux et Paris (intégralement soumis à loyers budgétaires). Les PFI de Lille (site d’Amiens), Toulouse, Aix-en-Provence possèdent, en plus de locaux loués à des bailleurs privés, des locaux historiquement détenus par l’État.
+- pour les PFI : Bordeaux et Paris (intégralement soumis à loyers budgétaires). Les PFI de Lille (site d’Amiens), Toulouse, Aix-en-Provence possèdent, en plus de locaux loués à des bailleurs privés, des locaux historiquement détenus par l’État.
 
 En 2017, il est notamment prévu de procéder au :
 
-· ravalement des façades de la place Vendôme (3,14 M€ en AE et 1 M€ en CP) ; · aux travaux permettant d’accueillir le département informatique et télécommunications sur le site de Savigny (0,1 M€ AE/CP). Les serveurs doivent quitter le site de Grigny en 2017 pour être installés dans les locaux de la douane situés à Osny (Val d’Oise). Le personnel DIT de la PFI Île-de-France rejoindra le site de Savigny. Des travaux d’aménagement seront engagés pour l’accueil des 17 agents (0,1 M€ AE/CP).
+- ravalement des façades de la place Vendôme (3,14 M€ en AE et 1 M€ en CP) ;
+- aux travaux permettant d’accueillir le département informatique et télécommunications sur le site de Savigny (0,1 M€ AE/CP). Les serveurs doivent quitter le site de Grigny en 2017 pour être installés dans les locaux de la douane situés à Osny (Val d’Oise). Le personnel DIT de la PFI Île-de-France rejoindra le site de Savigny. Des travaux d’aménagement seront engagés pour l’accueil des 17 agents (0,1 M€ AE/CP).
 
 ### 3. Les dépenses de l’occupant (22,9 M€ en AE et 34,67 M€ en CP) :
 
@@ -9095,23 +9084,23 @@ Toutefois, cette diminution par rapport au budget voté par le CNAS de décembre
 
 La diminution globale de la dotation budgétaire de la Fondation d’Aguesseau renvoie aux éléments d’explication suivants :
 
-— concernant la restauration parisienne, le taux de fréquentation du restaurant administratif du Millénaire peine à trouver un rythme de croisière en adéquation avec les prévisions initialement définies ;
+- concernant la restauration parisienne, le taux de fréquentation du restaurant administratif du Millénaire peine à trouver un rythme de croisière en adéquation avec les prévisions initialement définies ;
 
-— les aides et prêts sociaux octroyés aux agents du ministère sont en diminution pour 2016, même s’il est difficile de pouvoir établir une tendance structurelle au vu des évolutions à la hausse en 2014 et 2015.
+- les aides et prêts sociaux octroyés aux agents du ministère sont en diminution pour 2016, même s’il est difficile de pouvoir établir une tendance structurelle au vu des évolutions à la hausse en 2014 et 2015.
 
 ### La restauration (hors fondation d’Aguesseau)
 
 Les efforts importants de rationalisation des dispositifs conventionnels, avec notamment la mise en place d’un contrôle accru des factures présentées par les associations gestionnaires, sont contrebalancés par plusieurs facteurs :
 
-— La signature de nouvelles conventions, et l’augmentation consécutive du nombre de rationnaires : sur l’ensemble du territoire, le ministère, via les DRHAS, engage des efforts importants pour déployer de nouvelles conventions, afin de donner l’accès le plus large possible à une restauration type RA ou RIA aux agents. Les besoins sont notamment liés à l’ouverture de nouveaux établissements pénitentiaires.
+- La signature de nouvelles conventions, et l’augmentation consécutive du nombre de rationnaires : sur l’ensemble du territoire, le ministère, via les DRHAS, engage des efforts importants pour déployer de nouvelles conventions, afin de donner l’accès le plus large possible à une restauration type RA ou RIA aux agents. Les besoins sont notamment liés à l’ouverture de nouveaux établissements pénitentiaires.
 
-— Un diagnostic a également été mené à la demande du CNAS sur l’accès à la restauration collective des établissements relevant de la PJJ. Compte tenu de leur dispersion géographique et de leur petite taille, les solutions de conventionnement avec des restaurants inter-administrations ou inter-entreprises ne sont pas adaptées. Des actions « sur-mesure » et donc plus coûteuses seront menées localement afin d’identifier les possibilités pour mieux couvrir les besoins recensés dans ce cadre.
+- Un diagnostic a également été mené à la demande du CNAS sur l’accès à la restauration collective des établissements relevant de la PJJ. Compte tenu de leur dispersion géographique et de leur petite taille, les solutions de conventionnement avec des restaurants inter-administrations ou inter-entreprises ne sont pas adaptées. Des actions « sur-mesure » et donc plus coûteuses seront menées localement afin d’identifier les possibilités pour mieux couvrir les besoins recensés dans ce cadre.
 
-— Les efforts portés à la qualité des repas et aux conditions d’accueil : le niveau des prestations a connu une nette amélioration, et les efforts vont s’accentuer, compte tenu des exigences croissantes en matière de qualité des repas et de normes pour les bâtiments. Ainsi, l’intégration obligatoire du bio induit une augmentation du prix des denrées, à laquelle vient s’ajouter la hausse du prix des fluides (eau, chauffage, électricité).
+- Les efforts portés à la qualité des repas et aux conditions d’accueil : le niveau des prestations a connu une nette amélioration, et les efforts vont s’accentuer, compte tenu des exigences croissantes en matière de qualité des repas et de normes pour les bâtiments. Ainsi, l’intégration obligatoire du bio induit une augmentation du prix des denrées, à laquelle vient s’ajouter la hausse du prix des fluides (eau, chauffage, électricité).
 
-— La prise en charge de la compensation de la hausse tarifaire des menus allégés dans les établissements pénitentiaires faisant partie du périmètre du Marché à Gestion Déléguée de la DAP dit MGD15. Cette charge budgétaire nouvelle, validée lors du CNAS du 3 juillet 2016, a été évaluée à 160 000 €.
+- La prise en charge de la compensation de la hausse tarifaire des menus allégés dans les établissements pénitentiaires faisant partie du périmètre du Marché à Gestion Déléguée de la DAP dit MGD15. Cette charge budgétaire nouvelle, validée lors du CNAS du 3 juillet 2016, a été évaluée à 160 000 €.
 
-— La prise en charge de la compensation de la suppression de la gratuité des repas pour les élèves de l’ENAP. Cette nouvelle dépense a été estimée à 200 000 €.
+- La prise en charge de la compensation de la suppression de la gratuité des repas pour les élèves de l’ENAP. Cette nouvelle dépense a été estimée à 200 000 €.
 
 ### La protection sociale complémentaire
 
@@ -9128,9 +9117,9 @@ La participation exacte sera évaluée chaque année au regard des transferts de
 
 L’enveloppe budgétaire consacrée à ce poste est de 3 860 000 € pour 2017, elle contient :
 
-— la mise en place du Prêt à Taux Zéro ministériel à partir de septembre 2017 vise à faciliter l’accès à la propriété des agents du ministère. Ce dispositif expérimental, soumis à conditions de ressources, vient renforcer la politique ministérielle du logement social.
+- la mise en place du Prêt à Taux Zéro ministériel à partir de septembre 2017 vise à faciliter l’accès à la propriété des agents du ministère. Ce dispositif expérimental, soumis à conditions de ressources, vient renforcer la politique ministérielle du logement social.
 
-— la réservation de logements sociaux pour les agents du ministère. Trois territoires ont été identifiés comme prioritaires compte-tenu de la forte pression immobilière et de l’ouverture de nouvelles structures : la région Parisienne, la région Provence Alpes Côtes d’Azur et la région Rhône-Alpes. Ces crédits permettront d’assurer une continuité à la politique de réservations ministérielles engagée depuis plusieurs années. Une partie importante des crédits permettront d’assurer le paiement des entrées dans les lieux relatives à des réservations réalisées au cours des exercices budgétaires antérieurs.
+- la réservation de logements sociaux pour les agents du ministère. Trois territoires ont été identifiés comme prioritaires compte-tenu de la forte pression immobilière et de l’ouverture de nouvelles structures : la région Parisienne, la région Provence Alpes Côtes d’Azur et la région Rhône-Alpes. Ces crédits permettront d’assurer une continuité à la politique de réservations ministérielles engagée depuis plusieurs années. Une partie importante des crédits permettront d’assurer le paiement des entrées dans les lieux relatives à des réservations réalisées au cours des exercices budgétaires antérieurs.
 
 ### Les œuvres et organismes à caractère social
 
@@ -9140,7 +9129,7 @@ Dans le cadre de cette enveloppe budgétaire, le ministère verse des subvention
 
 Ce poste de dépenses contribue au fonctionnement de la médecine de prévention au bénéfice des agents du ministère de la justice, organisée selon deux modalités :
 
-— des visites assurées par les médecins de prévention rémunérés directement et sous contrat (CDI) avec le ministère sur la masse salariale du programme 310. — des conventions passées avec des services interentreprises mises en place quand le recrutement direct de médecins n’est pas possible, faute de candidats.
+- des visites assurées par les médecins de prévention rémunérés directement et sous contrat (CDI) avec le ministère sur la masse salariale du programme 310. — des conventions passées avec des services interentreprises mises en place quand le recrutement direct de médecins n’est pas possible, faute de candidats.
 
 ### Petite enfance
 
@@ -9148,11 +9137,11 @@ Une enveloppe budgétaire de 1 300 000 € est prévue pour la petite enfance, s
 
 Cette politique a été identifiée comme prioritaire, afin de répondre aux besoins liés :
 
-— Aux nouvelles implantations du ministère de la justice (Millénaire et Batignolles). Afin de proposer une offre large correspondante aux besoins des agents, un marché public sur l’île de France a été mis en place au cours de l’année 2016 pour la réservation de berceaux.
+- Aux nouvelles implantations du ministère de la justice (Millénaire et Batignolles). Afin de proposer une offre large correspondante aux besoins des agents, un marché public sur l’île de France a été mis en place au cours de l’année 2016 pour la réservation de berceaux.
 
-— Aux horaires atypiques effectuées par une partie importante des personnels du ministère de la justice, notamment les personnels pénitentiaires travaillant en détention, les éducateurs de la PJJ et une partie des magistrats et fonctionnaires des services judiciaires (caractère tardif de certaines audiences). Un marché public national CESU a été mis en place au cours de l’année 2016, dont la prestation CESU Horaires Atypiques constitue le premier volet.
+- Aux horaires atypiques effectuées par une partie importante des personnels du ministère de la justice, notamment les personnels pénitentiaires travaillant en détention, les éducateurs de la PJJ et une partie des magistrats et fonctionnaires des services judiciaires (caractère tardif de certaines audiences). Un marché public national CESU a été mis en place au cours de l’année 2016, dont la prestation CESU Horaires Atypiques constitue le premier volet.
 
-— Aux activités périscolaires pour les enfants des agents du ministère. Cette prestation constitue le deuxième volet du marché national CESU mis en place au cours de l’année 2016. Une expérimentation est mise en place sur les PFI de Paris, Lille, Aix et Lyon de septembre 2016 à septembre 2017. Une évaluation permettra de valider la généralisation de ce dispositif. Depuis fin 2014, on observe une montée en puissance du dispositif, confirmé en 2015 et 2016 suite à la campagne de communication à destination des agents, lancée courant 2015.
+- Aux activités périscolaires pour les enfants des agents du ministère. Cette prestation constitue le deuxième volet du marché national CESU mis en place au cours de l’année 2016. Une expérimentation est mise en place sur les PFI de Paris, Lille, Aix et Lyon de septembre 2016 à septembre 2017. Une évaluation permettra de valider la généralisation de ce dispositif. Depuis fin 2014, on observe une montée en puissance du dispositif, confirmé en 2015 et 2016 suite à la campagne de communication à destination des agents, lancée courant 2015.
 
 <!-- p. 252 -->
 <!-- entete-page: 252 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
@@ -10128,7 +10117,7 @@ Ces montants intègrent les conséquences du transfert du siège du Conseil, int
 
 Ils se décomposent en deux catégories principales :
 
-— Le paiement du loyer :
+- Le paiement du loyer :
 
 Ce paiement a été engagé en AE, en 2013, pour un montant de 3 137 108 euros TTC.
 
@@ -10136,7 +10125,7 @@ Afin de se libérer d’un bail dont il était tenu alors qu’il n’occupait p
 
 Pour l’année 2017, le montant du loyer sera de 36 500 euros en autorisations d’engagement et de 953 000 euros en crédits de paiement. Cette prévision inclut un arriéré du loyer de 21 500 euros, non-réclamé lors des précédents exercices par le gestionnaire du bailleur. Elle prend également en compte la révision annuelle du loyer, estimée à 15 000 euros en AE et en CP, en ce compris l’indexation du dépôt de garantie.
 
-— Les charges locatives et privatives :
+- Les charges locatives et privatives :
 
 Elles s’établissent, en autorisations d’engagement et en crédits de paiement, à 288 000 euros, et prennent en compte l’ensemble des prestations relatives au nettoyage des locaux, à l’entretien de l’immeuble (prestations dites « multi-techniques »), à la sécurité et la sûreté du site. Ces dépenses incluent des rappels de charges locatives et privatives.
 
@@ -10150,32 +10139,32 @@ Ces dépenses s’élèvent à 457 458 euros en autorisations d’engagement et 
 
 Elles sont liées aux postes suivants :
 
-— Fournitures de bureau et consommables informatiques : 18 207 euros en AE et 16 105 euros en CP ;
+- Fournitures de bureau et consommables informatiques : 18 207 euros en AE et 16 105 euros en CP ;
 
-— Documentation – abonnements – codes – livres : 21 703 euros en AE et 19 543 euros en CP ;
+- Documentation – abonnements – codes – livres : 21 703 euros en AE et 19 543 euros en CP ;
 
-— Télécommunications : 16 858 euros en AE et 14 778 euros en CP ;
+- Télécommunications : 16 858 euros en AE et 14 778 euros en CP ;
 
-— Affranchissement – contrat collecte : 15 413 euros en AE et 14 333 euros en CP ;
+- Affranchissement – contrat collecte : 15 413 euros en AE et 14 333 euros en CP ;
 
-— Frais de déplacement : 205 200 euros en AE et 183 480 euros en CP. Ce poste comprend les prestations mises en œuvre au titre du marché interministériel Fram-Affaires et les états de frais de déplacement. Il couvre, d’une part, les dépenses engagées pour l’exercice des missions d’information conduites dans les cours d’appel ainsi que pour les actions de coopération internationale, qui seront renforcées en 2017. Il assure, d’autre part, le défraiement des membres qui, habitant en province où ils exercent leurs fonctions premières, doivent se rendre chaque semaine au Conseil afin de participer aux séances. Les autorisations d’engagement intègrent les dépenses de fin d’année qui ne pourront être mises en paiement avant la fin de gestion ;
+- Frais de déplacement : 205 200 euros en AE et 183 480 euros en CP. Ce poste comprend les prestations mises en œuvre au titre du marché interministériel Fram-Affaires et les états de frais de déplacement. Il couvre, d’une part, les dépenses engagées pour l’exercice des missions d’information conduites dans les cours d’appel ainsi que pour les actions de coopération internationale, qui seront renforcées en 2017. Il assure, d’autre part, le défraiement des membres qui, habitant en province où ils exercent leurs fonctions premières, doivent se rendre chaque semaine au Conseil afin de participer aux séances. Les autorisations d’engagement intègrent les dépenses de fin d’année qui ne pourront être mises en paiement avant la fin de gestion ;
 
 <!-- p. 281 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 281 -->
 
-— Frais de réception, représentation et invitation (marché traiteur) : le marché traiteur a été conclu à compter du 24 décembre 2014 pour une durée initiale de deux ans (puis un an renouvelable deux fois par reconduction expresse). Il s’agit d’un marché à bons de commande. Pour 2017, ont été prévus 33 000 euros en AE et 30 000 euros en CP ;
+- Frais de réception, représentation et invitation (marché traiteur) : le marché traiteur a été conclu à compter du 24 décembre 2014 pour une durée initiale de deux ans (puis un an renouvelable deux fois par reconduction expresse). Il s’agit d’un marché à bons de commande. Pour 2017, ont été prévus 33 000 euros en AE et 30 000 euros en CP ;
 
-— Frais de réception, représentation et invitation (hors marché) : 20 101 euros en AE et 16 832 euros en CP. Ce poste concerne des prestations qui ne sont pas prévues dans le marché traiteur du fait de leur nature ou des conditions particulières de leur exécution ;
+- Frais de réception, représentation et invitation (hors marché) : 20 101 euros en AE et 16 832 euros en CP. Ce poste concerne des prestations qui ne sont pas prévues dans le marché traiteur du fait de leur nature ou des conditions particulières de leur exécution ;
 
-— Divers (achat de vêtements) : 3 074 euros en AE et en CP. Ce poste couvre l’achat des équipements vestimentaires pour chacun des deux chauffeurs et pour l’huissier du Conseil, ce montant prévoit la réévaluation annuelle des primes d’habillement des fonctionnaires concernés ;
+- Divers (achat de vêtements) : 3 074 euros en AE et en CP. Ce poste couvre l’achat des équipements vestimentaires pour chacun des deux chauffeurs et pour l’huissier du Conseil, ce montant prévoit la réévaluation annuelle des primes d’habillement des fonctionnaires concernés ;
 
-— Substances et rations alimentaires : ce coût porte sur l’achat de boissons, biscuits et divers produits destinés à un accueil courtois des délégations et autorités reçues par le Conseil. Il permet d’éviter un recours systématique au marché traiteur. Pour 2017, 8 038 euros en AE et en CP ont été prévus ;
+- Substances et rations alimentaires : ce coût porte sur l’achat de boissons, biscuits et divers produits destinés à un accueil courtois des délégations et autorités reçues par le Conseil. Il permet d’éviter un recours systématique au marché traiteur. Pour 2017, 8 038 euros en AE et en CP ont été prévus ;
 
-— Travaux d’impression (marché imprimeur) : le marché a été conclu, pour une durée de trois ans fermes, à compter du 30 décembre 2014. Il s’agit d’un marché à bons de commande. 33 000 euros en AE et 30 000 euros en CP ont été prévus ;
+- Travaux d’impression (marché imprimeur) : le marché a été conclu, pour une durée de trois ans fermes, à compter du 30 décembre 2014. Il s’agit d’un marché à bons de commande. 33 000 euros en AE et 30 000 euros en CP ont été prévus ;
 
-— Travaux d’impression (hors marché : DILA, papeterie-imprimerie) : ce poste inclut l’impression et le routage du rapport annuel du Conseil, les imprimés (c’est-à-dire, principalement, l’impression de formulaires « états de frais de déplacement » et « ordres de mission »). 70 361 euros en AE et 67 960 euros en CP ont été prévus ;
+- Travaux d’impression (hors marché : DILA, papeterie-imprimerie) : ce poste inclut l’impression et le routage du rapport annuel du Conseil, les imprimés (c’est-à-dire, principalement, l’impression de formulaires « états de frais de déplacement » et « ordres de mission »). 70 361 euros en AE et 67 960 euros en CP ont été prévus ;
 
-— Divers activités honoraires : 12 503 euros en AE et 11 503 euros en CP. Elles correspondent à des expertises, traductions ou actes d’huissier pouvant être ordonnés pour la conduite des procédures disciplinaires.
+- Divers activités honoraires : 12 503 euros en AE et 11 503 euros en CP. Elles correspondent à des expertises, traductions ou actes d’huissier pouvant être ordonnés pour la conduite des procédures disciplinaires.
 
 ### 3/ Les dépenses d’équipement
 
@@ -10183,17 +10172,17 @@ Les dépenses d’équipement s’élèvent à 23 814 euros en AE et 34 250euros
 
 Elles recouvrent les postes suivants :
 
-— Achat de mobilier : 3 944 euros en AE et en CP ;
+- Achat de mobilier : 3 944 euros en AE et en CP ;
 
-— Achat de matériel technique : 1 296 euros en AE et en CP ;
+- Achat de matériel technique : 1 296 euros en AE et en CP ;
 
-— Entretien et réparation de matériel : ces frais sont liés à l’entretien et à la réparation des photocopieurs, pour lesquels une grande partie des AE a été engagée en 2013. Pour 2017, 5 305 euros en AE et 15 742 euros en CP ont été prévus. Cette prévision inclut le renouvellement du contrat relatif à la location-maintenance du fax du Conseil ;
+- Entretien et réparation de matériel : ces frais sont liés à l’entretien et à la réparation des photocopieurs, pour lesquels une grande partie des AE a été engagée en 2013. Pour 2017, 5 305 euros en AE et 15 742 euros en CP ont été prévus. Cette prévision inclut le renouvellement du contrat relatif à la location-maintenance du fax du Conseil ;
 
-— Location de matériel mobilier : 1 650 euros en AE et en CP. Du matériel mobilier est loué à l’occasion de manifestations comme la conférence de presse de présentation du rapport d’activité ;
+- Location de matériel mobilier : 1 650 euros en AE et en CP. Du matériel mobilier est loué à l’occasion de manifestations comme la conférence de presse de présentation du rapport d’activité ;
 
-— Achat et location de véhicules : 2 201 euros en AE et en CP ont été prévus pour 2017 ;
+- Achat et location de véhicules : 2 201 euros en AE et en CP ont été prévus pour 2017 ;
 
-— Entretien de véhicules, carburants : 9 418 euros en AE et en CP.
+- Entretien de véhicules, carburants : 9 418 euros en AE et en CP.
 
 <!-- p. 282 -->
 <!-- entete-page: 282 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
@@ -10204,15 +10193,15 @@ Le budget alloué aux dépenses informatiques pour 2017 est de 221 555 euros en 
 
 Ces dépenses sont liées aux postes suivants :
 
-— Équipement informatique : 1 555 euros en AE et en CP. Cette prévision permet de faire face à des besoins ponctuels concernant le petit matériel informatique (claviers, souris). En 2017, le Conseil envisage le renouvellement du parc informatique des membres avec l’achat d’un équipement comprenant des tablettes hybrides et une connexion internet Wi-fi via les marchés d’acquisitions inter-ministériels. Le coût de ce projet est en cours d’évaluation ; dans le cas où il ne pourrait être imputé sur les crédits 2017, il sera financé sur les reports de crédits (cf. infra) ;
+- Équipement informatique : 1 555 euros en AE et en CP. Cette prévision permet de faire face à des besoins ponctuels concernant le petit matériel informatique (claviers, souris). En 2017, le Conseil envisage le renouvellement du parc informatique des membres avec l’achat d’un équipement comprenant des tablettes hybrides et une connexion internet Wi-fi via les marchés d’acquisitions inter-ministériels. Le coût de ce projet est en cours d’évaluation ; dans le cas où il ne pourrait être imputé sur les crédits 2017, il sera financé sur les reports de crédits (cf. infra) ;
 
-— Hébergement des sites Internet et Intranet et d’un espace privé virtuel sécurisé du CSM : pour les besoins liés à la refonte des sites internet et intranet du Conseil et à la création d’un espace privé virtuel sécurisé pour les membres, un marché relatif à la prestation d’hébergement est en cours de passation et sera effectif en septembre 2016. Les autorisations d’engagement correspondantes ont été effectuées en 2016. S’agissant des crédits de paiement, 27 000 euros sont prévus pour 2017 ;
+- Hébergement des sites Internet et Intranet et d’un espace privé virtuel sécurisé du CSM : pour les besoins liés à la refonte des sites internet et intranet du Conseil et à la création d’un espace privé virtuel sécurisé pour les membres, un marché relatif à la prestation d’hébergement est en cours de passation et sera effectif en septembre 2016. Les autorisations d’engagement correspondantes ont été effectuées en 2016. S’agissant des crédits de paiement, 27 000 euros sont prévus pour 2017 ;
 
-— Tierce maintenance des sites internet et intranet et d’un espace privé virtuel sécurisé du CSM : la refonte des sites impose une nouvelle tierce maintenance. Cette prestation est assurée, en 2016, au titre du marché UGAP, par Capgemini dont le mandat s’achèvera cette année. Le Conseil pourrait donc être conduit à choisir un nouveau partenaire, en passant un marché. 75 000 euros en AE et 25 000 en CP ont été budgétés à cette fin. Cette prévision, tient compte des frais engagés par un nouveau titulaire et des ajustements et adaptations nécessaires aux nouveaux sites ;
+- Tierce maintenance des sites internet et intranet et d’un espace privé virtuel sécurisé du CSM : la refonte des sites impose une nouvelle tierce maintenance. Cette prestation est assurée, en 2016, au titre du marché UGAP, par Capgemini dont le mandat s’achèvera cette année. Le Conseil pourrait donc être conduit à choisir un nouveau partenaire, en passant un marché. 75 000 euros en AE et 25 000 en CP ont été budgétés à cette fin. Cette prévision, tient compte des frais engagés par un nouveau titulaire et des ajustements et adaptations nécessaires aux nouveaux sites ;
 
-— Hébergement des logiciels métiers : pour assurer l’hébergement des logiciels métiers (LODAM), un marché a été passé en 2014 sur trois ans et prendra fin le 2 juin 2017. Le renouvellement de ce marché est estimé à hauteur de 85 000 euros en AE et de 26 400 euros en CP. Cette prévision inclut la clause de réversibilité et le travail supplémentaire que devra réaliser l’hébergeur compte tenu des améliorations techniques devant être apportées à ce programme ;
+- Hébergement des logiciels métiers : pour assurer l’hébergement des logiciels métiers (LODAM), un marché a été passé en 2014 sur trois ans et prendra fin le 2 juin 2017. Le renouvellement de ce marché est estimé à hauteur de 85 000 euros en AE et de 26 400 euros en CP. Cette prévision inclut la clause de réversibilité et le travail supplémentaire que devra réaliser l’hébergeur compte tenu des améliorations techniques devant être apportées à ce programme ;
 
-— Tierce maintenance applicative des logiciels métiers du Conseil (LODAM) : cette prestation est assurée, en 2016, par Capgemini dont le mandat au sein de l’UGAP s’achèvera à la fin de l’année. Le Conseil pourrait dès lors être conduit à choisir un nouveau partenaire en passant un marché. 60 000 euros en AE et 30 000 euros en CP ont été budgétés à cette fin. Cette prévision tient compte des frais engagés par un nouveau titulaire et des ajustements et adaptations nécessaires de ces logiciels métiers afin d’assurer une vision prospective de la gestion des nominations.
+- Tierce maintenance applicative des logiciels métiers du Conseil (LODAM) : cette prestation est assurée, en 2016, par Capgemini dont le mandat au sein de l’UGAP s’achèvera à la fin de l’année. Le Conseil pourrait dès lors être conduit à choisir un nouveau partenaire en passant un marché. 60 000 euros en AE et 30 000 euros en CP ont été budgétés à cette fin. Cette prévision tient compte des frais engagés par un nouveau titulaire et des ajustements et adaptations nécessaires de ces logiciels métiers afin d’assurer une vision prospective de la gestion des nominations.
 
 ### 5/ Les dépenses de formation
 
@@ -10222,6 +10211,6 @@ Une somme de 4 871 euros en AE et en CP a été prévue pour ce poste.
 
 Le Conseil supérieur de la magistrature participe au réseau européen des conseils de justice (RECJ) ainsi qu’au réseau francophone des conseils de la magistrature judiciaire (RFCMJ). Ces actions justifient le versement de subventions à hauteur de 12 528 euros, selon les modalités suivantes :
 
-— subvention RECJ : 7 560 euros en AE et CP ;
+- subvention RECJ : 7 560 euros en AE et CP ;
 
-— subvention RFCMJ : 4 968 euros en AE et CP.
+- subvention RFCMJ : 4 968 euros en AE et CP.

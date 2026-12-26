@@ -923,11 +923,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 3 986 152 945 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1861,7 +1857,7 @@ Au regard des évolutions induites par la LFI 2025, ainsi que par la gestion 202
 
 - 1 650 000 € en CP au titre des subventions pour travaux divers d’intérêt local (TDIL) afin de couvrir les derniers restes à payer en 2025.
 
-##### • 109 361 € EN AE ET 2 490 649 € EN CP SUR L’ACTION 02 « ADMINISTRATION DES RELATIONS AVEC LES COLLECTIVITES LOCALES ».
+- 109 361 € EN AE ET 2 490 649 € EN CP SUR L’ACTION 02 « ADMINISTRATION DES RELATIONS AVEC LES COLLECTIVITES LOCALES ».
 
 \5. L’arrêté du 14 avril 2025 portant ouverture de crédits d’attributions de produits à hauteur 82 246 € en AE et en CP pour le fonctionnement du CFL, du CNEN et de l’OFGPL. 6. Le décret d’annulation du 25 avril 2025 a annulé 5 M€ en AE et en CP, qui ont été positionnés sur le fonds – violences urbaines.
 
@@ -1980,11 +1976,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 167 576 598 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

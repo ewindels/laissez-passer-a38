@@ -1029,21 +1029,7 @@ de 51 … 55 ans
 
 de 56 … 60 ans
 
-- de 26 ans
-
-de 26 … 30 ans
-
-de 31 … 35 ans
-
-de 36 … 40 ans
-
-de 41 … 45 ans
-
-de 46 … 50 ans
-
-de 51 … 55 ans
-
-de 56 … 60 ans
+- de 26 ans de 26 … 30 ans de 31 … 35 ans de 36 … 40 ans de 41 … 45 ans de 46 … 50 ans de 51 … 55 ans de 56 … 60 ans
 
 + de 60 ans
 
@@ -1181,15 +1167,11 @@ Cette démarche se traduit par la mise en œuvre d’orientations indiciaires, s
 
 - la requalification, dans le cadre des mesures d’accompagnement prévue sur la période 2010-2014, des personnels administratifs, afin d’offrir aux agents des carrières enrichies (1,64 M€) ;
 
-- la réforme du statut des sous-préfets, visant à créer trois classes fonctionnelles au sein du corps des sous-préfets
-
-(0,35 M€). 2) les mesures indemnitaires (7,77 M€) : elles comprennent :
+- la réforme du statut des sous-préfets, visant à créer trois classes fonctionnelles au sein du corps des sous-préfets (0,35 M€). 2) les mesures indemnitaires (7,77 M€) : elles comprennent :
 
 - la pleine reconnaissance de la façon de servir et du mérite des agents avec la consolidation en 2012 de la prime de fonctions et de résultats (PFR), mise en place en 2011 pour les personnels de catégorie A de la filière administrative et la poursuite de la politique de revalorisation des régimes indemnitaires afin de garantir l’attractivité du ministère (6,94 M€) ;
 
-- la revalorisation des rémunérations des hauts-fonctionnaires en application du plan de rattrapage initié en 2008
-
-(0,83 M€).
+- la revalorisation des rémunérations des hauts-fonctionnaires en application du plan de rattrapage initié en 2008 (0,83 M€).
 
 #### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
@@ -2621,9 +2603,7 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 - le paiement de projets informatiques initiés en 2011 dans le cadre de l’organisation des élections, pour 1,1 M€ ;
 
-- le paiement du loyer annuel de la Commission nationale des comptes de campagne et des financements politiques
-
-(CNCCFP), pour 1,2 M€. A l’occasion de son déménagement en 2011, celle-ci a en effet dû engager la tranche ferme de son nouveau bail, pour un montant total de 6 951 311 € en AE. Ces AE 2011 seront couvertes par les paiements successifs des loyers de la CNCCFP (1,2 M€ de CP par an pendant six ans).
+- le paiement du loyer annuel de la Commission nationale des comptes de campagne et des financements politiques (CNCCFP), pour 1,2 M€. A l’occasion de son déménagement en 2011, celle-ci a en effet dû engager la tranche ferme de son nouveau bail, pour un montant total de 6 951 311 € en AE. Ces AE 2011 seront couvertes par les paiements successifs des loyers de la CNCCFP (1,2 M€ de CP par an pendant six ans).
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
@@ -3651,23 +3631,7 @@ Homme
 
 Femme
 
-- de 26
-
-de 26
-
-de 31
-
-de 36
-
-de 41
-
-de 46
-
-de 51
-
-de 56
-
-ans
+- de 26 de 26 de 31 de 36 de 41 de 46 de 51 de 56 ans
 
 … 30
 
@@ -3720,21 +3684,7 @@ Femme
 
 0
 
-- de
-
-de 26
-
-de 31
-
-de 36
-
-de 41
-
-de 46
-
-de 51
-
-de 56
+- de de 26 de 31 de 36 de 41 de 46 de 51 de 56
 
 + de
 
@@ -4432,9 +4382,7 @@ L’action 5 « Affaires financières et immobilières » est dotée de 95,81 M�
 
 Marne), ainsi que les dépenses immobilières afférentes à ce site ;
 
-- le loyer de deux plateaux occupés par les services de la DCPJ et de la DCI dans des immeubles situés à Nanterre
-
-(Hauts-de-Seine). L’ensemble de ces mesures ressort à 13,25 M€ en AE et à 15,63 M€ en CP. Le solde des crédits de titre 3 (7,31 M€ en AE/CP) est destiné à couvrir les moyens de fonctionnement courant et les dépenses indivises de l’administration centrale. A périmètre constant (hors « études et recherche »), ces crédits diminuent de 11 % et traduisent les efforts de réduction des dépenses courantes des services centraux.
+- le loyer de deux plateaux occupés par les services de la DCPJ et de la DCI dans des immeubles situés à Nanterre (Hauts-de-Seine). L’ensemble de ces mesures ressort à 13,25 M€ en AE et à 15,63 M€ en CP. Le solde des crédits de titre 3 (7,31 M€ en AE/CP) est destiné à couvrir les moyens de fonctionnement courant et les dépenses indivises de l’administration centrale. A périmètre constant (hors « études et recherche »), ces crédits diminuent de 11 % et traduisent les efforts de réduction des dépenses courantes des services centraux.
 
 #### DÉPENSES D’INVESTISSEMENT
 

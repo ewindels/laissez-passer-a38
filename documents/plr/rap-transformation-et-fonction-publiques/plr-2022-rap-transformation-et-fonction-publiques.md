@@ -876,11 +876,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 115 960 125 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1483,11 +1479,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 12 524 015 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2584,11 +2576,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2834,11 +2822,11 @@ L’action de la DGAFP couvre donc l’ensemble de la politique conduite en mati
 
 Les moyens financiers alloués portent, en effet, uniquement sur les trois actions interministérielles suivantes :
 
-· la formation des fonctionnaires ;
+- la formation des fonctionnaires ;
 
-· l’action sociale interministérielle ;
+- l’action sociale interministérielle ;
 
-· l’appui aux politiques de ressources humaines.
+- l’appui aux politiques de ressources humaines.
 
 La DGAFP conduit la modernisation du statut des fonctionnaires pour permettre aux agents et aux administrations d’exercer pleinement leurs missions. Elle accompagne les employeurs publics sur tous les champs de la politique RH et, en qualité de DRH de l’État, pilote les politiques de ressource humaines.
 
@@ -3755,11 +3743,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 51 981 199 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5571,11 +5555,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

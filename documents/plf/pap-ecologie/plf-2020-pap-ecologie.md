@@ -1776,11 +1776,11 @@ La liaison L2 est une voie rapide urbaine reliant les autoroutes A7 au Nord et A
 
 La rocade L2 doit notamment répondre aux besoins suivants :
 
-· reconquérir les voiries du centre-ville en les allégeant du trafic automobile et de la pollution. La L2 participera également au soulagement du trafic sur les sections terminales des autoroutes A7 et A50, en limitant leur fonction à l’accès au centre-ville ;
+- reconquérir les voiries du centre-ville en les allégeant du trafic automobile et de la pollution. La L2 participera également au soulagement du trafic sur les sections terminales des autoroutes A7 et A50, en limitant leur fonction à l’accès au centre-ville ;
 
-· améliorer la qualité de vie des habitants des quartiers traversés notamment en supprimant l’effet de coupure de l’avenue Allende existante, en atténuant les nuisances (bruit, pollution) et en développant des modes doux de circulation ;
+- améliorer la qualité de vie des habitants des quartiers traversés notamment en supprimant l’effet de coupure de l’avenue Allende existante, en atténuant les nuisances (bruit, pollution) et en développant des modes doux de circulation ;
 
-· permettre le développement de modes de transports collectifs dans les secteurs traversés et, éventuellement à terme, sur le tracé même de la L2 en préservant la possibilité d’affecter une voie réservée aux bus.
+- permettre le développement de modes de transports collectifs dans les secteurs traversés et, éventuellement à terme, sur le tracé même de la L2 en préservant la possibilité d’affecter une voie réservée aux bus.
 
 ### Périmètre du projet et son état d’avancement
 
@@ -1811,9 +1811,9 @@ c) Les coûts de fonctionnement, financés par l’État seul : ces coûts sont
 
 Outre le programme fonctionnel, les objectifs principaux de performance assignés au titulaire sont les suivants :
 
-· entretenir, maintenir et renouveler les ouvrages et les équipements de l’autoroute L2 afin d’assurer la disponibilité, la sécurité et la pérennité de l’infrastructure ;
+- entretenir, maintenir et renouveler les ouvrages et les équipements de l’autoroute L2 afin d’assurer la disponibilité, la sécurité et la pérennité de l’infrastructure ;
 
-· respecter les engagements pris par l’État dans le cadre des procédures de déclaration d’utilité publique, notamment sur les enjeux de développement durable ;
+- respecter les engagements pris par l’État dans le cadre des procédures de déclaration d’utilité publique, notamment sur les enjeux de développement durable ;
 
 <!-- tableau id=p058-t694 pages=58 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
 · faciliter l’exercice des missions de service public par l’exploitant.
@@ -3105,7 +3105,7 @@ Cette action ne comporte pas de crédits de personnels. Elle regroupe, d’une p
 
 L’action regroupe également les dépenses de fonctionnement de services de l’État ou d’organismes sans personnalité morale dont la gestion est rattachée au programme :
 
-– le Bureau enquêtes accidents des transports terrestres ;
+- le Bureau enquêtes accidents des transports terrestres ;
 
 - les services techniques centraux relevant du champ du programme: le Service technique des remontées mécaniques et des transports guidés (STRMTG), le Centre d’études des tunnels (CETU), le Centre national des ponts de secours (CNPS) ;
 
@@ -11155,19 +11155,19 @@ Tant en France qu’au plan international, l’ASN, qui est l’une des autorit�
 
 Aujourd’hui, l’ASN est confrontée à des enjeux de sûreté sans précédent :
 
-·  le renforcement de la sûreté du parc nucléaire français à la suite de l’accident de Fukushima ;
+- le renforcement de la sûreté du parc nucléaire français à la suite de l’accident de Fukushima ;
 
-·  le vieillissement des centrales nucléaires et l’instruction des conditions de leur fonctionnement au-delà de leur quatrième réexamen de sûreté ;
+- le vieillissement des centrales nucléaires et l’instruction des conditions de leur fonctionnement au-delà de leur quatrième réexamen de sûreté ;
 
-·  les premiers réexamens de sûreté de plus d’une cinquantaine d’installations déjà anciennes, exploitées par le CEA et ORANO, notamment à l’usine de La Hague ;
+- les premiers réexamens de sûreté de plus d’une cinquantaine d’installations déjà anciennes, exploitées par le CEA et ORANO, notamment à l’usine de La Hague ;
 
-·  la construction d’un réacteur EPR sur le site de Flamanville et l’instruction de sa mise en service ;
+- la construction d’un réacteur EPR sur le site de Flamanville et l’instruction de sa mise en service ;
 
-·  le développement du projet de stockage géologique profond de déchets radioactifs CIGEO ;
+- le développement du projet de stockage géologique profond de déchets radioactifs CIGEO ;
 
-·  la montée en puissance de la problématique du démantèlement ;
+- la montée en puissance de la problématique du démantèlement ;
 
-·  la découverte d’irrégularités.
+- la découverte d’irrégularités.
 
 Les actions engagées en matière de contrôle de la radioprotection, notamment dans le domaine médical, doivent être aussi confortées. Ces enjeux continueront d'être abordés dans un cadre de transparence et de participation du public accrues.
 

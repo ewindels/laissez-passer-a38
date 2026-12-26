@@ -113,7 +113,7 @@ dépenses d’investissement dépenses de fonctionnement dépenses de personnel
 
 ###### Principaux opérateurs :
 
-###### • Agence nationale des titres sécurisés (ANTS) • Conseil national des activités privées de sécurité (CNAPS)
+- Agence nationale des titres sécurisés (ANTS) • Conseil national des activités privées de sécurité (CNAPS)
 
 Plafonds d'emplois et exécution en ETPT pour l’État  et ses opérateurs :
 

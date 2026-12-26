@@ -522,9 +522,7 @@ L’action du programme repose sur quatre axes principaux :
 
 Action n°01 « Développement des infrastructures routières » ; Action n°10 « Infrastructures de transports collectifs et ferroviaires » ; Action n°11 « Infrastructures fluviales, portuaires et aéroportuaires » ; Action n°12 « Entretien et exploitation du réseau routier national » ; Action n°13 « Soutien, régulation, contrôle et sécurité des services de transports terrestres » ; Action n°14 « Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens » ; Action n°15 « Stratégie et soutien », regroupant les dépenses transversales au programme. La mise en œuvre du programme est assurée par les agents du ministère répartis entre :
 
-- l’administration centrale, notamment la Direction générale des infrastructures, des transports et de la mer
-
-(DGITM) ;
+- l’administration centrale, notamment la Direction générale des infrastructures, des transports et de la mer (DGITM) ;
 
 - le réseau scientifique et technique du ministère ;
 
@@ -2012,9 +2010,7 @@ Trois aérodromes sont des régies directes de l’État : ceux de Saint-Pierre-
 
 - du fonctionnement de l’établissement, y compris l’impact de l’évolution de la masse salariale à la suite du transfert à l’établissement, le 1er janvier 2013, des services de navigation de l’État jusqu’alors mis à disposition de VNF ;
 
-- des opérations d’investissement, conformément aux priorités fixées dans le contrat d’objectifs et de performance
-
-(COP) de l’établissement.
+- des opérations d’investissement, conformément aux priorités fixées dans le contrat d’objectifs et de performance (COP) de l’établissement.
 
 L’objectif fixé par le COP est d’améliorer la qualité de service de l’infrastructure, pour augmenter la productivité du transport fluvial et permettre son développement. À cet effet, il prévoit un important programme d’investissement afin, d’une part, d’améliorer la sécurité de l’infrastructure pour les personnels, les usagers et les riverains et, d’autre part, de rendre plus performantes les infrastructures fluviales. A ce titre, la priorité est donnée à la remise à niveau et la modernisation de ces dernières, afin d’optimiser les moyens nécessaires à leur entretien et leur exploitation.
 
@@ -2339,9 +2335,7 @@ Les opérations prévues en 2014 concernent :
 
 - la lutte contre les prises à contresens par le renforcement de la signalisation au niveau des échangeurs et des aires de repos et de service ;
 
-- le traitement des obstacles latéraux notamment sur les RN10 (Charente), A62 (Gironde), RN488 (Loire), RN202
-
-(Alpes de Haute-Provence) et RN102 (Haute-Loire) ;
+- le traitement des obstacles latéraux notamment sur les RN10 (Charente), A62 (Gironde), RN488 (Loire), RN202 (Alpes de Haute-Provence) et RN102 (Haute-Loire) ;
 
 - les aménagements sur routes à fortes pentes notamment sur la RN88 (Lozère) et la RN85 (Isère);
 
@@ -9154,9 +9148,7 @@ Le chiffre d’affaires résultant des ventes de licences du RGE en 2010 avait �
 
 - En continuant à faire évoluer les offres pour qu’elles répondent aux attentes des clients tant sur le plan tarifaire que sur le plan technique. Le réajustement de l’offre tarifaire entrepris à mi 2013 doit participer à une relance sensible des ventes auprès des grands comptes du marché français (licences standard en vente directe et indirecte). L’offre doit progressivement s’enrichir des apports de compléments au RGE et données dérivées nouvelles (liens Bati-Adresse etc.). La rapidité de la disponibilité de la nouvelle altimétrie de haute précision (RGE Alti), la convergence entre le PCI et la BD Parcellaire, la montée en charge de la constitution de la Base nationale Adresse en partenariat avec La Poste et les Collectivités locales constitueront des étapes critiques.
 
-- En maintenant dans le même temps une présence active auprès des différents acteurs : éditeurs de globes virtuels
-
-(Google, Bing…), et opérateurs de réseaux (télécoms, eau, électricité, réseau ferré, autoroutes…). L’équipe commerciale dédiée à ces marchés est en cours de renforcement par redéploiement, et la diffusion par les tiers en cours d’amplification. Les leviers d’action sont clairement liés à la capacité de l’IGN de proposer dans le cadre du prochain contrat d’objectifs et de performance une offre distincte, ceci étant corrélé à l’évolution du RGE vers la haute définition sémantique ou géométrique à commencer par l’orthophotographie. Hors ces grands contrats, l’accent est mis sur l’élargissement de la couverture des clients privés professionnels en s’appuyant sur le réseau des diffuseurs de SIG (flux, BD Adresse). La cible du nombre de licences diffusées dans la sphère publique est revue à la hausse compte tenu de la croissance observée sur les licences enseignement.
+- En maintenant dans le même temps une présence active auprès des différents acteurs : éditeurs de globes virtuels (Google, Bing…), et opérateurs de réseaux (télécoms, eau, électricité, réseau ferré, autoroutes…). L’équipe commerciale dédiée à ces marchés est en cours de renforcement par redéploiement, et la diffusion par les tiers en cours d’amplification. Les leviers d’action sont clairement liés à la capacité de l’IGN de proposer dans le cadre du prochain contrat d’objectifs et de performance une offre distincte, ceci étant corrélé à l’évolution du RGE vers la haute définition sémantique ou géométrique à commencer par l’orthophotographie. Hors ces grands contrats, l’accent est mis sur l’élargissement de la couverture des clients privés professionnels en s’appuyant sur le réseau des diffuseurs de SIG (flux, BD Adresse). La cible du nombre de licences diffusées dans la sphère publique est revue à la hausse compte tenu de la croissance observée sur les licences enseignement.
 
 ### INDICATEUR 2.2 : Nombre de visites journalières sur le Géoportail
 
@@ -9553,9 +9545,7 @@ Dépenses de fonctionnement : Ces crédits sont consacrés au développement des
 
 - la mise en œuvre des dispositions de la directive européenne Inspire : il s’agit d’études et de développements visant la mise en conformité aux prescriptions de cette directive des données géographiques françaises et des outils permettant de les créer, les transformer, les diffuser et les utiliser. Ces opérations correspondent à un besoin de 26 000 € en AE = CP en 2014 ;
 
-- le financement du fonctionnement du secrétariat permanent du Conseil national de l’information géographique
-
-(CNIG), pour un montant de 4 000 € en AE = CP en 2014. Il est chargé d'éclairer le Gouvernement dans le domaine de l'information géographique, notamment pour ce qui concerne la coordination des contributions de tous les acteurs concernés et l’amélioration des interfaces entre eux, en tenant compte des besoins qu’ils expriment et en particulier des besoins des utilisateurs de l'information géographique ;
+- le financement du fonctionnement du secrétariat permanent du Conseil national de l’information géographique (CNIG), pour un montant de 4 000 € en AE = CP en 2014. Il est chargé d'éclairer le Gouvernement dans le domaine de l'information géographique, notamment pour ce qui concerne la coordination des contributions de tous les acteurs concernés et l’amélioration des interfaces entre eux, en tenant compte des besoins qu’ils expriment et en particulier des besoins des utilisateurs de l'information géographique ;
 
 - le pilotage du Géocatalogue, partie du Géoportail national mise en œuvre par le Bureau de recherches géologiques et minières (BRGM), permettant de cataloguer les métadonnées et donc de rechercher les informations géographiques sur Internet grâce à un moteur de recherche, conformément aux obligations de la directive européenne Inspire. Cette action concerne notamment la maintenance corrective et évolutive du Géocatalogue et de l’outil Géosource (logiciel de catalogage, version française du produit libre international Geonetwork). Elle fait l’objet d’une convention pluriannuelle entre le ministère et le BRGM, par laquelle le ministère s’engage à financer la prestation réalisée par le BRGM à hauteur de 430 000 € en AE = CP chaque année.
 
@@ -10239,9 +10229,7 @@ Mode de calcul de l’indice de succès critique de la vigilance « crues »
 
 - numérateur = nombre de tronçons publiés avec une couleur orange ou rouge pertinente (N1) ;
 
-- dénominateur = nombre total de tronçons publiés avec une couleur orange ou rouge, ou qui auraient dû être publiés avec de telles couleurs
-
-(N2 = N1+ N3 + N4, où N3 est le nombre de tronçons publiés avec une couleur orange ou rouge non pertinentes, c’est-à-dire les fausses alertes et N4 le nombre de tronçons qui auraient dû être publiés en orange ou en rouge, c’est-à-dire les non détections).
+- dénominateur = nombre total de tronçons publiés avec une couleur orange ou rouge, ou qui auraient dû être publiés avec de telles couleurs (N2 = N1+ N3 + N4, où N3 est le nombre de tronçons publiés avec une couleur orange ou rouge non pertinentes, c’est-à-dire les fausses alertes et N4 le nombre de tronçons qui auraient dû être publiés en orange ou en rouge, c’est-à-dire les non détections).
 
 Source des données : Données publiées par les 22 services de prévision des crues et le SCHAPI.
 

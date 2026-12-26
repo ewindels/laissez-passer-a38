@@ -3283,13 +3283,9 @@ Pour 2011, la concertation conduite par le ministère avec la conférence des pr
 
 - actualisation du nombre de produisants : avec révision des effectifs chaque année pour l’ensemble des établissements, sur la base de l’évaluation de l’AERES pour les établissements en vague de contractualisation et sur la base d’un recensement déclaratif pour les établissements relevant des autres vagues.
 
-##### – prise en compte des charges de formation continue des enseignants du scolaire : les universités
+- prise en compte des charges de formation continue des enseignants du scolaire : les universités intégratrices d’IUFM disposent historiquement dans leurs emplois de personnels assumant des activités de formation continue des enseignants du scolaire. Or cette activité n’est pas prise en compte dans les critères du modèle. Pour améliorer l’équité de la répartition effectuée par celui-ci, les personnels assumant la formation continue des enseignants sont exclus des emplois répartis par le modèle.
 
-intégratrices d’IUFM disposent historiquement dans leurs emplois de personnels assumant des activités de formation continue des enseignants du scolaire. Or cette activité n’est pas prise en compte dans les critères du modèle. Pour améliorer l’équité de la répartition effectuée par celui-ci, les personnels assumant la formation continue des enseignants sont exclus des emplois répartis par le modèle.
-
-##### – prise en compte de l’ensemble des services interuniversitaires comptant plus de dix emplois : la charge
-
-que représentent ces services mutualisés est prise en compte par le système de répartition dès lors qu’ils concernent plus de dix emplois- lorsque cette charge est assumée par un seul établissement pour un ensemble de bénéficiaires.
+- prise en compte de l’ensemble des services interuniversitaires comptant plus de dix emplois : la charge que représentent ces services mutualisés est prise en compte par le système de répartition dès lors qu’ils concernent plus de dix emplois- lorsque cette charge est assumée par un seul établissement pour un ensemble de bénéficiaires.
 
 Comme en 2010, les données destinées à alimenter le système de répartition ont été actualisées et surtout fiabilisées par des échanges avec les établissements qui ont permis de s’assurer de leur pertinence avant le calcul des dotations 2011.
 
@@ -3809,9 +3805,7 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 Le solde des engagements ouverts non couverts par des paiements au 31 décembre 2011, qui correspond essentiellement à des dépenses relevant de l’action « immobilier », se décompose de la façon suivante :
 
-- 431,39 M€ pour les opérations de construction et/ou restructuration inscrites dans les contrats État-régions
-
-(CPER) dont 58,88 M€ pour celles relevant des contrats de plan 2000-2006 et le solde pour celles des contrats de projets 2007-2013 ;
+- 431,39 M€ pour les opérations de construction et/ou restructuration inscrites dans les contrats État-régions (CPER) dont 58,88 M€ pour celles relevant des contrats de plan 2000-2006 et le solde pour celles des contrats de projets 2007-2013 ;
 
 - 266,40 M€ au titre des contrats de partenariat public-privé (286,46 M€ d’AE engagées pour une couverture en CP de 20,06 M€ au 31/12/2011) ;
 
@@ -4114,9 +4108,7 @@ Les crédits de masse salariale liés à l’accession des établissements aux R
 
 Une dotation de 6,1 M€ en AE et CP a été consacrée au fonctionnement des grands établissements ou autres établissements non couverts par le modèle d'allocation des moyens :
 
-- 32 %, soit 2,0 M€, financent le fonctionnement des écoles normales supérieures, – 23 %, soit 1,4 M€, assurent le fonctionnement des établissements à vocation d’enseignement supérieur et de recherche dont 0,5 M€ pour l’UT Paris-Dauphine, 0,4 M€ pour l’École des hautes études en sciences sociales (EHESS), 0,2 M€ pour le Conservatoire national des arts et métiers (CNAM), 0,15 M€ pour l’Institut national des langues et civilisations orientales (INALCO) et pour l’EPHE, – 19 %, soit 1,1 M€, participent au fonctionnement d’établissements à vocation principale de recherche dont 0,5 M€ pour l’institut National d’Histoire de l’art, 0,3 M€ pour l’Observatoire de Paris et pour le Muséum national d’histoire naturelle (MNHN), – 8 %, soit 0,5 M€, financent le fonctionnement des écoles françaises à l’étranger (EFE), – 7 % soit 0,45 M€ sont versés au titre du fonctionnement d’autres opérateurs comme l’École Polytechnique
-
-(0,25 M€), l’École des hautes études en santé publique (0,15 M€), ou le Collège de France (0,05 M€), – 6 %, soit 0,4 M€, participent au fonctionnement des instituts d’études politiques (IEP).
+- 32 %, soit 2,0 M€, financent le fonctionnement des écoles normales supérieures, – 23 %, soit 1,4 M€, assurent le fonctionnement des établissements à vocation d’enseignement supérieur et de recherche dont 0,5 M€ pour l’UT Paris-Dauphine, 0,4 M€ pour l’École des hautes études en sciences sociales (EHESS), 0,2 M€ pour le Conservatoire national des arts et métiers (CNAM), 0,15 M€ pour l’Institut national des langues et civilisations orientales (INALCO) et pour l’EPHE, – 19 %, soit 1,1 M€, participent au fonctionnement d’établissements à vocation principale de recherche dont 0,5 M€ pour l’institut National d’Histoire de l’art, 0,3 M€ pour l’Observatoire de Paris et pour le Muséum national d’histoire naturelle (MNHN), – 8 %, soit 0,5 M€, financent le fonctionnement des écoles françaises à l’étranger (EFE), – 7 % soit 0,45 M€ sont versés au titre du fonctionnement d’autres opérateurs comme l’École Polytechnique (0,25 M€), l’École des hautes études en santé publique (0,15 M€), ou le Collège de France (0,05 M€), – 6 %, soit 0,4 M€, participent au fonctionnement des instituts d’études politiques (IEP).
 
 Le reste, soit 0,2 M€, financent le fonctionnement des écoles d’ingénieurs hors modèle notamment l’école supérieure d’électricité (SUPELEC) et IOTA ainsi que l’université de Corte. Actions spécifiques
 
@@ -4268,9 +4260,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 - 1,1 M€ en AE et CP pour le financement du droit de prêt, instauré par la loi du 18 juin 2003, et auquel les bibliothèques de l’enseignement supérieur sont soumises ;
 
-- 0,1 M€ en AE et CP de crédits de fonctionnement courant au titre de l’Agence française de normalisation
-
-(AFNOR).
+- 0,1 M€ en AE et CP de crédits de fonctionnement courant au titre de l’Agence française de normalisation (AFNOR).
 
 ##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -4289,9 +4279,7 @@ Le total des dépenses de SCSP s’élève à 365,8 M€ en AE et en CP. Les cr�
 
 Une dotation de 11,4 M€ en AE et CP a été consommée à ce titre, hors modèle d’allocation des moyens. Elle se répartit de la manière suivante :
 
-- 31 %, soit 3,6 M€, financent le fonctionnement d’établissements à vocation principale de recherche : l’INHA
-
-(2,8 M€), le MNHN (0,7 M€), la MSH (0,04 M€) et l’Institut de Physique du Globe de Paris (0,02 M€).
+- 31 %, soit 3,6 M€, financent le fonctionnement d’établissements à vocation principale de recherche : l’INHA (2,8 M€), le MNHN (0,7 M€), la MSH (0,04 M€) et l’Institut de Physique du Globe de Paris (0,02 M€).
 
 - 27 % soit 3 M€ permettent le fonctionnement d’autres opérateurs comme le GIP BULAC (2,9 M€), le Collège de
 
@@ -4886,9 +4874,7 @@ Une dotation de 6,1 M€ en AE et CP a été consacrée au fonctionnement des gr
 <!-- p. 115 -->
 <!-- entete-page: PLR 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 115 -->
 
-- 12 %, soit 0,7 M€, financent le fonctionnement d’établissements à vocation principale de recherche : le MNHN
-
-(0,4 M€) et l’Institut de Physique du Globe de Paris (0,3 M€). Le solde, soit 0,3 M€, permet de financer le fonctionnement de l’université de Corte ainsi que de SUPELEC et IOTA.
+- 12 %, soit 0,7 M€, financent le fonctionnement d’établissements à vocation principale de recherche : le MNHN (0,4 M€) et l’Institut de Physique du Globe de Paris (0,3 M€). Le solde, soit 0,3 M€, permet de financer le fonctionnement de l’université de Corte ainsi que de SUPELEC et IOTA.
 
 ###### Actions spécifiques : 6,7 M€ en AE et CP
 
@@ -4918,9 +4904,7 @@ DÉPENSES D’INTERVENTION
 
 - 1 M€ au titre du fonds d’amorçage du PRES Paris science lettres quartier latin (PSQL) ;
 
-- 0,6 M€ à destination de la fondation ENS au titre des crédits scientifiques des contrats de projets État Région
-
-(CPER) - 2007-2013 ;
+- 0,6 M€ à destination de la fondation ENS au titre des crédits scientifiques des contrats de projets État Région (CPER) - 2007-2013 ;
 
 - 0,2 M€ pour des actions menées par des PRES (0,1M€) ou par d’autres associations (École supérieure de physique chimie de Paris, Conseil national handicap, Groupe ESA, École de management de Normandie…). ACTION n° 13 : Diffusion des savoirs et musées
 
@@ -5150,9 +5134,7 @@ Les 414,76 M€ versés en subventions pour charges de service public se décomp
 
 - 8,26 M€ pour les écoles normales supérieures ;
 
-- 6,84 M€, au titre des établissements à vocation d’enseignement supérieur et de recherche dont CNAM
-
-(3,66 M€), UT Paris-Dauphine (1,37 M€), EHESS (1,09 M€), INALCO (0,24 M€), EPHE (0,19 M€) et autres établissements (0,29 M€) ;
+- 6,84 M€, au titre des établissements à vocation d’enseignement supérieur et de recherche dont CNAM (3,66 M€), UT Paris-Dauphine (1,37 M€), EHESS (1,09 M€), INALCO (0,24 M€), EPHE (0,19 M€) et autres établissements (0,29 M€) ;
 
 - 8,06 M€ pour les établissements à vocation principale de recherche comme le Muséum nationale d’histoire naturelle (4,28 M€), la MSH (0,67 M€), l’Institut de physique du globe de Paris (0,4 M€) et les observatoires (2,71 M€) ;
 
@@ -5427,9 +5409,7 @@ L’appui au pilotage opérationnel des établissements d’enseignement supéri
 
 - 0,9 M€ pour le développement des technologies informatiques liées à la recherche pour les centres de Rennes 1 et de Lille 1.
 
-- 0,6 M€ pour le financement des contrats d’interface de l’Institut national de la santé et de la recherche médicale
-
-(INSERM).
+- 0,6 M€ pour le financement des contrats d’interface de l’Institut national de la santé et de la recherche médicale (INSERM).
 
 ##### L’accroissement de la dimension internationale de l’enseignement supérieur 1,6 M€
 
@@ -11916,9 +11896,7 @@ Ces boursiers sont répartis entre les différents échelons comme suit :
 
 Pour ce quadrimestre, les taux annuels des différentes bourses et aides sont les suivants :
 
-- échelon 0 (*) …………………………… 0 € - échelon 1 ………………………………. 1 606 € - échelon 2……………………………….. 2 419 € - échelon 3……………………………….. 3 100 € - échelon 4……………………………….. 3 779 € - échelon 5……………………………….. 4 339 € - échelon 6……………………………….. 4 600 €
-
-(*) Exonération des droits d’inscription et de sécurité sociale
+- échelon 0 (*) …………………………… 0 € - échelon 1 ………………………………. 1 606 € - échelon 2……………………………….. 2 419 € - échelon 3……………………………….. 3 100 € - échelon 4……………………………….. 3 779 € - échelon 5……………………………….. 4 339 € - échelon 6……………………………….. 4 600 € (*) Exonération des droits d’inscription et de sécurité sociale
 
 Ces taux annuels intègrent le 10e mois de bourses payé en intégralité sur le dernier tiers de l’année 2011. 95,3 % des dossiers validés au 31 décembre ont donné lieu à au moins un premier versement. Les aides au mérite : 40,74 M€
 
@@ -12377,17 +12355,13 @@ Source : CNOUS, rapport de présentation du BP 2012.
 
 Le montant total des recettes budgétaires 2011 du réseau des œuvres universitaires et scolaires s’établit à 1 328 M€ en ressources, il est inférieur de 5 M€ à la prévision initiale du PAP 2011. Les « subventions de l’État » avec un montant de 542,2 M€ sont inférieures de 3,6 M€ à la prévision. Cet écart s’explique principalement par une baisse des subventions de fonctionnement par rapport aux prévisions (-11,95 M€) compensée par une augmentation des subventions d’investissement (+8,4 M€). * En fonctionnement, l’écart est de -11,95 M€. Il résulte notamment des principaux écarts suivants :
 
-##### – Les aides Concours Enseignant (ACE) du ministère de l’éducation nationale : -8,51 M€ : Le nombre de
-
-bénéficiaires étant passé de 13 890 étudiants en 2009/2010 à 8 828 étudiants en 2010/2011 explique le non-versement par le Ministère de 8,82 M€ de crédits ouverts au BP 2011.
+- Les aides Concours Enseignant (ACE) du ministère de l’éducation nationale : -8,51 M€ : Le nombre de bénéficiaires étant passé de 13 890 étudiants en 2009/2010 à 8 828 étudiants en 2010/2011 explique le non-versement par le Ministère de 8,82 M€ de crédits ouverts au BP 2011.
 
 - Le Passeport mobilité : +3,4 M€ : En 2011, la gestion du passeport mobilité ne relève plus des CROUS mais de
 
 LADOM (L’agence de l’outre-mer pour la mobilité). Les opérations relatives à ce dispositif ont été complètement soldées sur cet exercice par le ministère en charge de l’outre-mer.
 
-##### – Les subventions complémentaires au titre du fonctionnement : +2,9 M€ : Ces crédits, destinés à la
-
-restauration universitaire pour 2,5 M€ et aux mesures catégorielles du « chantier carrières » dans l’enseignement supérieur à hauteur de 0,4 M€, ont été perçus par le CNOUS et répartis aux CROUS au titre de 2010.
+- Les subventions complémentaires au titre du fonctionnement : +2,9 M€ : Ces crédits, destinés à la restauration universitaire pour 2,5 M€ et aux mesures catégorielles du « chantier carrières » dans l’enseignement supérieur à hauteur de 0,4 M€, ont été perçus par le CNOUS et répartis aux CROUS au titre de 2010.
 
 - Une annulation de crédits d’un montant de -8,7 M€ a été appliquée sur la subvention pour charges de service public versée par le ministère de l’enseignement supérieur et de la recherche.
 
@@ -15154,9 +15128,7 @@ Sur le programme 190 :
 
 - la subvention civile a été adoptée en retrait (-2 M€) en LFI par rapport au montant du PLF ;
 
-- les annulations de la LFR du 29 juillet 2011 (-4,2 M€) ont été décidées à la fois dans la réserve de précaution
-
-(-0,9 M€) et sur les crédits disponibles (-3,3 M€) ;
+- les annulations de la LFR du 29 juillet 2011 (-4,2 M€) ont été décidées à la fois dans la réserve de précaution (-0,9 M€) et sur les crédits disponibles (-3,3 M€) ;
 
 - 2,1 M€ ont été annulés en LFR du 19 septembre 2011sur la réserve de précaution ;
 
@@ -16917,9 +16889,7 @@ Le programme bénéficie de fonctions de soutien rattachées à d’autres progr
 
 - moyens en personnel, inscrits au programme « Formations supérieures et recherche universitaire », des structures de l’administration centrale dédiées à la recherche qui sont placées sous l’autorité de la ministre de l'enseignement supérieur et de la recherche (décret d'attributions du 31 mai 2007) : direction générale de la recherche et de l’innovation, délégation aux usages de l’internet, bureau du cabinet ;
 
-- moyens en personnel et de fonctionnement, inscrits au même programme, de l'Agence d'évaluation de la recherche et de l'enseignement supérieur
-
-(AERES), autorité administrative indépendante chargée d'évaluer les activités de recherche et d'enseignement des organismes de recherche et des établissements d'enseignement supérieur ;
+- moyens en personnel et de fonctionnement, inscrits au même programme, de l'Agence d'évaluation de la recherche et de l'enseignement supérieur (AERES), autorité administrative indépendante chargée d'évaluer les activités de recherche et d'enseignement des organismes de recherche et des établissements d'enseignement supérieur ;
 
 - moyens en personnel, inscrits au programme « Soutien de la politique de l’éducation nationale » (mission « Enseignement scolaire »), des structures de l'administration centrale exerçant des fonctions transversales qui sont placées sous l'autorité conjointe des ministres de l'éducation nationale (décret d'attributions du 25 mai 2007) et de la ministre de l'enseignement supérieur et de la recherche (décret d'attributions du 31 mai 2007) : directions d’appui regroupées au sein du secrétariat général, inspection générale de l'administration de l'éducation nationale et de la recherche, médiateur de l’éducation nationale, haut fonctionnaire de défense et de sécurité.
 
@@ -18211,9 +18181,7 @@ Le compte de résultat exécuté (qui conserve à ce stade un caractère proviso
 
 Les produits comptabilisés recouvrent dans le compte de résultat d'exploitation, hors produits financiers et exceptionnels :
 
-- 80,044 M€ de financements de l’État par des SCSP et autres financements (titres 5, 6 et 7), – 9,128 M€ de subventions issues de l’ANR (pour 4,702 M€) et de l’Union européenne (pour 4,426 M€), – 45,533 M€ de ressources propres,
-
-soit un total de 134,704 M€ de produits d’exploitation. Les SCSP et autres financements de l'État sont issus :
+- 80,044 M€ de financements de l’État par des SCSP et autres financements (titres 5, 6 et 7), – 9,128 M€ de subventions issues de l’ANR (pour 4,702 M€) et de l’Union européenne (pour 4,426 M€), – 45,533 M€ de ressources propres, soit un total de 134,704 M€ de produits d’exploitation. Les SCSP et autres financements de l'État sont issus :
 
 - des programmes 172 (pour 0,034 M€ HT, soit 0,042 M€ TTC : attribution de contrats post-doctoraux) et 187 (pour
 
@@ -19388,9 +19356,7 @@ Le programme bénéficie de fonctions de soutien rattachées à d’autres progr
 <!-- p. 427 -->
 <!-- entete-page: PLR 2011 Recherche dans le domaine de la gestion des milieux et des ressources ANALYSE DES COÛTS Programme n° 187 427 -->
 
-- moyens en personnel et de fonctionnement, inscrits au même programme, de l'Agence d'évaluation de la recherche et de l'enseignement supérieur
-
-(AERES), autorité administrative indépendante chargée d'évaluer les activités de recherche et d'enseignement des organismes de recherche et des établissements d'enseignement supérieur ;
+- moyens en personnel et de fonctionnement, inscrits au même programme, de l'Agence d'évaluation de la recherche et de l'enseignement supérieur (AERES), autorité administrative indépendante chargée d'évaluer les activités de recherche et d'enseignement des organismes de recherche et des établissements d'enseignement supérieur ;
 
 - moyens en personnel, inscrits au programme « Soutien de la politique de l’éducation nationale » (mission « Enseignement scolaire »), des structures de l'administration centrale exerçant des fonctions transversales qui sont placées sous l'autorité conjointe des ministres de l'éducation nationale (décret d'attributions du 25 mai 2007) et de la ministre de l'enseignement supérieur et de la recherche (décret d'attributions du 31 mai 2007) : directions d’appui regroupées au sein du secrétariat général, inspection générale de l'administration de l'éducation nationale et de la recherche, médiateur de l’éducation nationale, haut fonctionnaire de défense et de sécurité. De manière à construire la dépense complète prévisible du programme « Recherche dans le domaine de la gestion des milieux et des ressources», les crédits de ces fonctions de soutien font l’objet de déversements vers les actions de politique publique du programme (actions 01 à 06) selon des modalités qui sont détaillées dans la présentation de l’analyse des coûts des programmes d’origine.
 
@@ -20575,9 +20541,7 @@ Au compte de résultat, le total des produits 1 407,725 M€ soit -83,686 M€ (
 
 S’agissant des produits, réalisés à hauteur de 95,4 %, l’écart s’explique principalement par :
 
-- une répartition de la SCSP globale corrigée (+22,314 M€), suite à la baisse de la production immobilisée
-
-(-33,765 M€) prise en compte lors de la dernière révision budgétaire ;
+- une répartition de la SCSP globale corrigée (+22,314 M€), suite à la baisse de la production immobilisée (-33,765 M€) prise en compte lors de la dernière révision budgétaire ;
 
 - une baisse nette par rapport aux prévisions des produits liés à l’exécution de la mission du CNES (497,341 M€ sur les comptes 70, 748 et 75, soit -50,535 M€), du fait de glissements affectant les projets notamment (« Jason 3 » -7,949 M€, « CSO » -35,935 M€) mais aussi des accélérations pour certains projets (« Athéna » +6,469 M€) ;
 
@@ -20585,9 +20549,7 @@ S’agissant des produits, réalisés à hauteur de 95,4 %, l’écart s’expli
 
 Le total des charges (1 406,478 M€ soit -84,513 M€ (-5,7 %) se répartit entre :
 
-- les charges d’exploitation (1 392,158 M€, soit -88,892 M€) dont 226,105 M€ au titre des dépenses de personnels
-
-(+6,626 M€ soit +3,0 % par rapport à l’exercice précédent) ;
+- les charges d’exploitation (1 392,158 M€, soit -88,892 M€) dont 226,105 M€ au titre des dépenses de personnels (+6,626 M€ soit +3,0 % par rapport à l’exercice précédent) ;
 
 - les charges financières (0,046 M€, soit -0,054 M€) ;
 
@@ -20899,9 +20861,7 @@ Le programme bénéficie de fonctions de soutien rattachées à d’autres progr
 
 - moyens en personnel, inscrits au programme « Formations supérieures et recherche universitaire », des structures de l’administration centrale dédiées à la recherche qui sont placées sous l’autorité du ministre de l'enseignement supérieur et de la recherche (décret d'attributions du 31 mai 2007) : direction générale de la recherche et de l’innovation, délégation aux usages de l’internet, bureau du cabinet ;
 
-- moyens en personnel et de fonctionnement, inscrits au même programme, de l'Agence d'évaluation de la recherche et de l'enseignement supérieur
-
-(AERES), autorité administrative indépendante chargée d'évaluer les activités de recherche et d'enseignement des organismes de recherche et des établissements d'enseignement supérieur ;
+- moyens en personnel et de fonctionnement, inscrits au même programme, de l'Agence d'évaluation de la recherche et de l'enseignement supérieur (AERES), autorité administrative indépendante chargée d'évaluer les activités de recherche et d'enseignement des organismes de recherche et des établissements d'enseignement supérieur ;
 
 - moyens en personnel, inscrits au programme « Soutien de la politique de l’éducation nationale » (mission « Enseignement scolaire »), des structures de l'administration centrale exerçant des fonctions transversales qui sont placées sous l'autorité conjointe des ministres de l'éducation nationale (décret d'attributions du 25 mai 2007) et du ministre de l'enseignement supérieur et de la recherche (décret d'attributions du 31 mai 2007) : directions d’appui regroupées au sein du secrétariat général, inspection générale de l'administration de l'éducation nationale et de la recherche, médiateur de l’éducation nationale, haut fonctionnaire de défense et de sécurité. De manière à construire la dépense complète prévisible du programme « Recherche spatiale», les crédits de ces fonctions de soutien font l’objet de déversements vers les actions de politique publique du programme (actions 01 à 05) selon des modalités qui sont détaillées dans la présentation de l’analyse des coûts des programmes d’origine. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
@@ -22101,13 +22061,11 @@ Reports de crédits : le programme a bénéficié de 7,7 M€ en AE et 0,6 M€ 
 
 - report de 0,04 M€ en AE et CP de fonds de concours non consommés en 2010. Trois annulations ont impacté le programme en gestion 2011, pour un montant de 24,2 M€ en AE et 27,5 M€ en CP, soit environ 2% des crédits ouverts en LFI :
 
-##### – Loi n° 2011-900 du 29 juillet 2011 de finances rectificative pour 2011 : 9,7 M€ AE=CP ont été annulés sur le
-
-programme au titre des redéploiements de crédits effectués en faveur des mesures de soutien à l’emploi et à la formation par l’alternance. L’annulation a été répartie entre les actions/sous-actions du programme, à l’exception de l’action 15 exonérée. Elle a porté à la fois sur les crédits mis en réserve (2,2 M€) et sur les crédits ouverts hors réserve (7,5 M€).
+- Loi n° 2011-900 du 29 juillet 2011 de finances rectificative pour 2011 : 9,7 M€ AE=CP ont été annulés sur le programme au titre des redéploiements de crédits effectués en faveur des mesures de soutien à l’emploi et à la formation par l’alternance. L’annulation a été répartie entre les actions/sous-actions du programme, à l’exception de l’action 15 exonérée. Elle a porté à la fois sur les crédits mis en réserve (2,2 M€) et sur les crédits ouverts hors réserve (7,5 M€).
 
 - Loi n° 2011-1117 du 19 septembre 2011 de finances rectificative pour 2011 : 4,9 M€ AE=CP ont été annulés sur la réserve de précaution du programme, au titre de la seconde LFR visant à étendre la garantie de l’État aux nouvelles modalités d’intervention du Fonds européen de stabilité financière.
 
-##### – Décret n° 2011-1695 du 30 novembre 2011 portant ouverture et annulation de crédits à titre d'avance : 9,6
+- Décret n° 2011-1695 du 30 novembre 2011 portant ouverture et annulation de crédits à titre d'avance : 9,6
 
 M€ en AE et 12,9 M€ en CP ont été annulés sur la réserve de précaution du programme.
 
@@ -22586,9 +22544,7 @@ AE=CP) pour les crédits incitatifs de recherche ;
 
 - l’annulation d’une partie de crédits de l’action en lois de finances rectificatives des 29 juillet et 19 septembre 2011 et décret d’avance du 30 novembre 2011 (-2,7 M€ en AE et -3 M€ en CP) ;
 
-- le redéploiement d’une partie des crédits de l’action 14 vers l’action 13 au profit des crédits incitatifs de recherche
-
-(1,5 M€ de CP) ;
+- le redéploiement d’une partie des crédits de l’action 14 vers l’action 13 au profit des crédits incitatifs de recherche (1,5 M€ de CP) ;
 
 - le retrait d’engagement antérieur à 2006 de l’ADEME, pour un montant de -4,2 M€ ayant généré une consommation négative des AE dans Chorus.
 
@@ -26452,9 +26408,7 @@ En 2011, il s’agissait entre autres des satellites PLEIADES et ELISA dont les 
 
 Les études relatives à deux nouveaux démonstrateurs technologiques ont d’autre part commencé en 2011, ils sont actuellement en phase d’avant projet et devraient entrer en phase de définition préliminaire en 2012 :
 
-- CXCI est un démonstrateur de technologies innovantes dans le domaine du Renseignement d'Origine Image
-
-(ROIM) ;
+- CXCI est un démonstrateur de technologies innovantes dans le domaine du Renseignement d'Origine Image (ROIM) ;
 
 - GRANDIR est un démonstrateur de détecteur infrarouge améliorant les performances (nombre de pixels par détecteur) et le rendement de la production afin de baisser les coûts unitaires.
 
@@ -29140,9 +29094,7 @@ Afin de renforcer le développement d’innovations, en application de la loi d�
 
 - le financement des différents dispositifs en lien avec la qualification des structures du développement (unités mixtes technologiques, UMT et réseaux mixtes technologiques, RMT) pour 3,16 M€ en AE = CP ;
 
-- la qualification des Instituts agro-industriels pour 1,58 M€ en AE=CP. Le rôle des structures "têtes de réseau"
-
-(ACTA et ACTIA) pour le soutien des filières agricole et agroalimentaire est ainsi confirmé par le transfert mentionné plus haut dans la partie fonctionnement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du rapport annuel de performance de ce programme.
+- la qualification des Instituts agro-industriels pour 1,58 M€ en AE=CP. Le rôle des structures "têtes de réseau" (ACTA et ACTIA) pour le soutien des filières agricole et agroalimentaire est ainsi confirmé par le transfert mentionné plus haut dans la partie fonctionnement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du rapport annuel de performance de ce programme.
 
 - le financement du groupe consultatif pour la recherche agricole internationale (GCRAI) à hauteur de 0,2 M€ en
 

@@ -651,7 +651,10 @@ L’action « attractivité économique et compétitivité des territoires » re
 <!-- p. 30 -->
 <!-- entete-page: 30 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
-● Un plan d’accompagnement des territoires confrontés à la fermeture d’installations militaires sera mis en œuvre dans le cadre du redéploiement des armées. Il s’agit de favoriser l’émergence de nouvelles stratégies de développement économique par l’adoption de contrat de redynamisation pour les sites les plus particulièrement touchés ou par des plans locaux de redynamisation visant à créer un volume d’emplois et d’activités économiques comparable à celui supprimé par la restructuration. Ces mesures de redynamisation territoriale sont complétées par un programme de délocalisation de services d’administration centrale vers les agglomérations concernées et par des mesures d’exonération fiscales. ● La prime d’aménagement du territoire constitue le principal outil d’intervention de la DIACT en faveur de la création de richesses et d’emplois dans les territoires. Centrée sur les pôles de compétitivité et en appui des territoires confrontés à des mutations économiques, la PAT constitue le levier d’action des pouvoirs publics au bénéfice des projets porteurs d’emplois dans les territoires. Elle contribue également à l’accueil en France des projets internationalement mobiles dont l’intérêt dépasse la seule dimension locale. Depuis 1999, plus de 924,8 M€ ont été attribués, permettant d’accompagner 1.883 projets représentant près de 174 389 créations d’emplois prévisionnelles en plus du maintien de 91 063 emplois et plus de 27 milliards d’euros d’investissement. ● Dans le cadre d’une convention d’objectifs passée avec son opérateur, l’Agence Française pour les Investissements Internationaux, la DIACT contribue à la définition et à la mise en œuvre de la politique d’attractivité de la France et de ses territoires. L’AFII, à travers ses missions de prospection et d’animation, recherche à l’étranger des projets d’investissement  et suit, en lien avec la DIACT et les partenaires territoriaux que constituent les agences régionales de développement, les modalités de leur implantation sur le territoire national, au regard, en particulier, des grandes politiques d’aménagement du territoire. ● Enfin, la DIACT soutient, en lien avec d’autres ministères, des grandes opérations d’aménagement et d’urbanisme dont l’objet est de contribuer à l’attractivité et à la compétitivité des territoires concernés : à l’échelle d’une métropole comme Marseille pour le projet EUROMED qui contribue à redynamiser, sur les plans urbanistique, économique et social, son espace urbain central ou à celle d’une région comme le Languedoc-Roussillon pour laquelle la rénovation urbanistique de son littoral et la lutte contre les phénomènes naturels d’érosion contribuent à pérenniser son économie touristique. ACTION n° 02 Développement solidaire et équilibré des territoires
+- Un plan d’accompagnement des territoires confrontés à la fermeture d’installations militaires sera mis en œuvre dans le cadre du redéploiement des armées. Il s’agit de favoriser l’émergence de nouvelles stratégies de développement économique par l’adoption de contrat de redynamisation pour les sites les plus particulièrement touchés ou par des plans locaux de redynamisation visant à créer un volume d’emplois et d’activités économiques comparable à celui supprimé par la restructuration. Ces mesures de redynamisation territoriale sont complétées par un programme de délocalisation de services d’administration centrale vers les agglomérations concernées et par des mesures d’exonération fiscales.
+- La prime d’aménagement du territoire constitue le principal outil d’intervention de la DIACT en faveur de la création de richesses et d’emplois dans les territoires. Centrée sur les pôles de compétitivité et en appui des territoires confrontés à des mutations économiques, la PAT constitue le levier d’action des pouvoirs publics au bénéfice des projets porteurs d’emplois dans les territoires. Elle contribue également à l’accueil en France des projets internationalement mobiles dont l’intérêt dépasse la seule dimension locale. Depuis 1999, plus de 924,8 M€ ont été attribués, permettant d’accompagner 1.883 projets représentant près de 174 389 créations d’emplois prévisionnelles en plus du maintien de 91 063 emplois et plus de 27 milliards d’euros d’investissement.
+- Dans le cadre d’une convention d’objectifs passée avec son opérateur, l’Agence Française pour les Investissements Internationaux, la DIACT contribue à la définition et à la mise en œuvre de la politique d’attractivité de la France et de ses territoires. L’AFII, à travers ses missions de prospection et d’animation, recherche à l’étranger des projets d’investissement et suit, en lien avec la DIACT et les partenaires territoriaux que constituent les agences régionales de développement, les modalités de leur implantation sur le territoire national, au regard, en particulier, des grandes politiques d’aménagement du territoire.
+- Enfin, la DIACT soutient, en lien avec d’autres ministères, des grandes opérations d’aménagement et d’urbanisme dont l’objet est de contribuer à l’attractivité et à la compétitivité des territoires concernés : à l’échelle d’une métropole comme Marseille pour le projet EUROMED qui contribue à redynamiser, sur les plans urbanistique, économique et social, son espace urbain central ou à celle d’une région comme le Languedoc-Roussillon pour laquelle la rénovation urbanistique de son littoral et la lutte contre les phénomènes naturels d’érosion contribuent à pérenniser son économie touristique. ACTION n° 02 Développement solidaire et équilibré des territoires
 
 49,3 %
 
@@ -1730,17 +1733,13 @@ La reconquête de la qualité des eaux constitue un objectif prioritaire de la r
 
 - réduisant les transferts de pollutions diffuses en aménageant l’espace agricole (Breizh Bocage, mesures agro-environnementales), dans les bassins versants prioritaires ;
 
-- Axe 2 : Mesurer l'évolution de la situation environnementale des milieux et faire appliquer les solutions correctives
-
-par l'action réglementaire en :
+- Axe 2 : Mesurer l'évolution de la situation environnementale des milieux et faire appliquer les solutions correctives par l'action réglementaire en :
 
 - améliorant l'expertise grâce à des analyses et au suivi de la qualité environnementale des milieux ;
 
 - renforçant l’action de police administrative (instruction des dossiers, organisation des contrôles, rationalisation des moyens, mutualisation des méthodes de travail) ;
 
-- Axe 3 : Améliorer l'évaluation des résultats, développer le retour d'expérience et amplifier la gestion prospective et
-
-le pilotage à long terme. A ces mesures s’ajoute l’axe 4 portant les dispositifs spécifiquement prévus pour les 9 bassins versants visés par le « plan d’urgence nitrates ». Il s’agit de :
+- Axe 3 : Améliorer l'évaluation des résultats, développer le retour d'expérience et amplifier la gestion prospective et le pilotage à long terme. A ces mesures s’ajoute l’axe 4 portant les dispositifs spécifiquement prévus pour les 9 bassins versants visés par le « plan d’urgence nitrates ». Il s’agit de :
 
 1) la réduction des apports en azote dans les bassins concernés par la mise en œuvre d’indemnités compensatrices de contraintes environnementales, d’aides à la réduction de cheptel, ou encore de dispositifs de cessation d’activité (ARVAL), de pré-retraites et de reconversions professionnelles (ARP) ; 2) la suspension de l’utilisation de quatre prises d’eau et donc de la mise en œuvre des études, procédures et travaux nécessaires.
 
@@ -1753,17 +1752,11 @@ le pilotage à long terme. A ces mesures s’ajoute l’axe 4 portant les dispos
 
 Cette action représente la poursuite de la mise en œuvre du programme institué en faveur de la Corse par l’article 53 de la loi du 22 janvier 2002. Par la signature de la convention-cadre du 22 avril 2002, l'État et la collectivité territoriale de Corse ont fixé les grandes orientations et les masses financières de ce programme exceptionnel d'investissements (PEI) qui vise à accélérer le développement économique de la Corse à partir d'une remise à niveau des équipements publics structurants de l'île. L'inscription de cette action au PITE permet de regrouper et de rendre fongibles les crédits correspondants à la participation de l’État et permet une meilleure allocation des ressources en confortant l'approche intégrée de la programmation. Cette organisation budgétaire vise également à permettre une meilleure exécution du PEI, dont les conditions de mise en œuvre (rythme annuel et respect des échéances) constituent un élément de réussite. C’est dans ce cadre que la première convention d’application du PEI, signée le 26 octobre 2002 s’est achevée le 31 décembre 2006. Le montant total des opérations programmées au titre de cette convention s’élève à 486,8 M€ soit 5 M€ de plus que le total prévu dans la convention. Une deuxième convention d’application du PEI a été signée le 4 mai 2007. Elle porte sur 7 ans (2007/2013) et prévoit un montant total d’investissement de 1 051 M€ réparti selon 3 axes :
 
-- Axe 1 : Mettre à niveau les réseaux et équipements collectifs de base (eau, assainissement et inondations,
+- Axe 1 : Mettre à niveau les réseaux et équipements collectifs de base (eau, assainissement et inondations, déchets, électrification rurale, NTIC) ;
 
-déchets, électrification rurale, NTIC) ;
+- Axe 2 : Renforcer les infrastructures de mise en valeur du territoire insulaire (infrastructures de transport, développement urbain et logement social, agriculture et développement rural, maîtrise du foncier) ;
 
-- Axe 2 : Renforcer les infrastructures de mise en valeur du territoire insulaire (infrastructures de transport,
-
-développement urbain et logement social, agriculture et développement rural, maîtrise du foncier) ;
-
-- Axe 3 : Résorber le déficit en services collectifs (enseignement, formation professionnelle, santé, sports, culture,
-
-patrimoine). ACTION n° 06 Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
+- Axe 3 : Résorber le déficit en services collectifs (enseignement, formation professionnelle, santé, sports, culture, patrimoine). ACTION n° 06 Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
 
 12,3 %
 
@@ -1771,18 +1764,14 @@ Le Marais Poitevin constitue un ensemble d'une grande richesse écologique par l
 
 - Axe 1 : Améliorer et coordonner la gestion de la ressource en eau ;
 
-- Axe 2 : Favoriser une agriculture conforme aux enjeux environnementaux du marais (préservation des prairies
-
-existantes, et reconquête de surfaces) ;
+- Axe 2 : Favoriser une agriculture conforme aux enjeux environnementaux du marais (préservation des prairies existantes, et reconquête de surfaces) ;
 
 - Axe 3 : Préserver les milieux naturels (Natura 2000) ;
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Interventions territoriales de l’État Programme n° 162 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
-- Axe 4 : Gérer et valoriser de façon durable le territoire et le patrimoine du marais Poitevin au travers de la mise en
-
-œuvre d'une opération “grand site” destinée à accueillir les touristes dans le respect de l'environnement. ACTION n° 08 Plan chlordécone en Martinique et en Guadeloupe
+- Axe 4 : Gérer et valoriser de façon durable le territoire et le patrimoine du marais Poitevin au travers de la mise en œuvre d'une opération “grand site” destinée à accueillir les touristes dans le respect de l'environnement. ACTION n° 08 Plan chlordécone en Martinique et en Guadeloupe
 
 7,5 %
 
@@ -2063,9 +2052,7 @@ DÉPENSES D’INTERVENTION
 
 La reconquête de la qualité des eaux vise deux objectifs complémentaires :
 
-- l’atteinte, partout en région Bretagne, des obligations de résultat fixées par la Directive cadre européenne sur l’eau
-
-(DCE). Il s’agit de concourir à supprimer les sources de pollution diffuses ou concentrées (interventions à travers les opérations des axes 1 et 3).
+- l’atteinte, partout en région Bretagne, des obligations de résultat fixées par la Directive cadre européenne sur l’eau (DCE). Il s’agit de concourir à supprimer les sources de pollution diffuses ou concentrées (interventions à travers les opérations des axes 1 et 3).
 
 - les engagements pris par la France, de manière spécifique, auprès de la Commission européenne dans le cadre du contentieux. En effet, si des résultats tangibles commencent à s’observer, notamment en nitrates, ces résultats ne permettent pas encore d’atteindre partout les seuils exigés pour échapper aux situations contentieuses vis-à-vis de l’application des directives européennes. De ce fait, des mesures exceptionnelles dites « plan d’urgence nitrates » (axe 4), sont prévues pour atteindre les obligations de résultat fixé dans neuf bassins versants. Au total, les crédits d’intervention s’élèvent à 1 926 000 € en autorisations d’engagement et à 8 450 082 € en crédits de paiement, afin de couvrir les dépenses articulées autour des deux orientations suivantes : 1 - Mise en place de mesures permettant d’atteindre les objectifs fixés par la directive cadre européenne sur l’eau (DCE) sur l’ensemble des bassins versants de Bretagne Inciter les agriculteurs et les autres acteurs à supprimer les atteintes à l’environnement (axe 1) Les mesures prévues visent à encourager le changement de techniques agricoles mais aussi, plus en profondeur, de certains systèmes d’exploitation. Ces changements entraînent, au moins dans un premier temps des conséquences sur l’équilibre économique des exploitations et nécessitent également un accompagnement technique y compris par la mise au point et l’expérimentation de techniques en relation avec les conditions spécifiques pédoclimatiques et hydrodynamiques des territoires. Les changements possibles à opérer dans les systèmes de production agricoles découlent d’innovations issues de programmes de recherche-développement orientés vers la prise en compte des atteintes à l’environnement dans les processus de l’activité agricole. Un montant de crédits de 120 000 € en AE et en CP est prévu à cet effet. Le processus de changement en agriculture nécessite une mobilisation de l’ensemble des acteurs socio-économiques régionaux, en vue d’obtenir une large adhésion aux efforts d’appropriation de nouvelles techniques et pratiques. Un crédit de 90 000 € en AE et en CP est prévu dans l’objectif de soutenir les initiatives concourant à accompagner ce processus de changement. En vue d’atteindre les objectifs de la directive cadre sur l’eau, des actions de bassin versant comprenant le soutien aux actions collectives d’évolution des pratiques agricoles ainsi que de mise en œuvre de mesures agro-environnementales seront réalisées. Ces mesures font d’ailleurs partie d’un programme conduit dans le cadre du Contrat de projet État-Région 2007-2013. Pour ce faire 1 666 000 € en AE et 999 600 € en CP sont prévus. La reconquête de la qualité de l’eau dépend de l’amélioration des pratiques agricoles de manière globale, et tout particulièrement de la mise en œuvre d’une fertilisation raisonnée reposant sur la réduction de l’utilisation de l’azote minéral et une meilleure valorisation des effluents d’élevage. Le PMPOA (programme de maîtrise des pollutions d’origine agricole), en améliorant le stockage et en permettant les épandages au moment opportun, participe à la bonne gestion des effluents d’élevage. Les derniers engagements sur ce programme, désormais clos, ont été pris en 2007. Cependant, il reste à prévoir les crédits de paiement correspondant aux travaux lancés, soit 3 190 482€ de CP en 2010. Amélioration de l’évaluation des résultats, développer le retour d’expérience (axe 3) L’axe 3 poursuit un objectif d’évaluation de l’action de reconquête de la qualité de l’eau et de développement du retour d’expérience. Par ailleurs, les études scientifiques et les données des réseaux de mesure viennent compléter l’évaluation de la situation environnementale. 50 000 € en AE et CP sont prévus à cet effet.
 

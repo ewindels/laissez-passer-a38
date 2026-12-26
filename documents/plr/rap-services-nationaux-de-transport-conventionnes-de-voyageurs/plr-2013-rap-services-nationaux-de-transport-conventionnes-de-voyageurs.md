@@ -697,9 +697,7 @@ Pour 2013, la contribution au matériel roulant est la somme :
 
 - de la compensation nécessaire pour couvrir les dotations pour amortissements et frais financiers relatifs au programme pluriannuel de maintenance de régénération du matériel roulant existant qui est mis en œuvre pendant la convention ;
 
-- des dotations pour amortissements et frais financiers des investissements qui ont été réalisés avant l’entrée en vigueur de la convention mais qui
-
-n’ont pas encore été amortis. Ce programme triennal d’investissements a été évalué dans le cadre de l’audit mené en commun par la SNCF et l’État en 2010. Cette contribution est rapportée aux véhicules-kilomètres en se basant sur les véhicules-kilomètres réalisés par l’exploitant, soit, sur la période 2011 2013, les trains-kilomètres.
+- des dotations pour amortissements et frais financiers des investissements qui ont été réalisés avant l’entrée en vigueur de la convention mais qui n’ont pas encore été amortis. Ce programme triennal d’investissements a été évalué dans le cadre de l’audit mené en commun par la SNCF et l’État en 2010. Cette contribution est rapportée aux véhicules-kilomètres en se basant sur les véhicules-kilomètres réalisés par l’exploitant, soit, sur la période 2011 2013, les trains-kilomètres.
 
 ### INDICATEUR 1.2 : Nombre de trains supprimés du fait d’une cause matériel roulant (du point de vue de l’usager) (nouvel indicateur)
 

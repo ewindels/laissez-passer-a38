@@ -1798,11 +1798,7 @@ Sont également déversées, avec la masse salariale qui s’y rapporte et au pr
 
 Sont en outre réparties, avec la masse salariale qui s’y rapporte (la répartition se fait en fonction des ETPT affectés au programme en pondérant le poids des agents de catégorie C - exploitation qui sont pris en compte à hauteur de 0,25%) :
 
-- l’action « Politique et gestion des moyens généraux et de l'immobilier » qui mutualise les dépenses de fonctionnement courant pour tout le ministère (administration centrale et services déconcentrés) et, notamment, toutes les dépenses indivises liées à la gestion mobilière et immobilière (loyers, fluides, maintenance des locaux communs, …) , - l’action « Politique et gestion des systèmes
-
-d'information et des réseaux » qui regroupe les dépenses concernant l’informatique transverse (systèmes d’information ressources humaines, maintenance et maîtrise d’ouvrage informatiques, etc.), l’informatique de type métier étant prise en charge par le programme sectoriel, - l’action « Documentation et archives » qui concentre
-
-les dépenses liées à la politique documentaire transverse au MTETM.
+- l’action « Politique et gestion des moyens généraux et de l'immobilier » qui mutualise les dépenses de fonctionnement courant pour tout le ministère (administration centrale et services déconcentrés) et, notamment, toutes les dépenses indivises liées à la gestion mobilière et immobilière (loyers, fluides, maintenance des locaux communs, …) , - l’action « Politique et gestion des systèmes d'information et des réseaux » qui regroupe les dépenses concernant l’informatique transverse (systèmes d’information ressources humaines, maintenance et maîtrise d’ouvrage informatiques, etc.), l’informatique de type métier étant prise en charge par le programme sectoriel, - l’action « Documentation et archives » qui concentre les dépenses liées à la politique documentaire transverse au MTETM.
 
 Enfin, dans le programme « Conduite et pilotage des politiques d’équipement », une action miroir du programme «Stratégie en matière d’équipement » porte les crédits de personnel de tous les agents du programme « Stratégie en matière d’équipement » travaillant en services déconcentrés (sauf pour les agents INSEE) . Cette action miroir déverse la masse salariale correspondante sur le programme «Stratégie en matière d’équipement».
 

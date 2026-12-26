@@ -3770,7 +3770,14 @@ L’expérimentation des emplois francs a été lancée le 1 er avril 2018 dans 
 
 France compétences reprendra à compter du 1er janvier 2019 l’essentiel des missions jusqu’alors exercées par le Conseil national de l’emploi, de la formation et de l’orientation professionnelles (CNEFOP), le Comité paritaire national pour l’emploi et la formation (COPANEF), le Fonds paritaire de sécurisation des parcours professionnels (FPSPP) et la Commission nationale de la certification professionnelle (CNCP). Outre une compétence générale relative à « toutes autres actions en matière de formation professionnelle continue et d’apprentissage », France Compétences assurera plusieurs missions de financement, de régulation et de recommandation :
 
-·         verser aux opérateurs de compétences les fonds pour le financement complémentaire des contrats d’apprentissage et de professionnalisation, au titre de la péréquation interbranche ; ·         verser aux régions les fonds pour le financement des centres de formation des apprentis (CFA) au titre de la péréquation territoriale ; ·         assurer la répartition et le versement des fonds issus de la contribution unique ; ·         organiser et financer le conseil en évolution professionnelle à destination des actifs occupés ; ·         assurer la veille, l’observation et la transparence des coûts et des règles de prise en charge de la formation lorsque les prestataires perçoivent un financement public ; ·         contribuer au suivi et à l’évaluation de la qualité des actions de formation ; ·         établir le répertoire national des certifications professionnelles ; ·         émettre des recommandations relatives notamment au financement de l’alternance et à la qualité des formations.
+- verser aux opérateurs de compétences les fonds pour le financement complémentaire des contrats d’apprentissage et de professionnalisation, au titre de la péréquation interbranche ;
+- verser aux régions les fonds pour le financement des centres de formation des apprentis (CFA) au titre de la péréquation territoriale ;
+- assurer la répartition et le versement des fonds issus de la contribution unique ;
+- organiser et financer le conseil en évolution professionnelle à destination des actifs occupés ;
+- assurer la veille, l’observation et la transparence des coûts et des règles de prise en charge de la formation lorsque les prestataires perçoivent un financement public ;
+- contribuer au suivi et à l’évaluation de la qualité des actions de formation ;
+- établir le répertoire national des certifications professionnelles ;
+- émettre des recommandations relatives notamment au financement de l’alternance et à la qualité des formations.
 
 Pour sa part, la stratégie de l’Agence pour la Formation Professionnelle des Adultes (AFPA) sera clarifiée, afin notamment de pérenniserses missions de certification et de formation des personnes les moins qualifiées en France. L’Agence sera mobilisée dans la mise en œuvre du PIC, tant pour proposer une offre de formations pertinente pour les publics les plus éloignés de l’emploi que pour contribuer à l’insertion des plus vulnérables.
 

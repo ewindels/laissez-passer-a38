@@ -134,7 +134,8 @@ dépenses fiscales :
 
 ###### Principaux opérateurs :
 
-• Écoles nationale d’administration • Instituts régionaux d’administration
+- Écoles nationale d’administration
+- Instituts régionaux d’administration
 
 132 202 128 875
 
@@ -716,9 +717,9 @@ Cette sous-exécution trouve son origine principale dans le titre 3 de l’actio
 
 Les explications de ces écarts sont :
 
-● Pour les CP, la sous-exécution des dépenses du CESU garde d’enfants et des chèques-vacances due à une surévaluation en début d’années du nombre de bénéficiaires et au report de programmes immobiliers et de rénovation de restaurants administratifs.
+- Pour les CP, la sous-exécution des dépenses du CESU garde d’enfants et des chèques-vacances due à une surévaluation en début d’années du nombre de bénéficiaires et au report de programmes immobiliers et de rénovation de restaurants administratifs.
 
-● Pour les AE, l’incapacité du CPFI de traiter les engagements de fin de gestion (incident de basculement d’engagement juridique dans l’outil Chorus à hauteur de 6,6 M€), conduisant en 2015 comme au titre de 2014 à une demande de report d’AE.
+- Pour les AE, l’incapacité du CPFI de traiter les engagements de fin de gestion (incident de basculement d’engagement juridique dans l’outil Chorus à hauteur de 6,6 M€), conduisant en 2015 comme au titre de 2014 à une demande de report d’AE.
 
 L’action n° 1 du programme 148 (formation des fonctionnaires et opérateurs) ne prend en charge, au travers des crédits du titre 3 attribués aux IRA, que deux tiers des besoins de formation initiale du corps interministériel des attachés, une partie d’entre eux étant recrutés directement par les ministères de l’éducation nationale et de l’intérieur pour une entrée en fonction immédiate après le concours d’entrée. En outre certains ministères contribuent au financement de la scolarité par rétablissement de crédits auprès du programme 148. Celui-ci ne retrace donc pas non plus de manière exhaustive les contributions de l’État aux dépenses de formation initiale des IRA.
 

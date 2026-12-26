@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -7403,15 +7409,15 @@ Au total en 2016, le montant du programme a été réduit de 28 564 565 € en A
 
 Les rattachements de fonds de concours (FDC) et attributions de produits (ADP) au bénéfice du programme 113 ont représenté en 2016 une enveloppe totale de 10 842 837 € en AE et 31 476 735 € en CP, répartie comme suit :
 
-### – FDC n° 1-1-00821 : Participation de la communauté européenne a des actions de protection de la nature et de l'environnement – FEADER.
+- FDC n° 1-1-00821 : Participation de la communauté européenne a des actions de protection de la nature et de l'environnement – FEADER.
 
 Rattachement de 841 436 € (AE=CP) provenant de l’Union européenne pour des actions de protection de la nature et de l’environnement dans le cadre de Natura 2000 (FEADER) ;
 
-### – FDC n° 1-1-00822 : Participation du FEDER aux actions de protection de la nature et de l'environnement.
+- FDC n° 1-1-00822 : Participation du FEDER aux actions de protection de la nature et de l'environnement.
 
 Rattachement de 94 142 € (AE=CP) provenant de l’Union européenne pour des actions de protection de la nature et de l’environnement ;
 
-### – FDC n° 1-2-00163 : Participation a des opérations d’aménagement dans le domaine du littoral et des cours d'eau (AE prealables)
+- FDC n° 1-2-00163 : Participation a des opérations d’aménagement dans le domaine du littoral et des cours d'eau (AE prealables)
 
 <!-- p. 202 -->
 <!-- entete-page: 202 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
@@ -18045,7 +18051,8 @@ Sous-indicateur : « taux moyen des émissions de CO2 (en g/km) des voitures par
 
 Il convient de préciser que cet indicateur concerne tous les programmes budgétaires ministériels (hors DGAC) et pas seulement le programme 217. Le résultat prévisionnel 2016 est présenté sous deux formats :
 
-· le gain d’achat qui permet de comparer les années antérieures à 2016 ; · les économies d’achat qui serviront de base de comparaison avec les années futures.
+- le gain d’achat qui permet de comparer les années antérieures à 2016 ;
+- les économies d’achat qui serviront de base de comparaison avec les années futures.
 
 Ainsi, le résultat prévisionnel 2016 est de 59,9 M€ en terme de gains d’achat et de 44,5 M€ en termes d’économies d’achat.
 

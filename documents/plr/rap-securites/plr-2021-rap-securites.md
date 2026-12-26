@@ -2386,7 +2386,7 @@ ACTION SOCIALE - HORS TITRE 2
 
 Les moyens consacrés à l’action sociale se sont répartis comme suit :
 
-##### – Dépenses au titre de la politique ministérielle en faveur du logement
+- Dépenses au titre de la politique ministérielle en faveur du logement
 
 Les deux principaux axes de la politique du logement ont enregistré une hausse de la consommation des crédits en 2021 : +25,7 % pour les crédits dédiés aux réservations de logements et +30,92 % pour le prêt à taux zéro du ministère de l’intérieur.
 
@@ -2403,7 +2403,7 @@ Cette politique active du logement contribue à la qualité de vie et à la fid�
 
 En 2021, les dépenses exécutées en matière de logement s’élèvent à 21,34 M€ en AE et 19,32 M€ en CP sur le titre 3.
 
-##### – Dépenses au titre de la politique ministérielle en faveur de l’enfance
+- Dépenses au titre de la politique ministérielle en faveur de l’enfance
 
 La politique ministérielle en faveur de l’enfance, au bénéfice de l’ensemble des agents du ministère, vise à développer le nombre de places de crèche et des solutions de garde adaptées aux horaires atypiques (dispositif MAHMIQUE) au travers d’un réseau d’assistantes maternelles géré par le prestataire Mutualité Bretagne santé services, à contribuer par un complément ministériel au dispositif d’aides préfinancées pour la garde d’enfants (CESU) et à financer la prestation de l’arbre de Noël des enfants des policiers.
 
@@ -2423,7 +2423,7 @@ Les dépenses se répartissent ainsi :
 
 Le montant du budget consacré à l’enfance en 2021 s’élève au total à 8,99 M€ en AE et 8,52 M€ en CP.
 
-##### – Autres dépenses d'action sociale
+##### Autres dépenses d'action sociale
 
 En 2021, la police nationale a exécuté 18,32 M€ en AE et 18,28 M€ en CP, pour financer notamment :
 
@@ -2637,11 +2637,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 264 856 569 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6004,11 +6000,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 1 637 362 788 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6646,7 +6638,7 @@ Pour mémoire, les résultats définitifs seront connus en mai 2022 à l’issue
 <!-- p. 162 -->
 <!-- entete-page: 162 Sécurité et éducation routières Programme n° 207 Objectifs et indicateurs de performance PLR 2021 -->
 
-##### • sous-indicateur « Nombre annuel des tués en France métropolitaine »
+- sous-indicateur « Nombre annuel des tués en France métropolitaine »
 
 Les résultats quasi-définitifs de l’accidentalité routière en 2021 établis par l’ONISR font état de 2 947 personnes décédées sur les routes de France métropolitaine en 2021, soit 297 personnes de moins qu’en 2019 (année de référence avant pandémie). La mortalité routière serait ainsi en baisse par rapport à l’année 2019, avec une variation de - 9,1 %. Par rapport à 2010, la mortalité routière est inférieure de -26,1 %, soit 1 045 vies épargnées en 2021 par rapport à 2010.
 
@@ -6666,7 +6658,7 @@ L’indicateur de mortalité rapportée à la population s’était établi en 2
 
 - les 25-34 ans avec 54 tués par million d’habitants de cette classe d’âge.
 
-##### • sous-indicateur « Nombre annuel des tués dans les départements d'outre-mer »
+- sous-indicateur « Nombre annuel des tués dans les départements d'outre-mer »
 
 D’après les résultats provisoires, 182 personnes seraient décédées sur les routes des départements d’outre-mer, soit 20 de plus qu’en 2019 (+12,3 %). Les évolutions varient selon les classes d’âge, et tandis que les moins de 14 ans et les 45-64 ans ont une mortalité inférieure en 2021, cette dernière est compensée par une hausse chez les 14-17 ans, les 25-44 ans et les seniors.
 
@@ -7099,11 +7091,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7533,7 +7521,7 @@ Après corrections et hors AENE, le montant des dépenses de fonctionnement rele
 
 ##### 1. Examen du permis de conduire : 10 519 271 € en AE et 10 291 115 € en CP
 
-##### – Organisation des examens du permis de conduire : 10 066 485 € en AE et 9 945 190 € en CP
+- Organisation des examens du permis de conduire : 10 066 485 € en AE et 9 945 190 € en CP
 
 <!-- p. 185 -->
 <!-- entete-page: PLR 2021 Justification au premier euro Sécurité et éducation routières Programme n° 207 185 -->
@@ -7552,15 +7540,15 @@ Ces dépenses couvrent :
 
 - l’acquisition d’équipements de protection individuelle (EPI) destinés aux délégués et inspecteurs au permis de conduire et à la sécurité routière (DPCSR et IPCSR) et le financement des frais de nettoyage afin de respecter le protocole sanitaire.
 
-##### – Organisation des examens professionnels : 5 600 € en AE et 14 625 € en CP
+- Organisation des examens professionnels : 5 600 € en AE et 14 625 € en CP
 
 Ces dépenses liées aux dernières épreuves des mentions du BEPECASER se sont déroulées fin 2020 . Ils couvrent les frais d'organisation des épreuves d'admission et d'admissibilité du brevet pour l’exercice de la profession d’enseignant de la conduite automobile et de la sécurité routière (BEPECASER), le principal poste étant les frais de déplacement des examinateurs. Les dépenses effectuées sur 2021 sont les restes à payer.
 
-##### – Organisation des commissions médicales : 102 133 € en AE et 95 568 € en CP
+- Organisation des commissions médicales : 102 133 € en AE et 95 568 € en CP
 
 Ces crédits permettent de financer les coûts de fonctionnement liés à l’organisation des visites médicales d’aptitude à la conduite des personnes handicapées dans le cadre des commissions médicales situées dans les préfectures, ainsi que les honoraires des médecins de ville agréés pour contrôler l’aptitude à la conduite des personnes handicapées hors commission médicale.
 
-##### – Création et rénovation de centres d'examen du permis de conduire :345 053 € en AE et 235 732 € en CP
+- Création et rénovation de centres d'examen du permis de conduire :345 053 € en AE et 235 732 € en CP
 
 Lors de l'élaboration du PAP, l'ensemble des crédits destinés à ces opérations sont budgétisés en titre 5 et aucun crédit en titre 3.
 
@@ -7570,7 +7558,7 @@ Les dépenses liées à la construction et à la rénovation de centres d’exam
 
 ##### 2. Formations : 3 175 273€ en AE et 3 253 234€ en CP
 
-##### – Formation initiale des DPCSR et IPCSR : 2 352 413 € en AE et 2 503 396 € en CP
+- Formation initiale des DPCSR et IPCSR : 2 352 413 € en AE et 2 503 396 € en CP
 
 Il s’agit des dépenses relatives à la formation initiale post-concours des DPCSR et des IPCSR et à la formation initiale des examinateurs B assurées dans le cadre de conventions signées avec l’institut national de sécurité routière et de recherches (INSERR).
 
@@ -7583,7 +7571,7 @@ Le coût moyen de la formation initiale pour un DPCSR est de 35 081 € et pou
 
 Le coût moyen de la formation initiale pour un examinateur B est de 15 179 €.
 
-##### – Formation continue des personnels des services déconcentrés : 822 860 € en AE et 749 838 € en CP
+- Formation continue des personnels des services déconcentrés : 822 860 € en AE et 749 838 € en CP
 
 Sous maîtrise d’ouvrage de la DSR, l’INSERR a organisé des formations destinées aux DPCSR et IPCSR déjà en poste.
 
@@ -7632,13 +7620,13 @@ Après corrections et hors AENE, le montant des dépenses d’investissement con
 
 Lors de l'élaboration du PAP, l'ensemble des crédits destinés aux opérations de fonctionnement sont budgétisés en titre 3. Néanmoins, certains de ces crédits ont servi notamment à l’achat de véhicules, ce qui relève du titre 5.
 
-##### – Construction et rénovation des centres d’examen du permis de conduire : 3 568 831 € en AE et 1 270 820 € en CP
+- Construction et rénovation des centres d’examen du permis de conduire : 3 568 831 € en AE et 1 270 820 € en CP
 
 Est ici prise en compte l’intégralité des AE utilisables, à savoir les AE engagées (1 806 506 €) mais aussi les AE ayant fait l’objet d’une affectation à une tranche fonctionnelle sans être engagées (1 762 325 €).
 
 L’exécution des crédits est conforme à la prévision en ce qui concerne les AE. En revanche, l’intégralité des CP n’a pas pu être consommée en raison de l’impact du confinement qui a entraîné quelques retards dans la réalisation des travaux en 2021.
 
-##### – Animation et fonctionnement du réseau éducation routière : 54 032 € en AE et 127 605 CP
+- Animation et fonctionnement du réseau éducation routière : 54 032 € en AE et 127 605 CP
 
 Comme indiqué précédemment, les crédits destinés à maintenir et développer les applications informatiques de la délégation à la sécurité routière ont été transférés à la direction du numérique dans le cadre de la loi de finances de 2020.
 
@@ -9013,11 +9001,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 187 054 615 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

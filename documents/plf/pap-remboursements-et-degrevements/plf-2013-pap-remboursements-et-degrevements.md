@@ -1008,9 +1008,7 @@ Les dégrèvements de la TP, la CFE, l’IFER et le dégrèvement barémique de 
 
 - l’entrée en vigueur de la règle de consolidation du chiffre d’affaires en cas d'appartenance à un groupe d'intégration fiscale pour la détermination du dégrèvement barémique, le chiffre d’affaires à retenir s’entendant de la somme des CA de chacune des sociétés membres du groupe ;
 
-- la diminution du coût du PVA en raison de la forte diminution du plafonnement en fonction de la valeur ajoutée
-
-(PVA-TP)  non compensée par la montée en charge du PVA-CET ;
+- la diminution du coût du PVA en raison de la forte diminution du plafonnement en fonction de la valeur ajoutée (PVA-TP) non compensée par la montée en charge du PVA-CET ;
 
 - la diminution du coût des autres dégrèvements en raison de la forte diminution de ceux relatifs à la TP non compensée par la montée en charge de ceux afférents à la CET et à l’IFER ;
 
@@ -1038,7 +1036,7 @@ Les dégrèvements de la TP, la CFE, l’IFER et le dégrèvement barémique de 
 
 Cette action retrace les dégrèvements de taxes foncières. Pour le foncier bâti, les dégrèvements visent les situations suivantes :
 
-### • Vacance d’une maison normalement destinée à la location ou inexploitation d’un immeuble qui était utilisé par le contribuable lui-même à l’usage commercial ou industriel ;
+- Vacance d’une maison normalement destinée à la location ou inexploitation d’un immeuble qui était utilisé par le contribuable lui-même à l’usage commercial ou industriel ;
 
 - Dégrèvement d’office (100 €) pour les contribuables âgés de plus de 65 ans et de moins de 75 ans et non exonérés de la taxe sur le foncier bâti (TFB) (dégrèvement partiel – article 1391 B du CGI) Pour le foncier non-bâti, les dégrèvements visent notamment les situations suivantes :
 

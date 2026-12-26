@@ -6377,7 +6377,7 @@ Ces dépenses se décomposent comme suit :
 
 - Vie collégienne et lycéenne : 0,3 M€ Les crédits de ce dispositif sont consommés majoritairement sur le titre 6 sous forme de dotations versées aux EPLE. Les 0,3 M€ constatés ici en section de fonctionnement correspondent à des actions mises en place directement par les académies.
 
-#### – Déplacement des personnels de la vie scolaire : 0,1 M€ (cf. coûts synthétiques transversaux).
+- Déplacement des personnels de la vie scolaire : 0,1 M€ (cf. coûts synthétiques transversaux).
 
 - Frais de gestion de l’ASP : 0,1 M€ Ces dépenses de fonctionnement concernent les frais de gestion qui sont payés à l’ASP pour les subventions concernant les emplois d’avenir professeurs (EAP) qui, elles, sont imputées sur le titre 6.
 
@@ -8781,11 +8781,11 @@ Les élèves inscrits dans les collèges et lycées privés sous contrat bénéf
 
 La dépense au titre des bourses s’est élevée à 61,7 M€, à comparer aux 60,7 M€ inscrits en LFI. Cet écart de +1 M€ s’explique par les évolutions d’effectifs qui ont été plus importantes que les prévisions d’évolution d’effectifs retenues en budgétisation. La dépense, soit 61,7 M€, se répartit comme suit sur l'année civile :
 
-#### – Dispositif bourses de collèges : 13,2 M€ ;
+- Dispositif bourses de collèges : 13,2 M€ ;
 
-#### – Dispositif bourses de lycées : 23,6 M€ ;
+- Dispositif bourses de lycées : 23,6 M€ ;
 
-#### – Aides complémentaires : 24,9 M€ :
+- Aides complémentaires : 24,9 M€ :
 
 - primes liées à la formation professionnelle (prime de qualification et prime d’équipement) : 7,25 M€ ;
 
@@ -11493,11 +11493,11 @@ La dépense au titre des loyers s’élève à 106,50 M€ en AE et 37,33 M€ e
 <!-- p. 293 -->
 <!-- entete-page: PLR 2014 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 293 -->
 
-#### – Loyers budgétaires :
+- Loyers budgétaires :
 
 Les loyers budgétaires s’élèvent à 67,16 M€ en AE et CP, montant inférieur à la prévision (68,23 M€) en raison de l’évolution de l’indice des loyers des activités tertiaires (ILAT : +1,11 % au lieu de +1,97 % retenu lors de la budgétisation) et de l’abandon et/ou densification des locaux liés à des regroupements de services dans les académies.
 
-#### – Fonctionnement immobilier
+#### Fonctionnement immobilier
 
 <!-- tableau id=p293-t230 pages=293 -->
 – Fonctionnement immobilier
@@ -12475,7 +12475,8 @@ Le compte financier 2014 de l’ONISEP fait apparaître un taux d’exécution d
 
 Le taux d’exécution des ressources propres s’élève à 107 %. L’écart (+0,6 M€) s’explique essentiellement :
 
-– par un changement de méthode ayant pour effet des reprises sur provisions plus importantes que prévu ; – une sous-exécution des ressources sur conventions de prestations de service.
+- par un changement de méthode ayant pour effet des reprises sur provisions plus importantes que prévu ;
+- une sous-exécution des ressources sur conventions de prestations de service.
 
 Les subventions de l’État sont inférieures à la prévision (-2,6 M€), du fait d’un ajustement venant compenser un versement complémentaire effectué en gestion 2013. Enfin, les « autres subventions » sont inférieures aux prévisions (-1,0 M€) en raison, pour partie, de la requalification en « prestation diverses » d’une partie de la taxe d’apprentissage.
 
@@ -14766,9 +14767,7 @@ En 2014, ces crédits ont permis de financer:
 
 - l’animation des 35 réseaux géographiques de coopération internationale (181 451 €), ;
 
-- le soutien au programme GECO-GLEN visant à développer des activités d'expertise internationale et la
-
-mise en place d’outils pour les animateurs de réseaux et les élèves et étudiants ayant effectué ou ayant des projets de mobilité internationale (71 080 €) ;
+- le soutien au programme GECO-GLEN visant à développer des activités d'expertise internationale et la mise en place d’outils pour les animateurs de réseaux et les élèves et étudiants ayant effectué ou ayant des projets de mobilité internationale (71 080 €) ;
 
 - l’organisation de journées régionales de la coopération internationale (15 000 €).
 

@@ -1056,11 +1056,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 57 803 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1221,7 +1217,7 @@ Le nombre de décisions rendues par la Cour nationale du droit d’asile (CNDA) 
 
 Les frais de gestion de l’allocation s’élèvent à 5,2 M€.
 
-##### • Allocation temporaire d’attente (ATA) :
+- Allocation temporaire d’attente (ATA) :
 
 ##### Exécution 2021 : 2 M€ en AE et en CP
 
@@ -2457,11 +2453,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

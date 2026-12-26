@@ -186,21 +186,21 @@ Lancée dès le mois de janvier 2026, l’élaboration de ce nouveau plan a asso
 
 Si l’École est aujourd’hui aux prises avec ces maux qui traversent la société, l’éducation est aussi la principale clé pour lutter efficacement contre les biais et préjugés qui structurent les idéologies racistes et antisémites. Notre École s’est vue confier la tâche difficile de faire de tout élève un citoyen et un républicain. C’est à l’École notamment que sont transmises nos valeurs universalistes, la pensée critique, une certaine idée de l’Homme et de l’altérité. Du plus jeune âge jusqu’à l’Université, l’éducation à ces enjeux doit être renforcée. Ce premier axe de la stratégie nationale est structuré autour de 3 objectifs stratégiques :
 
-#### • Déconstruire les préjugés racistes et antisémites et former les consciences ;
+- Déconstruire les préjugés racistes et antisémites et former les consciences ;
 
-#### • Accompagner et former celles et ceux qui éduquent ;
+- Accompagner et former celles et ceux qui éduquent ;
 
-#### • Sensibiliser dès le plus jeune âge aux enjeux d’information et à la citoyenneté numérique. Ces objectifs se traduisent en 15 mesures opérationnelles, parmi lesquelles :
+- Sensibiliser dès le plus jeune âge aux enjeux d’information et à la citoyenneté numérique. Ces objectifs se traduisent en 15 mesures opérationnelles, parmi lesquelles :
 
-#### • La poursuite de la dynamique engagée autour du dispositif « visite mémorielle » pour atteindre 800 000 élèves par an ;
+- La poursuite de la dynamique engagée autour du dispositif « visite mémorielle » pour atteindre 800 000 élèves par an ;
 
-#### • L’intégration dans la formation initiale des professeurs d’un module d’enseignement dédié aux enjeux de racisme, d’antisémitisme et de discriminations liées à l’origine ;
+- L’intégration dans la formation initiale des professeurs d’un module d’enseignement dédié aux enjeux de racisme, d’antisémitisme et de discriminations liées à l’origine ;
 
 - Le déploiement massif de la formation des cadres de l’Éducation nationale avec l’objectif de la formation des 1 000 référents Valeurs de la République et de 19 000 chefs d’établissements et inspecteurs de l’Éducation nationale ;
 
-#### • Le déploiement de la formation obligatoire des élus étudiants et des membres des commissions disciplinaires dans l’Enseignement supérieur ;
+- Le déploiement de la formation obligatoire des élus étudiants et des membres des commissions disciplinaires dans l’Enseignement supérieur ;
 
-#### • L’intégration, face à la propagation de la haine en ligne, des enjeux de lutte contre le racisme et l’antisémitisme à la certification des compétences numériques (PIX) du cycle 3 à la Terminale.
+- L’intégration, face à la propagation de la haine en ligne, des enjeux de lutte contre le racisme et l’antisémitisme à la certification des compétences numériques (PIX) du cycle 3 à la Terminale.
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
@@ -211,13 +211,13 @@ Pour les victimes qui subissent ces actes, toute impunité ronge la confiance qu
 
 #### Ce second axe est structuré autour de 4 objectifs stratégiques :
 
-#### • Poursuivre le renforcement de la formation des policiers, gendarmes et magistrats, acteurs clés de la chaîne pénale ;
+- Poursuivre le renforcement de la formation des policiers, gendarmes et magistrats, acteurs clés de la chaîne pénale ;
 
-#### • Améliorer l’accompagnement des victimes et faciliter le dépôt de plainte ;
+- Améliorer l’accompagnement des victimes et faciliter le dépôt de plainte ;
 
-#### • Renforcer la sanction des actes de haine et améliorer le suivi statistique des plaintes et condamnations ;
+- Renforcer la sanction des actes de haine et améliorer le suivi statistique des plaintes et condamnations ;
 
-#### • Renforcer les moyens d’actions attachés à la lutte contre la haine en ligne.
+- Renforcer les moyens d’actions attachés à la lutte contre la haine en ligne.
 
 #### Ces objectifs se traduisent en 14 mesures opérationnelles, parmi lesquelles :
 
@@ -225,13 +225,13 @@ Pour les victimes qui subissent ces actes, toute impunité ronge la confiance qu
 
 - Le renforcement des dispositifs de formation continue des policiers, gendarmes et magistrats, notamment par la promotion de conventions entre les lieux de mémoire et les forces de sécurité intérieure, à l’image de la convention entre l’École Nationale Supérieure de Police (ENSP) et la Maison d’Izieu ;
 
-#### • La conception, en lien avec le Centre national de la fonction publique (CNFPT) d’un module de formation à destination des agents de la police municipale ;
+- La conception, en lien avec le Centre national de la fonction publique (CNFPT) d’un module de formation à destination des agents de la police municipale ;
 
-#### • La rédaction d’un guide d’accompagnement au dépôt de plainte en matière d’atteintes racistes, antisémites ou discriminatoires ;
+- La rédaction d’un guide d’accompagnement au dépôt de plainte en matière d’atteintes racistes, antisémites ou discriminatoires ;
 
-#### • La publication régulière et le suivi précis des condamnations, des peines et des alternatives aux poursuites en matière d’actes racistes et antisémites ;
+- La publication régulière et le suivi précis des condamnations, des peines et des alternatives aux poursuites en matière d’actes racistes et antisémites ;
 
-#### • La clarification et l’harmonisation des parcours de signalements de la haine en ligne (PHAROS, ARCOM…).
+- La clarification et l’harmonisation des parcours de signalements de la haine en ligne (PHAROS, ARCOM…).
 
 Axe 3 : Prévenir, former et mobiliser toute la société. Les actes racistes, antisémites et discriminatoires augmentent et traversent toutes les sphères de la société. L’action des pouvoirs publics, si elle est centrale et nécessaire, ne saurait endiguer ces phénomènes avec une pleine efficacité. La mobilisation large de la société civile, du secteur associatif, des acteurs culturels, des syndicats, des entreprises constitue un levier indispensable. Tel est l’objectif principal de l’axe 3 : structurer et renforcer la contribution active de la société civile à cette politique publique particulière.
 
@@ -240,23 +240,23 @@ Axe 3 : Prévenir, former et mobiliser toute la société. Les actes racistes, a
 
 #### Ce troisième axe est structuré autour de 3 objectifs stratégiques :
 
-#### • Un État exemplaire ;
+- Un État exemplaire ;
 
-#### • Mobiliser la société et les territoires ;
+- Mobiliser la société et les territoires ;
 
-#### • Mobiliser la société civile au cœur de l’espace numérique.
+- Mobiliser la société civile au cœur de l’espace numérique.
 
 #### Ces objectifs se traduisent par 14 mesures opérationnelles, parmi lesquelles :
 
-#### • La visite obligatoire d’un lieu de mémoire au cours de la scolarité des élèves des Instituts régionaux d’administration (IRA) et de l’Institut national du service public (INSP) ;
+- La visite obligatoire d’un lieu de mémoire au cours de la scolarité des élèves des Instituts régionaux d’administration (IRA) et de l’Institut national du service public (INSP) ;
 
-#### • La généralisation, au sein de toutes les administrations, de l’usage du vademecum « Agir contre le racisme, l’antisémitisme et les discriminations liées à l’origine » ;
+- La généralisation, au sein de toutes les administrations, de l’usage du vademecum « Agir contre le racisme, l’antisémitisme et les discriminations liées à l’origine » ;
 
-#### • La consolidation du réseau des musées engagés comme acteur de référence dans la défense des valeurs républicaines ;
+- La consolidation du réseau des musées engagés comme acteur de référence dans la défense des valeurs républicaines ;
 
-#### • Le déploiement de 100 % des plans départementaux de lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine d’ici au premier trimestre 2027 ;
+- Le déploiement de 100 % des plans départementaux de lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine d’ici au premier trimestre 2027 ;
 
-#### • La consolidation du rôle de l’Observatoire de la haine en ligne piloté par l’ARCOM.
+- La consolidation du rôle de l’Observatoire de la haine en ligne piloté par l’ARCOM.
 
 #### Axe 4 : Combattre les discriminations liées à l’origine.
 
@@ -264,42 +264,42 @@ La permanence des discriminations heurte la promesse républicaine d’égalité
 
 #### Ce quatrième et dernier axe est structuré autour de 3 objectifs opérationnels :
 
-#### • Mesurer et débusquer les discriminations pour mieux les combattre ;
+- Mesurer et débusquer les discriminations pour mieux les combattre ;
 
-#### • Prévenir et corriger ;
+- Prévenir et corriger ;
 
-#### • Garantir une IA responsable.
+- Garantir une IA responsable.
 
 #### Ces objectifs se traduisent par 12 mesures opérationnelles, parmi lesquelles :
 
-#### • La réalisation, tous les 2 ans, d’une vague campagne de testing dans l’accès à l’emploi qui permette d’objectiver les discriminations ;
+- La réalisation, tous les 2 ans, d’une vague campagne de testing dans l’accès à l’emploi qui permette d’objectiver les discriminations ;
 
-#### • La production d’un guide relatif à la mesure de la diversité qui permette d’inciter les entreprises et les administrations à se saisir de ce levier ;
+- La production d’un guide relatif à la mesure de la diversité qui permette d’inciter les entreprises et les administrations à se saisir de ce levier ;
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### • La rédaction d’un référentiel de formation à la non-discrimination pour les professionnels de l’immobilier ;
+- La rédaction d’un référentiel de formation à la non-discrimination pour les professionnels de l’immobilier ;
 
 - Le lancement d’une réflexion large pour construire une IA responsable évitant les biais algorithmiques dans les recrutements, en concertation notamment avec France Travail. Ce plan est adossé à une nouvelle méthode de suivi et d’évaluation qui doit permettre de renforcer l’effectivité et la bonne application de la politique publique. D’une part, chaque mesure du plan est associée à des indicateurs de suivi précis. D’autre part, seront réunis deux comités techniques par an, présidés par la Déléguée interministérielle. Ces comités réuniront les administrations et permettront de dresser l’état des lieux précis du suivi de chacune des mesures. A l’issue de chacun de ces comités techniques, la Déléguée interministérielle réunira les associations et la CNCDH pour leur présenter l’état d’avancement des mesures. Par ailleurs, un comité ministériel se tiendra chaque année présidée par la ministre chargée de l’Égalité entre les femmes et les hommes et de la Lutte contre les discriminations. Ces comités réuniront les administrations, les associations, la CNCDH et les services du Défenseur des droits. Ils permettront de dresser un bilan intermédiaire de la mise en œuvre du plan, de présenter, de manière transparente, les points de blocage et difficultés éventuelles mais aussi de décider l’amélioration ou l’ajout de certaines mesures, notamment pour répondre à des situations nouvelles.
 
 En parallèle de l’adoption de cette nouvelle feuille de route gouvernementale, la ministre chargée de l’Égalité entre les femmes et les hommes et de la Lutte contre les discriminations a présenté en conseil des ministres le 9 juillet 2026 le projet de loi de cohésion républicaine par la lutte contre le racisme et l’antisémitisme. Face à la nette hausse des actes de haine racistes et antisémites, le projet de loi renforce la réponse pénale, facilite l’accompagnement des victimes et entend améliorer la lutte contre la prolifération des contenus haineux en ligne. Le projet de loi prévoit notamment :
 
-#### • Une extension de la possibilité pour les associations de se constituer partie civile pour les infractions à caractère raciste et antisémite ;
+- Une extension de la possibilité pour les associations de se constituer partie civile pour les infractions à caractère raciste et antisémite ;
 
-#### • Une extension de la circonstance aggravante de l’article 132-76 du code pénal à toutes les infractions commises avec un mobile raciste ou antisémite ;
+- Une extension de la circonstance aggravante de l’article 132-76 du code pénal à toutes les infractions commises avec un mobile raciste ou antisémite ;
 
-#### • Un renforcement de la répression de la contestation des crimes contre l’humanité ;
+- Un renforcement de la répression de la contestation des crimes contre l’humanité ;
 
-#### • La possibilité de décerner un mandat de dépôt ou d’arrêt en matière de discours de haine pour lutter contre toute impunité ;
+- La possibilité de décerner un mandat de dépôt ou d’arrêt en matière de discours de haine pour lutter contre toute impunité ;
 
-#### • La création d’une peine d’inéligibilité obligatoire pour tous les délits punis d’une peine égale ou supérieure à 3 ans de prison dès lors qu’ils sont aggravés par un caractère raciste ou antisémite ;
+- La création d’une peine d’inéligibilité obligatoire pour tous les délits punis d’une peine égale ou supérieure à 3 ans de prison dès lors qu’ils sont aggravés par un caractère raciste ou antisémite ;
 
-#### • Le renforcement des moyens d’actions de PHAROS qui pourra désormais exiger des plateformes le retrait des contenus haineux ;
+- Le renforcement des moyens d’actions de PHAROS qui pourra désormais exiger des plateformes le retrait des contenus haineux ;
 
-#### • La reconnaissance de la responsabilité pénale des personnes morales et des éditeurs de presse ;
+- La reconnaissance de la responsabilité pénale des personnes morales et des éditeurs de presse ;
 
-#### • La possibilité pour l’employeur public de déposer plainte en lieu et place de l’agent victime d’une parole ou d’un acte raciste ou antisémite.
+- La possibilité pour l’employeur public de déposer plainte en lieu et place de l’agent victime d’une parole ou d’un acte raciste ou antisémite.
 
 #### Plusieurs dispositions du projet de loi comme du nouveau plan interministériel sont inspirées des recommandations issues du rapport produit dans le cadre des Assises de lutte contre l’antisémitisme réunies au printemps 2025.
 
@@ -1535,7 +1535,7 @@ Il peut s’agir :
 
 - De projets de recherche ;
 
-#### • D’enquêtes, testings et baromètres.
+- D’enquêtes, testings et baromètres.
 
 Si des difficultés demeurent, la qualité des statistiques publiques croisée à l’étude de sources académiques et associatives permettent d’avoir une vision assez nette de l’ampleur et de l’évolution du racisme, de l’antisémitisme et des discriminations dans notre pays. 1. Des actes antisémites toujours à un niveau exceptionnellement élevé.
 
@@ -2681,8 +2681,6 @@ La mobilisation de l’enseignement agricole autour des valeurs de la Républiqu
 - un plan de lutte et de prévention contre les violences et les discriminations. Ce plan, créé en 2017, est actuellement en cours de renouvellement (sortie prévue rentrée 2026)
 
 - un plan de lutte contre le harcèlement scolaire dans l’enseignement agricole a été initié en novembre 2023.
-
-•
 
 L’enjeu est de contribuer à former des citoyens, respectueux des valeurs de la République et de la laïcité et lever tous les stéréotypes qui traversent la société :
 

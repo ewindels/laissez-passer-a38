@@ -70,11 +70,11 @@ Dans le cadre de l’élaboration du projet de loi de finances, les prévisions 
 
 Cette révision est fondée sur les éléments d’information actuellement disponibles et qui ne l’étaient pas au moment de la préparation de la loi de finances pour 2005. Il s’agit essentiellement :
 
-♦ du montant, désormais connu, des recettes effectivement perçues en 2004 ;
+- du montant, désormais connu, des recettes effectivement perçues en 2004 ;
 
-♦ de l’analyse des recouvrements constatés en gestion 2005 au moment de l’élaboration du présent projet de loi ;
+- de l’analyse des recouvrements constatés en gestion 2005 au moment de l’élaboration du présent projet de loi ;
 
-♦ des données macro-économiques les plus récentes pour l’année 2004 (compte provisoire) et pour l’année 2005 (hypothèses révisées) ;
+- des données macro-économiques les plus récentes pour l’année 2004 (compte provisoire) et pour l’année 2005 (hypothèses révisées) ;
 
 <!-- tableau id=p006-t444 pages=6 -->
 ♦ de l’incidence sur les recettes de 2005 des textes législatifs et réglementaires adoptés depuis le vote des lois de finances initiale et rectificatives pour 2004.
@@ -210,31 +210,31 @@ Tableau récapitulatif des aménagements de droits
 | --- | --- | --- |
 |  | Recettes fiscales | -20.967.231 |
 | 1101 | Impôt sur le revenu | -1.498.000 |
-| › | ♦ Indexation des tranches du barème | -1.200.000 |
-| › | ♦ Amélioration du caractère incitatif de la PPE | -200.000 |
-| › | ♦ Rapprochement du taux de l’intérêt de retard et du taux des intérêts moratoires | -10.000 |
-| › | ♦ Provision pour investissement de 5 000 € pour l’acquisition d’immobilisations amortissables à l’exclusion des immeubles et des véhicules de tourisme, pratiquée par les entreprises industrielle, commerciale et artisanale autres que celles des secteurs du transport, de la production ou de la transformation de produits agricoles, la pêche et l’aquaculture (art 39 octies E du CGI)(article 10-I de la loi PME) | -108.000 |
-| › | ♦ Versement d’une prime exceptionnelle d’intéressement avant le 31/05/2005 dans la limite de 15% de l’intéressement 2004 ou 200 € par salarié. Déduction du résultat imposable de cette prime (incidence IR) et imposition de la part non versée sur un PEE (article 38 de la loi pour la confiance et la modernisation de l’économie) | 25.000 |
-| › | ♦ Exonération de plus-values immobilières des particuliers pour les cessions d’ immeubles réalisées avant le 31/12/2007 à des organismes HLM ou des SEM gérant des logements sociaux (article 34-I de la loi relative au développement des services à la personne et portant diverses mesures en faveur de la cohésion sociale) | -5.000 |
+| › | Indexation des tranches du barème | -1.200.000 |
+| › | Amélioration du caractère incitatif de la PPE | -200.000 |
+| › | Rapprochement du taux de l’intérêt de retard et du taux des intérêts moratoires | -10.000 |
+| › | Provision pour investissement de 5 000 € pour l’acquisition d’immobilisations amortissables à l’exclusion des immeubles et des véhicules de tourisme, pratiquée par les entreprises industrielle, commerciale et artisanale autres que celles des secteurs du transport, de la production ou de la transformation de produits agricoles, la pêche et l’aquaculture (art 39 octies E du CGI)(article 10-I de la loi PME) | -108.000 |
+| › | Versement d’une prime exceptionnelle d’intéressement avant le 31/05/2005 dans la limite de 15% de l’intéressement 2004 ou 200 € par salarié. Déduction du résultat imposable de cette prime (incidence IR) et imposition de la part non versée sur un PEE (article 38 de la loi pour la confiance et la modernisation de l’économie) | 25.000 |
+| › | Exonération de plus-values immobilières des particuliers pour les cessions d’ immeubles réalisées avant le 31/12/2007 à des organismes HLM ou des SEM gérant des logements sociaux (article 34-I de la loi relative au développement des services à la personne et portant diverses mesures en faveur de la cohésion sociale) | -5.000 |
 | 1301 | Impôt sur les sociétés | 879.000 |
-| › | ♦ Aménagement du crédit d’impôt recherche (CIR) | -10.000 |
-| › | ♦ Transformer l’imputabilité de l’IFA sur l’IS en déductibilité des charges | 500.000 |
-| › | ♦ Non déductibilité des provisions pour titres de participation à hauteur des plus-values latentes sur titres de même nature. Idem immeubles de placement. | 115.000 |
-| › | ♦ Réintégration au résultat imposable des emprunts TSDI (titres subordonnés à durée indéterminée) | 385.000 |
-| › | ♦ Rapprochement du taux de l’intérêt de retard et du taux des intérêts moratoires | -20.000 |
-| › | ♦ Crédit d’impôt en faveur du chef d’entreprise artisanale pour ses dépenses de formation (art 244 quater M du CGI) (art 3 de la loi PME) | -7.000 |
-| › | ♦ Suppression de la 1ère tranche de l’IFA (art 223 septies du CGI) (art 4 de la loi pour la confiance et la modernisation de l’économie) | -30.000 |
-| › | ♦ Réduction d’IS de : - 65% des versements effectués entre le 16/03/2005 et le 31/12/2005 à des organismes de recherche ou des PME innovantes ou du montant des dépenses de recherche confiée à ceux-ci ; - 25% du montant des souscriptions réalisées entre le 16/03/2005 et le 31/12/2005 au capital des PME innovantes ou dans des parts de FCPI (article 21 de la loi pour la confiance et la modernisation de l’économie) | -50.000 |
-| › | ♦ Versement d’une prime exceptionnelle d’intéressement avant le 31/05/2005 dans la limite de 15% de l’intéressement 2004 ou 200 € par salarié. Déduction du résultat imposable de cette prime (article 38 de la loi pour la confiance et la modernisation de l’économie) | 1.000 |
-| › | ♦ Imposition au taux réduit de 16,5% des plus-values immobilières réalisées avant le 31/12/2007 par des personnes morales à l’IS lors de la cession d’immeubles à des organismes HLM ou à des SEM gérant des logements sociaux (article 34- II de la loi relative au développement des services à la personne et portant diverses mesures en faveur de la cohésion sociale) | -5.000 |
+| › | Aménagement du crédit d’impôt recherche (CIR) | -10.000 |
+| › | Transformer l’imputabilité de l’IFA sur l’IS en déductibilité des charges | 500.000 |
+| › | Non déductibilité des provisions pour titres de participation à hauteur des plus-values latentes sur titres de même nature. Idem immeubles de placement. | 115.000 |
+| › | Réintégration au résultat imposable des emprunts TSDI (titres subordonnés à durée indéterminée) | 385.000 |
+| › | Rapprochement du taux de l’intérêt de retard et du taux des intérêts moratoires | -20.000 |
+| › | Crédit d’impôt en faveur du chef d’entreprise artisanale pour ses dépenses de formation (art 244 quater M du CGI) (art 3 de la loi PME) | -7.000 |
+| › | Suppression de la 1ère tranche de l’IFA (art 223 septies du CGI) (art 4 de la loi pour la confiance et la modernisation de l’économie) | -30.000 |
+| › | Réduction d’IS de : - 65% des versements effectués entre le 16/03/2005 et le 31/12/2005 à des organismes de recherche ou des PME innovantes ou du montant des dépenses de recherche confiée à ceux-ci ; - 25% du montant des souscriptions réalisées entre le 16/03/2005 et le 31/12/2005 au capital des PME innovantes ou dans des parts de FCPI (article 21 de la loi pour la confiance et la modernisation de l’économie) | -50.000 |
+| › | Versement d’une prime exceptionnelle d’intéressement avant le 31/05/2005 dans la limite de 15% de l’intéressement 2004 ou 200 € par salarié. Déduction du résultat imposable de cette prime (article 38 de la loi pour la confiance et la modernisation de l’économie) | 1.000 |
+| › | Imposition au taux réduit de 16,5% des plus-values immobilières réalisées avant le 31/12/2007 par des personnes morales à l’IS lors de la cession d’immeubles à des organismes HLM ou à des SEM gérant des logements sociaux (article 34- II de la loi relative au développement des services à la personne et portant diverses mesures en faveur de la cohésion sociale) | -5.000 |
 | 1407 | Taxe sur les locaux à usage de bureaux, les locaux commerciaux et de stockage | -130.000 |
-| › | ♦ Mesure de périmètre: transfert partiel de la taxe sur les locaux à usage de bureaux | -130.000 |
+| › | Mesure de périmètre: transfert partiel de la taxe sur les locaux à usage de bureaux | -130.000 |
 | 1409 | Taxe sur les salaires | -9.297.465 |
-| › | ♦ Mesure de périmètre: création de postes d’assistants d’éducation en remplacement des MI-SE | 9.000 |
-| › | ♦ Mesure de périmètre: transfert de personnel (enseignement supérieur) | 10.410 |
-| › | ♦ Mesure de périmètre: assujettissement des EPST à la taxe sur les salaires | 166.125 |
-| › | ♦ Transfert de recettes fiscales à la sécurité sociale | -9.408.000 |
-| › | ♦ Exonération de taxe sur les salaires des rémunérations des enseignants versées par les centres de formation des apprentis (art 231 bis R du CGI) (art 80 de la loi PME) | -75.000 |
+| › | Mesure de périmètre: création de postes d’assistants d’éducation en remplacement des MI-SE | 9.000 |
+| › | Mesure de périmètre: transfert de personnel (enseignement supérieur) | 10.410 |
+| › | Mesure de périmètre: assujettissement des EPST à la taxe sur les salaires | 166.125 |
+| › | Transfert de recettes fiscales à la sécurité sociale | -9.408.000 |
+| › | Exonération de taxe sur les salaires des rémunérations des enseignants versées par les centres de formation des apprentis (art 231 bis R du CGI) (art 80 de la loi PME) | -75.000 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -245,43 +245,43 @@ Tableau récapitulatif des aménagements de droits
 | Identifiant | Aménagement des droits 2006 | (en milliers d'euros) |
 | --- | --- | --- |
 | 1501 | Taxe intérieure sur les produits pétroliers | -325.966 |
-| › | ♦ Mesure de périmètre: transfert de TIPP aux régions | -325.966 |
+| › | Mesure de périmètre: transfert de TIPP aux régions | -325.966 |
 | 1601 | Taxe sur la valeur ajoutée | -5.779.695 |
-| › | ♦ Mesure de périmètre: régime de TVA des EPST | -374.695 |
-| › | ♦ Transfert de recettes fiscales à la sécurité sociale: TVA brute sur les produits pharmaceutiques | -2.880.000 |
-| › | ♦ Transfert de recettes fiscales à la sécurité sociale: TVA brute sur les tabacs | -2.525.000 |
+| › | Mesure de périmètre: régime de TVA des EPST | -374.695 |
+| › | Transfert de recettes fiscales à la sécurité sociale: TVA brute sur les produits pharmaceutiques | -2.880.000 |
+| › | Transfert de recettes fiscales à la sécurité sociale: TVA brute sur les tabacs | -2.525.000 |
 | 1702 | Mutations à titre onéreux de fonds de commerce | -5.000 |
-| › | ♦ Exonération partielle de DMTG (abattement de 50% porté à 75% sur la valeur de l’entreprise) pour les transmissions d’entreprises (art 787 B et 787 C du CGI) (art 28 de la loi PME) | -5.000 |
+| › | Exonération partielle de DMTG (abattement de 50% porté à 75% sur la valeur de l’entreprise) pour les transmissions d’entreprises (art 787 B et 787 C du CGI) (art 28 de la loi PME) | -5.000 |
 | 1705 | Mutations à titre gratuit entre vifs (donations) | 17.000 |
-| › | ♦ Prolongation ou aménagement des incitations aux transmissions anticipées de patrimoine | -40.000 |
-| › | ♦ Instaurer un abattement de 5 000 € pour les donations entre frères et soeurs ou en faveur des neveux/nièces | -10.000 |
-| › | ♦ Exonération des DMTG dans la limite de 30 000 € par ascendant pendant une période de 5 ans des dons consentis entre le 1er janvier 2006 et 31décembre 2010 pour la création ou la reprise de PME (art 790 A bis du CGI) (art 6 de la loi PME) | -3.000 |
-| › | ♦ Prorogation de la mesure "dons exceptionnels" ( loi pour le soutien à la consommation et à l’investissement art. 1) du 1/06/2005 au 31/12/2005 et réhaussement du plafond d’exonération de 20.000 € à 30.000 € à compter du 8/02/2005 (art 35 de la loi pour la confiance et la modernisation de l’économie) | 70.000 |
+| › | Prolongation ou aménagement des incitations aux transmissions anticipées de patrimoine | -40.000 |
+| › | Instaurer un abattement de 5 000 € pour les donations entre frères et soeurs ou en faveur des neveux/nièces | -10.000 |
+| › | Exonération des DMTG dans la limite de 30 000 € par ascendant pendant une période de 5 ans des dons consentis entre le 1er janvier 2006 et 31décembre 2010 pour la création ou la reprise de PME (art 790 A bis du CGI) (art 6 de la loi PME) | -3.000 |
+| › | Prorogation de la mesure "dons exceptionnels" ( loi pour le soutien à la consommation et à l’investissement art. 1) du 1/06/2005 au 31/12/2005 et réhaussement du plafond d’exonération de 20.000 € à 30.000 € à compter du 8/02/2005 (art 35 de la loi pour la confiance et la modernisation de l’économie) | 70.000 |
 | 1706 | Mutations à titre gratuit par décès | -30.000 |
-| › | ♦ Instaurer un abattement de 5 000 € pour les successions entre frères et soeurs | -30.000 |
+| › | Instaurer un abattement de 5 000 € pour les successions entre frères et soeurs | -30.000 |
 | 1714 | Taxe spéciale sur les conventions d’assurance | -109.600 |
-| › | ♦ Mesure de périmètre: transfert de TCA aux départements | -109.600 |
+| › | Mesure de périmètre: transfert de TCA aux départements | -109.600 |
 | 1741 | Taxe sur les primes d’assurance automobile | -1.030.000 |
-| › | ♦ Transfert de recettes fiscales à la sécurité sociale | -1.030.000 |
+| › | Transfert de recettes fiscales à la sécurité sociale | -1.030.000 |
 | 1722 | Taxe sur les véhicules de société | 118.495 |
-| › | ♦ Aménager le barème de la TVS à des fins de financement de la suppression de la vignette et de renforcer les incitations environnementales de la TVS. | 118.495 |
+| › | Aménager le barème de la TVS à des fins de financement de la suppression de la vignette et de renforcer les incitations environnementales de la TVS. | 118.495 |
 | 1725 | Permis de chasser | -7.000 |
-| › | ♦ Mesure de périmètre: affectation du droit permis de chasser à l’Office national de la chasse et de la faune sauvage (ONCFS) | -7.000 |
+| › | Mesure de périmètre: affectation du droit permis de chasser à l’Office national de la chasse et de la faune sauvage (ONCFS) | -7.000 |
 | 1742 | Taxe sur les contributions patronales au financement de la prévoyance complémentaire | -520.000 |
-| › | ♦ Transfert de recettes fiscales à la sécurité sociale | -520.000 |
+| › | Transfert de recettes fiscales à la sécurité sociale | -520.000 |
 | 1753 | Autres taxes intérieures | -170.000 |
-| › | ♦ Mesure de périmètre: affectation de la TICGN à l’ADEME | -170.000 |
+| › | Mesure de périmètre: affectation de la TICGN à l’ADEME | -170.000 |
 | 1754 | Autres droits et recettes accessoires | -28.000 |
-| › | ♦ Mesure de périmètre: affectation partielle de la taxe de francisation des navires au conservatoire du littoral | -28.000 |
+| › | Mesure de périmètre: affectation partielle de la taxe de francisation des navires au conservatoire du littoral | -28.000 |
 | 1761 | Taxe et droits de consommation sur les tabacs | -314.000 |
-| › | ♦ Mesure de périmètre: affectation d’une part des droits tabacs au FNAL | -140.000 |
-| › | ♦ Mesure de périmètre: affectation d’une part des droits tabacs à l’ENIM | -174.000 |
+| › | Mesure de périmètre: affectation d’une part des droits tabacs au FNAL | -140.000 |
+| › | Mesure de périmètre: affectation d’une part des droits tabacs à l’ENIM | -174.000 |
 | 1772 | Taxe sur les concessionnaires d’autoroutes | -510.000 |
-| › | ♦ Mesure de périmètre: affectation à l’AFITF | -510.000 |
+| › | Mesure de périmètre: affectation à l’AFITF | -510.000 |
 | 1762 | Droit de circulation sur les vins, cidres, poirés et hydromels | -125.000 |
-| › | ♦ Transfert de recettes fiscales à la sécurité sociale | -125.000 |
+| › | Transfert de recettes fiscales à la sécurité sociale | -125.000 |
 | 1763 | Droit de consommation sur les produits intermédiaires | -126.000 |
-| › | ♦ Transfert de recettes fiscales à la sécurité sociale | -126.000 |
+| › | Transfert de recettes fiscales à la sécurité sociale | -126.000 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -292,73 +292,73 @@ Tableau récapitulatif des aménagements de droits
 | Identifiant | Aménagement des droits 2006 |  |
 | --- | --- | --- |
 | 1764 | Droit de consommation sur les alcools | -1.908.000 |
-| › | ♦ Transfert de recettes fiscales à la sécurité sociale | -1.908.000 |
+| › | Transfert de recettes fiscales à la sécurité sociale | -1.908.000 |
 | 1765 | Droit sur les bières et les boissons non alcoolisées | -378.000 |
-| › | ♦ Transfert de recettes fiscales à la sécurité sociale | -378.000 |
+| › | Transfert de recettes fiscales à la sécurité sociale | -378.000 |
 | 1758 | Droit de licence sur la rémunération des débitants de tabacs | 310.000 |
-|  | ♦ Mesure de périmètre: budgétisation du compte de tiers débitants de tabacs | 310.000 |
+|  | Mesure de périmètre: budgétisation du compte de tiers débitants de tabacs | 310.000 |
 |  | Remboursements et dégrèvements | 626.000 |
 | 200-01-01 | PPE | 300.000 |
-| › | ♦ Amélioration du caractère incitatif de la PPE | 300.000 |
+| › | Amélioration du caractère incitatif de la PPE | 300.000 |
 | 200-02-03 | Impôt sur le revenu et contributions sociales - Versements en application des conventions fiscales bilatérales | 92.000 |
-| › | ♦ Mesure de périmètre: affectation de crédits du chapitre 42-07 | 92.000 |
+| › | Mesure de périmètre: affectation de crédits du chapitre 42-07 | 92.000 |
 | 200-03-01 | Impôt sur les sociétés - Restitutions de crédits d’impôt, ou de taxe déductible | 2.376 |
-| › | ♦ Aménagement du crédit d’impôt recherche (CIR) | 2.160 |
-| › | ♦ Crédit d’impôt en faveur du chef d’entreprise artisanale pour ses dépenses de formation (art 244 quater M du CGI) (art 3 de la loi PME) | 216 |
+| › | Aménagement du crédit d’impôt recherche (CIR) | 2.160 |
+| › | Crédit d’impôt en faveur du chef d’entreprise artisanale pour ses dépenses de formation (art 244 quater M du CGI) (art 3 de la loi PME) | 216 |
 | 200-03-02 | Impôt sur les sociétés - Restitutions d’excédents d’acomptes | 30.624 |
-| › | ♦ Aménagement du crédit d’impôt recherche (CIR) | 27.839 |
-| › | ♦ Crédit d’impôt en faveur du chef d’entreprise artisanale pour ses dépenses de formation (art 244 quater M du CGI) (art 3 de la loi PME) | 2.785 |
+| › | Aménagement du crédit d’impôt recherche (CIR) | 27.839 |
+| › | Crédit d’impôt en faveur du chef d’entreprise artisanale pour ses dépenses de formation (art 244 quater M du CGI) (art 3 de la loi PME) | 2.785 |
 | 200-04-04 | Taxe sur la valeur ajoutée - Versements en application de conventions fiscales bilatérales | 135.250 |
-| › | ♦ Mesure de périmètre: réaffectation du compte de partage de Monaco | 135.250 |
+| › | Mesure de périmètre: réaffectation du compte de partage de Monaco | 135.250 |
 | 200-05-11 | Produits et remboursements divers (dont ceux sur la contribution des organismes aux retraites de leurs personnels soumis au régime général des pensions, dont compte de partage de Monaco en 2005) | -135.250 |
-| › | ♦ Mesure de périmètre: réaffectation du compte de partage de Monaco | -135.250 |
+| › | Mesure de périmètre: réaffectation du compte de partage de Monaco | -135.250 |
 | 200-05-15 | Intérêts moratoires | 145.000 |
-| › | ♦ Mesure de périmètre: affectation de crédits du chapitre 15-03 | 145.000 |
+| › | Mesure de périmètre: affectation de crédits du chapitre 15-03 | 145.000 |
 | 200-05-16 | Remises de débets | 56.000 |
-|  | ♦ Mesure de périmètre: affectation de crédits du chapitre 15-06 | 56.000 |
+|  | Mesure de périmètre: affectation de crédits du chapitre 15-06 | 56.000 |
 |  | Recettes non fiscales | -13.372.170 |
 | 2114 | Produits des jeux exploités par la Française des jeux | 80.000 |
-|  | ♦ Suppression du Fonds National pour le Développement du Sport | 80.000 |
+|  | Suppression du Fonds National pour le Développement du Sport | 80.000 |
 | 2211 | Produit de la cession d’éléments du patrimoine immobilier de l’État | -340.000 |
-|  | ♦ Affectation de 85% du produit des cessions d’éléments du patrimoine immobilier de l’Etat au Compte d’Affectation Spéciale "Gestion du patrimoine immobilier de l’Etat" | -340.000 |
+|  | Affectation de 85% du produit des cessions d’éléments du patrimoine immobilier de l’Etat au Compte d’Affectation Spéciale "Gestion du patrimoine immobilier de l’Etat" | -340.000 |
 | 2209 | Paiement par les administrations de leurs loyers budgétaires | 23.760 |
-|  | ♦ Paiement par les administrations de leurs loyers budgétaires | 23.760 |
+|  | Paiement par les administrations de leurs loyers budgétaires | 23.760 |
 | 2312 | Produit des amendes forfaitaires de la police de la circulation | -180.000 |
-|  | ♦ Affectation d’une partie du produit des amendes liées au contrôle systématisé automatique à l’Agence de Financement des Infrastructures de Transport de France et au Compte d’Affectation Spéciale "Contrôle et sanction automatisés des infractions au code de la route" | -180.000 |
+|  | Affectation d’une partie du produit des amendes liées au contrôle systématisé automatique à l’Agence de Financement des Infrastructures de Transport de France et au Compte d’Affectation Spéciale "Contrôle et sanction automatisés des infractions au code de la route" | -180.000 |
 | 2313 | Produit des autres amendes et condamnations pécuniaires | -60.000 |
-|  | ♦ Affectation d’une partie du produit des amendes liées au contrôle systématisé automatique à l’Agence de Financement des Infrastructures de Transport de France et au Compte d’Affectation Spéciale "Contrôle et sanction automatisés des infractions au code de la route" | -60.000 |
+|  | Affectation d’une partie du produit des amendes liées au contrôle systématisé automatique à l’Agence de Financement des Infrastructures de Transport de France et au Compte d’Affectation Spéciale "Contrôle et sanction automatisés des infractions au code de la route" | -60.000 |
 | 2343 | Part de la taxe de l’aviation civile affectée au budget de l’Etat | 80.680 |
-|  | ♦ Budgétisation du CAS de l’aviation civile | 80.680 |
+|  | Budgétisation du CAS de l’aviation civile | 80.680 |
 | 2345 | Produit de la taxe sur certaines dépenses publicitaires | 29.000 |
-|  | ♦ Budgétisation du Compte d’Affectation Spéciale "Fonds de Modernisation de la Presse" | 29.000 |
+|  | Budgétisation du Compte d’Affectation Spéciale "Fonds de Modernisation de la Presse" | 29.000 |
 | 2411 | Intérêts versés par divers services de l’Etat ou organismes gérant des services publics au titre des avances | 0 |
-|  | ♦ Affectation des recettes en atténuation des charges de la dette et des frais de trésorerie au compte de commerce relatif à la gestion de la dette | 0 |
+|  | Affectation des recettes en atténuation des charges de la dette et des frais de trésorerie au compte de commerce relatif à la gestion de la dette | 0 |
 | 2501 | Retenues pour pensions civiles et militaires (part agent) | -4.622.000 |
-|  | ♦ Affectation des retenues pour pensions civiles et militaires (part agent) au Compte d’Affectation Spéciale "Pensions" | -4.622.000 |
+|  | Affectation des retenues pour pensions civiles et militaires (part agent) au Compte d’Affectation Spéciale "Pensions" | -4.622.000 |
 | 2502 | Contributions aux charges de pensions de France Télécom | -1.283.000 |
-|  | ♦ Affectation de la Contribution de France Télécom (charges de pensions) au Compte d’affectation Spéciale "Pensions" | -1.283.000 |
+|  | Affectation de la Contribution de France Télécom (charges de pensions) au Compte d’affectation Spéciale "Pensions" | -1.283.000 |
 | 2507 | Contribution de diverses administrations au Fonds spécial de retraite des ouvriers des établissements industriels de l’Etat | -15.000 |
-|  | ♦ Affectation des contributions au Fonds de retraites des ouvriers des établissements industriels de l’Etat au Compte d’Affectation Spéciale "Pensions" | -15.000 |
+|  | Affectation des contributions au Fonds de retraites des ouvriers des établissements industriels de l’Etat au Compte d’Affectation Spéciale "Pensions" | -15.000 |
 | 2508 | Contributions aux charges de pensions de La Poste | -3.104.000 |
-|  | ♦ Affectation des contributions des charges de pensions de la Poste au Compte d’Affectation Spéciale "Pensions" | -3.104.000 |
+|  | Affectation des contributions des charges de pensions de la Poste au Compte d’Affectation Spéciale "Pensions" | -3.104.000 |
 | 2509 | Contributions aux charges de pensions de divers organismes publics ou semi-publics | -837.000 |
-|  | ♦ Affectation des contributions des charges de pensions de divers organismes publics ou semi-publics au Compte d’Affectation Spéciale "Pensions" | -837.000 |
+|  | Affectation des contributions des charges de pensions de divers organismes publics ou semi-publics au Compte d’Affectation Spéciale "Pensions" | -837.000 |
 | 2799 | Opérations diverses | -1.000 |
-|  | ♦ Affectation des contributions au Fonds de Solidarité Vieillesse au Compte d’Affectation Spéciale "Pensions" | -1.000 |
+|  | Affectation des contributions au Fonds de Solidarité Vieillesse au Compte d’Affectation Spéciale "Pensions" | -1.000 |
 | 2805 | Recettes accidentelles à différents titres | -50.000 |
-|  | ♦ Affectation des reversements de la Caisse Nationale d’Assurance Vieillesse et de l’IRCANTEC au Compte d’Affectation Spéciale "Pensions" | -50.000 |
+|  | Affectation des reversements de la Caisse Nationale d’Assurance Vieillesse et de l’IRCANTEC au Compte d’Affectation Spéciale "Pensions" | -50.000 |
 | 2806 | Recettes en atténuation des charges de la dette et des frais de trésorerie | -2.739.500 |
-|  | ♦ Affectation des recettes en atténuation des charges de la dette et des frais de trésorerie au compte de commerce relatif à la gestion de la dette | -2.739.500 |
+|  | Affectation des recettes en atténuation des charges de la dette et des frais de trésorerie au compte de commerce relatif à la gestion de la dette | -2.739.500 |
 | 2818 | Versements de l’établissement public prévu à l’article 46 de la loi de finances pour 1997 (n° 96-1181 du 30 décembre 1996) | -359.000 |
-|  | ♦ Affectation du versement de l’établissement chargé de la soulte de France Télécom au Compte d’Affectation Spéciale "Pensions" | -359.000 |
+|  | Affectation du versement de l’établissement chargé de la soulte de France Télécom au Compte d’Affectation Spéciale "Pensions" | -359.000 |
 | 2899 | Recettes diverses | 4.890 |
-|  | ♦ Budgétisation des fonds de concours relatifs aux missions Sécurité sanitaire et Recherche et enseignement supérieur du Ministère de l’Agriculture | 4.890 |
+|  | Budgétisation des fonds de concours relatifs aux missions Sécurité sanitaire et Recherche et enseignement supérieur du Ministère de l’Agriculture | 4.890 |
 |  | Prélèvements sur les recettes de l'Etat | 293.127 |
 | 3101 | Prélèvement sur les recettes de l’Etat au titre de la dotation globale de fonctionnement | 153.127 |
-|  | ♦ Majoration de la DGF au titre de la réforme de la DGE | 143.127 |
-|  | ♦ Majoration de la DGF au titre du régime de retraite des sapeurs pompiers volontaires | 10.000 |
+|  | Majoration de la DGF au titre de la réforme de la DGE | 143.127 |
+|  | Majoration de la DGF au titre du régime de retraite des sapeurs pompiers volontaires | 10.000 |
 | 3107 | Prélèvement sur les recettes de l’Etat au titre de la compensation d’exonérations relatives à la fiscalité locale | 140.000 |
-|  | ♦ Compensation de l’exonération de 20% de la part communale de la taxe foncière sur les propriétés non bâties (TFPNB) en faveur des agriculteurs exploitants | 140.000 |
+|  | Compensation de l’exonération de 20% de la part communale de la taxe foncière sur les propriétés non bâties (TFPNB) en faveur des agriculteurs exploitants | 140.000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -399,23 +399,23 @@ Tableau récapitulatif des aménagements de droits
 
 L’impôt sur le revenu est un impôt sur rôles. Pour les impôts perçus par voie de rôle, il convient de distinguer l’émission des rôles du recouvrement effectif. Ainsi en 2006 seront émis des rôles au titre des revenus imposables de 2005 mais également des rôles au titre des revenus antérieurs à l’année 2005. Les recouvrements de rôles en 2006 porteront sur :
 
-♦ les rôles émis entre le 1er janvier 2006 et le 31 octobre 2006, et une partie seulement des rôles émis après le 1er novembre 2006 ;
+- les rôles émis entre le 1er janvier 2006 et le 31 octobre 2006, et une partie seulement des rôles émis après le 1er novembre 2006 ;
 
-♦ une part importante des rôles émis en 2005 et non recouvrés en 2005 ;
+- une part importante des rôles émis en 2005 et non recouvrés en 2005 ;
 
-♦ les rôles émis avant 2005 dont le recouvrement s’avère difficile. Les dégrèvements (effectués d’office ou sur réclamation des contribuables) sont retracés en crédits dans le programme « Remboursements et dégrèvements » et font l’objet d’une analyse dans le présent « voies et moyens ». Mode d’évaluation
+- les rôles émis avant 2005 dont le recouvrement s’avère difficile. Les dégrèvements (effectués d’office ou sur réclamation des contribuables) sont retracés en crédits dans le programme « Remboursements et dégrèvements » et font l’objet d’une analyse dans le présent « voies et moyens ». Mode d’évaluation
 
 -Émission des rôles Les émissions de rôles en 2006 au titre de l’impôt sur le revenu (hormis la contribution sur les revenus locatifs) sont évaluées à 56,5 Md€ (dont 0,51 Md€ au titre de la contribution sur les revenus locatifs), y compris l’incidence des aménagements de droits proposés dans le PLF 2006. Cette estimation résulte de l’exploitation de modèles de simulation statistique, fondés sur des échantillons de déclarations et sur une application reproduisant le calcul de l’impôt. Les paramètres tiennent notamment compte d’hypothèses macroéconomiques d’évolution des revenus catégoriels, au premier rang desquels les salaires. Elles se décomposent de la manière suivante :
 
-♦ montant des rôles émis en 2006 au titre des revenus perçus en 2005 soit 53,2 Md€ (dont 0,51 Md€ au titre de la contribution sur les revenus locatifs) qui se présentent à la hausse de 3,4 % par rapport aux émissions correspondant aux revenus perçus en 2004 (évolution imputable notamment aux hypothèses macro-économiques) ;
+- montant des rôles émis en 2006 au titre des revenus perçus en 2005 soit 53,2 Md€ (dont 0,51 Md€ au titre de la contribution sur les revenus locatifs) qui se présentent à la hausse de 3,4 % par rapport aux émissions correspondant aux revenus perçus en 2004 (évolution imputable notamment aux hypothèses macro-économiques) ;
 
-♦ montant des rôles à émettre en 2006 au titre des années antérieures soit 3,3 Mds€. Depuis 2001, de nouvelles modalités techniques permettent d’éviter des émissions complémentaires en N+1.
+- montant des rôles à émettre en 2006 au titre des années antérieures soit 3,3 Mds€. Depuis 2001, de nouvelles modalités techniques permettent d’éviter des émissions complémentaires en N+1.
 
 -Recouvrement des rôles Le calcul des recouvrements pour 2006 tient compte :
 
-♦ des résultats de la première émission effectuée en 2005, des émissions prévisibles pour la deuxième émission 2005 ainsi que de celles prévisibles en 2006, et plus particulièrement de la part des émissions au titre des revenus perçus en 2005 dont la date de limite de paiement interviendra avant la fin de l’année 2006. Les émissions majorables dans l’année représentent près de 98 % pour l’ensemble des rôles émis en 2006 sur titres courants et antérieurs,
+- des résultats de la première émission effectuée en 2005, des émissions prévisibles pour la deuxième émission 2005 ainsi que de celles prévisibles en 2006, et plus particulièrement de la part des émissions au titre des revenus perçus en 2005 dont la date de limite de paiement interviendra avant la fin de l’année 2006. Les émissions majorables dans l’année représentent près de 98 % pour l’ensemble des rôles émis en 2006 sur titres courants et antérieurs,
 
-♦ d’un ensemble de taux de recouvrement estimés à partir des taux constatés dans le passé :
+- d’un ensemble de taux de recouvrement estimés à partir des taux constatés dans le passé :
 
 sur l’ensemble des rôles émis et majorables en 2006 au titre des revenus de 2005, 2004 et antérieurs (95,6 %) ;
 
@@ -451,23 +451,23 @@ Effet des mesures du présent projet de loi de finances pour 2006
 
 Aménagement des droits -1.498.000
 
-♦ Indexation des tranches du barème -1.200.000
+- Indexation des tranches du barème -1.200.000
 
-♦ Amélioration du caractère incitatif de la PPE -200.000
+- Amélioration du caractère incitatif de la PPE -200.000
 
-♦ Rapprochement du taux de l’intérêt de retard et du taux des intérêts moratoires -10.000
+- Rapprochement du taux de l’intérêt de retard et du taux des intérêts moratoires -10.000
 
 -108.000
 
-♦ Provision pour investissement de 5 000 € pour l’acquisition d’immobilisations amortissables à l’exclusion des immeubles et des véhicules de tourisme, pratiquée par les entreprises industrielle, commerciale et artisanale autres que celles des secteurs du transport, de la production ou de la transformation de produits agricoles, la pêche et l’aquaculture (art 39 octies E du CGI)(article 10-I de la loi PME)
+- Provision pour investissement de 5 000 € pour l’acquisition d’immobilisations amortissables à l’exclusion des immeubles et des véhicules de tourisme, pratiquée par les entreprises industrielle, commerciale et artisanale autres que celles des secteurs du transport, de la production ou de la transformation de produits agricoles, la pêche et l’aquaculture (art 39 octies E du CGI)(article 10-I de la loi PME)
 
-♦ Versement d’une prime exceptionnelle d’intéressement avant le 31/05/2005 dans la limite de 15% de l’intéressement 2004 ou 200 € par salarié. Déduction du résultat imposable de cette prime (incidence IR) et imposition de la part non versée sur un PEE (article 38 de la loi pour la confiance et la modernisation de l’économie)
+- Versement d’une prime exceptionnelle d’intéressement avant le 31/05/2005 dans la limite de 15% de l’intéressement 2004 ou 200 € par salarié. Déduction du résultat imposable de cette prime (incidence IR) et imposition de la part non versée sur un PEE (article 38 de la loi pour la confiance et la modernisation de l’économie)
 
 25.000
 
 -5.000
 
-♦ Exonération de plus-values immobilières des particuliers pour les cessions d’ immeubles réalisées avant le 31/12/2007 à des organismes HLM ou des SEM gérant des logements sociaux (article 34-I de la loi relative au développement des services à la personne et portant diverses mesures en faveur de la cohésion sociale)
+- Exonération de plus-values immobilières des particuliers pour les cessions d’ immeubles réalisées avant le 31/12/2007 à des organismes HLM ou des SEM gérant des logements sociaux (article 34-I de la loi relative au développement des services à la personne et portant diverses mesures en faveur de la cohésion sociale)
 
 Effet de l'incidence en 2006 des mesures prises antérieurement
 
@@ -475,63 +475,63 @@ Autres facteurs de variation ayant une incidence en 2006 -456.000
 
 Mesures de la loi relative au développement des territoires ruraux
 
-♦ Réduction d’impôt ZRR (art 199 decies E) : pour les logements neufs ou en l’état futur d’achèvement acquis ou achevés à compter du 01/01/2005 prolongation de la RI jusqu’au 31/12/2010 et étalement de la RI sur 6 ans au lieu de 4 ans (article 20-I-A-1° et 2°)
+- Réduction d’impôt ZRR (art 199 decies E) : pour les logements neufs ou en l’état futur d’achèvement acquis ou achevés à compter du 01/01/2005 prolongation de la RI jusqu’au 31/12/2010 et étalement de la RI sur 6 ans au lieu de 4 ans (article 20-I-A-1° et 2°)
 
 2.000
 
 -1.000
 
-♦ Augmentation de 6% à 40% du taux de la déduction forfaitaire pour les loyers des logements neufs situés en ZRR éligibles au dispositif de Robien acquis à compter du 01/01/2004 (art 31-I du CGI) (article 100)
+- Augmentation de 6% à 40% du taux de la déduction forfaitaire pour les loyers des logements neufs situés en ZRR éligibles au dispositif de Robien acquis à compter du 01/01/2004 (art 31-I du CGI) (article 100)
 
 Mesures de la loi de programmation pour la cohésion sociale
 
-♦ Relèvement du plafond de la limite d’exonération de l’impôt sur le revenu des salaires versés aux apprentis dans les limites d’un SMIC annuel  (art. 81 bis)(article 26)
+- Relèvement du plafond de la limite d’exonération de l’impôt sur le revenu des salaires versés aux apprentis dans les limites d’un SMIC annuel (art. 81 bis)(article 26)
 
 -11.000
 
-♦ Favoriser le développement des logements loués à des associations d’insertion, y compris par le biais de SCPI en relevant le taux de la déduction forfaitaire de 6% à 40% applicable dans le cadre du dispositif d’amortissement fiscal d’aide à l’investissement locatif privé (article 109)
+- Favoriser le développement des logements loués à des associations d’insertion, y compris par le biais de SCPI en relevant le taux de la déduction forfaitaire de 6% à 40% applicable dans le cadre du dispositif d’amortissement fiscal d’aide à l’investissement locatif privé (article 109)
 
 -2.000
 
 -48.000
 
-♦ Réduction d’impôt pour les dons versés aux œuvres reconnues d’utilité publique ou fiscalement assimilées portée de 60 % à 66 % (art. 200 du CGI) à compter de l’imposition des revenus 2005 (article 127)
+- Réduction d’impôt pour les dons versés aux œuvres reconnues d’utilité publique ou fiscalement assimilées portée de 60 % à 66 % (art. 200 du CGI) à compter de l’imposition des revenus 2005 (article 127)
 
-♦ Réduction d’impôt pour les dons versés au profit d’organismes sans but lucratif qui procèdent à la fourniture gratuite de repas à des personnes en difficulté est portée de 66 % à 75 % dans la limite de 470 € (art. 200 du CGI) à compter de l’imposition des revenus 2005 (article 127)
+- Réduction d’impôt pour les dons versés au profit d’organismes sans but lucratif qui procèdent à la fourniture gratuite de repas à des personnes en difficulté est portée de 66 % à 75 % dans la limite de 470 € (art. 200 du CGI) à compter de l’imposition des revenus 2005 (article 127)
 
 -13.000
 
 Mesures de la loi de finances pour 2005
 
-♦ Réduction d’impôt pour déclaration électronique (article 4) -8.000
+- Réduction d’impôt pour déclaration électronique (article 4) -8.000
 
 30.000
 
-♦ Aménagement du régime fiscal applicable aux partenaires liés par un pacte civil de solidarité (PACS) (article 8)
+- Aménagement du régime fiscal applicable aux partenaires liés par un pacte civil de solidarité (PACS) (article 8)
 
-♦ Exonération d’IR des indemnités versées aux victimes professionnelles ou non d’une pathologie liée à l’amiante (article 9)
+- Exonération d’IR des indemnités versées aux victimes professionnelles ou non d’une pathologie liée à l’amiante (article 9)
 
 -5.000
 
-♦ Déduction totale du salaire du conjoint pour les adhérents des centres et associations de gestion agrées et revalorisation de la limite de 2 600 € à 13 800 € pour les non adhérents pour les exercices ouverts à compter du 1er janvier 2005 (art 154 du C.G.I) (article 12)
+- Déduction totale du salaire du conjoint pour les adhérents des centres et associations de gestion agrées et revalorisation de la limite de 2 600 € à 13 800 € pour les non adhérents pour les exercices ouverts à compter du 1er janvier 2005 (art 154 du C.G.I) (article 12)
 
 -34.000
 
 10.000
 
-♦ Mesure anti-délocalisation : crédit de taxe professionnelle pour le maintien de l’activité dans les zones d’emploi en grande difficulté face aux délocalisations (article 28)
+- Mesure anti-délocalisation : crédit de taxe professionnelle pour le maintien de l’activité dans les zones d’emploi en grande difficulté face aux délocalisations (article 28)
 
-♦ Renforcement du dégrèvement TP en faveur des entreprises disposant de véhicules routiers ou d’autocars (dégrèvement de 244 € pour 2004 et 366 € pour 2005) (article 29)
+- Renforcement du dégrèvement TP en faveur des entreprises disposant de véhicules routiers ou d’autocars (dégrèvement de 244 € pour 2004 et 366 € pour 2005) (article 29)
 
 1.000
 
-♦ Prorogation et aménagement du remboursement partiel de la TIPP applicable au gazole utilisé par les entreprises de transport routier de marchandises. Incidence en matière d’impôt sur le revenu (article 30)
+- Prorogation et aménagement du remboursement partiel de la TIPP applicable au gazole utilisé par les entreprises de transport routier de marchandises. Incidence en matière d’impôt sur le revenu (article 30)
 
 -1.000
 
 -1.000
 
-♦ Octroi d’une avance sur les demandes de remboursement de la TIPP sur le gazole au titre des consommations totales réalisées au cours du premier semestre 2004 pour les véhicules routiers de
+- Octroi d’une avance sur les demandes de remboursement de la TIPP sur le gazole au titre des consommations totales réalisées au cours du premier semestre 2004 pour les véhicules routiers de
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
@@ -717,11 +717,11 @@ Mode d’évaluation
 
 Pour la perception de l’impôt sur les sociétés, les sociétés versent quatre acomptes en février, mai, août et novembre payables avant le 15 du mois suivant. L’ensemble des acomptes est déterminé d’après le résultat du dernier exercice clos et calculé sur le bénéfice imposable. La liquidation de l’impôt est faite par la société sans démarche préalable et ce solde est exigible en principe le jour de l’expiration du délai légal de déclaration. Il est calculé après déduction des acomptes payés pendant la période servant de base aux impositions et après prise en compte de l’impôt dû sur les plus-values à long terme, des régularisations au titre des sommes réputées distribuées et des déductions fiscales liées à la créance née du report en arrière des déficits, au crédit d’impôt pour dépenses de recherche et assimilées, et crédits d’impôt attachés aux revenus de valeurs mobilières. En outre, le complément d’impôt à verser qui apparaît le cas échéant à la suite du contrôle de la liquidation effectué par le service des impôts est recouvré par voie d’avis de mise en recouvrement à compter du 1er novembre 2004 (figurant dans la prévision des recouvrements des autres impôts directs perçus par voie de rôles à hauteur de 2,2 Mds€ en 2006). Enfin, si le montant des acomptes versés est supérieur à celui de l’impôt dû, l’excédent est remboursé. Le remboursement est imputé sur le programme « Remboursements et dégrèvements d’État », au niveau de l’action « Impôt sur les sociétés » et de la sous-action « IS- Restitutions d’excédents d’acomptes » et figure également dans la partie « II. Remboursements et dégrèvements » du présent « Voies et moyens ». L’imposition forfaitaire annuelle, et les crédits d’impôt attachés aux revenus de valeurs mobilières ne peuvent donner lieu à restitution. L’imposition forfaitaire annuelle reste néanmoins imputable sur l’impôt sur les sociétés des deux années suivantes. La créance éventuelle née du report en arrière des déficits est remboursée au terme des cinq années suivant celle de la clôture de l’exercice au titre duquel l’option a été exercée, à hauteur du montant non imputé sur l’impôt sur les sociétés. Ce remboursement, ainsi que ceux liés aux montants non imputés sur l’impôt sur les sociétés au titre des autres crédits d’impôt remboursables sont également comptabilisés dans  le programme « Remboursements et dégrèvements d’Etat », au niveau de l’action « Impôt sur les sociétés » et de la sous-action « IS-Restitutions de crédits d’impôt ou de taxe déductible ». En 2006, les sociétés auront à verser :
 
-♦ La liquidation de l’impôt 2005 s’effectuant après déduction des acomptes versés en 2005 imputables sur l’impôt dû au titre de l’exercice 2005. Ces derniers sont calculés au taux d’imposition de 33,33 % après prise en compte des autres éléments de liquidation. Cette  liquidation de l’impôt dû au titre de l’année 2005 est opérée en général le 15 avril 2006 (pour les sociétés clôturant leur exercice au 31 décembre). Il permet également de procéder à la liquidation de la contribution de 1,5 % pour lesquelles des acomptes ont été versés en décembre,
+- La liquidation de l’impôt 2005 s’effectuant après déduction des acomptes versés en 2005 imputables sur l’impôt dû au titre de l’exercice 2005. Ces derniers sont calculés au taux d’imposition de 33,33 % après prise en compte des autres éléments de liquidation. Cette liquidation de l’impôt dû au titre de l’année 2005 est opérée en général le 15 avril 2006 (pour les sociétés clôturant leur exercice au 31 décembre). Il permet également de procéder à la liquidation de la contribution de 1,5 % pour lesquelles des acomptes ont été versés en décembre,
 
-♦ Quatre acomptes correspondant globalement à 33,33 % du bénéfice déclaré au titre de l’exercice 2005 (le premier acompte – exigible le 20 février et majorable le 15 mars - est cependant calculé sur la base du bénéfice réalisé en 2004) ;
+- Quatre acomptes correspondant globalement à 33,33 % du bénéfice déclaré au titre de l’exercice 2005 (le premier acompte – exigible le 20 février et majorable le 15 mars - est cependant calculé sur la base du bénéfice réalisé en 2004) ;
 
-♦ Les petites et moyennes entreprises (entreprises réalisant moins de 7,63 M€ de chiffre d’affaires hors taxes), bénéficient d’un taux réduit de 15 %, dans la limite d’un bénéfice imposable de 38 120 € par période de 12 mois ; Afin d’évaluer les recettes 2005 et 2006, le bénéfice fiscal 2004 est reconstitué à partir de l’observation des acomptes versés en 2004 et du solde 2005. Le bénéfice fiscal 2005 est ensuite projeté à partir d’indicateurs macro-économiques, ce qui permet d’estimer le solde et les acomptes 2006. Cette prévision est néanmoins affectée de fortes incertitudes : d’une part, l’évolution du bénéfice fiscal n’apparaît que faiblement corrélée, sur le passé, avec les indicateurs économiques disponibles (excédent brut d’exploitation, revenu d’entreprise…), d’autre part, la faculté offerte aux entreprises de moduler les acomptes qu’elles versent rend plus difficile encore la prévision de recouvrement annuel. De façon générale, le mécanisme d’acomptes et solde vient démultiplier l’effet sur l’impôt recouvré d’une variation du bénéfice fiscal.
+- Les petites et moyennes entreprises (entreprises réalisant moins de 7,63 M€ de chiffre d’affaires hors taxes), bénéficient d’un taux réduit de 15 %, dans la limite d’un bénéfice imposable de 38 120 € par période de 12 mois ; Afin d’évaluer les recettes 2005 et 2006, le bénéfice fiscal 2004 est reconstitué à partir de l’observation des acomptes versés en 2004 et du solde 2005. Le bénéfice fiscal 2005 est ensuite projeté à partir d’indicateurs macro-économiques, ce qui permet d’estimer le solde et les acomptes 2006. Cette prévision est néanmoins affectée de fortes incertitudes : d’une part, l’évolution du bénéfice fiscal n’apparaît que faiblement corrélée, sur le passé, avec les indicateurs économiques disponibles (excédent brut d’exploitation, revenu d’entreprise…), d’autre part, la faculté offerte aux entreprises de moduler les acomptes qu’elles versent rend plus difficile encore la prévision de recouvrement annuel. De façon générale, le mécanisme d’acomptes et solde vient démultiplier l’effet sur l’impôt recouvré d’une variation du bénéfice fiscal.
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
@@ -751,35 +751,35 @@ Effet des mesures du présent projet de loi de finances pour 2006
 
 Aménagement des droits 879.000
 
-♦ Aménagement du crédit d’impôt recherche (CIR) -10.000
+- Aménagement du crédit d’impôt recherche (CIR) -10.000
 
-♦ Transformer l’imputabilité de l’IFA sur l’IS en déductibilité des charges 500.000
+- Transformer l’imputabilité de l’IFA sur l’IS en déductibilité des charges 500.000
 
 115.000
 
-♦ Non déductibilité des provisions pour titres de participation à hauteur des plus-values latentes sur titres de même nature. Idem immeubles de placement.
+- Non déductibilité des provisions pour titres de participation à hauteur des plus-values latentes sur titres de même nature. Idem immeubles de placement.
 
-♦ Réintégration au résultat imposable des emprunts TSDI (titres subordonnés à durée indéterminée) 385.000
+- Réintégration au résultat imposable des emprunts TSDI (titres subordonnés à durée indéterminée) 385.000
 
-♦ Rapprochement du taux de l’intérêt de retard et du taux des intérêts moratoires -20.000
+- Rapprochement du taux de l’intérêt de retard et du taux des intérêts moratoires -20.000
 
-♦ Crédit d’impôt en faveur du chef d’entreprise artisanale pour ses dépenses de formation (art 244 quater M du CGI) (art 3 de la loi PME)
+- Crédit d’impôt en faveur du chef d’entreprise artisanale pour ses dépenses de formation (art 244 quater M du CGI) (art 3 de la loi PME)
 
 -7.000
 
-♦ Suppression de la 1ère tranche de l’IFA (art 223 septies du CGI) (art 4 de la loi pour la confiance et la modernisation de l’économie)
+- Suppression de la 1ère tranche de l’IFA (art 223 septies du CGI) (art 4 de la loi pour la confiance et la modernisation de l’économie)
 
 -30.000
 
-♦ Réduction d’IS de : - 65% des versements effectués entre le 16/03/2005 et le 31/12/2005 à des organismes de recherche ou des PME innovantes ou du montant des dépenses de recherche confiée à ceux-ci ; - 25% du montant des souscriptions réalisées entre le 16/03/2005 et le 31/12/2005 au capital des PME innovantes ou dans des parts de FCPI (article 21 de la loi pour la confiance et la modernisation de l’économie)
+- Réduction d’IS de : - 65% des versements effectués entre le 16/03/2005 et le 31/12/2005 à des organismes de recherche ou des PME innovantes ou du montant des dépenses de recherche confiée à ceux-ci ; - 25% du montant des souscriptions réalisées entre le 16/03/2005 et le 31/12/2005 au capital des PME innovantes ou dans des parts de FCPI (article 21 de la loi pour la confiance et la modernisation de l’économie)
 
 -50.000
 
-♦ Versement d’une prime exceptionnelle d’intéressement avant le 31/05/2005 dans la limite de 15% de l’intéressement 2004 ou 200 € par salarié. Déduction du résultat imposable de cette prime (article 38 de la loi pour la confiance et la modernisation de l’économie)
+- Versement d’une prime exceptionnelle d’intéressement avant le 31/05/2005 dans la limite de 15% de l’intéressement 2004 ou 200 € par salarié. Déduction du résultat imposable de cette prime (article 38 de la loi pour la confiance et la modernisation de l’économie)
 
 1.000
 
-♦ Imposition au taux réduit de 16,5%  des plus-values immobilières réalisées avant le 31/12/2007 par des personnes morales à l’IS lors de la cession d’immeubles à des organismes HLM ou à des SEM gérant des logements sociaux (article 34- II de la loi relative au développement des services à la personne et portant diverses mesures en faveur de la cohésion sociale)
+- Imposition au taux réduit de 16,5% des plus-values immobilières réalisées avant le 31/12/2007 par des personnes morales à l’IS lors de la cession d’immeubles à des organismes HLM ou à des SEM gérant des logements sociaux (article 34- II de la loi relative au développement des services à la personne et portant diverses mesures en faveur de la cohésion sociale)
 
 -5.000
 
@@ -789,35 +789,35 @@ Autres facteurs de variation ayant une incidence en 2006 -1.820.000
 
 Mesures de la loi de finances pour 2005
 
-♦ Crédit d’impôt pour dépenses de prospection commerciale (article 23) -17.000
+- Crédit d’impôt pour dépenses de prospection commerciale (article 23) -17.000
 
-♦ Dispositif de soutien et d’accompagnement des entreprises implantées dans les pôles de compétitivité (article 24)
+- Dispositif de soutien et d’accompagnement des entreprises implantées dans les pôles de compétitivité (article 24)
 
 -30.000
 
-♦ Suppression progressive de la surcontribution sur l’IS (article 25) -550.000
+- Suppression progressive de la surcontribution sur l’IS (article 25) -550.000
 
-♦ Mesure anti-délocalisation : crédit de taxe professionnelle pour le maintien de l’activité dans les zones d’emploi en grande difficulté face aux délocalisations (article 28)
+- Mesure anti-délocalisation : crédit de taxe professionnelle pour le maintien de l’activité dans les zones d’emploi en grande difficulté face aux délocalisations (article 28)
 
 65.000
 
 -5.000
 
-♦ Renforcement du dégrèvement TP en faveur des entreprises disposant de véhicules routiers ou d’autocars (article 29)
+- Renforcement du dégrèvement TP en faveur des entreprises disposant de véhicules routiers ou d’autocars (article 29)
 
-♦ Prorogation et aménagement du remboursement partiel de la TIPP applicable au gazole utilisé par les entreprises de transport routier de marchandises (article 30)
+- Prorogation et aménagement du remboursement partiel de la TIPP applicable au gazole utilisé par les entreprises de transport routier de marchandises (article 30)
 
 -3.000
 
-♦ Octroi d’une avance sur les demandes de remboursement de la TIPP sur le gazole au titre des consommations totales réalisées au cours du premier semestre 2004 pour les véhicules routiers de transports de marchandises  et déplafonnement anticipé au 2ème semestre 2004 (art 33 II)
+- Octroi d’une avance sur les demandes de remboursement de la TIPP sur le gazole au titre des consommations totales réalisées au cours du premier semestre 2004 pour les véhicules routiers de transports de marchandises et déplafonnement anticipé au 2ème semestre 2004 (art 33 II)
 
 -5.000
 
 -3.000
 
-♦ Octroi d’une avance sur les demandes de remboursement de la TIPP sur le gazole au titre des consommations totales réalisées au cours du premier semestre 2004 pour les véhicules routiers de transports de voyageurs, et hausse du remboursement et déplafonnement (art 33 I et III)
+- Octroi d’une avance sur les demandes de remboursement de la TIPP sur le gazole au titre des consommations totales réalisées au cours du premier semestre 2004 pour les véhicules routiers de transports de voyageurs, et hausse du remboursement et déplafonnement (art 33 I et III)
 
-♦ Remboursement rétroactif d’une fraction de la TIPP payée par les professions agricoles sur le fioul domestique (FOD) acquis au second trimestre 2004 (art 33 IV)
+- Remboursement rétroactif d’une fraction de la TIPP payée par les professions agricoles sur le fioul domestique (FOD) acquis au second trimestre 2004 (art 33 IV)
 
 -5.000
 
@@ -967,7 +967,7 @@ Autres facteurs de variation ayant une incidence en 2006 67.000
 
 Mesures de la loi de finances pour 2004
 
-♦ Réforme du régime fiscal des distributions: suppression du transfert de l’avoir fiscal aux non résidents. Partie imputée. (art 93)
+- Réforme du régime fiscal des distributions: suppression du transfert de l’avoir fiscal aux non résidents. Partie imputée. (art 93)
 
 67.000
 
@@ -980,7 +980,7 @@ Prélèvement exceptionnel de 25% sur les distributions de bénéfices (ligne 14
 | --- | --- |
 | Autres facteurs de variation ayant une incidence en 2006 | -1.200.000 |
 | Mesures de la loi de finances pour 2004 |  |
-| ♦ Institution d’un prélèvement exceptionnel de 25% sur les distributions de bénéfices (article 95) | -1.200.000 |
+| Institution d’un prélèvement exceptionnel de 25% sur les distributions de bénéfices (article 95) | -1.200.000 |
 <!-- /tableau -->
 
 ### Impôt de solidarité sur la fortune (ligne 1406)
@@ -1008,7 +1008,7 @@ Pour 2006, la recette prévue s’élève à 3,3 Md€, soit une augmentation de
 | Taxe sur les locaux à usage de bureaux, les locaux commerciaux et de stockage (ligne 1407) |  |
 | › Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | › Aménagement des droits | -130.000 |
-| › ♦ Mesure de périmètre: transfert partiel de la taxe sur les locaux à usage de bureaux | -130.000 |
+| › Mesure de périmètre: transfert partiel de la taxe sur les locaux à usage de bureaux | -130.000 |
 <!-- /tableau -->
 
 ### Taxe sur les salaires (ligne 1409)
@@ -1031,15 +1031,15 @@ Avant intervention des aménagements de droits, l’évaluation de la taxe sur l
 | Effet de l'évolution spontanée | 451.000 |
 | Effet des mesures du présent projet de loi de finances pour 2006 |  |
 | › Aménagement des droits | -9.297.465 |
-| › ♦ Mesure de périmètre: création de postes d’assistants d’éducation en remplacement des MI-SE | 9.000 |
-| › ♦ Mesure de périmètre: transfert de personnel (enseignement supérieur) | 10.410 |
-| › ♦ Mesure de périmètre: assujettissement des EPST à la taxe sur les salaires | 166.125 |
-| › ♦ Transfert de recettes fiscales à la sécurité sociale | -9.408.000 |
-| › ♦ Exonération de taxe sur les salaires des rémunérations des enseignants versées par les centres de formation des apprentis (art 231 bis R du CGI) (art 80 de la loi PME) | -75.000 |
+| › Mesure de périmètre: création de postes d’assistants d’éducation en remplacement des MI-SE | 9.000 |
+| › Mesure de périmètre: transfert de personnel (enseignement supérieur) | 10.410 |
+| › Mesure de périmètre: assujettissement des EPST à la taxe sur les salaires | 166.125 |
+| › Transfert de recettes fiscales à la sécurité sociale | -9.408.000 |
+| › Exonération de taxe sur les salaires des rémunérations des enseignants versées par les centres de formation des apprentis (art 231 bis R du CGI) (art 80 de la loi PME) | -75.000 |
 | Effet de l'incidence en 2006 des mesures prises antérieurement |  |
 | › Autres facteurs de variation ayant une incidence en 2006 | -1.000 |
 | › Mesures de la loi de finances rectificative pour 2004 |  |
-| › ♦ Relèvement de 4,6 à 4,8 € du plafond d’exonération de la participation des employeurs à l’acquisition de titres restaurants, à compter de 2005 (incidence en taxe sur les salaires, art 81 19ème alinéa) (art 34) | -1.000 |
+| › Relèvement de 4,6 à 4,8 € du plafond d’exonération de la participation des employeurs à l’acquisition de titres restaurants, à compter de 2005 (incidence en taxe sur les salaires, art 81 19ème alinéa) (art 34) | -1.000 |
 <!-- /tableau -->
 
 <!-- p. 39 -->
@@ -1055,7 +1055,7 @@ En milliers d'euros
 | --- | --- |
 | Autres facteurs de variation ayant une incidence en 2006 | -50.000 |
 | Mesures de la loi de finances pour 2003 |  |
-| › ♦ Suppression progressive de la contribution des institutions financières (article 15) | -50.000 |
+| › Suppression progressive de la contribution des institutions financières (article 15) | -50.000 |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1113,7 +1113,7 @@ En milliers d'euros
 | Effet de l'évolution spontanée | 94.500 |
 | Effet des mesures du présent projet de loi de finances pour 2006 |  |
 | › Aménagement des droits | -325.966 |
-| › ♦ Mesure de périmètre: transfert de TIPP aux régions | -325.966 |
+| › Mesure de périmètre: transfert de TIPP aux régions | -325.966 |
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -1125,7 +1125,7 @@ En milliers d'euros
 | --- | --- |
 | Autres facteurs de variation ayant une incidence en 2006 | 5.500 |
 | Mesures de la loi de finances pour 2000 |  |
-| › ♦ Exonération de TICGN et de TIPP pour le fioul lourd et le gaz utilisés dans des installations de cogénération : reconduction pour 5 ans, jusqu’au 31/12/2005 (art 108) | 5.500 |
+| › Exonération de TICGN et de TIPP pour le fioul lourd et le gaz utilisés dans des installations de cogénération : reconduction pour 5 ans, jusqu’au 31/12/2005 (art 108) | 5.500 |
 <!-- /tableau -->
 
 <!-- p. 44 -->
@@ -1178,11 +1178,11 @@ Effet des mesures du présent projet de loi de finances pour 2006
 
 Aménagement des droits -5.779.695
 
-♦ Mesure de périmètre: régime de TVA des EPST -374.695
+- Mesure de périmètre: régime de TVA des EPST -374.695
 
-♦ Transfert de recettes fiscales à la sécurité sociale: TVA brute sur les produits pharmaceutiques -2.880.000
+- Transfert de recettes fiscales à la sécurité sociale: TVA brute sur les produits pharmaceutiques -2.880.000
 
-♦ Transfert de recettes fiscales à la sécurité sociale: TVA brute sur les tabacs -2.525.000
+- Transfert de recettes fiscales à la sécurité sociale: TVA brute sur les tabacs -2.525.000
 
 Effet de l'incidence en 2006 des mesures prises antérieurement
 
@@ -1190,13 +1190,13 @@ Autres facteurs de variation ayant une incidence en 2006 -88.000
 
 Mesures de la loi de finances rectificative pour 2004
 
-♦ Extension de l’exonération à la TVA à la gestion des SICAV (art 87) -35.000
+- Extension de l’exonération à la TVA à la gestion des SICAV (art 87) -35.000
 
 Loi pour le soutien à la consommation et à l’investissement
 
 -53.000
 
-♦ Régime fiscal des opérations de location-accession agréées : application du taux réduit de TVA à 5,5% à la LASM d’immeubles neufs, exonération de TVA de la vente desdits logements à leurs occupants, et taux réduit pour ventes à des organismes qui affectent ces immeubles à des opérations de location-accession (art 9)
+- Régime fiscal des opérations de location-accession agréées : application du taux réduit de TVA à 5,5% à la LASM d’immeubles neufs, exonération de TVA de la vente desdits logements à leurs occupants, et taux réduit pour ventes à des organismes qui affectent ces immeubles à des opérations de location-accession (art 9)
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
@@ -1277,7 +1277,7 @@ Autres facteurs de variation ayant une incidence en 2006 39.911
 
 Mesures de la loi de finances rectificative pour 2004
 
-♦ Suppression du droit de timbre de dimension, augmentation des droits fixes et proportionnels d’enregistrement et création d’une taxe sur certaines opérations de crédit (art 95)
+- Suppression du droit de timbre de dimension, augmentation des droits fixes et proportionnels d’enregistrement et création d’une taxe sur certaines opérations de crédit (art 95)
 
 39.911
 
@@ -1291,7 +1291,7 @@ Effet des mesures du présent projet de loi de finances pour 2006
 
 Aménagement des droits -5.000
 
-♦ Exonération partielle de DMTG (abattement de 50% porté à 75% sur la valeur de l’entreprise) pour les transmissions d’entreprises (art 787 B et 787 C du CGI) (art 28 de la loi PME)
+- Exonération partielle de DMTG (abattement de 50% porté à 75% sur la valeur de l’entreprise) pour les transmissions d’entreprises (art 787 B et 787 C du CGI) (art 28 de la loi PME)
 
 -5.000
 
@@ -1301,13 +1301,13 @@ Autres facteurs de variation ayant une incidence en 2006 147.467
 
 Mesures de la loi de finances rectificative pour 2004
 
-♦ Suppression du droit de timbre de dimension, augmentation des droits fixes et proportionnels d’enregistrement et création d’une taxe sur certaines opérations de crédit (art 95)
+- Suppression du droit de timbre de dimension, augmentation des droits fixes et proportionnels d’enregistrement et création d’une taxe sur certaines opérations de crédit (art 95)
 
 17.467
 
 Loi pour le soutien à la consommation et à l’investissement
 
-♦ Exonération, entre le 16/06/04 et le 31/12/05, des droits de mutation à titre onéreux dus à l’Etat au titre des reprises d’activités de proximité réalisées par les contribuables exerçant une profession commerciale, industrielle, artisanale ou libérale (art 14)
+- Exonération, entre le 16/06/04 et le 31/12/05, des droits de mutation à titre onéreux dus à l’Etat au titre des reprises d’activités de proximité réalisées par les contribuables exerçant une profession commerciale, industrielle, artisanale ou libérale (art 14)
 
 130.000
 
@@ -1320,7 +1320,7 @@ En milliers d'euros
 | --- | --- |
 | Autres facteurs de variation ayant une incidence en 2006 | 305.166 |
 | Mesures de la loi de finances rectificative pour 2004 |  |
-| › ♦ Suppression du droit de timbre de dimension, augmentation des droits fixes et proportionnels | 305.166 |
+| › Suppression du droit de timbre de dimension, augmentation des droits fixes et proportionnels | 305.166 |
 <!-- /tableau -->
 
 d’enregistrement et création d’une taxe sur certaines opérations de crédit (art 95)
@@ -1351,19 +1351,19 @@ Effet des mesures du présent projet de loi de finances pour 2006
 
 Aménagement des droits 17.000
 
-♦ Prolongation ou aménagement des incitations aux transmissions anticipées de patrimoine -40.000
+- Prolongation ou aménagement des incitations aux transmissions anticipées de patrimoine -40.000
 
-♦ Instaurer un abattement de 5 000 € pour les donations entre frères et soeurs ou en faveur des neveux/nièces
+- Instaurer un abattement de 5 000 € pour les donations entre frères et soeurs ou en faveur des neveux/nièces
 
 -10.000
 
-♦ Exonération des DMTG dans la limite de 30 000 € par ascendant pendant une période de 5 ans des dons consentis entre le 1er janvier 2006 et 31décembre 2010 pour la création ou la reprise de PME (art 790 A bis du CGI) (art 6 de la loi PME)
+- Exonération des DMTG dans la limite de 30 000 € par ascendant pendant une période de 5 ans des dons consentis entre le 1er janvier 2006 et 31décembre 2010 pour la création ou la reprise de PME (art 790 A bis du CGI) (art 6 de la loi PME)
 
 -3.000
 
 70.000
 
-♦ Prorogation de la mesure "dons exceptionnels" ( loi pour le soutien à la consommation et à l’investissement art. 1) du 1/06/2005 au 31/12/2005 et réhaussement du plafond d’exonération de 20.000 € à 30.000 € à compter du 8/02/2005 (art 35 de la loi pour la confiance et la modernisation de l’économie)
+- Prorogation de la mesure "dons exceptionnels" ( loi pour le soutien à la consommation et à l’investissement art. 1) du 1/06/2005 au 31/12/2005 et réhaussement du plafond d’exonération de 20.000 € à 30.000 € à compter du 8/02/2005 (art 35 de la loi pour la confiance et la modernisation de l’économie)
 
 Effet de l'incidence en 2006 des mesures prises antérieurement
 
@@ -1371,33 +1371,33 @@ Autres facteurs de variation ayant une incidence en 2006 60.878
 
 Mesures de la loi de finances pour 2005
 
-♦ Prorogation de 6 mois (jusqu’au 31/12/2005) de la mesure prévue LF 2004 art 17 sur la réduction de 50% des droits pour les donations en pleine propriété quelque soit l’age du donateur (art 790 du CGI)  : effet d’appel (art 16)
+- Prorogation de 6 mois (jusqu’au 31/12/2005) de la mesure prévue LF 2004 art 17 sur la réduction de 50% des droits pour les donations en pleine propriété quelque soit l’age du donateur (art 790 du CGI) : effet d’appel (art 16)
 
 -35.000
 
-♦ Prorogation de 6 mois (jusqu’au 31/12/2005) de la mesure prévue LF 2004 art 17 sur la réduction de 50% des droits pour les donations en pleine propriété quelque soit l’age du donateur (art 790 du CGI)  : effet d’aubaine (art 16)
+- Prorogation de 6 mois (jusqu’au 31/12/2005) de la mesure prévue LF 2004 art 17 sur la réduction de 50% des droits pour les donations en pleine propriété quelque soit l’age du donateur (art 790 du CGI) : effet d’aubaine (art 16)
 
 30.000
 
 Mesures de la loi de finances rectificative pour 2004
 
-♦ Suppression du droit de timbre de dimension, augmentation des droits fixes et proportionnels d’enregistrement et création d’une taxe sur certaines opérations de crédit (art 95)
+- Suppression du droit de timbre de dimension, augmentation des droits fixes et proportionnels d’enregistrement et création d’une taxe sur certaines opérations de crédit (art 95)
 
 55.878
 
 Loi pour le soutien à la consommation et à l’investissement
 
-♦ Dons exceptionnels : exonération de DMTG des sommes d’argent consentis en pleine propriété au profit des enfants, petits enfants ou arrières petits enfants ou neveux et nièces âgés de 18 ans révolus dans la limite de 20 000 € entre le 01/06/2004 et le 31/05/2005 (art 1)
+- Dons exceptionnels : exonération de DMTG des sommes d’argent consentis en pleine propriété au profit des enfants, petits enfants ou arrières petits enfants ou neveux et nièces âgés de 18 ans révolus dans la limite de 20 000 € entre le 01/06/2004 et le 31/05/2005 (art 1)
 
 50.000
 
 Mesures de la loi de finances pour 2004
 
-♦ Instauration d’une réduction de droit temporaire de 50% pour les donations en pleine propriété consenties quel que soit l’âge du donateur : effet d’appel (art 17)
+- Instauration d’une réduction de droit temporaire de 50% pour les donations en pleine propriété consenties quel que soit l’âge du donateur : effet d’appel (art 17)
 
 -70.000
 
-♦ Instauration d’une réduction de droit temporaire de 50% pour les donations en pleine propriété consenties quel que soit l’âge du donateur : effet d’aubaine  (art 17)
+- Instauration d’une réduction de droit temporaire de 50% pour les donations en pleine propriété consenties quel que soit l’âge du donateur : effet d’aubaine (art 17)
 
 30.000
 
@@ -1427,7 +1427,7 @@ Effet des mesures du présent projet de loi de finances pour 2006
 
 Aménagement des droits -30.000
 
-♦ Instaurer un abattement de 5 000 € pour les successions entre frères et soeurs -30.000
+- Instaurer un abattement de 5 000 € pour les successions entre frères et soeurs -30.000
 
 Effet de l'incidence en 2006 des mesures prises antérieurement
 
@@ -1435,7 +1435,7 @@ Autres facteurs de variation ayant une incidence en 2006 -397.000
 
 Mesures de la loi de finances pour 2005
 
-♦ Allègement des droits de succession, mutations à titre gratuit par décés : Augmentation des abattements applicables aux successions (abat spécifique global de 50 000 € + abt de 50 000 € par enfants et 76 000 € pour le conjoint survivant+ relèvement de 15 000 € à 57 000 € de l’abattement applicables aux frères et soeurs) (art 14)
+- Allègement des droits de succession, mutations à titre gratuit par décés : Augmentation des abattements applicables aux successions (abat spécifique global de 50 000 € + abt de 50 000 € par enfants et 76 000 € pour le conjoint survivant+ relèvement de 15 000 € à 57 000 € de l’abattement applicables aux frères et soeurs) (art 14)
 
 -397.000
 
@@ -1449,7 +1449,7 @@ Autres facteurs de variation ayant une incidence en 2006 152.391
 
 Mesures de la loi de finances rectificative pour 2004
 
-♦ Suppression du droit de timbre de dimension, augmentation des droits fixes et proportionnels d’enregistrement et création d’une taxe sur certaines opérations de crédit (art 95)
+- Suppression du droit de timbre de dimension, augmentation des droits fixes et proportionnels d’enregistrement et création d’une taxe sur certaines opérations de crédit (art 95)
 
 152.391
 
@@ -1465,7 +1465,7 @@ Autres facteurs de variation ayant une incidence en 2006 38.215
 
 Mesures de la loi de finances rectificative pour 2004
 
-♦ Suppression du droit de timbre de dimension, augmentation des droits fixes et proportionnels d’enregistrement et création d’une taxe sur certaines opérations de crédit (art 95)
+- Suppression du droit de timbre de dimension, augmentation des droits fixes et proportionnels d’enregistrement et création d’une taxe sur certaines opérations de crédit (art 95)
 
 38.215
 
@@ -1493,7 +1493,7 @@ Hors mesure de périmètre, l’évaluation pour 2006 du montant total de taxe s
 | Effet de l'évolution spontanée | 200.000 |
 | Effet des mesures du présent projet de loi de finances pour 2006 |  |
 | › Aménagement des droits | -109.600 |
-| › ♦ Mesure de périmètre: transfert de TCA aux départements | -109.600 |
+| › Mesure de périmètre: transfert de TCA aux départements | -109.600 |
 <!-- /tableau -->
 
 ### Timbre unique (ligne 1721)
@@ -1508,7 +1508,7 @@ Autres facteurs de variation ayant une incidence en 2006 -43.000
 
 Mesures de la loi de finances rectificative pour 2000 du 30 décembre 2000
 
-♦ Passeports : durée de validité portée de 5 à 10 ans à compter du 01/03/2001. Pour les mineurs de moins de 15 ans, la durée est maintenue à 5 ans mais le tarif abaissé à 200F. Pour les passeports délivrés en urgence tarif de 200F (art 24)
+- Passeports : durée de validité portée de 5 à 10 ans à compter du 01/03/2001. Pour les mineurs de moins de 15 ans, la durée est maintenue à 5 ans mais le tarif abaissé à 200F. Pour les passeports délivrés en urgence tarif de 200F (art 24)
 
 -43.000
 
@@ -1522,7 +1522,7 @@ Effet des mesures du présent projet de loi de finances pour 2006
 
 Aménagement des droits 118.495
 
-♦ Aménager le barème de la TVS à des fins de financement de la suppression de la vignette et de renforcer les incitations environnementales de la TVS.
+- Aménager le barème de la TVS à des fins de financement de la suppression de la vignette et de renforcer les incitations environnementales de la TVS.
 
 118.495
 
@@ -1541,7 +1541,7 @@ En milliers d'euros
 | Effet de l'incidence en 2006 des mesures prises antérieurement |  |
 | › Autres facteurs de variation ayant une incidence en 2006 | -627.000 |
 | Mesures de la loi de finances rectificative pour 2004 |  |
-| › ♦ Suppression du droit de timbre de dimension, augmentation des droits fixes et proportionnels d’enregistrement et création d’une taxe sur certaines opérations de crédit (art 95) | -627.000 |
+| › Suppression du droit de timbre de dimension, augmentation des droits fixes et proportionnels d’enregistrement et création d’une taxe sur certaines opérations de crédit (art 95) | -627.000 |
 <!-- /tableau -->
 
 ### Permis de chasser (ligne 1725)
@@ -1554,7 +1554,7 @@ Effet des mesures du présent projet de loi de finances pour 2006
 
 Aménagement des droits -7.000
 
-♦ Mesure de périmètre: affectation du droit permis de chasser à l’Office national de la chasse et de la faune sauvage (ONCFS)
+- Mesure de périmètre: affectation du droit permis de chasser à l’Office national de la chasse et de la faune sauvage (ONCFS)
 
 -7.000
 
@@ -1566,7 +1566,7 @@ Taxe sur les primes d’assurance automobile (ligne 1741)
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
 | Aménagement des droits | -1.030.000 |
-| ♦ Transfert de recettes fiscales à la sécurité sociale | -1.030.000 |
+| Transfert de recettes fiscales à la sécurité sociale | -1.030.000 |
 <!-- /tableau -->
 
 ### Taxe sur les contributions patronales au financement de la prévoyance complémentaire (ligne 1742)
@@ -1579,7 +1579,7 @@ En milliers d'euros
 | Effet de l'évolution spontanée | 20.000 |
 | Effet des mesures du présent projet de loi de finances pour 2006 |  |
 | › Aménagement des droits | -520.000 |
-| › ♦ Transfert de recettes fiscales à la sécurité sociale | -520.000 |
+| › Transfert de recettes fiscales à la sécurité sociale | -520.000 |
 <!-- /tableau -->
 
 ### Autres taxes intérieures (ligne 1753)
@@ -1590,7 +1590,7 @@ Autres taxes intérieures (ligne 1753)
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
 | Aménagement des droits | -170.000 |
-| › ♦ Mesure de périmètre: affectation de la TICGN à l’ADEME | -170.000 |
+| › Mesure de périmètre: affectation de la TICGN à l’ADEME | -170.000 |
 <!-- /tableau -->
 
 ### Autres droits et recettes accessoires (ligne 1754)
@@ -1601,7 +1601,7 @@ Autres droits et recettes accessoires (ligne 1754)
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
 | Aménagement des droits | -28.000 |
-| › ♦ Mesure de périmètre: affectation partielle de la taxe de francisation des navires au conservatoire du littoral | -28.000 |
+| › Mesure de périmètre: affectation partielle de la taxe de francisation des navires au conservatoire du littoral | -28.000 |
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1621,7 +1621,7 @@ En milliers d'euros
 | Mesures de la loi de finances pour 2005 |  |
 <!-- /tableau -->
 
-♦ Prélèvement supplémentaire de TGAP visant à la réduction de émission de gaz à effet de serre (art 32) 50.000
+- Prélèvement supplémentaire de TGAP visant à la réduction de émission de gaz à effet de serre (art 32) 50.000
 
 ### Droit de licence sur la rémunération des débitants de tabacs (ligne 1758)
 
@@ -1633,7 +1633,7 @@ En milliers d'euros
 | Aménagement des droits | 310.000 |
 <!-- /tableau -->
 
-♦ Mesure de périmètre: budgétisation du compte de tiers débitants de tabacs 310.000
+- Mesure de périmètre: budgétisation du compte de tiers débitants de tabacs 310.000
 
 ### Taxe et droits de consommation sur les tabacs (ligne 1761)
 
@@ -1662,7 +1662,7 @@ En milliers d'euros
 | Effet des mesures du présent projet de loi de finances pour 2006 |  |
 | --- | --- |
 | Aménagement des droits | -125.000 |
-| › ♦ Transfert de recettes fiscales à la sécurité sociale | -125.000 |
+| › Transfert de recettes fiscales à la sécurité sociale | -125.000 |
 <!-- /tableau -->
 
 ### Droit de consommation sur les produits intermédiaires (ligne 1763)
@@ -1673,7 +1673,7 @@ En milliers d'euros
 | Effet des mesures du présent projet de loi de finances pour 2006 |  |
 | --- | --- |
 | Aménagement des droits | -126.000 |
-| › ♦ Transfert de recettes fiscales à la sécurité sociale | -126.000 |
+| › Transfert de recettes fiscales à la sécurité sociale | -126.000 |
 <!-- /tableau -->
 
 ### Droit de consommation sur les alcools (ligne 1764)
@@ -1684,7 +1684,7 @@ Droit de consommation sur les alcools (ligne 1764)
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
 | Aménagement des droits | -1.908.000 |
-| ♦ Transfert de recettes fiscales à la sécurité sociale | -1.908.000 |
+| Transfert de recettes fiscales à la sécurité sociale | -1.908.000 |
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -1699,11 +1699,11 @@ En milliers d'euros
 | Effet des mesures du présent projet de loi de finances pour 2006 |  |
 | --- | --- |
 | Aménagement des droits | -378.000 |
-| › ♦ Transfert de recettes fiscales à la sécurité sociale | -378.000 |
+| › Transfert de recettes fiscales à la sécurité sociale | -378.000 |
 | Taxe sur les concessionnaires d’autoroutes (ligne 1772) |  |
 | › Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | › Aménagement des droits | -510.000 |
-| › ♦ Mesure de périmètre: affectation à l’AFITF | -510.000 |
+| › Mesure de périmètre: affectation à l’AFITF | -510.000 |
 <!-- /tableau -->
 
 <!-- p. 57 -->
@@ -1775,19 +1775,19 @@ Remboursements et dégrèvements
 
 Des crédits inscrits au programme « Remboursements et dégrèvements d’impôts d’Etat » : Les remboursements et dégrèvements ont la particularité de venir en atténuation des recettes du budget général. Ils correspondent à des crédits évaluatifs du programme « Remboursements et dégrèvements d’impôts d’Etat » au sein de la mission « Remboursements et dégrèvements ». Ils sont en partie constitués des remboursements d’impôt sur les sociétés et de TVA dont l’examen détaillé figure dans les commentaires relatifs aux impôts auxquels ils se rapportent (cf. pages 32 et 47). Les remboursements et dégrèvements autres que ceux concernant la TVA et l’impôt sur les sociétés sont pour l’essentiel composés :
 
-♦ des dégrèvements d’impôts directs d’État ;
+- des dégrèvements d’impôts directs d’État ;
 
-♦ des admissions en non valeur, remises, annulations et autres restitutions. Le programme « remboursements et dégrèvements d’impôts d’Etat »: est constitué en cinq actions ciblant respectivement les grandes catégories, par nature d’impôts et de produits, à l’exception de celles ayant trait aux impôts locaux, pour lesquelles les remboursements et dégrèvements interviennent. Ces cinq actions sont les suivantes :
+- des admissions en non valeur, remises, annulations et autres restitutions. Le programme « remboursements et dégrèvements d’impôts d’Etat »: est constitué en cinq actions ciblant respectivement les grandes catégories, par nature d’impôts et de produits, à l’exception de celles ayant trait aux impôts locaux, pour lesquelles les remboursements et dégrèvements interviennent. Ces cinq actions sont les suivantes :
 
-♦ Prime pour l’emploi ;
+- Prime pour l’emploi ;
 
-♦ Impôt sur le revenu ;
+- Impôt sur le revenu ;
 
-♦ Impôt sur les sociétés ;
+- Impôt sur les sociétés ;
 
-♦ Taxe sur la valeur ajoutée ;
+- Taxe sur la valeur ajoutée ;
 
-♦ Autres produits directs, indirects et divers.
+- Autres produits directs, indirects et divers.
 
 La présentation du programme, des actions, des objectifs et des indicateurs correspondants font l’objet d’un « bleu » budgétaire spécifique au sein duquel est également présenté le programme « Remboursements et dégrèvements d’impôts locaux ».
 
@@ -1799,13 +1799,13 @@ Des crédits inscrits au programme « Remboursements et dégrèvements d’impô
 
 Le programme « remboursements et dégrèvements d’impôts locaux »: est constitué en quatre actions ciblant respectivement les grandes catégories d’impôts locaux, ainsi que les admissions en non valeur d’impôts locaux. Ces quatre actions sont les suivantes :
 
-♦ Taxe professionnelle;
+- Taxe professionnelle;
 
-♦ Taxes foncières ;
+- Taxes foncières ;
 
-♦ Taxe d’habitation;
+- Taxe d’habitation;
 
-♦ Admissions en non valeur.
+- Admissions en non valeur.
 
 La présentation du programme, des actions, des objectifs et des indicateurs correspondants font l’objet d’un « bleu » budgétaire spécifique au sein duquel est également présenté le programme « Remboursements et dégrèvements d’impôts d’Etat ».
 
@@ -1813,13 +1813,13 @@ La présentation du programme, des actions, des objectifs et des indicateurs cor
 
 En 2004, le montant total de remboursements et dégrèvements Etat a été de 54,3 Md€ dont 7,3 Md€ de restitutions d’impôt sur les sociétés et 34,7 Md€ de remboursements de crédits de TVA. Les remboursements et dégrèvements autres que ceux concernant l’IS et la TVA diminuent de       - 2,6 % en 2004, passant de 12,7 Md€ à 12,3 Md€. Cette diminution résulte principalement :
 
-♦ des dégrèvements des autres impôts directs à hauteur de - 1,4 Md€ par rapport à 2003;
+- des dégrèvements des autres impôts directs à hauteur de - 1,4 Md€ par rapport à 2003;
 
 compensés en partie par :
 
-♦ les dégrèvements de droits d’enregistrement, domaine, timbre et contributions indirectes (imputable en grande partie aux remboursements de taxe des achats de viande suite à une décision du Conseil d’Etat du 15 juillet 2004) pour +0,7 Md€ ;
+- les dégrèvements de droits d’enregistrement, domaine, timbre et contributions indirectes (imputable en grande partie aux remboursements de taxe des achats de viande suite à une décision du Conseil d’Etat du 15 juillet 2004) pour +0,7 Md€ ;
 
-♦ les admissions en non-valeur des impositions d’Etat pour +0,08 Md€.
+- les admissions en non-valeur des impositions d’Etat pour +0,08 Md€.
 
 ##### Les tendances récentes des remboursements et dégrèvements d’impôts locaux
 
@@ -1875,7 +1875,7 @@ En milliers d'euros
 | Effet de l'évolution spontanée | 34.000 |
 | Effet des mesures du présent projet de loi de finances pour 2006 |  |
 | › Aménagement des droits | 300.000 |
-| › ♦ Amélioration du caractère incitatif de la PPE | 300.000 |
+| › Amélioration du caractère incitatif de la PPE | 300.000 |
 <!-- /tableau -->
 
 ### Impôt sur le revenu
@@ -1892,31 +1892,31 @@ Autres facteurs de variation ayant une incidence en 2006 -113.000
 
 Mesures de la loi de finances pour 2005
 
-♦ Transformation de la réduction d’impôt en crédit d’impôt (aide) pour frais de garde d’un enfant à l’extèrieur du domicile de ses parents (art. 200 quater B) (article 88)
+- Transformation de la réduction d’impôt en crédit d’impôt (aide) pour frais de garde d’un enfant à l’extèrieur du domicile de ses parents (art. 200 quater B) (article 88)
 
 54.000
 
-♦ Crédit d’impôt en faveur du développement durable (art. 200 quater du C.G.I) pour les dépenses d’équipements de l’habitation principale (article 90)
+- Crédit d’impôt en faveur du développement durable (art. 200 quater du C.G.I) pour les dépenses d’équipements de l’habitation principale (article 90)
 
 6.000
 
-♦ Crédit d’impôt en faveur de l’aide aux personnes pour dépenses d’équipements de l’habitation principale (art. 200 quater A) (article 91)
+- Crédit d’impôt en faveur de l’aide aux personnes pour dépenses d’équipements de l’habitation principale (art. 200 quater A) (article 91)
 
 2.000
 
 Mesures de la loi de finances pour 2004
 
-♦ Réforme du régime fiscal des distributions: transfert aux non-résidents du crédit d’impôt de 50% des dividendes plafonné à 115€ (C, V ou D) ou 230€ (mariés) (art 93)
+- Réforme du régime fiscal des distributions: transfert aux non-résidents du crédit d’impôt de 50% des dividendes plafonné à 115€ (C, V ou D) ou 230€ (mariés) (art 93)
 
 50.000
 
-♦ Réforme du régime fiscal des distributions: suppression de l’avoir fiscal pour les personnes physiques résidentes, incidence en terme de restitutions de la suppression de l’avoir fiscal et de la création du crédit d’impôt (art 93)
+- Réforme du régime fiscal des distributions: suppression de l’avoir fiscal pour les personnes physiques résidentes, incidence en terme de restitutions de la suppression de l’avoir fiscal et de la création du crédit d’impôt (art 93)
 
 -347.000
 
 122.000
 
-♦ Réforme du régime fiscal des distributions: suppression de la restitution de l’avoir fiscal pour les personnes physiques résidentes titulaires d’un PEA ou d’un PEE (coût dû à la création du crédit d’impôt )  (art 93)
+- Réforme du régime fiscal des distributions: suppression de la restitution de l’avoir fiscal pour les personnes physiques résidentes titulaires d’un PEA ou d’un PEE (coût dû à la création du crédit d’impôt ) (art 93)
 
 #### Impôt sur le revenu et contributions sociales - Versements en application des conventions fiscales bilatérales: 03
 
@@ -1926,7 +1926,7 @@ Impôt sur le revenu et contributions sociales - Versements en application des c
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
 | Aménagement des droits | 92.000 |
-| › ♦ Mesure de périmètre: affectation de crédits du chapitre 42-07 | 92.000 |
+| › Mesure de périmètre: affectation de crédits du chapitre 42-07 | 92.000 |
 <!-- /tableau -->
 
 ### Impôt sur les sociétés
@@ -1957,9 +1957,9 @@ Effet des mesures du présent projet de loi de finances pour 2006
 
 Aménagement des droits 2.376
 
-♦ Aménagement du crédit d’impôt recherche (CIR) 2.160
+- Aménagement du crédit d’impôt recherche (CIR) 2.160
 
-♦ Crédit d’impôt en faveur du chef d’entreprise artisanale pour ses dépenses de formation (art 244 quater M du CGI) (art 3 de la loi PME)
+- Crédit d’impôt en faveur du chef d’entreprise artisanale pour ses dépenses de formation (art 244 quater M du CGI) (art 3 de la loi PME)
 
 216
 
@@ -1969,13 +1969,13 @@ Autres facteurs de variation ayant une incidence en 2006 2.304
 
 Mesures de la loi de finances pour 2005
 
-♦ Crédit d’impôt pour dépenses de prospection commerciale (art 23) 432
+- Crédit d’impôt pour dépenses de prospection commerciale (art 23) 432
 
-♦ Création d’un crédit d’impôt en faveur de la première accession à la propriété (art. 244 quater J) (art 93) 936
+- Création d’un crédit d’impôt en faveur de la première accession à la propriété (art. 244 quater J) (art 93) 936
 
 Mesures de la loi de finances rectificative pour 2004
 
-♦ Création d’un crédit d’impôt pour la création audiovisuelle (art 220 sexies) (art 48) 936
+- Création d’un crédit d’impôt pour la création audiovisuelle (art 220 sexies) (art 48) 936
 
 #### Impôt sur les sociétés - Restitutions d’excédents d’acomptes: 02
 
@@ -1987,9 +1987,9 @@ Effet des mesures du présent projet de loi de finances pour 2006
 
 Aménagement des droits 30.624
 
-♦ Aménagement du crédit d’impôt recherche (CIR) 27.839
+- Aménagement du crédit d’impôt recherche (CIR) 27.839
 
-♦ Crédit d’impôt en faveur du chef d’entreprise artisanale pour ses dépenses de formation (art 244 quater M du CGI) (art 3 de la loi PME)
+- Crédit d’impôt en faveur du chef d’entreprise artisanale pour ses dépenses de formation (art 244 quater M du CGI) (art 3 de la loi PME)
 
 2.785
 
@@ -1999,13 +1999,13 @@ Autres facteurs de variation ayant une incidence en 2006 29.696
 
 Mesures de la loi de finances pour 2005
 
-♦ Crédit d’impôt pour dépenses de prospection commerciale (art 23) 5.568
+- Crédit d’impôt pour dépenses de prospection commerciale (art 23) 5.568
 
-♦ Création d’un crédit d’impôt en faveur de la première accession à la propriété (art. 244 quater J) (art 93) 12.064
+- Création d’un crédit d’impôt en faveur de la première accession à la propriété (art. 244 quater J) (art 93) 12.064
 
 Mesures de la loi de finances rectificative pour 2004
 
-♦ Création d’un crédit d’impôt pour la création audiovisuelle (art 220 sexies) (art 48) 12.064
+- Création d’un crédit d’impôt pour la création audiovisuelle (art 220 sexies) (art 48) 12.064
 
 ### Taxe sur la valeur ajoutée
 
@@ -2017,7 +2017,7 @@ Taxe sur la valeur ajoutée - Versements en application de conventions fiscales 
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
 | Aménagement des droits | 135.250 |
-| › ♦ Mesure de périmètre: réaffectation du compte de partage de Monaco | 135.250 |
+| › Mesure de périmètre: réaffectation du compte de partage de Monaco | 135.250 |
 <!-- /tableau -->
 
 <!-- p. 64 -->
@@ -2038,15 +2038,15 @@ Autres facteurs de variation ayant une incidence en 2006 -1.175.330
 
 Mesures de la loi de finances pour 2004
 
-♦ Réforme du régime fiscal des distributions: suppression de la restitution de l’avoir fiscal pour les personnes physiques résidentes titulaires d’un PEA ou d’un PEE (gain dû à la suppression de l’avoir fiscal)  (art 93)
+- Réforme du régime fiscal des distributions: suppression de la restitution de l’avoir fiscal pour les personnes physiques résidentes titulaires d’un PEA ou d’un PEE (gain dû à la suppression de l’avoir fiscal) (art 93)
 
 -1.032.000
 
-♦ Réforme du régime fiscal des distributions: suppression du transfert de l’avoir fiscal aux non résidents. Partie dégrevée. (art 93)
+- Réforme du régime fiscal des distributions: suppression du transfert de l’avoir fiscal aux non résidents. Partie dégrevée. (art 93)
 
 -33.330
 
-♦ Réforme du régime fiscal des distributions: suppression du précompte. Incidence sur les restitutions de précompte pour les non-résidents (art 93)
+- Réforme du régime fiscal des distributions: suppression du précompte. Incidence sur les restitutions de précompte pour les non-résidents (art 93)
 
 -110.000
 
@@ -2062,21 +2062,21 @@ Autres facteurs de variation ayant une incidence en 2006 -48.000
 
 Mesures de la loi de finances pour 2005
 
-♦ Prorogation et aménagement du remboursement partiel de la TIPP applicable au gazole utilisé par les entreprises de transport routier de marchandises (art 30)
+- Prorogation et aménagement du remboursement partiel de la TIPP applicable au gazole utilisé par les entreprises de transport routier de marchandises (art 30)
 
 -52.000
 
-♦ Octroi d’une avance sur les demandes de remboursement de la TIPP sur le gazole au titre des consommations totales réalisées au cours du premier semestre 2004 pour les véhicules routiers de transports de marchandises  et déplafonnement anticipé au 2ème semestre 2004 (art 33 II)
+- Octroi d’une avance sur les demandes de remboursement de la TIPP sur le gazole au titre des consommations totales réalisées au cours du premier semestre 2004 pour les véhicules routiers de transports de marchandises et déplafonnement anticipé au 2ème semestre 2004 (art 33 II)
 
 10.000
 
-♦ Octroi d’une avance sur les demandes de remboursement de la TIPP sur le gazole au titre des consommations totales réalisées au cours du premier semestre 2004 pour les véhicules routiers de transports de voyageurs, + hausse du remboursement et déplafonnement (art 33 I et III)
+- Octroi d’une avance sur les demandes de remboursement de la TIPP sur le gazole au titre des consommations totales réalisées au cours du premier semestre 2004 pour les véhicules routiers de transports de voyageurs, + hausse du remboursement et déplafonnement (art 33 I et III)
 
 -3.000
 
 Mesures de la loi de finances pour 2004
 
-♦ Modification du dispositif de remboursement partiel de TIPP applicable au gazole utilisé par les exploitants de transport routier de marchandises (art 23)
+- Modification du dispositif de remboursement partiel de TIPP applicable au gazole utilisé par les exploitants de transport routier de marchandises (art 23)
 
 9.000
 
@@ -2084,11 +2084,11 @@ Mesures de la loi de finances rectificative du 30 décembre 2002
 
 -15.000
 
-♦ Maintien du régime de la taxe  intérieure de consommation sur les produits pétroliers en faveur du transport de voyageurs jusqu’au 31 décembre 2005 (art 26)
+- Maintien du régime de la taxe intérieure de consommation sur les produits pétroliers en faveur du transport de voyageurs jusqu’au 31 décembre 2005 (art 26)
 
 Mesures de la loi de finances rectificative pour 2001 du 28 décembre 2001
 
-♦ Abaissement de 25 000 à 20 000 litres du contingent semestriel de gazole éligible au remboursement partiel de TIPP en faveur de certains véhicules de transport routier de marchandises (art 58)
+- Abaissement de 25 000 à 20 000 litres du contingent semestriel de gazole éligible au remboursement partiel de TIPP en faveur de certains véhicules de transport routier de marchandises (art 58)
 
 3.000
 
@@ -2103,7 +2103,7 @@ Autres impôts directs (dont majorations et pénalités sur l’impôt sur le re
 | Effet de l'incidence en 2006 des mesures prises antérieurement |  |
 | › Autres facteurs de variation ayant une incidence en 2006 | 93.000 |
 | Mesures de la loi de finances pour 2004 |  |
-| › ♦ Institution d’un prélèvement exceptionnel de 25% sur les distributions de bénéfices (art 95) | 93.000 |
+| › Institution d’un prélèvement exceptionnel de 25% sur les distributions de bénéfices (art 95) | 93.000 |
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -2120,7 +2120,7 @@ Produits et remboursements divers  (dont ceux sur la contribution des organismes
 | Effet de l'évolution spontanée | -8.000 |
 | Effet des mesures du présent projet de loi de finances pour 2006 |  |
 | › Aménagement des droits | -135.250 |
-| › ♦ Mesure de périmètre: réaffectation du compte de partage de Monaco | -135.250 |
+| › Mesure de périmètre: réaffectation du compte de partage de Monaco | -135.250 |
 <!-- /tableau -->
 
 #### Intérêts moratoires: 15
@@ -2131,7 +2131,7 @@ Intérêts moratoires: 15
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
 | Aménagement des droits | 145.000 |
-| › ♦ Mesure de périmètre: affectation de crédits du chapitre 15-03 | 145.000 |
+| › Mesure de périmètre: affectation de crédits du chapitre 15-03 | 145.000 |
 <!-- /tableau -->
 
 #### Remises de débets: 16
@@ -2142,7 +2142,7 @@ Remises de débets: 16
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
 | Aménagement des droits | 56.000 |
-| › ♦ Mesure de périmètre: affectation de crédits du chapitre 15-06 | 56.000 |
+| › Mesure de périmètre: affectation de crédits du chapitre 15-06 | 56.000 |
 <!-- /tableau -->
 
 ### Taxe professionnelle
@@ -2159,21 +2159,21 @@ Autres facteurs de variation ayant une incidence en 2006 1.315.000
 
 Mesures de la loi de finances pour 2005
 
-♦ Prorogation du dispositif de dégrèvement de taxe professionnelle au titre des investissements nouveaux (art 95)
+- Prorogation du dispositif de dégrèvement de taxe professionnelle au titre des investissements nouveaux (art 95)
 
 10.000
 
-♦ Dégrèvement complémentaire de taxe professionnelle pour tenir compte de la dotation aux amortissements relatifs aux investissements nouveaux dans le calcul du plafonnement sur la valeur ajoutée (art. 1647 B octies) (art 100)
+- Dégrèvement complémentaire de taxe professionnelle pour tenir compte de la dotation aux amortissements relatifs aux investissements nouveaux dans le calcul du plafonnement sur la valeur ajoutée (art. 1647 B octies) (art 100)
 
 40.000
 
 Loi pour le soutien à la consommation et à l’investissement
 
-♦ Dégrèvement temporaire de taxe professionnelle des investissements nouveaux réalisés entre le 01/01/2004 et le 30/06/2005 (art 11) 1.250.000
+- Dégrèvement temporaire de taxe professionnelle des investissements nouveaux réalisés entre le 01/01/2004 et le 30/06/2005 (art 11) 1.250.000
 
 Mesures de la loi de finances pour 2003
 
-♦ Dégrèvement de taxe professionnelle au titre des immobilisations nouvelles affecteés à la recherche (art 82) 15.000
+- Dégrèvement de taxe professionnelle au titre des immobilisations nouvelles affecteés à la recherche (art 82) 15.000
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
@@ -2193,7 +2193,7 @@ Autres facteurs de variation ayant une incidence en 2006 2.000
 
 Mesures de la loi de finances pour 2001
 
-♦ Dégrèvement de taxe foncière sur les propriétés non bâties accordé aux jeunes agriculteurs: extension à ceux installés depuis le 01/01/2001 ayant souscrit un contrat territorial d’exploitation (article 82)
+- Dégrèvement de taxe foncière sur les propriétés non bâties accordé aux jeunes agriculteurs: extension à ceux installés depuis le 01/01/2001 ayant souscrit un contrat territorial d’exploitation (article 82)
 
 2.000
 
@@ -2233,31 +2233,31 @@ Récapitulation des recettes non fiscales
 
 Hors recettes d’ordre liées à la gestion de la dette, le produit des recettes non fiscales attendu en 2005, évalué à 33,2 Md€ en LFI, est révisé à 34,4 Md€ dans le cadre du projet de loi de finances pour 2006. Cette révision à la hausse de près de 1,2 Md€ s’explique principalement par le report en 2005 de la perception de la Taxe d’aide au commerce et à l’artisanat qui aurait du normalement être recouvrée en 2004, s’ajoutant ainsi à la taxe exigible en 2005. En outre, des remboursements anticipés d’intérêts des prêts du Trésor à des pays étrangers conduisent à revoir à la hausse de 230 M€ l’évaluation des recettes non fiscales. Si, globalement, les évolutions des autres recettes apparaissent supérieures à celles prévues en LFI de 300 M€, ceci masque des révisions parfois importantes de certaines évaluations de recettes :
 
-♦ le produit des participations de l’État (titre 1 des recettes non fiscales : « exploitations industrielles et commerciales et établissements publics à caractère financier) est ainsi supérieur de 302 M€ aux évaluations faites en LFI, essentiellement sous l’effet de versements plus important que prévu de la part de la CDC au titre de sa contribution représentative de l’impôt sur les sociétés (+52 M€). Par ailleurs, le produit 2005 des participations dans des entreprises non financières devrait être supérieur de 308 M€ aux évaluations de la LFI ;
+- le produit des participations de l’État (titre 1 des recettes non fiscales : « exploitations industrielles et commerciales et établissements publics à caractère financier) est ainsi supérieur de 302 M€ aux évaluations faites en LFI, essentiellement sous l’effet de versements plus important que prévu de la part de la CDC au titre de sa contribution représentative de l’impôt sur les sociétés (+52 M€). Par ailleurs, le produit 2005 des participations dans des entreprises non financières devrait être supérieur de 308 M€ aux évaluations de la LFI ;
 
-♦ une révision à la baisse des recettes (-420 M€ au total) liées à la gestion du domaine de l’État, au vu des résultats obtenus en exécution 2004 et au cours des premiers mois de l’année 2005. C’est en particulier le cas pour les recettes de la ligne « Produits et revenus du domaine encaissés par les comptables des impôts » (-173 M€) et de la ligne 211 « Produits de la cession d’éléments du patrimoine immobilier de l’État » (-250 M€) ;
+- une révision à la baisse des recettes (-420 M€ au total) liées à la gestion du domaine de l’État, au vu des résultats obtenus en exécution 2004 et au cours des premiers mois de l’année 2005. C’est en particulier le cas pour les recettes de la ligne « Produits et revenus du domaine encaissés par les comptables des impôts » (-173 M€) et de la ligne 211 « Produits de la cession d’éléments du patrimoine immobilier de l’État » (-250 M€) ;
 
-♦ une révision à la base de certaines taxes et redevances, c’est en particulier le cas du prélèvement sur les casinos (- 48 M€), du reversement de diverses ressources affectées (-90 M€) ;
+- une révision à la base de certaines taxes et redevances, c’est en particulier le cas du prélèvement sur les casinos (- 48 M€), du reversement de diverses ressources affectées (-90 M€) ;
 
-♦ des révisions à la hausse de certaines recettes, dont 600 M€ de prélèvement supplémentaire sur la COFACE par rapport à la prévision de la précédent LFI
+- des révisions à la hausse de certaines recettes, dont 600 M€ de prélèvement supplémentaire sur la COFACE par rapport à la prévision de la précédent LFI
 
 ###### Prévisions pour 2006
 
 Avec la prise en compte des mesures nouvelles proposées dans le cadre du PLF et les changements de périmètre (cf. introduction de ce volume), les recettes non fiscales (hors recettes d’ordre) s’élèveraient à 24,8 milliards € en 2006, en baisse de 9,6 milliards € par rapport à l’évaluation révisée pour 2005. Le facteur principal de cette évolution réside dans la création d’un Compte d’Affectation Spéciale dédié spécifiquement au suivi des pensions des agents relevant de la fonction publique d’État ou de régimes assimilés. A périmètre comparable, les recettes non fiscales s’établissent à 35,5 Md€, s’inscrivant ainsi en hausse de plus de 1 Md€. Cette progression à périmètre constant masque un grand nombre d’évolutions divergentes dont les principales sont les suivantes :
 
-♦ une hausse des recettes liées aux participations de l’État de près de 1,8 Md€ (titre 1), dont la majeure partie proviendrait de la hausse des versements d’EDF (+688 M€) et de France Télécom (+212 M€) s’agissant des entreprises non financières et de la Banque de France (+380 M€) et de la Caisse des Dépôts et Consignations (+213 M€) pour les entreprises financières ;
+- une hausse des recettes liées aux participations de l’État de près de 1,8 Md€ (titre 1), dont la majeure partie proviendrait de la hausse des versements d’EDF (+688 M€) et de France Télécom (+212 M€) s’agissant des entreprises non financières et de la Banque de France (+380 M€) et de la Caisse des Dépôts et Consignations (+213 M€) pour les entreprises financières ;
 
-♦ la fin des versements de la CADES qui constitue dorénavant un manque à gagner pour le budget général de 3 Md€ ;
+- la fin des versements de la CADES qui constitue dorénavant un manque à gagner pour le budget général de 3 Md€ ;
 
-♦ une révision  à la baisse de la ligne 211 « Produits de la cession d’éléments du patrimoine immobilier de l’État » (-200 M€), de la ligne 805 « recettes accidentelles » (-400 M€) en raison de la non reconduction de la recette relative au culot d’émission de billets privés de cours légal et de la ligne 899 « recettes diverses » (-600 M€) en raison de la non reconduction de la reprise sur les provisions afférentes au droit à primes des Plans d’Épargne Populaire;
+- une révision à la baisse de la ligne 211 « Produits de la cession d’éléments du patrimoine immobilier de l’État » (-200 M€), de la ligne 805 « recettes accidentelles » (-400 M€) en raison de la non reconduction de la recette relative au culot d’émission de billets privés de cours légal et de la ligne 899 « recettes diverses » (-600 M€) en raison de la non reconduction de la reprise sur les provisions afférentes au droit à primes des Plans d’Épargne Populaire;
 
-♦ un prélèvement exceptionnel de 110 millions € sur l’excédent de trésorerie de l’Institut de Géographie National ;
+- un prélèvement exceptionnel de 110 millions € sur l’excédent de trésorerie de l’Institut de Géographie National ;
 
-♦ un prélèvement sur les fonds d’épargne gérés par la Caisse des Dépôts et Consignations plus élevé qu’en 2005 (+653 M€)
+- un prélèvement sur les fonds d’épargne gérés par la Caisse des Dépôts et Consignations plus élevé qu’en 2005 (+653 M€)
 
-♦ un prélèvement exceptionnel sur le fonds de garantie à l’accession sociale (+ 1,4 Md€)
+- un prélèvement exceptionnel sur le fonds de garantie à l’accession sociale (+ 1,4 Md€)
 
-♦ la perception de revenus exceptionnels liés d’une part au résultat des sociétés autoroutières (+950 M€) et d’autre part à la valorisation du foncier non ferroviaire de Réseau Ferré de France (+350 M€).
+- la perception de revenus exceptionnels liés d’une part au résultat des sociétés autoroutières (+950 M€) et d’autre part à la valorisation du foncier non ferroviaire de Réseau Ferré de France (+350 M€).
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
@@ -2351,7 +2351,7 @@ Les résultats partiels en gestion ne remettent pas en cause la prévision de la
 | --- | --- |
 | Effet de l'évolution spontanée | 117.000 |
 | › Effet des mesures du présent projet de loi de finances pour 2006 | 80.000 |
-| › ♦ Suppression du Fonds National pour le Développement du Sport | 80.000 |
+| › Suppression du Fonds National pour le Développement du Sport | 80.000 |
 <!-- /tableau -->
 
 ### Produits des participations de l’Etat dans des entreprises non financières et bénéfices des établissements publics non financiers (ligne 2116)
@@ -2413,7 +2413,7 @@ A titre expérimental, il est crée une ligne de recette non fiscale afin d’id
 | --- | --- |
 | Effet de l'évolution spontanée | 40 |
 | Effet des mesures du présent projet de loi de finances pour 2006 | 23.760 |
-| ♦ Paiement par les administrations de leurs loyers budgétaires | 23.760 |
+| Paiement par les administrations de leurs loyers budgétaires | 23.760 |
 <!-- /tableau -->
 
 ### Produit de la cession d’éléments du patrimoine immobilier de l’État (ligne 2211)
@@ -2426,7 +2426,7 @@ Effet de l'évolution spontanée -100.000
 
 Effet des mesures du présent projet de loi de finances pour 2006 -340.000
 
-♦ Affectation de 85% du produit des cessions d’éléments du patrimoine immobilier de l’Etat au Compte d’Affectation Spéciale "Gestion du patrimoine immobilier de l’Etat"
+- Affectation de 85% du produit des cessions d’éléments du patrimoine immobilier de l’Etat au Compte d’Affectation Spéciale "Gestion du patrimoine immobilier de l’Etat"
 
 -340.000
 
@@ -2502,7 +2502,7 @@ Effet de l'évolution spontanée 70.000
 
 Effet des mesures du présent projet de loi de finances pour 2006 -180.000
 
-♦ Affectation d’une partie du produit des amendes liées au contrôle systématisé automatique à l’Agence de Financement des Infrastructures de Transport de France et au Compte d’Affectation Spéciale "Contrôle et sanction automatisés des infractions au code de la route"
+- Affectation d’une partie du produit des amendes liées au contrôle systématisé automatique à l’Agence de Financement des Infrastructures de Transport de France et au Compte d’Affectation Spéciale "Contrôle et sanction automatisés des infractions au code de la route"
 
 -180.000
 
@@ -2518,7 +2518,7 @@ Effet des mesures du présent projet de loi de finances pour 2006 -60.000
 
 -60.000
 
-♦ Affectation d’une partie du produit des amendes liées au contrôle systématisé automatique à l’Agence de Financement des Infrastructures de Transport de France et au Compte d’Affectation Spéciale "Contrôle et sanction automatisés des infractions au code de la route"
+- Affectation d’une partie du produit des amendes liées au contrôle systématisé automatique à l’Agence de Financement des Infrastructures de Transport de France et au Compte d’Affectation Spéciale "Contrôle et sanction automatisés des infractions au code de la route"
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
@@ -2641,7 +2641,7 @@ La clôture du Compte d’affectation spéciale n°902-25  “ Fonds d’interve
 | --- | --- |
 | Effet de l'évolution spontanée | -10.780 |
 | › Effet des mesures du présent projet de loi de finances pour 2006 | 80.680 |
-| › ♦ Budgétisation du CAS de l’aviation civile | 80.680 |
+| › Budgétisation du CAS de l’aviation civile | 80.680 |
 <!-- /tableau -->
 
 ### Produit de la taxe sur certaines dépenses publicitaires (ligne 2345)
@@ -2652,7 +2652,7 @@ Il est proposé dans le présent PLF de budgétiser le Compte d’Affectation Sp
 |  | En milliers d'euros |
 | --- | --- |
 | Effet des mesures du présent projet de loi de finances pour 2006 | 29.000 |
-| › ♦ Budgétisation du Compte d’Affectation Spéciale "Fonds de Modernisation de la Presse" | 29.000 |
+| › Budgétisation du Compte d’Affectation Spéciale "Fonds de Modernisation de la Presse" | 29.000 |
 <!-- /tableau -->
 
 <!-- p. 84 -->
@@ -2704,7 +2704,7 @@ En milliers d'euros
 
 Effet des mesures du présent projet de loi de finances pour 2006 0
 
-♦ Affectation des recettes en atténuation des charges de la dette et des frais de trésorerie au compte de commerce relatif à la gestion de la dette
+- Affectation des recettes en atténuation des charges de la dette et des frais de trésorerie au compte de commerce relatif à la gestion de la dette
 
 0
 
@@ -2746,7 +2746,7 @@ Effet de l'évolution spontanée 150.000
 
 Effet des mesures du présent projet de loi de finances pour 2006 -4.622.000
 
-♦ Affectation des retenues pour pensions civiles et militaires (part agent) au Compte d’Affectation Spéciale "Pensions"
+- Affectation des retenues pour pensions civiles et militaires (part agent) au Compte d’Affectation Spéciale "Pensions"
 
 -4.622.000
 
@@ -2760,7 +2760,7 @@ Effet de l'évolution spontanée -7.000
 
 Effet des mesures du présent projet de loi de finances pour 2006 -1.283.000
 
-♦ Affectation de la Contribution de France Télécom (charges de pensions) au Compte d’affectation Spéciale "Pensions"
+- Affectation de la Contribution de France Télécom (charges de pensions) au Compte d’affectation Spéciale "Pensions"
 
 -1.283.000
 
@@ -2785,7 +2785,7 @@ En milliers d'euros
 | --- | --- |
 | Effet de l'évolution spontanée | 100 |
 | Effet des mesures du présent projet de loi de finances pour 2006 | -15.000 |
-| ♦ Affectation des contributions au Fonds de retraites des ouvriers des établissements industriels de l’Etat au Compte d’Affectation Spéciale "Pensions" | -15.000 |
+| Affectation des contributions au Fonds de retraites des ouvriers des établissements industriels de l’Etat au Compte d’Affectation Spéciale "Pensions" | -15.000 |
 <!-- /tableau -->
 
 ### Contributions aux charges de pensions de La Poste (ligne 2508)
@@ -2802,7 +2802,7 @@ Effet de l'évolution spontanée 184.000
 
 Effet des mesures du présent projet de loi de finances pour 2006 -3.104.000
 
-♦ Affectation des contributions des charges de pensions de la Poste au Compte d’Affectation Spéciale "Pensions"
+- Affectation des contributions des charges de pensions de la Poste au Compte d’Affectation Spéciale "Pensions"
 
 -3.104.000
 
@@ -2816,7 +2816,7 @@ Effet de l'évolution spontanée 54.000
 
 Effet des mesures du présent projet de loi de finances pour 2006 -837.000
 
-♦ Affectation des contributions des charges de pensions de divers organismes publics ou semi-publics au Compte d’Affectation Spéciale "Pensions"
+- Affectation des contributions des charges de pensions de divers organismes publics ou semi-publics au Compte d’Affectation Spéciale "Pensions"
 
 -837.000
 
@@ -2887,7 +2887,7 @@ En milliers d'euros
 
 Effet des mesures du présent projet de loi de finances pour 2006 -1.000
 
-♦ Affectation des contributions au Fonds de Solidarité Vieillesse au Compte d’Affectation Spéciale "Pensions" -1.000
+- Affectation des contributions au Fonds de Solidarité Vieillesse au Compte d’Affectation Spéciale "Pensions" -1.000
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
@@ -2958,7 +2958,7 @@ Effet de l'évolution spontanée -400.000
 
 Effet des mesures du présent projet de loi de finances pour 2006 -50.000
 
-♦ Affectation des reversements de la Caisse Nationale d’Assurance Vieillesse et de l’IRCANTEC au Compte d’Affectation Spéciale "Pensions"
+- Affectation des reversements de la Caisse Nationale d’Assurance Vieillesse et de l’IRCANTEC au Compte d’Affectation Spéciale "Pensions"
 
 -50.000
 
@@ -2985,7 +2985,7 @@ Effet de l'évolution spontanée 34.400
 
 Effet des mesures du présent projet de loi de finances pour 2006 -2.739.500
 
-♦ Affectation des recettes en atténuation des charges de la dette et des frais de trésorerie au compte de commerce relatif à la gestion de la dette
+- Affectation des recettes en atténuation des charges de la dette et des frais de trésorerie au compte de commerce relatif à la gestion de la dette
 
 -2.739.500
 
@@ -3031,7 +3031,7 @@ Effet de l'évolution spontanée 32.000
 
 Effet des mesures du présent projet de loi de finances pour 2006 -359.000
 
-♦ Affectation du versement de l’établissement chargé de la soulte de France Télécom au Compte d’Affectation Spéciale "Pensions"
+- Affectation du versement de l’établissement chargé de la soulte de France Télécom au Compte d’Affectation Spéciale "Pensions"
 
 -359.000
 
@@ -3039,19 +3039,19 @@ Effet des mesures du présent projet de loi de finances pour 2006 -359.000
 
 En 2005, les recettes de cette ligne s’établiraient à environ 1 226 M€. Elles comprendraient pour l’essentiel :
 
-♦ 200 M€, correspondant au remboursement des avances à l’aviation civile ;
+- 200 M€, correspondant au remboursement des avances à l’aviation civile ;
 
-♦ 600 millions € correspondant aux reprises sur provisions afférentes au droit à primes des Plans d’Épargne Populaire ; En 2006, les recettes de cette ligne s’élèveraient à 3630,8 M€, soit une hausse de 2 404,8 M€ par rapport à 2005 qui s’explique par le caractère exceptionnel des montants enregistrés sur cette ligne. Pour cette année, les recettes principales seraient :
+- 600 millions € correspondant aux reprises sur provisions afférentes au droit à primes des Plans d’Épargne Populaire ; En 2006, les recettes de cette ligne s’élèveraient à 3630,8 M€, soit une hausse de 2 404,8 M€ par rapport à 2005 qui s’explique par le caractère exceptionnel des montants enregistrés sur cette ligne. Pour cette année, les recettes principales seraient :
 
-♦ 205 millions €, correspondant au remboursement des avances à l’aviation civile ;
+- 205 millions €, correspondant au remboursement des avances à l’aviation civile ;
 
-♦ Un revenu sur le résultat des sociétés autoroutières : 950 M€ ;
+- Un revenu sur le résultat des sociétés autoroutières : 950 M€ ;
 
-♦ Un prélèvement exceptionnel effectué sur le fond de garantie à l’accession sociale : 1 400 M€ ;
+- Un prélèvement exceptionnel effectué sur le fond de garantie à l’accession sociale : 1 400 M€ ;
 
-♦ Un prélèvement exceptionnel sur la trésorerie de l’Institut de Géographie National : 110 M€ ;
+- Un prélèvement exceptionnel sur la trésorerie de l’Institut de Géographie National : 110 M€ ;
 
-♦ Un revenu lié à la valorisation du foncier non ferroviaire de Réseau Ferré de France : 350 M€ ;
+- Un revenu lié à la valorisation du foncier non ferroviaire de Réseau Ferré de France : 350 M€ ;
 
 En milliers d'euros
 
@@ -3061,7 +3061,7 @@ Effet des mesures du présent projet de loi de finances pour 2006 4.890
 
 4.890
 
-♦ Budgétisation des fonds de concours relatifs aux missions Sécurité sanitaire et Recherche et enseignement supérieur du Ministère de l’Agriculture
+- Budgétisation des fonds de concours relatifs aux missions Sécurité sanitaire et Recherche et enseignement supérieur du Ministère de l’Agriculture
 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
@@ -3109,15 +3109,15 @@ Effet des mesures du présent projet de loi de finances pour 2006
 
 Aménagement des droits 153.127
 
-♦ Majoration de la DGF au titre de la réforme de la DGE 143.127
+- Majoration de la DGF au titre de la réforme de la DGE 143.127
 
-♦ Majoration de la DGF au titre du régime de retraite des sapeurs pompiers volontaires 10.000
+- Majoration de la DGF au titre du régime de retraite des sapeurs pompiers volontaires 10.000
 
 Effet de l'incidence en  des mesures prises antérieurement
 
 Autres facteurs de variation ayant une incidence en 2006 -41.626
 
-♦ Recentralisation de certaines dépenses sanitaires en application de l’article 71 de la loi n°2004-809 du 13 août 2004
+- Recentralisation de certaines dépenses sanitaires en application de l’article 71 de la loi n°2004-809 du 13 août 2004
 
 -41.626
 
@@ -3161,11 +3161,11 @@ Effet de l'incidence en  des mesures prises antérieurement
 
 Autres facteurs de variation ayant une incidence en 2006 -10.290
 
-♦ Achèvement du dispositif de compensation allouée aux collectivités locales au titre des rôles supplémentaires de taxe professionnelle non pris en compte entre 1998 et 2001
+- Achèvement du dispositif de compensation allouée aux collectivités locales au titre des rôles supplémentaires de taxe professionnelle non pris en compte entre 1998 et 2001
 
 -17.790
 
-♦ Tranche 2006 de la compensation allouée aux collectivités locales au titre de l’article 1er de la loi de finances rectificative pour 2004
+- Tranche 2006 de la compensation allouée aux collectivités locales au titre de l’article 1er de la loi de finances rectificative pour 2004
 
 7.500
 
@@ -3199,7 +3199,7 @@ Aménagement des droits 140.000
 
 140.000
 
-♦ Compensation de l’exonération de 20% de la part communale de la taxe foncière sur les propriétés non bâties (TFPNB) en faveur des agriculteurs exploitants
+- Compensation de l’exonération de 20% de la part communale de la taxe foncière sur les propriétés non bâties (TFPNB) en faveur des agriculteurs exploitants
 
 ### Dotation élu local (ligne 3108)
 
@@ -3538,221 +3538,221 @@ Secteur social
 | Nom de l’imposition : | 1998 | 8006 | 8223 |
 | Taxe et droits de consommation sur les tabacs |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS ; FCAATA ; Fonds de financement des prestations sociales des non-salariés agricoles ; Fonds CMUC |  |  |  |
+| › CNAMTS ; FCAATA ; Fonds de financement des prestations sociales des non-salariés agricoles ; Fonds CMUC |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 575 du code général des impôts, art.47 de la LFI 1997, art. 55 de la LFI 2000, art.29 de la LFI 2001 et art. du présent PLF |  |  |  |
+| › Art. 575 du code général des impôts, art.47 de la LFI 1997, art. 55 de la LFI 2000, art.29 de la LFI 2001 et art. du présent PLF |  |  |  |
 | › Nom de l’imposition : | 375 | 375 | 375 |
 | › Cotisation spéciale sur les boissons alcooliques |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS |  |  |  |
+| › CNAMTS |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L 245-7 à L245-12 du code de la sécurité sociale |  |  |  |
+| › Art. L 245-7 à L245-12 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : |  |  | 125 |
 | › Droit de circulation sur les vins, cidres, poirés et hydromels |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de Sécurité Sociale |  |  |  |
+| › Divers régimes de Sécurité Sociale |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 438 du code général des impôts ; art. L. 135-3 du code de la sécurité sociale ; article du présent PLF |  |  |  |
+| › Art. 438 du code général des impôts ; art. L. 135-3 du code de la sécurité sociale ; article du présent PLF |  |  |  |
 | › Nom de l’imposition : |  |  | 126 |
 | › Droit de consommation sur les produits intermédiaires |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de Sécurité Sociale |  |  |  |
+| › Divers régimes de Sécurité Sociale |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art.402 bis du code général des impôts, art. 43 de la LFI 1994, art. 28 de la loi de financement de la sécurité sociale pour 1996 et art. L. 131-8 du code de la sécurité sociale ; article du présent PLF |  |  |  |
+| › Art.402 bis du code général des impôts, art. 43 de la LFI 1994, art. 28 de la loi de financement de la sécurité sociale pour 1996 et art. L. 131-8 du code de la sécurité sociale ; article du présent PLF |  |  |  |
 | › Nom de l’imposition : |  |  | 1908 |
 | › Droit de consommation sur les alcools |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de Sécurité Sociale |  |  |  |
+| › Divers régimes de Sécurité Sociale |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 403-1 et 1.615 bis du code général des impôts, et ARt L 131-8 du code de la sécurité sociale ; article du présent PLF |  |  |  |
+| › Art. 403-1 et 1.615 bis du code général des impôts, et ARt L 131-8 du code de la sécurité sociale ; article du présent PLF |  |  |  |
 | › Nom de l’imposition : |  |  | 378 |
 | › Droit sur les bières et les boissons non alcoolisées |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de Sécurité Sociale |  |  |  |
+| › Divers régimes de Sécurité Sociale |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 520 A I a et b du code général des impôts ; art. L135-3 du code de la sécurité sociale ; article du présent PLF |  |  |  |
+| › Art 520 A I a et b du code général des impôts ; art. L135-3 du code de la sécurité sociale ; article du présent PLF |  |  |  |
 | › Nom de l’imposition : | 0,2 | 0,2 | 0,2 |
 | ›› Taxe sur les prémix |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS |  |  |  |
+| › CNAMTS |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1613 bis du code général des impôts ; art. 29 de la loi n°96-1160 du 27 décembre 1996 de financement de la sécurité sociale pour 1997 ; art. 12 de la loi n°98-1194 du 23 décembre 1998 de financement de la sécurité sociale pour 1999 |  |  |  |
+| › Art. 1613 bis du code général des impôts ; art. 29 de la loi n°96-1160 du 27 décembre 1996 de financement de la sécurité sociale pour 1997 ; art. 12 de la loi n°98-1194 du 23 décembre 1998 de financement de la sécurité sociale pour 1999 |  |  |  |
 | › Nom de l’imposition : | 1955 | 2153 | 2166 |
 | › Prélèvement sur les revenus du patrimoine et les produits de placement et contribution additionnelle de 0,3% |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAVTS, FSV, FRR et CNSA |  |  |  |
+| › CNAVTS, FSV, FRR et CNSA |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 245-14 à L. 245-16 du code de la sécurité sociale |  |  |  |
-| › ♦ Art. 9 de la loi n° 97-1164 du 19 décembre 1997 de financement de la sécurité sociale pour 1998 |  |  |  |
-| › ♦ Art. 10 de la loi n° 99-641 du 27 juillet 1999 portant création de la couverture maladie universelle |  |  |  |
+| › Art. L. 245-14 à L. 245-16 du code de la sécurité sociale |  |  |  |
+| › Art. 9 de la loi n° 97-1164 du 19 décembre 1997 de financement de la sécurité sociale pour 1998 |  |  |  |
+| › Art. 10 de la loi n° 99-641 du 27 juillet 1999 portant création de la couverture maladie universelle |  |  |  |
 | › Nom de l’imposition : | 66802 | 71416 | 76453 |
 | › Contribution Sociale Généralisée (CSG) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAF, FSV, régimes obligatoires d’assurance maladie ; CNSA |  |  |  |
+| › CNAF, FSV, régimes obligatoires d’assurance maladie ; CNSA |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L. 136-1 à L. 136-8 et L. 139-2 du code de la sécurité sociale |  |  |  |
+| › Art L. 136-1 à L. 136-8 et L. 139-2 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 4903 | 5130 | 5300 |
 | › Contribution pour le Remboursement de la Dette Sociale (CRDS) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CADES |  |  |  |
+| › CADES |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 14 à 19 de l’ordonnance n°96-50 du 24 janvier 1996 relative au remboursement de la dette sociale |  |  |  |
+| › Art. 14 à 19 de l’ordonnance n°96-50 du 24 janvier 1996 relative au remboursement de la dette sociale |  |  |  |
 | › Nom de l’imposition : | 3320 | 3462 | 3733 |
 | › Contibution sociale de Solidarité des Sociétés (C3S) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Régimes de protection sociale des non salariés ; FRR |  |  |  |
+| › Régimes de protection sociale des non salariés ; FRR |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art.L651-1 à L. 651-9 du code de la sécurité sociale |  |  |  |
-| › ♦ Art. 36 de la LFI 2002 |  |  |  |
+| › Art.L651-1 à L. 651-9 du code de la sécurité sociale |  |  |  |
+| › Art. 36 de la LFI 2002 |  |  |  |
 | › Nom de l’imposition : | 349 | 373 | 400 |
 | › Contribution due par les grossistes répartiteurs sur leurs ventes aux officines pharmaceutiques |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS, CANAM, régimes des exploitants et salariés agricoles |  |  |  |
+| › CNAMTS, CANAM, régimes des exploitants et salariés agricoles |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L138-1 à L138-9 du code de la sécurité sociale |  |  |  |
+| › Art. L138-1 à L138-9 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 0 | 0 | 0 |
 | ›› Contribution à la charge des laboratoires pharmaceutiques non conventionnés avec le comité économique du médicament |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS;CANAM;régimes des exploitants et des salariés |  |  |  |
+| › CNAMTS;CANAM;régimes des exploitants et des salariés |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 138-10 à L. 138-19 du code de la sécurité sociale |  |  |  |
+| › Art. L. 138-10 à L. 138-19 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 185 | 210 | 214 |
 | › Contribution due par les laboratoires sur leurs dépenses de publicité |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS |  |  |  |
+| › CNAMTS |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L.245-1 à L.245-6, du code de la sécurité sociale |  |  |  |
+| › Art. L.245-1 à L.245-6, du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 1205,9 | 1230 | 1267 |
 | › Contribution de Solidarité en faveur des travailleurs privés d’emploi |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds de solidarité |  |  |  |
+| › Fonds de solidarité |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Loi 82-939 du 4 novembre 1982 |  |  |  |
+| › Loi 82-939 du 4 novembre 1982 |  |  |  |
 | › Nom de l’imposition : | 24 | 24 | 24 |
 | › Prélèvement sur les ressources de différents régimes de prestations familiales |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ UNAF |  |  |  |
+| › UNAF |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 11 du code de la famille et de l’aide sociale; loi 75-629 du 11 juillet 1975 |  |  |  |
+| › Art. 11 du code de la famille et de l’aide sociale; loi 75-629 du 11 juillet 1975 |  |  |  |
 | › Nom de l’imposition : |  |  | 520 |
 | › Taxe sur les contributions patronales au financement de la prévoyance complémentaire |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de Sécurité Sociale |  |  |  |
+| › Divers régimes de Sécurité Sociale |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L 137-1 à L. 137-4 du code de la sécurité sociale ; article du présent PLF |  |  |  |
+| › Art. L 137-1 à L. 137-4 du code de la sécurité sociale ; article du présent PLF |  |  |  |
 | › Nom de l’imposition : | 6 | 6 | 6 |
 | › Redevance due par les titulaires de titres d’exploitation de mines d’hydrocarbures liquides ou gazeux |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Caisse Autonome Nationale de Sécurité Sociale dans les Mines |  |  |  |
+| › Caisse Autonome Nationale de Sécurité Sociale dans les Mines |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 31 code minier |  |  |  |
+| › Art 31 code minier |  |  |  |
 | › Nom de l’imposition : | 291 | 294 | 316 |
 | › Contribution des organismes de protection sociale complémentaire à la couverture universelle du risque maladie |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds CMU |  |  |  |
+| › Fonds CMU |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 27 de la loi n°99-641 du 27 juillet 1999 portant création de la couverture maladie universelle |  |  |  |
-| › ♦ Art. L. 862-4 du code de la sécurité sociale |  |  |  |
+| › Art. 27 de la loi n°99-641 du 27 juillet 1999 portant création de la couverture maladie universelle |  |  |  |
+| › Art. L. 862-4 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 12 | 13 | 12 |
 | › Droits de plaidoirie |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Caisse nationale des barreaux français (CNBF) |  |  |  |
+| › Caisse nationale des barreaux français (CNBF) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Loi du 31 juillet 1921 réaffirmée par la loi n° 94-637 du 25 juillet 1994 |  |  |  |
+| › Loi du 31 juillet 1921 réaffirmée par la loi n° 94-637 du 25 juillet 1994 |  |  |  |
 | › Nom de l’imposition : | 102 | 125 | 435 |
 | › Contribution due par les entreprises exploitant des médicaments bénéficiant d’une AMM |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS |  |  |  |
+| › CNAMTS |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L 245-6 du code de la sécurité sociale |  |  |  |
+| › Art. L 245-6 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 2 | 40 | 44 |
 | › Contribution due par les entreprises fabricant ou exploitant des dispositifs médicaux sur leur dépenses de publicité |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS |  |  |  |
+| › CNAMTS |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 245-5-1 à L245-5-6 du Code de la Sécurité Sociale |  |  |  |
+| › Art. L. 245-5-1 à L245-5-6 du Code de la Sécurité Sociale |  |  |  |
 | › Nom de l’imposition : |  |  | 2880 |
 | › TVA brute sur les produits pharmaceutiques (commerce de gros) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de Sécurité Sociale |  |  |  |
+| › Divers régimes de Sécurité Sociale |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Article du présent PLF |  |  |  |
+| › Article du présent PLF |  |  |  |
 | › Nom de l’imposition : |  |  | 2525 |
 | › TVA brute sur les tabacs |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de Sécurité Sociale |  |  |  |
+| › Divers régimes de Sécurité Sociale |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Article du présent PLF |  |  |  |
+| › Article du présent PLF |  |  |  |
 | › Nom de l’imposition : | 0 | 795 | 845 |
 | › Contribution additionnelle à la contribution sociale de solidarité des sociétés |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS |  |  |  |
+| › CNAMTS |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L 245.13 du code de la sécurité sociale |  |  |  |
+| › Art L 245.13 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : |  |  | 9408 |
 | › Taxe sur les salaires |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de Sécurité Sociale |  |  |  |
+| › Divers régimes de Sécurité Sociale |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Article du présent PLF |  |  |  |
+| › Article du présent PLF |  |  |  |
 | › Nom de l’imposition : | 1850 | 1938 | 1976 |
 | › PEFPC : Participation des employeurs occupant 10 salariés ou plus au développement de la formation continue des salariés et aux plans de formation (0,9% des salaires) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Organismes paritaires collecteurs agréés (OPCA) |  |  |  |
+| › Organismes paritaires collecteurs agréés (OPCA) |  |  |  |
 | › Nom de l’imposition : | 219 | 220 | 224 |
 | › PEFPC : Participation des employeurs occupant moins de 10 salariés au développement de la formation continue des salariés (0,15% des salaires) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Organismes paritaires collecteurs agréés (OPCA) |  |  |  |
+| › Organismes paritaires collecteurs agréés (OPCA) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 952-1 du code du travail |  |  |  |
+| › Art. L. 952-1 du code du travail |  |  |  |
 | › Nom de l’imposition : | 460 | 610 | 622 |
 | › PEFPC : Participation des employeurs occupant 10 salariés ou plus au financement du congé individuel de formation des salariés (0,2% des salaires versés) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Organismes paritaires agréés au titre du congé individuel de formation (OPACIF) |  |  |  |
+| › Organismes paritaires agréés au titre du congé individuel de formation (OPACIF) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 951-1 du code du travail |  |  |  |
+| › Art. L. 951-1 du code du travail |  |  |  |
 | › Nom de l’imposition : | 147 | 150 | 153 |
 | › Financement des congés individuels de formation des salariés sous contrats à durée déterminée (1% des salaires versés, ou moins en cas d’accord de branche) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Organismes paritaires agréés au titre du congé individuel de formation (OPACIF) |  |  |  |
+| › Organismes paritaires agréés au titre du congé individuel de formation (OPACIF) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 931-20 du code du travail |  |  |  |
+| › Art. L. 931-20 du code du travail |  |  |  |
 | › Nom de l’imposition : | 41 | 44 | 44 |
 | › PEFPC : Participation au financement de la formation des prfessions non salariées (à l’exception des artisans et des exploitants agricoles) correspondant à 0,15% du montant annuel du plafond de la sécurité sociale |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds d’assurance formation (FAF) des professions concernées |  |  |  |
+| › Fonds d’assurance formation (FAF) des professions concernées |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ L. 953-1 du code du travail |  |  |  |
+| › L. 953-1 du code du travail |  |  |  |
 | › Nom de l’imposition : | 1251,8 | 1260 | 1270 |
 | › Taxe d’apprentissage - versements aux centres de formation d’apprentis et aux établissements publics ou privés d’enseignement technologique et professionnel |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Etablissements de formation |  |  |  |
+| › Etablissements de formation |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 224 et suivants du code général des impôts |  |  |  |
+| › Art. 224 et suivants du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 151 | 151 | 151 |
 | › Taxe d’apprentissage - versements au titre de la péréquation |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Régions |  |  |  |
+| › Régions |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 224 et suivants du code général des impôts |  |  |  |
+| › Art. 224 et suivants du code général des impôts |  |  |  |
 | › Nom de l’imposition : |  | 198 | 594 |
 | › Contribution au développement de l’apprentissage |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Régions |  |  |  |
+| › Régions |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Article 37 de la loi de finances pour 2005 modifié par un article du présent PLF |  |  |  |
+| › Article 37 de la loi de finances pour 2005 modifié par un article du présent PLF |  |  |  |
 | › Nom de l’imposition : | 35 | 150 | 185 |
 | › Taxe d’apprentissage |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Régions via le Fonds national de développement et de modernisation de l’apprentissage |  |  |  |
+| › Régions via le Fonds national de développement et de modernisation de l’apprentissage |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L 118-2-3 du code du travail |  |  |  |
+| › Art. L 118-2-3 du code du travail |  |  |  |
 | › Nom de l’imposition : | 6,3 | nd | nd |
 | › Contribution pour le financement des contrats de formation en alternance à 0,1%, 0,3% ou 0,4% |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Association de gestion du fonds de formation en alternance (AGEFAL) |  |  |  |
+| › Association de gestion du fonds de formation en alternance (AGEFAL) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 235 ter KE et 235 ter GA bis du code général des impôts |  |  |  |
+| › Art. 235 ter KE et 235 ter GA bis du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 59 | nd | nd |
 | › Taxe destinée à financer le développement des actions de formation professionnelle dans les transports routiers |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
@@ -3762,11 +3762,11 @@ Secteur social
 <!-- entete-page: PLF 2006 Voies et Moyens -->
 <!-- pied-page: 121 -->
 
-♦ association pour le développement de la formation professionnelle dans les transports (AFT)
+- association pour le développement de la formation professionnelle dans les transports (AFT)
 
 ###### Textes législatifs :
 
-♦ Art. 53 A de la LFR d’hiver 2002
+- Art. 53 A de la LFR d’hiver 2002
 
 <!-- p. 122 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
@@ -3775,20 +3775,20 @@ Secteur social
 <!-- tableau id=p122-t084 pages=122 -->
 | Description | Recettes nettes (M €) › 2004 | Recettes nettes (M €) › Prévision › 2005 | Recettes nettes (M €) › Prévision › 2006 |
 | --- | --- | --- | --- |
-| ♦ Art. 1635 bis M du Code général des impôts |  |  |  |
+| Art. 1635 bis M du Code général des impôts |  |  |  |
 | Nom de l’imposition : | 42,6 | 47,7 | 50 |
 | Taxe pour le développement de la formation professionnelle dans le bâtiment et les travaux publics |  |  |  |
 <!-- /tableau -->
 
 ###### Organismes bénéficiaires :
 
-♦ Comité central de coordination de l’apprentissage du bâtiment et des travaux publics (CCCABTP)
+- Comité central de coordination de l’apprentissage du bâtiment et des travaux publics (CCCABTP)
 
 ###### Textes législatifs :
 
-♦ Art. 53 B de la LFR d’hiver 2002
+- Art. 53 B de la LFR d’hiver 2002
 
-♦ Art. 1609 sexvicies du Code générale des impôts
+- Art. 1609 sexvicies du Code générale des impôts
 
 Nom de l’imposition : 29 nd nd
 
@@ -3796,13 +3796,13 @@ Taxe pour le développement de la formation professionnelle dans les métiers de
 
 ###### Organismes bénéficiaires :
 
-♦ Association nationale pour la formation automobile (ANFA)
+- Association nationale pour la formation automobile (ANFA)
 
 ###### Textes législatifs :
 
-♦ Art. 53 C de la LFR d’hiver 2002
+- Art. 53 C de la LFR d’hiver 2002
 
-♦ Art.  16309 quinvicies M du Code général des impôts
+- Art. 16309 quinvicies M du Code général des impôts
 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
@@ -3814,28 +3814,28 @@ Taxe pour le développement de la formation professionnelle dans les métiers de
 | Nom de l’imposition : | 262,4 | 266,86 | 272 |
 | Taxe pour frais de chambres d’agriculture |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Chambres départementales d’agriculture |  |  |  |
+| › Chambres départementales d’agriculture |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1604 du code général des impôts |  |  |  |
+| › Art. 1604 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 1 | 1 | 1 |
 | ›› Taxe pourvoyant aux dépenses de la chambre nationale de la batellerie artisanale |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Chambre nationale de la battelerie artisanale (CNBA) |  |  |  |
+| › Chambre nationale de la battelerie artisanale (CNBA) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art.93-11 de la loi de finances pour 1985 |  |  |  |
+| › Art.93-11 de la loi de finances pour 1985 |  |  |  |
 | › Nom de l’imposition : | 150 | 151 | 153 |
 | › Taxe pour frais de chambre des métiers (CM) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CM; Chambres régionales des métiers ; assemblée permanente des CM |  |  |  |
+| › CM; Chambres régionales des métiers ; assemblée permanente des CM |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1601 du code général des impôts |  |  |  |
+| › Art. 1601 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 998 | 1002 | 1005 |
 | › Taxe additionnelle à la taxe professionnelle pour frais de chambres de commerce et d’industrie (y compris DOM) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Chambres de commerce et de l’industrie ; CRCI ; assemblées permanente des CCI |  |  |  |
+| › Chambres de commerce et de l’industrie ; CRCI ; assemblées permanente des CCI |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Loi du 9 avril 1898 ; Art. 1600 du code général des impôts |  |  |  |
-| ♦ Art. 120 de la LFI 2003 |  |  |  |
+| › Loi du 9 avril 1898 ; Art. 1600 du code général des impôts |  |  |  |
+| Art. 120 de la LFI 2003 |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 124 -->
@@ -3848,96 +3848,96 @@ Taxe pour le développement de la formation professionnelle dans les métiers de
 | Nom de l’imposition : | 47 | 48 | 50 |
 | Taxe spéciale d’équipement |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Etablissement public de la Basse Seine |  |  |  |
-| › ♦ Etablissement public de la métropole lorraine |  |  |  |
-| › ♦ Etablissement public du Nord-Pas-de-Calais |  |  |  |
-| › ♦ Etablissement public foncier d’aménagement de la guyane |  |  |  |
-| › ♦ Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Guadeloupe |  |  |  |
-| › ♦ Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Martinique |  |  |  |
-| › ♦ Etablissement public foncier de l’ouest Rhône-Alpes |  |  |  |
-| › ♦ Etablissement public foncier de Provence-Alpes-Côtes d’Azur |  |  |  |
-| › ♦ Etablissement du Puy de Dôme |  |  |  |
-| › ♦ Etablissement public foncier Argenteuil-Bezons |  |  |  |
-| › ♦ Etablissement public de la région grenobloise |  |  |  |
+| › Etablissement public de la Basse Seine |  |  |  |
+| › Etablissement public de la métropole lorraine |  |  |  |
+| › Etablissement public du Nord-Pas-de-Calais |  |  |  |
+| › Etablissement public foncier d’aménagement de la guyane |  |  |  |
+| › Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Guadeloupe |  |  |  |
+| › Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Martinique |  |  |  |
+| › Etablissement public foncier de l’ouest Rhône-Alpes |  |  |  |
+| › Etablissement public foncier de Provence-Alpes-Côtes d’Azur |  |  |  |
+| › Etablissement du Puy de Dôme |  |  |  |
+| › Etablissement public foncier Argenteuil-Bezons |  |  |  |
+| › Etablissement public de la région grenobloise |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1607 bis, 1608,1609, 1609 A, 1609 B, 1609C, 1609C, 1609D, 1609 E, 1609 F, du code général des impôts |  |  |  |
-| › ♦ Art. 97 de la LFI pour 1998 |  |  |  |
-| › ♦ Art . 88 de la LFI pour 2001 |  |  |  |
-| › ♦ Art. 37 de la LFR pour 2002 |  |  |  |
+| › Art. 1607 bis, 1608,1609, 1609 A, 1609 B, 1609C, 1609C, 1609D, 1609 E, 1609 F, du code général des impôts |  |  |  |
+| › Art. 97 de la LFI pour 1998 |  |  |  |
+| › Art . 88 de la LFI pour 2001 |  |  |  |
+| › Art. 37 de la LFR pour 2002 |  |  |  |
 | › Nom de l’imposition : | 1327 | 1360 | 1394 |
 | › Participation des employeurs à l’effort de construction (PEEC) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Organismes collecteurs divers prévus à l’article R. 313-21 et suivants du code de la construction et de l’habitation |  |  |  |
+| › Organismes collecteurs divers prévus à l’article R. 313-21 et suivants du code de la construction et de l’habitation |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 313-1 du code de la construction et de l’habitation |  |  |  |
+| › Art. L. 313-1 du code de la construction et de l’habitation |  |  |  |
 | › Nom de l’imposition : | 72,2 | 70 | 70 |
 | › Cotisation versée par les organismes HLM et les SEM |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Caisse de garantie du logement social |  |  |  |
+| › Caisse de garantie du logement social |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 452-4 du code de la construction et de l’habitation |  |  |  |
+| › Art. L. 452-4 du code de la construction et de l’habitation |  |  |  |
 | › Nom de l’imposition : | 100 | 0 | 0 |
 | ›› Taxe sur les primes d’assurance |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds de compensation des risques de l’assurance-construction |  |  |  |
+| › Fonds de compensation des risques de l’assurance-construction |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 431-14 du code des assurances, |  |  |  |
-| › ♦ Art. 124 I de la LFI pour 2003 du 27 décembre 2003 |  |  |  |
+| › Art. L. 431-14 du code des assurances, |  |  |  |
+| › Art. 124 I de la LFI pour 2003 du 27 décembre 2003 |  |  |  |
 | › Nom de l’imposition : | 25 | 25 | 25 |
 | › Prélèvement sur le produit des primes ou cotisations additionnelles relatives à la grarantie contre le risque de catastrophes naturelles |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Loi du 2 février 1995 |  |  |  |
+| › Loi du 2 février 1995 |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Fonds de prévention des risques naturels majeurs |  |  |  |
+| › Fonds de prévention des risques naturels majeurs |  |  |  |
 | › Nom de l’imposition : | 1706 | 1799 | 1872 |
 | › Cotisation des employeurs |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds nationale d’aide au logement |  |  |  |
+| › Fonds nationale d’aide au logement |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Zrt. L. 834-1 du code de la sécurité sociale |  |  |  |
+| › Zrt. L. 834-1 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 21 | 25 | 25 |
 | › Taxe sur les logements vacants au profit de l’ANAH |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence Nationale pour l’Amélioration de l’Habitat |  |  |  |
+| › Agence Nationale pour l’Amélioration de l’Habitat |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 232 du code général des impôts |  |  |  |
-| › ♦ Art. 51 de la loi n° 98-657 du 29 juillet 1998 d’orientation relative à la lutte contre l’exclusion |  |  |  |
+| › Art. 232 du code général des impôts |  |  |  |
+| › Art. 51 de la loi n° 98-657 du 29 juillet 1998 d’orientation relative à la lutte contre l’exclusion |  |  |  |
 | › Nom de l’imposition : | 2436,9 | 2646 | 2652 |
 | › Versement de transport dû par les entreprises de plus de 9 salariés implantées en Ile - de France |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Syndicat des transports d’Ile de France (STIF) |  |  |  |
+| › Syndicat des transports d’Ile de France (STIF) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Loi 71-559 du 12 juillet 1971 |  |  |  |
+| › Loi 71-559 du 12 juillet 1971 |  |  |  |
 | › Nom de l’imposition : | 82 | 93 | 97 |
 | › Taxe sur les titulaires d’ouvrages de prise d’eau, rejet d’eau ou autres ouvrages hydrauliques destinés à prélever ou à évacuer des volumes d’eau |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Voies navigables de France (VNF) |  |  |  |
+| › Voies navigables de France (VNF) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 124 de la LFI pour 1991 |  |  |  |
+| › Art. 124 de la LFI pour 1991 |  |  |  |
 | › Nom de l’imposition : | 512 | 512 | 512 |
 | › Taxe d’aéroport |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Art. 1609 quatervicies du code générale des impôts |  |  |  |
+| › Art. 1609 quatervicies du code générale des impôts |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Personnes publiques ou privées exploitant des aérodromes |  |  |  |
+| › Personnes publiques ou privées exploitant des aérodromes |  |  |  |
 | › Nom de l’imposition : | 36,4 | 65 | nd |
 | › Cotisation additionnelle versée par les organismes HLM et les SEM |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Art.L.452-7 du code de la construction et de l’habitation |  |  |  |
+| › Art.L.452-7 du code de la construction et de l’habitation |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Caisse de garantie du logement social |  |  |  |
+| › Caisse de garantie du logement social |  |  |  |
 | Nom de l’imposition : |  |  | 140 M€ |
 | › Droits de consommation sur les tabacs |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ ACOSS (en compensation des pertes de recettes du FNAL) |  |  |  |
+| › ACOSS (en compensation des pertes de recettes du FNAL) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Débudgétisation proposée dans le présent PLF |  |  |  |
+| › Débudgétisation proposée dans le présent PLF |  |  |  |
 | › Nom de l’imposition : |  |  | 130 |
 | › Taxes sur les locaux à usage de bureaux |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Union d’Economie Sociale du Logement (UESL) |  |  |  |
+| › Union d’Economie Sociale du Logement (UESL) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Débudgétisation proposée dans le présent PLF |  |  |  |
+| › Débudgétisation proposée dans le présent PLF |  |  |  |
 | › Nom de l’imposition : | - | 31,4 | 55 |
 | › Taxes sur les nuisances sonores aéroportuaires |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
@@ -3947,11 +3947,11 @@ Taxe pour le développement de la formation professionnelle dans les métiers de
 <!-- entete-page: PLF 2006 Voies et Moyens -->
 <!-- pied-page: 126 -->
 
-♦ Personnes publiques ou privées exploitant des aérodromes
+- Personnes publiques ou privées exploitant des aérodromes
 
 ###### Textes législatifs :
 
-♦ Art 19 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 ; art 1609 quaterdecies section 6 bis du code général des impôts
+- Art 19 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 ; art 1609 quaterdecies section 6 bis du code général des impôts
 
 <!-- p. 127 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
@@ -3967,122 +3967,122 @@ Secteur agricole
 | Nom de l’imposition : | 86,59 | 87 | 87 |
 | Contributions additionnelle et complémentaire aux primes ou cotisations d’assurance couvrant à titre exclusif ou principal:- les dommages aux bâtiments et au cheptel mort affectés aux exploit. agric.; - les risques responsabilité civ. |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds nationale de garantie des calamités agricoles |  |  |  |
+| › Fonds nationale de garantie des calamités agricoles |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Loi 64-706 du 10/07/64 ; art. 80 de la LFI pour 1971 n° 70-1199 du 21 décembre 1970 |  |  |  |
-| › ♦ Art. 49 de la LFI pour 1972 n° 71-1061 du 29 décembre 1971 |  |  |  |
-| › ♦ Art. 35 de la LFR pour 1986 n° 86-1318 du 30 décembre 1986 |  |  |  |
-| › ♦ Art. 38 de la LFR pour 1991 n° 91-1323 du 30 décembre 1991 |  |  |  |
+| › Loi 64-706 du 10/07/64 ; art. 80 de la LFI pour 1971 n° 70-1199 du 21 décembre 1970 |  |  |  |
+| › Art. 49 de la LFI pour 1972 n° 71-1061 du 29 décembre 1971 |  |  |  |
+| › Art. 35 de la LFR pour 1986 n° 86-1318 du 30 décembre 1986 |  |  |  |
+| › Art. 38 de la LFR pour 1991 n° 91-1323 du 30 décembre 1991 |  |  |  |
 | › Nom de l’imposition : | 34,57 | 33,35 | 34 |
 | › Taxe piscicole |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Conseil supérieur de la pêche |  |  |  |
+| › Conseil supérieur de la pêche |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 141 du code rural |  |  |  |
+| › Art 141 du code rural |  |  |  |
 | › Nom de l’imposition : | 73,7 | 72,6 | 72,6 |
 | › Redevances cynégétiques |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Office national de la chasse et de la faune sauvage |  |  |  |
+| › Office national de la chasse et de la faune sauvage |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Décret 72-334 modifié du 27 avril 1972 ; art. 22 de la LFR pour 1974 n° 74-1114 du 27 décembre 1974 |  |  |  |
-| › ♦ Décret n°76-398 du 7mai 1976; art. 13 de la LFR pour 2002 n° 02-1050 du 6 août 2002 |  |  |  |
+| › Décret 72-334 modifié du 27 avril 1972 ; art. 22 de la LFR pour 1974 n° 74-1114 du 27 décembre 1974 |  |  |  |
+| › Décret n°76-398 du 7mai 1976; art. 13 de la LFR pour 2002 n° 02-1050 du 6 août 2002 |  |  |  |
 | › Nom de l’imposition : | 0,3 | 0,41 | 0,41 |
 | ›› Taxes de protection des obtentions végétales |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ INRA |  |  |  |
+| › INRA |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Loi 70-489 du 11/06/70 (arrêté du 19 décembre 1986) |  |  |  |
+| › Loi 70-489 du 11/06/70 (arrêté du 19 décembre 1986) |  |  |  |
 | › Nom de l’imposition : | 156 | 150 | 84 |
 | › Taxe additionnelle à la redevance sanitaire d’abbattage |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre national d’aménagement des structures des exploitations agricoles (CNASEA) |  |  |  |
+| › Centre national d’aménagement des structures des exploitations agricoles (CNASEA) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 28 de la LFI pour 2004 n°2003-1311 du 30 décembre 2003 |  |  |  |
-| › ♦ Art. 1609 sepvicies du code général des impôts |  |  |  |
+| › Art. 28 de la LFI pour 2004 n°2003-1311 du 30 décembre 2003 |  |  |  |
+| › Art. 1609 sepvicies du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 20 | 20 | 20 |
 | › Taxe affectée à l’office nationale interprofessionnel des céréales (ONIC) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Office national interprofessionnel des céréales (ONIC) |  |  |  |
+| › Office national interprofessionnel des céréales (ONIC) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 74 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
+| › Art. 74 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
 | › Nom de l’imposition : | 5 | 4,3 | 4,3 |
 | › Taxe au profit de l’Office national interprofessionnel des produits de la mer et de l’aquaculture (OFIMER) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Office national interprofessionnel des produits de la mer et de l’aquaculture (OFIMER) |  |  |  |
+| › Office national interprofessionnel des produits de la mer et de l’aquaculture (OFIMER) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 75 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
+| › Art. 75 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
 | › Nom de l’imposition : | 94 | 94 | 95 |
 | › Taxe sur le chiffre d’affaires des exploitants agricoles |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence du développement agricole et rural (ADAR) |  |  |  |
+| › Agence du développement agricole et rural (ADAR) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 43 de la LFR pour 2002 n°2002-1576 du 30 décembre 2002 |  |  |  |
+| › Art. 43 de la LFR pour 2002 n°2002-1576 du 30 décembre 2002 |  |  |  |
 | › Nom de l’imposition : | 128 | 128 | 129 |
 | › Redevances perçues à l’occasion des procédures et formalités en matiére de propriété industrielle ainsi que de registre du commerce et des sociétés, établies par divers textes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Institut national de la propriété industrielle (INPI) |  |  |  |
+| › Institut national de la propriété industrielle (INPI) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Code de la propriété intellectuelle , articles L. 611-1 à L. 615-22 et L.4111-1 à L. 4111-5; Décret n°81-599 du 15 mai 1981 |  |  |  |
+| › Code de la propriété intellectuelle , articles L. 611-1 à L. 615-22 et L.4111-1 à L. 4111-5; Décret n°81-599 du 15 mai 1981 |  |  |  |
 | › Nom de l’imposition : | 9 | nd | nd |
 | › Majoration de 10% du montant maximum du droit fixe de la taxe pour frais de chambres de métiers |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds national de promotion du commerce et de l’artisanat |  |  |  |
+| › Fonds national de promotion du commerce et de l’artisanat |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1601 du code général des impôts |  |  |  |
+| › Art. 1601 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 310 | 313 | 313 |
 | › Contribution annuelle des distributeurs d’énergie électrique en basse tension |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds d’amortissement des charges d’électrification |  |  |  |
+| › Fonds d’amortissement des charges d’électrification |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 108 de la LFR du 31 décembre 1936 |  |  |  |
+| › Art. 108 de la LFR du 31 décembre 1936 |  |  |  |
 | › Nom de l’imposition : | 10 | 10 | 10 |
 | › Taxe pour le développement des industries de l’ameublement |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre technique du bois et de l’ameublement |  |  |  |
+| › Centre technique du bois et de l’ameublement |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 71 A de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
+| › Art. 71 A de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
 | › Nom de l’imposition : | 9 | 9 | 9 |
 | › Taxe pour le développement des industries du cuir, de la maroquinerie, de la ganterie et de la chaussure |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre technique du cuir |  |  |  |
+| › Centre technique du cuir |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 71 B de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
+| › Art. 71 B de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
 | › Nom de l’imposition : | 9 | 9 | 9 |
 | › Taxe pour le développement des industies de l’horlogerie, bijouterie, joaillerie et orfèverie |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ centre technique de l’industrie horlogére |  |  |  |
+| › centre technique de l’industrie horlogére |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 71 C de la LFR pour 2003 n° 2003-1312 du 30 décembre 2003 |  |  |  |
+| › Art. 71 C de la LFR pour 2003 n° 2003-1312 du 30 décembre 2003 |  |  |  |
 | › Nom de l’imposition : | 10 | 10 | 10 |
 | › Taxe pour le développement des industries de l’habillement |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Institut française du textile et de l’habillement |  |  |  |
+| › Institut française du textile et de l’habillement |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 71 D de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
+| › Art. 71 D de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
 | › Nom de l’imposition : | 44 | 45 | 45 |
 | › Taxe pour le développement des industries de la mécanique et de la construction métallique |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centres techniques des industries de la mécanique |  |  |  |
+| › Centres techniques des industries de la mécanique |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 71 E de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
+| › Art. 71 E de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
 | › Nom de l’imposition : | 11 | 11 | 11 |
 | › Taxe pour le développement des industries des matériaux et composants pour la construction |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre d’étude et de recherche de l’industrie du béton et centre technique des tuiles et briques |  |  |  |
+| › Centre d’étude et de recherche de l’industrie du béton et centre technique des tuiles et briques |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 71 E de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
+| › Art. 71 E de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
 | › Nom de l’imposition : | 3 | 3 | 3 |
 | › Taxe pour le développement de l’industrie de la conservation des produits agricoles |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre technique de la conservation des produits agricoles |  |  |  |
+| › Centre technique de la conservation des produits agricoles |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 72 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
+| › Art. 72 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
 | › Nom de l’imposition : | 1 | 1 | 1 |
 | ›› Taxe pour le comité professionnel des stocks stratégiques pétroliers |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Comité professionnel des stocks stratégiques pétroliers |  |  |  |
+| › Comité professionnel des stocks stratégiques pétroliers |  |  |  |
 | Textes législatifs : |  |  |  |
-| ♦ Art. Loi du 31 décembre 1992 |  |  |  |
+| Art. Loi du 31 décembre 1992 |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 130 -->
@@ -4103,67 +4103,67 @@ Collectivités locales
 | Nom de l’imposition : | 24 | 24 | 24 |
 | Impôt sur les spectacles de 1ère, 3ème, 4ème et 5ème catégories |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1559 à 1566 du code général des impôts |  |  |  |
+| › Art. 1559 à 1566 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 2 | 2 | 2 |
 | › Surtaxe sur les eaux minérales |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Collectivités locales |  |  |  |
+| › Collectivités locales |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art . 1582 du code général des impôts |  |  |  |
+| › Art . 1582 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 2 | 2 | 9 |
 | › Droit annuel de francisation et de navigation en Corse |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Art. 222 à 226 et 238 à 240 du code des douanes |  |  |  |
+| › Art. 222 à 226 et 238 à 240 du code des douanes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Corse |  |  |  |
+| › Corse |  |  |  |
 | › Nom de l’imposition : | 130 | 130 | 130 |
 | › Droit de consommation sur les tabacs en Corse et dans les DOM |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ DOM, Corse |  |  |  |
+| › DOM, Corse |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 268 bis et 575 E bis di code des Douanes |  |  |  |
+| › Art. 268 bis et 575 E bis di code des Douanes |  |  |  |
 | › Nom de l’imposition : | 760 | 762 | 770 |
 | › Droit d’octroi de mer et droit additionnel à l’octroi de mer |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Loi du 17/7/92 |  |  |  |
+| › Loi du 17/7/92 |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Collectivités locales DOM |  |  |  |
+| › Collectivités locales DOM |  |  |  |
 | › Nom de l’imposition : | 5 | 5 | 5 |
 | › Droits assimilés aux droits d’octroi de mer sur les rhums et les spiritueux |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ DOM |  |  |  |
+| › DOM |  |  |  |
 | › Nom de l’imposition : | 460 | 460 | 460 |
 | › Taxe spéciale sur les carburants |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Collectivités locales |  |  |  |
+| › Collectivités locales |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 266 quater du code des douanes |  |  |  |
+| › Art. 266 quater du code des douanes |  |  |  |
 | › Nom de l’imposition : | 5 | 5 | 5 |
 | › Taxe sur les passagers maritimes embarqués |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ DOM |  |  |  |
+| › DOM |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 285 ter du code des douanes |  |  |  |
+| › Art. 285 ter du code des douanes |  |  |  |
 | › Nom de l’imposition : | 225 | 228 | 230 |
 | › Droit départemental d’enregistrement sur mutations à titre onéreux d’immeubles |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1594A du code général des impôts |  |  |  |
+| › Art. 1594A du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 4452 | 4461 | 4470 |
 | › Taxe de publicité foncière sur mutations à titres onéreux |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 663 et 1594A du code général des impôts |  |  |  |
+| › Art. 663 et 1594A du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 1440 | 1460 | 1470 |
 | › Taxes additionnelles aux droits d’enregistrement sur mutations à titre onéreux |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1584 du code général des impôts |  |  |  |
+| › Art. 1584 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 82 | 82 | 82 |
 | Taxes départementales additionnelles aux droits d’enregistrement sur mutations à titre onéreux |  |  |  |
 <!-- /tableau -->
@@ -4174,11 +4174,11 @@ Collectivités locales
 
 ###### Organismes bénéficiaires :
 
-♦ Départements et ville de Paris
+- Départements et ville de Paris
 
 ###### Textes législatifs :
 
-♦ Art. 1595 du code général des impôts
+- Art. 1595 du code général des impôts
 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
@@ -4190,189 +4190,189 @@ Collectivités locales
 | Nom de l’imposition : | 10 | 10 | 10 |
 | Taxe additionelle aux droits d’enregistrement et à la taxe de publicité foncière perçue au profit des régions |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Régions |  |  |  |
+| › Régions |  |  |  |
 | › Nom de l’imposition : | 2 | 2 | 2 |
 | › Redevance proportionnelle sur l’énergie hydraulique |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes et départements |  |  |  |
+| › Communes et départements |  |  |  |
 | › Nom de l’imposition : | 130 | 140 | 130 |
 | › Redevance pour création de bureaux ou locaux de recherche perçue au profit de la Région d’Ile de France |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Région d’Ile de France |  |  |  |
+| › Région d’Ile de France |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L520 code de l’Urbanisme |  |  |  |
+| › Art. L520 code de l’Urbanisme |  |  |  |
 | › Nom de l’imposition : | 26 | 26 | 26 |
 | › Taxe sur les entreprises de transports aériens et maritimes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Corse |  |  |  |
+| › Corse |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art.1599 vicies du code général des impôts |  |  |  |
+| › Art.1599 vicies du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 300 | 300 | 300 |
 | › Taxes locales d’équipement |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1585 A du code général des impôts |  |  |  |
+| › Art. 1585 A du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 12 | 12 | 12 |
 | › Taxes complémentaires aux taxes locales d’équipement |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Région Ile de France |  |  |  |
+| › Région Ile de France |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1599 quinquies du code général des impôts |  |  |  |
+| › Art. 1599 quinquies du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 2 | 2 | 2 |
 | › Taxes spéciales d’équipement pour la savoie |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Département de la Savoie |  |  |  |
+| › Département de la Savoie |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1599 - 0 B du code général des impôts |  |  |  |
+| › Art. 1599 - 0 B du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 22 | 22 | 22 |
 | › Versements pour dépassement du plafond légal de densité |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes (3/4) et départements (1/4) ; par exception, attribution en totalité à la commune en cas de construction de logements sociaux |  |  |  |
+| › Communes (3/4) et départements (1/4) ; par exception, attribution en totalité à la commune en cas de construction de logements sociaux |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L112 et suivants du code de l’urbanisme |  |  |  |
+| › Art. L112 et suivants du code de l’urbanisme |  |  |  |
 | › Nom de l’imposition : | 120 | 120 | 120 |
 | › Taxes départementales des espaces naturels sensibles |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L142-2 du code de l’urbanisme |  |  |  |
+| › Art. L142-2 du code de l’urbanisme |  |  |  |
 | › Nom de l’imposition : | 19 | 18 | 19 |
 | › Taxe sur le permis de conduire |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Régions |  |  |  |
+| › Régions |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1599 terdecies du code général des impôts |  |  |  |
+| › Art. 1599 terdecies du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 1458 | 1472 | 1493 |
 | › Taxe de mise en circulation et d’immatriculation des véhicules ( cartes grises) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Régions |  |  |  |
+| › Régions |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1599 quindecies du code général des impôts |  |  |  |
+| › Art. 1599 quindecies du code général des impôts |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxe additionnelle sur les certificats d’immatriculation perçue au profit des communes de Saint-Martin et saint Barthélémy |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes de Saint-Martin et de Saint Barthélémy |  |  |  |
+| › Communes de Saint-Martin et de Saint Barthélémy |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1585 I du Code général des impôts |  |  |  |
+| › Art. 1585 I du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 118 | 120 | 121 |
 | › Taxe de séjour et taxe de séjour forfaitaire |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L2333-26 à L2333-46 du code général des collectivités locales |  |  |  |
+| › Art. L2333-26 à L2333-46 du code général des collectivités locales |  |  |  |
 | › Nom de l’imposition : | 3 | 3 | 3 |
 | › Taxe additionnelle départementale à la taxe de séjour |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L3333-1 du code général des collectivités locales |  |  |  |
+| › Art. L3333-1 du code général des collectivités locales |  |  |  |
 | › Nom de l’imposition : | 17 | 18 | 19 |
 | › Taxe communale sur les affiches publicitaires |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L2333-6 à L2333-16 du code général des collectivités locales |  |  |  |
+| › Art. L2333-6 à L2333-16 du code général des collectivités locales |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxe sur les véhicules publicitaires |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L2333-17 à L2333-20 du code général des colectivités locales |  |  |  |
+| › Art. L2333-17 à L2333-20 du code général des colectivités locales |  |  |  |
 | › Nom de l’imposition : | 27 | 27 | 28 |
 | › Taxe sur les emplacements publicitaires fixes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L2333-21 à L2333-25 du code général des colectivités locales |  |  |  |
+| › Art. L2333-21 à L2333-25 du code général des colectivités locales |  |  |  |
 | › Nom de l’imposition : | 36 | 37 | 37 |
 | › Taxe sur les remontées mécaniques |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes et départements |  |  |  |
+| › Communes et départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L2333-49 à L2333-53,L3333-4 à L3333-7 du code général des colectivités locales |  |  |  |
+| › Art. L2333-49 à L2333-53,L3333-4 à L3333-7 du code général des colectivités locales |  |  |  |
 | › Nom de l’imposition : | 1235 | 1235 | 1235 |
 | › Taxe sur l’électricité |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes et départements |  |  |  |
+| › Communes et départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L2333-2 à L2333-5,L3333-2 et L3333-3 du code général des collectivités territoriales |  |  |  |
+| › Art. L2333-2 à L2333-5,L3333-2 et L3333-3 du code général des collectivités territoriales |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxes funéraires |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxes d’enlèvement des ordures ménagères |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1520 à 1526 du code général des impôts |  |  |  |
+| › Art. 1520 à 1526 du code général des impôts |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxe de balayage |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1528 du code général des impôts |  |  |  |
+| › Art. 1528 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 36 | 36 | 36 |
 | › Redevance des mines |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes, syndicats de communes et départements |  |  |  |
+| › Communes, syndicats de communes et départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1519-I et 1587 du code général des impôts |  |  |  |
+| › Art. 1519-I et 1587 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 130 | 130 | 130 |
 | › Imposition forfaitaire annuelle sur les pylônes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes et syndicats de communes |  |  |  |
+| › Communes et syndicats de communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1519-A du code général des impôts |  |  |  |
+| › Art. 1519-A du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 4941 | 4941 | 4941 |
 | › Taxe intérieure sur les produits pétroliers |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 59 de la loi de finances pour 2004 n°2003-1311 du 30/12/2003 |  |  |  |
+| › Art. 59 de la loi de finances pour 2004 n°2003-1311 du 30/12/2003 |  |  |  |
 | › Nom de l’imposition : | 0 | 406 | 732 |
 | › Taxe intérieure sur les produits pétroliers |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Régions |  |  |  |
+| › Régions |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Article du présent PLF |  |  |  |
+| › Article du présent PLF |  |  |  |
 | › Nom de l’imposition : | 0 | 1033 | 1143 |
 | › Taxe sur les conventions d’assurance |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Article du présent PLF |  |  |  |
+| › Article du présent PLF |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxe d’usage des abattoires publics |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Collectivité territoriale propriétaire de l’abattoir |  |  |  |
+| › Collectivité territoriale propriétaire de l’abattoir |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 2333-1 du code général des collectivités territoriales |  |  |  |
+| › Art. L. 2333-1 du code général des collectivités territoriales |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxes de trottoir et de pavage |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 2333-58 à L. 2333-63 du code général des collectivités territoriales |  |  |  |
+| › Art. L. 2333-58 à L. 2333-63 du code général des collectivités territoriales |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Prélèvement progressif sur le produit des jeux dans les casinos au profit des communes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L2333-54 à L. 2333-57 du code général des collectivités territoriales |  |  |  |
+| › Art. L2333-54 à L. 2333-57 du code général des collectivités territoriales |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxe sur les activités commerciales non salariées à durée saisonnière |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art.L 2333-88 à L 2333-91 du code général des collectivités territoriales |  |  |  |
+| › Art.L 2333-88 à L 2333-91 du code général des collectivités territoriales |  |  |  |
 | › Nom de l’imposition : | 41 | 41 | 41 |
 | › Taxe départementale pour le financement du conseil d’Architecture, de l’Urbanisme et de l’Environnement (CAUE) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| ♦ Art. 1599 B du code général des impôts |  |  |  |
+| Art. 1599 B du code général des impôts |  |  |  |
 |  | nd | nd | nd |
 <!-- /tableau -->
 
@@ -4386,11 +4386,11 @@ Droit départemental de passage pour les ouvrages d’art reliant le continent a
 
 ###### Organismes bénéficiaires :
 
-♦ Départements
+- Départements
 
 ###### Textes législatifs :
 
-♦ Art. L173-3 du code de la voirie routiére
+- Art. L173-3 du code de la voirie routiére
 
 <!-- p. 139 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
@@ -4402,71 +4402,71 @@ Droit départemental de passage pour les ouvrages d’art reliant le continent a
 | Nom de l’imposition : | 7 | 8 | 8 |
 | Contribution forfaitaire à la charge des employeurs de main d’oeuvre étrangère |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence Nationale de l’Accueil des Etrangers et des Migrations |  |  |  |
+| › Agence Nationale de l’Accueil des Etrangers et des Migrations |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art . 64 de la loi de finances pour 1975 ; décret 75-754 modifié le 11 août 1975 |  |  |  |
+| › Art . 64 de la loi de finances pour 1975 ; décret 75-754 modifié le 11 août 1975 |  |  |  |
 | › Nom de l’imposition : | 6 | 7 | 7 |
 | › Redevance due par les employeurs de main-d’oeuvre étrangère permanente et saisonnière |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence Nationale de l’Accueil des Etrangers et des Migrations |  |  |  |
+| › Agence Nationale de l’Accueil des Etrangers et des Migrations |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L 341-2,L.341-9 et R.341-25 du code du travail |  |  |  |
+| › Art. L 341-2,L.341-9 et R.341-25 du code du travail |  |  |  |
 | › Nom de l’imposition : | 9 | 9 | 9 |
 | › Taxe perçue à l’occasion du renouvellement des autorisations de travail délivrées aux étrangers |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence Nationale de l’Accueil des Etrangers et des Migrations |  |  |  |
+| › Agence Nationale de l’Accueil des Etrangers et des Migrations |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1635 bis du code général des impôts |  |  |  |
+| › Art. 1635 bis du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 4 | 4 | 4 |
 | › Redevance perçue à l’occasion de l’introduction des familles étrangères en France |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence Nationale de l’Accueil des Etrangers et des Migrations |  |  |  |
+| › Agence Nationale de l’Accueil des Etrangers et des Migrations |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. R. 341-25 du code du travail ; décret 94-963 du 7 novembre 1994 |  |  |  |
+| › Art. R. 341-25 du code du travail ; décret 94-963 du 7 novembre 1994 |  |  |  |
 | › Nom de l’imposition : | 3 | 2 | 2 |
 | › Contribution spéciale versée par les employeurs de main-d’oeuvre en situation irrégulière |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence Nationale de l’Accueil des Etrangers et des Migrations |  |  |  |
+| › Agence Nationale de l’Accueil des Etrangers et des Migrations |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L 341-7,R 341-33, 34 et 35 du code du travail |  |  |  |
+| › Art. L 341-7,R 341-33, 34 et 35 du code du travail |  |  |  |
 | › Nom de l’imposition : | 8 | 19 | 20 |
 | › Taxe au profit de l’OMI perçue à l’occasion de la délivrance du premier titre de séjour |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence Nationale de l’Accueil des Etrangers et des Migrations |  |  |  |
+| › Agence Nationale de l’Accueil des Etrangers et des Migrations |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 133 de la LFI pour 2003 |  |  |  |
-| › ♦ Art. 1635-0 bis du CGI |  |  |  |
+| › Art. 133 de la LFI pour 2003 |  |  |  |
+| › Art. 1635-0 bis du CGI |  |  |  |
 | › Nom de l’imposition : | 6,5 | 7,8 | 8,2 |
 | › Cotisations (normale et supplémentaire) des entreprises cinématographiques |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre nationale de la cinématographie (CNC) |  |  |  |
+| › Centre nationale de la cinématographie (CNC) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 10 du code des industries cinématographiques |  |  |  |
-| › ♦ Art. 20 de la loi de finances pour 1970 |  |  |  |
+| › Art. 10 du code des industries cinématographiques |  |  |  |
+| › Art. 20 de la loi de finances pour 1970 |  |  |  |
 | › Nom de l’imposition : | 2,65 | 3,4 | 3,4 |
 | › Taxe sur les spectacles perçues au profit de l’Association pour le soutien du théâtre privée |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Association pour le soutien du théâtre privée |  |  |  |
+| › Association pour le soutien du théâtre privée |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 77 la loi de finances rectificative pour 2003 |  |  |  |
+| › Art. 77 la loi de finances rectificative pour 2003 |  |  |  |
 | › Nom de l’imposition : | 10 | 12,5 | 13,3 |
 | › Taxes sur les spectacles de variétés |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre nationale de la chanson de variétés et du jazz |  |  |  |
+| › Centre nationale de la chanson de variétés et du jazz |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 76 la loi de finances rectificative pour 2003 |  |  |  |
+| › Art. 76 la loi de finances rectificative pour 2003 |  |  |  |
 | › Nom de l’imposition : | 25,2 | 24,2 | 22 |
 | › Redevance sur l’édition des ouvrages de librairie |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre national du livre |  |  |  |
+| › Centre national du livre |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1609 undecies à quindecies du code des impôts |  |  |  |
+| › Art. 1609 undecies à quindecies du code des impôts |  |  |  |
 | › Nom de l’imposition : | 16,2 | 18 | 18 |
 | › Redevance sur l’emploi de la reprographie |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre nationale du livre |  |  |  |
+| › Centre nationale du livre |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Article 1609 undecies à quindecies du CGI |  |  |  |
+| › Article 1609 undecies à quindecies du CGI |  |  |  |
 | › Nom de l’imposition : | 66 | 80 | 80 |
 | › Redevance d’archéologie préventive |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
@@ -4476,7 +4476,7 @@ Droit départemental de passage pour les ouvrages d’art reliant le continent a
 <!-- entete-page: PLF 2006 Voies et Moyens -->
 <!-- pied-page: 140 -->
 
-♦ Institut national de recherche en archéologie préventive (INRAP) et les services locaux d’archéologie
+- Institut national de recherche en archéologie préventive (INRAP) et les services locaux d’archéologie
 
 <!-- p. 141 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
@@ -4486,24 +4486,24 @@ Droit départemental de passage pour les ouvrages d’art reliant le continent a
 | Description | Recettes nettes (M €) › 2004 | Recettes nettes (M €) › Prévision › 2005 | Recettes nettes (M €) › Prévision › 2006 |
 | --- | --- | --- | --- |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 9 de la loi n° 2001-44 du 17 janvier 2001 modifiée par l’article 10 de la loi n° 2003-707 du 1er août 2003 |  |  |  |
+| › Art. 9 de la loi n° 2001-44 du 17 janvier 2001 modifiée par l’article 10 de la loi n° 2003-707 du 1er août 2003 |  |  |  |
 | › Nom de l’imposition : | 1631 | 1614 | nd |
 | › Redevances (pollution et prélèvements) au profit des agences de l’eau |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agences de l’eau |  |  |  |
+| › Agences de l’eau |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 14 de la loi de Finances du 16 décembre 1964 |  |  |  |
-| › ♦ Art. 4 du décret du 14 septembre 1966 |  |  |  |
+| › Art. 14 de la loi de Finances du 16 décembre 1964 |  |  |  |
+| › Art. 4 du décret du 14 septembre 1966 |  |  |  |
 | › Nom de l’imposition : | 10 | 10 | 10 |
 | › Taxes sur les primes d’assurance |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds de garantie automobile et chasse |  |  |  |
+| › Fonds de garantie automobile et chasse |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. R. 421-27 et R. 421-38 du code des assurances |  |  |  |
+| › Art. R. 421-27 et R. 421-38 du code des assurances |  |  |  |
 | › Nom de l’imposition : | 1 | 1 | 1 |
 | ›› Taxe sur les passagers maritimes embarqués à destination d’espaces naturels protégés |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Parc national de Port-Cros, Conservatoire de l’espace littoral et des rivages lacustres, Office national des forêts |  |  |  |
+| › Parc national de Port-Cros, Conservatoire de l’espace littoral et des rivages lacustres, Office national des forêts |  |  |  |
 | Textes législatifs : |  |  |  |
-| ♦ Art. 285 quater du code des Douanes ; décret n° 96-25 du 1 janvier 1996(modalités); Décret n° 96-555 du 21 janvier 1996 (liste des sites) |  |  |  |
+| Art. 285 quater du code des Douanes ; décret n° 96-25 du 1 janvier 1996(modalités); Décret n° 96-555 du 21 janvier 1996 (liste des sites) |  |  |  |
 <!-- /tableau -->

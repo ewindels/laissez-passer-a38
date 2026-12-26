@@ -411,8 +411,6 @@ Les dépenses sur fonds de concours auraient représenté 2,5 Md€ en 2020, soi
 
 Source : Cour des comptes, d’après Chorus et données d’exécution hors titre 2 des crédits de paiement des fonds de concours de la mission transmises par le ministère.
 
-⁂
-
 La gestion infra-annuelle des crédits de la mission a été mise à l’épreuve par une année où les conditions de travail ont été perturbées et les abondements en cours d’année conséquents. Les programmes de la mission ont globalement fait bon usage de l’auto-assurance. Cette appréciation tient aussi compte, hors éléments exceptionnels, des volumes financiers que peuvent réellement piloter les responsables de programme13. Si le taux de consommation est en baisse (tout en restant élevé), les causes en sont identifiées et limitées à quelques actions (cf. 1.3). Néanmoins, dans le cadre du retour à la normale, les actions marquées par une sous exécution ou sur exécution nette devront faire l’objet d’un pilotage plus serré et d’une évaluation de leur efficience (mesures relatives aux véhicules propres, investissement dans les infrastructures existantes, MaPrimeRénov’, etc.).
 
 <!-- p. 25 -->
@@ -1365,11 +1363,11 @@ En 2020, 190,55 M€ de crédits de paiement ont été consommés sur le program
 <!-- p. 63 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 63 -->
 
-• À hauteur de 3,2 M€ (sur 6,2 M€), à l’organisation du congrès mondial pour la nature de l’Union internationale pour la conservation de la nature (UICN), contre 5 M€ en 2019 ;
+- À hauteur de 3,2 M€ (sur 6,2 M€), à l’organisation du congrès mondial pour la nature de l’Union internationale pour la conservation de la nature (UICN), contre 5 M€ en 2019 ;
 
-• À l’octroi d’une subvention pour charges de service public de 41,20 M€ à l’Office français de la biodiversité (OFB), pour compenser la baisse de la redevance cynégétique ainsi que le transfert de missions aux fédérations de chasse, et financer l’éco-contribution ;
+- À l’octroi d’une subvention pour charges de service public de 41,20 M€ à l’Office français de la biodiversité (OFB), pour compenser la baisse de la redevance cynégétique ainsi que le transfert de missions aux fédérations de chasse, et financer l’éco-contribution ;
 
-• À la majoration, lors du débat parlementaire, de la dotation en fonds propres allouée aux parcs nationaux (0,5 M€ en AE/CP) relevée à 1,493 M€ en AE et à 1,489 M€ en CP.
+- À la majoration, lors du débat parlementaire, de la dotation en fonds propres allouée aux parcs nationaux (0,5 M€ en AE/CP) relevée à 1,493 M€ en AE et à 1,489 M€ en CP.
 
 La gestion 2020 est marquée par le constat d’un reliquat budgétaire en CP non consommés important à hauteur de 21,7 M€ (en 2018 et 2019 les reliquats se limitaient à 4 M€), cette sous-exécution étant le fruit de plusieurs facteurs :
 
@@ -1398,9 +1396,7 @@ La gestion 2020 a été marquée également par les conséquences de la crise sa
 
 - Une sous-consommation des dépenses de guichet, compte tenu de la baisse du trafic et donc des charges à compenser, à hauteur de 9,1 M€ (soit - 11,5 % par rapport à la LFI). Ces crédits ont été redéployés en fin de gestion pour soutenir les projets d’investissements ;
 
-- Une diminution des autres ressources du programme : attributions de produits
-
-(- 432 k€) et FEAMP non perçu dans sa totalité (- 403 k€).
+- Une diminution des autres ressources du programme : attributions de produits (- 432 k€) et FEAMP non perçu dans sa totalité (- 403 k€).
 
 Hors crise sanitaire, le plan de modernisation de la direction des affaires maritimes 2022 s’est poursuivi en 2020, avec l’achat d’un navire patrouilleur d’occasion, destiné aux missions de police dans la Manche (4,5 M€). La subvention de l’État à la Société nationale de sauvetage en mer a été majorée de 4,5 M€ (après 6 M€ en 2019) afin de soutenir l’acquisition de nouveaux moyens dans le cadre de son plan pluriannuel de modernisation. La subvention État est ainsi de 10,7 M€ en 2020.
 

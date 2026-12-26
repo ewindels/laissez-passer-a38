@@ -129,8 +129,6 @@ Au 1er janvier 2024, en France, 21,5 % des habitants ont 65 ans ou plus et 10
 
 ###### « Bilan démographique 2023 - En 2023, la fécondité chute, l’espérance de vie se redresse », Insee Première no 1978, janvier 2024. •
 
-•
-
 « Quarante ans d’évolution de la démographie française : le vieillissement de la population s’accélère avec l’avancée en âge des baby-boomers », in France, portrait social, coll. « Insee Références », édition 2019.
 
 <!-- p. 5 -->
@@ -565,13 +563,9 @@ L’origine et l’âge des descendants d’immigrés reflètent, avec un décal
 
 ###### « Flux migratoires : Des entrées en hausse en 2022 dans un contexte de normalisation sanitaire et de guerre en Ukraine », Insee Première
 
-•
-
 no 1991, avril 2024.
 
 ###### « Une situation des descendants d’immigrés plus favorable que celle des immigrés », in Immigrés et descendants d’immigrés en France, coll. « Insee
-
-•
 
 Références », édition 2023.
 
@@ -732,13 +726,9 @@ Var, les Pyrénées-Orientales et les Côtes d’Armor (figure 6).
 
 ###### « Bilan démographique 2023 - En 2023, la fécondité chute, l’espérance de vie se redresse », Insee Première no 1978, janvier 2024. •
 
-•
-
 ###### « Entre 2015 et 2021, la croissance démographique est deux fois plus élevée dans l’espace urbain que dans le rural », Insee Focus no 316,
 
 décembre 2023.
-
-•
 
 ###### « Entre 2013 et 2022, la population augmente particulièrement autour des frontières avec la Suisse et le Luxembourg », Insee Première
 
@@ -906,8 +896,6 @@ Toutefois, les effectifs augmentent très nettement dans l’apprentissage (+119
 
 ###### Repères et références statistiques , Depp, édition 2024. •
 
-•
-
 En 2021, l’espérance de scolarisation à deux ans atteint 18,9 années (figure 2). Elle a augmenté de 2,0 ans depuis 1985. Cette hausse se situe à la fois au niveau du secondaire – avec un accès plus fréquent au baccalauréat, notamment professionnel –, et de l’enseignement supérieur, auquel les nouvelles générations accèdent plus massivement. L’espérance de scolarisation a cependant fluctué depuis
 
 \1985. D’abord en augmentation, elle se stabilise à partir de 1995, puis baisse au début des années 2000, car les durées de scolarisation dans le premier et le second degré diminuent, du fait notamment de la réduction du nombre de redoublements. Depuis 2008, elle augmente à nouveau, car la durée d’études espérée dans le supérieur, restée stable depuis 1995, repart à la hausse. Enfin, les filles s’orientent davantage vers les formations longues, et leur espérance de scolarisation est légèrement plus élevée que celle des garçons :
@@ -1071,8 +1059,6 @@ STS et 36 % dans les parcours STS scolaires ont des parents ouvriers ou inactif
 
 ###### Les effectifs étudiants dans l’enseignement supérieur en 2023-2024 , Note Flash no 19, MESR-Sies, juillet 2024. •
 
-•
-
 ###### « Après un pic dû à la crise sanitaire, la part des jeunes ni en emploi, ni en études, ni en formation repart à la baisse », Insee Focus no 285,
 
 janvier 2023.
@@ -1199,8 +1185,6 @@ au cours des trente années suivantes, la proportion de bacheliers dans une gén
 2010 et 2014, dont 10 points dus à l’augmentation du nombre de baccalauréats professionnels).
 
 ###### Pour en savoir plus
-
-•
 
 « Bilan Formation - Emploi 2023 », Insee Résultats, novembre 2023.
 
@@ -1489,10 +1473,6 @@ De 1 à 4 ans après leur sortie d’études, 28 % des jeunes qui travaillent 
 
 « Bilan Formation‑Emploi 2023 », Insee Résultats, novembre 2023.
 
-•
-
-•
-
 Au cours des 30 dernières années, les difficultés d’insertion sur le marché du travail ont varié différemment selon le diplôme (figure 2).
 
 Les diplômés du supérieur sortis d’études depuis 1 à 4 ans restent moins affectés que les autres sortants par les aléas économiques, avec un taux de chômage qui avoisine les 10 % depuis le début des années 2000. La situation des peu ou pas diplômés est davantage sensible à la conjoncture et fluctue entre 30 % et 50 % depuis 30 ans :
@@ -1512,8 +1492,6 @@ janvier 2023.
 - Formations et emploi, coll. « Insee Références », édition 2018.
 
 « Femmes et Hommes : une lente décrue des inégalités », in Femmes et hommes, l’égalité en question, coll. « Insee Références », édition 2022.
-
-•
 
 <!-- p. 36 -->
 <!-- entete-page: Figure 1 – Situations d’activité des personnes sorties de formation initiale depuis 1 à 4 ans en 2023 -->
@@ -1659,8 +1637,6 @@ En 2015, 71 % des femmes de nationalité française âgées de 35 à
 19 % en 2015. En 2015, la mobilité sociale reste toutefois la plus forte pour les filles de non-salariées (figure 2).
 
 ###### Pour en savoir plus
-
-•
 
 Les mobilités ascendantes sont plus fréquentes depuis les échelons inférieurs de l’échelle sociale. Toutefois, elles se font le plus souvent vers les positions sociales les plus proches. En 2023, selon l’enquête
 
@@ -1952,8 +1928,6 @@ En 2023, le taux d’activité des 15‑64 ans résidant dans un quartier prior
 
 ###### « Une photographie du marché du travail en 2023 – L’emploi augmente modérément, le chômage se stabilise après sept années de
 
-•
-
 baisse  », Insee Première no 1987, mars 2024.
 
 <!-- p. 45 -->
@@ -2125,8 +2099,6 @@ En 2023, 4,4 % des personnes en emploi sont en sous‑emploi, une situation qui
 
 ###### « Activité, emploi et chômage en 2023 et en séries longues », Insee Résultats, juillet 2024 •
 
-•
-
 « Une photographie du marché du travail en 2023 – L'emploi augmente modérément, le chômage se stabilise après sept années de baisse », Insee Première no 1987, mars 2024.
 
 <!-- p. 48 -->
@@ -2275,8 +2247,6 @@ En 2023, le taux de chômage de longue durée s’établit à 1,8 % de la popul
 
 ###### « Activité, emploi et chômage en 2023 et en séries longues », Insee Résultats, juillet 2024. •
 
-•
-
 « Une photographie du marché du travail en 2023 - L’emploi augmente modérément, le chômage se stabilise après sept années de baisse », Insee Première no 1987, mars 2024.
 
 <!-- p. 51 -->
@@ -2405,10 +2375,6 @@ Par ailleurs, 52 500 maladies professionnelles ont été reconnues en
 \2019. Ces dernières touchent essentiellement des hommes, alors que les troubles musculo‑squelettiques d’origine professionnelle touchent majoritairement les femmes (53 %).
 
 Emploi, chômage, revenus du travail, coll. « Insee Références », édition 2024.
-
-•
-
-•
 
 ###### « Depuis 1975, le temps de travail annuel a baissé de 350 heures, mais avec des horaires moins réguliers et plus contrôlés », in France,
 
@@ -2737,8 +2703,6 @@ Ainsi, en 2022, les 50‑64 ans ont un niveau de vie médian supérieur de
 
 ###### « Niveau de vie et pauvreté en 2022 – Des niveaux de vie et un taux de pauvreté stables malgré une inflation élevée », Insee Première
 
-•
-
 no 2004, juillet 2024.
 
 ###### Insee, Chiffres-clés, sous-thèmes « Revenus – Niveaux de vie – Pouvoir d’achat », juillet 2024. •
@@ -2850,8 +2814,6 @@ En 2022, la moitié des personnes en situation de pauvreté ont un niveau de vi
 
 ###### Pour en savoir plus
 
-•
-
 Parmi les actifs, l’écart de taux de pauvreté entre les personnes au chômage (35,3 %, en hausse de 0,2 point) et les salariés (6,1 %, en baisse de 0,2 point) s’amplifie légèrement en 2022 (figure 2). Le taux de chômage se situe au 4e trimestre 2022 à un des plus bas niveaux observés depuis 1982. Cependant, si les chômeurs dans leur ensemble ont, du fait de l’amélioration du marché du travail, perçu en moyenne en 2022 plus de revenus d’activité qu’en 2021, ceux qui sont restés au chômage toute l’année ont reçu moins d’indemnités de chômage. À l’inverse, l’amélioration du taux d’emploi et les revalorisations du salaire minimum ont bénéficié aux salariés. Parmi les inactifs, le taux de pauvreté des retraités est inférieur à la moyenne de la population (10,8 % en 2022) et reste stable, en raison notamment de la revalorisation anticipée au 1er juillet de l’allocation de solidarité aux personnes âgées (+4,0 %).
 
 En 2022, le taux de pauvreté des familles monoparentales recule de 0,9 point pour s’établir à 31,4 %, un niveau qui reste élevé (figure 3). Ces familles bénéficient en particulier de la revalorisation de 50 % de l’ASF intervenue en novembre 2022, qui vise à soutenir financièrement les personnes qui élèvent seules un enfant sans l’aide de l’autre parent, ainsi que de la prime exceptionnelle de rentrée.
@@ -2865,8 +2827,6 @@ En France métropolitaine, en 2021, le taux de pauvreté atteint 28,4 % en Sein
 ###### « Niveau de vie et pauvreté en 2022 - Des niveaux de vie et un taux de pauvreté stables malgré une inflation élevée », Insee Première
 
 no 2004, juillet 2024.
-
-•
 
 Insee, Chiffres-clés, sous-thèmes « Pauvreté – Précarité », juillet 2024.
 
@@ -3024,8 +2984,6 @@ En outre, les prestations liées à l’emploi baissent à nouveau fortement en 
 
 ###### Pour en savoir plus
 
-•
-
 En réponse à la forte inflation, d’autres mesures exceptionnelles ciblées sur les plus modestes ont également été déployées (prime exceptionnelle de rentrée et chèque énergie exceptionnel, « opération bois » et « opération fioul »). Néanmoins, les prestations versées au titre de la lutte contre la pauvreté et l’exclusion sociale baissent de
 
 4,5 % en 2022, du fait de l’extinction de l’indemnité inflation qui avait été mise en place en fin d’année 2021, et de la baisse des dépenses de
@@ -3140,8 +3098,6 @@ L’efficacité redistributive d’un transfert, c’est-à-dire sa capacité à
 
 ###### Pour en savoir plus
 
-•
-
 Du côté des prélèvements directs, l’impôt sur le revenu est le plus redistributif : en 2023, il participe pour 32 % à la réduction des inégalités de niveau de vie (figure 2). Les contributions sociales (CSG hors composante maladie, CRDS) et les cotisations d’allocations familiales, faiblement progressives, ne participent qu’à hauteur de 7 % à la baisse des inégalités.
 
 Du côté des prestations sociales, les masses monétaires sont près de trois fois moins importantes que pour les prélèvements, mais elles contribuent pour 61 % à la réduction des inégalités en 2023. Elles sont particulièrement progressives, car souvent dotées d’un barème ciblé sur les ménages à faibles revenus. Les aides personnelles au logement apportent un soutien financier important aux ménages qui les perçoivent : elles représentent, après redistribution, 9 % du niveau de vie moyen des 20 % des personnes les plus modestes (16 % pour les 10 % les plus modestes) et contribuent pour 13 % à la réduction des inégalités. Les minima sociaux et la prime d’activité représentent
@@ -3151,8 +3107,6 @@ Du côté des prestations sociales, les masses monétaires sont près de trois f
 28 % à la réduction des inégalités. Enfin, les prestations familiales contribuent pour 20 % à la réduction des inégalités. Leur forte redistributivité est due au fait que les ménages avec enfants sont plus nombreux dans le bas de la distribution des niveaux de vie et que la plupart des prestations familiales sont versées sous conditions de ressources.
 
 « Les mesures sociofiscales de 2023 : la non reconduction des mesures exceptionnelles de 2022 diminue le revenu disponible des ménages modestes », in France, portrait social, coll. « Insee Références », édition 2024.
-
-•
 
 « En 2023, la hausse du niveau de vie couvre la moitié du surcoût lié à l’inflation pour les 20 % les plus modestes et plus de la totalité pour les 20 % les plus aisés », in France, portrait social, coll. « Insee Références », édition 2024.
 
@@ -3249,11 +3203,7 @@ La part des personnes se déclarant limitées depuis au moins six mois, fortemen
 
 ###### Pour en savoir plus
 
-•
-
 Les espérances de vie, outil interactif, Insee.
-
-•
 
 Parmi les jeunes femmes âgées de 10 à 24 ans, les hospitalisations relatives aux gestes auto-infligés (tentatives de suicide et autoagressions) sont en forte hausse depuis 2021, révélant une évolution préoccupante de leur santé mentale. Ainsi, en médecine, chirurgie et obstétrique, pour 100 000 jeunes femmes âgées de 10 à
 
@@ -3277,15 +3227,11 @@ Parmi les jeunes femmes âgées de 10 à 24 ans, les hospitalisations relatives
 
 octobre 2024.
 
-•
-
 ###### « Hospitalisations pour gestes auto-infligés : une progression inédite chez les adolescentes et les jeunes femmes en 2021 et 2022  »,
 
 Études et Résultats n° 1300, Drees, mai 2024.
 
 ###### « Bilan démographique 2023 - En 2023, la fécondité chute, l’espérance de vie se redresse », Insee Première n° 1978, janvier 2024. •
-
-•
 
 ###### « L’espérance de vie sans incapacité à 65 ans est de 11,8 ans pour les femmes et de 10,2 ans pour les hommes en 2022  », Études et
 
@@ -3455,8 +3401,6 @@ L’écart est d’autant plus important que l’âge est avancé : en 2021, à
 
 ###### Pour en savoir plus
 
-•
-
 L’avancée en âge augmente le risque de perte d’autonomie. Celle-ci découle naturellement d’une dégradation de l’état de santé des personnes, mais dépend également de leur environnement – aménagement du logement par exemple – pour faire face aux limitations fonctionnelles et aux restrictions d’activité qu’elles subissent.
 
 Fin 2022, 9 % des 65 ans ou plus bénéficient de l’allocation personnalisée d’autonomie (APA). Cette part augmente rapidement à partir de 75 ans : de 3 % entre 70 et 74 ans, elle passe à 5 % pour les
@@ -3469,23 +3413,17 @@ Fin 2022, 9 % des 65 ans ou plus bénéficient de l’allocation personnalisé
 
 "L'aide sociale aux personnes âgées ou handicapées ", coll. « Panoramas de la Drees – Social », édition 2024.
 
-•
-
 ###### « Des résidents de plus en plus âgés et dépendants dans les établissements d’hébergement pour personnes âgées  », Études et résultats
 
 no 1237, Drees, juillet 2022.
 
 ###### « En 2019, 1,6 million de personnes vivent en communauté : Ehpad, internat, foyer de travailleurs... », Insee Première no 1906, juin 2022. •
 
-•
-
 ###### « L’aide et l’action sociales en France – perte d’autonomie, handicap, protection de l’enfance et insertion  », coll. « Panoramas de la Drees –
 
 Social », édition 2022.
 
 « De 2,8 millions de seniors en 1870 en France à 21,9 millions en 2070 ? », in France, portrait social, coll. « Insee Références », édition 2018.
-
-•
 
 <!-- p. 80 -->
 <!-- entete-page: Figure 1a – Lieu de résidence et mode de cohabitation des femmes âgées de 65 ans ou plus en 2021 Figure 1b – Lieu de résidence et mode de cohabitation des hommes âgés de 65 ans ou plus en 2021 -->
@@ -3707,13 +3645,9 @@ Les 25 % des ménages ayant les revenus les plus faibles ont un taux d’effort
 
 ###### « Logements suroccupés, personnes âgées isolées… : des conditions de confinement diverses selon les territoires », Insee Focus n° 189,
 
-•
-
 avril 2020.
 
 Les conditions de logement en France, coll. « Insee Références », édition 2017.
-
-•
 
 <!-- p. 85 -->
 <!-- entete-page: Figure 1 – Répartition des ménages par statut d’occupation selon l’âge de la personne de référence en 2020 -->
@@ -3868,8 +3802,6 @@ Probablement en lien avec les atteintes subies, les plus jeunes déclarent plus 
 
 ###### Insécurité et délinquance en 2023 : bilan statistique et atlas départemental , SSMSI, juillet 2024. •
 
-•
-
 ###### « Vécu et ressenti en matière de sécurité - Victimation – délinquance et sentiment d’insécurité - 2022 », Rapport d’enquête, SSMSI,
 
 décembre 2023.
@@ -3978,8 +3910,6 @@ et 63 % sont poursuivables. Parmi ces derniers, 13 % font l’objet d’un cla
 ###### Pour en savoir plus
 
 ###### « Références Statistiques Justice  », SSER, décembre 2023. •
-
-•
 
 « Les chiffres clés de la Justice  », édition 2023, SSER, octobre 2023.
 
@@ -4141,8 +4071,6 @@ Parmi ces 269 100 électeurs européens inscrits pour voter en juin 2024, les 
 
 ###### « Vingt ans de participation électorale : en 2022, les écarts selon l’âge et le diplôme continuent de se creuser », Insee Première n° 1929,
 
-•
-
 novembre 2022.
 
 ###### « 3,3 millions d’électeurs ont établi au moins une procuration pour les élections de 2022 », Insee Focus n° 273, août 2022. •
@@ -4286,13 +4214,9 @@ Le sentiment de solitude affecte une plus grande partie de la population en 2022
 
 ###### « Des pratiques numériques durablement transformées par la crise sanitaire », Insee Focus no 318, janvier 2024. •
 
-•
-
 ###### « Pendant les périodes de confinement, un tiers des personnes de 18 ans ou plus ont échangé tous les jours avec leur famille », Insee
 
 Focus no 265, avril 2022.
-
-•
 
 ###### « 3 % des individus isolés de leur famille et de leur entourage : un cumul de difficultés socioéconomiques et de mal-être », Insee Première
 
@@ -4405,8 +4329,6 @@ Enfin, le risque de rencontrer des difficultés face aux démarches administrati
 (5 ou 6 privations), et 17 points de plus que les personnes qui ne sont affectées par aucune privation. En moyenne, les personnes en situation de privation matérielle et sociale déclarent effectuer un nombre plus élevé de types de démarches, et ont ainsi une probabilité plus forte de rencontrer des difficultés.
 
 « La privation matérielle et sociale en 2023 - La part des personnes en situation de privation matérielle et sociale se stabilise à un niveau élevé », Insee Focus no 330, juillet 2024.
-
-•
 
 ###### « Un tiers des adultes ont renoncé à effectuer une démarche administrative en ligne en 2021 », Insee Focus no 267, mai 2022. • en %
 
@@ -4537,8 +4459,6 @@ Mesurée depuis 2022, la note moyenne de satisfaction atteint 6,9 sur
 
 ###### Pour en savoir plus
 
-•
-
 En 2023, les personnes occupant un emploi attribuent une note moyenne de satisfaction de 7,4 sur 10 à leur emploi principal (figure 2). La satisfaction dans ce domaine retrouve son niveau d’avant confinement (7,3 en 2018 comme en 2019), alors qu’elle était tombée à 7,0 en 2020. Femmes et hommes la jugent de façon très proche. La satisfaction relative à son emploi fluctue davantage selon la catégorie socioprofessionnelle : la note la plus élevée est attribuée par les indépendants (8,2), la plus faible par les employés (7,2).
 
 En 2023, en France métropolitaine, les personnes estiment leur niveau de confiance envers les inconnus à 4,3 sur 10 (figure 3). Celui-ci était au plus bas en 2022, à 4,1 sur 10. Les personnes à la tête d’une famille monoparentale manifestent davantage de défiance envers les inconnus que les autres (niveau de 3,9 sur 10). Les plus jeunes sont également plus méfiants : le niveau de confiance des 16-29 ans envers les inconnus est de 3,8 sur 10 alors qu’il oscille entre 4,3 et 4,5 pour toutes les autres tranches d’âges.
@@ -4546,8 +4466,6 @@ En 2023, en France métropolitaine, les personnes estiment leur niveau de confia
 « Le bien-être subjectif, une question de classes sociales ? », in France Portrait Social, coll. « Insee Références », édition 2023.
 
 ###### « En 2022, la satisfaction générale dans la vie retrouve quasiment son niveau d’avant l’épidémie de Covid-19 », Insee Résultats, décembre
-
-•
 
 2023.
 
@@ -4651,8 +4569,6 @@ Deuxième contributeur, les revenus d’activité nets augmentent de
 Les prestations sociales en espèces versées aux ménages progressent en 2023 (+4,7 % après +1,7 % en 2022). En particulier, les pensions de retraite augmentent de 5,2 % en 2023, sous l’effet notamment de la revalorisation de 4,0 % en juillet 2022, puis de 0,8 % en janvier 2023.
 
 ###### Pour en savoir plus
-
-•
 
 Les impôts courants sur le revenu et le patrimoine ralentissent (+2,2 % en 2023 après +7,5 % en 2022). Ce ralentissement est dû à l’indexation sur l’inflation du barème de l’impôt sur le revenu qui diminue son rendement et à la dernière étape de la suppression de la taxe d’habitation sur les résidences principales. Ces facteurs de baisse sont compensés par la hausse de la CSG et de la CRDS (+4,4 % après +9,4 % en 2022).
 
@@ -4774,8 +4690,6 @@ Après sept années consécutives de baisse, la part des dépenses pré- engagé
 
 ###### Pour en savoir plus
 
-•
-
 Alors que la consommation en produits alimentaires et en boissons avait été stimulée en 2020 par le confinement et le télétravail, elle diminue depuis 2021 avec le retour de la restauration hors domicile puis la forte augmentation des prix des produits alimentaires en 2023
 
 (+12,2 %). Ainsi, en volume, la dépense en produits alimentaires diminue de nouveau en 2023 (-3,1 %, après -2,9 % en 2022). Cette diminution reflète une baisse effective des quantités consommées, mais aussi des changements dans la qualité des produits achetés.
@@ -4797,8 +4711,6 @@ RDB, si bien que le taux d’épargne des ménages, qui avait atteint un pic en 
 ###### « La consommation des ménages en 2023 - La consommation des ménages ralentit nettement dans un contexte d’inflation élevée »,
 
 Insee Première no 2002, juillet 2024.
-
-•
 
 ###### « Les comptes de la Nation en 2023 - Le PIB ralentit mais le pouvoir d’achat des ménages accélère légèrement », Insee Première no 1997, mai
 
@@ -4932,8 +4844,6 @@ Les dépenses courantes de logement, généralement moins volatiles que les dép
 « bouclier tarifaire » sur l’électricité (+14,5 %) et de la dynamique toujours importante des prix du gaz (+20,0 %). En 2023, les volumes d’énergie consommés ne reculent que faiblement, contrairement à l’année précédente.
 
 ###### Pour en savoir plus
-
-•
 
 En 2023, 27,3 % de la dépense de consommation finale des ménages est allouée au service de logement (figure 2). Il s’agit du premier poste de dépenses, loin devant l’alimentation ou les transports (respectivement 15,9 % et 12,9 %). Après l’année exceptionnelle de
 
@@ -5276,8 +5186,6 @@ de même, les mesures « pacte » se traduisent par la prise en charge de miss
 
 ###### Pour en savoir plus
 
-•
-
 En 2023, les collectivités territoriales participent à hauteur de 23,0 % à la DIE dont elles sont le deuxième contributeur. Leurs dépenses de fonctionnement sont en forte augmentation entre 2022 et 2023 en raison notamment de la hausse des coûts en énergie et chauffage, et de la poursuite de leurs dépenses d’investissement dans le bâti scolaire. Depuis le transfert en 2020 du financement de l’apprentissage vers les organismes professionnels, la participation des entreprises à la DIE s’accroît (10,4 % en 2023, contre 8,7 % en
 
 2020) du fait du développement de l’apprentissage. Quant à la contribution des ménages, elle rejoint son niveau d’avant-crise (7,9 % de la DIE, comme en 2019) sous l’effet d’un rétablissement des sorties scolaires et des répercussions du contexte inflationniste sur leurs dépenses d’éducation.
@@ -5459,11 +5367,7 @@ L’Irlande et la Suède, qui étaient à des niveaux proches de la France au d�
 
 ###### Pour en savoir plus
 
-•
-
 EU population increases again in 2024 , Eurostat, juillet 2024.
-
-•
 
 Population and population change statistics , Eurostat.
 
@@ -5585,8 +5489,6 @@ La stratégie européenne prévoit également qu’au moins 45 % des jeunes âg
 13 pays atteignent l’objectif, dont la France (52 %).
 
 ###### Pour en savoir plus
-
-•
 
 L’UE s’est aussi donné deux objectifs relatifs aux compétences des jeunes. La proportion d’élèves de 15 ans ayant des compétences insuffisantes en culture mathématique, en compréhension de l’écrit et en culture scientifique doit être inférieure à 15 % d’ici 2030. En 2022, selon l’évaluation PISA, en moyenne dans l’UE, 30 % des élèves de
 
@@ -5735,8 +5637,6 @@ Allemagne, aux Pays-Bas, en Estonie et en Suède. En France (58,4 %), il est in
 (+5,3 points).
 
 ###### Pour en savoir plus
-
-•
 
 Voir tableaux Eurostat sur le site ec.europa.eu  :
 
@@ -5896,8 +5796,6 @@ En euros comme en PPA, le niveau de vie annuel moyen est le plus haut au Luxembo
 
 ###### Pour en savoir plus
 
-•
-
 Key figures on European living conditions , Eurostat, édition 2024.
 
 En PPA, le seuil de pauvreté, fixé à 60 % du niveau de vie annuel médian dans chaque pays, est compris entre 7 900 euros (Lettonie) et
@@ -6038,8 +5936,6 @@ et en Pologne (51 %). À l’autre extrémité, l’Irlande y consacre 30 % de
 
 ###### Pour en savoir plus
 
-•
-
 Les dépenses de maladie et de soins de santé constituent la deuxième dépense sociale. Leur part varie de 22 % en Grèce à 41 % en Irlande, et s’élève à 31 % en France. Les dépenses consacrées aux autres risques restent plus modestes. La France consacre 6 % de ses prestations sociales à l’invalidité, contre 7 % en moyenne dans l’UE
 
 (17 % pour le Danemark). Le risque famille et enfance est également proche de la moyenne européenne pour la France (7 %, contre 8 % dans l’UE), les pays du Sud, à l’exception de la Croatie, se situant en deçà. Entre 2020 et 2021, la part du chômage dans les dépenses de protection sociale a diminué dans presque tous les pays de l’UE. En
@@ -6161,8 +6057,6 @@ Roumanie (22,2 %) ou la Bulgarie (17,9 %).
 En 2022, la dépense consacrée à la culture, aux loisirs et aux communications représente 8,3 % de la consommation finale effective des ménages dans l’UE et 7,6 % en France. Cette proportion est la plus faible au Luxembourg (5,7 %) : elle y est près de deux fois moindre qu’en Croatie (10,9 %) ou en Lettonie (10,4 %).
 
 ###### Pour en savoir plus
-
-•
 
 “ Living conditions in Europe ”, Eurostat, Statistics explained.
 

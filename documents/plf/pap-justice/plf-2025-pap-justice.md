@@ -4963,7 +4963,7 @@ La mission de la PJJ repose sur deux principes : l’individualisation de la pri
 
 - Asseoir les ambitions du CJPM auprès des acteurs de la justice des mineurs L’entrée en vigueur du code de la justice pénale des mineurs a refondu le cadre d’intervention de la PJJ. Il a constitué un levier pour clarifier son domaine d’intervention auprès des mineurs, tout en lui donnant une plus grande visibilité auprès du public et des partenaires. Le mandat judiciaire confié par les magistrats est désormais précis et délimité dans le temps. Il permet le prononcé de réponses judiciaires adaptées : alternatives aux poursuites, mesures de sûreté, mesure éducative judiciaire, peine. Deux ans après son entrée en vigueur, un bilan de la réforme a été réalisé. S’il est globalement positif, l’accompagnement des acteurs de la justice au changement reste d’actualité. Pour que le nouveau cadre puisse s’installer dans les pratiques professionnelles, des outils d’harmonisation et des ajustements législatifs seront proposés.
 
-##### • Consolider l’action de la PJJ en protection de l’enfance
+##### Consolider l’action de la PJJ en protection de l’enfance
 
 <!-- p. 139 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
@@ -4972,11 +4972,11 @@ La DPJJ occupe un rôle essentiel dans la mise en œuvre de la politique de prot
 
 Sur les départements, la DPJJ participe aux instances de prévention de la délinquance et de la radicalisation et de gouvernance de la protection de l’enfance. Elle concourt à l’évaluation des situations de danger, par la mise à disposition d’un professionnel PJJ au sein des CRIP.
 
-##### • Renforcer le pilotage de la complémentarité avec le SAH
+##### Renforcer le pilotage de la complémentarité avec le SAH
 
 Si le secteur public garde le monopole des missions régaliennes, la direction s’appuie sur l’initiative et l’agilité du SAH pour compléter son offre et ses capacités d’évaluation des situations civiles. Pour faciliter l’articulation des services, garantir une prise en charge de qualité, allouer les financements nécessaires et en contrôler l’utilisation, la PJJ conduit un dialogue nourri avec les fédérations associatives. Ainsi, la charte d’engagements réciproques, conclue entre la DPJJ et les fédérations et signée en 2023, se décline dans les territoires.
 
-##### • Accroître la visibilité de l’action de la PJJ
+##### Accroître la visibilité de l’action de la PJJ
 
 La PJJ vit pleinement les conséquences des faits divers graves impliquant des mineurs et la mise en lumière régulière dans la presse du sujet très politique de la délinquance des mineurs, qui suscite beaucoup d’attentes de la part des citoyens. Allié au contexte actuel de crise de l’attractivité des métiers du social, cela rend nécessaire de renforcer la visibilité du travail des professionnels, la lisibilité de l’action et in fine sa crédibilité par des actions de communication accrues.
 
@@ -4988,36 +4988,36 @@ A l’entrée en vigueur du CJPM, la PJJ a mené des chantiers de grande ampleur
 
 Le nouveau cadre procédural a profondément transformé les pratiques professionnelles et nécessite de réaliser une étude d’impact approfondie et un accompagnement renforcé de ce dispositif. Un groupe de travail national a ouvert des travaux pour préciser les attendus de la prise en charge en milieu ouvert et allouer les ressources utiles à cette mission. Il devra rendre ses conclusions avant la fin de l’année 2025.
 
-##### • Garantir un placement judiciaire sans rupture
+##### Garantir un placement judiciaire sans rupture
 
 La DPJJ a conclu en 2022 ses États généraux du placement dont l’objectif était d’améliorer l’offre de placement au pénal et garantir un cadre sécurisé pour les mineurs placés et les professionnels.
 
 Le plan d’action vise une meilleure préparation des orientations de placement et un assouplissement du fonctionnement des structures d’hébergement. L’expérimentation d’un nouveau modèle d’établissement a débuté en 2024. Le plan de construction des centres éducatifs fermés sera poursuivi.
 
-##### • Garantir l’insertion scolaire et professionnelles des jeunes suivis
+- Garantir l’insertion scolaire et professionnelles des jeunes suivis
 
 <!-- p. 140 -->
 <!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 La réinsertion des mineurs suivis est un des leviers essentiels de sortie de la délinquance et l’une des missions prioritaires de la PJJ. Un plan d’action national dédié à l’insertion a été formalisé en 2022 pour renforcer les dispositifs existants. La DPJJ s’appuie sur des dispositifs d’insertion propres et sur un partenariat riche. Elle s’inscrit directement dans deux Politiques Prioritaires du Gouvernement (PPG) : le partenariat interministériel Justice/Armées (ouverture de parcours militaires aux jeunes) et l’insertion par la pratique sportive.
 
-##### • Renforcer et coordonner l’accompagnement des publics priorisés et particulièrement vulnérables
+- Renforcer et coordonner l’accompagnement des publics priorisés et particulièrement vulnérables
 
 Les bouleversements sociétaux observés ces dernières années (menace terroriste, retours de zones d’opérations de groupements terroristes, hausse des mineurs non accompagnés, conduites addictives et médicamenteuses, fragilités psychiques chez certains jeunes, prostitution) appellent la DPJJ à diversifier ses pratiques et à adapter ses dispositifs pour promouvoir un suivi renforcé de ces publics priorisés et vulnérables. Des plans d’actions spécifiques ont été engagés en ce sens et devront être déployés. 3- Construire une PJJ exemplaire pour sécuriser l’exercice des missions
 
 La PJJ se doit d’assurer aux usagers une prise en charge de qualité en garantissant le bon fonctionnement de ses services. Pour assurer la qualité de sa mission, la PJJ doit sécuriser la prise en charge des mineurs et les conditions de travail des professionnels. Elle doit pour cela s’inscrire dans une démarche d’amélioration permanente de ses pratiques, appuyée par le contrôle et l’évaluation continue de ses activités.
 
-##### • Promouvoir l’exemplarité à la PJJ
+##### Promouvoir l’exemplarité à la PJJ
 
 L’attractivité de la DPJJ se joue au travers de la marque employeur, l’exemplarité dans la conduire des missions et les valeurs véhiculées par l’institution. Cela passe par plusieurs objectifs : garantir le respect des principes de laïcité et de neutralité ; lutter contre toutes les formes de discrimination ; inscrire la transition écologique dans le fonctionnement courant des missions ; favoriser la prise en compte de la parole des premiers concernés ; conduire un dialogue social constructif. La DPJJ se dotera notamment d’une charte de déontologie début 2025.
 
 - Améliorer la stabilité des équipes pour assurer la continuité des missions La mission de la DPJJ dépend pour l’essentiel des compétences et de l’engagement des professionnels, tant éducatifs que cadres. Le contexte est sur ce point inquiétant : baisse d’attractivité de la fonction publique, crise des métiers du social, absentéisme, turnover. La PJJ emploie déjà des agents contractuels et se trouve parfois contrainte de recourir à des sociétés d’intérim. La situation de crise justifie une stratégie RH adaptée, en ce qui concerne la politique de recrutement, la rémunération et la fidélisation des agents contractuels, la politique de santé sécurité au travail, la formation des professionnels ou encore le développement du recours aux réservistes.
 
-##### • Une politique de contrôle interne exigeante au soutien de la maîtrise des risques
+- Une politique de contrôle interne exigeante au soutien de la maîtrise des risques
 
 Pour assurer la qualité du service rendu, la DPJJ doit maîtriser les risques liés à son activité. En complément des contrôles et enquêtes effectués par l’Inspection générale de la Justice, la DPJJ doit également renforcer sa capacité de contrôle des échelons déconcentrés. La note du 1er février 2023 relative à la politique de contrôle interne est en cours de déploiement. Un guide des contrôles viendra la compléter, ainsi que d’autres outils opérationnels harmonisés, telles que les grilles d’autocontrôle.
 
-##### • Consolider l’évaluation de la politique publique de protection judiciaire de la jeunesse
+- Consolider l’évaluation de la politique publique de protection judiciaire de la jeunesse
 
 L’objectif d’amélioration continue nécessite d’évaluer les activités menées pour mesurer leur efficacité. Cette exigence d’évaluation constitue l’un des axes de travail prioritaires de la direction, avec en premier lieu l’évaluation régulière de la pertinence des actions de sa stratégie nationale.
 

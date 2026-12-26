@@ -254,7 +254,7 @@ Les autres apports du secteur public (AASP) sont les flux financiers eux aussi o
 
 #### Les financements privés comprennent :
 
-#### • les dons privés : qui correspondent aux dons d’organisations non-gouvernementales et d’autres organismes privés, nets des subventions reçues du secteur public ;
+- les dons privés : qui correspondent aux dons d’organisations non-gouvernementales et d’autres organismes privés, nets des subventions reçues du secteur public ;
 
 - les flux de capitaux, dont les investissements directs étrangers (IDE) et les investissements de portefeuille ;
 

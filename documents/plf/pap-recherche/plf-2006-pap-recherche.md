@@ -676,7 +676,7 @@ Action n°16 (7,53%)
 
 ### Présentation du programme
 
-###### • Finalités du programme
+###### Finalités du programme
 
 Trois missions sont dévolues aux établissements d’enseignement supérieur : la production et la transmission des connaissances ainsi que la diffusion de la culture scientifique.
 
@@ -692,17 +692,17 @@ Début 2005, 3.450 équipes de recherche universitaires sont reconnues dans le c
 
 En troisième lieu, les établissements ont un rôle important à jouer dans la diffusion de la culture scientifique à destination d’un public de spécialistes et de non spécialistes par la diffusion de leurs travaux, la conservation et la valorisation des collections scientifiques.
 
-###### • Opérateurs
+###### Opérateurs
 
 Les principaux opérateurs de ce programme sont les établissements publics à caractère scientifique, culturel et professionnel (EPSCP) et certains établissements publics administratifs, autonomes ou rattachés : les établissements universitaires, les écoles d’ingénieurs indépendantes sous tutelle du ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche (MENESR), les IUFM et les IEP, ainsi que les ENS, les écoles françaises à l’étranger, les observatoires de Paris et de Nice et les grands établissements.
 
-###### • Pilotage
+###### Pilotage
 
 Le pilotage repose sur les contrats entre l’Etat et ses opérateurs. Ils précisent les objectifs et les engagements des parties. Des indicateurs associés permettent d’en suivre la réalisation.
 
 Le responsable de la performance globale du programme est le directeur de l’enseignement supérieur.
 
-###### • Actions
+###### Actions
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 150 : Formations supérieures et recherche universitaire -->
@@ -4510,7 +4510,7 @@ Action n°04 (3,40%)
 
 ### Présentation du programme
 
-###### • Finalités du programme
+###### Finalités du programme
 
 Ce programme concourt à la réalisation de deux grands objectifs, en premier lieu promouvoir une égalité d’accès à l’enseignement supérieur et, en second lieu assurer un suivi sanitaire efficace de la population étudiante, développer ses pratiques des activités sportives et culturelles et son engagement dans la vie démocratique et associative.
 
@@ -4524,7 +4524,7 @@ Les bourses d'enseignement supérieur sont destinées à favoriser l'accès aux 
 
 -les aides indirectes : outre les aides financières directes versées aux étudiants, il importe de veiller à ce que les conditions de vie des étudiants soient les plus satisfaisantes possible. Il s’agit à titre principal des actions menées en faveur du logement, de la restauration des étudiants et des aides médicales et socio-éducatives.
 
-###### • Opérateurs
+###### Opérateurs
 
 Les principaux opérateurs de ce programme sont le centre national ainsi que les centres régionaux des œuvres universitaires et scolaires (CNOUS et CROUS, établissements publics à caractère administratif) et les établissements d’enseignement supérieur (établissements publics à caractère scientifique, culturel et professionnel).
 
@@ -4538,13 +4538,13 @@ Les principaux champs d'action de ces établissements sont : le logement, la res
 
 La prévention dans le domaine de la santé ainsi que les activités sportives, culturelles, associatives sont développées au sein des établissements d’enseignement supérieur.
 
-###### • Pilotage
+###### Pilotage
 
 Le pilotage repose notamment sur les contrats entre l’Etat et ses opérateurs. Ils précisent les objectifs et les engagements des parties. Des indicateurs associés permettent d’en suivre la réalisation.
 
 Le responsable du programme est le directeur de l'enseignement supérieur.
 
-###### • Actions
+###### Actions
 
 Le programme est structuré en quatre actions : -action 1: Aides directes ; -action 2 : Aides indirectes ; -action 3 : Santé des étudiants et activités associatives, culturelles et sportives ; -action 4 : Pilotage et animation du programme.
 
@@ -8579,9 +8579,7 @@ Pour 2006, le BRGM a défini 5 secteurs prioritaires :
 <!-- entete-page: PLF 2006 Programme 187 : Recherche dans le domaine de la gestion des milieux et des ressources -->
 <!-- pied-page: 206 -->
 
-- maintien des investissements programmés sur les objets géologiques présentant un enjeu national ou
-
-international particulièrement élevé.
+- maintien des investissements programmés sur les objets géologiques présentant un enjeu national ou international particulièrement élevé.
 
 ###### Financements de l’État Opérateur financé par plusieurs programmes :
 
@@ -9994,7 +9992,7 @@ Indicateur n° 3 : Chiffre à l’export de l’industrie spatiale française ra
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : Eurospace et CNES.
+- Sources des données : Eurospace et CNES.
 
 - Chiffre d’affaires sur le marché commercial (année n) rapporté à la moyenne annuelle de la subvention publique au CNES au cours des cinq années précédentes (n-5 à n-1).
 
@@ -10018,7 +10016,7 @@ Indicateur n° 1 : Part du marché « ouvert » des lancements de satellites pri
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : Arianespace
+###### Sources des données : Arianespace
 
 - Le marché « ouvert » est celui accessible par Arianespace et à au moins un concurrent ; en sont exclus les clients captifs des autres lanceurs (satellites gouvernementaux américains, russes, chinois, japonais essentiellement). Cet indicateur est construit à partir du nombre de contrats de lancements obtenus dans l’année considérée.
 
@@ -10036,7 +10034,7 @@ Indicateur n° 2 : Chiffre d’affaires annuel engendré par Ariane 5 rapporté 
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : Arianespace
+###### Sources des données : Arianespace
 
 - L’indicateur s’obtient en divisant le chiffre d’affaires d’Arianespace (y compris le financement annuel de l’exploitation d’Ariane 5 via le programme « European guaranted Access to space » ou EGAS s’il y a lieu) par la masse totale (équivalent GTO) des satellites lancés.
 
@@ -10082,7 +10080,7 @@ Coûts Délais Performances
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : CNES.
+- Sources des données : CNES.
 
 - Les modalités de renseignement de l’indicateur nécessitent des précisions qui seront levées d’ici le débat parlementaire.
 
@@ -10144,7 +10142,7 @@ Indicateur n° 1 : Pourcentage des ressources d’origine communautaire sur le t
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : CNES
+###### Sources des données : CNES
 
 - Le montant des ressources d’origine communautaire était de 800 000 € en 2003, 1 400 000 € en 2004, et devrait s’élever à 2 000 000 € en 2008.
 
@@ -11903,9 +11901,7 @@ A compter du 1er janvier 2006, l’ANR reprendra des actions anciennement dévol
 
 - les actions d'incitation au transfert de technologie ;
 
-- le réseau des grandes centrales technologiques. De même, l’ANR reprendra les aides à la recherche industrielle précédemment engagées sur les RRIT par le fonds de compétitivité des entreprises (FCE). Pour 2006, les dépenses de fonctionnement de l’agence sont financées sur le budget général du ministère de la recherche
-
-(6,400 M€). Elles sont imputées sur le programme 172 « Orientation et pilotage de la recherche ». Les 50  postes de personnels de l’administration centrale ont été transférés  sur le budget de l’agence en cohérence avec le transfert des droits et obligations attachés à la gestion  des dossiers du FNS et du FRT. Le budget d’intervention de l’agence est fixé pour 2006 à 590 M€ en crédits de paiement abondés par le CAS n° 902-24.
+- le réseau des grandes centrales technologiques. De même, l’ANR reprendra les aides à la recherche industrielle précédemment engagées sur les RRIT par le fonds de compétitivité des entreprises (FCE). Pour 2006, les dépenses de fonctionnement de l’agence sont financées sur le budget général du ministère de la recherche (6,400 M€). Elles sont imputées sur le programme 172 « Orientation et pilotage de la recherche ». Les 50 postes de personnels de l’administration centrale ont été transférés sur le budget de l’agence en cohérence avec le transfert des droits et obligations attachés à la gestion des dossiers du FNS et du FRT. Le budget d’intervention de l’agence est fixé pour 2006 à 590 M€ en crédits de paiement abondés par le CAS n° 902-24.
 
 #### Budget prévisionnel 2005 de l’opérateur
 
@@ -15898,7 +15894,7 @@ Les finalités du programme sont détaillées au niveau de chacune des actions, 
 
 - Présentation des acteurs et du pilotage du programme : La direction de la recherche et de l’animation scientifique et technique (DRAST) est rattachée au secrétariat général (SG) du ministère des transports, de l’équipement, du tourisme et de la mer (MTETM) conformément au décret du 16 mai 2005 sur la réorganisation de l’administration centrale et l’arrêté d’organisation du SG du 17 mai 2005. Le directeur de la recherche et de l’animation scientifique et technique (SG/DRAST) est responsable du programme.
 
-###### • Présentation de la structuration en actions
+###### Présentation de la structuration en actions
 
 Le programme se décompose en quatre actions :
 
@@ -16504,29 +16500,29 @@ Le budget du Plan urbanisme construction et architecture (PUCA) est organisé au
 
 « Société urbaine et habitat » qui a pour thème le devenir des villes en France. Celle-ci se développera autour de 4 axes majeurs dans une perspective européenne :
 
-· Villes et avancée en âge des populations
+- Villes et avancée en âge des populations
 
-·    Les relogements des ménages lors des opérations de rénovation urbaine ;
+- Les relogements des ménages lors des opérations de rénovation urbaine ;
 
-· L’ analyse des fonctionnements des marchés fonciers et immobiliers et  l’impact des politiques les concernant .
+- L’ analyse des fonctionnements des marchés fonciers et immobiliers et l’impact des politiques les concernant .
 
-· Les besoins et attentes des français vis-à-vis de l’évolution urbaine, des changements de modes de vie.
+- Les besoins et attentes des français vis-à-vis de l’évolution urbaine, des changements de modes de vie.
 
 « Territoire et Aménagement ». Celle-ci se développe autour de trois axes forts :
 
-· Les renouvellements urbains (ANRU, ZUS, intercommunalités, centre ville, ZAC) et la mise en œuvre des concepts de politiques publiques d’aménagement (planification spatiale stratégique, mixité, gentrification…).
+- Les renouvellements urbains (ANRU, ZUS, intercommunalités, centre ville, ZAC) et la mise en œuvre des concepts de politiques publiques d’aménagement (planification spatiale stratégique, mixité, gentrification…).
 
-· Les principes de développement durable et son appropriation par les décideurs publics et privés.
+- Les principes de développement durable et son appropriation par les décideurs publics et privés.
 
-· Les fonctionnements urbains et le sentiment d’insécurité urbaine en France.
+- Les fonctionnements urbains et le sentiment d’insécurité urbaine en France.
 
 « Ville et Architecture ». Celle-ci se développe autour de trois axes forts :
 
-· Innovations urbaines et initiatives locales .
+- Innovations urbaines et initiatives locales .
 
-· Développement durable à l’échelle des quartiers
+- Développement durable à l’échelle des quartiers
 
-· Logements étudiants
+- Logements étudiants
 
 <!-- p. 397 -->
 <!-- entete-page: PLF 2006 Programme 190 : Recherche dans le domaine des transports, de l’équipement et de l’habitat -->
@@ -16534,11 +16530,11 @@ Le budget du Plan urbanisme construction et architecture (PUCA) est organisé au
 
 « Technologie et Construction ». Celle-ci se développe autour de quatre axes majeurs
 
-· Bâtiment : construire un état des connaissances sur les risques technologiques, naturels et de santé  des bâtiments existants, leurs réhabilitations en terme de  qualité, coût et délai.
+- Bâtiment : construire un état des connaissances sur les risques technologiques, naturels et de santé des bâtiments existants, leurs réhabilitations en terme de qualité, coût et délai.
 
-· Villa urbaine durable : adaptation au handicap et à la vieillesse, environnement, énergie
+- Villa urbaine durable : adaptation au handicap et à la vieillesse, environnement, énergie
 
-· avoir la possibilité  de construire des bâtiments (logement en priorité) dans un souci de qualité, de coût et de délai maîtrisé.
+- avoir la possibilité de construire des bâtiments (logement en priorité) dans un souci de qualité, de coût et de délai maîtrisé.
 
 Le Programme de Recherche sur l’Energie des Bâtiments (PREBAT), d’un point de vue socio-économique sur les manques technologiques des filières du bâtiment face aux enjeux énergétiques et aux autres priorités (bruit, air intérieur, résistance au sismique, aux inondations…).
 
@@ -16624,9 +16620,7 @@ Tableau des emplois des opérateurs principaux – année 2005
 
 2004 signé le 07/12/2000, un contrat est en cours de finalisation pour la période 2005-2008. 3- L’activité de l’établissement se répartit selon les thématiques suivantes : Axe I : accroître la sécurité des personnes (49% de l’activité de l’Institut) :
 
-- domaine I-A : santé des personnes et insécurité routière
-
-(29%), - domaine I-B : politiques publiques, action sur les compor- tements et régulation des risques (10%), - domaine I-C : technologie et facteurs humains, coopération homme-machine (10%). Axe II : optimiser l’usage des réseaux de transport – de la mobilité à l’aménagement des territoires (26% de l’activité de l’Institut) :
+- domaine I-A : santé des personnes et insécurité routière (29%), - domaine I-B : politiques publiques, action sur les compor- tements et régulation des risques (10%), - domaine I-C : technologie et facteurs humains, coopération homme-machine (10%). Axe II : optimiser l’usage des réseaux de transport – de la mobilité à l’aménagement des territoires (26% de l’activité de l’Institut) :
 
 - domaine II-A : mobilité des personnes, modes de vie, territoires (11%) - domaine II-B : transport des marchandises (6%) - domaine II-C : trafic, déplacements et gestion des ré- seaux : outils et méthodes (9%) Axe III : accroître la fiabilité et la durabilité des systèmes de transport (25% de l’activité de l’Institut) :
 
@@ -16992,9 +16986,7 @@ Les acteurs identifiés en 2005 sont :
 
 L’action 1 regroupe les efforts de recherche duale (conduite dans un domaine civil mais intéressant la défense) dans le domaine des sciences du vivant. Dans le cadre d’actions duales, intéressant la communauté civile et celle de défense, les sciences du vivant incluent notamment les disciplines suivantes :
 
-- la biologie et la microbiologie, - la pharmacie, - l’ergonomie et les facteurs humains, - les technologies pour la santé …
-
-et présentent des applications dans les domaines suivants :
+- la biologie et la microbiologie, - la pharmacie, - l’ergonomie et les facteurs humains, - les technologies pour la santé … et présentent des applications dans les domaines suivants :
 
 - la lutte (prévention, protection) contre la menace nucléaire, radiologique, biologique et chimique (NRBC), - les biotechnologies, - la protection du combattant face aux agressions,
 
@@ -17724,7 +17716,7 @@ CSI : nombre de visites virtuelles CSI : taux d’évolution du nombre de visite
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données :
+- Sources des données :
 
 -Pour la CSI, direction des publics.
 
@@ -17750,7 +17742,7 @@ CSI Palais de la Découverte
 
 - Le temps de connexion n’est pour le moment pas disponible en minutes et l’intérêt porté au site de la CSI sera donc pour le moment exprimé en nombre de pages vues par visiteur virtuel.
 
-###### • Sources des données :
+- Sources des données :
 
 ###### -Pour la CSI : direction des publics et pour le Palais de la Découverte, les premières données, relatives à l'année 2005, seront disponibles dans le PAP annexé au PLF 2007.
 
@@ -17771,7 +17763,7 @@ CSI : fréquentation physique CSI : taux d’évolution de la fréquentation Pal
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données :
+- Sources des données :
 
 -Pour la CSI, direction des publics.
 
@@ -17820,7 +17812,7 @@ CSI Palais de la Découverte
 
 NB : les ressources incluent notamment la billetterie à hauteur de 9,1 M€ en 2005 (en progression de 12 % par rapport à 2004), les ressources de partenariats à hauteur de 3,4 M€, les prestations de services (centre des congrès et locations d’expositions) à hauteur de 6 M€, et les revenus des concessions à hauteur de 1,5 M€.
 
-###### • Sources des données :
+- Sources des données :
 
 -Pour le Palais de la découverte, les premières données, relatives à l’année 2005, seront disponibles dans le PAP annexé au PLF 2007.
 
@@ -18671,7 +18663,7 @@ Le MAP a fait le choix d’identifier les moyens humains et financiers des étab
 
 Le financement de l’enseignement supérieur agricole privé résulte des dispositions du décret n° 86-1171 du 31 octobre 1986, modifié par le décret n° 2003-1003 du 14 octobre 2003. La subvention est calculée automatiquement à partir des paramètres suivants, définis dans le décret :
 
-###### • Paramètres fixés :
+- Paramètres fixés :
 
 -Obligations annuelles horaires des enseignants,
 
@@ -18679,7 +18671,7 @@ Le financement de l’enseignement supérieur agricole privé résulte des dispo
 
 -Effectif des travaux dirigés et des travaux pratiques.
 
-###### • Paramètres variables :
+- Paramètres variables :
 
 -Nombre d’étudiants (augmentation plafonnée à 1 % par an),
 

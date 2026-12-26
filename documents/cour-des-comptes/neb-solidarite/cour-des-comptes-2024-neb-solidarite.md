@@ -279,11 +279,7 @@ Comme les précédents exercices, la budgétisation des dépenses dites « de gu
 
 Sur le programme 137 une évolution tendancielle de +13,2 M€ a été inscrite au titre des deux nouvelles dépenses de guichet :
 
-- + 13 M€ pour l’aide universelle d’urgence pour les victimes de violences conjugales
-
-(AUVVC) créée par la loi du 28 février 2023, - + 0,2 M€ pour l’aide financière d’insertion sociale (Afis) pour les personnes en parcours de
-
-sortie de la prostitution.
+- + 13 M€ pour l’aide universelle d’urgence pour les victimes de violences conjugales (AUVVC) créée par la loi du 28 février 2023, - + 0,2 M€ pour l’aide financière d’insertion sociale (Afis) pour les personnes en parcours de sortie de la prostitution.
 
 #### C - Des dépenses nouvelles élevées au regard des économies programmées
 
@@ -305,9 +301,7 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 - du développement du système d’information permettant de recueillir les signalements de maltraitances, issue de la loi Bien vieillir (+ 2,5 M€) ;
 
-- de la mise en œuvre du plan de lutte contre les violences faites aux enfants 2024-2027
-
-(+ 2 M€) ;
+- de la mise en œuvre du plan de lutte contre les violences faites aux enfants 2024-2027 (+ 2 M€) ;
 
 - du développement des activités du dispositif 3977 (+ 1,4 M€) ;
 
@@ -1499,13 +1493,9 @@ La Cour avait recommandé dès 2017 d’analyser la cohérence entre les dépens
 
 Dix-neuf opérateurs sont rattachés à la mission Solidarité, insertion et égalité des chances :
 
-- dix-huit agences régionales de santé (ARS), dont les ressources proviennent de la
+- dix-huit agences régionales de santé (ARS), dont les ressources proviennent de la subvention pour charges de service public (inscrite au programme 124), de l’assurance-maladie et de la Caisse nationale de solidarité pour l’autonomie (CNSA)63 ;
 
-subvention pour charges de service public (inscrite au programme 124), de l’assurance-maladie et de la Caisse nationale de solidarité pour l’autonomie (CNSA)63 ;
-
-- et le groupement d’intérêt public France Enfance Protégée (GIP FEP), dont la subvention
-
-est inscrite sur le programme 304.
+- et le groupement d’intérêt public France Enfance Protégée (GIP FEP), dont la subvention est inscrite sur le programme 304.
 
 [^61]: 61 Cette dépense fiscale est abordée de façon globale dans l’ensemble constitué des différentes mesures fiscales mobilisées dans le financement des modes d’accueil de la petite enfance (Crédit d’impôt pour frais de garde, Crédit d'impôt au titre de l'emploi d'un salarié à domicile, Régime spécial d'imposition des assistants maternels et Crédit d'impôt famille). La Cour recommande, sous réserve de redéployer des moyens équivalents en faveur du développement de l’offre dans les territoires sous-dotés, de supprimer le crédit d’impôt famille. 62 Extrait de la NEB 2020 consacrée aux dépenses fiscales : « Les dépenses fiscales souffrent d’un défaut de pilotage et d’appropriation. Par ailleurs, comme pour 2018, la Cour relève un défaut d’évaluation et l’insuffisante articulation des dispositifs avec les objectifs des politiques publiques auxquelles ils sont rattachés, même si elle note que des travaux d’évaluation confiés à l’inspection générale des finances permettent d’envisager pour l’avenir une meilleure prise en compte de ces impératifs. À ce jour, les critères permettant de s’assurer de leur efficience ne sont donc pas réunis. ». 63 Les ARS disposent chacune de deux budgets : un budget principal qui vise à couvrir le fonctionnement courant de l’agence (dépenses de personnel, de fonctionnement et d’investissement) et un budget annexe qui vise à couvrir le fonds d’intervention régional (FIR) et le plan d’aide à l’investissement (PAI) piloté par la CNSA et qui permet de financer des projets d’investissement dans les établissements médico-sociaux pour personnes âgées et handicapées.
 

@@ -3066,9 +3066,7 @@ Dix contrats de partenariat public-privé faisant l’objet d’un financement d
 
 - un en 2012 relatif à la rénovation du campus du Mirail porté par l’université Jean-Jaurès - Toulouse 2,
 
-- quatre en 2013 : Campus innovant de Dijon (université de Bourgogne), Campus prometteur de Clermont-Ferrand
-
-(Laboratoire Magma Volcan), campus numérique de l’université européenne de Bretagne et Campus Grand Lille (formation et innovation),
+- quatre en 2013 : Campus innovant de Dijon (université de Bourgogne), Campus prometteur de Clermont-Ferrand (Laboratoire Magma Volcan), campus numérique de l’université européenne de Bretagne et Campus Grand Lille (formation et innovation),
 
 - un en 2015 pour le Campus Lorrain (construction de l’UFR « Mathématiques – informatique – Mécanique » à Metz).
 
@@ -7108,13 +7106,13 @@ L’écart entre la prévision (BI 2015 : 274,5 M€) et la réalisation (Exécu
 
 - Plan Campus et opérations sur crédits CPER : une partie des crédits d’investissement a été utilisée en section de fonctionnement (+0,2 M€).
 
-### • Bourses de service public (BSP) – emplois d’avenir professeur
+- Bourses de service public (BSP) – emplois d’avenir professeur
 
 Les Crous sont chargés du versement des bourses de service public visant à accompagner les « emplois d’avenir professeur » et à garantir l’attractivité du recrutement des concours enseignants. Les bourses de service public étant gérées par le Cnous et les Crous en compte de tiers (classe 4), leur montant n’est pas repris au compte financier (3.2 M€ en 2015).
 
 Seuls les crédits relatifs aux frais de gestion ont été ouverts au budget du Cnous, pour un montant de 0,03 M€ (exécution 2015). Ils représentent 1 % des aides payées par les Crous.
 
-### • Convention relative au programme des doctorants de l’Institut universitaire européen de Florence
+- Convention relative au programme des doctorants de l’Institut universitaire européen de Florence
 
 L’exécution 2015 s’élève à 0,03 M€ et concerne le versement par le MENESR en titre 3 sur le programme 150 d’une subvention pour charges de service public permettant de couvrir les allocations des aides au retour à l’emploi des doctorants de l’institut universitaire européen de Florence.
 
@@ -7182,7 +7180,7 @@ L’écart entre la prévision (BI 2014 : 693.1 M€) et la réalisation (Exécu
 
 Le secteur marchand génère à lui seul 661.7 M€ soit 98,3% du chiffre d’affaires. Seules ces dernières ressources qui représentent les deux activités essentielles de production des Crous sont analysées ci-après.
 
-### • Hébergement : 467.3 M€.
+- Hébergement : 467.3 M€.
 
 L’hébergement représente 69.4% du chiffre d’affaires total. L’écart entre la prévision (BI 2015 : 477.7 M€) et la réalisation (Exécution 2015 : 467.3 M€) s’élève à - 10.4M€.
 
@@ -7190,7 +7188,7 @@ La non réalisation du chiffre d’affaires 2015 s’explique d’une part par d
 
 Entre l’exécution 2014 (451.4 M€) et la réalisation 2015, le chiffre d’affaires de l’hébergement a augmenté de 3.5%. Cette augmentation est liée à la réhabilitation des résidences traditionnelles et à l’augmentation du parc.
 
-### • Restauration : 194.4 M€.
+- Restauration : 194.4 M€.
 
 La restauration représente 30,08% du chiffre d’affaires total. L’écart entre la prévision (BI 2015 : 207.8 M€) et la réalisation (Exécution 2015 : 194.4 M€) s’élève à -13.4 M€.
 
@@ -7336,17 +7334,17 @@ L’autre poste significatif de dépenses de l’action 1 est l’attribution de
 
 Hors budget, le réseau des œuvres universitaires assure la gestion et le versement des aides suivantes en comptes de tiers (crédits MENESR) :
 
-### • Aides spécifiques (ex-FNAU) : 44,9 M€
+### Aides spécifiques (ex-FNAU) : 44,9 M€
 
 Les aides spécifiques, financées par la subvention du MENESR, sont gérées en compte de tiers (classe 4) depuis 2014.
 
-### • Bourses de service public – emplois d’avenir professeur : 3,3 M€
+- Bourses de service public – emplois d’avenir professeur : 3,3 M€
 
 Les bourses de service public – emplois d’avenir professeur, financées par la subvention du MENESR, sont également gérées en compte de tiers depuis 2014.
 
 L’écart entre la prévision (BI 2015 : 15,6 M€) et la réalisation (Exécution 2015 :3,3 M€) s’élève à -12,3 M€ : le dispositif ne dispense plus de nouvelles bourses depuis la rentrée 2015. Les bénéficiaires existants continuent cependant de percevoir leur bourse.
 
-### • Bourses du Ministère de l’Agriculture, l’Agroalimentaire et la Forêt : 14,8 M€
+- Bourses du Ministère de l’Agriculture, l’Agroalimentaire et la Forêt : 14,8 M€
 
 Depuis la rentrée 2015, le réseau des CROUS gèrent les bourses sur critères sociaux pour l’ensemble des filières supérieures agricoles. Le montant distribué en 2015 s’est élevé à 14,8 M€.
 
@@ -7360,7 +7358,7 @@ L’écart entre la prévision (BI 2015 : 461,0 M€) et la réalisation (Exécu
 
 L’écart entre la prévision (BI 2015 : 296,0 M€) et la réalisation (Exécution 2015 : 279,1 M€) s’élève à - 5,7M€. Les dépenses d’hébergement des CROUS se répartissent comme suit :
 
-### • Les locations et charges locatives des logements conventionnés: 144,5 M€.
+- Les locations et charges locatives des logements conventionnés: 144,5 M€.
 
 L’écart entre la prévision (BI 2015 : 150,2 M€) et la réalisation (Exécution 2015 : 144,5 M€) s’élève à – 5,7 M€.
 
@@ -7482,7 +7480,7 @@ L’écart entre la prévision (BI 2015 : 18,2 M€) et la réalisation (Exécut
 
 Les investissements de l’action 4 concernent essentiellement des dépenses réalisées pour l’évolution des systèmes d’information du réseau et le développement de nouveaux services numériques destinés aux étudiants.
 
-### • CROUS : 8,0 M€.
+- CROUS : 8,0 M€.
 
 L’écart entre la prévision (BI 2015 : 7,9 M€) et la réalisation (Exécution 2015 : 8,0 M€) s’élève à +0,2 M€.
 
@@ -8750,9 +8748,7 @@ Les crédits finalement versés aux opérateurs en 2015 au titre des dépenses d
 
 - CNRS : 39,385 M€, – CEA : 14,895 M€.
 
-- ABES : 2,398 M€
-
-et à 54,658 M€ en CP :
+- ABES : 2,398 M€ et à 54,658 M€ en CP :
 
 - CNRS : 37,316 M€, – CEA : 14,943 M€.
 
@@ -15044,9 +15040,7 @@ L’activité d’appui et de concours techniques au HFDS du MEEM pour ce qui co
 
 - pour les 145 installations ou sites détenant des matières nucléaires, le pilotage de 59 inspections de contrôle et la participation à 32 inspections pilotées par le MEEM ;
 
-- la réalisation de 184 avis techniques concernant la protection à l’égard d’actions de malveillance des matières nucléaires détenues par différents opérateurs dans leurs installations (142 avis) ou en cours de transport
-
-(42 avis) ;
+- la réalisation de 184 avis techniques concernant la protection à l’égard d’actions de malveillance des matières nucléaires détenues par différents opérateurs dans leurs installations (142 avis) ou en cours de transport (42 avis) ;
 
 - la réalisation de 46 inspections liées au transport de matières nucléaires, ainsi que de 61 contrôles techniques de matériels de transport ;
 

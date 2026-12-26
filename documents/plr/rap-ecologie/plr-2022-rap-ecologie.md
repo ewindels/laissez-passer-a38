@@ -2653,11 +2653,11 @@ La liaison L2 est une voie rapide urbaine reliant les autoroutes A7 au Nord et A
 
 La rocade L2 répond aux besoins suivants :
 
-· reconquérir les voiries du centre-ville en les allégeant du trafic automobile et de la pollution. La L2 participera également au soulagement du trafic sur les sections terminales des autoroutes A7 et A50, en limitant leur fonction à l’accès au centre-ville ;
+- reconquérir les voiries du centre-ville en les allégeant du trafic automobile et de la pollution. La L2 participera également au soulagement du trafic sur les sections terminales des autoroutes A7 et A50, en limitant leur fonction à l’accès au centre-ville ;
 
-· améliorer la qualité de vie des habitants des quartiers traversés notamment en supprimant l’effet de coupure de l’avenue Allende existante, en atténuant les nuisances (bruit, pollution) et en développant des modes doux de circulation ;
+- améliorer la qualité de vie des habitants des quartiers traversés notamment en supprimant l’effet de coupure de l’avenue Allende existante, en atténuant les nuisances (bruit, pollution) et en développant des modes doux de circulation ;
 
-· permettre le développement de modes de transports collectifs dans les secteurs traversés et, éventuellement à terme, sur le tracé même de la L2 en préservant la possibilité d’affecter une voie réservée aux bus.
+- permettre le développement de modes de transports collectifs dans les secteurs traversés et, éventuellement à terme, sur le tracé même de la L2 en préservant la possibilité d’affecter une voie réservée aux bus.
 
 ##### Périmètre du projet et son état d’avancement
 
@@ -2686,11 +2686,11 @@ c) Les coûts de fonctionnement, financés par l’État seul : ces coûts sont
 
 Outre le programme fonctionnel, les objectifs principaux de performance assignés au titulaire sont les suivants :
 
-· entretenir, maintenir et renouveler les ouvrages et les équipements de l’autoroute L2 afin d’assurer la disponibilité, la sécurité et la pérennité de l’infrastructure ;
+- entretenir, maintenir et renouveler les ouvrages et les équipements de l’autoroute L2 afin d’assurer la disponibilité, la sécurité et la pérennité de l’infrastructure ;
 
-· respecter les engagements pris par l’État dans le cadre des procédures de déclaration d’utilité publique, notamment sur les enjeux de développement durable ;
+- respecter les engagements pris par l’État dans le cadre des procédures de déclaration d’utilité publique, notamment sur les enjeux de développement durable ;
 
-· faciliter l’exercice des missions de service public par l’exploitant.
+- faciliter l’exercice des missions de service public par l’exploitant.
 
 En 2022, l’État a conclu une transaction avec la SRL2 concernant les litiges nés pendant la phase de construction de l’opération. Le montant de l’indemnité transactionnelle correspondante a été engagé et liquidé pendant l’exercice budgétaire 2022.
 
@@ -2800,11 +2800,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 4 431 640 718 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5918,11 +5914,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 24 139 180 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7546,11 +7538,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 52 347 830 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -10725,23 +10713,23 @@ L’action 13 concerne le financement des attributions de l’État en matière 
 
 2022 constitue la première année de mise en œuvre du nouveau contrat d’objectifs et de performance (COP) 2022-2026 signé en novembre 2021 entre l’État et Météo-France. Il fixe les orientations stratégiques à cinq ans et les objectifs de l’établissement pour mieux répondre aux attentes des citoyens, de l’État et du monde économique, en particulier dans le contexte du changement climatique conduisant à une intensification des épisodes météorologiques dangereux. Pour ce qui concerne les moyens humains et financiers, ce COP est construit sur des hypothèses de stabilité des effectifs de l’établissement et de maintien de ses équilibres financiers. Cinq axes prioritaires ont été identifiés dans ce nouveau COP :
 
-##### ► Contribuer de manière déterminante à la sécurité des personnes et des biens, en particulier en progressant dans l’anticipation des phénomènes météorologiques dangereux
+- Contribuer de manière déterminante à la sécurité des personnes et des biens, en particulier en progressant dans l’anticipation des phénomènes météorologiques dangereux
 
 Pour la majorité des épisodes de vigilance, l’objectif est de les anticiper 6h à l’avance au lieu de 3h aujourd’hui. Cette anticipation donne aux autorités publiques et aux citoyens plus de temps pour réagir et faire face.
 
-##### ► Accompagner les partenaires et clients de Météo-France dans leurs démarches d’adaptation au changement climatique
+- Accompagner les partenaires et clients de Météo-France dans leurs démarches d’adaptation au changement climatique
 
 Météo-France se positionne comme l’acteur national de référence en matière de fourniture de données et va démultiplier son action en déployant, largement, et en partenariat, de nouvelles offres d’accompagnement. En ce sens, au moins cinq nouveaux services consacrés à l’adaptation au changement climatique seront lancés par Météo-France d’ici 2026.
 
-##### ► Innover et anticiper les nouveaux besoins de services
+##### Innover et anticiper les nouveaux besoins de services
 
 Météo-France continuera à automatiser certaines de ses productions afin de permettre aux prévisionnistes de l’établissement de se consacrer aux expertises aux enjeux les plus importants et aux interactions avec ses usagers et clients. L’établissement poursuivra sa politique de données publiques au service de la croissance et de l’innovation.
 
-##### ► Stimuler la réactivité et l’innovation
+##### Stimuler la réactivité et l’innovation
 
 Le développement de l’agilité de l’établissement et de l’innovation dans tous les domaines, aussi bien techniques qu’administratifs, est un enjeu majeur pour les prochaines années pour faire face à la demande croissante de réactivité de ses partenaires et clients.
 
-##### ► Affirmer la responsabilité sociétale de l’établissement
+##### Affirmer la responsabilité sociétale de l’établissement
 
 ##### Météo-France va renforcer ses actions dans tous les domaines de la responsabilité sociale des organisations, en particulier en matière de qualité de vie au travail et de réduction de ses impacts environnementaux. L’établissement
 
@@ -10752,7 +10740,7 @@ s’est donné un plan d’actions ambitieux dédié à la maîtrise et la rédu
 
 En 2022, les principales réalisations de l’établissement contribuant à la mise en œuvre de ce COP ont été :
 
-##### • le déploiement opérationnel d’une version enrichie de la vigilance sur le territoire métropolitain en 2022 :
+- le déploiement opérationnel d’une version enrichie de la vigilance sur le territoire métropolitain en 2022 :
 
 - l’extension d’échéance avec la production de deux cartes (aujourd’hui / demain). Il s’agit d’une évolution majeure ;
 
@@ -11811,11 +11799,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation des CP 2023 sur engagements non couverts au 31/12/2022 (P5) Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 5 514 184 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -12432,15 +12416,15 @@ Météo-France dispose d’un contrat d’objectifs et de performance (COP) sign
 
 Il se décline en cinq axes stratégiques :
 
-##### ► Contribuer de manière déterminante à la sécurité des personnes et des biens, en particulier en progressant dans l’anticipation des phénomènes météorologiques dangereux
+- Contribuer de manière déterminante à la sécurité des personnes et des biens, en particulier en progressant dans l’anticipation des phénomènes météorologiques dangereux
 
-##### ► Accompagner les partenaires et clients de Météo-France dans leurs démarches d’adaptation au changement climatique
+- Accompagner les partenaires et clients de Météo-France dans leurs démarches d’adaptation au changement climatique
 
-##### ► Innover et anticiper les nouveaux besoins de services
+##### Innover et anticiper les nouveaux besoins de services
 
-##### ►Stimuler la réactivité et l’innovation
+##### Stimuler la réactivité et l’innovation
 
-##### ► Affirmer la responsabilité sociétale de l’établissement
+##### Affirmer la responsabilité sociétale de l’établissement
 
 En 2022, les principales réalisations de l’établissement contribuant à la mise en œuvre de ce COP ont été :
 
@@ -14762,11 +14746,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 544 729 154 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -17472,11 +17452,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 830 781 615 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -19612,11 +19588,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -21752,11 +21724,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 496 810 142 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -23439,11 +23407,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

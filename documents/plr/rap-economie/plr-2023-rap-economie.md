@@ -1914,11 +1914,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 8 745 104 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4095,11 +4091,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 1 038 815 210 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5147,11 +5139,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 42 031 483 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5211,9 +5199,11 @@ L’action n° 01 « Infrastructures statistiques et missions régaliennes » re
 
 Au titre de cette action, 1517,79 ETPT ont été consommés, répartis en :
 
-· 97,31 ETPT d’agents de catégorie A+ ;
+- 97,31 ETPT d’agents de catégorie A+ ;
 
-· 418,91 ETPT d’agents de catégorie A ; · 699,59 ETPT d’agents de catégorie B ; · 301,98 ETPT d’agents de catégorie C.
+- 418,91 ETPT d’agents de catégorie A ;
+- 699,59 ETPT d’agents de catégorie B ;
+- 301,98 ETPT d’agents de catégorie C.
 
 Au sein de la catégorie C, l’activité des enquêteurs de l’Insee prise en compte ici est celle des enquêteurs qui réalisent la collecte de l’indice des prix à la consommation et les opérations d’enquêtes liées au recensement (recensement des communautés au sens de l’arrêté du 26 juin 2003, enquête de contrôle de la collecte du recensement, enquêtes de mises à jour du répertoire d’immeubles localisés). Elle a représenté 138,4 ETPT. Par rapport au RAP 2022 (1504,74 ETPT), les effectifs de l’action n° 01 augmentent de 13,05 ETPT, soit 0,87 %.
 
@@ -5223,15 +5213,18 @@ CRÉDITS RELATIFS AU RECENSEMENT DE LA POPULATION (7,4 M€ en AE et 6,9 M€ en
 
 Les dépenses relatives au recensement de la population comprennent :
 
-· 3,8 M€ en AE et 3,7 M€ en CP pour la saisie, par lecture optique, des bulletins du recensement et les prestations d’impression ;
+- 3,8 M€ en AE et 3,7 M€ en CP pour la saisie, par lecture optique, des bulletins du recensement et les prestations d’impression ;
 
-· 2,6 M€ en AE et 2,1 M€ en CP pour les frais de déplacement répartis en 1,7 M€ en AE et 1,2 M€ en CP de dépenses de location de véhicules et 0,9 M€ en AE et en CP d’indemnités de déplacement des superviseurs ; · 1 M€ en AE et 1,1 M€ en CP pour des dépenses diverses (mobilier, fournitures, formation, téléphonie, communication).
+- 2,6 M€ en AE et 2,1 M€ en CP pour les frais de déplacement répartis en 1,7 M€ en AE et 1,2 M€ en CP de dépenses de location de véhicules et 0,9 M€ en AE et en CP d’indemnités de déplacement des superviseurs ;
+- 1 M€ en AE et 1,1 M€ en CP pour des dépenses diverses (mobilier, fournitures, formation, téléphonie, communication).
 
 DÉPENSES DE FONCTIONNEMENT ET D’INFORMATIQUE HORS RECENSEMENT (5,5 M€ en AE et 5 M€ en CP) : Les dépenses concernant les autres activités relatives à cette action se ventilent comme suit :
 
-· 0,5 M€ en AE et 0,4 M€ en CP pour l’affranchissement et les prestations d’impression ; · 0,8 M€ en AE et en CP pour des frais de déplacement dont une partie est afférente aux déplacements des enquêteurs ;
+- 0,5 M€ en AE et 0,4 M€ en CP pour l’affranchissement et les prestations d’impression ;
+- 0,8 M€ en AE et en CP pour des frais de déplacement dont une partie est afférente aux déplacements des enquêteurs ;
 
-· 3,8 M€ en AE et 3,4 M€ en CP de dépenses informatiques (saisie, achat de fichiers, entretiens de logiciels…) ; · 0,4 M€ en AE et 0,3 M€ en CP de dépenses diverses (mobilier, fournitures, formation, communication).
+- 3,8 M€ en AE et 3,4 M€ en CP de dépenses informatiques (saisie, achat de fichiers, entretiens de logiciels…) ;
+- 0,4 M€ en AE et 0,3 M€ en CP de dépenses diverses (mobilier, fournitures, formation, communication).
 
 ##### TITRE 5 : DÉPENSES D’INVESTISSEMENT (0,05 M€ EN CP)
 
@@ -5365,9 +5358,11 @@ ainsi que des enquêtes et études sur des aspects de la vie sociale (utilisatio
 
 Au titre de cette action, 1658,91 ETPT ont été consommés, répartis en :
 
-· 112,96 ETPT d’agents de catégorie A+ ;
+- 112,96 ETPT d’agents de catégorie A+ ;
 
-· 398,41 ETPT d’agents de catégorie A ; · 543,13 ETPT d’agents de catégorie B ; · 604,21 ETPT d’agents de catégorie C.
+- 398,41 ETPT d’agents de catégorie A ;
+- 543,13 ETPT d’agents de catégorie B ;
+- 604,21 ETPT d’agents de catégorie C.
 
 Au sein de la catégorie C, l’activité des enquêteurs de l’Insee a représenté 490,7 ETPT. Par rapport au RAP 2022 (1662,98 ETPT), les effectifs de l’action n° 08 diminuent de 4,27 ETPT, soit -0,26 %.
 
@@ -5375,9 +5370,12 @@ Au sein de la catégorie C, l’activité des enquêteurs de l’Insee a représ
 
 Les dépenses de fonctionnement de cette action comprennent :
 
-· 0,3 M€ en AE et 0,4 M€ en CP pour les frais d’affranchissement ; · 0,3 M€ en AE et 0,2 M€ en CP pour l’impression et la documentation ;
+- 0,3 M€ en AE et 0,4 M€ en CP pour les frais d’affranchissement ;
+- 0,3 M€ en AE et 0,2 M€ en CP pour l’impression et la documentation ;
 
-· 2,2 M€ en AE et en CP pour les frais de déplacement des enquêteurs (y compris la location de véhicules) ; · 2,6 M€ en AE et 2,1 M€ en CP pour les dépenses informatiques ; · 0,2 M€ en AE et 0,3 M€ en CP pour les dépenses diverses, comprenant notamment des frais de communication et de formation.
+- 2,2 M€ en AE et en CP pour les frais de déplacement des enquêteurs (y compris la location de véhicules) ;
+- 2,6 M€ en AE et 2,1 M€ en CP pour les dépenses informatiques ;
+- 0,2 M€ en AE et 0,3 M€ en CP pour les dépenses diverses, comprenant notamment des frais de communication et de formation.
 
 <!-- p. 145 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 145 -->
@@ -5448,15 +5446,19 @@ Ces dépenses se répartissent en cinq catégories :
 
 \1. les dépenses liées à l’occupation des locaux pour un montant de 15,9 M€ en AE et 14,7 M€ en CP, détaillées ainsi : · 4,4 M€ en AE et 4,8 M€ en CP pour les loyers et les charges ;
 
-· 4,5 M€ en AE et 3,5 M€ en CP pour les impôts et taxes ; · 2,1 M€ en AE et 2,2 M€ en CP pour l’entretien des bâtiments ; · 1,3 M€ en AE et 1,8 M€ en CP pour le nettoyage et le gardiennage des locaux ;
+- 4,5 M€ en AE et 3,5 M€ en CP pour les impôts et taxes ;
+- 2,1 M€ en AE et 2,2 M€ en CP pour l’entretien des bâtiments ;
+- 1,3 M€ en AE et 1,8 M€ en CP pour le nettoyage et le gardiennage des locaux ;
 
-· 1,2 M€ en AE et 0,8 M€ en CP pour l’achat et la location d’équipement, de fournitures et de mobilier ; · 2,4 M€ en AE et 1,6 M€ en CP pour les dépenses de fluides.
+- 1,2 M€ en AE et 0,8 M€ en CP pour l’achat et la location d’équipement, de fournitures et de mobilier ;
+- 2,4 M€ en AE et 1,6 M€ en CP pour les dépenses de fluides.
 
 \2. les dépenses informatiques, à hauteur de 10,9 M€ en AE et 11,8 M€ en CP ventilées en : · 5 M€ en AE et 6 M€ en CP pour l’achat de matériel et de prestations de maintenance et d’entretien des logiciels informatiques ;
 
-· 5,9 M€ en AE et 5,8 M€ en CP pour des prestations d’études, d’assistance et de redevances et des achats divers. 3. les frais de déplacement et les dépenses de formation pour un montant de 3 M€ en AE et 3,1 M€ en CP :
+- 5,9 M€ en AE et 5,8 M€ en CP pour des prestations d’études, d’assistance et de redevances et des achats divers. 3. les frais de déplacement et les dépenses de formation pour un montant de 3 M€ en AE et 3,1 M€ en CP :
 
-· 1,6 M€ en AE et en CP pour les frais de déplacement, dont 0,4 M€ pour les indemnités de changement de résidence et les congés bonifiés ; . 0,5 M€ en AE et 0,4 M€ en CP pour l’achat, la location et l’entretien de matériel de transport ; · 0,9 M€ en AE et 1,1 M€ en CP pour la formation.
+- 1,6 M€ en AE et en CP pour les frais de déplacement, dont 0,4 M€ pour les indemnités de changement de résidence et les congés bonifiés ; . 0,5 M€ en AE et 0,4 M€ en CP pour l’achat, la location et l’entretien de matériel de transport ;
+- 0,9 M€ en AE et 1,1 M€ en CP pour la formation.
 
 \4. les dépenses diverses de fonctionnement courant à concurrence de 1,2 M€ en AE et 1,4 M€ en CP, couvrant des dépenses d’impression, de documentation et de communication, ainsi que les subventions aux restaurants administratifs.
 
@@ -6430,11 +6432,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 14 571 570 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7006,11 +7004,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

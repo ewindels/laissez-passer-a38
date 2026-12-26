@@ -2453,9 +2453,7 @@ sanitaires : Dans le prolongement des travaux menés par la préfecture des Côt
 
 633 578 € d’AE et 599 616 € de CP ont été consommés. Ces crédits ont permis de financer les opérations suivantes :
 
-- Le maintien du renforcement des contrôles effectués par les Directions départementales des territoires et de la mer
-
-(DDTM) et les Directions départementales de la cohésion sociale et de la protection des populations (DDCSPP) au titre de la directive nitrate et de la réglementation des installations classées pour la protection de l’environnement (ICPE). Le PITE a pris en charge les frais de fonctionnement liés à ces contrôles. La pression des contrôles réalisés dans les 15 bassins versants concernés par le contentieux européen au titre de la qualité des eaux brutes destinées à l’eau potable ou « régularisés » depuis s’est traduite par plus de 800 contrôles. Les contrôles ont également été nettement renforcés en cours d’année dans les 8 baies concernées par le « plan algues vertes » : 1/3 des contrôles y ont eu lieu, soit plus de 1000 interventions ;
+- Le maintien du renforcement des contrôles effectués par les Directions départementales des territoires et de la mer (DDTM) et les Directions départementales de la cohésion sociale et de la protection des populations (DDCSPP) au titre de la directive nitrate et de la réglementation des installations classées pour la protection de l’environnement (ICPE). Le PITE a pris en charge les frais de fonctionnement liés à ces contrôles. La pression des contrôles réalisés dans les 15 bassins versants concernés par le contentieux européen au titre de la qualité des eaux brutes destinées à l’eau potable ou « régularisés » depuis s’est traduite par plus de 800 contrôles. Les contrôles ont également été nettement renforcés en cours d’année dans les 8 baies concernées par le « plan algues vertes » : 1/3 des contrôles y ont eu lieu, soit plus de 1000 interventions ;
 
 - Une partie du fonctionnement des services de police des installations classées pour la protection de l’environnement ;
 

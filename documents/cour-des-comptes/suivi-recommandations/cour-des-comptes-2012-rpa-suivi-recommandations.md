@@ -3151,27 +3151,19 @@ Dans le cadre du pilotage de l’évaluation, assuré par un comité scientifiqu
 
 Cinq ans après la publication de son dernier rapport sur le FSE, la Cour a constaté que plusieurs de ses recommandations avaient été mises en œuvre:
 
-- une meilleure structuration des fonctions de gestion, de
-
-certification et d’audit ;
+- une meilleure structuration des fonctions de gestion, de certification et d’audit ;
 
 - la réorganisation du pilotage du FSE au sein de la DGEFP ;
 
-- l’engagement de la simplification des procédures et d’une
+- l’engagement de la simplification des procédures et d’une externalisation du contrôle du service fait qui devrait permettre une réduction des délais de paiement ;
 
-externalisation du contrôle du service fait qui devrait permettre une réduction des délais de paiement ;
-
-- un meilleur suivi des actions cofinancées et des progrès
-
-réalisés dans l’évaluation de leur impact.
+- un meilleur suivi des actions cofinancées et des progrès réalisés dans l’évaluation de leur impact.
 
 En revanche, deux recommandations n’ont pas été prises en compte :
 
 -le coût de gestion du FSE n’a pas encore donné lieu à l’enquête approfondie demandée par la Cour. Si la DGEFP a procédé à une évaluation des coûts de gestion du FSE par les services des DIRECCTE, estimés à près de 3 000 € par dossier, ce premier résultat ne donne pas de renseignement sur les coûts de gestion globaux, qui comprennent ceux des organismes intermédiaires, des services de contrôle et des prestataires retenus pour externaliser certaines tâches ; or, cet examen des coûts de gestion globaux du FSE serait précieux pour remédier à la dispersion des gestionnaires et des porteurs de projets ;
 
-- alors que la Cour avait recommandé par ailleurs de mettre un
-
-terme au suivi informatisé par deux outils distincts, pour le FEDER, d’une part, et pour le FSE, d’autre part. il y a eu certes, dans le cadre de l’actuelle programmation, la généralisation de l’outil PRESAGE pour l’ensemble des fonds structurels. Néanmoins, la relative inadaptation de PRESAGE à la gestion du FSE a conduit la DGEFP à développer des outils spécifiques de suivi des actions. Il serait souhaitable que l’ensemble de ces outils soient refondus au sein d’une application commune permettant de répondre aux fonctionnalités attendues de programmation, de suivi et d’évaluation des actions. Les propositions de la Commission européenne pour la future programmation 2014-2020 présentées le 29 juin 2011 annoncent une stabilisation du budget européen sur toute la période à 1 % du revenu national brut européen mais aussi la volonté de faire passer la politique de cohésion de 35 à 36,7 % du budget européen.
+- alors que la Cour avait recommandé par ailleurs de mettre un terme au suivi informatisé par deux outils distincts, pour le FEDER, d’une part, et pour le FSE, d’autre part. il y a eu certes, dans le cadre de l’actuelle programmation, la généralisation de l’outil PRESAGE pour l’ensemble des fonds structurels. Néanmoins, la relative inadaptation de PRESAGE à la gestion du FSE a conduit la DGEFP à développer des outils spécifiques de suivi des actions. Il serait souhaitable que l’ensemble de ces outils soient refondus au sein d’une application commune permettant de répondre aux fonctionnalités attendues de programmation, de suivi et d’évaluation des actions. Les propositions de la Commission européenne pour la future programmation 2014-2020 présentées le 29 juin 2011 annoncent une stabilisation du budget européen sur toute la période à 1 % du revenu national brut européen mais aussi la volonté de faire passer la politique de cohésion de 35 à 36,7 % du budget européen.
 
 <!-- p. 162 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
@@ -7198,9 +7190,7 @@ Les principaux indicateurs en matière de périnatalité portent sur la mortalit
 
 LA POLITIQUE DE PERINATALITE 397
 
-- taux de mortalité périnatale : nombre de mort-nés plus nombre de décès
-
-entre zéro et sept jours pour 1 000 naissances totales ;
+- taux de mortalité périnatale : nombre de mort-nés plus nombre de décès entre zéro et sept jours pour 1 000 naissances totales ;
 
 - taux de mortalité maternelle : nombre de décès pour 100 000 naissances, pendant la grossesse ou les 42 jours suivant sa fin.
 

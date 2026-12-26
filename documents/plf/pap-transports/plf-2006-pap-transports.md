@@ -478,7 +478,7 @@ Le transfert aux départements d’une partie significative du réseau routier n
 
 ###### 3°) Les enjeux du programme.
 
-###### • Doter la France d’un réseau structurant permettant de soutenir son activité économique dans le cadre d’un développement durable
+- Doter la France d’un réseau structurant permettant de soutenir son activité économique dans le cadre d’un développement durable
 
 Les transports sont un enjeu fort pour la prospérité de notre pays. Cet enjeu essentiel implique la modernisation et le développement des infrastructures pour répondre à la demande notamment en terme de fluidité des grands corridors, assurer la desserte des métropoles et des grands équipements, assurer une desserte équilibrée du territoire et un bon fonctionnement des systèmes de transports des grandes agglomérations
 
@@ -10517,9 +10517,7 @@ Année N= 30% du montant des AP / Année N+1= 50% / Année N+2= 20%
 
 Les crédits de paiement permettront de couvrir les dépenses relatives aux décisions antérieures :
 
-- pour moitié la réhabilitation lourde de sièges de services déconcentrés permettant un maintien en état de la valeur de l’acquis (travaux de mise en sécurité, réfection lourde de toiture, de menuiseries extérieures, de confort thermique : isolation, climatisation),
-
-ex : réfection des façades extérieures de la DRDE de Clermont -Ferrand pour un montant total de 730 000 €.
+- pour moitié la réhabilitation lourde de sièges de services déconcentrés permettant un maintien en état de la valeur de l’acquis (travaux de mise en sécurité, réfection lourde de toiture, de menuiseries extérieures, de confort thermique : isolation, climatisation), ex : réfection des façades extérieures de la DRDE de Clermont -Ferrand pour un montant total de 730 000 €.
 
 - pour moitié des constructions neuves de surfaces pour le regroupement de sièges des services déconcentrés.
 

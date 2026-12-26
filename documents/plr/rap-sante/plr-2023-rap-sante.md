@@ -1103,11 +1103,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 49 295 723 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1159,7 +1155,7 @@ Actions de pilotage, de soutien et de partenariats pour relayer la politique de 
 
 Par nature très transversale, cette sous-action regroupe notamment une partie du subventionnement associatif, le financement d’études et recherches en santé publique, ainsi que le financement d’actions internationales et de communication. Les principales dépenses effectuées en 2023 sont les suivantes :
 
-- • Partenariat associatif (0,97 M€ en AE et 0,99 M€ en CP)
+- Partenariat associatif (0,97 M€ en AE et 0,99 M€ en CP)
 
 Le réseau associatif, par son aspect transversal, constitue un partenaire essentiel à la réalisation des priorités de santé publique, avec l’articulation de ses actions avec celles de l’ensemble des acteurs que sont les agences régionales de santé, les opérateurs ou encore l’Assurance maladie.
 
@@ -1227,7 +1223,7 @@ Des crédits ont permis des actions de communication afin de rendre visible, val
 
 - la poursuite des actions de soutien aux grandes études en santé, notamment par l’exploitation, pour répondre à des besoins de connaissances utiles à l’élaboration des politiques de santé, de données recueillies par les grandes études de cohorte en population générale (CONSTANCES, ELFE).
 
-##### • Veille, surveillance, évaluation et expertise (HCSP) (0,29 M€ en AE et 0,23 M€ en CP)
+- Veille, surveillance, évaluation et expertise (HCSP) (0,29 M€ en AE et 0,23 M€ en CP)
 
 Ces crédits ont été dédiés au fonctionnement du Haut Conseil de la santé publique (HCSP) et ont permis :
 
@@ -1327,11 +1323,11 @@ Corriger les inégalités et garantir pour tous les meilleures chances face à l
 | Total | 1 230 000 | 1 177 900 | 1 230 000 | 1 177 900 |
 <!-- /tableau -->
 
-##### • Santé des populations en difficulté (0,98 M€ en AE et en CP)
+##### Santé des populations en difficulté (0,98 M€ en AE et en CP)
 
 L’exécution est légèrement supérieure aux prévisions. Ces crédits ont été utilisés principalement pour financer l’action nationale d’associations et autres structures jouant un rôle de centre ressources, d’appui et d’évaluation concernant la santé de populations particulièrement vulnérables : migrants et étrangers en situation de précarité, personnes retenues et placées sous main de justice, population rom et jeunes en insertion. Des crédits ont financé, notamment, des actions d’interprétariat en santé, facilitant ainsi l’accès des personnes non francophones à leurs droits fondamentaux en levant la barrière de la langue. La direction générale de la santé a par ailleurs soutenu l’Institut national d’études supérieures agronomiques de Montpellier (réseau RESEDA) afin de développer des actions de prévention et de promotion de la santé au bénéfice des élèves des établissements de l’enseignement agricole.
 
-##### • Santé de la mère et de l’enfant (0,10 M€ en AE et en CP)
+##### Santé de la mère et de l’enfant (0,10 M€ en AE et en CP)
 
 L’exécution est légèrement inférieure aux prévisions. Les crédits imputés sur la sous-action 12.03 (santé de la mère et de l’enfant) ont notamment été utilisés pour financer la coordination nationale des réseaux de santé en périnatalité et améliorer la connaissance sur la mortalité infantile. Des actions concernant la prévention et la prise en charge de la douleur de l’enfant ont également été soutenues.
 
@@ -2656,11 +2652,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3205,11 +3197,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

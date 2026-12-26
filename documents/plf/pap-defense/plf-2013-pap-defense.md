@@ -157,9 +157,7 @@ Le budget de l’année 2013 repose sur un équilibre entre efficacité opérati
 
 ##### L'essentiel des nouvelles organisations étant en place à fin 2012, il s'agit désormais de conforter le fonctionnement rénové :
 
-##### – du dispositif du soutien commun, avec sa chaîne de commandement, le service du commissariat des armées et l'ensemble des bases de défense entièrement déployées qui verront leurs procédures optimisées et leurs responsabilités renforcées ; – des soutiens dans les domaines de la santé et des carburants qui achèvent leur réorganisation et poursuivent l'amélioration de leur efficience ; – du maintien en condition opérationnelle qui poursuit sa reconfiguration avec l'externalisation des fonctions pour lesquelles des prestataires privés sont susceptibles d'apporter un service au meilleur coût, la mutualisation accrue par milieu, et l'optimisation des parcs ; – du nouveau maillage de la direction des réseaux d'infrastructure et des systèmes d'information, avec une sécurité
-
-et une qualité renforcées ;
+- du dispositif du soutien commun, avec sa chaîne de commandement, le service du commissariat des armées et l'ensemble des bases de défense entièrement déployées qui verront leurs procédures optimisées et leurs responsabilités renforcées ; – des soutiens dans les domaines de la santé et des carburants qui achèvent leur réorganisation et poursuivent l'amélioration de leur efficience ; – du maintien en condition opérationnelle qui poursuit sa reconfiguration avec l'externalisation des fonctions pour lesquelles des prestataires privés sont susceptibles d'apporter un service au meilleur coût, la mutualisation accrue par milieu, et l'optimisation des parcs ; – du nouveau maillage de la direction des réseaux d'infrastructure et des systèmes d'information, avec une sécurité et une qualité renforcées ;
 
 - des nouvelles structures de gestion du personnel civil ;
 
@@ -167,9 +165,7 @@ et une qualité renforcées ;
 
 - et du réseau d’action sociale de la Défense. Les efforts d'adaptation du niveau des ressources et leur optimisation seront poursuivies, notamment par :
 
-##### – la rationalisation du parc des applications informatiques indispensables au fonctionnement du ministère autour des projets d'applications structurantes qui accompagnent sa modernisation ; – la poursuite de la réforme des achats, dans la perspective des économies de fonctionnement recherchées ; – l’ajustement du parc immobilier en fonction du stationnement des forces et l’accompagnement de la reconversion des emprises et de la transition des territoires économiques ; – la poursuite du renforcement de la fonction financière au sein du ministère et la mise à profit des gains de
-
-productivité apportés par le système d’information financier ;
+- la rationalisation du parc des applications informatiques indispensables au fonctionnement du ministère autour des projets d'applications structurantes qui accompagnent sa modernisation ; – la poursuite de la réforme des achats, dans la perspective des économies de fonctionnement recherchées ; – l’ajustement du parc immobilier en fonction du stationnement des forces et l’accompagnement de la reconversion des emprises et de la transition des territoires économiques ; – la poursuite du renforcement de la fonction financière au sein du ministère et la mise à profit des gains de productivité apportés par le système d’information financier ;
 
 - l’adaptation du modèle d’administration centrale dans la perspective de son regroupement sur le site de Balard. Tout en conservant l'autonomie de décision nécessaire à la préservation de l'indépendance de la France, la mutualisation et le partage capacitaire interalliés sont étudiés systématiquement. Ainsi, le ministère est engagé en faveur de la relance de l’Europe de la défense grâce à des actions concrètes et des projets partagés. Parallèlement, la France soutient activement la rénovation de l’OTAN.
 
@@ -5282,9 +5278,7 @@ La finalité de l’action est la planification des moyens concourant à l’emp
 
 - participation à la capacité de réaction rapide « Nato Response Force » (NRF) de l’OTAN, ce qui nécessite l'entretien des certifications obtenues par les états-majors français de niveau tactique (terre, mer, air et forces spéciales) ;
 
-- participation à la capacité de réaction rapide de l’Union européenne et son dispositif de groupement tactique 1500
-
-(Battle Group 1500). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- participation à la capacité de réaction rapide de l’Union européenne et son dispositif de groupement tactique 1500 (Battle Group 1500). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -5481,9 +5475,7 @@ Cette opération budgétaire couvre les dépenses relatives :
 
 - aux exercices interarmées conduits par l’EMIA-FE, le COS et les EMIA d’outre-mer et de l’étranger (5,5 M€) ;
 
-- aux activités des états-majors et organismes interarmées, en particulier le CIE, l’EGI, le CNSD, la DEMS et le PIAM
-
-(11,45 M€) ;
+- aux activités des états-majors et organismes interarmées, en particulier le CIE, l’EGI, le CNSD, la DEMS et le PIAM (11,45 M€) ;
 
 - aux actions civilo-militaires (0,25 M€). Cette OB augmente de 2,3 M€ par rapport au PLF 2012 en raison, en particulier, de la programmation d’un plus grand nombre d’exercices interarmées majeurs d’une part, et de la prise en charge des activités de l’ensemble de la chaîne de l’organisation territoriale interarmées de défense (OTIAD) d’autre part.
 
@@ -5526,9 +5518,7 @@ Autorisations d'engagement et crédits de paiement (en €)
 
 - 58,04 M€ de contributions françaises au fonctionnement de l'OTAN, qui correspondent au budget militaire (fonctionnement des états-majors et des agences pour 50,74 M€) et aux pensions (7,3 M€). En 2012, le montant du budget militaire était programmé à 62,8 M€, auquel s’ajoutaient 10,2 M€ relatifs aux agences. L’évolution à la baisse des contributions OTAN sur cette OB s’explique par les mesures de réajustement entre la part fonctionnement et la part équipement des contributions globales (cf. infra) et par les efforts de rationalisation mis en œuvre par l’OTAN ;
 
-- 2,8 M€ de contributions françaises à l’Union Européenne recouvrant le financement du centre satellitaire de l’UE
-
-(CSUE) de Torrejon (2,3 M€) et la participation à la mission d’entraînement de l’UE (EUTM) en Somalie (0,5 M€) ;
+- 2,8 M€ de contributions françaises à l’Union Européenne recouvrant le financement du centre satellitaire de l’UE (CSUE) de Torrejon (2,3 M€) et la participation à la mission d’entraînement de l’UE (EUTM) en Somalie (0,5 M€) ;
 
 - 2,5 M€ de coopération régionale des forces de présence et de souveraineté ;
 
@@ -6704,9 +6694,7 @@ Cette sous-action couvre les activités d’entretien des équipements et des mu
 
 Les unités rattachées à cette sous-action sont :
 
-- le service de soutien de la Flotte (SSF), - le service logistique de la Marine (SLM), - la structure intégrée de maintien en condition opérationnelle des matériels aéronautiques du ministère de la défense
-
-(SIMMAD – effectifs marine), l’entrepôt principal de l’aéronautique navale (EPAN) et le centre logistique de l’aéronautique navale (CeLAé), - les ateliers des bases navales en métropole et outre mer. c. Activités principales prévues en 2013
+- le service de soutien de la Flotte (SSF), - le service logistique de la Marine (SLM), - la structure intégrée de maintien en condition opérationnelle des matériels aéronautiques du ministère de la défense (SIMMAD – effectifs marine), l’entrepôt principal de l’aéronautique navale (EPAN) et le centre logistique de l’aéronautique navale (CeLAé), - les ateliers des bases navales en métropole et outre mer. c. Activités principales prévues en 2013
 
 Les arrêts techniques majeurs des unités de la FAN programmés en 2013 concernent le porte-avions Charles de Gaulle, les deux frégates de défense aérienne, 3 frégates de type La Fayette, 3 frégates de surveillance, un chasseur de mines, 2 bâtiments de commandement et de ravitaillement, un bâtiment de projection et de commandement, 3 patrouilleurs de haute mer et une quinzaine de bâtiments de moindre importance. S’agissant de la FOST, les principaux arrêts techniques prévus sont l’indisponibilité périodique pour entretien et réparations (IPER) adaptation du SNLE "Le Vigilant" (2010 - mai 2013), l’IPER n°4 du SNA "Rubis" (mai 2012 - décembre 2013) et les opérations d’indisponibilité pour entretien (IE) des SNLE et des SNA. Les activités de soutien de l’aéronautique navale couvrent l’entretien et la rénovation du parc des aéronefs de l’aéronautique navale et des matériels aéronautiques « sol ».
 
@@ -7255,13 +7243,9 @@ Dans le cadre de la politique de gestion des ressources humaines :
 
 - adapter les processus « ressources humaines » à la nouvelle organisation de l’armée de l’air et au soutien interarmées au travers de l’adaptation des emplois et des compétences ;
 
-- consolider le déploiement du nouveau système d’information des ressources humaines de l’armée de l’air
+- consolider le déploiement du nouveau système d’information des ressources humaines de l’armée de l’air (ORCHESTRA) et son raccordement à Louvois ;
 
-(ORCHESTRA) et son raccordement à Louvois ;
-
-- achever les mesures de restructuration engagées depuis 2008 avec notamment la fermeture des organes liquidateurs
-
-(OL) des bases aériennes dissoutes en 2012 ;
+- achever les mesures de restructuration engagées depuis 2008 avec notamment la fermeture des organes liquidateurs (OL) des bases aériennes dissoutes en 2012 ;
 
 - accompagner les départs de l’armée de l’air qui demeurent conséquents. Dans le cadre de la politique de formation :
 

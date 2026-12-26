@@ -2676,9 +2676,7 @@ Précisions méthodologiques
 
 L’indicateur traduit l’effort spécifique fourni en faveur de la redistribution à chaque niveau de collectivités. Les dotations de péréquation étant les plus efficaces pour réduire les inégalités, l'augmentation de leur poids relatif se traduit par un renforcement structurel de la portée péréquatrice des dotations. Explications sur la construction de l’indicateur :
 
-- pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés au numérateur le montant des dotations de péréquation
-
-(DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée ;
+- pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés au numérateur le montant des dotations de péréquation (DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée ;
 
 - pour le sous-indicateur relatif à la péréquation verticale départementale, sont comptabilisées au numérateur les dotations de péréquation (dotation de péréquation urbaine et dotation de fonctionnement minimale) et au dénominateur le montant total de la DGF notifiée aux départements ;
 

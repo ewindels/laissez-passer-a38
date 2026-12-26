@@ -3705,13 +3705,13 @@ En 2026, les orientations stratégiques de l’État en faveur de la création a
 
 . la poursuite des grands projets d’investissement portant sur les équipements des opérateurs.
 
-##### • Poursuite du plan « mieux produire, mieux diffuser » pour le spectacle vivant et les arts visuels
+- Poursuite du plan « mieux produire, mieux diffuser » pour le spectacle vivant et les arts visuels
 
 L’année 2026 sera consacrée à la poursuite et à la consolidation du plan « Mieux produire, mieux diffuser » (MPMD) qui constitue une des orientations majeures de la politique du ministère pour le secteur de la création artistique depuis 2 ans. Il s’agit en effet de refonder le système de production et de diffusion actuelle autour des valeurs de coopération, de partage, et de responsabilité écologique et sociétale des institutions culturelles.
 
 Ce plan sera doté de près de 15 M€ en 2026 sur le P131 pour accompagner les projets répondants aux objectifs du plan MPMD et bénéficiant d’un cofinancement au moins égal de la part des collectivités territoriales, dans la continuité de la démarche lancée en 2024 et 2025, où le ministère de la Culture n’a soutenu que des structures pour lesquelles un effort financier supplémentaire des collectivités locales était produit. En 2026, il s’agira de poursuivre le dialogue avec les collectivités locales afin de définir des priorités et une cohérence d’action en matière de soutien à la création dans chaque territoire.
 
-##### • La mise en œuvre du plan en faveur de la ruralité
+##### La mise en œuvre du plan en faveur de la ruralité
 
 Lancé en 2024, le « Plan culture et ruralité » a pour objectif de renforcer la place de la culture au cœur des territoires ruraux. Déployées en 2025, trois mesures de ce plan concernent plus particulièrement la création artistique. Ces actions seront poursuivies en 2026 avec pour objectifs :
 
@@ -3721,7 +3721,7 @@ Lancé en 2024, le « Plan culture et ruralité » a pour objectif de renforcer 
 
 - de renforcer un accès direct des habitants en zones rurales à l’art contemporain par un service d’artothèques au bénéfice des particuliers ainsi qu’aux mairies, bibliothèques ou écoles. Cette mesure s’appuiera d’une part sur un enrichissement des collections proposées en prêt, d’autre part sur le déploiement d’une structure itinérante de prêt.
 
-##### • Le soutien à l’emploi artistique et aux artistes-auteurs
+##### Le soutien à l’emploi artistique et aux artistes-auteurs
 
 <!-- p. 111 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->

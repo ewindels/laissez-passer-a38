@@ -2213,7 +2213,7 @@ Source : DGEFP - données provisoires pour 2015
 
 L’UNEDIC contribue financièrement à l’accès des demandeurs d’emploi à la formation selon deux modalités : la prise en charge du revenu de remplacement des demandeurs d’emploi indemnisés (AREF) et la contribution au budget de Pôle emploi.
 
-• L'aide au retour à l'emploi-formation (AREF) En 2015, 1,01 milliard d’euros a été versé au titre de l’AREF hors cotisations sociales. Le nombre de d’entrées en indemnisation au titre de l’AREF s’est élevé, pour l’année 2015, à 251 820 pour la France entière. 3. Les employeurs publics pour leurs agents
+- L'aide au retour à l'emploi-formation (AREF) En 2015, 1,01 milliard d’euros a été versé au titre de l’AREF hors cotisations sociales. Le nombre de d’entrées en indemnisation au titre de l’AREF s’est élevé, pour l’année 2015, à 251 820 pour la France entière. 3. Les employeurs publics pour leurs agents
 
 #### 3.1. Les agents de l’État
 
@@ -2378,7 +2378,8 @@ Les paiements européens au titre du FSE en France s’élèvent en 2015 à  1 0
 
 #### 4.2. Les programmes européens
 
-• Les programmes européens pour la période 2007- 2013 Pour la période 2007-2013, la France bénéficiait d’un montant total de fonds structurels de 13,4 milliards d’euros. Le FSE est intervenu sur les programmes Convergence, pour les régions ultra-marines et Compétitivité régionale et Emploi (CRE) pour la métropole. Le montant du FSE alloué à la France s’élèvait à 5 494 Mds € après abondement complémentaire de la Commission européenne. • Convergence Les régions bénéficiaires en France de cet objectif étaient la Réunion, la Guadeloupe, la Guyane et la Martinique. Le montant du FSE 2007-2013 par région était le suivant :
+- Les programmes européens pour la période 2007- 2013 Pour la période 2007-2013, la France bénéficiait d’un montant total de fonds structurels de 13,4 milliards d’euros. Le FSE est intervenu sur les programmes Convergence, pour les régions ultra-marines et Compétitivité régionale et Emploi (CRE) pour la métropole. Le montant du FSE alloué à la France s’élèvait à 5 494 Mds € après abondement complémentaire de la Commission européenne.
+- Convergence Les régions bénéficiaires en France de cet objectif étaient la Réunion, la Guadeloupe, la Guyane et la Martinique. Le montant du FSE 2007-2013 par région était le suivant :
 
 <!-- tableau id=p077-t338 pages=77 -->
 | Régions | Montant du FSE 2007-2013 |
@@ -2390,9 +2391,11 @@ Les paiements européens au titre du FSE en France s’élèvent en 2015 à  1 0
 | Total Convergence | 916 667 230 |
 <!-- /tableau -->
 
-#### • Compétitivité régionale et emploi Les financements FSE du programme national étaient destinés aux axes d’intervention suivants :
+- Compétitivité régionale et emploi Les financements FSE du programme national étaient destinés aux axes d’intervention suivants :
 
-Axe 1 : Adaptation des travailleurs et des entreprises aux mutations économiques (25,07 %) : 1,148 milliard d’euros, Axe 2 : Amélioration de l’accès à l’emploi des demandeurs d’emploi (28,99 %) : 1,327 milliard d’euros, Axe 3 : Cohésion sociale, inclusion sociale et lutte contre les discriminations (35,51 %) : 1,625 milliard d’euros, Axe 4 : Capital humain, mise en réseau, innovation et transnationalité (6,60 %) : 302,2 millions d’euros, Axe 5 : Assistance technique (3,83 %) : 175,2 millions d’euros. 83,2 % des crédits ont été gérés par les Préfets de région. Le programme doté de 4 577,9 M€ se décomposait en effet entre un volet régional de 3 809,3 M€ et un volet central de 768,6 M€ destiné à des projets de dimension nationale. 2 155 545 022 € de crédits FSE ont été consacrés en cumul depuis 2007 aux actions entrant dans le champ de la formation professionnelle soit 47 % des crédits alloués au programme national Compétitivité régionale et emploi. • Les programmes européens pour la période 2014- 2020 Pour la période 2014-2020, la France bénéficie d’un montant total de fonds structurels de 16 milliards d’euros. Sur ce total, les financements FSE alloués à la France s’élèvent à 5,995 milliards d’euros répartis entre 32 programmes opérationnels. Sur ce montant, 1,927 Milliards d’euros relèvent des PO FEDER-FSE pour lesquels les conseils régionaux sont autorités de gestion (au sens de l’article 125 du règlement (UE) n°1303/2013).
+Axe 1 : Adaptation des travailleurs et des entreprises aux mutations économiques (25,07 %) : 1,148 milliard d’euros, Axe 2 : Amélioration de l’accès à l’emploi des demandeurs d’emploi (28,99 %) : 1,327 milliard d’euros, Axe 3 : Cohésion sociale, inclusion sociale et lutte contre les discriminations (35,51 %) : 1,625 milliard d’euros, Axe 4 : Capital humain, mise en réseau, innovation et transnationalité (6,60 %) : 302,2 millions d’euros, Axe 5 : Assistance technique (3,83 %) : 175,2 millions d’euros. 83,2 % des crédits ont été gérés par les Préfets de région. Le programme doté de 4 577,9 M€ se décomposait en effet entre un volet régional de 3 809,3 M€ et un volet central de 768,6 M€ destiné à des projets de dimension nationale. 2 155 545 022 € de crédits FSE ont été consacrés en cumul depuis 2007 aux actions entrant dans le champ de la formation professionnelle soit 47 % des crédits alloués au programme national Compétitivité régionale et emploi.
+
+- Les programmes européens pour la période 2014- 2020 Pour la période 2014-2020, la France bénéficie d’un montant total de fonds structurels de 16 milliards d’euros. Sur ce total, les financements FSE alloués à la France s’élèvent à 5,995 milliards d’euros répartis entre 32 programmes opérationnels. Sur ce montant, 1,927 Milliards d’euros relèvent des PO FEDER-FSE pour lesquels les conseils régionaux sont autorités de gestion (au sens de l’article 125 du règlement (UE) n°1303/2013).
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2017 -->
@@ -3060,7 +3063,7 @@ Champ : jeunes en ANI et en Garantie jeunes en de 2011 à 2015. Sources : Parcou
 
 ###### Le renforcement de l’accès à l’offre de formation des jeunes
 
-• Les écoles de la deuxième chance (E2C)
+- Les écoles de la deuxième chance (E2C)
 
 ###### a. Le dispositif et son financement
 
@@ -3090,9 +3093,9 @@ La  première génération de CPO 2013 – 2015 entre l’État (DIRECCTE) et le
 <!-- p. 97 -->
 <!-- entete-page: PLF 2017 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 97 -->
 
-• L’Etablissement Public d’insertion de la Défense (EPIDE)
+- L’Etablissement Public d’insertion de la Défense (EPIDE)
 
-###### ▪ Le dispositif
+###### Le dispositif
 
 L’EPIDE est un établissement public administratif créé par l’ordonnance n° 2005-883 du 2 août 2005 et inscrit dans le code du service national (art L130-1 et suivants). Il est placé sous la triple tutelle des ministres chargés de l’Emploi, de la Ville, et de la Défense. Le ministère de la Défense, à l’origine de la création de l’établissement, a exprimé, en 2013, sa volonté de ne plus figurer au nombre des tutelles. L’EPIDE organise des formations et des actions d’insertion au profit de jeunes sans diplôme, sans titre professionnel ou en voie de marginalisation sociale ayant souscrit un contrat dit de « volontariat pour l’insertion ». Il leur offre une remise à niveau scolaire ainsi qu’un accompagnement social et professionnel ; il les héberge dans le cadre d’un internat de semaine. L’offre de service de l’EPIDE repose sur l’articulation d’une vie collective dans un cadre structurant d’inspiration militaire et d’un parcours citoyen corrélé à la vie civile. Cet accompagnement est délivré par des équipes chargées de mettre en œuvre une pédagogie originale, alliant le suivi individuel, la dynamique du collectif et un accompagnement pluridisciplinaire. La conclusion d’un nouveau contrat d’objectifs et de performance pour la période 2015-2017 vient consolider cette offre de service spécifique et complémentaire aux réponses apportées par les autres dispositifs d’insertion professionnelle. Il fixe des objectifs stratégiques pilotés et évalués de façon partagée entre l’EPIDE et ses ministères de tutelle :
 
@@ -3104,7 +3107,7 @@ L’EPIDE est un établissement public administratif créé par l’ordonnance n
 
 - Développer un management et une politique des ressources humaines adaptés au projet de l’établissement.
 
-###### ▪ Bilan 2015 et évolution des résultats depuis 2014
+###### Bilan 2015 et évolution des résultats depuis 2014
 
 L’établissement dispose d’un siège national et de 18 centres implantés dans 15 régions de France métropolitaine. Il n’existe pas de centre en outre-mer du fait de l’existence du service militaire adapté (SMA). En 2015, l’EPIDE offre 2410 places et a accueilli 5154 jeunes dont 3170 nouveaux entrants, intégrant 325 nouvelles places sur les 570 prévues dans le cadre du Comité interministériel égalité et citoyenneté  (CIEC) du 6 mars 2015 (cf. infra §e). Le taux d’occupation moyen des centres est de 90 %. 33 % des jeunes sont issus des quartiers prioritaires de la politique de la ville. L’établissement affiche 50 % de sorties positives en 2015, taux qui monte à 52 % si l’on y ajoute les sorties dites « dynamiques » (emploi court, formations pré-qualifiantes, réorientations). Le taux de jeunes ayant abandonné le dispositif reste élevé à 41 % mais est en baisse depuis 2014 (43 %).
 
@@ -3137,7 +3140,7 @@ Evolution des résultats depuis 2014 : le tableau ci-dessous présente les indic
 <!-- p. 99 -->
 <!-- entete-page: PLF 2017 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 99 -->
 
-###### ▪ Financement
+###### Financement
 
 <!-- tableau id=p099-t178 pages=99 -->
 Le financement de l’EPIDE est essentiellement assuré par l’État (Emploi - DGEFP et Ville - CGET) et par un cofinancement FSE.
@@ -3164,7 +3167,7 @@ Le financement de l’EPIDE est essentiellement assuré par l’État (Emploi - 
 
 NB : Le montant FSE est versé chaque année au titre des années précédentes, sur la base des montants engagés et après contrôles de service fait (CSF). En 2015, le budget initial total était de 77,89 M€ reposant essentiellement sur une subvention État à 86,2 % (67,155 M€) répartie entre  le ministère chargé de l’Emploi (67 %),  le ministère chargé de la Ville (33 %), ainsi que d’autres ressources comme la taxe d’apprentissage, des subventions des collectivités locales et des ressources exceptionnelles. Le  cofinancement du Fonds social européen pour la durée de la programmation 2014 – 2020 a été fléché à hauteur de 50 M€. Au titre de 2014, un montant de 7,42 M€ a été versé (2 M€ au titre d’avance et 5,42 après contrôle de service fait). L’EPIDE a conventionné sur une période de trois ans (2015-2017) pour un montant global de FSE de 23,76 M€. A ce jour, une avance de 3 M€ a été versée au titre de cette convention. En termes de moyens humains, le plafond autorisé d’emplois de l’établissement a connu une forte croissance en 2015 (+ 152 ETP) passant de 924 à 1076, soit 16 % d’augmentation des ETP pour 25 % des capacités d’accueil. Simultanément, la mise en place d’une nouvelle organisation de la Direction générale et des centres, a contribué à resserrer le taux d’encadrement de 43 % à 40 % entre 2014 et 2015.
 
-###### ▪ les enjeux et perspectives
+- les enjeux et perspectives
 
 Lors de sa visite au centre EPIDE de Montry, le 16  février 2015, le Président de la République a assigné à l’établissement un objectif de développement : accroître d’ici la fin de l’année sa capacité d’accueil de 570 places pour, compte tenu de la durée moyenne du parcours d’insertion, pouvoir accueillir 1 000 volontaires supplémentaires par an ; cet objectif est repris dans les mesures du CIEC du 6 mars 2015. Le 27 avril 2015, le Président de la République a également annoncé la création, à terme, de deux centres supplémentaires. Depuis juin 2015, les 18 centres EPIDE ont effectivement connu un accroissement de leurs capacités d’accueil, passant de 2 085 à 2 655 places à fin juin 2016. Cette montée en charge s’est effectuée par paliers successifs, étalés sur une durée d’un an et représentant au total une hausse de 27 % des capacités d’accueil. Un premier palier a été atteint en juin 2015, avec l’ouverture de 225 places, réparties sur 8 centres. Le second palier, de septembre à décembre 2015, a permis d’ouvrir 100 places supplémentaires, dans 4 centres. Enfin, le troisième et dernier palier de montée en charge a été réalisé au cours des 6 premiers mois de 2016, avec l’ouverture de 245 places supplémentaires réparties dans 7 centres (dont 2 centres ayant déjà connu une montée en charge lors des deux précédents paliers), permettant d’atteindre la cible d’une augmentation de 570 places. Au total, 15 centres ont connu une extension capacitaire. La montée en charge, qui devait initialement être finalisée fin 2015, s’est étalée  sur le premier semestre 2016 en raison de retards dans les délais de livraison des travaux, ainsi que de problèmes techniques survenus dans le cadre de la construction et de la rénovation de plusieurs centres (Cambrai, Lanrodec, Strasbourg).
 
@@ -3173,7 +3176,7 @@ Lors de sa visite au centre EPIDE de Montry, le 16  février 2015, le Président
 
 Cette montée en charge se poursuit  sur le premier semestre 2017 avec l’ouverture des deux nouveaux centres en région Languedoc-Roussillon-midi Pyrénées, à Nîmes et Toulouse, l’objectif étant de compléter la couverture territoriale et faire bénéficier de ce dispositif un nombre encore accru de jeunes défavorisés. Chaque centre disposera à terme de 150 places. Cette augmentation de la capacité d’accueil de l’EPIDE s’accompagne d’une augmentation des contributions des ministères de l’emploi et de la Ville, respectivement de 5,8 M€ et de 3,89 M€ entre la LFI 2015 et la LFI 2016,  pour financer l’augmentation du nombre de places dans les centres existants. Par ailleurs le versement d’une subvention complémentaire d’un montant de 6,69 M€ pour le ministère de l’emploi et de 2,84 M€ pour le ministère de la ville est également prévu en 2016. Cette majoration des subventions est amenée à se poursuivre en 2017 pour accompagner la création des nouveaux centres. Les montants inscrits en PLF 2017 pour le ministère de l’Emploi et le ministère de la Ville s’élèvent respectivement à 54,89 M€ et 27,049 M€ (en AE). Sur les dépenses supplémentaires prévues en 2016 et 2017, 11,92 M€ (en AE = CP) sont des dépenses d’investissement et 4,77 M€ (en AE) / 2,65 M€ (en CP) sont des dépenses de fonctionnement. Par ailleurs, une augmentation du plafond d’emploi de l’EPIDE est également prévue en 2017 (+ 78 ETPT) pour accompagner l’ouverture des nouveaux centres.
 
-### ▪ Déclic pour l’action
+### Déclic pour l’action
 
 A la demande du Gouvernement, dans le cadre du CIEC du 6 mars 2015, l’Afpa a développé une nouvelle offre de service intitulée « Déclic pour l’action ». Elle a pour première vocation de permettre aux jeunes engagés dans un parcours d’insertion professionnelle la découverte et l’expérimentation des métiers. Cette nouvelle offre ne constitue pas un dispositif en soi mais s’inscrit en complémentarité avec l’offre de services de l’EPIDE, des Ecoles de la Deuxième Chance et des missions locales pour aider les jeunes bénéficiaires accompagnés à révéler leurs potentiels, à s’orienter vers une formation professionnelle et à se rapprocher du monde du travail.
 
@@ -3198,7 +3201,7 @@ A noter également, 761 ateliers « Découvrir les compétences de base attendue
 
 #### 1.2.1 Le plan de formation
 
-• L’accès des salariés à la formation dans les entreprises de 10 salariés et plus
+- L’accès des salariés à la formation dans les entreprises de 10 salariés et plus
 
 Avertissement : Nouveau redressement des données issues des déclarations 2483 Le calcul des pondérations des données 2483 destiné à compenser les formulaires 24-83 absents ou inexploitables a été revu, notamment pour être davantage représentatif des entreprises de 10 à 19 salariés. Ce nouveau calcul affecte à la fois les montants de dépenses des entreprises qui ont été revus à la hausse et les taux d'accès des salariés, revus à la baisse. Ce nouveau calcul s'applique aux années 2005 à 2014. Avant 2005, les chiffres n’ont pas pu être recalculés avec la nouvelle méthode et les évolutions entre 2004 et 2005 sont donc à prendre avec précaution. Le pourcentage de salariés des entreprises de 10 salariés et plus ayant participé au moins à une action de formation, à un bilan de compétence ou à une VAE dans le cadre du plan de formation ou d’un DIF 24 s’établit à 43,5 % en 2014 respectant la hiérarchie habituelle selon la taille des entreprises. La part de salariés formés varie ainsi de 15,6 % dans les entreprises de 10 à 19 salariés à près de 56 % dans les entreprises de 2000 salariés et plus. Le clivage principal s'opère autour du seuil de 250 salariés. Au-dessus, c'est au moins un salarié sur deux qui s'est formé en 2014, tandis qu'en dessous les proportions sont comprises entre 15,6 % et 41,2 %.
 
@@ -3253,7 +3256,7 @@ Note : A partir de 2005 les données font l’objet d’une nouvelle méthode de
 
 Source : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq.
 
-###### • L’intervention des Opca sur le plan de formation des entreprises
+- L’intervention des Opca sur le plan de formation des entreprises
 
 Comme rappelé supra  suite à l’entrée en vigueur de la loi du 5 mars 2014  relative à la formation professionnelle, à l'emploi et à la démocratie sociale, l’activité des OPCA a été modifiée durant l’année 2015. En effet, avec la réforme de la collecte (instauration de la collecte unique, fin de l’obligation du plan de financement pour les grandes entreprises) et la mise en œuvre du compte personnel de formation (CPF), les montants financiers disponibles et les modalités de financement au titre des différents dispositifs ont été profondément impactés. Ainsi, alors que les collectes conventionnelles et volontaires étaient auparavant intégrées dans les sections financières relatives au plan de formation et à la professionnalisation, celles-ci font depuis le 1er janvier 2015 l’objet de deux sections comptables distinctes. Une comparaison dispositif par dispositif entre l’année 2014 et L’année 2015 n’est donc pas opportune, en particulier pour les sections relatives au plan de formation. La comptabilisation des actions de formation et des bénéficiaires de ces actions est rendue complexe par la possibilité de plus en plus large d’opérer des cofinancements sur plusieurs sections comptables pour un dispositif unique ou bien d’utiliser plusieurs dispositifs qui s’imbriquent les uns dans les autres. Par ailleurs, Les informations qui suivent sont issues du traitement des états statistiques et financiers au titre de l'année 2015 (données provisoires en cours de stabilisation). Il convient de préciser ce document prend notamment en compte l’application d’un nouveau plan comptable et la création de nouvelles sections comptables (plan de formation, compte personnel de formation, versements conventionnels et versements volontaires). En l’absence d’informations fournies par les structures, les données statistiques et financières nationales sont hors Fongecif Guyane, Guadeloupe et AGECIF CAMA et intègrent partiellement les données de l’OPCA AGEFOS PME.
 
@@ -3336,7 +3339,7 @@ Le compte personnel de formation (CPF) a été instauré par la loi du 5 mars 20
 
 #### 1.2.6. Le congé individuel de formation (CIF)
 
-###### • Le CIF-CDI
+###### Le CIF-CDI
 
 Avec 28 387 demandes de financement acceptées, le nombre de prises en charge de congé individuel de formation CDI connait une légère baisse de 1 %.
 
@@ -3387,7 +3390,7 @@ Quant aux salariés bénéficiaires d'un congé de validation des acquis de l'ex
 <!-- p. 108 -->
 <!-- entete-page: 108 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2017 -->
 
-#### • Le CIF-CDD
+#### Le CIF-CDD
 
 Les différents dispositifs financés au profit d'anciens titulaires de CDD sont en baisse par rapport à 2014 pour deux dispositifs : -5  % pour le CIF, -2 % pour la validation des acquis de l’expérience. En revanche, ils sont en hausse pour deux autres dispositifs : +6 % pour le bilan de compétences, +40 % pour la formation hors temps de travail. Seul le nombre de CPF au profit d’anciens titulaires de CDD est à 0 en valeur absolue en 2015 (contre 36 029 en 2014). CIF-CDD : nombre de demandes par dispositif en 2015
 
@@ -4070,7 +4073,7 @@ Nombre de formations suivies par des personnes en recherche d’emploi déclaré
 
 #### 1.5.2.1. Les actions de formation
 
-###### • Les actions des Conseils régionaux
+###### Les actions des Conseils régionaux
 
 En 2015, 421 100 personnes ont bénéficié d’une formation financée par les Conseils régionaux hors Alsace, Champagne-Ardenne, Ile-de-France et Poitou-Charentes et 84 % d’entre elles sont sans emploi. Cette proportion oscille selon les Régions entre 62 % (Limousin) et 100 % (Bretagne, Corse, Guyane, La Réunion, Mayotte).
 
@@ -4130,7 +4133,7 @@ nc : non communiqué
 <!-- p. 129 -->
 <!-- entete-page: PLF 2017 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 129 -->
 
-• Les actions de Pôle emploi 1) Eléments principaux de contexte : loi du 5 mars 2014, convention tripartite État-Unédic-Pôle emploi pour la période 2015-2018. 2) Chiffres clés : 248 912 entrées en formation financées par Pôle emploi et 6,6 millions de formations prescrites en 2015, soit une augmentation respective de 4 % et 5 % par rapport à 2014. 3) Evolution notable : effet du plan 100 000 formations prioritaires pour l’emploi, mise en place du CEP et du CPF.
+- Les actions de Pôle emploi 1) Eléments principaux de contexte : loi du 5 mars 2014, convention tripartite État-Unédic-Pôle emploi pour la période 2015-2018. 2) Chiffres clés : 248 912 entrées en formation financées par Pôle emploi et 6,6 millions de formations prescrites en 2015, soit une augmentation respective de 4 % et 5 % par rapport à 2014. 3) Evolution notable : effet du plan 100 000 formations prioritaires pour l’emploi, mise en place du CEP et du CPF.
 
 ###### 4) Exposé + Graphique + tableaux
 
@@ -4260,7 +4263,7 @@ Tableau 2 : Formations prescrites par Pôle emploi
 
 ### 1.5.2.2. La rémunération pendant la formation
 
-• La rémunération des demandeurs d’emploi indemnisés L'aide au retour à l'emploi-formation (AREF) Depuis la convention d’assurance chômage de 2001, les demandeurs d’emploi indemnisés qui entreprennent une action de formation validée par l’ANPE, aujourd’hui par Pôle emploi, bénéficient du maintien de leur allocation durant cette formation. Ce principe a été reconduit dans les conventions d’assurance chômage successives. Ainsi, en application de l’article 4 du règlement général annexé à la convention d’assurance chômage du 14 mai 2014, les demandeurs d’emploi qui accomplissent une action de formation dans le cadre de leur projet personnalisé d’accès à l’emploi (PPAE) continuent à percevoir leur allocation d’assurance chômage. Cette allocation est alors dénommée « aide au retour à l’emploi-formation » (AREF). L’AREF est versée dans la limite de la durée des droits ouverts au titre de l’ARE. Au cours de l’année 2015 et pour la France entière, le nombre d’entrées en indemnisation au titre de l’AREF s’est établi à 251 820 personnes, soit une augmentation de 9 % par rapport à l’année 2014. Le montant des prestations versées s’élève à 1,01 milliard d’euros. Au 31 décembre 2015, le nombre de bénéficiaires de l’AREF était au nombre de 87 800 pour la France entière.
+- La rémunération des demandeurs d’emploi indemnisés L'aide au retour à l'emploi-formation (AREF) Depuis la convention d’assurance chômage de 2001, les demandeurs d’emploi indemnisés qui entreprennent une action de formation validée par l’ANPE, aujourd’hui par Pôle emploi, bénéficient du maintien de leur allocation durant cette formation. Ce principe a été reconduit dans les conventions d’assurance chômage successives. Ainsi, en application de l’article 4 du règlement général annexé à la convention d’assurance chômage du 14 mai 2014, les demandeurs d’emploi qui accomplissent une action de formation dans le cadre de leur projet personnalisé d’accès à l’emploi (PPAE) continuent à percevoir leur allocation d’assurance chômage. Cette allocation est alors dénommée « aide au retour à l’emploi-formation » (AREF). L’AREF est versée dans la limite de la durée des droits ouverts au titre de l’ARE. Au cours de l’année 2015 et pour la France entière, le nombre d’entrées en indemnisation au titre de l’AREF s’est établi à 251 820 personnes, soit une augmentation de 9 % par rapport à l’année 2014. Le montant des prestations versées s’élève à 1,01 milliard d’euros. Au 31 décembre 2015, le nombre de bénéficiaires de l’AREF était au nombre de 87 800 pour la France entière.
 
 ###### L'allocation de solidarité spécifique -formation (ASS-F) et la rémunération de fin de formation (R2F)
 
@@ -4280,7 +4283,7 @@ Plusieurs dispositifs permettent d’indemniser un demandeur d’emploi en forma
 <!-- p. 134 -->
 <!-- entete-page: 134 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2017 -->
 
-• La rémunération des demandeurs d’emploi non indemnisés Le cadre législatif de la rémunération des stagiaires de la formation professionnelle a fortement évolué, notamment du fait de la promulgation de la loi du 5 mars 2014 relative à la formation professionnelle, l’emploi et la démocratie sociale qui achève la décentralisation vers les Régions des compétences de l’État en matière de formation professionnelle. Les Régions deviennent compétentes pour tous les publics de la formation professionnelle : travailleurs handicapés, personnes placées sous-main de justice et les français établis hors de France. A noter que seuls les demandeurs d’emploi résidant outre-mer ne sont pas visés par cette décentralisation. Pour bénéficier de la rémunération du RPS, la formation doit être agréée par les Conseils régionaux (président du Conseil Régional). L'agrément constitue la procédure unique d'ouverture du droit à rémunération. Le RPS est exclusif du bénéfice de l'assurance chômage et concerne donc les demandeurs d'emploi non indemnisés et les bénéficiaires du régime de solidarité. La couverture sociale (maladie, maternité, invalidité, décès, vieillesse) est attachée à l'agrément. Les dispositions de l'article L.6342-3 du code du travail prévoient la prise en charge des cotisations de sécurité sociale pour les stagiaires non rémunérés. Par ailleurs, il est prévu la prise en charge des frais de transport et (ou) d'hébergement. Les montants des rémunérations sont fixés par décret, la dernière revalorisation a été effectuée au 1er janvier 2003. Le nombre de barèmes forfaitaires a été réduit et le barème qui concerne le plus grand nombre de stagiaires est passé de 637,74 euros à 652,02 euros. Dans ce cadre, en 2015, l’État a versé environ 13 M€ et les Conseil Régionaux 572 M€, ce qui a permis de financer plus de 720 000 mois de rémunération.
+- La rémunération des demandeurs d’emploi non indemnisés Le cadre législatif de la rémunération des stagiaires de la formation professionnelle a fortement évolué, notamment du fait de la promulgation de la loi du 5 mars 2014 relative à la formation professionnelle, l’emploi et la démocratie sociale qui achève la décentralisation vers les Régions des compétences de l’État en matière de formation professionnelle. Les Régions deviennent compétentes pour tous les publics de la formation professionnelle : travailleurs handicapés, personnes placées sous-main de justice et les français établis hors de France. A noter que seuls les demandeurs d’emploi résidant outre-mer ne sont pas visés par cette décentralisation. Pour bénéficier de la rémunération du RPS, la formation doit être agréée par les Conseils régionaux (président du Conseil Régional). L'agrément constitue la procédure unique d'ouverture du droit à rémunération. Le RPS est exclusif du bénéfice de l'assurance chômage et concerne donc les demandeurs d'emploi non indemnisés et les bénéficiaires du régime de solidarité. La couverture sociale (maladie, maternité, invalidité, décès, vieillesse) est attachée à l'agrément. Les dispositions de l'article L.6342-3 du code du travail prévoient la prise en charge des cotisations de sécurité sociale pour les stagiaires non rémunérés. Par ailleurs, il est prévu la prise en charge des frais de transport et (ou) d'hébergement. Les montants des rémunérations sont fixés par décret, la dernière revalorisation a été effectuée au 1er janvier 2003. Le nombre de barèmes forfaitaires a été réduit et le barème qui concerne le plus grand nombre de stagiaires est passé de 637,74 euros à 652,02 euros. Dans ce cadre, en 2015, l’État a versé environ 13 M€ et les Conseil Régionaux 572 M€, ce qui a permis de financer plus de 720 000 mois de rémunération.
 
 #### 1.6. Les publics spécifiques
 
@@ -4319,9 +4322,11 @@ Démarche d'émancipation et de construction d'un projet professionnel, l'orient
 
 ###### 2.1.1. Les évolutions législatives
 
-Suite à l’accord national interprofessionnel du 7 janvier 2009, la loi n° 2009-1437 du 24 novembre 2009 a institué un service public de l’orientation qui vise à garantir à tout individu l’accès à une information gratuite et objective sur les métiers et l’offre de formation, ainsi que l’accès à des services de conseil et d’accompagnement en orientation. Ce service public se décline selon deux modalités : ● la mise en place d’un service dématérialisé « Orientation Pour Tous » qui bénéficie du financement de Fonds paritaire de sécurisation des parcours professionnels (FPSPP) ;
+Suite à l’accord national interprofessionnel du 7 janvier 2009, la loi n° 2009-1437 du 24 novembre 2009 a institué un service public de l’orientation qui vise à garantir à tout individu l’accès à une information gratuite et objective sur les métiers et l’offre de formation, ainsi que l’accès à des services de conseil et d’accompagnement en orientation. Ce service public se décline selon deux modalités :
 
-● la structuration au plan régional de services d’information, de conseil et d’accompagnement en orientation. Dans une perspective visant à créer les conditions propices au développement d’un service de proximité, de l’autonomie des personnes dans la construction et l’orientation de leur projet de vie personnelle et professionnelle et d’une croissance riche en emplois, la loi n° 2014-288 du 5 mars 2014 précise les rôles respectifs de l'État et de la Région en matière d’orientation professionnelle ainsi que le nouveau cadre du service public régional de l’orientation.
+- la mise en place d’un service dématérialisé « Orientation Pour Tous » qui bénéficie du financement de Fonds paritaire de sécurisation des parcours professionnels (FPSPP) ;
+
+- la structuration au plan régional de services d’information, de conseil et d’accompagnement en orientation. Dans une perspective visant à créer les conditions propices au développement d’un service de proximité, de l’autonomie des personnes dans la construction et l’orientation de leur projet de vie personnelle et professionnelle et d’une croissance riche en emplois, la loi n° 2014-288 du 5 mars 2014 précise les rôles respectifs de l'État et de la Région en matière d’orientation professionnelle ainsi que le nouveau cadre du service public régional de l’orientation.
 
 Ainsi, l'État définit au niveau national la politique d'orientation des élèves et des étudiants dans les établissements scolaires et les établissements d'enseignement supérieur.
 
@@ -4333,11 +4338,11 @@ Le service public régional de l’orientation a pour objectif d’organiser une
 
 Il garantit à toute personne :
 
-● un accueil en proximité et de qualité ;
+- un accueil en proximité et de qualité ;
 
-● une information gratuite, complète et objective sur les métiers, les formations, les certifications, les débouchés et les niveaux de rémunération ;
+- une information gratuite, complète et objective sur les métiers, les formations, les certifications, les débouchés et les niveaux de rémunération ;
 
-● et l’accès à des services de conseil et d’accompagnement en orientation de qualité et organisés en réseaux.
+- et l’accès à des services de conseil et d’accompagnement en orientation de qualité et organisés en réseaux.
 
 Il facilite l'accès à la formation et le recours, le cas échéant, au compte personnel de formation. En outre, il fa vorise l’égal accès des femmes et des hommes aux filières de formation et contribue à développer la mixité des métiers.
 
@@ -4408,12 +4413,12 @@ En outre, ces structures sont sollicitées pour participer à la mise en œuvre 
 
 Conformément aux articles L335-5 et L335-6 du code de l’éducation, les certifications enregistrées au répertoire national des certifications professionnelles (RNCP) peuvent l’être de droit ou sur demande. Quel que soit la démarche, le processus d’enregistrement nécessite des moyens humains.
 
-➢ Certifications de droit : des titres ou diplômes à finalité professionnelle peuvent être crées par les ministères, ainsi que par les établissements d’enseignement supérieur. 7 ministères élaborent leur certification compte tenu des travaux menés par les commissions professionnelles consultatives où siègent les partenaires sociaux (ministères chargés de l’éducation nationale, de la santé, des affaires sociales, de l’emploi, de l’agriculture, de la jeunesse et des sports, de la culture). Ceci se traduit par des travaux lourds de conception, d’animation et de coordination de ces structures qui regroupent en moyenne entre 30 et 40 personnes et se réunissent de manière régulière, et mobilisent des moyens d’encadrement de la part des ministères certificateurs ainsi que des frais de réunion. La certification professionnelle peut aussi être le fait d’organismes de formation privés recevant une habilitation de la part du ministère de l’enseignement supérieur qui réunit des commissions pour statuer sur ces demandes.
+- Certifications de droit : des titres ou diplômes à finalité professionnelle peuvent être crées par les ministères, ainsi que par les établissements d’enseignement supérieur. 7 ministères élaborent leur certification compte tenu des travaux menés par les commissions professionnelles consultatives où siègent les partenaires sociaux (ministères chargés de l’éducation nationale, de la santé, des affaires sociales, de l’emploi, de l’agriculture, de la jeunesse et des sports, de la culture). Ceci se traduit par des travaux lourds de conception, d’animation et de coordination de ces structures qui regroupent en moyenne entre 30 et 40 personnes et se réunissent de manière régulière, et mobilisent des moyens d’encadrement de la part des ministères certificateurs ainsi que des frais de réunion. La certification professionnelle peut aussi être le fait d’organismes de formation privés recevant une habilitation de la part du ministère de l’enseignement supérieur qui réunit des commissions pour statuer sur ces demandes.
 
 <!-- p. 140 -->
 <!-- entete-page: 140 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2017 -->
 
-➢ Certifications sur demande : le système est ouvert à des organismes de toute nature, dès lors qu’ils satisfont aux critères de la commission nationale de la certification professionnelle (CNCP). Pour instruire les dossiers, la CNCP s’appuie sur un secrétariat national, au sein duquel la plupart des chargés de mission ont notamment des tâches d’instruction des dossiers et d’accompagnement des organismes de certification. Le secrétariat national s’appuie également pour cette procédure d’enregistrement sur 28 correspondants régionaux placés auprès des DIRECCTE ou des recteurs. Les correspondants régionaux ont essentiellement pour mission d’instruire les dossiers pour l’inscription sur demande, qui sont ensuite soumis à la CNCP pour avis.
+- Certifications sur demande : le système est ouvert à des organismes de toute nature, dès lors qu’ils satisfont aux critères de la commission nationale de la certification professionnelle (CNCP). Pour instruire les dossiers, la CNCP s’appuie sur un secrétariat national, au sein duquel la plupart des chargés de mission ont notamment des tâches d’instruction des dossiers et d’accompagnement des organismes de certification. Le secrétariat national s’appuie également pour cette procédure d’enregistrement sur 28 correspondants régionaux placés auprès des DIRECCTE ou des recteurs. Les correspondants régionaux ont essentiellement pour mission d’instruire les dossiers pour l’inscription sur demande, qui sont ensuite soumis à la CNCP pour avis.
 
 #### 2.3.1 Le Répertoire national des certifications professionnelles (RNCP)
 
@@ -4465,7 +4470,7 @@ En 2015, le taux d’accès à l’emploi après l’obtention du titre professi
 
 En 2015, environ 42 000 candidats se sont présentés devant un jury en vue d’obtenir une certification publique par la validation des acquis de l’expérience (VAE), soit une baisse de 1 % par rapport à l’année 2014. Cette quasi-stagnation tranche avec le repli enregistré au cours des deux années précédentes (-8 % entre 2013 et 2014, -5 % entre 2012 et 2013). Environ 24 600 candidats ont obtenu une certification (validation complète) par VAE en 2015. En baisse  de 4 % par rapport à 2014, ce chiffre prolonge la tendance observée depuis 2011 (-15 % entre 2011 et 2014).
 
-###### • Les données par ministère certificateur
+###### Les données par ministère certificateur
 
 En 2015, l’Education nationale reste le principal certificateur avec 53 % des diplômes obtenus, soit une légère hausse par rapport à 2014 (+1 point de pourcentage). Cette augmentation, qui s’ajoute à celle de plus grande ampleur déjà enregistrée entre 2013 et 2014 (+2 points de pourcentage), conforte la position dominante de l’Education nationale dans la VAE. Le ministère en charge de la santé et des affaires sociales se place en deuxième position avec 20 % des titres obtenus. Le ministère chargé de l’emploi est le troisième certificateur : il représente 12 % des certifications acquises par VAE, soit -2 points de pourcentage par rapport à 2014.
 
@@ -5040,8 +5045,6 @@ En 2015, l’AFPA a assuré, des actions d’anticipation et d’accompagnement 
 
 - 7 556 stagiaires qui ont bénéficié d’un suivi psychopédagogique en formation (-5,8 % par rapport à 2014).
 
-•
-
 <!-- p. 159 -->
 <!-- entete-page: PLF 2017 LES ORGANISMES DE FORMATION Formation professionnelle 159 -->
 
@@ -5076,7 +5079,11 @@ En 2015, l’AFPA a assuré, des actions d’anticipation et d’accompagnement 
 
 #### 2.2. Le Conservatoire national des arts et métiers (Cnam)
 
-Le Conservatoire national des arts et métiers (CNAM) est un établissement public à caractère scientifique, culturel et professionnel, régi par le décret n° 88-413 du 22 avril 1988 modifié. Doté du statut de grand établissement, le CNAM est placé sous la tutelle du ministre chargé de l'Enseignement supérieur. Il est membre fondateur du pôle de recherche et d’enseignement supérieur (Pres) Hautes Études- Sorbonne-Arts et Métiers (Hésam). Situé à Paris, l'établissement public anime un réseau de 28 centres régionaux associés et de 150 centres d’enseignement. Cette implantation territoriale lui assure une présence en France métropolitaine et ultramarine, ainsi qu'en Europe et à l'étranger. Les trois missions du CNAM sont : ● la formation professionnelle supérieure tout au long de la vie, ● la recherche technologique et l'innovation, ● et la diffusion de la culture scientifique et technique. Organisé en deux écoles, Sciences industrielles & technologies de l’information et Management & société, le CNAM dispense des formations ouvertes à tous ceux (salariés, demandeurs d'emploi, travailleurs indépendants, étudiants à la recherche d'une formation complémentaire…) qui souhaitent actualiser leurs connaissances, perfectionner leurs compétences, ou acquérir un diplôme. Il propose une offre de formation à finalité professionnelle marquée, correspondant au standard européen LMD (licence, master, doctorat). Ces formations débouchent sur des diplômes d'enseignement supérieur reconnus, du niveau bac+2 aux diplômes d'ingénieur et de 3e cycle, ou à des certificats ciblés sur des compétences bien identifiées.
+Le Conservatoire national des arts et métiers (CNAM) est un établissement public à caractère scientifique, culturel et professionnel, régi par le décret n° 88-413 du 22 avril 1988 modifié. Doté du statut de grand établissement, le CNAM est placé sous la tutelle du ministre chargé de l'Enseignement supérieur. Il est membre fondateur du pôle de recherche et d’enseignement supérieur (Pres) Hautes Études- Sorbonne-Arts et Métiers (Hésam). Situé à Paris, l'établissement public anime un réseau de 28 centres régionaux associés et de 150 centres d’enseignement. Cette implantation territoriale lui assure une présence en France métropolitaine et ultramarine, ainsi qu'en Europe et à l'étranger. Les trois missions du CNAM sont :
+
+- la formation professionnelle supérieure tout au long de la vie,
+- la recherche technologique et l'innovation,
+- et la diffusion de la culture scientifique et technique. Organisé en deux écoles, Sciences industrielles & technologies de l’information et Management & société, le CNAM dispense des formations ouvertes à tous ceux (salariés, demandeurs d'emploi, travailleurs indépendants, étudiants à la recherche d'une formation complémentaire…) qui souhaitent actualiser leurs connaissances, perfectionner leurs compétences, ou acquérir un diplôme. Il propose une offre de formation à finalité professionnelle marquée, correspondant au standard européen LMD (licence, master, doctorat). Ces formations débouchent sur des diplômes d'enseignement supérieur reconnus, du niveau bac+2 aux diplômes d'ingénieur et de 3e cycle, ou à des certificats ciblés sur des compétences bien identifiées.
 
 <!-- p. 160 -->
 <!-- entete-page: 160 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2017 -->
@@ -5174,7 +5181,10 @@ Source : Système d’information des services régionaux de contrôle.
 <!-- p. 165 -->
 <!-- entete-page: PLF 2017 LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 165 -->
 
-Ces compétences de contrôle induisent d’autres activités : • Pour réaliser leurs missions de contrôle, les SRC assurent le traitement et le suivi des déclarations des entreprises (plus de 70 000 déclarations) et des organismes de formation : 12 800 demandes de nouveaux organismes effectuées, 76 000 bilans pédagogiques et financiers transmis, 1 200 cessations d’activité enregistrées et plus de 10 000 caducités de déclarations prononcées en 2015. • Ils fournissent, dans le cadre de leur champ d’intervention, toutes informations nécessaires aux prestataires de formation lors des différentes phases déclaratives (enregistrement des organismes, modification des éléments de la déclaration, bilan pédagogique et financier (BPF), obligations juridiques et comptables, droits des stagiaires et documents à leur remettre) et assurent l’information du public sur les questions d’accès à la formation.
+Ces compétences de contrôle induisent d’autres activités :
+
+- Pour réaliser leurs missions de contrôle, les SRC assurent le traitement et le suivi des déclarations des entreprises (plus de 70 000 déclarations) et des organismes de formation : 12 800 demandes de nouveaux organismes effectuées, 76 000 bilans pédagogiques et financiers transmis, 1 200 cessations d’activité enregistrées et plus de 10 000 caducités de déclarations prononcées en 2015.
+- Ils fournissent, dans le cadre de leur champ d’intervention, toutes informations nécessaires aux prestataires de formation lors des différentes phases déclaratives (enregistrement des organismes, modification des éléments de la déclaration, bilan pédagogique et financier (BPF), obligations juridiques et comptables, droits des stagiaires et documents à leur remettre) et assurent l’information du public sur les questions d’accès à la formation.
 
 #### 1.2. Les services de l’État en charge du contrôle
 
@@ -5184,7 +5194,12 @@ Répartis sur l’ensemble du territoire au sein des Directions (régionales) de
 
 Les contrôles s’exercent dans le cadre d’une procédure contradictoire prévue par le code du travail selon différentes phases :
 
-• le contrôle peut se dérouler sur pièces ou sur place. Lors des vérifications sur place, le contrôle est en général précédé d’un avis de contrôle (facultatif). En cas de contrôle sur place, un avis de fin de période d’instruction est adressé à l’organisme ou à l’employeur ; • le rapport de contrôle identifie les écarts entre les situations examinées et les règles de droit, il peut formuler des recommandations et proposer aux autorités des sanctions administratives ou financières ; • l’intéressé dispose d’au moins 30 jours pour présenter ses observations écrites et demander, le cas échéant, à être entendu ; • sur la base du rapport de contrôle et des observations éventuellement formulées par l’intéressé, le préfet de région ou le ministre peut prononcer des sanctions administratives ou financières ; • en cas de désaccord avec la décision, une réclamation doit être formulée par l’intéressé auprès de son signataire. Une seconde décision sera prise suite à la réclamation ; • si le désaccord persiste, l’intéressé peut exercer un recours contentieux auprès du tribunal administratif. Le contrôle des opérations cofinancées par le Fonds social européen fait l’objet d’une procédure contradictoire spécifique (cf. point 2.3).
+- le contrôle peut se dérouler sur pièces ou sur place. Lors des vérifications sur place, le contrôle est en général précédé d’un avis de contrôle (facultatif). En cas de contrôle sur place, un avis de fin de période d’instruction est adressé à l’organisme ou à l’employeur ;
+- le rapport de contrôle identifie les écarts entre les situations examinées et les règles de droit, il peut formuler des recommandations et proposer aux autorités des sanctions administratives ou financières ;
+- l’intéressé dispose d’au moins 30 jours pour présenter ses observations écrites et demander, le cas échéant, à être entendu ;
+- sur la base du rapport de contrôle et des observations éventuellement formulées par l’intéressé, le préfet de région ou le ministre peut prononcer des sanctions administratives ou financières ;
+- en cas de désaccord avec la décision, une réclamation doit être formulée par l’intéressé auprès de son signataire. Une seconde décision sera prise suite à la réclamation ;
+- si le désaccord persiste, l’intéressé peut exercer un recours contentieux auprès du tribunal administratif. Le contrôle des opérations cofinancées par le Fonds social européen fait l’objet d’une procédure contradictoire spécifique (cf. point 2.3).
 
 <!-- p. 166 -->
 <!-- entete-page: 166 Formation professionnelle LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE PLF 2017 -->
@@ -5193,15 +5208,15 @@ Les contrôles s’exercent dans le cadre d’une procédure contradictoire pré
 
 Trois programmes de contrôles ont été menés en 2015 : 1) Le programme annuel sur l’ensemble des acteurs de la formation professionnelle (cf. point 2.1) qui comportait trois priorités nationales :
 
-###### • Le contrôle des actions financées par les OPCA, les OPACIF et les FAF de non-salariés
+- Le contrôle des actions financées par les OPCA, les OPACIF et les FAF de non-salariés
 
 Dans ce cadre, les services devaient vérifier tout d’abord la bonne exécution des formations conduites par les employeurs ou par les organismes de formation particulièrement celles financées par les fonds alloués au titre de la professionnalisation (contrats et périodes de professionnalisation, préparation opérationnelle à l’emploi, formations réalisées en externe ou en interne, formations peu ou pas qualifiantes), mais également la réalisation des actions de formations dispensées au titre du congé individuel de formation. Ensuite, il convenait de s’assurer que les actions prises en charge par les collecteurs entraient clairement dans le champ de la formation professionnelle continue, ainsi que de prévenir les dérives de type charlatanesque ou sectaire.
 
-###### • Le contrôle des employeurs au développement de la formation professionnelle
+- Le contrôle des employeurs au développement de la formation professionnelle
 
 Il s’agissait de s’assurer du respect par les employeurs des versements obligatoires au titre de la professionnalisation et du droit individuel à la formation (DIF), du fonds paritaire de sécurisation des parcours professionnels (FPSPP) et du congé individuel de formation (CIF).
 
-• Le contrôle des bénéficiaires des fonds de l’apprentissage notamment les organismes gestionnaires de CFA 2) Un programme spécifique de contrôle de la contribution supplémentaire à l’apprentissage (CSA) (cf. point 2.2) dont l’objectif est de vérifier le respect des obligations des entreprises mises à leur charge en matière de recrutement de jeunes par la voie de l’alternance (apprentissage, contrat de professionnalisation…). 3) Enfin, à ces deux programmes, s’ajoute le programme annuel de contrôle des opérations cofinancées par le FSE mené sous l’autorité fonctionnelle de la CICC (cf. point 2.3). Au total 1 854 contrôles ont été engagés au titre de ces trois programmes.
+- Le contrôle des bénéficiaires des fonds de l’apprentissage notamment les organismes gestionnaires de CFA 2) Un programme spécifique de contrôle de la contribution supplémentaire à l’apprentissage (CSA) (cf. point 2.2) dont l’objectif est de vérifier le respect des obligations des entreprises mises à leur charge en matière de recrutement de jeunes par la voie de l’alternance (apprentissage, contrat de professionnalisation…). 3) Enfin, à ces deux programmes, s’ajoute le programme annuel de contrôle des opérations cofinancées par le FSE mené sous l’autorité fonctionnelle de la CICC (cf. point 2.3). Au total 1 854 contrôles ont été engagés au titre de ces trois programmes.
 
 ## 1854 contrôles engagés en 2015
 
@@ -5439,7 +5454,11 @@ L’activité de contrôle génère une activité contentieuse à la fois dans l
 
 ## 3. Les évolutions récentes en matière de contrôle liées à la réforme de la formation professionnelle
 
-La réforme de la formation professionnelle instituée par la loi du 5 mars 2014 tend à responsabiliser les principaux acteurs de la formation. Elle modifie notamment les obligations des employeurs et elle crée de nouveaux droits individuels pour les actifs. Elle invite à davantage de qualité dans notre système de formation professionnelle. Dans ce cadre, le rôle de régulateur de l’État est confirmé et les agents des services régionaux de  contrôle (SRC) des Directions (régionales) des entreprises, de la concurrence de la consommation, du travail et de l’emploi (DI(R)ECCTE) assurent cette fonction régalienne sur l’ensemble du territoire afin que les fonds de la formation soient pleinement et régulièrement utilisés et permettent le développement de formations de qualité pour les actifs. Les principales modifications générées par la loi du 5 mars 2014 sont : • La fin du contrôle des dépenses directes de l’entreprise consenties en matière de formation : cette responsabilité incombe au contrôle social des institutions représentatives du personnel (IRP) en matière de droits collectifs des salariés. Toutefois, les agents de contrôle poursuivront les missions de vérification des versements obligatoires aux OPCA prévus par la loi y compris en cas de défaillance sur l’utilisation du CPF (gestion interne par l’entreprise du CPF). • Le renforcement du contrôle des actions conduites par les employeurs et les prestataires de formation lorsque ces actions sont financées par des fonds publics ou des fonds paritaires. • Le renforcement de la lutte contre les organismes qui poursuivent d’autres buts que la mise en œuvre d’actions de formation professionnelle continue. Ainsi, la loi a modifié les articles L.6361-5 et L.6362-3 du Code du travail créant un nouveau pouvoir de sanction conçu pour lutter contre ces organismes et permettant aux agents de solliciter des avis ou expertises pour faciliter l’analyse de certaines actions de formation. Ces avis ou expertises pourront être fournis par les Agences régionales de santé, des autorités professionnelles comme les Ordres professionnels nationaux ou régionaux ou encore de la Mission interministérielle de vigilance et de lutte contre les dérives sectaires (Miviludes). Il appartiendra ainsi aux SRC de vérifier que les actions financées par les pouvoirs publics, les OPCA et Pôle emploi, dans le cadre des dispositifs existants (plan de formation, congé individuel de formation, professionnalisation, compte personnel de formation, formation des demandeurs d’emploi) entrent bien dans le champ de la formation, qu’elles ont été réalisées et que les fonds versés ont été utilement employés. De plus, l’article 8 de la loi n°2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale a codifié à l’article L. 6316-1 du code du travail l’obligation pour l’État, les régions, Pôle emploi, l’AGEFIPH ainsi que pour les OPCA et les OPACIF à s’assurer lorsqu'ils financent une action de formation professionnelle continue de la capacité des organismes de formation à dispenser des formations de qualité sur la base de critères définis par décret en Conseil d'État (cf. encadré relatif à la mise en œuvre du décret qualité). Dans ce contexte, les services de l’État examineront les procédures et les règles d’intervention des OPCA et des OPACIF qui permettront à ces derniers de s’assurer de la capacité des prestataires à dispenser des actions de formation de qualité. Les services contrôleront par ailleurs directement auprès des organismes de formation le respect des exigences de qualité des formations qui auront été contractualisées et financées par les organismes paritaires agréés (OPCA et OPACIF), les Régions, Pôle-emploi, l’Agefiph et l’État.
+La réforme de la formation professionnelle instituée par la loi du 5 mars 2014 tend à responsabiliser les principaux acteurs de la formation. Elle modifie notamment les obligations des employeurs et elle crée de nouveaux droits individuels pour les actifs. Elle invite à davantage de qualité dans notre système de formation professionnelle. Dans ce cadre, le rôle de régulateur de l’État est confirmé et les agents des services régionaux de  contrôle (SRC) des Directions (régionales) des entreprises, de la concurrence de la consommation, du travail et de l’emploi (DI(R)ECCTE) assurent cette fonction régalienne sur l’ensemble du territoire afin que les fonds de la formation soient pleinement et régulièrement utilisés et permettent le développement de formations de qualité pour les actifs. Les principales modifications générées par la loi du 5 mars 2014 sont :
+
+- La fin du contrôle des dépenses directes de l’entreprise consenties en matière de formation : cette responsabilité incombe au contrôle social des institutions représentatives du personnel (IRP) en matière de droits collectifs des salariés. Toutefois, les agents de contrôle poursuivront les missions de vérification des versements obligatoires aux OPCA prévus par la loi y compris en cas de défaillance sur l’utilisation du CPF (gestion interne par l’entreprise du CPF).
+- Le renforcement du contrôle des actions conduites par les employeurs et les prestataires de formation lorsque ces actions sont financées par des fonds publics ou des fonds paritaires.
+- Le renforcement de la lutte contre les organismes qui poursuivent d’autres buts que la mise en œuvre d’actions de formation professionnelle continue. Ainsi, la loi a modifié les articles L.6361-5 et L.6362-3 du Code du travail créant un nouveau pouvoir de sanction conçu pour lutter contre ces organismes et permettant aux agents de solliciter des avis ou expertises pour faciliter l’analyse de certaines actions de formation. Ces avis ou expertises pourront être fournis par les Agences régionales de santé, des autorités professionnelles comme les Ordres professionnels nationaux ou régionaux ou encore de la Mission interministérielle de vigilance et de lutte contre les dérives sectaires (Miviludes). Il appartiendra ainsi aux SRC de vérifier que les actions financées par les pouvoirs publics, les OPCA et Pôle emploi, dans le cadre des dispositifs existants (plan de formation, congé individuel de formation, professionnalisation, compte personnel de formation, formation des demandeurs d’emploi) entrent bien dans le champ de la formation, qu’elles ont été réalisées et que les fonds versés ont été utilement employés. De plus, l’article 8 de la loi n°2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale a codifié à l’article L. 6316-1 du code du travail l’obligation pour l’État, les régions, Pôle emploi, l’AGEFIPH ainsi que pour les OPCA et les OPACIF à s’assurer lorsqu'ils financent une action de formation professionnelle continue de la capacité des organismes de formation à dispenser des formations de qualité sur la base de critères définis par décret en Conseil d'État (cf. encadré relatif à la mise en œuvre du décret qualité). Dans ce contexte, les services de l’État examineront les procédures et les règles d’intervention des OPCA et des OPACIF qui permettront à ces derniers de s’assurer de la capacité des prestataires à dispenser des actions de formation de qualité. Les services contrôleront par ailleurs directement auprès des organismes de formation le respect des exigences de qualité des formations qui auront été contractualisées et financées par les organismes paritaires agréés (OPCA et OPACIF), les Régions, Pôle-emploi, l’Agefiph et l’État.
 
 <!-- p. 173 -->
 <!-- entete-page: PLF 2017 LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 173 -->
@@ -5566,7 +5585,7 @@ De même, la loi n° 2014-288 du 5 mars 2014 relative à la formation profession
 
 Cette annexe présente successivement les sources statistiques concernant les principaux programmes publics de formation professionnelle, la méthodologie de l’estimation de la dépense globale de la formation professionnelle, les fiches de synthèse d'exploitation des principales sources d'information traitées et la définition des indicateurs utilisés.
 
-• Principales sources Actions relevant des Régions L’enquête Dares auprès des Conseils régionaux sur la formation professionnelle et l’apprentissage a été mise en place en 1994 (arrêté du 27 décembre 1994 en application du décret du 11 juillet 1994 relatif aux remontées de statistiques en matière de formation professionnelle par les régions). La Dares collecte annuellement, auprès des Conseils régionaux, des données financières (recettes et dépenses) et physiques (actions et bénéficiaires) sur la formation professionnelle. Les dépenses couvrent les domaines de la formation professionnelle, des formations sanitaires, sociales et artistiques, de l’apprentissage, de l’accueil, l’information et l’orientation ainsi que des études et de l’évaluation. Les résultats de cette enquête ont en particulier vocation à alimenter chaque année l’annexe budgétaire au projet de loi de finances et la publication de la Dares sur la dépense pour la formation professionnelle continue et l’apprentissage.
+- Principales sources Actions relevant des Régions L’enquête Dares auprès des Conseils régionaux sur la formation professionnelle et l’apprentissage a été mise en place en 1994 (arrêté du 27 décembre 1994 en application du décret du 11 juillet 1994 relatif aux remontées de statistiques en matière de formation professionnelle par les régions). La Dares collecte annuellement, auprès des Conseils régionaux, des données financières (recettes et dépenses) et physiques (actions et bénéficiaires) sur la formation professionnelle. Les dépenses couvrent les domaines de la formation professionnelle, des formations sanitaires, sociales et artistiques, de l’apprentissage, de l’accueil, l’information et l’orientation ainsi que des études et de l’évaluation. Les résultats de cette enquête ont en particulier vocation à alimenter chaque année l’annexe budgétaire au projet de loi de finances et la publication de la Dares sur la dépense pour la formation professionnelle continue et l’apprentissage.
 
 ###### Le dispositif général d'accompagnement en faveur des jeunes
 
@@ -5597,7 +5616,7 @@ Les informations provenaient des déclarations fiscales n°2483 pour les dépens
 
 La rémunération Les informations sont établies par la Mission du financement, du budget et du dialogue de gestion (DGEFP) à partir de l'exploitation conjointe des données de l’ASP et de l'Unédic. Les exonérations de cotisations sociales La principale source est constituée du rapport annuel de l'Agence centrale des organismes de sécurité sociale (ACOSS).
 
-• Le bilan économique de la formation professionnelle
+- Le bilan économique de la formation professionnelle
 
 Les sources du bilan économique : −La comptabilité publique de la mission « travail et emploi » et les rapports annuels de performance (Rap) des missions
 
@@ -5614,7 +5633,7 @@ Direction de l’évaluation, de la prospective et de la performance (DEPP) pour
 
 Les dépenses pour les politiques du marché du travail Élaborées annuellement par la Dares, elles recensent les dépenses ciblées en faveur du marché du travail ; son champ, défini par Eurostat, couvre « les interventions publiques sur le marché du travail visant à permettre un fonctionnement efficace de celui-ci et à corriger des déséquilibres, et qui peuvent être distinguées d’autres interventions plus générales de la politique de l’emploi dans la mesure où elles agissent de façon sélective en favorisant des groupes particuliers sur le marché du travail ». Une partie des dépenses de formation professionnelle constitue une composante de la politique active de l'emploi, principalement les actions en faveur des demandeurs d'emploi et des jeunes en première insertion. Les exonérations de cotisations sociales associées aux contrats de travail en alternance ne sont incluses qu’à hauteur des trois quarts environ (les aides à l’embauche d’apprentis ne sont prises en compte que pour les jeunes des plus bas niveaux de qualification). Le Compte de l'éducation Élaboré par la Direction des Études, de la Prospective et de la Performance (DEPP) du ministère de l'Éducation nationale, ce compte mesure l'effort consenti par la collectivité nationale pour le fonctionnement et le développement du système éducatif en France métropolitaine (y compris l'apprentissage). Il ne retient pas les exonérations de charges sociales ni la rémunération perçue par les stagiaires durant leur formation.
 
-• Principaux traitements ou fichiers concernant la formation professionnelle L'observation des organismes de formation : la déclaration d’activité et le bilan pédagogique et financier
+- Principaux traitements ou fichiers concernant la formation professionnelle L'observation des organismes de formation : la déclaration d’activité et le bilan pédagogique et financier
 
 Aucune condition juridique particulière n’est imposée pour exercer une activité de formation professionnelle continue. Néanmoins, outre le respect d’une comptabilité et d’une réglementation spécifiques, les organismes de formation sont soumis à certaines obligations administratives dont la déclaration d’activité et le bilan pédagogique et financier (articles L.6351-1 et L.6352-11 du nouveau code du travail). Depuis 2003, chaque organisme réalisant effectivement des actions de formation professionnelle, de bilan de compétences, de validation des acquis de l’expérience visées à l’article L.6313-1 du code du travail doit souscrire une déclaration d’activité. Il effectue cette déclaration dès la conclusion de la première convention ou du premier contrat de formation professionnelle avec des tiers. La déclaration devient caduque si aucune activité de formation n’a été déclarée. S’il souhaite de nouveau réaliser des actions de formation, il doit procéder à une nouvelle déclaration d’activité et apparaître en tant que nouvel organisme de formation. La déclaration d’activité remplace la déclaration d’existence. Qu’il exerce son activité de formation continue à titre principal, à titre accessoire ou en situation de sous-traitance, tout prestataire doit établir chaque année un bilan pédagogique et financier. Les bilans pédagogiques et financiers comportent trois parties. La première sert à identifier l’organisme. La deuxième aborde son activité annuelle sous l’aspect financier. Elle renseigne d’une part sur les ressources qui résultent de conventions de formation avec des commanditaires privés ou publics ou de contrats avec des particuliers ; elle renseigne d’autre part sur les charges de l’organisme. La troisième partie concerne les stagiaires accueillis et les heures de formation.
 
@@ -5650,7 +5669,7 @@ Le Portail des Applications du Contrôle et de Télédéclaration des Organismes
 
 Chaque organisme télécharge via le portail PACTOLE les formulaires à renseigner concernant son activité, et retourne ensuite ces formulaires complétés grâce à cette application à fins de contrôle et d’exploitation par les services de l’État.
 
-• Définition des indicateurs utilisés Rappel des définitions
+- Définition des indicateurs utilisés Rappel des définitions
 
 Une action de formation (en centre de formation ou en entreprise) se définit comme étant une action satisfaisant simultanément aux deux critères suivants :
 

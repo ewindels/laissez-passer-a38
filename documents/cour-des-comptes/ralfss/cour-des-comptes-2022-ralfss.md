@@ -31,8 +31,6 @@ FINANCES ET COMPTES PUBLICS LA SÉCURITÉ
 
 ##### Octobre 2022
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
@@ -184,8 +182,6 @@ FINANCES ET COMPTES PUBLICS LA SÉCURITÉ
 - Réponses des administrations et organismes concernés — p. 363
 <!-- /sommaire -->
 
-•
-
 <!-- p. 9 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
@@ -216,8 +212,6 @@ La contradiction implique que toutes les constatations et appréciations faites 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
 Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement, la publication d’un rapport est nécessairement précédée par la communication du projet de texte que la Cour se propose de publier aux ministres et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Dans le rapport publié, leurs réponses sont présentées en annexe du texte de la Cour.
-
-⁂
 
 Le projet de rapport soumis à la chambre du conseil a été préparé par la sixième chambre de la Cour des comptes, présidée par M. Morin, président de chambre, et composée de MM. Diricq, Viola, Machard, Rabaté, de la Guéronnière, Colcombet, Fulachier, Appia, Mmes Hamayon, Mondoloni, MM. Feltesse, Chastenet de Géry, Seiller, Burckel, Fourrier, conseillers maîtres et M. Guégano, conseiller maître en service extraordinaire.
 
@@ -545,8 +539,6 @@ des travailleurs indépendants
 La loi de financement pour la sécurité sociale pour 2018 a supprimé le régime social des indépendants (RSI) et transféré au régime général la gestion de la sécurité sociale des travailleurs indépendants, qui concernait en 2020 près de quatre millions de cotisants actifs, plus de deux millions de retraités de l’artisanat et du commerce et près de quatre millions et demi de bénéficiaires de l’assurance maladie.
 
 Cette opération, préparée et mise en œuvre avec méthode, a été menée à bien dans de bonnes conditions. Des gains d’efficience restent cependant à réaliser et certains besoins spécifiques des travailleurs indépendants devront être mieux pris en compte. Par ailleurs, la gestion du recouvrement des prélèvements sociaux des travailleurs indépendants doit rester un point central d’attention, comme l’est aussi, pour ces catégories professionnelles, la détermination du juste point d’équilibre entre le niveau des prélèvements sociaux et celui de la couverture sociale. Enfin, cette réforme réussie devrait conduire à envisager l’extension aux professions libérales du recouvrement des cotisations de retraite par le régime général. Elle peut aussi inspirer une évolution des régimes agricoles de sécurité sociale, pour laquelle la Cour a récemment formulé des recommandations6.
-
-•
 
 [^6]: 6 Cour des comptes, La Mutualité sociale agricole, rapport public thématique, mai 2020.
 
@@ -1720,8 +1712,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du FSV par leurs auditeurs externes (Cour des comptes pour les branches et l’activité de recouvrement du régime général, commissaires aux comptes dans le cadre d’une mission d’audit légal pour la plupart des autres régimes et pour le FSV, et commissaires aux comptes agissant en tant qu’auditeurs contractuels pour certains régimes78).
 
-⁂
-
 En application des dispositions de l’article LO. 111-3 du code de la sécurité sociale (2° du VIII), en leur rédaction antérieure à la loi organique n° 2022-354 du 14 mars 2022 relative aux lois de financement de la sécurité sociale, auxquelles renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur les tableaux d’équilibre de l’exercice 2021 établis par la direction de la sécurité sociale, qui seront soumis à l’approbation du Parlement à l’article premier du projet de loi de financement de la sécurité sociale pour 2023.
 
 À l’issue de ces vérifications et sur le fondement des éléments d’information qui lui ont été communiqués par la direction de la sécurité sociale, la Cour estime que les tableaux d’équilibre précités fournissent une représentation cohérente des recettes, des dépenses et du solde qui en découle au regard des comptes arrêtés par les entités relevant de leurs périmètres respectifs. Elle formule néanmoins les trois observations suivantes :
@@ -1765,9 +1755,7 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 
 - d’une certification par la Cour (régime général de sécurité sociale, régime des pensions civiles et militaires de l’État, régimes de retraite de l’Assemblée nationale et du Sénat) ;
 
-- d’une certification par un ou plusieurs commissaires aux comptes
-
-(15 régimes et le FSV) ;
+- d’une certification par un ou plusieurs commissaires aux comptes (15 régimes et le FSV) ;
 
 - d’un audit contractuel effectué par les commissaires aux comptes de l’organisme auquel la gestion de ces régimes a été déléguée80, contrairement aux dispositions législatives qui prévoient une certification et, donc, un audit légal.
 
@@ -2002,13 +1990,9 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 
 D’autre part, le report à nouveau s’est dégradé de 28,2 Md€ (- 136,3 Md€ au 31 décembre 2021 contre - 108,1 Md€ fin 2020), compte tenu de :
 
-- l’affectation en report à nouveau des soldes négatifs du régime général
+- l’affectation en report à nouveau des soldes négatifs du régime général (- 36,2 Md€) et des autres régimes (- 1,0 Md€) au titre de l’exercice 2020 ;
 
-(- 36,2 Md€) et des autres régimes (- 1,0 Md€) au titre de l’exercice 2020 ;
-
-- l’affectation en report à nouveau des soldes positifs de la Cades
-
-(16,1 Md€) et du FRR (0,7 Md€) au titre de l’exercice 2020, qui apporte une contribution positive à la variation des fonds propres, à hauteur de 14,7 Md€ ;
+- l’affectation en report à nouveau des soldes positifs de la Cades (16,1 Md€) et du FRR (0,7 Md€) au titre de l’exercice 2020, qui apporte une contribution positive à la variation des fonds propres, à hauteur de 14,7 Md€ ;
 
 - l’effet de la couverture par la Cades de 11,2 Md€ de déficits de la branche maladie, du FSV, et de la CNRACL au titre des exercices antérieurs91, qui améliore les reports à nouveau du régime général (9,2 Md€), du FSV (4,7 Md€) et des autres régimes (0,2 Md€).
 
@@ -2054,8 +2038,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 À cette fin, la Cour s’assure du correct établissement du tableau patrimonial à partir des données comptables des entités entrant dans son champ, de l’élimination de l’ensemble des actifs et des passifs réciproques de ces entités, de la pertinence des autres retraitements des données comptables effectués au regard des principes comptables et de la permanence des méthodes mises en œuvre. De manière générale, elle apprécie la qualité de l’information procurée au Parlement dans le cadre et à l’appui du tableau patrimonial.
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale, du FSV, de la Cades et du FRR par leurs auditeurs externes (la Cour, s’agissant des branches et de l’activité de recouvrement du régime général, et les commissaires aux comptes respectifs des autres régimes, du FSV, de la Cades et du FRR).
-
-⁂ 
 
 En application des dispositions de l’article LO. 111-3 du code de la sécurité sociale (2° du VIII), en leur rédaction antérieure à la loi organique n° 2022-354 du 14 mars 2022 relative aux lois de financement de la sécurité sociale, auxquelles renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur le projet de tableau patrimonial au 31 décembre 2021 établi par la direction de la sécurité sociale, qui figurera à l’annexe A soumise à l’approbation du Parlement à l’article 2 du projet de loi de financement de la sécurité sociale pour 2022, ainsi que sur les éléments d’information qui seront intégrés aux annexes A et 4 du projet de loi de financement de la sécurité sociale pour cette même année.
 
@@ -2137,9 +2119,7 @@ Ce nouveau calendrier suppose que les éléments nécessaires à ces travaux soi
 
 - le projet de tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale sur un périmètre non exhaustif109 et le détail des correctifs apportés aux comptes de ces régimes afin de l’établir ;
 
-- une part limitée des rapports des commissaires aux comptes
-
-(15 rapports manquants) ;
+- une part limitée des rapports des commissaires aux comptes (15 rapports manquants) ;
 
 - des extraits du projet d’annexe 4 au PLFSS pour 2023 contenant des informations portant uniquement sur le tableau patrimonial.
 
@@ -2489,8 +2469,6 @@ Un montant de 875 M€ de réserves accumulées au sein de l’ancienne section 
 Depuis le PLFSS pour 2019, l’annexe 4 communiquée au Parlement indique de manière transparente les conséquences de ces changements sur le niveau et sur l’évolution des soldes des branches et du FSV pour l’année à venir. En revanche, elle n’en présente pas l’impact constaté sur le dernier exercice clos (N-1), ni le suivi rétrospectif sur plusieurs années, depuis le début d’une législature, par exemple.
 
 Pour autant, les redéploiements de recettes et affectations de dépenses nouvelles n’ont pas empêché la permanence d’excédents au sein des branches famille et AT-MP. Malgré les effets de la crise sanitaire sur les recettes de la sécurité sociale, ces deux branches sont à nouveau excédentaires en 2021 (2,9 Md€ et 1,3 Md€ respectivement). Compte tenu de l’accumulation d’excédents depuis 2013, les fonds propres de la branche AT-MP à fin 2022 couvriraient sept mois de dépenses. Or, malgré une situation de déficit global de la sécurité sociale, la permanence d’excédents de ces deux branches peut favoriser l’engagement de dépenses nouvelles, considérées comme financées, comme l’allongement en 2021 du congé paternité (0,6 Md€ de coût prévisionnel en année pleine 2022).
-
-⁂
 
 [^134]: 134 Cour des comptes, « Le pilotage de la trajectoire financière de la sécurité sociale : créer les conditions d’un équilibre durable », Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, op.cit.
 
@@ -4978,8 +4956,6 @@ Des droits spécifiques pour les parents de famille nombreuse et une redistribut
 
 La majoration de pension servie à partir du troisième enfant pourrait être augmentée et, dans un double objectif de redistribution vers les plus faibles pensions et d’économies, le montant total de la majoration de pension, y compris le surcroît de majoration à partir du troisième enfant, versé par tous les régimes d’affiliation de l’assuré, pourrait être plafonné ou calculé en fonction d’un taux décroissant avec le montant total de la pension.
 
-⁂
-
 [^375]: 375 En référence au dernier salaire, à l’indemnité éventuellement perçue ou, à défaut, au Smic, selon le degré souhaité de compensation et les dépenses affectées au dispositif. 376 Les salaires portés au compte permettraient de valider des trimestres selon les règles de droit commun. Le cas échéant, des cotisations pourraient être apportées par un tiers (FSV ou Cnaf), calculées en fonction de ces salaires et des taux de cotisation en vigueur.
 
 <!-- p. 262 -->
@@ -5898,8 +5874,6 @@ Selon les cas, les anomalies sont détectées ou non par les bénéficiaires de 
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 En 2019, la Cnaf évaluait le coût ponctuel en personnel de la mise en œuvre de la réforme à venir des aides au logement à 1 723 ETP pour la première année473. En 2022, elle estime que plus de 2 000 ETP ont été mobilisés en 2021 (dont 318 pour rectifier des anomalies).
-
-⁂
 
 L’insuffisante fiabilité de l’utilisation d’une partie des données du DRM, l’adaptation trimestrielle du montant des prestations sur la base de données en partie instables et la mauvaise compréhension de leur situation par les bénéficiaires ont donc engendré des difficultés dans la mise en œuvre de la réforme des aides au logement. Celle-ci pourrait d’ailleurs déboucher sur une dégradation du paiement à bon droit des aides au logement par rapport à l’avant-réforme.
 
@@ -7594,9 +7568,7 @@ La CNSA accueille à ce titre positivement la proposition n°23 consistant à «
 
 Dans le cadre de votre rapport intitulé La sécurité sociale – Rapport sur l’application des lois de financement de la sécurité sociale (2022), la HAS souhaite porter à votre connaissance les commentaires suivants :
 
-❖ « Enfin, le délai entre l’apparition d’une nouvelle pratique et
-
-l’évaluation par la HAS du service médical rendu, en vue d’une tarification, est trop long et non adapté à la spécialité. Les professionnels effectuent donc un certain nombre d’actes dans des indications non validées par la HAS ».
+- « Enfin, le délai entre l’apparition d’une nouvelle pratique et l’évaluation par la HAS du service médical rendu, en vue d’une tarification, est trop long et non adapté à la spécialité. Les professionnels effectuent donc un certain nombre d’actes dans des indications non validées par la HAS ».
 
 La HAS rappelle qu’elle évalue les actes professionnels (notamment de radiothérapie) uniquement en vue du remboursement par l’Assurance maladie, conformément aux articles L162-1-7 et L.161-37 du Code de la sécurité sociale. Elle ne réalise pas d’évaluation en vue d’une autorisation de pratique. Si la HAS ne reçoit pas de saisine en vue du remboursement d’un acte, rien n’empêche le professionnel de réaliser cet acte (sauf si autorisation de pratique spécifique requise). Le fait d’avoir des actes non évalués par la HAS n'est donc pas anormal.
 
@@ -7609,9 +7581,7 @@ RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
 Par ailleurs, d’après l’article L.162-17 du CSS, le délai d’évaluation par la HAS est fixé légalement à 180 jours renouvelable une fois (si évaluation complexe). En 2021, les délais moyens d’évaluation étaient de 157 jours pour les évaluations rapides et de 291 jours pour les évaluations complexes. Enfin, le délai compris entre l’apparition de la pratique et la publication de l’avis HAS ne dépend que très partiellement de la HAS puisque le délai entre l’apparition de la pratique et le démarrage de l’évaluation HAS dépend des actions de recherche entreprises par les professionnels de santé.
 
-❖  « Or, en radiothérapie, il n’existe pas toujours de technique
-
-alternative et, quand elle existe, l’analyse comparative n’est pas toujours possible : les sauts technologiques sont tels que les professionnels tendent à en faire bénéficier tous les patients concernés, plutôt que de continuer à utiliser des techniques potentiellement plus toxiques pour les patients composant un groupe témoin50 dans le cadre d’essais cliniques. »
+- « Or, en radiothérapie, il n’existe pas toujours de technique alternative et, quand elle existe, l’analyse comparative n’est pas toujours possible : les sauts technologiques sont tels que les professionnels tendent à en faire bénéficier tous les patients concernés, plutôt que de continuer à utiliser des techniques potentiellement plus toxiques pour les patients composant un groupe témoin50 dans le cadre d’essais cliniques. »
 
 La HAS rappelle que l’absence de technique alternative n’est pas spécifique de la radiothérapie et peut être rencontrée pour d’autres technologies de santé (actes, médicaments, dispositifs médicaux…). Précisons ici que le besoin dans ce cadre porte plutôt sur l’existence de comparateur cliniquement pertinent que de technique alternative. Pour autant, lorsqu’une technique alternative n’existe pas, il existe des solutions méthodologiques rendant l’approche comparative possible, par exemple en réalisant des comparaisons avec des techniques placebo ou en se comparant à la stratégie de prise en charge actuellement réalisée en France (« Best supportive care » notamment). Ces études comparatives permettent également deux choses :
 
@@ -7619,9 +7589,7 @@ La HAS rappelle que l’absence de technique alternative n’est pas spécifique
 
 - De plus ces études permettent de comparer l’efficacité du nouvel acte avec l’acte ou la stratégie de référence, étape indispensable avec l’évaluation de la sécurité pour statuer sur le bénéfice/risque de l’acte.
 
-❖ (note de bas de page) : « En irradiant de façon plus précise une
-
-zone, les professionnels considèrent qu’ils irradient moins les tissus sains et que, même si cela ne peut pas être facilement prouvé, de tels traitements sont préférables, voire même qu’il ne serait pas éthique de ne pas les appliquer. C’est ce qu’ils appellent « l’évidence dosimétrique ».
+- (note de bas de page) : « En irradiant de façon plus précise une zone, les professionnels considèrent qu’ils irradient moins les tissus sains et que, même si cela ne peut pas être facilement prouvé, de tels traitements sont préférables, voire même qu’il ne serait pas éthique de ne pas les appliquer. C’est ce qu’ils appellent « l’évidence dosimétrique ».
 
 <!-- p. 384 -->
 <!-- entete-page: 384 COUR DES COMPTES -->
@@ -7629,21 +7597,17 @@ zone, les professionnels considèrent qu’ils irradient moins les tissus sains 
 
 La HAS rappelle qu’une évaluation basée uniquement sur la mesure d’un paramètre unique d’irradiation n’est pas méthodologiquement recevable pour évaluer le service attendu/amélioration du service attendu d’un acte professionnel. Comme pour toute technique de traitement du cancer (et même pour d’autres pathologies), il est nécessaire de connaître les conséquences du traitement en termes techniques et également en termes cliniques pour le patient : survie globale, sans progression, sans récidive, qualité de vie, impact transitoire ou permanent sur les fonctions physiologique de l’organe traité (incontinence/impuissance lors du traitement du cancer de la prostate par exemple). La réalisation d’études cliniques comparatives utilisant ces critères de jugement est d’ailleurs fréquemment réalisée aux Etats-Unis en radiothérapie.
 
-❖ « Comme le demandent les radiothérapeutes, l’évaluation devrait
-
-davantage prendre en compte la qualité de vie des patients et la diminution de la toxicité des traitements »
+- « Comme le demandent les radiothérapeutes, l’évaluation devrait davantage prendre en compte la qualité de vie des patients et la diminution de la toxicité des traitements »
 
 La HAS est tout à fait d’accord avec cette proposition (cf. supra).
 
-❖ « Les difficultés des évaluations des soins de radiothérapie
+- « Les difficultés des évaluations des soins de radiothérapie
 
 Les professionnels rencontrent des difficultés pour répondre aux exigences d’un essai randomisé de phase 3, dont la réalisation nécessite le respect de protocoles de recherche et l’obtention de financements. Contrairement aux traitements médicamenteux, ils ne peuvent pas compter sur le soutien des industriels : peu nombreux sur le marché des équipements en radiothérapie, ces derniers ne sont pas incités à contribuer financièrement aux programmes de recherche, une fois obtenu le marquage CE qui conditionne la mise sur le marché de l’équipement. »
 
 La HAS est en accord avec le constat de la faible implication des fabricants d’équipements de radiothérapie dans la recherche clinique. Pour autant, ce constat est aussi valable dans d’autres spécialités médicales qui pourtant réussissent à réaliser de la recherche clinique académique (imagerie notamment). Cela est donc possible.
 
-❖ « Les essais de phase 3 doivent en outre inclure plusieurs
-
-centaines de patients et durent habituellement au moins quatre à cinq ans. Ils nécessitent une plus grande collaboration des centres entre eux dans le cadre d’un réseau, ainsi qu’une structuration commune des recueils de données.
+- « Les essais de phase 3 doivent en outre inclure plusieurs centaines de patients et durent habituellement au moins quatre à cinq ans. Ils nécessitent une plus grande collaboration des centres entre eux dans le cadre d’un réseau, ainsi qu’une structuration commune des recueils de données.
 
 Enfin, pour apprécier l’efficacité des traitements en radiothérapie et évaluer les effets secondaires à long terme, des registres seraient nécessaires pour un meilleur suivi épidémiologique des patients, dix à vingt ans après leur traitement. La mise en œuvre de tels registres impose de dégager des financements et une organisation appropriée. »
 
@@ -7656,19 +7620,15 @@ RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
 La HAS est tout à fait d’accord avec ces commentaires et propositions.
 
-❖ « Il conviendrait d’expérimenter dans ce cadre une procédure
-
-d’autorisation temporaire des techniques et pratiques innovantes, conditionnée par la mise en place de registres des pratiques et par un suivi des situations cliniques, les modalités de sortie de ce dispositif devant être anticipées pour garantir le respect du caractère temporaire »
+- « Il conviendrait d’expérimenter dans ce cadre une procédure d’autorisation temporaire des techniques et pratiques innovantes, conditionnée par la mise en place de registres des pratiques et par un suivi des situations cliniques, les modalités de sortie de ce dispositif devant être anticipées pour garantir le respect du caractère temporaire »
 
 La HAS est en accord avec cette proposition (d’ailleurs évoquée par l’ASN) à ceci près que l’autorisation temporaire ne doit pas être conditionnée à la tenue d’un registre, mais à celle d’une étude clinique comparative, ce qui permettra également de pouvoir ensuite directement statuer sur le remboursement de la technique en sortie de dispositif (comme c’est déjà le cas avec le Forfait Innovation).
 
-❖ Recommandation 19 : « Expérimenter une procédure d’autorisation temporaire, limitée dans le temps, des techniques et pratiques innovantes en radiothérapie conditionnée par un suivi des situations cliniques (ministère chargé de la santé et de la sécurité sociale, Inca, HAS, ASN, ANSM). »
+- Recommandation 19 : « Expérimenter une procédure d’autorisation temporaire, limitée dans le temps, des techniques et pratiques innovantes en radiothérapie conditionnée par un suivi des situations cliniques (ministère chargé de la santé et de la sécurité sociale, Inca, HAS, ASN, ANSM). »
 
 Même commentaire que précédemment (cf. ci-dessus, p28)
 
-❖ Recommandation 18 : « Définir des indicateurs nationaux de
-
-qualité et construire un outil d’évaluation de l’adéquation de l’offre aux besoins des territoires, à partir des recommandations de bonnes pratiques des sociétés savantes (Inca, HAS), afin, notamment de permettre aux ARS d’établir des diagnostics de territoire et de mieux piloter l’offre (ministère chargé de la santé et de la sécurité sociale, Inca, HAS) ».
+- Recommandation 18 : « Définir des indicateurs nationaux de qualité et construire un outil d’évaluation de l’adéquation de l’offre aux besoins des territoires, à partir des recommandations de bonnes pratiques des sociétés savantes (Inca, HAS), afin, notamment de permettre aux ARS d’établir des diagnostics de territoire et de mieux piloter l’offre (ministère chargé de la santé et de la sécurité sociale, Inca, HAS) ».
 
 La HAS propose une la nouvelle version suivante pour cette recommandation :
 

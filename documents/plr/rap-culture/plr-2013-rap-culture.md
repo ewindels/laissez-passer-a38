@@ -2742,9 +2742,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. L’écart de 22 ETPT entre la prévision et la réalisation 2013 s’explique principalement par les raisons suivantes :
 
-- une mesure de périmètre relative aux emplois à la tâche, réalisée en gestion 2013 et consolidée en PLF 2014
-
-(8ETPT) ;
+- une mesure de périmètre relative aux emplois à la tâche, réalisée en gestion 2013 et consolidée en PLF 2014 (8ETPT) ;
 
 - une sous-consommation du plafond d'emplois (14 ETPT), compte tenu :
 

@@ -1611,9 +1611,7 @@ Source : Cour des comptes
 
 Le programme 163 – Jeunesse et vie associative compte dix dépenses fiscales56, dont deux sont non chiffrées57, pour un montant prévisionnel de 4 514 M€ en 2025 (4 194 M€ en 2024) représentant plus de cinq fois les crédits ouverts sur le programme. Ces dépenses fiscales peuvent être réparties en deux catégories :
 
-- d’une part, des réductions au titre de l’impôt sur le revenu (IR), de l’impôt sur les sociétés
-
-(IS), de l’impôt sur la fortune immobilière (IFI), et des droits d’enregistrement et de timbre (ou droits de mutation) accordées par l’État, au titre des dons de particuliers et du mécénat des entreprises ;
+- d’une part, des réductions au titre de l’impôt sur le revenu (IR), de l’impôt sur les sociétés (IS), de l’impôt sur la fortune immobilière (IFI), et des droits d’enregistrement et de timbre (ou droits de mutation) accordées par l’État, au titre des dons de particuliers et du mécénat des entreprises ;
 
 - d’autre part, des mesures d’exonérations et d’allègement d’impôts au profit des donateurs aux associations (impôt sur les sociétés, TVA).
 
@@ -1635,9 +1633,7 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DU SPORT, DE LA JEUNESSE ET 
 
 Le programme 219 – Sport comporte six dépenses fiscales dont une non chiffrée58 :
 
-- taux de 5,5 % pour les droits d’entrée aux réunions sportives, représentant 81 M€ en 2024
-
-(2 500 entreprises bénéficiaires) et 82 M€ en prévision en 2025 ;
+- taux de 5,5 % pour les droits d’entrée aux réunions sportives, représentant 81 M€ en 2024 (2 500 entreprises bénéficiaires) et 82 M€ en prévision en 2025 ;
 
 - exonération, dans la limite de 14,5 % d'un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs, évaluée à 7 M€ en 2024 et 7 M€ en prévision en 2025 ;
 

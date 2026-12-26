@@ -29,8 +29,6 @@ errata: []
 
 ##### Avril 2025
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -52,8 +50,6 @@ errata: []
 - Annexes — p. 39
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -74,8 +70,6 @@ Le projet de rapport soumis à la chambre du conseil a été préparé par la fo
 Le projet de rapport a été examiné et approuvé, le 1er avril 2025, par le comité du rapport public et des programmes de la Cour des comptes.
 
 Le rapport de certification a ensuite été délibéré par la chambre du conseil le 9 avril 2025.
-
-⁂
 
 L’acte de certification des comptes de l’État est accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : https://www.ccomptes.fr.
 
@@ -446,9 +440,7 @@ En outre, les dispositifs de contrôle interne ne couvrent pas l’ensemble des 
 
 Enfin, des traitements comptables incorrects conduisent à surévaluer les produits régaliens et à sous-évaluer les dettes de l’État à la clôture de l’exercice :
 
-- les acomptes de cotisation sur la valeur ajoutée des entreprises
-
-(CVAE) de 2024 ont été comptabilisés en produits régaliens à hauteur de 3,2 Md€, au lieu d’être enregistrés en dettes non financières dans l’attente des déclarations définitives ;
+- les acomptes de cotisation sur la valeur ajoutée des entreprises (CVAE) de 2024 ont été comptabilisés en produits régaliens à hauteur de 3,2 Md€, au lieu d’être enregistrés en dettes non financières dans l’attente des déclarations définitives ;
 
 - la fraction de TVA d’environ 4,8 Md€ qui a été versée en janvier 2025 aux collectivités territoriales au titre des déclarations du mois de décembre 2024 n’a pas été enregistrée parmi les dettes non financières.
 

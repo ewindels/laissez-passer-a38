@@ -4703,8 +4703,6 @@ Le stock d’engagements non couverts par des paiements résulte ici pour l’es
 
 - de la couverture d’engagements antérieurs à 2020 liés aux opérations de l’Agence des participations de l’État (APE), estimés à 3 M€. En effet, les études lancées par l’Agence qui débouchent sur des opérations patrimoniales étaient désengagées et donnaient lieu à une réimputation sur le CAS « Participations Financières de l’État » jusqu'à la suppression de ce mécanisme en 2019. Ces dépenses sont depuis engagées et payées sur le seul programme 305 ;
 
-•
-
 - de la gestion pluriannuelle des CP associés aux 7 M€ d'AE ouverts en LFI 2019 au titre de l’installation de l’Autorité bancaire européenne (ABE) à Paris : sur ces 7 M€ d'AE, 2,5 M€ de CP ont été réalisés en 2019 et 0,5 M€ en 2020 ; 0,575 M€ le seront en 2021 et jusqu'en 2026, un dernier versement de 0,55 M€ en 2027 venant solder cette opération.
 
 <!-- p. 139 -->

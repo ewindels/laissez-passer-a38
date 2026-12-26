@@ -1955,13 +1955,9 @@ Finalité : ce sous-indicateur ambitionne de contribuer à évaluer l’impact d
 
 Construction de l'indicateur : l’objectif est de définir, en concertation avec les professionnels des urgences et de l’évaluation (Haute autorité de santé, Coordination pour la mesure de la performance et l'amélioration de la qualité hospitalière - Compaqh), une batterie d’indicateurs significatifs et pertinents qui seront expérimentés dans une vingtaine de services au cours de l’été 2007. A terme, à partir de 2009, en fonction des résultats de l’expérimentation et des conclusions quant à la généralisation possible et souhaitable de ces indicateurs, un ou des indicateurs plus précis pourraient être proposés, notamment en termes de temps d’attente ou de temps de passage. Les situations d’urgence «vitale» retenues pour l’indicateur sont définies selon les catégories IV et V de la classification clinique des malades aux urgences (CCMU), à l’exclusion des patients admis par transport sanitaire :
 
-- classe IV : situation pathologique engageant le pronostic vital et prise en charge ne comportant pas la
+- classe IV : situation pathologique engageant le pronostic vital et prise en charge ne comportant pas la pratique de manœuvres de réanimation aux urgences ;
 
-pratique de manœuvres de réanimation aux urgences ;
-
-- classe V : situation pathologique engageant le pronostic vital et prise en charge comportant la pratique
-
-de manœuvres de réanimation aux urgences.
+- classe V : situation pathologique engageant le pronostic vital et prise en charge comportant la pratique de manœuvres de réanimation aux urgences.
 
 <!-- p. 91 -->
 <!-- pied-page: 91 -->

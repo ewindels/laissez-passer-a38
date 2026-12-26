@@ -2382,7 +2382,7 @@ Table ronde des fédérations d’enseignement supérieur privé
 
 *  *
 
-## – Contributions écrites –
+## Contributions écrites –
 
 ## Grand équipement national du calcul intensif (GENCI)
 

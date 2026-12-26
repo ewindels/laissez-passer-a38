@@ -2266,10 +2266,10 @@ Annexe n° 1 :  suivi des recommandations formulées par la Cour au titre de l�
 | › |  |  |  | l'imprévision ; protocole transactionnel de6,8 M€ TTC). |  |  |  |
 | 3 | (DGPN, DGGN, DB) : Coter au titre de leur incidence sur l’environnement les dépenses de fonctionnement et d’investissement de la mission Sécurités (recommandation réitérée) |  |  | La DGPN confirme que les travaux sont toujours en cours pour définir une méthodologie de suivi plus fine et plus adaptée pour coter les dépenses favorables relevant de l'immobilier (travaux de rénovation énergétique, isolation). Par ailleurs, la DGPN rappelle, comme les années précédentes, que les fonctionnalités Chorus ne permettent toujours pas d’effectuer une cotation des dépenses selon si elles sont favorables, neutres ou défavorables. | Aucun changement par rapport à l’année dernière. Le travail engagé avec la DB n’a abouti à aucune action concrète pour coter les dépenses plus finement |  | Recommandation non-mise en œuvre |
 | › |  |  |  | À l’issue de travaux menés conjointement par la Direction du Budget et par le groupe de travail interministériel du budget vert, la méthodologie suivante a été adoptée à compter du PLF 2024 : |  |  |  |
-| › |  |  |  | • les dépenses du propriétaire sont cotées à 20% défavorablement |  |  |  |
+| › |  |  |  | les dépenses du propriétaire sont cotées à 20% défavorablement |  |  |  |
 | › |  |  |  | (quote-part théorique de l’artificialisation des sols), les 80% restant sont inscrites en neutre ; |  |  |  |
-| › |  |  |  | • les dépenses liées au numérique sont actuellement non cotées ; |  |  |  |
-| › |  |  |  | • les dépenses liées au carburant sont cotées défavorablement. |  |  |  |
+| › |  |  |  | les dépenses liées au numérique sont actuellement non cotées ; |  |  |  |
+| › |  |  |  | les dépenses liées au carburant sont cotées défavorablement. |  |  |  |
 | › |  |  |  | Par ailleurs, la DGPN rappelle, comme l’an passé, que les fonctionnalités Chorus ne permettent toujours pas d’effectuer une cotation des dépenses selon si elles sont favorables, neutres ou défavorables. |  |  |  |
 | › |  |  |  | La DGGN répète sa réponse de l’an passé, à savoir que, depuis le PLF |  |  |  |
 |  |  |  |  | 2024, la direction du budget met en œuvre la méthodologie suivante : |  |  |  |
@@ -2284,9 +2284,9 @@ ANNEXE
 <!-- tableau id=p081-t114 pages=81-82 -->
 | N° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2024 | Réponse de l’administration | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | • les dépenses du propriétaire sont cotées à 20% défavorablement (quotepart théorique de l’artificialisation des sols), les 80% restant sont inscrites en neutre ; |  |  |
-|  |  |  |  | • les dépenses liées au numérique sont actuellement non cotées ; |  |  |
-|  |  |  |  | • les dépenses liées au carburant sont cotées défavorablement (part carburant/total titre 3 de la brique fonctionnement moyens mobiles) |  |  |
+|  |  |  |  | les dépenses du propriétaire sont cotées à 20% défavorablement (quotepart théorique de l’artificialisation des sols), les 80% restant sont inscrites en neutre ; |  |  |
+|  |  |  |  | les dépenses liées au numérique sont actuellement non cotées ; |  |  |
+|  |  |  |  | les dépenses liées au carburant sont cotées défavorablement (part carburant/total titre 3 de la brique fonctionnement moyens mobiles) |  |  |
 |  |  |  |  | En revanche, comme le P 176, le P 152 est toujours dans l’attente de la méthodologie pour la prise en compte des dépenses favorables relevant de l’immobilier mais aussi celles relevant du verdissement du parc automobile. Les systèmes d’information immobiliers actuels ne permettent pas d’isoler, à l’échelle nationale, la part des opérations correspondant strictement à une amélioration de la performance énergétique (dans les cas de maintien en condition et/ou de remise à niveau ). |  |  |
 |  |  |  |  | De manière générale et notamment sur les équipements, il convient cependant de prendre en compte les contraintes spécifiques des missions d’utilité publique dont les besoins opérationnels, en l’absence d’alternatives, viennent réduire l’effort en matière de transition écologique : recours au parc de véhicules thermiques pour les véhicules d’intervention (autonomie de la gamme électrique insuffisante en raison du kilométrage à parcourir et l'utilisation de l'équipement radio) et absence d'alternatives aux véhicules blindés et de transport de troupes. |  |  |
 | 4 | (DGPN, DGGN, DB) : Réviser les modalités de calcul des entrées et sorties des programmes 152 – Gendarmerie nationale et 176 – Police nationale afin de les mettre en conformité avec la méthodologie de droit commun (recommandation réitérée). |  |  | La DGPN est toujours défavorable à cette recommandation. Elle rappelle que la comptabilisation dans le schéma d'emploi du P176 des mouvements de policiers adjoints réussissant le concours de gardiens de la paix a toujours été mise en œuvre, n’est pas contestée par la direction du budget et est précisée en toute transparence dans les documents budgétaires (PAP, RAP). | Le refus des RPROG de suivre cette recommandation s’appuie sur une volonté de statu quo qui est précisément ce que conteste la Cour. | Recommandation non-mise en œuvre |

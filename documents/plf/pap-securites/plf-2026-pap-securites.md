@@ -5963,7 +5963,7 @@ L’accélération des phénomènes climatiques, l’accentuation des risques na
 
 Le projet de loi de finances prévoit en particulier la commande de deux nouveaux avions bombardiers d’eau Canadair par la France dans le courant de l’année. Ces deux nouveaux appareils amphibies, dont la livraison est envisagée courant 2032 et 2033, viendront s’ajouter aux douze existants ainsi qu’aux deux commandés en 2024 financés en partie par l’Union européenne et dont la livraison est prévue en 2028. Par ailleurs le plan pluriannuel de renouvellement de la flotte d’hélicoptères de secours se poursuivra avec la livraison de 8 nouveaux H 145 en 2026 : à fin 2026, 19 nouveaux appareils de nouvelle génération auront rejoint la flotte étatique, sur les 36 commandés en 2023.
 
-##### • Le plan de modernisation des capacités des formations militaires de la sécurité civile (FORMISC) se poursuit également.
+- Le plan de modernisation des capacités des formations militaires de la sécurité civile (FORMISC) se poursuit également.
 
 En 2024, le projet de création d’une 4e Unité d’instruction et d’intervention de la sécurité civile (UIISC), annoncée par le président de la République, avait connu une première avancée décisive avec son armement par 163 militaires recrutés et installés avec leurs familles à Libourne. En 2025, cette unité a été constituée en régiment, les FORMISC étant désormais constitués en brigade, conformément aux orientations du chef d’état-major de l’armée de terre. En 2026, trente nouveaux effectifs rejoindront le site de Libourne, dont l’acquisition par l’État aura été finalisé en 2025.
 
@@ -5988,7 +5988,7 @@ Cette démarche permet de favoriser les synergies et les mutualisations entre le
 
 - En matière de doctrine opérationnelle des SIS, le corpus doctrinal continuera de s’enrichir des travaux conduits autour du soutien des sapeurs-pompiers en opération, de l’accueil et de la projection de renforts, de la lutte contre l’incendie ou encore de la protection des sapeurs-pompiers. La DGSCGC assure par ailleurs la tutelle de l’école nationale supérieure des officiers sapeurs-pompiers (ENSOSP). A ce titre, la DGSCGC poursuivra les engagements pris dans le cadre du contrat d’établissement et accompagnera l’ENSOSP dans la pérennisation de son financement .
 
-##### • L’action européenne et internationale dans le domaine de la protection civile, part intégrante de la politique étrangère de la France restera également soutenue en 2026.
+- L’action européenne et internationale dans le domaine de la protection civile, part intégrante de la politique étrangère de la France restera également soutenue en 2026.
 
 Elle se décline au travers des interventions des moyens nationaux et des renforts des SDIS à l’étranger, dans le cadre de crises multiformes, lors de catastrophes de toutes natures. Cette coopération est développée en participant à divers projets et exercices européens ou internationaux, ou par la projection de modules dans le cadre du mécanisme de protection civile de l’Union dont la France reste le premier contributeur.
 

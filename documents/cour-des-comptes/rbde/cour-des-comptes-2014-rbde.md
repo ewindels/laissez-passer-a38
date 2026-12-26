@@ -3596,13 +3596,9 @@ CNAMTS de 57,3 M€ au titre de l’AME (supra) ;
 
 LES DEPENSES DE L’ETAT EN 2014 141
 
-- de l’insuffisance persistante des dotations budgétaires de la
+- de l’insuffisance persistante des dotations budgétaires de la mission Solidarité, insertion et égalité des chances, face au dynamisme des dépenses relatives à l’AAH et du FNSA, dont les recettes ont en outre baissé : l’État est de nouveau en dette, à hauteur de 74,4 M€ pour l’AAH et de 96,8 M€ pour le RSA-part activité au 31 décembre 2014 ;
 
-mission Solidarité, insertion et égalité des chances, face au dynamisme des dépenses relatives à l’AAH et du FNSA, dont les recettes ont en outre baissé : l’État est de nouveau en dette, à hauteur de 74,4 M€ pour l’AAH et de 96,8 M€ pour le RSA-part activité au 31 décembre 2014 ;
-
-- d’une tension récurrente sur le programme 109 – Aide à
-
-l’accès au logement liée aux difficultés de budgétisation de la contribution d'équilibre de l’État au Fonds national d'aide au logement (FNAL). Malgré une augmentation de 212 M€ des crédits par rapport à la LFI pour 2013 et l’ouverture de crédits supplémentaires en LFR (+88 M€), la dette de l’État à l’égard de la sécurité sociale atteint 150,1 M€ fin 2014.
+- d’une tension récurrente sur le programme 109 – Aide à l’accès au logement liée aux difficultés de budgétisation de la contribution d'équilibre de l’État au Fonds national d'aide au logement (FNAL). Malgré une augmentation de 212 M€ des crédits par rapport à la LFI pour 2013 et l’ouverture de crédits supplémentaires en LFR (+88 M€), la dette de l’État à l’égard de la sécurité sociale atteint 150,1 M€ fin 2014.
 
 En outre, les dispositifs d’exonérations ciblées de cotisations sociales compensées par le budget de l’État présentent une insuffisance de financement aggravée à hauteur de 322,3 M€ en 2014, contre 59,7 M€ en 2013. Cet état de fait résulte essentiellement de :
 
@@ -3745,9 +3741,7 @@ La LPFP 2012-2017 a prévu quatre objectifs quantifiés pour maîtriser les dép
 
 LES DEPENSES DE L’ETAT EN 2014 147
 
-- le plafond des autorisations d’emplois, sommé à celui de l’État, doit être
-
-stabilisé sur la période, ce qui représente un taux de diminution moyen, hors universités et Pôle emploi, de 0,7 % sur 2013-2017.
+- le plafond des autorisations d’emplois, sommé à celui de l’État, doit être stabilisé sur la période, ce qui représente un taux de diminution moyen, hors universités et Pôle emploi, de 0,7 % sur 2013-2017.
 
 Le « Jaune » relatif aux opérateurs de l’État compare, à périmètre constant, les données relatives aux crédits budgétaires et aux plafonds d’emplois (infra, chapitre Régularité) du PLF n au PLF n+1 mais il ne donne aucune information sur l’exécution de leur budget par les opérateurs.
 

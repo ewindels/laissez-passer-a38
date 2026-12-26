@@ -1258,7 +1258,7 @@ Ces priorités recouvrent largement les axes principaux du programme 204.
 
 ### ACTIONS ET DEPENSES CONTRIBUANT A LA POLITIQUE TRANSVERSALE
 
-### ► Action n°11 - "Pilotage de la politique de la santé publique"
+- Action n°11 - "Pilotage de la politique de la santé publique"
 
 Cette action recouvre le soutien aux politiques de santé publique en contribuant à l'organisation et au financement du partenariat associatif, en développant les études et recherches et l'exploitation des systèmes d'information en santé.
 
@@ -1324,7 +1324,7 @@ Un nouveau dispositif de prévention sur l’alcool s’est également déployé
 <!-- p. 45 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 45 -->
 
-### ♦ La prévention des risques et des dommages liés aux consommations d’alcool
+- La prévention des risques et des dommages liés aux consommations d’alcool
 
 En matière d’alcool, il s’agit d’éviter les risques pour la santé liés aux consommations de boissons alcooliques par une politique active de prévention et de prise en charge visant à réduire la consommation d’alcool moyenne par habitant et les usages à risques et nocifs associés. L’objectif principal est une diminution du nombre de décès attribuables à l’alcool, estimé en France à près de 41 000 par an.
 
@@ -1338,7 +1338,7 @@ Entre 2016 et 2019, les actions menées par l’agence ont concerné trois popul
 
 Des actions de prévention sont également menées avec les associations nationales et locales de prévention pour réduire la consommation des jeunes, notamment des jeunes conducteurs, limiter les risques liés à la consommation d’alcool et accompagner les personnes ayant des troubles liés à leur consommation d’alcool et leur entourage.
 
-### ♦ La prévention du tabac
+### La prévention du tabac
 
 Le tabac, avec plus de 200 morts par jour est la première cause de mortalité évitable et la première cause de cancer.
 
@@ -1354,7 +1354,7 @@ Les actions de marketing social conduites par SpF répondent à ce contexte et 
 
 ⇒ le déploiement des programmes de prévention de l’entrée dans les addictions / Tabac comme le programme Assist ou le programme Unplugged.
 
-### ♦ L’aide à distance dans le champ des addictions
+### L’aide à distance dans le champ des addictions
 
 SpF met à disposition du public une offre de service qualifiée en matière de prévention et d’aide à distance en santé (lignes d’appel, sites internet etc. dans le champ des addictions.
 
@@ -1412,7 +1412,7 @@ En vue de promouvoir l’activité physique chez les jeunes, SpF a sélectionné
 <!-- p. 47 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 47 -->
 
-♦ Un site Internet pour répondre aux questions sur les produits chimiques :
+- Un site Internet pour répondre aux questions sur les produits chimiques :
 
 L’agence a répondu à une saisine interministérielle du 8 juin 2018 sur cette question par un site internet " Agir pour bébé" à destination des couples en âge de procréer et des jeunes enfants.
 
@@ -1420,17 +1420,17 @@ Ce site s’appuie sur la connaissance des besoins fondamentaux de l’enfant po
 
 Il propose une rubrique « Agir sur son environnement » qui aborde la question des produits chimiques, des perturbateurs endocriniens, de l’air intérieur et apporte ainsi une réponse à la saisine (accessible au grand public  au début du mois de septembre 2019).
 
-♦ Prévention des risques environnementaux
+- Prévention des risques environnementaux
 
 Comme chaque année l’agence a actualisé les supports de prévention pour les risques saisonniers (canicule, grand froid, risques de l’été).
 
-♦ Bien Vieillir
+- Bien Vieillir
 
 Le programme « personnes âgées » est en évolution.
 
 L’agence a produit et promu en lien avec les caisses de retraite le site "Bien vieillir" et les brochures qui l’accompagnent ; Ces outils sont destinés aux personnes âgées elles-mêmes, aux aidants et aux professionnels du champ .Ce site a vocation à être porté directement par les caisses de retraite.
 
-♦ Santé mentale
+- Santé mentale
 
 Le programme Santé mentale repose sur trois axes de travail.
 
@@ -1446,7 +1446,7 @@ L’agence soutient les actions développées par la protection maternelle et in
 
 Dans le cadre du soutien à la parentalité, l’agence évalue des interventions qui s’adressent à des enfants plus âgés et à leurs parents et a noué un partenariat avec le site Mpédia géré par l’association française des pédiatres ambulatoires afin de développer une rubrique parentalité.
 
-### ► Action n°12 - "Santé des populations"
+### Action n°12 - "Santé des populations"
 
 Cette action concourt à la mise en oeuvre de la prévenbtion dans tousles milieux et tout au long de la vie, et la lutte contre les inégalités sociales et territoriales.
 
@@ -1473,7 +1473,7 @@ Le P204 soutient également des actions visant à améliorer la prévention des 
 
 Des crédits sont prévus pour soutenir des associations nationales œuvrant à l’information du public et des professionnels pour favoriser le repérage des situations de violence, améliorer la prise en charge et le suivi des cas et organiser la prévention.
 
-### ► Action n°14 - "Prévention des maladies chroniques et qualité de vie des malades"
+- Action n°14 - "Prévention des maladies chroniques et qualité de vie des malades"
 
 Cette action rassemble les crédits du programme dédiés aux politiques publiques destinées à améliorer la prévention des maladies chroniques et la qualité de vie des malades et de leurs proches.
 
@@ -1489,7 +1489,7 @@ Il s’agit aussi de soutenir les associations de personnes atteintes de maladie
 
 Des crédits sont destinés au soutien des mesures de prévention et d’accompagnement issues du plan « Priorité prévention », du Plan gouvernemental de lutte contre les drogues et les conduites addictives 2018-2022 et du programme national de lutte contre le tabac 2018-2022 (PNLT).
 
-♦ Tabac
+- Tabac
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 49 -->
@@ -1498,13 +1498,13 @@ Le tabagisme constitue la première cause de mortalité évitable et la premièr
 
 Ce programme doit assurer le développement d’une politique volontariste et inscrite dans la durée, avec pour objectifs la diminution du tabagisme quotidien à un seuil inférieur à 22 % en 2022 et une première génération d’adultes non-fumeurs d’ici 2032 (moins de 5 % de fumeurs chez les jeunes de 18 ans).
 
-♦ Alcool
+- Alcool
 
 Malgré une diminution régulière de la consommation moyenne d’alcool pur par français de 15 ans et plus, celle-ci reste particulièrement élevée avec deux unités et demie d’alcool (25 grammes par jour) par personne. De ce fait, l’alcool est une source majeure de dommages sociaux et sanitaires. sa part dans la mortalité évitable est majeure et on estime à près de 50 000 le nombre annuel de décès liés à l’usage d’alcool.
 
 Le Plan « Priorité prévention » définit des actions prioritaires en matière de lutte contre les usages nocifs d’alcool articulées autour de la prévention et de la prise en charge, avec une attention particulière portée à la prévention de la consommation d’alcool au cours de la grossesse, compte tenu des conséquences possibles sur le fœtus, et à la protection des jeunes.
 
-♦ Autres pratiques addictives à risques
+- Autres pratiques addictives à risques
 
 Le Plan « Priorité prévention » prévoit la poursuite de la démarche d’expérimentation des salles de consommation à moindre risque initiée en 2016. A côté des mesures sectorielles, ce plan vise à déployer une stratégie globale de prévention, en particulier en direction des enfants et adolescents, visant l’ensemble des usages nocifs et des comportements addictifs (alcool, tabac, drogues illicites, jeux…), notamment via un renforcement des actions des consultations jeunes consommateurs (CJC) au plus près des jeunes.
 
@@ -1574,7 +1574,7 @@ Dans ce contexte une feuille route tuberculose a été élaborée avec le renfo
 
 L’INCa est une agence d’expertise au service des personnes malades, de leurs proches, des usagers du système sanitaire et social, des professionnels de santé, des chercheurs, des experts et des décideurs qui dispose d’une vision large sur une pathologie qui concerne un français sur vingt.
 
-### ♦ Prévention des maladies chroniques et qualité de vie des malades
+- Prévention des maladies chroniques et qualité de vie des malades
 
 Pour accompagner ces politiques de prévention et de dépistage des cancers, l’institut pilote de nombreux appels à projets sur la prévention alcool : sur l'alimentation et l'activité physique.
 
@@ -1586,7 +1586,7 @@ Sur la prévention du cancer du sein (« contre le cancer du sein, la préventi
 
 Si la prévention tabac-alcool est très importante, elle est également essentielle pour la lutte contre le risque infectieux, comme l’illustre l'étude médico-économique sur les bénéfices de santé liés à la vaccination contre le " Human papilloma virus  " (HPV) dans le cadre du dépistage organisé du cancer du col de l’utérus et la contribution au comité de pilotage de l’action coordonnée HPV, enquête sur l’acceptabilité de la vaccination pour les garçons, et dépliant à destination du grand public sur la vaccination dès 11 ans.
 
-♦ Actions de dépistage
+- Actions de dépistage
 
 L'INCa mène une importante politique de dépistage, organisé des cancers du sein, du col de l’utérus et du colon avec une mise en œuvre appropriée, qui est essentielle pour mener efficacement une politique de prévention.
 
@@ -1598,7 +1598,7 @@ Pour les expertises, l'INCa met en place des outils d’appui comme la modélis
 
 La prévention auprès du grand public passe par la communication, soit par des conseils dépistage en version webr et en version print, soit par des livrets d’information sur le dépistage du cancer de la prostate, du sein et du col de l’utérus, et des dépliants d’information sur la détection du mélanome.
 
-### ♦ Prévention des risques liés à l'environnement et à l'alimentation
+- Prévention des risques liés à l'environnement et à l'alimentation
 
 L’INCa anime le groupe d'appui sur la prévention des cancers professionnels et réalise un référentiel pour leur repérage. En collaboration avec l’INSERM, il anime "cancers et environnement" et copilote avec l’ANSES et l’INSERM le colloque « expositions professionnelles ou environnementales et risques de cancer ».
 
@@ -1613,7 +1613,7 @@ Concernant la prévention des risques liés à l’alimentation, l’actualisati
 
 Il soutient, suit et participe aux actions du réseau national alimentation cancer recherche (NACRE) sur la nutrition.
 
-### ► ACTION N°15 – "Prévention des risques liés à l’environnement et à l’alimentation"
+- ACTION N°15 – "Prévention des risques liés à l’environnement et à l’alimentation"
 
 Ces crédits regroupent principalement des dépenses d’intervention sous forme de transferts vers des organismes spécifiques en matière de nutrition et santé, pour la mise en œuvre ou la poursuite de plans de prévention en santé publique et la production d’expertises scientifiques ou de réalisation de mesures dans le domaine des risques sanitaires liés à l’environnement, à l’alimentation et la nutrition, au soutien des politiques européennes et internationales dans ce domaine, à l’information du public et à la communication.
 
@@ -1658,15 +1658,15 @@ le financement du réseau national de surveillance aérobiologique (RNSA) qui d�
 
 L’Agence intervient sur de grandes problématiques (cancer et environnement, exposition aux agents biologiques, chimiques et physiques, champs électromagnétiques…) afin d’apporter en permanence à la société et aux pouvoirs publics les derniers éléments de connaissance scientifique et permettre l’information du public.
 
-### ♦ Evaluation des risques en santé-environnement pour une meilleure prévention
+- Evaluation des risques en santé-environnement pour une meilleure prévention
 
 Sont notamment prises en compte des thématiques telles que la qualité de l’eau, l’impact des pesticides sur la santé (du public et des agriculteurs), les produits chimiques, la qualité nutritionnelle des aliments, la caractérisation des perturbateurs endocriniens, l’évaluation sanitaire des nanomatériaux et des produits du vapotage ou encore l’intégration des sciences humaines dans la conduite de l’expertise.
 
-### ♦ Contribution aux plans de santé publique
+### Contribution aux plans de santé publique
 
 L’Anses une très forte implication, dans la mise en œuvre des grands plans nationaux et stratégies nationales de santé publique. Ils sont nombreux : Plan national santé-environnement, Programme national nutrition-santé, Plan santé-travail, Antibiorésistance, maladie de Lyme, Ecophyto, perturbateurs endocriniens, Plan chlordécone, etc... tous répondant à des défis sociétaux majeurs dans lesquels s’ancrent les missions d’évaluation des risques pour une meilleure prévention.
 
-### ♦ Les nouvelles missions de l’Anses
+### Les nouvelles missions de l’Anses
 
 ⇒ Produits du tabac et du vapotage
 
@@ -1691,13 +1691,13 @@ L’Agence évalue également l’efficacité des produits phytopharmaceutiques,
 
 Elle participe au programme de recherche sur le lien entre l’exposition à la Chlordécone et le cancer de la prostate en Martinique et Guadeloupe en contribution aux politiques publiques en environnement (PNSE 4, Plan Chlordécone), elle copilote avec SpF les travaux sur les agénésies transverses des membres supérieurs dans le cadre d’une expertise collective, elle travaille en liens étroits avec SpF et le HCSP dans le domaine de l’alimentation, etc…
 
-### ♦ Evaluation des risques dans le domaine de l’alimentation pour informer et prévenir
+- Evaluation des risques dans le domaine de l’alimentation pour informer et prévenir
 
 Face à la mondialisation des échanges, à l’apparition de nouveaux modes de consommation et à la diversité de l’offre, une grande vigilance s’impose pour prévenir de nouveaux risques dans le champ alimentaire.   Ceux-ci doivent être évalués, sans laisser de côté les risques « classiques » physico-chimiques ou microbiologiques (contaminations par des bactéries, salmonelles..) ainsi que certains risques liés aux contaminants de l’environnement.
 
 Ainsi, l’Anses produits de nombreux avis dans plusieurs domaines (PNNS, les sucres dans l’alimentation ; le bisphénol A ; l’activité physique ; etc.)
 
-### ► ACTION N°16 – "Veille et sécurité sanitaire"
+### ACTION N°16 – "Veille et sécurité sanitaire"
 
 Une partie des crédits alloués à la "Veille et sécurité sanitaire" permet de poursuivre un des quatre objectifs de cette action : la mise en application d'actions de prévention des risques infectieux émergents.
 
@@ -1707,7 +1707,7 @@ Elle définit les orientations stratégiques des systèmes nationaux de veille e
 
 Elle élabore et met en œuvre une stratégie de promotion de la déclaration par les professionnels de santé et les patients, organise les circuits de signalement, animer les réflexions stratégiques sur les systèmes d’information consacrés à la veille, aux vigilances et à la sécurité sanitaire, dans une logique de prévention des crises sanitaires.
 
-### ► Action n°17 – "Politique des produits de santé et de la qualité des pratiques de soins"
+- Action n°17 – "Politique des produits de santé et de la qualité des pratiques de soins"
 
 Cette action participe à l'amélioration de la qualité et de la sécurité des soins, des pratiques professionnelles et des recherches impliquant la personne humaine.
 
@@ -1818,7 +1818,7 @@ L’action 21 « Politiques publiques - Accès aux droits » du programme porte
 
 ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 
-### ► La santé sexuelle dont l’éducation à la vie affective, relationnelle et sexuelle
+- La santé sexuelle dont l’éducation à la vie affective, relationnelle et sexuelle
 
 - Mouvement français pour le planning familial (MFPF), dont le numéro vert national "sexualités, contraceptions, intervention volontaire de grossesse » pour un montant, en 2019 de 272 K€ annuels dont : 213 K€ pour les fonctions de tête de réseau et 59 K€ pour le fonctionnement du numéro vert « Sexualités, contraception, IVG »).
 
@@ -1871,7 +1871,7 @@ Il peut également être envisagée une participation financière au titre du pr
 
 En 2019, l’Association nationale des centres d’interruption de grossesse et de contraception (ANCIC) est subventionnée à hauteur de 10 K€ pour ses Journées nationales d’étude sur l’interruption de grossesse, la contraception et l’éducation à la sexualité. S’agissant d’une subvention ponctuelle, sa reconduction n’est pas programmée en 2020.
 
-### ► Violences sexistes et sexuelles
+### Violences sexistes et sexuelles
 
 - Groupes pour l'abolition des mutilations sexuelles (GAMS) (42 K€ annuels)
 
@@ -1892,7 +1892,7 @@ En 2019, dans le contexte de publication le 21 juin d’un Plan national d’act
 
 Via son réseau d’associations et d’experts et ses outils, le collectif Excision, parlons-en ! permet aux acteurs du monde francophone travaillant sur les questions de MSF d’avoir accès à des outils de sensibilisation et de communication pour améliorer leur connaissance de la problématique et le partage de bonnes pratiques favorisant ainsi l’information et la prévention. Le collectif s’appuie sur trois axes de travail : l’expertise, le plaidoyer et la communication.
 
-### ► Action 21 « Politiques publiques - Accès aux droits » déclinée localement
+- Action 21 « Politiques publiques - Accès aux droits » déclinée localement
 
 Chaque année, des partenariats locaux mettent l’accent sur plusieurs thématiques concourant à la prévention et à la promotion de la santé.
 
@@ -1957,7 +1957,7 @@ L’alimentation est ainsi un des premiers facteurs de prévention en santé En 
 
 ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 
-### ► ACTION 14 - "AIDE ALIMENTAIRE"
+### ACTION 14 - "AIDE ALIMENTAIRE"
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 61 -->
@@ -1980,7 +1980,7 @@ Le montant consacré à l’aide alimentaire en 2020 est de 74,5 M€, pour leq
 
 L’ensemble de ces financements contribue à assurer la mise à disposition d’une aide alimentaire à plus de cinq millions de personnes.
 
-### ► Action 19 - "Stratégie interministérielle de prévention et de lutte contre la pauvreté des enfants et des jeunes"
+- Action 19 - "Stratégie interministérielle de prévention et de lutte contre la pauvreté des enfants et des jeunes"
 
 Le montant total des crédits consacrés aux actions décrites ci-dessous est de 20 M€. Comme pour l’action 14, nous appliquons un abattement de 80% sur le montant total de ces dispositifs, ceux-ci contribuant de manière indirecte aux politiques de prévention en santé.
 
@@ -2062,7 +2062,7 @@ Elle est articulée autour de capacités de soins, de ravitaillement en produits
 
 ### ACTIONS ET DEPENSES CONTRIBUANT A LA POLITIQUE TRANSVERSALE
 
-### ► La médecine de prévention au sein du ministère des armées
+### La médecine de prévention au sein du ministère des armées
 
 Au sein des armées et de la gendarmerie nationale et auprès des organismes relevant du ministre de la défense, le service de santé des armées (SSA) […] « prescrit les mesures d’hygiène et de prévention et participe à leur exécution et leur contrôle » […] » (art. R 3232-11 du code de la Défense).
 
@@ -2072,7 +2072,7 @@ Pour pallier les difficultés de formation et de recrutement des médecins du tr
 
 En 2018, 166 médecins étaient désignés médecins adjoints chargés de la médecine de prévention. Ces derniers doivent bénéficier en priorité du développement professionnel continu (DPC) en médecine de prévention réalisé par les sept médecins des armées qualifiés en médecine du travail sous la tutelle pédagogique de l’école du Val-de-Grâce.
 
-### ► Prévention et lutte contre la consommation de drogues
+### Prévention et lutte contre la consommation de drogues
 
 Le SSA réalise des actions pédagogiques au profit de son personnel lors de la formation initiale et continue, des actions préventives ainsi que des actions de dépistage et des projets de recherche. Ces actions s’inscrivent dans le cadre du soutien de santé classique, effectué par le SSA ou dans le cadre de la formation de son personnel, et ne peuvent être isolées financièrement.
 
@@ -2470,7 +2470,7 @@ L’élargissement des missions des SUMPPS permettra de répondre à l’évolut
 <!-- p. 75 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 75 -->
 
-### ► Spécificité des besoins des étudiants
+### Spécificité des besoins des étudiants
 
 Le renforcement de la prévention sur tous les champs et particulièrement sur ceux de la santé mentale, de la santé sexuelle, de la prévention des risques festifs, des pratiques d’alcoolisation massive, des addictions et du sevrage tabagique, de l’équilibre alimentaire constitue l’un des axes forts de la politique de prévention du ministère chargé de l’enseignement supérieur.
 
@@ -2552,15 +2552,15 @@ Le programme 104 contribue dans le cadre de la politique d’intégration à la 
 
 ### ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE TRASNVERSALE
 
-### ► Action 11 - "Accueil des étrangers primo-arrivants"
+### Action 11 - "Accueil des étrangers primo-arrivants"
 
 Le financement des prestations de formation civique du CIR est compris dans la subvention pour charge de service public versée au titre de l’action 11 du programme 104 à l’OFII. Le volet santé présenté lors des deuxième et troisième journées est destiné à faire connaître notre système de soin (l’urgence, la couverture maladie, le parcours de santé, les dispositifs de prévention) et à sensibiliser à la lutte contre les violences physiques notamment. Un approfondissement de ces thèmes peut être prévu lors d’ateliers au cours de la quatrième journée, sur demande des publics.
 
-### ► Action 12 - "Actions d'accompagnement des étrangers en situation régulière"
+- Action 12 - "Actions d'accompagnement des étrangers en situation régulière"
 
 Le primo-arrivant peut bénéficier d’actions d’accompagnement social financées au niveau local au titre de l’action 12 par le biais d’appel à projets locaux. Au niveau national, un soutien peut aussi être apporté à des associations mettant en œuvre des actions de formation des professionnels pour la prévention des violences ou l’accès aux soins des personnes vulnérables.
 
-### ► Action 16 - "Accompagnement du plan de traitement des foyers de travailleurs migrants (FTM)"
+- Action 16 - "Accompagnement du plan de traitement des foyers de travailleurs migrants (FTM)"
 
 Enfin, au titre de l’action 16, les différentes actions subventionnées relèvent de l’amélioration des conditions de vie des résidents de FTM et résidences sociales (RS), où l’on dénombre de nombreuses personnes âgées surnommées « Chibanis ».
 
@@ -2843,9 +2843,9 @@ Essentiellement réalisées en milieu scolaire, éducatif et universitaire, ces 
 
 Cette mission comprend :
 
-♦ la police administrative de la route et les missions de police judiciaire liées à la répression des infractions et au traitement des accidents routiers ;
+- la police administrative de la route et les missions de police judiciaire liées à la répression des infractions et au traitement des accidents routiers ;
 
-♦ les actions de communication et d’information à destination des usagers de la route et des futurs conducteurs (scolaires). Elle mobilise à titre principal les effectifs de la sécurité publique, les unités autoroutières et les unités motocyclistes spécialisées de la direction centrale des compagnies républicaines de sécurité (CRS) et les services de la préfecture de police  ; elle se traduit par :
+- les actions de communication et d’information à destination des usagers de la route et des futurs conducteurs (scolaires). Elle mobilise à titre principal les effectifs de la sécurité publique, les unités autoroutières et les unités motocyclistes spécialisées de la direction centrale des compagnies républicaines de sécurité (CRS) et les services de la préfecture de police ; elle se traduit par :
 
 la prévention et l’information routière ⇒ , qui porte sur les actions d'information routière auprès du public (établissements scolaires, entreprises propriétaires de flottes) et les campagnes de prévention sur les dangers de la route et de sensibilisation des usagers (quinzaines de la sécurité routière, notamment en Île-de-France, présence aux forums et salons). Ces actions ont pour finalité d’améliorer le civisme routier et le respect des règles.
 
@@ -2908,7 +2908,7 @@ Par ailleurs, la DAP mène une politique volontariste de création d’environne
 <!-- p. 87 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 87 -->
 
-### • ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE TRANSVERSALE
+### ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 
 La prise en charge et la continuité des soins délivrés aux personnes détenues relèvent du ministère en charge de la Santé depuis la loi n° 94-43 du 18 janvier 1994 relative à la santé publique et à la protection sociale. Néanmoins une partie du coût de cette prise en charge reste à la charge de l’administration pénitentiaire, notamment les dépenses de fonctionnement des unités sanitaires en milieu pénitentiaire.
 
@@ -2926,7 +2926,7 @@ Dans le cadre de la mise en œuvre de la politique de réinsertion menée par la
 
 Enfin, en 2019, la DAP, a lancé un appel à projet « promotion de la santé en milieu pénitentiaire ». Cet appel à projet a permis de financer douze projets sur l’ensemble du territoire pour un montant global de 73  344 €. Des projets concernant la mise en place d’un Nutriscore sur les produits cantinables, la généralisation de la semaine du goût ou encore la mise en place de théâtre forum sur des sujets de santé ont ainsi pu voir le jour. Et un colloque dédié à la promotion de la santé en milieu pénitentiaire sera également organisé le 20 septembre 2019. Ce colloque est financé par la DAP pour un montant de 10 K€.
 
-### • PRINCIPALES RÉALISATIONS EN MATIÈRE DE DÉPENSES D’INVESTISSEMENT
+- PRINCIPALES RÉALISATIONS EN MATIÈRE DE DÉPENSES D’INVESTISSEMENT
 
 La DAP mène une politique volontariste de création d’environnements favorables à la promotion de la santé. Ainsi, les établissements pénitentiaires sont dotés d’un grand nombre d’infrastructures sportives, de salle d’activités, et d’espaces verts propices à la prévention de la santé.
 
@@ -3430,7 +3430,7 @@ Trois objectifs sont prévus par la SNSS sur ce point :
 
 ### Le soutien du Centre national pour le développement du sport (CNDS) / Agence nationale du Sport (ANS) au « sport-santé »
 
-### ► Part territoriale
+### Part territoriale
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
@@ -3470,14 +3470,14 @@ Les prévisions 2019 se fondent, compte tenu de la mise en place pour 28 fédér
 
 S’agissant de 2020, il n’est pas possible à ce stade d’établir de prévisions en raison de la généralisation de la mise en place du dispositif relatif aux « projets sportifs fédéraux (PSF) ».
 
-### ► Part nationale – l’enveloppe « Héritage et société »
+### Part nationale – l’enveloppe « Héritage et société »
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé 101 DPT -->
 
 Dans le cadre de l’enveloppe « Héritage et société » visant à soutenir des projets innovants, 8 associations et fédérations ont bénéficié, en 2018, d’une aide pour un montant total de 657K€ (sur 5,3M€, soit 12%) pour développer des actions spécifiques sur le thème « sport - santé », à savoir le CDOS 65 (90K€), le CSC Léo Lagrange de Colombelles (50K€), la fédération des ASPTT (50K€), la fédération française de canoë-kayak (119K€), l’association Cami sport et cancer (108K€), la fédération sportive et gymnique du travail (100K€), la fédération française de lutte (90K€) et le CDOS Aisne (50K€).
 
-### ► Part des équipements
+### Part des équipements
 
 Le CNDS a financé, de 2006 à 2018, 210 projets de parcours de santé et d’équipements destinés aux activités de forme et de santé pour un montant global de 5,84M€.
 
@@ -3535,7 +3535,7 @@ D’importantes actions de simplification ont été engagées les années passé
 
 ### ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 
-### ► Action n° 01 - "Prévention des risques technologiques et des pollutions"
+- Action n° 01 - "Prévention des risques technologiques et des pollutions"
 
 La présente action a pour finalité principale d’assurer la prévention des risques technologiques et des pollutions ainsi que la maîtrise des effets des processus industriels, des produits et des déchets sur l’environnement et la santé.
 
@@ -3572,7 +3572,7 @@ La mise en œuvre de cette action implique également le Laboratoire national d�
 
 Elle repose également sur la contribution d’autres organismes comme l’Association française de normalisation (AFNOR) ou l’Assemblée des chambres françaises de commerce et d’industrie (ACFCI).
 
-### ► Action n° 09 - "Contrôle de la sûreté nucléaire et de la radioprotection"
+- Action n° 09 - "Contrôle de la sûreté nucléaire et de la radioprotection"
 
 Cette action a pour finalité principale d’assurer qu’un haut niveau de protection des personnes et de l’environnement est garanti par les responsables d’activités civiles nucléaires ou à risques radiologiques.
 
@@ -3591,7 +3591,7 @@ Le parc d’installations et d’activités contrôlé par l’ASN est l’un de
 
 L’ASN est également chargée de la veille en radioprotection, ce qui la conduit, avec l’appui de l’Institut de radioprotection et de sûreté nucléaire (IRSN), à organiser la surveillance radiologique de l’environnement et la surveillance des expositions des travailleurs et de la population aux rayonnements ionisants, en particulier les expositions médicales et les expositions au radon.
 
-### ► Action n° 10 - "Prévention des risques naturels et hydrauliques"
+- Action n° 10 - "Prévention des risques naturels et hydrauliques"
 
 La prévention des risques naturels et hydrauliques vise à assurer la sécurité des personnes et des biens face à des catastrophes naturelles que sont les inondations, les submersions marines, les mouvements de terrain, les avalanches, les séismes, les volcans, les feux de forêt, les cyclones et les tempêtes.
 
@@ -3630,7 +3630,7 @@ Les services de l’État s’appuient sur les acteurs locaux qui réalisent les
 
 Les établissements publics sous tutelle ou cotutelle du MTES comme l’IRSTEA, le BRGM, l’INERIS, l’ONF, l’IFSTTAR et Météo France interviennent également dans la mise en œuvre de la politique ainsi que des contractants (associations, partenaires) tels que l’AFPCN, l’AFPS, l’ANENA, le CEPRI.
 
-### ► Action n° 11 - "Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites"
+- Action n° 11 - "Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites"
 
 L’État prend les mesures nécessaires pour que la sécurité des personnes et des biens et la protection de l’environnement soient assurées après l’exploitation minière, en particulier en cas disparition de l’ancien exploitant.
 
@@ -3646,7 +3646,7 @@ Dans une optique de redéveloppement des territoires impactés par l’activité
 
 Enfin, seront poursuivies en 2019 les études environnementales relatives aux dépôts de déchets de l’industrie extractive à la suite de l’inventaire réalisé en 2012 dans le cadre de la directive sur les déchets de l’industrie extractive.
 
-### ► Action n° 12 - "Agence de l'environnement et de la maîtrise de l’énergie (ADEME)"
+- Action n° 12 - "Agence de l'environnement et de la maîtrise de l’énergie (ADEME)"
 
 L’ADEME est un acteur essentiel de la transition écologique et énergétique. Depuis 2014, l’agence bénéficiait pour son financement de l’affectation d’une part du produit de la taxe générale sur les activités polluantes (TGAP).
 
@@ -3682,7 +3682,7 @@ Le programme 190 a pour but de favoriser la recherche dans le développement et 
 
 ### ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 
-### ► Action 11 - "Recherche dans le domaine des risques"
+### Action 11 - "Recherche dans le domaine des risques"
 
 L’INERIS a pour mission la prévention des risques que les activités économiques font peser sur la santé, la sécurité des personnes et des biens ainsi que sur l’environnement.
 
@@ -3697,7 +3697,7 @@ Les travaux de l’INERIS portent en particulier sur la sécurité des batteries
 
 L’institut développe des actions dans la substitution des matières premières pétrochimiques par de la biomasse, sur des projets de bio-raffineries. Il étudie les risques industriels associés à ces nouveaux procédés de production, et contribue ainsi à construire une approche combinée qui prend en compte les impacts réciproques des stratégies de maîtrise des risques et des pollutions liées au développement industriel, et des stratégies d’atténuation et d’adaptation au changement climatique.
 
-### ► Action 12 - "Recherche dans le domaine des transports, de la construction et de l'aménagement"
+- Action 12 - "Recherche dans le domaine des transports, de la construction et de l'aménagement"
 
 Le CSTB a pour mission de garantir la qualité et la sécurité des bâtiments en France. Il porte à ce titre plusieurs actions en matière de prévention en santé.
 
@@ -3709,7 +3709,7 @@ Le CSTB a également axé sa recherche sur l’adaptation de l’environnement b
 
 Le CSTB s’attache à identifier les risques sanitaires pesant sur les individus dont les besoins essentiels ne sont pas satisfaits, y compris en ce qui concerne l’environnement sensoriel (thermique, acoustique, éclairage et qualité de l’air) et à repérer les besoins d’adaptation de l’habitat des seniors fragilisés.
 
-### ► Action 13 - "Recherche partenariale dans le développement et l'aménagement durable"
+- Action 13 - "Recherche partenariale dans le développement et l'aménagement durable"
 
 Les missions de l’ANSES couvrent l’évaluation des risques dans le domaine de l’alimentation, de l’environnement et du travail, en vue d’éclairer les pouvoirs publics dans leur politique sanitaire. Sont notamment prises en compte des thématiques telles que la qualité de l’eau, l’impact des pesticides sur la santé des agriculteurs, la qualité nutritionnelle des aliments, la caractérisation des perturbateurs endocriniens, l’évaluation sanitaire des nanomatériaux ou encore l’intégration des sciences humaines dans la conduite de l’expertise.
 

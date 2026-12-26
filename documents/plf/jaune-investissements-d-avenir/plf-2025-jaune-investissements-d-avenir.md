@@ -376,9 +376,7 @@ A titre d’exemple :
 
 « Décarboner notre industrie » suit notamment le taux de réduction des émissions annuelles par l’industrie (en Mt CO2)
 
-- Le comité de pilotage « Agriculture et agroalimentaire » en charge de l’Objectif 6 « Investir dans une alimentation saine, durable et traçable » suit notamment le taux d'auto-approvisionnement
-
-(TAA) pour l’ensemble des fruits et légumes frais (hors agrumes, exotiques et pommes de terre ;
+- Le comité de pilotage « Agriculture et agroalimentaire » en charge de l’Objectif 6 « Investir dans une alimentation saine, durable et traçable » suit notamment le taux d'auto-approvisionnement (TAA) pour l’ensemble des fruits et légumes frais (hors agrumes, exotiques et pommes de terre ;
 
 en %), l’évolution du volume de bois d’œuvre pour le sciage en feuillus / résineux (en millions de m3 supplémentaires) ou encore le nombre d’arbres plantés.
 
@@ -4851,8 +4849,6 @@ Le tableau infra permet de présenter la répartition des enveloppes relatives a
 | (ii) État d’avancement |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-•
-
 Cette action est clôturée au titre du PIA 1.
 
 - Soutien aux usages, services et contenus numériques innovants (actions 2 et 3)
@@ -5652,8 +5648,6 @@ France 2030
 | 29 décembre 2013 de finances pour 2014. |
 <!-- /tableau -->
 
-•
-
 - Programme 424 :
 
 -Action 01 : Convention du 2 juin 2021 entre l'Etat et l'Agence nationale de la recherche relative au programme d'investissements d'avenir (action « Programmes et équipements prioritaires de recherche ») ;
@@ -5666,18 +5660,18 @@ France 2030
 
 -Action 05 : Accélération de la croissance :
 
-#### ➢ Convention du 10 décembre 2021 entre l'Etat, l'EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au programme d'investissements d'avenir (action « Accélération de la croissance [fonds propres] »), relative au volet « Fonds écotechnologies 2 », avenant du 9 juin 2023 ;
+- Convention du 10 décembre 2021 entre l'Etat, l'EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au programme d'investissements d'avenir (action « Accélération de la croissance [fonds propres] »), relative au volet « Fonds écotechnologies 2 », avenant du 9 juin 2023 ;
 
-#### ➢ Convention du 31 mars 2022 entre l’Etat, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance (fonds propres) » - volet « Société de projets industriels 2 »), avenant du 9 juin 2023 ;
+- Convention du 31 mars 2022 entre l’Etat, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance (fonds propres) » - volet « Société de projets industriels 2 »), avenant du 9 juin 2023 ;
 
-#### ➢ Convention du 2 décembre 2022 entre l’Etat, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance (fonds propres) » - volet « Fonds national de venture industriel – FNVI »), avenant du 9 juin 2023 ;
+- Convention du 2 décembre 2022 entre l’Etat, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance (fonds propres) » - volet « Fonds national de venture industriel – FNVI »), avenant du 9 juin 2023 ;
 
-#### ➢ Convention du 22 août 2023 entre l’Etat, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au Plan France 2030 (action « Accélération de la croissance [fonds propres] »), relative au volet « Fonds Deep Tech » ;
+- Convention du 22 août 2023 entre l’Etat, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au Plan France 2030 (action « Accélération de la croissance [fonds propres] »), relative au volet « Fonds Deep Tech » ;
 
 <!-- p. 196 -->
 <!-- entete-page: 196 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2025 -->
 
-#### ➢ Convention du 8 décembre 2023 entre l’Etat, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance [fonds propres] »), relative au volet « Fonds national d’amorçage n° 3 » ;
+- Convention du 8 décembre 2023 entre l’Etat, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance [fonds propres] »), relative au volet « Fonds national d’amorçage n° 3 » ;
 
 -Action 06 : convention du 16 mars 2022 entre l’Etat, l’ADEME, l’Agence nationale de la
 
@@ -5689,21 +5683,21 @@ France 2030
 
 -Action 02 - Aides à l’innovation « subventions et prêts » :
 
-#### ➢ Convention du 8 avril 2021 entre l'Etat, l'EPIC Bpifrance et la société anonyme Bpifrance relative au programme d'investissements d'avenir (action « Aides à l'innovation bottom-up », volet « Aides guichet ») ;
+- Convention du 8 avril 2021 entre l'Etat, l'EPIC Bpifrance et la société anonyme Bpifrance relative au programme d'investissements d'avenir (action « Aides à l'innovation bottom-up », volet « Aides guichet ») ;
 
-#### ➢ Convention du 14 mai 2021 entre l'Etat, l'EPIC Bpifrance et la société anonyme Bpifrance relative au programme d'investissements d'avenir (action « aides à l'innovation bottom-up », volet « aides nationales ») ; avenant n° 1 du 17 mars 2022 ;
+- Convention du 14 mai 2021 entre l'Etat, l'EPIC Bpifrance et la société anonyme Bpifrance relative au programme d'investissements d'avenir (action « aides à l'innovation bottom-up », volet « aides nationales ») ; avenant n° 1 du 17 mars 2022 ;
 
-#### ➢ Convention du 13 août 2021 entre l’Etat, l’EPIC Bpifrance, la société anonyme Bpifrance et la Caisse des dépôts et consignations relative au programme d’investissements d’avenir (action «Aides à l’innovation “Bottom-up”», volet «PIA régionalisé») ;
+- Convention du 13 août 2021 entre l’Etat, l’EPIC Bpifrance, la société anonyme Bpifrance et la Caisse des dépôts et consignations relative au programme d’investissements d’avenir (action «Aides à l’innovation “Bottom-up”», volet «PIA régionalisé») ;
 
 -Action 03 - Aides à l’innovation « fonds propres » :
 
-#### ➢ Convention du 14 septembre 2022 entre l'Etat, l'EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Aides à l'innovation “bottom-up” (fonds propres) » - volet « Multicap croissance - MC4 »), avenant du 9 juin 2023 ;
+- Convention du 14 septembre 2022 entre l'Etat, l'EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Aides à l'innovation “bottom-up” (fonds propres) » - volet « Multicap croissance - MC4 »), avenant du 9 juin 2023 ;
 
-#### ➢ Convention du 21 avril 2023 entre l’Etat et la Caisse des dépôts et consignations relative au Plan France 2030 (action « Aides à l’innovation “bottom-up” (fonds propres) » - volet « Fonds Métaux critiques ») ;
+- Convention du 21 avril 2023 entre l’Etat et la Caisse des dépôts et consignations relative au Plan France 2030 (action « Aides à l’innovation “bottom-up” (fonds propres) » - volet « Fonds Métaux critiques ») ;
 
-#### ➢ Convention du 31 juillet 2023 entre l’Etat, l’établissement public Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Aides à l’innovation “bottom-up” (fonds propres) » - volet « Scale-up Europe ») ;
+- Convention du 31 juillet 2023 entre l’Etat, l’établissement public Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action « Aides à l’innovation “bottom-up” (fonds propres) » - volet « Scale-up Europe ») ;
 
-#### ➢ Convention du 12 avril 2024 entre l’Etat et la Caisse des dépôts et consignations relative au Plan France 2030 (action « Aides à l’innovation “bottom-up” (fonds propres) », volet « Entrepreneurs du vivant ») ;
+- Convention du 12 avril 2024 entre l’Etat et la Caisse des dépôts et consignations relative au Plan France 2030 (action « Aides à l’innovation “bottom-up” (fonds propres) », volet « Entrepreneurs du vivant ») ;
 
 - Conventions financières :
 

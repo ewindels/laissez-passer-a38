@@ -3194,7 +3194,7 @@ La Cour avait déjà examiné cette question en 2012 et conclu à la
 
 nécessité de placer sous plafond d’emplois les personnels rémunérés sur les crédits du titre 6 (recommandation n° 10 du RRGB pour 2011). Rien ne justifie en effet que des personnels concourant au service public de l’éducation, mais rémunérés sur des crédits d’intervention et employés dans des établissements publics qui ne relèvent pas de la catégorie des opérateurs de l’État, ne soient pas placés sous plafond d’emplois. Les deux solutions proposées par la Cour en 2012 pour résoudre les difficultés techniques et juridiques de mise en œuvre de cette recommandation restent d’actualité en 2013 : – la rémunération des emplois considérés directement par l’État sur titre 2, sur les budgets opérationnels de programme (BOP) académiques ;
 
-– la mise sous plafond spécifique par création d’un troisième plafond qui s’ajouterait aux deux premiers (le plafond État et le plafond opérateurs) pour couvrir les emplois pris en charge par des entités ne relevant pas de la catégorie des opérateurs de l’État.
+- la mise sous plafond spécifique par création d’un troisième plafond qui s’ajouterait aux deux premiers (le plafond État et le plafond opérateurs) pour couvrir les emplois pris en charge par des entités ne relevant pas de la catégorie des opérateurs de l’État.
 
 ### B - Un schéma d’emplois globalement respecté
 

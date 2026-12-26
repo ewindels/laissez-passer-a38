@@ -16751,9 +16751,9 @@ L’étape 2 vise à couvrir le complément d’infrastructures nécessaire à l
 <!-- tableau id=p395-t140 pages=395 -->
 II – CIBLE
 
-| Matériels | Initiale | Actuelle | Raison de la modification › • La LPM 2024-2030 prévoit un parc d’au moins 35 aéronefs en 2030. |
+| Matériels | Initiale | Actuelle | - Raison de la modification ›<br>- La LPM 2024-2030 prévoit un parc d’au moins 35 aéronefs en 2030. |
 | --- | --- | --- | --- |
-| A400M | 50 | 41 | • Le Global Deal A400M a monté la cible à 37 avions à livrer d’ici fin 2028. • Anticipation des livraisons de 4 A400M supplémentaires en 2028 et 2029, passant la cible du programme de 37 à 41 A400M. |
+| A400M | 50 | 41 | - Le Global Deal A400M a monté la cible à 37 avions à livrer d’ici fin 2028.<br>- Anticipation des livraisons de 4 A400M supplémentaires en 2028 et 2029, passant la cible du programme de 37 à 41 A400M. |
 <!-- /tableau -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX

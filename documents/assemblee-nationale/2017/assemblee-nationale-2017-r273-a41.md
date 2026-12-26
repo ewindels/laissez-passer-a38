@@ -43,8 +43,6 @@ Rapporteur Général
 
 Député
 
-——
-
 # ANNEXE N° 41
 
 # SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
@@ -757,7 +755,7 @@ En exécution, l’État a remboursé en 2016 aux caisses de sécurité sociale 
 
 Cet écart important entre la prévision et l’exécution est lié :
 
-# – à un taux de recours plus important qu’estimé initialement ;
+- à un taux de recours plus important qu’estimé initialement ;
 
 - et un élargissement à de nouveaux publics en cours d’année (bénéficiaires de l’AAH, de pensions d’invalidité et de rentes AT-MP, ainsi qu’aux Mahorais depuis le 1er juillet 2016).
 

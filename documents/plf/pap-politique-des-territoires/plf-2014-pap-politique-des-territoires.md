@@ -1452,9 +1452,7 @@ AE et CP ;
 
 - les dépenses d’action sociale, dont les frais de restauration collective (112 000 € en AE et CP) ;
 
-- le remboursement des personnels mis à disposition de la DATAR par des personnes morales autres que l’Etat
-
-(410 000 € en AE et CP). Dépenses diverses : 387 000 € en AE et CP Ces crédits permettent de financer toutes les autres dépenses de la DATAR, notamment les frais de traduction, les frais de publication des avis de publicité et de mise en concurrence dans le cadre de la commande publique, ainsi que les autres dépenses diverses.
+- le remboursement des personnels mis à disposition de la DATAR par des personnes morales autres que l’Etat (410 000 € en AE et CP). Dépenses diverses : 387 000 € en AE et CP Ces crédits permettent de financer toutes les autres dépenses de la DATAR, notamment les frais de traduction, les frais de publication des avis de publicité et de mise en concurrence dans le cadre de la commande publique, ainsi que les autres dépenses diverses.
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2014 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 53 -->
@@ -2067,17 +2065,11 @@ La reconquête de la qualité des eaux constitue un objectif prioritaire de la r
 
 - Axe 1 : Inciter les agriculteurs et les autres acteurs à supprimer les atteintes à l'environnement ;
 
-- Axe 2 : Mesurer l'évolution de la situation environnementale des milieux et faire appliquer les solutions correctives
+- Axe 2 : Mesurer l'évolution de la situation environnementale des milieux et faire appliquer les solutions correctives par l'action réglementaire ;
 
-par l'action réglementaire ;
+- Axe 3 : Améliorer l'évaluation des résultats, développer le retour d'expérience et amplifier la gestion prospective et le pilotage à long terme ;
 
-- Axe 3 : Améliorer l'évaluation des résultats, développer le retour d'expérience et amplifier la gestion prospective et
-
-le pilotage à long terme ;
-
-- Axe 4 : Mettre en œuvre le « plan d’urgence nitrates » sur les neuf bassins versants ayant fait l’objet du
-
-contentieux européen au titre de la qualité de l’eau brute ;
+- Axe 4 : Mettre en œuvre le « plan d’urgence nitrates » sur les neuf bassins versants ayant fait l’objet du contentieux européen au titre de la qualité de l’eau brute ;
 
 - Axe 5 : Lutter contre la prolifération des algues vertes en application du « plan algues vertes » du 5 février 2010.
 
@@ -2244,9 +2236,7 @@ La mise en œuvre de ce plan s’articule autour des axes suivants :
 
 - Axe 2 : Surveiller l’état de santé des populations et améliorer la connaissance des effets sur la santé ;
 
-- Axe 3 : Poursuivre la réduction de l’exposition des populations, assurer la qualité de la production alimentaire
-
-locale et soutenir les agriculteurs, pêcheurs et aquaculteurs ;
+- Axe 3 : Poursuivre la réduction de l’exposition des populations, assurer la qualité de la production alimentaire locale et soutenir les agriculteurs, pêcheurs et aquaculteurs ;
 
 - Axe 4 : Gérer les milieux contaminés et assurer l’information de la population.
 

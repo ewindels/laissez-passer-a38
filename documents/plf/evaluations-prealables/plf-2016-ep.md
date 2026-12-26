@@ -5234,7 +5234,7 @@ L’annexe « voies et moyens » du PLF pour 2016 sera enrichie des données rel
 
 (28) 1° A la première phrase, les mots : « des articles 302 bis Y, 1001 et 1018 A du code général des impôts » sont remplacés par les mots : « de l’article 1001 du code général des impôts et de l’article □□ de la loi n° 2015-□□□□ du
 
-- □ décembre 2015 de finances pour 2016 » et les mots : « d’aide juridictionnelle » sont remplacés par les mots : « d’aide juridique » ;
+- décembre 2015 de finances pour 2016 » et les mots : « d’aide juridictionnelle » sont remplacés par les mots : « d’aide juridique » ;
 
 (29) 2° A la deuxième phrase, les mots : « selon les critères définis au troisième alinéa de l’article 27 de la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique, » sont supprimés.
 
@@ -6184,28 +6184,28 @@ Le compte d’affectation spéciale « Gestion et valorisation des ressources ti
 
 - En recettes (au-delà des versements du budget général et des fonds de concours) :
 
-· le produit des redevances acquittées par les opérateurs privés pour l'utilisation des bandes de fréquences libérées par les ministères affectataires à compter du 1er  janvier 2009 ;
+- le produit des redevances acquittées par les opérateurs privés pour l'utilisation des bandes de fréquences libérées par les ministères affectataires à compter du 1er janvier 2009 ;
 
-· le produit des redevances acquittées par les opérateurs privés pour l'utilisation des bandes de fréquences comprises entre 694 MHz et 790 MHz ;
+- le produit des redevances acquittées par les opérateurs privés pour l'utilisation des bandes de fréquences comprises entre 694 MHz et 790 MHz ;
 
-· le produit de la cession de l'usufruit de tout ou partie des systèmes de communication militaires par satellites de l'État intervenant dans les conditions fixées au II de l'article 61 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010 ;
+- le produit de la cession de l'usufruit de tout ou partie des systèmes de communication militaires par satellites de l'État intervenant dans les conditions fixées au II de l'article 61 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010 ;
 
-· le produit de la cession de l'usufruit de tout ou partie des systèmes de communication radioélectrique des services de l'État, dans les conditions fixées au II de l'article 48 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 ;
+- le produit de la cession de l'usufruit de tout ou partie des systèmes de communication radioélectrique des services de l'État, dans les conditions fixées au II de l'article 48 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 ;
 
-· le produit des redevances d'occupation domaniale résultant d'autorisations d'utilisation de points hauts des réseaux de télécommunication et de transmission des services de l'État.
+- le produit des redevances d'occupation domaniale résultant d'autorisations d'utilisation de points hauts des réseaux de télécommunication et de transmission des services de l'État.
 
 - En dépenses :
 
-· les dépenses d'investissement et de fonctionnement liées aux services de télécommunications utilisant le spectre hertzien ou visant à en améliorer l'utilisation, y compris le transfert de services vers des supports non hertziens ;
+- les dépenses d'investissement et de fonctionnement liées aux services de télécommunications utilisant le spectre hertzien ou visant à en améliorer l'utilisation, y compris le transfert de services vers des supports non hertziens ;
 
-· les dépenses d'investissement et de fonctionnement liées à l'interception ou au traitement des émissions électromagnétiques, à des fins de surveillance ou de renseignement ;
+- les dépenses d'investissement et de fonctionnement liées à l'interception ou au traitement des émissions électromagnétiques, à des fins de surveillance ou de renseignement ;
 
-· les dépenses d'investissement et de fonctionnement destinées à l'acquisition et à la maintenance d'infrastructures, de réseaux, d'applications, de matériels et d'équipements d'information et de communication radioélectriques liées à l'exploitation du réseau ;
+- les dépenses d'investissement et de fonctionnement destinées à l'acquisition et à la maintenance d'infrastructures, de réseaux, d'applications, de matériels et d'équipements d'information et de communication radioélectriques liées à l'exploitation du réseau ;
 
 <!-- p. 150 -->
 <!-- entete-page: 152 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2016 -->
 
-· les versements au profit du budget général pour un montant qui ne peut être inférieur à 15 % du produit des redevances acquittées par les opérateurs privés pour l'utilisation des bandes de fréquences libérées par les ministères affectataires à compter du 1er janvier 2009. Ces versements ne s'appliquent pas au produit des redevances acquittées par les opérateurs privés pour l'utilisation des bandes de fréquences libérées par le ministère de la défense jusqu'au 31 décembre 2019 et par le ministère de l'intérieur jusqu'au 31 décembre 2018 (ces dérogations constituent le régime dit du « retour intégral du produit des redevances au CAS Fréquences »).
+- les versements au profit du budget général pour un montant qui ne peut être inférieur à 15 % du produit des redevances acquittées par les opérateurs privés pour l'utilisation des bandes de fréquences libérées par les ministères affectataires à compter du 1er janvier 2009. Ces versements ne s'appliquent pas au produit des redevances acquittées par les opérateurs privés pour l'utilisation des bandes de fréquences libérées par le ministère de la défense jusqu'au 31 décembre 2019 et par le ministère de l'intérieur jusqu'au 31 décembre 2018 (ces dérogations constituent le régime dit du « retour intégral du produit des redevances au CAS Fréquences »).
 
 Ce CAS a notamment été initialement créé pour financer les dépenses d’investissement du ministère de la défense à partir des recettes issues des cessions de fréquences hertziennes à des opérateurs privés.
 
@@ -15423,7 +15423,7 @@ Cette disposition ne nécessite pas de modalités de suivi particulières.
 
 (15) a) Au 5° du I, les mots : « l’année précédente » sont remplacés par les mots : « en 2014 » et les mots : « du présent code » sont remplacés par les mots : « du présent code, dans sa rédaction antérieure à la loi n° 2015- □□□□ du
 
-- □ décembre 2015 de finances pour 2016, et indexée, à compter de 2014, selon le taux d’évolution de la dotation forfaitaire de la commune définie à l’article L. 2334-7 » ;
+- décembre 2015 de finances pour 2016, et indexée, à compter de 2014, selon le taux d’évolution de la dotation forfaitaire de la commune définie à l’article L. 2334-7 » ;
 
 (16) b) Au septième alinéa du II, les mots : « l’année précédente » sont remplacés par les mots : « en 2015 » et les mots : « du présent code » sont remplacés par les mots : « du présent code, dans sa rédaction antérieure à la loi n° 2015-
 
@@ -15703,7 +15703,7 @@ L. 5211-28 et à l’article L. 5211-29 » ;
 
 (139) « En 2016, le montant de la dotation globale de fonctionnement des établissements publics de coopération intercommunale à fiscalité propre est égal à celui réparti en 2015, minoré de 621 millions d’euros. Le montant réparti en 2015 est égal aux montants de dotation d’intercommunalité et de dotation de compensation répartis en 2015 en application des articles L. 5211-28 et L. 5211-28-1 dans leur rédaction antérieure à la loi n° 2015-□□□□ du
 
-- □ décembre 2015 de finances pour 2016. » ;
+- décembre 2015 de finances pour 2016. » ;
 
 (140) 38° L’article L. 5211-28-1 est abrogé ;
 
@@ -15719,7 +15719,7 @@ L. 5211-28 et à l’article L. 5211-29 » ;
 
 (146) « En 2016, lorsqu’un établissement public de coopération intercommunale à fiscalité propre ne percevait pas de dotation d’intercommunalité en application de l’article L. 5211-28 dans sa rédaction antérieure à la loi n° 2015-□□□□ du
 
-- □ décembre 2015 de finances pour 2016 ou de dotation de compensation en application de l’article L. 5211-28-1 dans sa rédaction antérieure à la même loi de finances pour 2016, sa dotation globale de fonctionnement telle que calculée en application du 1°, du 2° et du 3° du présent I est divisée par deux.
+- décembre 2015 de finances pour 2016 ou de dotation de compensation en application de l’article L. 5211-28-1 dans sa rédaction antérieure à la même loi de finances pour 2016, sa dotation globale de fonctionnement telle que calculée en application du 1°, du 2° et du 3° du présent I est divisée par deux.
 
 (147) « II. - Pour chaque établissement public de coopération intercommunale à fiscalité propre, une attribution par habitant au titre de la dotation globale de fonctionnement telle que définie au I ne peut être ni inférieure à 95 % ni supérieure à 105 % de l’attribution par habitant perçue l’année précédente.
 
@@ -15732,7 +15732,7 @@ L. 5211-28 et à l’article L. 5211-29 » ;
 
 (150) « En 2016, pour l’application des trois précédents alinéas, la dotation globale de fonctionnement à prendre en compte pour 2015 est égale aux montants perçus au titre de la dotation d’intercommunalité et de la dotation de compensation en application des articles L. 5211-28 et L. 5211-28-1 dans leur rédaction antérieure à la loi n° 2015-□□□□ du
 
-- □ décembre 2015 de finances pour 2016.
+- décembre 2015 de finances pour 2016.
 
 (151) « III. - La minoration mentionnée au dernier alinéa de l’article L. 5211-28 est répartie entre les établissements publics de coopération intercommunale à fiscalité propre au prorata des recettes réelles de fonctionnement de leur budget principal, minorées des atténuations de produits, des recettes exceptionnelles et du produit des mises à disposition de personnel facturées dans le cadre de mutualisation de services entre l'établissement public de coopération intercommunale à fiscalité propre et ses communes membres, telles que constatées au 1er janvier de l'année de répartition dans les derniers comptes de gestion disponibles. La minoration ne peut pas excéder 50 % du montant de la dotation globale de fonctionnement calculé en application du II.
 
@@ -16763,9 +16763,7 @@ Concernant la fusion des fonds catastrophes naturelles et du fonds calamités pu
 
 (6) « Les montants perçus en 2014 par les communes appartenant au groupement au titre de leur part de la dotation forfaitaire définie au 3° du I de l'article L. 2334-7 dans sa rédaction antérieure à la loi n° 2015-□□□□ du
 
-- □ décembre 2015 de finances pour 2016 et indexée selon le taux d'évolution de la dotation forfaitaire définie à l'article L. 2334-7 du présent code, hors le montant correspondant à la compensation prévue au 2°bis du II de l'article 1648 B du code général des impôts, dans sa rédaction antérieure à la loi de finances pour 2004 (n° 2003-1311 du 30 décembre 2003), et les montants perçus en 2015 par le groupement au titre de la dotation de compensation prévue à l'article L. 5211-28-1 dans sa rédaction antérieure à la loi n° 2015-□□□□ du □□ décembre 2015 de finances pour 2016 et indexée selon le taux d'évolution de la dotation globale de fonctionnement définie à l'article L. 5211-28 du présent code, hors le montant correspondant à la compensation prévue au
-
-(7) 2° bis du II de l'article 1648 B du code général des impôts, dans sa rédaction antérieure à la loi de finances pour 2004 mentionnée ci-dessus. » ;
+- décembre 2015 de finances pour 2016 et indexée selon le taux d'évolution de la dotation forfaitaire définie à l'article L. 2334-7 du présent code, hors le montant correspondant à la compensation prévue au 2°bis du II de l'article 1648 B du code général des impôts, dans sa rédaction antérieure à la loi de finances pour 2004 (n° 2003-1311 du 30 décembre 2003), et les montants perçus en 2015 par le groupement au titre de la dotation de compensation prévue à l'article L. 5211-28-1 dans sa rédaction antérieure à la loi n° 2015-□□□□ du □□ décembre 2015 de finances pour 2016 et indexée selon le taux d'évolution de la dotation globale de fonctionnement définie à l'article L. 5211-28 du présent code, hors le montant correspondant à la compensation prévue au (7) 2° bis du II de l'article 1648 B du code général des impôts, dans sa rédaction antérieure à la loi de finances pour 2004 mentionnée ci-dessus. » ;
 
 (8) b) Au troisième alinéa, les mots : « du même article L. 2334-7 » sont remplacés par les mots : « de l’article L. 2334-7 dans sa rédaction antérieure à la loi n° 2015-□□□□ du □□ décembre 2015 de finances pour 2016, indexée conformément au premier alinéa du présent 5°» ;
 

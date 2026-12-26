@@ -241,11 +241,11 @@ Source : Cour des comptes à partir de données du ministère des armées
 
 Les programmes bénéficiaires de cette hausse sont, à périmètre constant (déduction faite de la nouvelle répartition des crédits d’infrastructure) :
 
-• principalement le programme 146 - Équipement des forces (+ 13 % par rapport à la LFI 2019), du fait d’une progression de 19 % des CP des programmes à effet majeur (livraisons du sous-marin nucléaire d’attaque Suffren du programme Barracuda,  de véhicules du programme Scorpion, etc.) ;
+- principalement le programme 146 - Équipement des forces (+ 13 % par rapport à la LFI 2019), du fait d’une progression de 19 % des CP des programmes à effet majeur (livraisons du sous-marin nucléaire d’attaque Suffren du programme Barracuda, de véhicules du programme Scorpion, etc.) ;
 
-• puis, le programme 144 – Environnement et prospective de la politique de défense (+ 5 %), pour le financement d’études amont, de contributions internationales accrues à l’agence européenne de défense et à l’institut franco-allemand Saint-Louis, la montée en puissance des services de renseignement ;
+- puis, le programme 144 – Environnement et prospective de la politique de défense (+ 5 %), pour le financement d’études amont, de contributions internationales accrues à l’agence européenne de défense et à l’institut franco-allemand Saint-Louis, la montée en puissance des services de renseignement ;
 
-• enfin, le programme 178 - Préparation et emploi des forces (+4 %), pour la poursuite de la modernisation de l’administration générale et des soutiens communs.
+- enfin, le programme 178 - Préparation et emploi des forces (+4 %), pour la poursuite de la modernisation de l’administration générale et des soutiens communs.
 
 <!-- p. 15 -->
 <!-- entete-page: MISSION DÉFENSE 15 -->

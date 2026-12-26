@@ -60,7 +60,7 @@ Lorsqu’elles sont disponibles, des statistiques provisoires d’émissions pou
 
 ###### Plusieurs jeux de données, présentés sous forme de graphiques dans ce document, sont également téléchargeables sur le site internet du SDES.
 
-— Béatrice Sédillot CHEFFE DU SERVICE DES DONNÉES ET ÉTUDES STATISTIQUES (SDES)
+- Béatrice Sédillot CHEFFE DU SERVICE DES DONNÉES ET ÉTUDES STATISTIQUES (SDES)
 
 <!-- p. 4 -->
 <!-- entete-page: sommaire -->
@@ -226,17 +226,13 @@ Sylviculture
 
 Industrie manufacturière
 
-- 55 %
-
-et construction
+- 55 % et construction
 
 15 %
 
 Usage des bâtiments et activités
 
-- 39 %
-
-résidentiels/tertiaires
+- 39 % résidentiels/tertiaires
 
 9 %
 
@@ -374,7 +370,7 @@ tonnes équivalent CO2 par habitant
 
 ## Quʼest-ce que le changement climatique ?
 
-— L’équilibre climatique est perturbé essentiellement par les émissions de gaz à effet de serre (voir glossaire). Les conclusions de la communauté scientifique, synthétisées par le Giec (voir glossaire), font désormais consensus sur le rôle des activités humaines dans ce changement. De nombreux indicateurs, tels que l’augmentation des températures à la surface de la Terre ou l’élévation du niveau moyen des océans, mettent en évidence un changement du climat depuis le siècle dernier. Une sélection d’observations de ce changement et de ses conséquences sont présentées, à l’échelle du monde puis de la France. Cette partie présente également des projections des conséquences du changement climatique selon différents scénarios.
+- L’équilibre climatique est perturbé essentiellement par les émissions de gaz à effet de serre (voir glossaire). Les conclusions de la communauté scientifique, synthétisées par le Giec (voir glossaire), font désormais consensus sur le rôle des activités humaines dans ce changement. De nombreux indicateurs, tels que l’augmentation des températures à la surface de la Terre ou l’élévation du niveau moyen des océans, mettent en évidence un changement du climat depuis le siècle dernier. Une sélection d’observations de ce changement et de ses conséquences sont présentées, à l’échelle du monde puis de la France. Cette partie présente également des projections des conséquences du changement climatique selon différents scénarios.
 
 <!-- p. 12 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
@@ -915,25 +911,15 @@ Le Giec a publié son premier rapport d’évaluation (AR – Assessment Report)
 
 Un ensemble de cinq scénarios socioéconomiques (SSP – Shared Socioeconomic Pathways) est utilisé dans l’AR6. Ces scénarios correspondent à des évolutions possibles vers différents modèles de société, qui se déclinent en plusieurs trajectoires d’émissions de GES :
 
-- le scénario SSP1 correspond à une évolution vers le développement
+- le scénario SSP1 correspond à une évolution vers le développement durable ;
 
-durable ;
+- le scénario SSP2 envisage une continuité des trajectoires socio- économiques et technologiques actuelles ;
 
-- le scénario SSP2 envisage une continuité des trajectoires socio-
+- dans le scénario SSP3, les politiques se concentrent sur les questions de sécurité nationale et régionale ;
 
-économiques et technologiques actuelles ;
+- le scénario SSP4 correspond à une exacerbation des inégalités mondiales ;
 
-- dans le scénario SSP3, les politiques se concentrent sur les questions
-
-de sécurité nationale et régionale ;
-
-- le scénario SSP4 correspond à une exacerbation des inégalités
-
-mondiales ;
-
-- enfin, le scénario SSP5 illustre un développement fondé sur les énergies
-
-fossiles.
+- enfin, le scénario SSP5 illustre un développement fondé sur les énergies fossiles.
 
 <!-- p. 24 -->
 <!-- entete-page: partie 1 : qu’est-ce que le changement climatique ? -->
@@ -1200,7 +1186,7 @@ En termes d’impact potentiel pour la végétation et les cultures non irrigué
 
 ## Quelles sont les quantités de gaz à effet de serre émises dans le monde ?
 
-— Les émissions de GES liées aux activités humaines (hors UTCATF) représentent l’équivalent de 53 milliards de tonnes de CO2 en 2023, en hausse de 1,9 % par rapport à 2022. Le CO2 d’origine fossile représente les deux tiers de ces émissions. Les émissions mondiales ont progressé de 62 % entre 1990 et 2023, avec des évolutions contrastées selon les pays. La Chine représente 30 % des émissions, les États-Unis 11 % et l’Union européenne 6 %.
+- Les émissions de GES liées aux activités humaines (hors UTCATF) représentent l’équivalent de 53 milliards de tonnes de CO2 en 2023, en hausse de 1,9 % par rapport à 2022. Le CO2 d’origine fossile représente les deux tiers de ces émissions. Les émissions mondiales ont progressé de 62 % entre 1990 et 2023, avec des évolutions contrastées selon les pays. La Chine représente 30 % des émissions, les États-Unis 11 % et l’Union européenne 6 %.
 
 <!-- p. 32 -->
 <!-- entete-page: partie 2 : quelles sont les quantités de gaz à effet de serre émises dans le monde ? -->
@@ -1654,7 +1640,7 @@ Depuis 1990, la quantité de GES émise par unité de PIB a diminué de plus d�
 
 ## Quelles sont les quantités de gaz à effet de serre émises en Europe ?
 
-— En 2023, 3,1 Gt CO2 éq de GES ont été émises sur le territoire de l’Union européenne (hors UTCATF), en diminution de 36 % par rapport à 1990. Pour la première fois, les transports remplacent l’industrie de l’énergie à la place du premier secteur émetteur. Depuis les années 1990, les émissions baissent dans tous les secteurs sauf dans les transports. Du fait du poids de certains pays et d’évolutions économiques contrastées, la contribution à cette baisse est inégalement répartie selon les pays membres.
+- En 2023, 3,1 Gt CO2 éq de GES ont été émises sur le territoire de l’Union européenne (hors UTCATF), en diminution de 36 % par rapport à 1990. Pour la première fois, les transports remplacent l’industrie de l’énergie à la place du premier secteur émetteur. Depuis les années 1990, les émissions baissent dans tous les secteurs sauf dans les transports. Du fait du poids de certains pays et d’évolutions économiques contrastées, la contribution à cette baisse est inégalement répartie selon les pays membres.
 
 <!-- p. 44 -->
 <!-- entete-page: partie 3 : quelles sont les quantités de gaz à effet de serre émises en Europe ? -->
@@ -2004,7 +1990,7 @@ Le total des émissions liées à l’utilisation des terres, au changement d’
 
 ## Comment les émissions de GES se répartissent-elles par secteur en France ?
 
-— En 2024, 369 Mt CO2 éq de gaz à effet de serre ont été émises sur le territoire français (hors UTCATF), en diminution de 32 % par rapport à 1990. Les baisses d’émissions les plus importantes sont observées dans les secteurs de l’énergie et de l’industrie manufacturière et, dans une moindre mesure, dans le résidentiel et le tertiaire. Le secteur des transports est le seul à n’avoir pas connu de réduction de ses émissions entre 1990 et 2024, même si la pandémie de Covid-19 a occasionné une baisse marquée mais conjoncturelle de ses émissions en 2020 et 2021. L’UTCATF (voir glossaire) affiche des émissions négatives, ce qui correspond à une séquestration nette de CO2 par la biomasse et les sols.
+- En 2024, 369 Mt CO2 éq de gaz à effet de serre ont été émises sur le territoire français (hors UTCATF), en diminution de 32 % par rapport à 1990. Les baisses d’émissions les plus importantes sont observées dans les secteurs de l’énergie et de l’industrie manufacturière et, dans une moindre mesure, dans le résidentiel et le tertiaire. Le secteur des transports est le seul à n’avoir pas connu de réduction de ses émissions entre 1990 et 2024, même si la pandémie de Covid-19 a occasionné une baisse marquée mais conjoncturelle de ses émissions en 2020 et 2021. L’UTCATF (voir glossaire) affiche des émissions négatives, ce qui correspond à une séquestration nette de CO2 par la biomasse et les sols.
 
 <!-- p. 52 -->
 <!-- entete-page: partie 4 : comment les émissions de GES se répartissent-elles par secteur en France ? -->
@@ -2522,7 +2508,7 @@ La gestion des déchets émet principalement du méthane lors de la décompositi
 
 ## Quel est le niveau de lʼempreinte carbone dans le monde et en France ?
 
-— L’empreinte carbone permet de rendre compte des émissions de GES émises sur le territoire national ou à l’étranger pour satisfaire la demande finale intérieure française. En 2024, l’empreinte carbone de la France est estimée à 563 Mt CO2 éq, soit 8,2 t de CO2 éq par habitant, en baisse de 3,4 % par rapport à 2023. Les émissions importées représentent 50 % de l’empreinte carbone, expliquant son niveau bien plus élevé que les seules émissions sur le territoire national (369 Mt CO2 éq).
+- L’empreinte carbone permet de rendre compte des émissions de GES émises sur le territoire national ou à l’étranger pour satisfaire la demande finale intérieure française. En 2024, l’empreinte carbone de la France est estimée à 563 Mt CO2 éq, soit 8,2 t de CO2 éq par habitant, en baisse de 3,4 % par rapport à 2023. Les émissions importées représentent 50 % de l’empreinte carbone, expliquant son niveau bien plus élevé que les seules émissions sur le territoire national (369 Mt CO2 éq).
 
 Avertissement : par rapport à la publication de l’année précédente, le niveau de l’empreinte carbone est revu à la baisse, sans que cela affecte significativement les évolutions interannuelles. Cette révision provient de la mise à jour des données économiques mondiales (tableaux internationaux entrées-sorties) produites par l’organisme statistique européen Eurostat.
 
@@ -2534,13 +2520,9 @@ Avertissement : par rapport à la publication de l’année précédente, le niv
 
 Deux méthodes complémentaires permettent d’apprécier les pressions d’un pays sur le climat :
 
-- Les inventaires nationaux (approche territoriale) comptabilisent des
+- Les inventaires nationaux (approche territoriale) comptabilisent des quantités de GES physiquement émises à l’intérieur du pays par les ménages (voitures et logements) et les activités économiques (consommation d’énergie fossile, procédés industriels et émissions de l’agriculture). Les données issues des inventaires, élaborés chaque année pour répondre aux normes de la CCNUCC, sont les plus courantes et celles actuellement privilégiées pour les comparaisons internationales.
 
-quantités de GES physiquement émises à l’intérieur du pays par les ménages (voitures et logements) et les activités économiques (consommation d’énergie fossile, procédés industriels et émissions de l’agriculture). Les données issues des inventaires, élaborés chaque année pour répondre aux normes de la CCNUCC, sont les plus courantes et celles actuellement privilégiées pour les comparaisons internationales.
-
-- L’empreinte carbone est une estimation des émissions de GES induites
-
-par la demande finale intérieure du pays (consommation finale et investissements). L’empreinte est constituée des émissions directes des ménages (logements et véhicules), des émissions de la production nationale (hors exportations) et des émissions des activités économiques étrangères dont la production est destinée aux importations du pays.
+- L’empreinte carbone est une estimation des émissions de GES induites par la demande finale intérieure du pays (consommation finale et investissements). L’empreinte est constituée des émissions directes des ménages (logements et véhicules), des émissions de la production nationale (hors exportations) et des émissions des activités économiques étrangères dont la production est destinée aux importations du pays.
 
 <!-- p. 67 -->
 <!-- entete-page: partie 5 : quel est le niveau de l'empreinte carbone dans le monde et en France ? -->
@@ -2815,7 +2797,7 @@ Se déplacer, se nourrir et se loger agrègent 68 % des émissions de GES de l�
 
 ## Quelles politiques climatiques dans le monde, en Europe et en France ?
 
-— La COP21 a abouti en décembre 2015 à l’adoption de l’Accord de Paris, qui fixe des objectifs de long terme pour l’atténuation et l’adaptation et implique la définition de politiques nationales par les pays développés et en développement. L’Union européenne s’est fixé un objectif de réduction de ses émissions nettes (émissions moins absorption) d’au moins 55 % entre 1990 et 2030 et s’est engagée à atteindre la neutralité climatique au plus tard en 2050. La France s’est dotée d’une stratégie nationale bas-carbone et de budgets carbone afin de mettre en oeuvre la transition vers une économie sobre en GES. Elle se prépare également à un réchauffement de 4° C d’ici 2100 par rapport aux niveaux préindustriels à travers un plan national d’adaptation au changement climatique.
+- La COP21 a abouti en décembre 2015 à l’adoption de l’Accord de Paris, qui fixe des objectifs de long terme pour l’atténuation et l’adaptation et implique la définition de politiques nationales par les pays développés et en développement. L’Union européenne s’est fixé un objectif de réduction de ses émissions nettes (émissions moins absorption) d’au moins 55 % entre 1990 et 2030 et s’est engagée à atteindre la neutralité climatique au plus tard en 2050. La France s’est dotée d’une stratégie nationale bas-carbone et de budgets carbone afin de mettre en oeuvre la transition vers une économie sobre en GES. Elle se prépare également à un réchauffement de 4° C d’ici 2100 par rapport aux niveaux préindustriels à travers un plan national d’adaptation au changement climatique.
 
 <!-- p. 74 -->
 <!-- entete-page: partie 6 : quelles politiques climatiques dans le monde, en Europe et en France ? -->
@@ -2907,9 +2889,7 @@ Le système d’échange européen couvre 40 % des émissions de GES de l’Uni
 
 ÉVOLUTION DU CADRE POUR LE CLIMAT ET LʼÉNERGIE 2030 Dans le cadre du pacte vert pour l’Europe et de la Loi européenne pour le climat (juin 2021), l’Union européenne s’est fixé l’objectif d’atteindre la neutralité climatique au plus tard en 2050 et s’est engagée pour cela à rehausser son objectif de réduction de ses émissions nettes de GES d’au moins 55 % en 2030 par rapport à 1990 (au lieu d’au moins 40 % précédemment). Pour ce faire, le Parlement européen et le Conseil de l’Union européenne ont adopté des objectifs sectoriels plus ambitieux que ceux définis lors de la révision de 2018 du cadre d’actions en matière d’énergie :
 
-- objectif de 42,5 % d’énergies renouvelables (avec un objectif indicatif
-
-supplémentaire de 2,5 % qui permettrait d’atteindre 45 %) dans la consommation énergétique finale brute (32 % précédemment) - (voir Les énergies renouvelables en France en 2024 dans le cadre du suivi de la directive (UE) 2018/2001) ;
+- objectif de 42,5 % d’énergies renouvelables (avec un objectif indicatif supplémentaire de 2,5 % qui permettrait d’atteindre 45 %) dans la consommation énergétique finale brute (32 % précédemment) - (voir Les énergies renouvelables en France en 2024 dans le cadre du suivi de la directive (UE) 2018/2001) ;
 
 - diminution d’au moins 38 % de la consommation d’énergie finale et de
 
@@ -3079,11 +3059,7 @@ Note : la flèche bleue correspond à l’évolution des émissions de GES par r
 
 - 24,5 %
 
-- 40,6 %
-
-en 2020
-
-en 2030
+- 40,6 % en 2020 en 2030
 
 1990 1995 2000 2005 2010 2015 2020 2025 2030
 
@@ -3267,7 +3243,7 @@ Les données relatives au climat futur selon la TRACC sont progressivement amél
 
 # Annexes
 
-— Les différents formats dʼinventaire de GES — Quelques facteurs dʼémissions — Glossaire — Sites utiles
+- Les différents formats dʼinventaire de GES — Quelques facteurs dʼémissions — Glossaire — Sites utiles
 
 <!-- p. 88 -->
 <!-- entete-page: annexes -->
@@ -3430,13 +3406,9 @@ PIB : produit intérieur brut. Mesure de la richesse créée par un pays sur une
 
 PRG : pouvoir ou potentiel de réchauffement global. Permet, sur une période donnée, de comparer les contributions de différents gaz à effet de serre sur le réchauffement global. Il convient de noter que les PRG à 100 ans des divers GES ont varié au fil des rapports du Giec. Cela est normal, car les PRG, qui reflètent des effets comparés à celui du CO2, sont en effet dépendants :
 
-- des concentrations des divers gaz à effet de serre déjà présents dans
+- des concentrations des divers gaz à effet de serre déjà présents dans l’atmosphère ;
 
-l’atmosphère ;
-
-- des cycles naturels des gaz considérés, qui conditionnent leur rythme
-
-d’épuration de l’atmosphère, et donc leur « durée de vie » dans l’air. Les PRG utilisés dans les parties 2, 3 et 4 pour passer en CO2 éq à partir des données CO2, CH4 et N2O se basent sur les PRG à 100 ans de l’AR5 du Giec.
+- des cycles naturels des gaz considérés, qui conditionnent leur rythme d’épuration de l’atmosphère, et donc leur « durée de vie » dans l’air. Les PRG utilisés dans les parties 2, 3 et 4 pour passer en CO2 éq à partir des données CO2, CH4 et N2O se basent sur les PRG à 100 ans de l’AR5 du Giec.
 
 Procédés industriels : catégorie regroupant les émissions de gaz à effet de serre des procédés industriels associés à des transformations chimiques ou physiques autres que la combustion d’énergie, telles que la décarbonation lors de la production du ciment.
 

@@ -115,7 +115,7 @@ dépenses fiscales :
 
 ###### Principaux opérateurs :
 
-###### • Agence nationale de l’habitat (ANAH) • Agence nationale de contrôle du logement social (ANCOLS ) • Caisse de garantie du logement locatif social ( CGLLS )
+- Agence nationale de l’habitat (ANAH) • Agence nationale de contrôle du logement social (ANCOLS ) • Caisse de garantie du logement locatif social ( CGLLS )
 
 Plafonds d'emploi et exécution en ETPT pour l’État et ses opérateurs :
 

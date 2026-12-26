@@ -2040,13 +2040,13 @@ Encadré 8 : La définition de l’alimentation ultra-transformée en Colombie
 | La Colombie est le premier pays à avoir mis en place en 2022 des taxes ciblant les aliments ultra-transformés (Ley 2277 — |
 | --- |
 | Impuesto Saludable a Bebidas y Alimentos Ultra-Procesados63). Le texte établit une définition de l’alimentation ultra-transformée sur la base de trois paramètres : |
-| › • Processus de fabrication : produits fabriqués industriellement à partir de substances dérivées d’aliments (graisses, huiles, sucre, amidons) ou synthétisées à partir d’autres sources organiques (hydrogénation des corps gras, hydrolyse de protéines, traitement des amidons). |
-| › • Présence d’additifs (agents gélifiants, colorants artificiels, édulcorants, émulsifiants, épaississants, agents moussants, stabilisants, « exhausteurs de goût », tels que les aromatiques et les agents de saveur, conservateurs, arômes et solvants) et de produits qui ajoutent de la couleur, du goût et de la texture. |
-| › • Forte quantité de sucres ajoutés, de graisses totales, de graisses saturées et de sodium, et faible quantité de protéines, de fibres alimentaires, de minéraux et de vitamines, par rapport aux produits, plats et aliments non transformés ou peu transformés. |
+| › Processus de fabrication : produits fabriqués industriellement à partir de substances dérivées d’aliments (graisses, huiles, sucre, amidons) ou synthétisées à partir d’autres sources organiques (hydrogénation des corps gras, hydrolyse de protéines, traitement des amidons). |
+| › Présence d’additifs (agents gélifiants, colorants artificiels, édulcorants, émulsifiants, épaississants, agents moussants, stabilisants, « exhausteurs de goût », tels que les aromatiques et les agents de saveur, conservateurs, arômes et solvants) et de produits qui ajoutent de la couleur, du goût et de la texture. |
+| › Forte quantité de sucres ajoutés, de graisses totales, de graisses saturées et de sodium, et faible quantité de protéines, de fibres alimentaires, de minéraux et de vitamines, par rapport aux produits, plats et aliments non transformés ou peu transformés. |
 | La loi cible les produits alimentaires ultra-transformés contenant des sucres, du sel/sodium et/ou des matières grasses ajoutés, et dont la teneur indiquée sur l’étiquetage nutritionnel dépasse l’une des valeurs suivantes : |
-| › • 1 mg de sodium par 1 kcal et/ou supérieur à 300 mg de sodium pour 100 g ; |
-| › • 10 % de l’apport énergétique total provenant des sucres libres ; |
-| › • 10 % de l’apport énergétique total provenant des graisses saturées. |
+| › 1 mg de sodium par 1 kcal et/ou supérieur à 300 mg de sodium pour 100 g ; |
+| › 10 % de l’apport énergétique total provenant des sucres libres ; |
+| › 10 % de l’apport énergétique total provenant des graisses saturées. |
 | › Les catégories d’aliments ultra-transformés concernées comprennent les produits laitiers sucrés, les saucisses et charcuteries, les chocolats et confiseries, les snacks, les produits de boulangerie, les céréales du petit-déjeuner, les fruits et légumes en conserve contenant des matières grasses, du sucre ou du sel ajoutés, les confitures, gelées et marmelades, ainsi que les sauces, condiments et assaisonnements. Certaines catégories sont exemptées, notamment des aliments traditionnels colombiens, tels que l’arequipe ou dulce de leche (confiture de lait), le salchichón (saucisse), l’oblea (fine gaufrette ronde) et le bocadillo (pâte de goyave). |
 | Un système d’étiquetage est adossé à cette taxe. |
 <!-- /tableau -->
@@ -7554,7 +7554,7 @@ Tableau 52 : Belgique – Pathologies ouvrant droit à un taux de remboursement 
 
 | Pathologies « lourdes » - Liste E | Pathologies « aiguës » - Liste Fa | Pathologies « chroniques » - Liste Fb |
 | --- | --- | --- |
-| • Paralysie périphérique étendue (monoplégie, syndrome de Guillain-Barré) • Affections neurologiques centrales de caractère évolutif avec déficit moteur étendu (sclérose en plaques, maladie de Parkinson, sclérose latérale amyotrophique, etc.) • Séquelles motrices étendues d’origine encéphalique ou médullaire (hémiplégie, spina bifida, syndrome cérébelleux, etc.) • Suites de brûlures graves • Perte fonctionnelle • Pied bot varus équin chez l’enfant de moins de 2 ans • Dysfonction articulaire grave • Polyarthrites chroniques inflammatoires d’origine immunitaire • Myopathies • Mucoviscidose ou dyskinésie ciliaire bronchiale • Lymphœdème • Anomalie structurelle du système locomoteur | • Post-intervention de chirurgie orthopédique ou neurochirurgie • Post-soins intensifs néonataux • Insuffisance respiratoire < 16 ans à la suite d’infections récidivantes • Orthopédie/traumatologie : fractures du bassin, de la rotule, du tibia, du coude, luxations, entorses graves avec rupture de ligaments • Déficit moteur et invalidité à la suite d’une mononeuropathie, polyneuropathie motrice ou mixte ou d’une myopathie induite par médication ou contact avec des substances toxiques • Capsulite rétractile • Rééducation uro-, gynéco–, colo- ou proctologique • Rééducation postopératoire du dysfonctionnement sphinctérien • Pathologies fonctionnelles pour les enfants de moins de 16 ans • Syndrome douloureux régional complexe • Polytraumatismes avec répercussions fonctionnelles • Post-interventions de stomatologie… | • Rééducation fonctionnelle de la marche pour les personnes de plus de 65 ans à risque de récidive de chute • Troubles du développement psychomoteur chez les enfants de moins de 16 ans • Insuffisance respiratoire en cas d’oxygénothérapie de longue durée à domicile ou en cas de respiration artificielle à domicile • Polyneuropathie chronique • Syndrome de fatigue chronique / encéphalomyélite myalgique • Syndrome fibromyalgique • Dystonie cervicale primaire |
+| Paralysie périphérique étendue (monoplégie, syndrome de Guillain-Barré) • Affections neurologiques centrales de caractère évolutif avec déficit moteur étendu (sclérose en plaques, maladie de Parkinson, sclérose latérale amyotrophique, etc.) • Séquelles motrices étendues d’origine encéphalique ou médullaire (hémiplégie, spina bifida, syndrome cérébelleux, etc.) • Suites de brûlures graves • Perte fonctionnelle • Pied bot varus équin chez l’enfant de moins de 2 ans • Dysfonction articulaire grave • Polyarthrites chroniques inflammatoires d’origine immunitaire • Myopathies • Mucoviscidose ou dyskinésie ciliaire bronchiale • Lymphœdème • Anomalie structurelle du système locomoteur | - Post-intervention de chirurgie orthopédique ou neurochirurgie<br>- Post-soins intensifs néonataux<br>- Insuffisance respiratoire < 16 ans à la suite d’infections récidivantes<br>- Orthopédie/traumatologie : fractures du bassin, de la rotule, du tibia, du coude, luxations, entorses graves avec rupture de ligaments<br>- Déficit moteur et invalidité à la suite d’une mononeuropathie, polyneuropathie motrice ou mixte ou d’une myopathie induite par médication ou contact avec des substances toxiques<br>- Capsulite rétractile<br>- Rééducation uro-, gynéco–, colo- ou proctologique<br>- Rééducation postopératoire du dysfonctionnement sphinctérien<br>- Pathologies fonctionnelles pour les enfants de moins de 16 ans<br>- Syndrome douloureux régional complexe<br>- Polytraumatismes avec répercussions fonctionnelles<br>- Post-interventions de stomatologie… | - Rééducation fonctionnelle de la marche pour les personnes de plus de 65 ans à risque de récidive de chute<br>- Troubles du développement psychomoteur chez les enfants de moins de 16 ans<br>- Insuffisance respiratoire en cas d’oxygénothérapie de longue durée à domicile ou en cas de respiration artificielle à domicile<br>- Polyneuropathie chronique<br>- Syndrome de fatigue chronique / encéphalomyélite myalgique<br>- Syndrome fibromyalgique<br>- Dystonie cervicale primaire |
 <!-- /tableau -->
 
 Source : Institut national d’assurance maladie-invalidité (INAMI, Belgique), 2026.
@@ -8039,9 +8039,9 @@ reprise plus rapide du travail
 | (TMS) ou psychosociaux (RPS). L’objectif est simple : intervenir tôt, avant que l’arrêt ne s’installe dans la durée, et mieux coordonner l’ensemble des acteurs autour d’un même objectif, à savoir la reprise du travail. |
 | Le cœur du dispositif repose sur une action simultanée auprès de tous les acteurs concernés (assuré, prescripteur, employeur |
 | / médecine du travail) pour garantir un niveau d’information partagé et éviter les renvois de responsabilité : |
-| › • l’assuré reçoit un courrier de sensibilisation après deux à trois mois d’arrêt l’invitant à anticiper sa reprise, à se rapprocher de son médecin du travail et, si nécessaire, à bénéficier de l’accompagnement du service social (soutien psychosocial, intermédiation avec l’employeur, solutions de maintien en emploi) ; |
-| › • le médecin prescripteur est invité à mettre fin à l’arrêt dès la guérison ou la consolidation, à orienter son patient vers une visite de préreprise auprès du service de prévention et de santé au travail (SPST) – un modèle de courrier de liaison lui sera fourni – et à rédiger le certificat médical final, acte clé qui déclenche l’évaluation de l’incapacité permanente et l’ouverture éventuelle d’une rente (ou d’un capital) en cas de séquelles ; |
-| › • l’employeur et le médecin du travail sont également informés, dans toute la mesure du possible, par courrier. |
+| › l’assuré reçoit un courrier de sensibilisation après deux à trois mois d’arrêt l’invitant à anticiper sa reprise, à se rapprocher de son médecin du travail et, si nécessaire, à bénéficier de l’accompagnement du service social (soutien psychosocial, intermédiation avec l’employeur, solutions de maintien en emploi) ; |
+| › le médecin prescripteur est invité à mettre fin à l’arrêt dès la guérison ou la consolidation, à orienter son patient vers une visite de préreprise auprès du service de prévention et de santé au travail (SPST) – un modèle de courrier de liaison lui sera fourni – et à rédiger le certificat médical final, acte clé qui déclenche l’évaluation de l’incapacité permanente et l’ouverture éventuelle d’une rente (ou d’un capital) en cas de séquelles ; |
+| › l’employeur et le médecin du travail sont également informés, dans toute la mesure du possible, par courrier. |
 | Cette démarche concertée entre les acteurs doit permettre, lorsque cela est possible, une reprise adaptée du travail. |
 <!-- /tableau -->
 
@@ -9825,7 +9825,7 @@ Sur la forme, Force Ouvrière salue la qualité du travail réalisé à travers 
 
 ###### Sur le fond, le rapport présente 40 propositions structurées autour de grandes thématiques :
 
-###### ▪ Soutenabilité des dépenses de l’assurance maladie à l’horizon 2030
+- Soutenabilité des dépenses de l’assurance maladie à l’horizon 2030
 
 ###### FO regrette que le document mette davantage l’accent sur les charges que sur les produits, et que les pistes d’économies identifiées, estimées à 3,9 milliards d’euros, reposent sur des mesures structurantes dont la présentation tardive interroge.
 
@@ -9845,17 +9845,17 @@ FO conteste ces transferts de charges constants vers les complémentaires. La cr
 
 ###### ///////// //////////// Contribution Force Ouvrière /////////
 
-###### ▪ Sur la prévention, considérée comme la bataille de la décennie
+- Sur la prévention, considérée comme la bataille de la décennie
 
 ###### ⇒ Dans l’hexagone ✓ Rendre le Nutri-Score obligatoire et y ajouter une information sur le caractère ultra transformé du produit
 
 ###### Pour FO, rendre le nutri-score obligatoire irait dans le sens d’une meilleure information des consommateurs, afin d’être mieux à même d’être acteurs de la prévention de leur santé. S’agissant là encore des recettes une réflexion doit s’engager sur les aliments transformés.
 
-###### ✓ Interdire la vente de cigarettes à toute personne née après 2009 et en parallèle réguler les ventes frontalières en lien étroit avec l’Union Européenne.
+- Interdire la vente de cigarettes à toute personne née après 2009 et en parallèle réguler les ventes frontalières en lien étroit avec l’Union Européenne.
 
 ###### Pour FO, cette proposition va dans le sens d’une éradication du tabagisme pour les nouvelles générations « sans tabac ». Ces dernières années, la diminution de la consommation de tabac chez les jeunes a été moins forte que précédemment.
 
-###### ✓ Confier la réalisation de la spirométrie aux infirmiers au sein des structures d’exercice coordonné pour en faire un point d’entrée du dépistage précoce de la BPCO
+- Confier la réalisation de la spirométrie aux infirmiers au sein des structures d’exercice coordonné pour en faire un point d’entrée du dépistage précoce de la BPCO
 
 ###### FO soutient le renforcement du dépistage précoce de la BPCO et rappelle que la prévention doit être considérée comme un investissement.
 
@@ -9867,7 +9867,7 @@ Il a été constaté que les DROM présentent des indicateurs de santé plus dé
 
 ###### A ce titre des propositions mises en exergue dans le rapport charges et produits sont partagées par FO. Nous avons indiqué quelques points faibles dans nos contributions ainsi que quelques propositions transversales qui peuvent servir au prochain rapport
 
-###### ▪ Sur la deprescription et le médicament
+###### Sur la deprescription et le médicament
 
 ###### Plusieurs propositions ont été faites à savoir :
 
@@ -9899,7 +9899,7 @@ FO considère que c’est un moment particulièrement opportun, et dans ce cadre
 
 ###### Enfin d’une manière générale la déprescription doit s’inscrire dans une logique de décision médicale partagée fondée sur l’intérêt et l’information du patient.
 
-###### ▪ Parcours des personnes âgées
+###### Parcours des personnes âgées
 
 ###### FO soutient le renforcement de la prévention chez les personnes âgées en mettant l’accent sur la vaccination, la santé mentale et le dépistage précoce. Toutefois, nous avons déploré que la santé
 
@@ -9917,17 +9917,17 @@ Et le dispositif Mon soutien psy est actuellement réservé aux personnes souffr
 
 ###### FO demande que la politique conventionnelle intègre la question de la gériatrie et la prise en charge des personnes âgées.
 
-###### ▪ Engagement Patients
+###### Engagement Patients
 
 FO a indiqué que les propositions sont en cohérence avec les principes de médecine personnalisée, de pertinence des soins et d'efficience, à condition que la réduction ou l'adaptation des traitements soit fondée sur des preuves scientifiques solides et n'entraîne aucune perte de chance pour les patients.
 
 ###### Dans ce cadre nous avons proposé que les acteurs de terrain soient légitimes pour contribuer à la construction en vue de favoriser une culture d’apprentissage collectif dont le but de construire une synergie avec les savoirs scientifiques.
 
-###### ▪ La financiarisation du monde de la santé
+###### La financiarisation du monde de la santé
 
 ###### Pour FO la Santé n’est pas un marché comme les autres et qu’elle obéit à d’autres critères que la seule rémunération des actionnaires. Dans ce cadre, nous avons fait plusieurs propositions notamment :
 
-###### ✓ Un plafond de participation dans les investisseurs privés à but lucratif, ✓ Encadrer le « Sale et Leaseback » car des loyers trop importants fragilisent l’établissement de santé et son objet social, eu égard à la crise que traverse les établissements de personnes dépendantes.
+- Un plafond de participation dans les investisseurs privés à but lucratif, ✓ Encadrer le « Sale et Leaseback » car des loyers trop importants fragilisent l’établissement de santé et son objet social, eu égard à la crise que traverse les établissements de personnes dépendantes.
 
 Il est peut-être un peu difficile d’aborder la question des rémunérations des PS dans un chapitre lié à la financiarisation mais il faut aborder cette question quand nous voyons les augmentations très sensibles des marges de certains professionnels de santé qui ressemblent quelques fois à de véritables rentes de situation. De plus les pratiques tarifaires de certaines professions dont le
 
@@ -9939,13 +9939,13 @@ Il est peut-être un peu difficile d’aborder la question des rémunérations d
 
 ###### dépassement d’honoraires n’est plus une option extra-ordinaire mais un principe de rémunération, pèse profondément sur le ticket modérateur.
 
-###### ▪ Parcours de soins dans les DROM
+###### Parcours de soins dans les DROM
 
 FO soutient les propositions visant à renforcer la prévention et l’accès aux soins dans les DROM, notamment à travers un plan diabète inspiré de l’expérience réunionnaise, le développement de Mon soutien Psy, le renforcement de la télémédecine et une meilleure adhésion des psychologues au dispositif.
 
 ###### Dans ce cadre, FO préconise de renforcer la coopération entre l’Assurance maladie obligatoire, les complémentaires santé, les ARS et les CGSS/CSS, notamment par la création de groupements de coopération sanitaire pour mutualiser les moyens en matière de prévention et d’accès aux soins.
 
-###### ▪ Activités hospitalières
+###### Activités hospitalières
 
 ###### Il est constaté que la prise en charge des patients s’est complexifiée, ce qui suppose de mobiliser davantage des ressources (financières, humaines, Etc..).
 
@@ -9953,7 +9953,7 @@ FO soutient les propositions visant à renforcer la prévention et l’accès au
 
 ###### FO a donc proposé une cartographie très fine des hôpitaux pour mieux optimiser les dotations.
 
-###### ▪ IJ ATMP
+###### IJ ATMP
 
 ###### FO ajoute aux propositions existantes :
 
@@ -10179,13 +10179,13 @@ La CFE-CGC insiste également sur la nécessité de mieux connaître les donnée
 
 - Mettre en place un suivi annuel des propositions des rapports Charges et Produits précédents, en distinguant les mesures mises en œuvre, abandonnées, différées ou reprises.
 
-###### • Exiger, pour chaque mesure d’économie, une évaluation de l’impact sur l’Assurance maladie, les complémentaires santé, les assurés, les professionnels et l’accès aux soins.
+- Exiger, pour chaque mesure d’économie, une évaluation de l’impact sur l’Assurance maladie, les complémentaires santé, les assurés, les professionnels et l’accès aux soins.
 
-###### • Refuser toute mesure qui consisterait à transférer la dépense vers les complémentaires, les familles ou les assurés, sans gain réel pour le système de santé.
+- Refuser toute mesure qui consisterait à transférer la dépense vers les complémentaires, les familles ou les assurés, sans gain réel pour le système de santé.
 
 - Développer des parcours renforcés pour les patients polypathologiques, avec coordination ville-hôpital-médico-social, un référent identifié et des indicateurs de qualité.
 
-###### • Préserver le dispositif des ALD contre toute remise en cause strictement budgétaire ; toute évolution doit viser l’amélioration du suivi et non la réduction des droits.
+- Préserver le dispositif des ALD contre toute remise en cause strictement budgétaire ; toute évolution doit viser l’amélioration du suivi et non la réduction des droits.
 
 6
 
@@ -10209,7 +10209,7 @@ La CFE-CGC insiste également sur la nécessité de mieux connaître les donnée
 
 - Déployer une trajectoire spécifique pour les DROM, fondée sur la prévention, l’accès aux soins, l’attractivité des professionnels et une programmation budgétaire pluriannuelle.
 
-###### • Favoriser le développement des expérimentations, à l’image du programme ICOPE (Integrated Care for Older People conçu par l’OMS).
+- Favoriser le développement des expérimentations, à l’image du programme ICOPE (Integrated Care for Older People conçu par l’OMS).
 
 La CFE-CGC considère que la soutenabilité de l’Assurance Maladie ne se construira pas contre les assurés, mais par une meilleure organisation du système de soins, une prévention réellement financée, une régulation plus ferme des acteurs économiques, une attention constante à l’accès aux soins et une politique de santé adaptée aux réalités sociales et territoriales.
 
@@ -10927,21 +10927,21 @@ Les analyses consacrées aux départements et régions d'outre-mer constituent l
 
 ###### Pour l’UNSA il faut notamment :
 
-###### • Réviser de la loi Lurel afin d'aligner la teneur en sucre des produits commercialisés et/ou fabriqués dans les DROM sur les normes applicables dans l'Hexagone ;
+- Réviser de la loi Lurel afin d'aligner la teneur en sucre des produits commercialisés et/ou fabriqués dans les DROM sur les normes applicables dans l'Hexagone ;
 
-###### • Creer des plateformes de biologie médicale permettant de réaliser localement les analyses liées au dépistage organisé du cancer colorectal ;
+- Creer des plateformes de biologie médicale permettant de réaliser localement les analyses liées au dépistage organisé du cancer colorectal ;
 
-###### • Prendre en charge intégrale de la vaccination contre la leptospirose, accompagnée d'une diversification des professionnels habilités à vacciner ;
+- Prendre en charge intégrale de la vaccination contre la leptospirose, accompagnée d'une diversification des professionnels habilités à vacciner ;
 
-###### • Renforcer des actions de prévention et de dépistage du VIH ainsi que l'amélioration de l'accès à la PrEP ;
+- Renforcer des actions de prévention et de dépistage du VIH ainsi que l'amélioration de l'accès à la PrEP ;
 
 3
 
 <!-- p. 337 -->
 
-###### • Développer des équipes mobiles de santé mentale afin de mieux répondre aux besoins des populations les plus fragiles ;
+- Développer des équipes mobiles de santé mentale afin de mieux répondre aux besoins des populations les plus fragiles ;
 
-###### • Améliorer la couverture numérique permettant le développement de la télémédecine, l’accès aux services numériques de l'Assurance maladie tel qu’Améli ou Mon espace santé.
+- Améliorer la couverture numérique permettant le développement de la télémédecine, l’accès aux services numériques de l'Assurance maladie tel qu’Améli ou Mon espace santé.
 
 Ces propositions ne pourront produire leurs effets que si elles s’inscrivent dans une stratégie globale de réduction des inégalités territoriales. Pour l’UNSA, les DROM doivent désormais être considérés comme une priorité nationale de santé publique. Chaque assuré doit pouvoir bénéficier d'un accès comparable à la prévention, aux soins, aux innovations thérapeutiques et aux outils numériques, quel que soit son territoire de résidence.
 

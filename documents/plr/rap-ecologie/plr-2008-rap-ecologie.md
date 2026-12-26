@@ -9453,9 +9453,7 @@ A ces chiffres, il convient d’ajouter :
 
 - un report d’AE techniques réservées à la voirie primaire de 15 438 436 € ;
 
-- un retrait d’AE techniques de 6 721 904 € dû à la clôture d’opérations de voirie primaire devenues caduques
-
-(857 441 €) et à la sortie du périmètre budgétaire d’opérations de gestion du patrimoine foncier de l’Etat, dorénavant financées par le CAS immobilier (5 864 463 € d’AE non destinées à être couvertes par des CP budgétaires). Soutien aux villes nouvelles – voiries primaires
+- un retrait d’AE techniques de 6 721 904 € dû à la clôture d’opérations de voirie primaire devenues caduques (857 441 €) et à la sortie du périmètre budgétaire d’opérations de gestion du patrimoine foncier de l’Etat, dorénavant financées par le CAS immobilier (5 864 463 € d’AE non destinées à être couvertes par des CP budgétaires). Soutien aux villes nouvelles – voiries primaires
 
 Afin de soutenir le développement des villes nouvelles de Marne-la-Vallée et de Sénart, l'État et la région Île-de-France ont décidé, dans le cadre des contrats de plan 2000-2006, de cofinancer à parité l'aménagement des voiries dites primaires de ces secteurs. Les dotations inscrites en LFI sont de 3 467 956 euros en CP auxquels devait s’ajouter un fonds de concours de 6 200 000 € de CP représentant la participation 2008 du Conseil régional d’Ile de France, qui n’a finalement pas été rattaché au programme. La consommation 2008 s’élève à 271 815 euros en AE (auxquels s’ajoutent 19 142 euros en titre 3)  et 8 152 898 euros en CP (auxquels s’ajoutent 23 580 € en titre 3). Investissement et fonctionnement confondus, les 8 176 478 euros  de CP sont versés aux établissements et services suivants :
 

@@ -2197,14 +2197,15 @@ L’Agence Bio est un groupement d’intérêt public créé en 2001. Elle est c
 
 Une assemblée générale réunit l’ensemble des membres du GIP et statue sur les questions relatives à sa gouvernance (convention constitutive, détermination des droits statutaires des membres…). Le GIP est administré par un conseil d’administration composé de : l’État (représenté par le ministère chargé de l’agriculture et le ministère chargé de l’environnement), Chambre d’Agriculture France (tête du réseau des chambres d’agriculture), la Fédération Nationale des Agriculteurs Biologiques des régions de France (FNAB), le Syndicat national des transformateurs de produits naturels et de culture biologique (SYNABIO), la coopération agricole (fédération des coopératives agricoles), la Fédération du Commerce et de la Distribution, le Syndicat professionnel des magasins bio et l’Association Régionale à caractère interprofessionnel (INTERBIOS). Il est également doté d’un conseil d’orientation qui donne son avis sur les orientations prises en matière de développement et de promotion de l’agriculture biologique. Le pilotage stratégique de l’établissement repose sur le contrat d’objectifs et de performance (COP) 2024 - 2028, signé le 28 février 2024. Il s’est inscrit dans le cadre du renforcement des moyens alloués à l’Agence Bio, notamment concernant le Fond Avenir Bio ou encore la planification écologique. Ce COP s’articule autour des objectifs suivants :
 
-· informer : les citoyens pour qu’ils fassent des choix éclairés et faire entrer le bio à l’école ;
+- informer : les citoyens pour qu’ils fassent des choix éclairés et faire entrer le bio à l’école ;
 
 <!-- p. 71 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
-· analyser : renforcer la position centrale de l’Observatoire National pour l’Agriculture Biologique, mieux comprendre le marché et les consommateurs et connaître l’amont agricole et les filières bio ;
+- analyser : renforcer la position centrale de l’Observatoire National pour l’Agriculture Biologique, mieux comprendre le marché et les consommateurs et connaître l’amont agricole et les filières bio ;
 
-· financer : renforcer la notoriété du Fonds Avenir Bio, l’adapter et l’améliorer ; · piloter : vie et rôle de l’Agence en élargissant les partenariats, en renforçant la gestion de l’Agence (budget, RH) et en revoyant les instances de l’Agence.
+- financer : renforcer la notoriété du Fonds Avenir Bio, l’adapter et l’améliorer ;
+- piloter : vie et rôle de l’Agence en élargissant les partenariats, en renforçant la gestion de l’Agence (budget, RH) et en revoyant les instances de l’Agence.
 
 ##### Perspectives 2027
 
@@ -4115,9 +4116,11 @@ L’Agence nationale de sécurité sanitaire de l’alimentation, de l’environ
 
 L’ANSES est administrée par un conseil d’administration composé, outre de son président, de cinq collèges associant des représentants de l’État, des acteurs du monde associatif, professionnel et syndical, des élus locaux, une personnalité qualifiée ainsi que des représentants du personnel. Le décret n° 2024-1250 du 30 décembre 2024 relatif à la tutelle du ministre chargé de la consommation sur l’ANSES et portant diverses dispositions relatives aux produits cosmétiques prend acte du retrait du ministère chargé de la consommation de la liste des tutelles de l’ANSES. Son pilotage stratégique repose sur un contrat d’objectifs et de performance (COP) qui est renouvelé tous les cinq ans. Le COP 2023-2027 s’articule autour des 5 axes stratégiques suivants : · Une évaluation des risques sanitaires renforcée et fondée sur une approche "One Health – Une seule santé » ;
 
-· La mobilisation de l’excellence scientifique en appui aux émergences et aux crises sanitaires ; · Une politique de recherche et de référence ambitieuse au service de la sécurité sanitaire dans une approche "One Health – Une seule santé » ; · Une présence affirmée au niveau national, européen et international ;
+- La mobilisation de l’excellence scientifique en appui aux émergences et aux crises sanitaires ;
+- Une politique de recherche et de référence ambitieuse au service de la sécurité sanitaire dans une approche "One Health – Une seule santé » ;
+- Une présence affirmée au niveau national, européen et international ;
 
-· Une action transparente et tournée vers l’efficience. Perspectives 2027
+- Une action transparente et tournée vers l’efficience. Perspectives 2027
 
 Dans un contexte marqué par de profondes transformations environnementales et sociétales, les enjeux de soutenabilité, de durabilité, d’impact du changement climatique, de souveraineté alimentaire conduisent l’ANSES à devoir :
 

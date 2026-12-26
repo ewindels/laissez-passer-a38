@@ -2466,7 +2466,7 @@ L’évolution des dépenses est étroitement corrélée au nombre d’offres et
 
 La prévision des dépenses d’indemnisation est établie en s’appuyant sur les hypothèses suivantes :
 
-● Des difficultés à prendre en charge la demande en 2020 compte tenu des circonstances exceptionnelles, mais un rattrapage en cours et qui doit s’achever en 2021 :
+- Des difficultés à prendre en charge la demande en 2020 compte tenu des circonstances exceptionnelles, mais un rattrapage en cours et qui doit s’achever en 2021 :
 
 Compte tenu du mois de janvier perturbé par les grèves dans les transports et, surtout, du confinement lié à la crise sanitaire intervenu de mi-mars à mi-mai, les demandes enregistrées et les offres notifiées ont fortement diminué. Cette évolution s’accompagne de la constitution d’un stock de formulaires non encore saisi dans le système. Sa résorption se fera dans le temps avec un renforcement de l’équipe dédiée à la saisie des formulaires dans l’outil métier Sicof. Par conséquent, les dépenses d’indemnisation sont orientées à la baisse, soit, au terme du premier semestre, 76,1 M€ en 2020 contre 123,5 M€ en 2019 (baisse de 47,4 M€).
 
@@ -2479,15 +2479,15 @@ Pour 2021, il est prévu un rythme de 1 700 demandes enregistrées en moyenne p
 <!-- p. 78 -->
 <!-- entete-page: 78 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-● Une évolution différentiée entre les coûts moyens de chacune des deux sous-populations :
+- Une évolution différentiée entre les coûts moyens de chacune des deux sous-populations :
 
 En 2019, pour la première fois depuis la création du FIVA, les victimes atteintes de pathologies graves ont été majoritaires (51 %) au sein de l’ensemble des nouveaux dossiers dont le nombre est resté quasi stable par rapport à 2018 (-0,3 %). Par conséquent, pour 2020 et 2021, la prévision intègre la poursuite de cette tendance avec une hausse du coût moyen pour les victimes. Ainsi, pour ces dernières, il est fixé à 36 000 euros en 2020 et 38 000 euros en 2021. Pour les ayants droit, il demeure stable à 9 200 euros.
 
-● Un taux de rejet qui se stabilise par rapport à 2019 :
+- Un taux de rejet qui se stabilise par rapport à 2019 :
 
 Le taux de rejet observé sur le premier semestre 2020 est de 12,3%, soit en légère baisse de 1,6 point par rapport à l’année 2019 (13,9 %). La montée en charge progressive depuis 2018 de l’utilisation du nouveau formulaire ayants droit a donc produit pour la première fois ses effets en année pleine en 2019. C’est la raison pour laquelle il est raisonnable de penser que, pour l’avenir, il ne jouera plus à la hausse sur le taux de rejet qui pourrait se stabiliser autour de 14 % en 2020 et 2021.
 
-● Un stock de demandes enregistrées sans décision à la hausse en 2020 :
+- Un stock de demandes enregistrées sans décision à la hausse en 2020 :
 
 Le stock de demandes enregistrées sans décision s’élève à un peu moins de 13 200 demandes à fin juillet 2020 contre 12 300 fin décembre 2019. On constate donc 900 demandes sans décision en plus par rapport au début d’année. Ce surplus, accumulé en raison des effets du formulaire ayants-droit, mais aussi des conséquences de la grève des transports de décembre 2019 et de la crise sanitaire actuelle, engendrerait un déficit de la dépense attendue en 2020 mais, au contraire, un excès de dépense par rapport à la tendance en 2021 avec un rebond attendu.
 

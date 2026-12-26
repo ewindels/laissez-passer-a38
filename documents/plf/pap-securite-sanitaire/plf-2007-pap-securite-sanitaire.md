@@ -1487,9 +1487,7 @@ La mise en œuvre de ce programme a été resserrée autours de 5 objectifs (alo
 
 ## OBJECTIF 5 : S’assurer de la fiabilité des systèmes d’inspection dans le cadre d’une organisation efficiente
 
-- INDICATEUR 5.1 : Taux de services déconcentrés de la DGAL ayant été soumis à une évaluation favorable
-
-(EN17020)
+- INDICATEUR 5.1 : Taux de services déconcentrés de la DGAL ayant été soumis à une évaluation favorable (EN17020)
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 CRÉDITS DU PROGRAMME PLF 2007 -->

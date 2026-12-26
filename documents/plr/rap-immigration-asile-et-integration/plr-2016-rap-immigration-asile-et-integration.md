@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -2448,11 +2454,11 @@ PASSAGE DU PLF À LA LFI
 
 Les crédits initialement prévus au PLF 2016 ont été modifiés par amendements représentant 25,3 M€ en AE et CP :
 
-– l’amendement Assemblée nationale n° II-253 abondant le programme 104 de 0,94 M€ en AE et CP afin de financer l’armement des « hot spots » en Italie et en Grèce et de 0,05 M€ en AE et CP au titre de la réserve parlementaire des actions 12 « actions d’accompagnement des étrangers en situation régulière » et 15 « accompagnement des réfugiés » ;
+- l’amendement Assemblée nationale n° II-253 abondant le programme 104 de 0,94 M€ en AE et CP afin de financer l’armement des « hot spots » en Italie et en Grèce et de 0,05 M€ en AE et CP au titre de la réserve parlementaire des actions 12 « actions d’accompagnement des étrangers en situation régulière » et 15 « accompagnement des réfugiés » ;
 
-– l’amendement Assemblée nationale n° II-74 majorant les crédits du programme 104 de 26,25 M€ en AE et CP destinés à financer, dans le cadre du plan « relocalisation », l’accueil des demandeurs d’asile sur le territoire ;
+- l’amendement Assemblée nationale n° II-74 majorant les crédits du programme 104 de 26,25 M€ en AE et CP destinés à financer, dans le cadre du plan « relocalisation », l’accueil des demandeurs d’asile sur le territoire ;
 
-– l’amendement Assemblée nationale n° II-36 minorant les crédits du programme 104 à hauteur de 2 M€ en AE et CP afin de gager les mesures décidées lors des débats.
+- l’amendement Assemblée nationale n° II-36 minorant les crédits du programme 104 à hauteur de 2 M€ en AE et CP afin de gager les mesures décidées lors des débats.
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLR 2016 -->

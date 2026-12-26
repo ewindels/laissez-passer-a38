@@ -515,9 +515,9 @@ L’analyse de l’exécution de l’exercice 2013 fait apparaître que la baiss
 
 Cette baisse ne correspond pas à des économies pérennes :
 
-• 273 M€ d’AE ont été reportées en 20149 ;
+- 273 M€ d’AE ont été reportées en 20149 ;
 
-• la baisse de la subvention versée à l’AFITF combinée au décalage de la mise en œuvre de l’écotaxe contribue à creuser son résultat déficitaire pour l’exercice 2013. Il est d’ores et déjà prévu un dégel de la réserve de précaution à hauteur de 245 M€ pour un versement complémentaire de subvention en 2014.
+- la baisse de la subvention versée à l’AFITF combinée au décalage de la mise en œuvre de l’écotaxe contribue à creuser son résultat déficitaire pour l’exercice 2013. Il est d’ores et déjà prévu un dégel de la réserve de précaution à hauteur de 245 M€ pour un versement complémentaire de subvention en 2014.
 
 [^9]: 9 100 M€ non versés à l’AFITF en 2013 et 173 M€ des autoroutes ferroviaires.
 

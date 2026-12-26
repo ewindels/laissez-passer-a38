@@ -416,13 +416,9 @@ Nombre d’administrateurs élus en Assemblée générale (AG). En tant qu’act
 
 ###### Montant des opérations de cession réalisées entre juillet 2025 et juin 2026 dont :
 
-###### – ajustement, au titre de la mission
+- ajustement, au titre de la mission d’accessibilité bancaire pour la période 1, du prix initial de cession de 131 729 136 actions La Poste à la CDC le 4 mars 2020 pour 37,63 M€ (août 2025) ;
 
-d’accessibilité bancaire pour la période 1, du prix initial de cession de 131 729 136 actions La Poste à la CDC le 4 mars 2020 pour 37,63 M€ (août 2025) ;
-
-###### – cession de l’intégralité des actions de
-
-la SPPICAV Société pour le Logement Intermédiaire et d’une action de la société Solinter Holding, pour un montant total de 1 000 M€ (juin 2026).
+- cession de l’intégralité des actions de la SPPICAV Société pour le Logement Intermédiaire et d’une action de la société Solinter Holding, pour un montant total de 1 000 M€ (juin 2026).
 
 0,006 %
 
@@ -532,7 +528,7 @@ L’État finalise l’acquisition à 100 % auprès du groupe Atos de ses acti
 
 À la suite de la revue stratégique du portefeuille de l’État actionnaire menée par l’Agence des participations de l’État, l’État et la Caisse des dépôts et consignations ont conclu des accords en vue de la cession par l’État de :
 
-###### – la Société pour le logement intermédiaire (SLI), acteur du logement intermédiaire ; – la Société Autoroutes et tunnel du Mont-Blanc
+- la Société pour le logement intermédiaire (SLI), acteur du logement intermédiaire ; – la Société Autoroutes et tunnel du Mont-Blanc
 
 ###### (ATMB) – et la Société française du tunnel routier du Fréjus
 
@@ -572,7 +568,7 @@ La Société pour le logement intermédiaire (SLI), créée par l’État en 201
 
 ###### L’État, un actionnaire de long terme
 
-###### – les entreprises en difficulté dont la disparition pourrait entraîner un risque systémique ou une perte d’indépendance.
+- les entreprises en difficulté dont la disparition pourrait entraîner un risque systémique ou une perte d’indépendance.
 
 L’Agence des participations de l’État incarne et exerce les missions de l’État actionnaire, dans le cadre des orientations fixées par le Gouvernement et dans les entreprises de son périmètre, définies par l’annexe au décret n° 2004‑963 du 9 septembre 2004. La création de l’Agence en qualité de service à compétence nationale répondait à la nécessité d’incarner au sein de l’État le rôle d’actionnaire et celui de promotion de ses intérêts patrimoniaux, distinct des fonctions régulatrices, de prélèvement d’impôts, de tutelle sectorielle ou d’acheteur que l’État exerce par ailleurs.
 
@@ -590,9 +586,7 @@ Dans un contexte de forte contrainte pour les finances publiques et alors que l�
 
 - RESPONSABILITÉ : exerçant ses missions dans le cadre des orientations fixées par le Gouvernement, l’APE veille à ce que les entreprises du portefeuille soient des acteurs économiques responsables en termes sociaux, environnementaux et dans leur gouvernance. L’objectif est que celles-ci soient exemplaires.
 
-###### – les entreprises stratégiques, têtes de filière, qui contribuent à l’indépendance de la France ; – les entreprises participant à des missions
-
-de service public ou d’intérêt général national ou local pour lesquelles la régulation serait insuffisante pour préserver les intérêts publics et assurer les missions de service public ;
+- les entreprises stratégiques, têtes de filière, qui contribuent à l’indépendance de la France ; – les entreprises participant à des missions de service public ou d’intérêt général national ou local pour lesquelles la régulation serait insuffisante pour préserver les intérêts publics et assurer les missions de service public ;
 
 <!-- p. 30 -->
 <!-- entete-page: 28 Rapport d’activité 2025 – 2026 de l’APE -->
@@ -633,7 +627,7 @@ Depuis 2024, l’APE s’est dotée de 13 notices de politique actionnariale. Ce
 
 - Santé et sécurité
 
-###### • Cybersécurité • Innovation et R&D
+###### Cybersécurité • Innovation et R&D
 
 - Adaptation au changement climatique
 
@@ -1146,7 +1140,7 @@ Le 22 juin 2026, la France et l’Allemagne ont conclu un accord sur la strat�
 
 ###### Principaux indicateurs de performance financière
 
-###### – Méthode économique : cette méthode
+###### Méthode économique : cette méthode
 
 consiste à utiliser les comptes combinés en réintégrant les quotes-parts de participation dans les entreprises mises en équivalence ;
 
@@ -1612,9 +1606,7 @@ L’APE soutient la déclinaison des trajectoires de décarbonation sectorielles
 
 En 2025 et en 2026, l’APE s’est pleinement impliquée, de concert avec la DGEC, DGITM et DGAC dans le suivi des plans d’adaptations des entreprises de son périmètre.
 
-###### – fixer un prix interne du carbone pour orienter leurs investissements et arbitrages stratégiques ; – se doter d’objectifs de sobriété et
-
-d’efficacité énergétique, renforcer les critères carbone dans leurs achats (10 à 30 %) ainsi que les audits fournisseurs sur les enjeux de durabilité ;
+- fixer un prix interne du carbone pour orienter leurs investissements et arbitrages stratégiques ; – se doter d’objectifs de sobriété et d’efficacité énergétique, renforcer les critères carbone dans leurs achats (10 à 30 %) ainsi que les audits fournisseurs sur les enjeux de durabilité ;
 
 ###### Préservation des ressources, de la biodiversité et des écosystèmes
 
@@ -1813,11 +1805,11 @@ Diversité générationnelle : les entreprises sont invitées à favoriser l�
 
 Les entreprises sont invitées à réaliser un état des lieux structuré des enjeux DEI, permettant d’identifier les bonnes pratiques et les axes de progrès sur l’ensemble des dimensions mesurables (genre, âge, handicap, niveau de qualification). L’APE encourage également les entreprises à mesurer l’engagement des collaborateurs à travers le recours à des enquêtes internes pouvant mesurer le niveau de discrimination perçue.
 
-###### – 16 % de salariés de moins de 30 ans
+###### 16 % de salariés de moins de 30 ans
 
-###### – 55 % de salariés entre 30 et 50 ans
+###### 55 % de salariés entre 30 et 50 ans
 
-###### – 28 % de salariés de plus de 50 ans.
+- 28 % de salariés de plus de 50 ans.
 
 Parité : l’APE encourage les entreprises à fixer un objectif chiffré ambitieux de féminisation de tous les niveaux de management, en visant, en priorité, les instances dirigeantes, en conformité avec les exigences de la loi Rixain. Avec en moyenne 26 % de femmes dirigeantes dans les entreprises du portefeuille de l’APE, une attention particulière est portée sur ce deuxième indicateur de la loi Rixain dans les mois à venir. Ces objectifs doivent s’accompagner d’une trajectoire à moyen terme et d’un plan d’action détaillé, incluant des mesures concrètes la gestion des plans de succession, et des viviers de recrutement et de talents. Une attention particulière est portée à l’atteinte de la note maximale sur l’Index d’Égalité professionnelle (100/100), notamment sur la présence de femmes parmi les dix plus hautes rémunérations. L’APE souhaite également que les filiales françaises présentent toutes une note supérieure à 85/100. En parallèle, au niveau des instances de gouvernance des entreprises
 
@@ -3147,7 +3139,7 @@ Bpifrance a été placée au cœur des grands plans d’investissement du Gouver
 
 Marie-Ange Debon a été nommée présidente-directrice générale le 22 octobre 2025.
 
-###### – le service universel
+- le service universel
 
 En plus de son activité historique de courrier-colis, La Poste opère des services de colis express à l’international (groupe Geopost/DPD) ainsi que des services de proximité et de tiers de confiance, notamment numériques (Docaposte). Enfin, La Poste a une filiale de banque-assurance : La Banque Postale / CNP Assurance.
 
@@ -3159,7 +3151,7 @@ En plus de son activité historique de courrier-colis, La Poste opère des servi
 
 ###### du territoire ; – l’accessibilité bancaire ;
 
-###### – le transport et la distribution de la presse.
+- le transport et la distribution de la presse.
 
 Son capital est entièrement public, partagé entre l’État (34 %) et la Caisse des dépôts et consignations (66 %) qui a pris, en mars 2020, le contrôle majoritaire.
 
@@ -3415,17 +3407,17 @@ la programmation et assure la diffusion), ARTE France Développement (édition d
 
 ###### 261 ETP
 
-###### – 45 % France Télévisions ;
+- 45 % France Télévisions ;
 
 ###### Dirigeants
 
-###### – 25 % État ;
+- 25 % État ;
 
 Bruno Patino est président du directoire depuis juillet 2020. Il a été renouvelé pour un second mandat par le conseil de surveillance en juin 2026.
 
-###### – 15 % INA ;
+- 15 % INA ;
 
-###### – 15 % Radio France.
+- 15 % Radio France.
 
 ###### Ressources
 
@@ -4029,21 +4021,21 @@ construction et l’entretien de leurs infrastructures portuaires, l’aménagem
 
 ###### Dirigeant(e)s
 
-###### – 108 M€ pour le GPMNSN
+###### 108 M€ pour le GPMNSN
 
 Christelle Morançais, Alexandre Rubio et Cécile Richiardi sont respectivement président(e)s du conseil de surveillance du GPMNSN, du GPMB et du GPMLR
 
-###### – 47 M€ pour le GPMB
+###### 47 M€ pour le GPMB
 
-###### – 30 M€ pour le GPMLR
+###### 30 M€ pour le GPMLR
 
 ###### Effectifs
 
-###### – 666 agents pour le GPMNSN – 339 pour le GPMB
+###### 666 agents pour le GPMNSN – 339 pour le GPMB
 
 Jean-Rémy Villageois, Ivan Martin et Sandrine Gourlet sont respectivement président(e)s du directoire du GPMNSN, du GPMB et du GPMLR
 
-###### – 120 pour le GPMLR
+###### 120 pour le GPMLR
 
 En 2025, le trafic du port de Nantes Saint-Nazaire atteint 26,4 Mt, en hausse de 2,6 % par rapport à 2024 (mais toujours en deçà de 11 % par rapport au niveau de 2022) – hausse portée en particulier par la forte croissance des importations de GNL (+18,7%). Les droits de port et les produits domaniaux sont respectivement en hausse de 3,9 % et de 12,7 % pour s’établir à 40 M€ et 41 M€. Au global, le chiffre d’affaires est en forte hausse de près de 14 % et s’établit à 108 M€, pour un excédent brut d’exploitation de près de 29 M€ (+15%).
 
@@ -4070,17 +4062,17 @@ un établissement public administratif, le Fonds pour le développement d’une 
 
 ###### Dirigeants
 
-###### – 211,50 M€ pour ATMB
+###### 211,50 M€ pour ATMB
 
 Christophe Castaner est président du conseil d’administration d’ATMB depuis novembre 2022 et président du conseil d’administration de SFTRF depuis juin 2024.
 
-###### – 228 M€ pour SFTRF
+###### 228 M€ pour SFTRF
 
 ###### Effectifs
 
-###### – 350 salariés pour ATMB
+###### 350 salariés pour ATMB
 
-###### – 300 salariés pour SFTRF
+###### 300 salariés pour SFTRF
 
 ###### ATMB et SFTRF sont chacun doté d’un conseil d’administration.
 

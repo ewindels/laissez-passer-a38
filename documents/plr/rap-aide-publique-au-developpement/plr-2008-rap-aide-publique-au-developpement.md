@@ -2459,7 +2459,8 @@ Commentaires techniques
 
 Sont comptabilisés dans ces tableaux, à l’exclusion des éventuelles attestations internes propres à chaque établissement culturel ou alliance française, les candidats inscrits aux examens pour l'obtention des certifications et tests de langue française proposés par :
 
-· le CIEP (DELF, DALF,  test de connaissance du français [TCF] y compris pour la demande d’admission préalable [TCF-DAP] et le test ; « relations internationales » [TCF-RI]) ; · la CCIP (test d'évaluation de français [TEF] et diplômes de français des professions [DFP]).
+- le CIEP (DELF, DALF, test de connaissance du français [TCF] y compris pour la demande d’admission préalable [TCF-DAP] et le test ; « relations internationales » [TCF-RI]) ;
+- la CCIP (test d'évaluation de français [TEF] et diplômes de français des professions [DFP]).
 
 <!-- p. 75 -->
 <!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 75 -->
@@ -4293,9 +4294,7 @@ Les thématiques retenues pour l’appel à projets 2007-2009 et annuel 2008 ont
 
 Dans le cadre de l’appel à contrats triennal 2007-2009, 280 dossiers ont été déposés ; 245 ont pu être retenus. On peut citer parmi eux :
 
-- la mise en place d’un schéma du tourisme durable entre la Région Auvergne et une Région de Madagascar
-
-(350 000 € de subvention sur la période 2007-2009, dont 120 000 € en 2008), - la coopération de Fleuves à Fleuves Loire-Niger-Mékong et la gestion des territoires fluviaux entre le Syndicat
+- la mise en place d’un schéma du tourisme durable entre la Région Auvergne et une Région de Madagascar (350 000 € de subvention sur la période 2007-2009, dont 120 000 € en 2008), - la coopération de Fleuves à Fleuves Loire-Niger-Mékong et la gestion des territoires fluviaux entre le Syndicat
 
 Mixte Interrégional Val de Loire et des collectivités du Mali et du Laos (286 000 € de subvention sur 3 ans dont 108 000 € en 2008) ;
 
@@ -4309,9 +4308,7 @@ Général du Nord, les villes de Lille et Saint-Laurent-Blangy et la région de 
 
 - l’assistance à la maîtrise d’ouvrage entre le Conseil Régional d’Île-de-France et la ville de Beyrouth (187 000 € de subvention en 2008 – appel à projet annuel) ;
 
-- l’assistance à la maîtrise d’ouvrage et à l’artisanat entre la ville de Saint-Etienne et la ville de Fès au Maroc
-
-(100 000 € en 2008 – appel à projet annuel).
+- l’assistance à la maîtrise d’ouvrage et à l’artisanat entre la ville de Saint-Etienne et la ville de Fès au Maroc (100 000 € en 2008 – appel à projet annuel).
 
 <!-- p. 113 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 113 -->

@@ -934,11 +934,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 1 519 890 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1854,11 +1850,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 2 738 757 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1927,7 +1919,7 @@ Les dépenses de pilotage, gestion de la logistique et de l’immobilier ont ét
 
 - la consommation d’énergies et fluides à hauteur de -78 352 € en AE et 743 766 € en CP contre une prévision de 1 542 482 € en AE et en CP au PAP 2024. Cette sous-consommation s’explique par une baisse de consommation globale sur les énergies et fluides dans un objectif de sobriété énergétique, mais également faute de visibilité sur l’évolution des prix au moment de la préparation du PLF 2024. Ces dépenses avaient été, par prudence, inscrites à un niveau élevé, le budget annexe ne pouvant pas être abondé au cours de gestion autrement que par une LFR. L’exécution se répartit :
 
-- – 482 924 € en AE et 370 826 € en CP dédiés au paiement de la fourniture d’électricité, (le montant négatif en AE correspondant exclusivement à une clôture d’EJ d’exercice antérieur ayant généré un REJB) ;
+- 482 924 € en AE et 370 826 € en CP dédiés au paiement de la fourniture d’électricité, (le montant négatif en AE correspondant exclusivement à une clôture d’EJ d’exercice antérieur ayant généré un REJB) ;
 
 - 524 707 € en AE (correspondant à 2 années d’engagement) et 245 487 € en CP pour le paiement des factures de chauffage des bâtiments des sites Desaix ;
 

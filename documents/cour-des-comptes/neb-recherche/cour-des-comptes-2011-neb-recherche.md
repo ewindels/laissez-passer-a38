@@ -1112,7 +1112,7 @@ Les subventions pour charges de service public versées à ces opérateurs40 se 
 
 A structure constante, les mesures nouvelles inscrites au PLF 2011, soit +22,655 M€, se décomposent comme suit :
 
-→ des mesures salariales et catégorielles obligatoires dites de
+- des mesures salariales et catégorielles obligatoires dites de
 
 « socle technique » pour un total de 65,404 M€41 ; → des mesures relatives aux organismes de recherche qui
 

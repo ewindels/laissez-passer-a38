@@ -1053,9 +1053,7 @@ Le sport constitue un levier éducatif fondamental au service de la prise en cha
 
 Cette politique se déploie, au plus près des besoins des terrains et des réalités locales, par de multiples partenariats :
 
-- Au niveau national, la DPJJ anime un dense réseau de partenariats avec les fédérations multisports et affinitaires (Union Françaises des Œuvres Laïques d’Éducation Physique
-
-(UFOLEP), Fédération Française des Clubs Omnisports, Union nationale des centres sportifs de plein air (UCPA), etc.) pour la mise en place d’actions socio-éducatives, l’organisation de séjours pour les mineurs et la formation des professionnels.
+- Au niveau national, la DPJJ anime un dense réseau de partenariats avec les fédérations multisports et affinitaires (Union Françaises des Œuvres Laïques d’Éducation Physique (UFOLEP), Fédération Française des Clubs Omnisports, Union nationale des centres sportifs de plein air (UCPA), etc.) pour la mise en place d’actions socio-éducatives, l’organisation de séjours pour les mineurs et la formation des professionnels.
 
 - Elle conventionne également avec des fédérations uni sports (fédérations françaises de boxe, d’échecs, d’équitation) pour soutenir l’action des services déconcentrés sur des thématiques répondant à un besoin identifié chez les mineurs, et faisant l’objet d’un engagement du partenaire (ex : axe « socio-sport » développé dans le projet fédéral).
 

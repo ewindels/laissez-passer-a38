@@ -2434,9 +2434,7 @@ Ces concours sont versés par type d'activités, pour les activités dont les re
 
 En conséquence de la logique de la réforme de la tarification qui se traduit de façon effective dans les barèmes depuis les grilles tarifaires 2010, les concours de l'État ont été répartis pour 2 342,8 M€ entre :
 
-- 1 522,1 M€ pour le concours relatif à l'utilisation du réseau ferré national par les trains régionaux de voyageurs
-
-(« TER »), hors Île-de-France ;
+- 1 522,1 M€ pour le concours relatif à l'utilisation du réseau ferré national par les trains régionaux de voyageurs (« TER »), hors Île-de-France ;
 
 - 244,3 M€ pour le concours relatif à l'utilisation du réseau ferré national par les trains nationaux classiques de voyageurs (« Corail ») ;
 
@@ -2523,9 +2521,7 @@ Atlantique, dans le cadre de la concession de Notre Dame des Landes, ont été i
 
 - le dossier du remboursement des avances consenties par la CCI de Nîmes en qualité d’ancien concessionnaire a été jugé devant le tribunal administratif. Cette dépense (2,2 M€) prévue initialement en intervention a par conséquent été payée sur des crédits de fonctionnement ;
 
-- enfin, certaines dépenses ont été plus importantes que prévues ; c’est le cas du débat public mené à Mayotte
-
-(+0,3 M€) qui a été allongé en raison des troubles d’octobre 2011. Les indemnisations des candidats à l’appel d’offres relatif à la mise en concession de l’aérodrome de Mayotte-Dzaoudzi-Pamandzi ont également été payées plus rapidement à la demande des entreprises concernées (+0,5 M€ en CP et 1 M€ en AE).
+- enfin, certaines dépenses ont été plus importantes que prévues ; c’est le cas du débat public mené à Mayotte (+0,3 M€) qui a été allongé en raison des troubles d’octobre 2011. Les indemnisations des candidats à l’appel d’offres relatif à la mise en concession de l’aérodrome de Mayotte-Dzaoudzi-Pamandzi ont également été payées plus rapidement à la demande des entreprises concernées (+0,5 M€ en CP et 1 M€ en AE).
 
 Les dépenses de fonctionnement des aéroports gérés en régie directe par l’État, à savoir les plates-formes de Saint-Pierre Pointe-Blanche à Saint-Pierre et Miquelon, Wallis-Hihifo à Wallis et Futuna et Aix les Milles en métropole sont restées conformes à la prévision (1M€).
 
@@ -5189,9 +5185,7 @@ Ces dépenses couvrent :
 
 - l’acquisition des carnets de certificat d’examen du permis de conduire et les consommables des boîtiers utilisés pour le passage de l’examen théorique (code de la route) pour un total de 108 970 € en AE et 49 922 € en CP ;
 
-- les dépenses liées à l’organisation des épreuves d’admission du brevet d’aptitude à la formation des moniteurs
-
-(BAFM) pour 43 845 € en AE et 45 058 € en CP ;
+- les dépenses liées à l’organisation des épreuves d’admission du brevet d’aptitude à la formation des moniteurs (BAFM) pour 43 845 € en AE et 45 058 € en CP ;
 
 - les dépenses destinées au suivi des applications informatiques AURIGE-EUCLIDE et RAFAEL assuré par le centre de prestations et d'ingénierie informatiques (Cpii), service à compétence nationale rattaché du MEDDTL, pour 30 004 € en AE et CP ;
 
@@ -6721,9 +6715,7 @@ La réalisation des aides à la flotte de commerce s’est décomposée de la ma
 
 - 42,55 M€ en AE et en CP ont été versés à l’établissement national des invalides de la marine (ENIM) au titre de la compensation des exonérations des charges sociales pour les navires battant pavillon français et soumis à concurrence internationale (article 10 de la loi du 3 mai 2005 relative à la création du registre international français) ;
 
-- 13,62 M€ en AE et en CP ont été exécutés au titre de la subvention à la compagnie générale maritime et financière
-
-(CGMF). La tendance à la réduction du nombre de bénéficiaires de cette mesure de compensation des surcharges spécifiques supportées au titre des retraites du personnel de l’ancienne CGMF avant leur soumission au régime général s’est confirmée en 2011 ;
+- 13,62 M€ en AE et en CP ont été exécutés au titre de la subvention à la compagnie générale maritime et financière (CGMF). La tendance à la réduction du nombre de bénéficiaires de cette mesure de compensation des surcharges spécifiques supportées au titre des retraites du personnel de l’ancienne CGMF avant leur soumission au régime général s’est confirmée en 2011 ;
 
 - le montant de la compensation de l’exonération des charges sociales relatives à la famille et à l’assurance-chômage pour les armements à passagers, prévue à l’article 137 de la loi de finances pour 2007 s’élève à 15,51 M€ en AE et en CP. Ce montant se décompose de la façon suivante :
 
@@ -7222,9 +7214,7 @@ Modalités de déversement
 
 - pour le programme 333 « Moyens mutualisés des administrations déconcentrées », il a également été procédé à une répartition par ETP.
 
-- Ventilation des crédits de soutien vers le programme 197 « Régimes de retraite et de sécurité sociale des marins » et vers le programme
-
-spécifiquement les crédits de formation, informatique courant et entretien) se déversent pour partie vers le programme 197 « Régimes de retraite et de sécurité sociale des marins » au prorata des ETPT affectés aux DDTM qui travaillent pour le compte de l’Établissement National des Invalides de la Marine (ENIM).
+- Ventilation des crédits de soutien vers le programme 197 « Régimes de retraite et de sécurité sociale des marins » et vers le programme spécifiquement les crédits de formation, informatique courant et entretien) se déversent pour partie vers le programme 197 « Régimes de retraite et de sécurité sociale des marins » au prorata des ETPT affectés aux DDTM qui travaillent pour le compte de l’Établissement National des Invalides de la Marine (ENIM).
 
 - Les crédits de fonctionnement des services des affaires maritimes inscrits au programme 205 « Sécurité et affaires maritimes » (et plus particulièrement les crédits de formation, informatique courant et entretien) et les crédits inscrits sur le programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire », après déversements internes, se déversent également pour partie vers le programme 154 « Économie et développement durable de l’agriculture, de la pêche et des territoires » pour la part des ETPT travaillant pour le compte de ce programme. Par ailleurs, des crédits spécifiques inscrits initialement sur l’action 04 « Action interministérielle de la mer » liés au contrôle des pêches font également l’objet d’un déversement vers ce programme et concernent des crédits de fonctionnement et d’investissement du dispositif de contrôle et de surveillance (DCS) (patrouilleurs, vedettes régionales, réseau des unités littorales des affaires maritimes (ULAM), services des affaires économiques).
 
@@ -7237,9 +7227,7 @@ spécifiquement les crédits de formation, informatique courant et entretien) se
 
 Déversement en provenance du programme 217 « Conduite et pilotage des politiques de l’écologie et du développement durable » Le montant global du transfert en provenance du programme 217 « Conduite et pilotage des politiques de l’écologie et du développement durable » est en diminution par rapport à l’exercice 2010. Il s’élève pour 2011 à  256 M€. Déversement externe vers le programme 197 « Régime de retraite et de sécurité sociale des marins » Ce déversement est réalisé au titre de l’activité des personnels des services déconcentrés des affaires maritimes œuvrant pour ce programme. Déversement externe à destination du programme 154 « Gestion durable de l’agriculture, de la pêche et du développement rural » Outre le déversement en provenance du programme 217, le programme 205 « Sécurité et affaires maritimes » contribue, par l’action en mer et sur le littoral de ses agents, à la politique de contrôle des pêches. Cette contribution est retracée:
 
-- par le déversement de dépenses soutien positionnées sur le programme 205 « Sécurité et affaires maritimes » au prorata des ETP recensés
-
-(401 ETP) ;
+- par le déversement de dépenses soutien positionnées sur le programme 205 « Sécurité et affaires maritimes » au prorata des ETP recensés (401 ETP) ;
 
 - par le déversement des dépenses de fonctionnement technique et d’investissement consacrées à cette politique (travaux sur moyens nautiques, fonctionnement du système de surveillance par satellite des pêches dans les TAAF, formations spécifiques au contrôle des pêches, etc.). COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -13428,9 +13416,7 @@ Mode de calcul :
 
 - numérateur = nombre de tronçons publiés avec une couleur orange ou rouge pertinente (N1 = nombre d’alertes pertinentes publiées)
 
-- dénominateur = nombre total de tronçons publiés avec une couleur orange ou rouge, ou qui auraient dû être publiés avec de telles couleurs
-
-(N2 = N1+ N3 + N4, où N3 est le nombre de tronçons publiés avec une couleur orange et rouge non pertinente, c’est-à-dire les fausse alertes et N4 le nombre de tronçons qui auraient dû être publiés en orange ou en rouge, c’est-à-dire les non détections)
+- dénominateur = nombre total de tronçons publiés avec une couleur orange ou rouge, ou qui auraient dû être publiés avec de telles couleurs (N2 = N1+ N3 + N4, où N3 est le nombre de tronçons publiés avec une couleur orange et rouge non pertinente, c’est-à-dire les fausse alertes et N4 le nombre de tronçons qui auraient dû être publiés en orange ou en rouge, c’est-à-dire les non détections)
 
 NB : ce mode de calcul prend en compte l'ensemble des cartes publiées avec au moins un tronçon en vigilance orange ou rouge. La limite de ce mode de calcul est mise en évidence pour l'année 2011 qui a été caractérisée par des épisodes de crue longs et donc un nombre très importants de vigilances pertinentes publiées au regard du nombre de vigilances publiées mais qualifiées de non pertinentes. La question est posée de l'affinement du mode de calcul de cet indicateur, en prenant en compte, pour chaque tronçon, uniquement les premières publications en vigilance orange ou rouge. Une évolution du mode de calcul de cet indicateur est à l'étude pour le PAP2013.
 
@@ -13872,9 +13858,7 @@ La consommation d’AE en 2011 intègre un ensemble de retraits d’engagement e
 
 - des corrections de réimputation de crédits sur des AE d’exercices antérieurs à 2011 ;
 
-- des retraits d’engagements opérés sur une partie des AE engagées au profit de l’ADEME antérieures à 2007
-
-(66 055 135 € de désengagements opérés en 2011). Les engagements non couverts par des CP fin 2010 intègrent 82,69 M€ d’engagements au profit de l’ADEME. Compte tenu des désengagements constatés, le solde d’AE non couvert par des paiements au 31 décembre 2011 comprend 28,31M€ d’AE antérieures à 2007 au profit de l’ADEME.
+- des retraits d’engagements opérés sur une partie des AE engagées au profit de l’ADEME antérieures à 2007 (66 055 135 € de désengagements opérés en 2011). Les engagements non couverts par des CP fin 2010 intègrent 82,69 M€ d’engagements au profit de l’ADEME. Compte tenu des désengagements constatés, le solde d’AE non couvert par des paiements au 31 décembre 2011 comprend 28,31M€ d’AE antérieures à 2007 au profit de l’ADEME.
 
 <!-- p. 405 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 405 -->
@@ -14227,9 +14211,7 @@ La DGPR a consacré 1 213 232 € en AE et 2 537 916 € en CP. Ces crédits ont
 <!-- p. 415 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 415 -->
 
-- une subvention de 430 160 € en AE et 129 040 € en CP a été allouée à l’association française de normalisation
-
-(AFNOR) pour la poursuite de ses travaux de normalisation dans le domaine des pollutions d’origine industrielle ;
+- une subvention de 430 160 € en AE et 129 040 € en CP a été allouée à l’association française de normalisation (AFNOR) pour la poursuite de ses travaux de normalisation dans le domaine des pollutions d’origine industrielle ;
 
 - 26 420 € d’AE et 141 421 € de CP ont été consacrés à des actions d’amélioration du contrôle de la qualité de l’air avec le CITEPA ;
 
@@ -20505,9 +20487,7 @@ Une subvention de 20,70 M€ en AE=CP a été versée, en 2011, à l’ENTPE. L�
 
 - la formation continue, orientée vers l’actualisation des savoirs, l’adaptation aux nouveaux métiers et à la conduite du changement. L’ENTPE participe, en collaboration avec l’IFORE, au Cycle Supérieur du Développement Durable (CSDD), formation destinée aux cadres dirigeants du ministère ;
 
-- l’activité recherche : les laboratoires de l’École sont partie prenante de deux des huit Laboratoires d’Excellence
-
-(LabEx) lyonnais financés par l’État dans le cadre des « investissements d’avenir ».
+- l’activité recherche : les laboratoires de l’École sont partie prenante de deux des huit Laboratoires d’Excellence (LabEx) lyonnais financés par l’État dans le cadre des « investissements d’avenir ».
 
 #### 3. École nationale des techniciens de l’équipement (ENTE) : 2,72 M€ en AE et 2,52 M€ en CP
 
@@ -21649,9 +21629,7 @@ Le choix des critères de déversement privilégie les effectifs comme élément
 
 - L’action portant les rémunérations du personnel transféré aux collectivités territoriales :
 
-- Une partie du personnel des services déconcentrés du ministère reste à transférer aux collectivités territoriales par application de la loi n° 2004-
-
-effectifs des OPA par action : dans la mesure où une partie des agents ont été transférés dans les conseils généraux, imputer le coût du fonds SPOEIE au ETP restant n’a plus de réelle  signification.
+- Une partie du personnel des services déconcentrés du ministère reste à transférer aux collectivités territoriales par application de la loi n° 2004- effectifs des OPA par action : dans la mesure où une partie des agents ont été transférés dans les conseils généraux, imputer le coût du fonds SPOEIE au ETP restant n’a plus de réelle signification.
 
 - Les actions portant les crédits de personnel et de fonctionnement de la « Commission nationale du débat public » (CNDP) et de l’ « ACNUSA » :
 

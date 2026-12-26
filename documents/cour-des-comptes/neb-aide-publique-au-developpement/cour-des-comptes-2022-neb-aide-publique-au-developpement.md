@@ -185,9 +185,7 @@ Outre les quatre programmes budgétaires (110, 209, 365 et 370), deux ressources
 
 - la taxe de solidarité sur les billets d’avion (TSBA), instaurée en 2006, qui retrouve son niveau antérieur à la crise sanitaire (210 M€ en 2022, contre 150 M€ en 2021 et 92 M€ en 2020) ;
 
-- la taxe sur les transactions financières (TTF), instaurée en 2012, dont le montant est stable
-
-(528 M€ en 2022, comme en 2021).
+- la taxe sur les transactions financières (TTF), instaurée en 2012, dont le montant est stable (528 M€ en 2022, comme en 2021).
 
 Ces deux taxes alimentent un fonds sans personnalité juridique, le Fonds de solidarité pour le développement (FSD), qui finance des dépenses multilatérales en matière de santé et de climat.
 
@@ -1505,9 +1503,7 @@ ANNEXES
 
 - sur les crédits de titre 2, l’arrêté du 25 octobre 2022 portant répartition de crédits de titre 2 à hauteur de 73 K€, hors CAS « Pensions » en provenance du programme 551, a modifié les ouvertures de crédits de la LFI sur le programme 209 ;
 
-- en fin de gestion, dégel (hors titre 2) de l’intégralité de la réserve de précaution du
-
-programme 209 : 122,4 M€ en AE et 116 M€ en CP ;
+- en fin de gestion, dégel (hors titre 2) de l’intégralité de la réserve de précaution du programme 209 : 122,4 M€ en AE et 116 M€ en CP ;
 
 - ouverture de crédits en LFR2 : 31,5 M€ en AE et 22,7 M€ en CP.
 

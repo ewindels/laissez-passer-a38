@@ -330,9 +330,7 @@ Le projet de budget de l’Assemblée nationale pour 2013 présente une baisse d
 
 - les ressources propres sont prévues pour 4 458 195 € en diminution de 5,03 % par rapport à 2012 et quasiment stables par rapport aux recettes effectives de 2011. Celles-ci comprennent toujours la redevance créée en 2009, relative à l’utilisation des personnels et des locaux pour la gestion des fonds de sécurité sociale pour 1 911 000 € prévus en 2013 ;
 
-- le prélèvement sur les disponibilités serait encore significatif en 2013, soit 15 476 571 €, mais en forte baisse
-
-(-41,01 %) par rapport au budget initial pour 2012.
+- le prélèvement sur les disponibilités serait encore significatif en 2013, soit 15 476 571 €, mais en forte baisse (-41,01 %) par rapport au budget initial pour 2012.
 
 <!-- tableau id=p019-t511 pages=19 -->
 Le tableau suivant retrace l’évolution détaillée des prévisions de charges et de ressources d’une année sur l’autre :
@@ -796,7 +794,7 @@ Durant plusieurs années, la somme allouée au titre des frais de justice a ét�
 
 La commission d’instruction de la Cour de justice de la République est actuellement saisie de deux dossiers. Sans préjuger de l’issue de ces instructions, il convient de budgéter la tenue d’un procès au cours de l’année 2013 (audience de 5 jours consécutifs). La somme de 71 500 € demandée correspond à :
 
-### – Des frais d’organisation pour 40 000 €
+### Des frais d’organisation pour 40 000 €
 
 - Préparation du dossier – remise d’une copie numérique à chacun des 30 juges (titulaires et suppléants) ;
 
@@ -816,14 +814,14 @@ Afin de mobiliser les parlementaires le moins de jours possibles, les audiences 
 
 La location de robes d’audience est nécessaire uniquement pour les parlementaires, les magistrats disposant de leur  costume d’audience dans leurs fonctions à la Cour de cassation. Cette location, qui est moins onéreuse que l’achat, s’effectue auprès d’un costumier spécialisé.
 
-### – Des indemnités des juges parlementaires pour 21 500 €
+### Des indemnités des juges parlementaires pour 21 500 €
 
 Les juges parlementaires peuvent prétendre à une indemnité (décret n° 96-692 du 9 mai 1996).
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2013 -->
 
-### – Des frais de justice pour 10 000 €
+### Des frais de justice pour 10 000 €
 
 Représentant les frais afférents aux citations des experts et témoins  ainsi que les taxes qui peuvent demandées par les experts et témoins lors de leur comparution à l’audience.
 

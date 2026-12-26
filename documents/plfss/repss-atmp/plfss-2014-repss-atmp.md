@@ -1107,9 +1107,7 @@ Sous-indicateur n°7-2 : Nombre de personnes admises en préretraite FCAATA et m
 
 - les salariés ou anciens salariés de ports ou d’établissements de la construction et de la réparation navale ayant, pour ces établissements, exercé un métier listé par arrêté interministériel (liste 2).
 
-- les salariés ou anciens salariés du régime général ou du régime AT-MP des salariés agricoles
-
-reconnus atteints d’une maladie professionnelle provoquée par l’amiante (asbestose, mésothéliome, cancer broncho-pulmonaire, tumeur pleurale bénigne et plaque pleurale). Pour que les travailleurs de ces secteurs soient éligibles à l’allocation, les établissements des listes 1 et 2 doivent figurer sur une liste établie par arrêté des ministres chargés du travail, de la Sécurité sociale et du budget.
+- les salariés ou anciens salariés du régime général ou du régime AT-MP des salariés agricoles reconnus atteints d’une maladie professionnelle provoquée par l’amiante (asbestose, mésothéliome, cancer broncho-pulmonaire, tumeur pleurale bénigne et plaque pleurale). Pour que les travailleurs de ces secteurs soient éligibles à l’allocation, les établissements des listes 1 et 2 doivent figurer sur une liste établie par arrêté des ministres chargés du travail, de la Sécurité sociale et du budget.
 
 #### Flux annuels de nouveaux allocataires du FCAATA par mode d’entrée, de 2000 à 2014
 

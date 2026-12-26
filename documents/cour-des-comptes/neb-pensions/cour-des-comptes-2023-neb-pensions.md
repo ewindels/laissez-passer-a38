@@ -924,9 +924,7 @@ Les autres dépenses du programme sont principalement constituées :
 
 - des frais de gestion administrative du FSPOEIE par la CDC, établis sur la base des données prévisionnelles d’activité (6,8 M€ prévus en 2023 contre 6,1 M€ en LFI pour 2022) ;
 
-- des rentes d’accident du travail des ouvriers civils des établissements militaires
-
-(RATOCEM) et des frais de gestion administrative facturés par la CDC au titre de ce régime (57,7 M€ prévus en 2023).
+- des rentes d’accident du travail des ouvriers civils des établissements militaires (RATOCEM) et des frais de gestion administrative facturés par la CDC au titre de ce régime (57,7 M€ prévus en 2023).
 
 <!-- p. 29 -->
 <!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2023 29 -->

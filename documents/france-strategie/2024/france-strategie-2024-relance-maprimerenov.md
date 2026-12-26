@@ -412,21 +412,21 @@ Dans la synthèse du tableau de bord de la planification écologique, publié le
 
 Encadré 1 – Différents concepts de rénovation
 
-• Selon la loi « Climat et Résilience », la rénovation énergétique est dite performante lorsque des travaux, qui veillent à assurer des conditions satisfaisantes de renouvellement de l’air, permettent de respecter les conditions suivantes :
+- Selon la loi « Climat et Résilience », la rénovation énergétique est dite performante lorsque des travaux, qui veillent à assurer des conditions satisfaisantes de renouvellement de l’air, permettent de respecter les conditions suivantes :
 
-– l’atteinte de la classe A ou B au sens du diagnostic de performance énergétique1 ;
+- l’atteinte de la classe A ou B au sens du diagnostic de performance énergétique1 ;
 
 - l’étude des six postes de travaux de rénovation suivants : l’isolation des murs, l’isolation des planchers bas, l’isolation de la toiture, le remplacement des menuiseries extérieures, la ventilation, la production de chauffage et d’eau chaude sanitaire ainsi que les interfaces associées.
 
-• La loi Climat et Résilience introduit également la notion de rénovation énergétique performante globale.
+- La loi Climat et Résilience introduit également la notion de rénovation énergétique performante globale.
 
 Une rénovation énergétique performante est qualifiée de globale lorsqu’elle est réalisée dans un délai maximal de dix-huit mois pour les bâtiments ou parties de bâtiment ne comprenant qu’un seul logement et de vingt-quatre mois pour les autres bâtiments ou parties de bâtiments et que les six postes de travaux (l’isolation des murs, l’isolation des planchers bas, l’isolation de la toiture, le remplacement des menuiseries extérieures, la ventilation, la production de chauffage et d’eau chaude sanitaire ainsi que les interfaces associées) ont été traités.
 
-• Le gain énergétique réalisé lors d’une rénovation complète équivalente correspond au gain réalisé lors de la rénovation de l’ensemble d’un bâtiment à un niveau très performant2 selon la stratégie nationale bas carbone.
+- Le gain énergétique réalisé lors d’une rénovation complète équivalente correspond au gain réalisé lors de la rénovation de l’ensemble d’un bâtiment à un niveau très performant2 selon la stratégie nationale bas carbone.
 
-• Rénovation globale au sens MaPrimeRénov’ :
+- Rénovation globale au sens MaPrimeRénov’ :
 
-– jusqu’au 31 décembre 2023, réaliser d’importants travaux de rénovation énergétique dans votre logement. Pour cela, vos travaux doivent permettre de réaliser un gain énergétique d’au minimum 35 % pour les ménages modestes et très modestes ou un gain énergétique d’au minimum 55 % pour les ménages à revenus supérieurs et intermédiaires. Le montant de la prime varie en fonction du montant de vos ressources ;
+- jusqu’au 31 décembre 2023, réaliser d’importants travaux de rénovation énergétique dans votre logement. Pour cela, vos travaux doivent permettre de réaliser un gain énergétique d’au minimum 35 % pour les ménages modestes et très modestes ou un gain énergétique d’au minimum 55 % pour les ménages à revenus supérieurs et intermédiaires. Le montant de la prime varie en fonction du montant de vos ressources ;
 
 - à partir de 2024, le parcours accompagné financera des rénovations performantes au sens de la loi (voir ci-dessus), le cas échéant par étapes, voire globales si elles sont réalisées en moins de dix-huit mois.
 
@@ -515,42 +515,42 @@ Tableau 2 – Nouvelles dispositions de MaPrimeRénov’
 | Dispositions | Nouvelles dispositions de MaPrimeRénov’ | Date de mise en œuvre |
 | --- | --- | --- |
 | Élargissement du périmètre |  | Octobre 2020* avec dépôt des dossiers à partir de janvier |
-| › | ● Les propriétaires aux revenus intermédiaires et supérieurs sont désormais éligibles |  |
-| › | ● Les propriétaires bailleurs | Juillet 2021 pour les bailleurs |
+| › | Les propriétaires aux revenus intermédiaires et supérieurs sont désormais éligibles |  |
+| › | Les propriétaires bailleurs | Juillet 2021 pour les bailleurs |
 | › | (jusqu’à trois logements mis à la location) |  |
-| ›› Forfait | ● Forfait « rénovation globale » pour les ménages intermé-diaires et supérieurs, conditionné à un gain énergétique de 55 % sur un logement de plus de deux ans | Octobre 2020 |
-| › | ● Revalorisation des forfaits pour MaPrimeRénov’ violet | 1er février 2023 |
+| ›› Forfait | Forfait « rénovation globale » pour les ménages intermé-diaires et supérieurs, conditionné à un gain énergétique de 55 % sur un logement de plus de deux ans | Octobre 2020 |
+| › | Revalorisation des forfaits pour MaPrimeRénov’ violet | 1er février 2023 |
 | › | (de 7 000 à 10 000 €) et MaPrimeRénov’ rose |  |
 | › | (3 500 à 5 000 €) |  |
 | Bonifications |  | Octobre 2020 avec dépôt des dossiers dès janvier 2021 et juillet 2021 pour les bailleurs |
-| › | ● Bonus Bâtiment basse consommation (BBC) |  |
+| › | Bonus Bâtiment basse consommation (BBC) |  |
 | › | pour l’atteinte de l’étiquette B ou A |  |
 | › |  | Octobre 2020 avec dépôt des dossiers à partir de janvier 2021 pour les occupants et juillet 2021 pour les bailleurs |
-| ›› | ● Bonus sortie de passoire lorsque les travaux permettent de sortir le logement de l’état de passoire thermique |  |
+| ›› | Bonus sortie de passoire lorsque les travaux permettent de sortir le logement de l’état de passoire thermique |  |
 | ›› | (étiquette énergie F ou G) |  |
 | ›› |  Hausse de 1 000 € dans le cadre d’une installation de système de chauffage vertueux (fonctionnant à partir d’énergies renouvelables)(1) | 15 avril 2022 au 30 avril 2023(2) |
 | › |  Revalorisation à la hausse des forfaits pour les foyers | 2022 |
 | › | fermés et les inserts à bois (passant de 2 000 € à 2 500 € |  |
 | › | pour MaPrimeRénov’ bleu, de 1 200 € à 1 500 € pour MaPrimeRénov’ jaune, et de 600 € à 800 € pour MaPrimeRénov’ violet) |  |
-| › | ● Fin de la prime à l’achat d’une chaudière à gaz, y compris celle à très haute performance énergétique | 1er janvier 2023 |
-| › | ● Baisse des primes pour l’installation d’un poêle à granulés et d’une VMC double flux (diminution de 500 €) | 1er février 2023 |
-| › | ● Fin de l’aide sur certains projets d’isolation en mono-geste, destinés aux ménages à ressources supérieur : | 1er janvier 2021 au 1er avril 2023 |
+| › | Fin de la prime à l’achat d’une chaudière à gaz, y compris celle à très haute performance énergétique | 1er janvier 2023 |
+| › | Baisse des primes pour l’installation d’un poêle à granulés et d’une VMC double flux (diminution de 500 €) | 1er février 2023 |
+| › | Fin de l’aide sur certains projets d’isolation en mono-geste, destinés aux ménages à ressources supérieur : | 1er janvier 2021 au 1er avril 2023 |
 | › | aménagement de combles, isolation des toits-terrasses, isolation des murs par l’extérieur ou l’intérieur |  |
-| › | ● Fin du bonus de 1 000 € pour le remplacement d’une chaudière au fioul ou à gaz par un équipement d’énergie renouvelable | 7 avril 2022 au 1er avril 2023 |
+| › | Fin du bonus de 1 000 € pour le remplacement d’une chaudière au fioul ou à gaz par un équipement d’énergie renouvelable | 7 avril 2022 au 1er avril 2023 |
 | Accompa-gnement |  | Octobre 2020 avec dépôt des dossiers dès janvier 2021 pour les propriétaires occupants Juillet 2021 pour les bailleurs |
-| › | ● Soutien financier pour l’assistance à maîtrise d’ouvrage |  |
+| › | Soutien financier pour l’assistance à maîtrise d’ouvrage |  |
 | ›› | (AMO). Il s’agit d’un forfait optionnel |  |
-| › | ● Mon Accompagnateur Rénov’(3) qui réalise une mission de suivi personnalisé et pluridisciplinaire à toutes les étapes du projet de travaux (l’accompagnement se faisait auparavant par le réseau FAIRE et les opérateurs habilités par l’Anah) | 1er janvier 2023 |
-| ›› MPR Sérénité | ● MaPrimeRénov’ Sérénité remplace Habiter Mieux Sérénité. | Janvier 2022 pour les ménages aux revenus très modestes et modestes |
+| › | Mon Accompagnateur Rénov’(3) qui réalise une mission de suivi personnalisé et pluridisciplinaire à toutes les étapes du projet de travaux (l’accompagnement se faisait auparavant par le réseau FAIRE et les opérateurs habilités par l’Anah) | 1er janvier 2023 |
+| ›› MPR Sérénité | MaPrimeRénov’ Sérénité remplace Habiter Mieux Sérénité. | Janvier 2022 pour les ménages aux revenus très modestes et modestes |
 | ›› | Elle soutient les rénovations globales de ménages modestes et très modestes |  |
-|  | ● Revalorisation des plafonds de travaux permettant de | 1er février 2023 |
+|  | Revalorisation des plafonds de travaux permettant de | 1er février 2023 |
 |  | bénéficier de la prime (passant de 30 000 € à 35 000 €) |  |
 | › MPR Copropriétés |  Aide pour les travaux des parties communes des copropriétés, versée au syndic au nom des copropriétaires, conditionnée à des gains énergétiques de 35 % et aux copropriétés comprenant au moins 75 % de résidences principales | Octobre 2020 avec dépôt des dossiers à partir de janvier 2021 |
-| ›› | ● Revalorisation des plafonds de travaux (passant | 1er février 2023 |
+| ›› | Revalorisation des plafonds de travaux (passant | 1er février 2023 |
 | ›› | de 15 000 € à 25 000 €). Les primes individuelles complémentaires versées aux ménages qui résident |  |
 | ›› | dans la copropriété sont doublées : elles passent à 3 000 € |  |
 | ›› | pour les propriétaires très modestes et à 1 500 € pour les ménages modestes |  |
-| ›› | ● Revalorisation des taux de financement : pour les ménages aux revenus très modestes, elle est portée à 65 % du montant des travaux (contre 50 % auparavant) |  |
+| ›› | Revalorisation des taux de financement : pour les ménages aux revenus très modestes, elle est portée à 65 % du montant des travaux (contre 50 % auparavant) |  |
 | ›› | et pour les ménages aux revenus modestes à 50 % du montant des travaux (contre 35 % auparavant) |  |
 | ›› Durcissement des conditions d’éligibilité |  Ancienneté du logement : quinze ans à compter de la notification de la décision d’octroi de la prime | 1er janvier 2022 |
 | ›› | (contre deux ans auparavant). Exception faite pour les changements de chaudière fonctionnant au fioul |  |
@@ -599,7 +599,7 @@ Dans le cadre du projet de loi de finances 2024, afin de soutenir la montée en 
 
 Pour réussir cet objectif, MaPrimeRénov’ sera restructurée à partir de 2024 en deux parcours :
 
-• un parcours « accompagné », à destination des ménages souhaitant s’engager dans des travaux de rénovation permettant un gain minimal de deux classes sur leur DPE. Ce parcours cible notamment les passoires thermiques (logements classés F et G au sens du DPE). Ces ménages bénéficieront d’un accompagnement systématique ainsi que de taux de financement et de plafonds de travaux éligibles significativement relevés. Ainsi, pour un ménage aux revenus très modestes, le taux de financement socle sera de 80 % pour une assiette de travaux éligible comprise entre 40 000 et 70 000 € (HT) selon l’ambition du projet. Les taux de financement seront majorés de 10 % pour les passoires thermiques qui atteignent au moins l’étiquette D du DPE après travaux.
+- un parcours « accompagné », à destination des ménages souhaitant s’engager dans des travaux de rénovation permettant un gain minimal de deux classes sur leur DPE. Ce parcours cible notamment les passoires thermiques (logements classés F et G au sens du DPE). Ces ménages bénéficieront d’un accompagnement systématique ainsi que de taux de financement et de plafonds de travaux éligibles significativement relevés. Ainsi, pour un ménage aux revenus très modestes, le taux de financement socle sera de 80 % pour une assiette de travaux éligible comprise entre 40 000 et 70 000 € (HT) selon l’ambition du projet. Les taux de financement seront majorés de 10 % pour les passoires thermiques qui atteignent au moins l’étiquette D du DPE après travaux.
 
 [^1]: 1 Gouvernement (2022), « Aides à la rénovation énergétique des logements en 2023 : des évolutions au premier trimestre afin d’accroître le soutien aux rénovations les plus performantes », communiqué de presse, 22 décembre.
 
@@ -609,7 +609,7 @@ Pour réussir cet objectif, MaPrimeRénov’ sera restructurée à partir de 202
 <!-- entete-page: Le dispositif MaPrimeRénov’ Chapitre 6 -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 23 JANVIER 2024 -->
 
-• un parcours sans accompagnement constitué d’aides forfaitaires définies par type de travaux visant à soutenir la décarbonation du chauffage des locaux et de la production d’eau chaude sanitaire dans les logements, à destination des ménages dont le bâti a déjà une performance énergétique suffisante (les ménages auront l’obligation de fournir un DPE à l’entrée du parcours).
+- un parcours sans accompagnement constitué d’aides forfaitaires définies par type de travaux visant à soutenir la décarbonation du chauffage des locaux et de la production d’eau chaude sanitaire dans les logements, à destination des ménages dont le bâti a déjà une performance énergétique suffisante (les ménages auront l’obligation de fournir un DPE à l’entrée du parcours).
 
 <!-- tableau id=p023-t225 pages=23 -->
 Tableau 3 – Évolution des primes de MaPrimeRénov’
@@ -1672,9 +1672,9 @@ Cette section analyse les rénovations énergétiques globales aidées par les d
 
 La réduction de la consommation énergétique passe en priorité par la réduction du nombre de passoires thermiques1 qui représentent un enjeu à double titre :
 
-• un enjeu environnemental : ce sont des logements qui consomment plus d’énergie que la moyenne pour un confort thermique limité2. La consommation des passoires thermiques dépasse ainsi les 330 kWh/m2 par an et leurs émissions de gaz à effet de serre sont supérieures à 70 kgCO2eq/m² par an3 ;
+- un enjeu environnemental : ce sont des logements qui consomment plus d’énergie que la moyenne pour un confort thermique limité2. La consommation des passoires thermiques dépasse ainsi les 330 kWh/m2 par an et leurs émissions de gaz à effet de serre sont supérieures à 70 kgCO2eq/m² par an3 ;
 
-• un enjeu social : il s’agit de lutter contre la précarité énergétique4 et de permettre à l’ensemble des ménages de vivre dans des logements sains en réduisant la facture énergétique des ménages les plus modestes et les conséquences sanitaires.
+- un enjeu social : il s’agit de lutter contre la précarité énergétique4 et de permettre à l’ensemble des ménages de vivre dans des logements sains en réduisant la facture énergétique des ménages les plus modestes et les conséquences sanitaires.
 
 Selon les estimations du SDES sur les données DPE5, la part des passoires thermiques dans le parc de résidences principales est de 15,7 % au 1er janvier 2023, soit 4,8 millions de logements (voir Graphique 8). Ce montant atteint 6,6 millions de logements sur l’ensemble du parc (y compris les résidences secondaires). Par rapport à la précédente estimation au 1er janvier 2022, le nombre de passoires énergétiques est estimé en baisse d’un peu plus de 7 % (5,1 millions de résidences principales au 1er janvier 2022, soit 17,1 %, et 7,1 millions sur l’ensemble du parc, soit 19,5 %).
 

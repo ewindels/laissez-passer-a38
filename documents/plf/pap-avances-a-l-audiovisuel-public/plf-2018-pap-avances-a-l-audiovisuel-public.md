@@ -44,17 +44,17 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte de concours financiers, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
+- les évaluations de recettes annuelles du compte ;
 
-### – les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
+- les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
 
-### – un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
+- un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
 
 - présentation stratégique du PAP du programme ;
 
 - objectifs et indicateurs de performances du programme ;
 
-### – la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes.
+- la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
 
@@ -2208,11 +2208,11 @@ Cet indicateur de notoriété est particulièrement sensible aux évolutions mé
 
 Ainsi, pour les radios, en matière de notoriété entre 2015 et 2016, Africa n°1 a perdu 11 points, BBC 13 points et VOA 8 points. Côté TV, CNN international a perdu 12 points de notoriété entre 2015 et 2016, Euronews 11 points et Al Jazeera 9 points.
 
-→ France 24 fait partie des 3 chaînes de télévision les plus connues en Afrique francophone avec 83 % de notoriété grand public et 99 % de notoriété cadres et dirigeants, devançant largement l’ensemble des autres  télévisions d’information internationales sur cet indicateur.
+- France 24 fait partie des 3 chaînes de télévision les plus connues en Afrique francophone avec 83 % de notoriété grand public et 99 % de notoriété cadres et dirigeants, devançant largement l’ensemble des autres télévisions d’information internationales sur cet indicateur.
 
-→ RFI, se maintient comme radio la plus connue sur l’ensemble de l’Afrique francophone avec des niveaux très élevés sur la cible grand public (90 %) et sur la cible des cadres et dirigeants (99 %). Sa notoriété est supérieure à celle de Africa n°1, BBC, VOA, radio Chine et Deutsche Welle.
+- RFI, se maintient comme radio la plus connue sur l’ensemble de l’Afrique francophone avec des niveaux très élevés sur la cible grand public (90 %) et sur la cible des cadres et dirigeants (99 %). Sa notoriété est supérieure à celle de Africa n°1, BBC, VOA, radio Chine et Deutsche Welle.
 
-→ La notoriété grand public de MCD au Proche et Moyen-Orient la place à un niveau équivalent à ceux de la BBC Arabic (14 % de notoriété) et de la radio américaine Sawa (13 %).
+- La notoriété grand public de MCD au Proche et Moyen-Orient la place à un niveau équivalent à ceux de la BBC Arabic (14 % de notoriété) et de la radio américaine Sawa (13 %).
 
 ### OBJECTIF N° 3
 
@@ -2604,24 +2604,16 @@ Depuis le 1er janvier 1995, le fonds initial de l’INA s’est enrichi des prog
 
 Conformément à l’article 53 de la loi du 30 septembre 1986, un quatrième contrat d'objectifs et de moyens (COM) de l’établissement pour la période 2015-2019 a été signé le 21 décembre 2015. Les principaux objectifs de ce COM consistent à :
 
-- réaffirmer la mission patrimoniale de l’établissement : un plan de sauvegarde et de numérisation (PSN), lancé
-
-en 1999 pour conserver sous un format durablement exploitable ses fonds audiovisuels. Ce chantier, mené jusqu’à présent avec succès, est en voie d’achèvement. Le COM 2015-2019 prévoit que le PSN sera finalisé à 91 % en 2019 ;
+- réaffirmer la mission patrimoniale de l’établissement : un plan de sauvegarde et de numérisation (PSN), lancé en 1999 pour conserver sous un format durablement exploitable ses fonds audiovisuels. Ce chantier, mené jusqu’à présent avec succès, est en voie d’achèvement. Le COM 2015-2019 prévoit que le PSN sera finalisé à 91 % en 2019 ;
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Institut national de l'audiovisuel Programme n° 845 87 -->
 
-- renforcer son ambition commerciale en diversifiant ses clients : afin de faire face au vieillissement des fonds
+- renforcer son ambition commerciale en diversifiant ses clients : afin de faire face au vieillissement des fonds sur lesquels l’Institut possède des droits et l’atonie du marché national, le COM prévoit que l’INA devra accentuer sa politique de prise de mandats commerciaux sur des fonds qui lui sont confiés afin d’enrichir son offre et développer son outil de commercialisation de ces fonds, la plate-forme INA Médias pro. L’INA vient par ailleurs de lancer sa plate-forme SVOD. Le renforcement de ces offres s’accompagnera de la recherche de nouveaux marchés, en région, auprès d’entreprises « hors médias » ou encore à l’international ;
 
-sur lesquels l’Institut possède des droits et l’atonie du marché national, le COM prévoit que l’INA devra accentuer sa politique de prise de mandats commerciaux sur des fonds qui lui sont confiés afin d’enrichir son offre et développer son outil de commercialisation de ces fonds, la plate-forme INA Médias pro. L’INA vient par ailleurs de lancer sa plate-forme SVOD. Le renforcement de ces offres s’accompagnera de la recherche de nouveaux marchés, en région, auprès d’entreprises « hors médias » ou encore à l’international ;
+- accroître son potentiel d’innovation : l’INA prévoit de renforcer, en partenariat avec l’éducation nationale, son rôle en matière d’éducation aux médias et de décryptage de l’information. Il est également prévu de créer un Observatoire de l’audiovisuel et du numérique, lieu de réflexion prospective sur l’avenir des nouveaux médias. L’INA prévoit de renforcer ses liens avec son écosystème, notamment avec les jeunes entreprises innovantes ;
 
-- accroître son potentiel d’innovation : l’INA prévoit de renforcer, en partenariat avec l’éducation nationale, son
-
-rôle en matière d’éducation aux médias et de décryptage de l’information. Il est également prévu de créer un Observatoire de l’audiovisuel et du numérique, lieu de réflexion prospective sur l’avenir des nouveaux médias. L’INA prévoit de renforcer ses liens avec son écosystème, notamment avec les jeunes entreprises innovantes ;
-
-- moderniser sa gestion sociale, financière et immobilière : Le COM prévoit que l’INA renforce ses procédures
-
-d’achat et de contrôle comptable et financier, élabore un plan de gestion prévisionnelle des emplois et des compétences, et lance un chantier immobilier qui permettra le regroupement des activités à Bry-sur-Marne, l’amélioration des conditions de travail et la création d’un nouveau centre de stockage des archives pour un coût de l’ordre de 25 M€.
+- moderniser sa gestion sociale, financière et immobilière : Le COM prévoit que l’INA renforce ses procédures d’achat et de contrôle comptable et financier, élabore un plan de gestion prévisionnelle des emplois et des compétences, et lance un chantier immobilier qui permettra le regroupement des activités à Bry-sur-Marne, l’amélioration des conditions de travail et la création d’un nouveau centre de stockage des archives pour un coût de l’ordre de 25 M€.
 
 Enfin, l’Institut participe au projet commun d’offre publique d’information en continu, en fournissant plusieurs modules quotidiens visant à éclairer l’actualité au travers des fonds documentaires dont dispose l’INA.
 
@@ -2780,7 +2772,7 @@ L’effort de maîtrise engagé dans les trois précédents COM doit être pours
 <!-- p. 92 -->
 <!-- entete-page: 92 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
-### – Ressources propres de l’INA
+### Ressources propres de l’INA
 
 Cet indicateur doit permettre de vérifier que l’intensification et la diversification des activités de l’INA s’accompagnent bien d’une maîtrise de l’équilibre entre ressources propres et ressources publiques.
 
@@ -3496,7 +3488,7 @@ Part des « ressources propres élargies » Les financements belges, suisses, ca
 
 La maîtrise des coûts rend nécessaire la maîtrise de l’évolution de la masse salariale. Comme dans les précédents PAP, les salaires des correspondants étrangers salariés sont inclus dans cet indicateur.
 
-·         Nombre d'ETP (équivalents temps plein) permanents et non permanents Cet indicateur de suivi permet de suivre l’évolution des effectifs. Frais généraux
+- Nombre d'ETP (équivalents temps plein) permanents et non permanents Cet indicateur de suivi permet de suivre l’évolution des effectifs. Frais généraux
 
 L’objectif est de maîtriser l’évolution des frais généraux, afin de permettre une allocation maximale du budget à des dépenses concernant le cœur de métier de TV5 Monde (programmes, diffusion, développements).
 

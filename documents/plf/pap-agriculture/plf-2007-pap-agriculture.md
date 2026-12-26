@@ -256,9 +256,7 @@ Dans le domaine agricole et rural, le programme vise à accompagner l'agricultur
 
 ### OBJECTIF 4 : Mettre en oeuvre les actions des directions départementales de l’agriculture et de la forêt dans des conditions optimales de coût et de qualité de service
 
-- INDICATEUR 4.1 : Efficience de la masse salariale en Direction départementale de l’agriculture et de la forêt
-
-(DDAF)
+- INDICATEUR 4.1 : Efficience de la masse salariale en Direction départementale de l’agriculture et de la forêt (DDAF)
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 CRÉDITS DU PROGRAMME PLF 2007 -->
@@ -573,8 +571,8 @@ Enfin, une partie substantielle des crédits nationaux alloués au secteur est c
 | Actions structurelles de la pêche (suivi et contrôle) | 2,4 | 1,2 | 13,1 |
 | Autres | 0,2 | 0,2 | 0,6 |
 | Total | 33,2 | 56,0 | 65,50 |
-| • dont FEOGA - G | 7,6 | 9,6 | 13,4 |
-| • dont IFOP | 25,6 | 46,4 | 52,1 |
+| dont FEOGA - G | 7,6 | 9,6 | 13,4 |
+| dont IFOP | 25,6 | 46,4 | 52,1 |
 <!-- /tableau -->
 
 Unité : millions d’euros Source : MAP – DAFL - Les concours publics aux pêches maritimes et aux cultures marines. (*) Mareyage, IAA et développement de la consommation des produits de la mer ACTION n° 07 Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et orientation des marchés et de la forêt
@@ -2172,9 +2170,7 @@ notamment dans le domaine qualitatif ;
 
 ### OBJECTIF 1 : Développer et promouvoir la production agricole sous signes officiels de qualité
 
-- INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée
-
-(S.A.U).
+- INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U).
 
 - INDICATEUR 1.2 : Part des volumes commercialisés bénéficiant d’une Indication géographique protégée (IGP), par type de production.
 

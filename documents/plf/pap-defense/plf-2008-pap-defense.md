@@ -3751,9 +3751,7 @@ Source des données : l'état-major des armées, de l'armée de terre, de la mar
 
 - les crédits de fonctionnement classés sous la fonction « activité » ;
 
-- les crédits de fonctionnement des sous-actions «commandement – forces» et des sous-actions 11 (DRM), 13 (commandement interarmées), 14
-
-(DIRISI), 80 (SSA), 81 (SEA) et 83 (complémentaire) classées sous l’attribut « activité » ;
+- les crédits de fonctionnement des sous-actions «commandement – forces» et des sous-actions 11 (DRM), 13 (commandement interarmées), 14 (DIRISI), 80 (SSA), 81 (SEA) et 83 (complémentaire) classées sous l’attribut « activité » ;
 
 - les crédits liés aux munitions (agrégat LPM). Au dénominateur, l'ensemble du titre 3 (LPM, hors LPM). Le deuxième sous-indicateur identifie les crédits consacrés à l'entretien programmé du matériel (EPM) de l'agrégat LPM rapporté à l'ensemble du titre 3 (LPM, hors LPM). Cette distinction est motivée par le souci de distinguer deux domaines possédant chacun des leviers d'action différents (rationalisation des processus et les réformes en organisation). OBJECTIF n° 7 : Pourvoir au besoin des forces en personnel qualifié et motivé en optimisant les coûts
 
@@ -6790,9 +6788,7 @@ Besoins opérationnels de la fonction : Les activités des forces soutenues par 
 
 - Les activités d'entraînement supérieur, les grands exercices et concours aux autres armées, la coopération et les relations internationales ;
 
-- Les activités destinées à l'acquisition par les unités de leur qualification opérationnelle : essais, stages de mise en condition, ainsi que l'entraînement élémentaire pour la force d'action navale de la sous-action 41 (acquisition par les pilotes et les équipages de leurs qualifications aéronautiques et opérationnelles et maintien dans le temps de ces qualifications) et les forces sous-marines (sous-action 42), et cours de commandement pour les forces sous-marines. Dans le domaine opérationnel, les moyens déployés peuvent accomplir des missions qui servent simultanément plusieurs fonctions stratégiques. Par ailleurs, toutes les unités à la mer concourent à la sauvegarde maritime, quelle que soit leur activité. Sous-action 41 - activités de la force d'action navale
-
-a. Unités concernées 1 porte-avions, 2 frégates de défense anti-aérienne, 22 frégates multi-missions, 21 bâtiments de souveraineté, 14 bâtiments de guerre des mines, 4 bâtiments amphibies, 5 bâtiments de soutien logistique, 21 bâtiments de souveraineté, 39 bâtiments de police et de surveillance, 26 autres bâtiments d'expérimentation et de sauvegarde maritime, 19 unités amphibies de support, 12 bâtiments d’entraînement et de formation, l'état-major de la force d'action navale.
+- Les activités destinées à l'acquisition par les unités de leur qualification opérationnelle : essais, stages de mise en condition, ainsi que l'entraînement élémentaire pour la force d'action navale de la sous-action 41 (acquisition par les pilotes et les équipages de leurs qualifications aéronautiques et opérationnelles et maintien dans le temps de ces qualifications) et les forces sous-marines (sous-action 42), et cours de commandement pour les forces sous-marines. Dans le domaine opérationnel, les moyens déployés peuvent accomplir des missions qui servent simultanément plusieurs fonctions stratégiques. Par ailleurs, toutes les unités à la mer concourent à la sauvegarde maritime, quelle que soit leur activité. Sous-action 41 - activités de la force d'action navale a. Unités concernées 1 porte-avions, 2 frégates de défense anti-aérienne, 22 frégates multi-missions, 21 bâtiments de souveraineté, 14 bâtiments de guerre des mines, 4 bâtiments amphibies, 5 bâtiments de soutien logistique, 21 bâtiments de souveraineté, 39 bâtiments de police et de surveillance, 26 autres bâtiments d'expérimentation et de sauvegarde maritime, 19 unités amphibies de support, 12 bâtiments d’entraînement et de formation, l'état-major de la force d'action navale.
 
 #### b. Activités principales des forces prévues en 2008
 
@@ -6839,9 +6835,7 @@ b. Activités principales des forces prévues en 2008 - Missions d'action de l'�
 
 - Participation à la majorité des missions de la force d'action navale (FAN) par détachements d'hélicoptères embarqués ;
 
-- Entraînement des pilotes et équipages conformément à la norme d'entraînement requise par la LPM. Sous-action 44 - activités de la force des fusiliers marins et commandos
-
-a. Unités concernées 5 commandos marine, 2 groupements de fusiliers marins, 7 compagnies de fusiliers marins et l'état-major.
+- Entraînement des pilotes et équipages conformément à la norme d'entraînement requise par la LPM. Sous-action 44 - activités de la force des fusiliers marins et commandos a. Unités concernées 5 commandos marine, 2 groupements de fusiliers marins, 7 compagnies de fusiliers marins et l'état-major.
 
 b. Activités principales des forces incluses dans la sous-action prévues en 2008 - Opérations spéciales sur les théâtres actifs (Afghanistan, Côte d'Ivoire) ;
 
@@ -13662,9 +13656,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 - régularisation du double compte du montant des engagements juridiques sur les programmes d’armement confiés à l’OCCAR et à la NAHEMA (-10 597,29 M€). Ce montant recouvre essentiellement les programmes en cours suivants : A400M (3 609 M€), FREMM (4 523 M€), FSAF (1 382 M€) et NH 90 (931 M€) ;
 
-- prise en compte des montants d’engagements d’AE de la gestion 2006, définitivement arrêtés en loi de règlement 2006
-
-(- 667,28 M€) ;
+- prise en compte des montants d’engagements d’AE de la gestion 2006, définitivement arrêtés en loi de règlement 2006 (- 667,28 M€) ;
 
 - correction du reste à payer au 31 décembre 2005 établi pour les opérations du niveau central, sur la base des engagements juridiques et non des engagements comptables (- 263,26 M€) ;
 

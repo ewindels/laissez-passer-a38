@@ -1277,13 +1277,9 @@ L’action réglementaire de la DGCIS se situe en amont des interventions, plus 
 
 Différents acteurs concourent à la mise en œuvre de l’action :
 
-- les opérateurs de l’État : l'Agence nationale des fréquences (ANFR), l'Institut national de la propriété industrielle
+- les opérateurs de l’État : l'Agence nationale des fréquences (ANFR), l'Institut national de la propriété industrielle (INPI) et l'Association française de normalisation (AFNOR) ;
 
-(INPI) et l'Association française de normalisation (AFNOR) ;
-
-- divers intervenants contribuent à la réalisation des objectifs de l’action, tel que le Comité français d’accréditation
-
-(COFRAC), qui intervient pour l’agrément des laboratoires d'essais.
+- divers intervenants contribuent à la réalisation des objectifs de l’action, tel que le Comité français d’accréditation (COFRAC), qui intervient pour l’agrément des laboratoires d'essais.
 
 ### Politique réglementaire et fiscale
 

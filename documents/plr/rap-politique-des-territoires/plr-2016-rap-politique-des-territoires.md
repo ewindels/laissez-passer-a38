@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -3135,24 +3141,31 @@ Le détail des réalisations de l’année 2016 se répartissent comme suit :
 
 Les engagements ont tous concerné la mesure « Eau potable » pour un total de 3 859 798 € :
 
-– réhabilitation et mise en conformité du réservoir d’eau potable de Salvi : 708 000 € ; – réfection du réseau de distribution d’eau potable de la commune de Ville di Pariso : 222 453 € ; – réhabilitation des infrastructures d’eau potable de la commune de Murato : 862 980 € ; – travaux sur les réservoirs de Piombello et d’Ancone – Commune de Casaglione et de Calcatoggio : 231 000 € ; – restructuration et renforcement de l’alimentation en eau potable – tranche 1 - de la commune de Sainte Lucie de Tallano : 1 307 200 € ; – restructuration du réseau d’eau potable de la commune de Lozzi : 528 165 €.
+- réhabilitation et mise en conformité du réservoir d’eau potable de Salvi : 708 000 € ;
+- réfection du réseau de distribution d’eau potable de la commune de Ville di Pariso : 222 453 € ;
+- réhabilitation des infrastructures d’eau potable de la commune de Murato : 862 980 € ;
+- travaux sur les réservoirs de Piombello et d’Ancone – Commune de Casaglione et de Calcatoggio : 231 000 € ;
+- restructuration et renforcement de l’alimentation en eau potable – tranche 1 - de la commune de Sainte Lucie de Tallano : 1 307 200 € ;
+- restructuration du réseau d’eau potable de la commune de Lozzi : 528 165 €.
 
 Les mandatements de l’année pour cet axe se sont élevés à 3 951 386 € :
 
-– eau brute : 654 542 € – eau potable : 1 972 732 € – assainissement : 132 091 € – lutte contre les inondations : 743 309 € ; – déchets : 449 210 €.
+- eau brute : 654 542 € – eau potable : 1 972 732 € – assainissement : 132 091 € – lutte contre les inondations : 743 309 € ;
+- déchets : 449 210 €.
 
 Axe 2 : Renforcer les infrastructures de mise en valeur du territoire insulaire Les engagements pour cet axe se sont élevés à 13 821 514 €, dont :
 
-– 6 030 000 € dédiés aux routes, au ferroviaire et aux ports dont : – RN 198 (RT 10) – Aménagement du Boulevard Urbain Sud de Porto Vecchio – 1 re section – Pk 21.000 à 22.400 – opération grand port de Bastia-Corse, études hydro sédimentaires – opération grand port de Bastia-Corse, étude géo techniques – régénération du pont ferroviaire du Vecchio
+- 6 030 000 € dédiés aux routes, au ferroviaire et aux ports dont :
+- RN 198 (RT 10) – Aménagement du Boulevard Urbain Sud de Porto Vecchio – 1 re section – Pk 21.000 à 22.400 – opération grand port de Bastia-Corse, études hydro sédimentaires – opération grand port de Bastia-Corse, étude géo techniques – régénération du pont ferroviaire du Vecchio
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-– 6 782 978 € dédiés au développement urbain et au logement social – reconstruction de l’école Salines sur site : 3 297 120 € – restructuration du carrefour giratoire « Notre Dame des Victoires » : 159 337 € – PRU Cannes-Salines-Avenue Nicolas Peraldi : 1 679 911 € – PRU Cannes-Salines / requalification de la rue « Achille Peretti » : 565 544 € – PRU Cannes Salines / requalification des rues transversales sud : « Rue Candia »& »Rue Jean Lluis » : 1 081 066 €.
+- 6 782 978 € dédiés au développement urbain et au logement social – reconstruction de l’école Salines sur site : 3 297 120 € – restructuration du carrefour giratoire « Notre Dame des Victoires » : 159 337 € – PRU Cannes-Salines-Avenue Nicolas Peraldi : 1 679 911 € – PRU Cannes-Salines / requalification de la rue « Achille Peretti » : 565 544 € – PRU Cannes Salines / requalification des rues transversales sud : « Rue Candia »& »Rue Jean Lluis » : 1 081 066 €.
 
-– 501 080 € ont été dédiés à l’agriculture notamment dans la cadre de la poursuite des investissements structurels du SMAC.
+- 501 080 € ont été dédiés à l’agriculture notamment dans la cadre de la poursuite des investissements structurels du SMAC.
 
-– 507 456 € ont été consacrés à la maîtrise du foncier pour le fonctionnement du GIRTEC.
+- 507 456 € ont été consacrés à la maîtrise du foncier pour le fonctionnement du GIRTEC.
 
 Les mandatements de l’année pour cet axe se sont élevés à 1 632 974 € (hors volet AFITF concernés par des crédits de report 2015) dont 28 892 € pour les aéroports et 1 604 082 € pour le développement urbain et le logement social. Le rattachement des fonds de concours provenant de l’AFITF a été tardif.
 
@@ -3160,11 +3173,15 @@ Les mandatements de l’année pour cet axe se sont élevés à 1 632 974 € (h
 
 Les engagements pour cet axe se sont élevés à 671 492 € répartis de la manière suivantes :
 
-– pour la culture et le patrimoine : 549 360 € – pour la santé : 122 132 €.
+- pour la culture et le patrimoine : 549 360 € – pour la santé : 122 132 €.
 
 Les mandatements de l’année pour cet axe ont atteint la somme de 6 038 690 € dont :
 
-– 1 668 831 € pour l’enseignement supérieur ; – 1 765 870 € pour l’enseignement secondaire ; – 607 972 € pour la formation professionnelle ; – 1 784 085 € pour la culture et le patrimoine ; – 212 132 € pour la santé.
+- 1 668 831 € pour l’enseignement supérieur ;
+- 1 765 870 € pour l’enseignement secondaire ;
+- 607 972 € pour la formation professionnelle ;
+- 1 784 085 € pour la culture et le patrimoine ;
+- 212 132 € pour la santé.
 
 ### ACTION N° 06 Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
 

@@ -190,7 +190,7 @@ Cette stratégie comporte 40 mesures, mais propose des actions au choix des terr
 
 - aller vers les personnes vulnérables pour mieux les protéger : la protection, le plus en amont possible des personnes vulnérables, les personnes âgées, les personnes en situation de handicap, les femmes victimes de violences, les mineurs. Leur accompagnement sera en particulier renforcé par le déploiement des postes d’intervenants sociaux en commissariat et en gendarmerie ;
 
-## • la population, nouvel acteur de la prévention de la délinquance : une implication plus forte de la population et de la société civile dans la prévention de la délinquance et la production de tranquillité publique ;
+- la population, nouvel acteur de la prévention de la délinquance : une implication plus forte de la population et de la société civile dans la prévention de la délinquance et la production de tranquillité publique ;
 
 - le territoire, vers une nouvelle gouvernance, rénovée et efficace : une gouvernance adaptée à chaque territoire et une coordination entre les différents acteurs (préfets, autorité judiciaire, maires et présidents d’intercommunalités), accompagnée d’un soutien financier rationalisé, ainsi que de nouveaux outils d’évaluation.
 

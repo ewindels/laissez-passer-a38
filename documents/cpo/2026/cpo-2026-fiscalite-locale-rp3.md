@@ -86,11 +86,11 @@ Le développement économique local peut être rapproché de la notion d'attract
 
 La fiscalité locale représente 180 Md€ en 2024 (6,2 % du PIB), contre 122 Md€ en 2014 (5,7 % du PIB). Sa part dans les recettes réelles de fonctionnement des collectivités (275 Md€ en 2024) a progressé de six points entre 2014 (57 %) et 2024 (63 %), sous l’effet de sa dynamique propre mais aussi d’une baisse des concours de l’Etat (-9 points sur la période). Elle est composée de trois ensembles distincts :
 
-◆ la fiscalité directe locale, qui représente 69 Md€, soit 16 Md€ de moins par rapport à son niveau de 2014. Cette catégorie repose principalement sur la valeur cadastrale (taxes foncières, taxe d’habitation, cotisation foncière des entreprises (CFE)) mais aussi sur une multitude d’autres assiettes (taxe sur les surfaces commerciales, etc.). La baisse de son niveau s’explique par la trajectoire de suppression de la taxe d’habitation (-17 Md€) et de la cotisation sur la valeur ajoutée des entreprises (CVAE – -16 Md€). La fiscalité directe locale est affectée à 98 % au bloc communal.
+- la fiscalité directe locale, qui représente 69 Md€, soit 16 Md€ de moins par rapport à son niveau de 2014. Cette catégorie repose principalement sur la valeur cadastrale (taxes foncières, taxe d’habitation, cotisation foncière des entreprises (CFE)) mais aussi sur une multitude d’autres assiettes (taxe sur les surfaces commerciales, etc.). La baisse de son niveau s’explique par la trajectoire de suppression de la taxe d’habitation (-17 Md€) et de la cotisation sur la valeur ajoutée des entreprises (CVAE – -16 Md€). La fiscalité directe locale est affectée à 98 % au bloc communal.
 
-◆ la fiscalité indirecte locale, qui représente 34 Md€ en 2024, soit 11 Md€ de plus qu’en 2014. Elle regroupe les impositions perçues par les collectivités territoriales sur des actes, des transactions ou des consommations (droits de mutation à titre onéreux (DMTO), versement mobilité, certificats d’immatriculation, taxe de séjour, etc.). Son poids a progressé sous l’effet d’une hausse du rendement des DMTO (+4 Md€) et du versement mobilité (+5 Md€). Les recettes sont réparties à parts égales entre le bloc communal (12 Md€), le bloc départemental (12 Md€) et le bloc régional (10 Md€).
+- la fiscalité indirecte locale, qui représente 34 Md€ en 2024, soit 11 Md€ de plus qu’en 2014. Elle regroupe les impositions perçues par les collectivités territoriales sur des actes, des transactions ou des consommations (droits de mutation à titre onéreux (DMTO), versement mobilité, certificats d’immatriculation, taxe de séjour, etc.). Son poids a progressé sous l’effet d’une hausse du rendement des DMTO (+4 Md€) et du versement mobilité (+5 Md€). Les recettes sont réparties à parts égales entre le bloc communal (12 Md€), le bloc départemental (12 Md€) et le bloc régional (10 Md€).
 
-◆ les impôts d’Etat affectés, qui représentent 77 Md€ en 2024, contre 20 Md€ en 2014. Ils correspondent principalement à la fraction de taxe sur la valeur ajoutée (TVA) mais aussi à la fraction de taxe intérieure sur les produits énergétiques (TICPE)1, la taxe spéciale sur les conventions d’assurances (TSCA) et à la taxe sur la consommation finale d’électricité (TCFE). La hausse est essentiellement portée par la fraction de TVA (77 Md€).
+- les impôts d’Etat affectés, qui représentent 77 Md€ en 2024, contre 20 Md€ en 2014. Ils correspondent principalement à la fraction de taxe sur la valeur ajoutée (TVA) mais aussi à la fraction de taxe intérieure sur les produits énergétiques (TICPE)1, la taxe spéciale sur les conventions d’assurances (TSCA) et à la taxe sur la consommation finale d’électricité (TCFE). La hausse est essentiellement portée par la fraction de TVA (77 Md€).
 
 La fiscalité locale, hors impôts d’Etat, acquittée par les entreprises représente 52 Md€ en 2024, soit 50 % du total. Le niveau en valeur est stable depuis 2014 (52 Md€), mais a baissé de 0,6 point de pourcentage du PIB (2,4 % en 2014, contre 1,8 % en 2024). Elle est ventilée entre la fiscalité directe locale (34 Md€) et la fiscalité indirecte locale (18 Md€). Si la fiscalité directe locale a diminué sur la période (-6 Md€), la fiscalité indirecte locale a subi le phénomène inverse (+6 Md€). L’analyse fine de la fiscalité locale acquittée par les entreprises fait ressortir quatre constats :
 
@@ -122,11 +122,11 @@ La suppression complète de certains impôts ayant entamé des trajectoires d’
 
 Si la territorialisation de l’impôt sur les sociétés (IS) émerge comme une possibilité permettant de rétablir un lien entre création de richesse et financement local, son impact réel sera limité et sa mise en œuvre difficile. L’idée a notamment été émise par le rapport Woerth, publié en mai 2024. Elle consiste à affecter une part de l’IS (10 Md€) aux régions. Cette idée se heurte à trois difficultés :
 
-◆ (i) le bénéfice n’est pas lié à un territoire, ainsi il ne reflète pas mécaniquement le lieu de production de la richesse. Les simulations menées par les rapporteurs montrent que quelle que soit la clé de répartition (PIB, valeur ajoutée, emploi), les ressources seraient concentrées en Ile-de-France et en Auvergne-Rhône-Alpes. Un dispositif correcteur de péréquation sera nécessaire afin d’atténuer les écarts entre les régions mais distordra fortement le lien entre création de richesse et territoire ;
+- (i) le bénéfice n’est pas lié à un territoire, ainsi il ne reflète pas mécaniquement le lieu de production de la richesse. Les simulations menées par les rapporteurs montrent que quelle que soit la clé de répartition (PIB, valeur ajoutée, emploi), les ressources seraient concentrées en Ile-de-France et en Auvergne-Rhône-Alpes. Un dispositif correcteur de péréquation sera nécessaire afin d’atténuer les écarts entre les régions mais distordra fortement le lien entre création de richesse et territoire ;
 
-◆ (ii) la volatilité du rendement de l’IS mettrait à risque les finances des régions. L’IS dépend du bénéfice fiscal des entreprises, et donc du cycle économique. A titre d’exemple, le rendement était stable entre 2014 (36,5 Md€) et 2020 (37,7 Md€), tandis que la TVA a une évolution plus stable, fortement corrélée à l’inflation. Cette volatilité se répercute également sur les prévisions, qui ont fait l’objet de forts écarts ces dernières années (25 % du rendement net en 2024) ;
+- (ii) la volatilité du rendement de l’IS mettrait à risque les finances des régions. L’IS dépend du bénéfice fiscal des entreprises, et donc du cycle économique. A titre d’exemple, le rendement était stable entre 2014 (36,5 Md€) et 2020 (37,7 Md€), tandis que la TVA a une évolution plus stable, fortement corrélée à l’inflation. Cette volatilité se répercute également sur les prévisions, qui ont fait l’objet de forts écarts ces dernières années (25 % du rendement net en 2024) ;
 
-◆ (iii) la perte de recettes pour l’Etat devrait être intégralement compensée. Cette contrainte est d’autant plus forte que les réformes récentes de la fiscalité locale ont déjà fortement pesé sur le budget de l’État. Une affectation d’IS ne pourrait être envisagée que dans un cadre strictement neutre pour les finances publiques. A ce titre, si le rapport Woerth propose une réforme à iso-enveloppe, elle s’appuie sur une nationalisation des accises sur l’énergie, dont le rendement est amené à décroître avec la transition écologique.
+- (iii) la perte de recettes pour l’Etat devrait être intégralement compensée. Cette contrainte est d’autant plus forte que les réformes récentes de la fiscalité locale ont déjà fortement pesé sur le budget de l’État. Une affectation d’IS ne pourrait être envisagée que dans un cadre strictement neutre pour les finances publiques. A ce titre, si le rapport Woerth propose une réforme à iso-enveloppe, elle s’appuie sur une nationalisation des accises sur l’énergie, dont le rendement est amené à décroître avec la transition écologique.
 
 Le développement économique des territoires repose également sur leur capacité à attirer les ménages, ce qui suppose que ces derniers soient mobiles et qu’ils puissent se loger. Or, la fiscalité locale n’est pas sans effet sur ces deux sujets. Dans le premier cas, les DMTO tendent à réduire cette mobilité. Dans le second cas, la fiscalité relative à la lutte contre la vacance de logements vise à faciliter la mise sur le marché de la location des logements inoccupés.
 
@@ -186,11 +186,11 @@ La fiscalité locale représente 180 Md€ en 2024 (6,2 % du PIB), contre 122 Md
 
 La fiscalité locale désigne l’ensemble des impôts et taxes affectés aux collectivités territoriales (communes, intercommunalités, départements, régions) afin de financer leurs compétences et leurs services publics locaux. Elle est ventilée entre :
 
-◆ la fiscalité directe locale (cf. partie 1.2) ;
+- la fiscalité directe locale (cf. partie 1.2) ;
 
-◆ la fiscalité indirecte locale (cf. partie 1.3) ;
+- la fiscalité indirecte locale (cf. partie 1.3) ;
 
-◆ les fractions d’impôts nationaux (cf. partie 1.4).
+- les fractions d’impôts nationaux (cf. partie 1.4).
 
 La composition des impôts et taxes perçus par les collectivités territoriales a nettement évolué entre 2014 et 2024. Si le produit total des impôts et taxes perçus par les collectivités progresse de 122 Md€ à 180 Md€, cette hausse provient essentiellement de l’augmentation des impôts d’État affectés, dont le rendement passe de 20 Md€ à 77 Md€. Dans le même temps, la fiscalité locale directe recule, de 79 Md€ à 69 Md€ et la fiscalité locale indirecte augmente, de 23 Md€ à 34 Md€. Cette évolution traduit un déplacement du financement des collectivités, moins assis sur des ressources fiscales locales propres et davantage sur des transferts de fiscalité nationale.
 
@@ -249,13 +249,13 @@ Source : DGCL, « les collectivités locales en chiffres 2025 ».
 
 La fiscalité directe locale représente les impôts perçus au profit des collectivités territoriales, calculés à partir d’une base individualisée propre au contribuable et dont le taux est, en principe, voté par la collectivité bénéficiaire. Elle repose principalement sur quatre grands impôts locaux :
 
-◆ la taxe foncière sur les propriétés bâties (TFPB), acquittée par les propriétaires de biens immobiliers bâtis et assise sur la valeur locative cadastrale des locaux ;
+- la taxe foncière sur les propriétés bâties (TFPB), acquittée par les propriétaires de biens immobiliers bâtis et assise sur la valeur locative cadastrale des locaux ;
 
-◆ la taxe foncière sur les propriétés non bâties (TFPNB), due sur les terrains non construits, notamment agricoles ou forestiers ;
+- la taxe foncière sur les propriétés non bâties (TFPNB), due sur les terrains non construits, notamment agricoles ou forestiers ;
 
-◆ la taxe d’habitation sur les résidences secondaires (THRS) et autres locaux meublés non affectés à l’habitation principale, maintenue après la suppression de la taxe d’habitation sur les résidences principales ;
+- la taxe d’habitation sur les résidences secondaires (THRS) et autres locaux meublés non affectés à l’habitation principale, maintenue après la suppression de la taxe d’habitation sur les résidences principales ;
 
-◆ la cotisation foncière des entreprises (CFE), composante de la fiscalité économique locale assise sur les valeurs locatives foncières des biens utilisés par les entreprises pour leur activité.
+- la cotisation foncière des entreprises (CFE), composante de la fiscalité économique locale assise sur les valeurs locatives foncières des biens utilisés par les entreprises pour leur activité.
 
 <!-- p. 12 -->
 <!-- entete-page: 4 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
@@ -263,29 +263,29 @@ La fiscalité directe locale représente les impôts perçus au profit des colle
 
 La valeur cadastrale est l’assiette commune à ces quatre taxes. A ces principales taxes s’ajoutent plusieurs impositions annexes ou assimilées. Certaines sont directement liées à l’activité économique :
 
-◆ la cotisation sur la valeur ajoutée des entreprises (CVAE), seconde composante historique de la contribution économique territoriale, assise sur la valeur ajoutée produite par les entreprises, en cours de suppression progressive ;
+- la cotisation sur la valeur ajoutée des entreprises (CVAE), seconde composante historique de la contribution économique territoriale, assise sur la valeur ajoutée produite par les entreprises, en cours de suppression progressive ;
 
-◆ l’imposition forfaitaire sur les entreprises de réseaux (IFER), qui taxe certaines infrastructures de réseau (éoliennes, centrales électriques, installations gazières, télécommunications, matériel ferroviaire, etc.) ;
+- l’imposition forfaitaire sur les entreprises de réseaux (IFER), qui taxe certaines infrastructures de réseau (éoliennes, centrales électriques, installations gazières, télécommunications, matériel ferroviaire, etc.) ;
 
-◆ la taxe sur les surfaces commerciales (TASCOM), due par les grandes surfaces commerciales en fonction de leur surface de vente et de leur chiffre d’affaires ;
+- la taxe sur les surfaces commerciales (TASCOM), due par les grandes surfaces commerciales en fonction de leur surface de vente et de leur chiffre d’affaires ;
 
-◆ la taxe sur les friches commerciales, instituable par les collectivités afin d’inciter à la remise sur le marché de locaux commerciaux vacants ;
+- la taxe sur les friches commerciales, instituable par les collectivités afin d’inciter à la remise sur le marché de locaux commerciaux vacants ;
 
-◆ la taxe forfaitaire sur la cession à titre onéreux de terrains nus devenus constructibles, destinée à capter une partie de la valorisation foncière liée au changement de classement des terrains.
+- la taxe forfaitaire sur la cession à titre onéreux de terrains nus devenus constructibles, destinée à capter une partie de la valorisation foncière liée au changement de classement des terrains.
 
-◆ la taxe d’enlèvement des ordures ménagères (TEOM), destinée au financement du service public de gestion des déchets ménagers ;
+- la taxe d’enlèvement des ordures ménagères (TEOM), destinée au financement du service public de gestion des déchets ménagers ;
 
-◆ la taxe d’enlèvement des ordures ménagères incitative (TEOMI), variante intégrant une part variable liée à la quantité de déchets produite ;
+- la taxe d’enlèvement des ordures ménagères incitative (TEOMI), variante intégrant une part variable liée à la quantité de déchets produite ;
 
-◆ la taxe pour la gestion des milieux aquatiques et la prévention des inondations (GEMAPI), permettant de financer les compétences de gestion des milieux aquatiques et de prévention des inondations exercées par les intercommunalités ;
+- la taxe pour la gestion des milieux aquatiques et la prévention des inondations (GEMAPI), permettant de financer les compétences de gestion des milieux aquatiques et de prévention des inondations exercées par les intercommunalités ;
 
-◆ la taxe de balayage, instituée par certaines communes pour financer le nettoyage des voies publiques ;
+- la taxe de balayage, instituée par certaines communes pour financer le nettoyage des voies publiques ;
 
-◆ la redevance des mines, perçue sur certaines activités extractives au profit des collectivités concernées.
+- la redevance des mines, perçue sur certaines activités extractives au profit des collectivités concernées.
 
-◆ l’imposition forfaitaire sur les pylônes, acquittée par les exploitants de pylônes électriques ;
+- l’imposition forfaitaire sur les pylônes, acquittée par les exploitants de pylônes électriques ;
 
-◆ la taxe d’habitation sur les logements vacants (THLV), applicable dans certaines communes afin d’inciter à la remise sur le marché de logements inoccupés.
+- la taxe d’habitation sur les logements vacants (THLV), applicable dans certaines communes afin d’inciter à la remise sur le marché de logements inoccupés.
 
 ## 1.2.2. La fiscalité directe locale représente 68,6 Md€ en 2024
 
@@ -460,21 +460,21 @@ Source : DGCL ; calculs des rapporteurs. Note de lecture :  Les DMTO départemen
 
 Les impôts d’Etat affectés correspondent principalement à des impositions nationales dont une fraction de produit est affectée aux collectivités territoriales. Contrairement aux impôts directs locaux, les collectivités ne disposent pas d’un pouvoir de taux sur ces ressources. Leur produit leur est attribué afin de compenser des transferts de compétences ou la suppression d’anciennes ressources fiscales locales. Elles comprennent :
 
-◆ la fraction de TVA, qui constitue désormais une ressource majeure des collectivités ;
+- la fraction de TVA, qui constitue désormais une ressource majeure des collectivités ;
 
-◆ la taxe intérieure de consommation sur les produits énergétiques (TICPE), désormais intégrée à l’accise sur l’énergie, dont une fraction est affectée aux régions et aux départements ;
+- la taxe intérieure de consommation sur les produits énergétiques (TICPE), désormais intégrée à l’accise sur l’énergie, dont une fraction est affectée aux régions et aux départements ;
 
-◆ la taxe spéciale sur les conventions d’assurance (TSCA), assise sur les contrats d’assurance et affectée pour partie aux départements, notamment en compensation de transferts de compétences et pour le financement des services départementaux d’incendie et de secours ;
+- la taxe spéciale sur les conventions d’assurance (TSCA), assise sur les contrats d’assurance et affectée pour partie aux départements, notamment en compensation de transferts de compétences et pour le financement des services départementaux d’incendie et de secours ;
 
-◆ la taxe sur la consommation finale d’électricité (TCFE), désormais intégrée à l’accise sur l’énergie, dont une part est reversée aux communes, aux EPCI ou aux départements compétents en matière d’autorité organisatrice de la distribution publique d’électricité.
+- la taxe sur la consommation finale d’électricité (TCFE), désormais intégrée à l’accise sur l’énergie, dont une part est reversée aux communes, aux EPCI ou aux départements compétents en matière d’autorité organisatrice de la distribution publique d’électricité.
 
 La principale évolution tient à la montée en puissance de la TVA comme ressource de compensation des collectivités. Celle-ci s’est faite en trois étapes :
 
-◆ en 2020, l’affectation d’une fraction de TVA en compensation de la suppression de la taxe d’habitation sur les résidences principales2 ;
+- en 2020, l’affectation d’une fraction de TVA en compensation de la suppression de la taxe d’habitation sur les résidences principales2 ;
 
-◆ en 2021, le remplacement de la part régionale de CVAE par une fraction de TVA3 ;
+- en 2021, le remplacement de la part régionale de CVAE par une fraction de TVA3 ;
 
-◆ en 2023, la compensation de la suppression de la CVAE affectée au bloc communal et aux départements par une nouvelle fraction de TVA4.
+- en 2023, la compensation de la suppression de la CVAE affectée au bloc communal et aux départements par une nouvelle fraction de TVA4.
 
 [^2]: 2 Article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020.
 
@@ -871,17 +871,17 @@ Source : DGCL ; calculs des rapporteurs.
 
 L’analyse a été conduite sur un périmètre restreint aux quatre principaux impôts locaux directs (CVAE, TFPB TFPNB, CFE), qui représentent 33 Md€ en 20236. Six secteurs représentent 74 % des recettes de ces quatre impôts locaux :
 
-◆ 27 % des recettes viennent des activités immobilières ;
+- 27 % des recettes viennent des activités immobilières ;
 
-◆ 16 % de la catégorie « Divers » ;
+- 16 % de la catégorie « Divers » ;
 
-◆ 11 % de l’industrie manufacturière ;
+- 11 % de l’industrie manufacturière ;
 
-◆ 10 % du commerce ;
+- 10 % du commerce ;
 
-◆ 5 % des activités financières et d’assurance ;
+- 5 % des activités financières et d’assurance ;
 
-◆ 5 % du transport et entreposage.
+- 5 % du transport et entreposage.
 
 La prépondérance des activités immobilières (section L de la NAF) dans les recettes de taxe foncière sur les propriétés bâties s’explique principalement par les modalités de rattachement sectoriel des bases. La TFPB est due par le propriétaire des immeubles, et non par l’utilisateur final des locaux, ce qui conduit à concentrer la fiscalité sur des sociétés dont l’activité principale est la détention et la gestion d’actifs immobiliers (foncières, filiales immobilières, SCI), y compris lorsque les biens sont utilisés par des entreprises relevant d’autres secteurs. La structure sectorielle des recettes de TFPB reflète ainsi avant tout la logique juridique de détention des actifs et les règles fiscales d’assiette, plutôt que la spécialisation productive des territoires.
 
@@ -1049,9 +1049,9 @@ Source : Présentation rapporteurs à partir des données de la DGFIP. Lecture :
 
 Les impôts de production sont des versements obligatoires sans contrepartie qui frappent la production et l’importation de biens et services, l’emploi de main d’œuvre et la propriété ou l’utilisation de terrains, de bâtiments et d’autres actifs utilisés à des fins de production.
 
-◆ les impôts de production sont un ensemble hétéroclite de prélèvements rassemblés dans la catégorie de comptabilité nationale D29 « autres impôts sur la production ».
+- les impôts de production sont un ensemble hétéroclite de prélèvements rassemblés dans la catégorie de comptabilité nationale D29 « autres impôts sur la production ».
 
-◆ à la différence de l’impôt sur les sociétés, qui est prélevé sur le bénéfice des entreprises, les impôts de production sont prélevés sur des assiettes aussi diverses que le chiffre d’affaires, le foncier, la masse salariale, l’utilisation du foncier, la surface commerciale.
+- à la différence de l’impôt sur les sociétés, qui est prélevé sur le bénéfice des entreprises, les impôts de production sont prélevés sur des assiettes aussi diverses que le chiffre d’affaires, le foncier, la masse salariale, l’utilisation du foncier, la surface commerciale.
 
 Les impôts sur la production pèsent sur les coûts de production et sont à l’origine de distorsions quant au choix des modes de production et de la fixation des prix tout au long de la chaîne de production de la valeur ajoutée. Ils sont ainsi réputés affecter la productivité et la compétitivité des entreprises, l’activité économique et l’emploi. Comme le rappelle le rapport Dubief-Lepape7, « ces impôts, correspondant pour les entreprises à des coûts fixes, entrent dans le prix de revient de la production. Ils pèsent ainsi, parmi d’autres facteurs, sur les décisions d’investir dans la création ou le développement de sites industriels ».
 
@@ -1396,11 +1396,11 @@ Les bases de la TFPB ont, sur la même période, baissé de -11 % (graphique 20)
 
 Ces constats sont confirmés par l’institut des politiques publiques13 qui indique que les principaux bénéficiaires sont les entreprises :
 
-◆ les plus grandes et plus intensives en capital ;
+- les plus grandes et plus intensives en capital ;
 
-◆ du secteur industriel ;
+- du secteur industriel ;
 
-◆ les plus actives à l’exportation ;
+- les plus actives à l’exportation ;
 
 [^11]: 11 Comme les entreprises paient moins d’impôts locaux du fait de la baisse des bases d’imposition, les collectivités auraient dû perdre une partie de leurs recettes fiscales. Pour éviter cette perte, l’État verse chaque année une compensation budgétaire aux collectivités via un prélèvement sur recettes de l’État au profit des collectivités territoriales. 12 Analyse de l’exécution budgétaire 2024, « Prélèvements sur recettes au profit des collectivités territoriales », Cour des comptes, janvier 2025. 13 La baisse des impôts de production : ciblage et évaluation, IPP, octobre 2025.
 
@@ -1538,9 +1538,9 @@ Source : Rapporteurs.
 
 ### L’importance du gain pour les ETI, rapporté à leur valeur ajoutée, a deux principales explications14 :
 
-◆ la plus forte représentation de l’industrie au sein des ETI que dans les autres secteurs (près de 40 % des effectifs contre 25 % pour les PME), qui fait qu’elles bénéficient davantage des mesures ciblant directement le secteur industriel (notamment la réduction de la valeur locative des établissements industriels pour le calcul de la CFE et de la TFPB) ;
+- la plus forte représentation de l’industrie au sein des ETI que dans les autres secteurs (près de 40 % des effectifs contre 25 % pour les PME), qui fait qu’elles bénéficient davantage des mesures ciblant directement le secteur industriel (notamment la réduction de la valeur locative des établissements industriels pour le calcul de la CFE et de la TFPB) ;
 
-◆ la progressivité du taux d’imposition de la CVAE, très faible pour les TPE et qui augmente progressivement avec le chiffre d’affaires pour les PME et atteint son niveau maximal à 50 M€ de chiffres d’affaires, soit le seuil d’entrée dans la catégorie des ETI : ainsi, les ETI ont davantage bénéficié de la baisse d’une imposition qui les touchait davantage.
+- la progressivité du taux d’imposition de la CVAE, très faible pour les TPE et qui augmente progressivement avec le chiffre d’affaires pour les PME et atteint son niveau maximal à 50 M€ de chiffres d’affaires, soit le seuil d’entrée dans la catégorie des ETI : ainsi, les ETI ont davantage bénéficié de la baisse d’une imposition qui les touchait davantage.
 
 ## 2.2.4. La compensation des baisses d’impôts par des ressources nationales a déterritorialisé la fiscalité locale
 
@@ -1638,11 +1638,11 @@ Ce mode de financement est cohérent avec les objectifs de politique publique as
 
 ### Toutefois, le versement mobilité accroît le coût du travail localement, ne correspond pas à une tarification optimale des effets externes positifs du transport collectif et présente des effets différenciés selon la densité économique des territoires :
 
-◆ son rendement est très inégal selon les bassins d’emploi, ce qui pose la question de l’équité territoriale et de la soutenabilité du modèle dans les zones à faible masse salariale ;
+- son rendement est très inégal selon les bassins d’emploi, ce qui pose la question de l’équité territoriale et de la soutenabilité du modèle dans les zones à faible masse salariale ;
 
-◆ une part importante des déplacements en transports collectifs ne sont pas professionnels, ce qui pose la question de l’imputation de leur coût aux autres bénéficiaires des effets externes favorables de ce service public (commerces, résidents des zones dont l’accessibilité a été améliorée, etc.);
+- une part importante des déplacements en transports collectifs ne sont pas professionnels, ce qui pose la question de l’imputation de leur coût aux autres bénéficiaires des effets externes favorables de ce service public (commerces, résidents des zones dont l’accessibilité a été améliorée, etc.);
 
-◆ il augmente le coût du travail et freine l’embauche de manière déconnectée de la rentabilité, et ne diminue pas en cas de baisse d’activité, ce qui fragilise les marges et l’investissement des entreprises concernées.
+- il augmente le coût du travail et freine l’embauche de manière déconnectée de la rentabilité, et ne diminue pas en cas de baisse d’activité, ce qui fragilise les marges et l’investissement des entreprises concernées.
 
 <!-- p. 42 -->
 <!-- entete-page: 34 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
@@ -1718,9 +1718,9 @@ Or, cette dynamique soulève un enjeu d’équilibre entre contributeurs. Les tr
 
 ### Dans ce contexte, un déplafonnement non conditionné du versement mobilité présenterait un double risque :
 
-◆ renforcer la dépendance des AOM à une taxe assise sur la masse salariale ;
+- renforcer la dépendance des AOM à une taxe assise sur la masse salariale ;
 
-◆ réduire l’incitation à mobiliser les autres leviers disponibles, notamment les recettes tarifaires et l’optimisation de l’offre.
+- réduire l’incitation à mobiliser les autres leviers disponibles, notamment les recettes tarifaires et l’optimisation de l’offre.
 
 La conférence Ambition France Transports identifie d’ailleurs ce point en proposant un scénario de déplafonnement conditionnel du versement mobilité, subordonné à des engagements de performance et de revalorisation tarifaire, afin de redresser la part des usagers dans les recettes des réseaux. Elle mentionne également la possibilité de conditionner ce déplafonnement au respect d’un ratio minimal recettes/dépenses.
 
@@ -1803,9 +1803,9 @@ Les aides au titre de la fiscalité locale ont atteint 3,8 M€. Toutefois, ce m
 
 Une étude de la Drees22 sur les difficultés et l’adaptation des médecins généralistes face à l’offre de soins locales montre que les aides financières et logistiques ne constituent pas un motif d’installation déterminant pour les médecins généralistes. Ce motif est néanmoins mentionné près de trois fois plus par les moins de 40 ans que pour les autres. Deux déterminants conditionnent le choix du lieu d’installation des médecins généralistes :
 
-◆ un déterminant professionnel (la qualité et la quantité de travail que peut espérer un médecin sur un territoire) ;
+- un déterminant professionnel (la qualité et la quantité de travail que peut espérer un médecin sur un territoire) ;
 
-◆ un déterminant personnel (proximité familiale, facilités pour le conjoint).
+- un déterminant personnel (proximité familiale, facilités pour le conjoint).
 
 Certains des critères semblent intergénérationnels et d’autres plus spécifiques aux jeunes générations. En effet, si la proximité des attaches familiales est mise en avant par 69 % des médecins sans différence selon la tranche d’âge, d’autres semblent essentiellement dépendre de la période d’installation (graphique de l’encadré). Par exemple, la possibilité de créer ou d’intégrer un regroupement de professionnels est plébiscitée par 73 % des médecins de moins de 40 ans et mentionnée par seulement 27 % des 60 ans ou plus. Ce constat conforte l’importance de l’exercice en groupe pour les jeunes générations. Également, une première expérience sur le territoire en tant qu’interne ou en tant que remplaçant est mise en avant par 53 % des médecins de moins de 40 ans, contre seulement 29 % des 60 ans ou plus.
 
@@ -1881,15 +1881,15 @@ Source : OCDE ; traitements des rapporteurs.
 
 L’architecture actuelle de la fiscalité locale se caractérise par une forte concentration des recettes autour d’un nombre limité d’impositions. Les rapporteurs ont recensé de façon non exhaustive (hors fiscalité nationale partagée) 31 impôts locaux sur les ménages ou les entreprises directs ou indirects (cf. partie 1). Cinq impôts représentent 83,2 % des recettes :
 
-◆ TFPNB, pour 40,9 % ;
+- TFPNB, pour 40,9 % ;
 
-◆ DMTO pour 13,7 % ;
+- DMTO pour 13,7 % ;
 
-◆ Versement mobilité pour 11,9 % ;
+- Versement mobilité pour 11,9 % ;
 
-◆ TEOM pour 8,8 % ;
+- TEOM pour 8,8 % ;
 
-◆ CFE pour 7,8 %.
+- CFE pour 7,8 %.
 
 À l’inverse, une multitude de taxes sectorielles ou affectées présentent un rendement limité, parfois inférieur aux coûts administratifs induits par leur gestion.
 
@@ -2432,9 +2432,9 @@ Pourrait également être explorée la piste visant à mobiliser les immeubles d
 
 Enfin, la loi n° 2024-1039 du 19 novembre 2024 visant à renforcer les outils de régulation des meublés de tourisme à l'échelle locale a apporté plusieurs modifications au régime fiscal des meublés de tourisme. Les taux d’abattement pour les revenus perçus à compter de 2025 ont ainsi été ramenés à :
 
-◆ 50 % pour les meublés classés et chambres d'hôtes dans la limite de 77 700 € de revenus locatifs annuels contre précédemment 71 % dans la limite de 188 700 € ;
+- 50 % pour les meublés classés et chambres d'hôtes dans la limite de 77 700 € de revenus locatifs annuels contre précédemment 71 % dans la limite de 188 700 € ;
 
-◆ 30 % pour les meublés non classés dans la limite de 15 000 € de revenus locatifs annuels contre précédemment 50 % dans la limite de 77 700 €.
+- 30 % pour les meublés non classés dans la limite de 15 000 € de revenus locatifs annuels contre précédemment 50 % dans la limite de 77 700 €.
 
 Cette modification constitue un premier pas vers le rapprochement entre les régimes fiscaux des locations meublées et des locations vides de meubles des non professionnels. Elle va dans le sens des préconisations faites par le CPO qui recommande d’unifier à terme les régimes fiscaux de la location meublée et de la location nue54. Il conviendra dans les années à venir de mesurer les effets de la loi de 2024 quant à la remise sur le marché de la location de longue durée, ou de l’achat, de logements, en particulier dans les zones tendues.
 
@@ -2492,11 +2492,11 @@ Cette dimension économique rejoint certaines aspirations sociétales. La posses
 
 Un bilan effectué par le Cerema61 met en avant les trois constats suivants pour la période couvrant les années 2011 à 2023 :
 
-◆ la consommation d’espaces naturels, agricoles ou forestiers (ENAF) stagne autour des 20 000 ha/an depuis 2019 avec un passage sous les 20 000 ha en 2023 ;
+- la consommation d’espaces naturels, agricoles ou forestiers (ENAF) stagne autour des 20 000 ha/an depuis 2019 avec un passage sous les 20 000 ha en 2023 ;
 
-◆ la consommation d’espaces est destinée majoritairement à l’habitat qui représente les deux-tiers de la consommation en 2023, puis à l’activité économique avec environ un quart. Cette répartition entre activités est relativement stable entre 2011 et 2024 ;
+- la consommation d’espaces est destinée majoritairement à l’habitat qui représente les deux-tiers de la consommation en 2023, puis à l’activité économique avec environ un quart. Cette répartition entre activités est relativement stable entre 2011 et 2024 ;
 
-◆ la consommation d’espaces se localise principalement en bordure des aires d’attraction des villes au sens de l’INSEE et sur les littoraux atlantique et méditerranéen. Le phénomène est très concentré. Ainsi, 5,5 % des communes contribuent à 40 % de la consommation nationale.
+- la consommation d’espaces se localise principalement en bordure des aires d’attraction des villes au sens de l’INSEE et sur les littoraux atlantique et méditerranéen. Le phénomène est très concentré. Ainsi, 5,5 % des communes contribuent à 40 % de la consommation nationale.
 
 Graphique 30 : consommation annuelle d’ENAF par destination
 
@@ -2676,7 +2676,7 @@ La Cour des comptes relève que « les évolutions [dans la stratégie de lutte]
 
 Les questions relatives aux ressources à mobiliser sont donc d’ores et déjà posée posées :
 
-◆ mobilisation des financements privés (propriétaires) alors que les marchés immobiliers n’intègrent pas encore ce risque (myopie) et que l’intervention de l’Etat pourrait être anticipée ?
+- mobilisation des financements privés (propriétaires) alors que les marchés immobiliers n’intègrent pas encore ce risque (myopie) et que l’intervention de l’Etat pourrait être anticipée ?
 
 [^75]: 75 Valeur 2023 non actualisée à 2050. 76 Cour des comptes, La gestion du trait de côte en période de changement climatique, rapport public annuel 2024, mars 2024. 77 CGEDD, IGA et IGF, Recomposition spatiale des territoires littoraux, mars 2019.
 
@@ -2684,7 +2684,7 @@ Les questions relatives aux ressources à mobiliser sont donc d’ores et déjà
 <!-- entete-page: 70 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 <!-- pied-page: - 70 - -->
 
-◆ mobilisation des financements publics : financements locaux et à quelle échelle (commune, EPCI, département, régions) ? Et/ou financements nationaux complémentaires (solidarité nationale) compte tenu de l’ampleur des phénomènes en cause et des coûts associés et à quelle échéance ?
+- mobilisation des financements publics : financements locaux et à quelle échelle (commune, EPCI, département, régions) ? Et/ou financements nationaux complémentaires (solidarité nationale) compte tenu de l’ampleur des phénomènes en cause et des coûts associés et à quelle échéance ?
 
 La contribution des propriétaires est indispensable alors que le phénomène est désormais connu et que le marché immobilier ne transmet pas à ce stade78 de signal-prix79. Elle serait à apprécier au regard de plusieurs critères : achat du bien en connaissance du risque, résidence principale ou secondaire, capacité contributive etc.
 
@@ -2736,49 +2736,49 @@ Proposition n° 10 : étudier les modalités de l’instauration d’un taux com
 
 ## Cerema
 
-◆ Mme Annabelle Ferry, directrice de la direction territoires et ville ;
+- Mme Annabelle Ferry, directrice de la direction territoires et ville ;
 
-◆ Mme Karine Debeaune, directrice du département aménagement durable, environnement et territoires ;
+- Mme Karine Debeaune, directrice du département aménagement durable, environnement et territoires ;
 
-◆ Mme Isabelle Mesnard, responsable groupe aménagement durable.
+- Mme Isabelle Mesnard, responsable groupe aménagement durable.
 
 ## Cour des comptes
 
-◆ M. Fréderic Descrozaille, conseiller maître en service extraordinaire ;
+- M. Fréderic Descrozaille, conseiller maître en service extraordinaire ;
 
-◆ M. Thierry Grignon, Conseiller référendaire en service extraordinaire ;
+- M. Thierry Grignon, Conseiller référendaire en service extraordinaire ;
 
-◆ M. David Causse, Conseiller référendaire en service extraordinaire. Direction générale des collectivités locales
+- M. David Causse, Conseiller référendaire en service extraordinaire. Direction générale des collectivités locales
 
-◆ Mme Cécile Raquin, directrice générale.
+- Mme Cécile Raquin, directrice générale.
 
 ## Direction générale des infrastructures, des transports et des mobilités
 
-◆ M. Rodolphe Gintz, directeur général.
+- M. Rodolphe Gintz, directeur général.
 
 ## Direction générale du Trésor
 
-◆ M. Mathieu Valdenaire chef du bureau de l’environnement, de la biodiversité et de l’adaptation au changement climatique ;
+- M. Mathieu Valdenaire chef du bureau de l’environnement, de la biodiversité et de l’adaptation au changement climatique ;
 
-◆ Mme Clarisse Hida, adjointe au chef du bureau de l’environnement, de la biodiversité et de l’adaptation au changement climatique ;
+- Mme Clarisse Hida, adjointe au chef du bureau de l’environnement, de la biodiversité et de l’adaptation au changement climatique ;
 
 ## Direction de l'habitat, de l'urbanisme et des paysages
 
-◆ M. Benoît Ameye, sous-directeur des politiques de l’habitat ;
+- M. Benoît Ameye, sous-directeur des politiques de l’habitat ;
 
-◆ M. Sébastien Dorlhiac, adjoint au sous-directeur du financement ;
+- M. Sébastien Dorlhiac, adjoint au sous-directeur du financement ;
 
-◆ M. Thierry Hugo, chef du bureau des villes et territoires durables ;
+- M. Thierry Hugo, chef du bureau des villes et territoires durables ;
 
-◆ M. Raphaël Montagner, chef du bureau de la fiscalité du logement et de l’aménagement ;
+- M. Raphaël Montagner, chef du bureau de la fiscalité du logement et de l’aménagement ;
 
-◆ Mme Peggy Mertiny, cheffe dub pôle de lutte contre la vacance de logements.
+- Mme Peggy Mertiny, cheffe dub pôle de lutte contre la vacance de logements.
 
 ## Direction générale des finances publiques
 
-◆ Mme Sophie Maillard, cheffe du département des études et statistiques fiscales ;
+- Mme Sophie Maillard, cheffe du département des études et statistiques fiscales ;
 
-◆ M. Alexis Sautreau, responsable de la section fiscalité locale directe.
+- M. Alexis Sautreau, responsable de la section fiscalité locale directe.
 
 <!-- p. 81 -->
 <!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 73 -->
@@ -2786,55 +2786,55 @@ Proposition n° 10 : étudier les modalités de l’instauration d’un taux com
 
 ## Direction de la législation fiscale
 
-◆ M. Laurent Martel, directeur ;
+- M. Laurent Martel, directeur ;
 
-◆ Mme Eve Perennec-Segarra, sous-directrice fiscalité locale ;
+- Mme Eve Perennec-Segarra, sous-directrice fiscalité locale ;
 
-◆ Mme Julie Deschênes, cheffe du bureau de la fiscalité locale des professionnels ;
+- Mme Julie Deschênes, cheffe du bureau de la fiscalité locale des professionnels ;
 
-◆ M. Benjamin Montaignac, chef du bureau de la fiscalité locale des personnes ;
+- M. Benjamin Montaignac, chef du bureau de la fiscalité locale des personnes ;
 
-◆ M. Damien Lauth, adjoint au chef du bureau de la fiscale des professionnels.
+- M. Damien Lauth, adjoint au chef du bureau de la fiscale des professionnels.
 
 ## France Industrie
 
-◆ M. yves Dubief, président du groupe de travail prélèvements obligatoires et fiscalité de production ;
+- M. yves Dubief, président du groupe de travail prélèvements obligatoires et fiscalité de production ;
 
-◆ Mme Muriel Julien, directrice affaires publiques.
+- Mme Muriel Julien, directrice affaires publiques.
 
 ## France Urbaine
 
-◆ M. Franck Claeys, délégué adjoint ;
+- M. Franck Claeys, délégué adjoint ;
 
-◆ Mme Louise Cornillère, conseillère finances publiques locales.
+- Mme Louise Cornillère, conseillère finances publiques locales.
 
 ## GART
 
-◆ M. Alexandre Magny, directeur général ;
+- M. Alexandre Magny, directeur général ;
 
-◆ Mme Florence Dujardin, directrice financière.
+- Mme Florence Dujardin, directrice financière.
 
 ## INSEE
 
-◆ M. Xavier Bonnet, chef du département de l'action régionale ;
+- M. Xavier Bonnet, chef du département de l'action régionale ;
 
-◆ M. Camille Freppel, responsable des partenariats avec les acteurs publics.
+- M. Camille Freppel, responsable des partenariats avec les acteurs publics.
 
 ## Institut des politiques publiques (IPP)
 
-◆ M. Etienne Fize, économiste sénior.
+- M. Etienne Fize, économiste sénior.
 
 ## Intercommunalités de France
 
-◆ Mme  Charlotte Sorrin-Descamps, directrice générale adjoint responsable du pôle développement économique et fiscalité ;
+- Mme Charlotte Sorrin-Descamps, directrice générale adjoint responsable du pôle développement économique et fiscalité ;
 
-◆ M. Nicolas Laroche, responsable du pôle finances et fiscalité.
+- M. Nicolas Laroche, responsable du pôle finances et fiscalité.
 
 ## MEDEF
 
-◆ Mme  Marie-Pascale Antoni, directrice des affaires fiscales ;
+- Mme Marie-Pascale Antoni, directrice des affaires fiscales ;
 
-◆ M. Nicolas End, chef économiste, responsable du pôle économie.
+- M. Nicolas End, chef économiste, responsable du pôle économie.
 
 <!-- p. 82 -->
 <!-- entete-page: 74 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
@@ -2842,10 +2842,10 @@ Proposition n° 10 : étudier les modalités de l’instauration d’un taux com
 
 ## Personnalités qualifiées
 
-◆ M. Frédéric Gonand, professeur d’économie à l’université Paris-Dauphine ;
+- M. Frédéric Gonand, professeur d’économie à l’université Paris-Dauphine ;
 
-◆ Mme Marie-Christine Lepetit, inspectrice générale des finances.
+- Mme Marie-Christine Lepetit, inspectrice générale des finances.
 
 ## Régions de France
 
-◆ M. Stéphane Perrin Sarzier, Président délégué Finances.
+- M. Stéphane Perrin Sarzier, Président délégué Finances.

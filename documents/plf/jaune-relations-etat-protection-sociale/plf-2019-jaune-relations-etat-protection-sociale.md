@@ -610,9 +610,7 @@ LFI 2018, tient notamment compte de l’évolution dynamique du nombre de foyers
 <!-- p. 25 -->
 <!-- pied-page: 25 -->
 
-- à l’inverse, les crédits prévus au titre des « Autres dispositifs de solidarité » poursuivent leur baisse
-
-(RSA Jeunes) ou se stabilisent (prime de Noël).
+- à l’inverse, les crédits prévus au titre des « Autres dispositifs de solidarité » poursuivent leur baisse (RSA Jeunes) ou se stabilisent (prime de Noël).
 
 A partir de 2019, les relations entre l’Etat et la sécurité sociale pourront aussi être affectées par la dynamique de la dépense de revenu de solidarité active (RSA) en Guyane et à Mayotte, ces dépenses d’allocation étant recentralisées à partir du 1er janvier prochain. Le niveau de budgétisation initiale prévue pour cette dépense (170 M€) correspond au tendanciel prévisionnel pour 2019 majoré des frais de gestion.
 

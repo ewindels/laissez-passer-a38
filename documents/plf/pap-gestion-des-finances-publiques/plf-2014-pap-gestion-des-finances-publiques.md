@@ -2139,17 +2139,13 @@ EFFECTIFS
 
 Les emplois affectés à l’action n°03 “ Fiscalité des particuliers et fiscalité directe locale ” correspondent :
 
-- à l’ensemble des effectifs des services des impôts des particuliers (SIP) et des services de fiscalité immobilière
-
-(FI) ;
+- à l’ensemble des effectifs des services des impôts des particuliers (SIP) et des services de fiscalité immobilière (FI) ;
 
 - aux personnels exerçant des activités d’accueil fiscal et/ou de recouvrement de l’impôt des particuliers dans les trésoreries de proximité, dans les recettes des finances (RF), dans les pôles de recouvrement spécialisé (PRS) et dans les directions régionales et départementales des finances publiques ;
 
 - aux équipes spécialisées du contrôle de la redevance de l’audiovisuel, affectées au sein des directions déconcentrées ;
 
-- aux personnels chargés du contrôle de la fiscalité des particuliers dans les brigades de contrôle et de recherche
-
-(BCR), dans les brigades départementales de vérification (BDV), de la direction des vérifications nationales et internationales (DVNI), de la direction nationale d’enquêtes fiscales (DNEF) et à la direction nationale des vérifications de situations fiscales (DNVSF) ;
+- aux personnels chargés du contrôle de la fiscalité des particuliers dans les brigades de contrôle et de recherche (BCR), dans les brigades départementales de vérification (BDV), de la direction des vérifications nationales et internationales (DVNI), de la direction nationale d’enquêtes fiscales (DNEF) et à la direction nationale des vérifications de situations fiscales (DNVSF) ;
 
 - aux personnels d’administration centrale, des directions interrégionales de contrôle fiscal (DIRCOFI), des directions des services informatiques (DISI), de la direction nationale d’enquêtes fiscales (DNEF) - aux personnels chargés des missions cadastrales des particuliers dans les centres des impôts fonciers, les brigades régionales foncières et au service de la documentation nationale du cadastre ;
 
@@ -3005,9 +3001,7 @@ AE=CP) ;
 
 16,4 M€ en AE=CP) ;
 
-- les communications téléphoniques (3,5 % en AE et 3,8 % en CP, soit 13 M€ en AE=CP) ; dont la téléphonie fixe
-
-(11,5 M€), la téléphonie mobile (1 M€) et les numéros spéciaux (0,5 M€).
+- les communications téléphoniques (3,5 % en AE et 3,8 % en CP, soit 13 M€ en AE=CP) ; dont la téléphonie fixe (11,5 M€), la téléphonie mobile (1 M€) et les numéros spéciaux (0,5 M€).
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2014 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 79 -->

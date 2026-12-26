@@ -6587,9 +6587,7 @@ L’exécution de cette action s’est avérée légèrement inférieure à la L
 
 - 44,91 M€ en AE et CP ont été versés à l’établissement national des invalides de la marine (ENIM) au titre de la compensation des exonérations des charges sociales pour les navires battant pavillon français et soumis à concurrence internationale (article 10 de la loi du 3 mai 2005 relative à la création du registre international français (RIF)), pour un montant prévu en LFI de 45,05 M€ en AE et CP. Au terme de l’exercice 2010, l’État n’a pas constitué de dettes à l’égard de l’établissement au titre de la compensation 2010 ;
 
-- 14,06 M€ en AE et CP ont été exécutés au titre de la subvention à la compagnie générale maritime et financière
-
-(CGMF), comme prévus en LFI. La tendance à la réduction du nombre de bénéficiaires de cette mesure de compensation des surcharges spécifiques supportées au titre des retraites du personnel de l’ancienne compagnie générale maritime (CGM) avant leur soumission au régime général s’est confirmée en 2010 ;
+- 14,06 M€ en AE et CP ont été exécutés au titre de la subvention à la compagnie générale maritime et financière (CGMF), comme prévus en LFI. La tendance à la réduction du nombre de bénéficiaires de cette mesure de compensation des surcharges spécifiques supportées au titre des retraites du personnel de l’ancienne compagnie générale maritime (CGM) avant leur soumission au régime général s’est confirmée en 2010 ;
 
 <!-- p. 174 -->
 <!-- entete-page: 174 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
@@ -16611,9 +16609,7 @@ Il atteint 751 372 K€ et comprend :
 
 - des ressources propres à hauteur de 86 090 K€ en augmentation de 19 536 K€ par rapport au BP 2010 à cause du décalage du passage du statut d’actif mis à la disposition de la Cokerie de Carling par l’agence à celui de bénéficiaire de mesures d’âge d’un certain nombre d’agents, en raison de retard dans les travaux. Cela entraîne des ressources supérieures car les refacturations pour mises à disposition par l’agence à la cokerie dépassent la prévision BP 2010.
 
-- une subvention d’État de 665 282 K€. Ce montant est inférieur de 368 K€ au total réellement versé par la DGEC
-
-(665 650 K€). La différence correspond à la participation de l’État dans les réserves pour les mines métalliques (225 K€) et pour provisions invalidités pour les ETAM - Employés, techniciens et agents de maîtrise (143 K€). Gouvernance et pilotage stratégique
+- une subvention d’État de 665 282 K€. Ce montant est inférieur de 368 K€ au total réellement versé par la DGEC (665 650 K€). La différence correspond à la participation de l’État dans les réserves pour les mines métalliques (225 K€) et pour provisions invalidités pour les ETAM - Employés, techniciens et agents de maîtrise (143 K€). Gouvernance et pilotage stratégique
 
 Un contrat d’objectifs est en cours de formalisation entre l’ANGDM et sa tutelle. Il devrait entrer en vigueur en 2012. En outre, le directeur de l’ANGDM s’est vu adressé une lettre de mission en 2010.
 

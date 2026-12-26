@@ -258,13 +258,13 @@ Le ministre chargé du budget est l’ordonnateur principal de ce compte, qui re
 
 ##### PRESENTATION STRATEGIQUE
 
-##### • Préserver les missions de l’audiovisuel public au service des Français
+- Préserver les missions de l’audiovisuel public au service des Français
 
 Le projet de loi de finances pour 2026 prévoit l’affectation de 3 878,3 M€ au compte de concours financiers « Avances à l’audiovisuel public », soit une baisse de -71 M€ par rapport à la LFI pour 2025. Ce financement a vocation à faire contribuer les entreprises du secteur à l’effort de réduction du déficit public, tout en préservant la mise en œuvre de leurs missions de service public.
 
 Des orientations stratégiques cohérentes avec le cadre budgétaire actuel seront déclinées dans les projets de contrats d’objectifs et de moyens (COM) négociés entre l’État et les entreprises.
 
-##### • Poursuivre l’optimisation de l’action du secteur pour un fonctionnement plus efficient
+- Poursuivre l’optimisation de l’action du secteur pour un fonctionnement plus efficient
 
 Afin d’adapter son action au nouveau contexte budgétaire, les entreprises de l’audiovisuel public poursuivront leur recherche de grains de productivité à travers la maîtrise de leurs dépenses et le développement de leurs ressources propres, notamment en matière de recettes publicitaires numériques.
 
@@ -2044,11 +2044,11 @@ France 24
 
 Pour France 24, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus).
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord  ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
-→ Maghreboscope
+- Maghreboscope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord  » et « plutôt d’accord  ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
@@ -2056,7 +2056,7 @@ RFI
 
 Pour RFI, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus), public cible de la radio.
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord  ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de RFI.
 

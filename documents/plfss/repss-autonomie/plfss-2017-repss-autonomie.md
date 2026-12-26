@@ -1365,13 +1365,7 @@ tif – ITEP : institut thérapeutique,
 
 t d’éducation motrice – CPO : centre de pré-orientation
 
-- CRP : centre de rééducation vice d’accompagnement à la vie
-
-spécialisée - FAM : foyer d’accueil médicalisé - SAVS : serv rs à domicile – SAMSAH : service d’accompagnement médic
-
-o-social pour personnes adultes
-
-maladie : (SAVS : service d'accompagnement à la vie sociale - d’hébergement).
+- CRP : centre de rééducation vice d’accompagnement à la vie spécialisée - FAM : foyer d’accueil médicalisé - SAVS : serv rs à domicile – SAMSAH : service d’accompagnement médic o-social pour personnes adultes maladie : (SAVS : service d'accompagnement à la vie sociale - d’hébergement).
 
 - ESAT : établissement et services
 

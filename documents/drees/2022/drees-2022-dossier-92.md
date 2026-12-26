@@ -106,7 +106,7 @@ Synthèse - Mesurer régulièrement le non-recours au RSA et à la prime d’act
 
 ## SOMMAIRE
 
-###### ■ PARTIE 1 : ESTIMER LE NON-RECOURS À PARTIR DE L’ENQUÊTE SUR LES
+- PARTIE 1 : ESTIMER LE NON-RECOURS À PARTIR DE L’ENQUÊTE SUR LES
 
 <!-- sommaire -->
   - REVENUS FISCAUX ET SOCIAUX (ERFS) — p. 3
@@ -170,7 +170,7 @@ Synthèse - Mesurer régulièrement le non-recours au RSA et à la prime d’act
 <!-- p. 9 -->
 <!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 3 -->
 
-## ■ PARTIE 1 : ESTIMER LE NON-RECOURS À PARTIR
+## PARTIE 1 : ESTIMER LE NON-RECOURS À PARTIR
 
 ## DE L’ENQUÊTE SUR LES REVENUS FISCAUX ET SOCIAUX (ERFS)
 
@@ -190,9 +190,7 @@ L’enquête ERFS est une enquête annuelle en population générale représenta
 
 Pour mesurer et analyser le non-recours au RSA et à la PA, l’ERFS offre de multiples avantages :
 
-- la richesse de l’enquête Emploi (du quatrième trimestre de l’année) adossée aux données fiscales et sociales (de la
-
-même année) permet une connaissance fine des situations individuelles et familiales, et de l’ensemble des revenus perçus dans l’année (y compris l’ensemble des prestations sociales entrant dans le périmètre des ressources évaluées pour la perception du RSA et de la PA). Cette connaissance est précieuse pour construire les bases ressources et simuler l’éligibilité à ces prestations ;
+- la richesse de l’enquête Emploi (du quatrième trimestre de l’année) adossée aux données fiscales et sociales (de la même année) permet une connaissance fine des situations individuelles et familiales, et de l’ensemble des revenus perçus dans l’année (y compris l’ensemble des prestations sociales entrant dans le périmètre des ressources évaluées pour la perception du RSA et de la PA). Cette connaissance est précieuse pour construire les bases ressources et simuler l’éligibilité à ces prestations ;
 
 [^9]: 9 Ces dernières disposent d’informations sur le recours à une prestation soit déclaratives (une question de l’enquête), soit administratives, via un appariement avec les données d’organismes de protection sociale.
 
@@ -205,13 +203,9 @@ même année) permet une connaissance fine des situations individuelles et famil
 <!-- p. 10 -->
 <!-- pied-page: 4 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
-- l’ERFS est d’ores et déjà la base d’entrée du modèle de microsimulation socio-fiscale Ines13. Les modules de simulation
+- l’ERFS est d’ores et déjà la base d’entrée du modèle de microsimulation socio-fiscale Ines13. Les modules de simulation de l’éligibilité au RSA et à la PA peuvent ainsi être directement implémentés, ce qui limite le coût de programmation et permet davantage de réactivité. La législation socio-fiscale étant mise à jour chaque année dans Ines, l’application des règles de calcul est ainsi facilement mobilisable (voir Annexe 1) ;
 
-de l’éligibilité au RSA et à la PA peuvent ainsi être directement implémentés, ce qui limite le coût de programmation et permet davantage de réactivité. La législation socio-fiscale étant mise à jour chaque année dans Ines, l’application des règles de calcul est ainsi facilement mobilisable (voir Annexe 1) ;
-
-- pour observer le recours, l’appariement avec des données issues des organismes sociaux permet d’observer les mon-
-
-tants de prestation effectivement perçus (en l’occurrence, RSA et PA) sans biais déclaratif lié à l’enquête ;
+- pour observer le recours, l’appariement avec des données issues des organismes sociaux permet d’observer les mon- tants de prestation effectivement perçus (en l’occurrence, RSA et PA) sans biais déclaratif lié à l’enquête ;
 
 - la production annuelle de l’ERFS permettrait une mesure régulière du non-recours.
 
@@ -221,21 +215,13 @@ L’éligibilité et le recours à ces prestations peuvent ainsi être mis en re
 
 L’utilisation de l’ERFS se heurte toutefois à plusieurs limites, dont il faut tenir compte pour obtenir des estimations fiables de mesure du non-recours et analyser la portée de ces estimations :
 
-###### ■ Le champ de l’enquête est restreint aux logements ordinaires de France métropolitaine : les personnes sans domi-
+- Le champ de l’enquête est restreint aux logements ordinaires de France métropolitaine : les personnes sans domi- cile, vivant en collectivité ou en logement précaire (foyer de travailleurs, résidence étudiante, hébergement d’urgence, hôtel, habitation mobile, etc.) sont donc exclues de l’analyse, ainsi que les personnes résidant dans les départements et régions d’outre-mer14. Certaines personnes plus susceptibles de percevoir le RSA et/ou la PA ne sont donc pas prises en compte dans l’estimation du taux de non-recours.
 
-cile, vivant en collectivité ou en logement précaire (foyer de travailleurs, résidence étudiante, hébergement d’urgence, hôtel, habitation mobile, etc.) sont donc exclues de l’analyse, ainsi que les personnes résidant dans les départements et régions d’outre-mer14. Certaines personnes plus susceptibles de percevoir le RSA et/ou la PA ne sont donc pas prises en compte dans l’estimation du taux de non-recours.
+- Les données de l’ERFS sont diffusées tardivement, à l’automne de l’année N+2 pour un millésime de l’année N. Ce décalage entre le moment de la mesure et la période sur laquelle elle porte réduit la portée d’un pilotage plus contemporain de dispositifs visant à réduire le non-recours.
 
-###### ■ Les données de l’ERFS sont diffusées tardivement, à l’automne de l’année N+2 pour un millésime de l’année N. Ce
+- Certaines ressources sont diffusées par l’Insee au niveau individuel (par exemple, les revenus d’activité et de remplace- ment) tandis que d’autres sont regroupées par ménage (par exemple, les prestations sociales et les revenus du patrimoine). Cependant, l’unité ménage qui regroupe l’ensemble des personnes partageant un même logement15 est un concept qui diffère de la notion de famille ou de « foyer social », qui est l’unité de versement des prestations sociales. Les res-sources du ménage doivent ainsi être réparties au niveau des foyers sociaux de manière à définir précisément le périmètre de l’éligibilité et du recours.
 
-décalage entre le moment de la mesure et la période sur laquelle elle porte réduit la portée d’un pilotage plus contemporain de dispositifs visant à réduire le non-recours.
-
-■ Certaines ressources sont diffusées par l’Insee au niveau individuel (par exemple, les revenus d’activité et de remplace-
-
-ment) tandis que d’autres sont regroupées par ménage (par exemple, les prestations sociales et les revenus du patrimoine). Cependant, l’unité ménage qui regroupe l’ensemble des personnes partageant un même logement15 est un concept qui diffère de la notion de famille ou de « foyer social », qui est l’unité de versement des prestations sociales. Les res-sources du ménage doivent ainsi être réparties au niveau des foyers sociaux de manière à définir précisément le périmètre de l’éligibilité et du recours.
-
-###### ■ Les ressources (fiscales et sociales) ne sont diffusées qu’au niveau annuel. Or, le RSA et la PA sont des prestations
-
-qui reposent sur l’étude des ressources des trois derniers mois précédant l’examen du droit. Cela nécessite de connaître la perception des ressources à un niveau infra-annuel.
+- Les ressources (fiscales et sociales) ne sont diffusées qu’au niveau annuel. Or, le RSA et la PA sont des prestations qui reposent sur l’étude des ressources des trois derniers mois précédant l’examen du droit. Cela nécessite de connaître la perception des ressources à un niveau infra-annuel.
 
 ###### 1.3 Ces limites peuvent être en partie surmontées
 
@@ -527,23 +513,15 @@ L’exploration d’un éventail de pistes pouvant conduire à une surestimation
 <!-- p. 16 -->
 <!-- pied-page: 10 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
-###### ■ Difficulté à repérer les foyers en logement ordinaire dans les données exhaustives de la CNAF. Le filtre utilisé pour
+- Difficulté à repérer les foyers en logement ordinaire dans les données exhaustives de la CNAF. Le filtre utilisé pour restreindre le champ d’analyse aux foyers situés dans des logements ordinaires conduit à supprimer 9 % des bénéficiaires du RSA et 6 % des allocataires de la PA dans les fichiers FR619. Cette proportion n’est pas négligeable, mais pourrait ne pas être suffisante, auquel cas le nombre de bénéficiaires dans les données exhaustives de la CNAF serait surestimé par rapport à celui observé dans l’ERFS. Une comparaison entre les données exhaustives de la CNAF et l’enquête de la DREES sur les bénéficiaires de minima sociaux (BMS 2018) montre qu’une partie des allocataires du RSA déclarés comme « hébergés à titre gratuit par des particuliers » dans les données du FR6 et considérés à ce titre en logement ordinaire avec le filtre utilisé, sont en réalité en logement non ordinaire, principalement en résidence mobile (selon les réponses à l’enquête BMS). Ils devraient donc être retirés du champ. Cependant, exclure ces situations ne réduirait que de 3 % l’écart constaté avec l’ERFS, en nombre et en masse financière. En outre, la proportion d’allocataires du RSA en logement ordinaire n’apparaît pas plus élevée dans le traitement effectué à partir des fichiers FR6 que dans l’enquête BMS, ce qui ne va pas dans le sens d’une surestimation des logements ordinaires dans les données exhaustives de la CNAF.
 
-restreindre le champ d’analyse aux foyers situés dans des logements ordinaires conduit à supprimer 9 % des bénéficiaires du RSA et 6 % des allocataires de la PA dans les fichiers FR619. Cette proportion n’est pas négligeable, mais pourrait ne pas être suffisante, auquel cas le nombre de bénéficiaires dans les données exhaustives de la CNAF serait surestimé par rapport à celui observé dans l’ERFS. Une comparaison entre les données exhaustives de la CNAF et l’enquête de la DREES sur les bénéficiaires de minima sociaux (BMS 2018) montre qu’une partie des allocataires du RSA déclarés comme « hébergés à titre gratuit par des particuliers » dans les données du FR6 et considérés à ce titre en logement ordinaire avec le filtre utilisé, sont en réalité en logement non ordinaire, principalement en résidence mobile (selon les réponses à l’enquête BMS). Ils devraient donc être retirés du champ. Cependant, exclure ces situations ne réduirait que de 3 % l’écart constaté avec l’ERFS, en nombre et en masse financière. En outre, la proportion d’allocataires du RSA en logement ordinaire n’apparaît pas plus élevée dans le traitement effectué à partir des fichiers FR6 que dans l’enquête BMS, ce qui ne va pas dans le sens d’une surestimation des logements ordinaires dans les données exhaustives de la CNAF.
+- Défauts d’appariement avec les fichiers sociaux non rattrapés par l’étape d’imputation des ressources dans l’ERFS. Ces défauts d’appariement sont corrigés par l’Insee en imputant du RSA aux personnes ayant déclaré recevoir la prestation dans l’enquête Emploi20. L’aspect partiel de cette information pourrait conduire à ne pas imputer suffisamment de RSA aux bénéficiaires non appariés. Après examen plus approfondi des résultats de l’imputation, cette hypothèse ap-parait toutefois peu probable.
 
-###### ■ Défauts d’appariement avec les fichiers sociaux non rattrapés par l’étape d’imputation des ressources dans
+- Incohérences dans la déclaration de la situation familiale aux CAF et à l’ERFS. Ces incohérences pourraient engen- drer des écarts sur le nombre de foyers bénéficiaires, notamment pour des personnes en couple selon l’enquête Emploi qui se déclareraient sans conjoint aux CAF et percevraient ainsi chacune des prestations séparément (voir infra). Dans l’ERFS, on ne définirait qu’un seul foyer pour le couple, en agrégeant les montants perçus, tandis que cela pourrait concer-ner deux dossiers différents, donc deux foyers, dans les données exhaustives. Cette piste n’expliquerait pas les écarts ERFS-CNAF en masse financière (voir point 2.1.2). Elle pourrait contribuer à expliquer le fait que, parmi les béné-ficiaires du RSA, les couples sont surreprésentés et les personnes sans conjoint sous-représentées dans l’ERFS par rapport aux observations de la CNAF, mais ne peut expliquer qu’à la marge l’écart sur le nombre de bénéfi-ciaires. En effet, peu de dossiers multiples sont retrouvés pour un même foyer ERFS (1 % de l’écart en nombre serait expliqué par cette piste pour le RSA).
 
-l’ERFS. Ces défauts d’appariement sont corrigés par l’Insee en imputant du RSA aux personnes ayant déclaré recevoir la prestation dans l’enquête Emploi20. L’aspect partiel de cette information pourrait conduire à ne pas imputer suffisamment de RSA aux bénéficiaires non appariés. Après examen plus approfondi des résultats de l’imputation, cette hypothèse ap-parait toutefois peu probable.
+- Construction des foyers sociaux au sein des ménages de l’ERFS pour les jeunes adultes co-habitants. La décom- position des ménages en foyers sociaux peut conduire à conserver certains jeunes à charge de leurs parents, alors qu’en réalité il s’agirait de plusieurs foyers, enfants et parents percevant chacun des prestations sociales. Cela réduit le nombre de foyers sociaux dans l’ERFS par rapport à celui observé dans les données sociales. Toutefois, comme évoqué au point précédent, les cas où plusieurs dossiers sociaux sont appariés au sein d’un même foyer social simulé dans l’ERFS sont peu fréquents : moins de 1 % de l’écart en nombre serait expliqué par cette piste pour le RSA.
 
-###### ■ Incohérences dans la déclaration de la situation familiale aux CAF et à l’ERFS. Ces incohérences pourraient engen-
-
-drer des écarts sur le nombre de foyers bénéficiaires, notamment pour des personnes en couple selon l’enquête Emploi qui se déclareraient sans conjoint aux CAF et percevraient ainsi chacune des prestations séparément (voir infra). Dans l’ERFS, on ne définirait qu’un seul foyer pour le couple, en agrégeant les montants perçus, tandis que cela pourrait concer-ner deux dossiers différents, donc deux foyers, dans les données exhaustives. Cette piste n’expliquerait pas les écarts ERFS-CNAF en masse financière (voir point 2.1.2). Elle pourrait contribuer à expliquer le fait que, parmi les béné-ficiaires du RSA, les couples sont surreprésentés et les personnes sans conjoint sous-représentées dans l’ERFS par rapport aux observations de la CNAF, mais ne peut expliquer qu’à la marge l’écart sur le nombre de bénéfi-ciaires. En effet, peu de dossiers multiples sont retrouvés pour un même foyer ERFS (1 % de l’écart en nombre serait expliqué par cette piste pour le RSA).
-
-###### ■ Construction des foyers sociaux au sein des ménages de l’ERFS pour les jeunes adultes co-habitants. La décom-
-
-position des ménages en foyers sociaux peut conduire à conserver certains jeunes à charge de leurs parents, alors qu’en réalité il s’agirait de plusieurs foyers, enfants et parents percevant chacun des prestations sociales. Cela réduit le nombre de foyers sociaux dans l’ERFS par rapport à celui observé dans les données sociales. Toutefois, comme évoqué au point précédent, les cas où plusieurs dossiers sociaux sont appariés au sein d’un même foyer social simulé dans l’ERFS sont peu fréquents : moins de 1 % de l’écart en nombre serait expliqué par cette piste pour le RSA.
-
-###### ■ Dédoublement de dossiers dans les données exhaustives de la CNAF (FR6). Dans les données exhaustives de la
+- Dédoublement de dossiers dans les données exhaustives de la CNAF (FR6). Dans les données exhaustives de la
 
 CNAF, on analyse le recours au moins une fois dans l’année. Cependant le système d’information ne permet pas de suivre les déménagements au cours de l’année, ni les mises en couple ou les séparations. Ces événements provoquent la création de nouveaux dossiers. Un même allocataire peut donc disposer de plusieurs dossiers. En revanche, ces événements ne remettent pas en cause l’agrégation des prestations versées au cours de l’année parce qu’il n’y a pas de chevauchement sur le versement du droit. Cette piste contribuerait donc à expliquer l’écart en nombre, mais pas en masse financière. Cependant, seule une proportion de 3 % des allocataires serait comptabilisée en double du fait de déménagements, mises en couple ou séparations au cours de l’année.
 
@@ -556,13 +534,9 @@ L’ensemble de ces pistes ne peuvent expliquer l’importance de l’écart obs
 <!-- p. 17 -->
 <!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 11 -->
 
-###### ■ Sous-estimation des personnes hébergées temporairement dans des ménages ordinaires. L’ERFS sous-estimerait
+- Sous-estimation des personnes hébergées temporairement dans des ménages ordinaires. L’ERFS sous-estimerait le nombre de personnes hébergées, potentiellement bénéficiaires de minima sociaux. À partir des informations disponibles sur la situation de logement des allocataires du RSA dans l’enquête BMS et dans l’ERFS, la proportion de ceux qui seraient hébergés au sein des ménages peut être estimée, selon une définition proche21, à 18 % dans BMS et à 15 % dans l’ERFS22. Cet écart, s’il était avéré, représenterait 10 % de l’écart ERFS-CNAF en nombre et 7 % de l’écart en masse financière.
 
-le nombre de personnes hébergées, potentiellement bénéficiaires de minima sociaux. À partir des informations disponibles sur la situation de logement des allocataires du RSA dans l’enquête BMS et dans l’ERFS, la proportion de ceux qui seraient hébergés au sein des ménages peut être estimée, selon une définition proche21, à 18 % dans BMS et à 15 % dans l’ERFS22. Cet écart, s’il était avéré, représenterait 10 % de l’écart ERFS-CNAF en nombre et 7 % de l’écart en masse financière.
-
-###### ■ Sous-estimation des ménages à très bas revenus dans l’ERFS. Le nombre de ménages fiscaux estimé à partir de
-
-l’ERFS (28 millions) apparaît légèrement plus élevé que celui observé dans Filosofi pour la France métropolitaine23 (+2 %), mais l’effectif des ménages fiscaux sans revenu d’activité ni de remplacement, ou avec des revenus inférieurs à 500 euros mensuels par unité de consommation24 apparaît, lui, inférieur (graphique 3), ce qui irait dans le sens d’une sous-représen-tation de ces ménages dans l’enquête.
+- Sous-estimation des ménages à très bas revenus dans l’ERFS. Le nombre de ménages fiscaux estimé à partir de l’ERFS (28 millions) apparaît légèrement plus élevé que celui observé dans Filosofi pour la France métropolitaine23 (+2 %), mais l’effectif des ménages fiscaux sans revenu d’activité ni de remplacement, ou avec des revenus inférieurs à 500 euros mensuels par unité de consommation24 apparaît, lui, inférieur (graphique 3), ce qui irait dans le sens d’une sous-représen-tation de ces ménages dans l’enquête.
 
 ###### Graphique 3 Écart entre ERFS et Filosofi sur le nombre de ménages fiscaux, selon les revenus d’activité et de remplacement mensuels de ces ménages par unité de consommation en 2017
 
@@ -654,7 +628,7 @@ A contrario, si on utilisait deux sources différentes avec le nombre de bénéf
 <!-- p. 19 -->
 <!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 13 -->
 
-## ■ PARTIE 2 : SIMULER L’ÉLIGIBILITÉ À L’ÉPREUVE
+## PARTIE 2 : SIMULER L’ÉLIGIBILITÉ À L’ÉPREUVE
 
 ## DES COMPLEXITÉS DE LA LÉGISLATION, DES RÈGLES DE GESTION ET DES SITUATIONS INDIVIDUELLES ET FAMILIALES
 
@@ -695,9 +669,7 @@ Que ce soit pour le RSA ou la PA, l’évaluation du droit s’appuie sur l’en
 
 - les allocations logement30 ;
 
-- les prestations familiales (certaines sont toutefois exclues comme l’allocation de rentrée scolaire, les majorations pour
-
-âge des allocations familiales, une partie de l’allocation de soutien familial ou encore la majoration du complément familial) et plusieurs autres prestations sociales, dont l’allocation aux adultes handicapés.
+- les prestations familiales (certaines sont toutefois exclues comme l’allocation de rentrée scolaire, les majorations pour âge des allocations familiales, une partie de l’allocation de soutien familial ou encore la majoration du complément familial) et plusieurs autres prestations sociales, dont l’allocation aux adultes handicapés.
 
 La simulation de l’éligibilité dépend donc du niveau de précision atteint par l’ERFS pour capter la variété des revenus pris en compte dans le calcul du droit. Certains types de revenus sont exclus du champ de l’enquête (par exemple les gratifications de stage, l’allocation supplémentaire d’invalidité) [voir Annexe 5] ; d’autres sont imputés statistiquement (les revenus financiers non imposables, ou ceux qui n’ont pas pu être récupérés lors des appariements avec les sources fiscales ou sociales). Enfin, le patrimoine détenu n’est pas connu dans l’ERFS. Ces éléments seront à prendre en considération pour apprécier la précision de la simulation.
 
@@ -720,9 +692,7 @@ Par ailleurs, le trimestre de référence dépend de la date de dépôt de la de
 <!-- p. 21 -->
 <!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 15 -->
 
-⇨ Le choix s’est porté sur les trimestres calendaires, avec une année composée de quatre trimestres. Cependant, la
-
-simulation du droit pour le premier trimestre de l’année n’est pas estimable, parce que l’ERFS ne dispose pas des revenus du dernier trimestre de l’année précédente31. L’analyse est donc restreinte aux deuxième, troisième et qua-trième trimestres de l’année32. L’éligibilité est ainsi simulée pour avril-mai-juin sur la base des revenus de janvier-février-mars, pour juillet-août-septembre à partir des revenus d’avril-mai-juin, et pour octobre-novembre-décembre d’après les revenus de juillet-août-septembre. Ce choix implique que pour une partie des bénéficiaires, un décalage entre la simulation du droit et le montant réellement versé est inévitable, si le versement du droit correspond à une trimestrialité différente de la trimestrialité calendaire.
+- Le choix s’est porté sur les trimestres calendaires, avec une année composée de quatre trimestres. Cependant, la simulation du droit pour le premier trimestre de l’année n’est pas estimable, parce que l’ERFS ne dispose pas des revenus du dernier trimestre de l’année précédente31. L’analyse est donc restreinte aux deuxième, troisième et qua-trième trimestres de l’année32. L’éligibilité est ainsi simulée pour avril-mai-juin sur la base des revenus de janvier-février-mars, pour juillet-août-septembre à partir des revenus d’avril-mai-juin, et pour octobre-novembre-décembre d’après les revenus de juillet-août-septembre. Ce choix implique que pour une partie des bénéficiaires, un décalage entre la simulation du droit et le montant réellement versé est inévitable, si le versement du droit correspond à une trimestrialité différente de la trimestrialité calendaire.
 
 ###### 1.4 Pour le RSA, un mécanisme de neutralisation des ressources permet de s’adapter aux changements de situation individuelle
 
@@ -751,19 +721,13 @@ Des indus et rappels six mois après le mois de droit demeurent, et par définit
 
 L’octroi du RSA et de la PA est conditionné à des critères administratifs qui peuvent être en partie appréhendés à partir des données de l’ERFS :
 
-■ Des conditions d’âge et d’activité s’appliquent pour le bénéfice du RSA et de la PA. Ainsi les jeunes de moins de 25 ans ne
+- Des conditions d’âge et d’activité s’appliquent pour le bénéfice du RSA et de la PA. Ainsi les jeunes de moins de 25 ans ne sont pas éligibles au RSA, tout comme les étudiants, sauf situations particulières (présence d’enfant(s) à charge, naissance attendue) ; les apprentis ne peuvent bénéficier de la prime d’activité que s’ils perçoivent un revenu minimum chaque mois. Ces conditions sont en grande partie identifiables dans l’enquête.
 
-sont pas éligibles au RSA, tout comme les étudiants, sauf situations particulières (présence d’enfant(s) à charge, naissance attendue) ; les apprentis ne peuvent bénéficier de la prime d’activité que s’ils perçoivent un revenu minimum chaque mois. Ces conditions sont en grande partie identifiables dans l’enquête.
+- Les personnes en congé parental (au sens droit du travail), non éligibles au RSA, sont également repérables (même si ces situations peuvent être sous-déclarées).
 
-■ Les personnes en congé parental (au sens droit du travail), non éligibles au RSA, sont également repérables (même si ces
+- Les personnes en congé sans solde ou en disponibilité ne sont en revanche pas identifiables : elles pourraient être simulées éligibles à tort au RSA.
 
-situations peuvent être sous-déclarées).
-
-■ Les personnes en congé sans solde ou en disponibilité ne sont en revanche pas identifiables : elles pourraient être simulées
-
-éligibles à tort au RSA.
-
-■ La situation des étrangers est difficilement appréciable parce qu’on ne sait pas s’ils remplissent les conditions de séjour :
+- La situation des étrangers est difficilement appréciable parce qu’on ne sait pas s’ils remplissent les conditions de séjour :
 
 certains d’entre eux pourraient donc aussi être éligibles à tort. Ces situations apparaissent toutefois assez marginales (voir Partie 3).
 
@@ -771,25 +735,15 @@ certains d’entre eux pourraient donc aussi être éligibles à tort. Ces situa
 
 La richesse des données de l’ERFS permet de simuler une grande partie des règles d’attribution de ces deux prestations :
 
-■ La connaissance des liens familiaux au sein des ménages, de l’âge de chacun des membres et de ses ressources propres
+- La connaissance des liens familiaux au sein des ménages, de l’âge de chacun des membres et de ses ressources propres permet de définir les foyers sociaux (au sens du RSA et de la PA) avec un risque d’erreur limité – voir Partie 1 et Annexe 2.
 
-permet de définir les foyers sociaux (au sens du RSA et de la PA) avec un risque d’erreur limité – voir Partie 1 et Annexe 2.
+- Les ressources annuelles déclarées à l’administration fiscale sont connues précisément, qu’il s’agisse des revenus indivi- duels ou de revenus non individualisables comme les revenus du patrimoine34, ainsi que les prestations sociales perçues dans l’année.
 
-■ Les ressources annuelles déclarées à l’administration fiscale sont connues précisément, qu’il s’agisse des revenus indivi-
+- Les prestations sociales et familiales peuvent être attribuées précisément au foyer qui les perçoit, et durant la période de droit effective, grâce à des tables intermédiaires fournies par l’Insee (tables préalables à l’intégration des données sociales dans l’ERFS) [voir Annexe 2)
 
-duels ou de revenus non individualisables comme les revenus du patrimoine34, ainsi que les prestations sociales perçues dans l’année.
+- Les revenus individuels (d’activité, du chômage, de pensions ou retraites…) peuvent être mensualisés sur l’ensemble de l’année civile sous certaines hypothèses en mobilisant le calendrier mensuel rétrospectif d’activité déclarée, issu de l’en-quête Emploi. Ce calendrier recueille le statut principal d’activité des personnes pour chaque mois ayant précédé leur interrogation. Il permet aussi, en repérant les changements de situation d’un mois sur l’autre, de simuler la neutralisation de certains revenus des bases ressources : pour le RSA, ces neutralisations concernent 15 % des foyers éligibles, dont une forte proportion (7 %) devient éligible de ce fait (voir Partie 3).
 
-■ Les prestations sociales et familiales peuvent être attribuées précisément au foyer qui les perçoit, et durant la période de
-
-droit effective, grâce à des tables intermédiaires fournies par l’Insee (tables préalables à l’intégration des données sociales dans l’ERFS) [voir Annexe 2)
-
-■ Les revenus individuels (d’activité, du chômage, de pensions ou retraites…) peuvent être mensualisés sur l’ensemble de
-
-l’année civile sous certaines hypothèses en mobilisant le calendrier mensuel rétrospectif d’activité déclarée, issu de l’en-quête Emploi. Ce calendrier recueille le statut principal d’activité des personnes pour chaque mois ayant précédé leur interrogation. Il permet aussi, en repérant les changements de situation d’un mois sur l’autre, de simuler la neutralisation de certains revenus des bases ressources : pour le RSA, ces neutralisations concernent 15 % des foyers éligibles, dont une forte proportion (7 %) devient éligible de ce fait (voir Partie 3).
-
-■ Enfin, il est possible de repérer certaines situations particulières n’ouvrant pas droit au RSA ou à la PA, ou rendant la
-
-simulation fragile : personnes en congé parental (non éligibles), percevant des pensions d’invalidité (susceptibles de per-cevoir l’allocation spéciale d’invalidité [ASI] non connue dans l’ERFS), ou encore les personnes en situation de handicap. La simulation peut alors être menée sur un champ légèrement restreint (voir point 1.9).
+- Enfin, il est possible de repérer certaines situations particulières n’ouvrant pas droit au RSA ou à la PA, ou rendant la simulation fragile : personnes en congé parental (non éligibles), percevant des pensions d’invalidité (susceptibles de per-cevoir l’allocation spéciale d’invalidité [ASI] non connue dans l’ERFS), ou encore les personnes en situation de handicap. La simulation peut alors être menée sur un champ légèrement restreint (voir point 1.9).
 
 ###### 1.8 Toutes les règles d’attribution du droit ne peuvent cependant être parfaitement intégrées
 
@@ -812,21 +766,15 @@ Par ailleurs, comme évoqué plus haut (voir point 1.6), certaines situations pa
 
 Afin de limiter certaines sources d’imprécision de la simulation parmi celles évoquées plus haut, le champ retenu pour produire l’indicateur de non-recours a été réduit par rapport au champ de l’ERFS. Ainsi, nous conduisons nos analyses sur l’ensemble des foyers sociaux :
 
-■ résidant en logement ordinaire, en France métropolitaine (champ de l’ERFS) ;
+- résidant en logement ordinaire, en France métropolitaine (champ de l’ERFS) ;
 
-■ appartenant à des ménages dont le revenu déclaré et le revenu disponible sont positifs ou nuls ;
+- appartenant à des ménages dont le revenu déclaré et le revenu disponible sont positifs ou nuls ;
 
-■ dont la personne de référence37 n’est pas étudiante et est âgée de moins de 65 ans au cours du trimestre de droit (afin de
+- dont la personne de référence37 n’est pas étudiante et est âgée de moins de 65 ans au cours du trimestre de droit (afin de tenir compte de l’obligation qui incombe aux allocataires du RSA de faire valoir leurs droits à l’allocation de solidarité aux personnes âgées [Aspa]) ;
 
-tenir compte de l’obligation qui incombe aux allocataires du RSA de faire valoir leurs droits à l’allocation de solidarité aux personnes âgées [Aspa]) ;
+- ne percevant pas de pensions d’invalidité (afin de tenir compte de l’obligation de faire valoir les droits à l’allocation supplé- mentaire d’invalidité [Asi]) ;
 
-■ ne percevant pas de pensions d’invalidité (afin de tenir compte de l’obligation de faire valoir les droits à l’allocation supplé-
-
-mentaire d’invalidité [Asi]) ;
-
-■ dont aucun membre du foyer n’est en situation de handicap38 (la simulation de l’éligibilité au RSA et à la PA à partir de
-
-l’ERFS étant fragile pour cette population).
+- dont aucun membre du foyer n’est en situation de handicap38 (la simulation de l’éligibilité au RSA et à la PA à partir de l’ERFS étant fragile pour cette population).
 
 Au total, 37 378 individus sont retirés chaque trimestre du champ initial de l’ERFS 2018 (qui compte 113 247 individus)39 afin de se situer sur l’ensemble des foyers sociaux dont la personne de référence (ou son/sa conjoint(e)) est en âge de travailler (hors situation de handicap). En tenant compte des pondérations, le champ d’analyse recouvre 1,26 million de foyers bénéfi-ciaires du RSA en moyenne trimestrielle (soit 91 % du champ de l’ERFS) 40 et 2,72 millions de foyers bénéficiaires de la PA (soit 98 % du champ de l’ERFS).
 
@@ -1075,13 +1023,9 @@ EFRS 2018 – Simulation éligibilité Ines figé 2018.
 
 Afin d’approfondir cette piste, des explorations sont d’ores et déjà mises en œuvre au sein de la DREES pour mieux mesurer l’impact de la variabilité des droits dans l’année, en mobilisant les informations mensuelles contenues dans les fichiers statis-tiques de la CNAF (FR6) :
 
-- la comparaison entre les revenus ayant servi au calcul du droit et ceux mensualisés dans la simulation permettrait
+- la comparaison entre les revenus ayant servi au calcul du droit et ceux mensualisés dans la simulation permettrait d’évaluer l’impact de cette mensualisation « simulée » ;
 
-d’évaluer l’impact de cette mensualisation « simulée » ;
-
-- la prise en compte de la période de référence réelle plutôt que des trimestres calendaires pour le calcul du droit permet-
-
-trait également d’affiner la temporalité du droit.
+- la prise en compte de la période de référence réelle plutôt que des trimestres calendaires pour le calcul du droit permet- trait également d’affiner la temporalité du droit.
 
 Néanmoins, ces premières investigations ne sont menées que sur les seuls foyers bénéficiaires de prestations CAF appariés avec l’ERFS.
 
@@ -1092,23 +1036,17 @@ Dans l’attente des résultats de ces approfondissements, le taux élevé d’e
 <!-- p. 31 -->
 <!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 25 -->
 
-## ■ PARTIE 3 : CALCULER UN TAUX DE RECOURS EN
+## PARTIE 3 : CALCULER UN TAUX DE RECOURS EN
 
 ## RAPPROCHANT RECOURANTS ET ÉLIGIBLES, MÊME TOUS DEUX ISSUS DE L’ERFS, NE VA PAS DE SOI
 
 Calculer un taux de non-recours suppose de mettre en regard foyers éligibles et foyers recourants, mesurés de façon cohé-rente. Les travaux de mesure du recours et de l’éligibilité menés dans les Parties 1 et 2 l’ont été dans ce sens :
 
-- avec l’ERFS, il est possible de simuler l’éligibilité et d’observer le recours sur un même échantillon de personnes, et
+- avec l’ERFS, il est possible de simuler l’éligibilité et d’observer le recours sur un même échantillon de personnes, et dans une même temporalité. Les éventuels décalages temporels entre période de mesure de l’éligibilité et période d’ob-servation du recours sont réduits par l’affectation des indus et rappels, y compris après 6 mois, au trimestre réel du droit ;
 
-dans une même temporalité. Les éventuels décalages temporels entre période de mesure de l’éligibilité et période d’ob-servation du recours sont réduits par l’affectation des indus et rappels, y compris après 6 mois, au trimestre réel du droit ;
+- le champ de l’analyse a été restreint aux foyers dont on estime pouvoir simuler correctement l’éligibilité (population d’âge actif, hors situations particulières pour lesquelles il manque des éléments d’appréciation) ;
 
-- le champ de l’analyse a été restreint aux foyers dont on estime pouvoir simuler correctement l’éligibilité (population d’âge
-
-actif, hors situations particulières pour lesquelles il manque des éléments d’appréciation) ;
-
-- les possibles biais de représentativité de l’ERFS concernent a priori les recourants comme les éligibles, sans forcément
-
-affecter la cohérence entre ces deux populations (voir supra). L’analyse de ce biais montre que le défaut de représen-tativité des foyers à revenus nuls n’impacterait pas fortement l’estimation des taux de non-recours.
+- les possibles biais de représentativité de l’ERFS concernent a priori les recourants comme les éligibles, sans forcément affecter la cohérence entre ces deux populations (voir supra). L’analyse de ce biais montre que le défaut de représen-tativité des foyers à revenus nuls n’impacterait pas fortement l’estimation des taux de non-recours.
 
 Néanmoins, la simulation de l’éligibilité s’appuie sur des hypothèses. Elle est donc forcément imparfaite, ce que traduit pour partie la présence de recourants non éligibles. Décider de la façon de prendre en compte ces foyers, en étudiant les raisons de leur présence, s’impose comme préalable à la proposition d’une méthode de calcul d’un taux de non-recours (voir point 1). L’hypothèse privilégiée, après traitement des divergences de situations conjugales entre l’ERFS et la source sociale, est que les non-éligibles à tort sont en nombre comparable aux éligibles à tort. Le choix retenu pour le calcul d’un taux de non-recours est alors de rapporter le nombre total de recourants observés (y compris les non-éligibles) au nombre total d’éligibles simulés. Pour la prime d’activité, l’importance des recourants non éligibles est symptomatique de la fragilité de la simulation et de la difficulté à rendre compte de façon suffisamment précise des variations infra-annuelles de revenus à partir de l’ERFS. Des investigations supplémentaires, mobilisant d’autres sources, sont nécessaires pour consolider la simulation. Ainsi les résultats présentés portent exclusivement sur le RSA.
 
@@ -1722,7 +1660,7 @@ ERFS 2018 - Simulation éligibilité Ines figé 2018.
 <!-- p. 47 -->
 <!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 41 -->
 
-## ■ CONCLUSION
+## CONCLUSION
 
 À partir de l’enquête sur les revenus fiscaux et sociaux de l’Insee (ERFS), produite annuellement pour suivre la répartition des revenus sur un échantillon représentatif de la population française (en logement ordinaire et en France métropolitaine) et à partir du modèle de microsimulation socio-fiscale Ines, les travaux présentés dans ce Dossier de la DREES montrent qu’il est possible de mesurer régulièrement le non-recours au RSA. En revanche, des investigations complémentaires seront néces-saires pour la prime d’activité (PA).
 
@@ -1739,7 +1677,7 @@ Si la mesure du taux de non-recours est un défi important pour la statistique p
 <!-- p. 48 -->
 <!-- pied-page: 42 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
-## ■ POUR EN SAVOIR PLUS
+## POUR EN SAVOIR PLUS
 
 Bargain, O., Immervoll, H., Viitamäki, H. (2012). No claim, no pain. Measuring the non-take-up of social assistance using register data. The Journal of Economic Inequality, 10(3), pp. 375-395.
 
@@ -1910,23 +1848,15 @@ Au sein d’un même ménage (soit l’ensemble des personnes résidant au sein 
 
 La notion de foyer social n’est pas intégrée dans l’ERFS, qui agrège les montants de prestations perçus par les allocataires au niveau du ménage. Par conséquent, plusieurs opérations ont été réalisées afin de définir des foyers sociaux dans l’ERFS et leur affecter les bons montants de ressources au sein d’une « base de données foyer social ».
 
-■ Le périmètre des foyers sociaux est d’abord défini « ex nihilo », pour le RSA et pour la PA, à partir de l’âge de chaque
+- Le périmètre des foyers sociaux est d’abord défini « ex nihilo », pour le RSA et pour la PA, à partir de l’âge de chaque membre du ménage, des liens familiaux qu’ils entretiennent, de leur situation professionnelle et d’autres informations dis-ponibles dans l’enquête Emploi. Un module du modèle de microsimulation socio-fiscale Ines, dédié à la composition des foyers sociaux, a été employé pour attribuer à chaque individu de l’ERFS un identifiant « foyer social » propre à chaque prestation.
 
-membre du ménage, des liens familiaux qu’ils entretiennent, de leur situation professionnelle et d’autres informations dis-ponibles dans l’enquête Emploi. Un module du modèle de microsimulation socio-fiscale Ines, dédié à la composition des foyers sociaux, a été employé pour attribuer à chaque individu de l’ERFS un identifiant « foyer social » propre à chaque prestation.
+- Une fois les foyers sociaux définis, il s’agit de reconstituer leurs ressources (tableau A1). S’il n’y a qu’un seul foyer dans le ménage (ce qui est le cas de 90 % des foyers construits au sens du RSA et 85 % des foyers au sens de la PA) les ressources attribuées au foyer correspondent aux montants indiqués dans l’ERFS pour le ménage, sans avoir besoin d’informations supplémentaires.
 
-■ Une fois les foyers sociaux définis, il s’agit de reconstituer leurs ressources (tableau A1). S’il n’y a qu’un seul foyer
+- Dans le cas où il existe plusieurs foyers par ménage,
 
-dans le ménage (ce qui est le cas de 90 % des foyers construits au sens du RSA et 85 % des foyers au sens de la PA) les ressources attribuées au foyer correspondent aux montants indiqués dans l’ERFS pour le ménage, sans avoir besoin d’informations supplémentaires.
+- les revenus individuels issus des déclarations fiscales sont regroupés au niveau de chaque foyer et les revenus fiscaux, non individualisables, comme les revenus du patrimoine, sont attribués au foyer de la personne de référence du mé-nage ;
 
-###### ■ Dans le cas où il existe plusieurs foyers par ménage,
-
-- les revenus individuels issus des déclarations fiscales sont regroupés au niveau de chaque foyer et les revenus fiscaux,
-
-non individualisables, comme les revenus du patrimoine, sont attribués au foyer de la personne de référence du mé-nage ;
-
-- pour ce qui concerne les prestations sociales, une « table intermédiaire » de l’ERFS est mobilisée72. Il s’agit d’une
-
-table issue de l’appariement de l’ERFS avec les données fournies par les organismes sociaux. Elle indique d’une part l’existence d’un appariement entre un individu de l’enquête emploi et un allocataire identifié de la CNAF, de la CCMSA ou de la CNAV (personne référente du dossier ou éventuellement son conjoint) et la réalisation d’une imputation de prestations sociales73 et, fournit d’autre part l’intégralité des droits sociaux versées chaque mois de l’année par les CAF (uniquement), pour chaque dossier apparié. Dans un premier temps, les montants versés par les CAF sont attribués à chaque foyer74. Dans un second temps, les montants versés par la CCMSA ou la CNAV ainsi que les montants imputés, non renseignés au niveau du foyer dans les tables intermédiaires, sont déduits à partir des montants attribués au mé-nage et des montants CAF attribués à chaque foyer.
+- pour ce qui concerne les prestations sociales, une « table intermédiaire » de l’ERFS est mobilisée72. Il s’agit d’une table issue de l’appariement de l’ERFS avec les données fournies par les organismes sociaux. Elle indique d’une part l’existence d’un appariement entre un individu de l’enquête emploi et un allocataire identifié de la CNAF, de la CCMSA ou de la CNAV (personne référente du dossier ou éventuellement son conjoint) et la réalisation d’une imputation de prestations sociales73 et, fournit d’autre part l’intégralité des droits sociaux versées chaque mois de l’année par les CAF (uniquement), pour chaque dossier apparié. Dans un premier temps, les montants versés par les CAF sont attribués à chaque foyer74. Dans un second temps, les montants versés par la CCMSA ou la CNAV ainsi que les montants imputés, non renseignés au niveau du foyer dans les tables intermédiaires, sont déduits à partir des montants attribués au mé-nage et des montants CAF attribués à chaque foyer.
 
 [^70]: 70 Cela n’a pas en revanche pas d’impact sur les masses financières qui, regroupées au niveau des foyers sociaux ou au niveau des ménages, restent les mêmes.
 
@@ -1971,23 +1901,17 @@ Dans l’objectif d’estimer un taux de non-recours, il est important de déter
 
 L’ERFS porte sur un échantillon de personnes résidant en logement « ordinaire » (hors foyers, hôtels, habitations mobiles, etc.) en France métropolitaine. Dans les données exhaustives de la CNAF, la notion de logement ordinaire est approchée à partir de l’information issue des données de gestion sur la situation de logement déclarée par les bénéficiaires d’allocations logement, du revenu de solidarité active (RSA) et de la prime d’activité : il s’agit d’une information utile au calcul de leur droit et du forfait logement. Pour approcher le champ des logements ordinaires, sont exclues les personnes déclarant résider en foyer, en résidence universitaire, en hôtel et les personnes sans résidence stable. Sur l’ensemble des allocataires de France métropolitaine, le filtre utilisé par la CNAF75 conduit à supprimer 9 % des bénéficiaires du RSA (et 6 % des allocataires de la prime d’activité [PA]). Cette proportion n’est pas négligeable mais il se pourrait qu’elle ne soit pas encore suffisante.
 
-###### ⇨ Le décalage sur la définition de la notion de logement ordinaire contribuerait à expliquer les écarts en
+- Le décalage sur la définition de la notion de logement ordinaire contribuerait à expliquer les écarts en
 
 ###### nombre et en masse.
 
 Pour explorer cette piste, la situation de logement fin 2018 des répondants à l’enquête de la DREES sur les bénéficiaires de minima sociaux (BMS 2018)76 a été comparée à celle indiquée dans leur dossier social CNAF de 2018.
 
-■ Dans l’échantillon utilisé pour mener ce traitement, la proportion d’allocataires du RSA repérés comme résidant en logement
+- Dans l’échantillon utilisé pour mener ce traitement, la proportion d’allocataires du RSA repérés comme résidant en logement non ordinaire apparaît plus faible dans l’enquête BMS qu’avec le filtre CNAF (5,2 % contre 5,6 %)77, ce qui ne va pas dans le sens d’une sous-estimation de ces allocataires dans les données CNAF.
 
-non ordinaire apparaît plus faible dans l’enquête BMS qu’avec le filtre CNAF (5,2 % contre 5,6 %)77, ce qui ne va pas dans le sens d’une sous-estimation de ces allocataires dans les données CNAF.
+- Plus précisément, parmi les allocataires du RSA fin 2017, interrogés fin 2018 par l’enquête BMS et retrouvés fin 2018 dans les données FR6 de la CNAF (sans forcément percevoir le RSA à cette date), les non-correspondances de situation de logement entre les indications du FR6 et celles de l’enquête BMS atteignent 4,6 %, répartis entre 2,6 % d’allocataires considérés en logement ordinaire côté BMS et non ordinaire côté CNAF, et 2,2 % dans le sens inverse (tableau A2). Pour la PA, les taux sont respectivement de 4,2 %, 0,8 % et 3,4 %.
 
-■ Plus précisément, parmi les allocataires du RSA fin 2017, interrogés fin 2018 par l’enquête BMS et retrouvés fin 2018 dans
-
-les données FR6 de la CNAF (sans forcément percevoir le RSA à cette date), les non-correspondances de situation de logement entre les indications du FR6 et celles de l’enquête BMS atteignent 4,6 %, répartis entre 2,6 % d’allocataires considérés en logement ordinaire côté BMS et non ordinaire côté CNAF, et 2,2 % dans le sens inverse (tableau A2). Pour la PA, les taux sont respectivement de 4,2 %, 0,8 % et 3,4 %.
-
-■ Il ressort cependant de ce croisement qu’une partie des allocataires du RSA déclarés comme étant « hébergés à titre gratuit
-
-par des particuliers » dans les données FR6, considérés en logement ordinaire avec le filtre utilisé, sont en réalité en logement non ordinaire (selon la définition standard utilisée dans BMS), principalement en résidence mobile (1,3 % de l’échantillon). Ces situations représenteraient environ 10 000 foyers pour 50 millions d’euros de RSA versés).
+- Il ressort cependant de ce croisement qu’une partie des allocataires du RSA déclarés comme étant « hébergés à titre gratuit par des particuliers » dans les données FR6, considérés en logement ordinaire avec le filtre utilisé, sont en réalité en logement non ordinaire (selon la définition standard utilisée dans BMS), principalement en résidence mobile (1,3 % de l’échantillon). Ces situations représenteraient environ 10 000 foyers pour 50 millions d’euros de RSA versés).
 
 [^75]: 75 Créé par le pôle PROMES pour des besoins de chiffrages, notamment pour les cibles utilisées dans le modèle Ines, le filtre CNAF inclut quatre variables du fichier Allstat-FR6 qui permettent d’approcher la notion de logement non ordinaires. Sont ainsi retirés les allocataires logés en foyer, résidence universitaire CROUS, Ehpad ou centre de long séjour, logements foyers (hors PA/PI), foyers PA/PI, en hébergement collectif à titre gratuit ou onéreux, hôtels, ainsi que les personnes sans résidence stable avec ou sans forfait logement.
 
@@ -2022,19 +1946,15 @@ Des défauts d’appariement de l’ERFS avec les fichiers sociaux existent. Ils
 
 - elle cible uniquement le moment de l’enquête et non l’ensemble de l’année ni même du trimestre ;
 
-- les personnes n’y répondent pas forcément correctement (biais déclaratif) : de fait, parmi les appariés CNAF bénéfi-
+- les personnes n’y répondent pas forcément correctement (biais déclaratif) : de fait, parmi les appariés CNAF bénéfi- ciaires du RSA au quatrième trimestre qui ont répondu à la question, un tiers déclarent ne pas percevoir le RSA au moment de l’enquête.
 
-ciaires du RSA au quatrième trimestre qui ont répondu à la question, un tiers déclarent ne pas percevoir le RSA au moment de l’enquête.
-
-###### ⇨ Les défauts d’appariement non rattrapés par l’imputation pourrait expliquer les écarts en nombre et en
+- Les défauts d’appariement non rattrapés par l’imputation pourrait expliquer les écarts en nombre et en
 
 ###### masse.
 
 Cependant, en examinant les réponses à cette question au regard de la perception effective de la prestation dans les données CNAF et des imputations réalisées, il semble peu probable que le nombre de bénéficiaires non appariés dépasse de beaucoup le nombre imputé.
 
-■ Ainsi, parmi les foyers dont au moins une personne a répondu par « oui » à la question sur la perception du RSA au
-
-quatrième trimestre 2017, seuls 5 % n’ont pas été appariés avec les données CNAF ; un montant de prestation leur a alors été imputé (tableau A3). En se restreignant aux foyers bénéficiaires ayant répondu à la question, la proportion d’imputés est largement supérieure parmi ceux qui ont répondu « non » que parmi ceux qui ont répondu « oui » (13 % contre 5 %), ce qui ne va pas dans le sens d’un défaut d’imputation. Quant aux non-répondants à la question de l’enquête Emploi en continu (EEC) au quatrième trimestre (situés a priori entre les 2e et 5e interrogations), 9 % ont fait l’objet d’une imputation, soit une proportion semblable à celle observée parmi les bénéficiaires auxquels la question a été posée.
+- Ainsi, parmi les foyers dont au moins une personne a répondu par « oui » à la question sur la perception du RSA au quatrième trimestre 2017, seuls 5 % n’ont pas été appariés avec les données CNAF ; un montant de prestation leur a alors été imputé (tableau A3). En se restreignant aux foyers bénéficiaires ayant répondu à la question, la proportion d’imputés est largement supérieure parmi ceux qui ont répondu « non » que parmi ceux qui ont répondu « oui » (13 % contre 5 %), ce qui ne va pas dans le sens d’un défaut d’imputation. Quant aux non-répondants à la question de l’enquête Emploi en continu (EEC) au quatrième trimestre (situés a priori entre les 2e et 5e interrogations), 9 % ont fait l’objet d’une imputation, soit une proportion semblable à celle observée parmi les bénéficiaires auxquels la question a été posée.
 
 [^78]: 78 Les montants sont alors imputés par « hot-deck », sur la base des montants perçus par des familles ayant des caractéristiques proches en termes de composition familiale et de ressources.
 
@@ -2065,27 +1985,21 @@ ERFS 2017
 
 Des incohérences dans la déclaration de la situation familiale aux CAF et à l’enquête Emploi pourraient engendrer des écarts sur le nombre de bénéficiaires, notamment pour des personnes en couple selon l’enquête Emploi qui se déclarent en tant que personne célibataire aux CAF et perçoivent ainsi des prestations séparément. Dans l’ERFS, un seul foyer serait considéré (voir Annexe 2), tandis que cela concernerait deux dossiers différents dans les données exhaustives. Cette non-cohérence de situation familiale entre l’ERFS et la CNAF peut  résulter d’un changement de situation dans l’année ou de déclarations diffé-rentes aux CAF et à l’enquête Emploi, pour toute autre raison.
 
-###### ⇨ Les écarts de situation familiale pourraient contribuer à expliquer l’écart en nombre, mais pas en masse
-
-puisque dans l’ERFS, les montants récupérés quand il y a plusieurs dossiers bénéficiaires au sein d’une même « famille » sont agrégés.
+- Les écarts de situation familiale pourraient contribuer à expliquer l’écart en nombre, mais pas en masse puisque dans l’ERFS, les montants récupérés quand il y a plusieurs dossiers bénéficiaires au sein d’une même « famille » sont agrégés.
 
 La quantification de ces phénomènes passe par l’utilisation de la table intermédiaire de l’ERFS (voir Annexe 2) qui permet d’observer des couples (tels que déclaré à l’enquête Emploi) pour lesquels deux montants différents de prestation sociale ont été appariés.
 
-■ Ces incohérences de situation familiale ne peuvent expliquer l’écart sur le nombre de bénéficiaires car peu de cas de
-
-dossiers sociaux multiples pour un même foyer ERFS sont retrouvés. Ils pourrait cependant expliquer la surreprésentation dans l’ERFS des bénéficiaires en couple (si un seul des conjoints était pris en compte par les CAF pour le bénéficie de la prestation), au détriment des personnes seules et familles monoparentales.
+- Ces incohérences de situation familiale ne peuvent expliquer l’écart sur le nombre de bénéficiaires car peu de cas de dossiers sociaux multiples pour un même foyer ERFS sont retrouvés. Ils pourrait cependant expliquer la surreprésentation dans l’ERFS des bénéficiaires en couple (si un seul des conjoints était pris en compte par les CAF pour le bénéficie de la prestation), au détriment des personnes seules et familles monoparentales.
 
 ###### Piste n°4 : une construction imprécise des foyers sociaux au sein des ménages dans l’ERFS ?
 
 Le module de construction des foyers sociaux dans l’ERFS, qui reprend les hypothèses faites dans le modèle de microsimu-lation socio-fiscale Ines, peut être imparfait (voir Annexe 2). En particulier, si des jeunes adultes cohabitants ne sont pas exclus du foyer de leurs parents alors qu’en réalité ils perçoivent chacun une prestation, cela réduira le nombre de foyers bénéficiaires estimé dans l’ERFS par rapport à celui observé dans les données CNAF80.
 
-###### ⇨ La construction des foyers sociaux à l’aide du modèle de microsimulation Ines contribuerait à expliquer
-
-l’écart en nombre mais pas en masse (les montants perçus par chaque allocataire étant agrégés).
+- La construction des foyers sociaux à l’aide du modèle de microsimulation Ines contribuerait à expliquer l’écart en nombre mais pas en masse (les montants perçus par chaque allocataire étant agrégés).
 
 La quantification de ce phénomène passe, comme pour la piste précédente, par l’utilisation de la table intermédiaire de l’ERFS qui permet de comparer les foyers sociaux tels qu’enregistrés dans les données CNAF avec ceux construits dans l’ERFS (au sens du RSA ou de la PA). Il est ainsi possible de repérer les foyers sociaux ERFS au sein desquels deux allocataires différents de la prestation ont été retrouvés, dont une personne à charge.
 
-■ Cependant, ces cas sont peu fréquents et ne peuvent jouer qu’à la marge pour expliquer les écarts, y compris pour la PA.
+- Cependant, ces cas sont peu fréquents et ne peuvent jouer qu’à la marge pour expliquer les écarts, y compris pour la PA.
 
 [^80]: 80 Dans le cas contraire, si deux foyers sociaux sont créés dans l’ERFS alors qu’il n’y en a en réalité qu’un seul, cela n’aura pas d’impact sur le nombre de bénéficiaires (puisqu’un seul montant sera recueilli) ni sur les masses perçues (qui seront a priori attribuées au foyer des parents). Dans un cas comme dans l’autre, ces erreurs pourront en revanche avoir un impact sur le nombre de foyers et les montants éligibles, ainsi que sur la présence de recourants non éligibles.
 
@@ -2096,9 +2010,9 @@ La quantification de ce phénomène passe, comme pour la piste précédente, par
 
 Dans les données exhaustives de la CNAF (FR6), ni les déménagements au cours de l’année, ni les mises en couple ou les séparations ne sont identifiables. Ces événements provoquent la création de nouveaux dossiers, si bien qu’un même alloca-taire peut disposer de plusieurs dossiers au cours d’une année. Il n’est pas possible de repérer ces situations dans les FR6, qui sont des fichiers statistiques, c’est-à-dire que les informations nominatives des personnes ne sont pas accessibles. En revanche, ces différents dossiers sont retrouvés lors de l’appariement avec l’ERFS pour un allocataire donné, et les montants versés sont alors agrégés. Ces événements ne remettent pas en cause le montant des prestations versées au cours de l’année car il n’y a pas de chevauchement sur le versement du droit.
 
-⇨ Le dédoublement des dossiers allocataires contribuerait à expliquer l’écart en nombre mais pas en masse.
+- Le dédoublement des dossiers allocataires contribuerait à expliquer l’écart en nombre mais pas en masse.
 
-■ Un document interne de la CNAF ainsi qu’un document interne de l’Insee (division Revenus et patrimoine des ménages)
+- Un document interne de la CNAF ainsi qu’un document interne de l’Insee (division Revenus et patrimoine des ménages)
 
 concluent qu’une proportion de 3 % des dossiers des foyers sociaux seraient comptabilisés en double (sans connaître la situation spécifique des bénéficiaires du RSA et de la PA).
 
@@ -2114,19 +2028,15 @@ Des comparaisons ont été réalisées à cet effet aves l’enquête de la DREE
 
 L’ERFS ne serait pas représentative de certains foyers susceptibles de percevoir des minima sociaux. Cette sous-représen-tation pourrait concerner des personnes qui seraient hébergées temporairement au sein des ménages.
 
-###### ⇨ Une sous-représentation des personnes hébergées dans l’ERFS pourrait expliquer les écarts en nombre et
+- Une sous-représentation des personnes hébergées dans l’ERFS pourrait expliquer les écarts en nombre et
 
 ###### en masse.
 
 Pour explorer l’idée d’un défaut de représentativité des personnes hébergées, l’ERFS (millésime 2017) a été comparée à l’enquête sur les bénéficiaires de minima sociaux (BMS) réalisée fin 2018, qui décrit de façon précise leur situation de logement au moment de l’enquête. Dans l’ERFS, les foyers « hébergés » au sein d’un ménage ont été définis comme ceux (au sens du RSA ou de la PA) ne contenant pas la personne de référence du ménage. Dans BMS, pour se rapprocher de cette définition, ont été considérés comme hébergés les allocataires ayant répondu à la question « Vous êtes logé ou hébergé par … » « … une personne qui habite le logement » et toutes modalités de réponses à la question qui détaille les liens avec la personne hébergée, sauf s’il s’agit d’un hébergement chez le ou la conjoint(e).
 
-###### ■ Cette comparaison tendrait à montrer que la proportion de personnes hébergées parmi les bénéficiaires du RSA
+- Cette comparaison tendrait à montrer que la proportion de personnes hébergées parmi les bénéficiaires du RSA est légèrement moindre dans l’ERFS que dans l’enquête BMS : 15 % fin 2017 dans l’ERFS (parmi les bénéficiaires du RSA au premier trimestre 2017) contre 18 % fin 2018 dans BMS (parmi les bénéficiaires du RSA au dernier trimestre 2017. Cependant, dans BMS comme dans l’ERFS, la grande majorité de ces personnes hébergées regroupe des enfants de la personne de référence (ou de son conjoint), qui ne sont a priori pas hébergées de façon occasionnelle.
 
-est légèrement moindre dans l’ERFS que dans l’enquête BMS : 15 % fin 2017 dans l’ERFS (parmi les bénéficiaires du RSA au premier trimestre 2017) contre 18 % fin 2018 dans BMS (parmi les bénéficiaires du RSA au dernier trimestre 2017. Cependant, dans BMS comme dans l’ERFS, la grande majorité de ces personnes hébergées regroupe des enfants de la personne de référence (ou de son conjoint), qui ne sont a priori pas hébergées de façon occasionnelle.
-
-■ Cet écart, s’il était avéré, conduirait à une sous-estimation de l’ordre de 40 000 bénéficiaires pour environ 100 millions
-
-d’euros.
+- Cet écart, s’il était avéré, conduirait à une sous-estimation de l’ordre de 40 000 bénéficiaires pour environ 100 millions d’euros.
 
 <!-- p. 59 -->
 <!-- pied-page: Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 ■ 53 -->
@@ -2135,7 +2045,7 @@ d’euros.
 
 Au-delà d’une possible sous-représentation de certaines personnes disposant de peu de ressources qui pourraient être hé-bergées temporairement au sein des ménages, l’ERFS pourrait aussi sous-représenter les ménages sans revenus ou avec des ressources très faibles.
 
-###### ⇨ Une sous-représentation des ménages à très bas revenus dans l’ERFS pourrait expliquer les écarts en
+- Une sous-représentation des ménages à très bas revenus dans l’ERFS pourrait expliquer les écarts en
 
 ###### nombre et en masse.
 
@@ -2179,13 +2089,9 @@ Dans l’ERFS, ces revenus proviennent de la déclaration fiscale, et ne concern
 <!-- p. 60 -->
 <!-- pied-page: 54 ■ Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats > Les Dossiers de la DREES n° 92 > février 2022 -->
 
-■ L’allure de la distribution des revenus d’activité et de remplacement apparait globalement similaire dans les deux sources
+- L’allure de la distribution des revenus d’activité et de remplacement apparait globalement similaire dans les deux sources de données (graphique A1).
 
-de données (graphique A1).
-
-■ Cependant, une observation plus fine des écarts montre une légère différence : les ménages disposant de revenu d’activité
-
-et de remplacement par UC inférieurs à 6 000 euros annuels apparaissent un peu moins nombreux dans l’ERFS que dans Filosofi, alors que les ménages disposant de revenus plus élevés sont au contraire plus nombreux (voir graphique 2 de la Partie 1).
+- Cependant, une observation plus fine des écarts montre une légère différence : les ménages disposant de revenu d’activité et de remplacement par UC inférieurs à 6 000 euros annuels apparaissent un peu moins nombreux dans l’ERFS que dans Filosofi, alors que les ménages disposant de revenus plus élevés sont au contraire plus nombreux (voir graphique 2 de la Partie 1).
 
 ###### Graphique A1 Distribution du revenu annuel d’activité et de remplacement par unité de consommation par centile
 
@@ -2223,9 +2129,7 @@ Lecture > En 2017, 50 % des ménages fiscaux perçoivent des revenus d’activit
 
 ERFS 2017 – Filosofi 2017.
 
-■ De fait, le revenu maximum des 5 % de ménages fiscaux les moins rétribués est plus bas dans Filosofi que dans l’ERFS
-
-(tableau A5). Ce constat irait dans le sens d’une sous-représentation de ces ménages à très bas revenus dans l’ERFS, même s’il est délicat de l’affirmer à partir de cette seule comparaison.
+- De fait, le revenu maximum des 5 % de ménages fiscaux les moins rétribués est plus bas dans Filosofi que dans l’ERFS (tableau A5). Ce constat irait dans le sens d’une sous-représentation de ces ménages à très bas revenus dans l’ERFS, même s’il est délicat de l’affirmer à partir de cette seule comparaison.
 
 ###### Tableau A5 Centiles annuels de revenu d’activité et de remplacement par unité de consommation
 
@@ -2290,13 +2194,7 @@ o y compris indemnités journalières ; o y compris revenus des microentrepreneu
 
 o indemnité chômage ; o pensions, retraites, rentes ;
 
-▪ y compris allocation pour invalidité temporaire. - Prestations sociales
-
-o prestations familiales88 ; o allocation aux adultes handicapés ; o allocation différentielle internationale (ADI) et complément différentiel international (CDI) o allocation demandeur d’asile ; o allocation journalière d’accompagnement de personne en fin de vie ; o aide pour la recherche d’un premier emploi. - Revenus du patrimoine
-
-o intérêts des capitaux placés, y compris non imposables (livret A, livret développement durable, livret d’épargne populaire, plan épargne logement…) ; o loyers issus de biens immobiliers (logement, terrain, local, parking…) déduction faite de toutes les charges qui ne contribuent pas à la conservation ou à l’augmentation du patrimoine (taxe foncière, assurance, frais de gérance…) ; o autres capitaux placés et biens immobiliers non productifs de revenus (à l’exception de la résidence prin-cipale), en fonction de leur valeur. - Autres ressources
-
-o pensions alimentaire perçues ; o prestations compensatoires ; o dédommagement versé aux victimes de l’amiante ; o libéralités (donations ou legs) ; o prestations servies dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle aux personnes indigentes ; o allocation d’entretien versée par l’Aide sociale à l’enfance aux tiers digne de confiance, les enfants étant à la charge de ces derniers.
+- y compris allocation pour invalidité temporaire. - Prestations sociales o prestations familiales88 ; o allocation aux adultes handicapés ; o allocation différentielle internationale (ADI) et complément différentiel international (CDI) o allocation demandeur d’asile ; o allocation journalière d’accompagnement de personne en fin de vie ; o aide pour la recherche d’un premier emploi. - Revenus du patrimoine o intérêts des capitaux placés, y compris non imposables (livret A, livret développement durable, livret d’épargne populaire, plan épargne logement…) ; o loyers issus de biens immobiliers (logement, terrain, local, parking…) déduction faite de toutes les charges qui ne contribuent pas à la conservation ou à l’augmentation du patrimoine (taxe foncière, assurance, frais de gérance…) ; o autres capitaux placés et biens immobiliers non productifs de revenus (à l’exception de la résidence prin-cipale), en fonction de leur valeur. - Autres ressources o pensions alimentaire perçues ; o prestations compensatoires ; o dédommagement versé aux victimes de l’amiante ; o libéralités (donations ou legs) ; o prestations servies dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle aux personnes indigentes ; o allocation d’entretien versée par l’Aide sociale à l’enfance aux tiers digne de confiance, les enfants étant à la charge de ces derniers.
 
 De plus, l’attribution du RSA est conditionné à l’obligation par le foyer de faire valoir ses droits à l’ensemble des prestations sociales auxquelles il a droit : c’est le principe de subsidiarité. Le caractère subsidiaire du RSA implique que le bénéficiaire fasse valoir ses droits à créance alimentaire pour l’ensemble des membres du foyer, et aux prestations sociales : invalidité (dont allocation supplémentaire d’invalidité) ; indemnités chômage, allocation veuvage, pension de réversion, rente accident du travail, allocation de solidarité aux personnes âgées (Aspa)89
 

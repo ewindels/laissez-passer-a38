@@ -1347,7 +1347,7 @@ Les organismes IRD, CIRAD, INRAE et CEA, se sont particulièrement mobilisés da
 
 - Climat et développement durable – Adaptation en Afrique : dans le prolongement du Conseil des ministres franco-allemand commun du 13 juillet 2017 et du 6e Forum franco-allemand en recherche du 20 juin 2018, l’IRD co-construit avec l’Allemagne et les États d’Afrique de l’Ouest partenaires des webinaires sur le changement climatique qui visent à mettre en cohérence les actions des établissements français et allemands pour accompagner l’adaptation des pays africains au changement climatique.
 
-#### ➢ La mise en œuvre de l’orientation scientifique « Observation de la Terre » implique :
+- La mise en œuvre de l’orientation scientifique « Observation de la Terre » implique :
 
 -un effort de structuration des feuilles de route nationales et européennes (ESFRI) des infrastructures
 
@@ -1735,9 +1735,7 @@ o des financements d’appui à la jeune recherche en histoire des arts (InHA) e
 
 - Par ailleurs, la dépense de près de 1 M€ consacrée à l’augmentation de 50 % de l’accueil en délégation des enseignants-chercheurs dans les UMR de l’InSHS du CNRS a été pérennisée.
 
-- Horizon Europe
-
-o Soutien au déploiement de partenariats SHS dans le cadre de la programmation pour le second plan stratégique Horizon Europe (2025-2027), alors qu’il n’y avait jusque-là aucun partenariat SHS.
+- Horizon Europe o Soutien au déploiement de partenariats SHS dans le cadre de la programmation pour le second plan stratégique Horizon Europe (2025-2027), alors qu’il n’y avait jusque-là aucun partenariat SHS.
 
 #### 1.2.2. Les grands chantiers de l’enseignement supérieur
 
@@ -2057,17 +2055,13 @@ Les INSPE sont au nombre de 32, à raison de 26 INSPE dans les 25 académies mé
 
 - assurer une formation homogène sur l’ensemble du territoire ;
 
-- permettre, pour les lauréats passés par un master métiers de l'enseignement, de l'éducation et de la formation
-
-(MEEF), une entrée progressive dans la carrière de professeur, avec un accompagnement et une prise de responsabilité adaptée, grâce à la mise en œuvre d’un véritable continuum de formation qui part de l’entrée en licence, passe par l’obtention du master MEEF et se poursuit par la formation continuée sur les trois premières années d’exercice ;
+- permettre, pour les lauréats passés par un master métiers de l'enseignement, de l'éducation et de la formation (MEEF), une entrée progressive dans la carrière de professeur, avec un accompagnement et une prise de responsabilité adaptée, grâce à la mise en œuvre d’un véritable continuum de formation qui part de l’entrée en licence, passe par l’obtention du master MEEF et se poursuit par la formation continuée sur les trois premières années d’exercice ;
 
 - renforcer l’interaction entre la formation « théorique » et l’exercice en responsabilité par les étudiants de master
 
 MEEF, en faisant assurer au moins un tiers du temps de formation en MEEF par des professeurs exerçant en parallèle devant des classes ;
 
-- renforcer le rôle de l’État employeur par une procédure renouvelée de désignation des directeurs des INSPE
-
-(Institut National Supérieur du Professorat et de l'Éducation), par la création d’un comité d’audition et un référentiel de formation reposant sur l’équilibre entre savoirs disciplinaires, pratique professionnelle et adossement à la recherche ;
+- renforcer le rôle de l’État employeur par une procédure renouvelée de désignation des directeurs des INSPE (Institut National Supérieur du Professorat et de l'Éducation), par la création d’un comité d’audition et un référentiel de formation reposant sur l’équilibre entre savoirs disciplinaires, pratique professionnelle et adossement à la recherche ;
 
 - valoriser la dimension professionnelle des concours externes de recrutement des professeurs et conseillers principaux d’éducation en les positionnant en fin de M2 à compter de la session 2022. Le changement de la place des concours permettra de tenir compte du niveau acquis dans un master qui comprend une dimension professionnalisante. La formation délivrée par les INSPE est régie par les dispositions applicables à tout diplôme de master précisées par l’arrêté du 22 janvier 2014 modifié fixant le cadre national des formations conduisant à la délivrance des diplômes nationaux de licence, de licence professionnelle et de master et par un arrêté spécifique aux mentions MEEF en date du 27 août 2013 modifié. Le contenu de la formation initiale a été précisé par des dispositifs de formation comprenant un référentiel de compétences et un volume horaire déterminé sur les thématiques suivantes :
 
@@ -3790,7 +3784,7 @@ Engagements des crédits CPER 2021-2027
 | Innovation | 36,6 | 4,6 | 6,0 | 4,7 |  |  |  |  | 41,8 % |
 <!-- /tableau -->
 
-❖ (Hors CCT & CD) Actuellement 11 CPER ont été signés : Auvergne-Rhône-Alpes, Bourgogne-Franche-Comté, Bretagne, Centre-Val de Loire, Grand-Est, Hauts de France, Ile-de-France, Nouvelle-Aquitaine, Occitanie, Pays de la Loire et Provence-Alpes-Côte d’Azur. La signature pour les régions Corse et Normandie devrait avoir lieu courant 2023. Pour le CPER 2021-2027, la participation des organismes de recherche est suivie sur la base d’une déclaration annuelle :
+- (Hors CCT & CD) Actuellement 11 CPER ont été signés : Auvergne-Rhône-Alpes, Bourgogne-Franche-Comté, Bretagne, Centre-Val de Loire, Grand-Est, Hauts de France, Ile-de-France, Nouvelle-Aquitaine, Occitanie, Pays de la Loire et Provence-Alpes-Côte d’Azur. La signature pour les régions Corse et Normandie devrait avoir lieu courant 2023. Pour le CPER 2021-2027, la participation des organismes de recherche est suivie sur la base d’une déclaration annuelle :
 
 <!-- tableau id=p138-t689 pages=138 -->
 | En millions d’euros | AE 2021 | AE 2022 | AE 2023 | AE 2024 | AE 2025 | AE 2026 | AE 2027 |
@@ -4488,9 +4482,7 @@ En 2022, cette mesure a permis de confirmer l’intérêt du dispositif :
 
 2021) ;
 
-- 20 802 bacheliers technologiques ont accepté une proposition d’admission en IUT, soit 52,9 % d’entre eux
-
-(53,8 % en 2021).
+- 20 802 bacheliers technologiques ont accepté une proposition d’admission en IUT, soit 52,9 % d’entre eux (53,8 % en 2021).
 
 La volonté de proposer davantage de places en IUT aux bacheliers technologiques s’est concrétisée sur Parcoursup.
 
@@ -6603,9 +6595,7 @@ Par ailleurs, afin d’évaluer le besoin de ces établissements, la Direction g
 
 - la mise en place d'aménagements visant à accorder davantage de flexibilité aux étudiants aidants en ce qui concerne leur assiduité et les modalités d'examen ;
 
-- une reconnaissance officielle des jeunes aidants par le biais de l’arrêté du 30 juillet 2019 définissant le cadre national de scolarité et d'assiduité des étudiants inscrits dans une formation relevant du ministère chargé de l'enseignement supérieur, reconnaissance confortée dans la circulaire « Engagement, encouragement et soutien aux initiatives étudiantes au sein des établissements d'enseignement supérieur sous tutelle du ministère de l'enseignement supérieur, de la recherche et de l'innovation » du 23 mars 2022. Lors de la Conférence Nationale du Handicap du 26 avril 2023, le Président de la République a annoncé une bonification de quatre points de charges supplémentaires pour les étudiants aidants de parents en situation de handicap boursiers sur critères sociaux. Cette mesure est mise en œuvre dès la rentrée 2023. D’autres populations d’étudiants bénéficient d’accompagnement spécifique, notamment dans le cadre du régime spécial d’études. En ce qui concerne les étudiants ultramarins, entamer des études loin de leur région d'origine peut représenter un défi majeur en raison de l'éloignement géographique, culturel et familial. Ce changement peut susciter des difficultés d'adaptation, un sentiment d'isolement, et générer des besoins particuliers pour garantir leur réussite académique. Le coût élevé de la vie dans certaines métropoles et la différence entre les modes de vie peuvent également constituer des obstacles. Afin de mener ces étudiants à la réussite, des dispositifs ciblés sont en cours d’élaboration. La poursuite d'études des artistes confirmés peut également être complexe en raison de leur implication dans un double projet, professionnel et créatif, et académique. Les horaires atypiques, les déplacements fréquents, et le besoin de s'investir pleinement dans leur pratique artistique peuvent rendre difficile la conciliation entre leur formation et leur carrière. Un guide a été rédigé à l’intention des établissements d’enseignement supérieur. Il a pour objectif d'aider
-
-ces derniers à reconnaître les besoins de ces étudiant et à leur proposer des aménagements adaptés à leurs besoins.
+- une reconnaissance officielle des jeunes aidants par le biais de l’arrêté du 30 juillet 2019 définissant le cadre national de scolarité et d'assiduité des étudiants inscrits dans une formation relevant du ministère chargé de l'enseignement supérieur, reconnaissance confortée dans la circulaire « Engagement, encouragement et soutien aux initiatives étudiantes au sein des établissements d'enseignement supérieur sous tutelle du ministère de l'enseignement supérieur, de la recherche et de l'innovation » du 23 mars 2022. Lors de la Conférence Nationale du Handicap du 26 avril 2023, le Président de la République a annoncé une bonification de quatre points de charges supplémentaires pour les étudiants aidants de parents en situation de handicap boursiers sur critères sociaux. Cette mesure est mise en œuvre dès la rentrée 2023. D’autres populations d’étudiants bénéficient d’accompagnement spécifique, notamment dans le cadre du régime spécial d’études. En ce qui concerne les étudiants ultramarins, entamer des études loin de leur région d'origine peut représenter un défi majeur en raison de l'éloignement géographique, culturel et familial. Ce changement peut susciter des difficultés d'adaptation, un sentiment d'isolement, et générer des besoins particuliers pour garantir leur réussite académique. Le coût élevé de la vie dans certaines métropoles et la différence entre les modes de vie peuvent également constituer des obstacles. Afin de mener ces étudiants à la réussite, des dispositifs ciblés sont en cours d’élaboration. La poursuite d'études des artistes confirmés peut également être complexe en raison de leur implication dans un double projet, professionnel et créatif, et académique. Les horaires atypiques, les déplacements fréquents, et le besoin de s'investir pleinement dans leur pratique artistique peuvent rendre difficile la conciliation entre leur formation et leur carrière. Un guide a été rédigé à l’intention des établissements d’enseignement supérieur. Il a pour objectif d'aider ces derniers à reconnaître les besoins de ces étudiant et à leur proposer des aménagements adaptés à leurs besoins.
 
 <!-- p. 242 -->
 <!-- entete-page: 242 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR PLF 2024 -->
@@ -13057,15 +13047,11 @@ principal au programme 206 ;
 
 -des organismes de recherche et d’expertise :
 
-❑  certains de ces organismes sont rattachés au programme 190 : l’IFPEN, établissement public à
-
-caractère industriel et commercial (EPIC), pour l‘action 17 ; l’IRSN, EPIC, pour l’action 11 ;
+- certains de ces organismes sont rattachés au programme 190 : l’IFPEN, établissement public à caractère industriel et commercial (EPIC), pour l‘action 17 ; l’IRSN, EPIC, pour l’action 11 ;
 
 l’Université Gustave Eiffel (UGE), pour l’action 12 ;
 
-❑  d’autres organismes sont des opérateurs rattachés à d’autres programmes chef de file : le
-
-programme 172 pour le CEA et le programme 181 pour l’INERIS. Leurs contrats quadriennaux permettent d'arrêter les priorités de recherche, fournissant le cadre d'un suivi de l'activité par objectifs et indicateurs de l'activité des laboratoires et des équipes de recherche. Ils disposent chacun d'un conseil scientifique intervenant sur la programmation des recherches de l'établissement.
+- d’autres organismes sont des opérateurs rattachés à d’autres programmes chef de file : le programme 172 pour le CEA et le programme 181 pour l’INERIS. Leurs contrats quadriennaux permettent d'arrêter les priorités de recherche, fournissant le cadre d'un suivi de l'activité par objectifs et indicateurs de l'activité des laboratoires et des équipes de recherche. Ils disposent chacun d'un conseil scientifique intervenant sur la programmation des recherches de l'établissement.
 
 <!-- p. 451 -->
 <!-- entete-page: PLF 2024 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 451 -->

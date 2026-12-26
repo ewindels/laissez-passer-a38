@@ -2710,13 +2710,13 @@ Les reprises sur provisions atteindraient 45,4 M€ en 2022 et 45 M€ en 2023
 
 La prévision des dépenses d’indemnisation est établie en s’appuyant sur les hypothèses suivantes :
 
-● Une stabilisation de la demande globale :
+- Une stabilisation de la demande globale :
 
 Les effets de la crise sanitaire ne semblent plus peser plus sur le fonctionnement de l’établissement, ainsi le premier semestre 2022 a permis d’enregistrer 10 415 demandes contre 10 117 pour la même période en 2021. Au-delà de ce constat, la demande globale adressée à l’établissement en 2022 se différencie à nouveau, en structure, de la période pré-Covid. Elle se caractérise ainsi par un net déficit de nouvelles victimes enregistrées par rapport à 2019 sur la même période (-26,2 % de nouveaux dossiers). Parallèlement, le poids des autres demandes, composées des ayants droit et des demandes supplémentaires (tierce personne, frais funéraires, frais de déplacements, etc.) continue de se renforcer (ils représentaient moins de 77 % des demandes en 2019 contre plus de 82 % en 2022).
 
 Pour 2023, la prévision repose sur une stabilité de la demande globale, avec environ 19  400 demandes attendues, et la poursuite de la déformation de sa structure, soit une légère érosion du nombre de dossiers nouveaux et un renforcement des autres types de demandes.
 
-● Une évolution différenciée entre les coûts moyens de chacune des deux sous-populations :
+- Une évolution différenciée entre les coûts moyens de chacune des deux sous-populations :
 
 La hausse du poids relatif des maladies graves s’est poursuivie : la part des mésothéliomes et cancers broncho-pulmonaires, qui représentaient 53,3 % des demandes en 2020 et 60,5 % en 2021, a atteint 63,2 % des dossiers présentés au FIVA au premier semestre 2022. Au sein des dossiers nouveaux, le poids prépondérant des maladies graves devrait continuer de croître, compte tenu des effets attendus de la politique d’accès aux droits (en particulier les actions d’information réalisées avec la CNAM auprès des personnes atteintes de mésothéliomes (en affectations de longue durée à ce titre ou le partenariat noué avec La Ligue Contre le Cancer). Dans le même temps, la décrue pluriannuelle du nombre de plaques pleurales (pathologies qualifiées de bénignes) devrait se prolonger.
 
@@ -2724,7 +2724,7 @@ Si cette progression tend à majorer le coût unitaire des demandes, elle est co
 
 De ces deux effets cumulés découle un exercice de prévision qui intègre une stabilité du coût moyen, fixé à 37  500 euros pour les victimes et à 9 300 € pour les ayants droit.
 
-● Un taux de rejet qui augmente :
+- Un taux de rejet qui augmente :
 
 Le taux de rejet observé en 2021 est de 17,1 %, soit à un niveau relativement proche de celui de 2020 (16,3 %). Il tend à augmenter en 2022 (20,7 % au premier semestre), hausse directement liée à celle des demandes supplémentaires, plus souvent rejetées en raison de l’absence des pièces nécessaires à leur instruction.
 

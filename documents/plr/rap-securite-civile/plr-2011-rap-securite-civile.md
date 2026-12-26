@@ -1236,9 +1236,7 @@ PRINCIPALES MESURES CATÉGORIELLES
 
 - la revalorisation de la grille indiciaire des personnels militaires à hauteur de 0,51 M€ ;
 
-- la revalorisation de l’indemnité spéciale de sécurité civile à hauteur de 1 % à compter du 1er octobre 2011
-
-(0,07 M€) ;
+- la revalorisation de l’indemnité spéciale de sécurité civile à hauteur de 1 % à compter du 1er octobre 2011 (0,07 M€) ;
 
 - la requalification de démineurs adjoints en démineurs (0,10 M€) afin de permettre une gestion plus efficace des effectifs en cas de renforts nationaux, d’astreintes et de permanences. Cette requalification entraîne une augmentation du nombre de primes de danger de niveau 2. Pour les personnels administratifs et techniques, les mesures statutaires se sont traduites par des requalifications intervenues dans le cadre des mesures d’accompagnement sur la période 2010-2014 et par la mise en œuvre en année pleine du nouvel espace statutaire pour les personnels administratifs de catégorie B à hauteur de 0,05 M€. Les mesures indemnitaires en faveur des personnels administratifs et techniques titulaires représentent 0,18 M€ et ont permis de :
 
@@ -1612,9 +1610,7 @@ Les crédits de fonctionnement de l'action 3 relative au secours à personne par
 
 - le carburant des hélicoptères de la sécurité civile ;
 
-- les taxes aéronautiques qui sont traitées dans la partie relative aux coûts synthétiques transversaux
-
-(0,05 M€ en AE et 0,04 M€ en CP). Fonctionnement courant de la division technique de Nîmes et des 22 bases d’hélicoptères (3,4 M€ en AE=CP) Ces dépenses recouvrent notamment la fourniture de fluides et d'énergie, l'entretien immobilier, les fournitures et le petit mobilier, la formation et les déplacements. Elles ont été exécutées à hauteur de 1,6 M€ en AE=CP pour les 22 bases hélicoptères et de 1,8 M€ en AE=CP pour le groupement d’hélicoptères de la sécurité civile.
+- les taxes aéronautiques qui sont traitées dans la partie relative aux coûts synthétiques transversaux (0,05 M€ en AE et 0,04 M€ en CP). Fonctionnement courant de la division technique de Nîmes et des 22 bases d’hélicoptères (3,4 M€ en AE=CP) Ces dépenses recouvrent notamment la fourniture de fluides et d'énergie, l'entretien immobilier, les fournitures et le petit mobilier, la formation et les déplacements. Elles ont été exécutées à hauteur de 1,6 M€ en AE=CP pour les 22 bases hélicoptères et de 1,8 M€ en AE=CP pour le groupement d’hélicoptères de la sécurité civile.
 
 ### Maintenance hélicoptères (24,5 M€ en AE et 10,7 M€ en CP)
 
@@ -1967,9 +1963,7 @@ b) Six déversements « externes » provenant de l’action 3 « soutien à la p
 
 - des crédits relatifs au carburant répartis à hauteur de 33,2 % sur l’action 1, de 18,8 % sur l’action 2, de 5 % sur l’action 3, et de 25 % sur l’action 4 ;
 
-- le solde de l’action 3 du programme « coordination des moyens de secours » est réparti à hauteur de 40 % sur l’action 1, de 23 % sur l’action 2, de
-
-c) Un déversement « externe » du programme « Police nationale » relevant de la mission « Sécurité ». Il s’agit notamment des crédits d’action sociale (logement), répartis au prorata du nombre d’ETPT par action.
+- le solde de l’action 3 du programme « coordination des moyens de secours » est réparti à hauteur de 40 % sur l’action 1, de 23 % sur l’action 2, de c) Un déversement « externe » du programme « Police nationale » relevant de la mission « Sécurité ». Il s’agit notamment des crédits d’action sociale (logement), répartis au prorata du nombre d’ETPT par action.
 
 d) Un déversement « externe » de crédits du programme « Entretien immobilier de l’État » répartis au prorata du nombre d’ETPT par action.
 
@@ -2062,9 +2056,7 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 
 La préparation et la gestion des crises sur le territoire français sont de la responsabilité du ministère de l’intérieur, de l’outre-mer, des collectivités territoriales et de l’immigration, par délégation du Premier ministre. Afin de créer une nouvelle synergie opérationnelle entre préparation à la crise et gestion des événements, la direction de la sécurité civile est devenue depuis le 7 septembre 2011 la direction générale de la sécurité civile et de la gestion des crises (DGSCGC). Cette réorganisation permet de mettre un terme au découplage de l’organisation qui faisait dépendre la planification et l’intervention opérationnelle de deux directions, la direction de la prospective et de la planification de la sécurité nationale d’une part, la direction de la sécurité civile d’autre part. Elle s’est concrétisée par :
 
-- la création d’une direction des sapeurs-pompiers pour mieux intégrer l'apport des 250 000 sapeurs-pompiers au dispositif national de sécurité civile et à la gestion des crises, dotée de deux sous-directions, la première couvrant les ressources, les compétences et la doctrine d’emploi, la seconde, les services d’incendie et les acteurs du secours, - le transfert du pôle « planification » de la direction de la prospective et de la planification de la sécurité nationale
-
-(DPPSN) dans la nouvelle sous-direction de la planification et de la gestion des crises, - le rattachement du centre interministériel de crise à la DGSCGC. En 2011, les choix stratégiques du livre blanc sur la défense et la sécurité nationale se sont poursuivis et se sont traduits par :
+- la création d’une direction des sapeurs-pompiers pour mieux intégrer l'apport des 250 000 sapeurs-pompiers au dispositif national de sécurité civile et à la gestion des crises, dotée de deux sous-directions, la première couvrant les ressources, les compétences et la doctrine d’emploi, la seconde, les services d’incendie et les acteurs du secours, - le transfert du pôle « planification » de la direction de la prospective et de la planification de la sécurité nationale (DPPSN) dans la nouvelle sous-direction de la planification et de la gestion des crises, - le rattachement du centre interministériel de crise à la DGSCGC. En 2011, les choix stratégiques du livre blanc sur la défense et la sécurité nationale se sont poursuivis et se sont traduits par :
 
 - le renforcement des capacités de réponse au risque NRBC-E : les pouvoirs publics disposent désormais de
 

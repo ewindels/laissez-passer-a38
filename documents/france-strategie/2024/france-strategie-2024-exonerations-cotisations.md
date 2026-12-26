@@ -357,14 +357,14 @@ Plus généralement, la question de fond qui nous est posée est de savoir si le
 
 Avant de répondre à cette question il est utile de réitérer que pour atteindre une protection sociale de haute qualité, plusieurs voies alternatives existent, qui sont liées à ce rapport mais le dépassent largement :
 
-● d’une part, faire progresser globalement le taux d’emploi pour faire reposer le financement de la protection sociale sur une base plus large ;
+- d’une part, faire progresser globalement le taux d’emploi pour faire reposer le financement de la protection sociale sur une base plus large ;
 
-● d’autre part, ouvrir un débat de fond sur les priorités des dépenses sociales, et l’efficacité relative des différentes politiques publiques qui les sous-tendent ;
+- d’autre part, ouvrir un débat de fond sur les priorités des dépenses sociales, et l’efficacité relative des différentes politiques publiques qui les sous-tendent ;
 
 <!-- p. 20 -->
 <!-- pied-page: 18 -->
 
-● enfin, mener résolument une stratégie de montée en gamme des salariés et des secteurs visant notamment à augmenter la productivité du travail plus vite que les dépenses de protection sociale, en particulier en utilisant le système socio-fiscal comme un levier plutôt que comme un frein, comme nous tentons de l’expliquer dans ce rapport.
+- enfin, mener résolument une stratégie de montée en gamme des salariés et des secteurs visant notamment à augmenter la productivité du travail plus vite que les dépenses de protection sociale, en particulier en utilisant le système socio-fiscal comme un levier plutôt que comme un frein, comme nous tentons de l’expliquer dans ce rapport.
 
 Ces ambitions de politiques publiques ne se décrètent pas. Elles pourront être le résultat de différentes mesures sectorielles, industrielles et de politiques publiques concernant le marché du travail, l’éducation et la formation, ainsi que la recherche et l’innovation, qui dépassent largement notre rapport.
 
@@ -572,16 +572,16 @@ Lors de nos entretiens avec les représentants des organisations syndicales et p
 
 Nous résumons ici les points essentiels de ce diagnostic :
 
-● La politique de réduction des cotisations employeurs sur les bas salaires a eu un impact significatif sur l’emploi, bien adapté dans la période où le chômage de masse touchait en priorité la population moins qualifiée. En cohérence avec les effets mis en lumière par les études scientifiques, personne aujourd’hui ne conteste cette efficacité, ni ne souhaite sa remise en cause complète.
+- La politique de réduction des cotisations employeurs sur les bas salaires a eu un impact significatif sur l’emploi, bien adapté dans la période où le chômage de masse touchait en priorité la population moins qualifiée. En cohérence avec les effets mis en lumière par les études scientifiques, personne aujourd’hui ne conteste cette efficacité, ni ne souhaite sa remise en cause complète.
 
-● Le mécanisme derrière les exonérations de cotisations est également compris par les représentants syndicaux et patronaux comme proche de ce que décrivent les études scientifiques récentes, c’est-à-dire que les variations des cotisations employeur sont en grande partie perçues et gérées au niveau de l’entreprise, impliquant des effets au niveau de l’entreprise autant qu’au niveau des salariés spécifiquement affectés par les variations de cotisations sociales. Cela implique que de possibles modifications du barème des réductions de cotisations sociales doivent s’analyser au niveau des entreprises, avec des effets sectoriels à prendre en compte, et pas uniquement comme une variation de coût relatif entre les salariés de différents niveaux de qualification.
+- Le mécanisme derrière les exonérations de cotisations est également compris par les représentants syndicaux et patronaux comme proche de ce que décrivent les études scientifiques récentes, c’est-à-dire que les variations des cotisations employeur sont en grande partie perçues et gérées au niveau de l’entreprise, impliquant des effets au niveau de l’entreprise autant qu’au niveau des salariés spécifiquement affectés par les variations de cotisations sociales. Cela implique que de possibles modifications du barème des réductions de cotisations sociales doivent s’analyser au niveau des entreprises, avec des effets sectoriels à prendre en compte, et pas uniquement comme une variation de coût relatif entre les salariés de différents niveaux de qualification.
 
-● L’écrasement de la dynamique des salaires, conséquence de la forte dégressivité du barème des exonérations de cotisation et des retraits d’autres prestations sociales, préoccupe l’ensemble des acteurs. Une même réalité est décrite par des mots différents : les économistes soulignent les taux marginaux de prélèvement élevés, les employeurs l’ampleur de l’augmentation du coût du travail pour augmenter le salaire net, et les représentants des salariés la faible dynamique salariale. Les craintes sont fortes d’effets décourageant la formation, les efforts pour des promotions et au final les gains de productivité. Notre analyse est qu’aucune étude empirique ne vient réellement effacer ces craintes légitimes. La difficulté de mettre en évidence l’impact causal de la pente des allègements sur l’existence de trappes à bas salaires ne doit pas clore la discussion : des taux marginaux de prélèvement atteignant 80 % pour une part importante de salariés ne peuvent qu’avoir des effets importants dans la durée. Nous sommes, sur ce point de vue, entièrement en accord avec les préventions déjà exprimées il y a plus de 20 ans par Edmond Malinvaud qui écrivait dans un rapport pour le CAE en 1998 : « corriger l’excessive progressivité du barème pour les bas salaires semble plus prioritaire que de renforcer sa baisse au niveau du Smic. (...) En somme, une aussi forte différence est malsaine et suscitera à terme, si elle est maintenue, des incitations secondaires perverses. » Notre conclusion est que réduire cette pente devrait faire partie de l’objectif de toute piste de réforme.
+- L’écrasement de la dynamique des salaires, conséquence de la forte dégressivité du barème des exonérations de cotisation et des retraits d’autres prestations sociales, préoccupe l’ensemble des acteurs. Une même réalité est décrite par des mots différents : les économistes soulignent les taux marginaux de prélèvement élevés, les employeurs l’ampleur de l’augmentation du coût du travail pour augmenter le salaire net, et les représentants des salariés la faible dynamique salariale. Les craintes sont fortes d’effets décourageant la formation, les efforts pour des promotions et au final les gains de productivité. Notre analyse est qu’aucune étude empirique ne vient réellement effacer ces craintes légitimes. La difficulté de mettre en évidence l’impact causal de la pente des allègements sur l’existence de trappes à bas salaires ne doit pas clore la discussion : des taux marginaux de prélèvement atteignant 80 % pour une part importante de salariés ne peuvent qu’avoir des effets importants dans la durée. Nous sommes, sur ce point de vue, entièrement en accord avec les préventions déjà exprimées il y a plus de 20 ans par Edmond Malinvaud qui écrivait dans un rapport pour le CAE en 1998 : « corriger l’excessive progressivité du barème pour les bas salaires semble plus prioritaire que de renforcer sa baisse au niveau du Smic. (...) En somme, une aussi forte différence est malsaine et suscitera à terme, si elle est maintenue, des incitations secondaires perverses. » Notre conclusion est que réduire cette pente devrait faire partie de l’objectif de toute piste de réforme.
 
 <!-- p. 30 -->
 <!-- pied-page: 28 -->
 
-● La politique de réduction des cotisations employeurs pâtit d’un manque criant de lisibilité et de stabilité, des caractéristiques pourtant essentielles au succès de toute politique publique. L’empilement des dispositifs, ayant changé de modalité à un rythme effréné depuis 30 ans, les dispositifs spécifiques tellement nombreux que l’administration peine à les recenser et à chiffrer leur coût, ou encore les dérogations de l’assiette des exonérations, donnent un tableau vertigineux d’une complexité des barèmes qui ne peuvent pas poursuivre efficacement les objectifs initiaux. Plus fondamentalement, le financement de la protection sociale par des cotisations sociales, en partie exonérées, puis compensées par d’autres prélèvements obligatoires rend illisible à la fois la notion de salaire, mais aussi la perception de qui paie pour la protection sociale. Une réforme d’ampleur de cette politique devrait ainsi viser à redonner lisibilité et clarté au financement de la protection sociale.
+- La politique de réduction des cotisations employeurs pâtit d’un manque criant de lisibilité et de stabilité, des caractéristiques pourtant essentielles au succès de toute politique publique. L’empilement des dispositifs, ayant changé de modalité à un rythme effréné depuis 30 ans, les dispositifs spécifiques tellement nombreux que l’administration peine à les recenser et à chiffrer leur coût, ou encore les dérogations de l’assiette des exonérations, donnent un tableau vertigineux d’une complexité des barèmes qui ne peuvent pas poursuivre efficacement les objectifs initiaux. Plus fondamentalement, le financement de la protection sociale par des cotisations sociales, en partie exonérées, puis compensées par d’autres prélèvements obligatoires rend illisible à la fois la notion de salaire, mais aussi la perception de qui paie pour la protection sociale. Une réforme d’ampleur de cette politique devrait ainsi viser à redonner lisibilité et clarté au financement de la protection sociale.
 
 Depuis le rapport intermédiaire, certains aspects du diagnostic, comme les évolutions sectorielles ou l’importance de tendances ayant émergé ces dernières décennies, comme les phénomènes de polarisation, ont été renforcés. Ces deux dimensions liées l’une à l’autre ont fait l’objet d’une vaste littérature académique et elles ont des conséquences sur notre analyse, notamment sur le besoin de ne pas concentrer les allègements uniquement sur les plus bas salaires, mais de porter une attention accrue aux salaires intermédiaires. Par ailleurs, des considérations empiriques nouvelles nous conduisent à nuancer le diagnostic peut-être trop optimiste de fortes dynamiques salariales dans le bas de la distribution. La situation est en réalité assez contrastée et les chiffres moyens ne reflètent pas l’ensemble des dynamiques individuelles.
 
@@ -591,7 +591,7 @@ Les grandes lignes des pistes annoncées dans le rapport intermédiaire et discu
 
 ###### Les pistes de réforme du barème des réductions de cotisations sociales
 
-● Nous avons instruit plusieurs modifications du barème des exonérations de cotisations sociales, en cherchant à « baisser la pente », c’est-à-dire réduire les taux marginaux d’imposition en cas d’augmentation du salaire brut. Ces modifications ont pour objet une amélioration des incitations à la dynamique salariale à budget constant. Le scénario central du rapport propose de réduire les exonérations de cotisations de 4,05 points au niveau du Smic et d’abaisser fortement la pente des allègements pour un point de sortie à budget constant autour de 2,5 Smic (graphique C). Dans ce scénario, par rapport au régime actuel, les cotisations employeurs sont donc plus élevées entre 1 et 1,2 Smic, plus faibles de 1,2 à 1,9 Smic, et redeviennent plus élevées de 1,9 Smic à 3,5 Smic. La réduction la plus forte des cotisations employeur est de 5,7 points pour les personnes rémunérées 1,6 Smic, c’est-à-dire au niveau du salaire médian. Les estimations de l’impact de ce scénario, avec plusieurs approches, nous donnent des effets emploi modestes mais positifs, de l’ordre de 10 000 à 20 000 ETP selon les hypothèses, consistant à la fois en moins d’emplois au Smic, moins de salariés retenus au Smic et en une augmentation des emplois rémunérés au-delà de 1,2 Smic. On estime également des effets positifs, même si d’ampleur incertaine, sur la croissance des salaires, apportant entre 2,7 et 5,5 Md€ supplémentaires en termes de masse salariale grâce aux augmentations de productivité et d’efforts d’une pente plus faible des exonérations. En termes d’impact sectoriel le scénario est équilibré, au sens où une majorité de secteurs qui perdent en termes d’exonération sur les bas salaires, y gagnent sur les salaires intermédiaires. L’emploi industriel serait affecté positivement, alors même que les exonérations ont été réduites sur les salaires plus élevés.
+- Nous avons instruit plusieurs modifications du barème des exonérations de cotisations sociales, en cherchant à « baisser la pente », c’est-à-dire réduire les taux marginaux d’imposition en cas d’augmentation du salaire brut. Ces modifications ont pour objet une amélioration des incitations à la dynamique salariale à budget constant. Le scénario central du rapport propose de réduire les exonérations de cotisations de 4,05 points au niveau du Smic et d’abaisser fortement la pente des allègements pour un point de sortie à budget constant autour de 2,5 Smic (graphique C). Dans ce scénario, par rapport au régime actuel, les cotisations employeurs sont donc plus élevées entre 1 et 1,2 Smic, plus faibles de 1,2 à 1,9 Smic, et redeviennent plus élevées de 1,9 Smic à 3,5 Smic. La réduction la plus forte des cotisations employeur est de 5,7 points pour les personnes rémunérées 1,6 Smic, c’est-à-dire au niveau du salaire médian. Les estimations de l’impact de ce scénario, avec plusieurs approches, nous donnent des effets emploi modestes mais positifs, de l’ordre de 10 000 à 20 000 ETP selon les hypothèses, consistant à la fois en moins d’emplois au Smic, moins de salariés retenus au Smic et en une augmentation des emplois rémunérés au-delà de 1,2 Smic. On estime également des effets positifs, même si d’ampleur incertaine, sur la croissance des salaires, apportant entre 2,7 et 5,5 Md€ supplémentaires en termes de masse salariale grâce aux augmentations de productivité et d’efforts d’une pente plus faible des exonérations. En termes d’impact sectoriel le scénario est équilibré, au sens où une majorité de secteurs qui perdent en termes d’exonération sur les bas salaires, y gagnent sur les salaires intermédiaires. L’emploi industriel serait affecté positivement, alors même que les exonérations ont été réduites sur les salaires plus élevés.
 
 <!-- p. 32 -->
 <!-- pied-page: 30 -->
@@ -628,59 +628,59 @@ Lecture : le taux d’exonération applicable pour un salarié au Smic en emploi
 
 Source : auteurs.
 
-● Une variante du scénario central consiste à proposer un point de sortie plus faible à 2,45 Smic, en échange d’un niveau d’exonération plus élevé pour les publics les plus sensibles à l’emploi, comme les jeunes de moins de 26 ans. Pour eux, les effets désincitatifs sont temporaires par construction, et il peut être pertinent de proposer des réductions plus fortes pour leur permettre un premier accès au marché du travail sans délais. Ce scénario est qualitativement très proche du précédent, mais dans la mesure où la sensibilité de l’emploi des jeunes est effectivement plus forte, ce scénario donne de meilleurs résultats globaux sur l’emploi.
+- Une variante du scénario central consiste à proposer un point de sortie plus faible à 2,45 Smic, en échange d’un niveau d’exonération plus élevé pour les publics les plus sensibles à l’emploi, comme les jeunes de moins de 26 ans. Pour eux, les effets désincitatifs sont temporaires par construction, et il peut être pertinent de proposer des réductions plus fortes pour leur permettre un premier accès au marché du travail sans délais. Ce scénario est qualitativement très proche du précédent, mais dans la mesure où la sensibilité de l’emploi des jeunes est effectivement plus forte, ce scénario donne de meilleurs résultats globaux sur l’emploi.
 
-● Une autre option instruite par le rapport serait de « supprimer les bandeaux, sans recyclage », c’est-à-dire de maintenir le niveau d’exonération identique au niveau du Smic, et de lisser les exonérations vers un point de sortie plus bas, autour de 1,9 Smic. Un tel scénario conduit à une estimation statique d’un gain budgétaire de 12,1 Md€, mais des pertes d’emplois estimés à 61 000 ETP, dont 52 000 au-delà de 1,2 Smic.
+- Une autre option instruite par le rapport serait de « supprimer les bandeaux, sans recyclage », c’est-à-dire de maintenir le niveau d’exonération identique au niveau du Smic, et de lisser les exonérations vers un point de sortie plus bas, autour de 1,9 Smic. Un tel scénario conduit à une estimation statique d’un gain budgétaire de 12,1 Md€, mais des pertes d’emplois estimés à 61 000 ETP, dont 52 000 au-delà de 1,2 Smic.
 
-● Une variante de réforme de suppression des bandeaux serait de recycler les économies réalisées dans la baisse de la pente, c’est-à-dire de maintenir les exonérations actuelles au Smic, mais de proposer un point de sortie à 2,2 Smic. Ce scénario est nettement plus positif sur l’emploi, puisqu’il conduit à une création nette de 50 000 ETP. L’arbitrage qu’il offre avec le scénario central est plus d’emplois à bas salaire, mais moins d’effets potentiels sur la dynamique salariale qui est l’éclairage principal que ce rapport veut apporter, dans la lignée de nombreux rapports précédant le nôtre qui avaient tous souligné le risque de compression salariale des politiques d’exonération. Les effets négatifs sur la dynamique des salaires (pour les salaires intermédiaires) l’emporteraient sur les effets positifs (pour les bas salaires). Les effets sectoriels de ce scénario alternatif sont également moins favorables à l’industrie.
+- Une variante de réforme de suppression des bandeaux serait de recycler les économies réalisées dans la baisse de la pente, c’est-à-dire de maintenir les exonérations actuelles au Smic, mais de proposer un point de sortie à 2,2 Smic. Ce scénario est nettement plus positif sur l’emploi, puisqu’il conduit à une création nette de 50 000 ETP. L’arbitrage qu’il offre avec le scénario central est plus d’emplois à bas salaire, mais moins d’effets potentiels sur la dynamique salariale qui est l’éclairage principal que ce rapport veut apporter, dans la lignée de nombreux rapports précédant le nôtre qui avaient tous souligné le risque de compression salariale des politiques d’exonération. Les effets négatifs sur la dynamique des salaires (pour les salaires intermédiaires) l’emporteraient sur les effets positifs (pour les bas salaires). Les effets sectoriels de ce scénario alternatif sont également moins favorables à l’industrie.
 
 <!-- p. 33 -->
 <!-- pied-page: 31 -->
 
-● D’une manière générale, dans la plupart de nos simulations, favoriser trop exclusivement l’emploi à bas salaire entraine des effets non désirés de substitution travail-capital ou emploi à bas salaire-emploi à salaire intermédiaire. Cela peut donc contenir l’investissement, et la dynamique salariale. Ces effets sont présents dans tous les scénarios à budget et assiette constants et sont d’autant plus forts que l’on concentre les allègements dans le bas de la distribution.
+- D’une manière générale, dans la plupart de nos simulations, favoriser trop exclusivement l’emploi à bas salaire entraine des effets non désirés de substitution travail-capital ou emploi à bas salaire-emploi à salaire intermédiaire. Cela peut donc contenir l’investissement, et la dynamique salariale. Ces effets sont présents dans tous les scénarios à budget et assiette constants et sont d’autant plus forts que l’on concentre les allègements dans le bas de la distribution.
 
 Une dernière piste de court terme consiste à repenser les modalités d’indexation des exonérations, avec une combinaison de règles automatiques (par exemple en exprimant le barème des exonérations en fonction du salaire moyen ou du plafond de la sécurité sociale et non plus en fonction du Smic) et de décisions discrétionnaires guidées par un collège d’experts et une concertation avec les parties prenantes, dans le cadre du comité d’experts du salaire minimum de la loi du 3 décembre 2008 et le Haut conseil des rémunérations, de l'emploi et de la productivité (HCREP).
 
 ###### Les pistes de réforme du barème des réductions de cotisations sociales avec bascules sur d’autres assiettes fiscales
 
-● Si l’on souhaite aller plus loin dans la réduction de la pente des réductions de cotisations sociales, il faut envisager une réduction nette des cotisations employeur et donc, à budget constant, une hausse d’autres prélèvements. Nous avons sollicité la DG Trésor pour estimer avec le modèle Mésange deux réformes potentielles, réduisant la pente des allègements pour une sortie à 3,5 Smic, comme actuellement.
+- Si l’on souhaite aller plus loin dans la réduction de la pente des réductions de cotisations sociales, il faut envisager une réduction nette des cotisations employeur et donc, à budget constant, une hausse d’autres prélèvements. Nous avons sollicité la DG Trésor pour estimer avec le modèle Mésange deux réformes potentielles, réduisant la pente des allègements pour une sortie à 3,5 Smic, comme actuellement.
 
-● La première option est dite « pro-pente » au sens où ce scénario consiste en une réduction du taux d’exonération de 4 points au niveau du Smic (comme dans le scénario central) pour un point de sortie à 3,5 Smic. En statique, ce scénario entraîne un besoin de financement de 13,3 Md€ (soit 0,5 point de PIB). Avec le modèle du Trésor, sont simulés plusieurs variantes de bascule sur la TVA, la CSG, ou une combinaison des deux impôts. Les effets sont estimés positifs sur l’emploi (+100 000 ETP à long terme), et faiblement positif pour le PIB (+0,2 %).
+- La première option est dite « pro-pente » au sens où ce scénario consiste en une réduction du taux d’exonération de 4 points au niveau du Smic (comme dans le scénario central) pour un point de sortie à 3,5 Smic. En statique, ce scénario entraîne un besoin de financement de 13,3 Md€ (soit 0,5 point de PIB). Avec le modèle du Trésor, sont simulés plusieurs variantes de bascule sur la TVA, la CSG, ou une combinaison des deux impôts. Les effets sont estimés positifs sur l’emploi (+100 000 ETP à long terme), et faiblement positif pour le PIB (+0,2 %).
 
 <!-- p. 34 -->
 <!-- pied-page: 32 -->
 
-● Avec une variante « pro-allègement », on simule un profil des allègements de cotisation partant du taux d’exonération actuel au Smic, avec un lissage jusqu’à 3,5 Smic. Le coût budgétaire d’une telle bascule est de 24 Md€. Les simulations indiquent là des effets emploi de plus de 260 000 ETP, et un effet sur le PIB de 0,9 point à long terme.
+- Avec une variante « pro-allègement », on simule un profil des allègements de cotisation partant du taux d’exonération actuel au Smic, avec un lissage jusqu’à 3,5 Smic. Le coût budgétaire d’une telle bascule est de 24 Md€. Les simulations indiquent là des effets emploi de plus de 260 000 ETP, et un effet sur le PIB de 0,9 point à long terme.
 
-● Au-delà des incertitudes inhérentes à toute tentative de simulation macroéconomique, nous tenons à souligner que le modèle Mésange (comme la plupart des modèles macroéconomiques) n’intègre aucun effet en propre des taux marginaux sur les incitations et la dynamique salariale. Cela ne réduit pas l’intérêt d’effectuer ces exercices de simulation, mais par construction, il n’existe pas d’arbitrage entre la concentration sur les bas salaires des exonérations de cotisation (qui va avoir un effet positif sur l’emploi) et l’effet de la pente du barème sur les incitations. Inclure ces effets dans les modèles devrait être une priorité des administrations pour améliorer la conception et l’évaluation des politiques publiques.
+- Au-delà des incertitudes inhérentes à toute tentative de simulation macroéconomique, nous tenons à souligner que le modèle Mésange (comme la plupart des modèles macroéconomiques) n’intègre aucun effet en propre des taux marginaux sur les incitations et la dynamique salariale. Cela ne réduit pas l’intérêt d’effectuer ces exercices de simulation, mais par construction, il n’existe pas d’arbitrage entre la concentration sur les bas salaires des exonérations de cotisation (qui va avoir un effet positif sur l’emploi) et l’effet de la pente du barème sur les incitations. Inclure ces effets dans les modèles devrait être une priorité des administrations pour améliorer la conception et l’évaluation des politiques publiques.
 
 ###### Les pistes de réforme visant à simplifier et clarifier le financement de la protection sociale
 
-● En étudiant le financement de la protection sociale, il est parfois difficile d’échapper à un certain sentiment de découragement devant la description minutieuse de la formidable complexité des barèmes de cotisations sociales et d’exonérations sociales. S’il est vrai que certaines formes de complexité sont inévitables et du reste peuvent résulter de la complexité des ciblages, cela n’est pas toujours le cas. Les inconvénients peuvent rester contenus, si l’objectif de politiques publiques est clairement intelligible et les avantages attendus sont plus grands que le coût souvent peu visible de la complexité des barèmes. Notre point de vue consiste ici à souligner que la complexité est davantage un obstacle à la bonne compréhension du système, à l’adhésion des salariés et des entreprises, qu’une difficulté technique coûteuse en soi.
+- En étudiant le financement de la protection sociale, il est parfois difficile d’échapper à un certain sentiment de découragement devant la description minutieuse de la formidable complexité des barèmes de cotisations sociales et d’exonérations sociales. S’il est vrai que certaines formes de complexité sont inévitables et du reste peuvent résulter de la complexité des ciblages, cela n’est pas toujours le cas. Les inconvénients peuvent rester contenus, si l’objectif de politiques publiques est clairement intelligible et les avantages attendus sont plus grands que le coût souvent peu visible de la complexité des barèmes. Notre point de vue consiste ici à souligner que la complexité est davantage un obstacle à la bonne compréhension du système, à l’adhésion des salariés et des entreprises, qu’une difficulté technique coûteuse en soi.
 
-● Nous proposons en premier lieu de se limiter à deux barèmes d’exonération de cotisation sociale, l’un qui serait le régime général, et un autre un régime renforcé pour les publics particulièrement sensibles au coût du travail. L’évaluation régulière des effets du barème renforcé pourrait ainsi aider les pouvoir publics à savoir si ces dispositifs gagnent à être maintenus, ou au contraire doivent être rangés dans le régime général.
+- Nous proposons en premier lieu de se limiter à deux barèmes d’exonération de cotisation sociale, l’un qui serait le régime général, et un autre un régime renforcé pour les publics particulièrement sensibles au coût du travail. L’évaluation régulière des effets du barème renforcé pourrait ainsi aider les pouvoir publics à savoir si ces dispositifs gagnent à être maintenus, ou au contraire doivent être rangés dans le régime général.
 
-###### ● En second lieu, nous proposons de simplifier la définition de l’assiette des cotisations sociales et des exonérations de cotisations sociales sur l’assiette des revenus d’activité utilisée pour la CSG. Si des dispositifs dérogatoires doivent être
+- En second lieu, nous proposons de simplifier la définition de l’assiette des cotisations sociales et des exonérations de cotisations sociales sur l’assiette des revenus d’activité utilisée pour la CSG. Si des dispositifs dérogatoires doivent être
 
 <!-- p. 35 -->
 <!-- pied-page: 33 -->
 
 utilisé en faveur de certains secteurs, alors ils peuvent rentrer dans les dispositifs d’exonérations renforcées.
 
-● De façon plus ambitieuse encore, nous proposons de réfléchir à une forte clarification du système de financement de la protection sociale, visant à rendre plus lisibles les cotisations sociales contributives, qui apportent des droits sociaux individuels aux assurés, des prélèvements non-contributifs qui financent le reste de la protection sociale. Pour la partie contributive, nous décrivons une piste radicale de réforme visant à inclure dans un « nouveau salaire brut » l’ensemble des cotisations sociales contributives (employeur et salarié). L’objectif serait de rendre visible – sans changement des droits, du salaire net ou du salaire super-brut – que les cotisations sociales finançant ces assurances sociales sont bien une partie concrète de la rémunération des salariés.
+- De façon plus ambitieuse encore, nous proposons de réfléchir à une forte clarification du système de financement de la protection sociale, visant à rendre plus lisibles les cotisations sociales contributives, qui apportent des droits sociaux individuels aux assurés, des prélèvements non-contributifs qui financent le reste de la protection sociale. Pour la partie contributive, nous décrivons une piste radicale de réforme visant à inclure dans un « nouveau salaire brut » l’ensemble des cotisations sociales contributives (employeur et salarié). L’objectif serait de rendre visible – sans changement des droits, du salaire net ou du salaire super-brut – que les cotisations sociales finançant ces assurances sociales sont bien une partie concrète de la rémunération des salariés.
 
-● Pour les financements non-contributifs de la protection sociale, il n’existe plus de motifs à les restreindre sur une assiette salariale. Il est ainsi possible de les considérer comme des prélèvements fiscaux dont il est nécessaire de discuter de l’optimalité, des différentes assiettes à mobiliser, et de la forme du barème pour atteindre les objectifs d’équité et d’efficacité du financement de la protection sociale.
+- Pour les financements non-contributifs de la protection sociale, il n’existe plus de motifs à les restreindre sur une assiette salariale. Il est ainsi possible de les considérer comme des prélèvements fiscaux dont il est nécessaire de discuter de l’optimalité, des différentes assiettes à mobiliser, et de la forme du barème pour atteindre les objectifs d’équité et d’efficacité du financement de la protection sociale.
 
-● Dans cet esprit, nous instruisons une bascule partielle du versement mobilité, prélèvement qui finance les transports publics, d’une assiette fondée sur la masse salariale vers une assiette reposant sur le foncier. La logique de ce prélèvement est d’être un impôt local finançant des biens publics locaux, dont une partie des effets positifs sera capitalisée dans les prix des biens immobiliers mieux desservis par les transports publics. Cette réforme vise aussi à clarifier les coûts et bénéfices des politiques publiques locales pour les citoyens.
+- Dans cet esprit, nous instruisons une bascule partielle du versement mobilité, prélèvement qui finance les transports publics, d’une assiette fondée sur la masse salariale vers une assiette reposant sur le foncier. La logique de ce prélèvement est d’être un impôt local finançant des biens publics locaux, dont une partie des effets positifs sera capitalisée dans les prix des biens immobiliers mieux desservis par les transports publics. Cette réforme vise aussi à clarifier les coûts et bénéfices des politiques publiques locales pour les citoyens.
 
 ###### Comment faire progresser nos connaissances sur les effets dynamiques du système socio-fiscal ?
 
-● L’effort particulier que nous avons mis dans ce rapport à l’amélioration des outils de simulation des différentes variantes de réforme nous oblige à pointer qu’il existe une forte dépendance des arbitrages politiques à la richesse de ces outils de modélisation, dans les administrations mais aussi dans la littérature académique et que des manques peuvent être comblés. Nous sommes loin de penser que nous avons nous-mêmes réalisé une modélisation complètement satisfaisante du problème. Nous pensons au contraire que dans le laps de temps finalement assez court de ces travaux, nos propres modélisations restent très imparfaites. Nous avons simplement tenté de proposer des réponses partielles à des questions importantes. Il est indispensable que ces efforts soient poursuivis au-delà de ce rapport. La collaboration entre des chercheurs de spécialités différentes et les administrations en charge de la politique économique permettrait, à un coût très modeste au vu des enjeux, de progresser collectivement sur les arbitrages en jeu, comme le recommandait le rapport de MM. Tavernier et Véron (2023).
+- L’effort particulier que nous avons mis dans ce rapport à l’amélioration des outils de simulation des différentes variantes de réforme nous oblige à pointer qu’il existe une forte dépendance des arbitrages politiques à la richesse de ces outils de modélisation, dans les administrations mais aussi dans la littérature académique et que des manques peuvent être comblés. Nous sommes loin de penser que nous avons nous-mêmes réalisé une modélisation complètement satisfaisante du problème. Nous pensons au contraire que dans le laps de temps finalement assez court de ces travaux, nos propres modélisations restent très imparfaites. Nous avons simplement tenté de proposer des réponses partielles à des questions importantes. Il est indispensable que ces efforts soient poursuivis au-delà de ce rapport. La collaboration entre des chercheurs de spécialités différentes et les administrations en charge de la politique économique permettrait, à un coût très modeste au vu des enjeux, de progresser collectivement sur les arbitrages en jeu, comme le recommandait le rapport de MM. Tavernier et Véron (2023).
 
 <!-- p. 36 -->
 <!-- pied-page: 34 -->
 
-● Enfin, nous recommandons naturellement d’amplifier les efforts d’évaluation des politiques publiques sur les dispositifs des réductions de cotisations sociales et tous les autres dispositifs affectant l’emploi et les salaires.
+- Enfin, nous recommandons naturellement d’amplifier les efforts d’évaluation des politiques publiques sur les dispositifs des réductions de cotisations sociales et tous les autres dispositifs affectant l’emploi et les salaires.
 
 Nous complétons cette introduction en remerciant chaleureusement tous ceux avec qui nous avons échangé, les membres des administrations, les universitaires et les représentants des organisations salariales et patronales Leurs points de vue et leurs réflexions nous ont été très utiles. Nous restons bien sûr entièrement responsables des insuffisances et lacunes de ce rapport dont nous espérons cependant qu’il sera utile à la collectivité et pour la conception de politiques publiques les plus efficaces.
 
@@ -2482,11 +2482,11 @@ où taux d’exo maximal = 32,34 % dans les entreprises de 50 salariés ou plus 
 
 Étant donné ce mode de calcul, les exonérations générales peuvent évoluer sous l’effet de différents facteurs (Encadré 1.2) :
 
-● à salaire moyen donné, elles progressent sous l’effet d’une hausse du niveau de l’emploi (et d’autant plus que les postes créés sont éligibles à de hauts niveaux d’exonérations en comparaison des postes détruits) ;
+- à salaire moyen donné, elles progressent sous l’effet d’une hausse du niveau de l’emploi (et d’autant plus que les postes créés sont éligibles à de hauts niveaux d’exonérations en comparaison des postes détruits) ;
 
-● à emploi donné, elles sont d’autant plus importantes que les rémunérations des salariés exprimées en fraction de Smic sont plus faibles (le coefficient de la réduction générale étant plus favorable et les réductions proportionnelles ne s’appliquant que sous les plafonds de 2,5 et 3,5 Smic) ;
+- à emploi donné, elles sont d’autant plus importantes que les rémunérations des salariés exprimées en fraction de Smic sont plus faibles (le coefficient de la réduction générale étant plus favorable et les réductions proportionnelles ne s’appliquant que sous les plafonds de 2,5 et 3,5 Smic) ;
 
-● à emploi et rémunérations relatives au Smic donnés, les exonérations augmentent également en fonction du niveau de la rémunération car un même taux d’exonération appliqué à des salaires bruts plus élevés conduit à des montants exonérés plus importants.
+- à emploi et rémunérations relatives au Smic donnés, les exonérations augmentent également en fonction du niveau de la rémunération car un même taux d’exonération appliqué à des salaires bruts plus élevés conduit à des montants exonérés plus importants.
 
 Ces différents facteurs de progression des montants exonérés sont ainsi de natures très diverses : une hausse induite par une élévation du niveau de l’emploi et donc par conséquent de la masse salariale et des exonérations associées à celles-ci doit ainsi être relativisée par la progression concomitante des cotisations prélevées, voire la baisse d’autres dépenses de prestation, d’assurance-chômage ou de solidarité.
 
@@ -2534,11 +2534,11 @@ La hausse des exonérations générales entre 2022 et 2023, de l’ordre de 7,7 
 <!-- p. 74 -->
 <!-- pied-page: 72 -->
 
-● l’effet barème joue fortement, dans un contexte de hausses de Smic survenues courant 2022, qui rendent, à salaire donné, le barème plus avantageux : il contribue à 11,6 points de progression des exonérations (soit près de 150 % de la hausse) ;
+- l’effet barème joue fortement, dans un contexte de hausses de Smic survenues courant 2022, qui rendent, à salaire donné, le barème plus avantageux : il contribue à 11,6 points de progression des exonérations (soit près de 150 % de la hausse) ;
 
-● l’effet distribution de salaire, à l’inverse, vient contenir la hausse du coût des exonérations générales, toutes choses égales par ailleurs les progressions de salaire jouant à la baisse sur le taux d’exonération : la modification de la distribution des salaires entre 2022 et 2023 a contribué à diminuer de 6,8 points la hausse de la réduction générale ;
+- l’effet distribution de salaire, à l’inverse, vient contenir la hausse du coût des exonérations générales, toutes choses égales par ailleurs les progressions de salaire jouant à la baisse sur le taux d’exonération : la modification de la distribution des salaires entre 2022 et 2023 a contribué à diminuer de 6,8 points la hausse de la réduction générale ;
 
-● l’effet noria est positif : la progression de l’emploi, pour un taux d’exonération moyen peu différent entre 2022 et 2023, fait que les dépenses de la réduction générale ont progressé, isolément des deux précédents effets, de 2,9 points.
+- l’effet noria est positif : la progression de l’emploi, pour un taux d’exonération moyen peu différent entre 2022 et 2023, fait que les dépenses de la réduction générale ont progressé, isolément des deux précédents effets, de 2,9 points.
 
 #### 5. Les exonérations de cotisation bénéficient en premiers lieux aux employeurs de salariés proches du Smic
 
@@ -2946,12 +2946,12 @@ Enfin, la présence d’un salaire minimum maximise l’effet négatif des augme
 
 Selon Hamermesh (1996) qui passe en revue tous les travaux disponibles à la date de parution de son ouvrage, il était à l’époque à peu près établi que :
 
-● L’élasticité de la demande à output constant est sans doute dans un intervalle compris entre -0,75 et -0,15 ;
+- L’élasticité de la demande à output constant est sans doute dans un intervalle compris entre -0,75 et -0,15 ;
 
 <!-- p. 86 -->
 <!-- pied-page: 84 -->
 
-● L’élasticité de la demande diminue avec le niveau de qualification.
+- L’élasticité de la demande diminue avec le niveau de qualification.
 
 Les élasticités de la demande de travail au coût du travail incluant les effets d’échelle se trouvent en général dans l’intervalle [-1,5 ; -1,0]. Une étude de référence pour la France est celle de Kramarz et Philippon (2001) qui se basent sur les transitions emploi / non-emploi sur la période 1990 à 1998 suite à la mise en place des allègements de cotisation. En France, l’étude récente de Cahuc, Carcillo et Le Barbanchon (2019) obtient, sur la base d’un changement temporaire du coût du travail, limité dans le temps, une élasticité beaucoup plus forte en valeur absolue, avec une pente de -4. Cela peut s’expliquer par le fait que la mesure porte sur les nouveaux salariés dont le coût du travail est allégé, les anciens salariés n’étant pas concernés – la mesure est donc plus ciblée ; les auteurs expliquent que leur estimation est en ligne avec les élasticités classiques si la mesure était généralisée à tous les salariés, dans l’intervalle (-1,5 ; -0,5). Un autre facteur renforçant l’impact du dispositif est le caractère limité dans le temps du dispositif, les entreprises se précipitant pour bénéficier d’une mesure vouée à être supprimée. Par ailleurs, leur exercice théorique indique que le coût par emploi créé varie en fonction du cycle économique : si la politique est contracyclique (plus de subventions en bas du cycle, moins en haut), le coût par emploi créé diminue de moitié. Cela suggère que l’élasticité de la demande de travail au coût diminue quand le cycle économique est meilleur. La présomption des auteurs est en effet que les élasticités d’emploi au coût du travail sont cycliques et baissent selon le cycle. Ce point avait du reste était déjà abordé par Edmond Malinvaud dans son rapport pour le CAE : « Si, par exemple, le taux du chômage frictionnel était de 5 %, on ne pourrait pas, selon ces théories du chômage d’équilibre, espérer obtenir par voie fiscale un taux de chômage qui serait durablement inférieur à peut-être 6 %, peut-être 8 %, en fonction de ce que seraient les niveaux des autres déterminants du ‘chômage d’équilibre’. »  (Malinvaud, 1998, p. 34). Il faut d’ailleurs noter une évolution graduelle du consensus des études sur les élasticités de la demande. Deux meta-survey (une étude reprenant des dizaines voire des centaines de travaux empiriques) récente dont une publiée trouvent des chiffres plus bas pour l’élasticité de la demande : c’est le cas de Licher at alii. (2015) et du site interactif Minimum Wage Own-Wage Elasticity Repository disponible ici https://economic.github.io/owe/ base sur le document de travail de Dube et Zipperer (2024). Ce dernier rapporte même des élasticités plus proches de -0.1, pour un panel de pays relativement plus centré sur les Etats-Unis. L’amélioration structurelle des marchés du travail et la tension sur certains d’entre eux est un facteur explicatif plausible et dorénavant à prendre en compte. En l’absence d’estimations récentes pour la France, il est difficile de reprendre tels quels ces chiffres mais on peut noter que la tendance pour la plupart des pays est à des élasticités moins négatives.
 
@@ -3028,18 +3028,18 @@ Le consensus est que les élasticités partielles (compensées, Marshalliennes) 
 
 Les enseignements théoriques peuvent se résumer ainsi :
 
-● L’élasticité de la demande de travail au coût est négative, et plus négative si on tient compte des effets d’échelle de l’entreprise et de la concurrence imparfaite sur le marché des produits.
+- L’élasticité de la demande de travail au coût est négative, et plus négative si on tient compte des effets d’échelle de l’entreprise et de la concurrence imparfaite sur le marché des produits.
 
-● La semi-élasticité de la demande de travail au taux de taxes sur les salaires dépend en plus de l’élasticité de l’offre de travail. Moins elle est réactive, moins la demande de travail réagit. Dans le cas limite où l’offre est fixe et où il y a des tensions à l’embauche, cette semi-élasticité devient nulle et l’effet des taxes passe dans les salaires. La semi-élasticité de la demande de travail varie peu avec le taux de taxe initial.
+- La semi-élasticité de la demande de travail au taux de taxes sur les salaires dépend en plus de l’élasticité de l’offre de travail. Moins elle est réactive, moins la demande de travail réagit. Dans le cas limite où l’offre est fixe et où il y a des tensions à l’embauche, cette semi-élasticité devient nulle et l’effet des taxes passe dans les salaires. La semi-élasticité de la demande de travail varie peu avec le taux de taxe initial.
 
-● Les effets négatifs en emploi d’une hausse des cotisations sont plus élevés au niveau du Smic que plus loin dans la distribution car les salaires ne peuvent pas s’ajuster à la baisse.
+- Les effets négatifs en emploi d’une hausse des cotisations sont plus élevés au niveau du Smic que plus loin dans la distribution car les salaires ne peuvent pas s’ajuster à la baisse.
 
 <!-- p. 90 -->
 <!-- pied-page: 88 -->
 
-● L’élasticité croisée de la demande de travail plus qualifié au coût du travail non qualifié peut être négative (et donc l’emploi de tous les groupes de travailleurs peut bénéficier des allègements ciblés sur certains groupes).
+- L’élasticité croisée de la demande de travail plus qualifié au coût du travail non qualifié peut être négative (et donc l’emploi de tous les groupes de travailleurs peut bénéficier des allègements ciblés sur certains groupes).
 
-● C’est le cas si l’effet d’échelle est important ou si les facteurs sont très substituables. En pratique, cela signifie qu’une baisse des cotisations au niveau du Smic peut aussi faire augmenter l’emploi au voisinage du Smic ou plus loin si la demande réagit beaucoup au prix.
+- C’est le cas si l’effet d’échelle est important ou si les facteurs sont très substituables. En pratique, cela signifie qu’une baisse des cotisations au niveau du Smic peut aussi faire augmenter l’emploi au voisinage du Smic ou plus loin si la demande réagit beaucoup au prix.
 
 \2. Des évaluations empiriques indiquant des effets emploi substantiels pour les emplois peu qualifiés, en France comme à l’étranger
 
@@ -3219,22 +3219,22 @@ Une étude de l’OCDE (Torres, 2012)18 a étudié pour un grand nombre de pays 
 
 Pour résumer le propos ci-dessus :
 
-● Les effets des hausses et des baisses d’allègements ne sont pas symétriques : une hausse des cotisations ne conduit à des pertes d’emploi si la valeur de l’augmentation de taxe dépasse le gain de productivité du salarié depuis son recrutement (actualisée sur la durée de la période de formation) et cela même en négligeant les coûts de séparation.
+- Les effets des hausses et des baisses d’allègements ne sont pas symétriques : une hausse des cotisations ne conduit à des pertes d’emploi si la valeur de l’augmentation de taxe dépasse le gain de productivité du salarié depuis son recrutement (actualisée sur la durée de la période de formation) et cela même en négligeant les coûts de séparation.
 
-● Les incitations pour le salarié à se former sont réduites par : la faiblesse de son pouvoir de négociation ; la progressivité des cotisations employeur ; la progressivité des prestations sociales par rapport au salaire brut. Pour l’entreprise, le salaire brut internalise en revanche les deux derniers effets et son incitation à former le salarié dépend essentiellement de son propre pouvoir de négociation.
+- Les incitations pour le salarié à se former sont réduites par : la faiblesse de son pouvoir de négociation ; la progressivité des cotisations employeur ; la progressivité des prestations sociales par rapport au salaire brut. Pour l’entreprise, le salaire brut internalise en revanche les deux derniers effets et son incitation à former le salarié dépend essentiellement de son propre pouvoir de négociation.
 
-● Un système socio-fiscal plus progressif diminue les incitations à se former pour les salariés. Si les efforts de l’entreprise sont complémentaires à ceux des salariés, un équilibre de faible intensité de formation et de faible fréquence des promotions peut en résulter.
+- Un système socio-fiscal plus progressif diminue les incitations à se former pour les salariés. Si les efforts de l’entreprise sont complémentaires à ceux des salariés, un équilibre de faible intensité de formation et de faible fréquence des promotions peut en résulter.
 
-● Une diminution de la pente des allègements peut avoir un effet multiplicateur fort sur la formation de compétences et donc permettre la montée en gamme des salariés au niveau du Smic.
+- Une diminution de la pente des allègements peut avoir un effet multiplicateur fort sur la formation de compétences et donc permettre la montée en gamme des salariés au niveau du Smic.
 
 [^18]: 18 Torres, Carolina. "Taxes and Investment in Skills." (2012).
 
 <!-- p. 103 -->
 <!-- pied-page: 101 -->
 
-● En revanche, par symétrie, ces effets jouent dans l’autre sens lorsque les salariés voient leur pente progresser, ce qui peut être le cas en supprimant les bandeaux à coût budgétaire constant des allègements. Dans la transition cependant, ces salariés déjà formés ne vont pas perdre leurs compétences. En état stationnaire, il faut tenter d’alléger les pentes et donc réaliser des bascules de charges.
+- En revanche, par symétrie, ces effets jouent dans l’autre sens lorsque les salariés voient leur pente progresser, ce qui peut être le cas en supprimant les bandeaux à coût budgétaire constant des allègements. Dans la transition cependant, ces salariés déjà formés ne vont pas perdre leurs compétences. En état stationnaire, il faut tenter d’alléger les pentes et donc réaliser des bascules de charges.
 
-● Dans un modèle de négociations salariales où l’entreprise peut prendre l’initiative de négocier ou de ne pas négocier, et où la discussion peut porter sur des conditions également non-salariales (conditions de travail ; formation), le système socio-fiscal très progressif conduit à un moindre aboutissement des négociations salariales et à un équilibre inefficace sur les conditions non-salariales.
+- Dans un modèle de négociations salariales où l’entreprise peut prendre l’initiative de négocier ou de ne pas négocier, et où la discussion peut porter sur des conditions également non-salariales (conditions de travail ; formation), le système socio-fiscal très progressif conduit à un moindre aboutissement des négociations salariales et à un équilibre inefficace sur les conditions non-salariales.
 
 ###### 3.3. Fiscalité, progressivité et incitations aux qualifications
 
@@ -3418,12 +3418,12 @@ Le débat sur les méthodes utilisées occulte pourtant la convergence des résu
 
 La question fondamentale sur l’évaluation du CICE n’est plus tant l’ampleur des créations d’emplois, mais les raisons derrière le faible effet emploi du dispositif. Le CICE diffère des exonérations précédentes de cotisations sociales pour au moins deux caractéristiques :
 
-● Le CICE est mis en place comme dispositif de crédit d’impôt sur l’impôt sur le bénéfice des sociétés. Les travaux d’évaluation du LIEPP ont ainsi mis en lumière le fait qu’il était peu lisible au départ par les entreprises, l’effet de baisse de coût du travail n’étant pas du tout saillant pour les ressources humaines. L’impact différé sur la trésorerie pour de nombreuses entreprises non profitables est une autre conséquence de la forme particulière du CICE qui ne peut s’apparenter exactement à une exonération de cotisations sociales. Bozio, Cottet et Malgouyres (2018) discutent de ces dimensions et de leurs possibles effets en amont de la conversion du CICE en une réduction de cotisations sociales en 2019 (ladite « bascule du CICE »).
+- Le CICE est mis en place comme dispositif de crédit d’impôt sur l’impôt sur le bénéfice des sociétés. Les travaux d’évaluation du LIEPP ont ainsi mis en lumière le fait qu’il était peu lisible au départ par les entreprises, l’effet de baisse de coût du travail n’étant pas du tout saillant pour les ressources humaines. L’impact différé sur la trésorerie pour de nombreuses entreprises non profitables est une autre conséquence de la forme particulière du CICE qui ne peut s’apparenter exactement à une exonération de cotisations sociales. Bozio, Cottet et Malgouyres (2018) discutent de ces dimensions et de leurs possibles effets en amont de la conversion du CICE en une réduction de cotisations sociales en 2019 (ladite « bascule du CICE »).
 
 <!-- p. 122 -->
 <!-- pied-page: 120 -->
 
-● Le CICE est un dispositif beaucoup moins ciblé que le dispositif des allègements généraux concentré au niveau du salaire minimum. L’absence d’effets probants ou importants sur l’emploi renforce donc les craintes de ceux qui jugeaient que le ciblage au Smic des exonérations est la condition sine qua non de leur efficacité en termes d’emploi (Cahuc et Carcillo, 2014).
+- Le CICE est un dispositif beaucoup moins ciblé que le dispositif des allègements généraux concentré au niveau du salaire minimum. L’absence d’effets probants ou importants sur l’emploi renforce donc les craintes de ceux qui jugeaient que le ciblage au Smic des exonérations est la condition sine qua non de leur efficacité en termes d’emploi (Cahuc et Carcillo, 2014).
 
 L’impact sur la compétitivité. L’objectif du CICE était à la fois d’améliorer l’emploi mais aussi la compétitivité des entreprises. Afin de mesurer les effets sur la compétitivité, l’approche empirique consiste à chercher à détecter des effets d’une baisse du coût des facteurs sur la probabilité d’exportation. Malgouyres et Mayer (2018) réalisent une telle estimation pour le CICE mais ne détectent aucun effet significatif sur les exportations jusqu’en 2015. Malgouyres (2019) prolonge cette étude pour les années 2016 et 2017 sans voir les résultats modifiés.
 
@@ -3552,9 +3552,9 @@ C’est ce phénomène de coût supérieur du point de vue de l’employeur pour
 
 D’un point de vue mathématique, ce surcoût dépend de la forme de la dégressivité choisie. Pour une dégressivité linéaire en montant, qui est la forme actuelle des allègements généraux, il est assimilable globalement à la « pente » de décroissance du montant, et dépend essentiellement de deux paramètres :
 
-● Le montant maximal d’allègements : plus celui-ci est élevé, plus la pente est élevée, et plus le surcoût pour l’augmentation du salaire net est important.
+- Le montant maximal d’allègements : plus celui-ci est élevé, plus la pente est élevée, et plus le surcoût pour l’augmentation du salaire net est important.
 
-● Le seuil d’extinction des allègements : plus celui-ci est proche du Smic, plus la pente est importante ; au contraire, un seuil d’extinction élevé réduit la pente et le surcoût associé.
+- Le seuil d’extinction des allègements : plus celui-ci est proche du Smic, plus la pente est importante ; au contraire, un seuil d’extinction élevé réduit la pente et le surcoût associé.
 
 Pour réduire la pente des allègements, et donc le surcoût pour l’employeur sur les salaires concernés par les exonérations, les mesures envisageables peuvent avoir des effets négatifs. On peut, d’une part, réduire le taux maximal d’exonération au niveau du Smic, mais au prix d’une augmentation du coût du travail à ce niveau, et d’un effet moindre sur l’emploi. Il est possible, d’autre part, d’augmenter le niveau du seuil de sortie, mais cela se traduit par une hausse de l’assiette des salaires exonérés, et par des coûts pour les finances publiques supplémentaires.
 
@@ -4569,20 +4569,20 @@ Sur la période d’étude, 44 % des salariés au voisinage du Smic ne le sont p
 
 Les salariés rémunérés au voisinage du Smic en 2013 connaissent des trajectoires diversifiées (ascendantes, aller-retour avec le chômage ou le hors champ, ou durablement au voisinage du Smic). À l’aide d’un algorithme de classification permettant de partitionner les trajectoires en groupes homogènes (Encadré 3.5), cinq groupes de trajectoires types peuvent être identifiés parmi un échantillon de salariés rémunérés au voisinage du Smic en 2013 :
 
-● Un groupe de salariés se trouve souvent au voisinage du Smic (25,8 %). Parmi ce groupe, une grande majorité (95,1 %) sont rémunérés au voisinage du Smic pendant 4 années ou plus.
+- Un groupe de salariés se trouve souvent au voisinage du Smic (25,8 %). Parmi ce groupe, une grande majorité (95,1 %) sont rémunérés au voisinage du Smic pendant 4 années ou plus.
 
-● Deux groupes de salariés ont des trajectoires ascendantes faibles ou importantes (39,7 % de l’échantillon). Un premier groupe (10,5 %) connaît une forte ascension salariale (plus de 8 individus sur 10 perçoivent une rémunération supérieure ou égale à 2,5 Smic en 2019) : il s’agit principalement de jeunes, de cadres et de travailleurs à temps plein. Un second groupe (29,3 %) connaît une plus faible ascension salariale (les trois quarts étant rémunérés entre 1,1 et 1,6 Smic pendant 4 années ou plus parmi les 7 années observées ; cf. tableau 1.5). Les femmes, les jeunes et les non cadres y sont surreprésentés.
+- Deux groupes de salariés ont des trajectoires ascendantes faibles ou importantes (39,7 % de l’échantillon). Un premier groupe (10,5 %) connaît une forte ascension salariale (plus de 8 individus sur 10 perçoivent une rémunération supérieure ou égale à 2,5 Smic en 2019) : il s’agit principalement de jeunes, de cadres et de travailleurs à temps plein. Un second groupe (29,3 %) connaît une plus faible ascension salariale (les trois quarts étant rémunérés entre 1,1 et 1,6 Smic pendant 4 années ou plus parmi les 7 années observées ; cf. tableau 1.5). Les femmes, les jeunes et les non cadres y sont surreprésentés.
 
 [^40]: 40 Ces résultats soulignant une forte hétérogénéité des situations sont concordants avec ceux de la Dares (2019), qui trouve notamment que 15 % ont même un salaire qui dépasse 1,3 Smic.
 
 <!-- p. 151 -->
 <!-- pied-page: 149 -->
 
-● Un groupe se caractérise par le passage par un ou plusieurs épisodes de chômage (16,7 % de l’échantillon). Au sein de ce groupe, tous les salariés passent au moins par une année de chômage et 26,7 % restent 4 années ou plus au chômage entre 2013 et 2019 ; en dehors de ces épisodes de chômage, 65,9 % d’entre eux sont rémunérés entre 1,1 et 1,6 Smic au moins une année et 7,4 % le sont pendant au moins 4 ans. Les hommes, les salariés de 25 à 54 ans, les employés, les salariés à temps partiel et les salariés du commerce ont une probabilité plus forte d’appartenir à ce groupe.
+- Un groupe se caractérise par le passage par un ou plusieurs épisodes de chômage (16,7 % de l’échantillon). Au sein de ce groupe, tous les salariés passent au moins par une année de chômage et 26,7 % restent 4 années ou plus au chômage entre 2013 et 2019 ; en dehors de ces épisodes de chômage, 65,9 % d’entre eux sont rémunérés entre 1,1 et 1,6 Smic au moins une année et 7,4 % le sont pendant au moins 4 ans. Les hommes, les salariés de 25 à 54 ans, les employés, les salariés à temps partiel et les salariés du commerce ont une probabilité plus forte d’appartenir à ce groupe.
 
-● Un groupe est caractérisé par de longues périodes d’inobservation (17,7 %). Ces salariés sont pour plus d’un quart (28,1 %) des seniors (55-64 ans) dont on peut présumer qu’ils se retirent du marché du travail : toutes choses égales par ailleurs, ces derniers ont 15 fois plus de chance d’appartenir à ce groupe qu’un salarié de 25 à 54 ans. Les ouvriers et employés, les salariés du secteur de l’agriculture et les salariés à temps partiel ont aussi une probabilité plus forte d’appartenir à ce groupe.
+- Un groupe est caractérisé par de longues périodes d’inobservation (17,7 %). Ces salariés sont pour plus d’un quart (28,1 %) des seniors (55-64 ans) dont on peut présumer qu’ils se retirent du marché du travail : toutes choses égales par ailleurs, ces derniers ont 15 fois plus de chance d’appartenir à ce groupe qu’un salarié de 25 à 54 ans. Les ouvriers et employés, les salariés du secteur de l’agriculture et les salariés à temps partiel ont aussi une probabilité plus forte d’appartenir à ce groupe.
 
-● Au total, un nombre significatif de salariés (16,7+25,8=42,5 %) stagnent ou passent par le chômage, un nombre comparable et légèrement plus élevé que ceux qui ont des trajectoires ascendantes (39,8 %), les 17,7 % inobservés ne permettant pas de conclure mais pouvant également se trouver dans des dynamiques de stagnation de revenus.
+- Au total, un nombre significatif de salariés (16,7+25,8=42,5 %) stagnent ou passent par le chômage, un nombre comparable et légèrement plus élevé que ceux qui ont des trajectoires ascendantes (39,8 %), les 17,7 % inobservés ne permettant pas de conclure mais pouvant également se trouver dans des dynamiques de stagnation de revenus.
 
 Encadré 3.5 – La méthode d’analyse de séquence
 
@@ -5280,7 +5280,9 @@ Au commencement de nos travaux, le principal outil de simulation d’une réform
 
 En pratique, trois données sont utilisées en entrée :
 
-● la distribution de l’emploi en équivalent temps plein selon le niveau de salaire brut (exprimé en part de Smic pour la simulation des barèmes d’allègements généraux notamment), calculée à partir de la Base Tous Salariés (BTS, ex-DADS) ; ● une élasticité de l’emploi à son coût qui varie selon le niveau de salaire : elle est maximale au niveau du Smic, puis décroît jusqu’à 2 Smic et reste constante sur la suite (voir infra pour discussion des valeurs de ces élasticités) ; ● une variation du coût du travail, calculée généralement en écart au barème d’exonérations en vigueur.
+- la distribution de l’emploi en équivalent temps plein selon le niveau de salaire brut (exprimé en part de Smic pour la simulation des barèmes d’allègements généraux notamment), calculée à partir de la Base Tous Salariés (BTS, ex-DADS) ;
+- une élasticité de l’emploi à son coût qui varie selon le niveau de salaire : elle est maximale au niveau du Smic, puis décroît jusqu’à 2 Smic et reste constante sur la suite (voir infra pour discussion des valeurs de ces élasticités) ;
+- une variation du coût du travail, calculée généralement en écart au barème d’exonérations en vigueur.
 
 Les effets ne sont pas calculés au niveau individuel pour chaque salarié, mais sur des tranches de salaire de 0,01 Smic, pour des raisons de temps de calcul et de disponibilité des données notamment.
 
@@ -5612,7 +5614,9 @@ Exprimer des points de sortie en fonction du salaire moyen. Une autre option d�
 
 Le scénario central joue différemment sur les cotisations employeur, en fonction du salaire brut horaire (Graphique 4.2) :
 
-● pour les salariés dont la rémunération en équivalent temps-plein est inférieure à 1,2 Smic, les cotisations employeur progressent de 2,025 points en moyenne non pondérée : elles progressent au maximum de 4,05 points exactement au Smic et l’écart avec le barème actuel diminue ensuite linéairement jusqu’à s’annuler au seuil de 1,2 Smic) ; en contrepartie, le coût employeur pour augmenter le salaire net de 100 € diminue de 242 à 215 € (soit 12 % de baisse) ce qui favorise la dynamique salariale ; ● pour les salariés entre 1,2 et 1,9 Smic horaire, le coût du travail est réduit, les cotisations employeur diminuant jusqu’à 5,5 points pour les personnes rémunérées 1,6 Smic, et le coût employeur pour augmenter le salaire net de 100 € diminue également dans les mêmes proportions ; ● au-delà de 1,9 Smic, le coût du travail augmente à nouveau jusqu’à 3,5 Smic, avec une hausse maximale de 7,8 points à 2,5 Smic. Le coût employeur pour augmenter le salaire net de 100 € augmente globalement sauf au seuil de 2,5 Smic où il diminue considérablement, passant de 3 872 € à 196 €, l’effet de seuil étant supprimé.
+- pour les salariés dont la rémunération en équivalent temps-plein est inférieure à 1,2 Smic, les cotisations employeur progressent de 2,025 points en moyenne non pondérée : elles progressent au maximum de 4,05 points exactement au Smic et l’écart avec le barème actuel diminue ensuite linéairement jusqu’à s’annuler au seuil de 1,2 Smic) ; en contrepartie, le coût employeur pour augmenter le salaire net de 100 € diminue de 242 à 215 € (soit 12 % de baisse) ce qui favorise la dynamique salariale ;
+- pour les salariés entre 1,2 et 1,9 Smic horaire, le coût du travail est réduit, les cotisations employeur diminuant jusqu’à 5,5 points pour les personnes rémunérées 1,6 Smic, et le coût employeur pour augmenter le salaire net de 100 € diminue également dans les mêmes proportions ;
+- au-delà de 1,9 Smic, le coût du travail augmente à nouveau jusqu’à 3,5 Smic, avec une hausse maximale de 7,8 points à 2,5 Smic. Le coût employeur pour augmenter le salaire net de 100 € augmente globalement sauf au seuil de 2,5 Smic où il diminue considérablement, passant de 3 872 € à 196 €, l’effet de seuil étant supprimé.
 
 Graphique 4.2 – Variation des cotisations employeur (en points de pourcentage) de la
 
@@ -5951,7 +5955,10 @@ Source : BTS Postes, Fichier approché des résultats d’Esane, Openfisca, calc
 
 La méthode principale d’estimation des effets emploi du scénario central présentés plus haut suppose l’emploi élastique à la fois à son coût au niveau du contrat et à la masse salariale globale de l’entreprise, avec des élasticités de -0,4 et -0,2 au niveau du Smic, et de 0 et -0,2 à partir de 2 Smic57. Différentes variantes de ces chiffrages ont été testées afin de vérifier la robustesse des constats précédents aux hypothèses retenues (Tableau 4.4) :
 
-● la méthode de la maquette de la Dares, qui n’intègre pas d’effet entreprise et s’appuie sur un schéma plus simple d’estimation, directement fondé sur la distribution des salariés par niveau de salaire, donne un chiffre global de création nette d’ETP un peu supérieur, de + 20 460 ; ● en retenant des élasticités au Smic un peu plus fortes (-0,6 pour l’effet individuel du coût du travail et -0,2 pour l’effet au niveau entreprise) ou un peu plus faibles (-0,2 et -0,2), les ordres de grandeur des effets emploi globaux restent similaires (+ 13 180 et + 5 590) ; ● prendre ou non en compte la dimension entreprise modifie également peu les estimations (le chiffrage sans effet entreprise s’appuyant ici sur une élasticité au Smic de -0,6) ; ● considérer à la place des effets entreprises des effets croisés entre facteurs de production (types d’emploi et capital) via la maquette CES conduit à des effets emploi du scénario central similaires  (+5 690 ETP sans marge intensive, +16 050 à 24 550 (selon les élasticités de réponse retenues, 𝜖𝑖 – voir infra pour plus de détails sur les résultats d’une telle méthodologie et l’explicitation des mécanismes à travers la réponse des salaires et du capital).
+- la méthode de la maquette de la Dares, qui n’intègre pas d’effet entreprise et s’appuie sur un schéma plus simple d’estimation, directement fondé sur la distribution des salariés par niveau de salaire, donne un chiffre global de création nette d’ETP un peu supérieur, de + 20 460 ;
+- en retenant des élasticités au Smic un peu plus fortes (-0,6 pour l’effet individuel du coût du travail et -0,2 pour l’effet au niveau entreprise) ou un peu plus faibles (-0,2 et -0,2), les ordres de grandeur des effets emploi globaux restent similaires (+ 13 180 et + 5 590) ;
+- prendre ou non en compte la dimension entreprise modifie également peu les estimations (le chiffrage sans effet entreprise s’appuyant ici sur une élasticité au Smic de -0,6) ;
+- considérer à la place des effets entreprises des effets croisés entre facteurs de production (types d’emploi et capital) via la maquette CES conduit à des effets emploi du scénario central similaires (+5 690 ETP sans marge intensive, +16 050 à 24 550 (selon les élasticités de réponse retenues, 𝜖𝑖 – voir infra pour plus de détails sur les résultats d’une telle méthodologie et l’explicitation des mécanismes à travers la réponse des salaires et du capital).
 
 [^57]: 57 L’emploi est supposé élastique à la fois à son coût individuel (à hauteur de -0,4 au niveau du Smic, évoluant linéairement jusqu’à 0 à 2 Smic) et au coût de la masse salariale globale de l’entreprise (suivant une élasticité constante quel que soit le salaire brut, de -0,2, voir partie 1.1 de ce chapitre).
 
@@ -6687,7 +6694,8 @@ Source : DADS Postes, Openfisca, calculs des auteurs.
 
 Afin d’augmenter l’impact d’une réforme visant à réduire les taux marginaux effectifs de certains salariés et de prolonger et amplifier la logique du scénario central, deux autres scénarios de réforme des exonérations avec financement sont étudiés :
 
-● Scénario « priorité allègement » : le taux d’exonération maximal et le point de sortie à 3,5 Smic sont inchangés, mais la pente est lissée, ce qui conduit à une hausse des allègements de 24 Md€ en cumulé (soit 0,8 point de PIB). ● Scénario « priorité pente » : baisse du taux d’exonération maximal de 4,05 points au niveau du Smic (comme dans le scénario central), point de sortie de l’exonération inchangé à 3,5 Smic et pente lissée pour une hausse des allègements de 13,3 Md€ (soit 0,5 point de PIB).
+- Scénario « priorité allègement » : le taux d’exonération maximal et le point de sortie à 3,5 Smic sont inchangés, mais la pente est lissée, ce qui conduit à une hausse des allègements de 24 Md€ en cumulé (soit 0,8 point de PIB).
+- Scénario « priorité pente » : baisse du taux d’exonération maximal de 4,05 points au niveau du Smic (comme dans le scénario central), point de sortie de l’exonération inchangé à 3,5 Smic et pente lissée pour une hausse des allègements de 13,3 Md€ (soit 0,5 point de PIB).
 
 Les chiffrages de hausse du coût des allègements généraux par niveau de salaire sont effectués par la Dares et le bouclage macro de ces scénarios de réforme a été réalisé par les équipes de la Direction générale du Trésor à l’aide du modèle Mésange. En effet, étant donné le besoin d’un prélèvement obligatoire distinct pour financer ces réformes plus importantes du barème des exonérations, seule une analyse macro-économique est capable de prendre en compte des effets débordant le seul marché du travail.
 
@@ -6704,7 +6712,10 @@ La hausse de l’activité à long terme serait entre 0,7 et 0,9 point de PIB da
 
 Les multiplicateurs de long terme sur le PIB sont proches pour les différentes hausses d’imposition (0,7 pour la TVA, 0,9 pour la CSG). Cependant, les canaux de transmission propres à chaque bascule sont différenciés :
 
-● La CSG jouant directement sur le coin fiscalo-social, l’effet négatif sur l’emploi par rapport à une hausse de TVA est amplifié dès le moyen-terme. ● Au contraire, l’effet de hausse des prix est moindre pour la CSG qui ne pèse pas sur les prix directement, mais seulement par des effets de second tour. ● La détérioration du pouvoir d’achat est plus forte à tous les horizons dans le cas d’une hausse de CSG, celle-ci pesant directement sur le revenu disponible brut des ménages. ● Les gains en termes de solde primaire et les dégradations de balance commerciale sont comparables.
+- La CSG jouant directement sur le coin fiscalo-social, l’effet négatif sur l’emploi par rapport à une hausse de TVA est amplifié dès le moyen-terme.
+- Au contraire, l’effet de hausse des prix est moindre pour la CSG qui ne pèse pas sur les prix directement, mais seulement par des effets de second tour.
+- La détérioration du pouvoir d’achat est plus forte à tous les horizons dans le cas d’une hausse de CSG, celle-ci pesant directement sur le revenu disponible brut des ménages.
+- Les gains en termes de solde primaire et les dégradations de balance commerciale sont comparables.
 
 ###### 2.2. Scénario avec bascule « pro-pente »
 
@@ -6995,16 +7006,35 @@ Les assiettes forfaitaires. Il existe une liste de professions qui disposent pou
 
 L’analyse de ces assiettes forfaitaires est disponible à la fiche 55 de l’annexe 2 du projet de loi d’approbation des comptes de la sécurité sociale (PLACSS). La liste des professions ou occupation concernées (12 modalités) est reportée ci-dessous :
 
-● Les personnes exerçant une activité liée à l’enseignement ou la pratique d’un sport ; ● Les artistes du spectacle et acteurs de complément ; ● Les artistes du spectacle lorsqu’ils participent à des spectacles occasionnels ; ● Les vendeurs-colporteurs de presse et porteurs de presse ; ● Les personnes effectuant des tâches d’intérêt général ; ● Les personnes recrutées pour se consacrer exclusivement à l’encadrement des enfants dans les centres de vacances ; ● Les personnes recrutées pour exercer une activité d’encadrement dans un établissement ou association à but non lucratif accueillant des adultes handicapés pendant leurs vacances ; ● Les personnes exerçant une activité pour une durée maximale de 480 heures par an pour le compte d’une association de jeunesse ou d’éducation populaire ; ● Les personnes qui participent à la réalisation d’études à caractère pédagogique au sein de l’association que les élèves ou étudiants de l’école ou de l’établissement concerné ont constituée exclusivement à cette fin ; ● Les formateurs occasionnels ; ● Les personnes exerçant une activité de vente de produits et de services à domicile par démarchage de personne à personne ou par réunion ; ● Les personnels des hôtels, cafés et restaurants.
+- Les personnes exerçant une activité liée à l’enseignement ou la pratique d’un sport ;
+- Les artistes du spectacle et acteurs de complément ;
+- Les artistes du spectacle lorsqu’ils participent à des spectacles occasionnels ;
+- Les vendeurs-colporteurs de presse et porteurs de presse ;
+- Les personnes effectuant des tâches d’intérêt général ;
+- Les personnes recrutées pour se consacrer exclusivement à l’encadrement des enfants dans les centres de vacances ;
+- Les personnes recrutées pour exercer une activité d’encadrement dans un établissement ou association à but non lucratif accueillant des adultes handicapés pendant leurs vacances ;
+- Les personnes exerçant une activité pour une durée maximale de 480 heures par an pour le compte d’une association de jeunesse ou d’éducation populaire ;
+- Les personnes qui participent à la réalisation d’études à caractère pédagogique au sein de l’association que les élèves ou étudiants de l’école ou de l’établissement concerné ont constituée exclusivement à cette fin ;
+- Les formateurs occasionnels ;
+- Les personnes exerçant une activité de vente de produits et de services à domicile par démarchage de personne à personne ou par réunion ;
+- Les personnels des hôtels, cafés et restaurants.
 
 Le législateur a régulièrement l’objectif de simplifier le dispositif. L’article 13 de la loi de financement de la sécurité sociale (LFSS) pour 2015 avait ainsi prévu l’abrogation de l’ensemble des assiettes forfaitaires, mais une lettre ministérielle du 29 juin 2017 s’est contentée de supprimer une liste plus limitée de cas d’assiette forfaitaire qu’on reproduit ci-dessous (qui a la poésie d’une énumération à la Georges Perec) :
 
-● Les gérants de cabines téléphoniques ; ● Les chansonniers exerçant une activité à temps partiel pour le compte de plusieurs employeurs ; ● Les ouvreuses des théâtres lyriques nationaux des salles de la Comédie Française et du Théâtre national de Chaillot ; ● Les cadets de golf ; ● Les pilotes de haute mer et aides de marine remontant jusqu’à Rouen, Paris et au-delà ;
+- Les gérants de cabines téléphoniques ;
+- Les chansonniers exerçant une activité à temps partiel pour le compte de plusieurs employeurs ;
+- Les ouvreuses des théâtres lyriques nationaux des salles de la Comédie Française et du Théâtre national de Chaillot ;
+- Les cadets de golf ;
+- Les pilotes de haute mer et aides de marine remontant jusqu’à Rouen, Paris et au-delà ;
 
 <!-- p. 228 -->
 <!-- pied-page: 226 -->
 
-● Les aides de marine en activité sur la Haute Seine, l’Yonne, la Marne, la Saône et le Doubs ; ● Les personnes participant à une course landaise ; ● Les gardiens auxiliaires des monuments historiques, employés par l’État ; ● Les conducteurs de voitures publiques non-propriétaires de leur véhicule à Marseille, Lyon et Paris ; ● Les personnes exerçant un travail d’intérêt local, moyennant le versement d’une allocation versée en application d’une convention entre l’État et le département.
+- Les aides de marine en activité sur la Haute Seine, l’Yonne, la Marne, la Saône et le Doubs ;
+- Les personnes participant à une course landaise ;
+- Les gardiens auxiliaires des monuments historiques, employés par l’État ;
+- Les conducteurs de voitures publiques non-propriétaires de leur véhicule à Marseille, Lyon et Paris ;
+- Les personnes exerçant un travail d’intérêt local, moyennant le versement d’une allocation versée en application d’une convention entre l’État et le département.
 
 Déduction forfaitaire spécifique (DFS). La déduction forfaitaire spécifique est un abattement de l’assiette des cotisations patronales et salariales de sécurité sociale et des cotisations d’assurance chômage, de niveau variant de 5 à 30 % de la rémunération, représentatif des frais professionnels engagés par le salarié, appliqué sur la rémunération brute dans la limite d’un plafond annuel de 7 600 €. Cet abattement ne concerne pas la CSG et la CRDS, la contribution solidarité autonomie (CSA), la contribution au Fonds national d’aide au logement (FNAL), ni le versement mobilité.
 
@@ -7012,7 +7042,19 @@ Initialement conçue pour couvrir des charges supplémentaires à caractère pro
 
 La liste des professions et des taux de la DFS est disponible dans la fiche 54 de l’annexe 2 du PLACSS, et les principaux secteurs concernés sont listés ci-dessous :
 
-● Travaux publics (10 %) ; ● Prospection pétrolière (10 %) ; ● Nettoyage (8 %) ; ● Journalistes, secteur de la presse et de la publicité (5 % à 30 %) ; ● Assurances, secteur bancaire et immobilier (30 %) ; ● Mannequins (10 % à 20 %) ; ● Artiste (20 % à 25 %) ; ● Assemblées parlementaires et corps constitués (20 %) ; ● Aviation marchande (30 %) ; ● Bâtiment (10 %) ; ● Casinos et cercles (8 % à 20 %) ; ● Commerce (30 %) ; ● Finances (10 % à 20 %).
+- Travaux publics (10 %) ;
+- Prospection pétrolière (10 %) ;
+- Nettoyage (8 %) ;
+- Journalistes, secteur de la presse et de la publicité (5 % à 30 %) ;
+- Assurances, secteur bancaire et immobilier (30 %) ;
+- Mannequins (10 % à 20 %) ;
+- Artiste (20 % à 25 %) ;
+- Assemblées parlementaires et corps constitués (20 %) ;
+- Aviation marchande (30 %) ;
+- Bâtiment (10 %) ;
+- Casinos et cercles (8 % à 20 %) ;
+- Commerce (30 %) ;
+- Finances (10 % à 20 %).
 
 <!-- p. 229 -->
 <!-- pied-page: 227 -->
@@ -7023,7 +7065,10 @@ Si mettre fin aux dispositifs de DFS est un objectif consensuel, des sorties sec
 
 Si la base brute de sécurité sociale est une assiette large de rémunération, elle peut néanmoins être réduite par le versement de certaines rémunérations exemptées qui ne sont pas assujetties à cotisations, bien qu’elles puissent être soumises à d’autres prélèvements, notamment la CSG et le forfait social. Ces exemptions d’assiette sont de quatre types :
 
-● les dispositifs de participation financière (intéressement, participation, plan d’épargne d’entreprise) ou d’actionnariat salarié (stock-options, actions gratuites) ; ● le financement de la protection sociale complémentaire collective et obligatoire (prévoyance complémentaire et retraite supplémentaire) ; ● les accessoires de salaires qui prennent en général la forme de chèques ou de titres de paiement destinés au financement de dépenses fléchées : restauration, vacances, services à domicile ; ● les indemnités versées dans certains cas lors de rupture du contrat de travail, sous conditions, notamment de montants (en comparaison à un montant conventionnel).
+- les dispositifs de participation financière (intéressement, participation, plan d’épargne d’entreprise) ou d’actionnariat salarié (stock-options, actions gratuites) ;
+- le financement de la protection sociale complémentaire collective et obligatoire (prévoyance complémentaire et retraite supplémentaire) ;
+- les accessoires de salaires qui prennent en général la forme de chèques ou de titres de paiement destinés au financement de dépenses fléchées : restauration, vacances, services à domicile ;
+- les indemnités versées dans certains cas lors de rupture du contrat de travail, sous conditions, notamment de montants (en comparaison à un montant conventionnel).
 
 La perte d’assiette associée aux exemptions de cotisations et contributions sociales dont bénéficient ces versements est évaluée à un peu plus de 66 Md€ en 2022 contre 58 Md€ en 2021 (Tableau 5.1), soit une légère progression dans la part de la masse salariale (9,5 % en 2021, 9,9 % en 2022). Les exemptions d’assiette plus importantes en valeur concernent les versements au titre de la prévoyance complémentaire (22 Md€ en 2022), de l’intéressement (11 Md€) et de la participation (8 Md€).
 
@@ -7134,7 +7179,12 @@ Ces taux ne sont pas censés différer au sein d’un même régime. Toutefois, 
 
 La liste des professions bénéficiant de taux réduits de cotisation est limitée, mais souvent similaire aux professions bénéficiant de dispositifs de réduction d’assiette :
 
-● Les vendeurs colporteurs de presse et porteurs de presse ; ● Les correspondants locaux de presse ; ● Les journalistes ; ● Les artistes du spectacle, mannequins et sportifs ; ● Les revenus tirés de la diffusion ou de la commercialisation des œuvres d’art (contribution "diffuseur") ; ● Les arbitres et juges sportifs, sportifs de haut niveau.
+- Les vendeurs colporteurs de presse et porteurs de presse ;
+- Les correspondants locaux de presse ;
+- Les journalistes ;
+- Les artistes du spectacle, mannequins et sportifs ;
+- Les revenus tirés de la diffusion ou de la commercialisation des œuvres d’art (contribution "diffuseur") ;
+- Les arbitres et juges sportifs, sportifs de haut niveau.
 
 ###### 1.4. Les dispositifs spécifiques d’exonération de cotisations et contributions sociales
 
@@ -7155,18 +7205,22 @@ Ces dispositifs ont été rationalisés et simplifiés en 2019 au moment où les
 
 Si certains dispositifs sont difficilement comparables aux exonérations générales, d’autres s’expriment également en fonction du niveau de la rémunération brute exprimée en fraction de Smic. Il s’agit en particulier des exonérations ciblant l’emploi dans certaines zones géographiques :
 
-● les départements d’Outre-mer, pour un montant exonéré total estimé à 1 531 M€ pour 202263, hors exonération portant sur les exonérations Agirc-Arrco (avec des barèmes plus ou moins généreux d’un département à l’autre ou en fonction du secteur d’activité) ; ● les zones de revitalisation rurale (ZRR), pour 104 M€ (dont un sous-dispositif dédié pour les organismes d’intérêt général, à hauteur de 72 M€) ; ● les bassins d’emploi à redynamiser (BER), pour 7 M€ ; ● les zones franches urbaines, pour 4 M€ ; ● les zones de restructuration de la défense (ZRD), pour 1 M€ ;
+- les départements d’Outre-mer, pour un montant exonéré total estimé à 1 531 M€ pour 202263, hors exonération portant sur les exonérations Agirc-Arrco (avec des barèmes plus ou moins généreux d’un département à l’autre ou en fonction du secteur d’activité) ;
+- les zones de revitalisation rurale (ZRR), pour 104 M€ (dont un sous-dispositif dédié pour les organismes d’intérêt général, à hauteur de 72 M€) ;
+- les bassins d’emploi à redynamiser (BER), pour 7 M€ ;
+- les zones franches urbaines, pour 4 M€ ;
+- les zones de restructuration de la défense (ZRD), pour 1 M€ ;
 
 ou bien dans des secteurs d’activité particuliers :
 
-● à destination des travailleurs occasionnels demandeurs d’emploi (TODE) dans le secteur agricole, pour 556 M€ ;
+- à destination des travailleurs occasionnels demandeurs d’emploi (TODE) dans le secteur agricole, pour 556 M€ ;
 
 [^63]: 63 Les montants indiqués ici correspondent aux cotisations non-perçues au titre de ces exonérations. Ils se comparent au coût ex ante de 68,3 Md€ d’exonérations générales en 2022.
 
 <!-- p. 234 -->
 <!-- pied-page: 232 -->
 
-● en faveur de l’aide à domicile (employée par un particulier fragile ou par une association ou entreprise auprès d’une personne fragile), pour 1 923 M€.
+- en faveur de l’aide à domicile (employée par un particulier fragile ou par une association ou entreprise auprès d’une personne fragile), pour 1 923 M€.
 
 Les barèmes spécifiques s’appliquant dans ces différentes situations ouvrent droit à des exonérations plus ou moins généreuses en comparaison des exonérations générales suivant les dispositifs et les niveaux de rémunération.
 
@@ -7386,7 +7440,8 @@ Source : Annexe 2 du PLACSS 2022 pour les caractéristiques des dispositifs et a
 
 La notion de salaire retenue pour le calcul des exonérations générales est la même assiette que pour les taux de cotisation, c’est-à-dire la base brute de sécurité sociale (ou assiette brute déplafonnée), définie à l’article L. 242-1. Les exemptions d’assiette des cotisations sociales ont donc une double conséquence :
 
-● d’une part, elles ne donnent pas lieu au prélèvement de cotisations et contributions sociales (effet direct) ; ● d’autre part, en réduisant le salaire pris en compte dans le calcul des exonérations, elles conduisent à augmenter le taux d’exonération issu du calcul de la réduction générale et des taux réduits maladie et famille (effet indirect).
+- d’une part, elles ne donnent pas lieu au prélèvement de cotisations et contributions sociales (effet direct) ;
+- d’autre part, en réduisant le salaire pris en compte dans le calcul des exonérations, elles conduisent à augmenter le taux d’exonération issu du calcul de la réduction générale et des taux réduits maladie et famille (effet indirect).
 
 Les impacts financiers engendrés par ce double effet des exemptions d’assiette sont néanmoins difficiles à estimer avec précision. En effet, la rémunération qui serait versée aux salariés en l’absence de tels dispositifs spécifiques d’exemption dépend de l’incidence de ces dispositifs sur les salaires. Faire l’hypothèse que la rémunération brute totale serait identique reviendrait à supposer un pur effet d’aubaine : autrement dit, les employeurs seraient de toute façon prêts à payer plus (en cotisations et contributions sociales) afin d’assurer la même rémunération brute à leurs salariés que celle qu’ils sont capables de leur verser à moindre coût, grâce aux dispositifs d’exemptions.
 
@@ -7512,7 +7567,9 @@ justifier au vu des objectifs poursuivis, des dispositifs particuliers et dérog
 
 Si l’on commence par identifier la complexité des barèmes actuels qui trouve une certaine justification, on peut isoler trois cas de figure :
 
-● les cas d’assiettes forfaitaires qui viennent simplifier le calcul des cotisations car il n’existe pas de mesures de la rémunération bien définie. Il s’agit de cas finalement très limités pour lesquels il n’existe aucune mesure du salaire ou de la rémunération brute (pourboire, etc.). Dans ces cas-là bien spécifiques, il n’y a aucune simplification à attendre de vouloir déroger à la règle d’assiette forfaitaire. Une bonne façon d’identifier ces cas est de savoir si la CSG est également basée sur une assiette forfaitaire ou si elle est assise sur une rémunération brute observée. ● les taux spécifiques de contribution à la retraite complémentaire (Agirc-Arrco) qui offrent des prestations plus élevées aux salariés des entreprises qui contribuent plus au financement de la retraite complémentaire. Cela implique effectivement une certaine complexité pour l’application de ces taux plus élevés, mais dans l’architecture d’un système de protection sociale avec une part contributive, il s’agit d’une complexité justifiée. ● les taux spécifiques pour accident du travail (AT-MP) : les taux varient selon la taille de l’entreprise et la sinistralité du secteur (ou de l’entreprise pour les grandes entreprises). Il s’agit effectivement d’un système complexe mais dont la justification est d’inciter les entreprises à prendre les mesures nécessaires pour la réduction des accidents du travail. Si l’on peut discuter de la façon la plus efficace pour mesurer ces mesures d’incitation, le principe reste justifié par les gains attendus en termes de prévention.
+- les cas d’assiettes forfaitaires qui viennent simplifier le calcul des cotisations car il n’existe pas de mesures de la rémunération bien définie. Il s’agit de cas finalement très limités pour lesquels il n’existe aucune mesure du salaire ou de la rémunération brute (pourboire, etc.). Dans ces cas-là bien spécifiques, il n’y a aucune simplification à attendre de vouloir déroger à la règle d’assiette forfaitaire. Une bonne façon d’identifier ces cas est de savoir si la CSG est également basée sur une assiette forfaitaire ou si elle est assise sur une rémunération brute observée.
+- les taux spécifiques de contribution à la retraite complémentaire (Agirc-Arrco) qui offrent des prestations plus élevées aux salariés des entreprises qui contribuent plus au financement de la retraite complémentaire. Cela implique effectivement une certaine complexité pour l’application de ces taux plus élevés, mais dans l’architecture d’un système de protection sociale avec une part contributive, il s’agit d’une complexité justifiée.
+- les taux spécifiques pour accident du travail (AT-MP) : les taux varient selon la taille de l’entreprise et la sinistralité du secteur (ou de l’entreprise pour les grandes entreprises). Il s’agit effectivement d’un système complexe mais dont la justification est d’inciter les entreprises à prendre les mesures nécessaires pour la réduction des accidents du travail. Si l’on peut discuter de la façon la plus efficace pour mesurer ces mesures d’incitation, le principe reste justifié par les gains attendus en termes de prévention.
 
 De façon générale, des taux différenciés pour des cotisations sociales contributives, permettant de rendre compte des préférences différentes que différentes professions, ou entreprises, souhaitent comme niveau de cotisations (et donc de prestations) sont tout à fait justifiés dans le cadre d’un système en partie contributif. Les différences de taux d’imposition pour le financement de prestations universelles ou de prestations non-contributives ne devraient pas, elles, être maintenues.
 
@@ -8234,7 +8291,9 @@ Cette réforme ne serait cependant pas une réforme communale, mais une réforme
 
 Il est possible de mettre en œuvre la réforme suivant trois variantes et de calculer pour chacune, par commune, le rendement fiscal d’une hausse d’un point de pourcentage du taux de la composante communale de la taxe foncière, selon que la réforme est appliquée :
 
-● À tous les ménages (scénario 1). Elle génère alors 455 M€ de recettes. ● À tous les ménages mais avec un dégrèvement linéaire pour les biens acquis dans une fenêtre de cinq ans (ceux de l’année précédente à la réforme étant totalement exonérés, ceux acquéreurs deux ans avant étant exonérés à 80 %, etc.) (scénario 2). Les recettes attendues s’élèvent alors à 400 M€. ● À tous les ménages mais avec exonération totale pour les biens acquis dans une fenêtre de cinq ans (scénario 3), pour des recettes de 363 M€.
+- À tous les ménages (scénario 1). Elle génère alors 455 M€ de recettes.
+- À tous les ménages mais avec un dégrèvement linéaire pour les biens acquis dans une fenêtre de cinq ans (ceux de l’année précédente à la réforme étant totalement exonérés, ceux acquéreurs deux ans avant étant exonérés à 80 %, etc.) (scénario 2). Les recettes attendues s’élèvent alors à 400 M€.
+- À tous les ménages mais avec exonération totale pour les biens acquis dans une fenêtre de cinq ans (scénario 3), pour des recettes de 363 M€.
 
 Dans chaque scénario, la recette correspondante à ce point est ensuite rapportée au versement mobilité de la commune et permet d’estimer le nombre de points de taxe foncière supplémentaire nécessaire à ce basculement du versement mobilité. Comme le taux de rendement de la taxe foncière sur la valeur de marché est notoirement faible, le nombre de points de taxe foncière nécessaires est forcément plus élevé que si l’on raisonnait en points de taxe foncière rapportée à la valeur immobilière. Ainsi, si l’on rapporte le montant de versement mobilité à basculer (5 Md€) aux 455 M€ que rapportent chaque point de pourcentage de taxe communale supplémentaire, c’est une moyenne de l’ordre de 10 points de taxe communale qu’il faut prélever, soit deux points supplémentaires par année si la réforme s’étend sur 5 ans. En revanche, rapportée à la valeur immobilière, les 5 Md€ de versement mobilité à basculer ne représentent que 0,85 % de cette valeur à prélever sur 5 ans, soit une augmentation de 0,17 % de la valeur chaque année.
 

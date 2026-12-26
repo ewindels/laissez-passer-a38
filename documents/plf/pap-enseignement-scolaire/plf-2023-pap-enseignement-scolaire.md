@@ -8691,13 +8691,13 @@ L’État prend en charge la rémunération des maîtres d’internat et des sur
 
 Cette enveloppe va permettre de financer les deux dispositifs suivants :
 
-##### – Comités d’éducation à la santé et à la citoyenneté : 1 020 000 €
+- Comités d’éducation à la santé et à la citoyenneté : 1 020 000 €
 
 Créés par la circulaire n° 98-108 du 1er juillet 1998, les comités d’éducation à la santé et à la citoyenneté (CESC) présidés par les chefs d’établissement et associant notamment les membres de la communauté éducative, définissent et mettent en œuvre l’éducation préventive en matière de conduites à risques et de dépendances. Le décret n°  2005-1145 du 9 septembre 2005 inscrit le CESC dans la politique éducative de tous les établissements.
 
 Les crédits consacrés aux CESC permettent de financer des actions d’information, la diffusion de brochures, de supports pédagogiques et des frais de fonctionnement.
 
-##### – Fonds de vie lycéenne : 2 500 000 €
+##### Fonds de vie lycéenne : 2 500 000 €
 
 Institué dans chaque lycée, le fonds de vie lycéenne (FVL) permet de soutenir les initiatives des élèves dans l’animation de leur établissement. En application de la circulaire n° 2014-092 du 16 juillet 2014 relative à la vie lycéenne visant à redynamiser l’engagement et la participation des lycéens au sein de l’établissement, l’engagement des élèves est favorisé notamment par le déploiement des orientations suivantes :
 
@@ -9273,13 +9273,13 @@ A compter de l’année scolaire 2023-2024, les moyens dédiés au FSDAP, qui ne
 
 ##### Subventions aux associations assurant la mise en œuvre de politiques éducatives : 61 333 015 €
 
-##### – Les conventions pluriannuelles d’objectifs (CPO) : 54 588 000 €
+- Les conventions pluriannuelles d’objectifs (CPO) : 54 588 000 €
 
 Des conventions pluriannuelles d’objectifs (CPO) lient le ministère à certaines associations menant des actions en complémentarité de l’enseignement public. Ces actions s’inscrivent dans les objectifs des politiques publiques conduites par le MENJ et portent principalement sur les domaines suivants : apprentissage de la citoyenneté, accompagnement éducatif, actions en faveur de publics à besoin éducatif particulier, actions de formation notamment en faveur des enseignants. Ces associations sont des partenaires directs de diverses priorités ministérielles dont la scolarisation des élèves handicapés, la lutte contre le décrochage et la réforme des rythmes scolaires.
 
 En 2022, les conventions pluriannuelles d’objectifs, arrivées à échéance fin 2021, ont fait l’objet d’un renouvellement. Il s’agit de : Agir Tous pour la Dignité Quart-Monde (ATD Quart-Monde), le Mouvement Français pour le planning familial (MFPF), la fédération de parents d’élèves de l’enseignement public (FPEEP), l’Union Nationale des Jeunesses musicales de France (UNJMF), SOS Racisme, Jets d’Encre, La Main à La Pâte (LAMAP) et l’Union Nationale du Sport Scolaire (UNSS).
 
-##### – Les autres associations, les groupements d’intérêt public et établissements publics : 6 745 015 €
+- Les autres associations, les groupements d’intérêt public et établissements publics : 6 745 015 €
 
 Cette dotation permet, entre autres, d’assurer un appui financier plus ponctuel à diverses associations ou établissements dont les actions s’inscrivent dans les objectifs des politiques publiques conduites par le ministère.
 
@@ -14575,7 +14575,7 @@ Les crédits d’action sociale, inscrits sur le titre 3, représentent 72 733�
 
 - aux aides en faveur des agents au travers, notamment, de subventions versées à des associations ou mutuelles qui interviennent dans le domaine de l’action sociale (27 633 629 € en AE et 18 733 629 € en CP) ;
 
-##### – à la réservation de logements sociaux (13 100 000 € en AE et en CP, dont 800 000 € pour l’administration centrale) ;
+- à la réservation de logements sociaux (13 100 000 € en AE et en CP, dont 800 000 € pour l’administration centrale) ;
 
 - à l’accompagnement des personnels en situation de handicap (2 000 000 € en AE et 2 000 000 € en CP).
 

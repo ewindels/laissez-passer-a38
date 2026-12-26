@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -435,7 +441,7 @@ Le programme 175 « Patrimoines » finance les politiques publiques destinées �
 
 Après la baisse importante de la fréquentation constatée en 2016, à la suite des attentats qui avaient frappé la France, 2018 confirme le retour, amorcé dès 2017, du public dans les musées et monuments nationaux. L’année 2018 enregistre même un niveau record de fréquentation :
 
-### • la fréquentation totale des institutions patrimoniales et architecturales, avec 46,2 millions de visites, enregistre une progression de 8 % par rapport à 2017 ;
+- la fréquentation totale des institutions patrimoniales et architecturales, avec 46,2 millions de visites, enregistre une progression de 8 % par rapport à 2017 ;
 
 <!-- p. 21 -->
 <!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 21 -->
@@ -1747,11 +1753,11 @@ Initialement prévus en « transferts aux autres collectivités » à hauteur de
 
 L’écart avec la LFI s’explique principalement par une fongibilité de ces crédits en fonctionnement.
 
-### • Crédits centraux : 0,86 M€ en AE et 0,87 M€ en CP
+### Crédits centraux : 0,86 M€ en AE et 0,87 M€ en CP
 
 Les crédits centraux concernent principalement la rubrique « transfert aux autres collectivités » à hauteur de 0,62 M€ en AE et 0,63 M€ en CP, mais également la rubrique « transferts aux entreprises » à hauteur de 0,24 M€ en AE=CP.
 
-### • Crédits déconcentrés : 8,37 M€ en AE et 7,77 M€ en CP
+### Crédits déconcentrés : 8,37 M€ en AE et 7,77 M€ en CP
 
 Transferts aux ménages : 0,57 M€ en AE et 0,61 M€ en CP Ces crédits ont participé au soutien d’études et de travaux engagés par des particuliers aux abords des espaces protégés.
 
@@ -7096,7 +7102,7 @@ Les dépenses déconcentrées d’intervention en investissement ont été exéc
 
 Comme pour l’action 01, la moindre exécution s’explique principalement par le fait que l’État n’exerce pas la maîtrise d’ouvrage sur les opérations d’investissement déconcentrées. Le suivi des calendriers de réalisation des travaux ainsi que l’engagement et les paiements des subventions qui en découlent, connaissent de ce fait une forte variabilité. Cette situation s’est accrue en 2018 avec les difficultés financières rencontrées par certaines collectivités et le retard dans les prises de décisions pour finaliser le tour de table financier concernant le lancement de certains projets.
 
-### • Crédits consommés dans le cadre du CPER
+### Crédits consommés dans le cadre du CPER
 
 La consommation des crédits CPER s’est élevée à 2,24 M€ en AE et 2 M€ en CP, contre une prévision de 3,85 M€ en AE et 1,73 M€ en CP.
 
@@ -7106,7 +7112,7 @@ Dans le cadre des précédents contrats de projets État-Région (2007-2014), le
 
 Dans le cadre des actuels contrats de plans État-Région (2015-2020), la consommation de 2,24 M€ en AE et de 0,63 M€ en CP a majoritairement été utilisée pour les réserves du FRAC Île-de-France à Romainville, mais aussi pour le Centre régional de la photographie (CRP) à Douchy-les-Mines dans les Hauts-de-France et le centre d’art contemporain, espace Gantner en Bourgogne Franche-Comté.
 
-### • Crédits consommés hors CPER
+### Crédits consommés hors CPER
 
 La consommation de ces crédits s’est élevée à 2,66 M€ en AE et 3,48 M€ en CP contre une prévision en LFI de 4,9 M€ en AE et 4,39 M€ en CP.
 

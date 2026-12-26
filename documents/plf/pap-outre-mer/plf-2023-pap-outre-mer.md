@@ -152,7 +152,7 @@ Les moyens de la mission s’élèvent à 2933 M€ d’AE et 2757 M€ de CP 
 
 Les principaux déterminants de cette forte progression sont les suivants :
 
-##### • l’impact à la hausse des compensations des exonérations de cotisations sociales, au vu des prévisions des organismes de sécurité sociale et sans modification du dispositif (+203 M€ en AE et en CP) ;
+- l’impact à la hausse des compensations des exonérations de cotisations sociales, au vu des prévisions des organismes de sécurité sociale et sans modification du dispositif (+203 M€ en AE et en CP) ;
 
 - la montée en puissance du SMA (+28 M€ d’AE et +35 M€ de CP) ;
 
@@ -347,7 +347,7 @@ Les actions menées par la direction générale des outre-mer à travers le prog
 
 - d’une part, à renforcer la compétitivité des entreprises, par l’application et l’adaptation aux territoires d’outre-mer du pacte de responsabilité et de solidarité ;
 
-##### • d’autre part, à améliorer la qualification professionnelle des actifs ultramarins, notamment des jeunes.
+- d’autre part, à améliorer la qualification professionnelle des actifs ultramarins, notamment des jeunes.
 
 En 2023, les priorités du programme 138 sont les suivantes :
 
@@ -3415,7 +3415,7 @@ L’objet du fonds de secours est double :
 
 ##### DOTATIONS SPÉCIFIQUES (50,47 M€ EN AE ET 60,47 M€ EN CP)
 
-##### • Îles Wallis-et-Futuna (5,76 M€ en AE et en CP)
+##### Îles Wallis-et-Futuna (5,76 M€ en AE et en CP)
 
 Une dotation est versée en section de fonctionnement des budgets des îles Wallis-et-Futuna pour :
 
@@ -3428,23 +3428,23 @@ Une dotation est versée en section de fonctionnement des budgets des îles Wall
 
 - mettre en œuvre la réforme statutaire de la fonction publique territoriale votée en 2022 par l’assemblée territoriale, le surcoût lié à la revalorisation des salaires des fonctionnaires territoriaux est de 5,11 M€ en AE = CP.
 
-##### • Terres australes et antarctiques françaises (TAAF) (4,60 M€ en AE et en CP)
+- Terres australes et antarctiques françaises (TAAF) (4,60 M€ en AE et en CP)
 
 Le statut des TAAF, défini par la loi du 6 août 1955, a été actualisé par la loi n°  2007-224 du 21 février 2007 portant dispositions statutaires et institutionnelles relatives à l’outre-mer, afin de procéder au rattachement des Îles Éparses de l’océan Indien à la collectivité et de préciser le régime législatif du territoire. La collectivité dispose d’un budget provenant de ressources propres (droits de pêche, philatélie, impôts, tourisme, taxes de mouillage, fondations…) complétées par une subvention des ministères de l’Intérieur et de la Transition écologique et solidaire. La participation financière du ministère chargé des outre-mer, prévue par l’article 5 de la loi n° 55-1052 du 6 août 1955 conférant l’autonomie financière à ce territoire, se rapporte spécifiquement au budget de fonctionnement.
 
-##### • Agence de développement économique de Nouvelle-Calédonie (ADECAL) (0,11 M€ en AE et en CP)
+- Agence de développement économique de Nouvelle-Calédonie (ADECAL) (0,11 M€ en AE et en CP)
 
 L’Agence de développement économique de la Nouvelle-Calédonie a été fondée le 20 janvier 1995 par les pouvoirs publiques (l’État, le Gouvernement de la Nouvelle-Calédonie et les trois provinces – Nord, Sud et Îles Loyautés) et bénéficie du soutien des milieux d’affaires qui sont aussi représentés à son conseil d’administration. Elle joue un rôle de plate-forme administrative et financière pour promouvoir le potentiel économique de la Nouvelle-Calédonie, mener à bien des actions telles que le suivi du programme ZoNéCo (pour l’identification et l’évaluation des ressources marines de la zone économique exclusive de la Nouvelle-Calédonie), la gestion de conventions pour la mise en œuvre de la politique d’insertion de la Nouvelle-Calédonie dans la région ainsi que l’aide au développement des relations économiques extérieures.
 
 L’article 9 des statuts de l’ADECAL prévoit que son fonctionnement soit alimenté par une subvention de l’État.
 
-##### • Contrats de Redressement Outre-mer (COROM) (10,00 M€ en CP)
+##### Contrats de Redressement Outre-mer (COROM) (10,00 M€ en CP)
 
 Le dispositif COROM, introduit par amendement à la loi de finances pour 2021 avec une enveloppe de 30 M€ en AE et 10 M€ annuels en CP sur 3 ans, vise à apporter le soutien de l’État auprès des communes ultramarines souhaitant assainir leur situation financière et réduire les délais de paiement de leurs fournisseurs locaux. Les communes, qui signent un contrat de redressement outre-mer, sont accompagnées sur le long terme (appui technique avec envoi d’experts et appui financier), leur permettant de concevoir un pilotage optimisé de leurs finances.
 
 Dans le cadre du PLF 2023, 10 M€ en CP sont prévus pour payer les engagements pris en 2021 et en 2022.
 
-##### • Soutien à la collectivité territoriale de Guyane (40,00 M€ en AE et en CP)
+- Soutien à la collectivité territoriale de Guyane (40,00 M€ en AE et en CP)
 
 La signature d’un accord structurel en 2021 entre l’État et la Collectivité territoriale de Guyane (CTG) prévoit un soutien exceptionnel de l’État à la CTG pour l’aider à rétablir sa capacité d’autofinancement. L’État verse donc une subvention à la collectivité sous réserve du respect d’engagements contractualisés dans l’accord (maîtrise des dépenses de fonctionnement, notamment en matière de ressources humaines, fiabilisation des comptes, respect des délais de paiement).
 

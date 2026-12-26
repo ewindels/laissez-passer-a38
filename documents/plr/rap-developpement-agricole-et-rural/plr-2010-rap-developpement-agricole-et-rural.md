@@ -593,9 +593,7 @@ L’exécution  réelle est de 49 874 140 € en AE et 49 246 351 € en CP. Des
 
 - 49 808 € en AE et 47 318 € en CP pour la Fédération nationale des services de remplacement (FNSR) ;
 
-- 153 055 € en AE et 145 402 € en CP pour Inter Associations de formation collective à la gestion
-
-(Inter-AFOCG) ;
+- 153 055 € en AE et 145 402 € en CP pour Inter Associations de formation collective à la gestion (Inter-AFOCG) ;
 
 - 161 935 € en AE et 156 838 € en CP pour le Mouvement rural de jeunesse chrétienne (MRJC) ;
 
@@ -1132,9 +1130,7 @@ Les crédits de fonctionnement du programme couvrent :
 
 - les frais d'organisation de séminaires techniques dans le champ du développement agricole et rural ;
 
-- les frais de gestion liés à la mise en œuvre par l'ASP des crédits relatifs aux plans professionnels personnalisés
-
-(PPP) prévus dans la convention annuelle afférente ;
+- les frais de gestion liés à la mise en œuvre par l'ASP des crédits relatifs aux plans professionnels personnalisés (PPP) prévus dans la convention annuelle afférente ;
 
 - les frais engagés pour les travaux de contrôle de l'utilisation des crédits réalisés par la DGER ou par le conseil général de l'agriculture, de l'alimentation et des espaces ruraux (CGAAER). A ce titre, la fonction support du programme 776 assure la prise en charge de l’ensemble des frais occasionnés par les contrôles réalisés par le CGAAER sur les actions des deux programmes du CAS DAR ;
 

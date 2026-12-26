@@ -6062,9 +6062,7 @@ Il s'agit de transferts effectués :
 
 - aux établissements d'enseignement supérieur dans le cadre du programme national de formation continue des personnels du ministère pour 1 053 449 € en AE=CP imputés sur la formation continue ;
 
-- au titre de l’appel à projet visant au cofinancement d’actions par le comité d’hygiène et sécurité au travail ministériel
-
-(CHSCTM) pour 104 502 € en AE et 121 149 € en CP imputés sur l’action sanitaire et sociale.
+- au titre de l’appel à projet visant au cofinancement d’actions par le comité d’hygiène et sécurité au travail ministériel (CHSCTM) pour 104 502 € en AE et 121 149 € en CP imputés sur l’action sanitaire et sociale.
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2015 -->

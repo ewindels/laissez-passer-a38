@@ -199,16 +199,16 @@ Comme l’année dernière, la Cour relève que les documents budgétaires ne pe
 
 C / La place du programme 158 au sein de la mission est très modeste (4% des crédits) même si l’indemnisation des victimes de la barbarie constitue une politique très sensible. Ce programme est confié au Premier ministre ce qui en fait une mission interministérielle, partagée entre ce-dernier et le ministre de la défense. Cette répartition est conforme aux préconisations de la Cour qui a rappelé, dans son rapport sur « La mise en œuvre de la LOLF : un bilan pour de nouvelles perspectives »3, que la priorité consiste à ventiler les crédits en fonction des objectifs des politiques publiques et non selon une simple répartition ministérielle. Le programme 158 est destiné à financer trois dispositifs d’indemnisation mis en place par les décrets suivants :
 
-♦ le décret n°99-778 du 10 septembre 1999 instituant une commission pour l’indemnisation des victimes de spoliations intervenues du fait des législations antisémites en vigueur pendant l’occupation. Ce dispositif, préconisé par le rapport de la « mission Mattéoli » de 1999, conduit à indemniser les victimes de spoliations ou leurs ayants droit, sur la base d’une estimation du préjudice subi ;
+- le décret n°99-778 du 10 septembre 1999 instituant une commission pour l’indemnisation des victimes de spoliations intervenues du fait des législations antisémites en vigueur pendant l’occupation. Ce dispositif, préconisé par le rapport de la « mission Mattéoli » de 1999, conduit à indemniser les victimes de spoliations ou leurs ayants droit, sur la base d’une estimation du préjudice subi ;
 
-♦ le décret n°2000-657 du 13 juillet 2000 instituant une mesure de réparation, sous la forme de rentes ou d’un capital, pour les orphelins dont les parents ont été victimes de persécutions antisémites ;
+- le décret n°2000-657 du 13 juillet 2000 instituant une mesure de réparation, sous la forme de rentes ou d’un capital, pour les orphelins dont les parents ont été victimes de persécutions antisémites ;
 
 3Novembre 2011.
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-♦ le décret n°2004-751 du 27 juillet 2004 instituant une aide financière, sous la forme de rentes ou d’un capital, en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d’actes de barbarie durant la Seconde guerre mondiale.
+- le décret n°2004-751 du 27 juillet 2004 instituant une aide financière, sous la forme de rentes ou d’un capital, en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d’actes de barbarie durant la Seconde guerre mondiale.
 
 Concernant les spoliations, après plus de 15 ans de travaux, la CIVS a rempli une grande partie de sa mission et un fléchissement du nombre de demandes enregistrées est constaté. Il faut souligner la confidentialité qui entoure l’instruction de ces différents dispositifs par les services du Premier ministre ce qui, associé à une certaine prudence, ne facilite pas le travail de prévision budgétaire.
 
@@ -302,13 +302,13 @@ Sur la base de ce constat, le ministère a élaboré une autre méthode, basée 
 
 ###### D/ Les économies et les mesures nouvelles
 
-###### ♦ Nouvelles dépenses pérennes
+###### Nouvelles dépenses pérennes
 
 L’ONAC-VG a bénéficié de 2 M€ de crédits supplémentaires en 2016 (25,4 M€) par rapport à 2015 (23,4 M€) au titre de sa subvention d’action sociale, afin de lui permettre de renforcer son soutien aux anciens combattants les plus démunis et les plus isolés, alors que l’extinction du dispositif d’aide différentielle aux conjoints survivants (ADCS), qui a été supprimé à la suite d’une décision du tribunal administratif de Paris, aurait dû diminuer la dépense correspondante. Les conjoints survivants mariés à un grand invalide de guerre bénéficient de la proportionnalité de la majoration spéciale prévue à l’article L52.2 du CPMIVG, en fonction du nombre d’années de soins qu’ils ont prodigués de manière constante à leur conjoint grand invalide. Le seuil de la durée des soins prodigués est abaissé de dix à cinq années. Cette mesure est estimée à 1,9 M€ pour l’année 2016.
 
 Les conjoints et ex-conjoints survivants d’anciens membres des formations supplétives touchés par la forclusion frappant les demandes d’allocation de reconnaissance bénéficient de la levée du dispositif de forclusion. La dépense est estimée à 0,74 M€ pour l’année 2016.
 
-♦ Economies La levée partielle du dispositif de forclusion à l’égard des conjoints et ex-conjoints survivants d’anciens supplétifs a généré une économie de 1,9 M€ en 2016. En effet, ces derniers ne peuvent, depuis lors, bénéficier que de la seule rente annuelle, tandis qu’antérieurement à la forclusion du dispositif, les conjoints et ex conjoints survivants d’anciens supplétifs avaient également le choix d’un capital.
+- Economies La levée partielle du dispositif de forclusion à l’égard des conjoints et ex-conjoints survivants d’anciens supplétifs a généré une économie de 1,9 M€ en 2016. En effet, ces derniers ne peuvent, depuis lors, bénéficier que de la seule rente annuelle, tandis qu’antérieurement à la forclusion du dispositif, les conjoints et ex conjoints survivants d’anciens supplétifs avaient également le choix d’un capital.
 
 La subvention pour charges de service public (SCSP) de l’ONAC-VG est réduite de 0,2 M€, par rapport à la LFI 2015, en raison d’une diminution du nombre des emplois de l’opérateur, pour s’établir à 57,15 M€.
 
@@ -317,11 +317,11 @@ Le programme 158 ne présente pas de mesures d’économie en raison de la parti
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-♦ Evolution tendancielle L’évolution tendancielle des crédits de la mission « Anciens combattants, mémoire et liens avec la Nation » est essentiellement portée par la dette viagère. Ainsi, les crédits relatifs aux pensions militaires d’invalidité (PMI) diminuent de 105 M€ en LFI 2016 par rapport à la LFI 2015 et ceux de la retraite du combattant baissent de 28 M€. Cette diminution sensible des crédits de la dette viagère est la conséquence de la baisse tendancielle des effectifs bénéficiaires.
+- Evolution tendancielle L’évolution tendancielle des crédits de la mission « Anciens combattants, mémoire et liens avec la Nation » est essentiellement portée par la dette viagère. Ainsi, les crédits relatifs aux pensions militaires d’invalidité (PMI) diminuent de 105 M€ en LFI 2016 par rapport à la LFI 2015 et ceux de la retraite du combattant baissent de 28 M€. Cette diminution sensible des crédits de la dette viagère est la conséquence de la baisse tendancielle des effectifs bénéficiaires.
 
-♦ Périmètre et transfert - -4,2 M€ dépenses informatiques - transférés du P167 vers le P212 ; - -0,11 M€ relatifs aux dépenses de communication de la direction du service national (DSN) - transférés du P167 vers le P212 ; - +10,35 M€ concernant la prise en charge des affections présumées imputables au service (APIAS) - transférés du P178 vers le P 169.
+- Périmètre et transfert - -4,2 M€ dépenses informatiques - transférés du P167 vers le P212 ; - -0,11 M€ relatifs aux dépenses de communication de la direction du service national (DSN) - transférés du P167 vers le P212 ; - +10,35 M€ concernant la prise en charge des affections présumées imputables au service (APIAS) - transférés du P178 vers le P 169.
 
-###### ♦ Passage de la LFI 2015 à la LFI 2016
+###### Passage de la LFI 2015 à la LFI 2016
 
 <!-- tableau id=p018-t410 pages=18 -->
 ♦ Passage de la LFI 2015 à la LFI 2016

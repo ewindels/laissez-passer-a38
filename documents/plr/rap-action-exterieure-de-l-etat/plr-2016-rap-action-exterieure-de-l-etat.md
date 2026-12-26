@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -816,7 +822,7 @@ Après une phase de hausse ininterrompue des consultations des fiches « Conseil
 
 En 2016, le MAEDI a poursuivi son action en faveur du traitement des principales crises :
 
-·       Au Moyen-Orient :
+- Au Moyen-Orient :
 
 - maintien de notre appui à la stabilisation de la Libye (question migratoire et lutte contre le terrorisme) ;
 
@@ -828,7 +834,7 @@ En 2016, le MAEDI a poursuivi son action en faveur du traitement des principales
 
 Jordanie.
 
-·       En Amériques et Caraïbes :
+- En Amériques et Caraïbes :
 
 - suivi de l’élection du Président Trump, qui a ouvert une phase de grande incertitude sur les grandes options de politique étrangère comme économiques des États-Unis ;
 
@@ -838,13 +844,13 @@ Jordanie.
 
 2017.
 
-·       En Europe centrale et orientale :
+- En Europe centrale et orientale :
 
 - poursuite du travail en vue de la résolution de la crise ukrainienne dans le cadre du format Normandie, avec une réunion au niveau des chefs d’État le 19 octobre et au niveau ministériel le 29 novembre ;
 
 - après la guerre des quatre jours, au mois d’avril 2016, qui a opposé l’Azerbaïdjan et l’Arménie dans le cadre du conflit pour le contrôle du Haut-Karabagh, intense activité diplomatique au sein du groupe de Minsk, dont la France est l’un des co-présidents, afin de permettre au dialogue d’être renoué entre les parties.
 
-·       En Afrique :
+- En Afrique :
 
 - attention vigilante portée aux processus électoraux, qui sont autant d’opportunités de marquer les progrès de l’apprentissage démocratique sur le continent (cas du Ghana, de la République centrafricaine, de la Gambie ou de la Somalie), ou de mesurer les difficultés restant à surmonter (Burundi, Congo, Gabon, République démocratique du Congo) ;
 
@@ -913,25 +919,17 @@ En 2016, la direction NUOI a porté une attention particulière aux événements
 
 - 2e session de l’Assemblée des Nations Unies pour l’environnement en juin 2016 ;
 
-- la lutte contre l’impunité pour les crimes commis en Syrie et la protection des victimes de violences ethniques et
-
-religieuses au Moyen-Orient ;
+- la lutte contre l’impunité pour les crimes commis en Syrie et la protection des victimes de violences ethniques et religieuses au Moyen-Orient ;
 
 - l’ensemble des négociations de gestion de crise dans le cadre du Conseil de sécurité et du Conseil des droits de l’Homme (Mali, République centrafricaine, Syrie, Irak, Iran, Ukraine, Libye, Proche-Orient, Yémen, Somalie, République démocratique du Congo, Burundi, Soudan, Soudan du Sud). Les principales réformes apportées au fonctionnement et à l’architecture des organisations internationales :
 
 - préparation de la candidature de la France à sa réélection au Conseil des droits de l’homme en 2017, pour 2018-2020 ;
 
-- mise à la signature des États membres des Nations Unies d'une déclaration de soutien à l'initiative française sur
+- mise à la signature des États membres des Nations Unies d'une déclaration de soutien à l'initiative française sur l’encadrement du veto lors de la 70e Assemblée générale des Nations Unies (AGNU) ; organisation d'un événement de haut niveau lors de la semaine ministérielle de la 70e AGNU ;
 
-l’encadrement du veto lors de la 70e Assemblée générale des Nations Unies (AGNU) ; organisation d'un événement de haut niveau lors de la semaine ministérielle de la 70e AGNU ;
+- rationalisation du système de développement des Nations Unies pour une mise en œuvre efficace des objectifs du développement durable (« agenda post-2030 ») ;
 
-- rationalisation du système de développement des Nations Unies pour une mise en œuvre efficace des objectifs du
-
-développement durable (« agenda post-2030 ») ;
-
-- achèvement des travaux du Tribunal pénal international pour l’ex-Yougoslavie (TPIY), et du Tribunal pénal international
-
-pour le Rwanda (TPIR).
+- achèvement des travaux du Tribunal pénal international pour l’ex-Yougoslavie (TPIY), et du Tribunal pénal international pour le Rwanda (TPIR).
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
@@ -1559,12 +1557,13 @@ Le programme 105 a, par ailleurs, fait l'objet d'annulations de crédits à haut
 
 S'agissant du titre 2, les mouvements en gestion ont totalisé un montant de 27,53 M€ pour le programme 105 : Les transferts entrants se sont élevés à 1,5 M€, soit :
 
-– le décret n°2016-674 portant transfert de crédits du P148 "Fonction Publique" vers le P105 au titre de l'apprentissage dans la fonction publique de l'Etat pour un montant en titre 2 de 0,03 M€ ; – le décret n°2016-1423 portant transfert de crédits du P212 "Soutien de la politique de défense" vers le P105 pour la rémunération des personnels du ministère de la Défense à l’étranger pour un montant en titre 2 de 0,56 M€ ;
+- le décret n°2016-674 portant transfert de crédits du P148 "Fonction Publique" vers le P105 au titre de l'apprentissage dans la fonction publique de l'Etat pour un montant en titre 2 de 0,03 M€ ;
+- le décret n°2016-1423 portant transfert de crédits du P212 "Soutien de la politique de défense" vers le P105 pour la rémunération des personnels du ministère de la Défense à l’étranger pour un montant en titre 2 de 0,56 M€ ;
 
 <!-- p. 47 -->
 <!-- entete-page: PLR 2016 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 47 -->
 
-– le décret n°2016-1600 portant transfert de crédits du P176 "Police nationale" vers le P105 pour la mise en place de conseillers sécurité intérieure (CSI) pour un montant en titre 2 de 0,90 M€.
+- le décret n°2016-1600 portant transfert de crédits du P176 "Police nationale" vers le P105 pour la mise en place de conseillers sécurité intérieure (CSI) pour un montant en titre 2 de 0,90 M€.
 
 Le programme a par ailleurs fait l’objet d’ouvertures de crédits à hauteur de 26,03 M€ par décret d’avance, permettant notamment de couvrir une partie de la perte au change-prix des rémunérations des personnels expatriés, ainsi que la perte au change des rémunérations des agents de droit local.
 
@@ -2397,9 +2396,7 @@ Consommation AE : 2,26 M€ Consommation CP : 2,28 M€
 
 Crédits d’intervention destinés au Cabinet du ministre : 0,95 M€ en AE et CP. La dotation du cabinet du ministre consacrée aux subventions à des associations s'élevait à 0,73 M€. Quatre grands domaines d’intervention ont caractérisé la politique de subvention du cabinet :
 
-- le renforcement de l’action diplomatique de la France dans le cadre de relations bilatérales ou multilatérales
-
-(0,44 M€ dont 0,13 M€ délégués aux postes dans le cadre de subventions à des ONG basées hors de France) ;
+- le renforcement de l’action diplomatique de la France dans le cadre de relations bilatérales ou multilatérales (0,44 M€ dont 0,13 M€ délégués aux postes dans le cadre de subventions à des ONG basées hors de France) ;
 
 - les associations représentatives des Français de l’étranger (0,21 M€) ;
 
@@ -3455,7 +3452,7 @@ L’objectif de la politique culturelle et d’influence à l’étranger est de
 
 En 2016, la stratégie française d’influence, portée par la direction générale de la mondialisation, de la culture, de l’enseignement et du développement international (DGM), a suivi les orientations suivantes :
 
-### • L’enseignement français à l’étranger
+### L’enseignement français à l’étranger
 
 Cette politique est mise en œuvre et coordonnée par l’agence pour l’enseignement français à l’étranger (AEFE), en partenariat avec le réseau associatif, dont la Mission Laïque Française au premier plan. Une réflexion sur le redéploiement progressif des moyens vers les régions prioritaires pour notre diplomatie et vers les zones de croissance des communautés françaises (émergents asiatiques, pays du Golfe) se poursuit en parallèle d’une réflexion sur l’évolution des réseaux historiques.
 
@@ -3463,7 +3460,7 @@ En offrant un réseau de qualité aux communautés étrangères expatriées et l
 
 En outre, une rencontre a été organisée le 23 novembre 2016 avec la ministre de l’Éducation nationale, de l’Enseignement supérieur et de la Recherche autour des enjeux d’avenir de l’enseignement français à l’étranger. Les deux ministres ont annoncé un renforcement de la formation des personnels exerçant à l’étranger et ont lancé le projet d’une école française numérique à l’étranger. Cette école vise à démultiplier l’influence du réseau culturel et scolaire et à structurer à l’international la filière française du numérique éducatif.
 
-### • La langue française à travers le monde
+### La langue française à travers le monde
 
 Les actions visent l’accroissement de la mobilité dans l’espace francophone et le renforcement de l’enseignement du français, en particulier à travers la valorisation du bilinguisme francophone, la mise en place d’une stratégie sur le numérique éducatif et un appui à l’accès aux médias francophones. Cette politique est menée par le réseau culturel français à l’étranger, composé de  98 instituts français et leurs 132 annexes et 375 alliances françaises « conventionnées » avec le MAEDI (c'est à dire bénéficiant d’un soutien financier ou de mises à disposition de personnel. Ce réseau culturel forme chaque année environ un million d’apprenants de français (donnée juin 2016).
 
@@ -3476,7 +3473,7 @@ Le ministère promeut également l’usage de la langue française dans les inst
 
 La promotion du français dans la vie économique internationale se poursuit. Outre le développement du français professionnel et des certifications de français à visée professionnelle avec l’Institut français et la Chambre de Commerce et d’Industrie de Paris – Île-de-France, on soulignera l’accent mis sur la promotion du tourisme linguistique en France grâce à l’application mobile « Immersion France », lancée début 2016 et développée par Campus France en français et en anglais. Ce secteur porteur représente 2600 emplois en France et générant 115 M€ de chiffre d’affaires annuel direct.
 
-### • Attractivité universitaire et du rayonnement scientifique de la France
+- Attractivité universitaire et du rayonnement scientifique de la France
 
 Les actions menées visent à concilier le soutien à l’internationalisation de notre enseignement supérieur, les intérêts de notre économie et nos objectifs de rayonnement, de coopération et d'aide au développement. En 2016, l’attractivité de la France pour les étudiants et chercheurs étrangers (309 600 étudiants étrangers présents en France) est en progression absolue (+3,6 % sur un an) mais en retrait relatif. Dans un contexte de concurrence internationale accrue, la France perd une place et devient la 4 e destination mondiale des étudiants internationaux, derrière l’Australie.
 
@@ -3497,11 +3494,11 @@ Dans le domaine scientifique, le ministère s’est attaché à consolider le co
 <!-- p. 94 -->
 <!-- entete-page: 94 Diplomatie culturelle et d'influence Programme n° 185 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
-### • La préservation du patrimoine et la lutte contre le trafic illicite des biens culturels
+- La préservation du patrimoine et la lutte contre le trafic illicite des biens culturels
 
 Le ministère continue de développer son action dans ces domaines. Il soutient l’échange d’expertise, contribue à l’élaboration d’un cadre juridique international adapté et sensibilise les pays dont le patrimoine est en danger. Il a ainsi soutenu des actions de sauvegarde du patrimoine en péril en Irak et en Syrie et contribué à l’élaboration d’une liste rouge des biens culturels en danger dans les Balkans. Il poursuit, par le biais de la commission des fouilles, son soutien à 154 missions archéologiques sur les cinq continents. L’année 2016 a particulièrement été marquée par l’organisation, par la France et les Émirats arabes unis, de la conférence internationale d’Abou Dhabi sur la protection du patrimoine dans les situations de conflit. Première conférence internationale sur le sujet, elle a réuni à la fois des chefs d’État et de gouvernement, des organisations internationales et des experts mondialement reconnus, sur la base de la réflexion conduite depuis trois ans sur la protection du patrimoine en péril dans le contexte actuel des conflits armés et de la lutte contre le terrorisme – avec notamment le rapport du Président du Louvre au Président de la République en novembre 2015. Deux initiatives ont été formalisées à Abou Dhabi : d'une part, la création d’un fonds financier international, d'autre part, un réseau international de refuges. Elles marquent le début d’un processus qui requiert la mobilisation des administrations publiques, et celle des autres acteurs publics et privés réunis à Abou Dhabi.
 
-### • La promotion de l’influence culturelle et intellectuelle de la France
+- La promotion de l’influence culturelle et intellectuelle de la France
 
 Dans un contexte mondialisé très concurrentiel, l’action du MAEDI en faveur de la promotion de la création française et de nos industries culturelles et créatives (ICC) à l’étranger s'appuie principalement sur les réseaux d'instituts français et d'alliances françaises. Il s’articule étroitement avec la politique menée dans ce domaine par le ministère de la culture et de la communication (MCC). En dialogue permanent avec les acteurs institutionnels et professionnels de la culture français engagés à l’international, le MAEDI participe notamment via ses attachés spécialisés (arts visuels, spectacle vivant, livre, audiovisuel) à la définition de stratégies à l’international dans tous les secteurs artistiques afin de renforcer la présence française sur les marchés les plus porteurs et prescripteurs, mais également de soutenir l’attractivité artistique de la France, la défense et à la promotion des auteurs et de la création dans le cadre de la diplomatie par le droit.
 
@@ -3516,11 +3513,11 @@ L’IF met en œuvre, en lien avec les postes et les partenaires extérieurs, le
 
 Enfin, l’Institut français a poursuivi sa politique à destination des professionnels étrangers (résidences d’artistes à la Cité internationale des arts, invitation à des rencontres professionnelles) et à destination des jeunes personnalités d’avenir (programmes CultureLab, LabCitoyen et SafirLab).
 
-### • Les objectifs de développement durable et la préservation des biens publics mondiaux (environnement, santé, éducation, stabilité financière et économique, sécurité alimentaire, diffusion de la connaissance, égalité femmes/hommes)
+- Les objectifs de développement durable et la préservation des biens publics mondiaux (environnement, santé, éducation, stabilité financière et économique, sécurité alimentaire, diffusion de la connaissance, égalité femmes/hommes)
 
 Le programme 185 finance des « tickets d'entrée » dans des plateformes thématiques qui servent de levier pour faire valoir les positions françaises, comme des actions de présentation de l’approche française lors des débats sur ces sujets dans les enceintes internationales et auprès des pays partenaires (participation à des forums, campagnes de mobilisation sur les problématiques environnementales, formations, etc.). Ces actions permettent de diffuser les orientations stratégiques en matière d'aide publique au développement (APD) ainsi que les projets et les programmes opérationnels de ce champ, en lien avec les acteurs de la société civile et les organisations internationales pertinentes.
 
-### • La diplomatie économique et touristique
+### La diplomatie économique et touristique
 
 L’année 2016 a été marquée par la poursuite des efforts vers une plus grande lisibilité de la chaîne de l’export, au travers notamment de la signature de plusieurs conventions entre les acteurs privés et/ou publics de l’export. Ainsi, Business France (BF), CCI France et CCI France International ont signé un accord le 11 mars 2015 qui vise à fluidifier et clarifier les tâches entre ces 3 acteurs. Des déclinaisons à l’étranger ont abouti au 31 décembre 2016 à la signature de 49 conventions entre les bureaux Business France à l’étranger et les Chambres de commerce et d’industrie française à l’international (CCIFI). Plusieurs autres conventions ont été conclues en 2016 afin d’optimiser le soutien aux PME-ETI (État/BF/CNCCEF le 11 mars 2015 ; CNCCEF/MEDEF/MEDEF International le 30 août 2016 ; CNCCEF, CCI International, CCI France international le 6 octobre 2016 ; BF/OSCI le 2 novembre 2016, etc.).
 
@@ -4203,7 +4200,9 @@ Le passage du PLF 2016 à la LFI 2016 tient compte des amendements parlementaire
 
 En 2016, le P185 a obtenu un total de reports de crédits de 3 967 357 € en AE et de 4 561 004 € en CP, dont la décomposition s’établit comme suit :
 
-– 690 050 € en AE = CP de crédits ADP relatifs à la location d’établissements culturels et d’enseignement à l’étranger ; – 129 980 € en AE=CP de fonds de concours ; – 3 147 327 € en AE et 3 740 974 € en CP de crédits hors fonds de concours, dont 3 M€ sur le paiement des bourses à Campus France au titre de 2015.
+- 690 050 € en AE = CP de crédits ADP relatifs à la location d’établissements culturels et d’enseignement à l’étranger ;
+- 129 980 € en AE=CP de fonds de concours ;
+- 3 147 327 € en AE et 3 740 974 € en CP de crédits hors fonds de concours, dont 3 M€ sur le paiement des bourses à Campus France au titre de 2015.
 
 Le décret d'avance du 2 juin 2016 a annulé 5 000 000 € en AE et CP sur les crédits ouverts au titre des bourses.
 
@@ -4417,7 +4416,9 @@ En 2016, le GVT positif (ou effet de carrière) s’est traduit par une augmenta
 
 Le rebasage de dépenses au profil atypique hors GIPA s'établit respectivement à -0,49 M€ (dont 0,85 M€ au titre du CET) pour l'ensemble des programmes du périmètre ministériel et -0,01 M€ (dont 0,03 M€ au titre du CET) pour le programme 185. La ligne "Autres" regroupe le rebasage des indus sur rémunérations sur 2016 à hauteur de -0,05 M€. Par ailleurs, les autres facteurs explicatifs de variation de la masse salariale hors CAS sont identifiés ci-dessous :
 
-– la perte au change-prix des rémunérations des personnels expatriés enregistrée entre la période de préparation du PLF 2015 en 2014 et la fin de gestion 2015, ainsi que la perte au change des rémunérations des agents de droit local, soit un solde de 1,56 M€ pour le programme 185 ; – la variation des dépenses de la catégorie 23 (prestations sociales et allocations diverses), à hauteur de -0,16 M€ pour l’ensemble des programmes du périmètre ministériel et -0,08 M€ au titre du programme 185 ; – la moindre dépense découlant de la mise en oeuvre de l'indemnité dégressive, qui s'est substituée à l'indemnité exceptionnelle aux termes du décret n° 2015-492 du 29 avril 2015, s'élève à -4,14 M€ pour le ministère et -0,26 M€ pour le programme 185.
+- la perte au change-prix des rémunérations des personnels expatriés enregistrée entre la période de préparation du PLF 2015 en 2014 et la fin de gestion 2015, ainsi que la perte au change des rémunérations des agents de droit local, soit un solde de 1,56 M€ pour le programme 185 ;
+- la variation des dépenses de la catégorie 23 (prestations sociales et allocations diverses), à hauteur de -0,16 M€ pour l’ensemble des programmes du périmètre ministériel et -0,08 M€ au titre du programme 185 ;
+- la moindre dépense découlant de la mise en oeuvre de l'indemnité dégressive, qui s'est substituée à l'indemnité exceptionnelle aux termes du décret n° 2015-492 du 29 avril 2015, s'élève à -4,14 M€ pour le ministère et -0,26 M€ pour le programme 185.
 
 ### COÛTS ENTRÉE-SORTIE
 
@@ -7083,11 +7084,11 @@ Le rebasage de dépenses au profil atypique hors GIPA s'établit respectivement 
 
 Par ailleurs, la ligne « Autres » de la rubrique "Autres variations des dépenses de personnel" regroupe les autres facteurs explicatifs de variation de la masse salariale hors CAS "pensions" identifiés ci-dessous :
 
-– la perte au change-prix des rémunérations des personnels expatriés enregistrée entre la période de préparation du PLF 2016 en 2015 et la fin de gestion 2016, ainsi que la perte au change des rémunérations des agents de droit local, soit un solde de 1,26 M€ pour le programme 151 ;
+- la perte au change-prix des rémunérations des personnels expatriés enregistrée entre la période de préparation du PLF 2016 en 2015 et la fin de gestion 2016, ainsi que la perte au change des rémunérations des agents de droit local, soit un solde de 1,26 M€ pour le programme 151 ;
 
-– la variation des dépenses de la catégorie 23 (prestations sociales et allocations diverses), à hauteur de 0,01 M€ au titre du programme 151 ;
+- la variation des dépenses de la catégorie 23 (prestations sociales et allocations diverses), à hauteur de 0,01 M€ au titre du programme 151 ;
 
-– la moindre dépense découlant de la mise en oeuvre de l'indemnité dégressive, qui s'est substituée à l'indemnité exceptionnelle aux termes du décret n°2015-492 du 29 avril 2015, s'élève à -4,14 M€ pour le ministère et -1,14 M€ pour le programme 151.
+- la moindre dépense découlant de la mise en oeuvre de l'indemnité dégressive, qui s'est substituée à l'indemnité exceptionnelle aux termes du décret n°2015-492 du 29 avril 2015, s'élève à -4,14 M€ pour le ministère et -1,14 M€ pour le programme 151.
 
 La consommation des crédits du titre 2 du programme 151 s'est établie à 100 % des crédits ouverts (LFI ajustée des ouvertures et annulations).
 

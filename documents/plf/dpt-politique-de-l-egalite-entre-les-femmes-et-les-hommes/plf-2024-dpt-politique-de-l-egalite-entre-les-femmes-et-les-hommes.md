@@ -198,13 +198,13 @@ Pour répondre à ces défis, la Première ministre a présenté, avec la minist
 
 ##### Le Plan se décline en 161 mesures réparties en quatre axes prioritaires, qui orientent l’action des ministères sur les prochaines années :
 
-##### • Axe 1 - La lutte contre les violences faites aux femmes ;
+- Axe 1 - La lutte contre les violences faites aux femmes ;
 
-##### • Axe 2 - La santé des femmes ;
+- Axe 2 - La santé des femmes ;
 
-##### • Axe 3 - L’égalité professionnelle et économique ;
+- Axe 3 - L’égalité professionnelle et économique ;
 
-##### • Axe 4 - La culture de l’égalité.
+- Axe 4 - La culture de l’égalité.
 
 ##### La diplomatie féministe, engagement fort des deux quinquennats, a fait l’objet d’une stratégie dédiée, la Stratégie internationale de la France pour l’égalité entre les femmes et les hommes (2018-2022). La deuxième stratégie est en cours d’élaboration.
 
@@ -523,13 +523,13 @@ Enfin, deux nouvelles mesures sur les MSF ont été intégrées au Plan « Tout
 
 En outre, des lois spécifiques ont été adoptées pour renforcer l’action des pouvoirs publics :
 
-##### • Loi du 3 août 2018 renforçant la lutte contre les violences sexuelles et sexistes,
+- Loi du 3 août 2018 renforçant la lutte contre les violences sexuelles et sexistes,
 
-##### • Loi du 1er août 2018 pour la liberté de choisir son avenir professionnel,
+- Loi du 1er août 2018 pour la liberté de choisir son avenir professionnel,
 
-##### • Loi du 28 décembre 2019 visant à agir contre les violences au sein de la famille,
+- Loi du 28 décembre 2019 visant à agir contre les violences au sein de la famille,
 
-##### • Loi du 30 juillet 2020 visant à protéger les victimes de violences conjugales,
+- Loi du 30 juillet 2020 visant à protéger les victimes de violences conjugales,
 
 - Loi du 13 avril 2016, visant à renforcer la lutte contre le système prostitutionnel et accompagner les personnes prostituées, qui décline dans le droit la position abolitionniste de la France adoptée au lendemain de la Seconde Guerre mondiale avec la fermeture des maisons de tolérance, puis la ratification, en 1960, de la convention des Nations Unies pour la répression de la traite des êtres humains et de l’exploitation sexuelle d’autrui. L’Office central pour la répression de la traite des êtres humains (OCRTEH) estime à environ 40 000 le nombre de personnes prostituées en France. Par la loi de 2016, un renforcement de l’accompagnement des personnes prostituées a été mis en œuvre via la création d’un parcours de sortie de la prostitution et d’insertion sociale et professionnelle. L’Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) a, par ailleurs, versé au Programme 137 « Égalité entre les femmes et les hommes » 3,8 M€ en 2023, dans le but de prolonger les actions engagées par les associations nationales et de financer 39 actions sur le plan régional.
 
@@ -6359,7 +6359,7 @@ S’agissant des sous-indicateurs pré existants, les cibles restent identiques 
 
 #### OBJECTIF DPT-84 Faciliter l'insertion sociale des jeunes
 
-— Programme 163 : Jeunesse et vie associative
+- Programme 163 : Jeunesse et vie associative
 
 Le Service Civique contribue à faciliter l’insertion sociale des jeunes et constitue une solution particulièrement adaptée permettant aux volontaires de prendre conscience de leurs acquis et de développer leurs compétences.
 
@@ -9388,7 +9388,12 @@ Le total des cibles est supérieur à 100 % car le sous-indicateur sur l’éga
 
 Sources des données : MEAE – Données budgétaires du tendanciel du P209 ; OCDE – données d’APD (base SNPC). Au moment de la rédaction de ce PAP, seules des données provisoires d’APD 2021 sont disponibles pour le MEAE et l’AFD. Les données d’APD sont extrapolées sur les données budgétaires du tendanciel du P209.
 
-Chaque indicateur se calcule comme suit : 1. Dans les données d’APD, calcul de la part du secteur CICID ou du marqueur CAD dans  : • L’APD en don-projet déclarée par l’AFD • L’APD bilatérale déclarée par le MEAE sur le P209 2. Ces pourcentages sont rapportés aux données du tendanciel du P209, respectivement sur : • Les CP de l’enveloppe « don-projet AFD » (OB 3) • Les CP bilatéraux du P209 déclarés en APD par le MEAE 3. Les montants obtenus sont additionnés pour obtenir le montant total (estimé) des crédits bilatéraux du P209 dirigés vers le secteur CICID et les marqueurs CAD. 4. Calcul de la part de ces montants dirigés vers le secteur CICID et les marqueurs CAD sur l’APD bilatérale du P209 (tendanciel).
+Chaque indicateur se calcule comme suit : 1. Dans les données d’APD, calcul de la part du secteur CICID ou du marqueur CAD dans  :
+
+- L’APD en don-projet déclarée par l’AFD
+- L’APD bilatérale déclarée par le MEAE sur le P209 2. Ces pourcentages sont rapportés aux données du tendanciel du P209, respectivement sur :
+- Les CP de l’enveloppe « don-projet AFD » (OB 3)
+- Les CP bilatéraux du P209 déclarés en APD par le MEAE 3. Les montants obtenus sont additionnés pour obtenir le montant total (estimé) des crédits bilatéraux du P209 dirigés vers le secteur CICID et les marqueurs CAD. 4. Calcul de la part de ces montants dirigés vers le secteur CICID et les marqueurs CAD sur l’APD bilatérale du P209 (tendanciel).
 
 Périmètre : P209. A partir de 2019, le FSD ne finance globalement plus d’aide bilatérale mais en 2020 il a toutefois financé, à titre exceptionnel, une partie de l’aide projet AFD.
 
@@ -9423,7 +9428,10 @@ Sources des données : Commission européenne, DG DEVCO, Unité R1 – Planning
 
 ##### JUSTIFICATION DES CIBLES
 
-Les engagements du 11e Fonds européen de développement (FED) (2014-2020) ont pris fin au 31 décembre 2020. Les versements de 2021 et des années suivantes correspondent ainsi uniquement aux engagements pris jusqu’à fin 2020 et se poursuivront jusqu’à la clôture financière des programmes en cours. On notera néanmoins des incertitudes pesant sur les prévisions de décaissement du FED en 2023 compte-tenu notamment : • de l’intégration, depuis janvier 2021, du FED, ainsi qu’une dizaine d’autres instruments européens de financement de l’aide au développement, dans le nouvel instrument unique de voisinage, de coopération au développement et de coopération internationale de l’Union européenne (NDICI-Europe dans le monde), financé par le budget général de l’UE ; • des réorientations de crédits effectués en 2020 et 2021 en réponse à la crise sanitaire et socio-économique dans les pays d’Afrique, des Caraïbes et du Pacifique (ACP)  ;
+Les engagements du 11e Fonds européen de développement (FED) (2014-2020) ont pris fin au 31 décembre 2020. Les versements de 2021 et des années suivantes correspondent ainsi uniquement aux engagements pris jusqu’à fin 2020 et se poursuivront jusqu’à la clôture financière des programmes en cours. On notera néanmoins des incertitudes pesant sur les prévisions de décaissement du FED en 2023 compte-tenu notamment :
+
+- de l’intégration, depuis janvier 2021, du FED, ainsi qu’une dizaine d’autres instruments européens de financement de l’aide au développement, dans le nouvel instrument unique de voisinage, de coopération au développement et de coopération internationale de l’Union européenne (NDICI-Europe dans le monde), financé par le budget général de l’UE ;
+- des réorientations de crédits effectués en 2020 et 2021 en réponse à la crise sanitaire et socio-économique dans les pays d’Afrique, des Caraïbes et du Pacifique (ACP) ;
 
 - de la décision du Conseil de l’UE du 12 juillet 2022 relative à la mobilisation des fonds désengagés (reliquats mis en réserve durant la mise en œuvre des programmes et ayant vocation à être restitués aux États membres) du 10e et 11e FED (600 M€) pour faire face à la crise de sécurité alimentaire et au choc économique dans les pays ACP à la suite de l’agression de la Russie contre l’Ukraine. Cette décision devrait contribuer à la Mission de résilience alimentaire et agricole (initiative FARM), mentionnée notamment dans les conclusions du Conseil européen des 24-25 mars 2022 et des 30-31 mai 2022 ainsi que dans les conclusions du Conseil du 20 juin 2022 sur la sécurité alimentaire, et visant à soutenir les pays les plus touchés par la crise alimentaire mondiale. Pour la France, la décision du Conseil du 12 juillet 2022 représentera un coût budgétaire total de 135 M€, dont 112 M€ au titre du 10e FED et 23 M€ au titre du 11e FED. Dans ce contexte, nous proposons de maintenir des cibles à un niveau stable pour 2023-2024-2025, correspondantes, à chaque fois, à la moyenne des trois années précédentes.
 

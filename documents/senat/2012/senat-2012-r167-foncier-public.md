@@ -96,7 +96,7 @@ Sénat : 163 et 168 (2012-2013)
 - • Article 11 (Article L. 302-5 du code de la construction et de l’habitation) Transformation de la Société de gestion du patrimoine immobilier des houillères du bassin du Nord et du Pas-de-Calais (SOGINORPA) en société anonyme HLM — p. 72
 <!-- /sommaire -->
 
-• Article 12 (Article L. 302-9-1-2 [nouveau] du code de la construction et de l’habitation  et article L. 111-13 [nouveau] du code de l’urbanisme)  Obligation d’une
+- Article 12 (Article L. 302-9-1-2 [nouveau] du code de la construction et de l’habitation et article L. 111-13 [nouveau] du code de l’urbanisme) Obligation d’une
 
 <!-- p. 5 -->
 <!-- entete-page: - 5 - -->
@@ -329,7 +329,7 @@ Votre rapporteur estime par ailleurs que l’évolution de la typologie des loge
 
 ## Entre 2002 et 2011, on est ainsi passé, hors opérations ANRU, de 56 135 à 116 128 logements sociaux financés ou agréés par an. Pour autant :
 
-## – 48,8 % de cette augmentation est imputable aux prêts locatifs sociaux (PLS) ;
+- 48,8 % de cette augmentation est imputable aux prêts locatifs sociaux (PLS) ;
 
 - le taux de PLS financés est passé de 21,1 % à 35,4 % sur la période.
 
@@ -440,7 +440,7 @@ L’article 10 modifie les règles relatives au taux obligatoire de logements so
 
 - il relève de 20 à 25 % le taux obligatoire de logements sociaux figurant à l’article 55 de la « loi SRU » ;
 
-## – il maintient le taux de 20 % pour les communes situées dans une agglomération ou membres d’un EPCI à fiscalité propre dont la situation du parc de logements ne justifie pas un effort de construction
+- il maintient le taux de 20 % pour les communes situées dans une agglomération ou membres d’un EPCI à fiscalité propre dont la situation du parc de logements ne justifie pas un effort de construction
 
 <!-- p. 19 -->
 <!-- entete-page: - 19 - -->
@@ -505,11 +505,11 @@ I. DES DISPOSITIONS RELATIVES AU GRAND PARIS (ARTICLES 31 ET 32)
 
 L’article 31 modifie la loi relative au Grand Paris1 et comporte trois objectifs :
 
-## – il reporte au 31 décembre 2013 la date limite pour la soumission des contrats de développement territorial (CDT) à enquête publique ;
+- il reporte au 31 décembre 2013 la date limite pour la soumission des contrats de développement territorial (CDT) à enquête publique ;
 
-## – il permet à la région d’Île-de-France et aux départements franciliens d’être signataires de ces CDT ;
+- il permet à la région d’Île-de-France et aux départements franciliens d’être signataires de ces CDT ;
 
-## – il impose la compatibilité de ces CDT avec le schéma directeur de la région d’Île-de-France (SDRIF).
+- il impose la compatibilité de ces CDT avec le schéma directeur de la région d’Île-de-France (SDRIF).
 
 L’article 32 modifie la loi du 15 juin 2011 visant à faciliter la mise en chantier des projets dans les collectivités locales d’Île-de-France2 pour étendre aux documents en cours d’élaboration la dérogation permettant aux élus locaux d’adapter les documents d’urbanisme en révision ou en modification s’ils respectent la loi sur le Grand Paris et le SDRIF.
 
@@ -553,7 +553,7 @@ Conformément aux engagements pris en faveur du développement durable et pour l
 <!-- p. 23 -->
 <!-- entete-page: - 23 - -->
 
-##  Votre rapporteur salue les premières mesures prises par le Gouvernement en matière de logement.
+## Votre rapporteur salue les premières mesures prises par le Gouvernement en matière de logement.
 
 Tout d’abord, le décret du 20 juillet 20121 prévoit un encadrement de l’évolution des loyers à la relocation dans plus d’une trentaine d’agglomérations de l’Hexagone2 et des départements d’outre-mer3. Ce décret limite l’évolution de ces loyers à la variation de l’indice de référence des loyers. Il constitue une réponse à la forte augmentation des loyers à la relocation évoquée précédemment.
 
@@ -574,7 +574,7 @@ Enfin, aux yeux de votre rapporteur, le projet de loi de finances pour 2013 cons
 <!-- p. 24 -->
 <!-- entete-page: - 24 - -->
 
-## – ce texte comprend également des mesures fiscales volontaristes en matière de logement :
+- ce texte comprend également des mesures fiscales volontaristes en matière de logement :
 
 \> l’article 10 aménage le régime d’imposition des plus-values immobilières des cessions de terrains à bâtir, afin de lutter contre la rétention des ressources foncières et de créer un véritable « choc d’offre ». Votre rapporteur salue cette mesure tout en soulignant qu’une fiscalité progressive sur le patrimoine foncier aurait peut-être été plus efficace ;
 
@@ -856,7 +856,7 @@ Le présent article modifie profondément l’article L. 3211-7 du CG3P.
 
 Son 1° a deux objectifs :
 
-## – il précise que la possibilité de décote s’applique aux terrains nus ou bâtis (b) ;
+- il précise que la possibilité de décote s’applique aux terrains nus ou bâtis (b) ;
 
 - il substitue au renvoi à un décret en Conseil d’État s’agissant du plafond de la décote la précision que, pour la part du programme destinée aux logements sociaux, la décote consentie, qui peut atteindre 100 % de la valeur vénale du terrain, est fixée en fonction de la catégorie de ces logements sociaux. Elle prend notamment en compte les circonstances locales liées à la situation du marché foncier et immobilier, à la situation financière de l’acquéreur du terrain, à la proportion et à la typologie des logements sociaux existant sur le territoire de la collectivité concernée et aux conditions financières et techniques de l’opération. La décote ne peut excéder 50 % pour les logements financés en prêts locatifs sociaux (PLS) et pour les logements en accession à la propriété (c).
 
@@ -898,7 +898,7 @@ Enfin, pour les communes qui ne font pas l’objet d’un constat de carence, un
 
 Le nouveau III porte sur la décote elle-même. Il dispose ainsi, reprenant certaines dispositions figurant aux articles R. 3211-13 à R. 3211-17 du CG3P, que :
 
-## – l’avantage financier résultant de la décote est exclusivement et en totalité répercuté sur le prix de revient des logements locatifs sociaux ;
+- l’avantage financier résultant de la décote est exclusivement et en totalité répercuté sur le prix de revient des logements locatifs sociaux ;
 
 - cette décote est également répercutée dans le prix de cession des logements en accession à la propriété bénéficiant des dispositifs mentionnés au VIII ;
 
@@ -933,7 +933,7 @@ Il précise par ailleurs que :
 
 Le nouveau VI porte sur le contrôle du programme de cessions des terrains publics. Il dispose ainsi que :
 
-## – le préfet de région, assisté du comité régional de l’habitat (CRH), contrôle les conventions mentionnées au IV ;
+- le préfet de région, assisté du comité régional de l’habitat (CRH), contrôle les conventions mentionnées au IV ;
 
 - l’acquéreur d’un terrain rend compte de l’état d’avancement du programme de constructions au CRH ainsi qu’à la commune sur le territoire de laquelle se trouve le terrain concerné, cette obligation prenant fin au jour de la livraison effective du programme de logements ou au jour de résiliation de la convention ;
 
@@ -954,7 +954,7 @@ Le nouveau VIII précise que, pour l’application de cet article L. 3211-7, out
 
 - les résidences sociales conventionnées et les places des centres d’hébergement et de réinsertion sociale (CHRS) (3°) ;
 
-– les résidences de logement pour étudiants conventionnées (4°).
+- les résidences de logement pour étudiants conventionnées (4°).
 
 Sont par ailleurs pris en compte pour le calcul de la décote :
 
@@ -1014,7 +1014,7 @@ La commission mixte paritaire (CMP) avait adopté le texte de l’Assemblée nat
 
 Le présent projet de loi reprend donc le texte de la CMP, sous réserve de quelques modifications, les deux principales étant les suivantes :
 
-## – la décote est désormais plafonnée à 50 % pour les PLS et l’accession à la propriété ;
+- la décote est désormais plafonnée à 50 % pour les PLS et l’accession à la propriété ;
 
 - des dispositions visant à garantir la pérennité de la vocation sociale des logements construits sur les terrains bénéficiant d’une décote ont été introduites (IV du présent article).
 
@@ -1110,7 +1110,7 @@ Outre le fait que l’État se montre ainsi exemplaire et participe à la constr
 <!-- p. 47 -->
 <!-- entete-page: - 47 - -->
 
-## – il permet d’accélérer le rythme de réalisation du programme de mobilisation du foncier public ;
+- il permet d’accélérer le rythme de réalisation du programme de mobilisation du foncier public ;
 
 - il permet de réduire le coût de revient des opérations de construction de logement social et ainsi d’améliorer l’équilibre financier des opérations concernées ;
 
@@ -1166,7 +1166,7 @@ L’article L. 2141-16 du code précité précise que les biens immobiliers dét
 
 L’article L. 4316-2 précise que lorsque des éléments du domaine public fluvial dont la gestion est confiée à VNF sont vendus, le produit de leur vente est acquis à l’établissement.
 
-##  L’article 141 de la loi de finances rectificative pour 20061
+## L’article 141 de la loi de finances rectificative pour 20061
 
 dispose que des ensembles d’actifs immobiliers appartenant à l’État ou à ses établissements publics peuvent être transférés en pleine propriété à une société détenue par l’État chargée d’en assurer la valorisation dans des conditions adaptées à leurs caractéristiques particulières, pour un montant égal à leur valeur nette comptable ou, à défaut, à leur valeur évaluée par le ministre chargé des domaines.
 
@@ -1438,7 +1438,7 @@ L’article L. 642-9 dispose ainsi que :
 
 ## L’article L. 642-10 indique que, dans un délai de deux mois à compter de la notification, le titulaire du droit d’usage sur les locaux peut faire connaître au préfet :
 
-## – son accord ou son opposition (1°) ;
+- son accord ou son opposition (1°) ;
 
 - son intention de mettre fin à la vacance dans un délai de trois mois au plus à compter de la notification (2°) ;
 
@@ -1448,9 +1448,9 @@ L’article L. 642-11 dispose que, à compter de la réponse du titulaire du dro
 
 - un arrêté de réquisition motivé désignant l’attributaire et indiquant la durée de la réquisition (1°) ;
 
-## – un accord sur un échéancier de travaux (2°) ;
+- un accord sur un échéancier de travaux (2°) ;
 
-## – l’abandon de la procédure (3°).
+- l’abandon de la procédure (3°).
 
 <!-- p. 60 -->
 <!-- entete-page: - 60 - -->
@@ -1506,7 +1506,7 @@ Ce même article précise par ailleurs que :
 
 - la décision d’aliéner est prise par l’organisme propriétaire. Elle ne peut porter sur des logements et immeubles insuffisamment entretenus et ne doit pas avoir pour effet de réduire de manière excessive le parc de logements locatifs sociaux existant sur le territoire de la commune (ou de l’agglomération) concernée (alinéa 2) ;
 
-## – la décision d’aliéner est transmise au préfet de département. Ce dernier consulte la commune d’implantation ainsi que les collectivités publiques qui ont accordé leur garantie aux emprunts contractés pour la
+- la décision d’aliéner est transmise au préfet de département. Ce dernier consulte la commune d’implantation ainsi que les collectivités publiques qui ont accordé leur garantie aux emprunts contractés pour la
 
 <!-- p. 62 -->
 <!-- entete-page: - 62 - -->
@@ -1529,7 +1529,7 @@ Son 3° allonge en conséquence de deux à quatre mois le délai au terme duquel
 
 ## Son 4° introduit une procédure spécifique en cas de désaccord entre la commune concernée et le préfet :
 
-## – la décision d’aliéner n’est alors exécutoire qu’après autorisation par le ministre chargé du logement ;
+- la décision d’aliéner n’est alors exécutoire qu’après autorisation par le ministre chargé du logement ;
 
 - le préfet informe la commune et l’organisme propriétaire de la transmission de la décision d’aliéner au ministre ;
 
@@ -1592,13 +1592,13 @@ Ces dispositions ne s’appliquent cependant pas :
 
 Ce même article L. 302-5 précise ensuite les logements locatifs sociaux retenus pour le décompte des 20 %. Il s’agit des logements suivants :
 
-## – les logements locatifs sociaux conventionnés (1° et 2°) ;
+- les logements locatifs sociaux conventionnés (1° et 2°) ;
 
 - les logements appartenant aux sociétés d’économie mixte (SEM) des départements d’outre-mer (DOM), à l’Entreprise minière et chimique et aux sociétés à participation majoritaire de cette entreprise, aux houillères de bassin, aux sociétés à participation majoritaire de ces dernières ainsi qu’aux sociétés à participation majoritaire des Charbonnages de France et à l’établissement public de gestion immobilière du Nord-Pas-de-Calais (EPINORPA - 3°) ;
 
 - les logements ou les lits des logements-foyers de personnes âgées, de personnes handicapées, de jeunes travailleurs, de travailleurs migrants et des résidences sociales conventionnées ainsi que les places des centres d’hébergement et de réinsertion sociale (CHRS) (4°) ;
 
-## – pour une période de cinq ans, les logements locatifs dont la convention est venue à expiration (alinéa 9)1 ;
+- pour une période de cinq ans, les logements locatifs dont la convention est venue à expiration (alinéa 9)1 ;
 
 - les logements financés par l’État ou les collectivités locales occupés à titre gratuit, à l’exception des logements de fonction, ou donnés à leur occupant ou acquis par d’anciens supplétifs de l’armée française en Algérie ou assimilés, grâce à une subvention accordée par l’État au titre des lois d’indemnisation les concernant (alinéa 10)2.
 
@@ -1612,7 +1612,7 @@ Son 1° en modifie le premier alinéa. Le a procède à plusieurs modifications 
 
 - il procède à une modification rédactionnelle, en intégrant au sein de cet alinéa les communes entrant dans le champ de l’article 55 au titre de leur appartenance à un EPCI à fiscalité propre ;
 
-## – il relève de 20 à 25 % le taux obligatoire de logements sociaux dans les communes soumises aux dispositions de l’article 55 ;
+- il relève de 20 à 25 % le taux obligatoire de logements sociaux dans les communes soumises aux dispositions de l’article 55 ;
 
 - il procède à une autre modification rédactionnelle.
 
@@ -1758,9 +1758,7 @@ Ce relèvement devrait conduire, d’après les informations communiquées par l
 
 - le relèvement à 25 % du taux obligatoire de logements sociaux dans les « zones tendues » est en effet une nécessité. Cette disposition soutiendra la construction de logements sociaux dans ces zones marquées par de forts besoins : d’après les estimations du Gouvernement, elle conduira à ce que les objectifs de construction dans les communes soumises à l’article 55 seront relevés pour la période triennale 2014-2016 de 66 000 à 187 000 logements2 ;
 
-## – le maintien du taux de 20 % dans les « zones non tendues »3
-
-permet d’affiner le dispositif de l’article 55 en le territorialisant. Il aurait été inopportun de fixer un taux obligatoire de 25 % de logements sociaux sur l’ensemble des communes soumises à l’article 55 ;
+- le maintien du taux de 20 % dans les « zones non tendues »3 permet d’affiner le dispositif de l’article 55 en le territorialisant. Il aurait été inopportun de fixer un taux obligatoire de 25 % de logements sociaux sur l’ensemble des communes soumises à l’article 55 ;
 
 - l’application d’un taux de 20 % dans les communes de plus de 15 000 habitants en croissance démographique est pleinement justifiée : 1 Ibid., p. 54. 2 Ibid. 3 L’étude d’impact indique (p. 53) que les « zones tendues » devraient « couvrir les communes situées en zone A du dispositif Scellier, la plupart des communes actuellement situées en zone B1 du dispositif Scellier, et la plupart des communes situées dans une agglomération soumises à l’encadrement des loyers ».
 
@@ -1900,7 +1898,7 @@ Le présent article modifie l’article L. 302-6 du CCH sur plusieurs points.
 
 ## Le 1° étend l’obligation de transmission d’un inventaire aux propriétaires ou gestionnaires de logements sociaux :
 
-## – présents sur le territoire des EPCI à fiscalité propre mentionnés à l’article L. 302-5 (a) ;
+- présents sur le territoire des EPCI à fiscalité propre mentionnés à l’article L. 302-5 (a) ;
 
 - présents sur le territoire de communes de plus de 15 000 habitants en croissance démographique mentionnées à l’article 10 du présent projet de loi.
 
@@ -2049,7 +2047,7 @@ Commentaire : cet article fixe à 2025 l’échéance pour atteindre le taux obl
 
 ## L’article L. 302-8 du CCH porte sur les objectifs de réalisation de logements sociaux mis en place dans les communes ne disposant pas de 20 % de logements sociaux. Il dispose que :
 
-## – le conseil municipal définit un objectif de réalisation de logements sociaux qui ne peut être inférieur au nombre de logements nécessaires pour atteindre le seuil de 20 % (alinéa 1er) ;
+- le conseil municipal définit un objectif de réalisation de logements sociaux qui ne peut être inférieur au nombre de logements nécessaires pour atteindre le seuil de 20 % (alinéa 1er) ;
 
 <!-- p. 84 -->
 <!-- entete-page: - 84 - -->
@@ -2284,7 +2282,7 @@ Le II porte sur cette commission nationale :
 
 - une fois saisie, cette commission entend le maire de la commune concernée ainsi que le préfet du département de cette commune (alinéa 2) ;
 
-## – si elle conclut que la commune ne pouvait pas objectivement respecter son obligation triennale, elle peut recommander au ministre du logement un aménagement de ses obligations (alinéa 3) ;
+- si elle conclut que la commune ne pouvait pas objectivement respecter son obligation triennale, elle peut recommander au ministre du logement un aménagement de ses obligations (alinéa 3) ;
 
 - si elle parvient à déterminer des possibilités de réalisation de logements sociaux correspondant à l’objectif triennal passé, elle recommande l’élaboration, pour la période triennale suivante, d’un échéancier de réalisations de logements sociaux permettant de rattraper le retard accumulé au cours de la période triennale échue (alinéa 4).
 
@@ -2371,11 +2369,11 @@ Son deuxième alinéa dispose que, pendant la durée d’application d’un arr�
 
 ## Le préfet peut déléguer ce droit à :
 
-## – un établissement public foncier de l’État ;
+- un établissement public foncier de l’État ;
 
-## – une société d’économie mixte (SEM) ;
+- une société d’économie mixte (SEM) ;
 
-## – un organisme HLM.
+- un organisme HLM.
 
 Les biens acquis par exercice du droit de préemption doivent alors être utilisés en vue de la réalisation d’opérations d’aménagement ou de construction permettant la réalisation des objectifs de construction de logements sociaux fixés en application des dispositions de l’article 55 de la « loi SRU ».
 
@@ -2386,9 +2384,9 @@ Les biens acquis par exercice du droit de préemption doivent alors être utilis
 
 Le présent article modifie l’article L. 210-1 précité : il étend la possibilité de délégation du droit de préemption, dans les communes faisant l’objet d’un arrêté de carence, à :
 
-## – un EPCI à fiscalité propre délégataire des aides à la pierre (1°) ;
+- un EPCI à fiscalité propre délégataire des aides à la pierre (1°) ;
 
-## – un établissement public foncier local (2°).
+- un établissement public foncier local (2°).
 
 ## III. La position de votre commission
 
@@ -2423,7 +2421,7 @@ Au cours des années 1980, les villes nouvelles ont été organisées sous la fo
 
 Le SAN exerce, en lieu et place des communes et sur l’ensemble de leur territoire, des compétences en matière d’urbanisme, de logement, de transports, de réseaux, de développement économique (article L. 5333-1 du CGCT). L’article L. 5333-2 du CGCT prévoit en particulier que :
 
-## – le SAN est compétent pour l’élaboration des schémas de cohérence territoriale (SCOT) ;
+- le SAN est compétent pour l’élaboration des schémas de cohérence territoriale (SCOT) ;
 
 - il exerce les compétences relatives à l’élaboration des plans locaux d’urbanisme normalement attribuées aux communes, lorsque celles-ci ne sont pas couvertes par un SCOT approuvé et rendu exécutoire.
 
@@ -2465,11 +2463,11 @@ Article 22 (Article L. 122-1-4 du code de l’urbanisme)
 
 Le schéma de cohérence territoriale (SCOT) comprend, en application de l’article L. 122-1-1 du code de l’urbanisme :
 
-## – un rapport de présentation ;
+- un rapport de présentation ;
 
-## – un projet d’aménagement et de développement durables (PADD) ;
+- un projet d’aménagement et de développement durables (PADD) ;
 
-## – un document d’orientation et d’objectifs (DOO).
+- un document d’orientation et d’objectifs (DOO).
 
 L’article L. 122-1-4 précise que le DOO :
 
@@ -2698,11 +2696,11 @@ Article 27
 
 ## Commentaire : cet article précise que le prélèvement sur les ressources fiscales est effectué :
 
-## – à partir du 1er janvier 2014 pour les communes soumises à l’article 55 au titre de leur appartenance à un EPCI ;
+- à partir du 1er janvier 2014 pour les communes soumises à l’article 55 au titre de leur appartenance à un EPCI ;
 
-## – à partir du 1er janvier 2014 pour ce qui concerne la différence entre les taux de 20 % et de 25 % ;
+- à partir du 1er janvier 2014 pour ce qui concerne la différence entre les taux de 20 % et de 25 % ;
 
-## – à partir du 1er janvier 2017 pour les communes isolées de plus de 15 000 habitants en croissance démographique.
+- à partir du 1er janvier 2017 pour les communes isolées de plus de 15 000 habitants en croissance démographique.
 
 <!-- p. 111 -->
 <!-- entete-page: - 111 - -->
@@ -2746,7 +2744,7 @@ L’article L. 302-4 du CCH dispose que le programme local de l’habitat (PLH) 
 
 - pour être mis en conformité avec les dispositions législatives et réglementaires relatives à la politique du logement entrées en vigueur après son adoption ;
 
-## – pour tenir compte des évolutions du contexte démographique, économique et social.
+- pour tenir compte des évolutions du contexte démographique, économique et social.
 
 Quand le périmètre de l’EPCI est étendu à une ou plusieurs communes, le PLH peut faire l’objet d’une modification si les communes concernées représentent moins du cinquième de la population totale au terme de cette extension (alinéa 4).
 

@@ -3566,7 +3566,7 @@ L’AFA consolidera sa stratégie de conseil aux acteurs publics et économiques
 
 Au-delà des missions spécifiques à ces différentes structures, le programme 218 poursuit trois objectifs transversaux :
 
-### • Améliorer l’information du Parlement et la qualité des services rendus aux administrations .
+- Améliorer l’information du Parlement et la qualité des services rendus aux administrations .
 
 Dans une logique d’amélioration continue de la qualité des informations transmises au Parlement, la direction du Budget maintient son niveau d’ambition quant à l’enquête de satisfaction relative à la qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'Etat. La présentation d’un « budget vert » dans le cadre du projet de loi de finances 2021 marque une amélioration importante en permettant d’évaluer la compatibilité du budget de l’État avec les engagements internationaux de la France ainsi que les objectifs environnementaux fixés par le Gouvernement.
 
@@ -3576,7 +3576,7 @@ Enfin, la direction du Budget souhaite mieux traduire et objectiver dans le disp
 
 S’agissant de la qualité des services rendus aux administrations, les développements réalisés par l’AIFE en urgence pendant la crise sanitaire afin de simplifier et fluidifier la chaîne de la dépense pour que les soutiens financiers attribués par l’Etat et les régions puissent être versés sans délai aux entreprises, se poursuivront dans un contexte de montée en puissance des mesures de soutien et de relance de l’économie.
 
-### • Améliorer les conditions d’emploi des personnels.
+- Améliorer les conditions d’emploi des personnels.
 
 La mise en oeuvre des actions engagées dans le cadre de la loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique sera poursuivie. Elles ont vocation à renforcer sa capacité de piloter des politiques de ressources humaines profondément rénovées :
 
@@ -3599,7 +3599,7 @@ La réflexion engagée en 2019 concernant l’évolution des prestations et la r
 <!-- p. 94 -->
 <!-- entete-page: 94 Conduite et pilotage des politiques économiques et financières Programme n° 218 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
-### • Améliorer l’efficacité des fonctions support .
+- Améliorer l’efficacité des fonctions support .
 
 Le ministère s'inscrit notamment dans la dynamique interministérielle de réforme de la politique des achats portée par la direction des achats de l’État (DAE). La DAE, en lien avec la direction du budget, la DITP et la DAJ, conduit un plan triennal de réduction du coût des achats interministériels, ministériels et des opérateurs de l’État visant à générer une réduction d’ici fin 2023 des dépenses budgétaires liées aux achats. Ces économies sont indissociables d’une transformation de la fonction achat, en termes de stratégie, de processus et d’organisation. Le plan achat de l’Etat s’inscrit ainsi dans la continuité des actions de mutualisation, de transformation des organisations et de professionnalisation conduits jusqu’à présent par les ministères économiques et financiers dans ce domaine.
 

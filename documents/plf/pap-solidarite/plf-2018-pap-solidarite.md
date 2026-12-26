@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -2582,19 +2585,19 @@ Par ailleurs, les actions de prévention et d’accompagnement des personnes en 
 
 ### UN ETAT EXEMPLAIRE ET UN EGAL ACCES AUX RESPONSABILITES
 
-### • La poursuite de la démarche de labellisation « égalité » dans les ministères
+- La poursuite de la démarche de labellisation « égalité » dans les ministères
 
 Depuis 2016, le déploiement du label Égalité s’opère dans le contexte d’un rapprochement avec le label Diversité et d’une démarche d’exemplarité de l’État, conduisant les ministères à déposer leur dossier de candidature au label Égalité et Diversité en 2017. L’audition des ministères par la commission du label Égalité débutera à partir d’octobre 2017.
 
 Trois ministères ont d’ores et déjà déposé leur candidature : les ministères Sociaux, le ministère de l’Europe et des Affaires étrangères et le ministère de la Culture. Le ministère de l’Économie et des Finances, les services du Premier Ministre, le ministère de l’Agriculture et le ministère de l’Éducation nationale ont pour objectif de déposer leur dossier de candidature au Label Égalité lors du dernier trimestre 2017.
 
-### • La relance du réseau des hauts fonctionnaires à l’égalité des droits
+- La relance du réseau des hauts fonctionnaires à l’égalité des droits
 
 Saisi par le Secrétariat d’État chargé de l’égalité entre les femmes et les hommes, le Haut conseil à l’égalité entre les femmes et les hommes (HCE) a proposé dans un rapport remis le 27 juillet 2017 de renforcer le réseau des Hauts fonctionnaires à l’égalité (HFE) et leur positionnement dans chaque ministère.
 
 La relance du réseau des HFE et la consolidation de leurs moyens fera l’objet d’une attention particulière en 2018.
 
-### • La mise en place d’une mission parlementaire pour garantir des « budgets intégrant l’égalité entre les femmes et les hommes » comme y procèdent déjà plusieurs pays européens
+- La mise en place d’une mission parlementaire pour garantir des « budgets intégrant l’égalité entre les femmes et les hommes » comme y procèdent déjà plusieurs pays européens
 
 Une mission a été confiée en 2017 au HCE portant sur la garantie de budgets intégrant l’égalité entre les femmes et les hommes et visant à :
 
@@ -2611,7 +2614,7 @@ Une mission a été confiée en 2017 au HCE portant sur la garantie de budgets i
 
 - proposer des recommandations concernant les Hauts fonctionnaires à l’égalité (HFE) au sein de chaque ministère. Les recommandations du HCE attendues pour la fin de l’année 2017 seront mises en œuvre dès 2018, notamment avec des ministères volontaires pour mettre en œuvre dans le champ de leur politique publique un budget intégrant l’objectif d’égalité entre les femmes et les hommes.
 
-### • L’organisation d’un séminaire gouvernemental de réflexion sur la conciliation vie privée / vie professionnelle au sein de l’administration
+- L’organisation d’un séminaire gouvernemental de réflexion sur la conciliation vie privée / vie professionnelle au sein de l’administration
 
 La construction d’une politique d’articulation des temps familiaux, personnels et professionnels accessible à la fois aux femmes et aux hommes est un enjeu central, au moment où de nouvelles formes d’organisation du travail rendent poreuse la frontière entre ces temps de vie. Un séminaire gouvernemental de réflexion sur la conciliation vie privée / vie professionnelle au sein de l’administration sera organisé en 2018. Les temps au quotidien , dans la carrière (périodes plus ou moins exposées notamment pour charge de famille ; carrières linéaires ou par étapes) et les solutions possibles (télétravail ; postes d’expertise,etc.) pourraient faire l’objet de réflexions et d’échanges afin de proposer plusieurs modèles d’emplois du temps. Agir sur la conciliation des temps de vie permet d’agir sur l’égalité au travail mais aussi sur les conditions de travail des femmes et des hommes.
 
@@ -3936,9 +3939,7 @@ a) Un effort de maîtrise des effectifs de l’État qui se traduit par une réd
 
 - extension en année pleine du schéma d’emplois 2017 sur 2018 : -27 ETPT
 
-- impact du schéma d’emplois 2018 sur 2018 : -134 ETPT
-
-b) Une correction technique de -76 ETPT qui se décompose comme suit :
+- impact du schéma d’emplois 2018 sur 2018 : -134 ETPT b) Une correction technique de -76 ETPT qui se décompose comme suit :
 
 - -92 ETPT au titre du resserrement des cabinets ministériels intervenu au printemps 2017 lors du changement de gouvernement ;
 

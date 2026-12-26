@@ -479,7 +479,7 @@ Note > Les bénéficiaires sont les allocataires et, dans le cas du RSA, leur �
 
 ###### Une fois les dépenses pré-engagées déduites du revenu disponible, le revenu arbitrable
 
-###### – soit le revenu qui reste réellement à disposi- tion des ménages pour librement consommer et épargner – par unité de consommation (UC)
+- soit le revenu qui reste réellement à disposi- tion des ménages pour librement consommer et épargner – par unité de consommation (UC)
 
 ###### est inférieur à 600 euros par mois pour la moitié des personnes vivant dans un ménage bénéficiaire de revenus minima garantis. Parmi les bénéficiaires de revenus minima garantis, les membres des ménages bénéficiaires de l’AAH ont le revenu arbitrable par UC médian le plus élevé (750 euros par mois), alors que les membres des ménages bénéficiaires du RSA disposent du plus faible (470 euros mensuels).
 
@@ -10458,19 +10458,19 @@ Les bénéficiaires de la C2S ont accès à un panier de soins sans reste à cha
 
 ###### Les bénéficiaires de la C2S disposent, en plus d’un reste à charge nul pour certains soins optiques, dentaires prothétiques et audiologiques, de tarifs opposables sur les consultations, c’est-à-dire qu’aucun dépassement d’honoraires ne peut leur être facturé. Ils sont également exonérés :
 
-###### – du ticket modérateur pour les soins de ville ou à l’hôpital ;
+- du ticket modérateur pour les soins de ville ou à l’hôpital ;
 
-###### – du forfait journalier hospitalier ;
+- du forfait journalier hospitalier ;
 
-###### – de la participation forfaitaire de 24 euros pour les actes lourds en ville ou à l’hôpital ;
+- de la participation forfaitaire de 24 euros pour les actes lourds en ville ou à l’hôpital ;
 
-###### – des participations forfaitaires sur les actes médicaux, les transports sanitaires et les analyses de laboratoire ;
+- des participations forfaitaires sur les actes médicaux, les transports sanitaires et les analyses de laboratoire ;
 
-###### – des franchises médicales sur les dépenses de médicaments, de transport et de soins infirmiers ;
+- des franchises médicales sur les dépenses de médicaments, de transport et de soins infirmiers ;
 
-###### – des majorations pour non-respect du parcours de soins ;
+- des majorations pour non-respect du parcours de soins ;
 
-###### – des coûts liés aux dispositifs médicaux, comme les pansements, les lecteurs de glycémie ou les fauteuils roulants.
+- des coûts liés aux dispositifs médicaux, comme les pansements, les lecteurs de glycémie ou les fauteuils roulants.
 
 ###### Enfin, pour toutes leurs dépenses couvertes par l’Assurance maladie, ils sont dispensés d’avance de frais (tiers payant intégral).
 

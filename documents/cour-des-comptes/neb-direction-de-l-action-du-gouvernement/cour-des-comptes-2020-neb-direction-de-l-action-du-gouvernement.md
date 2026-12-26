@@ -303,11 +303,11 @@ L’évolution (hausse de 48 M€ en AE et de 19,8 M€ en CP) par rapport à la
 
 - des transferts entrants à hauteur de 810 000 € en AE/CP :
 
-• - 540 000 € en AE et CP depuis le programme 174 Énergie, climat et après-mines au titre du Haut conseil pour le climat ;
+- - 540 000 € en AE et CP depuis le programme 174 Énergie, climat et après-mines au titre du Haut conseil pour le climat ;
 
-• - 100 000 € en AE et CP depuis les programmes 216 Conduite et pilotage des politiques de l'intérieur, au titre du renforcement des moyens de la DILCRAH avec l’augmentation de la subvention pour le Mémorial de la Shoah, suite à l’annonce du Président de la République ;
+- - 100 000 € en AE et CP depuis les programmes 216 Conduite et pilotage des politiques de l'intérieur, au titre du renforcement des moyens de la DILCRAH avec l’augmentation de la subvention pour le Mémorial de la Shoah, suite à l’annonce du Président de la République ;
 
-• - 170 000 € en AE et CP depuis le programme 218 Conduite et pilotage des politiques économiques et financières au titre du transfert des missions de l’observatoire des jeux au sein de l’OFDT.
+- - 170 000 € en AE et CP depuis le programme 218 Conduite et pilotage des politiques économiques et financières au titre du transfert des missions de l’observatoire des jeux au sein de l’OFDT.
 
 - un transfert sortant à hauteur de 160 000 € en AE et CP au bénéfice du programme 217 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables pour la subvention de la Fondation pour la nature et l'Homme.
 
@@ -316,23 +316,21 @@ L’évolution (hausse de 48 M€ en AE et de 19,8 M€ en CP) par rapport à la
 
 - une baisse tendancielle de -2,06 M€ résultant de l’actualisation de la LPFP ainsi que de la consolidation de l’amendement « rabot » du PLF 2020 d’un montant de 2,5 M€ - des mesures nouvelles (en CP) :
 
-• + 3 M€ pour le renforcement de la résilience du RIE et la mise en œuvre du projet « tech.gouv » ;
+- + 3 M€ pour le renforcement de la résilience du RIE et la mise en œuvre du projet « tech.gouv » ;
 
-• + 10 M€ pour les fonds spéciaux ;
+- + 10 M€ pour les fonds spéciaux ;
 
-• + 3 M€ pour les CTIM ;
+- + 3 M€ pour les CTIM ;
 
-• + 1 M€ pour le développement des projets du SIG ;
+- + 1 M€ pour le développement des projets du SIG ;
 
-• + 0,7 M€ pour le CGSP dans le cadre d’un projet de transfert du CEPII à Sciences Po Paris ;
+- + 0,7 M€ pour le CGSP dans le cadre d’un projet de transfert du CEPII à Sciences Po Paris ;
 
-• + 0,1 M€ pour le SGAE afin de préparer la présidence française du Conseil de l’Union européenne en 2022 ;
+- + 0,1 M€ pour le SGAE afin de préparer la présidence française du Conseil de l’Union européenne en 2022 ;
 
-• + 4,3 M€ (action 10) pour financer notamment la rénovation et la sécurisation des systèmes d’information et la hausse des loyers du site Ségur-Fontenoy
+- + 4,3 M€ (action 10) pour financer notamment la rénovation et la sécurisation des systèmes d’information et la hausse des loyers du site Ségur-Fontenoy
 
-• + 0,5 M€ pour l’augmentation de la subvention versée au Mémorial de la Shoah par la délégation interministérielle à la lutte contre le racisme, l’antisémitisme et la haine anti-LGBT (DILCRAH) - une mesure nouvelle en AE : 33 M€ sur le BOP SGDSN pour le
-
-renouvellement du bail de la Tour Mercure ;
+- + 0,5 M€ pour l’augmentation de la subvention versée au Mémorial de la Shoah par la délégation interministérielle à la lutte contre le racisme, l’antisémitisme et la haine anti-LGBT (DILCRAH) - une mesure nouvelle en AE : 33 M€ sur le BOP SGDSN pour le renouvellement du bail de la Tour Mercure ;
 
 - des économies sur les opérateurs du SGDSN (- 0,45 M€), de la
 
@@ -929,17 +927,13 @@ Pour l’année 2020, la consommation du plafond d’emplois constatée est de 5
 
 Le schéma d’emplois arbitré pour le programme 308 en 2020 est de + 19 ETP (hors transferts en gestion), conformément aux lettres plafond des 26 juillet 2019 et du 31 juillet 2020 :
 
-- + 10 ETP pour la Commission nationale informatique et libertés
-
-(CNIL) ;
+- + 10 ETP pour la Commission nationale informatique et libertés (CNIL) ;
 
 - + 3 ETP pour le Défenseur des droits (DDD) ;
 
 - + 5 ETP pour la Haute autorité pour la transparence de la vie publique (HATVP) ;
 
-- + 1 ETP pour la Commission d’accès aux documents administratifs
-
-(CADA).
+- + 1 ETP pour la Commission d’accès aux documents administratifs (CADA).
 
 Postérieurement à la lettre plafond, + 5 ETP liés à des corrections techniques du plafond sont venus s’ajouter pour que le Défenseur des droits puisse recruter des personnels sur des crédits de titre 2, au lieu de procéder à leur remboursement sur des crédits hors titre 2.
 
@@ -1559,9 +1553,7 @@ Hormis l’IHEDN qui a perçu un montant de 7 977 € au titre de la taxe d’ap
 
 Les opérateurs sont en 2020 au nombre de cinq tous sur le programme 129 Coordination du travail gouvernemental :
 
-- L’Institut national des hautes études de sécurité et de justice
-
-(INHESJ), établissement public créé par le décret n° 2009-1321 du 28octobre 2009, est l’opérateur public de référence en ce qui concerne la formation et la recherche liées à la sécurité nationale et à la justice ;
+- L’Institut national des hautes études de sécurité et de justice (INHESJ), établissement public créé par le décret n° 2009-1321 du 28octobre 2009, est l’opérateur public de référence en ce qui concerne la formation et la recherche liées à la sécurité nationale et à la justice ;
 
 - L'Ordre de la Légion d'honneur, personne morale de droit public sui generis, opérateur de l'État depuis le 1er janvier 2008, date de rattachement de la structure au programme 129, est composé de la grande chancellerie chargée de la gestion des ordres nationaux (Légion d'honneur et Ordre national du Mérite) et de la médaille militaire, du musée consacré à l'histoire des ordres et des décorations, des maisons d'éducation qui assurent l'éducation des filles, petites-filles et arrière-petites-filles des décorés des ordres nationaux et de la médaille militaire ainsi que des filles et petites-filles de légionnaires étrangers ; le décret n°2016-949 du 12 juillet 2016 portant création de la médaille nationale de reconnaissance aux victimes du terrorisme a élargi les missions de la Grande chancellerie ;
 

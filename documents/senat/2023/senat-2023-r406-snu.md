@@ -1309,11 +1309,11 @@ La commission a adopté les recommandations du rapporteur spécial et autorisé 
 
 - Mme Frédérique PFRUNDER, déléguée générale.
 
-### — Contributions écrites —
+### Contributions écrites —
 
 ### Syndicat national des enseignements de second degré – Fédération syndicale unitaire (SNES-FSU)
 
-### — Déplacements —
+### Déplacements —
 
 Visite d’un centre du service national universel en Eure-et-Loir.
 

@@ -316,9 +316,7 @@ L’architecture du CAS a fait l’objet de plusieurs évolutions qui ont condui
 
 - la loi de finances pour 20115 a modifié sa structure en y intégrant la répartition du produit des amendes forfaitaires majorées et celle des autres amendes de la police de la circulation ;
 
-- la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles
-
-(MAPTAM)6 a organisé la dépénalisation et la décentralisation du stationnement payant, dont les collectivités territoriales ont la maîtrise à compter du 1er janvier 2018. De ce fait, les recettes issues du stationnement payant ne transitent plus par le CAS, sauf pour les communes qui n’ont pas souhaité entrer dans le champ de la réforme et les amendes pour stationnement dangereux ;
+- la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM)6 a organisé la dépénalisation et la décentralisation du stationnement payant, dont les collectivités territoriales ont la maîtrise à compter du 1er janvier 2018. De ce fait, les recettes issues du stationnement payant ne transitent plus par le CAS, sauf pour les communes qui n’ont pas souhaité entrer dans le champ de la réforme et les amendes pour stationnement dangereux ;
 
 - la loi de finances pour 20167 a organisé la compensation des pertes de l’État consécutives à cette réforme par un prélèvement sur une fraction du produit des amendes forfaitaires radars, qui est réparti dans la section 2.
 
@@ -415,9 +413,7 @@ L’insuffisante lisibilité du CAS a conduit à la création, en LFI 2016, d’
 
 - le rapport au Parlement sur l’usage des crédits par l’AFITF et les collectivités locales ;
 
-- les documents budgétaires du CAS Contrôle de la circulation et du stationnement routiers
-
-(PAP, RAP) ;
+- les documents budgétaires du CAS Contrôle de la circulation et du stationnement routiers (PAP, RAP) ;
 
 - la présentation du programme 207 – Sécurité et éducation routière, inclus dans la mission
 

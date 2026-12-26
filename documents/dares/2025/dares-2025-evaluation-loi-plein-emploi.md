@@ -279,11 +279,11 @@ errata: []
 
 #### La loi prévoit, à partir de janvier 2025, en complément des demandeurs d’emploi déjà inscrits à cette date, une inscription automatisée auprès de France Travail des :
 
-#### • allocataires du RSA (revenu de solidarité active) ;
+- allocataires du RSA (revenu de solidarité active) ;
 
-#### • jeunes en recherche d’emploi accompagnés par les Missions locales en Contrat d’engagement jeune (CEJ) ou en parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea) ;
+- jeunes en recherche d’emploi accompagnés par les Missions locales en Contrat d’engagement jeune (CEJ) ou en parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea) ;
 
-#### • personnes handicapées accompagnées par Cap emploi.
+- personnes handicapées accompagnées par Cap emploi.
 
 ### Un accompagnement renforcé avec des engagements réciproques
 
@@ -594,15 +594,15 @@ sur un ensemble de pratiques communes concernant l’orientation,
 
 #### Les projets soumis ne couvraient pas l’ensemble des thèmes proposés et le comité scientifique a souhaité mettre l’accent sur les projets mobilisant des méthodes expérimentales, sans que cela soit à l’exclusion d’autres approches. A l’issue d’une phase de sélection en concertation avec l’ensemble des administrations et France Travail12, cinq projets de recherche ont été retenus13 :
 
-#### • « Confiance, contrôle, santé mentale » (Université Bocconi)
+#### « Confiance, contrôle, santé mentale » (Université Bocconi)
 
-#### • « Le rôle des conseillers et des machines dans l’intermédiation et le ciblage de l’aide à la recherche d’emploi. » (PSE)
+- « Le rôle des conseillers et des machines dans l’intermédiation et le ciblage de l’aide à la recherche d’emploi. » (PSE)
 
-#### • « L’impact du contrat d’engagement » (IPP)
+#### « L’impact du contrat d’engagement » (IPP)
 
-#### • « Trajectoires des demandeurs d’emploi et des allocataires du RSA et ciblage de l’accompagnement intensif » (Insead)
+- « Trajectoires des demandeurs d’emploi et des allocataires du RSA et ciblage de l’accompagnement intensif » (Insead)
 
-#### • « Une réforme saisie par ses publics. L’activation des parents de jeunes enfants et des personnes handicapées dans la réforme France Travail » (Université Sorbonne Paris Nord)
+- « Une réforme saisie par ses publics. L’activation des parents de jeunes enfants et des personnes handicapées dans la réforme France Travail » (Université Sorbonne Paris Nord)
 
 12 Par souci d’impartialité, les membres du comité scientifique ayant candidaté à l’appel à projets se sont retirés du processus de sélection.
 
@@ -720,9 +720,9 @@ sur un ensemble de pratiques communes concernant l’orientation,
 
 #### L’enjeu est double :
 
-#### • Optimiser l’efficacité de l’accompagnement intensif, en testant différentes stratégies de ciblage.
+- Optimiser l’efficacité de l’accompagnement intensif, en testant différentes stratégies de ciblage.
 
-#### • Améliorer la connaissance des trajectoires des allocataires du RSA pour mieux anticiper et prévenir les risques de bascule dans les minima sociaux.
+- Améliorer la connaissance des trajectoires des allocataires du RSA pour mieux anticiper et prévenir les risques de bascule dans les minima sociaux.
 
 ### “Une réforme saisie par ses publics. L’activation des parents de jeunes enfants et des personnes handicapées dans la réforme France Travail”, équipe Université Sorbonne
 

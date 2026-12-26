@@ -152,9 +152,9 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 ##### Deux programmes composent cette mission :
 
-##### • le programme 129 « Coordination du travail gouvernemental » ;
+- le programme 129 « Coordination du travail gouvernemental » ;
 
-##### • le programme 308 « Protection des droits et libertés ».
+- le programme 308 « Protection des droits et libertés ».
 
 ##### Le programme 129 « Coordination du travail gouvernemental » regroupe au sein d’un ensemble budgétaire rationalisé les crédits des administrations placées auprès de la Première ministre et chargée des fonctions d’état-major, de stratégie et de prospective, de coordination et de soutien.
 
@@ -164,15 +164,15 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 - une autorité publique indépendante, créée au 1er janvier 2022 : l’Autorité de régulation de la communication audiovisuelle et numérique (ARCOM), issue de la fusion du Conseil supérieur de l’audiovisuel (CSA) et de la Haute autorité pour la diffusion des œuvres et la protection des droits sur internet (HADOPI) ;
 
-##### • le Comité consultatif national d’éthique pour les sciences de la vie et de la santé (CCNE) ;
+- le Comité consultatif national d’éthique pour les sciences de la vie et de la santé (CCNE) ;
 
-##### • la Commission nationale consultative des droits de l’homme (CNCDH).
+- la Commission nationale consultative des droits de l’homme (CNCDH).
 
 ##### Le programme 359 « Présidence du Conseil de l’Union européenne en 2022 », créé par la loi de finances pour 2021, est comme prévu supprimé.
 
 ##### La stratégie de la mission « Direction de l’action du Gouvernement » s’articulera en 2023 autour des priorités suivantes :
 
-##### • Garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens.
+- Garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens.
 
 Le secrétariat général du Gouvernement (SGG) veille, sous l’autorité de la Première ministre, à l’organisation du travail interministériel et à sa coordination, ainsi qu’à la programmation de l’activité normative, à sa qualité et à sa cohérence. Il consacre ainsi un soin particulier, dès le stade de rédaction des projets de lois, à la préparation et au suivi des mesures réglementaires d’application des textes adoptés par le Parlement.
 
@@ -185,25 +185,25 @@ Le secrétariat général des affaires européennes (SGAE) assure, sous l’auto
 
 ##### Le secrétariat général de la défense et de la sécurité nationale (SGDSN) poursuivra son travail de coordination interministérielle en matière de sécurité, de défense et de renforcement de la politique de sécurité des systèmes d’information.
 
-##### • Coordonner la planification écologique.
+- Coordonner la planification écologique.
 
 Le secrétariat à la planification écologique (SGPE), créé auprès de la Première ministre par le décret n° 2022-990 du 7 juillet 2022, coordonne l’élaboration des stratégies nationales en matière de climat, d’énergie, de biodiversité et d’économie circulaire, en s’assurant du respect des engagements européens et internationaux de la France. Il veille à la mise en œuvre de ces stratégies par l’ensemble des ministères concernés et à leur déclinaison en plans d’actions. Il s’assure de la cohérence de l’ensemble des politiques publiques et de leur évaluation régulière.
 
-##### • Lutter contre les ingérences numériques étrangères.
+- Lutter contre les ingérences numériques étrangères.
 
 Le service de vigilance et de protection contre les ingérences numériques étrangères (VIGINUM), créé par le décret n° 2021-922 du 13 juillet 2021, a pour mission de détecter, analyser et caractériser les opérations d’ingérence numérique étrangères aux fins de manipulation de l’information sur les réseaux sociaux. Il est également chargé de l’animation et la coordination au niveau interministériel des actions de protection de l’État face à de telles opérations. Rattaché au SGDSN, ce service à compétence nationale est pleinement opérationnel depuis 2022.
 
-##### • Renforcer les moyens dévolus à la lutte contre le terrorisme, aux services de renseignement et à la coordination de la politique de sécurité et de défense nationale.
+- Renforcer les moyens dévolus à la lutte contre le terrorisme, aux services de renseignement et à la coordination de la politique de sécurité et de défense nationale.
 
 L’Agence nationale de la sécurité des systèmes d’information (ANSSI) et le Groupement interministériel de contrôle (GIC) disposeront de moyens financiers et d’effectifs nettement accrus en 2023. L’ANSSI bénéficiera notamment de nouveaux locaux, situés à Rennes, et le GIC devrait disposer en fin d’année d’un nouveau bâtiment, pleinement adapté à ses missions.
 
-##### • Assurer la diffusion et le bon usage des technologies numériques, au service de la transformation des services publics et des droits des citoyens.
+- Assurer la diffusion et le bon usage des technologies numériques, au service de la transformation des services publics et des droits des citoyens.
 
 La direction interministérielle du numérique (DINUM) disposera de moyens supplémentaires, notamment pour fiabiliser et sécuriser les communications des administrations par internet, et poursuivra la mise en œuvre du programme « tech.gouv », qui vise à améliorer la qualité, l’efficacité et la fiabilité des systèmes d’information et de communication de l’État, à accompagner le développement des nouveaux services publics numériques et à soutenir la transformation des administrations.
 
 La Commission nationale de l’informatique et des libertés (CNIL) bénéficiera d’un effectif accru pour faire face à l’accroissement de son activité résultant de l’entrée en vigueur de la loi pour une république numérique (loi n°  2016-1321 du 7 octobre 2016) et du règlement général européen sur la protection des données personnelles (entré en vigueur le 25 mai 2018).
 
-##### • Renforcer la régulation des plateformes numériques et le rôle des régulateurs.
+- Renforcer la régulation des plateformes numériques et le rôle des régulateurs.
 
 La fusion du Conseil supérieur de l’audiovisuel (CSA) et de la Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (HADOPI) au sein d’un organe unique, l’Autorité de régulation de la communication audiovisuelle et numérique (ARCOM), est effective depuis le 1er janvier 2022. Cette autorité publique indépendante, compétente sur tout le champ des contenus audiovisuels et numériques, assure la régulation des médias audiovisuels et la protection des œuvres et objets protégés par un droit d’auteur ou un droit voisin. L’ARCOM bénéficiera en 2023
 
@@ -212,7 +212,7 @@ La fusion du Conseil supérieur de l’audiovisuel (CSA) et de la Haute Autorit�
 
 ##### de moyens supplémentaires pour répondre à l’élargissement de son champ d’action à de nouveaux acteurs du numérique et à de nouveaux types ou technologies de piratage.
 
-##### • Renforcer la transparence et le respect du droit.
+- Renforcer la transparence et le respect du droit.
 
 Le Défenseur des droits disposera de moyens supplémentaires pour achever la montée en charge de la plateforme anti-discriminations, service téléphonique de signalement et d’accompagnement des victimes de discriminations mis en service en février 2021, développer sa communication à destination des publics prioritaires et accompagner le développement du réseau de délégués territoriaux.
 
@@ -443,27 +443,27 @@ Sous la responsabilité de la secrétaire générale du Gouvernement, le program
 
 ##### Les orientations principales du programme sont les suivantes :
 
-##### • soutenir efficacement la Première ministre dans l’exercice de sa fonction de direction de l’action du Gouvernement ;
+- soutenir efficacement la Première ministre dans l’exercice de sa fonction de direction de l’action du Gouvernement ;
 
-##### • contribuer à la défense et la sécurité nationale au travers notamment du renforcement de la sécurité de ses systèmes d’information.
+- contribuer à la défense et la sécurité nationale au travers notamment du renforcement de la sécurité de ses systèmes d’information.
 
 ##### Dans cette perspective, la stratégie de performance du programme s’articule autour de huit objectifs qui traduisent la diversité du champ d’application des missions dévolues aux services du Premier ministre et les enjeux de modernisation qui les concernent :
 
-##### • favoriser l’adoption, dans les meilleurs délais, des décrets d’application des lois et des mesures de transposition des directives européennes ;
+- favoriser l’adoption, dans les meilleurs délais, des décrets d’application des lois et des mesures de transposition des directives européennes ;
 
-##### • améliorer l’information du citoyen sur les actions du Gouvernement ;
+- améliorer l’information du citoyen sur les actions du Gouvernement ;
 
-##### • améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies ;
+- améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies ;
 
-##### • éclairer la décision politique en offrant une expertise reconnue ;
+- éclairer la décision politique en offrant une expertise reconnue ;
 
-##### • améliorer la sécurité et la performance des systèmes d’information de l’État ;
+- améliorer la sécurité et la performance des systèmes d’information de l’État ;
 
-##### • accompagner les administrations dans leur transformation et la simplification de leurs relations avec les usagers ;
+- accompagner les administrations dans leur transformation et la simplification de leurs relations avec les usagers ;
 
-##### • optimiser le coût et la gestion des fonctions support ;
+- optimiser le coût et la gestion des fonctions support ;
 
-##### • améliorer le délai d’instruction des demandes d’indemnisation des victimes des essais nucléaires.
+- améliorer le délai d’instruction des demandes d’indemnisation des victimes des essais nucléaires.
 
 Conformément à la circulaire du 19 avril 2022 du ministre délégué chargé des comptes publics, relative à la préparation des volets « performance » des projets annuels de performance du projet de loi de finances pour 2023, trois indicateurs dits « transversaux » de l’objectif « Optimiser la gestion des fonctions support » sont supprimés : l’indicateur, d’efficience bureautique, l’indicateur d’efficience de la gestion des ressources humaines et l’indicateur de respect de l’obligation d’emploi des personnes handicapées tandis que l’indicateur « Efficience de la gestion immobilière » est conservé.
 
@@ -3605,11 +3605,11 @@ Compte tenu de la spécificité de ce programme, l’élaboration d’une strat�
 
 ##### Pour l’année 2023, ces objectifs se déclinent ainsi :
 
-##### • défendre et protéger efficacement les droits et les libertés ;
+- défendre et protéger efficacement les droits et les libertés ;
 
-##### • éclairer la décision politique en offrant une expertise reconnue ;
+- éclairer la décision politique en offrant une expertise reconnue ;
 
-##### • optimiser la gestion des fonctions support.
+- optimiser la gestion des fonctions support.
 
 Toutes les entités du programme disposent d’un dispositif de performance. Le libellé des objectifs, volontairement large, permet une grande transversalité au programme. Avec les objectifs « Défendre et protéger efficacement les droits et les libertés » et « Optimiser la gestion des fonctions support », la performance de la plupart des autorités administratives indépendantes est mesurée par des indicateurs transversaux.
 

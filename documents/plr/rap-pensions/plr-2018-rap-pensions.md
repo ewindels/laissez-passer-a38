@@ -46,7 +46,8 @@ La présente annexe au projet de loi de règlement est prévue aux 4° et 5° de
 
 Elle comporte :
 
-– les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2018 ; – le développement et la justification des recettes constatées pour le compte.
+- les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2018 ;
+- le développement et la justification des recettes constatées pour le compte.
 
 ### Pour chacun des programmes du compte, la présente annexe :
 
@@ -58,7 +59,10 @@ associées Les crédits consommés (autorisations d’engagement [AE] et crédit
 
 ### Intègre le rapport annuel de performances (RAP) qui comporte les éléments suivants :
 
-– le bilan stratégique du programme ; – les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ; – le tableau de suivi des CP associés aux AE ; – la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
+- le bilan stratégique du programme ;
+- les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ;
+- le tableau de suivi des CP associés aux AE ;
+- la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
 
@@ -184,7 +188,7 @@ En 2018, les dépenses du CAS Pensions ont progressé de + 1,4 % par rapport à 
 
 Le plus faible rythme de progression des dépenses de pension constaté en 2015 et 2016 s’expliquait par :
 
-### • l’absence de revalorisation des pensions de retraite en octobre 2015 et en octobre 2016 , du fait du faible niveau d’inflation ;
+- l’absence de revalorisation des pensions de retraite en octobre 2015 et en octobre 2016 , du fait du faible niveau d’inflation ;
 
 - la montée en charge des différentes réformes des retraites qui ont réduit temporairement les flux de départs en retraite (augmentation de l’âge légal d’ouverture des droits de deux ans dont la montée en charge s’est achevée en 2017, augmentation de la durée d’assurance requise pour liquider une retraite au taux plein, encore en cours jusqu’en 2025, et enfin montée en charge du dispositif de décote / surcote).
 

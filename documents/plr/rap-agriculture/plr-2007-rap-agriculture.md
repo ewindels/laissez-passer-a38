@@ -355,9 +355,7 @@ Le PDRH a été approuvé le 19 juillet 2007 par la Commission Européenne ; il 
 
 ##### OBJECTIF 4 : Mettre en oeuvre les actions des directions départementales de l’agriculture et de la forêt dans des conditions optimales de coût et de qualité de service
 
-- INDICATEUR 4.1 : Efficience de la masse salariale en Direction départementale de l’agriculture et de la forêt
-
-(DDAF)
+- INDICATEUR 4.1 : Efficience de la masse salariale en Direction départementale de l’agriculture et de la forêt (DDAF)
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Gestion durable de l’agriculture, de la pêche et développement rural Programme n° 154 CRÉDITS DU PROGRAMME PLR 2007 -->
@@ -2830,9 +2828,7 @@ La mise en œuvre et le paiement des aides nationales et communautaires ont prin
 
 ##### OBJECTIF 1 : Développer et promouvoir la production agricole sous signes officiels de qualité
 
-- INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée
-
-(S.A.U).
+- INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U).
 
 - INDICATEUR 1.2 : Part des volumes commercialisés bénéficiant d’une Indication géographique protégée (IGP), par type de production.
 

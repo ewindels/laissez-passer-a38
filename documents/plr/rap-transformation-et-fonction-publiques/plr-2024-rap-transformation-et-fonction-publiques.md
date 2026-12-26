@@ -876,11 +876,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 76 350 578 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1909,11 +1905,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 2 968 429 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3339,11 +3331,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | -9 239 401 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3595,7 +3583,9 @@ La DGAFP est à la fois garante de la cohérence statutaire et de l’animation 
 
 Les moyens financiers alloués portent, en effet, uniquement sur les trois actions interministérielles suivantes :
 
-· la formation des fonctionnaires ; · l’action sociale interministérielle ; · l’appui aux politiques de ressources humaines.
+- la formation des fonctionnaires ;
+- l’action sociale interministérielle ;
+- l’appui aux politiques de ressources humaines.
 
 La DGAFP conduit la modernisation du statut des fonctionnaires pour permettre aux agents et aux administrations d’exercer pleinement leurs missions. Elle accompagne les employeurs publics sur tous les champs de la politique RH et, en qualité de DRH de l’État, pilote les politiques de ressource humaines.
 
@@ -4173,8 +4163,6 @@ Le programme 148 bénéficie de fonds de concours au titre de :
 
 Le programme 148 a également reçu une attribution de produit au titre de la contribution au financement de projets d’assistance technique menés par la DGAFP (code attribution de produit : 2-2-00121). Ces crédits portent sur le remboursement de France Expertise au titre de la mobilisation d’experts de la DGAFP dans le cadre de projets internationaux d’appui à la réforme de la gestion des ressources humaines dans le secteur public. Le montant des crédits rattachés en 2024 s’élève à 40 k€.
 
-•
-
 ##### RESERVE DE PRECAUTION ET FONGIBILITE
 
 <!-- tableau id=p122-t254 pages=122 -->
@@ -4230,11 +4218,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 25 299 214 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5660,11 +5644,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

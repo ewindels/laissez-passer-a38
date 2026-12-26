@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 #### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 #### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -208,11 +214,11 @@ Par ailleurs, il a été décidé lors du CICID du 30 novembre 2016 que la Franc
 
 Enfin la loi d’orientation et de programmation relative à la politique de développement et de solidarité internationale a modernisé les dispositifs de notre APD :
 
-● une liste de 30 indicateurs de l’aide française a été publiée dans le rapport bisannuel remis au parlement et au CNDSI en décembre 2014 ;
+- une liste de 30 indicateurs de l’aide française a été publiée dans le rapport bisannuel remis au parlement et au CNDSI en décembre 2014 ;
 
-● l’observatoire de la politique de développement et de solidarité internationale, prévu par loi de juillet 2014 a été mis en place fin décembre 2015 à travers une circulaire conjointe du MAEDI et du MEF ;
+- l’observatoire de la politique de développement et de solidarité internationale, prévu par loi de juillet 2014 a été mis en place fin décembre 2015 à travers une circulaire conjointe du MAEDI et du MEF ;
 
-● les objectifs des six opérateurs de coopération technique (FEI, ADETEF, ESTHER, ADECRI, SPSI, INTERNATIONAL), qui ont fusionné au sein d’Expertise France le 1 er janvier 2015, sont de répondre à la demande croissante en expertise des pays en développement, des pays émergents et des pays du voisinage européen. Expertise France intervient notamment dans le renforcement des capacités de ses partenaires dans de multiples secteurs, tels que la réforme de l’État et la décentralisation, la gestion des phénomènes migratoires, la mobilisation des ressources intérieures et la lutte contre les flux financiers illicites, ou encore de la santé. L’établissement est sous la tutelle conjointe du ministre des affaires étrangères et du développement international et du ministre chargé de l’économie.
+- les objectifs des six opérateurs de coopération technique (FEI, ADETEF, ESTHER, ADECRI, SPSI, INTERNATIONAL), qui ont fusionné au sein d’Expertise France le 1 er janvier 2015, sont de répondre à la demande croissante en expertise des pays en développement, des pays émergents et des pays du voisinage européen. Expertise France intervient notamment dans le renforcement des capacités de ses partenaires dans de multiples secteurs, tels que la réforme de l’État et la décentralisation, la gestion des phénomènes migratoires, la mobilisation des ressources intérieures et la lutte contre les flux financiers illicites, ou encore de la santé. L’établissement est sous la tutelle conjointe du ministre des affaires étrangères et du développement international et du ministre chargé de l’économie.
 
 #### FINANCEMENTS INNOVANTS DESTINÉS A L’AIDE PUBLIQUE AU DÉVELOPPEMENT
 
@@ -2296,14 +2302,16 @@ PASSAGE DU PLF À LA LFI
 
 Les amendements suivants sont intervenus lors du vote de la LFI 2016 minorant le programme 209 d'un montant total de 60,3 M€ :
 
-– Amendement qui a majoré le programme 209 de 1 692 400 € au titre des réserves parlementaires ; – Amendement parlementaire qui a abondé le programme 209 de 50 M€ en application de l’annonce faite par le Président de la République de 100 M€ en 2015 et 2016 pour financer l’action du haut-commissariat aux réfugiés (HCR), du programme alimentaire mondial (PAM) et d’autres organisations internationales en faveur des réfugiés ; – Amendement parlementaire qui a redéployé 50 M€ de crédits du programme 110 « aide économique et financière au développement » vers le programme 209 « solidarité à l’égard des pays en développement » ;
+- Amendement qui a majoré le programme 209 de 1 692 400 € au titre des réserves parlementaires ;
+- Amendement parlementaire qui a abondé le programme 209 de 50 M€ en application de l’annonce faite par le Président de la République de 100 M€ en 2015 et 2016 pour financer l’action du haut-commissariat aux réfugiés (HCR), du programme alimentaire mondial (PAM) et d’autres organisations internationales en faveur des réfugiés ;
+- Amendement parlementaire qui a redéployé 50 M€ de crédits du programme 110 « aide économique et financière au développement » vers le programme 209 « solidarité à l’égard des pays en développement » ;
 
 [^2]: 2 939 056
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-– Amendement gouvernemental qui a minoré les crédits du programme « solidarité à l’égard des pays en développement » de 162 M€.
+- Amendement gouvernemental qui a minoré les crédits du programme « solidarité à l’égard des pays en développement » de 162 M€.
 
 #### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2844,7 +2852,7 @@ Un total de 91 dossiers de subventions a été instruit en 2016 en administratio
 
 Les subventions bénéficient notamment à:
 
-– France Volontaires : 6 155 000 € – UNESCO dans le cadre de la MUSKOKA: 3 500 000 € – OMS dans le cadre de la MUSKOKA : 3 500 000 € – FNUAP dans le cadre de MUSKOKA : 3 000 000 € – Ainsi qu’à des partenariats : (i) en matière de droits de l’Homme et du développement et (ii) dans le domaine du co-développement et des actions de développement liées à l’eau, la santé, le genre, la criminalité organisée et l’urgence humanitaire.
+- France Volontaires : 6 155 000 € – UNESCO dans le cadre de la MUSKOKA: 3 500 000 € – OMS dans le cadre de la MUSKOKA : 3 500 000 € – FNUAP dans le cadre de MUSKOKA : 3 000 000 € – Ainsi qu’à des partenariats : (i) en matière de droits de l’Homme et du développement et (ii) dans le domaine du co-développement et des actions de développement liées à l’eau, la santé, le genre, la criminalité organisée et l’urgence humanitaire.
 
 <!-- tableau id=p078-t228 pages=78 -->
 |  | Répartition par secteur | CP | Dossiers |
@@ -3197,7 +3205,10 @@ L’ensemble « dons projet » regroupe les autorisations d’engagements et les
 
 La sous-exécution de ces crédits s'explique en partie par des redéploiements, avec notamment :
 
-– 5 M€ en AE=CP vers le Fonds d'urgence humanitaire de crédits destinés aux actions en matière de stabilisation post-crise  ; – 5 M€ réaffectés aux autres moyens bilatéraux d'influence au titre du renforcement des crédits des postes ; – 8 M€ en AE=CP au titre d'une aide budgétaire complémentaire à l'Autorité palestinienne (prise en charge sur le P110 auparavant) ; – 2 M€ au titre des crédits Afghanistan et Pakistan (cf. Infra)
+- 5 M€ en AE=CP vers le Fonds d'urgence humanitaire de crédits destinés aux actions en matière de stabilisation post-crise ;
+- 5 M€ réaffectés aux autres moyens bilatéraux d'influence au titre du renforcement des crédits des postes ;
+- 8 M€ en AE=CP au titre d'une aide budgétaire complémentaire à l'Autorité palestinienne (prise en charge sur le P110 auparavant) ;
+- 2 M€ au titre des crédits Afghanistan et Pakistan (cf. Infra)
 
 #### Les dons-projets AFD
 
@@ -3564,7 +3575,8 @@ Expertise France est un établissement public à caractère industriel et commer
 
 Après correction des erreurs d'imputation (dépenses relevant des « autres moyens bilatéraux d'influence», le montant d’exécution corrigée inclut :
 
-– la subvention versée à AFETI pour un montant de 3 129 522€, conformément au montant LFI, après application de la mise en réserve de 8 %; – le financement du transfert des ETI vers Expertise France pour un montant de 2 985 236 € en AE et en CP (coûts annexes inclus), budgétisé sur les dépenses du titre 2.
+- la subvention versée à AFETI pour un montant de 3 129 522€, conformément au montant LFI, après application de la mise en réserve de 8 %;
+- le financement du transfert des ETI vers Expertise France pour un montant de 2 985 236 € en AE et en CP (coûts annexes inclus), budgétisé sur les dépenses du titre 2.
 
 #### Fonds Pacifique
 

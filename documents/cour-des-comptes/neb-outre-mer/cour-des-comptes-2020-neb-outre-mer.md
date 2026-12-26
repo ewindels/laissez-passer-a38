@@ -236,9 +236,7 @@ Ainsi, en LFI 2020, et à périmètre constant, la mission Outre-mer a vu ses cr
 
 Source : Cour des comptes, d’après les données LFI 2019 et 2020
 
-• Une diminution des prévisions de besoin au titre des exonérations de
-
-charges sociales établies par l’Acoss.
+- Une diminution des prévisions de besoin au titre des exonérations de charges sociales établies par l’Acoss.
 
 La baisse des ressources dédiées au programme 1386 résulte principalement de la diminution de 37,39 M€ en AE et en CP des crédits alloués à l’action 1 – Soutien aux entreprises. Les compensations d’exonérations de charges patronales portées par cette action constituent des dépenses de guichet, particulièrement dépendantes des données fournies par l’Acoss, seulement confirmées à l’issue des exercices budgétaires, et dont les déterminants d’évolution restent mal connus du responsable de programme.
 
@@ -247,9 +245,7 @@ La baisse des ressources dédiées au programme 1386 résulte principalement de 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-• Une prise en compte des fortes évolutions tendancielles de la
-
-consommation des crédits et d’économies structurelles sur le programme 123.
+- Une prise en compte des fortes évolutions tendancielles de la consommation des crédits et d’économies structurelles sur le programme 123.
 
 Si les AE du programme sont relativement stables (-0,91 % à périmètre constant), les CP ont supporté une diminution nettement plus importante (-9,26 % à périmètre constant), tendant à ajuster les ressources budgétaires au rythme de la dépense observée au cours des années précédentes.
 
@@ -1427,7 +1423,9 @@ Ainsi, sur les 28 dépenses fiscales de 2020, 13 sont désormais qualifiées d�
 
 Des écarts significatifs sont toujours constatés entre le chiffrage initial et l’exécution constatée. La non-recette générée par une dépense fiscale en année N est en effet évaluée à trois reprises :
 
-• En PLF N en tant que prévision ; • En PLF N+1 en tant que prévision de réalisation ; • En PLF N+2 en tant que réalisation.
+- En PLF N en tant que prévision ;
+- En PLF N+1 en tant que prévision de réalisation ;
+- En PLF N+2 en tant que réalisation.
 
 Il s’écoule en conséquence deux ans entre l‘estimation initiale dans le PLF « n » et le chiffrage définitif de ces dépenses fiscales dans le PLF de l’année «  n+2 »..
 
@@ -1705,17 +1703,15 @@ La DGOM constate que des efforts ont été réalisés par les différents respon
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
-###### • La situation et les perspectives de l’agence de l’outre-mer pour la mobilité – la nécessité d’un rapprochement avec Pôle emploi, référé du 9 janvier 2019, https://www.ccomptes.fr/system/files/2019-03/20190328-refere-Ladom.pdf
+- La situation et les perspectives de l’agence de l’outre-mer pour la mobilité – la nécessité d’un rapprochement avec Pôle emploi, référé du 9 janvier 2019, https://www.ccomptes.fr/system/files/2019-03/20190328-refere-Ladom.pdf
 
-###### • Le service militaire adapté, de bons résultats d’insertion, des coûts à maîtriser, rapport public annuel,
+- Le service militaire adapté, de bons résultats d’insertion, des coûts à maîtriser, rapport public annuel, février 2019, https://www.ccomptes.fr/system/files/2019-02/02-service-militaire-adapte-SMA-Tome-2.pdf
 
-février 2019, https://www.ccomptes.fr/system/files/2019-02/02-service-militaire-adapte-SMA-Tome-2.pdf
+- La gestion des fonds européens structurels et d’investissement (FESI) en Outre-mer : des résultats inégaux, une démarche de performance à consolider, rapport public annuel, février 2019, https://www.ccomptes.fr/system/files/2019-02/09-gestion-fonds-europeens-structurels-investissement-FESI-outre-mer-Tome-1.pdf
 
-###### • La gestion des fonds européens structurels et d’investissement (FESI) en Outre-mer : des résultats inégaux, une démarche de performance à consolider, rapport public annuel, février 2019, https://www.ccomptes.fr/system/files/2019-02/09-gestion-fonds-europeens-structurels-investissement-FESI-outre-mer-Tome-1.pdf
+- La mise en œuvre des clauses financières du plan d’urgence Guyane, référé du 1er juillet 2019, https://www.ccomptes.fr/fr/publications/la-mise-en-oeuvre-des-clauses-financieres-du-plan-durgence-guyane
 
-###### • La mise en œuvre des clauses financières du plan d’urgence Guyane, référé du 1er juillet 2019, https://www.ccomptes.fr/fr/publications/la-mise-en-oeuvre-des-clauses-financieres-du-plan-durgence-guyane
-
-###### • Le logement dans les départements et régions d’outre-mer, rapport public thématique, septembre 2020, https://www.ccomptes.fr/fr/publications/le-logement-dans-les-departements-et-les-regions-doutre-mer
+- Le logement dans les départements et régions d’outre-mer, rapport public thématique, septembre 2020, https://www.ccomptes.fr/fr/publications/le-logement-dans-les-departements-et-les-regions-doutre-mer
 
 <!-- p. 82 -->
 

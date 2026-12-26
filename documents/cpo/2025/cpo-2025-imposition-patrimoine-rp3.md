@@ -2434,9 +2434,9 @@ Source : calculs des rapports d’après Banque de France, rapport annuel sur l�
 
 L’épargne réglementée permet de financer des politiques publiques spécifiques via deux canaux :
 
-◆ d’une part, via le Fonds d’épargne géré par la Caisse des dépôts et consignations (CDC). La ressource centralisée issue de l’épargne réglementée a permis de financer 32 Md€ de prêts distribués par la Banque des Territoires sur ressources du Fonds d’épargne en 2024, dont 28 Md€ de nouveaux prêts, en hausse de + 75 % par rapport à 2023. Parmi ces nouveaux prêts, 74 % ont financé le logement social et la politique de la ville, et 18 % le secteur public local. Parmi ces prêts, 35 % financent des investissements liés à la transition énergétique et écologique164 ;
+- d’une part, via le Fonds d’épargne géré par la Caisse des dépôts et consignations (CDC). La ressource centralisée issue de l’épargne réglementée a permis de financer 32 Md€ de prêts distribués par la Banque des Territoires sur ressources du Fonds d’épargne en 2024, dont 28 Md€ de nouveaux prêts, en hausse de + 75 % par rapport à 2023. Parmi ces nouveaux prêts, 74 % ont financé le logement social et la politique de la ville, et 18 % le secteur public local. Parmi ces prêts, 35 % financent des investissements liés à la transition énergétique et écologique164 ;
 
-◆ d’autre part, via l’utilisation non centralisée des ressources par les banques elles-mêmes. Cette utilisation est encadrée par l’État, qui fixe notamment la règle que 80 % des fonds non centralisés du livret A et du LDDS doivent être affectés au financement des PME, 10 % affectés au financement de la transition énergétique et 5 % affectés à l’économie sociale et solidaire165. L’épargne non centralisée a ainsi contribué à générer 117 Md€ de prêts nouveaux aux PME en 2024166.
+- d’autre part, via l’utilisation non centralisée des ressources par les banques elles-mêmes. Cette utilisation est encadrée par l’État, qui fixe notamment la règle que 80 % des fonds non centralisés du livret A et du LDDS doivent être affectés au financement des PME, 10 % affectés au financement de la transition énergétique et 5 % affectés à l’économie sociale et solidaire165. L’épargne non centralisée a ainsi contribué à générer 117 Md€ de prêts nouveaux aux PME en 2024166.
 
 L’utilisation des ressources issues de l’épargne réglementée répond ainsi à des objectifs de politique publique en adressant des défaillances de marché, via le financement de projets d’intérêt général qui seraient exclus du financement bancaire privé en particulier du fait d’une maturité trop longue, de rendements trop faibles et/ou d’un risque élevé. Par ailleurs, l’épargne réglementée non centralisée contribue à l’octroi de prêts aux PME, qui bénéficient, de manière générale, de conditions de prêts plus avantageuses que la moyenne européenne167.
 
@@ -3022,13 +3022,9 @@ Proposition n° 11 : Renforcer le barème de l’assurance-vie à la succession 
 
 ### Administrations
 
-- Direction Générale du Trésor
+- Direction Générale du Trésor o Stéphane Sorbe, chef du service des finances publiques et des politiques sociales o Clovis Kerdrain, sous-directeur des finances publiques o Victor Prieur, chef du bureau Fipu3 « Fiscalité des ménages et taxation indirecte »
 
-o Stéphane Sorbe, chef du service des finances publiques et des politiques sociales o Clovis Kerdrain, sous-directeur des finances publiques o Victor Prieur, chef du bureau Fipu3 « Fiscalité des ménages et taxation indirecte »
-
-- Direction Générale des Finances Publiques
-
-o Département des études et des statistiques fiscales : Alexis Sautreau, Thomas
+- Direction Générale des Finances Publiques o Département des études et des statistiques fiscales : Alexis Sautreau, Thomas
 
 Laurent, David Vienne, Grégoire Laurent et Sandrine Peltier
 
@@ -3036,19 +3032,11 @@ o Anne-Cécile Millet, cheffe par intérim du bureau GF-3A « Cadastre » du ser
 
 gestion fiscale
 
-- Direction de la Législation Fiscale
-
-o Laurent Martel, directeur de la législation fiscale o Elise Valletoux, sous-directrice de C « Fiscalité des personnes »
+- Direction de la Législation Fiscale o Laurent Martel, directeur de la législation fiscale o Elise Valletoux, sous-directrice de C « Fiscalité des personnes »
 
 o Nicolas Chayvialle, chef du bureau C2 « Fiscalité de l’épargne et du patrimoine »
 
-- Insee
-
-o Michel Duée, chef du Département des ressources et des conditions de vie des
-
-ménages
-
-o Aurélie Goin, cheffe de la division Logement et patrimoine
+- Insee o Michel Duée, chef du Département des ressources et des conditions de vie des ménages o Aurélie Goin, cheffe de la division Logement et patrimoine
 
 ### Universitaires
 

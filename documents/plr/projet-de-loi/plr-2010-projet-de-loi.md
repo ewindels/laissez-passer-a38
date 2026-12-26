@@ -120,13 +120,9 @@ En termes nominaux, le revenu disponible brut (RDB) des ménages a accéléré (
 
 Sont examinées ci-après :
 
-- les principales caractéristiques du budget de 2010 et de son exécution comparées aux années
+- les principales caractéristiques du budget de 2010 et de son exécution comparées aux années antérieures ;
 
-antérieures ;
-
-- l’évolution des autorisations et prévisions budgétaires résultant des lois de finances rectificatives et des
-
-mesures réglementaires ;
+- l’évolution des autorisations et prévisions budgétaires résultant des lois de finances rectificatives et des mesures réglementaires ;
 
 - l’analyse détaillée des opérations exécutées.
 
@@ -265,9 +261,7 @@ L’exécution des lois de finances pour 2010 peut être appréciée par compara
 
 - l’évolution du déficit budgétaire ;
 
-- l’évolution du besoin de financement des administrations publiques. L’ÉVOLUTION DES DEPENSES ET DES RECETTES DU BUDGET GÉNÉRAL
-
-(En milliards €)
+- l’évolution du besoin de financement des administrations publiques. L’ÉVOLUTION DES DEPENSES ET DES RECETTES DU BUDGET GÉNÉRAL (En milliards €)
 
 <!-- tableau id=p013-t263 pages=13 -->
 |  | 2006 | 2007 | 2008 | 2009 (3) | 2010 |
@@ -955,9 +949,7 @@ S’agissant des comptes spéciaux, une autorisation de découvert complémentai
 
 L’exercice 2010 s’achève sur un déficit budgétaire de 148,8 milliards €, soit une amélioration de 1 milliard € par rapport à la prévision retenue dans la loi de finances rectificative votée au mois de décembre, à 149,8 milliards €, incluant la prévision de consommation des reports de crédits pour 1,3 milliard €. Par rapport au déficit de l’année 2009 (- 138 milliards €), le déficit budgétaire 2010 est en augmentation de 10,8 milliards €. 2 LE BUDGET GÉNÉRAL EST MARQUÉ PAR UNE AUGMENTATION DES RECETTES ET UNE MAITRISE DES DÉPENSES 2.1 Les recettes nettes hors prélèvements sur recettes et fonds de concours sont en progression de 16,3 % par rapport à 2009 Les recettes nettes du budget général (hors prélèvements sur recettes et fonds de concours) s'élèvent à 271,7 milliards € contre 233,7 milliards € en 2009, mais s’inscrivent en retrait par rapport à la prévision de 273,6 milliards € de décembre :
 
-- le produit des recettes fiscales nettes s’établit à 253,6 milliards € contre 255 milliards € retenus en
-
-dernière loi de finances rectificative, du fait principalement de moindres rentrées fiscales au titre du dernier acompte de l’impôt sur les sociétés ;
+- le produit des recettes fiscales nettes s’établit à 253,6 milliards € contre 255 milliards € retenus en dernière loi de finances rectificative, du fait principalement de moindres rentrées fiscales au titre du dernier acompte de l’impôt sur les sociétés ;
 
 - les recettes non fiscales (18,2 milliards €) sont inférieures de 0,4 milliard € à la prévision de décembre.
 
@@ -1061,13 +1053,9 @@ PME
 
 Ces investissements d’avenir correspondent :
 
-- soit à des dépenses relatives à l'acquisition d'actifs (nouvelles infrastructures, équipements...), qui
+- soit à des dépenses relatives à l'acquisition d'actifs (nouvelles infrastructures, équipements...), qui viendront renforcer et élargir le patrimoine d’entités publiques ou celui de l'État ;
 
-viendront renforcer et élargir le patrimoine d’entités publiques ou celui de l'État ;
-
-- soit à des dépenses visant à acquérir un savoir ou une connaissance scientifique et qui suivent
-
-également une logique d’investissement, dans la mesure où ces dépenses renforcent à long terme la productivité de l'économie. Elles prennent alors la forme de subventions ou de transferts.
+- soit à des dépenses visant à acquérir un savoir ou une connaissance scientifique et qui suivent également une logique d’investissement, dans la mesure où ces dépenses renforcent à long terme la productivité de l'économie. Elles prennent alors la forme de subventions ou de transferts.
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS -->
@@ -1114,13 +1102,9 @@ Les ouvertures du programme d’investissements d’avenir ont bénéficié prin
 
 93 % pour atteindre 46,9 milliards € au lieu de 24,3 milliards € en 2009 ;
 
-- Economie : le montant des dépenses passe de 2,2 milliards € à 7,4 milliards € au bénéfice des petites et
+- Economie : le montant des dépenses passe de 2,2 milliards € à 7,4 milliards € au bénéfice des petites et moyennes entreprises et du développement de l’économie numérique ;
 
-moyennes entreprises et du développement de l’économie numérique ;
-
-- Ecologie, développement et aménagement durables : les dépenses sont en augmentation de 25,2 % et
-
-s’élèvent à 15,4 milliards € après 12,3 milliards € en 2009.
+- Ecologie, développement et aménagement durables : les dépenses sont en augmentation de 25,2 % et s’élèvent à 15,4 milliards € après 12,3 milliards € en 2009.
 
 <!-- p. 37 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS 37 -->
@@ -1220,13 +1204,9 @@ milliards € au lieu de 20 milliards € en 2009). En effet, depuis l’année 
 
 Le solde des comptes spéciaux hors FMI s’établit à + 2 milliards €, en amélioration de 2,4 milliards € par rapport à la dernière prévision et de 10,1 milliards € par rapport à l’exécution 2009 (- 8,1 milliards €) qui s’explique par :
 
-- une amélioration globale du solde des comptes de concours financiers qui enregistre un excédent de
+- une amélioration globale du solde des comptes de concours financiers qui enregistre un excédent de recette de 5,4 milliards € en 2010 au lieu d’un excédent de dépenses de 10,3 milliards € en 2009 ;
 
-recette de 5,4 milliards € en 2010 au lieu d’un excédent de dépenses de 10,3 milliards € en 2009 ;
-
-- une dégradation du solde des comptes d’affectation spéciale qui passe de + 1,7 milliard € en 2009
-
-à – 3,6 milliards €.
+- une dégradation du solde des comptes d’affectation spéciale qui passe de + 1,7 milliard € en 2009 à – 3,6 milliards €.
 
 L’évolution du solde des comptes d’affectation spéciale (CAS) résulte du CAS « Participations financières de l’État » qui a enregistré 6,7 milliards € de dépenses (au lieu de 1,8 milliard € en 2009), comprenant notamment la dotation en capital à l’Agence Nationale de la Recherche (3,7 milliards €) pour permettre la mise en place du plan « Campus ».
 
@@ -1236,13 +1216,9 @@ L’évolution relevée sur les comptes de concours financiers qui enregistrent 
 
 2009, du fait des prêts octroyés à la Grèce (4,4 milliards €) ;
 
-- le solde du compte « Prêts et avances à des particuliers ou à des organismes privés » s’améliore de 7,5
+- le solde du compte « Prêts et avances à des particuliers ou à des organismes privés » s’améliore de 7,5 milliards € en 2010 par rapport à 2009, année au cours de laquelle il avait enregistré 6,3 milliards € de prêts à la filière automobile ;
 
-milliards € en 2010 par rapport à 2009, année au cours de laquelle il avait enregistré 6,3 milliards € de prêts à la filière automobile ;
-
-- le solde du compte d’avances aux collectivités territoriales atteint + 10,2 milliards €, alors qu’il s’était
-
-inscrit en déficit de 1,5 milliard € en 2009. Cette amélioration s’explique par une diminution des dépenses d’avances aux collectivités locales liée à l’impact de la réforme de la taxe professionnelle (pas de versement de taxe professionnelle ni de la fiscalité nouvelle en 2010). A l’inverse, le compte enregistre les recouvrements de taxe professionnelle antérieurs à 2010 ainsi que les recettes d’ordre relevant du dispositif dit de « plafonnement valeur ajoutée » relatif à cet impôt.
+- le solde du compte d’avances aux collectivités territoriales atteint + 10,2 milliards €, alors qu’il s’était inscrit en déficit de 1,5 milliard € en 2009. Cette amélioration s’explique par une diminution des dépenses d’avances aux collectivités locales liée à l’impact de la réforme de la taxe professionnelle (pas de versement de taxe professionnelle ni de la fiscalité nouvelle en 2010). A l’inverse, le compte enregistre les recouvrements de taxe professionnelle antérieurs à 2010 ainsi que les recettes d’ordre relevant du dispositif dit de « plafonnement valeur ajoutée » relatif à cet impôt.
 
 Les comptes de commerce présentent un solde excédentaire de 0,1 milliard € (contre un solde prévisionnel en collectif de 0,2 milliard €).
 

@@ -1872,11 +1872,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 242 460 463 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4108,11 +4104,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 687 258 362 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5240,11 +5232,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 52 496 971 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5332,16 +5320,18 @@ CRÉDITS RELATIFS AU RECENSEMENT DE LA POPULATION (4,8 M€ en AE et 5,5 M€ en
 
 Les dépenses relatives au recensement de la population comprennent : · 1,6 M€ en AE et 2,3 M€ en CP pour la saisie, par lecture optique, des bulletins du recensement et les prestations d’impression ; · 2,4 M€ en AE et en CP pour les frais de déplacement répartis en 1,5 M€ en AE et 1,6 M€ en CP de dépenses de location de véhicules et 0,8 M€ en AE et en CP d’indemnités de déplacement des superviseurs ;
 
-· 0,8 M€ en AE et en CP pour des dépenses diverses (mobilier, fournitures, formation, téléphonie, communication).
+- 0,8 M€ en AE et en CP pour des dépenses diverses (mobilier, fournitures, formation, téléphonie, communication).
 
 <!-- p. 150 -->
 <!-- entete-page: 150 PLRG – RAP – Budget général / Budget annexe -->
 
 DÉPENSES DE FONCTIONNEMENT ET D’INFORMATIQUE HORS RECENSEMENT (3,7 M€ en AE et 5 M€ en CP) : Les dépenses concernant les autres activités relatives à cette action, telles que l’élaboration de l’indice des prix à la consommation, la gestion du fichier électoral, de celui de l’état-civil et du répertoire des entreprises et établissements (SIRENE) ou la diffusion de l’information statistique, se ventilent comme suit :
 
-· 0,6 M€ en AE et 0,5 M€ en CP pour l’affranchissement et les prestations d’impression ; · 0,8 M€ en AE et en CP pour des frais de déplacement dont une partie est afférente aux déplacements des enquêteurs ; · 1,8 M€ en AE et 3,2 M€ en CP de dépenses informatiques (saisie, achat de fichiers, entretiens de logiciels, téléphonie…) ;
+- 0,6 M€ en AE et 0,5 M€ en CP pour l’affranchissement et les prestations d’impression ;
+- 0,8 M€ en AE et en CP pour des frais de déplacement dont une partie est afférente aux déplacements des enquêteurs ;
+- 1,8 M€ en AE et 3,2 M€ en CP de dépenses informatiques (saisie, achat de fichiers, entretiens de logiciels, téléphonie…) ;
 
-· 0,5 M€ en AE et en CP de dépenses diverses (mobilier, fournitures, formation, communication). TITRE 5 : DÉPENSES D’INVESTISSEMENT (0,1 M€ en AE et en CP)
+- 0,5 M€ en AE et en CP de dépenses diverses (mobilier, fournitures, formation, communication). TITRE 5 : DÉPENSES D’INVESTISSEMENT (0,1 M€ en AE et en CP)
 
 Les dépenses d’investissement correspondent au service applicatif pour la collecte et l’exploitation des enquêtes de recensement et à la mise à jour du RIL
 
@@ -5511,7 +5501,8 @@ Ces dépenses correspondent aux frais généraux liés à la réalisation des en
 
 Les dépenses de fonctionnement de cette action, soit 3,1 M€ en AE et 5 M€ en CP comprennent essentiellement : · 0,6 M€ en AE et 0,4 M€ en CP pour les frais d’affranchissement ; · 0,3 M€ en AE et en CP pour l’impression et la documentation ;
 
-· 2,1 M€ en AE et en CP pour les frais de déplacement des enquêteurs (y compris la location de véhicules) ; · 2,1 M€ en CP pour les dépenses informatiques ;
+- 2,1 M€ en AE et en CP pour les frais de déplacement des enquêteurs (y compris la location de véhicules) ;
+- 2,1 M€ en CP pour les dépenses informatiques ;
 
 . 0,08 M€ en AE et 0,1 M€ en CP pour les dépenses diverses, comprenant notamment des frais de communication et de formation.
 
@@ -6591,11 +6582,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 9 034 409 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7264,11 +7251,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

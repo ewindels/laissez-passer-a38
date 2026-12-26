@@ -56,11 +56,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -2622,9 +2628,7 @@ EFFECTIFS
 
 Les effectifs affectés à l’action n°03 « Fiscalité des particuliers et fiscalité directe locale » correspondent :
 
-- aux effectifs des services des impôts des particuliers (SIP), services de la publicité foncière et l’enregistrement
-
-(SPFE) et des pôles de contrôle revenu-patrimoine (PCRP), des directions régionales et départementales des finances publiques (DR/DfiP) ;
+- aux effectifs des services des impôts des particuliers (SIP), services de la publicité foncière et l’enregistrement (SPFE) et des pôles de contrôle revenu-patrimoine (PCRP), des directions régionales et départementales des finances publiques (DR/DfiP) ;
 
 - aux personnels exerçant des activités d’accueil fiscal et/ou de recouvrement de l’impôt des particuliers dans les trésoreries de proximité, dans les pôles de recouvrement spécialisé (PRS), dans les équipes départementales de renfort et dans les DR/DFiP ;
 
@@ -3603,18 +3607,18 @@ Les directions et services ont mené à terme de nombreux chantiers en 2018 dans
 
 Au delà de ces chantiers transversaux, les structures du programme 218 ont poursuivi trois objectifs :
 
-### • Améliorer l’information du Parlement et la qualité des services rendus aux administrations.
+- Améliorer l’information du Parlement et la qualité des services rendus aux administrations.
 
 Pour répondre à cet objectif, en 2018, la DB a poursuivi son action d’amélioration des documents budgétaires destinés au Parlement dans le cadre du projet de loi de finances mais aussi du projet de loi de règlement. Parallèlement, l’AIFE a poursuivi ses projets de transformation numérique au travers notamment de la dématérialisation des factures, levier important de modernisation et de simplification de la relation financière de l’État et les entreprises. Les interfaces permettant le raccordement des entreprises au système d’information financière de l’État ont pu ainsi être déployées, permettant le dépôt de factures électroniques et leur intégration automatisée.
 
-### • Améliorer les conditions d’emploi des personnels.
+- Améliorer les conditions d’emploi des personnels.
 
 L'action sociale ministérielle participe à la politique de gestion des ressources humaines. Elle se traduit par des prestations diverses (restauration, logement, loisirs et aides pour les agents en difficulté) sous conditions de ressources. L’adaptation de cette offre de service aux besoins des agents constitue un enjeu important. Des travaux ont été conduits en 2018 en ce sens, en tenant compte des enseignements d'une large enquête réalisée en 2017 auprès des agents.
 
 <!-- p. 91 -->
 <!-- entete-page: PLR 2018 Conduite et pilotage des politiques économiques et financières RAPPORT ANNUEL DE PERFORMANCES Programme n° 218 91 -->
 
-### • Améliorer l’efficacité des fonctions support.
+- Améliorer l’efficacité des fonctions support.
 
 L’année 2018 a vu se concrétiser la réforme de la politique des achats résultant du décret du 3 mars 2016 visant à amplifier les économies sur les achats réalisés chaque année par l’État et ses opérateurs, à améliorer la politique d’achat et à intégrer les objectifs d’intérêt général tels que la protection de l’environnement ou l’insertion des personnes éloignées de l’emploi ou en situation de handicap. La réalisation de ces objectifs a reposé notamment sur une gouvernance renforcée dans la décision et la mise en œuvre de la politique des achats de l’État, la rationalisation des organisations achat dans les ministères, le développement de la professionnalisation des acteurs de la fonction achat grâce à une offre de formation adaptée et à l’animation d’un réseau social professionnel, la création d’une filière achat commune aux ministères et aux établissements publics et le développement du système d’information des achats. Les ministères économiques et financiers s'inscrivent dans cette dynamique déclinée au niveau ministériel par le secrétariat général.
 
@@ -7194,9 +7198,9 @@ Ces dépenses recouvrent notamment des travaux visant à l’accessibilité des 
 
 - 6,18 M€ en AE et 7,24 M€ en CP pour l’informatique. Les crédits ont notamment financé la refonte du portail externe de la douane, la construction d’une plateforme industrielle de datamining, le développement d’outils collaboratifs de type RSE, l’intégration de la sécurité dans les projets afin d’homologuer les applications avant leur mise en production ainsi que la mise en place des infrastructures haute disponibilité du système d’information Brexit.
 
-### – 6,37 M€ en AE et 6,83 M€ en CP pour le renouvellement du parc de véhicules ;
+- 6,37 M€ en AE et 6,83 M€ en CP pour le renouvellement du parc de véhicules ;
 
-### – 0,30 M€ en AE et 1,32 M€ en CP d’achat de matériel technique divers et immobilisations corporelles.
+- 0,30 M€ en AE et 1,32 M€ en CP d’achat de matériel technique divers et immobilisations corporelles.
 
 <!-- p. 174 -->
 <!-- entete-page: 174 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2018 -->

@@ -1780,9 +1780,7 @@ Périmètre retenu pour les effectifs gérés : Le périmètre retenu intègre :
 
 - agents détachés entrants,
 
-- agents en position normale d’activité « PNA » entrants, militaires,
-
-agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations de gestion). En revanche ne sont pas comptabilisés :
+- agents en position normale d’activité « PNA » entrants, militaires, agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations de gestion). En revanche ne sont pas comptabilisés :
 
 - les mises à dispositions « entrantes » gratuites,
 
@@ -6117,7 +6115,7 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 <!-- p. 159 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 159 -->
 
-##### • rubrique « socle d’exécution retraité » :
+- rubrique « socle d’exécution retraité » :
 
 La ligne « autres » des dépenses débasées du socle 2024, comprend les indemnités de rupture conventionnelle (0,64 M€), les indemnités de télétravail (1 M€), et les retenues pour service non fait (-0,10 M€).
 

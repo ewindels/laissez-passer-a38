@@ -1536,17 +1536,13 @@ Plusieurs dispositifs mis en œuvre par le MAAP sont pluriannuels et génèrent 
 
 - le solde des engagements sur les crédits d’intervention des offices (169 M€) ;
 
-- le solde des engagements sur les mesures agro-environnementales et territoriales, hors ICHN et PHAE
-
-(133,7 M€) ;
+- le solde des engagements sur les mesures agro-environnementales et territoriales, hors ICHN et PHAE (133,7 M€) ;
 
 - le solde des engagements sur les dispositifs de modernisation des exploitations, hors prêts (126,5 M€) ;
 
 - le solde des engagements sur les dispositifs pêche (98,4 M€) ;
 
-- le solde des engagements sur les divers dispositifs d’installation (hors prêts) et d’aides à la cessation d’activité
-
-(88,2 M€) ;
+- le solde des engagements sur les divers dispositifs d’installation (hors prêts) et d’aides à la cessation d’activité (88,2 M€) ;
 
 - le solde des engagements de la campagne 2009 de la PNSVA (66 M€) ;
 
@@ -2705,9 +2701,7 @@ Les dépenses de l’action 16 s’élèvent en 2009 à 135 573 440 € en AE et
 
 - la LFR (2) n° 2009-431 du 20/04/2009 : 0,01 M€ en AE=CP de réserves parlementaires.
 
-- le redéploiement en programmation budgétaire initiale de 4 M€ en AE=CP vers l’ICHN (action 14) - le redéploiement de la mise en réserve initiale pour financer les impasses des autres actions du programme 154
-
-(7,9 M€ en AE et 6,5 M€ en CP) ;
+- le redéploiement en programmation budgétaire initiale de 4 M€ en AE=CP vers l’ICHN (action 14) - le redéploiement de la mise en réserve initiale pour financer les impasses des autres actions du programme 154 (7,9 M€ en AE et 6,5 M€ en CP) ;
 
 - le redéploiement de 14,3 M€ en AE=CP vers l’action 15 pour permettre le paiement de la note de débit de 31,5 M€ au titre de la clôture de la programmation IFOP 94-99 Objectif 5A, en complément des 17,2 M€ en AE=CP mobilisés sur le programme technique 024 IFOP 94-99. 2) des reliquats de crédits de 5,7 M€ en AE et 57,8 M€ en CP correspondant à :
 
@@ -3212,9 +3206,7 @@ Pour ce qui concerne les opérations en capital hors crédits d'intervention (22
 
 - les travaux d'aménagement des locaux des directions régionales et du siège (1,7 M€) ;
 
-- les dépenses relatives au renouvellement et à l'acquisition des équipements en matériel et mobilier de bureau
-
-(0,5 M€). A noter que l'établissement supporte chaque année (1,667 M€ en 2009) la charge correspondant à l'amortissement de l'emprunt budgétaire contracté dans le cadre de la construction du siège lors de l'opération de délocalisation du CNASEA à Limoges. La capacité d'autofinancement (CAF) s'élève en 2009 à 9,21 M€ (hors crédits d'intervention). Elle n'a pas permis de couvrir l'intégralité des opérations d'investissement. Un prélèvement sur le fonds de roulement (FdRt) de l'établissement est donc opéré à hauteur de 14,4 M€. Ce schéma était prévu dès la construction du budget de référence. Le fonds de roulement atteint à la fin de l'année 2009 42,9 M€. Ce niveau est artificiellement élevé. En effet, plusieurs opérations viendront s'imputer en 2010 sur ce montant :
+- les dépenses relatives au renouvellement et à l'acquisition des équipements en matériel et mobilier de bureau (0,5 M€). A noter que l'établissement supporte chaque année (1,667 M€ en 2009) la charge correspondant à l'amortissement de l'emprunt budgétaire contracté dans le cadre de la construction du siège lors de l'opération de délocalisation du CNASEA à Limoges. La capacité d'autofinancement (CAF) s'élève en 2009 à 9,21 M€ (hors crédits d'intervention). Elle n'a pas permis de couvrir l'intégralité des opérations d'investissement. Un prélèvement sur le fonds de roulement (FdRt) de l'établissement est donc opéré à hauteur de 14,4 M€. Ce schéma était prévu dès la construction du budget de référence. Le fonds de roulement atteint à la fin de l'année 2009 42,9 M€. Ce niveau est artificiellement élevé. En effet, plusieurs opérations viendront s'imputer en 2010 sur ce montant :
 
 - 20,1 M€ seront prélevés en 2010 sur ce fonds de roulement notamment pour assurer la couverture des engagements 2009 reportés sur 2010, au titre notamment des investissements informatiques (18,2 M€) ;
 
@@ -4827,9 +4819,7 @@ Ce montant est supérieur aux 42 235 020 € en AE et inférieur aux 42 229 517 
 
 - le rattachement de 196 326 € en AE=CP par la voie des fonds de concours ;
 
-- le redéploiement de la mise en réserve initiale pour financer Klaus : 2 915 436 € en AE et 2 993 360 € en CP
-
-(-2 223 564 € en AE et -1 154 521 de mise en réserve initiale appliquée en PBI sur les dispositifs hors Klaus et +5 139 000 € en AE et + 4 147 881 € de gel mobilisés pour financer les mesures Klaus de l’action 4) ;
+- le redéploiement de la mise en réserve initiale pour financer Klaus : 2 915 436 € en AE et 2 993 360 € en CP (-2 223 564 € en AE et -1 154 521 de mise en réserve initiale appliquée en PBI sur les dispositifs hors Klaus et +5 139 000 € en AE et + 4 147 881 € de gel mobilisés pour financer les mesures Klaus de l’action 4) ;
 
 - un redéploiement complémentaire évalué à -756 866 € en AE et -5 057 242 € en CP. 2) A des reliquats de crédits évalués à :
 
@@ -8760,9 +8750,7 @@ Guyane pour un montant total d’avance de 470 000 € ;
 
 800 000 € ;
 
-- les marchés relatifs à la refonte et à la modernisation du système d’information des ressources humaines,
-
-(Agorha) pour un montant total d’avance de 400 000 €.
+- les marchés relatifs à la refonte et à la modernisation du système d’information des ressources humaines, (Agorha) pour un montant total d’avance de 400 000 €.
 
 ### Tableau n°2
 
@@ -8925,9 +8913,7 @@ Vaugirard ;
 
 - les investissements pluriannuels immobiliers (12,3 M€) ;
 
-- le remboursement des personnels mis à disposition du ministère de l’alimentation, de l'agriculture et de la pêche
-
-(3 M€ pour les agents des caisses de Mutuelle Sociale Agricole (MSA) et 4,8 M€ pour les autres agents).
+- le remboursement des personnels mis à disposition du ministère de l’alimentation, de l'agriculture et de la pêche (3 M€ pour les agents des caisses de Mutuelle Sociale Agricole (MSA) et 4,8 M€ pour les autres agents).
 
 <!-- p. 256 -->
 <!-- entete-page: 256 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2009 -->

@@ -650,7 +650,7 @@ En 2027, la DSJ, en coordination avec le secrétariat général, concentre son a
 
 ##### À la suite des annonces du garde des Sceaux visant à créer un « choc numérique » au sein du ministère de la Justice, la DSJ travaille avec les autres directions du ministère pour accélérer les évolutions numériques. Un plan d’action a été élaboré autour de quatre axes :
 
-##### • Le zéro papier ;
+- Le zéro papier ;
 
 - Le développement de l’intelligence artificielle ;
 
@@ -4893,11 +4893,11 @@ Pour faciliter l’articulation des services, garantir une prise en charge de qu
 
 ##### 4. Rénover les dispositifs de prise en charge pour s’adapter aux besoins des mineurs, éviter les ruptures de parcours et renforcer la lutte contre la délinquance
 
-##### • Renforcer le milieu ouvert
+##### Renforcer le milieu ouvert
 
 Le milieu ouvert garantit la cohérence du suivi du mineur par la désignation d’un éducateur référent, présent tout au long de son parcours, en lien avec tous les acteurs de son environnement. Les professionnels du milieu ouvert sont en première ligne dans la mise en œuvre du code de la justice pénale des mineurs (CJPM), qui a profondément transformé leurs pratiques professionnelles. En 2024-2025, la DPJJ a engagé une réflexion approfondie « Repenser le Milieu Ouvert (RMO) à l’aune du CJPM » avec le concours de la direction interministérielle de la transformation publique (DITP). Le diagnostic a confirmé l’accroissement de la charge de travail en milieu ouvert. Si des renforts ont été déployés en 2026, la DPJJ poursuit désormais l’examen des modalités de consolidation et de renforcement durable des services, afin d’assurer des conditions d’exercice adaptées et une prise en charge pleinement sécurisée des publics suivis. À ce titre, la PJJ a engagé la démarche innovante « Porter l’Élan », destinée à renforcer le pouvoir d’agir des professionnels et à libérer du temps éducatif pour accroître l’efficacité de l’action menée auprès des jeunes.
 
-##### • Garantir un placement judiciaire sans rupture
+##### Garantir un placement judiciaire sans rupture
 
 La transformation, au 1er septembre 2026, des centres éducatifs fermés (CEF) du secteur public et des unités éducatives d’hébergement collectif (UEHC) en unités judiciaires à priorité éducative (UJPE) poursuit un objectif d’harmonisation de l’offre d’hébergement, en affirmant une priorité donnée à l’insertion et à la santé, pour répondre aux besoins des mineurs et améliorer les conditions de travail des professionnels. Le plein aboutissement de cette réforme nécessitera de poursuivre des investissements immobiliers permettant de transformer le parc existant en locaux adaptés au modèle de prise en charge des UJPE.
 

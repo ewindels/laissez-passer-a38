@@ -1951,9 +1951,7 @@ Le plafond d’emplois de l’année 2011 est ajusté dans ce contexte, en prena
 
 - 54 ETPT (1 G1 – 33 G2 – 20 G5) sont transférés sur le programme 105 du MAEE, au titre du transfert par les ministères concernés de la charge de travail pour la mise en œuvre des services communs de gestion (SCG interministériels) en ambassade, mesure RGPP (Défense, Intérieur, Budget (DGFIP), Économie (Direction générale du Trésor)).
 
-- 60 ETPT de catégorie G5 sont transférés sur le programme 105 du MAEE par les ministères concernés
-
-(Défense, Intérieur, Économie (Direction générale du Trésor, Douanes) au titre de la globalisation des dépenses des différents services de l’État à l’étranger, représentant les fractions d’ETP d’agents de droit local en quotes-parts qu’ils assumaient jusqu’en 2010.
+- 60 ETPT de catégorie G5 sont transférés sur le programme 105 du MAEE par les ministères concernés (Défense, Intérieur, Économie (Direction générale du Trésor, Douanes) au titre de la globalisation des dépenses des différents services de l’État à l’étranger, représentant les fractions d’ETP d’agents de droit local en quotes-parts qu’ils assumaient jusqu’en 2010.
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
@@ -1968,15 +1966,11 @@ Le plafond d’emplois de l’année 2011 est ajusté dans ce contexte, en prena
 
 - 51 ETPT de catégorie G3 du programme 209 sont transférés à l’Agence française de Développement (AFD) au titre d’un transfert de compétence opérationnelle dans le domaine des biens publics mondiaux (santé, éducation, agriculture, environnement).
 
-- 8 ETPT de catégorie G3 du programme 209 correspondant à 8 assistants techniques en poste à l’OMS
-
-(Suisse) sont supprimés afin de permettre le transfert de la masse salariale correspondante sur le titre 6 du programme et la prise en charge directe de la rémunération de ces agents par l’OMS, conformément aux recommandations des autorités helvétiques.
+- 8 ETPT de catégorie G3 du programme 209 correspondant à 8 assistants techniques en poste à l’OMS (Suisse) sont supprimés afin de permettre le transfert de la masse salariale correspondante sur le titre 6 du programme et la prise en charge directe de la rémunération de ces agents par l’OMS, conformément aux recommandations des autorités helvétiques.
 
 - 1 ETPT de catégorie G5 du programme 209 correspondant à un ADL en poste à Minsk (Belarus) est supprimé afin de permettre le transfert de la masse salariale correspondante sur le titre 6 du programme et la prise en charge directe de cet agent par le centre franco-biélorusse de sciences politiques et d’études européennes de Minsk.
 
-- 1 ETPT (catégorie G1– programme 105) est transféré aux services du Premier ministre au titre de la
-
-contribution du MAEE à la mise en place de nouvelles structures rattachées au SPM (cabinet de l’espace rural et de l’aménagement du territoire, cabinet des relations avec le Parlement, Mission Grand Paris, Commissariat général à l’investissement). 3 -  Enfin, des mesures d’ajustement entre programmes et entre catégories ont été effectuées comme chaque année, afin de prendre en compte essentiellement les ajustements locaux des dispositifs en place et la mutualisation de moyens à l'étranger au sein des services communs de gestion. Le détail de ces différentes étapes de l’évolution du plafond d’emplois est retracé dans les tableaux suivants :
+- 1 ETPT (catégorie G1– programme 105) est transféré aux services du Premier ministre au titre de la contribution du MAEE à la mise en place de nouvelles structures rattachées au SPM (cabinet de l’espace rural et de l’aménagement du territoire, cabinet des relations avec le Parlement, Mission Grand Paris, Commissariat général à l’investissement). 3 - Enfin, des mesures d’ajustement entre programmes et entre catégories ont été effectuées comme chaque année, afin de prendre en compte essentiellement les ajustements locaux des dispositifs en place et la mutualisation de moyens à l'étranger au sein des services communs de gestion. Le détail de ces différentes étapes de l’évolution du plafond d’emplois est retracé dans les tableaux suivants :
 
 <!-- tableau id=p076-t596 pages=76 -->
 |  | G1 | G2 | G3 | G4 | G5 | TOTAL |
@@ -2847,9 +2841,7 @@ Les crédits de cette ligne concourent également au financement de fonds fiduci
 
 - de fonds fiduciaires basés à l’OCDE, qui assurent la participation de la France à plusieurs organismes de développement appartenant à l’organisation ou hébergées par elle : le Club du Sahel et de l’Afrique de l’ouest, le forum pour le partenariat avec l’Afrique, le Centre de développement et le Comité d’aide au développement ;
 
-- du fonds fiduciaire pour le financement de l'étude du réseau informel d'évaluation des institutions multilatérales
-
-(Multilateral Organization Performance Assessment Network, MOPAN).
+- du fonds fiduciaire pour le financement de l'étude du réseau informel d'évaluation des institutions multilatérales (Multilateral Organization Performance Assessment Network, MOPAN).
 
 Par ailleurs, suite au refus de la Suisse d’octroyer l’immunité diplomatique aux assistants techniques placés auprès de l’OMS, il a été choisi de mettre un terme à leur prise en charge sur titre 2 et de verser le montant correspondant à l’OMS. Cela se traduit :
 
@@ -3295,9 +3287,7 @@ Paramètres de répartition des crédits :
 
 - le pourcentage de temps de travail que les agents en chancellerie déclarent consacrer à chaque programme ; il s’agit des « Équivalents Temps Plein Travaillé (ETPT) analytiques », basés sur une redistribution des effectifs des actions de support entre programmes ;
 
-- le coût réel moyen (T2), basé sur les catégories MAEE de ressources humaines (G1, G2, G3, G4, G5), les grades
-
-(A, B, C) et les différentes masses salariales des pays de l’échantillon. Ce coût est pondéré par le pourcentage de temps de travail de chaque agent ;
+- le coût réel moyen (T2), basé sur les catégories MAEE de ressources humaines (G1, G2, G3, G4, G5), les grades (A, B, C) et les différentes masses salariales des pays de l’échantillon. Ce coût est pondéré par le pourcentage de temps de travail de chaque agent ;
 
 - les dépenses de fonctionnement des postes (T3). Ces crédits sont classés par rubrique (1/frais de représentation et de missions, 2/informatique et communication, 3/ressources humaines, 4/immobilier et sécurité, 5/autre soutien réseau, 6/soutien en centrale). Chacune de ces rubriques est ventilée sur la base d’une clé de répartition adaptée (quote-part du temps de travail de l’ambassadeur, des agents transversaux, m² par programme, etc.) sur la base d’un échantillon de 25 pays.
 

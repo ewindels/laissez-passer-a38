@@ -2175,9 +2175,7 @@ Les 41 ETPT de la Commission nationale des comptes de campagne et des financemen
 
 - Les collaborateurs permanents sont :
 
-- des agents titulaires de la fonction publique d’État détachés sur contrat, - des agents contractuels (CDD de 1 à 3 ans et CDI). La commission compte parmi ses effectifs permanents (34 agents permanents) un fort pourcentage de cadres A
-
-(60%).
+- des agents titulaires de la fonction publique d’État détachés sur contrat, - des agents contractuels (CDD de 1 à 3 ans et CDI). La commission compte parmi ses effectifs permanents (34 agents permanents) un fort pourcentage de cadres A (60%).
 
 - Les collaborateurs occasionnels sont recrutés par voie de contrat à durée déterminée (contrat de 1 à 5 mois).
 
@@ -2647,30 +2645,30 @@ Le programme « Vie politique, cultuelle et associative » bénéficie de six d�
 
 Le programme « Conduite et Pilotage des Politiques de l’Intérieur » porte les fonctions de pilotage du ministère de l’Intérieur de l’Outre-mer et des Collectivités territoriales ainsi que les fonctions support à dimension transversale exercées par le secrétariat général. Ses orientations s’inscrivent en pleine cohérence avec celles de la mission « Administration générale et territoriale de l’État » : assurer la permanence de l’État dans sa fonction essentielle de garant de l’ordre public, assurer l’administration et la continuité territoriales, participer pleinement à la réforme et à la modernisation de l’État. La mise en œuvre de ces orientations concerne au premier chef l’animation et le pilotage de politiques transversales.
 
-### • Les ressources humaines :
+- Les ressources humaines :
 
 Depuis 2006, le ministère s’est engagé dans un mouvement de fusion des corps dans les filières administratives et techniques. En simplifiant l’architecture statutaire du ministère, cette réforme permet de faciliter la mobilité professionnelle des agents en évoluant dans des périmètres nombreux et variés : administration centrale, préfecture, services de police et de gendarmerie, juridictions administratives. Après une première phase de fusion en 2007 pour les corps administratifs, puis en 2008 dans la filière technique, le processus s’achèvera en janvier 2010 avec l’intégration des personnels administratifs de police des catégories B et C dans les deux corps déjà fusionnés. Cette réforme s’accompagne d’une harmonisation des modalités de gestion des personnels concernés, conformément au principe d’égalité entre les fonctionnaires d’un même corps, tout en assurant le respect des spécificités propres à chaque domaine d’activité de ce périmètre élargi. Dans le domaine de l’action sociale, les politiques concernent en priorité les catégories d’agents les plus fragiles. S’agissant de la politique en faveur de l’insertion et du recrutement des personnes handicapées, les effets attendus du plan triennal ministériel seront maintenus en 2010 grâce à la convention de partenariat avec le fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP). La recherche de mutualisations interministérielles permettra d’aboutir à une déconcentration optimisée des crédits.
 
-### • La politique immobilière du ministère :
+- La politique immobilière du ministère :
 
 S’agissant de l’immobilier de l’administration centrale, la mise en œuvre du schéma directeur se poursuit par la rationalisation et l’amélioration des implantations parisiennes du ministère, notamment à la suite de changements structurels (intégration de l’état-major de la direction générale de la gendarmerie nationale, départ des services de l’immigration) qui imposent de recentrer l’îlot « Beauvau » autour des fonctions d’état-major.
 
-### • La sécurisation et la continuité des systèmes d’information et de communication :
+- La sécurisation et la continuité des systèmes d’information et de communication :
 
 Elles constituent un enjeu essentiel pour le ministère, tant pour ce qui concerne la continuité des liaisons gouvernementales que pour ce qui relève des grandes applications réglementaires. Les moyens nécessaires au maintient en condition opérationnelle des infrastructures réseaux et télécommunication, des plates-formes d’exploitation centralisées des applications et, d’une manière générale, des moyens concourant à la réalisation des projets communs à l’ensemble des services, permettent au ministère de répondre aux enjeux technologiques de l’administration électronique.
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 216 Conduite et pilotage des politiques de l’intérieur 83 -->
 
-### • La défense de l’État et la protection juridique des fonctionnaires :
+- La défense de l’État et la protection juridique des fonctionnaires :
 
 Cette mission à fort enjeu pour l’équilibre financier du programme CPPI, compte tenu du caractère difficilement prévisible des contentieux et des liens étroits de cette activité avec les événements de société, a conduit à engager, avec les préfets, des actions de rationalisation en vue de prévenir les contentieux et traiter dans les meilleures conditions les conséquences financières des actions de l’État lorsqu’elles conduisent inéluctablement à l’engagement de sa responsabilité. Ces actions ont permis jusqu’à présent de limiter les impacts financiers et seront poursuivies. S’agissant plus spécifiquement du contentieux d’indemnisation des communes au titre de la délivrance des cartes nationales d’identité et des passeports, l’article 103 de la loi de finances rectificative pour 2008 a prévu un dispositif d’apurement en trois ans sur la base de 3 € par titre.
 
-### • Les achats :
+- Les achats :
 
 La mise en œuvre de la réforme des achats de l’État, pilotée pour l’ensemble des services du ministère par le responsable ministériel des achats (RMA) vise, sur les segments d’achats courants, à améliorer les modes de gestion, rechercher une plus grande performance des achats dans le contexte particulièrement contraint des finances publiques, et contribuer à la professionnalisation  de la fonction achats du ministère. Les premiers chantiers engagés concernent les solutions d’impression, l’affranchissement, l’externalisation de l’entretien / maintenance du parc automobile non opérationnel, le développement de la carte d’achat, l’optimisation de la consommation d’énergie et les fournitures de bureau. Une étude est menée en parallèle afin de rationaliser l’organisation actuelle des achats du ministère en administration centrale en lien avec le déploiement de CHORUS en 2010.
 
-### • L’efficience des moyens de fonctionnement dans le cadre de l’État exemplaire :
+- L’efficience des moyens de fonctionnement dans le cadre de l’État exemplaire :
 
 La gestion rigoureuse des moyens de fonctionnement des services intègre les objectifs de politique de développement durable définis par le comité d’orientation du Grenelle de l’environnement. Achats durables et socialement responsables, gestion immobilière tendant vers la haute qualité environnementale, élimination des déchets électriques et électroniques, sont les axes de progrès fixés aux services gestionnaires. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4076,13 +4074,9 @@ Le programme « Conduite et pilotage des politiques de l’intérieur » est à 
 
 \2. un déversement de crédits immobiliers et/ou de fonctionnement provenant de l’action 5 vers les 5 missions précitées :
 
-- la mission « Administration générale et territoriale de l’État » : programmes 307 (action 1 à 4) et 232
+- la mission « Administration générale et territoriale de l’État » : programmes 307 (action 1 à 4) et 232 (actions 2) ;
 
-(actions 2) ;
-
-- la mission « Sécurité civile » : programmes 161 précité (actions 1 à 4) et 128 « Coordination des moyens
-
-de secours » (actions 1 et 2) ;
+- la mission « Sécurité civile » : programmes 161 précité (actions 1 à 4) et 128 « Coordination des moyens de secours » (actions 1 et 2) ;
 
 - la mission « Relations avec les collectivités territoriales » : programme 122 (action 2) ;
 

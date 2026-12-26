@@ -37,8 +37,6 @@ PAR M. THIBAULT BAZIN,
 
 Député.
 
-——
-
 Voir les numéros :
 
 Sénat : 1re lecture : 470, 488, 489 et T.A. 80 (2025-2026).
@@ -85,9 +83,7 @@ I.  LA RUPTURE CONVENTIONNELLE INDIVIDUELLE, UN MODE DE RUPTURE
 
 EN PROGRESSION ET COÛTEUX POUR LE RÉGIME D’ASSURANCE CHÔMAGE
 
-● Conçue comme un outil de sécurisation des transitions professionnelles et d’apaisement des relations entre l’employeur et le salarié, la rupture conventionnelle individuelle a connu une progression continue depuis sa création en 2008 (2). Avec 515 000 ruptures conventionnelles individuelles signées en 2024, contre 440 000 en 2019, le recours à ce mode de rupture a augmenté de 17 % en cinq ans (3). Son succès tient notamment à la souplesse qu’il offre aux employeurs comme aux salariés. Il constitue un instrument de flexibilisation du marché du
-
-(1) Voir en complément le rapport n° 2633 fait, en première lecture, au nom de la commission des affaires sociales par M. Thibault Bazin, député, sur le présent projet de loi. (2) Définie aux articles L. 1237-11 du code du travail, elle est issue de l’accord national interprofessionnel (ANI)
+- Conçue comme un outil de sécurisation des transitions professionnelles et d’apaisement des relations entre l’employeur et le salarié, la rupture conventionnelle individuelle a connu une progression continue depuis sa création en 2008 (2). Avec 515 000 ruptures conventionnelles individuelles signées en 2024, contre 440 000 en 2019, le recours à ce mode de rupture a augmenté de 17 % en cinq ans (3). Son succès tient notamment à la souplesse qu’il offre aux employeurs comme aux salariés. Il constitue un instrument de flexibilisation du marché du (1) Voir en complément le rapport n° 2633 fait, en première lecture, au nom de la commission des affaires sociales par M. Thibault Bazin, député, sur le présent projet de loi. (2) Définie aux articles L. 1237-11 du code du travail, elle est issue de l’accord national interprofessionnel (ANI)
 
 du 11 janvier 2008 sur la modernisation du marché du travail, qui a été transposé par la loi n° 2008 596 du 25 juin 2008 portant modernisation du marché du travail. (3) Dares, « Les ruptures conventionnelles », janvier 2026.
 
@@ -100,15 +96,13 @@ En l’état du droit, la rupture conventionnelle individuelle ouvrant des droit
 
 En moyenne, d’après les données de l’Unedic, en 2024, 565 000 allocataires étaient indemnisés chaque mois par l’assurance chômage après une rupture conventionnelle, soit 20 % des allocataires indemnisés. Les dépenses d’allocations liées aux ruptures conventionnelles représentent un montant global de 9,4 milliards d’euros, soit 26 % des dépenses totales d’allocations chômage.
 
-● Cette évolution doit également être appréciée à la lumière des caractéristiques spécifiques des allocataires ayant conclu une rupture conventionnelle. Ces derniers apparaissent en effet plus fréquemment en première partie de carrière ; ils présentent un niveau de qualification plus élevé, ainsi que des trajectoires professionnelles plus stables comparativement à l’ensemble des allocataires. Ils bénéficient également de droits d’indemnisation plus longs et d’allocations journalières en moyenne plus élevées (3). Ces analyses suggèrent que les allocataires concernés bénéficient de chances objectives plus favorables de retrouver un emploi.
+- Cette évolution doit également être appréciée à la lumière des caractéristiques spécifiques des allocataires ayant conclu une rupture conventionnelle. Ces derniers apparaissent en effet plus fréquemment en première partie de carrière ; ils présentent un niveau de qualification plus élevé, ainsi que des trajectoires professionnelles plus stables comparativement à l’ensemble des allocataires. Ils bénéficient également de droits d’indemnisation plus longs et d’allocations journalières en moyenne plus élevées (3). Ces analyses suggèrent que les allocataires concernés bénéficient de chances objectives plus favorables de retrouver un emploi.
 
 II.  UNE ÉVOLUTION CIBLÉE DES RÈGLES D’INDEMNISATION TRANPOSANT
 
 STRICTEMENT L’AVENANT DU 25 FÉVRIER 2026 CONCLU PAR LES PARTENAIRES SOCIAUX
 
-● L’article unique du présent projet de loi vise à pourvoir la base légale nécessaire à l’agrément de l’avenant conclu entre les partenaires sociaux le 25 février 2026. Ledit accord prévoit l’instauration de durées maximales d’indemnisation spécifiques pour les demandeurs d’emploi ayant conclu une rupture conventionnelle individuelle. La mesure prévue par les partenaires sociaux réduit plus précisément la durée d’indemnisation de droit commun à quinze mois pour les allocataires âgés de moins de 55 ans (contre 18 mois pour les autres modes de rupture), et à 20,5 mois pour les allocataires âgés de 55 ans et
-
-(1) Analyses de l’Unedic, « Panorama statistique sur les ruptures conventionnelles », février 2026. (2) Voir plusieurs études : Dares, « Les salariés ayant signé une rupture conventionnelle : une pluralité de motifs conduit à la rupture de contrat », octobre 2013 ; « CDD, CDI : comment évoluent les embauches et les ruptures depuis 25 ans ? », juin 2018 ; Pauline Carry, Adrien Mangold et Benjamin Schoefer, « Rupture conventionnelle et licenciement : conflit ou coopération ? », notes de l’Institut des politiques publiques n° 117, novembre 2025. (3) Unedic, ibid.
+- L’article unique du présent projet de loi vise à pourvoir la base légale nécessaire à l’agrément de l’avenant conclu entre les partenaires sociaux le 25 février 2026. Ledit accord prévoit l’instauration de durées maximales d’indemnisation spécifiques pour les demandeurs d’emploi ayant conclu une rupture conventionnelle individuelle. La mesure prévue par les partenaires sociaux réduit plus précisément la durée d’indemnisation de droit commun à quinze mois pour les allocataires âgés de moins de 55 ans (contre 18 mois pour les autres modes de rupture), et à 20,5 mois pour les allocataires âgés de 55 ans et (1) Analyses de l’Unedic, « Panorama statistique sur les ruptures conventionnelles », février 2026. (2) Voir plusieurs études : Dares, « Les salariés ayant signé une rupture conventionnelle : une pluralité de motifs conduit à la rupture de contrat », octobre 2013 ; « CDD, CDI : comment évoluent les embauches et les ruptures depuis 25 ans ? », juin 2018 ; Pauline Carry, Adrien Mangold et Benjamin Schoefer, « Rupture conventionnelle et licenciement : conflit ou coopération ? », notes de l’Institut des politiques publiques n° 117, novembre 2025. (3) Unedic, ibid.
 
 <!-- p. 7 -->
 <!-- entete-page: — 7 — -->
@@ -119,11 +113,11 @@ L’entrée en vigueur de cette stipulation conventionnelle nécessite une modif
 
 L’accord prévoit également des durées spécifiques pour les territoires ultramarins afin de tenir compte des caractéristiques locales du marché du travail. Les partenaires sociaux ont également souhaité introduire une clause protectrice pour les seniors qui conserveraient la possibilité de bénéficier des durées maximales applicables dans le régime de droit commun. Cette prolongation serait accordée aux allocataires âgés de 55 ans et plus par France Travail sous réserve d’un examen de situation intervenant au douzième mois d’indemnisation.
 
-● Cette réforme poursuit plusieurs objectifs complémentaires. Elle vise d’abord à renforcer l’incitation à la reprise d’emploi avant l’épuisement des droits pour des allocataires présentant, en moyenne, de meilleures perspectives de retour à l’emploi (1). Elle tend également à limiter les effets de substitution observés avec les démissions en influençant les comportements de recours à la rupture conventionnelle. Enfin, sur le plan financier, les économies attendues pour le régime d’assurance chômage sont estimées entre 600 et 800 millions d’euros par an à compter de 2029 (2).
+- Cette réforme poursuit plusieurs objectifs complémentaires. Elle vise d’abord à renforcer l’incitation à la reprise d’emploi avant l’épuisement des droits pour des allocataires présentant, en moyenne, de meilleures perspectives de retour à l’emploi (1). Elle tend également à limiter les effets de substitution observés avec les démissions en influençant les comportements de recours à la rupture conventionnelle. Enfin, sur le plan financier, les économies attendues pour le régime d’assurance chômage sont estimées entre 600 et 800 millions d’euros par an à compter de 2029 (2).
 
 Le Conseil d’État, dans son avis sur le projet de loi (3), a estimé qu’une telle différenciation entre demandeurs d’emploi ne méconnait pas le principe d’égalité devant la loi dès lors qu’elle repose sur une différence objective de situation en lien direct avec l’objet de l’assurance chômage qui est d’assurer l’indemnisation des travailleurs privés d’emploi tout en encourageant la reprise d’une activité professionnelle. Il a notamment relevé à ce titre les caractéristiques particulières des allocataires concernés ainsi que le caractère consenti de la rupture conventionnelle individuelle par rapport à une situation de privation involontaire.
 
-● Le rapporteur souligne ainsi le caractère équilibré de l’accord négocié entre les partenaires sociaux dont le texte proposé par le Gouvernement respecte strictement la lettre. Celui-ci ne prévoit en effet aucune extension de la faculté de modulation à d’autres modes de rupture du contrat de travail et se borne à tirer les conséquences législatives nécessaires à l’agrément de l’avenant issu du dialogue social.
+- Le rapporteur souligne ainsi le caractère équilibré de l’accord négocié entre les partenaires sociaux dont le texte proposé par le Gouvernement respecte strictement la lettre. Celui-ci ne prévoit en effet aucune extension de la faculté de modulation à d’autres modes de rupture du contrat de travail et se borne à tirer les conséquences législatives nécessaires à l’agrément de l’avenant issu du dialogue social.
 
 * *     *
 
@@ -148,7 +142,7 @@ A.  CRÉÉE EN 2008, LA RUPTURE CONVENTIONNELLE INDIVIDUELLE
 
 OUVRE DES DROITS À L’ASSURANCE CHÔMAGE
 
-● Issue de l’accord national interprofessionnel du 11 janvier 2008 sur la modernisation du marché du travail, transposé par la loi n° 2008-596 du 25 juin 2008 portant modernisation du marché du travail (1), la rupture conventionnelle individuelle permet à l’employeur et au salarié de « convenir en commun des conditions de la rupture du contrat de travail qui les lie » (2). La création de ce mode de rupture, distinct de la démission ou du licenciement, visait à encourager les séparations à l’amiable et à réduire les situations de contentieux.
+- Issue de l’accord national interprofessionnel du 11 janvier 2008 sur la modernisation du marché du travail, transposé par la loi n° 2008-596 du 25 juin 2008 portant modernisation du marché du travail (1), la rupture conventionnelle individuelle permet à l’employeur et au salarié de « convenir en commun des conditions de la rupture du contrat de travail qui les lie » (2). La création de ce mode de rupture, distinct de la démission ou du licenciement, visait à encourager les séparations à l’amiable et à réduire les situations de contentieux.
 
 Bien qu’elle ne soit pas constitutive d’une privation d’emploi dite involontaire, la rupture conventionnelle individuelle ouvre droit au bénéfice de l’allocation chômage dans les mêmes conditions que les allocataires ayant fait l’objet d’une rupture involontaire de leur contrat ou assimilée, conformément au 2° de l’article L. 5422-1 du code du travail (3).
 
@@ -157,7 +151,7 @@ Bien qu’elle ne soit pas constitutive d’une privation d’emploi dite involo
 <!-- p. 10 -->
 <!-- entete-page: — 10 — -->
 
-● En 2024, 19 % des ouvertures de droits à l’allocation d’aide au retour à l’emploi ont eu lieu à la suite d’une rupture conventionnelle individuelle, part en progression depuis 2008.
+- En 2024, 19 % des ouvertures de droits à l’allocation d’aide au retour à l’emploi ont eu lieu à la suite d’une rupture conventionnelle individuelle, part en progression depuis 2008.
 
 ÉVOLUTION DU NOMBRE ANNUEL D’OUVERTURES DE DROITS À L’ASSURANCE CHÔMAGE À LA SUITE D’UNE RUPTURE CONVENTIONNELLE ENTRE 2008 ET 2024
 
@@ -167,7 +161,7 @@ Les dépenses d’allocations liées aux ruptures conventionnelles représentent
 
 B.  LES RÈGLES RELATIVES AUX DURÉES D’INDEMNISATION À L’ALLOCATION D’AIDE AU RETOUR À L’EMPLOI
 
-● L’article L. 5422-2 du code du travail fixe le principe d’une durée d’indemnisation à l’allocation chômage limitée dans le temps tenant compte : à titre obligatoire, de l’âge des intéressés et de leurs conditions d’activité professionnelle antérieure ; et à titre facultatif, du suivi d’une formation.
+- L’article L. 5422-2 du code du travail fixe le principe d’une durée d’indemnisation à l’allocation chômage limitée dans le temps tenant compte : à titre obligatoire, de l’âge des intéressés et de leurs conditions d’activité professionnelle antérieure ; et à titre facultatif, du suivi d’une formation.
 
 Les durées maximales d’indemnisation fixées par le règlement général de la convention du 15 novembre 2024 relative à l’assurance chômage sont actuellement de 24 mois (18 mois après contracyclicité) pour les moins de 55 ans, 30 mois (22,5 mois après contracyclicité) pour les 55 et 56 ans, et 36 mois (27 mois après contracyclicité) pour les 57 ans et plus. Ces durées correspondent aux durées effectivement appliquées en droit commun hors attribution, le cas échéant, d’un complément de fin de droits (cf. encadré ci-après).
 
@@ -180,7 +174,7 @@ La contracyclicité amène, sur le fondement de l’article L. 5422-2-2 du code 
 
 L’article 9 bis du règlement général de la convention relative à l’assurance chômage prévoit en outre le versement d’un complément de fin de droits aux demandeurs d’emploi lorsque l’une ou l’autre des conditions suivantes est réunie : une hausse de 0,8 point ou plus de l’estimation du chômage au sens du Bureau international du travail ou l’atteinte, pour l’estimation de ce même taux, d’un niveau égal ou excédant 9,0 %.
 
-● Dans son avis sur le présent projet de loi (1), le Conseil d’État a estimé qu’une différenciation qui s’opérerait entre demandeurs d’emploi eu égard au mode de rupture du contrat de travail ne méconnaitrait pas le principe d’égalité devant la loi dès lors que :
+- Dans son avis sur le présent projet de loi (1), le Conseil d’État a estimé qu’une différenciation qui s’opérerait entre demandeurs d’emploi eu égard au mode de rupture du contrat de travail ne méconnaitrait pas le principe d’égalité devant la loi dès lors que :
 
 - le consentement au principe de la rupture conventionnelle dans le cadre d’une démarche individuelle place les demandeurs d’emploi concernés dans une situation différente au regard du chômage de celle des demandeurs d’emplois en situation de privation involontaire d’emploi ou de rupture conventionnelle collective ;
 
@@ -192,7 +186,7 @@ II.  LE DISPOSITIF PROPOSÉ
 
 A.  LES DISPOSITIONS DU PROJET DE LOI INITIAL
 
-● L’avenant du 25 février 2026 au protocole d’accord du 10 novembre 2023 relatif à l’assurance chômage conclu entre les partenaires sociaux prévoit de réduire les durées maximales d’indemnisation accordées aux demandeurs d’emploi ayant conclu une rupture conventionnelle individuelle. Celles-ci seraient fixées, après contracyclicité, à : 15 mois pour les allocataires âgés de moins de 55 ans (contre 18 mois pour les autres modes de rupture) ; et 20,5 mois pour les allocataires âgés de 55 et plus (contre 22,5 mois pour les demandeurs d’emploi âgés de 55 à 56 ans et 27 mois pour ceux âgés de 57 ans et plus pour les autres modes de rupture).
+- L’avenant du 25 février 2026 au protocole d’accord du 10 novembre 2023 relatif à l’assurance chômage conclu entre les partenaires sociaux prévoit de réduire les durées maximales d’indemnisation accordées aux demandeurs d’emploi ayant conclu une rupture conventionnelle individuelle. Celles-ci seraient fixées, après contracyclicité, à : 15 mois pour les allocataires âgés de moins de 55 ans (contre 18 mois pour les autres modes de rupture) ; et 20,5 mois pour les allocataires âgés de 55 et plus (contre 22,5 mois pour les demandeurs d’emploi âgés de 55 à 56 ans et 27 mois pour ceux âgés de 57 ans et plus pour les autres modes de rupture).
 
 (1) Avis n° 410688 du Conseil d’État précité.
 
@@ -203,7 +197,7 @@ En outre-mer, hors Mayotte, la durée maximale d’indemnisation serait respecti
 
 L’avenant prévoit par ailleurs la possibilité, pour les allocataires âgés de 55 ans et plus, de demander une prolongation de leur indemnisation. Celle-ci serait appréciée par France Travail au regard des démarches effectuées par le demandeur.
 
-● En l’état du droit, le mode de rupture du contrat de travail ne fait pas partie des critères énoncés à l’article L. 5422-2 du code du travail pouvant être pris en compte pour différencier les durées d’indemnisation à l’assurance chômage. L’article unique du projet de loi modifie en conséquence l’article précité de manière à ajouter le mode de rupture du contrat de travail aux critères légaux facultatifs de détermination des durées d’indemnisation à l’allocation d’aide au retour à l’emploi.
+- En l’état du droit, le mode de rupture du contrat de travail ne fait pas partie des critères énoncés à l’article L. 5422-2 du code du travail pouvant être pris en compte pour différencier les durées d’indemnisation à l’assurance chômage. L’article unique du projet de loi modifie en conséquence l’article précité de manière à ajouter le mode de rupture du contrat de travail aux critères légaux facultatifs de détermination des durées d’indemnisation à l’allocation d’aide au retour à l’emploi.
 
 B.  LE DISPOSITIF ADOPTÉ PAR LE SÉNAT ET REJETÉ PAR L’ASSEMBLÉE
 
@@ -763,7 +757,7 @@ En conséquence, la commission des affaires sociales demande à l’Assemblée n
 
 - Texte adopté par la commission : https://assnat.fr/znuoGw
 
-# –Texte comparatif : https://assnat.fr/6hawrH
+# Texte comparatif : https://assnat.fr/6hawrH
 
 <!-- p. 41 -->
 <!-- entete-page: — 41 — -->

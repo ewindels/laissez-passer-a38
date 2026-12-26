@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -450,7 +454,9 @@ Vincent BERJOT Directeur général des patrimoines Responsable du programme n° 
 
 La politique de l’État en matière de patrimoine culturel s'articule autour des objectifs suivants :
 
-– rendre accessible et faire mieux comprendre à tous les publics le patrimoine sous toutes ses formes, qu'il s'agisse d'œuvres artistiques, de patrimoine monumental, archéologique ou ethnologique, de création architecturale ou de patrimoine archivistique ; – sauvegarder, protéger, étudier, mettre en valeur et enrichir ce patrimoine ; – améliorer le cadre de vie, non seulement en favorisant la protection et la mise en valeur des espaces de grande qualité patrimoniale (secteurs sauvegardés, abords de monuments historiques, etc.) mais, plus généralement, en encourageant la qualité architecturale sur l'ensemble du territoire.
+- rendre accessible et faire mieux comprendre à tous les publics le patrimoine sous toutes ses formes, qu'il s'agisse d'œuvres artistiques, de patrimoine monumental, archéologique ou ethnologique, de création architecturale ou de patrimoine archivistique ;
+- sauvegarder, protéger, étudier, mettre en valeur et enrichir ce patrimoine ;
+- améliorer le cadre de vie, non seulement en favorisant la protection et la mise en valeur des espaces de grande qualité patrimoniale (secteurs sauvegardés, abords de monuments historiques, etc.) mais, plus généralement, en encourageant la qualité architecturale sur l'ensemble du territoire.
 
 Elle s'appuie sur le développement des synergies avec les différents acteurs des politiques culturelles et tout particulièrement sur les partenariats entre l’État et les collectivités territoriales.
 
@@ -458,11 +464,11 @@ Dans ce cadre, le programme 175 « Patrimoines » finance les politiques publiqu
 
 Les orientations stratégiques pour l’année 2017 s’articulent autour des trois axes forts de la politique ministérielle définis pour les années 2015 à 2017 :
 
-– contribuer au projet national d’éducation artistique et culturelle qui développera l’appropriation, par tous les publics, de tous les patrimoines et des enjeux patrimoniaux, en mettant l’accent sur la diversité des publics, les conditions d’accueil et la qualité des visites ;
+- contribuer au projet national d’éducation artistique et culturelle qui développera l’appropriation, par tous les publics, de tous les patrimoines et des enjeux patrimoniaux, en mettant l’accent sur la diversité des publics, les conditions d’accueil et la qualité des visites ;
 
-– assurer la transmission de ce patrimoine aux générations futures, ce qui se traduit notamment par l’exercice d’un contrôle scientifique et technique, un impératif d’entretien et de restauration des monuments historiques (immeubles, objets mobiliers et orgues) et des sites archéologiques, de préservation et de mise en valeur du patrimoine urbain et paysager, de conservation préventive dans le domaine des musées et de collecte, conservation, numérisation et diffusion dans celui des archives ;
+- assurer la transmission de ce patrimoine aux générations futures, ce qui se traduit notamment par l’exercice d’un contrôle scientifique et technique, un impératif d’entretien et de restauration des monuments historiques (immeubles, objets mobiliers et orgues) et des sites archéologiques, de préservation et de mise en valeur du patrimoine urbain et paysager, de conservation préventive dans le domaine des musées et de collecte, conservation, numérisation et diffusion dans celui des archives ;
 
-### – œuvrer pour l’égalité et le développement des territoires à travers leur mise en valeur patrimoniale et architecturale .
+- œuvrer pour l’égalité et le développement des territoires à travers leur mise en valeur patrimoniale et architecturale .
 
 Ces orientations s’inscriront en 2017 dans un cadre juridique profondément renouvelé par la loi du 7 juillet 2016 relative à la liberté de création, à l’architecture et au patrimoine (LCAP) qui permet des avancées majeures en matière de clarification et de renforcement des dispositifs législatifs et réglementaires pour la protection du patrimoine.
 
@@ -473,11 +479,12 @@ L’accès au patrimoine constitue un levier majeur de l’éducation artistique
 <!-- p. 21 -->
 <!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 21 -->
 
-– la capacité à favoriser la diversité de leurs publics, en veillant plus particulièrement à encourager l'accès des publics jeunes, des publics du champ social et du public familial, ce qui passe à la fois par une politique tarifaire adaptée et par la mise en œuvre de partenariats, notamment avec le réseau associatif ;
+- la capacité à favoriser la diversité de leurs publics, en veillant plus particulièrement à encourager l'accès des publics jeunes, des publics du champ social et du public familial, ce qui passe à la fois par une politique tarifaire adaptée et par la mise en œuvre de partenariats, notamment avec le réseau associatif ;
 
-– la qualité de l'accueil des publics et la qualité de la visite, pour favoriser la compréhension de ce qui est vu et susciter le désir de nouvelles visites, ce qui suppose notamment des dispositifs de médiation de qualité et des services éducatifs adaptés aux différentes attentes des publics ; – la montée en puissance de l’accueil de groupes scolaires et des publics plus éloignés de la culture, le jour habituel de fermeture du musée du Louvre, du château de Versailles et du musée d’Orsay, permettra à ces publics d’accéder, dans des conditions privilégiées, à des espaces moins fréquentés et de découvrir d'autres facettes des collections de ces trois établissements. Cette mesure ouvrira encore davantage ces institutions au jeune public. Mise en œuvre à partir de l’automne 2016, elle sera développée en 2017 ;
+- la qualité de l'accueil des publics et la qualité de la visite, pour favoriser la compréhension de ce qui est vu et susciter le désir de nouvelles visites, ce qui suppose notamment des dispositifs de médiation de qualité et des services éducatifs adaptés aux différentes attentes des publics ;
+- la montée en puissance de l’accueil de groupes scolaires et des publics plus éloignés de la culture, le jour habituel de fermeture du musée du Louvre, du château de Versailles et du musée d’Orsay, permettra à ces publics d’accéder, dans des conditions privilégiées, à des espaces moins fréquentés et de découvrir d'autres facettes des collections de ces trois établissements. Cette mesure ouvrira encore davantage ces institutions au jeune public. Mise en œuvre à partir de l’automne 2016, elle sera développée en 2017 ;
 
-– des conditions de sécurité renforcées grâce aux emplois et aux crédits spécifiques prévus à ce titre en 2017.
+- des conditions de sécurité renforcées grâce aux emplois et aux crédits spécifiques prévus à ce titre en 2017.
 
 La réflexion sur les musées au XXIe siècle, initiée au printemps 2016, permettra de dessiner ce que pourrai(ent) être le ou les musée(s) du XXIème siècle confronté(s) aux enjeux du principe d’accès universel à la culture, de la mondialisation du tourisme, de la transition numérique ou encore de l’insertion dans l’univers économique. Un rapport de synthèse sera remis avant la fin de l’année 2016 et les mesures qui en découleront pourront être engagées en 2017.
 
@@ -537,16 +544,16 @@ Le programme 175 « Patrimoines » contribue également à l'enrichissement patr
 
 Outre la direction générale des patrimoines dont la mission est de concevoir, animer, orienter et évaluer la politique de l'État en faveur des patrimoines et la délégation générale à la langue française et aux langues de France, la mise en œuvre de ces politiques s'appuie sur :
 
-– le réseau des directions régionales des affaires culturelles (DRAC) et leurs pôles patrimoniaux : conservations régionales des monuments historiques, services régionaux de l’archéologie, conseillers pour les musées, conseillers pour l’architecture, conseillers pour l’ethnologie. Les DRAC agissent en partenariat étroit avec les collectivités territoriales et les acteurs culturels régionaux ; intégrées aux DRAC depuis 2010, les 100 unités départementales de l’architecture et du patrimoine (UDAP) exercent une mission de conseil auprès des collectivités territoriales et des particuliers et sont chargées de la délivrance d’avis sur les projets modifiant les espaces protégés – bâtis ou naturels – et de la conservation des palais nationaux et des monuments historiques affectés au ministère chargé de la culture. Elles assurent également la maîtrise d’œuvre des travaux d’entretien des édifices classés au titre des monuments historiques appartenant à l'État ;
+- le réseau des directions régionales des affaires culturelles (DRAC) et leurs pôles patrimoniaux : conservations régionales des monuments historiques, services régionaux de l’archéologie, conseillers pour les musées, conseillers pour l’architecture, conseillers pour l’ethnologie. Les DRAC agissent en partenariat étroit avec les collectivités territoriales et les acteurs culturels régionaux ; intégrées aux DRAC depuis 2010, les 100 unités départementales de l’architecture et du patrimoine (UDAP) exercent une mission de conseil auprès des collectivités territoriales et des particuliers et sont chargées de la délivrance d’avis sur les projets modifiant les espaces protégés – bâtis ou naturels – et de la conservation des palais nationaux et des monuments historiques affectés au ministère chargé de la culture. Elles assurent également la maîtrise d’œuvre des travaux d’entretien des édifices classés au titre des monuments historiques appartenant à l'État ;
 
-– le contrôle scientifique et technique assuré par les conservateurs de l'État mis à la disposition des archives départementales ;
+- le contrôle scientifique et technique assuré par les conservateurs de l'État mis à la disposition des archives départementales ;
 
-– un réseau d'opérateurs sous tutelle : les Arts décoratifs, le Centre des monuments nationaux (CMN), la Cité de l’architecture et du patrimoine (CAPA), le Centre national d’art et de culture - Georges Pompidou (CNAC-GP), le Domaine national de Chambord, l'établissement public du château de Fontainebleau, l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), l’Établissement public du château, du musée et du domaine national de Versailles (EPV), l'Institut national d'histoire de l'art (INHA), l’Institut national de recherches archéologiques préventives (INRAP), le musée Guimet, le musée Gustave Moreau, le musée Jean-Jacques Henner, le musée du Louvre, le musée du Quai Branly – Jacques Chirac, le musée Picasso-Paris, le musée des civilisations de l'Europe et de la Méditerranée, l’Établissement public du musée d'Orsay et du musée de l’Orangerie, l’Établissement public de la Réunion des musées nationaux et du Grand Palais des Champs- Élysées ;
+- un réseau d'opérateurs sous tutelle : les Arts décoratifs, le Centre des monuments nationaux (CMN), la Cité de l’architecture et du patrimoine (CAPA), le Centre national d’art et de culture - Georges Pompidou (CNAC-GP), le Domaine national de Chambord, l'établissement public du château de Fontainebleau, l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), l’Établissement public du château, du musée et du domaine national de Versailles (EPV), l'Institut national d'histoire de l'art (INHA), l’Institut national de recherches archéologiques préventives (INRAP), le musée Guimet, le musée Gustave Moreau, le musée Jean-Jacques Henner, le musée du Louvre, le musée du Quai Branly – Jacques Chirac, le musée Picasso-Paris, le musée des civilisations de l'Europe et de la Méditerranée, l’Établissement public du musée d'Orsay et du musée de l’Orangerie, l’Établissement public de la Réunion des musées nationaux et du Grand Palais des Champs- Élysées ;
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Patrimoines Programme n° 175 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
-– un réseau de services à compétence nationale (SCN) : les musées nationaux, le Centre de recherche et de restauration des musées de France (C2RMF), le Laboratoire de recherche des monuments historiques (LRMH), le Service des bibliothèques, des archives et de la documentation générale des musées de France, la Médiathèque de l’architecture et du patrimoine, le Département des recherches archéologiques subaquatiques et sous-marines (DRASSM), et les trois services d’Archives nationales: les Archives nationales (AN), les Archives nationales d’outre-mer (ANOM) et les Archives nationales du monde du travail (ANMT).
+- un réseau de services à compétence nationale (SCN) : les musées nationaux, le Centre de recherche et de restauration des musées de France (C2RMF), le Laboratoire de recherche des monuments historiques (LRMH), le Service des bibliothèques, des archives et de la documentation générale des musées de France, la Médiathèque de l’architecture et du patrimoine, le Département des recherches archéologiques subaquatiques et sous-marines (DRASSM), et les trois services d’Archives nationales: les Archives nationales (AN), les Archives nationales d’outre-mer (ANOM) et les Archives nationales du monde du travail (ANMT).
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6432,20 +6439,21 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 L’établissement public de la Cité de la musique – Philharmonie de Paris est un établissement public national à caractère industriel et commercial (EPIC) créé par fusion de l’association de préfiguration de la Philharmonie de Paris et de la Cité de la musique par décret du 24 septembre 2015. Placé sous la tutelle du ministère de la Culture et de la Communication, et dans la continuité des missions dévolues à l’établissement public de la Cité de la musique, il contribue au développement de la vie et de la pratique musicale et à la connaissance de la musique et de son patrimoine. Il œuvre, par une offre plurielle de manifestations musicales, à l’élargissement du public et à son renouvellement. Il soutient, dans leur diversité, les formations musicales qu’il accueille. Il concourt à l’information et à la formation musicale du public. Il participe aux échanges nationaux et internationaux dans le domaine de la musique. À cette fin, la Cité de la musique – Philharmonie de Paris a pour mission :
 
-— d’organiser, produire, coproduire, diffuser et promouvoir des concerts, des spectacles musicaux et des expositions ainsi que toutes manifestations artistiques et culturelles en relation avec son objet ;
+- d’organiser, produire, coproduire, diffuser et promouvoir des concerts, des spectacles musicaux et des expositions ainsi que toutes manifestations artistiques et culturelles en relation avec son objet ;
 
-— de développer des activités culturelles et éducatives à l’attention du public afin de favoriser l’égal accès à toutes les formes de musique et de soutenir les initiatives contribuant à leur connaissance et leur pratique ;
+- de développer des activités culturelles et éducatives à l’attention du public afin de favoriser l’égal accès à toutes les formes de musique et de soutenir les initiatives contribuant à leur connaissance et leur pratique ;
 
-— de gérer et d’exploiter les salles de concert et les espaces de travail dont elle est dotée, directement ou par l’intermédiaire de filiales, notamment la grande salle de spectacles destinée principalement à l’accueil de formations orchestrales et à la diffusion du répertoire symphonique ;
+- de gérer et d’exploiter les salles de concert et les espaces de travail dont elle est dotée, directement ou par l’intermédiaire de filiales, notamment la grande salle de spectacles destinée principalement à l’accueil de formations orchestrales et à la diffusion du répertoire symphonique ;
 
-— d’accueillir en résidence différentes formations musicales et, le cas échéant, d’en assurer la gestion ;
+- d’accueillir en résidence différentes formations musicales et, le cas échéant, d’en assurer la gestion ;
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Création Programme n° 131 OPÉRATEURS PLF 2017 -->
 
-— de susciter la création d’œuvres musicales, notamment de musique contemporaine ; — de gérer et d’exploiter le Musée national de la musique, qui a notamment pour mission de contribuer à la connaissance de la musique et à la conservation du patrimoine instrumental, d’enrichir, d’étudier et de présenter les collections nationales dont il a la garde, d’exercer un rôle de conseil et d’animation du réseau des collections publiques dans le domaine de la musique ainsi que de gérer des activités de documentation, de recherche et de restauration au sein de son laboratoire ;
+- de susciter la création d’œuvres musicales, notamment de musique contemporaine ;
+- de gérer et d’exploiter le Musée national de la musique, qui a notamment pour mission de contribuer à la connaissance de la musique et à la conservation du patrimoine instrumental, d’enrichir, d’étudier et de présenter les collections nationales dont il a la garde, d’exercer un rôle de conseil et d’animation du réseau des collections publiques dans le domaine de la musique ainsi que de gérer des activités de documentation, de recherche et de restauration au sein de son laboratoire ;
 
-— de valoriser, d’enrichir et de présenter au public et aux chercheurs un fonds documentaire et des bases de données sur les différents domaines et genres musicaux par tout moyen et sur tout support, dont une médiathèque.
+- de valoriser, d’enrichir et de présenter au public et aux chercheurs un fonds documentaire et des bases de données sur les différents domaines et genres musicaux par tout moyen et sur tout support, dont une médiathèque.
 
 ### Action de rattachement
 
@@ -6467,7 +6475,10 @@ Le contrat d’objectifs et de performance de l’établissement est en cours d�
 
 Le budget 2016 de l’établissement public de la Cité de la musique – Philharmonie de Paris constitue le premier budget en année pleine du fait de la fusion opéré le 1er octobre 2015. A ce titre, le compte consolidé du budget initial de l’établissement se décline en plusieurs systèmes à comptabilités distincts (SACD) :
 
-— un SACD dédié à la Cité de la musique, subventionné par l’État ; — un SACD dédié à la Philharmonie de Paris, subventionné par l’Etat et la Ville de Paris, qui comprend, outre l’exploitation et l’investissement du nouveau bâtiment, les dernières opérations liées à l’achèvement du chantier (fin de la maîtrise d’ouvrage) et le remboursement de l’emprunt ; — un SACD dédié à la gestion locative de l’immeuble Pleyel financé par les revenus issus de l’activité de location des locaux ; — un SACD dédié au projet Démos, subventionné par l’Etat, les collectivités territoriales participantes et les mécènes.
+- un SACD dédié à la Cité de la musique, subventionné par l’État ;
+- un SACD dédié à la Philharmonie de Paris, subventionné par l’Etat et la Ville de Paris, qui comprend, outre l’exploitation et l’investissement du nouveau bâtiment, les dernières opérations liées à l’achèvement du chantier (fin de la maîtrise d’ouvrage) et le remboursement de l’emprunt ;
+- un SACD dédié à la gestion locative de l’immeuble Pleyel financé par les revenus issus de l’activité de location des locaux ;
+- un SACD dédié au projet Démos, subventionné par l’Etat, les collectivités territoriales participantes et les mécènes.
 
 Avec 80,23 M€ de dépenses et 81,60 M€ de recettes, le BI 2016 consolidé « toutes activités » affiche un résultat équilibré sur l’exploitation de l’activité (SACD Cité de la musique, Philharmonie et Demos), et en excédent de 1,37 M€, du seul fait de l’excédent de la gestion locative Pleyel, correspondant au solde structurellement positif de la gestion immobilière de la Salle Pleyel, destiné au remboursement de l’avance consentie par l’Agence France Trésor lors de son acquisition.
 
@@ -7901,9 +7912,7 @@ La politique d’enseignement supérieur et de recherche porte des enjeux import
 
 - poursuivre la mise en œuvre de la loi n° 2013-660 du 22 juillet 2013 relative à l’enseignement supérieur et la recherche, dite loi « Fioraso », en lien avec la stratégie nationale de l’enseignement supérieur. Une nouvelle orientation sera donnée à la structuration et la gouvernance de l'ESC, en cohérence avec les dispositions de l’article L. 718-2 du code de l'éducation nouvellement créé, qui favorise l'adhésion des écoles aux regroupements d’établissements d’enseignement supérieur et de recherche, en tant que membres ou associés ;
 
-- mettre en place le Conseil national de l’Enseignement supérieur et de la Recherche artistiques et culturels
-
-(CNESERAC), instance consultative créée par la loi n°2016-925 du 7 juillet 2016 relative à la liberté de la création, à l'architecture et au patrimoine, qui permettra notamment de mieux faire entendre les spécificités des différents secteurs de formation et de recherche du secteur culturel et d’élaborer de façon concertée, entre administration et professionnels, des orientations stratégiques communes ;
+- mettre en place le Conseil national de l’Enseignement supérieur et de la Recherche artistiques et culturels (CNESERAC), instance consultative créée par la loi n°2016-925 du 7 juillet 2016 relative à la liberté de la création, à l'architecture et au patrimoine, qui permettra notamment de mieux faire entendre les spécificités des différents secteurs de formation et de recherche du secteur culturel et d’élaborer de façon concertée, entre administration et professionnels, des orientations stratégiques communes ;
 
 - resserrer les liens entre création, innovation et industrie, en soutenant la jeune création et les professionnels à la fin de leur cursus par un accès facilité à des incubateurs et des pépinières ;
 

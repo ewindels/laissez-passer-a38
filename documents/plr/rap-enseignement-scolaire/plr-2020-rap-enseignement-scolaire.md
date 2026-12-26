@@ -2131,11 +2131,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4218,11 +4214,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 146 825 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6104,11 +6096,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8088,11 +8076,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8348,11 +8332,11 @@ La dépense au titre des bourses s’est élevée à 81,1 M€. L’écart avec
 
 La dépense se répartit comme suit sur l’année civile :
 
-### – Dispositif bourses de collèges : 19,6 M€ ;
+- Dispositif bourses de collèges : 19,6 M€ ;
 
-### – Dispositif bourses de lycées : 47 M€ ;
+- Dispositif bourses de lycées : 47 M€ ;
 
-### – Aides complémentaires : 14,5 M€ :
+- Aides complémentaires : 14,5 M€ :
 
 - prime liée à la formation professionnelle (prime d’équipement) : 1,4 M€ ;
 
@@ -10569,11 +10553,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 265 533 407 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -14820,11 +14800,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 315 701 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

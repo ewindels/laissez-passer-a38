@@ -4305,9 +4305,7 @@ Le programme 207 « Sécurité et éducation routières » retrace l'action et l
 
 - les préfectures ;
 
-- les directions départementales des territoires (DDT) et les directions départementales des territoires et de la mer
-
-(DDTM) ;
+- les directions départementales des territoires (DDT) et les directions départementales des territoires et de la mer (DDTM) ;
 
 - les directions départementales de la protection des populations (DDPP) ;
 
@@ -5448,9 +5446,7 @@ b) d’autre part, les dépenses consacrées à l’entretien des bâtiments et 
 
 Ces crédits sont délégués aux services déconcentrés (directions départementales des territoires, directions départementales des territoires et de la mer, préfectures) afin de couvrir les coûts liés à l’organisation :
 
-- des examens du brevet professionnel pour l’enseignement à la conduite automobile et de la sécurité routière
-
-(BEPECASER) pour un montant prévu de 0,59 M€ en 2014 ;
+- des examens du brevet professionnel pour l’enseignement à la conduite automobile et de la sécurité routière (BEPECASER) pour un montant prévu de 0,59 M€ en 2014 ;
 
 - des visites médicales dans le cadre des commissions médicales d’aptitude et des visites des personnes handicapées pour un montant prévu de 0,32 M€ en 2014.
 
@@ -7323,9 +7319,7 @@ Cinq déversements externes provenant du programme 216 « Conduite et pilotage d
 
 - des crédits de formation issus de l’action 4 précitée déversés en fonction des effectifs bénéficiaires ;
 
-- des crédits inscrits à l’action 5 « Affaires immobilières » déversés en fonction des effectifs du périmètre
-
-ministériel hors gendarmerie. Deux déversements externes émanant du programme 176 « Police nationale » relevant de la mission « Sécurités ». Il s’agit notamment des crédits d’action sociale (logement) respectivement de titre 2 et hors titre 2, répartis au prorata du nombre d’ETPT par action en fonction des effectifs du périmètre ministériel hors gendarmerie.
+- des crédits inscrits à l’action 5 « Affaires immobilières » déversés en fonction des effectifs du périmètre ministériel hors gendarmerie. Deux déversements externes émanant du programme 176 « Police nationale » relevant de la mission « Sécurités ». Il s’agit notamment des crédits d’action sociale (logement) respectivement de titre 2 et hors titre 2, répartis au prorata du nombre d’ETPT par action en fonction des effectifs du périmètre ministériel hors gendarmerie.
 
 Un déversement externe de crédits du programme 309 « Entretien immobilier de l’État » répartis au prorata du nombre d’ETPT par action.
 

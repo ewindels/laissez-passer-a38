@@ -31,8 +31,6 @@ errata: []
 
 ##### Avril 2025
 
-•
-
 <!-- p. 3 -->
 
 ## Sommaire
@@ -72,8 +70,6 @@ errata: []
   - II - DES RÉSULTATS DISPARATES — p. 46
   - ANNEXE — p. 49
 <!-- /sommaire -->
-
-•
 
 <!-- p. 5 -->
 
@@ -141,21 +137,21 @@ La mission connaît des évolutions de périmètre régulières et importantes c
 
 En 2024, huit priorités ont été assignées à la mission :
 
-- • Garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens ;
+- Garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens ;
 
-- • Coordonner la planification écologique (nouvelle) ;
+- Coordonner la planification écologique (nouvelle) ;
 
-- • Lutter contre les ingérences numériques étrangères (nouvelle) ;
+- Lutter contre les ingérences numériques étrangères (nouvelle) ;
 
-- • Renforcer les moyens dévolus à la lutte contre le terrorisme, aux services de renseignement et à la coordination de la politique de sécurité et de défense nationale ;
+- Renforcer les moyens dévolus à la lutte contre le terrorisme, aux services de renseignement et à la coordination de la politique de sécurité et de défense nationale ;
 
-- • Assurer la diffusion et le bon usage des technologies numériques, au service de la transformation des services publics et des droits des citoyens ;
+- Assurer la diffusion et le bon usage des technologies numériques, au service de la transformation des services publics et des droits des citoyens ;
 
-- • Renforcer la régulation des plateformes numériques et le rôle des régulateurs ;
+- Renforcer la régulation des plateformes numériques et le rôle des régulateurs ;
 
-- • Renforcer la transparence et le respect du droit ;
+- Renforcer la transparence et le respect du droit ;
 
-- • Améliorer le recrutement, la formation et la gestion de l’encadrement supérieur de l’État (nouvelle).
+- Améliorer le recrutement, la formation et la gestion de l’encadrement supérieur de l’État (nouvelle).
 
 Ces priorités de nature très différente et plus nombreuses d’année en année illustrent l’hétérogénéité de cette mission et la tendance générale à placer un nombre important de structures auprès des services du Premier ministre, sur des enjeux très divers.
 

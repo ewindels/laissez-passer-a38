@@ -407,7 +407,7 @@ Elle consiste principalement à :
 
 Cette action se décline en :
 
-###### • La veille prospective.
+- La veille prospective.
 
 Sa finalité est de repérer de la manière la plus exhaustive et précoce possible l’existence de risques sanitaires incluant les nouveaux produits et technologies de santé.
 
@@ -415,7 +415,7 @@ Elle consiste essentiellement en un travail de collecte et d’exploitation des 
 
 Par exemple, depuis 1980, 50 nouveaux agents infectieux ont été identifiés et en moyenne chaque année 135 substances chimiques nouvelles sont mises sur le marché (source : Livre blanc sur les substances chimiques de la commission européenne de 2001).
 
-###### • La surveillance.
+- La surveillance.
 
 Sa finalité est d’organiser et de traiter les informations relatives aux risques sanitaires identifiés par la fonction de veille afin d’en évaluer avec précision la probabilité de survenue et l’impact sanitaire.
 
@@ -425,7 +425,7 @@ Les vigilances sont des procédures définies par la loi ou le règlement qui s�
 
 Par exemple, au titre de la pharmacovigilance, de l’hémovigilance, de la matériovigilance, de la réactovigilance et de la biovigilance, 33 000 signalements ont été effectués auprès de l’AFSSAPS en 2003, soit près d’une centaine par jour, et au titre de la toxicovigilance 170 000 dossiers de cas sont instruits par an par les centres antipoison.
 
-###### • L’alerte.
+- L’alerte.
 
 Elle a pour finalité de signaler le plus précocement possible la survenue d’un risque aux personnes à qui sa gestion incombe.
 
@@ -437,7 +437,7 @@ Par exemple, 65 alertes ont été notifiées au bulletin quotidien des alertes d
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
 <!-- pied-page: 16 -->
 
-###### • L’expertise, l’évaluation et la recherche.
+- L’expertise, l’évaluation et la recherche.
 
 Sa finalité est d’améliorer la disponibilité des connaissances scientifiques et des compétences à mobiliser en matière de gestion du risque. Elle consiste essentiellement à identifier et mobiliser des experts indépendants dans l’administration ou les agences et à orienter ou promouvoir l’activité de recherche de divers partenaires (instituts, laboratoires, CHU, etc.). Le rattachement des CNR à l’INVS en 2004 participe de cette démarche.
 
@@ -465,7 +465,7 @@ Elle a été renforcée par la création au sein de la Direction générale de l
 
 Cette action se décline en :
 
-###### • Préparation des plans de réponse aux urgences et situations exceptionnelles.
+- Préparation des plans de réponse aux urgences et situations exceptionnelles.
 
 Les plans ont pour finalité de faciliter la mise en œuvre la plus rapide possible des organisations et des actions pertinentes en réponse à une situation sanitaire d’urgence ou d’exception. Ils consistent, pour chaque situation déjà identifiée, en des documents détaillant les procédures à respecter, les actions appropriées et les acteurs responsables. Sont inclus la participation à des exercices ainsi que l’élaboration et l’exploitation des retours d’expérience.
 
@@ -473,13 +473,13 @@ Ainsi, en 2004, un plan de lutte contre la pandémie grippale et un plan canicul
 
 De même, un exercice variole avec retour d’expérience a été réalisé.
 
-###### • Evaluation du signal d’alerte et décision.
+- Evaluation du signal d’alerte et décision.
 
 Sa finalité est de mobiliser l’ensemble des informations et des connaissances pertinentes pour analyser le signal et le qualifier en signal d’alerte et prendre les décisions les plus pertinentes possibles. Elle a pour objet la prise de décision en réponse aux situations d’urgence, d’exception ou de crise. Elle peut prendre place dans le cadre de l’activation d’un plan particulier.
 
 Dans ce cadre, en 2005, après un exercice grandeur réelle réalisé dans le Loiret le 14 juin, le niveau 3 du plan canicule a été activé dans les départements du Bas-Rhin, de l’Isère, de la Savoie et ceux de la Région Parisienne au cours du mois de juin. De même, pour les légionelloses, 8 alertes liées à des cas groupés ont été identifiées en 2004.
 
-###### • Cas des actions faisant appel à des moyens pour situations exceptionnelles.
+- Cas des actions faisant appel à des moyens pour situations exceptionnelles.
 
 Sont ici mobilisés des moyens en cas de situation exceptionnelle impliquant une intervention sur le terrain nécessitant une logistique particulière (vaccination de masse par exemple) ainsi que les éventuels financements de ces dépenses accidentelles et imprévisibles. De même sont concernés, les achats de produits à effectuer dans le cadre de la protection de la santé.
 
@@ -499,13 +499,13 @@ Sont également intégrés dans cette action les moyens prévus au titre des con
 
 Cette action se décline en :
 
-###### • Conception et préconisation d’actions protectrices.
+- Conception et préconisation d’actions protectrices.
 
 Sa finalité est d’orienter l’activité humaine dans un sens conforme aux objectifs de sécurité sanitaire. Elle a pour objet de préconiser, de conseiller, de mettre en place des solutions concrètes et de susciter des actions des acteurs dont l’activité est susceptible d’avoir un impact sanitaire direct sur la population.
 
 C’est l’objet de l’élaboration de recommandations fondées sur des avis d’experts (telles que les recommandations faites pour la protection sanitaire de la population à la suite de la pollution du littoral par le Prestige ou des 6 recommandations qui ont été formulées suite à l’utilisation de certaines fibres de substitution à l’amiante), ou bien de l’élaboration de guides de bonnes pratiques à l’attention des professionnels (tel que le guide d’entretien des tours aéroréfrigérantes pour la prévention du risque légionelles). Ainsi 9 recommandations ou guides ont été préparés en 2003.
 
-###### • Production de règles, de procédures et de décisions.
+- Production de règles, de procédures et de décisions.
 
 Est ici visée la définition des règles (normes et réglementations) garantissant un niveau élevé de protection sanitaire pour la population, règles destinées à encadrer certaines activités humaines, dont la mise sur le marché ou l’emploi de certains produits, afin d’obtenir le niveau de risque le plus bas possible.
 
@@ -521,7 +521,7 @@ Cette action a pour finalité d’informer de manière claire et loyale les popu
 
 Par exemple, en 2003, 127 avis ont été produits par le Conseil Supérieur d’Hygiène Publique de France et le Comité technique des vaccinations. En outre, 17 décrets, 50 arrêtés, 42 circulaires de recommandation, 72 autorisations individuelles (eaux minérales, agréments de matériaux ou de produits désinfectants,) et 485 autorisations d’ouverture d’établissements pharmaceutiques ont été délivrés.
 
-###### • Mise en œuvre des règles, des procédures et des décisions.
+- Mise en œuvre des règles, des procédures et des décisions.
 
 Sa finalité vise à s’assurer que l’ensemble de ces règles et préconisations sont mises en œuvre par les acteurs concernés. Elle a pour objet :
 
@@ -561,7 +561,7 @@ Transfusion Sanguine (INTS) mais aussi occasionnellement une agence environnemen
 
 ###### Cette action se décline en :
 
-###### • Actions d’information.
+- Actions d’information.
 
 Elles consistent à élaborer et à diffuser les renseignements nécessaires à la conduite à tenir par le public et les professionnels en cas de retrait de produit(s), d’événement inopiné potentiellement grave, ou de situation exceptionnelle (communiqué de presse, messagerie électronique, mise en place d’un dispositif de réponse téléphonique, lettre d’information). Elles peuvent nécessiter de rechercher individuellement les personnes appartenant à un groupe de population exposée à un risque, lorsque celui-ci est découvert a posteriori. Elles consistent également en la mise à disposition d’une information de fond (documents, dossiers Internet).
 
@@ -2562,11 +2562,11 @@ de l’identification et de la traçabilité des bovins des résidus d’activat
 
 - Sous-indicateurs 2 & 3 : Les plans de contrôle, qui consistent à mesurer la teneur en résidus des tissus animaux et des productions animales (viande, lait, miel …), ne sont pas aléatoires mais ciblés : cela signifie qu’ils visent des prélèvements en provenance de productions animales et d’élevages susceptibles de ne pas respecter les règles d’utilisation de ces substances. Les critères d’échantillonnage sont stables et prennent en compte les documents d'accompagnement des animaux à l'abattoir, des résultats de l'inspection ante et post-mortem et des résultats des années précédentes. Cette stabilité et les conditions de tirage aléatoire des élevages à contrôler au sein de l’échantillon constitué permettent d’interpréter avec cohérence les résultats des sous-indicateurs, de prévoir leur évolution et d’atteindre les cibles fixées : toute augmentation traduirait un développement de mauvaises pratiques ou dérives dans l’usage des substances interdites chez les veaux ou les jeunes bovins (trafics) et/ou des antibiotiques chez les porcins.
 
-###### • Sources des données :
+- Sources des données :
 
 Les données proviendront d'un système automatisé à partir de 2006 (logiciel SIGAL = Système d’Information Généralisé de l’Alimentation, en cours d’élaboration). Avant 2006 : comptage par agrégation de tableaux Excel transmis par les DDSV.
 
-###### • Mode de calcul de l’indicateur :
+- Mode de calcul de l’indicateur :
 
 - Sous-indicateur 1 : (nombre d’élevages bovins contrôlés ne respectant pas les normes identification et traçabilité / nombre de contrôles identification réalisés en élevage bovin) x 100.
 
@@ -3922,11 +3922,11 @@ Cette action est  imputée pour 90% au programme “Prévention des risques et l
 
 ###### Présentation des fonctions de soutien :
 
-###### • du programme
+- du programme
 
 Le programme bénéficie d’une action “Mise en œuvre de la politique de sécurité et de qualité sanitaire de l’alimentation” qui regroupe les crédits de personnel et de fonctionnement des directions départementales des services vétérinaires, ainsi que les crédits de la Direction générale de l’alimentation relatifs aux actions de communication.
 
-###### • du programme “Gestion durable de l’agriculture, de la pêche et développement durable”
+- du programme “Gestion durable de l’agriculture, de la pêche et développement durable”
 
 Le programme bénéficie de crédits en provenance de l’action “Mise en œuvre des politiques de l’agriculture et du développement rural”  qui regroupe l’ensemble des moyens de personnels et de fonctionnement des directions départementales de l’agriculture et de la forêt (DDAF).
 
@@ -3934,7 +3934,7 @@ Le programme bénéficie de crédits en provenance de l’action “Mise en œuv
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
 <!-- pied-page: 88 -->
 
-###### • du programme spécifique de conduite et pilotage
+- du programme spécifique de conduite et pilotage
 
 Le programme bénéficie aussi des crédits en provenance des actions du programme “Conduite et pilotage des politiques de l’agriculture” : moyens de l’administration centrale, moyens des directions régionales de l’agriculture et de la forêt, moyens communs.
 

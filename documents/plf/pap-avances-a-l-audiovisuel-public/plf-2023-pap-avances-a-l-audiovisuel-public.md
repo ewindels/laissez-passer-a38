@@ -209,7 +209,14 @@ Le ministre chargé du budget est l’ordonnateur principal de ce compte, qui re
 
 - en recettes : à la suite de la suppression de la contribution à l’audiovisuel public par la loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022, les recettes du compte proviennent, jusqu’au 31 décembre 2024, d’une fraction du produit de la taxe sur la valeur ajoutée déterminée chaque année par la loi de finances de l’année.
 
-La mission que constitue le volet « dépenses » du présent compte de concours financiers est composée de six programmes : • le programme 841 : « France Télévisions » retrace les crédits alloués au groupe France Télévisions ; • le programme 842 : « ARTE France » retrace les crédits alloués au groupe ARTE France ; • le programme 843 : « Radio France » retrace les crédits alloués au groupe Radio France ; • le programme 844 : « France Médias Monde » retrace les crédits alloués à la société France Médias Monde ; • le programme 845 : « Institut national de l’audiovisuel » retrace les crédits alloués à l’Institut national de l’audiovisuel ; • le programme 847 : « TV5 Monde » retrace les crédits alloués à la société TV5 Monde
+La mission que constitue le volet « dépenses » du présent compte de concours financiers est composée de six programmes :
+
+- le programme 841 : « France Télévisions » retrace les crédits alloués au groupe France Télévisions ;
+- le programme 842 : « ARTE France » retrace les crédits alloués au groupe ARTE France ;
+- le programme 843 : « Radio France » retrace les crédits alloués au groupe Radio France ;
+- le programme 844 : « France Médias Monde » retrace les crédits alloués à la société France Médias Monde ;
+- le programme 845 : « Institut national de l’audiovisuel » retrace les crédits alloués à l’Institut national de l’audiovisuel ;
+- le programme 847 : « TV5 Monde » retrace les crédits alloués à la société TV5 Monde
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2023 Présentation stratégique de la mission Avances à l'audiovisuel public Mission 9 -->
@@ -2358,11 +2365,11 @@ France 24
 
 Pour France 24, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus).
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
-→ Maghreboscope
+- Maghreboscope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
@@ -2370,7 +2377,7 @@ RFI
 
 Pour RFI, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus), public cible de la radio.
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de RFI.
 

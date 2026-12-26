@@ -217,7 +217,7 @@ L’innovation est un axe majeur des politiques publiques d’investissement. Po
 
 - Prendre tout notre part à la nouvelle aventure spatiale ;
 
-##### • Investir le champ des fonds marins. Ces dix objectifs s’accompagnent de conditions indispensables à leur réalisation :
+- Investir le champ des fonds marins. Ces dix objectifs s’accompagnent de conditions indispensables à leur réalisation :
 
 <!-- p. 9 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
@@ -877,11 +877,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 463 081 621 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1713,11 +1709,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 74 672 272 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2500,11 +2492,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 18 180 866 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3456,11 +3444,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 20 324 459 421 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4496,11 +4480,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 2 587 758 615 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

@@ -552,8 +552,6 @@ Source : Cour des comptes, d’après données du ministère des armées et des 
 
 Comme pour les années précédentes, les opérations militaires contribuant à la réassurance des pays du flanc Est de l’OTAN (notamment les missions Lynx dans les pays Baltes et Aigle en Roumanie) avaient atteint, dès la mi-2022, le format qu’elles ont conservé jusqu’en 2025. Ces opérations ne sont pas formellement concernées par l’article 5 de la loi de programmation militaire et sa clause de refinancement interministériel. Elles n’ont, par ailleurs, pas été incluses dans la programmation budgétaire du ministère pour 2025, non plus que les autres dépenses relatives au soutien à l’Ukraine30.
 
-###### ⁂
-
 ###### Compte tenu de la situation générale des finances publiques, la Cour ne peut qu’insister une fois encore sur l’impérieuse nécessité d’une évaluation réaliste des dépenses de la mission Défense, dès la construction des projets de loi de finances, afin de réduire les risques budgétaires en exécution aux seuls « aléas de gestion », c’est-à-dire aux faits nouveaux qui n’étaient pas connus dès la budgétisation.
 
 [^30]: 30 Pour l’exercice 2026 en revanche, le projet annuel de performances de la mission Défense prévoit une hausse de la provision OPEX-MISSINT visant à couvrir ces surcoûts, cf. infra.
@@ -1652,13 +1650,9 @@ Par rapport à 2024, les crédits programmés prévoyaient :
 
 - une hausse des dépenses relatives à la réserve opérationnelle, conformément aux orientations de la LPM (+3 800 engagements à servir dans la réserve, soit 47 600 ESR en fin d’année 2025, et +26 M€ au titre du paiement de l’activité effective des réservistes soit 221 M€ pour l’année) ;
 
-- une baisse des dépenses programmées au titre de l’activité opérationnelle par rapport à 2024
+- une baisse des dépenses programmées au titre de l’activité opérationnelle par rapport à 2024 (-222 M€)78 ;
 
-(-222 M€)78 ;
-
-- enfin, la prise en compte des mesures générales relatives aux congés maladie ordinaires
-
-(« amendement Kasbarian ») soit -56 M€.
+- enfin, la prise en compte des mesures générales relatives aux congés maladie ordinaires (« amendement Kasbarian ») soit -56 M€.
 
 Les principales évolutions en gestion sont les suivantes :
 
@@ -1673,8 +1667,6 @@ Les principales évolutions en gestion sont les suivantes :
 En outre, le soclage de la prime de compétences spécifiques militaires (PCSmil) conduit à une baisse d’environ 460 M€ des débasages comme des rebasages de dépenses atypiques.
 
 En fin d’exercice, 100 % des crédits ouverts étaient consommés.
-
-⁂
 
 ###### Alors qu’en 2023 et 2024 le ministère des armées a pu profiter de crédits rendus disponibles par une trajectoire d’effectifs largement inférieure aux sous-jacents de la
 
@@ -1693,9 +1685,7 @@ Hors titre 2, les dépenses du programme 212 couvrent :
 
 - les dépenses d’infrastructures relatives à la politique du logement familial, à l’hébergement en enceinte militaire, aux locaux de travail (dont Balard) et aux réseaux d’intérêt général (OS Infrastructures de défense) ;
 
-- les crédits dédiés aux systèmes d’information d’administration et de gestion du ministère
-
-(OS Équipement d’accompagnement et de cohérence) ;
+- les crédits dédiés aux systèmes d’information d’administration et de gestion du ministère (OS Équipement d’accompagnement et de cohérence) ;
 
 - plus modestement, les études de l’institut de radioprotection et de sûreté nucléaire (IRSN)
 

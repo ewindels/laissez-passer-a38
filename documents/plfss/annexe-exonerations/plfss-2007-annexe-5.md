@@ -202,7 +202,7 @@ Les fiches qui figurent dans la 1re partie constituent l’état du droit au 1er
 
 - les dispositifs résiduels : mesures qui, étant en voie d’extinction, demeurent applicables ou peuvent donner lieu à des régularisations en 2006. Ces dispositifs découlent notamment des lois successives relatives à l’aménagement du temps de travail ;
 
-#### • les mesures de réduction ou d’abattement de l’assiette qui, étant entrées en vigueur antérieurement à la loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie, ne donnent pas lieu à compensation ;
+- les mesures de réduction ou d’abattement de l’assiette qui, étant entrées en vigueur antérieurement à la loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie, ne donnent pas lieu à compensation ;
 
 - les mesures non encore votées, mais dont l’adoption est envisagée pour l’année à venir.
 
@@ -4166,9 +4166,7 @@ Sont concernés par ces nouvelles modalités de financement quatre dispositifs q
 
 - la réduction générale dégressive sur les bas salaires (réduction Fillon), mise en œuvre à compter du 1er juillet 2003 (article L.241-13),
 
-- l'exonération de cotisations d'allocations familiales pour certains régimes spéciaux
-
-(SNCF, RATP, EDF-GDF…) définie à l'article L.241-6-4,
+- l'exonération de cotisations d'allocations familiales pour certains régimes spéciaux (SNCF, RATP, EDF-GDF…) définie à l'article L.241-6-4,
 
 - la réduction en faveur de l'aménagement du temps de travail (ARTT De Robien), mise en place par la loi du 11 juin 1996 (n°96-502), et en voie d'extinction,
 

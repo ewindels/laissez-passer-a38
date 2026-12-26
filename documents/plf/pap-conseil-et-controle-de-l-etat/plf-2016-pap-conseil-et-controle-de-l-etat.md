@@ -1084,7 +1084,8 @@ Action 3 : Fonction juridictionnelle – Tribunaux administratifs 1 822 ETPT ser
 
 Action 4 : Fonction consultative 82 ETPT sont affectés à cette action, soit 52 membres et 28 agents du Conseil d’État, ainsi que 1 magistrat et 1 agent de greffe :
 
-– les sections administratives du Conseil d’État sont consultées par le Gouvernement sur des projets de lois, d’ordonnances, de décrets, d’actes communautaires, des propositions de loi ou sur toute question d’ordre juridique ou administratif ; en 2016, 80 ETPT seront affectés à cette activité, dont 52 de membres du Conseil d’Etat ; – les tribunaux administratifs et les cours administratives d’appel peuvent être saisis de demandes d’avis émanant des préfets ; cette activité requiert, en 2016, 2 ETPT, dont 1 emploi de magistrat.
+- les sections administratives du Conseil d’État sont consultées par le Gouvernement sur des projets de lois, d’ordonnances, de décrets, d’actes communautaires, des propositions de loi ou sur toute question d’ordre juridique ou administratif ; en 2016, 80 ETPT seront affectés à cette activité, dont 52 de membres du Conseil d’Etat ;
+- les tribunaux administratifs et les cours administratives d’appel peuvent être saisis de demandes d’avis émanant des préfets ; cette activité requiert, en 2016, 2 ETPT, dont 1 emploi de magistrat.
 
 Action 5 : Fonction études, expertise et services rendus aux administrations de l’État et des collectivités 148 ETPT sont affectés à cette action, dont 34 membres du Conseil d’État, 50 magistrats administratifs, 21 agents du Conseil d’État et 43 agents de greffe.
 

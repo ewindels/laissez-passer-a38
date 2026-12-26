@@ -333,20 +333,20 @@ Administrations locales* APUC ASSO
 
 Le plan Campus est un programme d’investissement immobilier universitaire lancé en 2010, visant à réaliser des regroupements et réhabilitations en vue de faire émerger des pôles de recherche et d’enseignement supérieur. Deux enveloppes, l’une extrabudgétaire et l’autre sur le budget général du programme 150 (mission « Recherche et enseignement supérieur »), ont été ouvertes :
 
-– 5 Md€ de dotations non consomptibles, (dont 3,7 Md€ issus de la cession de participations financières de l’État auprès d’EDF et 1,3 Md€ du PIA) réparties entre dix sites (dont Saclay). Les dotations non consomptibles constituent un capital dont seuls les intérêts peuvent être dépensés, générant un revenu annuel de 200 M€ ;
+- 5 Md€ de dotations non consomptibles, (dont 3,7 Md€ issus de la cession de participations financières de l’État auprès d’EDF et 1,3 Md€ du PIA) réparties entre dix sites (dont Saclay). Les dotations non consomptibles constituent un capital dont seuls les intérêts peuvent être dépensés, générant un revenu annuel de 200 M€ ;
 
-– 1 Md€ de dotations consomptibles affectées au projet Paris-Saclay ;
+- 1 Md€ de dotations consomptibles affectées au projet Paris-Saclay ;
 
-– 700 M€ de crédits budgétaires répartis entre onze sites, financés par le P150 du budget général de l’État.
+- 700 M€ de crédits budgétaires répartis entre onze sites, financés par le P150 du budget général de l’État.
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2020 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS 13 -->
 
 Les projets peuvent être réalisés :
 
-– en contrat de partenariat (CP), montage qui repose sur un financement privé, des redevances étant payées sur la durée du contrat ;
+- en contrat de partenariat (CP), montage qui repose sur un financement privé, des redevances étant payées sur la durée du contrat ;
 
-– en maîtrise d’ouvrage publique (MOP), en substitution de plusieurs contrats de partenariat abandonnés en 2013 ; pour les sites bénéficiant d’une dotation non consomptible, le financement est assuré grâce à la souscription d’un emprunt auprès de la Banque européenne d’investissement et de la Caisse des dépôts et consignation.
+- en maîtrise d’ouvrage publique (MOP), en substitution de plusieurs contrats de partenariat abandonnés en 2013 ; pour les sites bénéficiant d’une dotation non consomptible, le financement est assuré grâce à la souscription d’un emprunt auprès de la Banque européenne d’investissement et de la Caisse des dépôts et consignation.
 
 #### Tableau 1 : Répartition des CP destinés à l’investissement ouverts en PLF 20205
 

@@ -31,8 +31,6 @@ errata: []
 
 ##### Mai 2023
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
@@ -178,8 +176,6 @@ errata: []
 - Liste des abréviations — p. 359
 <!-- /sommaire -->
 
-•
-
 <!-- p. 9 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
@@ -212,8 +208,6 @@ La contradiction implique que toutes les constatations et appréciations faites 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
 Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement, la publication d’un rapport est nécessairement précédée par la communication du projet de texte que la Cour se propose de publier aux ministres et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Dans le rapport publié, leurs réponses sont présentées en annexe du texte de la Cour.
-
-⁂
 
 Le projet de rapport soumis à la chambre du conseil a été préparé par la sixième chambre de la Cour des comptes, présidée par Mme Hamayon, présidente de chambre, et composée de Mmes Boutereau-Tichet, Carrère-Gée, Mondoloni, MM. Appia, Bizeul, Burckel, de la Guéronnière, Fulachier, Chastenet de Géry, Colcombet, Fourrier, Machard, Moguérou, Rabaté, conseillers maîtres et M. Guégano, conseiller maître en service extraordinaire.
 
@@ -580,8 +574,6 @@ et les organismes de sécurité sociale
 La loi du 18 novembre 2016 de modernisation de la justice du XXIe siècle a réformé en profondeur l’organisation du traitement des contentieux entre les particuliers et les organismes de sécurité sociale. Il est confié désormais aux juridictions ordinaires de l’ordre judiciaire ou administratif. La loi du 10 août 2018 pour un État au service d’une société de confiance a généralisé l’intervention facultative de médiateurs au service des usagers et des organismes de sécurité sociale.
 
 Des simplifications restent nécessaires pour faciliter l’accès à la justice des assurés sociaux. Les juridictions doivent faire un usage plus efficace des moyens supplémentaires qui leur ont été attribués afin de réduire le délai de traitement des affaires. Les commissions de recours amiable, instances précontentieuses obligatoires des caisses de sécurité sociale, se caractérisent par des délais de traitement largement supérieurs au délai maximum fixé par la loi. Les décisions fondées sur leurs avis sont, en général, moins favorables aux usagers que ne le sont les propositions de résolution des litiges faites par les médiateurs, dont la place mériterait d’être renforcée.
-
-•
 
 <!-- p. 31 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
@@ -1363,8 +1355,6 @@ Conformément aux dispositions de l’article LO. 111-4-6 du code de la sécurit
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du FSV par leurs auditeurs externes (Cour des comptes pour les branches et l’activité de recouvrement du régime général, commissaires aux comptes dans le cadre d’une mission d’audit légal pour la plupart des autres régimes et pour le FSV et commissaires aux comptes agissant en tant qu’auditeurs contractuels pour certains régimes46).
 
-⁂
-
 En application de l’article LO. 111-4-6 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur les tableaux d’équilibre de l’exercice 2022 établis par la DSS, qui seront soumis à l’approbation du Parlement dans le projet de loi d’approbation des comptes de la sécurité et sociale 2023.
 
 À l’issue de ces vérifications et sur le fondement des éléments d’information qui lui ont été communiqués par la DSS, la Cour estime que, du fait de leurs conditions de réalisation et d’audit, les tableaux d’équilibre précités fournissent une représentation cohérente des recettes, des dépenses et du solde qui en découle au regard des comptes arrêtés par les entités relevant de leurs périmètres respectifs, avec un niveau d’assurance inférieur à celui des années précédentes. Elle formule à cet égard les observations suivantes :
@@ -1441,9 +1431,7 @@ Cette opinion défavorable affecte l’appréciation qui peut être portée sur 
 
 - d’une certification par la Cour (régime général de sécurité sociale, régime des pensions civiles et militaires de l’État, régimes de retraite de l’Assemblée nationale et du Sénat) ;
 
-- d’une certification par un ou plusieurs commissaires aux comptes
-
-(15 régimes et le FSV) ;
+- d’une certification par un ou plusieurs commissaires aux comptes (15 régimes et le FSV) ;
 
 - d’un audit contractuel effectué par les commissaires aux comptes de l’organisme auquel la gestion de ces régimes a été déléguée51, contrairement aux dispositions législatives qui prévoient une certification et, donc, un audit légal.
 
@@ -1658,13 +1646,9 @@ L’endettement financier net de la sécurité sociale, qui correspond à la dif
 
 Cette hausse recouvre notamment :
 
-- une augmentation de l’endettement financier net de la Cades
+- une augmentation de l’endettement financier net de la Cades (+ 22,3 Md€), qui s’établit à 140,6 Md€ au 31 décembre 2022, ses passifs financiers ayant augmenté de 20,1 Md€58, tandis que ses actifs financiers ont diminué de 2,2 Md€59 ;
 
-(+ 22,3 Md€), qui s’établit à 140,6 Md€ au 31 décembre 2022, ses passifs financiers ayant augmenté de 20,1 Md€58, tandis que ses actifs financiers ont diminué de 2,2 Md€59 ;
-
-- une diminution de l’endettement financier net du régime général
-
-(- 18 Md€), qui s’établit à 20,5 Md€ au 31 décembre 2022, dont 16,1 Md€ portés par l’Acoss. Cette évolution reflète la nette diminution des dettes financières de l’Acoss (26,3, Md€ fin 2022 contre 44,3 Md€ fin 2021, dépôts compris), dont le plafond autorisé d’emprunt a été réduit de 95 Md€ à 65 Md€ en 2022. Pour une part, ces emprunts ont pour contrepartie des disponibilités, dont l’Acoss a maintenu le niveau par précaution (10,3 Md€ contre 10,8 Md€ fin 2021).
+- une diminution de l’endettement financier net du régime général (- 18 Md€), qui s’établit à 20,5 Md€ au 31 décembre 2022, dont 16,1 Md€ portés par l’Acoss. Cette évolution reflète la nette diminution des dettes financières de l’Acoss (26,3, Md€ fin 2022 contre 44,3 Md€ fin 2021, dépôts compris), dont le plafond autorisé d’emprunt a été réduit de 95 Md€ à 65 Md€ en 2022. Pour une part, ces emprunts ont pour contrepartie des disponibilités, dont l’Acoss a maintenu le niveau par précaution (10,3 Md€ contre 10,8 Md€ fin 2021).
 
 [^56]: 56 Pour l’essentiel, l’endettement social est porté par la Cades et par l’Acoss. 57 Les actifs financiers sont principalement détenus par le FRR (21,4 Md€), la Cades (5,2 Md€), le régime de retraites de la Banque de France (12,3 Md€), non doté de la personnalité morale, l’Acoss (10,3 Md€) et la MSA (2,6 Md€). 58 Les titres de créances négociables ont diminué (1,9 Md€ contre 9,3 Md€ en 2021), tandis que les emprunts obligataires ont fortement progressé (141,7 Md€ contre 114 Md€). 59 Sous l’effet principalement de la diminution des opérations de trésorerie et interbancaires (-3,1 Md€) et de la hausse de dépôts de garantie (1,0 Md€).
 
@@ -1688,8 +1672,6 @@ Conformément aux dispositions de l’article LO. 111-4-6 du code de la sécurit
 À cette fin, la Cour s’assure du correct établissement du tableau de situation patrimoniale à partir des données comptables des entités entrant dans son champ, de l’élimination de l’ensemble des actifs et des passifs réciproques de ces entités, de la pertinence des autres retraitements des données comptables effectués au regard des principes comptables et de la permanence des méthodes mises en œuvre. De manière générale, elle apprécie la qualité de l’information procurée au Parlement dans le cadre et à l’appui du tableau de situation patrimoniale.
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale, du FSV, de la Cades et du FRR par leurs auditeurs externes (la Cour, s’agissant des branches et de l’activité de recouvrement du régime général, et les commissaires aux comptes respectifs des autres régimes, du FSV, de la Cades et du FRR).
-
-⁂
 
 En application du 2° de l'article LO. 111-4-6 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur le projet de tableau de situation patrimoniale au 31 décembre 2022 établi par la DSS, qui figurera dans le rapport soumis à l’approbation du Parlement dans le projet de loi d’approbation des comptes de la sécurité sociale pour 2022, ainsi que sur les éléments d’information qui lui ont été transmis.
 
@@ -1797,8 +1779,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE S
 85
 
 Il est indispensable que soit anticipées la date d’arrêté des comptes des régimes de sécurité sociale71  ainsi que celle à laquelle la commission des comptes de la sécurité sociale, rend son avis sur les comptes de l’exercice.
-
-⁂
 
 La Cour formule ainsi les recommandations suivantes aux ministères chargés de la sécurité sociale (ministère de la santé et de la prévention, ministère des solidarités, de l’autonomie et des personnes handicapées, ministère de l’économie, des finances et de la souveraineté industrielle et numérique, ministère du travail, du plein emploi et de l’insertion) :
 

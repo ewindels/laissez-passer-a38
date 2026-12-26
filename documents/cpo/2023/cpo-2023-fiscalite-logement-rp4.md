@@ -650,7 +650,7 @@ Source : rapporteurs, d’après Agreste, CGDD/SDES, CEREMA et le Portail de l�
 
 Les atteintes à l’environnement qui résultent de l’artificialisation recouvrent :
 
-#### • La perte de capacité des sols à stocker du carbone :
+- La perte de capacité des sols à stocker du carbone :
 
 Les écosystèmes contribuent à atténuer le changement climatique en séquestrant le carbone atmosphérique dans la biomasse vivante (arbres notamment), le bois mort et les sols. Ils constituent un puit net de carbone28 estimé à 20 % des émissions de l’année 2015.
 
@@ -658,11 +658,11 @@ Ce puit provient principalement des forêts qui stockeraient chaque année l’�
 
 La lutte contre l’artificialisation des sols est ainsi un des leviers d’action de la stratégie nationale bas carbone.
 
-#### • La réduction de la biodiversité :
+- La réduction de la biodiversité :
 
 L’artificialisation des sols est l’une des causes de la perte de biodiversité, tant à l’intérieur des sols qu’en surface. La définition des modalités de mise en œuvre de l’objectif Zéro Artificialisation Nette constitue ainsi l’action n° 10 du plan biodiversité de juillet 2010.
 
-#### • L’imperméabilisation des sols :
+- L’imperméabilisation des sols :
 
 L’impossibilité d’infiltration des eaux de pluie à travers les sols bâtis ou revêtus (44 % des sols artificialisés au total) a d’importantes conséquences. Outre que cette infiltration en profondeur est nécessaire à la vie et crée les conditions du stockage de carbone, elle permet d’alimenter les nappes phréatiques et, en évitant le ruissèlement, limite les risques d’inondation.
 
@@ -1422,7 +1422,7 @@ Cependant, les superficies de sols artificialisées pour l’habitat ne dépende
 <!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 47 -->
 <!-- pied-page: - 47 - -->
 
-#### • Augmenter la part des constructions sur des sols déjà artificialisés (taux de renouvellement urbain) :
+- Augmenter la part des constructions sur des sols déjà artificialisés (taux de renouvellement urbain) :
 
 Une partie des constructions est réalisée sur des sols déjà artificialisés, notamment dans le cadre de divisions de parcelles dans le tissu pavillonnaire existant en vue d’en céder une partie en terrain à bâtir, de constructions sur des « dents creuses » (terrains nus à l’intérieur des espaces urbanisés), de reconversions de friches industrielles ou logistiques ou de reconstructions de logements devenus obsolètes…
 
@@ -1430,7 +1430,7 @@ Les politiques publiques doivent se donner pour objectif d’augmenter cette par
 
 En second lieu, le renouvellement urbain est entravé par l’opposition potentielle des habitants des parcelles voisines à l’accueil d’une population nouvelle. Ces oppositions, qui ont été documentées par plusieurs rapports récents60, entraînent à leur tour une attitude frileuse des exécutifs locaux qui s’opposent fréquemment à la pleine utilisation de la constructibilité autorisée par la réglementation lors de la délivrance des permis de construire. Les réponses à ces oppositions doivent principalement être apportées par la concertation et l’inclusion dans les projets urbains d’aménités collectives répondant aux attentes des habitants tant anciens que nouveaux (espaces verts notamment). Le rôle de la fiscalité pour orienter le comportement des acteurs peut toutefois être interrogé.
 
-#### • Augmenter la densité bâtie des constructions :
+- Augmenter la densité bâtie des constructions :
 
 Un tel objectif conduit à remettre en cause la prépondérance de la maison individuelle dans de nombreux territoires. Mais la densification des espaces urbanisés comporte d’autres leviers que la proportion de maisons par rapport aux appartements. La densité de certains secteurs d’habitat collectif peut être interrogée, qu’il s’agisse de construire entre les immeubles existants ou de surélever ces immeubles, ce qui par ailleurs peut permettre de financer une partie de la rénovation énergétique des bâtiments à travers la vente des logements ainsi construits.
 
@@ -1446,11 +1446,11 @@ Les obstacles les plus évidents à ces différentes formes de densification pro
 
 Pour lever ces oppositions, la recherche de formes urbaines de qualité est essentielle. Mais le rôle de la fiscalité pour orienter le comportement des acteurs ne saurait être négligé.
 
-#### • Réduire la surface moyenne des logements construits :
+- Réduire la surface moyenne des logements construits :
 
 À densité de construction et nombre de logements donnés, une réduction de la surface moyenne des logements permet également de réduire la consommation d’espace. Les tendances démographiques, avec l’augmentation de la proportion de ménages de petite taille, peuvent y contribuer. L’enjeu porte toutefois davantage sur le comportement des ménages, qui décident de se maintenir ou non dans un grand logement après le départ des enfants, que des normes de construction. La perspective d’influencer ces comportements par la fiscalité peut ainsi être envisagée.
 
-#### • Compenser la consommation d’espace naturel ou agricole par la renaturation d’espaces artificialisés :
+- Compenser la consommation d’espace naturel ou agricole par la renaturation d’espaces artificialisés :
 
 De telles opérations - qui en général ne sont pas créatrices de valeur sur les marchés fonciers – ne paraissent pouvoir être financées que par les collectivités publiques. Le rôle de la fiscalité dans ce financement peut être analysé.
 

@@ -1309,7 +1309,9 @@ Des éléments de justification complémentaires figurent dans la partie « opé
 
 DÉPENSES D’INTERVENTION
 
-Un montant de 1 799,6 M€ en autorisations d’engagement et en crédits de paiement est prévu au titre des crédits d’intervention de cette action. Ils couvrent la participation de l’État : ● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » :
+Un montant de 1 799,6 M€ en autorisations d’engagement et en crédits de paiement est prévu au titre des crédits d’intervention de cette action. Ils couvrent la participation de l’État :
+
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » :
 
 - au financement du régime de solidarité d’indemnisation du chômage (1 601,3 M€ en autorisations d’engagement et en crédits de paiement) ;
 
@@ -1376,7 +1378,7 @@ Le PLF pour 2016 prévoit d’harmoniser les modalités de revalorisation des pr
 
 Les éléments de justification de la participation de l’État au financement du régime de solidarité d’indemnisation du chômage sont fournis ci-dessous :
 
-### ● (A) Allocation de solidarité spécifique (ASS)
+### (A) Allocation de solidarité spécifique (ASS)
 
 <!-- tableau id=p046-t649 pages=46 -->
 ASS
@@ -1393,7 +1395,7 @@ L’ASS est versée aux allocataires de l’allocation d’aide au retour à l�
 <!-- p. 47 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 47 -->
 
-### ● (B) Allocation équivalent retraite (AER)
+### (B) Allocation équivalent retraite (AER)
 
 <!-- tableau id=p047-t161 pages=47 -->
 AER
@@ -1407,7 +1409,7 @@ Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre 
 
 La loi de finances initiale pour 2002 a institué, sous conditions de ressources, l’allocation équivalent retraite (AER) qui garantit un niveau minimum de ressources aux demandeurs d’emploi qui ne peuvent percevoir leur pension de retraite, faute d’avoir 60 ans, alors qu’ils ont validé 160 trimestres au titre de l’assurance vieillesse. Réactivé pendant le plan de relance de l’économie (2009 et 2010), ce dispositif n’est financé par le Fonds de solidarité que pour les cohortes antérieures au 31 décembre 2008.
 
-### ● (C) Allocationde fin de formation (AFF)
+### (C) Allocationde fin de formation (AFF)
 
 <!-- tableau id=p047-t391 pages=47 -->
 AFF
@@ -1423,7 +1425,7 @@ L’allocation de fin de formation, créée en 2001, permet aux demandeurs d’e
 
 Après une réactivation de ce dispositif dans le cadre du plan de relance de l’économie (en 2009 et 2010), sous forme d’allocation en faveur des demandeurs d’emploi en formation (AFDEF), ce dispositif n’est financé par le fonds de solidarité que pour les cohortes antérieures au 31 décembre 2008.
 
-### ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
+- (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 <!-- tableau id=p047-t682 pages=47 -->
 ASS-ACCRE
@@ -1442,7 +1444,7 @@ L’ASS-ACCRE permet aux bénéficiaires de l'ASS créateurs ou repreneurs d'ent
 
 7 817 personnes pourraient bénéficier de cette mesure en 2016, pour un coût de 46,8 M€.
 
-### ● (E) Intéressement ASS
+### (E) Intéressement ASS
 
 <!-- tableau id=p048-t236 pages=48 -->
 Intéressement ASS
@@ -1456,7 +1458,7 @@ La prime forfaitaire mensuelle d’intéressement à la reprise d’activité, i
 
 Près de 12 228 personnes pourraient en bénéficier en 2016, pour un coût d’environ 22 M€.
 
-### ● (F) Allocation fonds intermittents
+### (F) Allocation fonds intermittents
 
 <!-- tableau id=p048-t428 pages=48 -->
 dont allocations de professionnalisation et de solidarité (APS)
@@ -1488,7 +1490,7 @@ Le dispositif d’indemnisation des intermittents du spectacle comprend en 2016 
 
 ### 2- Allocation équivalent retraite (AER) 2009 et 2010 - Allocation transitoire de solidarité (ATS)- Prime transitoire de solidarité (PTS)
 
-### ●L’allocation équivalent retraite (AER)
+### L’allocation équivalent retraite (AER)
 
 L’AER a été rétablie (les restes à payer des cohortes antérieures à cette réactivation sont financés par le Fonds de solidarité – cf. supra) à titre exceptionnel en 2009, puis en 2010, afin de tenir compte des difficultés économiques subies par de nombreux demandeurs d’emploi ayant validé tous leurs trimestres au titre de l'assurance vieillesse mais ne pouvant percevoir leur pension de retraite, faute d'avoir 60 ans. Il est prévu un montant de dépenses pour 2016 de 30,7 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -1508,7 +1510,7 @@ AER stock 2010 : Les effectifs (nombre d’allocataires mandatés) (1) ont été
 
 Cette dépense constitue un transfert aux ménages.
 
-### ●Allocation transitoire de solidarité et Prime transitoire de solidarité (PTS)
+### Allocation transitoire de solidarité et Prime transitoire de solidarité (PTS)
 
 Le dispositif d’AER n’enregistre plus d’entrées depuis le 1er janvier 2011. Toutefois, la loi du 9 novembre 2010 portant réforme des retraites prévoit (article 106) que les demandeurs d’emploi qui bénéficient au 31 décembre 2010 de l’AER continuent d’en bénéficier jusqu’au nouvel âge de la retraite. À ce titre, le décret du 2 novembre 2011 a instauré l’allocation transitoire de solidarité (ATS), à titre dérogatoire et ciblé, en faveur des demandeurs d’emplois nés en 1951, 1952 et 1953. La mise en place de ce dispositif (« ATS 2011 ») visait en effet à prendre en compte la situation des seules générations qui pouvaient espérer liquider leur retraite à taux plein à l’âge de 60 ans à l’expiration de leurs droits à l’ARE avant la réforme des retraites.
 
@@ -1572,7 +1574,7 @@ Un montant de 0,5 M€ en AE et en CP est prévu en PLF 2016 pour le financement
 
 Cette dépense constitue un transfert aux ménages.
 
-### ●Intermittents
+### Intermittents
 
 Dans ce cadre du rapport de la mission sur l’intermittence dans le secteur du spectacle, le décret du 13 octobre 2014 relatif à la prise en charge financière du différé d’indemnisation applicable aux bénéficiaires des annexes VIII et X à la convention du 14 mai 2014 relative à l’indemnisation du chômage précise que l’État prend en charge financièrement la différence entre, d’une part, le montant d’allocations journalières correspondant au nombre de jours de différé d’indemnisation prévus par les règles issues des annexes VIII et X à la convention du 14 mai 2014 relative à l’indemnisation du chômage et, d’autre part, le montant d’allocations journalières correspondant au nombre de jours de différé d’indemnisation déterminé en application des règles issues des annexes VIII et X à la convention du 6 mai 2011 relative à l’indemnisation du chômage. La prise en charge de la non application du différé d’indemnisation pour les intermittents est prévue jusqu’au 30 juin 2016. Elle conduit à une dépense de 42 M€ en AE et en CP pour 2016.
 
@@ -1720,7 +1722,7 @@ DÉPENSES D’INTERVENTION
 
 Un montant de 3 850,04 M€ en autorisations d’engagement et 4 105,68 M€ en crédits de paiement est prévu au titre des crédits d’intervention de cette action. Ils couvrent la participation de l’État au titre des dispositifs suivants :
 
-### ● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 2 149,77 M€ en autorisation d’engagement et 2 432,01 M€ en crédits de paiement :
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 2 149,77 M€ en autorisation d’engagement et 2 432,01 M€ en crédits de paiement :
 
 - les contrats uniques d’insertion (1 439,17M€ en autorisations d’engagement et 1 277,81 M€ en crédits de paiement) ;
 
@@ -1728,7 +1730,7 @@ Un montant de 3 850,04 M€ en autorisations d’engagement et 4 105,68 M€ en 
 
 - les contrats aidés en faveur des départements et collectivités d’outre-mer (10,71 M€ en autorisations d’engagement et en crédits de paiement). L’association de gestion du fonds pour l’insertion professionnelle des personnes handicapées (AGEFIPH) et le fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) participeront au financement de ces dispositifs à hauteur de 29 M€ chacun.
 
-### ● au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » d’un montant de 1 700,27 M€ en autorisations d’engagement et de 1 673,66 M€ en crédits de paiement :
+- au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » d’un montant de 1 700,27 M€ en autorisations d’engagement et de 1 673,66 M€ en crédits de paiement :
 
 - l'accompagnement renforcé des jeunes vers l’emploi (520,39 M€ en autorisations d’engagement et
 
@@ -1767,7 +1769,7 @@ Au niveau régional, le préfet et les services de l’emploi disposent d’une 
 
 Dans un souci d’harmonisation des modalités d’aide à l’emploi dans les structures de l’insertion par l’activité économique (SIAE), la réforme du mode de financement des ateliers chantiers d’insertion (ACI) intervenue au 1 er juillet 2014 ne permet plus de financer des CAE dans les ACI. C’est ainsi que l’enveloppe de CAE ne compte plus de contrats financés à hauteur de 105% du SMIC à compter du second semestre 2014. Un soutien équivalent est néanmoins prévu en faveur de l’aide au poste.
 
-### ● Le contrat unique d’insertion du secteur non marchand : le contrat d’accompagnement dans l’emploi (CUI-CAE)
+- Le contrat unique d’insertion du secteur non marchand : le contrat d’accompagnement dans l’emploi (CUI-CAE)
 
 Les crédits prévus en PLF 2016 s’élèvent à 1 164,93 M€ en autorisations d’engagement et 1 081,31 M€ en crédits de paiement, permettant de financer le coût des entrées de 2014 et 2015 ainsi que le coût des nouveaux flux d’entrées prévus pour 2016.
 
@@ -1827,7 +1829,7 @@ CUI - CAE : coût en 2016 des entrées 2016 - AE ≠CP
 
 En nomenclature, cette dépense constitue un transfert aux collectivités territoriales et aux autres collectivités.
 
-### ● Le contrat unique d’insertion du secteur marchand : le contrat initiative emploi (CUI-CIE)
+- Le contrat unique d’insertion du secteur marchand : le contrat initiative emploi (CUI-CIE)
 
 Les crédits prévus en PLF 2016 s’élèvent à 274,24 M€ en autorisations d’engagement et 196,50 M€ en crédits de paiement, permettant de financer le coût des entrées de 2014 et de 2015 ainsi que le coût des nouveaux flux d’entrées en 2016.
 
@@ -1955,7 +1957,7 @@ En nomenclature, cette dépense constitue un transfert aux entreprises, aux coll
 
 Dans le cadre du PLF 2016, les crédits prévus au titre des contrats aidés d’outre-mer s’élèvent à 10,71 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● Le contrat d’accès à l’emploi (CAE-DOM)
+### Le contrat d’accès à l’emploi (CAE-DOM)
 
 Le CAE-DOM est une mesure permettant aux employeurs des départements d’Outre-mer de bénéficier en contrepartie du recrutement de salariés provenant des publics prioritaires de la politique de l’emploi d’une exonération des cotisations patronales de sécurité sociale et d’une prime mensuelle, dont le montant varie selon l’éloignement de l’emploi du bénéficiaire du contrat. Depuis le 1er janvier 2011, le contrat unique d’insertion dans sa version marchande prend la forme d’un CAE-DOM dans les départements et collectivités d’outre-mer. L’article 275 de la loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques prévoit, dans un délai d’un an à compter de la promulgation de la loi, la suppression par ordonnance du CAE-DOM. Ce dernier sera remplacé par le contrat initiative-emploi mentionné à l’article L. 5134-65 du code du travail. L’ordonnance est en cours de validation et devrait être publiée avant le 31 décembre 2015 pour une application à compter du 1 er janvier 2016.
 
@@ -1971,7 +1973,7 @@ CAEDOM
 
 En nomenclature, ces dépenses constituent un transfert aux entreprises.
 
-### ● Le contrat d’insertion par l’activité (CIA)
+### Le contrat d’insertion par l’activité (CIA)
 
 Le CIA est prévu à l’article L. 522-8 du code de l’action sociale et des familles et consiste à remettre en activité des personnes en difficulté d’accès à l’emploi, par l’exécution de tâches d’utilité sociale. Il est réservé aux bénéficiaires du RSA avec une aide de l’État. Les CIA peuvent être prescrits par les services du conseil général ou, par délégation, par Pôle emploi ou tout autre organisme désigné par le département. L’article 275 de la loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques prévoit, dans un délai d’un an à compter de la promulgation de la loi, la suppression par ordonnance du CIA.
 
@@ -1994,7 +1996,7 @@ Crédits prévus en PLF
 
 En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
 
-### ● Les chantiers de développement local (CDL)
+### Les chantiers de développement local (CDL)
 
 Les CDL dont l’objet est précisé par une circulaire du ministère du travail en date du 15 juillet 1991, concernent Mayotte.
 
@@ -2038,16 +2040,14 @@ Dans le cadre du PLF 2016 l’État mobilise 520,39 M€ en autorisations d’en
 
 - la Garantie jeunes (281,99 M€ en autorisations d’engagement et 255,39 M€ en crédits de paiement). En plus des dispositifs précités, le programme 102 porte également les mesures suivantes en faveur des jeunes sur l’action 2 :
 
-- le versement de la subvention pour charges de service public en faveur de l’établissement public de la défense
-
-(EPIDE) à hauteur de 50,81 M€ en autorisations d’engagement et en crédits de paiement, présenté au niveau des dépenses de fonctionnement ;
+- le versement de la subvention pour charges de service public en faveur de l’établissement public de la défense (EPIDE) à hauteur de 50,81 M€ en autorisations d’engagement et en crédits de paiement, présenté au niveau des dépenses de fonctionnement ;
 
 - les emplois d’avenir et les mesures liées à leur accompagnement représentant 757,89 M€ en autorisations d’engagement et 1 201,49 M€ en crédits de paiement, présentés au niveau de la sous action 1.
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### ● Missions locales et permanences d’accueil, d’information et d’orientation (PAIO)
+- Missions locales et permanences d’accueil, d’information et d’orientation (PAIO)
 
 Le réseau des missions locales et des permanences d’accueil, d’information et d’orientation est chargé d’informer, d’orienter et de mettre en œuvre des parcours personnalisés d’insertion au profit des jeunes confrontés à des difficultés d’ordre social ou professionnel, notamment au travers du contrat d’insertion dans la vie sociale (CIVIS).
 
@@ -2055,7 +2055,7 @@ Les crédits prévus en PLF 2016 s’élèvent à 188,80 M€ en autorisations d
 
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
-### ● Allocation aux bénéficiaires d’un contrat d'insertion dans la vie sociale (CIVIS)
+- Allocation aux bénéficiaires d’un contrat d'insertion dans la vie sociale (CIVIS)
 
 Cette allocation est versée au jeune inscrit dans un parcours d’insertion prévu par le CIVIS pendant les périodes durant lesquelles il ne perçoit ni une rémunération au titre d’un emploi ou d’un stage, ni une autre allocation. L’allocation ne peut excéder 450 € par mois et 1 800 € par an.
 
@@ -2063,7 +2063,7 @@ Le PLF 2016 repose sur une hypothèse de 27 027 bénéficiaires du CIVIS en 2016
 
 En nomenclature, cette dépense constitue un transfert aux ménages.
 
-### ● Le fonds d’insertion professionnelle des jeunes (FIPJ) et les mesures d’accompagnement
+- Le fonds d’insertion professionnelle des jeunes (FIPJ) et les mesures d’accompagnement
 
 Le FIPJ est destiné à financer des actions complémentaires à l’accompagnement personnalisé et renforcé des jeunes confrontés à des obstacles multiples qui peuvent être des freins à leur insertion professionnelle. 8,10 M€ en autorisations d’engagement et en crédits de paiement sont prévus en PLF 2016. Les principales actions financées par ce fonds sont les suivantes :
 
@@ -2073,7 +2073,7 @@ Le FIPJ est destiné à financer des actions complémentaires à l’accompagnem
 
 En nomenclature, les aides directes constituent des transferts aux ménages, les aides indirectes des transferts aux entreprises et aux autres collectivités et les autres actions d’accompagnement des transferts aux autres collectivités.
 
-### ● Les écoles de la deuxième chance
+### Les écoles de la deuxième chance
 
 Afin de soutenir les programmes de formation pour les jeunes sortis sans diplôme ni qualification du système scolaire, l’État contribue, depuis 2009, au dispositif des écoles de la deuxième chance (E2C). Ce dispositif est également financé par les collectivités locales et notamment les conseils régionaux, le Fonds social européen, l’Agence nationale pour la cohésion sociale et l’égalité des chances (Acsé) et, le cas échéant, par la taxe d’apprentissage.
 
@@ -2096,7 +2096,7 @@ En 2016, comme en 2015, 12 000 places en E2C seront cofinancées sur la base d�
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### ● La Garantiejeunes
+### La Garantiejeunes
 
 La « Garantie jeunes » a pour objet d’amener les jeunes de 18 à 25 ans révolus en situation de grande précarité qui ne sont ni étudiants, ni en emploi, ni en formation, à l’autonomie par l’organisation d’un parcours intensif individuel et collectif visant un accès à de premières expériences professionnelles et de formation, avec l’appui d’une garantie de ressources.
 
@@ -2171,7 +2171,9 @@ Aides au poste dans les EA
 | 22 536 | 14 080 | 317,30 M€ |
 <!-- /tableau -->
 
-En nomenclature, cette dépense constitue un transfert aux entreprises. ● La subvention d’accompagnement et de développement versée aux entreprises adaptées
+En nomenclature, cette dépense constitue un transfert aux entreprises.
+
+- La subvention d’accompagnement et de développement versée aux entreprises adaptées
 
 La subvention spécifique versée aux entreprises adaptées a été instituée par la loi n°2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Elle a pour vocation de compenser le surcoût lié à l’emploi très majoritaire de personnes handicapées à efficience réduite. Elle complète l’aide au poste.
 
@@ -2182,7 +2184,7 @@ Un montant de 40 M€ en autorisations d’engagement et en crédits de paiement
 
 Cette dépense constitue un transfert aux entreprises et un transfert aux autres collectivités.
 
-### ● Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
+- Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
 
 Cette ligne est consacrée au financement de la coordination des PRITH dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 
@@ -2228,7 +2230,7 @@ Le financement par l’État du secteur de l’insertion par l’activité écon
 <!-- p. 68 -->
 <!-- entete-page: 68 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### ● Les entreprises d’insertion (EI) et les entreprises de travail temporaire d’insertion (ETTI)
+- Les entreprises d’insertion (EI) et les entreprises de travail temporaire d’insertion (ETTI)
 
 Les EI bénéficient d’une aide au poste (article R. 5132-7 à 10 du code du travail) et les ETTI d’une aide au poste d’accompagnement.
 
@@ -2268,7 +2270,7 @@ Au total, 169,78 M€ en autorisations d’engagement et en crédits de paiement
 
 Cette dépense constitue un transfert aux entreprises.
 
-● Les associations intermédiaires (AI) accueillent et mettent à disposition d’entreprises, de collectivités ou de particuliers, des salariés en insertion. Elles accompagnent ces salariés dans la résolution de difficultés sociales et professionnelles spécifiques.
+- Les associations intermédiaires (AI) accueillent et mettent à disposition d’entreprises, de collectivités ou de particuliers, des salariés en insertion. Elles accompagnent ces salariés dans la résolution de difficultés sociales et professionnelles spécifiques.
 
 Les AI bénéficient également d’une exonération de cotisations patronales d’assurances sociales et d’allocations familiales dans la limite de 750 heures par salarié et par an, sans plafond de rémunération.
 
@@ -2284,7 +2286,7 @@ AI
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### ● Les ateliers et chantiers d’insertion (ACI)
+### Les ateliers et chantiers d’insertion (ACI)
 
 Les ACI s’adressent aux publics les plus éloignés de l’emploi. L’aide est attribuée aux structures conventionnées porteuses d’ACI, pour renforcer la qualité des actions d’accompagnement réalisées pour les salariés en insertion. La réforme du mode de financement des ACI intervenue au second semestre 2014 ne permet plus de financer des contrats aidés à taux préférentiel en ACI. Désormais, les ACI sont financées sous forme exclusive d’aides au poste à l’instar des autres structures de l'IAE. À ce titre 589,50 M€ en autorisations d’engagement et en crédits de paiement sont prévus pour 2016 correspondant au financement de 28 829 aides au poste.
 
@@ -2301,7 +2303,7 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 <!-- p. 69 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 69 -->
 
-### ● Le fonds départemental de l’insertion par l’activité économique (FDI)
+- Le fonds départemental de l’insertion par l’activité économique (FDI)
 
 Le FDI est destiné à soutenir et à développer les structures d’insertion par l’activité économique (EI, ETTI, AI et ACI). À ce titre, il peut être mobilisé pour différents types d’actions :
 
@@ -3861,11 +3863,11 @@ Instauré par la loi n°2013-185 en date du 1 er mars 2013, le contrat de géné
 
 - agir sur la qualité de l’emploi de trois manières :
 
-·         privilégier les recrutements en CDI pour les jeunes pour permettre leur insertion durable dans l’emploi ;
+- privilégier les recrutements en CDI pour les jeunes pour permettre leur insertion durable dans l’emploi ;
 
-·         favoriser le maintien en emploi et le recrutement des salariés seniors jusqu’à leur départ en retraite en aménageant leurs conditions de travail et en valorisant leur savoir-faire et leur compétence à travers la transmission des compétences ;
+- favoriser le maintien en emploi et le recrutement des salariés seniors jusqu’à leur départ en retraite en aménageant leurs conditions de travail et en valorisant leur savoir-faire et leur compétence à travers la transmission des compétences ;
 
-·         organiser la transmission des compétences au sein de l’entreprise que ce soit des seniors vers les jeunes, mais également des jeunes vers les seniors, ainsi que dans le cadre d’une transmission d’entreprise.
+- organiser la transmission des compétences au sein de l’entreprise que ce soit des seniors vers les jeunes, mais également des jeunes vers les seniors, ainsi que dans le cadre d’une transmission d’entreprise.
 
 Le contrat de génération s’adresse à l’ensemble des entreprises et de leurs salariés selon deux modalités différentes d’incitation :
 
@@ -3888,11 +3890,14 @@ Des nouvelles modalités financières ont été mises en œuvre en 2014 afin de 
 
 - S’agissant de l’aide contrat de génération :
 
-·         dans le cadre de la transmission d’entreprises de moins de 50 salariés, la limite d’âge maximale pour le jeune, fixée jusqu’alors à 26 ans, est relevée à 30 ans ; ·         les conditions d’attribution de l’aide financière contrat de génération sont assouplies en ce qui concerne les recrutements de jeunes en CDI à l’issue d’un contrat d’apprentissage. L’âge du jeune est pris en compte au début de la période d’apprentissage et non au début de l’exécution du contrat en CDI comme dans le droit commun ; ·         le décret n° 2014-1046 du 12 septembre 2014 portant majoration de l’aide accordée au titre du contrat de génération a permis de porter l’aide versée à 8 000 euros pour les entreprises qui recrutent un jeune de moins de 26 ans en CDI et embauchent, simultanément ou au plus tôt six mois avant ce recrutement, un salarié âgé d’au moins 55 ans. ·         ou les entreprises de 50 à 299 salariés, ou appartenant à un groupe de 50 à 299 salariés, les conditions d’accès direct à l’aide sont désormais identiques à celles des moins de 50 salariés, sans nécessité de négociation préalable. Parallèlement, ces entreprises sont incitées à négocier sur le contrat de génération : elles devront ainsi être couvertes par un accord collectif ou, à défaut, par un plan d’action ou par un accord de branche étendu.
+- dans le cadre de la transmission d’entreprises de moins de 50 salariés, la limite d’âge maximale pour le jeune, fixée jusqu’alors à 26 ans, est relevée à 30 ans ;
+- les conditions d’attribution de l’aide financière contrat de génération sont assouplies en ce qui concerne les recrutements de jeunes en CDI à l’issue d’un contrat d’apprentissage. L’âge du jeune est pris en compte au début de la période d’apprentissage et non au début de l’exécution du contrat en CDI comme dans le droit commun ;
+- le décret n° 2014-1046 du 12 septembre 2014 portant majoration de l’aide accordée au titre du contrat de génération a permis de porter l’aide versée à 8 000 euros pour les entreprises qui recrutent un jeune de moins de 26 ans en CDI et embauchent, simultanément ou au plus tôt six mois avant ce recrutement, un salarié âgé d’au moins 55 ans. · ou les entreprises de 50 à 299 salariés, ou appartenant à un groupe de 50 à 299 salariés, les conditions d’accès direct à l’aide sont désormais identiques à celles des moins de 50 salariés, sans nécessité de négociation préalable. Parallèlement, ces entreprises sont incitées à négocier sur le contrat de génération : elles devront ainsi être couvertes par un accord collectif ou, à défaut, par un plan d’action ou par un accord de branche étendu.
 
 - S’agissant du volet conventionnel du contrat de génération, les conditions de l’obligation nouvelle de couverture par un accord collectif ou un plan d’action pour les entreprises de 50 à 299 salariés sont facilitées par les dispositions précisées par le décret n° 2015-249 du 3 mars 2015 portant diverses modifications des dispositions relatives au contrat de génération :
 
-·         les entreprises de cette taille, qui sont couvertes par un accord de branche, n’ont plus l’obligation de transmettre aux DIRECCTE un diagnostic ; ·         l’absence de décision expresse, dans un délai de 3 ou 6 semaines, par l’autorité administrative compétente pour apprécier la conformité des accords et plans d’action portant sur le contrat de génération, vaut, désormais, décision tacite de validation ;
+- les entreprises de cette taille, qui sont couvertes par un accord de branche, n’ont plus l’obligation de transmettre aux DIRECCTE un diagnostic ;
+- l’absence de décision expresse, dans un délai de 3 ou 6 semaines, par l’autorité administrative compétente pour apprécier la conformité des accords et plans d’action portant sur le contrat de génération, vaut, désormais, décision tacite de validation ;
 
 La dotation prévue en PLF 2016 est de 240 M€ en autorisations d’engagement et 164,34 M€ en crédits de paiement. Ces crédits permettront de couvrir le coût des entrées 2013, 2014, 2015 et 20 000 aides associées aux nouveaux contrats de génération créés en 2016.
 
@@ -3947,7 +3952,7 @@ Les actions de reclassement des salariés dont les crédits prévus dans le PLF 
 
 - le contrat de sécurisation professionnelle (CSP) pour un montant de 88,8 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● L’activité partielle
+### L’activité partielle
 
 L’activité partielle est une aide aux entreprises en cas de retournement brutal de la conjoncture économique ou lors de difficultés exceptionnelles liées à des fermetures pour travaux ou intempéries. Une allocation spécifique (article L. 351-25 du code du travail) est avancée par l’entreprise aux salariés et remboursée par l’État. L’accord national interprofessionnel du 11 janvier 2013 puis la loi de sécurisation de l’emploi du 14 juin 2013 ont induit un certain nombre de modifications du dispositif :
 
@@ -3970,7 +3975,7 @@ Cela permettra de financer environ 21 millions d’heures d’activité partiell
 
 En nomenclature, cette dépense constitue un transfert aux ménages et un transfert aux entreprises.
 
-### ● La dotation globale de restructuration et l’allocation temporaire dégressive (ATD)
+- La dotation globale de restructuration et l’allocation temporaire dégressive (ATD)
 
 La dotation globale de restructuration permet de prévenir les conséquences sociales des restructurations d’entreprises en favorisant le reclassement des salariés dont le licenciement n’a pu être évité.
 
@@ -4013,7 +4018,7 @@ Les crédits prévus en PLF 2016 pour l’allocation temporaire dégressive s’
 
 En nomenclature, cette dépense constitue un transfert aux ménages.
 
-### ● Le contrat de sécurisation professionnelle (CSP)
+### Le contrat de sécurisation professionnelle (CSP)
 
 Le contrat de sécurisation professionnelle, qui a pris le relais de la convention de reclassement personnalisé (CRP) et du contrat de transition professionnelle (CTP) depuis 2011, est un dispositif d’accompagnement visant à favoriser le reclassement professionnel des salariés des entreprises de moins de 1 000 salariés, licenciés pour motif économique. Il s’adresse aux salariés qui disposent des droits suffisants pour prétendre à l’allocation de retour à l’emploi (ARE) dont le licenciement économique est envisagé dans une entreprise non soumise à l'obligation de proposer un congé de reclassement. En cas de défaut de proposition de l’employeur, Pôle emploi peut proposer le CSP au salarié qui vient s’inscrire comme demandeur d’emploi.
 
@@ -4168,7 +4173,7 @@ L’action de l’État en matière de formation professionnelle s’est progres
 
 Afin de réduire les inégalités dans l’accès à la formation et à la qualification, l’État finance la validation des acquis de l’expérience (VAE).
 
-### ●La validation des acquis de l’expérience (VAE)
+### La validation des acquis de l’expérience (VAE)
 
 La validation des acquis de l’expérience, instituée par la loi n° 2002-73 du 17 janvier 2002 de modernisation sociale, permet à toute personne de faire valider les acquis de son expérience en vue de l’obtention d’un diplôme ou d’un titre.
 
@@ -4193,7 +4198,7 @@ Ces dispositifs correspondent à la nouvelle aide en faveur de l’embauche de j
 
 - les contrats de professionnalisation pour un montant de 16,32 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● Les contrats d’apprentissage
+### Les contrats d’apprentissage
 
 Les contrats d’apprentissage ont pour but de permettre à leur bénéficiaire d’acquérir une qualification professionnelle sanctionnée par un diplôme ou un titre à finalité professionnelle. Les contrats d’apprentissage associent des enseignements généraux, théoriques et pratiques dispensés dans des centres de formation d’apprentis ou des sections d’apprentissage avec l’acquisition d’une compétence professionnelle par l’exercice en entreprise d’une ou plusieurs activités professionnelles en relation directe avec les qualifications préparées. Ils s’adressent à des jeunes âgés de seize à vingt-cinq ans. Il existe toutefois des dérogations, par exemple, pour les créateurs d’entreprises, ou les personnes handicapées pour lesquels la limite d’âge ne s’applique pas.
 
@@ -4228,7 +4233,7 @@ Clé de lecture du tableau : les crédits prévus pour 2016 devraient permettre 
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
-### ● Les contrats de professionnalisation
+### Les contrats de professionnalisation
 
 Les contrats de professionnalisation ont été créés par la loi n° 2004-391 du 4 mai 2004 relative à la formation professionnelle tout au long de la vie et au dialogue social. Ils permettent à leurs bénéficiaires d’acquérir une certification par l’alternance de périodes de formation et d’activité professionnelle, et de favoriser ainsi leur insertion sur le marché du travail.
 
@@ -4257,7 +4262,7 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 <!-- p. 122 -->
 <!-- entete-page: 122 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### ● Aide TPE – Jeunes apprentis
+### Aide TPE – Jeunes apprentis
 
 Afin de soutenir les entrées en apprentissage dans les très petites entreprises (TPE), et dans le cadre du plan de mobilisation pour l’apprentissage, l’aide TPE-jeunes apprentis, entrée en vigueur le 1 er juin 2015, permet de couvrir l’ensemble de la rémunération et de cotisations sociales pendant la première année du contrat. Le décret n° 2015-773 du 29 juin 2015 a ainsi créé une aide en faveur des très petites entreprises embauchant des jeunes apprentis.
 
@@ -4291,7 +4296,7 @@ Afin de réduire les inégalités dans l’accès à la formation et à la quali
 
 - la subvention de fonctionnement au groupement d’intérêt public Europe Éducation France Formation (« 2E2F »), pour un montant de 0,36 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● Rémunération des stagiaires de la formation professionnelle
+### Rémunération des stagiaires de la formation professionnelle
 
 Depuis le 1er janvier 2015, l’État assure la rémunération de certains demandeurs d’emploi non indemnisés par le régime d’assurance chômage (handicapés hors centres de rééducation professionnelle (CRP), administration pénitentiaire relevant des établissements à gestion déléguée, protection judiciaire de la jeunesse) ainsi que la rémunération des publics dits spécifiques poursuivant une formation agréée par l’État (articles L. 6341-1 à L. 6341-8 du code du travail).
 
@@ -4306,7 +4311,7 @@ La prévision de crédits pour 2016, s’élève donc à 23,63 M€ en autorisat
 
 Cette dépense constitue, en nomenclature, un transfert aux ménages.
 
-### ● Financement des CARIF-OREF
+### Financement des CARIF-OREF
 
 Une partie des crédits des contrats de plans État – Régions (CPER) 2015-2020 concourt au soutien par l’État d’actions visant à :
 
@@ -4326,13 +4331,13 @@ Le montant total prévu au titre du CPER pour le programme 103 s’élève à 35
 
 Cette dépense constitue, en nomenclature, un transfert aux autres collectivités.
 
-● L’aide à la mobilité des jeunes Le programme franco-allemand d’échanges de jeunes et d’adultes en formation professionnelle initiale et continue, créé par la convention intergouvernementale du 5 février 1980, a pour objectif de contribuer au développement de la mobilité entre la France et l’Allemagne en permettant à des jeunes en cours de formation et à des adultes déjà engagés dans la vie active d’effectuer une partie de leur formation dans le pays partenaire. En 2014, 130 personnes ont effectué une mobilité dans le cadre d’un échange franco-allemand. En 2016, l’objectif est fixé à 150 bénéficiaires.
+- L’aide à la mobilité des jeunes Le programme franco-allemand d’échanges de jeunes et d’adultes en formation professionnelle initiale et continue, créé par la convention intergouvernementale du 5 février 1980, a pour objectif de contribuer au développement de la mobilité entre la France et l’Allemagne en permettant à des jeunes en cours de formation et à des adultes déjà engagés dans la vie active d’effectuer une partie de leur formation dans le pays partenaire. En 2014, 130 personnes ont effectué une mobilité dans le cadre d’un échange franco-allemand. En 2016, l’objectif est fixé à 150 bénéficiaires.
 
 Les crédits prévus à ce titre en 2016 s’élèvent à 0,85 M€ en autorisations d’engagement et en crédits de paiement.
 
 En nomenclature, l’ensemble de ces dépenses constitue un transfert aux autres collectivités.
 
-### ● Groupement d’intérêt public Europe Éducation France Formation (« 2E2F »)
+- Groupement d’intérêt public Europe Éducation France Formation (« 2E2F »)
 
 La subvention de fonctionnement allouée à cet organisme, auparavant dénommé « Agence Socrate – Leonardo da Vinci », s’élève au titre du PLF 2016 à 0,36 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -4460,7 +4465,7 @@ Les crédits prévus, soit 44,96 M€ en autorisations d’engagement et 41,70 M
 
 - le fonds de cohésion sociale pour un montant de 18,60 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● Le nouvel accompagnement pour la création et la reprise d’entreprise (NACRE)
+- Le nouvel accompagnement pour la création et la reprise d’entreprise (NACRE)
 
 Ce dispositif d’aide en faveur des personnes sans emploi ou rencontrant des difficultés d’insertion durable dans l’emploi vise à accompagner les créateurs dans la durée tout au long des phases clefs de la création de leur entreprise :
 
@@ -4481,7 +4486,7 @@ La dotation budgétaire au PLF 2016 d’un montant de 26,36 M€ en autorisation
 
 Ces dépenses constituent un transfert aux entreprises.
 
-### ● Le fonds de cohésion sociale
+### Le fonds de cohésion sociale
 
 Le fonds de cohésion sociale (FCS) a été créé par la loi de programmation pour la cohésion sociale (article 80-III) du 18 janvier 2005 dans le cadre du volet emploi du plan de cohésion sociale. Il a pour objet de « garantir à des fins sociales des prêts à des personnes physiques ou morales et des prêts à des chômeurs ou titulaires des minima sociaux créant leur entreprise » dans le but de faciliter l’accès au crédit bancaire des publics en difficulté. La gestion des crédits affectés au FCS est confiée par mandat à la Caisse des Dépôts et Consignations (CDC).
 
@@ -4499,7 +4504,7 @@ Les crédits prévus en PLF 2016 s’élèvent à 18,6 M€ en autorisations d�
 
 Ces dépenses constituent un transfert aux entreprises.
 
-### ● L’exonération liée au régime social des micro-entreprises
+### L’exonération liée au régime social des micro-entreprises
 
 Jusqu’en 2015, la sous-action 2 « promotion de l’activité » visait aussi le financement de l’exonération de cotisations sociales au bénéfice des auto-entrepreneurs. Le dispositif de l’auto-entrepreneur a été instauré par la loi de modernisation de l’économie (loi du 4 août 2008) pour une mise en œuvre à compter du 1er janvier 2009. Il concernait les entreprises affichant un chiffre d’affaires inférieur à 82 200 euros en activité commerciale et à 32 900 euros en prestation de services ou pour les activités libérales (régime de l’auto-entrepreneur). En outre, il consistait en un règlement libératoire des cotisations et contributions de sécurité sociale dues par les travailleurs indépendants, égal à un pourcentage de leurs chiffres d’affaires ou de leurs recettes réalisés le mois ou le trimestre précédent. Trois taux libératoires (14,1 %, 24,6 % et 23,3 %) étaient appliqués en fonction de l’activité.
 
@@ -4516,7 +4521,7 @@ Cette réforme entraîne en parallèle la suppression des crédits budgétaires 
 
 Les crédits prévus pour le développement des nouvelles formes d’emploi s’élèvent à 17,48 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● Les conventions pour la promotion de l’emploi (CPE)
+### Les conventions pour la promotion de l’emploi (CPE)
 
 Elles visent à soutenir la création d’un environnement favorable au développement :
 
@@ -4530,7 +4535,7 @@ Les bénéficiaires des interventions retenues sont en priorité les publics fra
 
 ### Les crédits prévus en PLF pour 2016 sont de 5,03 M€ en autorisations d’engagement et en crédits de paiement
 
-### ● Les dispositifs locaux d’accompagnement (DLA)
+### Les dispositifs locaux d’accompagnement (DLA)
 
 Les DLA sont des structures qui assurent des services d’accompagnement professionnel destinés à la consolidation technique et financière des employeurs associatifs et de l’insertion par l’activité économique. L’activité du DLA, délimitée dans sa durée, comporte cinq étapes : l’accueil, le diagnostic, l’élaboration d’un plan d’accompagnement, la mise en œuvre de l’accompagnement et le suivi de l’accompagnement.
 
@@ -4540,7 +4545,7 @@ Les crédits prévus en PLF pour 2015 s’établissent à 9,56 M€ en autorisat
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### ● Les crédits d’ingénierie et de conseil en promotion de l’emploi
+- Les crédits d’ingénierie et de conseil en promotion de l’emploi
 
 Ces crédits permettent le financement d’actions spécifiques auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi, ainsi que le financement d’études ou de conseils réalisées pour la délégation générale à l’emploi et à la formation professionnelle.
 
@@ -4551,7 +4556,7 @@ Ces dépenses constituent un transfert aux entreprises.
 <!-- p. 129 -->
 <!-- entete-page: PLF 2016 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 129 -->
 
-### ● Les subventions de promotion de l’emploi
+### Les subventions de promotion de l’emploi
 
 Les subventions de promotion de l’emploi ont pour objet de permettre le financement d’actions spécifiques et ponctuelles (mobilisation des partenaires, expérimentation d’actions innovantes) auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi, de la lutte contre la précarité et la promotion de l’emploi.
 
@@ -4571,13 +4576,13 @@ Les dispositifs relatifs à la création d’entreprise outre-mer sont les suiva
 
 Les crédits prévus au titre de ces deux dispositifs s’élèvent à 1,89 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● Le projet initiative jeune (PIJ création)
+### Le projet initiative jeune (PIJ création)
 
 Le dispositif du PIJ création bénéficie aux jeunes âgés de dix-huit à trente ans qui créent ou reprennent une entreprise dont le siège ou l’établissement principal se trouve dans un département d’outre-mer, à Saint-Barthélemy, à Saint Martin, Saint Pierre-et-Miquelon et Mayotte et dont ils assurent la direction effective. L’aide consiste en une aide financière en capital, exonérée de charges sociales et fiscales. Le montant maximum de l’aide est de 7 317 €. Le montant de l’aide est déterminé en fonction des caractéristiques financières du projet). L’aide est effectuée en deux ou trois versements espacés d’au moins 6 mois, à compter de la création ou de la reprise effective de l’entreprise. Le premier versement ne peut pas dépasser 80 % de l’aide accordée. Une partie de l’aide, dans la limite maximale de 15 % de cette dernière, peut être consacrée au financement d’heures de conseil ou d’accompagnement et de formation à la gestion. Dans le cadre du PLF pour 2016, il est prévu d’allouer 1,19 M€ en autorisations d’engagement et en crédits de paiement à ce dispositif.
 
 Ces dépenses constituent un transfert aux autres collectivités.
 
-### ● Les primes à la création d’emploi
+### Les primes à la création d’emploi
 
 Ces primes sont versées aux employeurs dans les départements d’outre-mer, à Saint-Pierre et Miquelon, Saint Barthélémy et Saint Martin, après agrément préfectoral, pour chaque emploi créé par les entreprises remplissant les conditions d’entrée dans le dispositif. Le montant total de l’aide est de 34 650 € avec des versements dégressifs sur dix ans. Les crédits prévus en PLF 2016 s’élèvent à 0,56 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -4586,7 +4591,7 @@ Ces dépenses constituent un transfert aux entreprises et aux autres collectivit
 <!-- p. 130 -->
 <!-- entete-page: 130 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### ● Les primes à la création d’emploi des jeunes de Mayotte (PEJ)
+- Les primes à la création d’emploi des jeunes de Mayotte (PEJ)
 
 Créée par la loi du 21 juillet 2003 de programme pour l’outre-mer, la prime à la création d’emploi des jeunes de Mayotte vise à encourager la création d’emploi au bénéfice des jeunes dans le secteur marchand.
 
@@ -5829,9 +5834,7 @@ Le Gouvernement dispose ainsi d’une expertise globale des risques sanitaires, 
 
 Pour 2016, les orientations en santé travail s’inscrivent dans la continuité des travaux de recherche menés les années antérieures sur les risques émergents associés:
 
-- aux perturbateurs endocriniens dans le cadre de la Stratégie nationale sur les perturbateurs endocriniens
-
-(SNPE) qui confie à l’Agence l’évaluation de 15 substances sur 3 ans en application de la réglementation européenne REACh ;
+- aux perturbateurs endocriniens dans le cadre de la Stratégie nationale sur les perturbateurs endocriniens (SNPE) qui confie à l’Agence l’évaluation de 15 substances sur 3 ans en application de la réglementation européenne REACh ;
 
 - aux nanomatériaux avec notamment un travail d’évaluation des risques associés à l’usage des nanomatériaux dans l’industrie agroalimentaire (cas des additifs tels que nano silice ou nano dioxyde de titane) ;
 
@@ -6435,9 +6438,7 @@ a) Un effort de maîtrise des effectifs de l’État qui se traduit par une réd
 
 - extension en année pleine du schéma d’emplois 2015 sur 2016 : -48 ETPT
 
-- impact du schéma d’emplois 2016 sur 2016 : -132 ETPT
-
-b) Un débasage de 40 ETPT dans le cadre de la décentralisation partielle de la gestion du fonds social européen (FSE) prévue par la loi n°2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des territoires ;
+- impact du schéma d’emplois 2016 sur 2016 : -132 ETPT b) Un débasage de 40 ETPT dans le cadre de la décentralisation partielle de la gestion du fonds social européen (FSE) prévue par la loi n°2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des territoires ;
 
 <!-- p. 184 -->
 <!-- entete-page: 184 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2016 -->

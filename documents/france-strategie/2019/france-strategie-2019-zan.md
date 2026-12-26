@@ -141,7 +141,7 @@ Tableau 1 – Typologie des impacts sur l’environnement de l’artificialisati
 | --- | --- | --- | --- | --- | --- |
 | Exemple |  | Jardins, terrains d’agriculture urbaine sur sols reconstitués | Abords végétalisés d’installations industrielles ou de voiries, carrières réhabilitées | Friches urbaines ou industrielles, remblais ferroviaires, carrières abandonnées | Surface bâties, voiries, trottoirs, bâtiments |
 | › Impacts sur l’environ-nement, en comparaison d’un ENAF | Biodiversité des sols | Préservation voire amélioration de la biodiversité des sols (microorganismes, méso-, micro- et macrofaune) | Impacts négatifs à très négatifs sur la méso-, micro- et macrofaune, notamment liés aux pollutions diffuses |  | Destruction élevée de la biodiversité microbienne Impacts négatifs à très négatifs sur la méso-, micro- et macrofaune |
-| ›› | Paysages, habitats et biodiversité animale et végétale | ● Impacts potentiels liés à la plus ou moins grande fragmentation des habitats ● Diminution de la diversité des espèces et favorisation des espèces exotiques | ● Contribution potentielle au maintien de continuités écologiques ● Effets négatifs des infrastructures de transport globalement proportionnels aux flux de transport | ● Contribution potentielle au maintien de continuités écologiques ● Effets positifs potentiels des friches sur la macrofaune | Impacts très négatifs |
+| ›› | Paysages, habitats et biodiversité animale et végétale | - Impacts potentiels liés à la plus ou moins grande fragmentation des habitats<br>- Diminution de la diversité des espèces et favorisation des espèces exotiques | - Contribution potentielle au maintien de continuités écologiques<br>- Effets négatifs des infrastructures de transport globalement proportionnels aux flux de transport | - Contribution potentielle au maintien de continuités écologiques<br>- Effets positifs potentiels des friches sur la macrofaune | Impacts très négatifs |
 | ››› | Capacité de séquestration du carbone | Teneur en carbone organique élevée | Teneur en carbone variable en fonction du niveau d’altération des couches superficielles des sols |  | Très fort déstockage de carbone lorsque l’imperméabilisation implique un décapage superficiel des sols, riche en matière organique |
 | ›››› | Pollutions des sols | Pollution diffuse potentielle liée à l’accumulation d’ETM et de retombées de particules | Risque de pollution concentrée sur les sols anthropisés ayant subi des pollutions diffuses, notamment par des ETM ou des substances toxiques (polluants organiques de type HAP, pesticides, retardateurs de flammes, etc.). |  |  |
 | ›››› | Gestion des eaux pluviales et impact sur l’hydrologie urbaine | Préservation variable des capacités d’absorption et d’écoulement des eaux, en fonction du niveau d’altération des sols |  |  | Aggravation des phénomènes de ruissellement à l’échelle locale et au niveau de bassins versants |
@@ -167,9 +167,7 @@ Cover), base de données de l’Agence européenne de l’environnement s’appu
 
 Survey), base nationale fondée sur un échantillon de parcelles enquêtées sur le terrain et alimentant les statistiques européennes d’Eurostat.
 
-- Les fichiers fonciers, correspondant aux données fiscales cadastrées, qui
-
-enregistrent les changements d’usage des sols, en particulier le passage d’un espace naturel, agricole ou forestier en terrain à bâtir.
+- Les fichiers fonciers, correspondant aux données fiscales cadastrées, qui enregistrent les changements d’usage des sols, en particulier le passage d’un espace naturel, agricole ou forestier en terrain à bâtir.
 
 ##### Les différentes méthodes de mesure de l’artificialisation
 
@@ -564,17 +562,17 @@ Tout d’abord, la surface construite commencée totale (SCtot)1 moyenne par com
 
 - en termes de démographie :
 
-– la population de la commune (stock),
+- la population de la commune (stock),
 
-– la variation de la population de la commune,
+- la variation de la population de la commune,
 
-– la taille moyenne des ménages ;
+- la taille moyenne des ménages ;
 
 - en termes géographiques et d’aménagement du territoire :
 
-– l’inscription dans un parc naturel régional,
+- l’inscription dans un parc naturel régional,
 
-– l’appartenance à une commune Loi littoral,
+- l’appartenance à une commune Loi littoral,
 
 [^1]: 1 Mesurée par les surfaces ayant fait l’objet d’un permis de construire (logements, bureaux, locaux industriels, locaux agricoles, locaux d’hébergement hôtelier, locaux de service public, etc.).
 
@@ -582,35 +580,35 @@ Tout d’abord, la surface construite commencée totale (SCtot)1 moyenne par com
 <!-- entete-page: Objectif « zéro artificialisation nette » -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 38 JUILLET 2019 -->
 
-– l’appartenance à une zone de montagne,
+- l’appartenance à une zone de montagne,
 
-– la taille de l’unité urbaine (0-100 000 habitants ; 100 000-500 000 habitants ; 500 000-1 million d’habitants ; 1 million-3 millions d’habitants ; plus),
+- la taille de l’unité urbaine (0-100 000 habitants ; 100 000-500 000 habitants ; 500 000-1 million d’habitants ; 1 million-3 millions d’habitants ; plus),
 
-– la part de la surface communale artificialisée cadastrée sur la surface totale ;
+- la part de la surface communale artificialisée cadastrée sur la surface totale ;
 
 - en termes d’activité économique :
 
-– le niveau de vie (médiane du revenu fiscal par unité de consommation),
+- le niveau de vie (médiane du revenu fiscal par unité de consommation),
 
-– la variation du niveau de vie,
+- la variation du niveau de vie,
 
-– les emplois au lieu de travail dans la commune (stock),
+- les emplois au lieu de travail dans la commune (stock),
 
-– la variation des emplois au lieu de travail dans la commune (flux),
+- la variation des emplois au lieu de travail dans la commune (flux),
 
-– la part des emplois au lieu de travail dans le secteur agricole,
+- la part des emplois au lieu de travail dans le secteur agricole,
 
-– le nombre d’hébergements d’accueil touristiques,
+- le nombre d’hébergements d’accueil touristiques,
 
-– le montant de la dotation globale de fonctionnement (DGF) par habitant,
+- le montant de la dotation globale de fonctionnement (DGF) par habitant,
 
-– le prix des terres et prés libres de plus de 70 hectares ;
+- le prix des terres et prés libres de plus de 70 hectares ;
 
 - en termes d’accessibilité et de mobilité :
 
-– le temps d’accès au pôle le plus proche,
+- le temps d’accès au pôle le plus proche,
 
-– la présence d’une gare sur la commune.
+- la présence d’une gare sur la commune.
 
 Le modèle présente un coefficient de corrélation R² = 0,885. Il permet d’estimer pour la période 2007-2015 une surface construite totale de 65,35 millions de mètres carrés pour l’ensemble des 36 877 communes françaises, alors que les données enregistrées dans les fichiers fonciers recensent sur la période une surface construite totale de 60,04 millions de mètres carrés. Ce modèle permet de reproduire correctement l’hétérogénéité entre communes, et la tendance temporelle, mais se révèle impuissant à capter les cycles (en particulier celui observé depuis le milieu des années 2000).
 

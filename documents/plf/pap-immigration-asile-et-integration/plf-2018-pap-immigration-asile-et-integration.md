@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -2362,7 +2365,8 @@ Pour améliorer les conditions de vie des résidents, l’État a lancé, dès 1
 
 Les travailleurs migrants peuvent alors bénéficier :
 
-– d’un logement individuel et autonome conçu selon les normes actuelles ; – d’un accompagnement social pour faciliter leur intégration, l’accès aux soins et plus généralement aux droits.
+- d’un logement individuel et autonome conçu selon les normes actuelles ;
+- d’un accompagnement social pour faciliter leur intégration, l’accès aux soins et plus généralement aux droits.
 
 À ce jour, ce plan a permis de traiter 430 foyers sur les 690 recensés. Toujours d’actualité, la poursuite du PTFTM demeure une priorité. Le nombre de foyers à réhabiliter reste important et l’accompagnement social des résidents facilite leur intégration et la prise en charge du vieillissement.
 

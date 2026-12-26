@@ -176,9 +176,9 @@ Si la responsabilité des trois programmes est centralisée sous l’autorité d
 
 Le PLF 2024 prévoit l’ouverture de 1,4 Md€ de crédits de paiement pour couvrir les décaissements associés aux engagements déjà réalisés ou qui doivent encore l’être d’ici la fin de l’année 2023. Ce niveau d’ouverture, relativement faible en comparaison des années passées, reflète la sortie progressive de l’effort de relance. La mission « Plan de Relance », par nature temporaire, est maintenue en 2024 afin de préserver le cloisonnement des crédits dédiés à la relance et de rendre de compte de l’écoulement des crédits de façon lisible. Néanmoins :
 
-##### • aucun engagement nouveau n’est prévu dans le cadre des ouvertures portées par le PLF 2024 ;
+- aucun engagement nouveau n’est prévu dans le cadre des ouvertures portées par le PLF 2024 ;
 
-##### • les ouvertures de crédits de paiement en 2024 ne concernent plus que la moitié des dispositifs initiaux de la mission.
+- les ouvertures de crédits de paiement en 2024 ne concernent plus que la moitié des dispositifs initiaux de la mission.
 
 Ces ouvertures portent essentiellement des projets dont la nature même, notamment d’investissement, justifie des décaissements sur plusieurs années, quand bien même l’effet d’entraînement sur l’économie est effectif dès leur engagement. Ainsi, les crédits 2024 permettront principalement de financer les décaissements associés aux dispositifs de rénovation énergétique des bâtiments publics (670 M€), à la mobilité du quotidien (246 M€), au soutien aux actions de développement local (81 M€), au plan de soutien aéronautique et automobile (67 M€), aux projets locaux financés par la dotation régionale d’investissement (65 M€), au plan très haut débit (48 M€), et aux relocalisations de projets industriels dans les territoires (27 M€). La construction de ces besoins d’ouverture repose sur l’hypothèse d’une mobilisation des crédits déjà ouverts, et qui seraient reportés, de manière prioritaire dès 2024, afin de resserrer le pilotage annuel, sur la base d’une meilleure connaissance des dispositifs et d’un resserrement progressif des objets financés par la mission.
 

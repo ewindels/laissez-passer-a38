@@ -8391,9 +8391,7 @@ Les crédits prévus au titre des transferts aux autres collectivités s‘élè
 
 - 5,38 M€ sont destinés au financement du fonctionnement et de la maintenance de la Cité internationale universitaire de Paris (CIUP). Cette fondation a pour mission de favoriser les échanges entre étudiants de toutes nationalités, d’accueillir les chercheurs, professeurs, artistes poursuivant en France des missions temporaires de recherche ou d’enseignement supérieur et d’organiser des manifestations qui présentent prioritairement un caractère international ;
 
-- 0,58 M€ vont permettre le financement des frais de fonctionnement de la fondation santé des étudiants de France
-
-(FSEF).
+- 0,58 M€ vont permettre le financement des frais de fonctionnement de la fondation santé des étudiants de France (FSEF).
 
 ###### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -9953,9 +9951,7 @@ L’activité de recherche est aujourd’hui de plus en plus internationalisée 
 
 - mobiliser les scientifiques pour la recherche en partenariat au service du développement ;
 
-- intensifier les échanges et les coopérations avec la Chine, l’Inde, le Brésil, la Russie et les pays développés d’Asie
-
-(Japon, Corée du Sud, Taïwan et Singapour) ;
+- intensifier les échanges et les coopérations avec la Chine, l’Inde, le Brésil, la Russie et les pays développés d’Asie (Japon, Corée du Sud, Taïwan et Singapour) ;
 
 - favoriser la circulation internationale des étudiants, des enseignants-chercheurs et des chercheurs ;
 
@@ -11571,13 +11567,9 @@ Le fonds dédié aux installations Défense est en recul (-44,600 M€, -16,4%).
 <!-- p. 304 -->
 <!-- entete-page: 304 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2012 -->
 
-- pour l’enseignement relevant de l’Institut national des sciences et techniques nucléaires (INSTN) : 30,700 M€
+- pour l’enseignement relevant de l’Institut national des sciences et techniques nucléaires (INSTN) : 30,700 M€ (-0,100 M€, -0,3%) ;
 
-(-0,100 M€, -0,3%) ;
-
-- pour le programme NRBC (lutte contre le terrorisme nucléaire, radiologique, biologique et chimique) : 10,900 M€
-
-(-0,100 M€, -0,9%). Au sein du nouveau segment « Energie bas carbone », la plus forte progression se focalise sur le sous-segment « Grands outils du développement nucléaire » (+72,9%, après +5,2% en 2010) dont les moyens sont essentiellement concentrés autour de la construction du RJH et du programme « Simulation ». Le RJH bénéficie d’un financement au titre des investissements d’avenir (programme 329 « Nucléaire de demain »), inscrit à hauteur de 168,200 M€ à l’EPRD 2011. La principale étape attendue en 2011 est l’enclenchement des quatre principaux marchés électromécaniques de réalisation du réacteur. Le sous-segment « Nouvelles technologies pour l’énergie » progresse du fait des recettes externes perçues auprès des partenaires industriels (+23,300, +18,3%). Ses activités sont tournées vers la recherche d’énergies non émettrices de gaz à effet de serre, autres que nucléaires, s’inscrivant ainsi dans le cadre du « Grenelle de l’environnement ». L’augmentation du volume financier du sous-segment « Systèmes industriels nucléaires du futur » (+34,9%) tient compte de l’arrêt de la centrale « Phénix » mais prévoit le lancement de l’étude APS (phase 2) du projet « Astrid », étape-clé pour disposer de la démonstration et des atouts d’un réacteur de 4ème génération. Les activités de démantèlement et d’assainissement représentent 523,000 M€ (-19,7%) et sont désormais intégrées dans le domaine « Energies bas carbone », afin de suivre l’ordre de présentation des programmes du contrat de performance État-CEA 2010-2013. Sur le segment « Technologies pour l’information et de la santé associées à la recherche fondamentale », la montée en puissance du programme national « Nano-Innov », qui concerne les sous-segments « Technologies des systèmes numériques » (+22,5%) et « Micro-nanotechnologies » (+12,3%), vise l’objectif d’implantation des centres d’intégration de Saclay (RTRA « Digitéo » au sein du pôle de compétitivité « System@tic ») pour les technologies des systèmes numériques (TSN), et de Grenoble (sur le campus « Minatec ») pour les nanosciences. Les moyens affectés aux TGIR et TGE (75,800 M€, -2,2%), où le CEA représente la France (souvent aux côtés du CNRS) dans les instances de pilotage de ces infrastructures nationales ou internationales, sont globalement conformes à ceux retracés au PLF 2011 (-2,000 M€ au PLF 2011, au titre des économies en vue du développement de la tarification envers les usagers des TGIR). Les dépenses d’enseignement et de formation (30,700 M€, -0,100 M€) regroupent les contrats de thèse financés partiellement ou totalement par le CEA et le budget de fonctionnement de l’Institut national des sciences et techniques nucléaires (INSTN ; 113 ETPT en 2011), établissement d’enseignement supérieur placé sous la tutelle des ministères chargés de l’enseignement supérieur et de l’industrie. Arrivé à maturité scientifique et technique, le programme interministériel NRBC voit ses moyens quasiment reconduits à l’identique (10,900 M€, -0,100 M€) et les nouveaux projets seront soumis à un réexamen annuel. Il s’attachera à mobiliser les ministères concernés et le SGDSN sur les perspectives de transferts technologiques pour certaines innovations en détection et identification. Les dépenses consacrées à l’investissement (431,350 M€) continuent leur progression soutenue (+103,250 M€, +31,5%) notamment du fait des investissements liés aux PIA (RJH, « Astrid »). Les moyens consacrés au soutien général, à 505,600 M€, sont de nouveau en recul (-8,8%) et confirment l’effort entrepris pour juguler les coûts de fonctionnement.
+- pour le programme NRBC (lutte contre le terrorisme nucléaire, radiologique, biologique et chimique) : 10,900 M€ (-0,100 M€, -0,9%). Au sein du nouveau segment « Energie bas carbone », la plus forte progression se focalise sur le sous-segment « Grands outils du développement nucléaire » (+72,9%, après +5,2% en 2010) dont les moyens sont essentiellement concentrés autour de la construction du RJH et du programme « Simulation ». Le RJH bénéficie d’un financement au titre des investissements d’avenir (programme 329 « Nucléaire de demain »), inscrit à hauteur de 168,200 M€ à l’EPRD 2011. La principale étape attendue en 2011 est l’enclenchement des quatre principaux marchés électromécaniques de réalisation du réacteur. Le sous-segment « Nouvelles technologies pour l’énergie » progresse du fait des recettes externes perçues auprès des partenaires industriels (+23,300, +18,3%). Ses activités sont tournées vers la recherche d’énergies non émettrices de gaz à effet de serre, autres que nucléaires, s’inscrivant ainsi dans le cadre du « Grenelle de l’environnement ». L’augmentation du volume financier du sous-segment « Systèmes industriels nucléaires du futur » (+34,9%) tient compte de l’arrêt de la centrale « Phénix » mais prévoit le lancement de l’étude APS (phase 2) du projet « Astrid », étape-clé pour disposer de la démonstration et des atouts d’un réacteur de 4ème génération. Les activités de démantèlement et d’assainissement représentent 523,000 M€ (-19,7%) et sont désormais intégrées dans le domaine « Energies bas carbone », afin de suivre l’ordre de présentation des programmes du contrat de performance État-CEA 2010-2013. Sur le segment « Technologies pour l’information et de la santé associées à la recherche fondamentale », la montée en puissance du programme national « Nano-Innov », qui concerne les sous-segments « Technologies des systèmes numériques » (+22,5%) et « Micro-nanotechnologies » (+12,3%), vise l’objectif d’implantation des centres d’intégration de Saclay (RTRA « Digitéo » au sein du pôle de compétitivité « System@tic ») pour les technologies des systèmes numériques (TSN), et de Grenoble (sur le campus « Minatec ») pour les nanosciences. Les moyens affectés aux TGIR et TGE (75,800 M€, -2,2%), où le CEA représente la France (souvent aux côtés du CNRS) dans les instances de pilotage de ces infrastructures nationales ou internationales, sont globalement conformes à ceux retracés au PLF 2011 (-2,000 M€ au PLF 2011, au titre des économies en vue du développement de la tarification envers les usagers des TGIR). Les dépenses d’enseignement et de formation (30,700 M€, -0,100 M€) regroupent les contrats de thèse financés partiellement ou totalement par le CEA et le budget de fonctionnement de l’Institut national des sciences et techniques nucléaires (INSTN ; 113 ETPT en 2011), établissement d’enseignement supérieur placé sous la tutelle des ministères chargés de l’enseignement supérieur et de l’industrie. Arrivé à maturité scientifique et technique, le programme interministériel NRBC voit ses moyens quasiment reconduits à l’identique (10,900 M€, -0,100 M€) et les nouveaux projets seront soumis à un réexamen annuel. Il s’attachera à mobiliser les ministères concernés et le SGDSN sur les perspectives de transferts technologiques pour certaines innovations en détection et identification. Les dépenses consacrées à l’investissement (431,350 M€) continuent leur progression soutenue (+103,250 M€, +31,5%) notamment du fait des investissements liés aux PIA (RJH, « Astrid »). Les moyens consacrés au soutien général, à 505,600 M€, sont de nouveau en recul (-8,8%) et confirment l’effort entrepris pour juguler les coûts de fonctionnement.
 
 <!-- p. 305 -->
 <!-- entete-page: PLF 2012 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 305 -->
@@ -14286,9 +14278,7 @@ Enfin, les crédits dédiés à l’agrégat 3 (5,710 M€, contre 5,297 M€ en
 
 Les financements des opérations d’investissement programmé concernent notamment des opérations relevant des CPER :
 
-- Rhône-Alpes, axe B3 « Chimie de l’environnement », localisation du CEMAGREF Lyon sur le site de la Doua
-
-(7,681 M€) : le domaine scientifique de la Doua intervient plus particulièrement en chimie moléculaire et méthodologies de synthèse, chimie des matériaux inorganiques, sciences analytiques, catalyse et génie des procédés. Il dispose, par ailleurs de nombreuses plateformes technologiques ;
+- Rhône-Alpes, axe B3 « Chimie de l’environnement », localisation du CEMAGREF Lyon sur le site de la Doua (7,681 M€) : le domaine scientifique de la Doua intervient plus particulièrement en chimie moléculaire et méthodologies de synthèse, chimie des matériaux inorganiques, sciences analytiques, catalyse et génie des procédés. Il dispose, par ailleurs de nombreuses plateformes technologiques ;
 
 - Rhône-Alpes, axe B7 « Envirhônalp RNBE », Grenoble (0,800 M€) : groupement d'intérêt scientifique formé par
 
@@ -14714,9 +14704,7 @@ Les emplois sous plafond font l’objet en 2011 d’ajustements (-20 ETPT) en ra
 
 0,248 M€) au 1er janvier 2011 ;
 
-- de la répartition du dispositif post-doctoral relevant de l’action 1 du programme 172, réduite en 2011 pour l’INRA
-
-(-17 contrats, -17 ETP en année pleine). Les dépenses de fonctionnement et d’investissement (hors investissement programmé) s’élèvent à 218,600 M€ (+5,859 M€, +2,8%)
+- de la répartition du dispositif post-doctoral relevant de l’action 1 du programme 172, réduite en 2011 pour l’INRA (-17 contrats, -17 ETP en année pleine). Les dépenses de fonctionnement et d’investissement (hors investissement programmé) s’élèvent à 218,600 M€ (+5,859 M€, +2,8%)
 
 Les crédits ouverts sont adossés aux SCSP (à hauteur de 98,030 M€) et aux ressources propres (à hauteur de 120,620 M€) et se répartissent ainsi :
 
@@ -15682,9 +15670,7 @@ Les souscriptions de la France se répartissent de la façon suivante :
 
 - 168,000 M€ de participation au budget de fonctionnement de l’ESA, soit la part relative de son PNB (15,49%) ;
 
-- 360,000 M€ de participation au programme scientifique obligatoire de l’ESA, soit la part relative de son PNB
-
-(15,49%). La présente édition du plan à moyen terme (PMT) ESA du CNES s'appuie pour l'essentiel sur les données du Rapport Trimestriel au Conseil ESA/C(2011)23 du 11 mars 2011 et sur le Rapport sur les engagements financiers des États membres ESA/AF(2010)8, révisé au 8 février 2011.
+- 360,000 M€ de participation au programme scientifique obligatoire de l’ESA, soit la part relative de son PNB (15,49%). La présente édition du plan à moyen terme (PMT) ESA du CNES s'appuie pour l'essentiel sur les données du Rapport Trimestriel au Conseil ESA/C(2011)23 du 11 mars 2011 et sur le Rapport sur les engagements financiers des États membres ESA/AF(2010)8, révisé au 8 février 2011.
 
 Le total de la part française des dépenses prévisionnelles 2011 des programmes de l'ESA s'établit à 835,321 M€ pour une contribution française de 755 M€. La dette de la France s'établirait alors à 441,310 M€ au 31 décembre 2011.
 
@@ -17869,9 +17855,7 @@ Afin d’encourager la production de connaissances dans le domaine des impacts d
 
 Deux actions participant au Plan national santé – environnement (PNSE) seront financées en 2012 :
 
-- un appel à propositions de recherche sera lancé sur la qualité de l'air intérieur dans le cadre de Primequal
-
-(Programme de recherche inter-organisme pour une meilleure qualité de l’air à l’échelle locale). Il visera le développement d’axes de recherche tels que l'exposition multi-polluants, les composés organiques semi-volatils, les nouveaux bâtiments et les matériaux et la métrologie. L'objectif que se fixe le programme est d'obtenir une cohérence entre les projets retenus afin de créer une réflexion partagée entre les équipes et la réalisation de synthèses ;
+- un appel à propositions de recherche sera lancé sur la qualité de l'air intérieur dans le cadre de Primequal (Programme de recherche inter-organisme pour une meilleure qualité de l’air à l’échelle locale). Il visera le développement d’axes de recherche tels que l'exposition multi-polluants, les composés organiques semi-volatils, les nouveaux bâtiments et les matériaux et la métrologie. L'objectif que se fixe le programme est d'obtenir une cohérence entre les projets retenus afin de créer une réflexion partagée entre les équipes et la réalisation de synthèses ;
 
 - la DRI poursuivra son soutien à des projets de recherche relatifs aux perturbateurs endocriniens, qu’ils soient issus du premier APR lancé en 2011 ou d’un éventuel nouvel APR. Cette action s'inscrit dans le PNSE II, notamment dans son action 50 « Renforcer les disciplines de recherche majeures et les thématiques prioritaires pour la prédiction et l'évaluation des risques et dangers environnementaux, notamment sur les pathologies en forte augmentation ou réémergentes et sur les risques émergents » dont le MESR est pilote. Recherche sur la biodiversité (AE : 1,6 M€ et CP : 2,1 M€)
 

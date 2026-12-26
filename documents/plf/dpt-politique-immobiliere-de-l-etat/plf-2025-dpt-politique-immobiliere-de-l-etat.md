@@ -1189,7 +1189,7 @@ En termes de risque d’exposition à l’amiante, la DIE accompagne le déploie
 
 - fournir les éléments permettant de constituer un répertoire national ;
 
-#### • permettre aux services utilisateurs d’établir une programmation pluriannuelle des actions prioritaires. Financement sur le compte d’affectation spéciale (CAS) « Gestion du patrimoine immobilier de l’État »
+- permettre aux services utilisateurs d’établir une programmation pluriannuelle des actions prioritaires. Financement sur le compte d’affectation spéciale (CAS) « Gestion du patrimoine immobilier de l’État »
 
 Au sein du CAS immobilier qui porte avec le programme 348 les moyens budgétaires de financement interministériel de la politique immobilière de l’État, les ministères et les préfectures de région disposent chacun d’un budget opérationnel de programme (BOP) pour la programmation et le financement des dépenses d’entretien lourd et de projets immobiliers éligibles. Un très large pouvoir de décision est laissé aux ministères et aux préfectures de région dans le cadre fixé chaque année par le directeur de l’immobilier de l’État. Au niveau régional, cette forte autonomie s’inscrit dans le cadre de la déconcentration. Ces crédits d’entretien constituent un levier significatif pour orienter les actions de maintenance et d’adaptation du parc domanial de bureaux. C’est pourquoi, en fonction de la trésorerie du CAS, il est prévu de porter, à moyen terme, à 200 M€ (contre 160 M€ ces dernières années) le niveau de crédits affectés à l’entretien des immeubles de bureaux.
 
@@ -5217,8 +5217,6 @@ Les axes en faveur de la transition écologique du parc se déclinent comme suit
 
 - l’installation de panneaux photovoltaïques.
 
-•
-
 #### 2. Principaux projets immobiliers Opérations débutées avant 2024
 
 #### DGFIP / réhabilitation du CDFiP de Villejuif (Val de Marne)
@@ -6211,7 +6209,7 @@ Les leviers de performance énergétique sont les suivants :
 
 - les travaux de modernisation de l’éclairage,
 
-#### • l’installation de systèmes de pilotage pour permettre une gestion différenciée et optimisée des locaux. III. Dépenses immobilières de l’État
+- l’installation de systèmes de pilotage pour permettre une gestion différenciée et optimisée des locaux. III. Dépenses immobilières de l’État
 
 #### Dépenses immobilières globales de l’État
 

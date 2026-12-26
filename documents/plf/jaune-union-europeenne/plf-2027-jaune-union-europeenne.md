@@ -504,35 +504,35 @@ Table de correspondance entre le CFP 2021-2027 et le CFP 2028-2034
 | --- | --- |
 | Rubrique 1 : « Cohésion économique, sociale et territoriale, agriculture, prospérité rurale et maritime, et sécurité » |  |
 | Plans de partenariats nationaux et régionaux, dont : |  |
-| › • crédits alloués à la PAC et à la pêche | Paiements directs, interventions de marché et FEADER |
-| ›› • Migration et gestion des frontières | FAMI, IGFV, and FSI |
-| ›› • Cohésion économique, territoriale et sociale (y.c. pêche, communautés rurales et tourisme) | FEADER, FEAMPA, fonds de cohésion, FEDER, FSE+, FTJ |
-| › • Interreg | Interreg |
+| › crédits alloués à la PAC et à la pêche | Paiements directs, interventions de marché et FEADER |
+| ›› Migration et gestion des frontières | FAMI, IGFV, and FSI |
+| ›› Cohésion économique, territoriale et sociale (y.c. pêche, communautés rurales et tourisme) | FEADER, FEAMPA, fonds de cohésion, FEDER, FSE+, FTJ |
+| › Interreg | Interreg |
 | Facilité de l'UE – Actions de l'Union, dont : |  |
-| › • Filet de sécurité commun / réserve agricole | FEAGA (réserve) |
-| ›› • Fonds de solidarité de l'UE | Réserve de solidarité européenne |
-| › • Instruments thématiques HOME | Instruments thématiques du FAMI, IGFV, FSI |
+| › Filet de sécurité commun / réserve agricole | FEAGA (réserve) |
+| ›› Fonds de solidarité de l'UE | Réserve de solidarité européenne |
+| › Instruments thématiques HOME | Instruments thématiques du FAMI, IGFV, FSI |
 | Facilité de l'UE – Réserve |  |
 | › Soutien à la communauté chypriote turque | Soutien à la communauté chypriote turque |
 | ›› Agences décentralisées (dont Frontex, Europol) | Agences décentralisées (dont Frontex, Europol) |
 | › Remboursement au titre de NGEU | Remboursement au titre de NGEU (instrument EURI) |
 | Rubrique 2 : « Compétitivité, prospérité et sécurité » |  |
 | European Competitiveness Fund, dont : |  |
-| › • Horizon Europe | Horizon Europe |
-| ›› • Transition propre et décarbonation de l'industrie | LIFE |
+| › Horizon Europe | Horizon Europe |
+| ›› Transition propre et décarbonation de l'industrie | LIFE |
 | ›› | InvestEU |
 | ›› | Programme de l'UE en faveur du marché unique (Soutien aux petites et moyennes entreprises) |
-| ›› • Résilience et sécurité, industrie de la défense et espace | Fonds européen de défense |
+| ›› Résilience et sécurité, industrie de la défense et espace | Fonds européen de défense |
 | ›› | EDIRPA |
 | ›› | Programme spatial de l'Union européenne |
 | ›› | Programme de l’UE pour une connectivité sécurisée |
 | ›› | InvestEU |
 | ›› | Programme de l'UE en faveur du marché unique (Soutien aux petites et moyennes entreprises) |
-| ›› • Digital Leadership | MIE - numérique |
+| ›› Digital Leadership | MIE - numérique |
 | ›› | Digital Europe |
 | ›› | InvestEU |
 | ›› | Programme de l'UE en faveur du marché unique (Soutien aux petites et moyennes entreprises) |
-| ›› • Health, Biotech, Agriculture and Bioeconomy | EU4Health |
+| ›› Health, Biotech, Agriculture and Bioeconomy | EU4Health |
 | ›› | InvestEU |
 | ›› | Programme de l'UE en faveur du marché unique (Soutien aux petites et moyennes entreprises) |
 | ›› Erasmus+ | Erasmus+ |
@@ -5330,9 +5330,7 @@ Le montant du PSR-UE pour 2025 s’élève à 22 962 M€ alors que la LFI reten
 
 - Le budget rectificatif n°2 formalise la mise à jour du volet « recettes » suite au comité consultatif sur les ressources propres (CCRP), incluant notamment une baisse des ressources propres traditionnelles (RPT, droits de douane), de la ressource TVA et de la ressource dite plastique. Le projet comporte également un volet « dépenses », en particulier le renforcement de + 3,5 Md€ en crédits de paiement (CP) pour le FEADER, à la suite d’une accélération des besoins de paiement, en lien avec la mise en œuvre par les Etats membres de leurs plans stratégiques nationaux de la PAC ;
 
-- Le budget rectificatif n°3 met à jour à la fois les recettes et les dépenses du budget. Il se traduit par une hausse de 2,5 Md€ en CP, notamment sous l’effet de l’accélération des dépenses de la politique de cohésion (rattrapage progressif des retards de déploiement et reprogrammation au profit de la plateforme STEP). Il réduit également de 78,8 M€ les crédits de la rubrique 7
-
-(Administration publique européenne) afin de tenir compte d’un ajustement salarial inférieur à l’hypothèse initiale retenue pour l’élaboration du budget 2025. L’effet haussier global est compensé par une hausse des recettes de 2,5 Md€ (1,2 Md€ au titre des autres recettes via les revenus d’amendes et 1,3 Md€ au titre d’une hausse de la prévision de droits de douane).
+- Le budget rectificatif n°3 met à jour à la fois les recettes et les dépenses du budget. Il se traduit par une hausse de 2,5 Md€ en CP, notamment sous l’effet de l’accélération des dépenses de la politique de cohésion (rattrapage progressif des retards de déploiement et reprogrammation au profit de la plateforme STEP). Il réduit également de 78,8 M€ les crédits de la rubrique 7 (Administration publique européenne) afin de tenir compte d’un ajustement salarial inférieur à l’hypothèse initiale retenue pour l’élaboration du budget 2025. L’effet haussier global est compensé par une hausse des recettes de 2,5 Md€ (1,2 Md€ au titre des autres recettes via les revenus d’amendes et 1,3 Md€ au titre d’une hausse de la prévision de droits de douane).
 
 L’écart observé s’explique par plusieurs facteurs parmi lesquels :
 

@@ -159,7 +159,7 @@ AGRICULTURE ET ALIMENTATION
 | TOTAL MINISTERE |  | 20,00 |  | 10,46 |  | 24,30 |  | 19,30 |  | 29,10 |  | 26,50 |
 <!-- /tableau -->
 
-#### ■ Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P 149)
+- Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P 149)
 
 Le programme 149 contribue au développement de la compétitivité des filières agricoles, agroalimentaires, forestières et de la pêche et de l'aquaculture qui sont confrontées à des marchés nationaux et internationaux instables. Il facilite également leur adaptation aux exigences environnementales et sociales croissantes, et à une demande soutenue en matière de sécurité et de produits de qualité.
 
@@ -178,13 +178,13 @@ Les crédits destinés à l’animation des filières régionales ainsi que les 
 
 Concernant l’action n° 21, les crédits s’organisent au sein de la sous action n° 2 « emploi et innovation dans les entreprises agro-alimentaires » et ont cinq destinations principales :
 
-• Opérations collectives immatérielles régionales en faveur des industries agroalimentaires (DiNAII-AC) : Le soutien financier est apporté dans le cadre du dispositif national d'aide à l'investissement immatériel pour les entreprises agroalimentaires, volet « actions collectives » (DiNAII-AC). Ces aides ont pour objet d’inciter les petites et moyennes entreprises du secteur agroalimentaire à réaliser des investissements immatériels, afin d'optimiser leurs performances industrielles et d’accroître leur compétitivité. Ces aides prennent la forme d'opérations collectives agissant sur les facteurs déterminants de la compétitivité des entreprises : stratégie, performance industrielle, export, logistique, marketing, qualité, innovation, ressources humaines, environnement. Elles peuvent également porter sur des études, l'élaboration de guides et l'organisation de manifestations. Le dispositif DiNAII « Actions collectives » est doté de près de 1,2 M€ de crédits d'engagement en 2020.
+- Opérations collectives immatérielles régionales en faveur des industries agroalimentaires (DiNAII-AC) : Le soutien financier est apporté dans le cadre du dispositif national d'aide à l'investissement immatériel pour les entreprises agroalimentaires, volet « actions collectives » (DiNAII-AC). Ces aides ont pour objet d’inciter les petites et moyennes entreprises du secteur agroalimentaire à réaliser des investissements immatériels, afin d'optimiser leurs performances industrielles et d’accroître leur compétitivité. Ces aides prennent la forme d'opérations collectives agissant sur les facteurs déterminants de la compétitivité des entreprises : stratégie, performance industrielle, export, logistique, marketing, qualité, innovation, ressources humaines, environnement. Elles peuvent également porter sur des études, l'élaboration de guides et l'organisation de manifestations. Le dispositif DiNAII « Actions collectives » est doté de près de 1,2 M€ de crédits d'engagement en 2020.
 
-• Charte emploi pour l’accompagnement de la filière alimentaire : La charte vise à favoriser le développement de l’emploi des entreprises et des compétences des salariés de la filière alimentaire. Elle porte en priorité sur les entreprises de moins de 300 salariés ainsi que sur les publics les plus fragiles. Elle favorise l’accompagnement des actions collectives inter-entreprises car ces dernières participent au dynamisme des territoires et à la mobilisation des acteurs du tissu économique. La nouvelle Charte emploi couvre la période 2020-2022 sur un périmètre renouvelé (industrie alimentaire, coopération agricole, commerce agricole), dans le contexte de la réforme opérée en 2019 par la loi pour la liberté de choisir son avenir professionnel.
+- Charte emploi pour l’accompagnement de la filière alimentaire : La charte vise à favoriser le développement de l’emploi des entreprises et des compétences des salariés de la filière alimentaire. Elle porte en priorité sur les entreprises de moins de 300 salariés ainsi que sur les publics les plus fragiles. Elle favorise l’accompagnement des actions collectives inter-entreprises car ces dernières participent au dynamisme des territoires et à la mobilisation des acteurs du tissu économique. La nouvelle Charte emploi couvre la période 2020-2022 sur un périmètre renouvelé (industrie alimentaire, coopération agricole, commerce agricole), dans le contexte de la réforme opérée en 2019 par la loi pour la liberté de choisir son avenir professionnel.
 
-• Partenariat entre Bpifrance et le Ministère pour le soutien à l’innovation dans les industries agroalimentaires : L’innovation tient une place essentielle dans la compétitivité du secteur agroalimentaire, notamment pour maintenir une position forte sur les marchés d’exportation et répondre à l'évolution des attentes des consommateurs. La mobilisation des industriels doit être renforcée, en particulier celle des petites et moyennes entreprises (PME). Bpifrance et le Ministère collaborent, depuis 2007, à travers une convention annuelle, afin de renforcer le soutien à l’innovation dans les industries agroalimentaires, notamment les PME. Au total, ce partenariat a permis de soutenir 230 projets innovants de faisabilité, de recrutement de personnel de R&D et de partenariat technologique pour un montant de plus de 8 M€.
+- Partenariat entre Bpifrance et le Ministère pour le soutien à l’innovation dans les industries agroalimentaires : L’innovation tient une place essentielle dans la compétitivité du secteur agroalimentaire, notamment pour maintenir une position forte sur les marchés d’exportation et répondre à l'évolution des attentes des consommateurs. La mobilisation des industriels doit être renforcée, en particulier celle des petites et moyennes entreprises (PME). Bpifrance et le Ministère collaborent, depuis 2007, à travers une convention annuelle, afin de renforcer le soutien à l’innovation dans les industries agroalimentaires, notamment les PME. Au total, ce partenariat a permis de soutenir 230 projets innovants de faisabilité, de recrutement de personnel de R&D et de partenariat technologique pour un montant de plus de 8 M€.
 
-• Pour répondre aux enjeux du secteur et mieux investir dans les entreprises de l’aval agricole (transformateurs, équipementiers, plateformes de distribution), trois outils sont mis en place depuis 2018 dans le cadre d’une offre globale portée par Bpifrance intégrée au sein du volet agricole du Grand plan d'investissement : une offre de prêts sans garantie, une action en fonds propres et un accélérateur PME dédié à l’aval agricole. S'agissant plus particulièrement de l'accélérateur de PME, qui fait l'objet d'un financement sur le programme 149, la première promotion a été inaugurée en avril 2019. A ce stade, le niveau de satisfaction des 19 PME sélectionnées est élevé. Un appel à candidatures pour la seconde promotion est ouvert jusqu’à l'automne 2020.
+- Pour répondre aux enjeux du secteur et mieux investir dans les entreprises de l’aval agricole (transformateurs, équipementiers, plateformes de distribution), trois outils sont mis en place depuis 2018 dans le cadre d’une offre globale portée par Bpifrance intégrée au sein du volet agricole du Grand plan d'investissement : une offre de prêts sans garantie, une action en fonds propres et un accélérateur PME dédié à l’aval agricole. S'agissant plus particulièrement de l'accélérateur de PME, qui fait l'objet d'un financement sur le programme 149, la première promotion a été inaugurée en avril 2019. A ce stade, le niveau de satisfaction des 19 PME sélectionnées est élevé. Un appel à candidatures pour la seconde promotion est ouvert jusqu’à l'automne 2020.
 
 Une démarche proactive des équipes de Bpifrance envers les PME et ETI agroalimentaires en région doit permettre d’accroître la mobilisation en faveur de l’offre de Bpifrance et ainsi d’accélérer le déclenchement des investissements stratégiques dans les PME et ETI du secteur agricole et agroalimentaire. L’action de Bpifrance vient utilement renforcer la dynamique d’investissement que les évolutions structurelles prévues dans le projet de loi suite aux États Généraux de l’Alimentation (relèvement du seuil de revente à perte, encadrement des promotions et évolution de la contractualisation) doivent permettre d’enclencher en redonnant des marges de manœuvre aux industries agroalimentaires pour, d’une part, investir davantage et, d’autre part, mieux rémunérer leur amont agricole.
 
@@ -224,17 +224,17 @@ Les crédits destinés à l’animation des filières régionales ainsi que les 
 
 Concernant l’action n° 21, les crédits s’organisent au sein de la sous action n° 2 « emploi et innovation dans les entreprises agro-alimentaires » et ont six destinations principales :
 
-• Opérations collectives immatérielles régionales en faveur des industries agroalimentaires (DiNAII-AC) : Le soutien financier est apporté dans le cadre du dispositif national d'aide à l'investissement immatériel pour les entreprises agroalimentaires, volet « actions collectives » (DiNAII-AC). Ces aides ont pour objet d’inciter les petites et moyennes entreprises du secteur agroalimentaire à réaliser des investissements immatériels, afin d'optimiser leurs performances industrielles et d’accroître leur compétitivité. Ces aides prennent la forme d'opérations collectives agissant sur les facteurs déterminants de la compétitivité des entreprises : stratégie, performance industrielle, export, logistique, marketing, qualité, innovation, ressources humaines, environnement. Elles peuvent également porter sur des études, l'élaboration de guides et l'organisation de manifestations. Le dispositif DiNAII « Actions collectives » est doté de près d' 1 M€ de crédits d'engagement en 2019.
+- Opérations collectives immatérielles régionales en faveur des industries agroalimentaires (DiNAII-AC) : Le soutien financier est apporté dans le cadre du dispositif national d'aide à l'investissement immatériel pour les entreprises agroalimentaires, volet « actions collectives » (DiNAII-AC). Ces aides ont pour objet d’inciter les petites et moyennes entreprises du secteur agroalimentaire à réaliser des investissements immatériels, afin d'optimiser leurs performances industrielles et d’accroître leur compétitivité. Ces aides prennent la forme d'opérations collectives agissant sur les facteurs déterminants de la compétitivité des entreprises : stratégie, performance industrielle, export, logistique, marketing, qualité, innovation, ressources humaines, environnement. Elles peuvent également porter sur des études, l'élaboration de guides et l'organisation de manifestations. Le dispositif DiNAII « Actions collectives » est doté de près d' 1 M€ de crédits d'engagement en 2019.
 
-• Animation des pôles de compétitivité (DiNAII-PdC) : La politique des pôles de compétitivité a pour but de faire converger performance économique et dynamique territoriale à travers l'innovation. Le ministère de l’agriculture et de l'alimentation assure le suivi de 12 pôles de compétitivité. La période 2013-2018 constitue la 3ème phase de la politique des pôles de compétitivité. L’accompagnement des PME par les pôles de compétitivité est renforcé dans quatre domaines principaux en lien avec les régions : l’accès au financement privé, l’internationalisation, l’accompagnement stratégique et l’anticipation des besoins en compétences. Le soutien financier est apporté dans le cadre du dispositif national d'aide à l'investissement immatériel pour les entreprises agroalimentaires, volet « pôle de compétitivité » (DiNAII-PdC). À partir de 2019, ces crédits sont transférés sur un autre programme (P.134).
+- Animation des pôles de compétitivité (DiNAII-PdC) : La politique des pôles de compétitivité a pour but de faire converger performance économique et dynamique territoriale à travers l'innovation. Le ministère de l’agriculture et de l'alimentation assure le suivi de 12 pôles de compétitivité. La période 2013-2018 constitue la 3ème phase de la politique des pôles de compétitivité. L’accompagnement des PME par les pôles de compétitivité est renforcé dans quatre domaines principaux en lien avec les régions : l’accès au financement privé, l’internationalisation, l’accompagnement stratégique et l’anticipation des besoins en compétences. Le soutien financier est apporté dans le cadre du dispositif national d'aide à l'investissement immatériel pour les entreprises agroalimentaires, volet « pôle de compétitivité » (DiNAII-PdC). À partir de 2019, ces crédits sont transférés sur un autre programme (P.134).
 
-• Fonds d'investissement stratégique pour les industries agroalimentaires (FISIAA) : Le ministère de l'agriculture et de l'alimentation (MAA) a soutenu de 2007 à 2011 la compétitivité des industries alimentaires via le Fonds d’intervention stratégique des industries agroalimentaires (FISIAA). Mises en œuvre sous la forme d'un appel à projets national annuel, les priorités d'intervention concernaient la structuration des filières, l'industrialisation d'innovations, et l'amélioration de la qualité. Cette action a trouvé son prolongement dans les appels à projets menés sur 2015-2017 par FranceAgriMer (P3A) dans le cadre, et sur les crédits, du programme d‘investissements d’avenir (PIA).
+- Fonds d'investissement stratégique pour les industries agroalimentaires (FISIAA) : Le ministère de l'agriculture et de l'alimentation (MAA) a soutenu de 2007 à 2011 la compétitivité des industries alimentaires via le Fonds d’intervention stratégique des industries agroalimentaires (FISIAA). Mises en œuvre sous la forme d'un appel à projets national annuel, les priorités d'intervention concernaient la structuration des filières, l'industrialisation d'innovations, et l'amélioration de la qualité. Cette action a trouvé son prolongement dans les appels à projets menés sur 2015-2017 par FranceAgriMer (P3A) dans le cadre, et sur les crédits, du programme d‘investissements d’avenir (PIA).
 
-• Charte nationale de coopération pour le soutien et l’accompagnement des entreprises de la filière alimentaire et leurs salariés : La charte vise à favoriser le développement de l’emploi des entreprises et des compétences des salariés de la filière alimentaire. Elle porte en priorité sur les entreprises de moins de 250 salariés ainsi que sur les publics les plus fragiles. Elle favorise l’accompagnement des actions collectives inter-entreprises, car ces dernières participent au dynamisme des territoires et à la mobilisation des acteurs du tissu économique.
+- Charte nationale de coopération pour le soutien et l’accompagnement des entreprises de la filière alimentaire et leurs salariés : La charte vise à favoriser le développement de l’emploi des entreprises et des compétences des salariés de la filière alimentaire. Elle porte en priorité sur les entreprises de moins de 250 salariés ainsi que sur les publics les plus fragiles. Elle favorise l’accompagnement des actions collectives inter-entreprises, car ces dernières participent au dynamisme des territoires et à la mobilisation des acteurs du tissu économique.
 
-• Partenariat entre Bpifrance et le Ministère pour le soutien à l’innovation dans les industries agroalimentaires : L’innovation tient une place essentielle dans la compétitivité du secteur agroalimentaire, notamment pour maintenir une position forte sur les marchés d’exportation et répondre à l'évolution des attentes des consommateurs. La mobilisation des industriels doit être renforcée, en particulier celle des petites et moyennes entreprises (PME). Bpifrance et le Ministère collaborent, depuis 2007, à travers une convention annuelle, afin de renforcer le soutien à l’innovation dans les industries agroalimentaires, notamment les PME. Au total, ce partenariat a permis de soutenir 200 projets innovants de faisabilité, de recrutement de personnel de R&D et de partenariat technologique pour un montant de plus de 7 M€.
+- Partenariat entre Bpifrance et le Ministère pour le soutien à l’innovation dans les industries agroalimentaires : L’innovation tient une place essentielle dans la compétitivité du secteur agroalimentaire, notamment pour maintenir une position forte sur les marchés d’exportation et répondre à l'évolution des attentes des consommateurs. La mobilisation des industriels doit être renforcée, en particulier celle des petites et moyennes entreprises (PME). Bpifrance et le Ministère collaborent, depuis 2007, à travers une convention annuelle, afin de renforcer le soutien à l’innovation dans les industries agroalimentaires, notamment les PME. Au total, ce partenariat a permis de soutenir 200 projets innovants de faisabilité, de recrutement de personnel de R&D et de partenariat technologique pour un montant de plus de 7 M€.
 
-• Pour répondre aux enjeux du secteur et mieux investir dans les entreprises de l’aval agricole (transformateurs, équipementiers, plateformes de distribution), trois outils sont mis en place depuis 2018 dans le cadre d’une offre globale portée par Bpifrance intégrée au sein du volet agricole du Grand plan d'investissement : une offre de prêts sans garantie, une action en fonds propres et un accélérateur PME dédié à l’aval agricole. S'agissant plus particulièrement de l'accélérateur de PME, qui fait l'objet d'un financement sur le programme 149, la première promotion a été inaugurée en avril 2019. Un second cycle de réunions de cette promotion s'est tenu en juillet. A ce stade, le niveau de satisfaction des 19 PME sélectionnées est élevé. Un appel à candidatures pour la seconde promotion sera ouvert à l'automne 2019.
+- Pour répondre aux enjeux du secteur et mieux investir dans les entreprises de l’aval agricole (transformateurs, équipementiers, plateformes de distribution), trois outils sont mis en place depuis 2018 dans le cadre d’une offre globale portée par Bpifrance intégrée au sein du volet agricole du Grand plan d'investissement : une offre de prêts sans garantie, une action en fonds propres et un accélérateur PME dédié à l’aval agricole. S'agissant plus particulièrement de l'accélérateur de PME, qui fait l'objet d'un financement sur le programme 149, la première promotion a été inaugurée en avril 2019. Un second cycle de réunions de cette promotion s'est tenu en juillet. A ce stade, le niveau de satisfaction des 19 PME sélectionnées est élevé. Un appel à candidatures pour la seconde promotion sera ouvert à l'automne 2019.
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
@@ -277,13 +277,14 @@ COHÉSION DES TERRITOIRES
 |  | TOTAL MINISTERE | 9,68 | 8,24 | 3,05 | 14,45 | 0,15 | 7,87 |
 <!-- /tableau -->
 
-#### ■ Programme 112 – Impulsion et coordination de la politique d’aménagement du territoire
+- Programme 112 – Impulsion et coordination de la politique d’aménagement du territoire
 
 Le programme 112 « Impulsion et coordination de la politique d’aménagement du territoire » vise à préparer et à mettre en œuvre les décisions du Gouvernement en matière d’aménagement, d’égalité et de compétitivité des territoires, aussi bien en faveur des territoires les plus performants qu’en appui à ceux qui rencontrent le plus de difficultés.
 
 Il se caractérise par une forte dimension interministérielle tant dans les réflexions préparatoires que dans la nature des actions engagées. Il concourt, dans le cadre d’une vision nationale et dans une perspective de développement durable, à la réalisation de deux objectifs :
 
-• renforcer l’attractivité économique et la compétitivité des territoires ; • assurer la cohésion et l’équilibre des territoires et favoriser leur développement.
+- renforcer l’attractivité économique et la compétitivité des territoires ;
+- assurer la cohésion et l’équilibre des territoires et favoriser leur développement.
 
 Depuis le 1er janvier 2020, le programme 112 est placé sous la responsabilité de la direction générale des collectivités locales (DGCL) et géré par la nouvelle sous-direction de la cohésion et de l’aménagement du territoire (SDCAT). Pour mener à bien son action, la DGCL travaille étroitement avec l’Agence nationale de la cohésion des territoires (ANCT) et s’appuie, en région, sur les secrétaires généraux aux affaires régionales (SGAR) ainsi que sur les commissaires de massifs.
 
@@ -339,7 +340,7 @@ TRANSITION ÉCOLOGIE ET SOLIDAIRE
 
 (**) L'intégralité des PME soutenues par le HCESSIS font l'objet d'un financement via le programme "Pionniers French Impact" qui n'est pas spécifiquement destiné aux PME, puisque la majorité des structures soutenues sont des associations. Le HCESSIS a donc fait le choix d'un reclassement cette année en mettant l'intégralité des financements en sous-action 2 (Actions bénéficiant à l'ensemble des entreprises, mais non spécifiquement réservées aux PME).Par ailleurs, un écart de 233 K€ en AE (engagés en 2018 avec 117 K€ de CP en 2019 et 116 K€ de CP en 2020) apparaît car une structure a été retirée du total cette année. Il s'agissait en réalité d'une association.
 
-#### ■ Programme 159 – « Expertise, économie sociale et solidaire, information géographique et météorologie »
+- Programme 159 – « Expertise, économie sociale et solidaire, information géographique et météorologie »
 
 #### Les cellules économiques régionales de la construction (CERC)
 
@@ -352,7 +353,9 @@ Les CERC sont organisées en réseau afin d’assurer la comparabilité de leurs
 
 Les moyens mobilisés par l’État pour le GIE « réseau des CERC » (80 k€ prévus pour chaque année pleine jusqu’en 2021 selon la convention en vigueur) permettent :
 
-• d’effectuer un tronc commun d’analyses économiques sur la Construction : notes de conjoncture trimestrielles ;  estimation du chiffre d’affaires régional annuel avec réalisation de prévisions ; suivi de l’emploi et de la formation ; suivi statistique de la commande publique ; suivi régional de la transition écologique : baromètres Bâtiment durable et TP durables ; • de mener des analyses dans 3 champs d’investissement spécifiques : transition écologique et économie circulaire ; transition numérique ; disparités territoriales ; • et de mettre à disposition des réalisations du GIE réseau des CERC sur le site http://www.cerc-actu.com.
+- d’effectuer un tronc commun d’analyses économiques sur la Construction : notes de conjoncture trimestrielles ; estimation du chiffre d’affaires régional annuel avec réalisation de prévisions ; suivi de l’emploi et de la formation ; suivi statistique de la commande publique ; suivi régional de la transition écologique : baromètres Bâtiment durable et TP durables ;
+- de mener des analyses dans 3 champs d’investissement spécifiques : transition écologique et économie circulaire ; transition numérique ; disparités territoriales ;
+- et de mettre à disposition des réalisations du GIE réseau des CERC sur le site http://www.cerc-actu.com.
 
 Au mois de mai 2020, la Confédération de l’artisanat et des petites entreprises du bâtiment (CAPEB) et la Fédération française du bâtiment (FFB) ont sollicité le Réseau des CERC afin d’établir un suivi hebdomadaire du suivi des chantiers du Bâtiment et de l’activité des salariés suite à la crise sanitaire Covid-19. Par voie d’enquête, les CERC ont ainsi pu remonter quelques chiffres clés et des analyses plus détaillées par thème et par région.
 
@@ -362,7 +365,7 @@ Lancé en janvier 2018, l’appel à projets « Pionniers – French Impact » a
 
 À partir de 2021 les crédits relatifs à l'économie sociale et solidaire seront portés par le programme 305 « Stratégie économique et fiscale ».
 
-#### ■ Programme 190 – « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables »
+- Programme 190 – « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables »
 
 1) Le dispositif spécifique, via Bpifrance (ex OSEO), destiné aux avances consenties aux PME de la filière aéronautique, quelle que soit leur taille, a donné lieu entre 2007 et 2012 à un volume d’engagement de 78,735 M€.
 
@@ -415,7 +418,7 @@ Les crédits budgétaires consacrés au développement des PME par le ministère
 
 #### 1) Programme 134 - Le soutien aux PME du secteur du commerce, de l’artisanat et des services
 
-#### ■ Le fonds d’intervention pour les services, l’artisanat et le commerce (FISAC)
+- Le fonds d’intervention pour les services, l’artisanat et le commerce (FISAC)
 
 Le FISAC a été créé par l'article 4 de la loi n° 89-1008 du 31 décembre 1989, complétée par la loi de modernisation de l’économie du 4 août 2008 et la loi artisanat, commerce et TPE du 18 juin 2014, pour répondre aux risques pesant sur l'existence de l'offre commerciale et artisanale de proximité dans des zones rurales ou urbaines fragilisées par les évolutions économiques et sociales. Ces risques sont notamment liés à la désertification de certains espaces ruraux et urbains, au développement de la grande distribution, en particulier à la périphérie des villes et dans les quartiers prioritaires de la politique de la ville. Les décisions d'attribution des aides sont prises par le ministre chargé du commerce, sur la base des projets instruits par ses services. Conformément à l’article 25 III de la loi de financement de la sécurité sociale pour 2020, l’agence de Services et de Paiement (ASP) est substituée à la caisse nationale du régime social des indépendants (ex-RSI) pour la gestion comptable déléguée du FISAC. Près de 51 M€ de trésorerie ont aussi été transférés à l’ASP en 2021. Les dotations du FISAC ouvertes en loi de finances initiales s’établissaient de la manière suivante jusqu’à la mise en gestion extinctive du fonds en 2019 :
 
@@ -444,7 +447,7 @@ La LFI 2020 a ouvert 2,63 M€ en CP au titre du FISAC pour couvrir les restes �
 
 Notre-Dame de Paris impactés par l’incendie (0,35 M€), les fonds à destination des commerces de Biarritz à la suite du G7 (1,2 M€) et la dotation « revitalisation et animation des commerces » visant à relancer la fréquentation commerciale des centres villes touchés par le mouvement des « gilets jaunes » (5,7 M€).
 
-#### ■ L'établissement public national d'aménagement et de restructuration des espaces commerciaux et artisanaux (EPARECA)
+- L'établissement public national d'aménagement et de restructuration des espaces commerciaux et artisanaux (EPARECA)
 
 L’Établissement public national d’aménagement et de restructuration des espaces commerciaux et artisanaux intervient au profit des centres commerciaux de proximité dégradés installés dans les quartiers prioritaires de la politique de la ville et Zones franches urbaines (ZFU), sous la forme de rénovation ou réhabilitation de ces centres,  en vue d’une rétrocession à des opérateurs privés.
 
@@ -459,7 +462,7 @@ L’Établissement public national d’aménagement et de restructuration des es
 | EPARECA | 7,0 | 7,0 | 6,7 | 6,7 | 6,15 | 6,15 | 5,97 | 5,97 | 5,97 | 5,97 | 5,83 | 5,83 | 0 | 0 |
 <!-- /tableau -->
 
-#### ■ Le soutien aux métiers d’art
+#### Le soutien aux métiers d’art
 
 Parmi les entreprises artisanales, les métiers d’art2 occupent une place particulière : grâce à des activités à forte valeur ajoutée appuyées sur un savoir-faire souvent ancien et toujours pointu, ces entreprises constituent une vitrine pour l’artisanat tout entier, participant au développement local et contribuant à valoriser l’image de la France.
 
@@ -471,24 +474,24 @@ Une réflexion a été menée sur la rationalisation des politiques publiques en
 
 L’essentiel des actions menées par l’INMA à l’avenir sera axé autour des thématiques suivantes :
 
-• Développer une expertise sectorielle pour une meilleure identification des métiers d’art et du patrimoine vivant et de leur savoir-faire en réalisant une veille généraliste, une documentation et des études sectorielles ;
+- Développer une expertise sectorielle pour une meilleure identification des métiers d’art et du patrimoine vivant et de leur savoir-faire en réalisant une veille généraliste, une documentation et des études sectorielles ;
 
-• Mettre en œuvre des actions pour assurer la conservation et la transmission des savoir-faire, ainsi que l’information afférente dans le but de favoriser l’accès aux métiers et de faciliter la création, la reprise ou le développement des entreprises ;
+- Mettre en œuvre des actions pour assurer la conservation et la transmission des savoir-faire, ainsi que l’information afférente dans le but de favoriser l’accès aux métiers et de faciliter la création, la reprise ou le développement des entreprises ;
 
-• Engager des actions de promotion et de valorisation des métiers d'art et du patrimoine vivant en France et à l’international soit par l’organisation de manifestations, soit indirectement de concert avec les organisations professionnelles nationales représentatives du secteur afin de promouvoir et participer au rayonnement de ces métiers ;
+- Engager des actions de promotion et de valorisation des métiers d'art et du patrimoine vivant en France et à l’international soit par l’organisation de manifestations, soit indirectement de concert avec les organisations professionnelles nationales représentatives du secteur afin de promouvoir et participer au rayonnement de ces métiers ;
 
 [^2]: 2 L’article 22 de la loi du 18 juin 2014 sur l’artisanat, le commerce et les PME définit les métiers d’art. La liste des métiers d’art est fixée par l’arrêté du 24 décembre 2015. Elle regroupe 198 métiers et 83 spécialités, répartis en 16 domaines. Au niveau économique, le secteur représente prè s de 38.000 entreprises, dont plus de 99 % sont des PME. Ces entreprises emploient près de 95.000 personnes (57.000 salariés et 38. 000 non-salariés).
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
-• Contribuer à la visibilité et à une meilleure connaissance des métiers d’art français à l’international, sur le plan économique (internationalisation, attractivité touristique) et sur le plan culturel (en lien avec le réseau culturel extérieur de la France) ;
+- Contribuer à la visibilité et à une meilleure connaissance des métiers d’art français à l’international, sur le plan économique (internationalisation, attractivité touristique) et sur le plan culturel (en lien avec le réseau culturel extérieur de la France) ;
 
-• Impulser des travaux de recherche sur les métiers aux savoir-faire rares et de haute technicité (dans le domaine technique, économique, historique, sociologique, linguistique...) et diffuser les résultats de ces travaux.
+- Impulser des travaux de recherche sur les métiers aux savoir-faire rares et de haute technicité (dans le domaine technique, économique, historique, sociologique, linguistique...) et diffuser les résultats de ces travaux.
 
 Afin de mesurer l’impact de la crise sanitaire liée à la Covid-19, l’INMA a lancé une enquête auprès des professionnels des métiers d’art et du patrimoine vivant. Sur la base de cette étude, l’institut a élaboré un plan d’accompagnement à la relance financé sur fonds propres à hauteur de 0,2 M€. L’apport de financements apportés par des mécènes pourra amplifier cet effort.
 
-#### ■ L'aide à la formation
+#### L'aide à la formation
 
 L’État se retirera à terme de la gouvernance de l’ISM et a cessé son soutien financier à cet organisme en 2020. L’ISM adoptera de nouveaux statuts durant le deuxième semestre 2020 pour refléter cette évolution.
 
@@ -496,7 +499,7 @@ L’ISM continuera à exercer une mission d’étude du secteur artisanal et de 
 
 #### 1) Le soutien aux PME du secteur du tourisme (programme 134)
 
-#### ■ La possibilité pour les cuisiniers de se prévaloir de la qualité d’artisan
+- La possibilité pour les cuisiniers de se prévaloir de la qualité d’artisan
 
 La loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques permet aux personnes physiques et morales exerçant l’activité de fabrication de plats à consommer sur place de s’immatriculer au répertoire des métiers, en vue de se prévaloir de la qualité d’artisan-cuisinier.
 
@@ -508,14 +511,16 @@ L’étude d’impact de ce décret montre que le coût de mise en œuvre pour l
 
 La qualité d’artisan-cuisinier est dorénavant accessible :
 
-• aux personnes physiques et aux dirigeants de personnes morales n’employant pas plus de dix salariés lors de leur immatriculation au répertoire des métiers (coût de 124 €) ; • qui respectent les conditions relatives à la qualification artisanale et au répertoire des métiers fixées par l’article 1er du décret n° 98-247 du 2 avril 1998, notamment en termes de diplômes (niveau au moins égal au CAP de cuisine ou de restauration) ou d’expérience professionnelle (3 années minimum d’expérience) ; • qui réalisent une cuisine intégralement « faite maison », telle que définie par le décret n° 2015-505 du 6 mai 2015 modifiant le décret n° 2014-797 du 11 juillet 2014 relatif à la mention « fait maison ».
+- aux personnes physiques et aux dirigeants de personnes morales n’employant pas plus de dix salariés lors de leur immatriculation au répertoire des métiers (coût de 124 €) ;
+- qui respectent les conditions relatives à la qualification artisanale et au répertoire des métiers fixées par l’article 1er du décret n° 98-247 du 2 avril 1998, notamment en termes de diplômes (niveau au moins égal au CAP de cuisine ou de restauration) ou d’expérience professionnelle (3 années minimum d’expérience) ;
+- qui réalisent une cuisine intégralement « faite maison », telle que définie par le décret n° 2015-505 du 6 mai 2015 modifiant le décret n° 2014-797 du 11 juillet 2014 relatif à la mention « fait maison ».
 
 Après la création de la mention « fait maison » et la rénovation du titre de maître restaurateur, la qualité d’artisan cuisinier permet donc aux professionnels de s’engager pleinement dans la promotion et la valorisation du secteur de la restauration.
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 21 -->
 
-#### ■ L’application de la mention « fait maison » dans la restauration
+- L’application de la mention « fait maison » dans la restauration
 
 Inscrite dans la loi relative à la consommation du 17 mars 2014, la mention « fait maison » s’impose, depuis le 15 juillet 2014, à tous les établissements de restauration commerciale, mais aussi aux traiteurs qui vendent des plats préparés. La mention « fait maison » identifie les plats élaborés sur place par le cuisinier et valorise ainsi son métier. Pour le consommateur, le « fait maison » permet de distinguer la cuisine d’assemblage de la cuisine confectionnée à partir de produits bruts. Le logo ou la mention désignant le « fait maison » doivent être placés de manière visible sur les supports d’information (menus, cartes, site internet, etc.). Le dispositif ne nécessite aucune procédure de certification ou de labellisation, aucun examen de passage, aucun contrôle préalable.
 
@@ -523,7 +528,7 @@ Après consultation de tous les acteurs de la filière restauration, un nouveau 
 
 Le dispositif « fait maison » est un gage de transparence pour le consommateur, en même temps qu’il valorise le travail des restaurateurs. Au printemps 2017, une enquête conduite par la DGE montre que 17% des établissements de restauration utilisent le logo « fait maison » (hors comptage des références « littéraires » aux « plats faits maison », « cuisine 100 % maison », etc.).
 
-#### ■ La modernisation du titre de «maître-restaurateur»
+#### La modernisation du titre de «maître-restaurateur»
 
 Le titre de maître-restaurateur (qui s’est vu conférer une valeur législative par la loi du 17 mars 2014 relative à la consommation) distingue l’excellence des meilleurs professionnels de la restauration traditionnelle, sur la base d’une qualification professionnelle et du respect d’un cahier des charges.
 
@@ -531,11 +536,11 @@ Il s’affirme comme l’unique label public de référence pour la restauration
 
 À ce jour, quelques 3 800 titres de maître-restaurateur ont été attribués sur l’ensemble du territoire national. Le crédit d’impôt associé a pris fin au 31 décembre 2017. Par ailleurs, des mesures seront proposées pour promouvoir davantage le dispositif, en lien avec l’Association française des maîtres-restaurateurs.
 
-#### ■ Des actions de communication et d’accompagnement de la gestion des emplois et des compétences visent à accroître l’attractivité de la profession
+- Des actions de communication et d’accompagnement de la gestion des emplois et des compétences visent à accroître l’attractivité de la profession
 
 Pour renforcer l’attractivité de cette profession et des métiers qu’elle peut offrir, les pouvoirs publics ont récemment accompagné la branche Hôtels, cafés, restaurants (HCR) dans un chantier ambitieux de valorisation des métiers et d’amélioration des conditions de travail via l’élaboration d’un rapport de branche, indispensable pour dresser un état des lieux de l’emploi et des compétences dans la filière. Le secteur HCR dispose aujourd’hui de cet outil de dialogue social pour l’ensemble des partenaires syndicaux et patronaux
 
-#### ■ L’aide à la transformation numérique des entreprises de restauration
+- L’aide à la transformation numérique des entreprises de restauration
 
 Si les hôtels ont déjà pour la plupart effectué une première approche, plus ou moins approfondie, de la transformation numérique, les métiers de bouche, les cafés et les discothèques adoptent des approches très hétérogènes du numérique et de l’innovation. Certains ont encore une connaissance et une compétence numériques limitées.
 
@@ -546,11 +551,11 @@ S’il existe des initiatives visant à créer des synergies entre les acteurs n
 
 Des actions vont se poursuivre pour accompagner les établissements du secteur de la restauration dans la mise en œuvre de solutions pratiques ou innovantes dans le cadre d’effort de transformation numérique des entreprises. Ce travail vient compléter les actions réglementaires concernant l’e-réputation et l’encadrement des « avis en ligne ».
 
-#### ■ Les mesures de simplification dans la branche des hôtels, cafés et restaurants
+- Les mesures de simplification dans la branche des hôtels, cafés et restaurants
 
 Malgré des efforts de simplification, les entreprises de restauration parviennent parfois difficilement à maintenir une rentabilité suffisante pour asseoir leur pérennité. Au-delà de l’audit des réglementations applicables dans le secteur, une étude d’impact économique portée par les entreprises − de l’obligation de mise en transparence des résultats des contrôles hygiène, de la mise en place du compte pénibilité et des investissements nécessaires à l’accueil des personnes en situation de handicap − a été réalisée. Par ailleurs, une simplification de l’affichage des prix dans les établissements de vente à consommer sur place est envisagée.
 
-#### ■ La mise en transparence des résultats des contrôles officiels en sécurité sanitaire des aliments
+- La mise en transparence des résultats des contrôles officiels en sécurité sanitaire des aliments
 
 Les résultats des contrôles officiels en sécurité sanitaire des aliments sont rendus disponibles sur les sites internet des ministères chargés de l’agriculture et de la consommation depuis le 1er juillet 2016. Ces données, sont rendues publiques pendant une durée maximale d’un an suivant la date de réalisation du contrôle de l’entreprise.
 
@@ -577,15 +582,17 @@ Un guichet unique numérique est mis en place afin de simplifier et accélérer 
 
 #### 3) Le soutien aux PME du secteur de l’industrie (programme 134)
 
-#### ■ Le soutien à la création, reprise et développement des entreprises : l’agence France entrepreneur
+- Le soutien à la création, reprise et développement des entreprises : l’agence France entrepreneur
 
 Bpifrance a repris, au 1er janvier 2019, l’ensemble des missions de l’agence France Entrepreneur (AFE). Le rapprochement de l’AFE et de Bpifrance a été décidé dans un souci de rationalisation et de renforcement de l’efficience de l’action publique dans le domaine de soutien à la création et à la reprise d’entreprises, en particulier des TPE et des PME dans les Quartiers prioritaires de la politique de la ville (QPV). La reprise des activités de l’AFE est portée par les fonds propres de Bpifrance
 
-#### ■ Le Guichet entreprises : portail public de l’État pour la création d’entreprises en ligne
+- Le Guichet entreprises : portail public de l’État pour la création d’entreprises en ligne
 
 Créé en 2015 et renouvelé en 2018, le service à compétence nationale (SCN) Guichet Entreprises, rattaché à la Direction générale des entreprises (DGE) a pour mission d’assurer la mise à disposition d’un service électronique accessible par l’internet, sécurisé et gratuit, permettant :
 
-• d’accomplir, à distance et par voie électronique, les formalités nécessaires à la création, aux modifications de situation et à la cessation d’activité d’une entreprise ainsi qu’à l’accès à une activité réglementée et à son exercice, au sens de la directive 2006/123/CE du Parlement européen et du Conseil du 12 décembre 2006 relative aux services dans le marché intérieur (« directive Services »), mentionnées aux articles R. 123-1 et R. 123-30-2 du code de commerce ; • d’accomplir, à distance et par voie électronique, les formalités, procédures et exigences en matière de reconnaissance, pour l’exercice d’une profession réglementée en France, des qualifications professionnelles acquises dans un autre État membre de l’Union européenne ou de l’Espace économique européen, au sens de la directive 2013/55/UE du Parlement européen et du Conseil relative à la reconnaissance des qualifications professionnelles (« directive Qualifications professionnelles »), mentionnées aux articles R. 123-1, R. 123-30-2 et R. 123-30-9 du code de commerce ; • d’accéder, à distance et par voie électronique, à l’information sur ces formalités, procédures et exigences mentionnées aux articles R. 123-2, R. 123-21, R. 123-30-2 et R. 123-30-9 du code du commerce.
+- d’accomplir, à distance et par voie électronique, les formalités nécessaires à la création, aux modifications de situation et à la cessation d’activité d’une entreprise ainsi qu’à l’accès à une activité réglementée et à son exercice, au sens de la directive 2006/123/CE du Parlement européen et du Conseil du 12 décembre 2006 relative aux services dans le marché intérieur (« directive Services »), mentionnées aux articles R. 123-1 et R. 123-30-2 du code de commerce ;
+- d’accomplir, à distance et par voie électronique, les formalités, procédures et exigences en matière de reconnaissance, pour l’exercice d’une profession réglementée en France, des qualifications professionnelles acquises dans un autre État membre de l’Union européenne ou de l’Espace économique européen, au sens de la directive 2013/55/UE du Parlement européen et du Conseil relative à la reconnaissance des qualifications professionnelles (« directive Qualifications professionnelles »), mentionnées aux articles R. 123-1, R. 123-30-2 et R. 123-30-9 du code de commerce ;
+- d’accéder, à distance et par voie électronique, à l’information sur ces formalités, procédures et exigences mentionnées aux articles R. 123-2, R. 123-21, R. 123-30-2 et R. 123-30-9 du code du commerce.
 
 Le SCN a bénéficié de 2015 à 2020 d’une contribution annuelle de l’institut national de la propriété industrielle (INPI) sous la forme d’un fonds de concours rattaché au programme 134. La contribution de l’INPI, d’un montant de 4 M€ par an, a été ramenée à près d’1 M€ en 2020 pour tenir compte du transfert du Guichet Entreprise à l’INPI à compter du 2 août 2020. Ce financement couvre des prestations de développement, de maintenance informatique et de production des contenus relatifs aux directives Services et Qualifications professionnelles.
 
@@ -602,7 +609,7 @@ Ces travaux s’accompagnent d’activités d’amélioration continue des sites
 
 L’activité du Guichet Entreprises est assurée par l’INPI depuis le 2 août 2020.
 
-#### ■ L’amélioration de l’environnement des PME par des actions collectives ou des actions de politique industrielle
+- L’amélioration de l’environnement des PME par des actions collectives ou des actions de politique industrielle
 
 Ces crédits sont ciblés sur l’animation et la gouvernance des pôles de compétitivité. Les pôles de compétitivité regroupent, dans une démarche partenariale, entreprises, centres de formation et organismes de recherche, sur des projets communs et innovants relevant d’une stratégie commune, avec l’objectif d’atteindre une taille critique suffisante pour acquérir une visibilité internationale, ainsi que des positions clés sur les marchés concernés.
 
@@ -610,7 +617,7 @@ Ces crédits sont ciblés sur l’animation et la gouvernance des pôles de comp
 
 Dans ce contexte rénové, la Région devient l’interlocuteur principal du pôle, l’État ne participant plus aux instances de gouvernance au niveau local. L’État reste néanmoins garant de la délivrance et de la qualité du label « pôles de compétitivité » et continuera de s'appuyer, en lien avec les Régions, sur les écosystèmes territoriaux dans le cadre des politiques nationales d’innovation et de filières industrielles.
 
-#### ■ L’accès au crédit bancaire et le financement des PME
+#### L’accès au crédit bancaire et le financement des PME
 
 #### I - Les entreprises, dont les PME, n’éprouvent pas en général de difficultés d’accès au crédit bancaire, y compris depuis le déclenchement de la crise liée à la covid-19
 
@@ -700,7 +707,10 @@ Le coût de la garantie délivrée par la SIAGI est financé par l’emprunteur 
 
 En 2019, la SIAGI a garanti 4700 opérations (4470 en 2017) cumulant un total de volume crédits garantis de 975 M€ (+15 % vs 2018), qui se répartissent de la manière suivante :
 
-• Artisanat, 336 M€ ; • Commerce, 271 M€ ; • Agriculture, 195 M€ ; • Professions libérales, 173 M€.
+- Artisanat, 336 M€ ;
+- Commerce, 271 M€ ;
+- Agriculture, 195 M€ ;
+- Professions libérales, 173 M€.
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 27 -->
@@ -744,15 +754,21 @@ Bpifrance a mis en place une série de mesures pour soutenir les entreprises et 
 
 Depuis début mars 2020, des mesures d’accompagnement aux entreprises impactées par l’épidémie ont été prises :
 
-• Octroi de la garantie Bpifrance, pour les prêts de trésorerie accordés par les banques privées françaises aux entreprises affectées par les conséquences du coronavirus ; • Prolongation des garanties classiques des crédits d’investissement, pour accompagner les réaménagements opérés par les banques, sans frais de gestion ; • Suspension de l’appel des échéances en capital et intérêts de la majorité des financements octroyés par Bpifrance, à compter du 24 mars et pour une durée de 6 mois. Cette suspension se fera automatiquement pour le plus grand nombre de clients, avec possibilité pour les autres d’en bénéficier sur simple demande.
+- Octroi de la garantie Bpifrance, pour les prêts de trésorerie accordés par les banques privées françaises aux entreprises affectées par les conséquences du coronavirus ;
+- Prolongation des garanties classiques des crédits d’investissement, pour accompagner les réaménagements opérés par les banques, sans frais de gestion ;
+- Suspension de l’appel des échéances en capital et intérêts de la majorité des financements octroyés par Bpifrance, à compter du 24 mars et pour une durée de 6 mois. Cette suspension se fera automatiquement pour le plus grand nombre de clients, avec possibilité pour les autres d’en bénéficier sur simple demande.
 
 Bpifrance a également lancé des prêts de soutien à la trésorerie avec ses partenaires (Régions, banques, Feder) :
 
-• Le prêt Rebond lancé en partenariat avec les Régions vise à renforcer les entreprises rencontrant des difficultés conjoncturelles ou une situation de fragilité temporaire liée notamment aux mesures de cantonnement prises dans le cadre du COVID-19. Ce prêt d’un montant compris entre 10 et 300 000€, est bonifié sur une durée de 7 ans avec 2 ans de différé ; • Le prêt Atout renforce la trésorerie des entreprises pour leur permettre, dans un contexte conjoncturel exceptionnel, de résoudre les tensions de trésorerie passagères, dans l’attente d’un retour à des conditions normales d’exploitation. Ce prêt d’un montant allant jusqu’à 5M€ pour les PME, et jusqu'à plusieurs millions d’euros pour les ETI, est octroyé sur une durée de 3 à 5 ans avec un différé d’amortissement.
+- Le prêt Rebond lancé en partenariat avec les Régions vise à renforcer les entreprises rencontrant des difficultés conjoncturelles ou une situation de fragilité temporaire liée notamment aux mesures de cantonnement prises dans le cadre du COVID-19. Ce prêt d’un montant compris entre 10 et 300 000€, est bonifié sur une durée de 7 ans avec 2 ans de différé ;
+- Le prêt Atout renforce la trésorerie des entreprises pour leur permettre, dans un contexte conjoncturel exceptionnel, de résoudre les tensions de trésorerie passagères, dans l’attente d’un retour à des conditions normales d’exploitation. Ce prêt d’un montant allant jusqu’à 5M€ pour les PME, et jusqu'à plusieurs millions d’euros pour les ETI, est octroyé sur une durée de 3 à 5 ans avec un différé d’amortissement.
 
 Enfin, Bpifrance a mis en œuvre le plan de soutien aux entreprises françaises exportatrices impactées par la covid-19 comprenant 4 mesures exceptionnelles :
 
-• L’octroi des garanties de l’État à travers Bpifrance pour les cautions et les préfinancements de projets export est renforcé afin de sécuriser la trésorerie des entreprises exportatrices. Les quotités garanties peuvent être ainsi relevées à 90 % pour toutes les PME et ETI. La durée de validité des accords de garanties des préfinancements export est prolongée, pour atteindre six mois ; • Les assurances-prospection en cours d’exécution sont prolongées d’un an, permettant une extension de la période de prospection couverte ; • Une capacité de 2 Md€ est apportée à l’assurance-crédit export de court terme grâce à l’élargissement du dispositif de réassurance publique Cap Francexport. Ce dispositif couvre l’ensemble des pays du globe ; • L’accompagnement et l’information par les opérateurs de la Team France Export (Business France, les chambres de commerce et d’industrie et Bpifrance) sont renforcés, en lien avec les régions et le réseau des conseillers du commerce extérieur, en complémentarité avec les acteurs privés de l’accompagnement. Une veille spécifique sur chaque zone géographique intéressant les entreprises concernées est mise en place. Business France adapte également son offre afin de proposer des solutions face à l’impossibilité de déplacement à l’étranger.
+- L’octroi des garanties de l’État à travers Bpifrance pour les cautions et les préfinancements de projets export est renforcé afin de sécuriser la trésorerie des entreprises exportatrices. Les quotités garanties peuvent être ainsi relevées à 90 % pour toutes les PME et ETI. La durée de validité des accords de garanties des préfinancements export est prolongée, pour atteindre six mois ;
+- Les assurances-prospection en cours d’exécution sont prolongées d’un an, permettant une extension de la période de prospection couverte ;
+- Une capacité de 2 Md€ est apportée à l’assurance-crédit export de court terme grâce à l’élargissement du dispositif de réassurance publique Cap Francexport. Ce dispositif couvre l’ensemble des pays du globe ;
+- L’accompagnement et l’information par les opérateurs de la Team France Export (Business France, les chambres de commerce et d’industrie et Bpifrance) sont renforcés, en lien avec les régions et le réseau des conseillers du commerce extérieur, en complémentarité avec les acteurs privés de l’accompagnement. Une veille spécifique sur chaque zone géographique intéressant les entreprises concernées est mise en place. Business France adapte également son offre afin de proposer des solutions face à l’impossibilité de déplacement à l’étranger.
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 29 -->
@@ -792,7 +808,7 @@ Au 10 juillet 2020, 543 172 entreprises ont obtenu des prêts garantis par l’�
 
 Du fait de leur réactivité et de leur capacité de progression, les PME constituent une catégorie d’acteurs spécifiques, motrice de l’innovation industrielle globale. Toutefois, leur taille réduite et leur plus grande exposition au risque sont des faiblesses qui limitent fortement leur accès aux financements privés classiques. L’État met en œuvre des actions spécifiques pour appuyer leurs démarches d’innovation dans le cadre du programme 192 (action n° 2 : soutien et diffusion de l’innovation technologique).
 
-#### ■ L’aide à la diffusion de l’innovation technologique : programme CAP’TRONIC
+- L’aide à la diffusion de l’innovation technologique : programme CAP’TRONIC
 
 L’exécution 2019 a été de 4,8 M€ en AE et 4,9 M€ en CP, en retrait de 200 k€ par rapport à la LFI 2019, suite à l’application de  la mise en réserve. 100 k€ de CP ont pu en revanche être redéployés en gestion au profit de cette action.
 
@@ -815,21 +831,27 @@ L’association Jessica, qui opère l’action Cap’tronic jusqu’à son terme
 <!-- p. 31 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 31 -->
 
-#### ■ Les aides à l’innovation de Bpifrance Financement
+#### Les aides à l’innovation de Bpifrance Financement
 
 Dans le cadre de la politique volontariste du Gouvernement en faveur de l'innovation, Bpifrance Financement s'est vu confier une mission de service public, « promouvoir la croissance par l’innovation et le transfert de technologies ». Bpifrance Financement met en œuvre cette politique de soutien à l’innovation dans les PME au travers d’outils de financement :
 
-• le programme Aide à l’innovation (AI) consiste principalement en un accompagnement personnalisé du porteur de projet innovant et en un soutien financier (subventions en phase amont du projet, avances remboursables en cas de succès et prêts lorsque le projet est plus avancé) ; • jusqu’en 2018, la gestion des appels à projets de recherche et développement du Fonds unique interministériel (FUI), qui finance des projets collaboratifs labellisés par les pôles de compétitivité et sélectionnés par l’État, désormais pris en charge par une enveloppe unique au sein du Programme d’investissements d’avenir (et rebaptisé Projets Structurants Pour la Compétitivité (PSPC) Régions).
+- le programme Aide à l’innovation (AI) consiste principalement en un accompagnement personnalisé du porteur de projet innovant et en un soutien financier (subventions en phase amont du projet, avances remboursables en cas de succès et prêts lorsque le projet est plus avancé) ;
+- jusqu’en 2018, la gestion des appels à projets de recherche et développement du Fonds unique interministériel (FUI), qui finance des projets collaboratifs labellisés par les pôles de compétitivité et sélectionnés par l’État, désormais pris en charge par une enveloppe unique au sein du Programme d’investissements d’avenir (et rebaptisé Projets Structurants Pour la Compétitivité (PSPC) Régions).
 
 Bpifrance Financement intervient sur la base de la dotation de l’État hors FUI (140 M€ en 2016, 110 M€ en 2017, 103 M€ en 2018, 111 M€ en 2019, 99 M€ en 2020 complétés par des reliquats de programmes en extinction) et sur les dotations de partenaires (Commission européenne, collectivités territoriales principalement). Les avances remboursables et les prêts à taux zéro accordés donnant lieu à remboursement, des coefficients multiplicateurs annuels, calculés selon une estimation des risques, sont appliqués à la dotation et aux redéploiements internes et permettent d’investir des sommes plus élevées dans ces dispositifs (cf. tableau infra).
 
 Ainsi, les aides individuelles à l’innovation financées par l’État se sont réparties en 2019 (après application des coefficients multiplicateurs par Bpifrance Financement) comme suit :
 
-• 197 M€ de prêts ; • 91 M€ d’avances remboursables ; • 47 M€ de subventions ;
+- 197 M€ de prêts ;
+- 91 M€ d’avances remboursables ;
+- 47 M€ de subventions ;
 
 Les subventions ont été accordées en 2019 aux programmes suivants :
 
-• l’émergence et le démarrage de projets individuels d’innovation des PME ; • la Bourse French Tech, destinée aux porteurs de projets de création d’entreprise innovante (complétée par 3 M€ de l’INPI) ; • les aides aux partenariats technologiques, qui aident les PME à participer à des projets collaboratifs de R&D ; • la participation française au programme Eurostars, qui soutient les partenariats européens des PME à forte intensité de recherche et d’innovation, orientés vers le marché et à fort potentiel de croissance.
+- l’émergence et le démarrage de projets individuels d’innovation des PME ;
+- la Bourse French Tech, destinée aux porteurs de projets de création d’entreprise innovante (complétée par 3 M€ de l’INPI) ;
+- les aides aux partenariats technologiques, qui aident les PME à participer à des projets collaboratifs de R&D ;
+- la participation française au programme Eurostars, qui soutient les partenariats européens des PME à forte intensité de recherche et d’innovation, orientés vers le marché et à fort potentiel de croissance.
 
 <!-- tableau id=p031-t626 pages=31 -->
 Une fois les coefficients multiplicateurs appliqués, l’évolution en montant des aides depuis 2009 par type de financeur est la suivante :
@@ -853,11 +875,12 @@ Dans le cadre de la crise sanitaire, une partie des fonds destinés à financer 
 
 Pour 2021, les crédits portés jusqu’ici par le programme au titre des aides à l’innovation se verraient intégralement transférés au PIA 4, dans le cadre d’une démarche d’unification de l’enveloppe de crédits d’intervention que l’État déploie en faveur du soutien structurel à l’innovation et au développement de l’écosystème des entreprises innovantes.
 
-#### ■ Les allègements de charges des Jeunes entreprises innovantes (JEI)
+- Les allègements de charges des Jeunes entreprises innovantes (JEI)
 
 Depuis le 1er janvier 2004, les jeunes entreprises indépendantes (PME) qui consacrent plus de 15 % de leurs charges à des dépenses de recherche et développement bénéficient d’une exonération de cotisations sociales pour les emplois de personnels de recherche et d’appui à la recherche et d’exonérations fiscales (exonérations sur les bénéfices, notamment), dans les limites suivantes :
 
-• le montant de rémunération mensuelle brute par personne est plafonné à 4,5 fois le SMIC (6 927 € en 2020) ; • le montant annuel des cotisations exonérées (à 100%) est plafonné à 5 fois le plafond de la sécurité sociale (205 k€ pour 2020) par établissement ;
+- le montant de rémunération mensuelle brute par personne est plafonné à 4,5 fois le SMIC (6 927 € en 2020) ;
+- le montant annuel des cotisations exonérées (à 100%) est plafonné à 5 fois le plafond de la sécurité sociale (205 k€ pour 2020) par établissement ;
 
 Le régime d’exonérations d’impôt sur les bénéfices est limité à 2 ans (100 % la première année, 50 % la deuxième année. Le champ de ces exonérations est étendu aux personnels affectés aux activités de phases préparatoires à l’industrialisation (conception de prototypes et de lignes pilotes de produits nouveaux, tels que définis pour l'extension aux dépenses d'innovation du crédit d'impôt recherche).
 
@@ -880,7 +903,7 @@ Exonérations de cotisations sociales pour les projets de JEI (en M€)* :
 <!-- p. 33 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 33 -->
 
-#### ■ Le fonds de compétitivité des entreprises : un instrument de soutien aux projets de recherche industrielle.
+- Le fonds de compétitivité des entreprises : un instrument de soutien aux projets de recherche industrielle.
 
 En LFI 2020,  119,6 M€ en AE et 139,8 M€ en CP ont été alloués à l’action n° 3 du programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement  supérieur », action qui regroupe le Fonds de compétitivité des entreprises (FCE) et le Fonds unique interministériel (FUI).
 
@@ -890,13 +913,13 @@ Le FCE héberge, depuis 2006, les contributions apportées par les différents d
 
 Le FCE intervient dans deux domaines principaux :
 
-• Les projets de recherche et développement cruciaux, relevant du secteur industriel (FCE hors FUI,  118,7 M€ en AE et  75,8 M€ en CP 2020)
+- Les projets de recherche et développement cruciaux, relevant du secteur industriel (FCE hors FUI, 118,7 M€ en AE et 75,8 M€ en CP 2020)
 
 Les projets des « clusters » EUREKA, initiatives de coopération intergouvernementale permettant de focaliser le soutien à la R&D sur un petit nombre de priorités de politique industrielle, pouvaient jusqu’à présent être financés par le FCE. Dans le cadre de la refonte des dispositifs de soutien à l’innovation, décidée suite à la remise du rapport de la mission confiée à MM. Distinguin, Dubertret, Lewiner et Stéphan, le gouvernement a décidé, à partir de 2019, de limiter au plan Nano 2022 le soutien direct aux projets d’innovation par le FCE. Par ailleurs, dans un objectif de simplification et de meilleure lisibilité du paysage des aides à l’innovation, l’ensemble des financements soutenant les projets collaboratifs de R&D (FUI, projets structurants pour la compétitivité (PSPC)), sont à compter de 2019 regroupés dans une enveloppe unique au sein du programme d’Investissements d’avenir (PIA), l’appel à projet FUI étant renommé PSPC Régions. Les partenaires français des projets des « clusters » EUREKA pourront s’inscrire dans ce nouveau dispositif, si ces projets ne s’inscrivent pas dans le cadre d’un plan disposant d’un financement national spécifique, tel que Nano2022.
 
 Depuis 2019, l’intervention directe du FCE est limitée au seul plan Nano 2022, volet national d’un grand projet européen de soutien à la filière nanoélectronique. Le plan Nano 2022 prévoit le soutien aux activités de R&D des acteurs de la filière, mais également aux travaux de déploiement industriel, et constitue à ce titre un levier stratégique pour aider la filière à se développer et à ancrer sa production en France et en Europe. Le projet vise à adresser les besoins des marchés de l’automobile, des objets connectés, du spatial et de la sécurité, contribuant ainsi également à l’innovation dans ces secteurs. Les contributions françaises sont pilotées par 7 industriels chefs de file, dont STMicroelectronics et SOITEC. Elles regroupent une soixantaine de partenaires incluant d’autres industriels de la filière, dont de nombreuses PME, mais aussi des laboratoires tels que le CEA (commissariat français à l'Énergie atomique) LETI (Laboratoire d'électronique et de technologie de l'information), ainsi que des industriels des filières avales. Une partie significative du financement du soutien de l’État au programme Nano 2022 sera apporté par les crédits du programme d’investissements d’avenir et du fonds pour l’innovation et l’industrie via un fonds de concours rattaché au programme 192.
 
-• Les projets de recherche et développement (R&D) des 56 pôles de compétitivité (FUI, 0,9 M€ d’AE et 64,1 M€ de CP en LFI 2020)
+- Les projets de recherche et développement (R&D) des 56 pôles de compétitivité (FUI, 0,9 M€ d’AE et 64,1 M€ de CP en LFI 2020)
 
 Des efforts importants ont été déployés par les pôles afin de favoriser la croissance des PME et constituer un environnement favorable à leur développement, par exemple dans le domaine de l’ouverture à l’international et de la mise en relation avec des financeurs privés. Les résultats des appels à projets du FUI rendent également compte d’une implication croissante des PME. Au dernier appel à projets (FUI 25), 77 % des projets retenus au FUI étaient portés par des PME ou des ETI. En moyenne, les PME/ETI représentent 48 % des membres des consortiums, les grandes entreprises 16 % et les établissements de recherche 25 %.
 
@@ -920,7 +943,8 @@ Le réseau de la Direction générale des Finances publiques (DGFiP) contribue l
 
 Dans le cadre de ses missions économiques et financières, l’action de la DGFiP a pour objectif de venir au soutien des entreprises en difficulté. Elle est exercée dans chaque département, principalement à travers :
 
-• les commissions des chefs des services financiers et des représentants des organismes de recouvrement des cotisations de sécurité sociale et de l’assurance-chômage (CCSF), dont le directeur départemental des finances publiques (DDFiP) assure la présidence ; • les comités d’examen des problèmes de financement des entreprises (CODEFI), dont le DDFiP assure la vice-présidence.
+- les commissions des chefs des services financiers et des représentants des organismes de recouvrement des cotisations de sécurité sociale et de l’assurance-chômage (CCSF), dont le directeur départemental des finances publiques (DDFiP) assure la présidence ;
+- les comités d’examen des problèmes de financement des entreprises (CODEFI), dont le DDFiP assure la vice-présidence.
 
 La direction départementale des finances publiques assure le secrétariat permanent de ces instances.
 
@@ -930,11 +954,16 @@ Les services économiques locaux de la DGFiP, notamment par l’intermédiaire d
 
 Cette action se décline principalement sur deux axes :
 
-• l’accueil et l’orientation des entreprises, la détection de leurs difficultés, ainsi que la médiation auprès de leurs partenaires, afin de régler leurs difficultés et dégager des solutions de redressement : le CODEFI ; • un appui aux entreprises en difficulté dans le cadre du règlement des dettes fiscales et sociales : la CCSF.
+- l’accueil et l’orientation des entreprises, la détection de leurs difficultés, ainsi que la médiation auprès de leurs partenaires, afin de régler leurs difficultés et dégager des solutions de redressement : le CODEFI ;
+- un appui aux entreprises en difficulté dans le cadre du règlement des dettes fiscales et sociales : la CCSF.
 
 Malgré une légère diminution de l'activité, l’action du réseau de la DGFiP est restée soutenue dans le domaine du traitement conjoncturel des difficultés des entreprises. Au titre de l’année 2019, les CCSF ont accordé 2 217 plans d’étalement de dettes publiques échelonnés en moyenne sur 21 mois, principalement aux PME (47 %) et aux microentreprises (50 %). Le montant moyen du passif fiscal et social par entreprise s'établit à près de 276 170 € :
 
-• nombre de plans d’apurement accordés par les CCSF : 2 217 ; • nombre de plans d’apurement en cours d’exécution au 31 décembre 2019 : 2 046 ; • montant cumulé des dettes publiques prises en charge : 5,65 M € ; • montant cumulé des mensualités accordées aux bénéficiaires : 26,74 M€ ; • montant moyen par dossier des mensualités accordées aux entreprises : 13 066 €.
+- nombre de plans d’apurement accordés par les CCSF : 2 217 ;
+- nombre de plans d’apurement en cours d’exécution au 31 décembre 2019 : 2 046 ;
+- montant cumulé des dettes publiques prises en charge : 5,65 M € ;
+- montant cumulé des mensualités accordées aux bénéficiaires : 26,74 M€ ;
+- montant moyen par dossier des mensualités accordées aux entreprises : 13 066 €.
 
 L’action de ces commissions a également permis de rassurer les acteurs économiques locaux et de favoriser l’octroi de prêts bancaires aux très petites entreprises (TPE) et aux PME.
 
@@ -943,11 +972,11 @@ L’action de ces commissions a également permis de rassurer les acteurs écono
 <!-- p. 36 -->
 <!-- entete-page: 36 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
-#### ■ L’aide à la création ou au développement des entreprises
+#### L’aide à la création ou au développement des entreprises
 
 Par l’intermédiaire de ses divisions chargées de l’expertise et de l’action économiques et financières, au sein des directions régionales et départementales des finances publiques, le réseau de la DGFiP a délivré, en 2019, 2861 avis économiques et financiers aux ordonnateurs publics, dans le cadre de commissions qui apportent un soutien aux entreprises et aux acteurs de la vie économique locale.
 
-#### ■ La DGFIP face aux situations d’urgence
+#### La DGFIP face aux situations d’urgence
 
 Les services de la DGFiP ont été pleinement mobilisés en 2019 pour soutenir les entreprises impactées par le mouvement des « gilets jaunes » et le mouvement social de fin d’année. Ainsi, 2 975 entreprises ayant subi les conséquences économiques et financières de ces mouvements ont bénéficié de mesures de soutien mises en œuvre par le réseau de la DGFiP Les mesures de soutien ont été principalement accordées par les SIE (2 665) et par les CCSF (304).
 
@@ -976,7 +1005,7 @@ Globalement, le délai moyen de paiement a été de 5,5 mois, avec un écart imp
 *A partir de 2020, le financement du prix PEPITE est pris en charge par la DGESIP sur le P 150.
 <!-- /tableau -->
 
-#### ■ Programme 172 – Recherches scientifiques et technologiques pluridisciplinaires
+- Programme 172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 #### Le dispositif CIFRE
 
@@ -986,7 +1015,9 @@ Le dispositif CIFRE permet à l’entreprise de bénéficier d’une aide financ
 
 Les CIFRE associent trois partenaires :
 
-• une entreprise, qui confie à un doctorant un travail de recherche objet de sa thèse ; • un laboratoire de recherche, extérieur à l’entreprise, qui assure l’encadrement scientifique du doctorant ; • un doctorant, titulaire d’un diplôme conférant le grade de master.
+- une entreprise, qui confie à un doctorant un travail de recherche objet de sa thèse ;
+- un laboratoire de recherche, extérieur à l’entreprise, qui assure l’encadrement scientifique du doctorant ;
+- un doctorant, titulaire d’un diplôme conférant le grade de master.
 
 Depuis 2006, les associations et les collectivités territoriales agissant dans le cadre d’une action publique ou sociétale sont éligibles au dispositif CIFRE.
 
@@ -1015,13 +1046,17 @@ En 2021, la hausse des crédits de 3,4 M€ doit permettre de financer 100 conve
 
 Lancé en 1999 par le ministère en charge de la recherche dans la dynamique de la loi sur la recherche et l’innovation, le concours d’innovation i-Lab a été mis en place dans le double objectif de :
 
-• détecter et faire émerger des projets de création d’entreprises s’appuyant sur des technologies innovantes ; • favoriser le transfert des résultats de la recherche vers les entreprises.
+- détecter et faire émerger des projets de création d’entreprises s’appuyant sur des technologies innovantes ;
+- favoriser le transfert des résultats de la recherche vers les entreprises.
 
 Il s’adresse à des porteurs de projets de technologies innovantes, tous secteurs confondus, afin de les aider à finaliser le produit, procédé ou service innovant à l’origine de leur projet de création d’entreprises. Le concours intervient dans la phase dite d’amorçage. Il s’agit d’un dispositif unique dans la mesure où il est le seul dispositif de soutien à la création d’entreprises qui intervient en subvention et sans condition de fonds propres.
 
 En 22 éditions, le concours a rempli ses objectifs pour devenir une pièce majeure du dispositif national de soutien à l’innovation technologique. Ainsi, de 1999 à 2020, il a :
 
-• mobilisé 470 M€ de financements publics ; • enregistré 23 008 candidatures et récompensé 3 560 lauréats ; • permis la création de 2 081 entreprises de technologies innovantes, caractérisées par un taux de survie élevé : 63 % des entreprises étaient en activité en 2019 ; • près de 50 % de ces entreprises sont issues de la recherche publique, avec une nette progression ces dernières années. En 2020, cette part atteint 59 %, ce qui est en cohérence avec l’objectif poursuivi par le concours de favoriser le transfert de technologies issues de la recherche publique par la création d’entreprises innovantes. Un tiers des projets a été mûri dans une société d’accélération du transfert de technologies (SATT) et plus de 50 % des projets sont accompagnés par un incubateur public.
+- mobilisé 470 M€ de financements publics ;
+- enregistré 23 008 candidatures et récompensé 3 560 lauréats ;
+- permis la création de 2 081 entreprises de technologies innovantes, caractérisées par un taux de survie élevé : 63 % des entreprises étaient en activité en 2019 ;
+- près de 50 % de ces entreprises sont issues de la recherche publique, avec une nette progression ces dernières années. En 2020, cette part atteint 59 %, ce qui est en cohérence avec l’objectif poursuivi par le concours de favoriser le transfert de technologies issues de la recherche publique par la création d’entreprises innovantes. Un tiers des projets a été mûri dans une société d’accélération du transfert de technologies (SATT) et plus de 50 % des projets sont accompagnés par un incubateur public.
 
 Depuis 2014, le concours attribue également des Grands Prix dont les projets s’inscrivent dans l’un des dix grands défis sociétaux définis par l’agenda stratégique France Europe 2020 : Gestion sobre des ressources et adaptation au changement climatique ; Énergie, propre, sûre et efficace ; Stimuler le renouveau industriel ; Santé et bien-être ; Sécurité alimentaire et défi démographique ; Transports et systèmes urbains durables ; Société de l’information et de la communication ; Sociétés innovantes, intégrantes et adaptatives ; Une ambition spatiale pour l’Europe ; Liberté et sécurité de l’Europe, de ces citoyens et de ses résidents.
 
@@ -1062,7 +1097,7 @@ Le programme 102 participe à l’effort financier en faveur des PME de façon i
 
 Le programme 103 participe à l’effort financier en faveur des PME de façon directe ou indirecte par le financem ent de diverses mesures, en particulier :
 
-#### ■ Le dispositif de l’activité partielle
+#### Le dispositif de l’activité partielle
 
 Depuis 2016, elle a notamment été mobilisée par différents secteurs : l'agriculture du fait de la grippe aviaire en 2016 et 2017, le BTP face à la pénurie de carburant en 2016, les petites entreprises des îles de Saint Martin et de Saint Barthélémy, tous secteurs d'activité confondus, à la suite des conséquences de l'ouragan Irma puis du cyclone Maria en 2018 et 2019, ainsi qu’au profit des commerces à l’occasion du mouvement dit des "gilets jaunes".
 
@@ -1075,7 +1110,7 @@ L’augmentation du taux d’allocation d’activité partielle a eu pour object
 
 En parallèle, du fait des conséquences durables de la crise épidémique et économique, un dispositif spécifique d’activité partielle dit « activité partielle de longue durée » (APLD) pour les employeurs confrontés à une réduction d'activité durable a été mis en place par la loi du 17 juin 2020 relative à diverses dispositions liées à la crise sanitaire.
 
-#### ■ L’appui aux filières, aux branches et aux entreprises
+#### L’appui aux filières, aux branches et aux entreprises
 
 Les directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE) et les directions des entreprises, de la concurrence, de la consommation, du travail et de l’emploi en outre-mer (DIECCTE), services déconcentrés du ministère chargé de l’emploi, disposent d’une enveloppe budgétaire leur permettant de mettre en œuvre une offre de services RH à destination des TPE et des PME. Cette offre de service accompagne les conséquences des mutations économiques sur les emplois et les compétences via des plans d’actions à l’échelle des filières/branches professionnelles et des entreprises et de leurs salariés. Elle permet par ailleurs aux DIRECCTE d’accompagner les entreprises pour développer l’attractivité de certains métiers en tension et répondre en partie à la problématique de leurs difficultés de recrutement, prégnante aujourd’hui.
 
@@ -1085,7 +1120,10 @@ Ces outils viennent compléter les actions conduites dans le cadre du Plan d’i
 
 L’offre de services regroupe ainsi différents dispositifs que les DIRECCTE mobilisent et articulent au regard des besoins et priorités territoriales :
 
-• les engagements de développement de l’emploi et des compétences (EDEC), conclus entre l’État et les branches professionnelles et dont l’objectif est d’anticiper les effets sur l’emploi des mutations économiques, de prévenir les risques d’inadaptation à l’emploi des actifs occupés et de répondre aux besoins de développement des compétences des salariés. Une partie de ces EDEC sont financés par une enveloppe dédiée des CPER. Des EDEC peuvent également être conclus entre l’État et des branches professionnelles au niveau national, avec des crédits gérés directement par la DGEFP. Ils peuvent également prévoir des mesures d’accompagnement spécifiques à destination des TPE-PME ; • un dispositif de conseil en ressources humaines ciblé permettant aux DIRECCTE, en partenariat avec les Opérateurs de compétences présents sur le territoire de cofinancer une prestation de conseil, afin de faciliter l’élaboration et la mise en œuvre par les TPE PME de leur stratégie RH ; • Face à la crise sanitaire ce dispositif a été renforcée de façon à doter les PME d’un accompagnement renforcé en matière de gestion des ressources humaines pour réorganiser le travail, aménager le retour des salariés, adapter les emplois et les compétences au contexte économique, renforcer le dialogue social et sécuriser au mieux les employeurs et les salariés pendant cette période afin de maintenir l’emploi ; • des conventions de formation et d’adaptation du Fonds national pour l’emploi. Le « FNE-Formation » peut être mobilisable soit dans le cadre d’une opération individuelle (convention avec une entreprise), soit dans le cadre d’une opération collective (convention avec un groupement d’employeur ou un OPCA, souvent en complémentarité d’un EDEC).
+- les engagements de développement de l’emploi et des compétences (EDEC), conclus entre l’État et les branches professionnelles et dont l’objectif est d’anticiper les effets sur l’emploi des mutations économiques, de prévenir les risques d’inadaptation à l’emploi des actifs occupés et de répondre aux besoins de développement des compétences des salariés. Une partie de ces EDEC sont financés par une enveloppe dédiée des CPER. Des EDEC peuvent également être conclus entre l’État et des branches professionnelles au niveau national, avec des crédits gérés directement par la DGEFP. Ils peuvent également prévoir des mesures d’accompagnement spécifiques à destination des TPE-PME ;
+- un dispositif de conseil en ressources humaines ciblé permettant aux DIRECCTE, en partenariat avec les Opérateurs de compétences présents sur le territoire de cofinancer une prestation de conseil, afin de faciliter l’élaboration et la mise en œuvre par les TPE PME de leur stratégie RH ;
+- Face à la crise sanitaire ce dispositif a été renforcée de façon à doter les PME d’un accompagnement renforcé en matière de gestion des ressources humaines pour réorganiser le travail, aménager le retour des salariés, adapter les emplois et les compétences au contexte économique, renforcer le dialogue social et sécuriser au mieux les employeurs et les salariés pendant cette période afin de maintenir l’emploi ;
+- des conventions de formation et d’adaptation du Fonds national pour l’emploi. Le « FNE-Formation » peut être mobilisable soit dans le cadre d’une opération individuelle (convention avec une entreprise), soit dans le cadre d’une opération collective (convention avec un groupement d’employeur ou un OPCA, souvent en complémentarité d’un EDEC).
 
 Les démarches en faveur du développement des compétences et les PME étant au cœur de la relance dans l’après crise, le dispositif de FNE-Formation a été renforcé de manière temporaire afin de répondre aux besoins des entreprises en activité partielle par la prise en charge des coûts pédagogiques. Le FNE-Formation intervient désormais auprès des entreprises placées en activité partielle et celles placées en activité partielle de longue durée.
 
@@ -1094,9 +1132,10 @@ Les démarches en faveur du développement des compétences et les PME étant au
 
 Enfin, de manière exceptionnelle, l’État peut également financer :
 
-• des cellules de reclassement permettant l’accompagnement de salariés licenciés pour motif économique ; • des dispositifs d’accompagnement renforcé (DAR) permettant à l’État d’intervenir en réponse à une situation d’urgence sociale dans des entreprises en redressement ou en liquidation judiciaire qui mettent en œuvre des licenciements collectifs de grande ampleur (plus de 500 salariés).
+- des cellules de reclassement permettant l’accompagnement de salariés licenciés pour motif économique ;
+- des dispositifs d’accompagnement renforcé (DAR) permettant à l’État d’intervenir en réponse à une situation d’urgence sociale dans des entreprises en redressement ou en liquidation judiciaire qui mettent en œuvre des licenciements collectifs de grande ampleur (plus de 500 salariés).
 
-#### ■ Les emplois francs
+#### Les emplois francs
 
 Le dispositif des emplois francs a été conçu comme une réponse innovante aux barrières à l’emploi que rencontrent de nombreux habitants des quartiers prioritaires de la politique de la ville (QPV). Les travaux académiques montrent en effet qu’à diplôme, âge et parcours équivalents, il est plus difficile d’accéder à un emploi lorsque l’on habite certains quartiers difficiles.  En effet, parce qu’il s’agit d’une aide bénéficiant aux résidents d’un territoire, et non pas aux employeurs établis sur ce territoire, les emplois francs permettent d’encourager la mobilité professionnelle sur l’ensemble d’un bassin d’emploi et non au sein des seuls quartiers visés.
 
@@ -1104,13 +1143,13 @@ Ainsi, une entreprise ou une association, où qu’elle soit située sur le terr
 
 Introduit par l’article 175 de la loi de finances pour 2018, sous la forme d’une expérimentation courant du 1er avril 2018 au 31 décembre 2019, le dispositif des emplois francs a vu son périmètre géographique initial étendu une première fois par un arrêté du 22 mars 2019. Le décret du 26 décembre 2019 a ensuite généralisé le dispositif à l’ensemble des QPV du territoire national à compter du 1er janvier 2020.
 
-#### ■ L’aide unique pour les employeurs d’apprentis
+#### L’aide unique pour les employeurs d’apprentis
 
 Créée par la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel et mise en place au 1er janvier 2019, l’aide unique pour les employeurs d’apprentis remplace quatre dispositifs d’aide aux employeurs d’apprentis (crédit d’impôt apprentissage, prime à l’apprentissage, aide au recrutement d’un apprenti supplémentaire, aide TPE-Jeunes apprentis).
 
 Elle s’adresse aux employeurs d’apprentis préparant un diplôme ou un titre à finalité professionnelle équivalant au plus au baccalauréat dans une entreprise de moins de 250 salariés.
 
-#### ■ Les exonérations de cotisations sociales en faveur de l’alternance
+- Les exonérations de cotisations sociales en faveur de l’alternance
 
 A la suite du renforcement des allègements généraux de cotisations sociales, les exonérations spécifiques de cotisations sociales patronales dont bénéficiaient les contrats de professionnalisation ainsi que les employeurs privés d’apprentis ont été supprimées au 1er janvier 2019, au profit des allègements généraux devenus globalement plus avantageux. Ces allègements généraux sont compensés à la Sécurité sociale par voie fiscale.
 
@@ -1121,21 +1160,23 @@ Enfin, l’exonération de cotisations salariales dont bénéficiaient les appre
 <!-- p. 43 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 43 -->
 
-#### ■ L’exonération relative aux zones de revitalisations rurales (ZRR/ZRR OIG)
+- L’exonération relative aux zones de revitalisations rurales (ZRR/ZRR OIG)
 
 Cette exonération de cotisations patronales dans les zones de revitalisation rurale porte sur les cotisations patronales de sécurité sociale hors cotisations d’accidents du travail. Dégressive, elle bénéficie aux entreprises de moins de 50 salariés versant des rémunérations à des salariés embauchés dans un établissement situé en zone de revitalisation rurale.
 
-#### ■ Le Fonds de cohésion sociale (FCS)
+#### Le Fonds de cohésion sociale (FCS)
 
 Créé par l’article 80 de la loi n° 2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale, le FCS a pour objet de   « garantir à des fins sociales des prêts à des personnes physiques ou morales et des prêts à des chômeurs ou titulaires des minimas sociaux créant leur entreprise » dans le but de faciliter l’accès au crédit bancaire des publics en difficulté. La gestion du fonds est confiée à Bpifrance qui a pris la suite de la Caisse des dépôts depuis le 1er janvier 2020.
 
 Les crédits prévus en PLF 2021 sont destinés à garantir des prêts à des fins sociales à :
 
-• des entreprises créées, reprises ou développées par des publics en difficulté, demandeurs d’emploi de longue durée, bénéficiaires de minima sociaux, personnes en situation de handicap, publics résidant sur des territoires fragiles, etc… ; • des structures de l’économie sociale et solidaire, notamment celles qui participent à l’emploi de personnes en difficulté telles que les structures d’insertion par l’activité économique et les entreprises adaptées ; • des particuliers victimes de phénomènes d’exclusion bancaire qui sollicitent un prêt nécessaire au financement d’un projet personnel notamment en lien avec une démarche d’accès ou de retour à l’emploi.
+- des entreprises créées, reprises ou développées par des publics en difficulté, demandeurs d’emploi de longue durée, bénéficiaires de minima sociaux, personnes en situation de handicap, publics résidant sur des territoires fragiles, etc… ;
+- des structures de l’économie sociale et solidaire, notamment celles qui participent à l’emploi de personnes en difficulté telles que les structures d’insertion par l’activité économique et les entreprises adaptées ;
+- des particuliers victimes de phénomènes d’exclusion bancaire qui sollicitent un prêt nécessaire au financement d’un projet personnel notamment en lien avec une démarche d’accès ou de retour à l’emploi.
 
 #### Programme 111 - Amélioration de la qualité de l'emploi et des relations du travail
 
-#### ■ L’Agence nationale pour l’amélioration des conditions de travail (ANACT)
+- L’Agence nationale pour l’amélioration des conditions de travail (ANACT)
 
 L’Agence nationale pour l’amélioration des conditions de travail a pour vocation de fournir à l’ensemble des acteurs des entreprises, des associations et des administrations publiques des méthodes et outils pour améliorer les conditions de travail en agissant sur l’organisation et les relations sociales.
 
@@ -1145,7 +1186,7 @@ Le réseau Anact-Aract promeut des démarches d’amélioration des conditions d
 
 Pour cela, l’agence se donne comme priorités notamment de :
 
-• Promouvoir le travail comme facteur de performance et de santé
+- Promouvoir le travail comme facteur de performance et de santé
 
 Et à ce titre :
 
@@ -1156,13 +1197,13 @@ Et à ce titre :
 <!-- p. 44 -->
 <!-- entete-page: 44 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
-• Favoriser un dialogue social de qualité en aidant les entreprises
+- Favoriser un dialogue social de qualité en aidant les entreprises
 
 - à s’approprier le nouveau cadre du dialogue social ;
 
 - à enrichir leurs négociations par la prise en compte des enjeux de conditions de travail.
 
-• Accompagner les mutations en menant des projets sur les thèmes suivants :
+- Accompagner les mutations en menant des projets sur les thèmes suivants :
 
 - transformations numériques ;
 
@@ -1172,19 +1213,22 @@ Et à ce titre :
 
 Par ailleurs, sur ces différents sujets, l’Anact soutient une approche intégrée de l’égalité professionnelle en invitant les entreprises à prendre en compte cette dimension de façon transversale dans les démarches de santé et de qualité de vie au travail, ainsi que dans les projets en matière de dialogue social et d’accompagnement des transformations.
 
-#### ■ Le réseau des associations régionales pour l’amélioration des conditions de travail (Aract)
+- Le réseau des associations régionales pour l’amélioration des conditions de travail (Aract)
 
 Chaque année, les financements alloués par les DIRECCTE (et DIECCTE) aux ARACT, que ce soit au titre du programme 103 ou du programme 111 dans le cadre d’appel à projets, permettent de mobiliser l’expertise et les méthodes des associations sur une large palette de projets à la convergence des problématiques du travail et de l’emploi.  En effet, l’amélioration des conditions de travail constitue un levier, non seulement pour le bien-être des salariés mais également pour l’attractivité des emplois et des territoires et pour la performance des entreprises.
 
 Les DIRECCTE contractualisent ainsi des partenariats avec les ARACT sur les thématiques identifiées comme prioritaires par le réseau Anact-Aract telles que : la mise en œuvre du 3e plan santé au travail, l’accompagnement des TPE-PME à la conduite d’un dialogue social de qualité, la promotion de l’égalité professionnelle au sein des organisations de travail, sensibilisation sur les enjeux de transformations du travail liées au numérique et sur les problématiques de qualité de l’emploi, de développement des compétences et de performance des entreprises.
 
-#### ■ Le Fonds pour l’amélioration des conditions de travail (FACT)
+- Le Fonds pour l’amélioration des conditions de travail (FACT)
 
 La direction générale du travail (DGT) a confié la gestion de ce dispositif à l’Agence nationale pour l’amélioration des conditions de travail (ANACT), opérateur de l’État sous sa tutelle. Les modalités régissant ce dispositif sont prévues à l’article R. 4642-10 du code du travail et par l’arrêté du 22 octobre 2015.
 
 Le fonds a pour objet de promouvoir et de soutenir, au moyen d’une aide financière versée sous forme de subvention, des projets innovants ou des expérimentations sur le champ de l’amélioration des conditions de travail et portant sur :
 
-• la qualité de vie au travail ; • la  prévention de la pénibilité pour favoriser le maintien en emploi et la qualité des parcours professionnels ; • la prévention des risques professionnels ; • le management du travail.
+- la qualité de vie au travail ;
+- la prévention de la pénibilité pour favoriser le maintien en emploi et la qualité des parcours professionnels ;
+- la prévention des risques professionnels ;
+- le management du travail.
 
 Sur la base des priorités annuelles d’affectation du FACT décidées entre la DGT et l’ANACT, des appels à projet sont organisés par l’ANACT afin de recueillir les demandes d’aide financière des porteurs de projets. Chaque appel à projets renvoie à un objet spécifique et à des critères de sélection définis en lien avec la thématique ou la problématique prioritaire retenue, des secteurs d’activités ou publics prioritairement visés. Toutes les informations sont disponibles sur le site de l’agence dédié au FACT.
 
@@ -1195,11 +1239,17 @@ Ces projets doivent mobiliser une stratégie d’actions qui s’inscrit dans le
 
 Pour information, les appels à projets lancés entre 2017 et 2019 sont les suivants :
 
-• Innovations organisationnelles et managériales (2017) ; • Dialogue social, territoire et conditions de travail (2017) ; • Agir en faveur de l’égalité professionnelle et de la mixité (2018) ; • Aider les entreprises à développer des stratégies d’actions en faveur du maintien en emploi des personnes fragilisées par des problèmes de santé (2018) ; • Faire du CSE (Comité social d’entreprise) un levier d’amélioration des conditions de travail et de la qualité du dialogue social (2019) ; • Les conditions de travail : un levier pour agir sur les difficultés de recrutements et problèmes d’attractivités de certains secteurs, métiers, entreprises (2019).
+- Innovations organisationnelles et managériales (2017) ;
+- Dialogue social, territoire et conditions de travail (2017) ;
+- Agir en faveur de l’égalité professionnelle et de la mixité (2018) ;
+- Aider les entreprises à développer des stratégies d’actions en faveur du maintien en emploi des personnes fragilisées par des problèmes de santé (2018) ;
+- Faire du CSE (Comité social d’entreprise) un levier d’amélioration des conditions de travail et de la qualité du dialogue social (2019) ;
+- Les conditions de travail : un levier pour agir sur les difficultés de recrutements et problèmes d’attractivités de certains secteurs, métiers, entreprises (2019).
 
 Pour 2020, sont programmés deux nouveaux appels à projets :
 
-• Le premier appel d’offres 2020 relatif à « La transformation numérique concertée » a été lancé pour une date limite de dépôt des dossiers de financement le 5 juin ; • Le deuxième appel d’offres relatif à « La prévention de la désinsertion professionnelle des seniors » sera lancé à l’automne 2020.
+- Le premier appel d’offres 2020 relatif à « La transformation numérique concertée » a été lancé pour une date limite de dépôt des dossiers de financement le 5 juin ;
+- Le deuxième appel d’offres relatif à « La prévention de la désinsertion professionnelle des seniors » sera lancé à l’automne 2020.
 
 Par ailleurs, la crise sanitaire a conduit l’ANACT à programmer un troisième appel d’offres relatif à « La sortie de crise et la reprise d’activité », en y consacrant les moyens financiers prévus pour le « hors appel d’offres », ainsi que le solde des moyens non utilisés au titre des 2 autres appels d’offres soit une enveloppe dégagée entre 0,8 M€ et 1 M€.
 
@@ -1226,7 +1276,7 @@ Par ses enjeux et ses objectifs, la politique des droits des femmes et de l’é
 
 Pour faire suite à la crise sanitaire et aux actions mises en place dans ce contexte en 2020, les moyens du programme 137 devraient être fortement augmentés en 2021 : +11,3 M€ par rapport à la LFI 2020, soit un budget de 41,5 M€. Cette hausse des moyens vise au renforcement significatif des moyens attribués à la lutte contre les violences faites aux femmes, ainsi qu’à l’égalité professionnelle et la création d'entreprise par les femmes.
 
-#### ■ La promotion de la création d’entreprises par les femmes
+#### La promotion de la création d’entreprises par les femmes
 
 Les crédits de la mission « Solidarité, insertion et égalité des chances » (programme 137 « Égalité entre les femmes et les hommes ») en faveur des PME visent notamment à encourager et favoriser l’entrepreneuriat au féminin.
 
@@ -1234,7 +1284,8 @@ L’objectif est de faire progresser à hauteur de 40 % le pourcentage de femmes
 
 Un accord-cadre a été signé en octobre 2017 entre l’État, la Caisse des dépôts et consignations (puis BPI France après transfert des compétences sur ce champ en 2019) et deux réseaux bancaires (BNP Paribas, Caisses d’épargne) avec pour objectif de permettre aux régions de poursuivre la dynamique positive des plans d’actions régionaux (PAR) via notamment deux nouveaux axes :
 
-• l’accompagnement post-création des femmes créatrices d’entreprises ou reprenant une entreprise ; • le développement des actions dans les territoires fragiles et auprès des publics jeunes.
+- l’accompagnement post-création des femmes créatrices d’entreprises ou reprenant une entreprise ;
+- le développement des actions dans les territoires fragiles et auprès des publics jeunes.
 
 Dans le cadre des plans d’actions régionaux, sont notamment mises en place des actions visant à développer le mentorat, l’accompagnement et les réseaux de femmes entrepreneures ; à organiser des rencontres entre professionnels et femmes entrepreneures au niveau territorial ; à sensibiliser les acteurs bancaires aux outils financiers spécifiques à l’entrepreneuriat des femmes ; à faciliter le passage à l’entrepreneuriat des femmes dans les territoires fragiles ; à développer la sensibilisation des jeunes sur la création et la reprise d’entreprise par les femmes ; à sensibiliser les prescripteurs en contact avec le public.
 
@@ -1296,13 +1347,16 @@ Sur l’axe « Soutien », le plan « Action PME » est mis en œuvre conformém
 
 « Action PME » comporte vingt-et-un engagements qui couvrent aussi bien le domaine de l’armement (acquisition des équipements, maintien en condition opérationnelle) que celui du soutien (soutien de l’homme, énergie, infrastructure, santé, numérique, etc.). Il mobilise l’ensemble des directions et services du ministère des armées et ses partenaires autour de trois axes : un ministère des armées accessible et à l’écoute des PME et ETI, acteur de leur développement et moteur de succès collectifs :
 
-• il constitue l'engagement renforcé du ministère des armées en faveur des PME et des ETI pour relever ensemble le défi de la réactivité et de l'adaptation aux nouvelles menaces ; • il prévoit des approches innovantes et des mesures concrètes pour soutenir et expérimenter plus rapidement les innovations des PME et ETI, faciliter leur accès aux marchés du ministère des armées et accompagner leur développement sur le long terme ; • il traduit la volonté du ministère des armées d'étendre la mobilisation des acteurs du monde de la défense et de renforcer les liens avec le monde civil pour fédérer les initiatives et favoriser les succès collectifs.
+- il constitue l'engagement renforcé du ministère des armées en faveur des PME et des ETI pour relever ensemble le défi de la réactivité et de l'adaptation aux nouvelles menaces ;
+- il prévoit des approches innovantes et des mesures concrètes pour soutenir et expérimenter plus rapidement les innovations des PME et ETI, faciliter leur accès aux marchés du ministère des armées et accompagner leur développement sur le long terme ;
+- il traduit la volonté du ministère des armées d'étendre la mobilisation des acteurs du monde de la défense et de renforcer les liens avec le monde civil pour fédérer les initiatives et favoriser les succès collectifs.
 
 Des actions spécifiques en faveur des PME du secteur de la défense bénéficient également d’un financement destiné à favoriser leur implication dans la conception et la réalisation des systèmes d’armes, tout comme leur capacité de développement au travers des opportunités offertes par l’export.
 
 Le volet développement industriel concerne les crédits « Actions en faveur des PME-PMI ». Le développement de technologies innovantes par des PME françaises contribue à la sécurité d’approvisionnement du ministère et à la compétitivité des offres des industriels pour la réalisation des systèmes d’armes. Ces actions PME se déclinent en faveur des PME stratégiques :
 
-• à l’échelon national, subventions à des associations regroupant des entreprises pour que des actions soient conduites auprès de leurs membres ; • à l’échelon régional, contributions financières à des actions collectives impliquant des PME ayant des activités intéressant la Défense.
+- à l’échelon national, subventions à des associations regroupant des entreprises pour que des actions soient conduites auprès de leurs membres ;
+- à l’échelon régional, contributions financières à des actions collectives impliquant des PME ayant des activités intéressant la Défense.
 
 En 2019, les actions en cours ont été poursuivies ou complétées, notamment avec l’association EDEN, l’association Pacte PME et la fondation Agissons Pour l’Emploi (APE), les agences de développement des régions Nouvelle Aquitaine, Bretagne et Provence-Alpes-Côte-D’azur, et la chambre de commerce et d’industrie de la région Ile-de-France.
 
@@ -1387,7 +1441,13 @@ Dans le domaine du théâtre, le programme subventionne 38 centres dramatiques n
 
 En 2019, le ministère de la culture a financé à hauteur de 3,65 M€ à l’ASTP ayant pour objet la gestion d’un fonds de soutien au théâtre privé en vue de soutenir la création théâtrale, la production de spectacles d’art dramatique, lyrique, dans le cadre de :
 
-• l’aide à l’exploitation de spectacles (garantie de déficit) ; • l’aide à la création (sous forme de garantie de déficit) ; • du soutien à la production et à la diffusion (par le biais de droits à reversements) ; • l’aide à la reprise de salles (destinée à permettre à un entrepreneur de compléter son plan de financement - aide remboursable sur 5 ans sans frais) ; • l’aide à l’équipement des théâtres fixes (en vue notamment de moderniser leur équipement de billetterie) ; • l’aide sur fonds d’intervention (aide de trésorerie à un établissement connaissant des difficultés financières temporaires. Aide remboursable sur 5 ans sans frais) ; • les actions d’intérêt générales.
+- l’aide à l’exploitation de spectacles (garantie de déficit) ;
+- l’aide à la création (sous forme de garantie de déficit) ;
+- du soutien à la production et à la diffusion (par le biais de droits à reversements) ;
+- l’aide à la reprise de salles (destinée à permettre à un entrepreneur de compléter son plan de financement - aide remboursable sur 5 ans sans frais) ;
+- l’aide à l’équipement des théâtres fixes (en vue notamment de moderniser leur équipement de billetterie) ;
+- l’aide sur fonds d’intervention (aide de trésorerie à un établissement connaissant des difficultés financières temporaires. Aide remboursable sur 5 ans sans frais) ;
+- les actions d’intérêt générales.
 
 Dans le domaine de la danse, les 19 centres chorégraphiques nationaux (CCN) ont employé en 2017 près de 365 salariés (ETP4) dont près de 90 % en CDI, ainsi que 129 intermittents (ETP). Les 12 centres de développement chorégraphique nationaux (CDCN) ont employé quant à eux 98 salariés (ETP) et 42 intermittents (ETP). Les CCN et CDCN jouent aussi un rôle important dans l’accueil de compagnies chorégraphiques professionnelles en résidence et organisent des temps forts ou des festivals.
 
@@ -1410,7 +1470,7 @@ Le ministère a également coordonné avec le ministère chargé de l’industri
 
 Enfin, en 2019 et 2020, le ministère a coordonné, avec le ministère de l’Economie et des Finances, la politique en faveur des métiers d’art et du patrimoine vivant, en mettant en œuvre des mesures de préservation du patrimoine immatériel des entreprises et la transmission des savoir-faire d’excellence, comme le dispositif des Maîtres d’art et de leurs élèves placés en gestion à l’Institut national des métiers d’art, future Agence française des métiers d’art et du patrimoine vivant. Il y a actuellement 15 binômes en cours de transmission.
 
-#### ■ Programme 175 – Patrimoines
+#### Programme 175 – Patrimoines
 
 Le programme 175 « Patrimoines » soutient les PME essentiellement dans le secteur du patrimoine monumental où elles représentent une part importante du tissu économique de l’entretien et de la restauration des monuments historiques.
 
@@ -1422,7 +1482,9 @@ La plupart d’entre elles se sont fédérées au sein du groupement français d
 
 À titre indicatif, concernant les crédits consacrés à l’entretien et à la restauration des monuments historiques en services déconcentrés :
 
-• 247,55 M€ en AE et 216,98 M€ en CP ont été exécutés en 2019 ; • 248,15 M€ en AE et 233,30 M€ en CP ont été ouverts en LFI 2020 ; • 258,15 M€ en AE et 243,30 M€ en CP sont prévus en PLF 2021.
+- 247,55 M€ en AE et 216,98 M€ en CP ont été exécutés en 2019 ;
+- 248,15 M€ en AE et 233,30 M€ en CP ont été ouverts en LFI 2020 ;
+- 258,15 M€ en AE et 243,30 M€ en CP sont prévus en PLF 2021.
 
 Ces crédits soutiennent l’activité de l’ensemble des entreprises intervenant dans le champ des monuments historiques, PME comprises.
 
@@ -1431,13 +1493,15 @@ En 2018, conformément à la stratégie pluriannuelle en faveur du patrimoine, u
 <!-- p. 55 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 55 -->
 
-#### ■ Programme 334 – Livre et industries culturelles
+#### Programme 334 – Livre et industries culturelles
 
 La politique du ministère de la culture en faveur des PME est une dimension de la priorité accordée aux industries culturelles.
 
 Son action s’appuie sur trois leviers principaux :
 
-• des normes permettant d’assurer la diversité des acteurs intervenant dans les secteurs concernés (loi sur le prix du livre, loi de 1986 sur la liberté de communication, code du cinéma et de l’image animée, règles de la propriété littéraire et artistique, ordonnance de 1945 modifiée, etc.) qui s’inscrivent dans la hiérarchie des normes internationales (réglementation communautaire, organisation mondiale de la propriété intellectuelle – OMPI) ; • des aides de nature principalement automatique visant à assurer un autofinancement global du secteur ; • des aides sélectives sur projet favorisant la diversité de la création et l’accompagnement de la transition numérique de certaines filières.
+- des normes permettant d’assurer la diversité des acteurs intervenant dans les secteurs concernés (loi sur le prix du livre, loi de 1986 sur la liberté de communication, code du cinéma et de l’image animée, règles de la propriété littéraire et artistique, ordonnance de 1945 modifiée, etc.) qui s’inscrivent dans la hiérarchie des normes internationales (réglementation communautaire, organisation mondiale de la propriété intellectuelle – OMPI) ;
+- des aides de nature principalement automatique visant à assurer un autofinancement global du secteur ;
+- des aides sélectives sur projet favorisant la diversité de la création et l’accompagnement de la transition numérique de certaines filières.
 
 Ces aides reposent également dans une large mesure sur des ressources extrabudgétaires (taxes affectées ou actions d’intérêt général des sociétés de répartition et de perception des droits). Les interventions prennent la forme de soutien en faveur d’organismes professionnels d’intérêt commun et d’aides ponctuelles et exceptionnelles aux entreprises. Leur objectif est la sauvegarde du tissu des PME présentes dans ces secteurs économiquement sensibles. Les politiques de soutien ne sont pas spécifiquement réservées aux PME, mais prioritairement destinées à des entreprises indépendantes. Ces dernières relèvent toutefois pour une grande partie d’entre elles de la catégorie des PME au sens où l’entend l'annexe I du règlement n° 800/2008 de la Commission du 6 août 2008.
 
@@ -1456,38 +1520,43 @@ Dans le secteur de l’industrie cinématographique, audiovisuelle et multimédi
 <!-- p. 56 -->
 <!-- entete-page: 56 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
-• Les aides à la production cinématographique contribuent largement au financement des PME avec :
+- Les aides à la production cinématographique contribuent largement au financement des PME avec :
 
-• en 2019, environ 76,5 M€ de soutiens automatiques versés à 280 entreprises, essentiellement des PME, ayant produit des longs métrages cinématographiques ; • environ 23 M€ d’avances sur recettes versées au bénéfice de 81 PME ; • 5 fonds bilatéraux d’aide au développement et d’aide à la coproduction d’œuvres cinématographiques franco-étrangères à destination des producteurs indépendants pour un total de 2,8 M€ (fonds franco-italien doté de 0,5 M€, mini-traité franco-allemand doté de 1,6 M€, fonds franco-portugais et fonds franco-tunisien dotés de 0,3 M€ chacun, et fonds franco-allemand pour les séries audiovisuelles de fiction doté de 0,1 M€) ; • l’aide aux cinémas du monde, dont les bénéficiaires sont tous des producteurs indépendants coproduisant des longs métrages d’auteur, réalisés par des cinéastes étrangers, représente en 2020 un budget de 5,5 M€ (en comptant la contribution de l’Institut Français) ; • le fonds EURIMAGES, dont les bénéficiaires sont des producteurs indépendants coproduisant des longs métrages cinématographiques, compte en 2020 une contribution du CNC de 4,4 M€ ; • les aides automatiques et sélectives à la production audiovisuelle concernent essentiellement des PME. Ainsi, en 2019, 643 entreprises ont bénéficié d’aides sélectives ou automatiques à la production audiovisuelle, pour un montant global de 216 M€ ;
+- en 2019, environ 76,5 M€ de soutiens automatiques versés à 280 entreprises, essentiellement des PME, ayant produit des longs métrages cinématographiques ;
+- environ 23 M€ d’avances sur recettes versées au bénéfice de 81 PME ;
+- 5 fonds bilatéraux d’aide au développement et d’aide à la coproduction d’œuvres cinématographiques franco-étrangères à destination des producteurs indépendants pour un total de 2,8 M€ (fonds franco-italien doté de 0,5 M€, mini-traité franco-allemand doté de 1,6 M€, fonds franco-portugais et fonds franco-tunisien dotés de 0,3 M€ chacun, et fonds franco-allemand pour les séries audiovisuelles de fiction doté de 0,1 M€) ;
+- l’aide aux cinémas du monde, dont les bénéficiaires sont tous des producteurs indépendants coproduisant des longs métrages d’auteur, réalisés par des cinéastes étrangers, représente en 2020 un budget de 5,5 M€ (en comptant la contribution de l’Institut Français) ;
+- le fonds EURIMAGES, dont les bénéficiaires sont des producteurs indépendants coproduisant des longs métrages cinématographiques, compte en 2020 une contribution du CNC de 4,4 M€ ;
+- les aides automatiques et sélectives à la production audiovisuelle concernent essentiellement des PME. Ainsi, en 2019, 643 entreprises ont bénéficié d’aides sélectives ou automatiques à la production audiovisuelle, pour un montant global de 216 M€ ;
 
-• Les aides au court métrage bénéficient aux PME via différents mécanismes :
+- Les aides au court métrage bénéficient aux PME via différents mécanismes :
 
-• le soutien au court métrage diffusé en salle (67 aides à l’écriture et à la production pour un montant total de 3,3 M€ en 2019) ; • l’aide au programme de production (40 sociétés aidées au développement et à la production pour un montant total de 3,6 M€ en 2019) ; • l’aide après réalisation (42 courts métrages soutenus pour un montant total de 0,4 M€ en 2019) ;
+- le soutien au court métrage diffusé en salle (67 aides à l’écriture et à la production pour un montant total de 3,3 M€ en 2019) ;
+- l’aide au programme de production (40 sociétés aidées au développement et à la production pour un montant total de 3,6 M€ en 2019) ;
+- l’aide après réalisation (42 courts métrages soutenus pour un montant total de 0,4 M€ en 2019) ;
 
-• Les aides à l’exploitation cinématographique (soutiens automatique et sélectif à l’investissement, aide aux
+- Les aides à l’exploitation cinématographique (soutiens automatique et sélectif à l’investissement, aide aux salles classées art et essai et aide à la programmation difficile) s’élèvent à 105 M€. À l'exception de quatre entreprises de taille intermédiaire (CA supérieur à 50 M€), les 1 500 entreprises d'exploitation actives en France sont toutes des PME. Les aides aux PME représentent ainsi 64 % du montant des aides précitées ;
 
-salles classées art et essai et aide à la programmation difficile) s’élèvent à 105 M€. À l'exception de quatre entreprises de taille intermédiaire (CA supérieur à 50 M€), les 1 500 entreprises d'exploitation actives en France sont toutes des PME. Les aides aux PME représentent ainsi 64 % du montant des aides précitées ;
+- Les aides en faveur des secteurs de l’export, de la distribution et de la promotion s’établissent :
 
-#### • Les aides en faveur des secteurs de l’export, de la distribution et de la promotion s’établissent :
+- à 27 M€ s’agissant du fonds de soutien automatique à la distribution de longs métrages, versés à 57 sociétés de distribution en 2019, essentiellement des PME ;
+- à 11,7 M€ de soutien sélectif à la distribution versés à 68 PME en 2019 ;
+- le fonds de soutien automatique à la promotion des œuvres cinématographiques à l'étranger (lancé en 2017) s'adresse aux agents de vente, à majorité constitués en petites sociétés indépendantes, et représente en 2020 un budget de 6 M€ ;
+- l’aide à la promotion des œuvres audiovisuelles à l’étranger, également destinée aux agents de vente, dispose d’une enveloppe budgétaire de 3 M€ en 2020 ;
+- l’aide au cinéma du monde dans son volet distribution (ACM-D), dont les bénéficiaires sont les agents de vente et les distributeurs étrangers, représente en 2020 un budget de 0,21 M€ (en comptant la contribution de la Commission européenne) ;
 
-• à 27 M€ s’agissant du fonds de soutien automatique à la distribution de longs métrages, versés à 57 sociétés de distribution en 2019, essentiellement des PME ; • à 11,7 M€ de soutien sélectif à la distribution versés à 68 PME en 2019 ; • le fonds de soutien automatique à la promotion des œuvres cinématographiques à l'étranger (lancé en 2017) s'adresse aux agents de vente, à majorité constitués en petites sociétés indépendantes, et représente en 2020 un budget de 6 M€ ; • l’aide à la promotion des œuvres audiovisuelles à l’étranger, également destinée aux agents de vente, dispose d’une enveloppe budgétaire de 3 M€ en 2020 ; • l’aide au cinéma du monde dans son volet distribution (ACM-D), dont les bénéficiaires sont les agents de vente et les distributeurs étrangers, représente en 2020 un budget de 0,21 M€ (en comptant la contribution de la Commission européenne) ;
+- Les aides en faveur du patrimoine (aides à la numérisation et à la restauration de films de patrimoine)
 
-• Les aides en faveur du patrimoine (aides à la numérisation et à la restauration de films de patrimoine)
+s’élèvent en 2020 à 2,8 M€ et s’adressent pour une très large part à de petites et moyennes entreprises du secteur (ayants droit et prestataires techniques) ;
 
-s’élèvent en 2020 à 2,8 M€ et s’adressent pour une très large part à de petites et moyennes entreprises du secteur (ayants droit et prestataires techniques) ; • Les aides en faveur de la diffusion (aides à l’édition en vidéo physique et aide à la diffusion en vidéo à la
-
-demande) bénéficient chaque année à une centaine de sociétés, distributeurs, éditeurs vidéo ou plates-formes de vidéo à la demande. La plus grande partie des projets soutenus sont portés par des PME, pour un total de 9,6 M€ ;
+- Les aides en faveur de la diffusion (aides à l’édition en vidéo physique et aide à la diffusion en vidéo à la demande) bénéficient chaque année à une centaine de sociétés, distributeurs, éditeurs vidéo ou plates-formes de vidéo à la demande. La plus grande partie des projets soutenus sont portés par des PME, pour un total de 9,6 M€ ;
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 57 -->
 
-• Les aides au jeu vidéo et à la création numérique, investies dans la production d’œuvres originales,
+- Les aides au jeu vidéo et à la création numérique, investies dans la production d’œuvres originales, représentent 9,5 M€. Le soutien au jeu indépendant, filière dynamique très majoritairement constituée de PME, occupe une place centrale ;
 
-représentent 9,5 M€. Le soutien au jeu indépendant, filière dynamique très majoritairement constituée de PME, occupe une place centrale ;
-
-#### • Enfin, le CNC accompagne la filière des entreprises des industries techniques, prestataires de la fabrication
-
-des œuvres, qui se constitue d'environ 700 entreprises, essentiellement des PME (54 projets d'investissement ont été financés en 2019 pour un total de 3,6 M€). En outre, le CNC mène en parallèle une politique spécifique de soutien à l'innovation, opérant un fonds en partenariat avec BPI France. Il soutient les projets de R&D portés par des PME sur l’ensemble des thématiques de l’audiovisuel et du multimédia, en particulier les traitements innovants des images et du son, le jeu vidéo, la distribution numérique, la vidéo à la demande et la télévision interactive (22 projets soutenus en 2019 à hauteur d'environ 2,1 M€, dont 1,4 M€ en subventions du CNC).
+- Enfin, le CNC accompagne la filière des entreprises des industries techniques, prestataires de la fabrication des œuvres, qui se constitue d'environ 700 entreprises, essentiellement des PME (54 projets d'investissement ont été financés en 2019 pour un total de 3,6 M€). En outre, le CNC mène en parallèle une politique spécifique de soutien à l'innovation, opérant un fonds en partenariat avec BPI France. Il soutient les projets de R&D portés par des PME sur l’ensemble des thématiques de l’audiovisuel et du multimédia, en particulier les traitements innovants des images et du son, le jeu vidéo, la distribution numérique, la vidéo à la demande et la télévision interactive (22 projets soutenus en 2019 à hauteur d'environ 2,1 M€, dont 1,4 M€ en subventions du CNC).
 
 En 2020, la crise sanitaire liée à l’épidémie de COVID-19 a provoqué l’arrêt presque complet de la vente de livres durant les deux mois de confinement en raison de la fermeture des magasins physiques et du très fort ralentissement de la chaîne de distribution. L’édition a dû reporter un grand nombre de projets de publication, voire les abandonner.
 
@@ -1495,7 +1564,10 @@ Pour répondre à cette crise sanitaire et économique, un plan de soutien excep
 
 Pour ce qui intéresse les industries musicales, plusieurs dispositifs viennent en aide aux PME du secteur :
 
-• Afin de préserver la diversité dans la production de musique enregistrée, le ministère développe des dispositifs de soutien aux PME/TPE, dont l’équilibre financier peut être mis en danger par des phénomènes conjoncturels ou structurels. La DGMIC a ainsi lancé à l’automne 2016 une aide à l’innovation et à la transition numérique du secteur de la musique enregistrée, dotée de 2 M€ en année pleine, au profit des professionnels du secteur de la musique. Cette aide vise uniquement des PME / TPE, qu’elles aient une activité de producteur phonographique indépendant, de plateforme de musique en ligne, de distributeur de musique (physique et/ou numérique) ou d’intermédiaire technique concourant à l’amélioration de l’offre légale de musique, ainsi que, plus globalement, à la diversité culturelle. Le dispositif a permis de soutenir 52 projets pour 1,46 M€ en 2019. En 2020, si aucun nouveau projet n’a pu être soutenu, ce afin de dégager des marges budgétaires permettant la mise en œuvre d’un fonds d’urgence au bénéfice de la musique enregistrée et de l’édition musicale dans le cadre de la crise sanitaire, des crédits à hauteur de 0,9 M€ ont pu être consacrés à soutenir en avance de phase les projets pluriannuels aidés les années précédentes, permettant à ceux-ci d’assurer les conditions de leur achèvement malgré les contraintes économiques imposées par la crise sanitaire ; • La DGMIC soutient également indirectement la création musicale, issue notamment de producteurs phonographiques PME, via sa subvention au Fonds pour la création musicale (FCM), l’export de la musique française à l’étranger, via le Bureau export de la musique, et la distribution physique du disque, à travers le Club action des labels indépendants français (CALIF). Ces structures ont vocation à rejoindre d’ici 2021 le Centre national de la musique (CNM), nouvel établissement public créé au 1er janvier 2020 par la loi n 2019-1100 du 30 octobre 2019 ; • Le CNM a par ailleurs déjà mis en œuvre dès ses premières semaines d’existences différentes mesures de soutien d’urgence aux PME du secteur musical fortement impactées par la crise sanitaire, en couvrant l’ensemble du champ, spectacle vivant, édition et musique enregistrée, et engageant l’intégralité des crédits nouveaux à hauteur de 7,5 M€ obtenus en LFI 2020 pour sa création ; • L’Institut pour le financement du cinéma et des industries culturelles (IFCIC) accompagne le développement de toutes les PME œuvrant dans le secteur des industries culturelles et créatives relatives au champ du ministère de la Culture, par un nouveau dispositif de prêt mutualisé, mis en place en novembre 2017, le Fonds de prêts aux industries culturelles et créatives (FPICC).
+- Afin de préserver la diversité dans la production de musique enregistrée, le ministère développe des dispositifs de soutien aux PME/TPE, dont l’équilibre financier peut être mis en danger par des phénomènes conjoncturels ou structurels. La DGMIC a ainsi lancé à l’automne 2016 une aide à l’innovation et à la transition numérique du secteur de la musique enregistrée, dotée de 2 M€ en année pleine, au profit des professionnels du secteur de la musique. Cette aide vise uniquement des PME / TPE, qu’elles aient une activité de producteur phonographique indépendant, de plateforme de musique en ligne, de distributeur de musique (physique et/ou numérique) ou d’intermédiaire technique concourant à l’amélioration de l’offre légale de musique, ainsi que, plus globalement, à la diversité culturelle. Le dispositif a permis de soutenir 52 projets pour 1,46 M€ en 2019. En 2020, si aucun nouveau projet n’a pu être soutenu, ce afin de dégager des marges budgétaires permettant la mise en œuvre d’un fonds d’urgence au bénéfice de la musique enregistrée et de l’édition musicale dans le cadre de la crise sanitaire, des crédits à hauteur de 0,9 M€ ont pu être consacrés à soutenir en avance de phase les projets pluriannuels aidés les années précédentes, permettant à ceux-ci d’assurer les conditions de leur achèvement malgré les contraintes économiques imposées par la crise sanitaire ;
+- La DGMIC soutient également indirectement la création musicale, issue notamment de producteurs phonographiques PME, via sa subvention au Fonds pour la création musicale (FCM), l’export de la musique française à l’étranger, via le Bureau export de la musique, et la distribution physique du disque, à travers le Club action des labels indépendants français (CALIF). Ces structures ont vocation à rejoindre d’ici 2021 le Centre national de la musique (CNM), nouvel établissement public créé au 1er janvier 2020 par la loi n 2019-1100 du 30 octobre 2019 ;
+- Le CNM a par ailleurs déjà mis en œuvre dès ses premières semaines d’existences différentes mesures de soutien d’urgence aux PME du secteur musical fortement impactées par la crise sanitaire, en couvrant l’ensemble du champ, spectacle vivant, édition et musique enregistrée, et engageant l’intégralité des crédits nouveaux à hauteur de 7,5 M€ obtenus en LFI 2020 pour sa création ;
+- L’Institut pour le financement du cinéma et des industries culturelles (IFCIC) accompagne le développement de toutes les PME œuvrant dans le secteur des industries culturelles et créatives relatives au champ du ministère de la Culture, par un nouveau dispositif de prêt mutualisé, mis en place en novembre 2017, le Fonds de prêts aux industries culturelles et créatives (FPICC).
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
@@ -1526,7 +1598,7 @@ Au 1er janvier 2020, le réseau des CCI est constitué de 103 établissements pu
 
 Représentant et porte-parole des acteurs économiques, des entreprises et des territoires, le réseau des CCI constitue l’un des principaux interlocuteurs des pouvoirs publics en matière de politique économique.
 
-#### ■ Domaines d’intervention du réseau des CCI
+#### Domaines d’intervention du réseau des CCI
 
 Les missions des établissements du réseau des CCI, définies à l’article L. 710-1 du code de commerce, sont diversifiées et variables d'une chambre à l’autre. Elles sont toutefois désormais organisées autour d’une offre nationale de services, définie par CCI France et déclinée sur l’ensemble du territoire, éventuellement avec des adaptations régionales pour tenir compte des particularités locales.
 
@@ -1551,7 +1623,7 @@ Le réseau exerce également une importante activité à l’international, en p
 
 Gestionnaires de 65 plateformes aéroportuaires, 152 ports, 2 ponts (Normandie et Tancarville), de plates-formes multimodales, de complexes routiers, d’entrepôts, de palais des congrès et de parcs d'exposition, les CCI jouent un rôle de premier plan dans le domaine de l’aménagement et du développement des territoires.
 
-#### ■ Financement du réseau des CCI
+#### Financement du réseau des CCI
 
 L'article 9 de la loi du 23 juillet 2010, modifié par l’article 41 de la loi de finances rectificative du 29 décembre 2010, a institué une taxe pour frais de chambres destinée à financer tout ou partie des missions du réseau, telles que définies et priorisées dans le COP et les COM.
 
@@ -1572,7 +1644,7 @@ En application des dispositions prévues à l’article 39 de la loi n° 2012-15
 <!-- p. 63 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 63 -->
 
-#### ■ Budgets consolidés du réseau des établissements consulaires
+#### Budgets consolidés du réseau des établissements consulaires
 
 <!-- tableau id=p063-t177 pages=63 -->
 (en M€) 2013 2014 2015* 2016 2017 2018 Total des dépenses 3 608 3 509 3 217 2 787 2 685 2 848
@@ -1604,7 +1676,7 @@ La capacité d’autofinancement cumulée, plus représentative du résultat ré
 
 Les frais de personnel représentent 1,2 Md€, soit la moitié des dépenses de fonctionnement.
 
-#### ■ Affectation des ressources du réseau des chambres de commerce et d’industrie
+- Affectation des ressources du réseau des chambres de commerce et d’industrie
 
 En 2018, l’ensemble du réseau des CCI disposait d’un budget total de 2,8 Md€, financé à hauteur de 59 % par des ressources propres (prestations commerciales, produits financiers et exceptionnels, autres produits), 26,5 % par la TFC et 14,5 % par des contributions publiques notamment au titre de la taxe d’apprentissage et dans le cadre de partenariats passés avec les collectivités territoriales et l’Union européenne.
 
@@ -1647,7 +1719,7 @@ La part de la TFC finançant l’appui aux entreprises est passé de 61 % à 72 
 
 #### Le réseau des chambres de métiers et de l’artisanat
 
-#### ■ Présentation générale
+#### Présentation générale
 
 Le réseau des chambres de métiers et de l’artisanat, constitué d’établissements publics administratifs de l’État dirigés par des élus, comprend 87 établissements au 1er janvier 2020, dont 86 chambres placées sous la tutelle des préfets de région :
 
@@ -1677,7 +1749,7 @@ Par ailleurs, il convient de souligner la forte mobilisation du  réseau des CMA
 <!-- p. 66 -->
 <!-- entete-page: 66 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2021 -->
 
-#### ■ Comptes du réseau des chambres de métiers et de l’artisanat
+#### Comptes du réseau des chambres de métiers et de l’artisanat
 
 Le budget du réseau est, en 2018 (dernière année disponible en données agrégées nationales), de 865,1 M€ en ressources, pour 854,6 M€ de charges, soit un résultat net consolidé de 10,5 M€. Les ressources du réseau se répartissent globalement comme suit :
 
@@ -1763,7 +1835,19 @@ Les CTI ont pour objectif de contribuer à la modernisation de l’appareil prod
 
 Les CTI sont au nombre de 1311 :
 
-• Le Centre technique des industries mécaniques (CETIM) ; • Le Centre technique industriel de la construction métallique (CTICM) ; • Le Centre technique des industries aérauliques et thermiques (CETIAT) ; • Le Centre technique des industries de la fonderie (CTIF) ; • L’Institut de soudure (IS) ; • L’Institut technique d’études et de recherches des corps gras (ITERG) ; • Le Centre technique de la plasturgie et des composites (CTIPC) ; • L’Institut français du textile et de l’habillement (IFTH) ; • Le Centre technique de la teinture et du nettoyage (CTTN / IREN) ; • Le Centre Technique du Papier (CTP) ; • L’Institut technologique Forêt-Cellulose-Bois-Construction-Ameublement (FCBA) ; • Le Centre de recherches des industries du béton (CERIB) ; • Le Centre technique des matériaux naturels de construction (CTMNC).
+- Le Centre technique des industries mécaniques (CETIM) ;
+- Le Centre technique industriel de la construction métallique (CTICM) ;
+- Le Centre technique des industries aérauliques et thermiques (CETIAT) ;
+- Le Centre technique des industries de la fonderie (CTIF) ;
+- L’Institut de soudure (IS) ;
+- L’Institut technique d’études et de recherches des corps gras (ITERG) ;
+- Le Centre technique de la plasturgie et des composites (CTIPC) ;
+- L’Institut français du textile et de l’habillement (IFTH) ;
+- Le Centre technique de la teinture et du nettoyage (CTTN / IREN) ;
+- Le Centre Technique du Papier (CTP) ;
+- L’Institut technologique Forêt-Cellulose-Bois-Construction-Ameublement (FCBA) ;
+- Le Centre de recherches des industries du béton (CERIB) ;
+- Le Centre technique des matériaux naturels de construction (CTMNC).
 
 Il peut être noté que le Centre technique des industries mécaniques (CETIM) et le Centre technique de l’industrie du décolletage (CTDEC) ont fusionné en 2019, réduisant ainsi le nombre de CTI de 14 à 13.
 
@@ -1784,7 +1868,10 @@ Les missions des CPDE ont été redéfinies par la loi n° 2004-804 du 9 août 2
 
 Les CPDE sont au nombre de quatre :
 
-• le Centre technique du cuir (CTC) ; • le Comité Francéclat (horlogerie, bijouterie, joaillerie, orfèvrerie et arts de la table) ; • le Comité de développement et de promotion de l’habillement (DEFI) ; • le Comité professionnel de développement des industries françaises de l’ameublement et du bois (CODIFAB).
+- le Centre technique du cuir (CTC) ;
+- le Comité Francéclat (horlogerie, bijouterie, joaillerie, orfèvrerie et arts de la table) ;
+- le Comité de développement et de promotion de l’habillement (DEFI) ;
+- le Comité professionnel de développement des industries françaises de l’ameublement et du bois (CODIFAB).
 
 En 2019, les quatre CPDE perçoivent tous des taxes affectées.
 
@@ -1841,11 +1928,14 @@ Montants des taxes collectées et reversés
 
 Il est à noter que les plafonds ayant été abaissés en 2014, en 2015, et dernièrement en 2019, les taux des taxes affectées en vigueur au 01/01/2019 ont été ajustés à la baisse, en faveur des entreprises contributrices.
 
-#### ■ Les actions 2019 et perspectives 2020
+#### Les actions 2019 et perspectives 2020
 
 Les actions collectives, financées par les taxes fiscales affectées, menées par les CTI/CPDE ont pour objectif d’accompagner la montée en gamme des entreprises françaises (notamment les PME), les aider à gagner en compétitivité. Cette mission d’intérêt public est entièrement en ligne avec la politique industrielle conduite par le Gouvernement, ainsi qu’avec la nouvelle impulsion donnée au Conseil national de l’industrie (CNI) et aux 18 Comités stratégiques de filières (CSF) confirmés en 2018. Les CTI/CPDE contribuent à certains projets structurants des CSF, notamment sur les volets relatifs au transfert technologique vers les PME, à la transformation numérique des PME industrielles dans le cadre de l’Industrie du Futur, à l’accélération des PME ou au développement à l’international.
 
-• Acteurs du transfert technologique, les CTI/CPDE disposent d’un patrimoine exceptionnel de moyens technologiques, de plateformes et d’équipements dédiés à l’innovation, répartis sur 50 implantations sur tout le territoire, et ouverts aux entreprises et à la formation. • La transformation numérique des entreprises constitue pour les CTI/CPDE un axe prioritaire de déploiement d’actions collectives : de nombreux travaux autour de la chaine numérique de conception des produits, avec notamment l’intégration des outils de simulation, l’adaptation et la validation des technologies numériques aux besoins et contraintes de la production ; pour le secteur de la construction, les nombreux travaux des CTI pour le Building Information Modeling (BIM), sa diffusion auprès des industriels ; la sensibilisation à la cybersécurité avec la publication d’un guide « PME et cybersécurité ». • La montée en compétences et la formation : aux côtés des fédérations, OPCA et parties prenantes de la formation professionnelle, les CTI/CPDE contribuent à traduire en formations les besoins des métiers de demain, à valoriser auprès des jeunes ces métiers. • Le développement international des entreprises des filières : c’est l’une des missions des CPDE, qui vise à mieux faire connaître l'offre française aux acheteurs étrangers et à valoriser l'image et le savoir-faire attaché aux produits fabriqués en France.
+- Acteurs du transfert technologique, les CTI/CPDE disposent d’un patrimoine exceptionnel de moyens technologiques, de plateformes et d’équipements dédiés à l’innovation, répartis sur 50 implantations sur tout le territoire, et ouverts aux entreprises et à la formation.
+- La transformation numérique des entreprises constitue pour les CTI/CPDE un axe prioritaire de déploiement d’actions collectives : de nombreux travaux autour de la chaine numérique de conception des produits, avec notamment l’intégration des outils de simulation, l’adaptation et la validation des technologies numériques aux besoins et contraintes de la production ; pour le secteur de la construction, les nombreux travaux des CTI pour le Building Information Modeling (BIM), sa diffusion auprès des industriels ; la sensibilisation à la cybersécurité avec la publication d’un guide « PME et cybersécurité ».
+- La montée en compétences et la formation : aux côtés des fédérations, OPCA et parties prenantes de la formation professionnelle, les CTI/CPDE contribuent à traduire en formations les besoins des métiers de demain, à valoriser auprès des jeunes ces métiers.
+- Le développement international des entreprises des filières : c’est l’une des missions des CPDE, qui vise à mieux faire connaître l'offre française aux acheteurs étrangers et à valoriser l'image et le savoir-faire attaché aux produits fabriqués en France.
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 71 -->
@@ -1854,11 +1944,15 @@ Bien implantés sur le territoire national, auprès des secteurs industriels, le
 
 À la suite du rapport Cattelot-Grandjean-Tolo rendu le 25 juin 2019, un cadre de travail renouvelé a été établi avec les CTI-CPDE basé sur :
 
-• la mise en place de nouveaux contrat d’objectifs et de performance des CTI et CPDE pour la période 2020-2023 associant l’État et les principales organisations professionnelles concernées, avec un renforcement des indicateurs d’impact de l’action des CTI-CPDE sur le tissu de PME ; • la réaffirmation des priorités stratégiques des CTI autour de l’innovation, de la transformation des PME vers l’industrie du futur (certains CTI auront un rôle important à jouer dans le cadre de la mise en place de plateformes d’accélération vers l’industrie du futur) et de la transition écologique, et des CPDE autour de la croissance et de l’internationalisation des PME ; • la poursuite du décloisonnement des CTI et CPDE, et en particulier l’approfondissement des pistes de rapprochement là où elles permettent d’offrir un meilleur service aux entreprises bénéficiaires.
+- la mise en place de nouveaux contrat d’objectifs et de performance des CTI et CPDE pour la période 2020-2023 associant l’État et les principales organisations professionnelles concernées, avec un renforcement des indicateurs d’impact de l’action des CTI-CPDE sur le tissu de PME ;
+- la réaffirmation des priorités stratégiques des CTI autour de l’innovation, de la transformation des PME vers l’industrie du futur (certains CTI auront un rôle important à jouer dans le cadre de la mise en place de plateformes d’accélération vers l’industrie du futur) et de la transition écologique, et des CPDE autour de la croissance et de l’internationalisation des PME ;
+- la poursuite du décloisonnement des CTI et CPDE, et en particulier l’approfondissement des pistes de rapprochement là où elles permettent d’offrir un meilleur service aux entreprises bénéficiaires.
 
 Ce nouveau cadre de travail s’accompagne d’une visibilité accrue sur les moyens financiers des CTI et CPDE, déterminés en concertation étroite avec les fédérations professionnelles concernées :
 
-• une visibilité accrue sur la trajectoire de recettes ; • une stabilité des taux de taxes affectées et des dotations budgétaires dans le cadre de la loi de finances 2020 ; • la suppression du mécanisme de plafonnement des taxes fiscales affectées au financement des CTI et CPDE (TFA) créé en 2012, en révisant l’article 46 de la loi de finances initiale pour 2012 et l’article 71 de la loi de finances rectificative pour 2003 :
+- une visibilité accrue sur la trajectoire de recettes ;
+- une stabilité des taux de taxes affectées et des dotations budgétaires dans le cadre de la loi de finances 2020 ;
+- la suppression du mécanisme de plafonnement des taxes fiscales affectées au financement des CTI et CPDE (TFA) créé en 2012, en révisant l’article 46 de la loi de finances initiale pour 2012 et l’article 71 de la loi de finances rectificative pour 2003 :
 
 o à compter du PLF 2020 pour les CTI et CPDE dont les COP 2020-2023 (Contrats d’objectifs et de performance), qui seront finalisés dans un délai compatible avec la discussion du PLF, et intègreront les orientations et le niveau d’ambition fixés par la présente lettre d’engagement ; o au plus tard dans le cadre du PLF 2021 sous réserve de la signature des COP 2020-2023 intégrant les orientations et le niveau d’ambition fixés par la présente lettre d’engagement.
 
@@ -1905,7 +1999,8 @@ Le volet du dispositif relatif aux souscriptions directes ou via une société h
 
 La réduction d’impôt applicable aux souscriptions indirectes est aménagée de la manière suivante :
 
-• abaissement de 38 % à 30 % du taux de réduction spécifique pour la souscription de parts dans des fonds d’investissement de proximité investissant en Corse ou dans les départements ou collectivités d’Outre-Mer ; • limitation de certaines dérogations en faveur des entreprises solidaires (ESUS) : d’une part, l’entreprise devra exercer son activité sur un marché, quel qu’il soit, depuis moins de dix ans après sa première vente commerciale et d’autre part, le plafond de versement ne peut pas excéder 15 M€.
+- abaissement de 38 % à 30 % du taux de réduction spécifique pour la souscription de parts dans des fonds d’investissement de proximité investissant en Corse ou dans les départements ou collectivités d’Outre-Mer ;
+- limitation de certaines dérogations en faveur des entreprises solidaires (ESUS) : d’une part, l’entreprise devra exercer son activité sur un marché, quel qu’il soit, depuis moins de dix ans après sa première vente commerciale et d’autre part, le plafond de versement ne peut pas excéder 15 M€.
 
 Le texte maintient la hausse temporaire du taux de la réduction d’impôt, initialement adoptée par la loi de finances pour 2018 et reconduite en 2019, en reportant sa période d’application.
 
@@ -2449,7 +2544,8 @@ Les exonérations prévues par l’article 110 sont compensées par l’État au
 
 Par ailleurs, certaines exceptions conduisent à exclure du champ de l’IFI certaines parts ou actions, à hauteur de leur valeur représentative de biens ou droits immobiliers imposables, en raison notamment du niveau de détention du redevable dans la société ou de la composition de l’actif. Sont ainsi exclues de l’assiette de l’IFI les parts ou actions :
 
-• de sociétés ou d’organismes qui ont une activité industrielle, commerciale, artisanale, agricole ou libérale, lorsque le redevable détient moins de 10 % du capital et des droits de vote, sauf si le redevable, seul ou conjointement avec les membres de son foyer fiscal, contrôle la société ou l’organisme, ou qu’il s’en réserve, lui ou les membres du foyer fiscal, la jouissance en fait ou en droit ; • d’organismes de placement collectif (OPC) lorsque le redevable détient moins de 10 % des droits de l’OPC, que son actif est composé, directement ou indirectement, à hauteur de moins de 20 % de biens ou droits immobiliers imposables et qu’il est compris dans la liste prévue à l’article 972 bis du CGI.
+- de sociétés ou d’organismes qui ont une activité industrielle, commerciale, artisanale, agricole ou libérale, lorsque le redevable détient moins de 10 % du capital et des droits de vote, sauf si le redevable, seul ou conjointement avec les membres de son foyer fiscal, contrôle la société ou l’organisme, ou qu’il s’en réserve, lui ou les membres du foyer fiscal, la jouissance en fait ou en droit ;
+- d’organismes de placement collectif (OPC) lorsque le redevable détient moins de 10 % des droits de l’OPC, que son actif est composé, directement ou indirectement, à hauteur de moins de 20 % de biens ou droits immobiliers imposables et qu’il est compris dans la liste prévue à l’article 972 bis du CGI.
 
 Sont également exclues les parts ou actions à hauteur de leur valeur représentative de biens et droits immobiliers imposables affectés à l'activité industrielle, commerciale, artisanale, agricole ou libérale de certaines autres sociétés ou organismes appartenant au même groupe.
 
@@ -2537,7 +2633,8 @@ Ont ainsi été supprimées, avec une entrée en vigueur en 2019 ou 2020, la tax
 
 On retient le concept de PME défini par l’article 51 de la loi n° 2008-776 du 4 août 2008 de modernisation de l’économie (dite « loi LME ») et le décret d’application n° 2008-1354 du 18 décembre 2008, c’est-à-dire :
 
-• une entreprise est définie comme étant la plus petite combinaison d’unités légales qui constitue une unité organisationnelle de production de biens et de services jouissant d’une certaine autonomie de décision ; • la catégorie des PME est constituée des entreprises qui :
+- une entreprise est définie comme étant la plus petite combinaison d’unités légales qui constitue une unité organisationnelle de production de biens et de services jouissant d’une certaine autonomie de décision ;
+- la catégorie des PME est constituée des entreprises qui :
 
 o d’une part occupent moins de 250 personnes ; o d’autre part ont un chiffre d’affaires annuel n’excédant pas 50 M€ ou un total de bilan n’excédant pas 43 M€.
 

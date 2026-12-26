@@ -158,13 +158,9 @@ Le programme 131 « Création » soutient la diversité et le renouvellement de 
 
 - le soutien à la création, qui repose sur des dispositifs d’aide aux réseaux de production bénéficiant d’un label (centres dramatiques nationaux, centres chorégraphiques nationaux, orchestres, scènes de musiques actuelles, etc.) et aux équipes artistiques indépendantes. Dans le cadre du projet de loi relatif à la liberté de création, à l’architecture et au patrimoine, les dispositifs de labellisation feront l’objet d’une mise à jour. Un observatoire de la création artistique et de la diversité culturelle permettra également de renforcer la connaissance du secteur. Une aide aux compagnies et ensembles indépendants sera mise en place suite aux Assises de la Jeune Création (AJC) ;
 
-- le soutien à la diffusion des œuvres, qui s’appuie sur des réseaux de référence présents sur l’ensemble du
+- le soutien à la diffusion des œuvres, qui s’appuie sur des réseaux de référence présents sur l’ensemble du territoire (scènes nationales, centres d’art, fonds régionaux d’art contemporain). Dans le domaine des arts plastiques, le ministère contribue également au développement du marché de l’art et au soutien des principaux vecteurs de l’économie du secteur (galeries, éditeurs, producteurs audiovisuel) ;
 
-territoire (scènes nationales, centres d’art, fonds régionaux d’art contemporain). Dans le domaine des arts plastiques, le ministère contribue également au développement du marché de l’art et au soutien des principaux vecteurs de l’économie du secteur (galeries, éditeurs, producteurs audiovisuel) ;
-
-- en lien avec les collectivités territoriales, les partenaires sociaux et les professionnels, le soutien à la
-
-structuration du cadre social et économique de l’emploi dans le spectacle vivant et l’amélioration des conditions d’exercice des professions dans le domaine des arts plastiques. Dans la continuité des AJC, plusieurs mesures permettront d’améliorer l’insertion professionnelle des jeunes créateurs par différents dispositifs (compagnonnage, mise en réseau, résidences d’artistes) et de mieux reconnaître certaines professions, comme celles du secteur du design.
+- en lien avec les collectivités territoriales, les partenaires sociaux et les professionnels, le soutien à la structuration du cadre social et économique de l’emploi dans le spectacle vivant et l’amélioration des conditions d’exercice des professions dans le domaine des arts plastiques. Dans la continuité des AJC, plusieurs mesures permettront d’améliorer l’insertion professionnelle des jeunes créateurs par différents dispositifs (compagnonnage, mise en réseau, résidences d’artistes) et de mieux reconnaître certaines professions, comme celles du secteur du design.
 
 Le programme 175 « Patrimoines » finance les politiques de préservation et d'enrichissement du patrimoine culturel français (musées, monuments, architecture, archéologie, archives, immatériel). Il comporte trois priorités :
 
@@ -506,7 +502,9 @@ Vincent BERJOT Directeur général des patrimoines Responsable du programme n° 
 
 La politique de l’État en matière de patrimoine culturel s'articule autour des objectifs suivants :
 
-– rendre accessible et faire mieux comprendre à tous les publics le patrimoine sous toutes ses formes, qu'il s'agisse d'œuvres artistiques, de patrimoine monumental, archéologique ou ethnologique, de création architecturale ou de patrimoine archivistique ; – sauvegarder, protéger, étudier, mettre en valeur et enrichir ce patrimoine ; – améliorer le cadre de vie, non seulement en favorisant la protection et la mise en valeur des espaces de grande qualité patrimoniale (secteurs sauvegardés, abords de monuments historiques, etc.) mais, plus généralement, en encourageant la qualité architecturale sur l'ensemble du territoire.
+- rendre accessible et faire mieux comprendre à tous les publics le patrimoine sous toutes ses formes, qu'il s'agisse d'œuvres artistiques, de patrimoine monumental, archéologique ou ethnologique, de création architecturale ou de patrimoine archivistique ;
+- sauvegarder, protéger, étudier, mettre en valeur et enrichir ce patrimoine ;
+- améliorer le cadre de vie, non seulement en favorisant la protection et la mise en valeur des espaces de grande qualité patrimoniale (secteurs sauvegardés, abords de monuments historiques, etc.) mais, plus généralement, en encourageant la qualité architecturale sur l'ensemble du territoire.
 
 Elle s'appuie sur le développement des synergies avec les différents acteurs des politiques culturelles et tout particulièrement sur les partenariats entre l’État et les collectivités territoriales.
 
@@ -514,11 +512,11 @@ Dans ce cadre, le programme 175 « Patrimoines » finance les politiques publiqu
 
 Les orientations stratégiques pour l’année 2016 s’articulent autour des trois axes forts de politique ministérielle définis pour les années 2015 à 2017 :
 
-– contribuer au projet national d’éducation artistique et culturelle et à la qualité de l’accueil des publics ;
+- contribuer au projet national d’éducation artistique et culturelle et à la qualité de l’accueil des publics ;
 
-– assurer la transmission de ce patrimoine aux générations futures ;
+- assurer la transmission de ce patrimoine aux générations futures ;
 
-– œuvrer pour l’égalité et le développement des territoires à travers leur mise en valeur patrimoniale et architecturale.
+- œuvrer pour l’égalité et le développement des territoires à travers leur mise en valeur patrimoniale et architecturale.
 
 ### Elles s’inscriront plus particulièrement, en 2016, dans un contexte renouvelé par la mise en œuvre du projet de loi relatif à la liberté de la création, à l’architecture et au patrimoine (LCAP) déposé à l’Assemblée nationale le 8 juillet 2015 et de la stratégie nationale pour l’architecture.
 
@@ -528,16 +526,16 @@ L’accès au patrimoine constitue un levier majeur de l’éducation artistique
 
 Au-delà de l’attention constante portée à l’évolution de la fréquentation des institutions patrimoniales, l'accent sera mis sur :
 
-– la capacité à favoriser la diversité de leurs publics, en veillant plus particulièrement à encourager l'accès des publics jeunes, des publics du champ social et du public familial, ce qui passe à la fois par une politique tarifaire adaptée et par la mise en œuvre de partenariats, notamment avec le réseau associatif ;
+- la capacité à favoriser la diversité de leurs publics, en veillant plus particulièrement à encourager l'accès des publics jeunes, des publics du champ social et du public familial, ce qui passe à la fois par une politique tarifaire adaptée et par la mise en œuvre de partenariats, notamment avec le réseau associatif ;
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 23 -->
 
-– la qualité de l'accueil des publics, pour favoriser la compréhension de ce qui est vu et susciter le désir de nouvelles visites, qui suppose notamment des dispositifs de médiation de qualité et des services éducatifs adaptés aux différentes attentes des publics ;
+- la qualité de l'accueil des publics, pour favoriser la compréhension de ce qui est vu et susciter le désir de nouvelles visites, qui suppose notamment des dispositifs de médiation de qualité et des services éducatifs adaptés aux différentes attentes des publics ;
 
-– la découverte de la diversité et de la richesse de notre patrimoine au-delà des institutions les plus connues et, au sein de ces dernières, la mise en valeur de parcours inédits ;
+- la découverte de la diversité et de la richesse de notre patrimoine au-delà des institutions les plus connues et, au sein de ces dernières, la mise en valeur de parcours inédits ;
 
-– un dispositif nouveau d’accueil de groupes scolaires, le jour habituel de fermeture du musée du Louvre, du château de Versailles et du musée d’Orsay, qui pourront accéder dans des conditions privilégiées à des espaces moins fréquentés et découvrir d'autres facettes des collections de ces trois établissements. Cette mesure permettra ainsi d’ouvrir encore plus largement ces institutions au jeune public.
+- un dispositif nouveau d’accueil de groupes scolaires, le jour habituel de fermeture du musée du Louvre, du château de Versailles et du musée d’Orsay, qui pourront accéder dans des conditions privilégiées à des espaces moins fréquentés et découvrir d'autres facettes des collections de ces trois établissements. Cette mesure permettra ainsi d’ouvrir encore plus largement ces institutions au jeune public.
 
 De nombreuses initiatives nationales soutenues par le programme 175 « Patrimoines » jouent également un rôle important dans ce cadre (journées européennes du patrimoine, nuit des musées, rendez-vous au jardin, journées de l'archéologie, etc.).
 
@@ -593,13 +591,13 @@ Le programme 175 « Patrimoines » contribue également à l'enrichissement patr
 
 Outre la direction générale des patrimoines, qui a pour mission de concevoir, animer, orienter et évaluer la politique de l'État en faveur des patrimoines et la délégation générale à la langue française et aux langues de France, la mise en œuvre de ces politiques s'appuie sur :
 
-– le réseau des directions régionales des affaires culturelles (DRAC) : conservations régionales des monuments historiques, services régionaux de l’archéologie, conseillers pour les musées, conseillers pour l’architecture, conseillers pour l’ethnologie. Les DRAC agissent en partenariat étroit avec les collectivités territoriales et les acteurs culturels régionaux ; intégrés aux DRAC depuis 2010, les 100 services territoriaux de l’architecture et du patrimoine (STAP) exercent une mission de conseil auprès des collectivités territoriales et des particuliers et sont chargés de la délivrance d’avis sur les projets modifiant les espaces protégés – bâtis ou naturels – et de la conservation des palais nationaux et des monuments historiques affectés au ministère chargé de la culture. Ils assurent également la maîtrise d’œuvre des travaux d’entretien des édifices classés au titre des monuments historiques appartenant à l'État ;
+- le réseau des directions régionales des affaires culturelles (DRAC) : conservations régionales des monuments historiques, services régionaux de l’archéologie, conseillers pour les musées, conseillers pour l’architecture, conseillers pour l’ethnologie. Les DRAC agissent en partenariat étroit avec les collectivités territoriales et les acteurs culturels régionaux ; intégrés aux DRAC depuis 2010, les 100 services territoriaux de l’architecture et du patrimoine (STAP) exercent une mission de conseil auprès des collectivités territoriales et des particuliers et sont chargés de la délivrance d’avis sur les projets modifiant les espaces protégés – bâtis ou naturels – et de la conservation des palais nationaux et des monuments historiques affectés au ministère chargé de la culture. Ils assurent également la maîtrise d’œuvre des travaux d’entretien des édifices classés au titre des monuments historiques appartenant à l'État ;
 
-– le contrôle scientifique et technique assuré par les conservateurs de l'État mis à la disposition des archives départementales ;
+- le contrôle scientifique et technique assuré par les conservateurs de l'État mis à la disposition des archives départementales ;
 
-– un réseau d'opérateurs sous tutelle : les Arts décoratifs, le Centre des monuments nationaux (CMN), la Cité de l’architecture et du patrimoine (CAPA), le Centre national d’art et de culture - Georges Pompidou (CNAC-GP), le Domaine national de Chambord, l'établissement public du château de Fontainebleau, l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), l’Établissement public du château, du musée et du domaine national de Versailles (EPV), l'Institut national d'histoire de l'art (INHA), l’Institut national de recherches archéologiques préventives (INRAP), le musée Guimet, le musée Gustave Moreau, le musée Jean-Jacques Henner, le musée du Louvre, le musée du Quai Branly, le musée Picasso-Paris, le musée des civilisations de l'Europe et de la Méditerranée, l’Établissement public du musée d'Orsay et du musée de l’Orangerie, l’Établissement public de la Réunion des musées nationaux et du Grand Palais des Champs-Élysées ;
+- un réseau d'opérateurs sous tutelle : les Arts décoratifs, le Centre des monuments nationaux (CMN), la Cité de l’architecture et du patrimoine (CAPA), le Centre national d’art et de culture - Georges Pompidou (CNAC-GP), le Domaine national de Chambord, l'établissement public du château de Fontainebleau, l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), l’Établissement public du château, du musée et du domaine national de Versailles (EPV), l'Institut national d'histoire de l'art (INHA), l’Institut national de recherches archéologiques préventives (INRAP), le musée Guimet, le musée Gustave Moreau, le musée Jean-Jacques Henner, le musée du Louvre, le musée du Quai Branly, le musée Picasso-Paris, le musée des civilisations de l'Europe et de la Méditerranée, l’Établissement public du musée d'Orsay et du musée de l’Orangerie, l’Établissement public de la Réunion des musées nationaux et du Grand Palais des Champs-Élysées ;
 
-– un réseau de services à compétence nationale (SCN) : les musées nationaux, le Centre de recherche et de restauration des musées de France (C2RMF), le Laboratoire de recherche des monuments historiques (LRMH), le Service des bibliothèques, des archives et de la documentation générale des musées de France, la Médiathèque de l’architecture et du patrimoine, le département des recherches archéologiques subaquatiques et sous-marines (DRASSM), et les trois services d’Archives nationales : les Archives nationales (AN), les Archives nationales d’outre-mer (ANOM) et les Archives nationales du monde du travail (ANMT).
+- un réseau de services à compétence nationale (SCN) : les musées nationaux, le Centre de recherche et de restauration des musées de France (C2RMF), le Laboratoire de recherche des monuments historiques (LRMH), le Service des bibliothèques, des archives et de la documentation générale des musées de France, la Médiathèque de l’architecture et du patrimoine, le département des recherches archéologiques subaquatiques et sous-marines (DRASSM), et les trois services d’Archives nationales : les Archives nationales (AN), les Archives nationales d’outre-mer (ANOM) et les Archives nationales du monde du travail (ANMT).
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Patrimoines Programme n° 175 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
@@ -1276,7 +1274,9 @@ La prévision du solde des engagements non couverts par des CP (y compris AENE) 
 
 La prévision de consommation de CP en 2016 sur AE engagées antérieurement s’élève à 199,52 M€, soit 22,6 % des CP demandés pour cette année, dont notamment :
 
-– 158,25 M€, soit 79 %, permettent de financer des opérations d’investissement menées en DRAC dans le secteur des monuments historiques, musées territoriaux, patrimoine archivistique et  archéologique ; – 30,70 M€ sont consacrés aux crédits centraux (notamment restauration MH) et aux grands projets d’investissement engagés sur le programme « Patrimoines » (175), tels que le centre de conservation et d'étude du PRIAM (2 M€). Sont également prévus 1,1 M€ en CP afin d'honorer la part du financement MCC au projet Cluny IV ; – 10,57 M€ sont consacrés notamment aux schémas directeurs de Versailles (8,17 M€) et de Fontainebleau (2 M€).
+- 158,25 M€, soit 79 %, permettent de financer des opérations d’investissement menées en DRAC dans le secteur des monuments historiques, musées territoriaux, patrimoine archivistique et archéologique ;
+- 30,70 M€ sont consacrés aux crédits centraux (notamment restauration MH) et aux grands projets d’investissement engagés sur le programme « Patrimoines » (175), tels que le centre de conservation et d'étude du PRIAM (2 M€). Sont également prévus 1,1 M€ en CP afin d'honorer la part du financement MCC au projet Cluny IV ;
+- 10,57 M€ sont consacrés notamment aux schémas directeurs de Versailles (8,17 M€) et de Fontainebleau (2 M€).
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 47 -->
@@ -4185,7 +4185,13 @@ Au titre du renforcement des équipes d’accueil et de surveillance du musée d
 
 La Réunion des musées nationaux et du Grand Palais des Champs-Élysées (RMN-GP), établissement public national à caractère industriel et commercial, a notamment pour missions :
 
-– de contribuer à la connaissance et à la diffusion des collections des musées, en premier lieu de celles des musées nationaux, en les présentant dans les expositions et les événements ; – d’éditer et de diffuser des ouvrages et des produits dérivés liés notamment aux collections nationales et d’en assurer la diffusion commerciale ; – d’acquérir pour le compte de l’État des biens culturels destinés à faire partie des collections nationales ; – d’apporter son concours à la procédure d’achat de trésors nationaux ou d’œuvres présentant un intérêt majeur pour le patrimoine national ; – de constituer une photothèque universelle regroupant les reproductions photographiques des collections de l’État et d’en assurer la conservation, la valorisation et la diffusion numérique ; – d’assurer l’accueil du public et de percevoir les droits d’entrée dans les musées nationaux dotés ou non de la personnalité juridique, d’exploiter leurs espaces commerciaux et contribuer au développement de leur fréquentation ; – de conserver, protéger, aménager, restaurer et mettre en valeur l’ensemble immobilier dénommé « Grand Palais » et d’animer, de promouvoir et d’exploiter ces espaces.
+- de contribuer à la connaissance et à la diffusion des collections des musées, en premier lieu de celles des musées nationaux, en les présentant dans les expositions et les événements ;
+- d’éditer et de diffuser des ouvrages et des produits dérivés liés notamment aux collections nationales et d’en assurer la diffusion commerciale ;
+- d’acquérir pour le compte de l’État des biens culturels destinés à faire partie des collections nationales ;
+- d’apporter son concours à la procédure d’achat de trésors nationaux ou d’œuvres présentant un intérêt majeur pour le patrimoine national ;
+- de constituer une photothèque universelle regroupant les reproductions photographiques des collections de l’État et d’en assurer la conservation, la valorisation et la diffusion numérique ;
+- d’assurer l’accueil du public et de percevoir les droits d’entrée dans les musées nationaux dotés ou non de la personnalité juridique, d’exploiter leurs espaces commerciaux et contribuer au développement de leur fréquentation ;
+- de conserver, protéger, aménager, restaurer et mettre en valeur l’ensemble immobilier dénommé « Grand Palais » et d’animer, de promouvoir et d’exploiter ces espaces.
 
 ### Action de rattachement
 
@@ -4428,7 +4434,7 @@ En 2016, cette action sera renouvelée et renforcée à travers :
 
 - la modernisation des outils d’observation de sa politique : afin de renforcer la connaissance du secteur, un observatoire de la création artistique sera mis en place pour éclairer les acteurs économiques et les pouvoirs publics sur les évolutions sociologiques, économiques et sociales des secteurs et des industries culturelles. Le renforcement de l’obligation de transmission d’informations par les responsables de billetterie permettra d’alimenter un système d’information centralisé par le ministère de la Culture et de la Communication sur les spectacles vivants (fréquentation du spectacle vivant en France, chiffres d’affaires de billetterie, diffusion des spectacles sur le territoire français) ;
 
-### • le soutien à la jeune création et au renouvellement des esthétiques : articulé autour des conclusions des Assises de la jeune création, ce soutien se traduira par :
+- le soutien à la jeune création et au renouvellement des esthétiques : articulé autour des conclusions des Assises de la jeune création, ce soutien se traduira par :
 
 - une attention plus forte aux compagnies et aux ensembles indépendants ;
 
@@ -7312,7 +7318,9 @@ Le programme n° 224 « Transmission des savoirs et démocratisation de la cultu
 
 Il s’articule autour de trois grandes priorités :
 
-– améliorer l’attractivité de l’enseignement supérieur Culture, son insertion dans le paysage de l’enseignement supérieur français et international et assurer l’insertion professionnelle des diplômés ; – favoriser l’accès à la culture, sur l’ensemble du territoire français ainsi qu’à l’international, notamment grâce au développement de l’éducation artistique et culturelle ; – assurer l’optimisation de la gestion des fonctions de soutien du ministère.
+- améliorer l’attractivité de l’enseignement supérieur Culture, son insertion dans le paysage de l’enseignement supérieur français et international et assurer l’insertion professionnelle des diplômés ;
+- favoriser l’accès à la culture, sur l’ensemble du territoire français ainsi qu’à l’international, notamment grâce au développement de l’éducation artistique et culturelle ;
+- assurer l’optimisation de la gestion des fonctions de soutien du ministère.
 
 ### ENSEIGNEMENT SUPÉRIEUR CULTURE
 
@@ -7324,14 +7332,18 @@ La consolidation de l’intégration du réseau de l'ESC dans le schéma LMD est
 
 En 2016, le ministère s’attachera à :
 
-– poursuivre sa participation à la mise en œuvre de la loi n° 2013-660 du 22 juillet 2013 relative à l’enseignement supérieur et la recherche5, dite loi « Fioraso », en cohérence avec la stratégie nationale de l’enseignement supérieur et dans le cadre de la coordination territoriale pilotée par le ministère de l’Éducation nationale, de l’enseignement supérieur et de la recherche (MENESR), par une inflexion de la structuration et la gouvernance de l'ESC, notamment parce que l’article  L. 718-2 du code de l'éducation qu'elle créé, incite fortement à l'adhésion des écoles aux regroupements d’universités et établissements, en tant que membres ou associés.  - – aider les écoles de l'ESC à garantir leur poids dans la gouvernance de ces nouvelles institutions et à renforcer leurs compétences et leurs moyens ; Il s’agira ainsi de valoriser non seulement des formations et des méthodes, facteurs d'attractivité pour le pays, mais aussi l’insertion des établissements dans les territoires ;
+- poursuivre sa participation à la mise en œuvre de la loi n° 2013-660 du 22 juillet 2013 relative à l’enseignement supérieur et la recherche5, dite loi « Fioraso », en cohérence avec la stratégie nationale de l’enseignement supérieur et dans le cadre de la coordination territoriale pilotée par le ministère de l’Éducation nationale, de l’enseignement supérieur et de la recherche (MENESR), par une inflexion de la structuration et la gouvernance de l'ESC, notamment parce que l’article L. 718-2 du code de l'éducation qu'elle créé, incite fortement à l'adhésion des écoles aux regroupements d’universités et établissements, en tant que membres ou associés. - – aider les écoles de l'ESC à garantir leur poids dans la gouvernance de ces nouvelles institutions et à renforcer leurs compétences et leurs moyens ; Il s’agira ainsi de valoriser non seulement des formations et des méthodes, facteurs d'attractivité pour le pays, mais aussi l’insertion des établissements dans les territoires ;
 
 [^5]: 5 Loi n° 2013-660 du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche.
 
 <!-- p. 199 -->
 <!-- entete-page: PLF 2016 Transmission des savoirs et démocratisation de la culture PROJET ANNUEL DE PERFORMANCES Programme n° 224 199 -->
 
-– étudier la création d’une instance consultative destinée à la fois à faire mieux entendre les spécificités des différents secteurs de formation et de recherche Culture, à élaborer de façon concertée, entre administration et professionnels, des orientations stratégiques communes et à instruire des actes et des procédures opérationnels ; – renforcer la stature internationale du réseau des établissements d’ESC afin de répondre au contexte de concurrence nationale et internationale entre écoles. Le renforcement des partenariats avec les autres acteurs de formation et de recherche, notamment au sein des communautés d’universités et établissements, constituera un facteur capital de développement à cet égard ; – resserrer les liens entre création, innovation et industrie, en soutenant la jeune création et les professionnels émergents à la fin de leur cursus par un accès facilité à des incubateurs et des pépinières ; – poursuivre l’harmonisation du service public d'ESC au bénéfice des étudiants. L’harmonisation avec les procédures en vigueur à l’université, déjà réalisée en termes de bourses sur critères sociaux, d’aides au mérite ou d’aides d’urgence, s’est poursuivie avec une meilleure prise en compte des étudiants en situation de handicap. Le ministère portera en 2016 une attention encore plus soutenue au développement de la mobilité des étudiants et des enseignants en Europe et à l’international et poursuivra ses efforts en faveur de la diversité sociale et de la défense de la parité. Par ailleurs, la mise en place des contrats doctoraux en architecture sera amplifiée ; – procéder également à l’alignement sur les standards universitaires en ce qui concerne les statuts des enseignants, notamment dans le but d'aligner les statuts des enseignants des écoles territoriales d'arts plastiques sur ceux des enseignants des écoles nationales et de rapprocher les conditions d'exercice des enseignants chargés d'activités de recherche dans le secteur de l'architecture de celles des enseignants-chercheurs.
+- étudier la création d’une instance consultative destinée à la fois à faire mieux entendre les spécificités des différents secteurs de formation et de recherche Culture, à élaborer de façon concertée, entre administration et professionnels, des orientations stratégiques communes et à instruire des actes et des procédures opérationnels ;
+- renforcer la stature internationale du réseau des établissements d’ESC afin de répondre au contexte de concurrence nationale et internationale entre écoles. Le renforcement des partenariats avec les autres acteurs de formation et de recherche, notamment au sein des communautés d’universités et établissements, constituera un facteur capital de développement à cet égard ;
+- resserrer les liens entre création, innovation et industrie, en soutenant la jeune création et les professionnels émergents à la fin de leur cursus par un accès facilité à des incubateurs et des pépinières ;
+- poursuivre l’harmonisation du service public d'ESC au bénéfice des étudiants. L’harmonisation avec les procédures en vigueur à l’université, déjà réalisée en termes de bourses sur critères sociaux, d’aides au mérite ou d’aides d’urgence, s’est poursuivie avec une meilleure prise en compte des étudiants en situation de handicap. Le ministère portera en 2016 une attention encore plus soutenue au développement de la mobilité des étudiants et des enseignants en Europe et à l’international et poursuivra ses efforts en faveur de la diversité sociale et de la défense de la parité. Par ailleurs, la mise en place des contrats doctoraux en architecture sera amplifiée ;
+- procéder également à l’alignement sur les standards universitaires en ce qui concerne les statuts des enseignants, notamment dans le but d'aligner les statuts des enseignants des écoles territoriales d'arts plastiques sur ceux des enseignants des écoles nationales et de rapprocher les conditions d'exercice des enseignants chargés d'activités de recherche dans le secteur de l'architecture de celles des enseignants-chercheurs.
 
 ### DÉMOCRATISATION CULTURELLE ET ACCÈS A LA CULTURE
 
@@ -7369,7 +7381,10 @@ Le plan d’action élaboré permettra la mise en place d’un pilotage stratég
 
 Il s’agit notamment :
 
-– d’identifier au niveau du ministère les collections qui devront, à partir de 2016, faire l’objet d’un programme de numérisation prioritaire et de définir les financements afférents, au regard de leur modèle économique propre et de leur contribution, aux trois grandes priorités précitées ; – de déterminer comment développer l’éditorialisation de ce qui a été numérisé et de mieux éditorialiser ce qui sera numérisé à l’avenir ; – de préciser les processus les plus adaptés au développement de nouveaux services et usages, pour prendre le relais des appels à projets qui ont soutenu les premières étapes de ce développement ; – de développer la réutilisation et la valorisation des données culturelles numériques en lien avec un écosystème de créateurs et d’entrepreneurs innovants.
+- d’identifier au niveau du ministère les collections qui devront, à partir de 2016, faire l’objet d’un programme de numérisation prioritaire et de définir les financements afférents, au regard de leur modèle économique propre et de leur contribution, aux trois grandes priorités précitées ;
+- de déterminer comment développer l’éditorialisation de ce qui a été numérisé et de mieux éditorialiser ce qui sera numérisé à l’avenir ;
+- de préciser les processus les plus adaptés au développement de nouveaux services et usages, pour prendre le relais des appels à projets qui ont soutenu les premières étapes de ce développement ;
+- de développer la réutilisation et la valorisation des données culturelles numériques en lien avec un écosystème de créateurs et d’entrepreneurs innovants.
 
 L’accent sera également mis sur l’accompagnement des acteurs : l’élaboration d’une doctrine permettra de mieux contractualiser avec des tiers, notamment les grands opérateurs de l’internet, tandis que les offres de services mutualisées et l’interopérabilité seront développées, en s’appuyant sur les principaux opérateurs en la matière.
 

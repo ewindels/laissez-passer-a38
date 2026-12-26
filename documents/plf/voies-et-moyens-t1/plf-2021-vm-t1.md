@@ -252,32 +252,32 @@ En 2021, ces mesures concernent notamment :
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | 353 | -27 520 | -271 | 6 715 | -20 723 |
 | 1201 Autres impôts directs perçus par voie d'émission de rôles |  | -200 |  |  | -200 |
-| › • Impact de la baisse des impôts de production sur les frais d'assiette et de recouvrement |  | -200 |  |  | -200 |
+| › Impact de la baisse des impôts de production sur les frais d'assiette et de recouvrement |  | -200 |  |  | -200 |
 | 1303 Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés | 60 |  |  |  | 60 |
-| › • Reclassement de la CRIS en recettes fiscales | 60 |  |  |  | 60 |
+| › Reclassement de la CRIS en recettes fiscales | 60 |  |  |  | 60 |
 | 1431 Taxe d’habitation sur les résidences principales |  | 5 617 |  |  | 5 617 |
-| › • Rebudgétisation temporaire de la taxe d'habitation sur les résidences principales |  | 5 617 |  |  | 5 617 |
+| › Rebudgétisation temporaire de la taxe d'habitation sur les résidences principales |  | 5 617 |  |  | 5 617 |
 | 1499 Recettes diverses | 293 |  |  |  | 293 |
-| › • Rebudgétisation de la contribution de solidarité territoriale, de la fraction de la taxe d'aménagement du territoire, de la taxe sur le résultat des entreprises ferroviaires (CAS "TET") | 293 |  |  |  | 293 |
+| › Rebudgétisation de la contribution de solidarité territoriale, de la fraction de la taxe d'aménagement du territoire, de la taxe sur le résultat des entreprises ferroviaires (CAS "TET") | 293 |  |  |  | 293 |
 | 1501 Taxe intérieure de consommation sur les produits énergétiques |  |  |  | 6 578 | 6 578 |
-| › • Ajustement de la fraction de TICPE affectée à l'AFITF |  |  |  | 301 | 301 |
-| › • Rebudgétisation de la fraction de TICPE affectée au CAS "Transition énergétique" |  |  |  | 6 277 | 6 277 |
+| › Ajustement de la fraction de TICPE affectée à l'AFITF |  |  |  | 301 | 301 |
+| › Rebudgétisation de la fraction de TICPE affectée au CAS "Transition énergétique" |  |  |  | 6 277 | 6 277 |
 | 1601 Taxe sur la valeur ajoutée |  | -32 937 | -271 |  | -33 208 |
-| › • Transfert de TVA aux communes et EPCI dans le cadre de la suppression de la TH sur les résidences principales |  | -23 192 |  |  | -23 192 |
-| › • Transfert de TVA aux régions dans le cadre de la baisse des impôts de production |  | -9 745 |  |  | -9 745 |
-| › • Ajustement de la TVA affectée à la sécurité sociale dans le cadre des relations entre l’État et la sécurité sociale |  |  | -271 |  | -271 |
+| › Transfert de TVA aux communes et EPCI dans le cadre de la suppression de la TH sur les résidences principales |  | -23 192 |  |  | -23 192 |
+| › Transfert de TVA aux régions dans le cadre de la baisse des impôts de production |  | -9 745 |  |  | -9 745 |
+| › Ajustement de la TVA affectée à la sécurité sociale dans le cadre des relations entre l’État et la sécurité sociale |  |  | -271 |  | -271 |
 | 1799 Autres taxes |  |  |  | 137 | 137 |
-| › • Rebudgétisation des primes ou cotisations additionnelles relatives à la garantie contre le risque de catastrophes naturelles (fonds Barnier) |  |  |  | 137 | 137 |
+| › Rebudgétisation des primes ou cotisations additionnelles relatives à la garantie contre le risque de catastrophes naturelles (fonds Barnier) |  |  |  | 137 | 137 |
 | Prélèvements sur les recettes de l'État | -2 228 |  |  |  | -2 228 |
 | 3101 Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement | -89 |  |  |  | -89 |
-| › • Recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA) du département de la Réunion | -59 |  |  |  | -59 |
-| › • Recentralisation de la lutte contre la tuberculose décidée en LFSS 2020 | -30 |  |  |  | -30 |
-| › • Recentralisation de la compétence vaccination du département du Morbihan | -1 |  |  |  | -1 |
-| › • Recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA) du département de la Mayotte | 1 |  |  |  | 1 |
+| › Recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA) du département de la Réunion | -59 |  |  |  | -59 |
+| › Recentralisation de la lutte contre la tuberculose décidée en LFSS 2020 | -30 |  |  |  | -30 |
+| › Recentralisation de la compétence vaccination du département du Morbihan | -1 |  |  |  | -1 |
+| › Recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA) du département de la Mayotte | 1 |  |  |  | 1 |
 | 3107 Prélèvement sur les recettes de l'État au titre de la compensation d'exonérations relatives à la fiscalité locale | -2 138 |  |  |  | -2 138 |
-| › • Mesure de périmètre du fait de la fin de la compensation de l’exonération de taxe d'habitation des retraités modestes via le PSR dans le cadre de la réforme de la fiscalité locale | -2 138 |  |  |  | -2 138 |
+| › Mesure de périmètre du fait de la fin de la compensation de l’exonération de taxe d'habitation des retraités modestes via le PSR dans le cadre de la réforme de la fiscalité locale | -2 138 |  |  |  | -2 138 |
 | 3111 Fonds de mobilisation départementale pour l'insertion | -1 |  |  |  | -1 |
-| › • Recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA) du département de la Réunion | -1 |  |  |  | -1 |
+| › Recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA) du département de la Réunion | -1 |  |  |  | -1 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -290,46 +290,46 @@ En 2021, ces mesures concernent notamment :
 | --- | --- |
 | Recettes fiscales | 1 276 243 |
 | 1101 Impôt sur le revenu | -29 000 |
-| › • Suppression de la majoration de 25% en l'absence d'adhésion à un OGA | -29 000 |
+| › Suppression de la majoration de 25% en l'absence d'adhésion à un OGA | -29 000 |
 | 1301 Impôt sur les sociétés | 1 395 000 |
-| › • Impact sur l'IS de la baisse des impôts de production | 1 395 000 |
+| › Impact sur l'IS de la baisse des impôts de production | 1 395 000 |
 | 1499 Recettes diverses | -30 257 |
-| › • Baisse du rendement des taxes affectées aux chambres de commerce et d'industrie | -111 257 |
-| › • Impact de la baisse des impôts de production sur l'écrêtement de TA-CFE | -87 000 |
-| › • Hausse du plafond de la taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région Ile-de-France affectée à la SGP | -22 000 |
-| › • Hausse du plafond de la contribution pour la vie étudiante | -10 000 |
-| › • Baisse du plafond de TA-CFE affectée aux chambres de commerce et d'industrie et aux chambres régionales de métiers et d'artisanat | 200 000 |
+| › Baisse du rendement des taxes affectées aux chambres de commerce et d'industrie | -111 257 |
+| › Impact de la baisse des impôts de production sur l'écrêtement de TA-CFE | -87 000 |
+| › Hausse du plafond de la taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région Ile-de-France affectée à la SGP | -22 000 |
+| › Hausse du plafond de la contribution pour la vie étudiante | -10 000 |
+| › Baisse du plafond de TA-CFE affectée aux chambres de commerce et d'industrie et aux chambres régionales de métiers et d'artisanat | 200 000 |
 | 1601 Taxe sur la valeur ajoutée | 2 000 |
-| › • Simplification de la taxation de l'électricité | 2 000 |
+| › Simplification de la taxation de l'électricité | 2 000 |
 | 1726 Produit de la taxe additionnelle à la taxe sur les certifications d'immatriculation des véhicules | 140 000 |
-| › • Refonte des taxes sur les véhicules à moteur - modification du malus | 140 000 |
+| › Refonte des taxes sur les véhicules à moteur - modification du malus | 140 000 |
 | 1756 Taxe générale sur les activités polluantes | -24 500 |
-| › • Suppression de la TGAP - lubrifiants, huiles et préparations lubrifiantes (programme de suppression des petites taxes) | -24 500 |
+| › Suppression de la TGAP - lubrifiants, huiles et préparations lubrifiantes (programme de suppression des petites taxes) | -24 500 |
 | 1768 Taxe spéciale sur certains véhicules routiers | -180 000 |
-| › • Exonération sur les véhicules de plus de huit places | -180 000 |
+| › Exonération sur les véhicules de plus de huit places | -180 000 |
 | 1799 Autres taxes | 3 000 |
-| › • Hausse du plafond de la taxe Buffet affectée à l'Agence nationale du Sport | -24 000 |
-| › • Hausse du plafond de la taxe sur les concessionnaires | -9 000 |
-| › • Plafonnement des taxes affectées à l'INPI | 36 000 |
+| › Hausse du plafond de la taxe Buffet affectée à l'Agence nationale du Sport | -24 000 |
+| › Hausse du plafond de la taxe sur les concessionnaires | -9 000 |
+| › Plafonnement des taxes affectées à l'INPI | 36 000 |
 | Remboursements et dégrevements | -2 137 214 |
 | 201-01-01 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | -2 137 214 |
-| • Baisse du dégrèvement barémique de CVAE dans le cadre de la réforme des impôts de production | -2 137 214 |
+| Baisse du dégrèvement barémique de CVAE dans le cadre de la réforme des impôts de production | -2 137 214 |
 | Recettes non fiscales | 10 388 000 |
 | 2622 Divers versements de l'Union européenne | 10 000 000 |
-| • Financement par l'Union européenne d'une partie du plan de relance | 10 000 000 |
+| Financement par l'Union européenne d'une partie du plan de relance | 10 000 000 |
 | 2698 Produits divers | 356 000 |
-| • Centralisation d'une partie des ressources accumulées du Fonds de compensation des risques de l'assurance construction | 6 000 |
-| • Centralisation de la trésorerie du Fonds de prévention des risques naturels majeurs ("Fonds Barnier") | 100 000 |
-| • Versement par la société EDF de régularisation des créances au titre de l'ancien mécanisme de recouvrement de la CSPE | 250 000 |
+| Centralisation d'une partie des ressources accumulées du Fonds de compensation des risques de l'assurance construction | 6 000 |
+| Centralisation de la trésorerie du Fonds de prévention des risques naturels majeurs ("Fonds Barnier") | 100 000 |
+| Versement par la société EDF de régularisation des créances au titre de l'ancien mécanisme de recouvrement de la CSPE | 250 000 |
 | 2699 Autres produits divers | 32 000 |
-| • Rebudgétisation des revenus tirés de la mise aux enchères des garanties d'origine (anciennement affectés au CAS TE) | 32 000 |
+| Rebudgétisation des revenus tirés de la mise aux enchères des garanties d'origine (anciennement affectés au CAS TE) | 32 000 |
 | Prélèvements sur les recettes de l'État | 3 240 000 |
 | 3122 Dotation de compensation de la réforme de la taxe professionnelle | -12 500 |
-| • Minoration dans le cadre du mécanisme des variables d’ajustement | -12 500 |
+| Minoration dans le cadre du mécanisme des variables d’ajustement | -12 500 |
 | 3123 Dotation pour transferts de compensations d'exonérations de fiscalité directe locale | -37 500 |
-| • Minoration dans le cadre du mécanisme des variables d’ajustement | -37 500 |
+| Minoration dans le cadre du mécanisme des variables d’ajustement | -37 500 |
 | 3145 Prélèvement sur les recettes de l'État au titre de la compensation de la réduction de 50% des valeurs locatives de TFPB et de CFE des locaux industriels | 3 290 000 |
-| • Création d'un nouveau prélèvement sur recettes au titre de la compensation de la réduction de 50% des valeurs locatives de TFPB et de CFE des locaux industriels | 3 290 000 |
+| Création d'un nouveau prélèvement sur recettes au titre de la compensation de la réduction de 50% des valeurs locatives de TFPB et de CFE des locaux industriels | 3 290 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -607,85 +607,85 @@ L’évolution spontanée de l’impôt est évaluée à +2,3 % (après -0,5 %
 | --- | --- |
 | Évolution spontanée | -2 276 987 |
 | Mesures nouvelles, de périmètre ou de transfert | -29 000 |
-| › • (Nouvelle) Suppression de la majoration de 25% en l'absence d'adhésion à un OGA | -29 000 |
+| › (Nouvelle) Suppression de la majoration de 25% en l'absence d'adhésion à un OGA | -29 000 |
 | Mesures antérieures au présent PLF | 899 664 |
 | Loi de finances rectificative pour 2020 (III) | -4 000 |
-| • Impact budgétaire de la modification de suppression du tarif réduit de TICPE sur l’IR. | 26 000 |
-| • Crédit d’impôt sur le revenu au titre du premier abonnement à un journal, à une publication périodique ou à un service de presse en ligne qui présente le caractère de presse d’information politique et générale | -30 000 |
+| Impact budgétaire de la modification de suppression du tarif réduit de TICPE sur l’IR. | 26 000 |
+| Crédit d’impôt sur le revenu au titre du premier abonnement à un journal, à une publication périodique ou à un service de presse en ligne qui présente le caractère de presse d’information politique et générale | -30 000 |
 | Loi de finances initiale pour 2020 | -115 000 |
-| • Baisse du taux de 38% à 30% de la réduction d'impôt au titre de la souscription de parts de fonds d’investissement de proximité investis dans des sociétés qui exercent leurs activités dans les départements et collectivités d’outre-mer (FIPOM) et dans les entreprises corses (FIPCORSE). Modification de l'article 199 terdecies-0 A du CGI. | 6 000 |
-| • Eligibilité au CITE en 2020 des dépenses de rénovation globale permettant un gain d’efficacité énergétique de 55 % minimum et une sortie des classes énergivores F ou G en ciblant les ménages aux revenus intermédiaires en maison individuelle qui ne sont pas éligibles à l’aide de l’agence nationale de l'habitat (ANAH) « Habiter Mieux sérénité ». Modification de l'article 200 quater du CGI. | -4 000 |
-| • Impact de la suppression progressive du tarif réduit de TICPE dédié au Gazole Non Routier (GNR) et des nouveaux tarifs réduits mis en place | -7 000 |
-| • Prorogation du rehaussement du taux de la réduction d’impôt « Madelin » de 18 % à 25 % pour les versements effectués jusqu’au 31 décembre 2020. Modification de l'article 199 terdecies-0 A du CGI. | -21 000 |
-| • Prorogation jusqu'au 31 décembre 2022 du crédit d'impôt en faveur des métiers d'art qui arrive à échéance au 31 décembre 2019 (modification de l'article 244 quater O du CGI). | -24 000 |
-| • Prorogation de trois années, soit jusqu'au 31 décembre 2022, de la réduction d'impôt "Malraux" pour les immeubles situés dans un quartier ancien dégradé (QAD) ou dans un quartier ancien présentant une concentration élevée d'habitat ancien dégradé et faisant l'objet d'une convention pluriannuelle dans le cadre du nouveau programme national de renouvellement urbain (NPNRU). Modification de l'article 199 tervicies du CGI. | -26 000 |
-| • Réintroduction, pour les ménages des déciles 9 et 10, d'un soutien du Crédit d’Impôt Transition Énergétique (CITE) pour les travaux d’isolation des murs et des toitures. Modification de l'article 200 quater du CGI. | -39 000 |
+| Baisse du taux de 38% à 30% de la réduction d'impôt au titre de la souscription de parts de fonds d’investissement de proximité investis dans des sociétés qui exercent leurs activités dans les départements et collectivités d’outre-mer (FIPOM) et dans les entreprises corses (FIPCORSE). Modification de l'article 199 terdecies-0 A du CGI. | 6 000 |
+| Eligibilité au CITE en 2020 des dépenses de rénovation globale permettant un gain d’efficacité énergétique de 55 % minimum et une sortie des classes énergivores F ou G en ciblant les ménages aux revenus intermédiaires en maison individuelle qui ne sont pas éligibles à l’aide de l’agence nationale de l'habitat (ANAH) « Habiter Mieux sérénité ». Modification de l'article 200 quater du CGI. | -4 000 |
+| Impact de la suppression progressive du tarif réduit de TICPE dédié au Gazole Non Routier (GNR) et des nouveaux tarifs réduits mis en place | -7 000 |
+| Prorogation du rehaussement du taux de la réduction d’impôt « Madelin » de 18 % à 25 % pour les versements effectués jusqu’au 31 décembre 2020. Modification de l'article 199 terdecies-0 A du CGI. | -21 000 |
+| Prorogation jusqu'au 31 décembre 2022 du crédit d'impôt en faveur des métiers d'art qui arrive à échéance au 31 décembre 2019 (modification de l'article 244 quater O du CGI). | -24 000 |
+| Prorogation de trois années, soit jusqu'au 31 décembre 2022, de la réduction d'impôt "Malraux" pour les immeubles situés dans un quartier ancien dégradé (QAD) ou dans un quartier ancien présentant une concentration élevée d'habitat ancien dégradé et faisant l'objet d'une convention pluriannuelle dans le cadre du nouveau programme national de renouvellement urbain (NPNRU). Modification de l'article 199 tervicies du CGI. | -26 000 |
+| Réintroduction, pour les ménages des déciles 9 et 10, d'un soutien du Crédit d’Impôt Transition Énergétique (CITE) pour les travaux d’isolation des murs et des toitures. Modification de l'article 200 quater du CGI. | -39 000 |
 | Loi de finances initiale pour 2019 | 678 000 |
-| • Prorogation et extension d'un an du CITE (jusqu'au 31/12/2019) | 950 000 |
-| • Remise en cause de la trajectoire de la hausse de composante carbone prévue par la LFI pour 2018. suppression de la trajectoire des tarifs de la taxe intérieure de consommation sur les produits énergétiques (TICPE), de la taxe intérieure de consommation sur le gaz naturel (TICGN) et de la taxe intérieure de consommation sur les houilles, les lignites et les cokes (TICC) pour les années 2019 à 2022. (article 265 du code des douanes) | 72 000 |
-| • Prorogation du rehaussement du taux de la réduction d’impôt « Madelin » de 18 % à 25 % pour les versements effectués jusqu’au 31 décembre 2019. (Modification de l'article 199 terdecies-0 A du CGI) | 35 000 |
-| • Plafonnement de l’abattement sur les bénéfices en faveur des jeunes agriculteurs | 2 000 |
-| • Prorogation la réduction d'impôt en faveur de l’investissement dans certains types de résidences dite « Censi-Bouvard » sur trois ans. Article 199 sexvicies du CGI | -7 000 |
-| • Réforme des aides fiscales en faveur de la gestion des risques et de l'investissement agricoles | -8 000 |
-| • Prorogation pour trois ans et ajustements du crédit d'impôt « éco-prêt à taux 0 » (éco-PTZ) | -12 000 |
-| • Création de zones franches d'activité nouvelle génération (ZFANG) - substitution du ZRR (ancien), ZFU-TE (ancien) et ZFA (ancien) par le ZFANG dans les DROM | -15 000 |
-| • Prorogation du dispositif de trois ans, soit jusqu’en 2022, du crédit d'impôt en faveur des agriculteurs au titre des dépenses engagées pour assurer leur remplacement pour congé entre le 1er janvier 2006 et le 31 décembre 2019 par l'emploi direct de salariés ou par le recours à des personnes mises à disposition par un tiers (article 200 undecies du CGI). | -18 000 |
-| • Plafonnement de la réduction d'impôt sur le revenu dans les DOM | -47 000 |
-| • Instauration du prélèvement à la source de l'impôt sur le revenu en 2018 | -274 000 |
+| Prorogation et extension d'un an du CITE (jusqu'au 31/12/2019) | 950 000 |
+| Remise en cause de la trajectoire de la hausse de composante carbone prévue par la LFI pour 2018. suppression de la trajectoire des tarifs de la taxe intérieure de consommation sur les produits énergétiques (TICPE), de la taxe intérieure de consommation sur le gaz naturel (TICGN) et de la taxe intérieure de consommation sur les houilles, les lignites et les cokes (TICC) pour les années 2019 à 2022. (article 265 du code des douanes) | 72 000 |
+| Prorogation du rehaussement du taux de la réduction d’impôt « Madelin » de 18 % à 25 % pour les versements effectués jusqu’au 31 décembre 2019. (Modification de l'article 199 terdecies-0 A du CGI) | 35 000 |
+| Plafonnement de l’abattement sur les bénéfices en faveur des jeunes agriculteurs | 2 000 |
+| Prorogation la réduction d'impôt en faveur de l’investissement dans certains types de résidences dite « Censi-Bouvard » sur trois ans. Article 199 sexvicies du CGI | -7 000 |
+| Réforme des aides fiscales en faveur de la gestion des risques et de l'investissement agricoles | -8 000 |
+| Prorogation pour trois ans et ajustements du crédit d'impôt « éco-prêt à taux 0 » (éco-PTZ) | -12 000 |
+| Création de zones franches d'activité nouvelle génération (ZFANG) - substitution du ZRR (ancien), ZFU-TE (ancien) et ZFA (ancien) par le ZFANG dans les DROM | -15 000 |
+| Prorogation du dispositif de trois ans, soit jusqu’en 2022, du crédit d'impôt en faveur des agriculteurs au titre des dépenses engagées pour assurer leur remplacement pour congé entre le 1er janvier 2006 et le 31 décembre 2019 par l'emploi direct de salariés ou par le recours à des personnes mises à disposition par un tiers (article 200 undecies du CGI). | -18 000 |
+| Plafonnement de la réduction d'impôt sur le revenu dans les DOM | -47 000 |
+| Instauration du prélèvement à la source de l'impôt sur le revenu en 2018 | -274 000 |
 | Loi de financement de la sécurité sociale pour 2018 | 14 000 |
-| • Création d’un dispositif d’exonération généralisé de début d’activité pour les créateurs d’entreprises | 14 000 |
+| Création d’un dispositif d’exonération généralisé de début d’activité pour les créateurs d’entreprises | 14 000 |
 | Loi de finances initiale pour 2018 | 459 370 |
-| • Déductibilité à l'IR su supplément de contribution sociale généralisée résultant de l'augmentation de son taux. Majoration de 1,7 point de la part de CSG déductible des différentes catégories de revenus imposés au barème de l'impôt sur le revenu. Baisse des cotisations sociales. Modification de l'article 154 quinquies du CGI. Dispositions applicables à compter de l'imposition des revenus 2018. Interaction entre bascule CSG - cotisations sociales et passage au PAS. | 556 000 |
-| • Maintien jusqu’au 31 décembre 2019 des effets du classement des communes en ZRR pour celles qui en sont sorties au 1erjuillet 2017 et qui ne sont pas des communes de montagne. Introduction d'un critère alternatif à la densité de population pour qu’une commune soit classée en ZRR, à savoir le déclin démographique depuis quarante ans dans les arrondissements à dominante rurale. | -1 183 |
-| • Prorogation le volet travaux de réhabilitation et travaux de confortation contre le risque sismique jusqu’au 31 décembre 2020, en l’étendant aux travaux de confortation contre le risque cyclonique. Modification du e du 2 de l'article 199 undecies A du code général des impôts. Dispositions applicables aux travaux achevés à compter du 1er janvier 2018. | -1 600 |
-| • Maintenir le bénéfice du dispositif « Pinel » pour tous les logements situés dans des communes de la zone B2 ou C bénéficiant d’un agrément, dès lors que les permis de construire ont été délivrés au plus tard le 31 décembre 2017 et à la condition que ces logements soient acquis par les contribuables au plus tard le 31 décembre 2018. Modification de l'article 199 novovicies du CGI. | -3 657 |
-| • Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022. Fixation du tarif de CSPE sur la période 2018-2022 | -72 083 |
-| • Prorogation de 4 ans et recentrage de la réduction d'impôt en faveur de l'investissement locatif intermédiaire (dispositif "Pinel"). Dispositif réservé à compter du 1er janvier 2018 aux seules acquisitions ou constructions de logements réalisées dans les zones A, A bis et B1 du territoire. Modification de l'article 199 novovicies du CGI. Porogation jusqu'aux investissements réalisés au 31 décembre 2021. | -201 026 |
-| • Baisse du taux du CICE à 6% en 2018 et suppression du crédit d'impôt pour les rémunérations versées à compter de 2019. Modification puis abrogation de l'article 244 quater C du CGI. | 182 919 |
+| Déductibilité à l'IR su supplément de contribution sociale généralisée résultant de l'augmentation de son taux. Majoration de 1,7 point de la part de CSG déductible des différentes catégories de revenus imposés au barème de l'impôt sur le revenu. Baisse des cotisations sociales. Modification de l'article 154 quinquies du CGI. Dispositions applicables à compter de l'imposition des revenus 2018. Interaction entre bascule CSG - cotisations sociales et passage au PAS. | 556 000 |
+| Maintien jusqu’au 31 décembre 2019 des effets du classement des communes en ZRR pour celles qui en sont sorties au 1erjuillet 2017 et qui ne sont pas des communes de montagne. Introduction d'un critère alternatif à la densité de population pour qu’une commune soit classée en ZRR, à savoir le déclin démographique depuis quarante ans dans les arrondissements à dominante rurale. | -1 183 |
+| Prorogation le volet travaux de réhabilitation et travaux de confortation contre le risque sismique jusqu’au 31 décembre 2020, en l’étendant aux travaux de confortation contre le risque cyclonique. Modification du e du 2 de l'article 199 undecies A du code général des impôts. Dispositions applicables aux travaux achevés à compter du 1er janvier 2018. | -1 600 |
+| Maintenir le bénéfice du dispositif « Pinel » pour tous les logements situés dans des communes de la zone B2 ou C bénéficiant d’un agrément, dès lors que les permis de construire ont été délivrés au plus tard le 31 décembre 2017 et à la condition que ces logements soient acquis par les contribuables au plus tard le 31 décembre 2018. Modification de l'article 199 novovicies du CGI. | -3 657 |
+| Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022. Fixation du tarif de CSPE sur la période 2018-2022 | -72 083 |
+| Prorogation de 4 ans et recentrage de la réduction d'impôt en faveur de l'investissement locatif intermédiaire (dispositif "Pinel"). Dispositif réservé à compter du 1er janvier 2018 aux seules acquisitions ou constructions de logements réalisées dans les zones A, A bis et B1 du territoire. Modification de l'article 199 novovicies du CGI. Porogation jusqu'aux investissements réalisés au 31 décembre 2021. | -201 026 |
+| Baisse du taux du CICE à 6% en 2018 et suppression du crédit d'impôt pour les rémunérations versées à compter de 2019. Modification puis abrogation de l'article 244 quater C du CGI. | 182 919 |
 | Loi n°2018-1213 portant mesures d'urgence économiques et sociales | -177 000 |
-| • Retour IR de l'exonération de charges salariales sur les heures supplémentaires | 160 000 |
-| • Exonération d'impôt sur le revenu des heures supplémentaires et complémentaires à compter du 1er janvier 2019 dans la limite des 5000 premiers euros nets imposables d'heures supplémentaires (article 81 quater CGI) | -372 000 |
-| • Retour IR du rétablissement de la CSG à 6,6 % pour certains titulaires de revenus de remplacement | 35 000 |
+| Retour IR de l'exonération de charges salariales sur les heures supplémentaires | 160 000 |
+| Exonération d'impôt sur le revenu des heures supplémentaires et complémentaires à compter du 1er janvier 2019 dans la limite des 5000 premiers euros nets imposables d'heures supplémentaires (article 81 quater CGI) | -372 000 |
+| Retour IR du rétablissement de la CSG à 6,6 % pour certains titulaires de revenus de remplacement | 35 000 |
 | Loi de finances rectificative pour 2017 (II) | 67 375 |
-| • Mise en place d'un abattement exceptionnel applicable, sous conditions, aux plus-values de cessions en zones A et A bis, engagées du 1er janvier 2018 au 31 décembre 2020 de terrains à bâtir ou de biens immobiliers bâtis destinés à la démolition en vue de la réalisation de logements. Son taux est fixé à 70% ou 85% sous conditions. L'abattement est applicable à la taxe prévue à l'article 1609 nonies G du code général des impôts. | 60 000 |
-| • Prorogation des exonérations existantes des plus-values immobilières en faveur des cessions directes ou indirectes réalisées au profit d’organismes en charge du logement social jusqu’au 31 décembre 2020. Modification du 7°, du 8° et du 9° du II de l'article 150 U du code général des impôts. | 10 000 |
-| • Exonération d’impôt sur les bénéfices totale les deux premières années, puis s’appliquant à 75 %, 50 % et 25 % de l’assiette les trois années suivantes pour les PME créées entre le 1erjanvier 2018 et le 31 décembre 2020 dans un bassin urbain à dynamiser. L'exonération est réservée aux entreprises dont au moins la moitié des salariés réside dans le bassin minier. Création de l'article 44 sexdecies du code général des impôts. | -2 625 |
+| Mise en place d'un abattement exceptionnel applicable, sous conditions, aux plus-values de cessions en zones A et A bis, engagées du 1er janvier 2018 au 31 décembre 2020 de terrains à bâtir ou de biens immobiliers bâtis destinés à la démolition en vue de la réalisation de logements. Son taux est fixé à 70% ou 85% sous conditions. L'abattement est applicable à la taxe prévue à l'article 1609 nonies G du code général des impôts. | 60 000 |
+| Prorogation des exonérations existantes des plus-values immobilières en faveur des cessions directes ou indirectes réalisées au profit d’organismes en charge du logement social jusqu’au 31 décembre 2020. Modification du 7°, du 8° et du 9° du II de l'article 150 U du code général des impôts. | 10 000 |
+| Exonération d’impôt sur les bénéfices totale les deux premières années, puis s’appliquant à 75 %, 50 % et 25 % de l’assiette les trois années suivantes pour les PME créées entre le 1erjanvier 2018 et le 31 décembre 2020 dans un bassin urbain à dynamiser. L'exonération est réservée aux entreprises dont au moins la moitié des salariés réside dans le bassin minier. Création de l'article 44 sexdecies du code général des impôts. | -2 625 |
 | Loi du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique | 20 000 |
-| • Prorogation de l'abattement sur les bénéfices applicable dans les zones franches d'activité (ZFA) en 2018 et 2019. Le taux appliqué est celui de 2017. Modification de l'article 44 quaterdecies du code général des impôts. | 20 000 |
+| Prorogation de l'abattement sur les bénéfices applicable dans les zones franches d'activité (ZFA) en 2018 et 2019. Le taux appliqué est celui de 2017. Modification de l'article 44 quaterdecies du code général des impôts. | 20 000 |
 | Loi de finances rectificative pour 2016 | 5 000 |
-| • Prorogation de deux ans jusqu'en 2019 du bénéfice de la réduction Malraux aux opérations de restauration réalisées dans les quartiers visés par le PNRQAD et dans les quartiers présentant une concentration élevée d'habitat ancien dégradé et faisant l'objet d'une convention pluri-annuelle dans le cadre du nouveau programme national de renouvellement urbain (NPNRU). Modification des 2° et 2° bis du I de l'article 199 tervicies du code général des impôts. | 5 000 |
+| Prorogation de deux ans jusqu'en 2019 du bénéfice de la réduction Malraux aux opérations de restauration réalisées dans les quartiers visés par le PNRQAD et dans les quartiers présentant une concentration élevée d'habitat ancien dégradé et faisant l'objet d'une convention pluri-annuelle dans le cadre du nouveau programme national de renouvellement urbain (NPNRU). Modification des 2° et 2° bis du I de l'article 199 tervicies du code général des impôts. | 5 000 |
 | Loi de finances initiale pour 2017 | 18 000 |
-| • Prorogation jusqu'aux revenus 2019 du crédit d'impôt au titre des dépenses engagées par les exploitants agricoles pour assurer leur remplacement. Modification de l'article 200 undecies du code général des impôts. | 17 000 |
-| • Augmentation du taux de crédit d'impôt pour certains investissements réalisés et exploités en Corse par les très petites entreprises. Le taux est porté à 30 % pour les entreprises qui emploient moins de 11 salariés et réalisent moins de 2M€ de chiffre d'affaires ou dont le bilan est inférieur à 2 M€. Ajout d'un 3° bis au I de l'article 244 quater E du code général des impôts. Dispositions applicables aux exercices clos à compter du 31 décembre 2017. | 1 000 |
+| Prorogation jusqu'aux revenus 2019 du crédit d'impôt au titre des dépenses engagées par les exploitants agricoles pour assurer leur remplacement. Modification de l'article 200 undecies du code général des impôts. | 17 000 |
+| Augmentation du taux de crédit d'impôt pour certains investissements réalisés et exploités en Corse par les très petites entreprises. Le taux est porté à 30 % pour les entreprises qui emploient moins de 11 salariés et réalisent moins de 2M€ de chiffre d'affaires ou dont le bilan est inférieur à 2 M€. Ajout d'un 3° bis au I de l'article 244 quater E du code général des impôts. Dispositions applicables aux exercices clos à compter du 31 décembre 2017. | 1 000 |
 | Loi de finances rectificative pour 2015 | -4 000 |
-| • Imputation sur le revenu imposable de la perte en capital subie par des particuliers qui consentent des prêts à une entreprise via un intermédiaire en financement participatif ou des prêts sans intérêts Création de l'article 125-00 A du code général des impôts. Dispositions applcables aux prêts consentis à compter du 1er janvier 2016. | -1 000 |
-| • Réforme des zones de revitalisation rurale. Prorogation de l'exonération d'impôt sur les bénéfices jusqu'au 31 décembre 2020 et réforme du dispositif des ZRR en modifiant notamment les critères de classement. Modification de l'article 44 quindecies du code général des impôts. | -3 000 |
+| Imputation sur le revenu imposable de la perte en capital subie par des particuliers qui consentent des prêts à une entreprise via un intermédiaire en financement participatif ou des prêts sans intérêts Création de l'article 125-00 A du code général des impôts. Dispositions applcables aux prêts consentis à compter du 1er janvier 2016. | -1 000 |
+| Réforme des zones de revitalisation rurale. Prorogation de l'exonération d'impôt sur les bénéfices jusqu'au 31 décembre 2020 et réforme du dispositif des ZRR en modifiant notamment les critères de classement. Modification de l'article 44 quindecies du code général des impôts. | -3 000 |
 | Loi de finances rectificative pour 2014 (II) | -8 708 |
-| • Prorogation de six ans jusqu'en 2020 de l'exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d'aide à finalité régionale. Modification de l'article 44 sexies du code général des impôts. | -1 304 |
-| • Prorogation de six ans de l'exonération du bénéfice réalisé par les entreprises qui créent ou implantent une activité dans une ZFU territoire entrepreneur entre le 1er ajnvier 2015 et le 31 décembre 2020. Abaissement du plafond de bénéfice exonéré à 50 000 € au lieu de 100 000 €. Dénomination "Zone franche urbaine - territoire entrepreneur". Modification de l'article 44 octies A du code général des impôts. | -7 404 |
+| Prorogation de six ans jusqu'en 2020 de l'exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d'aide à finalité régionale. Modification de l'article 44 sexies du code général des impôts. | -1 304 |
+| Prorogation de six ans de l'exonération du bénéfice réalisé par les entreprises qui créent ou implantent une activité dans une ZFU territoire entrepreneur entre le 1er ajnvier 2015 et le 31 décembre 2020. Abaissement du plafond de bénéfice exonéré à 50 000 € au lieu de 100 000 €. Dénomination "Zone franche urbaine - territoire entrepreneur". Modification de l'article 44 octies A du code général des impôts. | -7 404 |
 | Mesures de la loi de finances initiale pour 2015 | -114 373 |
-| • Aménagement de la réduction d’impôt sur le revenu en faveur de l’investissement locatif intermédiaire. | -95 373 |
-| • Retour IR de l'augmentation de cotisation salariale AGIRC-ARRCO | -19 000 |
+| Aménagement de la réduction d’impôt sur le revenu en faveur de l’investissement locatif intermédiaire. | -95 373 |
+| Retour IR de l'augmentation de cotisation salariale AGIRC-ARRCO | -19 000 |
 | Mesures de la loi de finances rectificative pour 2013 | 1 000 |
-| • Prorogation d'un an de l'exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d'aides à finalité régionales. Modification de l'article 44 sexies du code général des impôts. | 1 000 |
+| Prorogation d'un an de l'exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d'aides à finalité régionales. Modification de l'article 44 sexies du code général des impôts. | 1 000 |
 | Loi de finances initiale pour 2012 | 3 000 |
-| • Prorogation jusqu'au 31 décembre 2014 du régime d'exonération d'impôt sur les sociétés dans les zones franches urbaines. Modification de l'article 44 octies A du CGI. | 3 000 |
+| Prorogation jusqu'au 31 décembre 2014 du régime d'exonération d'impôt sur les sociétés dans les zones franches urbaines. Modification de l'article 44 octies A du CGI. | 3 000 |
 | Loi de finances initiale pour 2011 | 15 000 |
-| • Abrogation du crédit d'impôt sur le revenu en faveur des intérêts d'emprunts supportés à raison de l'acquisition ou de la construction de l'habitation principale. Partie imputée. Modification de l'article 200 quaterdecies du CGI | 8 000 |
-| • Création pour une durée de trois ans d'un dispositif autonome d'exonération d'impôt sur les bénéfices pour les entreprises qui se créent ou qui sont reprises dans les ZRR. | 7 000 |
+| Abrogation du crédit d'impôt sur le revenu en faveur des intérêts d'emprunts supportés à raison de l'acquisition ou de la construction de l'habitation principale. Partie imputée. Modification de l'article 200 quaterdecies du CGI | 8 000 |
+| Création pour une durée de trois ans d'un dispositif autonome d'exonération d'impôt sur les bénéfices pour les entreprises qui se créent ou qui sont reprises dans les ZRR. | 7 000 |
 | Mesures de la loi pour l'égalité des chances | 12 000 |
-| • Extension du régime d'allègement d'impôt sur les bénéfices prévu à l'article 44 octies du CGI, aux entreprises implantées dans les 15 nouvelles ZFU instituées à partir du 1er janvier 2006 ainsi qu'aux entreprises qui s'implanteront dans ces zones jusqu'au 31 décembre 2011 et prorogation des dispositifs d'exonération pour les premières générations de ZFU. Création de l'article 44 octies A du CGI | 12 000 |
+| Extension du régime d'allègement d'impôt sur les bénéfices prévu à l'article 44 octies du CGI, aux entreprises implantées dans les 15 nouvelles ZFU instituées à partir du 1er janvier 2006 ainsi qu'aux entreprises qui s'implanteront dans ces zones jusqu'au 31 décembre 2011 et prorogation des dispositifs d'exonération pour les premières générations de ZFU. Création de l'article 44 octies A du CGI | 12 000 |
 | Mesures de la loi portant diverses dispositions relatives à l'urbanisme et à l'habitat | 30 000 |
-| • Création de l'amortissement Robien pour les investissements réalisés à compter du 3/04/2003 | 30 000 |
+| Création de l'amortissement Robien pour les investissements réalisés à compter du 3/04/2003 | 30 000 |
 | Autres remboursements et dégrèvements d’impôt sur le revenu |  |
 | Évolution spontanée | 18 618 000 |
 | Mesures antérieures au présent PLF | 282 000 |
 | Loi de finances initiale pour 2020 | 350 000 |
-| • Prorogation du CITE d’une année (jusqu'au 31 décembre 2020), pour les ménages non modestes à l’exclusion des foyers les plus aisés (deux derniers déciles). Instauration d'un montant forfaitaire de crédit d'impôt spécifique à chaque équipement, matériel, appareil ou prestation éligible. Fixation des seuils de ressources conditionnant l'éligibilité des dépenses au CITE pour les dépenses réalisées en outre-mer. Modification de l'article 200 quater du CGI. | 350 000 |
+| Prorogation du CITE d’une année (jusqu'au 31 décembre 2020), pour les ménages non modestes à l’exclusion des foyers les plus aisés (deux derniers déciles). Instauration d'un montant forfaitaire de crédit d'impôt spécifique à chaque équipement, matériel, appareil ou prestation éligible. Fixation des seuils de ressources conditionnant l'éligibilité des dépenses au CITE pour les dépenses réalisées en outre-mer. Modification de l'article 200 quater du CGI. | 350 000 |
 | Loi de finances initiale pour 2011 | -3 000 |
-| • Abrogation du crédit d'impôt sur le revenu en faveur des intérêts d'emprunts supportés à raison de l'acquisition ou de la construction de l'habitation principale. Partie restituée. Modification de l'article 200 quaterdecies du CGI | -3 000 |
+| Abrogation du crédit d'impôt sur le revenu en faveur des intérêts d'emprunts supportés à raison de l'acquisition ou de la construction de l'habitation principale. Partie restituée. Modification de l'article 200 quaterdecies du CGI | -3 000 |
 | Autres | -65 000 |
-| • Contentieux de série à l'IR | -65 000 |
+| Contentieux de série à l'IR | -65 000 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -728,11 +728,11 @@ La prévision s’établit à 2 944 M€ en 2021, soit une baisse de – 301 M�
 | --- | --- |
 | Évolution spontanée | 125 000 |
 | Mesures nouvelles, de périmètre ou de transfert | -200 000 |
-| › • Impact de la baisse des impôts de production sur les frais d'assiette et de recouvrement | -200 000 |
+| › Impact de la baisse des impôts de production sur les frais d'assiette et de recouvrement | -200 000 |
 | Mesures antérieures au présent PLF | -226 000 |
 | Loi de finances initiale pour 2020 | -226 000 |
-| • Impact de la réforme de la fiscalité locale sur les frais d'assiette et de recouvrement de la TFPB | -86 000 |
-| • Impact de la suppression de la taxe d'habitation sur les frais d'assiette et de recouvrement | -140 000 |
+| Impact de la réforme de la fiscalité locale sur les frais d'assiette et de recouvrement de la TFPB | -86 000 |
+| Impact de la suppression de la taxe d'habitation sur les frais d'assiette et de recouvrement | -140 000 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -857,98 +857,98 @@ En 2021, les recettes d’impôt sur les sociétés augmenteraient de 7,9 Md€ 
 | --- | --- |
 | Évolution spontanée | 12 209 876 |
 | Mesures nouvelles, de périmètre ou de transfert | 1 395 000 |
-| › • (Nouvelle) Impact sur l'IS de la baisse des impôts de production | 1 395 000 |
+| › (Nouvelle) Impact sur l'IS de la baisse des impôts de production | 1 395 000 |
 | Mesures antérieures au présent PLF | -4 919 808 |
 | Loi de finances rectificative pour 2020 (III) | -688 000 |
-| • Impact sur l’IS de la modificationde la suppression du tarif réduit de TICPE à compter du 1er juillet 2021 impacte l’IS. | 12 000 |
-| • Mesure de restitution des créances de report en arrière de déficit (dite "carry back") | -700 000 |
+| Impact sur l’IS de la modificationde la suppression du tarif réduit de TICPE à compter du 1er juillet 2021 impacte l’IS. | 12 000 |
+| Mesure de restitution des créances de report en arrière de déficit (dite "carry back") | -700 000 |
 | Loi de finances initiale pour 2020 | -1 169 000 |
-| • Baisse du taux des dépenses de personnel prises en compte dans le calcul du forfait des dépenses de fonctionnement à 43 % au lieu de 50 %. Extension aux entreprises qui engagent un montant de dépenses de recherche supérieur à 10 millions d’euros et n’excédant pas 100 millions d’euros l'obligation documentaire dans une forme allégée. Modification de l'article 244 quater B du CGI. | 230 000 |
-| • Rationalisation de la réduction d'impôt en faveur du mécénat : - baisse du taux de la réduction d’impôt de 60 % à 40 % pour la fraction des versements supérieure à 2 M€ tout en excluant de ce resserrement l’aide gratuite et la fourniture de produits de première nécessité aux personnes en difficulté ; - renforcement de l'éthique du mécénat de compétence. Extension du champ de la réduction d'impôt mécénat à Radio France Modification des articles 238 bis et 238 bis AB du CGI. | 131 000 |
-| • Prorogation jusqu'au 31 décembre 2022 du crédit d'impôt en faveur des métiers d'art qui arrive à échéance au 31 décembre 2019 (modification de l'article 244 quater O du CGI). | -1 000 |
-| • Relèvement de 30% à 40% du taux du crédit d'impôt cinéma et audiovisuel international pour les œuvres de fiction intensive avec effets visuels, à la condition que, au sein du budget de production de l’œuvre, le montant des dépenses afférentes aux travaux de traitement numérique des plans réalisés en France soit supérieur à deux millions d’euros Modification de l'article 220 quaterdecies du CGI | -3 000 |
-| • Augmentation du plafond des versements ouvrant droit à la réduction d'impôt mécénat de 10 000 à 20 000 euros (modification de l'article 238 bis du CGI) | -10 000 |
-| • Hausse de 2€/hL du tarif de TICPE sur le gazole utilisé par les transporteurs routiers de marchandises Modification de l'article 265 septies du code des douanes. | -17 000 |
-| • Maintenir le PTZ pour le financement des logements neufs en zone B2 et C (modification du 2° du I et le B du V de l'article 83 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018) | -31 000 |
-| • Impact sur l'IS de la suppression progressive du tarif réduit de TICPE dédié au Gazole Non Routier (GNR) et des nouveaux tarifs réduits mis en place | -108 000 |
-| • Inflexion de la trajectoire de la baisse du taux de l'IS pour les entreprises redevables réalisant un chiffre d’affaires égal ou supérieur à 250 millions d’euros, en fixant pour les exercices ouverts à compter du 1er janvier 2020 le taux de l'IS à 31 % pour la fraction de bénéfice supérieure à 500 000€ et pour les exercices ouverts à compter du 1er janvier 2021 à 27,5% pour la totalité de leur bénéfice. Coordination avec d'autres dispositifs. Modification du I de l'article 219 du CGI. | -1 360 000 |
+| Baisse du taux des dépenses de personnel prises en compte dans le calcul du forfait des dépenses de fonctionnement à 43 % au lieu de 50 %. Extension aux entreprises qui engagent un montant de dépenses de recherche supérieur à 10 millions d’euros et n’excédant pas 100 millions d’euros l'obligation documentaire dans une forme allégée. Modification de l'article 244 quater B du CGI. | 230 000 |
+| Rationalisation de la réduction d'impôt en faveur du mécénat : - baisse du taux de la réduction d’impôt de 60 % à 40 % pour la fraction des versements supérieure à 2 M€ tout en excluant de ce resserrement l’aide gratuite et la fourniture de produits de première nécessité aux personnes en difficulté ; - renforcement de l'éthique du mécénat de compétence. Extension du champ de la réduction d'impôt mécénat à Radio France Modification des articles 238 bis et 238 bis AB du CGI. | 131 000 |
+| Prorogation jusqu'au 31 décembre 2022 du crédit d'impôt en faveur des métiers d'art qui arrive à échéance au 31 décembre 2019 (modification de l'article 244 quater O du CGI). | -1 000 |
+| Relèvement de 30% à 40% du taux du crédit d'impôt cinéma et audiovisuel international pour les œuvres de fiction intensive avec effets visuels, à la condition que, au sein du budget de production de l’œuvre, le montant des dépenses afférentes aux travaux de traitement numérique des plans réalisés en France soit supérieur à deux millions d’euros Modification de l'article 220 quaterdecies du CGI | -3 000 |
+| Augmentation du plafond des versements ouvrant droit à la réduction d'impôt mécénat de 10 000 à 20 000 euros (modification de l'article 238 bis du CGI) | -10 000 |
+| Hausse de 2€/hL du tarif de TICPE sur le gazole utilisé par les transporteurs routiers de marchandises Modification de l'article 265 septies du code des douanes. | -17 000 |
+| Maintenir le PTZ pour le financement des logements neufs en zone B2 et C (modification du 2° du I et le B du V de l'article 83 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018) | -31 000 |
+| Impact sur l'IS de la suppression progressive du tarif réduit de TICPE dédié au Gazole Non Routier (GNR) et des nouveaux tarifs réduits mis en place | -108 000 |
+| Inflexion de la trajectoire de la baisse du taux de l'IS pour les entreprises redevables réalisant un chiffre d’affaires égal ou supérieur à 250 millions d’euros, en fixant pour les exercices ouverts à compter du 1er janvier 2020 le taux de l'IS à 31 % pour la fraction de bénéfice supérieure à 500 000€ et pour les exercices ouverts à compter du 1er janvier 2021 à 27,5% pour la totalité de leur bénéfice. Coordination avec d'autres dispositifs. Modification du I de l'article 219 du CGI. | -1 360 000 |
 | Loi du 24 juillet 2019 portant création d’une taxe sur les services numériques et modification de la trajectoire de baisse de l’impôt sur les sociétés | -90 000 |
-| • Maintien pour les exercices ouverts du 1er janvier au 31 décembre 2019, du taux normal de l’impôt sur les sociétés pour les entreprises redevables réalisant un chiffre d’affaires supérieur ou égal à 250 millions d’euros sera de 33,33 %, pour la fraction de bénéfice imposable supérieure à 500 000 euros. Le taux normal de 28 % s’appliquera pour la fraction de bénéfice imposable inférieure ou égale à 500 000 euros comme ce sera le cas pour les autres redevables de l’impôt sur les sociétés. Modification article 219 CGI | -90 000 |
+| Maintien pour les exercices ouverts du 1er janvier au 31 décembre 2019, du taux normal de l’impôt sur les sociétés pour les entreprises redevables réalisant un chiffre d’affaires supérieur ou égal à 250 millions d’euros sera de 33,33 %, pour la fraction de bénéfice imposable supérieure à 500 000 euros. Le taux normal de 28 % s’appliquera pour la fraction de bénéfice imposable inférieure ou égale à 500 000 euros comme ce sera le cas pour les autres redevables de l’impôt sur les sociétés. Modification article 219 CGI | -90 000 |
 | Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises | 42 000 |
-| • Impact sur l'IS du relèvement du seuil de versement de la PEEC de 20 à 50 salariés | 20 000 |
-| • Impact sur l'IS de l'application d'un taux réduit pour la participation au FNAL | 11 000 |
-| • Impact sur l'IS du forfait social de 10 % applicable à l’abondement de l’employeur sur la contribution des salariés à l’acquisition de titres de l’entreprise | 6 000 |
-| • Impact sur l'IS du gel des seuils sociaux (FNAL) | 5 000 |
+| Impact sur l'IS du relèvement du seuil de versement de la PEEC de 20 à 50 salariés | 20 000 |
+| Impact sur l'IS de l'application d'un taux réduit pour la participation au FNAL | 11 000 |
+| Impact sur l'IS du forfait social de 10 % applicable à l’abondement de l’employeur sur la contribution des salariés à l’acquisition de titres de l’entreprise | 6 000 |
+| Impact sur l'IS du gel des seuils sociaux (FNAL) | 5 000 |
 | Loi de finances initiale pour 2019 | -61 000 |
-| • Impact sur l’IS de la remise en cause de la trajectoire de la hausse de composante carbone prévue par la LFI pour 2018. (article 265 du code des douanes) | 168 000 |
-| • Impact sur l'IS de la suppression de la trajectoire des tarifs de taxe intérieure de consommation sur les produits énergétiques (TICPE) pour les années 2019 à 2022 - effet sur le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible | 3 000 |
-| • Maintien du CICE pour les exploitations situées à Mayotte étant donné qu’il n’est pas possible de mettre en œuvre les exonérations de cotisations sociales compte tenu du régime spécifique applicable dans ce département d’outre-mer. (modification de l'article 244 quater C du cgi | -1 000 |
-| • Création d'un dispositif d'exonération fiscale pour les entreprises qui se créent dans les zones de développement prioritaires (ZDP). Le nouveau zonage reprend le champ d'application des BUD et s'applique sur tout le territoire de Corse le rendant avantageux pour les entreprises ne relevant pas d'une ZRR. | -3 000 |
-| • Précision du périmètre et des exonérations – Nouveaux tarifs applicables Exonération des réceptions de déchets en provenance d’une installation de stockage qui n’est plus exploitée. Tarif réduit appliqué aux résidus de tri issus de centres de tri performants réceptionnés dans des installations d’incinération présentant un haut rendement énergétique. Harmonisation de la terminologie concernant l’exonération des résidus d’amiante Modification de articles 266 sexies etnoniesdu Code des Douanes | -8 000 |
-| • Permettre aux petites et moyennes entreprises (PME) de déduire de leur résultat imposable 40 % du la valeur d’origine, hors frais financiers, des investissements qu’elles réalisent dans la robotisation et la digitalisation industrielles à compter du 1er janvier 2019 et jusqu’au 31 décembre 2020, à condition que leur commande ou leur début de fabrication soient postérieurs au 20 septembre 2018. (création d'un article 39 decies B) | -15 000 |
-| • Création de zones franches d'activité nouvelle génération (ZFANG) - substitution du ZRR (ancien), ZFU-TE (ancien) et ZFA (ancien) par le ZFANG dans les DROM | -50 000 |
-| • Prorogation jusqu'au 31/12/2022 du CI production phonographique (320128 - 11 M€), du CI pour dépenses de production d'œuvres cinématographiques et audiovisuelles engagées par des entreprises de production exécutive (320140 - 44 M€) ; Limitation du CI pour dépenses de production de spectacles vivants jusqu'au 31/12/2022 (320142 - 10 M€) | -55 000 |
-| • Réforme du régime de l'intégration fiscale | -100 000 |
+| Impact sur l’IS de la remise en cause de la trajectoire de la hausse de composante carbone prévue par la LFI pour 2018. (article 265 du code des douanes) | 168 000 |
+| Impact sur l'IS de la suppression de la trajectoire des tarifs de taxe intérieure de consommation sur les produits énergétiques (TICPE) pour les années 2019 à 2022 - effet sur le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible | 3 000 |
+| Maintien du CICE pour les exploitations situées à Mayotte étant donné qu’il n’est pas possible de mettre en œuvre les exonérations de cotisations sociales compte tenu du régime spécifique applicable dans ce département d’outre-mer. (modification de l'article 244 quater C du cgi | -1 000 |
+| Création d'un dispositif d'exonération fiscale pour les entreprises qui se créent dans les zones de développement prioritaires (ZDP). Le nouveau zonage reprend le champ d'application des BUD et s'applique sur tout le territoire de Corse le rendant avantageux pour les entreprises ne relevant pas d'une ZRR. | -3 000 |
+| Précision du périmètre et des exonérations – Nouveaux tarifs applicables Exonération des réceptions de déchets en provenance d’une installation de stockage qui n’est plus exploitée. Tarif réduit appliqué aux résidus de tri issus de centres de tri performants réceptionnés dans des installations d’incinération présentant un haut rendement énergétique. Harmonisation de la terminologie concernant l’exonération des résidus d’amiante Modification de articles 266 sexies etnoniesdu Code des Douanes | -8 000 |
+| Permettre aux petites et moyennes entreprises (PME) de déduire de leur résultat imposable 40 % du la valeur d’origine, hors frais financiers, des investissements qu’elles réalisent dans la robotisation et la digitalisation industrielles à compter du 1er janvier 2019 et jusqu’au 31 décembre 2020, à condition que leur commande ou leur début de fabrication soient postérieurs au 20 septembre 2018. (création d'un article 39 decies B) | -15 000 |
+| Création de zones franches d'activité nouvelle génération (ZFANG) - substitution du ZRR (ancien), ZFU-TE (ancien) et ZFA (ancien) par le ZFANG dans les DROM | -50 000 |
+| Prorogation jusqu'au 31/12/2022 du CI production phonographique (320128 - 11 M€), du CI pour dépenses de production d'œuvres cinématographiques et audiovisuelles engagées par des entreprises de production exécutive (320140 - 44 M€) ; Limitation du CI pour dépenses de production de spectacles vivants jusqu'au 31/12/2022 (320142 - 10 M€) | -55 000 |
+| Réforme du régime de l'intégration fiscale | -100 000 |
 | Loi de finances initiale pour 2018 | -1 902 679 |
-| • Maintenir jusqu’au 31 décembre 2019 les effets du classement des communes en ZRR pour celles qui en sont sorties au 1erjuillet 2017 et qui ne sont pas des communes de montagne. Introduction d'un critère alternatif à la densité de population pour qu’une commune soit classée en ZRR, à savoir le déclin démographique depuis quarante ans dans les arrondissements à dominante rurale. | -592 |
-| • Prorogation de trois ans jusqu'en 2020 de l'exonération des bénéfices des entreprises qui exercent une activité dans les bassins d'emploi à redynamiser. Modification des deux premières phrases du premier alinéa du I de l'article 44 duodecies du code général des impôts. | -900 |
-| • Suppression de l'exonération de TICPE dont bénéficie le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible. Un remboursement partiel accordé aux exploitants agricoles au delà de 0,91 € par centaine de kilogrammes nets de GPL. Modification de l'article 265 du code des douanes et du II de l'article 32 la loi de finances pour 2014. | -2 994 |
-| • Maintien du PTZ dans le neuf dans les zones B2 et C jusqu'en 2019 et maintenir le PTZ dans les communes couvertes par un contrat de redynamisation de sites de défense (CRSD). | -21 276 |
-| • Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022. Fixation du tarif de CSPE sur la période 2018-2022 | -168 194 |
-| • Prorogation et réforme du prêt à taux zéro (PTZ) | -228 942 |
-| • Diminution du taux normal de l'IS: - en 2019, le taux normal est ramené à 31% tandis que les 500 000 premiers euros de bénéfices continuent à être imposés à 28%; - en 2020, le taux de 28% est généralisé; - en 2021, les taux est ramené à 26,5%; - à compter de 2022 il est ramené à 25%. L'extension du champ du taux réduit d'IS de 15% aux sociétés dont le chiffre d'affaires est compris entre 7,63 M€ et 50 M€ au 1er janvier 2019 est supprimée. Modification de l'article 219 du CGI. | -1 828 000 |
-| • Impact sur l'IS de la transformation du CICE en allègement de cotisations | -2 267 000 |
-| • Baisse du taux 2018 du CICE | 37 426 |
-| • Baisse du taux du CICE à 6% en 2018 et suppresson du crédit d'impôt pour les rémunérations versées à compter de 2019. Modification puis abrogation de l'article 244 quater C du CGI. | 2 577 793 |
+| Maintenir jusqu’au 31 décembre 2019 les effets du classement des communes en ZRR pour celles qui en sont sorties au 1erjuillet 2017 et qui ne sont pas des communes de montagne. Introduction d'un critère alternatif à la densité de population pour qu’une commune soit classée en ZRR, à savoir le déclin démographique depuis quarante ans dans les arrondissements à dominante rurale. | -592 |
+| Prorogation de trois ans jusqu'en 2020 de l'exonération des bénéfices des entreprises qui exercent une activité dans les bassins d'emploi à redynamiser. Modification des deux premières phrases du premier alinéa du I de l'article 44 duodecies du code général des impôts. | -900 |
+| Suppression de l'exonération de TICPE dont bénéficie le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible. Un remboursement partiel accordé aux exploitants agricoles au delà de 0,91 € par centaine de kilogrammes nets de GPL. Modification de l'article 265 du code des douanes et du II de l'article 32 la loi de finances pour 2014. | -2 994 |
+| Maintien du PTZ dans le neuf dans les zones B2 et C jusqu'en 2019 et maintenir le PTZ dans les communes couvertes par un contrat de redynamisation de sites de défense (CRSD). | -21 276 |
+| Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022. Fixation du tarif de CSPE sur la période 2018-2022 | -168 194 |
+| Prorogation et réforme du prêt à taux zéro (PTZ) | -228 942 |
+| Diminution du taux normal de l'IS: - en 2019, le taux normal est ramené à 31% tandis que les 500 000 premiers euros de bénéfices continuent à être imposés à 28%; - en 2020, le taux de 28% est généralisé; - en 2021, les taux est ramené à 26,5%; - à compter de 2022 il est ramené à 25%. L'extension du champ du taux réduit d'IS de 15% aux sociétés dont le chiffre d'affaires est compris entre 7,63 M€ et 50 M€ au 1er janvier 2019 est supprimée. Modification de l'article 219 du CGI. | -1 828 000 |
+| Impact sur l'IS de la transformation du CICE en allègement de cotisations | -2 267 000 |
+| Baisse du taux 2018 du CICE | 37 426 |
+| Baisse du taux du CICE à 6% en 2018 et suppresson du crédit d'impôt pour les rémunérations versées à compter de 2019. Modification puis abrogation de l'article 244 quater C du CGI. | 2 577 793 |
 | Loi de finances rectificative pour 2017 (II) | 5 375 |
-| • Prorogation d'un an du crédit d’impôt pour dépenses de production d’œuvres phonographiques. Modification du III de l'article 220 octies du code général des impôts. | 8 000 |
-| • Exonération d’impôt sur les bénéfices totale les deux premières années, puis s’appliquant à 75 %, 50 % et 25 % de l’assiette les trois années suivantes pour les PME créées entre le 1erjanvier 2018 et le 31 décembre 2020 dans un bassin urbain à dynamiser. L'exonération est réservée aux entreprises dont au moins la moitié des salariés réside dans le bassin minier. Création de l'article 44 sexdecies du code général des impôts. | -2 625 |
+| Prorogation d'un an du crédit d’impôt pour dépenses de production d’œuvres phonographiques. Modification du III de l'article 220 octies du code général des impôts. | 8 000 |
+| Exonération d’impôt sur les bénéfices totale les deux premières années, puis s’appliquant à 75 %, 50 % et 25 % de l’assiette les trois années suivantes pour les PME créées entre le 1erjanvier 2018 et le 31 décembre 2020 dans un bassin urbain à dynamiser. L'exonération est réservée aux entreprises dont au moins la moitié des salariés réside dans le bassin minier. Création de l'article 44 sexdecies du code général des impôts. | -2 625 |
 | Loi du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique | 51 000 |
-| • Prorogation de l'abattement sur les bénéficies applicables ans les zones franches d'activité (ZFA) en 2018 et 2019. Le taux appliqué est celui de 2017. Modification de l'article 44 quaterdecies du code général des impôts. | 47 000 |
-| • Extension de l'abattement sur les bénéfices prévues dans les zones franches d'activités des départements d'outre-mer aux entreprises du secteur du BTP. Ajout d'un g au 3° du III de l'article 44 quaterdecies du code général des impôts. | 4 000 |
+| Prorogation de l'abattement sur les bénéficies applicables ans les zones franches d'activité (ZFA) en 2018 et 2019. Le taux appliqué est celui de 2017. Modification de l'article 44 quaterdecies du code général des impôts. | 47 000 |
+| Extension de l'abattement sur les bénéfices prévues dans les zones franches d'activités des départements d'outre-mer aux entreprises du secteur du BTP. Ajout d'un g au 3° du III de l'article 44 quaterdecies du code général des impôts. | 4 000 |
 | Loi de finances initiale pour 2017 | -1 559 492 |
-| • Prorogation de trois ans du crédit d’impôt pour dépenses de production exécutive d’œuvres cinématographiques Dispositions applicables jusqu'aux dépenses 2019. Modification du IV de l'article 131 de la loi n°2008-1425 de finances pour 2009. | 46 000 |
-| • Prorogation du crédit d'impôt pour les métiers d'art jusqu’au 31 décembre 2019 Modification des articles 244 quater O, 199 ter N, 220 P et 223 O-1-p du code général des impôts. | 25 000 |
-| • Augmentation du taux de crédit d'impôt pour certains investissements réalisés et exploités en Corse par les très petites entreprises. Le taux est porté à 30 % pour les entreprises qui emploient moins de 11 salariés et réalisent moins de 2M€ de chiffre d'affaires ou dont le bilan est inférieur à 2 M€. Ajout d'un 3° bis au I de l'article 244 quater E du code général des impôts. Dispositions applicables aux exercices clos à compter du 31 décembre 2017. | 9 000 |
-| • Prorogation de trois ans du dispositif d'exonération temporaires des bénéfices des jeunes entreprises innovantes (JEI). Modification du G du I de l'article 13 de la loi n°2003-1311 du 30 décembre 2003 de finances pour 2004. | 7 000 |
-| • Extension du crédit d'impôt pour les métiers d'art aux restaurateurs du patrimoine Modification des articles 244 quater O, 199 ter N, 220 P et 223 O-1-p du code général des impôts. Dispositions applicables aux dépenses exposées à compter du 1er janvier 2017. | 3 000 |
-| • Incitation au verdissement des véhicules de société: - augmentation du plafond de déducton fiscale de l'amortissement des véhicules de tourisme qui émettent moins de 60 gCO2/km à 30 000 € au lieu de 18 300 € actuellement; - durcissement de la déductibilité des amortissements et des loyers concernant les véhicules les plus polluants à 9 900 € lorsque ces véhicules ont un taux d'émission de co2 supérieur à 155 g/km en 2017, 150 g/km en 2018, 140 g/km en 2019, 135 g/km en 2020 et 130 g/km en 2021. Modification du a du 4 de l'article 39 du code général des impôts. Dispositions applicables aux véhicules acquis ou loués à compter du 1er janvier 2017. | 2 000 |
-| • Alignement progressif du régime de la déductibilité de la TVA sur l'essence sur celui du gazole: - déductibilité de 10% en 2017, 20% en 2018, 40% en 2019, 60% en 2020 et 80% à compter de 2021 pour les véhicules de tourisme; - déductibilité de 0% en 2017, 20% en 2018, 40% en 2019, 60% en 2020 et 80% à compter de 2021 pour les VUL. Modification du a du 1° du 4 de l'article 298 du code général des impôts. | 1 000 |
-| • Diminution du taux de l'impôt sur les sociétés (IS) Le taux normal d'IS est ramené à 28 %: - dès 2017 pour les PME, jusqu'à 75 000 € de bénéfices; – en 2018, pour l'ensemble des entreprises jusqu'à 500 000 € de bénéfices ; – en 2019, pour les entreprises réalisant un chiffre d'affaires (CA) inférieur à un milliard d'euros sur l'ensemble de leurs bénéfices ; – en 2020, pour l'ensemble des entreprises. Modification du I de l'article 219 et du 1 de l'article 1668 du code général des impôts. | -400 000 |
-| • Hausse du taux du CICE à 7% sur les rémunérations versées à compter du 1er janvier 2017. Modification de l'article 244 quater C du code général des impôts. | -1 252 492 |
+| Prorogation de trois ans du crédit d’impôt pour dépenses de production exécutive d’œuvres cinématographiques Dispositions applicables jusqu'aux dépenses 2019. Modification du IV de l'article 131 de la loi n°2008-1425 de finances pour 2009. | 46 000 |
+| Prorogation du crédit d'impôt pour les métiers d'art jusqu’au 31 décembre 2019 Modification des articles 244 quater O, 199 ter N, 220 P et 223 O-1-p du code général des impôts. | 25 000 |
+| Augmentation du taux de crédit d'impôt pour certains investissements réalisés et exploités en Corse par les très petites entreprises. Le taux est porté à 30 % pour les entreprises qui emploient moins de 11 salariés et réalisent moins de 2M€ de chiffre d'affaires ou dont le bilan est inférieur à 2 M€. Ajout d'un 3° bis au I de l'article 244 quater E du code général des impôts. Dispositions applicables aux exercices clos à compter du 31 décembre 2017. | 9 000 |
+| Prorogation de trois ans du dispositif d'exonération temporaires des bénéfices des jeunes entreprises innovantes (JEI). Modification du G du I de l'article 13 de la loi n°2003-1311 du 30 décembre 2003 de finances pour 2004. | 7 000 |
+| Extension du crédit d'impôt pour les métiers d'art aux restaurateurs du patrimoine Modification des articles 244 quater O, 199 ter N, 220 P et 223 O-1-p du code général des impôts. Dispositions applicables aux dépenses exposées à compter du 1er janvier 2017. | 3 000 |
+| Incitation au verdissement des véhicules de société: - augmentation du plafond de déducton fiscale de l'amortissement des véhicules de tourisme qui émettent moins de 60 gCO2/km à 30 000 € au lieu de 18 300 € actuellement; - durcissement de la déductibilité des amortissements et des loyers concernant les véhicules les plus polluants à 9 900 € lorsque ces véhicules ont un taux d'émission de co2 supérieur à 155 g/km en 2017, 150 g/km en 2018, 140 g/km en 2019, 135 g/km en 2020 et 130 g/km en 2021. Modification du a du 4 de l'article 39 du code général des impôts. Dispositions applicables aux véhicules acquis ou loués à compter du 1er janvier 2017. | 2 000 |
+| Alignement progressif du régime de la déductibilité de la TVA sur l'essence sur celui du gazole: - déductibilité de 10% en 2017, 20% en 2018, 40% en 2019, 60% en 2020 et 80% à compter de 2021 pour les véhicules de tourisme; - déductibilité de 0% en 2017, 20% en 2018, 40% en 2019, 60% en 2020 et 80% à compter de 2021 pour les VUL. Modification du a du 1° du 4 de l'article 298 du code général des impôts. | 1 000 |
+| Diminution du taux de l'impôt sur les sociétés (IS) Le taux normal d'IS est ramené à 28 %: - dès 2017 pour les PME, jusqu'à 75 000 € de bénéfices; – en 2018, pour l'ensemble des entreprises jusqu'à 500 000 € de bénéfices ; – en 2019, pour les entreprises réalisant un chiffre d'affaires (CA) inférieur à un milliard d'euros sur l'ensemble de leurs bénéfices ; – en 2020, pour l'ensemble des entreprises. Modification du I de l'article 219 et du 1 de l'article 1668 du code général des impôts. | -400 000 |
+| Hausse du taux du CICE à 7% sur les rémunérations versées à compter du 1er janvier 2017. Modification de l'article 244 quater C du code général des impôts. | -1 252 492 |
 | Loi de finances rectificative pour 2015 | -2 000 |
-| • Réforme des zones de revitalisation rurale. Prorogation de l'exonération d'impôt sur les bénéfices jusqu'au 31 décembre 2020 et réforme du dispositif des ZRR en modifiant notamment les critères de classement. Modification de l'article 44 quindecies du code général des impôts. | -2 000 |
+| Réforme des zones de revitalisation rurale. Prorogation de l'exonération d'impôt sur les bénéfices jusqu'au 31 décembre 2020 et réforme du dispositif des ZRR en modifiant notamment les critères de classement. Modification de l'article 44 quindecies du code général des impôts. | -2 000 |
 | Loi du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques. | 350 000 |
-| • Sur-amortissement de 40% de certains équipements, applicable aux investissements réalisés entre le 15 avril 2015 et le 14 avril 2016. Restauration de l'article 39 decies du code général des impôts. | 350 000 |
+| Sur-amortissement de 40% de certains équipements, applicable aux investissements réalisés entre le 15 avril 2015 et le 14 avril 2016. Restauration de l'article 39 decies du code général des impôts. | 350 000 |
 | Loi de finances rectificative pour 2014 (II) | 7 328 |
-| • Non déductibilité du résultat fiscal des contributions versées par les établissements bancaires au fonds de garantie des dépôts et de résolution (FGDR) en 2015 et au fonds de résolution unique à compter de 2016. Ajout d'un X à l'article 209 du code général des impôts. | 13 568 |
-| • Prorogation de six ans jusqu'en 2020 de l'exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d'aide à finalité régionale. Modification de l'article 44 sexies du code général des impôts. | -1 304 |
-| • Prorogation de six ans de l'exonération du bénéfice réalisé par les entreprises qui créent ou implantent une activité dans une ZFU territoire entrepreneur entre le 1er ajnvier 2015 et le 31 décembre 2020. Abaissement du plafond de bénéfice exonéré à 50 000 € au lieu de 100 000 €. Dénomination "Zone franche urbaine - territoire entrepreneur". Modification de l'article 44 octies A du code général des impôts. | -4 936 |
+| Non déductibilité du résultat fiscal des contributions versées par les établissements bancaires au fonds de garantie des dépôts et de résolution (FGDR) en 2015 et au fonds de résolution unique à compter de 2016. Ajout d'un X à l'article 209 du code général des impôts. | 13 568 |
+| Prorogation de six ans jusqu'en 2020 de l'exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d'aide à finalité régionale. Modification de l'article 44 sexies du code général des impôts. | -1 304 |
+| Prorogation de six ans de l'exonération du bénéfice réalisé par les entreprises qui créent ou implantent une activité dans une ZFU territoire entrepreneur entre le 1er ajnvier 2015 et le 31 décembre 2020. Abaissement du plafond de bénéfice exonéré à 50 000 € au lieu de 100 000 €. Dénomination "Zone franche urbaine - territoire entrepreneur". Modification de l'article 44 octies A du code général des impôts. | -4 936 |
 | Mesures de la loi de finances initiale pour 2015 | 91 000 |
-| • Prolongation et extension du prêt à taux zéro (PTZ) | 105 000 |
-| • Impact de l'instauration des contributions nouvelles versées par les établissements bancaires en 2015 au fonds de garantie des dépôts et de résolution (FGDR) au titre du mécanisme de la résolution et en 2016 au fonds de résolution unique en vertu des articles 69, 70 et 71 du règlement UE n°806/2014 du Parlement européen et du Conseil du 15 juillet 2014. | -14 000 |
+| Prolongation et extension du prêt à taux zéro (PTZ) | 105 000 |
+| Impact de l'instauration des contributions nouvelles versées par les établissements bancaires en 2015 au fonds de garantie des dépôts et de résolution (FGDR) au titre du mécanisme de la résolution et en 2016 au fonds de résolution unique en vertu des articles 69, 70 et 71 du règlement UE n°806/2014 du Parlement européen et du Conseil du 15 juillet 2014. | -14 000 |
 | Mesures de la loi de finances rectificative pour 2013 | -27 000 |
-| • Prorogation d'un an de l'exonération des bénéfices des entreprises sitéuées dans un bassin d'emploi à redynamiser. Modification du 1er alinéa du I de l'article 44 duodecies du code général des impôts. | 1 000 |
-| • Prorogation d'un an de l'exonération d'impôt sur les bénéfices dans les zones de revitalisation rurale. Modification de l'article 44 quindecies du code général des impôts. | 1 000 |
-| • Prorogation d'un an de l'exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d'aides à finalité régionales. Modification de l'article 44 sexies du code général des impôts. | 1 000 |
-| • Amortissement sur 5 ans des sommes versées pour la souscription en numéraire au capital de PME innovantes ou pour la souscription en numéraire de parts ou actions de fonds communs de placement à risques, de fons professionels de capital investissement ou de sociétés de capital-risque dont l'actif est constitué à hauteur d'un certain pourcentage de titres ou parts de PME innovantes. L'entreprise ne doit pas détenir plus de 20% du capital ou des droits de vote de la PME innovante dans laquelle elle investit. Création de l'article 217 octies du code général des impôts | -30 000 |
+| Prorogation d'un an de l'exonération des bénéfices des entreprises sitéuées dans un bassin d'emploi à redynamiser. Modification du 1er alinéa du I de l'article 44 duodecies du code général des impôts. | 1 000 |
+| Prorogation d'un an de l'exonération d'impôt sur les bénéfices dans les zones de revitalisation rurale. Modification de l'article 44 quindecies du code général des impôts. | 1 000 |
+| Prorogation d'un an de l'exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d'aides à finalité régionales. Modification de l'article 44 sexies du code général des impôts. | 1 000 |
+| Amortissement sur 5 ans des sommes versées pour la souscription en numéraire au capital de PME innovantes ou pour la souscription en numéraire de parts ou actions de fonds communs de placement à risques, de fons professionels de capital investissement ou de sociétés de capital-risque dont l'actif est constitué à hauteur d'un certain pourcentage de titres ou parts de PME innovantes. L'entreprise ne doit pas détenir plus de 20% du capital ou des droits de vote de la PME innovante dans laquelle elle investit. Création de l'article 217 octies du code général des impôts | -30 000 |
 | Loi de finances initiale pour 2014 | 9 000 |
-| • Prorogation de deux ans de l'éco-ptz et familialisation du plafond de RFR en deça duquel le bénéfice du cumul cidd- éco-ptz est accordé; Dispositions applicables aux offres d'avance émises à compter de l'entrée en vigueur du décret prévu et au plus tard au 1er janvier 2015. Familialisation du plafond à compter des offres d'avance émises à compter du 1er janvier 2014. Modification du VII de l'article 99 de la loi n°2008-1425 de finances pour 2009. | 9 000 |
+| Prorogation de deux ans de l'éco-ptz et familialisation du plafond de RFR en deça duquel le bénéfice du cumul cidd- éco-ptz est accordé; Dispositions applicables aux offres d'avance émises à compter de l'entrée en vigueur du décret prévu et au plus tard au 1er janvier 2015. Familialisation du plafond à compter des offres d'avance émises à compter du 1er janvier 2014. Modification du VII de l'article 99 de la loi n°2008-1425 de finances pour 2009. | 9 000 |
 | Loi de finances initiale pour 2012 | 5 660 |
-| • Révision des aides à l’amélioration de la performance énergétique : - allongement de l’éco-prêt à taux zéro pour les rénovations lourdes et modulation de la durée en fonction de l’ampleur des travaux (quinze ans pour un bouquet de trois actions ou pour les travaux permettant d’atteindre une performance énergétique globale minimale, au lieu de dix ans actuellement) ; - rétablissement de la possibilité de cumul entre l’éco-prêt à taux zéro et le CIDD sous condition de ressources (RFR inférieur à un montant fixé par décret qui ne pourra être supérieur à 30 000 €) ; Dispositions applicables aux dépenses payées à compter du 1er janvier 2012 et aux offres de prêt émises à compter du 1er janvier 2012 ou du 1er avril 2012. Modification de l'article 244 quater U du CGI. | 3 660 |
-| • Prorogation jusqu'au 31 décembre 2014 du régime d'exonération d'impôt sur les sociétés dans les zones franches urbaines. Modification de l'article 44 octies A du CGI. | 2 000 |
+| Révision des aides à l’amélioration de la performance énergétique : - allongement de l’éco-prêt à taux zéro pour les rénovations lourdes et modulation de la durée en fonction de l’ampleur des travaux (quinze ans pour un bouquet de trois actions ou pour les travaux permettant d’atteindre une performance énergétique globale minimale, au lieu de dix ans actuellement) ; - rétablissement de la possibilité de cumul entre l’éco-prêt à taux zéro et le CIDD sous condition de ressources (RFR inférieur à un montant fixé par décret qui ne pourra être supérieur à 30 000 €) ; Dispositions applicables aux dépenses payées à compter du 1er janvier 2012 et aux offres de prêt émises à compter du 1er janvier 2012 ou du 1er avril 2012. Modification de l'article 244 quater U du CGI. | 3 660 |
+| Prorogation jusqu'au 31 décembre 2014 du régime d'exonération d'impôt sur les sociétés dans les zones franches urbaines. Modification de l'article 44 octies A du CGI. | 2 000 |
 | Loi de finances initiale pour 2011 | 9 000 |
-| • Création d'un prêt à taux zéro renforcé (PTZ+) avec crédit d'impôt pour la rémunération de la banque qui octroie le prêt. | 5 000 |
-| • Création pour une durée de 3 ans d'un dispositif autonome d'exonération d'impôt sur les bénéfices pour les entreprises qui se créent ou qui sont reprises dans les ZRR. Il diffère du dispositif actuel prévu à l'article 44 sexies du CGI sur les points suivants : - l'application de l'exonération est étendue aux reprises d'intérêt ; - le bénéfice de l'exonération est limité aux entreprises demoins de dix salariés ; - la durée de la période de sortie progressive d'exonération est ramenée de 9 ans à 3 ans. Exonération d'impôt sur les bénéfices pendant 8 ans (5 ans d'exonération totale, puis 3 ans d'exonération partielle dégressive). Exonération de CFE / CVAE / TFPB (pour une durée comprise entre 2 et 5 ans), sur délibération des collectivités territoriales et de leurs établissements publics de coopération intercommunale dotés d'une fiscalité propre. Exonération de taxes pour frais de chambres de commerce et d'industrie et pour frais de chambres de métiers et de l'artisanat (pour une durée comprise entre 2 et 5 ans), sur délibération des organismes consulaires. Partie imputée à l'IS. Modification des articles 44 sexies A, 44 octies, 44 octies A, 44 duodecies, 44 terdecies, 44 quaterdecies du CGI Création de l'article 44 quindecies du CGI | 4 000 |
+| Création d'un prêt à taux zéro renforcé (PTZ+) avec crédit d'impôt pour la rémunération de la banque qui octroie le prêt. | 5 000 |
+| Création pour une durée de 3 ans d'un dispositif autonome d'exonération d'impôt sur les bénéfices pour les entreprises qui se créent ou qui sont reprises dans les ZRR. Il diffère du dispositif actuel prévu à l'article 44 sexies du CGI sur les points suivants : - l'application de l'exonération est étendue aux reprises d'intérêt ; - le bénéfice de l'exonération est limité aux entreprises demoins de dix salariés ; - la durée de la période de sortie progressive d'exonération est ramenée de 9 ans à 3 ans. Exonération d'impôt sur les bénéfices pendant 8 ans (5 ans d'exonération totale, puis 3 ans d'exonération partielle dégressive). Exonération de CFE / CVAE / TFPB (pour une durée comprise entre 2 et 5 ans), sur délibération des collectivités territoriales et de leurs établissements publics de coopération intercommunale dotés d'une fiscalité propre. Exonération de taxes pour frais de chambres de commerce et d'industrie et pour frais de chambres de métiers et de l'artisanat (pour une durée comprise entre 2 et 5 ans), sur délibération des organismes consulaires. Partie imputée à l'IS. Modification des articles 44 sexies A, 44 octies, 44 octies A, 44 duodecies, 44 terdecies, 44 quaterdecies du CGI Création de l'article 44 quindecies du CGI | 4 000 |
 | Mesures de la loi pour l'égalité des chances | 9 000 |
-| • Extension du régime d'allègement d'impôt sur les bénéfices prévu à l'article 44 octies du CGI, ainsi que de l'IFA (art 223 septies), aux entreprises implantées dans les 15 nouvelles ZFU instituées à partir du 1er janvier 2006 ainsi qu'aux entreprises qui s'implanteront dans ces zones jusqu'au 31 décembre 2011 et prorogation des dispositifs d'exonération pour les premières générations de ZFU. Création de l'article 44 octies A du CGI | 9 000 |
+| Extension du régime d'allègement d'impôt sur les bénéfices prévu à l'article 44 octies du CGI, ainsi que de l'IFA (art 223 septies), aux entreprises implantées dans les 15 nouvelles ZFU instituées à partir du 1er janvier 2006 ainsi qu'aux entreprises qui s'implanteront dans ces zones jusqu'au 31 décembre 2011 et prorogation des dispositifs d'exonération pour les premières générations de ZFU. Création de l'article 44 octies A du CGI | 9 000 |
 | Remboursements et dégrèvements Impôt sur les sociétés |  |
 | Évolution spontanée | 30 471 017 |
 | Mesures antérieures au présent PLF | 17 000 |
 | Mesures de la loi de finances initiale pour 2015 | 7 000 |
-| • Taux majoré de crédit d'impôt pour la compétitivité et l'emploi en faveur des entreprises exploitées dans les DOM. Application du taux de 7,5% pour les rémunérations versés en 2015 et de 9% pour les rémunérations versées à compter du 1er janvier 2016 pour les rémunérations versées à des salariés affectés à des exploitations situées dans les DOM. Dispositif applicable à une date fixée par décret publié dans les six mois de réception de la réponse de la commission européenne sur la conformité du dispositif au droit de l'Union européenne en matière d'aides d'État. Modification du III de l'article 244 C du code général des impôts. | 7 000 |
+| Taux majoré de crédit d'impôt pour la compétitivité et l'emploi en faveur des entreprises exploitées dans les DOM. Application du taux de 7,5% pour les rémunérations versés en 2015 et de 9% pour les rémunérations versées à compter du 1er janvier 2016 pour les rémunérations versées à des salariés affectés à des exploitations situées dans les DOM. Dispositif applicable à une date fixée par décret publié dans les six mois de réception de la réponse de la commission européenne sur la conformité du dispositif au droit de l'Union européenne en matière d'aides d'État. Modification du III de l'article 244 C du code général des impôts. | 7 000 |
 | Mesures de la loi de finances rectificative pour 2013 | 10 000 |
-| • Amortissement sur 5 ans des sommes versées pour la souscription en numéraire au capital de PME innovantes ou pour la souscription en numéraire de parts ou actions de fonds communs de placement à risques, de fons professionels de capital investissement ou de sociétés de capital-risque dont l'actif est constitué à hauteur d'un certain pourcentage de titres ou parts de PME innovantes. L'entreprise ne doit pas détenir plus de 20% du capital ou des droits de vote de la PME innovante dans laquelle elle investit. Création de l'article 217 octies du code général des impôts | 10 000 |
+| Amortissement sur 5 ans des sommes versées pour la souscription en numéraire au capital de PME innovantes ou pour la souscription en numéraire de parts ou actions de fonds communs de placement à risques, de fons professionels de capital investissement ou de sociétés de capital-risque dont l'actif est constitué à hauteur d'un certain pourcentage de titres ou parts de PME innovantes. L'entreprise ne doit pas détenir plus de 20% du capital ou des droits de vote de la PME innovante dans laquelle elle investit. Création de l'article 217 octies du code général des impôts | 10 000 |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -1021,7 +1021,7 @@ Le  PLF pour 2021 prévoit un rendement de 60,3 M€ pour l’année 2021 pour 
 |  |  |
 | --- | --- |
 | Mesures nouvelles, de périmètre ou de transfert | 60 300 |
-| › • Reclassement de la CRIS en recettes fiscales | 60 300 |
+| › Reclassement de la CRIS en recettes fiscales | 60 300 |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -1342,9 +1342,9 @@ La prévision s’établit à 10 203 M€ en 2021, soit un niveau inférieur �
 | Évolution spontanée | 74 531 |
 | Mesures antérieures au présent PLF | -126 000 |
 | Loi de finances initiale pour 2018 | 48 000 |
-| • Réforme des PVI en zones tendues | 48 000 |
+| Réforme des PVI en zones tendues | 48 000 |
 | Loi de finances initiale pour 2011 | -174 000 |
-| • Taxation au fil de l'eau des PEL | -174 000 |
+| Taxation au fil de l'eau des PEL | -174 000 |
 <!-- /tableau -->
 
 ### Taxe sur les services numériques (ligne 1430)
@@ -1378,7 +1378,7 @@ La prévision s’établit à 358 M€ en 2021, en baisse de 47 M€ par rapport
 |  |  |
 | --- | --- |
 | Mesures nouvelles, de périmètre ou de transfert | 5 617 000 |
-| › • Rebudgétisation temporaire de la taxe d'habitation sur les résidences principales | 5 617 000 |
+| › Rebudgétisation temporaire de la taxe d'habitation sur les résidences principales | 5 617 000 |
 <!-- /tableau -->
 
 ### Cotisation foncière des entreprises (affectation temporaire à l'État en 2010) (ligne 1498)
@@ -1438,19 +1438,19 @@ La prévision s’établit à 1 129 M€ en 2021, en hausse de 424 M€ par rapp
 | (en milliers d'euros) |  |  |
 | Évolution spontanée |  | 157 798 |
 | Mesures nouvelles, de périmètre ou de transfert |  | 262 743 |
-| › • (Nouvelle) Baisse du plafond de TA-CFE affectée aux chambres de commerce et d'industrie et aux chambres régionales de métiers et d'artisanat |  | 200 000 |
-| › • Rebudgétisation de la contribution de solidarité territoriale, de la fraction de la taxe d'aménagement du territoire, des entreprises ferroviaires (CAS "TET") | de la taxe sur le résultat | 293 000 |
-| › • (Nouvelle) Hausse du plafond de la taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région Ile-de-France affectée à la SGP |  | -22 000 |
-| › • (Nouvelle) Hausse du plafond de la contribution pour la vie étudiante |  | -10 000 |
-| › • (Nouvelle) Impact de la baisse des impôts de production sur l'écrêtement de TA-CFE |  | -87 000 |
-| › • (Nouvelle) Baisse du rendement des taxes affectées aux chambres de commerce et d'industrie |  | -111 257 |
+| › (Nouvelle) Baisse du plafond de TA-CFE affectée aux chambres de commerce et d'industrie et aux chambres régionales de métiers et d'artisanat |  | 200 000 |
+| › Rebudgétisation de la contribution de solidarité territoriale, de la fraction de la taxe d'aménagement du territoire, des entreprises ferroviaires (CAS "TET") | de la taxe sur le résultat | 293 000 |
+| › (Nouvelle) Hausse du plafond de la taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région Ile-de-France affectée à la SGP |  | -22 000 |
+| › (Nouvelle) Hausse du plafond de la contribution pour la vie étudiante |  | -10 000 |
+| › (Nouvelle) Impact de la baisse des impôts de production sur l'écrêtement de TA-CFE |  | -87 000 |
+| › (Nouvelle) Baisse du rendement des taxes affectées aux chambres de commerce et d'industrie |  | -111 257 |
 | Mesures antérieures au présent PLF |  | 4 000 |
 | Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises |  | 1 000 |
-| • Compensation Pacte 2018 - écrêtement CCI |  | 1 000 |
+| Compensation Pacte 2018 - écrêtement CCI |  | 1 000 |
 | Loi de finances initiale pour 2016 |  | 2 000 |
-| • Relèvement du taux de la taxe pour le financement du fonds de soutien aux collectivités territoriales. Taux fixé à 0,0642% de 2016 à 2015 puis à 0,0505% de 2026 à 2028. Affectation de 28 M€ à la CNAMTS de 2016 à 2025 Modification de l'article 235 ter ZE bis du code général des impôts. |  | 2 000 |
+| Relèvement du taux de la taxe pour le financement du fonds de soutien aux collectivités territoriales. Taux fixé à 0,0642% de 2016 à 2015 puis à 0,0505% de 2026 à 2028. Affectation de 28 M€ à la CNAMTS de 2016 à 2025 Modification de l'article 235 ter ZE bis du code général des impôts. |  | 2 000 |
 | Loi de finances rectificative pour 2014 (II) |  | 1 000 |
-| • Création d'une taxe destinée à financer le fonds de soutien aux collectivités territoriales ayant contracté des "emprunts toxiques". L'assiette de la taxe est identique à celle de la taxe sur les risques systémiques. Son taux est fixé à 0,021%. La taxe n'est pas déductible du résultat fiscal. Création de l'article 235 ter ZE bis du code général des impôts. Modification du 4° du 1 de l'article 39 du même code. |  | 1 000 |
+| Création d'une taxe destinée à financer le fonds de soutien aux collectivités territoriales ayant contracté des "emprunts toxiques". L'assiette de la taxe est identique à celle de la taxe sur les risques systémiques. Son taux est fixé à 0,021%. La taxe n'est pas déductible du résultat fiscal. Création de l'article 235 ter ZE bis du code général des impôts. Modification du 4° du 1 de l'article 39 du même code. |  | 1 000 |
 | Dispositions applicables de 2015 à 2029. |  |  |
 <!-- /tableau -->
 
@@ -1556,40 +1556,40 @@ La prévision de TICPE nette revenant à l’État s’établit à 18,3 Md€. A
 | --- | --- |
 | Évolution spontanée | 1 977 244 |
 | Mesures nouvelles, de périmètre ou de transfert | 6 578 000 |
-| › • Rebudgétisation de la fraction de TICPE affectée au CAS "Transition énergétique" | 6 277 000 |
-| › • Ajustement de la fraction de TICPE affectée à l'AFITF | 301 000 |
+| › Rebudgétisation de la fraction de TICPE affectée au CAS "Transition énergétique" | 6 277 000 |
+| › Ajustement de la fraction de TICPE affectée à l'AFITF | 301 000 |
 | Mesures antérieures au présent PLF | 1 657 656 |
 | Loi de finances rectificative pour 2020 (III) | -696 000 |
-| • Modification de la chronique de suppression du tarif réduit de TICPE du gazole non routier. Initialement prévue en trois étapes (1er juillet 2020, 1er janvier 2021 et 1er janvier 2022), le présent article prévoit une suppression du tarif réduit en une seule fois au 1er juillet 2021. | -696 000 |
+| Modification de la chronique de suppression du tarif réduit de TICPE du gazole non routier. Initialement prévue en trois étapes (1er juillet 2020, 1er janvier 2021 et 1er janvier 2022), le présent article prévoit une suppression du tarif réduit en une seule fois au 1er juillet 2021. | -696 000 |
 | Loi de finances initiale pour 2020 | 1 067 000 |
-| • Suppression progressive du tarif réduit de TICPE dédié au gazole sous condition d'emploi, dit Gazole Non Routier (GNR) et GPL non routier. Hausse progressive du tarif réduit GNR à compter du 1erjuillet 2020 et suppression définitive au 1erjanvier 2022. Modifie l'article 265 du code des douanes. Maintien du tarif réduit de TICPE à 18,82€/hL pour le gazole utilisé pour le transport ferroviaire de personnes ou de marchandises (nouvel article 265 octies B du code des douanes) | 578 000 |
-| • Mise en place progressive d'un nouveau tarif réduit de TICPE pour le gazole utilisé par les entreprises grandes consommatrices d'énergie pour les travaux statiques et de terrassement de la manutention portuaire dans l'enceinte des ports maritimes et fluviaux au moins partiellement dédiés au transport international de marchandises (nouvel article 265 octies C du code des douanes) | -1 000 |
-| • Mise en place progressive d'un nouveau tarif réduit de TICPE pour le gazole utilisé par les entreprises grandes consommatrices d'énergie pour les travaux statiques et de terrassement de leurs activités extractives (nouvel article 265 octies C du code des douanes) | -2 000 |
-| • Extension de l'exonération de TICPE à l'ensemble de la navigation sur les eaux intérieures (sauf plaisance privée), initialement prévue au e du 1 de l'article 265 bis du code des douanes pour le transport fluvial de marchandises | -4 000 |
-| • Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation | 496 000 |
+| Suppression progressive du tarif réduit de TICPE dédié au gazole sous condition d'emploi, dit Gazole Non Routier (GNR) et GPL non routier. Hausse progressive du tarif réduit GNR à compter du 1erjuillet 2020 et suppression définitive au 1erjanvier 2022. Modifie l'article 265 du code des douanes. Maintien du tarif réduit de TICPE à 18,82€/hL pour le gazole utilisé pour le transport ferroviaire de personnes ou de marchandises (nouvel article 265 octies B du code des douanes) | 578 000 |
+| Mise en place progressive d'un nouveau tarif réduit de TICPE pour le gazole utilisé par les entreprises grandes consommatrices d'énergie pour les travaux statiques et de terrassement de la manutention portuaire dans l'enceinte des ports maritimes et fluviaux au moins partiellement dédiés au transport international de marchandises (nouvel article 265 octies C du code des douanes) | -1 000 |
+| Mise en place progressive d'un nouveau tarif réduit de TICPE pour le gazole utilisé par les entreprises grandes consommatrices d'énergie pour les travaux statiques et de terrassement de leurs activités extractives (nouvel article 265 octies C du code des douanes) | -2 000 |
+| Extension de l'exonération de TICPE à l'ensemble de la navigation sur les eaux intérieures (sauf plaisance privée), initialement prévue au e du 1 de l'article 265 bis du code des douanes pour le transport fluvial de marchandises | -4 000 |
+| Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation | 496 000 |
 | Loi de finances initiale pour 2019 | -2 837 000 |
-| • Suppression de la trajectoire des tarifs de taxe intérieure de consommation sur les produits énergétiques (TICPE) pour les années 2019 à 2022 - effet sur le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible | -82 000 |
-| • Remise en cause la trajectoire de la hausse de composante carbone prévue par la LFI pour 2018. supprimer la trajectoire des tarifs de la taxe intérieure de consommation sur les produits énergétiques (TICPE), de la taxe intérieure de consommation sur le gaz naturel (TICGN) et de la taxe intérieure de consommation sur les houilles, les lignites et les cokes (TICC) pour les années 2019 à 2022. (article 265 du code des douanes) | -2 755 000 |
+| Suppression de la trajectoire des tarifs de taxe intérieure de consommation sur les produits énergétiques (TICPE) pour les années 2019 à 2022 - effet sur le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible | -82 000 |
+| Remise en cause la trajectoire de la hausse de composante carbone prévue par la LFI pour 2018. supprimer la trajectoire des tarifs de la taxe intérieure de consommation sur les produits énergétiques (TICPE), de la taxe intérieure de consommation sur le gaz naturel (TICGN) et de la taxe intérieure de consommation sur les houilles, les lignites et les cokes (TICC) pour les années 2019 à 2022. (article 265 du code des douanes) | -2 755 000 |
 | Loi de finances initiale pour 2018 | 2 837 379 |
-| • Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022. Fixation du tarif de CSPE sur la période 2018-2022 | 2 755 228 |
-| • Suppression de l'exonération de TICPE dont bénéficie le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible. Un remboursement partiel accordé aux exploitants agricoles au delà de 0,91 € par centaine de kilogrammes nets de GPL. Modification de l'article 265 du code des douanes et du II de l'article 32 la loi de finances pour 2014. | 82 150 |
+| Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022. Fixation du tarif de CSPE sur la période 2018-2022 | 2 755 228 |
+| Suppression de l'exonération de TICPE dont bénéficie le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible. Un remboursement partiel accordé aux exploitants agricoles au delà de 0,91 € par centaine de kilogrammes nets de GPL. Modification de l'article 265 du code des douanes et du II de l'article 32 la loi de finances pour 2014. | 82 150 |
 | Autres | 1 286 277 |
-| • Ajustement de la fraction de TICPE affectée aux régions au titre des transferts de compétences | 445 062 |
-| • Ajustement de la fraction de TICPE affectée aux départements au titre des transferts de compétences | 649 596 |
-| • Ajustement de l'évolution spontanée de la TICPE du fait de la baisse du montant transféré à l'AFITF | 191 619 |
+| Ajustement de la fraction de TICPE affectée aux régions au titre des transferts de compétences | 445 062 |
+| Ajustement de la fraction de TICPE affectée aux départements au titre des transferts de compétences | 649 596 |
+| Ajustement de l'évolution spontanée de la TICPE du fait de la baisse du montant transféré à l'AFITF | 191 619 |
 | Remboursement et dégrèvement de taxe intérieure sur les produits énergétiques |  |
 | Évolution spontanée | 2 551 861 |
 | Mesures antérieures au présent PLF | -433 677 |
 | Loi de finances rectificative pour 2020 (III) | -503 000 |
-| • Création d'une avance de trésorerie pour compenser la hausse du tarif GNR pour les agriculteurs en période transitoire (2020 et 2021). Identification du tarif réduit de TICPE dédié aux agriculteurs à 3,86€/hL par coloration rouge et fin de l'avance de trésorerie du secteur due à la gestion du tarif réduit par remboursement à compter du 1erjanvier 2022. | -503 000 |
+| Création d'une avance de trésorerie pour compenser la hausse du tarif GNR pour les agriculteurs en période transitoire (2020 et 2021). Identification du tarif réduit de TICPE dédié aux agriculteurs à 3,86€/hL par coloration rouge et fin de l'avance de trésorerie du secteur due à la gestion du tarif réduit par remboursement à compter du 1erjanvier 2022. | -503 000 |
 | Loi de finances initiale pour 2020 | 69 000 |
-| • Hausse de 2€/hL du tarif de TICPE sur le gazole utilisé par les transporteurs routiers de marchandises et affectation à l’Agence de financement des infrastructures de transport de France (AFITF) du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) ainsi généré Modification de l'article 265 septies du code des douanes. | -87 000 |
-| • Création d'une avance de trésorerie pour compenser la hausse du tarif GNR pour les agriculteurs en période transitoire (2020 et 2021). Identification du tarif réduit de TICPE dédié aux agriculteurs à 3,86€/hL par coloration rouge et fin de l'avance de trésorerie du secteur due à la gestion du tarif réduit par remboursement à compter du 1erjanvier 2022. | 496 000 |
-| • Hausse de 2€/hL du tarif de TICPE sur le gazole utilisé par les transporteurs routiers de marchandises et affectation à l’Agence de financement des infrastructures de transport de France (AFITF) du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) ainsi généré Modification de l'article 265 septies du code des douanes. | -340 000 |
+| Hausse de 2€/hL du tarif de TICPE sur le gazole utilisé par les transporteurs routiers de marchandises et affectation à l’Agence de financement des infrastructures de transport de France (AFITF) du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) ainsi généré Modification de l'article 265 septies du code des douanes. | -87 000 |
+| Création d'une avance de trésorerie pour compenser la hausse du tarif GNR pour les agriculteurs en période transitoire (2020 et 2021). Identification du tarif réduit de TICPE dédié aux agriculteurs à 3,86€/hL par coloration rouge et fin de l'avance de trésorerie du secteur due à la gestion du tarif réduit par remboursement à compter du 1erjanvier 2022. | 496 000 |
+| Hausse de 2€/hL du tarif de TICPE sur le gazole utilisé par les transporteurs routiers de marchandises et affectation à l’Agence de financement des infrastructures de transport de France (AFITF) du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) ainsi généré Modification de l'article 265 septies du code des douanes. | -340 000 |
 | Loi de finances initiale pour 2019 | -539 000 |
-| • Remise en cause la trajectoire de la hausse de composante carbone prévue par la LFI pour 2018. supprimer la trajectoire des tarifs de la taxe intérieure de consommation sur les produits énergétiques (TICPE), de la taxe intérieure de consommation sur le gaz naturel (TICGN) et de la taxe intérieure de consommation sur les houilles, les lignites et les cokes (TICC) pour les années 2019 à 2022. (article 265 du code des douanes) | -539 000 |
+| Remise en cause la trajectoire de la hausse de composante carbone prévue par la LFI pour 2018. supprimer la trajectoire des tarifs de la taxe intérieure de consommation sur les produits énergétiques (TICPE), de la taxe intérieure de consommation sur le gaz naturel (TICGN) et de la taxe intérieure de consommation sur les houilles, les lignites et les cokes (TICC) pour les années 2019 à 2022. (article 265 du code des douanes) | -539 000 |
 | Loi de finances initiale pour 2018 | 539 323 |
-| • Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022. Fixation du tarif de CSPE sur la période 2018-2022 | 539 323 |
+| Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022. Fixation du tarif de CSPE sur la période 2018-2022 | 539 323 |
 <!-- /tableau -->
 
 <!-- p. 46 -->
@@ -1685,26 +1685,26 @@ Enfin, la prévision tient compte de l’impact de l’article du présent proje
 | --- | --- |
 | Évolution spontanée | 6 268 973 |
 | Mesures nouvelles, de périmètre ou de transfert | -33 206 000 |
-| › • Ajustement de la TVA affectée à la sécurité sociale dans le cadre des relations entre l’État et la sécurité sociale | -271 000 |
-| › • Transfert de TVA aux régions dans le cadre de la baisse des impôts de production | -9 745 000 |
-| › • Transfert de TVA aux communes et EPCI dans le cadre de la suppression de la TH sur les résidences principales | -23 192 000 |
-| › • (Nouvelle) Simplification de la taxation de l'électricité | 2 000 |
+| › Ajustement de la TVA affectée à la sécurité sociale dans le cadre des relations entre l’État et la sécurité sociale | -271 000 |
+| › Transfert de TVA aux régions dans le cadre de la baisse des impôts de production | -9 745 000 |
+| › Transfert de TVA aux communes et EPCI dans le cadre de la suppression de la TH sur les résidences principales | -23 192 000 |
+| › (Nouvelle) Simplification de la taxation de l'électricité | 2 000 |
 | Mesures antérieures au présent PLF | -182 153 |
 | Loi de finances initiale pour 2020 | -5 000 |
-| • Aménagement du champ du taux réduit de TVA de 5,5% sur le logement locatif | -5 000 |
+| Aménagement du champ du taux réduit de TVA de 5,5% sur le logement locatif | -5 000 |
 | Loi de finances initiale pour 2019 | -402 000 |
-| • Précision du périmètre et des exonérations – Nouveaux tarifs applicables Exonération des réceptions de déchets en provenance d’une installation de stockage qui n’est plus exploitée. Tarif réduit appliqué aux résidus de tri issus de centres de tri performants réceptionnés dans des installations d’incinération présentant un haut rendement énergétique. Harmonisation de la terminologie concernant l’exonération des résidus d’amiante Modification de articles 266 sexies etnoniesdu Code des Douanes | 10 000 |
-| • Suppression de la trajectoire des tarifs de taxe intérieure de consommation sur les produits énergétiques (TICPE) pour les années 2019 à 2022 - effet sur le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible | -13 000 |
-| • Modification des articles 278-0biset 279 : instauration d’un taux à 5,5 % sur les traitements valorisés des déchets ménagers et de certaines prestations de service | -82 000 |
-| • Remise en cause la trajectoire de la hausse de composante carbone prévue par la LFI pour 2018. supprimer la trajectoire des tarifs de la taxe intérieure de consommation sur les produits énergétiques (TICPE), de la taxe intérieure de consommation sur le gaz naturel (TICGN) et de la taxe intérieure de consommation sur les houilles, les lignites et les cokes (TICC) pour les années 2019 à 2022. (article 265 du code des douanes) | -317 000 |
+| Précision du périmètre et des exonérations – Nouveaux tarifs applicables Exonération des réceptions de déchets en provenance d’une installation de stockage qui n’est plus exploitée. Tarif réduit appliqué aux résidus de tri issus de centres de tri performants réceptionnés dans des installations d’incinération présentant un haut rendement énergétique. Harmonisation de la terminologie concernant l’exonération des résidus d’amiante Modification de articles 266 sexies etnoniesdu Code des Douanes | 10 000 |
+| Suppression de la trajectoire des tarifs de taxe intérieure de consommation sur les produits énergétiques (TICPE) pour les années 2019 à 2022 - effet sur le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible | -13 000 |
+| Modification des articles 278-0biset 279 : instauration d’un taux à 5,5 % sur les traitements valorisés des déchets ménagers et de certaines prestations de service | -82 000 |
+| Remise en cause la trajectoire de la hausse de composante carbone prévue par la LFI pour 2018. supprimer la trajectoire des tarifs de la taxe intérieure de consommation sur les produits énergétiques (TICPE), de la taxe intérieure de consommation sur le gaz naturel (TICGN) et de la taxe intérieure de consommation sur les houilles, les lignites et les cokes (TICC) pour les années 2019 à 2022. (article 265 du code des douanes) | -317 000 |
 | Loi de finances initiale pour 2018 | 441 847 |
-| • Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022. Fixation du tarif de CSPE sur la période 2018-2022 | 317 295 |
-| • Suppression de l'exonération de TICPE dont bénéficie le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible. Un remboursement partiel accordé aux exploitants agricoles au delà de 0,91 € par centaine de kilogrammes nets de GPL. Modification de l'article 265 du code des douanes et du II de l'article 32 la loi de finances pour 2014. | 13 472 |
-| • Ajustement de la fraction de TVA transférée aux régions en substitution de la dotation globale de fonctionnement | 111 080 |
+| Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022. Fixation du tarif de CSPE sur la période 2018-2022 | 317 295 |
+| Suppression de l'exonération de TICPE dont bénéficie le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible. Un remboursement partiel accordé aux exploitants agricoles au delà de 0,91 € par centaine de kilogrammes nets de GPL. Modification de l'article 265 du code des douanes et du II de l'article 32 la loi de finances pour 2014. | 13 472 |
+| Ajustement de la fraction de TVA transférée aux régions en substitution de la dotation globale de fonctionnement | 111 080 |
 | Loi de finances initiale pour 2014 | 15 000 |
-| • Introduction du taux intermédiaire de TVA, au bénéfice des investisseurs institutionnels, pour la construction de logements intermédiaires réalisées dans le cadre d'opérations de contruction mixtes dans des ensembles immobiliers comprenant au moins 25% de surface de logements sociaux. L'opération doit avori fait l'objet d'un agrément préalable. Création de l'article 279-0 bis A du code général des impôts. Dispositions applicables aux opérations pour lesquelles l'ouverture du chantier est intervenue à compter du 1er janvier 2014. | 15 000 |
+| Introduction du taux intermédiaire de TVA, au bénéfice des investisseurs institutionnels, pour la construction de logements intermédiaires réalisées dans le cadre d'opérations de contruction mixtes dans des ensembles immobiliers comprenant au moins 25% de surface de logements sociaux. L'opération doit avori fait l'objet d'un agrément préalable. Création de l'article 279-0 bis A du code général des impôts. Dispositions applicables aux opérations pour lesquelles l'ouverture du chantier est intervenue à compter du 1er janvier 2014. | 15 000 |
 | Autres | -232 000 |
-| • Effet dynamique de la hausse de la fraction de TVA affectée à la sécurité sociale sur le rendement transféré | -232 000 |
+| Effet dynamique de la hausse de la fraction de TVA affectée à la sécurité sociale sur le rendement transféré | -232 000 |
 | Remboursements et dégrèvements Taxe sur la valeur ajoutée |  |
 | Évolution spontanée | 59 001 091 |
 <!-- /tableau -->
@@ -1877,7 +1877,7 @@ La prévision s’établit à 12 260 M€ en 2021, à un niveau très proche de
 | Évolution spontanée | 233 000 |
 | Mesures antérieures au présent PLF | -260 000 |
 | Mesures de la loi de finances initiale pour 2015 | -260 000 |
-| • Réforme du régime des paiements fractionnés et différés | -260 000 |
+| Réforme du régime des paiements fractionnés et différés | -260 000 |
 <!-- /tableau -->
 
 ### Contribution de sécurité immobilière (ligne 1707)
@@ -2028,7 +2028,7 @@ La prévision s’établit à 933 M€ en 2021, en hausse de 53 M€ par rapport
 | --- | --- |
 | Évolution spontanée | 53 000 |
 | Mesures nouvelles, de périmètre ou de transfert | 140 000 |
-| › • (Nouvelle) Refonte des taxes sur les véhicules à moteur - modification du malus | 140 000 |
+| › (Nouvelle) Refonte des taxes sur les véhicules à moteur - modification du malus | 140 000 |
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -2064,11 +2064,11 @@ La prévision s’établit à 10 158 M€ en 2021, en hausse de 665 M€ par ra
 | Évolution spontanée | 665 200 |
 | Mesures antérieures au présent PLF | -200 |
 | Loi de finances initiale pour 2020 | -1 000 |
-| • Mise en place progressive d'un nouveau tarif réduit de TICFE applicable à l'électricité consommée pour les besoins de la manutention portuaire dans l'enceinte des ports mentionnés à l'article 265 octies C. Modifie l'article 266 quinquies C du code des douanes. | -1 000 |
+| Mise en place progressive d'un nouveau tarif réduit de TICFE applicable à l'électricité consommée pour les besoins de la manutention portuaire dans l'enceinte des ports mentionnés à l'article 265 octies C. Modifie l'article 266 quinquies C du code des douanes. | -1 000 |
 | Loi de finances initiale pour 2019 | -570 000 |
-| • Remise en cause la trajectoire de la hausse de composante carbone prévue par la LFI pour 2018. supprimer la trajectoire des tarifs de la taxe intérieure de consommation sur les produits énergétiques (TICPE), de la taxe intérieure de consommation sur le gaz naturel (TICGN) et de la taxe intérieure de consommation sur les houilles, les lignites et les cokes (TICC) pour les années 2019 à 2022. (article 265 du code des douanes) | -570 000 |
+| Remise en cause la trajectoire de la hausse de composante carbone prévue par la LFI pour 2018. supprimer la trajectoire des tarifs de la taxe intérieure de consommation sur les produits énergétiques (TICPE), de la taxe intérieure de consommation sur le gaz naturel (TICGN) et de la taxe intérieure de consommation sur les houilles, les lignites et les cokes (TICC) pour les années 2019 à 2022. (article 265 du code des douanes) | -570 000 |
 | Loi de finances initiale pour 2018 | 570 800 |
-| • Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022. Fixation du tarif de CSPE sur la période 2018-2022 | 570 800 |
+| Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022. Fixation du tarif de CSPE sur la période 2018-2022 | 570 800 |
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -2134,12 +2134,12 @@ La prévision s’établit à 901 M€ en 2021, en hausse de 186 M€ par rappor
 | --- | --- |
 | Évolution spontanée | 84 216 |
 | Mesures nouvelles, de périmètre ou de transfert | -24 500 |
-| › • (Nouvelle) Suppression de la TGAP - lubrifiants, huiles et préparations lubrifiantes (programme de suppression des petites taxes) | -24 500 |
+| › (Nouvelle) Suppression de la TGAP - lubrifiants, huiles et préparations lubrifiantes (programme de suppression des petites taxes) | -24 500 |
 | Mesures antérieures au présent PLF | 126 000 |
 | Loi de finances initiale pour 2019 | 134 000 |
-| • Précision du périmètre et des exonérations – Nouveaux tarifs applicables Exonération des réceptions de déchets en provenance d’une installation de stockage qui n’est plus exploitée. Tarif réduit appliqué aux résidus de tri issus de centres de tri performants réceptionnés dans des installations d’incinération présentant un haut rendement énergétique. Harmonisation de la terminologie concernant l’exonération des résidus d’amiante Modification de articles 266 sexies etnoniesdu Code des Douanes | 134 000 |
+| Précision du périmètre et des exonérations – Nouveaux tarifs applicables Exonération des réceptions de déchets en provenance d’une installation de stockage qui n’est plus exploitée. Tarif réduit appliqué aux résidus de tri issus de centres de tri performants réceptionnés dans des installations d’incinération présentant un haut rendement énergétique. Harmonisation de la terminologie concernant l’exonération des résidus d’amiante Modification de articles 266 sexies etnoniesdu Code des Douanes | 134 000 |
 | Loi de finances rectificative pour 2016 | -8 000 |
-| • Poursuite de la trajectoire de la composante déchets de la TGAP jusqu'en 2025. Articles 266 sexies, 266 septies, 266 nonies et 266 decies du code des douanes. Dispositions applicables à comper de 2017. | -8 000 |
+| Poursuite de la trajectoire de la composante déchets de la TGAP jusqu'en 2025. Articles 266 sexies, 266 septies, 266 nonies et 266 decies du code des douanes. Dispositions applicables à comper de 2017. | -8 000 |
 <!-- /tableau -->
 
 ### Taxe et droits de consommation sur les tabacs (ligne 1761)
@@ -2178,7 +2178,7 @@ La prévision est nulle en 2021. En effet, la modification des modalités de pai
 | --- | --- |
 | Évolution spontanée | 15 348 |
 | Mesures nouvelles, de périmètre ou de transfert | -180 000 |
-| › • (Nouvelle) Exonération sur les véhicules de plus de huit places | -180 000 |
+| › (Nouvelle) Exonération sur les véhicules de plus de huit places | -180 000 |
 <!-- /tableau -->
 
 ### Autres droits et recettes à différents titres (ligne 1769)
@@ -2226,7 +2226,7 @@ Cette taxe étant supprimée à compter de 2020, plus aucune recette n’est att
 | Évolution spontanée | 2 000 |
 | Mesures antérieures au présent PLF | -12 000 |
 | Loi de finances initiale pour 2019 | -12 000 |
-| • Suppression de la taxe spéciale sur la publicité télévisée | -12 000 |
+| Suppression de la taxe spéciale sur la publicité télévisée | -12 000 |
 <!-- /tableau -->
 
 ### Redevances sanitaires d'abattage et de découpage (ligne 1776)
@@ -2461,19 +2461,19 @@ La prévision s’établit à 587 M€ en 2021, en hausse de 147 M€ par rappor
 | --- | --- |
 | Évolution spontanée | 98 397 |
 | Mesures nouvelles, de périmètre ou de transfert | 140 000 |
-| › • Rebudgétisation des primes ou cotisations additionnelles relatives à la garantie contre le risque de catastrophes naturelles (fonds Barnier) | 137 000 |
-| › • (Nouvelle) Hausse du plafond de la taxe Buffet affectée à l'Agence nationale du Sport | -24 000 |
-| › • (Nouvelle) Plafonnement des taxes affectées à l'INPI | 36 000 |
-| › • (Nouvelle) Hausse du plafond de la taxe sur les concessionnaires | -9 000 |
+| › Rebudgétisation des primes ou cotisations additionnelles relatives à la garantie contre le risque de catastrophes naturelles (fonds Barnier) | 137 000 |
+| › (Nouvelle) Hausse du plafond de la taxe Buffet affectée à l'Agence nationale du Sport | -24 000 |
+| › (Nouvelle) Plafonnement des taxes affectées à l'INPI | 36 000 |
+| › (Nouvelle) Hausse du plafond de la taxe sur les concessionnaires | -9 000 |
 | Mesures antérieures au présent PLF | -91 800 |
 | Loi de finances initiale pour 2020 | -71 000 |
-| • Création de l'article 1012 ter du CGI remplaçant les mali automobiles prévus aux articles 1010 bis, 1010 ter et 1011 ter. Fixation de la date de référence du barème du malus CO2 applicable aux véhicules d'occasion au 1er janvier 2021. | 64 000 |
-| • Suppression de la taxe additionnelle à la taxe sur les certificats d'immatriculation (malus véhicules polluants) Suppression de l’article 1010 ter du CGI | -11 000 |
-| • Suppression de la taxe annuelle sur la détention de véhicules polluants Suppression de l’article 1011 ter du CGI | -13 000 |
-| • Suppression de la taxe additionnelle à la taxe sur les certificats d'immatriculation (malus 1ère immatriculation) Suppression de l’article 1010 bis du CGI | -40 000 |
-| • Suppression, pour les actes établis à compter du 1er janvier 2021, de la taxe sur les actes des huissiers de justice (suppression article 302 bis Y) | -71 000 |
+| Création de l'article 1012 ter du CGI remplaçant les mali automobiles prévus aux articles 1010 bis, 1010 ter et 1011 ter. Fixation de la date de référence du barème du malus CO2 applicable aux véhicules d'occasion au 1er janvier 2021. | 64 000 |
+| Suppression de la taxe additionnelle à la taxe sur les certificats d'immatriculation (malus véhicules polluants) Suppression de l’article 1010 ter du CGI | -11 000 |
+| Suppression de la taxe annuelle sur la détention de véhicules polluants Suppression de l’article 1011 ter du CGI | -13 000 |
+| Suppression de la taxe additionnelle à la taxe sur les certificats d'immatriculation (malus 1ère immatriculation) Suppression de l’article 1010 bis du CGI | -40 000 |
+| Suppression, pour les actes établis à compter du 1er janvier 2021, de la taxe sur les actes des huissiers de justice (suppression article 302 bis Y) | -71 000 |
 | Loi de finances initiale pour 2018 | -20 800 |
-| • Suppression de la contribution sur les activités privées de sécurité Suppression de l'article 1609 quinricies du CGI | -20 800 |
+| Suppression de la contribution sur les activités privées de sécurité Suppression de l'article 1609 quinricies du CGI | -20 800 |
 <!-- /tableau -->
 
 <!-- p. 69 -->
@@ -2628,31 +2628,31 @@ Prime pour l'emploi (200-12-01)
 | Évolution spontanée |  | -781 897 |
 | Mesures antérieures au présent PLF |  | 347 000 |
 | Loi de finances initiale pour 2011 |  | -3 000 |
-| • Abrogation du crédit d'impôt sur le revenu en faveur des intérêts d'emprunts supportés à raison de l'acquisition ou de la construction de l'habitation principale. Partie restituée. Modification de l'article 200 quaterdecies du CGI |  | -3 000 |
+| Abrogation du crédit d'impôt sur le revenu en faveur des intérêts d'emprunts supportés à raison de l'acquisition ou de la construction de l'habitation principale. Partie restituée. Modification de l'article 200 quaterdecies du CGI |  | -3 000 |
 | Loi de finances initiale pour 2020 |  | 350 000 |
-| • Prorogation du CITE d’une année (jusqu'au 31 décembre 2020), pour les ménages non modestes à l’exclusion des foyers les plus aisés (deux derniers déciles). Instauration d'un montant forfaitaire de crédit d'impôt spécifique à chaque équipement, matériel, appareil ou prestation éligible. Fixation des seuils de ressources conditionnant l'éligibilité des dépenses au CITE pour les dépenses réalisées en outre-mer. Modification de l'article 200 quater du CGI. Impôt sur les sociétés (200-12-03) (en | 350 000 milliers d'euros) |  |
+| Prorogation du CITE d’une année (jusqu'au 31 décembre 2020), pour les ménages non modestes à l’exclusion des foyers les plus aisés (deux derniers déciles). Instauration d'un montant forfaitaire de crédit d'impôt spécifique à chaque équipement, matériel, appareil ou prestation éligible. Fixation des seuils de ressources conditionnant l'éligibilité des dépenses au CITE pour les dépenses réalisées en outre-mer. Modification de l'article 200 quater du CGI. Impôt sur les sociétés (200-12-03) (en | 350 000 milliers d'euros) |  |
 | Évolution spontanée |  | -9 535 |
 | Mesures antérieures au présent PLF |  | 17 000 |
 | Mesures de la loi de finances rectificative pour 2013 |  | 10 000 |
-| • Amortissement sur 5 ans des sommes versées pour la souscription en numéraire au capital de PME innovantes ou pour la souscription en numéraire de parts ou actions de fonds communs de placement à risques, de fons professionels de capital investissement ou de sociétés de capital-risque dont l'actif est constitué à hauteur d'un certain pourcentage de titres ou parts de PME innovantes. L'entreprise ne doit pas détenir plus de 20% du capital ou des droits de vote de la PME innovante dans laquelle elle investit. Création de l'article 217 octies du code général des impôts |  | 10 000 |
+| Amortissement sur 5 ans des sommes versées pour la souscription en numéraire au capital de PME innovantes ou pour la souscription en numéraire de parts ou actions de fonds communs de placement à risques, de fons professionels de capital investissement ou de sociétés de capital-risque dont l'actif est constitué à hauteur d'un certain pourcentage de titres ou parts de PME innovantes. L'entreprise ne doit pas détenir plus de 20% du capital ou des droits de vote de la PME innovante dans laquelle elle investit. Création de l'article 217 octies du code général des impôts |  | 10 000 |
 | Mesures de la loi de finances initiale pour 2015 |  | 7 000 |
-| • Taux majoré de crédit d'impôt pour la compétitivité et l'emploi en faveur des entreprises exploitées dans les DOM. Application du taux de 7,5% pour les rémunérations versés en 2015 et de 9% pour les rémunérations versées à compter du 1er janvier 2016 pour les rémunérations versées à des salariés affectés à des exploitations situées dans les DOM. Dispositif applicable à une date fixée par décret publié dans les six mois de réception de la réponse de la commission européenne sur la conformité du dispositif au droit de l'Union européenne en matière d'aides d'État. Modification du III de l'article 244 C du code général des impôts. Taxe intérieure de consommation sur les produits énergétiques (200-12-04) (en |  | 7 000 milliers d'euros) |
+| Taux majoré de crédit d'impôt pour la compétitivité et l'emploi en faveur des entreprises exploitées dans les DOM. Application du taux de 7,5% pour les rémunérations versés en 2015 et de 9% pour les rémunérations versées à compter du 1er janvier 2016 pour les rémunérations versées à des salariés affectés à des exploitations situées dans les DOM. Dispositif applicable à une date fixée par décret publié dans les six mois de réception de la réponse de la commission européenne sur la conformité du dispositif au droit de l'Union européenne en matière d'aides d'État. Modification du III de l'article 244 C du code général des impôts. Taxe intérieure de consommation sur les produits énergétiques (200-12-04) (en |  | 7 000 milliers d'euros) |
 | Évolution spontanée |  | 125 677 |
 | Mesures antérieures au présent PLF |  | -433 677 |
 | Loi de finances initiale pour 2018 |  | 539 323 |
-| • Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022. Fixation du tarif de CSPE sur la période 2018-2022 |  | 539 323 |
+| Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022. Fixation du tarif de CSPE sur la période 2018-2022 |  | 539 323 |
 | Loi de finances initiale pour 2019 |  | -539 000 |
-| • Remise en cause la trajectoire de la hausse de composante carbone prévue par la LFI pour 2018. supprimer la trajectoire des tarifs de la taxe intérieure de consommation sur les produits énergétiques (TICPE), de la taxe intérieure de consommation sur le gaz naturel (TICGN) et de la taxe intérieure de consommation sur les houilles, les lignites et les cokes (TICC) pour les années 2019 à 2022. (article 265 du code des douanes) |  | -539 000 |
+| Remise en cause la trajectoire de la hausse de composante carbone prévue par la LFI pour 2018. supprimer la trajectoire des tarifs de la taxe intérieure de consommation sur les produits énergétiques (TICPE), de la taxe intérieure de consommation sur le gaz naturel (TICGN) et de la taxe intérieure de consommation sur les houilles, les lignites et les cokes (TICC) pour les années 2019 à 2022. (article 265 du code des douanes) |  | -539 000 |
 | Loi de finances initiale pour 2020 |  | 69 000 |
-| • Hausse de 2€/hL du tarif de TICPE sur le gazole utilisé par les transporteurs routiers de marchandises et affectation à l’Agence de financement des infrastructures de transport de France (AFITF) du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) ainsi généré Modification de l'article 265 septies du code des douanes. |  | -87 000 |
-| • Création d'une avance de trésorerie pour compenser la hausse du tarif GNR pour les agriculteurs en période transitoire (2020 et 2021). Identification du tarif réduit de TICPE dédié aux agriculteurs à 3,86€/hL par coloration rouge et fin de l'avance de trésorerie du secteur due à la gestion du tarif réduit par remboursement à compter du 1erjanvier 2022. |  | 496 000 |
-| • Hausse de 2€/hL du tarif de TICPE sur le gazole utilisé par les transporteurs routiers de marchandises et affectation à l’Agence de financement des infrastructures de transport de France (AFITF) du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) ainsi généré Modification de l'article 265 septies du code des douanes. |  | -340 000 |
+| Hausse de 2€/hL du tarif de TICPE sur le gazole utilisé par les transporteurs routiers de marchandises et affectation à l’Agence de financement des infrastructures de transport de France (AFITF) du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) ainsi généré Modification de l'article 265 septies du code des douanes. |  | -87 000 |
+| Création d'une avance de trésorerie pour compenser la hausse du tarif GNR pour les agriculteurs en période transitoire (2020 et 2021). Identification du tarif réduit de TICPE dédié aux agriculteurs à 3,86€/hL par coloration rouge et fin de l'avance de trésorerie du secteur due à la gestion du tarif réduit par remboursement à compter du 1erjanvier 2022. |  | 496 000 |
+| Hausse de 2€/hL du tarif de TICPE sur le gazole utilisé par les transporteurs routiers de marchandises et affectation à l’Agence de financement des infrastructures de transport de France (AFITF) du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) ainsi généré Modification de l'article 265 septies du code des douanes. |  | -340 000 |
 | Loi de finances rectificative pour 2020 (III) |  | -503 000 |
-| • Création d'une avance de trésorerie pour compenser la hausse du tarif GNR pour les agriculteurs en période transitoire (2020 et 2021). Identification du tarif réduit de TICPE dédié aux agriculteurs à 3,86€/hL par coloration rouge et fin de l'avance de trésorerie du secteur -503 000 due à la gestion du tarif réduit par remboursement à compter du 1erjanvier 2022. Taxe intérieure de consommation sur le gaz naturel (200-12-05) (en milliers d'euros) Contribution pour l'audiovisuel public (200-12-06) (en milliers d'euros) |  |  |
+| Création d'une avance de trésorerie pour compenser la hausse du tarif GNR pour les agriculteurs en période transitoire (2020 et 2021). Identification du tarif réduit de TICPE dédié aux agriculteurs à 3,86€/hL par coloration rouge et fin de l'avance de trésorerie du secteur -503 000 due à la gestion du tarif réduit par remboursement à compter du 1erjanvier 2022. Taxe intérieure de consommation sur le gaz naturel (200-12-05) (en milliers d'euros) Contribution pour l'audiovisuel public (200-12-06) (en milliers d'euros) |  |  |
 | Évolution spontanée |  | -11 173 |
 | Mesures antérieures au présent PLF |  | -70 000 |
 | Loi de finances rectificative pour 2020 (III) |  | -70 000 |
-| • Maintien de l'exonération de CAP en 2020 pour les foyers qui ont bénéficié des dispositions des articles 28 de la 2ème LFR 2014 et 75 de la LF 2016, de l'article 7 de la LF18, de l'article 15 de la LF 2019 et de l'article 19 de la LF 2020 et qui seraient sorties de l'exonération de TH |  | -70 000 |
+| Maintien de l'exonération de CAP en 2020 pour les foyers qui ont bénéficié des dispositions des articles 28 de la 2ème LFR 2014 et 75 de la LF 2016, de l'article 7 de la LF18, de l'article 15 de la LF 2019 et de l'article 19 de la LF 2020 et qui seraient sorties de l'exonération de TH |  | -70 000 |
 <!-- /tableau -->
 
 <!-- p. 75 -->
@@ -2672,12 +2672,12 @@ Prime pour l'emploi (200-12-01)
 | Évolution spontanée | -2 135 400 |
 | Mesures antérieures au présent PLF | -65 000 |
 | › Autres | -65 000 |
-| › • Contentieux de série à l'IR -65 000 Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues (200-13-02) (en milliers d'euros) |  |
+| › Contentieux de série à l'IR -65 000 Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues (200-13-02) (en milliers d'euros) |  |
 | Évolution spontanée -1 787 661 Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues (200-13-03) (en milliers d'euros) |  |
 | Évolution spontanée | 51 000 |
 | Mesures antérieures au présent PLF | 207 000 |
 | › Autres | 207 000 |
-| › • Impact contentieux (principal) 207 000 Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues (200-13-04) (en milliers d'euros) |  |
+| › Impact contentieux (principal) 207 000 Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues (200-13-04) (en milliers d'euros) |  |
 | Évolution spontanée -150 326 Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues (200-13-05) (en milliers d'euros) |  |
 | Évolution spontanée -147 349 Autres remboursements et dégrèvements liés à la gestion des produits de l'État (200-13-06) (en milliers d'euros) |  |
 | Évolution spontanée 51 645 Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Admissions en non valeur - Créances liées aux impôts (200-13-07) (en milliers d'euros) |  |
@@ -2685,7 +2685,7 @@ Prime pour l'emploi (200-12-01)
 | Évolution spontanée | -355 000 |
 | Mesures antérieures au présent PLF | -735 000 |
 | › Autres | -735 000 |
-| › • Impact des contentieux (intérêts) -735 000 Prélèvement à la source (PAS) : dégrèvements et restitutions (200-13-09) (en milliers d'euros) |  |
+| › Impact des contentieux (intérêts) -735 000 Prélèvement à la source (PAS) : dégrèvements et restitutions (200-13-09) (en milliers d'euros) |  |
 | Évolution spontanée | 400 |
 <!-- /tableau -->
 
@@ -2738,7 +2738,7 @@ Taxe professionnelle et contribution économique territoriale et autres impôts 
 | --- | --- |
 | Évolution spontanée | -291 000 |
 | Mesures nouvelles, de périmètre ou de transfert | -2 137 214 |
-| › • (Nouvelle) Baisse du dégrèvement barémique de CVAE dans le cadre de la réforme des impôts de production | -2 137 214 |
+| › (Nouvelle) Baisse du dégrèvement barémique de CVAE dans le cadre de la réforme des impôts de production | -2 137 214 |
 <!-- /tableau -->
 
 ### Taxes foncières
@@ -2756,8 +2756,8 @@ Taxe d'habitation (201-03-01)
 | --- | --- |
 | Évolution spontanée | 508 000 |
 | Mesures nouvelles, de périmètre ou de transfert | -14 187 000 |
-| › • Suppression de la taxe d'habitation | -10 387 000 |
-| › • Suppression de la taxe d'habitation - effets TSE et plafonnement | -3 800 000 |
+| › Suppression de la taxe d'habitation | -10 387 000 |
+| › Suppression de la taxe d'habitation - effets TSE et plafonnement | -3 800 000 |
 <!-- /tableau -->
 
 ### Admission en non valeur d'impôts locaux
@@ -4454,7 +4454,7 @@ Le PLF pour 2021 prévoit un montant de 10 000 M€, correspondant au financemen
 |  |  |
 | --- | --- |
 | Mesures nouvelles, de périmètre ou de transfert | 10 000 000 |
-| › • (Nouvelle) Financement par l'Union européenne d'une partie du plan de relance | 10 000 000 |
+| › (Nouvelle) Financement par l'Union européenne d'une partie du plan de relance | 10 000 000 |
 <!-- /tableau -->
 
 ### Reversements de fonds sur les dépenses des ministères ne donnant pas lieu à rétablissement de crédits (ligne 2623)
@@ -4635,9 +4635,9 @@ Le PLF pour 2021 prévoit un montant de 376 M€. Cette prévision tient compte 
 | --- | --- |
 | Évolution spontanée | -11 020 |
 | Mesures nouvelles, de périmètre ou de transfert | 356 000 |
-| › • (Nouvelle) Centralisation de la trésorerie du Fonds de prévention des risques naturels majeurs ("Fonds Barnier") | 100 000 |
-| › • (Nouvelle) Versement par la société EDF de régularisation des créances au titre de l'ancien mécanisme de recouvrement de la CSPE | 250 000 |
-| › • (Nouvelle) Centralisation d'une partie des ressources accumulées du Fonds de compensation des risques de l'assurance construction | 6 000 |
+| › (Nouvelle) Centralisation de la trésorerie du Fonds de prévention des risques naturels majeurs ("Fonds Barnier") | 100 000 |
+| › (Nouvelle) Versement par la société EDF de régularisation des créances au titre de l'ancien mécanisme de recouvrement de la CSPE | 250 000 |
+| › (Nouvelle) Centralisation d'une partie des ressources accumulées du Fonds de compensation des risques de l'assurance construction | 6 000 |
 <!-- /tableau -->
 
 <!-- p. 120 -->
@@ -4678,7 +4678,7 @@ Le PLF pour 2021 prévoit un montant de 409 M€. Cette prévision tient notamme
 | --- | --- |
 | Évolution spontanée | 30 162 |
 | Mesures nouvelles, de périmètre ou de transfert | 32 000 |
-| › • (Nouvelle) Rebudgétisation des revenus tirés de la mise aux enchères des garanties d'origine (anciennement affectés au CAS TE) | 32 000 |
+| › (Nouvelle) Rebudgétisation des revenus tirés de la mise aux enchères des garanties d'origine (anciennement affectés au CAS TE) | 32 000 |
 <!-- /tableau -->
 
 <!-- p. 121 -->
@@ -4761,10 +4761,10 @@ Ainsi, en projet de loi de finances pour 2021, la DGF s’élève à 26 756 M€
 | --- | --- |
 | Évolution spontanée | -1 500 |
 | Mesures nouvelles, de périmètre ou de transfert | -89 006 |
-| › • Recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA) du département de la Réunion | -59 317 |
-| › • Recentralisation de la lutte contre la tuberculose décidée en LFSS 2020 | -29 507 |
-| › • Recentralisation de la compétence vaccination du département du Morbihan | -819 |
-| › • Recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA) du département de la Mayotte | 637 |
+| › Recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA) du département de la Réunion | -59 317 |
+| › Recentralisation de la lutte contre la tuberculose décidée en LFSS 2020 | -29 507 |
+| › Recentralisation de la compétence vaccination du département du Morbihan | -819 |
+| › Recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA) du département de la Mayotte | 637 |
 <!-- /tableau -->
 
 ### Prélèvement sur les recettes de l'État au titre de la dotation spéciale pour le logement des instituteurs (ligne 3103)
@@ -4828,7 +4828,7 @@ Les autres compensations versées via ce PSR en 2021 connaissent une évolution 
 | --- | --- |
 | Évolution spontanée | 186 984 |
 | Mesures nouvelles, de périmètre ou de transfert | -2 137 802 |
-| › • Mesure de périmètre du fait de la fin de la compensation de l’exonération de taxe d'habitation des retraités modestes via le PSR dans le cadre de la réforme de la fiscalité locale | -2 137 802 |
+| › Mesure de périmètre du fait de la fin de la compensation de l’exonération de taxe d'habitation des retraités modestes via le PSR dans le cadre de la réforme de la fiscalité locale | -2 137 802 |
 <!-- /tableau -->
 
 ### Dotation élu local (ligne 3108)
@@ -4872,7 +4872,7 @@ Le PLF 2021 diminue ce prélèvement sur recettes de -1,1 M€ par rapport à la
 |  |  |
 | --- | --- |
 | Mesures nouvelles, de périmètre ou de transfert | -1 090 |
-| › • Recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA) du département de la Réunion | -1 090 |
+| › Recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA) du département de la Réunion | -1 090 |
 <!-- /tableau -->
 
 ### Dotation départementale d'équipement des collèges (ligne 3112)
@@ -4910,7 +4910,7 @@ Cette minoration est de -5 M€ pour les départements et de -7,5 M€ pour les 
 |  |  |
 | --- | --- |
 | Mesures nouvelles, de périmètre ou de transfert | -12 500 |
-| › • (Nouvelle) Minoration dans le cadre du mécanisme des variables d’ajustement | -12 500 |
+| › (Nouvelle) Minoration dans le cadre du mécanisme des variables d’ajustement | -12 500 |
 <!-- /tableau -->
 
 ### Dotation pour transferts de compensations d'exonérations de fiscalité directe locale (ligne 3123)
@@ -4930,7 +4930,7 @@ Ainsi, le montant à verser au titre de la dot² en 2021 s’élève à 414 M�
 |  |  |
 | --- | --- |
 | Mesures nouvelles, de périmètre ou de transfert | -37 500 |
-| › • (Nouvelle) Minoration dans le cadre du mécanisme des variables d’ajustement | -37 500 |
+| › (Nouvelle) Minoration dans le cadre du mécanisme des variables d’ajustement | -37 500 |
 <!-- /tableau -->
 
 ### Dotation de compensation de la réforme de la taxe sur les logements vacants pour les communes et les établissements publics de coopération intercommunale percevant la taxe d'habitation sur les logements vacants (ligne 3130)
@@ -5079,7 +5079,7 @@ Le montant de ce PSR est évalué à 3 290 M€ en PLF 2021.
 |  |  |
 | --- | --- |
 | Mesures nouvelles, de périmètre ou de transfert | 3 290 000 |
-| › • (Nouvelle) Création d'un nouveau prélèvement sur recettes au titre de la compensation de la réduction de 50% des valeurs locatives de TFPB et de CFE des locaux industriels | 3 290 000 |
+| › (Nouvelle) Création d'un nouveau prélèvement sur recettes au titre de la compensation de la réduction de 50% des valeurs locatives de TFPB et de CFE des locaux industriels | 3 290 000 |
 <!-- /tableau -->
 
 <!-- p. 134 -->

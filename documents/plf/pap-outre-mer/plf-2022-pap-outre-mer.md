@@ -350,7 +350,7 @@ Les actions menées par la direction générale des outre-mer à travers le prog
 
 - d’une part, à renforcer la compétitivité des entreprises, par l’application et l’adaptation aux territoires d’outre-mer du pacte de responsabilité et de solidarité ;
 
-### • d’autre part, à améliorer la qualification professionnelle des actifs ultramarins, notamment des jeunes.
+- d’autre part, à améliorer la qualification professionnelle des actifs ultramarins, notamment des jeunes.
 
 Les quatre actions du programme s’articulent autour des priorités suivantes :
 
@@ -1426,7 +1426,7 @@ A noter dans le cadre de la loi de finances pour 2020, la pérennisation de l’
 
 Des programmes d’insertion professionnelle ont été mis en place pour répondre aux besoins en formation et en emploi dans les collectivités du Pacifique. Ces mesures d’accompagnement se traduisent par des contrats spécifiques:
 
-### • Les chantiers de développement local (CDL) visent à :
+- Les chantiers de développement local (CDL) visent à :
 
 - favoriser l’insertion professionnelle des populations les plus démunies de Nouvelle-Calédonie, de Polynésie française et des îles de Wallis-et-Futuna ;
 
@@ -1434,7 +1434,7 @@ Des programmes d’insertion professionnelle ont été mis en place pour répond
 
 L’objectif de ce dispositif est de proposer une formation, une connaissance du monde du travail, d’apporter une aide à la réinsertion sociale et professionnelle des travailleurs privés d’emploi, ainsi que des possibilités d’accès futur à un emploi. Il permet d’assurer des revenus en échange d’un travail d’intérêt général effectué soit dans les services publics des collectivités de la Nouvelle-Calédonie ou de l’État ou encore au titre de projets spécifiques portés par des associations. Les chantiers de développement local s’adressent autant aux adultes qu’aux jeunes, lesquels peuvent bénéficier de dispositions leur permettant de compléter leur formation initiale.
 
-### • Les jeunes stagiaires pour le développement (JSD) :
+- Les jeunes stagiaires pour le développement (JSD) :
 
 Ce dispositif spécifique, mis en place sur les mêmes principes que les CDL, favorise l’insertion des jeunes en difficulté de Nouvelle-Calédonie. L’objectif est de permettre la résorption du chômage des jeunes âgés de 18 à 26 ans. Ce dispositif limite le temps de travail à 22h30 par semaine afin de permettre aux jeunes de participer à des actions de formation complémentaire. La durée du stage ne peut être inférieure à deux mois, ni excéder une année. L’insertion professionnelle des populations les plus démunies constitue une priorité qui se traduit dans le cadre du PLF 2022, par une stabilité de la subvention allouée à ces programmes spécifiques d’insertion professionnelle. Ce dispositif montera en puissance tout au long de l’exercice.
 

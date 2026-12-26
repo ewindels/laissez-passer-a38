@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1312,9 +1316,7 @@ Répartition par action de la prévision de dépense 2017
 
 Ces dépenses de fonctionnement correspondent au remboursement des frais de déplacement :
 
-- des enseignants qui sont en service partagé sur deux ou plusieurs écoles, – des personnels participant aux réseaux d’aides spécialisées aux élèves en difficulté (RASED) qui exercent dans
-
-plusieurs écoles, – des enseignants référents chargés de suivre les élèves handicapés tout au long de leur parcours scolaire, – des personnels de direction des établissements d’enseignement spécialisé, – des personnels d’inspection et des conseillers pédagogiques. Compte tenu du nombre prévisionnel d’agents indemnisés et de l’estimation du coût moyen par agent, la dépense prévue pour 2016 s’élève à 11 600 000 €.
+- des enseignants qui sont en service partagé sur deux ou plusieurs écoles, – des personnels participant aux réseaux d’aides spécialisées aux élèves en difficulté (RASED) qui exercent dans plusieurs écoles, – des enseignants référents chargés de suivre les élèves handicapés tout au long de leur parcours scolaire, – des personnels de direction des établissements d’enseignement spécialisé, – des personnels d’inspection et des conseillers pédagogiques. Compte tenu du nombre prévisionnel d’agents indemnisés et de l’estimation du coût moyen par agent, la dépense prévue pour 2016 s’élève à 11 600 000 €.
 
 <!-- tableau id=p049-t282 pages=49 -->
 | Personnels indemnisés | Prévision du nombre d’agents indemnisés | Estimation du coût annuel des déplacements par agent | Total |
@@ -10123,7 +10125,7 @@ Coût détaillé par nature (en millions d’euros)
 
 Les coûts et durée du projet LSUN suivent la méthodologie définie par l’arrêté du 14 novembre 2014 pris pour l’application de l’article 3 du décret n° 2014-879 du 1er août 2014 relatif au système d’information et de communication de l’État. Le projet est en phase d’expérimentation. Le calendrier repose sur une hypothèse de généralisation du dernier lot en février 2017 et comprend les jalons suivants :
 
-·         mi-février 2016  Expérimentation sur deux académies (Grenoble et Créteil) du bilan premier degré et des téléservices LSUN second degré ·         mi-mai 2016      Expérimentation du bilan périodique, de la synchronisation avec les données élèves et de l’intéropérabilité globale (premier et second degrés) ·         rentrée 2016     Généralisation des téléservices LSUN premier degré, de l’import automatisé des bilans du second degré ·         février 2017       Généralisation de l’ensemble des lots, y compris l’intégration des attestations officielles et les téléservices attestations
+- mi-février 2016 Expérimentation sur deux académies (Grenoble et Créteil) du bilan premier degré et des téléservices LSUN second degré · mi-mai 2016 Expérimentation du bilan périodique, de la synchronisation avec les données élèves et de l’intéropérabilité globale (premier et second degrés) · rentrée 2016 Généralisation des téléservices LSUN premier degré, de l’import automatisé des bilans du second degré · février 2017 Généralisation de l’ensemble des lots, y compris l’intégration des attestations officielles et les téléservices attestations
 
 Les coûts des grands projets informatiques intègrent  désormais les dépenses titre 2 ainsi que les dépenses hors titre 2 au titre du maintien en condition opérationnelle (MCO).
 
@@ -11018,7 +11020,7 @@ Le fonctionnement courant recouvre les dépenses de fournitures, matériels, mob
 
 ### 3/ Dépenses d’immobilier : 127 674 467 M€ en AE et 142 847 873 M€ en CP
 
-### – Loyers : 26 437 626 € en AE et 38 379 770 € en CP
+### Loyers : 26 437 626 € en AE et 38 379 770 € en CP
 
 <!-- tableau id=p321-t164 pages=321 -->
 – Loyers : 26 437 626 € en AE et 38 379 770 € en CP
@@ -12956,7 +12958,7 @@ Le CAS pension des centres de formation d’apprentis et des centres de formatio
 
 Sont également concernés les moyens de fonctionnement, d’équipement et de construction des établissements des collectivités et territoires d’outre-mer, qui sont à la charge de l’État.
 
-### • Réparation des accidents du travail des élèves et des étudiants (2 296 109 € en hors titre 2).
+- Réparation des accidents du travail des élèves et des étudiants (2 296 109 € en hors titre 2).
 
 <!-- p. 372 -->
 <!-- entete-page: 372 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2017 -->

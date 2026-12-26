@@ -229,13 +229,9 @@ La mission Solidarité, insertion et égalité des chances (désignée dans la s
 
 La mission Solidarité comprend quatre programmes, relevant de deux responsables de programme :
 
-- trois programmes sont gérés par la direction générale de la cohésion
+- trois programmes sont gérés par la direction générale de la cohésion sociale (DGCS) : le programme 304 - Inclusion sociale et protection des personnes, le programme 157 - Handicap et dépendance et le programme 137 - Égalité entre les femmes et les hommes ;
 
-sociale (DGCS) : le programme 304 - Inclusion sociale et protection des personnes, le programme 157 - Handicap et dépendance et le programme 137 - Égalité entre les femmes et les hommes ;
-
-- le programme 124 - Conduite et soutien des politiques sanitaires,
-
-sociales, du sport, de la jeunesse et de la vie associative dépend de la direction des finances, des achats et des services (DFAS) du secrétariat général des ministères chargés des affaires sociales. Le programme 124 constitue le programme support de la mission Solidarité, insertion et égalité des chances, mais aussi de la mission Santé et de la mission Sport, jeunesse et vie associative.
+- le programme 124 - Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative dépend de la direction des finances, des achats et des services (DFAS) du secrétariat général des ministères chargés des affaires sociales. Le programme 124 constitue le programme support de la mission Solidarité, insertion et égalité des chances, mais aussi de la mission Santé et de la mission Sport, jeunesse et vie associative.
 
 Alors que tous les programmes de la mission étaient antérieurement rattachés aux ministères chargés des affaires sociales (ministre des affaires sociales et de la santé et ministère de la famille, de l’enfance et des droits des femmes), l’organisation gouvernementale depuis mai 2017 se traduit par le rattachement de deux programmes (124 et 304) au ministère des solidarités et de la santé, les deux autres relevant de secrétaires d’État auprès du Premier ministre : la secrétaire d’État chargée des personnes handicapées pour le programme 157 et la secrétaire d’État chargée de l’égalité entre les femmes et les hommes pour le programme 137. Le suivi de l’ensemble de la mission pour l’exercice 2017 est resté centralisé au niveau du secrétariat général des ministères chargés des affaires sociales.
 
@@ -485,16 +481,12 @@ La mise en réserve a été constituée conformément aux dispositions de la cir
 
 - les crédits destinés à l’aide alimentaire (programme 304) ;
 
-- les dépenses de frais de gestion de l’Agence de services et de paiement
-
-(ASP) pour le versement de la garantie de rémunération des travailleurs handicapés (GRTH) ;
+- les dépenses de frais de gestion de l’Agence de services et de paiement (ASP) pour le versement de la garantie de rémunération des travailleurs handicapés (GRTH) ;
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-- les crédits destinés aux instituts nationaux des jeunes aveugles et des
-
-jeunes sourds ont été gelés, comme les années précédentes, à hauteur de 0,5% (les crédits en provenance du programme 157 permettent de rémunérer le personnel enseignant de ces établissements, ces crédits étant considérés comme des crédits de titre 2).
+- les crédits destinés aux instituts nationaux des jeunes aveugles et des jeunes sourds ont été gelés, comme les années précédentes, à hauteur de 0,5% (les crédits en provenance du programme 157 permettent de rémunérer le personnel enseignant de ces établissements, ces crédits étant considérés comme des crédits de titre 2).
 
 En cours de gestion, 57,7 M€ en AE et 58,5 M€ de CP ont fait l’objet d’un surgel notamment les reports de crédits dès le mois de mars.
 
@@ -521,13 +513,9 @@ Sur le programme support, 4,1 M€ de reports de CP ont été annulés dans le c
 <!-- p. 25 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES -->
 
-- 5 M€ en AE/CP sur le programme 157- Handicap et dépendance abondé
+- 5 M€ en AE/CP sur le programme 157- Handicap et dépendance abondé par la caisse nationale de solidarité pour l’autonomie (CNSA) pour le financement des fonds départementaux de compensation du handicap (FDCH) ;
 
-par la caisse nationale de solidarité pour l’autonomie (CNSA) pour le financement des fonds départementaux de compensation du handicap (FDCH) ;
-
-- 2,5 M€ en AE/CP sur le programme 124 au titre de projets portés par la
-
-direction de la sécurité sociale dans le cadre du programme d’investissements d’avenir (PIA).
+- 2,5 M€ en AE/CP sur le programme 124 au titre de projets portés par la direction de la sécurité sociale dans le cadre du programme d’investissements d’avenir (PIA).
 
 Les attributions de produits rattachés en cours de gestion au programme 124 se sont élevées à 0,06 M€.
 
@@ -577,13 +565,9 @@ Les crédits consommés en 2017 pour les quatre programmes de la mission sont d�
 
 L’écart entre les crédits initiaux et les crédits consommés s’explique par les facteurs suivants :
 
-- les sous-budgétisations de 1 209 M€, notamment celle relative à
+- les sous-budgétisations de 1 209 M€, notamment celle relative à l’allocation aux adultes handicapés et celle relative à la prime d’activité ;
 
-l’allocation aux adultes handicapés et celle relative à la prime d’activité ;
-
-- des transferts/virements et fonds de concours/attributions de produits
-
-reçus pour 29,7 M€ en AE et 45,3 M€ en CP ;
+- des transferts/virements et fonds de concours/attributions de produits reçus pour 29,7 M€ en AE et 45,3 M€ en CP ;
 
 - des économies en gestion pour 85 M€ (179 M€ en 2016).
 
@@ -887,13 +871,9 @@ Un double effort de compression de la dépense a ainsi été réalisé : d’une
 
 ETP au titre de la gestion du fonds européen d’aide aux plus démunis (FEAD) conformément aux conclusions de la RIM du 18 avril 2017 ;
 
-- le rattachement au ministère des solidarités et de la santé d’un agent
+- le rattachement au ministère des solidarités et de la santé d’un agent permanent du territoire de Wallis et Futuna exerçant des missions relevant majoritairement des compétences de l’État conformément aux conclusions de la RIM du 2 février 2017 ;
 
-permanent du territoire de Wallis et Futuna exerçant des missions relevant majoritairement des compétences de l’État conformément aux conclusions de la RIM du 2 février 2017 ;
-
-- un durcissement du schéma d’emplois, à hauteur de -142 ETP, induit
-
-essentiellement par le resserrement des cabinets, partiellement compensé par +30 autorisations de recrutement données aux directions d’administration centrale au titre des missions qu’elles doivent désormais assurer à la place des cabinets ministériels.
+- un durcissement du schéma d’emplois, à hauteur de -142 ETP, induit essentiellement par le resserrement des cabinets, partiellement compensé par +30 autorisations de recrutement données aux directions d’administration centrale au titre des missions qu’elles doivent désormais assurer à la place des cabinets ministériels.
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
@@ -1552,17 +1532,11 @@ Néanmoins, l’écart entre LFI et exécution est de plus en plus important (pa
 
 La subvention pour charges de service public versée aux ARS par la mission Solidarité fait l’objet d’une régulation croissante depuis 2014, année où 10,9 M€ d’annulation de crédits en LFR ont été imputés sur les ARS au-delà du gel initial. Ces choix de gestion se sont répétés en 2015, 2016 et 2017, avec une ampleur croissante :
 
-- en 2015 : 17,8 M€ ont été annulés au-delà de la réserve, par trois décrets
+- en 2015 : 17,8 M€ ont été annulés au-delà de la réserve, par trois décrets d’avance. Au total, le montant de la subvention versée a été ramenée de 590,8 M€ après mise en réserve à 568,1 M€, soit une régulation de 22,6 M€ ;
 
-d’avance. Au total, le montant de la subvention versée a été ramenée de 590,8 M€ après mise en réserve à 568,1 M€, soit une régulation de 22,6 M€ ;
+- en 2016, à montant prévu en LFI et montant de mise en réserve pratiquement égaux à ceux de 2015 (respectivement 598,4 M€, et 8,3 M€ calculés selon les règles transversales prévues pour les opérateurs9), 23,1 M€ ont été annulés par deux décrets d’avance.
 
-- en 2016, à montant prévu en LFI et montant de mise en réserve
-
-pratiquement égaux à ceux de 2015 (respectivement 598,4 M€, et 8,3 M€ calculés selon les règles transversales prévues pour les opérateurs9), 23,1 M€ ont été annulés par deux décrets d’avance.
-
-- en 2017, à montant prévu en LFI et montant de mise en réserve
-
-pratiquement égaux à ceux de 2016 (respectivement 604,267 M€, et 8,37 M€), 39 M€ ont été annulés par un décret d’avance, soit 1,5 fois plus que l’année précédente.
+- en 2017, à montant prévu en LFI et montant de mise en réserve pratiquement égaux à ceux de 2016 (respectivement 604,267 M€, et 8,37 M€), 39 M€ ont été annulés par un décret d’avance, soit 1,5 fois plus que l’année précédente.
 
 [^9]: 9 Circulaire relative à la gestion budgétaire et comptable publique des organismes et des opérateurs de l’État pour 2016 : taux de 8 % pour les dépenses HT2 et de 0,5 % pour les dépenses de personnel. Les parts respectives des enveloppes de personnel et de fonctionnement hors charges calculées et hors dispositifs d’intervention se basent sur le budget initial 2015 des ARS.
 
@@ -1596,21 +1570,13 @@ Le plafond d’emplois diminue constamment depuis 2014 (-6 % en 3 ans) ; de plus
 
 Le plafond d’emplois 2017 a été arrêté à 8 596 ETPT sous les effets suivants :
 
-- un schéma d’emplois de -100 ETPT se traduisant sur le plafond
+- un schéma d’emplois de -100 ETPT se traduisant sur le plafond d’emplois par une réduction de -50 ETPT sur les personnels État, pour un montant de -1,9 M€ en 2017 et -50 ETPT en 2018 ;
 
-d’emplois par une réduction de -50 ETPT sur les personnels État, pour un montant de -1,9 M€ en 2017 et -50 ETPT en 2018 ;
+- la valorisation de l’effet année pleine du schéma d’emploi pour 2016 avec une diminution de 50 ETPT pour un montant de 1,8 M€ ;
 
-- la valorisation de l’effet année pleine du schéma d’emploi pour 2016
+- un effet en année pleine du transfert de -42 ETP des cellules interrégionales d’épidémiologie (CIRE) vers la nouvelle agence nationale de santé publique (ANSP) se traduisant par une réduction de - 21 ETPT en 2017 ;
 
-avec une diminution de 50 ETPT pour un montant de 1,8 M€ ;
-
-- un effet en année pleine du transfert de -42 ETP des cellules
-
-interrégionales d’épidémiologie (CIRE) vers la nouvelle agence nationale de santé publique (ANSP) se traduisant par une réduction de - 21 ETPT en 2017 ;
-
-- une diminution des dépenses de fonctionnement courant, hors dépenses
-
-immobilières, de 2,2 M€ soit -5%.
+- une diminution des dépenses de fonctionnement courant, hors dépenses immobilières, de 2,2 M€ soit -5%.
 
 En gestion, pour faire face aux annulations de crédits il a été demandé aux ARS de réaliser des économies complémentaires par rapport aux dernières dépenses autorisées et notamment -4 M€ de masse salariale et -6 M€ de dépenses de fonctionnement et d’investissement.
 

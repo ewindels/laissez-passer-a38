@@ -1858,9 +1858,7 @@ Dans le domaine des risques liés à l’eau  (0,50 M€ en AE et 0,51 M€ en C
 
 - une étude pour améliorer les connaissances sur la qualité des eaux du littoral, en complément de la surveillance réglementaire des eaux de baignade, a fait l’objet d’une convention avec l’association Surfrider ;
 
-- une étude portant sur une campagne d’analyses du plomb dans les eaux destinées à la consommation humaine
-
-(EDCH) a fait l’objet d’une convention avec l’Institut français de radioprotection et de sûreté nucléaire (IRSN) ;
+- une étude portant sur une campagne d’analyses du plomb dans les eaux destinées à la consommation humaine (EDCH) a fait l’objet d’une convention avec l’Institut français de radioprotection et de sûreté nucléaire (IRSN) ;
 
 - le solde d'une étude sur le développement d'une technique d'analyse de la microalgue Ostréopsis dans les eaux de baignade a été versé. Dans le domaine du bruit (0,15 M€ en AE et 0,25 M€ en CP) : Le financement de cinq associations menant des actions d’information et de prévention des risques auditifs a été maintenu en 2010. Dans le domaine de l’habitat (0,70M€ en AE et 0,66 M€ en CP) :
 
@@ -1923,9 +1921,7 @@ Une fongibilité de crédits a également été opérée vers l’action 18 puis
 
 - l’organisation de colloques et séminaires sur les sujets relatifs aux missions du département des urgences sanitaires de la DGS, en particulier dans le cadre de la lutte contre la grippe ;
 
-- la prise en charge des frais de fonctionnement de la délégation interministérielle à la lutte contre la grippe aviaire
-
-(DILGA) ;
+- la prise en charge des frais de fonctionnement de la délégation interministérielle à la lutte contre la grippe aviaire (DILGA) ;
 
 - la réalisation d’études et l’organisation d’exercices par le département des urgences sanitaires de la DGS Pour l’ensemble des services déconcentrés, 0,50M€ en CP ont été consommés au titre des charges à payer relevant de la gestion des déchets d’activités de soins à risque infectieux, dans le cadre de la campagne de vaccination contre la grippe AH1N1.
 
@@ -2034,9 +2030,7 @@ Ces crédits ont été consacrés à :
 
 - le financement des rencontres annuelles de pharmacologie clinique de Giens. Outre son rôle de « parrain » de la manifestation, la DGS a participé aux travaux scientifiques sur les thèmes de la place des études post AMM, la mise en place des cohortes en France ou l’impact des médicaments sur l’environnement ;
 
-- le soutien à la Conférence nationale des comités de protection des personnes pour la recherche biomédicale
-
-(CNCP), pour l’organisation de deux journées de rencontres avec tous les comités de protection des personnes autour du thème de la recherche sur la personne faisant intervenir des dispositifs médicaux ;
+- le soutien à la Conférence nationale des comités de protection des personnes pour la recherche biomédicale (CNCP), pour l’organisation de deux journées de rencontres avec tous les comités de protection des personnes autour du thème de la recherche sur la personne faisant intervenir des dispositifs médicaux ;
 
 - au soutien d’associations locales par le biais de réserves parlementaires. ACTION n° 18 : Politique territoriale de santé
 

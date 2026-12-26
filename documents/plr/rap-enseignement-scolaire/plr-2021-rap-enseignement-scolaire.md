@@ -2218,11 +2218,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4436,11 +4432,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6439,11 +6431,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 1 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7064,13 +7052,9 @@ Les autres dispositifs des crédits éducatifs sont :
 
 - Parcours d'éducation artistique et culturelle : 1 954 993 € en AE et 1 956 733 € en CP
 
-•
-
 Le parcours d’Éducation artistique et culturelle a pour ambition de favoriser l'égal accès de tous les élèves, de l'école au lycée, à l'art à travers l'acquisition d'une culture artistique personnelle.
 
 - Dispositif « Ouvrir l'école aux parents » : 1 709 011 € en AE et 1 708 893 en CP
-
-•
 
 Ce dispositif est cofinancé par le ministère de l'intérieur. Ces crédits ont permis d'aider les parents allophones dans la prise en charge de la scolarité de leurs enfants.
 
@@ -8571,11 +8555,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8845,9 +8825,9 @@ La dépense au titre des bourses s’est élevée à 78 553 314 € en AE et 78
 
 La dépense se répartit comme suit sur l’année civile :
 
-##### – Dispositif bourses de collèges : 17 852 016 € en CP ;
+- Dispositif bourses de collèges : 17 852 016 € en CP ;
 
-##### – Dispositif bourses de lycées : 45 196 209 € en CP ;
+- Dispositif bourses de lycées : 45 196 209 € en CP ;
 
 - Aides complémentaires : 15 452 188 € en CP, dont :
 
@@ -9168,13 +9148,13 @@ Une somme de 1 075 104 € a été versée à l’Association pour la prévoy
 
 La dépense pour les frais de déplacement se décompose de la manière suivante :
 
-##### – frais de changement de résidence : 458 403 € en AE et en CP ;
+- frais de changement de résidence : 458 403 € en AE et en CP ;
 
-##### – frais de déplacement des enseignants : 120 213 € en AE et en CP;
+- frais de déplacement des enseignants : 120 213 € en AE et en CP;
 
 - congés bonifiés : 140 868 € en AE et en CP ;
 
-##### – frais de déplacement des stagiaires : 42 424 € en AE et 42 198 € en CP.
+- frais de déplacement des stagiaires : 42 424 € en AE et 42 198 € en CP.
 
 <!-- p. 237 -->
 <!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 237 -->
@@ -11247,11 +11227,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 369 418 792 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -15681,11 +15657,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 1 717 430 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

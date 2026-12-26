@@ -2111,9 +2111,7 @@ On rappellera que les indicateurs immobiliers des bâtiments abritant l’admini
 
 - Repère 6 : Consommation du plafond d’autorisations d’emplois constatée en 2010 hors administration centrale - Repère 7 : Il convient de souligner que l’indicateur SUB/ETPT est peu significatif pour les bâtiments judiciaires. En effet, la SUB comprend des espaces judiciaires ouverts au public (salles des pas perdus, salles d’audience, dépôts, etc…) - Repère 8 : Coût de l’entretien courant constaté en 2010.
 
-- Repère 10 : Les coûts de l’entretien lourd concernent les dépenses immobilières relevant du propriétaire, hors
-
-dépenses liées à la réforme de la carte judiciaire.
+- Repère 10 : Les coûts de l’entretien lourd concernent les dépenses immobilières relevant du propriétaire, hors dépenses liées à la réforme de la carte judiciaire.
 
 - Repère 11 : Le ratio en AE n’est pas significatif dans la mesure où il s’agit d’engagements pluriannuels. D’une manière générale, il convient de souligner que la suppression, dans le cadre de la réforme de la carte judiciaire, des juridictions de première instance (TI, TC, CPH) a conduit à une baisse significative des surfaces (- 69 626 m², soit 2,6 % de la surface SHON déclarée dans le RAP 2009, et -52 723 m², soit 2,6% de la surface SUB domaniale du parc déclarée dans le RAP 2009). L’impact final de la réforme de la carte judiciaire sur les surfaces et les coûts de l’entretien pourra être pleinement mesuré avec le regroupement des tribunaux de grande instance qui sera effectif en 2011. En ce qui concerne le coût de l’entretien courant, plus de 40% de ces dépenses sont relatives au nettoyage des structures judiciaires. Au regard de la diminution des surfaces des bâtiments judiciaires, on constate une baisse du ratio entretien courant/SUB par rapport à 2009 (-4,8%), baisse accentuée par les efforts de rationalisation menés par les gestionnaires, qui ont notamment porté en 2010 sur ce poste de dépenses. S’agissant du coût de l’entretien lourd, cet item continue en 2010 à être impacté par la réforme de la carte judiciaire qui nécessite la réalisation de travaux liés aux opérations de regroupements. De ce fait, ce poste de dépenses est en croissance de 10% par rapport au RAP 2009 (en CP). Hors dépenses liées à la carte judiciaire, les dépenses se seraient élevées à 32,4 M€. Ce phénomène influe en conséquence sur le ratio entretien lourd/SUB qui, du fait de la baisse par ailleurs des surfaces disponibles, est en croissance de 14,4% par rapport au RAP 2009.
 
@@ -2863,9 +2861,7 @@ Les crédits consommés sur cette action au titre des dépenses d’investisseme
 
 S’agissant de la dépense en CP, 120,98 M€ ont été consommés selon la ventilation suivante :
 
-- réforme de la carte judiciaire (opérations déconcentrées) : 30,60 M€ - opérations hors carte, hors plan de relance : 51,00 M€ - plan de relance : 9,36 M€ - agence publique pour l’immobilier de la Justice : 30,02 M€
-
-dont pour la réforme de la carte judiciaire :   6,90 M€ Les dépenses d’investissement réalisées par les cours d’appel Les crédits consommés sur cette action au titre des dépenses d’investissement immobilières s’élèvent à 2,3 M€ en AE et 2,9 M€ en CP. Il s’agit d’une part, de la réalisation de travaux d’entretien en deçà du seuil de 60 000 €, et d’autre part d’immobilisations mobilières (renouvellement du parc de véhicules notamment).
+- réforme de la carte judiciaire (opérations déconcentrées) : 30,60 M€ - opérations hors carte, hors plan de relance : 51,00 M€ - plan de relance : 9,36 M€ - agence publique pour l’immobilier de la Justice : 30,02 M€ dont pour la réforme de la carte judiciaire : 6,90 M€ Les dépenses d’investissement réalisées par les cours d’appel Les crédits consommés sur cette action au titre des dépenses d’investissement immobilières s’élèvent à 2,3 M€ en AE et 2,9 M€ en CP. Il s’agit d’une part, de la réalisation de travaux d’entretien en deçà du seuil de 60 000 €, et d’autre part d’immobilisations mobilières (renouvellement du parc de véhicules notamment).
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -4537,9 +4533,7 @@ Les précisions suivantes peuvent être apportées concernant le tableau « Elé
 
 - le coût de la garantie individuelle du pouvoir d’achat (- 0,4 M€) ;
 
-- le paiement d’une indemnité aux personnels exerçant leurs fonctions dans des établissements surencombrés
-
-(-2,4 M€) ;
+- le paiement d’une indemnité aux personnels exerçant leurs fonctions dans des établissements surencombrés (-2,4 M€) ;
 
 - le coût des primes de restructuration prévues par le décret n° 2008-366 du 17 avril 2008 (-1,1 M€) ;
 

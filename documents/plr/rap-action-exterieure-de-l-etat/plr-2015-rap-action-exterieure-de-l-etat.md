@@ -567,7 +567,15 @@ Les écarts les plus significatifs entre les coûts directs et les dépenses dir
 
 Les dotations pour provisions les plus significatives sont :
 
-– ONU (226 M€) ; – Appel de fonds du Conseil de l'Europe (70,7 M€) ; – OMS (50 M€) ; – OIT (39 M€) ; – FAO (28 M€) ; – PNUE (16,5 M€) ; – UNESCO (15,7 M€) ; – OMM (6,9 M€) ; – TPI (4,4 M€).
+- ONU (226 M€) ;
+- Appel de fonds du Conseil de l'Europe (70,7 M€) ;
+- OMS (50 M€) ;
+- OIT (39 M€) ;
+- FAO (28 M€) ;
+- PNUE (16,5 M€) ;
+- UNESCO (15,7 M€) ;
+- OMM (6,9 M€) ;
+- TPI (4,4 M€).
 
 Les reprises sur provisions les plus significatives on trait aux paiements effectués sur les contributions internationales pour les opérations de maintien de la paix (120 M€) et aux versements effectués en 2015 sur les contributions internationales en devises étrangères (229 M€).
 
@@ -891,9 +899,7 @@ L’année 2015 a été dominée par la mise en œuvre des importantes décision
 
 a. Dans le domaine nucléaire et balistique, l’année 2015 a été marquée par :
 
-- la signature de l’accord de Vienne pour le règlement à long terme de la crise nucléaire iranienne. La France a tenu une ligne de fermeté constructive permettant d’aboutir à un accord exigeant en vue du rétablissement de la confiance sur le caractère exclusivement pacifique du programme nucléaire iranien - la poursuite des efforts de la France en matière de renforcement du régime global de lutte contre la prolifération (groupes de fournisseurs NSG et MTCR, participation à la Proliferation Security Initiative, via le lancement avec l’Allemagne, d’une initiative sur la lutte contre les flux proliférants en Méditerranée, soutien constant à l’action de l’AIEA) - la réaffirmation, lors des travaux en 1 re Commission de l’AGNU, du caractère central et essentiel du TNP pour l’architecture internationale de non-prolifération - la poursuite des efforts de la France pour la mise en œuvre d’une approche réaliste du désarmement nucléaire, en proposant notamment, suite au discours d’Istres du président de la République, un projet de traité sur l’interdiction de la production de matières fissiles pour les armes (Traité FMCT ou « cut-off ») et en maintenant son soutien actif au Traité d’interdiction complète des essais nucléaires (TICE) - la promotion d’une approche responsable du nucléaire civil par l’exemplarité de la mise en œuvre nationale de nos engagements internationaux en matière de garanties, de sécurité et de sûreté nucléaire. Dans la poursuite des annonces du président de la République lors du Sommet sur la sécurité nucléaire de 2014, la France inscrit ses coopérations bilatérales dans les plus hauts standards internationaux et soutient les initiatives et instruments internationaux existant dans ces domaines
-
-b. Dans le domaine des armes biologiques et chimiques, la France a continué à jouer un rôle moteur dans :
+- la signature de l’accord de Vienne pour le règlement à long terme de la crise nucléaire iranienne. La France a tenu une ligne de fermeté constructive permettant d’aboutir à un accord exigeant en vue du rétablissement de la confiance sur le caractère exclusivement pacifique du programme nucléaire iranien - la poursuite des efforts de la France en matière de renforcement du régime global de lutte contre la prolifération (groupes de fournisseurs NSG et MTCR, participation à la Proliferation Security Initiative, via le lancement avec l’Allemagne, d’une initiative sur la lutte contre les flux proliférants en Méditerranée, soutien constant à l’action de l’AIEA) - la réaffirmation, lors des travaux en 1 re Commission de l’AGNU, du caractère central et essentiel du TNP pour l’architecture internationale de non-prolifération - la poursuite des efforts de la France pour la mise en œuvre d’une approche réaliste du désarmement nucléaire, en proposant notamment, suite au discours d’Istres du président de la République, un projet de traité sur l’interdiction de la production de matières fissiles pour les armes (Traité FMCT ou « cut-off ») et en maintenant son soutien actif au Traité d’interdiction complète des essais nucléaires (TICE) - la promotion d’une approche responsable du nucléaire civil par l’exemplarité de la mise en œuvre nationale de nos engagements internationaux en matière de garanties, de sécurité et de sûreté nucléaire. Dans la poursuite des annonces du président de la République lors du Sommet sur la sécurité nucléaire de 2014, la France inscrit ses coopérations bilatérales dans les plus hauts standards internationaux et soutient les initiatives et instruments internationaux existant dans ces domaines b. Dans le domaine des armes biologiques et chimiques, la France a continué à jouer un rôle moteur dans :
 
 - le contrôle de la menace chimique syrienne en maintenant la pression sur Damas pour que toute lumière soit faite sur les programmes passés de ce régime - la mise en place par le Conseil de sécurité des Nations Unies d’un nouveau mécanisme conjoint d’enquête entre l’ONU et l’Organisation d’interdiction des armes chimiques (OIAC), destiné à établir les responsabilités engagées dans les cas d’utilisation de telles armes identifiés par l’OIAC dans ce pays - le lancement des réflexions de l’OIAC sur la prise en compte du risque d’utilisation de ces armes par des acteurs non-étatiques, notamment, dans le cadre des conflits au Levant et en Libye.
 
@@ -2529,7 +2535,9 @@ Cette activité ne fait pas l'objet de dotation en LFI du fait de la nature impr
 
 En 2015, en administration centrale, la consommation des crédits de crises s’est élevée à 0,55 M€ en AE et 0,53 M€ en CP et se ventile comme suit :
 
-– factures internes (fourniture de rations alimentaires et affrètement d’un vol par le ministère de la Défense dans le cadre de la réponse française au séisme ayant frappé le Népal en avril 2015) d’un montant de 0,31 M€ ; – logistique de crise (hébergement, transport, prestations de service diverses) pour un montant de 0,09 M€ ; – frais de voyages et missions (mission d’urgence de soutien) : 0,14 M€.
+- factures internes (fourniture de rations alimentaires et affrètement d’un vol par le ministère de la Défense dans le cadre de la réponse française au séisme ayant frappé le Népal en avril 2015) d’un montant de 0,31 M€ ;
+- logistique de crise (hébergement, transport, prestations de service diverses) pour un montant de 0,09 M€ ;
+- frais de voyages et missions (mission d’urgence de soutien) : 0,14 M€.
 
 La différence entre AE et CP s’explique par l'engagement de dépenses en fin de gestion qui seront liquidées sur l’exercice budgétaire suivant.
 
@@ -3126,7 +3134,12 @@ La consommation s'élève à 2,13M€ en AE et 2,03 M€ en CP. Elle ne comprend
 
 Les dépenses se décomposent de la manière suivante :
 
-– sessions de l’institut diplomatique et consulaire (IDC), séminaires d’intégration, préparations aux concours : 0,32 M€ en AE et 0,32 M€ en CP ; – stages de perfectionnement professionnel : 0,28 M€ en AE et 0,23 M€ en CP ; – stages de formation à la prise de poste (dont formations de l’Institut de formation aux affaires administratives et consulaires) : 0,20 M€ en AE et 0,18 M€ en CP ; – formations techniques des directions support de l’administration centrale : 0,20 M€ en AE et 0,24 M€ en CP ; – organisation et logistique des concours et examens professionnels : 0,53 M€ AE et 0,53 M€ en CP ; – dépenses diverses de logistiques, programmes particuliers, etc. : 0,62 M€ en AE et 0,54 M€ en CP.
+- sessions de l’institut diplomatique et consulaire (IDC), séminaires d’intégration, préparations aux concours : 0,32 M€ en AE et 0,32 M€ en CP ;
+- stages de perfectionnement professionnel : 0,28 M€ en AE et 0,23 M€ en CP ;
+- stages de formation à la prise de poste (dont formations de l’Institut de formation aux affaires administratives et consulaires) : 0,20 M€ en AE et 0,18 M€ en CP ;
+- formations techniques des directions support de l’administration centrale : 0,20 M€ en AE et 0,24 M€ en CP ;
+- organisation et logistique des concours et examens professionnels : 0,53 M€ AE et 0,53 M€ en CP ;
+- dépenses diverses de logistiques, programmes particuliers, etc. : 0,62 M€ en AE et 0,54 M€ en CP.
 
 ### Action sociale
 
@@ -4479,13 +4492,14 @@ Suite à l'élargissement des compétences du MAEDI au commerce extérieur et à
 
 En 2015, le P185 a obtenu un total de reports de crédits de 8 271 882 € en AE et de 8 443 080 € en CP, dont la décomposition s’établit comme suit :
 
-– 485 727 € en AE = CP de crédits ADP relatifs à la location d’établissements culturels et d’enseignement à l’étranger ; – 7 786 155 € en AE et 7 957 353 € en CP de crédits hors fonds de concours, dont 7 M€ de report partiel de la 3etranche de subvention à Campus France pour le paiement des bourses. Le décret d’avance du 27 novembre 2015 a annulé 4 014 746 € en AE et  4 014 745 € en CP. La loi de finances rectificative pour 2015 a annulé 29 000 € en AE = CP sur les réserves parlementaires.
+- 485 727 € en AE = CP de crédits ADP relatifs à la location d’établissements culturels et d’enseignement à l’étranger ;
+- 7 786 155 € en AE et 7 957 353 € en CP de crédits hors fonds de concours, dont 7 M€ de report partiel de la 3etranche de subvention à Campus France pour le paiement des bourses. Le décret d’avance du 27 novembre 2015 a annulé 4 014 746 € en AE et 4 014 745 € en CP. La loi de finances rectificative pour 2015 a annulé 29 000 € en AE = CP sur les réserves parlementaires.
 
 S’agissant du titre 2, les mouvements en gestion ont totalisé un montant de -3,28 M€ pour le programme 185 :
 
-– une ouverture de crédits par décret d’avance à hauteur de 0,23 M€, permettant notamment de couvrir une partie de la perte au change-prix des rémunérations des personnels expatriés, enregistrée entre la période de préparation du PLF 2015 en 2014 et la gestion 2015, ainsi que la perte au change des rémunérations des agents de droit local ;
+- une ouverture de crédits par décret d’avance à hauteur de 0,23 M€, permettant notamment de couvrir une partie de la perte au change-prix des rémunérations des personnels expatriés, enregistrée entre la période de préparation du PLF 2015 en 2014 et la gestion 2015, ainsi que la perte au change des rémunérations des agents de droit local ;
 
-– un mouvement de fongibilité asymétrique de -3,51 M€ correspondant au remboursement des charges de rémunération des agents relevant de la direction générale des entreprises (DGE) qui sont mis à disposition auprès de l’opérateur Atout France.
+- un mouvement de fongibilité asymétrique de -3,51 M€ correspondant au remboursement des charges de rémunération des agents relevant de la direction générale des entreprises (DGE) qui sont mis à disposition auprès de l’opérateur Atout France.
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 

@@ -1526,9 +1526,7 @@ Le plafond d’emplois de l’année 2011 est ajusté dans ce contexte, en prena
 
 - 54 ETPT (1 G1 – 33 G2 – 20 G5) sont transférés sur le programme 105 du MAEE, au titre du transfert par les ministères concernés de la charge de travail pour la mise en œuvre des services communs de gestion (SCG interministériels) en ambassade, mesure RGPP (Défense, Intérieur, Budget (DGFIP), Économie (Direction générale du Trésor)).
 
-- 60 ETPT de catégorie G5 sont transférés sur le programme 105 du MAEE par les ministères concernés
-
-(Défense, Intérieur, Économie (Direction générale du Trésor, Douanes) au titre de la globalisation des dépenses des différents services de l’État à l’étranger, représentant les fractions d’ETP d’agents de droit local en quotes-parts qu’ils assumaient jusqu’en 2010.
+- 60 ETPT de catégorie G5 sont transférés sur le programme 105 du MAEE par les ministères concernés (Défense, Intérieur, Économie (Direction générale du Trésor, Douanes) au titre de la globalisation des dépenses des différents services de l’État à l’étranger, représentant les fractions d’ETP d’agents de droit local en quotes-parts qu’ils assumaient jusqu’en 2010.
 
 - 3 ETPT de catégorie G2 sont transférés sur le programme 105 du MAEE par la GFIP au titre du transfert de charge lié à la fermeture de la Trésorerie pour l’Étranger à Bamako (Mali).
 
@@ -1540,15 +1538,11 @@ Le plafond d’emplois de l’année 2011 est ajusté dans ce contexte, en prena
 
 - 51 ETPT de catégorie G3 du programme 209 sont transférés à l’Agence française de Développement (AFD) au titre d’un transfert de compétence opérationnelle dans le domaine des biens publics mondiaux (santé, éducation, agriculture, environnement).
 
-- 8 ETPT de catégorie G3 du programme 209 correspondant à 8 assistants techniques en poste à l’OMS
-
-(Suisse) sont supprimés afin de permettre le transfert de la masse salariale correspondante sur le titre 6 du programme et la prise en charge directe de la rémunération de ces agents par l’OMS, conformément aux recommandations des autorités helvétiques.
+- 8 ETPT de catégorie G3 du programme 209 correspondant à 8 assistants techniques en poste à l’OMS (Suisse) sont supprimés afin de permettre le transfert de la masse salariale correspondante sur le titre 6 du programme et la prise en charge directe de la rémunération de ces agents par l’OMS, conformément aux recommandations des autorités helvétiques.
 
 - 1 ETPT de catégorie G5 du programme 209 correspondant à un ADL en poste à Minsk (Belarus) est supprimé afin de permettre le transfert de la masse salariale correspondante sur le titre 6 du programme et la prise en charge directe de cet agent par le Centre franco-biélorusse de sciences politiques et d’études européennes de Minsk.
 
-- 1 ETPT (catégorie G1– programme 105) est transféré aux services du Premier ministre au titre de la
-
-contribution du MAEE à la mise en place de nouvelles structures rattachées au SPM (Cabinet de l’espace rural et de l’aménagement du territoire, Cabinet des relations avec le Parlement, Mission Grand Paris, Commissariat général à l’investissement). 3 -  Enfin, des mesures d’ajustement entre programmes et entre catégories ont été effectuées comme chaque année, afin de prendre en compte essentiellement les ajustements locaux des dispositifs en place et la mutualisation de moyens à l'étranger au sein des services communs de gestion. Le détail de ces différentes étapes de l’évolution du plafond d’emplois est retracé dans les tableaux suivants :
+- 1 ETPT (catégorie G1– programme 105) est transféré aux services du Premier ministre au titre de la contribution du MAEE à la mise en place de nouvelles structures rattachées au SPM (Cabinet de l’espace rural et de l’aménagement du territoire, Cabinet des relations avec le Parlement, Mission Grand Paris, Commissariat général à l’investissement). 3 - Enfin, des mesures d’ajustement entre programmes et entre catégories ont été effectuées comme chaque année, afin de prendre en compte essentiellement les ajustements locaux des dispositifs en place et la mutualisation de moyens à l'étranger au sein des services communs de gestion. Le détail de ces différentes étapes de l’évolution du plafond d’emplois est retracé dans les tableaux suivants :
 
 <!-- tableau id=p052-t723 pages=52 -->
 |  | G1 | G2 | G3 | G4 | G5 | TOTAL |
@@ -2330,9 +2324,7 @@ Les crédits d’intervention de cette action concernent :
 
 - la formation des élites et des cadres militaires ;
 
-- l’ingénierie de sécurité et de défense (missions d’audit et de conseil, actions de coopération de sécurité intérieure
-
-et de sécurité civile, coopération militaire avec les autorités régionales et soutien aux priorités d’action). Ces crédits seront ciblés sur des projets considérés comme prioritaires pour la France et ses partenaires. 1/ 20 408 022 en AE et CP sont consacrés à la formation des élites et des cadres militaires, qui met en œuvre les modes d’action prioritaires suivants :
+- l’ingénierie de sécurité et de défense (missions d’audit et de conseil, actions de coopération de sécurité intérieure et de sécurité civile, coopération militaire avec les autorités régionales et soutien aux priorités d’action). Ces crédits seront ciblés sur des projets considérés comme prioritaires pour la France et ses partenaires. 1/ 20 408 022 en AE et CP sont consacrés à la formation des élites et des cadres militaires, qui met en œuvre les modes d’action prioritaires suivants :
 
 - La formation des élites et des cadres militaires en France (9 697 195 € en AE = CP). Cette formation comprend plusieurs volets : la formation initiale et complémentaire des officiers ; l’enseignement militaire supérieur dispensé à des cadres destinés à occuper des postes en état-major national ou international, et à assumer des fonctions à hautes responsabilités ; la formation des experts, qui s’adresse aux officiers ou aux personnels non-officiers qui désirent acquérir une spécialité particulière ; des séminaires organisés périodiquement par l'IHEDN et le CHEAR pour des auditeurs de haut niveau.
 
@@ -2357,9 +2349,7 @@ et de sécurité civile, coopération militaire avec les autorités régionales 
 
 - 200 000 € au titre de versements effectués par les gouvernements étrangers à titre de participation aux dépenses d’assistance technique militaire exposées par le France ;
 
-- 600 000 € au titre des remboursements effectués par divers organismes à titre de participation aux dépenses
-
-d’assistance technique militaire exposées par la France. Les chiffres de la LFI 2010 (4,95 M€) annoncés au titre des fonds de concours étaient nettement supérieurs à ceux annoncés pour 2011. En effet, l'estimation de 3 M€ prévus dans le cadre de la création de l’École Internationale des forces de sécurité (EIFORCES) au Cameroun, a été réalisée consécutivement à la conférence des contributeurs réunie à Paris en mai 2008. A l’instar des années 2009 et 2010, les indications qui avaient été avancées par plusieurs États tardent à se confirmer.
+- 600 000 € au titre des remboursements effectués par divers organismes à titre de participation aux dépenses d’assistance technique militaire exposées par la France. Les chiffres de la LFI 2010 (4,95 M€) annoncés au titre des fonds de concours étaient nettement supérieurs à ceux annoncés pour 2011. En effet, l'estimation de 3 M€ prévus dans le cadre de la création de l’École Internationale des forces de sécurité (EIFORCES) au Cameroun, a été réalisée consécutivement à la conférence des contributeurs réunie à Paris en mai 2008. A l’instar des années 2009 et 2010, les indications qui avaient été avancées par plusieurs États tardent à se confirmer.
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 73 -->
@@ -2975,9 +2965,7 @@ Paramètres de répartition des crédits :
 
 - le pourcentage de temps de travail que les agents en chancellerie déclarent consacrer à chaque programme ; il s’agit des « Équivalents Temps Plein Travaillé (ETPT) analytiques », basés sur une redistribution des effectifs des actions de support entre programmes ;
 
-- le coût réel moyen (T2), basé sur les catégories MAEE de ressources humaines (G1, G2, G3, G4, G5), les grades
-
-(A, B, C) et les différentes masses salariales des pays de l’échantillon. Ce coût est pondéré par le pourcentage de temps de travail de chaque agent ;
+- le coût réel moyen (T2), basé sur les catégories MAEE de ressources humaines (G1, G2, G3, G4, G5), les grades (A, B, C) et les différentes masses salariales des pays de l’échantillon. Ce coût est pondéré par le pourcentage de temps de travail de chaque agent ;
 
 - les dépenses de fonctionnement des postes (T3). Ces crédits sont classés par rubrique (1/frais de représentation et de missions, 2/informatique et communication, 3/ressources humaines, 4/immobilier et sécurité, 5/autre soutien réseau, 6/soutien en centrale).
 
@@ -3297,9 +3285,7 @@ Ce programme se compose de 5 actions, mises en œuvre par les services et direct
 
 - Action 1 - Animation du réseau : Service des programmes et du réseau (DGM/SPR) et les services de coopération et d’action culturelle des ambassades (SCAC) ;
 
-- Action 2 - Coopération culturelle et promotion du français : Direction de la politique culturelle et du Français
-
-(DGM/CFR) ;
+- Action 2 - Coopération culturelle et promotion du français : Direction de la politique culturelle et du Français (DGM/CFR) ;
 
 - Action 3 - Enjeux globaux : direction des Biens Publics Mondiaux (DGM/BPM) ;
 
@@ -3431,9 +3417,7 @@ Cette action se concrétise par :
 
 - des actions de veille et de valorisation de la science française, confiées aux services scientifiques des ambassades et aux centres de recherche en sciences humaines et sociales ;
 
-- la présence de la France dans les grandes enceintes scientifiques, dont les Conventions intergouvernementales
-
-(Institut Polaire) et les Programmes mondiaux de recherche, en particulier ceux portant sur le climat (programme géosphère-biosphère, programme international sur les dimensions humaines du changement global, etc.). ACTION n° 05 Agence pour l’enseignement français à l’étranger
+- la présence de la France dans les grandes enceintes scientifiques, dont les Conventions intergouvernementales (Institut Polaire) et les Programmes mondiaux de recherche, en particulier ceux portant sur le climat (programme géosphère-biosphère, programme international sur les dimensions humaines du changement global, etc.). ACTION n° 05 Agence pour l’enseignement français à l’étranger
 
 55,5 %
 
@@ -5376,9 +5360,7 @@ Paramètres de répartition des crédits :
 
 - le pourcentage de temps de travail que les agents en chancellerie déclarent consacrer à chaque programme ; il s’agit des « Équivalents Temps Plein Travaillé (ETPT) analytiques », basés sur une redistribution des effectifs des actions de support entre programmes.
 
-- le coût réel moyen (T2), basé sur les catégories MAEE de ressources humaines (G1, G2, G3, G4, G5), les grades
-
-(A, B, C) et les différentes masses salariales des pays de l’échantillon. Ce coût est pondéré par le pourcentage de temps de travail de chaque agent.
+- le coût réel moyen (T2), basé sur les catégories MAEE de ressources humaines (G1, G2, G3, G4, G5), les grades (A, B, C) et les différentes masses salariales des pays de l’échantillon. Ce coût est pondéré par le pourcentage de temps de travail de chaque agent.
 
 - les dépenses de fonctionnement des postes (T3). Ces crédits sont classés par rubrique (1/frais de représentation et de missions, 2/informatique et communication, 3/ressources humaines, 4/immobilier et sécurité, 5/autre soutien réseau, 6/soutien en centrale).
 
@@ -6395,7 +6377,7 @@ DÉPENSES D’INTERVENTION
 | Transferts aux ménages | 119 000 000 | 119 000 000 |
 <!-- /tableau -->
 
-### • Bourses et prises en charge (PEC) de la scolarité des enfants français à l’étranger : 119 000 000 €
+- Bourses et prises en charge (PEC) de la scolarité des enfants français à l’étranger : 119 000 000 €
 
 La direction des Français à l’étranger et de l’administration consulaire (DFAE – sous-direction de l’expatriation, de la scolarisation et de l’action sociale) a, depuis 2007, la responsabilité de gérer l’enveloppe destinée à financer l’aide à la scolarité octroyée aux élèves français scolarisés à l’étranger dans le réseau des établissements de l’Agence pour l’enseignement français à l’étranger (AEFE).
 
@@ -6501,9 +6483,7 @@ Paramètres de répartition des crédits :
 
 - le pourcentage de temps de travail que les agents en chancellerie déclarent consacrer à chaque programme ; il s’agit des « Équivalents Temps Plein Travaillé (ETPT) analytiques », basés sur une redistribution des effectifs des actions de support entre programmes.
 
-- le coût réel moyen (T2), basé sur les catégories MAEE de ressources humaines (G1, G2, G3, G4, G5), les grades
-
-(A, B, C) et les différentes masses salariales des pays de l’échantillon. Ce coût est pondéré par le pourcentage de temps de travail de chaque agent.
+- le coût réel moyen (T2), basé sur les catégories MAEE de ressources humaines (G1, G2, G3, G4, G5), les grades (A, B, C) et les différentes masses salariales des pays de l’échantillon. Ce coût est pondéré par le pourcentage de temps de travail de chaque agent.
 
 - les dépenses de fonctionnement des postes (T3). Ces crédits sont classés par rubrique (1/frais de représentation et de missions, 2/informatique et communication, 3/ressources humaines, 4/immobilier et sécurité, 5/autre soutien réseau, 6/soutien en centrale). Chacune de ces rubriques est ventilée sur la base d’une clé de répartition adaptée (quote-part du temps de travail de l’ambassadeur, des agents transversaux, m² par programme, etc.) sur la base de l’échantillon des 25 pays. A titre d’exemple, un ambassadeur dans un pays de l’échantillon déclare consacrer 40% de son temps de travail aux activités politiques et de représentation (programme 105), 10% aux différentes questions liées à la communauté française (programme 151), 20% aux activités découlant de la coopération culturelle, scientifique et universitaire (programme 185) et 30% à la coordination des activités relevant d’autres ministères (programme 105).
 

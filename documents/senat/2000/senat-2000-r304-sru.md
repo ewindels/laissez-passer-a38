@@ -606,7 +606,7 @@ Votre commission vous propose :
 
 - de reconnaître, comme participant d’un service d’intérêt général, les compétences des organismes d’HLM, en matière tant de gestion locative de logements sociaux que d’accession à la propriété (article 61 du projet de loi) ;
 
-### – de donner à la Caisse de garantie, le statut d’un établissement public à caractère industriel et commercial (article 67 du projet de loi) ;
+- de donner à la Caisse de garantie, le statut d’un établissement public à caractère industriel et commercial (article 67 du projet de loi) ;
 
 - de donner compétence à cette caisse pour gérer deux fonds distincts, l’un relatif à la garantie des prêts locatifs et l’autre chargé de garantir les risques financiers prix par les organismes HLM (article 67 du projet de loi).
 
@@ -730,7 +730,7 @@ Il vous présentera plusieurs amendements tendant à rapprocher les structures c
 
 En matière d’urbanisme, la Commission des Affaires économiques vous propose de préciser des notions floues qui résultent de l’article L.121-1 du code de l’urbanisme, susceptibles de servir de fondement à nombre d’annulations contentieuses. Elle a également souligné que :
 
-### – la mixité sociale concerne aussi bien l’habitat urbain que l’habitat rural ;
+- la mixité sociale concerne aussi bien l’habitat urbain que l’habitat rural ;
 
 - les espaces du territoire ne se résument pas à deux catégories simplistes, les espaces urbains et les espaces naturels, mais comprennent un continuum qui va des espaces naturels, urbains, périurbains aux espaces ruraux ;
 
@@ -861,7 +861,7 @@ S’agissant des articles 25 à 29 eux-mêmes, le dispositif qui vous est propos
 
 - entend s’appuyer sur les structures intercommunales compétentes en matière de logement, lorsqu’elles existent ;
 
-### – fait le choix d’un développement diversifié du logement social en prenant en compte l’accession sociale à la propriété. Elle récuse ainsi le principe d’un parcours résidentiel uniforme et standardisé n’autorisant aux populations modestes ou défavorisées que l’unique solution d’un logement locatif social.
+- fait le choix d’un développement diversifié du logement social en prenant en compte l’accession sociale à la propriété. Elle récuse ainsi le principe d’un parcours résidentiel uniforme et standardisé n’autorisant aux populations modestes ou défavorisées que l’unique solution d’un logement locatif social.
 
 <!-- p. 29 -->
 <!-- entete-page: - 29 - -->
@@ -1109,44 +1109,44 @@ Comme le relève l’exposé des motifs du projet de loi, les principes fondamen
 
 Ä Le nouvel article L.121-1 précise le dispositif de l’article L.110 précité en disposant que les schémas de cohérence territoriale (SCT), les plans locaux d’urbanisme (PLU) et les cartes communales déterminent en premier lieu les conditions permettant d’assurer les équilibres entre :
 
-### – le développement urbain ;
+- le développement urbain ;
 
-### – la préservation des espaces affectés aux activités agricoles et forestières ;
+- la préservation des espaces affectés aux activités agricoles et forestières ;
 
-### – la protection des espaces naturels et des paysages.
+- la protection des espaces naturels et des paysages.
 
 La recherche de cet équilibre s’effectue « dans le respect des objectifs du développement durable », que le rapport Brundtland (1987) décrivait comme « un mode de développement qui répond aux besoins du présent tout en préservant la satisfaction des besoins des générations futures ».
 
 Ä Les documents de planification décentralisée doivent, en second lieu, favoriser la mixité urbaine et la mixité sociale dans l’habitat. A cette fin, ils prévoient des capacités de construction suffisantes pour satisfaire « sans discrimination », les besoins « présents et futurs » en matière :
 
-### – d’habitat ;
+- d’habitat ;
 
-### – d’activités économiques et d’intérêt général ;
+- d’activités économiques et d’intérêt général ;
 
-### – d’équipements publics.
+- d’équipements publics.
 
 Pour ce faire, ces documents tiennent compte :
 
-### – de l’équilibre entre emploi et habitat ;
+- de l’équilibre entre emploi et habitat ;
 
 <!-- p. 41 -->
 <!-- entete-page: - 41- -->
 
-### – des moyens de transport ;
+- des moyens de transport ;
 
 - de la gestion des eaux.
 
 Enfin, les SCT, les PLU et les cartes communales tendent à une « utilisation économe de l’espace urbain et de l’espace naturel ». Celle-ci passe par :
 
-### – une maîtrise de la demande de déplacement ;
+- une maîtrise de la demande de déplacement ;
 
-### – la limitation de la circulation automobile ;
+- la limitation de la circulation automobile ;
 
-### – la préservation de la qualité de l’air, de l’eau, des milieux, sites et paysages naturels ou urbains ;
+- la préservation de la qualité de l’air, de l’eau, des milieux, sites et paysages naturels ou urbains ;
 
-### – la sauvegarde des ensembles urbains remarquables et du patrimoine bâti ;
+- la sauvegarde des ensembles urbains remarquables et du patrimoine bâti ;
 
-### – la prévention des risques naturels prévisibles, des risques technologiques, des pollutions et des nuisances de toute nature.
+- la prévention des risques naturels prévisibles, des risques technologiques, des pollutions et des nuisances de toute nature.
 
 Les dispositions de cet article sont, à l’évidence, peu normatives. Elles reprennent largement le contenu de l’article L.110 du code qui prévoit d’ores et déjà :
 
@@ -1181,7 +1181,7 @@ L’Assemblée nationale n’a apporté que des compléments au texte initial, e
 
 - la référence à la préservation de capacités de construction suffisantes pour faire face à des activités notamment économiques, commerciales, sportives ou culturelles ;
 
-### – la mention de « l’équilibre territorial » entre emploi et habitat ;
+- la mention de « l’équilibre territorial » entre emploi et habitat ;
 
 - l’extension de la liste des éléments à préserver au sol, aux écosystèmes, aux espaces verts, et la référence à l’objectif de réduction des nuisances sonores (3° de l’article L.121-1).
 
@@ -1475,7 +1475,7 @@ Alors que les schémas directeurs déterminaient la « destination générale de
 
 - les grands équilibres entre espaces urbains et à urbaniser, espaces et sites naturels et agricoles ou forestiers ;
 
-### – les espaces et sites naturels ou urbains à protéger ;
+- les espaces et sites naturels ou urbains à protéger ;
 
 - les objectifs des politiques publiques d’aménagement urbain (habitat, développement économique, loisirs, déplacements, stationnement des véhicules).
 
@@ -1544,11 +1544,11 @@ Le texte du septième alinéa dispose désormais que le chapitre particulier du 
 
 Outre une modification purement rédactionnelle aux alinéas quatre à sept, le texte transmis au Sénat prévoit, en outre, que le SCT :
 
-### – fixe les objectifs en matière de régulation du trafic automobile ;
+- fixe les objectifs en matière de régulation du trafic automobile ;
 
-### – doit être compatible avec les chartes des PNR ;
+- doit être compatible avec les chartes des PNR ;
 
-### – peut, dans les arrondissements de Paris, Lyon et Marseille, être complété par des schémas de secteur ;
+- peut, dans les arrondissements de Paris, Lyon et Marseille, être complété par des schémas de secteur ;
 
 l A cet article fondamental du projet de loi, la Commission des Affaires économiques vous propose d’adopter un amendement tendant à faire prévaloir la logique de projet esquissée par l’amendement voté au premier alinéa par l’Assemblée nationale.
 
@@ -1911,7 +1911,7 @@ Les principales modifications de la procédure visée à l’article L.122-1-3 a
 
 - la consultation de la commission de conciliation devient obligatoire mais, en contrepartie, la commune ne peut plus saisir le collège des élus locaux institué au sein de cette commission si le préfet ne répond pas favorablement à sa demande de modification (possibilité actuellement reconnue par le huitième alinéa de l’article L.122-1-3). Ce collège peut actuellement demander une modification du schéma ;
 
-### – le préfet est tenu d’exprimer un avis explicite dans les trois mois à compter de sa saisine ;
+- le préfet est tenu d’exprimer un avis explicite dans les trois mois à compter de sa saisine ;
 
 - le délai imparti au conseil municipal est allongé, puisqu’il dispose désormais de trois mois au lieu de quinze jours pour faire part de son désaccord (est en outre abrogé le délai de six mois à l’issue duquel, si la modification n’est pas acquise, la commune se retire du schéma directeur).
 
@@ -2104,11 +2104,11 @@ Le dernier alinéa de l’article précise enfin les conditions de la modificati
 
 Outre un amendement rédactionnel au quatrième alinéa, l’Assemblée nationale a adopté deux amendements tendant à :
 
-### – prévoir un régime transitoire pour appliquer au schéma directeur en cours de révision ou de modification le régime SCT ;
+- prévoir un régime transitoire pour appliquer au schéma directeur en cours de révision ou de modification le régime SCT ;
 
 - définir un régime spécifique applicable aux schémas directeurs en cours de modification qui font l’objet d’une procédure d’application anticipée ;
 
-### – permettre à une commune de sortir du périmètre d’un schéma directeur pour intégrer celui d’un SCT.
+- permettre à une commune de sortir du périmètre d’un schéma directeur pour intégrer celui d’un SCT.
 
 Le régime transitoire applicable aux schémas directeurs en cours de révision ou de modification est inspiré de celui prévu pour les PLU par l’article L.123-17 dernier alinéa. Il prévoit que l’acte portant élaboration, modification ou révision d’un schéma directeur vaut prescription d’un SCT, élaboré dans les conditions prévues par la loi « SRU ».
 
@@ -2165,7 +2165,7 @@ Ces règles sont au nombre de trois, puisque le PLU :
 <!-- p. 86 -->
 <!-- entete-page: - 86- -->
 
-### – doit être compatible avec des documents de portée normative supérieure : SCT, charte d’un PNR, PDU et PLH ;
+- doit être compatible avec des documents de portée normative supérieure : SCT, charte d’un PNR, PDU et PLH ;
 
 - est tenu de couvrir l’intégralité du territoire de la ou des communes auxquelles il s’applique.
 
@@ -2780,7 +2780,7 @@ Le troisième alinéa de cet article prévoit que lorsqu’un POS a été approu
 
 L’Assemblée nationale a adopté trois modifications à cet article afin de préciser que :
 
-### – les POS rendus publics avant l’entrée en vigueur de la loi « SRU » demeurent opposables dans les conditions définies par la rédaction antérieure de l’article L.123-5 ;
+- les POS rendus publics avant l’entrée en vigueur de la loi « SRU » demeurent opposables dans les conditions définies par la rédaction antérieure de l’article L.123-5 ;
 
 - les projets de POS arrêtés avant l’entrée en vigueur de la loi « SRU » seront soumis à la procédure de révision antérieure, à condition que leur approbation intervienne un an ou plus après l’entrée en vigueur de la loi ;
 
@@ -3240,7 +3240,7 @@ L’Assemblée nationale a adopté un amendement du Gouvernement tendant à :
 
 - rendre facultative l’élaboration de DTA, qui sont actuellement obligatoires pour chacun des massifs visés par la loi montagne ;
 
-### – préciser que les DTA définissent « les types de bâtiments relevant des dispositions relatives aux chalets d’alpage » ;
+- préciser que les DTA définissent « les types de bâtiments relevant des dispositions relatives aux chalets d’alpage » ;
 
 - prévoir que des décrets en Conseil d’Etat, pris après avis du comité de massif et de sa commission permanente, des communes et des EPCI compétents et après enquête publique, peuvent définir des prescriptions particulières pour tout ou partie d’un massif non couvert par une DTA qui comprennent tout ou partie des massifs visés par la loi montagne.
 

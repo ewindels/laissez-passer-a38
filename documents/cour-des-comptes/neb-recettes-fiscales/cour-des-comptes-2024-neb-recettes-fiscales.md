@@ -105,8 +105,6 @@ SYNTHÈSE
 
 Au total, en 2024, trois effets se sont donc conjugués. Il y a tout d’abord l’héritage des moins-values de recettes fiscales nettes enregistrées en 2023. Ensuite, la croissance du PIB en valeur a été inférieure aux attentes. Cet écart est toutefois resté de faible ampleur et n’a finalement eu qu’un impact limité. Enfin, et surtout, l’anticipation incorrecte des comportements des entreprises et des ménages, ainsi que des phénomènes spécifiques, tenant à la situation particulière de quelques entreprises et à la distribution des revenus imposables des ménages2, ont conduit à un écart à la prévision très important.
 
-⁂
-
 L’exercice 2024 présente deux traits saillants qui appellent à la vigilance.
 
 Le premier tient à la singularité que constitue une atonie des recettes fiscales nettes revenant à l’État, pour la deuxième année consécutive, alors même que le PIB a progressé en volume et en valeur. Cette configuration est rendue possible par le poids des transferts de TVA – dont l’État reçoit, depuis 2023, moins de la moitié des recettes –, alors qu’elle constitue le principal impôt de rendement indexé sur la croissance économique. Ainsi, les mesures de transfert de TVA constituent un facteur de fragilisation des recettes fiscales de l’État.

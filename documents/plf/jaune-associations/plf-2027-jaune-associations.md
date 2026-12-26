@@ -620,7 +620,7 @@ Justice
 | Dépenses d’intervention : Objet des financements (1§ de la JPE) |  | Aide juridictionnelle |
 | Total subventions et autres aides directes versées (CP données Chorus) |  | 682 083 887, 11 € |
 | Nbre bénéficiaires subventions et autres aides directes |  | 210 |
-| Option : 1 ou 2 exemples |  | • Dotation de barreaux pour la rétribution des avocats dans le cadre des conventions locales pour l’aide juridique • Rétribution d’associations pour des interventions au titre de l’aide juridictionnelle |
+| Option : 1 ou 2 exemples |  | - Dotation de barreaux pour la rétribution des avocats dans le cadre des conventions locales pour l’aide juridique<br>- Rétribution d’associations pour des interventions au titre de l’aide juridictionnelle |
 | Dépenses de fonctionnement : Objet des financements (1§ de la JPE) |  | - |
 | Total commandes publiques versées (CP données Chorus) |  | 0 |
 | Nbre bénéficiaires commandes publiques |  | 0 |
@@ -630,7 +630,7 @@ Justice
 | Dépenses d’intervention : Objet des financements (1§ de la JPE) |  | Accès au droit |
 | Total subventions et autres aides directes versées (CP données Chorus) |  | 197 279 € |
 | Nbre bénéficiaires subventions et autres aides directes |  | 12 |
-| Option : 1 ou 2 exemples |  | • Soutien aux associations menant des actions nationales en matière d’accès au droit |
+| Option : 1 ou 2 exemples |  | Soutien aux associations menant des actions nationales en matière d’accès au droit |
 | Dépenses de fonctionnement : Objet des financements (1§ de la JPE) |  | - |
 | Total commandes publiques versées (CP données Chorus) |  | 0 |
 | Nbre bénéficiaires commandes publiques |  | 0 |
@@ -640,7 +640,7 @@ Justice
 | Dépenses d’intervention : Objet des financements (1§ de la JPE) | Aide aux victimes |  |
 | Total subventions et autres aides directes versées (CP données Chorus) | 39 412 729, 59 € |  |
 | Nbre bénéficiaires subventions et autres aides directes | 202 |  |
-| Option : 1 ou 2 exemples | • Soutien aux associations menant des actions nationales en matière d’aide aux victimes • Soutien aux associations locales apportant de l’aide aux victimes d’infractions pénales |  |
+| Option : 1 ou 2 exemples | - Soutien aux associations menant des actions nationales en matière d’aide aux victimes<br>- Soutien aux associations locales apportant de l’aide aux victimes d’infractions pénales |  |
 | Dépenses de fonctionnement : Objet des financements (1§ de la JPE) | Marché public 116 006 |  |
 <!-- /tableau -->
 
@@ -651,13 +651,13 @@ Justice
 | Total commandes publiques versées (CP données Chorus) | 734 972, 81 € | 734 972, 81 € | 734 972, 81 € | 734 972, 81 € |
 | --- | --- | --- | --- | --- |
 | Nbre bénéficiaires commandes publiques | 1 |  |  |  |
-| Option : 1 ou 2 exemples | • Versement à l’association chargée du marché public du numéro d’appel 116 006 |  |  |  |
+| Option : 1 ou 2 exemples | Versement à l’association chargée du marché public du numéro d’appel 116 006 |  |  |  |
 | N° Programme |  |  | 101 |  |
 | N° Action |  |  | 4 |  |
 | Dépenses d’intervention : Objet des financements (1§ de la JPE) |  |  | Médiation familiale et espaces de rencontre |  |
 | Total subventions et autres aides directes versées (CP données Chorus) |  |  | 13 453 202, 97 € |  |
 | Nbre bénéficiaires subventions et autres aides directes |  |  | 297 |  |
-| Option : 1 ou 2 exemples |  |  | • Soutien aux associations locales chargées de réaliser des médiations familiales • Soutien aux associations locales chargées de gérer des espaces de rencontre |  |
+| Option : 1 ou 2 exemples |  |  | - Soutien aux associations locales chargées de réaliser des médiations familiales<br>- Soutien aux associations locales chargées de gérer des espaces de rencontre |  |
 | Dépenses de fonctionnement : Objet des financements (1§ de la JPE) |  |  | - |  |
 | Total commandes publiques versées (CP données Chorus) |  |  | 0 |  |
 | Nbre bénéficiaires commandes publiques |  |  | 0 |  |
@@ -1440,7 +1440,7 @@ Organisation des Commissions de suivi des sites par le Centre d’information po
 | Option : 1 ou 2 exemples | Marché Parcs éoliens en mer - État initial de l’environnement, études d’évaluation environnementale, étude d’impact et dossiers de demande d’autorisation nécessaires aux raccordements : GROUPE ORNITHOLOGIQUE DU ROUSSILLON et ECO OCEAN INSTITUT… |
 | N° Programme | P174 |
 | N° Action | Action 5 |
-| Dépenses d’intervention : Objet des financements (1§ de la JPE) | Cette action est organisée autour de plusieurs axes stratégiques afin d’appréhender le défi du changement climatique et la lutte contre la pollution atmosphérique dans sa globalité : • diminuer les émissions de gaz à effet de serre et de polluants atmosphériques ; • préparer le passage à une société décarbonée, au moyen de technologies de pointe ; • comprendre de manière approfondie les mécanismes et les effets du réchauffement climatique et de la pollution atmosphérique. Diffuser et exploiter l’ensemble des connaissances portant sur le sujet. Également, mobiliser les citoyens ; • mobiliser l’ensemble de la société internationale sur les enjeux et les solutions à apporter face au changement climatique et à la pollution atmosphérique |
+| Dépenses d’intervention : Objet des financements (1§ de la JPE) | Cette action est organisée autour de plusieurs axes stratégiques afin d’appréhender le défi du changement climatique et la lutte contre la pollution atmosphérique dans sa globalité :<br>- diminuer les émissions de gaz à effet de serre et de polluants atmosphériques ;<br>- préparer le passage à une société décarbonée, au moyen de technologies de pointe ;<br>- comprendre de manière approfondie les mécanismes et les effets du réchauffement climatique et de la pollution atmosphérique. Diffuser et exploiter l’ensemble des connaissances portant sur le sujet. Également, mobiliser les citoyens ;<br>- mobiliser l’ensemble de la société internationale sur les enjeux et les solutions à apporter face au changement climatique et à la pollution atmosphérique |
 | Total subventions et autres aides directes versées (CP données Chorus) | 34 068 402 |
 | Nbre bénéficiaires subventions et autres aides directes | 71 |
 | Option : 1 ou 2 exemples | -Association de surveillance de la qualité de l’air -Panorama des financements Climat – Édition 2025 et projet Datadapt : I4CE |

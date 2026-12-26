@@ -319,18 +319,18 @@ Consécutivement au changement de comptabilisation des restitutions de CVAE à c
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | -1 105 900 |  | 1 732 000 | -283 157 | 342 943 |
 | 1499 Recettes diverses |  |  |  | 34 100 | 34 100 |
-| › ♦ Baisse du plafond de la taxe sur les opérateurs de communications électroniques affectée à France Télévisions |  |  |  | 79 600 | 79 600 |
-| › ♦ Contrecoup de divers prélèvements et écrêtements de taxes affectées effectués en 2017 |  |  |  | -45 500 | -45 500 |
+| › Baisse du plafond de la taxe sur les opérateurs de communications électroniques affectée à France Télévisions |  |  |  | 79 600 | 79 600 |
+| › Contrecoup de divers prélèvements et écrêtements de taxes affectées effectués en 2017 |  |  |  | -45 500 | -45 500 |
 | 1427 Prélèvements de solidarité | 2 567 000 |  |  |  | 2 567 000 |
-| › ♦ Affectation à l'État du produit des prélèvements de solidarité jusqu'alors affectés aux administrations de Sécurité sociale | 2 567 000 |  |  |  | 2 567 000 |
+| › Affectation à l'État du produit des prélèvements de solidarité jusqu'alors affectés aux administrations de Sécurité sociale | 2 567 000 |  |  |  | 2 567 000 |
 | 1501 Taxe intérieure de consommation sur les produits énergétiques |  |  |  | -632 157 | -632 157 |
-| › ♦ Relèvement du transfert de TICPE au profit de l'Agence de financement des infrastructures de transport de France (AFITF) en 2018 |  |  |  | -341 000 | -341 000 |
-| › ♦ Affectation d'une part de TICPE au financement du compte d'affectation spéciale "Transition énergétique" |  |  |  | -291 157 | -291 157 |
+| › Relèvement du transfert de TICPE au profit de l'Agence de financement des infrastructures de transport de France (AFITF) en 2018 |  |  |  | -341 000 | -341 000 |
+| › Affectation d'une part de TICPE au financement du compte d'affectation spéciale "Transition énergétique" |  |  |  | -291 157 | -291 157 |
 | 1601 Taxe sur la valeur ajoutée ♦ Ajustement du transfert de TVA au profit des organismes de sécurité sociale ♦ Transfert d'une fraction de TVA aux régions en remplacement de la dotation globale de fonctionnement | -4 121 600 -4 121 600 |  | 1 732 000 1 732 000 |  | -2 389 600 1 732 000 -4 121 600 |
 | 1785 Produits des jeux exploités par la Française des jeux (hors paris sportifs) |  |  |  | 85 000 | 85 000 |
-| › ♦ Modification du plafond du prélèvement sur les jeux exploités par la Française des jeux, hors paris sportifs, affecté au Centre national pour le développement du sport (CNDS) |  |  |  | 85 000 | 85 000 |
+| › Modification du plafond du prélèvement sur les jeux exploités par la Française des jeux, hors paris sportifs, affecté au Centre national pour le développement du sport (CNDS) |  |  |  | 85 000 | 85 000 |
 | 1799 Autres taxes |  |  |  | 193 900 | 193 900 |
-| ♦ Baisse du plafond des droits et contributions pour frais de contrôle affectés à l'Autorité des marchés financiers et à l'Autorité de contrôle prudentiel et de régulation |  |  |  | 3 000 | 3 000 |
+| Baisse du plafond des droits et contributions pour frais de contrôle affectés à l'Autorité des marchés financiers et à l'Autorité de contrôle prudentiel et de régulation |  |  |  | 3 000 | 3 000 |
 | ♦ |  |  |  |  |  |
 | › Plafonnement 2018 de la contribution sur la cession à un service de télévision des droits de diffusion de manifestations ou de compétitions |  |  |  |  |  |
 | › sportives, affectée au CNDS |  |  |  | 15 900 | 15 900 |
@@ -338,10 +338,10 @@ Consécutivement au changement de comptabilisation des restitutions de CVAE à c
 | › Plafonnement 2018 des ressources affectées aux agences de l'eau : taxe pour obstacle sur les cours d'eau, taxe pour stockage d'eau en période d'étiage, taxe pour la protection du milieu aquatique, redevance pour pollutions diffuses (sauf fraction ONEMA), redevances pour pollution de |  |  |  |  |  |
 | › l'eau et redevance pour modernisation des réseaux de collecte |  |  |  | 175 000 | 175 000 |
 | › 1756 Taxe générale sur les activités polluantes | 448 700 |  |  |  | 448 700 |
-| ›› ♦ Rebudgétisation de la taxe générale sur les activités polluantes affectée à l'Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | 448 700 |  |  |  | 448 700 |
+| ›› Rebudgétisation de la taxe générale sur les activités polluantes affectée à l'Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | 448 700 |  |  |  | 448 700 |
 | › 1788 Prélèvement sur les paris sportifs |  |  |  | 36 000 | 36 000 |
-| ›› ♦ Plafonnement du prélèvement sur les paris sportifs en ligne de la Française des jeux et des nouveaux opérateurs agréés affecté au CNDS |  |  |  | 10 000 | 10 000 |
-| ›› ♦ Rebudgétisation du prélèvement complémentaire temporaire "UEFA Euro 2016" |  |  |  | 26 000 | 26 000 |
+| ›› Plafonnement du prélèvement sur les paris sportifs en ligne de la Française des jeux et des nouveaux opérateurs agréés affecté au CNDS |  |  |  | 10 000 | 10 000 |
+| ›› Rebudgétisation du prélèvement complémentaire temporaire "UEFA Euro 2016" |  |  |  | 26 000 | 26 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -354,31 +354,31 @@ Consécutivement au changement de comptabilisation des restitutions de CVAE à c
 | --- | --- | --- |
 |  | Recettes fiscales | -3 392 987 |
 | 1101 | Impôt sur le revenu | -1 188 000 |
-| › | ♦ Mise en place d’un prélèvement forfaitaire unique sur les revenus du capital | -1 300 000 |
-| › | ♦ Doublement des seuils des régimes d'imposition des micro-entreprises | -3 000 |
-| › | ♦ Prorogation et aménagement du crédit d'impôt pour la transition énergétique (CITE) | 115 000 |
+| › | Mise en place d’un prélèvement forfaitaire unique sur les revenus du capital | -1 300 000 |
+| › | Doublement des seuils des régimes d'imposition des micro-entreprises | -3 000 |
+| › | Prorogation et aménagement du crédit d'impôt pour la transition énergétique (CITE) | 115 000 |
 | 1301 | Impôt sur les sociétés | -1 365 000 |
-| › | ♦ Diminution du taux normal de l'impôt sur les sociétés. Pour 2018, application d'un taux de 28 % aux 500 000 premiers euros de bénéfice et de 33 1/3 % au-delà | -1 170 000 |
-| › | ♦ Impact de l'accélération de la hausse de la composante carbone en TICPE et alignement progressif des tarifs du gazole sur ceux de l'essence | -195 000 |
+| › | Diminution du taux normal de l'impôt sur les sociétés. Pour 2018, application d'un taux de 28 % aux 500 000 premiers euros de bénéfice et de 33 1/3 % au-delà | -1 170 000 |
+| › | Impact de l'accélération de la hausse de la composante carbone en TICPE et alignement progressif des tarifs du gazole sur ceux de l'essence | -195 000 |
 | 1406 | Impôt sur la fortune immobilière | -3 200 000 |
-| › | ♦ Mise en place de l’impôt sur la fortune immobilière (IFI) | -3 200 000 |
+| › | Mise en place de l’impôt sur la fortune immobilière (IFI) | -3 200 000 |
 | 1499 | Recettes diverses | -1 834 000 |
-| › | ♦ Suppression de la contribution de 3% sur les montants de dividendes distribués | -1 834 000 |
+| › | Suppression de la contribution de 3% sur les montants de dividendes distribués | -1 834 000 |
 | 1501 | Taxe intérieure de consommation sur les produits énergétiques | 3 241 013 |
-| › | ♦ Hausse de la composante carbone en TICPE. Accélération de la trajectoire de la valeur de la tonne de carbone sur la période 2018-2022, à 44,60 € en 2018. Impact en TICPE. Dispositions applicables à compter du 1er janvier 2018. Modification du tableau B du I de l'article 265 du code des douanes. | 825 013 |
-| › | ♦ Modification des tarifs de TICPE appliqués à l'essence et au gazole. Alignement progressif des tarifs du gazole sur ceux de l'essence d'ici à 2021 | 1 025 000 |
-| › | ♦ Hausse de la composante carbone en TICPE telle que programmée dans la Loi de transition énergétique . Dispositions applicables à compter du 1er janvier 2018. Modification du tableau B du I de l'article 265 du code des douanes. | 1 391 000 |
+| › | Hausse de la composante carbone en TICPE. Accélération de la trajectoire de la valeur de la tonne de carbone sur la période 2018-2022, à 44,60 € en 2018. Impact en TICPE. Dispositions applicables à compter du 1er janvier 2018. Modification du tableau B du I de l'article 265 du code des douanes. | 825 013 |
+| › | Modification des tarifs de TICPE appliqués à l'essence et au gazole. Alignement progressif des tarifs du gazole sur ceux de l'essence d'ici à 2021 | 1 025 000 |
+| › | Hausse de la composante carbone en TICPE telle que programmée dans la Loi de transition énergétique . Dispositions applicables à compter du 1er janvier 2018. Modification du tableau B du I de l'article 265 du code des douanes. | 1 391 000 |
 | 1601 | Taxe sur la valeur ajoutée | 363 000 |
-| › | ♦ Impact de l'accélération de la hausse de la composante carbone en TICPE et de l'alignement de la fiscalité du gazole sur l'essence tels que prévu en PLF pour 2018 | 169 000 |
-| › | ♦ Extension de l’exonération de TVA applicable aux psychothérapeutes et psychologues | -14 000 |
-| › | ♦ Impact en TVA de la hausse de la composante carbone en TICPE telle que programmée dans la Loi de transition énergétique | 208 000 |
+| › | Impact de l'accélération de la hausse de la composante carbone en TICPE et de l'alignement de la fiscalité du gazole sur l'essence tels que prévu en PLF pour 2018 | 169 000 |
+| › | Extension de l’exonération de TVA applicable aux psychothérapeutes et psychologues | -14 000 |
+| › | Impact en TVA de la hausse de la composante carbone en TICPE telle que programmée dans la Loi de transition énergétique | 208 000 |
 | 1753 | Autres taxes intérieures | 590 000 |
-|  | ♦ Fiscalité des énergies. Poursuite de la trajectoire de la valeur de la tonne carbone à 44,60 € en 2018. Modifications des tarifs de la TICGN et de la TICC. Dispositions applicables à compter du 1er janvier 2018. Modification des articles 266 quinquies B et 266 quinquies du code des douanes. | 360 000 |
-|  | ♦ Fiscalité des énergies. Poursuite de la trajectoire de la valeur de la tonne carbone telle que programmée dans la Loi de transition énergétique. Modifications des tarifs de la TICGN et de la TICC. Dispositions applicables à compter du 1er janvier 2018. Modification des articles 266 quinquies B et 266 quinquies du code des douanes. | 230 000 |
+|  | Fiscalité des énergies. Poursuite de la trajectoire de la valeur de la tonne carbone à 44,60 € en 2018. Modifications des tarifs de la TICGN et de la TICC. Dispositions applicables à compter du 1er janvier 2018. Modification des articles 266 quinquies B et 266 quinquies du code des douanes. | 360 000 |
+|  | Fiscalité des énergies. Poursuite de la trajectoire de la valeur de la tonne carbone telle que programmée dans la Loi de transition énergétique. Modifications des tarifs de la TICGN et de la TICC. Dispositions applicables à compter du 1er janvier 2018. Modification des articles 266 quinquies B et 266 quinquies du code des douanes. | 230 000 |
 |  | Remboursements et dégrèvements | 3 364 000 |
 | 200-12-04 | Taxe intérieure sur les produits pétroliers | 324 000 |
-|  | ♦ Hausse de la composante carbone en TICPE prévue en PLF pour 2018. Accélération de la trajectoire de la valeur de la tonne de carbone sur la période 2018-2022, à 44,60 € en 2018. Impact en TICPE. Dispositions applicables à compter du 1er janvier 2018. Modification du tableau B du I de l'article 265 du code des douanes. | 82 000 |
-|  | ♦ Modification des tarifs de TICPE appliqués à l'essence et au gazole. Alignement progressif des tarifs du gazole sur ceux de l'essence d'ici à 2021 | 143 000 |
+|  | Hausse de la composante carbone en TICPE prévue en PLF pour 2018. Accélération de la trajectoire de la valeur de la tonne de carbone sur la période 2018-2022, à 44,60 € en 2018. Impact en TICPE. Dispositions applicables à compter du 1er janvier 2018. Modification du tableau B du I de l'article 265 du code des douanes. | 82 000 |
+|  | Modification des tarifs de TICPE appliqués à l'essence et au gazole. Alignement progressif des tarifs du gazole sur ceux de l'essence d'ici à 2021 | 143 000 |
 |  | Hausse de la composante carbone en TICPE telle que programmée dans la Loi de transition énergétique. Dispositions applicables à compter du 1er janvier 2018. Modification du tableau B du I de l'article 265 du code des douanes. | 99 000 |
 | 201-03-01 | Autres dégrèvements | 3 040 000 |
 |  | Dégrèvement de la taxe d'habitation sur la résidence principale | 3 040 000 |
@@ -1179,7 +1179,7 @@ L’évolution spontanée de la TICPE État devrait s’établir à + 2,2 % en 2
 
 Mesures de la loi de finances rectificative pour 2015
 
-♦ Modification des tarifs de TICPE appliqués à l'essence et au gazole. Baisse de 1 €/hl sur l'essence et hausse de 1 €/hl sur le gazole en 2017.
+- Modification des tarifs de TICPE appliqués à l'essence et au gazole. Baisse de 1 €/hl sur l'essence et hausse de 1 €/hl sur le gazole en 2017.
 
 9 000
 
@@ -1284,9 +1284,7 @@ Cette prévision repose sur les hypothèses suivantes :
 
 + 0,4 Md€, principalement sous l’effet sur la TVA des mesures sur la fiscalité énergétique ;
 
-- un transfert de TVA aux régions en remplacement d’une partie de la dotation globale de fonctionnement
-
-(- 4,1 Md€) telle que prévue par la LFI 2017 et modifiée par le présent PLF ;
+- un transfert de TVA aux régions en remplacement d’une partie de la dotation globale de fonctionnement (- 4,1 Md€) telle que prévue par la LFI 2017 et modifiée par le présent PLF ;
 
 - une diminution de la fraction de TVA affectée aux organismes de Sécurité sociale (+ 1,7 Md€).
 
@@ -1591,7 +1589,7 @@ En 2018, le produit de cette taxe est estimé à 194 M€. Cette prévision pren
 | Effet de l'évolution spontanée | 8 760 |
 | Mesures antérieures au présent PLF | -100 000 |
 | Mesures de la loi de finances initiale pour 2017 |  |
-| ♦ Contrecoup de l'acompte de majoration de TASCOM au profit de l'État versé en 2017 | -100 000 |
+| Contrecoup de l'acompte de majoration de TASCOM au profit de l'État versé en 2017 | -100 000 |
 <!-- /tableau -->
 
 ### Cotisation nationale de péréquation de taxe professionnelle (ligne 1421)
@@ -1683,9 +1681,7 @@ La loi de finances initiale pour 2017 estimait le montant de cette recette à 2,
 
 - de la poursuite de la suppression progressive de la taxe sur le risque systémique (- 0,1 Md€ en 2017), dont le produit est estimé à 0,4 Md€ en 2017 ;
 
-- du contrecoup de divers prélèvements sur fonds de roulement et écrêtements de taxes affectées
-
-(- 0,3 Md€) ;
+- du contrecoup de divers prélèvements sur fonds de roulement et écrêtements de taxes affectées (- 0,3 Md€) ;
 
 - de la réforme dela contribution additionnelle à l’IS de 3 % sur les dividendes (- 0,3 Md€).
 
@@ -2663,7 +2659,7 @@ Autres dégrèvements : 01
 | --- | --- |
 | Effet de l'évolution spontanée | 121 000 |
 | Mesures nouvelles, de périmètre ou de transfert | 3 040 000 |
-| ♦ Dégrèvement de la taxe d'habitation sur la résidence principale | 3 040 000 |
+| Dégrèvement de la taxe d'habitation sur la résidence principale | 3 040 000 |
 <!-- /tableau -->
 
 ### Admission en non valeur d'impôt locaux
@@ -4926,39 +4922,39 @@ Les montants figurant dans les tableaux sont arrondis au million d’euros le pl
 | SECTEUR DE L’ÉQUIPEMENT, DU LOGEMENT, DES TRANSPORTS ET DE L'URBANISME | 3 285 | 3 358 | 3 462 |
 | Taxes spéciales d'équipement | 538 | 553 | 584 |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Etablissement public foncier de Lorraine | 25 | 25 | 25 |
-| › ♦ Etablissement public foncier de Normandie | 14 | 15 | 15 |
-| › ♦ Etablissement public foncier de l'Ouest Rhône-Alpes | 31 | 31 | 31 |
-| › ♦ Etablissement public foncier de Provence-Alpes-Côte d'Azur | 55 | 57 | 57 |
-| › ♦ Etablissement public foncier local -SMAF, département du Puy-de-Dôme | 4 | 5 | 5 |
-| › ♦ Etablissement public foncier local du Dauphiné | 12 | 13 | 13 |
-| › ♦ Etablissement public foncier local de la Réunion | 13 | 14 | 14 |
-| › ♦ Etablissement public foncier local du département de la Haute-Savoie | 6 | 6 | 6 |
-| › ♦ Etablissement public foncier local des collectivités de Côte-d'Or | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier de la région Ile-de-France | 193 | 193 | 193 |
-| › ♦ Etablissement public foncier Nord-Pas-de-Calais | 79 | 75 | 75 |
-| › ♦ Etablissement public foncier local du Pays basque |  | 7 | 7 |
-| › ♦ Etablissement public foncier local de l'Ain | 5 | 6 | 6 |
-| › ♦ Etablissement public foncier local de la Savoie | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier local du Doubs | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier local des Landes | 0 | nd | nd |
-| › ♦ Etablissement public foncier local de Perpignan-Méditerranée | 0 | nd | nd |
-| › ♦ Etablissement public foncier local du Grand Toulouse | 18 | 19 | 19 |
-| › ♦ Etablissement public foncier de Poitou Charentes (devenu EPF de nouvelle Aquitaine) | 10 | 10 | 26 |
-| › ♦ Etablissement public foncier de Languedoc Roussillon (devenu EPF d'Occitanie) | 18 | 19 | 33 |
-| › ♦ Etablissement public foncier de Bretagne | 22 | 22 | 22 |
-| › ♦ Etablissement public foncier de Vendée | 8 | 10 | 10 |
-| › ♦ Etablissement public foncier local du Bas Rhin | 0 | nd | nd |
-| › ♦ Etablissement public foncier local de Montauban | 1 | 1 | 1 |
-| › ♦ Etablissement public foncier local du Loiret | 2 | 2 | 2 |
-| › ♦ Etablissement public foncier local Béarn - Pyrénées | 3 | 3 | 3 |
-| › ♦ Etablissement public foncier local de Castre Mazamet | 1 | 1 | 1 |
-| › ♦ Etablissement public foncier local d'Agen | nd | nd | nd |
-| › ♦ Etablissement public foncier local de Martinique | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier local de Loire Atlantique | nd | nd | nd |
-| › ♦ Etablissement public foncier local de Mayenne | nd | nd | nd |
-| › ♦ Etablissement public d'aménagement en Guyane | 2 | 3 | 4 |
-| › ♦ Etablissement public foncier de Mayotte |  | 0 | 0 |
+| › Etablissement public foncier de Lorraine | 25 | 25 | 25 |
+| › Etablissement public foncier de Normandie | 14 | 15 | 15 |
+| › Etablissement public foncier de l'Ouest Rhône-Alpes | 31 | 31 | 31 |
+| › Etablissement public foncier de Provence-Alpes-Côte d'Azur | 55 | 57 | 57 |
+| › Etablissement public foncier local -SMAF, département du Puy-de-Dôme | 4 | 5 | 5 |
+| › Etablissement public foncier local du Dauphiné | 12 | 13 | 13 |
+| › Etablissement public foncier local de la Réunion | 13 | 14 | 14 |
+| › Etablissement public foncier local du département de la Haute-Savoie | 6 | 6 | 6 |
+| › Etablissement public foncier local des collectivités de Côte-d'Or | 4 | 4 | 4 |
+| › Etablissement public foncier de la région Ile-de-France | 193 | 193 | 193 |
+| › Etablissement public foncier Nord-Pas-de-Calais | 79 | 75 | 75 |
+| › Etablissement public foncier local du Pays basque |  | 7 | 7 |
+| › Etablissement public foncier local de l'Ain | 5 | 6 | 6 |
+| › Etablissement public foncier local de la Savoie | 4 | 4 | 4 |
+| › Etablissement public foncier local du Doubs | 4 | 4 | 4 |
+| › Etablissement public foncier local des Landes | 0 | nd | nd |
+| › Etablissement public foncier local de Perpignan-Méditerranée | 0 | nd | nd |
+| › Etablissement public foncier local du Grand Toulouse | 18 | 19 | 19 |
+| › Etablissement public foncier de Poitou Charentes (devenu EPF de nouvelle Aquitaine) | 10 | 10 | 26 |
+| › Etablissement public foncier de Languedoc Roussillon (devenu EPF d'Occitanie) | 18 | 19 | 33 |
+| › Etablissement public foncier de Bretagne | 22 | 22 | 22 |
+| › Etablissement public foncier de Vendée | 8 | 10 | 10 |
+| › Etablissement public foncier local du Bas Rhin | 0 | nd | nd |
+| › Etablissement public foncier local de Montauban | 1 | 1 | 1 |
+| › Etablissement public foncier local du Loiret | 2 | 2 | 2 |
+| › Etablissement public foncier local Béarn - Pyrénées | 3 | 3 | 3 |
+| › Etablissement public foncier local de Castre Mazamet | 1 | 1 | 1 |
+| › Etablissement public foncier local d'Agen | nd | nd | nd |
+| › Etablissement public foncier local de Martinique | 4 | 4 | 4 |
+| › Etablissement public foncier local de Loire Atlantique | nd | nd | nd |
+| › Etablissement public foncier local de Mayenne | nd | nd | nd |
+| › Etablissement public d'aménagement en Guyane | 2 | 3 | 4 |
+| › Etablissement public foncier de Mayotte |  | 0 | 0 |
 | › Textes législatifs : ♦ Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du CGI et art. L321-1 et L324-1 du Code de l'urbanisme |  |  |  |
 | › Participation des employeurs à l'effort de construction (PEEC) Organisme bénéficiaire : ♦ Action Logement Services Textes législatifs : ♦ Art. L. 313-1 du Code de la construction et de l'habitation | 1 713 | 1 750 | 1 789 |
 | › Taxe d'aéroport Organisme bénéficiaire : ♦ Personnes publiques ou privées exploitant des aérodromes dont le trafic embarqué ou débarqué s'élève au cours de la dernière année civile connue à plus de 5000 unités de trafic (UDT) Textes législatifs : ♦ Art. 1609 quatervicies du CGI | 987 | 1 006 | 1 040 |
@@ -5008,18 +5004,18 @@ Les dispositions proposées en projet de loi de finances de l’année ne sont p
 | --- | --- | --- | --- | --- | --- |
 | État |  |  |  |  |  |
 | Impôt net sur le revenu Loi de financement de la sécurité sociale pour 2017 ♦ Réduction du taux des cotisations d’assurance maladie-maternité des travailleurs indépendants à faibles revenus Mesures de la loi de finances rectificative pour 2016 ♦ Adaptation du champ d'application géographique de la réduction d'impôt Malraux aux sites patrimoniaux remarquables. Appréciation pluri-annuel du plafond de dépenses éligibles: 400 k€ sur 4 ans au lieu d'un plafond annuel de 100 k€. Report de la réduction d'impôt non imputée pendant trois ans. Ouverture de la réduction d'impôt aux locaux destinés à l'habitation après travaux. Article 199 tervicies du code général des impôts. Dispositions applicables aux dépenses de restauration immobilière portant sur des immeubles bâtis pour lesquels une demande de permis de construire ou une déclaration préalable a été déposée au plus tard le 8 juillet 2016 et aux souscriptions dont la date de clôture est intervenue au plus tard le 8 juillet 2016. Mesures de la loi de finances initiale pour 2017 ♦ Harmonisation du champ d'application de l'acompte de prélèvement forfaitaire. Elargissement du champ de l’acompte existant à l’ensemble des revenus déclarés au titre de décembre par les établissements payeurs, à l'exclusion de certains revenus distribués principalement en dehors du circuit bancaire. Modification du II de l’article 1678 quater du code général des impôts. ♦ Suppression du CI à raison des primes payées au titre des assurances contre les impayés de loyers. Suppression de l'article 200 nonies du code général des impôts. Dispositions applicables aux primes d'assurance payées à compter du 1er janvier 2017. ♦ Exonération des primes liées aux performances versées par l'Etat aux sportifs de l'équipe de France médaillés aux jeux olympiques qui se sont déroulés en 2016 à Rio de Janeiro et de leurs guides. Dispositions applicables aux revenus 2016. ♦ Maintien des abattements d'impôt dans les zones franches d'activité (ZFA) en 2017 à leur niveau 2016. Modification de l'article 44 quaterdecies du code général des impôts. ♦ Suppression de l'exonération de l'indemnité de fonction perçue par les parlementaires. Modification de l'article 80 undecies du code général des impôts. Dispositions applicables aux indemnités perçues à compter du 1er janvier 2017. ♦ Suppression de l'exonération de l'indemnité de fonction perçue par les ministres et le Président de la République. Modification de l'article 80 undecies du code général des impôts. Dispositions applicables aux indemnités perçues à compter du 1er janvier 2017. ♦ Prorogation de la réduction d'impôt pour l'investissement locatif aux investissements réalisés jusqu'au 31 décembre 2017. Modification de l'article 199 novovicies du code général des impôts. ♦ Prorogation du dispositif Censi-Bouvard avec exclusion des résidences de tourisme. Modification de l'article 199 sexvicies du code général des impôts. ♦ Hausse du taux du CICE : Part Recettes IR. Le taux du CICE de 6% est porté à 7% pour les rémunérations versées à/c du 1er janvier 2017. Réf CGI : 244 quater C ♦ Augmentation du taux de crédit d'impôt pour certains investissements réalisés et exploités en Corse par les très petites entreprises. Le taux est porté à 30 % pour les entreprises qui emploient moins de 11 salariés et réalisent moins de 2M€ de chiffre d'affaires ou dont le bilan est inférieur à 2 M€. Ajout d'un 3° bis au I de l'article 244 quater E du code général des impôts. Dispositions applicables aux exercices clos à compter du 31 décembre 2017. ♦ Prorogation jusqu'aux revenus 2019 du crédit d'impôt au titre des dépenses engagées par les exploitants agricoles pour assurer leur remplacement. Modification de l'article 200 undecies du code général des impôts. ♦ Prorogation du CITE aux dépenses payées jusqu'au 31 décembre 2017. Modification de l'article 200 quater du code général des impôts. | 0 0 173 0 -1 0 0 0 0 0 0 0 0 0 | 23 -13 0 5 0 -3 4 1 -31 -8 -155 -1 -16 -965 | 23 1 0 5 0 0 4 1 -124 -8 -171 -1 -16 0 | 23 1 0 5 0 0 4 1 -124 -8 -171 -1 -16 0 | 23 1 0 5 0 0 4 1 -124 -8 -171 -1 -16 0 |
-| ♦ Suppression de la déduction du revenu global les dépenses de grosses réparations supportées par les nus-propriétaires. Suppression du 2° quater du II de l'article 156 du code général des impôts. Dispositions applicables aux dépenses supportées à compter du 1er janvier 2017, sauf si le redevable justifie de l'acceptation d'un devis et du versement d'un acompte au plus tard le 31 décembre 2016. | 0 | 30 | 30 | 30 | 30 |
-| ♦ Uniformisation de l'aide accordée pour l'emploi d'un salarié à domicile à l'ensemble des redevables. Modification de l'article 199 sexdecies du code général des impôts. Dispositions applicables à compter de l'imposition des revenus de l'année 2017. | 0 | -1 040 | -1 040 | -1 040 | -1 040 |
-| ♦ Prorogation du CITE aux dépenses payées jusqu'au 31 décembre 2017. Modification de l'article 200 quater du code général des impôts. | 0 | -680 | -680 | -680 | -680 |
+| Suppression de la déduction du revenu global les dépenses de grosses réparations supportées par les nus-propriétaires. Suppression du 2° quater du II de l'article 156 du code général des impôts. Dispositions applicables aux dépenses supportées à compter du 1er janvier 2017, sauf si le redevable justifie de l'acceptation d'un devis et du versement d'un acompte au plus tard le 31 décembre 2016. | 0 | 30 | 30 | 30 | 30 |
+| Uniformisation de l'aide accordée pour l'emploi d'un salarié à domicile à l'ensemble des redevables. Modification de l'article 199 sexdecies du code général des impôts. Dispositions applicables à compter de l'imposition des revenus de l'année 2017. | 0 | -1 040 | -1 040 | -1 040 | -1 040 |
+| Prorogation du CITE aux dépenses payées jusqu'au 31 décembre 2017. Modification de l'article 200 quater du code général des impôts. | 0 | -680 | -680 | -680 | -680 |
 | Impôt net sur les sociétés Loi de financement de la sécurité sociale pour 2017 ♦ Réforme des modalités de recouvrement de la contribution sociale de solidarité des sociétés: Création d'une contribution supplémentaire à la C3S due pour les entreprises dont le chiffre d'affaires est supérieur à 1Md€. Son taux est fixé à 0,04%. Un acompte de 90% est versé le 15 décembre de l'année d'imposition. Elle est déductible de la C3S due et du bénéfice fiscal. Articles L.241-3, L.245-13-1, L.651-3, L.651-5-3 du code de la sécurité sociale. 6° du 1 de l'article 39 du code général des impôts. Dispositions applicables à compter du 1er janvier 2017. ♦ Mise en place d'une contribution spécifique sur les fournisseurs agréés des produits de tabac Mesures de la loi de finances initiale pour 2017 ♦ Augmentation du taux de crédit d'impôt pour certains investissements réalisés et exploités en Corse par les très petites entreprises. Le taux est porté à 30 % pour les entreprises qui emploient moins de 11 salariés et réalisent moins de 2M€ de chiffre d'affaires ou dont le bilan est inférieur à 2 M€. Ajout d'un 3° bis au I de l'article 244 quater E du code général des impôts. Dispositions applicables aux exercices clos à compter du 31 décembre 2017. ♦ Augmentation du taux du crédit d'impôt vidéo de 20% à 30%, du plafond de dépenses éligibles à 2 M€ et du plafond de crédit d'impôt à 6 M€. Modification de l'article 220 terdecies du code général des impôts. Dispositions applicables aux crédits d'impôts calculés au titre des exercices ouverts à compter du 1er janvier 2017. ♦ Abaissement du montant minimum de dépenses éligibles afin de bénéficier du crédit d’impôt sur les sociétés pour les dépenses de production exécutive d’œuvres cinématographiques et audiovisuelles de 1 M€ et 2 M€ à respectivement 250 k€ et 500 k€. Modification de l'article 220 quaterdecies du code général des impôts. Dispositions applicables aux crédits d'impôts calculés au titre des exercices ouverts à compter du 1er janvier 2017. ♦ Prorogation du crédit d'impôt pour les métiers d'art jusqu’au 31 décembre 2019. Modification des articles 244 quater O, 199 ter N, 220 P et 223 O-1-p du code général des impôts. ♦ Extension du crédit d'impôt pour les métiers d'art aux restaurateurs du patrimoine. Modification des articles 244 quater O, 199 ter N, 220 P et 223 O-1-p du code général des impôts. Dispositions applicables aux dépenses exposées à compter du 1er janvier 2017. ♦ Diminution du plafond de déduction fiscale de l'amortissement des véhicules de tourisme qui émettent entre 20 et 60 gCO2/km. Modification de l'article 42 du PLF 2017 ♦ Hausse du taux du CICE à 7% sur les rémunérations versées à compter du 1er janvier 2017. Modification de l'article 244 quater C du code général des impôts. ♦ Prorogation de trois ans du dispositif d'exonération temporaires des bénéfices des jeunes entreprises innovantes (JEI). Modification du G du I de l'article 13 de la loi n°2003-1311 du 30 décembre 2003 de finances pour 2004. ♦ Alignement progressif du régime de la déductibilité de la TVA sur l'essence sur celui du gazole: - déductibilité de 10% en 2017, 20% en 2018, 40% en 2019, 60% en 2020 et 80% à compter de 2021 pour les véhicules de tourisme; - déductibilité de 0% en 2017, 20% en 2018, 40% en 2019, 60% en 2020 et 80% à compter de 2021 pour les VUL. Modification du a du 1° du 4 de l'article 298 du code général des impôts. Impact IS ♦ Prorogation de trois ans du crédit d’impôt pour dépenses de production exécutive d’œuvres cinématographiques et audiovisuelles. Dispositions applicables jusqu'aux dépenses 2019. Modification du IV de l'article 131 de la loi n°2008-1425 de finances pour 2009. ♦ Modification du régime des acomptes d'impôt sur les sociétés pour les grandes entreprises : Modification des quotités du montant de l’IS estimé, de 75 % à 80 % pour la première tranche, de 85 % à 90 % pour la seconde tranche et de 95 % à 98 % pour la troisième tranche. Modification des articles 1668 et 1731 A du code général des impôts. Dispositions applicables aux exercices ouverts à compter du 1er janvier 2017. ♦ Suppression de la condition de ressources pour bénéficier du cumul CITE/éco-ptz. Modification de l'article 244 quater U du CGI. Dispositions applicables aux offres d'avances émises à compter du 1er mars 2016. ♦ Maintien des abattements d'impôt dans les zones franches d'activité (ZFA) en 2017 à leur niveau 2016. Modification de l'article 44 quaterdecies du code général des impôts. ♦ Suppression de l'amortissement exceptionnel des logiciels acquis par les entreprises. Suppression du II de l'article 236 du code général des impôts. Dispositions applicables aux logiciels acquis au cours des exercices ouverts à compter du 1er janvier 2017. ♦ Hausse du taux du CICE à 7% sur les rémunérations versées à compter du 1er janvier 2017. Modification de l'article 244 quater C du code général des impôts. | -80 0 0 0 0 0 0 0 0 0 0 0 460 -1 0 72 0 | 0 -26 -9 -10 -2 -25 -3 2 -105 -7 1 -52 0 -5 -7 168 -157 | 0 -26 -9 -10 0 -25 -3 2 -105 -10 2 -52 0 -5 -7 168 -157 | 0 -26 -9 -10 0 -25 -3 2 -105 -10 2 -52 0 -5 -7 168 -157 | 0 -26 -9 -10 0 -25 -3 2 -105 -10 2 -52 0 -5 -7 168 -157 |
 | › Taxe nette sur la valeur ajoutée Mesures de la loi de finances initiale pour 2017 ♦ Alignement progressif du régime de la déductibilité de la TVA sur l'essence sur celui du gazole: - déductibilité de 10% en 2017, 20% en 2018, 40% en 2019, 60% en 2020 et 80% à compter de 2021 pour les véhicules de tourisme; - déductibilité de 0% en 2017, 20% en 2018, 40% en 2019, 60% en 2020 et 80% à compter de 2021 pour les VUL. Modification du a du 1° du 4 de l'article 298 du code général des impôts. | -2 | -6 | -12 | -18 | -24 |
 | › TICPE nette Mesures de la loi de finances rectificative pour 2016 ♦ Contrecoup de l'ajustement de divers transferts à destination des collectivités | -2 | 72 | 72 | 72 | 72 |
 | › Autres impôts directs et taxes assimilées |  |  |  |  |  |
 | Mesures de la loi de finances rectificative pour 2016 |  |  |  |  |  |
-| › ♦ Poursuite de la trajectoire de la composante déchets | 11 | 22 | 22 | 22 | 22 |
+| › Poursuite de la trajectoire de la composante déchets | 11 | 22 | 22 | 22 | 22 |
 | Mesures de la loi de finances initiale pour 2017 |  |  |  |  |  |
-| › ♦ Suppression de la réduction de droits pour charges de famille en cas de succession ou donation. Suppression des articles 780 et 781 du code général des impôts. Dispositions applicables aux successions ouvertes et aux donations effectuées à compter du 1er janvier 2017. | 12 | 25 | 25 | 25 | 25 |
-| › ♦ Harmonisation du champ d'application de l'acompte de prélèvement forfaitaire. Elargissement du champ de l’acompte existant à l’ensemble des revenus déclarés au titre de décembre par les établissements payeurs, à l'exclusion de certains revenus distribués principalement en dehors du circuit bancaire. Modification du II de l’article 1678 quater du code général des impôts. | 107 | 0 | 0 | 0 | 0 |
+| › Suppression de la réduction de droits pour charges de famille en cas de succession ou donation. Suppression des articles 780 et 781 du code général des impôts. Dispositions applicables aux successions ouvertes et aux donations effectuées à compter du 1er janvier 2017. | 12 | 25 | 25 | 25 | 25 |
+| › Harmonisation du champ d'application de l'acompte de prélèvement forfaitaire. Elargissement du champ de l’acompte existant à l’ensemble des revenus déclarés au titre de décembre par les établissements payeurs, à l'exclusion de certains revenus distribués principalement en dehors du circuit bancaire. Modification du II de l’article 1678 quater du code général des impôts. | 107 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 177 -->
@@ -5449,12 +5445,12 @@ ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2013-2014
 | › 2. Majorations et frais de poursuites | 236 | 236 | 0 | 0 | 236 | 236 |
 | Total A | 3 181 | 3 181 | 23 | 23 | 3 204 | 3 204 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › • en % | 33,02 | 23,02 | 4,31 | 2,36 | 32,81 | 22,87 |
-| › • en montant (en millions €) | 1 051 | 732 | 1 | 1 | 1 052 | 733 |
+| › en % | 33,02 | 23,02 | 4,31 | 2,36 | 32,81 | 22,87 |
+| › en montant (en millions €) | 1 051 | 732 | 1 | 1 | 1 052 | 733 |
 | Total B | 1 051 | 732 | 1 | 1 | 1 052 | 733 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › • Paiements effectifs | 884 | 978 | 11 | 12 | 895 | 990 |
-| › • Dégrèvements et admissions en non-valeur | 373 | 733 | 2 | 3 | 375 | 736 |
+| › Paiements effectifs | 884 | 978 | 11 | 12 | 895 | 990 |
+| › Dégrèvements et admissions en non-valeur | 373 | 733 | 2 | 3 | 375 | 736 |
 | Total C | 1 257 | 1 711 | 13 | 15 | 1 270 | 1 726 |
 | D. Restes à recouvrer (en millions €) | 1 924 | 1 470 | 10 | 8 | 1 934 | 1 478 |
 | E. Taux de recouvrement brut (C/A) [%] | 39,52 | 53,79 | 55,77 | 62,97 | 39,64 | 53,85 |
@@ -5504,12 +5500,12 @@ Situation des restes à recouvrer sur les émissions de 2013 et 2014 au 31 déce
 | A. Cotes émises : | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 |
 | B. Cotes entièrement soldées | 66,65 | 53,79 | 87,62 | 62,97 | 66,79 | 53,85 |
 | C. Cotes restant à solder | 33,35 | 46,21 | 12,38 | 37,03 | 33,21 | 46,15 |
-| • Réclamations suspensives | 29,08 | 44,24 | 8,99 | 2,39 | 29,03 | 43,99 |
-| • Productions aux redressements et liquidations judiciaires | 6,53 | 5,58 | 2,25 | 3,98 | 6,52 | 5,57 |
-| • Admissions en non-valeur | 2,22 | ,2,67 | 0,00 | 0,04 | 2,22 | 2,65 |
-| • Dégrèvements en instance | 0,32 | 0,13 | 0,00 | 0,00 | 0,32 | 0,13 |
-| • Moratoires imposés | 2,36 | 1,15 | 0,00 | 0,00 | 2,35 | 1,15 |
-| • Poursuites et délais en cours | 59,49 | 46,23 | 88,76 | 93,59 | 59,56 | 46,51 |
+| Réclamations suspensives | 29,08 | 44,24 | 8,99 | 2,39 | 29,03 | 43,99 |
+| Productions aux redressements et liquidations judiciaires | 6,53 | 5,58 | 2,25 | 3,98 | 6,52 | 5,57 |
+| Admissions en non-valeur | 2,22 | ,2,67 | 0,00 | 0,04 | 2,22 | 2,65 |
+| Dégrèvements en instance | 0,32 | 0,13 | 0,00 | 0,00 | 0,32 | 0,13 |
+| Moratoires imposés | 2,36 | 1,15 | 0,00 | 0,00 | 2,35 | 1,15 |
+| Poursuites et délais en cours | 59,49 | 46,23 | 88,76 | 93,59 | 59,56 | 46,51 |
 <!-- /tableau -->
 
 Le poids des restes à recouvrer dans les émissions est plus important en montant qu’en nombre. Pour l’impôt sur le revenu et les prélèvements sociaux, 46,2 % des cotes, en montant, restent à recouvrer, ce qui représente 33,4 % du nombre des émissions. Pour les autres impôts d’État, 37 % des cotes, en montant, restent à recouvrer, ce qui représente 12,4 % du nombre des émissions.
@@ -5525,16 +5521,16 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 |  | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2015 | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2016 | Autres impôts d’État › Situation au 31/12/2015 | Autres impôts d’État › Situation au 31/12/2016 | Total › Situation au 31/12/2015 | Total › Situation au 31/12/2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| › • Émissions | 1 349 | 1 349 | 102 | 102 | 1 451 | 1 451 |
-| › • Majorations et frais de poursuites | 74 | 109 | 0 | 1 | 74 | 110 |
+| › Émissions | 1 349 | 1 349 | 102 | 102 | 1 451 | 1 451 |
+| › Majorations et frais de poursuites | 74 | 109 | 0 | 1 | 74 | 110 |
 | Total A | 1 423 | 1 458 | 102 | 103 | 1 525 | 1 561 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › • en % | 16,79 | 27,70 | 0,79 | 1,66 | 15,71 | 25,98 |
-| › • en montant (en millions €) | 239 | 404 | 1 | 2 | 240 | 406 |
+| › en % | 16,79 | 27,70 | 0,79 | 1,66 | 15,71 | 25,98 |
+| › en montant (en millions €) | 239 | 404 | 1 | 2 | 240 | 406 |
 | Total B | 239 | 404 | 1 | 2 | 240 | 406 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › • Paiements effectifs (C1) | 263 | 383 | 7 | 10 | 270 | 393 |
-| › • Dégrèvements et admissions en non-valeur | 29 | 123 | 88 | 88 | 117 | 211 |
+| › Paiements effectifs (C1) | 263 | 383 | 7 | 10 | 270 | 393 |
+| › Dégrèvements et admissions en non-valeur | 29 | 123 | 88 | 88 | 117 | 211 |
 | › dont dégrèvements (C2) | 26 | 82 | 88 | 88 | 114 | 170 |
 | Total C | 292 | 506 | 95 | 98 | 387 | 604 |
 | D. Taux de recouvrement brut (C/A) [%] | 20,51 | 34,75 | 92,18 | 95,16 | 25,33 | 38,73 |
@@ -5559,16 +5555,16 @@ Les suspensions légales de poursuites représentent 26 % du montant total des p
 |  | Situation au 31/12/2016 › Impôt sur le revenu et prélèvements sociaux | Situation au 31/12/2016 › Autres impôts d’État | Total › Montant | Total › En % |
 | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |
-| › • Émissions | 1 567 | 10 | 1 577 |  |
-| › • Majorations et frais de poursuites | 77 | 0 | 77 |  |
+| › Émissions | 1 567 | 10 | 1 577 |  |
+| › Majorations et frais de poursuites | 77 | 0 | 77 |  |
 | Total A | 1 644 | 10 | 1 654 |  |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |
-| › • en % | 15,93 | 1,05 |  | 15,84 |
-| › • en montant (en millions €) | 262 | 0 | 262 |  |
+| › en % | 15,93 | 1,05 |  | 15,84 |
+| › en montant (en millions €) | 262 | 0 | 262 |  |
 | Total B | 262 | 0 | 262 |  |
 | C. Apurement (en millions €) : |  |  |  |  |
-| › • Paiements effectifs (C1) | 265 | 5 | 270 | 88,33 |
-| › • Dégrèvements et admissions en non-valeur | 36 | 0 | 36 | 11,67 |
+| › Paiements effectifs (C1) | 265 | 5 | 270 | 88,33 |
+| › Dégrèvements et admissions en non-valeur | 36 | 0 | 36 | 11,67 |
 | › dont dégrèvements (C2) | 26 | 88 | 26 |  |
 | Total C | 301 | 5 | 306 | 100,00 |
 | D. Taux de recouvrement brut (C/A) [%] | 18,31 | 47,11 |  | 18,49 |

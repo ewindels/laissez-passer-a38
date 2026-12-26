@@ -139,21 +139,21 @@ Quatre principaux dispositifs représentaient 99 % du montant des incitations fi
 <!-- p. 8 -->
 <!-- pied-page: 2 -->
 
-◆ le crédit d’impôt recherche (CIR) pour un montant estimé à 6,4 Md€4 ;
+- le crédit d’impôt recherche (CIR) pour un montant estimé à 6,4 Md€4 ;
 
-◆ le taux réduit des plus-values à long terme provenant des produits de cessions et de concessions de brevets, pour un montant estimé à 586,0 M€ ;
+- le taux réduit des plus-values à long terme provenant des produits de cessions et de concessions de brevets, pour un montant estimé à 586,0 M€ ;
 
-◆ le dispositif « Jeunes entreprises innovantes » (JEI), pour un montant estimé à 220,0 M€ ;
+- le dispositif « Jeunes entreprises innovantes » (JEI), pour un montant estimé à 220,0 M€ ;
 
-◆ le crédit d’impôt innovation (CII), pour un montant estimé à 195,0 M€.
+- le crédit d’impôt innovation (CII), pour un montant estimé à 195,0 M€.
 
 Alors que le CPO n’a pas traité le sujet de la fiscalité et de l’innovation de manière globale depuis la création du Conseil des impôts en 1971, le présent rapport a pour premier objectif de dresser un panorama général des incitations fiscales en faveur de l’innovation. En s’appuyant sur la littérature existante, les données disponibles, des entretiens avec près de cinquante personnes dans la sphère publique et privée, ainsi que les contributions écrites de plusieurs administrations5, dont les services économiques relevant de la direction générale du Trésor dans six pays membres de l’OCDE, la mission formule des recommandations dans trois directions :
 
-◆ améliorer l’efficience des incitations fiscales en faveur de l’innovation, en particulier pour le CIR ;
+- améliorer l’efficience des incitations fiscales en faveur de l’innovation, en particulier pour le CIR ;
 
-◆ renforcer l’évaluation de ces dispositifs ;
+- renforcer l’évaluation de ces dispositifs ;
 
-◆ intégrer ces dispositifs à un pilotage global de la politique publique d’innovation.
+- intégrer ces dispositifs à un pilotage global de la politique publique d’innovation.
 
 Il convient de souligner, toutefois, que les incitations fiscales ne sont que l’un des nombreux facteurs qui influent sur les décisions des agents économiques en matière d’innovation : la qualité de la recherche publique et ses liens avec la recherche privée, une main-d’œuvre qualifiée, un environnement propice à une innovation intensive, des conditions macroéconomiques stables, la concurrence et l’ouverture aux échanges et des politiques qui aident à surmonter les obstacles à l’innovation sont autant d’éléments essentiels au développement d’un écosystème d’innovation performant6. S’y ajoute, en matière fiscale, la stabilité du cadre législatif et réglementaire, qui offre aux innovateurs une visibilité sur l’environnement dans lequel ils évoluent.
 
@@ -231,16 +231,16 @@ En 201911, la France a consacré 2,20 % de son produit intérieur brut (PIB) à 
 
 La France se situe par ailleurs :
 
-◆ à la 14ème place de l’OCDE en 2019 en termes de dépense intérieure de R&D des entreprises (DIRDE) rapportée au PIB (1,44 %) derrière le Japon (2,57 %), la Suède (2,44 %), les États-Unis (2,27 %), l’Allemagne (2,19 %) et sous la moyenne de l’OCDE (1,76 %), mais devant le Royaume-Uni (1,19 %), l’Italie (0,91 %) ou le Canada (0,79 %). Cette DIRDE est financée à 84 % par les entreprises (12ème place de l’OCDE), à 7 % par l’État, à 9 % par le reste du monde, et à 0,1 % par les établissements d’enseignement supérieur et les instituts sans but lucratif (ISBL) ;
+- à la 14ème place de l’OCDE en 2019 en termes de dépense intérieure de R&D des entreprises (DIRDE) rapportée au PIB (1,44 %) derrière le Japon (2,57 %), la Suède (2,44 %), les États-Unis (2,27 %), l’Allemagne (2,19 %) et sous la moyenne de l’OCDE (1,76 %), mais devant le Royaume-Uni (1,19 %), l’Italie (0,91 %) ou le Canada (0,79 %). Cette DIRDE est financée à 84 % par les entreprises (12ème place de l’OCDE), à 7 % par l’État, à 9 % par le reste du monde, et à 0,1 % par les établissements d’enseignement supérieur et les instituts sans but lucratif (ISBL) ;
 
 11 OCDE, 2021, « Principaux indicateurs de la science et de la technologie », Statistiques de l'OCDE de la science et technologie et de la R&D (base de données : https://doi.org/10.1787/data-00182-fr). 12 Ministère de l’Enseignement Supérieur, de la Recherche et de l’Innovation, avril 2021, « L'état de l'Enseignement supérieur, de la Recherche et de l'Innovation en France », n°14. 13 OCDE, 2021, Dépenses intérieures brutes de R&D (indicateur).
 
 <!-- p. 11 -->
 <!-- pied-page: 5 -->
 
-◆ à la 9ème place de l’OCDE pour la dépense intérieure de R&D du secteur de l’État (DIRDET), qui représente 0,27 % du PIB en France en 2019, soit moins que la Corée du Sud (0,46 %), l’Allemagne (0,44 %) ou les États-Unis (0,30 %), mais plus que la moyenne de l’UE (0,24 %), le Japon (0,25 %) ou le Royaume-Uni (0,12 %) ;
+- à la 9ème place de l’OCDE pour la dépense intérieure de R&D du secteur de l’État (DIRDET), qui représente 0,27 % du PIB en France en 2019, soit moins que la Corée du Sud (0,46 %), l’Allemagne (0,44 %) ou les États-Unis (0,30 %), mais plus que la moyenne de l’UE (0,24 %), le Japon (0,25 %) ou le Royaume-Uni (0,12 %) ;
 
-◆ à la 13ème place de l’OCDE pour la dépense intérieure de R&D des administrations (DIRDA), qui s’élève à 0,76 % du PIB en 201914, derrière le Danemark (1,09 % du PIB, seul pays de l’Union européenne (UE) à dépasser l’objectif des 1 % de dépense publique de R&D défini dans la stratégie de Lisbonne), l’Allemagne (0,99 %), la Corée (0,91 %) ou les États-Unis (0,80 %), mais devant le Japon (0,67 %), le Royaume-Uni (0,59 %) ou Israël (0,54 %). Les moyennes de l’OCDE et de l’UE s’élèvent toutes deux à 0,72 %.
+- à la 13ème place de l’OCDE pour la dépense intérieure de R&D des administrations (DIRDA), qui s’élève à 0,76 % du PIB en 201914, derrière le Danemark (1,09 % du PIB, seul pays de l’Union européenne (UE) à dépasser l’objectif des 1 % de dépense publique de R&D défini dans la stratégie de Lisbonne), l’Allemagne (0,99 %), la Corée (0,91 %) ou les États-Unis (0,80 %), mais devant le Japon (0,67 %), le Royaume-Uni (0,59 %) ou Israël (0,54 %). Les moyennes de l’OCDE et de l’UE s’élèvent toutes deux à 0,72 %.
 
 La part de l’industrie dans le PIB français (17,1 % en 2019 selon la définition de la Banque mondiale) est inférieure à celle de l’Allemagne (26,2 %), des États-Unis (18,2 %) ou de la moyenne de l’OCDE (22,4 %). Or la DIRDE française est réalisée à 70 % par l’industrie manufacturière. La part relativement faible de l’industrie dans le PIB français explique donc une partie de l’écart entre les ratios DIRDE / PIB français et allemand ou américain. Selon Thomas Balcone et Céline Schweitzer15, si la France avait la même structurelle sectorielle que l’Allemagne, avec notamment une industrie plus forte, tout en conservant ses intensités de recherche sectorielles, la DIRDE française s’élèverait à 2,7 % du PIB, soit 1,3 point de plus que son niveau actuel, et 0,5 point de plus que l’Allemagne.
 
@@ -444,28 +444,28 @@ Source : INSEE, 2018, enquête « Capacité à Innover et Stratégie » (CIS), s
 
 Plusieurs externalités correspondant à des défaillances de marché justifient une intervention publique en matière d’innovation30 :
 
-◆ la connaissance comme quasi-bien public : la connaissance possède les deux principales caractéristiques d’un bien public, à savoir la non-rivalité et la non-exclusivité. En effet, la protection intellectuelle ne peut avoir qu’un effet partiel (en termes de durée, de limitation de ce qui est brevetable, etc.), empêchant la pleine appropriation des rendements de l’innovation31. Cette défaillance de marché conduit certaines entreprises à adopter un comportement de « passager clandestin » et à innover en imitant leurs concurrents au lieu d’investir elles-mêmes en R&D. De plus, le sous-investissement peut être fréquent dans des domaines de recherche d’intérêt public qui sont non rivaux et non exclusifs, par exemple, des biens publics comme le climat ou la santé32 ;
+- la connaissance comme quasi-bien public : la connaissance possède les deux principales caractéristiques d’un bien public, à savoir la non-rivalité et la non-exclusivité. En effet, la protection intellectuelle ne peut avoir qu’un effet partiel (en termes de durée, de limitation de ce qui est brevetable, etc.), empêchant la pleine appropriation des rendements de l’innovation31. Cette défaillance de marché conduit certaines entreprises à adopter un comportement de « passager clandestin » et à innover en imitant leurs concurrents au lieu d’investir elles-mêmes en R&D. De plus, le sous-investissement peut être fréquent dans des domaines de recherche d’intérêt public qui sont non rivaux et non exclusifs, par exemple, des biens publics comme le climat ou la santé32 ;
 
-◆ des externalités technologiques : les entreprises ne tiennent pas nécessairement compte des externalités positives résultant de l’augmentation du stock de connaissances (effet cumulatif) ou de leur concentration spatiale33 (réduction des coûts de transaction notamment) ou encore de la diffusion de l’innovation34. Ces externalités expliquent que le rendement social de l’innovation et la R&D est globalement plus élevé que leur rendement privé35 ;
+- des externalités technologiques : les entreprises ne tiennent pas nécessairement compte des externalités positives résultant de l’augmentation du stock de connaissances (effet cumulatif) ou de leur concentration spatiale33 (réduction des coûts de transaction notamment) ou encore de la diffusion de l’innovation34. Ces externalités expliquent que le rendement social de l’innovation et la R&D est globalement plus élevé que leur rendement privé35 ;
 
-◆ la constitution d’une rente de monopole : l’une des principales défaillances de marché en matière d’innovation est la constitution d’une rente de monopole36, nécessaire pour récompenser et inciter à l’innovation ; dans le même temps, ces rentes doivent être temporaires et ne pas être utilisées pour empêcher de nouvelles innovations. L’existence de barrières à l’entrée et/ou à la sortie liées à des coûts fixes irrécouvrables (sunk costs) ne facilitent pas l’entrée de nouveaux acteurs ;
+- la constitution d’une rente de monopole : l’une des principales défaillances de marché en matière d’innovation est la constitution d’une rente de monopole36, nécessaire pour récompenser et inciter à l’innovation ; dans le même temps, ces rentes doivent être temporaires et ne pas être utilisées pour empêcher de nouvelles innovations. L’existence de barrières à l’entrée et/ou à la sortie liées à des coûts fixes irrécouvrables (sunk costs) ne facilitent pas l’entrée de nouveaux acteurs ;
 
-◆ les effets d’éviction entre concurrents (« business stealing effects ») : il est en théorie possible que les retours sur investissement privés à l’innovation soient plus élevés que le retour social, du fait de la destruction des rentes existantes et de la perte des coûts fixes déjà payés par les concurrents37. Les entreprises n’internalisant pas l’effet négatif de la mise sur le marché de leurs innovations, il peut en résulter un surinvestissement en R&D. En pratique, cet effet semble être plus faible que l’effet relatif aux externalités technologiques ;
+- les effets d’éviction entre concurrents (« business stealing effects ») : il est en théorie possible que les retours sur investissement privés à l’innovation soient plus élevés que le retour social, du fait de la destruction des rentes existantes et de la perte des coûts fixes déjà payés par les concurrents37. Les entreprises n’internalisant pas l’effet négatif de la mise sur le marché de leurs innovations, il peut en résulter un surinvestissement en R&D. En pratique, cet effet semble être plus faible que l’effet relatif aux externalités technologiques ;
 
 30 Commission nationale d'évaluation des politiques d'innovation (CNEPI) et France Stratégie, 2016, « Les politiques d’innovation en France », encadré 2, p. 16. 31 P. Romer, 1990, « Endogenous technological change », Journal of Political Economy ; P. Aghion et al., 1992, « A Model of Growth Through Creative Destruction », Econometrica. 32 B. Hall, 2019, « Tax Policy for Innovation », National Bureau of Economic Research. 33 A.B. Jaffe et al., 1993, « Geographic Localization of Knowledge Spillovers as Evidenced by Patent Citations », Quarterly Journal of Economics ; D.B. Audretsch et al., 2003, « Knowledge Spillovers and the Geography of Innovation », Handbook of Urban and Regional Economics. 34 Jess Benhabib et al., 2017, « Reconciling Models of Diffusion and Innovation: A Theory of the Productivity Distribution and Technology Frontier », National Bureau of Economic Research, Working paper 23095. 35 Nicholas Bloom et al., 2018, « Have R&D Spillovers Changed? » NBER Working Paper 24622 ; K. Myers et L. Lanahan, 2021, « Estimating spillovers from publicly funded R&D: evidence from the US department of energy ». 36 Dominique Guellec, 2017, « Économie de l’innovation », II. 37 Nick Bloom et al., 2013, « Identifying technology spillovers and product market rivalry », Econometrica, vol. 81-4.
 
 <!-- p. 19 -->
 <!-- pied-page: 13 -->
 
-◆ des problèmes de coordination ou d’information : un déficit de coordination des acteurs peut conduire, par exemple, à la duplication de dépenses de R&D. De plus, des asymétries d’information peuvent conduire à des imperfections sur le marché du capital et entraînent un rationnement des financements de la R&D38 ;
+- des problèmes de coordination ou d’information : un déficit de coordination des acteurs peut conduire, par exemple, à la duplication de dépenses de R&D. De plus, des asymétries d’information peuvent conduire à des imperfections sur le marché du capital et entraînent un rationnement des financements de la R&D38 ;
 
-◆ des « effets de sélection » : les entreprises les plus productives en matière de recherche peuvent ne pas innover et croître assez par rapport à celles qui sont moins productives ; dans ce cas, le but de l’intervention publique est de subventionner les entreprises les plus productives39 ;
+- des « effets de sélection » : les entreprises les plus productives en matière de recherche peuvent ne pas innover et croître assez par rapport à celles qui sont moins productives ; dans ce cas, le but de l’intervention publique est de subventionner les entreprises les plus productives39 ;
 
-◆ l’action contra-cyclique : les activités de R&D privées sont en général pro-cycliques, faisant partie des dépenses les plus affectées dans les phases de récession, sans pour autant rebondir dans les mêmes proportions en phase de reprise40. Cette externalité dynamique, dont l’ampleur varie au cours du cycle économique, plaide pour une intervention des pouvoirs publics pour suppléer au déclin plus ou moins passager de l’effort de R&D privée, le cas échéant en ajustant temporairement les dispositifs existants ;
+- l’action contra-cyclique : les activités de R&D privées sont en général pro-cycliques, faisant partie des dépenses les plus affectées dans les phases de récession, sans pour autant rebondir dans les mêmes proportions en phase de reprise40. Cette externalité dynamique, dont l’ampleur varie au cours du cycle économique, plaide pour une intervention des pouvoirs publics pour suppléer au déclin plus ou moins passager de l’effort de R&D privée, le cas échéant en ajustant temporairement les dispositifs existants ;
 
-◆ l’orientation de l’innovation : une défaillance de marché peut se produire sur certains types d’innovation (par exemple, les innovations qui bénéficient davantage aux travailleurs ou ménages modestes, ou celles qui contribuent à la lutte contre le changement climatique), car la dynamique spontanée du marché dépend des incitations financières à innover41. Une intervention de l’État permet alors d’inciter les entreprises à réorienter leurs activités innovantes42 ;
+- l’orientation de l’innovation : une défaillance de marché peut se produire sur certains types d’innovation (par exemple, les innovations qui bénéficient davantage aux travailleurs ou ménages modestes, ou celles qui contribuent à la lutte contre le changement climatique), car la dynamique spontanée du marché dépend des incitations financières à innover41. Une intervention de l’État permet alors d’inciter les entreprises à réorienter leurs activités innovantes42 ;
 
-◆ l’existence de défaillances systémiques : au-delà des défaillances de marché, d’autres raisons tiennent à l’existence de défaillances systémiques. Ces dernières portent sur le cadre général dans lequel s’inscrivent les activités d’innovation et renvoient à des facteurs institutionnels ou comportementaux ; elles s’expliquent par exemple par de mauvaises interactions entre certains acteurs du système d’innovation considéré43.
+- l’existence de défaillances systémiques : au-delà des défaillances de marché, d’autres raisons tiennent à l’existence de défaillances systémiques. Ces dernières portent sur le cadre général dans lequel s’inscrivent les activités d’innovation et renvoient à des facteurs institutionnels ou comportementaux ; elles s’expliquent par exemple par de mauvaises interactions entre certains acteurs du système d’innovation considéré43.
 
 ##### 1.2.2. Les incitations fiscales présentent des avantages pour soutenir l’innovation et sont complémentaires des aides directes
 
@@ -502,16 +502,16 @@ Tableau 4 : Avantages et inconvénients des aides directes et indirectes
 
 |  | Avantages | Inconvénients |
 | --- | --- | --- |
-| Aides directes | ▪ Ciblage sur les projets dont le rendement social est le plus élevé et les besoins les plus prioritaires en matière d’innovation ▪ Projets de recherche risqués et de long terme ▪ Contrôle du coût pour les finances publiques ▪ Peut jouer un effet de signal pour accéder à d’autres sources de financement | ▪ Sélection par les pouvoirs publics qui n’a pas forcément la capacité de choisir les projets les plus porteurs |
-| › |  | ▪ Coût administratif pour l’administration et les demandeurs |
-| ›› |  | ▪ Ne permet de soutenir qu’un nombre limité de projets |
-| ›› |  | ▪ Possible effet d’éviction car aides ciblées et qui affectent le rendement de la R&D |
-| ›› Aides indirectes | ▪ Encourage l’investissement en R&D des entreprises en général ▪ Les choix d’investissement sont laissés aux entreprises ▪ Coûts de de mise en place et de gestion relativement faibles ▪ Projets en général tournés vers le développement d’applications commercialisables dans un temps court | ▪ Difficulté à contrôler (risque de |
+| Aides directes | - Ciblage sur les projets dont le rendement social est le plus élevé et les besoins les plus prioritaires en matière d’innovation<br>- Projets de recherche risqués et de long terme<br>- Contrôle du coût pour les finances publiques<br>- Peut jouer un effet de signal pour accéder à d’autres sources de financement | Sélection par les pouvoirs publics qui n’a pas forcément la capacité de choisir les projets les plus porteurs |
+| › |  | Coût administratif pour l’administration et les demandeurs |
+| ›› |  | Ne permet de soutenir qu’un nombre limité de projets |
+| ›› |  | Possible effet d’éviction car aides ciblées et qui affectent le rendement de la R&D |
+| ›› Aides indirectes | - Encourage l’investissement en R&D des entreprises en général<br>- Les choix d’investissement sont laissés aux entreprises<br>- Coûts de de mise en place et de gestion relativement faibles<br>- Projets en général tournés vers le développement d’applications commercialisables dans un temps court | Difficulté à contrôler (risque de |
 | ›› |  | « relabelisation » de dépenses) |
-| ›› |  | ▪ Risque d’effet d’aubaine (réduction du coût de projets qui auraient de toute façon été réalisés) |
-| ›› |  | ▪ Ne permet pas de cibler les aides à l’innovation sur des priorités identifiées |
-| ›› |  | ▪ Favorise les projets dont le rendement est le plus élevé à court terme |
-| ›› |  | ▪ Difficultés méthodologiques d’évaluation |
+| ›› |  | Risque d’effet d’aubaine (réduction du coût de projets qui auraient de toute façon été réalisés) |
+| ›› |  | Ne permet pas de cibler les aides à l’innovation sur des priorités identifiées |
+| ›› |  | Favorise les projets dont le rendement est le plus élevé à court terme |
+| ›› |  | Difficultés méthodologiques d’évaluation |
 <!-- /tableau -->
 
 Source : R. Lallement, 2011 ; DG Trésor, 2017 ; mission.
@@ -556,11 +556,9 @@ Créés par la loi de finances initiale (LFI) pour 2005, les pôles de compétit
 
 L’article 24 de la LFI pour 2005 avait introduit dans le code général des impôts une série d’exonérations fiscales pour les entreprises répondant à deux conditions cumulatives : être implantées dans les zones de R&D d’un pôle de compétitivité ; être impliquées dans un projet collaboratif de R&D agréé par les services de l’État. Les exonérations (de 100 % les trois premières années, puis de 50 % les deux suivantes) concernaient :
 
-▪ la taxe professionnelle et la taxe foncière sur les propriétés bâties, sous réserve de la délibération
+- la taxe professionnelle et la taxe foncière sur les propriétés bâties, sous réserve de la délibération des collectivités territoriales (exonérations non compensées) ;
 
-des collectivités territoriales (exonérations non compensées) ;
-
-▪ l’impôt sur les sociétés, l’impôt sur le revenu et l’imposition forfaitaire annuelle (IFA).
+- l’impôt sur les sociétés, l’impôt sur le revenu et l’imposition forfaitaire annuelle (IFA).
 
 Ces exonérations s’entendaient dans la limite du plafond du règlement de minimis, soit 200 000 € sur une période glissante de trois exercices fiscaux.
 
@@ -573,13 +571,9 @@ Ce régime fiscal particulier a été mis en extinction par la loi de finances r
 <!-- p. 24 -->
 <!-- pied-page: 18 -->
 
-▪ l’importance du dispositif de droit commun d’aides aux entreprises dans le domaine de la recherche
+- l’importance du dispositif de droit commun d’aides aux entreprises dans le domaine de la recherche et de l’innovation, à savoir le crédit d’impôt recherche qui limite de ce fait l’effet incitatif spécifique des pôles de compétitivité ;
 
-et de l’innovation, à savoir le crédit d’impôt recherche qui limite de ce fait l’effet incitatif spécifique des pôles de compétitivité ;
-
-▪ la faible mobilisation des exonérations fiscales liées au zonage R&D des pôles et la faiblesse des
-
-montants en jeu. En effet, le montant cumulé des exonérations d’impôt sur les sociétés, d’impôt sur le revenu et d’IFA a été seulement de l’ordre de 600 000 € en 2006 et 1,2 M€ en 2007.
+- la faible mobilisation des exonérations fiscales liées au zonage R&D des pôles et la faiblesse des montants en jeu. En effet, le montant cumulé des exonérations d’impôt sur les sociétés, d’impôt sur le revenu et d’IFA a été seulement de l’ordre de 600 000 € en 2006 et 1,2 M€ en 2007.
 
 L’étude du Gouvernement préalable à la loi de finances rectificative pour 2009 indiquait que le dispositif était peu utilisé car de nombreuses entreprises ne pouvaient pas en bénéficier, soit qu’elles saturaient déjà le plafond de minimis grâce à d’autres dispositifs fiscaux, soit qu’elles étaient déficitaires. De plus, la procédure d’agrément était perçue comme complexe pour un gain relativement faible.
 
@@ -600,19 +594,19 @@ Ce constat s’inscrit dans l’idée d’un « continuum » de l’action publi
 <!-- p. 25 -->
 <!-- pied-page: 19 -->
 
-◆ pendant les premières années d’existence, les entreprises sollicitent des subventions de Bpifrance et le dispositif d’exonération sociale JEI. La moitié des bénéficiaires de ces deux aides ont au plus trois ans d’ancienneté ;
+- pendant les premières années d’existence, les entreprises sollicitent des subventions de Bpifrance et le dispositif d’exonération sociale JEI. La moitié des bénéficiaires de ces deux aides ont au plus trois ans d’ancienneté ;
 
-◆ environ cinq à six ans après son lancement, le projet gagne en maturité et les aides de Bpifrance prennent progressivement la forme d’avances récupérables et de prêts. Une prise de participation peut être effectuée par Bpifrance Investissement et l’entreprise bénéficie pleinement des aides fiscales (CIR et CII) ;
+- environ cinq à six ans après son lancement, le projet gagne en maturité et les aides de Bpifrance prennent progressivement la forme d’avances récupérables et de prêts. Une prise de participation peut être effectuée par Bpifrance Investissement et l’entreprise bénéficie pleinement des aides fiscales (CIR et CII) ;
 
-◆ lorsque la maturité du projet est plus avancée, des soutiens peuvent être obtenus directement auprès des régions.
+- lorsque la maturité du projet est plus avancée, des soutiens peuvent être obtenus directement auprès des régions.
 
 Le soutien aux jeunes entreprises pourrait aussi conduire à mobiliser des incitations fiscales pour encourager le rachat de startups par des grands groupes, alternative efficace au financement par recours au capital-risque66. Ce second cas de figure ne trouve actuellement pas de traduction juridique en France, malgré des propositions en la matière67, et la mission n’a pas identifié de dispositif équivalent à l’étranger. Selon la direction générale du Trésor, un soutien public en ce sens n’est pas souhaitable dès lors que :
 
-◆ il n’y a pas de défaillance de marché avérée : les prises de participation de groupes dans les startups françaises sont déjà nombreuses68 et reflètent un fonctionnement normal du marché de l’innovation ;
+- il n’y a pas de défaillance de marché avérée : les prises de participation de groupes dans les startups françaises sont déjà nombreuses68 et reflètent un fonctionnement normal du marché de l’innovation ;
 
-◆ cela peut encourager les comportements d’« acquisitions prédatrices » dans le but de supprimer l’innovation portée par la cible, qui pourraient constituer une menace pour l’acquéreur. Même si ces acquisitions sont minoritaires69, abaisser le coût de l’acquisition pourrait conduire à subventionner des comportements anticoncurrentiels générant des pertes de bien-être ;
+- cela peut encourager les comportements d’« acquisitions prédatrices » dans le but de supprimer l’innovation portée par la cible, qui pourraient constituer une menace pour l’acquéreur. Même si ces acquisitions sont minoritaires69, abaisser le coût de l’acquisition pourrait conduire à subventionner des comportements anticoncurrentiels générant des pertes de bien-être ;
 
-◆ cela pourrait entrer en conflit avec la politique de concurrence.
+- cela pourrait entrer en conflit avec la politique de concurrence.
 
 ##### 1.2.3.4. Le niveau de formation
 
@@ -646,9 +640,8 @@ Encadré 2 : L’impact économique des FCPI
 
 Le rapport de l’Inspection générale des finances (IGF) de 2010 sur l’évaluation des dispositifs fiscaux en faveur du capital-investissement dans les PME81 souligne que l’impact des FCPI s’avère légèrement positif pour les entreprises investies, en termes de rentabilité économique, de chiffre d’affaires et de masse salariale, même si plusieurs réserves méthodologiques importantes limitent la portée de ce résultat. Il tire deux conclusions en termes de politique économique :
 
-▪ l’impact macro-économique des fonds fiscaux est modeste ; ▪ la faiblesse de la création d’emplois montre que la dépense fiscale au profit des fonds fiscaux ne
-
-peut être assimilée à une politique de l’emploi.
+- l’impact macro-économique des fonds fiscaux est modeste ;
+- la faiblesse de la création d’emplois montre que la dépense fiscale au profit des fonds fiscaux ne peut être assimilée à une politique de l’emploi.
 
 Un référé de la Cour des comptes de 201682 indique aussi que les entreprises concernées par l’investissement intermédié par les fonds fiscaux tels que les FCPI connaissent un développement plus soutenu, notamment en termes d’effectifs et corrélativement de masse salariale. Ce constat reflète néanmoins tout autant la sélection opérée par les sociétés de gestion, qui identifient les entreprises ayant un plus fort potentiel de développement, que les effets de l’investissement lui-même. L’impossibilité d’attribuer statistiquement cet écart de performance économique à la mesure fiscale invite à interpréter ces résultats avec prudence. La Cour souligne que cette difficulté méthodologique restera difficile à surmonter, invitant les pouvoirs publics à s’interroger sur le maintien dans la durée d’une mesure fiscale coûteuse et dont on ne peut mesurer avec certitude les effets économiques.
 
@@ -783,25 +776,25 @@ Le panorama des incitations fiscales à l’innovation réalisé par la mission 
 
 Ce panorama identifie quatorze dispositifs (cf. tableau 7) dont :
 
-◆ sept dépenses fiscales rattachées à la mission interministérielle « Recherche et enseignement supérieur » (MIRES) du budget général de l’État ;
+- sept dépenses fiscales rattachées à la mission interministérielle « Recherche et enseignement supérieur » (MIRES) du budget général de l’État ;
 
-◆ une dépense fiscale rattachée à la mission « Économie » du budget général de l’État ;
+- une dépense fiscale rattachée à la mission « Économie » du budget général de l’État ;
 
-◆ deux incitations fiscales ne constituant pas des dépenses fiscales (exonération de cotisations sociales89 et régime d’amortissement spécifique) ;
+- deux incitations fiscales ne constituant pas des dépenses fiscales (exonération de cotisations sociales89 et régime d’amortissement spécifique) ;
 
-◆ quatre dispositifs liés à la fiscalité locale.
+- quatre dispositifs liés à la fiscalité locale.
 
 Les éléments qui suivent présentent en détail chacun de ces dispositifs, sur le plan juridique et budgétaire quand les données afférents sont disponibles. Quoique descriptifs (cf. encadré 3), la mission a jugé utile de les intégrer au rapport compte tenu du caractère inédit de ce panorama et au regard de leur utilité pour la compréhension des sections suivantes du rapport.
 
 Quatre principales conclusions peuvent être tirées de ce panorama :
 
-◆ les incitations fiscales en faveur de l’innovation sont principalement tournées vers le soutien à la R&D, car le CIR représentait 86 % de leur montant total en 2019 ;
+- les incitations fiscales en faveur de l’innovation sont principalement tournées vers le soutien à la R&D, car le CIR représentait 86 % de leur montant total en 2019 ;
 
-◆ le coût total de ces dispositifs, de l’ordre de 7,4 Md€ en 2019, a fortement augmenté depuis les années 2000, la créance de CIR étant passé de 4,4 Md€ en 2008 à 6,4 Md€ en 2019 ;
+- le coût total de ces dispositifs, de l’ordre de 7,4 Md€ en 2019, a fortement augmenté depuis les années 2000, la créance de CIR étant passé de 4,4 Md€ en 2008 à 6,4 Md€ en 2019 ;
 
-◆ quatre dispositifs représentaient 99 % du montant des incitations fiscales en faveur de l’innovation en 2019, les dix autres dispositifs recouvrant des montants marginaux ;
+- quatre dispositifs représentaient 99 % du montant des incitations fiscales en faveur de l’innovation en 2019, les dix autres dispositifs recouvrant des montants marginaux ;
 
-◆ à l’exception de la fiscalité applicable aux revenus issus des brevets et produits assimilés révisée en 2019, la fiscalité de l’innovation se caractérise, sur la période, par sa stabilité, le CIR n’ayant pas été significativement réformé depuis 2008.
+- à l’exception de la fiscalité applicable aux revenus issus des brevets et produits assimilés révisée en 2019, la fiscalité de l’innovation se caractérise, sur la période, par sa stabilité, le CIR n’ayant pas été significativement réformé depuis 2008.
 
 Encadré 3 : Précisions méthodologiques sur le panorama des incitations fiscales en faveur de
 
@@ -874,33 +867,33 @@ Source : Projet de loi de finances pour 2021, tome II « Voies et moyens » ; mi
 
 Le montant des crédits exécutés de la mission interministérielle « Recherche et enseignement supérieur » (MIRES) s’élevait à 27,8 Md€ en 2019 selon le projet de loi de finances initiale pour 2021. Elle portait, en sus des crédits budgétaires, les crédits de quinze dépenses fiscales rattachées à quatre programmes distincts, pour un montant de 7 742 M€ en 2019, soit 28 % des crédits de la mission et 73 % des crédits des quatre programmes concernés :
 
-◆ programme 231 « Vie étudiante » : trois dépenses fiscales pour un total de 511 M€ (soit 7 % des dépenses fiscales de la mission) ;
+- programme 231 « Vie étudiante » : trois dépenses fiscales pour un total de 511 M€ (soit 7 % des dépenses fiscales de la mission) ;
 
-◆ programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » : deux dépenses fiscales, dont le CIR pour un total de 6 405 M€ (soit 83 %) ;
+- programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » : deux dépenses fiscales, dont le CIR pour un total de 6 405 M€ (soit 83 %) ;
 
-◆ programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » : neuf dépenses fiscales pour un total de 826 M€ (soit 10 %) ;
+- programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » : neuf dépenses fiscales pour un total de 826 M€ (soit 10 %) ;
 
-◆ programme 142 « Enseignement supérieur et recherche agricoles » : une dépense fiscale d’un montant non-connu.
+- programme 142 « Enseignement supérieur et recherche agricoles » : une dépense fiscale d’un montant non-connu.
 
 Parmi ces quinze dépenses fiscales, la mission en identifie sept qui ont directement pour objectif le soutien à l’innovation (cf. tableau 8). Ces sept dépenses fiscales se répartissent entre le programme 172 pour le CIR (6,4 Md€ en 2019) et le programme 192 pour les six autres dépenses fiscales (824 M€ en 2019), pour un total de 7 224 Md€ en 2019. Ces dépenses fiscales constituent ainsi l’essentiel des incitations fiscales en faveur de l’innovation (97 % du montant en 2019).
 
 Parmi ces dépenses fiscales, trois principaux mécanismes concentrent l’essentiel de ces incitations :
 
-◆ le crédit d’impôt recherche (CIR), pour 6,4 Md€ en 2019 (soit 86 % du total) ;
+- le crédit d’impôt recherche (CIR), pour 6,4 Md€ en 2019 (soit 86 % du total) ;
 
-◆ la taxation au taux réduit des plus-values à long terme provenant des produits de cessions et de concessions de brevets, pour 586,0 M€ en 2019 (soit 8 % du total) ;
+- la taxation au taux réduit des plus-values à long terme provenant des produits de cessions et de concessions de brevets, pour 586,0 M€ en 2019 (soit 8 % du total) ;
 
-◆ le crédit d’impôt en faveur de l’innovation (CII), pour 195,0 M€ en 2019 (soit 3 % du total).
+- le crédit d’impôt en faveur de l’innovation (CII), pour 195,0 M€ en 2019 (soit 3 % du total).
 
 Enfin, comme le souligne un rapport parlementaire de 201992, les programmes de la mission interministérielle « Recherche et enseignement supérieur » consacrés à la recherche ont connu sur la période récente un mouvement de rationalisation. Cette évolution résulte en particulier de :
 
-◆ la réduction en 2020 du taux applicable aux dépenses de personnel à 43 % dans l’assiette du CIR, ainsi que la fin du doublement de l’assiette pour les dépenses de R&D sous-traitées auprès d’organismes publics (cf. section 2.2.1 du présent rapport) ;
+- la réduction en 2020 du taux applicable aux dépenses de personnel à 43 % dans l’assiette du CIR, ainsi que la fin du doublement de l’assiette pour les dépenses de R&D sous-traitées auprès d’organismes publics (cf. section 2.2.1 du présent rapport) ;
 
-◆ l’extinction de l’exonération totale ou partielle des bénéfices réalisés par les entreprises participant à un projet de R&D et implantées dans une zone de R&D, supprimée en 2009 et dont l’incidence budgétaire a pris fin en 2019 (cf. section 1.2.3) ;
+- l’extinction de l’exonération totale ou partielle des bénéfices réalisés par les entreprises participant à un projet de R&D et implantées dans une zone de R&D, supprimée en 2009 et dont l’incidence budgétaire a pris fin en 2019 (cf. section 1.2.3) ;
 
-◆ la suppression en 2019 de l’exonération des plus-values de cession d’actions ou de parts de sociétés agréées pour la recherche scientifique ou technique et de titres de société financières d’innovations conventionnées ;
+- la suppression en 2019 de l’exonération des plus-values de cession d’actions ou de parts de sociétés agréées pour la recherche scientifique ou technique et de titres de société financières d’innovations conventionnées ;
 
-◆ l’extinction de l’exonération des sociétés unipersonnelles d’investissement à risque (SUIR) (cf. section 2.1.7).
+- l’extinction de l’exonération des sociétés unipersonnelles d’investissement à risque (SUIR) (cf. section 2.1.7).
 
 92 Sénat, 21 novembre 2019, rapport général fait au nom de la commission des finances sur le projet de loi de finances pour 2020, tome III, annexe n° 23, n° 140.
 
@@ -976,16 +969,16 @@ En cas de doute, c’est au contribuable d’établir que les opérations de rec
 
 Parmi les dépenses directement engagées par l’entreprise, celles qui ouvrent droit au CIR sont les suivantes :
 
-◆ les dépenses de personnel afférentes aux chercheurs (ingénieurs, docteurs, doctorants) et techniciens de recherche et aux autres catégories de personnel (ex : salariés de l’entreprise auteurs d’une invention) directement affectés à ces opérations. Les chercheurs et techniciens de recherche affectés à temps partiel ou en cours d’année à des opérations de R&D sont pris en compte au prorata du temps effectivement consacré à ces opérations. Sont pris en compte les salaires proprement dits, les avantages en nature, les primes et les rémunérations supplémentaires et justes prix versés aux salariés inventeurs résultant d’opérations de R&D96, ainsi que les cotisations sociales obligatoires. Lorsque ces dépenses se rapportent à des personnes titulaires d’un doctorat ou d’un diplôme équivalent en contrat à durée indéterminée (CDI), elles sont prises en compte dans 93 Le CIR est régi principalement par l’article 244 quater B du CGI. Les opérations et dépenses éligibles sont définies aux articles 49 septies F à N de l’annexe III du CGI. Les modalités d’utilisation sont détaillées aux articles 220 B et 199 ter B. Dans le cas des groupes de sociétés éligibles au CIR, l’utilisation de la créance est définie à l’article 223 O. 94 Article 49 septies F de l’annexe III du CGI. 95 MESRI, 2020, « Guide du crédit d’impôt recherche ». 96 Le juste prix est le paiement dû au salarié en contrepartie du transfert d’une invention hors mission attribuable de son patrimoine dans celui de l’employeur ; il doit correspondre à la valeur de l’invention.
+- les dépenses de personnel afférentes aux chercheurs (ingénieurs, docteurs, doctorants) et techniciens de recherche et aux autres catégories de personnel (ex : salariés de l’entreprise auteurs d’une invention) directement affectés à ces opérations. Les chercheurs et techniciens de recherche affectés à temps partiel ou en cours d’année à des opérations de R&D sont pris en compte au prorata du temps effectivement consacré à ces opérations. Sont pris en compte les salaires proprement dits, les avantages en nature, les primes et les rémunérations supplémentaires et justes prix versés aux salariés inventeurs résultant d’opérations de R&D96, ainsi que les cotisations sociales obligatoires. Lorsque ces dépenses se rapportent à des personnes titulaires d’un doctorat ou d’un diplôme équivalent en contrat à durée indéterminée (CDI), elles sont prises en compte dans 93 Le CIR est régi principalement par l’article 244 quater B du CGI. Les opérations et dépenses éligibles sont définies aux articles 49 septies F à N de l’annexe III du CGI. Les modalités d’utilisation sont détaillées aux articles 220 B et 199 ter B. Dans le cas des groupes de sociétés éligibles au CIR, l’utilisation de la créance est définie à l’article 223 O. 94 Article 49 septies F de l’annexe III du CGI. 95 MESRI, 2020, « Guide du crédit d’impôt recherche ». 96 Le juste prix est le paiement dû au salarié en contrepartie du transfert d’une invention hors mission attribuable de son patrimoine dans celui de l’employeur ; il doit correspondre à la valeur de l’invention.
 
 <!-- p. 36 -->
 <!-- pied-page: 30 -->
 
 l’assiette du CIR pour le double de leur montant pendant les 24 premiers mois suivant leur premier recrutement, à condition que le contrat de travail de ces personnes soit à durée indéterminée (CDI) et que l’effectif du personnel de recherche salarié de l’entreprise ne soit pas inférieur à celui de l’année précédente (dispositif « jeunes docteurs » créé en 1999). Il n’y a aucune condition sur le délai écoulé entre l’obtention de la thèse et la signature du premier CDI ;
 
-◆ les dépenses de fonctionnement, qui couvrent les dépenses relatives aux opérations de R&D telles que les dépenses de personnel de soutien ou administratifs, les dépenses administratives, les matières premières, etc. Afin d’éviter aux entreprises d’établir une comptabilité analytique permettant d’évaluer la part de ces frais de fonctionnement affectés à la recherche, ces derniers sont évalués de manière forfaitaire selon les modalités suivantes : pour les chercheurs et techniciens de recherche, à hauteur de 43 % des dépenses de personnel (50 % jusqu’à l’exercice 2018 puis 43 % depuis l’exercice 2020) ; pour les immobilisations, à hauteur de 75 % des dotations aux amortissements ; dans le cas particulier du « jeune docteur », à hauteur de 200 % des dépenses de personnel (calculées sur la base du salaire non doublé) ;
+- les dépenses de fonctionnement, qui couvrent les dépenses relatives aux opérations de R&D telles que les dépenses de personnel de soutien ou administratifs, les dépenses administratives, les matières premières, etc. Afin d’éviter aux entreprises d’établir une comptabilité analytique permettant d’évaluer la part de ces frais de fonctionnement affectés à la recherche, ces derniers sont évalués de manière forfaitaire selon les modalités suivantes : pour les chercheurs et techniciens de recherche, à hauteur de 43 % des dépenses de personnel (50 % jusqu’à l’exercice 2018 puis 43 % depuis l’exercice 2020) ; pour les immobilisations, à hauteur de 75 % des dotations aux amortissements ; dans le cas particulier du « jeune docteur », à hauteur de 200 % des dépenses de personnel (calculées sur la base du salaire non doublé) ;
 
-◆ les dépenses relatives à des opérations de R&D externalisées sous certaines conditions. D’abord, les prestataires doivent être implantés en France, dans un autre État membre de l’UE ou de l’Espace économique européen (EEE) et doivent, pour certains, être agréés par le ministère chargé de la recherche. Ensuite, pour être éligibles au CIR, les opérations de recherche externalisées doivent être réalisées directement par les organismes auxquels elles ont été confiées. La LFI pour 202097 a introduit deux modifications dans la prise en compte des dépenses de R&D des sous-traitants : les opérations doivent désormais être directement réalisées par les organismes sous-traitants, afin d’éviter qu’un sous-traitant de second rang non-agréé déclare lui-même des dépenses de R&D pour des activités déjà déclarées par le premier sous-traitant ; la sous-traitance de second rang reste possible si ce dernier sous-traitant est lui-même agréé, et donc obligé de déduire les dépenses de R&D facturées à des tiers de son propre CIR. Cet encadrement permet de limiter les pratiques de sous-traitances en cascade conduisant une même dépense de recherche à être prise en compte plusieurs fois pour le calcul du CIR. Enfin, les dépenses de R&D éligibles donnent droit à un crédit d’impôt différent selon le type de prestataire concerné, public ou privé (cf. encadré 4). Toutefois, cette distinction va être supprimée à compter du 1er janvier 2022.
+- les dépenses relatives à des opérations de R&D externalisées sous certaines conditions. D’abord, les prestataires doivent être implantés en France, dans un autre État membre de l’UE ou de l’Espace économique européen (EEE) et doivent, pour certains, être agréés par le ministère chargé de la recherche. Ensuite, pour être éligibles au CIR, les opérations de recherche externalisées doivent être réalisées directement par les organismes auxquels elles ont été confiées. La LFI pour 202097 a introduit deux modifications dans la prise en compte des dépenses de R&D des sous-traitants : les opérations doivent désormais être directement réalisées par les organismes sous-traitants, afin d’éviter qu’un sous-traitant de second rang non-agréé déclare lui-même des dépenses de R&D pour des activités déjà déclarées par le premier sous-traitant ; la sous-traitance de second rang reste possible si ce dernier sous-traitant est lui-même agréé, et donc obligé de déduire les dépenses de R&D facturées à des tiers de son propre CIR. Cet encadrement permet de limiter les pratiques de sous-traitances en cascade conduisant une même dépense de recherche à être prise en compte plusieurs fois pour le calcul du CIR. Enfin, les dépenses de R&D éligibles donnent droit à un crédit d’impôt différent selon le type de prestataire concerné, public ou privé (cf. encadré 4). Toutefois, cette distinction va être supprimée à compter du 1er janvier 2022.
 
 Encadré 4 : La prise en compte des dépenses externalisées dans le cadre du CIR
 
@@ -993,9 +986,9 @@ Prestataires pour lesquels le montant facturé des dépenses de R&D éligibles e
 
 Il s’agit des dépenses exposées pour la réalisation d’opérations confiées à :
 
-▪ des organismes de recherche privés agréés par le ministère chargé de la recherche ; ▪ des experts scientifiques ou techniques agréés ; ▪ des organismes de recherche établis dans un autre État de l’UE ou de l’EEE ayant établi avec la France
-
-une convention d’assistance fiscale.
+- des organismes de recherche privés agréés par le ministère chargé de la recherche ;
+- des experts scientifiques ou techniques agréés ;
+- des organismes de recherche établis dans un autre État de l’UE ou de l’EEE ayant établi avec la France une convention d’assistance fiscale.
 
 Le plafond de dépenses externalisées à ces organismes retenues pour le CIR est fixé à 10 M€ s’il n’existe pas de lien de dépendance entre l’entreprise donneuse d’ordre et ledit organisme, et à 2 M€ dans le cas contraire. De plus, un autre plafond limite l’éligibilité de ces dépenses au CIR. Il est égal à trois fois le montant des dépenses de R&D réalisées en interne par l’entreprise. Ce plafonnement vise à éviter qu’une entreprise ne bénéficie du CIR en déclarant des dépenses externalisées sans jamais mettre en œuvre d’activités de recherche par elle-même. Une entreprise qui n’expose aucune dépense de R&D en interne ne peut donc pas prétendre au CIR.
 
@@ -1008,9 +1001,15 @@ Prestataires pour lesquels le montant des dépenses de R&D éligibles est pris e
 
 Il s’agit des dépenses exposées pour la réalisation d’opérations confiées à :
 
-▪ des organismes de recherche publics ; ▪ des établissements d’enseignement supérieur ; ▪ des fondations de coopération scientifique agréées ; ▪ des établissements publics de coopération scientifique ; ▪ des fondations reconnues d’utilité publique du secteur de la recherche agréées ; ▪ des associations régies par la loi du 1er juillet 1901 relative au contrat d’association agréées ; ▪ des instituts techniques liés à la recherche agronomique et vétérinaire, ainsi qu’à leurs structures nationales de coordination ; ▪ des communautés d’universités et établissements (COMUE) ; ▪ des stations ou fermes expérimentales dans le secteur de la recherche scientifique et technique
-
-agricole, ayant pour membre une chambre d’agriculture.
+- des organismes de recherche publics ;
+- des établissements d’enseignement supérieur ;
+- des fondations de coopération scientifique agréées ;
+- des établissements publics de coopération scientifique ;
+- des fondations reconnues d’utilité publique du secteur de la recherche agréées ;
+- des associations régies par la loi du 1er juillet 1901 relative au contrat d’association agréées ;
+- des instituts techniques liés à la recherche agronomique et vétérinaire, ainsi qu’à leurs structures nationales de coordination ;
+- des communautés d’universités et établissements (COMUE) ;
+- des stations ou fermes expérimentales dans le secteur de la recherche scientifique et technique agricole, ayant pour membre une chambre d’agriculture.
 
 Ces dépenses sont retenues pour le double de leur montant pour la seule part relative aux opérations réalisées par ces organismes, à la condition qu’il n’existe pas de lien de dépendance entre l’entreprise qui bénéficie du crédit d’impôt et l’organisme concerné. Le plafond de dépenses externalisées à ces organismes retenues pour l’assiette du CIR est fixé à 12 M€. En outre, le plafond applicable aux dépenses relatives aux opérations confiées à des organismes de recherche privés, égal à trois fois le montant des autres dépenses de recherche, n’est pas applicable aux opérations de recherche confiées à des organismes de recherche publics.
 
@@ -1027,23 +1026,23 @@ Source : MESRI, 2020, « Guide pratique du CIR » ; Légifrance ; Assemblée nat
 <!-- p. 38 -->
 <!-- pied-page: 32 -->
 
-◆ les dotations aux amortissements des immobilisations affectées directement à la réalisation d’opérations de recherche scientifique et technique, y compris la réalisation d’opérations de conception de prototypes ou d’installations pilotes ;
+- les dotations aux amortissements des immobilisations affectées directement à la réalisation d’opérations de recherche scientifique et technique, y compris la réalisation d’opérations de conception de prototypes ou d’installations pilotes ;
 
-◆ les dépenses relatives à la protection de la propriété intellectuelle : seuls les frais afférents aux titres de propriété industrielle protégeant les inventions, à savoir les brevets proprement dits, les certificats d’utilité, les certificats d’addition rattachés à un brevet ou à un certificat d’utilité et les certificats d’obtention végétale (COV) sont pris en compte pour le calcul du crédit d’impôt ;
+- les dépenses relatives à la protection de la propriété intellectuelle : seuls les frais afférents aux titres de propriété industrielle protégeant les inventions, à savoir les brevets proprement dits, les certificats d’utilité, les certificats d’addition rattachés à un brevet ou à un certificat d’utilité et les certificats d’obtention végétale (COV) sont pris en compte pour le calcul du crédit d’impôt ;
 
-◆ les dépenses exposées par les entreprises au titre de leur participation aux réunions officielles des organismes de normalisation chargés d’élaborer les normes françaises, européennes et mondiales. Les dépenses de normalisation afférentes aux produits de l’entreprise sont retenues pour la moitié de leur montant ;
+- les dépenses exposées par les entreprises au titre de leur participation aux réunions officielles des organismes de normalisation chargés d’élaborer les normes françaises, européennes et mondiales. Les dépenses de normalisation afférentes aux produits de l’entreprise sont retenues pour la moitié de leur montant ;
 
-◆ les dépenses de veille technologique exposées par l’entreprise lors de la réalisation d’opérations de R&D (abonnement à des revues scientifiques, à des bases de données, achats d’études technologiques et frais de participation à des congrès scientifiques, etc.), dans la limite de 60 000 € par an.
+- les dépenses de veille technologique exposées par l’entreprise lors de la réalisation d’opérations de R&D (abonnement à des revues scientifiques, à des bases de données, achats d’études technologiques et frais de participation à des congrès scientifiques, etc.), dans la limite de 60 000 € par an.
 
 Il convient de noter que les dépenses liées la protection de la propriété industrielle, la normalisation et la veille technologique ne relèvent pas des activités de R&D telles que définies par le « Manuel de Frascati ».
 
 Trois éléments doivent par ailleurs être déduits de la base de calcul du CIR selon des modalités définies au III de l’article 244 quater B du CGI :
 
-◆ les subventions publiques, remboursables ou non, attribuées par l’UE, l’État, les collectivités territoriales ou d’autres administrations publiques à raison d’opérations ouvrant droit au CIR ;
+- les subventions publiques, remboursables ou non, attribuées par l’UE, l’État, les collectivités territoriales ou d’autres administrations publiques à raison d’opérations ouvrant droit au CIR ;
 
-◆ les dépenses exposées par les entreprises auprès de tiers au titre de prestations de conseil pour l’octroi du bénéfice du CIR ;
+- les dépenses exposées par les entreprises auprès de tiers au titre de prestations de conseil pour l’octroi du bénéfice du CIR ;
 
-◆ les sommes reçues par les entreprises, organismes ou experts sous-traitants pour le calcul de leur propre crédit d’impôt.
+- les sommes reçues par les entreprises, organismes ou experts sous-traitants pour le calcul de leur propre crédit d’impôt.
 
 Les dépenses de personnel représentent près de la moitié des dépenses déclarées au titre du CIR (50,0 % en 2019, cf. tableau 9), suivies par les frais de fonctionnement (29,4 %) et les dépenses de recherche externalisées (11,9 %).
 
@@ -1077,9 +1076,9 @@ Lors de sa création en 1983, le CIR avait pour objectif de favoriser l’accroi
 
 La réforme du CIR de 2004 a introduit un système mixte, comprenant :
 
-◆ une part en volume, égale à 10 % des dépenses éligibles exposées en cours d’année ;
+- une part en volume, égale à 10 % des dépenses éligibles exposées en cours d’année ;
 
-◆ une part incrémentale, correspondant à 40 % de la différence entre le montant des dépenses éligibles exposées au cours de l’année et la moyenne du montant des dépenses éligibles exposées au cours des deux années précédentes.
+- une part incrémentale, correspondant à 40 % de la différence entre le montant des dépenses éligibles exposées au cours de l’année et la moyenne du montant des dépenses éligibles exposées au cours des deux années précédentes.
 
 La réforme du CIR de 2008 a complètement supprimé la part incrémentale, de sorte que le CIR n’est plus assis que sur le volume de dépenses de recherche éligibles effectivement engagées. Son taux de droit commun correspond désormais à 30 % des dépenses éligibles exposées au cours de l’année pour la fraction des dépenses de recherche inférieure ou égale à 100 M€, puis à 5 % des dépenses excédants ce seuil.
 
@@ -1098,13 +1097,13 @@ Le CIR vient réduire le montant d’IR ou d’IS au titre de l’année au cour
 
 Par exception, la créance de CIR est immédiatement remboursable l’année N+1 pour certaines entreprises :
 
-◆ les PME, au sens du droit européen ;
+- les PME, au sens du droit européen ;
 
-◆ les entreprises éligibles au dispositif « Jeunes entreprises innovantes » ;
+- les entreprises éligibles au dispositif « Jeunes entreprises innovantes » ;
 
-◆ les entreprises en difficulté, c’est-à-dire qui ont fait l’objet d’une procédure de conciliation ou de sauvegarde, d’un redressement ou d’une liquidation judiciaire ;
+- les entreprises en difficulté, c’est-à-dire qui ont fait l’objet d’une procédure de conciliation ou de sauvegarde, d’un redressement ou d’une liquidation judiciaire ;
 
-◆ les entreprises nouvelles (l’année de création et les quatre années suivantes).
+- les entreprises nouvelles (l’année de création et les quatre années suivantes).
 
 ##### 2.1.1.5. Contrôle et rescrit
 
@@ -1213,11 +1212,11 @@ Source : DGFiP ; CNEPI 2021, à partir de base GECIR.
 
 Le CIR représente l’essentiel de la dépense fiscale totale en faveur de l’innovation. Selon le projet de loi de finances initiale pour 2021, la créance de CIR totale s’élevait ainsi à 6,4 Md€ en 2019 (et 6,4 Md€ en prévision pour 2021), soit :
 
-◆ 23 % du montant total de la mission « Recherche et enseignement supérieur » en 2019 ;
+- 23 % du montant total de la mission « Recherche et enseignement supérieur » en 2019 ;
 
-◆ 86 % du total des incitations fiscales en faveur de l’innovation ;
+- 86 % du total des incitations fiscales en faveur de l’innovation ;
 
-◆ 83 % du montant des dépenses fiscales de la mission « Recherche et enseignement supérieur » ;
+- 83 % du montant des dépenses fiscales de la mission « Recherche et enseignement supérieur » ;
 
 Il constitue la deuxième dépense fiscale du budget de l’État, avec 6,4 % de la dépense fiscale totale en 2019 (derrière le crédit d’impôt en faveur de la compétitivité et de l’emploi (CICE) avec 19,2 Md€ de créance en 2019, et une prévision de créance de 8 Md€ en 2021, puisque transformé en baisse de cotisations sociales depuis le 1er janvier 2019). Il deviendra la première dépense fiscale du budget lorsque les créances restantes du CICE auront expiré. Son importance pour le budget de l’État est donc significative.
 
@@ -1307,17 +1306,17 @@ Créé par l’article 61 de la loi de finances rectificative pour 1991, le CIC 
 
 Sont éligibles au CIC les entreprises du secteur THC qui élaborent de nouvelles collections jusqu’au 31 décembre 2022. Les dépenses éligibles sont :
 
-◆ les salaires et cotisations affectés aux stylistes, ingénieurs et techniciens directement et exclusivement chargés de la conception de nouvelles collections ;
+- les salaires et cotisations affectés aux stylistes, ingénieurs et techniciens directement et exclusivement chargés de la conception de nouvelles collections ;
 
-◆ les dotations aux amortissements des immobilisations directement affectées aux opérations de conception de ces collections ;
+- les dotations aux amortissements des immobilisations directement affectées aux opérations de conception de ces collections ;
 
-◆ les autres dépenses de fonctionnement, prises en compte forfaitairement à hauteur de 75 % des dépenses de personnel d’appoint ;
+- les autres dépenses de fonctionnement, prises en compte forfaitairement à hauteur de 75 % des dépenses de personnel d’appoint ;
 
-◆ les frais de dépôt des dessins et modèles ;
+- les frais de dépôt des dessins et modèles ;
 
-◆ les frais de défense des dessins et modèles, dans la limite de 60 000 € par an ;
+- les frais de défense des dessins et modèles, dans la limite de 60 000 € par an ;
 
-◆ les dépenses liées à l’élaboration de nouvelles collections confiée par les entreprises industrielles du secteur textile-habillement-cuir à des stylistes ou bureaux de style agréés.
+- les dépenses liées à l’élaboration de nouvelles collections confiée par les entreprises industrielles du secteur textile-habillement-cuir à des stylistes ou bureaux de style agréés.
 
 En tant que régime d’aide d’État dirigé vers un secteur économique spécifique, le CIC est subordonné au plafond européen des règles de minimis défini par la Commission européenne. L’ensemble des aides de minimis accordées aux entreprises est limité à 200 000 € sur une période de trois exercices fiscaux.
 
@@ -1357,15 +1356,15 @@ Les opérations entrant dans le champ du CII sont les opérations de conception 
 
 Les dépenses éligibles au CII sont donc les dépenses nécessaires aux opérations éligibles, à savoir :
 
-◆ les dotations aux amortissements des immobilisations affectées directement aux opérations éligibles ;
+- les dotations aux amortissements des immobilisations affectées directement aux opérations éligibles ;
 
-◆ les dépenses de personnel affectées directement et exclusivement à ces opérations ;
+- les dépenses de personnel affectées directement et exclusivement à ces opérations ;
 
-◆ les autres dépenses de fonctionnement exposées à raison des opérations éligibles, retenues forfaitairement selon le même principe que dans le cas du CIR ;
+- les autres dépenses de fonctionnement exposées à raison des opérations éligibles, retenues forfaitairement selon le même principe que dans le cas du CIR ;
 
-◆ les dépenses de propriété intellectuelle, c’est-à-dire les dotations aux amortissements, les frais de prise et de maintenance de brevets et de certificats d’obtention végétale (COV) ainsi que les frais de dépôt et de défense de dessins et modèles relatifs aux opérations éligibles ;
+- les dépenses de propriété intellectuelle, c’est-à-dire les dotations aux amortissements, les frais de prise et de maintenance de brevets et de certificats d’obtention végétale (COV) ainsi que les frais de dépôt et de défense de dessins et modèles relatifs aux opérations éligibles ;
 
-◆ les dépenses sous-traitées à des entreprises ou des bureaux d’études et d’ingénierie agréés pour la réalisation de ces mêmes opérations.
+- les dépenses sous-traitées à des entreprises ou des bureaux d’études et d’ingénierie agréés pour la réalisation de ces mêmes opérations.
 
 Enfin, les dépenses éligibles sont soumises aux mêmes conditions de territorialité que pour le CIR.
 
@@ -1549,9 +1548,9 @@ La plus-value de cession correspond à la différence positive entre le prix de 
 
 En application de ce régime, le résultat imposable à ce titre est soustrait des bénéfices réalisés pour être imposé distinctement à taux réduit :
 
-◆ 12,8 % dans le cadre de l’IR, à la place du barème progressif113 ;
+- 12,8 % dans le cadre de l’IR, à la place du barème progressif113 ;
 
-◆ 15,0 % dans le cadre l’IS, à la place du taux normal114.
+- 15,0 % dans le cadre l’IS, à la place du taux normal114.
 
 Les droits de propriété intellectuelle cédés ou concédés doivent présenter le caractère d’éléments de l’actif immobilisé, et ne doivent pas avoir été acquis à titre onéreux depuis moins de deux ans. De plus, le régime ne s’applique pas lorsqu’il existe des liens de dépendance entre l’entreprise cédante et l’entreprise cessionnaire.
 
@@ -1559,13 +1558,15 @@ Les droits de propriété intellectuelle cédés ou concédés doivent présente
 
 L’article 37 de la loi de finances pour 2019 a substantiellement transformé le régime préexistant. Le nouveau régime figure principalement à l’article 238 du CGI115. Cinq changements notables doivent être mentionnés :
 
-◆ un régime optionnel : le nouveau régime préférentiel est optionnel, les entreprises devant exercer une option pour en bénéficier. L’option est exercée actif par actif ou en faisant masse de plusieurs actifs concourant à la production du même bien ou service ou d’une famille de biens ou services. L’option n’est pas irrévocable : l’entreprise peut décider de ne plus l’exercer au titre d’un exercice ultérieur. Dans une telle hypothèse, toutefois, le bénéfice du régime préférentiel est définitivement perdu pour l’actif concerné, ainsi qu’il ressort du second alinéa du V de l’article 238 rétabli ;
+- un régime optionnel : le nouveau régime préférentiel est optionnel, les entreprises devant exercer une option pour en bénéficier. L’option est exercée actif par actif ou en faisant masse de plusieurs actifs concourant à la production du même bien ou service ou d’une famille de biens ou services. L’option n’est pas irrévocable : l’entreprise peut décider de ne plus l’exercer au titre d’un exercice ultérieur. Dans une telle hypothèse, toutefois, le bénéfice du régime préférentiel est définitivement perdu pour l’actif concerné, ainsi qu’il ressort du second alinéa du V de l’article 238 rétabli ;
 
-◆ le nouveau régime intègre l’approche « nexus » de l’OCDE, conduisant à déterminer l’assiette imposable en deux temps (cf. encadré 5) ;
+- le nouveau régime intègre l’approche « nexus » de l’OCDE, conduisant à déterminer l’assiette imposable en deux temps (cf. encadré 5) ;
 
-◆ un taux abaissé à 10 % : l’assiette imposable au titre de ce régime fait l’objet d’une imposition distincte, au taux de 10 %. La baisse du taux par rapport au régime antérieur a pour objectif de compenser la réduction de l’assiette ;
+- un taux abaissé à 10 % : l’assiette imposable au titre de ce régime fait l’objet d’une imposition distincte, au taux de 10 %. La baisse du taux par rapport au régime antérieur a pour objectif de compenser la réduction de l’assiette ;
 
-◆ une liste révisée des actifs éligibles : les actifs dont les produits de cession ou de concession peuvent être imposés au titre du régime préférentiel sont les mêmes que ceux du régime antérieur, à deux exceptions près : • l’extension du bénéfice du régime aux logiciels protégés par le droit d’auteur, tant pour les personnes physiques que pour les entreprises ; • seules les inventions non brevetées dont la brevetabilité a été certifiée par l’Institut national de la propriété industrielle (INPI) peuvent désormais prétendre au bénéfice de ce régime, sous réserve que l’entreprise bénéficiaire appartienne à un groupe dont le chiffre d’affaires mondial n’excède pas 50 M€ et dont les revenus bruts issus de la totalité des actifs incorporels éligibles ne dépassent pas 7,5 M€ par an, en moyenne sur les cinq derniers exercices. 112  Par exception, la plus-value est égale au prix de cession si l’actif vendu a été mis au point par l’entreprise cédante et si les dépenses de recherche afférentes ont été déduites du résultat imposable en application de l’article 236 du CGI. 113  Articles 39 terdecies, 39 quindecies et 93 quater du CGI (pour les logiciels exploités par un inventeur personne physique). 114  Articles 39 terdecies, 219 I. et 238 bis G du CGI (pour les certificats d’obtention végétale). 115  Liste des parties actualisées des BOFiP : https://bofip.impots.gouv.fr/bofip/11876-PGP.html
+- une liste révisée des actifs éligibles : les actifs dont les produits de cession ou de concession peuvent être imposés au titre du régime préférentiel sont les mêmes que ceux du régime antérieur, à deux exceptions près :
+- l’extension du bénéfice du régime aux logiciels protégés par le droit d’auteur, tant pour les personnes physiques que pour les entreprises ;
+- seules les inventions non brevetées dont la brevetabilité a été certifiée par l’Institut national de la propriété industrielle (INPI) peuvent désormais prétendre au bénéfice de ce régime, sous réserve que l’entreprise bénéficiaire appartienne à un groupe dont le chiffre d’affaires mondial n’excède pas 50 M€ et dont les revenus bruts issus de la totalité des actifs incorporels éligibles ne dépassent pas 7,5 M€ par an, en moyenne sur les cinq derniers exercices. 112 Par exception, la plus-value est égale au prix de cession si l’actif vendu a été mis au point par l’entreprise cédante et si les dépenses de recherche afférentes ont été déduites du résultat imposable en application de l’article 236 du CGI. 113 Articles 39 terdecies, 39 quindecies et 93 quater du CGI (pour les logiciels exploités par un inventeur personne physique). 114 Articles 39 terdecies, 219 I. et 238 bis G du CGI (pour les certificats d’obtention végétale). 115 Liste des parties actualisées des BOFiP : https://bofip.impots.gouv.fr/bofip/11876-PGP.html
 
 <!-- p. 52 -->
 <!-- pied-page: 46 -->
@@ -1576,17 +1577,13 @@ Encadré 5 : L’intégration de l’approche « nexus »
 
 L’approche « nexus » de l’OCDE conduit à déterminer l’assiette imposable au taux réduit des plus-values à long terme provenant des produits de cessions et de concessions de brevets en deux étapes :
 
-▪ le résultat net bénéficiaire correspond à la différence entre les revenus tirés des actifs éligibles au
-
-régime préférentiel au cours d’un exercice et les dépenses de R&D directement liées aux actifs considérés engagées au cours du même exercice. Ces dépenses peuvent avoir été engagées directement par l’entreprise, ou indirectement à travers des entreprises liées. Lorsque ce résultat net est négatif, il est imputé sur les résultats nets du même actif, du même bien ou service ou de la même famille de biens ou services réalisés au cours des exercices suivants.
+- le résultat net bénéficiaire correspond à la différence entre les revenus tirés des actifs éligibles au régime préférentiel au cours d’un exercice et les dépenses de R&D directement liées aux actifs considérés engagées au cours du même exercice. Ces dépenses peuvent avoir été engagées directement par l’entreprise, ou indirectement à travers des entreprises liées. Lorsque ce résultat net est négatif, il est imputé sur les résultats nets du même actif, du même bien ou service ou de la même famille de biens ou services réalisés au cours des exercices suivants.
 
 Au titre du premier exercice pour lequel le revenu net est calculé, celui-ci est diminué de l’ensemble des dépenses en lien direct avec la création, l’acquisition et le développement de l’actif incorporel, y compris celles réalisées au cours des exercices antérieurs ouverts à compter de la date à laquelle l’option pour le régime est exercée par l’entreprise (on parle de « capture » pour désigner la prise en compte de ces dépenses).
 
 Ces deux points – la minoration des revenus perçus à concurrence des dépenses de R&D engagées ainsi que la « capture » des dépenses antérieurement réalisées – constituent une différence essentielle avec le régime antérieur ;
 
-▪ le résultat net imposé correspond au résultat net bénéficiaire multiplié par un « ratio nexus » défini
-
-suivant les lignes directrices de l’OCDE. Il s’agit du rapport entre les dépenses de R&D en lien direct avec la création et le développement de l’actif incorporel réalisées directement par le contribuable ou par des entreprises sans lien de dépendance avec celui-ci (au numérateur), et l’intégralité des dépenses de R&D ou d’acquisition en lien direct avec la création, l’acquisition et le développement de l’actif incorporel et réalisées directement ou indirectement par le contribuable (au dénominateur). Les coûts afférents aux emprunts, aux terrains et aux bâtiments ne sont pas retenus pour le calcul de ce ratio. La majoration du numérateur autorisée par l’OCDE est également prévue, de 30 % des dépenses éligibles, sans que son application ne puisse conduire à ce que le ratio soit supérieur à 100 %.
+- le résultat net imposé correspond au résultat net bénéficiaire multiplié par un « ratio nexus » défini suivant les lignes directrices de l’OCDE. Il s’agit du rapport entre les dépenses de R&D en lien direct avec la création et le développement de l’actif incorporel réalisées directement par le contribuable ou par des entreprises sans lien de dépendance avec celui-ci (au numérateur), et l’intégralité des dépenses de R&D ou d’acquisition en lien direct avec la création, l’acquisition et le développement de l’actif incorporel et réalisées directement ou indirectement par le contribuable (au dénominateur). Les coûts afférents aux emprunts, aux terrains et aux bâtiments ne sont pas retenus pour le calcul de ce ratio. La majoration du numérateur autorisée par l’OCDE est également prévue, de 30 % des dépenses éligibles, sans que son application ne puisse conduire à ce que le ratio soit supérieur à 100 %.
 
 Source : Assemblée nationale, 11 octobre 2018, rapport sur le projet de loi de finances pour 2019, n° 1302.
 
@@ -1685,38 +1682,39 @@ Créé par l’article 13 de la loi de finances pour 2004, le dispositif JEI cor
 
 Pour obtenir le statut de JEI, une entreprise doit respecter les conditions suivantes124 :
 
-◆ être une PME au sens du droit européen (effectif inférieur à 250 personnes, chiffre d’affaires inférieur à 50 M€ ou total du bilan inférieur à 43 M€ au cours de l’exercice) ;
+- être une PME au sens du droit européen (effectif inférieur à 250 personnes, chiffre d’affaires inférieur à 50 M€ ou total du bilan inférieur à 43 M€ au cours de l’exercice) ;
 
-◆ avoir moins de huit ans d’existence ;
+- avoir moins de huit ans d’existence ;
 
-◆ être détenue au moins à 50 % par des personnes physiques, des sociétés détenues à 50 % par des personnes physiques, certaines sociétés de capital-risque, par des fondations reconnues d’utilité publique à caractère scientifique, par une autre JEI, ou par des établissements publics de recherche et d’enseignement ;
+- être détenue au moins à 50 % par des personnes physiques, des sociétés détenues à 50 % par des personnes physiques, certaines sociétés de capital-risque, par des fondations reconnues d’utilité publique à caractère scientifique, par une autre JEI, ou par des établissements publics de recherche et d’enseignement ;
 
-◆ être une entreprise nouvelle, n’étant pas issue d’une restructuration, concentration, extension ou reprise d’activités préexistantes ;
+- être une entreprise nouvelle, n’étant pas issue d’une restructuration, concentration, extension ou reprise d’activités préexistantes ;
 
-◆ exposer des dépenses de recherches au moins égales à 15 % des charges déductibles de l’entreprise.
+- exposer des dépenses de recherches au moins égales à 15 % des charges déductibles de l’entreprise.
 
 Créé en 2008, le statut de « jeune entreprise universitaire » (JEU) constitue un cas particulier du dispositif JEI. Si les JEU n’ont pas à exposer des dépenses de recherche au moins égales à 15 % de leurs charges, elles doivent à la place respecter les trois conditions suivantes :
 
-◆ appartenir pour au moins 10 % à des étudiants, des diplômés d’un master ou d’un doctorat depuis moins de cinq ans ou des enseignants-chercheurs ;
+- appartenir pour au moins 10 % à des étudiants, des diplômés d’un master ou d’un doctorat depuis moins de cinq ans ou des enseignants-chercheurs ;
 
-◆ avoir pour activité principale la valorisation de leurs activités de recherche réalisées dans un établissement d’enseignement supérieur habilité à délivrer le grade de master dans leur scolarité ou dans l’exercice de leurs fonctions ;
+- avoir pour activité principale la valorisation de leurs activités de recherche réalisées dans un établissement d’enseignement supérieur habilité à délivrer le grade de master dans leur scolarité ou dans l’exercice de leurs fonctions ;
 
-◆ avoir conclu une convention avec l’établissement supérieur concerné organisant la valorisation de la recherche.
+- avoir conclu une convention avec l’établissement supérieur concerné organisant la valorisation de la recherche.
 
 ##### 2.1.5.2. Exonérations applicables et montant des exonérations d’IS et d’IR
 
 Les entreprises éligibles créées jusqu’au 31 décembre 2022 bénéficient :
 
-◆ d’exonérations de nature fiscale : • les JEI bénéficient125 d’exonérations en matière d’IS ou d’IR. Pendant le 1er exercice (ou la première période d’imposition bénéficiaire), l’exonération est totale. Pour la période ou l’exercice suivant, l’exonération est de 50 %126. L’exonération d’IS et d’IR est cumulable avec le CIR et le CII. Les JEI peuvent en outre bénéficier de la restitution immédiate de leur créance de CIR ;
+- d’exonérations de nature fiscale :
+- les JEI bénéficient125 d’exonérations en matière d’IS ou d’IR. Pendant le 1er exercice (ou la première période d’imposition bénéficiaire), l’exonération est totale. Pour la période ou l’exercice suivant, l’exonération est de 50 %126. L’exonération d’IS et d’IR est cumulable avec le CIR et le CII. Les JEI peuvent en outre bénéficier de la restitution immédiate de leur créance de CIR ;
 
 [^124]: 124 Article 44 sexies-0 A du CGI. 125 Article 44 sexies A du CGI. 126 BOI-BIC-CHAMP-80-20-20-20.
 
 <!-- p. 56 -->
 <!-- pied-page: 50 -->
 
-• des exonérations en matière de fiscalité locale, précisées au 2.2.4 du présent rapport ;
+- des exonérations en matière de fiscalité locale, précisées au 2.2.4 du présent rapport ;
 
-◆ d’exonérations de nature sociale, précisées au 2.2.2 du présent rapport.
+- d’exonérations de nature sociale, précisées au 2.2.2 du présent rapport.
 
 Les aides fiscales accordées aux entreprises placées sous le régime de la JEI ne peuvent excéder le plafond des aides de minimis fixé par la Commission européenne, soit un montant de 200 000 € sur trois exercices fiscaux pour chaque entreprise.
 
@@ -1836,25 +1834,25 @@ Source : AFG et France Invest, mars 2021, « Levées de capitaux par les FCPI et
 
 Créées par l’article 91 de la loi de finances pour 2004, les SUIR sont des sociétés par actions simplifiées unipersonnelles (SASU) constituées par un seul actionnaire, personne physique, et ayant pour objet exclusif la souscription en numéraire au capital de sociétés remplissant certaines conditions, à savoir :
 
-◆ avoir leur siège social dans un État de l’Union européenne ou dans un autre État partie à l’accord sur l’EEE ayant conclu avec la France une convention d’assistance administrative en vue de lutter contre la fraude et l’évasion fiscales ;
+- avoir leur siège social dans un État de l’Union européenne ou dans un autre État partie à l’accord sur l’EEE ayant conclu avec la France une convention d’assistance administrative en vue de lutter contre la fraude et l’évasion fiscales ;
 
-◆ exister depuis moins de cinq ans ;
+- exister depuis moins de cinq ans ;
 
-◆ exercer une activité industrielle, commerciale ou artisanale au sens de l’article 34 du code général des impôts ;
+- exercer une activité industrielle, commerciale ou artisanale au sens de l’article 34 du code général des impôts ;
 
-◆ être imposées à l’impôt sur les sociétés ;
+- être imposées à l’impôt sur les sociétés ;
 
-◆ être détenues majoritairement par des personnes physiques directement ou par des personnes morales, elles-mêmes détenues majoritairement par des personnes physiques ;
+- être détenues majoritairement par des personnes physiques directement ou par des personnes morales, elles-mêmes détenues majoritairement par des personnes physiques ;
 
-◆ ne pas être cotées.
+- ne pas être cotées.
 
 Les SUIR doivent détenir au plus 30 % du capital des sociétés dans lesquelles elles investissent, et aucune fonction de direction ne peut être assurée par l’associé unique ou un membre de sa famille.
 
 Les SUIR répondant à ces critères bénéficiaient de deux dépenses fiscales, créées au début des années 2000 dans le but de favoriser le développement d’un écosystème de « business angels » en France :
 
-◆ elles sont exonérées d’IS jusqu’au terme du dixième exercice suivant celui de leur création (article 208 D du CGI) ;
+- elles sont exonérées d’IS jusqu’au terme du dixième exercice suivant celui de leur création (article 208 D du CGI) ;
 
-◆ les dividendes distribués sont exonérés d’IR (article 163 quinquies C bis du CGI).
+- les dividendes distribués sont exonérés d’IR (article 163 quinquies C bis du CGI).
 
 Comme le souligne un rapport parlementaire de 2018133, quatre ans après sa création, le législateur a constaté que le régime des SUIR n’avait pas réussi à convaincre les investisseurs. La loi n° 2008-776 du 4 août 2008 de modernisation de l’économie a modifié l’article 208 D du CGI afin de limiter le bénéfice de l’exonération de l’IS aux SUIR créées avant le 1er juillet 2008. Aussi, si les deux exonérations demeurent dans le projet de loi de finances initiale pour 2021, des distributions étant susceptibles d’intervenir plusieurs années après la réalisation du bénéfice134, ce régime de faveur s’éteint sur le flux à compter de 2019. Ces deux exonérations ne figurent ainsi plus dans l’annexe au projet de loi de finances pour 2022 « Voies et moyens », tome II.
 
@@ -1869,11 +1867,11 @@ D’après les données publiées dans le tome II de l’annexe « Voies et moye
 
 Les incitations fiscales en faveur de l’innovation en dehors de la mission interministérielle « Recherche et enseignement supérieur » sont de trois ordres :
 
-◆ une dépense fiscale rattachée à la mission « Économie » du budget général de l’État ;
+- une dépense fiscale rattachée à la mission « Économie » du budget général de l’État ;
 
-◆ deux incitations fiscales ne constituant pas des dépenses fiscales (exonération de cotisations sociales et régime d’amortissement spécifique) ;
+- deux incitations fiscales ne constituant pas des dépenses fiscales (exonération de cotisations sociales et régime d’amortissement spécifique) ;
 
-◆ quatre dispositifs liés à la fiscalité locale.
+- quatre dispositifs liés à la fiscalité locale.
 
 ##### 2.2.1. La déduction exceptionnelle en faveur de l’investissement des PME dans la robotique et la digitalisation industrielles
 
@@ -1883,19 +1881,19 @@ Ce dispositif est rattaché au programme 134 du budget général de l’État, c
 
 Il permet aux PME soumises à l’IS ou à l’IR selon un régime réel de déduire de leur résultat imposable une somme égale à 40 % de la valeur d’origine des biens inscrits à l’actif immobilisé, hors frais financiers, affectés à une activité industrielle, lorsque ces biens relèvent de l’une des catégories suivantes137 :
 
-◆ les équipements robotiques et cobotiques ;
+- les équipements robotiques et cobotiques ;
 
-◆ les équipements de fabrication additive ;
+- les équipements de fabrication additive ;
 
-◆ les logiciels utilisés pour des opérations de conception, de fabrication ou de transformation ;
+- les logiciels utilisés pour des opérations de conception, de fabrication ou de transformation ;
 
-◆ les machines intégrées destinées au calcul intensif ;
+- les machines intégrées destinées au calcul intensif ;
 
-◆ les capteurs physiques collectant des données sur le site de production de l’entreprise, sa chaîne de production ou son système transitique138 ;
+- les capteurs physiques collectant des données sur le site de production de l’entreprise, sa chaîne de production ou son système transitique138 ;
 
-◆ les machines de production à commande programmable ou numérique ;
+- les machines de production à commande programmable ou numérique ;
 
-◆ les équipements de réalité augmentée et de réalité virtuelle utilisés pour des opérations de conception, de fabrication ou de transformation.
+- les équipements de réalité augmentée et de réalité virtuelle utilisés pour des opérations de conception, de fabrication ou de transformation.
 
 [^135]: 135 Premier ministre, Service communication, 20 septembre 2018, « Présentation du plan d’action pour transformer notre industrie par le numérique ». 136 Assemblée nationale, amendement n° I-2184 (rect.), déposé le jeudi 11 octobre 2018. 137 Article 39 decies B du CGI ; « Guide du suramortissement exceptionnel en faveur des investissements de transformation numérique » édité en 2019 par la direction générale des entreprises (DGE). 138 Les systèmes transitiques sont les moyens et solutions mis en œuvre afin de répondre à un flux spécifique et organisé permettant une gestion et une traçabilité des opérations et traitements dans un atelier, une usine ou un centre de distribution logistique.
 
@@ -1904,11 +1902,11 @@ Il permet aux PME soumises à l’IS ou à l’IR selon un régime réel de déd
 
 Cette mesure bénéficie aux investissements réalisés entre le 1er janvier 2019 et le 31 décembre 2020 qui ont fait l’objet d’une commande ferme à compter du 20 septembre 2018. Elle bénéficie aussi aux investissements réalisés à compter du 1er janvier 2021 sous trois conditions :
 
-◆ que la commande ait été passée entre le 1er janvier 2019 et le 31 décembre 2020 ;
+- que la commande ait été passée entre le 1er janvier 2019 et le 31 décembre 2020 ;
 
-◆ qu’un acompte de 10 % minimum ait été versé au cours de cette période ;
+- qu’un acompte de 10 % minimum ait été versé au cours de cette période ;
 
-◆ que l’acquisition intervienne dans un délai de 24 mois à compter de la date de la commande.
+- que l’acquisition intervienne dans un délai de 24 mois à compter de la date de la commande.
 
 Pour ouvrir droit à la déduction, ces biens peuvent être acquis, fabriqués ou pris en location dans le cadre d’un contrat de crédit-bail ou d’un contrat de location avec option d’achat en 2019 ou 2020. La déduction est répartie linéairement sur la durée normale d’utilisation des biens.
 
@@ -1937,9 +1935,9 @@ L’assiette des rémunérations ouvrant droit aux exonérations est constituée
 
 Ces exonérations sociales font l’objet d’un double plafonnement introduit à l’article 175 de la loi de finances pour 2011 :
 
-◆ l’exonération s’applique sur la fraction des salaires inférieure à 4,5 fois le SMIC (soit 6 996 € en 2021) ;
+- l’exonération s’applique sur la fraction des salaires inférieure à 4,5 fois le SMIC (soit 6 996 € en 2021) ;
 
-◆ l’exonération totale ne peut dépasser cinq fois le plafond annuel de la sécurité sociale (fixé à 41 136 € en 2021, soit une exonération totale maximale de 205 680 €).
+- l’exonération totale ne peut dépasser cinq fois le plafond annuel de la sécurité sociale (fixé à 41 136 € en 2021, soit une exonération totale maximale de 205 680 €).
 
 En outre, les exonérations sociales des JEI ne sont pas cumulables, pour l’emploi d’un même salarié, avec une aide à l’emploi, une autre exonération totale ou partielle de cotisations sociales, ou l’application de taux spécifiques, d’assiettes ou de montants forfaitaires de cotisations, à l’exception de la déduction forfaitaire prévue à l’article L. 241-18 du code de la sécurité sociale.
 
@@ -1947,13 +1945,13 @@ En outre, les exonérations sociales des JEI ne sont pas cumulables, pour l’em
 
 L’éligibilité et le calcul des exonérations de cotisations sociales ont connu plusieurs modifications successives entre 2011 et 2015 :
 
-◆ 2011 : premier plafonnement des aides (4,5 fois le SMIC par salarié et trois fois le plafond de la sécurité sociale) et introduction d’une dégressivité des exonérations dans le temps (le taux d’exonération passait à 75 % la quatrième année, 50 % la cinquième année, 30 % la sixième année et 10 % la septième année) ;
+- 2011 : premier plafonnement des aides (4,5 fois le SMIC par salarié et trois fois le plafond de la sécurité sociale) et introduction d’une dégressivité des exonérations dans le temps (le taux d’exonération passait à 75 % la quatrième année, 50 % la cinquième année, 30 % la sixième année et 10 % la septième année) ;
 
-◆ 2012 : passage du plafond annuel de l’exonération à cinq fois le plafond de la sécurité sociale ;
+- 2012 : passage du plafond annuel de l’exonération à cinq fois le plafond de la sécurité sociale ;
 
-◆ 2014 : suppression de la dégressivité des exonérations et extension du périmètre des activités d’innovation éligibles ;
+- 2014 : suppression de la dégressivité des exonérations et extension du périmètre des activités d’innovation éligibles ;
 
-◆ 2015 : exclusion des employés consacrant moins de 50 % de leur temps à des activités de R&D de l’assiette du dispositif.
+- 2015 : exclusion des employés consacrant moins de 50 % de leur temps à des activités de R&D de l’assiette du dispositif.
 
 [^139]: 139 Projet de loi de finances initiale pour 2020, programme 192 « Recherche et enseignement supérieur en matière économique et industrielle », Justification au premier euro. 140 Article 131 de la loi n° 2003-1311 du 30 décembre 2003 de finances pour 2004 ; ACOSS, lettre circulaire n° 2015-0000048 du 20 octobre 2015, « Exonération applicable au titre des jeunes entreprises innovantes ».
 
@@ -2021,48 +2019,51 @@ Institué par l’article 15 de la loi de finances rectificative du 29 décembre
 
 Les investissements éligibles à l’amortissement sont les sommes versées pour la souscription en numéraire :
 
-◆ au capital des PME innovantes ;
+- au capital des PME innovantes ;
 
-◆ de parts ou d’actions de fonds communs de placement à risques (dont les FCPI), de fonds professionnels de capital investissement, de sociétés de libre partenariat ou de sociétés de capital-risque dont l’actif est constitué au moins à 70 % de titres, de parts ou d’actions de PME innovantes ;
+- de parts ou d’actions de fonds communs de placement à risques (dont les FCPI), de fonds professionnels de capital investissement, de sociétés de libre partenariat ou de sociétés de capital-risque dont l’actif est constitué au moins à 70 % de titres, de parts ou d’actions de PME innovantes ;
 
-◆ de parts ou d’actions de fonds ou sociétés présentant les mêmes caractéristiques qu’au point précédent et constitués sur le fondement d’un droit étranger situé dans un État membre de l’UE ou dans un autre État partie de l’EEE ayant signé avec la France une convention d’assistance administrative.
+- de parts ou d’actions de fonds ou sociétés présentant les mêmes caractéristiques qu’au point précédent et constitués sur le fondement d’un droit étranger situé dans un État membre de l’UE ou dans un autre État partie de l’EEE ayant signé avec la France une convention d’assistance administrative.
 
 Les PME innovantes sont les petites et moyennes entreprises telles que définies par le droit européen :
 
-◆ qui ont leur siège dans un État membre de l’UE ou dans un autre État partie à l’accord sur l’EE ayant conclu avec la France une convention d’assistance administrative ;
+- qui ont leur siège dans un État membre de l’UE ou dans un autre État partie à l’accord sur l’EE ayant conclu avec la France une convention d’assistance administrative ;
 
-◆ dont les titres ne sont pas admis aux négociations sur un marché réglementé français ou étranger ;
+- dont les titres ne sont pas admis aux négociations sur un marché réglementé français ou étranger ;
 
-◆ qui ne sont pas des entreprises en difficulté, au sens des lignes directrices communautaires concernant les aides d’État au sauvetage et à la restructuration d’entreprises en difficulté ;
+- qui ne sont pas des entreprises en difficulté, au sens des lignes directrices communautaires concernant les aides d’État au sauvetage et à la restructuration d’entreprises en difficulté ;
 
-◆ qui remplissent l’une des deux conditions mentionnées au c du 1° du I de l’article L. 214-30 du code monétaire et financier (article relatif au régime des FPCI) leur permettant d’être qualifiées d’entreprises innovantes : • la réalisation de dépenses de recherche au moins égales à 10 % des charges d’exploitation de l’un des trois exercices précédant celui au cours duquel intervient la souscription ;
+- qui remplissent l’une des deux conditions mentionnées au c du 1° du I de l’article L. 214-30 du code monétaire et financier (article relatif au régime des FPCI) leur permettant d’être qualifiées d’entreprises innovantes :
+- la réalisation de dépenses de recherche au moins égales à 10 % des charges d’exploitation de l’un des trois exercices précédant celui au cours duquel intervient la souscription ;
 
 [^143]: 143 Et codifié à l’article 217 octies du CGI.
 
 <!-- p. 65 -->
 <!-- pied-page: 59 -->
 
-• démontrer qu’elles développent ou développeront à l’avenir des produits, services ou procédés neufs ou substantiellement améliorés par rapport à l’état de la technique dans le secteur considéré, comprenant un risque d’échec technologique ou industriel ;
+- démontrer qu’elles développent ou développeront à l’avenir des produits, services ou procédés neufs ou substantiellement améliorés par rapport à l’état de la technique dans le secteur considéré, comprenant un risque d’échec technologique ou industriel ;
 
-◆ qui respectent l’une des deux conditions suivantes : • elles n’exercent leur activité sur aucun marché ; • elles exercent leur activité sur un marché, quel qu’il soit, depuis moins de dix ans après leur première vente commerciale.
+- qui respectent l’une des deux conditions suivantes :
+- elles n’exercent leur activité sur aucun marché ;
+- elles exercent leur activité sur un marché, quel qu’il soit, depuis moins de dix ans après leur première vente commerciale.
 
 Les sociétés bénéficiant de ce régime ne doivent pas détenir directement ou indirectement :
 
-◆ plus de 20 % du capital ou des droits de vote de la PME innovante ;
+- plus de 20 % du capital ou des droits de vote de la PME innovante ;
 
-◆ sauf exceptions précisées par le CGI, des titres, parts ou actions de la PME innovante pour lesquels elles n’ont pas pratiqué l’amortissement prévu au présent article ;
+- sauf exceptions précisées par le CGI, des titres, parts ou actions de la PME innovante pour lesquels elles n’ont pas pratiqué l’amortissement prévu au présent article ;
 
 Ce régime fait l’objet d’un encadrement spécifique :
 
-◆ lorsque des sociétés bénéficiant de ce régime sont liées, elles ne doivent pas détenir ensemble, directement ou indirectement, plus de 20 % du capital ou des droits de vote de la PME innovante ;
+- lorsque des sociétés bénéficiant de ce régime sont liées, elles ne doivent pas détenir ensemble, directement ou indirectement, plus de 20 % du capital ou des droits de vote de la PME innovante ;
 
-◆ la valeur des titres, des parts ou des actions détenus par les sociétés bénéficiant de ce régime qui peuvent faire l’objet de l’amortissement ne doit pas dépasser 1 % du total de l’actif de cette entreprise, sauf exceptions précisées par le CGI ;
+- la valeur des titres, des parts ou des actions détenus par les sociétés bénéficiant de ce régime qui peuvent faire l’objet de l’amortissement ne doit pas dépasser 1 % du total de l’actif de cette entreprise, sauf exceptions précisées par le CGI ;
 
-◆ les versements au titre des souscriptions en numéraire sont limitées à 15 M€ par entreprise bénéficiaire ;
+- les versements au titre des souscriptions en numéraire sont limitées à 15 M€ par entreprise bénéficiaire ;
 
-◆ l’investissement ne peut pas représenter plus de 20% du capital ou des droits de vote de la PME innovante.
+- l’investissement ne peut pas représenter plus de 20% du capital ou des droits de vote de la PME innovante.
 
-◆ l’avantage est remis en cause si les titres ne sont pas détenus pendant au moins deux ans.
+- l’avantage est remis en cause si les titres ne sont pas détenus pendant au moins deux ans.
 
 Deux champs relatifs à cet amortissement sont prévus dans les déclarations de résultat que doivent déposer les entreprises à l’IS. Une première case qui doit être complétée du montant de l’amortissement pratiqué par l’entreprise ayant souscrit au capital de la PME innovante, et une seconde qui doit être complétée par la PME innovante du montant de l’investissement dont elle a bénéficié et qui a donné lieu à amortissement chez l’investisseur.
 
@@ -2092,9 +2093,9 @@ La mission a identifié quatre incitations fiscales en faveur de l’innovation 
 
 Comme indiqué dans la section 2.1.5 du présent rapport, les « Jeunes entreprises innovantes » (JEI) bénéficient d’exonérations de fiscalité locale, dans les conditions suivantes :
 
-◆ les communes et leurs établissements publics de coopération intercommunale (EPCI) dotés d’une fiscalité propre peuvent, par délibération, exonérer de taxe foncière sur les propriétés bâties (TFPB) pour une durée de sept ans les immeubles appartenant à une JEI144 ;
+- les communes et leurs établissements publics de coopération intercommunale (EPCI) dotés d’une fiscalité propre peuvent, par délibération, exonérer de taxe foncière sur les propriétés bâties (TFPB) pour une durée de sept ans les immeubles appartenant à une JEI144 ;
 
-◆ les communes et leurs EPCI dotés d’une fiscalité propre peuvent, par délibération, exonérer de cotisation foncière des entreprises (CFE) pour une durée de sept ans les JEI. L’exonération porte sur la totalité de la part revenant à chaque commune ou EPCI doté d’une fiscalité propre145.
+- les communes et leurs EPCI dotés d’une fiscalité propre peuvent, par délibération, exonérer de cotisation foncière des entreprises (CFE) pour une durée de sept ans les JEI. L’exonération porte sur la totalité de la part revenant à chaque commune ou EPCI doté d’une fiscalité propre145.
 
 Les exonérations dont bénéficient les JEI sont accordées dans le respect du règlement européen d’exemption par catégorie de minimis, qui limite à 200 000 € sur trois exercices consécutifs le montant des aides publiques accordées.
 
@@ -2490,11 +2491,11 @@ Source : Commission européenne, 2020, « Tax Policies in the European Union : 2
 
 Les développements suivants présentent les incitations fiscales en faveur de l’innovation de six pays de l’OCDE, choisis pour les trois raisons suivantes :
 
-◆ ils présentent un haut niveau de dépenses en R&D et possèdent un système d’innovation à la frontière technologique (États-Unis, Corée du Sud, Israël, Allemagne, Royaume-Uni) ;
+- ils présentent un haut niveau de dépenses en R&D et possèdent un système d’innovation à la frontière technologique (États-Unis, Corée du Sud, Israël, Allemagne, Royaume-Uni) ;
 
-◆ ils proposent plusieurs incitations fiscales liées à l’innovation (Royaume-Uni, Canada, États-Unis, Corée du Sud) ;
+- ils proposent plusieurs incitations fiscales liées à l’innovation (Royaume-Uni, Canada, États-Unis, Corée du Sud) ;
 
-◆ ils constituent des repères usuels pour la France dans les comparaisons internationales et des concurrents pour attirer les activités de R&D (Allemagne, Royaume-Uni).
+- ils constituent des repères usuels pour la France dans les comparaisons internationales et des concurrents pour attirer les activités de R&D (Allemagne, Royaume-Uni).
 
 L’Annexe III du présent rapport précise plus en détail ces éléments de comparaison, tels que communiqués à la mission par les services économiques de la direction générale du Trésor.
 
@@ -2502,11 +2503,11 @@ Parmi ces six pays et la France, la France et le Royaume-Uni ont significativeme
 
 Trois principaux constats ressortent de cet exercice de comparaison :
 
-◆ les incitations fiscales à l’innovation varient en termes d’intensité : le Royaume-Uni et le Canada, ont, comme la France, des dispositifs généreux en faveur des grandes entreprises ; d’autres, comme la Corée du Sud et l’Allemagne, ciblent davantage les PME ;
+- les incitations fiscales à l’innovation varient en termes d’intensité : le Royaume-Uni et le Canada, ont, comme la France, des dispositifs généreux en faveur des grandes entreprises ; d’autres, comme la Corée du Sud et l’Allemagne, ciblent davantage les PME ;
 
-◆ les dynamiques ne sont pas homogènes : la France et le Royaume-Uni ont significativement augmenté les montants de leurs incitations fiscales à la R&D (cf. graphique 15), passant de 0,04 point de PIB en 2000 à 0,29 point en 2017 pour la France, et de 0,01 point en 2000 à 0,25 point en 2018 pour le Royaume-Uni. Le Canada a plutôt resserré ses soutiens fiscaux (de 0,19 point en 2000 à 0,12 point en 2018), et les États-Unis se sont maintenus à un niveau bas (0,08 point en 2016). L’Allemagne n’a, quant à elle, instauré un dispositif fiscal de soutien à la R&D qu’en 2020, ce qui devrait se traduire par une hausse lorsque les données correspondantes seront disponibles ;
+- les dynamiques ne sont pas homogènes : la France et le Royaume-Uni ont significativement augmenté les montants de leurs incitations fiscales à la R&D (cf. graphique 15), passant de 0,04 point de PIB en 2000 à 0,29 point en 2017 pour la France, et de 0,01 point en 2000 à 0,25 point en 2018 pour le Royaume-Uni. Le Canada a plutôt resserré ses soutiens fiscaux (de 0,19 point en 2000 à 0,12 point en 2018), et les États-Unis se sont maintenus à un niveau bas (0,08 point en 2016). L’Allemagne n’a, quant à elle, instauré un dispositif fiscal de soutien à la R&D qu’en 2020, ce qui devrait se traduire par une hausse lorsque les données correspondantes seront disponibles ;
 
-◆ la conception des dispositifs varie : les États-Unis ont conservé un crédit d’impôt fondé sur l’accroissement du volume de dépenses en R&D, tel que la France en disposait avant la réforme du CIR de 2008. La Corée du Sud applique des taux de crédits d’impôt différents en fonction des secteurs, ceux considérés comme stratégiques bénéficiant d’un taux plus élevé. Israël dispose de crédits d’impôts spécifiques pour les sociétés exportatrices adaptés à une petite économie ouverte.
+- la conception des dispositifs varie : les États-Unis ont conservé un crédit d’impôt fondé sur l’accroissement du volume de dépenses en R&D, tel que la France en disposait avant la réforme du CIR de 2008. La Corée du Sud applique des taux de crédits d’impôt différents en fonction des secteurs, ceux considérés comme stratégiques bénéficiant d’un taux plus élevé. Israël dispose de crédits d’impôts spécifiques pour les sociétés exportatrices adaptés à une petite économie ouverte.
 
 <!-- p. 76 -->
 <!-- pied-page: 70 -->
@@ -2579,7 +2580,7 @@ Le soutien total aux dépenses de R&D représentait 4,8 Md CAD (3,3 Md€) en 20
 
 Piloté par l’Agence du revenu du Canada (ARC), le programme RS&DE constitue le seul dispositif de soutien fiscal à l’innovation au niveau fédéral. Le montant total du programme s’est élevé à 2,9 Md CAD (1,9 Md€) en 2018, pour 20 000 demandeurs. Il se divise en plusieurs incitations fiscales distinctes, dont les deux volets principaux sont présentés ici.
 
-◆ Le crédit d’impôt à l’investissement (CII)
+- Le crédit d’impôt à l’investissement (CII)
 
 Le premier volet est un crédit d’impôt assis sur le volume des dépenses des opérations de R&D telles que définies par le « Manuel de Frascati ». Ce taux vient réduire l’IS des entreprises établies au Canada, dont le taux combiné calculé par l’OCDE, comprenant à la fois le taux national et les taux des différents provinces et territoires, s’élève à 27 %164.
 
@@ -2589,7 +2590,7 @@ Un taux amélioré de 35 %, réservé aux sociétés privées sous contrôle can
 
 Enfin, les particuliers et les fiducies166 bénéficient également d’un taux de 15 %, mais leur créance est remboursable à 40 %.
 
-◆ La déduction des dépenses de R&D du résultat imposable
+- La déduction des dépenses de R&D du résultat imposable
 
 La plupart des dépenses courantes des entreprises liées au programme RS&DE, comme les traitements et salaires, les matériaux, les frais généraux et les contrats, peuvent être déduites du résultat imposable.
 
@@ -2602,11 +2603,11 @@ La plupart des dépenses courantes des entreprises liées au programme RS&DE, co
 
 La quasi-totalité des dix provinces et des trois territoires167 canadiens proposent également des incitations fiscales. Celles-ci représentaient 30 % de l’aide fiscale totale à l’innovation en 2018. La définition des dépenses éligibles et les critères d’admissibilités sont généralement les mêmes que pour le RS&DE. La province de l’Ontario, où 39 % du PIB canadien était concentré en 2017, propose ainsi trois dispositifs :
 
-◆ un crédit d’impôt assis sur les dépenses d’innovation au taux de 8 % ;
+- un crédit d’impôt assis sur les dépenses d’innovation au taux de 8 % ;
 
-◆ un crédit d’impôt assis sur les dépenses de recherches réalisées en partenariat avec les instituts de recherche éligibles au taux de 20 % ;
+- un crédit d’impôt assis sur les dépenses de recherches réalisées en partenariat avec les instituts de recherche éligibles au taux de 20 % ;
 
-◆ un crédit d’impôt assis sur les dépenses de R&D au taux de 3,5 %.
+- un crédit d’impôt assis sur les dépenses de R&D au taux de 3,5 %.
 
 ##### 3.3.3. La Corée du Sud utilise les crédits d’impôt pour favoriser les PME et les secteurs stratégiques
 
@@ -2622,22 +2623,22 @@ La Corée du Sud constitue le quatrième pays de l’OCDE en termes de soutien p
 
 Les mécanismes fiscaux peuvent être répartis en quatre catégories selon leur objectif principal :
 
-◆ le soutien aux dépenses de R&D ;
+- le soutien aux dépenses de R&D ;
 
-◆ le soutien aux acquisitions d’actifs matériels et immatériels ;
+- le soutien aux acquisitions d’actifs matériels et immatériels ;
 
-◆ le soutien à la commercialisation des technologies ;
+- le soutien à la commercialisation des technologies ;
 
 [^167]: 167 Seuls le Nunavut, les Territoires du Nord-Ouest et l’Île-du-Prince-Édouard, peu peuplés, ne proposent aucune incitation fiscale à l’innovation. 168 DG Trésor, septembre 2019, Comparaison internationale des politiques industrielles et d’innovation.
 
 <!-- p. 80 -->
 <!-- pied-page: 74 -->
 
-◆ le soutien à l’utilisation de la main-d’œuvre qualifiée.
+- le soutien à l’utilisation de la main-d’œuvre qualifiée.
 
 Les deux crédits d’impôts appartenant à la première catégorie représentent la majorité des montants concernés.
 
-◆ Le « Tax Credits for Research and Human Resources Development Expenses »
+- Le « Tax Credits for Research and Human Resources Development Expenses »
 
 Créé en 1981 par la Restriction of Special Taxation Act, ce crédit d’impôt est assis sur les dépenses de R&D et de ressources humaines. Il représente 88 % du total des avantages fiscaux en faveur de la R&D, soit 2,3 Md$ (2 Md$ en 2019). Cette mesure applique un taux préférentiel aux investissements en R&D, par rapport à un taux d’IS combiné de 27,5 %169. Le taux préférentiel appliqué n’est pas unique, mais modulé en fonction de la taille et des secteurs d’activité (cf. tableau 26).
 
@@ -2655,7 +2656,7 @@ Source : DG Trésor, 2021 ; ministère coréen des finances.
 
 Les « technologies en nouvelle croissance ou originales » sont définies dans le décret d’application du Restriction of Special Taxation Act. Cette catégorie s’est élargie au cours des années 2010. Quant aux « technologies stratégiques nationales », elles constituent une nouvelle catégorie créée de manière expérimentale en juillet 2021, regroupant 65 technologies centrées sur les semi-conducteurs, les batteries et les vaccins.
 
-◆ L’« Integrated investment tax credit »
+- L’« Integrated investment tax credit »
 
 Ce crédit d’impôt a été mis en place en 2021 en fusionnant plusieurs mécanismes préexistants. Il concerne l’achat d’actifs matériels et immatériels dirigés vers la recherche et l’innovation, mais également l’achat d’actifs à usages plus variés concernant la formation professionnelle, la conservation d’énergie ou la protection de l’environnement. Le montant total de ces mécanismes représentait 529 M€ en 2020. Ce montant devrait doubler en 2021 pour attendre 1,1 Md€. De la même manière, le taux de ce crédit d’impôt dépend de la taille et du secteur d’activité des entreprises (cf. tableau 27).
 
@@ -2707,7 +2708,7 @@ Le CI-R&D a été institué en 1981 par l’Economic Recovery Tax Act (ERTA). Pr
 
 Ce crédit d’impôt se divise lui-même en trois sous-mesures cumulables, aux modes de calcul distincts : les crédits d’impôt ordinaire, énergétique et fondamental.
 
-◆ Le crédit d’impôt ordinaire
+- Le crédit d’impôt ordinaire
 
 Cette mesure consiste en un crédit d’impôt incrémental assis sur la dépense de R&D dépassant un certain seuil, le « montant de base » (base amount). Ce montant de base est défini comme le montant que l’entreprise aurait dépensé en R&D sans incitation fiscale. Il ne peut être inférieur à 50 % de la dépense annuelle de R&D. La créance correspond à 20 % de la différence entre la dépense de R&D réalisée au cours de l’exercice et le montant de base. Ce taux peut être ramené à 15,8 % si le contribuable choisit de déduire l’ensemble de sa dépense au titre de la même année.
 
@@ -2717,11 +2718,11 @@ Enfin, les PME peuvent utiliser leur crédit d’impôt à hauteur de 250 000 $ 
 
 Dans un rapport du 6 novembre 2009 sur le crédit d’impôt ordinaire, le Government accounting office (GAO) concluait à des effets d’aubaine causés par un mode de désignation des dépenses éligibles largement favorable aux entreprises établies. Ce rapport soulignait par ailleurs le caractère trop peu incitatif de l’alternative simplifiée. Le GAO avait alors recommandé de supprimer le crédit d’impôt ordinaire et de moderniser l’alternative simplifiée en la rendant plus incitative à l’augmentation de la dépense de R&D. Ces recommandations n’ont pas été suivies par le Congrès. En revanche, des évaluations ultérieures ont souligné l’effet positif de ce crédit d’impôt sur les dépenses de R&D : un crédit d’impôt de 10 % aurait entraîné une augmentation de la dépense de R&D d’environ 20 %.
 
-◆ Le CI-R&D énergétique
+- Le CI-R&D énergétique
 
 Les contribuables ont la possibilité d’effectuer des versements à certains organismes chargés de recherches d’intérêt public en matière énergétique définis dans l’Internal revenue code. Elles peuvent alors déduire de leur IS 20 % du montant de ces versements. Le CI-R&D constitue ainsi la seule incitation fiscale en faveur de l’innovation de niveau fédéral assise sur le volume des dépenses considéré dans sa totalité et non selon un mode incrémental.
 
-◆ Le CI-R&D fondamental
+- Le CI-R&D fondamental
 
 Créé en 1986 lors de la première prorogation du CI-R&D, ce crédit d’impôt vise à inciter à la collaboration entre la recherche publique et le secteur privé. Son taux correspond à 20 % des dépenses dépassant un certain seuil, effectuées au profit des universités ou d’organismes scientifiques à but non lucratif en faveur de recherches originales faisant avancer la connaissance scientifique sans objectif commercial. Ici aussi, le seuil est censé refléter la dépense qui aurait été réalisée par les entreprises sans aide publique. Les modalités de calcul du seuil sont différentes du crédit d’impôt ordinaire.
 
@@ -2738,9 +2739,9 @@ Les États-Unis disposent de plus d’un système de « patent box ». Les bén�
 
 Si la gouvernance de la recherche a principalement lieu au niveau fédéral, 36 des 51 États fédérés ont également mis en place un ou plusieurs crédits d’impôt en faveur de la recherche ou de l’innovation. Si ces crédits d’impôts sont souvent construits sur le même modèle que le crédit d’impôt ordinaire, certains s’en écartent assez substantiellement. Ainsi :
 
-◆ la Californie propose un crédit d’impôt assis sur le volume de dépenses de R&D au taux fixe de 15 %, dont la créance est indéfiniment reportable sur les années suivantes ;
+- la Californie propose un crédit d’impôt assis sur le volume de dépenses de R&D au taux fixe de 15 %, dont la créance est indéfiniment reportable sur les années suivantes ;
 
-◆ le Massachussetts a également mis en place un crédit d’impôt assis sur le volume de dépenses de R&D au taux de 15 % (10 % en cas d’externalisation), dont la créance est reportable sur 15 ans.
+- le Massachussetts a également mis en place un crédit d’impôt assis sur le volume de dépenses de R&D au taux de 15 % (10 % en cas d’externalisation), dont la créance est reportable sur 15 ans.
 
 ##### 3.3.5. Les incitations fiscales israéliennes prennent place dans une politique volontariste en faveur des startups
 
@@ -2763,21 +2764,21 @@ Les incitations fiscales à la R&D existent en Israël depuis 1959 avec la loi s
 
 Sont ici présentés les cinq principaux dispositifs de soutien fiscal israéliens. Contrairement aux mesures mises en place dans la plupart des autres pays de l’OCDE, aucun de ces dispositifs fiscaux ne cible de manière prioritaire les PME, ce soutien passant surtout par les subventions publiques accordées aux startups. Le comité national de l’économie, organisme de conseil placé auprès du Premier ministre, recommandait toutefois en 2018 de réformer les dispositifs d’incitations fiscales pour les rendre plus favorables aux PME.
 
-◆ La déduction des dépenses de R&D de l’impôt sur les sociétés
+- La déduction des dépenses de R&D de l’impôt sur les sociétés
 
 Les contribuables qui investissent dans des activités de R&D peuvent déduire ces coûts de leur résultat imposable. Les dépenses éligibles comprennent à la fois les dépenses courantes en R&D et les dépenses en capital.
 
-◆ Le statut de « Prefered Technological Enterprise » (PTE)
+- Le statut de « Prefered Technological Enterprise » (PTE)
 
 Les sociétés industrielles, y compris les sociétés créatrices de logiciels, qui exportent au moins 25 % de leur chiffre d’affaires vers un marché de plus de 15 M de personnes, sont éligibles à ce statut. Elles bénéficient alors de taux d’IS préférentiels différenciés en fonction de leurs zones géographiques d’installation. Les entreprises situées en zone prioritaire de type A (Galilée du Nord, Golan, désert du Néguev, Jérusalem175) bénéficient d’un taux de 7,5 %. Les autres PTE bénéficient d’un taux de 12,5 %. Le taux de droit commun s’élève quant à lui à 23 %.
 
-◆ Le statut de « Special Prefered Technological Enterprise » (SPTE)
+- Le statut de « Special Prefered Technological Enterprise » (SPTE)
 
 Les sociétés multinationales dont le chiffre d’affaires dépasse 10 Md NIS (2,5 Md€), et dont les exportations constituent plus de 25 % de leurs revenus, bénéficient d’un taux préférentiel d’IS de 6 %. Les dividendes distribués par une SPTE bénéficient également d’un taux préférentiel de 20 % pour les ressortissants israéliens et de 4 % pour les non israéliens non-résidents (au lieu de 23 %).
 
 La reconnaissance du statut de PTE ou de SPTE requiert d’obtenir l’aval de la National Authority for Technological Innovation (NATI). Celle-ci vérifie que les entreprises respectent des critères de dépense en R&D (7 % du revenu ou au moins 18 M€), de nombre d’emplois en R&D (au moins 200 ou 20 % de la main d’œuvre) ou encore de croissance (augmentation des effectifs d’au moins 25 % au cours des trois dernières années).
 
-◆ La « Angel’s law » ou « loi sur les arrangements économiques »
+- La « Angel’s law » ou « loi sur les arrangements économiques »
 
 Cette loi de 2010, revue en 2016, accorde des avantages fiscaux aux investisseurs individuels qui investissent dans les jeunes entreprises qui consacrent au moins 70 % de leurs dépenses à la R&D. L’avantage fiscal est limité à une période de trois ans et à 5 M NIS par société (1,3 M€). Les entreprises doivent aussi recevoir l’aval de la NATI. La révision de 2016 permet également aux entreprises contribuables en Israël qui investissent dans une autre société israélienne spécialisée en R&D d’amortir leur investissement sur une période de cinq ans sous certaines conditions.
 
@@ -2788,7 +2789,7 @@ Cette loi n’est pas encore entrée en application. Sa mise en œuvre n’est p
 <!-- p. 85 -->
 <!-- pied-page: 79 -->
 
-◆ Le système de « Patent box »
+- Le système de « Patent box »
 
 Depuis le Patent Act de 1967, les bénéfices provenant des titres de propriété intellectuelle et des logiciels sont imposés à des taux préférentiels variant de 5 % à 16 % en fonction des catégories de titre, au lieu du taux statutaire de 23 %.
 
@@ -2811,7 +2812,7 @@ Sont présentées ci-dessous les trois principales incitations fiscales visant r
 <!-- p. 86 -->
 <!-- pied-page: 80 -->
 
-◆ Le « Corporate Tax Credit for Research & Development » à destination des PME
+- Le « Corporate Tax Credit for Research & Development » à destination des PME
 
 Les PME sont ici définies comme les entreprises comptant moins de 500 employés et réalisant un chiffre d’affaires inférieur à 100 M€. Elles bénéficient d’un suramortissement à hauteur de 130 % des dépenses en R&D (125 % jusqu’en 2015), cumulable avec l’amortissement de 100 % applicable aux investissements des PME (soit un suramortissement total de 230 %). Les entreprises déficitaires peuvent quant à elles bénéficier d’un crédit d’impôt correspondant à 14,5 % de leurs pertes.
 
@@ -2819,13 +2820,13 @@ Les dépenses éligibles sont les dépenses de personnels, l’achat de logiciel
 
 Ce dispositif a coûté 2,7 Md£ pour les années 2018 et 2019.
 
-◆ Le « Research Development Expenditure Credit » (RDEC) à destination des grandes entreprises
+- Le « Research Development Expenditure Credit » (RDEC) à destination des grandes entreprises
 
 Ce crédit d’impôt a remplacé le « Large Company Scheme » en 2013. Il est destiné aux grandes entreprises définies au sens du droit européen, ainsi qu’aux PME qui ne peuvent prétendre au suramortissement précédent. Il porte sur les coûts de personnel et les dépenses de sous-traitance versées à des organismes de recherches, des établissements d’éducation supérieure et des ONG listés par un décret d’application. Le taux correspond à 13 % des dépenses de R&D ainsi définies. Ce taux a progressivement augmenté au cours des dernières années : il était de 11 % en 2017 puis de 12 % entre 2018 et 2020.
 
 Le RDEC a coûté 2,2 Md£ en 2018-2019 pour 7 105 demandes. La dernière évaluation par le Her Majesty’s Revenue and Customs (HMRC) réalisée en 2020 fait état d’un ratio d’additionnalité de 2,4 à 2,7.
 
-◆ Le « Patent Box Scheme »
+- Le « Patent Box Scheme »
 
 Le taux d’IS est réduit à 10 % pour les bénéfices réalisés sur des inventions dont l’entreprise possède le brevet, au lieu du taux de droit commun de 19 %.
 
@@ -2912,16 +2913,16 @@ Si une première étude187 a montré un effet positif du CIR sur la productivit�
 
 Les principaux résultats sont les suivants :
 
-◆ concernant les variables d’innovation, le recours au CIR a un impact sur l’augmentation du nombre d’ingénieurs, mais pas sur leur part dans la masse salariale, ce qui revient à dire que le volume global d’effectifs employés par les entreprises bénéficiant du CIR augmente sous l’effet de la réforme mais pas leur intensité en R&D. En outre, l’étude ne constate pas une hausse significative du nombre de brevets déposés ;
+- concernant les variables d’innovation, le recours au CIR a un impact sur l’augmentation du nombre d’ingénieurs, mais pas sur leur part dans la masse salariale, ce qui revient à dire que le volume global d’effectifs employés par les entreprises bénéficiant du CIR augmente sous l’effet de la réforme mais pas leur intensité en R&D. En outre, l’étude ne constate pas une hausse significative du nombre de brevets déposés ;
 
-◆ concernant les variables d’activité, le recours au CIR n’a pas d’impact sur la valeur ajoutée et sur l’investissement, sauf l’investissement incorporel (acquisition de brevets, de logiciels : + 0,4 %). Il a en revanche un impact important sur la part des salaires dans la valeur ajoutée et sur le chiffre d’affaires (+15 %) ;
+- concernant les variables d’activité, le recours au CIR n’a pas d’impact sur la valeur ajoutée et sur l’investissement, sauf l’investissement incorporel (acquisition de brevets, de logiciels : + 0,4 %). Il a en revanche un impact important sur la part des salaires dans la valeur ajoutée et sur le chiffre d’affaires (+15 %) ;
 
 [^187]: 187 Lopez et Mairesse, 2018, « Impacts du CIR sur les principaux indicateurs d’innovation des enquêtes CIS et la productivité des entreprises ». 188 L. Bach et al., 2021, « Les impacts du crédit d’impôt recherche sur la performance économique des entreprises », Rapport IPP n° 33.
 
 <!-- p. 91 -->
 <!-- pied-page: 85 -->
 
-◆ ces effets positifs constatés sur les variables d’innovation comme sur les variables d’activité ne concernent que les PME.
+- ces effets positifs constatés sur les variables d’innovation comme sur les variables d’activité ne concernent que les PME.
 
 Les auteurs de l’étude expliquent ces résultats par l’aide que constitue le CIR pour desserrer les contraintes financières qui empêchent les PME d’investir dans la R&D. En effet, l’investissement dans l’innovation est souvent difficile à financer pour ce type d’entreprises car il comporte une part de risque élevé et, contrairement à un investissement corporel, n’associe pas de collatéral. Les ETI et les grandes entreprises ne faisant pas face à ces contraintes de liquidité, la réforme du CIR de 2008, qui a pourtant significativement augmenté le volume de leur créance de CIR, n’aurait pas eu d’effet sur leur capacité à innover ni sur leurs variables d’activité. Leur trajectoire d’innovation s’expliquerait davantage par leurs choix stratégiques pour faire face à la concurrence ou développer de nouveaux marchés que par un accroissement des aides fiscales.
 
@@ -2978,16 +2979,16 @@ Deux composantes de l’assiette du CIR, les dépenses relatives aux brevets, à
 
 En premier lieu, l’inclusion dans l’assiette du CIR des dépenses de gestion des brevets, de veille technologique et de normalisation, qui représentaient respectivement 2,8 %, 0,3 % et 0,1 % de la créance en 2019, peut être remise en question. Outre qu’elles ne constituent pas des dépenses de R&D au sens du « Manuel de Frascati » de l’OCDE, elles sont susceptibles d’effets d’aubaine. Il existe par ailleurs d’autres instruments plus efficaces pour soutenir ces activités, comme l’a déjà souligné la Cour des comptes198 :
 
-◆ les dépenses de gestion des brevets, qui comprennent les dotations aux amortissements des brevets ainsi que leurs frais de dépôt, de maintenance, de défense et d’assurance, sont réalisées à un moment où l’innovation est très proche du marché, de sorte qu’une forte présomption existe qu’elles seraient réalisées même sans le bénéfice du CIR. Selon la direction générale du Trésor, le soutien public par la prise en charge des coûts de dépôt des brevets, d’une part, et de défense des brevets, d’autre part, n’apparaît pas efficace pour conduire à une meilleure protection des innovations des entreprises. Enfin, des dispositifs de soutien mis en place par Bpifrance199 et l’Institut national de la propriété intellectuelle (INPI)200 existent pour aider les PME qui auraient des difficultés à déposer des brevets en raison du coût de ce dépôt ;
+- les dépenses de gestion des brevets, qui comprennent les dotations aux amortissements des brevets ainsi que leurs frais de dépôt, de maintenance, de défense et d’assurance, sont réalisées à un moment où l’innovation est très proche du marché, de sorte qu’une forte présomption existe qu’elles seraient réalisées même sans le bénéfice du CIR. Selon la direction générale du Trésor, le soutien public par la prise en charge des coûts de dépôt des brevets, d’une part, et de défense des brevets, d’autre part, n’apparaît pas efficace pour conduire à une meilleure protection des innovations des entreprises. Enfin, des dispositifs de soutien mis en place par Bpifrance199 et l’Institut national de la propriété intellectuelle (INPI)200 existent pour aider les PME qui auraient des difficultés à déposer des brevets en raison du coût de ce dépôt ;
 
-◆ les dépenses de veille technologique, qui concernent pour l’essentiel des frais de participation à des conférences scientifiques selon le MESRI, peuvent également être regardées comme entraînant un fort effet d’aubaine puisqu’une entreprise ayant une démarche d’innovation a déjà intérêt à investir dans de ce type de veille technologique ;
+- les dépenses de veille technologique, qui concernent pour l’essentiel des frais de participation à des conférences scientifiques selon le MESRI, peuvent également être regardées comme entraînant un fort effet d’aubaine puisqu’une entreprise ayant une démarche d’innovation a déjà intérêt à investir dans de ce type de veille technologique ;
 
 [^198]: 198 Cour des comptes, 2013, « L’évolution et les conditions de maîtrise du crédit d’impôt en faveur de la recherche ». 199 Bpifrance propose une aide pour le développement de l’innovation, qui finance, par le biais d’avances remboursables ou de prêts, le dépôt et l’extension de brevet pour les PME, ou encore la prestation technologique réseau « 1er INPIbrevet », qui finance subvention jusqu’à 80 % des coûts engagés par des TPE et PME n’ayant jamais déposé de brevet pour le recours à un spécialiste pour un dépôt de brevet. 200 L’INPI octroie 50 % de réduction sur ses principales redevances de procédure et de maintien en vigueur des brevets, pour favoriser l’innovation au sein des « petites entités ». Cela concerne les PME de moins de 1 000 salariés, dont le capital n’est pas détenu à plus de 25 % par une entité ne remplissant pas ces premières conditions.
 
 <!-- p. 95 -->
 <!-- pied-page: 89 -->
 
-◆ les dépenses de normalisation, qui couvrent la participation aux réunions officielles des organismes de normalisation chargés d’élaborer les normes françaises, européennes et mondiales, sont susceptibles d’un effet d’aubaine, dans la mesure où elles sont concentrées sur des grands groupes201 qui auraient effectué cette dépense sans le CIR. En outre, les PME bénéficient déjà d’une aide financière pour la participation aux travaux de normalisation européens ou internationaux, distribuée par la direction générale des entreprises (DGE).
+- les dépenses de normalisation, qui couvrent la participation aux réunions officielles des organismes de normalisation chargés d’élaborer les normes françaises, européennes et mondiales, sont susceptibles d’un effet d’aubaine, dans la mesure où elles sont concentrées sur des grands groupes201 qui auraient effectué cette dépense sans le CIR. En outre, les PME bénéficient déjà d’une aide financière pour la participation aux travaux de normalisation européens ou internationaux, distribuée par la direction générale des entreprises (DGE).
 
 En second lieu, le doublement de l’assiette des dépenses relatives à l’embauche de jeunes docteurs (1 % de la créance du CIR) suscite une double critique. Il aboutit, d’une part, à ce que le crédit d’impôt excède la rémunération du docteur, comme l’a déjà souligné la Cour des comptes202. D’autre part, il n’a pas démontré son efficacité pour inciter à l’embauche des doctorants. Une évaluation spécifique réalisée pour le compte de France Stratégie203 conclut en effet à une efficacité très faible de ce dispositif : s’il permet de raccourcir la durée d’accès au contrat à durée indéterminée (CDI) des docteurs spécialisés dans l’ingénierie dans la R&D, uniquement dans les PME, il n’augmente pas le taux d’accès à l’emploi dans la R&D trois ans après la thèse. En outre, les effets sont concentrés sur les docteurs-ingénieurs, lesquels rencontrent peu de difficultés d’insertion. Enfin, le dispositif n’a pas d’effet sur le salaire des doctorants, la qualité des emplois s’étant même légèrement dégradée. La direction générale du Trésor souligne quant à elle que le soutien à l’emploi des jeunes docteurs pourrait passer de manière plus efficace par le développement des bourses Cifre. Les études économiques204 indiquent enfin que les doctorants ne souffrent pas d’inégalités de recrutement ou de salaire par rapport aux ingénieurs à ancienneté égale, mais que leurs difficultés d’insertion dans certaines spécialités résulte d’une inadéquation entre l’offre de doctorat et la demande des entreprises, ce qui appelle une réponse davantage liée à la politique d’enseignement supérieur qu’à des dispositifs fiscaux.
 
@@ -3032,13 +3033,13 @@ Arrêt du 19 décembre 2018 dans l’affaire C-374/17, Finanzamt B v A-Brauerei 
 
 Compte tenu des enjeux budgétaires qui s’y attachent, le contrôle du CIR revêt une importance particulière tant pour l’administration que pour les entreprises. Sans prétendre évaluer le contrôle du CIR avec exhaustivité, ce qui a été récemment réalisé dans le cadre d’un rapport d’audit interne de la direction générale des finances publiques (DGFiP)208 en 2019, la mission relève néanmoins les points suivants.
 
-◆ Le taux de couverture des contrôles apparaît suffisant
+- Le taux de couverture des contrôles apparaît suffisant
 
 Le nombre de rectifications du CIR rapporté au nombre de bénéficiaires du CIR était de l’ordre de 4 % en 2019 (858 rectifications pour 22 585 bénéficiaires en 2019) ; à titre de comparaison, ce même ratio était de l’ordre de 0,05 % pour le crédit d’impôt pour la compétitivité et l’emploi (CICE) en 2018 (586 rectifications pour près de 1 200 000 bénéficiaires).
 
 Le rapport d’audit interne de la DGFiP209 de 2019 portant sur le contrôle du CIR indiquait, ainsi, que les rappels de CIR sont de bonne qualité et de montants élevés (le montant moyen rappelé étant de 60 000 €, soit davantage que la moyenne globale par dossier tous rappels confondus, qui s’élevait à 57 000 €), invitant à maintenir les contrôles en direction locale à leur niveau actuel. Il notait par ailleurs que ces rappels sont rarement pénalisés, le manquement délibéré étant difficile à établir s’agissant du CIR, sauf cas flagrant de fraude.
 
-◆ Le suivi des contrôles va être amélioré
+- Le suivi des contrôles va être amélioré
 
 Les modalités de suivi des contrôles ne permettent à ce stade que de quantifier le nombre de contrôles ayant donné lieu à une rectification, mais cette situation devrait être amenée à évoluer à compter de mai 2022 (cf. encadré 7).
 
@@ -3050,7 +3051,7 @@ Reprenant les fonctionnalités de l’application Alpage, notamment, le module P
 
 Source : DGFiP.
 
-◆ Le CIR est désormais un élément de programmation des contrôles
+- Le CIR est désormais un élément de programmation des contrôles
 
 Le rapport de la sénatrice Mme Brigitte Gonthier-Maurin de 2015 sur le CIR210 soulignait que les contrôles fiscaux « sont rarement spécifiques au CIR », relevant que celui-ci n’est pas un élément de la programmation des contrôles et qu’il est contrôlé de manière incidente, à l’occasion des contrôles ouverts à partir d’autres déterminants.
 
@@ -3061,15 +3062,15 @@ Le rapport de la sénatrice Mme Brigitte Gonthier-Maurin de 2015 sur le CIR210 s
 
 Cette situation a depuis évolué, compte tenu de l’impact budgétaire important du crédit d’impôt et de la constatation de fraudes significatives liées à certaines situations récurrentes, avec le développement d’analyses visant spécifiquement les risques liés aux demandes de CIR211 dans le cadre du dispositif national d’analyse. Ces requêtes ont été intégrées aux ciblages réalisés au niveau national principalement à partir de 2020, et ont permis de transmettre aux services les dossiers de 8 361 entreprises potentiellement frauduleuses en matière de CIR ; parmi ceux-ci, 3 670 (soit 44 %) ont été sélectionnés pour le seul motif d’un risque au titre du CIR. Le rapport d’audit interne de la DGFiP de 2019 préconise par ailleurs de développer l’analyse-risque et la programmation au niveau local.
 
-◆ La mobilisation des experts du MESRI apparaît nécessaire
+- La mobilisation des experts du MESRI apparaît nécessaire
 
 Le rapport d’audit interne de la DGFiP de 2019 portant sur le contrôle du CIR soulignait que, sur l’année 2017, la DGFiP a « sous-consommé » le quota d’expertises par le MESRI de contrôles du CIR (hors rescrit) (en moyenne, 83 % des expertises ont été sollicitées en 2016 et 73 % en 2017). Si ce constat peut relever en partie d’une forme d’autocensure des brigades de vérification, qui n’ont que peu de visibilité sur ce quota, la DGFiP a indiqué à la mission que le quota actuel apparaît plutôt adapté au besoin actuel de l’administration fiscale – à rebours des conclusions du rapport de la sénatrice Mme Brigitte Gonthier-Maurin de 2015 sur le CIR212.
 
 En l’état actuel de la législation, les experts de ce ministère ne sont pas systématiquement tenus de procéder à un échange oral avec les entreprises : la procédure est prioritairement écrite mais la possibilité pour l’entreprise de demander un entretien afin de clarifier les conditions d’éligibilité des dépenses est prévue lorsque l’administration de la recherche a formulé une seconde demande d’informations213. Un rapport parlementaire de 2021214 souligne que l’absence d’obligation de débat contradictoire initial peut être mal perçue par les entreprises. Pour autant, la mission partage le point de vue de la DGFiP selon lequel il ne serait pas opportun de rendre un tel entretien systématique :
 
-◆ si les entreprises établissent leur dossier justificatif des travaux de recherche et développement déclarés au CIR, au fur et à mesure de l’exécution des opérations de R&D, comme le recommande le modèle établi conjointement par le ministère de la recherche et le ministère de l’action et des comptes publics et accessible en ligne aux entreprises, l’expert en charge du contrôle dispose de l’ensemble des éléments nécessaires pour remplir sa mission ;
+- si les entreprises établissent leur dossier justificatif des travaux de recherche et développement déclarés au CIR, au fur et à mesure de l’exécution des opérations de R&D, comme le recommande le modèle établi conjointement par le ministère de la recherche et le ministère de l’action et des comptes publics et accessible en ligne aux entreprises, l’expert en charge du contrôle dispose de l’ensemble des éléments nécessaires pour remplir sa mission ;
 
-◆ alors que les consignes incitent à réduire le temps de contrôle sur place, en cohérence avec les orientations de la loi n° 2018-727 du 10 août 2018 pour un État au service d’une société de confiance (ESSOC)215, cette évolution constituerait un facteur de ralentissement de la procédure.
+- alors que les consignes incitent à réduire le temps de contrôle sur place, en cohérence avec les orientations de la loi n° 2018-727 du 10 août 2018 pour un État au service d’une société de confiance (ESSOC)215, cette évolution constituerait un facteur de ralentissement de la procédure.
 
 Enfin, la mission note que le non-respect par les experts du MESRI des règles de procédure prévues par le livre des procédures fiscales (LPF)216 peut priver une société contrôlée d’une garantie et rendre irrégulière la procédure d’imposition217. Elle souligne l’intérêt de respecter scrupuleusement chacune des étapes prévues par le LPF.
 
@@ -3078,7 +3079,7 @@ Enfin, la mission note que le non-respect par les experts du MESRI des règles d
 <!-- p. 99 -->
 <!-- pied-page: 93 -->
 
-◆ La coordination des contrôles entre la DGFiP et le MESRI va être révisée
+- La coordination des contrôles entre la DGFiP et le MESRI va être révisée
 
 Comme le souligne le rapport parlementaire de 2021 précité, les retours des entreprises sur le contrôle fiscal ont montré un manque de coordination entre les agents de l’administration fiscale et les experts du ministère chargé de la recherche.
 
@@ -3180,15 +3181,15 @@ La taxation au taux réduit des plus-values à long terme provenant des produits
 
 Le rapport du comité d’évaluation des dépenses fiscales et des niches sociales de 2011230 a attribué à cette dépense fiscale une note de 1/3 correspondant au score le plus faible en termes d’efficience de la dépense fiscale. L’IGF note que l’objectif de la « patent box » est de soutenir la recherche en accordant un régime favorable  aux cessions et concessions de brevets ou d’inventions brevetables. Il relève cependant que :
 
-◆ les externalités du dispositif ne justifient pas sa mise en place ;
+- les externalités du dispositif ne justifient pas sa mise en place ;
 
-◆ l’avantage fiscal est concentré sur un nombre limité de secteurs et de bénéficiaires. Ainsi, en 2018, les 20 déclarants les plus importants représentaient 87 % de la base imposable (cf. tableau 30) ;
+- l’avantage fiscal est concentré sur un nombre limité de secteurs et de bénéficiaires. Ainsi, en 2018, les 20 déclarants les plus importants représentaient 87 % de la base imposable (cf. tableau 30) ;
 
-◆ il n’existe pas d’évaluation empirique, alors que, compte tenu des statistiques disponibles, la fiscalité réduite des brevets est trop ancienne pour que ses effets actuels puissent être évalués ;
+- il n’existe pas d’évaluation empirique, alors que, compte tenu des statistiques disponibles, la fiscalité réduite des brevets est trop ancienne pour que ses effets actuels puissent être évalués ;
 
-◆ son impact sur la localisation de la R&D est très limité, estimant à 58 % la part de l’avantage fiscal qui soutiendrait des activités de R&D menées à l’étranger ;
+- son impact sur la localisation de la R&D est très limité, estimant à 58 % la part de l’avantage fiscal qui soutiendrait des activités de R&D menées à l’étranger ;
 
-◆ l’optimisation fiscale au sein des groupes internationaux ne saurait être exclue.
+- l’optimisation fiscale au sein des groupes internationaux ne saurait être exclue.
 
 <!-- tableau id=p102-t312 pages=102 -->
 Tableau 30 : Données du régime préférentiel des revenus issus des brevets en France
@@ -3285,15 +3286,15 @@ Le projet annuel de performances (PAP) pour 2021 du programme 192 « Recherche e
 
 Quatre évaluations ont porté spécifiquement sur l’impact économique du dispositif JEI :
 
-◆ Claire Lelarge, « Soutenir l’effort de R&D des structures entrepreneuriales. Analyse de deux dispositifs ciblés récents ». Thèse, Université Paris X Nanterre, 2009 ; Cette première évaluation intervient peu après la mise en place du dispositif. Celui-ci aurait permis de stabiliser l’emploi qualifié au sein des JEI en leur permettant de conserver une forte dynamique salariale sans augmenter d’autant leurs coûts salariaux. L’augmentation du salaire par tête des salariés qualifiés a également contribué à cette stabilisation du personnel. Enfin, la diminution des coûts salariaux a permis aux dirigeants des JEI d’adopter des comportements plus risqués que les autres entreprises similaires, ce qui a entraîné un taux de banqueroute plus élevé. Le cumul des aides JEI avec d’autres types d’aides à l’innovation a toutefois contribué à diminuer ce risque de banqueroute.
+- Claire Lelarge, « Soutenir l’effort de R&D des structures entrepreneuriales. Analyse de deux dispositifs ciblés récents ». Thèse, Université Paris X Nanterre, 2009 ; Cette première évaluation intervient peu après la mise en place du dispositif. Celui-ci aurait permis de stabiliser l’emploi qualifié au sein des JEI en leur permettant de conserver une forte dynamique salariale sans augmenter d’autant leurs coûts salariaux. L’augmentation du salaire par tête des salariés qualifiés a également contribué à cette stabilisation du personnel. Enfin, la diminution des coûts salariaux a permis aux dirigeants des JEI d’adopter des comportements plus risqués que les autres entreprises similaires, ce qui a entraîné un taux de banqueroute plus élevé. Le cumul des aides JEI avec d’autres types d’aides à l’innovation a toutefois contribué à diminuer ce risque de banqueroute.
 
-◆ Sébastien Hallépée, Antoine Houlou Garcia, Évaluation du dispositif JEI, Direction générale de la compétitivité, de l’industrie et des services (DGCIS), septembre 2012 ;
+- Sébastien Hallépée, Antoine Houlou Garcia, Évaluation du dispositif JEI, Direction générale de la compétitivité, de l’industrie et des services (DGCIS), septembre 2012 ;
 
 Dans leur évaluation de 2012, Hallépée et Houlou Garcia se penchent sur l’impact économique des exonérations sur les JEI aux entreprises du secteur des services des deux premières cohortes (2004 et 2005), par comparaison à un échantillon d’entreprises comparables n’ayant pas bénéficié de la mesure. Les exonérations sociales et fiscales correspondent alors à une réduction de 13 % des dépenses de main d’œuvre qualifiée des JEI, soit 6 % de leurs dépenses totales. Pour plus d’un quart des PME concernées, la réduction représente plus de 20 % des dépenses liées au salaire. La croissance de l’emploi a été régulière dans ces entreprises.
 
 Enfin, la croissance de l’emploi des JEI a été régulière de 2004 à 2009. Sur cette période, elles ont créé au total 20 000 emplois, dont 12 000 sont imputables au dispositif. Le meilleur taux de survie des JEI par rapport aux entreprises similaires a quant à lui permis de sauvegarder 4 600 emplois. Les auteurs obtiennent ainsi un effet total de 16 600 emplois imputables au dispositif, soit un coût par emploi pour les finances publiques de 37 000 €, ce qui correspond au coût moyen d’un emploi dans ce type d’entreprise.
 
-◆ Erwan Gautier, François-Charles Wolff, « Les aides à l’innovation ont-elles un effet sur les salaires et l’emploi des jeunes entreprises innovantes ? », réponse à l’appel d’offre de Bpifrance, juin 2020 ;
+- Erwan Gautier, François-Charles Wolff, « Les aides à l’innovation ont-elles un effet sur les salaires et l’emploi des jeunes entreprises innovantes ? », réponse à l’appel d’offre de Bpifrance, juin 2020 ;
 
 Dans cette évaluation réalisée en 2020 pour Bpifrance, Erwan Gautier et François-Charles Wolff se concentrent sur l’effet des aides à l’innovation sur un échantillon de 4 700 entreprises ayant bénéficié des aides JEI au moins une année sur la période 2004-2012. Si l’étude ne comprend pas uniquement les exonérations JEI, les auteurs isolent l’effet propre du dispositif de l’impact du CIR et des aides de Bpifrance. L’étude détaille ensuite la répartition des gains de rémunérations entre heures travaillées et hausses des salaires horaires, entre les différentes catégories de salariés, et selon l’ancienneté des entreprises concernées239.
 
@@ -3316,7 +3317,7 @@ En ce qui concerne l’ancienneté des entreprises, l’effet des exonérations 
 
 Ces résultats doivent toutefois être maniés avec précaution. En l’absence d’un contrefactuel satisfaisant, cette étude ne permet pas de conclure de manière certaine à une relation de cause à effet entre les exonérations JEI et les variables évoquées.
 
-◆ Simon Quantin, Simon Bunel et Clémence Lenoir, « Évaluation du dispositif Jeune entreprise innovante (JEI). Un exemple d’application du modèle d’analyse de sensibilité de Rosenbaum », Insee, 2020 (discussion de Maria Guadalupe, Insead) ;
+- Simon Quantin, Simon Bunel et Clémence Lenoir, « Évaluation du dispositif Jeune entreprise innovante (JEI). Un exemple d’application du modèle d’analyse de sensibilité de Rosenbaum », Insee, 2020 (discussion de Maria Guadalupe, Insead) ;
 
 L’évaluation de Simon Quantin, Simon Bunel et Clémence Lenoir (2020) corrobore dans les grandes lignes les résultats évoqués précédemment. Les trois auteurs utilisent ici le modèle d’analyse de sensibilité de Rosenbaum afin d’évaluer l’effet causal de l’entrée dans le dispositif JEI sur les PME innovantes, et le distinguer de l’effet des autres aides. L’utilisation de ce modèle permet d’identifier plusieurs résultats robustes.
 
@@ -3340,11 +3341,13 @@ Cette estimation présente plusieurs limites méthodologiques : les données uti
 <!-- p. 109 -->
 <!-- pied-page: 103 -->
 
-◆ Synthèse
+- Synthèse
 
 Les évaluations portant sur l’évaluation des exonérations sociales et fiscales des JEI se recoupent sur plusieurs points :
 
-• l’effet des exonérations sur la masse salariale totale est positif ; • la hausse de la masse salariale est davantage due à une hausse de l’emploi salarié qualifié qu’à une hausse des salaires horaires des cadres et dirigeants. Cette hausse de l’emploi salarié présente un multiplicateur supérieur à l’unité ; • ces effets sont forts à l’entrée et pour les entreprises recourant précocement au dispositif, et décroissent au fur et à mesure de l’ancienneté de l’entreprise.
+- l’effet des exonérations sur la masse salariale totale est positif ;
+- la hausse de la masse salariale est davantage due à une hausse de l’emploi salarié qualifié qu’à une hausse des salaires horaires des cadres et dirigeants. Cette hausse de l’emploi salarié présente un multiplicateur supérieur à l’unité ;
+- ces effets sont forts à l’entrée et pour les entreprises recourant précocement au dispositif, et décroissent au fur et à mesure de l’ancienneté de l’entreprise.
 
 Il faut toutefois noter que les évaluations susmentionnées sont centrées sur la question de l’emploi dans les JEI, qui est l’objectif premier de ce dispositif, et n’abordent pas l’impact de ce dispositif sur la qualité de l’innovation (dépôt de brevets par exemple) ou d’autres variables plus générales des entreprises concernées (chiffre d’affaires, productivité, etc.).
 
@@ -3469,21 +3472,28 @@ Encadré 8 : L’innovation dans le Plan de relance et le Plan France 2030
 
 S’agissant du Plan de relance de septembre 2020, neuf mesures correspondent spécifiquement au périmètre du ministère de l’enseignement supérieur, de la recherche et de l’innovation, pour un montant total de 7,8 Md€249 :
 
-▪ 5,5 Md€ au titre du PIA 4, dont 3,1 Md€ sur le volet structurel, destiné à soutenir et à transformer
-
-les écosystèmes d’enseignement supérieur, de recherche et d’innovation, et 2,4 Md€ sur le volet thématique, pour des investissements stratégiques décidés par l’État bénéficiant aux écosystèmes d’enseignement supérieur, de recherche et d’innovation.
+- 5,5 Md€ au titre du PIA 4, dont 3,1 Md€ sur le volet structurel, destiné à soutenir et à transformer les écosystèmes d’enseignement supérieur, de recherche et d’innovation, et 2,4 Md€ sur le volet thématique, pour des investissements stratégiques décidés par l’État bénéficiant aux écosystèmes d’enseignement supérieur, de recherche et d’innovation.
 
 Le volet thématique du PIA est ciblé sur des marchés et technologies prioritaires dans le cadre de 11 stratégies nationales définies par l’État (ex : santé numérique, technologies du quantique, hydrogène décarboné, etc.) pour relever les défis stratégiques et s’adapter aux enjeux liés à la compétition mondiale. Ces stratégies permettent le financement de la recherche en amont, le transfert de technologies et la formation, couvrant ainsi toute la chaîne de l’innovation ;
 
-▪ 2,3 Md€ pour des actions spécifiques au MESRI, ayant un lieu plus ou moins direct avec l’innovation :
+- 2,3 Md€ pour des actions spécifiques au MESRI, ayant un lieu plus ou moins direct avec l’innovation :
 
-• rénovation thermique de l’immobilier des établissements d’enseignement supérieur et de recherche ainsi que de la vie étudiante : 1,3 Md€ pour 1 054 projets ; • créations de places de formation dans l’enseignement supérieur : 180 M€ ; • préservation des emplois recherche et développement (R&D) par la prise charge d’une partie de la rémunération des personnels de R&D dans le cadre d’un contrat de recherche collaborative entre une entreprise et une structure à but non-lucratif ayant une activité de recherche : 300 M€ ; • hybridation et équipements numériques universitaires : 35 M€ ; • porter l’Agence nationale de la recherche (ANR) au niveau des standards internationaux :
+- rénovation thermique de l’immobilier des établissements d’enseignement supérieur et de recherche ainsi que de la vie étudiante : 1,3 Md€ pour 1 054 projets ;
+- créations de places de formation dans l’enseignement supérieur : 180 M€ ;
+- préservation des emplois recherche et développement (R&D) par la prise charge d’une partie de la rémunération des personnels de R&D dans le cadre d’un contrat de recherche collaborative entre une entreprise et une structure à but non-lucratif ayant une activité de recherche : 300 M€ ;
+- hybridation et équipements numériques universitaires : 35 M€ ;
+- porter l’Agence nationale de la recherche (ANR) au niveau des standards internationaux :
 
-428 M€ ; • préparer le campus du futur en recherche et innovation en santé numérique : 45 M€ ; • renforcement du dispositif des prêts étudiants garantis par l’État (PEGE) : 20 M€ ; • les « Cordées de la réussite » pour mieux orienter et accompagner les jeunes talents : 10 M€. Plus généralement, le Plan de relance mobilise 11 Md€ dans le cadre du 4ème PIA, doté de 20 Md€ sur cinq ans, soit près de 10 % du montant du plan de relance pour les actions suivantes :
+428 M€ ;
 
-▪ le développement des innovations et technologies vertes : 3,4 Md€ ; ▪ le soutien de stratégies d’investissement prioritaires pour l’indépendance et la souveraineté économiques : 2,6 Md€ ; ▪ le soutien des écosystèmes d’enseignement supérieur, de recherche et d’innovation (soutien aux universités, aux écoles, aux organismes de recherche et de transfert de technologie, etc.) : 2,6 Md€ ; ▪ l’accompagnement des entreprises innovantes à chaque étape de leur développement (aides à
+- préparer le campus du futur en recherche et innovation en santé numérique : 45 M€ ;
+- renforcement du dispositif des prêts étudiants garantis par l’État (PEGE) : 20 M€ ;
+- les « Cordées de la réussite » pour mieux orienter et accompagner les jeunes talents : 10 M€. Plus généralement, le Plan de relance mobilise 11 Md€ dans le cadre du 4ème PIA, doté de 20 Md€ sur cinq ans, soit près de 10 % du montant du plan de relance pour les actions suivantes :
 
-l’innovation opérées par Bpifrance, concours d’innovation à destination de startups et PME, etc.) : 1,95 Md€.
+- le développement des innovations et technologies vertes : 3,4 Md€ ;
+- le soutien de stratégies d’investissement prioritaires pour l’indépendance et la souveraineté économiques : 2,6 Md€ ;
+- le soutien des écosystèmes d’enseignement supérieur, de recherche et d’innovation (soutien aux universités, aux écoles, aux organismes de recherche et de transfert de technologie, etc.) : 2,6 Md€ ;
+- l’accompagnement des entreprises innovantes à chaque étape de leur développement (aides à l’innovation opérées par Bpifrance, concours d’innovation à destination de startups et PME, etc.) : 1,95 Md€.
 
 [^248]: 248 Discours du Président de la République à l’occasion de la présentation du Plan France 2030, 12 octobre 2021. 249 France relance, dossier de presse, 22 septembre 2021, « France Relance, 1 an d’actions dans l’enseignement supérieur, la recherche et l’innovation ».
 
@@ -3504,20 +3514,20 @@ On peut ajouter à ces arguments que les effets des incitations fiscales en fave
 
 Bien que les aides directes aient été privilégiées par la plupart des pays de l’OCDE dans le cadre de la relance, certains États ont accompagné celles-ci d’une modification de leurs incitations fiscales en faveur de l’innovation afin de maintenir le niveau de la DIRDE tout en l’orientant vers les secteurs à fort impact social252. Ces interventions ont pris les formes suivantes253 :
 
-◆ augmentation des taux et/ou élargissement de l’assiette des crédits d’impôts préexistants (Australie, Corée du Sud, Danemark, Espagne, Islande, Italie) ;
+- augmentation des taux et/ou élargissement de l’assiette des crédits d’impôts préexistants (Australie, Corée du Sud, Danemark, Espagne, Islande, Italie) ;
 
-◆ ajustement des plafonds de dépenses éligibles (Allemagne, Australie, Islande, Nouvelle-Zélande) ;
+- ajustement des plafonds de dépenses éligibles (Allemagne, Australie, Islande, Nouvelle-Zélande) ;
 
-◆ report de la date-limite de dépôt des demandes (Australie, Canada, Mexique, Portugal) ;
+- report de la date-limite de dépôt des demandes (Australie, Canada, Mexique, Portugal) ;
 
 [^250]: 250 OCDE, 28 janvier 2021, « Science, technologie et innovation : Perspectives de l'OCDE 2021 ». 251 Hall et Van Reenen, 2000 ; Commission européenne, 3 février 2020, « Tax Policies in the European Union: 2020 Survey », p. 44. 252 Gans, Joshua, 2020, « “Rallying innovation” Economics in the Age of COVID-19”». 253 OCDE, 2021, « Science, Technology and Innovation Outlook 2021, Times of Crisis and Opportunity », p. 112-113.
 
 <!-- p. 114 -->
 <!-- pied-page: 108 -->
 
-◆ accélération significative du traitement des demandes (Canada, Pologne) ;
+- accélération significative du traitement des demandes (Canada, Pologne) ;
 
-◆ remboursement anticipé des créances (Danemark, France, Irlande).
+- remboursement anticipé des créances (Danemark, France, Irlande).
 
 Parmi les six pays étudiés en détail par le présent rapport, l’Allemagne et la Corée du Sud ont mis en place des modifications substantielles de leurs incitations fiscales dans un objectif de relance.
 
@@ -3533,17 +3543,17 @@ Les deux principaux crédits d’impôt sur les dépenses de R&D et l’investis
 
 La liste des technologies concernées doit encore être précisée par décret. Celles-ci concerneront les trois domaines suivants :
 
-◆ les semi-conducteurs, dans le cadre de la « K-Semiconductor Strategy », annoncée en mai 2021 ;
+- les semi-conducteurs, dans le cadre de la « K-Semiconductor Strategy », annoncée en mai 2021 ;
 
-◆ les batteries rechargeables et de nouvelle génération, dans le cadre de la « K-Battery Development Strategy » ;
+- les batteries rechargeables et de nouvelle génération, dans le cadre de la « K-Battery Development Strategy » ;
 
-◆ les vaccins, en tant qu’industrie essentielle à la sécurité économique et sociale du pays.
+- les vaccins, en tant qu’industrie essentielle à la sécurité économique et sociale du pays.
 
 Pour les technologies appartenant à cette nouvelle catégorie, les taux de crédit d’impôt seront alors :
 
-◆ de 30 à 50 % des dépenses de R&D selon la taille de l’entreprise pour le « Tax Credits for Research and Human Resources Development Expenses » ;
+- de 30 à 50 % des dépenses de R&D selon la taille de l’entreprise pour le « Tax Credits for Research and Human Resources Development Expenses » ;
 
-◆ de 6 à 20 % des investissements productifs définis dans le cadre de « l’Integrated investment tax credit ».
+- de 6 à 20 % des investissements productifs définis dans le cadre de « l’Integrated investment tax credit ».
 
 Cette catégorie est mise en place de manière expérimentale pour une durée limitée de juillet 2021 à 2024. Selon le ministère des finances coréen, la réduction d’impôts supplémentaire correspondante devrait s’élever à 990 M$, dont 236 M$ bénéficiant aux PME.
 
@@ -3602,9 +3612,9 @@ Ces éléments nuancent les constats du rapport du CPO de 2020 précité, qui re
 
 Si, en théorie, le taux de 10 % du régime des brevets peut théoriquement placer une EMN en dessous du taux minimum d’imposition de 15 % (cf. encadré 9), les incidences du « pilier 2 » sur le régime français sont atténuées par deux éléments :
 
-◆ si l’application du ratio « nexus » au résultat net des concessions de licences d’exploitation de brevet permet de déterminer la part de résultat effectivement éligible au taux réduit de 10 % de ce régime de faveur, la part de résultat afférente à d’autres activités de l’entreprise est imposée au taux de droit commun. Ainsi, dès lors que ce ratio est inférieur à 1, une part du résultat net des concessions de licences d’exploitation de brevet reste imposée à un taux normal d’imposition, augmentant le TEI susceptible de s’appliquer à une entité française ayant opté pour le régime de faveur des brevets ;
+- si l’application du ratio « nexus » au résultat net des concessions de licences d’exploitation de brevet permet de déterminer la part de résultat effectivement éligible au taux réduit de 10 % de ce régime de faveur, la part de résultat afférente à d’autres activités de l’entreprise est imposée au taux de droit commun. Ainsi, dès lors que ce ratio est inférieur à 1, une part du résultat net des concessions de licences d’exploitation de brevet reste imposée à un taux normal d’imposition, augmentant le TEI susceptible de s’appliquer à une entité française ayant opté pour le régime de faveur des brevets ;
 
-◆ les règles du « pilier 2 » prévoient de calculer le TEI juridiction par juridiction en comparant l’ensemble des revenus à l’ensemble des impôts payés par toutes les entités filiales d’une même EMN. Ce mécanisme dit de « mixage juridictionnel » (jurisdictional blending) permet à l’EMN détenant en France des entités sous-imposées et d’autres entités imposées à un taux égal ou supérieur à 15 % de tenir compte de cette situation globale pour les besoins du calcul du TEI de cette même juridiction.
+- les règles du « pilier 2 » prévoient de calculer le TEI juridiction par juridiction en comparant l’ensemble des revenus à l’ensemble des impôts payés par toutes les entités filiales d’une même EMN. Ce mécanisme dit de « mixage juridictionnel » (jurisdictional blending) permet à l’EMN détenant en France des entités sous-imposées et d’autres entités imposées à un taux égal ou supérieur à 15 % de tenir compte de cette situation globale pour les besoins du calcul du TEI de cette même juridiction.
 
 <!-- p. 118 -->
 <!-- pied-page: 112 -->
@@ -3678,11 +3688,11 @@ Les évaluations du CIR, qui dressent le constat d’un impact limité sur l’i
 
 Trois scénarios de réforme du CIR apparaissent possibles, qui correspondent chacun à des objectifs de politique publique distincts :
 
-◆ le premier scénario est proposé dans l’hypothèse où les pouvoirs publics décideraient de maintenir un objectif implicite du CIR de baisse de la fiscalité des entreprises et du coût de l’emploi des chercheurs qualifiés. Il n’implique que de rationnaliser l’assiette et le périmètre du CIR, sans modification du plafond de 100 M€ et des deux taux (30 % en-deçà, 5 % au-delà du plafond) ;
+- le premier scénario est proposé dans l’hypothèse où les pouvoirs publics décideraient de maintenir un objectif implicite du CIR de baisse de la fiscalité des entreprises et du coût de l’emploi des chercheurs qualifiés. Il n’implique que de rationnaliser l’assiette et le périmètre du CIR, sans modification du plafond de 100 M€ et des deux taux (30 % en-deçà, 5 % au-delà du plafond) ;
 
-◆ le deuxième scénario, privilégié par la mission, propose de recentrer le CIR sur son objectif principal d’incitation à la dépense de R&D et d’amélioration de la performance et de l’innovation des entreprises. Ce recentrage implique de concentrer la créance fiscale là où elle est la plus efficace selon les évaluations de l’OCDE et de la CNEPI, à savoir en faveur des PME. Les économies engendrées pour le budget de l’État pourraient être réallouées vers d’autres leviers en faveur de l’innovation telles que les aides directes ou le financement de la recherche publique ;
+- le deuxième scénario, privilégié par la mission, propose de recentrer le CIR sur son objectif principal d’incitation à la dépense de R&D et d’amélioration de la performance et de l’innovation des entreprises. Ce recentrage implique de concentrer la créance fiscale là où elle est la plus efficace selon les évaluations de l’OCDE et de la CNEPI, à savoir en faveur des PME. Les économies engendrées pour le budget de l’État pourraient être réallouées vers d’autres leviers en faveur de l’innovation telles que les aides directes ou le financement de la recherche publique ;
 
-◆ un troisième scénario propose d’utiliser le CIR pour accroître la R&D « verte » afin d’accélérer le développement de technologies indispensables à la transition écologique. Il peut se conjuguer avec le scénario 1 ou le scénario 2 selon les objectifs poursuivis.
+- un troisième scénario propose d’utiliser le CIR pour accroître la R&D « verte » afin d’accélérer le développement de technologies indispensables à la transition écologique. Il peut se conjuguer avec le scénario 1 ou le scénario 2 selon les objectifs poursuivis.
 
 <!-- p. 122 -->
 <!-- pied-page: 116 -->
@@ -3726,13 +3736,13 @@ Source : Mission
 
 Certaines de ces pistes de rationalisation apparaissent prioritaires aux yeux de la mission compte tenu des inconvénients limités qu’elles présentent :
 
-◆ la suppression de la sous-traitante privée ;
+- la suppression de la sous-traitante privée ;
 
-◆ la suppression du doublement de l’assiette pour les jeunes docteurs ;
+- la suppression du doublement de l’assiette pour les jeunes docteurs ;
 
-◆ l’exclusion des dépenses de veille technologique, de gestion des brevets et de normalisation ;
+- l’exclusion des dépenses de veille technologique, de gestion des brevets et de normalisation ;
 
-◆ la suppression du crédit d’impôt collection, qui trouvera davantage sa place au sein du crédit d’impôt en faveur des métiers d’art.
+- la suppression du crédit d’impôt collection, qui trouvera davantage sa place au sein du crédit d’impôt en faveur des métiers d’art.
 
 [^265]: 265 Cette estimation prend en compte les effets de comportement. En effet, du fait du plafonnement il y aurait une sous-déclaration de 3,5 % des dépenses de sous-traitance privée qui n’a plus lieu d’être avec la réforme. En outre, les entreprises devraient relocaliser environ 20 % de leur sous-traitance privée étrangère sur des entreprises françaises.
 
@@ -3741,9 +3751,9 @@ Certaines de ces pistes de rationalisation apparaissent prioritaires aux yeux de
 
 Deux de ces pistes nécessitent une analyse coût/bénéfice plus approfondie :
 
-◆ le calcul du CIR au niveau du groupe plutôt qu’au niveau des filiales, compte tenu de la complexité qu’il est susceptible d’entraîner sur le système déclaratif ;
+- le calcul du CIR au niveau du groupe plutôt qu’au niveau des filiales, compte tenu de la complexité qu’il est susceptible d’entraîner sur le système déclaratif ;
 
-◆ la suppression des dépenses de fonctionnement, qui dépendra de la nouvelle doctrine de la Commission européenne en matière d’aides d’État. Il convient de noter que son impact sur la créance de CIR pour les entreprises peut être compensé par une hausse du taux du CIR de 30 % à 40 %.
+- la suppression des dépenses de fonctionnement, qui dépendra de la nouvelle doctrine de la Commission européenne en matière d’aides d’État. Il convient de noter que son impact sur la créance de CIR pour les entreprises peut être compensé par une hausse du taux du CIR de 30 % à 40 %.
 
 ##### 5.3.1.2. Scénario 2 : Recentrage du CIR sur les petites entreprises et les PME
 
@@ -3751,18 +3761,18 @@ Ce second scénario, qui tire les conséquences des évaluations du CIR et de l�
 
 Quatre arguments plaident en faveur de ce scénario :
 
-◆ les évaluations de l’OCDE sur les crédits d’impôt en faveur de la R&D indiquent que l’effet d’additionnalité est moindre pour les grandes entreprises. Elles soulignent aussi que ces crédits d’impôt sont plus efficaces sur les entreprises qui font peu de R&D et recommandent en conséquence d’instaurer un plafond relativement bas. L’évaluation du CIR de la CNEPI de 2021 souligne, quant à elle, que les effets positifs de la réforme du CIR de 2008 sur l’innovation sont concentrés sur les PME, les aides fiscales n’étant pas pour les grands groupes le critère déterminant de leur stratégie d’innovation. Il en résulte qu’une partie de la dépense fiscale aujourd’hui dépensée en faveur des grandes entreprises pourrait être plus efficacement employée sur d’autres dispositifs en faveur de l’innovation, qu’il s’agisse des aides directes à l’innovation ou du financement de la recherche publique fondamentale. Comme l’a rappelé le FMI dans son récent « World Economic Outlook »266, cette dernière est indispensable pour irriguer la R&D réalisée par les entreprises. Elle ne représente encore que 0,76 % du PIB en France contre 1 % en Allemagne ou en Suède par exemple. En particulier, la recherche de rupture pourrait être davantage financée, sur le modèle de la Defense Advanced Research Projects Agency (DARPA) aux États-Unis ou des agences de l’innovation en cours de création en Allemagne, au Royaume-Uni ou encore au Japon (cf. encadré 10) ;
+- les évaluations de l’OCDE sur les crédits d’impôt en faveur de la R&D indiquent que l’effet d’additionnalité est moindre pour les grandes entreprises. Elles soulignent aussi que ces crédits d’impôt sont plus efficaces sur les entreprises qui font peu de R&D et recommandent en conséquence d’instaurer un plafond relativement bas. L’évaluation du CIR de la CNEPI de 2021 souligne, quant à elle, que les effets positifs de la réforme du CIR de 2008 sur l’innovation sont concentrés sur les PME, les aides fiscales n’étant pas pour les grands groupes le critère déterminant de leur stratégie d’innovation. Il en résulte qu’une partie de la dépense fiscale aujourd’hui dépensée en faveur des grandes entreprises pourrait être plus efficacement employée sur d’autres dispositifs en faveur de l’innovation, qu’il s’agisse des aides directes à l’innovation ou du financement de la recherche publique fondamentale. Comme l’a rappelé le FMI dans son récent « World Economic Outlook »266, cette dernière est indispensable pour irriguer la R&D réalisée par les entreprises. Elle ne représente encore que 0,76 % du PIB en France contre 1 % en Allemagne ou en Suède par exemple. En particulier, la recherche de rupture pourrait être davantage financée, sur le modèle de la Defense Advanced Research Projects Agency (DARPA) aux États-Unis ou des agences de l’innovation en cours de création en Allemagne, au Royaume-Uni ou encore au Japon (cf. encadré 10) ;
 
-◆ l’objectif implicite du CIR de baisser l’imposition des entreprises et le coût du travail des chercheurs pour attirer la localisation d’activités de R&D apparaît moins pertinent compte tenu de la baisse du taux d’IS de 33,3 à 25 % et de l’harmonisation en cours des taux d’imposition sur les sociétés au niveau international (cf. section 5.2.2 du présent rapport). En outre, l’étude de la CNEPI de 2021 ne détecte pas dans l’évolution des activités de R&D des multinationales depuis une quinzaine d’années un effet notable du CIR sur l’attractivité de la France comme site d’implantation pour ces activités (cf. section 4.1.1 du présent rapport) ;
+- l’objectif implicite du CIR de baisser l’imposition des entreprises et le coût du travail des chercheurs pour attirer la localisation d’activités de R&D apparaît moins pertinent compte tenu de la baisse du taux d’IS de 33,3 à 25 % et de l’harmonisation en cours des taux d’imposition sur les sociétés au niveau international (cf. section 5.2.2 du présent rapport). En outre, l’étude de la CNEPI de 2021 ne détecte pas dans l’évolution des activités de R&D des multinationales depuis une quinzaine d’années un effet notable du CIR sur l’attractivité de la France comme site d’implantation pour ces activités (cf. section 4.1.1 du présent rapport) ;
 
 [^266]: 266 FMI, octobre 2021, « World economic outlook », chapitre 3 : « Research and innovation : fighting the pandemic and boosting long-term growth ».
 
 <!-- p. 124 -->
 <!-- pied-page: 118 -->
 
-◆ les pertes de la créance de CIR pour les grandes entreprises qu’entrainerait ce scénario de recentrage, évaluées entre 500 M€ et 1 Md€ selon les variantes, doivent être comparées aux 4,4 Md€267 de gains dont elles bénéficient grâce au passage du taux de l’IS de 33,3 % en 2018 à 25 % en 2022 et des 2,6 Md€ dont elles bénéficient depuis 2021 au titre de la baisse des impôts de production268, soit un gain de 7 Md€ au total sur la période 2018-2022 ;
+- les pertes de la créance de CIR pour les grandes entreprises qu’entrainerait ce scénario de recentrage, évaluées entre 500 M€ et 1 Md€ selon les variantes, doivent être comparées aux 4,4 Md€267 de gains dont elles bénéficient grâce au passage du taux de l’IS de 33,3 % en 2018 à 25 % en 2022 et des 2,6 Md€ dont elles bénéficient depuis 2021 au titre de la baisse des impôts de production268, soit un gain de 7 Md€ au total sur la période 2018-2022 ;
 
-◆ les comparaisons internationales indiquent que le crédit d’impôt français est particulièrement généreux pour les grandes entreprises. Le nouveau crédit d’impôt allemand possède par exemple un plafond de 4 M€.
+- les comparaisons internationales indiquent que le crédit d’impôt français est particulièrement généreux pour les grandes entreprises. Le nouveau crédit d’impôt allemand possède par exemple un plafond de 4 M€.
 
 Encadré 10 : La nécessité de financer la recherche de rupture pour accélérer le développement
 
@@ -3778,26 +3788,31 @@ La Biomedical Advanced Research Agency (BARDA), créée en 2007 après la crise 
 
 Partant du constat que l’innovation de rupture se heurte à un manque de financement du secteur privé en raison de l’absence de modèle économique274, ces agences allouent des fonds à des projets technologiques prometteurs à fort niveau d’incertitude portés par le secteur privé ou des laboratoires publics. Elles disposent d’une indépendance et d’un pouvoir discrétionnaire. Des gestionnaires de haut niveau assurent un suivi régulier des projets et de leur aboutissement.
 
-Un mouvement de création d’agences de l’innovation de rupture s’est initié dans les principaux pays du monde, mouvement qui s’est accéléré depuis la crise Covid : ▪ en Allemagne, une agence d’innovation de rupture à usages civils dénommée « SPRIND » a été actée
+Un mouvement de création d’agences de l’innovation de rupture s’est initié dans les principaux pays du monde, mouvement qui s’est accéléré depuis la crise Covid :
 
-en conseil des ministres en 2018, de façon concomitante avec la création d’une agence d’innovation de rupture en cyber-sécurité sous tutelle des ministères de la Défense et de l’Intérieur. Son budget est de 1 Md€ sur dix ans ; ▪ au Royaume-Uni, le projet de création d’une nouvelle agence de recherche avancée et d’invention,
+- en Allemagne, une agence d’innovation de rupture à usages civils dénommée « SPRIND » a été actée en conseil des ministres en 2018, de façon concomitante avec la création d’une agence d’innovation de rupture en cyber-sécurité sous tutelle des ministères de la Défense et de l’Intérieur. Son budget est de 1 Md€ sur dix ans ;
+- au Royaume-Uni, le projet de création d’une nouvelle agence de recherche avancée et d’invention,
 
 [^267]: 267 Selon les évaluations préalables jointes au projet de loi de finances pour 2018, les grandes entreprises captent 40 % du gain de la baisse du taux nominal de l’IS pour les entreprises. Ce gain est évalué à environ 11 Md€. 268 Selon le Gouvernement, les grandes entreprises bénéficient de 26 % de la baisse de 10 Md€ des impôts de production en 2021. 269 Source de la définition : Paris Innovation Review (université PSL), 15 mars 2011, « Innovation de rupture : comment rechercher l’inimaginable ». 270 Par exemple, le frein ABS est une brillante innovation incrémentale dans le secteur automobile ; en revanche la transition du véhicule à essence au véhicule tout électrique implique une vraie révolution sociotechnique, l’électromobilité. 271 Nucléaires, Radiologiques, Biologiques, Chimiques. 272 Dont ceux de Moderna, de Pfizer BioNtech et d’Astrazeneca. 273 1,48 Md$ à la recherche clinique et 16,75 Md$ aux préchats de dose. 274 L’exemple des maladies infectieuses illustre comment l’absence de modèle économique peut freiner l’innovation privée pour la recherche d’un traitement ou d’un vaccin. L’incertitude quant à leur émergence et leur concentration dans les pays en voie de développement diminue l’intérêt économique pour des acteurs privés de développer des médicaments, compte tenu de la taille réduite du marché dans les pays développés. L’antibiorésistance est également représentative de cette faille de marché. L’utilisation des nouveaux antibiotiques dans les années 1980 a fortement réduit la mortalité associée aux maladies infectieuses d’origine bactérienne, conduisant les industriels à délaisser ce secteur. En outre, les nouvelles molécules sont réservées aux traitements de dernier ressort, après que tous les autres antibiotiques ont échoué, afin de ne pas induire trop vite une résistance à la nouvelle entité chimique, ce qui réduit leur utilisation potentielle et donc leur intérêt économique pour les industriels.
 
 <!-- p. 125 -->
 <!-- pied-page: 119 -->
 
-ARIA (Advanced Research and Invention Agency), a été décidé en 2020. L’agence sera dotée de 800 M£ annuels d’ici 2024-2025 ; ▪ aux États-Unis, le président Biden a proposé en avril 2021 une nouvelle agence au sein du National
+ARIA (Advanced Research and Invention Agency), a été décidé en 2020. L’agence sera dotée de 800 M£ annuels d’ici 2024-2025 ;
 
-Institutes of Health (NIH), la Advanced Research Projects Agency for Health (ARPA-H). Le budget demandé au Congrès est pour 2022 de 6,5 Md$ par an sur trois ans ; ▪ en France, une agence de l’innovation en santé a été annoncée par les pouvoirs publics en juin 2021.
+- aux États-Unis, le président Biden a proposé en avril 2021 une nouvelle agence au sein du National
+
+Institutes of Health (NIH), la Advanced Research Projects Agency for Health (ARPA-H). Le budget demandé au Congrès est pour 2022 de 6,5 Md$ par an sur trois ans ;
+
+- en France, une agence de l’innovation en santé a été annoncée par les pouvoirs publics en juin 2021.
 
 Son budget ainsi que son articulation avec le secrétaire général pour l’investissement (SGPI) et les autres acteurs de la recherche et de l’innovation n’ont pas encore été précisés.
 
 Ce scénario présente deux principaux désavantages :
 
-◆ la réduction de la créance de CIR allouée aux grands groupes est susceptible de diminuer leur niveau de dépense de R&D, bien que l’effet d’entraînement du CIR sur ces dernières n’ait pas été précisément évalué en France275. La hausse des aides directes et le renforcement de l’écosystème d’innovation permis par le redéploiement des économies budgétaires réalisées pourraient toutefois compenser cet effet ;
+- la réduction de la créance de CIR allouée aux grands groupes est susceptible de diminuer leur niveau de dépense de R&D, bien que l’effet d’entraînement du CIR sur ces dernières n’ait pas été précisément évalué en France275. La hausse des aides directes et le renforcement de l’écosystème d’innovation permis par le redéploiement des économies budgétaires réalisées pourraient toutefois compenser cet effet ;
 
-◆ une réforme substantielle du CIR affectera la stabilité du paysage des aides fiscales à l’innovation et plus généralement aux entreprises. Toutefois, cet argument fréquemment évoqué lorsqu’il s’agit de réformer le CIR, doit être nuancé. D’une part, la dernière réforme d’ampleur du CIR remonte à 2008, soit plus de treize ans. Le CIR a donc bénéficié d’une longue période de stabilité qui lui aura permis de produire ses effets sur l’écosystème d’innovation. Surtout, la stabilité de la fiscalité doit être conciliée avec l’exigence de faire évoluer les dispositifs dont l’évaluation se révèle défavorable, d’autant plus quand leur impact budgétaire est significatif, ce qui est le cas du CIR.
+- une réforme substantielle du CIR affectera la stabilité du paysage des aides fiscales à l’innovation et plus généralement aux entreprises. Toutefois, cet argument fréquemment évoqué lorsqu’il s’agit de réformer le CIR, doit être nuancé. D’une part, la dernière réforme d’ampleur du CIR remonte à 2008, soit plus de treize ans. Le CIR a donc bénéficié d’une longue période de stabilité qui lui aura permis de produire ses effets sur l’écosystème d’innovation. Surtout, la stabilité de la fiscalité doit être conciliée avec l’exigence de faire évoluer les dispositifs dont l’évaluation se révèle défavorable, d’autant plus quand leur impact budgétaire est significatif, ce qui est le cas du CIR.
 
 La mise en œuvre de ce scénario peut se décliner sous la forme de plusieurs options, en fonction de l’objectif recherché (cf. tableau 33).
 
@@ -3808,7 +3823,7 @@ Tableau 33 : Différentes modalités de mise en œuvre du scénario 2
 | --- | --- | --- | --- | --- | --- |
 | Scénario 2a |  | Suppression du taux de 5 % et abaissement du plafond de dépenses de 100 M€ à 20 M€, avec un taux à 30 % inchangé |  | Ce scénario entraine une recette fiscale supplémentaire de l’ordre de 1,6 Md€, qui peut être réorientée vers le financement des aides directes à l’innovation ou la recherche publique |  |
 | › Scénario 2b |  | Suppression du taux de 5 % et abaissement du plafond de dépenses de 100 M€ à 20 M€, avec un taux augmenté à 40 % |  | Ce scénario permet de renforcer l’aide fiscale accordée aux PME à coût budgétaire inchangé |  |
-| › Scénario 2c |  | Suppression du plafond de 100 M€ et du taux de 5 % et introduction de trois taux : ▪ 40 % pour les PME ▪ 25 % pour les ETI ▪ 10 % pour les grandes entreprises. |  | Ce scénario permet de renforcer l’aide fiscale accordée aux PME à coût budgétaire inchangé mais risque d’entrainer des effets de seuil, lorsqu’une PME devient une ETI par exemple |  |
+| › Scénario 2c |  | Suppression du plafond de 100 M€ et du taux de 5 % et introduction de trois taux :<br>- 40 % pour les PME<br>- 25 % pour les ETI<br>- 10 % pour les grandes entreprises. |  | Ce scénario permet de renforcer l’aide fiscale accordée aux PME à coût budgétaire inchangé mais risque d’entrainer des effets de seuil, lorsqu’une PME devient une ETI par exemple |  |
 <!-- /tableau -->
 
 Source : Mission.
@@ -3839,7 +3854,8 @@ La mission préconise d’adopter ce scénario :
 
 ##### Proposition n° 1 : Améliorer l’efficience du CIR :
 
-▪ soit en instaurant un plafond à 20 M€ de dépenses de R&D, la hausse des recettes fiscales en résultant pouvant être allouée vers d’autres actions en faveur de l’innovation (aides directes, financements accordés à la recherche publique) ; ▪ soit, à coût constant, en instaurant un plafond à 20 M€ de dépenses de R&D accompagné d’une hausse du taux à 40 % afin d’accroître la créance accordée aux PME et ETI.
+- soit en instaurant un plafond à 20 M€ de dépenses de R&D, la hausse des recettes fiscales en résultant pouvant être allouée vers d’autres actions en faveur de l’innovation (aides directes, financements accordés à la recherche publique) ;
+- soit, à coût constant, en instaurant un plafond à 20 M€ de dépenses de R&D accompagné d’une hausse du taux à 40 % afin d’accroître la créance accordée aux PME et ETI.
 
 ##### 5.3.1.3. Scénario 3 : Mise en place d’un CIR « vert »
 
@@ -3923,9 +3939,9 @@ Si les innovations de rupture nécessaires à la transition écologique doivent 
 
 Deux types de mécanismes, cumulatifs, sont possibles :
 
-◆ un mécanisme coercitif, proposé notamment par la Convention citoyenne pour le climat281, consistant à conditionner l’octroi du CIR à un projet de recherche qui ne porte pas atteinte à l’environnement ;
+- un mécanisme coercitif, proposé notamment par la Convention citoyenne pour le climat281, consistant à conditionner l’octroi du CIR à un projet de recherche qui ne porte pas atteinte à l’environnement ;
 
-◆ un mécanisme incitatif consistant à introduire un taux majoré pour le CIR aux dépenses de R&D relatives à des projets de recherche en faveur de l’environnement ;
+- un mécanisme incitatif consistant à introduire un taux majoré pour le CIR aux dépenses de R&D relatives à des projets de recherche en faveur de l’environnement ;
 
 La mise en place d’un mécanisme coercitif, outre qu’elle pose la difficulté de définir les dépenses de R&D qui porteraient atteinte à l’environnement, notamment pour les PME, présente l’inconvénient de ne pas résoudre la problématique de la « dépendance au sentier ». La mission considère ainsi qu’il est préférable dans un premier temps de recourir à un mécanisme incitatif pour stimuler l’investissement dans la R&D « verte ».
 
@@ -3968,16 +3984,16 @@ Source : Mission.
 
 La mise en place d’une de ces options devra surmonter trois difficultés :
 
-◆ un travail de définition de ce qui relève de la R&D « verte ». Les travaux actuellement réalisés au niveau de l’UE sur la taxonomie verte pourraient constituer une base ;
+- un travail de définition de ce qui relève de la R&D « verte ». Les travaux actuellement réalisés au niveau de l’UE sur la taxonomie verte pourraient constituer une base ;
 
-◆ un examen juridique approfondi évaluant la compatibilité de cet instrument avec le droit européen des aides d’État ;
+- un examen juridique approfondi évaluant la compatibilité de cet instrument avec le droit européen des aides d’État ;
 
 [^282]: 282 La créance de CIR est calculée au niveau du groupe économique.
 
 <!-- p. 130 -->
 <!-- pied-page: 124 -->
 
-◆ l’adaptation du contrôle fiscal afin d’intégrer cette dimension.
+- l’adaptation du contrôle fiscal afin d’intégrer cette dimension.
 
 Pour ces deux raisons, la mission considère ce scénario 3 d’introduction d’un CIR « vert » comme difficile à mettre en œuvre à court terme.
 
@@ -3985,7 +4001,7 @@ Pour ces deux raisons, la mission considère ce scénario 3 d’introduction d�
 
 L’évaluation du dispositif JEI (cf. section 4.3 du présent rapport) permet d’identifier des pistes de réflexion et d’amélioration dans trois directions.
 
-◆ La durée des exonérations
+- La durée des exonérations
 
 Le rapport sur les aides à l’innovation de Jacques Lewiner et al. en 2018 proposait de prolonger la durée des exonérations de huit à dix ans afin de l’adapter au cycle de développement plus long des PME de certains secteurs comme les « deep techs » ou les « biotechs » et pour permettre aux entreprises de rejoindre plus tardivement le dispositif. En revanche, il n’était pas recommandé de l’allonger au-delà de dix ans, étant précisé que la croissance des entreprises innovantes doit reposer, passé les stades les plus risqués, sur un financement en fonds propres relevant avant tout de l’initiative privée.
 
@@ -3993,7 +4009,7 @@ Or, les dernières évaluations de la mesure mettent en avant un effet plus fort
 
 Dans ce contexte, la mission ne préconise pas d’accroître la durée des exonérations des JEI. Cette orientation pourrait néanmoins être réexaminée après l’évaluation de l’impact du dispositif sur l’innovation (cf. section 5.3.3 du présent rapport).
 
-◆ Le champ des dépenses retenues pour l’éligibilité au dispositif
+- Le champ des dépenses retenues pour l’éligibilité au dispositif
 
 Pour être éligibles au dispositif JEI, une entreprise doit réaliser des dépenses de R&D représentant au moins 15 % de ses charges. Ces dépenses sont définies par référence aux dépenses éligibles au CIR283, et excluent les dépenses d’innovation ouvrant droit au CII, situées plus en aval dans le processus d’innovation. Or, l’exonération de cotisations sociales attachée au régime JEI s’applique aussi aux salariés affectés à la réalisation d’opérations de conception de prototypes ou d’installations pilotes de nouveaux produits. Le rapport de Jacques Lewiner et al. de 2018 précité souligne que ce désalignement entre l’éligibilité au dispositif et son assiette le rend peu lisible pour ses bénéficiaires, et constitue une incohérence au regard de son objectif, à savoir réduire les coûts des entreprises innovantes sur les phases pré-commerciales de leur développement, qui n’incluent pas la seule R&D mais aussi l’innovation. Il préconisait de remédier à cette situation en étendant la définition des dépenses retenues pour l’éligibilité au dispositif aux dépenses d’innovation éligibles au CII, pour un coût estimé à 25 M€.
 
@@ -4004,7 +4020,7 @@ Suivant cette orientation, la mission préconise, dans une logique de simplifica
 <!-- p. 131 -->
 <!-- pied-page: 125 -->
 
-◆ Les exonérations fiscales
+- Les exonérations fiscales
 
 Dans un rapport de 2012284, l’IGF relevait que la dépense fiscale associée au statut JEI intervenait trop en décalage par rapport au cycle d’exploitation pour revêtir un caractère suffisamment incitatif. Elle ne bénéficie qu’à un nombre limité d’entreprises, à savoir celles qui dégagent des bénéfices suffisants pour être soumises à l’IS et qui cumulent également d’autres aides à l’innovation, ce dont témoigne la faiblesse de son montant (11 M€ en 2019) par rapport aux exonérations sociales (209 M€ la même année). Le même rapport suggérait de supprimer la dépense fiscale et de revaloriser la dépense sociale du même montant, afin de rendre le dispositif plus lisible et plus attractif.
 
@@ -4012,7 +4028,7 @@ Dans ce contexte, la mission préconise de recentrer le dispositif JEI sur les e
 
 ##### Proposition n° 2 : Rendre le dispositif JEI plus incitatif :
 
-##### ▪ élargir les dépenses retenues pour l’éligibilité au dispositif aux dépenses éligibles au CII et supprimer la dépense fiscale associée ; ▪ préserver la durée des exonérations à huit ans dans l’attente de l’évaluation de leur impact sur l’innovation.
+- élargir les dépenses retenues pour l’éligibilité au dispositif aux dépenses éligibles au CII et supprimer la dépense fiscale associée ; ▪ préserver la durée des exonérations à huit ans dans l’attente de l’évaluation de leur impact sur l’innovation.
 
 ##### 5.3.3. Les évaluations des incitations fiscales en faveur de l’évaluation doivent être renforcées
 
@@ -4020,13 +4036,13 @@ Dans ce contexte, la mission préconise de recentrer le dispositif JEI sur les e
 
 À l’exception du CIR, qui a fait l’objet d’une évaluation en deux phases sur cinq ans dans le cadre de la CNEPI en s’appuyant sur des travaux reposant sur des méthodes micro-économétriques, les évaluations récentes des incitations fiscales en faveur de l’innovation restent limitées. Or, la démarche d’évaluation conduite par la CNEPI s’agissant du CIR et du régime cadre 40391 d’aides d’État à la recherche doit être systématisée pour concevoir et confirmer les évolutions à venir des incitations fiscales en faveur de l’innovation. Elle doit en particulier être poursuivie dans quatre directions.
 
-◆ La taxation à taux réduit des revenus issus de certains actifs de propriété industrielle
+- La taxation à taux réduit des revenus issus de certains actifs de propriété industrielle
 
 Comme indiqué dans la section 4.2.1 du présent rapport, le dispositif de « patent box » français demeure peu évalué, et ce malgré son montant pourtant significatif (586 M€ en 2019) – il s’agit de la 2ème incitation fiscale en faveur de l’innovation en France en volume.
 
 Alors que ce régime fiscal a été révisé en 2019, la mission préconise d’engager en priorité une évaluation de ce dispositif. Comme cela a été le cas pour le CIR, l’évaluation devrait s’intéresser à son caractère additionnel ainsi qu’à son impact direct sur l’innovation, à travers la quantité et la qualité des brevets concernés.
 
-◆ Le crédit d’impôt innovation (CII)
+- Le crédit d’impôt innovation (CII)
 
 Comme indiqué dans la section 4.1.4 du présent rapport, la récente évaluation du CII fait état d’effets positifs pour les entreprises bénéficiaires, sans qu’un lien de causalité ne puisse être attribué au dispositif.
 
@@ -4037,13 +4053,13 @@ Comme indiqué dans la section 4.1.4 du présent rapport, la récente évaluatio
 
 Dans ce contexte, le programme d’évaluation des dépenses fiscales tel que présenté dans le projet de loi de finances initiale pour 2020285 prévoit l’évaluation du CII (ainsi que du CIC) en 2022.
 
-◆ Le dispositif JEI
+- Le dispositif JEI
 
 Comme précisé dans la section 4.3 du présent rapport, les évaluations du régime fiscal des JEI se sont focalisées sur l’effet du dispositif sur l’emploi de R&D, mais ne précisent pas son impact sur l’innovation (brevets, croissance des investissements, etc.) ni sur la performance de l’entreprise en général (chiffre d’affaires, productivité, exportations, etc.).
 
 La mission suggère donc de poursuivre les travaux d’évaluation du dispositif JEI engagés pour estimer cet impact.
 
-◆ La déduction exceptionnelle en faveur de l’investissement des PME dans la robotique et la digitalisation
+- La déduction exceptionnelle en faveur de l’investissement des PME dans la robotique et la digitalisation
 
 Le programme d’évaluation des dépenses fiscales tel que présenté dans le projet de loi de finances initiale pour 2020285 prévoyait l’évaluation en 2020 de la déduction exceptionnelle en faveur de l’investissement des PME dans la robotique et la digitalisation industrielle.
 
@@ -4051,7 +4067,10 @@ Cette évaluation n’ayant pas encore été formalisée, la mission préconise 
 
 ##### Proposition n° 3 : Poursuivre la démarche évaluative engagée pour le CIR, afin d’évaluer l’impact sur l’innovation :
 
-▪ de la taxation à taux réduit des revenus issus de certains actifs de propriété industrielle ; ▪ du crédit d’impôt innovation (CII) ; ▪ du dispositif « jeunes entreprises innovantes » ; ▪ de la déduction exceptionnelle en faveur de l’investissement des PME dans la robotique.
+- de la taxation à taux réduit des revenus issus de certains actifs de propriété industrielle ;
+- du crédit d’impôt innovation (CII) ;
+- du dispositif « jeunes entreprises innovantes » ;
+- de la déduction exceptionnelle en faveur de l’investissement des PME dans la robotique.
 
 Par ailleurs, dans un contexte d’accroissement de l’épargne résultant de la crise sanitaire286, plusieurs rapports récents préconisent d’attirer davantage l’épargne vers les PME innovantes287.
 
@@ -4116,7 +4135,8 @@ Dans la continuité des travaux d’octobre 2020 d’évaluation du régime cadr
 
 ##### Proposition n° 5 : Intégrer les incitations fiscales dans un pilotage global de la politique publique d’innovation :
 
-▪ mettre en place un outil de de suivi et de pilotage de l’ensemble des aides publiques en faveur de l’innovation, en s’appuyant sur le « Data hub » en cours d’élaboration pour les aides d’État ; ▪ mesurer les montants globaux d’aide à l’innovation dont bénéficient les secteurs considérés comme prioritaires et réorienter une partie des économies réalisées par la réforme du CIR vers des aides directes en faveur de ces secteurs.
+- mettre en place un outil de de suivi et de pilotage de l’ensemble des aides publiques en faveur de l’innovation, en s’appuyant sur le « Data hub » en cours d’élaboration pour les aides d’État ;
+- mesurer les montants globaux d’aide à l’innovation dont bénéficient les secteurs considérés comme prioritaires et réorienter une partie des économies réalisées par la réforme du CIR vers des aides directes en faveur de ces secteurs.
 
 [^295]: 295 Assemblée nationale, 21 janvier 2021, rapport d’information du comité d’évaluation et de contrôle des politiques publiques sur l’évaluation de la politique industrielle, n° 3794. Ce rapport propose ainsi d’amplifier et d’actualiser en permanence l’identification des positions effectives et potentielles de la France dans chaque technologie ou marché d’avenir, afin de pouvoir mieux cibler les soutiens publics. 296 Gouvernement, octobre 2020, Régime cadre d’aide d’État 40391, Plan d’évaluation des aides à la recherche, au développement et à l’innovation, rapport final.
 
@@ -4127,19 +4147,24 @@ Dans la continuité des travaux d’octobre 2020 d’évaluation du régime cadr
 
 ##### Proposition n° 1 : Améliorer l’efficience du CIR :
 
-▪ soit en instaurant un plafond à 20 M€ de dépenses de R&D, la hausse des recettes fiscales en résultant pouvant être allouée vers d’autres actions en faveur de l’innovation (aides directes, financements accordés à la recherche publique) ; ▪ soit, à coût constant, en instaurant un plafond à 20 M€ de dépenses de R&D accompagné d’une hausse du taux à 40 % afin d’accroître la créance accordée aux PME et ETI.
+- soit en instaurant un plafond à 20 M€ de dépenses de R&D, la hausse des recettes fiscales en résultant pouvant être allouée vers d’autres actions en faveur de l’innovation (aides directes, financements accordés à la recherche publique) ;
+- soit, à coût constant, en instaurant un plafond à 20 M€ de dépenses de R&D accompagné d’une hausse du taux à 40 % afin d’accroître la créance accordée aux PME et ETI.
 
 ##### Proposition n° 2 : Rendre le dispositif JEI plus incitatif :
 
-##### ▪ élargir les dépenses retenues pour l’éligibilité au dispositif aux dépenses éligibles au CII et supprimer la dépense fiscale associée ; ▪ préserver la durée des exonérations à huit ans dans l’attente de l’évaluation de leur impact sur l’innovation.
+- élargir les dépenses retenues pour l’éligibilité au dispositif aux dépenses éligibles au CII et supprimer la dépense fiscale associée ; ▪ préserver la durée des exonérations à huit ans dans l’attente de l’évaluation de leur impact sur l’innovation.
 
 ##### Proposition n° 3 : Poursuivre la démarche évaluative engagée pour le CIR, afin d’évaluer l’impact sur l’innovation :
 
-▪ de la taxation à taux réduit des revenus issus de certains actifs de propriété industrielle ; ▪ du crédit d’impôt innovation (CII) ; ▪ du dispositif « jeunes entreprises innovantes » ; ▪ de la déduction exceptionnelle en faveur de l’investissement des PME dans la robotique. Proposition n° 4 : Mettre en place un suivi d’un panel représentatif d’entreprises pour approfondir l’évaluation des effets combinés des différentes aides à l’innovation.
+- de la taxation à taux réduit des revenus issus de certains actifs de propriété industrielle ;
+- du crédit d’impôt innovation (CII) ;
+- du dispositif « jeunes entreprises innovantes » ;
+- de la déduction exceptionnelle en faveur de l’investissement des PME dans la robotique. Proposition n° 4 : Mettre en place un suivi d’un panel représentatif d’entreprises pour approfondir l’évaluation des effets combinés des différentes aides à l’innovation.
 
 ##### Proposition n° 5 : Intégrer les incitations fiscales dans un pilotage global de la politique publique d’innovation :
 
-▪ mettre en place un outil de de suivi et de pilotage de l’ensemble des aides publiques en faveur de l’innovation, en s’appuyant sur le « Data hub » en cours d’élaboration pour les aides d’État ; ▪ mesurer les montants globaux d’aide à l’innovation dont bénéficient les secteurs considérés comme prioritaires et réorienter une partie des économies réalisées par la réforme du CIR vers des aides directes en faveur de ces secteurs.
+- mettre en place un outil de de suivi et de pilotage de l’ensemble des aides publiques en faveur de l’innovation, en s’appuyant sur le « Data hub » en cours d’élaboration pour les aides d’État ;
+- mesurer les montants globaux d’aide à l’innovation dont bénéficient les secteurs considérés comme prioritaires et réorienter une partie des économies réalisées par la réforme du CIR vers des aides directes en faveur de ces secteurs.
 
 <!-- p. 137 -->
 
@@ -4181,157 +4206,157 @@ Dans la continuité des travaux d’octobre 2020 d’évaluation du régime cadr
 
 #### 1.1. Cabinet du Premier ministre
 
-◆ M. Grégory Abate, conseiller technique fiscalité, prélèvements obligatoires
+- M. Grégory Abate, conseiller technique fiscalité, prélèvements obligatoires
 
 #### 1.2. France Stratégie - Commissariat général à la stratégie et à la prospective
 
-◆ M. Gilles de Margerie, commissaire général
+- M. Gilles de Margerie, commissaire général
 
-◆ M. Rémi Lallement, chef de projet
+- M. Rémi Lallement, chef de projet
 
-◆ M. Mohamed Harfi, expert référent
+- M. Mohamed Harfi, expert référent
 
 #### 1.3. Secrétariat général pour l’investissement (SGPI)
 
-◆ M. Guillaume Boudy, secrétaire général pour l’investissement
+- M. Guillaume Boudy, secrétaire général pour l’investissement
 
-◆ M. Guillaume Fournière, directeur de cabinet
+- M. Guillaume Fournière, directeur de cabinet
 
-◆ Mme Sonia Bayada, directrice des finances et des affaires juridiques
+- Mme Sonia Bayada, directrice des finances et des affaires juridiques
 
-◆ M. Marc Rohfritsch, directeur du programme industrie
+- M. Marc Rohfritsch, directeur du programme industrie
 
 ### 2. Ministère de l’enseignement supérieur, de la recherche et de l’innovation
 
-◆ M. Pierre-Louis AUTIN, direction générale de la recherche et de l’innovation (DGRI), chef du service de l’innovation, du transfert de technologie et de l’action régionale (SITTAR)
+- M. Pierre-Louis AUTIN, direction générale de la recherche et de l’innovation (DGRI), chef du service de l’innovation, du transfert de technologie et de l’action régionale (SITTAR)
 
-◆ Mme Estelle Dhont-Peltrault, adjointe au chef du SITTAR
+- Mme Estelle Dhont-Peltrault, adjointe au chef du SITTAR
 
-◆ Mme Christine Costes, SITTAR, cheffe du département des politiques d’incitation à la recherche et au développement (C1)
+- Mme Christine Costes, SITTAR, cheffe du département des politiques d’incitation à la recherche et au développement (C1)
 
 ### 3. Ministère de l’économie, des finances et de la relance
 
 #### 3.1. Direction du budget
 
-◆ M. Alban Hautier, sous-directeur budgets de l’enseignement scolaire, de la recherche, de l’enseignement supérieur, de l’industrie
+- M. Alban Hautier, sous-directeur budgets de l’enseignement scolaire, de la recherche, de l’enseignement supérieur, de l’industrie
 
-◆ M. Colin Thomas, chef du bureau recherche et enseignement supérieur (3MIRES)
+- M. Colin Thomas, chef du bureau recherche et enseignement supérieur (3MIRES)
 
 #### 3.2. Direction générale des entreprises (DGE)
 
-◆ M. Arnaud Delaunay, service de la compétitivité, de l’innovation et du développement des entreprises (SCIDE), sous-directeur de l’innovation
+- M. Arnaud Delaunay, service de la compétitivité, de l’innovation et du développement des entreprises (SCIDE), sous-directeur de l’innovation
 
-◆ M. Paul Catoire, SCIDE, sous-direction de l’innovation, chargé de mission financement de l’innovation
+- M. Paul Catoire, SCIDE, sous-direction de l’innovation, chargé de mission financement de l’innovation
 
 <!-- p. 141 -->
 <!-- pied-page: 2 -->
 
-◆ M. Camille Buisson, SCIDE, sous-direction de l’innovation, pôle financement de l’innovation et propriété industrielle
+- M. Camille Buisson, SCIDE, sous-direction de l’innovation, pôle financement de l’innovation et propriété industrielle
 
 #### 3.3. Direction générale du Trésor
 
-◆ Mme Isabelle Benoteau, service des politiques publiques (SPP), sous-direction des politiques sectorielles, cheffe du bureau industrie, économie de la connaissance et de l'innovation (POLSEC 1)
+- Mme Isabelle Benoteau, service des politiques publiques (SPP), sous-direction des politiques sectorielles, cheffe du bureau industrie, économie de la connaissance et de l'innovation (POLSEC 1)
 
-◆ M. Guillaume Roulleau, adjoint à la cheffe du bureau POLSEC 1
+- M. Guillaume Roulleau, adjoint à la cheffe du bureau POLSEC 1
 
-◆ M. Emmanuel Bétry, SFE, service du financement de l’économie (SFE), chef du pôle analyse économique du secteur financier – stabilité financière (PAESF)
+- M. Emmanuel Bétry, SFE, service du financement de l’économie (SFE), chef du pôle analyse économique du secteur financier – stabilité financière (PAESF)
 
-◆ M. Benjamin Hadjibeyli, adjoint au chef du PAESF
+- M. Benjamin Hadjibeyli, adjoint au chef du PAESF
 
-◆ Mme Sarah Finkelstein, SFE, sous-direction du financement des entreprises et du marché financier (FINENT), cheffe du bureau du financement et du développement des entreprises (FINENT 2)
+- Mme Sarah Finkelstein, SFE, sous-direction du financement des entreprises et du marché financier (FINENT), cheffe du bureau du financement et du développement des entreprises (FINENT 2)
 
-◆ M. Arthur de Moze, adjoint à la cheffe du bureau FINENT 2
+- M. Arthur de Moze, adjoint à la cheffe du bureau FINENT 2
 
-◆ M. Timothée Huré, adjoint au chef du bureau épargne et marché financier (FINENT 1)
+- M. Timothée Huré, adjoint au chef du bureau épargne et marché financier (FINENT 1)
 
-◆ M. Paul Simon Bénac, adjoint au chef du bureau FINENT 1
+- M. Paul Simon Bénac, adjoint au chef du bureau FINENT 1
 
 ### 4. Bpifrance
 
-◆ M. Paul-François Fournier, directeur exécutif, direction innovation
+- M. Paul-François Fournier, directeur exécutif, direction innovation
 
 ### 5. Entreprises
 
 #### 5.1. Association française des entreprises privées (AFEP)
 
-◆ M. François Soulmagnon, directeur général
+- M. François Soulmagnon, directeur général
 
-◆ Mme Stéphanie Robert, directrice
+- Mme Stéphanie Robert, directrice
 
-◆ M. Nicolas Ragache, chef économiste
+- M. Nicolas Ragache, chef économiste
 
-◆ Mme Laetitia Delaroque, directrice fiscalité
+- Mme Laetitia Delaroque, directrice fiscalité
 
 #### 5.2. Mouvement des entreprises de France (Medef)
 
-◆ M. Yves Dubief, co-président de la commission fiscalité
+- M. Yves Dubief, co-président de la commission fiscalité
 
-◆ M. Jean-Luc Beylat, membre du bureau de la commission innovation
+- M. Jean-Luc Beylat, membre du bureau de la commission innovation
 
-◆ M. Laurent Gouzènes, membre du bureau de la commission innovation
+- M. Laurent Gouzènes, membre du bureau de la commission innovation
 
-◆ M. Amaury de Buchet, membre du bureau de la commission innovation
+- M. Amaury de Buchet, membre du bureau de la commission innovation
 
-◆ M. Alfred de Lassence, membre du bureau de la commission fiscalité
+- M. Alfred de Lassence, membre du bureau de la commission fiscalité
 
-◆ M. Thomas Quatrevalet, membre du bureau de la commission fiscalité
+- M. Thomas Quatrevalet, membre du bureau de la commission fiscalité
 
-◆ M. Patrick Schmitt, directeur recherche et innovation
+- M. Patrick Schmitt, directeur recherche et innovation
 
-◆ M. Arthur Ravier, chargé de mission recherche et innovation
+- M. Arthur Ravier, chargé de mission recherche et innovation
 
-◆ Mme Marie-Pascale Antoni, directrice fiscalité
+- Mme Marie-Pascale Antoni, directrice fiscalité
 
-◆ Mme Sophie Loisiel, chargée de mission fiscalité
+- Mme Sophie Loisiel, chargée de mission fiscalité
 
 <!-- p. 142 -->
 <!-- pied-page: 3 -->
 
 #### 5.3. France Biotech
 
-◆ M. Franck Mouthon, président
+- M. Franck Mouthon, président
 
-◆ M. Olivier Chabanon, délégué général
+- M. Olivier Chabanon, délégué général
 
-◆ Mme Constance Montazel, chargée des relations institutionnelles et affaires publiques
+- Mme Constance Montazel, chargée des relations institutionnelles et affaires publiques
 
-◆ Mme Lucille Chabanel, avocate associée
+- Mme Lucille Chabanel, avocate associée
 
-◆ M. Nicolas Meurant, avocat associé
+- M. Nicolas Meurant, avocat associé
 
 #### 5.4. France Invest
 
-◆ M. Alexis Dupont, directeur général
+- M. Alexis Dupont, directeur général
 
-◆ Mme France Vassaux, directrice générale adjointe
+- Mme France Vassaux, directrice générale adjointe
 
-◆ M. Damien Brisemontier, chargé d’affaires institutionnelles
+- M. Damien Brisemontier, chargé d’affaires institutionnelles
 
 #### 5.5. Société ARMOR
 
-◆ M. Hubert De Boisredon, président-directeur général
+- M. Hubert De Boisredon, président-directeur général
 
-◆ M. Christophe Derennes, directeur industriel
+- M. Christophe Derennes, directeur industriel
 
-◆ M. Antoine Maufroy, responsable du financement de l’innovation
+- M. Antoine Maufroy, responsable du financement de l’innovation
 
 ### 6. Académiques et OCDE
 
 #### 6.1. Académiques
 
-◆ M. Philippe Aghion, professeur au Collège de France et à la London School of Economics
+- M. Philippe Aghion, professeur au Collège de France et à la London School of Economics
 
-◆ M. Antoine Bozio, directeur de l’Institut des politiques publiques (IPP)
+- M. Antoine Bozio, directeur de l’Institut des politiques publiques (IPP)
 
-◆ M. Xavier Jaravel, professeur d’économie à la London School of Economics
+- M. Xavier Jaravel, professeur d’économie à la London School of Economics
 
 #### 6.2. Organisation de coopération et de développement économiques (OCDE)
 
-◆ M. David Bradbury, centre de politique et d’administration fiscale, chef de la division de la politique de l’impôt et de la statistique297
+- M. David Bradbury, centre de politique et d’administration fiscale, chef de la division de la politique de l’impôt et de la statistique297
 
-◆ M. Pierce O’Reilly, division de la politique de l’impôt et de la statistique, chef de l’unité fiscalité des entreprises et internationale298
+- M. Pierce O’Reilly, division de la politique de l’impôt et de la statistique, chef de l’unité fiscalité des entreprises et internationale298
 
-◆ Mme Ana Cinta Gonzalez, économiste à l’unité fiscalité des entreprises et internationale
+- Mme Ana Cinta Gonzalez, économiste à l’unité fiscalité des entreprises et internationale
 
 [^297]: 297 Centre for Tax Policy and Administration, Head of the Tax Policy and Statistics Division 298 Tax Policy and Statistics Division
 
@@ -4369,9 +4394,13 @@ Les calculs sont réalisés à législation 2020 : en particulier, les frais de 
 
 Concernant les résultats (cf. tableau 1) :
 
-◆ le calcul au niveau du groupe est décliné selon trois critères : le groupe fiscal, le groupe économique défini par 50 % de possession du capital, et le groupe économique défini par 95 % de possession du capital. Les contours des groupes sont difficiles à cerner. • les groupes économiques sont définis sur la base des Liaisons Financières (Lifi) de l’INSEE, qui fournit des informations sur les sociétés-mères et les taux de contrôle des filiales ; l’information sur le groupe fiscal est disponible dans les liasses fiscales CIR ; • le comportement des entreprises est supposé inchangé : supposer une diminution des dépenses de R&D à la suite de la consolidation au niveau du groupe pour les plus grandes entreprises ne paraît pas être une hypothèse pertinente d’après les récents résultats de l’Institut des Politiques Publiques (IPP)299.
+- le calcul au niveau du groupe est décliné selon trois critères : le groupe fiscal, le groupe économique défini par 50 % de possession du capital, et le groupe économique défini par 95 % de possession du capital. Les contours des groupes sont difficiles à cerner.
+- les groupes économiques sont définis sur la base des Liaisons Financières (Lifi) de l’INSEE, qui fournit des informations sur les sociétés-mères et les taux de contrôle des filiales ; l’information sur le groupe fiscal est disponible dans les liasses fiscales CIR ;
+- le comportement des entreprises est supposé inchangé : supposer une diminution des dépenses de R&D à la suite de la consolidation au niveau du groupe pour les plus grandes entreprises ne paraît pas être une hypothèse pertinente d’après les récents résultats de l’Institut des Politiques Publiques (IPP)299.
 
-◆ la suppression de la sous-traitance privée est déclinée selon deux estimations : • une estimation statique, sans effet de comportement : la suppression de la sous-traitance privée conduit les entreprises sous-traitantes françaises à déclarer elles-mêmes leurs dépenses au CIR au taux de 30 % (ce qui fait légèrement augmenter le coût budgétaire car celles-ci ne sont plus plafonnées) contrairement aux entreprises sous-traitantes étrangères qui ne sont pas éligibles (ce qui génère des économies budgétaires). ; • une estimation avec effets de comportement : i) du fait du plafonnement il y aurait une sous-déclaration de 3,5 % des dépenses de sous-traitance privée qui n’a plus lieu d’être avec la réforme ; ii) les entreprises devraient relocaliser 20% de leur sous-traitance privée étrangère sur des entreprises françaises.
+- la suppression de la sous-traitance privée est déclinée selon deux estimations :
+- une estimation statique, sans effet de comportement : la suppression de la sous-traitance privée conduit les entreprises sous-traitantes françaises à déclarer elles-mêmes leurs dépenses au CIR au taux de 30 % (ce qui fait légèrement augmenter le coût budgétaire car celles-ci ne sont plus plafonnées) contrairement aux entreprises sous-traitantes étrangères qui ne sont pas éligibles (ce qui génère des économies budgétaires). ;
+- une estimation avec effets de comportement : i) du fait du plafonnement il y aurait une sous-déclaration de 3,5 % des dépenses de sous-traitance privée qui n’a plus lieu d’être avec la réforme ; ii) les entreprises devraient relocaliser 20% de leur sous-traitance privée étrangère sur des entreprises françaises.
 
 1
 
@@ -4405,21 +4434,25 @@ Le scénario de référence est issu de simulations à partir de la créance de 
 
 Pour chacun des scénarios, les tableaux présentent l’impact budgétaire :
 
-◆ au niveau agrégé ;
+- au niveau agrégé ;
 
-◆ par catégorie d’entreprises, avec un calcul au niveau de l’unité légale (cf. tableau 3) et un calcul au niveau groupe économique défini comme 95 % de détention (cf. tableau 4) : • la catégorie d’entreprise est une combinaison du nombre de salariés, de la taille du bilan et du chiffre d’affaires : ces informations sont issues d’un appariement avec les liasses fiscales FARE, quasi-exhaustives sur le champ des sociétés non financières mais ne couvrant pas certains secteurs comme la finance ou l’agriculture ; • pour les valeurs manquantes (85 % de la créance CIR est couverte par les données FARE), la catégorie est imputée sur la base de la seule la tranche d’effectif, disponible dans les liasses fiscales CIR.
+- par catégorie d’entreprises, avec un calcul au niveau de l’unité légale (cf. tableau 3) et un calcul au niveau groupe économique défini comme 95 % de détention (cf. tableau 4) :
+- la catégorie d’entreprise est une combinaison du nombre de salariés, de la taille du bilan et du chiffre d’affaires : ces informations sont issues d’un appariement avec les liasses fiscales FARE, quasi-exhaustives sur le champ des sociétés non financières mais ne couvrant pas certains secteurs comme la finance ou l’agriculture ;
+- pour les valeurs manquantes (85 % de la créance CIR est couverte par les données FARE), la catégorie est imputée sur la base de la seule la tranche d’effectif, disponible dans les liasses fiscales CIR.
 
-◆ par secteur, avec un calcul niveau de l’unité légale (cf. tableau 3) et un calcul au niveau du groupe économique défini comme 95 % de détention (cf. tableau 4) : • quand le calcul est réalisé au niveau de l’unité légale, le secteur d’activité correspond au secteur de la branche R&D de l’entreprise (disponible avec l’enquête R&D du MESRI) ; • quand le calcul est réalisé au niveau groupe économique, le secteur d’activité correspond au secteur d’activité du groupe et pour les entreprises indépendantes, le secteur d’activité correspond au secteur de la branche R&D de l’entreprise (sauf si information indisponible et dans ce cas le secteur utilisé est le secteur APE).
+- par secteur, avec un calcul niveau de l’unité légale (cf. tableau 3) et un calcul au niveau du groupe économique défini comme 95 % de détention (cf. tableau 4) :
+- quand le calcul est réalisé au niveau de l’unité légale, le secteur d’activité correspond au secteur de la branche R&D de l’entreprise (disponible avec l’enquête R&D du MESRI) ;
+- quand le calcul est réalisé au niveau groupe économique, le secteur d’activité correspond au secteur d’activité du groupe et pour les entreprises indépendantes, le secteur d’activité correspond au secteur de la branche R&D de l’entreprise (sauf si information indisponible et dans ce cas le secteur utilisé est le secteur APE).
 
 L’information sur la part « verte » de la R&D de l’entreprise est extraite de l’enquête R&D, mais celle-ci n’est pas exhaustive :
 
-◆ sur un millésime T de créance CIR, l’appariement est réalisé avec les enquêtes R&D de T-2 à T+1 pour maximiser la couverture du taux de R&D « verte » ;
+- sur un millésime T de créance CIR, l’appariement est réalisé avec les enquêtes R&D de T-2 à T+1 pour maximiser la couverture du taux de R&D « verte » ;
 
 2
 
 <!-- p. 148 -->
 
-◆ pour les valeurs manquantes (79 % de la créance CIR est couverte), les dépenses « vertes » sont imputées à partir d’une régression linéaire, fonction du secteur, taille, ratios financiers (résultat, dividende, etc.) et du montant de R&D (R2 = 0,25).
+- pour les valeurs manquantes (79 % de la créance CIR est couverte), les dépenses « vertes » sont imputées à partir d’une régression linéaire, fonction du secteur, taille, ratios financiers (résultat, dividende, etc.) et du montant de R&D (R2 = 0,25).
 
 Il convient de noter que, pour chaque scénario, seul un raisonnement en variation par rapport à la référence et non en volume (de dépenses ou d’économies) est pertinent compte tenu des approximations de la micro-simulation (la créance de référence simulée à législation 2020 n’est pas exactement égale à la créance observée).
 
@@ -4433,9 +4466,9 @@ Tableau 2 : Modalités de mise en œuvre des scénarios 2 et 3 de la mission
 | › Scénario 2b | Suppression du taux de 5 % et de l’abaissement du plafond de dépenses de 100 M€ à |
 | › | 20 M€, avec un taux augmenté à 40 % |
 | › Scénario 2c | Suppression du plafond de 100 M€ et du taux de 5 % et introduction de trois taux : |
-| ›› | ▪ 40 % pour les petites et moyennes entreprises (PME) |
-| ›› | ▪ 25 % pour les entreprises de taille intermédiaire (ETI) |
-| ›› | ▪ 10 % pour les grandes entreprises |
+| ›› | 40 % pour les petites et moyennes entreprises (PME) |
+| ›› | 25 % pour les entreprises de taille intermédiaire (ETI) |
+| ›› | 10 % pour les grandes entreprises |
 | ›› Scénario 3a | Instauration d’un taux de 60 % pour les dépenses de R&D « vertes » sans seuil ni plafond, les autres caractéristiques du CIR demeurant inchangées |
 | ›› Scénario 3b | Instauration d’un taux de 60 % pour les dépenses de R&D « vertes » sans seuil ni plafond, avec pour les autres dépenses de R&D une suppression du taux de 5 % et de l’abaissement du plafond de 100 M€ à 20 M€, et un taux inchangé à 30 % |
 | › Scénario 3c | Instauration d’un taux de 60 % pour les dépenses de R&D « vertes » sans seuil ni plafond, avec pour les autres dépenses de R&D une suppression du taux de 5 % et de l’abaissement du plafond de 100 M€ à 20 M€, et une augmentation du taux à 35 % |
@@ -4534,7 +4567,7 @@ Tableau 4 : Impact budgétaire des différents scénarios (calcul niveau groupe 
 
 ### 1. Allemagne
 
-◆ Question 1 : Quelle est la part des aides fiscales dans le total des soutiens publics en faveur de la recherche et développement (R&D) et l’innovation ?
+- Question 1 : Quelle est la part des aides fiscales dans le total des soutiens publics en faveur de la recherche et développement (R&D) et l’innovation ?
 
 Si le gouvernement fédéral privilégiait traditionnellement les leviers transversaux (via des mesures de baisse du coût du travail par exemple) à une intervention directe, le pays s’est doté le 1er janvier 2020 d’un dispositif fiscal similaire au crédit d’impôt recherche (CIR), la Forschungszulagengesetz (Forschungszulage signifiant littéralement allocation recherche, ci-après FZ). Ce dispositif constitue la seule aide fiscale en vigueur en Allemagne en faveur de la R&D et de l’innovation.
 
@@ -4544,7 +4577,7 @@ Toutefois, et à titre prospectif, lors de son vote, le coût budgétaire annuel
 
 S’agissant de leur répartition entre les différents secteurs, seuls les chiffres 2019 sont disponibles à ce stade, ils montrent un investissement privé à hauteur de 69 %, le solde se répartissant entre les universités et instituts de recherche pour 17,5 % et les collectivités publiques (État fédéral inclus) pour 13,5 %.
 
-◆ Question 2 : Quels sont les aides fiscales existantes en faveur de la R&D et l’innovation ?
+- Question 2 : Quels sont les aides fiscales existantes en faveur de la R&D et l’innovation ?
 
 La FZ est la seule aide fiscale existante en Allemagne en faveur de la R&D et l’innovation. Lors de sa mise en place au 1er janvier 2020, elle permettait d’obtenir un crédit d’impôt à hauteur de 25 % des dépenses éligibles, limité à 500 000 € par entreprise (les dépenses éligibles étant plafonnées à 2 M€/an), sous forme de subventions. Les dépenses éligibles comprennent uniquement les frais de personnel dédiés à la R&D (hors fonctions support et dirigeants) ainsi que les frais de sous-traitance réalisés dans un État-membre de l’UE ou de l’EEE, à hauteur de 60% du montant des prestations facturées. La FZ est prioritairement imputée sur l’impôt dû, mais l’éventuel excédent est remboursable. S’agissant du cas particulier des entrepreneurs individuels, leur rémunération est prise en compte pour un forfait horaire de 40 €, plafonné à 40 heures par semaine.
 
@@ -4552,23 +4585,23 @@ La FZ est la seule aide fiscale existante en Allemagne en faveur de la R&D et l�
 
 La loi prévoit une procédure en deux étapes pour la demande de subvention de recherche :
 
-◆ dans un premier temps, une demande de certification doit être soumise à l’organisme de certification pour l’allocation recherche (Bescheinigungsstelle Forschungszulage, ci-après BSFZ). Cet organisme certifie que les activités de l’entreprise relèvent des exigences légales en matière de R&D et qu’il existe donc un droit à une allocation de recherche sur le fond. Les projets éligibles à la FZ doivent relever de la recherche fondamentale, de la recherche appliquée ou du développement expérimental, et les dépenses entrer dans le cadre dit du « Manuel de Frascati ». Il n’y a aucune restriction sur la forme juridique, l’activité ou la taille des entreprises concernées, dès lors qu’elles sont assujetties à l’impôt sur les sociétés, c’est-à-dire qu’elles ont leur siège en Allemagne. Le cas échéant, il délivre ensuite au demandeur une attestation certifiant de l’existence d’un projet de recherche. Cette attestation est requise pour pouvoir passer à l’étape suivante ;
+- dans un premier temps, une demande de certification doit être soumise à l’organisme de certification pour l’allocation recherche (Bescheinigungsstelle Forschungszulage, ci-après BSFZ). Cet organisme certifie que les activités de l’entreprise relèvent des exigences légales en matière de R&D et qu’il existe donc un droit à une allocation de recherche sur le fond. Les projets éligibles à la FZ doivent relever de la recherche fondamentale, de la recherche appliquée ou du développement expérimental, et les dépenses entrer dans le cadre dit du « Manuel de Frascati ». Il n’y a aucune restriction sur la forme juridique, l’activité ou la taille des entreprises concernées, dès lors qu’elles sont assujetties à l’impôt sur les sociétés, c’est-à-dire qu’elles ont leur siège en Allemagne. Le cas échéant, il délivre ensuite au demandeur une attestation certifiant de l’existence d’un projet de recherche. Cette attestation est requise pour pouvoir passer à l’étape suivante ;
 
 1
 
 <!-- p. 155 -->
 
-◆ dans un deuxième temps, la demande d’allocation de recherche doit être soumise à l’administration fiscale qui détermine le montant de l’allocation, selon les critères détaillés ci-dessus.
+- dans un deuxième temps, la demande d’allocation de recherche doit être soumise à l’administration fiscale qui détermine le montant de l’allocation, selon les critères détaillés ci-dessus.
 
 La FZ est compatible avec d’autres aides à la recherche. Toutefois, les aides ne peuvent être prises en compte au titre de plusieurs mécanismes simultanément et le total global des aides d’Etat (financements européens compris) pour un même projet ne peut dépasser 15 M€ par projet.
 
-◆ Question 3 : Quelles ont été les évolutions significatives des aides fiscales en faveur de la R&D et de l’innovation sur les cinq dernières années ?
+- Question 3 : Quelles ont été les évolutions significatives des aides fiscales en faveur de la R&D et de l’innovation sur les cinq dernières années ?
 
 La question d’un soutien fiscal à la R&D est présente dans le débat économique allemand depuis la fin des années 2000. Cette modalité de soutien public à l’innovation (inexistante jusque-là au profit des aides directes) avait été actée dans son principe par le contrat de coalition SPD-CDU/CSU en 2018.
 
 La Forschungszulagengesetz (FZulG), loi introduisant la FZ, a ainsi été adoptée par le Bundestag en novembre 2019. La FZ a ensuite vu son enveloppe renforcée pour une durée de cinq ans dans le cadre du plan de relance allemand présenté en juin 2020 (cf. réponse à la question 2). Il pourrait cependant s’avérer compliqué de revenir sur cette hausse du plafond des dépenses éligibles après 2026.
 
-◆ Question 4 : Les aides fiscales en faveur de la R&D et l’innovation ciblent-elles les petites et moyennes entreprises (PME) ?
+- Question 4 : Les aides fiscales en faveur de la R&D et l’innovation ciblent-elles les petites et moyennes entreprises (PME) ?
 
 La loi ne comporte pas de ciblage spécifique sur les TPE et PME, mis à part un plafonnement de l’assiette fiscale à 2 M€ par an (augmenté au 1er juillet 2020 à 4 M€ par an sur la durée du plan de relance). Ce plafonnement constitue selon les autorités allemandes un soutien particulier pour les PME (qui investissaient avant la crise sanitaire en moyenne 260 000 € par an dans la R&D selon le ministère fédéral de l’économie et de l’énergie - BMWi). Le BMWi avance également que l’introduction des frais de sous-traitance dans les dépenses éligibles au FZ participe également du soutien aux PME.
 
@@ -4576,7 +4609,7 @@ Ces affirmations sont cependant à nuancer, les résultats d’une enquête men�
 
 Ainsi, et au regard également de la lourdeur administrative du dispositif, la FZ est susceptible de n’avoir qu’un effet marginal sur les PME.
 
-◆ Question 5 : Les aides fiscales en faveur de la R&D et de l’innovation ont-elles été évaluées ? Ces évaluations ont-elles conduit à des évolutions des dispositifs ?
+- Question 5 : Les aides fiscales en faveur de la R&D et de l’innovation ont-elles été évaluées ? Ces évaluations ont-elles conduit à des évolutions des dispositifs ?
 
 L’évaluation du dispositif a été prévue à l’issue d’une période maximale de cinq ans à compter de l’entrée en vigueur de la loi le 1er janvier 2020 (FZulG, §17, (1)).
 
@@ -4586,15 +4619,15 @@ L’évaluation du dispositif a été prévue à l’issue d’une période maxi
 
 <!-- p. 156 -->
 
-◆ Question 6 : Existe-t-il des aides fiscales visant à encourager la collaboration entre la R&D publique et l’innovation privée ?
+- Question 6 : Existe-t-il des aides fiscales visant à encourager la collaboration entre la R&D publique et l’innovation privée ?
 
 La coopération entre la R&D publique et l’innovation privée est fortement encouragée par le gouvernement fédéral allemand. La politique mise en place par le gouvernement passait cependant jusqu’à l’introduction de la FZ exclusivement par des canaux directs, principalement :
 
-◆ le soutien à la société Fraunhofer (organisme spécialisé dans le transfert technologique, l’innovation et la recherche appliquée en direction de l’industrie, des services et du secteur public)302 ;
+- le soutien à la société Fraunhofer (organisme spécialisé dans le transfert technologique, l’innovation et la recherche appliquée en direction de l’industrie, des services et du secteur public)302 ;
 
-◆ le soutien aux grands organismes de recherche allemands (Agence allemande de moyens pour la recherche – DFG, Société Max Planck, Communauté Helmholtz...) qui possèdent chacun une stratégie propre en ce qui concerne la recherche collaborative ;
+- le soutien aux grands organismes de recherche allemands (Agence allemande de moyens pour la recherche – DFG, Société Max Planck, Communauté Helmholtz...) qui possèdent chacun une stratégie propre en ce qui concerne la recherche collaborative ;
 
-◆ la mise en place d’une série de programmes pour faciliter les partenariats public-privés et renforcer la composante industrielle du paysage de la recherche allemand.
+- la mise en place d’une série de programmes pour faciliter les partenariats public-privés et renforcer la composante industrielle du paysage de la recherche allemand.
 
 Dans le cadre de la Forschungszulagengesetz, le législateur allemand a introduit une composante fiscale dans la politique de soutien au transfert, en permettant l’extension du crédit d’impôts aux dépenses de R&D sous-traitées, de manière à favoriser les coopérations entre entreprises ainsi qu’avec les instituts publics/universitaires. À noter que pour cette typologie de dépenses, le montant pris en compte est limité à 60 % du montant des prestations facturées, à l’exclusion des projets externalisés sous-traités en tout ou partie par l’attributaire. (FZulG, §3, (4)).
 
@@ -4606,7 +4639,7 @@ Dans le cadre de la Forschungszulagengesetz, le législateur allemand a introdui
 
 ### 2. Canada
 
-◆ Question 1 : Quelle est la part des aides fiscales dans le total des soutiens publics en faveur de la recherche et développement (R&D) et l’innovation ?
+- Question 1 : Quelle est la part des aides fiscales dans le total des soutiens publics en faveur de la recherche et développement (R&D) et l’innovation ?
 
 En 2018, dernière année connue, le soutien total du Canada aux dépenses de R&D des entreprises a représenté 4,9 Md de dollars canadiens (CAD) (3,3 Md€), soit 0,22 % du PIB, ce qui est légèrement supérieur à la moyenne de 0,18 % de l’OCDE pour cette année. Ce soutien est offert à la fois par le biais d’incitations fiscales et de financements publics directs, le soutien fiscal représentant 76 % du total en 2018, supérieur à la moyenne de 56 % de l’OCDE. Environ 30 % de l’aide fiscale est fournie par les gouvernements provinciaux.
 
@@ -4638,23 +4671,25 @@ Source : OECD, R&D Tax Incentives Database, http://oe.cd/rdtax, Septembre 2021.
 
 <!-- p. 158 -->
 
-◆ Question 2 : Quels sont les aides fiscales existantes en faveur de la R&D et l’innovation ?
+- Question 2 : Quels sont les aides fiscales existantes en faveur de la R&D et l’innovation ?
 
 Au niveau fédéral, la seule incitation fiscale canadienne à l’appui de la R&D est le Programme de recherche scientifique et de développement expérimental (RS&DE). Il s’agit du plus important programme fédéral à l’appui de la R&D, ayant fourni de 2,8 Md CAD (1,9 Md€) en aides fiscales en 2018 à plus de 20 000 demandeurs par an qui comprennent des sociétés, des particuliers et des trusts.
 
 Le programme de RS&DE comporte deux volets :
 
-◆ un crédit d’impôt à l’investissement sur les dépenses de RS&DE, qui réduit l’impôt sur le revenu notifié. Les crédits inutilisés peuvent être reportés sur les 20 années suivantes et sur les trois années précédentes afin de réduire l’impôt à payer au cours de ces années, et sont partiellement ou entièrement remboursables pour les petites et moyennes sociétés privées sous contrôle canadien (SPCC) ;
+- un crédit d’impôt à l’investissement sur les dépenses de RS&DE, qui réduit l’impôt sur le revenu notifié. Les crédits inutilisés peuvent être reportés sur les 20 années suivantes et sur les trois années précédentes afin de réduire l’impôt à payer au cours de ces années, et sont partiellement ou entièrement remboursables pour les petites et moyennes sociétés privées sous contrôle canadien (SPCC) ;
 
-◆ une déduction de l’impôt sur le revenu, qui permet de passer immédiatement en charges toutes les dépenses admissibles. Cela comprend la plupart des dépenses courantes des entreprises qui sont directement liées à la RS&DE, notamment les traitements et salaires, les matériaux, les frais généraux et les contrats. La valeur totale des dépenses admissibles est ajoutée à un compte de déductions inutilisées pour la RS&DE, qui peuvent être utilisées à la discrétion du contribuable. Les déductions inutilisées peuvent être reportées indéfiniment.
+- une déduction de l’impôt sur le revenu, qui permet de passer immédiatement en charges toutes les dépenses admissibles. Cela comprend la plupart des dépenses courantes des entreprises qui sont directement liées à la RS&DE, notamment les traitements et salaires, les matériaux, les frais généraux et les contrats. La valeur totale des dépenses admissibles est ajoutée à un compte de déductions inutilisées pour la RS&DE, qui peuvent être utilisées à la discrétion du contribuable. Les déductions inutilisées peuvent être reportées indéfiniment.
 
 La RS&DE est un crédit d’impôt à l’investissement basé sur le volume, offert à deux taux différents :
 
-◆ les crédits d’impôt généraux à l’investissement pour la RS&DE sont disponibles à un taux de 15 % sur les dépenses de RS&DE admissibles et ne sont pas remboursables. Les crédits d’impôt à l’investissement non utilisés peuvent être reportés rétrospectivement jusqu’à trois ans et prospectivement jusqu’à 20 ans pour être appliqués aux impôts payables au cours de ces années ;
+- les crédits d’impôt généraux à l’investissement pour la RS&DE sont disponibles à un taux de 15 % sur les dépenses de RS&DE admissibles et ne sont pas remboursables. Les crédits d’impôt à l’investissement non utilisés peuvent être reportés rétrospectivement jusqu’à trois ans et prospectivement jusqu’à 20 ans pour être appliqués aux impôts payables au cours de ces années ;
 
-◆ un taux amélioré, entièrement remboursable, de 35 % est disponible pour les SPCC sur les dépenses admissibles jusqu’à 3 M CAD (2 M€). Un certain nombre de conditions sont applicables aux SPCC qui demandent ce remboursement : • la limite de dépenses de 3 M CAD doit être partagée entre les sociétés associées et est progressivement réduite en fonction du capital imposable de l’année précédente des SPCC. La limite demeure à 3 M CAD pour le capital imposable jusqu’à 10 M CAD (6 M€). Elle diminue ensuite progressivement selon une formule spécifiée pour les niveaux de capital imposable de l’année précédente au-delà de 10 M CAD et est totalement éliminée lorsque le capital imposable atteint 50 M CAD (34 M€) ; • les SPCC dont les dépenses dépassent le seuil de 3 M CAD sont admissibles au crédit d’impôt général non remboursable de 15 % (bien qu’il soit possible de rembourser jusqu’à 40 % de ces crédits sous certaines conditions) ;
+- un taux amélioré, entièrement remboursable, de 35 % est disponible pour les SPCC sur les dépenses admissibles jusqu’à 3 M CAD (2 M€). Un certain nombre de conditions sont applicables aux SPCC qui demandent ce remboursement :
+- la limite de dépenses de 3 M CAD doit être partagée entre les sociétés associées et est progressivement réduite en fonction du capital imposable de l’année précédente des SPCC. La limite demeure à 3 M CAD pour le capital imposable jusqu’à 10 M CAD (6 M€). Elle diminue ensuite progressivement selon une formule spécifiée pour les niveaux de capital imposable de l’année précédente au-delà de 10 M CAD et est totalement éliminée lorsque le capital imposable atteint 50 M CAD (34 M€) ;
+- les SPCC dont les dépenses dépassent le seuil de 3 M CAD sont admissibles au crédit d’impôt général non remboursable de 15 % (bien qu’il soit possible de rembourser jusqu’à 40 % de ces crédits sous certaines conditions) ;
 
-◆ les particuliers (entreprises individuelles) et les fiducies sont admissibles à un crédit d’impôt de 15 %, qui est remboursable à 40 %.
+- les particuliers (entreprises individuelles) et les fiducies sont admissibles à un crédit d’impôt de 15 %, qui est remboursable à 40 %.
 
 Les dépenses admissibles de RS&DE comprennent les dépenses internes engagées pour des travaux de R&D admissibles dans le domaine de la recherche fondamentale, appliquée et expérimentale. La définition des travaux de R&D admissibles est conforme à la définition standard de l’OCDE.
 
@@ -4666,15 +4701,15 @@ La définition canadienne de la R&D exclut : la recherche en sciences sociales e
 
 Les dépenses admissibles comprennent uniquement les dépenses courantes directement attribuables aux travaux de R&D, soit :
 
-◆ les traitements et salaires du personnel de R&D directement impliqué dans les travaux de R&D. Cela comprend une partie des traitements et salaires pour les travaux de R&D effectués à l’étranger par les employés de la société qui doivent être des résidents du Canada ;
+- les traitements et salaires du personnel de R&D directement impliqué dans les travaux de R&D. Cela comprend une partie des traitements et salaires pour les travaux de R&D effectués à l’étranger par les employés de la société qui doivent être des résidents du Canada ;
 
-◆ le coût des matériaux ;
+- le coût des matériaux ;
 
-◆ les dépenses de contrats pour la RS&DE effectuée en leur nom (80 % des paiements de contrats depuis 2014) ;
+- les dépenses de contrats pour la RS&DE effectuée en leur nom (80 % des paiements de contrats depuis 2014) ;
 
-◆ les frais généraux et autres dépenses (le taux de remplacement qui peut être utilisé pour le calcul des frais généraux a été progressivement réduit de 65 % à 55 %) ;
+- les frais généraux et autres dépenses (le taux de remplacement qui peut être utilisé pour le calcul des frais généraux a été progressivement réduit de 65 % à 55 %) ;
 
-◆ les paiements à des tiers (80 % des paiements depuis 2014).
+- les paiements à des tiers (80 % des paiements depuis 2014).
 
 Les dépenses en capital, telles que les machines, les équipements et les bâtiments, ne sont pas admissibles à l’incitation fiscale à la RS&DE depuis 2014, mais peuvent être déduites du revenu de l’entreprise à titre de dépense d’amortissement ordinaire (déduction pour amortissement).
 
@@ -4715,27 +4750,27 @@ Source : Compiled by Department of Finance.
 <!-- p. 161 -->
 <!-- entete-page: 8 -->
 
-◆ Question 3 : Quelles ont été les évolutions significatives des aides fiscales en faveur de la R&D et de l’innovation sur les cinq dernières années ?
+- Question 3 : Quelles ont été les évolutions significatives des aides fiscales en faveur de la R&D et de l’innovation sur les cinq dernières années ?
 
 Le budget fédéral de mars 2019 a annoncé un changement dans la façon dont est déterminée la limite des dépenses de 3 M CAD qui plafonne l’admissibilité des SPCC au crédit d’impôt remboursable bonifié de 35 %. Avant mars 2019, la limite des dépenses de 3 M CAD était une fonction décroissante à la fois du revenu imposable et du capital imposable de l’année précédente. La limite était progressivement réduite et entièrement éliminée lorsque le revenu imposable de l’année précédente était de 800 000 CAD (550 000 €) ou que le capital imposable de l’année précédente était de 50 M CAD. À partir de mars 2019, seul le capital imposable est utilisé comme facteur pour déterminer la limite de dépenses annuelle d’une SPCC.
 
-◆ Question 4 : Les aides fiscales en faveur de la R&D et l’innovation ciblent-elles les petites et moyennes entreprises ?
+- Question 4 : Les aides fiscales en faveur de la R&D et l’innovation ciblent-elles les petites et moyennes entreprises ?
 
 Certaines caractéristiques des programmes d’incitation fiscale à la R&D du Canada ciblent les PME. Par exemple, le crédit d’impôt remboursable amélioré qui est offert par l’entremise du programme fédéral de RS&DE au taux de 35 % pour un maximum de 3 M CAD de dépenses admissibles n’est offert qu’aux petites et moyennes sociétés privées sous contrôle canadien (SPCC).
 
-◆ Question 5 : Les aides fiscales en faveur de la R&D et de l’innovation ont-elles été évaluées ? Ces évaluations ont-elles conduit à des évolutions des dispositifs ?
+- Question 5 : Les aides fiscales en faveur de la R&D et de l’innovation ont-elles été évaluées ? Ces évaluations ont-elles conduit à des évolutions des dispositifs ?
 
 Le ministère des Finances canadien évalue continuellement le programme d’incitatifs fiscaux à la RS&DE afin d’en évaluer la pertinence et l’efficacité.
 
 Des évaluations plus spécifiques ont été menées par le passé :
 
-◆ le programme de la RS&DE a été évalué dans le cadre de l’examen des programmes d’innovation annoncé dans le budget fédéral 2017 ;
+- le programme de la RS&DE a été évalué dans le cadre de l’examen des programmes d’innovation annoncé dans le budget fédéral 2017 ;
 
-◆ dans le cadre du budget 2012, une étude et des consultations sur les honoraires conditionnels facturés par les préparateurs de déclarations de revenus pour les demandes de RS&DE ont été lancées ;
+- dans le cadre du budget 2012, une étude et des consultations sur les honoraires conditionnels facturés par les préparateurs de déclarations de revenus pour les demandes de RS&DE ont été lancées ;
 
-◆ enfin, dans le cadre du budget 2010, une évaluation complète du soutien à la R&D afin d’optimiser les contributions du gouvernement du Canada à l’innovation et aux possibilités économiques connexes pour les entreprises a été menée. Cette évaluation s’est traduite par la mise en place, en 2011, d’un groupe d’experts, qui a ensuite émis un certain nombre de recommandations visant à améliorer le programme de RS&DE.
+- enfin, dans le cadre du budget 2010, une évaluation complète du soutien à la R&D afin d’optimiser les contributions du gouvernement du Canada à l’innovation et aux possibilités économiques connexes pour les entreprises a été menée. Cette évaluation s’est traduite par la mise en place, en 2011, d’un groupe d’experts, qui a ensuite émis un certain nombre de recommandations visant à améliorer le programme de RS&DE.
 
-◆ Question 6 : Existe-t-il des aides fiscales visant à encourager la collaboration entre la R&D publique et l’innovation privée ?
+- Question 6 : Existe-t-il des aides fiscales visant à encourager la collaboration entre la R&D publique et l’innovation privée ?
 
 Le gouvernement fédéral n’offre pas ce type d’incitatifs fiscaux, contrairement à ce qui se passe du côté du soutien direct des programmes fédéraux, où la promotion de la coopération entre le secteur public et le secteur privé est souvent un objectif et parfois une exigence. Au niveau provincial, il existe un certain nombre de programmes fiscaux qui soutiennent le travail de collaboration en matière de R&D entre les entreprises et les établissements de recherche publics (voir le tableau de la question 2).
 
@@ -4744,7 +4779,17 @@ Le gouvernement fédéral n’offre pas ce type d’incitatifs fiscaux, contrair
 <!-- p. 162 -->
 <!-- entete-page: 9 -->
 
-◆ Documents, références et sites internet utiles : • Scientific Research and Experimental Development Tax Incentive (SR&ED) [lien] • SR&ED guidelines, policies and procedures [lien] • SR&ED Investment Tax Credit Policy [lien] • Summary of changes to SR&ED program [lien] • Changes to SR&ED claim review process during the COVID-19 crisis [lien] • Budget 2019 changes to SR&ED Program [lien] • Summary of provincial and territorial R&D tax credits [lien] • Quebec tax credits for R&D [lien] • Innovation Canada: A Call to Action (2011), Report of the Expert Panel on Research and Development [lien] • OECD, R&D Tax Incentives: Canada (2020) [lien]
+- Documents, références et sites internet utiles :
+- Scientific Research and Experimental Development Tax Incentive (SR&ED) [lien]
+- SR&ED guidelines, policies and procedures [lien]
+- SR&ED Investment Tax Credit Policy [lien]
+- Summary of changes to SR&ED program [lien]
+- Changes to SR&ED claim review process during the COVID-19 crisis [lien]
+- Budget 2019 changes to SR&ED Program [lien]
+- Summary of provincial and territorial R&D tax credits [lien]
+- Quebec tax credits for R&D [lien]
+- Innovation Canada: A Call to Action (2011), Report of the Expert Panel on Research and Development [lien]
+- OECD, R&D Tax Incentives: Canada (2020) [lien]
 
 9
 
@@ -4753,7 +4798,7 @@ Le gouvernement fédéral n’offre pas ce type d’incitatifs fiscaux, contrair
 
 ### 3. Corée du Sud
 
-◆ Question 1 : Quelle est la part des aides fiscales dans le total des soutiens publics en faveur de la recherche et développement (R&D) et l’innovation ?
+- Question 1 : Quelle est la part des aides fiscales dans le total des soutiens publics en faveur de la recherche et développement (R&D) et l’innovation ?
 
 Selon les dernières données de l’OCDE303, la part des incitations fiscales dans le total des engagements financiers publics consacrés à la R&D atteignait en 2018 46 % du total du soutien public à la R&D, une part qui oscille entre 45 % et 54 % sur la période 2007-2018. La Corée est classée 4ème pays de l’OCDE en termes de soutien public à la R&D en 2018, soit un taux équivalent à 0,29 % du PIB. En 2020, le total des incitations fiscales en faveur de la R&D s’élevait à 2,6 Md$ (3 Tr wons) selon le ministère des finances. La fiscalité en faveur de la R&D représentait 5,8 % du total des avantages fiscaux en 2020 selon cette même source.
 
@@ -4782,13 +4827,13 @@ Source : Ministère coréen des finances.
 <!-- p. 164 -->
 <!-- entete-page: 11 -->
 
-◆ Question 2 : Quels sont les aides fiscales existantes en faveur de la R&D et l’innovation ?
+- Question 2 : Quels sont les aides fiscales existantes en faveur de la R&D et l’innovation ?
 
 La Corée a mis en place son propre système d’aides fiscales en faveur de la R&D au début des années 1980, notamment à travers la « Restriction of Special Taxation Act ». L’article 142-2 de la loi définit les avantages fiscaux (i.e. « tax expenditure ») comme suit : « the financial support pertaining to special taxation, such as reduction or exemption of tax, non-taxation, income deduction, tax deduction, application of favored-tax rate, or deferral of tax ». Les aides fiscales en faveur de la R&D sont précisées dans la section 2 de la loi sous l’intitulé « Special Taxation for Research and Human Resources Development » [lien]. La fiscalité en faveur de la R&D se répartit selon quatre volets principaux.
 
 Les aides existantes sont listées dans le tableau 6 et les deux principaux dispositifs sont précisés à la suite :
 
-◆ « Tax Credits for Research and Human Resources Development Expenses » : représente la principale composante de la fiscalité coréenne en faveur de la R&D (88 % des avantages fiscaux en faveur de la R&D). Créé en 1981, ce dispositif soutient les entreprises basées en Corée en réduisant l’impôt sur les sociétés sur la base des dépenses investies dans la R&D et le développement des ressources humaines. Selon les statistiques du service coréen des impôts, cette réduction d’impôt a représenté une dépense totale de 2 Md$ (2,3 Tr wons) en 2019, bénéficiant à 42 134 sociétés en 2019. Selon les dernières informations du ministère coréen des finances, le dispositif aurait représenté un montant total de 2,3 Md$ (2,7 Tr wons) en 2020. Le taux appliqué dépend de la taille de l’entreprise et du type de technologie concernée (cf. tableau 2). Dans le cas où le montant déduit dépasse l’impôt sur les sociétés qui est dû par l’entreprise sur une année donnée, le différentiel est déductible de l’imposition au titre de l’année suivante, et ce dans une limite de 5 ans.
+- « Tax Credits for Research and Human Resources Development Expenses » : représente la principale composante de la fiscalité coréenne en faveur de la R&D (88 % des avantages fiscaux en faveur de la R&D). Créé en 1981, ce dispositif soutient les entreprises basées en Corée en réduisant l’impôt sur les sociétés sur la base des dépenses investies dans la R&D et le développement des ressources humaines. Selon les statistiques du service coréen des impôts, cette réduction d’impôt a représenté une dépense totale de 2 Md$ (2,3 Tr wons) en 2019, bénéficiant à 42 134 sociétés en 2019. Selon les dernières informations du ministère coréen des finances, le dispositif aurait représenté un montant total de 2,3 Md$ (2,7 Tr wons) en 2020. Le taux appliqué dépend de la taille de l’entreprise et du type de technologie concernée (cf. tableau 2). Dans le cas où le montant déduit dépasse l’impôt sur les sociétés qui est dû par l’entreprise sur une année donnée, le différentiel est déductible de l’imposition au titre de l’année suivante, et ce dans une limite de 5 ans.
 
 Tableau 2 : Montant (Md wons) et bénéficiaires de la réduction d’impôt en faveur des dépenses
 
@@ -4870,7 +4915,7 @@ La catégorie des « technologies stratégiques nationales », qui a été cré�
 <!-- p. 166 -->
 <!-- entete-page: 13 -->
 
-◆ « Integrated investment tax credit »304 : mis en place en 2021, par la fusion de plusieurs dispositifs remontant à 1993, dans le cadre de la politique de promotion de l’attractivité et de l’innovation selon l’article 24 du « Restriction of Special Taxation Act ». Selon le ministère coréen des finances, ce dispositif a représenté un montant total de 529 M$ (622,6 Md wons) en 2020, montant qui devrait doubler à 1,1 Md$ (1,3Tr wons) en 2021. Les dépenses éligibles comprennent tous les actifs matériels et immatériels à usage de R&D, mais également des usages ne rentrant pas dans la R&D : la formation professionnelle, la conservation d’énergie, et la protection de l’environnement (hormis certains actifs tels que les terrains et véhicules). Les taux des incitations fiscales dépendent également de la taille de l’entreprise et du type de technologie concernée. Tout comme pour le dispositif « Tax Credits for Research and Human Resources Development Expenses », dans le cas où le montant déduit dépasse l’impôt sur les sociétés qui est dû par l’entreprise sur une année donnée, le différentiel est déductible de l’imposition au titre de l’année suivante, et ce dans une limite de cinq ans.
+- « Integrated investment tax credit »304 : mis en place en 2021, par la fusion de plusieurs dispositifs remontant à 1993, dans le cadre de la politique de promotion de l’attractivité et de l’innovation selon l’article 24 du « Restriction of Special Taxation Act ». Selon le ministère coréen des finances, ce dispositif a représenté un montant total de 529 M$ (622,6 Md wons) en 2020, montant qui devrait doubler à 1,1 Md$ (1,3Tr wons) en 2021. Les dépenses éligibles comprennent tous les actifs matériels et immatériels à usage de R&D, mais également des usages ne rentrant pas dans la R&D : la formation professionnelle, la conservation d’énergie, et la protection de l’environnement (hormis certains actifs tels que les terrains et véhicules). Les taux des incitations fiscales dépendent également de la taille de l’entreprise et du type de technologie concernée. Tout comme pour le dispositif « Tax Credits for Research and Human Resources Development Expenses », dans le cas où le montant déduit dépasse l’impôt sur les sociétés qui est dû par l’entreprise sur une année donnée, le différentiel est déductible de l’imposition au titre de l’année suivante, et ce dans une limite de cinq ans.
 
 <!-- tableau id=p166-t282 pages=166 -->
 Tableau 5 : Taux applicable (en pourcentage de la dépense)
@@ -4923,7 +4968,7 @@ Tableau 6 : Liste des dispositifs fiscaux en faveur de la R&D
 <!-- entete-page: 15 -->
 <!-- pied-page: 15 -->
 
-◆ Question 3 : Quelles ont été les évolutions significatives des aides fiscales en faveur de la R&D et de l’innovation sur les cinq dernières années ?
+- Question 3 : Quelles ont été les évolutions significatives des aides fiscales en faveur de la R&D et de l’innovation sur les cinq dernières années ?
 
 À la mi-2021, le gouvernement coréen a annoncé une évolution de sa politique d’incitation fiscale en faveur de la R&D dans les semi-conducteurs, les batteries et les vaccins. En mai 2021, dans le cadre de la « K-Semiconductor Strategy », le gouvernement coréen a annoncé la révision de la « Restriction of Special Taxation Act » pour renforcer considérablement les déductions fiscales pour les activités R&D et les investissements liés aux semi-conducteurs. La pénurie mondiale des semi-conducteurs et la volonté des grandes puissances économiques de réduire leur dépendance aux importations dans une optique de souveraineté industrielle ont en effet été l’occasion de mettre en avant le poids de la Corée dans l’industrie des semi-conducteurs. En juillet, le gouvernement a annoncé inclure dans ce nouveau paquet d’incitation fiscale les batteries, dans le cadre de la « K-Battery Development Strategy », et les vaccins, en tant qu’industrie clé en termes de sécurité économique et sociale. On notera en outre que la part de la R&D par rapport aux chiffres d’affaires de ces trois secteurs s’est montrée plus haute (8,5 % pour les semi-conducteurs, 6,2 % pour les batteries, et 9,9 % pour les vaccins) que la moyenne des industries manufacturières en général (4,3 %) sur la période 2016-2019.
 
@@ -4949,7 +4994,7 @@ Source : Ministère coréen des finances.
 <!-- entete-page: 16 -->
 <!-- pied-page: 16 -->
 
-◆ Question 4 : Les aides fiscales en faveur de la R&D et l’innovation ciblent-elles les petites et moyennes entreprises ?
+- Question 4 : Les aides fiscales en faveur de la R&D et l’innovation ciblent-elles les petites et moyennes entreprises ?
 
 La Corée se caractérise jusqu’à présent par une différenciation très marquée de l’incitation fiscale à la R&D selon la taille des entreprises, avantageant nettement les PME. Cette différenciation est le fruit d’une série de révisions : les aides fiscales en faveur de la R&D des PME ont augmenté en 2009, tandis que celles des grandes entreprises ont chuté entre 2013 et 2018. Selon le classement l’analyse de l’OCDE portant sur le degré de soutien fiscal pour une unité d’investissement en R&D en 2020, la Corée était l’un des pays les plus défavorables pour les aides fiscales aux grandes entreprises (31ème place parmi les 37 pays de l’OCDE), alors qu’elle était au 14ème rang pour les aides fiscales aux PME. En comparaison, la France était à la 2ème et 4ème place respectivement307. Les réponses à la question 2, mettent en évidence ce ciblage en faveur des PME, et dans une moindre mesures des ETI. Néanmoins, comme indiqué dans la réponse à la question 5, les derniers dispositifs annoncés en 2021 (et donc non pris en compte par l’étude de l’OCDE) devraient contribuer à la diminution de cet écart.
 
@@ -4959,7 +5004,7 @@ Lecture: La barre bleue et le losange blanc reflètent la générosité de fisca
 
 Source : OCDE, 2021.
 
-◆ Question 5 : Les aides fiscales en faveur de la R&D et de l’innovation ont-elles été évaluées ? Ces évaluations ont-elles conduit à des évolutions des dispositifs ?
+- Question 5 : Les aides fiscales en faveur de la R&D et de l’innovation ont-elles été évaluées ? Ces évaluations ont-elles conduit à des évolutions des dispositifs ?
 
 Si les évaluations menées au cours des dernières années soulignent la pertinence du levier fiscal pour l’incitation à la R&D, elles mettent aussi en évidence certaines limites du dispositif coréen. Plusieurs rapports ont été publiés par des instituts de recherches publics, tels que le Korea Institute of Science & Technology Evaluation and Planning (sous l’égide du ministère des sciences et technologies) et le Korea Institute of Public Finance (sous l’égide du ministère des finances). L’efficacité des incitations fiscales par rapport aux aides financières directes en faveur de la R&D a été continuellement soulignée : selon une étude de 2018308, la mise en place d’un dispositif d’incitation fiscale s’est montrée 5,3 fois plus efficace en termes d’investissements dans la R&D par rapport à une aide financière directe d’un montant équivalent. La plupart des évaluations faites pendant les dix dernières années indiquaient a priori les mêmes problématiques du système fiscal coréen :
 
@@ -4969,25 +5014,25 @@ Si les évaluations menées au cours des dernières années soulignent la pertin
 <!-- entete-page: 17 -->
 <!-- pied-page: 17 -->
 
-◆ nombre trop important d’aides fiscales en faveur de la R&D dont les détails sont difficiles à distinguer de l’un à l’autre (notamment les dispositifs aujourd’hui intégrés à l’« Integrated investment tax credit ») ;
+- nombre trop important d’aides fiscales en faveur de la R&D dont les détails sont difficiles à distinguer de l’un à l’autre (notamment les dispositifs aujourd’hui intégrés à l’« Integrated investment tax credit ») ;
 
-◆ révisions trop fréquentes de la législation fiscale ;
+- révisions trop fréquentes de la législation fiscale ;
 
-◆ manque de stabilité dans le temps, la plupart des dispositifs étant temporaires avec un délai d’extinction de trois ans, et la précarité du renouvellement freinant la prise de décision économique des entreprises ;
+- manque de stabilité dans le temps, la plupart des dispositifs étant temporaires avec un délai d’extinction de trois ans, et la précarité du renouvellement freinant la prise de décision économique des entreprises ;
 
-◆ taux de réduction en faveur des grandes entreprises relativement bas par rapport à celui en faveur des PME ;
+- taux de réduction en faveur des grandes entreprises relativement bas par rapport à celui en faveur des PME ;
 
-◆ faible prise en considération des dépenses liées aux droits de propriété intellectuelle dans les dépenses de R&D.
+- faible prise en considération des dépenses liées aux droits de propriété intellectuelle dans les dépenses de R&D.
 
 Les évaluations ont amené les pouvoirs publics coréens à intervenir, notamment en vue d’améliorer la lisibilité du système incitatif, de mieux prendre en compte les dépenses en propriété intellectuelle et d’inclure davantage les grandes entreprises :
 
-◆ fusion en 2021 des divers dispositifs dont les dépenses éligibles et le niveau de soutien différaient selon le type d’investissement (ex. installations productives, installations de sécurité, installations de télécommunications, etc.), sous un seul volet, les « Integrated investment tax credit » (cf. question 2) ;
+- fusion en 2021 des divers dispositifs dont les dépenses éligibles et le niveau de soutien différaient selon le type d’investissement (ex. installations productives, installations de sécurité, installations de télécommunications, etc.), sous un seul volet, les « Integrated investment tax credit » (cf. question 2) ;
 
-◆ inclusion entre 2016 et 2021 de différentes dépenses liées aux droits de propriété intellectuelle (ex. frais de recherche et d’analyse en matière de brevets de la part des PME, dépenses payées en compensation d’inventions professionnelles, les PI tels que les brevets acquis par les PME, etc.) dans le périmètre des dépenses de R&D éligibles aux incitations fiscales ;
+- inclusion entre 2016 et 2021 de différentes dépenses liées aux droits de propriété intellectuelle (ex. frais de recherche et d’analyse en matière de brevets de la part des PME, dépenses payées en compensation d’inventions professionnelles, les PI tels que les brevets acquis par les PME, etc.) dans le périmètre des dépenses de R&D éligibles aux incitations fiscales ;
 
-◆ création en 2021 d’une nouvelle catégorie de dépenses en R&D éligible à la réduction d’impôt en faveur de la R&D et des installations productives, « les technologies stratégiques nationales » bénéficiant d’un taux très avantageux (cf. question 2), ce qui permettra de renforcer les aides fiscales pour les grandes entreprises (en effet, les géants coréens dans le semi-conducteurs, Samsung et SK Hynix, qui bénéficient actuellement d’une réduction d’impôt de 2 % pour leurs dépenses en R&D, verront cet avantage fiscal multiplié par vingt grâce à ce nouveau dispositif).
+- création en 2021 d’une nouvelle catégorie de dépenses en R&D éligible à la réduction d’impôt en faveur de la R&D et des installations productives, « les technologies stratégiques nationales » bénéficiant d’un taux très avantageux (cf. question 2), ce qui permettra de renforcer les aides fiscales pour les grandes entreprises (en effet, les géants coréens dans le semi-conducteurs, Samsung et SK Hynix, qui bénéficient actuellement d’une réduction d’impôt de 2 % pour leurs dépenses en R&D, verront cet avantage fiscal multiplié par vingt grâce à ce nouveau dispositif).
 
-◆ Question 6 : Existe-t-il des aides fiscales visant à encourager la collaboration entre la R&D publique et l’innovation privée ?
+- Question 6 : Existe-t-il des aides fiscales visant à encourager la collaboration entre la R&D publique et l’innovation privée ?
 
 Aucune aide fiscale n’est exclusivement conditionnée à la collaboration entre la R&D publique et l’innovation privée, celle-ci étant plutôt encouragée via des financements directs. La collaboration entre la R&D publique et l’innovation privée est encouragée par des projets de R&D initiés par le gouvernement, les « National research and development projects » en vertu de la « Regulations on the Management, etc. of National Research and Development Projets ». Ces projets sont soutenus en général par une aide financière directe sous forme de contribution (transfert des ressources nationales aux institutions publiques et aux entreprises privées), et non pas par des soutiens fiscaux. Chaque année les autorités coréennes prévoient un budget annuel uniquement dédié aux « National research and development projects », et le budget public investi pour les projets R&D gouvernementaux a continuellement augmenté jusqu’à 20,7 Md$ en 2020.
 
@@ -5013,7 +5058,7 @@ Source : « Industrial Technology Statistics 2021 », Korea Institute for Advanc
 
 ### 4. États-Unis
 
-◆ Question 1: Quelle est la part des aides fiscales dans le total des soutiens publics en faveur de la recherche et développement (R&D) et l’innovation ?
+- Question 1: Quelle est la part des aides fiscales dans le total des soutiens publics en faveur de la recherche et développement (R&D) et l’innovation ?
 
 Selon le service de recherche du Congrès, institut interne qui assiste les parlementaires dans leurs décisions, les crédits budgétaires fédéraux alloués à la R&D se sont élevés à 156 Md $ au titre de l’année 2020 [lien]. Cinq agences sont chargées de gérer plus de 93 % du total de ces crédits, dont les ministères de la défense et de la santé plus des deux-tiers à eux seuls309. Ce montant est concordant avec les chiffres retracés par l’OCDE [lien] dans ses statistiques relatives aux montants des dépenses publiques par pays (164 Md$ pour 2020 pour les États-Unis).
 
@@ -5021,7 +5066,7 @@ Ces chiffres n’incluent pas les outils fiscaux existants. En effet, aux États
 
 Ces deux dépenses fiscales représentent ainsi 10 % de l’effort fédéral global en faveur de l’innovation. À noter que l’administration Biden souhaite largement accroitre le soutien et la dépense publique relative à la R&D. D’une part, dans sa demande de budget pour 2022, elle a sollicité un montant total de 171 Md$ soit une augmentation de 9 % et, d’autre part, dans son projet d’American Jobs Plan actuellement en cours de discussion au Congrès, le Président Biden réclamait 180 Md$ pour la R&D et les technologies du futur. Toutefois, l’accord bipartisan qui est sur le point d’être trouvé sur ce dernier projet ne contiendrait plus aucune disposition relative à la R&D. Enfin, l’Innovation and Competitive act (USICA), qui a été voté au Sénat au mois de juin contient encore 100 Md$ pour accroitre la recherche dans certaines technologies du futur à l’instar de l’intelligence artificielle, de la robotique ou de la biotechologie.
 
-◆ Question 2 : Quels sont les aides fiscales existantes en faveur de la R&D et l’innovation ?
+- Question 2 : Quels sont les aides fiscales existantes en faveur de la R&D et l’innovation ?
 
 ##### 1) Au niveau fédéral le principal outil fiscal en faveur de la recherche et de l’innovation est le crédit d’impôt recherche.
 
@@ -5029,11 +5074,11 @@ Le crédit d’impôt recherche et développement (CI-R&D) a été mis en place 
 
 Le crédit d’impôt recouvre en réalité trois dispositifs qui peuvent se cumuler :
 
-◆ le crédit d’impôt recherche et développement dit ordinaire; il peut faire l’objet d’une option pour un crédit d’impôt alternatif simplifié ;
+- le crédit d’impôt recherche et développement dit ordinaire; il peut faire l’objet d’une option pour un crédit d’impôt alternatif simplifié ;
 
-◆ le crédit d’impôt recherche énergétique ;
+- le crédit d’impôt recherche énergétique ;
 
-◆ le crédit d’impôt recherche fondamentale souvent appelé universitaire (cf. question 6).
+- le crédit d’impôt recherche fondamentale souvent appelé universitaire (cf. question 6).
 
 Tout contribuable peut cumuler ces trois crédits d’impôt (le crédit d’impôt recherche ordinaire n’est toutefois pas cumulable avec le crédit alternatif simplifié et le contribuable doit opter pour l’un ou l’autre).
 
@@ -5043,7 +5088,13 @@ Tout contribuable peut cumuler ces trois crédits d’impôt (le crédit d’imp
 <!-- entete-page: 20 -->
 <!-- pied-page: 20 -->
 
-◆ le crédit d’impôt recherche et développement ordinaire : • bénéficiaires : l’ensemble des contribuables quel que soit leur secteur d’activité peuvent bénéficier du CI-R&D à conditions d’engager des dépenses éligibles. Toutefois, pour la détermination de son montant les règles varient en fonction de l’ancienneté de l’entreprise (cf. ci-dessous) ; • nature de l’activité : seules les dépenses afférentes à une activité de R&D sont éligibles au crédit d’impôt. Schématiquement, il s’agit d’activités i/ expérimentales avec l’objectif de développer un produit ou un processus ; ii/ dans un champ technique par nature ; iii/ pour résoudre un problème technologique en vue de développer ou d’améliorer un produit ou un processus pour le vendre, déposer un brevet ou concéder des licences et enfin ; iv/ le produit ou le processus doit avoir une fonction, performance, qualité ou fiabilité nouvelle. L’Internal Revenue Code310 contient également des exemples de ce que ne recouvre pas cette notion : l’amélioration d’un produit en fonction des goûts, du style, de la saison ou des besoins spécifiques d’un client, les recherches en sciences sociales, les recherches post production, notamment. La question de la nature de l’activité et donc des dépenses éligibles rattachable est complexe et donne lieu à un contentieux important [lien] ; • dépenses éligibles : les dépenses sont éligibles qu’elles soient in-house, à hauteur de 100 % (salaires des chercheurs et des biens et services nécessaires à la recherche à l’exception des terrains), ou qu’elles soient engagées pour des recherches externalisées auprès de tiers dans la limite de 65 %, ou 75 % lorsque le contrat est exécuté par une université ou un consortium de recherches qualifié ; • assiette : il n’existe aucune limite de montant à l’assiette éligible. Toutefois, celle-ci est incrémentale c’est-à-dire qu’elle ne s’applique qu’au-delà d’un certain seuil (base amount ou montant de base) déterminé pour chaque entreprise afin d’inciter les entreprises à dépenser au-delà de cette limite. Le montant de base est considéré comme le montant que l’entreprise aurait dépensé en l’absence d’incitation fiscale. Il ne peut, en tout état de cause, être inférieur à 50 % de la dépense annuelle de R&D. La détermination de ce montant de base est très complexe et dépend de l’ancienneté de la société. Il existe une règle pour les entreprises dites établies c’est-à-dire qui avaient un chiffre d’affaires et des dépenses de R&D au titre de trois années au cours de la période 1984-1988 et une règle pour les « startups » qui ne remplissent pas ces conditions311. L’encadré 2 décrit plus précisément ces règles complexes. Cette complexité ajoutée à la nécessité de conserver des preuves des années 1980, conduit à ce que la plupart des entreprises préfèrent utiliser le crédit d’impôt alternatif simplifié ; • taux : le taux du crédit d’impôt est de 20%. Toutefois, ce taux peut être réduit si le contribuable fait le choix de déduire l’ensemble de sa dépense au titre de la même année. Depuis le vote du Tax Cuts and Jobs Act de 2017, ce taux est alors réduit à 15.8% (voir ci-dessous pour les détails) ; • utilisation : le crédit d’impôt s’impute sur l’impôt sur les sociétés dû au niveau fédéral. Lorsque le crédit d’impôt est supérieur à l’impôt le contribuable peut le reporter en arrière sur une année (carryback) ou le reporter en avant sur 20 ans (carryforward).
+- le crédit d’impôt recherche et développement ordinaire :
+- bénéficiaires : l’ensemble des contribuables quel que soit leur secteur d’activité peuvent bénéficier du CI-R&D à conditions d’engager des dépenses éligibles. Toutefois, pour la détermination de son montant les règles varient en fonction de l’ancienneté de l’entreprise (cf. ci-dessous) ;
+- nature de l’activité : seules les dépenses afférentes à une activité de R&D sont éligibles au crédit d’impôt. Schématiquement, il s’agit d’activités i/ expérimentales avec l’objectif de développer un produit ou un processus ; ii/ dans un champ technique par nature ; iii/ pour résoudre un problème technologique en vue de développer ou d’améliorer un produit ou un processus pour le vendre, déposer un brevet ou concéder des licences et enfin ; iv/ le produit ou le processus doit avoir une fonction, performance, qualité ou fiabilité nouvelle. L’Internal Revenue Code310 contient également des exemples de ce que ne recouvre pas cette notion : l’amélioration d’un produit en fonction des goûts, du style, de la saison ou des besoins spécifiques d’un client, les recherches en sciences sociales, les recherches post production, notamment. La question de la nature de l’activité et donc des dépenses éligibles rattachable est complexe et donne lieu à un contentieux important [lien] ;
+- dépenses éligibles : les dépenses sont éligibles qu’elles soient in-house, à hauteur de 100 % (salaires des chercheurs et des biens et services nécessaires à la recherche à l’exception des terrains), ou qu’elles soient engagées pour des recherches externalisées auprès de tiers dans la limite de 65 %, ou 75 % lorsque le contrat est exécuté par une université ou un consortium de recherches qualifié ;
+- assiette : il n’existe aucune limite de montant à l’assiette éligible. Toutefois, celle-ci est incrémentale c’est-à-dire qu’elle ne s’applique qu’au-delà d’un certain seuil (base amount ou montant de base) déterminé pour chaque entreprise afin d’inciter les entreprises à dépenser au-delà de cette limite. Le montant de base est considéré comme le montant que l’entreprise aurait dépensé en l’absence d’incitation fiscale. Il ne peut, en tout état de cause, être inférieur à 50 % de la dépense annuelle de R&D. La détermination de ce montant de base est très complexe et dépend de l’ancienneté de la société. Il existe une règle pour les entreprises dites établies c’est-à-dire qui avaient un chiffre d’affaires et des dépenses de R&D au titre de trois années au cours de la période 1984-1988 et une règle pour les « startups » qui ne remplissent pas ces conditions311. L’encadré 2 décrit plus précisément ces règles complexes. Cette complexité ajoutée à la nécessité de conserver des preuves des années 1980, conduit à ce que la plupart des entreprises préfèrent utiliser le crédit d’impôt alternatif simplifié ;
+- taux : le taux du crédit d’impôt est de 20%. Toutefois, ce taux peut être réduit si le contribuable fait le choix de déduire l’ensemble de sa dépense au titre de la même année. Depuis le vote du Tax Cuts and Jobs Act de 2017, ce taux est alors réduit à 15.8% (voir ci-dessous pour les détails) ;
+- utilisation : le crédit d’impôt s’impute sur l’impôt sur les sociétés dû au niveau fédéral. Lorsque le crédit d’impôt est supérieur à l’impôt le contribuable peut le reporter en arrière sur une année (carryback) ou le reporter en avant sur 20 ans (carryforward).
 
 Il existe une règle spécifique d’imputation ouverte aux PME depuis 2016 décrite ci-dessous.
 
@@ -5055,15 +5106,16 @@ Il existe une règle spécifique d’imputation ouverte aux PME depuis 2016 déc
 
 Selon le Joint Committee on Taxation (JCT), la dépense fiscale afférente au crédit d’impôt serait de 81,1 Md$ au titre des années 2020 à 2024 dont 14,7 pour 2021 et 15,6 Md$ pour 2022. Les dépenses de R&D sont, par ailleurs, déductibles depuis 1954312. La déduction et le crédit d’impôt sont cumulatifs mais le contribuable doit opérer un choix lors de ce cumul. Il doit faire un choix entre soit réduire la déduction à hauteur du crédit d’impôt soit réduire son crédit d’impôt à proportion du taux d’impôt fédéral sur les sociétés313. En pratique, plus de 90 % des contribuables optent pour cette seconde méthode.
 
-◆ l’alternative simplifiée : ce système alternatif a été mis en place en 2006 dans le Heath Care and Tax relief Act. Le contribuable peut opter pour le crédit alternatif simplifié qui s’appliquera aussi longtemps que l’option inverse n’aura pas été exercée et acceptée par l’IRS.
+- l’alternative simplifiée : ce système alternatif a été mis en place en 2006 dans le Heath Care and Tax relief Act. Le contribuable peut opter pour le crédit alternatif simplifié qui s’appliquera aussi longtemps que l’option inverse n’aura pas été exercée et acceptée par l’IRS.
 
 Elle consiste à appliquer, sur les mêmes natures de dépenses que le crédit ordinaire, les éléments suivants :
 
-• un taux de 14 % ; • à la partie des dépenses éligibles qui excéde 50 % de la moyenne des dépenses de R&D des trois dernières années. Lorsque le contribuable n’a pas encore trois années de dépenses de R&D, le crédit s’élève à 6 % des dépenses de l’année considérée. Plus simple à déterminer, il est moins incitatif que le crédit ordinaire dans la mesure où chaque augmentation annuelle des dépenses est prise en compte dans la moyenne triennale qui augmente et réduit à due concurrence la base éligible314. C’est d’ailleurs pour pallier cette critique que l’assiette éligible du crédit d’impôt ordinaire, initialement calculée sur l’augmentation de la dépense par rapport à la même période, a été modifiée profondément en 1989 (cf. ci-dessous).
+- un taux de 14 % ;
+- à la partie des dépenses éligibles qui excéde 50 % de la moyenne des dépenses de R&D des trois dernières années. Lorsque le contribuable n’a pas encore trois années de dépenses de R&D, le crédit s’élève à 6 % des dépenses de l’année considérée. Plus simple à déterminer, il est moins incitatif que le crédit ordinaire dans la mesure où chaque augmentation annuelle des dépenses est prise en compte dans la moyenne triennale qui augmente et réduit à due concurrence la base éligible314. C’est d’ailleurs pour pallier cette critique que l’assiette éligible du crédit d’impôt ordinaire, initialement calculée sur l’augmentation de la dépense par rapport à la même période, a été modifiée profondément en 1989 (cf. ci-dessous).
 
-◆ le crédit d’impôt recherche énergétique : tout contribuable peut obtenir un crédit d’impôt de 20 % pour les versements effectués au profit de certaines entités de recherches en matière énergétique. Ces entités sont les suivantes : entités à but non lucratif (501 (a) de l’Internal Revenue Code) ayant comme objet principal des recherches en matière énergétique dans l’intérêt public, universités et laboratoires fédéraux ainsi que les petites entreprises (moins de 500 salariés sur au moins une des deux années antérieures et dans lequel le contribuable détient moins de 50 % du capital). C’est la seule composante du crédit d’impôt qui s’applique sur l’intégralité de la dépense et non au-delà d’un montant de base.
+- le crédit d’impôt recherche énergétique : tout contribuable peut obtenir un crédit d’impôt de 20 % pour les versements effectués au profit de certaines entités de recherches en matière énergétique. Ces entités sont les suivantes : entités à but non lucratif (501 (a) de l’Internal Revenue Code) ayant comme objet principal des recherches en matière énergétique dans l’intérêt public, universités et laboratoires fédéraux ainsi que les petites entreprises (moins de 500 salariés sur au moins une des deux années antérieures et dans lequel le contribuable détient moins de 50 % du capital). C’est la seule composante du crédit d’impôt qui s’applique sur l’intégralité de la dépense et non au-delà d’un montant de base.
 
-◆ le crédit d’impôt recherche fondamentale : cf. question 6.
+- le crédit d’impôt recherche fondamentale : cf. question 6.
 
 [^312]: 312 Notamment les dépenses de R&D engagées avant le commencement de l’activité. C’est un régime plus favorable que pour les autres dépenses engagées avec le début de l’activité qui doivent être amorties (régime d’amortissement dit de startup cost – le JCT l’évalue à 200 M$ par an). 313 Le taux applicable est réduit à proportion de 1-taux de l’impôt sur les sociétés fédéral soit 1-21%. Le taux du crédit d’impôt ordinaire est donc réduit à 20% x (1-0,21) soit 15,8% ou pour le crédit d’impôt alternatif simplifié de 14 à 11,06%. Le tax cut and jobs act de 2017 a favorisé ce choix en abaissant le taux de l’IS de 35 à 21%. 314 Exemple : une société a opté pour la méthode simplifiée et a dépensé les montants suivants en R&D 73M$ en 2018, 82 M$ en 2019, 90 M$ en 2020 et 110 M$ en 2021. Pour 2021, elle peut prétendre à un crédit d’impôt de 0.14 x [110 -(73+82+90)/3 x 0,5] soit 9,66 M$.
 
@@ -5075,21 +5127,21 @@ Elle consiste à appliquer, sur les mêmes natures de dépenses que le crédit o
 
 36 des 51 États des États-Unis offrent un CI-R&D en sus du crédit d’impôt fédéral. Si les taux sont très variables, la plupart des CI R&D locaux utilisent les même principes et règles qu’au niveau fédéral. Toutefois, en général, la dépense doit être effectuée au sein de l’État. Le tableau 9 indique les grandes différences, s’il y en a, avec le CI R&D fédéral [lien].
 
-◆ Question 3 : Quelles ont été les évolutions significatives des aides fiscales en faveur de la R&D et de l’innovation sur les cinq dernières années ?
+- Question 3 : Quelles ont été les évolutions significatives des aides fiscales en faveur de la R&D et de l’innovation sur les cinq dernières années ?
 
 La loi Protecting Americans from Tax Hikes de 2015 qui est entrée en vigueur au 1er janvier 2016 a opéré la dernière grande réforme du crédit d’impôt :
 
-◆ le crédit d’impôt devient permanent : créé en 1981, il devait être provisoire et était prorogé à chaque échéance par anticipation ou de manière rétroactive ;
+- le crédit d’impôt devient permanent : créé en 1981, il devait être provisoire et était prorogé à chaque échéance par anticipation ou de manière rétroactive ;
 
-◆ un mécanisme spécifique favorable aux PME qui ne font pas de bénéfices est instauré : elles peuvent utiliser leur crédit d’impôt à hauteur de 250 000 $ maximum pour régler tout ou partie des cotisations employeurs retraites ou maladie (employer portion of social security tax). Une PME est éligible à ce dispositif lorsqu’elle a un chiffre d’affaires inférieur à 5 M$ l’année de la demande du crédit d’impôt et n’a pas eu de chiffre d’affaires les années antérieures à la sixième année précédent ladite année ;
+- un mécanisme spécifique favorable aux PME qui ne font pas de bénéfices est instauré : elles peuvent utiliser leur crédit d’impôt à hauteur de 250 000 $ maximum pour régler tout ou partie des cotisations employeurs retraites ou maladie (employer portion of social security tax). Une PME est éligible à ce dispositif lorsqu’elle a un chiffre d’affaires inférieur à 5 M$ l’année de la demande du crédit d’impôt et n’a pas eu de chiffre d’affaires les années antérieures à la sixième année précédent ladite année ;
 
-◆ en outre, les entreprises qui ont fait un chiffre d’affaires moyen inférieur à 50 M$ au cours des trois années précédentes sont autorisées à utiliser le crédit d’impôt pour payer leur impôt minimum (Alternative minimum tax).
+- en outre, les entreprises qui ont fait un chiffre d’affaires moyen inférieur à 50 M$ au cours des trois années précédentes sont autorisées à utiliser le crédit d’impôt pour payer leur impôt minimum (Alternative minimum tax).
 
 La loi Tax Cut and Jobs Act de 2017 a remanié la taxation des revenus et produits de cession de la propriété intellectuelle au rang de laquelle figure les brevets, inventions, modèles ou dessins ainsi que les procédés ou formules secrets :
 
-◆ par la mise en place de la notion de Foreign Derived Intangible Incomes qui sont les revenus générés par des ventes à l’étranger de biens ou services issus d’un droit de propriété intellectuel ; ces revenus sont taxés à 13,125 % au lieu de 21 %, au travers d’un système de déduction complexe315, afin d’inciter les entreprises américaines à garder ou à rapatrier leur propriété intellectuelle aux États-Unis ; il s’agit ainsi d’une règle de territorialisation de l’impôt plus que d’incitation à l’innovation raison pour laquelle ce poste ne l’a pas traitée aux questions précédentes malgré son coût estimé à 127 Md$ sur la période 2020-2024 par le JCT316 ;
+- par la mise en place de la notion de Foreign Derived Intangible Incomes qui sont les revenus générés par des ventes à l’étranger de biens ou services issus d’un droit de propriété intellectuel ; ces revenus sont taxés à 13,125 % au lieu de 21 %, au travers d’un système de déduction complexe315, afin d’inciter les entreprises américaines à garder ou à rapatrier leur propriété intellectuelle aux États-Unis ; il s’agit ainsi d’une règle de territorialisation de l’impôt plus que d’incitation à l’innovation raison pour laquelle ce poste ne l’a pas traitée aux questions précédentes malgré son coût estimé à 127 Md$ sur la période 2020-2024 par le JCT316 ;
 
-◆ par la suppression de l’éligibilité au régime des plus values à long terme des particuliers317 pour les cessions de brevets, inventions, modèles ou dessins ainsi que les procédés ou formules secrets ; désormais ne sont éligibles à ce régime que les brevets dans certaines conditions318 ; ce régime n’est pas évalué par le JCT.
+- par la suppression de l’éligibilité au régime des plus values à long terme des particuliers317 pour les cessions de brevets, inventions, modèles ou dessins ainsi que les procédés ou formules secrets ; désormais ne sont éligibles à ce régime que les brevets dans certaines conditions318 ; ce régime n’est pas évalué par le JCT.
 
 [^315]: 315 Aux revenus provenant de l’étranger sont retranchés 10 % de la valeur des actifs corporels nécessaires à la génération des revenus. L’entreprise déduit ensuite 37,5 % de cette somme qui est taxée à 21 %. 316 Le programme fiscal de Joe Biden prévoit la suppression de cette mesure et son remplacement par un dispositif d’encouragement aux dépenses de R&D. Le projet de la Commission des Finances du Sénat propose un dispositif revu sur la base d’un revenu intérieur d’innovation basé notamment sur un pourcentage des dépenses de R&D. 317 Taxation aux taux de 0 %, 15 % et 20 % selon des seuils de montants. 318 Cession par l’inventeur lui-même de l’ensemble des droits à une personne qui ne lui est pas liée.
 
@@ -5099,19 +5151,19 @@ La loi Tax Cut and Jobs Act de 2017 a remanié la taxation des revenus et produi
 
 Cette même loi, à compter du 1er janvier 2022, prévoit que les dépenses relatives aux travaux de recherche devront être déduites sur une période de cinq ans et ne pourront donc plus être intégralement déduites leur année de réalisation. Cette nouvelle règle, qui va engendrer un gain budgétaire sur la période 2022-2031 selon Tax Foundation, va défavoriser l’investissement en R&D ce qui va se répercuter sur la croissance, les salaires et l’emploi selon la même étude [lien].
 
-◆ Question 4 : Les aides fiscales en faveur de la R&D et l’innovation ciblent-elles les petites et moyennes entreprises ?
+- Question 4 : Les aides fiscales en faveur de la R&D et l’innovation ciblent-elles les petites et moyennes entreprises ?
 
 Il n’existe aucune aide ciblée spécifiquement sur les PME. Seule la règle spécifique décrite à la question 3 a été mise en place en leur faveur.
 
-◆ Question 5 : Les aides fiscales en faveur de la R&D et de l’innovation ont-elles été évaluées ? Ces évaluations ont-elles conduit à des évolutions des dispositifs ?
+- Question 5 : Les aides fiscales en faveur de la R&D et de l’innovation ont-elles été évaluées ? Ces évaluations ont-elles conduit à des évolutions des dispositifs ?
 
 Ce poste a trouvé les deux rapports officiels suivants :
 
-◆ d’une part, un rapport du 6 novembre 2009 du GAO (Government accounting office). Celui –ci après avoir évalué la réduction du coût de la R&D par le mécanisme du crédit d’impôt entre 6,4 % et 7,3 % de la dépenses, avait analysé le fonctionnement du crédit d’impôt pour en tirer des propositions de réforme. S’agissant du volet législatif, il concluait à des effets d’aubaine induits par le mode de détermination du crédit d’impôt ordinaire largement favorable aux entreprises établies, dont les paramètres étaient figés depuis les années 1980. De même, le mécanisme simplifié n’apportait pas une solution robuste car il n’est pas incitatif à l’augmentation des dépenses de R&D. Il proposait, par conséquent, de supprimer le crédit d’impôt ordinaire et de moderniser l’alternative simplifiée pour en supprimer ses défauts en ajoutant un plancher de dépenses éligibles à la moitié de la dépense de l’année. Aucune des propositions formulées n’a été reprise par le Congrès. S’agissant, enfin, du volet doctrinal et compte tenu de l’incertitude sur la nature des dépenses éligibles, il préconisait au Treasury d’apporter des précisions sur leur champ par commentaires administratifs. Ce travail a été fait mais en partie seulement (notamment sur le développement de logiciel pour usage interne) [lien] ;
+- d’une part, un rapport du 6 novembre 2009 du GAO (Government accounting office). Celui –ci après avoir évalué la réduction du coût de la R&D par le mécanisme du crédit d’impôt entre 6,4 % et 7,3 % de la dépenses, avait analysé le fonctionnement du crédit d’impôt pour en tirer des propositions de réforme. S’agissant du volet législatif, il concluait à des effets d’aubaine induits par le mode de détermination du crédit d’impôt ordinaire largement favorable aux entreprises établies, dont les paramètres étaient figés depuis les années 1980. De même, le mécanisme simplifié n’apportait pas une solution robuste car il n’est pas incitatif à l’augmentation des dépenses de R&D. Il proposait, par conséquent, de supprimer le crédit d’impôt ordinaire et de moderniser l’alternative simplifiée pour en supprimer ses défauts en ajoutant un plancher de dépenses éligibles à la moitié de la dépense de l’année. Aucune des propositions formulées n’a été reprise par le Congrès. S’agissant, enfin, du volet doctrinal et compte tenu de l’incertitude sur la nature des dépenses éligibles, il préconisait au Treasury d’apporter des précisions sur leur champ par commentaires administratifs. Ce travail a été fait mais en partie seulement (notamment sur le développement de logiciel pour usage interne) [lien] ;
 
-◆ d’autre part, un rapport du JCT du 16 septembre 2011 s’interroge sur la pertinence de certains concepts ou définitions applicables au crédit d’impôt recherche. Il se fait, d’ailleurs, largement l’écho du rapport précité s’agissant du flou de certaines notions et de l’insécurité juridique qui en découle ainsi que de la complexité administrative de la gestion dudit crédit. Il n’a pas donné lieu directement à des réformes.
+- d’autre part, un rapport du JCT du 16 septembre 2011 s’interroge sur la pertinence de certains concepts ou définitions applicables au crédit d’impôt recherche. Il se fait, d’ailleurs, largement l’écho du rapport précité s’agissant du flou de certaines notions et de l’insécurité juridique qui en découle ainsi que de la complexité administrative de la gestion dudit crédit. Il n’a pas donné lieu directement à des réformes.
 
-◆ Question 6 : Existe-t-il des aides fiscales visant à encourager la collaboration entre la R&D publique et l’innovation privée ?
+- Question 6 : Existe-t-il des aides fiscales visant à encourager la collaboration entre la R&D publique et l’innovation privée ?
 
 Il existe une composante du crédit d’impôt R&D dont l’objectif est d’inciter à des coopérations entre les universités et les entreprises à savoir le crédit d’impôt pour recherche fondamentale (basic research credit). Il a été créé en 1986 lors de la première prorogation du CI-R&D. Il correspond à 20 % des dépenses au-delà d’un certain seuil, qui représente la dépense anticipée sans aide publique, effectuées au profit des universités ou d’organismes scientifiques à but non lucratif pour des recherches originales faisant avancer la connaissance scientifique sans avoir d’objectif commercial. La détermination de ce seuil n’est pas identique au montant de base susanalysé concernant le crédit d’impôt ordinaire.
 
@@ -5127,7 +5179,10 @@ La philosophie sous-jacente au crédit d’impôt R&D américain suppose de ne r
 
 Plusieurs règles ont été mises en place à cet effet pour déterminer ce montant de base :
 
-▪ le montant de base ne peut être inférieur à 50 % de la dépense de l’année ; ▪ le pourcentage fixe de base dépend ensuite de l’ancienneté de la société à savoir si elle peut être qualifiée d’entreprise établie – ayant eu un chiffre d’affaires et des dépenses de R&D au cours d’au moins 3 années entre 1984 et 1988 – ou de startup lorsqu’elle ne remplit pas ces conditions. Pour les entreprises établies celui-ci est égal au ratio entre les dépenses de R&D entre 1984 et 1988 et les chiffres d’affaires au cours de cette même période sans pouvoir excéder 16%. Pour les startups, il est de 3% les 5 premières années puis pour les années suivantes le produit du ratio des dépenses de R&D des 4 années précédentes par les chiffres d’affaires des mêmes années par une fraction (1/6 la 6ème année, 1/3 la 7ème année, ½ la 8ème années, 2/3 la 9ème années et 5/6 le 10ème année). À partir de la 11ème année il est égal au ratio entre les 5 dernières années de dépenses de R&D et les chiffres d’affaires de ces mêmes années ; ▪ le montant de base est le produit entre ce pourcentage et la moyenne du chiffre d’affaires des quatre années précédentes ▪ le montant base est alors retranché à la dépense de l’année ; si le montant de base est inférieur à
+- le montant de base ne peut être inférieur à 50 % de la dépense de l’année ;
+- le pourcentage fixe de base dépend ensuite de l’ancienneté de la société à savoir si elle peut être qualifiée d’entreprise établie – ayant eu un chiffre d’affaires et des dépenses de R&D au cours d’au moins 3 années entre 1984 et 1988 – ou de startup lorsqu’elle ne remplit pas ces conditions. Pour les entreprises établies celui-ci est égal au ratio entre les dépenses de R&D entre 1984 et 1988 et les chiffres d’affaires au cours de cette même période sans pouvoir excéder 16%. Pour les startups, il est de 3% les 5 premières années puis pour les années suivantes le produit du ratio des dépenses de R&D des 4 années précédentes par les chiffres d’affaires des mêmes années par une fraction (1/6 la 6ème année, 1/3 la 7ème année, ½ la 8ème années, 2/3 la 9ème années et 5/6 le 10ème année). À partir de la 11ème année il est égal au ratio entre les 5 dernières années de dépenses de R&D et les chiffres d’affaires de ces mêmes années ;
+- le montant de base est le produit entre ce pourcentage et la moyenne du chiffre d’affaires des quatre années précédentes
+- le montant base est alors retranché à la dépense de l’année ; si le montant de base est inférieur à
 
 50 % de la dépense de l’année alors l’assiette retenue sera de 50 % de la dépense de l’année. 2/ Illustrations
 
@@ -5205,7 +5260,7 @@ Soit une société startup avec les agrégats suivants
 | › Arkansas | 20 %. 33 % pour les dépenses de recherches ayant une valeur stratégique pour l’État (ayant des effets économiques de long terme). 33 % pour les dépenses au profit d’Universités. 33 % pour les secteurs prioritaires (biotechnologies, transports ou technologie de l’information). |
 | › Californie | 15 %. Le crédit d’impôt est reportable indéfiniment en avant. |
 | › Colorado | 3 % de l’augmentation de la dépense par rapport à la moyenne des deux années précédentes. Ne s’applique que pour les dépenses effectuées dans certaines zones (enterprise zone). Le crédit ne peut être imputé qu’à hauteur de 25 %, le surplus étant reportable en avant. Chaque année 25 % du crédit de l’année antérieure reporté peut être déduit. |
-| › Connecticut | Le Connecticut a deux crédits d’impôt : ▪ le premier de 20 % sur la dépense additionnelle qui est remboursable pour les entreprises au CA de moins de 70 M$ et déficitaires ou reportable sur 15 ans ; ▪ le second de 6 % sur l’ensemble de la dépense indéfiniment reportable en avant. |
+| › Connecticut | Le Connecticut a deux crédits d’impôt :<br>- le premier de 20 % sur la dépense additionnelle qui est remboursable pour les entreprises au CA de moins de 70 M$ et déficitaires ou reportable sur 15 ans ;<br>- le second de 6 % sur l’ensemble de la dépense indéfiniment reportable en avant. |
 | › Delaware | 10 % de l’assiette éligible selon la législation de l’Etat ou 50% de la quote-part attribuable à l’Etat dans le CI fédéral. Ces taux sont de 20 et 100 % pour les PME ayant moins de 20 M$ de CA. Il ne peut excéder 50 % de la cotisation d’impôt sur les sociétés ni 5 M$ par an. |
 | › Floride | 10 %. Il est limité aux S corporations et ne peut effacer plus de 50 % de l’impôt (report en avant sur cinq ans possible). |
 <!-- /tableau -->
@@ -5299,13 +5354,13 @@ Soit une société startup avec les agrégats suivants
 
 ### 5. Israël
 
-◆ Éléments locaux de contexte du pays questionné :
+- Éléments locaux de contexte du pays questionné :
 
 Les soutiens financiers publics pour l’investissement dans la R&D (et l’innovation) existent sous la forme de réductions d’impôt depuis les années cinquante319. Il s’agit donc d’une politique qui a été mise en place dès la fondation du pays. Cela souligne l’importance qu’a toujours portée ce pays au développement des dernières technologies disponibles. L’impulsion de départ est liée aux besoins de la défense nationale qui reste le moteur de ce tropisme technologique et une école de formation pour les fondateurs de startups. Les recherches militaires ne sont toutefois pas prises en compte dans cette étude. En effet, financées par le budget, elles échappent aux mécanismes d’incitations fiscales. De nombreuses technologies développées dans le cadre des forces armées, qui ne déposent jamais de brevets, se retrouvent utilisées par les chercheurs rendus à la vie civile, notamment dans les secteurs des télécommunications et de la cyber-sécurité.
 
 Le secteur de la R&D (et de l’innovation) joue un rôle de plus en plus important pour l’économie israélienne. On estime que 15% du PIB israélien est généré par les hautes technologies soit environ 240 Md de new Israeli shekels (NIS) (63 M€)320. Ce secteur représente à peu près 10 % de l’emploi national et contribue pour 25 % à la collecte de l’impôt direct. Enfin il assure 43 % des exportations du pays, notamment dans les services dont les exportations dépassent désormais celles des biens. Investissements étrangers et exportations liées à la haute technologie ou à la recherche permettent ainsi de dégager un excédent de la balance des paiements. À l’inverse, la balance commerciale est déficitaire depuis 2017, marquant le déclin de l’appareil industriel. À titre d’illustration, pour les sept premiers mois de 2021, les entreprises technologiques innovantes issues de jeunes pousses israéliennes ont pu lever pour plus de 14,3 Md$ sur les places boursières étrangères (surtout New-York) contre 10 Md$ pour toute l’année 2020.
 
-◆ Question 1 : Quelle est la part des aides fiscales dans le total des soutiens publics en faveur de la recherche et développement (R&D) et l’innovation ?
+- Question 1 : Quelle est la part des aides fiscales dans le total des soutiens publics en faveur de la recherche et développement (R&D) et l’innovation ?
 
 Selon des estimations informelles communiquées par le ministère des Finances, les incitations fiscales représenteraient des montants avoisinants annuellement les 3 à 4 Md de NIS (environ 1 % des recettes budgétaires) contre 1 Md de NIS321 pour les subventions. Le bureau des statistiques indique par ailleurs que l’État consacre en plus 5,916 Md de NIS au soutien de la R&D mais cela inclurait, selon l’Israel Innovation Authority (IIA), des financements à l’éducation supérieure.
 
@@ -5317,7 +5372,7 @@ Israël consacre 4,94 % de son PIB à la R&D civile, soit le pourcentage le plus
 <!-- entete-page: 29 -->
 <!-- pied-page: 29 -->
 
-◆ Question 2 : Quelles sont les aides fiscales existantes en faveur de la R&D et l’innovation ?
+- Question 2 : Quelles sont les aides fiscales existantes en faveur de la R&D et l’innovation ?
 
 C’est l’Israel Innovation Authority (IIA) qui met en œuvre la politique du gouvernement en matière de soutien à la R&D. Les incitations fiscales sont généralement octroyées aux entreprises ayant reçu l’agrément de l’IIA qui évalue les propositions technologiques, les éléments d’innovation, les compétences spécifiques des demandeurs en matière de gestion. Ces incitations ne sont applicables que pour les sociétés ou les individus qui ont l’intention de mettre en œuvre leurs projets en Israël. Cette R&D doit par ailleurs être susceptible de favoriser de nouvelles exportations.
 
@@ -5327,23 +5382,26 @@ Il existe également en Israël de nombreuses subventions (grants) octroyées au
 
 Les déductions fiscales sont de deux types :
 
-◆ déductions générales :
+- déductions générales :
 
 Les déductions fiscales au titre du soutien à des activités de R&D sont définies dans l’Income Tax Ordinance (ITO). Les contribuables qui investissent dans des activités de R&D peuvent déduire ces coûts de leurs impôts sur les sociétés y compris pour les dépenses en capital. L’ITO distingue deux types d’investissements en R&D :
 
-• les projets de R&D qui visent à développer les activités d’une entreprise dans les secteurs de l’industrie, de l’agriculture, des transports et de l’énergie et qui sont financés par leur propriétaire ; • les projets dont la prise en charge des coûts de R&D est assumée en totalité par un contribuable autre que le propriétaire de l’entreprise concernée, ou bien dont la prise en charge est partielle dès lors que le projet bénéficie d’une subvention publique.
+- les projets de R&D qui visent à développer les activités d’une entreprise dans les secteurs de l’industrie, de l’agriculture, des transports et de l’énergie et qui sont financés par leur propriétaire ;
+- les projets dont la prise en charge des coûts de R&D est assumée en totalité par un contribuable autre que le propriétaire de l’entreprise concernée, ou bien dont la prise en charge est partielle dès lors que le projet bénéficie d’une subvention publique.
 
 Dans le premier cas les dépenses peuvent être déduites dans l’année budgétaire de leur réalisation si elles sont reconnues par l’autorité publique comme étant effectivement des dépenses de R&D (les autorisations pour les projets industriels sont généralement octroyées par le National Authority for Technological Innovation - NATI ou l’IIA). En l’absence d’une telle autorisation les déductions sont alors réparties sur trois années fiscales.
 
 Dans le deuxième cas, les dépenses en R&D seront généralement déduites sur deux exercices budgétaires. Les déductions de dépenses autorisées pour des participants soutenant un entrepreneur ne peuvent excéder 40 % du revenu imposable de l’investisseur sur l’année où elles ont été réalisées.
 
-◆ déductions spécifiques : • Prefered Technological Enterprise (PTE) : ce statut peut être octroyé à des sociétés industrielles (y compris les entreprises de logiciels) qui exportent plus de 25 % de leur chiffre d’affaires à destination d’un marché de plus de 15 M de personnes. Le taux préférentiel d’impôt sur ces sociétés est de 7,5 % si elles sont situées dans une zone prioritaire dite A (le long des frontières en général) et de 12 % dans le reste du pays. L’impôt sur les plus-values réalisées lors de la vente de biens immatériels à une société étrangère est réduit à 12 % dès lors que l’acquisition par l’entité étrangère est supérieure à 200 M de NIS ;
+- déductions spécifiques :
+- Prefered Technological Enterprise (PTE) : ce statut peut être octroyé à des sociétés industrielles (y compris les entreprises de logiciels) qui exportent plus de 25 % de leur chiffre d’affaires à destination d’un marché de plus de 15 M de personnes. Le taux préférentiel d’impôt sur ces sociétés est de 7,5 % si elles sont situées dans une zone prioritaire dite A (le long des frontières en général) et de 12 % dans le reste du pays. L’impôt sur les plus-values réalisées lors de la vente de biens immatériels à une société étrangère est réduit à 12 % dès lors que l’acquisition par l’entité étrangère est supérieure à 200 M de NIS ;
 
 <!-- p. 183 -->
 <!-- entete-page: 30 -->
 <!-- pied-page: 30 -->
 
-• Special Prefered Technological Enterprise (SPTE) : ce statut est prévu pour les sociétés multinationales dont le chiffre d’affaires dépasse 10 Md de NIS (2,5 Md€ environ) et dont les exportations constituent plus de 25 % de leurs revenus. Ces sociétés peuvent bénéficier d’un taux d’imposition de 6 % (impôt sur les sociétés ou impôt sur les profits réalisés consécutivement à la vente de leurs biens immatériels acquis à l’étranger ou développés en interne). Par ailleurs, les dividendes distribués par une SPTE bénéficient d’un régime fiscal préférentiel ; leur taux est limité à 20 % pour les ressortissants israéliens et à 4 % pour les non israéliens non-résidents (taux également appliqué aux entreprises détenues à plus de 90 % par des non-résidents) ; • Angel’s Law : cette loi adoptée en 2010 a été revue en 2016. La loi sur les arrangements économiques qui est à l’examen de la Knesset en conjonction avec le budget national 2021 2022, dispose d’un important volet d’encouragement fiscal et de facilitation pour les « Angel Investments », sa mise en œuvre n’est pas attendue avant 2022. S’agissant des dispositifs en place, la loi accorde des avantages fiscaux à des investisseurs individuels (single investors) qui investissent dans des entreprises israéliennes orientées essentiellement sur la R&D dès leur création (seed companies) ou bien dans les premiers stades de leur activité (early stage companies). Elle permet à ces investissements d’être considérés comme des dépenses courantes déductibles des impôts ou des charges patronales dues par le contribuable. Cet avantage fiscal est limité à une période de trois ans et à hauteur de 5 M de NIS par société (1,3 M€). La société israélienne doit consacrer au moins 70 % de ses dépenses à la R&D sur l’année considérée. Elle doit aussi recevoir l’aval de la NATI.
+- Special Prefered Technological Enterprise (SPTE) : ce statut est prévu pour les sociétés multinationales dont le chiffre d’affaires dépasse 10 Md de NIS (2,5 Md€ environ) et dont les exportations constituent plus de 25 % de leurs revenus. Ces sociétés peuvent bénéficier d’un taux d’imposition de 6 % (impôt sur les sociétés ou impôt sur les profits réalisés consécutivement à la vente de leurs biens immatériels acquis à l’étranger ou développés en interne). Par ailleurs, les dividendes distribués par une SPTE bénéficient d’un régime fiscal préférentiel ; leur taux est limité à 20 % pour les ressortissants israéliens et à 4 % pour les non israéliens non-résidents (taux également appliqué aux entreprises détenues à plus de 90 % par des non-résidents) ;
+- Angel’s Law : cette loi adoptée en 2010 a été revue en 2016. La loi sur les arrangements économiques qui est à l’examen de la Knesset en conjonction avec le budget national 2021 2022, dispose d’un important volet d’encouragement fiscal et de facilitation pour les « Angel Investments », sa mise en œuvre n’est pas attendue avant 2022. S’agissant des dispositifs en place, la loi accorde des avantages fiscaux à des investisseurs individuels (single investors) qui investissent dans des entreprises israéliennes orientées essentiellement sur la R&D dès leur création (seed companies) ou bien dans les premiers stades de leur activité (early stage companies). Elle permet à ces investissements d’être considérés comme des dépenses courantes déductibles des impôts ou des charges patronales dues par le contribuable. Cet avantage fiscal est limité à une période de trois ans et à hauteur de 5 M de NIS par société (1,3 M€). La société israélienne doit consacrer au moins 70 % de ses dépenses à la R&D sur l’année considérée. Elle doit aussi recevoir l’aval de la NATI.
 
 Cette loi de 2016 permet aussi à une entreprise contribuable en Israël qui investit dans une autre société israélienne (consacrant une grande part de son activité à la R&D) d’amortir son investissement sur une période de 5 ans. Plusieurs conditions sont exigées :
 
@@ -5351,17 +5409,20 @@ Cette loi de 2016 permet aussi à une entreprise contribuable en Israël qui inv
 
 Les critères de sélection de l’IIA sont les suivants :
 
-◆ industries éligibles et coûts déductibles : pour obtenir le statut de PTE ou de SPTE, l’entreprise doit recevoir l’aval de la National Authority for Technological Innovation chargée de promouvoir l’innovation ou répondre aux critères suivants : • dépenses en R&D d’au moins 7 % des revenus ou qui excède 75 M de NIS (18 M€). La société doit employer au moins 200 employés affectés à la R&D ou avoir au moins 20 % de sa main-d’œuvre affectée à la R&D ; • avoir augmenté ses effectifs d’au moins 25 % dans les trois années précédentes avec au moins 50 employés supplémentaires pendant cette période ;
+- industries éligibles et coûts déductibles : pour obtenir le statut de PTE ou de SPTE, l’entreprise doit recevoir l’aval de la National Authority for Technological Innovation chargée de promouvoir l’innovation ou répondre aux critères suivants :
+- dépenses en R&D d’au moins 7 % des revenus ou qui excède 75 M de NIS (18 M€). La société doit employer au moins 200 employés affectés à la R&D ou avoir au moins 20 % de sa main-d’œuvre affectée à la R&D ;
+- avoir augmenté ses effectifs d’au moins 25 % dans les trois années précédentes avec au moins 50 employés supplémentaires pendant cette période ;
 
 <!-- p. 184 -->
 <!-- entete-page: 31 -->
 <!-- pied-page: 31 -->
 
-• être bénéficiaire d’un investissement d’au moins 8 M de NIS (environ 2 M€) provenant d’un fonds de capital-risque ; • avoir augmenté ses revenus de 25 % en moyenne sur les trois exercices précédents avec au moins 10 M de NIS (environ 2,5 M€) de revenus par exercice.
+- être bénéficiaire d’un investissement d’au moins 8 M de NIS (environ 2 M€) provenant d’un fonds de capital-risque ;
+- avoir augmenté ses revenus de 25 % en moyenne sur les trois exercices précédents avec au moins 10 M de NIS (environ 2,5 M€) de revenus par exercice.
 
-◆ restrictions en matière de propriété intellectuelle et de localisation de l’entreprise : les activités de R&D doivent être menées en Israël et c’est la société israélienne qui doit procéder au financement de la R&D. Dans le cas d’une PTE, les droits de propriété intellectuelle doivent être détenus par une société israélienne.
+- restrictions en matière de propriété intellectuelle et de localisation de l’entreprise : les activités de R&D doivent être menées en Israël et c’est la société israélienne qui doit procéder au financement de la R&D. Dans le cas d’une PTE, les droits de propriété intellectuelle doivent être détenus par une société israélienne.
 
-◆ Question 3 : Quelles ont été les évolutions significatives des aides fiscales en faveur de la R&D et de l’innovation sur les cinq dernières années ?
+- Question 3 : Quelles ont été les évolutions significatives des aides fiscales en faveur de la R&D et de l’innovation sur les cinq dernières années ?
 
 La part des incitations fiscales dans la politique d’aide à l’investissement en R&D a été fortement renforcée par les lois et amendements de 2016/2017. Comme indiqué plus haut le vote du budget (2021 et 2022) et de la loi d’arrangement économique doit avoir lieu avant le 14 novembre et pourrait ouvrir la voie à de nouvelles mesures de facilitation et d’aide fiscale.
 
@@ -5371,9 +5432,9 @@ En outre, début 2016, la Knesset a modifié la loi sur les investisseurs provid
 
 Deux nouveaux dispositifs ont été introduits en 2020 :
 
-◆ un nouveau dispositif permet aux investisseurs qui soutiennent des projets en R&D/innovation de se faire rembourser par l’État de 40 % de leurs pertes ;
+- un nouveau dispositif permet aux investisseurs qui soutiennent des projets en R&D/innovation de se faire rembourser par l’État de 40 % de leurs pertes ;
 
-◆ une proposition d’amendement (datant de 2020) est en cours d’examen pour permettre aux institutions financières israéliennes d’investir davantage en R&D. À l’heure actuelle, les personnes ou entreprises qui empruntent auprès d’institutions financières étrangères (venture capital surtout) peuvent déduire une partie de leurs intérêts (comme « dépenses » professionnelles). Cet amendement permettrait aux institutions financières israéliennes d’offrir le même avantage à leurs clients.
+- une proposition d’amendement (datant de 2020) est en cours d’examen pour permettre aux institutions financières israéliennes d’investir davantage en R&D. À l’heure actuelle, les personnes ou entreprises qui empruntent auprès d’institutions financières étrangères (venture capital surtout) peuvent déduire une partie de leurs intérêts (comme « dépenses » professionnelles). Cet amendement permettrait aux institutions financières israéliennes d’offrir le même avantage à leurs clients.
 
 [^323]: 323 Base Erosion and Profit Shifting (érosion de la base d'imposition et le transfert de bénéfices).
 
@@ -5381,19 +5442,19 @@ Deux nouveaux dispositifs ont été introduits en 2020 :
 <!-- entete-page: 32 -->
 <!-- pied-page: 32 -->
 
-◆ Question 4 : Les aides fiscales en faveur de la R&D et l’innovation ciblent-elles les petites et moyennes entreprises ?
+- Question 4 : Les aides fiscales en faveur de la R&D et l’innovation ciblent-elles les petites et moyennes entreprises ?
 
 Il n’existe pas de ciblage spécifique pour les PME. Dans la pratique cependant, la vaste majorité des aides directes octroyées (subventions) vont à des jeunes pousses ou à de petites entreprises. Il convient de souligner que selon les critères de l’IIA seules les innovations dites industrielles sont prises en compte (industrie classique ou informatique). Les innovations visant à l’amélioration des services ne peuvent prétendre à ces dispositifs.
 
 Conscient que certains avantages bénéficiaient surtout aux grands investisseurs, le comité national de l’économie auprès du Premier ministre a publié des recommandations en 2018 visant à réformer le dispositif d’allègement d’impôts pour favoriser davantage les petites et moyennes entreprises. Ces recommandations n’ont pu être suivies d’effets car aucun nouveau budget n’a été voté depuis 2018. La nouvelle coalition installée en juin 2021 s’est engagée dans le cadre du budget 2021-2022 à adopter de nouvelles mesures de soutien sans en spécifier la nature (vote attendu avant le 14 novembre 2021).
 
-◆ Question 5 : Les aides fiscales en faveur de la R&D et de l’innovation ont-elles été évaluées ? Ces évaluations ont-elles conduit à des évolutions des dispositifs ?
+- Question 5 : Les aides fiscales en faveur de la R&D et de l’innovation ont-elles été évaluées ? Ces évaluations ont-elles conduit à des évolutions des dispositifs ?
 
 Selon l’agence IIA et le ministère des Finances, il n’existe pas de rapport parlementaire ou ministériel évaluant le dispositif des incitations fiscales. Il est clair cependant que les nombreuses évolutions dans ce secteur depuis au moins 2010 sont le résultat d’un retour d’expérience. Aucune étude officielle d’évaluation n’est rendue publique.
 
 Un audit externe est en cours de préparation sur ce sujet avec un cabinet international.
 
-◆ Question 6 : Existe-t-il des aides fiscales visant à encourager la collaboration entre la R&D publique et l’innovation privée ?
+- Question 6 : Existe-t-il des aides fiscales visant à encourager la collaboration entre la R&D publique et l’innovation privée ?
 
 Il existe un modeste programme de subventions (à hauteur de 1,3 M de NIS) permettant de favoriser la collaboration entre des universités étrangères et des sociétés israéliennes, en Israël. L’IIA incite par ailleurs, grâce à un dispositif spécifique (Pilot Programme) de prise en charge totale ou partielle des coûts, les entreprises privées à faire faire leurs tests (mise au point de produits) dans des institutions publiques non universitaires (laboratoires, centres de certification, etc.).
 
@@ -5407,7 +5468,7 @@ Les relations entre les entreprises privées israéliennes et les institutions p
 
 ### 6. Royaume-Uni
 
-◆ Question 1: Quelle est la part des aides fiscales dans le total des soutiens publics en faveur de la recherche et développement (R&D) et l’innovation ?
+- Question 1: Quelle est la part des aides fiscales dans le total des soutiens publics en faveur de la recherche et développement (R&D) et l’innovation ?
 
 Selon l’OCDE [lien], les mesures fiscales correspondaient à 76 % du soutien public britannique en faveur de la R&D en 2018.
 
@@ -5417,7 +5478,7 @@ Graphique 5 : Aides directes et incitations fiscales à la R&D au Royaume-Uni, 2
 
 (en % du PIB, prix en 2015 sur l’échelle de droite)
 
-◆ Question 2 : Quels sont les aides fiscales existantes en faveur de la R&D et l’innovation ?
+- Question 2 : Quels sont les aides fiscales existantes en faveur de la R&D et l’innovation ?
 
 Des dispositifs d’aide fiscale en faveur de la R&D sont disponibles depuis 2000 pour les PME et 2002 pour les grandes entreprises. Actuellement, il existe deux dispositifs d’allègements fiscaux liés aux activités de R&D des entreprises au Royaume-Uni.
 
@@ -5431,21 +5492,21 @@ Contrairement à d’autres pays, les aides fiscales en faveur de la R&D ne sont
 <!-- entete-page: 34 -->
 <!-- pied-page: 34 -->
 
-◆ Le Corporate Tax Credit for Research & Development à destination des PME
+- Le Corporate Tax Credit for Research & Development à destination des PME
 
 Les PME (moins de 500 employés et chiffre d’affaires annuel inférieur à 100 M€) peuvent bénéficier du dispositif Corporate Tax Credit for Research & Development. Il s’agit d’un suramortissement à hauteur de 130 % des coûts de R&D de l’entreprise, cumulable avec l’amortissement à 100 % appliqué aux investissements des PME.
 
 Les dépenses éligibles sont les coûts liés aux :
 
-◆ salaires, contributions sociales et contributions retraite des salariés ayant participé au projet (y compris équipe administrative et support) ;
+- salaires, contributions sociales et contributions retraite des salariés ayant participé au projet (y compris équipe administrative et support) ;
 
-◆ dépenses de sous-traitance des activités de R&D, à hauteur de 65 % ;
+- dépenses de sous-traitance des activités de R&D, à hauteur de 65 % ;
 
-◆ achats de logiciels informatiques ;
+- achats de logiciels informatiques ;
 
-◆ matériaux et équipements consommés ou transformés dans le cadre du projet ;
+- matériaux et équipements consommés ou transformés dans le cadre du projet ;
 
-◆ paiements des volontaires aux tests cliniques.
+- paiements des volontaires aux tests cliniques.
 
 Les dépenses subventionnées ne sont pas éligibles au dispositif [lien] ; les projets bénéficiant d’aides d’État ne sont ainsi pas éligibles aux allègements liés à la R&D.
 
@@ -5483,7 +5544,7 @@ Tableau 10 : Répartition des aides fiscales aux PME, 2018-2019
 <!-- entete-page: 35 -->
 <!-- pied-page: 35 -->
 
-◆ Le Research Development Expenditure Credit à destination des grandes entreprises
+- Le Research Development Expenditure Credit à destination des grandes entreprises
 
 Les grandes entreprises peuvent bénéficier du dispositif Research Development Expenditure Credit (RDEC), soit un crédit d’impôt à hauteur de 13 % des dépenses de R&D depuis le 1er avril 2020 (le taux était de 11 % avant le 31 décembre 2017, puis 12 % entre le 1er janvier 2018 et le 31 mars 2020). Ce dispositif a été mis en place en avril 2013 et a progressivement remplacé le Large Company Scheme, supprimé en 2016. La différence principale entre les deux dispositifs est que le crédit d’impôt est également disponible pour les entreprises déficitaires dans le cadre du RDEC, alors que le Large Company Scheme ne pouvait bénéficier qu’aux entreprises faisant des profits.
 
@@ -5493,11 +5554,11 @@ Le RDEC peut également être réclamé par les entreprises et les PME qui ont s
 
 Le crédit d’impôt est calculé sur les coûts suivants :
 
-◆ salaires, contributions sociales et contributions retraite des salariés ayant participé au projet (y compris équipe administrative et support) ;
+- salaires, contributions sociales et contributions retraite des salariés ayant participé au projet (y compris équipe administrative et support) ;
 
-◆ les coûts de sous-traitance uniquement versés à des ONG, des organisations de recherche scientifique, des établissements d’éducation supérieure, un service de santé ou un individu seul ;
+- les coûts de sous-traitance uniquement versés à des ONG, des organisations de recherche scientifique, des établissements d’éducation supérieure, un service de santé ou un individu seul ;
 
-◆ matériaux et équipements consommés et transformés pour le projet.
+- matériaux et équipements consommés et transformés pour le projet.
 
 Le coût du RDEC était estimé à 2,2 Md£ en 2018-19 pour 7 105 demandes reçues.
 
@@ -5569,21 +5630,21 @@ M£
 
 Nombre de demande en provenance de PME Nombre de demande en provenance de grandes entreprises Coût des aides fiscales aux PME (droite) Coût des aides fiscales aux grandes entreprises (droite)
 
-◆ Le Patent Box Scheme
+- Le Patent Box Scheme
 
 À noter également que le taux d’imposition sur les sociétés est réduit à 10 % (contre 19 % actuellement et 25 % en 2023) pour les bénéfices réalisés sur des inventions dont l’entreprise possède le brevet (déposé auprès du UK Intellectual Property Office ou du European Patent Office).
 
-◆ Question 3 : Quelles ont été les évolutions significatives des aides fiscales en faveur de la R&D et de l’innovation sur les cinq dernières années ?
+- Question 3 : Quelles ont été les évolutions significatives des aides fiscales en faveur de la R&D et de l’innovation sur les cinq dernières années ?
 
 Les évolutions sur les cinq dernières années des aides fiscales en faveur de la R&D, telles que décrites sur le site du HMRC (HM Revenues & Customs, équivalent des Finances Publiques et des Douanes) [lien], sont retracées ci-dessous (cf. tableau 12).
 
 Les évolutions significatives sont :
 
-◆ l’augmentation graduelle du taux de crédit d’impôt pour le Research and Development Expenditure Credit : de 10 % en 2013 à 13 % en 2020 ;
+- l’augmentation graduelle du taux de crédit d’impôt pour le Research and Development Expenditure Credit : de 10 % en 2013 à 13 % en 2020 ;
 
-◆ l’augmentation en 2015 du suramortissement, dans le cadre du Corporate Tax Credit for Research & Development, de 125 à 130 % des coûts de R&D de l’entreprise (cumulable avec l’amortissement à 100 % appliqué aux investissements des PME) ;
+- l’augmentation en 2015 du suramortissement, dans le cadre du Corporate Tax Credit for Research & Development, de 125 à 130 % des coûts de R&D de l’entreprise (cumulable avec l’amortissement à 100 % appliqué aux investissements des PME) ;
 
-◆ la suppression en 2017 du dispositif de Vaccines Research Relief (pour les dépenses réalisées après le 31 décembre 2017).
+- la suppression en 2017 du dispositif de Vaccines Research Relief (pour les dépenses réalisées après le 31 décembre 2017).
 
 Sur les prochaines années, le gouvernement a pour ambition d’augmenter progressivement l’investissement public annuel en R&D, afin d’atteindre l’objectif de 22 Md£ en 2024/2025. La R&D Roadmap [lien] fixe également l’objectif de dépense nationale (publique et privée) en R&D à 2,4 % du PIB d’ici à 2027.
 
@@ -5593,17 +5654,17 @@ Sur les prochaines années, le gouvernement a pour ambition d’augmenter progre
 
 Tableau 12 : Évolutions récentes des incitations fiscales à la R&D (en anglais)
 
-◆ Question 4 : Les aides fiscales en faveur de la R&D et l’innovation ciblent-elles les petites et moyennes entreprises ?
+- Question 4 : Les aides fiscales en faveur de la R&D et l’innovation ciblent-elles les petites et moyennes entreprises ?
 
 Au Royaume-Uni, 94 % des bénéficiaires des aides fiscales en faveur de la R&D étaient des PME en 2018, correspondant à 61 % du montant des aides fiscales.
 
 Les PME bénéficient des aides fiscales en faveur de la R&D suivantes :
 
-◆ le Corporate Tax Credit for Research & Development (cf. question 2) ;
+- le Corporate Tax Credit for Research & Development (cf. question 2) ;
 
-◆ le Patent Box Scheme (cf. question 2) ;
+- le Patent Box Scheme (cf. question 2) ;
 
-◆ le Research & Development Expenditure Credit (RDEC), sous certaines conditions.
+- le Research & Development Expenditure Credit (RDEC), sous certaines conditions.
 
 Une PME peut obtenir un allégement au titre du RDEC dans les conditions suivantes [lien] :
 
@@ -5611,23 +5672,24 @@ Une PME peut obtenir un allégement au titre du RDEC dans les conditions suivant
 <!-- entete-page: 38 -->
 <!-- pied-page: 38 -->
 
-◆ si elle effectue des activités de R&D en tant que sous-traitant d’une grande entreprise [lien] ;
+- si elle effectue des activités de R&D en tant que sous-traitant d’une grande entreprise [lien] ;
 
-◆ lorsque les dépenses sont subventionnées (et ne sont donc pas éligibles au Corporate Tax Credit for Research & Development) et respectent ces deux conditions : (i) les dépenses auraient été éligibles si la PME était une grande entreprise, (ii) les dépenses sont par ailleurs éligibles au Corporate Tax Credit for Research & Development (la PME ne peut pas en bénéficier uniquement car les dépenses en question sont subventionnées) [lien] ;
+- lorsque les dépenses sont subventionnées (et ne sont donc pas éligibles au Corporate Tax Credit for Research & Development) et respectent ces deux conditions : (i) les dépenses auraient été éligibles si la PME était une grande entreprise, (ii) les dépenses sont par ailleurs éligibles au Corporate Tax Credit for Research & Development (la PME ne peut pas en bénéficier uniquement car les dépenses en question sont subventionnées) [lien] ;
 
-◆ s’il s’agit d’une compagnie d’assurance qui exerce une activité d’assurance-vie [lien], souhaitant obtenir un allègement pour les dépenses de R&D imputées sur les revenus non commerciaux. Si elle souhaite obtenir un allègement pour les dépenses de R&D imputées sur les revenus commerciaux, elle peut demander à bénéficier du Corporate Tax Credit for Research & Development [lien]. Les dépenses de R&D peuvent par exemple concerner des logiciels de modélisation des risques ou des plateformes de traitement de données ;
+- s’il s’agit d’une compagnie d’assurance qui exerce une activité d’assurance-vie [lien], souhaitant obtenir un allègement pour les dépenses de R&D imputées sur les revenus non commerciaux. Si elle souhaite obtenir un allègement pour les dépenses de R&D imputées sur les revenus commerciaux, elle peut demander à bénéficier du Corporate Tax Credit for Research & Development [lien]. Les dépenses de R&D peuvent par exemple concerner des logiciels de modélisation des risques ou des plateformes de traitement de données ;
 
-◆ si le montant total de l’aide pour un même projet dépasse 7,5 M€ (en alignement avec les exigences de l’UE en matière d’aides d’État) [lien].
+- si le montant total de l’aide pour un même projet dépasse 7,5 M€ (en alignement avec les exigences de l’UE en matière d’aides d’État) [lien].
 
 Pour plus de détails, le HMRC (Her Majesty’s Revenue and Customs) a préparé un guide sur les allégements fiscaux en matière de R&D pour les petites et moyennes entreprises, qui fournit :
 
-◆ des définitions et explications des régimes ;
+- des définitions et explications des régimes ;
 
-◆ des détails sur les coûts éligibles ;
+- des détails sur les coûts éligibles ;
 
-◆ des conseils sur la manière d’introduire une demande dans le cadre des régimes PME et RDEC.
+- des conseils sur la manière d’introduire une demande dans le cadre des régimes PME et RDEC.
 
-◆ Question 5 : Les aides fiscales en faveur de la R&D et de l’innovation ont-elles été évaluées ? Ces évaluations ont-elles conduit à des évolutions des dispositifs ? • Évaluations récentes de dispositifs fiscaux en faveur de la R&D :
+- Question 5 : Les aides fiscales en faveur de la R&D et de l’innovation ont-elles été évaluées ? Ces évaluations ont-elles conduit à des évolutions des dispositifs ?
+- Évaluations récentes de dispositifs fiscaux en faveur de la R&D :
 
 Une évaluation [lien] du RDEC réalisée par le HMRC en 2020 estime que le dispositif, qui a coûté 2,4 Md£ en 2017-18, aurait permis des dépenses supplémentaires de R&D entre 5,8 et 6,5 Md£ cette même année (ratio d’additionnalité entre 2,4 et 2,7), sans compter les effets indirects du dispositif. Selon le HMRC, le ratio d’additionnalité serait plus important pour le dispositif dédié aux grandes entreprises (RDEC) que celui pour les PME. Cela pourrait être lié à la générosité plus importante du dispositif pour les PME, en raison d’économies d’échelle décroissantes. Cette même raison est évoquée pour expliquer la différence de résultat entre le dispositif britannique et le dispositif français (plus généreux).
 
@@ -5637,20 +5699,20 @@ Le gouvernement a conclu en 2020 une consultation sur les coûts de R&D qualifia
 <!-- entete-page: 39 -->
 <!-- pied-page: 39 -->
 
-##### • Résumé des études menées sur les dispositifs d’allègements fiscaux liés aux dépenses de R&D :
+- Résumé des études menées sur les dispositifs d’allègements fiscaux liés aux dépenses de R&D :
 
 LC = « Large company », qui correspond à l’ancien dispositif d’allègement pour les grandes entreprises, remplacé en 2013 par le RDEC.
 
-##### • Étude à venir :
+- Étude à venir :
 
 Lors de la présentation du Budget 2021, le gouvernement a annoncé une revue extensive des allègements fiscaux liés aux activités de R&D [lien]. Entre autres, une première consultation devrait être lancée sur la nature des investissements actuels en R&D au Royaume-Uni et l’impact des dispositifs d’allègements en place.
 
-◆ Question 6 : Existe-t-il des aides fiscales visant à encourager la collaboration entre la R&D publique et l’innovation privée ?
+- Question 6 : Existe-t-il des aides fiscales visant à encourager la collaboration entre la R&D publique et l’innovation privée ?
 
 Le R&D Expenditure Credit prévoit une mesure pouvant encourager la collaboration entre la R&D publique et l’innovation privée [lien].
 
 Pour une grande entreprise, les dépenses de R&D confiées à un sous-traitant ne peuvent être admissibles au RDEC. Toutefois, les dépenses sont éligibles si l’entreprise a confié les travaux à :
 
-◆ un individu ou un groupe d’individus,
+- un individu ou un groupe d’individus,
 
-◆ un organisme qualifié, soit [lien] : une charity, une institution d’éducation supérieure (université par exemple), ou un organe du service de santé. Le Trésor peut ajouter des institutions, y compris étrangères, à la liste des organismes qualifiés. La liste d’organismes qualifiés étrangers peut être trouvée sur ce site : [lien].
+- un organisme qualifié, soit [lien] : une charity, une institution d’éducation supérieure (université par exemple), ou un organe du service de santé. Le Trésor peut ajouter des institutions, y compris étrangères, à la liste des organismes qualifiés. La liste d’organismes qualifiés étrangers peut être trouvée sur ce site : [lien].

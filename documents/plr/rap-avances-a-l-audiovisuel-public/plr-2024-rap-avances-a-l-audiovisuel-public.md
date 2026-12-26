@@ -1248,11 +1248,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1826,11 +1822,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2474,11 +2466,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2657,11 +2645,11 @@ France 24
 
 Pour France 24, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus).
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord  ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
-→ Maghreboscope
+- Maghreboscope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord  » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
@@ -2669,7 +2657,7 @@ RFI
 
 Pour RFI, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus), public cible de la radio.
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord  ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de RFI.
 
@@ -2771,7 +2759,7 @@ En 2024, tous médias et toutes langues confondues, France Médias Monde a enreg
 
 ##### Par média, la répartition se décompose comme suit : • 98,5 millions de contacts en broadcast et en numérique pour RFI,
 
-##### • 136,8 millions de contacts en broadcast et en numérique pour France 24, • 10,7 millions de contacts en broadcast et en numérique pour MCD, • auxquels s’ajoutent 9,5 millions de contacts numériques pour les offres numériques Info Migrants et ENTR
+- 136,8 millions de contacts en broadcast et en numérique pour France 24, • 10,7 millions de contacts en broadcast et en numérique pour MCD, • auxquels s’ajoutent 9,5 millions de contacts numériques pour les offres numériques Info Migrants et ENTR
 
 En 2024, les résultats de notoriété de France 24 et de RFI sont globalement stables à des niveaux élevés. L’indicateur de notoriété grand public de France 24 est en hausse de 2 points au Maghreb et en recul d’un point en Afrique francophone. Le même indicateur est en recul d’un point pour RFI en Afrique francophone. L’indicateur de notoriété sur la population des leaders d’opinions est stable pour les deux médias. L’Europe ne fait plus partie du périmètre d’étude commandée par FMM en 2024.
 
@@ -3370,11 +3358,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4057,11 +4041,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4652,11 +4632,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5034,11 +5010,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

@@ -3536,11 +3536,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 880 791 527 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7909,11 +7905,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 7 605 595 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -10029,11 +10021,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 7 032 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -16151,11 +16139,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -17888,11 +17872,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 170 144 955 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -20282,31 +20262,31 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 (2) : Gestion des agents des ministères financiers faisant l'objet d'une gestion partagée, et imputés sur le PAE des ministères :
 
-→ les agents MAD sortants
+- les agents MAD sortants
 
-→ les agents détachés entrants
+- les agents détachés entrants
 
-→ les agents en position normale d'activité entrants
+- les agents en position normale d'activité entrants
 
-→ les militaires
+- les militaires
 
-→ les agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations de gestion).
+- les agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations de gestion).
 
 (3) : Dans le cadre de la présente enquête, sont retenus les effectifs payés au sens du bilan social ministériel. Sont donc exclus :
 
-→ les agents MAD "entrants" dont la rémunération n'est pas imputée sur un programme ministériel
+- les agents MAD "entrants" dont la rémunération n'est pas imputée sur un programme ministériel
 
-→ les agents MAD "sortants" dont la rémunération n'est pas imputée sur un programme ministériel
+- les agents MAD "sortants" dont la rémunération n'est pas imputée sur un programme ministériel
 
-→ les agents détachés sortants
+- les agents détachés sortants
 
-→ les agents en position normale d'activité sortants
+- les agents en position normale d'activité sortants
 
-→ les agents en disponibilité
+- les agents en disponibilité
 
-→ les agents en position hors cadre
+- les agents en position hors cadre
 
-→ les agents en congés longue durée ou de grave maladie, en congé parental, en congés formation (non fractionné)
+- les agents en congés longue durée ou de grave maladie, en congé parental, en congés formation (non fractionné)
 
 <!-- p. 485 -->
 <!-- entete-page: PLR 2019 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 485 -->
@@ -20534,11 +20514,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 524 933 962 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -22080,11 +22056,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -22867,11 +22839,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 1 640 070 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -24157,11 +24125,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 4 527 122 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

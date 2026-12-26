@@ -936,9 +936,7 @@ La Caisse Nationale d’Assurance-Vieillesse verse les pensions aux affiliés de
 
 - une compensation bilatérale versée par le régime général ;
 
-- une ristourne versée par la caisse autonome de retraite complémentaire et de prévoyance des transports
-
-(CARCEPT) ;
+- une ristourne versée par la caisse autonome de retraite complémentaire et de prévoyance des transports (CARCEPT) ;
 
 - les versements reçus au titre de la compensation spécifique au régime spéciaux.
 

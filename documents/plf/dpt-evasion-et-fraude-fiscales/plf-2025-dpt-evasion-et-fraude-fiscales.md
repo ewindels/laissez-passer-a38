@@ -1921,16 +1921,16 @@ ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2020-2021
 |  | Impôt sur le revenu, prélèvements sociaux et impôt sur la fortune immobilière › Situation au 31/12/2022 | Impôt sur le revenu, prélèvements sociaux et impôt sur la fortune immobilière › Situation au 31/12/2023 | Autres impôts › Situation au 31/12/2022 | Autres impôts › Situation au 31/12/2023 | Total › Situation au 31/12/2022 | Total › Situation au 31/12/2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| › • Émissions | 1 854 | 1 854 | 9 | 9 | 1 863 | 1 863 |
-| › • Majorations et frais de poursuites | 148 | 148 | 1 | 1 | 149 | 149 |
+| › Émissions | 1 854 | 1 854 | 9 | 9 | 1 863 | 1 863 |
+| › Majorations et frais de poursuites | 148 | 148 | 1 | 1 | 149 | 149 |
 | Total A | 2 002 | 2 002 | 10 | 10 | 2 012 | 2 012 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › • en % | 28,26 | 27,46 | 8,67 | 2,23 | 28,17 | 27,34 |
-| › • en montant (en millions €) | 566 | 550 | 1 | 0 | 567 | 550 |
+| › en % | 28,26 | 27,46 | 8,67 | 2,23 | 28,17 | 27,34 |
+| › en montant (en millions €) | 566 | 550 | 1 | 0 | 567 | 550 |
 | Total B | 566 | 550 | 1 | 0 | 567 | 550 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › • Paiements effectifs | 599 | 655 | 4 | 5 | 604 | 660 |
-| › • Dégrèvements et admissions en non-valeur | 194 | 283 | 1 | 2 | 195 | 285 |
+| › Paiements effectifs | 599 | 655 | 4 | 5 | 604 | 660 |
+| › Dégrèvements et admissions en non-valeur | 194 | 283 | 1 | 2 | 195 | 285 |
 | Total C | 794 | 937 | 5 | 8 | 799 | 945 |
 | D. Restes à recouvrer (en millions €) | 1 209 | 1 065 | 4 | 2 | 1 213 | 1 067 |
 | E. Taux de recouvrement brut C/A (%) | 39,63 | 46,82 | 57,82 | 79,99 | 39,72 | 46,97 |
@@ -1972,12 +1972,12 @@ Au 31 décembre 2023, le montant des paiements effectifs progresse de 56 M€ pa
 | A. Cotes émises : | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 |
 | B. Cotes entièrement soldées | 65,34 | 46,82 | 80,00 | 79,99 | 65,39 | 46,97 |
 | C. Cotes restant à solder | 34,66 | 53,18 | 20,00 | 20,01 | 34,61 | 53,03 |
-| • Réclamations suspensives | 28,18 | 46,53 | 6,90 | 11,12 | 28,14 | 46,47 |
-| • Productions aux redressements et liquidations judiciaires | 5,45 | 5,10 | 0,00 | 0,00 | 5,45 | 5,09 |
-| • Admissions en non-valeur | 0,31 | 0,16 | 0,00 | 0,00 | 0,31 | 0,16 |
-| • Dégrèvements en instance | 0,28 | 0,18 | 0,00 | 0,00 | 0,28 | 0,18 |
-| • Moratoires imposés | 2,63 | 1,48 | 0,00 | 0,00 | 2,63 | 1,47 |
-| • Poursuites et délais en cours | 63,14 | 46,55 | 93,10 | 88,88 | 63,20 | 46,63 |
+| Réclamations suspensives | 28,18 | 46,53 | 6,90 | 11,12 | 28,14 | 46,47 |
+| Productions aux redressements et liquidations judiciaires | 5,45 | 5,10 | 0,00 | 0,00 | 5,45 | 5,09 |
+| Admissions en non-valeur | 0,31 | 0,16 | 0,00 | 0,00 | 0,31 | 0,16 |
+| Dégrèvements en instance | 0,28 | 0,18 | 0,00 | 0,00 | 0,28 | 0,18 |
+| Moratoires imposés | 2,63 | 1,48 | 0,00 | 0,00 | 2,63 | 1,47 |
+| Poursuites et délais en cours | 63,14 | 46,55 | 93,10 | 88,88 | 63,20 | 46,63 |
 <!-- /tableau -->
 
 Globalement, le poids des restes à recouvrer dans les émissions est plus important en montant qu’en nombre, avec 53 % du montant des cotes restant à recouvrer, représentant près de 35 % du nombre des émissions. Pour l’impôt sur le revenu et les prélèvements sociaux, 53,2 % du montant des cotes restent à recouvrer, ce qui représente 34,7 % du nombre des émissions. Pour les autres impôts, 20 % du montant des cotes restent à recouvrer, ce qui représente 20 % du nombre des émissions.
@@ -1993,16 +1993,16 @@ LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES 2022 ET 2023
 |  | Impôt sur le revenu, prélèvements sociaux et impôt sur la fortune immobilière › Situation au 31/12/2022 | Impôt sur le revenu, prélèvements sociaux et impôt sur la fortune immobilière › Situation au 31/12/2023 | Autres impôts › Situation au 31/12/2022 | Autres impôts › Situation au 31/12/2023 | Total › Situation au 31/12/2022 | Total › Situation au 31/12/2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| › • Émissions | 1 071 | 1 073 | 4 | 4 | 1 075 | 1 076 |
-| › • Majorations et frais de poursuites | 56 | 86 | 0 | 0 | 56 | 86 |
+| › Émissions | 1 071 | 1 073 | 4 | 4 | 1 075 | 1 076 |
+| › Majorations et frais de poursuites | 56 | 86 | 0 | 0 | 56 | 86 |
 | Total A | 1 127 | 1 159 | 4 | 4 | 1 131 | 1 163 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › • en % | 13,57 | 28,09 | 0,89 | 0,00 | 13,53 | 27,99 |
-| › • en montant (en millions €) | 153 | 325 | 0 | 0 | 153 | 325 |
+| › en % | 13,57 | 28,09 | 0,89 | 0,00 | 13,53 | 27,99 |
+| › en montant (en millions €) | 153 | 325 | 0 | 0 | 153 | 325 |
 | Total B | 153 | 325 | 0 | 0 | 153 | 325 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › • Paiements effectifs (C1) | 217 | 328 | 1 | 2 | 219 | 330 |
-| › • Dégrèvements et admissions en non-valeur | 21 | 86 | 0 | 0 | 21 | 86 |
+| › Paiements effectifs (C1) | 217 | 328 | 1 | 2 | 219 | 330 |
+| › Dégrèvements et admissions en non-valeur | 21 | 86 | 0 | 0 | 21 | 86 |
 | › dont dégrèvements (C2) | 18 | 51 | 0 | 0 | 18 | 51 |
 | Total C | 238 | 414 | 1 | 2 | 240 | 416 |
 | D. Taux de recouvrement brut C/A (%) | 21,15 | 35,72 | 34,00 | 61,89 | 21,19 | 35,81 |
@@ -2025,16 +2025,16 @@ En écartant les suspensions légales de paiements des émissions 2022, sur lesq
 |  | Situation au 31/12/2023 › Impôt sur le revenu, prélèvements sociaux et impôt sur la fortune immobilière | Situation au 31/12/2023 › Autres impôts | Total › Montant | Total › En % |
 | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |
-| › • Émissions | 1 314 | 4 | 1 318 |  |
-| › • Majorations et frais de poursuites | 77 | 0 | 77 |  |
+| › Émissions | 1 314 | 4 | 1 318 |  |
+| › Majorations et frais de poursuites | 77 | 0 | 77 |  |
 | Total A | 1 391 | 5 | 1 395 |  |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |
-| › • en % | 17,98 | 0,0 |  | 17,92 |
-| › • en montant (en millions €) | 250 | 0 | 250 |  |
+| › en % | 17,98 | 0,0 |  | 17,92 |
+| › en montant (en millions €) | 250 | 0 | 250 |  |
 | Total B | 250 | 0 | 250 |  |
 | C. Apurement (en millions €) : |  |  |  |  |
-| › • Paiements effectifs (C1) | 362 | 2 | 364 | 86,31 |
-| › • Dégrèvements et admissions en non-valeur | 58 | 0 | 58 | 13,69 |
+| › Paiements effectifs (C1) | 362 | 2 | 364 | 86,31 |
+| › Dégrèvements et admissions en non-valeur | 58 | 0 | 58 | 13,69 |
 | › dont dégrèvements (C2) | 27 | 0 | 27 |  |
 | Total C | 420 | 2 | 422 | 100,00 |
 | D. Taux de recouvrement brut C/A (%) | 30,21 | 47,68 |  | 30,27 |
@@ -3739,11 +3739,11 @@ Au 1er juillet 2024, trente magistrats sont détachés ou mis à disposition de 
 <!-- tableau id=p146-t113 pages=146 -->
 | ORGANISME D’ACCUEIL | FONCTION DU MAGISTRAT DETACHE |
 | --- | --- |
-| Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) | 7 magistrats en détachement dont : • 1 directeur général ; • 1 chef du département juridique et financier ; • 1 chef du département immobilier ; • 1 coordonnateur des antennes régionales de Marseille, Lyon et Bordeaux ; • 1 coordonnateur des antennes Paris et Fort-de-France ; • 1 coordonnateur de l’antenne régionale de Nancy, Lille et Rennes ; • 1 sous-directeur opérationnel. |
-| › Agence française anticorruption (AFA) | 1 magistrate mise à disposition en qualité de directrice ; 4 magistrats en détachement dont : • 1 chargé de mission auprès de la sous-direction du contrôle ; • 1 conseiller juridique ; • 1 chargé de mission à l’action internationale ; • 1 chargé de secteur au sein du département du conseil aux acheteurs publics. |
+| Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) | 7 magistrats en détachement dont :<br>- 1 directeur général ;<br>- 1 chef du département juridique et financier ;<br>- 1 chef du département immobilier ;<br>- 1 coordonnateur des antennes régionales de Marseille, Lyon et Bordeaux ;<br>- 1 coordonnateur des antennes Paris et Fort-de-France ;<br>- 1 coordonnateur de l’antenne régionale de Nancy, Lille et Rennes ;<br>- 1 sous-directeur opérationnel. |
+| › Agence française anticorruption (AFA) | 1 magistrate mise à disposition en qualité de directrice ; 4 magistrats en détachement dont :<br>- 1 chargé de mission auprès de la sous-direction du contrôle ;<br>- 1 conseiller juridique ;<br>- 1 chargé de mission à l’action internationale ;<br>- 1 chargé de secteur au sein du département du conseil aux acheteurs publics. |
 | › Autorité des marchés financiers (AMF) | 1 magistrat en détachement en qualité de directeur des affaires juridiques. |
-| ›› Ministère de l’Économie, des finances et de l’industrie (MINEFI) | 14 magistrats en détachement dont : • 3 à la Direction des affaires juridiques (DAJ) ; • 1 à la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) ; • 3 à la Direction générale des douanes et droits indirects (DGDDI) : • Le directeur de l’Office national anti-fraude (ONAF) ; • 1 chef du service juridique de la Direction nationale du renseignement et des enquêtes douanières (DNRED) ; • 1 responsable des affaires juridiques et du contrôle interne ; • 2 à la Direction générale des entreprises (DGE) (un recrutement à venir en septembre) ; • 1 à la Direction générale des finances publiques (DGFIP) : chargé de mission au service de la sécurité juridique et du contrôle fiscal ; • 1 à la Direction générale du travail (DGT); • 1 à la Mission interministérielle de coordination anti-fraude (MICAF) : chef de projet au sein de la mission interministérielle de coordination antifraude ; • 2 à la Direction générale du trésor. |
-| › TRACFIN | 3 magistrats en détachement dont : • 1 chef du département juridique et judiciaire ; • 1 adjoint au conseiller juridique TRACFIN ; • 1 adjoint au chef du département E. |
+| ›› Ministère de l’Économie, des finances et de l’industrie (MINEFI) | 14 magistrats en détachement dont :<br>- 3 à la Direction des affaires juridiques (DAJ) ;<br>- 1 à la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) ;<br>- 3 à la Direction générale des douanes et droits indirects (DGDDI) :<br>- Le directeur de l’Office national anti-fraude (ONAF) ;<br>- 1 chef du service juridique de la Direction nationale du renseignement et des enquêtes douanières (DNRED) ;<br>- 1 responsable des affaires juridiques et du contrôle interne ;<br>- 2 à la Direction générale des entreprises (DGE) (un recrutement à venir en septembre) ;<br>- 1 à la Direction générale des finances publiques (DGFIP) : chargé de mission au service de la sécurité juridique et du contrôle fiscal ;<br>- 1 à la Direction générale du travail (DGT);<br>- 1 à la Mission interministérielle de coordination anti-fraude (MICAF) : chef de projet au sein de la mission interministérielle de coordination antifraude ;<br>- 2 à la Direction générale du trésor. |
+| › TRACFIN | 3 magistrats en détachement dont :<br>- 1 chef du département juridique et judiciaire ;<br>- 1 adjoint au conseiller juridique TRACFIN ;<br>- 1 adjoint au chef du département E. |
 <!-- /tableau -->
 
 #### 3 – Effectifs de greffe

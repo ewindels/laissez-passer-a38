@@ -29,8 +29,6 @@ errata: []
 
 #### Avril 2023
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Certification des comptes de l’État exercice 2022 – avril 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -72,8 +70,6 @@ Le projet de rapport soumis à la chambre du conseil a été préparé par la fo
 Le projet de rapport a été examiné et approuvé, le 28 mars 2023, par le comité du rapport public et des programmes de la Cour des comptes.
 
 Le rapport de certification a ensuite été délibéré par la chambre du conseil.
-
-⁂
 
 L’acte de certification des comptes de l’État est accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : https://www.ccomptes.fr.
 

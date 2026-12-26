@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -5277,7 +5283,7 @@ Autres dépenses de fonctionnement : 2 131 767 €. Ces autres dépenses corresp
 
 - Formation des contrats aidés (hors AVS) : 513 777 € (cf. coûts synthétiques transversaux) Il s’agit de crédits de fonctionnement qui sont mobilisés directement par les académies lorsque celles-ci mettent elles-mêmes en place des actions de formation. Un montant de 4 002 808 € a été imputé sur le titre 6 ce qui signifie que les académies ont fait le choix de reverser une partie des crédits aux EPLE afin qu’ils organisent la formation des contrats aidés.
 
-### – Déplacement des personnels de la vie scolaire : 92 865 € (cf. coûts synthétiques transversaux).
+- Déplacement des personnels de la vie scolaire : 92 865 € (cf. coûts synthétiques transversaux).
 
 - Contentieux des contrats aidés : 134 178 € Il s’agit des honoraires qui sont payés aux avocats par les académies. Des crédits sont, en outre, attribués aux EPLE sur le titre 6 pour le règlement des condamnations.
 
@@ -7224,7 +7230,7 @@ DÉPENSES D’INTERVENTION
 
 Les dépenses d’intervention, corrigées des erreurs d’imputation, s’élèvent à : 78 371 911 € en AE et 78 412 043 € en CP (73 850 911 € en AE et CP prévus en LFI). Elles ont permis le financement des dispositifs de bourses et de fonds sociaux dont les élèves inscrits dans les collèges et lycées privés bénéficient dans les mêmes conditions que les élèves de l’enseignement public. Bourses : 72 967 769 €   en AE et 72 998 802 € en CP (68 362 160 € prévus en LFI) La dépense au titre des bourses s’est élevée à 73,0 M€, à comparer aux 68,4 M€ inscrits en LFI. Cet écart s’explique principalement par les évolutions d’effectifs plus importantes que celles retenues en budgétisation. La dépense se répartit comme suit sur l’année civile :
 
-### – Dispositif bourses de collèges : 18,2 M€ ; – Dispositif bourses de lycées : 40,5 M€ ; – Aides complémentaires : 14,2 M€ :
+- Dispositif bourses de collèges : 18,2 M€ ; – Dispositif bourses de lycées : 40,5 M€ ; – Aides complémentaires : 14,2 M€ :
 
 - prime liée à la formation professionnelle (prime d’équipement) : 1,4 M€ ;
 
@@ -9654,9 +9660,7 @@ Actions de promotion linguistique et de mobilité en Europe (945 481 € en CP) 
 
 - le ministère contribue au fonctionnement de l’agence ProTandem de Sarrebruck et finance le programme franco-allemand d’échanges de 76 élèves en formation professionnelle initiale et continue, organisé par cette agence ;
 
-- à l’occasion du centenaire de la section norvégienne, un ouvrage de photographies et de témoignages a été
-
-publié, mettant en lumière la coopération scolaire très forte qui existe entre la France et la Norvège ;
+- à l’occasion du centenaire de la section norvégienne, un ouvrage de photographies et de témoignages a été publié, mettant en lumière la coopération scolaire très forte qui existe entre la France et la Norvège ;
 
 - les 30 ans du programme de mobilité individuelle lycéen franco-suédois "Education européenne - une année en France" ont été célébrés.
 

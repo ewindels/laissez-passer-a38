@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -156,9 +159,7 @@ Ces objectifs complémentaires se recoupent partiellement. Ainsi par exemple, le
 
 Les moyens du programme 105 visent à la mise en œuvre de ces objectifs diplomatiques :
 
-- Dans le domaine de la sécurité, l’accent est mis sur la lutte contre le terrorisme, notamment à travers : (1) une part importante des actions de formation et de coopération de la direction de la coopération de
-
-sécurité et de défense (DCSD – 36 M€) ; (2) la sécurité de l’ensemble des réseaux français à l’étranger et la protection des communautés françaises, au quotidien (conseils aux voyageurs, Ariane…) et lors des crises relevant des missions du centre de crise et de soutien (CDCS – 3,8 M€) ; (3) la sécurisation des implantations françaises, qui relève de la direction de la sécurité diplomatique (DSD)
+- Dans le domaine de la sécurité, l’accent est mis sur la lutte contre le terrorisme, notamment à travers : (1) une part importante des actions de formation et de coopération de la direction de la coopération de sécurité et de défense (DCSD – 36 M€) ; (2) la sécurité de l’ensemble des réseaux français à l’étranger et la protection des communautés françaises, au quotidien (conseils aux voyageurs, Ariane…) et lors des crises relevant des missions du centre de crise et de soutien (CDCS – 3,8 M€) ; (3) la sécurisation des implantations françaises, qui relève de la direction de la sécurité diplomatique (DSD)
 
 (44 M€ - le plan de sécurisation des emprises diplomatiques et consulaires bénéficiant de modalités de financement nouvelles et interministérielles via une avance du compte d’affectation spéciale  « Gestion du patrimoine immobilier de l’État ») et de la direction de l’immobilier et de la logistique (DIL) ;
 
@@ -5204,7 +5205,9 @@ Les engagements non couverts par des paiements au 31 décembre 2018 devraient s'
 
 Ce montant correspond principalement aux dépenses suivantes :
 
-– acheminement des passeports (45 000 €) : paiement du dernier trimestre en début d'année suivante ; – rapatriements et hospitalisations (50 000 €) : en cas de rapatriement d'urgence tardif en fin d'exercice ; – vote électronique (605 297 €) : engagements pluriannuels, dont 208 572 € sur EJ 2018 et 396 725 € sur engagements juridiques antérieurs à 2018.
+- acheminement des passeports (45 000 €) : paiement du dernier trimestre en début d'année suivante ;
+- rapatriements et hospitalisations (50 000 €) : en cas de rapatriement d'urgence tardif en fin d'exercice ;
+- vote électronique (605 297 €) : engagements pluriannuels, dont 208 572 € sur EJ 2018 et 396 725 € sur engagements juridiques antérieurs à 2018.
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
@@ -5267,14 +5270,14 @@ Les crédits inscrits au PLF 2019 augmentent légèrement par rapport à la LFI 
 
 - Achats de documents consulaires et acheminement des passeports : 1 060 000 € Cette rubrique regroupe les achats de documents sécurisés et non sécurisés effectués par le ministère de l'Europe et des affaires étrangères : laissez-passer consulaires, livrets de famille, passeports d’urgence, feuillets sécurisés d’état civil, etc. Certains de ces documents font l’objet d’une convention avec l’Imprimerie nationale, les autres étant produits par divers prestataires que le ministère s’attache à mettre en concurrence. Concernant les passeports biométriques, seul leur acheminement (direct ou via le service de la valise diplomatique) reste de la compétence du ministère de l’Europe et des affaires étrangères, pour un montant global estimé à 280 k€. L’acheminement direct des passeports concerne une vingtaine de postes consulaires dont l’activité est très importante et pour lesquels le service de la valise diplomatique ne pourrait prendre en charge la totalité des documents dans les délais impartis (dans la plupart des cas soit un délai plus court qu’en France). Il est envisagé d’élargir ce service à 18 postes diplomatiques et consulaires supplémentaires (Mexico, Buenos-Aires, Toronto, Sao Paulo, Tokyo, Chicago, Québec, Santiago du Chili, Houston, Boston, Vancouver, Lisbonne, Vienne, Rio de Janeiro, Bogota, Wellington, Abou Dhabi, Atlanta). Par ailleurs, le MEAE souhaite permettre à ses postes dont le format d’exercice est le plus modeste de posséder des stocks de passeports d’urgence. A cet effet, un réapprovisionnement est indispensable.
 
-### • Activité du service central d’état civil : 970 000 €
+### Activité du service central d’état civil : 970 000 €
 
 La dotation budgétaire allouée au service central d’état civil est utilisée, à hauteur de 80 %, pour les dépenses d’affranchissement. Il est lié à la production générale du SCEC, tant dans le domaine de la délivrance des actes d’état civil que pour ce qui concerne la nationalité. Cette activité est en forte progression en raison de l’augmentation du nombre de dossiers d’accès à la nationalité française. Le SCEC constate deux mouvements contraires concernant les frais d’affranchissement. L’utilisation, depuis 2016, des plateformes de dématérialisation (PLANETE et COMEDEC) avec la profession notariale et les centres préfectoraux d’expertise de ressources et des titres (CERT) a permis la suppression de la délivrance papier des actes et certificats d’état civil dans 45 % des cas. Le budget affranchissement n’a toutefois baissé que de 27 % sur la même période puisque les demandes adressées au SCEC progressent d’au moins 10 % par an, toutes procédures confondues : COMEDEC, PLANETE et délivrance papier. Deux raisons principales peuvent expliquer cette évolution. Le déploiement de COMEDEC s’est déroulé par phases successives (passeport puis carte nationale d’identité, Europe puis reste du monde) pouvant engendrer une certaine incompréhension sur ce nouveau mode opératoire. Dans un nombre de cas non négligeable, les usagers ont continué à demander leurs actes au format papier alors même qu’une procédure de vérification des données d’état civil était en cours. Par ailleurs, deux activités concernant les étrangers ont été transférées au SCEC dans le cadre de la mise en œuvre de la loi de modernisation de la justice du XXI e siècle : la gestion du registre des PACS et la procédure de changement de nom ou de prénom. Ces deux dispositions produisent tous leurs effets depuis le début de l’année 2018 et ont provoqué une augmentation importante de la correspondance (10 000 courriers supplémentaires par mois).
 
 <!-- p. 153 -->
 <!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 153 -->
 
-### • Expertise juridique locale pour mieux lutter contre la fraude à l’état civil : 50 000 €
+- Expertise juridique locale pour mieux lutter contre la fraude à l’état civil : 50 000 €
 
 Une mauvaise interprétation de la loi locale peut conduire un poste consulaire à transcrire un acte d’état civil étranger dans l’état civil français, alors que l’acte en question est irrégulier ou frauduleux.
 
@@ -5284,7 +5287,7 @@ Par conséquent, la DFAE a décidé depuis début 2018 de déléguer des crédit
 
 - Communication en direction des Français à l’étranger et information sur l’expatriation : 92 000 € Le budget alloué sera prioritairement utilisé pour assurer l’information des candidats à l’expatriation, par l’actualisation et la diffusion de guides pratiques et la participation à des salons spécialisés. La dotation servira également à conduire des actions de communication en direction des Français résidant à l’étranger et à renforcer, par une présence accrue sur les réseaux sociaux et des partenariats avec des médias ou des influenceurs, l’information régulière des usagers dans les domaines relevant de l’action consulaire. L’organisation des journées du réseau consulaire ainsi que l’actualisation, l’hébergement, la maintenance et le suivi statistique du portail individualisé « retour en France » seront également financés sur ces crédits.
 
-### • Agences consulaires : 1 300 000 €
+### Agences consulaires : 1 300 000 €
 
 Le réseau comprend actuellement 510 agences consulaires situées dans 103 pays. En complément de leur rôle d’influence, de représentation et de soutien aux intérêts français à l’étranger, les consuls honoraires assurent un réel travail de gestion administrative de plus en plus lourd qui s’apparente aux tâches dévolues aux consulats de plein exercice (remise des passeports, tenue de bureaux de vote). Ainsi, 391 consuls honoraires sont actuellement autorisés par arrêté à remettre les passeports biométriques et à terme les cartes nationales d’identité à leur titulaire. Or, les recettes des droits de chancellerie que les consuls honoraires sont autorisés à conserver ne suffisent pas à assurer le fonctionnement de leurs agences. Les subventions versées par le ministère de l'Europe et des affaires étrangères, destinées à la prise en charge totale ou partielle des dépenses incompressibles de fonctionnement des agences permettent donc d’assurer la bonne marche de ce réseau.
 
@@ -5295,7 +5298,7 @@ Le réseau comprend actuellement 510 agences consulaires situées dans 103 pays.
 
 Près de la moitié de la dotation pour cette activité restera donc consacrée à l’Algérie en 2019, le reste étant réparti entre les autres cimetières civils français situés dans le monde selon leurs besoins. La fin des travaux en Algérie permettra néanmoins de diminuer de manière importante (+50 %) la dotation prévue pour l’entretien des cimetières civils français en 2019.
 
-### • Autres dépenses : 50 000 €
+### Autres dépenses : 50 000 €
 
 Cette dotation sera utilisée à la fois en administration centrale et à l’étranger. Les dépenses correspondent principalement à des études et àdes provisions pour litiges.
 
@@ -5380,7 +5383,7 @@ Le niveau de ces aides est ajusté en fonction des évolutions du coût de la vi
 
 - Caisse des Français de l’Étranger : 380 000 € Régie par le code de la sécurité sociale, la caisse des Français de l’étranger (CFE) est une caisse de sécurité sociale qui, à l’instar des caisses primaires d’assurance maladie métropolitaines, est un organisme de droit privé assurant une mission de service public. La loi de modernisation sociale du 17 janvier 2002 a institué un dispositif d’aide à l’accès à la CFE en créant une « troisième catégorie » pour nos compatriotes résidant à l’étranger (hors espace économique européen) dont les ressources sont inférieures à la moitié du plafond fixé par la sécurité sociale. Cette aide est jusqu’à présent fixée à une réduction d’un tiers de leur cotisation. Le financement de ce dispositif (qui concernait 2 287 adhérents fin 2017, chiffre en baisse régulière, et qui représentait un coût global annuel d’environ 1,5 M€) est assuré - conformément à l’article L.766-9 du code de la sécurité sociale - par la caisse des Français de l’étranger sur ses fonds propres et par un concours de l’État. Le projet de loi en cours d’examen par le Parlement d'une loi autorisant la CFE à réformer sa tarification (basée sur l'âge et non plus sur les revenus) prévoit le maintien de la catégorie aidée avec un plafonnement du montant des cotisations à un montant forfaitaire trimestriel calculé sur la base de l'inflation locale. La contribution de l'État représentant un quart du coût du dispositif, les conséquences de cette modification sur l'enveloppe budgétaire dédiée devront être évaluées dès l'entrée en vigueur du nouveau mode de tarification..
 
-### • Organismes d’aide en France : 10 000 €
+### Organismes d’aide en France : 10 000 €
 
 Les organismes d’aide subventionnés sont des associations œuvrant en France, dont les actions participent à l'assistance aux Français de l'étranger, en complément de celles que le ministère met directement en œuvre, en matière de rapatriement notamment. Après une diminution en 2018, la dotation en PLF 2019 est stable. Elle permet de soutenir des associations, œuvrant directement en faveur de nos ressortissants à l’étranger, comme France horizon (anciennement CEFR, comité d’entraide aux Français rapatriés), partenaire historique et principal du ministère pour l’accueil de Français rapatriés aux frais de l’État ou à leurs frais, soit en raison de situations de crise, soit pour indigence.
 
@@ -5450,7 +5453,7 @@ L’action 2 « Accès des élèves français au réseau de l’Agence pour l’
 
 ### Dépenses d'intervention
 
-### • Aide à la scolarité : 105 000 000 €
+### Aide à la scolarité : 105 000 000 €
 
 A l’occasion de la préparation du PLF 2019, il a été convenu de stabiliser la dotation annuelle consacrée à l’aide à la scolarité des enfants français inscrits dans les établissements du réseau de l’AEFE à son niveau de 110 M€. Ce niveau de dépense sera atteint par la mobilisation d’une dotation budgétaire de 105 M€, complétée par un prélèvement de 5 M€ surdes liquidités accumulées au sein de l’AEFE (« soulte AEFE »). Cette dernière a été constituée au cours des années antérieures par des trop-perçus et des gains au change des années précédentes. Ainsi, l’AEFE disposera des moyens nécessaires pour faire face au coût anticipé de la campagne de bourses et aux risques éventuels d’une perte au change ou d’une augmentation des frais de scolarité. Trois déterminants participent à l'évolution de la dépense de l'aide à la scolarité : augmentation continue du nombre de Français à l'étranger (estimation de 2 % par an en moyenne) et des inscriptions dans le réseau de l'AEFE, évolution à la hausse des frais de scolarité constatée sur la campagne 2018/2019 et variation des taux de change. Quand bien même la réforme du système de bourses scolaires en 2013 a entraîné une baisse de la demande, un possible retournement du niveau de change pourrait provoquer une forte hausse de la dépense. En effet, 50 % du montant accordé repose sur la parité euro/dollar qui a bénéficié d'un taux de change positif depuis 2016. Le financement du solde (60 %) de la campagne 2018/2019 du rythme nord, de la totalité de la campagne 2019 du rythme sud et de la première partie (40 %) de la campagne 2019/2020 du rythme nord, est assuré par l'enveloppe constituée en partie par les crédits budgétaires inscrits en PLF 2019 de 105 M€ et en complément par un prélèvement si nécessaire sur la « soulte » issue du résultat d'exploitation excédentaire constaté fin 2014 dans les comptes de l’AEFE (suite au changement de méthode comptable lié à la mise en œuvre du décret GBCP). Cette soulte n'a en effet pas été totalement épuisée en raison de taux de change plus favorables que prévu constatés sur la précédente campagne.
 

@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2016 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2016 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -7987,9 +7993,9 @@ Source des données :
 
 - pour les dépenses recouvrables de l’année n – 1 :
 
-○ dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / statistique chiffres-clés ;
+- dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / statistique chiffres-clés ;
 
-○ dépenses relatives à l’intervention des autres auxiliaires de justice : restitution de l’application CHORUS sur la composition détaillée de la programmation / exécution des dépenses en AE et CP.
+- dépenses relatives à l’intervention des autres auxiliaires de justice : restitution de l’application CHORUS sur la composition détaillée de la programmation / exécution des dépenses en AE et CP.
 
 Mode de calcul : rapport du montant des titres validés dans l’application CHORUS pour transmission aux DDFiP ou DRFiP l’année n au montant des sommes recouvrables de l’année n – 1 issues des sources UNCA et CHORUS.
 
@@ -8837,9 +8843,9 @@ Sur les 25 176 500 € d'AE et de CP (dont 10 000 000 € de crédits du plan de
 
 - 23 460 000 € pour financer le réseau des associations locales d’aide aux victimes selon la décomposition suivante :
 
-● 4 200 000 € pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribunaux de grande instance, des tribunaux de première instance ou qui suivent les victimes en cause d'appel ou lors de procès d'assises ;
+- 4 200 000 € pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribunaux de grande instance, des tribunaux de première instance ou qui suivent les victimes en cause d'appel ou lors de procès d'assises ;
 
-● 19 260 000 € pour : ○ pérenniser les actions généralistes menées par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat, s’il s’en produit ; ○ suivre spécifiquement les victimes d’actes de terrorisme, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'actes en consolidant le réseau national de référents départementaux « actes de terrorisme » et en étendant le champ de compétences de ce réseau (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.) ; ○ continuer à développer, des dispositifs particuliers comme l’évaluation des besoins particuliers de protection des victimes (EVVI), l'accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD), les mesures de « justice restaurative » ;
+- 19 260 000 € pour : ○ pérenniser les actions généralistes menées par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat, s’il s’en produit ; ○ suivre spécifiquement les victimes d’actes de terrorisme, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'actes en consolidant le réseau national de référents départementaux « actes de terrorisme » et en étendant le champ de compétences de ce réseau (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.) ; ○ continuer à développer, des dispositifs particuliers comme l’évaluation des besoins particuliers de protection des victimes (EVVI), l'accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD), les mesures de « justice restaurative » ;
 
 - 1 650 000 € pour financer les fédérations et associations intervenant au niveau national et pour des actions de niveau national ;
 
@@ -8858,9 +8864,10 @@ En 2017, 21 576 016 € en AE et en CP (contre 19 750 407 € en AE et en CP, so
 <!-- p. 232 -->
 <!-- entete-page: 232 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-○ 399 743 € (contre 496 550 €, soit une diminution de 19,5 %) pour le suivi des victimes bénéficiant du dispositif TGD ; ○ 557 580 € (contre 562 477 en 2016, soit une diminution de 0,9 %) pour les mesures de justice restaurative ;
+- 399 743 € (contre 496 550 €, soit une diminution de 19,5 %) pour le suivi des victimes bénéficiant du dispositif TGD ;
+- 557 580 € (contre 562 477 en 2016, soit une diminution de 0,9 %) pour les mesures de justice restaurative ;
 
-● 238 558 € pour la prise en charge des personnes sinistrées après le passage de l’ouragan IRMA.
+- 238 558 € pour la prise en charge des personnes sinistrées après le passage de l’ouragan IRMA.
 
 ### Soutien des fédérations et associations intervenant au niveau national et des actions de niveau national (1,99 M€ en AE et 2,10 M€ en CP)
 
@@ -8911,9 +8918,9 @@ Sur les 4 366 342 € en AE et en CP inscrits en loi de finances initiale pour 2
 
 - 4 246 342 € en AE et CP pour financer le réseau d'associations locales couvrant le territoire national :
 
-● 1 871 808 € pour les associations locales de médiation familiale subventionnées par les comités locaux des financeurs, cette somme incluant le financement de l'expérimentation de tentative de médiation familiale préalable obligatoire (TMFPO) ;
+- 1 871 808 € pour les associations locales de médiation familiale subventionnées par les comités locaux des financeurs, cette somme incluant le financement de l'expérimentation de tentative de médiation familiale préalable obligatoire (TMFPO) ;
 
-● 2 374 534 € pour les associations locales d'espaces de rencontre.
+- 2 374 534 € pour les associations locales d'espaces de rencontre.
 
 - 120 000 € en AE et CP pour le partenariat avec les fédérations et les associations nationales de médiation familiale ou d’espaces de rencontre.
 

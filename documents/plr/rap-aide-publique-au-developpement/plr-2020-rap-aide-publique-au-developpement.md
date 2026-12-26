@@ -1009,11 +1009,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 7 648 887 748 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2577,8 +2573,6 @@ Sont exclues du périmètre :
 
 L'APD transitant par les associations faîtières de collectivités (Régions de France, France urbaine, Assemblée des départements de France,
 
-➢
-
 Les délégations de la DAECT aux postes diplomatiques pour organiser des assises bilatérales de la coopération décentralisée ;
 
 - l'AFD sur du budget « taxe sur les transactions financières » et non sur le P. 209.
@@ -2644,11 +2638,11 @@ La DAECT a modifié pour l’année 2020 ses modalités de soutien à la coopér
 
 Les principaux changements dans les règlements des appels à projets sont les suivants :
 
-● le calcul des taux de cofinancement a été simplifié et rehaussé ; ainsi, les cofinancements ont pu aller jusqu’à 70  % pour les 19 pays prioritaires déterminés par le CICID, 50 % pour les autres pays éligibles à l’APD et 30 % pour les autres pays.
+- le calcul des taux de cofinancement a été simplifié et rehaussé ; ainsi, les cofinancements ont pu aller jusqu’à 70 % pour les 19 pays prioritaires déterminés par le CICID, 50 % pour les autres pays éligibles à l’APD et 30 % pour les autres pays.
 
-● le taux maximum de prise en compte des valorisations est passé de 30 % à 50 %.
+- le taux maximum de prise en compte des valorisations est passé de 30 % à 50 %.
 
-● un appel à propositions a été ouvert aux associations de collectivités territoriales ou comportant des collectivités territoriales parmi leurs adhérents, pour qu’elles proposent des projets de coopération « clés en main » à des CT peu expérimentées en la matière.
+- un appel à propositions a été ouvert aux associations de collectivités territoriales ou comportant des collectivités territoriales parmi leurs adhérents, pour qu’elles proposent des projets de coopération « clés en main » à des CT peu expérimentées en la matière.
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
@@ -3427,11 +3421,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 2 180 326 790 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4619,10 +4609,10 @@ Le ministère a également poursuivi son appui à l’Association internationale
 | Contributions volontaires (a+ b) | 30 293 195 | 66, 3 % |
 | a) OIF - Contribution volontaire | 8 227 120 | 18 % |
 | b) Contributions aux opérateurs | 22 066 075 | 48,3 % |
-| • Agence universitaire de la Francophonie | 18 806 075 | 41,2 % |
-| • Université Senghor d'Alexandrie | 1 400 000 | 3,1 % |
-| • Association internationale des maires francophones (AIMF) | 1 700 000 | 3,7 % |
-| • Assemblée parlementaire de la Francophonie (APF) | 160 000 | 0,4 % |
+| Agence universitaire de la Francophonie | 18 806 075 | 41,2 % |
+| Université Senghor d'Alexandrie | 1 400 000 | 3,1 % |
+| Association internationale des maires francophones (AIMF) | 1 700 000 | 3,7 % |
+| Assemblée parlementaire de la Francophonie (APF) | 160 000 | 0,4 % |
 | Total des contributions | 45 657 025 | 100 % |
 <!-- /tableau -->
 

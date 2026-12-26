@@ -341,30 +341,30 @@ Cette année, une nouvelle nomenclature de prévention en santé a été élabor
 
 La nomenclature actuelle est constituée de 6 thématiques auxquelles sont associées 27 sous-thématiques.
 
-### ❖ Thématique 1 : Déterminants comportementaux.
+- Thématique 1 : Déterminants comportementaux.
 
 Le développement de l’approche par déterminants est une évolution majeure du concept de santé et dans la mise en œuvre des politiques de santé. Cette thématique recense les stratégies, approches et méthodes dont l'objectif est de permettre aux individus de jouer un rôle actif dans le maintien et la protection de leur santé en promouvant des comportements favorables à la santé tout au long de la vie. Les sous-thématiques dédiées (5) sont : Information, promotion, éducation à la santé ; Lutte contre les addictions ; Nutrition-santé et sport-santé ; Santé mentale ; Lutte contre les traumatismes et les violences. Les dépenses recensées dans cette thématique n’intègrent pas les dispositifs directement fléchés dans la sous-thématique Santé au travail (cf. thématique « Consultations de prévention ») relatifs à la promotion de la santé au sein du milieu professionnel (activité physique etc.), à la santé mentale (risques psychosociaux notamment) ou encore à la lutte contre les addictions.
 
-### ❖ Thématique 2 : Détection précoce des maladies.
+- Thématique 2 : Détection précoce des maladies.
 
 Cette thématique concerne les dispositifs de recherche active organisées dans le cadre de campagnes et dirigée vers une maladie spécifiquement identifiée (cancer du sein, du colon, VIH, IST, etc.), avant qu'un diagnostic n'ait été fait (l'examen de dépistage est intégré, l'examen de diagnostic est exclu). Les analyses biologiques en laboratoire recensées dans la consommation de soins et de biens médicaux (CSBM) sont par principe exclues de la prévention puisque considérés comme partie des soins curatifs. Les sous-thématiques dédiées sont (6) : Dépistage, lutte contre les IST, VIH et hépatites virales ; Dépistage, lutte contre les maladies infectieuses (hors IST) ; Dépistage des cancers ; Dépistages COVID-19 ; Dépistage néonatal ; Dépistage, repérage autres maladies et troubles.
 
 <!-- p. 21 -->
 <!-- pied-page: Jaune budgétaire Prévention en santé, annexé au projet de loi de finances pour 2025 20 -->
 
-### ❖ Thématique 3 : Programmes de vaccination
+### Thématique 3 : Programmes de vaccination
 
 Cette thématique recense les campagnes de vaccination contre diverses maladies. Les dépenses recensées intègrent le prix des vaccins et, en fonction des situations, les dépenses liées à la consultation et aux charges de mise en œuvre de ces dispositifs peuvent également être comptabilisées (cas pour les campagnes de vaccination COVID-19). Une seule sous-thématique lui étant dédiée, « vaccination », les ventilations sont à opérer via les domaines, le troisième niveau de granularité.
 
-### ❖ Thématique 4 : Consultations de prévention
+### Thématique 4 : Consultations de prévention
 
 Cette thématique concentre la surveillance active des conditions de santé à savoir des programmes qui ciblent des groupes (personnes âgées, enfants), des situations (grossesses) ou des domaines de santé spécifiques (contrôles dentaires) plutôt que d'une maladie ou d'un trouble en particulier. Les sous-thématiques dédiées sont (7) : Examens de santé ; Bilans bucco-dentaires ; Santé de la famille, de la mère et de l'enfant ; Handicaps et perte d'autonomie ; Médecine scolaire ; Suivi des populations spécifiques ; Santé au travail et risques professionnels. Cette dernière sous-thématique regroupe les dispositifs de promotion et de prévention de la santé des travailleurs (moyens Sécurité sociale, Etat et collectivités territoriales)
 
-### ❖ Thématique 5 : Déterminants environnementaux
+### Thématique 5 : Déterminants environnementaux
 
 La prévention appliquée à cette thématique a pour objectif d'informer, de sensibiliser et d'accompagner la population face aux risques sanitaires liés à l’environnement, généralement lorsqu'il est dégradé. Le but poursuivi est d'en minimiser les effets, en améliorer cet environnement lorsque possible (qualité de l'air intérieur par exemple), en réduisant les contacts et les expositions et à défaut, en réduisant les conséquences des expositions. Les sous-thématiques dédiées sont (5) : Environnement extérieur et produits chimiques ; Environnement intérieur non-industriel ; Qualité des eaux ; Perturbateurs endocriniens et autres risques émergents ; Autres expositions.
 
-### ❖ Thématique 6 : Veille et sécurité sanitaires
+### Thématique 6 : Veille et sécurité sanitaires
 
 Cette thématique couvre les activités de prévention, de surveillance et de gestion des risques liés aux maladies et agents pathogènes émergents ou ré-émergents ainsi que la politique de préparation et de gestion des crises et urgences sanitaires. Les sous-thématiques dédiées sont (3) : Surveillance épidémiologique et contrôle des risques et maladies ; Préparation des interventions en cas de catastrophe et d'urgence ; Événements indésirables associés aux soins.
 

@@ -2614,7 +2614,7 @@ D’autres pays de l’Union européenne ont déclaré avoir une capacité de co
 
 - Sources des données : L’état-major des armées/Centre de planification et de conduite des opérations (CPCO) est responsable de la production de l’indicateur. Date d’obtention : été 2005.
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 Pour le premier sous-indicateur, le taux de rotation du personnel empêche d’atteindre la cible de 100%.
 
@@ -2732,9 +2732,9 @@ Groupe aéronaval (GAN) Groupe amphibie (GA) Groupe d’action maritime (GAM) Au
 
 ###### Précisions méthodologiques :
 
-###### • Source des données : état-major de la marine
+###### Source des données : état-major de la marine
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 Un contrat est jugé non satisfait dès lors qu’il manque une unité pour le remplir. Le taux mesure le nombre de jours de satisfaction des contrats dans l’année.
 
@@ -2762,7 +2762,7 @@ Chasse Transport Soutien L’indicateur permet d’apprécier sur l’année éc
 
 - Source des données : Le Centre de Permanence Air du commandement de la défense aérienne et des opérations aériennes (CDAOA/CPA) est responsable de la production de l’indicateur.
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 A ce stade, l'indicateur n'aborde que la disponibilité technique des moyens. Les autres aspects qui participent à la réalisation d'un contrat opérationnel (ressource humaine, doctrine, entraînement,…) seront mesurés ultérieurement.
 
@@ -2801,7 +2801,7 @@ L’indicateur donne l’état des possibilités de projection du SSA en évalua
 
 - Source des données : Le bureau budget finances de la direction du SSA (DCSSA/BF) est responsable de la production de l’indicateur. Date d’obtention : été 2005.
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 L’indicateur (données issues d’une base d’information actuellement en cours d’élaboration) est constitué par les taux suivants :
 
@@ -2836,7 +2836,7 @@ L’indicateur traduit la capacité de l’armée de terre à satisfaire les dem
 
 - Source des données : L’état-major de l’armée de terre est responsable de cet indicateur , construit à partir des données des formations opérationnelles.
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 Pour rendre plus lisible la réalité recouverte par ces indicateurs, les taux de satisfaction seront complétés, ex-post, par les chiffres du volume des forces engagées au titre de ces missions pour l’année considérée. A titre d’exemple, le volume 2004 pour la seule protection du territoire se monte à 19 960 hommes avec un « pic » particulier pour les commémorations du Débarquement de juin 1944.
 
@@ -2863,9 +2863,9 @@ la surveillance permanente de nos approches maritimes par tous les moyens de la 
 
 ###### Précisions méthodologiques :
 
-###### • Source des données : état-major de la marine
+###### Source des données : état-major de la marine
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 L’indicateur associé à la réalisation du contrat opérationnel, exprimé en pourcentage, traduit le taux de respect des alertes assurées par les moyens dédiés de la marine.
 
@@ -3025,7 +3025,7 @@ Terre Mer Air SSA SEA Cet indicateur vise à mesurer les résultats des efforts 
 
 - Source des données : Les données proviennent des armées, des services et des directions ; elles sont ensuite traitées par la direction de la fonction militaire et du personnel civil.
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 L'indicateur mesure la part de la population totale militaire que soit l'administration parvient à fidéliser, soit dont elle souhaite ou accepte le départ.
 
@@ -3130,7 +3130,7 @@ Remarque : le périmètre 2004 inclut le nucléaire (hors nucléaire CEA).
 
 ###### Précisions méthodologiques :
 
-###### • Source des données : par armées.
+- Source des données : par armées.
 
 - Explications sur la construction de l’indicateur : Le coût global correspond à la somme des dépenses de RCS, de fonctionnement, d’investissement et aux achats de prestations extérieures pour le MCO des armées. De même que le MCO initial qui fait partie des programmes d’armement, les crédits afférents aux MCO des systèmes d’information et de communication interarmées ne sont pas actuellement intégrés. Les modalités de définition de la cible sont à l’étude.
 
@@ -3191,7 +3191,7 @@ A court et moyen terme, il est recherché un maintien de la performance actuelle
 
 - Source des données : Cet indicateur est actuellement constitué à partir de la disponibilité brute des systèmes mis en œuvre par la DIRISI.
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 Cet indicateur est élaboré à partir des informations remontées par les unités chargées de la mise en œuvre des systèmes.
 
@@ -7469,9 +7469,7 @@ Les crédits consacrés au CAD comprennent notamment l'entretien des véhicules 
 
 Les crédits consacrés aux mesures d'aides au départ et à la politique de reconversion, les mesures d'aide au départ indispensables pour conserver une pyramide des âges et des grades équilibrés permettant de maintenir des déroulements de carrière attractifs, de faciliter la reconversion du personnel et de consolider ainsi le format des armées dans les meilleures conditions. Deux types de mesures sont mises en œuvre dans le cadre de cette action :
 
-- les mesures d'accès des militaires aux emplois de la fonction publique, soit par intégration, soit par emplois réservés
-
-(0,4 M€). Afin de favoriser ces intégrations une préparation aux emplois réservés est organisée ;
+- les mesures d'accès des militaires aux emplois de la fonction publique, soit par intégration, soit par emplois réservés (0,4 M€). Afin de favoriser ces intégrations une préparation aux emplois réservés est organisée ;
 
 - une indemnité est accordée aux militaires dont la nomination ou la promotion est prononcée sous condition de départ (art.
 
@@ -7489,9 +7487,7 @@ Le dispositif statutaire des aides à la reconversion est ouvert à tous les mil
 
 - les mesures d'accompagnement sous forme de sessions d'accompagnement vers l'entreprise, de parcours individualisés du créateur, et d'accompagnement par l'agence pour l'emploi des cadres (APEC) (1,87 M€) ;
 
-- les mesures de formation professionnelle en milieu civil ou militaire et le remboursement des cycles d'enseignement
-
-(0,91 M€).
+- les mesures de formation professionnelle en milieu civil ou militaire et le remboursement des cycles d'enseignement (0,91 M€).
 
 Il est enfin nécessaire de disposer de personnels formés et compétents pour l'encadrement de ces structures. Des crédits sont consacrés à la formation des personnels du réseau et à l'acquisition et à la mise à jour de la documentation (0,5 M€).
 

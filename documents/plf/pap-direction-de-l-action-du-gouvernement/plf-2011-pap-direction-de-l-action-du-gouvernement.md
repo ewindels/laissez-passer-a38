@@ -166,9 +166,7 @@ Pour l’année 2011, à périmètre constant, l’évolution des emplois et des
 
 A l’exception du Secrétariat général de la défense et de la sécurité nationale (SGDSN), des fonds spéciaux, du Secrétariat général des affaires européennes, de l'Ordre National de la Légion d’Honneur et de l’Ordre de la Libération, les dépenses subissent la diminution résultant des orientations annoncées par le Premier ministre. Ainsi, par rapport à la loi de finances initiale pour 2010 et à périmètre constant, les crédits des actions 1, 10, 11 et 15 du programme 129 sont diminués de 7,8 % en 2011, 9,2 % en 2012 et 10,6 % en 2013. Par ailleurs, et parallèlement aux crédits de titre 2, les crédits hors titre 2 évoluent sous l’effet des transferts et changements de périmètre. Pour les années 2011 à 2013, les transferts réalisés sont relatifs :
 
-- au remaniement ministériel de juin 2009 et à la création début 2010 du commissaire général à l'investissement
-
-(1,2 M€ de crédits de fonctionnement en 2011) ;
+- au remaniement ministériel de juin 2009 et à la création début 2010 du commissaire général à l'investissement (1,2 M€ de crédits de fonctionnement en 2011) ;
 
 - à la réforme de l'administration territoriale, avec le transfert des moyens destinés à assurer le fonctionnement courant des structures assurant le pilotage et la gestion des DDI (0,4 M€ en 2011) et le remboursement des frais de changement de résidence des agents concernés par ce dispositif règlementaire (1,5 M€ en 2011) ;
 

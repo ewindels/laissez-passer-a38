@@ -4196,7 +4196,13 @@ Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 La masse salariale hors CAS pension diminue de 0,8 M€ entre 2013 et 2014.
 
-Le poste « rebasage de dépenses au profil atypique – hors GIPA » regroupe principalement les dépenses suivantes, étant précisé que les dépenses 2013 ont été intégrées dans le montant des débasages : • 0,9 M€ de primes d’accompagnement des restructurations au titre de l’implantation du centre statistique de Metz ; • 0,6 M€ de rachat de jours CET ; • 1,1 M€ de rappels sur l’exercice antérieur. Les principales dépenses reprises dans la rubrique « Autres » sont les suivantes : • 0,49 M€ de jour de carence ; • -0,4 M€ de mesures non lié au plafond d’emplois ; Le Gouvernement a engagé une négociation avec les organisations syndicales afin de rénover la grille des fonctionnaires de catégorie C et de revaloriser les bas salaires. Pour ces agents, les mesures bas salaires et la GIPA seraient alors devenues sans objet, et les montants correspondants seront redéployés pour financer une partie du coût de la mesure.
+Le poste « rebasage de dépenses au profil atypique – hors GIPA » regroupe principalement les dépenses suivantes, étant précisé que les dépenses 2013 ont été intégrées dans le montant des débasages :
+
+- 0,9 M€ de primes d’accompagnement des restructurations au titre de l’implantation du centre statistique de Metz ;
+- 0,6 M€ de rachat de jours CET ;
+- 1,1 M€ de rappels sur l’exercice antérieur. Les principales dépenses reprises dans la rubrique « Autres » sont les suivantes :
+- 0,49 M€ de jour de carence ;
+- -0,4 M€ de mesures non lié au plafond d’emplois ; Le Gouvernement a engagé une négociation avec les organisations syndicales afin de rénover la grille des fonctionnaires de catégorie C et de revaloriser les bas salaires. Pour ces agents, les mesures bas salaires et la GIPA seraient alors devenues sans objet, et les montants correspondants seront redéployés pour financer une partie du coût de la mesure.
 
 ### COÛTS ENTRÉE-SORTIE
 
@@ -5661,9 +5667,7 @@ Les crédits demandés à ce titre pour 2014, en baisse sensible par rapport à 
 
 - les secrétariats des commissions de surendettement dans les DOM, en Nouvelle-Calédonie et à Wallis-et-Futuna ;
 
-- la gestion, en liaison avec la Banque de France, du fichier central des chèques et du fichier des comptes d’outre-mer
-
-(FICOM) ;
+- la gestion, en liaison avec la Banque de France, du fichier central des chèques et du fichier des comptes d’outre-mer (FICOM) ;
 
 - la tenue du compte de l’Etat ainsi que les prestations bancaires qui s’y rattachent ;
 

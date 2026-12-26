@@ -716,7 +716,11 @@ L’action « attractivité économique et compétitivité des territoires » re
 <!-- p. 33 -->
 <!-- entete-page: PLF 2011 Impulsion et coordination de la politique d’aménagement du territoire PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 112 33 -->
 
-● Un plan d’accompagnement des territoires confrontés à la fermeture d’installations militaires est mis en œuvre dans le cadre du redéploiement des armées. Il s’agit de favoriser l’émergence de nouvelles stratégies de développement économique par l’adoption de contrat de redynamisation pour les sites les plus particulièrement touchés ou par des plans locaux de redynamisation visant à créer un volume d’emplois et d’activités économiques comparable à celui supprimé par la restructuration. Ces mesures de redynamisation territoriale sont complétées par un programme de délocalisation de services d’administration centrale vers les agglomérations concernées et par des mesures d’exonération fiscales. ● La prime d’aménagement du territoire constitue le principal outil d’intervention de la DATAR en faveur de la création de richesses et d’emplois dans les territoires. Centrée essentiellement sur les territoires confrontés à des mutations économiques, la PAT constitue le levier d’action des pouvoirs publics au bénéfice des projets porteurs d’emplois dans les territoires. Elle contribue également à l’accueil en France des projets internationalement mobiles dont l’intérêt dépasse la seule dimension locale. Depuis 2007, elle constitue également un soutien à la réalisation des projets de recherche, de développement et d’innovation des entreprises. ● Dans le cadre d’une convention d’objectifs passée l’un de ses opérateurs, l’Agence Française pour les Investissements Internationaux, le MERAT contribue à la définition et à la mise en œuvre de la politique d’attractivité de la France et de ses territoires. L’AFII, à travers ses missions de prospection et d’animation, recherche à l’étranger des projets d’investissement et suit, en lien avec la DATAR et les partenaires territoriaux que constituent les agences régionales de développement, les modalités de leur implantation sur le territoire national, au regard, en particulier, des grandes politiques d’aménagement du territoire. ● Le MERAT et la DATAR soutiennent, en lien avec d’autres ministères, de grandes opérations d’aménagement et d’urbanisme dont l’objet est de contribuer à l’attractivité et à la compétitivité des territoires concernés : à l’échelle d’une métropole comme Marseille pour le projet EUROMED qui contribue à redynamiser, sur les plans urbanistique, économique et social, son espace urbain central ou à celle d’une région comme le Languedoc-Roussillon pour laquelle la rénovation urbanistique de son littoral et la lutte contre les phénomènes naturels d’érosion contribuent à pérenniser son économie touristique. ● Le MERAT, chargé du développement de la région capitale, assure la tutelle de la Société du Grand Paris (SGP) et soutient, via une subvention pour charges de public, une partie des emplois de l’opérateur et participe au frais de fonctionnement de l’opérateur. La SGP, établissement public de l’État, à caractère industriel et commercial, contribue à la mise en œuvre de la politique d’aménagement de la région capitale et a pour mission principale de concevoir et d’élaborer le schéma d’ensemble et les projets d’infrastructures composant le réseau de transport public du Grand Paris. Elle en assure également la réalisation. ACTION n° 02 Développement solidaire et équilibré des territoires
+- Un plan d’accompagnement des territoires confrontés à la fermeture d’installations militaires est mis en œuvre dans le cadre du redéploiement des armées. Il s’agit de favoriser l’émergence de nouvelles stratégies de développement économique par l’adoption de contrat de redynamisation pour les sites les plus particulièrement touchés ou par des plans locaux de redynamisation visant à créer un volume d’emplois et d’activités économiques comparable à celui supprimé par la restructuration. Ces mesures de redynamisation territoriale sont complétées par un programme de délocalisation de services d’administration centrale vers les agglomérations concernées et par des mesures d’exonération fiscales.
+- La prime d’aménagement du territoire constitue le principal outil d’intervention de la DATAR en faveur de la création de richesses et d’emplois dans les territoires. Centrée essentiellement sur les territoires confrontés à des mutations économiques, la PAT constitue le levier d’action des pouvoirs publics au bénéfice des projets porteurs d’emplois dans les territoires. Elle contribue également à l’accueil en France des projets internationalement mobiles dont l’intérêt dépasse la seule dimension locale. Depuis 2007, elle constitue également un soutien à la réalisation des projets de recherche, de développement et d’innovation des entreprises.
+- Dans le cadre d’une convention d’objectifs passée l’un de ses opérateurs, l’Agence Française pour les Investissements Internationaux, le MERAT contribue à la définition et à la mise en œuvre de la politique d’attractivité de la France et de ses territoires. L’AFII, à travers ses missions de prospection et d’animation, recherche à l’étranger des projets d’investissement et suit, en lien avec la DATAR et les partenaires territoriaux que constituent les agences régionales de développement, les modalités de leur implantation sur le territoire national, au regard, en particulier, des grandes politiques d’aménagement du territoire.
+- Le MERAT et la DATAR soutiennent, en lien avec d’autres ministères, de grandes opérations d’aménagement et d’urbanisme dont l’objet est de contribuer à l’attractivité et à la compétitivité des territoires concernés : à l’échelle d’une métropole comme Marseille pour le projet EUROMED qui contribue à redynamiser, sur les plans urbanistique, économique et social, son espace urbain central ou à celle d’une région comme le Languedoc-Roussillon pour laquelle la rénovation urbanistique de son littoral et la lutte contre les phénomènes naturels d’érosion contribuent à pérenniser son économie touristique.
+- Le MERAT, chargé du développement de la région capitale, assure la tutelle de la Société du Grand Paris (SGP) et soutient, via une subvention pour charges de public, une partie des emplois de l’opérateur et participe au frais de fonctionnement de l’opérateur. La SGP, établissement public de l’État, à caractère industriel et commercial, contribue à la mise en œuvre de la politique d’aménagement de la région capitale et a pour mission principale de concevoir et d’élaborer le schéma d’ensemble et les projets d’infrastructures composant le réseau de transport public du Grand Paris. Elle en assure également la réalisation. ACTION n° 02 Développement solidaire et équilibré des territoires
 
 55 %
 
@@ -1938,24 +1942,18 @@ La reconquête de la qualité des eaux constitue un objectif prioritaire de la r
 
 - réduisant les transferts de pollutions diffuses par l’aménagement de l’espace agricole (Breizh Bocage, mesures agro-environnementales), dans les bassins versants prioritaires ;
 
-- Axe 2 : Mesurer l'évolution de la situation environnementale des milieux et faire appliquer les solutions correctives
-
-par l'action réglementaire en :
+- Axe 2 : Mesurer l'évolution de la situation environnementale des milieux et faire appliquer les solutions correctives par l'action réglementaire en :
 
 - améliorant l'expertise grâce à des analyses et au suivi de la qualité environnementale des milieux ;
 
 - renforçant l’action de police administrative (instruction des dossiers, organisation des contrôles, rationalisation des moyens, mutualisation des méthodes de travail) ;
 
-- Axe 3 : Améliorer l'évaluation des résultats, développer le retour d'expérience et amplifier la gestion prospective et
-
-le pilotage à long terme.
+- Axe 3 : Améliorer l'évaluation des résultats, développer le retour d'expérience et amplifier la gestion prospective et le pilotage à long terme.
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 162 Interventions territoriales de l’État 69 -->
 
-- Axe 4 : Porter les dispositifs spécifiquement prévus pour les 9 bassins versants visés par le « plan d’urgence
-
-nitrates ». Il s’agit de :
+- Axe 4 : Porter les dispositifs spécifiquement prévus pour les 9 bassins versants visés par le « plan d’urgence nitrates ». Il s’agit de :
 
 - la réduction des apports en azote dans les bassins concernés, par la mise en œuvre d’indemnités compensatrices de contraintes environnementales, d’aides à la réduction de cheptel, ou de dispositifs de cessation d’activité (ARVAL), de pré-retraites et de reconversions professionnelles (ARP) ;
 
@@ -1977,17 +1975,11 @@ nitrates ». Il s’agit de :
 
 Cette action permet de mettre en œuvre le « Programme exceptionnel d’investissement » (PEI) institué en faveur de la Corse par l’article 53 de la loi du 22 janvier 2002 relative à la Corse. Par la convention-cadre signée le 22 avril 2002, l'État et la collectivité territoriale de Corse ont fixé les grandes orientations et les masses financières du PEI qui visent à accélérer le développement économique de la Corse à partir d'une remise à niveau des équipements publics structurants de l'île. L'inscription de cette action au PITE permet de regrouper et de rendre fongibles les crédits correspondant à la participation de l’État et autorise ainsi une meilleure allocation des ressources en confortant l'approche intégrée de la programmation. Cette organisation budgétaire vise également à permettre une meilleure exécution du PEI, dont les conditions de mise en œuvre (rythme annuel et respect des échéances) constituent un élément de réussite. C’est dans ce cadre que la première convention d’application du PEI, signée le 26 octobre 2002 s’est achevée le 31 décembre 2006. Le montant total des opérations programmées au titre de cette convention s’élève à 486,8 M€, soit 5 M€ de plus que le total prévu dans la convention. Une deuxième convention d’application du PEI a été signée le 4 mai 2007. Elle porte sur 7 ans (2007/2013) et prévoit un montant total d’investissement de 1 051 M€ réparti selon 3 axes :
 
-- Axe 1 : Mettre à niveau les réseaux et équipements collectifs de base (eau, assainissement et inondations,
+- Axe 1 : Mettre à niveau les réseaux et équipements collectifs de base (eau, assainissement et inondations, déchets, électrification rurale, NTIC) ;
 
-déchets, électrification rurale, NTIC) ;
+- Axe 2 : Renforcer les infrastructures de mise en valeur du territoire insulaire (infrastructures de transport, développement urbain et logement social, agriculture et développement rural, maîtrise du foncier) ;
 
-- Axe 2 : Renforcer les infrastructures de mise en valeur du territoire insulaire (infrastructures de transport,
-
-développement urbain et logement social, agriculture et développement rural, maîtrise du foncier) ;
-
-- Axe 3 : Résorber le déficit en services collectifs (enseignement, formation professionnelle, santé, sports, culture,
-
-patrimoine).
+- Axe 3 : Résorber le déficit en services collectifs (enseignement, formation professionnelle, santé, sports, culture, patrimoine).
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Interventions territoriales de l’État Programme n° 162 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
@@ -2000,15 +1992,11 @@ Le Marais Poitevin constitue un ensemble d'une grande richesse écologique par l
 
 - Axe 1 : Améliorer et coordonner la gestion de la ressource en eau ;
 
-- Axe 2 : Favoriser une agriculture conforme aux enjeux environnementaux du marais (préservation des prairies
-
-existantes et reconquête de surfaces) ;
+- Axe 2 : Favoriser une agriculture conforme aux enjeux environnementaux du marais (préservation des prairies existantes et reconquête de surfaces) ;
 
 - Axe 3 : Préserver les milieux naturels (Natura 2000) ;
 
-- Axe 4 : Gérer et valoriser de façon durable le territoire et le patrimoine du marais Poitevin au travers de la mise en
-
-œuvre d'une opération « grand site » destinée à accueillir les touristes dans le respect de l'environnement. Le devenir de l’action 6 sera envisagé au regard de la délimitation des missions de l’établissement public pour la gestion de l’eau et de la biodiversité du marais poitevin qui va être créé selon les dispositions du futur décret d’application de l’article 158 de la loi du 12 juillet 2010 portant engagement national pour l’environnement et de la date de mise en service de cet établissement public. ACTION n° 08 Plan chlordécone en Martinique et en Guadeloupe
+- Axe 4 : Gérer et valoriser de façon durable le territoire et le patrimoine du marais Poitevin au travers de la mise en œuvre d'une opération « grand site » destinée à accueillir les touristes dans le respect de l'environnement. Le devenir de l’action 6 sera envisagé au regard de la délimitation des missions de l’établissement public pour la gestion de l’eau et de la biodiversité du marais poitevin qui va être créé selon les dispositions du futur décret d’application de l’article 158 de la loi du 12 juillet 2010 portant engagement national pour l’environnement et de la date de mise en service de cet établissement public. ACTION n° 08 Plan chlordécone en Martinique et en Guadeloupe
 
 6,1 %
 
@@ -2343,9 +2331,7 @@ DÉPENSES D’INTERVENTION
 
 La reconquête de la qualité des eaux vise trois objectifs complémentaires :
 
-- l’atteinte, partout en région Bretagne, des obligations de résultat fixées par la Directive cadre européenne sur l’eau
-
-(DCE). Il s’agit de concourir à supprimer les sources de pollution diffuses ou concentrées (interventions à travers les opérations de l’axe 1) ;
+- l’atteinte, partout en région Bretagne, des obligations de résultat fixées par la Directive cadre européenne sur l’eau (DCE). Il s’agit de concourir à supprimer les sources de pollution diffuses ou concentrées (interventions à travers les opérations de l’axe 1) ;
 
 - la fin des engagements pris par la France auprès de la Commission européenne dans le cadre du contentieux nitrates, engagements traduits dans le plan d’actions nitrates (axe 4) ;
 

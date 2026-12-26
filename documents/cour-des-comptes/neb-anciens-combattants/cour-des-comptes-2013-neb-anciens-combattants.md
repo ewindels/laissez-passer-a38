@@ -65,33 +65,32 @@ Plafond d’emploi des opérateurs : 1 370 ; exécution : 1 343
 
 La mission « Anciens combattants » a un caractère interministériel. Elle est composée de trois programmes. Deux d’entre eux (les programmes 167 « Liens entre la nation et son armée » et 169 « reconnaissance et réparation en faveur du monde combattant ») sont confiés au  ministère de la Défense et des anciens combattants. Le responsable de programme est le secrétaire général pour l’administration de ce ministère. Le troisième programme (programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale ») est de la compétence du Premier ministre et le Secrétaire général du gouvernement est le responsable du programme.
 
-#### ♦ L’objet et le champ de la mission
+#### L’objet et le champ de la mission
 
 La mission est composée de trois programmes. Le programme 169, qui porte les crédits affectés à la mise en œuvre des droits accordés aux anciens combattants est prépondérant au sein de la mission : il représente ainsi plus 92% des crédits de paiement. Le programme 167 ne représente que 3,8% des crédits tandis que le programme 158, confié au SGG, représente le même volume financier.
 
-♦ Le programme 167 « liens entre la nation et son armée » recouvre les politiques concourant à l’esprit de défense et à la relation entre la nation et les forces armées. Il s’articule autour de l’organisation de la « journée défense et citoyenneté » (JDC), et la politique de mémoire.
+- Le programme 167 « liens entre la nation et son armée » recouvre les politiques concourant à l’esprit de défense et à la relation entre la nation et les forces armées. Il s’articule autour de l’organisation de la « journée défense et citoyenneté » (JDC), et la politique de mémoire.
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
 
-♦ Le programme 169, « reconnaissance et réparation en faveur du monde combattant », correspond au dispositif de solidarité déployé en faveur du monde combattant. C’est un programme d’intervention. Il concerne pour l’essentiel la reconnaissance de la qualité de pensionné et d’ancien combattant ou de victime de guerre et la mise en œuvre des droits et avantages accordés aux pensionnés et anciens combattants et victimes de guerre. Ce programme est doté, pour l’immense majorité, de crédits liés à des dépenses au caractère obligatoire correspondant, d’une part, à la retraite du combattant et, d’autre part, à la pension militaire d’invalidité. Cette caractéristique limite les marges de manœuvre en gestion.
+- Le programme 169, « reconnaissance et réparation en faveur du monde combattant », correspond au dispositif de solidarité déployé en faveur du monde combattant. C’est un programme d’intervention. Il concerne pour l’essentiel la reconnaissance de la qualité de pensionné et d’ancien combattant ou de victime de guerre et la mise en œuvre des droits et avantages accordés aux pensionnés et anciens combattants et victimes de guerre. Ce programme est doté, pour l’immense majorité, de crédits liés à des dépenses au caractère obligatoire correspondant, d’une part, à la retraite du combattant et, d’autre part, à la pension militaire d’invalidité. Cette caractéristique limite les marges de manœuvre en gestion.
 
-♦ Le programme 158 est destiné à financer trois dispositifs d’indemnisation mis en place en faveur des victimes de la seconde guerre mondiale et de leurs ayants cause, par:
+- Le programme 158 est destiné à financer trois dispositifs d’indemnisation mis en place en faveur des victimes de la seconde guerre mondiale et de leurs ayants cause, par:
 
 - le décret n° 99-778 du 10 septembre 1999 instituant une commission pour l’indemnisation des victimes de spoliations intervenues du fait des législations antisémites en vigueur pendant l’Occupation (la LFI 2013 affecte 17 M€ de CP à ce dispositif) ; ce dispositif, préconisé par le rapport de la « mission Mattéoli » de 1999, conduit à indemniser les victimes de spoliation ou leurs ayant-droits, sur la base d’une estimation du préjudice ; l’instruction des dossiers de spoliations est réalisée par la Commission pour l’indemnisation des victimes de spoliations (CIVS) ;
 
 - le décret n° 2000-657 du 13 juillet 2000 instituant une mesure de réparation, sous la forme de rente ou de capital, pour les orphelins dont les parents ont été victimes de persécutions antisémites ;
 
-- le décret n° 2004-751 du 27 juillet 2004 instituant une aide
-
-financière, sous la forme de rente ou de capital également, en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d’actes de barbarie durant la Deuxième Guerre mondiale . ♦ Dépenses fiscales
+- le décret n° 2004-751 du 27 juillet 2004 instituant une aide financière, sous la forme de rente ou de capital également, en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d’actes de barbarie durant la Deuxième Guerre mondiale .
+- Dépenses fiscales
 
 Les dépenses fiscales de la mission sont rattachées au seul programme 169. L’essentiel des dispositifs fiscaux est centré sur le régime appliqué aux anciens combattants et est estimé à 505 M€ pour 2013. Il faut y ajouter les exonérations de charges sociales, notamment sur la retraite du combattant, les mutuelles et les rentes versées aux orphelins, qui représentent 147 M€. Au total, ces exonérations représentent 21,3 % des crédits de paiement 2013 et portent les moyens financiers affectés aux anciens combattants à 3,714 Md€.
 
 <!-- p. 5 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 5 -->
 
-#### ♦ Appréciation d’ensemble sur la gestion budgétaire
+#### Appréciation d’ensemble sur la gestion budgétaire
 
 La gestion de ces deux programmes appelle peu de remarques. Si les trois programmes subissent peu de mesures de régulation, ils ne bénéficient pas non plus d’ouverture de crédits supplémentaires en gestion. Le montant des dotations budgétaires est déterminé de façon satisfaisante, ce que confirment les taux de consommation des crédits. ___________ PRINCIPALES RECOMMANDATIONS  __________
 
@@ -127,7 +126,7 @@ L’exécution des programmes montrent que les crédits ouverts et les dépenses
 
 ##### 2/ Les hypothèses de budgétisation
 
-#### ♦ Programme 158 :
+- Programme 158 :
 
 Indemnisation des victimes de spoliations et l’indemnisation des victimes de législations antisémites. Les hypothèses de budgétisation ont été réalisées à partir d’un nombre prévisionnel de 1 000 dossiers et d’un coût moyen constaté de 17 040 €, qui traduit d’ailleurs mal la disparité des situations rencontrées.
 
@@ -146,7 +145,7 @@ La détermination du montant des rentes est élaborée sur la base du nombre de 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
 
-♦ Programme 167 : Les dépenses de fonctionnement prévues sur le P167 correspondent d’une part au coût estimé de l’organisation de la Journée « Défense et citoyenneté » (750 000 jeunes), et d’autre part aux dépenses relatives à la politique de mémoire, qui comprennent :
+- Programme 167 : Les dépenses de fonctionnement prévues sur le P167 correspondent d’une part au coût estimé de l’organisation de la Journée « Défense et citoyenneté » (750 000 jeunes), et d’autre part aux dépenses relatives à la politique de mémoire, qui comprennent :
 
 -les actions commémoratives : organisation des cérémonies inscrites au calendrier commémoratif national et mise en place de saisons mémorielles autour des grands anniversaires événementiels (en particulier le centenaire de la Première guerre mondiale) ; - les actions pédagogiques et civiques : organisation du concours national de la Résistance et de la déportation, soutien aux projets et publications en partenariat avec l’éducation nationale ; - la mise en valeur du patrimoine mémoriel : entretien, rénovation et valorisation des hauts lieux de mémoire et des nécropoles nationales.
 
@@ -154,7 +153,7 @@ La détermination du montant des rentes est élaborée sur la base du nombre de 
 
 Les dépenses d’intervention (11,2 M€) Ces dépenses concernent le montant de la subvention à l’Agence nationale de lutte contre l’illettrisme, les subventions pour conduire les actions de mémoire la création et l’entretien des lieux de mémoire. 3,1 M€ supplémentaires ont été prévus en 2013 pour l’organisation des célébrations nationales.
 
-#### ♦ Programme 169 :
+- Programme 169 :
 
 - Les pensions militaires d’invalidité (action 1, sous-action 10) : Il s’agit de la plus importante dotation avec 1 491,2 M€ en AE et en CP, soit une diminution de 36 M€ (2.4 %) par rapport à la LFI 2011. En programmation budgétaire initiale, (PBI), il est prévu une exécution prévisionnelle de 1494 M€, en diminution de 85,2 M€ par rapport à 2012. Compte tenu d’un avoir sur le CAS de 12,8 M€, la dépense réelle est alors de 1481 M€. Cette prévision prend en compte, à titre principal, une évolution des parties prenantes de -5,78 %, valorisée à -91,06 M€ et une augmentation du point de 6,58 M€.
 
@@ -194,30 +193,28 @@ Au total, en PBI, la dépense prévisionnelle est de 849,1 M€ dont 831,9 M€ 
 
 Par ailleurs, deux gels supplémentaires sont intervenus en début de gestion 2013 au titre de la maîtrise des dépenses de l’État :
 
-▪ par le tamponné n° 3 du 14 février 2013, surgel de 5 M€
+- par le tamponné n° 3 du 14 février 2013, surgel de 5 M€ supplémentaire en AE=CP sur les autres titres du programme P169 « Reconnaissance et réparation en faveur du monde combattant » portant la réserve de 167,19 M€ à 172,19 M€ ;
 
-supplémentaire en AE=CP sur les autres titres du programme P169 « Reconnaissance et réparation en faveur du monde combattant » portant la réserve de 167,19 M€ à 172,19 M€ ;
-
-▪ blocage supplémentaire en autres titres de 170 000€ sur le programme
+- blocage supplémentaire en autres titres de 170 000€ sur le programme
 
 167 et 40 000 € sur le P169, montants correspondant aux crédits gelés pour le Fonds Etat exemplaire en 2012, levés en fin de gestion 2012, reportés en 2013 et annulés en fin d’année.
 
-♦ Levée de la réserve : Les crédits excédentaires du titre 2 sur le P167 ont été annulés pour 2,2 M€ en AE et CP au titre du décret d’avance et pour 0,5 M€ au titre de la loi de finances rectificative. Les crédits annulés par décret d’avance ont été ouverts sur le titre 2 de la mission « Défense ». Sur les autres titres de la mission, la loi de finances rectificative a annulé :
+- Levée de la réserve : Les crédits excédentaires du titre 2 sur le P167 ont été annulés pour 2,2 M€ en AE et CP au titre du décret d’avance et pour 0,5 M€ au titre de la loi de finances rectificative. Les crédits annulés par décret d’avance ont été ouverts sur le titre 2 de la mission « Défense ». Sur les autres titres de la mission, la loi de finances rectificative a annulé :
 
-▪ -0,4 M€ en AE et en CP sur le P167 ;
+- -0,4 M€ en AE et en CP sur le P167 ;
 
 <!-- p. 11 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 11 -->
 
-▪ -3 M€ en AE et -37,9 M€ en CP sur le P169
+- -3 M€ en AE et -37,9 M€ en CP sur le P169
 
 Selon la DAF du ministère de la défense, ces annulations n’ont pas eu de répercussion sur la gestion des programmes 167 et 169 en 2013. Pour autant, le CBCM estimait, lors de la présentation de la PBI, que, pour le programme 169, la gestion 2013 devait être à l’équilibre, sous réserve de la levée du gel. Il prenait en compte l’extrême rigidité des dépenses. Manifestement, le défaut de levée de la réserve a été compensé par la consommation de l’avoir du ministère sur le CAS Pensions (programme 742).
 
 2/ Les opérations de fin de gestion : charges à payer et report de charge Pour le programme 167, les dépenses obligatoires à fin 2013, en cours de recensement par les comptables concerneront :
 
-▪ les majorations avancées en 2013 par les organismes mutualistes à leurs souscripteurs (service fait par ces organismes). Cependant, au 31 décembre 2013, les factures n’ont pas encore été émises par ces organismes et par conséquent n’ont pas été reçues par le ministère. Cette dépense (de l’ordre de 250 M€) est une dépense obligatoire au sens de l’article 95 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique puisque le service a été fait en 2013 par les organismes mutualistes pour le compte du ministère. Elle sera engagée et payée en 2014 à réception des factures en provenance de ces organismes et est comptabilisée dans les charges à payer dites « supplémentaires » ;
+- les majorations avancées en 2013 par les organismes mutualistes à leurs souscripteurs (service fait par ces organismes). Cependant, au 31 décembre 2013, les factures n’ont pas encore été émises par ces organismes et par conséquent n’ont pas été reçues par le ministère. Cette dépense (de l’ordre de 250 M€) est une dépense obligatoire au sens de l’article 95 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique puisque le service a été fait en 2013 par les organismes mutualistes pour le compte du ministère. Elle sera engagée et payée en 2014 à réception des factures en provenance de ces organismes et est comptabilisée dans les charges à payer dites « supplémentaires » ;
 
-▪ les autres dépenses obligatoires issues d’engagements passés avant la fin 2013, ayant donné lieu à services faits certifiés prononcés en 2013 et non payées à fin 2013 s’élèvent à 1,5M€.
+- les autres dépenses obligatoires issues d’engagements passés avant la fin 2013, ayant donné lieu à services faits certifiés prononcés en 2013 et non payées à fin 2013 s’élèvent à 1,5M€.
 
 Pour le programme 158, le montant inscrit en LFI prend en compte la charge annuelle prévisible au moment de la préparation du projet de loi de finances.  Il  intègre d’ailleurs une revalorisation annuelle de 2,5 % des rentes, taux qui découle de l’application de la réglementation et ne correspond à aucun autre indicateur économique. Ce taux est particulièrement élevé au regard de l’évolution du PIB.
 
@@ -259,7 +256,7 @@ Les opérateurs relèvent d'un cadrage spécifique, établi dans leurs contrats 
 
 Entre 2011 et 2013, le plafond d’emplois est ainsi passé de 1021 ETPT à 917 ETPT et il  devrait atteindre 873 ETPT en 2015.
 
-♦ Crédits de fonctionnement : la subvention pour charges de service public (SCSP) est restée stable en 2012 et 2013 (57,473 Me). Il est prévu, pour 2013-2015, qu’elle reste inchangée jusqu’en 2014 pour baisser à 56,5 M€ en 2015, en raison de la baisse des effectifs de 19 ETPT.
+- Crédits de fonctionnement : la subvention pour charges de service public (SCSP) est restée stable en 2012 et 2013 (57,473 Me). Il est prévu, pour 2013-2015, qu’elle reste inchangée jusqu’en 2014 pour baisser à 56,5 M€ en 2015, en raison de la baisse des effectifs de 19 ETPT.
 
 Malgré l’augmentation du taux de contribution pour charges de pensions civiles, soit 13,1 M€ prévus en 2013 au budget principal (sans compensation budgétaire), et les dépenses liées aux nouvelles missions (renfort en effectif lié au rattachement à l’Office des missions du service central des rapatriés), l’Office a limité la hausse des charges. La réserve constituée sur la subvention, qui représente 0,85 M€ pour l'ONAC-VG, n’a pas été levée malgré la demande formulée à ce sujet par le CBCM.
 
@@ -315,7 +312,9 @@ Enfin, il existe une seule dépense fiscale rattachée à titre subsidiaire au p
 
 Les crédits de titre 6 du programme 167 portent sur une politique mémorielle qui prend toute son importance à l’approche des dates anniversaires des premier et second conflits mondiaux. En 2013, 17,3 M€ ont été programmés pour la politique de mémoire (actions commémoratives ou d’entretien de nécropoles). En fin d’exercice, la consommation de crédits de titre 6 s’élevait à 15,5 M€.
 
-2/ Le programme 169 ♦ Les dépenses d’intervention de la mission sont concentrées sur le programme 169. Aucune mesure particulière de réduction des dispositifs et des crédits de titre 6 n’est envisagée, les droits qui les sous-tendent n’étant pas remis en cause. Les dépenses de titre 6 du programme 169 ont été programmées à 2 764,77 M€ en AE/CP. La baisse des dépenses par rapport à 2012 (2 839,77 M€) résulte principalement de l’évolution de la démographie bien que d’autres mesures soient prises en compte. Ainsi, le passage de la retraite du combattant de 44 à 48 points représente 72 M€. La diminution de la base des effectifs envisagée pour 2013 par rapport aux prévisions d’exécution pour 2012, se situait à –5,2% pour les pensions militaires d’invalidité (PMIVG) et -3,5 % pour la retraite du combattant. Les CP consommés en titre 6 en fin d’exercice s’élevaient à 2 729 M€. L’écart provient essentiellement de la diminution naturelle du nombre de bénéficiaires de la retraite PMIVG les plus atteints, sur lesquels repose une forte concentration de la dépense. Par ailleurs, l’action 6 « Réparation des conséquences sanitaires des essais nucléaires » est programmée à hauteur de 10 M€ pour une réalisation de 0,68 M€ en fin d’année. ♦ Pour les Pensions PMIVG, le résultat de la gestion montre une sous-consommation de 15,57 M€ de la LFI, alors même que le nombre de pensionnaires augmente de 970. Il semble nécessaire, à l’avenir, d’affiner la prévision, même si les sommes en jeu sont modestes au regard des dotations tout en sachant qu’il n’y a pas de marges budgétaires.
+2/ Le programme 169 ♦ Les dépenses d’intervention de la mission sont concentrées sur le programme 169. Aucune mesure particulière de réduction des dispositifs et des crédits de titre 6 n’est envisagée, les droits qui les sous-tendent n’étant pas remis en cause. Les dépenses de titre 6 du programme 169 ont été programmées à 2 764,77 M€ en AE/CP. La baisse des dépenses par rapport à 2012 (2 839,77 M€) résulte principalement de l’évolution de la démographie bien que d’autres mesures soient prises en compte. Ainsi, le passage de la retraite du combattant de 44 à 48 points représente 72 M€. La diminution de la base des effectifs envisagée pour 2013 par rapport aux prévisions d’exécution pour 2012, se situait à –5,2% pour les pensions militaires d’invalidité (PMIVG) et -3,5 % pour la retraite du combattant. Les CP consommés en titre 6 en fin d’exercice s’élevaient à 2 729 M€. L’écart provient essentiellement de la diminution naturelle du nombre de bénéficiaires de la retraite PMIVG les plus atteints, sur lesquels repose une forte concentration de la dépense. Par ailleurs, l’action 6 « Réparation des conséquences sanitaires des essais nucléaires » est programmée à hauteur de 10 M€ pour une réalisation de 0,68 M€ en fin d’année.
+
+- Pour les Pensions PMIVG, le résultat de la gestion montre une sous-consommation de 15,57 M€ de la LFI, alors même que le nombre de pensionnaires augmente de 970. Il semble nécessaire, à l’avenir, d’affiner la prévision, même si les sommes en jeu sont modestes au regard des dotations tout en sachant qu’il n’y a pas de marges budgétaires.
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -331,7 +330,9 @@ Les crédits de titre 6 du programme 167 portent sur une politique mémorielle q
 
 (*) : dont 12,8 M€ de consommation de l’avoir sur le CAS pensions
 
-Cette situation a permis de dégager des moyens financiers au profit de la retraite du combattant. Par ailleurs, il faut relever que l’instruction des dossiers par la DRHMD est particulièrement longue avec un délai moyen de 343 jours en 2013, ♦ Retraite du combattant : La dotation LFI 2013 pour l’action 1 sous-action 11 « Retraite du combattant » s'élève à 821,3 M€. Le programme 169 a consommé 823,5 M€ sur cette action, et le reliquat de dépenses du CAS Pensions a été couvert par un avoir détenu par le programme 169 auprès du CAS P au titre des gestions antérieures. En début de gestion 2013, le montant de l’avoir était estimé à 30 M€ dont 12,8 M€ au titre des PMI et 17,2 M€ au titre de la retraite du combattant.
+Cette situation a permis de dégager des moyens financiers au profit de la retraite du combattant. Par ailleurs, il faut relever que l’instruction des dossiers par la DRHMD est particulièrement longue avec un délai moyen de 343 jours en 2013,
+
+- Retraite du combattant : La dotation LFI 2013 pour l’action 1 sous-action 11 « Retraite du combattant » s'élève à 821,3 M€. Le programme 169 a consommé 823,5 M€ sur cette action, et le reliquat de dépenses du CAS Pensions a été couvert par un avoir détenu par le programme 169 auprès du CAS P au titre des gestions antérieures. En début de gestion 2013, le montant de l’avoir était estimé à 30 M€ dont 12,8 M€ au titre des PMI et 17,2 M€ au titre de la retraite du combattant.
 
 <!-- p. 17 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 17 -->

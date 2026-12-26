@@ -273,7 +273,7 @@ Dans un contexte de forte contrainte pour les finances publiques, et alors que l
 
 La création de l’Agence en 2004 en qualité de service à compétence nationale répondait à la nécessité d’incarner au sein de l’État le rôle d’actionnaire et celui de promotion de ses intérêts patrimoniaux, distinct des fonctions régulatrices, de prélèvement d’impôts, de tutelle sectorielle ou d’acheteur que l’État exerce par ailleurs.
 
-###### – les entreprises stratégiques qui contribuent à l’indépendance de la France ; – les entreprises participant à des missions
+- les entreprises stratégiques qui contribuent à l’indépendance de la France ; – les entreprises participant à des missions
 
 Cette première étape a permis de doter l’État d’une structure incarnant et exerçant son rôle d’actionnaire. La seconde étape, depuis 2011, a consisté à doter l’APE d’une plus grande autonomie en la rattachant directement au ministre chargé de l’économie et des finances. La nomination
 
@@ -289,7 +289,7 @@ Cette doctrine doit s’apprécier au regard de trois facteurs majeurs qui affec
 
 ###### INCARNER les intérêts patrimoniaux de l’État dans sa politique de gestion.
 
-###### – les exigences environnementales demandent une transformation accélérée des modèles économiques ; – la prise en compte de la souveraineté
+- les exigences environnementales demandent une transformation accélérée des modèles économiques ; – la prise en compte de la souveraineté
 
 ###### FAVORISER la performance économique des entreprises, leur rentabilité et leur valorisation sur le long terme.
 
@@ -379,9 +379,7 @@ L’APE suit également les filiales des grands groupes dont uniquement l’enti
 
 ###### Montant des opérations de cession réalisées entre juillet 2022 et juin 2023 dont :
 
-###### – cession de 3 692 titres super subordonnés à durée
-
-indéterminée NR5, et 10 000 titres super subordonnés à durée indéterminée NR6 de la société Air France-KLM pour 1 526 M€ ;
+- cession de 3 692 titres super subordonnés à durée indéterminée NR5, et 10 000 titres super subordonnés à durée indéterminée NR6 de la société Air France-KLM pour 1 526 M€ ;
 
 Nombre d’administrateurs élus en AG. En tant qu’actionnaire, l’État participe à la nomination de près de 720 administrateurs qui siègent actuellement aux conseils des entités du périmètre APE, dont 350 représentent ou sont proposés par l’État. S’y ajoutent 90 personnalités qualifiées proposées par diverses institutions, l’État et les collectivités locales. Sur les 136 administrateurs nommés en AG sur proposition de l’État, la majorité ne sont pas des fonctionnaires en activité. 84 %
 
@@ -404,7 +402,7 @@ Les 20 premières entreprises du portefeuille employant plus de 4 000 salarié
 
 ###### Plus généralement, le taux de féminisation de l’ensemble des conseils d’administration et de surveillance des entreprises relevant du portefeuille de l’APE a plus que doublé en 10 ans, passant de 16,2 % en 2012 à 42 % en 2023 :
 
-###### – pour les 10 entreprises cotées en 2023 du portefeuille, ce taux atteint 42 % à l’issue des assemblées générales 2023
+- pour les 10 entreprises cotées en 2023 du portefeuille, ce taux atteint 42 % à l’issue des assemblées générales 2023
 
 ###### (43 % hors Airbus qui n’est pas soumis au droit français). 48 % des administrateurs représentant ou proposés par l’État dans l’ensemble de ces entreprises sont des femmes ; – pour les entreprises non cotées, ce taux est de 43 %.
 
@@ -418,21 +416,19 @@ Montant des dividendes reçus par l’État actionnaire en 2022 dont 1 358 M�
 
 ###### Augmentations de capital :
 
-###### – deux augmentations de capital de France Télévisions, l’une à hauteur de 14,94 M€ (juillet 2022), la seconde à hauteur de
+- deux augmentations de capital de France Télévisions, l’une à hauteur de 14,94 M€ (juillet 2022), la seconde à hauteur de
 
 ###### 31,5 M€ (juin 2023) ; – augmentation de capital de Radio France pour 15,6 M€ ;
 
-###### – augmentation de capital de France Médias Monde pour 1,6 M€ ;
+- augmentation de capital de France Médias Monde pour 1,6 M€ ;
 
-###### – augmentation de capital d’IN Groupe pour 50 M€ ;
+- augmentation de capital d’IN Groupe pour 50 M€ ;
 
-###### – quatrième et dernière libération à hauteur de 2,5 M€ à la souscription de la CGMF de 2017.
+- quatrième et dernière libération à hauteur de 2,5 M€ à la souscription de la CGMF de 2017.
 
 ###### Opérations de prise de participations :
 
-###### – au titre de l’offre publique d’achat simplifiée sur les titres de capital de la société EDF (achat sur le marché
-
-et acquisition de titres dans le cadre de la procédure centralisée) : acquisition de 542 803 049 actions EDF et 130 829 543 OCEANEs EDF pour un montant global de 8 564 M€ (dont paiement de la Taxe sur les Transactions Financières à hauteur de 19,54 M€) ;
+- au titre de l’offre publique d’achat simplifiée sur les titres de capital de la société EDF (achat sur le marché et acquisition de titres dans le cadre de la procédure centralisée) : acquisition de 542 803 049 actions EDF et 130 829 543 OCEANEs EDF pour un montant global de 8 564 M€ (dont paiement de la Taxe sur les Transactions Financières à hauteur de 19,54 M€) ;
 
 - au titre du retrait obligatoire visant les titres EDF non présentés à l’offre : acquisition de 91 454 896 actions EDF
 
@@ -442,11 +438,11 @@ et acquisition de titres dans le cadre de la procédure centralisée) : acquis
 
 - cinq libérations partielles de la souscription du Fonds Aéro Ace Partenaires à hauteur de 49,38 M€ ;
 
-###### – acquisition de 26 444 351 actions Orano pour 638,72 M€ ;
+- acquisition de 26 444 351 actions Orano pour 638,72 M€ ;
 
-###### – deuxième libération à hauteur de 10 M€ à la souscription au Fonds France Nucléaire de 50 M€ intervenue en octobre 2021 ; – achat d’une action Exxelia International pour 3,51 € ;
+- deuxième libération à hauteur de 10 M€ à la souscription au Fonds France Nucléaire de 50 M€ intervenue en octobre 2021 ; – achat d’une action Exxelia International pour 3,51 € ;
 
-###### – rachat auprès de l’EPIC Bpifrance de 12 357 234 actions EDF (représentant 0,31 % du capital d’EDF) pour 92 M€.
+- rachat auprès de l’EPIC Bpifrance de 12 357 234 actions EDF (représentant 0,31 % du capital d’EDF) pour 92 M€.
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Rapport d’activité 2022 – 2023 de l’APE -->
@@ -529,11 +525,9 @@ Face à l’urgence environnementale, l’APE s’appuie sur les expertises scie
 
 ###### Auprès des entreprises, le dialogue actionnarial s’articule autour :
 
-###### – d’échanges en bilatéral entre l’APE
+- d’échanges en bilatéral entre l’APE et la direction RSE des entreprises, pour évoquer et suivre l’avancée des politiques et initiatives RSE de chacune ;
 
-et la direction RSE des entreprises, pour évoquer et suivre l’avancée des politiques et initiatives RSE de chacune ;
-
-###### – sur le constat des impacts du dérèglement climatiques et de la perte de la biodiversité, par le GIEC et l’IPBES ; – sur la certification de cibles de
+- sur le constat des impacts du dérèglement climatiques et de la perte de la biodiversité, par le GIEC et l’IPBES ; – sur la certification de cibles de
 
 - du Cercle des directrices et directeurs
 
@@ -648,7 +642,7 @@ Dans le cadre du projet de loi « Industrie Verte », l’APE a mobilisé le
 
 ###### entreprises de son périmètre d’agir à plusieurs niveaux :
 
-###### – systématiser la revue de la politique
+- systématiser la revue de la politique
 
 Achats annuellement en gouvernance pour accroitre la visibilité et l’anticipation des risques stratégiques sur la chaine de valeur ;
 
@@ -716,9 +710,7 @@ l’État actionnaire, assimilé à un administrateur « personne morale »�
 
 - l’État propose en assemblée
 
-###### – clarification du rôle des administrateurs
-
-générale des actionnaires d’autres administrateurs à proportion de son taux de détention dans le capital ;
+- clarification du rôle des administrateurs générale des actionnaires d’autres administrateurs à proportion de son taux de détention dans le capital ;
 
 ###### désignés ou proposés par l’État. Le « représentant de l’État » représente
 
@@ -1184,7 +1176,7 @@ Outre les opérations mentionnées précédemment, l’État a participé sur l�
 
 Le 7 décembre 2022, l’AMF a prolongé la durée de l’offre publique pour donner suite à un recours déposé devant la Cour d’appel de Paris le 2 décembre 2022 par les actionnaires minoritaires du groupe dans le but de faire annuler l’avis de conformité de l’Offre, accompagné d’une demande de sursis à exécution de celle-ci.
 
-###### – France Télévisions, France Médias
+###### France Télévisions, France Médias
 
 Monde et Radio France : augmentations de capital à hauteur respectivement de 14,9 M€, 1,6 M€ et 15,9 M€, pour accompagner la transformation et la modernisation des entités ;
 
@@ -1602,7 +1594,12 @@ Les ressources financières permettant à RTE d’assurer sa mission de service 
 
 Quelques faits notables en 2022-2023 :
 
-– la première ligne de l’interconnexion électrique Savoie-Piémont a été mise en service le 7 novembre 2022, après sept ans de travaux ; – les accords techniques et financiers du projet d’interconnexion Celtic avec l’Irlande ont été signés le 25 novembre 2022 ; – la ligne renforcée reliant Avelin à Avelgem en Belgique a été inaugurée le 2 décembre 2022 ; – les travaux de modernisation de la ligne 400 000 volts Eguzon-Marmagne se sont terminés début février 2023 ; – la première liaison électrique au parc éolien en mer de Fécamp a été mise en disposition début avril 2023 ; – RTE a livré les deux liaisons de raccordement électrique du parc éolien en mer de Saint-Brieuc début avril 2023.
+- la première ligne de l’interconnexion électrique Savoie-Piémont a été mise en service le 7 novembre 2022, après sept ans de travaux ;
+- les accords techniques et financiers du projet d’interconnexion Celtic avec l’Irlande ont été signés le 25 novembre 2022 ;
+- la ligne renforcée reliant Avelin à Avelgem en Belgique a été inaugurée le 2 décembre 2022 ;
+- les travaux de modernisation de la ligne 400 000 volts Eguzon-Marmagne se sont terminés début février 2023 ;
+- la première liaison électrique au parc éolien en mer de Fécamp a été mise en disposition début avril 2023 ;
+- RTE a livré les deux liaisons de raccordement électrique du parc éolien en mer de Saint-Brieuc début avril 2023.
 
 L’année 2022 de RTE a été marquée par la forte hausse des prix de l’électricité en France. Dans ce contexte, la Commission de régulation de l’énergie (CRE) a délibéré le 1er décembre 2022 dans le sens de la modification du « TURPE 6 HTB », de manière à mieux protéger RTE des évolutions fortes de prix sur les achats systèmes. Par ailleurs, les écarts de prix aux frontières ont conduit à une forte augmentation des recettes d’interconnexion perçues par RTE en 2022 (sur décision de la CRE, un excédent net exceptionnel de 1,9 Md€ a été restitué aux utilisateurs du réseau de transport début 2023).
 
@@ -2041,13 +2038,15 @@ L’État est le premier actionnaire avec 15,01 % du capital, à quasi égali
 
 Le redressement de Renault s’est poursuivi en 2022, porté par l’achèvement, avec près d’un an d’avance, du plan de réduction des coûts fixes de 2 Md€ permettant l’abaissement du point mort de l’entreprise de 30 %, le doublement de la marge par rapport à 2021, soit 5,6 %, une génération de trésorerie positive record de 2,1 Md€ et le lancement réussi de nouveaux modèles emblématiques (notamment Megane E-TECH Electric et Dacia Jogger).
 
-– la création d’Ampère, dédiée au développement, à la fabrication et à la vente de voitures particulières entièrement électriques avec une technologie logicielle de pointe sous la marque Renault, s’appuyant sur des partenariats à haut contenu technologique avec notamment Google et Qualcomm.
+- la création d’Ampère, dédiée au développement, à la fabrication et à la vente de voitures particulières entièrement électriques avec une technologie logicielle de pointe sous la marque Renault, s’appuyant sur des partenariats à haut contenu technologique avec notamment Google et Qualcomm.
 
 En outre, l’Alliance a annoncé le 6 février 2023, une série de nouvelles initiatives pour renforcer son partenariat. Cette approche en trois dimensions vise à maximiser la création de valeur pour toutes les parties prenantes et comprendra :
 
 Renault a vendu environ 2,051 millions de véhicules en 2022, en ligne avec la stratégie revendiquée de privilégier la valeur sur le volume.
 
-– des projets opérationnels à forte création de valeur en Amérique Latine, en Inde et en Europe ; – une agilité stratégique accrue avec de nouvelles initiatives auxquelles les partenaires peuvent se joindre ; – des participations croisées rééquilibrées entre Renault et Nissan et une gouvernance de l’Alliance renforcée. Renault et Nissan conserveraient une participation croisée de 15 %, Renault transférant 28,4 % de ses actions de Nissan dans une fiducie française, où les droits de vote seraient « neutralisés » pour la plupart des décisions, mais où les droits économiques (dividendes et produits de vente des actions) bénéficieraient toujours entièrement à Renault jusqu’à la vente de ces actions.
+- des projets opérationnels à forte création de valeur en Amérique Latine, en Inde et en Europe ;
+- une agilité stratégique accrue avec de nouvelles initiatives auxquelles les partenaires peuvent se joindre ;
+- des participations croisées rééquilibrées entre Renault et Nissan et une gouvernance de l’Alliance renforcée. Renault et Nissan conserveraient une participation croisée de 15 %, Renault transférant 28,4 % de ses actions de Nissan dans une fiducie française, où les droits de vote seraient « neutralisés » pour la plupart des décisions, mais où les droits économiques (dividendes et produits de vente des actions) bénéficieraient toujours entièrement à Renault jusqu’à la vente de ces actions.
 
 Ce résultat a été obtenu dans un contexte difficile marqué par la poursuite de la crise des semi-conducteurs, des perturbations des chaînes d’approvisionnement mondiales, la guerre russe en Ukraine et l’inflation généralisée qui pèse particulièrement lourd sur l’énergie et les matières premières.
 
@@ -2055,7 +2054,7 @@ Le marché de l’automobile est confronté à des enjeux profonds de transforma
 
 Pour 2023, Renault a annoncé viser l’atteinte d’une cible de marge opérationnelle supérieure ou égale à 6 % et d’une génération de trésorerie supérieure ou égale à 2 Md€.
 
-– le projet Horse, au sein duquel Renault combinera ses technologies de motorisations thermiques et hybrides avec celles de Geely pour créer un équipementier mondial de premier rang ;
+- le projet Horse, au sein duquel Renault combinera ses technologies de motorisations thermiques et hybrides avec celles de Geely pour créer un équipementier mondial de premier rang ;
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Rapport d’activité 2022 – 2023 de l’APE -->
@@ -2589,15 +2588,15 @@ franco-allemand basé à Strasbourg qui définit la programmation et assure la d
 
 ###### Bruno Patino est président du directoire depuis juillet 2020.
 
-###### – 45 % France Télévisions ;
+- 45 % France Télévisions ;
 
-###### – 25 % État ;
+- 25 % État ;
 
 Bernard-Henri Lévy est président du conseil de surveillance depuis août 2000.
 
-###### – 15 % INA ;
+- 15 % INA ;
 
-###### – 15 % Radio France.
+- 15 % Radio France.
 
 Le groupe ARTE est notamment composé d’ARTE France, ARTE GEIE (groupement
 
@@ -2644,7 +2643,9 @@ En termes d’activité, l’exercice 2022 de FMM a été marqué par les princi
 
 confondues sur toute la zone Amérique latine ; – la poursuite de la transformation numérique autour des axes suivants : développement de l’innovation notamment autour de l’intelligence artificielle et de la virtualisation, production de contenus innovants dans les formats adaptés à la réalité des nouveaux usages, renforcement de la polyvalence des journalistes du groupe pour produire sur le « broadcast » et le numérique, dans une dynamique de production de contenus à 360 degrés. FMM a également poursuivi le développement de deux offres 100 % numériques en coopération avec Deutsche Welle, majoritairement sur financement européens : InfoMigrants, site d’information à destination des migrants pour lutter contre les manipulations de l’information dont ils sont victimes, et l’offre ENTR, offre numérique plurilingue à destination des jeunes européens composée de contenus d’actualités conçus pour une diffusion sur les réseaux sociaux.
 
-– le lancement d’une rédaction de RFI en ukrainien basée à Bucarest fin octobre 2022. Cette nouvelle offre propose une information impartiale sur la situation en Ukraine, en Russie et dans toute la région, pour tous les publics, en s’attachant particulièrement aux jeunes adultes ; – le renforcement des langues africaines de RFI, avec notamment la 2e année de déploiement du projet Afri’Kibaaru, lancé en janvier 2021 depuis Dakar sur financements de l’Agence Française de développement : création d’une rédaction quotidienne en fulfulde (peul) qui propose deux heures quotidiennes de programmes complémentaires dans cette langue, doublement de la production de l’information en mandenkan (2 heures par jour), enrichissement de l’offre en haoussa (2 heures 30 quotidiennes) et un volet formation piloté par CFI pour renforcer les compétences des médias locaux ; – le 5e anniversaire de France 24 en espagnol avec l’effet en année pleine du passage à 24h/24 de la diffusion quotidienne de la chaine en espagnol. France 24 couvre désormais 37 millions de foyers dans le monde. En termes d’audience, la chaîne est désormais suivie en « broadcast » par 3,1 millions de téléspectateurs chaque semaine (+15 %) mesurés dans trois pays (Colombie, Argentine et Mexique) et 4,1 millions de téléspectateurs toutes langues
+- le lancement d’une rédaction de RFI en ukrainien basée à Bucarest fin octobre 2022. Cette nouvelle offre propose une information impartiale sur la situation en Ukraine, en Russie et dans toute la région, pour tous les publics, en s’attachant particulièrement aux jeunes adultes ;
+- le renforcement des langues africaines de RFI, avec notamment la 2e année de déploiement du projet Afri’Kibaaru, lancé en janvier 2021 depuis Dakar sur financements de l’Agence Française de développement : création d’une rédaction quotidienne en fulfulde (peul) qui propose deux heures quotidiennes de programmes complémentaires dans cette langue, doublement de la production de l’information en mandenkan (2 heures par jour), enrichissement de l’offre en haoussa (2 heures 30 quotidiennes) et un volet formation piloté par CFI pour renforcer les compétences des médias locaux ;
+- le 5e anniversaire de France 24 en espagnol avec l’effet en année pleine du passage à 24h/24 de la diffusion quotidienne de la chaine en espagnol. France 24 couvre désormais 37 millions de foyers dans le monde. En termes d’audience, la chaîne est désormais suivie en « broadcast » par 3,1 millions de téléspectateurs chaque semaine (+15 %) mesurés dans trois pays (Colombie, Argentine et Mexique) et 4,1 millions de téléspectateurs toutes langues
 
 <!-- p. 83 -->
 <!-- entete-page: Panorama sectoriel – Services et finance 83 -->

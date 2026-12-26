@@ -3254,7 +3254,9 @@ Sources des données : les données sont issues de la DSAF et de l’ONAC-VG. Ne
 
 Mode de calcul : Le délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations après émission de la recommandation est la somme des trois délais suivants :
 
-· délai moyen exprimé en mois entre la date d’émission de la recommandation (CIVS) et la date de transmission par la CIVS de la recommandation au Premier ministre ; · délai moyen exprimé en mois entre la date de réception de la recommandation (DSAF) et la date de notification à l'ONAC des décisions d’indemnisation ; · délai moyen exprimé en mois entre la date de réception des décisions d’indemnisation par l'ONAC et la date de versement des indemnités.
+- délai moyen exprimé en mois entre la date d’émission de la recommandation (CIVS) et la date de transmission par la CIVS de la recommandation au Premier ministre ;
+- délai moyen exprimé en mois entre la date de réception de la recommandation (DSAF) et la date de notification à l'ONAC des décisions d’indemnisation ;
+- délai moyen exprimé en mois entre la date de réception des décisions d’indemnisation par l'ONAC et la date de versement des indemnités.
 
 ### ANALYSE DES RÉSULTATS
 

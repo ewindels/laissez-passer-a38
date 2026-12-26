@@ -70,11 +70,11 @@ Dans le cadre de l’élaboration du projet de loi de finances, les prévisions 
 
 Cette révision est fondée sur les éléments d’information actuellement disponibles et qui ne l’étaient pas au moment de la préparation de la loi de finances pour 2007. Il s’agit essentiellement :
 
-♦ du montant, désormais connu, des recettes effectivement perçues en 2006 ;
+- du montant, désormais connu, des recettes effectivement perçues en 2006 ;
 
-♦ de l’analyse des recouvrements constatés en gestion 2007 au moment de l’élaboration du présent projet de loi ;
+- de l’analyse des recouvrements constatés en gestion 2007 au moment de l’élaboration du présent projet de loi ;
 
-♦ des données macro-économiques les plus récentes pour l’année 2006 (compte provisoire) et pour l’année 2007 (hypothèses révisées) ;
+- des données macro-économiques les plus récentes pour l’année 2006 (compte provisoire) et pour l’année 2007 (hypothèses révisées) ;
 
 <!-- tableau id=p006-t444 pages=6 -->
 ♦ de l’incidence sur les recettes de 2007 des textes législatifs et réglementaires adoptés depuis le vote des lois de finances initiale et rectificative pour 2006.
@@ -210,83 +210,83 @@ Tableau récapitulatif des aménagements de droits
 | --- | --- | --- |
 |  | Recettes fiscales | -7 747 736 |
 | 1101 | Impôt sur le revenu | -979 000 |
-| › | ♦ Actualisation du barème de l’impôt sur le revenu 2007 : indexation des tranches de revenus et des seuils à 1,3% Modification des articles 197 et 196 B du CGI. Partie imputation. | -856 000 |
-| › | ♦ Revalorisation à 1,3% des seuils et limites de la prime pour l’emploi Modification de l’article 200 sexies du CGI. Partie imputation. | -85 000 |
-| › | ♦ Reconduction de la réduction d’impôt télédéclaration avec limitation aux seuls primo-accédants. Modification de l’article 199 novodecies du CGI. Partie imputation. | -25 000 |
-| › | ♦ Modification du crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale créé par la loi dite TEPA. Taux du crédit porté de 20% à 40% pour les intérêts payés au titre de la première annuité de remboursement. Partie imputée. Modification de l’article 200 quaterdecies du CGI. | -150 000 |
-| › | ♦ Aménagement du régime fiscal et social des dividendes perçus par les particuliers. Option pour la taxation des dividendes à un prélèvement forfaitaire libératoire de 16% sauf si le contribuable détient, avec les membres ed sa famille, plus de 25% du capital de la société distributrice. Suppression de la déduction des frais et charge (frais de garde notamment) et relèvement corrélatif de 1.525 euros à 1.600 euros (C, V ou D) et de 3.050 euros à 3.200 euros (mariés ou pacsés). Création de l’article 117 quater du CGI. | 600 000 |
-| › | ♦ Exonération en matière d’impôt sur le revenu des heures supplémentaires, des heures complémentaires et des IHTS. Partie imputée. Création de l’article 81 quater du CGI. (article 1 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -400 000 |
-| › | ♦ Exonération des salaires perçus par les jeunes de moins de 25 ans. Partie imputée. Modification du 36° de l’article 81 du CGI. (article 4 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -40 000 |
-| › | ♦ Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale. Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3 750 € pour une personne célibataire, veuve ou divorcée et de 7 500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3 750 € est porté à 7 500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7 500 € est porté à 15 000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Partie imputée. Création de l’article 200 quaterdecies du CGI. (article 5 de la loi en faveur du travail,de l’emploi et du pouvoir d’achat | -150 000 |
-| › | ♦ Incidence de la création de la réduction d’impôt en matière d’ISF en faveur des investissements dans les PME sur la réduction d’impôt sur le revenu dite Madelin. Partie imputée. Incidence sur le coût de l’article 199 terdecies-0 A du CGI. (article 16 de la loi en faveur du travail, de l’empmoi et du pouvoir d’achat) Création du V de l’article 885-0 V bis du CGI" | 30 000 |
-| › | ♦ Incidence de la création de la réduction d’impôt en matière d’ISF sur la réduction d’impôt sur le revenu au titre des dons prévue à l’article 200 du CGI. Partie imputée. Création du III de l’article 885-0 V bis A du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | 100 000 |
-| › | ♦ Réduction d’impôt mécénat en faveur des entreprises. Elargissement du champ de la réduction aux dons et versements effectués au profit de fondations universitaires et de fondations partenariales. Modification a du 1 de l’article 238 bis du CGI. Incidence pour les entreprises individuelles. (article 29-2°de la loi relative aux libertés et responsabilités des universités) | -1 000 |
-| › | ♦ Extension du champ d’application du crédit d’impôt ""emploi d’un salarié à domicile"" à l’ensemble des dépenses mentionnées à l’article 129-35 du code du travail (dépenses jusqu’alors éligibles à la réduction d’impôt) supportées par un contribuable exerçant une activité professionnelle ou inscrit sur la liste des demandeurs d’emplois durant au moins 3 mois au cours de l’année du paiement des dépenses pour un célibataire/veuf/divorcé ou satisfaisant toutes 2 à l’une ou l’autre des conditions précédentes pour les personnes mariées/pacsées soumises à une imposition commune et ce quel que soit le mode de paiement utilisé par le contribuable (c’est-à-dire suppression de l’obligation de paiement à l’aide du CESU). Modification de l’article 199 sexdecies du CGI. Partie imputée. (article 60 de la Loi instituant le droit opposable au logement et portant diverses mesures de cohésion sociale) | -2 000 |
+| › | Actualisation du barème de l’impôt sur le revenu 2007 : indexation des tranches de revenus et des seuils à 1,3% Modification des articles 197 et 196 B du CGI. Partie imputation. | -856 000 |
+| › | Revalorisation à 1,3% des seuils et limites de la prime pour l’emploi Modification de l’article 200 sexies du CGI. Partie imputation. | -85 000 |
+| › | Reconduction de la réduction d’impôt télédéclaration avec limitation aux seuls primo-accédants. Modification de l’article 199 novodecies du CGI. Partie imputation. | -25 000 |
+| › | Modification du crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale créé par la loi dite TEPA. Taux du crédit porté de 20% à 40% pour les intérêts payés au titre de la première annuité de remboursement. Partie imputée. Modification de l’article 200 quaterdecies du CGI. | -150 000 |
+| › | Aménagement du régime fiscal et social des dividendes perçus par les particuliers. Option pour la taxation des dividendes à un prélèvement forfaitaire libératoire de 16% sauf si le contribuable détient, avec les membres ed sa famille, plus de 25% du capital de la société distributrice. Suppression de la déduction des frais et charge (frais de garde notamment) et relèvement corrélatif de 1.525 euros à 1.600 euros (C, V ou D) et de 3.050 euros à 3.200 euros (mariés ou pacsés). Création de l’article 117 quater du CGI. | 600 000 |
+| › | Exonération en matière d’impôt sur le revenu des heures supplémentaires, des heures complémentaires et des IHTS. Partie imputée. Création de l’article 81 quater du CGI. (article 1 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -400 000 |
+| › | Exonération des salaires perçus par les jeunes de moins de 25 ans. Partie imputée. Modification du 36° de l’article 81 du CGI. (article 4 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -40 000 |
+| › | Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale. Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3 750 € pour une personne célibataire, veuve ou divorcée et de 7 500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3 750 € est porté à 7 500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7 500 € est porté à 15 000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Partie imputée. Création de l’article 200 quaterdecies du CGI. (article 5 de la loi en faveur du travail,de l’emploi et du pouvoir d’achat | -150 000 |
+| › | Incidence de la création de la réduction d’impôt en matière d’ISF en faveur des investissements dans les PME sur la réduction d’impôt sur le revenu dite Madelin. Partie imputée. Incidence sur le coût de l’article 199 terdecies-0 A du CGI. (article 16 de la loi en faveur du travail, de l’empmoi et du pouvoir d’achat) Création du V de l’article 885-0 V bis du CGI" | 30 000 |
+| › | Incidence de la création de la réduction d’impôt en matière d’ISF sur la réduction d’impôt sur le revenu au titre des dons prévue à l’article 200 du CGI. Partie imputée. Création du III de l’article 885-0 V bis A du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | 100 000 |
+| › | Réduction d’impôt mécénat en faveur des entreprises. Elargissement du champ de la réduction aux dons et versements effectués au profit de fondations universitaires et de fondations partenariales. Modification a du 1 de l’article 238 bis du CGI. Incidence pour les entreprises individuelles. (article 29-2°de la loi relative aux libertés et responsabilités des universités) | -1 000 |
+| › | Extension du champ d’application du crédit d’impôt ""emploi d’un salarié à domicile"" à l’ensemble des dépenses mentionnées à l’article 129-35 du code du travail (dépenses jusqu’alors éligibles à la réduction d’impôt) supportées par un contribuable exerçant une activité professionnelle ou inscrit sur la liste des demandeurs d’emplois durant au moins 3 mois au cours de l’année du paiement des dépenses pour un célibataire/veuf/divorcé ou satisfaisant toutes 2 à l’une ou l’autre des conditions précédentes pour les personnes mariées/pacsées soumises à une imposition commune et ce quel que soit le mode de paiement utilisé par le contribuable (c’est-à-dire suppression de l’obligation de paiement à l’aide du CESU). Modification de l’article 199 sexdecies du CGI. Partie imputée. (article 60 de la Loi instituant le droit opposable au logement et portant diverses mesures de cohésion sociale) | -2 000 |
 | 1301 | Impôt sur les sociétés | 64 000 |
-| › | ♦ Suppression de la déduction de certaines sanctions et pénalités Modification du 2 de l’article 39 du CGI. Dispositions applicables aux exercices clos à compter du 31 décembre 2007. Incidence en matière d’impôt sur les sociétés. | 20 000 |
-| › | ♦ Soumission au taux normal au lieu du taux réduit de 15% des plus ou moins-values sur titres de sociétés à prépondérance immobilière pour les entreprises soumises à l’impôt sur les sociétés. Modification du vingtième alinéa du 5° du 1 de l’article 39 du CGI. | 50 000 |
-| › | ♦ Réduction d’impôt mécénat en faveur des entreprises. Elargissement du champ de la réduction aux dons effectués pour financer des projets de thèses proposés au mécénat de doctorat par les écoles doctorales dans le respect des conditions fixées pour les allocations de recherche. Création du e bis du 1 de l’article 238 bis du CGI. Incidence pour les entreprises soumises à l’impot sur les sociétés. (article 30 de la loi relative aux libertés et responsabilités des universités) | -3 000 |
-| › | ♦ Création d’un crédit d’impôt au titre des dépenses engagées en vue de la création d’un jeux vidéo, sous conditions. Création de l’article 244 quater S du CGI. Partie imputée sur l’impôt sur les sociétés. (article 37 de la Loi relative à la modernisation de la diffusion audiovisuelle et à la télévision du futur) | -10 000 |
-| › | ♦ Création d’un abattement sur la contribution sur le chiffre d’affaires des entreprises exploitant une ou plusieurs spécialités pharmaceutiques prises en charge par l’assurance maladie. Cet abattement constitue une subvention qui s’impute sur les dépenses à retenir pour le crédit d’impôt recherche. Le crédit d’impôt recherche s’en trouve donc diminué, d’où une augmentation des recettes en matière d’IS, d’IR (BIC) et une diminution des remboursements de crédit. Partie en augmentation de l’IS. (article 34 de la Loi portant diverses dispositions d’adaptation au droit communautaire dans le domaine du médicament) | 7 000 |
+| › | Suppression de la déduction de certaines sanctions et pénalités Modification du 2 de l’article 39 du CGI. Dispositions applicables aux exercices clos à compter du 31 décembre 2007. Incidence en matière d’impôt sur les sociétés. | 20 000 |
+| › | Soumission au taux normal au lieu du taux réduit de 15% des plus ou moins-values sur titres de sociétés à prépondérance immobilière pour les entreprises soumises à l’impôt sur les sociétés. Modification du vingtième alinéa du 5° du 1 de l’article 39 du CGI. | 50 000 |
+| › | Réduction d’impôt mécénat en faveur des entreprises. Elargissement du champ de la réduction aux dons effectués pour financer des projets de thèses proposés au mécénat de doctorat par les écoles doctorales dans le respect des conditions fixées pour les allocations de recherche. Création du e bis du 1 de l’article 238 bis du CGI. Incidence pour les entreprises soumises à l’impot sur les sociétés. (article 30 de la loi relative aux libertés et responsabilités des universités) | -3 000 |
+| › | Création d’un crédit d’impôt au titre des dépenses engagées en vue de la création d’un jeux vidéo, sous conditions. Création de l’article 244 quater S du CGI. Partie imputée sur l’impôt sur les sociétés. (article 37 de la Loi relative à la modernisation de la diffusion audiovisuelle et à la télévision du futur) | -10 000 |
+| › | Création d’un abattement sur la contribution sur le chiffre d’affaires des entreprises exploitant une ou plusieurs spécialités pharmaceutiques prises en charge par l’assurance maladie. Cet abattement constitue une subvention qui s’impute sur les dépenses à retenir pour le crédit d’impôt recherche. Le crédit d’impôt recherche s’en trouve donc diminué, d’où une augmentation des recettes en matière d’IS, d’IR (BIC) et une diminution des remboursements de crédit. Partie en augmentation de l’IS. (article 34 de la Loi portant diverses dispositions d’adaptation au droit communautaire dans le domaine du médicament) | 7 000 |
 | 1302 | Contribution sociale sur les bénéfices des sociétés | -450 000 |
-| › | ♦ Transfert de recettes : transfert de la CSB à la sécurité sociale en compensation des exonérations de cotisations sociales sur les heures supplémentaires et complémentaire prévues par la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. | -1 405 000 |
+| › | Transfert de recettes : transfert de la CSB à la sécurité sociale en compensation des exonérations de cotisations sociales sur les heures supplémentaires et complémentaire prévues par la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. | -1 405 000 |
 | › | Mesures de périmètre |  |
-| › | ♦ Mesure de périmètre : rebudgétisation de la part de CSB transférée à l’Agence nationale de recherche | 955 000 |
+| › | Mesure de périmètre : rebudgétisation de la part de CSB transférée à l’Agence nationale de recherche | 955 000 |
 | 1406 | Impôt de solidarité sur la fortune | -660 000 |
-| › | ♦ ISF : l’abattement sur la valeur de l’habitation principale est porté de 20 à 30%. Modification de l’article 885 S du CGI. (article 14 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -120 000 |
-| › | ♦ Création d’une réduction en matière d’ISF au taux de 75% pour les investissements directs dans le capital de PME ou via une holding, les participations dans les sociétés coopératives et les apports en numéraire aux GFA jusqu’à la date limite de dépôt de la déclaration d’ISF, sous réserve de la conservation par le redevable des titres reçus en contrepartie de sa souscription au capital de la société jusqu’au 31 décembre de la cinquième année suivant celle de la souscription. Plafond de 50.000 € commun avec celui relatif aux dons (article 885-0 V bis A du CGI). Créations des I, II, IV de l’article 885-0 V bis du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -380 000 |
-| › | ♦ Création d’une réduction d’impôts en matière d’ISF au titre des dons consentis à des établissements de recherche et d’enseignement supérieur ou d’enseignement artistique publics ou privés, d’intérêt général à but non lucratif, agréés par le ministre chargé du budget ainsi que par le ministre chargé de la recherche ou par le ministre chargé de l’enseignement supérieur, à des des fondations reconnues d’utilité publique, à des entreprises d’insertion et des entreprises de travail temporaire d’insertion, à des associations intermédiaires ou à des ateliers et chantiers d’insertion, à des entreprises adaptées, à l’Agence Nationale de la Recherche (ANR) jusqu’à la date limite de dépôt de la déclaration d’ISF. Plafond de 50.000 € commun à celui relatif aux souscriptions au capital des PME (article 885-0 V bis du CGI). Création des I, II, IV et V de l’article 885-0 V bis A du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -160 000 |
+| › | ISF : l’abattement sur la valeur de l’habitation principale est porté de 20 à 30%. Modification de l’article 885 S du CGI. (article 14 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -120 000 |
+| › | Création d’une réduction en matière d’ISF au taux de 75% pour les investissements directs dans le capital de PME ou via une holding, les participations dans les sociétés coopératives et les apports en numéraire aux GFA jusqu’à la date limite de dépôt de la déclaration d’ISF, sous réserve de la conservation par le redevable des titres reçus en contrepartie de sa souscription au capital de la société jusqu’au 31 décembre de la cinquième année suivant celle de la souscription. Plafond de 50.000 € commun avec celui relatif aux dons (article 885-0 V bis A du CGI). Créations des I, II, IV de l’article 885-0 V bis du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -380 000 |
+| › | Création d’une réduction d’impôts en matière d’ISF au titre des dons consentis à des établissements de recherche et d’enseignement supérieur ou d’enseignement artistique publics ou privés, d’intérêt général à but non lucratif, agréés par le ministre chargé du budget ainsi que par le ministre chargé de la recherche ou par le ministre chargé de l’enseignement supérieur, à des des fondations reconnues d’utilité publique, à des entreprises d’insertion et des entreprises de travail temporaire d’insertion, à des associations intermédiaires ou à des ateliers et chantiers d’insertion, à des entreprises adaptées, à l’Agence Nationale de la Recherche (ANR) jusqu’à la date limite de dépôt de la déclaration d’ISF. Plafond de 50.000 € commun à celui relatif aux souscriptions au capital des PME (article 885-0 V bis du CGI). Création des I, II, IV et V de l’article 885-0 V bis A du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -160 000 |
 | 1501 | Taxe intérieure sur les produits pétroliers | -657 490 |
-| › | ♦ Transfert de recettes : modification du calcul de la part de la TIPP affectée aux départements en compensation du transfert des RMI et RMA | -210 000 |
+| › | Transfert de recettes : modification du calcul de la part de la TIPP affectée aux départements en compensation du transfert des RMI et RMA | -210 000 |
 | › | Mesures de périmètre |  |
-| › | ♦ Mesure de périmètre : transfert supplémentaire de TIPP aux régions | -447 490 |
+| › | Mesure de périmètre : transfert supplémentaire de TIPP aux régions | -447 490 |
 | 1601 | Taxe sur la valeur ajoutée | -2 273 820 |
-| › | ♦ Transfert de recettes : transfert à la sécurité sociale de la TVA brute collectée sur les boissons alcoolisées en compensation des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires prévues par la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. | -2 098 000 |
+| › | Transfert de recettes : transfert à la sécurité sociale de la TVA brute collectée sur les boissons alcoolisées en compensation des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires prévues par la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. | -2 098 000 |
 | › | Mesures de périmètre |  |
-| › | ♦ Mesure de périmètre : régime de TVA de certaines subventions | -175 820 |
+| › | Mesure de périmètre : régime de TVA de certaines subventions | -175 820 |
 | 1704 | Mutations à titre onéreux d’immeubles et droits immobiliers | 70 000 |
 | › | Mesures de périmètre |  |
-| › | ♦ Mesure de périmètre : rebudgétisation des droits de timbre sur les passeports initialement transférés au Centre des monuments nationaux | 70 000 |
+| › | Mesure de périmètre : rebudgétisation des droits de timbre sur les passeports initialement transférés au Centre des monuments nationaux | 70 000 |
 | 1705 | Mutations à titre gratuit entre vifs (donations) | -244 000 |
-| › | ♦ Allégement des droits de donation : Augmentation de l’abattement personnel en ligne directe de 50.000 à 150.000 euros ; Augmentation de l’abattement personnel au profit des donataires incapables de travailler en raison d’une infirmité de 50.000 à 150.000 euros ; Augmentation de l’abattement personnel au profit du partenaire lié au défunt par un PACS de 57.000 à 76.000 euros ; Augmentation de l’abattement personnel au profit des frères et soeurs de 5.000 à 15.000 euros ; Création d’un abattement personnel au profit des neveux et nièces de 7.500 euros ; Allégement du coût de la transmission d’un bien ayant fait l’objet d’un droit de retour (légal ou conventionnel). (article 8 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -230 000 |
-| › | ♦ Exonération permanente des dons en numéraire effectués par des personnes de moins de 65 ans dans la limite de 30.000 euros. Création de l’article 790 G du CGI. (article 8 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -7 000 |
-| › | ♦ Actualisation annuelle au 1er janvier du montant des abattements applicables aux droits de donation dans la même proportion que la limite supérieure de la première tranche du barème de l’impôt sur le revenu et arrondi à l’euro le plus proche. Modification de l’article 779 du CGI. (article 9 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -2 000 |
-| › | ♦ Exonération des droits de mutation à titre gratuit aux dons pris en compte pour la détermination de l’avantage fiscal prévu à l’article 885-0 V bis A (RI ISF dons). Création de l’article 757 C du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -5 000 |
+| › | Allégement des droits de donation : Augmentation de l’abattement personnel en ligne directe de 50.000 à 150.000 euros ; Augmentation de l’abattement personnel au profit des donataires incapables de travailler en raison d’une infirmité de 50.000 à 150.000 euros ; Augmentation de l’abattement personnel au profit du partenaire lié au défunt par un PACS de 57.000 à 76.000 euros ; Augmentation de l’abattement personnel au profit des frères et soeurs de 5.000 à 15.000 euros ; Création d’un abattement personnel au profit des neveux et nièces de 7.500 euros ; Allégement du coût de la transmission d’un bien ayant fait l’objet d’un droit de retour (légal ou conventionnel). (article 8 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -230 000 |
+| › | Exonération permanente des dons en numéraire effectués par des personnes de moins de 65 ans dans la limite de 30.000 euros. Création de l’article 790 G du CGI. (article 8 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -7 000 |
+| › | Actualisation annuelle au 1er janvier du montant des abattements applicables aux droits de donation dans la même proportion que la limite supérieure de la première tranche du barème de l’impôt sur le revenu et arrondi à l’euro le plus proche. Modification de l’article 779 du CGI. (article 9 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -2 000 |
+| › | Exonération des droits de mutation à titre gratuit aux dons pris en compte pour la détermination de l’avantage fiscal prévu à l’article 885-0 V bis A (RI ISF dons). Création de l’article 757 C du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -5 000 |
 | 1706 | Mutations à titre gratuit par décès | -1 327 000 |
-| › | ♦ Allégement des droits de succession : Suppression des droits de succession au profit du conjoint survivant et du partenaire lié au défunt par un PACS ; Suppression de l’abattement global de 50.000 euros ; Augmentation de l’abattement personnel en ligne directe de 50.000 à 150.000 euros ; Augmentation de l’abattement personnel pour les héritiers ou légataires incapables de travailler en raison d’une infirmité de 50.000 à 150.000 euros ; Création d’un abattement personnel au profit des neveux et nièces de 7.500 euros ; Augmentation de l’abattement personnel au profit des frères et soeurs de 5.000 à 15.000 euros lorsque l’abattement de 57.000 euros (cohabitation) ne trouve pas à s’appliquer. (article 8 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -1 280 000 |
-| › | ♦ Actualisation annuelle au 1er janvier du montant des abattements applicables aux droits de succession dans la même proportion que la limite supérieure de la première tranche du barème de l’impôt sur le revenu et arrondi à l’euro le plus proche. Modification de l’article 777 du CGI. (article 9 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -7 000 |
-| › | ♦ Succession. Abrogation de l’abattement de 57.000 € en faveur des frères et sœurs du défunt jusqu’alors sous condition d’age ou d’infirmité et de cohabitation (5 ans). Suppression du II de l’article 788 du CGI. (article 10 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | 29 000 |
-| › | ♦ Exonération de droit de succession sous condition d’age ou d’infirmité et de cohabitation (5 ans) des frères et sœurs du défunt. Création de l’article 796-0 ter du CGI. (article 10 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -69 000 |
+| › | Allégement des droits de succession : Suppression des droits de succession au profit du conjoint survivant et du partenaire lié au défunt par un PACS ; Suppression de l’abattement global de 50.000 euros ; Augmentation de l’abattement personnel en ligne directe de 50.000 à 150.000 euros ; Augmentation de l’abattement personnel pour les héritiers ou légataires incapables de travailler en raison d’une infirmité de 50.000 à 150.000 euros ; Création d’un abattement personnel au profit des neveux et nièces de 7.500 euros ; Augmentation de l’abattement personnel au profit des frères et soeurs de 5.000 à 15.000 euros lorsque l’abattement de 57.000 euros (cohabitation) ne trouve pas à s’appliquer. (article 8 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -1 280 000 |
+| › | Actualisation annuelle au 1er janvier du montant des abattements applicables aux droits de succession dans la même proportion que la limite supérieure de la première tranche du barème de l’impôt sur le revenu et arrondi à l’euro le plus proche. Modification de l’article 777 du CGI. (article 9 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -7 000 |
+| › | Succession. Abrogation de l’abattement de 57.000 € en faveur des frères et sœurs du défunt jusqu’alors sous condition d’age ou d’infirmité et de cohabitation (5 ans). Suppression du II de l’article 788 du CGI. (article 10 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | 29 000 |
+| › | Exonération de droit de succession sous condition d’age ou d’infirmité et de cohabitation (5 ans) des frères et sœurs du défunt. Création de l’article 796-0 ter du CGI. (article 10 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -69 000 |
 | 1714 | Taxe spéciale sur les conventions d’assurance | -648 951 |
 | › | Mesures de périmètre |  |
-| › | ♦ Mesure de périmètre : transfert de TSCA aux départements | -648 951 |
+| › | Mesure de périmètre : transfert de TSCA aux départements | -648 951 |
 | 1721 | Timbre unique | -2 500 |
-| › | ♦ Transfert de recettes : affectation complémentaire de droits de timbre sur les passeports à l’Agence nationale des titres sécurisés | -2 500 |
+| › | Transfert de recettes : affectation complémentaire de droits de timbre sur les passeports à l’Agence nationale des titres sécurisés | -2 500 |
 | 1722 | Taxe sur les véhicules de société | -348 975 |
-| › | ♦ Transfert de recettes : transfert complémentaire à la sécurité sociale de taxe sur les véhicules de sociétés en compensation des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires prévues par la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. (la part transférée passe de 22,38% en 2007 à 50,57% en 2008) | -348 975 |
+| › | Transfert de recettes : transfert complémentaire à la sécurité sociale de taxe sur les véhicules de sociétés en compensation des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires prévues par la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. (la part transférée passe de 22,38% en 2007 à 50,57% en 2008) | -348 975 |
 | 1753 | Autres taxes intérieures | 217 000 |
 | › | Mesures de périmètre |  |
-| › | ♦ Mesure de périmètre : rebudgétisation de la Taxe intérieure sur la consommation de gaz naturel (TICGN) initialement transférée à l’ADEME | 193 000 |
-| › | ♦ Mesure de périmètre : rebudgétisation de la Taxe sur les véhicules particuliers les plus polluants initialement transférée à l’ADEME | 19 000 |
-| › | ♦ Mesure de périmètre : rebudgétisation de la Taxe intérieure sur la consommation de houille, lignite et coke initialement transférée à l’ADEME | 5 000 |
+| › | Mesure de périmètre : rebudgétisation de la Taxe intérieure sur la consommation de gaz naturel (TICGN) initialement transférée à l’ADEME | 193 000 |
+| › | Mesure de périmètre : rebudgétisation de la Taxe sur les véhicules particuliers les plus polluants initialement transférée à l’ADEME | 19 000 |
+| › | Mesure de périmètre : rebudgétisation de la Taxe intérieure sur la consommation de houille, lignite et coke initialement transférée à l’ADEME | 5 000 |
 | 1756 | Taxe générale sur les activités polluantes | -217 000 |
 | › | Mesures de périmètre |  |
-| › | ♦ Mesure de périmètre : transfert d’une partie des recettes de TGAP à l’ADEME en remplacement de la TICGN, de la taxe sur les véhicules particuliers les plus polluants et de la taxe intérieure sur la consommation de houille, lignie et coke qui lui étaient précédemment affectées. | -217 000 |
+| › | Mesure de périmètre : transfert d’une partie des recettes de TGAP à l’ADEME en remplacement de la TICGN, de la taxe sur les véhicules particuliers les plus polluants et de la taxe intérieure sur la consommation de houille, lignie et coke qui lui étaient précédemment affectées. | -217 000 |
 | 1761 | Taxe et droits de consommation sur les tabacs | 0 |
-| › | ♦ Transfert de recettes : rebudgétisation de la part des droits de consommation sur les tabacs transférée en 2007 au titre des frais financiers supportés par le régime général du fait de la dette de l’État à son égard. | 155 000 |
-| › | ♦ Transfert de recettes : transfert à la sécurité sociale du solde des droits de consommation sur les tabacs pour financer les allégements généraux de cotisations sociales (ajustement du panier fiscal). | -155 000 |
+| › | Transfert de recettes : rebudgétisation de la part des droits de consommation sur les tabacs transférée en 2007 au titre des frais financiers supportés par le régime général du fait de la dette de l’État à son égard. | 155 000 |
+| › | Transfert de recettes : transfert à la sécurité sociale du solde des droits de consommation sur les tabacs pour financer les allégements généraux de cotisations sociales (ajustement du panier fiscal). | -155 000 |
 | 1781 | Taxe sur les installations nucléaires de base | 10 000 |
 | › | Mesures de périmètre |  |
-| › | ♦ Mesures de périmètre : rebudgétisation de la part de la taxe sur les installations nucléaires de base initialement transférée à l’Institut de recherche de la sécurité nucléaire | 10 000 |
+| › | Mesures de périmètre : rebudgétisation de la part de la taxe sur les installations nucléaires de base initialement transférée à l’Institut de recherche de la sécurité nucléaire | 10 000 |
 | 1758 | Droit de licence sur la rémunération des débitants de tabacs | -300 000 |
-|  | ♦ Transfert de recettes : transfert à la sécurité sociale du droit de licence sur la rémunération des débitants de tabacs pour financer les allégements généraux de cotisations sociales (complément au panier fiscal) | -300 000 |
+|  | Transfert de recettes : transfert à la sécurité sociale du droit de licence sur la rémunération des débitants de tabacs pour financer les allégements généraux de cotisations sociales (complément au panier fiscal) | -300 000 |
 |  | Remboursements et dégrèvements | 1 053 000 |
 | 200-01-01 | PPE | 175 000 |
-| › | ♦ Revalorisation à 1,3% des seuils et limites de la prime pour l’emploi Modification de l’article 200 sexies du CGI. Partie restitution. | 175 000 |
+| › | Revalorisation à 1,3% des seuils et limites de la prime pour l’emploi Modification de l’article 200 sexies du CGI. Partie restitution. | 175 000 |
 | 200-02-01 | Impôt sur le revenu et contributions sociales | 248 000 |
-|  | ♦ Actualisation du barème de l’impôt sur le revenu 2007 : indexation des tranches de revenus et des seuils à 1,3% Modification des articles 197 et 196 B du CGI. Partie restitution. | 58 000 |
-|  | ♦ Modification du crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale créé par la loi dite TEPA. Taux du crédit porté de 20% à 40% pour les intérêts payés au titre de la première annuité de remboursement. Partie restituée. Modification de l’article 200 quaterdecies du CGI. | 70 000 |
-|  | ♦ Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale. Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3 750 € pour une personne célibataire, veuve ou divorcée et de 7 500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3 750 € est porté à 7 500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7 500 € est porté à 15 | 70 000 |
+|  | Actualisation du barème de l’impôt sur le revenu 2007 : indexation des tranches de revenus et des seuils à 1,3% Modification des articles 197 et 196 B du CGI. Partie restitution. | 58 000 |
+|  | Modification du crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale créé par la loi dite TEPA. Taux du crédit porté de 20% à 40% pour les intérêts payés au titre de la première annuité de remboursement. Partie restituée. Modification de l’article 200 quaterdecies du CGI. | 70 000 |
+|  | Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale. Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3 750 € pour une personne célibataire, veuve ou divorcée et de 7 500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3 750 € est porté à 7 500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7 500 € est porté à 15 | 70 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -300,27 +300,27 @@ Tableau récapitulatif des aménagements de droits
 <!-- tableau id=p015-t080 pages=15 -->
 | Identifiant | Aménagement des droits 2008 › 000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Partie restituée. Création de l’article 200 quaterdecies du CGI. (art 5 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | (en milliers d'euros) |
 | --- | --- | --- |
-|  | ♦ Extension du champ d’application du crédit d’impôt ""emploi d’un salarié à domicile"" à l’ensemble des dépenses mentionnées à l’article 129-35 du code du travail (dépenses jusqu’alors éligibles à la réduction d’impôt) supportées par un contribuable exerçant une activité professionnelle ou inscrit sur la liste des demandeurs d’emplois durant au moins 3 mois au cours de l’année du paiement des dépenses pour un célibataire/veuf/divorcé ou satisfaisant toutes 2 à l’une ou l’autre des conditions précédentes pour les personnes mariées/pacsées soumises à une imposition commune et ce quel que soit le mode de paiement utilisé par le contribuable (c’est-à-dire suppression de l’obligation de paiement à l’aide du CESU). Modification de l’article 199 sexdecies du CGI Partie restituée. (article 60 de la Loi instituant le droit opposable au logement et portant diverses mesures de cohésion sociale) | 50 000 |
+|  | Extension du champ d’application du crédit d’impôt ""emploi d’un salarié à domicile"" à l’ensemble des dépenses mentionnées à l’article 129-35 du code du travail (dépenses jusqu’alors éligibles à la réduction d’impôt) supportées par un contribuable exerçant une activité professionnelle ou inscrit sur la liste des demandeurs d’emplois durant au moins 3 mois au cours de l’année du paiement des dépenses pour un célibataire/veuf/divorcé ou satisfaisant toutes 2 à l’une ou l’autre des conditions précédentes pour les personnes mariées/pacsées soumises à une imposition commune et ce quel que soit le mode de paiement utilisé par le contribuable (c’est-à-dire suppression de l’obligation de paiement à l’aide du CESU). Modification de l’article 199 sexdecies du CGI Partie restituée. (article 60 de la Loi instituant le droit opposable au logement et portant diverses mesures de cohésion sociale) | 50 000 |
 | 200-03-01 | Impôt sur les sociétés - Restitutions de crédits d’impôt, ou de taxe déductible | 5 000 |
-| › | ♦ Création d’un crédit d’impôt au titre des dépenses engagées en vue de la création d’un jeu vidéo, sous conditions. Création de l’article 244 quater S du CGI. Partie restituée sur l’impôt sur les sociétés. (article 37 de la Loi relative à la modernisation de la diffusion audiovisuelle et à la télévision du futur) | 5 000 |
+| › | Création d’un crédit d’impôt au titre des dépenses engagées en vue de la création d’un jeu vidéo, sous conditions. Création de l’article 244 quater S du CGI. Partie restituée sur l’impôt sur les sociétés. (article 37 de la Loi relative à la modernisation de la diffusion audiovisuelle et à la télévision du futur) | 5 000 |
 | 200-05-23 | Plafonnement des impositions directes (bouclier fiscal) | 625 000 |
-|  | ♦ Bouclier fiscal : passage à 50% avec inclusion de la CSG et de la CRDS. Modifications des article 1 et 1649-0 du CGI. (article 11 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | 625 000 |
+|  | Bouclier fiscal : passage à 50% avec inclusion de la CSG et de la CRDS. Modifications des article 1 et 1649-0 du CGI. (article 11 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | 625 000 |
 |  | Recettes non fiscales | 532 090 |
 | 2114 | Produits des jeux exploités par la Française des jeux | -30 000 |
-|  | ♦ Majoration de 30 millions d’euros des recettes du Centre national de développement du sport (CNDS) | -30 000 |
+|  | Majoration de 30 millions d’euros des recettes du Centre national de développement du sport (CNDS) | -30 000 |
 | 2209 | Paiement par les administrations de leurs loyers budgétaires | 394 800 |
-|  | ♦ Généralisation du paiement par les administrations de leurs loyers budgétaires | 394 800 |
+|  | Généralisation du paiement par les administrations de leurs loyers budgétaires | 394 800 |
 | 2206 | Produits et revenus du domaine public et privé non militaire | 31 290 |
-|  | ♦ Budgétisation des attributions de produits des agents logés à l’étranger | 31 290 |
+|  | Budgétisation des attributions de produits des agents logés à l’étranger | 31 290 |
 | 2312 | Produit des amendes forfaitaires de la police de la circulation | 130 000 |
-|  | ♦ Contrepartie de la création du prélèvement sur recettes au profit des collectivités territoriales correspondant à la fraction des amendes des radars automatiques affectée aux communes (100M€) et aux départements (30M€) | 130 000 |
+|  | Contrepartie de la création du prélèvement sur recettes au profit des collectivités territoriales correspondant à la fraction des amendes des radars automatiques affectée aux communes (100M€) et aux départements (30M€) | 130 000 |
 | 2343 | Part de la taxe de l’aviation civile affectée au budget de l’État | -14 000 |
-|  | ♦ Modification de la clef de répartition de la taxe entre le budget général et le budget annexe « Contrôle et exploitation aériens » | -14 000 |
+|  | Modification de la clef de répartition de la taxe entre le budget général et le budget annexe « Contrôle et exploitation aériens » | -14 000 |
 | 2899 | Recettes diverses | 20 000 |
-|  | ♦ Budgétisation des titres restaurant | 20 000 |
+|  | Budgétisation des titres restaurant | 20 000 |
 |  | Prélèvements sur les recettes de l'Etat | 130 000 |
 | 3102 | Prélèvement sur les recettes de l’État du produit des amendes forfaitaires de la police de la circulation et des radars automatiques | 130 000 |
-|  | ♦ Évaluation du montant du produit des amendes issu des radars automatiques revenant aux collectivités territoriales au titre de 2008 | 130 000 |
+|  | Évaluation du montant du produit des amendes issu des radars automatiques revenant aux collectivités territoriales au titre de 2008 | 130 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -357,27 +357,27 @@ Tableau récapitulatif des aménagements de droits
 
 L’impôt sur le revenu est un impôt sur rôles. Pour les impôts perçus par voie de rôle, il convient de distinguer l’émission des rôles du recouvrement effectif. Ainsi en 2008 seront émis des rôles au titre des revenus imposables de 2007 mais également des rôles au titre des revenus antérieurs à l’année 2007. Les recouvrements de rôles en 2008 porteront sur :
 
-♦ les rôles émis entre le 1er janvier 2008 et le 31 octobre 2008, et une partie seulement des rôles émis après le 1er novembre 2008 ;
+- les rôles émis entre le 1er janvier 2008 et le 31 octobre 2008, et une partie seulement des rôles émis après le 1er novembre 2008 ;
 
-♦ une part importante des rôles émis en 2007 et non recouvrés en 2007 ;
+- une part importante des rôles émis en 2007 et non recouvrés en 2007 ;
 
-♦ les rôles émis avant 2007 dont le recouvrement s’avère difficile. Les dégrèvements (effectués d’office ou sur réclamation des contribuables) sont retracés en crédits dans le programme « Remboursements et dégrèvements » et font l’objet d’une analyse dans le présent « voies et moyens ». Mode d’évaluation
+- les rôles émis avant 2007 dont le recouvrement s’avère difficile. Les dégrèvements (effectués d’office ou sur réclamation des contribuables) sont retracés en crédits dans le programme « Remboursements et dégrèvements » et font l’objet d’une analyse dans le présent « voies et moyens ». Mode d’évaluation
 
 ###### Émission des rôles
 
 Les émissions de rôles en 2008 au titre de l’impôt sur le revenu sont évaluées à 58,4 Md€, y compris l’incidence des aménagements de droits proposés dans le PLF 2008. Cette estimation résulte de l’exploitation de modèles de simulation statistique, fondés sur des échantillons de déclarations et sur une application reproduisant le calcul de l’impôt. Les paramètres tiennent notamment compte d’hypothèses macroéconomiques d’évolution des revenus catégoriels, au premier rang desquels les salaires. Elles se décomposent de la manière suivante :
 
-♦ montant des rôles émis en 2008 au titre des revenus perçus en 2007 (55,7 Md€) en progression de +7,5% par rapport au montant révisé des émissions attendues en 2007 au titre des revenus perçus en 2006 ;
+- montant des rôles émis en 2008 au titre des revenus perçus en 2007 (55,7 Md€) en progression de +7,5% par rapport au montant révisé des émissions attendues en 2007 au titre des revenus perçus en 2006 ;
 
-♦ montant des rôles à émettre en 2008 au titre des années antérieures soit 2,7 Md€. La contribution sur les revenus locatifs (CRL) ayant été supprimée à compter du 1er janvier 2007 par la Loi de finances pour 2006, il n’est pas prévu d’émission de rôles de CRL en 2007 (seul un reliquat correspondant à des rappels sur les années antérieures est prévu à hauteur de 10 M€ pour 2008).
+- montant des rôles à émettre en 2008 au titre des années antérieures soit 2,7 Md€. La contribution sur les revenus locatifs (CRL) ayant été supprimée à compter du 1er janvier 2007 par la Loi de finances pour 2006, il n’est pas prévu d’émission de rôles de CRL en 2007 (seul un reliquat correspondant à des rappels sur les années antérieures est prévu à hauteur de 10 M€ pour 2008).
 
 ###### Recouvrement des rôles
 
 Le calcul des recouvrements pour 2008 tient compte :
 
-♦ des résultats de la première émission effectuée en 2007, des émissions prévisibles pour la deuxième émission 2007 ainsi que de celles prévisibles en 2008, et plus particulièrement de la part des émissions au titre des revenus perçus en 2007 dont la date limite de paiement interviendra avant la fin de l’année 2008. Les émissions majorables dans l’année représentent près de 98,6 % pour l’ensemble des rôles émis en 2008 sur titres courants et antérieurs,
+- des résultats de la première émission effectuée en 2007, des émissions prévisibles pour la deuxième émission 2007 ainsi que de celles prévisibles en 2008, et plus particulièrement de la part des émissions au titre des revenus perçus en 2007 dont la date limite de paiement interviendra avant la fin de l’année 2008. Les émissions majorables dans l’année représentent près de 98,6 % pour l’ensemble des rôles émis en 2008 sur titres courants et antérieurs,
 
-♦ d’un ensemble de taux de recouvrement estimés notamment à partir des taux constatés dans le passé :
+- d’un ensemble de taux de recouvrement estimés notamment à partir des taux constatés dans le passé :
 
 - sur l’ensemble des rôles émis et majorables en 2008 au titre des revenus de 2007, 2006 et antérieurs (94,7 %) ;
 
@@ -415,45 +415,45 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits -979 000
 
-♦ Actualisation du barème de l’impôt sur le revenu 2007 : indexation des tranches de revenus et des seuils à 1,3% Modification des articles 197 et 196 B du CGI. Partie imputation. -856 000
+- Actualisation du barème de l’impôt sur le revenu 2007 : indexation des tranches de revenus et des seuils à 1,3% Modification des articles 197 et 196 B du CGI. Partie imputation. -856 000
 
 -85 000
 
-♦ Revalorisation à 1,3% des seuils et limites de la prime pour l’emploi Modification de l’article 200 sexies du CGI. Partie imputation.
+- Revalorisation à 1,3% des seuils et limites de la prime pour l’emploi Modification de l’article 200 sexies du CGI. Partie imputation.
 
-♦ Reconduction de la réduction d’impôt télédéclaration avec limitation aux seuls primo-accédants. Modification de l’article 199 novodecies du CGI. Partie imputation.
+- Reconduction de la réduction d’impôt télédéclaration avec limitation aux seuls primo-accédants. Modification de l’article 199 novodecies du CGI. Partie imputation.
 
 -25 000
 
-♦ Modification du crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale créé par la loi dite TEPA. Taux du crédit porté de 20% à 40% pour les intérêts payés au titre de la première annuité de remboursement. Partie imputée. Modification de l’article 200 quaterdecies du CGI.
+- Modification du crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale créé par la loi dite TEPA. Taux du crédit porté de 20% à 40% pour les intérêts payés au titre de la première annuité de remboursement. Partie imputée. Modification de l’article 200 quaterdecies du CGI.
 
 -150 000
 
-♦ Aménagement du régime fiscal et social des dividendes perçus par les particuliers. Option pour la taxation des dividendes à un prélèvement forfaitaire libératoire de 16% sauf si le contribuable détient, avec les membres ed sa famille, plus de 25% du capital de la société distributrice. Suppression de la déduction des frais et charge (frais de garde notamment) et relèvement corrélatif de 1.525 euros à 1.600 euros (C, V ou D) et de 3.050 euros à 3.200 euros (mariés ou pacsés). Création de l’article 117 quater du CGI.
+- Aménagement du régime fiscal et social des dividendes perçus par les particuliers. Option pour la taxation des dividendes à un prélèvement forfaitaire libératoire de 16% sauf si le contribuable détient, avec les membres ed sa famille, plus de 25% du capital de la société distributrice. Suppression de la déduction des frais et charge (frais de garde notamment) et relèvement corrélatif de 1.525 euros à 1.600 euros (C, V ou D) et de 3.050 euros à 3.200 euros (mariés ou pacsés). Création de l’article 117 quater du CGI.
 
 600 000
 
-♦ Exonération en matière d’impôt sur le revenu des heures supplémentaires, des heures complémentaires et des IHTS. Partie imputée. Création de l’article 81 quater du CGI. (article 1 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
+- Exonération en matière d’impôt sur le revenu des heures supplémentaires, des heures complémentaires et des IHTS. Partie imputée. Création de l’article 81 quater du CGI. (article 1 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
 
 -400 000
 
 -40 000
 
-♦ Exonération des salaires perçus par les jeunes de moins de 25 ans. Partie imputée. Modification du 36° de l’article 81 du CGI. (article 4 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
+- Exonération des salaires perçus par les jeunes de moins de 25 ans. Partie imputée. Modification du 36° de l’article 81 du CGI. (article 4 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
 
-♦ Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale. Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3 750 € pour une personne célibataire, veuve ou divorcée et de 7 500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3 750 € est porté à 7 500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7 500 € est porté à 15 000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Partie imputée. Création de l’article 200 quaterdecies du CGI. (article 5 de la loi en faveur du travail,de l’emploi et du pouvoir d’achat
+- Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale. Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3 750 € pour une personne célibataire, veuve ou divorcée et de 7 500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3 750 € est porté à 7 500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7 500 € est porté à 15 000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Partie imputée. Création de l’article 200 quaterdecies du CGI. (article 5 de la loi en faveur du travail,de l’emploi et du pouvoir d’achat
 
 -150 000
 
-♦ Incidence de la création de la réduction d’impôt en matière d’ISF en faveur des investissements dans les PME sur la réduction d’impôt sur le revenu dite Madelin. Partie imputée. Incidence sur le coût de l’article 199 terdecies-0 A du CGI. (article 16 de la loi en faveur du travail, de l’empmoi et du pouvoir d’achat) Création du V de l’article 885-0 V bis du CGI"
+- Incidence de la création de la réduction d’impôt en matière d’ISF en faveur des investissements dans les PME sur la réduction d’impôt sur le revenu dite Madelin. Partie imputée. Incidence sur le coût de l’article 199 terdecies-0 A du CGI. (article 16 de la loi en faveur du travail, de l’empmoi et du pouvoir d’achat) Création du V de l’article 885-0 V bis du CGI"
 
-♦ Incidence de la création de la réduction d’impôt en matière d’ISF sur la réduction d’impôt sur le revenu au titre des dons prévue à l’article 200 du CGI. Partie imputée. Création du III de l’article 885-0 V bis A du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
+- Incidence de la création de la réduction d’impôt en matière d’ISF sur la réduction d’impôt sur le revenu au titre des dons prévue à l’article 200 du CGI. Partie imputée. Création du III de l’article 885-0 V bis A du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
 
 -1 000
 
-♦ Réduction d’impôt mécénat en faveur des entreprises. Elargissement du champ de la réduction aux dons et versements effectués au profit de fondations universitaires et de fondations partenariales. Modification a du 1 de l’article 238 bis du CGI. Incidence pour les entreprises individuelles. (article 29-2°de la loi relative aux libertés et responsabilités des universités)
+- Réduction d’impôt mécénat en faveur des entreprises. Elargissement du champ de la réduction aux dons et versements effectués au profit de fondations universitaires et de fondations partenariales. Modification a du 1 de l’article 238 bis du CGI. Incidence pour les entreprises individuelles. (article 29-2°de la loi relative aux libertés et responsabilités des universités)
 
-♦ Extension du champ d’application du crédit d’impôt ""emploi d’un salarié à domicile"" à l’ensemble des -2 000 dépenses mentionnées à l’article 129-35 du code du travail (dépenses jusqu’alors éligibles à la réduction d’impôt) supportées par un contribuable exerçant une activité professionnelle ou inscrit sur la liste des demandeurs d’emplois durant au moins 3 mois au cours de l’année du paiement des dépenses pour un célibataire/veuf/divorcé ou satisfaisant toutes 2 à l’une ou l’autre des conditions précédentes pour les personnes mariées/pacsées soumises à une imposition commune et ce quel que soit le mode de paiement utilisé par le contribuable (c’est-à-dire suppression de l’obligation de paiement à l’aide du CESU). Modification de l’article 199 sexdecies du CGI. Partie imputée. (article 60 de la Loi instituant le droit opposable au logement et portant diverses mesures de cohésion sociale)
+- Extension du champ d’application du crédit d’impôt ""emploi d’un salarié à domicile"" à l’ensemble des -2 000 dépenses mentionnées à l’article 129-35 du code du travail (dépenses jusqu’alors éligibles à la réduction d’impôt) supportées par un contribuable exerçant une activité professionnelle ou inscrit sur la liste des demandeurs d’emplois durant au moins 3 mois au cours de l’année du paiement des dépenses pour un célibataire/veuf/divorcé ou satisfaisant toutes 2 à l’une ou l’autre des conditions précédentes pour les personnes mariées/pacsées soumises à une imposition commune et ce quel que soit le mode de paiement utilisé par le contribuable (c’est-à-dire suppression de l’obligation de paiement à l’aide du CESU). Modification de l’article 199 sexdecies du CGI. Partie imputée. (article 60 de la Loi instituant le droit opposable au logement et portant diverses mesures de cohésion sociale)
 
 [^30]: 30 000
 
@@ -468,117 +468,117 @@ Aménagement des droits -979 000
 | --- | --- |
 | Autres facteurs de variation ayant une incidence en 2008 | -423 500 |
 | Mesures de la loi de finances pour 2007 |  |
-| ♦ Abrogation la déduction des pertes en capital subies par les créateurs d’entreprises. Suppression de l’article 163 octodecies A du CGI. (article 59.III) | 5 000 |
-| ♦ Renforcement de la réduction d’impôt sur le revenu accordée au titre des souscriptions au capital de PME (dite RI ""Madelin"") : prorogation du dispositif qui expire au 31/12/2006 jusqu’au 31/12/2010, mise en conformité du dispositif au droit communautaire, autorisation du report de la fraction excédentaire des versements sur quatre ans au lieu de trois ans, recentrage de la réduction d’impôt sur les PME ""opérationnelles"" avec la réintroduction d’une condition liée à l’activité des entreprises bénéficiaires des souscriptions et la prise en compte des investissements réalisés dans ces entreprises au travers d’une société interposée à hauteur des participations détenues dans les entreprises éligibles. Modification de l’article 199 terdecies-0 A du CGI. (article 59.IV) | -170 000 |
-| ♦ Relèvement du seuil de cession des plus-values de cession de valeurs mobilières de 15.000 à 20.000 euros. Modification premier alinéa du 1 du I article 150-0 A du CGI. (article 61) | -20 000 |
-| ♦ Mutualisation pour les couples mariés ou pacsés des droits à déduction des cotisations d’épargne retraite. Modification du a du 2 du I de l’article 163 quatervicies du CGI. (article 62) | -10 000 |
-| ♦ Instauration d’une réduction d’impôt égale à 50 % des souscriptions en numéraire de parts de fonds d’investissement de proximité dont l’actif est constitué à au moins 60 % de participations dans des sociétés exerçant leurs activités principalement en Corse. Modification de la réduction d’impôt FIP. Création du VI ter de l’article 199 terdecies-0 A du CGI. (article 76) | -1 000 |
+| Abrogation la déduction des pertes en capital subies par les créateurs d’entreprises. Suppression de l’article 163 octodecies A du CGI. (article 59.III) | 5 000 |
+| Renforcement de la réduction d’impôt sur le revenu accordée au titre des souscriptions au capital de PME (dite RI ""Madelin"") : prorogation du dispositif qui expire au 31/12/2006 jusqu’au 31/12/2010, mise en conformité du dispositif au droit communautaire, autorisation du report de la fraction excédentaire des versements sur quatre ans au lieu de trois ans, recentrage de la réduction d’impôt sur les PME ""opérationnelles"" avec la réintroduction d’une condition liée à l’activité des entreprises bénéficiaires des souscriptions et la prise en compte des investissements réalisés dans ces entreprises au travers d’une société interposée à hauteur des participations détenues dans les entreprises éligibles. Modification de l’article 199 terdecies-0 A du CGI. (article 59.IV) | -170 000 |
+| Relèvement du seuil de cession des plus-values de cession de valeurs mobilières de 15.000 à 20.000 euros. Modification premier alinéa du 1 du I article 150-0 A du CGI. (article 61) | -20 000 |
+| Mutualisation pour les couples mariés ou pacsés des droits à déduction des cotisations d’épargne retraite. Modification du a du 2 du I de l’article 163 quatervicies du CGI. (article 62) | -10 000 |
+| Instauration d’une réduction d’impôt égale à 50 % des souscriptions en numéraire de parts de fonds d’investissement de proximité dont l’actif est constitué à au moins 60 % de participations dans des sociétés exerçant leurs activités principalement en Corse. Modification de la réduction d’impôt FIP. Création du VI ter de l’article 199 terdecies-0 A du CGI. (article 76) | -1 000 |
 | Mesures de la loi de finances rectificative pour 2006 |  |
-| ♦ Prorogation et aménagement du dispositif de remboursement partiel de la TIPP et de la TICGN en faveur des agriculteurs. Modification des articles 265 1 et 266 quinquies du code des douanes. Déductibilité en matière d’impôt sur le revenu. (article 3) | -9 000 |
-| ♦ Amortissement exceptionnel prévu à l’articles 39 AC du CGI. 1) Extension, de l’amortissement aux véhicules fonctionnant au super éthanol E85. 2) Prorogation du dispositif jusqu’en 2010. (article 27.I) | -1 000 |
-| ♦ Aménagement du crédit d’impôt pour l’acquisition ou la location de certains véhicules automobiles. Application progressive de la condition d’émission de CO2 (émission maximale de 200 grammes en 2006, 160 grammes en 2007 et 140 grammes à compter de 2008 pour bénéficier du crédit). Partie imputée sur l’impôt sur le revenu. Modification des I 1 et I 2 de l’article 200 quinquies du CGI. (article 29) | 4 000 |
-| ♦ Création du livret de développement durable (qui remplace le CODEVI). Le plafond de ce livret est porté, par voie de décret (décret 2007-161 du 06 février 2007), de 4.600 euros à 6.000 euros. Modification du 9° quater de l’article 157 du CGI. (article 30) | -15 000 |
-| ♦ Création d’un amortissement exceptionnel sur 24 mois pour les investissements en matière d’hygiène, de sécurité, d’insonorisation, de protection contre l’incendie, de lutte contre le tabagisme ou d’amélioration de l’accessibilité des personnes handicapées réalisés par les entreprises du secteur des hôtels, cafés et restaurants. Dispositif placé sous l’encadrement ""de minimis"". Le dispositif concerne les immobilisations créées ou acquises entre le 15 novembre 2006 et le 31 décembre 2009. Incidence en matière d’impôt sur le revenu. Création de l’article 39 AK du CGI. (article 63.I) | -7 000 |
-| ♦ Création d’un crédit d’impôt modernisation en faveur des maîtres restaurateurs égal à 50% des dépenses de modernisation (dépenses permettant d’appliquer les normes d’aménagement et de fonctionnement). Dispositif soumis à un plafonnement limitant les dépenses éligibles à 30.000 euros par période triennale et placé sous l’encadrement ""de minimis"". Création de l’article 244 quater Q du CGI (définition du crédit d’impôt) et des articles 199 ter P et 220 U du CGI (utilisation du crédit). Partie imputée sur l’impôt sur le revenu. (article 63.III à VII) | -3 000 |
-| ♦ Extension du dispositif d’étalement des revenus exceptionnels aux aides attribuées en 2007 à un exploitant agricole au titre du régime des droits à paiement unique (DPU), l’étalement étant effectué sur option, sur l’exercice de réalisation et les six exercices suivants. Création du c du 2 de l’article 75-0 A du CGI. (aeticle 67.I) | -140 000 |
-| ♦ Transformation de la réduction d’impôt pour emploi d’un salarié à domicile en crédit d’impôt pour les contribuables qui exercent une activité professionnelle et qui paient leurs dépenses définies à l’article D 139-35 alinéas 4° et 5° du code du travail (garde d’enfants à domicile et soutien scolaire et cours à domicile) par des CESU. S’agissant de personnes mariées ou pacsées, il est nécessaire que toutes deux exercent une activité professionnelle au cours de l’année de paiement des dépenses pour bénéficier du crédit, cette condition n’étant évidemment pas nécessaire pour la réduction. Réécriture de l’article 199 sexdecies du CGI. (article 70) | -2 000 |
-| ♦ Instauration d’une réduction d’impôt sur le revenu de 25% pour l’acquisition, entre le 1er janvier 2007 et le 31 décembre 2010, d’un logement faisant partie d’une résidence hôtelière à vocation sociale (RHVS). La réduction est calculée sur le prix de revient du logement (dans la limite de 50 000 euros pour un célibataire, 100 000 euros pour un couple) acquis neuf, en état futur d’achèvement ou à rénover. La réduction est répartie sur six années au maximum. Pour bénéficier de la réduction, le propriétaire doit s’engager à louer le logement nu pendant au moins neuf ans à l’exploitant de la RHVS. Création de l’article 199 decies I du CGI. (article 71) | -15 000 |
-| ♦ Crédit d’impôt dit ""pénurique"": augmentation de 1000 euros à 1500 euros du crédit d’impôt attribué aux jeunes qui prennent un emploi dans un secteur en pénurie de main-d’oeuvre si le revenu de référence n’excède pas 10 060 euros et au delà de ce montant augmentation du taux de 50% à 75% pour la différence entre 12 060 euros et le montant précité. Partie imputée sur l’impôt sur le revenu. Modification du premier alinéa du II de l’article 200 decies du CGI. (article 73) | -3 000 |
-| ♦ Crédit d’impôt recherche : Rehaussement du plafond du crédit de 10 000 000 euros à 16 000 000 euros au titre des dépenses exposées à compter du 1er janvier 2007. Imputation en matière d’impôt sur le revenu. Modification de l’article 244 quater B du CGI. (article 91 I et II) | -500 |
-| ♦ Création d’un crédit d’impôt en faveur des entreprises exerçant l’activité de débitants de tabac (relevant d’un régime réel) égal à 25 % des dépenses portant sur la rénovation des linéaires, la rénovation des vitrines ou l’acquisition de terminaux informatiques. Les dépenses ouvrant droit au crédit sont prises en compte pour le calcul du crédit d’impôt dans la limite de 10.000 euros au titre des exercices ouverts entre le 1er janvier 2007 et le 31 décembre 2009 (dépenses engagées entre le 15/12/2006 et le 31/12/2009). Imputation en matière d’impôt sur le revenu. Créations des articles 244 quater R du CGI (définition du crédit) et 199 ter Q et 220 V du CGI (utilisation du crédit). (article 92) | -1 000 |
+| Prorogation et aménagement du dispositif de remboursement partiel de la TIPP et de la TICGN en faveur des agriculteurs. Modification des articles 265 1 et 266 quinquies du code des douanes. Déductibilité en matière d’impôt sur le revenu. (article 3) | -9 000 |
+| Amortissement exceptionnel prévu à l’articles 39 AC du CGI. 1) Extension, de l’amortissement aux véhicules fonctionnant au super éthanol E85. 2) Prorogation du dispositif jusqu’en 2010. (article 27.I) | -1 000 |
+| Aménagement du crédit d’impôt pour l’acquisition ou la location de certains véhicules automobiles. Application progressive de la condition d’émission de CO2 (émission maximale de 200 grammes en 2006, 160 grammes en 2007 et 140 grammes à compter de 2008 pour bénéficier du crédit). Partie imputée sur l’impôt sur le revenu. Modification des I 1 et I 2 de l’article 200 quinquies du CGI. (article 29) | 4 000 |
+| Création du livret de développement durable (qui remplace le CODEVI). Le plafond de ce livret est porté, par voie de décret (décret 2007-161 du 06 février 2007), de 4.600 euros à 6.000 euros. Modification du 9° quater de l’article 157 du CGI. (article 30) | -15 000 |
+| Création d’un amortissement exceptionnel sur 24 mois pour les investissements en matière d’hygiène, de sécurité, d’insonorisation, de protection contre l’incendie, de lutte contre le tabagisme ou d’amélioration de l’accessibilité des personnes handicapées réalisés par les entreprises du secteur des hôtels, cafés et restaurants. Dispositif placé sous l’encadrement ""de minimis"". Le dispositif concerne les immobilisations créées ou acquises entre le 15 novembre 2006 et le 31 décembre 2009. Incidence en matière d’impôt sur le revenu. Création de l’article 39 AK du CGI. (article 63.I) | -7 000 |
+| Création d’un crédit d’impôt modernisation en faveur des maîtres restaurateurs égal à 50% des dépenses de modernisation (dépenses permettant d’appliquer les normes d’aménagement et de fonctionnement). Dispositif soumis à un plafonnement limitant les dépenses éligibles à 30.000 euros par période triennale et placé sous l’encadrement ""de minimis"". Création de l’article 244 quater Q du CGI (définition du crédit d’impôt) et des articles 199 ter P et 220 U du CGI (utilisation du crédit). Partie imputée sur l’impôt sur le revenu. (article 63.III à VII) | -3 000 |
+| Extension du dispositif d’étalement des revenus exceptionnels aux aides attribuées en 2007 à un exploitant agricole au titre du régime des droits à paiement unique (DPU), l’étalement étant effectué sur option, sur l’exercice de réalisation et les six exercices suivants. Création du c du 2 de l’article 75-0 A du CGI. (aeticle 67.I) | -140 000 |
+| Transformation de la réduction d’impôt pour emploi d’un salarié à domicile en crédit d’impôt pour les contribuables qui exercent une activité professionnelle et qui paient leurs dépenses définies à l’article D 139-35 alinéas 4° et 5° du code du travail (garde d’enfants à domicile et soutien scolaire et cours à domicile) par des CESU. S’agissant de personnes mariées ou pacsées, il est nécessaire que toutes deux exercent une activité professionnelle au cours de l’année de paiement des dépenses pour bénéficier du crédit, cette condition n’étant évidemment pas nécessaire pour la réduction. Réécriture de l’article 199 sexdecies du CGI. (article 70) | -2 000 |
+| Instauration d’une réduction d’impôt sur le revenu de 25% pour l’acquisition, entre le 1er janvier 2007 et le 31 décembre 2010, d’un logement faisant partie d’une résidence hôtelière à vocation sociale (RHVS). La réduction est calculée sur le prix de revient du logement (dans la limite de 50 000 euros pour un célibataire, 100 000 euros pour un couple) acquis neuf, en état futur d’achèvement ou à rénover. La réduction est répartie sur six années au maximum. Pour bénéficier de la réduction, le propriétaire doit s’engager à louer le logement nu pendant au moins neuf ans à l’exploitant de la RHVS. Création de l’article 199 decies I du CGI. (article 71) | -15 000 |
+| Crédit d’impôt dit ""pénurique"": augmentation de 1000 euros à 1500 euros du crédit d’impôt attribué aux jeunes qui prennent un emploi dans un secteur en pénurie de main-d’oeuvre si le revenu de référence n’excède pas 10 060 euros et au delà de ce montant augmentation du taux de 50% à 75% pour la différence entre 12 060 euros et le montant précité. Partie imputée sur l’impôt sur le revenu. Modification du premier alinéa du II de l’article 200 decies du CGI. (article 73) | -3 000 |
+| Crédit d’impôt recherche : Rehaussement du plafond du crédit de 10 000 000 euros à 16 000 000 euros au titre des dépenses exposées à compter du 1er janvier 2007. Imputation en matière d’impôt sur le revenu. Modification de l’article 244 quater B du CGI. (article 91 I et II) | -500 |
+| Création d’un crédit d’impôt en faveur des entreprises exerçant l’activité de débitants de tabac (relevant d’un régime réel) égal à 25 % des dépenses portant sur la rénovation des linéaires, la rénovation des vitrines ou l’acquisition de terminaux informatiques. Les dépenses ouvrant droit au crédit sont prises en compte pour le calcul du crédit d’impôt dans la limite de 10.000 euros au titre des exercices ouverts entre le 1er janvier 2007 et le 31 décembre 2009 (dépenses engagées entre le 15/12/2006 et le 31/12/2009). Imputation en matière d’impôt sur le revenu. Créations des articles 244 quater R du CGI (définition du crédit) et 199 ter Q et 220 V du CGI (utilisation du crédit). (article 92) | -1 000 |
 | Mesures de la loi de Financement de la Sécurité Sociale pour 2007 |  |
-| ♦ Exonération dans la limite de quatre fois le plafond de la sécurité sociale des indemnités de départ volontaire versées aux salariés - ayant retrouvé un emploi stable ou créé ou repris une entreprise - dans le cadre d’un accord de gestion prévisionnelle des emplois et des compétences. (article 16) | -5 000 |
-| ♦ Généralisation du prélèvement à la source des contributions sociales effectué par les organismes financiers. Anticipation d’un an du recouvrement des prélèvements sociaux (CSG, CRDS, prélèvement social et contributions additionnelle) sur les RCM assimilés à des revenus du patrimoine pour la perception de la CSG. Coût ponctuel en IR au regard de la déductibilité partielle de la CSG. (article 20) | -10 000 |
+| Exonération dans la limite de quatre fois le plafond de la sécurité sociale des indemnités de départ volontaire versées aux salariés - ayant retrouvé un emploi stable ou créé ou repris une entreprise - dans le cadre d’un accord de gestion prévisionnelle des emplois et des compétences. (article 16) | -5 000 |
+| Généralisation du prélèvement à la source des contributions sociales effectué par les organismes financiers. Anticipation d’un an du recouvrement des prélèvements sociaux (CSG, CRDS, prélèvement social et contributions additionnelle) sur les RCM assimilés à des revenus du patrimoine pour la perception de la CSG. Coût ponctuel en IR au regard de la déductibilité partielle de la CSG. (article 20) | -10 000 |
 | Mesures de la loi sur l’eau et les milieux aquatiques |  |
-| ♦ Création d’un crédit d’impôt en faveur des contribuables installant à leur domicile un système de récupération et de traitement des eaux pluviales. Partie imputée sur l’impôt sur le revenu. Création du e du 1 de l’article 200 quater du code général des impôts. (article 49) | -10 000 |
+| Création d’un crédit d’impôt en faveur des contribuables installant à leur domicile un système de récupération et de traitement des eaux pluviales. Partie imputée sur l’impôt sur le revenu. Création du e du 1 de l’article 200 quater du code général des impôts. (article 49) | -10 000 |
 | Mesures de la loi pour le développement de la participation et de l’actionnariat salarié |  |
-| ♦ Déductibilité à l’impôt sur le revenu (BIC ou BNC) dans la limite d’un plafond égal à la moitié du plafond annuel moyen retenu pour le calcul des cotisations de sécurité sociale des sommes perçues par les travailleurs non salariés au titre de l’intéressement lorsque cet intéressement est versé sur un PEE. L’extension du champ d’application des accords d’intéressement aux travailleurs non salariés a été prévue par la loi du 26 juillet 2005 pour la confiance et la modernisation de l’économie. (article 6) | -10 000 |
-| ♦ Extension du périmètre de la participation aux entreprises exonérées d’impôt sur les sociétés en ajoutant, au calcul du bénéfice servant de référence, les bénéfices exonérés en application des dispositions des articles 44 sexies, 44 sexies A, 44 octies, 44 octies A, 44 undecies, 208 C et 217 bis du Code Général des Impôts. Exonération en matière d’impôt sur le revenu pour le bénéficiaire. (article 10.I.1°c) | -10 000 |
-| ♦ Indexation du plafond de l’abondement que l’employeur peut verser sur un PEE. Antérieurement 2 plafonds fixes de 2300 € et 4600€, dorénavant deux plafonds indexés de 8% et 16% du plafond de la sécurité sociale. Exonération en matière d’impôt sur le revenu pour le bénéficiaire. (article 19) | -5 000 |
-| ♦ Indexation du plafond de l’abondement que l’employeur peut verser sur un PEE. Antérieurement 2 plafonds fixes de 2300 € et 4600€, dorénavant deux plafonds indexés de 8% et 16% du plafond de la sécurité sociale. Déductibilité en matière d’impôt sur le revenu pour l’employeur (BIC notamment). (article 19) | -1 000 |
-| ♦ Création du chèque transport (50% de l’abonnement au transport collectif ou chèque essence de 100€). Exonération en matière d’impôt sur le revenu. Création du b du 19° ter de l’article 81 du code général des impôts. (article 70) | -10 000 |
+| Déductibilité à l’impôt sur le revenu (BIC ou BNC) dans la limite d’un plafond égal à la moitié du plafond annuel moyen retenu pour le calcul des cotisations de sécurité sociale des sommes perçues par les travailleurs non salariés au titre de l’intéressement lorsque cet intéressement est versé sur un PEE. L’extension du champ d’application des accords d’intéressement aux travailleurs non salariés a été prévue par la loi du 26 juillet 2005 pour la confiance et la modernisation de l’économie. (article 6) | -10 000 |
+| Extension du périmètre de la participation aux entreprises exonérées d’impôt sur les sociétés en ajoutant, au calcul du bénéfice servant de référence, les bénéfices exonérés en application des dispositions des articles 44 sexies, 44 sexies A, 44 octies, 44 octies A, 44 undecies, 208 C et 217 bis du Code Général des Impôts. Exonération en matière d’impôt sur le revenu pour le bénéficiaire. (article 10.I.1°c) | -10 000 |
+| Indexation du plafond de l’abondement que l’employeur peut verser sur un PEE. Antérieurement 2 plafonds fixes de 2300 € et 4600€, dorénavant deux plafonds indexés de 8% et 16% du plafond de la sécurité sociale. Exonération en matière d’impôt sur le revenu pour le bénéficiaire. (article 19) | -5 000 |
+| Indexation du plafond de l’abondement que l’employeur peut verser sur un PEE. Antérieurement 2 plafonds fixes de 2300 € et 4600€, dorénavant deux plafonds indexés de 8% et 16% du plafond de la sécurité sociale. Déductibilité en matière d’impôt sur le revenu pour l’employeur (BIC notamment). (article 19) | -1 000 |
+| Création du chèque transport (50% de l’abonnement au transport collectif ou chèque essence de 100€). Exonération en matière d’impôt sur le revenu. Création du b du 19° ter de l’article 81 du code général des impôts. (article 70) | -10 000 |
 | Mesures de la loi portant diverses dispositions relatives aux arbitres |  |
-| ♦ Régime fiscal applicable aux indemnités perçues par les arbitres et les juges au titre de leur activité arbitrale. (article 2) | -15 000 |
+| Régime fiscal applicable aux indemnités perçues par les arbitres et les juges au titre de leur activité arbitrale. (article 2) | -15 000 |
 | Mesures de la loi relative à l’immigration et l’intégration |  |
-| ♦ Déduction du revenu net global dans la limite de 25% du revenu et de 20.000 euros par personne des sommes versées annuellement sur un compte épargne codéveloppement. (article 1) | -10 000 |
+| Déduction du revenu net global dans la limite de 25% du revenu et de 20.000 euros par personne des sommes versées annuellement sur un compte épargne codéveloppement. (article 1) | -10 000 |
 | Mesures de la loi portant engagement national pour le logement |  |
-| ♦ Suppression du dispositif "Besson ancien" et octroi d’une déduction forfaitaire de 30% (45% si le logement bénéficie de l’APL) sur les revenus des logements donnés en location dans le cadre d’une convention ANAH sans travaux. (article 39) | 5 000 |
-| ♦ Déduction temporaire de 30% des revenus des logements ayant donné lieu au paiement de la taxe sur les logements vacants l’année qui précède celle de la conclusion du bail (si conclu entre le 1/01/2006 et le 31/12/2007). (article 46) | -5 000 |
+| Suppression du dispositif "Besson ancien" et octroi d’une déduction forfaitaire de 30% (45% si le logement bénéficie de l’APL) sur les revenus des logements donnés en location dans le cadre d’une convention ANAH sans travaux. (article 39) | 5 000 |
+| Déduction temporaire de 30% des revenus des logements ayant donné lieu au paiement de la taxe sur les logements vacants l’année qui précède celle de la conclusion du bail (si conclu entre le 1/01/2006 et le 31/12/2007). (article 46) | -5 000 |
 | Mesures de la loi pour l’égalité des chances |  |
-| ♦ A compter de 2006, le taux de la taxe d’apprentissage est porté de 0,5% à 0,6% pour les entreprises d’au moins 250 salariés dont le nombre moyen annuel de jeunes de moins de 26 ans sous contrat de professionnalisation ou d’apprentissage est inférieur à un certain seuil (1% de l’effectif en 2006). Article 225 du CGI. (article 16) | -8 000 |
-| ♦ Extension du régime d’allègement d’impôt sur les bénéfices prévu à l’article 44 octies du CGI, aux entreprises implantées dans les 15 nouvelles ZFU instituées à partir du 1er janvier 2006 ainsi qu’aux entreprises qui s’implanteront dans ces zones jusqu’au 31 décembre 2011 et prorogation des dispositifs d’exonération pour les premières générations de ZFU. Article 44 octies A du CGI. (article 29) | -3 000 |
+| A compter de 2006, le taux de la taxe d’apprentissage est porté de 0,5% à 0,6% pour les entreprises d’au moins 250 salariés dont le nombre moyen annuel de jeunes de moins de 26 ans sous contrat de professionnalisation ou d’apprentissage est inférieur à un certain seuil (1% de l’effectif en 2006). Article 225 du CGI. (article 16) | -8 000 |
+| Extension du régime d’allègement d’impôt sur les bénéfices prévu à l’article 44 octies du CGI, aux entreprises implantées dans les 15 nouvelles ZFU instituées à partir du 1er janvier 2006 ainsi qu’aux entreprises qui s’implanteront dans ces zones jusqu’au 31 décembre 2011 et prorogation des dispositifs d’exonération pour les premières générations de ZFU. Article 44 octies A du CGI. (article 29) | -3 000 |
 | Mesures de la loi pour le retour à l’emploi et sur les droits et les devoirs des bénéficiares des minima sociaux |  |
-| ♦ Création d’une prime forfaitaire pour les titulaires de l’ASS. Produit qui correspondrait à la taxation de la prime. (article 3) | 5 000 |
-| ♦ Création d’une prime forfaitaire pour les titulaires du RMI. Produit qui correspondrait à la taxation de la prime. (article 4) | 15 000 |
-| ♦ Création d’une prime forfaitaire pour les titulaires de l’API. Produit qui correspondrait à la taxation de la prime. (article 5) | 1 000 |
-| ♦ Exonération d’impôt sur le revenu des primes de reprise d’activité (150 euros par mois) versées aux anciens titulaires du RMI, de l’ASS et de l’API. (article 6.II) | -20 000 |
-| ♦ Exonération d’impôt sur le revenu de la prime de retour à l’emploi (1 000 euros). (article 6.I) | -5 000 |
+| Création d’une prime forfaitaire pour les titulaires de l’ASS. Produit qui correspondrait à la taxation de la prime. (article 3) | 5 000 |
+| Création d’une prime forfaitaire pour les titulaires du RMI. Produit qui correspondrait à la taxation de la prime. (article 4) | 15 000 |
+| Création d’une prime forfaitaire pour les titulaires de l’API. Produit qui correspondrait à la taxation de la prime. (article 5) | 1 000 |
+| Exonération d’impôt sur le revenu des primes de reprise d’activité (150 euros par mois) versées aux anciens titulaires du RMI, de l’ASS et de l’API. (article 6.II) | -20 000 |
+| Exonération d’impôt sur le revenu de la prime de retour à l’emploi (1 000 euros). (article 6.I) | -5 000 |
 | Mesures de la loi d’orientation agricole |  |
-| ♦ Plan crédit-transmission : Réduction d’impôt pour les agriculteurs acceptant le paiement différé de leur exploitation à l’occasion de la cession de leur exploitation à un jeune agriculteur (vente de l’ensemble des éléments de l’actif affectés à l’exercice de l’activité agricole, d’une branche complète d’activité ou de l’intégralité des parts d’un groupement ou d’une société agricole dans lequel l’activité est exercée). Création de l’article 199 vicies A du CGI. (article 16) | -1 000 |
+| Plan crédit-transmission : Réduction d’impôt pour les agriculteurs acceptant le paiement différé de leur exploitation à l’occasion de la cession de leur exploitation à un jeune agriculteur (vente de l’ensemble des éléments de l’actif affectés à l’exercice de l’activité agricole, d’une branche complète d’activité ou de l’intégralité des parts d’un groupement ou d’une société agricole dans lequel l’activité est exercée). Création de l’article 199 vicies A du CGI. (article 16) | -1 000 |
 | Mesures de la loi de finances pour 2006 |  |
-| ♦ BA : Pérennisation de l’abattement de 50% réservé aux jeunes agriculteurs bénéficiant des prêts à moyen terme spéciaux ou de la dotation d’installation. Article 73 B-I du CGI. (article 3) | -2 000 |
-| ♦ Allègement des revenus fonciers suite à mobilité professionnelle. (article 12) | -5 000 |
-| ♦ Renforcement du caractère incitatif du crédit d’impôt recherche. Partie IR imputation. (article 22) | 1 000 |
-| ♦ Supplément de CSG déductible due à la suppression de la déduction forfaitaire en matière de revenus fonciers. (article 76) | -36 000 |
-| ♦ Création de l’article 200 terdecies du CGI : Instauration d’un crédit d’impôt de 25% sur les intérêts d’emprunt de prêts contractés par des étudiants de 25 ans au plus en vue de financer leurs études supérieures. Partie imputation. (article 80) | -4 000 |
-| ♦ Prorogation de la période d’application des RI FIP et FCPI jusqu’au 31/12/2010 et aménagement du dispositif des SUIR. (article 81) | -190 000 |
-| ♦ Aménagement du crédit d’impôt pour dépenses d’équipement de l’habitation principale en vue de l’amélioration de la performance énergétique des logements (Article 200 quater. Partie imputation. (article 83) | -170 000 |
-| ♦ Réforme de la taxe professionnelle. Impact IR. (article 85) | -30 000 |
-| ♦ Barème de l’IR : à compter des revenus 2006, diminution du nombre de tranches, intégration de l’abattement de 20% et mécanisme de correction pour les revenus ne bénéficiant pas de l’abattement de 20%. Partie imputation. (article 75 et 76) | -1 000 |
-| ♦ Suppression de la taxe différentielle sur les véhicules terrestres à moteur compensée par une modification du tarif et du champ d’application de la taxe sur les véhicules de sociétés. Impact IR. (article 14) | -1 000 |
+| BA : Pérennisation de l’abattement de 50% réservé aux jeunes agriculteurs bénéficiant des prêts à moyen terme spéciaux ou de la dotation d’installation. Article 73 B-I du CGI. (article 3) | -2 000 |
+| Allègement des revenus fonciers suite à mobilité professionnelle. (article 12) | -5 000 |
+| Renforcement du caractère incitatif du crédit d’impôt recherche. Partie IR imputation. (article 22) | 1 000 |
+| Supplément de CSG déductible due à la suppression de la déduction forfaitaire en matière de revenus fonciers. (article 76) | -36 000 |
+| Création de l’article 200 terdecies du CGI : Instauration d’un crédit d’impôt de 25% sur les intérêts d’emprunt de prêts contractés par des étudiants de 25 ans au plus en vue de financer leurs études supérieures. Partie imputation. (article 80) | -4 000 |
+| Prorogation de la période d’application des RI FIP et FCPI jusqu’au 31/12/2010 et aménagement du dispositif des SUIR. (article 81) | -190 000 |
+| Aménagement du crédit d’impôt pour dépenses d’équipement de l’habitation principale en vue de l’amélioration de la performance énergétique des logements (Article 200 quater. Partie imputation. (article 83) | -170 000 |
+| Réforme de la taxe professionnelle. Impact IR. (article 85) | -30 000 |
+| Barème de l’IR : à compter des revenus 2006, diminution du nombre de tranches, intégration de l’abattement de 20% et mécanisme de correction pour les revenus ne bénéficiant pas de l’abattement de 20%. Partie imputation. (article 75 et 76) | -1 000 |
+| Suppression de la taxe différentielle sur les véhicules terrestres à moteur compensée par une modification du tarif et du champ d’application de la taxe sur les véhicules de sociétés. Impact IR. (article 14) | -1 000 |
 | Mesures de la loi de Financement de la Sécurité Sociale pour 2006 |  |
-| ♦ Conséquence de la taxation à la CSG et à la CRDS des intérêts des PEL de plus de dix ans : Déductibilité partielle de la CSG sur les intérêts des PEL de plus de douze ans taxés à l’IR selon le barème. (article 10) | -3 000 |
-| ♦ Création d’un bonus exceptionnel d’un montant maximum de 1.000 € aux salariés dont les entreprises ou les établissements sont couverts par une convention ou un accord professionnel de branche. Exonération en matière d’impôt sur le revenu des bonus placés par les salariés sur des PEE. (article 17) | 2 000 |
-| ♦ Création d’un bonus exceptionnel d’un montant maximum de 1.000 € aux salariés dont les entreprises ou les établissements sont couverts par une convention ou un accord professionnel de branche. Déductibilité du bonus versé à leurs salariés par les entreprises à l’IR. (article 17) | 30 000 |
+| Conséquence de la taxation à la CSG et à la CRDS des intérêts des PEL de plus de dix ans : Déductibilité partielle de la CSG sur les intérêts des PEL de plus de douze ans taxés à l’IR selon le barème. (article 10) | -3 000 |
+| Création d’un bonus exceptionnel d’un montant maximum de 1.000 € aux salariés dont les entreprises ou les établissements sont couverts par une convention ou un accord professionnel de branche. Exonération en matière d’impôt sur le revenu des bonus placés par les salariés sur des PEE. (article 17) | 2 000 |
+| Création d’un bonus exceptionnel d’un montant maximum de 1.000 € aux salariés dont les entreprises ou les établissements sont couverts par une convention ou un accord professionnel de branche. Déductibilité du bonus versé à leurs salariés par les entreprises à l’IR. (article 17) | 30 000 |
 | Mesures de la loi de finances rectificative pour 2005 |  |
-| ♦ Rattachement du revenu exceptionnel d’un exploitant agricole soumis à un régime réel d’imposition par fractions égales, aux résultats de l’exercice de sa réalisation et des six exercices suivants. Suppression de la déduction immédiate des charges correspondant aux stocks agricoles à rotation lente et lissage de la taxation du revenu exceptionnel lié à cette suppression. Incorporation dans le système de taxation général du revenu exceptionnel des indemnités perçues dans le cadre de l’abattage sanitaire lorsqu’elles excèdent la valeur du troupeau. Suppression des articles 72 B, 72 B bis et 75-0 D du CGI. Réécriture de l’article 75-0 A du CGI. (article 49) | 70 000 |
-| ♦ Abattement sur les bénéfices des jeunes artistes de la création. Création du 9 de l’article 93 du CGI. (article 50) | -1 000 |
-| ♦ Exonération des intérêts perçus en rémunération de prêts, d’une durée maximum, consentis au profit d’un enfant, d’un petit-enfant ou d’un arrière-petit-enfant lorsque l’emprunteur utilise les sommes reçues dans les 6 mois de la conclusion du prêt, au financement de l’acquisition d’un immeuble affecté à son habitation principale. Article 157 9 sexies du CGI. (article 69) | -5 000 |
+| Rattachement du revenu exceptionnel d’un exploitant agricole soumis à un régime réel d’imposition par fractions égales, aux résultats de l’exercice de sa réalisation et des six exercices suivants. Suppression de la déduction immédiate des charges correspondant aux stocks agricoles à rotation lente et lissage de la taxation du revenu exceptionnel lié à cette suppression. Incorporation dans le système de taxation général du revenu exceptionnel des indemnités perçues dans le cadre de l’abattage sanitaire lorsqu’elles excèdent la valeur du troupeau. Suppression des articles 72 B, 72 B bis et 75-0 D du CGI. Réécriture de l’article 75-0 A du CGI. (article 49) | 70 000 |
+| Abattement sur les bénéfices des jeunes artistes de la création. Création du 9 de l’article 93 du CGI. (article 50) | -1 000 |
+| Exonération des intérêts perçus en rémunération de prêts, d’une durée maximum, consentis au profit d’un enfant, d’un petit-enfant ou d’un arrière-petit-enfant lorsque l’emprunteur utilise les sommes reçues dans les 6 mois de la conclusion du prêt, au financement de l’acquisition d’un immeuble affecté à son habitation principale. Article 157 9 sexies du CGI. (article 69) | -5 000 |
 | Avis 2005-I du Conseil national de la comptabilité |  |
-| ♦ Bénéfices agricoles. Double comptabilisation des DPU au titre des revenus 2007. | 200 000 |
+| Bénéfices agricoles. Double comptabilisation des DPU au titre des revenus 2007. | 200 000 |
 | Mesures de la loi relative à la création du registre international français |  |
-| ♦ Exonération d’IR des rémunérations d’activité à l’étranger de navigation à bord de navires immatriculés au registre international français supérieure à 183 jours/12mois (c du II de l’article 81 A du CGI). (article 7) | -2 000 |
+| Exonération d’IR des rémunérations d’activité à l’étranger de navigation à bord de navires immatriculés au registre international français supérieure à 183 jours/12mois (c du II de l’article 81 A du CGI). (article 7) | -2 000 |
 | Mesures de la loi relative au développement des territoires ruraux |  |
-| ♦ Réduction d’impôt ZRR (article 199 decies E) : pour les logements neufs ou en l’état futur d’achèvement acquis ou achevés à compter du 01/01/2005 prolongation de la RI jusqu’au 31/12/2010 et étalement de la RI sur 6 ans au lieu de 4 ans. (article 20-I-A-1° et 2°) | -8 000 |
-| ♦ Amortissement exceptionnel sur travaux d’amélioration des immeubles, achevés depuis plus de 2 ans, affectés à l’hébergement des salariés exclusivement (article 39 quinquies FD nouveau) pour les investissements avant le 01/01/2007. (article 98-I) | 1 000 |
-| ♦ RF : Augmentation de 6% à 40% du taux de la déduction forfaitaire pour les loyers des logements neufs situés en ZRR éligibles au dispositif de Robien acquis à compter du 01/01/2004 (art 31-I du CGI). Création du Robien ZRR. (article 100) Mesures de la loi de finances pour 2005 | -2 000 |
-| ♦ Réduction d’impôt pour déclaration électronique (pour revenus 2004 2005 2006). (article 4) | 50 000 |
-| ♦ Crédit d’impôt en faveur du développement durable (article 200 quater du C.G.I) pour les dépenses d’équipements de l’habitation principale (imputation IR). (article 90) | -150 000 |
-| ♦ Prorogation du dispositif de dégrèvement de taxe professionnelle au titre des investissements nouveaux. Incidence en matière d’IR. (article 95) | 10 000 |
-| ♦ Mesure anti-délocalisation : crédit de taxe professionnelle pour le maintien de l’activité dans les zones d’emploi en grande difficulté face aux délocalisations. Incidence en matière d’IR. (article 28) | -10 000 |
+| Réduction d’impôt ZRR (article 199 decies E) : pour les logements neufs ou en l’état futur d’achèvement acquis ou achevés à compter du 01/01/2005 prolongation de la RI jusqu’au 31/12/2010 et étalement de la RI sur 6 ans au lieu de 4 ans. (article 20-I-A-1° et 2°) | -8 000 |
+| Amortissement exceptionnel sur travaux d’amélioration des immeubles, achevés depuis plus de 2 ans, affectés à l’hébergement des salariés exclusivement (article 39 quinquies FD nouveau) pour les investissements avant le 01/01/2007. (article 98-I) | 1 000 |
+| RF : Augmentation de 6% à 40% du taux de la déduction forfaitaire pour les loyers des logements neufs situés en ZRR éligibles au dispositif de Robien acquis à compter du 01/01/2004 (art 31-I du CGI). Création du Robien ZRR. (article 100) Mesures de la loi de finances pour 2005 | -2 000 |
+| Réduction d’impôt pour déclaration électronique (pour revenus 2004 2005 2006). (article 4) | 50 000 |
+| Crédit d’impôt en faveur du développement durable (article 200 quater du C.G.I) pour les dépenses d’équipements de l’habitation principale (imputation IR). (article 90) | -150 000 |
+| Prorogation du dispositif de dégrèvement de taxe professionnelle au titre des investissements nouveaux. Incidence en matière d’IR. (article 95) | 10 000 |
+| Mesure anti-délocalisation : crédit de taxe professionnelle pour le maintien de l’activité dans les zones d’emploi en grande difficulté face aux délocalisations. Incidence en matière d’IR. (article 28) | -10 000 |
 | Loi pour le soutien à la consommation et à l’investissement |  |
-| ♦ Incidence en matière d’IR du dégrèvement temporaire de taxe professionnelle des investissements nouveaux réalisés entre le 01/01/2004 et le 30/06/2005. (article 11) | 10 000 |
+| Incidence en matière d’IR du dégrèvement temporaire de taxe professionnelle des investissements nouveaux réalisés entre le 01/01/2004 et le 30/06/2005. (article 11) | 10 000 |
 | Mesures de la loi de finances pour 2004 |  |
-| ♦ Réduction d’impôt ZRR : Extension aux acquisitions de logement à réhabiliter, relèvement des plafonds à 50 000 € (personnes célibataires) et 100 000 € (personnes mariées) et du taux de la réduction à 25%. (article 9) | 3 000 |
-| ♦ Réforme des plus-values immobilières des particuliers. (article 10) | -20 000 |
-| ♦ Jeunes agriculteurs : prorogation du régime d’aide à l’installation jusqu’au 31 décembre 2006 (abattement de 50%). (article 102) | 17 000 |
+| Réduction d’impôt ZRR : Extension aux acquisitions de logement à réhabiliter, relèvement des plafonds à 50 000 € (personnes célibataires) et 100 000 € (personnes mariées) et du taux de la réduction à 25%. (article 9) | 3 000 |
+| Réforme des plus-values immobilières des particuliers. (article 10) | -20 000 |
+| Jeunes agriculteurs : prorogation du régime d’aide à l’installation jusqu’au 31 décembre 2006 (abattement de 50%). (article 102) | 17 000 |
 | Mesures de la loi de finances rectificative du 30 décembre 2003 |  |
-| ♦ Réduction d’impôt annuelle de 10€ afférente à certains modes de déclaration et de paiement de l’impôt. (article 36) Mesures de la loi pour l’iniative économique | 100 000 |
-| ♦ Création de fonds d’investissement de proximité (FIP) : RI de 25% pour les souscripteurs personnes physiques (plafond de 12 000€ pour un célibataire et 24 000€ pour un couple) + exonération des produits, plus-values et dividendes (lorsque FIP remplissent les conditions FCPR). (article 26 et 27) | 50 000 |
-| ♦ Relèvement des plafonds (20 000 € pour un célibataire et 40 000€ pour un couple) de la RI de 25% pour souscription au capital des sociétés non admises aux négociations sur un marché réglementé français ou étranger (RI Madelin art 199 terdecies OA). (article 29) | 55 000 |
+| Réduction d’impôt annuelle de 10€ afférente à certains modes de déclaration et de paiement de l’impôt. (article 36) Mesures de la loi pour l’iniative économique | 100 000 |
+| Création de fonds d’investissement de proximité (FIP) : RI de 25% pour les souscripteurs personnes physiques (plafond de 12 000€ pour un célibataire et 24 000€ pour un couple) + exonération des produits, plus-values et dividendes (lorsque FIP remplissent les conditions FCPR). (article 26 et 27) | 50 000 |
+| Relèvement des plafonds (20 000 € pour un célibataire et 40 000€ pour un couple) de la RI de 25% pour souscription au capital des sociétés non admises aux négociations sur un marché réglementé français ou étranger (RI Madelin art 199 terdecies OA). (article 29) | 55 000 |
 | Mesures de la LOPOM (Loi Programme pour l’Outre-Mer) |  |
-| ♦ Art 199 undecies A: Prorogation de la réduction d’impôt aux investissements réalisés avant le 31/12/2017. (article 20-I-1°) | -15 000 |
-| ♦ Art 199 undecies A: Mesures relatives à la réhabilitation de l’habitat. (article 20-I-2°b) | -10 000 |
-| ♦ Art 199 undecies A: Porter la limite de 1525 € prévue pour les investissements du a du 2 de l’article 199 undecies A à 1750 € pour les investissements mentionnés au a, b, c et d du 2 du même article. (article 20-I-3°) | -2 000 |
-| ♦ Art 199 undecies A: Taux porté à 50% pour le locatif intermédiaire, à 40% pour le locatif ordinaire et à 25% pour le logement affecté à l’habitation principale pour lequel la bas est répartie sur dix ans. (article 20-I-4°a) | -4 000 |
-| ♦ Art 199 undecies B I : Relèvement du taux de la RI de 60% à 70% pour les travaux de rénovation et de réhabilitation d’hôtel, de résidence de tourisme et de villages de vacances classés dans les DOM. (article 21-6°) | -2 000 |
-| ♦ Prorogation de l’article 199 undecies B du CGI jusqu’au 31 décembre 2017. (article 24) | -250 000 |
+| Art 199 undecies A: Prorogation de la réduction d’impôt aux investissements réalisés avant le 31/12/2017. (article 20-I-1°) | -15 000 |
+| Art 199 undecies A: Mesures relatives à la réhabilitation de l’habitat. (article 20-I-2°b) | -10 000 |
+| Art 199 undecies A: Porter la limite de 1525 € prévue pour les investissements du a du 2 de l’article 199 undecies A à 1750 € pour les investissements mentionnés au a, b, c et d du 2 du même article. (article 20-I-3°) | -2 000 |
+| Art 199 undecies A: Taux porté à 50% pour le locatif intermédiaire, à 40% pour le locatif ordinaire et à 25% pour le logement affecté à l’habitation principale pour lequel la bas est répartie sur dix ans. (article 20-I-4°a) | -4 000 |
+| Art 199 undecies B I : Relèvement du taux de la RI de 60% à 70% pour les travaux de rénovation et de réhabilitation d’hôtel, de résidence de tourisme et de villages de vacances classés dans les DOM. (article 21-6°) | -2 000 |
+| Prorogation de l’article 199 undecies B du CGI jusqu’au 31 décembre 2017. (article 24) | -250 000 |
 | Mesures de la loi portant diverses dispositions relatives à l’urbanisme et à l’habitat |  |
-| ♦ Création de l’amortissement Robien pour les investissements réalisés à compter du 3/04/2003 (article 91) | -100 000 |
+| Création de l’amortissement Robien pour les investissements réalisés à compter du 3/04/2003 (article 91) | -100 000 |
 | Mesures de la loi de finances pour 2002 |  |
-| ♦ Modernisation du régime des fonds communs de placement à risques et des fonds communs de placement dans l’innovation - Prorogation de la RI FCPI jusqu’au 31/12/2006 et relèvement des plafonds. (article 78) | 100 000 |
-| ♦ Prolongation du dispositif d’incitation à l’investissement immobilier locatif dans les résidences de tourisme classées dans les zones de revitalisation rurale. (article 80) | 7 000 |
-| ♦ Reconduction du dispositif de réduction d’impôt sur le revenu au titre de la souscription au capital de sociétés non cotées. (article 81) | 105 000 |
+| Modernisation du régime des fonds communs de placement à risques et des fonds communs de placement dans l’innovation - Prorogation de la RI FCPI jusqu’au 31/12/2006 et relèvement des plafonds. (article 78) | 100 000 |
+| Prolongation du dispositif d’incitation à l’investissement immobilier locatif dans les résidences de tourisme classées dans les zones de revitalisation rurale. (article 80) | 7 000 |
+| Reconduction du dispositif de réduction d’impôt sur le revenu au titre de la souscription au capital de sociétés non cotées. (article 81) | 105 000 |
 | Mesures de la loi de finances pour 2001 |  |
-| ♦ Réforme de l’IS : baisse des taux d’amortissement dégressif de 0,25 point. (article 9) | -5 000 |
-| ♦ BA - Abattement sur le bénéfice des jeunes agriculteurs : extension aux exploitants qui souscrivent un contrat territorial d’exploitation (CTE) et prorogation au 31/12/2003. (article 14-II) | 5 000 |
-| ♦ Nouveau dispositif d’aide à l’investissement dans les DOM-TOM: remplacement de la déduction des investissements, par une RI de 50% et prolongation jusqu’au 31/12/2006. (article 19) | 250 000 |
-| ♦ Nouveau dispositif d’aide à l’investissement dans les DOM-TOM: modification du taux de la RI pour le secteur locatif intermédiaire. (article 19) | 20 000 |
+| Réforme de l’IS : baisse des taux d’amortissement dégressif de 0,25 point. (article 9) | -5 000 |
+| BA - Abattement sur le bénéfice des jeunes agriculteurs : extension aux exploitants qui souscrivent un contrat territorial d’exploitation (CTE) et prorogation au 31/12/2003. (article 14-II) | 5 000 |
+| Nouveau dispositif d’aide à l’investissement dans les DOM-TOM: remplacement de la déduction des investissements, par une RI de 50% et prolongation jusqu’au 31/12/2006. (article 19) | 250 000 |
+| Nouveau dispositif d’aide à l’investissement dans les DOM-TOM: modification du taux de la RI pour le secteur locatif intermédiaire. (article 19) | 20 000 |
 | Mesures de la loi de finances pour 1999 |  |
-| ♦ Amortissement exceptionnel sur 12 mois des véhicules propres: prorogation du régime jusqu’au 01/01/2003. (article 46-IV) | -1 000 |
-| ♦ Investissements DOM-TOM : prorogation de l’ensemble des dispositifs de défiscalisation (articles 163 tervicies, 199 undecies ) jusqu’au 31/12/2002. (article 88) | 15 000 |
+| Amortissement exceptionnel sur 12 mois des véhicules propres: prorogation du régime jusqu’au 01/01/2003. (article 46-IV) | -1 000 |
+| Investissements DOM-TOM : prorogation de l’ensemble des dispositifs de défiscalisation (articles 163 tervicies, 199 undecies ) jusqu’au 31/12/2002. (article 88) | 15 000 |
 | Mesures du DDOEF de 1996 |  |
-| ♦ Dispositif Périssol : non application de la déduction forfaitaire majorée en cas de déduction d’un amortissement dégressif pour les acquisitions d’immeubles locatifs neufs. (article 29) | -5 000 |
+| Dispositif Périssol : non application de la déduction forfaitaire majorée en cas de déduction d’un amortissement dégressif pour les acquisitions d’immeubles locatifs neufs. (article 29) | -5 000 |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -666,11 +666,11 @@ Mode d’évaluation
 
 Pour la perception de l’impôt sur les sociétés, les sociétés versent quatre acomptes en février, mai, août et novembre payables avant le 15 du mois suivant. L’ensemble des acomptes est déterminé d’après le résultat du dernier exercice clos et calculé sur le bénéfice imposable. Toutefois, l‘article 1er de la loi de finances rectificative pour 2005 et l’article 2 de la loi de finances rectificative pour 2006 ont modifié le mode de calcul du dernier acompte pour les sociétés réalisant plus de 500 millions d’euros de chiffre d’affaires. Celui-ci doit être calculé à partir du résultat fiscal estimé de l’exercice en cours (et non du dernier exercice clos) et représenter les deux tiers, 80% ou 90% de l’impôt total dû en fonction du chiffre d’affaires de l’entreprise. La liquidation de l’impôt est faite par la société sans démarche préalable et le solde éventuel est exigible en principe le jour de l’expiration du délai légal de déclaration. Il est calculé après déduction des acomptes payés pendant la période servant de base aux impositions et après prise en compte des déductions fiscales liées à la créance née du report en arrière des déficits et autres crédits d’impôt (sur les dépenses de recherche notamment). En outre, et pour mémoire, le complément d’impôt à verser qui apparaît le cas échéant à la suite du contrôle de la liquidation effectué par le service des impôts est recouvré par voie d’avis de mise en recouvrement à compter du 1er novembre 2004 (figurant dans la prévision des recouvrements des autres impôts directs perçus par voie d’émission de rôles à hauteur de 1,55 Md€ en 2008). Enfin, si le montant des acomptes versés est supérieur à celui de l’impôt dû, l’excédent est remboursé. Le remboursement est imputé sur le programme « Remboursements et dégrèvements d’État », au niveau de l’action « Impôt sur les sociétés » et de la sous-action « IS- Restitutions d’excédents d’acomptes » et figure également dans la partie « II. Remboursements et dégrèvements » du présent « Voies et moyens ». Les crédits d’impôt attachés aux revenus de valeurs mobilières ne peuvent donner lieu à restitution. La créance éventuelle née du report en arrière des déficits est remboursée au terme des cinq années suivant celle de la clôture de l’exercice au titre duquel l’option a été exercée, à hauteur du montant non imputé sur l’impôt sur les sociétés. Ce remboursement, ainsi que ceux liés aux montants non imputés sur l’impôt sur les sociétés au titre des autres crédits d’impôt remboursables sont également comptabilisés dans le programme « Remboursements et dégrèvements d’État », au niveau de l’action « Impôt sur les sociétés » et de la sous-action « IS - Restitutions de crédits d’impôt ou de taxe déductible ». L’imposition forfaitaire annuelle (IFA), en vertu de l’article 21 de la loi de finances pour 2006 n’est plus imputable sur l’impôt sur les sociétés dû mais devient désormais une charge déductible. En 2008, les sociétés auront à verser :
 
-♦ la liquidation de l’impôt 2007, qui s’effectue après déduction des acomptes versés en 2007 imputables sur l’impôt dû au titre de l’exercice 2007. L’impôt dû est calculé au taux d’imposition de 33,33 % après prise en compte des autres éléments de liquidation. Cette liquidation de l’impôt dû au titre de l’année 2007 est opérée le 15 avril 2008 (pour les sociétés clôturant leur exercice au 31 décembre),
+- la liquidation de l’impôt 2007, qui s’effectue après déduction des acomptes versés en 2007 imputables sur l’impôt dû au titre de l’exercice 2007. L’impôt dû est calculé au taux d’imposition de 33,33 % après prise en compte des autres éléments de liquidation. Cette liquidation de l’impôt dû au titre de l’année 2007 est opérée le 15 avril 2008 (pour les sociétés clôturant leur exercice au 31 décembre),
 
-♦ Quatre acomptes correspondant globalement à 33,33 % du bénéfice déclaré au titre de l’exercice 2007 (le premier acompte – exigible le 20 février et majorable le 15 mars - est cependant calculé sur la base du bénéfice réalisé en 2006). Par ailleurs, les entreprises, dont le chiffre d’affaires est supérieur à 500 millions d’euros, devront en outre calculer leur dernier acompte, conformément aux dispositions de l’article 2 de la loi de finances rectificatives pour 2006, en fonction du résultat estimé de l’exercice en cours (2008).
+- Quatre acomptes correspondant globalement à 33,33 % du bénéfice déclaré au titre de l’exercice 2007 (le premier acompte – exigible le 20 février et majorable le 15 mars - est cependant calculé sur la base du bénéfice réalisé en 2006). Par ailleurs, les entreprises, dont le chiffre d’affaires est supérieur à 500 millions d’euros, devront en outre calculer leur dernier acompte, conformément aux dispositions de l’article 2 de la loi de finances rectificatives pour 2006, en fonction du résultat estimé de l’exercice en cours (2008).
 
-♦ Les petites et moyennes entreprises (entreprises réalisant moins de 7,63 M€ de chiffre d’affaires hors taxes), bénéficient d’un taux réduit de 15 %, dans la limite d’un bénéfice imposable de 38 120 € par période de 12 mois ; Afin d’évaluer les recettes 2007 et 2008, le bénéfice fiscal 2006 est reconstitué à partir de l’observation des acomptes versés en 2006 et du solde versé en 2007. Le bénéfice fiscal 2007 est ensuite projeté à partir d’indicateurs macro-économiques, ce qui permet d’estimer le solde et les acomptes 2008. Cette prévision est néanmoins affectée de fortes incertitudes : d’une part, l’évolution du bénéfice fiscal n’apparaît que faiblement corrélée, sur le passé, avec les indicateurs économiques disponibles (excédent brut d’exploitation, revenu d’entreprise…), d’autre part, la faculté offerte aux entreprises de moduler les acomptes qu’elles versent rend plus difficile encore la prévision de recouvrement annuel. De façon générale, le mécanisme d’acomptes et solde vient démultiplier l’effet sur l’impôt recouvré d’une variation du bénéfice fiscal.
+- Les petites et moyennes entreprises (entreprises réalisant moins de 7,63 M€ de chiffre d’affaires hors taxes), bénéficient d’un taux réduit de 15 %, dans la limite d’un bénéfice imposable de 38 120 € par période de 12 mois ; Afin d’évaluer les recettes 2007 et 2008, le bénéfice fiscal 2006 est reconstitué à partir de l’observation des acomptes versés en 2006 et du solde versé en 2007. Le bénéfice fiscal 2007 est ensuite projeté à partir d’indicateurs macro-économiques, ce qui permet d’estimer le solde et les acomptes 2008. Cette prévision est néanmoins affectée de fortes incertitudes : d’une part, l’évolution du bénéfice fiscal n’apparaît que faiblement corrélée, sur le passé, avec les indicateurs économiques disponibles (excédent brut d’exploitation, revenu d’entreprise…), d’autre part, la faculté offerte aux entreprises de moduler les acomptes qu’elles versent rend plus difficile encore la prévision de recouvrement annuel. De façon générale, le mécanisme d’acomptes et solde vient démultiplier l’effet sur l’impôt recouvré d’une variation du bénéfice fiscal.
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
@@ -702,23 +702,23 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits 64 000
 
-♦ Suppression de la déduction de certaines sanctions et pénalités Modification du 2 de l’article 39 du CGI. Dispositions applicables aux exercices clos à compter du 31 décembre 2007. Incidence en matière d’impôt sur les sociétés.
+- Suppression de la déduction de certaines sanctions et pénalités Modification du 2 de l’article 39 du CGI. Dispositions applicables aux exercices clos à compter du 31 décembre 2007. Incidence en matière d’impôt sur les sociétés.
 
 20 000
 
-♦ Soumission au taux normal au lieu du taux réduit de 15% des plus ou moins-values sur titres de sociétés à prépondérance immobilière pour les entreprises soumises à l’impôt sur les sociétés. Modification du vingtième alinéa du 5° du 1 de l’article 39 du CGI.
+- Soumission au taux normal au lieu du taux réduit de 15% des plus ou moins-values sur titres de sociétés à prépondérance immobilière pour les entreprises soumises à l’impôt sur les sociétés. Modification du vingtième alinéa du 5° du 1 de l’article 39 du CGI.
 
 50 000
 
-♦ Réduction d’impôt mécénat en faveur des entreprises. Elargissement du champ de la réduction aux dons effectués pour financer des projets de thèses proposés au mécénat de doctorat par les écoles doctorales dans le respect des conditions fixées pour les allocations de recherche. Création du e bis du 1 de l’article 238 bis du CGI. Incidence pour les entreprises soumises à l’impot sur les sociétés. (article 30 de la loi relative aux libertés et responsabilités des universités)
+- Réduction d’impôt mécénat en faveur des entreprises. Elargissement du champ de la réduction aux dons effectués pour financer des projets de thèses proposés au mécénat de doctorat par les écoles doctorales dans le respect des conditions fixées pour les allocations de recherche. Création du e bis du 1 de l’article 238 bis du CGI. Incidence pour les entreprises soumises à l’impot sur les sociétés. (article 30 de la loi relative aux libertés et responsabilités des universités)
 
 -3 000
 
-♦ Création d’un crédit d’impôt au titre des dépenses engagées en vue de la création d’un jeux vidéo, sous conditions. Création de l’article 244 quater S du CGI. Partie imputée sur l’impôt sur les sociétés. (article 37 de la Loi relative à la modernisation de la diffusion audiovisuelle et à la télévision du futur)
+- Création d’un crédit d’impôt au titre des dépenses engagées en vue de la création d’un jeux vidéo, sous conditions. Création de l’article 244 quater S du CGI. Partie imputée sur l’impôt sur les sociétés. (article 37 de la Loi relative à la modernisation de la diffusion audiovisuelle et à la télévision du futur)
 
 -10 000
 
-♦ Création d’un abattement sur la contribution sur le chiffre d’affaires des entreprises exploitant une ou plusieurs spécialités pharmaceutiques prises en charge par l’assurance maladie. Cet abattement constitue une subvention qui s’impute sur les dépenses à retenir pour le crédit d’impôt recherche. Le crédit d’impôt recherche s’en trouve donc diminué, d’où une augmentation des recettes en matière d’IS, d’IR (BIC) et une diminution des remboursements de crédit. Partie en augmentation de l’IS. (article 34 de la Loi portant diverses dispositions d’adaptation au droit communautaire dans le domaine du médicament)
+- Création d’un abattement sur la contribution sur le chiffre d’affaires des entreprises exploitant une ou plusieurs spécialités pharmaceutiques prises en charge par l’assurance maladie. Cet abattement constitue une subvention qui s’impute sur les dépenses à retenir pour le crédit d’impôt recherche. Le crédit d’impôt recherche s’en trouve donc diminué, d’où une augmentation des recettes en matière d’IS, d’IR (BIC) et une diminution des remboursements de crédit. Partie en augmentation de l’IS. (article 34 de la Loi portant diverses dispositions d’adaptation au droit communautaire dans le domaine du médicament)
 
 Effet de l'incidence en 2008 des mesures prises antérieurement
 
@@ -726,17 +726,17 @@ Autres facteurs de variation ayant une incidence en 2008 -145 000
 
 Mesures de la loi de finances pour 2007
 
-♦ Création d’une réduction d’impôt en faveur des PME dites de croissance. Cette réduction s’applique aux exercices ouverts entre le 1er janvier 2006 et le 1er janvier 2009. Créations de l’article 220 decies du CGI (définition de la réduction d’impôt) et de l’article 220 S du même code (modalités d’imputation de la réduction d’impôt). (article 13-I à IV)
+- Création d’une réduction d’impôt en faveur des PME dites de croissance. Cette réduction s’applique aux exercices ouverts entre le 1er janvier 2006 et le 1er janvier 2009. Créations de l’article 220 decies du CGI (définition de la réduction d’impôt) et de l’article 220 S du même code (modalités d’imputation de la réduction d’impôt). (article 13-I à IV)
 
 -5 000
 
-♦ Création d’une réduction d’impôt en faveur des entreprises soumises à l’impôt sur les sociétés qui souscrivent en numéraire au capital de sociétés de presse entre le 1er janvier 2007 et le 31 décembre 2009 (société exploitant soit un journal quotidien, soit une publication de périodicité au maximum mensuelle consacrée à l’information politique générale) relevant de l’impôt sur les sociétés. Création de l’article 220 undecies du CGI. (article 14-II)
+- Création d’une réduction d’impôt en faveur des entreprises soumises à l’impôt sur les sociétés qui souscrivent en numéraire au capital de sociétés de presse entre le 1er janvier 2007 et le 31 décembre 2009 (société exploitant soit un journal quotidien, soit une publication de périodicité au maximum mensuelle consacrée à l’information politique générale) relevant de l’impôt sur les sociétés. Création de l’article 220 undecies du CGI. (article 14-II)
 
 -10 000
 
-♦ Incidence en matière d’impôt sur les sociétés du rehaussement de la limite d’exonération d’imposition forfaitaire annuelle des sociétés de 300 000 à 400 000 euros. (article 17)
+- Incidence en matière d’impôt sur les sociétés du rehaussement de la limite d’exonération d’imposition forfaitaire annuelle des sociétés de 300 000 à 400 000 euros. (article 17)
 
-♦ Étalement de la déduction des frais d’acquisition des titres de participation (honoraires, commissions, frais d’acte notamment) engagés par les sociétés passibles de l’impôt sur les sociétés. Incorporation de ces frais
+- Étalement de la déduction des frais d’acquisition des titres de participation (honoraires, commissions, frais d’acte notamment) engagés par les sociétés passibles de l’impôt sur les sociétés. Incorporation de ces frais
 
 -110 000
 
@@ -776,30 +776,30 @@ Mesures de la loi de finances pour 2007
 <!-- tableau id=p037-t086 pages=37 -->
 | Mesures de la loi de Financement de la Sécurité Sociale pour 2007 |  |
 | --- | --- |
-| ♦ Création d’une contribution exceptionnelle de régulation assise sur le chiffre d’affaires hors taxes des grossistes répartiteurs. A défaut de précision, cette contribution est considérée comme déductible et présente donc un coût en matière d’impôt sur le résultat. Part imputable sur l’IS. (article 5) | 10 000 |
+| Création d’une contribution exceptionnelle de régulation assise sur le chiffre d’affaires hors taxes des grossistes répartiteurs. A défaut de précision, cette contribution est considérée comme déductible et présente donc un coût en matière d’impôt sur le résultat. Part imputable sur l’IS. (article 5) | 10 000 |
 | Mesures de la loi pour le développement de la participation et de l’actionnariat salarié |  |
-| ♦ Extension du périmètre de la participation aux entreprises exonérées d’impôt sur les sociétés en ajoutant, au calcul du bénéfice servant de référence, les bénéfices exonérés en application des dispositions des articles 44 sexies, 44 sexies A, 44 octies, 44 octies A, 44 undecies, 208 C et 217 bis du Code Général des Impôts. (article 10-I-1°c) Déductibilité en matière d’impôt sur les sociétés pour l’employeur" | -30 000 |
-| ♦ Indexation du plafond de l’abondement que l’employeur peut verser sur un PEE. Antérieurement 2 plafonds fixes de 2300 € et 4600€, dorénavant deux plafonds indexés de 8% et 16% du plafond de la sécurité sociale. Déductibilité en matière d’impôt sur les sociétés pour l’employeur. (article 19) | -10 000 |
-| ♦ Création d’un crédit d’impôt en cas de reprise d’une société par une holding sous conditions, le montant du crédit étant notamment plafonné à celui des intérêts des emprunts contractés pour cette reprise. Partie imputée sur l’impôt sur les sociétés. Création de l’article 220 nonies du Code général des impôts. (article 38-II) | -2 000 |
-| ♦ Crédit d’impôt de 25% plafonné (par salarié, par année et règlement de minimis) sur les dépenses de formation des salariés à l’économie de l’entreprise et aux dispositifs d’épargne salariale et d’actionnariat salarié exposées auprès d’organismes de formation listés. Partie imputée sur l’impôt sur les sociétés. Création de l’article 244 quater P du code général des impôts. (article 46) | -3 000 |
+| Extension du périmètre de la participation aux entreprises exonérées d’impôt sur les sociétés en ajoutant, au calcul du bénéfice servant de référence, les bénéfices exonérés en application des dispositions des articles 44 sexies, 44 sexies A, 44 octies, 44 octies A, 44 undecies, 208 C et 217 bis du Code Général des Impôts. (article 10-I-1°c) Déductibilité en matière d’impôt sur les sociétés pour l’employeur" | -30 000 |
+| Indexation du plafond de l’abondement que l’employeur peut verser sur un PEE. Antérieurement 2 plafonds fixes de 2300 € et 4600€, dorénavant deux plafonds indexés de 8% et 16% du plafond de la sécurité sociale. Déductibilité en matière d’impôt sur les sociétés pour l’employeur. (article 19) | -10 000 |
+| Création d’un crédit d’impôt en cas de reprise d’une société par une holding sous conditions, le montant du crédit étant notamment plafonné à celui des intérêts des emprunts contractés pour cette reprise. Partie imputée sur l’impôt sur les sociétés. Création de l’article 220 nonies du Code général des impôts. (article 38-II) | -2 000 |
+| Crédit d’impôt de 25% plafonné (par salarié, par année et règlement de minimis) sur les dépenses de formation des salariés à l’économie de l’entreprise et aux dispositifs d’épargne salariale et d’actionnariat salarié exposées auprès d’organismes de formation listés. Partie imputée sur l’impôt sur les sociétés. Création de l’article 244 quater P du code général des impôts. (article 46) | -3 000 |
 | Conséquences des Arrêts du Conseil d’État n° 288562 SA Auchan France, n° 290044, SAS Damart Serviposte France, n° 290045, SA Attac du 21 décembre 2006. |  |
-| ♦ Incidence en matière d’impôt sur les sociétés de l’illégalité de la taxe sur certaines dépenses de publicité. | 20 000 |
+| Incidence en matière d’impôt sur les sociétés de l’illégalité de la taxe sur certaines dépenses de publicité. | 20 000 |
 | Mesures de la loi portant engagement national pour le logement |  |
-| ♦ Crédit d’impôt prêt à taux zéro : majoration de 15.000 euros de l’avance remboursable maximale sans intérêt pour les opérations d’accession sociale à la propriété portant sur la construction ou l’acquisition de logements neufs et donnant lieu à une aide à l’accession sociale à la propriété attribuée par la commune d’implantation du logement. Partie imputation IS. (article 30) | -10 000 |
+| Crédit d’impôt prêt à taux zéro : majoration de 15.000 euros de l’avance remboursable maximale sans intérêt pour les opérations d’accession sociale à la propriété portant sur la construction ou l’acquisition de logements neufs et donnant lieu à une aide à l’accession sociale à la propriété attribuée par la commune d’implantation du logement. Partie imputation IS. (article 30) | -10 000 |
 | Mesures de la loi pour l’égalité des chances |  |
-| ♦ A compter de 2006, le taux de la taxe d’apprentissage porté de 0,5% à 0,6% pour les entreprises d’au moins 250 salariés dont le nombre moyen annuel de jeunes de moins de 26 ans sous contrat de professionnalisation ou d’apprentissage est inférieur à un certain seuil (1% de l’effectif en 2006). (déductibilité IS). article 225 du CGI. (article 16) | -16 000 |
-| ♦ Extension du régime d’allègement d’impôt sur les bénéfices prévu à l’article 44 octies du CGI, ainsi que de l’IFA (art 223 septies), aux entreprises implantées dans les 15 nouvelles ZFU instituées à partir du 1er janvier 2006 ainsi qu’aux entreprises qui s’implanteront dans ces zones jusqu’au 31 décembre 2011 et prorogation des dispositifs d’exonération pour les premières générations de ZFU. Article 44 octies A du CGI. (article 29) | -3 000 |
+| A compter de 2006, le taux de la taxe d’apprentissage porté de 0,5% à 0,6% pour les entreprises d’au moins 250 salariés dont le nombre moyen annuel de jeunes de moins de 26 ans sous contrat de professionnalisation ou d’apprentissage est inférieur à un certain seuil (1% de l’effectif en 2006). (déductibilité IS). article 225 du CGI. (article 16) | -16 000 |
+| Extension du régime d’allègement d’impôt sur les bénéfices prévu à l’article 44 octies du CGI, ainsi que de l’IFA (art 223 septies), aux entreprises implantées dans les 15 nouvelles ZFU instituées à partir du 1er janvier 2006 ainsi qu’aux entreprises qui s’implanteront dans ces zones jusqu’au 31 décembre 2011 et prorogation des dispositifs d’exonération pour les premières générations de ZFU. Article 44 octies A du CGI. (article 29) | -3 000 |
 | Mesures de la loi de finances pour 2006 |  |
-| ♦ Incidence en matière d’impôt sur les sociétés de la réforme de l’IFA : modification du barème, suppression de l’imputation de l’IFA sur l’IS en contrepartie d’une déduction en charges. (article 21) | 60 000 |
-| ♦ Renforcement du caractère incitatif du crédit d’impôt recherche. Partie IS imputation. (article 22) | 190 000 |
-| ♦ Imposition des intérêts capitalisés rémunérant les sommes transférées hors de France lors de l’émission de TSDI. Impact IS. (article 23) | -60 000 |
-| ♦ CI cinéma : octroi du crédit d’impôt dès la demande d’agrément provisoire. Partie imputation. (article 24) | 6 000 |
-| ♦ Limitation de la déductibilité des provisions pour dépréciation des titres de participation au montant des moins-values latentes nettes. Le dispositif est également applicable aux provisions pour dépréciation des immeubles de placement. Impact IS. (article 25) | -12 000 |
-| ♦ CI PTZ : Relèvement des seuils de conditions de ressources ouvrant droit au prêt à taux zéro de 38 690 euros à 51 900 euros. Impact sur l’impôt sur les sociétés (partie imputée). (article 31) | -5 000 |
-| ♦ Réforme de la taxe professionnelle. Impact IS. (article 85) | -90 000 |
-| ♦ Revalorisation des valeurs locatives servant de base aux impôts directs locaux de 1,018 en 2006. Incidence en IS. Article 1518 bis du CGI. (article 94) | -3 000 |
-| ♦ Prorogation des régimes d’amortissement exceptionnel des investissements en faveur de la protection de l’environnement. Impact IS. (article 111) | 1 000 |
-| ♦ Aménagement du régime fiscal des biocarburants : baisse des taux de défiscalisation et instauration d’une réduction de TIPP pour le biogazole de synthèse, les esters éthyliques d’huile végétale et les esters | 69 000 |
+| Incidence en matière d’impôt sur les sociétés de la réforme de l’IFA : modification du barème, suppression de l’imputation de l’IFA sur l’IS en contrepartie d’une déduction en charges. (article 21) | 60 000 |
+| Renforcement du caractère incitatif du crédit d’impôt recherche. Partie IS imputation. (article 22) | 190 000 |
+| Imposition des intérêts capitalisés rémunérant les sommes transférées hors de France lors de l’émission de TSDI. Impact IS. (article 23) | -60 000 |
+| CI cinéma : octroi du crédit d’impôt dès la demande d’agrément provisoire. Partie imputation. (article 24) | 6 000 |
+| Limitation de la déductibilité des provisions pour dépréciation des titres de participation au montant des moins-values latentes nettes. Le dispositif est également applicable aux provisions pour dépréciation des immeubles de placement. Impact IS. (article 25) | -12 000 |
+| CI PTZ : Relèvement des seuils de conditions de ressources ouvrant droit au prêt à taux zéro de 38 690 euros à 51 900 euros. Impact sur l’impôt sur les sociétés (partie imputée). (article 31) | -5 000 |
+| Réforme de la taxe professionnelle. Impact IS. (article 85) | -90 000 |
+| Revalorisation des valeurs locatives servant de base aux impôts directs locaux de 1,018 en 2006. Incidence en IS. Article 1518 bis du CGI. (article 94) | -3 000 |
+| Prorogation des régimes d’amortissement exceptionnel des investissements en faveur de la protection de l’environnement. Impact IS. (article 111) | 1 000 |
+| Aménagement du régime fiscal des biocarburants : baisse des taux de défiscalisation et instauration d’une réduction de TIPP pour le biogazole de synthèse, les esters éthyliques d’huile végétale et les esters | 69 000 |
 <!-- /tableau -->
 
 <!-- p. 38 -->
@@ -860,7 +860,8 @@ Mesures de la loi de finances pour 2007
 
 La contribution sociale sur les bénéfices des sociétés fait l’objet de deux mesures de périmètre en 2008.
 
-♦ la part de cette recette, qui avait été transférée par la loi de finances pour 2007 à l’Agence nationale de recherche pour un montant 0,955 Md€, est rebudgétisée à compter de 2008. ♦ la totalité de la recette est affectée aux organismes de sécurité sociale, à compter de 2008, en compensation des exonérations de charges sur heures supplémentaires et complémentaires décidées dans le cadre de la Loi en faveur du travail, de l’emploi et du pouvoir d’achat. Le montant de cette affectation est évalué à 1,4 Md€ en 2008.
+- la part de cette recette, qui avait été transférée par la loi de finances pour 2007 à l’Agence nationale de recherche pour un montant 0,955 Md€, est rebudgétisée à compter de 2008.
+- la totalité de la recette est affectée aux organismes de sécurité sociale, à compter de 2008, en compensation des exonérations de charges sur heures supplémentaires et complémentaires décidées dans le cadre de la Loi en faveur du travail, de l’emploi et du pouvoir d’achat. Le montant de cette affectation est évalué à 1,4 Md€ en 2008.
 
 En milliers d'euros
 
@@ -870,9 +871,9 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits -450 000
 
-♦ Mesure de périmètre : rebudgétisation de la part de CSB transférée à l’Agence nationale de recherche 955 000
+- Mesure de périmètre : rebudgétisation de la part de CSB transférée à l’Agence nationale de recherche 955 000
 
-♦ Transfert de recettes : transfert de la CSB à la sécurité sociale en compensation des exonérations de cotisations sociales sur les heures supplémentaires et complémentaire prévues par la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat.
+- Transfert de recettes : transfert de la CSB à la sécurité sociale en compensation des exonérations de cotisations sociales sur les heures supplémentaires et complémentaire prévues par la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat.
 
 -1 405 000
 
@@ -955,9 +956,9 @@ En milliers d'euros
 | Effet de l'évolution spontanée | 440 000 |
 | Effet des mesures du présent projet de loi de finances pour 2008 |  |
 | › Aménagement des droits | -660 000 |
-| › ♦ ISF : l’abattement sur la valeur de l’habitation principale est porté de 20 à 30%. Modification de l’article 885 S du CGI. (article 14 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -120 000 |
-| › ♦ Création d’une réduction en matière d’ISF au taux de 75% pour les investissements directs dans le capital de PME ou via une holding, les participations dans les sociétés coopératives et les apports en numéraire aux GFA jusqu’à la date limite de dépôt de la déclaration d’ISF, sous réserve de la conservation par le redevable des titres reçus en contrepartie de sa souscription au capital de la société jusqu’au 31 décembre de la cinquième année suivant celle de la souscription. Plafond de 50.000 € commun avec celui relatif aux dons (article 885-0 V bis A du CGI). Créations des I, II, IV de l’article 885-0 V bis du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -380 000 |
-| › ♦ Création d’une réduction d’impôts en matière d’ISF au titre des dons consentis à des établissements de recherche et d’enseignement supérieur ou d’enseignement artistique publics ou privés, d’intérêt général à but non lucratif, agréés par le ministre chargé du budget ainsi que par le ministre chargé de la recherche ou par le ministre chargé de l’enseignement supérieur, à des des fondations reconnues d’utilité publique, à des entreprises d’insertion et des entreprises de travail temporaire d’insertion, à des associations intermédiaires ou à des ateliers et chantiers d’insertion, à des entreprises adaptées, à l’Agence Nationale de la Recherche (ANR) jusqu’à la date limite de dépôt de la déclaration d’ISF. Plafond de 50.000 € commun à celui relatif aux souscriptions au capital des PME (article 885-0 V bis du CGI). Création des I, II, IV et V de l’article 885-0 V bis A du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -160 000 |
+| › ISF : l’abattement sur la valeur de l’habitation principale est porté de 20 à 30%. Modification de l’article 885 S du CGI. (article 14 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -120 000 |
+| › Création d’une réduction en matière d’ISF au taux de 75% pour les investissements directs dans le capital de PME ou via une holding, les participations dans les sociétés coopératives et les apports en numéraire aux GFA jusqu’à la date limite de dépôt de la déclaration d’ISF, sous réserve de la conservation par le redevable des titres reçus en contrepartie de sa souscription au capital de la société jusqu’au 31 décembre de la cinquième année suivant celle de la souscription. Plafond de 50.000 € commun avec celui relatif aux dons (article 885-0 V bis A du CGI). Créations des I, II, IV de l’article 885-0 V bis du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -380 000 |
+| › Création d’une réduction d’impôts en matière d’ISF au titre des dons consentis à des établissements de recherche et d’enseignement supérieur ou d’enseignement artistique publics ou privés, d’intérêt général à but non lucratif, agréés par le ministre chargé du budget ainsi que par le ministre chargé de la recherche ou par le ministre chargé de l’enseignement supérieur, à des des fondations reconnues d’utilité publique, à des entreprises d’insertion et des entreprises de travail temporaire d’insertion, à des associations intermédiaires ou à des ateliers et chantiers d’insertion, à des entreprises adaptées, à l’Agence Nationale de la Recherche (ANR) jusqu’à la date limite de dépôt de la déclaration d’ISF. Plafond de 50.000 € commun à celui relatif aux souscriptions au capital des PME (article 885-0 V bis du CGI). Création des I, II, IV et V de l’article 885-0 V bis A du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) | -160 000 |
 <!-- /tableau -->
 
 ### Taxe sur les salaires (ligne 1409)
@@ -1035,9 +1036,9 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits -657 490
 
-♦ Mesure de périmètre : transfert supplémentaire de TIPP aux régions -447 490
+- Mesure de périmètre : transfert supplémentaire de TIPP aux régions -447 490
 
-♦ Transfert de recettes : modification du calcul de la part de la TIPP affectée aux départements en compensation du transfert des RMI et RMA
+- Transfert de recettes : modification du calcul de la part de la TIPP affectée aux départements en compensation du transfert des RMI et RMA
 
 -210 000
 
@@ -1047,7 +1048,7 @@ Autres facteurs de variation ayant une incidence en 2008 6 000
 
 Mesures de la loi de finances pour 2000
 
-♦ Exonération de TICGN et de TIPP pour le fioul lourd et le gaz utilisés dans des installations de cogénération : reconduction pour 5 ans, jusqu’au 31/12/2005. (article 108)
+- Exonération de TICGN et de TIPP pour le fioul lourd et le gaz utilisés dans des installations de cogénération : reconduction pour 5 ans, jusqu’au 31/12/2005. (article 108)
 
 6 000
 
@@ -1099,9 +1100,9 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits -2 273 820
 
-♦ Mesure de périmètre : régime de TVA de certaines subventions -175 820
+- Mesure de périmètre : régime de TVA de certaines subventions -175 820
 
-♦ Transfert de recettes : transfert à la sécurité sociale de la TVA brute collectée sur les boissons alcoolisées en compensation des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires prévues  par la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat.
+- Transfert de recettes : transfert à la sécurité sociale de la TVA brute collectée sur les boissons alcoolisées en compensation des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires prévues par la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat.
 
 -2 098 000
 
@@ -1111,7 +1112,7 @@ Autres facteurs de variation ayant une incidence en 2008 -50 000
 
 Mesures de la loi portant engagement national pour le logement
 
-♦ Application du taux réduit de TVA aux acquisitions d’immeubles, à usage de résidence principale, situés dans des quartiers faisant l’objet d’une convention avec l’Agence Nationale pour la Rénovation Urbaine (ANRU) ou à une distance de moins de 500 mètres de ces quartiers par des personnes dont les revenus sont inférieurs à certains plafonds (PLUS + 30 %). (article 28)
+- Application du taux réduit de TVA aux acquisitions d’immeubles, à usage de résidence principale, situés dans des quartiers faisant l’objet d’une convention avec l’Agence Nationale pour la Rénovation Urbaine (ANRU) ou à une distance de moins de 500 mètres de ces quartiers par des personnes dont les revenus sont inférieurs à certains plafonds (PLUS + 30 %). (article 28)
 
 -50 000
 
@@ -1188,7 +1189,7 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits 70 000
 
-♦ Mesure de périmètre : rebudgétisation des droits de timbre sur les passeports initialement transférés au Centre des monuments nationaux
+- Mesure de périmètre : rebudgétisation des droits de timbre sur les passeports initialement transférés au Centre des monuments nationaux
 
 70 000
 
@@ -1214,19 +1215,19 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits -244 000
 
-♦ Allégement des droits de donation : Augmentation de l’abattement personnel en ligne directe de 50.000 à 150.000 euros ; Augmentation de l’abattement personnel au profit des donataires incapables de travailler en raison d’une infirmité de 50.000 à 150.000 euros ; Augmentation de l’abattement personnel au profit du partenaire lié au défunt par un PACS de 57.000 à 76.000 euros ; Augmentation de l’abattement personnel au profit des frères et soeurs de 5.000 à 15.000 euros ; Création d’un abattement personnel au profit des neveux et nièces de 7.500 euros ; Allégement du coût de la transmission d’un bien ayant fait l’objet d’un droit de retour (légal ou conventionnel). (article 8 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
+- Allégement des droits de donation : Augmentation de l’abattement personnel en ligne directe de 50.000 à 150.000 euros ; Augmentation de l’abattement personnel au profit des donataires incapables de travailler en raison d’une infirmité de 50.000 à 150.000 euros ; Augmentation de l’abattement personnel au profit du partenaire lié au défunt par un PACS de 57.000 à 76.000 euros ; Augmentation de l’abattement personnel au profit des frères et soeurs de 5.000 à 15.000 euros ; Création d’un abattement personnel au profit des neveux et nièces de 7.500 euros ; Allégement du coût de la transmission d’un bien ayant fait l’objet d’un droit de retour (légal ou conventionnel). (article 8 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
 
 -230 000
 
 -7 000
 
-♦ Exonération permanente des dons en numéraire effectués par des personnes de moins de 65 ans dans la limite de 30.000 euros. Création de l’article 790 G du CGI. (article 8 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
+- Exonération permanente des dons en numéraire effectués par des personnes de moins de 65 ans dans la limite de 30.000 euros. Création de l’article 790 G du CGI. (article 8 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
 
-♦ Actualisation annuelle au 1er janvier du montant des abattements applicables aux droits de donation dans la même proportion que la limite supérieure de la première tranche du barème de l’impôt sur le revenu et arrondi à l’euro le plus proche. Modification de l’article 779 du CGI. (article 9 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
+- Actualisation annuelle au 1er janvier du montant des abattements applicables aux droits de donation dans la même proportion que la limite supérieure de la première tranche du barème de l’impôt sur le revenu et arrondi à l’euro le plus proche. Modification de l’article 779 du CGI. (article 9 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
 
 -2 000
 
-♦ Exonération des droits de mutation à titre gratuit aux dons pris en compte pour la détermination de l’avantage fiscal prévu à l’article 885-0 V bis A (RI ISF dons). Création de l’article 757 C du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
+- Exonération des droits de mutation à titre gratuit aux dons pris en compte pour la détermination de l’avantage fiscal prévu à l’article 885-0 V bis A (RI ISF dons). Création de l’article 757 C du CGI. (article 16 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
 
 -5 000
 
@@ -1256,19 +1257,19 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits -1 327 000
 
-♦ Allégement des droits de succession : Suppression des droits de succession au profit du conjoint survivant et du partenaire lié au défunt par un PACS ; Suppression de l’abattement global de 50.000 euros ; Augmentation de l’abattement personnel en ligne directe de 50.000 à 150.000 euros ; Augmentation de l’abattement personnel pour les héritiers ou légataires incapables de travailler en raison d’une infirmité de 50.000 à 150.000 euros ; Création d’un abattement personnel au profit des neveux et nièces de 7.500 euros ; Augmentation de l’abattement personnel au profit des frères et soeurs de 5.000 à 15.000 euros lorsque l’abattement de 57.000 euros (cohabitation) ne trouve pas à s’appliquer. (article 8 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
+- Allégement des droits de succession : Suppression des droits de succession au profit du conjoint survivant et du partenaire lié au défunt par un PACS ; Suppression de l’abattement global de 50.000 euros ; Augmentation de l’abattement personnel en ligne directe de 50.000 à 150.000 euros ; Augmentation de l’abattement personnel pour les héritiers ou légataires incapables de travailler en raison d’une infirmité de 50.000 à 150.000 euros ; Création d’un abattement personnel au profit des neveux et nièces de 7.500 euros ; Augmentation de l’abattement personnel au profit des frères et soeurs de 5.000 à 15.000 euros lorsque l’abattement de 57.000 euros (cohabitation) ne trouve pas à s’appliquer. (article 8 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
 
 -1 280 000
 
-♦ Actualisation annuelle au 1er janvier du montant des abattements applicables aux droits de succession dans la même proportion que la limite supérieure de la première tranche du barème de l’impôt sur le revenu et arrondi à l’euro le plus proche. Modification de l’article 777 du CGI. (article 9 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
+- Actualisation annuelle au 1er janvier du montant des abattements applicables aux droits de succession dans la même proportion que la limite supérieure de la première tranche du barème de l’impôt sur le revenu et arrondi à l’euro le plus proche. Modification de l’article 777 du CGI. (article 9 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
 
 -7 000
 
-♦ Succession. Abrogation de l’abattement de 57.000 € en faveur des frères et sœurs du défunt jusqu’alors sous condition d’age ou d’infirmité et de cohabitation (5 ans). Suppression du II de l’article 788 du CGI. (article 10 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
+- Succession. Abrogation de l’abattement de 57.000 € en faveur des frères et sœurs du défunt jusqu’alors sous condition d’age ou d’infirmité et de cohabitation (5 ans). Suppression du II de l’article 788 du CGI. (article 10 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
 
 29 000
 
-♦ Exonération de droit de succession sous condition d’age ou d’infirmité et de cohabitation (5 ans) des frères et sœurs du défunt. Création de l’article 796-0 ter du CGI. (article 10 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
+- Exonération de droit de succession sous condition d’age ou d’infirmité et de cohabitation (5 ans) des frères et sœurs du défunt. Création de l’article 796-0 ter du CGI. (article 10 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat)
 
 -69 000
 
@@ -1298,7 +1299,7 @@ Hors mesure de périmètre, l’évaluation pour 2008 du montant total de la tax
 | Effet de l'évolution spontanée | 100 000 |
 | Effet des mesures du présent projet de loi de finances pour 2008 |  |
 | › Aménagement des droits | -648 951 |
-| › ♦ Mesure de périmètre : transfert de TSCA aux départements | -648 951 |
+| › Mesure de périmètre : transfert de TSCA aux départements | -648 951 |
 <!-- /tableau -->
 
 ### Timbre unique (ligne 1721)
@@ -1311,7 +1312,7 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits -2 500
 
-♦ Transfert de recettes : affectation complémentaire de droits de timbre sur les passeports à l’Agence nationale des titres sécurisés
+- Transfert de recettes : affectation complémentaire de droits de timbre sur les passeports à l’Agence nationale des titres sécurisés
 
 -2 500
 
@@ -1321,7 +1322,7 @@ Autres facteurs de variation ayant une incidence en 2008 -9 000
 
 Mesures de la loi de finances rectificative pour 2000 du 30 décembre 2000
 
-♦ Passeports : durée de validité portée de 5 à 10 ans à compter du 01/03/2001. Pour les mineurs de moins de 15 ans, la durée est maintenue à 5 ans mais le tarif abaissé à 200F. Pour les passeports délivrés en urgence tarif de 200F. (article 24)
+- Passeports : durée de validité portée de 5 à 10 ans à compter du 01/03/2001. Pour les mineurs de moins de 15 ans, la durée est maintenue à 5 ans mais le tarif abaissé à 200F. Pour les passeports délivrés en urgence tarif de 200F. (article 24)
 
 -9 000
 
@@ -1347,7 +1348,7 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits -348 975
 
-♦ Transfert de recettes : transfert complémentaire à la sécurité sociale de taxe sur les véhicules de sociétés en compensation des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires prévues par la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. (la part transférée passe de 22,38% en 2007 à 50,57% en 2008)
+- Transfert de recettes : transfert complémentaire à la sécurité sociale de taxe sur les véhicules de sociétés en compensation des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires prévues par la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. (la part transférée passe de 22,38% en 2007 à 50,57% en 2008)
 
 -348 975
 
@@ -1359,15 +1360,15 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits 217 000
 
-♦ Mesure de périmètre : rebudgétisation de la Taxe intérieure sur la consommation de gaz naturel (TICGN) initialement transférée à l’ADEME
+- Mesure de périmètre : rebudgétisation de la Taxe intérieure sur la consommation de gaz naturel (TICGN) initialement transférée à l’ADEME
 
 193 000
 
-♦ Mesure de périmètre : rebudgétisation de la Taxe sur les véhicules particuliers les plus polluants initialement transférée à l’ADEME
+- Mesure de périmètre : rebudgétisation de la Taxe sur les véhicules particuliers les plus polluants initialement transférée à l’ADEME
 
 19 000
 
-♦ Mesure de périmètre : rebudgétisation de la Taxe intérieure sur la consommation de houille, lignite et coke initialement transférée à l’ADEME
+- Mesure de périmètre : rebudgétisation de la Taxe intérieure sur la consommation de houille, lignite et coke initialement transférée à l’ADEME
 
 5 000
 
@@ -1379,7 +1380,7 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits -217 000
 
-♦ Mesure de périmètre : transfert d’une partie des recettes de TGAP à l’ADEME en remplacement de la TICGN, de la taxe sur les véhicules particuliers les plus polluants et de la taxe intérieure sur la consommation de houille, lignie et coke qui lui étaient précédemment affectées.
+- Mesure de périmètre : transfert d’une partie des recettes de TGAP à l’ADEME en remplacement de la TICGN, de la taxe sur les véhicules particuliers les plus polluants et de la taxe intérieure sur la consommation de houille, lignie et coke qui lui étaient précédemment affectées.
 
 -217 000
 
@@ -1389,15 +1390,15 @@ Autres facteurs de variation ayant une incidence en 2008 -90 000
 
 Mesures de la loi de finances rectificative pour 2006
 
-♦ Modification des tarifs de la taxe générale sur les activités polluantes Modification de l’article 266 nonies du Code des douanes. (article 39-I et II)
+- Modification des tarifs de la taxe générale sur les activités polluantes Modification de l’article 266 nonies du Code des douanes. (article 39-I et II)
 
-♦ Exonération de TGAP pour les installations classées d’élimination de déchets tels que les bioréacteurs, lorsqu’elles maîtrisent et valorisent la totalité de leur production de biogaz. Création du 1 quater du II de l’article 266 sexies du code des douanes. (article 40)
+- Exonération de TGAP pour les installations classées d’élimination de déchets tels que les bioréacteurs, lorsqu’elles maîtrisent et valorisent la totalité de leur production de biogaz. Création du 1 quater du II de l’article 266 sexies du code des douanes. (article 40)
 
 -50 000
 
 Mesures de la loi sur l’eau et les milieux aquatiques
 
-♦ Transfert de recettes : à compter du 1er janvier 2008, remplacement de la TGAP sur les produits phytosanitaires par une redevance au profit des agences de l’eau. (article 101-V-1° et 2°)
+- Transfert de recettes : à compter du 1er janvier 2008, remplacement de la TGAP sur les produits phytosanitaires par une redevance au profit des agences de l’eau. (article 101-V-1° et 2°)
 
 -60 000
 
@@ -1411,7 +1412,7 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits -300 000
 
-♦ Transfert de recettes : transfert à la sécurité sociale du droit de licence sur la rémunération des débitants de tabacs pour financer les allégements généraux de cotisations sociales (complément au panier fiscal)
+- Transfert de recettes : transfert à la sécurité sociale du droit de licence sur la rémunération des débitants de tabacs pour financer les allégements généraux de cotisations sociales (complément au panier fiscal)
 
 -300 000
 
@@ -1431,11 +1432,11 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits 0
 
-♦ Transfert de recettes : rebudgétisation de la part des droits de consommation sur les tabacs transférée en 2007 au titre des frais financiers supportés par le régime général du fait de la dette de l’État à son égard. 155 000
+- Transfert de recettes : rebudgétisation de la part des droits de consommation sur les tabacs transférée en 2007 au titre des frais financiers supportés par le régime général du fait de la dette de l’État à son égard. 155 000
 
 -155 000
 
-♦ Transfert de recettes : transfert à la sécurité sociale du solde des droits de consommation sur les tabacs pour financer les allégements généraux de cotisations sociales (ajustement du panier fiscal).
+- Transfert de recettes : transfert à la sécurité sociale du solde des droits de consommation sur les tabacs pour financer les allégements généraux de cotisations sociales (ajustement du panier fiscal).
 
 ### Taxe sur les installations nucléaires de base (ligne 1781)
 
@@ -1447,7 +1448,7 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits 10 000
 
-♦ Mesures de périmètre : rebudgétisation de la part de la taxe sur les installations nucléaires de base initialement transférée à l’Institut de recherche de la sécurité nucléaire
+- Mesures de périmètre : rebudgétisation de la part de la taxe sur les installations nucléaires de base initialement transférée à l’Institut de recherche de la sécurité nucléaire
 
 10 000
 
@@ -1526,19 +1527,19 @@ Remboursements et dégrèvements
 
 Programme « Remboursements et dégrèvements d’impôts d’État » Des crédits inscrits au programme « Remboursements et dégrèvements d’impôts d’État » : Les remboursements et dégrèvements ont la particularité de venir en atténuation des recettes du budget général. Ils correspondent à des crédits évaluatifs du programme « Remboursements et dégrèvements d’impôts d’État » au sein de la mission « Remboursements et dégrèvements ». Ils sont en partie constitués des remboursements d’impôt sur les sociétés et de TVA dont l’examen détaillé figure dans les commentaires relatifs aux impôts auxquels ils se rapportent (cf. pages 32 et 48). Les remboursements et dégrèvements autres que ceux concernant la TVA et l’impôt sur les sociétés sont pour l’essentiel composés :
 
-♦ des dégrèvements d’impôts directs d’État ;
+- des dégrèvements d’impôts directs d’État ;
 
-♦ des admissions en non valeur, remises, annulations et autres restitutions. Le programme « Remboursements et dégrèvements d’impôts d’État »: est constitué en cinq actions ciblant respectivement les grandes catégories, par nature d’impôts et de produits, à l’exception de celles ayant trait aux impôts locaux, pour lesquelles les remboursements et dégrèvements sont retracés dans le programme « Remboursements et dégrèvements d’impôts locaux ». Ces cinq actions sont les suivantes :
+- des admissions en non valeur, remises, annulations et autres restitutions. Le programme « Remboursements et dégrèvements d’impôts d’État »: est constitué en cinq actions ciblant respectivement les grandes catégories, par nature d’impôts et de produits, à l’exception de celles ayant trait aux impôts locaux, pour lesquelles les remboursements et dégrèvements sont retracés dans le programme « Remboursements et dégrèvements d’impôts locaux ». Ces cinq actions sont les suivantes :
 
-♦ Prime pour l’emploi ;
+- Prime pour l’emploi ;
 
-♦ Impôt sur le revenu ;
+- Impôt sur le revenu ;
 
-♦ Impôt sur les sociétés ;
+- Impôt sur les sociétés ;
 
-♦ Taxe sur la valeur ajoutée ;
+- Taxe sur la valeur ajoutée ;
 
-♦ Autres produits directs, indirects et divers.
+- Autres produits directs, indirects et divers.
 
 La présentation du programme, des actions, des objectifs et des indicateurs correspondants font l’objet d’un « bleu » budgétaire spécifique au sein duquel est également présenté le programme « Remboursements et dégrèvements d’impôts locaux ».
 
@@ -1546,13 +1547,13 @@ La présentation du programme, des actions, des objectifs et des indicateurs cor
 
 En 2006, le montant total de remboursements et dégrèvements d’impôts d’État a été de 59,5 Md€ dont 9,4 Md€ de restitutions d’impôt sur les sociétés et 39,2 Md€ de remboursements de crédits de TVA. Les remboursements et dégrèvements autres que ceux concernant l’IS et la TVA diminuent de - 16,7 % en 2006, passant de 13,1 Md€ en 2005 à 10,9 Md€. Cette baisse s’explique principalement par :
 
-♦ des dégrèvements de retenues à la source et revenus de capitaux mobiliers à hauteur de - 1,69 Md€ par rapport à 2005 (- 79,4 %) suite à la suppression de l’avoir fiscal,
+- des dégrèvements de retenues à la source et revenus de capitaux mobiliers à hauteur de - 1,69 Md€ par rapport à 2005 (- 79,4 %) suite à la suppression de l’avoir fiscal,
 
-♦ des produits et remboursements divers à hauteur de - 0,79 Md€,
+- des produits et remboursements divers à hauteur de - 0,79 Md€,
 
-♦ des restitutions des autres impôts directs pour - 0,43 Md€,
+- des restitutions des autres impôts directs pour - 0,43 Md€,
 
-♦ des admissions en non valeur d’impôts d’État pour - 0,35 Md€.
+- des admissions en non valeur d’impôts d’État pour - 0,35 Md€.
 
 ##### La révision de la loi de finances initiale pour 2007 des remboursements et dégrèvements d’impôts d’État
 
@@ -1572,13 +1573,13 @@ Programme « Remboursements et dégrèvements d’impôts locaux » Des crédits
 
 Le programme « Remboursements et dégrèvements d’impôts locaux » est constitué en quatre actions ciblant respectivement les grandes catégories d’impôts locaux, ainsi que les admissions en non valeur d’impôts locaux. Ces quatre actions sont les suivantes :
 
-♦ Taxe professionnelle;
+- Taxe professionnelle;
 
-♦ Taxes foncières ;
+- Taxes foncières ;
 
-♦ Taxe d’habitation;
+- Taxe d’habitation;
 
-♦ Admissions en non valeur.
+- Admissions en non valeur.
 
 La présentation du programme, des actions, des objectifs et des indicateurs correspondants font l’objet d’un « bleu » budgétaire spécifique au sein duquel est également présenté le programme « Remboursements et dégrèvements d’impôts d’État ».
 
@@ -1610,7 +1611,7 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits 175 000
 
-♦ Revalorisation à 1,3% des seuils et limites de la prime pour l’emploi Modification de l’article 200 sexies du CGI. Partie restitution.
+- Revalorisation à 1,3% des seuils et limites de la prime pour l’emploi Modification de l’article 200 sexies du CGI. Partie restitution.
 
 175 000
 
@@ -1626,11 +1627,11 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits 248 000
 
-♦ Actualisation du barème de l’impôt sur le revenu 2007 : indexation des tranches de revenus et des seuils à 1,3% Modification des articles 197 et 196 B du CGI. Partie restitution. 58 000
+- Actualisation du barème de l’impôt sur le revenu 2007 : indexation des tranches de revenus et des seuils à 1,3% Modification des articles 197 et 196 B du CGI. Partie restitution. 58 000
 
-♦ Modification du crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale créé par la loi dite TEPA. Taux du crédit porté de 20% à 40% pour les intérêts payés au titre de la première annuité de remboursement. Partie restituée. Modification de l’article 200 quaterdecies du CGI.
+- Modification du crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale créé par la loi dite TEPA. Taux du crédit porté de 20% à 40% pour les intérêts payés au titre de la première annuité de remboursement. Partie restituée. Modification de l’article 200 quaterdecies du CGI.
 
-♦ Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale. Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3 750 € pour une personne célibataire, veuve ou divorcée et de 7 500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de
+- Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale. Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3 750 € pour une personne célibataire, veuve ou divorcée et de 7 500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de
 
 [^70]: 70 000
 
@@ -1643,22 +1644,22 @@ Aménagement des droits 248 000
 <!-- tableau id=p065-t072 pages=65 -->
 | l’un et l’autre de ses parents. Le montant de 3 750 € est porté à 7 500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7 500 € est porté à 15 000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Partie restituée. Création de l’article 200 quaterdecies du CGI. (art 5 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) |  |
 | --- | --- |
-| ♦ Extension du champ d’application du crédit d’impôt ""emploi d’un salarié à domicile"" à l’ensemble des dépenses mentionnées à l’article 129-35 du code du travail (dépenses jusqu’alors éligibles à la réduction d’impôt) supportées par un contribuable exerçant une activité professionnelle ou inscrit sur la liste des demandeurs d’emplois durant au moins 3 mois au cours de l’année du paiement des dépenses pour un célibataire/veuf/divorcé ou satisfaisant toutes 2 à l’une ou l’autre des conditions précédentes pour les personnes mariées/pacsées soumises à une imposition commune et ce quel que soit le mode de paiement utilisé par le contribuable (c’est-à-dire suppression de l’obligation de paiement à l’aide du CESU). Modification de l’article 199 sexdecies du CGI Partie restituée. (article 60 de la Loi instituant le droit opposable au logement et portant diverses mesures de cohésion sociale) | 50 000 |
+| Extension du champ d’application du crédit d’impôt ""emploi d’un salarié à domicile"" à l’ensemble des dépenses mentionnées à l’article 129-35 du code du travail (dépenses jusqu’alors éligibles à la réduction d’impôt) supportées par un contribuable exerçant une activité professionnelle ou inscrit sur la liste des demandeurs d’emplois durant au moins 3 mois au cours de l’année du paiement des dépenses pour un célibataire/veuf/divorcé ou satisfaisant toutes 2 à l’une ou l’autre des conditions précédentes pour les personnes mariées/pacsées soumises à une imposition commune et ce quel que soit le mode de paiement utilisé par le contribuable (c’est-à-dire suppression de l’obligation de paiement à l’aide du CESU). Modification de l’article 199 sexdecies du CGI Partie restituée. (article 60 de la Loi instituant le droit opposable au logement et portant diverses mesures de cohésion sociale) | 50 000 |
 | Effet de l'incidence en 2008 des mesures prises antérieurement |  |
 | › Autres facteurs de variation ayant une incidence en 2008 | 237 500 |
 | › Mesures de la loi de finances rectificative pour 2006 |  |
-| › ♦ Création d’un crédit d’impôt modernisation en faveur des maîtres restaurateurs (label à créer) égal à 50% des dépenses de modernisation (dépenses permettant d’appliquer les normes d’aménagement et de fonctionnement). Dispositif soumis à un plafonnement limitant les dépenses éligibles à 30.000 euros par période triennale et placé sous l’encadrement ""de minimis"". Création de l’article 244 quater Q du CGI et des articles 199 ter P et 220 U du CGI (utilisation du crédit). Partie restituée en matière d’impôt sur le revenu. (article 63-III à VII) | 3 000 |
-| › ♦ Transformation de la réduction d’impôt pour emploi d’un salarié à domicile en crédit d’impôt pour les contribuables qui exerçent une activité professionnelle et qui paient leurs dépenses définies à l’article D 139-35 alinéas 4° et 5° du code du travail (garde d’enfants à domicile et soutien scolaire et cours à domicile) par des CESU. S’agissant de personnes mariées ou pacsées, il est nécessaire que toutes deux exercent une activité professionnelle au cours de l’année de paiement des dépenses pour bénéficier du crédit, cette condition n’étant évidemment pas nécessaire pour la réduction. Elargissement du champ de l’agrément des structures prestataires ou mandataires de services à la personne. Augmentation corrélative du champ d’application de la réduction d’impôt pour emploi d’un salarié à domicile. Réécriture de l’article 199 sexdecies du CGI. Partie restituée. (article 70) | 50 000 |
-| › ♦ Crédit d’impôt dit ""pénurique"": augmentation de 1000 euros à 1500 euros du crédit d’impôt attribué aux jeunes qui prennent un emploi dans un secteur en pénurie de main-d’œuvre si le revenu de référence n’excède pas 10 060 euros et au delà de ce montant augmentation du taux de 50% à 75% pour la différence entre 12 060 euros et le montant précité. Partie restituée en matière d’impôt sur le revenu. Modification du premier alinéa du II de l’article 200 decies du CGI. (article 73) | 7 000 |
-| › ♦ Crédit d’ impôt recherche : Rehaussement du plafond du crédit de 10 000 000 euros à 16 000 000 euros au titre des dépenses exposées à compter du 1er janvier 2007. Restitution en matière d’impôt sur le revenu. Modification de l’article 244 quater B du CGI. (article 91-I et II) | 500 |
-| › ♦ Création d’un crédit d’impôt en faveur des entreprises exerçant l’activité de débitants de tabac égal à 25 % des dépenses portant sur la rénovation des linéaires, la rénovation des vitrines ou l’acquisition de terminaux informatiques. Les dépenses ouvrant droit au crédit sont prises en compte pour le calcul du crédit d’impôt dans la limite de 10.000 euros au titre des exercices ouverts entre le 1er janvier 2007 et le 31 décembre 2009 (dépenses engagées entre le 15/12/2006 et le 31/12/2009). Restitution en matière d’impôt sur le revenu. Créations des articles 244 quater R du CGI (définition du crédit) et199 ter Q et 220 V du CGI (utilisation du crédit). (article 92) | 1 000 |
+| › Création d’un crédit d’impôt modernisation en faveur des maîtres restaurateurs (label à créer) égal à 50% des dépenses de modernisation (dépenses permettant d’appliquer les normes d’aménagement et de fonctionnement). Dispositif soumis à un plafonnement limitant les dépenses éligibles à 30.000 euros par période triennale et placé sous l’encadrement ""de minimis"". Création de l’article 244 quater Q du CGI et des articles 199 ter P et 220 U du CGI (utilisation du crédit). Partie restituée en matière d’impôt sur le revenu. (article 63-III à VII) | 3 000 |
+| › Transformation de la réduction d’impôt pour emploi d’un salarié à domicile en crédit d’impôt pour les contribuables qui exerçent une activité professionnelle et qui paient leurs dépenses définies à l’article D 139-35 alinéas 4° et 5° du code du travail (garde d’enfants à domicile et soutien scolaire et cours à domicile) par des CESU. S’agissant de personnes mariées ou pacsées, il est nécessaire que toutes deux exercent une activité professionnelle au cours de l’année de paiement des dépenses pour bénéficier du crédit, cette condition n’étant évidemment pas nécessaire pour la réduction. Elargissement du champ de l’agrément des structures prestataires ou mandataires de services à la personne. Augmentation corrélative du champ d’application de la réduction d’impôt pour emploi d’un salarié à domicile. Réécriture de l’article 199 sexdecies du CGI. Partie restituée. (article 70) | 50 000 |
+| › Crédit d’impôt dit ""pénurique"": augmentation de 1000 euros à 1500 euros du crédit d’impôt attribué aux jeunes qui prennent un emploi dans un secteur en pénurie de main-d’œuvre si le revenu de référence n’excède pas 10 060 euros et au delà de ce montant augmentation du taux de 50% à 75% pour la différence entre 12 060 euros et le montant précité. Partie restituée en matière d’impôt sur le revenu. Modification du premier alinéa du II de l’article 200 decies du CGI. (article 73) | 7 000 |
+| › Crédit d’ impôt recherche : Rehaussement du plafond du crédit de 10 000 000 euros à 16 000 000 euros au titre des dépenses exposées à compter du 1er janvier 2007. Restitution en matière d’impôt sur le revenu. Modification de l’article 244 quater B du CGI. (article 91-I et II) | 500 |
+| › Création d’un crédit d’impôt en faveur des entreprises exerçant l’activité de débitants de tabac égal à 25 % des dépenses portant sur la rénovation des linéaires, la rénovation des vitrines ou l’acquisition de terminaux informatiques. Les dépenses ouvrant droit au crédit sont prises en compte pour le calcul du crédit d’impôt dans la limite de 10.000 euros au titre des exercices ouverts entre le 1er janvier 2007 et le 31 décembre 2009 (dépenses engagées entre le 15/12/2006 et le 31/12/2009). Restitution en matière d’impôt sur le revenu. Créations des articles 244 quater R du CGI (définition du crédit) et199 ter Q et 220 V du CGI (utilisation du crédit). (article 92) | 1 000 |
 | › Mesures de la loi sur l’eau et les milieux aquatiques |  |
-| › ♦ Création d’un crédit d’impôt en faveur des contribuables installant à leur domicile un système de récupération et de traitement des eaux pluviales. Partie restituée en matière d’impôt sur le revenu. Création du e du 1 de l’article 200 quater du code général des impôts. (article 49) | 5 000 |
+| › Création d’un crédit d’impôt en faveur des contribuables installant à leur domicile un système de récupération et de traitement des eaux pluviales. Partie restituée en matière d’impôt sur le revenu. Création du e du 1 de l’article 200 quater du code général des impôts. (article 49) | 5 000 |
 | › Mesures de la loi pour le développement de la participation et de l’actionnariat salarié |  |
-| › ♦ Crédit d’impôt de 25% plafonné (par salarié, par année et règlement de minimis) sur les dépenses de formation des salariés à l’économie de l’entreprise et aux dispositifs d’épargne salariale et d’actionnariat salarié exposées auprès d’organismes de formation listés. Partie restituée en matière d’impôt sur le revenu. Création de l’article 244 quater P du code général des impôts. (article 46) | 1 000 |
+| › Crédit d’impôt de 25% plafonné (par salarié, par année et règlement de minimis) sur les dépenses de formation des salariés à l’économie de l’entreprise et aux dispositifs d’épargne salariale et d’actionnariat salarié exposées auprès d’organismes de formation listés. Partie restituée en matière d’impôt sur le revenu. Création de l’article 244 quater P du code général des impôts. (article 46) | 1 000 |
 | › Mesures de la loi de finances pour 2006 |  |
-| › ♦ Création de l’article 200 terdecies du CGI : Instauration d’un crédit d’impôt de 25% sur les intérêts d’emprunt de prêts contractés par des étudiants de 25 ans au plus en vue de financer leurs études supérieures. Partie restitution. (article 80) | 10 000 |
-| › ♦ Aménagement du crédit d’impôt pour dépenses d’équipement de l’habitation principale en vue de l’amélioration de la performance énergétique des logements. Article 200 quater du CGI. Partie restitution. (article 83) | 85 000 |
+| › Création de l’article 200 terdecies du CGI : Instauration d’un crédit d’impôt de 25% sur les intérêts d’emprunt de prêts contractés par des étudiants de 25 ans au plus en vue de financer leurs études supérieures. Partie restitution. (article 80) | 10 000 |
+| › Aménagement du crédit d’impôt pour dépenses d’équipement de l’habitation principale en vue de l’amélioration de la performance énergétique des logements. Article 200 quater du CGI. Partie restitution. (article 83) | 85 000 |
 <!-- /tableau -->
 
 <!-- p. 66 -->
@@ -1667,7 +1668,7 @@ Aménagement des droits 248 000
 
 Mesures de la loi de finances pour 2005
 
-♦ Crédit d’impôt en faveur du développement durable (article 200 quater du C.G.I) pour les dépenses d’équipements de l’habitation principale (restitution). (article 90)
+- Crédit d’impôt en faveur du développement durable (article 200 quater du C.G.I) pour les dépenses d’équipements de l’habitation principale (restitution). (article 90)
 
 75 000
 
@@ -1695,7 +1696,7 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits 5 000
 
-♦ Création d’un crédit d’impôt au titre des dépenses engagées en vue de la création d’un jeu vidéo, sous conditions. Création de l’article 244 quater S du CGI. Partie restituée sur l’impôt sur les sociétés. (article 37 de la Loi relative à la modernisation de la diffusion audiovisuelle  et à la télévision du futur)
+- Création d’un crédit d’impôt au titre des dépenses engagées en vue de la création d’un jeu vidéo, sous conditions. Création de l’article 244 quater S du CGI. Partie restituée sur l’impôt sur les sociétés. (article 37 de la Loi relative à la modernisation de la diffusion audiovisuelle et à la télévision du futur)
 
 5 000
 
@@ -1705,19 +1706,19 @@ Autres facteurs de variation ayant une incidence en 2008 162 000
 
 Mesures de la loi de finances rectificative pour 2006
 
-♦ Aménagement du crédit d’impôt pour l’acquisition ou la location de certains véhicules automobiles. Application progressive de la condition d’émission de CO2 (émission maximale de 200 grammes en 2006, 160 grammes en 2007 et 140 grammes à compter de 2008 pour bénéficier du crédit). Partie restituée. Modification des I 1 et I 2 de l’article 200 quinquies du CGI. (article 29)
+- Aménagement du crédit d’impôt pour l’acquisition ou la location de certains véhicules automobiles. Application progressive de la condition d’émission de CO2 (émission maximale de 200 grammes en 2006, 160 grammes en 2007 et 140 grammes à compter de 2008 pour bénéficier du crédit). Partie restituée. Modification des I 1 et I 2 de l’article 200 quinquies du CGI. (article 29)
 
 -1 000
 
-♦ Création d’un crédit d’impôt modernisation en faveur des maîtres restaurateurs (label à créer) égal à 50% des dépenses de modernisation (dépenses permettant d’appliquer les normes d’aménagement et de fonctionnement). Dispositif soumis à un plafonnement limitant les dépenses éligibles à 30.000 euros par période triennale et placé sous l’encadrement ""de minimis"". Création de l’article 244 quater Q du CGI et des articles 199 ter P et 220 U du CGI (utilisation du crédit). Partie restituée en matière d’impôt sur les sociétés. (article 63-III à VII)
+- Création d’un crédit d’impôt modernisation en faveur des maîtres restaurateurs (label à créer) égal à 50% des dépenses de modernisation (dépenses permettant d’appliquer les normes d’aménagement et de fonctionnement). Dispositif soumis à un plafonnement limitant les dépenses éligibles à 30.000 euros par période triennale et placé sous l’encadrement ""de minimis"". Création de l’article 244 quater Q du CGI et des articles 199 ter P et 220 U du CGI (utilisation du crédit). Partie restituée en matière d’impôt sur les sociétés. (article 63-III à VII)
 
-♦ Crédit d’impôt recherche : Rehaussement du plafond du crédit de 10 000 000 euros à 16 000 000 euros au titre des dépenses exposées à compter du 1er janvier 2007. Restitution en matière d’impôt sur les sociétés. Modification de l’article 244 quater B du CGI. (article 91-I et II)
+- Crédit d’impôt recherche : Rehaussement du plafond du crédit de 10 000 000 euros à 16 000 000 euros au titre des dépenses exposées à compter du 1er janvier 2007. Restitution en matière d’impôt sur les sociétés. Modification de l’article 244 quater B du CGI. (article 91-I et II)
 
-♦ Création d’un crédit d’impôt en faveur des entreprises exerçant l’activité de débitants de tabac égal à 25 % des dépenses portant sur la rénovation des linéaires, la rénovation des vitrines ou l’acquisition de terminaux informatiques. Les dépenses ouvrant droit au crédit sont prises en compte pour le calcul du crédit d’impôt dans la limite de 10.000 euros au titre des exercices ouverts entre le 1er janvier 2007 et le 31 décembre 2009 (dépenses engagées entre le 15/12/2006 et le 31/12/2009). Restitution en matière d’impôt sur les sociétés. Créations des articles 244 quater R du CGI (définition du crédit) et199 ter Q et 220 V du CGI (utilisation du crédit).  (article 92)
+- Création d’un crédit d’impôt en faveur des entreprises exerçant l’activité de débitants de tabac égal à 25 % des dépenses portant sur la rénovation des linéaires, la rénovation des vitrines ou l’acquisition de terminaux informatiques. Les dépenses ouvrant droit au crédit sont prises en compte pour le calcul du crédit d’impôt dans la limite de 10.000 euros au titre des exercices ouverts entre le 1er janvier 2007 et le 31 décembre 2009 (dépenses engagées entre le 15/12/2006 et le 31/12/2009). Restitution en matière d’impôt sur les sociétés. Créations des articles 244 quater R du CGI (définition du crédit) et199 ter Q et 220 V du CGI (utilisation du crédit). (article 92)
 
 Mesures de la loi pour le développement de la participation et de l’actionnariat salarié
 
-♦ Crédit d’impôt de 25% plafonné (par salarié, par année et règlement de minimis) sur les dépenses de formation des salariés à l’économie de l’entreprise et aux dispositifs d’épargne salariale et d’actionnariat salarié exposées auprès d’organismes de formation listés. Partie restituée en matière d’impôt sur les sociétés. Création de l’article 244 quater P du code général des impôts. (article 46)
+- Crédit d’impôt de 25% plafonné (par salarié, par année et règlement de minimis) sur les dépenses de formation des salariés à l’économie de l’entreprise et aux dispositifs d’épargne salariale et d’actionnariat salarié exposées auprès d’organismes de formation listés. Partie restituée en matière d’impôt sur les sociétés. Création de l’article 244 quater P du code général des impôts. (article 46)
 
 [^1]: 1 000
 
@@ -1756,7 +1757,7 @@ Effet de l'incidence en 2008 des mesures prises antérieurement
 
 Autres facteurs de variation ayant une incidence en 2008 -200 000
 
-♦ Dégrèvement au titre des contentieux relatifs à la TVA sur les péages d’autoroutes. (Arrêt du Conseil d’Etat du 29/06/05 n°268681 SA Etablissements Louis MAZET)
+- Dégrèvement au titre des contentieux relatifs à la TVA sur les péages d’autoroutes. (Arrêt du Conseil d’Etat du 29/06/05 n°268681 SA Etablissements Louis MAZET)
 
 -200 000
 
@@ -1772,7 +1773,7 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits 625 000
 
-♦ Bouclier fiscal : passage à 50% avec inclusion de la CSG et de la CRDS. Modifications des article 1 et 1649-0 du CGI. (article 11 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) 625 000
+- Bouclier fiscal : passage à 50% avec inclusion de la CSG et de la CRDS. Modifications des article 1 et 1649-0 du CGI. (article 11 de la loi en faveur du travail, de l’emploi et du pouvoir d’achat) 625 000
 
 ### Taxe professionnelle
 
@@ -1788,15 +1789,15 @@ Autres facteurs de variation ayant une incidence en 2008 2 015 000
 
 Mesures de la loi de finances pour 2006
 
-♦ Réforme de la taxe professionnelle. (article 85) 2 755 000
+- Réforme de la taxe professionnelle. (article 85) 2 755 000
 
 Mesures de la loi de finances pour 2005
 
-♦ Mesure anti-délocalisation : crédit de taxe professionnelle pour le maintien de l’activité dans les zones d’emploi en grande difficulté face aux délocalisations. (article 28)
+- Mesure anti-délocalisation : crédit de taxe professionnelle pour le maintien de l’activité dans les zones d’emploi en grande difficulté face aux délocalisations. (article 28)
 
 -50 000
 
-♦ Prorogation du dispositif de dégrèvement de taxe professionnelle au titre des investissements nouveaux. -175 000
+- Prorogation du dispositif de dégrèvement de taxe professionnelle au titre des investissements nouveaux. -175 000
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
@@ -1935,7 +1936,7 @@ La révision à la baisse du produit attendu en 2007 par rapport à la prévisio
 | --- | --- |
 | Effet de l'évolution spontanée | -10 000 |
 | Effet des mesures du présent projet de loi de finances pour 2008 | -30 000 |
-| ♦ Majoration de 30 millions d’euros des recettes du Centre national de développement du sport (CNDS) | -30 000 |
+| Majoration de 30 millions d’euros des recettes du Centre national de développement du sport (CNDS) | -30 000 |
 <!-- /tableau -->
 
 ### Produits des participations de l’État dans des entreprises non financières et bénéfices des établissements publics non financiers (ligne 2116)
@@ -1983,7 +1984,7 @@ Pour 2007, les chiffres de l’exécution disponibles sur le début de l’anné
 | --- | --- |
 | Effet de l'évolution spontanée | 7 000 |
 | Effet des mesures du présent projet de loi de finances pour 2008 | 31 290 |
-| ♦ Budgétisation des attributions de produits des agents logés à l’étranger | 31 290 |
+| Budgétisation des attributions de produits des agents logés à l’étranger | 31 290 |
 <!-- /tableau -->
 
 ### Autres produits et revenus du domaine public (ligne 2207)
@@ -2004,7 +2005,7 @@ Il a été créé en LFI pour 2006 une ligne de recette non fiscale afin d’ide
 |  | En milliers d'euros |
 | --- | --- |
 | Effet des mesures du présent projet de loi de finances pour 2008 | 394 800 |
-| ♦ Généralisation du paiement par les administrations de leurs loyers budgétaires | 394 800 |
+| Généralisation du paiement par les administrations de leurs loyers budgétaires | 394 800 |
 <!-- /tableau -->
 
 <!-- p. 78 -->
@@ -2091,7 +2092,7 @@ Effet de l'évolution spontanée -130 000
 
 Effet des mesures du présent projet de loi de finances pour 2008 130 000
 
-♦ Contrepartie de la création du prélèvement sur recettes au profit des collectivités territoriales correspondant à la fraction des amendes des radars automatiques affectée aux communes (100M€) et aux départements (30M€)
+- Contrepartie de la création du prélèvement sur recettes au profit des collectivités territoriales correspondant à la fraction des amendes des radars automatiques affectée aux communes (100M€) et aux départements (30M€)
 
 ### Produit des autres amendes et condamnations pécuniaires (ligne 2313)
 
@@ -2221,7 +2222,7 @@ Effet de l'évolution spontanée 8 000
 
 Effet des mesures du présent projet de loi de finances pour 2008 -14 000
 
-♦ Modification de la clef de répartition de la taxe entre le budget général et le budget annexe « Contrôle et exploitation aériens »
+- Modification de la clef de répartition de la taxe entre le budget général et le budget annexe « Contrôle et exploitation aériens »
 
 -14 000
 
@@ -2450,7 +2451,7 @@ En 2008, les recettes de cette ligne s’établiraient à un montant identique �
 |  | En milliers d'euros |
 | --- | --- |
 | Effet des mesures du présent projet de loi de finances pour 2008 | 20 000 |
-| ♦ Budgétisation des titres restaurant | 20 000 |
+| Budgétisation des titres restaurant | 20 000 |
 <!-- /tableau -->
 
 <!-- p. 97 -->
@@ -2502,7 +2503,7 @@ Le montant de la dotation globale de fonctionnement (DGF) pour 2008 s’établit
 | Effet de l'évolution spontanée | 818 489 |
 | Effet de l'incidence en des mesures prises antérieurement |  |
 | › Autres facteurs de variation ayant une incidence en 2008 | -84 213 |
-| › ♦ Imputation de la régularisation du montant de la DGF 2006 | -84 213 |
+| › Imputation de la régularisation du montant de la DGF 2006 | -84 213 |
 <!-- /tableau -->
 
 ### Prélèvement sur les recettes de l’État du produit des amendes forfaitaires de la police de la circulation et des radars automatiques (ligne 3102)
@@ -2517,7 +2518,7 @@ Effet des mesures du présent projet de loi de finances pour 2008
 
 Aménagement des droits 130 000
 
-♦ Évaluation du montant du produit des amendes issu des radars automatiques revenant aux collectivités territoriales au titre de 2008
+- Évaluation du montant du produit des amendes issu des radars automatiques revenant aux collectivités territoriales au titre de 2008
 
 ### Prélèvement sur les recettes de l’État au titre de la dotation spéciale pour le logement des instituteurs (ligne 3103)
 
@@ -2537,7 +2538,7 @@ Effet de l'incidence en  des mesures prises antérieurement
 
 Autres facteurs de variation ayant une incidence en 2008 -47 274
 
-♦ Minoration de l’ouverture des crédits de la DSI en 2008 du montant correspondant au reliquat constaté sur cette même dotation au terme de l’exercice 2006
+- Minoration de l’ouverture des crédits de la DSI en 2008 du montant correspondant au reliquat constaté sur cette même dotation au terme de l’exercice 2006
 
 -47 274
 
@@ -2589,7 +2590,7 @@ Effet de l'incidence en  des mesures prises antérieurement
 
 Autres facteurs de variation ayant une incidence en 2008 -957 502
 
-♦ Mesures de périmètre : sortie de la compensation d’exonération relative à la réduction de la fraction des recettes prises en compte dans les bases de taxe professionnelle des titulaires des BNC et de la compensation d’exonération de TFNB relative aux terrains agricoles (hors Corse).
+- Mesures de périmètre : sortie de la compensation d’exonération relative à la réduction de la fraction des recettes prises en compte dans les bases de taxe professionnelle des titulaires des BNC et de la compensation d’exonération de TFNB relative aux terrains agricoles (hors Corse).
 
 -957 502
 
@@ -2631,7 +2632,9 @@ Le montant de 121,195 millions € de cette dotation indexée comme la DGF corre
 
 Afin d’accompagner les départements dans leur politique de retour à l’emploi au bénéfice des publics en difficulté après le transfert du revenu minimum d’insertion (RMI) aux départements l’article 37 de loi du 30 décembre 2005 de finances pour 2006 avait initialement créé pour deux ans un Fonds de mobilisation départementale pour l'insertion, doté de 100 millions € en 2006 et de 80 millions € en 2007. L’article 14 de la loi du 30 décembre 2006 de finances rectificative pour 2006 a  porté la dotation de ce fonds à 500 millions € par an en 2006, 2007 et 2008. Les crédits du fonds sont répartis en trois parts :
 
-♦ une première part au titre de la compensation, (40 % de l’enveloppe en 2008) eu égard à l’écart éventuel entre la compensation établie conformément aux règles constitutionnelles et la dépense exposée par les départements ♦ une deuxième part au titre de la péréquation, dont le montant est égal à 30 % du montant total du fonds en 2008. Elle est répartie en prenant en compte les critères de ressources et de charges des départements, tels que le potentiel financier et le nombre d’allocataires du RMI rapporté au nombre d’habitants. ♦ une troisième part au titre de l’insertion, dont le montant est égal à 30 % du fonds en 2008, et qui vise à accompagner les politiques de retour à l’emploi (intéressements, contrats d’avenir, RMA notamment).
+- une première part au titre de la compensation, (40 % de l’enveloppe en 2008) eu égard à l’écart éventuel entre la compensation établie conformément aux règles constitutionnelles et la dépense exposée par les départements
+- une deuxième part au titre de la péréquation, dont le montant est égal à 30 % du montant total du fonds en 2008. Elle est répartie en prenant en compte les critères de ressources et de charges des départements, tels que le potentiel financier et le nombre d’allocataires du RMI rapporté au nombre d’habitants.
+- une troisième part au titre de l’insertion, dont le montant est égal à 30 % du fonds en 2008, et qui vise à accompagner les politiques de retour à l’emploi (intéressements, contrats d’avenir, RMA notamment).
 
 ### Dotation départementale d’équipement des collèges (ligne 3112)
 
@@ -2649,7 +2652,7 @@ Effet de l'incidence en  des mesures prises antérieurement
 
 Autres facteurs de variation ayant une incidence en 2008 319 052
 
-♦ Transformation de la Dotation départementale d’équipement des collèges : dotation sur crédits budgétaires jusqu’au 31/12/2007 en prélèvement sur recettes à compter du 1er janvier 2008
+- Transformation de la Dotation départementale d’équipement des collèges : dotation sur crédits budgétaires jusqu’au 31/12/2007 en prélèvement sur recettes à compter du 1er janvier 2008
 
 319 052
 
@@ -2665,7 +2668,7 @@ Effet de l'incidence en  des mesures prises antérieurement
 
 Autres facteurs de variation ayant une incidence en 2008 642 482
 
-♦ Transformation de la Dotation régionale d’équipement scolaire : dotation sur crédits budgétaires jusqu’au 31/12/2007 en prélèvement sur recettes à compter du 01/01/2008 642 482
+- Transformation de la Dotation régionale d’équipement scolaire : dotation sur crédits budgétaires jusqu’au 31/12/2007 en prélèvement sur recettes à compter du 01/01/2008 642 482
 
 ### Compensation d’exonération au titre de la réduction de la fraction des recettes prises en compte dans les bases de taxe professionnelle des titulaires de bénéfices non commerciaux (ligne 3114)
 
@@ -2683,7 +2686,7 @@ Effet de l'incidence en  des mesures prises antérieurement
 
 Autres facteurs de variation ayant une incidence en 2008 475 852
 
-♦ Mesure de périmètre : création du prélèvement sur recettes au titre de la compensation d’exonération relative à la réduction de la fraction des recettes prises en compte dans les bases de la taxe professionnelle des titulaires de BNC antérieurement retracée au sein de la ligne 3107 "Prélèvement sur recettes de l’État au titre de diverses compensations d’exonérations relatives à la fiscalité locale"
+- Mesure de périmètre : création du prélèvement sur recettes au titre de la compensation d’exonération relative à la réduction de la fraction des recettes prises en compte dans les bases de la taxe professionnelle des titulaires de BNC antérieurement retracée au sein de la ligne 3107 "Prélèvement sur recettes de l’État au titre de diverses compensations d’exonérations relatives à la fiscalité locale"
 
 475 852
 
@@ -2699,7 +2702,7 @@ Effet de l'incidence en  des mesures prises antérieurement
 
 Autres facteurs de variation ayant une incidence en 2008 481 650
 
-♦ Mesure de périmètre : création du prélèvement sur recettes au titre de la compensation d’exonération de TFNB relative aux terrains agricoles (hors Corse) antérieurement retracée au sein de la ligne 3107 "Prélèvement sur recettes de l’Etat au titre de diverses compensations d’exonérations relatives à la fiscalité locale"
+- Mesure de périmètre : création du prélèvement sur recettes au titre de la compensation d’exonération de TFNB relative aux terrains agricoles (hors Corse) antérieurement retracée au sein de la ligne 3107 "Prélèvement sur recettes de l’Etat au titre de diverses compensations d’exonérations relatives à la fiscalité locale"
 
 481 650
 
@@ -3018,163 +3021,163 @@ Secteur social
 | Nom de l’imposition : | 404 | 415 | 421 |
 | Cotisation spéciale sur les boissons alcooliques |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds CMUC |  |  |  |
+| › Fonds CMUC |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L 245-7 à L245-12 du code de la sécurité sociale |  |  |  |
+| › Art. L 245-7 à L245-12 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 8464 | 9286 | 9036 |
 | › Taxe et droits de consommation sur les tabacs |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS ; FCAATA ; Fonds de financement des prestations sociales des non-salariés agricoles ; Fonds CMUC ; FNAL; divers régimes de sécurité sociale au titre des allègements généraux; caisses du régime général au titre des charges financières imputables à la dette de l’État (2007 uniquement) |  |  |  |
+| › CNAMTS ; FCAATA ; Fonds de financement des prestations sociales des non-salariés agricoles ; Fonds CMUC ; FNAL; divers régimes de sécurité sociale au titre des allègements généraux; caisses du régime général au titre des charges financières imputables à la dette de l’État (2007 uniquement) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 575 du code général des impôts, art.47 de la LFI 1997, art. 55 de la LFI 2000, art.29 de la LFI 2001 et art. 57 de la LFI 2006; modification des clés de répartition proposée en LFR 2007 et dans le présent PLF |  |  |  |
+| › Art. 575 du code général des impôts, art.47 de la LFI 1997, art. 55 de la LFI 2000, art.29 de la LFI 2001 et art. 57 de la LFI 2006; modification des clés de répartition proposée en LFR 2007 et dans le présent PLF |  |  |  |
 | › Nom de l’imposition : | 119 | 113 | 110 |
 | › Droit de circulation sur les vins, cidres, poirés et hydromels |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
+| › Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 438 du code général des impôts ; art. L. 135-3 du code de la sécurité sociale ; art. L 131.8 du code de la sécurité sociale |  |  |  |
+| › Art. 438 du code général des impôts ; art. L. 135-3 du code de la sécurité sociale ; art. L 131.8 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 119 | 105 | 105 |
 | › Droit de consommation sur les produits intermédiaires |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de sécurité sociale |  |  |  |
+| › Divers régimes de sécurité sociale |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art.402 bis du code général des impôts, art. 43 de la LFI 1994, art. 28 de la loi de financement de la sécurité sociale pour 1996 et art. L. 131-8 du code de la sécurité sociale |  |  |  |
+| › Art.402 bis du code général des impôts, art. 43 de la LFI 1994, art. 28 de la loi de financement de la sécurité sociale pour 1996 et art. L. 131-8 du code de la sécurité sociale |  |  |  |
 | Nom de l’imposition : | 1954 | 1990 | 2020 |
 | Droit de consommation sur les alcools |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
+| › Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 403-1 et 1.615 bis du code général des impôts, et art L 131-8 du code de la sécurité sociale ; |  |  |  |
+| › Art. 403-1 et 1.615 bis du code général des impôts, et art L 131-8 du code de la sécurité sociale ; |  |  |  |
 | › Nom de l’imposition : | 396 | 385 | 385 |
 | › Droit sur les bières et les boissons non alcoolisées |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
+| › Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 520 A I a et b du code général des impôts ; art. L135-3 du code de la sécurité sociale ; article 131-8 du code de la sécurité sociale |  |  |  |
+| › Art 520 A I a et b du code général des impôts ; art. L135-3 du code de la sécurité sociale ; article 131-8 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 0,15 | nd | nd |
 | ›› Taxe sur les prémix |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Caisse nationale de l’assurance maladie des travailleurs salariés (CNAMTS) |  |  |  |
+| › Caisse nationale de l’assurance maladie des travailleurs salariés (CNAMTS) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1613 bis du CGI |  |  |  |
+| › Art. 1613 bis du CGI |  |  |  |
 | › Nom de l’imposition : | 2699 | 2735 | 3014 |
 | › Prélèvement sur les revenus du patrimoine et les produits de placement et contribution additionnelle de 0,3% |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAVTS, FSV, FRR et CNSA |  |  |  |
+| › CNAVTS, FSV, FRR et CNSA |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 245-14 à L. 245-16 du code de la sécurité sociale |  |  |  |
-| › ♦ Art. 9 de la loi n° 97-1164 du 19 décembre 1997 de financement de la sécurité sociale pour 1998 |  |  |  |
-| › ♦ Art. 10 de la loi n° 99-641 du 27 juillet 1999 portant création de la couverture maladie universelle ; art 11° 2) de la loi n°2004-626 du 30 juin 2004 |  |  |  |
+| › Art. L. 245-14 à L. 245-16 du code de la sécurité sociale |  |  |  |
+| › Art. 9 de la loi n° 97-1164 du 19 décembre 1997 de financement de la sécurité sociale pour 1998 |  |  |  |
+| › Art. 10 de la loi n° 99-641 du 27 juillet 1999 portant création de la couverture maladie universelle ; art 11° 2) de la loi n°2004-626 du 30 juin 2004 |  |  |  |
 | › Nom de l’imposition : | 76441 | 79308 | 83443 |
 | › Contribution sociale généralisée (CSG) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAF, FSV, régimes obligatoires d’assurance maladie ; CNSA |  |  |  |
+| › CNAF, FSV, régimes obligatoires d’assurance maladie ; CNSA |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L. 136-1 à L. 136-8 et L. 139-2 du code de la sécurité sociale |  |  |  |
+| › Art L. 136-1 à L. 136-8 et L. 139-2 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 3630 | 3535 | 4153 |
 | › Contibution sociale de solidarité des sociétés (C3S) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Régimes de protection sociale des non salariés ; FSV |  |  |  |
+| › Régimes de protection sociale des non salariés ; FSV |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art.L651-1 à L. 651-9 du code de la sécurité sociale |  |  |  |
-| › ♦ Art. 36 de la LFI 2002 |  |  |  |
+| › Art.L651-1 à L. 651-9 du code de la sécurité sociale |  |  |  |
+| › Art. 36 de la LFI 2002 |  |  |  |
 | › Nom de l’imposition : | 855 | 910 | 960 |
 | › Contribution additionnelle à la contribution sociale de solidarité des sociétés |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS |  |  |  |
+| › CNAMTS |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L 245.13 du code de la sécurité sociale |  |  |  |
+| › Art L 245.13 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 5479 | 5698 | 5910 |
 | › Contribution pour le remboursement de la dette sociale (CRDS) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CADES |  |  |  |
+| › CADES |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 14 à 19 de l’ordonnance n°96-50 du 24 janvier 1996 relative au remboursement de la dette sociale |  |  |  |
+| › Art. 14 à 19 de l’ordonnance n°96-50 du 24 janvier 1996 relative au remboursement de la dette sociale |  |  |  |
 | › Nom de l’imposition : | 375 | 400 | 400 |
 | › Contribution due par les grossistes répartiteurs sur leurs ventes aux officines pharmaceutiques |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS, CANAM, régimes des exploitants et salariés agricoles |  |  |  |
+| › CNAMTS, CANAM, régimes des exploitants et salariés agricoles |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L138-1 à L138-9 du code de la sécurité sociale |  |  |  |
+| › Art. L138-1 à L138-9 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 0 | 100 | 100 |
 | › Contribution à la charge des laboratoires pharmaceutiques non conventionnés avec le comité économique du médicament |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS; CANAM; régimes des exploitants et des salariés |  |  |  |
+| › CNAMTS; CANAM; régimes des exploitants et des salariés |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 138-10 à L. 138-19 du code de la sécurité sociale |  |  |  |
+| › Art. L. 138-10 à L. 138-19 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 212 | 257 | 287 |
 | › Contribution due par les laboratoires sur leurs dépenses de publicité |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS |  |  |  |
+| › CNAMTS |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L.245-1 à L.245-6, du code de la sécurité sociale |  |  |  |
+| › Art. L.245-1 à L.245-6, du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 1241 | 1252 | 1264 |
 | › Contribution de solidarité en faveur des travailleurs privés d’emploi |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds de solidarité |  |  |  |
+| › Fonds de solidarité |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Loi 82-939 du 4 novembre 1982 |  |  |  |
+| › Loi 82-939 du 4 novembre 1982 |  |  |  |
 | › Nom de l’imposition : | 24 | 24 | 24 |
 | › Prélèvement sur les ressources de différents régimes de prestations familiales |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Union nationale des associations familiales (UNAF) |  |  |  |
+| › Union nationale des associations familiales (UNAF) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L.211.10 du Code de l’action sociale et de la famille |  |  |  |
+| › Art. L.211.10 du Code de l’action sociale et de la famille |  |  |  |
 | › Nom de l’imposition : | 609 | 639 | 664 |
 | › Taxe sur les contributions patronales pour le financement de la prévoyance complémentaire |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de sécurité sociale |  |  |  |
+| › Divers régimes de sécurité sociale |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L 137-1 à L. 137-4 du code de la sécurité sociale ; art. L 131-8 du code de la sécurité sociale |  |  |  |
+| › Art. L 137-1 à L. 137-4 du code de la sécurité sociale ; art. L 131-8 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 2 | 2 | 2 |
 | › Redevance due par les titulaires de titres d’exploitation de mines d’hydrocarbures liquides ou gazeux |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Caisse Autonome Nationale de la Sécurité Sociale dans les Mines |  |  |  |
+| › Caisse Autonome Nationale de la Sécurité Sociale dans les Mines |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 31 code minier |  |  |  |
+| › Art 31 code minier |  |  |  |
 | › Nom de l’imposition : | 650 | 693 | 742 |
 | › Contribution des organismes de protection sociale complémentaire au fonds de financement de la couverture maladie universelle complémentaire ("fonds CMU") |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds CMU |  |  |  |
+| › Fonds CMU |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 27 de la loi n°99-641 du 27 juillet 1999 portant création de la couverture maladie universelle |  |  |  |
-| › ♦ Art. L. 862-4 du code de la sécurité sociale |  |  |  |
+| › Art. 27 de la loi n°99-641 du 27 juillet 1999 portant création de la couverture maladie universelle |  |  |  |
+| › Art. L. 862-4 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 13 | 13 | 13 |
 | › Droits de plaidoirie |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Caisse nationale des barreaux français (CNBF) |  |  |  |
+| › Caisse nationale des barreaux français (CNBF) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Loi du 31 juillet 1921 réaffirmée par la loi n° 94-637 du 25 juillet 1994 |  |  |  |
+| › Loi du 31 juillet 1921 réaffirmée par la loi n° 94-637 du 25 juillet 1994 |  |  |  |
 | › Nom de l’imposition : | 375 | 231 | 342 |
 | › Contribution due par les entreprises exploitant des médicaments bénéficiant d’une AMM |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS |  |  |  |
+| › CNAMTS |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L 245-6 du code de la sécurité sociale |  |  |  |
+| › Art. L 245-6 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 0 | 0 | 50 |
 | ›› Contribution exceptionnelle assise sur le chiffre d’affaires des entreprises de ventes en gros de spécialités pharmaceutiques |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS |  |  |  |
+| › CNAMTS |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 9 du PLFSS 2008 |  |  |  |
+| › Art. 9 du PLFSS 2008 |  |  |  |
 | › Nom de l’imposition : | 12 | 16 | 16 |
 | › Contribution due par les entreprises fabriquant ou exploitant des dispositifs médicaux sur leurs dépenses de publicité |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ CNAMTS |  |  |  |
+| › CNAMTS |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L245-5-1 à L245-5-6 du Code de la sécurité sociale |  |  |  |
+| › Art. L245-5-1 à L245-5-6 du Code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 2927 | 3115 | 3333 |
 | › TVA brute sur les produits pharmaceutiques (commerce de gros) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
+| › Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Article L 131-8 du code de la sécurité sociale |  |  |  |
+| › Article L 131-8 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 2928 | 3041 | 2959 |
 | › TVA brute sur les tabacs |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
+| › Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L 131-8 du code de la sécurité sociale |  |  |  |
+| › Art L 131-8 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 0 | 0 | 2098 |
 | ›› TVA brute collectée sur les producteurs de boissons alcoolisées |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
@@ -3184,11 +3187,11 @@ Secteur social
 <!-- entete-page: PLF 2008 Voies et Moyens -->
 <!-- pied-page: 121 -->
 
-♦ Divers régimes de sécurité sociale au titre du financement des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires
+- Divers régimes de sécurité sociale au titre du financement des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires
 
 ###### Textes législatifs :
 
-♦ Affectation proposée au présent PLF
+- Affectation proposée au présent PLF
 
 <!-- p. 122 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
@@ -3200,39 +3203,39 @@ Secteur social
 | Nom de l’imposition : | 9567 | 10442 | 10929 |
 | Taxe sur les salaires |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
+| › Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L. 131-8 du code de la sécurité sociale tel que modifié par le présent PLF; projet de LFR 2007 |  |  |  |
+| › Art L. 131-8 du code de la sécurité sociale tel que modifié par le présent PLF; projet de LFR 2007 |  |  |  |
 | › Nom de l’imposition : | 982 | 982 | 978 |
 | › Taxes sur les primes d’assurance automobile |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
+| › Divers régimes de sécurité sociale au titre du financement des allègements généraux |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L 137-6 et L 131-8 du code de la sécurité sociale |  |  |  |
+| › Art L 137-6 et L 131-8 du code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 0 | 0 | 300 |
 | ›› Droit de licence sur la rémunération des débitants de tabacs |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de sécurité sociale au titre du financement des allégements généraux |  |  |  |
+| › Divers régimes de sécurité sociale au titre du financement des allégements généraux |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 568 du Code général des impôts; Affectation proposée dans le présent PLF |  |  |  |
+| › Art. 568 du Code général des impôts; Affectation proposée dans le présent PLF |  |  |  |
 | › Nom de l’imposition : | 0 | 0 | 1405 |
 | ›› Contribution sociale sur les bénéfices (CSB) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de sécurité sociale au titre du financement des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires |  |  |  |
+| › Divers régimes de sécurité sociale au titre du financement des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 235 ter ZC du code général des impôts; affectation proposée au présent PLF |  |  |  |
+| › Art. 235 ter ZC du code général des impôts; affectation proposée au présent PLF |  |  |  |
 | › Nom de l’imposition : | 0 | 273 | 622 |
 | › Taxe sur les véhicules de société (TVS) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Divers régimes de sécurité sociale au titre du financement des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires |  |  |  |
+| › Divers régimes de sécurité sociale au titre du financement des exonérations de cotisations sociales sur les heures supplémentaires et complémentaires |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1010 du Code général des impôts; affectation proposée dans le présent PLF et dans le PLFR 2007 |  |  |  |
+| › Art. 1010 du Code général des impôts; affectation proposée dans le présent PLF et dans le PLFR 2007 |  |  |  |
 | › Nom de l’imposition : | 110 | 112 | 114 |
 | › Taxe spéciale sur les huiles |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds de financement des prestations sociales des non-salariés agricoles (FFIPSA) |  |  |  |
+| › Fonds de financement des prestations sociales des non-salariés agricoles (FFIPSA) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1609 vicies du Code général des impôts |  |  |  |
+| › Art. 1609 vicies du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 59 | 60 | 61 |
 | › Taxe sur les farines, semoules et gruaux de blé tendre |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
@@ -3242,11 +3245,11 @@ Secteur social
 <!-- entete-page: PLF 2008 Voies et Moyens -->
 <!-- pied-page: 123 -->
 
-♦ Fonds de financement des prestations sociales des non-salariés agricoles (FFIPSA)
+- Fonds de financement des prestations sociales des non-salariés agricoles (FFIPSA)
 
 ###### Textes législatifs :
 
-♦ Art. 1618 septies du Code général des impôts
+- Art. 1618 septies du Code général des impôts
 
 <!-- p. 124 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
@@ -3258,33 +3261,33 @@ Secteur social
 | Nom de l’imposition : | 2202 | 2353 | 2500 |
 | PEFPC : Participation des employeurs occupant 10 salariés ou plus au développement de la formation professionnelle continue |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Organismes paritaires collecteurs agréés (OPCA) |  |  |  |
+| › Organismes paritaires collecteurs agréés (OPCA) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L951-1 du Code du travail |  |  |  |
+| › Art. L951-1 du Code du travail |  |  |  |
 | › Nom de l’imposition : | 322 | 377 | 430 |
 | › PEFPC : Participation des employeurs occupant moins de 10 salariés au développement de la formation professionnelle continue |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Organismes paritaires collecteurs agréés (OPCA) |  |  |  |
+| › Organismes paritaires collecteurs agréés (OPCA) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L952-1 du Code du travail |  |  |  |
+| › Art. L952-1 du Code du travail |  |  |  |
 | › Nom de l’imposition : | 641 | 662 | 680 |
 | › Participation des employeurs occupant 10 salariés ou plus au financement du congé individuel de formation des salariés (0,2% des rémunérations) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Organismes paritaires agréés au titre du congé individuel de formation (OPACIF) |  |  |  |
+| › Organismes paritaires agréés au titre du congé individuel de formation (OPACIF) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L951-1-1 du Code du travail |  |  |  |
+| › Art. L951-1-1 du Code du travail |  |  |  |
 | › Nom de l’imposition : | 160 | 168 | 180 |
 | › Financement des congés individuels de formation des salariés sous contrats à durée déterminée (1% des salaires versés, ou moins en cas d’accord de branche) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Organismes paritaires agréés au titre du congé individuel de formation (OPACIF) |  |  |  |
+| › Organismes paritaires agréés au titre du congé individuel de formation (OPACIF) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 931-20 du code du travail |  |  |  |
+| › Art. L. 931-20 du code du travail |  |  |  |
 | › Nom de l’imposition : | 67 | 67 | 67 |
 | › PEFPC : Participation au financement de la formation des professions non salariées (à l’exception des artisans et des exploitants agricoles) correspondant à 0,15% du montant annuel du plafond de la sécurité sociale |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds d’assurance formation (FAF) des professions concernées |  |  |  |
+| › Fonds d’assurance formation (FAF) des professions concernées |  |  |  |
 | Textes législatifs : |  |  |  |
-| ♦ L. 953-1 du code du travail |  |  |  |
+| L. 953-1 du code du travail |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 125 -->
@@ -3297,37 +3300,37 @@ Secteur social
 | Nom de l’imposition : |  | 1270 | 1280 | 1290 |
 | Taxe d’apprentissage - versements aux centres de formation d’apprentis et aux établissements publics ou privés d’enseignement technologique et professionnel |  |  |  |  |
 | Organismes bénéficiaires : |  |  |  |  |
-| › ♦ Etablissements de formation |  |  |  |  |
+| › Etablissements de formation |  |  |  |  |
 | Textes législatifs : |  |  |  |  |
-| › ♦ Art. 224 et suivants du code général des impôts |  |  |  |  |
+| › Art. 224 et suivants du code général des impôts |  |  |  |  |
 | › Nom de l’imposition : |  | 171 | 171 | 174 |
 | › Taxe d’apprentissage - versements au titre de la péréquation |  |  |  |  |
 | Organismes bénéficiaires : |  |  |  |  |
-| › ♦ Régions via le Fonds national de développement et de modernisation de l’apprentissage (FNDMA) |  |  |  |  |
+| › Régions via le Fonds national de développement et de modernisation de l’apprentissage (FNDMA) |  |  |  |  |
 | Textes législatifs : |  |  |  |  |
-| › ♦ Art. 224 et suivants du code général des impôts |  |  |  |  |
+| › Art. 224 et suivants du code général des impôts |  |  |  |  |
 | › Nom de l’imposition : |  | 396 | 594 | 600 |
 | › Contribution au développement de l’apprentissage |  |  |  |  |
 | Organismes bénéficiaires : |  |  |  |  |
-| › ♦ Fonds régionaux de l’apprentissage et de la formation professionnelle continue |  |  |  |  |
+| › Fonds régionaux de l’apprentissage et de la formation professionnelle continue |  |  |  |  |
 | Textes législatifs : |  |  |  |  |
-| › ♦ Art. 1599 quinquies A du code général des impôts |  |  |  |  |
+| › Art. 1599 quinquies A du code général des impôts |  |  |  |  |
 | › Nom de l’imposition : |  | 200 | 200 | 200 |
 | › Taxe d’apprentissage - Versements au titre des contrats d’objectifs et de moyens |  |  |  |  |
 | Organismes bénéficiaires : |  |  |  |  |
-| › ♦ Régions via le Fonds national de développement et de modernisation de l’apprentissage |  |  |  |  |
+| › Régions via le Fonds national de développement et de modernisation de l’apprentissage |  |  |  |  |
 | Textes législatifs : |  |  |  |  |
-| › ♦ Art. L118-2-3 du Code du travail et art. 224 et suiv. du Code général des impôts |  |  |  |  |
+| › Art. L118-2-3 du Code du travail et art. 224 et suiv. du Code général des impôts |  |  |  |  |
 | › Nom de l’imposition : |  | 1703 | 1858 | 2010 |
 | › Contribution pour le financement des contrats et périodes de professionnalisation et du droit individuel à la formation à 0,15% et 0,5% |  |  |  |  |
 | Organismes bénéficiaires : |  |  |  |  |
-| › ♦ Organismes paritaires collecteurs agréés (OPCA) au professionnalisation | titre de la |  |  |  |
+| › Organismes paritaires collecteurs agréés (OPCA) au professionnalisation | titre de la |  |  |  |
 | Textes législatifs : |  |  |  |  |
-| › ♦ Art. 235 ter KE et 235 ter GA bis du code général des impôts |  |  |  |  |
+| › Art. 235 ter KE et 235 ter GA bis du code général des impôts |  |  |  |  |
 | › Nom de l’imposition : |  | 114 | 114 | 114 |
 | › Droits de consommation sur les tabacs |  |  |  |  |
 | Organismes bénéficiaires : |  |  |  |  |
-| ♦ Fonds national mentionné à l’article L.961-13 du code du travail |  |  |  |  |
+| Fonds national mentionné à l’article L.961-13 du code du travail |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 126 -->
@@ -3338,7 +3341,7 @@ Secteur social
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
 | Textes législatifs : |  |  |  |
-| › ♦ Ordonnance n°2005-895 du 2 août 2005 et art. 18 de la loi n°2006-1771 de finances rectificative pour 2006 |  |  |  |
+| › Ordonnance n°2005-895 du 2 août 2005 et art. 18 de la loi n°2006-1771 de finances rectificative pour 2006 |  |  |  |
 | › Nom de l’imposition : | nd | nd | nd |
 <!-- /tableau -->
 
@@ -3346,7 +3349,7 @@ Taxe destinée à financer le développement des actions de formation profession
 
 ###### Organismes bénéficiaires :
 
-♦ association pour le développement de la formation professionnelle dans les transports (AFT)
+- association pour le développement de la formation professionnelle dans les transports (AFT)
 
 ###### Textes législatifs :
 
@@ -3361,11 +3364,11 @@ Taxe destinée à financer le développement des actions de formation profession
 
 ###### Organismes bénéficiaires :
 
-♦ Association nationale pour la formation automobile (ANFA)
+- Association nationale pour la formation automobile (ANFA)
 
 ###### Textes législatifs :
 
-♦ Art. 1609 sexvicies I du Code général des impôts
+- Art. 1609 sexvicies I du Code général des impôts
 
 <!-- p. 127 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
@@ -3381,27 +3384,27 @@ Organismes consulaires
 | Nom de l’imposition : | 275 | 281 | 285 |
 | Taxe pour frais de chambres d’agriculture |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Chambres départementales d’agriculture |  |  |  |
+| › Chambres départementales d’agriculture |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1604 du code général des impôts |  |  |  |
+| › Art. 1604 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 1,024 | 1,024 | 1,030 |
 | › Taxe spécifique pour la Chambre nationale de la batellerie artisanale |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Chambre nationale de la batellerie artisanale (CNBA) |  |  |  |
+| › Chambre nationale de la batellerie artisanale (CNBA) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art.93-11 de la loi de finances pour 1985 |  |  |  |
+| › Art.93-11 de la loi de finances pour 1985 |  |  |  |
 | › Nom de l’imposition : | 247 | 252 | 255 |
 | › Taxe pour frais de chambres de métiers et de l’artisanat |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Chambres départementales et régionales de métiers et de l’artisanat; assemblée permanente des chambres de métiers et de l’artisanat |  |  |  |
+| › Chambres départementales et régionales de métiers et de l’artisanat; assemblée permanente des chambres de métiers et de l’artisanat |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1601 du code général des impôts |  |  |  |
+| › Art. 1601 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 1113 | 1161 | 1200 |
 | › Taxe pour frais de chambres de commerce et d’industrie |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Chambres de commerce et d’industrie (CCI); Chambres régionales de commerce et d’industrie; assemblée des chambres françaises de commerce et d’industrie |  |  |  |
+| › Chambres de commerce et d’industrie (CCI); Chambres régionales de commerce et d’industrie; assemblée des chambres françaises de commerce et d’industrie |  |  |  |
 | Textes législatifs : |  |  |  |
-| ♦ Art. 1600 du code général des impôts |  |  |  |
+| Art. 1600 du code général des impôts |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 128 -->
@@ -3418,172 +3421,172 @@ Secteur de l’équipement, du logement, des transports et de l’urbanisme
 | Nom de l’imposition : | 76,5 | 75,5 | 75,5 |
 | Taxes spéciales d’équipement |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Etablissement public foncier de Lorraine |  |  |  |
-| › ♦ Etablissement public foncier de Normandie |  |  |  |
-| › ♦ Etablissement public d’aménagement en Guyane |  |  |  |
-| › ♦ Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Guadeloupe |  |  |  |
-| › ♦ Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Martinique |  |  |  |
-| › ♦ Etablissement public foncier de l’Ouest Rhône-Alpes |  |  |  |
-| › ♦ Etablissement public foncier de Provence-Alpes-Côte d’Azur |  |  |  |
-| › ♦ Etablissement public foncier-SMAF, département du Puy-de-Dôme |  |  |  |
-| › ♦ Etablissement public d’action foncière d’Argenteuil-Bezons |  |  |  |
-| › ♦ Etablissement public foncier local de la région grenobloise |  |  |  |
-| › ♦ Etablissement public foncier de la Réunion |  |  |  |
-| › ♦ Etablissement public foncier local du département de la Haute-Savoie |  |  |  |
-| › ♦ Etablissement public foncier local des collectivités de Côte-d’Or |  |  |  |
-| › ♦ Etablissement public foncier de la région Ile-de-France |  |  |  |
-| › ♦ Etablissement public foncier des Hauts-de-Seine |  |  |  |
-| › ♦ Etablissement public foncier des Yvelines |  |  |  |
-| › ♦ Etablissement public foncier Nord-Pas-de-Calais |  |  |  |
-| › ♦ Etablissement public foncier local du Pays basque |  |  |  |
-| › ♦ Etablissement public foncier de l’Ain |  |  |  |
-| › ♦ Etablissement public foncier local de la Savoie |  |  |  |
+| › Etablissement public foncier de Lorraine |  |  |  |
+| › Etablissement public foncier de Normandie |  |  |  |
+| › Etablissement public d’aménagement en Guyane |  |  |  |
+| › Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Guadeloupe |  |  |  |
+| › Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Martinique |  |  |  |
+| › Etablissement public foncier de l’Ouest Rhône-Alpes |  |  |  |
+| › Etablissement public foncier de Provence-Alpes-Côte d’Azur |  |  |  |
+| › Etablissement public foncier-SMAF, département du Puy-de-Dôme |  |  |  |
+| › Etablissement public d’action foncière d’Argenteuil-Bezons |  |  |  |
+| › Etablissement public foncier local de la région grenobloise |  |  |  |
+| › Etablissement public foncier de la Réunion |  |  |  |
+| › Etablissement public foncier local du département de la Haute-Savoie |  |  |  |
+| › Etablissement public foncier local des collectivités de Côte-d’Or |  |  |  |
+| › Etablissement public foncier de la région Ile-de-France |  |  |  |
+| › Etablissement public foncier des Hauts-de-Seine |  |  |  |
+| › Etablissement public foncier des Yvelines |  |  |  |
+| › Etablissement public foncier Nord-Pas-de-Calais |  |  |  |
+| › Etablissement public foncier local du Pays basque |  |  |  |
+| › Etablissement public foncier de l’Ain |  |  |  |
+| › Etablissement public foncier local de la Savoie |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1607 bis, 1608, 1609, 1609 B, 1609C, 1609D, 1609 E, 1609 F du Code général des impôts |  |  |  |
+| › Art. 1607 bis, 1608, 1609, 1609 B, 1609C, 1609D, 1609 E, 1609 F du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 3 | 3 | 3 |
 | › Taxe spéciale d’équipement routier de la Savoie |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Département de la Savoie |  |  |  |
+| › Département de la Savoie |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 1599-0 B du Code général des impôts |  |  |  |
+| › Art 1599-0 B du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 638 | 606 | 606 |
 | › Taxe spéciale d’équipement pour la région Ile-de-France |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Région Ile-de-France |  |  |  |
+| › Région Ile-de-France |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1599 quinquies du code général des impôts |  |  |  |
+| › Art. 1599 quinquies du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 437 | 463 | 488 |
 | › Taxes locales d’équipement |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes ou Groupements de communes |  |  |  |
+| › Communes ou Groupements de communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 1585 A et 1635 bis B du Code général des impôts |  |  |  |
+| › Art 1585 A et 1635 bis B du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 12 | 12 | 12 |
 | › Taxe complémentaire à la taxe locale d’équipement au profit de la région Ile-de-France |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Région Ile-de-France |  |  |  |
+| › Région Ile-de-France |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 1599 octies du Code général des impôts |  |  |  |
+| › Art 1599 octies du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 1410 | 1475 | 1540 |
 | › Participation des employeurs à l’effort de construction (PEEC) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Organismes collecteurs divers prévus à l’article R. 313-21 et suivants du code de la construction et de l’habitation |  |  |  |
+| › Organismes collecteurs divers prévus à l’article R. 313-21 et suivants du code de la construction et de l’habitation |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 313-1 du code de la construction et de l’habitation |  |  |  |
+| › Art. L. 313-1 du code de la construction et de l’habitation |  |  |  |
 | › Nom de l’imposition : | 73,9 | 74 | 74 |
 | › Cotisation versée par les organismes HLM et les SEM |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Caisse de garantie du logement social |  |  |  |
+| › Caisse de garantie du logement social |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L452-4 du Code de la construction et de l’habitation |  |  |  |
+| › Art. L452-4 du Code de la construction et de l’habitation |  |  |  |
 | › Nom de l’imposition : | 59 | 60 | 60 |
 | › Cotisation additionnelle versée par les organismes HLM et les SEM |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Caisse de garantie du logement locatif social |  |  |  |
+| › Caisse de garantie du logement locatif social |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L452-7 du Code de la construction et de l’habitation |  |  |  |
+| › Art. L452-7 du Code de la construction et de l’habitation |  |  |  |
 | › Nom de l’imposition : | 1768 | 2096 | 2170 |
 | › Cotisation des employeurs |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds national d’aide au logement (FNAL) |  |  |  |
+| › Fonds national d’aide au logement (FNAL) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L834-1 du Code de la sécurité sociale |  |  |  |
+| › Art L834-1 du Code de la sécurité sociale |  |  |  |
 | › Nom de l’imposition : | 19,7 | 20 | 20 |
 | › Taxe annuelle sur les logements vacants |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence nationale de l’habitat (Anah) |  |  |  |
+| › Agence nationale de l’habitat (Anah) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 232-I et suiv. du Code général des impôts |  |  |  |
+| › Art. 232-I et suiv. du Code général des impôts |  |  |  |
 | Nom de l’imposition : | 2045 | 2049 | 2053 |
 | Versement transport dû par les entreprises de plus de 9 salariés implantées en Ile de France |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Syndicat des transports d’Ile de France (STIF) |  |  |  |
+| › Syndicat des transports d’Ile de France (STIF) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L2531-2 du Code général des collectivités territoriales |  |  |  |
+| › Art L2531-2 du Code général des collectivités territoriales |  |  |  |
 | › Nom de l’imposition : | 2604 | 2695 | 2800 |
 | › Versement transport dû par les entreprises de plus de 9 salariés implantées en province |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Autorités organisatrices des transports urbains |  |  |  |
+| › Autorités organisatrices des transports urbains |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L2333-64 du Code général des collectivités territoriales |  |  |  |
+| › Art L2333-64 du Code général des collectivités territoriales |  |  |  |
 | › Nom de l’imposition : | 139 | 140 | 140 |
 | › Droits de consommation sur les tabacs |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds national d’aide au logement (FNAL) |  |  |  |
+| › Fonds national d’aide au logement (FNAL) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 41 de la LFI 2007 |  |  |  |
+| › Art 41 de la LFI 2007 |  |  |  |
 | › Nom de l’imposition : | 124 | 124 | 124 |
 | › Taxe sur les titulaires d’ouvrages de prise d’eau, rejet d’eau ou autres ouvrages hydrauliques destinés à prélever ou à évacuer des volumes d’eau |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Voies navigables de France (VNF) |  |  |  |
+| › Voies navigables de France (VNF) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 124 de la LFI pour 1991 |  |  |  |
+| › Art. 124 de la LFI pour 1991 |  |  |  |
 | › Nom de l’imposition : | 129,6 | 130 | 130 |
 | › Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux et les locaux de stockage perçue dans la région Ile-de-France |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Union d’économie sociale du logement (UESL) |  |  |  |
+| › Union d’économie sociale du logement (UESL) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 231 ter du Code général des impôts |  |  |  |
+| › Art 231 ter du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 578 | 648 | 740 |
 | › Taxe d’aéroport |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Personnes publiques ou privées exploitant des aérodromes |  |  |  |
+| › Personnes publiques ou privées exploitant des aérodromes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1609 quatervicies du Code général des impôts; modification proposée à l’article 44 du présent PLF |  |  |  |
+| › Art. 1609 quatervicies du Code général des impôts; modification proposée à l’article 44 du présent PLF |  |  |  |
 | › Nom de l’imposition : | 40,6 | 53 | 62 |
 | › Taxes sur les nuisances sonores aériennes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Personnes publiques ou privées exploitant des aérodromes |  |  |  |
+| › Personnes publiques ou privées exploitant des aérodromes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1609 quatervicies A du Code général des impôts |  |  |  |
+| › Art. 1609 quatervicies A du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 45 | 160 | 160 |
 | › Contribution de solidarité sur les billets d’avion |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds de solidarité pour le développement géré par l’Agence française de développement (AFD) |  |  |  |
+| › Fonds de solidarité pour le développement géré par l’Agence française de développement (AFD) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ § VI de l’art. 302 bis K du Code général des impôts |  |  |  |
+| › § VI de l’art. 302 bis K du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 512 | 520 | 530 |
 | › Taxe due par les concessionnaires d’autoroutes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence de financement des infrastructures de transports de France (AFITF) |  |  |  |
+| › Agence de financement des infrastructures de transports de France (AFITF) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 302 bis ZB du Code général des impôts |  |  |  |
+| › Art 302 bis ZB du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 12 | 13 | 14 |
 | › Droit de sécurité |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Etablissement public de sécurité ferroviaire |  |  |  |
+| › Etablissement public de sécurité ferroviaire |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 3.1 de la loi n°2006-10 du 5 janvier 2006 relative à la sécurité et au développement des transports |  |  |  |
+| › Art 3.1 de la loi n°2006-10 du 5 janvier 2006 relative à la sécurité et au développement des transports |  |  |  |
 | › Nom de l’imposition : | 54 | 56 | 59 |
 | › Taxe départementale pour le financement des conseils d’Architecture, de l’urbanisme et de l’environnement (CAUE) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1599 B du code général des impôts |  |  |  |
+| › Art. 1599 B du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 172 | 185 | 199 |
 | › Taxe départementale des espaces naturels sensibles |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L.142-2 à L.142-5 du Code de l’urbanisme |  |  |  |
+| › Art L.142-2 à L.142-5 du Code de l’urbanisme |  |  |  |
 | › Nom de l’imposition : | 35 | 35 | 35 |
 | › Versement pour dépassement du plafond légal de densité |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements |  |  |  |
+| › Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1723 octies à 1723 quaterdecies du code général des impôts |  |  |  |
+| › Art. 1723 octies à 1723 quaterdecies du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 13 | 13 | 13 |
 | › Participation pour non réalisation d’aires de stationnement |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
+| › Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L.123-1-2 et L.332-7-1 du Code de l’urbanisme |  |  |  |
+| › Art. L.123-1-2 et L.332-7-1 du Code de l’urbanisme |  |  |  |
 | › Nom de l’imposition : | 165 | 165 | 165 |
 | › Redevance pour création de bureaux ou de locaux de recherche en région Ile-de-France |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Région Île-de-France |  |  |  |
+| › Région Île-de-France |  |  |  |
 | Textes législatifs : |  |  |  |
-| ♦ Art. L.520-1 à L.520-11 du Code de l’urbanisme |  |  |  |
+| Art. L.520-1 à L.520-11 du Code de l’urbanisme |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 132 -->
@@ -3604,363 +3607,363 @@ Secteur agricole
 | Nom de l’imposition : | 91 | 91 | 91 |
 | Contributions additionnelles aux primes ou cotisations afférentes à certaines conventions d’assurance |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds national de garantie des calamités agricoles; Fonds de garantie des calamités agricoles dans les départements d’outre-mer |  |  |  |
+| › Fonds national de garantie des calamités agricoles; Fonds de garantie des calamités agricoles dans les départements d’outre-mer |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 1635 bis A et 1635 bis AA du Code général des impôts; Art L361-5 et L362-1 du Code rural |  |  |  |
+| › Art 1635 bis A et 1635 bis AA du Code général des impôts; Art L361-5 et L362-1 du Code rural |  |  |  |
 | › Nom de l’imposition : | 0,37 | 0,37 | 0,37 |
 | ›› Taxes de protection des obtentions végétales |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Institut national de recherche agronomique (INRA) |  |  |  |
+| › Institut national de recherche agronomique (INRA) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Loi 70-489 du 11/06/70 (arrêté du 19 décembre 1986) |  |  |  |
+| › Loi 70-489 du 11/06/70 (arrêté du 19 décembre 1986) |  |  |  |
 | › Nom de l’imposition : | 81 | 90 | 91 |
 | › Taxe d’abattage |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Office national interprofessionnel de l’élevage et de ses productions (ONIEP) |  |  |  |
+| › Office national interprofessionnel de l’élevage et de ses productions (ONIEP) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1609 sepvicies du code général des impôts |  |  |  |
+| › Art. 1609 sepvicies du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 20 | 19 | 19 |
 | › Taxe sur les céréales |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Office national interprofessionnel des grandes cultures (ONIGC) |  |  |  |
+| › Office national interprofessionnel des grandes cultures (ONIGC) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 1619 du Code général des impôts |  |  |  |
+| › Art 1619 du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 4 | 4 | 5 |
 | › Taxe au profit de l’Office national interprofessionnel des produits de la mer et de l’aquaculture (OFIMER) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Office national interprofessionnel des produits de la mer et de l’aquaculture (OFIMER) |  |  |  |
+| › Office national interprofessionnel des produits de la mer et de l’aquaculture (OFIMER) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 75 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
+| › Art. 75 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
 | › Nom de l’imposition : | 13 | 16 | 16 |
 | › Taxe affectée au Centre technique interprofessionnel des fruits et légumes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre technique interprofessionnel des fruits et légumes |  |  |  |
+| › Centre technique interprofessionnel des fruits et légumes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 73 de la LFR pour 2003 |  |  |  |
+| › Art 73 de la LFR pour 2003 |  |  |  |
 | › Nom de l’imposition : | 18 | 12 | 5 |
 | › Taxe au profit de l’Office national d’intervention chargé du lait et des produits laitiers |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Office national interprofessionnel de l’élevage et de ses productions (ONIEP) |  |  |  |
+| › Office national interprofessionnel de l’élevage et de ses productions (ONIEP) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Article 25 de la loi n°2005-1720 du 30 décembre 2005 de finances rectificative pour 2005 |  |  |  |
+| › Article 25 de la loi n°2005-1720 du 30 décembre 2005 de finances rectificative pour 2005 |  |  |  |
 | › Nom de l’imposition : | 5,41 | 5,52 | 5,52 |
 | › Taxe perçue lors de la mise sur le marché de médicaments vétérinaires, ainsi qu’une taxe annuelle pour certaines autorisations ou enregistrements |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence française de sécurité sanitaire des aliments (AFSSA) |  |  |  |
+| › Agence française de sécurité sanitaire des aliments (AFSSA) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L5141-8 du Code de la santé publique |  |  |  |
+| › Art L5141-8 du Code de la santé publique |  |  |  |
 | › Nom de l’imposition : | 0 | 6,41 | 6,41 |
 | › Taxe pour l’évaluation et le contrôle de la mise sur le marché des produits phytopharmaceutiques |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence française de sécurité sanitaire des aliments (AFSSA) |  |  |  |
+| › Agence française de sécurité sanitaire des aliments (AFSSA) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 130 de la LFI pour 2007 |  |  |  |
+| › Art 130 de la LFI pour 2007 |  |  |  |
 | › Nom de l’imposition : | 156 | 159 | 160 |
 | › Redevances perçues à l’occasion des procédures et formalités en matière de propriété industrielle ainsi que de registre du commerce et des sociétés, établies par divers textes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Institut national de la propriété industrielle (INPI) |  |  |  |
+| › Institut national de la propriété industrielle (INPI) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Articles L611-1 à L615-22 et L4111-1 à L4111-5 du Code de la propriété intellectuelle; Décret n°81-599 du 15 mai 1981 |  |  |  |
+| › Articles L611-1 à L615-22 et L4111-1 à L4111-5 du Code de la propriété intellectuelle; Décret n°81-599 du 15 mai 1981 |  |  |  |
 | › Nom de l’imposition : | 9 | 9 | 9 |
 | › Majoration de 10% du montant maximum du droit fixe de la taxe pour frais de chambres de métiers |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds national de promotion du commerce et de l’artisanat |  |  |  |
+| › Fonds national de promotion du commerce et de l’artisanat |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1601 A du Code général des impôts |  |  |  |
+| › Art. 1601 A du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 326 | 326 | 326 |
 | › Contribution annuelle des distributeurs d’énergie électrique en basse tension |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds d’amortissement des charges d’électrification |  |  |  |
+| › Fonds d’amortissement des charges d’électrification |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 108 de la LFR du 31 décembre 1936 |  |  |  |
+| › Art. 108 de la LFR du 31 décembre 1936 |  |  |  |
 | › Nom de l’imposition : | 13 | 13 | 13 |
 | › Taxe pour le développement des industries de l’ameublement et du bois |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Comité de développement des industries françaises de l’ameublement (CODIFA); Centre technique du bois et de l’ameublement; Centre technique de la mécanique |  |  |  |
+| › Comité de développement des industries françaises de l’ameublement (CODIFA); Centre technique du bois et de l’ameublement; Centre technique de la mécanique |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 71 A de la LFR pour 2003; art 44 de la LFI pour 2005; art 109 de la LFI pour 2007 |  |  |  |
+| › Art 71 A de la LFR pour 2003; art 44 de la LFI pour 2005; art 109 de la LFI pour 2007 |  |  |  |
 | › Nom de l’imposition : | 9 | 9 | 9 |
 | › Taxe pour le développement des industries du cuir, de la maroquinerie, de la ganterie et de la chaussure |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Comité interprofessionnel de développement des industries du cuir, de la maroquinerie et de la chaussure et Centre technique Cuir Chaussure Maroquinerie |  |  |  |
+| › Comité interprofessionnel de développement des industries du cuir, de la maroquinerie et de la chaussure et Centre technique Cuir Chaussure Maroquinerie |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 71 B de la LFR pour 2003 et art 44 de la LFI pour 2005 |  |  |  |
+| › Art 71 B de la LFR pour 2003 et art 44 de la LFI pour 2005 |  |  |  |
 | › Nom de l’imposition : | 8 | 11 | 13 |
 | › Taxe pour le développement des industies de l’horlogerie, bijouterie, joaillerie, orfèvrerie et arts de la table |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Comité professionnel de développement de l’horlogerie, de la bijouterie, de la joaillerie et de l’orfèvrerie (CPDHBJO) |  |  |  |
+| › Comité professionnel de développement de l’horlogerie, de la bijouterie, de la joaillerie et de l’orfèvrerie (CPDHBJO) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 71 C de la LFR pour 2003; art 44 de la LFI pour 2005; art 110 de la LFI pour 2007 |  |  |  |
+| › Art 71 C de la LFR pour 2003; art 44 de la LFI pour 2005; art 110 de la LFI pour 2007 |  |  |  |
 | › Nom de l’imposition : | 10 | 10 | 10 |
 | › Taxe pour le développement des industries de l’habillement |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Comité de développement et de promotion de l’habillement |  |  |  |
+| › Comité de développement et de promotion de l’habillement |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 71 D de la LFR pour 2003 et art 44 de la LFI pour 2005 |  |  |  |
+| › Art 71 D de la LFR pour 2003 et art 44 de la LFI pour 2005 |  |  |  |
 | › Nom de l’imposition : | 57 | 65 | 71 |
 | › Taxe pour le développement des industries de la mécanique et de la construction métallique, des matériels et consommables de soudage et produits du décolletage et des matériels aérauliques et thermiques |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centres techniques industriels de la mécanique |  |  |  |
+| › Centres techniques industriels de la mécanique |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 71 E de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 modifié par l’article 43 du présent PLF |  |  |  |
+| › Art. 71 E de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 modifié par l’article 43 du présent PLF |  |  |  |
 | › Nom de l’imposition : | 17 | 18 | 17 |
 | › Taxe pour le développement des industries des matériaux de construction regroupant les industries du béton, de la terre cuite et des roches ornementales et de construction |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre d’étude et de recherche de l’industrie du béton; Centre technique des matériaux naturels de construction |  |  |  |
+| › Centre d’étude et de recherche de l’industrie du béton; Centre technique des matériaux naturels de construction |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 71 F de la LFR pour 2003 et art 111 de la LFI pour 2007 |  |  |  |
+| › Art 71 F de la LFR pour 2003 et art 111 de la LFI pour 2007 |  |  |  |
 | › Nom de l’imposition : | 3 | 3 | 3 |
 | › Taxe pour le développement de l’industrie de la conservation des produits agricoles |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre technique de la conservation des produits agricoles |  |  |  |
+| › Centre technique de la conservation des produits agricoles |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 72 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
+| › Art. 72 de la LFR pour 2003 n°2003-1312 du 30 décembre 2003 |  |  |  |
 | › Nom de l’imposition : | 1 | 1 | 1 |
 | ›› Taxe pour le comité professionnel des stocks stratégiques pétroliers |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Comité professionnel des stocks stratégiques pétroliers |  |  |  |
+| › Comité professionnel des stocks stratégiques pétroliers |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Loi 92-1443 du 31 décembre 1992 |  |  |  |
+| › Loi 92-1443 du 31 décembre 1992 |  |  |  |
 | › Nom de l’imposition : | 0 | 825 | 0 |
 | ›› Contribution sociale sur les bénéfices |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence nationale pour la recherche |  |  |  |
+| › Agence nationale pour la recherche |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 45 de la LFI pour 2007; suppression de l’affectation de la taxe proposée par le présent PLF avec nouvelle affectation à la sécurité sociale (art. 26 du présent PLF) |  |  |  |
+| › Art 45 de la LFI pour 2007; suppression de l’affectation de la taxe proposée par le présent PLF avec nouvelle affectation à la sécurité sociale (art. 26 du présent PLF) |  |  |  |
 | › Nom de l’imposition : | 0 | 130 | 0 |
 | ›› Contribution sociale sur les bénéfices |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ OSEO |  |  |  |
+| › OSEO |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 45 de la LFI pour 2007; suppression de l’affectation de la taxe proposée par le présent PLF avec nouvelle affectation à la sécurité sociale (art. 26 du présent PLF) |  |  |  |
+| › Art 45 de la LFI pour 2007; suppression de l’affectation de la taxe proposée par le présent PLF avec nouvelle affectation à la sécurité sociale (art. 26 du présent PLF) |  |  |  |
 | › Nom de l’imposition : | 0 | 89,1 | 88,2 |
 | › Taxe additionnelle à la taxe sur les installations nucléaires de base - Recherche |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence nationale pour la gestion des déchets radioactifs (ANDRA) |  |  |  |
+| › Agence nationale pour la gestion des déchets radioactifs (ANDRA) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 43 V de la LFI pour 2000 modifié par la loi n°2006-739 du 28 juin 2006 |  |  |  |
+| › Art. 43 V de la LFI pour 2000 modifié par la loi n°2006-739 du 28 juin 2006 |  |  |  |
 | › Nom de l’imposition : | 0 | 22 | 22 |
 | › Taxe additionnelle à la taxe sur les installations nucléaires de base - Accompagnement |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Groupements d’intérêt public "Objectif Meuse" et "Haute-Marne" |  |  |  |
+| › Groupements d’intérêt public "Objectif Meuse" et "Haute-Marne" |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 43 V de la LFI pour 2000 modifié par la loi n°2006-739 du 28 juin 2006 |  |  |  |
+| › Art. 43 V de la LFI pour 2000 modifié par la loi n°2006-739 du 28 juin 2006 |  |  |  |
 | › Nom de l’imposition : | 0 | 18 | 18 |
 | › Taxe additionnelle à la taxe sur les installations nucléaires de base - Diffusion technologique |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Groupements d’intérêt public "Objectif Meuse" et "Haute-Marne" |  |  |  |
+| › Groupements d’intérêt public "Objectif Meuse" et "Haute-Marne" |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 43 V de la LFI pour 2000 modifié par la loi n°2006-739 du 28 juin 2006 |  |  |  |
+| › Art. 43 V de la LFI pour 2000 modifié par la loi n°2006-739 du 28 juin 2006 |  |  |  |
 | › Nom de l’imposition : | 36 | 36 | 35 |
 | › Impôt sur les spectacles, jeux et divertissements |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1559 à 1566 du code général des impôts |  |  |  |
+| › Art. 1559 à 1566 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 19 | 20 | 20 |
 | › Surtaxe sur les eaux minérales |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art . 1582 du code général des impôts |  |  |  |
+| › Art . 1582 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 2 | 2 | 2 |
 | › Droit annuel de francisation et de navigation en Corse |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Collectivité territoriale de Corse |  |  |  |
+| › Collectivité territoriale de Corse |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 222 à 226 et 238 à 240 du Code des douanes |  |  |  |
+| › Art. 222 à 226 et 238 à 240 du Code des douanes |  |  |  |
 | › Nom de l’imposition : | 39 | 42 | 45 |
 | › Droit de consommation sur les tabacs en Corse |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Corse |  |  |  |
+| › Corse |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 268 bis du Code des douanes et Art. 575 E bis du Code général des impôts |  |  |  |
+| › Art. 268 bis du Code des douanes et Art. 575 E bis du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 839 | 867 | 895 |
 | › Droit d’octroi de mer et droit d’octroi de mer régional |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Collectivités territoriales des DOM |  |  |  |
+| › Collectivités territoriales des DOM |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Loi du 2 juillet 2004 n°2004-639 |  |  |  |
+| › Loi du 2 juillet 2004 n°2004-639 |  |  |  |
 | › Nom de l’imposition : | 502 | 511 | 519 |
 | › Taxe spéciale sur les carburants |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Régions de la Guadeloupe, de la Martinique, de la Guyane et de la Réunion |  |  |  |
+| › Régions de la Guadeloupe, de la Martinique, de la Guyane et de la Réunion |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 266 quater du code des douanes |  |  |  |
+| › Art. 266 quater du code des douanes |  |  |  |
 | › Nom de l’imposition : | 2 | 2 | 2 |
 | › Taxe due par les entreprises de transport public aérien et maritime sur les passagers embarqués |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Régions de la Guadeloupe, de la Martinique, de la Guyane et de la Réunion |  |  |  |
+| › Régions de la Guadeloupe, de la Martinique, de la Guyane et de la Réunion |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 285 ter du code des douanes |  |  |  |
+| › Art. 285 ter du code des douanes |  |  |  |
 | › Nom de l’imposition : | 285 | 294 | 306 |
 | › Droit départemental d’enregistrement sur les mutations à titre onéreux d’immeubles |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 1594 A du code général des impôts |  |  |  |
+| › Art 1594 A du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 7157 | 7371 | 7666 |
 | › Taxe de publicité foncière sur les mutations à titres onéreux |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 1594 A du code général des impôts |  |  |  |
+| › Art 1594 A du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 2294 | 2363 | 2457 |
 | › Taxe communale additionnelle à certains droits d’enregistrement |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1584 du code général des impôts |  |  |  |
+| › Art. 1584 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 115 | 118 | 123 |
 | › Taxe départementale additionnelle à certains droits d’enregistrement |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1595 du code général des impôts |  |  |  |
+| › Art. 1595 du code général des impôts |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Redevance proportionnelle sur l’énergie hydraulique |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes et départements |  |  |  |
+| › Communes et départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Loi du 16 octobre 1919 |  |  |  |
+| › Loi du 16 octobre 1919 |  |  |  |
 | › Nom de l’imposition : | 26 | 26 | 26 |
 | › Taxe due par les entreprises de transport public aérien et maritime |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Corse |  |  |  |
+| › Corse |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art.1599 vicies du code général des impôts |  |  |  |
+| › Art.1599 vicies du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 7 | 6 | 6 |
 | › Taxe sur les permis de conduire |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Régions |  |  |  |
+| › Régions |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1599 terdecies du code général des impôts |  |  |  |
+| › Art. 1599 terdecies du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 1852 | 1840 | 1907 |
 | › Taxe sur les certificats d’immatriculation des véhicules (cartes grises) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Régions |  |  |  |
+| › Régions |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1599 quindecies du code général des impôts |  |  |  |
+| › Art. 1599 quindecies du code général des impôts |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxe additionnelle sur les certificats d’immatriculation perçue au profit des communes de Saint-Martin et Saint-Barthélémy |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes de Saint-Martin et de Saint Barthélémy |  |  |  |
+| › Communes de Saint-Martin et de Saint Barthélémy |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1585 I du Code général des impôts |  |  |  |
+| › Art. 1585 I du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 162 | 173 | 181 |
 | › Taxe de séjour, taxe de séjour forfaitaire |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
+| › Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L2333-26 à L2333-46 du code général des collectivités territoriales |  |  |  |
+| › Art. L2333-26 à L2333-46 du code général des collectivités territoriales |  |  |  |
 | › Nom de l’imposition : | 4 | 4 | 4 |
 | › Taxe additionnelle départementale à la taxe de séjour |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L3333-1 du code général des collectivités territoriales |  |  |  |
+| › Art. L3333-1 du code général des collectivités territoriales |  |  |  |
 | › Nom de l’imposition : | 16 | 16 | 16 |
 | › Taxe communale sur les affiches réclames et enseignes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L2333-6 à L2333-16 du code général des collectivités territoriales |  |  |  |
+| › Art. L2333-6 à L2333-16 du code général des collectivités territoriales |  |  |  |
 | › Nom de l’imposition : | 0 | 0 | 0 |
 | ›› Taxe sur les véhicules publicitaires |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L2333-17 à L2333-20 du code général des collectivités territoriales |  |  |  |
+| › Art. L2333-17 à L2333-20 du code général des collectivités territoriales |  |  |  |
 | › Nom de l’imposition : | 26 | 26 | 26 |
 | › Taxe sur les emplacements publicitaires fixes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L2333-21 à L2333-25 du code général des collectivités territoriales |  |  |  |
+| › Art. L2333-21 à L2333-25 du code général des collectivités territoriales |  |  |  |
 | › Nom de l’imposition : | 43 | 43 | 43 |
 | › Taxe sur les remontées mécaniques |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements |  |  |  |
+| › Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L2333-49 à L2333-53, L3333-4 à L3333-7 du code général des collectivités territoriales |  |  |  |
+| › Art. L2333-49 à L2333-53, L3333-4 à L3333-7 du code général des collectivités territoriales |  |  |  |
 | › Nom de l’imposition : | 1509 | 1538 | 1567 |
 | › Taxe locale sur l’électricité |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements |  |  |  |
+| › Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L2333-2 et suivants du code général des collectivités territoriales |  |  |  |
+| › Art. L2333-2 et suivants du code général des collectivités territoriales |  |  |  |
 | › Nom de l’imposition : | 4601 | 4808 | 5096 |
 | › Taxes d’enlèvement des ordures ménagères |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
+| › Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1520 à 1526 du code général des impôts |  |  |  |
+| › Art. 1520 à 1526 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 69 | 69 | 69 |
 | › Taxe de balayage |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1528 du code général des impôts |  |  |  |
+| › Art. 1528 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 25,6 | 24 | 23 |
 | › Redevances communale et départementale des mines |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements |  |  |  |
+| › Communes ou établissements publics de coopération intercommunale à fiscalité propre et départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1519 et 1587 du code général des impôts |  |  |  |
+| › Art. 1519 et 1587 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 171 | 182 | 190 |
 | › Imposition forfaitaire annuelle sur les pylônes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1519 A du code général des impôts |  |  |  |
+| › Art. 1519 A du code général des impôts |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxe d’usage des abattoirs publics |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Collectivité territoriale propriétaire de l’abattoir |  |  |  |
+| › Collectivité territoriale propriétaire de l’abattoir |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 2333-1 du code général des collectivités territoriales |  |  |  |
+| › Art. L. 2333-1 du code général des collectivités territoriales |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxes de trottoir et de pavage |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L. 2333-58 à L. 2333-63 du code général des collectivités territoriales |  |  |  |
+| › Art. L. 2333-58 à L. 2333-63 du code général des collectivités territoriales |  |  |  |
 | › Nom de l’imposition : | 333 | 350 | 367 |
 | › Prélèvement progressif sur le produit des jeux dans les casinos au profit des communes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
+| › Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L2333-54 à L. 2333-57 du code général des collectivités territoriales |  |  |  |
+| › Art. L2333-54 à L. 2333-57 du code général des collectivités territoriales |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxe sur les activités commerciales non salariées à durée saisonnière |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art.L 2333-88 à L 2333-91 du code général des collectivités territoriales |  |  |  |
+| › Art.L 2333-88 à L 2333-91 du code général des collectivités territoriales |  |  |  |
 | › Nom de l’imposition : | 1 | 1 | 1 |
 | ›› Droit départemental de passage sur les ouvrages d’art reliant le continent aux îles maritimes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L.173-3 du Code de la voirie routière; Art. L.321-11 du Code de l’environnement |  |  |  |
+| › Art. L.173-3 du Code de la voirie routière; Art. L.321-11 du Code de l’environnement |  |  |  |
 | › Nom de l’imposition : | 0 | nd | nd |
 | ›› Taxe sur la cession de terrains devenus constructibles |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
+| › Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1529 du code général des impôts |  |  |  |
+| › Art. 1529 du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 0 | 0 | nd |
 | ›› Taxes sur les friches commerciales |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
+| › Communes ou établissements publics de coopération intercommunale à fiscalité propre |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1530 du code général des impôts (à compter de 2008) |  |  |  |
+| › Art. 1530 du code général des impôts (à compter de 2008) |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxe sur les éoliennes maritimes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes (par l’intermédiaire du Fonds national de compensation de l’énergie éolienne en mer) |  |  |  |
+| › Communes (par l’intermédiaire du Fonds national de compensation de l’énergie éolienne en mer) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1519 B et C du code général des impôts |  |  |  |
+| › Art. 1519 B et C du code général des impôts |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxe sur les déchets réceptionnés dans une installation de stockage ou un incinérateur de déchets ménagers |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
@@ -3970,7 +3973,7 @@ Secteur agricole
 <!-- entete-page: PLF 2008 Voies et Moyens -->
 <!-- pied-page: 143 -->
 
-♦ Communes
+- Communes
 
 <!-- p. 144 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
@@ -3980,65 +3983,65 @@ Secteur agricole
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L.2333-92 et suivants du Code général des collectivités territoriales |  |  |  |
+| › Art. L.2333-92 et suivants du Code général des collectivités territoriales |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxe pour non-raccordement à l’égout |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L.1331-7 du Code de la santé publique |  |  |  |
+| › Art. L.1331-7 du Code de la santé publique |  |  |  |
 | › Nom de l’imposition : | 12 | 12 | 12 |
 | › Taxes dans le domaine funéraire |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes |  |  |  |
+| › Communes |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L.2223-22 du Code général des collectivités territoriales |  |  |  |
+| › Art. L.2223-22 du Code général des collectivités territoriales |  |  |  |
 | › Nom de l’imposition : | 4942 | 4942 | 4971 |
 | › Taxe intérieure sur les produits pétroliers |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 59 de la loi de finances pour 2004 n°2003-1311 du 30/12/2003 |  |  |  |
+| › Art. 59 de la loi de finances pour 2004 n°2003-1311 du 30/12/2003 |  |  |  |
 | › Nom de l’imposition : | 1036 | 2321 | 2755 |
 | › Taxe intérieure sur les produits pétroliers |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Régions |  |  |  |
+| › Régions |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 40 de la LFI 2006, art. 29 de la LFI 2007 et modification proposée à l’art. 13 du présent PLF |  |  |  |
+| › Art. 40 de la LFI 2006, art. 29 de la LFI 2007 et modification proposée à l’art. 13 du présent PLF |  |  |  |
 | › Nom de l’imposition : | 1200 | 2101 | 2727 |
 | › Taxe sur les conventions d’assurance |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Départements |  |  |  |
+| › Départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1001 du code général des impôts; Divers textes de loi de finances depuis l’article 53 de la LFI 2005; modification proposée au présent PLF, article 14 |  |  |  |
+| › Art. 1001 du code général des impôts; Divers textes de loi de finances depuis l’article 53 de la LFI 2005; modification proposée au présent PLF, article 14 |  |  |  |
 | › Nom de l’imposition : | 18858 | 19677 | 20406 |
 | › Taxe foncière sur les propriétés bâties |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes, groupements de communes à fiscalité propre, départements et régions (sauf région Île-de-France) |  |  |  |
+| › Communes, groupements de communes à fiscalité propre, départements et régions (sauf région Île-de-France) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 1379 à 1391 D du Code général des impôts |  |  |  |
+| › Art 1379 à 1391 D du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 814 | 834 | 848 |
 | › Taxe foncière sur les propriétés non bâties |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes, groupements de communes à fiscalité propre, départements et régions (sauf région Île-de-France) |  |  |  |
+| › Communes, groupements de communes à fiscalité propre, départements et régions (sauf région Île-de-France) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1379 et 1393 à 1398 A du Code général des impôts |  |  |  |
+| › Art. 1379 et 1393 à 1398 A du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 14130 | 14737 | 15297 |
 | › Taxe d’habitation |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Commmunes et groupements de communes; départements |  |  |  |
+| › Commmunes et groupements de communes; départements |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1379, 1379 bis et 1407 à 1417 du Code général des impôts |  |  |  |
+| › Art. 1379, 1379 bis et 1407 à 1417 du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 0 | 0 | nd |
 | ›› Taxe annuelle d’habitation sur les résidences mobiles terrestres |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds départemental d’aménagement, de maintenance et de gestion des aires d’accueil des gens du voyage |  |  |  |
+| › Fonds départemental d’aménagement, de maintenance et de gestion des aires d’accueil des gens du voyage |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1595 quater du Code général des impôts |  |  |  |
+| › Art. 1595 quater du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 26785 | 27894 | 28798 |
 | › Taxe professionnelle |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Communes, groupements de communes à fiscalité propre, départements et régions (sauf région Île-de-France) |  |  |  |
+| › Communes, groupements de communes à fiscalité propre, départements et régions (sauf région Île-de-France) |  |  |  |
 | Textes législatifs : |  |  |  |
 <!-- /tableau -->
 
@@ -4046,7 +4049,7 @@ Secteur agricole
 <!-- entete-page: PLF 2008 Voies et Moyens -->
 <!-- pied-page: 145 -->
 
-♦ Art. 1379, 1379 bis et 1447 à 1479 du Code général des impôts
+- Art. 1379, 1379 bis et 1447 à 1479 du Code général des impôts
 
 <!-- p. 146 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
@@ -4062,41 +4065,41 @@ Secteur culturel
 | Nom de l’imposition : | 7,6 | 8,2 | 8,2 |
 | Cotisations (normale et supplémentaire) des entreprises cinématographiques |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre national de la cinématographie (CNC) |  |  |  |
+| › Centre national de la cinématographie (CNC) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 8 et 10 du Code de l’industrie cinématographique |  |  |  |
+| › Art. 8 et 10 du Code de l’industrie cinématographique |  |  |  |
 | › Nom de l’imposition : | 4,8 | 3,6 | 3,8 |
 | › Taxe sur les spectacles perçue au profit de l’Association pour le soutien du théâtre privé |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Association pour le soutien du théâtre privé |  |  |  |
+| › Association pour le soutien du théâtre privé |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 76 et 77 LFR 2003; art. 60 LFR 2004; art 86 LFI 2006 |  |  |  |
+| › Art. 76 et 77 LFR 2003; art. 60 LFR 2004; art 86 LFI 2006 |  |  |  |
 | › Nom de l’imposition : | 14,5 | 15,9 | 16,5 |
 | › Taxe sur les spectacles de variétés |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre national de la chanson de variétés et du jazz |  |  |  |
+| › Centre national de la chanson de variétés et du jazz |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 76 LFR 2003 |  |  |  |
+| › Art. 76 LFR 2003 |  |  |  |
 | › Nom de l’imposition : | 5,6 | 5 | 5 |
 | › Taxe sur l’édition des ouvrages de librairie |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre national du livre |  |  |  |
+| › Centre national du livre |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1609 undecies à quindecies du Code général des impôts |  |  |  |
+| › Art. 1609 undecies à quindecies du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 15 | 30,2 | 30 |
 | › Taxe sur les appareils de reproduction ou d’impression |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre national du livre |  |  |  |
+| › Centre national du livre |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1609 undecies à quindecies du Code général des impôts |  |  |  |
+| › Art. 1609 undecies à quindecies du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 66,7 | 65 | 65 |
 | › Redevance d’archéologie préventive |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds national pour l’archéologie préventive; Institut national de recherche en archéologie préventive (INRAP); Services locaux d’archéologie |  |  |  |
+| › Fonds national pour l’archéologie préventive; Institut national de recherche en archéologie préventive (INRAP); Services locaux d’archéologie |  |  |  |
 | Textes législatifs : |  |  |  |
 <!-- /tableau -->
 
-♦ Loi du 1er août 2003 et art. 17 de la loi du 9 août 2004
+- Loi du 1er août 2003 et art. 17 de la loi du 9 août 2004
 
 <!-- p. 147 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
@@ -4112,11 +4115,11 @@ Taxe additionnelle aux droits d’enregistrement et à la taxe de publicité fon
 
 ###### Organismes bénéficiaires :
 
-♦ Centre des monuments nationaux
+- Centre des monuments nationaux
 
 ###### Textes législatifs :
 
-♦ Art. 678 bis du Code général des impôts; rebudgétisation de la taxe proposée au présent PLF (article 23)
+- Art. 678 bis du Code général des impôts; rebudgétisation de la taxe proposée au présent PLF (article 23)
 
 <!-- p. 148 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
@@ -4132,87 +4135,87 @@ Environnement
 | Nom de l’imposition : | 1677 | 1729 | 1852 |
 | Redevances pour pollution de l’eau, modernisation des réseaux de collecte, pollutions diffuses, prélèvement sur la ressource en eau, stockage d’eau en période d’étiage, obstacle sur les cours d’eau et protection du milieu aquatique |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agences de l’eau |  |  |  |
+| › Agences de l’eau |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L213-10 du Code de l’environnement |  |  |  |
+| › Art L213-10 du Code de l’environnement |  |  |  |
 | › Nom de l’imposition : | 1 | 1 | 1 |
 | ›› Taxe sur les passagers maritimes embarqués à destination d’espaces naturels protégés |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Parc naturel de Port-Cros, Conservatoire de l’espace littoral et des rivages lacustres, Office national des forêts, Collectivités concernées par la taxe |  |  |  |
+| › Parc naturel de Port-Cros, Conservatoire de l’espace littoral et des rivages lacustres, Office national des forêts, Collectivités concernées par la taxe |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 285 quater du Code des douanes; décret n°96-25 du 1er janvier 1996 (modalités); décret n°96-555 du 21 janvier 1996 (liste des sites) |  |  |  |
+| › Art 285 quater du Code des douanes; décret n°96-25 du 1er janvier 1996 (modalités); décret n°96-555 du 21 janvier 1996 (liste des sites) |  |  |  |
 | › Nom de l’imposition : | 24,2 | 35 | 35 |
 | › Droit de francisation et de navigation |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Conservatoire de l’espace littoral et des rivages lacustres |  |  |  |
+| › Conservatoire de l’espace littoral et des rivages lacustres |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 224 du Code des douanes; reconduction de l’affectation proposée au présent PLF (article 25) |  |  |  |
+| › Art 224 du Code des douanes; reconduction de l’affectation proposée au présent PLF (article 25) |  |  |  |
 | Nom de l’imposition : | nd | nd | nd |
 | › Taxe sur les boues d’épuration urbaines ou industrielles |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds de garantie des risques liés à l’épandage des boues d’épuration urbaines ou industrielles |  |  |  |
+| › Fonds de garantie des risques liés à l’épandage des boues d’épuration urbaines ou industrielles |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 302 bis ZF du Code général des impôts |  |  |  |
+| › Art 302 bis ZF du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 0,2 | 5,8 | 5,4 |
 | › Redevances biocides |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence française de sécurité sanitaire de l’environnement et du travail (AFSSET) |  |  |  |
+| › Agence française de sécurité sanitaire de l’environnement et du travail (AFSSET) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L522.8 du Code de l’environnement |  |  |  |
+| › Art L522.8 du Code de l’environnement |  |  |  |
 | › Nom de l’imposition : | 6 | 19 | 0 |
 | › Taxe sur les voitures particulières les plus polluantes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  |  |  |
+| › Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 1635 bis O du Code général des impôts; rebudgétisation proposée au présent PLF (article 20) |  |  |  |
+| › Art 1635 bis O du Code général des impôts; rebudgétisation proposée au présent PLF (article 20) |  |  |  |
 | › Nom de l’imposition : | 187 | 193 | 0 |
 | › Taxe intérieure sur les consommations de gaz naturel |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  |  |  |
+| › Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 58 de la LFI 2006; rebudgétisation proposée au présent PLF (article 20) |  |  |  |
+| › Art 58 de la LFI 2006; rebudgétisation proposée au présent PLF (article 20) |  |  |  |
 | › Nom de l’imposition : | 0 | 2,5 | 0 |
 | ›› Taxe intérieure de consommation sur les houilles, lignites et cokes |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  |  |  |
+| › Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 266 quinquies B du code des douanes; rebudgétisation proposée au présent PLF (article 20) |  |  |  |
+| › Art 266 quinquies B du code des douanes; rebudgétisation proposée au présent PLF (article 20) |  |  |  |
 | › Nom de l’imposition : | 0 | 25 | 242 |
 | › Taxe générale sur les activités polluantes (TGAP) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  |  |  |
+| › Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 266 sexies du Code des douanes; article 20 du présent PLF |  |  |  |
+| › Art 266 sexies du Code des douanes; article 20 du présent PLF |  |  |  |
 | › Nom de l’imposition : | 32,3 | 10 | 0 |
 | › Taxe piscicole |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Office national de l’eau et des milieux aquatiques (ONEMA) |  |  |  |
+| › Office national de l’eau et des milieux aquatiques (ONEMA) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 141 du Code rural; loi 2006-1772 du 30 décembre 2006 sur l’eau et les milieux aquatiques - suppression à/c de 2008 |  |  |  |
+| › Art 141 du Code rural; loi 2006-1772 du 30 décembre 2006 sur l’eau et les milieux aquatiques - suppression à/c de 2008 |  |  |  |
 | › Nom de l’imposition : | 72,2 | 73 | 74,7 |
 | › Redevances cynégétiques |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Office national de la chasse et de la faune sauvage (ONCFS) |  |  |  |
+| › Office national de la chasse et de la faune sauvage (ONCFS) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L423-12 du Code de l’environnement |  |  |  |
+| › Art L423-12 du Code de l’environnement |  |  |  |
 | › Nom de l’imposition : | 25 | 50 | 50 |
 | › Prélèvement sur le produit des primes ou cotisations additionnelles relatives à la grarantie contre le risque de catastrophes naturelles |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds de prévention des risques naturels majeurs (FPRNM) |  |  |  |
+| › Fonds de prévention des risques naturels majeurs (FPRNM) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 1635 bis AD du Code général des impôts |  |  |  |
+| › Art 1635 bis AD du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 4 | 10 | 0 |
 | › Taxe sur les installations nucléaires de base |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Institut de radioprotection et de sûreté nucléaire (IRSN) |  |  |  |
+| › Institut de radioprotection et de sûreté nucléaire (IRSN) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 42 LFI 2007; rebudgétisation effective au présent PLF |  |  |  |
+| › Art 42 LFI 2007; rebudgétisation effective au présent PLF |  |  |  |
 | › Nom de l’imposition : | 0 | 23 | 83 |
 | › Prélèvement de solidarité sur l’eau |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agences de l’eau; Office national de l’eau et des milieux aquatiques (ONEMA) |  |  |  |
+| › Agences de l’eau; Office national de l’eau et des milieux aquatiques (ONEMA) |  |  |  |
 | Textes législatifs : |  |  |  |
-| ♦ loi 2006-1772 du 30 décembre 2006 sur l’eau et les milieux aquatiques |  |  |  |
+| loi 2006-1772 du 30 décembre 2006 sur l’eau et les milieux aquatiques |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 150 -->
@@ -4233,69 +4236,69 @@ Divers
 | Nom de l’imposition : | 6 | 6 | 7 |
 | Redevance due par les employeurs de main-d’oeuvre étrangère permanente et saisonnière |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
+| › Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L.341-2, L.341-9, R.341-25 et R.341-7 du Code du travail |  |  |  |
+| › Art. L.341-2, L.341-9, R.341-25 et R.341-7 du Code du travail |  |  |  |
 | › Nom de l’imposition : | 10 | 24 | 22 |
 | › Taxe applicable lors du renouvellement des autorisations de travail aux travailleurs étrangers |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
+| › Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1635 bis du code général des impôts |  |  |  |
+| › Art. 1635 bis du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 4 | 3 | 3 |
 | › Redevance perçue à l’occasion de l’introduction des familles étrangères en France |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
+| › Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L341-9 du code du travail |  |  |  |
+| › Art. L341-9 du code du travail |  |  |  |
 | › Nom de l’imposition : | 2 | 3 | 3 |
 | › Contribution spéciale versée par les employeurs de main-d’oeuvre en situation irrégulière |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
+| › Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L.341-7, R.341-33 à R.341-35 du Code du travail |  |  |  |
+| › Art. L.341-7, R.341-33 à R.341-35 du Code du travail |  |  |  |
 | › Nom de l’imposition : | 20 | 22 | 22 |
 | › Taxe perçue à l’occasion de la délivrance du premier titre de séjour |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
+| › Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1635-0 bis du CGI |  |  |  |
+| › Art. 1635-0 bis du CGI |  |  |  |
 | › Nom de l’imposition : | 9 | 11 | 15 |
 | › Taxe applicable aux demandes de validation d’une attestation d’accueil |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
+| › Agence nationale de l’accueil des étrangers et des migrations (ANAEM) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1635 bis-0 A du code général des impôts; revalorisation de la taxe proposée au présent PLF (article 51) |  |  |  |
+| › Art. 1635 bis-0 A du code général des impôts; revalorisation de la taxe proposée au présent PLF (article 51) |  |  |  |
 | › Nom de l’imposition : | 6,8 | 7 | 7 |
 | › Taxes sur les primes d’assurance |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Fonds de garantie des assurances obligatoires de dommages (FGAO) |  |  |  |
+| › Fonds de garantie des assurances obligatoires de dommages (FGAO) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L.421-1 à 421-7 du Code des assurances |  |  |  |
+| › Art. L.421-1 à 421-7 du Code des assurances |  |  |  |
 | › Nom de l’imposition : | 24,5 | 27,4 | 28,5 |
 | › Contribution pour frais de contrôle |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Autorité de contrôle des assurances et des mutuelles (ACAM, ex-CCAMIP) |  |  |  |
+| › Autorité de contrôle des assurances et des mutuelles (ACAM, ex-CCAMIP) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L 310-12-4 du code des assurances |  |  |  |
+| › Art L 310-12-4 du code des assurances |  |  |  |
 | › Nom de l’imposition : | 56,7 | 53,1 | 57,5 |
 | › Droits et contributions pour frais de contrôle |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Autorité des marchés financiers (AMF) |  |  |  |
+| › Autorité des marchés financiers (AMF) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art L621-5-3 et D621-27 et suiv. du Code monétaire et financier |  |  |  |
+| › Art L621-5-3 et D621-27 et suiv. du Code monétaire et financier |  |  |  |
 | › Nom de l’imposition : | 0 | 45 | 47 |
 | › Droits de timbre sur les passeports sécurisés |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Agence nationale des titres sécurisés (ANTS) |  |  |  |
+| › Agence nationale des titres sécurisés (ANTS) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 46 de la LFI pour 2007; augmentation de l’affectation proposée au présent PLF (article 21) |  |  |  |
+| › Art. 46 de la LFI pour 2007; augmentation de l’affectation proposée au présent PLF (article 21) |  |  |  |
 | › Nom de l’imposition : | 38 | 40 | 40 |
 | › Contribution sur la cession à un service de télévision des droits de diffusion de manifestations ou de compétitions sportives |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Centre national de développement du sport (CNDS) |  |  |  |
+| › Centre national de développement du sport (CNDS) |  |  |  |
 | Textes législatifs : |  |  |  |
-| › ♦ Art 302 bis ZE du Code général des impôts |  |  |  |
+| › Art 302 bis ZE du Code général des impôts |  |  |  |
 | › Nom de l’imposition : | 0 | nd | nd |
 | ›› Contribution perçue au profit de l’Institut national de prévention et d’éducation pour la santé (INPES) |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
@@ -4305,7 +4308,7 @@ Divers
 <!-- entete-page: PLF 2008 Voies et Moyens -->
 <!-- pied-page: 152 -->
 
-♦ Institut national de prévention et d’éducation pour la santé
+- Institut national de prévention et d’éducation pour la santé
 
 <!-- p. 153 -->
 <!-- entete-page: PLF 2008 Voies et Moyens -->
@@ -4315,14 +4318,14 @@ Divers
 | Description | Recettes nettes (M €) › 2006 | Recettes nettes (M €) › Prévision › 2007 | Recettes nettes (M €) › Prévision › 2008 |
 | --- | --- | --- | --- |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1609 octovicies du code général des impôts |  |  |  |
+| › Art. 1609 octovicies du code général des impôts |  |  |  |
 | › Nom de l’imposition : | 173 | 196 | 226 |
 | › Produits des jeux exploités par la Française des Jeux |  |  |  |
 | Organismes bénéficiaires : |  |  |  |
 <!-- /tableau -->
 
-♦ Centre national de développement du sport (CNDS)
+- Centre national de développement du sport (CNDS)
 
 ###### Textes législatifs :
 
-♦ art 53 de la LFI pour 2006; majoration de l’affectation proposée au présent PLF (article 22)
+- art 53 de la LFI pour 2006; majoration de l’affectation proposée au présent PLF (article 22)

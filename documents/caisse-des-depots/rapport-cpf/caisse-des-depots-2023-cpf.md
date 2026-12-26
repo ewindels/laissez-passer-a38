@@ -2124,7 +2124,7 @@ Les charges évaluatives sont composées de coûts liés aux activités de conte
 
 Selon les termes de la COP « Les charges évaluatives sont prélevées directement sur le fonds des contributions obligatoires une fois par an, sur la base des frais réellement engagés ».
 
-###### ❖Coûts liés aux activités de contentieux :
+###### Coûts liés aux activités de contentieux :
 
 Le contentieux concerne les litiges apparus dans le cadre de l’activité courante de gestion du fonds, incluant précontentieux et contentieux juridique.
 
@@ -2134,11 +2134,11 @@ Les coûts des activités de contentieux sont composés de :
 
 recouvrement des créances.
 
-###### ❖Coûts liés à l’achat de données sociales :
+###### Coûts liés à l’achat de données sociales :
 
 Les données sociales sont achetées par la CDC auprès d’organismes tiers afin d’alimenter annuellement les comptes des titulaires.
 
-###### ❖Authentification sécurisée par le dispositif FranceConnect+ :
+###### Authentification sécurisée par le dispositif FranceConnect+ :
 
 Depuis le 25 octobre 2022, le service Mon Compte Formation est adossé à la solution FranceConnect+ qui permet une authentification sécurisée à la plateforme et diminue le risque de fraude.
 

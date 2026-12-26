@@ -1048,9 +1048,7 @@ Le métier du Capital-développement investit directement en fonds propres, quas
 
 Ce métier inclut les activités :
 
-- Large Cap et Partenariats Fonds Souverains, afin d’accompagner le développement des ETI et grandes entreprises françaises et s’allier aux investisseurs de long terme et fonds souverains
-
-(17,1 Md€ sous gestion) ;
+- Large Cap et Partenariats Fonds Souverains, afin d’accompagner le développement des ETI et grandes entreprises françaises et s’allier aux investisseurs de long terme et fonds souverains (17,1 Md€ sous gestion) ;
 
 - Mid Cap, afin d’accélérer la croissance des PME et ETI indépendantes à fort potentiel (2,4 Md€ sous gestion) ;
 
@@ -1088,9 +1086,7 @@ GE (notamment Malteries Soufflet, Worldline) mais également dans des ETI au cœ
 
 French Touch (Mediawan) ou la cybersécurité (Chapsvision) ;
 
-- L’activité des fonds Mid Cap dette et equity (capitaux propres) s’élève à 257 M€ notamment grâce à une année record des activités de Dette (206 M€, soit +52% par rapport à 2022), portées notamment par les investissements en Obligations Relance. En dette tout comme en equity, et dans la continuité de 2022, l’activité se concentre sur les secteurs de la santé
-
-(Guerbet, Edukea, Laboratoires Delbert), de l’industrie (BCF Life Sciences, AB Process,
+- L’activité des fonds Mid Cap dette et equity (capitaux propres) s’élève à 257 M€ notamment grâce à une année record des activités de Dette (206 M€, soit +52% par rapport à 2022), portées notamment par les investissements en Obligations Relance. En dette tout comme en equity, et dans la continuité de 2022, l’activité se concentre sur les secteurs de la santé (Guerbet, Edukea, Laboratoires Delbert), de l’industrie (BCF Life Sciences, AB Process,
 
 Wichard) et du numérique, y.c. l’intelligence artificielle (Braincube, Groupe Passman,
 
@@ -2008,15 +2004,11 @@ l’essentiel constitués de la rémunération versée par l’État (Aides à l
 
 o La rémunération versée à Bpifrance par l’État pour l’activité de Garantie est constituée par les éléments suivants :
 
-▪ Pour la gestion des prêts garantis par l’État (PGE) : un défraiement par l’État à
+- Pour la gestion des prêts garantis par l’État (PGE) : un défraiement par l’État à partir de crédits du programme 363 « Compétitivité » sur présentation de justificatifs des dépenses engagées ;
 
-partir de crédits du programme 363 « Compétitivité » sur présentation de justificatifs des dépenses engagées ;
+- Pour la gestion des prêts étudiants garantis par l’État, Bpifrance est rémunéré de la façon suivante :
 
-▪ Pour la gestion des prêts étudiants garantis par l’État, Bpifrance est rémunéré
-
-de la façon suivante :
-
-➢ A la mise en place, une dotation forfaitaire lors de la création et à la mise en place du fonds (à partir de crédits au titre de l’enseignement supérieur et de la recherche) ;
+- A la mise en place, une dotation forfaitaire lors de la création et à la mise en place du fonds (à partir de crédits au titre de l’enseignement supérieur et de la recherche) ;
 
 [^14]: 14 Composé d’administrateurs indépendants et d’administrateurs représentant l’État (APE, Trésor) et la Caisse des Dépôts.
 
@@ -2024,13 +2016,9 @@ de la façon suivante :
 <!-- entete-page: PLF 2025 – Rapport relatif aux liens financiers entre l’État et le Groupe Bpifrance -->
 <!-- pied-page: 74 -->
 
-➢ Dans le cadre de la gestion récurrente, Bpifrance conserve la moitié
+- Dans le cadre de la gestion récurrente, Bpifrance conserve la moitié des commissions qui sont acquittées et une marge d’intermédiation du fait de la gestion financière de 10% du résultat financier si ce dernier est positif.
 
-des commissions qui sont acquittées et une marge d’intermédiation du fait de la gestion financière de 10% du résultat financier si ce dernier est positif.
-
-▪ Pour la garantie classique, la rémunération suit les modalités prévues dans les
-
-conventions avec l’État, essentiellement par transfert d'une quote-part des commissions perçues par les fonds de garantie.
+- Pour la garantie classique, la rémunération suit les modalités prévues dans les conventions avec l’État, essentiellement par transfert d'une quote-part des commissions perçues par les fonds de garantie.
 
 o La différence entre les revenus totaux de Bpifrance et la rémunération versée par
 

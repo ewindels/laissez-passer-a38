@@ -205,11 +205,11 @@ Jeunesse.
 
 favoriser les apprentissages et la maîtrise des fondamentaux. Cette mesure vient compléter la politique de dédoublement, qui porte uniquement sur les classes de grande section, CP et CE1 situées en Rep et Rep+. Celle-ci prévoit de dédoubler les classes, avec un objectif de 12 élèves par classe (1). Le dédoublement a été mis en place en primaire selon le calendrier suivant :
 
-# – rentrée 2017 : dédoublement des CP en Rep+ ;
+- rentrée 2017 : dédoublement des CP en Rep+ ;
 
-# – rentrée 2018 : dédoublement des CE1 en Rep+ et dédoublement des CP en Rep ;
+- rentrée 2018 : dédoublement des CE1 en Rep+ et dédoublement des CP en Rep ;
 
-# – rentrée 2019 : dédoublement des CE1 en Rep.
+- rentrée 2019 : dédoublement des CE1 en Rep.
 
 Puis, à compter de la rentrée 2020, ce dédoublement a été étendu aux classes de grande section de maternelle en éducation prioritaire. Selon les informations communiquées au rapporteur spécial par la direction générale de l’enseignement scolaire (DGESCO), la mise en œuvre de cette politique a été achevée à la rentrée 2024.
 

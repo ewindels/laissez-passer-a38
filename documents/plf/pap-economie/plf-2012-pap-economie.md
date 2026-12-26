@@ -214,9 +214,7 @@ Le réseau international du ministère est également profondément remanié par
 
 23 juillet 2010 relative aux réseaux consulaires, au commerce, à l’artisanat et aux services renforce l’échelon régional afin d’accroître l’efficacité des deux réseaux consulaires et prévoit une baisse de la taxe payée par les entreprises pour financer les chambres ;
 
-- le traitement des dossiers d’aides relevant du fonds d’intervention pour les services, l’artisanat et le commerce
-
-(FISAC) a été transféré des préfectures aux DIRECCTE le 1er janvier 2011 avec pour objectif la réduction des délais de traitement dès la fin de l’année 2011 ;
+- le traitement des dossiers d’aides relevant du fonds d’intervention pour les services, l’artisanat et le commerce (FISAC) a été transféré des préfectures aux DIRECCTE le 1er janvier 2011 avec pour objectif la réduction des délais de traitement dès la fin de l’année 2011 ;
 
 - une nouvelle revalorisation de la tarification des études régionales de l’INSEE est intervenue au 1er janvier 2011 et la prochaine revalorisation de janvier 2012 sera réalisée sur la base d’une méthodologie rénovée issue d’un audit remis le 25 mars 2011, permettant d’affiner l’évaluation du coût de ces études ;
 
@@ -3709,9 +3707,7 @@ L'Institut national de la propriété industrielle est un établissement public 
 
 - axe 3 : faciliter l'accès à l'information sur la propriété industrielle et les entreprises, via Internet.
 
-- axe 4 : contribuer à l'amélioration de l'environnement juridique et institutionnel aux niveaux national, européen et
-
-international.
+- axe 4 : contribuer à l'amélioration de l'environnement juridique et institutionnel aux niveaux national, européen et international.
 
 - axe 5 : être acteur central de la lutte contre la contrefaçon.
 
@@ -3877,9 +3873,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- p. 112 -->
 <!-- entete-page: 112 Développement des entreprises et de l’emploi Programme n° 134 OPÉRATEURS PLF 2012 -->
 
-- Autres subventions d’investissement et dotations : les 1,7 M€ correspondent à la part investissement des
-
-conventions signées avec différentes administrations, dont 1,5 M€ accordés par  la DGCIS ;
+- Autres subventions d’investissement et dotations : les 1,7 M€ correspondent à la part investissement des conventions signées avec différentes administrations, dont 1,5 M€ accordés par la DGCIS ;
 
 - Autres ressources : cessions d’immobilisations financières
 
@@ -6068,9 +6062,7 @@ Les crédits demandés hors dépenses de personnel pour 2012 sont en hausse de 2
 
 - de l’accroissement du budget consacré à l’installation et au fonctionnement du centre statistique de Metz (+2,1 M€ en AE et +1,6 M€ en CP) ;
 
-- pour le solde, d’une diminution des dépenses de fonctionnement de l’Institut, notamment des loyers budgétaires
-
-(-0,3 M€).
+- pour le solde, d’une diminution des dépenses de fonctionnement de l’Institut, notamment des loyers budgétaires (-0,3 M€).
 
 En outre, pour le programme 220, les dépenses hors titre 2 sont couvertes pour partie par la rémunération de services rendus par l’INSEE. Ces ressources sont rattachées par voie d’attribution de produits, en application de la procédure définie dans l’article 17-III de la loi organique n° 2001-692 relative aux lois de finances. Ces prestations fournies par l’INSEE sont des prestations d’ordre général (vente de publication, mise à disposition du répertoire SIRENE, organisation de conférences ou de séminaires, conventions d’études) prévues par le décret n° 95-171 du 17 février 1995.
 

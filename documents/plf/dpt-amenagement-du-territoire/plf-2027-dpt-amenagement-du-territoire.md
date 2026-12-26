@@ -244,8 +244,6 @@ D’autres programmes conduits par l’ANCT concourent également au soutien de 
 <!-- p. 13 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
-#### •
-
 - les mesures en faveur de l’inclusion numérique pilotées par l’ANCT : il s’agit des plans « France Très Haut Débit » (avec l’objectif de parvenir à une couverture nationale complète en fibre optique jusqu’à l’abonné d’ici à la fin de 2025) et « New deal mobile » (pour garantir une couverture mobile à 100 % des Français), ainsi que le programme « Nouveaux lieux, nouveaux liens » qui vise à proposer aux citoyens, partout sur le territoire, de nouvelles activités et de nouveaux services regroupés dans des tiers lieux, avec le lancement de la 10e vague du dispositif « Fabriques de Territoires », et l’ouverture d’une sélection de 16 projets de coopération territoriale portés par des Manufactures de proximité existantes.
 
 #### Le déploiement des programmes de l’Agence nationale de la cohésion des territoires pour répondre aux enjeux de l’aménagement du territoire et mieux accompagner les collectivités
@@ -2220,7 +2218,7 @@ Le ministère de la Culture est résolument engagé aux côtés de l’ensemble 
 
 Le ministère de la Culture est engagé durablement aux côtés du ministère de l’Aménagement du territoire et de la décentralisation, et celui en charge de la Ville, et de l’Agence nationale de la cohésion des territoires (ANCT). Concernant les quartiers de la politique de la ville, l’action du ministère de la Culture, qui est impliqué depuis de nombreuses années pour ces territoires, passe par plusieurs canaux :
 
-→ Au niveau national, par les engagements pris au sein du comité interministériel des villes (CIV) du mois de juin 2025 :
+- Au niveau national, par les engagements pris au sein du comité interministériel des villes (CIV) du mois de juin 2025 :
 
 - poursuivre l’extension des horaires d’ouverture des bibliothèques dans les quartiers ;
 

@@ -2071,17 +2071,13 @@ Les actions suivantes recouvrent la gestion financière et comptable, avec une s
 
 Les emplois affectés à l’action n°03 « Fiscalité des particuliers et fiscalité directe locale » correspondent :
 
-- à l’ensemble des effectifs des services des impôts des particuliers (SIP) et des services de fiscalité immobilière
-
-(FI) ;
+- à l’ensemble des effectifs des services des impôts des particuliers (SIP) et des services de fiscalité immobilière (FI) ;
 
 - aux personnels exerçant des activités d’accueil fiscal et/ou de recouvrement de l’impôt des particuliers dans les trésoreries de proximité, dans les recettes des finances (RF), dans les pôles de recouvrement spécialisé (PRS) et dans les directions régionales et départementales des finances publiques ;
 
 - aux équipes spécialisées du contrôle de la redevance de l’audiovisuel, affectées au sein des directions déconcentrées ;
 
-- aux personnels chargés du contrôle de la fiscalité des particuliers dans les brigades de contrôle et de recherche
-
-(BCR), dans les brigades départementales de vérification (BDV), de la direction des vérifications nationales et internationales (DVNI), de la direction nationale d’enquêtes fiscales (DNEF) et à la direction nationale des vérifications de situations fiscales (DNVSF) ;
+- aux personnels chargés du contrôle de la fiscalité des particuliers dans les brigades de contrôle et de recherche (BCR), dans les brigades départementales de vérification (BDV), de la direction des vérifications nationales et internationales (DVNI), de la direction nationale d’enquêtes fiscales (DNEF) et à la direction nationale des vérifications de situations fiscales (DNVSF) ;
 
 - aux personnels d’administration centrale, des directions interrégionales de contrôle fiscal (DIRCOFI), des directions des services informatiques (DISI), de la direction nationale d’enquêtes fiscales (DNEF)
 
@@ -5387,9 +5383,7 @@ Les transferts affectant le programme 218 minorent les crédits hors titre 2 de 
 
 - un transfert sortant de -7 M€ en AE=CP vers le programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » en raison du rattachement de la Délégation générale à l’emploi et à la formation professionnelle (DGEFP) au ministère du travail, de l’emploi, de la formation professionnelle et du dialogue social ;
 
-- un transfert sortant de -0,5 M€ en AE=CP au profit de l’Agence nationale de la sécurité des systèmes d’information
-
-(ANSSI) sur le programme 129 « coordination du travail gouvernemental ». Concernant les dépenses de personnel, l’impact des différents transferts, notamment ceux relatifs aux programmes 155, 217 et 129, est de -0,61 M€ en AE=CP et de -10 ETPT. En outre, le programme 218 reçoit 14 ETPT en provenance des opérateurs Agence de services et de paiement (+13 ETPT) et France Agrimer (+1 ETPT), soit un solde net de +4 ETPT au titre des transferts. DÉPENSES DE PERSONNEL
+- un transfert sortant de -0,5 M€ en AE=CP au profit de l’Agence nationale de la sécurité des systèmes d’information (ANSSI) sur le programme 129 « coordination du travail gouvernemental ». Concernant les dépenses de personnel, l’impact des différents transferts, notamment ceux relatifs aux programmes 155, 217 et 129, est de -0,61 M€ en AE=CP et de -10 ETPT. En outre, le programme 218 reçoit 14 ETPT en provenance des opérateurs Agence de services et de paiement (+13 ETPT) et France Agrimer (+1 ETPT), soit un solde net de +4 ETPT au titre des transferts. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p147-t617 pages=147 -->
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
@@ -6599,9 +6593,7 @@ La ventilation des crédits de l’action n°01 « état-major, médiation et po
 
 - la répartition de la fonction « formation » est effectuée, par services bénéficiaires, selon le référentiel d’activité, sur la base du coût et du nombre de journées stagiaires des trois dernières années ;
 
-- la fonction « ressources humaines ministérielles » est répartie au prorata des équivalents temps plein travaillé
-
-(ETPT 2013) des ministères.
+- la fonction « ressources humaines ministérielles » est répartie au prorata des équivalents temps plein travaillé (ETPT 2013) des ministères.
 
 <!-- p. 178 -->
 <!-- entete-page: 178 Conduite et pilotage des politiques économique et financière Programme n° 218 ANALYSE DES COÛTS PLF 2013 -->
@@ -7349,9 +7341,7 @@ Une enveloppe de 7,5 M€ a été prévue pour le programme au titre des mesures
 
 - l’attribution, au 1er mars 2012, de 8 points d’allocation complémentaire de fonction (ACF) aux agents de la branche des opérations commerciales : 0,3 M€ ;
 
-- la revalorisation, au bénéfice des agents de la surveillance, de 4 points de l’indemnité de risque à taux indexés
-
-(IRTI) et des heures de nuit : 0,3 M€. Ces mesures ont pris effet au 1er mars 2012 ;
+- la revalorisation, au bénéfice des agents de la surveillance, de 4 points de l’indemnité de risque à taux indexés (IRTI) et des heures de nuit : 0,3 M€. Ces mesures ont pris effet au 1er mars 2012 ;
 
 - l’amélioration du régime indemnitaire des inspecteurs en début de carrière : 0,1M€.
 
@@ -7511,9 +7501,7 @@ INDICATEURS IMMOBILIERS
 
 (1) La SHON (Surface Hors Œuvres Nette) intègre l'ensemble des surfaces de plateaux des immeubles de bureaux, conformément aux préconisations de France Domaine. (2) La SUB (Surface Utile Brute) est calculée à partir de la SHON dont sont exclus les éléments structurels, les locaux techniques, les caves et sous-sols. (3) La SUN (Surface Utile Nette) intègre les surfaces aménagées ou aménageables en bureau (ou SUB dont sont exclus les hall, circulations horizontales, les sanitaires et vestiaires). (4) Cette case comporte le montant des effectifs physiques réellement abrités par l’ensemble du parc concerné et non les seuls ETPT. (5) Ce ratio concerne le rapport SUN (cf. repère 2) / effectifs physiques (cf. repère 5) (6) Les crédits affectés pour l’entretien lourd du parc domanial sont inscrits en PLF 2012 sur le programme 309. Les chiffres et ratios présentés s’appuient sur des indicateurs immobiliers au 31 juillet 2012 (données issues de l’application ministérielle de gestion immobilière qualitative et quantitative ANTILOPE). Ils permettent de présenter la situation du patrimoine immobilier occupé par la DGDDI au 31 juillet 2012 et de déterminer les caractéristiques de son évolution, mais également d’en évaluer la performance immobilière au regard des orientations nationales. Ainsi :
 
-- les surfaces de locaux occupées par la DGDDI (surfaces SHON) connaissent une baisse par rapport à l’année 2011
-
-(-3,9 % par rapport aux surfaces SHON mentionnées dans le PAP 2012, qui correspondaient à la situation constatée en juillet 2011) ;
+- les surfaces de locaux occupées par la DGDDI (surfaces SHON) connaissent une baisse par rapport à l’année 2011 (-3,9 % par rapport aux surfaces SHON mentionnées dans le PAP 2012, qui correspondaient à la situation constatée en juillet 2011) ;
 
 - le ratio SUN/effectifs (repère 8) passe de 13,9 en 2012 à 13,13 en prévision 2013, ce qui correspond à une amélioration de l’optimisation de l’utilisation des surfaces aménagées ou aménageables en bureau ;
 
@@ -7776,9 +7764,7 @@ Les crédits inscrits en PLF 2013 permettront : 1) Moyens de la surveillance (5,
 
 - de maintenir, de renouveler le parc d’appareils à rayon X de la douane ou de doter les services de moyens de détection des stupéfiants pour un montant de 1,1 M€ (AE=CP) ;
 
-- de doter les services de lecteurs automatisés de plaques d’immatriculation (LAPI) pour un montant de 0,4 M€
-
-(AE=CP) ; 2) Opérations immobilières (0,7 M€ ; AE=CP) :
+- de doter les services de lecteurs automatisés de plaques d’immatriculation (LAPI) pour un montant de 0,4 M€ (AE=CP) ; 2) Opérations immobilières (0,7 M€ ; AE=CP) :
 
 - de poursuivre l’adaptation des locaux douaniers aux nouvelles normes résultant de la mise en œuvre de la réforme de la garde à vue (aménagement des cellules de retenue et des locaux destinés à la conduite des procédures) pour un montant de 0,7 M€ (AE=CP) ; 3) Informatique (0,4 M€ ; AE=CP) :
 

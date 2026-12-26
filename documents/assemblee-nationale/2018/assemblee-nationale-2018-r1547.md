@@ -41,8 +41,6 @@ PAR M. OLIVIER VÉRAN,
 
 Député.
 
-——
-
 Voir le numéro :
 
 Assemblée nationale :  1516.
@@ -67,22 +65,22 @@ Assemblée nationale :  1516.
 
 « C’est d’abord l'état d'urgence économique et sociale que je veux décréter aujourd'hui. Nous voulons bâtir une France du mérite, du travail, une France où nos enfants vivront mieux que nous. »
 
-● Annoncé le 10 décembre 2018 par le Président de la République, l’état d’urgence économique et sociale trouve une traduction immédiate dans le présent projet de loi.
+- Annoncé le 10 décembre 2018 par le Président de la République, l’état d’urgence économique et sociale trouve une traduction immédiate dans le présent projet de loi.
 
 Le contexte social inédit de l’automne 2018 rend cette réponse législative urgente et indispensable. Urgente, car l’ensemble des mesures annoncées par le Président de la République sont désormais attendues par les Français et devront entrer en vigueur en janvier 2019. Indispensable, car la valorisation du travail et le soutien résolu au pouvoir d’achat constituent une priorité que nul ne peut nier aujourd’hui.
 
-● Les choix opérés dans ce projet de loi tirent les conséquences claires de ce contexte. Le texte apporte une réponse sans précédent à la détresse des uns, à l’impatience des autres. Il traduit l’écoute d’une colère qui rend plus que jamais nécessaire le dépassement des clivages politiques traditionnels et exclut tout statu quo. Surtout, il concrétise un effort inédit en faveur du pouvoir d’achat, mobilisant 4 milliards d’euros au profit des actifs comme des retraités, s’ajoutant aux 6 milliards d’euros d’ores et déjà réorientés en faveur du pouvoir d’achat dans le projet de loi de finances pour 2019.
+- Les choix opérés dans ce projet de loi tirent les conséquences claires de ce contexte. Le texte apporte une réponse sans précédent à la détresse des uns, à l’impatience des autres. Il traduit l’écoute d’une colère qui rend plus que jamais nécessaire le dépassement des clivages politiques traditionnels et exclut tout statu quo. Surtout, il concrétise un effort inédit en faveur du pouvoir d’achat, mobilisant 4 milliards d’euros au profit des actifs comme des retraités, s’ajoutant aux 6 milliards d’euros d’ores et déjà réorientés en faveur du pouvoir d’achat dans le projet de loi de finances pour 2019.
 
 Les quatre mesures présentées au Parlement amplifient la trajectoire suivie par la majorité depuis le début de la législature. Elles associent à des mesures expérimentées par le passé – telle que la défiscalisation des heures supplémentaires – des mesures inédites, telles que l’exonération intégrale d’une prime exceptionnelle ou une revalorisation de très grande ampleur de la prime d’activité. Elles reviennent aussi, pour certaines, sur des dispositions dont l’entrée en vigueur a provoqué une amertume et un sentiment d’injustice qu’il nous appartient de corriger.
 
-● L’écoute et la lucidité ne sont pas les parents pauvres du débat parlementaire. Elles conditionnent la concrétisation du projet choisi par les Français en 2017. Sans renoncement ni aveuglement, les responsables politiques s’honorent à redonner toute sa légitimité à la parole citoyenne, plutôt qu’à l’instrumentaliser ou la dévoyer.
+- L’écoute et la lucidité ne sont pas les parents pauvres du débat parlementaire. Elles conditionnent la concrétisation du projet choisi par les Français en 2017. Sans renoncement ni aveuglement, les responsables politiques s’honorent à redonner toute sa légitimité à la parole citoyenne, plutôt qu’à l’instrumentaliser ou la dévoyer.
 
 Certains pourraient assimiler le contexte social actuel à une fatalité. Nous y voyons résolument, pour notre part, une opportunité : l’opportunité de garantir à chaque Français la capacité à vivre dignement de son travail ; l’opportunité de donner toute sa force au dialogue quotidien entre les responsables politiques et les citoyens ; l’opportunité, enfin, de retisser le fil d’une cohésion sociale affaiblie par des décennies de mesures et de débats politiques ayant montré leurs limites.
 
 <!-- p. 6 -->
 <!-- entete-page: — 6 — -->
 
-● Cette opportunité trouve une concrétisation immédiate dans les quatre articles du projet de loi portant mesures d’urgence économiques et sociales.
+- Cette opportunité trouve une concrétisation immédiate dans les quatre articles du projet de loi portant mesures d’urgence économiques et sociales.
 
 L’article 1er met en place une exonération de prime exceptionnelle de pouvoir d’achat. Cette exonération n’est pas inédite dans son principe mais elle l’est dans son champ : contrairement aux dispositifs antérieurs, elle dépassera les seules cotisations de sécurité sociale et exclura tout assujettissement aux contributions sociales, aux contributions et taxes relatives à la formation professionnelle et à l’impôt sur le revenu. Elle bénéficiera par ailleurs aux salariés des établissements publics industriels et commerciaux (ÉPIC), et non aux seuls salariés des employeurs de droit privé.
 
@@ -132,7 +130,7 @@ A.  UNE DÉROGATION AU PRINCIPE D’ASSUJETTISSEMENT DES PRIMES
 
 ET GRATIFICATIONS
 
-● Les primes et gratifications recouvrent une multitude de dispositifs incluant notamment les primes de fin d’année, le treizième mois ou les primes de vacances. Elles constituent des avantages en argent versés à l’occasion d’un travail.
+- Les primes et gratifications recouvrent une multitude de dispositifs incluant notamment les primes de fin d’année, le treizième mois ou les primes de vacances. Elles constituent des avantages en argent versés à l’occasion d’un travail.
 
 La jurisprudence en distingue deux catégories principales :
 
@@ -140,13 +138,13 @@ La jurisprudence en distingue deux catégories principales :
 
 - les gratifications obligatoires, qu’elles soient prévues par convention ou accord collectif, contrat individuel de travail ou engagement unilatéral de l’employeur. L’employeur peut en subordonner le versement aux conditions de son choix, pourvu qu’elles soient licites.
 
-● Ces primes et gratifications constituent un élément de rémunération du salarié, au même titre que tout autre avantage consenti en contrepartie ou à l’occasion d’un travail tel qu’un salaire ou un avantage en nature.
+- Ces primes et gratifications constituent un élément de rémunération du salarié, au même titre que tout autre avantage consenti en contrepartie ou à l’occasion d’un travail tel qu’un salaire ou un avantage en nature.
 
 Elles entrent donc logiquement dans le champ d’assujettissement aux cotisations de sécurité sociale – et, plus largement, à l’ensemble des cotisations et contributions sociales.
 
 Elles entrent tout aussi logiquement dans l’assiette de l’impôt sur le revenu (IR).
 
-● Certaines exceptions au principe d’assujettissement des primes ont néanmoins été définies par le législateur ou la jurisprudence.
+- Certaines exceptions au principe d’assujettissement des primes ont néanmoins été définies par le législateur ou la jurisprudence.
 
 Ces exceptions couvrent notamment :
 
@@ -409,7 +407,7 @@ L’article 7 du projet de loi de financement de la sécurité sociale pour 2019
 
 Sans reprendre le détail du dispositif qui a fait l’objet d’un commentaire complet dans le rapport législatif sur le PLFSS 2019 (2), suivi d’un vote conforme par le Sénat, il s’agit de rappeler ici qu’il s’agissait d’une première étape très significative en termes de pouvoir d’achat pour les salariés.
 
-● Le champ des heures concernées était largement ouvert pour les salariés relevant du code du travail :
+- Le champ des heures concernées était largement ouvert pour les salariés relevant du code du travail :
 
 - heures supplémentaires « classiques », y compris celles effectuées par les salariés ayant signé une convention de forfait en heures sur la semaine ou le mois ;
 
@@ -430,9 +428,9 @@ Sans reprendre le détail du dispositif qui a fait l’objet d’un commentaire 
 
 - les heures supplémentaires ou complémentaires effectuées par les assistants maternels ou encore celles effectuées par les autres salariés dont la durée de travail ne relève ni du code du travail ni du code rural et de la pêche maritime, mais est fixée par la convention collective applicable.
 
-● La mesure s’appliquait très largement en termes de publics visés puisqu’elle concernait, outre les salariés relevant du code du travail, les salariés agricoles, dans les mêmes conditions que les autres salariés, ainsi que les agents publics et salariés des régimes spéciaux pour les heures supplémentaires comme complémentaires, dans des conditions qui devaient être précisées par voie réglementaire.
+- La mesure s’appliquait très largement en termes de publics visés puisqu’elle concernait, outre les salariés relevant du code du travail, les salariés agricoles, dans les mêmes conditions que les autres salariés, ainsi que les agents publics et salariés des régimes spéciaux pour les heures supplémentaires comme complémentaires, dans des conditions qui devaient être précisées par voie réglementaire.
 
-● Enfin, fixé par voie réglementaire, le montant de l’exonération sociale n’était pas plafonné, contrairement au choix qui avait été fait en 2007 (1), si bien que celle-ci « neutralisait » (2) complètement l’ensemble des cotisations auxquelles sont encore soumises les heures supplémentaires et complémentaires (cotisations vieillesse de base et complémentaire notamment, voir ci-dessus) ; le texte adopté permettait, selon des modalités adaptées, d’atteindre le même résultat pour les fonctionnaires et les agents contractuels publics.
+- Enfin, fixé par voie réglementaire, le montant de l’exonération sociale n’était pas plafonné, contrairement au choix qui avait été fait en 2007 (1), si bien que celle-ci « neutralisait » (2) complètement l’ensemble des cotisations auxquelles sont encore soumises les heures supplémentaires et complémentaires (cotisations vieillesse de base et complémentaire notamment, voir ci-dessus) ; le texte adopté permettait, selon des modalités adaptées, d’atteindre le même résultat pour les fonctionnaires et les agents contractuels publics.
 
 II.  LE PRÉSENT ARTICLE PROPOSE D’EXONÉRER LES HEURES SUPPLÉMENTAIRES D’IMPÔT SUR LE REVENU ET DE COTISATIONS SOCIALES DÈS LE 1ER JANVIER 2019
 
@@ -447,13 +445,13 @@ A.  UNE ANTICIPATION DE L’EXONÉRATION DE COTISATIONS SOCIALES
 
 AU 1ER JANVIER
 
-● Le dispositif d’exonération de cotisations sociales de l’article 7 du projet de loi de financement de la sécurité sociale devait entrer en vigueur au 1er septembre 2019.
+- Le dispositif d’exonération de cotisations sociales de l’article 7 du projet de loi de financement de la sécurité sociale devait entrer en vigueur au 1er septembre 2019.
 
 Afin d’anticiper ses effets positifs, le II du présent article anticipe cette entrée en vigueur au 1er janvier 2019.
 
 Au total, le gain résultant de la mesure pour les actifs concernés devrait quasiment tripler pour 2019.
 
-● Cette anticipation aura deux conséquences financières notables :
+- Cette anticipation aura deux conséquences financières notables :
 
 - un « coût » correspondant à huit mois d’application du dispositif supplémentaires qui devrait représenter 1,3 milliard d’euros en 2019, avant de redevenir nul dès 2020 par rapport à la trajectoire dessinée par le PLFSS pour 2019 ;
 
@@ -461,7 +459,7 @@ Au total, le gain résultant de la mesure pour les actifs concernés devrait qua
 
 B.  UNE NOUVELLE EXONÉRATION FISCALE
 
-● Le 1° du I du présent article rétablit l’article 81 quater, abrogé en 2012, en vue de compléter l’exonération sociale par une exonération fiscale au bénéfice des salariés.
+- Le 1° du I du présent article rétablit l’article 81 quater, abrogé en 2012, en vue de compléter l’exonération sociale par une exonération fiscale au bénéfice des salariés.
 
 Dans la rédaction proposée, cet article exonère d’impôt sur le revenu, les rémunérations, majorations et éléments de rémunérations mentionnés au I et III l’article L. 241-17 rétabli par l’article 7 du projet de loi de financement de la sécurité sociale.
 
@@ -478,11 +476,11 @@ L’exonération est toutefois subordonnée au respect de plusieurs conditions :
 
 - elle est par ailleurs limitée par un plafond annuel d’exonération de 5 000 euros, soit 417 euros par mois en moyenne ; le dispositif demeure largement ouvert puisque 95 % des heures déclarées donnent lieu à une rémunération annuelle plus faible (2) ; l’existence de ce plafond, qui n’était pas prévu en 2007, permettra de recentrer les moyens importants consacrés à la mesure vers les salariés auxquels celle-ci sera la plus utile.
 
-● Le 2° du I assure une coordination avec l’article 1417 du code général des impôts qui définit le revenu fiscal de référence, base de calcul de nombreux seuils et aides. Les heures supplémentaires et complémentaires, bien qu’exonérées d’impôt sur le revenu et de cotisations sociales, continueront donc à être prises en compte dans l’évaluation « réelle » des revenus pour le bénéfice de certains dispositifs.
+- Le 2° du I assure une coordination avec l’article 1417 du code général des impôts qui définit le revenu fiscal de référence, base de calcul de nombreux seuils et aides. Les heures supplémentaires et complémentaires, bien qu’exonérées d’impôt sur le revenu et de cotisations sociales, continueront donc à être prises en compte dans l’évaluation « réelle » des revenus pour le bénéfice de certains dispositifs.
 
-● Le 3° du I prévoit une application de l’exonération fiscale dès le 1er janvier 2019, comme pour l’exonération sociale, ce qui devrait créer un effet global particulièrement positif pour les actifs concernés.
+- Le 3° du I prévoit une application de l’exonération fiscale dès le 1er janvier 2019, comme pour l’exonération sociale, ce qui devrait créer un effet global particulièrement positif pour les actifs concernés.
 
-● Le coût de la mesure est fixé à 1,9 milliard d’euros en année pleine (3) de perte de recettes pour l’État, tempéré par l’effet globalement positif de la mesure en phase de reprise économique, pour soutenir l’offre dans un marché du travail plus tendu ainsi que la consommation avec un effort de soutien à des catégories ayant une forte propension marginale à consommer.
+- Le coût de la mesure est fixé à 1,9 milliard d’euros en année pleine (3) de perte de recettes pour l’État, tempéré par l’effet globalement positif de la mesure en phase de reprise économique, pour soutenir l’offre dans un marché du travail plus tendu ainsi que la consommation avec un effort de soutien à des catégories ayant une forte propension marginale à consommer.
 
 C.  UN EFFET MASSIF DE L’ENSEMBLE DU DISPOSITIF SUR LE POUVOIR
 
@@ -526,11 +524,11 @@ A.  LES DISPOSITIONS DE LA LFSS 2018
 
 \1.  La « bascule » opérée en 2018 est favorable au pouvoir d’achat des actifs.
 
-● Conformément aux engagements de campagne du Président de la République, l’article 8 de la loi de financement de la sécurité sociale (LFSS) pour 2018 (1) a redonné du pouvoir d’achat aux salariés, en supprimant dès janvier 2018 la cotisation salariale d’assurance maladie (0,75 % de la rémunération) et la cotisation salariale d’assurance chômage (2,4 %) en deux temps (– 1,45 point en janvier, le solde de 0,95 point en octobre).
+- Conformément aux engagements de campagne du Président de la République, l’article 8 de la loi de financement de la sécurité sociale (LFSS) pour 2018 (1) a redonné du pouvoir d’achat aux salariés, en supprimant dès janvier 2018 la cotisation salariale d’assurance maladie (0,75 % de la rémunération) et la cotisation salariale d’assurance chômage (2,4 %) en deux temps (– 1,45 point en janvier, le solde de 0,95 point en octobre).
 
 Afin de financer ces suppressions, le taux de la contribution sociale généralisée (CSG) a été augmenté de 1,7 point en janvier dernier. Pour un salarié, le gain lié à la « bascule » opérée en LFSS 2018 est très net, puisque la CSG a augmenté de 1,7 point mais la suppression des cotisations maladie et chômage a allégé la charge, sur la même assiette, de 3,15 points (soit un gain net de 1,45 point). Pour un salarié percevant le salaire minimum interprofessionnel de croissance (SMIC), le gain attendu est de 263 euros par an.
 
-● Cette bascule a le mérite d’augmenter le salaire net des actifs en faisant davantage contribuer au financement de la protection sociale les titulaires de revenus de remplacement et de revenus du capital. En effet, à la différence des cotisations supprimées, dues par les seuls actifs, la CSG frappe toutes les catégories de revenus. En toute rigueur, il faudrait d’ailleurs parler « des CSG », car « la CSG » n’est pas un impôt unique, mais la collection de quatre impôts « cédulaires », qui frappent à des taux différents plusieurs catégories de revenus.
+- Cette bascule a le mérite d’augmenter le salaire net des actifs en faisant davantage contribuer au financement de la protection sociale les titulaires de revenus de remplacement et de revenus du capital. En effet, à la différence des cotisations supprimées, dues par les seuls actifs, la CSG frappe toutes les catégories de revenus. En toute rigueur, il faudrait d’ailleurs parler « des CSG », car « la CSG » n’est pas un impôt unique, mais la collection de quatre impôts « cédulaires », qui frappent à des taux différents plusieurs catégories de revenus.
 
 (1) Loi n° 2017-1836 du 30 décembre 2017.
 
@@ -605,15 +603,13 @@ Au 31 décembre 2016, dernière date pour laquelle des données sont disponibles
 
 \2.  Les effets de franchissement de seuil ont été tempérés par l’article 14 de la LFSS 2019.
 
-● L’objet de l’article 14 de la LFSS 2019 est d’éviter que le franchissement du seuil d’assujettissement au taux normal en N–2 donne lieu à application dudit taux normal en N, s’il s’avère que le franchissement est temporaire, par exemple du fait de la perception par le foyer fiscal, au cours de cette année N–2, d’un revenu non récurrent. Pour ce faire, il est prévu de conditionner l’application du taux normal au franchissement du seuil deux années consécutives, à la fois en N–2 mais également en N–3.
+- L’objet de l’article 14 de la LFSS 2019 est d’éviter que le franchissement du seuil d’assujettissement au taux normal en N–2 donne lieu à application dudit taux normal en N, s’il s’avère que le franchissement est temporaire, par exemple du fait de la perception par le foyer fiscal, au cours de cette année N–2, d’un revenu non récurrent. Pour ce faire, il est prévu de conditionner l’application du taux normal au franchissement du seuil deux années consécutives, à la fois en N–2 mais également en N–3.
 
 Pour la CSG sur les pensions de retraite et d’invalidité et sur les allocations chômage due à compter du 1er janvier 2019, le taux normal s’appliquera donc si les RFR de 2017 mais aussi de 2016 sont supérieurs au seuil. Si le RFR de 2017 est supérieur mais que celui de 2016 est inférieur, le taux nul ou réduit continuera de s’appliquer. Si la hausse de RFR en 2017 n’est pas temporaire, et que le seuil est également franchi en 2018, alors la CSG s’appliquera en 2020 au taux normal, les RFR de N–2 (2018) et de N–3 (2017) étant supérieurs au seuil.
 
 Comme le relève l’étude d’impact annexée à l’article 11 du PLFSS 2019, cela signifie qu’ « aucun foyer assujetti en 2018 à la CSG au taux de 3,8 % ne remplirait le double critère pour devenir redevable de la CSG à 8,3 % en 2019 » ; en effet, quel que soit le montant de RFR 2017, le RFR 2016 est par construction inférieur au seuil d’assujettissement au taux normal, puisqu’il est ici question de foyers éligibles au taux réduit en 2018. En conséquence, « pour ces assurés, le taux de 3,8 % serait maintenu en 2019 et le taux normal ne s’appliquerait qu’en 2020, seulement si le montant de RFR de 2018 reste bien supérieur au seuil ».
 
-● Plus de 350 000 foyers seraient ainsi épargnés chaque année des conséquences d’une augmentation provisoire de leur RFR N–2, dont 130 000 passant du taux nul au taux normal. Le coût pour les administrations de sécurité sociale serait de 350 millions d’euros par an, essentiellement au titre des pensions
-
-général de l’article 11 du PLFSS 2019, en première lecture : http://www.assemblee-nationale.fr/15/pdf/rapports/r1336-tII.pdf, pages 107 à 113.
+- Plus de 350 000 foyers seraient ainsi épargnés chaque année des conséquences d’une augmentation provisoire de leur RFR N–2, dont 130 000 passant du taux nul au taux normal. Le coût pour les administrations de sécurité sociale serait de 350 millions d’euros par an, essentiellement au titre des pensions général de l’article 11 du PLFSS 2019, en première lecture : http://www.assemblee-nationale.fr/15/pdf/rapports/r1336-tII.pdf, pages 107 à 113.
 
 <!-- p. 26 -->
 <!-- entete-page: — 26 — -->
@@ -624,13 +620,13 @@ II.  LE DROIT PROPOSÉ
 
 A.  PHILOSOPHIE GÉNÉRALE
 
-● L’augmentation de 1,7 point du taux normal de CSG sur les pensions de retraite et d’invalidité a touché, en 2018, environ 8 millions de pensionnés du régime général, soit environ 60 % des retraités. Le 10 décembre dernier, le Président de la République a jugé que pour une partie de ces retraités, « l’effort qui leur a été demandé était trop important et il n’était pas juste » (1).
+- L’augmentation de 1,7 point du taux normal de CSG sur les pensions de retraite et d’invalidité a touché, en 2018, environ 8 millions de pensionnés du régime général, soit environ 60 % des retraités. Le 10 décembre dernier, le Président de la République a jugé que pour une partie de ces retraités, « l’effort qui leur a été demandé était trop important et il n’était pas juste » (1).
 
 Cet article a donc pour objet de revenir à la situation antérieure à 2018 pour ceux des retraités qui touchent moins de 2 000 euros par mois, conformément à l’engagement présidentiel. Ce seuil de 2 000 euros nets mensuels est celui retenu pour un retraité vivant seul et percevant sa pension comme seul revenu. Converti en RFR annuel de 2017, ce seuil correspond à 22 580 euros. Pour un couple, il sera de 34 636 euros, chaque demi-part supplémentaire valant 6 028 euros (cf. infra).
 
 Ce sont 3,8 millions de foyers de retraités, soit environ 5 millions de personnes, qui verront leur taux de CSG réduit, pour un coût net estimé à 1,3 milliards d’euros pour les administrations publiques.
 
-● L’exposé des motifs indique que « compte tenu des délais de mise en œuvre de la mesure, les titulaires de revenus de remplacement concernés bénéficieront d’un remboursement […] au titre des prélèvements intervenus sur les premiers mois de l’année ».
+- L’exposé des motifs indique que « compte tenu des délais de mise en œuvre de la mesure, les titulaires de revenus de remplacement concernés bénéficieront d’un remboursement […] au titre des prélèvements intervenus sur les premiers mois de l’année ».
 
 En effet, la CSG sur les pensions est précomptée par les caisses de retraite, qui « devront modifier leur système d’informations et les flux d’informations avec les services fiscaux pour les opérations de contrôle sur les revenus servant à l’application du nouveau critère d’assujettissement à la CSG au taux de 6,6 % », ce qui nécessitera un délai incompressible.
 
@@ -638,7 +634,7 @@ B.  DÉTAILS DU DISPOSITIF JURIDIQUE PROPOSÉ
 
 \1.  La création d’un taux de 6,6 % pour certains pensionnés
 
-● Le 2° du III du présent article constitue le cœur du dispositif proposé.
+- Le 2° du III du présent article constitue le cœur du dispositif proposé.
 
 (1) https://www.elysee.fr/emmanuel-macron/2018/12/10/adresse-du-president-de-la-republique-du-lundi-10- decembre-2018
 
@@ -649,13 +645,13 @@ Il procède tout d’abord à une rédaction globale du III de l’article L. 13
 
 Surtout, il insère un III bis nouveau, qui prévoit l’application d’un taux de CSG de 6,6 % aux pensions de retraite et d’invalidité perçues par les personnes dont le RFR de l’année N–2 excède les seuils d’application du taux réduit de 3,8 %, sans dépasser 22 580 euros pour la première part de quotient familial, majorée de 6 028 euros par demi-part supplémentaire (1).
 
-● Si le V prévoit l’application de ce nouveau taux à la CSG due pour les périodes courant à compter du 1er janvier 2019, il aménage toutefois un dispositif spécifique pour l’application du III bis nouveau : pour les pensions perçues entre le 1er janvier et la mise en œuvre effective de la baisse de taux, l’application du taux réduit de 6,6 % résultera d’une régularisation opérée au plus tard le 1er juillet prochain, dans des conditions prévues par décret.
+- Si le V prévoit l’application de ce nouveau taux à la CSG due pour les périodes courant à compter du 1er janvier 2019, il aménage toutefois un dispositif spécifique pour l’application du III bis nouveau : pour les pensions perçues entre le 1er janvier et la mise en œuvre effective de la baisse de taux, l’application du taux réduit de 6,6 % résultera d’une régularisation opérée au plus tard le 1er juillet prochain, dans des conditions prévues par décret.
 
 \2.  Diverses dispositions de conséquence
 
 # a. Les règles de déductibilité de la CSG à 6,6 % pour l’établissement de l’impôt sur le revenu
 
-● Lors de sa création par la loi de finances pour 1991 (2), la CSG, alors au taux de 1,1 %, n’a pas été exclue de l’assiette de l’impôt sur le revenu (IR), suivant la règle usuelle selon laquelle les autres impôts ne sont pas regardés comme des charges déductibles du revenu imposable.
+- Lors de sa création par la loi de finances pour 1991 (2), la CSG, alors au taux de 1,1 %, n’a pas été exclue de l’assiette de l’impôt sur le revenu (IR), suivant la règle usuelle selon laquelle les autres impôts ne sont pas regardés comme des charges déductibles du revenu imposable.
 
 Le législateur a entendu faire exception à cette règle pour l’augmentation de 1,3 point du taux de CSG, cette quotité supplémentaire ayant été rendue déductible par la première loi de finances rectificative (LFR) pour 1993 (3).
 
@@ -676,7 +672,7 @@ La CSG sur les jeux n’est quant à elle pas déductible.
 
 L’augmentation de CSG prévue l’article 8 de la LFSS 2018 se substituant à des cotisations déductibles de l’assiette de l’IR en application de l’article 83 du code général des impôts, la logique retenue en 1997 et 1998 a prévalu : l’article 67 de la loi de finances pour 2018 (4) a donc prévu la déductibilité de la quotité supplémentaire de 1,7 point.
 
-● Par cohérence avec la règle la plus générale de déductibilité, le I du présent article modifie l’article 154 quinquies du code général des impôts, pour fixer à 4,2 points la fraction déductible de la CSG à 6,6 % (soit une part non déductible de 2,4 points).
+- Par cohérence avec la règle la plus générale de déductibilité, le I du présent article modifie l’article 154 quinquies du code général des impôts, pour fixer à 4,2 points la fraction déductible de la CSG à 6,6 % (soit une part non déductible de 2,4 points).
 
 Le tableau suivant récapitule les fractions déductibles et non déductibles de CSG, en tenant compte des dispositions du présent article.
 
@@ -703,7 +699,7 @@ SELON LES CATÉGORIES DE REVENUS
 * : Taux réduit de 0,7 point par l’article 26 de la LFSS 2019 (cf. infra). Source : commission des affaires sociales.
 <!-- /tableau -->
 
-● Le IV prévoit que la déductibilité à hauteur de 4,2 points s’applique à compter de l’imposition des revenus de l’année 2019, dans la généralité des cas, ou à compter de l’imposition des revenus de l’année 2020 dans le cas particulier de la CSG sur les revenus mentionnés au II bis de l’article L. 136-5 du code de la sécurité sociale.
+- Le IV prévoit que la déductibilité à hauteur de 4,2 points s’applique à compter de l’imposition des revenus de l’année 2019, dans la généralité des cas, ou à compter de l’imposition des revenus de l’année 2020 dans le cas particulier de la CSG sur les revenus mentionnés au II bis de l’article L. 136-5 du code de la sécurité sociale.
 
 La CSG sur les revenus concernés, de nature très diverse (revenus de source étrangère, stock-options, gain d’acquisition dans le cadre d’une attribution gratuite d’actions, dédommagement d’un aidant familial par le bénéficiaire de la prestation de compensation du handicap), est recouvrée dans les mêmes conditions que la CSG sur les revenus du patrimoine, avec un an de décalage par rapport à la perception des revenus. En l’espèce, seules seraient concernées les pensions de source étrangère.
 
@@ -740,9 +736,9 @@ Adopté par la commission avec modifications
 
 L’article 4 prévoit la remise par le Gouvernement d’un rapport sur la revalorisation exceptionnelle de la prime d’activité qui relève du pouvoir réglementaire.
 
-● Le Président de la République ayant évoqué le 11 décembre dernier une hausse de cent euros du revenu au niveau du SMIC, sans surcoût pour les employeurs, cette annonce ne saurait être mise en œuvre par une nouvelle revalorisation de son montant et passe nécessairement par une mesure d’accompagnement avec un financement public.
+- Le Président de la République ayant évoqué le 11 décembre dernier une hausse de cent euros du revenu au niveau du SMIC, sans surcoût pour les employeurs, cette annonce ne saurait être mise en œuvre par une nouvelle revalorisation de son montant et passe nécessairement par une mesure d’accompagnement avec un financement public.
 
-● Créée en 2016 (1), la prime d’activité a remplacé deux dispositifs (prime pour l’emploi et revenu de solidarité active – RSA – dit « activité ») dans le cadre du plan pluriannuel contre la pauvreté et l’exclusion sociale, afin d’accompagner les revenus du travail faibles et de renforcer les incitations à la reprise d’activité.
+- Créée en 2016 (1), la prime d’activité a remplacé deux dispositifs (prime pour l’emploi et revenu de solidarité active – RSA – dit « activité ») dans le cadre du plan pluriannuel contre la pauvreté et l’exclusion sociale, afin d’accompagner les revenus du travail faibles et de renforcer les incitations à la reprise d’activité.
 
 (1) Loi n° 2015-994 du 17 août 2015 relative au dialogue social et à l’emploi.
 
@@ -765,7 +761,7 @@ La prime d’activité demeure toutefois un dispositif simplifié par rapport au
 
 C’est cet outil qui a été privilégié par le Gouvernement pour mettre en œuvre l’annonce du Président de la République.
 
-● L’article L. 842-3 du code de la sécurité sociale ne prévoit que la formule de calcul, et renvoie au pouvoir réglementaire le soin de déterminer la « pente » et le « point de sortie » de la bonification, ainsi que le niveau du montant forfaitaire et de ses majorations en fonction de la situation familiale. La révision du montant de la prime d’activité relève donc principalement d’un décret.
+- L’article L. 842-3 du code de la sécurité sociale ne prévoit que la formule de calcul, et renvoie au pouvoir réglementaire le soin de déterminer la « pente » et le « point de sortie » de la bonification, ainsi que le niveau du montant forfaitaire et de ses majorations en fonction de la situation familiale. La révision du montant de la prime d’activité relève donc principalement d’un décret.
 
 Toutefois, des mesures législatives ont d’ores et déjà prévu la possibilité d’un rehaussement réglementaire :
 
@@ -788,7 +784,7 @@ Le dispositif résulte donc uniquement de mesures nouvelles qui s’ajoutent à 
 
 La mesure « prime d’activité » devrait coûter 2,6 milliards d’euros supplémentaires à l’État en 2019 (3), avant une décroissance progressive les trois années suivantes, une partie de la hausse ayant été budgétée par le Gouvernement dans le cadre de la hausse graduelle initialement envisagée.
 
-● Le présent article prévoit la remise d’un rapport sur la « revalorisation exceptionnelle de la prime d’activité six mois après la promulgation de la loi. », permettant ainsi au Parlement de disposer d’un document complet lui permettant d’apprécier « la mise en œuvre opérationnelle » et l’ « impact sur le pouvoir d’achat des foyers bénéficiaires » de la mesure annoncée de revalorisation au 1er janvier 2019.
+- Le présent article prévoit la remise d’un rapport sur la « revalorisation exceptionnelle de la prime d’activité six mois après la promulgation de la loi. », permettant ainsi au Parlement de disposer d’un document complet lui permettant d’apprécier « la mise en œuvre opérationnelle » et l’ « impact sur le pouvoir d’achat des foyers bénéficiaires » de la mesure annoncée de revalorisation au 1er janvier 2019.
 
 Ce rapport ne se limitera pas à la seule question de la revalorisation puisqu’il a également vocation à éclairer la représentation nationale sur le niveau
 

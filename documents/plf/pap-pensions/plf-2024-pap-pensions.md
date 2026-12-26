@@ -149,7 +149,7 @@ Le compte d’affectation spéciale Pensions, prévu par l’article 21 de la lo
 
 La section n° 1 retrace principalement :
 
-##### • en recettes :
+- en recettes :
 
 - la contribution employeur à la charge de l’État prévue au 1° de l’article L. 61 du code des pensions civiles et militaires de retraite (PCMR) ;
 
@@ -161,7 +161,7 @@ La section n° 1 retrace principalement :
 
 - les versements réalisés par les agents au titre des validations de services, de la prise en compte des périodes d’études, et les récupérations des indus sur pensions.
 
-##### • en dépenses :
+- en dépenses :
 
 - les pensions versées au titre du code des pensions civiles et militaires de retraite (PCMR) ainsi que les majorations de ces pensions ;
 

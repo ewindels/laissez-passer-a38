@@ -1317,7 +1317,7 @@ DÉPENSES D’INTERVENTION
 
 Un montant de 1 092,58 M€ en AE et 1 097,58 M€ en CP est prévu au titre des crédits d’intervention de cette action. Ils couvrent la participation de l'État :
 
-● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » :
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » :
 
 - au financement du régime de solidarité d'indemnisation du chômage (906 M€ en AE et CP) ;
 
@@ -1383,7 +1383,9 @@ Les prévisions de dépenses du fonds de solidarité retenues pour la constructi
 | Montants des allocations (A) = (1) × (2) × 365 jours | 2 150,66 M€ |
 <!-- /tableau -->
 
-L’ASS est versée aux allocataires de l'ARE arrivés en fin de droits et sous réserve de certaines conditions (durée d'activité salariée, ressources, etc.). Le montant de l'ASS est revalorisé chaque année en fonction de l’évolution des prix depuis la loi de lutte contre les exclusions de 1998. La crise du marché de l’emploi s’est illustrée dès le dernier trimestre 2008 par une hausse du nombre des demandeurs d’emploi. Les conséquences de ces prévisions sur les effectifs des allocations du régime de solidarité sont décalées dans le temps puisque les demandeurs d’emploi indemnisés ne basculent dans un dispositif de solidarité qu’après avoir épuisé leurs droits à l’assurance chômage, c’est ce qui explique en particulier que les effectifs prévisionnels de l’ASS (388 000 bénéficiaires) ne soient qu’en faible diminution par rapport aux prévisions initiales pour 2011 (400.000 bénéficiaires). ● (B) Allocation équivalent retraite (AER)
+L’ASS est versée aux allocataires de l'ARE arrivés en fin de droits et sous réserve de certaines conditions (durée d'activité salariée, ressources, etc.). Le montant de l'ASS est revalorisé chaque année en fonction de l’évolution des prix depuis la loi de lutte contre les exclusions de 1998. La crise du marché de l’emploi s’est illustrée dès le dernier trimestre 2008 par une hausse du nombre des demandeurs d’emploi. Les conséquences de ces prévisions sur les effectifs des allocations du régime de solidarité sont décalées dans le temps puisque les demandeurs d’emploi indemnisés ne basculent dans un dispositif de solidarité qu’après avoir épuisé leurs droits à l’assurance chômage, c’est ce qui explique en particulier que les effectifs prévisionnels de l’ASS (388 000 bénéficiaires) ne soient qu’en faible diminution par rapport aux prévisions initiales pour 2011 (400.000 bénéficiaires).
+
+- (B) Allocation équivalent retraite (AER)
 
 <!-- tableau id=p045-t688 pages=45 -->
 | AER (STOCK ANTÉRIEUR À 2009 UNIQUEMENT) |  |
@@ -1396,7 +1398,9 @@ L’ASS est versée aux allocataires de l'ARE arrivés en fin de droits et sous 
 <!-- p. 46 -->
 <!-- entete-page: 46 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-La loi de finances pour 2002 a institué, sous conditions de ressources, l'allocation équivalent retraite (AER) qui garantit un niveau minimum de ressources aux demandeurs d'emploi qui ne peuvent percevoir leur pension de retraite, faute d'avoir 60 ans, alors qu'ils ont validé 160 trimestres au titre de l'assurance vieillesse. La loi de finances pour 2009 a supprimé la possibilité d’ouvrir de nouveaux droits à l’AER à compter du 1er janvier 2009. Le coût du stock moyen mensuel de bénéficiaires d’AER en 2012 (environ 11 255 personnes) est évalué en 2012 à 121,96 M€. L’extinction de cette ancienne cohorte entraîne ainsi une réduction de crédits à hauteur de 175,5 M€ en 2012 par rapport à 2011. ● (C) AFF
+La loi de finances pour 2002 a institué, sous conditions de ressources, l'allocation équivalent retraite (AER) qui garantit un niveau minimum de ressources aux demandeurs d'emploi qui ne peuvent percevoir leur pension de retraite, faute d'avoir 60 ans, alors qu'ils ont validé 160 trimestres au titre de l'assurance vieillesse. La loi de finances pour 2009 a supprimé la possibilité d’ouvrir de nouveaux droits à l’AER à compter du 1er janvier 2009. Le coût du stock moyen mensuel de bénéficiaires d’AER en 2012 (environ 11 255 personnes) est évalué en 2012 à 121,96 M€. L’extinction de cette ancienne cohorte entraîne ainsi une réduction de crédits à hauteur de 175,5 M€ en 2012 par rapport à 2011.
+
+- (C) AFF
 
 <!-- tableau id=p046-t260 pages=46 -->
 | AFF (STOCK UNIQUEMENT) |  |
@@ -1406,7 +1410,9 @@ La loi de finances pour 2002 a institué, sous conditions de ressources, l'alloc
 | Montant des allocations (C) = (1) × (2) x 365 jours | 17,41 M€ |
 <!-- /tableau -->
 
-L’allocation de fin de formation, créée en 2001, permet aux demandeurs d’emploi indemnisés par le régime d’assurance chômage qui ont épuisé leurs droits et qui suivent une action de formation prescrite dans le cadre de leur PPAE, de continuer à percevoir une allocation, d’un montant identique à celui de leur allocation d’assurance chômage. Depuis 2006, l’AFF est uniquement attribuée aux demandeurs d’emploi qui entreprennent une action de formation qualifiante permettant d’accéder à un emploi pour lequel sont identifiées des difficultés de recrutement au niveau régional. La loi de finances pour 2008 a confié la charge de l’AFF au Fonds de solidarité. L’article 188 de la loi n°2008-1425 de finances pour 2009 a abrogé l’allocation de fin de formation définie à l’article L.5423-7 du code du travail à partir du 1er janvier 2009. L’abrogation de l’allocation ne remet pas en cause les décisions d’attribution intervenues avant le 1er janvier 2009, dont le financement demeure à la charge du Fonds de solidarité. Environ 1.606 demandeurs d’emploi devraient ainsi bénéficier de l’AFF chaque mois en moyenne sur 2012, pour un coût de 17,41 millions d’euros. L’extinction de cette ancienne cohorte entraîne ainsi une  réduction de crédits à hauteur de 26,56 M€ en 2012 par rapport à 2011. ● (D) ASS - ACCRE
+L’allocation de fin de formation, créée en 2001, permet aux demandeurs d’emploi indemnisés par le régime d’assurance chômage qui ont épuisé leurs droits et qui suivent une action de formation prescrite dans le cadre de leur PPAE, de continuer à percevoir une allocation, d’un montant identique à celui de leur allocation d’assurance chômage. Depuis 2006, l’AFF est uniquement attribuée aux demandeurs d’emploi qui entreprennent une action de formation qualifiante permettant d’accéder à un emploi pour lequel sont identifiées des difficultés de recrutement au niveau régional. La loi de finances pour 2008 a confié la charge de l’AFF au Fonds de solidarité. L’article 188 de la loi n°2008-1425 de finances pour 2009 a abrogé l’allocation de fin de formation définie à l’article L.5423-7 du code du travail à partir du 1er janvier 2009. L’abrogation de l’allocation ne remet pas en cause les décisions d’attribution intervenues avant le 1er janvier 2009, dont le financement demeure à la charge du Fonds de solidarité. Environ 1.606 demandeurs d’emploi devraient ainsi bénéficier de l’AFF chaque mois en moyenne sur 2012, pour un coût de 17,41 millions d’euros. L’extinction de cette ancienne cohorte entraîne ainsi une  réduction de crédits à hauteur de 26,56 M€ en 2012 par rapport à 2011.
+
+- (D) ASS - ACCRE
 
 <!-- tableau id=p046-t578 pages=46 -->
 | ASS – ACCRE |  |
@@ -1421,7 +1427,7 @@ L’ASS - ACCRE permet aux bénéficiaires de l'ASS créateurs ou repreneurs d'e
 <!-- p. 47 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 47 -->
 
-### ● (E) Intéressement ASS
+### (E) Intéressement ASS
 
 <!-- tableau id=p047-t135 pages=47 -->
 ● (E) Intéressement ASS
@@ -1433,7 +1439,9 @@ L’ASS - ACCRE permet aux bénéficiaires de l'ASS créateurs ou repreneurs d'e
 | Coût intéressement (E) = (1) x (2) x 12 | 43,26 M€ |
 <!-- /tableau -->
 
-La prime de retour à l’emploi et les primes forfaitaires mensuelles d’intéressement à la reprise d’activité, instituées par la loi n° 2006-339 du 23 mars 2006 relative au retour à l’emploi et sur les droits et devoirs des bénéficiaires de minima sociaux, sont versées aux bénéficiaires de l’ASS reprenant sous conditions une activité professionnelle d’une durée au moins égale à 78 heures par mois. Le montant est de 1 000 € pour la prime de retour à l’emploi et de 150 € pour les primes forfaitaires mensuelles. Par cohérence avec les autres dispositifs de minima sociaux et en particulier le RSA, la prime de retour à l’emploi de 1.000 € a fait l’objet d’une suppression en 2011. La prime de 150 € par mois est maintenue. Plus de 24.000 personnes pourraient en bénéficier en 2012, pour un coût d’environ 43,26 M€. ● (F) Allocation fonds intermittents
+La prime de retour à l’emploi et les primes forfaitaires mensuelles d’intéressement à la reprise d’activité, instituées par la loi n° 2006-339 du 23 mars 2006 relative au retour à l’emploi et sur les droits et devoirs des bénéficiaires de minima sociaux, sont versées aux bénéficiaires de l’ASS reprenant sous conditions une activité professionnelle d’une durée au moins égale à 78 heures par mois. Le montant est de 1 000 € pour la prime de retour à l’emploi et de 150 € pour les primes forfaitaires mensuelles. Par cohérence avec les autres dispositifs de minima sociaux et en particulier le RSA, la prime de retour à l’emploi de 1.000 € a fait l’objet d’une suppression en 2011. La prime de 150 € par mois est maintenue. Plus de 24.000 personnes pourraient en bénéficier en 2012, pour un coût d’environ 43,26 M€.
+
+- (F) Allocation fonds intermittents
 
 <!-- tableau id=p047-t382 pages=47 -->
 |  |  |
@@ -1580,7 +1588,9 @@ Créé dans le cadre du plan « Espoir Banlieues » en juillet 2008, en faveur d
 
 - une troisième tranche correspondant à 25% du coût de prise en charge d’un jeune en contrat si le jeune reste plus de six mois en emploi ou en formation ou si l’entreprise créée survit plus de six mois. Le PLF pour 2012 prévoit un montant de 49,0 M€ en AE et de 46 M€ en CP pour financer le dispositif contrat d’autonomie.
 
-● Au titre du marché initial de 45.000 contrats achevé au niveau des engagements à la fin du premier semestre 2011, un montant prévisionnel de 25 M€ en CP est budgété en 2012 au titre des factures qui continuent à être reçues par rapport à un parcours complet qui peut atteindre 18 mois. Près de 8.000 signatures de contrats d’autonomie étaient ainsi attendues au cours du 1er semestre 2011 qui continuent, pour certains, à générer des décaissements en fonction du parcours du bénéficiaire de cette prestation d’accompagnement. ● Dans le prolongement du discours du Président de la République prononcé à Bobigny le 1er mars 2011, et relatif à un ensemble de mesures supplémentaires en faveur de l’emploi et de l’apprentissage, une nouvelle tranche de contrats d’autonomie a, pour sa part, été décidée pour le second semestre. Cette décision portant sur 7.000 contrats a permis de prendre le relai du précédent marché arrivé à extinction. A ce titre, 20 M€ de CP ont été mobilisés en loi de finances rectificative pour 2011. Ce nouveau marché, beaucoup plus concentré dans son périmètre géographique que le précédent, avec 12 territoires retenus contre 36 précédemment, pour en améliorer l’efficience, a vu également sa structure financière évoluer pour accroître l’effet de levier en mobilisant un financement des fonds structurels européens. ● En 2012, 8.000 nouveaux contrats seront financés. Le coût prévisionnel pour 2012 associé à cette nouvelle tranche est de 49 M€ en AE. Les crédits de paiement qui couvrent également les factures à solder de la 1ère série de contrats du nouveau marché sont estimés à 21 M€ selon l’hypothèse suivante :
+- Au titre du marché initial de 45.000 contrats achevé au niveau des engagements à la fin du premier semestre 2011, un montant prévisionnel de 25 M€ en CP est budgété en 2012 au titre des factures qui continuent à être reçues par rapport à un parcours complet qui peut atteindre 18 mois. Près de 8.000 signatures de contrats d’autonomie étaient ainsi attendues au cours du 1er semestre 2011 qui continuent, pour certains, à générer des décaissements en fonction du parcours du bénéficiaire de cette prestation d’accompagnement.
+- Dans le prolongement du discours du Président de la République prononcé à Bobigny le 1er mars 2011, et relatif à un ensemble de mesures supplémentaires en faveur de l’emploi et de l’apprentissage, une nouvelle tranche de contrats d’autonomie a, pour sa part, été décidée pour le second semestre. Cette décision portant sur 7.000 contrats a permis de prendre le relai du précédent marché arrivé à extinction. A ce titre, 20 M€ de CP ont été mobilisés en loi de finances rectificative pour 2011. Ce nouveau marché, beaucoup plus concentré dans son périmètre géographique que le précédent, avec 12 territoires retenus contre 36 précédemment, pour en améliorer l’efficience, a vu également sa structure financière évoluer pour accroître l’effet de levier en mobilisant un financement des fonds structurels européens.
+- En 2012, 8.000 nouveaux contrats seront financés. Le coût prévisionnel pour 2012 associé à cette nouvelle tranche est de 49 M€ en AE. Les crédits de paiement qui couvrent également les factures à solder de la 1ère série de contrats du nouveau marché sont estimés à 21 M€ selon l’hypothèse suivante :
 
 <!-- tableau id=p051-t661 pages=51 -->
 |  | Contrats | Coût unitaire moyen estimatif en € (2) | Engagements bruts en PLF pour 2012 en M€ (1) x (2) | Rattachement FSE prévisionnel en PLF pour 2012 en M€ | Montants nets en PLF pour 2012 en M€ |
@@ -1669,7 +1679,7 @@ DÉPENSES D’INTERVENTION
 
 Un montant de 2 809,32 M€ en AE et 2 758,81 M€ en CP est prévu au titre des crédits d’intervention de cette action. Ils couvrent la participation de l'État au titre des dispositifs suivants :
 
-● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 2.011,24 M€ en AE et 1.960,73 M€ en CP :
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 2.011,24 M€ en AE et 1.960,73 M€ en CP :
 
 - les contrats uniques d’insertion (1 965,58 M€ en AE et 1 905,53 M€ en CP) ;
 
@@ -1702,7 +1712,7 @@ Les contrats aidés du Plan de cohésion sociale ont été remplacés en 2010 pa
 <!-- p. 55 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 55 -->
 
-### ● Activation des contrats d’avenir et CI-RMA en faveur des bénéficiaires du RMI.
+- Activation des contrats d’avenir et CI-RMA en faveur des bénéficiaires du RMI.
 
 Le décret n°2007-208 du 19 février 2007 relatif à la prime de cohésion sociale afférente au contrat d’avenir et à la prise en charge par l’État d’une partie de l’aide activée dans le cadre du contrat d’avenir et du contrat insertion-revenu minimum d’activité prévoit la prise en charge par l’État d’une partie du coût de l’activation des contrats CAV et CI-RMA. Le montant des aides versées par les collectivités débitrices des allocations du RMI est ainsi minoré de 12%. Les crédits prévus en PLF 2012 s’élèvent à 1,14 M€ en AE et en CP. Ils permettent la couverture des engagements antérieurs au 1er janvier 2010, date d’entrée en vigueur du contrat unique d’insertion. Aucune dépense ne devrait intervenir au titre de ce dispositif au-delà de l’exercice 2012. En nomenclature, cette dépense constitue un transfert aux ménages et aux collectivités territoriales.
 
@@ -1725,7 +1735,9 @@ La loi n° 2008-1249 du 1er décembre 2008 généralisant le RSA et réformant l
 
 L’aide versée à l’employeur correspond à une fraction de la rémunération brute des bénéficiaires de ces contrats. Ce taux de prise en charge ne peut excéder 95 % du SMIC horaire pour les contrats uniques du secteur non marchand et 47 % du SMIC horaire pour ceux du secteur marchand. Pour les bénéficiaires du RSA, l’aide versée à l’employeur fait l’objet d’un cofinancement par les conseils généraux, à hauteur d’une contribution forfaitaire équivalent à 88% du montant du RSA pour une personne isolée sans activité.
 
-Au niveau régional, le préfet et les services de l’emploi disposent d’une enveloppe qui leur est notifiée en début d’année. Après consultation des instances locales dans le cadre du service public de l'emploi régional (SPER), le préfet encadre par arrêté le niveau des aides attribuées, en fonction du type d'employeurs, des publics accueillis et de l'effort consenti par l'employeur en matière de formation et d'accompagnement afin de s’adapter au mieux aux réalités locales. ● Le contrat unique d’insertion du secteur non marchand : le contrat d’accompagnement dans l’emploi (CUI-CAE)
+Au niveau régional, le préfet et les services de l’emploi disposent d’une enveloppe qui leur est notifiée en début d’année. Après consultation des instances locales dans le cadre du service public de l'emploi régional (SPER), le préfet encadre par arrêté le niveau des aides attribuées, en fonction du type d'employeurs, des publics accueillis et de l'effort consenti par l'employeur en matière de formation et d'accompagnement afin de s’adapter au mieux aux réalités locales.
+
+- Le contrat unique d’insertion du secteur non marchand : le contrat d’accompagnement dans l’emploi (CUI-CAE)
 
 Les crédits prévus en PLF 2012 s’élèvent à 1 729,56 M€ en autorisations d’engagement et 1 746,16 M€ en crédits de paiement, permettant de financer le coût des entrées de 2010 et 2011 ainsi que le coût des nouveaux flux d’entrées prévus pour 2012. En 2011, une enveloppe de 50.000 CUI CAE supplémentaires a été décidée par le Gouvernement et financée par ouverture de crédits en loi de finances rectificative de printemps. En outre, une forte mobilisation des conseils généraux pour augmenter le nombre de contrats non marchand cofinancés à destination des bénéficiaires du RSA a permis de porter l’objectif de CUI CAE pour 2011 à 420.000 entrées contre 340.000 entrées, objectif initialement fixé en LFI. Au second semestre 2011, une nouvelle procédure de comptabilisation des engagements a été mise en œuvre ; il en résulte une comptabilité d’engagements pluriannuels pour les cohortes de bénéficiaires entrés dans le dispositif après le 1er juillet 2011 tandis que les entrées antérieures à cette même date continuent à faire l’objet d’une budgétisation en AE=CP.
 
@@ -1759,7 +1771,7 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 <!-- p. 57 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 57 -->
 
-### ● Le contrat unique d’insertion du secteur marchand : le contrat initiative emploi (CUI-CIE)
+- Le contrat unique d’insertion du secteur marchand : le contrat initiative emploi (CUI-CIE)
 
 Les crédits prévus en PLF 2012 s’élèvent à 236,02 M€ en autorisations d’engagement et 159,37 M€ en crédits de paiement, permettant de financer le coût des entrées de 2011 ainsi que le coût des nouveaux flux d’entrées en 2012.
 
@@ -1800,7 +1812,9 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 
 ### 5 - LES DISPOSITIFS EMPLOI SPÉCIFIQUES À L’OUTRE-MER
 
-La gestion des contrats aidés d’outre-mer a été confiée à la Délégation générale à l’emploi et à la formation professionnelle (DGEFP) à compter du 1er janvier 2008. Dans le cadre du PLF 2012, les crédits prévus au titre de ces dispositifs s’élèvent à 44,51 M€ en AE et 54,05 M€ en CP. ● Le contrat d’accès à l’emploi (CAE DOM)
+La gestion des contrats aidés d’outre-mer a été confiée à la Délégation générale à l’emploi et à la formation professionnelle (DGEFP) à compter du 1er janvier 2008. Dans le cadre du PLF 2012, les crédits prévus au titre de ces dispositifs s’élèvent à 44,51 M€ en AE et 54,05 M€ en CP.
+
+- Le contrat d’accès à l’emploi (CAE DOM)
 
 Le CAE DOM est une mesure permettant aux employeurs des départements d’outre-mer de bénéficier en contrepartie du recrutement de salariés provenant des publics prioritaires de la politique de l’emploi d’une exonération des cotisations patronales de sécurité sociale et d’une prime mensuelle, dont le montant varie selon l’éloignement de l’emploi du bénéficiaire du contrat. Depuis le 1er janvier 2011, le contrat unique d’insertion dans sa version marchande prend la forme d’un CAE-DOM dans les départements et collectivités d’outre-mer. Les crédits prévus en PLF 2012 s’élèvent, comme en 2011, à 16,71 M€ en AE et en CP.
 
@@ -1815,7 +1829,9 @@ CAE-DOM : coût des entrées antérieures à 2012
 | ›› 4 242 | 130,64 € | 6,65 M€ |
 <!-- /tableau -->
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le contrat emploi-solidarité (CES)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le contrat emploi-solidarité (CES)
 
 Le CES a été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand) sauf à Mayotte où il subsiste en vertu de l’article L.322-1 du code du travail applicable dans cette collectivité. Les crédits prévus en PLF 2012 s’élèvent, comme en 2011, à 10,28 M€ en AE et à 13,82 M€ en CP. Le calcul repose sur l’hypothèse de 3 500 nouvelles entrées en 2012.
 
@@ -1828,7 +1844,9 @@ CES : coût en CP des entrées antérieures à 2011
 | › 3 500 | 244,72 € | 10,28 M€ |
 <!-- /tableau -->
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le contrat emploi-consolidé (CEC)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le contrat emploi-consolidé (CEC)
 
 Ce contrat a également été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand) sauf à Mayotte, où il subsiste en vertu de l’article L.322-1 du code du travail applicable dans ce département.
 
@@ -1848,7 +1866,9 @@ CEC : coût en CP des entrées antérieures à 2012
 | ›› 100 | 466,67 € | 0,56 M€ |
 <!-- /tableau -->
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le contrat d’insertion par l’activité (CIA)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le contrat d’insertion par l’activité (CIA)
 
 Le CIA est prévu à l’article L. 522-8 du code de l’action sociale et des familles et consiste à remettre en activité des personnes en difficulté d’accès à l’emploi, par l’exécution de tâches d’utilité sociale. Il est réservé aux allocataires du RSA et géré par l’agence départementale d’insertion (ADI). Les crédits prévus en PLF 2012 s’élèvent à 6,34 M€ en AE et 11,98 M€ en CP. Le calcul repose sur l’hypothèse de 3 440 nouvelles entrées en 2012.
 
@@ -1863,16 +1883,20 @@ CIA : coût en CP des entrées antérieures à 2012
 | ›› 3 440 | 153,5 € | 6,34 M€ |
 <!-- /tableau -->
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le congé de solidarité
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le congé de solidarité
 
 Le congé de solidarité a été mis en place par l’article 15 de la loi n°2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer modifiée par la loi n°2003-660 du 21 juillet 2003 de programme pour l’outre-mer et a pour objectif de favoriser l’embauche de jeunes de moins de 30 ans par la cessation d’activité de salariés âgés de plus de 55 ans. Des conventions conclues, d’une part, entre l’État, les collectivités locales, les organisations syndicales d’employeurs et de salariés représentatives dans le département (convention-cadre), et d’autre part, entre l’État et l’employeur, définissent les conditions de financement et de mise en œuvre de ce dispositif. Le congé de solidarité est supprimé pour les nouvelles entrées depuis le 1er janvier 2008, ce qui explique la baisse tendancielle de cette dotation. Les entrées antérieures à cette date concernent les départements de Martinique, Guadeloupe et l’Ile de la Réunion. Le PLF 2012, prévoit 7,42 M€ en autorisations de programme et 7,77 M€ en crédits de paiement au titre du financement de ce dispositif. En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ● Le stage de formation et d’insertion professionnelle (SFIP)
+### Le stage de formation et d’insertion professionnelle (SFIP)
 
-Le SFIP remplace, uniquement à Saint-Pierre-et-Miquelon, le stage d’insertion et de formation à l’emploi (SIFE entrée individuelle ou collective), dispositif de formation pour les publics éloignés de l’emploi, supprimé par l’article 43 de la loi n°2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale. Le maintien d’un dispositif de formation pris en charge par l’État dans cette collectivité était indispensable en l’absence de conseil régional compétent en matière de formation professionnelle. Les crédits prévus en PLF 2012 s’élèvent, comme en 2011, à 0,16 M€ en AE et en CP En nomenclature, ces dépenses constituent un transfert aux ménages et aux autres collectivités. ● Les chantiers de développement local (CDL)
+Le SFIP remplace, uniquement à Saint-Pierre-et-Miquelon, le stage d’insertion et de formation à l’emploi (SIFE entrée individuelle ou collective), dispositif de formation pour les publics éloignés de l’emploi, supprimé par l’article 43 de la loi n°2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale. Le maintien d’un dispositif de formation pris en charge par l’État dans cette collectivité était indispensable en l’absence de conseil régional compétent en matière de formation professionnelle. Les crédits prévus en PLF 2012 s’élèvent, comme en 2011, à 0,16 M€ en AE et en CP En nomenclature, ces dépenses constituent un transfert aux ménages et aux autres collectivités.
+
+- Les chantiers de développement local (CDL)
 
 Les CDL ont été créés par une circulaire du ministère du travail en date du 15 juillet 1991. Ils concernent Mayotte. Les crédits prévus en PLF 2012 s’élèvent à 2,63 M€ en AE et à 2,63 M€ en CP. Le calcul repose sur une hypothèse de conclusion de 2 500 nouvelles entrées au coût unitaire moyen mensuel de 86,54 €.
 
@@ -1919,9 +1943,7 @@ Dans le cadre du PLF 2012, l’État mobilise 276,80 M€ en AE et CP pour assur
 
 - les écoles de la deuxième chance (24,0 M€ en AE et CP). En plus des dispositifs précités, le programme 102 porte également les mesures suivantes en faveur des jeunes :
 
-- le versement de la subvention pour charges de service public en faveur de l’établissement public de la défense
-
-(EPIDe) à hauteur de 46,67 M€ en AE et CP, présenté au niveau des dépenses de fonctionnement de l’action 2 ;
+- le versement de la subvention pour charges de service public en faveur de l’établissement public de la défense (EPIDe) à hauteur de 46,67 M€ en AE et CP, présenté au niveau des dépenses de fonctionnement de l’action 2 ;
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 61 -->
@@ -1936,13 +1958,17 @@ Les crédits prévus en PLF 2012 s’élèvent à 178,80 M€ en AE et CP et se 
 
 - animation régionale : 4,00 M€.
 
-En nomenclature, cette dépense constitue un transfert aux autres collectivités. ● Allocation aux bénéficiaires d’un contrat d'insertion dans la vie sociale (CIVIS) :
+En nomenclature, cette dépense constitue un transfert aux autres collectivités.
+
+- Allocation aux bénéficiaires d’un contrat d'insertion dans la vie sociale (CIVIS) :
 
 Cette allocation est versée au jeune inscrit dans un parcours d’insertion prévu par le CIVIS pendant les périodes durant lesquelles il ne perçoit ni une rémunération au titre d'un emploi ou d'un stage, ni une autre allocation. L’allocation ne peut excéder 450 € par mois ni 1 800 € par an.
 
 Le PLF 2012 repose sur une hypothèse de 135.000 bénéficiaires du CIVIS en 2012 et d’un montant moyen de 370 € par an. Le total de crédits prévus en PLF 2012 au titre de cette allocation est donc de 50 M€ en autorisations d’engagement et en crédits de paiement.
 
-En nomenclature, cette dépense constitue un transfert aux ménages. ● Le fonds d’insertion professionnelle des jeunes (FIPJ)
+En nomenclature, cette dépense constitue un transfert aux ménages.
+
+- Le fonds d’insertion professionnelle des jeunes (FIPJ)
 
 Le FIPJ, créé par la loi de finances de 2005, s’inscrit dans le cadre de la loi de programmation pour la cohésion sociale. Il est destiné à financer des actions complémentaires à l’accompagnement personnalisé et renforcé des jeunes confrontés à des obstacles multiples (sociaux, familiaux, culturels et relationnels…). Au total 20,0 M€ en AE et CP sont prévus pour le FIPJ.  Les principales actions financées par ce fonds sont les suivantes :
 
@@ -1950,7 +1976,9 @@ Le FIPJ, créé par la loi de finances de 2005, s’inscrit dans le cadre de la 
 
 - Les aides directes (crédits prévus : 5 M€) permettent le financement d’actions visant la sécurisation des parcours des jeunes (logement, transport, achat de vêtements de travail, alimentation, garde d’enfant).
 
-En nomenclature, les aides directes constituent des transferts aux ménages, et les aides indirectes des transferts aux entreprises et aux autres collectivités. ● L’accompagnement des parcours grâce aux actions de parrainage
+En nomenclature, les aides directes constituent des transferts aux ménages, et les aides indirectes des transferts aux entreprises et aux autres collectivités.
+
+- L’accompagnement des parcours grâce aux actions de parrainage
 
 Le parrainage vise à faciliter l'accès ou le maintien dans l'emploi de demandeurs d'emploi rencontrant des difficultés d'insertion professionnelle, notamment les jeunes, en les faisant accompagner par des personnes bénévoles formées à cet effet. 26 000 nouvelles actions de parrainage sont prévues en 2012. 4 M€ en AE et CP sont prévus afin de financer :
 
@@ -2021,13 +2049,17 @@ Cette enveloppe augmentée de 11 M€ par rapport aux crédits inscrits en LFI 2
 | 20 535 | 13 002,20 € | 267,0 M€ |
 <!-- /tableau -->
 
-En nomenclature, cette dépense constitue un transfert aux entreprises. ● La subvention d’accompagnement et de développement versée aux entreprises adaptées
+En nomenclature, cette dépense constitue un transfert aux entreprises.
+
+- La subvention d’accompagnement et de développement versée aux entreprises adaptées
 
 La subvention spécifique versée aux entreprises adaptées a été instituée par la loi n°2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Elle a pour vocation, en termes de fonctionnement, de compenser le surcoût lié à l’emploi très majoritaire de personnes handicapées à efficience réduite. Elle est complémentaire à l’aide au poste.
 
 Un montant de 40,0 M€ en autorisations d’engagement et en crédits de paiement est prévu au titre de la subvention d’accompagnement et de développement versée aux entreprises adaptées. L’augmentation de cette dotation par rapport aux crédits inscrits en LFI 2011 résulte de la prise en charge de 1.000 bénéficiaires supplémentaires en 2012.
 
-Cette dépense constitue un transfert aux entreprises et un transfert aux autres collectivités. ● Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
+Cette dépense constitue un transfert aux entreprises et un transfert aux autres collectivités.
+
+- Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
 
 Cette ligne est consacrée au financement des coordinations des PRITH ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 
@@ -2069,7 +2101,7 @@ Le financement par l’État dans le cadre du soutien au secteur de l’insertio
 <!-- p. 64 -->
 <!-- entete-page: 64 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ● Les entreprises d’insertion (EI) et les entreprises de travail temporaire d’insertion (ETTI)
+- Les entreprises d’insertion (EI) et les entreprises de travail temporaire d’insertion (ETTI)
 
 <!-- tableau id=p064-t173 pages=64 -->
 Les EI et ETTI reçoivent une aide au poste pour les EI et une aide à l’accompagnement pour les ETTI dont les montants sont fixés par arrêté du 10 juin 2005.
@@ -2083,7 +2115,9 @@ Les EI et ETTI reçoivent une aide au poste pour les EI et une aide à l’accom
 | Crédits prévus en PLF 2012 (M€) (3) + (4) en M€ | 115,4 | 24,6 | 140,0 |
 <!-- /tableau -->
 
-Au total, 140 M€ en autorisations d’engagement et en crédits de paiement sont prévus pour les EI et ETTI. En nomenclature, cette dépense constitue un transfert aux entreprises. ● Le fonds départemental de l’insertion par l’activité économique (FDI)
+Au total, 140 M€ en autorisations d’engagement et en crédits de paiement sont prévus pour les EI et ETTI. En nomenclature, cette dépense constitue un transfert aux entreprises.
+
+- Le fonds départemental de l’insertion par l’activité économique (FDI)
 
 Le FDI est destiné à soutenir et à développer les structures d’insertion par l’activité économique (EI, ETTI, AI et ACI). À ce titre, il peut être mobilisé pour différents types d’actions :
 
@@ -2099,14 +2133,16 @@ Le FDI est destiné à soutenir et à développer les structures d’insertion p
 
 - aide exceptionnelle à la consolidation financière. La dotation prévisionnelle du FDI pour 2012 est de 20,84 M€ en autorisations d’engagement et en crédits de paiement. En nomenclature, cette dépense constitue un transfert aux entreprises. ● L’aide à l’accompagnement des associations intermédiaires (AI)
 
-L’aide versée aux AI vise à renforcer la qualité des actions d’accompagnement réalisées en faveur des salariés mis à disposition auprès des entreprises, des collectivités ou des particuliers. Elle contribue à la structuration des réponses d’insertion offertes par les AI en fonction des besoins du territoire et à renforcer la coopération entre les acteurs. Cette aide est d’un montant variable de 4 600 € à 30 000 € par an, déterminé après avis du conseil départemental d'insertion par l'activité économique (CDIAE), en prenant en compte différents critères : qualité de l’accompagnement, engagement dans une démarche de professionnalisation, nature des publics accueillis, nature du territoire (diversité et importance de l’offre d’insertion), autres sources de financement, etc. En 2012, le plafond de 30 000 € par structure et par an sera sensiblement augmenté afin de pouvoir moduler davantage le montant de l’aide accordée et de soutenir les fusions de structures. 12,70 M€ sont prévus en autorisations d’engagement et en crédits de paiement. Cette dépense constitue un transfert aux autres collectivités. ● L’aide à l’accompagnement des ateliers et chantiers d’insertion (ACI)
+L’aide versée aux AI vise à renforcer la qualité des actions d’accompagnement réalisées en faveur des salariés mis à disposition auprès des entreprises, des collectivités ou des particuliers. Elle contribue à la structuration des réponses d’insertion offertes par les AI en fonction des besoins du territoire et à renforcer la coopération entre les acteurs. Cette aide est d’un montant variable de 4 600 € à 30 000 € par an, déterminé après avis du conseil départemental d'insertion par l'activité économique (CDIAE), en prenant en compte différents critères : qualité de l’accompagnement, engagement dans une démarche de professionnalisation, nature des publics accueillis, nature du territoire (diversité et importance de l’offre d’insertion), autres sources de financement, etc. En 2012, le plafond de 30 000 € par structure et par an sera sensiblement augmenté afin de pouvoir moduler davantage le montant de l’aide accordée et de soutenir les fusions de structures. 12,70 M€ sont prévus en autorisations d’engagement et en crédits de paiement. Cette dépense constitue un transfert aux autres collectivités.
+
+- L’aide à l’accompagnement des ateliers et chantiers d’insertion (ACI)
 
 Les ACI ont pour mission d’assurer l’accueil, l’embauche et la mise au travail sur des actions collectives des personnes sans emploi rencontrant des difficultés sociales et professionnelles particulières, ainsi que d’organiser leur accompagnement et leur formation en vue de faciliter leur insertion sociale et professionnelle durable. L’aide à l’accompagnement est attribuée à l’organisme conventionné en fonction du nombre d’ACI portés, et dans une double limite de 15 000 € par ACI et de 45 000 € par organisme conventionné. 23,46 M€ sont prévus en AE et en CP. En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 65 -->
 
-### ● Les exonérations de cotisations sociales pour les structures agréées
+- Les exonérations de cotisations sociales pour les structures agréées
 
 Les structures agréées au titre de l’aide sociale bénéficient d’une exonération de la totalité des cotisations patronales de sécurité sociale soit sur une base forfaitaire de 40 % du SMIC, soit sur la rémunération réelle inférieure au SMIC. Les éléments de justification au premier euro des crédits prévus en PLF 2012, en AE et en CP sont les suivants :
 
@@ -3629,7 +3665,7 @@ Les crédits à destination des mesures d’âges permettent le financement :
 
 En nomenclature, ces dépenses constituent un transfert aux ménages.
 
-### ● Les allocations spéciales du fonds national de l’emploi (ASFNE)
+- Les allocations spéciales du fonds national de l’emploi (ASFNE)
 
 Les ASFNE sont des mesures de retraite anticipée octroyées essentiellement dans le cadre des plans sociaux. Elles permettent à leurs bénéficiaires de percevoir environ 65 % de leur salaire brut antérieur jusqu’à leur retraite. Elles sont ouvertes aux salariés de plus de 57 ans, voire 56 ans à titre dérogatoire (entreprises en liquidation, salariés peu qualifiés). Le financement est assuré par une participation de l’UNEDIC, de l’État, du salarié et de son employeur. La mesure est gérée par Pôle emploi. L’instruction DGEFP n° 200/29 du 19 décembre 2007 a rappelé le caractère exceptionnel du recours à ce dispositif. Ainsi, 1 215 personnes y ont adhéré en 2010 (contre 2 182 en 2009). Les entrées dans ce dispositif sont donc en nette diminution.
 
@@ -3680,7 +3716,9 @@ Financement de la mesure :
 | 11,14 M€ | 7,88 M€ | 19,0 M€ | 49,60 M€ | 0,5 M€ |
 <!-- /tableau -->
 
-En nomenclature, cette dépense constitue un transfert aux ménages. ● Les préretraites progressives (PRP)
+En nomenclature, cette dépense constitue un transfert aux ménages.
+
+- Les préretraites progressives (PRP)
 
 La préretraite progressive poursuivait plusieurs objectifs en termes d’emploi : offrir une alternative au retrait complet d’activité des salariés âgés, aider les entreprises à résoudre leur problème de pyramide des âges, favoriser l’insertion des publics en difficulté en contrepartie de l’aide apportée par l’Etat. Dans le cadre de l’objectif de relèvement des taux d’activité des salariés âgés de plus de 55 ans, la loi du 21 août 2003 portant réforme des retraites a prévu la fin de la possibilité de conclure des conventions de PRP à compter du 1er janvier 2005.
 
@@ -3753,14 +3791,18 @@ L’allocation temporaire dégressive favorise le reclassement extérieur d’un
 | 5 000 | 3 000 € | 15 M€ | 4 M€ | 11 M€ |
 <!-- /tableau -->
 
-En nomenclature, cette dépense constitue un transfert aux ménages. ● L’activité partielle
+En nomenclature, cette dépense constitue un transfert aux ménages.
+
+- L’activité partielle
 
 L’activité partielle est une aide aux entreprises en cas de retournement brutal de la conjoncture économique ou lors de difficultés exceptionnelles liées à des fermetures pour travaux ou intempéries. Une allocation spécifique (article L. 351-25 du code du travail) est avancée par l’entreprise aux salariés et remboursée par l’État. Cette prise en charge est de 3,84 € par heure de chômage partiel dans les entreprises de moins de 250 salariés et de 3,33 € au-delà de ce seuil.
 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2012 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 117 -->
 
-L’utilisation de la mesure étant fortement liée à la conjoncture, il est difficile de prévoir un nombre de bénéficiaires. La prévision de dépenses, établie à hauteur de 30,0 M€ en autorisations d’engagement et en crédits de paiement, résulte d’une hypothèse d’amélioration de la conjoncture économique sans qu’il soit pour autant possible de maîtriser avec certitude un niveau stabilisé de recours à l’activité partielle. En nomenclature, cette dépense constitue un transfert aux ménages et un transfert aux entreprises. ● La dotation globale de restructuration
+L’utilisation de la mesure étant fortement liée à la conjoncture, il est difficile de prévoir un nombre de bénéficiaires. La prévision de dépenses, établie à hauteur de 30,0 M€ en autorisations d’engagement et en crédits de paiement, résulte d’une hypothèse d’amélioration de la conjoncture économique sans qu’il soit pour autant possible de maîtriser avec certitude un niveau stabilisé de recours à l’activité partielle. En nomenclature, cette dépense constitue un transfert aux ménages et un transfert aux entreprises.
+
+- La dotation globale de restructuration
 
 La dotation globale de restructuration permet de prévenir les conséquences sociales des restructurations d’entreprises. Les différentes mesures qu’elle comporte sont destinées, d’une part, à éviter les licenciements (conventions de chômage partiel et actions de formation) et, d’autre part, à favoriser le reclassement des salariés dont le licenciement n’a pu être évité. Cette dotation globale est déconcentrée au niveau départemental pour permettre une gestion au plus près du terrain. Sa décomposition prévisionnelle pour 2012, qui intègre également des mesures de restructuration en faveur des entreprises en difficulté spécifiques à l’outre-mer, est la suivante :
 
@@ -3772,11 +3814,11 @@ La dotation globale de restructuration permet de prévenir les conséquences soc
 
 Le contrat de sécurisation professionnelle, appelé à prendre le relais de la convention de reclassement personnalisé (CRP) et du contrat de transition professionnelle (CTP) dans le courant de l’exercice 2011, est un dispositif d’accompagnement visant à favoriser le reclassement professionnel des salariés des entreprises de moins de mille salariés, licenciés pour motif économique. Son financement sera assuré par l'employeur, l'État et l'Unedic. Les crédits prévus en PLF pour 2012 au titre du CSP s’élèvent à 87,20 M€ en autorisations d’engagements et en crédits de paiement ; cette dotation permettra de financer l’accompagnement de 91.200 entrées dans le nouveau dispositif ainsi que les soldes des conventions de reclassement personnalisé ainsi que des contrats de transition professionnelle. Ces dépenses constituent, en nomenclature, un transfert aux ménages.
 
-### ● L’exonération de cotisations sociales en bassins d’emploi à redynamiser
+- L’exonération de cotisations sociales en bassins d’emploi à redynamiser
 
 L’exonération de cotisations sociales dont bénéficient les employeurs des bassins d’emploi à redynamiser a été créée par l’article 130 de la loi de finances rectificative pour 2006 et vise à relancer l’activité sur ces territoires, marqués par un fort taux de chômage et une déperdition de population et d’emplois. Le dispositif concerne actuellement deux bassins d’emplois. En PLF pour 2012,  un montant de 5,52 M€ est prévu en autorisations d’engagement et en crédits de paiement. Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
-### ● L’exonération de cotisations sociales en zone de restructuration de la défense
+- L’exonération de cotisations sociales en zone de restructuration de la défense
 
 Les zones de restructuration de la défense (ZRD) ont été instaurées afin d’accompagner les conséquences économiques de la réorganisation de la carte militaire, par le biais d’exonérations fiscales et sociales.
 
@@ -3887,16 +3929,16 @@ Afin de réduire les inégalités dans l’accès à la formation et à la quali
 
 - la validation des acquis de l’expérience (VAE).
 
-### ● Politique de certification mise en œuvre par l’AFPA
+### Politique de certification mise en œuvre par l’AFPA
 
 Le PLF pour 2012 prévoit une subvention finançant à titre principal la politique de certification comprenant les actions de délivrance des titres professionnels et les missions liées à l’élaboration de ces titres pour un montant prévisionnel de 1,594 M€ en autorisations d’engagement et crédits de paiement. En outre ce financement recouvre l’ensemble des travaux d’ingénierie du titre professionnel et permet notamment de mettre en œuvre des prestations de service d’appui à la VAE, de professionnalisation de jurys de VAE et d’ingénierie. Un financement complémentaire à hauteur de 54,1 M€ en autorisations d’engagement et crédits de paiement par le fonds paritaire de sécurisation des parcours professionnel est attendu en 2012.
 
-● Anticipation et atténuation des effets des mutations économiques. Il est prévu dans ce financement, 12,594 M€ au titre  des actions consacrées à l’anticipation et à l’atténuation des effets des mutations économiques. Cette enveloppe fera l’objet d’une gestion déconcentrée en 2012. Ces dépenses constituent, en nomenclature, un transfert aux autres collectivités.
+- Anticipation et atténuation des effets des mutations économiques. Il est prévu dans ce financement, 12,594 M€ au titre des actions consacrées à l’anticipation et à l’atténuation des effets des mutations économiques. Cette enveloppe fera l’objet d’une gestion déconcentrée en 2012. Ces dépenses constituent, en nomenclature, un transfert aux autres collectivités.
 
 <!-- p. 121 -->
 <!-- entete-page: PLF 2012 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 121 -->
 
-### ● La validation des acquis de l’expérience (VAE)
+### La validation des acquis de l’expérience (VAE)
 
 La validation des acquis de l’expérience, instituée par la loi n° 2002-73 du 17 janvier 2002 de modernisation sociale, permet à toute personne de faire valider les acquis de son expérience en vue de l’obtention d’un diplôme ou d’un titre. Les axes de financement sont :
 
@@ -3930,7 +3972,9 @@ La validation des acquis de l’expérience, instituée par la loi n° 2002-73 d
 | TOTAL |  |  |  |
 <!-- /tableau -->
 
-* Les contrats de professionnalisation signés par des jeunes de moins de 26 ans ne donnent pas tous lieu à une exonération spécifique de cotisation sociale compensée à la sécurité sociale à partir des crédits du programme 103. ● Les contrats d’apprentissage
+* Les contrats de professionnalisation signés par des jeunes de moins de 26 ans ne donnent pas tous lieu à une exonération spécifique de cotisation sociale compensée à la sécurité sociale à partir des crédits du programme 103.
+
+- Les contrats d’apprentissage
 
 Les contrats d’apprentissage ont pour but de permettre à leurs bénéficiaires d’acquérir une qualification professionnelle sanctionnée par un diplôme ou un titre à finalité professionnelle, dans les conditions prévues à l’article L. 335-6 du code de l’éducation. Les contrats d’apprentissage associent des enseignements généraux, théoriques et pratiques dispensés dans des centres de formation d’apprentis ou des sections d’apprentissage avec l’acquisition d’une compétence professionnelle par l’exercice en entreprise d’une ou plusieurs activités professionnelles en relation directe avec les qualifications préparées. Ils s’adressent à des jeunes âgés de seize à vingt-cinq ans. Il existe toutefois des dérogations, par exemple, pour les créateurs d’entreprises, pour lesquels la limite d’âge ne s’applique pas.
 
@@ -3962,7 +4006,9 @@ COÛT
 
 Par ailleurs, il est prévu 6 M€ en autorisations de programme et en crédits de paiement au titre de la régularisation d’exonérations de cotisations auprès des différents organismes de sécurité sociale sur des exercices antérieurs.
 
-Cette dépense constitue, en nomenclature, un transfert aux entreprises. ● Les contrats de professionnalisation
+Cette dépense constitue, en nomenclature, un transfert aux entreprises.
+
+- Les contrats de professionnalisation
 
 Les contrats de professionnalisation ont été créés par la loi n° 2004-391 du 4 mai 2004 relative à la formation professionnelle tout au long de la vie et au dialogue social. Ils permettent à leurs bénéficiaires d’acquérir une certification par l’alternance de périodes de formation et d’activité professionnelle, et de favoriser ainsi leur insertion sur le marché du travail. Les contrats conclus au bénéfice de jeunes de moins de 26 ans avant le 31 décembre 2007, et arrivés à échéance au plus tard le 1er janvier 2010, ne font plus l’objet d’une mesure d’exonération spécifique de cotisations patronales de sécurité sociale au titre des assurances sociales et des allocations familiales. Les contrats de professionnalisation qui bénéficient d’exonérations spécifiques de cotisations sociales sont :
 
@@ -3994,7 +4040,9 @@ COÛT
 | 3 281 | 393,67 € | 15,50 M€ |
 <!-- /tableau -->
 
-Au total, les crédits prévus pour les contrats de professionnalisation s’élèvent à 17,39 M€ en autorisations d’engagement et en crédits de paiement. Cette dépense constitue, en nomenclature, un transfert aux entreprises. ● Le PACTE (parcours d’accès aux carrières des fonctions publiques territoriales, hospitalière et de l'État)
+Au total, les crédits prévus pour les contrats de professionnalisation s’élèvent à 17,39 M€ en autorisations d’engagement et en crédits de paiement. Cette dépense constitue, en nomenclature, un transfert aux entreprises.
+
+- Le PACTE (parcours d’accès aux carrières des fonctions publiques territoriales, hospitalière et de l'État)
 
 Le PACTE a été créé par l’ordonnance n° 2005-901 du 2 août 2005 relative aux conditions d'âge dans la fonction publique et instituant un nouveau parcours d'accès aux carrières de la fonction publique territoriale, de la fonction publique hospitalière et de la fonction publique de l'État.
 
@@ -4027,13 +4075,17 @@ Afin de réduire les inégalités dans l’accès à la formation et à la quali
 <!-- p. 124 -->
 <!-- entete-page: 124 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ● Rémunération des stagiaires de la formation professionnelle
+### Rémunération des stagiaires de la formation professionnelle
 
 L’État assure la rémunération des demandeurs d’emploi non indemnisés par le régime d’assurance chômage ainsi que la rémunération des publics dits spécifiques poursuivant une formation agréée par l’État (articles L. 6341-1 à L. 6341-8 du code du travail). La prévision de dépense pour 2012, s’élève à 200 M€. Un financement du fonds paritaire de sécurisation des parcours professionnel est attendu en 2012 à hauteur de 200 M€. Les crédits inscrits sur le programme au titre de ce dispositif sont donc nuls en 2012.
 
-La rémunération moyenne prise en charge est de 1 217 € et le nombre potentiel de mois/stagiaires rémunérés au titre de ce dispositif est de 164 340. ● Subventions à divers organismes
+La rémunération moyenne prise en charge est de 1 217 € et le nombre potentiel de mois/stagiaires rémunérés au titre de ce dispositif est de 164 340.
 
-Une partie des crédits des contrats de projets État - régions (CPER) concourent au subventionnement d’associations, pour un montant de 22,82 M€ en AE et CP. Ils permettent notamment de financer les Centres d’animation et de ressources de l'information sur la formation (CARIF) et les Observatoires régionaux de l'emploi et de la formation (OREF). Ces crédits font l’objet d’une gestion déconcentrée. Cette dépense constitue, en nomenclature, un transfert aux autres collectivités. ● Les actions ciblées à destination des détenus et des personnes sous main de justice
+- Subventions à divers organismes
+
+Une partie des crédits des contrats de projets État - régions (CPER) concourent au subventionnement d’associations, pour un montant de 22,82 M€ en AE et CP. Ils permettent notamment de financer les Centres d’animation et de ressources de l'information sur la formation (CARIF) et les Observatoires régionaux de l'emploi et de la formation (OREF). Ces crédits font l’objet d’une gestion déconcentrée. Cette dépense constitue, en nomenclature, un transfert aux autres collectivités.
+
+- Les actions ciblées à destination des détenus et des personnes sous main de justice
 
 Ces actions ont pour objectif la pré-qualification ou la qualification des détenus en vue de favoriser leur réinsertion.
 
@@ -4045,16 +4097,20 @@ La justification des crédits demandés au titre de ce dispositif est la suivant
 | 9 | 1 555 556 | 50 % | 7 M€ |
 <!-- /tableau -->
 
-Sur la base d’une durée moyenne de formation de 130 heures, les crédits demandés permettront  la participation de l’État à la formation d’environ 12 000 détenus. En nomenclature, l’ensemble de ces dépenses constitue un transfert aux autres collectivités. ● Programme national de formation professionnelle
+Sur la base d’une durée moyenne de formation de 130 heures, les crédits demandés permettront  la participation de l’État à la formation d’environ 12 000 détenus. En nomenclature, l’ensemble de ces dépenses constitue un transfert aux autres collectivités.
+
+- Programme national de formation professionnelle
 
 La contractualisation entre l’État et les établissements privés de l’enseignement supérieur est autorisée suite à l’adoption de l’article 40 de la loi 2009-1437 du 24 novembre 2009 relative à la formation professionnelle tout au long de la vie. Ce dispositif s’inscrit dans la volonté de reconnaissance de ces établissements dans leur contribution aux missions de service public d’enseignement supérieur et de recherche. Ce nouveau mode de relation se traduira par la conclusion d’un contrat pluriannuel avec chaque établissement volontaire, en vue de favoriser l’insertion des jeunes et de renforcer le lien école – entreprise par le développement de l’apprentissage et de l’alternance et des modules d’aide à la création d’entreprise. Les crédits prévus à ce titre en 2012 s’élèvent à 7,5 M€ en autorisations d’engagement et en crédits de paiement pour le financement d’une cinquantaine d’établissements. Cette dépense constitue, en nomenclature, un transfert aux autres collectivités.
 
 <!-- p. 125 -->
 <!-- entete-page: PLF 2012 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 125 -->
 
-● L’aide à la mobilité des jeunes Le programme franco-allemand d’échanges de jeunes et d’adultes en formation professionnelle initiale et continue, créé par la convention intergouvernementale du 5 février 1980, a pour objectif de contribuer au développement de la mobilité entre la France et l’Allemagne en permettant à des jeunes en cours de formation et à des adultes déjà engagés dans la vie active d’effectuer une partie de leur formation dans le pays partenaire.
+- L’aide à la mobilité des jeunes Le programme franco-allemand d’échanges de jeunes et d’adultes en formation professionnelle initiale et continue, créé par la convention intergouvernementale du 5 février 1980, a pour objectif de contribuer au développement de la mobilité entre la France et l’Allemagne en permettant à des jeunes en cours de formation et à des adultes déjà engagés dans la vie active d’effectuer une partie de leur formation dans le pays partenaire.
 
-Les crédits prévus à ce titre en 2012 s’élèvent à 0,85 M€ en AE et en CP. En nomenclature, l’ensemble de ces dépenses constitue un transfert aux autres collectivités. ● Groupement d’intérêt public Europe Education France Formation (« 2E2F ») La subvention de fonctionnement allouée à cet organisme, auparavant dénommé « Agence Socrate – Leonardo da Vinci », s’élève à 0,33 M€ en autorisations d’engagement et en crédits de paiement.
+Les crédits prévus à ce titre en 2012 s’élèvent à 0,85 M€ en AE et en CP. En nomenclature, l’ensemble de ces dépenses constitue un transfert aux autres collectivités.
+
+- Groupement d’intérêt public Europe Education France Formation (« 2E2F ») La subvention de fonctionnement allouée à cet organisme, auparavant dénommé « Agence Socrate – Leonardo da Vinci », s’élève à 0,33 M€ en autorisations d’engagement et en crédits de paiement.
 
 ### 3 – ASSOCIATION POUR LA FORMATION PROFESSIONNELLE DES ADULTES (AFPA)
 
@@ -4134,7 +4190,9 @@ Ces dispositifs correspondent à la compensation des exonérations de cotisation
 
 - à la zone franche Corse.
 
-Les crédits prévus pour la compensation de ces exonérations de cotisations patronales de sécurité sociale reposent sur les prévisions des régimes de sécurité sociale. ● L'exonération de cotisations patronales à l’embauche du 2ème au 50ème salarié dans les zones de revitalisation rurale (ZRR)
+Les crédits prévus pour la compensation de ces exonérations de cotisations patronales de sécurité sociale reposent sur les prévisions des régimes de sécurité sociale.
+
+- L'exonération de cotisations patronales à l’embauche du 2ème au 50ème salarié dans les zones de revitalisation rurale (ZRR)
 
 Cette exonération, instituée par la loi n°96-987 du 14 novembre 1996, est d’une durée de 12 mois et porte sur les cotisations dues sur la fraction de la rémunération n’excédant pas 1,5 fois le montant du SMIC. A compter de 2008, l’exonération est dégressive entre 1,5 et 2,4 SMIC, et les cotisations d’accident du travail et de maladie professionnelle (AT/MP) ne sont plus exonérées.
 
@@ -4143,11 +4201,17 @@ Crédits prévus en PLF pour 2012 : 17,67 M€ en autorisations d’engagement e
 <!-- p. 127 -->
 <!-- entete-page: PLF 2012 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 127 -->
 
-Cette dépense constitue un transfert aux entreprises. ● L'exonération de cotisations patronales liée aux organismes d’intérêt général situés dans les zones de revitalisation rurale (ZRR)
+Cette dépense constitue un transfert aux entreprises.
 
-Cette exonération a été créée par la loi n° 2005-157 du 23 février 2005 relative au développement des territoires ruraux (art. 15 et 16). Elle a été fermée à de nouveaux bénéficiaires en loi de financement de la Sécurité sociale pour 2008. Elle bénéficie aux organismes habilités à recevoir des dons et versements ouvrant droit à réduction d’impôt visés au I de l’article 200 du code général des impôts (fondations et associations reconnues d’utilité publique, œuvres ou organismes d’intérêt général, établissements d’enseignement supérieur ou d’enseignement artistique, publics ou privés, à but non lucratif et agréés, associations culturelles ou de bienfaisance…) dont le siège social est en ZRR. Elle consiste en une franchise de cotisations patronales de sécurité sociale, de cotisations FNAL et de versement transport dans la limite de 1,5 SMIC, sans plafond de rémunération et sans limite dans le temps. Un montant de 151,04 M€ pour 2012 en autorisations d’engagement et en crédits de paiement est prévu Cette dépense constitue en nomenclature un transfert aux entreprises. ● L'exonération des cotisations sociales en zone franche Corse
+- L'exonération de cotisations patronales liée aux organismes d’intérêt général situés dans les zones de revitalisation rurale (ZRR)
 
-Cette exonération spécifique mise en place par la loi n°96-1143 du 26 décembre 1996 relative à la zone franche de Corse concerne les entreprises artisanales et commerciales de moins de 50 salariés. Elle s’applique sur les salaires allant jusqu’à 2 fois le SMIC dans la limite de 228,7€ par mois. Crédits prévus en PLF pour 2012 : 0,1 M€ en autorisation d’engagement et en crédit de paiement. Cette dépense constitue un transfert aux entreprises. ● L'exonération applicable aux gains et rémunérations des correspondants locaux de presse
+Cette exonération a été créée par la loi n° 2005-157 du 23 février 2005 relative au développement des territoires ruraux (art. 15 et 16). Elle a été fermée à de nouveaux bénéficiaires en loi de financement de la Sécurité sociale pour 2008. Elle bénéficie aux organismes habilités à recevoir des dons et versements ouvrant droit à réduction d’impôt visés au I de l’article 200 du code général des impôts (fondations et associations reconnues d’utilité publique, œuvres ou organismes d’intérêt général, établissements d’enseignement supérieur ou d’enseignement artistique, publics ou privés, à but non lucratif et agréés, associations culturelles ou de bienfaisance…) dont le siège social est en ZRR. Elle consiste en une franchise de cotisations patronales de sécurité sociale, de cotisations FNAL et de versement transport dans la limite de 1,5 SMIC, sans plafond de rémunération et sans limite dans le temps. Un montant de 151,04 M€ pour 2012 en autorisations d’engagement et en crédits de paiement est prévu Cette dépense constitue en nomenclature un transfert aux entreprises.
+
+- L'exonération des cotisations sociales en zone franche Corse
+
+Cette exonération spécifique mise en place par la loi n°96-1143 du 26 décembre 1996 relative à la zone franche de Corse concerne les entreprises artisanales et commerciales de moins de 50 salariés. Elle s’applique sur les salaires allant jusqu’à 2 fois le SMIC dans la limite de 228,7€ par mois. Crédits prévus en PLF pour 2012 : 0,1 M€ en autorisation d’engagement et en crédit de paiement. Cette dépense constitue un transfert aux entreprises.
+
+- L'exonération applicable aux gains et rémunérations des correspondants locaux de presse
 
 Cette exonération créée par la loi du 27 janvier 1993 couvre la moitié des cotisations d’assurance maladie et vieillesse. Crédits prévus en PLF pour 2012 : 0,09 M€ en autorisation d’engagement et en crédit de paiement. Cette dépense constitue un transfert aux entreprises. SOUS ACTION 2 : PROMOTION DE L’ACTIVITE
 
@@ -4173,7 +4237,7 @@ Les crédits prévus, soit 215,19 M€ en autorisations d’engagement et en cr�
 <!-- p. 128 -->
 <!-- entete-page: 128 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ● Le nouvel accompagnement pour la création et la reprise d’entreprise (NACRE)
+- Le nouvel accompagnement pour la création et la reprise d’entreprise (NACRE)
 
 Ce dispositif d’aide en faveur des personnes sans emploi ou rencontrant des difficultés d’insertion durable dans l’emploi vise à accompagner les créateurs dans la durée tout au long des phases clefs de la création de leur entreprise :
 
@@ -4187,7 +4251,9 @@ Cet accompagnement renforcé est réalisé par des opérateurs labellisés pour 
 
 La dotation prévue en PLF 2012 au titre de ce dispositif, soit 25,11 M€ en autorisations d’engagement et en crédits de paiement, est destinée au financement de l’accompagnement de 20.000 nouveaux créateurs en 2012 ainsi que du coût des entrées antérieures à 2012. Le coût moyen pour l’Etat de la totalité d’un parcours est évalué à 1.922€.
 
-Ces dépenses constituent un transfert aux entreprises. ● Le fonds de cohésion sociale
+Ces dépenses constituent un transfert aux entreprises.
+
+- Le fonds de cohésion sociale
 
 Le fonds accorde une garantie bancaire à des personnes physiques ou morales. Les crédits prévus en PLF 2012 s’élèvent à 24 M€ en AE et CP. Ils sont destinés à garantir à des fins sociales :
 
@@ -4209,13 +4275,17 @@ La budgétisation pour 2012 se répartit de la façon suivante :
 
 - 2 M€ au titre de la garantie des microcrédits sociaux.
 
-Ces dépenses constituent un transfert aux entreprises. ● L’exonération de cotisations sociales en faveur des salariés créateurs ou repreneurs d’entreprises
+Ces dépenses constituent un transfert aux entreprises.
+
+- L’exonération de cotisations sociales en faveur des salariés créateurs ou repreneurs d’entreprises
 
 Cette exonération a été instituée par l’article 16-1 de la loi n°2003-721 du 1er août 2003 pour l’initiative économique. Elle porte sur les cotisations personnelles (ou patronales si le créateur ou le repreneur relève du régime général) de sécurité sociale dues au titre de la nouvelle activité d’une personne exerçant simultanément une activité salariée ou bénéficiant de l’allocation parent isolé (API), dans la limite de 120% du SMIC, pendant les douze premiers mois suivants la création ou la reprise d’une entreprise.
 
 Crédits prévus en PLF pour 2012 : 9,46 M€ en autorisations d’engagement et en crédits de paiement.
 
-Ces dépenses constituent un transfert aux entreprises. ● L’exonération liée au régime social des micro-entreprises
+Ces dépenses constituent un transfert aux entreprises.
+
+- L’exonération liée au régime social des micro-entreprises
 
 Il s’agit d'un « bouclier social » pour les micro-entreprises. La mesure concerne les entreprises affichant un chiffre d'affaires inférieur à 80.000 euros en activité commerciale et à 32.000 euros en prestation de services.
 
@@ -4234,7 +4304,7 @@ Ces dépenses constituent un transfert aux entreprises.
 
 Les crédits prévus pour le développement des nouvelles formes d’emploi s’élèvent à 18,57 M€ en AE et en CP.
 
-### ● Les conventions pour la promotion de l’emploi (CPE)
+### Les conventions pour la promotion de l’emploi (CPE)
 
 Elles visent à soutenir la création d’un environnement favorable au développement :
 
@@ -4244,11 +4314,17 @@ Elles visent à soutenir la création d’un environnement favorable au dévelop
 
 - des formes atypiques ou novatrices d’emplois d’activités ou d’organisation du travail.
 
-Les bénéficiaires finaux des interventions retenues sont les publics fragilisés : chômeurs de longue durée, bénéficiaires des minima sociaux, publics traditionnellement discriminés. Le financement accordé est traditionnellement dégressif et peut être pluriannuel. D'autres ressources publiques peuvent cofinancer les projets (DGAS, FSE, Caisse des dépôts et consignations). Crédits prévus en PLF pour 2012 : 6,67 M€ en AE et CP, soit la reconduction des crédits inscrits en LFI 2011, dont 1,08 M€ constituent un transfert aux entreprises et 5,59 M€ un transfert aux autres collectivités. ● Les dispositifs locaux d’accompagnement (DLA)
+Les bénéficiaires finaux des interventions retenues sont les publics fragilisés : chômeurs de longue durée, bénéficiaires des minima sociaux, publics traditionnellement discriminés. Le financement accordé est traditionnellement dégressif et peut être pluriannuel. D'autres ressources publiques peuvent cofinancer les projets (DGAS, FSE, Caisse des dépôts et consignations). Crédits prévus en PLF pour 2012 : 6,67 M€ en AE et CP, soit la reconduction des crédits inscrits en LFI 2011, dont 1,08 M€ constituent un transfert aux entreprises et 5,59 M€ un transfert aux autres collectivités.
 
-Les DLA sont des organismes qui assurent des services d’accompagnement professionnel destinés aux structures d’utilité sociale (associations loi 1901, structures coopératives, structures de l’insertion par l’activité économique) engagées dans une démarche de consolidation technique et financière de leur activité. L’activité du DLA, délimitée dans sa durée, comporte cinq étapes : l’accueil, le diagnostic, l’élaboration d’un plan d’accompagnement, la mise en œuvre de l’accompagnement et le suivi de l’accompagnement. Les DLA font l’objet d’un partenariat financier entre de multiples acteurs : l’État, la Caisse des dépôts et consignations, le fonds social européen, les conseils régionaux, les conseils généraux, les communes et les structures intercommunales. Les crédits prévus en PLF pour 2012 s’établissent à 10,40 M€ en AE et CP. Cette dépense constitue un transfert aux autres collectivités. ● Les crédits d’ingénierie et de conseil en promotion de l’emploi
+- Les dispositifs locaux d’accompagnement (DLA)
 
-Cette dotation permet de financer des études et des actions d'ingénierie, d’audit et de conseil venant en appui à la mise en œuvre des politiques publiques d'emploi et de formation professionnelle. Elle vise à améliorer le pilotage des politiques menées en apportant des éclairages dans les domaines suivants : meilleure connaissance des publics et des champs d’intervention ; évaluation de l’impact des mesures et des interventions publiques ; meilleure connaissance des modes d'intervention et du rôle des acteurs des politiques d'emploi et de formation professionnelle ; assistance technique à la mise en place et à l'animation des dispositifs. A titre d’exemple, le financement des études suivantes a été réalisé grâce à ces crédits : évaluation des maisons de l’emploi ; évaluation du contrat de progrès État-ANPE ; revitalisation des bassins d’emploi. Crédits prévus en PLF 2012 : 0,75 M€ en AE et CP. Ces dépenses constituent un transfert aux entreprises. ● Les subventions de promotion de l’emploi
+Les DLA sont des organismes qui assurent des services d’accompagnement professionnel destinés aux structures d’utilité sociale (associations loi 1901, structures coopératives, structures de l’insertion par l’activité économique) engagées dans une démarche de consolidation technique et financière de leur activité. L’activité du DLA, délimitée dans sa durée, comporte cinq étapes : l’accueil, le diagnostic, l’élaboration d’un plan d’accompagnement, la mise en œuvre de l’accompagnement et le suivi de l’accompagnement. Les DLA font l’objet d’un partenariat financier entre de multiples acteurs : l’État, la Caisse des dépôts et consignations, le fonds social européen, les conseils régionaux, les conseils généraux, les communes et les structures intercommunales. Les crédits prévus en PLF pour 2012 s’établissent à 10,40 M€ en AE et CP. Cette dépense constitue un transfert aux autres collectivités.
+
+- Les crédits d’ingénierie et de conseil en promotion de l’emploi
+
+Cette dotation permet de financer des études et des actions d'ingénierie, d’audit et de conseil venant en appui à la mise en œuvre des politiques publiques d'emploi et de formation professionnelle. Elle vise à améliorer le pilotage des politiques menées en apportant des éclairages dans les domaines suivants : meilleure connaissance des publics et des champs d’intervention ; évaluation de l’impact des mesures et des interventions publiques ; meilleure connaissance des modes d'intervention et du rôle des acteurs des politiques d'emploi et de formation professionnelle ; assistance technique à la mise en place et à l'animation des dispositifs. A titre d’exemple, le financement des études suivantes a été réalisé grâce à ces crédits : évaluation des maisons de l’emploi ; évaluation du contrat de progrès État-ANPE ; revitalisation des bassins d’emploi. Crédits prévus en PLF 2012 : 0,75 M€ en AE et CP. Ces dépenses constituent un transfert aux entreprises.
+
+- Les subventions de promotion de l’emploi
 
 Les subventions de promotion de l’emploi ont pour objet de permettre le financement d’actions spécifiques et ponctuelles (mobilisation des partenaires, expérimentation d’actions innovantes) auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi, de la lutte contre la précarité et la promotion de l’emploi. Crédits prévus en PLF 2012 : 0,75 M€ en AE et CP. Ces dépenses constituent un transfert aux autres collectivités.
 
@@ -4263,15 +4339,15 @@ Les dispositifs relatifs à la création d’entreprise outre-mer sont les suiva
 
 - la prime à la création d’emploi des jeunes de Mayotte (PEJ) mise en place par la loi du 21 juillet 2003 de programme pour l’outre-mer, qui vise à encourager la création d’emploi au bénéfice des jeunes dans le secteur marchand. Les crédits prévus au titre de ces trois dispositifs s’élèvent à 2,32 M€ en AE et en CP.
 
-### ● Le projet initiative jeune (PIJ création)
+### Le projet initiative jeune (PIJ création)
 
 Le dispositif du PIJ création consiste en une aide financière en capital, exonérée de charge sociale ou fiscale. Le montant maximum de l’aide est de 7 317 €. Le montant de l’aide est déterminé en fonction des caractéristiques financières du projet, et du nombre de personnes physiques bénéficiaires de l’aide (plusieurs associés peuvent, s’ils remplissent les conditions, bénéficier chacun de l’aide). L’aide est versée en au moins deux versements espacés d’au moins 6 mois, après la création effective de l’entreprise. Le premier versement ne peut pas dépasser 80 % de l’aide accordée. Une partie de l’aide, dans la limite maximale de 15 % de cette dernière, peut être consacrée au financement d’heures de conseil ou d’accompagnement et de formation à la gestion. Dans le cadre du PLF pour 2012, il est prévu d’allouer 1,5 M€ en AE et en CP à ce dispositif. Ces dépenses constituent un transfert aux autres collectivités.
 
-### ● Les primes à la création d’emploi (PCE)
+### Les primes à la création d’emploi (PCE)
 
 Ces primes sont versées aux employeurs dans les départements d’outre-mer, à Saint-Pierre et Miquelon et à Mayotte, après agrément préfectoral, pour chaque emploi créé par les entreprises remplissant les conditions d’entrée dans le dispositif. Le montant total de l’aide est de 34 650 € avec des versements dégressifs sur dix ans. Les crédits prévus en PLF 2012 s’élèvent à 0,68 M€ en AE et en CP. Ces dépenses constituent  un transfert aux entreprises et aux autres collectivités.
 
-### ● Les primes à la création d’emploi des jeunes de Mayotte
+### Les primes à la création d’emploi des jeunes de Mayotte
 
 Les crédits prévus en PLF 2012 s’élèvent à 0,14 M€ en AE et en CP. Le coût des effectifs (stock 2011) est évalué à 0,05 M€.
 

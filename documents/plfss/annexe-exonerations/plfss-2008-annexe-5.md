@@ -5089,9 +5089,7 @@ Employeurs bénéficiant aujourd’hui des dispositifs d’exonération suivants
 <!-- p. 163 -->
 <!-- pied-page: 160 -->
 
-- exonération contrat d’accompagnement dans l’emploi (CAE) et contrat d’avenir
-
-(CA) ;
+- exonération contrat d’accompagnement dans l’emploi (CAE) et contrat d’avenir (CA) ;
 
 - exonération contrat d’accompagnement dans l’emploi (CAE) dans les DOM ;
 
@@ -5371,9 +5369,7 @@ Sont concernés par ces nouvelles modalités de financement quatre dispositifs q
 
 - la réduction générale dégressive sur les bas salaires (réduction Fillon), mise en œuvre à compter du 1er juillet 2003 (article L.241-13) ;
 
-- l’exonération de cotisations d’allocations familiales pour certains régimes spéciaux
-
-(SNCF, RATP, EDF-GDF…) définie à l’article L.241-6-4 ;
+- l’exonération de cotisations d’allocations familiales pour certains régimes spéciaux (SNCF, RATP, EDF-GDF…) définie à l’article L.241-6-4 ;
 
 - la réduction en faveur de l’aménagement du temps de travail (ARTT De Robien), mise en place par la loi du 11 juin 1996 (n°96-502), et en voie d’extinction ;
 
@@ -5456,9 +5452,7 @@ Le projet de loi de finances pour 2008 prévoit, au titre des exonérations cibl
 
 - la suppression des exonérations sur les cotisations accidents du travail-maladies professionnelles (– 150 M€ sur les exonérations ciblées compensées) ;
 
-- la suppression des exonérations pour les organismes d’intérêt général en ZRR
-
-(– 185 M€).
+- la suppression des exonérations pour les organismes d’intérêt général en ZRR (– 185 M€).
 
 ##### 2.2.3.2. Allègements généraux
 

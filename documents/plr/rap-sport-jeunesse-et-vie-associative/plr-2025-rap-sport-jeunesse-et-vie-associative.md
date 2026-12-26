@@ -1345,7 +1345,7 @@ Le décret n° 2025-624 du 9 juillet 2025 portant transfert de crédits a réali
 
 Le décret n° 2025-1158 du 3 décembre 2025 portant transfert de crédits a réalisé un transfert sortant de -750 000 € en AE=CP, à destination du programme 214 « Soutien de la politique de l’éducation nationale » de la mission « Enseignement scolaire », au titre de la gestion et de la reprise par la direction du numérique pour l’éducation de divers systèmes d’information.
 
-##### • LOI DE FINANCES DE FIN DE GESTION : -141 930 642 € EN AE ET -46 430 642 € EN CP
+- LOI DE FINANCES DE FIN DE GESTION : -141 930 642 € EN AE ET -46 430 642 € EN CP
 
 La loi de finances de fin de gestion n° 2025-1173 du 8 décembre 2025 a annulé -141 930 642 € en AE et -46 430 642 € en CP de crédits HT2. Ces crédits avaient été, au préalable, mis en réserve (initialement et avec un surgel intervenu au mois d’avril 2025).
 
@@ -1647,11 +1647,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 18 066 389 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1927,11 +1923,11 @@ Les crédits d’intervention dédiés à cette action s’élèvent à 188,3 M�
 <!-- p. 57 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
-##### • la subvention versée à l’ANS au titre de la haute performance et du haut niveau : 96,4 M€ en AE=CP
+- la subvention versée à l’ANS au titre de la haute performance et du haut niveau : 96,4 M€ en AE=CP
 
 La subvention a notamment permis le financement des contrats de performance et des aides aux sportifs de haut niveau qui constituent des missions réalisées au titre de la haute performance par l’Agence.
 
-##### • la subvention versée aux 17 CREPS : 70,2 M€ en AE=CP
+- la subvention versée aux 17 CREPS : 70,2 M€ en AE=CP
 
 La subvention couvre la rémunération des personnels (60,4 M€ en AE=CP) et leur fonctionnement (9,8 M€ en AE=CP) correspondant à l’accompagnement des sportifs de haut niveau dans la réalisation de leur double projet, sportif et scolaire et du plan Étudiants Parcoursup et la formation professionnelle continue des personnels des CREPS.
 
@@ -1939,7 +1935,7 @@ La subvention couvre la rémunération des personnels (60,4 M€ en AE=CP) et le
 
 Le montant de la subvention versée au CNOSF (comité national olympique et sportif français) s’élève à 6,4 M€ et celle allouée au CPSF (comité paralympique et sportif français) de 1,7 M€.
 
-##### • les subventions pour l’organisation des grands évènements sportifs internationaux (GESI) : (6,89 M€ en AE et 5,75 M€ en CP)
+- les subventions pour l’organisation des grands évènements sportifs internationaux (GESI) : (6,89 M€ en AE et 5,75 M€ en CP)
 
 Une soixantaine d’évènements ont ainsi été subventionnés. Cela a notamment été le cas des championnats d’Europe d’aviron, de slalom Canoë-Kayak et de tir, ainsi que des championnats du monde de ski nordique et de badminton.
 
@@ -1947,7 +1943,7 @@ Une soixantaine d’évènements ont ainsi été subventionnés. Cela a notammen
 
 Il s’agit du dispositif financé par l’État qui prend en charge des périodes d’inscription sur la liste ministérielle des sportifs de haut niveau, pour l’ouverture de droits à pension dans le cadre du régime général d’assurance vieillesse, sous certaines conditions liées à l’âge, aux ressources et au nombre total de trimestres. L’État compense ainsi les trimestres non cotisés par les sportifs de haut niveau pour compléter leurs droits à retraite à la hauteur de 4 trimestres par an, tous régimes de retraite de base confondus.
 
-##### • la dotation versée à l’URSSAF (Union de recouvrement des cotisations de sécurité sociale) : 2,3 M€ en AE=CP
+- la dotation versée à l’URSSAF (Union de recouvrement des cotisations de sécurité sociale) : 2,3 M€ en AE=CP
 
 Il s’agit du dispositif de couverture des accidents du travail et des maladies professionnelles (AT-MP) des sportifs de haut niveau (article 11 de la loi n° 2015-1541 du 27 novembre 2015 visant à protéger les sportifs de haut niveau et professionnels et à sécuriser leur situation juridique et sociale).
 
@@ -2021,7 +2017,7 @@ Le montant versé permet le financement des actions de recherche menées par l�
 
 DÉPENSES D’INTERVENTION : 20,9 M€ en AE et CP (24,8 M€ en AE et 24,9 M€ en CP en LFI) Ces dépenses d’intervention concernent principalement les organismes et dispositifs suivants :
 
-##### • Agence française de lutte contre le dopage (AFLD) : 10,3 M€ en AE=CP (10,9 M€ en AE=CP en LFI)
+- Agence française de lutte contre le dopage (AFLD) : 10,3 M€ en AE=CP (10,9 M€ en AE=CP en LFI)
 
 L’écart entre l’exécution et la LFI s’explique par l’application, en 2025, de la réserve de précaution à l’autorité administrative. La contribution de l’État a baissé de 0,5 M€ entre les LFI 2024 et 2025.
 
@@ -2029,7 +2025,7 @@ L’écart entre l’exécution et la LFI s’explique par l’application, en 2
 
 La contribution obligatoire de la France au fonctionnement de l’AMA a augmenté de 0,12 M€ en 2025 par rapport à 2024 conformément à l’évolution contractuellement prévue.
 
-##### • Stratégie nationale Sport-santé – SNSS / Prévention par le sport : 8,03 M€ en AE=CP (9,4 M€ en AE =CP en LFI)
+- Stratégie nationale Sport-santé – SNSS / Prévention par le sport : 8,03 M€ en AE=CP (9,4 M€ en AE =CP en LFI)
 
 La SNSS 2025-2030 a reconduit le dispositif des Maisons sport-Santé (MSS). En 2025, 560 MSS habilitées à travers tout le territoire ont été soutenues par le programme 219 pour un montant total de 6 M€, soit une dotation moyenne d’environ 10 000 € par établissement.
 
@@ -2039,7 +2035,7 @@ Il est à noter que le Fonds interministériel pour l’amélioration des condit
 
 - Prévention et lutte contre les incivilités et la violence dans le sport : 1,1 M€ en AE=CP Ces actions de prévention ont permis de notamment soutenir une trentaine d’associations nationales intervenant dans le champ de la prévention des violences et des discriminations dans le sport pour un montant de 0,6 M€. De leur côté, les services déconcentrés mènent également des actions dans ces domaines. La dépense a représenté au niveau territorial 0,4 M€ (AE=CP).
 
-##### • Plan national et actions de prévention du dopage : 0,14 M€ en AE=CP
+- Plan national et actions de prévention du dopage : 0,14 M€ en AE=CP
 
 Le plan regroupe principalement les actions nationales de prévention, qui sont dédiées au développement d’opérations spécifiques de prévention du dopage (comprenant, outre des actions de communication et de formation, le développement de la recherche et le fonctionnement d’un observatoire du dopage et des conduites dopantes). 0,2 M€ ont été exécutés au titre des actions de prévention du dopage réalisées par les services déconcentrés.
 
@@ -2096,19 +2092,19 @@ Dans le domaine de la montagne, le service national des métiers de l’encadrem
 
 Les autres dépenses ont porté sur des prestations d’ingénierie des diplômes des métiers du sport, d’évaluation des dispositifs d’aide à l’emploi, la formation, les dispositifs régionaux d’observation, etc.
 
-##### • École des cadres : 0,3 M€ en AE et 0,35 M€ en CP
+##### École des cadres : 0,3 M€ en AE et 0,35 M€ en CP
 
 L’École des cadres a engagé 0,3 M€ en AE et 0,35 M€ en CP en matière de formation continue des cadres d’État du sport, rattachés en administration ou auprès des fédérations.
 
 SUBVENTION POUR CHARGES DE SERVICE PUBLIC : 18,7 M€ en AE=CP (20,7 M€ en AE=CP en LFI) Ces dépenses ont concerné les dépenses des Écoles du sport et de l’INSEP et se répartissent comme suit :
 
-##### • Subvention versée à l’ENSM : 8,3 M€ en AE=CP
+##### Subvention versée à l’ENSM : 8,3 M€ en AE=CP
 
 Cette subvention couvre les charges de rémunération des personnels de l’établissement pour 8,3 M€ ainsi que des actions de formation pour 0,02 M€.
 
 - Subvention versée à l’ENVSN : 3,3 M€ en AE=CP Cette subvention couvre les charges de rémunération des personnels pour 3,3 M€ ainsi que des actions de formation et de prévention pour 0,02 M€.
 
-##### • Subvention versée à l’IFCE : 6,8 M€ en AE=CP
+##### Subvention versée à l’IFCE : 6,8 M€ en AE=CP
 
 Cette subvention couvre les charges de rémunération des personnels pour 6,81 M€.
 
@@ -4069,11 +4065,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5258,11 +5250,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5833,11 +5821,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | -10 206 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

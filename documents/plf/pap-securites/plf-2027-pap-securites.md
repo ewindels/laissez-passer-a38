@@ -3469,9 +3469,7 @@ Il est à préciser que les personnes déjà signalées dans la base de données
 
 - par les techniciens en identification criminelle (TIC) des cellules d’identification criminelle (CIC) des groupements de gendarmerie départementale ;
 
-- sous le contrôle des officiers adjoints chargés de la police judiciaire zonaux, régionaux et départementaux
-
-(OAPJ) ;
+- sous le contrôle des officiers adjoints chargés de la police judiciaire zonaux, régionaux et départementaux (OAPJ) ;
 
 - sous les autorités hiérarchiques de la sous-direction de la police judiciaire de la gendarmerie nationale (SDPJ) et fonctionnelle du pôle judiciaire de la gendarmerie nationale (PJGN) ;
 

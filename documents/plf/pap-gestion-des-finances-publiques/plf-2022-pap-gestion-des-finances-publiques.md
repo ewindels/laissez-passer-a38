@@ -4243,9 +4243,9 @@ Le solde des corrections techniques de +20 ETPT et correspond notamment aux beso
 
 Le plafond d’emplois a été construit sur les hypothèses suivantes :
 
-· la création de 40 ETPT correspondant, compte tenu de la quotité de travail des agents et de leur durée de présence sur l’année civile, à 81 créations en ETP au titre de 2022 ;
+- la création de 40 ETPT correspondant, compte tenu de la quotité de travail des agents et de leur durée de présence sur l’année civile, à 81 créations en ETP au titre de 2022 ;
 
-· l’extension année pleine du schéma d’emplois 2021 s’établit en prévision à -20 ETPT ;
+- l’extension année pleine du schéma d’emplois 2021 s’établit en prévision à -20 ETPT ;
 
 <!-- tableau id=p109-t308 pages=109 -->
 · un solde des transferts de -413 ETPT résultant des mouvements suivants :
@@ -7102,8 +7102,6 @@ Ces montants recouvrent :
 ### Mises à disposition tardives de droits de douanes :
 
 - Une mesure de périmètre avec le PSR-UE à hauteur de 4,3 M€ en AE et CP afin d’assurer le financement des mises à disposition tardives de droits de douanes auprès de l’Union européenne.
-
-•
 
 ### DÉPENSES D’INVESTISSEMENT : 38,5 M€ EN AE ET 38,4 M€ EN CP
 

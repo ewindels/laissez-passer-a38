@@ -1070,7 +1070,7 @@ Les éléments de justification de la participation de l'État au financement du
 <!-- p. 40 -->
 <!-- entete-page: 40 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-### ● Allocation équivalent retraite (AER) :
+- Allocation équivalent retraite (AER) :
 
 <!-- tableau id=p040-t135 pages=40 -->
 ● Allocation équivalent retraite (AER) :
@@ -1084,7 +1084,7 @@ Les éléments de justification de la participation de l'État au financement du
 | Coût total AER (B) = (3) + (4) | 538,42 M€ |
 <!-- /tableau -->
 
-### ● Allocation contrat nouvelles embauches (CNE) :
+- Allocation contrat nouvelles embauches (CNE) :
 
 <!-- tableau id=p040-t252 pages=40 -->
 ● Allocation contrat nouvelles embauches (CNE) :
@@ -1098,7 +1098,7 @@ Les éléments de justification de la participation de l'État au financement du
 | Coût total CNE (C) = (3) + (4) | 3,03 M€ |
 <!-- /tableau -->
 
-### ● ASS - ACCRE :
+- ASS - ACCRE :
 
 <!-- tableau id=p040-t359 pages=40 -->
 ● ASS - ACCRE :
@@ -1112,7 +1112,7 @@ Les éléments de justification de la participation de l'État au financement du
 | Coût total ASS – ACCRE (D) = (3) + (4) | 34,83 M€ |
 <!-- /tableau -->
 
-### ● Prime de retour à l’emploi - intéressement ASS :
+- Prime de retour à l’emploi - intéressement ASS :
 
 <!-- tableau id=p040-t467 pages=40 -->
 ● Prime de retour à l’emploi - intéressement ASS :
@@ -1126,7 +1126,7 @@ Les éléments de justification de la participation de l'État au financement du
 | Coût total (E) = (1) x (2) | 67,5 M€ |
 <!-- /tableau -->
 
-### ● Allocation fonds intermittents :
+- Allocation fonds intermittents :
 
 <!-- tableau id=p040-t570 pages=40 -->
 ● Allocation fonds intermittents :
@@ -1168,7 +1168,7 @@ dont, allocation transitoire :
 | Coût total AFF (G) = (3) + (4) | 200 M€ |
 <!-- /tableau -->
 
-● Aide forfaitaire - activation de l’ASS (H)  :  214,35 M€ 2- PARTICIPATION DE L'ÉTAT AU FINANCEMENT DES MAISONS DE L'EMPLOI 89,297 M€ d’autorisations d’engagement et de crédits de paiement sont prévus en PLF 2008.  En nomenclature, le financement des maisons de l’emploi constitue un transfert aux autres collectivités. Les maisons de l’emploi sont des lieux de mobilisation et de coopération des acteurs publics et privés en vue de favoriser la convergence des politiques de l’emploi, de la formation professionnelle et de l’insertion sociale et professionnelle, dans le cadre d’une stratégie d’action locale partagée et articulée avec les caractéristiques et les perspectives de développement économique et social locales. Les crédits prévus en PLF 2008 doivent permettre le financement de 181 maisons de l’emploi conventionnées avant le 1er janvier 2008. En effet, dans la perspective de la constitution prochaine d’un grand service public de l’emploi unifié, il est mis fin au conventionnement de nouvelles maisons de l’emploi au 1er janvier 2008. Précisément, le financement se répartit de la façon suivante :
+- Aide forfaitaire - activation de l’ASS (H) : 214,35 M€ 2- PARTICIPATION DE L'ÉTAT AU FINANCEMENT DES MAISONS DE L'EMPLOI 89,297 M€ d’autorisations d’engagement et de crédits de paiement sont prévus en PLF 2008. En nomenclature, le financement des maisons de l’emploi constitue un transfert aux autres collectivités. Les maisons de l’emploi sont des lieux de mobilisation et de coopération des acteurs publics et privés en vue de favoriser la convergence des politiques de l’emploi, de la formation professionnelle et de l’insertion sociale et professionnelle, dans le cadre d’une stratégie d’action locale partagée et articulée avec les caractéristiques et les perspectives de développement économique et social locales. Les crédits prévus en PLF 2008 doivent permettre le financement de 181 maisons de l’emploi conventionnées avant le 1er janvier 2008. En effet, dans la perspective de la constitution prochaine d’un grand service public de l’emploi unifié, il est mis fin au conventionnement de nouvelles maisons de l’emploi au 1er janvier 2008. Précisément, le financement se répartit de la façon suivante :
 
 - 77,97 M€ en autorisations d’engagement et en crédits de paiement sont prévus pour le fonctionnement des maisons de l’emploi compte tenu d’un coût moyen unitaire annuel de 430 773 €, permettant ainsi de financer 18 maisons conventionnées en 2005, 64 en 2006 et 99 en 2007 ;
 
@@ -1433,7 +1433,7 @@ La loi de programmation pour la cohésion sociale a opéré une simplification d
 <!-- p. 48 -->
 <!-- entete-page: 48 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-● Le coût en 2008 des entrées 2006 repose sur des paramètres constatés au 31 décembre 2006, soit la conclusion de 70 000 contrats d’une durée moyenne de 12,6 mois. Le taux de prise en charge est de 34 % du SMIC horaire sur la base de 32 heures hebdomadaires de travail. Le montant moyen de l’aide versée en 2008 pour ces contrats est  donc de 401,93 M€.
+- Le coût en 2008 des entrées 2006 repose sur des paramètres constatés au 31 décembre 2006, soit la conclusion de 70 000 contrats d’une durée moyenne de 12,6 mois. Le taux de prise en charge est de 34 % du SMIC horaire sur la base de 32 heures hebdomadaires de travail. Le montant moyen de l’aide versée en 2008 pour ces contrats est donc de 401,93 M€.
 
 <!-- tableau id=p048-t216 pages=48 -->
 CIE : coût 2008 des entrées 2006 – AE = CP
@@ -1475,7 +1475,7 @@ Le PLF 2008 prévoit 791,4 M€ en AE et CP au titre du CAE. Cette budgétisatio
 | dont crédits de paiement au titre des engagements nouveaux | 370 356 000 |
 <!-- /tableau -->
 
-● Le coût en 2008 des entrées 2006 repose sur des paramètres constatés au 31 décembre 2006, soit la conclusion de 256 228 contrats d’une durée moyenne de 9,57 mois. Le taux de prise en charge moyen est de 81 % du SMIC horaire sur la base de 24 heures hebdomadaires de travail. Le montant moyen de l’aide versée en 2008 pour ces contrats est donc de 709,17 €.
+- Le coût en 2008 des entrées 2006 repose sur des paramètres constatés au 31 décembre 2006, soit la conclusion de 256 228 contrats d’une durée moyenne de 9,57 mois. Le taux de prise en charge moyen est de 81 % du SMIC horaire sur la base de 24 heures hebdomadaires de travail. Le montant moyen de l’aide versée en 2008 pour ces contrats est donc de 709,17 €.
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 49 -->
@@ -1541,7 +1541,9 @@ Outre le régime spécifique d'exonérations de cotisations patronales de sécur
 
 -l'employeur reçoit du département (RMI) ou de l'État (autres allocations) une aide forfaitaire à l'embauche correspondant au montant de l'allocation du RMI pour une personne isolée - activation du minimum social ; - l'employeur reçoit une aide spécifique de l'État, dégressive dans le temps, calculée en référence à la différence entre le coût pour l’employeur du contrat d’avenir et le montant de l'aide forfaitaire. Le PLF 2008 prévoit la prise en charge par le fonds de solidarité de l’aide forfaitaire due par l’État au titre des contrats d’avenir conclus par des bénéficiaires de l’allocation de solidarité spécifique (ASS). Ce coût prévisionnel est inclus dans le financement de l’ASS et retracé dans les éléments de justification au premier euro de la subvention d’équilibre de l’établissement public « fonds de solidarité » (volet « Dépenses d’intervention » de la justification au premier euro de l'action « Coordination du service public de l’emploi, indemnisation des demandeurs d'emploi et rapprochement de l'offre et de la demande d'emploi » du programme 102 « Accès et retour à l'emploi »). Les dépenses d’intervention prévues au titre du CAv pour l’action « Mise en situation d’emploi des publics fragiles » correspondent uniquement à l’aide spécifique de l’État. Le taux de cette aide est fixé par le décret n° 2005-916 du 2 août 2005 à :
 
--75% de la différence entre le coût mensuel pour l’employeur du contrat d’avenir et le montant de l'aide forfaitaire pendant la première année d'exécution du CAv ; - 50% de la différence entre le coût mensuel pour l’employeur du CAv et le montant de l’aide forfaitaire pendant les seconde et troisième années. Pour les ateliers et chantiers d'insertion, qui sont des employeurs spécifiques en matière d'insertion professionnelle et disposent d'un savoir faire reconnu pour l'accompagnement de ces publics, l'aide spécifique de l'État n'est pas dégressive : elle est égale à 90% de la différence entre le coût mensuel pour l’employeur du contrat d’avenir et le montant de l'aide forfaitaire pendant toute la durée d'exécution des contrats. En outre, le décret n° 2006-266 du 8 mars 2006 modifiant le décret n° 2005-916 du 2 août 2005 relatif à l'aide de l'État afférente au contrat d'avenir porte le niveau de l'aide spécifique de l'État à 90% de la différence entre le coût mensuel pour l’employeur du contrat d’avenir et le montant de l'aide forfaitaire pendant les six premiers mois d'exécution des contrats d’avenir conclus avant le 31 décembre 2007. ● Le coût en 2008 des entrées 2006 repose sur des paramètres constatés au 31 décembre 2006, soit la conclusion de 80 000 contrats d’une durée moyenne de 13 mois, sur la base de 26 heures hebdomadaires de travail.
+-75% de la différence entre le coût mensuel pour l’employeur du contrat d’avenir et le montant de l'aide forfaitaire pendant la première année d'exécution du CAv ; - 50% de la différence entre le coût mensuel pour l’employeur du CAv et le montant de l’aide forfaitaire pendant les seconde et troisième années. Pour les ateliers et chantiers d'insertion, qui sont des employeurs spécifiques en matière d'insertion professionnelle et disposent d'un savoir faire reconnu pour l'accompagnement de ces publics, l'aide spécifique de l'État n'est pas dégressive : elle est égale à 90% de la différence entre le coût mensuel pour l’employeur du contrat d’avenir et le montant de l'aide forfaitaire pendant toute la durée d'exécution des contrats. En outre, le décret n° 2006-266 du 8 mars 2006 modifiant le décret n° 2005-916 du 2 août 2005 relatif à l'aide de l'État afférente au contrat d'avenir porte le niveau de l'aide spécifique de l'État à 90% de la différence entre le coût mensuel pour l’employeur du contrat d’avenir et le montant de l'aide forfaitaire pendant les six premiers mois d'exécution des contrats d’avenir conclus avant le 31 décembre 2007.
+
+- Le coût en 2008 des entrées 2006 repose sur des paramètres constatés au 31 décembre 2006, soit la conclusion de 80 000 contrats d’une durée moyenne de 13 mois, sur la base de 26 heures hebdomadaires de travail.
 
 <!-- tableau id=p050-t756 pages=50 -->
 Aide à 90% - embauches en ateliers et chantiers d’insertion
@@ -1674,7 +1676,7 @@ Les crédits d’intervention de cette sous action couvrent le financement par l
 <!-- p. 54 -->
 <!-- entete-page: 54 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-● Aides indirectes (crédits prévus en PLF 2008 : 10,5 M€) :
+- Aides indirectes (crédits prévus en PLF 2008 : 10,5 M€) :
 
 -financement d’actions menées par des opérateurs intermédiaires assurant la prise en charge de publics spécifiques ; - financement d’actions éducatives ; - soutien à l’innovation, l’expérimentation, et l’évaluation des bonnes pratiques. Au total 35 M€ en AE et CP sont prévus en PLF 2008 pour le FIPJ. En nomenclature, les aides directes constituent des transferts aux ménages, et les aides indirectes des transferts aux autres collectivités.
 
@@ -2308,9 +2310,7 @@ mois après son obtention, quelles que soient les modalités d’accès (dont % 
 
 ### OBJECTIF 9 : Promouvoir, par l’accompagnement, la création d’activités et d’emplois nouveaux
 
-- INDICATEUR 9.1 : Nombre d’emplois crées par bénéficiaire de la mesure ACCRE - INDICATEUR 9.2 : Taux de survie ou de pérennité, à 3 ans, des entreprises créées grâce aux mesures "emploi"
-
-(ACCRE, EDEN)
+- INDICATEUR 9.1 : Nombre d’emplois crées par bénéficiaire de la mesure ACCRE - INDICATEUR 9.2 : Taux de survie ou de pérennité, à 3 ans, des entreprises créées grâce aux mesures "emploi" (ACCRE, EDEN)
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2008 Accompagnement des mutations économiques et développement de l’emploi CRÉDITS DU PROGRAMME Programme n° 103 75 -->
@@ -3508,7 +3508,7 @@ COÛT
 | 8,52 € | 151,67 heures | 62,5% | 28,61 % | 231,09 € | 97 504 | 270,39 M€ |
 <!-- /tableau -->
 
-### ● Pour les contrats de professionnalisation adultes :
+- Pour les contrats de professionnalisation adultes :
 
 <!-- tableau id=p115-t232 pages=115 -->
 EFFECTIFS OUVRANT DROIT A LA COMPENSATION DE L’EXONERATION SPECIFIQUE
@@ -3581,9 +3581,10 @@ Enfin, à compter de 2008, les crédits que l’Etat consacrait à la rémunéra
 
 - L'accès aux savoirs de base et le soutien aux actions adaptées aux besoins des publics et des territoires regroupent les crédits destinés à financer les structures suivantes :
 
-● les ateliers de pédagogie personnalisée (APP) ont pour mission d’assurer à toute personne sortie du système scolaire un complément de formation générale ou technologique. Basés sur une démarche pédagogique innovante, les APP mettent en œuvre, depuis leur création en 1983, des prestations individualisées de courte durée pour des publics très divers. Les APP répondent à des besoins d'acquisition de savoirs de base dans les domaines de la culture générale et de l'apprentissage technologique de base pour des publics inscrits dans des parcours d'insertion sociale et professionnelle. La gestion des APP est assurée par des organismes de formation porteurs conventionnés par les directions régionales du travail, de l'emploi et de la formation professionnelle (DRTEFP) qui en assurent la coordination, l'animation et le contrôle. L'ensemble des APP est organisé en réseau national. En 2006, les APP ont délivré 12,07 millions d'heures de formation dont 48,5 % conventionnées par les DRTEFP (État+FSE), et 200 000 personnes ont été formées au sein des APP. Les crédits prévus en PLF 2008 à ce titre sont de 24 M€ en AE et CP.
+- les ateliers de pédagogie personnalisée (APP) ont pour mission d’assurer à toute personne sortie du système scolaire un complément de formation générale ou technologique. Basés sur une démarche pédagogique innovante, les APP mettent en œuvre, depuis leur création en 1983, des prestations individualisées de courte durée pour des publics très divers. Les APP répondent à des besoins d'acquisition de savoirs de base dans les domaines de la culture générale et de l'apprentissage technologique de base pour des publics inscrits dans des parcours d'insertion sociale et professionnelle. La gestion des APP est assurée par des organismes de formation porteurs conventionnés par les directions régionales du travail, de l'emploi et de la formation professionnelle (DRTEFP) qui en assurent la coordination, l'animation et le contrôle. L'ensemble des APP est organisé en réseau national. En 2006, les APP ont délivré 12,07 millions d'heures de formation dont 48,5 % conventionnées par les DRTEFP (État+FSE), et 200 000 personnes ont été formées au sein des APP. Les crédits prévus en PLF 2008 à ce titre sont de 24 M€ en AE et CP.
 
-● les actions ciblées à destination des détenus et des personnes illettrées : ont pour objectif la maîtrise des savoirs de base pour les personnes en situation d’illettrisme d'une part, et la qualification des détenus en vue de favoriser leur réinsertion, d'autre part. La lutte contre l'illettrisme au titre de ce dispositif a concerné environ 25 000 personnes en France en 2005. La moyenne nationale d'une formation sur les savoirs de base est de 110 heures, seule une minorité des bénéficiaires est inscrite dans un parcours de formation intensif à temps plein. Le coût des formations est très variable selon le mode d’organisation retenu et la situation géographique (zones rurales notamment). La détermination du coût moyen (8,4 € / heure-stagiaire) n’est donc pas significative. Le volet "Détenus" permet le financement d’actions de formation au profit des détenus et plus largement des personnes placées sous main de justice. Les actions mises en œuvre ont concerné environ 10 000 stagiaires, dont 11% de femmes (contre 8 %en 2004), dans un contexte d’augmentation de la population pénale et de stabilisation de la durée moyenne des peines La durée moyenne des formations est de 250 heures, avec des écarts très significatifs entre les formations délivrées en maisons d’arrêts (150 heures) et dans les établissements pour les peines de longue durée (600 heures). Le coût des formations est très variable selon le type d’établissement pénitentiaire, et selon la situation géographique. Il n’existe donc pas de coût moyen (heures - stagiaires) standard. On peut retenir qu’il varie entre 6 et 12 euros. Les crédits prévus à ce titre en PLF 2008 sont de 23,36 M€ en AE et CP. En outre, les actions de lutte contre l'illettrisme bénéficient, dans les départements d’outre-mer, d’un cofinancement dans le cadre des contrats de projets Etat – régions (CPER) à hauteur de 0,7 M€. ● la fin de gestion du dispositif FORE en lien avec la fin d'activité de l’association ALGORA à hauteur de 0,8 M€ en AE et CP.
+- les actions ciblées à destination des détenus et des personnes illettrées : ont pour objectif la maîtrise des savoirs de base pour les personnes en situation d’illettrisme d'une part, et la qualification des détenus en vue de favoriser leur réinsertion, d'autre part. La lutte contre l'illettrisme au titre de ce dispositif a concerné environ 25 000 personnes en France en 2005. La moyenne nationale d'une formation sur les savoirs de base est de 110 heures, seule une minorité des bénéficiaires est inscrite dans un parcours de formation intensif à temps plein. Le coût des formations est très variable selon le mode d’organisation retenu et la situation géographique (zones rurales notamment). La détermination du coût moyen (8,4 € / heure-stagiaire) n’est donc pas significative. Le volet "Détenus" permet le financement d’actions de formation au profit des détenus et plus largement des personnes placées sous main de justice. Les actions mises en œuvre ont concerné environ 10 000 stagiaires, dont 11% de femmes (contre 8 %en 2004), dans un contexte d’augmentation de la population pénale et de stabilisation de la durée moyenne des peines La durée moyenne des formations est de 250 heures, avec des écarts très significatifs entre les formations délivrées en maisons d’arrêts (150 heures) et dans les établissements pour les peines de longue durée (600 heures). Le coût des formations est très variable selon le type d’établissement pénitentiaire, et selon la situation géographique. Il n’existe donc pas de coût moyen (heures - stagiaires) standard. On peut retenir qu’il varie entre 6 et 12 euros. Les crédits prévus à ce titre en PLF 2008 sont de 23,36 M€ en AE et CP. En outre, les actions de lutte contre l'illettrisme bénéficient, dans les départements d’outre-mer, d’un cofinancement dans le cadre des contrats de projets Etat – régions (CPER) à hauteur de 0,7 M€.
+- la fin de gestion du dispositif FORE en lien avec la fin d'activité de l’association ALGORA à hauteur de 0,8 M€ en AE et CP.
 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2008 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 117 -->
@@ -3684,7 +3685,8 @@ L’estimation à 160 M€ du coût de cette mesure pour 2008 est basée sur une
 
 ### - Les exonérations liées aux services à la personne
 
-● Les exonérations de 15 points de cotisations patronales pour les particuliers employeurs déclarant leurs salariés au salaire réel sont compensées aux caisses de sécurité sociale. Crédits prévus en PLF 2008 : 190 M€ en AE et CP. ● Les exonérations totales de cotisations patronales de sécurité sociale des employés des associations ou entreprises de services à la personne sont rendues dégressives entre 1,5 et 2,4 SMIC et ne donnent plus lieu  à exonérations de cotisations d’accidents du travail et de maladies professionnelles à compter du 1er janvier 2008. Crédits prévus en PLF 2008 : 100 M€ en AE et CP.
+- Les exonérations de 15 points de cotisations patronales pour les particuliers employeurs déclarant leurs salariés au salaire réel sont compensées aux caisses de sécurité sociale. Crédits prévus en PLF 2008 : 190 M€ en AE et CP.
+- Les exonérations totales de cotisations patronales de sécurité sociale des employés des associations ou entreprises de services à la personne sont rendues dégressives entre 1,5 et 2,4 SMIC et ne donnent plus lieu à exonérations de cotisations d’accidents du travail et de maladies professionnelles à compter du 1er janvier 2008. Crédits prévus en PLF 2008 : 100 M€ en AE et CP.
 
 ### 2 - L’AIDE À L’EMPLOI DANS LE SECTEUR DES HÔTELS, CAFÉS ET RESTAURANTS
 
@@ -3722,7 +3724,7 @@ Les crédits prévus au PLF 2008 pour les aides à la création et à la reprise
 
 -l’encouragement au développement d’entreprises nouvelles (EDEN) ; - le chèque conseil. Dans le cadre du PLF 2008, il est prévu un montant de 40,32 M€ en AE et 40,57 M€ en CP :
 
-● EDEN est un dispositif créé par la loi du 29 juillet 1998. Le décret n°2004-1004 du 23 septembre 2004 définit les nouvelles modalités de l’aide financière qui prend la forme d’une avance remboursable. Dans le cadre du PLF 2008, il est prévu un montant de 24,4 M€ en AE et CP.
+- EDEN est un dispositif créé par la loi du 29 juillet 1998. Le décret n°2004-1004 du 23 septembre 2004 définit les nouvelles modalités de l’aide financière qui prend la forme d’une avance remboursable. Dans le cadre du PLF 2008, il est prévu un montant de 24,4 M€ en AE et CP.
 
 <!-- tableau id=p121-t310 pages=121 -->
 | Coût moyen de l’avance remboursable (1) | Effectifs moyens prévisionnels (2) | Rémunération des mandataires : 15 % des avances (3) = 15% × (1) × (2) | Crédits prévus en PLF 2008 (1) × (2) + (3) |
@@ -3730,7 +3732,7 @@ Les crédits prévus au PLF 2008 pour les aides à la création et à la reprise
 | 4 100 € | 5 174 | 3,18 M€ | 24,40 M€ |
 <!-- /tableau -->
 
-● Le chèque conseil est un soutien financier de l’État à la formation et à la gestion pour les personnes créant leur emploi. Le coût d’une heure de conseil est de 60,98 € dont 45,74 € sont financés par le dispositif de chèques conseils (chaque chèque finançant une heure de conseil). Pour les bénéficiaires du revenu minimum d’insertion et de l’allocation de solidarité spécifique, l’État prend en charge l’intégralité du coût des six premiers chèques. Dans le cadre du PLF 2008, il est prévu un montant de 15,92 M€ en AE et 16,17 M€ en CP. La différence de 0,25 M€ entre les AE et les CP s’explique par la nature même du dispositif et la durée de vie des chéquiers-conseils (12 mois à compter de sa délivrance ce qui occasionne une dépense trans-annuelle).
+- Le chèque conseil est un soutien financier de l’État à la formation et à la gestion pour les personnes créant leur emploi. Le coût d’une heure de conseil est de 60,98 € dont 45,74 € sont financés par le dispositif de chèques conseils (chaque chèque finançant une heure de conseil). Pour les bénéficiaires du revenu minimum d’insertion et de l’allocation de solidarité spécifique, l’État prend en charge l’intégralité du coût des six premiers chèques. Dans le cadre du PLF 2008, il est prévu un montant de 15,92 M€ en AE et 16,17 M€ en CP. La différence de 0,25 M€ entre les AE et les CP s’explique par la nature même du dispositif et la durée de vie des chéquiers-conseils (12 mois à compter de sa délivrance ce qui occasionne une dépense trans-annuelle).
 
 <!-- tableau id=p121-t464 pages=121 -->
 | Nombre de chèques prévus (1) | Coût moyen d’une heure de conseil prise en charge (2) | Crédits prévus en PLF 2008 (1) × (2) |

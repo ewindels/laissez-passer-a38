@@ -78,13 +78,11 @@ Quand le réseau principal représente : -10% du linéaire RN+RD, il enregistre 
 
 ### Historique de la mesure
 
-##### • Président François Hollande : Mai 2012-Mai 2017
+##### Président François Hollande : Mai 2012-Mai 2017
 
 - Novembre 2012 : annonce de l’objectif « moins de 2 000 morts en 2020 »
 
-- Novembre 2013 : le comité des experts du Conseil National de la sécurité
-
-routière (CNSR) recommande les mesures clés pour atteindre cet objectif :
+- Novembre 2013 : le comité des experts du Conseil National de la sécurité routière (CNSR) recommande les mesures clés pour atteindre cet objectif :
 
 300 à 400 vies pourraient être sauvées chaque année en réduisant la vitesse maximale autorisée de 90 à 80 km/h sur le réseau bidirectionnel
 
@@ -92,11 +90,7 @@ routière (CNSR) recommande les mesures clés pour atteindre cet objectif :
 
 Juillet 2015 à juillet 2017 : expérimentation sur 80km de réseau routier national (RN)
 
-- Président Emmanuel Macron : Mai 2017-Mai 2022 – Décembre 2017 : le Premier Ministre indique dans les medias qu’à son avis
-
-nous devrions réduire la VMA à 80km/h sur le réseau bidirectionnel – 9 Janvier 2018 : le comité interministériel de sécurité routière (CISR) annonce
-
-locales à relever la VMA à 90km/h sur certains itinéraires.
+- Président Emmanuel Macron : Mai 2017-Mai 2022 – Décembre 2017 : le Premier Ministre indique dans les medias qu’à son avis nous devrions réduire la VMA à 80km/h sur le réseau bidirectionnel – 9 Janvier 2018 : le comité interministériel de sécurité routière (CISR) annonce locales à relever la VMA à 90km/h sur certains itinéraires.
 
 [^18]: 18 nouvelles mesures, dont celle-ci. – 1er juillet 2018 : entrée en vigueur de la mesure VMA80 – 24 Décembre 2019 : la Loi d’Orientation des Mobilités autorise les collectivités
 
@@ -379,25 +373,25 @@ si on compare avec la moyenne des mêmes mois sur 2013-2017.
 
 ### Un observatoire spécifique pour évaluer l’impact sur les vitesses pratiquées
 
-### • Les objectifs :
+- Les objectifs :
 
-– Recueillir, traiter et analyser les vitesses pratiquées par les usagers sur les routes concernées par VMA80 avant et après le 01/07/2018.
+- Recueillir, traiter et analyser les vitesses pratiquées par les usagers sur les routes concernées par VMA80 avant et après le 01/07/2018.
 
 - L’observatoire :
 
-– 50 points choisis sur des routes diversifiées (localisations, trafics et usages) – Des localisations les plus neutres possibles pour que les usagers puissent circuler à leur vitesse désirée.
+- 50 points choisis sur des routes diversifiées (localisations, trafics et usages) – Des localisations les plus neutres possibles pour que les usagers puissent circuler à leur vitesse désirée.
 
 - Les moyens associés :
 
-– Des matériels adaptés à la mesure microscopique du trafic. – Des équipes de spécialistes et des procédures communes pour garantir la qualité des mesures durant les deux années de l’expérimentation.
+- Des matériels adaptés à la mesure microscopique du trafic. – Des équipes de spécialistes et des procédures communes pour garantir la qualité des mesures durant les deux années de l’expérimentation.
 
 - Les mesures :
 
-– Des mesures de vitesses recueillies sur la période juin 2018 à décembre 2019 – Des indicateurs calculés à partir de 143 millions de passages de véhicules.
+- Des mesures de vitesses recueillies sur la période juin 2018 à décembre 2019 – Des indicateurs calculés à partir de 143 millions de passages de véhicules.
 
 - Les résultats :
 
-##### – Les voitures ont roulé en moyenne 3,5 km/h moins vite – Les camions ont roulé en moyenne 1,8 km/h moins vite – Pas de changement concernant les pelotons de véhicules
+- Les voitures ont roulé en moyenne 3,5 km/h moins vite – Les camions ont roulé en moyenne 1,8 km/h moins vite – Pas de changement concernant les pelotons de véhicules
 
 <!-- p. 12 -->
 <!-- entete-page: Evolution des vitesses moyennes avant/après -->
@@ -514,15 +508,15 @@ En semaine : - 8h, 17h - 10h-15h Le samedi :
 
 ### (entre juin 2018 et juin 2019)
 
-### • En moyenne une allongement du temps de parcours de l’ordre d’une seconde au km.
+- En moyenne une allongement du temps de parcours de l’ordre d’une seconde au km.
 
-### • 19 % des itinéraires observent même un gain de temps.
+- 19 % des itinéraires observent même un gain de temps.
 
-### • 52 % des itinéraires observent une perte de temps de moins de 2 s/km.
+- 52 % des itinéraires observent une perte de temps de moins de 2 s/km.
 
 Evolution des temps de parcours entre juin 2018 et juin 2019 (en seconde/km)
 
-### • 15 % ont une perte de temps supérieure à 3 s/km.
+- 15 % ont une perte de temps supérieure à 3 s/km.
 
 Gain>2s Gain 1 à 2s Gain<1s Perte <1s Perte 1 à 2s Perte 2 à 3s Perte>3s
 
@@ -552,11 +546,7 @@ Gain>2s Gain 1 à 2s Gain<1s Perte <1s Perte 1 à 2s Perte 2 à 3s Perte>3s
 
 - Alors que 40% étaient tout-à-fait opposés à la mesure, ils ne sont plus que 20%
 
-- Pour les répondants les plus opposés, ils estiment que la mesure leur fait perdre au
-
-mieux moins de 2 minutes, au pire entre 2 et 5 minutes sur leur trajet
-
-habituel.
+- Pour les répondants les plus opposés, ils estiment que la mesure leur fait perdre au mieux moins de 2 minutes, au pire entre 2 et 5 minutes sur leur trajet habituel.
 
 <!-- p. 21 -->
 <!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->

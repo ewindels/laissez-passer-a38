@@ -1434,9 +1434,9 @@ Le CICID du 31 juillet 2013 a redéfini les priorités géographiques de la poli
 
 ### - l’Afrique subsaharienne et pays du voisinage sud et est de la Méditerranée : 85 % de l’effort financier de l’État en faveur du développement en Afrique subsaharienne et dans les pays voisins du Sud et de l’Est de la Méditerranée :
 
-● Les pays d’Afrique subsaharienne demeurent la priorité de la France, dans tous les secteurs opportuns et avec toute la gamme des instruments dont elle dispose - dons, aides budgétaires, prêts bonifiés ou non, souverains et non souverains, prises de participations, garanties et autres financements innovants - pour répondre de manière adaptée et différenciée aux besoins de ces pays.
+- Les pays d’Afrique subsaharienne demeurent la priorité de la France, dans tous les secteurs opportuns et avec toute la gamme des instruments dont elle dispose - dons, aides budgétaires, prêts bonifiés ou non, souverains et non souverains, prises de participations, garanties et autres financements innovants - pour répondre de manière adaptée et différenciée aux besoins de ces pays.
 
-● Les pays du voisinage sud et est de la Méditerranée : les défis économiques et sociaux sont importants dans cette région du monde. Les printemps arabes ont souligné les besoins en termes de gouvernance. La préservation de l’environnement, et en particulier de la Méditerranée, est également un enjeu essentiel. La politique de développement ciblera ainsi principalement la mise à niveau des tissus productifs, la création d’emplois et l’aménagement du territoire, dans une perspective de durabilité, de développement mutuellement bénéfique et de colocalisation. S’agissant pour la plupart de pays à revenus intermédiaires, les concours financiers d’État seront prioritairement des prêts, complétés par des échanges culturels, scientifiques et techniques ;
+- Les pays du voisinage sud et est de la Méditerranée : les défis économiques et sociaux sont importants dans cette région du monde. Les printemps arabes ont souligné les besoins en termes de gouvernance. La préservation de l’environnement, et en particulier de la Méditerranée, est également un enjeu essentiel. La politique de développement ciblera ainsi principalement la mise à niveau des tissus productifs, la création d’emplois et l’aménagement du territoire, dans une perspective de durabilité, de développement mutuellement bénéfique et de colocalisation. S’agissant pour la plupart de pays à revenus intermédiaires, les concours financiers d’État seront prioritairement des prêts, complétés par des échanges culturels, scientifiques et techniques ;
 
 - les pays en crise et en sortie de crise ou en situation de fragilité, qui ne font pas partie des pays pauvres prioritaires, bénéficient d’une attention particulière. Les interventions de la France dans ce groupe de pays répondent à leurs besoins en matière de développement humain, d’approfondissement de l’État de droit et de développement économique. Des instruments souples, principalement des subventions, sont utilisés ;
 
@@ -2692,9 +2692,7 @@ L’ensemble « dons projet » regroupe les autorisations d’engagement et les 
 
 - 63 M€ pour les subventions aux ONG (gérées par l’AFD depuis 2010) ;
 
-- 50 M€ pour les projets FSP dont 25 M€ pour des projets à décaissement rapide en faveur des OMD 4 et 5
-
-(« engagement Muskoka ») ;
+- 50 M€ pour les projets FSP dont 25 M€ pour des projets à décaissement rapide en faveur des OMD 4 et 5 (« engagement Muskoka ») ;
 
 - 47,3 M€ au titre de l’assistance technique. La répartition des crédits de paiement est calculée sur le fondement d’une loi statistique qui permet d’estimer les besoins tendanciels et sera la suivante :
 
@@ -2956,9 +2954,7 @@ Les crédits de cette ligne concourent également au financement de fonds fiduci
 
 - de fonds fiduciaires basés à l’OCDE, qui assurent la participation de la France à plusieurs organismes de développement appartenant à l’organisation ou hébergés par elle : le Club du Sahel et de l’Afrique de l’ouest, le forum pour le partenariat avec l’Afrique, le Centre de développement et le Comité d’aide au développement ;
 
-- du fonds fiduciaire pour le financement de l'étude du réseau informel d'évaluation des institutions multilatérales
-
-(Multilateral Organization Performance Assessment Network, MOPAN).
+- du fonds fiduciaire pour le financement de l'étude du réseau informel d'évaluation des institutions multilatérales (Multilateral Organization Performance Assessment Network, MOPAN).
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2014 -->

@@ -297,9 +297,7 @@ b Cette complexité s’explique par la crainte exprimée par le gouvernement de
 
 Pour répondre aux enjeux de l’augmentation des inégalités d’accès au patrimoine hérité, de l’opacité du système actuel, des inefficiences créées par les nombreuses « niches » et du manque d’information qui mine l’acceptabilité sociale des droits de succession, nous proposons de repenser la poli­ tique de l’héritage, en la refondant autour de quatre piliers :
 
-#### – la mise en place d’une politique du flux successoral total perçu par les individus tout au long de la vie ; – une refonte de l’assiette des droits de succession, pour
-
-éliminer les dispositifs d'exonération ou d'exemption dont la justification économique demeure limitée, et renforcer la progressivité effective de l’imposition de l’héritage ;
+- la mise en place d’une politique du flux successoral total perçu par les individus tout au long de la vie ; – une refonte de l’assiette des droits de succession, pour éliminer les dispositifs d'exonération ou d'exemption dont la justification économique demeure limitée, et renforcer la progressivité effective de l’imposition de l’héritage ;
 
 - la garantie d’un capital pour tous pour limiter les inéga­
 

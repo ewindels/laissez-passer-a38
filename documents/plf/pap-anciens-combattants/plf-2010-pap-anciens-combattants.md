@@ -127,9 +127,7 @@ François FILLON Premier ministre
 
 La mission interministérielle « Anciens combattants, mémoire et lien avec la Nation » couvre l’ensemble des politiques du ministère qui contribuent à pérenniser les liens entre la Nation et le monde combattant. L'architecture budgétaire de la mission « Anciens combattants, mémoire et lien avec la Nation » comporte les  trois programmes suivants :
 
-- 169 « Mémoire, reconnaissance et réparation en faveur du monde combattant », dont l'objectif est de témoigner la
-
-reconnaissance de la Nation à l'égard des anciens combattants ;
+- 169 « Mémoire, reconnaissance et réparation en faveur du monde combattant », dont l'objectif est de témoigner la reconnaissance de la Nation à l'égard des anciens combattants ;
 
 - 167 « Liens entre la Nation et son armée », dont l'objectif est de promouvoir l'esprit de défense au sein de la
 
@@ -1330,9 +1328,7 @@ Semide-Orfeuil, la Teste de Buch ;
 
 Niort, Grenoble et Rosny-sur-Seine ;
 
-- la rénovation de cimetières militaires français à l'étranger, plus particulièrement à El Hank (Maroc), Zeitenlick
-
-(Grèce) et Civita Vecchia (Italie). En terme d'entretien des lieux de mémoire, l'année 2010 verra la réalisation des projets suivants :
+- la rénovation de cimetières militaires français à l'étranger, plus particulièrement à El Hank (Maroc), Zeitenlick (Grèce) et Civita Vecchia (Italie). En terme d'entretien des lieux de mémoire, l'année 2010 verra la réalisation des projets suivants :
 
 -. Le Mont Valérien
 
@@ -4024,13 +4020,9 @@ ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la secon
 
 Cette action recouvre les dispositifs mis en place par les décrets de 1999 et 2000 :
 
-- Le décret n° 99-778 du 10 septembre 1999 institue une commission pour l'indemnisation des victimes de spoliations
+- Le décret n° 99-778 du 10 septembre 1999 institue une commission pour l'indemnisation des victimes de spoliations (CIVS) intervenues du fait des législations antisémites en vigueur pendant l'Occupation, qui propose au Premier ministre les mesures de réparation, de restitution ou d'indemnisation pour la réparation des préjudices consécutifs aux spoliations de biens.
 
-(CIVS) intervenues du fait des législations antisémites en vigueur pendant l'Occupation, qui propose au Premier ministre les mesures de réparation, de restitution ou d'indemnisation pour la réparation des préjudices consécutifs aux spoliations de biens.
-
-- Le décret n° 2000-657 du 13 juillet 2000 institue une mesure de réparation pour les orphelins dont les parents ont été
-
-victimes de persécutions antisémites. Au titre de ce dispositif, est indemnisée la personne, mineure de moins de vingt-et-un ans au moment des faits, dont le père ou la mère a été déporté à partir de la France dans le cadre des persécutions antisémites durant l’Occupation et a trouvé la mort en déportation. Sont exclues du bénéfice de ce décret les personnes qui perçoivent une indemnité viagère versée par la République fédérale d’Allemagne ou par la République d’Autriche à raison des mêmes faits. Pour ces orphelins, la mesure de réparation prend la forme, au choix du bénéficiaire, d'une indemnité en capital de 27 440,82 € ou d’une rente viagère mensuelle de 457,35 €. Les emplois de la Commission pour l’indemnisation des victimes de spoliations, instituée par le décret n° 99-778 modifié, sont les seuls à figurer au programme 158. La gestion de ces agents relève de la direction des services administratifs et financiers du Premier ministre en lien avec la direction de la CIVS. ACTION n° 02 Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale
+- Le décret n° 2000-657 du 13 juillet 2000 institue une mesure de réparation pour les orphelins dont les parents ont été victimes de persécutions antisémites. Au titre de ce dispositif, est indemnisée la personne, mineure de moins de vingt-et-un ans au moment des faits, dont le père ou la mère a été déporté à partir de la France dans le cadre des persécutions antisémites durant l’Occupation et a trouvé la mort en déportation. Sont exclues du bénéfice de ce décret les personnes qui perçoivent une indemnité viagère versée par la République fédérale d’Allemagne ou par la République d’Autriche à raison des mêmes faits. Pour ces orphelins, la mesure de réparation prend la forme, au choix du bénéficiaire, d'une indemnité en capital de 27 440,82 € ou d’une rente viagère mensuelle de 457,35 €. Les emplois de la Commission pour l’indemnisation des victimes de spoliations, instituée par le décret n° 99-778 modifié, sont les seuls à figurer au programme 158. La gestion de ces agents relève de la direction des services administratifs et financiers du Premier ministre en lien avec la direction de la CIVS. ACTION n° 02 Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale
 
 46 %
 
@@ -4309,9 +4301,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits prévus sont destinés à couvrir les dépenses suivantes :
 
-- le loyer des locaux de la CIVS, d’un montant de 300 000 € en CP correspondant au paiement de l’année 2010, les AE
-
-ayant été engagées en 2009 pour 3 ans.
+- le loyer des locaux de la CIVS, d’un montant de 300 000 € en CP correspondant au paiement de l’année 2010, les AE ayant été engagées en 2009 pour 3 ans.
 
 - les dépenses de fonctionnement de la CIVS qui s’élèvent à 300 000 €, et se répartissent entre la CIVS à Paris
 

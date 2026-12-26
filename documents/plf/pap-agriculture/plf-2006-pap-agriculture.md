@@ -529,7 +529,7 @@ Le ministère a pour partenaires, particulièrement au plan local, les collectiv
 
 La Mutualité Sociale Agricole (MSA) participe à la mise en œuvre de l’action en tant qu’opérateur de l’État.
 
-###### • Interventions en faveur du monde rural
+###### Interventions en faveur du monde rural
 
 Sont encouragées les actions d’animation des territoires ruraux au niveau national, celles en faveur du développement des territoires ruraux, ainsi que des actions locales de soutien aux acteurs et territoires ruraux.
 
@@ -539,7 +539,7 @@ Favoriser l’essor économique et le développement de l’emploi en territoire
 
 L’emploi en zone rurale représente environ 20 % des emplois nationaux. Marqué par le déclin jusqu’en 1999, son évolution, redevenue légèrement positive, est due en partie à l’inversion du solde démographique des zones rurales. L’agriculture demeure un secteur structurant de l’emploi rural, l’emploi agricole dans les exploitations représentant environ le cinquième des emplois en zone rurale. Ces données recouvrent selon les territoires une grande diversité de situations. La pluriactivité, les emplois de saisonniers et la nécessité, soit de créer sa propre activité, soit de recourir aux partenariats ou au partage des ressources (groupements d’employeurs, coopératives), sont des caractéristiques de l’emploi rural. L’action de l’État consiste à encourager les initiatives, soutenir la mise en œuvre de solutions d’adaptation ainsi qu’à veiller au respect des règles, notamment en matière d’hygiène et sécurité au travail, en renforçant la qualité et la compétence des partenaires sociaux (formation et information des cadres syndicaux).
 
-###### • Gestion durable de l’eau et des sols
+###### Gestion durable de l’eau et des sols
 
 Sont retracées ici les actions d’aménagements hydrauliques, de connaissance des sols, ainsi que celles permettant d’aider au financement des ouvrages de stockage et des réseaux d’irrigation réalisés par les maîtres d’ouvrage locaux. Les crédits intéressant l’hydraulique agricole concernent les opérations d’hydraulique agricole d’intérêt national, et, pour l’essentiel, les grands ouvrages structurants à finalité agricole, les opérations d’hydraulique agricole d’intérêt régional et les opérations d’hydraulique agricole incluses dans les grands aménagements régionaux.
 
@@ -680,8 +680,8 @@ Financements européens pour la gestion durable de la pêche
 | Actions structurelles de la pêche (suivi et contrôle) | 2,4 | 1,2 |
 | Autres | 0,2 | 0,2 |
 | Total | 33,2 | 56,0 |
-| • dont FEOGA - G | 7,6 | 9,6 |
-| • dont IFOP | 25,6 | 46,4 |
+| dont FEOGA - G | 7,6 | 9,6 |
+| dont IFOP | 25,6 | 46,4 |
 <!-- /tableau -->
 
 Unité : millions d’euros
@@ -768,7 +768,7 @@ Indicateur n° 1 : Part des surfaces sous engagement agro-environnemental / surf
 
 - Les différentes mesures agro-environnementales sont destinées à rémunérer les exploitants agricoles pour des surcoûts ou manques à gagner liés à la mise en place de pratiques plus respectueuses de l’environnement. L’indicateur « part des surfaces sous engagement agro-environnemental sur surface utilisée » permet de mesurer de manière synthétique l’action de l’État en matière de préservation et d’amélioration de l’environnement tout en conciliant le développement et l’amélioration des exploitations. L’accroissement important de la part constatée en 2004 tient à l’action cumulée de l’extension de la mesure agroenvironnementale rotationnelle, et de la mise en place des contrats d’agriculture durable (CAD). La baisse prévisionnelle en 2005 et 2006 est principalement due à la baisse des surfaces sous engagement des CTE, non renouvelables en CAD.
 
-###### • Sources des données : CNASEA, ONIC, SCEES.
+- Sources des données : CNASEA, ONIC, SCEES.
 
 ###### Indicateur n° 2 : Part des surfaces sous engagement dans les zones Natura 2000.
 
@@ -784,7 +784,7 @@ Indicateur n° 2 : Part des surfaces sous engagement dans les zones Natura 2000.
 
 - L’indicateur vient compléter l’indicateur n°1 en ce qu’il représente l’évolution des mesures agro-environnementales en zones vulnérables. La somme des surfaces payées en mesures agro-environnementales en zone Natura 2000 est rapportée à la surface agricole utile en zone Natura 2000. Les données utilisées sont celles de chacun des dispositifs agro-environnementaux en site Natura 2000 (PHAE, MAE Rotationnelle, CTE, CAD, EAE).
 
-###### • Sources des données : CNASEA, ONIC, MEDD.
+- Sources des données : CNASEA, ONIC, MEDD.
 
 - Mode de calcul : la valeur initiale calculée sur les seules surfaces en herbe pour les dispositifs CTE, PHAE et EAE est de 29% ; Cette valeur est représentative sachant que les surfaces en herbe représentent 53% de la surface agricole utile en zone Natura 2000. La valeur prévisionnelle fixée pour 2006 représente 500 000 ha.
 
@@ -869,7 +869,7 @@ Indicateur n° 1 : Taux de renouvellement des chefs d’exploitation.
 
 - Ce taux de renouvellement est un indicateur qui doit être interprété dans le cadre d’une série historique, en tenant compte des phénomènes démographiques. Les modèles démographiques montrent une stabilisation des départs à la retraite d’ici les 20 prochaines années. L’indicateur rapporte les installations aidées (bénéficiant soit de la DJA, soit d’un prêt bonifié, soit des deux mesures) aux cessations d’activité. Une correction correspondant aux sortants d’activité de plus de 55 ans a été apportée, afin de ne pas comptabiliser les transmissions d’exploitations au conjoint.
 
-###### • Sources des données : CNASEA, MSA.
+- Sources des données : CNASEA, MSA.
 
 ###### Indicateur n° 2 : Nombre d’exploitations dans les zones défavorisées rapporté au nombre d’exploitations dans les autres zones.
 
@@ -905,7 +905,7 @@ Indicateur n° 3 : Coût moyen de l’installation par ha installé.
 
 Le total des coûts moyens par type d’aide est rapporté au nombre d’ha moyen des nouvelles installations.
 
-###### • Sources des données : CNASEA.
+- Sources des données : CNASEA.
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 154 : Gestion durable de l’agriculture, de la pêche et développement rural -->
@@ -930,7 +930,7 @@ Capacité exprimée en tonneaux de jauge Capacité exprimée en puissance totale
 
 Au plan national, l’État dispose de plusieurs instruments pour veiller au maintien des équilibres territoriaux. D’une part, les autorisations d’entrées en flotte font l’objet d’une répartition entre les différentes régions administratives. D’autre part, les autorisations de pêche (quotas, licences) sont délivrées en tenant compte des équilibres entre les ports et les flottilles.
 
-###### • Sources des données : DPMA.
+- Sources des données : DPMA.
 
 2 où CPi = capacité de pêche de la Région i, exprimée en tonneaux de jauge UMS, ou en kilowatts.
 
@@ -2769,13 +2769,13 @@ Les coûts imputés aux actions du programme “Gestion durable de l’agricultu
 
 ###### Présentation des fonctions de soutien :
 
-###### • du programme
+- du programme
 
 Le programme contient l’action “mise en œuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et orientation des marchés et de la forêt” qui regroupe l’ensemble des moyens de personnels et de fonctionnement des directions départementales de l’agriculture et de la forêt (DDAF).
 
 Les directions départementales ont la responsabilité de la mise en œuvre de l’ensemble des aides destinées aux exploitants agricoles, du suivi et de l’orientation des politiques départementales. Elles participent à la mise en œuvre de la politique forestière et contribuent au développement rural. Elles effectuent également pour le compte du Ministère de l’écologie et du développement durable des missions de contrôle et d’instructions administratives, en particulier dans le domaine de l’eau et des milieux naturels.  L’action de mise en œuvre contient aussi la gestion des activités de versement des aides du deuxième pilier de la PAC effectuées par le CNASEA (centre national pour l’aménagement des structures des exploitations agricoles), opérateur de l’Etat et organisme payeur.
 
-###### • du programme spécifique de conduite et pilotage
+- du programme spécifique de conduite et pilotage
 
 Le programme bénéficie aussi des crédits en provenance des actions du programme “Conduite et pilotage des politiques de l’agriculture” : moyens de l’administration centrale, moyens des directions régionales de l’agriculture et de la forêt, moyens communs.
 
@@ -3011,7 +3011,7 @@ Cette action a pour finalité, à travers diverses formes d’intervention en fa
 <!-- entete-page: PLF 2006 Programme 227 : Valorisation des produits, orientation et régulation des marchés -->
 <!-- pied-page: 66 -->
 
-###### • Amélioration et valorisation de la qualité des produits
+###### Amélioration et valorisation de la qualité des produits
 
 Sont regroupées ici les interventions visant à :
 
@@ -3021,7 +3021,7 @@ Sont regroupées ici les interventions visant à :
 
 Le financement de l’INAO, chargé de la reconnaissance et du contrôle des Appellations d’origine contrôlées (AOC) et des Indications géographiques protégées (IGP), s’inscrit notamment dans le cadre de cette sous-action, de même que le financement apporté au G.I.P. « Bio » (Agence nationale pour le développement et la promotion de l’agriculture biologique).
 
-###### • Organisation et modernisation des filières
+###### Organisation et modernisation des filières
 
 Sont regroupées ici les interventions visant à :
 
@@ -3041,7 +3041,7 @@ Elles sont mises en œuvre, au niveau national, de manière complémentaire par 
 
 Dans la plupart des cas, les aides accordées dans ce cadre constituent la contrepartie nationale nécessaire à la mobilisation des financements communautaires prévus dans le cadre de la mesure « g) Amélioration de la transformation et de la commercialisation des produits agricoles » du programme de développement rural national (PDRN).
 
-###### • Prise en charge de coûts liés aux interventions communautaires
+- Prise en charge de coûts liés aux interventions communautaires
 
 Les coûts de certaines mesures prévues par les organisations communes de marchés (intervention, aides à la transformation, promotion, etc.) ne sont pris en charge que partiellement par le financement communautaire, certains éléments restant à la charge du budget national (charges de TVA pour les opérations qui y sont soumises, coûts de stockage, d’analyse, etc.). Des charges d’intervention complémentaires sont induites par la mise en œuvre des interventions communautaires.
 
@@ -3234,7 +3234,7 @@ Nombre moyen de producteurs par OP
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DPEI.
+- Sources des données : DPEI.
 
 - Explications sur la construction de l’indicateur : les premiers sous-indicateurs seront alimentés sur la base du recensement des démarches de regroupement d’organisations de producteurs (fusions, unions,…) faisant l’objet d’une demande de reconnaissance officielle. Son évolution reflète ainsi directement la réponse des acteurs concernés à la politique conduite en faveur de l’organisation économique. Afin d’assurer la reproductibilité de la mesure et d’éviter les biais éventuels liés à des dépôts de demandes non finalisées, seront comptabilisées les demandes ayant abouti à une reconnaissance officielle au cours de l’année.
 
@@ -3329,7 +3329,7 @@ Indicateur n° 1 : Coût de mise en oeuvre de la PAC / montant des soutiens comm
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DPEI.
+- Sources des données : DPEI.
 
 - Explications sur la construction de l’indicateur : Somme des coûts (salaires, charges sociales des fonctionnaires ou contractuels, locaux, matériels, informatique, déplacements, vacations, …) supportés par le MAP et les organismes payeurs concernés par ces mesures, au titre des activités liées à leur mise en œuvre, divisée par le montant des soutiens communautaires reçus.
 
@@ -3406,7 +3406,7 @@ Indicateur n° 4 : Montant des pénalités financières (refus d’apurement) re
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DPEI.
+- Sources des données : DPEI.
 
 - Explications sur la construction de l’indicateur : Cet indicateur rend compte de l’importance relative des pénalités financières (refus d’apurement, reposant sur l’appréciation par les services de la Commission du respect des critères de gestion et de contrôle imposés par la réglementation communautaire), par rapport au montant des aides versées au cours de l’exercice sur la gestion duquel portent ces pénalités.
 
@@ -4316,13 +4316,13 @@ L’action “mesures agro-environnementales et territoriales” du programme �
 
 ##### LES FONCTIONS DE SOUTIEN
 
-###### • du programme “Gestion durable de l’agriculture, de la pêche et développement durable”
+- du programme “Gestion durable de l’agriculture, de la pêche et développement durable”
 
 Le programme bénéficie de crédits en provenance de l’action « mise en œuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et orientation des marchés et de la forêt » du programme « Gestion durable de l’agriculture de la pêche et développement rural » qui regroupe l’ensemble des moyens de personnels et de fonctionnement des directions départementales de l’agriculture et de la forêt (DDAF).
 
 Les directions départementales ont la responsabilité de la mise en œuvre de l’ensemble des aides destinées aux exploitants agricoles, du suivi et de l’orientation des politiques départementales.
 
-###### • du programme spécifique de conduite et pilotage
+- du programme spécifique de conduite et pilotage
 
 Le programme bénéficie aussi des crédits en provenance des actions du programme “Conduite et pilotage des politiques de l’agriculture” : moyens de l’administration centrale, moyens des directions régionales de l’agriculture et de la forêt, moyens communs.
 
@@ -4592,11 +4592,11 @@ Le MAP conduit également une politique de soutien pour le démarrage ou le dév
 
 Trois finalités guident les orientations promues par l’État pour améliorer la gestion des forêts privées :
 
-###### • dynamiser la gestion des forêts privées,
+- dynamiser la gestion des forêts privées,
 
 - accroître la récolte de bois,
 
-###### • assurer une gestion multi-fonctionnelle des forêts.
+- assurer une gestion multi-fonctionnelle des forêts.
 
 Le Centre national professionnel de la propriété forestière, les centres régionaux de la propriété forestière, les coopératives forestières et les experts forestiers sont appelés à relayer cette politique.
 
@@ -5630,13 +5630,13 @@ Les actions de ce programme intègrent l’ensemble des dépenses de personnel, 
 
 ###### Présentation des fonctions de soutien :
 
-###### • du programme “Gestion durable de l’agriculture, de la pêche et développement durable”
+- du programme “Gestion durable de l’agriculture, de la pêche et développement durable”
 
 Le programme bénéficie de crédits en provenance de l’action “mise en œuvre des politiques de l’agriculture et du développement rural” de ce programme qui regroupe l’ensemble des moyens de personnels et de fonctionnement des directions départementales de l’agriculture et de la forêt (DDAF).
 
 Les directions départementales participent à la mise en œuvre de la politique forestière.
 
-###### • du programme spécifique de conduite et pilotage
+- du programme spécifique de conduite et pilotage
 
 Le programme bénéficie aussi des crédits en provenance des actions du programme “Conduite et pilotage des politiques de l’agriculture” : « moyens de l’administration centrale », « moyens des directions régionales de l’agriculture et de la forêt », « moyens communs ».
 
@@ -6083,13 +6083,9 @@ Indicateur n° 2 : Pourcentage des agents ayant suivi une formation au cours des
 
 Mode de calcul : I = N1 x 100/N2 où :
 
-- N1 : nombre d'agents présents au 31-12 de l'année n ayant bénéficié d'une formation au moins au cours des années
+- N1 : nombre d'agents présents au 31-12 de l'année n ayant bénéficié d'une formation au moins au cours des années n, n-1 et n-2.
 
-n, n-1 et n-2.
-
-- N2 : nombre d'agents gérés (effectifs physiques) rémunérés sur crédits du ministère présents au 31 décembre de
-
-l'année n civile considérée dans la communauté de travail, hors personnels saisonniers ou occasionnels.
+- N2 : nombre d'agents gérés (effectifs physiques) rémunérés sur crédits du ministère présents au 31 décembre de l'année n civile considérée dans la communauté de travail, hors personnels saisonniers ou occasionnels.
 
 ###### Objectif n° 2 (du point de vue du contribuable) : Développer une gestion des ressources humaines de qualité en maîtrisant les coûts de gestion.
 
@@ -6168,7 +6164,7 @@ Taux de satisfaction de l’utilisateur des informations sur les marchés. Taux 
 
 - Sources des données : DPEI, enquête téléphonique pour le taux de satisfaction, base de données GPA (« gestion personnalisée des abonnements ») pour le taux de réabonnement.
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 - Pour l’indicateur de satisfaction, la méthodologie repose sur une enquête de satisfaction réalisée auprès d’un échantillon représentatif (10%) des usagers du service, effectuée à l’automne 2003 (par la société TNS-SOFRES). Le service des nouvelles des marchés dispose d’un outil informatique de gestion de ses abonnés lui permettant chaque année de mettre à jour l’échantillon pour s’assurer de sa représentativité.
 
@@ -6196,7 +6192,7 @@ Indicateur n° 2 : Respect des engagements européens en termes de délai et de 
 
 - Sources des données : l'indicateur est calculé par le SCEES.
 
-###### • Explications sur la construction de l’indicateur : l'indicateur agrège deux données :
+- Explications sur la construction de l’indicateur : l'indicateur agrège deux données :
 
 -les délais de transmission de statistiques régulières sur les céréales et les produits végétaux autres que les céréales (superficies, rendements moyens, production). Il est à 0 si toutes les transmissions sont faites dans les délais. Les transmissions effectuées avant la date limite interviennent pour 0 dans le calcul ;
 

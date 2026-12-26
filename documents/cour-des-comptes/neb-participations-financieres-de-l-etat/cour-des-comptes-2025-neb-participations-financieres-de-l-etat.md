@@ -66,8 +66,6 @@ errata: []
   - ANNEXES — p. 53
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 
 ## Synthèse
@@ -243,8 +241,6 @@ Tableau n° 1 : évolution du solde comptable en 2025 (Md€)
 <!-- /tableau -->
 
 Source : données APE
-
-•
 
 <!-- p. 15 -->
 
@@ -1056,8 +1052,6 @@ Après quatre années de dépenses artificiellement enregistrées sur le budget 
 
 En 2025, l’activité du programme 732 a été marginale. Un versement de 3,00 M€, fondé sur l’article 3.6 de la convention du 29 décembre 2015 entre l’État et la Caisse des Dépôts et Consignations (PIA - action « fonds de fonds de retournement ») est intervenu en décembre 2025 au titre du désendettement général (hors désendettement covid). Cette dépense est la seule réalisée sur le programme 732 en 2025.
 
-•
-
 [^38]: 38 Émissions subordonnées dont la durée est indéfinie car elles sont remboursées à la discrétion de l’emprunteur. 39 La filière a également bénéficié en 2021 et en 2022 de soutiens à travers le programme 878 - Soutien à la filière nickel en Nouvelle-Calédonie du compte de concours financiers Prêts et avances à des particuliers ou à des organismes privés, mais aucun financement n’était prévu par le PAP pour 2025. 40 Vingt ans de soutien financier de l’État à la filière du nickel en Nouvelle-Calédonie, référé, janvier 2020, p.2
 
 <!-- p. 43 -->
@@ -1260,9 +1254,7 @@ Malgré les améliorations intervenues au cours de l’exercice 2025, une révis
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-- la spécialisation du CAS PFE pour les opérations contrôlées effectivement par l’APE
-
-(« CAS APE »), en sortant du CAS les autres opérations qui demeureraient retracées dans leurs programmes budgétaires d’origine. Ceci permettrait de clarifier les responsabilités du commissaire des participations de l’État sur son périmètre d’opérations et des différents acteurs pour les dépenses financées par le budget général. Ce scénario pourrait être complété par l’intégration en recettes du CAS PFE des dividendes reçus par l’État, proposée supra ;
+- la spécialisation du CAS PFE pour les opérations contrôlées effectivement par l’APE (« CAS APE »), en sortant du CAS les autres opérations qui demeureraient retracées dans leurs programmes budgétaires d’origine. Ceci permettrait de clarifier les responsabilités du commissaire des participations de l’État sur son périmètre d’opérations et des différents acteurs pour les dépenses financées par le budget général. Ce scénario pourrait être complété par l’intégration en recettes du CAS PFE des dividendes reçus par l’État, proposée supra ;
 
 - la suppression du CAS PFE et l’affectation des recettes et des dépenses au budget général.
 

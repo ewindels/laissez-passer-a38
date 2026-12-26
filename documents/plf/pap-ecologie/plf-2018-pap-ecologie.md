@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -5260,7 +5263,7 @@ Pour protéger la ressource, la directive cadre sur l'eau (DCE) a fixé un objec
 
 La gestion intégrée de la ressource en eau est organisée en premier lieu par l'intervention des opérateurs du programme (les agences de l’eau en métropole, les offices de l’eau en outre-mer ainsi que l’Agence française pour la biodiversité – AFB). Les agences et les offices de l'eau  :
 
-– assurent la perception de redevances pour le financement de projets selon les principes de « pollueur payeur », – procèdent à la bancarisation et à la mise à disposition de certaines données, – participent à la planification en liaison avec les directions régionales de l’environnement, de l’aménagement et du logement (DREAL) compétentes sur les bassins hydrographiques, – sont chargées d’aider les collectivités territoriales à appliquer la directive « eaux résiduaires urbaines » (DERU), notamment pour le maintien du niveau d’efficacité des systèmes d’assainissement pour le temps sec et l’amélioration des performances en matière de gestion et de traitement des eaux collectées par temps de pluie pour les années à venir. L'AFB développe les savoirs sur l’eau et les milieux aquatiques (orientation des programmes de recherche), informe sur l'état des ressources, des milieux aquatiques et leurs usages, acquiert des données de terrain et assure des missions de contrôle des usages de l'eau en collaborant avec les services de l’État en département.
+- assurent la perception de redevances pour le financement de projets selon les principes de « pollueur payeur », – procèdent à la bancarisation et à la mise à disposition de certaines données, – participent à la planification en liaison avec les directions régionales de l’environnement, de l’aménagement et du logement (DREAL) compétentes sur les bassins hydrographiques, – sont chargées d’aider les collectivités territoriales à appliquer la directive « eaux résiduaires urbaines » (DERU), notamment pour le maintien du niveau d’efficacité des systèmes d’assainissement pour le temps sec et l’amélioration des performances en matière de gestion et de traitement des eaux collectées par temps de pluie pour les années à venir. L'AFB développe les savoirs sur l’eau et les milieux aquatiques (orientation des programmes de recherche), informe sur l'état des ressources, des milieux aquatiques et leurs usages, acquiert des données de terrain et assure des missions de contrôle des usages de l'eau en collaborant avec les services de l’État en département.
 
 <!-- p. 157 -->
 <!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages, eau et biodiversité Programme n° 113 157 -->
@@ -5687,23 +5690,23 @@ Dans le prolongement de la circulaire du Premier ministre en date du 2 août 201
 
 Les neuf grandes thématiques suivantes, socle d’élaboration d’une future stratégie nationale, peuvent caractériser les actions en faveur de la transition écologique déclinées sur les territoires :
 
-·         développer des territoires durables et résilients ;
+- développer des territoires durables et résilients ;
 
-·         s’engager dans l’économie circulaire et sobre en carbone ;
+- s’engager dans l’économie circulaire et sobre en carbone ;
 
-·         inventer de nouveaux modèles économiques et financiers ;
+- inventer de nouveaux modèles économiques et financiers ;
 
-·         orienter la production de connaissances, la recherche et l’innovation vers la transition écologique ;
+- orienter la production de connaissances, la recherche et l’innovation vers la transition écologique ;
 
-·         éduquer, former et sensibiliser à la transition écologique, ainsi qu’à la préservation des patrimoines et paysages culturels et naturels ;
+- éduquer, former et sensibiliser à la transition écologique, ainsi qu’à la préservation des patrimoines et paysages culturels et naturels ;
 
-·         accompagner la mutation écologique des activités économiques ;
+- accompagner la mutation écologique des activités économiques ;
 
-·         protéger les populations, atténuer les impacts et accompagner la transformation des modes de vie ;
+- protéger les populations, atténuer les impacts et accompagner la transformation des modes de vie ;
 
-·         mobiliser les acteurs à toutes les échelles ;
+- mobiliser les acteurs à toutes les échelles ;
 
-·         promouvoir le développement durable au niveau communautaire et international.
+- promouvoir le développement durable au niveau communautaire et international.
 
 Par ailleurs, la dimension patrimoniale est aussi prise en compte pour aborder la nouvelle génération de contrats. De fait, le patrimoine culturel contribue à l’émergence d’un sentiment d’appartenance pour les populations autour de l’identité d’un territoire. La préservation d’un patrimoine très riche (ressources naturelles, paysagères, culturelles) et sa valorisation constituent donc un enjeu majeur en termes d’aménagement durable et d'adaptation aux changements climatiques. La recherche de la qualité architecturale, urbaine et paysagère y contribue fortement.
 
@@ -6092,13 +6095,11 @@ Au titre de la politique de préservation de la biodiversité, cette action vise
 
 Trois leviers d’actions sont privilégiés :
 
-✔ développer et renforcer les missions d’animation et de pilotage des opérateurs par la mise en œuvre
+- développer et renforcer les missions d’animation et de pilotage des opérateurs par la mise en œuvre des contrats d’objectifs ainsi que la création et la diffusion d’outils et de procédures ;
 
-des contrats d’objectifs ainsi que la création et la diffusion d’outils et de procédures ;
+- développer des systèmes d’informations environnementaux en renforçant la connaissance du patrimoine naturel et de son évolution. La mise en œuvre du système d’information sur la nature et les paysages (SINP), tel qu’identifié dans la SNB, et la poursuite des inventaires et de la cartographie naturalistes s’inscrivent dans cette perspective ;
 
-✔ développer des systèmes d’informations environnementaux en renforçant la connaissance du patrimoine naturel et de son évolution. La mise en œuvre du système d’information sur la nature et les paysages (SINP), tel qu’identifié dans la SNB, et la poursuite des inventaires et de la cartographie naturalistes s’inscrivent dans cette perspective ;
-
-✔ perfectionner les processus partenariaux aptes à produire des consensus et à intégrer la préservation de la biodiversité dans les politiques publiques. De tels processus assurent la mise en œuvre de la SNB et permettent de mobiliser davantage les partenaires, y compris les collectivités territoriales et les entreprises privées.
+- perfectionner les processus partenariaux aptes à produire des consensus et à intégrer la préservation de la biodiversité dans les politiques publiques. De tels processus assurent la mise en œuvre de la SNB et permettent de mobiliser davantage les partenaires, y compris les collectivités territoriales et les entreprises privées.
 
 Les politiques de l’eau et de la biodiversité disposent d’un outil commun avec la mise en place d’un pilotage unifié des polices de l’eau et de la nature, sous l’autorité des préfets de département, grâce au rapprochement des services de l’État et des établissements publics dont les missions comprennent la recherche et la constatation des infractions tels quel’Office national de la chasse et de la faune sauvage (ONCFS), l’Agence française pour la biodiversité (AFB, qui intègre depuis 2017 l’ex-ONEMA), les parcs nationaux etl’Office national des forêts (ONF).
 
@@ -6168,11 +6169,11 @@ Les fonds de concours et d’attribution de produits attendus (22,77 M€) pourr
 
 Les actions conduites renvoient en grande partie :
 
-✔ aux obligations internationales de la France aux termes des conventions internationales de protection d’espèces marines ;
+- aux obligations internationales de la France aux termes des conventions internationales de protection d’espèces marines ;
 
-✔ à la réglementation communautaire (directive-cadre sur l’eau – DCE, directive-cadre « stratégie pour les milieux marins » – DCSMM) ;
+- à la réglementation communautaire (directive-cadre sur l’eau – DCE, directive-cadre « stratégie pour les milieux marins » – DCSMM) ;
 
-✔ à la convention relative à la lutte contre les pollutions marines accidentelles.
+- à la convention relative à la lutte contre les pollutions marines accidentelles.
 
 Les crédits programmés dans le cadre du triennal sont en légère hausse en particulier du fait des engagements pris au niveau européen (DCSMM) mais également du fait d’engagements de niveau national issus notamment de la table-ronde « biodiversité marine, mers et océans » de la conférence environnementale de 2013.
 
@@ -6278,11 +6279,11 @@ Aussi, via un effet de levier,l’Agence de Financement des Infrastructures de T
 
 Par ailleurs, l’État apportera également son soutien aux partenaires associatifs suivants :
 
-✔ Rivages de France, qui regroupe les gestionnaires de terrains du Conservatoire de l’espace littoral et des rivages lacustres (CELRL) ;
+- Rivages de France, qui regroupe les gestionnaires de terrains du Conservatoire de l’espace littoral et des rivages lacustres (CELRL) ;
 
-✔ l’Association nationale des élus du littoral (ANEL), acteur majeur de la stratégie nationale pour la mer et le littoral ;
+- l’Association nationale des élus du littoral (ANEL), acteur majeur de la stratégie nationale pour la mer et le littoral ;
 
-✔ et enfin EUCC – France, le Réseau Européen des Littoraux, association qui a pour objet de promouvoir une gestion intégrée des espaces côtiers en rapprochant élus, scientifiques, experts, gestionnaires, praticiens et représentants de la société civile.
+- et enfin EUCC – France, le Réseau Européen des Littoraux, association qui a pour objet de promouvoir une gestion intégrée des espaces côtiers en rapprochant élus, scientifiques, experts, gestionnaires, praticiens et représentants de la société civile.
 
 <!-- p. 186 -->
 <!-- entete-page: 186 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
@@ -7310,7 +7311,9 @@ Conformément à l’article 158 de la loi du 12 juillet 2010 portant engagement
 <!-- p. 216 -->
 <!-- entete-page: 216 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2018 -->
 
-·     l’amélioration du bon état quantitatif des masses d’eau, en assurant si besoin la maîtrise d’ouvrages de certains aménagements tels que les retenues de substitution ; ·     la protection et la restauration de milieux remarquables et de la biodiversité. L’établissement assure les fonctions de l’autorité administrative des documents d’objectifs pour tous les sites Natura 2000 dont le périmètre est intégralement situé sur sa zone d'intervention. Il peut procéder, hors du périmètre du Conservatoire du littoral, à toutes les opérations foncières pour la sauvegarde des zones humides, demander l’instauration de servitudes et proposer à l’autorité administrative les aménagements nécessaires pour la gestion des eaux superficielles et souterraines ; ·        l’animation ou la gestion de tout ou partie des programmes lancés par l’État ou des collectivités, en rapport avec ses missions. Le Conseil d’administration de l’EPMP est composé de 45 membres répartis en 5 collèges : État et ses établissements publics (17), collectivités territoriales et leurs groupements (11), usagers et organismes intéressés (11), personnes qualifiées (5) et représentant du personnel (1). Il dispose pour réaliser ses missions d’un plafond d’autorisation d’emploi de 8 ETPT. Le contrat d’objectifs et de performance élaboré sur la période 2016-2018 a été adopté par le conseil d’administration de l’EPMP du 18 novembre 2016 et signé par la Ministre de l’Environnement. Par ailleurs, comme prévu par la loi n° 2016-1087 pour la reconquête de la biodiversité, de la nature et des paysages du 8 août 2016, prévoyant la possibilité du rattachement d’établissements publics à l’AFB, les conseils d’administration de l’EPMP et de l’AFB ont voté leur accord pour le rattachement de l’EPMP à l’AFB. La définition de la nature des prestations susceptibles d’être mutualisées et des modalités de ces mutualisations et la préparation du projet de décret et de la convention de mise en œuvre opérationnelle doivent être effectués d’ici fin 2017.
+- l’amélioration du bon état quantitatif des masses d’eau, en assurant si besoin la maîtrise d’ouvrages de certains aménagements tels que les retenues de substitution ;
+- la protection et la restauration de milieux remarquables et de la biodiversité. L’établissement assure les fonctions de l’autorité administrative des documents d’objectifs pour tous les sites Natura 2000 dont le périmètre est intégralement situé sur sa zone d'intervention. Il peut procéder, hors du périmètre du Conservatoire du littoral, à toutes les opérations foncières pour la sauvegarde des zones humides, demander l’instauration de servitudes et proposer à l’autorité administrative les aménagements nécessaires pour la gestion des eaux superficielles et souterraines ;
+- l’animation ou la gestion de tout ou partie des programmes lancés par l’État ou des collectivités, en rapport avec ses missions. Le Conseil d’administration de l’EPMP est composé de 45 membres répartis en 5 collèges : État et ses établissements publics (17), collectivités territoriales et leurs groupements (11), usagers et organismes intéressés (11), personnes qualifiées (5) et représentant du personnel (1). Il dispose pour réaliser ses missions d’un plafond d’autorisation d’emploi de 8 ETPT. Le contrat d’objectifs et de performance élaboré sur la période 2016-2018 a été adopté par le conseil d’administration de l’EPMP du 18 novembre 2016 et signé par la Ministre de l’Environnement. Par ailleurs, comme prévu par la loi n° 2016-1087 pour la reconquête de la biodiversité, de la nature et des paysages du 8 août 2016, prévoyant la possibilité du rattachement d’établissements publics à l’AFB, les conseils d’administration de l’EPMP et de l’AFB ont voté leur accord pour le rattachement de l’EPMP à l’AFB. La définition de la nature des prestations susceptibles d’être mutualisées et des modalités de ces mutualisations et la préparation du projet de décret et de la convention de mise en œuvre opérationnelle doivent être effectués d’ici fin 2017.
 
 ### FINANCEMENT DE L’ÉTAT
 
@@ -8614,7 +8617,10 @@ Au total, les crédits de l’action 12 se montent à 91 669 630 € en AE et en
 
 La part de la subvention dédiée la sous-action 12.1 recouvre les activités exercées par l’IGN dans le cadre de sa mission de service public en matière de production (maintien des réseaux géodésiques et de nivellement, prises de vues aériennes, entretien du référentiel à grande échelle – RGE – et des fonds cartographiques…) et de diffusion de l’information géographique et cartographique en France (impression, mise en œuvre de la plate-forme internet Géoportail…). Ces crédits sont également destinés à couvrir le coût des missions de service public correspondant à l’élaboration et la mise à jour de l’inventaire des ressources forestières. L’IGN fait ainsi figure d’opérateur de référence au service des politiques publiques. Les domaines d’intervention sont larges et couvrent :
 
-· La prévention des risques avec la conception d’outils de surveillance des crues, zones sismiques et mouvements de terrains ; · L’aménagement du territoire et l’urbanisme avec notamment la réalisation de la base adresse nationale (BAN) ou encore le « Géoportail de l’urbanisme » coproduit avec le ministère du logement et l’habitat, et dont l’ambition est de faciliter l’accès aux documents d’urbanismes tant pour les professionnels que pour les particuliers ; · Foret, environnement, agriculture avec la publication et le suivi d’indicateurs de gestion durable de la forêt, évaluation du niveau des océans et traits de côte ; · Défense, sécurité, espace avec la programmation et le traitement d’images satellites et aériennes.
+- La prévention des risques avec la conception d’outils de surveillance des crues, zones sismiques et mouvements de terrains ;
+- L’aménagement du territoire et l’urbanisme avec notamment la réalisation de la base adresse nationale (BAN) ou encore le « Géoportail de l’urbanisme » coproduit avec le ministère du logement et l’habitat, et dont l’ambition est de faciliter l’accès aux documents d’urbanismes tant pour les professionnels que pour les particuliers ;
+- Foret, environnement, agriculture avec la publication et le suivi d’indicateurs de gestion durable de la forêt, évaluation du niveau des océans et traits de côte ;
+- Défense, sécurité, espace avec la programmation et le traitement d’images satellites et aériennes.
 
 <!-- p. 256 -->
 <!-- entete-page: 256 Expertise, information géographique et météorologie Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
@@ -8635,14 +8641,14 @@ Les objectifs de recherche énoncés visent ainsi :
 
 -à l’enrichissement des référentiels, soit entre autres à: · améliorer la référence géodésique internationale ITRF (International Terrestrial Reference Frame) et ainsi renforcer le rôle central de l’IGN sur le plan international en la matière pour les applications scientifiques, la caractérisation régionale (notamment européenne) des références d’altitude et de leur relation avec le champ de pesanteur terrestre, ainsi que les procédés relatifs aux observations ou combinaisons d’observations qui concourent à l’élaboration de ces référentiels ;
 
-· développer de nouveaux instruments métrologiques innovants, par exemple une caméra super-spectrale permettant de collecter des images plus riches pour faciliter la constitution automatisée de bases de données d’occupation du sol avec une nomenclature plus détaillée que ce soit en milieu urbain, péri-urbain, rural ou forestier ;
+- développer de nouveaux instruments métrologiques innovants, par exemple une caméra super-spectrale permettant de collecter des images plus riches pour faciliter la constitution automatisée de bases de données d’occupation du sol avec une nomenclature plus détaillée que ce soit en milieu urbain, péri-urbain, rural ou forestier ;
 
-· élaborer les spécifications, les méthodes, les algorithmes et les chaînes de production prototypes permettant de construire et de mettre à jour des référentiels multi-dimensionnels de nouvelle génération avec un plus grand niveau de détail et une plus grande précision que dans les bases de données actuelles. Ces nouveaux référentiels permettront d’une part, de mieux répondre aux besoins de multiples applications en aval et d’autre part, d’en créer de nouvelles : référentiels en zone urbaine avec l’intégration de données multi-sources (observations spatiales, aériennes, terrestres, et sous-terraines) en allant plus loin dans la description détaillée des bâtiments, du corps de rue et de la route (par exemple pour les besoins de la navigation autonome ou la simulation de trafic), caractérisation sémantique et reconstruction tridimensionnelle automatisée des objets composant les scènes observées en prenant en compte la dynamique de l’espace décrit ;
+- élaborer les spécifications, les méthodes, les algorithmes et les chaînes de production prototypes permettant de construire et de mettre à jour des référentiels multi-dimensionnels de nouvelle génération avec un plus grand niveau de détail et une plus grande précision que dans les bases de données actuelles. Ces nouveaux référentiels permettront d’une part, de mieux répondre aux besoins de multiples applications en aval et d’autre part, d’en créer de nouvelles : référentiels en zone urbaine avec l’intégration de données multi-sources (observations spatiales, aériennes, terrestres, et sous-terraines) en allant plus loin dans la description détaillée des bâtiments, du corps de rue et de la route (par exemple pour les besoins de la navigation autonome ou la simulation de trafic), caractérisation sémantique et reconstruction tridimensionnelle automatisée des objets composant les scènes observées en prenant en compte la dynamique de l’espace décrit ;
 
 <!-- p. 257 -->
 <!-- entete-page: PLF 2018 Expertise, information géographique et météorologie JUSTIFICATION AU PREMIER EURO Programme n° 159 257 -->
 
-· approfondir et certifier la qualification des informations (que ce soit celles qui ont vocation à participer à un référentiel ou celles qui doivent être rapprochées du référentiel) afin de leur donner un statut de données d’autorité ;
+- approfondir et certifier la qualification des informations (que ce soit celles qui ont vocation à participer à un référentiel ou celles qui doivent être rapprochées du référentiel) afin de leur donner un statut de données d’autorité ;
 
 -à l’insertion et la mise en cohérence d’informations dans une infrastructure de référence (intégration ou mise à jour de jeux de données, etc.) en tenant en particulier compte des aspects liés à la qualification des données et du développement de systèmes collaboratifs (y compris pour l’information tridimensionnelle) ; - à la contribution aux services qui facilitent l’emploi de ces référentiels (visualisation, comparaison et fusion de schémas de données, saisie d’information, etc.).
 
@@ -8665,7 +8671,8 @@ En outre, l’IGN a engagé la refonte globale de son système d’information m
 
 Ces crédits sont consacrés au développement des usages de l’information géographique, notamment dans le cadre de la mise en œuvre des exigences de la directive européenne INSPIRE pour laquelle un pré-contentieux a été ouvert fin 2015 par la Commission européenne contre la France. Les dépenses correspondent à la poursuite ou à la mise en œuvre de diverses actions :
 
-– le fonctionnement du Géocatalogue, mis en œuvre par le Bureau de recherches géologiques et minières (BRGM), permettant de cataloguer les métadonnées et donc de rechercher les informations géographiques sur Internet grâce à un moteur de recherche, conformément aux obligations de la directive européenne Inspire. Cette action concerne notamment le fonctionnement, la maintenance corrective et évolutive du Géocatalogue ainsi que l’assistance aux utilisateurs qui font l’objet d’une convention entre le ministère et le BRGM, par laquelle le ministère s’engage à financer la prestation réalisée par le BRGM à hauteur de 346 000 € en AE et 346000 € en CP ; – l’animation du projet national Prodige concernant la mise en œuvre des plate-formes régionales de partage et de mutualisation de l’information géographique, permettant ainsi de respecter les exigences de la directive Inspire. Cette action concerne notamment la maintenance corrective et évolutive de l’outil Prodige. Elle nécessite un financement de 144 000 € en AE et en CP en 2018.
+- le fonctionnement du Géocatalogue, mis en œuvre par le Bureau de recherches géologiques et minières (BRGM), permettant de cataloguer les métadonnées et donc de rechercher les informations géographiques sur Internet grâce à un moteur de recherche, conformément aux obligations de la directive européenne Inspire. Cette action concerne notamment le fonctionnement, la maintenance corrective et évolutive du Géocatalogue ainsi que l’assistance aux utilisateurs qui font l’objet d’une convention entre le ministère et le BRGM, par laquelle le ministère s’engage à financer la prestation réalisée par le BRGM à hauteur de 346 000 € en AE et 346000 € en CP ;
+- l’animation du projet national Prodige concernant la mise en œuvre des plate-formes régionales de partage et de mutualisation de l’information géographique, permettant ainsi de respecter les exigences de la directive Inspire. Cette action concerne notamment la maintenance corrective et évolutive de l’outil Prodige. Elle nécessite un financement de 144 000 € en AE et en CP en 2018.
 
 #### Dépenses d’intervention :
 
@@ -9159,7 +9166,7 @@ Subventions de l’État : Elles sont constituées, d’une part, de la SCSP, et
 
 La SCSP a été inscrite au budget initial 2017 à hauteur de 91,14 M€ après déduction de la réserve de précaution. Ce montant inclut un re-basage de la SCSP à hauteur de 0,7 M€ en raison de l’application de la loi n° 2016-1321 du 7 octobre 2016 pour une République numérique qui instaure une gratuité des données entre administrations publiques de l’État. À la SCSP, s’ajoutent également 6,6 M€ de prévisions de financements publics attachés à des projets réalisés en partenariats sur des appels à projets issus d’autres opérateurs, agences ou partenaires publics. Ce montant représente une part non négligeable des ressources de l’établissement. Pour 2017, les principaux partenariats ont pour objet :
 
-·  La production du référentiel hydrographique à grande échelle, BD Topage, dans le cadre d’une coproduction avec l’agence française pour la biodiversité (AFB – ex-ONEMA). ·  La production de modèles numériques de terrain des zones inondables à partir de prises de vue LIDAR ·  Le développement de services en ligne, notamment la coproduction d’une nouvelle version du Géoportail de l’urbanisme, la maintenance du portail Edugéo. ·  La poursuite du projet OSHIMAE subventionné dans le programme investissement d’avenir. ·  Enfin, s’ajoutent également les subventions issues des activités de recherche et développement, inscrites en recettes fléchées. Ces recettes ont été obtenues grâce à des appels à projet et concernent notamment des projets de recherche avec l’agence nationale pour la recherche (ANR), l’Union Européenne ou le fond unique interministériel (FUI). Les ressources propres : Pour 2017, les ressources propres sont attendues en hausse par rapport à 2016  à hauteur de 60,95 M€ : Hors dotations en fonds propres de 2,33 M€ (Investissement) les ressources propres sont constituées par  un chiffre d’affaires prévisionnel 2017 qui s’élève à 58,63 M€ contre une exécution 2016 à hauteur 57,50 M€. Cette hausse des ressources propres, tient notamment à une prévision en hausse du chiffre d’affaires « défense-espace ». Cependant, l’évolution des ressources propres de l’IGN dans les années à venir est fortement conditionnée par le maintien de redevances de mise à disposition et de réutilisation, permise aujourd’hui par dérogation par la loi n° 2015-1779 du 28 décembre 2015 relative à la gratuité et aux modalités de la réutilisation des informations du secteur public, dite loi Valter. Le détail des ressources propres de l’IGN inscrite au BI 2017 est le suivant :
+- La production du référentiel hydrographique à grande échelle, BD Topage, dans le cadre d’une coproduction avec l’agence française pour la biodiversité (AFB – ex-ONEMA). · La production de modèles numériques de terrain des zones inondables à partir de prises de vue LIDAR · Le développement de services en ligne, notamment la coproduction d’une nouvelle version du Géoportail de l’urbanisme, la maintenance du portail Edugéo. · La poursuite du projet OSHIMAE subventionné dans le programme investissement d’avenir. · Enfin, s’ajoutent également les subventions issues des activités de recherche et développement, inscrites en recettes fléchées. Ces recettes ont été obtenues grâce à des appels à projet et concernent notamment des projets de recherche avec l’agence nationale pour la recherche (ANR), l’Union Européenne ou le fond unique interministériel (FUI). Les ressources propres : Pour 2017, les ressources propres sont attendues en hausse par rapport à 2016 à hauteur de 60,95 M€ : Hors dotations en fonds propres de 2,33 M€ (Investissement) les ressources propres sont constituées par un chiffre d’affaires prévisionnel 2017 qui s’élève à 58,63 M€ contre une exécution 2016 à hauteur 57,50 M€. Cette hausse des ressources propres, tient notamment à une prévision en hausse du chiffre d’affaires « défense-espace ». Cependant, l’évolution des ressources propres de l’IGN dans les années à venir est fortement conditionnée par le maintien de redevances de mise à disposition et de réutilisation, permise aujourd’hui par dérogation par la loi n° 2015-1779 du 28 décembre 2015 relative à la gratuité et aux modalités de la réutilisation des informations du secteur public, dite loi Valter. Le détail des ressources propres de l’IGN inscrite au BI 2017 est le suivant :
 
 - Chiffres d’affaires : Les prévisions pour 2017 sont de 38,4 M€ en hausse de 4,8 M€ par rapport à l’exécution
 
@@ -12133,7 +12140,7 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 ### Action 1 « prévention des risques technologiques et des pollutions » :
 
-– « Installations classées » et « risques chroniques » :
+- « Installations classées » et « risques chroniques » :
 
 - surveillance et métrologie des polluants dans les environnements ouverts et intérieurs, y compris sur les matériaux de taille nanométrique ; modélisation des expositions dues aux transferts environnementaux [Mo-dul'ERS] ; prévision d’épisodes de pollution de l’air (Prev’air) ; biodisponibilité pour l’homme et biomonitoring des espèces ; amélioration des outils et procédures d’analyse et de détection des polluants ; interopérabilité des données spatialisées (INS : Inventaire National Spatialisé), des émissions de polluants industriels (ICPE) et autres (naturels et anthropiques) ; inégalités environnementales et plans nationaux santé-environnement (PNSE) successifs, expérimentations pilotes, notamment pour la mise en œuvre des directives ;
 
@@ -12143,7 +12150,7 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 - cellule d’aide aux situations d’urgence (CASU) ; poursuite de l’adaptation et de la mise en œuvre de la poli-tique de prévention des risques technologiques : amélioration de l’appui à la gestion de situations acciden-telles locales.
 
-– « Sécurité industrielle » :
+- « Sécurité industrielle » :
 
 - études pour adapter la réglementation de l'hygiène et de la sécurité au travail dans les industries extrac-tives ; analyse et gestion des risques liés à la présence d'anciennes exploitations minières ; risque profession-nel sur les poussières de carrières ; études de sécurité industrielle sur les stockages souterrains (hydrocar-bures, CO2, déchets) en phase d'exploitation et après abandon, veille technologique sur les risques liés aux hydrocarbures non conventionnels,
 
@@ -12151,7 +12158,7 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 - accompagnement des technologies émergentes de stockage de l’énergie tant à des fins de mobilité (batte-ries et piles à combustible pour véhicules) que stationnaire (super-capacités, stockage souterrain d’air compri - mé ou d’hydrogène, STEP…) et tout au long du cycle de vie, y compris recyclage.
 
-– « substances et produits chimiques » :
+- « substances et produits chimiques » :
 
 <!-- p. 355 -->
 <!-- entete-page: PLF 2018 OPÉRATEURS Prévention des risques Programme n° 181 355 -->
@@ -12162,11 +12169,11 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 ### Action 10 « prévention des risques naturels et hydrauliques » :
 
-– « travaux de prévention des risques naturels » : travaux d’évaluation et de maîtrise des risques naturels liés aux mouvements de terrain et aux anciennes exploitations des ressources du sous-sol (mouvements de terrain, gaz, eau) ; appui à la mise en œuvre des suites du récent Plan National Cavités au travers notamment de l’appui au lancement des PAPRICA (Plans d’action pour la prévention du risque cavités) ;
+- « travaux de prévention des risques naturels » : travaux d’évaluation et de maîtrise des risques naturels liés aux mouvements de terrain et aux anciennes exploitations des ressources du sous-sol (mouvements de terrain, gaz, eau) ; appui à la mise en œuvre des suites du récent Plan National Cavités au travers notamment de l’appui au lancement des PAPRICA (Plans d’action pour la prévention du risque cavités) ;
 
 - appui technique au service technique de l’énergie électrique, des grands barrages et de l’hydraulique ( ou-vrages hydrauliques, conduites forcées…) ;
 
-– appui technique au service central d'hydrométéorologie et d’appui à la prévention des inondations (SCHAPI).
+- appui technique au service central d'hydrométéorologie et d’appui à la prévention des inondations (SCHAPI).
 
 ### P 174 « ÉNERGIE ET APRÈS-MINES »
 
@@ -12176,15 +12183,15 @@ Les activités du LCSQA sur la qualité de l’air sont financées par ce progra
 
 Le contrat d’objectifs 2016-2020 de l’INERIS décline l’activité de recherche suivant les cinq objectifs suivants :
 
-– viser l’excellence et la pertinence de la recherche appliquée ;
+- viser l’excellence et la pertinence de la recherche appliquée ;
 
-– développer les connaissances sur la sécurité, l’impact et l’efficacité environnementale des innovations technologiques nécessaires à la transition énergétique et au développement de l’économie circulaire ;
+- développer les connaissances sur la sécurité, l’impact et l’efficacité environnementale des innovations technologiques nécessaires à la transition énergétique et au développement de l’économie circulaire ;
 
-– sécuriser l’innovation en enrichissant, dès les premiers signaux, les connaissances sur les questions émergentes ;
+- sécuriser l’innovation en enrichissant, dès les premiers signaux, les connaissances sur les questions émergentes ;
 
-– analyser et spatialiser les expositions et les risques pour aider à la décision à l’échelle d’un site industriel ou d’un territoire ;
+- analyser et spatialiser les expositions et les risques pour aider à la décision à l’échelle d’un site industriel ou d’un territoire ;
 
-– développer les connaissances sur les propriétés et le comportement des substances et produits dans les organismes et les milieux.
+- développer les connaissances sur les propriétés et le comportement des substances et produits dans les organismes et les milieux.
 
 ### FINANCEMENT DE L’ÉTAT
 
@@ -13214,7 +13221,11 @@ L’ANDRA, créée par l’article 13 de la loi n° 91-1381 du 30 décembre 1991
 
 La première priorité stratégique – conduire la transformation de l’Agence – est à la fois un préalable et un accompagnement pour la réussite des 5 autres :
 
-·         Placer l’environnement et le dialogue avec la société au cœur de notre action ; ·         Réussir Cigéo collectivement ; ·         Confirmer l’excellence industrielle de l’Andra et contribuer à celle de la filière ; ·         Développer, capitaliser et transmettre les connaissances ; ·         Asseoir le modèle d’une agence publique faisant référence et autorité, pour une gestion des déchets sûre et proportionnée aux enjeux.
+- Placer l’environnement et le dialogue avec la société au cœur de notre action ;
+- Réussir Cigéo collectivement ;
+- Confirmer l’excellence industrielle de l’Andra et contribuer à celle de la filière ;
+- Développer, capitaliser et transmettre les connaissances ;
+- Asseoir le modèle d’une agence publique faisant référence et autorité, pour une gestion des déchets sûre et proportionnée aux enjeux.
 
 <!-- p. 395 -->
 <!-- entete-page: PLF 2018 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 395 -->
@@ -16291,18 +16302,22 @@ Autorité administrative indépendante, la CRE concourt au bon fonctionnement de
 
 - les réseaux d’électricité et de gaz, avec pour mission de :
 
-● Garantir le droit d’accès aux réseaux publics d’électricité et aux réseaux et installations de gaz naturel ; ● Veiller au bon fonctionnement et au développement des réseaux et infrastructures d’électricité et de gaz naturel ;
+- Garantir le droit d’accès aux réseaux publics d’électricité et aux réseaux et installations de gaz naturel ;
+- Veiller au bon fonctionnement et au développement des réseaux et infrastructures d’électricité et de gaz naturel ;
 
-● Garantir l’indépendance des gestionnaires de réseaux ; ● Contribuer à la construction du marché intérieur européen de l’électricité et du gaz.
+- Garantir l’indépendance des gestionnaires de réseaux ;
+- Contribuer à la construction du marché intérieur européen de l’électricité et du gaz.
 
 <!-- p. 472 -->
 <!-- entete-page: 472 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - les marchés d’électricité et de gaz avec pour mission de :
 
-● Surveiller les transactions effectuées sur les marchés d’électricité et de gaz naturel et de CO2 ; ● Veiller au bon fonctionnement des marchés de détail ; ● Concourir à la mise en œuvre des dispositifs de soutien à la production d’électricité et à la fourniture d’électricité et de gaz ;
+- Surveiller les transactions effectuées sur les marchés d’électricité et de gaz naturel et de CO2 ;
+- Veiller au bon fonctionnement des marchés de détail ;
+- Concourir à la mise en œuvre des dispositifs de soutien à la production d’électricité et à la fourniture d’électricité et de gaz ;
 
-● Informer l’ensemble des consommateurs.
+- Informer l’ensemble des consommateurs.
 
 Pour 2018, le plafond d’autorisations d’emplois de la CRE s’élève à 151 ETPT (141 A, 8 B et 2 C).
 

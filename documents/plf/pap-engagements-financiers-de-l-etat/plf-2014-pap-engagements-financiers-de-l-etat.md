@@ -525,7 +525,8 @@ Précisions méthodologiques
 
 L’indicateur est suivi conjointement par la direction générale des finances publiques (DGFiP) et l’AFT. En termes techniques, il est construit à partir des annonces d’opérations financières des collectivités territoriales et de leurs établissements publics réalisées par les comptables publics. Ainsi, à J-1 entre 15h et 18h, les comptables sont tenus d’envoyer à la Banque de France les ordres de virement d’un montant unitaire supérieur à 1 M€ qu’ils souhaitent voir exécutés le lendemain et la Banque de France envoie à l’AFT ces informations constitutives d’annonces sous forme de fichiers directement intégrés dans son système informatique de gestion de compte. Les taux d’annonces sont calculés par l’AFT grâce à une méthode combinant une double approche :
 
-– la première se fonde sur les opérations annoncées pour une journée : elle reflète la qualité des annonces de façon agrégée sur une journée pour un département donné. Elle permet de faire ressortir les défauts d’annonce et les erreurs de montant d’annonce d’une journée sur l’autre mais ne permet de rendre compte de leurs impacts sur la gestion de trésorerie de l’AFT que de façon très partielle ; – la deuxième approche se fonde sur le montant des opérations : elle reflète l’impact en trésorerie sur le compte unique du Trésor d’un défaut d’annonce ou de l’annonce d’un montant erroné très éloigné du montant réalisé. Ainsi, un taux est calculé par moyenne simple pour chaque département (première approche), puis celui-ci est pondéré pour la restitution du taux national, figurant ici, afin de mieux rendre compte de la perturbation réelle subie par la trésorerie de l’État (deuxième approche). En définitive, ces deux approches sont complémentaires et permettent de couvrir, pour la première, le point de vue du comptable-annonceur (en mettant en avant plutôt la quantité d’annonces erronées) et, pour la seconde, le point de vue du pilotage du compte unique de l’État par l’AFT (en quantifiant l’impact de ces erreurs sur sa gestion active de trésorerie). Source des données : DGFiP ; Agence France Trésor
+- la première se fonde sur les opérations annoncées pour une journée : elle reflète la qualité des annonces de façon agrégée sur une journée pour un département donné. Elle permet de faire ressortir les défauts d’annonce et les erreurs de montant d’annonce d’une journée sur l’autre mais ne permet de rendre compte de leurs impacts sur la gestion de trésorerie de l’AFT que de façon très partielle ;
+- la deuxième approche se fonde sur le montant des opérations : elle reflète l’impact en trésorerie sur le compte unique du Trésor d’un défaut d’annonce ou de l’annonce d’un montant erroné très éloigné du montant réalisé. Ainsi, un taux est calculé par moyenne simple pour chaque département (première approche), puis celui-ci est pondéré pour la restitution du taux national, figurant ici, afin de mieux rendre compte de la perturbation réelle subie par la trésorerie de l’État (deuxième approche). En définitive, ces deux approches sont complémentaires et permettent de couvrir, pour la première, le point de vue du comptable-annonceur (en mettant en avant plutôt la quantité d’annonces erronées) et, pour la seconde, le point de vue du pilotage du compte unique de l’État par l’AFT (en quantifiant l’impact de ces erreurs sur sa gestion active de trésorerie). Source des données : DGFiP ; Agence France Trésor
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -613,9 +614,15 @@ Précisions méthodologiques
 
 Nombre d’incidents ou infractions au cahier interne de procédures Ce sous-indicateur permet un suivi qualitatif et quantitatif des différents incidents classés selon les trois catégories suivantes :
 
-– non-respect des règles d’habilitation et de délégation ; – dépassement des limites de risques ; – non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes. Notation externe du contrôle interne Cette notation repose sur un regard extérieur et professionnel, celui des auditeurs réalisant chaque année l’audit des opérations de l’agence. Elle vise à vérifier l’adéquation des procédures aux activités de l’agence et aux risques associés en prenant comme référence les dispositions réglementaires en vigueur dans les établissements financiers. Elle porte sur les domaines suivants :
+- non-respect des règles d’habilitation et de délégation ;
+- dépassement des limites de risques ;
+- non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes. Notation externe du contrôle interne Cette notation repose sur un regard extérieur et professionnel, celui des auditeurs réalisant chaque année l’audit des opérations de l’agence. Elle vise à vérifier l’adéquation des procédures aux activités de l’agence et aux risques associés en prenant comme référence les dispositions réglementaires en vigueur dans les établissements financiers. Elle porte sur les domaines suivants :
 
-– système de contrôle des opérations et des procédures internes ; – organisation comptable et traitement de l’information ; – système de mesure des risques et des résultats ; – système de surveillance et de maîtrise des risques ; – système de documentation et d’information. Cette évaluation est retranscrite par une note allant de 1 à 4 :
+- système de contrôle des opérations et des procédures internes ;
+- organisation comptable et traitement de l’information ;
+- système de mesure des risques et des résultats ;
+- système de surveillance et de maîtrise des risques ;
+- système de documentation et d’information. Cette évaluation est retranscrite par une note allant de 1 à 4 :
 
 - note 1 le dispositif existant permet de couvrir de manière satisfaisante les risques identifiés engendrés par les opérations de l’agence ;
 
@@ -1145,7 +1152,9 @@ source : Agence France Trésor
 
 Entre 2013 (révisé) et 2014, la configuration serait un peu différente (voir les graphiques ci-dessus), avec, hors effet « calendaire » résiduel :
 
-– un effet « volume » restant défavorable (+1,3 Md€), concentré sur la dette à moyen et long terme et lié à la progression de l’encours (l’encours des BTF devrait, quant à lui, rester quasiment stable) ; – un effet « taux » toujours favorable (-0,9 Md€), mais moins qu’en 2013, le gain supplémentaire attendu sur la dette à moyen et long terme (impact différé des très faibles taux faciaux des titres créés en 2013, en particulier) étant en partie compensé par la remontée attendue des taux courts ; – un effet « inflation » défavorable (+1,0 Md€), en lien avec le retour attendu de l’inflation à un niveau moins inhabituel que celui de 2013.
+- un effet « volume » restant défavorable (+1,3 Md€), concentré sur la dette à moyen et long terme et lié à la progression de l’encours (l’encours des BTF devrait, quant à lui, rester quasiment stable) ;
+- un effet « taux » toujours favorable (-0,9 Md€), mais moins qu’en 2013, le gain supplémentaire attendu sur la dette à moyen et long terme (impact différé des très faibles taux faciaux des titres créés en 2013, en particulier) étant en partie compensé par la remontée attendue des taux courts ;
+- un effet « inflation » défavorable (+1,0 Md€), en lien avec le retour attendu de l’inflation à un niveau moins inhabituel que celui de 2013.
 
 ### ÉVOLUTION DE L’ENCOURS DE LA DETTE NÉGOCIABLE
 
@@ -3125,9 +3134,7 @@ Les premiers éléments d’information quant à l’exécution de la dépense l
 
 Ainsi :
 
-- le taux de clôture des PEL en 2012 (soit 17,55 %) augmente par rapport aux trois années précédentes, 2011
-
-(16,70 %), 2010 (14,13 %) et 2009 (14,84 %), entraînant de ce fait une légère augmentation en 2012 du montant de primes PEL payées (700,7 M€ contre 669,7 M€ en 2011) ;
+- le taux de clôture des PEL en 2012 (soit 17,55 %) augmente par rapport aux trois années précédentes, 2011 (16,70 %), 2010 (14,13 %) et 2009 (14,84 %), entraînant de ce fait une légère augmentation en 2012 du montant de primes PEL payées (700,7 M€ contre 669,7 M€ en 2011) ;
 
 - l’exécution constatée au 1er semestre 2013 - soit 280,7 M€ - est significativement inférieure au niveau d’exécution pour la même période en 2012 (359,1 M€) enregistrant une baisse d’environ 22 %.
 

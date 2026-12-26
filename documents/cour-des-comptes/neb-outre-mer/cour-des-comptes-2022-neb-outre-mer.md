@@ -614,9 +614,7 @@ Au total, le montant des crédits non consommés en regard des crédits disponib
 
 Cette sous-consommation des AE est soulignée par la direction du budget. Elle porte :
 
-- concernant le P123 (75 M€ soit - 9 %) pour plus de la moitié sur la ligne budgétaire unique
-
-(41 M€), pour 9 M€ sur le fonds de secours (crédits supplémentaires faisant suite à la tempête Fiona non consommés), le Fonds exceptionnel d’investissement (10 M€) et le soutien aux collectivités territoriales (11 M€) ;
+- concernant le P123 (75 M€ soit - 9 %) pour plus de la moitié sur la ligne budgétaire unique (41 M€), pour 9 M€ sur le fonds de secours (crédits supplémentaires faisant suite à la tempête Fiona non consommés), le Fonds exceptionnel d’investissement (10 M€) et le soutien aux collectivités territoriales (11 M€) ;
 
 - concernant le P138 (30 M€) , essentiellement sur le service militaire adapté (28 M€). Selon la DGOM, cette sous-consommation s’explique par l’augmentation des rattachements de fonds de concours qui sont passés de 25,2 M€ au cours de la gestion 2021 à 39,7 M€ en gestion 2022 dont 7,3 M€ rattachés après le 10 décembre qui n'ont pu être engagés dans les temps et avec une augmentation des affectations sur tranches fonctionnelles qui passent de 18 à 31 M€.
 
@@ -1635,11 +1633,7 @@ Les principales évolutions sont les suivantes :
 
 - augmentation du taux du crédit d’impôt « innovation » pour les dépenses exposées dans les exploitations outre-mer (Art 83) ;
 
-- ajustement du régime du crédit d’impôt octroyé au titre des opérations de logement social
-
-(Art 88) - transposition en droit interne de la décision du Conseil européen autorisant la prorogation
-
-du régime de taxation différenciée en matière d’octroi de mer (Art 99) ;
+- ajustement du régime du crédit d’impôt octroyé au titre des opérations de logement social (Art 88) - transposition en droit interne de la décision du Conseil européen autorisant la prorogation du régime de taxation différenciée en matière d’octroi de mer (Art 99) ;
 
 - ajustement du droit de reprise de l’administration dans le cadre des régimes de l’investissement productif et dans le logement social (Art 147).
 

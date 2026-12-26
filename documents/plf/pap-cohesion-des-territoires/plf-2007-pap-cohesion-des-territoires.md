@@ -2079,9 +2079,7 @@ Traditionnellement les aides au logement sont déterminées en deux grandes cat�
 
 ### OBJECTIF 2 : Favoriser l’insertion par le logement des personnes en grande difficulté
 
-- INDICATEUR 2.1 : pourcentage d’assignations en justice conduisant à une décision de justice prononçant l’expulsion - INDICATEUR 2.2 : pourcentage des personnes sortant des centres d’hébergement et de réinsertion sociale
-
-(CHRS) ayant accédé à un logement social
+- INDICATEUR 2.1 : pourcentage d’assignations en justice conduisant à une décision de justice prononçant l’expulsion - INDICATEUR 2.2 : pourcentage des personnes sortant des centres d’hébergement et de réinsertion sociale (CHRS) ayant accédé à un logement social
 
 ### OBJECTIF 3 : Veiller à une bonne information du public dans le domaine du logement
 
@@ -2238,9 +2236,7 @@ Plus de 6 millions de ménages bénéficient aujourd’hui d’une aide personne
 
 -PAP - ou prêts conventionnés/prêts à l’accession sociale - PC/PAS) ;
 
-- en secteur locatif : les logements ou les logements-foyers conventionnés, financés avec des prêts locatifs aidés
-
-(PLA) auxquels ont succédé les prêts locatifs à usage social (PLUS), des prêts locatifs sociaux (PLS) ou des prêts PAP ou PC locatifs, les logements conventionnés à l’occasion de l’attribution de subventions à l’amélioration (prime à l’amélioration des logements à usage locatif et à occupation sociale – PALULOS – ou Agence nationale de l’habitat – ANAH –), ainsi que les logements existants, conventionnés sans travaux, appartenant à des organismes d’habitation à loyer modéré ou des sociétés d’économie mixte ou appartenant à d’autres bailleurs lorsque les logements ont bénéficié avant 1977 des anciennes aides de l’État. Son financement est assuré par des contributions du fonds national des prestations familiales (FNPF), du fonds de financement des prestations sociales agricoles (FFIPSA) ainsi que par une contribution de l’Etat inscrite au présent programme et des cotisations versées par les employeurs. Les aides personnelles au logement sont versées mensuellement aux bénéficiaires par les caisses d'allocations familiales pour le régime général et par les caisses de mutualité sociale agricole pour le régime agricole. Le financement des prestations au titre de 2005 s’est élevé à plus de 14,3 Md€, dont plus de 5,5 Md€ en provenance du budget de l’État. Les tableaux ci-dessous présentent, de façon synthétique, les chiffres-clés concernant les aides personnelles au logement.
+- en secteur locatif : les logements ou les logements-foyers conventionnés, financés avec des prêts locatifs aidés (PLA) auxquels ont succédé les prêts locatifs à usage social (PLUS), des prêts locatifs sociaux (PLS) ou des prêts PAP ou PC locatifs, les logements conventionnés à l’occasion de l’attribution de subventions à l’amélioration (prime à l’amélioration des logements à usage locatif et à occupation sociale – PALULOS – ou Agence nationale de l’habitat – ANAH –), ainsi que les logements existants, conventionnés sans travaux, appartenant à des organismes d’habitation à loyer modéré ou des sociétés d’économie mixte ou appartenant à d’autres bailleurs lorsque les logements ont bénéficié avant 1977 des anciennes aides de l’État. Son financement est assuré par des contributions du fonds national des prestations familiales (FNPF), du fonds de financement des prestations sociales agricoles (FFIPSA) ainsi que par une contribution de l’Etat inscrite au présent programme et des cotisations versées par les employeurs. Les aides personnelles au logement sont versées mensuellement aux bénéficiaires par les caisses d'allocations familiales pour le régime général et par les caisses de mutualité sociale agricole pour le régime agricole. Le financement des prestations au titre de 2005 s’est élevé à plus de 14,3 Md€, dont plus de 5,5 Md€ en provenance du budget de l’État. Les tableaux ci-dessous présentent, de façon synthétique, les chiffres-clés concernant les aides personnelles au logement.
 
 <!-- p. 92 -->
 <!-- entete-page: 92 Aide à l’accès au logement Programme n° 109 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
@@ -2697,9 +2693,7 @@ Outre l’action directe que peut avoir l’administration vis-à-vis de son op�
 
 ### OBJECTIF 1 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues
 
-- INDICATEUR 1.1 : pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue - INDICATEUR 1.2 : pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue - INDICATEUR 1.3 : pourcentage de logements privés à loyers maîtrisés aidés par l’agence nationale de l’habitat
-
-(ANAH) par zones (en zone tendue, moyennement tendue et détendue) - INDICATEUR 1.4 : pourcentage de logements conventionnés sans travaux par zone
+- INDICATEUR 1.1 : pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue - INDICATEUR 1.2 : pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue - INDICATEUR 1.3 : pourcentage de logements privés à loyers maîtrisés aidés par l’agence nationale de l’habitat (ANAH) par zones (en zone tendue, moyennement tendue et détendue) - INDICATEUR 1.4 : pourcentage de logements conventionnés sans travaux par zone
 
 ### OBJECTIF 2 : Mieux répartir les logements sociaux au sein des agglomérations
 

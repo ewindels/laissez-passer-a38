@@ -1263,9 +1263,7 @@ Le montant contractuel initial de 2,8 M€ pour les CPER 2007-2013 concerne deux
 
 Saumur. Cette subvention a été intégralement versée à l’établissement dès 2010 ;
 
-- 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre
-
-(Guadeloupe). Les opérations de restructuration du CREPS ont été reportées de 2012 à 2013 dans l’attente de la signature de la convention prévoyant le versement de la contribution de la région Guadeloupe (par voie de fonds de concours). Cette signature est intervenue le 21 février 2013, ce qui a permis le rattachement du fonds de concours au programme 219 pour un montant de 2,75 M€ (en AE). Le retard pris sur ce programme d'opération explique la réalisation partielle de l'engagement de l'État à fin 2014. Les travaux engagés se poursuivent en 2015. Ils permettront la livraison des hébergements au début de l'année 2015 et de l'unité de restauration début 2016. Les travaux de la salle d'escrime seront engagés en 2015, la livraison devant intervenir en 2016 ou début 2017. SUBVENTIONS AUX OPÉRATEURS
+- 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre (Guadeloupe). Les opérations de restructuration du CREPS ont été reportées de 2012 à 2013 dans l’attente de la signature de la convention prévoyant le versement de la contribution de la région Guadeloupe (par voie de fonds de concours). Cette signature est intervenue le 21 février 2013, ce qui a permis le rattachement du fonds de concours au programme 219 pour un montant de 2,75 M€ (en AE). Le retard pris sur ce programme d'opération explique la réalisation partielle de l'engagement de l'État à fin 2014. Les travaux engagés se poursuivent en 2015. Ils permettront la livraison des hébergements au début de l'année 2015 et de l'unité de restauration début 2016. Les travaux de la salle d'escrime seront engagés en 2015, la livraison devant intervenir en 2016 ou début 2017. SUBVENTIONS AUX OPÉRATEURS
 
 <!-- tableau id=p040-t501 pages=40 unite="(en milliers d’euros)" -->
 | Opérateur(s) financé(s) | AE PLF 2015 | CP PLF 2015 |

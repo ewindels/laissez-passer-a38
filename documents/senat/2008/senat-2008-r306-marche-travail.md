@@ -232,17 +232,17 @@ Le projet de loi est organisé autour de trois dispositifs essentiels, auxquels 
 
 Le projet de loi introduit une nouvelle procédure de rupture conventionnelle du contrat de travail, crée le CDD à objet défini et détermine le régime de la période d’essai.
 
-## • La rupture conventionnelle du contrat de travail
+## La rupture conventionnelle du contrat de travail
 
 L’objectif de cette mesure est de favoriser la rupture du contrat de travail par une négociation à l’amiable, plutôt que d’avoir recours à la procédure de licenciement qui se révèle souvent conflictuelle.
 
 La rupture conventionnelle est rigoureusement encadrée, de manière à garantir la liberté de consentement des parties. Elle est décidée lors d’un ou plusieurs entretiens, au cours desquels le salarié et l’employeur peuvent se faire assister, et donne lieu à la signature d’une convention de rupture, soumise ensuite, pour homologation, à la direction départementale du travail, de l’emploi et de la formation professionnelle (DDTEFP).
 
-## • Le CDD à objet défini
+## Le CDD à objet défini
 
 Ce nouveau type de contrat est conclu pour la réalisation d’un objet précis et arrive à échéance lorsque cet objet est réalisé. D’une durée comprise entre dix-huit et trente-six mois, il ne peut être signé que par des cadres et ingénieurs et à condition qu’un accord de branche ou d’entreprise l’autorise. Ce dispositif est créé, à titre expérimental, pour une période de cinq ans.
 
-## • Le nouveau régime de la période d’essai
+## Le nouveau régime de la période d’essai
 
 Le projet de loi fixe une durée maximale à la période d’essai, variable selon la catégorie d’emploi à laquelle appartient le salarié. Il introduit un délai de prévenance, c’est-à-dire un délai minimum que chacune des parties doit respecter entre le moment où elle annonce son intention de rompre le contrat en cours de période d’essai et le moment où cette rupture devient effective. Enfin, le projet de loi réduit la durée de la période d’essai qui peut être imposée au salarié si celui-ci a déjà effectué un stage dans l’entreprise.
 
@@ -251,7 +251,7 @@ Le projet de loi fixe une durée maximale à la période d’essai, variable sel
 
 ## 2. Deux dispositifs transitoires d’une portée non négligeable
 
-## • La suppression du contrat « nouvelles embauches » (CNE)
+## La suppression du contrat « nouvelles embauches » (CNE)
 
 Créé par voie d’ordonnance en 2005, le CNE présente la particularité de pouvoir être rompu pendant les deux premières années sans que l’employeur ait à énoncer le motif de la rupture. En contrepartie, le salarié bénéficie d’une indemnisation plus élevée et l’employeur verse une somme à l’assurance chômage pour que celle-ci puisse financer des actions d’accompagnement du salarié.
 
@@ -259,7 +259,7 @@ Le CNE a cependant été jugé non conforme à une convention de l’organisatio
 
 Le projet de loi en tire les conséquences en abrogeant le CNE et en requalifiant en CDI de droit commun les CNE en cours au moment de l’application de la loi.
 
-## • La légalisation du portage salarial
+## La légalisation du portage salarial
 
 Le portage, qui organise une relation triangulaire entre une entreprise de portage, une personne portée et une entreprise cliente, se révèle intéressant pour organiser des transitions entre le statut de salarié et celui de travailleur indépendant ou pour répondre aux besoins de seniors en fin de carrière, mais sa légalité est souvent contestée. Le projet de loi propose de le légaliser en le définissant dans le code du travail et en renvoyant à une négociation de branche le soin de l’organiser.
 
@@ -414,7 +414,7 @@ Article 2 (art. L. 1221-19 à L. 1221-25 nouveaux du code du travail)
 
 ## I - Le dispositif proposé
 
-##  Le droit en vigueur
+## Le droit en vigueur
 
 La période d’essai, qui s’effectue au commencement de l’exécution du contrat de travail, a pour objet de permettre aux parties de vérifier que le contrat de travail qu’elles viennent de signer leur convient : pour l’employeur, il s’agit d’évaluer l’aptitude professionnelle du salarié ; pour le salarié, il s’agit d’apprécier si la tâche qui lui est confiée et les conditions de travail dont il bénéficie le satisfont. L’essai ne se présume pas et doit donc être expressément prévu, soit par le contrat de travail lui-même, soit par la convention collective.
 
@@ -427,7 +427,7 @@ Pour les CDD, le code du travail limite la durée de la période d’essai : ell
 
 Pendant la période d’essai, chacune des parties a la faculté de rompre à tout moment le contrat de travail, sans formalisme. Le droit du licenciement ne s’applique pas et l’employeur n’a donc pas à fournir de motif s’il prend l’initiative de la rupture. Le respect d’un délai de préavis ne peut non plus être exigé. Le juge contrôle seulement que la rupture du préavis n’est ni discriminatoire ni abusive.
 
-##  Les stipulations de l’accord des partenaires sociaux
+## Les stipulations de l’accord des partenaires sociaux
 
 Les partenaires sociaux ont souhaité harmoniser les pratiques en la matière en fixant, au niveau interprofessionnel, une durée maximale de la période d’essai. Tel est l’objet de l’article 4 de l’ANI.
 
@@ -451,7 +451,7 @@ Ils ont ensuite souhaité que l’employeur respecte un délai de prévenance da
 
 Le salarié qui décide de mettre fin à l’essai est tenu, pour sa part, de respecter un délai de prévenance de quarante-huit heures.
 
-##  Les dispositions du projet de loi
+## Les dispositions du projet de loi
 
 Le paragraphe I de cet article propose d’introduire dans le chapitre du code du travail consacré à la « formation et à l’exécution du contrat de travail » une nouvelle section relative à la période d’essai, comportant sept articles.
 
@@ -915,7 +915,7 @@ Article 8 (art. L. 1251-60 nouveau et L. 8241-1 du code du travail)
 
 ## I - Le dispositif proposé
 
-##  Qu’est-ce que le portage salarial ?
+## Qu’est-ce que le portage salarial ?
 
 Le portage salarial est une nouvelle forme d’emploi, apparue en France il y a une vingtaine d’années, qui tente de concilier les avantages du travail indépendant avec ceux du salariat.
 
@@ -948,7 +948,7 @@ Sa légalité est souvent contestée devant les tribunaux, généralement pour l
 
 Récusant l’idée selon laquelle le portage serait une simple technique de fraude, ses promoteurs estiment, au contraire, qu’il constitue une forme innovante d’organisation du travail, favorisant le retour des chômeurs vers l’emploi, notamment pour les plus âgés3, et facilitant les transitions entre le salariat et le statut d’entrepreneur.
 
-##  Les stipulations de l’ANI
+## Les stipulations de l’ANI
 
 Conscients que l’activité de portage est souvent considérée « comme entachée d’illégalité », mais estimant qu’elle répond à un « besoin social », les partenaires sociaux ont souhaité, à l’article 19 de l’ANI, « sécuriser la situation des portés ainsi que la relation de prestation de service ». Ils décrivent le portage salarial comme « une relation triangulaire entre une société de portage, une personne, le porté, et une entreprise cliente ».
 
@@ -959,7 +959,7 @@ Conscients que l’activité de portage est souvent considérée « comme entach
 
 Pour ce faire, ils ont prévu de confier à la branche du travail temporaire le soin d’organiser, par accord collectif étendu, le portage salarial, en garantissant au porté le régime du salariat et la rémunération de sa prestation chez le client ainsi que de son apport de clientèle. La durée du contrat de portage ne devra pas excéder trois ans.
 
-##  Les dispositions du projet de loi
+## Les dispositions du projet de loi
 
 L’article 8 du projet de loi reprend, avec quelques adaptations, les dispositions principales de l’article 19 de l’ANI.
 

@@ -85,11 +85,9 @@ Références N° d’affaire / NOVA : 25-TV-0148
 
 Ce rapport analyse les grandes tendances de la consommation d’espaces naturels agricoles et forestiers (ENAF), ainsi que les éléments de contexte permettant de mieux comprendre le phénomène pour identifier des leviers d’action. Il présente des méthodes et indicateurs permettant aux acteurs d’analyser la consommation d’ENAF à l’échelle de leur territoire tout en le resituant dans le cadre national sur la période 2011-2025 (soit au sens des fichiers fonciers, du 1er janvier 2011 au 1er janvier 2025) en distinguant les périodes 2011-2021 et 2021-2025. Le rapport met en évidence les points-clés suivants sur la période 2011-2025 :
 
-▸ La consommation d’ENAF est tendanciellement en baisse au niveau national depuis 2011 ▸ L'année 2024 constitue le niveau calculé le plus bas jamais atteint depuis 2011 avec 15 119 ha d'ENAF consommés sur le territoire national ▸ Sur la période 2011-2021, près de 3% des communes ont consommé moins de 2500 m2 par an et près de 10% ont consommé plus de 2 ha par an ▸ Sur la période 2021-2025, près de 14% des communes ont consommé moins de 2500 m2 par an et moins de 8% ont consommé plus de 2 ha par an ▸ Le phénomène reste très concentré sur toute la période 2011-2025 : 30% des communes ont contribué à 80% de la consommation d’ENAF nationale et ont consommé en moyenne 1.64 ha/an chacune depuis 2011. ▸ La contribution à la consommation d’ENAF nationale des communes où la tension immobilière
+- La consommation d’ENAF est tendanciellement en baisse au niveau national depuis 2011 ▸ L'année 2024 constitue le niveau calculé le plus bas jamais atteint depuis 2011 avec 15 119 ha d'ENAF consommés sur le territoire national ▸ Sur la période 2011-2021, près de 3% des communes ont consommé moins de 2500 m2 par an et près de 10% ont consommé plus de 2 ha par an ▸ Sur la période 2021-2025, près de 14% des communes ont consommé moins de 2500 m2 par an et moins de 8% ont consommé plus de 2 ha par an ▸ Le phénomène reste très concentré sur toute la période 2011-2025 : 30% des communes ont contribué à 80% de la consommation d’ENAF nationale et ont consommé en moyenne 1.64 ha/an chacune depuis 2011. ▸ La contribution à la consommation d’ENAF nationale des communes où la tension immobilière est faible (en zone C au sens du zonage ABC2 au 1er septembre 2025) a représenté :
 
-est faible (en zone C au sens du zonage ABC2 au 1er septembre 2025) a représenté :
-
-▸ 58 % sur la période 2011-2021 (62% de la consommation d’ENAF à usage d'habitat) ▸ 60% sur la période 2021-2025 (63% de la consommation d’ENAF à usage d'habitat) ▸ Les communes rurales, dites "de densité faible" dans la grille communale de densité de l'Insee3,
+- 58 % sur la période 2011-2021 (62% de la consommation d’ENAF à usage d'habitat) ▸ 60% sur la période 2021-2025 (63% de la consommation d’ENAF à usage d'habitat) ▸ Les communes rurales, dites "de densité faible" dans la grille communale de densité de l'Insee3,
 
 <!-- tableau id=p004-t437 pages=4 -->
 représentent 88% des communes françaises en nombre ; elles contribuent à 65% de la consommation d’ENAF nationale sur 2011-2021 et 68% sur 2021-2025 5 à 10 mots clés à retenir de l’étude
@@ -162,15 +160,11 @@ Depuis novembre 2023, le Portail de l’Artificialisation est inscrit dans le co
 
 Le dispositif de mesure national met à disposition des données de référence et se déroule en deux temps :
 
-▸ Pour la période 2021-2031, on raisonne en « consommation d’ENAF », entendue comme « la création ou l'extension effective d'espaces urbanisés sur le territoire concerné » (article 194 de la loi Climat et résilience). Au niveau national, elle est mesurée par les Fichiers fonciers. Le présent rapport traite uniquement de ces données. ▸ A partir de 2031, on raisonnera en « artificialisation nette des sols », définie comme « le solde
-
-de l'artificialisation et de la renaturation des sols constatées sur un périmètre et sur une période donnée. » (Article L.101-2-1 du code de l’urbanisme). Au niveau national, elle est mesurée par l’occupation des sols à grande échelle (OCS GE) dont la production est terminée sur l’ensemble du territoire national depuis septembre 2025, pour deux millésimes ayant 3 ans d’écart.
+- Pour la période 2021-2031, on raisonne en « consommation d’ENAF », entendue comme « la création ou l'extension effective d'espaces urbanisés sur le territoire concerné » (article 194 de la loi Climat et résilience). Au niveau national, elle est mesurée par les Fichiers fonciers. Le présent rapport traite uniquement de ces données. ▸ A partir de 2031, on raisonnera en « artificialisation nette des sols », définie comme « le solde de l'artificialisation et de la renaturation des sols constatées sur un périmètre et sur une période donnée. » (Article L.101-2-1 du code de l’urbanisme). Au niveau national, elle est mesurée par l’occupation des sols à grande échelle (OCS GE) dont la production est terminée sur l’ensemble du territoire national depuis septembre 2025, pour deux millésimes ayant 3 ans d’écart.
 
 L’objectif de ce rapport est à la fois :
 
-▸ D’analyser les grandes tendances de la consommation d’ENAF depuis 2011, ainsi que les éléments de contexte permettant de mieux comprendre le phénomène. ▸ De présenter des méthodes et indicateurs permettant aux acteurs d’analyser leur territoire à une
-
-maille locale.
+- D’analyser les grandes tendances de la consommation d’ENAF depuis 2011, ainsi que les éléments de contexte permettant de mieux comprendre le phénomène. ▸ De présenter des méthodes et indicateurs permettant aux acteurs d’analyser leur territoire à une maille locale.
 
 Ce rapport couvre la période entre le 1er janvier 2011 et le 1er janvier 2025.
 
@@ -197,9 +191,7 @@ Ainsi, ce rapport a pour objectif de mettre en avant des tendances, qui devront,
 
 En 2026, le dispositif de production et de diffusion des données nationales de consommation d’ENAF se renforce pour répondre à une évolution des usages. La méthode de calcul mise en place en 2019 reste basée sur l’exploitation des fichiers fonciers mais comporte désormais des ajustements en fin de chaîne de traitement. Ces ajustements sont :
 
-▸ La neutralisation des consommations d’ENAF détectées sur les parcelles dont l’année de construction du local le plus ancien est antérieur à 2011 ▸ La neutralisation des consommations d’ENAF détectées dont la parcelle est encore déclarée à la Politique Agricole Commune -PAC- en 2025 ▸ La neutralisation de la consommation d’ENAF des parcelles contenant des installations photovoltaïques au sol ou agrivoltaïques exemptées du décompte (décret n°2023-1408 du 29 décembre 2023 - périmètres des installations photovoltaïques susceptibles d’exemption issus des données IGN et déclarées par les porteurs de projets sur « Démarches Numériques »), ▸ La neutralisation des consommations d’ENAF isolées de moins de 50m2 ▸ La redistribution temporelle de certaines consommations d’ENAF en exploitant l’année de construction du local le plus ancien et la date de sortie de la déclaration PAC ▸ Un contrôle manuel par analyse de photographies aériennes des consommations d’ENAF de
-
-plus de 5 ha (contre 10ha auparavant).
+- La neutralisation des consommations d’ENAF détectées sur les parcelles dont l’année de construction du local le plus ancien est antérieur à 2011 ▸ La neutralisation des consommations d’ENAF détectées dont la parcelle est encore déclarée à la Politique Agricole Commune -PAC- en 2025 ▸ La neutralisation de la consommation d’ENAF des parcelles contenant des installations photovoltaïques au sol ou agrivoltaïques exemptées du décompte (décret n°2023-1408 du 29 décembre 2023 - périmètres des installations photovoltaïques susceptibles d’exemption issus des données IGN et déclarées par les porteurs de projets sur « Démarches Numériques »), ▸ La neutralisation des consommations d’ENAF isolées de moins de 50m2 ▸ La redistribution temporelle de certaines consommations d’ENAF en exploitant l’année de construction du local le plus ancien et la date de sortie de la déclaration PAC ▸ Un contrôle manuel par analyse de photographies aériennes des consommations d’ENAF de plus de 5 ha (contre 10ha auparavant).
 
 Ces traitements sont appliqués sur toute la période depuis 2011 et renforcent la qualité tout en préservant les séries statistiques, ce qui modifie à la marge les résultats diffusés les années antérieures. Les données de la période 2011-2025 remplacent ainsi l’intégralité des données de la période 2011-2024 calculées l’année précédente.
 
@@ -278,9 +270,7 @@ Figure 5 Evolution du rapport m² de surface de plancher commencées / m² d’E
 
 À ce jour, il est cependant difficile d’évaluer de manière plus précise l’efficacité de la construction, et notamment de différencier ses deux composantes (renouvellement urbain et densité). Deux études ont été réalisées sur ce thème :
 
-▸ La première, au niveau national, rappelle notamment que 51 % de la consommation d’ENAF liée à l’habitat est portée par des opérations de moins de 8 logements par hectare7. ▸ La deuxième étude, réalisée sur la région Hauts-de-France, mesure la contribution du
-
-logement social à la consommation d’ENAF et observe que 33,6% des constructions sont réalisées en auto-promotion (opération d’un unique logement), avec des densités souvent inférieures aux opérations de 2 logements ou plus8.
+- La première, au niveau national, rappelle notamment que 51 % de la consommation d’ENAF liée à l’habitat est portée par des opérations de moins de 8 logements par hectare7. ▸ La deuxième étude, réalisée sur la région Hauts-de-France, mesure la contribution du logement social à la consommation d’ENAF et observe que 33,6% des constructions sont réalisées en auto-promotion (opération d’un unique logement), avec des densités souvent inférieures aux opérations de 2 logements ou plus8.
 
 [^7]: 7 Cerema, La densité de logement dans les opérations d’aménagement en extension urbaine - Cadrage méthodologique et données nationales, juin 2022, https://artificialisation.developpement-durable.gouv.fr
 
@@ -391,7 +381,7 @@ Il est intéressant d’observer la consommation d’ENAF d’un territoire au r
 
 Il est possible de réaliser plusieurs comparaisons entre :
 
-▸ La consommation d’ENAF totale et l’évolution de la population c’est-à-dire le nombre de m² d’ENAF consommés pour un habitant supplémentaire. Une commune qui avait 1 000 habitants en 2011, 1 200 habitants en 2026 et a consommé 2 ha sur la période aura donc consommé 100 m² d’espaces par habitant supplémentaire. ▸ La consommation d’ENAF due à l’habitat et l’évolution du nombre de ménages c’est à dire le nombre de m² d’ENAF dédiés à l’habitat par ménage supplémentaire : on ne considère dans ce cas que la consommation d’ENAF à usage d’habitat. ▸ La consommation d’ENAF totale et l’évolution des ménages et emplois, c’est-à-dire le nombre
+- La consommation d’ENAF totale et l’évolution de la population c’est-à-dire le nombre de m² d’ENAF consommés pour un habitant supplémentaire. Une commune qui avait 1 000 habitants en 2011, 1 200 habitants en 2026 et a consommé 2 ha sur la période aura donc consommé 100 m² d’espaces par habitant supplémentaire. ▸ La consommation d’ENAF due à l’habitat et l’évolution du nombre de ménages c’est à dire le nombre de m² d’ENAF dédiés à l’habitat par ménage supplémentaire : on ne considère dans ce cas que la consommation d’ENAF à usage d’habitat. ▸ La consommation d’ENAF totale et l’évolution des ménages et emplois, c’est-à-dire le nombre
 
 ##### de m2 d’ENAF consommés par ménage + emploi supplémentaire.
 
@@ -477,7 +467,9 @@ Figure 18 : Nombre de nouveaux ménages et emplois entre 2011 et 2022 par hectar
 
 L’un des facteurs de la consommation d’ENAF est la périurbanisation, c’est à dire l’augmentation des ENAF consommées en périphérie des villes. On peut ainsi comparer la consommation d’ENAF :
 
-▸ Entre les communes urbaines et rurales en utilisant les zonages INSEE par grille de densité ; ▸ Selon la place des communes dans l’aire d’attraction des villes définie par l’INSEE ; ▸ Selon le zonage ABC lié au logement. ▸ Selon l’appartenance des communes au zonage montagne ou littoral
+- Entre les communes urbaines et rurales en utilisant les zonages INSEE par grille de densité ;
+- Selon la place des communes dans l’aire d’attraction des villes définie par l’INSEE ;
+- Selon le zonage ABC lié au logement. ▸ Selon l’appartenance des communes au zonage montagne ou littoral
 
 Il s’agira ici, pour chaque catégorie, de classer chaque commune selon une typologie adaptée, puis de les comparer.
 
@@ -683,7 +675,8 @@ Elles contribuent cependant à 14% de la consommation d’ENAF nationale, pour u
 
 Le zonage « ABC » lié au logement donne une lecture de la consommation d’ENAF basée sur la tension sur le marché du logement. Ce zonage développé par le ministère en charge du logement16 classe chaque commune selon la typologie suivante :
 
-▸ Zone A : agglomération de Paris (hors zone Abis), la Côte d’Azur, la partie française de l’agglomération genevoise, certaines agglomérations ou communes où les loyers et les prix des logements sont très élevés ; ▸ Zone Abis : comprend Paris et 75 communes des Yvelines, des Hauts de-Seine, de Seine-Saint-
+- Zone A : agglomération de Paris (hors zone Abis), la Côte d’Azur, la partie française de l’agglomération genevoise, certaines agglomérations ou communes où les loyers et les prix des logements sont très élevés ;
+- Zone Abis : comprend Paris et 75 communes des Yvelines, des Hauts de-Seine, de Seine-Saint-
 
 Denis, du Val-de-Marne et du Val-d’Oise ; ▸ Zone B1 : comprend certaines grandes agglomérations et certaines communes où les loyers et le prix des logements sont élevés, une partie de la grande couronne parisienne non située en zone Abis ou A, les départements d’Outre-Mer ; ▸ Zone B2 : villes-centres de certaines grandes agglomérations, grande couronne autour de Paris non située en zones Abis, A et B1, certaines communes où les loyers et les prix des logements sont assez élevés, communes de Corse non situées en zones A ou B1 ; ▸ Zone C : reste du territoire.
 

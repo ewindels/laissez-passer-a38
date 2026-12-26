@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1487,14 +1493,14 @@ Le travail d’apurement des stocks effectué périodiquement dans les DOM perme
 
 ### B – Autres mesures de soutien aux entreprises
 
-### ● Aide à la rénovation hôtelière CP = 541 660 €
+### Aide à la rénovation hôtelière CP = 541 660 €
 
 L'article 103 de la loi de finances pour 2015 a supprimé cette aide et aucune dotation n’a été inscrite sur cette ligne en LFI 2018. Le financement des opérations restant à couvrir a été réalisé à partir des crédits obtenus en reports. 2018 constitue la dernière année de versement de CP sur ce dispositif, avec notamment le règlement du solde des travaux de rénovation du Beach Plaza à Marigot (Saint-Martin), dont les travaux et de facto le calendrier d'exécution de CP avaient été retardés en raison du passage de l'ouragan particulièrement destructeur IRMA en 2017.
 
 <!-- p. 49 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 49 -->
 
-### ● Développement à l'export AE = 775 000 € CP = 754 729 €
+### Développement à l'export AE = 775 000 € CP = 754 729 €
 
 Dans la continuité des démarches partenariales entreprises avec Business France depuis une dizaine d’années, l e ministère des outre-mer a missionné cette agence afin de soutenir l’accompagnement à l’international des entreprises des DOM et de Saint-Pierre-et-Miquelon, avec pour objectifs une progression du nombre, comme du chiffre d’affaires, des TPE/PME exportatrices et de faire connaître l’attractivité des territoires d’ultramarins vis-à-vis des investisseurs étrangers créateurs d’emplois. Les différentes actions organisées et coordonnées à ce titre par Business France en 2018 ont ainsi permis aux entreprises ultra-marines de participer:
 
@@ -1510,7 +1516,7 @@ Dans la continuité des démarches partenariales entreprises avec Business Franc
 
 754 729 € de CP ont été versés afin de financer l’ensemble des dépenses réalisées au titre de ces actions, inscrites aux conventions 2017 et 2018, dont 173 479,04 € pour solder l’exercice 2017. Dans le prolongement des actions avec Business France, le ministère des outre-mer a souhaité réaffirmer son soutien au développement à l’export des entreprises d’outre-mer par la signature d’une nouvelle convention. Au regard des résultats que procure ce partenariat, en fin de gestion 2018, 775 000 €  ont été mobilisés à ce titre en AE afin de poursuivre  les actions menées et un premier versement, tel que prévu conventionnellement a été effectué pour 387 500 €.
 
-### ● Soutien financier en faveur de l'innovation CP = 12 500 €
+### Soutien financier en faveur de l'innovation CP = 12 500 €
 
 Dans le cadre du lancement par le Gouvernement de la 3ème vague du programme d'investissements d'avenir (PIA3), un dispositif de soutien à l'innovation a été initié en 2017 à titre expérimental à la Martinique et La Réunion, afin d’en assurer l'accompagnement. Il s'agit notamment, en lien avec un cabinet spécialisé de réaliser dans un premier temps un diagnostic territorial de l'innovation (identifier les filières à soutenir, les acteurs clés…) puis de favoriser l'émergence de projets susceptibles d'être soutenus. 12 500 € ont été versés en 2018 pour solder cette opération en Martinique
 
@@ -1520,7 +1526,7 @@ AE = 54 229 € CP = 703 524 €
 
 ### C – Autres mesures de soutien aux entreprises
 
-### ● Économie sociale et solidaire (E.S.S.) AE = 3 407 € CP = 623 524 €
+- Économie sociale et solidaire (E.S.S.) AE = 3 407 € CP = 623 524 €
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
@@ -1531,7 +1537,7 @@ Au titre des projets soutenus et engagés en 2016, 82 736,41  € en CP ont ét�
 
 L’exercice 2019 devrait permettre de solder l’intégralité des restes à payer.
 
-### ● Appui à la création de micro-entreprises AE = 50 822 € CP = 80 000 €
+- Appui à la création de micro-entreprises AE = 50 822 € CP = 80 000 €
 
 Le micro-crédit remplit une fonction économique importante dans le développement local des territoires. Afin de favoriser l’initiative économique outre-mer, l’État a confié à l’ADIE (association pour le droit à l’initiative économique), opérateur de microcrédit, des missions de soutien et d’accompagnement en faveur des porteurs de micro-projets, généralement exclus du marché du travail et du système bancaire, dans leur projet de création d’entreprise.
 
@@ -4856,7 +4862,8 @@ En 2018, l’activité en PSP-B est en progression par rapport à 2017. Le nombr
 
 L’absence de prêts bonifiés classiques en Guadeloupe est liée à 2 facteurs :
 
-✔ les finances des collectivités locales restent globalement fragilisées sur le territoire, ce qui dégrade leurs capacités d’emprunt à moyen/long terme, donc le recours aux produits de l’AFD ; ✔ pour les grandes collectivités, PSP-Vert et PSP-B n’étaient pas cumulables sur un même projet en 2018, à des fins de maîtrise de la consommation de bonification. Les PSP-Vert ont ainsi été privilégiés en Guadeloupe (cf infra partie 2/).
+- les finances des collectivités locales restent globalement fragilisées sur le territoire, ce qui dégrade leurs capacités d’emprunt à moyen/long terme, donc le recours aux produits de l’AFD ;
+- pour les grandes collectivités, PSP-Vert et PSP-B n’étaient pas cumulables sur un même projet en 2018, à des fins de maîtrise de la consommation de bonification. Les PSP-Vert ont ainsi été privilégiés en Guadeloupe (cf infra partie 2/).
 
 En Guyane, en 2018, la situation financière des collectivités locales demeure fragile, et peu compatible avec un endettement soutenable. Compte tenu de cette situation, l’AFD n’a pas pu octroyer de financements bonifiés. De plus, les besoins d’emprunt des collectivités locales sont atténués par le fort subventionnement de l’investissement public (plan d’urgence en faveur de la Guyane, effort marqué sur la programmation des PO européens en 2018). L’activité de l’agence s’est ainsi focalisée sur le préfinancement de subventions européennes et d’État (10 octrois sur 12 au total), crédits à faible profil de risque, car causés.
 
@@ -4934,7 +4941,8 @@ Un peu plus de 60% des projets financés en PSP-Vert ont porté sur des investis
 
 A fin 2018, l’enveloppe de subvention de 2,5 M€ a été mobilisée :
 
-✔ pour le financement d’une unité de projet auprès du SIEAM, et la réalisation de formations et d’études ayant vocation à améliorer la performance des services (contrat COGITE, 2,2 M€) ; ✔ pour le financement d’une étude tarifaire, qui sera lancée courant 2019 (0,2-0,3 M€).
+- pour le financement d’une unité de projet auprès du SIEAM, et la réalisation de formations et d’études ayant vocation à améliorer la performance des services (contrat COGITE, 2,2 M€) ;
+- pour le financement d’une étude tarifaire, qui sera lancée courant 2019 (0,2-0,3 M€).
 
 L’appui au SIEAM devrait se prolonger jusqu'à mai 2020 pour permettre de couvrir des besoins (identifiés dans le contrat projet AFD), qui sont à la fois lourds financièrement et incontournables pour l'amélioration de la gestion (formations) et de la santé financière du SIEAM (politique raccordement branchement), ou permettre la mise en place d'une délégation de service public (DSP) en faveur de l’assainissement (étude connaissance patrimoniale). Un complément au financement sera nécessaire, en 2019 et 2020, pour pérenniser les effets de l’appui engagé jusqu’en 2020 et au-delà.
 

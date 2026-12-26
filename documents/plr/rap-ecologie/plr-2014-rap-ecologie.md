@@ -10775,7 +10775,13 @@ D’autre part, la stratégie repose sur une série de plans d’actions gouvern
 
 Les principales actions qui en découlent, visent à :
 
-– améliorer la connaissance des risques sur le territoire français par des études confiées à des organismes publics ou privés ; – mettre en place les moyens de suivi et de surveillance des phénomènes naturels dangereux pour les activités humaines ; – assurer et promouvoir l’information du public, contribuer à l’éducation aux risques ; – déterminer des principes d’aménagement intégrant les risques et les faire appliquer dans le cadre des plans de prévention des risques naturels (PPRN) ; – promouvoir les actions de réduction de la vulnérabilité en identifiant et hiérarchisant les territoires exposés et les outils pour y parvenir ; – développer la prévision des inondations ; – consolider la sécurité des ouvrages hydrauliques.
+- améliorer la connaissance des risques sur le territoire français par des études confiées à des organismes publics ou privés ;
+- mettre en place les moyens de suivi et de surveillance des phénomènes naturels dangereux pour les activités humaines ;
+- assurer et promouvoir l’information du public, contribuer à l’éducation aux risques ;
+- déterminer des principes d’aménagement intégrant les risques et les faire appliquer dans le cadre des plans de prévention des risques naturels (PPRN) ;
+- promouvoir les actions de réduction de la vulnérabilité en identifiant et hiérarchisant les territoires exposés et les outils pour y parvenir ;
+- développer la prévision des inondations ;
+- consolider la sécurité des ouvrages hydrauliques.
 
 En 2014, ces actions ont été déclinées de façon opérationnelle notamment par la poursuite de la réalisation des plans de prévention des risques naturels (au 31 décembre 2014, 10 406 communes étaient couvertes par un PPRN approuvé et plus de 3 000 communes supplémentaires étaient dotées d’un PPRN prescrit), la poursuite du dispositif de labellisation des programmes d’action de prévention des inondations (8 PAPI complets et 6 PAPI d’intention labellisés en 2014) et du Plan Submersions Marines, ainsi que les volets inondation des cinq plans grands fleuves en collaboration avec les collectivités territoriales.
 
@@ -10795,9 +10801,9 @@ Les résultats enregistrés en 2014 s’inscrivent pour l’ASN dans un contexte
 
 L’État a pris les mesures nécessaires pour assurer la gestion du risque résiduel pour la sécurité des personnes et des biens et la protection de l’environnement sur les anciens sites miniers dont les exploitants ont disparu. Basée sur le triptyque « anticipation, prévention et traitement », l’action de l’État s’appuie sur :
 
-– GEODERIS, groupement d’intérêt public (GIP), qui évalue les aléas induits par la présence des anciennes exploitations minières ;
+- GEODERIS, groupement d’intérêt public (GIP), qui évalue les aléas induits par la présence des anciennes exploitations minières ;
 
-– le département de prévention et de sécurité minière (DPSM), département dédié créé au sein du Bureau de recherches géologiques et minières (BRGM). Il assure la maîtrise d’ouvrage déléguée des travaux de mise en sécurité sur d’anciens sites miniers et la surveillance et l’entretien des installations de sécurité dont le fonctionnement doit être poursuivi pour prévenir les risques de mouvements de terrains, d’inondations ou d’émanation de gaz de mine. Plus de 150 installations sont gérées par le DPSM.
+- le département de prévention et de sécurité minière (DPSM), département dédié créé au sein du Bureau de recherches géologiques et minières (BRGM). Il assure la maîtrise d’ouvrage déléguée des travaux de mise en sécurité sur d’anciens sites miniers et la surveillance et l’entretien des installations de sécurité dont le fonctionnement doit être poursuivi pour prévenir les risques de mouvements de terrains, d’inondations ou d’émanation de gaz de mine. Plus de 150 installations sont gérées par le DPSM.
 
 <!-- p. 297 -->
 <!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Prévention des risques Programme n° 181 297 -->
@@ -11665,7 +11671,7 @@ Pour 2014, un rattachement de 22 627 755,72€ en CP a été effectué. Les AE r
 
 Les reports 2013 sur 2014 se sont élevés à 0,65 M€ en AE et CP. Les rattachements 2014 sont de 0,47 M€ en AE et CP. Au titre de l’année 2014, 1,08 M€ en AE et CP ont été consommés.
 
-– Attribution de produits : Rémunération de prestations fournies par l’autorité de sûreté nucléaire : L’ASN signe chaque année une convention de coopération avec la Polynésie Française. Les expertises que l’ASN réalise dans ce cadre sont remboursées par la Polynésie Française.
+- Attribution de produits : Rémunération de prestations fournies par l’autorité de sûreté nucléaire : L’ASN signe chaque année une convention de coopération avec la Polynésie Française. Les expertises que l’ASN réalise dans ce cadre sont remboursées par la Polynésie Française.
 
 La totalité des crédits (0,082 M€ en AE/CP) rattachés en 2013 au titre de ce fonds de concours ayant été consommée en 2013, pas de report 2013 sur 2014. Les rattachements 2014 sont de 0,106 M€ en AE et CP. Au titre de l’année 2014, 0,56 M€ en AE et CP ont été consommés.
 
@@ -11770,7 +11776,9 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 
 En 2014, la structuration des emplois de l’ASN s’établit de la manière suivante :
 
-– 82,9 % d’agents de catégorie A ; – 8,8 % d’agents de catégorie B ; – 8,3 % d’agents de catégorie C. Cette structuration des emplois est globalement conforme aux prévisions présentées dans le cadre du PAP 2014, notamment en ce qui concerne la catégorie A. Au 31 décembre 2014, l’ASN employait, hors salariés mis à disposition, 369 agents physiques (dont 183 au sein des services centraux, 181 au sein des onze divisions territoriales et 5 en service à l’étranger).
+- 82,9 % d’agents de catégorie A ;
+- 8,8 % d’agents de catégorie B ;
+- 8,3 % d’agents de catégorie C. Cette structuration des emplois est globalement conforme aux prévisions présentées dans le cadre du PAP 2014, notamment en ce qui concerne la catégorie A. Au 31 décembre 2014, l’ASN employait, hors salariés mis à disposition, 369 agents physiques (dont 183 au sein des services centraux, 181 au sein des onze divisions territoriales et 5 en service à l’étranger).
 
 ### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
@@ -11911,7 +11919,7 @@ Les ETPT se répartissent selon la classification de la Fonction publique de la 
 
 - catégorie A : 1 434ETPT – catégorie B : 1 364ETPT
 
-– catégorie C : 583 ETPT –
+- catégorie C : 583 ETPT –
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -12701,7 +12709,7 @@ Après le retraitement des erreurs d’imputations constatées, le montant total
 
 Les crédits d’intervention de l’ASN permettent de financer les actions d’information du public conduites par les commissions locales d’information (CLI) ainsi que par l’association nationale des commissions locales d’information (ANCLI) et les subventions versées à d’autres organismes. En effet, l’article L. 125-17 du Code de l’environnement prévoit la création de CLI auprès des installations nucléaires de base (INB). Ces commissions sont chargées d’une mission générale de suivi, d’information et de concertation en matière de sûreté nucléaire, de radioprotection et d’impact des installations qui les concernent sur les personnes et l’environnement. Elles sont amenées à effectuer des études et expertises. Par ailleurs, l’article L. 125-32 du Code de l’environnement prévoit que les ressources de la fédération des commissions locales d’information que constitue l’ANCLI proviennent notamment de subventions versées par l’État. En 2014, le montant des subventions versées (1,28 M€ en AE et 1,31 M€ en CP) se répartit en :
 
-– 0,91 M€ au titre des CLI  et de l’ANCLI ; _ 0,37 M€ en AE et 0,40 M€ en CP au titre des expertises externes et autres subventions dont 1 500 € au titre des crédits d’initiative parlementaire (association Espoir à Tchernobyl).
+- 0,91 M€ au titre des CLI et de l’ANCLI ; _ 0,37 M€ en AE et 0,40 M€ en CP au titre des expertises externes et autres subventions dont 1 500 € au titre des crédits d’initiative parlementaire (association Espoir à Tchernobyl).
 
 <!-- p. 344 -->
 <!-- entete-page: 344 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
@@ -15451,9 +15459,7 @@ Ces dépenses d’investissement ont été réalisées dans le cadre de la surve
 
 - par le LCSQA qui s’est appuyé sur le Laboratoire national de métrologie et d’essais (LNE) (AE = CP = 108 000 €). Elles ont pour objet de constituer une base de données permettant d’améliorer la qualité des mesures au sein des AASQA. Cela passe par l’acquisition d’équipements pour assurer un bon niveau de performance métrologique pour les étalons de référence nationaux (dans le cadre du raccordement des étalons des AASQA),
 
-– avec l'attribution d'une subvention à l’INERIS (AE = CP = 150 000 €) pour le programme de travail pour la maintenance évolutive de l’Inventaire National Spatialisé des émissions de polluants atmosphériques au titre de l’année 2014.
-
-–
+- avec l'attribution d'une subvention à l’INERIS (AE = CP = 150 000 €) pour le programme de travail pour la maintenance évolutive de l’Inventaire National Spatialisé des émissions de polluants atmosphériques au titre de l’année 2014.
 
 ### ACTION N° 06 Soutien
 
@@ -17979,9 +17985,7 @@ e) En matière de développement durable, de méthodes, de traitements statistiq
 
 - la parution des publications, la gestion et la maintenance de leur mise en ligne ;
 
-- la mise à jour de la base de données sur l’occupation des sols et les sous-traitances cartographiques associées
-
-(0,59 M€ en AE et 0,72 M€ en CP). 2. Études en matière d’évaluation et d’intégration du développement durable dans les politiques publiques : 4,69 M€ en AE et 4,03 M€ en CP, pour une prévision de 3,42 M€ en AE et en CP.
+- la mise à jour de la base de données sur l’occupation des sols et les sous-traitances cartographiques associées (0,59 M€ en AE et 0,72 M€ en CP). 2. Études en matière d’évaluation et d’intégration du développement durable dans les politiques publiques : 4,69 M€ en AE et 4,03 M€ en CP, pour une prévision de 3,42 M€ en AE et en CP.
 
 Par ailleurs, 0,35 M€ en AE et 0,33 M€ en CP ont été imputés sur du titre 5 et 0,78 M€ en AE et 0,8 M€ en CP l’ont été sur du titre 6. Les crédits octroyés ont permis de financer des études à caractère économique et prospectif dans les domaines des transports, de l’habitat, de l’aménagement et du développement durable (par exemple les études relatives au modèle multimodal de demande de transport MODEV, l’optimisation de la localisation des terminaux de transport combiné, l’évaluation prospective des véhicules électriques, les effets de l’implantation de lignes TGV sur les prix de l'immobilier, etc.). Les dépenses ont également concerné les études techniques et méthodologiques réalisées en matière d’évaluation environnementale des projets (guides et outils d’évaluation, étude d’évaluation des impacts environnementaux des scénarios de fin de vie des produits électriques et électroniques, etc.).
 
@@ -18501,7 +18505,9 @@ A cette dotation s’ajoutent 2,88 M€ en AE et 3,01 M€ en CP en titre 5 pour
 
 L'applicatif majeur du SIRH, REHUCIT GP (ressources humaines informatisées et territorialisées – gestion du personnel) a permis d'assurer comme prévu la production sécurisée des actes administratifs et de la pré-liquidation de la paye. Son maintien en condition opérationnelle a été marqué en 2014 par :
 
-– son alignement sur les évolutions organisationnelles des ministères : poursuite de la centralisation de la gestion des agents de catégorie A ou appartenant à des corps à faibles effectifs, réorganisation induite par la création du CEREMA ; – la préparation des élections professionnelles, source d’un important travail de revue des données des agents permettant leur ventilation dans les bureaux de vote ; – l’abandon de déconcentration de la gestion des agents de catégorie B, comme la prise en charge des agents de corps du ministère de l’agriculture affectés en position normale d’activités (PNA). Les surcoûts observés par rapport à la prévision résultent d’une externalisation de l’exploitation de l’application plus accentuée et d’une sous-estimation des dépenses induites par la préparation des élections professionnelles.
+- son alignement sur les évolutions organisationnelles des ministères : poursuite de la centralisation de la gestion des agents de catégorie A ou appartenant à des corps à faibles effectifs, réorganisation induite par la création du CEREMA ;
+- la préparation des élections professionnelles, source d’un important travail de revue des données des agents permettant leur ventilation dans les bureaux de vote ;
+- l’abandon de déconcentration de la gestion des agents de catégorie B, comme la prise en charge des agents de corps du ministère de l’agriculture affectés en position normale d’activités (PNA). Les surcoûts observés par rapport à la prévision résultent d’une externalisation de l’exploitation de l’application plus accentuée et d’une sous-estimation des dépenses induites par la préparation des élections professionnelles.
 
 ### b. Systèmes d'information des affaires juridiques, financier, gestion de la connaissance et moyens généraux et immobiliers
 
@@ -18513,7 +18519,8 @@ Le programme d'exploitation et de mise en conformité avec l'évolution des proc
 
 Les dépenses programmées pour 2014 s’inscrivaient essentiellement dans le projet de raccordement du système d’information REHUCIT à celui de l'Opérateur national de paye (ONP). L’arrêt de ce projet a conduit à une remise en cause profonde du programme de travail prévu :
 
-– les travaux d’adaptation du SIRH et du SI décisionnel Pilotage-RH liés à la préparation du raccordement ont été interrompus, y compris les travaux portant sur la qualité des données, en attente de la clarification de la nouvelle cible ; – ont en revanche été maintenus les travaux de refonte des outils de calcul des primes et des indemnités, dont le champ d’application a été élargi par le maintien d’une cible de fonctionnement en pré liquidation de la paye. Les autres objectifs (évolutions des applications existantes, poursuite du développement du SI décisionnel Pilotage-RH pour ses parties non impactées par le programme ONP) ont été poursuivis. L’arrêt des chantiers explique l’essentiel de la sous-consommation. Celle-ci est compensée en partie par des surcoûts liés à d’autres projets.
+- les travaux d’adaptation du SIRH et du SI décisionnel Pilotage-RH liés à la préparation du raccordement ont été interrompus, y compris les travaux portant sur la qualité des données, en attente de la clarification de la nouvelle cible ;
+- ont en revanche été maintenus les travaux de refonte des outils de calcul des primes et des indemnités, dont le champ d’application a été élargi par le maintien d’une cible de fonctionnement en pré liquidation de la paye. Les autres objectifs (évolutions des applications existantes, poursuite du développement du SI décisionnel Pilotage-RH pour ses parties non impactées par le programme ONP) ont été poursuivis. L’arrêt des chantiers explique l’essentiel de la sous-consommation. Celle-ci est compensée en partie par des surcoûts liés à d’autres projets.
 
 <!-- p. 497 -->
 <!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 497 -->
@@ -18522,7 +18529,9 @@ Les dépenses programmées pour 2014 s’inscrivaient essentiellement dans le pr
 
 Les crédits effectivement consommés correspondent à :
 
-– le chantier d'adaptation du Système d’information juridique (SIJ) aux nouveaux modes de transmission des actes juridiques émis par les juridictions administratives (Projet « Télérecours » du Conseil d’État ») n’a pas nécessité de conduite de projet spécifique ; – la préparation du déploiement de la solution interministérielle « Chorus-DT » dont la vocation est la prise en charge des frais de déplacements des agents n’a reposé en 2014 que sur des ressources internes ; – en revanche l’étude d’opportunité de la refonte de l’outil de gestion de l’effort de mobilisation du foncier public en faveur du logement, non prévue dans la programmation initiale a été conduite à son terme.
+- le chantier d'adaptation du Système d’information juridique (SIJ) aux nouveaux modes de transmission des actes juridiques émis par les juridictions administratives (Projet « Télérecours » du Conseil d’État ») n’a pas nécessité de conduite de projet spécifique ;
+- la préparation du déploiement de la solution interministérielle « Chorus-DT » dont la vocation est la prise en charge des frais de déplacements des agents n’a reposé en 2014 que sur des ressources internes ;
+- en revanche l’étude d’opportunité de la refonte de l’outil de gestion de l’effort de mobilisation du foncier public en faveur du logement, non prévue dans la programmation initiale a été conduite à son terme.
 
 ### DÉPENSES D’INVESTISSEMENT
 

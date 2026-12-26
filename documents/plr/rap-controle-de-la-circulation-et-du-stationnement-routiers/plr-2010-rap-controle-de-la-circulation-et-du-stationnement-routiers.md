@@ -1565,9 +1565,7 @@ En 2010, il a été traité l'envoi de 1,6 million d'ACO dont 0,07 million relat
 
 En 2010, près de 130.000 courriers ont été reçus par le CNT. La majorité de ces courriers est relative à la déclaration, à la suite de l’envoi d’un premier avis de contravention, d’un conducteur différent de celui indiqué sur le certificat d'immatriculation. Les dépenses relatives à ce traitement se sont chiffrées à 0,41 M€ en AE et 0,34 M€ en CP et se décomposent ainsi :
 
-- traitement des courriers (numérisation) : 0,40 M€ en AE (158 000 courriers prévus à 2,51 €) et 0,33 M€ en CP
-
-(130 000 courriers reçus à 2,51 €) ;
+- traitement des courriers (numérisation) : 0,40 M€ en AE (158 000 courriers prévus à 2,51 €) et 0,33 M€ en CP (130 000 courriers reçus à 2,51 €) ;
 
 - affranchissement : 0,01 M€ en AE et 0,01 M€ en CP.
 

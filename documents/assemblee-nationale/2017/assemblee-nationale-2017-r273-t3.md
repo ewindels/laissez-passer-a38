@@ -19,9 +19,7 @@ errata: []
 
 <!-- p. 1 -->
 
-—  1  —
-
-—
+- 1 —
 
 # N° 27
 
@@ -150,8 +148,6 @@ général,
 Député
 
 é
-
-——
 
 <!-- p. 3 -->
 
@@ -312,7 +308,7 @@ Député
 
 <!-- p. 9 -->
 
-—  9  —
+- 9 —
 
 ## EXAMEN DES ARTICLES DE SECONDE PARTIE
 
@@ -340,7 +336,7 @@ L’évolution des crédits du budget général est commentée en détail dans l
 
 <!-- p. 10 -->
 
-—  10  —
+- 10 —
 
 * *     *
 
@@ -384,7 +380,7 @@ Source : loi de finances initiale pour 2017 et présent projet de loi de finance
 
 <!-- p. 11 -->
 
-—  11  —
+- 11 —
 
 Les crédits du budget annexe Contrôle et exploitation aériens sont en retrait de 0,4 % par rapport au niveau fixé en loi de finances initiale pour 2017.
 
@@ -404,7 +400,7 @@ Le présent article est un article de récapitulation, dont l’adoption tire le
 
 <!-- p. 12 -->
 
-—  12  —
+- 12 —
 
 <!-- tableau id=p012-t098 pages=12 unite="(en millions d’euros)" -->
 ÉVOLUTION DES CRÉDITS DES COMPTES SPÉCIAUX
@@ -447,7 +443,7 @@ Les crédits des CCF sont en augmentation de 2,5 milliards d’euros par rapport
 
 <!-- p. 13 -->
 
-—  13  —
+- 13 —
 
 Cette augmentation résulte principalement de deux comptes :
 
@@ -482,7 +478,7 @@ En 2018, le solde du compte Pensions serait de nouveau positif à 2,5 milliards 
 
 <!-- p. 14 -->
 
-—  14  —
+- 14 —
 
 * *     *
 
@@ -518,7 +514,7 @@ La loi de finances initiale pour 2017 avait fixé les autorisations de découver
 
 <!-- p. 15 -->
 
-—  15  —
+- 15 —
 
 - et 250 000 000 euros au titre des comptes d’opérations monétaires.
 
@@ -875,7 +871,7 @@ I.  L’ÉTAT DU DROIT
 
 A.  CADRAGE GÉNÉRAL SUR LA CSG
 
-● La contribution sociale généralisée (CSG) comporte juridiquement quatre contributions distinctes :
+- La contribution sociale généralisée (CSG) comporte juridiquement quatre contributions distinctes :
 
 - la CSG sur les revenus d’activité (salaires, primes, intéressement, avantages en nature, avec une déduction forfaitaire de 1,75 % au titre des frais professionnels) et de remplacement (pensions de retraite et d’invalidité, allocations chômage (1), indemnités journalières de sécurité sociale, allocations de préretraite…), prévue par l’article L. 136-1 du code de la sécurité sociale ;
 
@@ -885,7 +881,7 @@ A.  CADRAGE GÉNÉRAL SUR LA CSG
 
 - la CSG sur les gains et mises de jeu, prévue par l’article L. 136-7-1.
 
-● S’agissant des revenus d’activité et de remplacement, sont assujetties à la CSG les personnes qui sont, cumulativement, domiciliées fiscalement en France et à la charge d’un régime obligatoire français d’assurance maladie.
+- S’agissant des revenus d’activité et de remplacement, sont assujetties à la CSG les personnes qui sont, cumulativement, domiciliées fiscalement en France et à la charge d’un régime obligatoire français d’assurance maladie.
 
 S’agissant des revenus du capital, sont assujetties à la CSG les personnes qui sont domiciliées fiscalement en France. Néanmoins, sont également redevables de la CSG les non-résidents sur leurs revenus fonciers et sur leurs plus-values immobilières de source française, et ce depuis la deuxième loi de finances rectificative pour 2012 (2).
 
@@ -916,7 +912,7 @@ S’agissant des revenus du capital, sont assujetties à la CSG les personnes qu
 | › Produits des jeux | 6,9 %/9,5 %/12 % |
 <!-- /tableau -->
 
-● Ses recettes nettes ont atteint 97 milliards d’euros en 2016, dont environ 69 % au titre de la CSG pesant sur les revenus d’activité, 19,3 % sur les revenus de remplacement et 10,7 % sur les revenus du capital.
+- Ses recettes nettes ont atteint 97 milliards d’euros en 2016, dont environ 69 % au titre de la CSG pesant sur les revenus d’activité, 19,3 % sur les revenus de remplacement et 10,7 % sur les revenus du capital.
 
 <!-- tableau id=p029-t246 pages=29 unite="(en millions d’euros)" -->
 ÉVOLUTION DU MONTANT DE LA CSG DEPUIS 2010
@@ -955,11 +951,11 @@ l’article 154 quinquies du code général des impôts (CGI) introduit par la l
 
 Les modalités de déductibilité de la CSG résultent des conditions de sa création et de son extension au cours des années.
 
-● Lorsque la loi de finances pour 1991 (2) a institué la CSG au taux de 1,1 %, elle n’avait pas prévu sa déductibilité à l’assiette de l’impôt sur le revenu, puisque la CSG se substituait alors à des cotisations patronales de sécurité sociale, destinées à la branche « famille » et que l’objectif recherché était de renforcer la progressivité d’ensemble de l’imposition des revenus.
+- Lorsque la loi de finances pour 1991 (2) a institué la CSG au taux de 1,1 %, elle n’avait pas prévu sa déductibilité à l’assiette de l’impôt sur le revenu, puisque la CSG se substituait alors à des cotisations patronales de sécurité sociale, destinées à la branche « famille » et que l’objectif recherché était de renforcer la progressivité d’ensemble de l’imposition des revenus.
 
 Puis, lors de l’augmentation de 1,3 % du taux de la CSG réalisée par la première loi de finances rectificative pour 1993 et destinée à financer le Fonds de solidarité vieillesse (FSV), la déductibilité de cette augmentation de la CSG avait été prévue (3) ; toutefois, la loi de finances pour 1994 (4) est revenue sur cette décision en réaffirmant le caractère non déductible de la CSG. Telle est l’origine de la part de 2,4 % de CSG non déductible que l’on retrouve aujourd’hui pour les revenus d’activité et de remplacement.
 
-● En revanche, lorsque le taux de la CSG sur les revenus d’activité a été augmenté par les lois de financement de la sécurité sociale pour 1997 et pour 1998 (5), à hauteur de 1 point puis de 4,1 points, la CSG venait se substituer à des cotisations salariales d’assurance maladie qui étaient déductibles de l’assiette de l’impôt sur le revenu (6). A donc été prévue une déductibilité des augmentations de taux de CSG correspondant une substitution à des cotisations déductibles (7). L’absence de déductibilité de ces 5,1 points de CSG aurait conduit à majorer significativement le revenu imposable des salariés, alors même que le basculement de cotisations maladie vers la CSG était également destiné à accroître leur pouvoir d’achat.
+- En revanche, lorsque le taux de la CSG sur les revenus d’activité a été augmenté par les lois de financement de la sécurité sociale pour 1997 et pour 1998 (5), à hauteur de 1 point puis de 4,1 points, la CSG venait se substituer à des cotisations salariales d’assurance maladie qui étaient déductibles de l’assiette de l’impôt sur le revenu (6). A donc été prévue une déductibilité des augmentations de taux de CSG correspondant une substitution à des cotisations déductibles (7). L’absence de déductibilité de ces 5,1 points de CSG aurait conduit à majorer significativement le revenu imposable des salariés, alors même que le basculement de cotisations maladie vers la CSG était également destiné à accroître leur pouvoir d’achat.
 
 (1) Loi n° 96-1181 du 30 décembre 1996 de finances pour 1997, article 94. (2) Loi n° 90-1168 du 29 décembre 1990 de finances pour 1991. (3) Loi n° 93-859 du 22 juin 1993 de finances rectificative pour 1993, article 42. (4) Loi n° 93-1352 du 30 décembre 1993 de finances pour 1994, article 2. (5) Loi n° 96-1160 du 27 décembre 1996 de financement de la sécurité sociale pour 1997, article 17, et loi n° 97-1164 du 19 décembre 1997 de financement de la sécurité sociale pour 1998, article 5. (6) En 1997, parallèlement à l’augmentation de la CSG d’un point, affecté à l’assurance maladie, la cotisation salariale d’assurance maladie a été réduite de 1,3 point (pour les salariés et les régimes spéciaux) et de 1,5 point pour les non-salariés. En 1998, compte tenu de la majoration de la CSG maladie de 4,1 %, la cotisation salariale d’assurance maladie a été réduite de 4,75 points, le reliquat de 0,75 % devant financer les indemnités journalières maladie. (7) Loi n° 96-1181 du 30 décembre 1996 de finances pour 1997, article 94, et loi n° 97-1269 du 30 décembre
 
@@ -970,11 +966,11 @@ Puis, lors de l’augmentation de 1,3 % du taux de la CSG réalisée par la prem
 
 Cette déductibilité a concerné l’intégralité de la CSG, y compris celle portant sur les revenus de remplacement (pour lesquels la CSG a augmenté de 1 point en 1997 puis de 2,8 points en 1998) et les revenus du capital, qui pourtant n’étaient pas auparavant soumis à cotisations.
 
-● En 2004, la CSG sur les revenus du capital a été augmentée de 0,7 point, pour être portée à 8,2 %, et celle sur les pensions de retraite, préretraite et invalidité a été augmentée de 0,4 point, passant de 6,2 à 6,6 % (1). La loi de finances rectificative pour 2004 (2) a prévu la déductibilité de ces augmentations de CSG, maintenant la part non déductible à 2,4 points pour chacune des composantes de la CSG.
+- En 2004, la CSG sur les revenus du capital a été augmentée de 0,7 point, pour être portée à 8,2 %, et celle sur les pensions de retraite, préretraite et invalidité a été augmentée de 0,4 point, passant de 6,2 à 6,6 % (1). La loi de finances rectificative pour 2004 (2) a prévu la déductibilité de ces augmentations de CSG, maintenant la part non déductible à 2,4 points pour chacune des composantes de la CSG.
 
 Toutefois, la loi de finances pour 2013 est revenue sur la déductibilité de la hausse de 0,7 point pour la CSG sur les revenus du capital, ce qui a porté la part non-déductible à 3,1 points (voir infra).
 
-● En application du I de l’article 154 quinquies du CSG, la part déductible de la CSG pour les revenus d’activité s’élève à 5,1 %. S’agissant des revenus de remplacement, lorsque leurs titulaires relèvent du taux de 6,6 % ou de 6,2 %, la part déductible est de respectivement 4,2 % ou 3,8 %. Pour les personnes relevant du taux réduit à 3,8 %, la totalité de la CSG acquittée est déductible du revenu imposable.
+- En application du I de l’article 154 quinquies du CSG, la part déductible de la CSG pour les revenus d’activité s’élève à 5,1 %. S’agissant des revenus de remplacement, lorsque leurs titulaires relèvent du taux de 6,6 % ou de 6,2 %, la part déductible est de respectivement 4,2 % ou 3,8 %. Pour les personnes relevant du taux réduit à 3,8 %, la totalité de la CSG acquittée est déductible du revenu imposable.
 
 <!-- tableau id=p031-t362 pages=31 -->
 PART DE CSG DÉDUCTIBLE ET NON DÉDUCTIBLE POUR LES DIFFÉRENTES CATÉGORIES DE REVENUS
@@ -992,9 +988,7 @@ PART DE CSG DÉDUCTIBLE ET NON DÉDUCTIBLE POUR LES DIFFÉRENTES CATÉGORIES DE 
 | › Produits de placement | 5,1 | 3,1 | 8,2 | 62,2 % |
 <!-- /tableau -->
 
-● Le Conseil constitutionnel a été amené à se prononcer sur la déductibilité de la CSG de l’assiette de l’impôt sur le revenu, notamment dans sa décision sur la loi de finances pour 2013 (3). Il a estimé que « le principe d’égalité devant les charges publiques ne fait pas obstacle à ce que le législateur, dans l’exercice des compétences qu’il tient de l’article 34 de la Constitution, rende déductible un impôt de l’assiette d’un autre impôt ou modifie cette déductibilité,
-
-(1) Loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie, article 72. (2) Loi n° 2004-1485 du 30 décembre 2004 de finances rectificative pour 2004, article 37. (3) Conseil constitutionnel, décision n° 2012-662 du 29 décembre 2012, Loi de finances pour 2013.
+- Le Conseil constitutionnel a été amené à se prononcer sur la déductibilité de la CSG de l’assiette de l’impôt sur le revenu, notamment dans sa décision sur la loi de finances pour 2013 (3). Il a estimé que « le principe d’égalité devant les charges publiques ne fait pas obstacle à ce que le législateur, dans l’exercice des compétences qu’il tient de l’article 34 de la Constitution, rende déductible un impôt de l’assiette d’un autre impôt ou modifie cette déductibilité, (1) Loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie, article 72. (2) Loi n° 2004-1485 du 30 décembre 2004 de finances rectificative pour 2004, article 37. (3) Conseil constitutionnel, décision n° 2012-662 du 29 décembre 2012, Loi de finances pour 2013.
 
 <!-- p. 32 -->
 <!-- entete-page: — 32 — -->
@@ -1007,9 +1001,9 @@ Comme le relève le rapport particulier sur le cadre juridique de réformes de l
 
 \2.  Les interactions entre CSG et impôt sur le revenu
 
-● Pour la détermination des bases d’imposition à l’impôt sur le revenu, la CSG acquittée sur les revenus d’activité et les revenus de remplacement est déductible l’année de son paiement, à hauteur de 5,1 points, 4,2 points ou 3,8 points du montant des traitements, salaires et pensions payés et des avantages en nature accordés, avant application de la déduction forfaitaire ou au réel des frais professionnels, ou de l’abattement forfaitaire de 10 % sur les pensions.
+- Pour la détermination des bases d’imposition à l’impôt sur le revenu, la CSG acquittée sur les revenus d’activité et les revenus de remplacement est déductible l’année de son paiement, à hauteur de 5,1 points, 4,2 points ou 3,8 points du montant des traitements, salaires et pensions payés et des avantages en nature accordés, avant application de la déduction forfaitaire ou au réel des frais professionnels, ou de l’abattement forfaitaire de 10 % sur les pensions.
 
-● La déductibilité d’une partie de la CSG de l’assiette de l’impôt sur le revenu se traduit mécaniquement par des interactions entre les deux impositions : une hausse nette de la CSG déductible se traduit par une diminution des recettes d’impôt sur le revenu, et inversement, une baisse de la CSG déductible emporte une hausse des recettes d’impôt sur le revenu.
+- La déductibilité d’une partie de la CSG de l’assiette de l’impôt sur le revenu se traduit mécaniquement par des interactions entre les deux impositions : une hausse nette de la CSG déductible se traduit par une diminution des recettes d’impôt sur le revenu, et inversement, une baisse de la CSG déductible emporte une hausse des recettes d’impôt sur le revenu.
 
 Exemple : un salarié perçoit un salaire brut mensuel de 3 200 euros, soit un salaire net perçu de 2 489 euros (après déduction des cotisations sociales, de la CSG et de la contribution au remboursement de la dette sociale – CRDS).
 
@@ -1024,19 +1018,15 @@ CSG, dans le cadre du rapport Impôt sur le revenu, CSG, quelles réformes ?, f�
 <!-- p. 33 -->
 <!-- entete-page: — 33 — -->
 
-➢ Le revenu net imposable annuel est égal à 30 962 euros, soit un
+- Le revenu net imposable annuel est égal à 30 962 euros, soit un
 
 RFR de 27 866 euros (après déduction forfaitaire de 10 % pour frais professionnels). L’impôt sur le revenu à acquitter s’élève à 2 710 euros (1).
 
-➢ Si la CSG était intégralement déductible, le revenu net imposable
+- Si la CSG était intégralement déductible, le revenu net imposable s’élèverait à 30 056 euros (la CRDS n’étant pas déductible), soit un RFR de 27 050 euros. L’impôt sur le revenu serait égal à 2 465 euros.
 
-s’élèverait à 30 056 euros (la CRDS n’étant pas déductible), soit un RFR de 27 050 euros. L’impôt sur le revenu serait égal à 2 465 euros.
+- Si la CSG n’était pas du tout déductible, le revenu net imposable s’élèverait à 32 886 euros, soit un RFR de 29 597 euros. L’impôt sur le revenu serait égal à 3 229 euros.
 
-➢ Si la CSG n’était pas du tout déductible, le revenu net imposable
-
-s’élèverait à 32 886 euros, soit un RFR de 29 597 euros. L’impôt sur le revenu serait égal à 3 229 euros.
-
-● Les sommes en jeu sont considérables, puisque la déductibilité de la CSG sur les différentes catégories de revenus se traduit par des moindres recettes d’impôt sur le revenu évaluées à 11 milliards d’euros, selon les estimations réalisées par la direction générale du Trésor en 2014, évoquées par le rapport du Conseil des prélèvements obligatoires précité intitulé Impôt sur le revenu, CSG, quelles réformes ?, de février 2015.
+- Les sommes en jeu sont considérables, puisque la déductibilité de la CSG sur les différentes catégories de revenus se traduit par des moindres recettes d’impôt sur le revenu évaluées à 11 milliards d’euros, selon les estimations réalisées par la direction générale du Trésor en 2014, évoquées par le rapport du Conseil des prélèvements obligatoires précité intitulé Impôt sur le revenu, CSG, quelles réformes ?, de février 2015.
 
 Inversement, rendre déductibles les 2,4 ou 3,1 points de CSG qui ne le sont pas aujourd’hui se traduirait par des pertes de recettes qui ont été évaluées à 5 milliards d’euros par la direction de la législation fiscale en 2013, ainsi que l’indiquait la Cour des comptes dans son rapport sur l’application des lois de financement de la sécurité sociale de 2013.
 
@@ -1216,9 +1206,7 @@ II.  LE CONTEXTE DE LA RÉFORME : LA HAUSSE DE 1,7 POINT DE CSG
 
 DANS LE CADRE DE LA « BASCULE » DE COTISATIONS SALARIALES VERS LA CSG
 
-● Le présent article est directement corrélé aux dispositions de l’article 7 du projet de loi de financement de la sécurité sociale pour 2018, qui rehausse le taux de la CSG de 1,7 point, pour toutes les catégories de revenus, en contrepartie d’une diminution des cotisations salariales(1), se traduisant par une mise à (1) À savoir la suppression de la cotisation salariale maladie de 0,75 % et de la cotisation salariale chômage
-
-de 2,4 % (cette suppression intervenant en deux temps, avec une diminution de 1,45 point à compter du 1er janvier 2018 et la suppression du 0,95 point restant à compter du 1er octobre 2018), l’allégement de cotisations famille et maladie pour les travailleurs indépendants et la suppression de la contribution exceptionnelle de solidarité pour les fonctionnaires.
+- Le présent article est directement corrélé aux dispositions de l’article 7 du projet de loi de financement de la sécurité sociale pour 2018, qui rehausse le taux de la CSG de 1,7 point, pour toutes les catégories de revenus, en contrepartie d’une diminution des cotisations salariales(1), se traduisant par une mise à (1) À savoir la suppression de la cotisation salariale maladie de 0,75 % et de la cotisation salariale chômage de 2,4 % (cette suppression intervenant en deux temps, avec une diminution de 1,45 point à compter du 1er janvier 2018 et la suppression du 0,95 point restant à compter du 1er octobre 2018), l’allégement de cotisations famille et maladie pour les travailleurs indépendants et la suppression de la contribution exceptionnelle de solidarité pour les fonctionnaires.
 
 <!-- p. 40 -->
 <!-- entete-page: — 40 — -->
@@ -1227,7 +1215,7 @@ contribution plus forte des revenus du capital et des pensions de retraite pour 
 
 Cette « bascule » de cotisations salariales sur la CSG ainsi que les différentes mesures d’adaptation prévues pour certaines catégories d’actifs sont présentées à grands traits dans le commentaire, dans le présent rapport général, de l’article 47 relatif à la suppression de la contribution exceptionnelle de solidarité, ainsi que, de façon détaillée, dans le rapport sur le projet de loi de financement de la sécurité sociale pour 2018 fait au nom de la commission des affaires sociales.
 
-● L’article 7 du projet de loi de financement de la sécurité sociale pour 2018 augmente de 1,7 point le taux de CSG pour les différentes catégories de revenus :
+- L’article 7 du projet de loi de financement de la sécurité sociale pour 2018 augmente de 1,7 point le taux de CSG pour les différentes catégories de revenus :
 
 - le taux de la CSG sur les revenus d’activité est porté de 7,5 % à 9,2 % ;
 
@@ -1241,7 +1229,7 @@ S’agissant des revenus de remplacement, ne sont concernés par la hausse de 1,
 
 En revanche, les autres revenus de remplacement, notamment les allocations chômage et les indemnités journalières de sécurité sociale, relevant du taux de CSG de 6,2 %, ne se trouvent pas dans le champ de la hausse de CSG. Les titulaires de pensions de retraite ou d’invalidité bénéficiant du taux réduit de CSG de 3,8 %, ou d’une exonération, ne sont pas concernés non plus.
 
-● La hausse du taux de la CSG devrait se traduire par des recettes supplémentaires évaluées à 22,9 milliards d’euros en 2018, qui sont ventilées comme suit entre les différentes catégories de revenus :
+- La hausse du taux de la CSG devrait se traduire par des recettes supplémentaires évaluées à 22,9 milliards d’euros en 2018, qui sont ventilées comme suit entre les différentes catégories de revenus :
 
 <!-- p. 41 -->
 <!-- entete-page: — 41 — -->
@@ -1269,7 +1257,7 @@ A.  LA DÉDUCTIBILITÉ DE LA HAUSSE DE 1,7 POINT DE CSG SUR LES REVENUS D’ACTI
 
 \1.  Le droit proposé
 
-● Parallèlement à la hausse de CSG prévue à l’article L. 136-8 du code de la sécurité sociale, l’alinéa 2 (1° du I) du présent article majore de 1,7 point la part déductible de la CSG sur les revenus d’activité et de remplacement prévue par l’article 154 quinquies du CGI :
+- Parallèlement à la hausse de CSG prévue à l’article L. 136-8 du code de la sécurité sociale, l’alinéa 2 (1° du I) du présent article majore de 1,7 point la part déductible de la CSG sur les revenus d’activité et de remplacement prévue par l’article 154 quinquies du CGI :
 
 - la part de CSG déductible est portée de 5,1 à 6,8 points pour les revenus d’activité ;
 
@@ -1280,7 +1268,7 @@ L’alinéa 8 (III) prévoit que la hausse de la part déductible de CSG s’app
 <!-- p. 42 -->
 <!-- entete-page: — 42 — -->
 
-● Le tableau ci-après récapitule l’évolution de la part de CSG déductible et non déductible, avant et après la réforme :
+- Le tableau ci-après récapitule l’évolution de la part de CSG déductible et non déductible, avant et après la réforme :
 
 ÉVOLUTION DE LA PART DE CSG DÉDUCTIBLE ET NON DÉDUCTIBLE POUR LES REVENUS
 
@@ -1305,9 +1293,7 @@ Les effets de la mesure proposée ne sont pas les mêmes pour les revenus d’ac
 
 ## a. Une hausse du revenu imposable égale à celle du revenu effectivement perçu, pour les personnes percevant des revenus d’activité
 
-● Dans le cadre de la bascule de cotisations salariales vers la CSG, les personnes percevant des revenus d’activité bénéficieront d’un allégement de cotisations sociales (1), et le cas échéant du versement d’une prime compensatrice (pour les fonctionnaires qui ne bénéficient pas des allégements de cotisations, ou (1) À savoir la suppression de la cotisation salariale maladie de 0,75 % et de la cotisation salariale chômage
-
-de 2,4 % (cette suppression intervenant en deux temps, avec une diminution de 1,45 point à compter du 1er janvier 2018 et la suppression du 0,95 point restant à compter du 1er octobre 2018), allégement de cotisations famille et maladie pour les travailleurs indépendants et suppression de la contribution exceptionnelle de solidarité pour les fonctionnaires.
+- Dans le cadre de la bascule de cotisations salariales vers la CSG, les personnes percevant des revenus d’activité bénéficieront d’un allégement de cotisations sociales (1), et le cas échéant du versement d’une prime compensatrice (pour les fonctionnaires qui ne bénéficient pas des allégements de cotisations, ou (1) À savoir la suppression de la cotisation salariale maladie de 0,75 % et de la cotisation salariale chômage de 2,4 % (cette suppression intervenant en deux temps, avec une diminution de 1,45 point à compter du 1er janvier 2018 et la suppression du 0,95 point restant à compter du 1er octobre 2018), allégement de cotisations famille et maladie pour les travailleurs indépendants et suppression de la contribution exceptionnelle de solidarité pour les fonctionnaires.
 
 <!-- p. 43 -->
 <!-- entete-page: — 43 — -->
@@ -1349,7 +1335,7 @@ Il convient enfin de noter qu’en l’absence de déductibilité de la hausse d
 
 Du fait de la déductibilité de la CSG, les foyers verront leur RFR augmenter de la même façon que leur revenu disponible. Le gain procuré par la « bascule » de cotisations sociales vers la CSG pourra entraîner des répercussions sur le bénéfice de certains des dispositifs conditionnés à des plafonds de RFR ; elles seront proportionnées à l’évolution effective de leur revenu.
 
-● La hausse de pouvoir d’achat résultant de la réforme est minorée en année N + 1 par l’augmentation d’impôt sur le revenu découlant de la hausse de revenu imposable, pour les seuls foyers imposés, ou pour les foyers qui le deviendraient du fait de la hausse de leur revenu.
+- La hausse de pouvoir d’achat résultant de la réforme est minorée en année N + 1 par l’augmentation d’impôt sur le revenu découlant de la hausse de revenu imposable, pour les seuls foyers imposés, ou pour les foyers qui le deviendraient du fait de la hausse de leur revenu.
 
 Cet « effet retour » au titre de l’impôt sur le revenu est d’autant plus important que le niveau de revenu l’est, du fait de la progressivité du barème de l’impôt sur le revenu.
 
@@ -1362,7 +1348,7 @@ En tout état de cause, l’impôt sur le revenu acquitté augmentera uniquement
 
 ## b. L’allégement de l’impôt sur le revenu acquitté par les titulaires de pensions de retraite et d’invalidité, parallèlement à la hausse de CSG
 
-● Les titulaires de pensions de retraite et d’invalidité ne bénéficient pas de mesures de compensation à la hausse de CSG, et leur revenu net diminuera en 2018 à hauteur de 1,7 point de leur retraite brute. Si la hausse de CSG n’était pas rendue déductible, leur revenu imposable serait maintenu constant en dépit de la baisse du revenu net perçu.
+- Les titulaires de pensions de retraite et d’invalidité ne bénéficient pas de mesures de compensation à la hausse de CSG, et leur revenu net diminuera en 2018 à hauteur de 1,7 point de leur retraite brute. Si la hausse de CSG n’était pas rendue déductible, leur revenu imposable serait maintenu constant en dépit de la baisse du revenu net perçu.
 
 À l’inverse, la déductibilité du 1,7 point supplémentaire de CSG viendra minorer leur revenu net imposable en année N + 1 à hauteur de la diminution de leur revenu perçu. Elle se traduira, pour les ménages imposés, par la diminution de l’impôt acquitté en année N + 1 ou l’absence d’imposition. Cet « effet retour » au titre de l’impôt sur le revenu – en sens inverse cette fois – permet de compenser pour une partie la hausse de CSG subie en année N. Cet effet est d’autant plus fort que le revenu, donc le taux d’imposition, est important.
 
@@ -1379,7 +1365,7 @@ La très grande majorité des personnes retraitées concernées par la hausse de
 <!-- p. 46 -->
 <!-- entete-page: — 46 — -->
 
-● Le RFR des titulaires de pensions de retraite et d’invalidité concernés par la hausse de la CSG diminuera dans les mêmes proportions que leur revenu imposable, ce qui pourrait les faire bénéficier d’avantages fiscaux et sociaux, le cas échéant.
+- Le RFR des titulaires de pensions de retraite et d’invalidité concernés par la hausse de la CSG diminuera dans les mêmes proportions que leur revenu imposable, ce qui pourrait les faire bénéficier d’avantages fiscaux et sociaux, le cas échéant.
 
 B.  LA DÉDUCTIBILITÉ DE LA CSG PESANT SUR LES REVENUS DU
 
@@ -1417,7 +1403,7 @@ LES REVENUS DU CAPITAL IMPACTÉS PAR LA MISE EN PLACE DU PFU
 | --- | --- | --- |
 | LE RÉGIME GÉNÉRAL |  |  |
 | › 1. Revenus du patrimoine mobilier : revenus de capitaux mobiliers (RCM) a. Dividendes liés à la détention d’une action b. Intérêts liés à la détention d’une obligation | – Imposition au barème de l’IR (depuis 2013) et prélèvements sociaux (PS) de 15,5 %, en année N + 1 – Prélèvement forfaitaire obligatoire (à la source) de 21 % en année N – Abattement de 40 % pour éviter la double imposition (au niveau de l’entreprise et de l’actionnaire) – Imposition au barème de l’IR (depuis 2013) et PS de 15,5 %, en année N + 1 – Prélèvement forfaitaire obligatoire (à la source) de 24 % en année N (sauf quand le revenu fiscal de référence est inférieur à 25 000 euros, ou 50 000 euros pour un couple) – Le prélèvement à la source à 24 % est libératoire du barème lorsque le montant total annuel des intérêts est inférieur à 2 000 euros | Application de plein droit du PFU au taux global de 30 % (soit 12,8 % au titre de l’IR et 17,2 % au titre des prélèvements sociaux) |
-| ›› 2. Revenus du patrimoine mobilier : plus-values mobilières | – Imposition au barème de l’IR (depuis le 1er janvier 2013) et PS de 15,5 %, en année N + 1 – Pas de prélèvement à la source – Deux abattements de la plus-value pour durée de détention : • Abattement de droit commun (50 % après deux ans, 65 % après huit ans) • Abattement renforcé pour les start up (50 % après un an, 65 % après quatre ans, 85 % après huit ans) – Un abattement fixe de 500 000 euros pour les dirigeants de PME partant à la retraite | Application de plein droit du PFU au taux global de 30 % (soit 12,8 % au titre de l’IR et 17,2 % au titre des prélèvements sociaux) |
+| ›› 2. Revenus du patrimoine mobilier : plus-values mobilières | – Imposition au barème de l’IR (depuis le 1er janvier 2013) et PS de 15,5 %, en année N + 1 – Pas de prélèvement à la source – Deux abattements de la plus-value pour durée de détention :<br>- Abattement de droit commun (50 % après deux ans, 65 % après huit ans)<br>- Abattement renforcé pour les start up (50 % après un an, 65 % après quatre ans, 85 % après huit ans) – Un abattement fixe de 500 000 euros pour les dirigeants de PME partant à la retraite | Application de plein droit du PFU au taux global de 30 % (soit 12,8 % au titre de l’IR et 17,2 % au titre des prélèvements sociaux) |
 | LES RÉGIMES PARTICULIERS |  |  |
 | › 1. Assurance-vie | – Prélèvement forfaitaire libératoire de 35 % (si le contrat a moins de quatre ans), de 15 % (entre quatre et huit ans) ou 7,5 % (plus de huit ans) au titre de l’IR – Prélèvement au titre des PS de 15,5 % – Possibilité d’opter pour le barème de l’IR lorsque cette imposition est plus avantageuse pour le redevable – Pour les contrats de plus de huit ans, le montant des gains contenus dans le rachat du contrat fait l’objet d’un abattement annuel de 4 600 euros pour une personne seule et 9 200 euros pour un couple (valable au PFL comme au barème) | Application du PFU aux gains liés à des rachats opérés à compter du 1er janvier 2018, liés à des versements opérés après le 27 septembre 2017, lorsque l’encours de l’ensemble des contrats du redevable est supérieur à 150 000 euros |
 | ›› 2. Épargne logement : comptes épargne logement (CEL) | – Exonération d’IR mais pas des PS de 15,5 % | Application du PFU aux nouveaux CEL ouverts à compter du 1er janvier 2018 |
@@ -1534,9 +1520,9 @@ B.  EN PRENANT EN COMPTE L’ENSEMBLE DE LA RÉFORME, DES
 
 PERTES DE RECETTES DE L’ORDRE DE 600 MILLIONS D’EUROS EN 2019 ET UNE HAUSSE DES RECETTES DE L’ORDRE DE 150 MILLIONS D’EUROS À COMPTER DE 2020
 
-● Les évaluations de pertes de recettes présentées supra ne prennent en compte que les effets de la déductibilité de la CSG de l’assiette de l’impôt sur le revenu, toutes choses étant égales par ailleurs. Or, parallèlement, le revenu imposable au titre des revenus d’activité va croître en 2019, puis à nouveau en 2020, sous l’effet de la diminution des cotisations salariales – qui ne jouera à plein qu’en 2020 – ce qui devrait se traduire par une augmentation des recettes d’impôt.
+- Les évaluations de pertes de recettes présentées supra ne prennent en compte que les effets de la déductibilité de la CSG de l’assiette de l’impôt sur le revenu, toutes choses étant égales par ailleurs. Or, parallèlement, le revenu imposable au titre des revenus d’activité va croître en 2019, puis à nouveau en 2020, sous l’effet de la diminution des cotisations salariales – qui ne jouera à plein qu’en 2020 – ce qui devrait se traduire par une augmentation des recettes d’impôt.
 
-● En l’absence de réponses du Gouvernement au questionnaire du Rapporteur général sur les effets consolidés de la réforme, tant au titre de la déductibilité de la CSG que des allégements de cotisations, sur l’effet « retour » pour l’impôt sur le revenu, il est possible de procéder à une évaluation sommaire, sur la base des informations disponibles :
+- En l’absence de réponses du Gouvernement au questionnaire du Rapporteur général sur les effets consolidés de la réforme, tant au titre de la déductibilité de la CSG que des allégements de cotisations, sur l’effet « retour » pour l’impôt sur le revenu, il est possible de procéder à une évaluation sommaire, sur la base des informations disponibles :
 
 <!-- p. 52 -->
 <!-- entete-page: — 52 — -->
@@ -1549,7 +1535,7 @@ PERTES DE RECETTES DE L’ORDRE DE 600 MILLIONS D’EUROS EN 2019 ET UNE HAUSSE 
 
 Les recettes supplémentaires de CSG par catégories de revenus sont supposées stables entre 2018 et 2019, en l’absence d’informations précises de la part du Gouvernement.
 
-● Sur la base de ces données, pour l’impôt sur le revenu acquitté en 2019, il apparaît que :
+- Sur la base de ces données, pour l’impôt sur le revenu acquitté en 2019, il apparaît que :
 
 - la hausse du revenu imposable des salariés du privé en 2018, évaluée à 3,1 milliards d’euros, devrait se traduire par des recettes supplémentaires de l’ordre de 530 millions d’euros ;
 
@@ -1580,7 +1566,7 @@ EFFET RETOUR DE LA « BASCULE » AU TITRE DE L’IMPÔT SUR LE REVENU EN 2019
 | Total | 22,8 | – | – 3,87 | 19,2 |  | \+ 3,28 | – 0,59 |
 <!-- /tableau -->
 
-● Pour l’année 2019, la hausse du revenu imposable des salariés du privé, évaluée à 7,5 milliards d’euros, devrait se traduire par des recettes supplémentaires d’impôt sur le revenu de l’ordre de 1,28 milliard d’euros.
+- Pour l’année 2019, la hausse du revenu imposable des salariés du privé, évaluée à 7,5 milliards d’euros, devrait se traduire par des recettes supplémentaires d’impôt sur le revenu de l’ordre de 1,28 milliard d’euros.
 
 De ce fait, l’effet « retour » au titre de l’impôt sur le revenu en 2020 devrait être positif, avec environ 160 millions d’euros de recettes supplémentaires.
 
@@ -1678,7 +1664,7 @@ A.  LES INVESTISSEMENTS ÉLIGIBLES À LA RÉDUCTION D’IMPÔT
 
 La réduction d’impôt s’applique aux contribuables domiciliés fiscalement en France et investissant dans un logement locatif neuf en direct ou par le biais d’une société non soumise à l’impôt sur les sociétés, par exemple une société civile immobilière de gestion ou toute autre société de personnes. Un contribuable peut également bénéficier de la réduction d’impôt, sous certaines conditions, au titre de ses souscriptions de parts dans une société civile de placement immobilier (SCPI).
 
-● Les investissements éligibles à la réduction d’impôt sont les logements acquis ou construits entre le 1er janvier 2013 et le 31 décembre 2017 qui appartiennent à l’une des catégories suivantes :
+- Les investissements éligibles à la réduction d’impôt sont les logements acquis ou construits entre le 1er janvier 2013 et le 31 décembre 2017 qui appartiennent à l’une des catégories suivantes :
 
 <!-- p. 58 -->
 <!-- entete-page: — 58 — -->
@@ -1698,11 +1684,11 @@ TABLEAU RÉCAPITULATIF DES LOGEMENTS OUVRANT DROIT À LA RÉDUCTION D’IMPÔT
 
 La loi de finances pour 2013 prévoyait que la réduction d’impôt avait vocation à s’appliquer pour les investissements réalisés entre le 1er janvier 2013 et le 31 décembre 2016. L’article 68 de la loi de finances pour 2017 (1) a prorogé l’avantage fiscal pour une année, en portant son terme au 31 décembre 2017.
 
-● L’avantage fiscal « Pinel » bénéficie également aux personnes qui souscrivent des parts de SCPI, sous réserve que 95 % du montant de la souscription servent exclusivement à financer un investissement répondant aux conditions d’application de l’article 199 novovicies.
+- L’avantage fiscal « Pinel » bénéficie également aux personnes qui souscrivent des parts de SCPI, sous réserve que 95 % du montant de la souscription servent exclusivement à financer un investissement répondant aux conditions d’application de l’article 199 novovicies.
 
 Afin de favoriser le développement de ces SCPI, en les rendant plus attractives, l’article 5 de la loi de finances pour 2015 a augmenté la base de la réduction d’impôt pour ces investissements, en la portant de 95 % à 100 % du montant de la souscription. Cette disposition s’est appliquée aux souscriptions réalisées à compter du 1er septembre 2014.
 
-● Pour être éligibles à la réduction d’impôt, les logements doivent atteindre un certain niveau de performance énergétique, et être situés dans des communes dans lesquelles existent de fortes tensions sur le marché locatif.
+- Pour être éligibles à la réduction d’impôt, les logements doivent atteindre un certain niveau de performance énergétique, et être situés dans des communes dans lesquelles existent de fortes tensions sur le marché locatif.
 
 (1) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
@@ -1723,9 +1709,7 @@ B.  UNE RÉDUCTION D’IMPÔT AU TAUX VARIABLE SELON LA DURÉE
 
 D’ENGAGEMENT DE LOCATION
 
-● Dans le cadre de la réduction d’impôt « Duflot », telle qu’issue de la loi de finances pour 2013, les logements devaient être loués nus à usage d’habitation principale pendant une durée minimale de neuf ans et ce, dans un délai de douze mois après la date d’achèvement de l’immeuble ou de son acquisition par le contribuable si celle-ci était postérieure. Le taux de la réduction d’impôt était fixé à 18 %, tandis que son montant était réparti de manière égale (soit 2 % par an) sur (1) La zone A bis regroupant les marchés locatifs les plus tendus et la zone C les marchés détendus. (2) Arrêté du 1er août 2014 pris en application de l’article R. 304-1 du code de la construction et de
-
-l’habitation.
+- Dans le cadre de la réduction d’impôt « Duflot », telle qu’issue de la loi de finances pour 2013, les logements devaient être loués nus à usage d’habitation principale pendant une durée minimale de neuf ans et ce, dans un délai de douze mois après la date d’achèvement de l’immeuble ou de son acquisition par le contribuable si celle-ci était postérieure. Le taux de la réduction d’impôt était fixé à 18 %, tandis que son montant était réparti de manière égale (soit 2 % par an) sur (1) La zone A bis regroupant les marchés locatifs les plus tendus et la zone C les marchés détendus. (2) Arrêté du 1er août 2014 pris en application de l’article R. 304-1 du code de la construction et de l’habitation.
 
 <!-- p. 60 -->
 <!-- entete-page: — 60 — -->
@@ -1749,7 +1733,7 @@ TAUX DE RÉDUCTION D’IMPÔT APPLICABLES EN FONCTION DE LA DURÉE ET DU LIEU DE
 | › Taux de la réduction d’impôt en outre-mer | 23 % | 29 % | 32 % |
 <!-- /tableau -->
 
-● Le taux de la réduction d’impôt s’applique au prix de revient d’au plus deux logements, retenu dans la limite d’un plafond par mètre carré de surface habitable, fixé à 5 500 euros, afin de limiter l’effet inflationniste de la réduction d’impôt sur les prix de l’immobilier dans les zones les plus tendues.
+- Le taux de la réduction d’impôt s’applique au prix de revient d’au plus deux logements, retenu dans la limite d’un plafond par mètre carré de surface habitable, fixé à 5 500 euros, afin de limiter l’effet inflationniste de la réduction d’impôt sur les prix de l’immobilier dans les zones les plus tendues.
 
 <!-- p. 61 -->
 <!-- entete-page: — 61 — -->
@@ -1758,11 +1742,11 @@ Le montant total des dépenses retenues pour l’application de la réduction d�
 
 De ce fait, l’avantage fiscal maximal pouvant être retiré du dispositif « Pinel » s’établit à 6 000 euros par an, pour un investissement réalisé en métropole, et à 11 500 euros par an pour un investissement réalisé en outre-mer.
 
-● L’avantage fiscal résultant du dispositif « Pinel » est pris en compte pour le calcul du plafonnement global des niches fiscales, prévu par l’article 200-0 A du CGI, soit 10 000 euros.
+- L’avantage fiscal résultant du dispositif « Pinel » est pris en compte pour le calcul du plafonnement global des niches fiscales, prévu par l’article 200-0 A du CGI, soit 10 000 euros.
 
 Toutefois, en application de l’article 82 de la loi de finances pour 2015, la réduction d’impôt au titre des investissements réalisés en outre-mer à compter du 1er septembre 2014 bénéficie du plafond spécifique de 18 000 euros, qui était jusqu’alors réservé aux investissements au titre des SOFICA (sociétés pour le financement de l’industrie cinématographique et audiovisuelle) ainsi qu’à ceux réalisés en outre-mer dans le cadre des articles 199 undecies A, 199 undecies B et 199 undecies C (1) du CGI – l’avantage fiscal au titre des investissements effectués en métropole restant soumis au plafonnement de droit commun de 10 000 euros.
 
-● Le dispositif « Pinel » a été réservé aux seuls logements loués dans le secteur intermédiaire : l’avantage fiscal est accordé en contrepartie de la fixation de loyers situés à un niveau intermédiaire entre le parc social et le parc privé, soit le niveau des loyers de marché minoré de 20 %.
+- Le dispositif « Pinel » a été réservé aux seuls logements loués dans le secteur intermédiaire : l’avantage fiscal est accordé en contrepartie de la fixation de loyers situés à un niveau intermédiaire entre le parc social et le parc privé, soit le niveau des loyers de marché minoré de 20 %.
 
 Les loyers ne peuvent ainsi excéder certains plafonds mensuels par mètre carré, qui varient selon la zone où sont situés les logements et sont déterminés par l’article 2 terdecies D de l’annexe III au CGI. À ces plafonds de loyers, il est ensuite appliqué un coefficient multiplicateur, fonction de la surface (S) du logement, et égal à 0,7 + 19/S – S correspondant à la surface du logement, et le coefficient ainsi obtenu ne pouvant excéder 1,2.
 
@@ -1779,7 +1763,7 @@ Les ressources des locataires ne doivent pas être supérieures à des plafonds 
 <!-- p. 62 -->
 <!-- entete-page: — 62 — -->
 
-● L’article 5 de la loi de finances pour 2015 a levé l’interdiction pour le contribuable de louer le bien ouvrant droit à l’avantage fiscal à un ascendant ou un descendant, et ce pour les investissements réalisés à compter du 1er janvier 2015.
+- L’article 5 de la loi de finances pour 2015 a levé l’interdiction pour le contribuable de louer le bien ouvrant droit à l’avantage fiscal à un ascendant ou un descendant, et ce pour les investissements réalisés à compter du 1er janvier 2015.
 
 En revanche, l’interdiction de conclure la location avec un membre du foyer fiscal a été maintenue. De ce fait, un contribuable ne peut cumuler le bénéfice d’une demi-part (ou d’une part) de quotient familial au titre d’un enfant rattaché au foyer fiscal – par exemple d’un enfant étudiant de moins de vingt-cinq ans – tout en louant à celui-ci le bien ouvrant droit au dispositif « Pinel ».
 
@@ -1846,7 +1830,7 @@ B.  ENVIRON 60 000 FOYERS FISCAUX BÉNÉFICIAIRES DE L’AVANTAGE
 
 FISCAL EN 2016
 
-● La réduction d’impôt « Pinel » bénéficiait en 2016 à près de 60 000 foyers fiscaux, pour une dépense fiscale de 191 millions d’euros, tandis que les prévisions de pertes de recettes pour 2017 et 2018 s’établissent à respectivement 354 et 554 millions d’euros.
+- La réduction d’impôt « Pinel » bénéficiait en 2016 à près de 60 000 foyers fiscaux, pour une dépense fiscale de 191 millions d’euros, tandis que les prévisions de pertes de recettes pour 2017 et 2018 s’établissent à respectivement 354 et 554 millions d’euros.
 
 <!-- tableau id=p063-t289 pages=63 -->
 ÉVOLUTION DE LA DÉPENSE FISCALE ASSOCIÉE AU PINEL-DUFLOT
@@ -1872,7 +1856,7 @@ Il convient de noter qu’il peut exister un décalage entre l’année d’enga
 
 À titre d’exemple, un contribuable ayant acquis un logement en l’état futur d’achèvement en décembre 2017 bénéficiera de la réduction d’impôt au titre de l’année où le logement est achevé. Si le logement est achevé en février 2020, par exemple (soit dans la limite du délai de trente mois), le contribuable bénéficiera de la réduction d’impôt à compter de 2021 (au titre de l’imposition des revenus de 2020) ; s’il opte pour un engagement de location de douze années, la dépense fiscale afférente à cet investissement s’échelonnera jusqu’en 2032.
 
-● Le coût annuel cumulé des différentes mesures qui se sont succédé en faveur de l’investissement locatif neuf a fortement augmenté en vingt-cinq ans. Il est ainsi passé de 345 millions d’euros en 1989 à 1,85 milliard d’euros en 2016, avec des prévisions de 1,86 milliard pour l’année 2017 et de 1,96 milliard pour l’année 2018.
+- Le coût annuel cumulé des différentes mesures qui se sont succédé en faveur de l’investissement locatif neuf a fortement augmenté en vingt-cinq ans. Il est ainsi passé de 345 millions d’euros en 1989 à 1,85 milliard d’euros en 2016, avec des prévisions de 1,86 milliard pour l’année 2017 et de 1,96 milliard pour l’année 2018.
 
 Le dispositif « Scellier », y compris son volet dit « intermédiaire », représente à lui seul 60 % de la dépense fiscale enregistrée en 2016, soit près de 1,16 milliard d’euros.
 
@@ -1909,7 +1893,7 @@ QUATRE ANNÉES, PARALLÈLEMENT À SON RECENTRAGE GÉOGRAPHIQUE
 
 A.  LA PROROGATION DE LA RÉDUCTION D’IMPÔT JUSQU’AU 31 DÉCEMBRE 2021
 
-● Le présent article vient proroger de quatre années la réduction d’impôt « Pinel », en portant son terme au 31 décembre 2021 (a du 1° du I), ce qui permet de donner une visibilité certaine aux investisseurs.
+- Le présent article vient proroger de quatre années la réduction d’impôt « Pinel », en portant son terme au 31 décembre 2021 (a du 1° du I), ce qui permet de donner une visibilité certaine aux investisseurs.
 
 Seraient donc éligibles à l’avantage fiscal :
 
@@ -1923,7 +1907,7 @@ Seraient donc éligibles à l’avantage fiscal :
 
 - les locaux affectés à un usage autre que l’habitation acquis avant le 31 décembre 2021 et qui font ou ont fait l’objet de travaux de transformation en logements.
 
-● Le présent article prévoit la remise par le Gouvernement au Parlement d’un rapport d’évaluation de la réduction d’impôt « Pinel » avant le 31 décembre 2019, soit à mi-parcours de la période de prorogation de quatre années (III).
+- Le présent article prévoit la remise par le Gouvernement au Parlement d’un rapport d’évaluation de la réduction d’impôt « Pinel » avant le 31 décembre 2019, soit à mi-parcours de la période de prorogation de quatre années (III).
 
 Dans son rapport sur la situation et les perspectives des finances publiques publié en juin dernier, la Cour des comptes relevait que les dispositifs d’incitation fiscale à l’investissement locatif n’ont jamais été évalués par leurs différents concepteurs, et qu’ils ne faisaient pas l’objet de contrôles permettant de s’assurer que les contreparties des allégements fiscaux ont bien été assurées sur la durée impartie.
 
@@ -1938,11 +1922,11 @@ GÉOGRAPHIQUES LES PLUS TENDUES
 
 \1.  Le découpage du territoire en cinq zones
 
-● Le découpage du territoire national en zones A, B et C a été créé en 2003, dans le cadre du dispositif d’investissement locatif dit « Robien ». Il a été révisé en 2006, puis en 2009. La dernière révision a été réalisée par l’arrêté du 1er août 2014, mentionné supra, en application de l’article R. 304-1 du code de la construction et de l’habitation (CCH).
+- Le découpage du territoire national en zones A, B et C a été créé en 2003, dans le cadre du dispositif d’investissement locatif dit « Robien ». Il a été révisé en 2006, puis en 2009. La dernière révision a été réalisée par l’arrêté du 1er août 2014, mentionné supra, en application de l’article R. 304-1 du code de la construction et de l’habitation (CCH).
 
 Le territoire est désormais découpé en cinq zones (A bis, A, B1, B2 et C), de la plus tendue (A bis) à la plus détendue (C). Ce zonage s’appuie sur des critères statistiques liés aux dynamiques territoriales (évolution démographique, notamment), à la tension des marchés locaux et aux niveaux de loyers et de prix.
 
-● Selon les informations transmises par le ministère de la cohésion des territoires, les indicateurs retenus lors de la révision 2014 du zonage A/B/C étaient les suivants :
+- Selon les informations transmises par le ministère de la cohésion des territoires, les indicateurs retenus lors de la révision 2014 du zonage A/B/C étaient les suivants :
 
 - part des ménages locataires du parc privé et allocataires des aides au logement dont le taux d’effort est supérieur à 39 % (données Caisse nationale des allocations familiales – CNAF) ;
 
@@ -1964,9 +1948,7 @@ Le territoire est désormais découpé en cinq zones (A bis, A, B1, B2 et C), de
 
 <!-- p. 67 -->
 
-—
-
-—  67  —
+- 67 —
 
 Les six trois dern
 
@@ -1986,15 +1968,7 @@ ns de vie,
 
 et les
 
-● La c rd’hui, tel
-
-arte ci-ap l qu’issu d
-
-près prése de l’arrêté
-
-ente le z
-
-zonage gé ût 2014 :
+- La c rd’hui, tel arte ci-ap l qu’issu d près prése de l’arrêté ente le z zonage gé ût 2014 :
 
 éographiq
 
@@ -2159,7 +2133,7 @@ Troyes, La Roche-sur-Yon…), des communes de la grande couronne autour de Paris
 
 La zone C correspond au reste du territoire national.
 
-● Le tableau ci-après retrace la répartition de la population nationale entre les différentes zones :
+- Le tableau ci-après retrace la répartition de la population nationale entre les différentes zones :
 
 VENTILATION DE LA POPULATION, DU NOMBRE DE MÉNAGES ET DU NOMBRE DE
 
@@ -2182,7 +2156,7 @@ Aux termes de l’article R. 304-1 du CCH, l’arrêté établissant le classeme
 
 \2.  Le recentrage de la réduction d’impôt sur les logements situés dans les zones A bis, A et B1
 
-● Le présent article dispose qu’à compter du 31 décembre 2017, ne seront éligibles à l’avantage fiscal que les logements situés dans des communes relevant des zones A bis, A et B1, soit les zones classées dans des « zones géographiques se caractérisant par un déséquilibre important entre l’offre et la demande de logements entraînant des difficultés d’accès au logement sur le parc locatif existant ».
+- Le présent article dispose qu’à compter du 31 décembre 2017, ne seront éligibles à l’avantage fiscal que les logements situés dans des communes relevant des zones A bis, A et B1, soit les zones classées dans des « zones géographiques se caractérisant par un déséquilibre important entre l’offre et la demande de logements entraînant des difficultés d’accès au logement sur le parc locatif existant ».
 
 En effet, les dispositions prévoyant que les logements situés dans les zones B2 et C peuvent être éligibles à l’avantage fiscal, dès lors qu’ils se trouvent dans des communes ayant fait l’objet d’un agrément du représentant de l’État dans la région après avis (conforme dans le cas de la zone C, simple dans le cas de la zone B2) du comité régional de l’habitat et de l’hébergement, sont supprimées (b du 1° du I). Cette suppression emporte une coordination à l’article 279-0 bis A relatif à l’application du taux réduit de TVA (2° du I).
 
@@ -2195,7 +2169,7 @@ Cette mesure de recentrage s’inscrit dans le prolongement des préconisations 
 
 Néanmoins, le Rapporteur général estime qu’il serait nécessaire de prévoir une sortie plus progressive des communes relevant des zones B2 et C, lorsqu’elles ont obtenu un agrément les rendant éligibles au dispositif « Pinel ». Cela semble d’autant plus utile que le classement des communes dans les différentes zones géographiques n’apparaît pas toujours cohérent, et peut conduire à s’interroger sur les critères retenus pour l’établir.
 
-● Le tableau ci-après récapitule l’évolution du zonage du dispositif « Pinel » dans le temps, mise en regard avec celui du dispositif « Scellier », applicable entre le 1er janvier 2009 et le 31 décembre 2012 :
+- Le tableau ci-après récapitule l’évolution du zonage du dispositif « Pinel » dans le temps, mise en regard avec celui du dispositif « Scellier », applicable entre le 1er janvier 2009 et le 31 décembre 2012 :
 
 <!-- tableau id=p069-t392 pages=69 -->
 | Zone › Zones éligibles | « Scellier » (2009-2012) › A bis, A, B1 et B2 › C | « Duflot-Pinel » avant la LFI 2017 (2013-2016) › A bis, A, B1 › B2 (agrément du préfet | « Pinel » après LFI 2017 (2017) › A bis, A, B1 › B2 et C (agrément du | « Pinel » après LFI 2018 (2018-2021) › A bis, A, B1 |
@@ -2204,7 +2178,7 @@ Néanmoins, le Rapporteur général estime qu’il serait nécessaire de prévoi
 | › Zones non éligibles | – | C | – | B2 et C |
 <!-- /tableau -->
 
-● Selon les informations transmises au Rapporteur général, au 1er juillet 2017, 903 agréments délivrés au profit de communes de la zone B2 étaient actifs, soit environ un quart du total des communes et 60 % de la population totale de la zone B2.
+- Selon les informations transmises au Rapporteur général, au 1er juillet 2017, 903 agréments délivrés au profit de communes de la zone B2 étaient actifs, soit environ un quart du total des communes et 60 % de la population totale de la zone B2.
 
 (1) Rapport public thématique de la Cour des comptes sur le logement en Île-de-France, avril 2015.
 
@@ -2235,9 +2209,7 @@ Ces chiffres permettent de constater que les investissements réalisés en zone 
 
 Les informations figurant dans ce tableau montrent également qu’une part prépondérante des investissements « Pinel », soit plus de 60 %, est réalisée dans la zone B1, tandis qu’une très faible partie des investissements, inférieure à 3 %, relève de la zone A bis.
 
-● Le présent article prévoit des dispositions transitoires (II), pour accompagner l’exclusion des zones B2 et C du dispositif. Pour assurer la sécurité juridique des contribuables qui seraient engagés dans l’acquisition d’un logement en zone B2 ou en zone C, des dispositions sont proposées pour maintenir dans ces
-
-(1) Valdahon, Bain-de-Bretagne, Bréal-sous-Montfort, Châteaubourg, Châteaugiron, Combourg, Dol-de-
+- Le présent article prévoit des dispositions transitoires (II), pour accompagner l’exclusion des zones B2 et C du dispositif. Pour assurer la sécurité juridique des contribuables qui seraient engagés dans l’acquisition d’un logement en zone B2 ou en zone C, des dispositions sont proposées pour maintenir dans ces (1) Valdahon, Bain-de-Bretagne, Bréal-sous-Montfort, Châteaubourg, Châteaugiron, Combourg, Dol-de-
 
 Bretagne, Guichen, Janzé, Liffré, Melesse, Montauban-de-Bretagne, Montfort-sur-Meu, Vitré, Aizenay, Le Poiré-sur-Vie.
 
@@ -2252,11 +2224,11 @@ zones l’éligibilité des acquisitions de logements réalisées avant le 31 ma
 
 IV.  L’IMPACT BUDGÉTAIRE DE LA RÉFORME PROPOSÉE
 
-● Le coût budgétaire de cette mesure est évalué à 59 millions d’euros pour l’année 2019 – soit les pertes de recettes d’impôt sur le revenu au titre des investissements réalisés au cours de l’année 2018 –, à 159 millions d’euros en 2020, à 360 millions d’euros en 2021 et à 566 millions d’euros en 2022.
+- Le coût budgétaire de cette mesure est évalué à 59 millions d’euros pour l’année 2019 – soit les pertes de recettes d’impôt sur le revenu au titre des investissements réalisés au cours de l’année 2018 –, à 159 millions d’euros en 2020, à 360 millions d’euros en 2021 et à 566 millions d’euros en 2022.
 
 Le coût total de la prorogation est évalué à 6,9 milliards d’euros sur la période comprise entre 2019 et 2036 (1) – du fait de l’échelonnement de l’avantage fiscal sur une période pouvant aller jusqu’à douze ans et de la chronique d’achèvement des investissements.
 
-● Les chiffres sont fondés sur l’hypothèse d’une chronique d’achèvement des investissements de 30 % la première année, de 20 % la seconde et de 50 % la troisième année – car comme vu supra, il existe un décalage entre l’année d’engagement de l’investissement et l’année d’imputation de la réduction d’impôt.
+- Les chiffres sont fondés sur l’hypothèse d’une chronique d’achèvement des investissements de 30 % la première année, de 20 % la seconde et de 50 % la troisième année – car comme vu supra, il existe un décalage entre l’année d’engagement de l’investissement et l’année d’imputation de la réduction d’impôt.
 
 Par ailleurs, le nombre total de logements bénéficiant de la mesure a été estimé à 57 700, sur la base du nombre de logements réalisés en 2016 hors zone B2. Il est malaisé d’anticiper les effets du recentrage géographique proposé par le présent article. En tout état de cause, son impact sur la dépense fiscale devrait s’avérer assez limité, compte tenu de la part assez faible des investissements réalisés en zone B2, de l’ordre de 13 %, et de la possibilité d’un report des investissements sur les zones A bis, A et B1.
 
@@ -2271,7 +2243,7 @@ Ce chiffre est proche de celui constaté pour l’année 2015, pour laquelle le 
 
 31 000 euros par logement. Cette estimation est également cohérente avec le montant moyen des investissements, soit environ 175 000 euros, auquel s’appliquerait une réduction d’impôt de 18 % (en retenant un engagement de location de neuf années).
 
-● En l’absence de réponses du Gouvernement aux questions du Rapporteur général sur la chronique de coût de la prorogation de quatre années du dispositif « Pinel », il est difficile d’établir une projection de la dépense fiscale associée au dispositif jusqu’à son extinction. Néanmoins, sur la base de chiffres non actualisés, car transmis en 2016 lors de la prorogation d’un an réalisée par la loi de finances pour 2017, ainsi que des données de l’évaluation préalable sur l’effet budgétaire de la présente prorogation en 2019, 2020, 2021 et 2022, il est possible d’établir le tableau suivant :
+- En l’absence de réponses du Gouvernement aux questions du Rapporteur général sur la chronique de coût de la prorogation de quatre années du dispositif « Pinel », il est difficile d’établir une projection de la dépense fiscale associée au dispositif jusqu’à son extinction. Néanmoins, sur la base de chiffres non actualisés, car transmis en 2016 lors de la prorogation d’un an réalisée par la loi de finances pour 2017, ainsi que des données de l’évaluation préalable sur l’effet budgétaire de la présente prorogation en 2019, 2020, 2021 et 2022, il est possible d’établir le tableau suivant :
 
 <!-- tableau id=p072-t262 pages=72 unite="(en millions d’euros)" -->
 PROJECTION DE LA DÉPENSE FISCALE ASSOCIÉE AU DUFLOT-PINEL À PARTIR DE 2014
@@ -3707,9 +3679,7 @@ L’objectif de la mesure de reconduction du dispositif est de maintenir pour qu
 
 <!-- p. 125 -->
 
-—
-
-—  125  —
+- 125 —
 
 Par aill nde de log uf est prog
 
@@ -4928,29 +4898,19 @@ Cependant, ce « mitage » doit être relativisé dans la mesure où de nombreus
 
 - l’encadrement strict de la déductibilité des charges financières :
 
-• encadrement de la déductibilité des intérêts servis aux actionnaires et
+- encadrement de la déductibilité des intérêts servis aux actionnaires et aux entreprises liées ;
 
-aux entreprises liées ;
+- outil de lutte contre les dispositifs hybrides ;
 
-• outil de lutte contre les dispositifs hybrides ;
+- encadrement de la déductibilité des charges financières afférentes à l’acquisition de titres de participation ;
 
-• encadrement de la déductibilité des charges financières afférentes à
-
-l’acquisition de titres de participation ;
-
-• plafonnement général à 3 millions d’euros de la déductibilité intégrale
-
-des charges financières nettes ;
+- plafonnement général à 3 millions d’euros de la déductibilité intégrale des charges financières nettes ;
 
 - restrictions des exonérations et quasi-exonérations :
 
-• diminution de la quasi-exonération d’IS sur les plus-values de long
+- diminution de la quasi-exonération d’IS sur les plus-values de long terme réalisées lors de la cession de titres de participation, de 95 % à 88 % ;
 
-terme réalisées lors de la cession de titres de participation, de 95 % à 88 % ;
-
-• suppression de l’exonération totale des dividendes versés au sein d’un
-
-groupe fiscalement intégré (création d’une quote-part de 1 %).
+- suppression de l’exonération totale des dividendes versés au sein d’un groupe fiscalement intégré (création d’une quote-part de 1 %).
 
 Ces réformes ont ainsi conduit à ce que l’assiette de l’IS soit élargie. Pourtant, le taux de l’IS est resté élevé, pénalisant les entreprises et s’inscrivant à rebours du principe fiscal selon lequel un bon impôt est un impôt à assiette large et à taux faible.
 
@@ -5076,9 +5036,7 @@ Enfin, le II du présent article procède aux coordinations requises par la nouv
 
 Concrètement, la trajectoire proposée est la suivante :
 
-- aucune modification n’est apportée à l’étape 2017 prévue dans la loi de finances pour 2017, à savoir l’application d’un taux de 28 % pour les
-
-(1) Pour plus de précisions sur les modalités de détermination du taux effectif de CVAE pour les sociétés membres de tels groupe, il est renvoyé au commentaire précité de l’article 7 du présent projet de loi de finances.
+- aucune modification n’est apportée à l’étape 2017 prévue dans la loi de finances pour 2017, à savoir l’application d’un taux de 28 % pour les (1) Pour plus de précisions sur les modalités de détermination du taux effectif de CVAE pour les sociétés membres de tels groupe, il est renvoyé au commentaire précité de l’article 7 du présent projet de loi de finances.
 
 <!-- p. 161 -->
 <!-- entete-page: — 161 — -->
@@ -5145,12 +5103,12 @@ Le présent article procède à de nombreuses coordinations liées à la baisse 
 
 Les C, D et G du I ajustent les taux des retenues à la source et prélèvements applicables lorsque le bénéficiaire des revenus imposés ne dispose pas d’une installation professionnelle permanente en France, afin de les aligner sur la baisse du taux normal prévue par le présent article, à savoir 31 % en 2019, 28 % en 2020, 26,5 % en 2021 et 25 % à compter de 2022.
 
-● Le C porte sur la retenue à la source prévue à l’article 182 B du CGI, qui concerne certains revenus non salariaux tirés de prestations réalisées en France (ainsi que les salaires payés à raison de prestations sportives, qui ne sont pas concernées par le dispositif proposé). Le taux de cette retenue à la source, pour les revenus dans le champ du présent article, est de 33 1/3 % (il est de 75 % lorsque le bénéficiaire des revenus est établi dans un État ou territoire non coopératif ─ ETNC ─ au sens de l’article 238-0 A du CGI). Le C aligne le taux de 33 1/3 % sur le taux normal de l’IS résultant de la trajectoire proposée.
+- Le C porte sur la retenue à la source prévue à l’article 182 B du CGI, qui concerne certains revenus non salariaux tirés de prestations réalisées en France (ainsi que les salaires payés à raison de prestations sportives, qui ne sont pas concernées par le dispositif proposé). Le taux de cette retenue à la source, pour les revenus dans le champ du présent article, est de 33 1/3 % (il est de 75 % lorsque le bénéficiaire des revenus est établi dans un État ou territoire non coopératif ─ ETNC ─ au sens de l’article 238-0 A du CGI). Le C aligne le taux de 33 1/3 % sur le taux normal de l’IS résultant de la trajectoire proposée.
 
 <!-- p. 163 -->
 <!-- entete-page: — 163 — -->
 
-● Le D porte sur la retenue à la source applicable aux produits distribués par des sociétés françaises à des non-résidents prévue à l’article 119 bis du CGI, et dont les taux sont fixés à l’article 187 du même code. Quatre taux sont applicables en fonction des revenus et de leurs bénéficiaires :
+- Le D porte sur la retenue à la source applicable aux produits distribués par des sociétés françaises à des non-résidents prévue à l’article 119 bis du CGI, et dont les taux sont fixés à l’article 187 du même code. Quatre taux sont applicables en fonction des revenus et de leurs bénéficiaires :
 
 - un taux de 21 % pour les revenus de capitaux mobiliers soumis à l’IS, éligibles à l’abattement de 40 % et bénéficiant à des personnes physiques ;
 
@@ -5162,7 +5120,7 @@ Les C, D et G du I ajustent les taux des retenues à la source et prélèvements
 
 C’est ce dernier taux de 30 % que le D modifie, l’alignant sur le taux normal résultant de la trajectoire proposée.
 
-● Le G, enfin, porte sur le prélèvement prévu à l’article 244 bis du CGI relatif au prélèvement applicable aux bénéfices industriels et commerciaux réalisés par des contribuables qui n’ont pas d’établissement en France, et dont le taux est de 33 1/3 % (et de 75 % lorsque le contribuable est établi dans un ETNC). Là aussi, ce taux de 33 1/3 % est modifié pour être aligné sur le taux normal résultant de la trajectoire proposée.
+- Le G, enfin, porte sur le prélèvement prévu à l’article 244 bis du CGI relatif au prélèvement applicable aux bénéfices industriels et commerciaux réalisés par des contribuables qui n’ont pas d’établissement en France, et dont le taux est de 33 1/3 % (et de 75 % lorsque le contribuable est établi dans un ETNC). Là aussi, ce taux de 33 1/3 % est modifié pour être aligné sur le taux normal résultant de la trajectoire proposée.
 
 \2.  L’ajustement du mécanisme d’encadrement de déductibilité des charges afférentes aux redevances de propriété intellectuelle
 
@@ -5406,7 +5364,7 @@ La nouvelle trajectoire proposée par le présent article prévoit qu’au-delà
 
 Cette modification au titre de l’année 2019 emporte quatre effets.
 
-● En premier lieu, elle met fin à la distinction reposant sur le chiffre d’affaires et supprime donc l’important effet de seuil que celle-ci entraînait. Le tableau suivant illustre l’effet de seuil ainsi produit, à travers la situation de deux entreprises dont le chiffre d’affaires n’est séparé que d’un euro.
+- En premier lieu, elle met fin à la distinction reposant sur le chiffre d’affaires et supprime donc l’important effet de seuil que celle-ci entraînait. Le tableau suivant illustre l’effet de seuil ainsi produit, à travers la situation de deux entreprises dont le chiffre d’affaires n’est séparé que d’un euro.
 
 <!-- p. 171 -->
 <!-- entete-page: — 171 — -->
@@ -5428,15 +5386,15 @@ En application de la loi de finances pour 2017, la charge fiscale de l’entrepr
 
 La nouvelle trajectoire supprime cet effet de seuil, qui aurait pu entraîner des conséquences négatives en termes de croissance pour les entreprises.
 
-● En deuxième lieu, pour les entreprises dont le chiffre d’affaires n’excède pas un milliard d’euros, la nouvelle trajectoire conduira, en 2019, à une imposition plus importante puisque le taux normal sera de 31 % et non de 28 %.
+- En deuxième lieu, pour les entreprises dont le chiffre d’affaires n’excède pas un milliard d’euros, la nouvelle trajectoire conduira, en 2019, à une imposition plus importante puisque le taux normal sera de 31 % et non de 28 %.
 
 Cependant, la totalité des TPE et la très grande majorité des autres PME ne seront pas concernées par cette étape, leur bénéfice n’excédant pas 500 000 euros. D’après l’évaluation préalable du présent article, la nouvelle étape 2019 fera 27 174 « perdants ». Si ce chiffre peut paraître important, il convient de le rapporter à celui des entreprises soumises à l’IS, soit 1,5 million.
 
 En conséquence, moins de 2 % des entreprises concernées par le présent article paieront un IS plus élevé en 2019 par rapport à la trajectoire de la loi de finances pour 2017. En tout état de cause, en 2020, l’IS dû au titre des deux trajectoires sera le même, tandis qu’à compter de 2021, et plus encore à compter de 2022, la nouvelle trajectoire bénéficiera à toutes les entreprises.
 
-● En troisième lieu, cette trajectoire allégera dès 2019 la charge pesant sur les entreprises de taille intermédiaire (ETI) les plus importantes et les grandes entreprises, qui auraient dû attendre 2020 pour profiter d’une baisse substantielle dans le cadre de la précédente trajectoire.
+- En troisième lieu, cette trajectoire allégera dès 2019 la charge pesant sur les entreprises de taille intermédiaire (ETI) les plus importantes et les grandes entreprises, qui auraient dû attendre 2020 pour profiter d’une baisse substantielle dans le cadre de la précédente trajectoire.
 
-● Enfin, en quatrième et dernier lieu, la suppression de la distinction en fonction du chiffre d’affaires permettra, dès 2019, d’afficher un taux facial en diminution, là où la trajectoire prévue par la loi de finances pour 2017 supposait pour cela d’attendre 2020.
+- Enfin, en quatrième et dernier lieu, la suppression de la distinction en fonction du chiffre d’affaires permettra, dès 2019, d’afficher un taux facial en diminution, là où la trajectoire prévue par la loi de finances pour 2017 supposait pour cela d’attendre 2020.
 
 <!-- p. 172 -->
 <!-- entete-page: — 172 — -->
@@ -5455,11 +5413,9 @@ Compte tenu de la nouvelle trajectoire de baisse du taux normal de l’IS, qui p
 
 Le maintien du périmètre du taux réduit au plafond de 7,63 millions de chiffre d’affaires se justifie par plusieurs séries de considérations, au-delà des critiques précédemment mentionnées dont l’outil fait l’objet (Cf. supra, II, B, 6).
 
-● En premier lieu, le rehaussement prévu à compter de 2019, s’il conduisait à englober l’ensemble des PME – à l’exception de celles dont le chiffre d’affaires aurait été exactement de 50 millions d’euros –, aurait concerné environ 20 400 entreprises, d’après les données contenues dans l’évaluation préalable, là où le nombre actuel de bénéficiaires du taux réduit s’élève à 708 000 entreprises (1). Si le nombre de bénéficiaires potentiels n’est naturellement pas négligeable, l’essentiel des PME profitent cependant déjà du dispositif.
+- En premier lieu, le rehaussement prévu à compter de 2019, s’il conduisait à englober l’ensemble des PME – à l’exception de celles dont le chiffre d’affaires aurait été exactement de 50 millions d’euros –, aurait concerné environ 20 400 entreprises, d’après les données contenues dans l’évaluation préalable, là où le nombre actuel de bénéficiaires du taux réduit s’élève à 708 000 entreprises (1). Si le nombre de bénéficiaires potentiels n’est naturellement pas négligeable, l’essentiel des PME profitent cependant déjà du dispositif.
 
-● En deuxième lieu, le gain fiscal qu’auraient retiré les PME concernées en 2019 aurait été de moins de 5 000 euros (4 955,6 euros exactement, correspondant à la différence entre l’impôt dû sur 38 120 euros de bénéfice à un taux de 28 % et l’impôt dû sur le même montant à un taux de 15 %). Le tableau suivant illustre, pour différentes PME rendues éligibles au taux réduit à compter
-
-(1) Documents annexés au projet de loi de finances pour 2018, Évaluations des voies et moyens, tome II,
+- En deuxième lieu, le gain fiscal qu’auraient retiré les PME concernées en 2019 aurait été de moins de 5 000 euros (4 955,6 euros exactement, correspondant à la différence entre l’impôt dû sur 38 120 euros de bénéfice à un taux de 28 % et l’impôt dû sur le même montant à un taux de 15 %). Le tableau suivant illustre, pour différentes PME rendues éligibles au taux réduit à compter (1) Documents annexés au projet de loi de finances pour 2018, Évaluations des voies et moyens, tome II,
 
 Dépenses fiscales, page 228.
 
@@ -5487,7 +5443,7 @@ Source : commission des finances, d’après les ratios de bénéfice sur chiffr
 
 De façon logique, plus le chiffre d’affaires est grand, plus le bénéfice imposable est important et plus l’impact du taux réduit est marginal. Pour les plus grandes des PME, le bénéfice du taux réduit est de l’ordre de 1 % de l’impôt dû, voire moins.
 
-● En troisième lieu, ainsi qu’il a été vu, le coût du rehaussement aurait été de l’ordre de 100 millions d’euros. Cela est loin d’être neutre, surtout pour un dispositif qui, s’il pouvait se justifier dans le cadre de la précédente trajectoire, a perdu son utilité au regard de l’amplification de la baisse du taux normal. La nouvelle trajectoire est en effet plus intéressante pour l’ensemble des entreprises, y compris celles qui ne bénéficieront pas du taux réduit.
+- En troisième lieu, ainsi qu’il a été vu, le coût du rehaussement aurait été de l’ordre de 100 millions d’euros. Cela est loin d’être neutre, surtout pour un dispositif qui, s’il pouvait se justifier dans le cadre de la précédente trajectoire, a perdu son utilité au regard de l’amplification de la baisse du taux normal. La nouvelle trajectoire est en effet plus intéressante pour l’ensemble des entreprises, y compris celles qui ne bénéficieront pas du taux réduit.
 
 ## b. Le gain supérieur tiré de la trajectoire proposée
 
@@ -5854,9 +5810,7 @@ Le préfinancement repose sur les principes suivants :
 
 <!-- p. 184 -->
 
-—
-
-—  184  —
+- 184 —
 
 - enfin, ance, pou prises (TPE
 
@@ -5916,13 +5870,7 @@ a créance
 
 estimé
 
-- indire de un préf
-
-ectement, e
-
-en fournis ent à l’entr
-
-ssant une g reprise.
+- indire de un préf ectement, e en fournis ent à l’entr ssant une g reprise.
 
 garantie à
 
@@ -5978,63 +5926,27 @@ n cas d’ex
 
 ur l’impôt
 
-- Ve
-
-ersement de ossibilité de
-
-es salaires ( e recourir au
-
-(« millésime
-
-e N ») cement (85
+- Ve ersement de ossibilité de es salaires ( e recourir au (« millésime e N ») cement (85
 
 # N
 
 # N
 
-- Po
-
-u préfinanc
+- Po u préfinanc
 
 % du CICE
 
 E N)
 
-- Im
-
-mputation du
-
-u CICE N s ment intégra
-
-sur l’IS ou l al de la fract
-
-l’IR dû au t tion non uti
-
-titre de N ilisée pour
+- Im mputation du u CICE N s ment intégra sur l’IS ou l al de la fract l’IR dû au t tion non uti titre de N ilisée pour
 
 # N+
 
 # +1
 
-- Re
+- Re emboursem certaines en ntreprises
 
-emboursem
-
-certaines en
-
-ntreprises
-
-- Im
-
-mputation du
-
-u CICE N s
-
-sur l’IS ou l
-
-l’IR dû au t
-
-titre de N +
+- Im mputation du u CICE N s sur l’IS ou l l’IR dû au t titre de N +
 
 + 1 (si excéd
 
@@ -6044,17 +5956,7 @@ dent)
 
 # +2
 
-- Im
-
-mputation du
-
-u CICE N s
-
-sur l’IS ou l
-
-l’IR dû au t
-
-titre de N +
+- Im mputation du u CICE N s sur l’IS ou l l’IR dû au t titre de N +
 
 + 2 (si excéd
 
@@ -6064,17 +5966,7 @@ dent)
 
 # +3
 
-- Im
-
-mputation du
-
-u CICE N s ment de la fr
-
-sur l’IS ou l raction non
-
-l’IR dû au t
-
-titre de N +
+- Im mputation du u CICE N s ment de la fr sur l’IS ou l raction non l’IR dû au t titre de N +
 
 + 3 (si excéd
 
@@ -6084,13 +5976,7 @@ dent)
 
 # +4
 
-- Re
-
-emboursem
-
-utilisée (si
-
-excédent)
+- Re emboursem utilisée (si excédent)
 
 Source :
 
@@ -6476,9 +6362,7 @@ N.B. : les données relatives au secteur agricole, comprises dans « Autres » e
 
 <!-- p. 194 -->
 
-—
-
-—  194  —
+- 194 —
 
 C.
 
@@ -6801,15 +6685,11 @@ Le présent article, qui s’inscrit dans le cadre de la transformation du CICE 
 
 - il supprime, à compter de 2019, le CICE. À cet effet, le 2° de son I abroge :
 
-• l’article 244 quater C du CGI, consacrant le CICE ;
+- l’article 244 quater C du CGI, consacrant le CICE ;
 
-• les articles 199 ter C et 220 C du CGI, relatifs aux modalités de
+- les articles 199 ter C et 220 C du CGI, relatifs aux modalités de consommation du CICE pour les entreprises à l’IR et à l’IS ;
 
-consommation du CICE pour les entreprises à l’IR et à l’IS ;
-
-• le c du 1 de l’article 223 O du CGI, relatif aux modalités de
-
-consommation du CICE dans le cadre des groupes fiscalement intégrés.
+- le c du 1 de l’article 223 O du CGI, relatif aux modalités de consommation du CICE dans le cadre des groupes fiscalement intégrés.
 
 En outre, est supprimé le deuxième alinéa de l’article L. 172 G du livre des procédures fiscales, relatif au droit de reprise de l’administration au titre du CICE (III du présent article).
 
@@ -7008,13 +6888,11 @@ La suppression du CICE, de même que, pour 2018, le rétablissement du taux ant�
 
 L’article 8 du projet de loi de financement de la sécurité sociale pour 2018 prévoit un renforcement des allégements de cotisations patronales, selon deux modalités complémentaires.
 
-● D’une part, une réduction de 6 points des cotisations maladie dues par les employeurs, pour les rémunérations n’excédant pas 2,5 SMIC. La mesure consistant à ramener le taux du CICE à la situation de 2017, soit 6 %, permet une concordance avec cet allégement. Cette mesure est traduite par l’introduction d’un nouvel article L. 241-2-1 dans le code de la sécurité sociale (CSS).
+- D’une part, une réduction de 6 points des cotisations maladie dues par les employeurs, pour les rémunérations n’excédant pas 2,5 SMIC. La mesure consistant à ramener le taux du CICE à la situation de 2017, soit 6 %, permet une concordance avec cet allégement. Cette mesure est traduite par l’introduction d’un nouvel article L. 241-2-1 dans le code de la sécurité sociale (CSS).
 
 Cette réduction de 6 points peut être vue comme un « équivalent CICE » en matière de charges patronales (1). Elle conduira à ce que le taux de cotisation, établi à 12,89 % en 2017, soit ramené à 6,89 %.
 
-● D’autre part, une extension de l’allégement général des cotisations patronales, applicable aux rémunérations comprises entre un SMIC et 1,6 SMIC, aux cotisations patronales d’assurance chômage et de retraite complémentaire (dont la cotisation pour l’association pour la gestion du fonds de financement – AGF). Cette mesure, traduite par une modification de l’article L. 241-13 du CSS, conduira à une réduction supplémentaire des cotisations patronales de (1) Rapport au nom de la commission des affaires sociales sur le projet de loi de financement de la sécurité
-
-sociale pour 2018, Assemblée nationale, XVe législature, n° 316, 18 octobre 2017, page 163.
+- D’autre part, une extension de l’allégement général des cotisations patronales, applicable aux rémunérations comprises entre un SMIC et 1,6 SMIC, aux cotisations patronales d’assurance chômage et de retraite complémentaire (dont la cotisation pour l’association pour la gestion du fonds de financement – AGF). Cette mesure, traduite par une modification de l’article L. 241-13 du CSS, conduira à une réduction supplémentaire des cotisations patronales de (1) Rapport au nom de la commission des affaires sociales sur le projet de loi de financement de la sécurité sociale pour 2018, Assemblée nationale, XVe législature, n° 316, 18 octobre 2017, page 163.
 
 <!-- p. 205 -->
 <!-- entete-page: — 205 — -->
@@ -7035,7 +6913,7 @@ Ainsi, au niveau du SMIC, seront intégralement exonérées :
 
 Les seules charges patronales qui subsisteront au niveau du SMIC seront la contribution au dialogue social, la cotisation « AGS » (Association pour la gestion du régime d’assurance des créances des salariés), la taxe d’apprentissage et, pour certaines entreprises, la participation à l’effort de construction et la participation à la formation professionnelle.
 
-● Le coût de la réduction des cotisations maladie est évalué à près de 21,6 milliards d’euros par an. Celui de l’extension du champ de l’allégement général est évalué à près de 3,3 milliards. Le coût total de la mesure serait de 24,8 milliards d’euros par an. Le tableau suivant dresse la synthèse des aspects budgétaires du dispositif.
+- Le coût de la réduction des cotisations maladie est évalué à près de 21,6 milliards d’euros par an. Celui de l’extension du champ de l’allégement général est évalué à près de 3,3 milliards. Le coût total de la mesure serait de 24,8 milliards d’euros par an. Le tableau suivant dresse la synthèse des aspects budgétaires du dispositif.
 
 IMPACT FINANCIER DES ALLÉGEMENTS DE CHARGES PATRONALES
 
@@ -7263,9 +7141,7 @@ GAIN POUR LES ENTREPRISES À L’HORIZON 2023
 
 <!-- p. 213 -->
 
-—
-
-—  213  —
+- 213 —
 
 En tout formation,
 
@@ -7389,17 +7265,7 @@ secteurs
 
 ’euros (1) ;
 
-- l’indu
-
-ustrie devr
-
-rait réalise
-
-r un gain n
-
-net de 2 m
-
-milliards d
+- l’indu ustrie devr rait réalise r un gain n net de 2 m milliards d
 
 ;
 
@@ -7421,29 +7287,7 @@ milliards
 
 d’euro
 
-- le sec al de l’IS,
-
-cteur non
-
-lucratif, énéficier d
-
-bien que des allégem
-
-non conc ments à ha
-
-cerné par auteur de 2
-
-la baisse 2 milliards
-
-e du taux
-
-norma
-
-devrait bé
-
-s d’euros,
-
-(1) D’ap (2) Id.
+- le sec al de l’IS, cteur non lucratif, énéficier d bien que des allégem non conc ments à ha cerné par auteur de 2 la baisse 2 milliards e du taux norma devrait bé s d’euros, (1) D’ap (2) Id.
 
 près l’évaluat
 
@@ -7569,13 +7413,9 @@ Sont concernés :
 
 - les mutuelles régies par le code de la mutualité :
 
-• qui emploient moins de trente salariés lorsqu’elles pratiquent des
+- qui emploient moins de trente salariés lorsqu’elles pratiquent des opérations d’assurance et de capitalisation (régies par le livre II du code de la mutualité) ;
 
-opérations d’assurance et de capitalisation (régies par le livre II du code de la mutualité) ;
-
-• sans condition d’effectif lorsqu’elles relèvent du livre III du code de la
-
-mutualité, c’est-à-dire lorsqu’elles pratiquent la prévention, l’action sociale et la gestion de réalisations sanitaires et sociales ;
+- sans condition d’effectif lorsqu’elles relèvent du livre III du code de la mutualité, c’est-à-dire lorsqu’elles pratiquent la prévention, l’action sociale et la gestion de réalisations sanitaires et sociales ;
 
 <!-- p. 218 -->
 <!-- entete-page: — 218 — -->
@@ -7778,9 +7618,7 @@ Toutefois, un certain nombre d’exonérations sont prévues. Peuvent ainsi êtr
 
 - les rémunérations versées aux apprentis par les entreprises qui emploient au plus dix salariés ;
 
-- les employeurs qui exercent une profession agricole au sens des dispositions régissant la mutualité sociale agricole (MSA), ce qui recouvre
-
-(1) Sont également exonérés les employeurs dont le chiffre d’affaires de l’année précédant celle de versement des rémunérations n’excède pas les plafonds de la franchise en base de TVA, prévus à l’article 293 B du CGI. (2) En conséquence, les rémunérations qui seraient versées, de façon dérogatoire, directement depuis les budgets annexes et les comptes spéciaux du Trésor sont assujetties à la taxe sur les salaires.
+- les employeurs qui exercent une profession agricole au sens des dispositions régissant la mutualité sociale agricole (MSA), ce qui recouvre (1) Sont également exonérés les employeurs dont le chiffre d’affaires de l’année précédant celle de versement des rémunérations n’excède pas les plafonds de la franchise en base de TVA, prévus à l’article 293 B du CGI. (2) En conséquence, les rémunérations qui seraient versées, de façon dérogatoire, directement depuis les budgets annexes et les comptes spéciaux du Trésor sont assujetties à la taxe sur les salaires.
 
 <!-- p. 225 -->
 <!-- entete-page: — 225 — -->
@@ -8082,9 +7920,7 @@ Le troisième taux majoré de la taxe sur les salaires, de 20 %, a été introdu
 
 <!-- p. 233 -->
 
-—
-
-—  233  —
+- 233 —
 
 En 201 le estimait de 100 mil
 
@@ -8886,11 +8722,11 @@ C.  LES TAXES ADDITIONNELLES À LA CFE
 
 Les redevables de la CFE sont assujettis à deux taxes consulaires additionnelles perçues au profit des chambres de commerce et d’industrie (CCI) et des chambres de métiers et de l’artisanat (CMA).
 
-● D’une part, l’article 1600 du CGI prévoit une taxe additionnelle à la CFE pour frais de CCI (1). Elle est due proportionnellement à la base d’imposition des contribuables – y compris donc la base minimum, lorsqu’elle s’applique. Le taux est fixé par les CCI.
+- D’une part, l’article 1600 du CGI prévoit une taxe additionnelle à la CFE pour frais de CCI (1). Elle est due proportionnellement à la base d’imposition des contribuables – y compris donc la base minimum, lorsqu’elle s’applique. Le taux est fixé par les CCI.
 
 Par dérogation, et en application de l’article 1600 A du CGI, la taxe additionnelle due par les micro-entrepreneurs est assise sur le chiffre d’affaires, selon un taux variable en fonction de l’activité (2).
 
-● D’autre part, l’article 1601 du CGI prévoit une taxe pour frais de CMA due par les entreprises soumises à l’obligation de s’inscrire au répertoire des métiers ou qui y demeurent immatriculées. Cette taxe est composée d’un droit fixe et de deux droits additionnels, dont un additionnel à la CFE qui ne peut excéder 60 % du droit fixe (3).
+- D’autre part, l’article 1601 du CGI prévoit une taxe pour frais de CMA due par les entreprises soumises à l’obligation de s’inscrire au répertoire des métiers ou qui y demeurent immatriculées. Cette taxe est composée d’un droit fixe et de deux droits additionnels, dont un additionnel à la CFE qui ne peut excéder 60 % du droit fixe (3).
 
 À l’image de ce qui existe pour la taxe additionnelle allouée aux CCI, celle perçue au profit des CMA prévoit une dérogation pour les micro-entrepreneurs. L’article 1601-0 A du CGI, auquel est prévue cette dérogation, fixe également le taux applicable, variable selon la nature de l’activité (4).
 
@@ -8984,18 +8820,16 @@ B.  L’EXONÉRATION DES TAXES CONSULAIRES ADDITIONNELLES
 
 Les 1°, 2° et 3° du I du présent article, par coordination, prévoient d’exonérer des taxes consulaires additionnelles les redevables bénéficiant de l’exonération de cotisation minimum de CFE.
 
-● Le 1° complète le I de l’article 1600 du CGI, relatif à la taxe pour frais de CCI, en y rétablissant un 12° exonérant de cette taxe les redevables précédemment mentionnés. L’exonération porte sur l’ensemble de la taxe, dans ses deux composantes (taxe additionnelle à la CFE et taxe additionnelle à la CVAE – cette dernière n’étant en tout état de cause pas due dans la mesure où elle
-
-(1) Règlement (UE) n° 1407/2013 de la Commission, du 18 décembre 2013, relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides de minimis.
+- Le 1° complète le I de l’article 1600 du CGI, relatif à la taxe pour frais de CCI, en y rétablissant un 12° exonérant de cette taxe les redevables précédemment mentionnés. L’exonération porte sur l’ensemble de la taxe, dans ses deux composantes (taxe additionnelle à la CFE et taxe additionnelle à la CVAE – cette dernière n’étant en tout état de cause pas due dans la mesure où elle (1) Règlement (UE) n° 1407/2013 de la Commission, du 18 décembre 2013, relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides de minimis.
 
 <!-- p. 260 -->
 <!-- entete-page: — 260 — -->
 
 est assise sur une fraction de la CVAE due, qui n’est effectivement due qu’à partir d’un chiffre d’affaires de 500 000 euros).
 
-● Le 2° complète le sixième alinéa de l’article 1601 du CGI (1), relatif à la taxe pour frais de CMA, afin d’ajouter après la mention des redevables de cette taxe et des personnes dégrevées d’office, que les redevables exonérés de la cotisation minimum de CFE sont également exonérés des droits composant cette taxe.
+- Le 2° complète le sixième alinéa de l’article 1601 du CGI (1), relatif à la taxe pour frais de CMA, afin d’ajouter après la mention des redevables de cette taxe et des personnes dégrevées d’office, que les redevables exonérés de la cotisation minimum de CFE sont également exonérés des droits composant cette taxe.
 
-● Enfin, le 3° modifie l’article 1601-0 A du CGI, relatif aux modalités de calcul de la taxe pour frais de CMA due par les micro-entrepreneurs.
+- Enfin, le 3° modifie l’article 1601-0 A du CGI, relatif aux modalités de calcul de la taxe pour frais de CMA due par les micro-entrepreneurs.
 
 Il s’agit en quelque sorte d’une coordination de coordination, rendue nécessaire par la terminologie employée aux articles 1601 et 1601-0 A. En effet, la nouvelle rédaction proposée de l’article 1601 prévoit d’exonérer les redevables non pas de la taxe en tant que telle, mais des droits la composant (cela revenant en pratique au même). Or, l’article 1601-0 A, relatif aux micro-entrepreneurs, porte sur le calcul non des droits, mais de la taxe elle-même qui, pour ces micro-entrepreneurs, n’est pas constituée de droits mais assise sur le chiffre d’affaires. En conséquence, une simple exonération des droits n’aurait pas eu pour effet d’exonérer automatiquement les micro-entrepreneurs, puisqu’ils ne versent pas ces droits mais directement la taxe, calculée selon des modalités particulières. C’est pourquoi le présent article prévoit une modification expresse de l’article 1601-0 A.
 
@@ -9995,9 +9829,9 @@ Aux termes de l’article L. 5423-26 du code du travail, les salariés des emplo
 
 En principe, ces salariés ne relèvent pas de la cotisation chômage du régime de l’Unédic. Si, comme les salariés du secteur privé, ils ont droit à une allocation chômage en cas de perte d’emploi (article L. 5424-1 du code du travail), le risque chômage est en principe auto-assuré par les employeurs publics (article L. 5424-2 du même code).
 
-● Se trouvent nécessairement dans le champ de la CES – et non de la cotisation salariale chômage au taux de 2,4 % –, tous les agents fonctionnaires et non fonctionnaires de l’État et de ses établissements publics administratifs, les agents titulaires des collectivités territoriales, les agents statutaires des autres établissements publics administratifs, ainsi que les militaires.
+- Se trouvent nécessairement dans le champ de la CES – et non de la cotisation salariale chômage au taux de 2,4 % –, tous les agents fonctionnaires et non fonctionnaires de l’État et de ses établissements publics administratifs, les agents titulaires des collectivités territoriales, les agents statutaires des autres établissements publics administratifs, ainsi que les militaires.
 
-● Se trouvent en principe dans le champ de la CES les salariés employés par :
+- Se trouvent en principe dans le champ de la CES les salariés employés par :
 
 - les entreprises inscrites au répertoire national des entreprises contrôlées majoritairement par l’État (1), les établissements publics à caractère industriel et commercial des collectivités territoriales, les sociétés d’économie mixte dans lesquelles ces collectivités ont une participation majoritaire ;
 
@@ -10007,9 +9841,7 @@ En principe, ces salariés ne relèvent pas de la cotisation chômage du régime
 
 Toutefois, ces différents employeurs ont la faculté, par l’exercice d’une option irrévocable, de se placer sous le régime d’assurance chômage de droit commun, de préférence à l’auto-assurance ; dans ce cas, les salariés sont assujettis à des cotisations salariales chômage au taux prévu par la convention Unédic, soit 2,4 %, tandis que le taux des cotisations patronales s’élève à 4,05 %.
 
-● Enfin, se trouvent également dans le champ de la CES, en principe, les agents non titulaires des collectivités territoriales et les agents non statutaires des établissements publics administratifs autres que ceux de l’État, ainsi que les agents non statutaires des groupements d’intérêt public, les agents non titulaires des établissements publics d’enseignement supérieur et des établissements publics à
-
-(1) Par exemple La Poste, la SNCF, la RATP, Naval Group…
+- Enfin, se trouvent également dans le champ de la CES, en principe, les agents non titulaires des collectivités territoriales et les agents non statutaires des établissements publics administratifs autres que ceux de l’État, ainsi que les agents non statutaires des groupements d’intérêt public, les agents non titulaires des établissements publics d’enseignement supérieur et des établissements publics à (1) Par exemple La Poste, la SNCF, la RATP, Naval Group…
 
 <!-- p. 302 -->
 <!-- entete-page: — 302 — -->
@@ -10022,7 +9854,7 @@ Pour ces salariés, leurs employeurs peuvent choisir, pour leur indemnisation, e
 
 - lorsque l’employeur a adhéré au régime de l’Unédic, la cotisation chômage du salarié est égale au montant de CES qu’il aurait dû verser en application de l’article L. 5423-26 du code du travail (article R. 5424-1) ; l’employeur supporte la différence entre ce montant et la cotisation globale due (soit la part salariale restante et la part patronale).
 
-● Du fait des possibilités d’option en faveur du régime Unédic d’assurance chômage, le nombre total d’employeurs et de salariés relevant de la CES n’est pas connu. Dans son Rapport public annuel de février 2016, la Cour des comptes soulignait que le Fonds de solidarité, créé par la loi précitée du 4 novembre 1982 afin de collecter cette contribution, ne disposait d’aucun recensement des employeurs assujettis à la CES et que cette situation, relevée lors d’un premier contrôle de la Cour en 1991, n’avait pas évolué depuis lors.
+- Du fait des possibilités d’option en faveur du régime Unédic d’assurance chômage, le nombre total d’employeurs et de salariés relevant de la CES n’est pas connu. Dans son Rapport public annuel de février 2016, la Cour des comptes soulignait que le Fonds de solidarité, créé par la loi précitée du 4 novembre 1982 afin de collecter cette contribution, ne disposait d’aucun recensement des employeurs assujettis à la CES et que cette situation, relevée lors d’un premier contrôle de la Cour en 1991, n’avait pas évolué depuis lors.
 
 La Cour indiquait que 45 000 employeurs précomptaient et versaient la contribution ; pour autant, il n’était pas possible d’avancer une estimation fiable du nombre d’employeurs qui devraient être collecteurs – puisque l’identification des employeurs redevables reposait sur un système déclaratif – ni de disposer d’une liste de ces employeurs.
 
@@ -10030,7 +9862,7 @@ En réponse aux questions du Rapporteur général, le Gouvernement s’est conte
 
 \2.  L’assiette de la contribution
 
-● En application de l’article L. 5423-27 du code du travail, l’assiette de la CES est la rémunération nette totale des salariés – y compris l’ensemble des éléments ayant le caractère d’accessoire du traitement, de la solde ou du salaire, à l’exclusion des remboursements de frais professionnels –, dans la limite d’un plafond égal à quatre fois le plafond annuel de sécurité sociale (PASS) (1), qui correspond à une rémunération mensuelle de 13 076 euros. Il s’agit donc du même plafond que celui retenu pour l’assiette de la cotisation chômage dans le régime Unédic.
+- En application de l’article L. 5423-27 du code du travail, l’assiette de la CES est la rémunération nette totale des salariés – y compris l’ensemble des éléments ayant le caractère d’accessoire du traitement, de la solde ou du salaire, à l’exclusion des remboursements de frais professionnels –, dans la limite d’un plafond égal à quatre fois le plafond annuel de sécurité sociale (PASS) (1), qui correspond à une rémunération mensuelle de 13 076 euros. Il s’agit donc du même plafond que celui retenu pour l’assiette de la cotisation chômage dans le régime Unédic.
 
 <!-- p. 303 -->
 <!-- entete-page: — 303 — -->
@@ -10039,11 +9871,11 @@ La contribution sociale généralisée (CSG), dans sa totalité, la contribution
 
 Par ailleurs, sont exonérés du versement de la CES les salariés dont la rémunération mensuelle nette (2) est inférieure à un certain seuil (article L. 5423-32), fixé à 1 467 euros par mois, soit le traitement afférent à l’indice majoré 313. Ce plafond, applicable depuis le 1er mars 2017, résulte du décret du 24 février 2017 (3).
 
-● Une définition précise de l’assiette de la contribution est donc nécessaire, non seulement pour calculer son montant, mais aussi pour déterminer si le salarié est exonéré ou non de la CES.
+- Une définition précise de l’assiette de la contribution est donc nécessaire, non seulement pour calculer son montant, mais aussi pour déterminer si le salarié est exonéré ou non de la CES.
 
 Or, ainsi que le relève la Cour des comptes dans son rapport précité, du fait du caractère périodique de certains éléments de rémunération, qui peuvent être versés mensuellement, trimestriellement ou annuellement, cette assiette a été précisée à plusieurs reprises, par diverses dispositions législatives ainsi que par des circulaires, et celles-ci ont donné lieu à des interprétations contradictoires. Certains éléments de rémunération et certaines primes ont été intégrés, ou non, selon les administrations, lors de la liquidation de la contribution, ce qui a conduit à un traitement différencié des agents publics selon leurs employeurs, ce qui n’est guère satisfaisant.
 
-● Il n’existe pas de statistiques fines sur le nombre de personnes exonérées de la CES du fait d’une rémunération inférieure au seuil prévu par l’article L. 5423-32 du code du travail.
+- Il n’existe pas de statistiques fines sur le nombre de personnes exonérées de la CES du fait d’une rémunération inférieure au seuil prévu par l’article L. 5423-32 du code du travail.
 
 Selon les éléments transmis par le Gouvernement, les estimations disponibles reposent sur l’analyse des montants globaux recouvrés par le Fonds de solidarité, comparés aux montants qui résulteraient de l’application d’un taux de 1 % à l’assiette globale des rémunérations nettes. Le différentiel permet d’estimer la perte de recettes résultant de l’exonération des salaires inférieurs à 1 467 euros
 
@@ -10073,7 +9905,7 @@ B.  UNE CONTRIBUTION DESTINÉE AU FINANCEMENT D’ALLOCATIONS
 
 DE SOLIDARITÉ VERSÉES AUX PERSONNES PRIVÉES D’EMPLOI, DONT LE RENDEMENT S’EST ÉTABLI À 1,4 MILLIARD D’EUROS EN 2016
 
-● Le produit de la CES, collecté par le Fonds de solidarité, est destiné à financer les allocations de solidarité versées aux demandeurs d’emploi qui ne peuvent pas ou plus bénéficier du régime d’assurance chômage. Ce produit est inscrit au sein de la sous-action 1 Indemnisation des demandeurs d’emploi, du programme 102 Accès et retour à l’emploi, dans la mission Travail et emploi.
+- Le produit de la CES, collecté par le Fonds de solidarité, est destiné à financer les allocations de solidarité versées aux demandeurs d’emploi qui ne peuvent pas ou plus bénéficier du régime d’assurance chômage. Ce produit est inscrit au sein de la sous-action 1 Indemnisation des demandeurs d’emploi, du programme 102 Accès et retour à l’emploi, dans la mission Travail et emploi.
 
 Sont notamment financées par le Fonds les allocations suivantes :
 
@@ -10094,7 +9926,7 @@ Sont notamment financées par le Fonds les allocations suivantes :
 
 Pour les seules années 2015 et 2016, une fraction du produit de la CES, égale à 15,2 %, était affectée au financement du Fonds national des solidarités actives (FNSA) (2). Le FNSA a été supprimé par l’article 152 de la loi de finances pour 2017, et ce à compter du 1er janvier 2017, afin de tirer les conséquences de la création de la prime d’activité, venue remplacer le RSA (revenu de solidarité active) dans son volet « activité », qui constituait la source principale de dépenses du FNSA.
 
-● Initialement, la CES devrait couvrir la totalité des besoins financiers du régime de solidarité institué par une ordonnance du 16 février 1984 (3). Mais dès la fin des années 1980, il s’est avéré nécessaire de compléter les ressources du Fonds issues de la CES par des subventions de l’État.
+- Initialement, la CES devrait couvrir la totalité des besoins financiers du régime de solidarité institué par une ordonnance du 16 février 1984 (3). Mais dès la fin des années 1980, il s’est avéré nécessaire de compléter les ressources du Fonds issues de la CES par des subventions de l’État.
 
 Par ailleurs, au fil du temps, d’autres sources de financement sont venues transitoirement abonder le Fonds de solidarité, par exemple une partie du produit du droit de consommation sur les tabacs, jusqu’en 2013, puis une fraction des deux prélèvements de solidarité institués sur les revenus du patrimoine et sur les produits de placement.
 
@@ -10126,15 +9958,13 @@ C.  LES DERNIÈRES MODIFICATIONS INTERVENUES : LA SUPPRESSION
 
 DU FONDS DE SOLIDARITÉ ET LE TRANSFERT DE LA COLLECTE DE LA CONTRIBUTION AUX URSSAF
 
-● La CES est recouvrée par le Fonds de solidarité, lequel est chargé de la reverser à Pôle emploi, pour sa section « Solidarité ». Cette section retrace, en dépenses, les allocations et aides versées pour le compte de l’État, ainsi que les cotisations sociales afférentes à ces allocations, et, en recettes, la CES ainsi qu’une contribution de l’État permettant d’assurer l’équilibre.
+- La CES est recouvrée par le Fonds de solidarité, lequel est chargé de la reverser à Pôle emploi, pour sa section « Solidarité ». Cette section retrace, en dépenses, les allocations et aides versées pour le compte de l’État, ainsi que les cotisations sociales afférentes à ces allocations, et, en recettes, la CES ainsi qu’une contribution de l’État permettant d’assurer l’équilibre.
 
 En revanche, le fonds n’assure pas l’instruction des demandes ni le versement des allocations de solidarité présentées supra, puisque ces missions sont déléguées à Pôle emploi.
 
 Le fonctionnement du Fonds de solidarité a fait l’objet de critiques nourries de la part de la Cour des comptes, dans son Rapport public annuel de 2016 précité. La Cour a pointé son manque d’autonomie et son absence de marges de manœuvre en matière budgétaire, ainsi que des carences dans sa mission de collecte : le Fonds n’est pas en mesure de recenser les employeurs en charge de la contribution, ni de faire appliquer de façon uniforme par ces différents employeurs des règles de définition de l’assiette de la contribution, tandis que ses moyens de contrôle sont jugés inadaptés. La Cour conclut que l’intervention de cet établissement public spécialisé apparaît en définitive peu justifiée, compte tenu de sa faible valeur ajoutée et de son absence de poids institutionnel, alors même que d’autres circuits de recouvrement fonctionnent de façon plus efficace.
 
-● L’article 143 de la loi de finances rectificative pour 2016 (1) est venu tirer les conclusions des constats de la Cour des comptes, en supprimant le Fonds de solidarité et en transférant le recouvrement de la CES à la branche recouvrement de la sécurité sociale, c’est-à-dire aux Unions de recouvrement des
-
-(1) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016.
+- L’article 143 de la loi de finances rectificative pour 2016 (1) est venu tirer les conclusions des constats de la Cour des comptes, en supprimant le Fonds de solidarité et en transférant le recouvrement de la CES à la branche recouvrement de la sécurité sociale, c’est-à-dire aux Unions de recouvrement des (1) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016.
 
 <!-- p. 307 -->
 <!-- entete-page: — 307 — -->
@@ -10149,7 +9979,7 @@ Si le présent commentaire se limite à présenter à grands traits ses principa
 
 A.  LA BASCULE D’UNE PARTIE DES COTISATIONS SOCIALES SALARIALES VERS LA CSG
 
-● Aux termes de son évaluation préalable, l’article 7 du projet de loi de financement de la sécurité sociale pour 2018 vise à « accorder un gain de pouvoir d’achat sans précédent à tous les actifs ». Pour ce faire, il prévoit :
+- Aux termes de son évaluation préalable, l’article 7 du projet de loi de financement de la sécurité sociale pour 2018 vise à « accorder un gain de pouvoir d’achat sans précédent à tous les actifs ». Pour ce faire, il prévoit :
 
 - la suppression du paiement de la cotisation salariale maladie de 0,75 point, au 1er janvier 2018 ;
 
@@ -10166,7 +9996,7 @@ Il convient de préciser que la hausse de 1,7 point de CSG ne s’appliquera, s�
 <!-- p. 308 -->
 <!-- entete-page: — 308 — -->
 
-● Cette « bascule » se traduira par un gain de pouvoir d’achat final de 0,5 point entre le 1er janvier et le 30 septembre 2018, puis de 1,45 point à compter du 1er octobre 2018, pour les salariés du secteur privé.
+- Cette « bascule » se traduira par un gain de pouvoir d’achat final de 0,5 point entre le 1er janvier et le 30 septembre 2018, puis de 1,45 point à compter du 1er octobre 2018, pour les salariés du secteur privé.
 
 Il s’agit d’une présentation quelque peu simplifié. En effet, l’assiette des cotisations maladie et chômage est légèrement plus large que celle de la CSG (l’assiette de la CSG faisant l’objet d’un abattement de 1,75 % au titre des frais professionnels, jusqu’à un montant de rémunération égal à 4 PASS, à la différence des cotisations sociales), ce qui majore le gain de pouvoir d’achat à 0,53 point et 1,48 point (1), tandis que certains éléments de rémunération, tels que l’intéressement et la participation, sont exonérés de cotisations sociales mais assujettis à la CSG, ce qui minore le gain retiré de la réforme pour les personnes percevant ce type de revenus.
 
@@ -10180,7 +10010,7 @@ B.  LA NÉCESSITÉ DE PRÉVOIR DES MESURES D’ADAPTATION POUR
 
 LES TRAVAILLEURS INDÉPENDANTS ET LES FONCTIONNAIRES
 
-● Les travailleurs indépendants n’acquittent pas de cotisations salariales ni de cotisations chômage, ce qui ne leur permet pas de bénéficier des mesures prévues pour les salariés du secteur privé.
+- Les travailleurs indépendants n’acquittent pas de cotisations salariales ni de cotisations chômage, ce qui ne leur permet pas de bénéficier des mesures prévues pour les salariés du secteur privé.
 
 Pour compenser la hausse de 1,7 point de la CSG pour cette catégorie d’actifs, l’article 7 précité prévoit de renforcer les exonérations dégressives des cotisations famille et maladie dont ils bénéficient déjà :
 
@@ -10197,7 +10027,7 @@ La réforme proposée devrait assurer un gain de pouvoir d’achat pour les trav
 
 Au total, environ 180 millions d’euros de pouvoir d’achat supplémentaire devraient être distribués aux travailleurs indépendants.
 
-● S’agissant des fonctionnaires et des salariés des employeurs publics et parapublics, comme vu supra, ils ne sont en principe pas assujettis à la cotisation chômage au taux de 2,4 %, comme les salariés du secteur privé – sauf si leur employeur a la faculté d’opter pour le régime Unédic et l’a effectivement exercée.
+- S’agissant des fonctionnaires et des salariés des employeurs publics et parapublics, comme vu supra, ils ne sont en principe pas assujettis à la cotisation chômage au taux de 2,4 %, comme les salariés du secteur privé – sauf si leur employeur a la faculté d’opter pour le régime Unédic et l’a effectivement exercée.
 
 Par ailleurs, s’agissant de la fonction publique, les agents sous statut (fonctionnaires, magistrats, militaires, ouvriers de l’État) ne sont pas assujettis à la cotisation salariale maladie, à quelques exceptions près (1). Tel n’est pas le cas des agents contractuels, qui sont affiliés au régime général et donc soumis à la cotisation maladie (2) ; ils représentent environ 18 % des fonctionnaires.
 
@@ -10205,7 +10035,7 @@ De ce fait, les salariés des employeurs publics et parapublics se trouveront so
 
 III.  LE DROIT PROPOSÉ
 
-● Le présent article vise à supprimer la CES à laquelle sont assujettis les fonctionnaires et salariés du secteur public et parapublic, de façon cohérente avec la suppression du paiement des cotisations d’assurance chômage acquittées par les salariés du secteur privé.
+- Le présent article vise à supprimer la CES à laquelle sont assujettis les fonctionnaires et salariés du secteur public et parapublic, de façon cohérente avec la suppression du paiement des cotisations d’assurance chômage acquittées par les salariés du secteur privé.
 
 (1) Les fonctionnaires territoriaux à temps incomplet (moins de vingt-huit heures par semaine) sont affiliés au régime général de la sécurité sociale, et non au régime spécial des fonctionnaires, et à ce titre, ils sont redevables de la cotisation maladie de 0,75 %. (2) Sauf exceptions, telles que les maîtres et documentalistes contractuels de l’enseignement privé.
 
@@ -10214,7 +10044,7 @@ III.  LE DROIT PROPOSÉ
 
 L’évaluation préalable relève également que le transfert de la collecte de la CES aux URSSAF aurait pu poser des difficultés de recouvrement, compte tenu des règles particulières applicables à la CES en termes d’assiette et de critères d’exonération ; elle conclut ainsi que le risque entourant la bascule du recouvrement de la CES aux URSSAF au 1er janvier 2018 invite également à supprimer la CES dans le cadre de la compensation de la hausse de CSG – même si l’on peut se demander si les spécificités de la CES étaient d’une complexité telle qu’elles auraient empêché sa collecte.
 
-● Pour ce faire, la section 2 du chapitre III du titre II du livre IV de la cinquième partie du code du travail, comprenant les articles L. 5423-26 à L. 5423-32 définissant les redevables, l’assiette et le taux de la CES, est abrogée (3° du I).
+- Pour ce faire, la section 2 du chapitre III du titre II du livre IV de la cinquième partie du code du travail, comprenant les articles L. 5423-26 à L. 5423-32 définissant les redevables, l’assiette et le taux de la CES, est abrogée (3° du I).
 
 Il en va de même pour la loi du 4 novembre 1982 précitée qui a institué la CES (III).
 
@@ -10233,7 +10063,7 @@ Outre l’allocation de solidarité spécifique et les allocations versées aux 
 
 La suppression de la CES s’applique aux revenus perçus à compter du 1er janvier 2018 (IV), soit la date à compter de laquelle s’applique la hausse de 1,7 point de CSG.
 
-● Parallèlement, la suppression de la CES se traduit par la hausse des crédits budgétaires inscrits au sein de la mission Travail et emploi du présent projet de loi de finances, à hauteur du produit attendu de la CES.
+- Parallèlement, la suppression de la CES se traduit par la hausse des crédits budgétaires inscrits au sein de la mission Travail et emploi du présent projet de loi de finances, à hauteur du produit attendu de la CES.
 
 Les dépenses au titre du régime de solidarité d’indemnisation du chômage seront entièrement financées par les crédits budgétaires du programme 102 Accès et retour à l’emploi, à hauteur de 2,462 milliards d’euros, alors que la subvention d’équilibre prévue pour l’État dans le projet de loi de finances pour 2017 s’élevait à 1,333 milliard d’euros.
 
@@ -10247,7 +10077,7 @@ LA HAUSSE DE CSG POUR AU MOINS 4,4 MILLIONS DE FONCTIONNAIRES
 
 La suppression de la CES constitue la première étape de la compensation de la hausse de la CSG pour les salariés qui ne bénéficient pas des allégements de cotisations salariales prévus par l’article 7 précité du projet de loi de financement de la sécurité sociale pour 2018.
 
-● Comme vu supra, cette mesure concerne tous les salariés des employeurs du secteur public et parapublic qui ne relèvent pas de la cotisation d’assurance chômage de l’Unédic. Elle ne bénéficie toutefois qu’aux salariés qui s’acquittent effectivement de la CES, dont le revenu mensuel net est supérieur à 1 467 euros.
+- Comme vu supra, cette mesure concerne tous les salariés des employeurs du secteur public et parapublic qui ne relèvent pas de la cotisation d’assurance chômage de l’Unédic. Elle ne bénéficie toutefois qu’aux salariés qui s’acquittent effectivement de la CES, dont le revenu mensuel net est supérieur à 1 467 euros.
 
 Sur la base des informations disponibles, on peut évaluer à au moins 4,4 millions le nombre de bénéficiaires de la présente mesure, soit les effectifs de la fonction publique d’État, territoriale et hospitalière (environ 5,5 millions) dont sont retranchés les 1,1 million de personnes exonérées de CES du fait de leur niveau de revenu.
 
@@ -10258,7 +10088,7 @@ Le nombre des autres bénéficiaires de la présente mesure, qu’ils soient emp
 
 Il n’est donc pas possible de déterminer le gain moyen résultant de la mesure proposée, puisque l’on ignore le nombre total de bénéficiaires.
 
-● La suppression de la CES ne compense que de façon partielle la hausse de 1,7 point de la CSG pour les personnes se trouvant dans son champ :
+- La suppression de la CES ne compense que de façon partielle la hausse de 1,7 point de la CSG pour les personnes se trouvant dans son champ :
 
 - du fait de son taux de 1 % ;
 
@@ -10272,9 +10102,7 @@ Le tableau ci-dessous retrace l’évolution mensuelle des prélèvements pesant
 
 <!-- p. 313 -->
 
-—
-
-—  313  —
+- 313 —
 
 ÉV ET DE
 
@@ -10314,19 +10142,7 @@ ssion des financ
 
 ces.
 
-● Pour il convie ession de quatre gra
-
-apprécier ent égalem
-
-le niveau ment de d sont ou no
-
-u de comp
-
-pensation
-
-de la hau personnes
-
-sse de 1,7
+- Pour il convie ession de quatre gra apprécier ent égalem le niveau ment de d sont ou no u de comp pensation de la hau personnes sse de 1,7
 
 7 point de ées par la
 
@@ -10414,7 +10230,7 @@ De façon schématique, alors que la suppression de la CES représente un coût 
 
 La compensation de la hausse de la CSG pour les fonctionnaires d’État, territoriaux et hospitaliers devrait prendre la forme de primes.
 
-● Selon les informations transmises par le Gouvernement, serait ainsi versée « une indemnité compensatoire qui couvrira le différentiel constaté pour chaque agent, de manière à assurer une compensation intégrale. »
+- Selon les informations transmises par le Gouvernement, serait ainsi versée « une indemnité compensatoire qui couvrira le différentiel constaté pour chaque agent, de manière à assurer une compensation intégrale. »
 
 Afin de « permettre une mise en place rapide de l’indemnité, compte tenu de la multiplicité des cas particuliers, une règle de calcul uniforme pour tous les agents, quel que soit leur statut, sera retenue. Elle consiste à calculer le manque à gagner résultant de la hausse de CSG, déduction faite, le cas échéant, de la CES et de la cotisation maladie effectivement dues sur cette même rémunération (montant qui sera nul pour les agents exonérés ou non soumis à ces cotisations), en intégrant le " retour CSG-CRDS " ».
 
@@ -10439,13 +10255,13 @@ Rémunération nette = (1 585 – 9,2 % de CSG – 0,5 % de CRDS – 10 % de cot
 
 Rémunération nette = 1 275,3 + (29,25 – 2,79) = 1 301,80 euros
 
-● Cette indemnité, dont le montant serait figé dans le temps, serait toutefois « réactualisée début 2019 sur la base de la rémunération perçue en 2018, afin d’intégrer les évolutions statutaires les plus récentes ». Le Gouvernement indique qu’il n’était en effet pas possible, pour une mise en œuvre en janvier 2018, de prendre en compte la dernière situation de l’agent sans un retraitement qui aurait reporté le versement de l’indemnité.
+- Cette indemnité, dont le montant serait figé dans le temps, serait toutefois « réactualisée début 2019 sur la base de la rémunération perçue en 2018, afin d’intégrer les évolutions statutaires les plus récentes ». Le Gouvernement indique qu’il n’était en effet pas possible, pour une mise en œuvre en janvier 2018, de prendre en compte la dernière situation de l’agent sans un retraitement qui aurait reporté le versement de l’indemnité.
 
 De ce fait, un agent dont la rémunération augmentera au cours de l’année 2017, entre 2017 et 2018, ou au-delà, sous l’effet d’un avancement d’échelon ou de grade, par exemple, percevra une prime calculée sur la base de sa rémunération antérieure – de 2017 en 2018, et de 2018 en 2019 et les années suivantes –, qui sera moins élevée ; la compensation de la hausse de la CSG ne sera pas intégrale dans ce cas.
 
 Le Gouvernement indique que « l’indemnité tiendra compte des situations de vie particulières (congés maladie, temps partiel) ».
 
-● Enfin, est précisé qu’« afin de ne pas dégrader l’attractivité de la fonction publique, il a été décidé d’étendre le bénéfice d’une prime calculée de manière plus forfaitaire aux nouveaux entrants. », c’est-à-dire aux agents publics entrant en fonction après le 1er janvier 2018 – ainsi que ceux réintégrés (soit les agents éloignés du service et ne percevant pas de rémunération en leur qualité d’agent public au 31 décembre 2017).
+- Enfin, est précisé qu’« afin de ne pas dégrader l’attractivité de la fonction publique, il a été décidé d’étendre le bénéfice d’une prime calculée de manière plus forfaitaire aux nouveaux entrants. », c’est-à-dire aux agents publics entrant en fonction après le 1er janvier 2018 – ainsi que ceux réintégrés (soit les agents éloignés du service et ne percevant pas de rémunération en leur qualité d’agent public au 31 décembre 2017).
 
 <!-- p. 317 -->
 <!-- entete-page: — 317 — -->
@@ -10466,12 +10282,12 @@ Ce mode de calcul spécifique de la prime est justifiée, selon le Gouvernement,
 
 Seraient exclus du bénéfice de cette prime les agents actuellement redevables de la cotisation salariale du régime général d’assurance maladie, qui bénéficieront de la suppression de la cotisation maladie de 0,75 %.
 
-● Pour 2018, le coût de cette indemnité est estimé à 1,6 milliard d’euros pour les trois versants de la fonction publique, dont 700 millions d’euros au titre de la fonction publique de l’État et de l’ordre de 900 millions d’euros au titre de la fonction publique territoriale et hospitalière.
+- Pour 2018, le coût de cette indemnité est estimé à 1,6 milliard d’euros pour les trois versants de la fonction publique, dont 700 millions d’euros au titre de la fonction publique de l’État et de l’ordre de 900 millions d’euros au titre de la fonction publique territoriale et hospitalière.
 
 <!-- p. 318 -->
 <!-- entete-page: — 318 — -->
 
-● Se pose la question des salariés d’employeurs du secteur public et parapublic, qui ne sont pas fonctionnaires d’État, hospitaliers ou territoriaux, mais qui se trouvent dans le champ de la CES – par exemple des salariés de La Poste ou de chambres de commerce et d’industrie.
+- Se pose la question des salariés d’employeurs du secteur public et parapublic, qui ne sont pas fonctionnaires d’État, hospitaliers ou territoriaux, mais qui se trouvent dans le champ de la CES – par exemple des salariés de La Poste ou de chambres de commerce et d’industrie.
 
 Pour les salariés dont le niveau de revenus est inférieur au seuil d’assujettissement à la CES (soit 1 467 euros), la hausse de 1,7 point de CSG ne sera pas compensée par la suppression de la CES, mais seulement par la suppression de la cotisation maladie. Ils ne bénéficieront pas du dispositif d’indemnités compensatrices présenté supra, et, en l’absence de toute autre mesure, la réforme se traduirait pour eux par une diminution de leur revenu net d’environ 1 %. Les salariés redevables de la CES, quant à eux, ne bénéficieraient pas d’un gain de pouvoir d’achat, mais d’une neutralisation de la hausse de CSG, comme les fonctionnaires.
 
@@ -10479,9 +10295,9 @@ Les éléments de réponse du Gouvernement sur le nombre de salariés concernés
 
 \2.  Les modalités de financement de ces mesures de compensation, pour l’État, ainsi que pour les collectivités territoriales et les hôpitaux
 
-● Selon les informations fournies par le Gouvernement, s’agissant de la fonction publique d’État, un amendement au présent projet de loi de finances devrait être déposé pour assurer le financement de ces indemnités compensatrices, en prenant en compte également les économies associées au report des revalorisations qui étaient prévues en 2018 dans le cadre du protocole Parcours professionnels, carrières et rémunérations (PPCR).
+- Selon les informations fournies par le Gouvernement, s’agissant de la fonction publique d’État, un amendement au présent projet de loi de finances devrait être déposé pour assurer le financement de ces indemnités compensatrices, en prenant en compte également les économies associées au report des revalorisations qui étaient prévues en 2018 dans le cadre du protocole Parcours professionnels, carrières et rémunérations (PPCR).
 
-● S’agissant de la fonction publique territoriale et hospitalière, la charge résultant du versement de l’indemnité pour les employeurs sera compensée. Est indiqué que « cette compensation doit s’effectuer de manière globale et non à hauteur du montant indemnitaire réel payé par chaque employeur ». En effet, elle doit « prendre la forme d’une réduction du taux de la cotisation patronale du régime spécial d’assurance maladie des fonctionnaires territoriaux et hospitaliers ».
+- S’agissant de la fonction publique territoriale et hospitalière, la charge résultant du versement de l’indemnité pour les employeurs sera compensée. Est indiqué que « cette compensation doit s’effectuer de manière globale et non à hauteur du montant indemnitaire réel payé par chaque employeur ». En effet, elle doit « prendre la forme d’une réduction du taux de la cotisation patronale du régime spécial d’assurance maladie des fonctionnaires territoriaux et hospitaliers ».
 
 Par un communiqué de presse du ministre de l’action et des comptes publics publié le 10 novembre, le Gouvernement précise que pour les collectivités locales, le montant total de l’indemnité à verser aux agents à compter de janvier 2018 est estimé à 530 millions d’euros par an, tandis qu’il est estimé à 320 millions d’euros par an pour les employeurs hospitaliers, soit un total de 850 millions d’euros par an.
 
@@ -10492,7 +10308,7 @@ Il indique qu’« alors qu’il n’y était pas juridiquement contraint, comme
 
 Le décret prévoyant la baisse de ce taux de cotisation a été transmis le 10 novembre au Conseil national d’évaluation des normes (CNEN), pour un examen lors sa prochaine séance le 30 novembre prochain, en même temps que l’indemnité compensatrice. Le communiqué précise enfin que « les différents textes législatifs et règlementaires seront publiés de manière à permettre une mise en œuvre de la mesure en janvier 2018, dès l’entrée en vigueur de la hausse de CSG ».
 
-● Le tableau ci-après récapitule les différentes mesures d’allégement de cotisations et de versement de primes prévues dans le cadre de la bascule des cotisations salariales vers la CSG :
+- Le tableau ci-après récapitule les différentes mesures d’allégement de cotisations et de versement de primes prévues dans le cadre de la bascule des cotisations salariales vers la CSG :
 
 EFFETS DES MESURES D’ALLÉGEMENTS DE COTISATIONS ET DE VERSEMENT DE PRIMES
 

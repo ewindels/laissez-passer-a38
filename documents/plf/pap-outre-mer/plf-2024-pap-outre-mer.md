@@ -151,13 +151,13 @@ Le ministère délégué chargé des outre-mer coordonne, sous l’autorité du 
 
 ##### Les principaux déterminants de cette progression sont les suivants :
 
-##### • l’impact à la hausse des compensations des exonérations de cotisations sociales, selon les prévisions établies par les organismes de sécurité sociale de 123 M€ en AE=CP) ;
+- l’impact à la hausse des compensations des exonérations de cotisations sociales, selon les prévisions établies par les organismes de sécurité sociale de 123 M€ en AE=CP) ;
 
-##### • la hausse des moyens dédiés au logement de 49 M€ en AE et 10 M€ en CP ;
+- la hausse des moyens dédiés au logement de 49 M€ en AE et 10 M€ en CP ;
 
-##### • la hausse des moyens dédiés à la continuité territoriale de 22 M€ en AE=CP ;
+- la hausse des moyens dédiés à la continuité territoriale de 22 M€ en AE=CP ;
 
-##### • la hausse des moyens du service militaire adapté (SMA) de 11 M€ en AE et 6 M€ en CP pour la poursuite des projets de SMA 2025 + (dépenses de personnel comprises hors CAS « Pensions ») ;
+- la hausse des moyens du service militaire adapté (SMA) de 11 M€ en AE et 6 M€ en CP pour la poursuite des projets de SMA 2025 + (dépenses de personnel comprises hors CAS « Pensions ») ;
 
 - pour les collectivités locales, une enveloppe de 40 M€ en AE dédiée aux COROM , le maintien des soutiens exceptionnels accordés au SMGEAG (20 M€ en 2024) et à la collectivité territoriale de Guyane (30 M€ en 2024) ;
 
@@ -1893,11 +1893,11 @@ Responsable du programme n° 123 : Conditions de vie outre-mer
 
 - le logement social : 49 M€ en AE soit 20 % d’augmentation par rapport à 2023, traduisant la volonté de poursuivre la dynamique impulsée par le plan logement outre-mer afin de développer l’habitat, de le rénover et de résorber l’habitat indigne ;
 
-##### • l’accompagnement des collectivités, qui concentre l’essentiel de l’enveloppe budgétaire du programme 123, avec :
+- l’accompagnement des collectivités, qui concentre l’essentiel de l’enveloppe budgétaire du programme 123, avec :
 
-##### • le renouvellement des crédits prévus pour la nouvelle génération des contrats de convergence et de transformation (CCT) pour la période 2024-2027 ;
+- le renouvellement des crédits prévus pour la nouvelle génération des contrats de convergence et de transformation (CCT) pour la période 2024-2027 ;
 
-##### • le maintien des crédits du fonds exceptionnel d’investissement (110 M€ en AE) à même hauteur que les années précédentes afin de développer les infrastructures structurantes des territoires ;
+- le maintien des crédits du fonds exceptionnel d’investissement (110 M€ en AE) à même hauteur que les années précédentes afin de développer les infrastructures structurantes des territoires ;
 
 - une aide ciblée envers certains territoires au travers des contrats de redressement outre-mer (COROM), qui sont poursuivis et renforcés, ou encore des aides exceptionnelles accordées à la collectivité territoriale de Guyane et au syndicat mixte de gestion de l’eau et de l’assainissement de Guadeloupe (SMGEAG), sous réserve du respect de leurs engagements de performance. D’autres dispositifs spécifiques sont confirmés : le soutien apporté aux collectivités en matière d’ingénierie et la poursuite de l’aide aux collectivités dans la lutte contre les sargasses.
 

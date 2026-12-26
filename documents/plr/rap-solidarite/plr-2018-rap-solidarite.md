@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -658,13 +664,13 @@ La prime d’activité est ouverte à tous les travailleurs dès 18 ans qu’ils
 
 Les quatre indicateurs ci-dessous permettent de porter une analyse générale sur l’évolution annuelle de la situation des allocataires de la prime d’activité et du RSA vis-à-vis de l'emploi. Ils permettent en outre d’estimer à grands traits la qualité des emplois retrouvés :
 
-·         l’indicateur 1.1 vise à objectiver et quantifier l’existence d’un effet levier de la mesure en matière d’accès et de maintien dans l’emploi et d’autonomie financière des bénéficiaires de la prime d’activité et du RSA ;
+- l’indicateur 1.1 vise à objectiver et quantifier l’existence d’un effet levier de la mesure en matière d’accès et de maintien dans l’emploi et d’autonomie financière des bénéficiaires de la prime d’activité et du RSA ;
 
-·         l’indicateur 1.2 permet de mesurer la part des foyers bénéficiaires de la prime d’activité pour lesquels l’un au moins des membres perçoit un montant de prime bonifié et gagne donc des revenus mensuels supérieurs à 0,5 SMIC ;
+- l’indicateur 1.2 permet de mesurer la part des foyers bénéficiaires de la prime d’activité pour lesquels l’un au moins des membres perçoit un montant de prime bonifié et gagne donc des revenus mensuels supérieurs à 0,5 SMIC ;
 
-·         l’indicateur 1.3 permet de mesurer la part des personnes couvertes par la prime d’activité parmi lesquelles un jeune de moins de 25 ans perçoit la prime d’activité en tant qu’adulte ;
+- l’indicateur 1.3 permet de mesurer la part des personnes couvertes par la prime d’activité parmi lesquelles un jeune de moins de 25 ans perçoit la prime d’activité en tant qu’adulte ;
 
-·         l’indicateur 1.4 permet de quantifier le taux de sortie de la prime d’activité au motif que les revenus du foyer dépassent le plafond d’éligibilité.
+- l’indicateur 1.4 permet de quantifier le taux de sortie de la prime d’activité au motif que les revenus du foyer dépassent le plafond d’éligibilité.
 
 ### Indicateur 1.1
 

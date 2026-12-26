@@ -214,7 +214,7 @@ Enfin, il convient de rappeler que les volontaires du service national universel
 
 En 2023, 3 398 personnes sont décédées sur les routes de France métropolitaine et d’outre-mer. Ce bilan est inférieur de -4,3 % par rapport à 2022 et de -2,9 % par rapport à 2019, année de référence sur la décennie 2020-2030.
 
-#### • La France métropolitaine
+#### La France métropolitaine
 
 En France métropolitaine, 3 167 personnes sont décédées en 2023, un résultat inférieur à 2022 (-3,1 %) et à 2019 (-2,4 %).
 
@@ -245,7 +245,7 @@ En 2023, 116 adolescents de 14-17 ans sont décédés, un bilan en hausse et qui
 
 - 5 tués par million d’habitants pour les jeunes de 0-14 ans. En 2023, 1 512 occupants de véhicules de tourisme sont décédés, 706 usagers de deux-roues motorisés, 439 piétons, 221 cyclistes, 44 utilisateurs d’EDPm. Depuis la pandémie, la part des usagers vulnérables, c’est-à-dire non carrossés (piétons, cyclistes, utilisateurs d’EDPm, usagers de deux-roues motorisés), parmi les personnes tuées ou blessées gravement s’est renforcée. Les occupants de voiture représentent désormais moins de la moitié des personnes tuées (48 %). La part des usagers de deux-roues motorisés reste stable : ces derniers représentent 22 % des personnes tuées, 34 % des blessés graves et 39 % des blessés qui garderont des séquelles 1 an après l’accident. Enfin, la part des cyclistes et utilisateurs d’EDPm augmente : ils représentent 8 % de la mortalité, 20 % des blessés graves et 30 % des blessés qui garderont des séquelles 1 an après l’accident.
 
-#### • Les outre-mer
+#### Les outre-mer
 
 La mortalité routière est en baisse outre-mer. Elle est de 231 tués en 2023, contre 283 tués en 2022 (52 tués de moins, soit -18 %) et 254 tués en 2019 (23 tués de moins, soit -9 %). Parmi les 231 tués, 135 l’ont été dans les départements et régions d’outre-mer et 96 dans les collectivités d’outre-mer ou en Nouvelle-Calédonie.
 

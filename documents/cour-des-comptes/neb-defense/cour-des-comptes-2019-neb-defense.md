@@ -810,9 +810,7 @@ Doté de 530 M€ sur la période – soit en moyenne 88 M€ par an –, le pla
 
 Selon le ministère, à compter de 2019, plus de 85 % des mesures annoncées ont commencé à être mises en œuvre, dont notamment :
 
-- une augmentation des réservations de logements neufs en métropole
-
-(371 logements supplémentaires) ;
+- une augmentation des réservations de logements neufs en métropole (371 logements supplémentaires) ;
 
 - 90 nouvelles réservations de berceaux en crèche défense en 2019 ;
 

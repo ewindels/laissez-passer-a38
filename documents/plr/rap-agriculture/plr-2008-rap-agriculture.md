@@ -3307,9 +3307,7 @@ La loi de finances initiale (LFI) a alloué 623 742 636 € en autorisations d�
 
 - le paiement des dossiers relatifs à l’apurement communautaire et aux frais financiers liés au préfinancement national des aides communautaires : 76 322 252 € en AE=CP dont 70 322 252 € financés par des crédits ouverts en LFR et 6 000 000 € par redéploiement interne au programme ;
 
-- le financement de l’indemnisation des exploitations sinistrées par le gel de printemps 2008 via le FNGCA
-
-(32 300 000 €  en AE=CP) et des aides à la trésorerie (1 200 000 € en AE=CP) ;
+- le financement de l’indemnisation des exploitations sinistrées par le gel de printemps 2008 via le FNGCA (32 300 000 € en AE=CP) et des aides à la trésorerie (1 200 000 € en AE=CP) ;
 
 - le paiement des aides liées à la fièvre catarrhale ovine: indemnisation complémentaire des éleveurs pour les pertes économiques liées aux mortalités (26 700 000 € en AE=CP) et mise en œuvre de plans d’engraissement et de maintien sur les exploitations des troupeaux compte tenu des difficultés à exporter le bétail (15 300 000 € en AE=CP) ;
 
@@ -3317,9 +3315,7 @@ La loi de finances initiale (LFI) a alloué 623 742 636 € en autorisations d�
 
 AE=CP) ;
 
-- le paiement des aides en faveur des secteurs ostréicoles (2 500 000 € en AE=CP) et de la production sous serre
-
-(2 500 000 €). Par ailleurs, la mise en réserve de 24 925 494 € en AE 25 768 622 € en CP a été intégralement levée le 29 septembre afin de reconstituer la dotation de la PNSVA (19 400 000 € en AE=CP), d’engager une partie des aides relative à la mortalité FCO non couverte par le décret d’avance (5 525 494 € en AE) et de garantir le paiement des dossiers relatifs au fonds stratégique des industries agroalimentaires (6 368 621 € en crédits de paiements) afin de ne pas perdre le cofinancement communautaire lié à certaines opérations. Ainsi, le solde de la mise en réserve était nul en fin d’exercice. L’exécution des crédits du programme s’élève à 781 062 960 € en AE et 802 131 386 € en CP. L’écart entre l’exécution et la loi de finances initiale, de 7 067 126 € en AE et de 2 051 153 € en CP, s’explique par :
+- le paiement des aides en faveur des secteurs ostréicoles (2 500 000 € en AE=CP) et de la production sous serre (2 500 000 €). Par ailleurs, la mise en réserve de 24 925 494 € en AE 25 768 622 € en CP a été intégralement levée le 29 septembre afin de reconstituer la dotation de la PNSVA (19 400 000 € en AE=CP), d’engager une partie des aides relative à la mortalité FCO non couverte par le décret d’avance (5 525 494 € en AE) et de garantir le paiement des dossiers relatifs au fonds stratégique des industries agroalimentaires (6 368 621 € en crédits de paiements) afin de ne pas perdre le cofinancement communautaire lié à certaines opérations. Ainsi, le solde de la mise en réserve était nul en fin d’exercice. L’exécution des crédits du programme s’élève à 781 062 960 € en AE et 802 131 386 € en CP. L’écart entre l’exécution et la loi de finances initiale, de 7 067 126 € en AE et de 2 051 153 € en CP, s’explique par :
 
 - 6 753 170 € d’AE correspondant à des opérations de retraits d’engagement centraux et locaux sur les années antérieures à 2008, qui diminuent artificiellement le niveau de la dépense ;
 
@@ -6531,9 +6527,7 @@ La sous-exécution 2008 sur le plan des ETP-T résulte pour l'essentiel d’une 
 
 Le changement de périmètre du programme 215 en 2008 résulte des transferts suivants :
 
-- intégration des agents mis à disposition des Fédération Régionale de Défense contre les Organismes Nuisibles
-
-(FREDON) sur les crédits de titre 2 du Ministère (0,6 M€) - transfert entrant en provenance du MEEDDAT au titre des techniciens pastoraux chargés du suivi du dossier « loup »
+- intégration des agents mis à disposition des Fédération Régionale de Défense contre les Organismes Nuisibles (FREDON) sur les crédits de titre 2 du Ministère (0,6 M€) - transfert entrant en provenance du MEEDDAT au titre des techniciens pastoraux chargés du suivi du dossier « loup »
 
 (0,1 M€) - transfert sortant au bénéfice du Ministère des finances au titre du transfert en lettre plafond pour les contrôleurs budgétaires et comptables ministériels (0,6 M€) - transferts sortant des personnels TOS et des agents des services de l’aménagement foncier vers les collectivités territoriales dans le cadre de la décentralisation (1 M€) En 2008, les hausses de la valeur du point fonction publique ont représenté une dépense de 2,32 M€ pour le programme 215. L'indemnité dite de garantie individuelle de pouvoir d'achat (GIPA), prévue par le décret n° 2008-539 du 6 juin 2008, a été versée à 679 agents pour un coût de 446 090 €. Parmi les facteurs de la catégorie « Autres » expliquant l’évolution de la masse salariale se trouvent :
 
@@ -6547,9 +6541,7 @@ Le changement de périmètre du programme 215 en 2008 résulte des transferts su
 
 - remboursement des agents mis à disposition du Ministère (654 505 €) ;
 
-- transfert à l'Agence unique de paiement dans le cadre de l’expérimentation du regroupement des contrôles sur place
-
-(386 160 €).
+- transfert à l'Agence unique de paiement dans le cadre de l’expérimentation du regroupement des contrôles sur place (386 160 €).
 
 <!-- p. 209 -->
 <!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 209 -->

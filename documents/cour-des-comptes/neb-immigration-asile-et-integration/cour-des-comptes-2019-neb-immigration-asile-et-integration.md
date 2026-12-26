@@ -1399,7 +1399,8 @@ Après application de la réserve de précaution initiale de 3% (2,1 M€), les 
 
 La subvention a été versée à l’opérateur en trois temps (janvier, juin et novembre). Au total, les crédits de l’action 2 effectivement versés à l’OFPRA se sont élevés à 70 M€. Les crédits versés en novembre à l’opérateur (14,3 M€) incluent les 1,6 M€ issus d’une partie du dégel de la réserve de précaution de l’OFPRA afin de couvrir l’augmentation des effectifs décidées dans le cadre de l’augmentation des moyens de l’OFPRA en vue de réduire les délais de traitement des demandes d’asile. Ces dépenses ont financé :
 
-• 0,9 M€ pour la rémunération de 60 ETP supplémentaires sur 3 mois ; • 0,6 M€ pour l’installation de 60 ETP supplémentaires et la rémunération de 15 ETP supplémentaires sur 2 mois.
+- 0,9 M€ pour la rémunération de 60 ETP supplémentaires sur 3 mois ;
+- 0,6 M€ pour l’installation de 60 ETP supplémentaires et la rémunération de 15 ETP supplémentaires sur 2 mois.
 
 En ce qui concerne le programme 104, la subvention pour charges de service public (SCSP)47 prévue pour l’OFII en LFI 2019 s’élevait à 238,5 M€ en augmentation de 32% (+ 57,6 M€) par rapport à la LFI 2018 reflétant les priorités affichées par le gouvernement concernant la politique d’intégration.
 
@@ -1424,14 +1425,16 @@ Deux décisions modificatives (du 26 août et du 9 décembre 2019) de l’OFII s
 
 Plusieurs mesures de régulation ont été appliquées à ces crédits :
 
-• une mise en réserve de 14,2 M€ non dégelée à 5,7 % ; l’ensemble de la mise en réserve du programme 104 a été mobilisé dans le cadre du schéma de fin de gestion. • une diminution de crédits de 1,4 M€ au titre du transfert relatif au transport des personnes vers les centres d’hébergement dédiés aux migrants d’Île-de-France, crédits reversés à la DRHIL, l’OFII ne pouvant pas assumer cette mission avant le 1er avril 2019 ;
+- une mise en réserve de 14,2 M€ non dégelée à 5,7 % ; l’ensemble de la mise en réserve du programme 104 a été mobilisé dans le cadre du schéma de fin de gestion.
+- une diminution de crédits de 1,4 M€ au titre du transfert relatif au transport des personnes vers les centres d’hébergement dédiés aux migrants d’Île-de-France, crédits reversés à la DRHIL, l’OFII ne pouvant pas assumer cette mission avant le 1er avril 2019 ;
 
 [^48]: 48 Post-document de répartition actualisée des crédits pour 2019. 49 Le fonds de roulement au 31 décembre 2018 était de 47,8 M€ (données du compte financier 2018 de l’OFII). Le fonds de roulement prévisionnel au 31 décembre 2019 est de 52,5 M€ (données provisoires issues du budget rectificatif 2019 de l’OFII).
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
-• une annulation de crédits au titre du schéma de fin de gestion à hauteur de 22,5 M€ en raison notamment d’une atténuation de dépense de 20 M€ liée notamment à la réalisation d’un gain marché sur les marchés linguistiques, civiques et sur un nombre moindre que prévu d’aides aux retours ; • une annulation de crédits de 10,1 M€ au titre du schéma de fin de gestion du programme 303.
+- une annulation de crédits au titre du schéma de fin de gestion à hauteur de 22,5 M€ en raison notamment d’une atténuation de dépense de 20 M€ liée notamment à la réalisation d’un gain marché sur les marchés linguistiques, civiques et sur un nombre moindre que prévu d’aides aux retours ;
+- une annulation de crédits de 10,1 M€ au titre du schéma de fin de gestion du programme 303.
 
 Ainsi, depuis 2017, l’OFII joue le rôle d’amortisseur budgétaire au profit de la mission compte tenu des tensions récurrentes pour financer ses dispositifs sous-dotés. Cette situation, associée à un solde du fond de roulement devenu négatif, pourrait amener l’OFII à une certaine prudence dans l’engagement des dépenses associés aux objectifs ambitieux qui lui ont été fixés sur l’intégration.
 

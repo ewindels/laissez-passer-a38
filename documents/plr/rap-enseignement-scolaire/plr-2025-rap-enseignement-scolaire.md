@@ -1966,11 +1966,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4049,11 +4045,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6088,11 +6080,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8350,11 +8338,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8706,7 +8690,7 @@ Les dépenses hors titre 2 regroupées dans cette action sont uniquement des dé
 
 Ces dépenses s’élèvent à 80 285 408 € en AE et 80 352 684 € en CP (84 625 725 € en AE =CP prévus en LFI). Elles ont permis le financement des dispositifs de bourses et de fonds sociaux dont les élèves inscrits dans les collèges et lycées privés bénéficient dans les mêmes conditions que les élèves de l’enseignement public.
 
-##### • Bourses : 76 737 495 € en AE et 76 771 674 € en CP (80 169 545 € en AE = CP prévus en LFI).
+- Bourses : 76 737 495 € en AE et 76 771 674 € en CP (80 169 545 € en AE = CP prévus en LFI).
 
 La dépense se répartit comme suit sur l’année civile (en CP) :
 
@@ -8728,7 +8712,7 @@ La dépense se répartit comme suit sur l’année civile (en CP) :
 
 En 2025, l’attribution des aides financières sur critères sociaux au bénéfice des collégiens et lycéens fait apparaître une moindre dépense de 3,4 M€ par rapport à la LFI 2025.
 
-##### • Fonds sociaux : 3 547 913 € en AE et 3 581 010 € en CP (4 456 180 € en AE=CP prévus en LFI).
+- Fonds sociaux : 3 547 913 € en AE et 3 581 010 € en CP (4 456 180 € en AE=CP prévus en LFI).
 
 <!-- p. 234 -->
 <!-- entete-page: 234 PLRG – RAP – Budget général / Budget annexe -->
@@ -8802,7 +8786,7 @@ Pour l’année scolaire 2024-2025, le taux moyen constaté s’élève à 556 �
 
 - Part « matériel » du forfait d’externat : 92 139 € en AE =CP (92 244 € en AE=CP en LFI) : L’État participe aux dépenses de fonctionnement de l’externat (part « matériel ») engagées pour les établissements du second degré privés implantés à Saint-Pierre-et-Miquelon et à Mayotte.
 
-##### • Participation aux dépenses pédagogiques des établissements d’enseignement privés du second degré : 13 886 643 € en AE et 13 871 866 € en CP (19 915 298 € en AE=CP prévus en LFI) :
+- Participation aux dépenses pédagogiques des établissements d’enseignement privés du second degré : 13 886 643 € en AE et 13 871 866 € en CP (19 915 298 € en AE=CP prévus en LFI) :
 
 En 2025, la dépense constatée au titre de la participation de l’État au financement des dépenses pédagogiques des établissements d’enseignement privé du second degré sous contrat fait apparaître une moindre dépense de 6,1 M€ par rapport à la LFI. Cette moindre dépense s’explique par le report à des rentrées ultérieures de la mesure de labellisation de manuels de la 5e à la 3e prévue initialement à la rentrée 2025. Les dépenses pédagogiques ont permis de financer notamment les mesures et dispositifs suivants :
 
@@ -8846,7 +8830,7 @@ En CP, la participation aux dépenses pédagogiques se répartit de la façon su
 | Total | 13 871 866 |
 <!-- /tableau -->
 
-##### • Participation aux dépenses de personnel et de fonctionnement des écoles primaires de Wallis-et Futuna : 1 436 415 € en AE et 1 435 501 € en CP (1 895 312 € en AE=CP prévus en LFI) :
+- Participation aux dépenses de personnel et de fonctionnement des écoles primaires de Wallis-et Futuna : 1 436 415 € en AE et 1 435 501 € en CP (1 895 312 € en AE=CP prévus en LFI) :
 
 Conformément à la loi n° 2025-486 du 2 juin 2025 relative au transfert à l’État des personnels enseignants de l’enseignement du premier degré dans les îles Wallis et Futuna, les personnels qui relevaient jusqu’alors de la convention du 5 juin 2020 portant concession à la mission catholique de l’enseignement du premier degré sur le territoire des îles Wallis et Futuna pour les années 2020-2025, ont pu à compter du 1er août 2025 être intégrés dans les corps de la fonction publique de l’État.
 
@@ -8855,7 +8839,7 @@ Conformément à la loi n° 2025-486 du 2 juin 2025 relative au transfert à l�
 
 La moindre dépense par rapport à la LFI s’explique par l’intégration des personnels enseignants du premier degré et des agents administratifs employés par la direction de l’enseignement catholique des îles Wallis et Futuna dans les corps de la fonction publique.
 
-##### • Le Fonds d’innovation pédagogique (FIP) : 349 226 € en AE et 1 171 678 € en CP (3 000 000 en AE=CP prévus en LFI)
+- Le Fonds d’innovation pédagogique (FIP) : 349 226 € en AE et 1 171 678 € en CP (3 000 000 en AE=CP prévus en LFI)
 
 Le dispositif n’a pas été reconduit en 2025. Seuls les derniers projets validés en Commission académique et réalisés en 2024 dans certaines académies mais qui n’ont pu faire l’objet d’un engagement juridique en 2024 ont donné lieu à une nouvelle dépense. La consommation en CP correspond principalement aux restes à payer 2024 sur 2025.
 
@@ -10876,11 +10860,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 571 675 466 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -12026,9 +12006,7 @@ Les dépenses informatiques relevant de l’action 8 s’élèvent, hors titre 2
 | Total | 194 456 046 | 174 178 482 | 178 728 524 | 187 636 398 |
 <!-- /tableau -->
 
-- Les grands projets informatiques
-
-a) OP@LE
+- Les grands projets informatiques a) OP@LE
 
 Sur le hors titre 2, la dépense du grand projet OP@LE s’élève à 8 741 039 € en AE et 12 562 455 € en CP (LFI 2025 : 12,96 M€ en AE et 14,33 M€ en CP) et se répartit de la manière suivante :
 
@@ -12443,9 +12421,7 @@ Les crédits alloués ont permis de financer les travaux immobiliers des établi
 
 Cette sous-exécution en AE résulte principalement de l’affectation de crédits à des tranches fonctionnelles, permettant la poursuite des opérations programmées, notamment au lycée Comte de Foix à Andorre et à l’internat d’excellence de Sourdun.
 
-- Dépenses du propriétaire : 24 446 237 € en AE et 39 814 720 €
-
-a) Administration centrale : 5 713 152 € en AE et 7 236 006 € en CP
+- Dépenses du propriétaire : 24 446 237 € en AE et 39 814 720 € a) Administration centrale : 5 713 152 € en AE et 7 236 006 € en CP
 
 Les principales opérations concernent :
 
@@ -12502,9 +12478,7 @@ Ces dépenses, initialement budgétées en titre 3, correspondent à des immobil
 
 ##### IV. Dépenses informatiques : 34 785 244 € en AE et 33 036 676 €
 
-- Les grands projets informatiques
-
-a) OP@LE : 513 078 € en AE et 1 086 874 € en CP
+- Les grands projets informatiques a) OP@LE : 513 078 € en AE et 1 086 874 € en CP
 
 Cf. éléments transversaux au programme volet « Grands projets informatiques ». Les dépenses relatives à OP@LE sont programmées sur le titre 3 (cf. dépenses de fonctionnement).
 
@@ -15071,11 +15045,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

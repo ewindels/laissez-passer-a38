@@ -1053,11 +1053,14 @@ La majoration de 216 602 € concernait la dotation générale de décentralisat
 
 Les crédits ouverts en 2014 correspondent aux 488,9 M€ d’AE et de CP, votés en loi de finances initiale pour 2014, corrigés des mouvements de crédits intervenus en cours de gestion :
 
-– 1,35 M€ d’AE et de CP de reports de crédits ouverts par la loi de finances rectificative du 29 décembre 2013 ; – 7,58 M€ d’AE et de CP de crédits annulés en loi de finances rectificative du 8 août 2014 ; – 1,26 M€ d’AE et de CP de crédits ouverts en loi de finances rectificative du 29 décembre 2014.
+- 1,35 M€ d’AE et de CP de reports de crédits ouverts par la loi de finances rectificative du 29 décembre 2013 ;
+- 7,58 M€ d’AE et de CP de crédits annulés en loi de finances rectificative du 8 août 2014 ;
+- 1,26 M€ d’AE et de CP de crédits ouverts en loi de finances rectificative du 29 décembre 2014.
 
 Au total, ce sont donc 483,97 M€ d’AE et de CP qui ont été ouverts et répartis de la façon suivante :
 
-– 211,77 M€ d’AE et de CP pour l’action 1 :« Aides à l’équipement des départements » ; – 272,19 M€ d’AE et de CP pour l’action 2 :« Dotation générale de décentralisation ».
+- 211,77 M€ d’AE et de CP pour l’action 1 :« Aides à l’équipement des départements » ;
+- 272,19 M€ d’AE et de CP pour l’action 2 :« Dotation générale de décentralisation ».
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
@@ -1155,11 +1158,11 @@ DÉPENSES D’INTERVENTION
 
 L’action 1 regroupe les crédits affectés à la dotation globale d’équipement des départements (DGE). Cette dotation est répartie entre les départements :
 
-– pour 76 % de son montant sur la base d’un taux de concours et en fonction des dépenses effectuées directement ou par le biais de subventions par chaque département en matière d’équipement rural (en 2014, ce taux de concours a atteint 24,68 %) ;
+- pour 76 % de son montant sur la base d’un taux de concours et en fonction des dépenses effectuées directement ou par le biais de subventions par chaque département en matière d’équipement rural (en 2014, ce taux de concours a atteint 24,68 %) ;
 
-– pour 9 % de son montant afin de majorer les attributions versées aux départements au titre de leurs dépenses d’aménagement foncier du dernier exercice connu (dépenses 2012 pour la DGE 2014) ;
+- pour 9 % de son montant afin de majorer les attributions versées aux départements au titre de leurs dépenses d’aménagement foncier du dernier exercice connu (dépenses 2012 pour la DGE 2014) ;
 
-– pour 15 % de son montant afin de majorer la dotation des départements dont le potentiel fiscal est faible par rapport au potentiel fiscal moyen (34 départements de métropole, ainsi que les 4 départements d’outre-mer, le département de Mayotte, et les collectivités de Saint-Pierre-et-Miquelon, Saint Barthélemy et Saint-Martin ont été concernés par cette majoration en 2014).
+- pour 15 % de son montant afin de majorer la dotation des départements dont le potentiel fiscal est faible par rapport au potentiel fiscal moyen (34 départements de métropole, ainsi que les 4 départements d’outre-mer, le département de Mayotte, et les collectivités de Saint-Pierre-et-Miquelon, Saint Barthélemy et Saint-Martin ont été concernés par cette majoration en 2014).
 
 En LFI 2014, 219,36 M€ d’AE et de CP ont été ouverts pour la DGE des départements. Ces crédits ayant été impactés à hauteur de 7,58 M€ par les annulations intervenues en LFR du 8 août 2014, le montant total de crédits ouverts s’est donc élevé à 211,77 M€ en AE et en CP.
 
@@ -1169,16 +1172,16 @@ Au total, 210,2 M€ d’AE et 207,2 M€ de CP ont été consommés en 2014, so
 
 Ces crédits ont été délégués de la façon suivante :
 
-– 64,7 M€ en AE et en CP ont permis aux départements de solder leurs opérations éligibles à la DGE au titre de l’année 2013 ;
+- 64,7 M€ en AE et en CP ont permis aux départements de solder leurs opérations éligibles à la DGE au titre de l’année 2013 ;
 
-– 21,6 M€ en AE et CP ont été versés aux départements au titre de la majoration « aménagement foncier » ;
+- 21,6 M€ en AE et CP ont été versés aux départements au titre de la majoration « aménagement foncier » ;
 
-– 36,04 M€ en AE et CP ont été versés aux 31 collectivités éligibles à la majoration pour insuffisance du potentiel fiscal ;
+- 36,04 M€ en AE et CP ont été versés aux 31 collectivités éligibles à la majoration pour insuffisance du potentiel fiscal ;
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-– 89,4 M€ en AE et 86,8 M€ en CP ont été versés aux départements au titre de la fraction principale de la dotation pour 2014.
+- 89,4 M€ en AE et 86,8 M€ en CP ont été versés aux départements au titre de la fraction principale de la dotation pour 2014.
 
 ### ÉCARTS CONSTATÉS ENTRE LES CRÉDITS OUVERTS ET LEUR CONSOMMATION EN 2014
 
@@ -1213,13 +1216,15 @@ L’action 2 regroupe les crédits affectés en 2014 à la dotation générale d
 
 Le montant total des crédits inscrits sur l’action 2 en loi de finances pour 2014 s’élève à 269,6 M€ en AE et en CP. Ces crédits ont été majorés en cours de gestion à hauteur de :
 
-– 1,4 M€ en AE et CP au titre des crédits ouverts par la loi de finances rectificativedu 29 décembre 2013 et reportés sur 2014 ;
+- 1,4 M€ en AE et CP au titre des crédits ouverts par la loi de finances rectificativedu 29 décembre 2013 et reportés sur 2014 ;
 
-– 1,3 M€ en AE et en CP de crédits ouverts en loi de finances rectificative du 29 décembre 2014.
+- 1,3 M€ en AE et en CP de crédits ouverts en loi de finances rectificative du 29 décembre 2014.
 
 Au total, 272,2 M€ en AE et CP ont été ouverts en 2014 sur l’action 2 du programme 120. Ces crédits ont été répartis de la façon suivante :
 
-– 265,3 M€ en AE et en CP ont été ouverts au titre de la DGD des départements (sous-action 01) ; – 1,5 M€ en AE et en CP ont été ouverts au titre de la DGD fluviale de la Guyane (sous-action 01) ; – 5,5 M€ en AE et en CP ont été ouverts au titre de la DGC de Saint-Martin (sous-action 02).
+- 265,3 M€ en AE et en CP ont été ouverts au titre de la DGD des départements (sous-action 01) ;
+- 1,5 M€ en AE et en CP ont été ouverts au titre de la DGD fluviale de la Guyane (sous-action 01) ;
+- 5,5 M€ en AE et en CP ont été ouverts au titre de la DGC de Saint-Martin (sous-action 02).
 
 <!-- p. 45 -->
 <!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Concours financiers aux départements Programme n° 120 45 -->
@@ -1447,13 +1452,13 @@ PASSAGE DU PLF À LA LFI
 
 Le passage du PLF à la LFI s’est traduit, pour le programme 121, par une augmentation des crédits inscrits sur la dotation générale de décentralisation (DGD) des régions, à hauteur de 868 145 € en AE et en CP, du fait d’un amendement du Gouvernement, à destination des régions d’outre-mer, se déclinant de la manière suivante :
 
-– 738 477 € au titre de la compensation des charges résultant pour les régions de Guadeloupe, de Martinique et de La Réunion du transfert au 1er janvier 2011 des services supports des parcs de l’équipement ;
+- 738 477 € au titre de la compensation des charges résultant pour les régions de Guadeloupe, de Martinique et de La Réunion du transfert au 1er janvier 2011 des services supports des parcs de l’équipement ;
 
-– 6 899 € au titre de l’ajustement de la compensation des charges nouvelles résultant pour les régions de Martinique et de La Réunion de la mise en œuvre de l’arrêté du 30 janvier 2013 relatif à la formation aux gestes et soins d’urgence au cours des études en sciences maïeutiques (dite réforme AFGSU sage-femme) ;
+- 6 899 € au titre de l’ajustement de la compensation des charges nouvelles résultant pour les régions de Martinique et de La Réunion de la mise en œuvre de l’arrêté du 30 janvier 2013 relatif à la formation aux gestes et soins d’urgence au cours des études en sciences maïeutiques (dite réforme AFGSU sage-femme) ;
 
-– 22 511 € au titre de l’ajustement de la compensation des charges nettes résultant pour les régions de Guadeloupe et de Martinique de la mise en œuvre de la réforme du diplôme d’infirmier-anesthésiste, introduite par l’arrêté du 23 juillet 2012 ;
+- 22 511 € au titre de l’ajustement de la compensation des charges nettes résultant pour les régions de Guadeloupe et de Martinique de la mise en œuvre de la réforme du diplôme d’infirmier-anesthésiste, introduite par l’arrêté du 23 juillet 2012 ;
 
-– 100 258 € au titre de l’ajustement de la compensation des charges nouvelles résultant pour les régions d’outre-mer de l’obligation, introduite par voie réglementaire, de détention de l’attestation de formation aux gestes et soins d’urgence (AFGSU) de niveau 2 pour l’obtention de douze diplômes paramédicaux.
+- 100 258 € au titre de l’ajustement de la compensation des charges nouvelles résultant pour les régions d’outre-mer de l’obligation, introduite par voie réglementaire, de détention de l’attestation de formation aux gestes et soins d’urgence (AFGSU) de niveau 2 pour l’obtention de douze diplômes paramédicaux.
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
@@ -1462,11 +1467,11 @@ Le passage du PLF à la LFI s’est traduit, pour le programme 121, par une augm
 
 Le montant total des crédits ouverts sur le programme 121 « Concours financiers aux régions » en loi de finances initiale pour 2014 s’élève à 921,8 M€ en AE et en CP. Ces crédits ont été majorés en cours de gestion à hauteur de :
 
-– 0,5 M€ en AE et CP au titre du report des crédits ouverts par la loi de finances rectificative du 29 décembre 2013 ;
+- 0,5 M€ en AE et CP au titre du report des crédits ouverts par la loi de finances rectificative du 29 décembre 2013 ;
 
-– 61,2 M€ en AE et en CP transférés (décret de transfert n° 2014-293 du 4 mars 2014) du programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables » vers la DGD de droit commun du programme 121. Ce transfert correspond à la compensation aux régions de métropole (hors Corse et Île-de-France) de la redevance de quai, créée au profit de Réseau ferré de France (RFF) par le décret n° 2012-70 du 20 janvier 2012 relatif aux gares de voyageurs et aux autres infrastructures de services du réseau ferroviaire, et facturée aux régions en tant qu’autorités organisatrices de transports. Cette compensation est pérenne, bien que non encore intégrée dans la « DGD base 2014 » ;
+- 61,2 M€ en AE et en CP transférés (décret de transfert n° 2014-293 du 4 mars 2014) du programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables » vers la DGD de droit commun du programme 121. Ce transfert correspond à la compensation aux régions de métropole (hors Corse et Île-de-France) de la redevance de quai, créée au profit de Réseau ferré de France (RFF) par le décret n° 2012-70 du 20 janvier 2012 relatif aux gares de voyageurs et aux autres infrastructures de services du réseau ferroviaire, et facturée aux régions en tant qu’autorités organisatrices de transports. Cette compensation est pérenne, bien que non encore intégrée dans la « DGD base 2014 » ;
 
-– 1,3 M€ en AE et en CP de crédits ouverts par la loi de finances rectificative du 29 décembre 2014 pour la DGD de droit commun des régions.
+- 1,3 M€ en AE et en CP de crédits ouverts par la loi de finances rectificative du 29 décembre 2014 pour la DGD de droit commun des régions.
 
 Au total, 984,8 M€ en AE et CP ont ainsi été ouverts en 2014 sur le programme 121.
 
@@ -1561,11 +1566,15 @@ DÉPENSES D’INTERVENTION
 
 L’action 2, unique action du programme 121, regroupe les crédits affectés :
 
-– à la dotation générale de décentralisation (DGD) de droit commun attribuée aux régions, qui assure la compensation financière des transferts de compétences ; – à la DGD attribuée à la collectivité territoriale de Corse en application de la loi du 22 janvier 2002 relative à la Corse ; – à la DGD attribuée au Syndicat des transports d’Île-de-France (STIF) en application de la loi du 13 août 2004.
+- à la dotation générale de décentralisation (DGD) de droit commun attribuée aux régions, qui assure la compensation financière des transferts de compétences ;
+- à la DGD attribuée à la collectivité territoriale de Corse en application de la loi du 22 janvier 2002 relative à la Corse ;
+- à la DGD attribuée au Syndicat des transports d’Île-de-France (STIF) en application de la loi du 13 août 2004.
 
 Au total, 984,8 M€ en AE et CP ont été ouverts en 2014 sur l’action 2 du programme 121. Ces crédits ont été répartis de la façon suivante :
 
-– 579,8 M€ en AE et en CP au titre de la DGD des régions de droit commun ; – 276,9 M€ en AE et en CP au titre de la DGD de la collectivité territoriale de Corse ; – 128,1 M€ en AE et en CP au titre de la DGD STIF.
+- 579,8 M€ en AE et en CP au titre de la DGD des régions de droit commun ;
+- 276,9 M€ en AE et en CP au titre de la DGD de la collectivité territoriale de Corse ;
+- 128,1 M€ en AE et en CP au titre de la DGD STIF.
 
 La consommation 2014 s’est élevée à 983,46 M€ en AE et CP, soit la quasi-totalité des crédits disponibles, hors crédits ouverts en loi de finances rectificative du 29 décembre 2014, dont le report a été demandé.
 
@@ -1573,11 +1582,11 @@ La consommation 2014 s’est élevée à 983,46 M€ en AE et CP, soit la quasi-
 
 Le montant des crédits inscrits au titre de la DGD des régions en loi de finances initiale pour 2014 s’élève à 516,8 M€ en AE et en CP. La totalité des mouvements de crédits intervenus au sein du programme 121 au cours de l’exercice a concerné la DGD de droit commun des régions. Pour mémoire, ces mouvements ont été les suivants :
 
-– 0,5 M€ en AE et CP de crédits ouverts en loi de finances rectificative du 29 décembre 2013 reportés sur 2014 ;
+- 0,5 M€ en AE et CP de crédits ouverts en loi de finances rectificative du 29 décembre 2013 reportés sur 2014 ;
 
-– 61,2 M€ en AE et en CP transférés du programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables » vers la DGD de droit commun du programme 121, au titre de la redevance de quai ;
+- 61,2 M€ en AE et en CP transférés du programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables » vers la DGD de droit commun du programme 121, au titre de la redevance de quai ;
 
-– 1,3 M€ en AE et en CP de crédits ouverts par la loi de finances rectificative du 29 décembre 2014 pour la DGD de droit commun des régions.
+- 1,3 M€ en AE et en CP de crédits ouverts par la loi de finances rectificative du 29 décembre 2014 pour la DGD de droit commun des régions.
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
@@ -2564,9 +2573,7 @@ Précisions méthodologiques
 
 Source des données : Cet indicateur est renseigné annuellement par la DGCL. Mode de calcul :
 
-- pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés, au numérateur, le montant des dotations de péréquation
-
-(DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée ;
+- pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés, au numérateur, le montant des dotations de péréquation (DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée ;
 
 - pour le sous-indicateur relatif à la péréquation verticale départementale, sont comptabilisées, au numérateur, les dotations de péréquation (dotation de péréquation urbaine et dotation de fonctionnement minimale) et au dénominateur le montant total de la DGF notifiée aux départements ;
 

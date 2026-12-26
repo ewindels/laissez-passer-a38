@@ -237,7 +237,7 @@ La mise aux normes de ce parc, le respect des règles d’accessibilité répond
 
 - implantations France + étranger, parc propriété et / ou occupé par l’État
 
-➔ Inventaire physique « État » : 147 530 bâtiment, soit 65Mm² et 16 936 terrains
+- Inventaire physique « État » : 147 530 bâtiment, soit 65Mm² et 16 936 terrains
 
 - implantations France + étranger, parc propriété et / ou occupé par l’État, contrôlé et non contrôlé
 
@@ -503,66 +503,66 @@ Le référentiel Chorus RE-FX, qui sert de support à la description de l'invent
 
 Pour décrire leurs natures d'utilisation, les sites sont classés ensept fonctions ; en leur sein les composants (bâtiments ou terrains) sont quant à eux distingués selonquatorze types, correspondant à l’usage principal du bâtiment ou terrain, et répartis selon les agrégats ci-dessous :
 
-– bureaux,
+- bureaux,
 
-– logements,
+- logements,
 
-– « locaux d’activité » : commerces, bâtiments sanitaires ou sociaux, bâtiments techniques, bâtiments d'enseignement ou de sport, bâtiments agricoles ou d'élevage,
+- « locaux d’activité » : commerces, bâtiments sanitaires ou sociaux, bâtiments techniques, bâtiments d'enseignement ou de sport, bâtiments agricoles ou d'élevage,
 
-– bâtiments culturels,
+- bâtiments culturels,
 
-– « culte et monuments » : édifices du culte, monuments et mémoriaux,
+- « culte et monuments » : édifices du culte, monuments et mémoriaux,
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
-– « infrastructures » : réseaux et voiries, ouvrages d'art des réseaux et voiries, espaces aménagés,
+- « infrastructures » : réseaux et voiries, ouvrages d'art des réseaux et voiries, espaces aménagés,
 
-– « terrains » : espaces naturels.
+- « terrains » : espaces naturels.
 
 Ces 14 types sont détaillés ensuite par 144 fonctions de composants.
 
 Les notions suivantes sont utilisées dans les développements ci-après du tableau de bord :
 
-– « parc immobilier » = l’ensemble des immeubles bâtis utilisés par l’État pour ses services et ses opérateurs tels que définis supra
+- « parc immobilier » = l’ensemble des immeubles bâtis utilisés par l’État pour ses services et ses opérateurs tels que définis supra
 
-– « surface » ou « SUB » = surface utile brute (SUB) mesurée en mètres carrés, surface horizontale située à l'intérieur des locaux et dégagée de toute emprise
+- « surface » ou « SUB » = surface utile brute (SUB) mesurée en mètres carrés, surface horizontale située à l'intérieur des locaux et dégagée de toute emprise
 
-– « opérateur de l’État » = entité définie et recensée dans l’annexe au projet de loi de finances annuelle relative aux opérateurs de l’État
+- « opérateur de l’État » = entité définie et recensée dans l’annexe au projet de loi de finances annuelle relative aux opérateurs de l’État
 
-– « propriétaire État » = biens immobiliers dont l’État est propriétaire (Domaine privé ou Domaine public)
+- « propriétaire État » = biens immobiliers dont l’État est propriétaire (Domaine privé ou Domaine public)
 
-– « propriétaire opérateur » = biens propres des opérateurs
+- « propriétaire opérateur » = biens propres des opérateurs
 
-– « propriétaire collectivité territoriale » = biens immobiliers dont les collectivités territoriales, françaises ou étrangères, ou leurs établissements publics sont propriétaires
+- « propriétaire collectivité territoriale » = biens immobiliers dont les collectivités territoriales, françaises ou étrangères, ou leurs établissements publics sont propriétaires
 
-– « propriétaire autre » = biens immobiliers dont les propriétaires ne sont ni l’État, ni les opérateurs, ni les collectivités territoriales ou leurs établissements publics. Ces biens concernent majoritairement des propriétaires privés qui louent à titre onéreux des bâtiments à l’État
+- « propriétaire autre » = biens immobiliers dont les propriétaires ne sont ni l’État, ni les opérateurs, ni les collectivités territoriales ou leurs établissements publics. Ces biens concernent majoritairement des propriétaires privés qui louent à titre onéreux des bâtiments à l’État
 
-– « ministères (État) » = fonctions régaliennes ou missions de service public regroupées en 15 catégories ministérielles (sur un principe général de découpage datant de 2007)
+- « ministères (État) » = fonctions régaliennes ou missions de service public regroupées en 15 catégories ministérielles (sur un principe général de découpage datant de 2007)
 
-– « ministères (opérateurs) » = ministères de tutelle des opérateurs. Lorsqu’un opérateur a plusieurs tutelles, il est rattaché au ministère désigné chef de file ministériel pour cet opérateur dans le Jaune budgétaire annexé au projet annuel de loi de Finances.
+- « ministères (opérateurs) » = ministères de tutelle des opérateurs. Lorsqu’un opérateur a plusieurs tutelles, il est rattaché au ministère désigné chef de file ministériel pour cet opérateur dans le Jaune budgétaire annexé au projet annuel de loi de Finances.
 
-– « multi-occupants » = composants (bâtiments et terrains) qui sont occupés par plusieurs services ou opérateurs de l’État
+- « multi-occupants » = composants (bâtiments et terrains) qui sont occupés par plusieurs services ou opérateurs de l’État
 
-– « vacants » = composants inoccupés, remis au Domaine
+- « vacants » = composants inoccupés, remis au Domaine
 
-– « outre-mer » = composants implantés dans les départements et les régions d'outre-mer, les collectivités territoriales créées en application du dernier alinéa de l'article 73 de la Constitution, les collectivités d'outre-mer régies par l'article 74 et la Nouvelle-Calédonie
+- « outre-mer » = composants implantés dans les départements et les régions d'outre-mer, les collectivités territoriales créées en application du dernier alinéa de l'article 73 de la Constitution, les collectivités d'outre-mer régies par l'article 74 et la Nouvelle-Calédonie
 
-– « étranger » = composants implantés hors du territoire national
+- « étranger » = composants implantés hors du territoire national
 
-– « bureaux » = type de bâtiment dont les surfaces sontmajoritairementcomposées de bureaux
+- « bureaux » = type de bâtiment dont les surfaces sontmajoritairementcomposées de bureaux
 
-– « parc occupé » = biens immobiliers dont des services de l’État et/ou un ou plusieurs opérateurs de l’État sont gestionnaires. L'occupation du bien ne reflète pas nécessairement son occupation physique : un bien occupé peut, de manière ponctuelle, ne pas être effectivement utilisé par l’entité considérée (par exemple avant son installation, avant la cession du bien)
+- « parc occupé » = biens immobiliers dont des services de l’État et/ou un ou plusieurs opérateurs de l’État sont gestionnaires. L'occupation du bien ne reflète pas nécessairement son occupation physique : un bien occupé peut, de manière ponctuelle, ne pas être effectivement utilisé par l’entité considérée (par exemple avant son installation, avant la cession du bien)
 
-– « parc contrôlé » = biens immobiliers dont l’État a la maîtrise des conditions d’utilisation ou la maîtrise du potentiel de service et/ou des avantages économiques futurs dérivés de cette utilisation. Le parc contrôlé est valorisé à l'actif du bilan de l’État établi annuellement.
+- « parc contrôlé » = biens immobiliers dont l’État a la maîtrise des conditions d’utilisation ou la maîtrise du potentiel de service et/ou des avantages économiques futurs dérivés de cette utilisation. Le parc contrôlé est valorisé à l'actif du bilan de l’État établi annuellement.
 
-– « VNC » = valeur nette comptable d'un bien, inscrite dans la comptabilité auxiliaire des immobilisations immobilières de l’État. Cette valorisation est opérée selon les modalités définies par les normes comptables applicables à la comptabilité de l’État (RNCE).
+- « VNC » = valeur nette comptable d'un bien, inscrite dans la comptabilité auxiliaire des immobilisations immobilières de l’État. Cette valorisation est opérée selon les modalités définies par les normes comptables applicables à la comptabilité de l’État (RNCE).
 
-– « prix d’acquisition » = prix d’achat d’un bien immobilier hors taxes et hors droits
+- « prix d’acquisition » = prix d’achat d’un bien immobilier hors taxes et hors droits
 
-– « prix de cession » = prix de vente d’un bien immobilier hors taxes et hors droits
+- « prix de cession » = prix de vente d’un bien immobilier hors taxes et hors droits
 
-– « loyer annuel » = loyer annuel hors taxes et hors charges.
+- « loyer annuel » = loyer annuel hors taxes et hors charges.
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 25 -->
@@ -1762,9 +1762,9 @@ Pour les biens domaniaux et biens propres des opérateurs, 29 % du parc est acce
 
 Le ratio « SUN/poste de travail » permet d’appréhender l’occupation des surfaces disponibles et de suivre son évolution. La circulaire Premier ministre du 10 janvier 2009 fixe le plafond à 12 m² de SUN par poste de travail.
 
-– SUN = surface utile nette correspondant à la surface de travail, réelle ou potentielle, destinée aux résidents, comprenant les surfaces spécifiques à l’activité, exclusion faite des surfaces des services généraux, des logements, des services sociaux et de toutes les zones non transformables en bureau ou salles de réunions (halls, amphithéâtres, circulations, sanitaires, vestiaires). La SUN est obtenue par déduction de la SUB des surfaces légales et sociales, des surfaces de services généraux, de logements, de restauration et des surfaces spécifiques. La SUN se décompose en trois rubriques : surface de bureau, surface de réunion et surface annexe de travail.
+- SUN = surface utile nette correspondant à la surface de travail, réelle ou potentielle, destinée aux résidents, comprenant les surfaces spécifiques à l’activité, exclusion faite des surfaces des services généraux, des logements, des services sociaux et de toutes les zones non transformables en bureau ou salles de réunions (halls, amphithéâtres, circulations, sanitaires, vestiaires). La SUN est obtenue par déduction de la SUB des surfaces légales et sociales, des surfaces de services généraux, de logements, de restauration et des surfaces spécifiques. La SUN se décompose en trois rubriques : surface de bureau, surface de réunion et surface annexe de travail.
 
-– poste de travail = ensemble de moyens mis à la disposition d’une ou plusieurs personnes exerçant une fonction à vocation administrative. Il se compose des éléments suivants : une surface de travail et de classement de premier niveau, du mobilier et des capacités de connexion (les espaces de travail à vocation technique, type vestiaire, ne doivent pas être pris en compte au titre de cette définition). À la différence des effectifs physiques et effectifs en ETPT qui identifient le nombre d’occupants, le nombre de postes de travail permet de mesurer la capacité physique d’accueil du bâtiment.
+- poste de travail = ensemble de moyens mis à la disposition d’une ou plusieurs personnes exerçant une fonction à vocation administrative. Il se compose des éléments suivants : une surface de travail et de classement de premier niveau, du mobilier et des capacités de connexion (les espaces de travail à vocation technique, type vestiaire, ne doivent pas être pris en compte au titre de cette définition). À la différence des effectifs physiques et effectifs en ETPT qui identifient le nombre d’occupants, le nombre de postes de travail permet de mesurer la capacité physique d’accueil du bâtiment.
 
 Sources de données :
 
@@ -6694,15 +6694,11 @@ Trois directions générales (des entreprises ; du Trésor ; de la concurrence, 
 
 ### OPÉRATEURS RATTACHÉS AU PROGRAMME
 
-- Business France, issu de la fusion de l’Agence française pour le développement international des entreprises
-
-(Ubifrance) et de l’Agence française pour les investissements internationaux (AFII) ;
+- Business France, issu de la fusion de l’Agence française pour le développement international des entreprises (Ubifrance) et de l’Agence française pour les investissements internationaux (AFII) ;
 
 - Agence nationale des fréquences (ANFr) ;
 
-- Établissement public national pour l’aménagement et la restructuration des espaces commerciaux et artisanaux
-
-(EPARECA) ;
+- Établissement public national pour l’aménagement et la restructuration des espaces commerciaux et artisanaux (EPARECA) ;
 
 - Institut national de la propriété industrielle (INPI).
 
@@ -7282,11 +7278,11 @@ Les cités administratives et, plus généralement, les sites multi-occupants, r
 
 Au vu de ces enjeux, la problématique relative à la gestion des cités administratives s’inscrit dans le cadre suivant :
 
-· l’État propriétaire a une responsabilité particulière dans ce domaine. Les cités administratives ne sont que la partie la plus connue et souvent la plus ancienne d’un ensemble croissant d’immeubles multi-occupants. Elles symbolisent la multi-occupation par les services de l’État et les opérateurs, qui est appelée à se développer à l’aune des grands chantiers de l'action publique mais aussi dans le cadre de l'optimisation et de la mutualisation du parc immobilier. Dans un premier temps, ce programme sera principalement centré sur les cités administratives existantes au 1er janvier 2017.
+- l’État propriétaire a une responsabilité particulière dans ce domaine. Les cités administratives ne sont que la partie la plus connue et souvent la plus ancienne d’un ensemble croissant d’immeubles multi-occupants. Elles symbolisent la multi-occupation par les services de l’État et les opérateurs, qui est appelée à se développer à l’aune des grands chantiers de l'action publique mais aussi dans le cadre de l'optimisation et de la mutualisation du parc immobilier. Dans un premier temps, ce programme sera principalement centré sur les cités administratives existantes au 1er janvier 2017.
 
-· la plupart des bâtiments composant les cités ont été construits dans les années 1960-1970, et constituent un parc qui exige des travaux d’entretien importants, en particulier dans le domaine de la rénovation thermique. Or, les crédits consacrés jusqu’à présent aux opérations structurantes et d'entretien des cités administratives se révèlent insuffisants pour maintenir le parc à un niveau satisfaisant.
+- la plupart des bâtiments composant les cités ont été construits dans les années 1960-1970, et constituent un parc qui exige des travaux d’entretien importants, en particulier dans le domaine de la rénovation thermique. Or, les crédits consacrés jusqu’à présent aux opérations structurantes et d'entretien des cités administratives se révèlent insuffisants pour maintenir le parc à un niveau satisfaisant.
 
-· malgré l’effort conséquent de l’administration ces dernières années, l’accueil du public et l’accès des personnes à mobilité réduite dans ce parc vieillissant restent largement perfectibles. De même, les conditions de vie au travail des agents de l’État et de ses opérateurs pâtissent trop souvent d’un patrimoine immobilier insuffisamment fonctionnel, y compris sur le plan du numérique.
+- malgré l’effort conséquent de l’administration ces dernières années, l’accueil du public et l’accès des personnes à mobilité réduite dans ce parc vieillissant restent largement perfectibles. De même, les conditions de vie au travail des agents de l’État et de ses opérateurs pâtissent trop souvent d’un patrimoine immobilier insuffisamment fonctionnel, y compris sur le plan du numérique.
 
 Ce programme a donc vocation, dans le cadre des objectifs de la politique immobilière de l’État, à traiter ces enjeux, notamment pour permettre aux administrations de disposer d’un parc immobilier mieux adapté à leurs missions, optimisé et moins coûteux, répondant aux objectifs de service public aux usagers et présentant une meilleure performance énergétique. Pour ce faire, la direction de l’immobilier de l’État (DIE) met à disposition son expertise pour faire face aux nombreux besoins (gros entretiens et renouvellements, investissements) identifiés pour ces cités administratives, en engageant une campagne volontariste de remise à niveau.
 

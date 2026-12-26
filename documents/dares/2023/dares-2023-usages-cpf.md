@@ -29,9 +29,9 @@ Depuis le 21 novembre 2019 et l’ouverture de la plateforme « Mon compte forma
 
 En 2022, la Dares et France compétence ont lancé deux enquêtes auprès de personnes ayant mobilisé leur CPF pour mieux comprendre leurs usages de ce dispositif :
 
-• Une enquête sur les entrants : elle met en lumière les déterminants du choix de la formation, elle regarde l'accompagnement reçu par les bénéficiaires et enfin, elle s'intéresse à la fréquence des pratiques abusives et illicites. La collecte de l'enquête vient de se terminer, les résultats sont à venir.
+- Une enquête sur les entrants : elle met en lumière les déterminants du choix de la formation, elle regarde l'accompagnement reçu par les bénéficiaires et enfin, elle s'intéresse à la fréquence des pratiques abusives et illicites. La collecte de l'enquête vient de se terminer, les résultats sont à venir.
 
-• Une enquête sur les sortants : l’interrogation s'est tenue huit à neuf mois après la fin prévisionnelle de la formation. Elle se concentre sur le déroulement de la formation et ce que les bénéficiaires en ont retiré au regard de leurs objectifs. Cette enquête a eu lieu au cours de l'été 2022.
+- Une enquête sur les sortants : l’interrogation s'est tenue huit à neuf mois après la fin prévisionnelle de la formation. Elle se concentre sur le déroulement de la formation et ce que les bénéficiaires en ont retiré au regard de leurs objectifs. Cette enquête a eu lieu au cours de l'été 2022.
 
 1 Dossier « Les usages du CPF »
 
@@ -277,15 +277,15 @@ Source : Enquête CPF sortants, France compétences-Dares, 2022. Champ : Ensembl
 
 ## Quelles formations ?
 
-• 78 % des formations achetées suite à un démarchage préparent à une certification inscrite au répertoire spécifique hors "formations obligatoires" (contre 40 % de l'ensemble des formations).
+- 78 % des formations achetées suite à un démarchage préparent à une certification inscrite au répertoire spécifique hors "formations obligatoires" (contre 40 % de l'ensemble des formations).
 
-• 97 % se déroulent à distance (contre 47 %).
+- 97 % se déroulent à distance (contre 47 %).
 
-• 70 % sont courtes et durent 20 heures ou moins (contre 47 %).
+- 70 % sont courtes et durent 20 heures ou moins (contre 47 %).
 
-• 69 % ont un prix compris entre 1 000 et 2 500 €, alors que seulement 56 % des formations CPF ont un prix compris dans cette fourchette.
+- 69 % ont un prix compris entre 1 000 et 2 500 €, alors que seulement 56 % des formations CPF ont un prix compris dans cette fourchette.
 
-• 94 % sont financées directement par droits CPF (contre 87 %).
+- 94 % sont financées directement par droits CPF (contre 87 %).
 
 Focus - Démarchage 12
 
@@ -299,11 +299,11 @@ Ces formations sont rarement suivies par des personnes en recherche d'emploi ou 
 
 ## Pour quel résultat ?
 
-• 18 % des formations, achetées suite à un démarchage au moins suivies à moitié ont abandonnées  (contre 10 % de l’ensemble des formations). Il n’est pas possible de savoir quelle part des formations achetées suite à un demarchage ont été abandonnées à un stade plus précoce.
+- 18 % des formations, achetées suite à un démarchage au moins suivies à moitié ont abandonnées (contre 10 % de l’ensemble des formations). Il n’est pas possible de savoir quelle part des formations achetées suite à un demarchage ont été abandonnées à un stade plus précoce.
 
-• Lorsque la formation est certifiante, la certification est obtenue dans seulement 20 % des cas (contre 57 %).
+- Lorsque la formation est certifiante, la certification est obtenue dans seulement 20 % des cas (contre 57 %).
 
-• 32 % des personnes ayant suivi ces formations utilisent ce qu'elles ont appris au cours de ces formations (contre 64 %).
+- 32 % des personnes ayant suivi ces formations utilisent ce qu'elles ont appris au cours de ces formations (contre 64 %).
 
 Graphique 12 | Avez-vous l'occasion d'utiliser ce que vous avez appris en formation ?
 
@@ -351,9 +351,9 @@ Plus d’un tiers des abandons sont liés au manque de temps des formés.
 
 Si la part d’abandon varie peu selon le profil des personnes inscrites (sexe, âge, diplôme ou situation professionnelle), elle est très liée au type de formation. L’abandon est :
 
-• plus fréquent pour les formations en langues (21 %), en communication numérique (19 %) et en bureautique (18 %) ;
+- plus fréquent pour les formations en langues (21 %), en communication numérique (19 %) et en bureautique (18 %) ;
 
-• rare ou inexistant pour les formations "obligatoires", type habilitations sécurité (CACES, habilitation électrique, nucléaire…), formations obligatoires à l’hygiène, secours et sécurité.
+- rare ou inexistant pour les formations "obligatoires", type habilitations sécurité (CACES, habilitation électrique, nucléaire…), formations obligatoires à l’hygiène, secours et sécurité.
 
 L'abandon est aussi très lié au mode de délivrance de la formation : 18 % des formations complètement réalisées à distance sont abandonnées, contre 2 % des formations uniquement en présentiel.
 
@@ -361,23 +361,25 @@ L'abandon est aussi très lié au mode de délivrance de la formation : 18 % des
 
 56 % des personnes ayant abandonné leur formation avant la fin attribuent cette interruption à une incompatibilité avec leur vie (plusieurs items pouvaient être sélectionnés) :
 
-• 38 % pointent le manque de temps pour suivre la formation ; • 25 % indiquent la survenue d’un évènement imprévu ; • 3 % estiment que la formation a lieu trop loin de leur domicile.
+- 38 % pointent le manque de temps pour suivre la formation ;
+- 25 % indiquent la survenue d’un évènement imprévu ;
+- 3 % estiment que la formation a lieu trop loin de leur domicile.
 
 35 % évoquent au moins un motif lié au niveau ou à la qualité de la formation :
 
-• 16 % estiment la formation trop complexe ;
+- 16 % estiment la formation trop complexe ;
 
-• 15 % considèrent que son contenu est de mauvaise qualité ;
+- 15 % considèrent que son contenu est de mauvaise qualité ;
 
-• 13 % jugent la formation sans intérêt.
+- 13 % jugent la formation sans intérêt.
 
 26 % citent la manière dont se déroule la formation :
 
-• 16 % citent des problèmes techniques ou d’organisation ;
+- 16 % citent des problèmes techniques ou d’organisation ;
 
-• 6 % font état de problèmes relationnels avec les formateurs ou les autres stagiaires ;
+- 6 % font état de problèmes relationnels avec les formateurs ou les autres stagiaires ;
 
-• 9 % découvrent que la formation est plus longue qu’anticipé.
+- 9 % découvrent que la formation est plus longue qu’anticipé.
 
 Les abandons à la suite d’une annulation par l’organisme de formation (4 %) ou à la demande de ce dernier (1 %) sont très rares.
 
@@ -399,11 +401,11 @@ Il est possible de mobiliser le CPF pour préparer une formation qui doit prépa
 
 Pour obtenir une certification, il faut à la fois la passer et la réussir.
 
-• 36 % des personnes suivant une formation certifiante déclarent ne pas s’être présentées pour passer la certification. Lorsque la formation certifiante est associée à une finalité professionnelle, cette part est moins élevée que lorsqu'elle est associée à une finalité personnelle, et la non-présentation est moins souvent à l’initiative du formé (25 % contre 46 %).
+- 36 % des personnes suivant une formation certifiante déclarent ne pas s’être présentées pour passer la certification. Lorsque la formation certifiante est associée à une finalité professionnelle, cette part est moins élevée que lorsqu'elle est associée à une finalité personnelle, et la non-présentation est moins souvent à l’initiative du formé (25 % contre 46 %).
 
-• Parmi les personnes s’étant présentées à la certification, le taux de réussite est plus élevé en cas de finalité professionnelle et pas uniquement personnelle (91 % vs 84 %).
+- Parmi les personnes s’étant présentées à la certification, le taux de réussite est plus élevé en cas de finalité professionnelle et pas uniquement personnelle (91 % vs 84 %).
 
-• Ainsi 67 % des formations certifiantes débouchent sur l'obtention de la certification quand la finalité déclarée est exclusivement professionnelle contre 58 % quand elle est mixte et 46 % quand elle est exclusivement personnelle.
+- Ainsi 67 % des formations certifiantes débouchent sur l'obtention de la certification quand la finalité déclarée est exclusivement professionnelle contre 58 % quand elle est mixte et 46 % quand elle est exclusivement personnelle.
 
 Graphique 13 | Obtention de la certification en fonction de la finalité de la formation
 
@@ -477,9 +479,9 @@ Source : Enquête CPF sortants, France compétences-Dares, 2022. Champ : Ensembl
 
 ## Quel financement ?
 
-• Alors que 87 % des formations mobilisant le CPF sont financées exclusivement grâce aux droits acquis par le bénéficiaire de la formation, seulement 76 % des formations relatives au Permis B sont dans ce cas ;
+- Alors que 87 % des formations mobilisant le CPF sont financées exclusivement grâce aux droits acquis par le bénéficiaire de la formation, seulement 76 % des formations relatives au Permis B sont dans ce cas ;
 
-• 22 % ont un reste à charge payé par son bénéficiaire, alors que cette part n’est que de 9 % pour l’ensemble des formations. Dans un quart des cas, ce reste à charge est de plus de 500 €.
+- 22 % ont un reste à charge payé par son bénéficiaire, alors que cette part n’est que de 9 % pour l’ensemble des formations. Dans un quart des cas, ce reste à charge est de plus de 500 €.
 
 ## Quel taux de réussite ?
 
@@ -511,15 +513,15 @@ Les formations « obligatoires » sont les actions de formation qui préparent �
 
 Les formations obligatoires suivies dans le cadre du CPF sont :
 
-• toutes enregistrées au répertoire spécifique et principalement regroupées dans trois familles de formation (sécurité, transport, hygiène) ;
+- toutes enregistrées au répertoire spécifique et principalement regroupées dans trois familles de formation (sécurité, transport, hygiène) ;
 
-• plus longues que les autres formations : 39 % durent plus de 35h (contre 25 % dans l’ensemble des formations financées par le CPF - hors formation sans indication de durée) ;
+- plus longues que les autres formations : 39 % durent plus de 35h (contre 25 % dans l’ensemble des formations financées par le CPF - hors formation sans indication de durée) ;
 
-• et pourtant beaucoup moins fréquemment abandonnées (3 % contre 11 %) ;
+- et pourtant beaucoup moins fréquemment abandonnées (3 % contre 11 %) ;
 
-• beaucoup plus souvent dispensées en présentiel (75 % contre 35 %) ;
+- beaucoup plus souvent dispensées en présentiel (75 % contre 35 %) ;
 
-• et généralement moins chères : 70 % coûtent 1 000 € ou moins (contre 43 %).
+- et généralement moins chères : 70 % coûtent 1 000 € ou moins (contre 43 %).
 
 Graphique 18 | Les types de formations obligatoires mobilisées par les sortants
 
@@ -529,15 +531,15 @@ Source : Enquête CPF sortants, France compétences-Dares, 2022. Champ : Ensembl
 
 La mobilisation du CPF pour suivre une formation obligatoire est surreprésentée parmi :
 
-• les hommes (73 % contre 50 % dans l’ensemble des personnes ayant mobilisé leur CPF pour se former) ;
+- les hommes (73 % contre 50 % dans l’ensemble des personnes ayant mobilisé leur CPF pour se former) ;
 
-• les peu diplômés : 57 % ont un niveau de diplôme inférieur au baccalauréat (contre 37 %) ;
+- les peu diplômés : 57 % ont un niveau de diplôme inférieur au baccalauréat (contre 37 %) ;
 
-• les personnes de 40-59 ans (45 % contre 39 %) ;
+- les personnes de 40-59 ans (45 % contre 39 %) ;
 
-• les personnes en recherche d’emploi (38 % contre 23 %) ;
+- les personnes en recherche d’emploi (38 % contre 23 %) ;
 
-• les ouvriers (20 % contre 13 %), à l’inverse des autres salariés (29 % contre 49 %).
+- les ouvriers (20 % contre 13 %), à l’inverse des autres salariés (29 % contre 49 %).
 
 Focus – Formations obligatoires 21
 
@@ -563,11 +565,11 @@ Ces formations sont plus fréquemment suivies pendant le temps de travail (36 % 
 
 Les salariés suivent des formations "obligatoires" pour :
 
-• obtenir une certification pour valoriser leurs savoirs-faires (39 % contre 23 % de l’ensemble des salariés) ;
+- obtenir une certification pour valoriser leurs savoirs-faires (39 % contre 23 % de l’ensemble des salariés) ;
 
-• se reconvertir (36 % contre 25 %), changer d’employeur (21 % contre 15 %), se mettre à leur compte (22 % contre 18 %) - à noter : 7 à 8 mois après la fin de la formation obligatoire, 40 % de ceux en reconversion ont changé d’emploi ou créé leur entreprise (contre 32 %) ;
+- se reconvertir (36 % contre 25 %), changer d’employeur (21 % contre 15 %), se mettre à leur compte (22 % contre 18 %) - à noter : 7 à 8 mois après la fin de la formation obligatoire, 40 % de ceux en reconversion ont changé d’emploi ou créé leur entreprise (contre 32 %) ;
 
-• et dans une moindre mesure, éviter de perdre leur emploi (11 % contre 7 %).
+- et dans une moindre mesure, éviter de perdre leur emploi (11 % contre 7 %).
 
 ### Retour sommaire
 

@@ -980,9 +980,7 @@ Le PVE a été mis en place en 2006 pour réaliser des investissements à vocati
 
 - Les aides à la réinsertion professionnelle (ARP) sont versées aux agriculteurs justifiant de cinq années d'activité agricole et dont l'exploitation est reconnue en difficulté et sans perspective de redressement par la Commission départementale d'orientation en agriculture (CDOA). La mesure comporte une prime forfaitaire et, éventuellement, une aide à la formation pour ceux qui ne peuvent bénéficier d'une formation rémunérée au niveau régional.
 
-- Volet essentiel de la politique de restructuration agricole des 40 dernières années, l'indemnité viagère de départ
-
-(IVD) continue à donner lieu à des paiements, pour les dossiers approuvés avant 1990. ACTION n° 14 Gestion équilibrée et durable des territoires
+- Volet essentiel de la politique de restructuration agricole des 40 dernières années, l'indemnité viagère de départ (IVD) continue à donner lieu à des paiements, pour les dossiers approuvés avant 1990. ACTION n° 14 Gestion équilibrée et durable des territoires
 
 42,4 %
 
@@ -1052,8 +1050,8 @@ Une partie des crédits nationaux alloués au secteur est contractualisée dans 
 | Actions structurelles de la pêche (suivi et contrôle) | 1,2 | 13,1 | 3,1 | 2,9 | 7,4 | 3,0 | 2,6 | 2,6 |
 | Autres | 0,2 | 0,6 | 1,5 | 2,5 | 1,9 | 1,5 | 1,5 | 1,5 |
 | Total | 56,0 | 65,50 | 47,7 | 54,7 | 59,6 | 52,6 | 28,0 | 28,0 |
-| • dont FEOGA – G, FEAGA à partir de 2008 | 9,6 | 13,4 | 11,6 | 9 | 15,7 | 9 | 11,5 | 11,5 |
-| • dont IFOP, FEP à partir de 2008 | 46,4 | 52,1 | 36,0 | 45,7 | 43,9 | 43,6 | 12,5 | 12,5 |
+| dont FEOGA – G, FEAGA à partir de 2008 | 9,6 | 13,4 | 11,6 | 9 | 15,7 | 9 | 11,5 | 11,5 |
+| dont IFOP, FEP à partir de 2008 | 46,4 | 52,1 | 36,0 | 45,7 | 43,9 | 43,6 | 12,5 | 12,5 |
 <!-- /tableau -->
 
 Unité : millions d’euros Les chiffres indiqués pour 2010 et 2011 sont les montants prévisionnels transmis à la Commission européenne Sources : MAAP – SAFSL - Les concours publics aux pêches maritimes et aux cultures marines ; MAAP – DPMA pour les prévisions. (*) Mareyage, IAA et développement de la consommation des produits de la mer
@@ -1485,9 +1483,7 @@ Les CP demandés sur les exercices suivants permettront de couvrir les dispositi
 
 - la DJA (41 M€ d’AE non couvertes par des CP à fin 2011) ;
 
-- la mesure rotationnelle en faveur des céréaliers qui sera engagée en 2010 donnera lieu à des paiements sur 5 ans
-
-(78,2 M€ d’AE non couvertes par des CP à fin 2011) ;
+- la mesure rotationnelle en faveur des céréaliers qui sera engagée en 2010 donnera lieu à des paiements sur 5 ans (78,2 M€ d’AE non couvertes par des CP à fin 2011) ;
 
 - les crédits d’intervention des offices (213,7 M€ d’AE non couvertes par des CP à fin 2011) ;
 
@@ -1882,9 +1878,7 @@ Ces crédits financent :
 
 - des opérations de vulgarisation autour des différentes fonctions du cheval et des activités socio-économiques qui lui sont associées ;
 
-- des actions ciblées dans des domaines spécifiques : lutte contre le dopage, l'insertion des personnes handicapées
-
-(Handi Cheval), protection des équidés (Ligue Française pour la Protection du Cheval) ou encore développement du dressage ou des courses amateurs.
+- des actions ciblées dans des domaines spécifiques : lutte contre le dopage, l'insertion des personnes handicapées (Handi Cheval), protection des équidés (Ligue Française pour la Protection du Cheval) ou encore développement du dressage ou des courses amateurs.
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2011 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 61 -->
@@ -2799,9 +2793,7 @@ L'établissement est dirigé par un Directeur général. Les ressources de Franc
 
 Les personnels en activité affectés dans un emploi des établissements publics exerçant les compétences transférées à FranceAgriMer, ont été transférés à cet établissement et placés sous l'autorité de son DG. Les agents recrutés sur contrat à durée déterminée sont restés soumis à leur contrat jusqu'à son terme. Les agents bénéficiaires d'un engagement contractuel à durée indéterminée pourront opter :
 
-- soit, pour l'intégration dans un corps de fonctionnaires du ministère de l'alimentation, de l'agriculture et de la pêche
-
-(MAAP) ;
+- soit, pour l'intégration dans un corps de fonctionnaires du ministère de l'alimentation, de l'agriculture et de la pêche (MAAP) ;
 
 - soit, pour le bénéfice de dispositions réglementaires communes définies par décret, qui viendront se substituer aux statuts de droit public existants. Par ailleurs, l'article 6 du décret du 27 mars 2009 sus-cité prévoit, afin de faciliter la mobilité, que les agents qui n'optent pas pour l'intégration dans un corps de fonctionnaires et qui sont recrutés par un engagement à durée indéterminée, pourront être affectés (en position d'activité) sur des emplois permanents des administrations et des établissements publics de l'État, tout en conservant le bénéfice des dispositions qui leur sont applicables dans leur établissement d'origine. Les agents appartenant à des corps propres de fonctionnaires des anciens Offices d'intervention agricoles, seront quant à eux intégrés dans les corps homologues du MAAP. En 2010 et 2011, FranceAgriMer participe notamment à la mise en œuvre des programmes 154 "Economie et développement durable de l'agriculture, de la pêche et des territoires" et 206 "Sécurité et qualité sanitaires de l'alimentation" de la mission "Agriculture, pêche, alimentation, forêt et affaires rurales".
 

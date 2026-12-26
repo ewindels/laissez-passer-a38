@@ -1191,9 +1191,7 @@ Toute personne peut obtenir les documents suivants auprès de l’APCA ou du CFE
 
 D’autres registres dont la finalité est plus spécifique existent. Parmi ceux-ci, on peut notamment citer :
 
-- les registres spéciaux des entrepreneurs individuels à responsabilité limitée
-
-(RSEIRL) : ils recensent tous les entrepreneurs individuels à responsabilité limitée (EIRL) qui ne sont pas tenus de s’immatriculer à un registre de publicité légale. Ces EIRL doivent déposer leur déclaration d’affectation du patrimoine au RSEIRL pour leur conférer une valeur juridique en les rendant opposables. Chaque greffe de tribunal de commerce est chargé de tenir un RSEIRL (soit 152 registres au total) ;
+- les registres spéciaux des entrepreneurs individuels à responsabilité limitée (RSEIRL) : ils recensent tous les entrepreneurs individuels à responsabilité limitée (EIRL) qui ne sont pas tenus de s’immatriculer à un registre de publicité légale. Ces EIRL doivent déposer leur déclaration d’affectation du patrimoine au RSEIRL pour leur conférer une valeur juridique en les rendant opposables. Chaque greffe de tribunal de commerce est chargé de tenir un RSEIRL (soit 152 registres au total) ;
 
 - les registres spéciaux des agents commerciaux (RSAC), qui regroupent les personnes physiques exerçant sous le statut d’agent commercial prévu par les articles L. 134-1 et suivants du code de commerce. Chaque greffe de tribunal de commerce est chargé de tenir un RSAC (soit 152 registres au total) ;
 
@@ -3569,7 +3567,7 @@ Plusieurs secteurs sont particulièrement dynamiques en nombre de micro-entrepri
 
 Le régime du micro-entrepreneur a fait l’objet de nombreuses critiques de la part des autres professionnels  qui y ont vu une source de concurrence déloyale. Dans ce contexte, ce régime a été soumis à un processus de convergence avec l’entrepreneuriat de droit commun afin de lutter contre toute forme de concurrence déloyale.
 
-#### • Une convergence avec le droit commun a été organisée en matière de prélèvements obligatoires
+- Une convergence avec le droit commun a été organisée en matière de prélèvements obligatoires
 
 En matière de cotisations sociales, le législateur a introduit un principe d’équivalence entre le taux des cotisations et contributions sociales du régime du micro-entrepreneur et le taux des cotisations et contributions sociales du régime de droit commun des travailleurs indépendants (loi n° 2012-1404 du 17 décembre 2012 de financement de la sécurité sociale pour 2013).
 
@@ -3577,7 +3575,7 @@ Par ailleurs, le micro-entrepreneur a été soumis à de nouveaux prélèvements
 
 -fin de l’exonération de contribution à la formation professionnelle (article 137 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011) ; - abrogation des exonérations en matière de cotisation foncière des entreprises (article 76 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014) parallèlement à l’institution d’un barème plus progressif, applicable à toutes les entreprises ; - suppression de l’exonération de taxes pour frais de chambre (article 29 de la loi n° 2014-626 du 18 juin 2014 relative à l’artisanat, au commerce et aux très petites entreprises).
 
-#### • Une convergence avec le droit commun a été organisée en matière d’immatriculation à un registre de publicité légale
+- Une convergence avec le droit commun a été organisée en matière d’immatriculation à un registre de publicité légale
 
 [^123]: 123 Bulletin statistique n° 265 de l’ACOSS, janvier 2018.
 
@@ -4286,9 +4284,7 @@ Pour bénéficier de cette procédure dérogatoire, le débiteur doit former une
 
 - un certificat établissant qu’il a initié une conciliation avec ses créanciers mais qu’elle n’a pu aboutir au paiement de l’arriéré de dettes dans les six mois précédant la demande ;
 
-- une déclaration précisant qu’il sollicite un effacement des dettes résiduelles
-
-(Restschuldbefreiung, § 287 du code de l’insolvabilité) ;
+- une déclaration précisant qu’il sollicite un effacement des dettes résiduelles (Restschuldbefreiung, § 287 du code de l’insolvabilité) ;
 
 - une liste de ses actifs, de ses créanciers, ainsi que des contentieux et actions à son encontre ;
 
@@ -9780,9 +9776,9 @@ Le décret en conseil d’Etat n° 2015-1498 du 18 novembre 2015 portant statuts
 
 #### Cet article :
 
-#### • pose le principe de l’applicabilité des dispositions de l'ordonnance n° 2014-948 du 20 août 2014 relative à la gouvernance et aux opérations sur le capital des sociétés à participation publique ;
+- pose le principe de l’applicabilité des dispositions de l'ordonnance n° 2014-948 du 20 août 2014 relative à la gouvernance et aux opérations sur le capital des sociétés à participation publique ;
 
-#### • prévoit que le conseil d’administration compte entre 3 et 21 membres ;
+- prévoit que le conseil d’administration compte entre 3 et 21 membres ;
 
 - prévoit que, lorsqu’un autre actionnaire public que l’Etat entre au capital de La Poste – ce qui est le cas depuis l’entrée de la Caisse des dépôts et consignations en 2011, le conseil d’administration comprend, pour un tiers, des représentants des salariés élus, et, pour les deux tiers restants, des représentants des actionnaires nommés par l’assemblée générale de manière à disposer ensemble de la majorité des droits de vote ainsi que, le cas échéant, un représentant des communes et de leurs groupements et un représentant des usagers qui peuvent être nommés par décret.
 

@@ -874,9 +874,9 @@ En effet, le programme 104 a été fortement impacté par la crise sanitaire. Ce
 
 Les travaux de fin de gestion ont permis de couvrir les besoins complémentaires de l’action 2 du programme 303 qui s’élevaient à 76,9 M€. Ces besoins étaient liés à la trajectoire de l’ADA et à l’hébergement, dans le contexte de la crise sanitaire. Au total, au titre de l’exécution 2020, le programme 104 a été mobilisé à hauteur de 50,3 M€ en CP pour contribuer à la fin de gestion du programme 303 :
 
-• 25,8 M€ au titre des moindres dépenses de l’Ofii du P104, via le décret de virement (8,4 M€) et l’annulation en LFR32 (17,4 M€) pour des ouvertures de crédits au profit du P303.
+- 25,8 M€ au titre des moindres dépenses de l’Ofii du P104, via le décret de virement (8,4 M€) et l’annulation en LFR32 (17,4 M€) pour des ouvertures de crédits au profit du P303.
 
-• 24,43 M€ au titre de la réserve de précaution du programme 104 entièrement annulée33.
+- 24,43 M€ au titre de la réserve de précaution du programme 104 entièrement annulée33.
 
 Le taux de mise en réserve sur le programme 104 avait été porté à 5,7 % en 2020, en raison du transfert d’une partie de la mise en réserve du programme 303 qui a bénéficié d’un taux de réserve réduit compte tenu de l’inéluctabilité des dépenses de l’ADA.
 
@@ -931,7 +931,9 @@ Par ailleurs, la réalisation des formations des CIR déjà signés a été prof
 
 Concernant la formation linguistique, 36 159 formations ont été prescrites entre le 1er janvier et le 31 décembre 2020 pour une prescription de 10 930 500 heures au total. Au 31 décembre 2020, seules 2 913 951 heures ont été réalisées :
 
-• Les signataires de CIR des mois de mai (inclus) et août 2020 terminent leur parcours de 400 h et 600 h en 2021 (seuls les parcours 100 h et 200 h sont réalisés intégralement en 2020) ; • Les signataires de CIR des mois de septembre et octobre 2020 terminent leur parcours 200 h, 400 h et 600 h en 2021 ; • Tous les parcours des signataires à compter du mois de novembre 2020 seront terminés en 2021.
+- Les signataires de CIR des mois de mai (inclus) et août 2020 terminent leur parcours de 400 h et 600 h en 2021 (seuls les parcours 100 h et 200 h sont réalisés intégralement en 2020) ;
+- Les signataires de CIR des mois de septembre et octobre 2020 terminent leur parcours 200 h, 400 h et 600 h en 2021 ;
+- Tous les parcours des signataires à compter du mois de novembre 2020 seront terminés en 2021.
 
 Concernant la formation civique, 283 532 journées de formations civiques ont été prescrites en 2020 pour 174 849 journées réalisées en date du 31 décembre 202034. Pour respecter la temporalité de la formation civique (5 à 6 mois), l’ensemble des signataires du CIR du dernier trimestre achèveront leur formation civique en 2021.
 
@@ -1064,11 +1066,11 @@ La SCSP versée à l’Ofii représente 80 % des ressources de l’établissemen
 
 Plusieurs mesures de régulation ont été appliquées à ces crédits :
 
-• Une mise en réserve de 14,7 M€ (6 %) non dégelée ;
+- Une mise en réserve de 14,7 M€ (6 %) non dégelée ;
 
-• Une contribution de 8,4 M€ crédits disponibles transférés en faveur du programme 30338 ;
+- Une contribution de 8,4 M€ crédits disponibles transférés en faveur du programme 30338 ;
 
-• Une annulation de crédits au titre du schéma de fin de gestion à hauteur de 10,6 M€ en AE et 17,4 M€ en CP en raison notamment des moindres dépenses de l’Ofii liées à la crise sanitaire et qui a entrainé une forte baisse d’activité de l’opérateur, en particulier lors du premier confinement.
+- Une annulation de crédits au titre du schéma de fin de gestion à hauteur de 10,6 M€ en AE et 17,4 M€ en CP en raison notamment des moindres dépenses de l’Ofii liées à la crise sanitaire et qui a entrainé une forte baisse d’activité de l’opérateur, en particulier lors du premier confinement.
 
 Au total, les crédits de l’action 11 effectivement versés à l’Ofii se sont élevés à 180,2 M€, hors fonds de concours39. En outre, 25 M€ initialement versés à l’Ofii au titre de la SCSP ont permis de payer les corrections sur les fonds européens40.
 

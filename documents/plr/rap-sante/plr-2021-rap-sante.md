@@ -1241,11 +1241,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 1 528 139 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1673,7 +1669,7 @@ Les travaux sur les impacts de la consommation d’aliments ultra transformés o
 
 Ces crédits ont permis de financer les actions suivantes :
 
-##### ► Différents plans de santé publique dans le domaine de la santé-environnement :
+- Différents plans de santé publique dans le domaine de la santé-environnement :
 
 - le plan national santé environnement (PNSE) 4 « Mon environnement, ma santé » (2021-2025) lancé en mai 2021. Ce plan a pour objectif de mieux connaître les impacts de l’environnement sur la santé, de mieux former et informer les professionnels et le public, de communiquer auprès des citoyens pour permettre à chacun d’évoluer dans un environnement favorable à sa santé et enfin de faire connaître et de valoriser les bonnes pratiques dans les territoires ; une de ces actions phares vise la mise en place de la Start Up d’État « Recosanté » pour rendre les données santé-environnement compréhensibles et accessibles pour tous les citoyens ;
 
@@ -1692,7 +1688,7 @@ Ces crédits ont permis de financer les actions suivantes :
 
 - la 2ème stratégie nationale sur les perturbateurs endocriniens, avec le financement d’une formation en ligne à destination des professionnels de santé sur les perturbateurs endocriniens et le risque chimique.
 
-##### ► De prévention des risques à destination de publics particuliers (liés au bruit notamment pour les jeunes, à la lutte contre l’insalubrité et à la promotion d’un habitat favorable à la santé).
+- De prévention des risques à destination de publics particuliers (liés au bruit notamment pour les jeunes, à la lutte contre l’insalubrité et à la promotion d’un habitat favorable à la santé).
 
 - les études pour déterminer les meilleurs outils de prévention des accidents de la vie courante touchant les enfants ;
 
@@ -1700,7 +1696,7 @@ Ces crédits ont permis de financer les actions suivantes :
 
 - la mise en œuvre du système d’information Santé-Habitat, de gestion des nouvelles procédures simplifiées de lutte contre l’insalubrité issues de la réforme du 1er janvier 2021.
 
-##### ► Sur les expositions environnementales :
+- Sur les expositions environnementales :
 
 - la prévention de l’exposition aux substances chimiques et notamment la maintenance du système d’information actuel de la toxicovigilance (SICAP) ;
 
@@ -1714,7 +1710,7 @@ Ces crédits ont permis de financer les actions suivantes :
 
 - soutien aux processus internationaux en matière de santé environnement portés par l’OMS
 
-##### ► Dans le domaine de la qualité des eaux (de consommation, thermales, de loisirs, non conventionnelles…) :
+- Dans le domaine de la qualité des eaux (de consommation, thermales, de loisirs, non conventionnelles…) :
 
 - d’améliorer la connaissance sur la qualité des eaux, notamment au regard des questions qui se posent vis-à-vis de la détection de substances émergentes ;
 
@@ -1726,7 +1722,7 @@ Ces crédits ont permis de financer les actions suivantes :
 
 - de travaux de développement de normes et référentiels qui permettent de réaliser des contrôles, notamment pour les risques amiante, radon et bruit ainsi que les déchets d’activité de soins et les pratiques funéraires.
 
-##### ► des actions dans le cadre de la gestion de crise sanitaire liée à la covid
+- des actions dans le cadre de la gestion de crise sanitaire liée à la covid
 
 - la prolongation du soutien exceptionnel à l’éco-organisme DASTRI pour la prise en charge des Déchets d'Activités de Soins à Risques Infectieux (DASRI) issus des tests de dépistage et des vaccins de la Covid-19 afin d’accompagner le réseau pharmaceutique mobilisé dans la lutte contre la crise sanitaire ;
 
@@ -2881,11 +2877,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

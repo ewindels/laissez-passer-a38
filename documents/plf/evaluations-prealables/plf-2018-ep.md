@@ -8679,7 +8679,7 @@ La mise en œuvre de cette disposition sera retracée dans les:
 
 i/ La baisse des cotisations salariales maladie (0,75 point) et chômage (2,2 points) au 1er janvier 2018, puis de 0,95 point supplémentaire de cotisation chômage au 1er octobre 2018 et la hausse de la contribution sociale généralisée (CSG) de 1,7 point se traduit par un gain pour la sécurité sociale de 5,9 Md€ en 2018. En effet, la hausse de 1,7 % de la CSG représente une recette supplémentaire pour la sécurité sociale en 2018. A l’inverse, la suppression des cotisations salariales maladie se traduit par une perte de recettes pour la sécurité sociale, à laquelle il faut ajouter une baisse des cotisations des indépendants. La baisse des cotisations salariales chômage se traduit par une perte de recettes pour l’assurance chômage de 9,4 Md€. Une affectation de recettes fiscales à l’Agence centrale des organismes de sécurité sociale (ACOSS) est prévue, celle-ci garantissant, en 2018, la compensation à l’euro de ces pertes de recettes à l’assurance chômage, en cohérence avec les dispositions du présent article, et suivant les modalités prévues à l’article □□ du projet de loi n° □□□□ du
 
-- □ de financement de la sécurité sociale pour 2018 (PLFSS).
+- de financement de la sécurité sociale pour 2018 (PLFSS).
 
 Au total, la mesure se traduit donc par un surplus pour la sécurité sociale en 2018. Cet effet est ponctuel, la mesure ayant vocation à être équilibrée en régime de croisière. Par ailleurs, le schéma financier retenu entre l’ACOSS et l’assurance chômage présente un caractère transitoire, de manière à ne pas préempter les négociations avec les partenaires sociaux relatives à l’avenir de l’assurance chômage. Afin de tenir compte du caractère transitoire de cet effet et pour couvrir les coûts liés à la compensation des fonctionnaires, le Gouvernement a décidé de concentrer l’effet de la mesure sur l’État.
 
@@ -8771,17 +8771,17 @@ Le présent article a plusieurs conséquences sur les dépenses budgétaires de 
 
 - L’inscription de crédits budgétaires supplémentaires :
 
-· sur la mission « Solidarité, insertion et égalité des chances » (programme 124) au titre du financement de contrats à durée déterminée mis à la disposition de la Direction générale de l’offre de soins (DGOS), actuellement financés par la fonction publique hospitalière et de la prise en charge financière, par la subvention pour charges de service public (SCSP) des agences régionales de santé (ARS), des conseillers techniques et pédagogiques régionaux en soins infirmiers ;
+- sur la mission « Solidarité, insertion et égalité des chances » (programme 124) au titre du financement de contrats à durée déterminée mis à la disposition de la Direction générale de l’offre de soins (DGOS), actuellement financés par la fonction publique hospitalière et de la prise en charge financière, par la subvention pour charges de service public (SCSP) des agences régionales de santé (ARS), des conseillers techniques et pédagogiques régionaux en soins infirmiers ;
 
-· sur la mission « Recherche et enseignement supérieur » (programme 150) au titre du financement de l’ouverture de postes supplémentaires de chefs de clinique universitaires de médecine générale (CCU-MG).
+- sur la mission « Recherche et enseignement supérieur » (programme 150) au titre du financement de l’ouverture de postes supplémentaires de chefs de clinique universitaires de médecine générale (CCU-MG).
 
 - La réduction de crédits budgétaires :
 
-· sur la mission « Solidarité, insertion et égalité des chances » (programme 157) au titre de la suppression du financement de l’Agence nationale de l’évaluation et de la qualité des établissements et services sociaux et médico-sociaux (ANESM) par l’État ;
+- sur la mission « Solidarité, insertion et égalité des chances » (programme 157) au titre de la suppression du financement de l’Agence nationale de l’évaluation et de la qualité des établissements et services sociaux et médico-sociaux (ANESM) par l’État ;
 
-· sur la mission « Justice » (programme 107) au titre de la suppression de la participation de l’État à la prise en charge des frais de santé des personnes écrouées ;
+- sur la mission « Justice » (programme 107) au titre de la suppression de la participation de l’État à la prise en charge des frais de santé des personnes écrouées ;
 
-· sur la mission « Santé » (programme 204) au titre de la suppression du financement de l’Agence de biomédecine (ABM) et de l’École des hautes études en santé publique (EHESP) par l’État.
+- sur la mission « Santé » (programme 204) au titre de la suppression du financement de l’Agence de biomédecine (ABM) et de l’École des hautes études en santé publique (EHESP) par l’État.
 
 Les dispositions qui affectent les dépenses trouvent leur place en deuxième partie de la loi de finances. Néanmoins, celles-ci sont la contrepartie des dispositions de compensation via l’affectation de TVA. Ces dispositions sont donc des éléments indissociables d’un dispositif financier d’ensemble et trouvent, à ce titre, une place en première partie du projet de loi de finances pour 2018.
 
@@ -8795,9 +8795,9 @@ Trois types de dispositions législatives doivent  être modifiés :
 
 - Les dispositions législatives relatives à l’Agence de biomédecine (ABM) et à la prise en charge des frais de santé des personnes écrouées :
 
-·   pour l’ABM : article L.1418-7 du code de la santé publique ;
+- pour l’ABM : article L.1418-7 du code de la santé publique ;
 
-·   pour le financement des frais de santé des détenus : les articles L. 161-13-1, L. 162-5-13, L. 381-30 à L. 381-30-3 et L. 381-30-5 du code de la sécurité sociale prévoient la prise en charge du ticket modérateur et du forfait journalier ainsi que le paiement d’une cotisation pour le financement des frais de santé des personnes écrouées par l’État. L’article 4 de la loi n° 94-43 du 18 janvier 1994 relative à la protection de la santé publique prévoit, à titre transitoire, la minoration de la cotisation de l’État lorsque les personnes écrouées ne sont pas prises en charge par le service public hospitalier au sein de l’établissement pénitentiaire.
+- pour le financement des frais de santé des détenus : les articles L. 161-13-1, L. 162-5-13, L. 381-30 à L. 381-30-3 et L. 381-30-5 du code de la sécurité sociale prévoient la prise en charge du ticket modérateur et du forfait journalier ainsi que le paiement d’une cotisation pour le financement des frais de santé des personnes écrouées par l’État. L’article 4 de la loi n° 94-43 du 18 janvier 1994 relative à la protection de la santé publique prévoit, à titre transitoire, la minoration de la cotisation de l’État lorsque les personnes écrouées ne sont pas prises en charge par le service public hospitalier au sein de l’établissement pénitentiaire.
 
 ##### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 

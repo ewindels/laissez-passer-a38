@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1752,11 +1755,15 @@ Sur le titre 2 du programme 209, les transferts et mesures de périmètre sont l
 
 #### Montant des transferts en base vers le Programme 209: 18 396 417 €
 
-– 14 272 075 € : montant du coût correspondant au transfert de 115 experts techniques internationaux à Expertise France réalisé au cours de l'année 2017: – Masse salariale : 13 783 029 € (T2 vers hors T2 du P209) : – dont transfert en provenance du T2 du P185 : 2 257 223 € – Coûts annexes : 489 046 € (en provenance du P105)
+- 14 272 075 € : montant du coût correspondant au transfert de 115 experts techniques internationaux à Expertise France réalisé au cours de l'année 2017:
+- Masse salariale : 13 783 029 € (T2 vers hors T2 du P209) :
+- dont transfert en provenance du T2 du P185 : 2 257 223 € – Coûts annexes : 489 046 € (en provenance du P105)
 
-– 3 751 856 € : montant du coût correspondant au transfert de 23 experts techniques internationaux à l'Agence Française de Développement (AFD) réalisé au cours de l'année 2017: – Masse salariale : 3 649 479 € (T2 vers hors T2 du P209) – Coûts annexes : 102 377 € (en provenance du P105)
+- 3 751 856 € : montant du coût correspondant au transfert de 23 experts techniques internationaux à l'Agence Française de Développement (AFD) réalisé au cours de l'année 2017:
+- Masse salariale : 3 649 479 € (T2 vers hors T2 du P209) – Coûts annexes : 102 377 € (en provenance du P105)
 
-– 372 486 € : montant du coût correspondant au transfert de 3 experts placés auprès de la Commission européenne, recrutés par Expertise France et financés par des crédits centraux : – Masse salariale : 359 132 € (fongibilité asymétrique du P209) – Coûts annexes : 13 354 € (en provenance du P105)
+- 372 486 € : montant du coût correspondant au transfert de 3 experts placés auprès de la Commission européenne, recrutés par Expertise France et financés par des crédits centraux :
+- Masse salariale : 359 132 € (fongibilité asymétrique du P209) – Coûts annexes : 13 354 € (en provenance du P105)
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 

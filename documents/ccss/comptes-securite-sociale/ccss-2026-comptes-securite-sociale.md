@@ -1335,7 +1335,7 @@ Tableau 17 ● Population couverte par les régimes de base en 2024
 | Régime spécial des agents de la RATP | Agents de la RATP | ● | ● | ● |
 | Etablissement national des invalides de la marine (ENIM) | Marins professionnels du commerce, de la pêche maritime et de la plaisance | ● | ● | ● |
 | Caisse de retraite et de prévoyance des clercs et employés de notaires (CRPCEN) | Clercs et employés de notaires | ● |  | ● |
-| Sous total régimes spéciaux et assimilés | 11 régimes | 6 ● / 4 ○ | 6 ● / 1 ○ | 9 |
+| Sous total régimes spéciaux et assimilés | 11 régimes | - 6<br>- / 4 ○ | - 6<br>- / 1 ○ | 9 |
 | Caisse d'assurance vieillesse, invalidité et maladie des cultes (CAVIMAC) | Ministres des cultes et membres des congrégations et collectivités religieuses | ● |  | ● |
 | Assemblée Nationale | Députés et personnel de l'Aseemblée Nationale | ● |  | ● |
 | Sénat | Sénateurs et personnel du Sénat | ● |  | ● |
@@ -1352,8 +1352,8 @@ Tableau 17 ● Population couverte par les régimes de base en 2024
 | Préfecture du haut-Rhin |  |  |  | ● |
 | CRCFE (agents des chemins de fer d'éthiopie) |  |  |  | ● |
 | CRRFOM (agents des chemins de fer d'outre-mer) |  |  |  | ● |
-| Sous total autres régimes spéciaux * | 16 régimes | 3 | 1 ● / 4 ○ | 12 |
-| Total régimes de base | 32 régimes | 12 ● / 4 ○ | 10 ● / 5 ○ | 26 |
+| Sous total autres régimes spéciaux * | 16 régimes | 3 | - 1<br>- / 4 ○ | 12 |
+| Total régimes de base | 32 régimes | - 12<br>- / 4 ○ | - 10<br>- / 5 ○ | 26 |
 <!-- /tableau -->
 
 ### Synthèse
@@ -1632,7 +1632,7 @@ Tableau 3 ● Principales mesures en 2026 (en Md€)
 <!-- tableau id=p049-t662 pages=49 -->
 Tableau 4 ● Principales mesures en 2027 (en Md€)
 
-|  | CNAM | CNAM-AT | CNAF | CNAV | CNSA | Autres ROBSS | Total ROBSS | 1.1 • Vue d’ ensemble des recettes |
+|  | CNAM | CNAM-AT | CNAF | CNAV | CNSA | Autres ROBSS | Total ROBSS | - 1.1<br>- Vue d’ ensemble des recettes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total toutes mesures en recettes | 1,3 | 0,0 | 0,6 | 0,9 | 0,5 | 1,8 | 5,1 |  |
 | Mesures antérieures ayant un impact en 2027 | 1,3 | 0,0 | 0,6 | 0,9 | 0,5 | 1,8 | 5,1 |  |
@@ -4082,7 +4082,7 @@ Note de lecture : la contribution des droits propres à l’évolution des prest
 | Régime général |  |  |  |  | tr |
 | › Nombre de bénéficiaires d’une RACL en moyenne annuelle Masses de pensions RACL en M€ Contribution de la RACL à l'évolution des DP de la CNAV | 220 180 7,6 3 316 15,2 0,2 | 219 230 -0,4 3 445 3,9 0,0 | 222 062 1,3 3 531 2,5 0,0 | 211 960 -4,5 3 594 1,8 0,0 | de re |
 | › Ensemble des régimes de base |  |  |  |  | ns |
-| › Masses de pensions RACL en M€ Contribution de la RACL à l'évolution des DP | 5 796 10,1 0,2 | 5 579 -3,7 -0,2 | 5 954 6,7 0,1 | 6 110 2,6 0,0 | 2.5 • Les prestations de retraite |
+| › Masses de pensions RACL en M€ Contribution de la RACL à l'évolution des DP | 5 796 10,1 0,2 | 5 579 -3,7 -0,2 | 5 954 6,7 0,1 | 6 110 2,6 0,0 | - 2.5<br>- Les prestations de retraite |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A - régimes de retraite

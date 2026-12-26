@@ -170,7 +170,7 @@ Tableau 1 : Recettes fiscales nettes collectées par la DGFiP en 2025
 Source:DGFiPdonnéesbudgétaires
 <!-- /tableau -->
 
-● La DGFiP n'a collecté qu'une partie des accises sur les tabacs et l'alcool du 1er trimestre 2024. Les évolutions 2024-2025 sont donc calculées à champ constant, en excluant ces accises. † Net des remboursements et dégrèvements * Comprend notamment la surtaxe sur les billets d’avion
+- La DGFiP n'a collecté qu'une partie des accises sur les tabacs et l'alcool du 1er trimestre 2024. Les évolutions 2024-2025 sont donc calculées à champ constant, en excluant ces accises. † Net des remboursements et dégrèvements * Comprend notamment la surtaxe sur les billets d’avion
 
 3
 

@@ -167,9 +167,7 @@ Les dépenses en faveur de la jeunesse (15-25 ans) portées par l’action 8 « 
 
 Plusieurs mesures nouvelles prévues par la LFI affectent le programme 169 en 2023 :
 
-- l’ouverture du droit aux pensions militaires d’invalidité à l’ensemble des victimes d’actes
-
-de terrorisme perpétrés avant le 1er janvier 1982 (auparavant ce droit n’était ouvert qu’aux victimes des attentats survenus à compter du 1er janvier 1982) pour un montant de 1 M€ ;
+- l’ouverture du droit aux pensions militaires d’invalidité à l’ensemble des victimes d’actes de terrorisme perpétrés avant le 1er janvier 1982 (auparavant ce droit n’était ouvert qu’aux victimes des attentats survenus à compter du 1er janvier 1982) pour un montant de 1 M€ ;
 
 - le financement confié à l’ONAC-VG du dispositif ATHOS1 à hauteur de 2,9 M€, abondant à due concurrence le montant de la subvention pour charges de service public versée à l’établissement.
 
@@ -484,9 +482,7 @@ L’impact de cette revalorisation du point de pension militaire d'invalidité (
 
 - des ressources supplémentaires en gestion d’un montant de 14 M€ ouverts par la loi de finances de fin de gestion 2023 ;
 
-- le redéploiement de crédits non consommés issus de la SCSP de l’ONAC-VG
-
-(1,1 M€) ;
+- le redéploiement de crédits non consommés issus de la SCSP de l’ONAC-VG (1,1 M€) ;
 
 - la moindre exécution sur les majorations des rentes mutualistes (8,4 M€).
 

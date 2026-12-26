@@ -167,22 +167,18 @@ Le ministère de la cohésion des territoires et des relations avec les collecti
 
 En 2019, la mission Cohésion des territoires comprend six programmes, contrôlés par quatre CBCM différents et gérés par quatre responsables de programme :
 
-• La DHUP pour
-
-o le programme 109 – Aide à l’accès au logement, qui contribue au financement des aides au logement à travers la dotation d’équilibre au fonds national d’aide au logement (FNAL) ;
+- La DHUP pour o le programme 109 – Aide à l’accès au logement, qui contribue au financement des aides au logement à travers la dotation d’équilibre au fonds national d’aide au logement (FNAL) ;
 
 o le programme 135 – Urbanisme, territoires et amélioration de l’habitat, qui porte notamment les aides à la pierre ;
 
-• la DGCS pour le programme 177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables, qui porte en particulier les dépenses d’hébergement d’urgence et de veille sociale.
+- la DGCS pour le programme 177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables, qui porte en particulier les dépenses d’hébergement d’urgence et de veille sociale.
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-• le CGET pour
+- le CGET pour o le programme 147 – Politique de la ville, qui porte notamment la contribution financière de l’État aux actions de l’Anru (PNRU et NPNRU), o le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire au travers notamment du financement des contrats de plan État-région et du fonds national d’aménagement et de développements du territoire ;
 
-o le programme 147 – Politique de la ville, qui porte notamment la contribution financière de l’État aux actions de l’Anru (PNRU et NPNRU), o le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire au travers notamment du financement des contrats de plan État-région et du fonds national d’aménagement et de développements du territoire ;
-
-• la DMAT pour le programme 162 – Interventions territoriales de l’État qui soutient des plans gouvernementaux sur des territoires spécifiques
+- la DMAT pour le programme 162 – Interventions territoriales de l’État qui soutient des plans gouvernementaux sur des territoires spécifiques
 
 Sixième mission2 en crédits de paiement au projet de loi de finances pour 2019, la mission est également censée être l’une des plus importantes contributrices aux économies structurelles budgétaires pour 2018-20223, permises par la réforme de l’accès au logement.
 
@@ -2743,9 +2739,7 @@ En 2019, la mission Cohésion des territoires compte huit fonds de cette nature,
 
 - Le Fonds national d’aide à la rénovation thermique (FART – abrité par l’Anah) ;
 
-- Le Fond national d’Accompagnement dans et vers le Logement
-
-(FNAVDL – abrité par la CGLLS) ;
+- Le Fond national d’Accompagnement dans et vers le Logement (FNAVDL – abrité par la CGLLS) ;
 
 - Le Fond garantie de l’accession à la propriété (FGAS – abrité par la
 
@@ -2995,9 +2989,7 @@ Annexe 14 : Liste des personnes rencontrées
 
 2018
 
-- Le programme « Habiter Mieux » de l’agence nationale de l’habitat
-
-(ANAH)
+- Le programme « Habiter Mieux » de l’agence nationale de l’habitat (ANAH)
 
 2016
 

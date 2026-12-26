@@ -579,7 +579,7 @@ Dans les tribunaux administratifs.
 
 - Sources des données : Les données sont issues de l’infocentre des juridictions administratives.
 
-###### • Mode de calcul :
+- Mode de calcul :
 
 \1. Nombre de décisions en stock au Conseil d’Etat en fin d’année, divisé par la capacité annuelle de jugement (nombre de requêtes jugées en données nettes des séries, hors requêtes d’appel relatives aux arrêtés de reconduite à la frontière) du Conseil d’Etat durant l’année.
 
@@ -587,7 +587,7 @@ Dans les tribunaux administratifs.
 
 \3. Nombre de dossiers en stock dans les tribunaux administratifs en fin d’année, divisé par la capacité annuelle de jugement (nombre de requêtes jugées en données nettes des séries) des tribunaux administratifs durant l’année.
 
-###### • Explications :
+- Explications :
 
 L’indicateur du Conseil d’Etat exclut les requêtes d’appel relatives aux reconduites à la frontière pour tenir compte du transfert de ce contentieux aux cours administratives d’appel à compter du 1er janvier 2005. La dégradation constatée depuis 2003 provient de l’incidence de la réforme de l’appel des jugements des tribunaux administratifs introduite par le décret du 24 juin 2003 qui a prévu, pour certains litiges, que les tribunaux administratifs statueraient en première et dernière instance et que ces jugements ne pourraient être contestés que par la voie d’un pourvoi en cassation devant le Conseil d’Etat. Cette réforme a entraîné une augmentation importante du nombre d’affaires enregistrées devant le Conseil d’Etat (1.100 nouvelles affaires en 2004), supérieure à l’augmentation des affaires jugées.
 
@@ -726,7 +726,7 @@ Au Conseil d’Etat Dans les Cours administratives d’appel. Dans les tribunaux
 
 - Sources des données : Les données sont issues de l’infocentre des juridictions administratives et des logiciels de gestion des ressources humaines.
 
-###### • Mode de calcul :
+- Mode de calcul :
 
 Nombre d’affaires réglées par le Conseil d’Etat au cours de l’année (en données nettes des séries, hors requêtes d’appel relatives aux arrêtés de reconduite à la frontière) divisé par l’effectif réel moyen des membres du Conseil d’Etat affectés à la section du contentieux.
 
@@ -760,7 +760,7 @@ Dans les tribunaux administratifs.
 
 - Sources des données : Les données sont issues de l’infocentre des juridictions administratives et des logiciels de gestion des ressources humaines.
 
-###### • Mode de calcul :
+- Mode de calcul :
 
 Nombre d’affaires réglées par le Conseil d’Etat au cours de l’année (hors requêtes d’appel relatives aux arrêtés de reconduite à la frontière), divisé par l’effectif réel moyen annuel d’agents affectés à la section du contentieux du Conseil d’Etat.
 
@@ -1343,9 +1343,7 @@ L’activité constatée en 2004 étant la suivante :
 <!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 <!-- pied-page: 33 -->
 
-- 167 946 affaires réglées,
-
-la dépense en frais de justice par affaire, pour l’année 2004, est évaluée à environ 9 € pour les entrées et les affaires en stock, et à environ 20,52 € pour les affaires réglées.
+- 167 946 affaires réglées, la dépense en frais de justice par affaire, pour l’année 2004, est évaluée à environ 9 € pour les entrées et les affaires en stock, et à environ 20,52 € pour les affaires réglées.
 
 Le paiement d’indemnités du fait de la mise en jeu de la responsabilité de l’Etat pour délais de jugement excessifs constitue également une dépense de frais de justice liée à l’activité des juridictions administratives. Elle est estimée à 747 966 € en 2006 (AE=CP).
 
@@ -1701,9 +1699,7 @@ L’association des principales organisations de la société civile est ci-apr�
 
 - en étant un lieu d’échange,
 
-- en étant une source d’information et de référence,
-
-le Conseil économique et social contribue à l’élaboration de la politique économique et sociale.
+- en étant une source d’information et de référence, le Conseil économique et social contribue à l’élaboration de la politique économique et sociale.
 
 ###### Indicateur n° 1 : Avis rendus au gouvernement.
 
@@ -1721,7 +1717,7 @@ Nombre d’avis produits sur saisine gouvernementale Nombre d’avis produits su
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : CES.
+- Sources des données : CES.
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 126 : Conseil économique et social -->
@@ -1745,7 +1741,7 @@ Nombre de réunions de sections Nombre de plénières Nombre d’auditions de pe
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : CES
+###### Sources des données : CES
 
 ###### Indicateur n° 3 : Diffusion des avis du Conseil économique et social et nombre d’abonnés au site
 
@@ -1762,7 +1758,7 @@ Nombre d’avis téléchargés Nombre d’abonnés à la lettre d’information 
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : hébergeur du site internet du Conseil économique et social.
+- Sources des données : hébergeur du site internet du Conseil économique et social.
 
 ###### La périodicité est mensuelle pour les téléchargements. Les données brutes des téléchargements sont rendues lisibles par
 
@@ -1792,7 +1788,7 @@ Pourcentage d’avis rendus dans les délais
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : CES vvv.
+- Sources des données : CES vvv.
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 126 : Conseil économique et social -->
@@ -1813,7 +1809,7 @@ Taux de présence en plénières Taux de présence en section
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : CES.
+- Sources des données : CES.
 
 Les données indiquées au titre de 2004 recouvrent la mandature 1999-2004.
 
@@ -1831,7 +1827,7 @@ Nombre de délégations étrangères et de stagiaires étrangers reçus
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : CES.
+- Sources des données : CES.
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 126 : Conseil économique et social -->

@@ -1191,7 +1191,7 @@ Ecarts prévisions initiales– exécution 2011
 
 Source : Cour des comptes sur éléments direction du budget
 
-##### • Ecarts sur la croissance spontanée
+##### Ecarts sur la croissance spontanée
 
 Ainsi que le fait apparaître le tableau page 35, alors que la croissance spontanée attendue des recettes était de 5,3 Md€ lors de l’établissement de la LFI, celle-ci s’est, en réalité, révélée positive de seulement 0,5 Md€.
 
@@ -1237,7 +1237,7 @@ IS (en Md€) Exécution
 
 Source : Cour des comptes sur éléments direction du budget
 
-##### • Les écarts d’évaluation sur les mesures nouvelles
+##### Les écarts d’évaluation sur les mesures nouvelles
 
 Ainsi que le fait apparaître le tableau page 35, l’écart entre la prévision initiale et la réalisation est positif de +1,3 Md€.
 

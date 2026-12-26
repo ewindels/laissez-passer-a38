@@ -1854,9 +1854,7 @@ La mission conjointe IGAS-IGAE diligentée début juillet 2010 a permis d’appr
 <!-- p. 70 -->
 <!-- entete-page: 70 Actions en faveur des familles vulnérables Programme n° 106 OPÉRATEURS PLF 2012 -->
 
-- L’instauration d’un pilotage de l’agence qui soit à la hauteur des enjeux de l’adoption internationale. Sur ce point, le
-
-rapport préconise des mesures internes de restructuration, de politique de l’emploi, de coordination de l’action de l’agence ainsi que des mesures budgétaires et comptables. Notant l’importance des défis à relever notamment en termes d’implantation dans des pays à enjeux comme Haïti ou la Russie, la mission a proposé, sous réserve d’un projet d’implantation structuré et validé par les autorités de tutelles, d’accroître le nombre d’ETP fixés pour les correspondants locaux pour faire face aux besoins de déploiement. Afin de tenir compte de cette préconisation, il a été décidé de relever de 11 à 18 ETP le nombre d’emplois hors plafond. L’efficacité de l’action de l’AFA est mesurée au travers d’un indicateur faisant l’objet d’un suivi spécifique dans le volet performance du programme 106 (indicateur 1.1 « Proposition d’adoptions internationales réalisées par l’intermédiaire de l’AFA).
+- L’instauration d’un pilotage de l’agence qui soit à la hauteur des enjeux de l’adoption internationale. Sur ce point, le rapport préconise des mesures internes de restructuration, de politique de l’emploi, de coordination de l’action de l’agence ainsi que des mesures budgétaires et comptables. Notant l’importance des défis à relever notamment en termes d’implantation dans des pays à enjeux comme Haïti ou la Russie, la mission a proposé, sous réserve d’un projet d’implantation structuré et validé par les autorités de tutelles, d’accroître le nombre d’ETP fixés pour les correspondants locaux pour faire face aux besoins de déploiement. Afin de tenir compte de cette préconisation, il a été décidé de relever de 11 à 18 ETP le nombre d’emplois hors plafond. L’efficacité de l’action de l’AFA est mesurée au travers d’un indicateur faisant l’objet d’un suivi spécifique dans le volet performance du programme 106 (indicateur 1.1 « Proposition d’adoptions internationales réalisées par l’intermédiaire de l’AFA).
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2012 Actions en faveur des familles vulnérables OPÉRATEURS Programme n° 106 71 -->
@@ -2074,9 +2072,7 @@ Les besoins d’aide à l’autonomie, qu’ils soient liés au handicap ou au g
 
 - aux conséquences des déficiences de la personne, elle répond par la reconnaissance d’un droit à compensation pris en charge par la solidarité nationale. Une place centrale est donnée au projet de vie de la personne handicapée et à l’évaluation de ses besoins qui conditionnent les réponses individualisées qui lui sont apportées. L’action du Gouvernement vise à poursuivre et approfondir la dynamique ainsi créée, dans les perspectives tracées par le Président de la République lors de la deuxième conférence nationale du handicap du 8 juin 2011. Ces orientations visent à la mobilisation de tous les acteurs : l’État et les associations, naturellement, mais aussi les collectivités territoriales et l’ensemble de la société civile. Le principe d’accessibilité généralisée pour tous les domaines de la vie sociale (éducation, emploi, cadre bâti, transports…), quel que soit le handicap, se traduit au sein du présent programme par :
 
-- le financement des mécanismes d’incitation à l’emploi pour les bénéficiaires de l’allocation aux adultes handicapés
-
-(AAH) et la garantie d’un revenu de vie décent pour ceux de ces allocataires qui ne peuvent travailler ;
+- le financement des mécanismes d’incitation à l’emploi pour les bénéficiaires de l’allocation aux adultes handicapés (AAH) et la garantie d’un revenu de vie décent pour ceux de ces allocataires qui ne peuvent travailler ;
 
 - la poursuite des créations de places de travail protégé, le financement correspondant aux aides aux postes des établissements et services d’aide par le travail (ESAT) ;
 
@@ -3295,9 +3291,7 @@ Les crédits versés en subventions pour charges de service public en 2011 corre
 
 - en 2012 :
 
-- 2 632,5 M€ en AE, dont 1 213,5 M€ au titre de la garantie de rémunération des travailleurs handicapés
-
-(GRTH) et 1 419 M€ pour le financement des ESAT ;
+- 2 632,5 M€ en AE, dont 1 213,5 M€ au titre de la garantie de rémunération des travailleurs handicapés (GRTH) et 1 419 M€ pour le financement des ESAT ;
 
 - 2 630,8 M€ en CP, dont 1 213,5 M€ au titre de la GRTH et 1 417,3 M€ pour le financement des ESAT.
 
@@ -5019,9 +5013,7 @@ Les transferts constituent, notamment avec le transfert vers les opérateurs du 
 
 - diverses autres mesures (regroupements interministériels de moyens pour la mise en place de structures telles que la DISIC, la mission ETALAB et l’ANSSI ; transfert complémentaire vers les CSP Chorus ; transfert vers le Centre National de Gestion) se traduisent par des transferts externes sortants de - 10 ETPT ;
 
-- 4 ETPT sont transférés vers les opérateurs ARS au titre du fonctionnement du Réseau Santé Environnement
-
-(RESE) implanté au sein de l’ARS Languedoc Roussillon. Transferts entrants :
+- 4 ETPT sont transférés vers les opérateurs ARS au titre du fonctionnement du Réseau Santé Environnement (RESE) implanté au sein de l’ARS Languedoc Roussillon. Transferts entrants :
 
 - 1 ETPT est transféré par le programme 216 « Conduite et pilotage des politiques de l’intérieur » au titre du CSP
 
@@ -5483,9 +5475,7 @@ L’informatique liée aux opérations de statistiques représentera environ 18%
 
 - maintien en condition opérationnelle des systèmes informatiques de production statistique tels que : le Fichier national des établissements sanitaires et sociaux (FINESS), le répertoire Automatisation des listes des professions sanitaires et sociales (ADELI), le Système de collecte par Internet ;
 
-- dématérialisation de la collecte pour deux enquêtes statistiques (établissements sociaux d’hébergement pour âgées
-
-(ES-EHPA) et Complémentaire santé) ;
+- dématérialisation de la collecte pour deux enquêtes statistiques (établissements sociaux d’hébergement pour âgées (ES-EHPA) et Complémentaire santé) ;
 
 - acquisition des droits d'usage de licences de l’outil d’enquête « SAS » supplémentaires liées à la nouvelle organisation territoriale (ARS, DRJSCS) ;
 
@@ -6366,9 +6356,7 @@ La ventilation des crédits en CAC du PLF 2012 au sein des actions des programme
 
 - des programmes 309 « Entretien des bâtiments de l’État » (pour 3,3 M€) et 333 « Moyens mutualisés des services déconcentrés » (pour 34,9 M€) vers l’action 06 du programme 124, afin de prendre en compte les moyens mobilisés sur ces programmes au titre du soutien des ministères sociaux ;
 
-- de l’action 01 « Fonctions de pilotage et de contrôle » du programme 124 vers les programmes 102 (1,2 M€), 103
-
-(1,1 M€) et 111 (3,8 M€), afin de prendre en compte la fraction des effectifs du Secrétariat général des ministères chargés des affaires sociales, de l’inspection générale des affaires sociales et de la délégation aux affaires européennes et internationales mobilisés sur ces programmes ;
+- de l’action 01 « Fonctions de pilotage et de contrôle » du programme 124 vers les programmes 102 (1,2 M€), 103 (1,1 M€) et 111 (3,8 M€), afin de prendre en compte la fraction des effectifs du Secrétariat général des ministères chargés des affaires sociales, de l’inspection générale des affaires sociales et de la délégation aux affaires européennes et internationales mobilisés sur ces programmes ;
 
 - de l’action 02 « Statistiques, études et recherche » du programme 124 vers les programmes des missions « Santé »
 

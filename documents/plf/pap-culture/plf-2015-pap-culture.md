@@ -2170,9 +2170,7 @@ Les rapports d'opérations archéologiques (programmées et préventives) contri
 
 Le titre II du livre V du code du patrimoine organise l'archéologie préventive en deux étapes :
 
-- les diagnostics, financés par la redevance d'archéologie préventive (RAP) et confiés à des opérateurs publics
-
-(Institut national de recherche archéologique préventive - Inrap - ou services agréés de collectivités territoriales), visent à attester l'existence de vestiges sur l'emprise des travaux projetés et à évaluer la nécessité de leur étude préalable ;
+- les diagnostics, financés par la redevance d'archéologie préventive (RAP) et confiés à des opérateurs publics (Institut national de recherche archéologique préventive - Inrap - ou services agréés de collectivités territoriales), visent à attester l'existence de vestiges sur l'emprise des travaux projetés et à évaluer la nécessité de leur étude préalable ;
 
 - par ailleurs, le DRASSM a pour vocation de dresser la carte archéologique du patrimoine subaquatique et sous- marin. Il a pour mission d’inventorier, d’étudier, de protéger, de conserver et de promouvoir le patrimoine archéologique national subaquatique et sous-marin. Il assure également une mission de conseil et de contrôle scientifique et technique sur tous les chantiers archéologiques dans les domaines relevant de sa compétence. Dans ce cadre, les efforts de l'État en matière d'archéologie portent notamment sur :
 

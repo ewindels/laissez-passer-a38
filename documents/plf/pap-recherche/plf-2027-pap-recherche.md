@@ -2963,11 +2963,11 @@ Par ailleurs, ces crédits intègrent des mesures de transfert depuis le program
 
 ##### - crédits d’accompagnement (10,3 M€)
 
-##### · Plan bibliothèques ouvertes + : 2,1 M€
+##### Plan bibliothèques ouvertes + : 2,1 M€
 
 Dans le cadre du plan national de vie étudiante, le plan « bibliothèques ouvertes + » a été lancé afin d’augmenter les plages d’ouverture des bibliothèques universitaires (ouverture en semaine de 19 heures à 22 heures, le samedi après-midi et le dimanche et accès pendant les périodes de révision des examens) et d’améliorer la qualité des services à destination des étudiants. Trente-quatre dossiers ont été retenus et bénéficient d’une aide depuis la rentrée 2016. Cet effort est prolongé pour favoriser l’ouverture de bibliothèques universitaires le dimanche à Paris et, parallèlement, le ministère examine les projets d’extension d’ouverture qui n’ont pu être soumis dans le cadre des appels à projet lancés jusqu’ici.
 
-##### · Soutien au réseau documentaire : 5,9 M€
+##### Soutien au réseau documentaire : 5,9 M€
 
 La politique nationale menée en faveur de la documentation et de l’information scientifique et technique repose sur une double orientation : le soutien aux politiques d’établissement et le soutien à des projets nationaux qui impliquent l’ensemble de la communauté universitaire et permettent de faire face aux mutations du domaine.
 
@@ -2977,14 +2977,14 @@ L’objectif est de consolider les réseaux thématiques et de compétence en co
 
 - Dotation au Centre technique du livre pour l’enseignement supérieur (CTLES) en charge de la conservation partagée des collections sur support papier (0,9 M€)
 
-##### · Soutien au Comité pour la Science Ouverte (COSO, ex-BSN) : 1,2 M€
+- Soutien au Comité pour la Science Ouverte (COSO, ex-BSN) : 1,2 M€
 
 Héritier du dispositif BSN, le COSO a pour objectif de permettre à tous les acteurs de l’enseignement supérieur et de la recherche d’accéder, sous forme numérique, à une offre de ressources scientifiques éditées abondante, de qualité et répondant aux standards internationaux. Cette offre constitue un instrument de travail indispensable pour les chercheurs et les étudiants. À ce titre, le soutien s’articule autour des axes suivants : acquisition de ressources, numérisation du patrimoine scientifique (notamment le programme Persée), archives ouvertes (notamment HAL), circulation et valorisation de la production scientifique et préservation des données numériques à long terme (en lien avec le CINES).
 
 <!-- p. 91 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
-##### · Soutien à la formation initiale et continue des personnels : 1,1 M€
+- Soutien à la formation initiale et continue des personnels : 1,1 M€
 
 L’objectif d’accompagner l’émergence de nouvelles compétences en matière d’information scientifique et technique (IST), notamment autour du numérique, nécessite d’organiser les structures régionales et nationales de formation des professionnels de l’information et de la documentation. Ainsi, cette action finance les centres de formation aux carrières des bibliothèques (12 CFCB) à hauteur de 0,7 M€ et les unités régionales de formation à l’IST (URFIST, au nombre de 7) pour 0,4 M€.
 
@@ -7984,9 +7984,9 @@ Par ailleurs, une nouvelle instance – un Comité Scientifique et d’Innovatio
 
 En 2027, GENOPOLE assurera la mise en œuvre opérationnelle des orientations stratégiques telles qu’issues de sa nouvelle convention constitutive. Grâce à l’appui de ses financeurs et partenaires, Genopole conserve l’ambition de rester un acteur de référence de la recherche et de l’innovation dans les domaines de la biologie de synthèse, de la génomique et des biotechnologies par des infrastructures performantes, un écosystème valorisant et des services d’excellence. Les nouvelles orientations stratégiques privilégient le soutien à l’industrialisation de la filière pour proposer des solutions crédibles à des coûts compétitifs, répondre à la demande de nouvelles thérapies et proposer des alternatives crédibles favorables à la transition environnementale. Ces enjeux se réaliseront à travers le positionnement de Genopole sur 5 grands axes :
 
-##### • Acteur de dispositifs pour soutenir l’excellence scientifique ;
+- Acteur de dispositifs pour soutenir l’excellence scientifique ;
 
-##### • Acteur de dispositifs de soutien à l’idéation et à l’incubation ;
+- Acteur de dispositifs de soutien à l’idéation et à l’incubation ;
 
 - Acteur de dispositifs de soutien à l’attractivité et à la croissance des entreprises :
 
@@ -8003,7 +8003,7 @@ En 2027, GENOPOLE assurera la mise en œuvre opérationnelle des orientations st
 
 - Acteur central dans la projection nationale et internationale : poursuivre une politique active au niveau européen et international en participant à des programmes comme coordonnateur ou membre.
 
-##### • Acteur d’activités de vie de site et d’animation de campus
+##### Acteur d’activités de vie de site et d’animation de campus
 
 ##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
@@ -11998,9 +11998,7 @@ Le plafond total demeure fixé à 2 840 ETPT :
 
 - Opérateurs : 2 810 ETPT, comprenant les établissements d’enseignement supérieur et l’alliance « Agreenium ».
 
-- Autres : 30 ETPT, regroupant notamment les chefs de projets et doctorants en formation complémentaire
-
-par la recherche (FCPR).
+- Autres : 30 ETPT, regroupant notamment les chefs de projets et doctorants en formation complémentaire par la recherche (FCPR).
 
 Aucun schéma d’emplois n’est prévu pour 2027.
 

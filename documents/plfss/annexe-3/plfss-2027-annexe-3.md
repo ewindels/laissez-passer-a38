@@ -226,7 +226,7 @@ Tableau 2 ● Principaux écarts à la LFSS pour 2026 (Md€)
 <!-- tableau id=p011-t552 pages=11 -->
 Source : Direction de la Sécurité sociale (SDEPF/6A).
 
-| Tableau 3 ● Tableau d’équilibre financier pour 2026 (en Md€) | Tableau 3 ● Tableau d’équilibre financier pour 2026 (en Md€) |
+| Tableau 3 ● Tableau d’équilibre financier pour 2026 (en Md€) | - Tableau 3<br>- Tableau d’équilibre financier pour 2026 (en Md€) |
 | --- | --- |
 |  | Maladie AT-MP Vieillesse Fam ille Autonom ie RB |
 | Solde RB tendanciel -11,7 -1,3 -8,0 0,3 -0,3 -21,0 |  |
@@ -309,7 +309,7 @@ Le tableau d’équilibre financier pour 2027 tient compte par ailleurs de l’i
 <!-- pied-page: 12 • PLFSS 2027- Annexe 3 -->
 
 <!-- tableau id=p014-t071 pages=14 -->
-| Tableau 5 ● Tableau d’équilibre financier pour 2027 (en Md€) | Tableau 5 ● Tableau d’équilibre financier pour 2027 (en Md€) | Tableau 5 ● Tableau d’équilibre financier pour 2027 (en Md€) |
+| Tableau 5 ● Tableau d’équilibre financier pour 2027 (en Md€) | - Tableau 5<br>- Tableau d’équilibre financier pour 2027 (en Md€) | - Tableau 5<br>- Tableau d’équilibre financier pour 2027 (en Md€) |
 | --- | --- | --- |
 |  |  | Maladie AT-MP Vieillesse Fam ille Autonom ie RB |
 |  | Solde RB tendanciel -13,8 -2,2 -8,7 2,1 -0,1 -22,6 |  |
@@ -1310,13 +1310,21 @@ Les organismes de recouvrement du régime général et de la MSA assurent la col
 
 1/ La branche du recouvrement assure d’abord des missions de recouvrement élargies à la plupart des régimes obligatoires de base de sécurité sociale. Les missions de recouvrement des cotisations des régimes de sécurité sociale ont été progressivement élargies pour que les URSSAF et les caisses de la MSA assurent, selon les cas, la collecte de la quasi-totalité des cotisations des régimes de base, notamment, depuis 2017 :
 
-· des cotisations d’assurance maladie spécifiques au régime local d’Alsace-Moselle ; · des cotisations d’assurance maladie des professions libérales et des VRP (depuis 2017) ;
+- des cotisations d’assurance maladie spécifiques au régime local d’Alsace-Moselle ;
+- des cotisations d’assurance maladie des professions libérales et des VRP (depuis 2017) ;
 
 <!-- p. 43 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 <!-- pied-page: PLFSS 2027- Annexe 3 • 41 -->
 
-· des cotisations de la caisse de prévoyance et de retraite du personnel ferroviaire (l’URSSAF Provence-Alpes–Côte-d’Azur assurant pour le compte de cette dernière les missions de recouvrement des cotisations de prévoyance et de retraite depuis 2019) ; · de l’ensemble des cotisations des artistes-auteurs (depuis 2020 ; les cotisations sur les droits d’auteurs l’étaient déjà depuis le 1er janvier 2019) ; · des cotisations de l’assurance maladie-maternité des industries électriques et gazières – IEG (recouvrées par les URSSAF s’agissant des entreprises relevant du régime général depuis 2020) ; · de l’ensemble des cotisations des employeurs dont les salariés sont affiliés au régime des marins (depuis 2021) ; · des cotisations vieillesse des IEG jusqu’alors recouvrées par la CNIEG (depuis 2022) ; · des cotisations du régime des clercs et employés de notaires - CRPCEN (depuis 2023) ; · de l’ensemble des cotisations dues à la caisse interprofessionnelle de prévoyance et d'assurance vieillesse des professions libérales (CIPAV), à la fois en base et en complémentaire (depuis 2023) ; · des cotisations d’assurance vieillesse pour les salariés affiliés au régime spécial de la RATP (depuis octobre 2025).
+- des cotisations de la caisse de prévoyance et de retraite du personnel ferroviaire (l’URSSAF Provence-Alpes–Côte-d’Azur assurant pour le compte de cette dernière les missions de recouvrement des cotisations de prévoyance et de retraite depuis 2019) ;
+- de l’ensemble des cotisations des artistes-auteurs (depuis 2020 ; les cotisations sur les droits d’auteurs l’étaient déjà depuis le 1er janvier 2019) ;
+- des cotisations de l’assurance maladie-maternité des industries électriques et gazières – IEG (recouvrées par les URSSAF s’agissant des entreprises relevant du régime général depuis 2020) ;
+- de l’ensemble des cotisations des employeurs dont les salariés sont affiliés au régime des marins (depuis 2021) ;
+- des cotisations vieillesse des IEG jusqu’alors recouvrées par la CNIEG (depuis 2022) ;
+- des cotisations du régime des clercs et employés de notaires - CRPCEN (depuis 2023) ;
+- de l’ensemble des cotisations dues à la caisse interprofessionnelle de prévoyance et d'assurance vieillesse des professions libérales (CIPAV), à la fois en base et en complémentaire (depuis 2023) ;
+- des cotisations d’assurance vieillesse pour les salariés affiliés au régime spécial de la RATP (depuis octobre 2025).
 
 À ce jour seuls certains régimes spéciaux continuent de collecter directement eux-mêmes les cotisations dues au titre de l’assurance vieillesse ; c’est notamment le cas pour la CNRACL.
 

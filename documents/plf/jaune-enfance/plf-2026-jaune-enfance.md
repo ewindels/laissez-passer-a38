@@ -541,7 +541,7 @@ Les établissements d’enseignement privés peuvent passer avec l’Etat, sous 
 
 -Les crédits T2 et HT2 de l’action 06 « Politique des ressources humaines » regroupent notamment les crédits d’action sanitaire et sociale à destination de l’ensemble des personnels et de leurs enfants ; - les crédits HT2 de l’action 10 « Transports scolaires » représentent la participation de l’Etat au financement des dépenses de transports scolaires (terrestre, aérien ou maritime) en Polynésie française, à Saint-Pierre-et-Miquelon et à Wallis-et-Futuna.
 
-### • Action 6 – Politique des ressources humaines
+### Action 6 – Politique des ressources humaines
 
 o Prestations interministérielles séjours enfants et enfants handicapés Ces prestations sont définies par circulaire interministérielle (prestations à réglementation commune) qui en détermine les bénéficiaires (personnels titulaires, stagiaires, employés à temps plein ou à temps partiel rémunérés sur le budget de l’État, les retraités…), ainsi que les conditions de ressources. Elles financent le séjour des enfants des bénéficiaires dans des centres familiaux, des centres de vacances ou de loisirs, ou encore des séjours linguistiques. Elles octroient également une aide financière versée aux parents d’enfants en situation de handicap (voir 2e partie).
 
@@ -556,9 +556,7 @@ o Subvention à l’association les Fauvettes Le ministère verse une subvention
 
 Celui-ci prévoyait que l’Etat était compétent pour les transports scolaires à Wallis-et-Futuna, alors que pour la compétence était exercée pour les deux autres par les territoires. Toutefois, l’Etat continue de cofinancer les transports scolaires avec les collectivités de Polynésie française et de Saint-Pierre-et-Miquelon sur la base d’une convention. S’agissant de Wallis-et-Futuna, le vice-rectorat prend en charge le transport aérien des élèves deux fois par an, entre les deux îles, vers la Nouvelle-Calédonie, la Polynésie française ou la métropole.
 
-- Action 06 – Politique des ressources humaines
-
-o Prestations interministérielles enfants handicapés Ces prestations sont versées par l’administration dont dépend le parent, agent de l’État. Les montants sont fixés chaque année par une circulaire interministérielle relative aux prestations d’action sociale à réglementation commune. Ces prestations pour les parents d’enfants handicapés ne sont soumises à aucune condition de ressources. Elles sont destinées à apporter une aide financière partielle aux parents d’enfants handicapés ou infirmes de moins de 20 ans, justifiant le versement de l’Allocation pour Enfant Handicapé servie par la CAF, afin de leur permettre de faire face aux soins coûteux.
+- Action 06 – Politique des ressources humaines o Prestations interministérielles enfants handicapés Ces prestations sont versées par l’administration dont dépend le parent, agent de l’État. Les montants sont fixés chaque année par une circulaire interministérielle relative aux prestations d’action sociale à réglementation commune. Ces prestations pour les parents d’enfants handicapés ne sont soumises à aucune condition de ressources. Elles sont destinées à apporter une aide financière partielle aux parents d’enfants handicapés ou infirmes de moins de 20 ans, justifiant le versement de l’Allocation pour Enfant Handicapé servie par la CAF, afin de leur permettre de faire face aux soins coûteux.
 
 <!-- tableau id=p035-t404 pages=35 -->
 | Actions | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP |
@@ -720,7 +718,7 @@ Le programme 163 « Jeunesse et vie associative » regroupe une partie des créd
 <!-- p. 45 -->
 <!-- pied-page: 44 -->
 
-### • Accueils Collectifs de Mineurs (ACM)
+### Accueils Collectifs de Mineurs (ACM)
 
 Le paysage des temps éducatifs des mineurs est caractérisé par une diversité des organisations du temps scolaire et par une hétérogénéité des politiques éducatives territoriales. Les débats autour de l’organisation du temps scolaire ont mis en évidence l’importance des loisirs éducatifs qui contribuent à l’épanouissement de l’enfant, à sa socialisation et à sa réussite scolaire.
 
@@ -728,7 +726,7 @@ Le lancement de la convention citoyenne sur le temps de l’enfant (prévue de j
 
 Cette ambition partagée est portée à tous les niveaux de l’action publique – départemental, régional, et national. Elle vise à garantir la continuité éducative dans les parcours des enfants et des jeunes, en assurant la complémentarité entre les temps scolaires, périscolaires et extrascolaires. Portée historiquement par la DJEPVA et ses services, la politique publique de continuité éducative, ses objectifs et les modalités de sa mise en œuvre sont précisées, chaque année, par une note de service signée conjointement par la DGESCO et le DJEPVA. Depuis la crise sanitaire, et après la fin de la réforme des rythmes scolaires (2013/2017), la DJEPVA a réorienté sa stratégie, désormais, davantage centrée sur les structures socio culturelles, en particulier sur les accueils collectifs de mineurs.
 
-### • La continuité éducative
+### La continuité éducative
 
 En matière de continuité éducative, sur le plan stratégique, le ministère chargé de la jeunesse a initié une politique publique de structuration administrative des services déconcentrés chargés de l’éducation nationale et de la jeunesse (création de référents départementaux et régionaux, relance des groupes d’appui départementaux-GAD, etc.) et de développement qualitatif des accueils collectifs de mineurs périscolaires (pendant les périodes scolarisées) et extrascolaire (pendant les vacances).tout en renforçant le niveau de sécurité attendu par les familles dans ces accueils.
 
@@ -739,15 +737,15 @@ Pendant les temps périscolaires, le « Plan mercredi », créé en 2018, a touj
 
 3,4 M€ en 2023, 2024 et 2025. Ces enveloppes visent à accompagner, en partenariat avec les fédérations d’associations populaires, les collectivités en matière d’ingénierie pédagogique pour la consolidation et le développement des PEdT/Plan mercredi.
 
-### • Le Mentorat
+### Le Mentorat
 
 Le plan « 1 jeune 1 mentor » a été lancé par le président de la République en mars 2021. Il vise à la massification du mentorat pour les jeunes, en s’adressant en priorité aux plus fragiles d’entre eux (jeunes de l’ASE, jeunes réfugiés, jeunes en situation de handicap, jeunes en QPV, etc.). Ce plan a permis l’accompagnement de plus de 100 000 jeunes en 2021, puis 150 000 et 160 000 jeunes en 2022, 2023 et 2024, contre environ 30 000 par an jusqu’au lancement du plan. Parmi les jeunes, certains relèvent du secteur de l’enfance (aide aux devoirs mais également jeunes de l’ASE).
 
-### • L’Office franco-allemand pour la Jeunesse (OFAJ)
+### L’Office franco-allemand pour la Jeunesse (OFAJ)
 
 La politique de soutien à la mobilité internationale, permet aux enfants d’acquérir notamment des compétences sociales et linguistiques, et de les ouvrir sur l’interculturel. Cette mobilité en dehors des frontières est ouverte aux enfants, que ce soit dans un cadre scolaire, ou d’éducation non formelle. Ainsi, l’Office Franco-Allemand pour la Jeunesse, financé par le programme 163 à hauteur de 13,628 millions d’euros par an, soutient des programmes de mobilité à l’attention des enfants de 3 ans à 18 ans (et plus largement des jeunes de moins de 30 ans). Financé à part égale par le Ministère en charge de la jeunesse français et allemand, cet office bi-gouvernemental permet à de nombreux enfants d’aller découvrir, par le biais notamment d’un échange scolaire, culturel ou sportif, la langue et la culture allemande en Allemagne et de rencontrer des jeunes allemands de leur âge. Par ailleurs, le programme européen « Erasmus + Jeunesse », mis en place par l’Agence Erasmus + Jeunesse et Sport, au sein de l’Agence du service civique, et placée sous l’autorité du Ministère en charge de la jeunesse, offre des opportunités de mobilité internationale, en dehors du cadre scolaire, dès l’âge de 13 ans. Tant pour les programmes de l’OFAJ que ceux financés par les crédits européens du programme Erasmus + Jeunesse, une attention toute particulière est donnée dans la mise en œuvre de ces programmes à l’inclusion des jeunes les moins favorisés.
 
-### • Le dispositif CLE
+### Le dispositif CLE
 
 La participation de jeunes de 15-17 ans quelle que soit leur situation (jeunes scolarisés ou jeunes en voie de décrochage scolaire, jeunes résidant en QPV ou en milieu rural, jeunes suivis par la PJJ ou l’ASE, jeunes en situation de handicap, etc.) constitue un objectif du dispositif. Les conditions d’accueil, en particulier durant le séjour de cohésion, font l’objet d’une attention soutenue et d’une concertation entre les différents acteurs. La prévention des conduites addictives est mise en œuvre au quotidien par les encadrants visant à aider chaque jeune à s’approprier progressivement les moyens d’opérer des choix, d’adopter des comportements responsables, de connaître l’écosystème et les différents acteurs en matière de santé. Elle permet ainsi de se préparer à être un citoyen responsable, pour soi-même et pour autrui. Les addictions peuvent également ressurgir dans le quotidien du centre si certains jeunes manifestent des signes de sevrage pendant le séjour de cohésion (addictions à l’alcool, cannabis/tabac, ou d’autres substances psychoactives, etc.). La Direction générale de la santé (DGS) a réalisé un escape game sur la santé et les addictions dont les jeunes pourraient bénéficier. Les questions de santé mentale et de prévention des addictions sont traitées dans le cadre de la formation des encadrants. Les vulnérabilités de nombreux volontaires sont particulièrement révélées durant le séjour de cohésion en raison de différents facteurs liés aux changements de repère et de rythme de vie quotidienne, l’éloignement du domicile, l’intensité des activités proposées ; Pour permettre à l’encadrement d’être à même de répondre de manière appropriée dans la conduite à tenir face à la révélation de souffrances psychologiques et de délits parfois non révélés jusque-là, la formation des encadrants bénéficie d’un module de premiers secours en santé mentale. Parmi les volontaires présents au premier semestre 2024, la représentation à l’échelle nationale était de 4,6 % de jeunes issus de QPV et de 1,36 % de jeunes en situation de handicap. En revanche, il n’est pas possible d’apprécier le niveau de participation des jeunes suivis par l’ASE ou par la PJJ dans la mesure où il a été jugé préférable par les structures en charge de ces derniers de ne pas déclarer leur statut au moment de l’inscription. Le dispositif est mis en extinction en 2026 et est amené à être remplacé par un nouveau dispositif d’engagement des jeunes.
 
@@ -794,7 +792,7 @@ Parmi les jeunes repérés, 15 835 ont déjà trouvé une solution (CEJ, emploi,
 
 La loi pour le plein emploi a créé une nouvelle catégorie d’opérateurs en charge de repérer, remobiliser et accompagner les personnes les plus éloignées de l’emploi, dont les jeunes.
 
-### • Promo 16-18
+### Promo 16-18
 
 L’obligation de formation, entrée en vigueur en septembre 2020, s’impose aux jeunes de 16 à 18 ans, qui ne sont ni en études, ni en formation, ni en emploi.
 
@@ -819,11 +817,11 @@ Sur l’ensemble des jeunes ayant suivi le dispositif, près de 68 % sont allés
 
 2.5.2 Programme 304 « Inclusion sociale et protection des personnes » Le programme 304 « Inclusion sociale et protection des personnes » est le support des dépenses de l’État relatives à la lutte contre la pauvreté, ainsi que des dépenses concourant à l’inclusion sociale et la protection des personnes. Concernant l’enfance, il intervient particulièrement dans le domaine des violences faites aux enfants, de la protection de l’enfance et la lutte contre les inégalités sociales.
 
-### • Politiques de protection de l’enfance et de soutien à la parentalité
+- Politiques de protection de l’enfance et de soutien à la parentalité
 
 Le programme 304, au travers de l’action 17, finance de nombreuses associations œuvrant dans les domaines suivants : services aux familles, parentalité et justice, information/conseil conjugal et familial, gouvernance et analyse stratégique, protection de l’enfance, adoption, et jeunesse vulnérable.
 
-### • Les 1 000 premiers jours de l’enfant
+### Les 1 000 premiers jours de l’enfant
 
 Depuis mi-2024, la DGCS coordonne le programme interministériel des 1 000 premiers jours (du 4ème mois de grossesse aux 2 ans de l’enfant), intégrant les volets sanitaires, social et éducatif. Le programme 304 finance :
 
@@ -833,7 +831,7 @@ Depuis mi-2024, la DGCS coordonne le programme interministériel des 1 000 premi
 
 création de maisons des 1 000 premiers jours.
 
-### • Plan de lutte contre les violences faites aux enfants (2023-2027)
+- Plan de lutte contre les violences faites aux enfants (2023-2027)
 
 Ce plan vise à améliorer le repérage et la prise en charge des mineurs victimes de violences, avec :
 
@@ -846,13 +844,13 @@ permettant la prise en charge globale de ces enfants et de leur famille ainsi qu
 
 − Le soutien à la CIIVISE, à la plateforme d’écoute des adultes victimes et à des travaux de recherche.
 
-### • Plan de lutte contre la prostitution des mineurs
+### Plan de lutte contre la prostitution des mineurs
 
 ### Des appels à projets soutiennent la prévention, l’accompagnement et la prise en charge des mineurs victimes, ainsi que le développement d’un réseau national de lieux
 
 d’accueil.
 
-### • Les dispositifs nationaux
+### Les dispositifs nationaux
 
 La protection de l’enfance en danger s’appuie sur plusieurs dispositifs au niveau national, dont le principal est le GIP « France enfance protégée » qui a notamment la charge du service national d’accueil téléphonique de l’enfance en danger (SNATED) – numéro 119 accessible sans interruption – dont la mission d’une part la prévention et la protection dans le cadre du recueil multicanal de la parole et d’autre part, le signalement des situations aux cellules de recueil des informations préoccupantes des départements
 
@@ -874,7 +872,7 @@ reconnus MNA.
 
 ### Et une compensation financière aux communes pour l’accompagnement la mise en place du service public de la petite enfance (depuis janvier 2025).
 
-### • Stratégie nationale de prévention et de protection de l’enfance (SNPPE)
+- Stratégie nationale de prévention et de protection de l’enfance (SNPPE)
 
 <!-- p. 52 -->
 <!-- pied-page: 51 -->
@@ -885,11 +883,11 @@ Son objectif est de garantir les droits fondamentaux des enfants (santé, éduca
 
 − Une expérimentation avec la Gironde et le Var pour transformer l’offre de l’ASE sur 5 ans.
 
-### • Autre action locale : la tutelle des pupilles de l’Etat
+### Autre action locale : la tutelle des pupilles de l’Etat
 
 La loi du 21 février 2022 visant à réformer l’adoption a conforté le statut de pupille de l’Etat en interdisant le recueil d’enfants en France par des organismes autorisés et renforcé le rôle du tuteur et du conseil de famille entraînant une charge de travail plus importante avec l’apparition de nouvelles missions. Depuis 2025, des crédits sont inscrits pour soutenir l’activité des conseils de famille des pupilles de l’Etat.
 
-### • Lutte contre les inégalités dès le premier âge (action 23)
+### Lutte contre les inégalités dès le premier âge (action 23)
 
 Dans le cadre du Pacte des solidarités 2024-2027, plusieurs mesures sont mises en œuvre :
 
@@ -971,7 +969,7 @@ Elle passe par l’éducation au respect mutuel et à l’égalité entre les fi
 
 Ces crédits soutiennent notamment des actions en matière d’éducation à la vie affective, relationnelle et sexuelle, ainsi que des projets associatifs d’envergure nationale qui favorisent la diffusion d’une culture de l’égalité dès le plus jeune âge, avec pour objectifs de déconstruire les stéréotypes sexistes, de favoriser la mixité des métiers et des orientations professionnelles. Elle permet notamment de financer :
 
-### • Les Espaces vie affective, relationnelle et sexuelle (EVARS) (5,4 M€ en 2026)
+- Les Espaces vie affective, relationnelle et sexuelle (EVARS) (5,4 M€ en 2026)
 
 L’éducation à la vie affective, relationnelle et sexuelle est également un facteur clé de l’égalité entre les filles et les garçons et vise à informer les jeunes sur leur corps et leurs droits, ainsi qu’à favoriser le respect de soi, d’autrui et l’acceptation des différences.
 
@@ -986,7 +984,7 @@ A ce jour, il existe 154 EVARS agréés ou en cours de préfiguration. En 2023, 
 
 En 2023, près de 167 000 personnes ont été reçues dans les EVARS et 15 000 interventions liées à l’éducation à la vie affective, relationnelle et sexuelle ont été réalisées auprès de 230 000 élèves et étudiants. Plus de 16 000 entretiens pré- ou post-IVG ont également été menés, dont 16 % auprès de mineures.
 
-### • La transmission de la culture de l’égalité (4,3 M€ en 2026)
+### La transmission de la culture de l’égalité (4,3 M€ en 2026)
 
 Sur le champ de la culture de l’égalité, la Convention interministérielle pour l’égalité entre les filles et les garçons dans le système éducatif, signée en 2019 pour une durée de cinq ans, par les ministères en charge de l’Égalité entre les femmes et les hommes, de l’Éducation nationale, de l’Enseignement supérieur, de la Culture, de l’Agriculture et des Armées, agit pour l’éducation à l’égalité dans le système éducatif sur l’ensemble du territoire. À ce jour, 10 régions ont décliné la Convention. Elle sera renouvelée et étendue en 2025, et déclinée dans les régions à partir de 2026.
 
@@ -1007,7 +1005,7 @@ Depuis le début de ces expérimentations, 44 828 élèves ont été sensibilis�
 
 ### lutte contre la prostitution et de la lutte contre les violences faites aux femmes
 
-### • Contribution à la politique en faveur des mineurs vulnérables : actions visant à prévenir le risque prostitutionnel
+- Contribution à la politique en faveur des mineurs vulnérables : actions visant à prévenir le risque prostitutionnel
 
 Le système prostitutionnel évolue avec l’essor des réseaux sociaux et des plateformes de location en ligne, rendant l’exploitation plus discrète et difficile à détecter, qui touche particulièrement les mineures françaises. Pour contrer cette menace croissante, une stratégie nationale de lutte contre le système prostitutionnel et l’exploitation sexuelle a été élaborée sous l’égide du ministère chargé de l’Égalité et du ministère chargé de l’Enfance, après une vaste concertation avec les acteurs institutionnels et associatifs.
 
@@ -1122,7 +1120,7 @@ Une PASS accueille tout patient :
 
 Enfin, certaines PASS ont des activités spécifiques : psychiatriques, mère-enfants, dentaires, ou des actions « d’aller-vers ». La DGOS souhaite poursuivre le développement de PASS mères enfants ou pédiatriques. Les PASS sont financées dans le cadre du fonds d’intervention régionale des ARS depuis 2022.
 
-### • Enfance en danger
+### Enfance en danger
 
 Conformément aux engagements du plan de lutte contre les violences faites aux enfants 2020-2022 et de l’instruction du 3 novembre 2021 relative aux parcours de soins des enfants victimes de violences, les unités pédiatriques d’accueil enfants en danger (UAPED) ont été déployées sur l’ensemble du territoire, avec un accompagnement financier correspondant à une UAPED par département à ce stade. Les UAPED regroupent, dans un centre hospitalier, des ressources soignantes spécialisées en santé de l’enfant et de l’adolescent (pédiatrie, urgences pédiatriques, pédopsychiatrie) et une salle d’audition adaptée. L’objectif poursuivi dans le nouveau plan de lutte contre les violences faites aux enfants 2023-2027 est désormais d’une unité par juridiction, soit 164. À ce jour 151 UAPED sont ouvertes ou en projet. L’État a ainsi mobilisé en 2024 environ 25,36 M€ (ONDAM-FIR et P304 piloté par la DGCS), auxquels viennent s’ajouter des moyens nouveaux à hauteur de 4 M€ pour 2025 afin d’accompagner la création de 25 nouvelles unités. Au total, 29,36 M€ sont ainsi délégués en 2025.
 

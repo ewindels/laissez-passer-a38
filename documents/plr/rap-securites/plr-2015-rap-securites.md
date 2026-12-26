@@ -642,27 +642,27 @@ L’écart de -62,8 M€ entre coûts directs et dépenses directes en 2015 s’
 
 Le programme 176 est marqué par des dépenses d’équipement et d’investissement à hauteur de 168 M€, qui progressent de 29 % par rapport à l’année 2014, les autres écarts s’expliquant par :
 
-– des charges à payer importantes (76 M€), qui varient de 6 M€ par rapport à l’année précédente ;
+- des charges à payer importantes (76 M€), qui varient de 6 M€ par rapport à l’année précédente ;
 
-– des dotations pour charges de personnel nettes des reprises qui s’élèvent à 42 M€ ;
+- des dotations pour charges de personnel nettes des reprises qui s’élèvent à 42 M€ ;
 
-– des dotations aux amortissements en légère baisse s’élevant à 91 M€.
+- des dotations aux amortissements en légère baisse s’élevant à 91 M€.
 
 Concernant le programme 152, l’écart de 47 M€ entre les coûts directs et les dépenses directes a pour origine :
 
-– des dépenses d’investissement importantes (101 M€) ;
+- des dépenses d’investissement importantes (101 M€) ;
 
-– des charges à payer à hauteur de 30 M€ qui varient nettement à la baisse par rapport à l’exercice 2014 (- 39 M€), notamment sur les dépenses d’investissement ;
+- des charges à payer à hauteur de 30 M€ qui varient nettement à la baisse par rapport à l’exercice 2014 (- 39 M€), notamment sur les dépenses d’investissement ;
 
-– les dotations aux amortissements s’établissant à 69 M€.
+- les dotations aux amortissements s’établissant à 69 M€.
 
 L’écart de près de 6 M€ entre les coûts directs et les dépenses directes du programme 161 provient :
 
-– des dépenses d’investissement en progression par rapport à l’année précédente et atteignant 20 M€ en 2015 ;
+- des dépenses d’investissement en progression par rapport à l’année précédente et atteignant 20 M€ en 2015 ;
 
-– des charges à payer similaires à l’année précédente, soit 11 M€ ;
+- des charges à payer similaires à l’année précédente, soit 11 M€ ;
 
-– des provisions pour transfert nettes des reprises de 8 M€ dans le cadre de la participation de l’État au budget spécial de la ville de Paris, au titre des dépenses de la brigade des sapeurs-pompiers de Paris.
+- des provisions pour transfert nettes des reprises de 8 M€ dans le cadre de la participation de l’État au budget spécial de la ville de Paris, au titre des dépenses de la brigade des sapeurs-pompiers de Paris.
 
 Le programme 207 ne comprend plus depuis le 1er janvier 2015 de crédits de rémunération, transférés au programme 216 « Conduite des politiques de l’intérieur ». Les dépenses d’investissement s’établissent pour ce programme à 1,4 M€.
 
@@ -3566,7 +3566,8 @@ Cet objectif vise à renforcer la qualité de l'action opérationnelle et la pro
 
 Les taux d'élucidation connaissent une évolution favorable pour deux indicateurs :
 
-– le taux d'élucidation des vols avec violences, qui progresse de 0,3 point pour se situer à 25,4 % ; – le taux d'élucidation des cambriolages qui, conformément à la prévision, est en hausse de 0,2 point pour atteindre 15 %. En revanche, après une année 2014 où le taux d'élucidation des homicides était de 92,1 %, cet indicateur affiche une baisse pour s'établir à 82,6 % en 2015 sans qu'il soit possible d'expliquer cet écart. L’amélioration des taux d'élucidation des atteintes aux biens est le fruit des efforts portés sur ce type de délinquance, notamment via la mise en œuvre de plans dédiés. Un suivi permanent des faits en temps réel par tous les échelons de commandement a permis d'assurer la réactivité des unités et la montée en puissance des moyens complémentaires de recherche et d'identification des auteurs, via la création de structures d'enquêtes ad hoc quand elles sont utiles.
+- le taux d'élucidation des vols avec violences, qui progresse de 0,3 point pour se situer à 25,4 % ;
+- le taux d'élucidation des cambriolages qui, conformément à la prévision, est en hausse de 0,2 point pour atteindre 15 %. En revanche, après une année 2014 où le taux d'élucidation des homicides était de 92,1 %, cet indicateur affiche une baisse pour s'établir à 82,6 % en 2015 sans qu'il soit possible d'expliquer cet écart. L’amélioration des taux d'élucidation des atteintes aux biens est le fruit des efforts portés sur ce type de délinquance, notamment via la mise en œuvre de plans dédiés. Un suivi permanent des faits en temps réel par tous les échelons de commandement a permis d'assurer la réactivité des unités et la montée en puissance des moyens complémentaires de recherche et d'identification des auteurs, via la création de structures d'enquêtes ad hoc quand elles sont utiles.
 
 ### Indicateur 2.2
 
@@ -3657,7 +3658,11 @@ En 2015, les unités de la gendarmerie mobile (GM) ont connu un engagement excep
 
 L'indice d'engagement des forces mobiles en prévention de proximité se situe à 0,78 pour un objectif initial supérieur à 1. Une situation qui s'explique par un engagement plus fort dans toutes les missions de maintien et de rétablissement de l'ordre :
 
-– lors des attaques terroristes de janvier et de novembre 2015, par une participation forte à la gestion de la crise, une contribution significative à la montée en puissance du plan Vigipirate qui a sollicité jusqu'à 34 EGM, et par la mise en place de contrôles sur les barrières de péages et les frontières (jusqu'à 11 EGM) ; – pour répondre à la crise migratoire, en projetant jusqu'à 10 EGM simultanément à Calais ; – à l'occasion du crash de l'aéronef de la Germanwings en mettant à disposition des échelons locaux 5 EGM pour les opérations de recherches et de protection ; – sur la conférence internationale sur le climat COP 21, dans un contexte de menace terroriste accrue, en contribuant à la protection du site et de ses abords (7 EGM), et en déployant jusqu'à 13 EGM sur des missions de maintien de l'ordre. Durant toute la période de l’événement, 5 EGM par jour ont en moyenne été employés sur les dispositifs d'ordre public au profit de la préfecture de police de Paris ; – en conduisant les opérations de contrôle et d'évacuation de plusieurs « zones à défendre » (ZAD), dont Sivens (9 EGM) et Echillais (4 EGM).
+- lors des attaques terroristes de janvier et de novembre 2015, par une participation forte à la gestion de la crise, une contribution significative à la montée en puissance du plan Vigipirate qui a sollicité jusqu'à 34 EGM, et par la mise en place de contrôles sur les barrières de péages et les frontières (jusqu'à 11 EGM) ;
+- pour répondre à la crise migratoire, en projetant jusqu'à 10 EGM simultanément à Calais ;
+- à l'occasion du crash de l'aéronef de la Germanwings en mettant à disposition des échelons locaux 5 EGM pour les opérations de recherches et de protection ;
+- sur la conférence internationale sur le climat COP 21, dans un contexte de menace terroriste accrue, en contribuant à la protection du site et de ses abords (7 EGM), et en déployant jusqu'à 13 EGM sur des missions de maintien de l'ordre. Durant toute la période de l’événement, 5 EGM par jour ont en moyenne été employés sur les dispositifs d'ordre public au profit de la préfecture de police de Paris ;
+- en conduisant les opérations de contrôle et d'évacuation de plusieurs « zones à défendre » (ZAD), dont Sivens (9 EGM) et Echillais (4 EGM).
 
 Malgré une activité d'ordre public importante, la GM demeure une ressource précieuse et manœuvrable, particulièrement appréciée dans les zones de sécurité prioritaires (ZSP) et les SZAS, comme dans la lutte quotidienne contre les cambriolages. Son action a été déterminante, notamment dans les 12 groupements les plus impactés par ce type de délinquance.
 

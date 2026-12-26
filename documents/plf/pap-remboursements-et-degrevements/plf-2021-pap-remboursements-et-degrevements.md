@@ -1134,11 +1134,11 @@ Dans ces conditions, le coût de cette sous-action est estimé à 0,6 Md€ pour
 
 Cette sous-action concerne :
 
-·  les admissions en non-valeurs relatives à la taxe sur les logements vacants ;
+- les admissions en non-valeurs relatives à la taxe sur les logements vacants ;
 
-·  les admissions en non-valeurs relatives à la contribution à l’audiovisuel public ;
+- les admissions en non-valeurs relatives à la contribution à l’audiovisuel public ;
 
-·  les admissions en non-valeurs non individualisées et relatives à des impôts d’État.
+- les admissions en non-valeurs non individualisées et relatives à des impôts d’État.
 
 Le coût de cette sous-action est prévu à 2,6 Md€ pour 2020 et 1,8 Md€ pour 2021.
 
@@ -1452,7 +1452,7 @@ Ces dégrèvements, accordés sur demande des contribuables ou d’office lors d
 
 L’action comprend en particulier :
 
-### · Le plafonnement de la contribution économique territoriale en fonction de la valeur ajoutée (article 1647B sexies du CGI),
+- Le plafonnement de la contribution économique territoriale en fonction de la valeur ajoutée (article 1647B sexies du CGI),
 
 Sur demande du redevable, la CET de chaque entreprise est plafonnée en fonction de sa valeur ajoutée. Le taux de plafonnement est actuellement fixé à 3 % de la valeur ajoutée. Ce projet de loi de finances propose l’abaissement de ce taux à 2 %.
 
@@ -1668,11 +1668,11 @@ Le plafonnement en fonction du revenu est quant à lui supprimé à compter de l
 
 L’action retrace les dépenses consécutives aux constats d’irrecouvrabilité des impôts locaux, liés à :
 
-### · la disparition des redevables
+- la disparition des redevables
 
 Pour la recherche des redevables, les comptables du Trésor bénéficient de l’exercice du droit de communication prévu aux articles L. 81 et suivants du Livre des procédures fiscales. Toutefois l’identification certaine peut être impossible et conduire à constater la « disparition », pour des motifs divers.
 
-### · l’absence de gage du Trésor réalisable
+- l’absence de gage du Trésor réalisable
 
 Le patrimoine constitue le gage que le Trésor public peut réaliser de manière forcée lorsque le redevable ne paie pas l’impôt.
 

@@ -3471,11 +3471,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 819 229 189 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3929,7 +3925,7 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 
 ##### - crédits de fonctionnement (117,6 M€) détaillés comme suit :
 
-##### • Crédits de fonctionnement récurrent (106,8 M€) répartis comme suit :
+- Crédits de fonctionnement récurrent (106,8 M€) répartis comme suit :
 
 - 72,2 M€ (67,6 %) ont été versés aux universités et assimilés ;
 
@@ -8201,11 +8197,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 18 050 453 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9402,7 +9394,7 @@ Au niveau national, l’effort pour soutenir les recherches afférentes aux prio
 
 - le renforcement du financement des établissements et des laboratoires avec l’augmentation du taux du préciput, qui passe de 19 % en 2020 à 25 % en 2021, soit un montant d’environ 170 M€ en 2021, contre moins de 100 M€ en 2020. Le préciput est un abondement financier directement versé aux établissements pour soutenir les laboratoires et les unités de recherche. Le préciput inclut, outre les frais généraux, des moyens permettant de développer les capacités d’action en matière de politique scientifique ;
 
-##### • le renforcement du soutien à la recherche partenariale entre les acteurs de la recherche publique et le secteur privé.
+- le renforcement du soutien à la recherche partenariale entre les acteurs de la recherche publique et le secteur privé.
 
 Le programme 172 a également comme objectif fondamental l’amélioration de la valorisation de la recherche publique et de sa contribution à l’innovation dans les entreprises, qu’il s’agisse d’accroître la valorisation et le transfert des résultats des laboratoires publics vers les partenaires économiques ou de favoriser directement la recherche et l’innovation au sein des entreprises. Cette volonté de contribuer à la compétitivité des entreprises et à la croissance est également le fil conducteur du programme d'investissements d’avenir (PIA) dont bénéficient les opérateurs du programme.
 
@@ -10591,11 +10583,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 23 568 054 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -16554,11 +16542,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -18423,11 +18407,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 570 319 877 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -20515,11 +20495,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 153 454 942 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -20537,8 +20513,6 @@ Cette baisse s’explique principalement par la mise en extinction sur le progra
 - d’un retrait de 67,6 M€ a eu lieu fin 2021 sur le plan batteries dont les paiements s’effectueront sur le PIA 4 ;
 
 - des retraits d’engagement de 114,9 M€ au titre du transfert au ministère des armées du dispositif RAPID sur le programme 144 « environnement et prospective de la politique de défense ».
-
-•
 
 Les engagements restant correspondent pour la grande majorité aux aides accordées aux projets de recherche et développement sur le fonds de compétitivité des entreprises (FCE) et sur le Fonds unique interministériel (FUI) des pôles de compétitivité. Alors que les aides font l’objet d’un engagement global pour la totalité du projet, qui se déroule sur une durée moyenne de 36 à 48 mois, les versements s’échelonnent sur au moins quatre exercices budgétaires, dans la mesure où, à l’exception de l’avance à notification, ils ne peuvent intervenir qu’après la réalisation et la justification des travaux, pour chaque partenaire pour les versements intermédiaires, et pour l’ensemble des partenaires pour le solde des aides.
 
@@ -21936,11 +21910,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -23026,11 +22996,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 3 920 316 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

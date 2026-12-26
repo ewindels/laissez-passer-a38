@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets pour chaque action et programme de politique publique et de leur méthode de calcul.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets pour chaque action et programme de politique publique et de leur méthode de calcul.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -973,7 +977,7 @@ Issue de la fusion en 2016 de l’Institut national de prévention et d’éduca
 
 Le renforcement de la démocratie sanitaire est un axe fort de la refondation de notre système de santé. Afin d’assurer une participation qui aille au-delà de l’information des usagers ou de la simple concertation, il est nécessaire de professionnaliser les représentants des usagers et de soutenir les associations « tête de réseau ».
 
-### – Veille, surveillance, évaluation et expertises
+### Veille, surveillance, évaluation et expertises
 
 Créé par la loi relative à la politique de santé publique du 9 août 2004 et mis en place en 2007, le Haut Conseil de la santé publique peut être consulté par les ministres intéressés, par les présidents des commissions compétentes du Parlement et par le Président de l’Office parlementaire d’évaluation des politiques de santé sur toute question relative à la prévention, à la sécurité sanitaire ou à la performance du système de santé.
 
@@ -1137,11 +1141,11 @@ Corriger les inégalités et garantir les meilleures chances pour tous face à l
 
 - Santé des populations en difficulté Il s’agit de mettre les populations les plus précaires au cœur des politiques de santé publique, par un effort de prévention accru sur les principaux facteurs de risques comportementaux et environnementaux ou encore par des actions menées précocement auprès des enfants et de leurs familles dans une démarche de sensibilisation. Cette sous-action soutient des projets locaux ou territoriaux de santé publique dans le cadre des quartiers prioritaires et des contrats locaux de santé, ainsi que les actions relatives à la réduction des inégalités sociales de santé, qu’il s’agisse notamment d’actions de médiation sanitaire figurant au programme national de médiation sanitaire, ou de celles figurant aux Programmes Régionaux d’Accès à la Prévention et aux Soins (PRAPS) mis en œuvre par les ARS. Ces actions du PRAPS, programmes obligatoires du projet régional de santé (PRS), sont également financées par les ARS dans le cadre du FIR. Elles regroupent des actions transverses aux déterminants de santé et aux pathologies, et permettent à d’autres actions de faciliter l’accès aux droits et aux soins des personnes qui en sont le plus éloignées.
 
-### – Santé des jeunes
+### Santé des jeunes
 
 Si l’état de santé des enfants demeure globalement satisfaisant, des inégalités sociales et/ou territoriales d’accès à la prévention et aux soins, aggravées par les problèmes de démographie médicale, persistent. La santé des jeunes est une priorité en termes de prévention et de promotion de la santé. Une politique active en lien avec les autres départements ministériels (éducation nationale, enseignement supérieur, sport et jeunesse) sera poursuivie. L’objectif est de prévenir des comportements à risque ou de réduire leurs conséquences en termes de morbidité et de mortalité. Ces actions constituent des axes d’intervention prioritaires rappelés par une nouvelle convention cadre de partenariat de santé publique entre le ministère chargé de la santé et le ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche. Dans ce cadre, la réglementation de l’offre de boissons alcoolisées destinée aux adolescents et jeunes adultes a aussi été renforcée et la lutte contre le tabagisme est inscrite dans un ambitieux programme global : le programme national de réduction du tabagisme, dont le premier axe est destiné à éviter l’entrée des jeunes dans le tabagisme.
 
-### – Santé de la mère et de l’enfant
+### Santé de la mère et de l’enfant
 
 L’accès de toutes les femmes à la contraception
 
@@ -1162,11 +1166,11 @@ Améliorer la santé de l’enfant
 
 La périnatalité et la petite enfance font intégralement partie des priorités en faveur de la jeunesse. Ces thèmes sont déclinés au sein des PRS par les ARS à travers un certain nombre d’orientations nationales qui s’appuient sur les travaux menés par le HCSP et sur les dispositions prévues par la LMSS concernant l’enfant.
 
-### – Traumatismes et violences
+### Traumatismes et violences
 
 Concernant les violences faites aux femmes et la lutte contre les mutilations sexuelles, un effort important sera poursuivi notamment pour sensibiliser, mobiliser, informer et former les professionnels de santé (médecins généralistes, gynécologues-obstétriciens, sages-femmes, infirmières, puéricultrices) en capacité d’intervenir, soit pour prévenir la survenue de mutilations sexuelles féminines, soit pour dépister et mieux prendre en charge les femmes qui ont été mutilées et qui en subissent les conséquences au quotidien.
 
-### – Politique vaccinale
+### Politique vaccinale
 
 Elle s’appuie sur le programme national d’amélioration de la politique vaccinale 2012-2017, renforcé par le plan de rénovation de la politique vaccinale en France présenté par la ministre chargée de la santé en janvier 2016. Ce plan entend lutter contre le mouvement de défiance vis-à-vis de la vaccination qui s’est développé depuis quelques années. Il comprend quatre axes d’intervention :
 
@@ -1235,7 +1239,7 @@ ACTION N° 14 13,0 % Prévention des maladies chroniques et qualité de vie des 
 | Crédits de paiement |  | 55 942 546 | 55 942 546 |  |
 <!-- /tableau -->
 
-### – Maladies neurodégénératives et maladies liées au vieillissement
+- Maladies neurodégénératives et maladies liées au vieillissement
 
 Les maladies neuro-dégénératives
 
@@ -1247,7 +1251,7 @@ Les maladies liées au vieillissement
 
 Le plan national d’action de prévention de la perte d’autonomie identifie les axes et les actions à mener en application du volet anticipation de la loi d’adaptation de la société au vieillissement du 28 décembre 2015. Ces actions qui s’inscrivent dans le parcours santé de la personne concernent l’amélioration des déterminants de la santé et de l’autonomie des personnes âgées, la prévention des pertes d’autonomie évitables et la limitation de la gravité des situations de dépendance, en veillant à réduire les inégalités sociales.
 
-### – Cancer dont dépistages et maintien à domicile
+### Cancer dont dépistages et maintien à domicile
 
 Les cancers sont devenus la première cause de mortalité en France et demeurent la première cause de mortalité prématurée, un grand nombre d’entre eux étant évitables (poumons, voies respiratoires supérieures). Le pronostic de certains cancers est très nettement amélioré par un dépistage et une prise en charge précoces.
 
@@ -1266,7 +1270,7 @@ Le 3e plan cancer 2014-2019 met l’accent sur les points suivants :
 
 - la prise en compte de l’ensemble des situations individuelles et spécifiques en personnalisant les prises en charge quel que soit le parcours de la personne.
 
-### – Prévention des addictions
+### Prévention des addictions
 
 Tabac
 
@@ -1285,7 +1289,7 @@ Le versant sanitaire de la lutte contre les usages de drogues illicites s’appu
 <!-- p. 46 -->
 <!-- entete-page: 46 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### – Santé mentale
+### Santé mentale
 
 Il s’agit d’une priorité majeure en termes de stratégie de santé publique pour les années à venir, inscrite au nombre des cinq priorités de la stratégie nationale de santé. En effet, les troubles dépressifs représentent la troisième charge en termes de morbidité.
 
@@ -1295,11 +1299,11 @@ L’approche santé mentale ne limite pas son intervention aux maladies psychiat
 
 En effet, les troubles psychiques, qui apparaissent la plupart du temps avant l’entrée dans l’âge adulte, sont multifactoriels, c’est-à-dire associés à des facteurs de risque génétiques, biologiques, environnementaux et collectifs. Parmi ces multiples déterminants, on peut souligner la place que jouent les facteurs et familiaux en interaction avec des fragilités personnelles qu’ils renforcent.
 
-### – Autres maladies chroniques
+### Autres maladies chroniques
 
 Touchant près de 15 millions de personnes, les maladies chroniques, dans leur ensemble, sont à l’origine de 60 % des décès dont la moitié avant l’âge de 70 ans. À ce titre, elles constituent un défi pour le système de santé tant sur le plan financier que dans l'organisation des soins.
 
-### – Infections par le VIH, les IST, les hépatites et la tuberculose
+- Infections par le VIH, les IST, les hépatites et la tuberculose
 
 La lutte contre le VIH/Sida et les IST, les hépatites virales et la tuberculose s’intègre dans les volets « prévention », « lutte contre les inégalités de santé » et « organisation du parcours de santé des patients » de la SNS. La lutte contre la tuberculose est engagée en France depuis des décennies, dans le cadre du programme national de lutte contre la tuberculose (PNLT).
 
@@ -1528,11 +1532,11 @@ Veille et sécurité sanitaire
 
 En matière de veille et sécurité sanitaire, l’action 16 « Veille et sécurité sanitaire » supporte :
 
-### – L’organisation de la veille et des vigilances sanitaires
+### L’organisation de la veille et des vigilances sanitaires
 
 Cette sous-action comporte la promotion de la veille sanitaire, notamment par la création d’un portail de signalement des événements sanitaires indésirables et la réforme des vigilances sanitaires et des dispositifs d’appui aux ARS.
 
-### – La prévention des risques infectieux émergents et préparation des crises sanitaires
+- La prévention des risques infectieux émergents et préparation des crises sanitaires
 
 Cette sous-action comporte l’élaboration et la mise en application d’actions de prévention, de réduction et de gestion des risques infectieux émergents, au premier rang desquels sont les maladies transmises par des vecteurs (moustiques, tiques…), et les infections présentant des résistances aux antibiotiques, notamment lorsqu’elles sont associées aux soins.
 
@@ -1555,7 +1559,7 @@ Des évolutions dans la répartition des compétences sont à noter en 2017 :
 <!-- p. 54 -->
 <!-- entete-page: 54 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### – La gestion des alertes et des crises sanitaires
+### La gestion des alertes et des crises sanitaires
 
 Cette sous action finance le fonctionnement de la plate-forme téléphonique ACTICALL, activée lors de situations sanitaires exceptionnelles telles les épisodes de canicule, pour répondre aux interrogations du public. Par ailleurs, la DGS conduit une politique d’exercices de crises sanitaires visant à renforcer la préparation et la professionnalisation de l’ensemble des acteurs concernés. L’action 16 contribue à financer cette politique, prépondérante dans le contexte actuel de menaces, notamment terroristes. Enfin, la DGS a été certifiée ISO9001 en 2015 sur une partie de ses activités. L’action 16 participe au financement non seulement du maintien de cette accréditation, mais aussi de la poursuite du déploiement de cette démarche.
 

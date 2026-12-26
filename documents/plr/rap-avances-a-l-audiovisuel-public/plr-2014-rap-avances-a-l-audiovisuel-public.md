@@ -46,7 +46,8 @@ La présente annexe au projet de loi de règlement est prévue aux 4° et 5° de
 
 Elle comporte :
 
-– les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2014 ; – le développement et la justification des recettes constatées pour le compte.
+- les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2014 ;
+- le développement et la justification des recettes constatées pour le compte.
 
 ### Pour chacun des programmes du compte, la présente annexe :
 
@@ -1678,7 +1679,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 Les résultats de l’année 2014, troisième année d’application du contrat d’objectifs et de moyens (COM) 2012-2016 et de la mise en œuvre de la stratégie définie dans ce cadre, confirment les bons résultats constatés les deux années précédentes. ARTE progresse dans un secteur en constante mutation, caractérisé par une concurrence accrue et dans un contexte budgétaire contraint.
 
-### – La relance éditoriale a permis de fidéliser et d’attirer un public plus large en France et en Allemagne
+- La relance éditoriale a permis de fidéliser et d’attirer un public plus large en France et en Allemagne
 
 Les audiences d’ARTE se stabilisent en France au niveau record de 2 % de part d’audience en 2014, après avoir nettement progressé ces deux dernières années (+ 33 % en France et + 26 % en Allemagne). L’image de la chaîne auprès des téléspectateurs s’améliore également et ARTE est distinguée pour la qualité de ses productions dans les festivals du monde entier.
 
@@ -1687,11 +1688,11 @@ Ce redressement a été réalisé en restant cohérent avec les valeurs de la ch
 <!-- p. 56 -->
 <!-- entete-page: 56 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### – Le développement numérique, bien engagé, étend cette dynamique positive au-delà de l’antenne classique
+- Le développement numérique, bien engagé, étend cette dynamique positive au-delà de l’antenne classique
 
 Avec une moyenne de 13,2 millions de visites mensuelles (11 millions sur internet et 2,2 millions sur les applications mobiles) sur 2014 (contre 6,8 millions trois ans plus tôt), un âge moyen de 45 ans et une durée moyenne de visionnage de 11 minutes 34 secondes (+40 %), ARTE confirme les résultats d’audience de son offre numérique (web et mobile). La chaîne a été l’une des premières entreprises audiovisuelles à se doter d’une stratégie éditoriale multi-supports et d’une structure bi-média afin de proposer des programmes de qualité sur tous les écrans disponibles. L’entreprise a ainsi développé ses activités dans l’univers numérique, en mettant progressivement en place, autour de son antenne, une « galaxie » d’offres numériques (ARTE+7, Concert, Créative, Future, Info, Cinéma) sur des thématiques centrales pour la chaîne. Des outils techniques pour administrer en commun toutes ces offres ont été développés. Le numérique représente un relais de croissance important pour la chaîne notamment grâce à la télévision de rattrapage (9,2 millions de vidéos vues en moyenne par mois, soit +16 %) et aux contenus web, domaine dans lequel ARTE a acquis très tôt une compétence et une image fortes.
 
-### – Une gestion de l’entreprise maîtrisée et une situation financière saine
+- Une gestion de l’entreprise maîtrisée et une situation financière saine
 
 Malgré une dotation publique en légère baisse de 0,8 % (260,5 M€ en 2014 contre 262,7 M€ en 2013), ARTE France a préservé au maximum ses investissements dans les programmes, grâce aux recettes complémentaires apportées par les activités commerciales et surtout à sa gestion rigoureuse, ainsi qu’à la mobilisation de son report à nouveau (fonds de roulement net disponible). Les dépenses de fonctionnement de l’entreprise ont été maîtrisées grâce à de réels efforts d’économies et à une politique d’appels d’offres efficace.
 

@@ -6564,23 +6564,23 @@ Dans ce cadre, parmi les principaux objectifs de la formation professionnelle po
 
 La répartition budgétaire s’effectue selon les 9 axes principaux suivants :
 
-· axe 1 : Plans locaux de formation d’administration centrale : 3 %
+- axe 1 : Plans locaux de formation d’administration centrale : 3 %
 
-· axe 2 : Programme de formation continue AC : 7 %
+- axe 2 : Programme de formation continue AC : 7 %
 
-· axe 3 : Programme national de formation : 22 % ;
+- axe 3 : Programme national de formation : 22 % ;
 
-· axe 4 : Actions de formation de l’enseignement agricole : 28 % ;
+- axe 4 : Actions de formation de l’enseignement agricole : 28 % ;
 
-· axe 5 : Accompagnement des réformes : 21 % ;
+- axe 5 : Accompagnement des réformes : 21 % ;
 
-· axe 6 : Formations au management : 5 % ;
+- axe 6 : Formations au management : 5 % ;
 
-· axe 7 : Fonctionnement du réseau FORMCO : 8 % ;
+- axe 7 : Fonctionnement du réseau FORMCO : 8 % ;
 
-· axe 8 : Professionnalisation des jurys de concours : 1 % ;
+- axe 8 : Professionnalisation des jurys de concours : 1 % ;
 
-· axe 9 : Préparation aux examens et concours : 5 %.
+- axe 9 : Préparation aux examens et concours : 5 %.
 
 ##### Gestion immobilière : AE = 2 433 151 € CP = 6 135 593 €
 

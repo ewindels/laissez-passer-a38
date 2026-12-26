@@ -127,13 +127,13 @@ Les crises engendrées par la pandémie de Covid-19 et la guerre russe en Ukrain
 
 Par ailleurs, la guerre russe en Ukraine, depuis février 2022, est venue accentuer notre mobilisation pour assurer notre indépendance et notre souveraineté énergétique. Cette nouvelle crise est ainsi venue rappeler l’importance de la diversification de nos approvisionnements en gaz et conforter le choix français d’un mix de production d’électricité décarbonée s’appuyant sur le parc nucléaire d’EDF et sur le développement d’énergies renouvelables. Les participations de l’État dans les entreprises industrielles (automobile, aéronautique, défense et construction navale) avaient été lourdement frappées par la crise du
 
-###### • la nécessité de continuer à soutenir des entreprises frappées par la crise ;
+- la nécessité de continuer à soutenir des entreprises frappées par la crise ;
 
-###### • la prise en compte de la souveraineté économique et des besoins liés à la réindustrialisation du pays ;
+- la prise en compte de la souveraineté économique et des besoins liés à la réindustrialisation du pays ;
 
 - les exigences environnementales qui accélèrent considérablement la transformation des modèles économiques ;
 
-###### • la disruption numérique et technologique qui bouleverse également profondément les marchés et les modèles d’activités des entreprises.
+- la disruption numérique et technologique qui bouleverse également profondément les marchés et les modèles d’activités des entreprises.
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Rapport d’activité 2021 – 2022 de l’APE -->
@@ -245,7 +245,7 @@ Dans un contexte de forte contrainte pour les finances publiques, et alors que l
 
 La création de l’Agence en 2004 en qualité de service à compétence nationale répondait à la nécessité d’incarner au sein de l’État le rôle d’actionnaire et celui de promotion de ses intérêts patrimoniaux, distinct des fonctions régulatrices, de prélèvement d’impôts, de tutelle sectorielle ou d’acheteur que l’État exerce par ailleurs.
 
-###### – les entreprises stratégiques qui contribuent à la souveraineté (défense et nucléaire) ; – les entreprises participant à des missions
+- les entreprises stratégiques qui contribuent à la souveraineté (défense et nucléaire) ; – les entreprises participant à des missions
 
 Cette première étape a permis de doter l’État d’une structure incarnant et exerçant son rôle d’actionnaire. La seconde étape, depuis 2011, a consisté à doter l’APE d’une plus grande autonomie en la rattachant directement au ministre chargé de l’économie et des finances. La nomination
 
@@ -261,7 +261,7 @@ Cette doctrine doit s’apprécier au regard de quatre facteurs majeurs qui affe
 
 ###### INCARNER les intérêts patrimoniaux de l’État dans sa politique de gestion.
 
-###### – la nécessité de continuer à soutenir des entreprises frappées par la crise ; – la prise en compte de la souveraineté
+- la nécessité de continuer à soutenir des entreprises frappées par la crise ; – la prise en compte de la souveraineté
 
 ###### FAVORISER la performance économique des entreprises, leur rentabilité et leur valorisation sur le long terme.
 
@@ -322,7 +322,7 @@ Face à ces hausses de prix, le Gouvernement a mis en place à court terme des m
 
 C’est dans cet objectif – avoir suffisamment d’énergie à disposition tout en affichant un bilan carbone réduit – que le gestionnaire du Réseau de Transport d’Electricité (RTE) a publié son rapport sur les « Futurs énergétiques 2050 » en octobre 2021. RTE a analysé six scénarios afin d’atteindre une neutralité carbone en 2050. Pour atteindre cet objectif, RTE met notamment en évidence qu’il serait nécessaire, d’ici 2050, de :
 
-###### – réduire de 40 % l’énergie consommée en
+- réduire de 40 % l’énergie consommée en
 
 ###### France ; – remplacer les énergies fossiles
 
@@ -393,15 +393,11 @@ Afin que ces attentes soient relayées auprès des entreprises, un dialogue rég
 
 ##### La performance RSE du portefeuille APE
 
-###### – impact carbone : le portefeuille coté
-
-atteint 100 % sur la quasi-totalité des objectifs du plan action climat du ministère (bilan carbone complet, objectifs de baisse des émissions, définition d’un plan d’action, présentation annuelle en gouvernance de la stratégie de décarbonation, critère carbone dans la rémunération des dirigeants, etc.). Pour le non-coté : 41 % du portefeuille a établi un bilan carbone qui inclut tout ou partie des émissions indirectes (non obligatoire) et plus de 50 % des entreprises se sont dotées d’un objectif de réduction des gaz à effet de serre (GES).
+- impact carbone : le portefeuille coté atteint 100 % sur la quasi-totalité des objectifs du plan action climat du ministère (bilan carbone complet, objectifs de baisse des émissions, définition d’un plan d’action, présentation annuelle en gouvernance de la stratégie de décarbonation, critère carbone dans la rémunération des dirigeants, etc.). Pour le non-coté : 41 % du portefeuille a établi un bilan carbone qui inclut tout ou partie des émissions indirectes (non obligatoire) et plus de 50 % des entreprises se sont dotées d’un objectif de réduction des gaz à effet de serre (GES).
 
 ###### Fin 2021, sur les trois enjeux clés suivants, la performance du portefeuille se résumait ainsi :
 
-###### – raison d’être : 84% des entreprises
-
-éligibles se sont dotées d’une raison d’être, dont 100 % des entreprises cotées éligibles ;
+- raison d’être : 84% des entreprises éligibles se sont dotées d’une raison d’être, dont 100 % des entreprises cotées éligibles ;
 
 - parité : un taux de féminisation des comités exécutifs/comités de direction légèrement en avance pour le portefeuille coté : 25 % pour le portefeuille APE (vs. 24,2 % SBF 120). La féminisation des instances de direction du portefeuille progresse de 5 points en un an. Par ailleurs 15 % des entreprises du portefeuille sont dirigées par des femmes, avec un taux de 36 % dans le portefeuille coté, très en avance sur les entreprises cotées françaises (11,6 % des entreprises du SBF 120). 52 % des entreprises du portefeuille (dont 100 % des cotées) se sont fixées un objectif chiffré d’amélioration de la parité ;
 
@@ -424,11 +420,9 @@ Pour atteindre cet objectif, la démarche RSE de l’APE repose sur 4 piliers :
 
 générale des actionnaires d’autres administrateurs à proportion de son taux de détention dans le capital ;
 
-###### – clarification du rôle des administrateurs
+- clarification du rôle des administrateurs
 
-- possibilité pour l’État de proposer des
-
-désignés ou proposés par l’État. Le « représentant de l’État » représente l’État actionnaire, assimilé à un administrateur « personne morale » ; l’État régulateur est représenté par un
+- possibilité pour l’État de proposer des désignés ou proposés par l’État. Le « représentant de l’État » représente l’État actionnaire, assimilé à un administrateur « personne morale » ; l’État régulateur est représenté par un
 
 ###### administrateurs issus d’entreprises du secteur privé et du secteur public ; – préservation de certaines spécificités
 
@@ -571,9 +565,7 @@ L’APE suit également les filiales des grands groupes dont uniquement l’enti
 
 ###### Montant des opérations de cessions réalisées entre juillet 2021 et juin 2022 dont :
 
-###### – cession de 3 619 titres super subordonnés à durée
-
-indéterminée non remboursables jusqu’en 2025 émis par Air France-KLM et 6 308 titres super subordonnés à durée indéterminée non remboursables jusqu’en 2026 émis par Air France-KLM pour un montant total de 1 003,79 M€ ;
+- cession de 3 619 titres super subordonnés à durée indéterminée non remboursables jusqu’en 2025 émis par Air France-KLM et 6 308 titres super subordonnés à durée indéterminée non remboursables jusqu’en 2026 émis par Air France-KLM pour un montant total de 1 003,79 M€ ;
 
 Nombre d’administrateurs élus en AG. En tant qu’actionnaire, l’État participe à la nomination de près de 720 administrateurs qui siègent actuellement aux conseils des entités du périmètre APE, dont 300 représentent ou sont proposés par l’État. S’y ajoutent 90 personnalités qualifiées proposées par diverses institutions, l’État et les collectivités locales. Sur les 136 administrateurs nommés en AG sur proposition de l’État, la majorité ne sont pas des fonctionnaires en activité.
 
@@ -616,21 +608,21 @@ Montant des dividendes reçus par l’État actionnaire en 2021 dont 916 M€ e
 
 ###### Augmentations de capital :
 
-###### – augmentation de capital de France Télévisions pour 15,20 M€ ;
+- augmentation de capital de France Télévisions pour 15,20 M€ ;
 
-###### – augmentation de capital de Radio France pour 18,53 M€ ;
+- augmentation de capital de Radio France pour 18,53 M€ ;
 
-###### – troisième libération à hauteur de 2 M€ à la souscription de la CGMF de 2017 ;
+- troisième libération à hauteur de 2 M€ à la souscription de la CGMF de 2017 ;
 
-###### – augmentation de capital du Laboratoire Français du Fractionnement et des Biotechnologies (LFB) pour 290 M€ ; – trois libérations à hauteur de 65 M€ à la souscription au capital de la SLI de 2015 ; – augmentation de capital d’EDF pour 2 654 M€ ;
+- augmentation de capital du Laboratoire Français du Fractionnement et des Biotechnologies (LFB) pour 290 M€ ; – trois libérations à hauteur de 65 M€ à la souscription au capital de la SLI de 2015 ; – augmentation de capital d’EDF pour 2 654 M€ ;
 
-###### – augmentation de capital d’Air France-KLM pour 6 45,14 M€.
+- augmentation de capital d’Air France-KLM pour 6 45,14 M€.
 
 ###### Opérations de prise de participations :
 
-###### – achat de 68 650 547 actions Orano pour 1 557,42 M€ ;
+- achat de 68 650 547 actions Orano pour 1 557,42 M€ ;
 
-###### – trois libérations partielles de la souscription au Fonds Ace Aéro Partenaire à hauteur de 47,33 M€ ; – première libération à hauteur de 10 M€ à la souscription au Fonds France
+- trois libérations partielles de la souscription au Fonds Ace Aéro Partenaire à hauteur de 47,33 M€ ; – première libération à hauteur de 10 M€ à la souscription au Fonds France
 
 ###### Nucléaire de 50 M€ ; – rachat auprès de l’EPIC Bpifrance de 15 513 760 actions EDF (soit 0,48 % du capital d’EDF) pour 117 M€.
 
@@ -955,9 +947,7 @@ De même, dans le secteur ferroviaire, l’année 2021 a été marquée pour la 
 
 L’année 2021 a été marquée par la reprise progressive de l’activité suite à la crise sanitaire. Le secteur des transports, en particulier ferroviaire et aérien, restent toutefois fortement impactés en 2021.
 
-###### – des baisses des recettes voyageurs, en
-
-particulier des professionnels pour la SNCF, des financements de certaines autorités organisatrices et des recettes annexes liées au transport ;
+- des baisses des recettes voyageurs, en particulier des professionnels pour la SNCF, des financements de certaines autorités organisatrices et des recettes annexes liées au transport ;
 
 ##### Faits significatifs de la période
 
@@ -973,9 +963,7 @@ Le chiffre d’affaires de l’exercice 2021 s’élève à 140,6 Md€ pour 11
 
 D’autres secteurs ont également continué à subir les effets induits par la crise sanitaire, dans des proportions toutefois hétérogènes :
 
-###### – pour EDF, ses effets sur l’excédent brut
-
-d’exploitation au 31 décembre 2021 du groupe présentent un caractère peu significatif, diffus et difficilement traçable ;
+- pour EDF, ses effets sur l’excédent brut d’exploitation au 31 décembre 2021 du groupe présentent un caractère peu significatif, diffus et difficilement traçable ;
 
 - pour Orano, seules les activités minières du groupe ont été impactées par la crise du Covid-19 de janvier à mai, avec l’arrêt de la mine de Cigar Lake et de l’usine de McClean Lake ;
 
@@ -998,7 +986,7 @@ Les entités du périmètre devront faire face dans les exercices à venir à de
 
 ###### Des enjeux de régulation
 
-###### – le 21 avril 2021, l’adoption par la
+- le 21 avril 2021, l’adoption par la
 
 Commission européenne des actes délégués relatifs au volet de la Taxonomie européenne ainsi qu’une proposition de révision de la directive sur la publication d’informations en matière de durabilité par les entreprises (CSRD pour Corporate Sustainability Reporting Directive) ;
 
@@ -1018,9 +1006,7 @@ Commission européenne des actes délégués relatifs au volet de la Taxonomie e
 
 - Les entreprises de transport ferroviaire (RATP et SNCF) font face et continueront à faire face à l’ouverture à la concurrence :
 
-###### – pour EDF, l’un des enjeux en matière
-
-de transition climatique est sa capacité à investir dans la filière nucléaire. Le groupe à amorcé ce mouvement avec l’annonce, le 10 février 2022, de la signature d’un accord d’exclusivité concernant le projet d’acquisition par EDF des activités nucléaires de GE Steam Power. L’opération potentielle apporterait à EDF l’expertise de GE Steam Power dans les technologies et services liés aux turbines à vapeur pour centrales nucléaires afin de renforcer ses positions dans l’industrie nucléaire. L’autre enjeu est de continuer à initier des projets dans les énergies renouvelables, a l’instar des projets qu’elle a menés cette année : Edison a finalisé l’acquisition de 70 % d’E2i
+- pour EDF, l’un des enjeux en matière de transition climatique est sa capacité à investir dans la filière nucléaire. Le groupe à amorcé ce mouvement avec l’annonce, le 10 février 2022, de la signature d’un accord d’exclusivité concernant le projet d’acquisition par EDF des activités nucléaires de GE Steam Power. L’opération potentielle apporterait à EDF l’expertise de GE Steam Power dans les technologies et services liés aux turbines à vapeur pour centrales nucléaires afin de renforcer ses positions dans l’industrie nucléaire. L’autre enjeu est de continuer à initier des projets dans les énergies renouvelables, a l’instar des projets qu’elle a menés cette année : Edison a finalisé l’acquisition de 70 % d’E2i
 
 ###### SNCF – pour les marchés déjà ouverts depuis
 
@@ -1031,7 +1017,7 @@ décembre 2019 l’État et les Régions ont la faculté de lancer des appels d�
 <!-- p. 38 -->
 <!-- entete-page: 38 Rapport d’activité 2021 – 2022 de l’APE -->
 
-###### – ouverture progressive à la concurrence
+- ouverture progressive à la concurrence
 
 ###### du combustible et de produire moins de déchets ; – la fin de l’année 2021 a été marquée
 
@@ -2443,15 +2429,15 @@ Strasbourg qui définit la programmation et assure la diffusion), ARTE France D�
 
 ###### Dirigeants
 
-###### – 45 % France Télévisions ;
+- 45 % France Télévisions ;
 
-###### – 25 % État ;
+- 25 % État ;
 
 ###### Bruno Patino est président du directoire depuis juillet 2020.
 
-###### – 15 % INA ;
+- 15 % INA ;
 
-###### – 15 % Radio France.
+- 15 % Radio France.
 
 ###### Bernard-Henri Lévy est président du conseil de surveillance.
 

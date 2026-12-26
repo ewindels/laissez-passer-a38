@@ -328,7 +328,7 @@ Responsable du programme n° 138 : Emploi outre-mer
 
 - La prise en charge de dispositifs de qualification professionnelle des actifs ultramarins et spécifiquement des jeunes ;
 
-##### • L’accompagnement des entreprises et spécifiquement celles relevant de l’économie sociale et solidaire. Pour 2025, les priorités du programme 138 sont les suivantes :
+- L’accompagnement des entreprises et spécifiquement celles relevant de l’économie sociale et solidaire. Pour 2025, les priorités du programme 138 sont les suivantes :
 
 - Le maintien de la compétitivité des entreprises qui passe par des dispositifs adaptés et ciblés de réduction des cotisations sociales patronales afférentes aux salaires et aux revenus tirés d’activités indépendantes. La baisse du coût de la main œuvre résultant de ces baisses de cotisations permet de soutenir l’emploi local en particulier dans les secteurs économiques suivants : industrie, environnement, tourisme, agriculture, numérique. Les crédits budgétés pour ces exonérations sociales correspondent à une hausse prévisionnelle des dépenses accompagnée d’une refonte du dispositif existant en 2024 ;
 

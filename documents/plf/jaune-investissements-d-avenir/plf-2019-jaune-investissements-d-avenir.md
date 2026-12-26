@@ -717,7 +717,7 @@ Le programme Initiatives d’excellence (IDEX) a pour objectif de créer en Fran
 
 ###### 1.1.1. État d'avancement de l’action
 
-#### • IDEX PIA 1
+#### IDEX PIA 1
 
 A l’issue de cette session, le Premier ministre a décidé, sur proposition du comité de pilotage de l’action « IDEX » et conformément aux recommandations du jury :
 
@@ -763,13 +763,13 @@ IDEX en période probatoire
 | UNIVERSITE DE PARIS | 669 M€ | 22,8 M€ | vue de son arrêt, de la prolongation de sa période probatoire ou de sa confirmation définitive. |
 <!-- /tableau -->
 
-• IDEX/I-SITE PIA 2
+- IDEX/I-SITE PIA 2
 
 En application de la convention du 23 juin 2014 entre l’État et l’ANR, l’action IDEX/I-SITE vise à sélectionner :
 
-• des IDEX, qui sont, comme celles du PIA 1, des universités de recherche de rayonnement mondial disposant d'une puissance et d'un impact scientifiques de tout premier plan dans de larges champs de la connaissance ;
+- des IDEX, qui sont, comme celles du PIA 1, des universités de recherche de rayonnement mondial disposant d'une puissance et d'un impact scientifiques de tout premier plan dans de larges champs de la connaissance ;
 
-• des I-SITE, qui valorisent des atouts de même niveau scientifique que les IDEX, mais plus concentrés et distinctifs de sites qui en font un levier d'entraînement et un point d'appui de leur stratégie de développement et de partenariat avec le monde économique.
+- des I-SITE, qui valorisent des atouts de même niveau scientifique que les IDEX, mais plus concentrés et distinctifs de sites qui en font un levier d'entraînement et un point d'appui de leur stratégie de développement et de partenariat avec le monde économique.
 
 Le Premier ministre a sélectionné, sur proposition du comité de pilotage conforme à celle du jury international :
 
@@ -881,7 +881,7 @@ Depuis 2014, l’appel à projets Initiatives d’excellence en formations innov
 
 La communauté IDEFI se structure efficacement en vue notamment de systématiser les échanges de bonnes pratiques en matière d’innovation pédagogique. L’articulation avec les autres actions du prgramme d’investissements d’avenir connait une amélioration notable, les acteurs prenant conscience de la richesse que constituent les IDEFI pour leur offre de formation.
 
-• IDEFI
+- IDEFI
 
 En novembre 2015, les IDEFI ont été examinées par le jury qui les avait sélectionnées à l’occasion d’un point d’étape approfondi. Il s’agissait d’apprécier deux dimensions distinctes mais complémentaires : d’une part, la qualité intrinsèque des réalisations du projet (importance et intérêt des innovations, impact du projet sur ses destinataires directs, atteinte des objectifs, etc.) et d’autre part, l’impact transformant du projet (effets d’entraînement, rayonnement du projet dans l’institution porteuse, sur le site, au niveau national, etc.).
 
@@ -892,7 +892,7 @@ En 2016, le comité de pilotage, saisi a la demande du jury, a confié à l’AN
 <!-- p. 29 -->
 <!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 29 -->
 
-• IDEFI-N
+- IDEFI-N
 
 Les douze lauréats retenus en décembre 2015 sont entrés en phase de conventionnement. Toutes les conventions ont été signées dans les délais prévus par les décisions du Premier ministre et une réunion de démarrage a été organisée pour chaque projet regroupant l’ensemble des partenaires et l’ANR. Aucune difficulté est à signaler.
 
@@ -1125,11 +1125,11 @@ Cette action confiée à l’ANR est dotée de 61 M€ de dotation consommable e
 
 Les projets d’ « Instituts Convergences » doivent réunir les trois conditions suivantes :
 
-• rassembler, dans un partenariat organisé en un lieu donné, des compétences de recherche diversifiées visant à produire des savoirs nouveaux par la mobilisation conjointe de différentes compétences disciplinaires ;
+- rassembler, dans un partenariat organisé en un lieu donné, des compétences de recherche diversifiées visant à produire des savoirs nouveaux par la mobilisation conjointe de différentes compétences disciplinaires ;
 
-• développer, en lien avec ces recherches interdisciplinaires, des formations d’excellence innovantes aux niveaux master et doctorat, en formation initiale comme en formation continue ;
+- développer, en lien avec ces recherches interdisciplinaires, des formations d’excellence innovantes aux niveaux master et doctorat, en formation initiale comme en formation continue ;
 
-• déployer dans la durée une dynamique de structuration autour de l’enjeu principal du centre, appuyée sur une ambition scientifique de haut niveau international, sur une véritable stratégie d’emploi scientifique et sur une gouvernance simple et efficace.
+- déployer dans la durée une dynamique de structuration autour de l’enjeu principal du centre, appuyée sur une ambition scientifique de haut niveau international, sur une véritable stratégie d’emploi scientifique et sur une gouvernance simple et efficace.
 
 L’appel à projets a été lancé par l’ANR en février 2016.
 
@@ -1214,7 +1214,13 @@ Ce plan d’actions s’articule autour de 3 axes :
 
 Au 31 décembre 2017 :
 
-• 6314 déclarations d’invention. • 2223 brevets prioritaires déposés • 271 M€ investis dans des projets de maturation (frais directs) • 634 licences signées • 209 start-up créées • 29 M€ de recettes • 529 personnes permanents.
+- 6314 déclarations d’invention.
+- 2223 brevets prioritaires déposés
+- 271 M€ investis dans des projets de maturation (frais directs)
+- 634 licences signées
+- 209 start-up créées
+- 29 M€ de recettes
+- 529 personnes permanents.
 
 ###### 1.6.2. Aspects financiers
 
@@ -1248,7 +1254,12 @@ Les indicateurs sont consolidés par l’ANR à partir des restitutions, pour l�
 
 Au 16 octobre 2018 :
 
-• 14 SATT créées • 2488 brevets prioritaires déposés • 10778 projets innovatns détectés et analysés • 757 licences d’explotation signées avec les entreprises • 555 professionnels spécialisés • 320 start-up créées
+- 14 SATT créées
+- 2488 brevets prioritaires déposés
+- 10778 projets innovatns détectés et analysés
+- 757 licences d’explotation signées avec les entreprises
+- 555 professionnels spécialisés
+- 320 start-up créées
 
 ### INDICATEURS DE RESULTAT ET DE REALISATION DES SATT
 
@@ -1286,17 +1297,17 @@ Au sein du FNV une enveloppe de 50 M€ a été consacrée au soutien à des « 
 
 Par une procédure de gré à gré et après avis du Comité de pilotage (COPIL) du FNV, le 16 avril 2012 ont été sélectionnées 6 CVT, cinq CVT s’appuyant sur les 5 alliances nationales thématiques pour la recherche.
 
-• CVT AVIESAN dans le domaine des sciences de la vie et de la santé porté par l’Alliance éponyme regroupant l’INSERM, le CNRS, le CEA, l’INRA, l’INRIA, l’IRD, l’Institut Pasteur, la CPU et la Conférence des directeurs généraux des CHU.
+- CVT AVIESAN dans le domaine des sciences de la vie et de la santé porté par l’Alliance éponyme regroupant l’INSERM, le CNRS, le CEA, l’INRA, l’INRIA, l’IRD, l’Institut Pasteur, la CPU et la Conférence des directeurs généraux des CHU.
 
-• CVT ANCRE dans le domaine de l’énergie porté par l’Alliance éponyme dont les membres fondateurs sont le CEA, l’IFPEN, le CNRS et la CPU.
+- CVT ANCRE dans le domaine de l’énergie porté par l’Alliance éponyme dont les membres fondateurs sont le CEA, l’IFPEN, le CNRS et la CPU.
 
-• CVSTENE dans le domaine des sciences et technologies numériques porté par le CEA, le CNRS, l’INRIA et l’Institut Télécom et soutenu l’Alliance Allistene.
+- CVSTENE dans le domaine des sciences et technologies numériques porté par le CEA, le CNRS, l’INRIA et l’Institut Télécom et soutenu l’Alliance Allistene.
 
-• CVT ALLENVI dans le domaine des sciences de l’environnement (alimentation, eau, climat et territoires) porté par l’Alliance éponyme regroupant le BRGM, le CEA, l’IRSTEA, le CIRAD, le CNRS, la CPU, l’IFREMER, l’INRA, l’IRD, l’IFSTTAR, Météo France et le Muséum national d’histoire naturelle.
+- CVT ALLENVI dans le domaine des sciences de l’environnement (alimentation, eau, climat et territoires) porté par l’Alliance éponyme regroupant le BRGM, le CEA, l’IRSTEA, le CIRAD, le CNRS, la CPU, l’IFREMER, l’INRA, l’IRD, l’IFSTTAR, Météo France et le Muséum national d’histoire naturelle.
 
-• CVT ATHENA dans le domaine des sciences humaines et sociales porté par l’Alliance éponyme regroupant le CNRS, la CPU, la Conférence des grandes écoles et l’INED.
+- CVT ATHENA dans le domaine des sciences humaines et sociales porté par l’Alliance éponyme regroupant le CNRS, la CPU, la Conférence des grandes écoles et l’INED.
 
-• CVT VALORISATION SUD, porte sur la valorisation de la R&D à destination des pays du Sud et des territoires d’Outre-mer. Il est porté par le CIRAD, l’IRD et l’Institut Pasteur et en partenariat avec les universités d’Outre-mer
+- CVT VALORISATION SUD, porte sur la valorisation de la R&D à destination des pays du Sud et des territoires d’Outre-mer. Il est porté par le CIRAD, l’IRD et l’Institut Pasteur et en partenariat avec les universités d’Outre-mer
 
 Fin 2015, suite à un appel d’offres, l’Agence nationale pour la recherche (ANR) a retenu le cabinet indépendant Technopolis pour l’évaluation des six CVT. Les porteurs des projets de CVT ont été auditionnés entre le 11 et le 26 janvier 2016 par le COPIL, qui s’est ensuite réuni le 5 juillet 2016 pour statuer sur la suite du financement des CVT et les recommandations associées.
 
@@ -1304,7 +1315,10 @@ Le constat global, après trois années d’existence, a été que le dispositif
 
 Suite à ce bilan, le 16 septembre 2016, le financement de la deuxième période triennale a été cependant acté par décision du Premier ministre pour cinq CVT. Le financement du CVT CVSTENE a lui été arrêté. Par ailleurs, le financement s’effectue dorénavant par versement annuel dont la poursuite est conditionnée par un bilan effectué par l’ANR et après avis du COPIL et du SGPI. Suite au premier bilan annuel il a été décidé par le Premier ministre :
 
-• CVT ANCRE : arrêt du financement du CVT. • CVT AVIESAN et ATHENA : suspension du versement pour une année. Évaluation dans un an et recommandations complémentaires. • CVT VALORISATION : versement de la dernière part du financement de la deuxième période triennale. • CVT ALLENVI, poursuivre de son financement.
+- CVT ANCRE : arrêt du financement du CVT.
+- CVT AVIESAN et ATHENA : suspension du versement pour une année. Évaluation dans un an et recommandations complémentaires.
+- CVT VALORISATION : versement de la dernière part du financement de la deuxième période triennale.
+- CVT ALLENVI, poursuivre de son financement.
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 43 -->
@@ -1724,7 +1738,9 @@ L’action à destination des TPE, PME et ETI doit permettre à ces structures n
 
 L’action est décomposée en trois actions spécifiques :
 
-• PME et internationale • Structuration de l’offre en réponse aux besoins des filières économiques • Tremplin carnot
+- PME et internationale
+- Structuration de l’offre en réponse aux besoins des filières économiques
+- Tremplin carnot
 
 L’opérateur de cette action est l’ANR.
 
@@ -1734,11 +1750,11 @@ En 2010, le bilan des Instituts Carnot et l’étude d’impact du dispositif on
 
 3 projets ont été sélectionnés pour l’action « PME » :
 
-• AVENEPME, • CAPMEUP, • CAPTIVEN,
+- AVENEPME,
+- CAPMEUP,
+- CAPTIVEN, ainsi qu’un projet pour l’action « International »
 
-ainsi qu’un projet pour l’action « International »
-
-• GLOBALCARE
+- GLOBALCARE
 
 Les quatre projets ont été conventionnés fin 2012 pour un montant total de 182 M€ de dotation non consommable sur 5 années (soit 31 M€ d’intérêts générés).
 
@@ -1765,7 +1781,14 @@ o Rédiger un rapport sur le retour d’expérience acquis sur la partie marché
 
 Une seconde action spécifique, cette fois-ci dans une logique de filières industrielles, toujours pour accroître les collaborations entre recherche publique et PME-ETI, a été engagée et contractualisée, suite à un appel à projet. Au total, les huit projets ont été retenus.
 
-• AIRCAR • CARATS • EXTRA&CO • ENERGICS • FAST SPOR IN • CARNAUTO • IMP • FINDMED
+- AIRCAR
+- CARATS
+- EXTRA&CO
+- ENERGICS
+- FAST SPOR IN
+- CARNAUTO
+- IMP
+- FINDMED
 
 La dotation totale pour les huit projets s’élève à 71 111 594 €, qui seront versés sous deux formes distinctes : des avances annuelles sur les six ans de durée des projets, et un abondement calculé annuellement à partir de la troisième année des projets.
 
@@ -2038,7 +2061,16 @@ INDICATEURS D’IMPACT – INTERNATIONAL (EN 2016)
 
 Des indicateurs de suivi ont été également définis pour l’action spécifique afin d’accroître les collaborations entre recherche publique et PME-ETI dans une logique de filières industrielle :
 
-• nombre d’entreprises partenaires par type (TPE, PME, ETI) (nombre de nouvelles entreprises partenaires des membres du projet et nombre d’entreprises n’ayant pas contracté de projets de R&D avec la recherche publique depuis au moins quatre ans ; • nombre et montants des contrats conclus avec les PME/ETI ; • nombre de droits de PI (brevets, logiciels, …) en copropriété avec des PME/ETI ; • nombre de licences d’exploitation concédées à des PME/ETI ; • montant des cessions de PI et redevances reçues des PME/ETI ; • évolution du chiffre d’affaires par entreprise suite au projet ; • évolution de la masse salariale par entreprise suite au projet ; • évolution du potentiel d’innovation de l’entreprise suite au projet ; • montant de crédit impôt recherche perçu par les entreprises ; • nombre de contrats ayant débouché sur la commercialisation d’un produit ou d’un service.
+- nombre d’entreprises partenaires par type (TPE, PME, ETI) (nombre de nouvelles entreprises partenaires des membres du projet et nombre d’entreprises n’ayant pas contracté de projets de R&D avec la recherche publique depuis au moins quatre ans ;
+- nombre et montants des contrats conclus avec les PME/ETI ;
+- nombre de droits de PI (brevets, logiciels, …) en copropriété avec des PME/ETI ;
+- nombre de licences d’exploitation concédées à des PME/ETI ;
+- montant des cessions de PI et redevances reçues des PME/ETI ;
+- évolution du chiffre d’affaires par entreprise suite au projet ;
+- évolution de la masse salariale par entreprise suite au projet ;
+- évolution du potentiel d’innovation de l’entreprise suite au projet ;
+- montant de crédit impôt recherche perçu par les entreprises ;
+- nombre de contrats ayant débouché sur la commercialisation d’un produit ou d’un service.
 
 ##### 1.9.4. Perspectives
 
@@ -2057,11 +2089,12 @@ L’opérateur de cette action est l’ANR.
 
 Depuis 2012, l’ensemble des fonds dédiés à l’action IHU dans le cadre du PIA 1 ont été engagés pour financer 14 projets :
 
-• 6 IHU couvrant les domaines des neurosciences, des maladies génétiques, des maladies du cardio-métabolisme, des maladies infectieuses, des maladies du rythme cardiaque et de la chirurgie mini-invasive. En termes d’avancement, les 6 IHU ont des maturités différentes puisque 3 IHU (MIX-Surg à Strasbourg, Imagine et A-ICM à Paris) préexistaient sous une forme structurée (par exemple fondation ou institut) tandis que les 3 autres (ICAN à Paris, Méditerranée Infection à Marseille et LIRYC à Bordeaux) ont été conçus en réponse à l’appel à projets lancé dans le cadre du PIA. L’année 2017 a été marquée par la fin des évaluations à mi-parcours des 6 IHU. Cette évaluation a confirmé la pertinence de cette action et a permis de formuler des recommandations sur les trajectoires de chacun des IHU. A ce stade, 5 IHU ont été évalués comme étant en ligne avec les objectifs initiaux et dans une dynamique positive.
+- 6 IHU couvrant les domaines des neurosciences, des maladies génétiques, des maladies du cardio-métabolisme, des maladies infectieuses, des maladies du rythme cardiaque et de la chirurgie mini-invasive. En termes d’avancement, les 6 IHU ont des maturités différentes puisque 3 IHU (MIX-Surg à Strasbourg, Imagine et A-ICM à Paris) préexistaient sous une forme structurée (par exemple fondation ou institut) tandis que les 3 autres (ICAN à Paris, Méditerranée Infection à Marseille et LIRYC à Bordeaux) ont été conçus en réponse à l’appel à projets lancé dans le cadre du PIA. L’année 2017 a été marquée par la fin des évaluations à mi-parcours des 6 IHU. Cette évaluation a confirmé la pertinence de cette action et a permis de formuler des recommandations sur les trajectoires de chacun des IHU. A ce stade, 5 IHU ont été évalués comme étant en ligne avec les objectifs initiaux et dans une dynamique positive.
 
 #### CARTE DES IHU
 
-• 6 « chaires d’excellence » ont été conventionnées. A l’heure actuelle, ces 6 projets d'IHU poursuivent les travaux engagés depuis 2013, continuent à structurer leurs équipes et à se doter de nouvelles plates-formes. • 2 projets hospitalo-universitaires en cancérologie (PHUC) qui avaient les caractéristiques de transformation et le caractère d’ambition d’un IHU en matière de recherche, sans être soumis à une logique de site unique, ont été dotés de 10 M€ chacun 2012. Les deux projets PHUC ont démarré en 2013.
+- 6 « chaires d’excellence » ont été conventionnées. A l’heure actuelle, ces 6 projets d'IHU poursuivent les travaux engagés depuis 2013, continuent à structurer leurs équipes et à se doter de nouvelles plates-formes.
+- 2 projets hospitalo-universitaires en cancérologie (PHUC) qui avaient les caractéristiques de transformation et le caractère d’ambition d’un IHU en matière de recherche, sans être soumis à une logique de site unique, ont été dotés de 10 M€ chacun 2012. Les deux projets PHUC ont démarré en 2013.
 
 Dans le cadre du PIA 2, l’action IHU a été complétée par le volet « Recherche hospitalo-universitaire en santé » (RHU) qui vise à soutenir des projets de recherche translationnelle ou de recherche clinique de grande ampleur (15 à 30 M€ de coût complet) avec un fort potentiel de transfert rapide vers l’industrie ou vers la société. Les projets RHU doivent induire des bénéfices pour la prise en charge des malades en améliorant la compréhension des maladies, en apportant des traitements plus efficaces et mieux tolérés, ou en améliorant la performance des systèmes de soins.Portés obligatoirement par des équipes hospitalo-universitaires, ces projets doivent également inclure un partenaire industriel (TPE, PME ou grand groupe) au sein du consortium.
 
@@ -2109,7 +2142,7 @@ Pour chaque IHU, 20 à 30 indicateurs ont été définis. Les catégories d’in
 <!-- p. 63 -->
 <!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 63 -->
 
-• Indicateurs de recherche
+- Indicateurs de recherche
 
 Les indicateurs de recherche recensent par exemple le nombre de publications ou le pourcentage de travaux de l’IHU cités dans les meilleures publications du domaine.
 
@@ -2132,21 +2165,21 @@ INDICATEURS DE RESULTAT – PUBLICATIONS SCIENTIFIQUES (2016)
 | Score SIGAPS de l'IHU | 7385 | 6046 | 5967 | 2825 | 9174 | 3785 |
 <!-- /tableau -->
 
-• Indicateurs de soins
+- Indicateurs de soins
 
 Les indicateurs de soins recensent par exemple le nombre de recommandations de prévention ou de prises en charge s'appuyant sur les travaux de l'IHU ou le nombre d’essais cliniques observationnels et thérapeutiques menés par l’IHU.étaient conduit dans les IHU et 544 projets de R&D translationnels ou multidisciplinaires ont été lancés.
 
-• Indicateurs d’attractivité
+- Indicateurs d’attractivité
 
 Les indicateurs d’attractivité recensent notamment le nombre de chercheurs et d’enseignants-chercheurs internationaux ou la proportion d'étudiants étrangers accueillis.
 
 131 chercheurs internationaux travaillaient au sein d’un IHU en 2016,.3552 professionnels de santé étrangers ont suivi une formation dispensé par un IHU en 2016.
 
-• Indicateurs de formation
+- Indicateurs de formation
 
 Les indicateurs de formation recensent par exemple le nombre d'étudiants ayant suivi un double cursus (MD-PhD., MD-MBA, PhD.-MBA) au sein de l'IHU ou le nombre de personnes ayant bénéficié d’une formation financée à plus de 50 % par une entreprise.
 
-• Indicateurs de valorisation
+- Indicateurs de valorisation
 
 Les indicateurs de valorisation recensent par exemple le nombre de brevets déposés, le montant des ressources tirées des redevances sur titres de propriété intellectuelle ou le nombre de start-up issues des recherches de l’IHU. Pour la période 2012-2016, 26 brevets ont été déposés, dont 38 en 2016, et 36 start-ups ont été créées depuis le lancement des IHU, dont 11 en 2016.
 
@@ -2155,7 +2188,7 @@ Les indicateurs de valorisation recensent par exemple le nombre de brevets dépo
 <!-- p. 64 -->
 <!-- entete-page: 64 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
-• Indicateurs de gestion
+- Indicateurs de gestion
 
 Les indicateurs de gestion recensent par exemple les montants des financements européens ou internationaux obtenus durant l'année d'observation.
 
@@ -2165,23 +2198,23 @@ Pour les 6 projets classés B au titre de l’appel à projet IHU et les 2 proje
 
 Les tableaux ci-dessous indiquent les montants dépensés des fonds alloués par les porteurs de projet au 31/12/2014.
 
-• Indicateurs d’avancement
+- Indicateurs d’avancement
 
 Les indicateurs d’avancement recensent par exemple le taux de réalisation du projet.
 
-• Indicateurs de recherche
+- Indicateurs de recherche
 
 Les indicateurs de recherche recensent par exemple le nombre de publications.
 
-• Indicateurs de formation
+- Indicateurs de formation
 
 Les indicateurs de formation recensent par exemple le nombre de doctorants CIFRE 10 ou équivalent travaillant spécifiquement pour le projet (c'est-à-dire cofinancés au moins à 50 % par une entreprise).
 
-• Indicateurs de valorisation
+- Indicateurs de valorisation
 
 Les indicateurs de valorisation recensent par exemple le nombre de brevets déposés, le montant des recettes tirées de la valorisation des activités de recherche et de formation auprès de tiers extérieurs au projet ou le montant des ressources propres hors PI.
 
-• Indicateurs de soins
+- Indicateurs de soins
 
 Les indicateurs de soins recensent par exemple le nombre de recommandations de prévention ou de prises en charge s'appuyant sur les travaux de l'IHU ou le nombre d’essais cliniques observationnels et thérapeutiques menés par l’IHU.
 
@@ -2193,7 +2226,8 @@ Les enseignements et conclusions du suivi des années précédentes ont tendance
 
 L’année 2017 est marquée par deux événements :
 
-• la fin des évauations à mi-parcours avec des visites sur site du jury d’’évaluation à mi-parcours. A l’issue de la seconde phase, le jury d’évaluation à mi-parcours a formulé des recommandations pour chaque IHU qui ont été reprises par le comité interministériel de pilotage de l’action. Ces recommandations feront donc l’objet d’un suivi par l’ANR pour s’assurer de leur mise en œuvre. • L’annonce de la possibilité de poursuivre le financement des IHU au-delà de 2019. Après une évaluation menée en 2019 par un jury international, le Premier ministre décidera avant le 31 décembre 2019 de la réallocation éventuelle de la dotation non consommable initiale entre les IHU. Cette prorogation se fera à hauteur de 80% maximum de la dotation non consommable affectée à chaque IHU au 31 décembre 2019.
+- la fin des évauations à mi-parcours avec des visites sur site du jury d’’évaluation à mi-parcours. A l’issue de la seconde phase, le jury d’évaluation à mi-parcours a formulé des recommandations pour chaque IHU qui ont été reprises par le comité interministériel de pilotage de l’action. Ces recommandations feront donc l’objet d’un suivi par l’ANR pour s’assurer de leur mise en œuvre.
+- L’annonce de la possibilité de poursuivre le financement des IHU au-delà de 2019. Après une évaluation menée en 2019 par un jury international, le Premier ministre décidera avant le 31 décembre 2019 de la réallocation éventuelle de la dotation non consommable initiale entre les IHU. Cette prorogation se fera à hauteur de 80% maximum de la dotation non consommable affectée à chaque IHU au 31 décembre 2019.
 
 #### IHU B et PHUC
 
@@ -2502,13 +2536,9 @@ Impacts en formation (étudiants de masters et doctorants) : en 2015, 76 projets
 
 Une analyse à mi-parcours des Equipex a été conduire par le jury de l’action, mobilisé par l’ANR fin juin 2017.
 
-• Bien que fortement sélective, l’action « Equipements d’excellence » a permis de financer 93 projets (sur 331
+- Bien que fortement sélective, l’action « Equipements d’excellence » a permis de financer 93 projets (sur 331 déposés en première vague et 270 en seconde vague).
 
-déposés en première vague et 270 en seconde vague).
-
-• Elle irrigue tous les domaines de la recherche – même si les besoins d’équipements varient selon les champs
-
-disciplinaires : 36,6 % des EQUIPEX concernent les Sciences de la matière et de l’ingénierie, 26,9 % les Sciences biomédicales, 11,8 %, les Mathématiques et l’informatique, 11,8 % également les SHS, 10,7 % les Sciences de la terre et de l’Univers, 2,2 % l’Agriculture et la bio-économie.
+- Elle irrigue tous les domaines de la recherche – même si les besoins d’équipements varient selon les champs disciplinaires : 36,6 % des EQUIPEX concernent les Sciences de la matière et de l’ingénierie, 26,9 % les Sciences biomédicales, 11,8 %, les Mathématiques et l’informatique, 11,8 % également les SHS, 10,7 % les Sciences de la terre et de l’Univers, 2,2 % l’Agriculture et la bio-économie.
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 73 -->
@@ -3904,20 +3934,53 @@ Concernant les démarches inititiées d’évaluation :
 
 L’action « Ville de demain » (VDD) a vocation à financer des projets innovants, démonstrateurs et exemplaires de ce que sera la ville de demain en s’appuyant sur une approche intégrée des questions de transports et de mobilité, d’énergie et de ressources, d’organisation urbaine et d’habitat. Cette action VDD est dotée de 668 M€ suite aux différents redéploiements. Elle est composée de deux tranches : la première s’est déroulée de 2010 à 2014, la seconde couvre la période 2015-2020, terme de la Convention entre l’État et l’opérateur de cette action, la Caisse des Dépôts. Les projets financés dans le cadre de « Ville de demain » se situent sur cinq axes d’intervention. L’axe énergie et réseaux qui traite :
 
-▪ de réseaux urbains économes en énergie et limitant les gaz à effet de serre ; ▪ de production d’énergies renouvelables en zone dense et cogénération ; ▪ de dispositifs de récupération d’énergie fatale ; ▪ de stockage de l’énergie et d’effacement des pointes ; ▪ de mutualisation des échanges énergétiques entre différents types de bâtiments ; ▪ de distribution courte de l’énergie pour éviter les déperditions ; ▪ de réseaux intelligents et dispositifs de suivi domotique ; ▪ de changement des comportements et accompagnement des utilisateurs. L’axe mobilité qui traite :
+- de réseaux urbains économes en énergie et limitant les gaz à effet de serre ;
+- de production d’énergies renouvelables en zone dense et cogénération ;
+- de dispositifs de récupération d’énergie fatale ;
+- de stockage de l’énergie et d’effacement des pointes ;
+- de mutualisation des échanges énergétiques entre différents types de bâtiments ;
+- de distribution courte de l’énergie pour éviter les déperditions ;
+- de réseaux intelligents et dispositifs de suivi domotique ;
+- de changement des comportements et accompagnement des utilisateurs. L’axe mobilité qui traite :
 
-▪ d’infrastructures publiques de charge des véhicules décarbonés ; ▪ de modes de déplacement alternatifs (véhicules partagés, covoiturage…) ; ▪ de systèmes d’informations en temps réel et développement de l’interopérabilité ; ▪ de renforcement de l’intermodalité (billettique unique, centrales de mobilité) ; ▪ de gestion innovante du stationnement (parkings déportés, foisonnement…) ; ▪ de logistique urbaine, plateformes numériques, flottes décarbonées, ▪ d’un financement de certains projets de TCSP L’axe bâtiment et usages qui traite :
+- d’infrastructures publiques de charge des véhicules décarbonés ;
+- de modes de déplacement alternatifs (véhicules partagés, covoiturage…) ;
+- de systèmes d’informations en temps réel et développement de l’interopérabilité ;
+- de renforcement de l’intermodalité (billettique unique, centrales de mobilité) ;
+- de gestion innovante du stationnement (parkings déportés, foisonnement…) ;
+- de logistique urbaine, plateformes numériques, flottes décarbonées,
+- d’un financement de certains projets de TCSP L’axe bâtiment et usages qui traite :
 
-▪ de constructions neuves (bâtiment ou ilot démonstrateur) répondant à des exigences de performances énergétiques et environnementales ou innovantes ; ▪ de rénovation énergétique de bâtiment ayant pour objectif une haute performance énergétique à l’échelle d’un quartier ou de bâtiments démonstrateurs ; ▪ d’innovations visant à améliorer l’environnement, notamment la qualité de l’air ; ▪ de procédés constructifs et méthodologiques ; ▪ de bâtiments, ilots démonstrateurs et espaces particulièrement innovants en termes d’usage ou de fonction urbaine ; ▪ de modélisation et monitoring des bâtiments en vue d’en améliorer la gestion. L’axe service urbain innovants qui traite :
+- de constructions neuves (bâtiment ou ilot démonstrateur) répondant à des exigences de performances énergétiques et environnementales ou innovantes ;
+- de rénovation énergétique de bâtiment ayant pour objectif une haute performance énergétique à l’échelle d’un quartier ou de bâtiments démonstrateurs ;
+- d’innovations visant à améliorer l’environnement, notamment la qualité de l’air ;
+- de procédés constructifs et méthodologiques ;
+- de bâtiments, ilots démonstrateurs et espaces particulièrement innovants en termes d’usage ou de fonction urbaine ;
+- de modélisation et monitoring des bâtiments en vue d’en améliorer la gestion. L’axe service urbain innovants qui traite :
 
-▪ de numérisation et création de bases de données urbaines ; ▪ de gestion intelligente des réseaux publics (éclairage, assainissement, distribution d’eau, déplacements…) ; ▪ d’immotique et systèmes d’aide et de maintien à domicile ; ▪ d’optimisation des systèmes de collectes de tri et de valorisation des déchets ; ▪ de dispositifs de contrôle d’accès des véhicules pour l’amélioration de la qualité de l’air ; ▪ de gestion du bruit. L’axe conception urbaine et environnement qui traite :
+- de numérisation et création de bases de données urbaines ;
+- de gestion intelligente des réseaux publics (éclairage, assainissement, distribution d’eau, déplacements…) ;
+- d’immotique et systèmes d’aide et de maintien à domicile ;
+- d’optimisation des systèmes de collectes de tri et de valorisation des déchets ;
+- de dispositifs de contrôle d’accès des véhicules pour l’amélioration de la qualité de l’air ;
+- de gestion du bruit. L’axe conception urbaine et environnement qui traite :
 
-▪ de gestion alternative du cycle de l’eau ; ▪ de dispositif innovant de réduction des risques sanitaires (sols pollués, etc. ) ; ▪ de développement de procédés innovants de désamiantage ; ▪ de développement de procédés innovants pour le recyclage des matériaux et leur réemploi ; ▪ de logistique de chantiers optimisée pour des projets urbains de grande envergure ;
+- de gestion alternative du cycle de l’eau ;
+- de dispositif innovant de réduction des risques sanitaires (sols pollués, etc. ) ;
+- de développement de procédés innovants de désamiantage ;
+- de développement de procédés innovants pour le recyclage des matériaux et leur réemploi ;
+- de logistique de chantiers optimisée pour des projets urbains de grande envergure ;
 
 <!-- p. 114 -->
 <!-- entete-page: 114 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
-▪ de gestion des déchets de chantiers ; ▪ d’outils de modélisation et de simulation des dynamiques environnementales ; ▪ d’outils numériques de conception et de monitoring de projets urbains ; ▪ d’aménagement exemplaire en termes de transition énergétique et de biodiversité (réduction des effets d’îlots de chaleur, phytorémédiation, agriculture de proximité, etc.) ; ▪ d’aménagement exemplaire en termes d’appropriation d’espaces par les usagers et de transformation urbaine ; ▪ du rôle de l’aménagement dans l’atténuation des phénomènes d’îlot de chaleur ; ▪ d’adaptation aux changements climatiques et de résilience
+- de gestion des déchets de chantiers ;
+- d’outils de modélisation et de simulation des dynamiques environnementales ;
+- d’outils numériques de conception et de monitoring de projets urbains ;
+- d’aménagement exemplaire en termes de transition énergétique et de biodiversité (réduction des effets d’îlots de chaleur, phytorémédiation, agriculture de proximité, etc.) ;
+- d’aménagement exemplaire en termes d’appropriation d’espaces par les usagers et de transformation urbaine ;
+- du rôle de l’aménagement dans l’atténuation des phénomènes d’îlot de chaleur ;
+- d’adaptation aux changements climatiques et de résilience
 
 ###### 6.2.1. État d’avancement de l’action
 
@@ -5180,9 +5243,14 @@ L’action « Programme de soutien à l’innovation majeure » devenue « Conco
 
 Une première génération du « Concours mondial d’innovation », portant sur les sept ambitions du rapport de la commission « Innovation » présidée par Anne Lauvergeon, a été ouverte le 2 décembre 2013 par le Président de la République. Elle a permi de sélectionner :
 
-• 110 projets lors de la phase d’amorçage, sur les 1 200 candidats pour un montant total de 21 M€ ; • 35 projets pour la phase de « levée de risques », pour un montant d’engagement de 50 M€ ; • 12 projets pour la troisième phase du concours, dite « de développement ». Les lauréats de cette troisième phase sont en phase de levée de fonds propres, dans le cadre du fonds PSIM.
+- 110 projets lors de la phase d’amorçage, sur les 1 200 candidats pour un montant total de 21 M€ ;
+- 35 projets pour la phase de « levée de risques », pour un montant d’engagement de 50 M€ ;
+- 12 projets pour la troisième phase du concours, dite « de développement ». Les lauréats de cette troisième phase sont en phase de levée de fonds propres, dans le cadre du fonds PSIM.
 
-Une seconde génération du concours a été lancée le 15 septembre 2015 portant sur 8 ambitions, comprenant les 7 initiales et une nouvelle portant sur la sécurité collective et la protection contre les actions malveillantes. : • 72 nouveaux projets ont été sélectionné à l’issue de cette nouvelle phase d’amorcage, pour un montant total de 13,4 M€ ; • 30 nouveaux projets ont été sélectionnés à l’issue de la nouvelle phase de levée de risques – pour un montant total de 50.2M€.
+Une seconde génération du concours a été lancée le 15 septembre 2015 portant sur 8 ambitions, comprenant les 7 initiales et une nouvelle portant sur la sécurité collective et la protection contre les actions malveillantes. :
+
+- 72 nouveaux projets ont été sélectionné à l’issue de cette nouvelle phase d’amorcage, pour un montant total de 13,4 M€ ;
+- 30 nouveaux projets ont été sélectionnés à l’issue de la nouvelle phase de levée de risques – pour un montant total de 50.2M€.
 
 Au 30 juin 2018, 7 projets ont en outre bénéficié d’un avis favorable du comité consultatif d’investissement du fonds PSIM pour la participation du fonds à une augmentation de capital des sociétés en charge de ces projets.
 
@@ -5826,7 +5894,10 @@ FranceAgrimer est l’opérateur de l’action « Projets agricoles et agroalime
 
 Au 30 juin 2017, dans le cadre des appels à projets lancés depuis 2015 :
 
-• 16 projets de modernisation d’abattoirs ont été retenus pour un montant total proche de 33 M€ ; • 115 projets de modernisation de serres ont été retenus pour un montant total proche de 22 M€ ; • 21 projets PS2A ont été retenus pour un montant proche de 48 M€ ; • 56 projets 2I2A ont été retenus pour un montant proche de 10 M€ . 10.1.2.Aspects financiers
+- 16 projets de modernisation d’abattoirs ont été retenus pour un montant total proche de 33 M€ ;
+- 115 projets de modernisation de serres ont été retenus pour un montant total proche de 22 M€ ;
+- 21 projets PS2A ont été retenus pour un montant proche de 48 M€ ;
+- 56 projets 2I2A ont été retenus pour un montant proche de 10 M€ . 10.1.2.Aspects financiers
 
 #### Financements engagés
 

@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -3227,7 +3230,7 @@ Les crédits prévus au titre des subventions pour charges de service public pou
 
 Cette action, en permettant des économies d’échelle conséquentes pour l’ensemble des communautés de recherche, s'inscrit dans la démarche plus globale de constitution de collections documentaires accessibles par tous les chercheurs de tous les établissements. Elle poursuit l'achat de ressources rétrospectives, dans le cadre du projet Initiative d’excellence en Information scientifique et technique (ISTEX). Cette licence nationale permet d'offrir un accès identique à tous les chercheurs au sein des unités mixtes de recherche, partagées entre des universités et des organismes. Elle apporte ainsi une solution simple et efficace aux questions d'irrigation documentaire dans le contexte français de complexité institutionnelle. Elle couvre l'intégralité des établissements de l'enseignement supérieur et de la recherche, de nombreux établissements hospitaliers publics et des agences, ainsi que la Bibliothèque nationale de France. Le périmètre des établissements desservis passe ainsi de 147 établissements à plus de 600, assurant une égalité d'accès pour tous les chercheurs sur tout le territoire. Elle préserve l'avenir par l’acquisition définitive des contenus. Elle est financée pour 18,5 M€ au titre des crédits de fonctionnement versés à l’ABES, en tant qu’opérateur national (cf ci-dessus) - crédits d’accompagnement (10,1 M€)
 
-### · Plan bibliothèques ouvertes + : 1,8 M€
+### Plan bibliothèques ouvertes + : 1,8 M€
 
 Dans le cadre du plan national de vie étudiante, le plan « bibliothèques ouvertes + » a été lancé afin d’augmenter les plages d’ouverture des bibliothèques universitaires et d’améliorer la qualité des services à destination des étudiants.
 
@@ -3236,7 +3239,7 @@ Dans le cadre du plan national de vie étudiante, le plan « bibliothèques ouve
 
 Un effort particulier a été recherché pour développer l’ouverture en semaine de 19 à 22 heures, le samedi et le dimanche après-midi, ainsi que l’accès pendant les périodes de révision pour les examens, en incitant la recherche de synergie entre établissements ; 34 dossiers ont été au total retenus pour bénéficier dès la rentrée 2016 de 780 k€ (soit 1,98 M€ en 2017, en année pleine, avec les établissements retenus dans le cadre de la 2ème vague).
 
-### · Soutien au réseau documentaire : 6,3 M€
+### Soutien au réseau documentaire : 6,3 M€
 
 La politique nationale menée en faveur de la documentation et de l’information scientifique et technique repose sur une double orientation : le soutien aux politiques d’établissement et le soutien à des projets nationaux qui impliquent l’ensemble de la communauté universitaire et permettent de faire face aux mutations du domaine.
 
@@ -3250,11 +3253,11 @@ La politique nationale menée en faveur de la documentation et de l’informatio
 
 - soutien à l’amélioration de l’accès des étudiants aux ressources documentaires : (0,6 M€) En complément de l’effort fait par l’ensemble des établissements pour améliorer l’accès des étudiants aux ressources documentaires, un soutien particulier est apporté depuis 2010 à certains établissements afin de structurer un élargissement très significatif des horaires d’ouverture par sites géographiques. Ce soutien est maintenu pour faire face à des besoins qui ne correspondrait pas aux conditions du plan bibliothèques ouvertes +.
 
-### · Montée en charge de la bibliothèque scientifique numérique (BSN) : 1 M€
+- Montée en charge de la bibliothèque scientifique numérique (BSN) : 1 M€
 
 Le dispositif BSN a pour objectif majeur de permettre à l’ensemble des acteurs de l’enseignement supérieur et de la recherche d’accéder, sous forme numérique, à une offre de ressources scientifiques éditées abondante, de qualité et répondant aux standards internationaux. Cette offre constitue un indispensable instrument de travail pour tous les chercheurs et les étudiants du territoire. À ce titre, la BSN intervient sur les axes suivants : acquisition de ressources, numérisation du patrimoine scientifique (notamment le programme Persée), archives ouvertes (notamment HAL), circulation et valorisation de la production scientifique, préservation des données numériques à long terme (avec le CINES). Un comité de pilotage a été mis en place en 2010, dans lequel sont représentées les universités, les organismes de recherche, ainsi que le ministère de la culture et de la communication. Il est épaulé par un comité technique ad hoc. Des groupes de travail ont instruit en 2012 et 2013 des schémas d’organisation sur les 10 segments définis dans BSN. Cette action de coopération concerne le programme BSN pour 0,5 M€ et PERSEE (portail d’accès à de grandes revues scientifiques numérisées en sciences humaines et sociales) pour 0,5 M€. L’ABES en qualité d’opérateur national est par ailleurs financée pour 2,6 M€. Ajoutés aux 1,6 M€ de groupements de commande que l’ABES porte, ces crédits contribuent également à une montée en charge de la bibliothèque scientifique numérique.
 
-### · Soutien à la formation initiale et continue des personnels : 1 M€
+- Soutien à la formation initiale et continue des personnels : 1 M€
 
 L’objectif d’accompagner l’émergence de nouvelles compétences en matière d’information scientifique et technique (IST), notamment autour du numérique, nécessite d’organiser les structures régionales et nationales de formation des professionnels de l’information et de la documentation. Ainsi, cette action finance les centres de formation aux carrières des bibliothèques (CFCB, au nombre de 12) pour 0,6 M€, les unités régionales de formation à l’IST (URFIST, au nombre de 7) pour 0,4 M€.
 
@@ -3271,11 +3274,11 @@ Toutes ces structures, qui fonctionnent en réseaux parallèles, sont engagées 
 
 ### Les dépenses d’intervention sur cette action s’élèvent à 1 M€ dont :
 
-·          0,5 M€ destinés fonctionnement des bibliothèques l’Institut de France ;
+- 0,5 M€ destinés fonctionnement des bibliothèques l’Institut de France ;
 
-·          0,4 M€ destinés au centre international de l’ISSN (CIEPS) qui attribue et gère les numéros d’identification (ISSN) des publications en série sur le plan international ;
+- 0,4 M€ destinés au centre international de l’ISSN (CIEPS) qui attribue et gère les numéros d’identification (ISSN) des publications en série sur le plan international ;
 
-·          0,1 M€ destinés à l’AFNOR pour la normalisation dans le domaine documentaire.
+- 0,1 M€ destinés à l’AFNOR pour la normalisation dans le domaine documentaire.
 
 ACTION N° 13 0,9 %
 
@@ -4291,7 +4294,7 @@ Les emplois rémunérés par l’État concernent les emplois de titulaires des 
 
 Cette catégorie regroupe des établissements dont le fonctionnement et les missions sont diverses mais qui partagent la particularité de participer à l’enseignement supérieur et à la recherche publique. Cette catégorie comprend 36 établissements assurant des missions d’enseignement supérieur et de recherche sous différents statuts :
 
-·         22 établissements publics à caractère scientifique, culturel et professionnel (EPSCP) :
+- 22 établissements publics à caractère scientifique, culturel et professionnel (EPSCP) :
 
 - 5 écoles françaises à l’étranger (École française d’Athènes, École française de Rome, École française d’Extrême-Orient, la Casa Velasquez et l’Institut français d’archéologie orientale du Caire) ;
 
@@ -4304,7 +4307,7 @@ Cette catégorie regroupe des établissements dont le fonctionnement et les miss
 
 (INHA) ; l’Institut de physique du globe de Paris (IPGP) ; le Muséum national d'histoire naturelle (MNHN) ; l’Observatoire de Paris ; l’Université de Paris-Dauphine ; l’École nationale des Chartes ; le Collège de France ; le Conservatoire national des arts et métiers (CNAM) ; l’Institut d'études politiques de Paris (IEP de Paris).
 
-·         12 établissements publics à caractère administratifs (EPA) :
+- 12 établissements publics à caractère administratifs (EPA) :
 
 - L'Institut national supérieur de formation et de recherche pour l'éducation des jeunes handicapés et les enseignements adaptés (INSHEA) ;
 
@@ -4318,7 +4321,7 @@ Cette catégorie regroupe des établissements dont le fonctionnement et les miss
 
 - l’Institut d'administration des entreprises de Paris.
 
-·         2 fondations reconnues d’utilité publique :
+- 2 fondations reconnues d’utilité publique :
 
 - Fondation Maison des Sciences de l’Homme (FMSH) ;
 
@@ -5824,7 +5827,7 @@ Ce fonds, géré par le réseau des œuvres universitaires, permet de financer :
 
 Au titre de l’année universitaire 2016-2017, 5 383 aides d’urgence annuelles ont été accordées.
 
-### •Aide à la recherche du premier emploi (ARPE) : 43 M€
+### Aide à la recherche du premier emploi (ARPE) : 43 M€
 
 L’ARPE, créée à la rentrée 2016, permet d’accompagner financièrement la période d’insertion professionnelle qui sépare la sortie des études et l’accès au premier emploi. Elle est réservée aux jeunes diplômés issus de l’enseignement supérieur à visée professionnelle qui bénéficiaient d’une bourse, et aux apprentis diplômés de l’enseignement supérieur, sous conditions de ressources équivalentes à celles des boursiers.
 
@@ -5832,7 +5835,7 @@ Cette aide est versée mensuellement à son bénéficiaire pendant une durée ma
 
 Le taux mensuel de l’aide attribuée aux personnes ayant obtenu leur diplôme par la voie de l’apprentissage est fixé à 300 euros. Le réseau des œuvres universitaires s’est vu confier l’instruction des demandes et le paiement de l’ARPE.
 
-### •L’aide à la mobilité master : 2,05 M€
+### L’aide à la mobilité master : 2,05 M€
 
 Cette aide est accordée à compter de la rentrée 2017 aux étudiants titulaires du diplôme national de licence et primo-entrants en première année de formation conduisant au diplôme national de master qui changent de région académique entre la troisième année de licence et la première année de master.
 
@@ -5849,7 +5852,7 @@ Les remboursements de prêts d’honneur accordés antérieurement aux étudiant
 
 Transfert aux entreprises
 
-### •Financement d’un fonds de garantie géré par BPI France : 2,00 M€
+### Financement d’un fonds de garantie géré par BPI France : 2,00 M€
 
 Un système de prêts bancaires garantis par l’État est ouvert à tous les étudiants qui le souhaitent, lesquels sont ainsi dispensés de caution bancaire ou familiale. Ce prêt permet de diversifier les sources de financement des étudiants et contribue à renforcer l’égalité des chances entre les étudiants devant l’emprunt. D’un montant maximal de 15 000 €, ce prêt est ouvert à l’ensemble des étudiants sans condition de ressources et sans caution parentale ou d’un tiers. La possibilité de rembourser l’emprunt de manière différée est prévue. Le risque de défaillance est garanti par l’État à hauteur de 70 %. Les réseaux bancaires qui offrent ce type de prêts sont les Caisses d’épargne et Banque Populaire du groupe BPCE, le Crédit mutuel, le Crédit industriel et commercial, et la Société générale. Le fonds de garantie mis en place est géré par BPI France. À fin décembre 2016,54 119 prêts ont été accordés pour un montant total de près de 457 M€ (soit un montant moyen de 8 500 €) et une durée moyenne légèrement supérieure à 6 ans (comprenant un différé de 2 ans). Les étudiants bénéficiaires de la garantie sont issus de toutes les filières et de tous les niveaux d’études.
 
@@ -6315,21 +6318,21 @@ Le montant global des recettes s’élève à 1 172,5 M€, décomposé en 2 él
 
 Elles se répartissent entre :
 
-### •Les subventions pour charges de service public : 280,2 M€
+### Les subventions pour charges de service public : 280,2 M€
 
 Ce montant comprend le montant, net de réserve, de la subvention pour charge de service public accordé dans le cadre du P231.
 
 Tous les autres financements de l’État relevant de dispositifs « transparents » ne figurent donc pas dans ce tableau, y compris les subventions du ministère de la Communication et de la Culture gérées en comptes de tiers (comptes de classe 4 – hors budget).
 
-### •Autres financements de l’État : 1,6 M€
+### Autres financements de l’État : 1,6 M€
 
 Ces montants correspondent aux sommes perçues hors programme 231 et représentent essentiellement les « subventions cantines », participations aux frais de repas des personnels de l’administration pris dans les restaurants des CROUS, de participations diverses en faveur des aides ponctuelles aux étudiants ou pour le fonctionnement des CROUS.
 
-### •Autres financements publics : 5,1 M€
+### Autres financements publics : 5,1 M€
 
 Ces montants correspondent aux financements publics perçus (collectivités territoriales, organismes publics,..) en vue de participer localement aux charges de fonctionnement de certains services de vie étudiante (structures de restauration principalement).
 
-### •Recettes Propres : 725,2 M€
+### Recettes Propres : 725,2 M€
 
 Le chiffre d’affaires prévu en 2017, tous domaines confondus, s’élève à 725,2 M€. Les activités marchandes d’hébergement et de restauration sont à l’origine de la quasi-totalité du chiffre d’affaires : 701,9 M€. Seules ces dernières ressources, qui représentent les deux activités essentielles de production des CROUS, sont analysées ci-après.
 
@@ -6350,7 +6353,7 @@ Elles se décomposent en :
 <!-- p. 182 -->
 <!-- entete-page: 182 Vie étudiante Programme n° 231 OPÉRATEURS PLF 2018 -->
 
-### •Financements de l’État fléchés : 126,0 M€
+### Financements de l’État fléchés : 126,0 M€
 
 Ce montant comprend :
 
@@ -6358,27 +6361,27 @@ Ce montant comprend :
 
 - Les autres financements de l’État s’élèvent à 18,0 M€, constitués principalement des tranches 2017 part État des contrats de projets État-Région (CPER), pour un montant de 8,2 M€, et des financements issus des Programmes d’investissements d’avenir (PIA) et des Plans Campus.
 
-### •Autres financements publics fléchés : 33,2 M€
+### Autres financements publics fléchés : 33,2 M€
 
 Il s’agit de la part 2017 des financements apportés par les collectivités publiques, régionales ou territoriales dans les opérations de construction ou de rénovation du patrimoine immobilier destinés aux étudiants.
 
 Les principales sources de financement sont les collectivités territoriales pour 25,6 M€, la part Région des contrats de projets État - Région (CPER) pour 7,3 M€, les organismes internationaux ainsi que les universités (FSDIE,..) pour le solde (0,3 M€).
 
-### •Ressources propres fléchées : 1,3 M€
+### Ressources propres fléchées : 1,3 M€
 
 Y sont essentiellement affectées des ressources destinées au financement des activités culturelles (Culture-Actions) et à l’attribution aux étudiants des aides de diverses fondations (dons et legs Givéka, Lassence et Dobry Baratz).
 
 Le montant global des dépenses s’élève à 1 626,7 M€ en AE et 1 213,0 M€ en CP, décomposé en 3 éléments, dont l’analyse par destination sera commentée plus bas :
 
-### •Les dépenses de personnel : 471,7 M€ en AE et CP
+### Les dépenses de personnel : 471,7 M€ en AE et CP
 
 Ce montant intègre les charges liées aux pensions civiles pour 44,2 M€
 
-### •Les dépenses de fonctionnement : 818,1 M€ en AE et 514,9 M€ en CP
+### Les dépenses de fonctionnement : 818,1 M€ en AE et 514,9 M€ en CP
 
 La différence entre les montants en AE et en CP est liée au traitement des contrats et marchés conclus antérieurement au 1er janvier 2017 par le réseau et qui ne s’exécutent pas par bons de commande : locations de résidences universitaires et contrats de maintenance et de prestation de services essentiellement.
 
-### •Les dépenses d’investissements : 336,9 M€ en AE et 226,4 M€ en CP
+### Les dépenses d’investissements : 336,9 M€ en AE et 226,4 M€ en CP
 
 L’écart entre AE et CP résulte de la différence entre le montant global des travaux qu’il est prévu de lancer en 2017 et la tranche des décaissements envisagés lors de l’exercice sur l’ensemble des opérations engagées.
 
@@ -7512,25 +7515,25 @@ La France soutient le principe de diffusion en libre accès des publications sci
 
 ### Dépenses de fonctionnement : subventions pour charges de service public (titre 3, catégorie 32) :
 
-- – INRA : 14,855 M€
+- INRA : 14,855 M€
 
-- – IRD : 30,153 M€
+- IRD : 30,153 M€
 
-- – IRSTEA : 0,649 M€
+- IRSTEA : 0,649 M€
 
-- – CIRAD : 5,473 M€
+- CIRAD : 5,473 M€
 
-- – IFREMER : 4,516 M€
+- IFREMER : 4,516 M€
 
-- – BRGM : 15,281 M€
+- BRGM : 15,281 M€
 
-- – CNRS : 44,226 M€
+- CNRS : 44,226 M€
 
-- – INSERM : 14,843 M€
+- INSERM : 14,843 M€
 
-- – INRIA : 16,988 M€
+- INRIA : 16,988 M€
 
-- – INED : 2,036 M€ Les opérateurs du programme bénéficiaires de subventions pour charges de service public (SCSP) font l’objet d’une présentation spécifique dans le volet « opérateurs » du projet annuel de performance.
+- INED : 2,036 M€ Les opérateurs du programme bénéficiaires de subventions pour charges de service public (SCSP) font l’objet d’une présentation spécifique dans le volet « opérateurs » du projet annuel de performance.
 
 ACTION N° 13 3,8 %
 
@@ -8039,13 +8042,14 @@ L’Académie a été placée sous la protection du président de la République
 
 Pour l’accomplissement de ses missions, l’Académie des technologies :
 
-·         mène, en toute indépendance, ses travaux dans un cadre interdisciplinaire et au bénéfice d'un large public notamment en contribuant à l'amélioration des enseignements professionnels et technologiques ;
+- mène, en toute indépendance, ses travaux dans un cadre interdisciplinaire et au bénéfice d'un large public notamment en contribuant à l'amélioration des enseignements professionnels et technologiques ;
 
-·         publie des avis et des rapports, organise des colloques et décerne des prix ;
+- publie des avis et des rapports, organise des colloques et décerne des prix ;
 
-·         participe au développement des réflexions menées au niveau international ou européen ;
+- participe au développement des réflexions menées au niveau international ou européen ;
 
-·         travaille en relation étroite avec les autres Académies en France comme à l’étranger ; ·         associe à ses travaux le secteur de la production, les milieux de la recherche scientifique, le monde politique et social et les acteurs socio-économiques.
+- travaille en relation étroite avec les autres Académies en France comme à l’étranger ;
+- associe à ses travaux le secteur de la production, les milieux de la recherche scientifique, le monde politique et social et les acteurs socio-économiques.
 
 L’Académie compte 309 membres depuis l’élection de nouveaux membres le 7 décembre 2016 (181 titulaires et 128 émérites).
 
@@ -8174,7 +8178,7 @@ Elle a pour missions :
 
 Les premiers résultats :
 
-·         les « Projets de recherche collaborative – PRC » : 508 projets sélectionnés, ·         les « Projets de recherche collaborative - Entreprises – PRCE » : 118 projets sélectionnés ·         et « Jeunes chercheuses, Jeunes chercheurs – JCJC » : 288 projets sélectionnés.
+- les « Projets de recherche collaborative – PRC » : 508 projets sélectionnés, · les « Projets de recherche collaborative - Entreprises – PRCE » : 118 projets sélectionnés · et « Jeunes chercheuses, Jeunes chercheurs – JCJC » : 288 projets sélectionnés.
 
 Le budget alloué pour ces trois instruments correspond à 67,63 % du budget total consacré par l’ANR aux appels à projets 2017. L’appel à projets générique du plan d’action 2018 sera lancé courant septembre 2017. Par ailleurs, l’ANR exerce des missions au titre des programmes d’investissements d’avenir (PIA). Pour mémoire, la loi de finances rectificative pour 2010 du 9 mars 2010 a ouvert 35 milliards d’euros de crédits sur le budget de l’État destinés à financer des investissements d’avenir, auxquels les lois de finances initiale 2014 et 2017 ont ajouté 22 milliards d’euros en vue des deuxièmes et troisièmes générations de ce programme. Au titre du premier PIA, 21,9 milliards d’euros sont consacrés à l’enseignement supérieur et à la recherche : l’ANR a été désignée comme le principal opérateur des actions de ce programme, et gère à ce titre 19,1 milliards d’euros, complétés par 3,7 milliards d’euros au titre de la part du financement du plan campus issue des participations financières de l’État, ici assimilé à des crédits PIA. L’ANR est également l’opérateur en charge du programme « Écosystèmes d’excellence » de la deuxième génération du PIA, qui regroupe les actions relatives à la recherche et à l’enseignement supérieur. Au titre du troisième PIA, l’ANR est en charge d’une partie des actions relevant des 2 priorités suivantes : « soutenir les progrès de l’enseignement et de la recherche » et « valorisation de la recherche ». Au total, l’ANR a donc vocation à assurer, au total, la gestion d’environ 29 milliards d’euros des PIA et de la partie « participations financières de l’État » relative au plan Campus.
 
@@ -8460,12 +8464,12 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Le compte de résultat prévisionnel fait donc apparaître un résultat prévisionnel bénéficiaire de 0,98 M€ qui permet de dégager une capacité d’autofinancement de 9,70 M€ du fait surtout du montant de provisions et d’amortissements (soit 9,39 M€ inscrit au BI 2017). Compte tenu de la capacité d’autofinancement et de la subvention d’investissement, les ressources du tableau de financement s’élèvent à 14,38 M€. L’investissement atteint 16,72 M€ au budget 2017 soit une augmentation de 7,99 M€ (+91,47 % par rapport au budget 2016). Les principaux investissements prévus pour 2017 sont les suivants : ·    opérations à finalité scientifique : 6,3 M€. Ces investissements concentrent la plus grande partie de l’écart par rapport aux investissements réalisés en 2016 (projets MIMAROC, plateformes PRIME et DEM’EAUX notamment).
 
-·    équipements scientifiques liés à la réalisation des projets : 4,3 M€ ;
+- équipements scientifiques liés à la réalisation des projets : 4,3 M€ ;
 
 <!-- p. 251 -->
 <!-- entete-page: PLF 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 251 -->
 
-·    et, entretien du patrimoine et sécurité des installations : 3,5 M€.
+- et, entretien du patrimoine et sécurité des installations : 3,5 M€.
 
 Il en résulte un prélèvement sur la trésorerie de 2,35 M€. Le fonds de roulement est donc estimé fin 2017 à 41,23 M€ contre 42,91 M€ au BI 2016. Concernant l’activité à court terme du BRGM, son besoin en fonds de roulement (BFR) augmente de 2,85 M€. L’hypothèse d’une augmentation du BFR correspond au montant des avances de trésorerie que BRGM SA prévoit de demander au BRGM en 2017 pour assurer le financement du programme de travaux et des soultes en l’absence de dividendes ERAMET et de règlement sur la créance détenue sur la Société de participation minière du Sud calédonien (SPMSC). Malgré la variation positive du besoin en fonds de roulement sur l’exercice, le niveau du besoin de fonds de roulement reste négatif (-1,50 M€). Enfin, le décalage emplois et ressources explique un prélèvement sur la trésorerie de 5,19 M€. Le niveau de trésorerie estimé pour 2017 s’élève donc à 42,73 M€.
 
@@ -9138,7 +9142,10 @@ Tableau de financement abrégé (en milliers d’euros)
 
 En ce qui concerne le compte de résultat, le budget prévisionnel 2017 inscrit 14,120 M€ en ressources (montant de la SCSP net de mise en réserve) et en charges (montant net, hors amortissements et provisions). La différence sur l’enveloppe de fonctionnement entre le compte financier 2016 et le budget initial 2017 s’explique par une cession d’actifs fin 2016 (liée à l’opération « génétons ») d’où notamment une baisse des dotations aux amortissements. C’est cette même opération qui explique la baisse des « autres produits » en 2017. Pour ce qui est du tableau de financement, les crédits d’investissement s’élèvent à 5,600 M€. Ils sont versés par la région Île de France. Les investissements portent sur :
 
-·           la poursuite des projets stratégiques 2025 : 3,750 M€ ; ·           les équipements semi-lourds et les plates-formes techniques et de services : 0,900 M€ ; ·           la recherche et le développement : 0,500 M€ ; ·           les programmes liés à l’activité du groupement : 0,200 M€.
+- la poursuite des projets stratégiques 2025 : 3,750 M€ ;
+- les équipements semi-lourds et les plates-formes techniques et de services : 0,900 M€ ;
+- la recherche et le développement : 0,500 M€ ;
+- les programmes liés à l’activité du groupement : 0,200 M€.
 
 ### DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -10584,7 +10591,8 @@ BUDGET INITIAL 2017 DE L’OPÉRATEUR
 
 Le budget initial pour 2017 s’élève à 108,389 M€ en recettes et 111,406 M€ en dépenses, l’équilibre étant atteint par un prélèvement sur la trésorerie de 3,009 M€. Présentées « nettes de réserve de précaution » au budget, les SCSP récurrentes s’établissent à 81,588 M€ :
 
-· 59,604 M€ sur le programme 172, MENESR ; ·  21, 983 M€ sur le programme 142, MAAF. Par rapport au budget 2016, le montant des ressources propres est évalué à 26,80 M€. Les ressources propres restent relativement identiques à celles de l’exercice précédent (+1,21 %). Ces ressources propres représentent 24,7 % des ressources totales. Elles sont issues :
+- 59,604 M€ sur le programme 172, MENESR ;
+- 21, 983 M€ sur le programme 142, MAAF. Par rapport au budget 2016, le montant des ressources propres est évalué à 26,80 M€. Les ressources propres restent relativement identiques à celles de l’exercice précédent (+1,21 %). Ces ressources propres représentent 24,7 % des ressources totales. Elles sont issues :
 
 - des contrats et soutiens finalisés à la recherche : 23, 700 M€ (-0.3 M€, -1,29 %) - des produits de l’activité de recherche et prestations de services : 2, 581 M€ (-0,252 M€, -8,89 %) ;
 
@@ -11530,7 +11538,8 @@ Le Centre national d’études spatiales (CNES) est un établissement public à 
 
 -des objectifs opérationnels:
 
-· réussir l’étape décisionnelle de fin 2017 afin d’atteindre l’objectif du premier lancement d’Ariane 6 en 2020 et concourir au développement de Vega C ; · scientifiquement : réussir les projets Microscope et Taranis ; conduire ou poursuivre le développement des contributions françaises aux missions communes avec des partenaires étrangers tels que la Chine pour Space Variable Object Monitor (SVOM) ou l’ESA pour Juice et Plato ; poursuivre les développements des nouvelles filières avancées en observation de la Terre (optique active) et en télécoms (satellite électrique, charge utile THD numérique). Concernant la sécurité et la défense, le CNES poursuivra ses travaux pour la direction générale de l’armement dans les domaines de l’observation de la terre, l’écoute électromagnétique, les télécommunications par satellites, la navigation, l’alerte avancée, la R&T (recherche et technologie) ainsi que les démonstrateurs et développera, dans un cadre européen, des projets destinés à la sécurité et le plein usage de la dualité des technologies. Les programmes d’avenir sont : Composante Spatiale Optique (CSO) Musis, Capacité de renseignement électronique spatial (CERES), Comsat NG ou encore Telemak.
+- réussir l’étape décisionnelle de fin 2017 afin d’atteindre l’objectif du premier lancement d’Ariane 6 en 2020 et concourir au développement de Vega C ;
+- scientifiquement : réussir les projets Microscope et Taranis ; conduire ou poursuivre le développement des contributions françaises aux missions communes avec des partenaires étrangers tels que la Chine pour Space Variable Object Monitor (SVOM) ou l’ESA pour Juice et Plato ; poursuivre les développements des nouvelles filières avancées en observation de la Terre (optique active) et en télécoms (satellite électrique, charge utile THD numérique). Concernant la sécurité et la défense, le CNES poursuivra ses travaux pour la direction générale de l’armement dans les domaines de l’observation de la terre, l’écoute électromagnétique, les télécommunications par satellites, la navigation, l’alerte avancée, la R&T (recherche et technologie) ainsi que les démonstrateurs et développera, dans un cadre européen, des projets destinés à la sécurité et le plein usage de la dualité des technologies. Les programmes d’avenir sont : Composante Spatiale Optique (CSO) Musis, Capacité de renseignement électronique spatial (CERES), Comsat NG ou encore Telemak.
 
 Dans les deux domaines que constituent l’accès à l’espace et son utilisation, le CNES se positionne dorénavant au sein d’une stratégie globale impliquant l’Union européenne et l’ESA.
 
@@ -13148,7 +13157,7 @@ L’IFP Energies nouvelles (IFPEN) est un établissement public à caractère in
 
 Conformément à son contrat d’objectifs et de performance 2016-2020, ses programmes sont structurés autour de 3 priorités stratégiques :
 
-· mobilité durable : développer des solutions pour des transports efficients et à faible impact environnemental ; . énergies nouvelles : produire, à partir de sources renouvelables, des carburants, des intermédiaires chimiques et de l'énergie ; ·hydrocarbures responsables : proposer des technologies visant à satisfaire la demande en pétrole, gaz naturel et produits chimiques en consommant moins d’énergie et en réduisant l’impact environnemental.
+- mobilité durable : développer des solutions pour des transports efficients et à faible impact environnemental ; . énergies nouvelles : produire, à partir de sources renouvelables, des carburants, des intermédiaires chimiques et de l'énergie ; ·hydrocarbures responsables : proposer des technologies visant à satisfaire la demande en pétrole, gaz naturel et produits chimiques en consommant moins d’énergie et en réduisant l’impact environnemental.
 
 Par ses innovations, l’IFPEN favorise le développement économique des filières liées aux secteurs de l'énergie, du transport et des éco-industries. Il contribue ainsi à la création de richesses et d'emplois au travers de partenariats avec des industriels, grands groupes comme PME, et les filiales de son groupe. Sur des marchés émergents ou matures, l’IFPEN crée des sociétés ou prend des participations dans des entreprises innovantes, que ce soit directement ou par le biais de structures de capital investissement. L’IFPEN accompagne également le développement technologique d'une vingtaine de PME innovantes par an dans le cadre d'accords de collaboration.
 
@@ -15364,13 +15373,13 @@ Le projet MERITE, de moindre importance financière, est mené par IMT Atlantiqu
 
 Le contrat d’objectifs du LNE 2017-2020 a été signé le 31 août 2017. Les grands axes de ce nouveau contrat sont les suivants :
 
-· Axe 1 :maintenir le Réseau national de la métrologie française aux premiers rangs mondiaux, en appui aux entreprises et à la société : assurer une position de premier plan du Réseau dans la gouvernance européenne et mondiale de la métrologie, développer de nouvelles références et méthodes primaires dans le cadre de la redéfinition des unités du système international prévue pour la conférence générale des poids et mesures de 2018 et pour répondre aux besoins de l’industrie et de la société ;
+- Axe 1 :maintenir le Réseau national de la métrologie française aux premiers rangs mondiaux, en appui aux entreprises et à la société : assurer une position de premier plan du Réseau dans la gouvernance européenne et mondiale de la métrologie, développer de nouvelles références et méthodes primaires dans le cadre de la redéfinition des unités du système international prévue pour la conférence générale des poids et mesures de 2018 et pour répondre aux besoins de l’industrie et de la société ;
 
-·  Axe 2 :  développer des outils au service de la compétitivité des entreprises et d’un monde plus sûr : développer des référentiels et des méthodes d’essais et des référentiels de certification répondant aux besoins de l’industrie ; accroître le transfert de connaissances vers l’industrie ;
+- Axe 2 : développer des outils au service de la compétitivité des entreprises et d’un monde plus sûr : développer des référentiels et des méthodes d’essais et des référentiels de certification répondant aux besoins de l’industrie ; accroître le transfert de connaissances vers l’industrie ;
 
-· Axe 3 : pérenniser les actions spécifiques de soutien aux politiques publiques, en apportant l’expertise du LNE aux pouvoirs publics en matière de métrologie légale11, de réglementation, de normalisation et de surveillance du marché ;
+- Axe 3 : pérenniser les actions spécifiques de soutien aux politiques publiques, en apportant l’expertise du LNE aux pouvoirs publics en matière de métrologie légale11, de réglementation, de normalisation et de surveillance du marché ;
 
-· Axe 4 : améliorer le pilotage et la performance de l’établissement en matière d’organisation, de ressources humaines, de politique marketing et commerciale et de rentabilité.
+- Axe 4 : améliorer le pilotage et la performance de l’établissement en matière d’organisation, de ressources humaines, de politique marketing et commerciale et de rentabilité.
 
 11Réglementation et contrôle des instruments de mesure utilisés pour des usages légaux (transactions commerciales, impôts et sanctions, sécurité, santé et protection de l’environnement), compétence du ministre chargé de l’industrie et, sous son autorité, de la DGE et des DIRECCTE.
 

@@ -672,9 +672,7 @@ La mise en œuvre du « partenariat pour la démocratie partagée et la prospér
 <!-- p. 26 -->
 <!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
-- après un net recul en 2011 (975 millions€), le montant des prêts signés par la Banque européenne d’investissement
-
-(BEI) avec des pays du sud de la Méditerranée est remonté à 1,654 milliard€ en 2012.
+- après un net recul en 2011 (975 millions€), le montant des prêts signés par la Banque européenne d’investissement (BEI) avec des pays du sud de la Méditerranée est remonté à 1,654 milliard€ en 2012.
 
 - dans le prolongement de l’adoption par le Conseil, le 14 décembre 2011, de quatre mandats de négociations d’accords de libre-échange complets et approfondis avec la Tunisie, le Maroc, la Jordanie et l’Egypte, des travaux préparatoires ont été engagés avec la Tunisie (mars 2012), le Maroc (mars 2012) et la Jordanie (mai 2012) et pourraient commencer prochainement avec l’Egypte, même si celle-ci ne semble, à ce stade, pas complètement prête. Les négociations avec le Maroc pourraient commencer lors de la visite au Maroc du Commissaire européen au Commerce Karel de Gucht les 27 et 28 février 2013.
 
@@ -1786,9 +1784,7 @@ En début de gestion 2012, les crédits de LFI ont été gelés à hauteur de - 
 
 - des loyers budgétaires pour 1,8 M€ ;
 
-- des besoins supplémentaires liés à l’impact de la dégradation de l’euro en 2012 sur les dépenses de loyers
-
-(1,1 M€) et de fonctionnement à l’étranger (1,1 M€) ;
+- des besoins supplémentaires liés à l’impact de la dégradation de l’euro en 2012 sur les dépenses de loyers (1,1 M€) et de fonctionnement à l’étranger (1,1 M€) ;
 
 - des dépense exceptionnelle portée par le MAE à la suite de la condamnation de l’Etat français par le Conseil d’Etat pour responsabilité sans faute de l’Etat pour rupture d’égalité devant les charges publiques du fait d’une convention internationale (arrêt « Saleh et autres » : 1,2 M€ en AE et 1,0 M€ en CP ;
 
@@ -2374,9 +2370,7 @@ Les montants de consommation restitués par Farandole font apparaitre des dépen
 
 - la défense des droits de l’Homme (0,28 M€ soit 37 % des crédits) ;
 
-- le renforcement de l’action diplomatique de la France dans le cadre de relations bilatérales ou multilatérales
-
-(0,27 M€, soit 35 % des crédits) ;
+- le renforcement de l’action diplomatique de la France dans le cadre de relations bilatérales ou multilatérales (0,27 M€, soit 35 % des crédits) ;
 
 - les associations représentatives des Français de l’étranger (0,21 M€, soit 28 % des subventions).
 
@@ -7299,9 +7293,7 @@ Quelques points méritent d’être soulignés : S’agissant de l’enveloppe g
 
 2012 alors qu’elle était en baisse de - 36,43 % en 2011.
 
-- Comme en 2011, le montant alloué aux secours mensuels spécifiques enfants a augmenté en 2012. 518 enfants
-
-(+15,63 %) ont été aidés pour un montant de 616 125 € (+5,01 %). Ceci représente un engagement de l’Etat près de 10 fois supérieur à celui de 2005, année de mise en œuvre de cette mesure (60 457 €). Il semble que les postes aient une interprétation de plus en plus large des instructions concernant ce type d’aide sociale et il a paru nécessaire de recentrer cette aide. Un TD a été établi en ce sens pour rappeler les objectifs du SMSE.
+- Comme en 2011, le montant alloué aux secours mensuels spécifiques enfants a augmenté en 2012. 518 enfants (+15,63 %) ont été aidés pour un montant de 616 125 € (+5,01 %). Ceci représente un engagement de l’Etat près de 10 fois supérieur à celui de 2005, année de mise en œuvre de cette mesure (60 457 €). Il semble que les postes aient une interprétation de plus en plus large des instructions concernant ce type d’aide sociale et il a paru nécessaire de recentrer cette aide. Un TD a été établi en ce sens pour rappeler les objectifs du SMSE.
 
 - Par ailleurs, en 2012, 280 857 € (contre 299 197 € en 2011, versés sous forme de secours occasionnels UE dans le cadre du « filet de sécurité ») ont été attribués à nos compatriotes des pays de l’Union Européenne (hors nouveaux Etats membres) et de l’AELE sous forme de prestation d’assistance consulaire (PAC). Pour mémoire, ce nouveau type d’aide est entré en vigueur le 1er janvier 2012 pour donner - tout en respectant la réglementation européenne - un caractère formel au dispositif transitoire (ou « filet de sécurité ») qui avait été mis en place le 1er janvier 2010.
 
@@ -7314,9 +7306,7 @@ En ce qui concerne les aides ponctuelles :
 
 Leur montant total (488 822 €) est en baisse de 22,41 % par rapport à 2011 (629 979 €) ;
 
-- on constate en revanche une forte augmentation (+51,77 %) des dépenses au titre des aides exceptionnelles
-
-(Français non-inscrits, de passage ou détenus) pour un nombre d’aides accordées de 281 (210 en 2011). Cette enveloppe a principalement bénéficié aux Français de passage en difficulté (43 355 €). Quelques exemples : Londres (Jeux Olympiques), Beyrouth (aide aux réfugiés de Syrie), Bamako (crise dans la région du Sahel). Le ministère rappelle régulièrement aux postes qu’il convient d’utiliser toutes les alternatives à l’aide publique (avances remboursables, aide des familles, de la communauté française ou des associations locales) avant de recourir à l’enveloppe d’aides ponctuelles pour secourir cette population.
+- on constate en revanche une forte augmentation (+51,77 %) des dépenses au titre des aides exceptionnelles (Français non-inscrits, de passage ou détenus) pour un nombre d’aides accordées de 281 (210 en 2011). Cette enveloppe a principalement bénéficié aux Français de passage en difficulté (43 355 €). Quelques exemples : Londres (Jeux Olympiques), Beyrouth (aide aux réfugiés de Syrie), Bamako (crise dans la région du Sahel). Le ministère rappelle régulièrement aux postes qu’il convient d’utiliser toutes les alternatives à l’aide publique (avances remboursables, aide des familles, de la communauté française ou des associations locales) avant de recourir à l’enveloppe d’aides ponctuelles pour secourir cette population.
 
 - Rapatriements sanitaires Dotation en LFI 2012 : 0,80 M€ Consommation AE : 0,57 M€ Consommation CP : 0,57 M€ La consommation 2012 s’est élevée à 0,59 M€, mais suite à des remboursements intervenus au cours de l’année sur cette ligne d’activité, la consommation a été réduite à 0,57 M€. Le nombre de Français, résidents ou de passage à l’étranger, dont le rapatriement a été pris en charge totalement ou partiellement par le ministère des affaires étrangères, s’est élevé à 332 en 2012 (320 en 2011). A noter que 75 autres rapatriements mis en œuvre par le ministère ont fait l’objet d’un financement direct par les intéressés ou leur famille. Au total, 407 personnes ont donc été rapatriées par l’Etat. Le coût moyen d’un rapatriement (hors évacuation sanitaire par avion médicalisé) est en légère hausse. En effet en 2012 il s’élève à 1 167 € alors qu’en 2011 il était de 1 004 €. Ceci s’explique, outre la hausse des coûts dans le transport aérien, essentiellement par le nombre important de nos compatriotes résidents en Syrie ayant dû faire l’objet d’une prise en charge par l’Etat en urgence (88 personnes), et donc à des coûts supérieurs à ceux pratiqués pour des voyages planifiés à l’avance. Le nombre d’évacuations sanitaires par avion médicalisé s’élève à 7 pour un montant de 193 000 €, soit 33 % de la dotation globale.
 

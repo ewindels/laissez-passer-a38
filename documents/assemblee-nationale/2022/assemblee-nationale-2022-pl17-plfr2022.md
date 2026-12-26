@@ -2139,7 +2139,7 @@ Ces montants sont prévisionnels et pourront faire l’objet de corrections à c
 
 ###### 2° Objectifs et indicateurs de performance du programme
 
-###### ● Proposer une offre de service public, axée sur la création française et européenne dans un univers de média global
+- Proposer une offre de service public, axée sur la création française et européenne dans un univers de média global
 
 Indicateurs :
 
@@ -2147,7 +2147,7 @@ Indicateurs :
 
 - Qualité des programmes de fiction et d’information.
 
-###### ● S’adresser au public le plus large dans un environnement numérique
+- S’adresser au public le plus large dans un environnement numérique
 
 Indicateurs :
 
@@ -2156,7 +2156,7 @@ Indicateurs :
 <!-- p. 76 -->
 <!-- entete-page: 76 Projet de loi de finances rectificative PLFR -->
 
-###### ● Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
+- Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
 Indicateurs :
 
@@ -2222,7 +2222,7 @@ La suppression de la contribution à l’audiovisuel public en 2022 et l’aband
 
 ###### 2° Objectifs et indicateurs de performance du programme
 
-###### ● Offrir des programmes culturels français et européens de qualité en donnant la priorité à la création et aux inédits
+- Offrir des programmes culturels français et européens de qualité en donnant la priorité à la création et aux inédits
 
 Indicateurs :
 
@@ -2230,13 +2230,13 @@ Indicateurs :
 
 - volume horaire de programmes inédits engagés par ARTE France.
 
-###### ● Diffuser cette offre de programmes au public le plus large, sur tous les supports, partout en Europe
+- Diffuser cette offre de programmes au public le plus large, sur tous les supports, partout en Europe
 
 Indicateurs :
 
 - Audiences linéaire et non linéaire.
 
-###### ● Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
+- Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
 Indicateurs :
 
@@ -2321,13 +2321,13 @@ La loi de finances initiale pour 2022 prévoyait une dotation publique de 576,7 
 
 ###### 2° Objectifs et indicateurs de performance du programme
 
-###### ● Objectif 1 - Proposer une offre radiophonique de service public, axée sur la culture, dans un univers de média global
+- Objectif 1 - Proposer une offre radiophonique de service public, axée sur la culture, dans un univers de média global
 
 Indicateur 1.1 : Proposer une offre radiophonique et culturelle de service public
 
 Indicateur 1.2 : Nombre de concerts donnés par les formations musicales
 
-###### ● Objectif 2 - S’adresser au public le plus large dans un environnement numérique
+- Objectif 2 - S’adresser au public le plus large dans un environnement numérique
 
 Indicateur 2.1 : Audience des antennes de Radio France
 
@@ -2335,7 +2335,7 @@ Indicateur 2.2 : Audience des offres numériques
 
 Indicateur 2.3 : Fréquentation des évènements produits à la Maison de la radio
 
-###### ● Objectif 3 - Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
+- Objectif 3 - Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
 Indicateur 3.1 : Charges de personnel
 
@@ -2424,7 +2424,7 @@ La suppression de la contribution à l’audiovisuel public en 2022 et l’aband
 
 ###### 2° Objectifs et indicateurs de performance du programme
 
-###### ● Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de médias global
+- Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de médias global
 
 Indicateurs :
 
@@ -2432,7 +2432,7 @@ Indicateurs :
 
 - opinions favorables évaluant les valeurs d’expertise, d’objectivité et de référence.
 
-###### ● Développer la présence française et francophone dans le paysage audiovisuel mondial
+- Développer la présence française et francophone dans le paysage audiovisuel mondial
 
 Indicateurs :
 
@@ -2445,7 +2445,7 @@ Indicateurs :
 <!-- p. 82 -->
 <!-- entete-page: 82 Projet de loi de finances rectificative PLFR -->
 
-###### ● Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
+- Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
 Indicateurs :
 
@@ -2548,17 +2548,17 @@ La suppression de la contribution à l’audiovisuel public en 2022 et l’aband
 
 ###### 2° Objectifs et indicateurs de performance du programme
 
-###### ● Objectif 1 : Assurer la conservation et la valorisation du patrimoine audiovisuel
+- Objectif 1 : Assurer la conservation et la valorisation du patrimoine audiovisuel
 
 Indicateur 1.1 : Part des fonds menacés de dégradation sauvegardée en numérique
 
 Indicateur 1.2 : Nombre de vidéos vues en ligne par le grand public
 
-###### ● Objectif 2 : Constituer et transmettre les savoirs et les compétences
+- Objectif 2 : Constituer et transmettre les savoirs et les compétences
 
 Indicateur 2.1 : Taux d’insertion professionnelle des diplômés
 
-###### ● Objectif 3 : Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
+- Objectif 3 : Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
 Indicateur 3.1 : Maîtrise des charges
 
@@ -2633,13 +2633,13 @@ La suppression de la contribution à l’audiovisuel public en 2022 et l’aband
 
 ###### 2° Objectifs et indicateurs de performance du programme
 
-###### ● Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de médias global
+- Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de médias global
 
 Indicateurs :
 
 - part des dépenses de programmes dans les charges d’exploitation totales
 
-###### ● Développer la présence française et francophone dans le paysage audiovisuel mondial
+- Développer la présence française et francophone dans le paysage audiovisuel mondial
 
 Indicateurs :
 
@@ -2647,7 +2647,7 @@ Indicateurs :
 
 - audience des offres numériques.
 
-###### ● Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
+- Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
 Indicateurs :
 

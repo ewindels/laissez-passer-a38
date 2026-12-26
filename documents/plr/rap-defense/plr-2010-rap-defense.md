@@ -1699,9 +1699,7 @@ Les projets financés par le programme 144 dans le cadre du plan de relance conc
 
 - à l’aéronautique de combat (11,2 M€ de paiements 2009-2010) ;
 
-- à l’électronique embarquée (27,8 M€ de paiements 2009-2010), navale (9,8 M€ de paiements 2009-2010), terrestre
-
-(6,2 M€ de paiements 2009-2010) et de défense (9,3 M€ de paiements 2009-2010) ;
+- à l’électronique embarquée (27,8 M€ de paiements 2009-2010), navale (9,8 M€ de paiements 2009-2010), terrestre (6,2 M€ de paiements 2009-2010) et de défense (9,3 M€ de paiements 2009-2010) ;
 
 - au démonstrateur de guerre des mines (11,7 M€ de paiements 2009-2010) ;
 
@@ -2319,9 +2317,7 @@ Les principales mesures de l’année 2010 sont :
 
 - le maintien à un haut niveau de performance du système d’information et de sécurité ;
 
-- les actions de formations spécifiques aux métiers de la direction de la protection et de la sécurité de la défense
-
-(DPSD) ;
+- les actions de formations spécifiques aux métiers de la direction de la protection et de la sécurité de la défense (DPSD) ;
 
 - les frais de missions, notamment le paiement en 2010 sur les crédits de la DPSD des frais de missions à l’étranger.
 
@@ -5830,9 +5826,7 @@ Ces mesures ont été mises en œuvre dans leur totalité par les services de so
 
 - la direction centrale du service de soutien de la flotte (DCSSF) ;
 
-- la structure intégrée du maintien en condition opérationnelle des matériels aéronautiques du ministère de la défense
-
-(SIMMAD).
+- la structure intégrée du maintien en condition opérationnelle des matériels aéronautiques du ministère de la défense (SIMMAD).
 
 <!-- p. 149 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 149 -->
@@ -7352,9 +7346,7 @@ La dotation en AE comportait 116,5 M€ d’AE pluriannuelles. La notification d
 
 Défense Aérienne) et de son environnement (23 M€). Le ministère de l’intérieur, de l’outre-mer et des collectivités territoriales n’étant raccordé à CHORUS qu’à compter du 1er juillet 2011, les dépenses de maintien en condition opérationnelle des hélicoptères de le Sécurité Civile et de la Gendarmerie ont été prises en charge par le P178 pour l’année 2010 (action 4 « Préparation des forces aériennes », opération budgétaire « autre soutien de l’activité aérienne »). Les principales commandes passées (engagements juridiques et commandes SIAé) concernent :
 
-- le MCO des avions Mirage 2000 (260,22 M€), le MCO des avions Mirage F1 (28,52 M€), le MCO des avions Rafale
-
-(233,38 M€ dont 113 M€ d’AE pluriannuelles), le MCO des avions Alphajet (37,32 M€) ;
+- le MCO des avions Mirage 2000 (260,22 M€), le MCO des avions Mirage F1 (28,52 M€), le MCO des avions Rafale (233,38 M€ dont 113 M€ d’AE pluriannuelles), le MCO des avions Alphajet (37,32 M€) ;
 
 - le MCO des avions ravitailleur K/C135 (58,13 M€), le MCO du système de détection et de commandement aéroporté (42,96 M€), le MCO des avions A310 (12,97 M€) ;
 
@@ -7705,9 +7697,7 @@ La sous-action 80 présente un écart global entre la consommation des AE et cel
 
 - OB "Fonctionnement courant" L’opération budgétaire « fonctionnement courant » comprend principalement les activités suivantes :
 
-- "Compensatrice SNCF" : La dépense globale constatée s’élève à 4,5 M€ et est globalement conforme à la prévision
-
-(4,4 M€).
+- "Compensatrice SNCF" : La dépense globale constatée s’élève à 4,5 M€ et est globalement conforme à la prévision (4,4 M€).
 
 - "Déplacement du personnel" : Ces dépenses (7,4M€) intègrent les frais engagés pour le personnel en mission (alimentation, hébergement). Elles sont légèrement supérieures à la prévision 2010 et à la consommation 2009 (+5 %).
 
@@ -12867,9 +12857,7 @@ En CP, la consommation supplémentaire de 0,57 M€ par rapport à la programmat
 
 - abandon de l’acquisition d’un nouveau système RADAR pour 0,15 M€ destiné à recevoir les flux d’information des agences de presse dans le cadre de la veille des dépêches (Agence France Presse, Reuters, Associated Press) ;
 
-- abandon des évolutions programmées en matière de maintenance évolutive du système de recueil de télévision
-
-(Société SAV) de l'ordre de 0,07 M€ ;
+- abandon des évolutions programmées en matière de maintenance évolutive du système de recueil de télévision (Société SAV) de l'ordre de 0,07 M€ ;
 
 - dépenses plus soutenues en matière d’abonnements aux agences de presse pour environ 0,12 M€ pour développer notamment le panorama de presse.
 
@@ -13033,9 +13021,7 @@ Quant au marché public spécifique de reclassement, dans les secteurs public et
 
 - les difficultés liées à la mise en place de Chorus qui n’ont pas permis au BOP APRH d’effectuer des dépenses sur cette OB. Ces dernières ont été effectuées sur l’OB formation et instruction ;
 
-- une consommation limitée sur les dépenses des prestations d’orientation et d’accompagnement direct vers l’emploi
-
-(0,13 M€) en raison de la faible demande de réorientation dans un contexte économique difficile. Une cinquantaine de personnels civils seulement ont demandé une réorientation alors qu'un grand nombre d'entre eux ont préféré une mobilité interne au ministère de la défense ou vers d'autres administrations par voie de mutation.
+- une consommation limitée sur les dépenses des prestations d’orientation et d’accompagnement direct vers l’emploi (0,13 M€) en raison de la faible demande de réorientation dans un contexte économique difficile. Une cinquantaine de personnels civils seulement ont demandé une réorientation alors qu'un grand nombre d'entre eux ont préféré une mobilité interne au ministère de la défense ou vers d'autres administrations par voie de mutation.
 
 - Formation et instruction L’écart constaté sur cette OB de 1,28 M€ résulte, principalement, d’une faible demande de la part des agents, de formations destinées à acquérir les connaissances indispensables pour s'adapter à un futur emploi au sein du ministère de la défense ou d'une autre administration. En gestion 2010, 314 actions de formation ont été financées pour une dépense s’élevant à 0,66 M€.
 
@@ -18864,9 +18850,7 @@ TLRA, CASA CN235 et DIRCM ;
 
 - assurer les évolutions des avions de transport de la gamme civile dont les appareils gouvernementaux notamment chargés du transport des plus hautes autorités de l’État ;
 
-- permettre de mener le combat avec les unités parachutistes à l’aide de l’ensemble de parachutage du combattant
-
-(EPC).
+- permettre de mener le combat avec les unités parachutistes à l’aide de l’ensemble de parachutage du combattant (EPC).
 
 Quatre missions lui sont associées : la participation à la projection des forces par voie aérienne, la participation au soutien logistique et au renforcement des forces pré positionnées, des forces de souveraineté et de maintien de l'ordre outre-mer, la participation à l'assistance immédiate aux opérations humanitaires et le transport médicalisé.
 
@@ -23201,9 +23185,7 @@ L’année 2010 a été caractérisée, pour un total de 29,2 M€ en AE et 24,9
 
 - au programme 212 pour la dotation en fonctionnement courant de l’établissement central de soutien (ECS) fusionné avec le service des moyens généraux dans le service parisien de soutien de l’administration centrale (SPAC), pour un montant de 1 M€ en AE et en CP ;
 
-- au programme 178 pour le soutien du centre DGA Maitrise de l’information (Bruz) par la base de défense pilote
-
-(BdDp) de Rennes, pour un montant de 3,1 M€ en AE et en CP.
+- au programme 178 pour le soutien du centre DGA Maitrise de l’information (Bruz) par la base de défense pilote (BdDp) de Rennes, pour un montant de 3,1 M€ en AE et en CP.
 
 ### OPÉRATION STRATÉGIQUE : ADM (AUTRES DÉPENSES DU MINISTÈRE) ET DÉPENSES HORS DOTATION BUDGETAIRES
 

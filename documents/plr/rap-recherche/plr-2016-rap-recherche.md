@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -7237,9 +7243,7 @@ N.B. les effectifs observés à une date donnée ne correspondent pas aux effect
 <!-- p. 186 -->
 <!-- entete-page: 186 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-- échelon 4……………………………….. 3 920 € – échelon 5………………………….……. 4 500 € – échelon 6…………………………….…. 4 773 € – échelon 7 …....................................... 5 545 €
-
-(*) Exonération des droits d’inscription et de sécurité sociale Pour l’année universitaire 2016-2017, les mises en paiement pour le dernier quadrimestre 2016 s’appuient sur un effectif de 690 236 boursiers constaté au 31 décembre 2016, et sur la fusion des échelons 0 et 0 bis. La ventilation s'effectue comme suit :
+- échelon 4……………………………….. 3 920 € – échelon 5………………………….……. 4 500 € – échelon 6…………………………….…. 4 773 € – échelon 7 …....................................... 5 545 € (*) Exonération des droits d’inscription et de sécurité sociale Pour l’année universitaire 2016-2017, les mises en paiement pour le dernier quadrimestre 2016 s’appuient sur un effectif de 690 236 boursiers constaté au 31 décembre 2016, et sur la fusion des échelons 0 et 0 bis. La ventilation s'effectue comme suit :
 
 - échelon 0bis= 209 139 boursiers ( 30,3 %) – échelon 1 = 102 910 boursiers (14,9 %) – échelon 2 = 53 806 boursiers ( 7,8 %) – échelon 3 = 53 689 boursiers ( 7,8 %) – échelon 4 = 50 618 boursiers ( 7,3 %) – échelon 5 = 92 385 boursiers (13,4 %) – échelon 6 = 82 661 boursiers (12,0 %) – échelon 7 = 45 028 boursiers (6,5 %)
 
@@ -7351,9 +7355,7 @@ Les dépenses totales effectuées au titre du CPER (fonds de concours compris), 
 
 - « Dépenses pour immobilisations corporelles de l’État » : 6,45 M€ en AE et 9,81 M€ en CP
 
-- « Transferts aux autres collectivités » : 1,16 M€ en CP –« Dotations en fonds propres » : 16,03 M€ en AE et 6,52 M€ en CP
-
-soit un total de 22,91 M€ en AE et 17,88 M€ en CP.
+- « Transferts aux autres collectivités » : 1,16 M€ en CP –« Dotations en fonds propres » : 16,03 M€ en AE et 6,52 M€ en CP soit un total de 22,91 M€ en AE et 17,88 M€ en CP.
 
 ### DÉPENSES D’INTERVENTION
 
@@ -7703,9 +7705,7 @@ Les transferts financent des aides spécifiques. Le dispositif est géré en com
 
 En complément de ces subventions, le réseau a bénéficié des crédits non budgétaires, gérés en comptes de classe 4 :
 
-- Ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche
-
-o Aide à la recherche du premier emploi - ARPE : 25,0 M€ o Bourses de Service Public – Emplois d’Avenir Professeur (BSP-EAP) : 8,6 M€, pour un budget prévisionnel de 5,6 M€.
+- Ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche o Aide à la recherche du premier emploi - ARPE : 25,0 M€ o Bourses de Service Public – Emplois d’Avenir Professeur (BSP-EAP) : 8,6 M€, pour un budget prévisionnel de 5,6 M€.
 
 - Ministère de la culture et de la communication : 34,3 M€ pour un budget prévisionnel de 27,9 M€
 
@@ -7999,15 +7999,15 @@ Les dépenses des aides indirectes comprennent les dépenses d’hébergement et
 
 L’écart entre la prévision (BI 2016 : 306,4€) et la réalisation s’élève à -19,1 M€. Les dépenses d’hébergement des CROUS se répartissent comme suit :
 
-### · Les locations et charges locatives des logements conventionnés : 145,2 M€.
+- Les locations et charges locatives des logements conventionnés : 145,2 M€.
 
 L’écart entre la prévision (BI 2016 : 152,7 M€) et la réalisation s’élève à -7,4 M€. Ces charges augmentent de 0,5 % par rapport à 2015, sur le même rythme que l’année précédente. Le poids des charges locatives est de 32,0 % dans le total des dépenses d’hébergement.
 
-### · L’énergie et les fluides :61,7 M€.
+- L’énergie et les fluides :61,7 M€.
 
 L’écart entre la prévision (BI 2016 : 74,3 M€) et l’écart avec la réalisation s’élève à -12,6 M€. Les dépenses de viabilisation sont en baisse de 6,6 % par rapport à 2015, malgré l’augmentation du parc des logements gérés. Si la mise en œuvre des contrats renégociés a eu un impact réel sur cette baisse des dépenses d’énergie, il faut cependant noter que la mise en œuvre du passage à la GBCP a amplifié le report de charges sur l’année suivante à la fois parce que la clôture a été anticipée et par l’application rigoureuse de la notion de « charges à payer » (cf. paragraphe introductif). Le poids des dépenses de viabilisation s’établit  ainsi à 13,7 % contre 14,9 % en 2015 et 16,0 % en 2014.
 
-### · L’entretien : 42,2 M€
+### L’entretien : 42,2 M€
 
 Les dépenses d’entretien augmentent quant à elles de 2,4 % par rapport à 2015. Cette augmentation est liée  au lancement de programmes pluriannuels de maintenance. Le solde, soit 38,2 M€, recouvre les charges de gestion courantes, les impôts et taxes, le remboursement des intérêts liés à l’emprunt, les dépenses diverses liées à l’exploitation des bâtiments, ainsi que les fonds de concours. Ce montant est conforme aux prévisions.
 
@@ -8022,15 +8022,15 @@ Pour l’hébergement, il résulte d’une comparaison entre l’ensemble des re
 
 L’écart entre la prévision (BI 2016 : 160,3 M€) et la réalisation s’élève à -14,1 M€. Les dépenses de restauration des CROUS exécutées en 2016 se répartissent comme suit :
 
-### · Les denrées et boissons :85,6 M€.
+- Les denrées et boissons :85,6 M€.
 
 L’écart entre la prévision (BP 2016 : 95,4 M€) et la réalisation s’élève à -9,8 M€. Après retraitement des cessions internes entre sites, la dépense réelle de ce poste s’élève à 81,5 M€ et est en baisse de 3,0 % par rapport à 2015. Ceci est la conséquence directe d’une baisse de l’activité d’une part et, d’autre part, de la mutualisation des achats alimentaires entre les CROUS (le ratio recettes des ventes de repas / dépenses de denrées et boissons est en augmentation de 1,9 %). Le poids des dépenses de denrées et boissons en 2016 est de 23,8 % contre 24,4 % en 2015.
 
-·     L’énergie et les fluides : 15,2 M€.
+- L’énergie et les fluides : 15,2 M€.
 
 L’écart entre la prévision (BI 2016 : 19,2 M€) et la réalisation s’élève à -4,0 M€. Ce poste de dépenses baisse de 7,0 % par rapport à 2015. Au même titre que pour le secteur de l’hébergement, si la mise en œuvre des contrats renégociés a un impact sur cette baisse des dépenses d’énergie, il faut cependant noter que la présentation en comptabilité budgétaire qui ne fait apparaître que les dépenses effectives de l’année amplifie fortement cette évolution, en reportant sur l’exercice 2017 les factures non parvenues avant la clôture anticipée des comptes.
 
-### · Les charges de gestion courante : 18,5 M€
+### Les charges de gestion courante : 18,5 M€
 
 Ces dépenses sont en augmentation de 0,5 M€ par rapport au niveau prévu. Le solde, soit 26,9 M€, recouvre les charges de remboursement d’emprunt, les impôts et taxes ainsi que les fonds de concours. Ce montant est conforme aux prévisions (26,8 M€).
 
@@ -9601,9 +9601,7 @@ Le montant des crédits votés en LFI 2016 à destination des opérateurs était
 
 Les crédits finalement versés aux opérateurs en 2016 au titre des dépenses de fonctionnement s’élèvent à 668,889 M€ en AE :
 
-- BRGM : 8,602 M€, – CEA : 1,279 M€, – CNRS :253,522 M€, – CIRAD : 19,199 M€, – IFREMER : 28,427 M€, – INED : 5,724 M€, – IPEV : 0,447 M€, – INRA : 131,718 M€, – INRIA :56,575 M€, – INSERM : 113,568 M€, – IRD : 41,330 M€, – IRSTEA : 8,493 M€,
-
-et 697,449 M€ en CP :
+- BRGM : 8,602 M€, – CEA : 1,279 M€, – CNRS :253,522 M€, – CIRAD : 19,199 M€, – IFREMER : 28,427 M€, – INED : 5,724 M€, – IPEV : 0,447 M€, – INRA : 131,718 M€, – INRIA :56,575 M€, – INSERM : 113,568 M€, – IRD : 41,330 M€, – IRSTEA : 8,493 M€, et 697,449 M€ en CP :
 
 - BRGM : 8,602 M€, – CEA : 1,279 M€, – CNRS :290,082 M€, – CIRAD : 19,199 M€, – IFREMER : 28,427 M€, – INED : 5,724 M€, – IPEV : 0,447 M€, – INRA : 131,718 M€, – INRIA :56,575 M€, – INSERM : 105,568 M€, – IRD : 41,330 M€, – IRSTEA : 8,493 M€.
 
@@ -9665,9 +9663,7 @@ Le montant des crédits votés en LFI 2016 à destination des opérateurs était
 
 - CNRS : 528,261 M€, – INSERM : 479,935 M€, – CEA : 100,582 M€, – GENOPOLE : 3,000 M€. Les crédits finalement versés aux opérateurs en 2016 au titre des dépenses de fonctionnement s’élèvent à 1 111,600 M€ en AE :
 
-- CNRS : 528,261 M€, – INSERM : 479,935 M€, – CEA : 100,582 M€, – GENOPOLE : 2,822 M€,
-
-et 1 096,267 M€ en CP :
+- CNRS : 528,261 M€, – INSERM : 479,935 M€, – CEA : 100,582 M€, – GENOPOLE : 2,822 M€, et 1 096,267 M€ en CP :
 
 - CNRS : 512,928 M€, – INSERM : 479,935 M€, – CEA : 100,582 M€, – GENOPOLE : 2,822 M€,
 
@@ -9827,9 +9823,7 @@ Le montant des crédits votés à destination des organisations internationales 
 
 - CERN : 148,068 M€, – ITER : 89,870 M€.
 
-- TGIR ESRF : 25, 111 M€ – TGIR ILL : 30, 735 M€
-
-et 307,818 M€ en CP :
+- TGIR ESRF : 25, 111 M€ – TGIR ILL : 30, 735 M€ et 307,818 M€ en CP :
 
 - CERN : 148,068 M€, – ITER : 89,870 M€.
 
@@ -12726,13 +12720,13 @@ Leur taux de consommation s’élève à 79,26 % et cette sous exécution s’ex
 
 Les crédits de paiement sont répartis ainsi :
 
-·         127,30 M€ de masse salariale limitative
+- 127,30 M€ de masse salariale limitative
 
-·         37,01 M€ de masse salariale non limitative
+- 37,01 M€ de masse salariale non limitative
 
-·         53,26 M€ en fonctionnement et investissement non programmé
+- 53,26 M€ en fonctionnement et investissement non programmé
 
-·         9,34 M€ au titre des opérations d’investissement programmé
+- 9,34 M€ au titre des opérations d’investissement programmé
 
 Le taux global de consommation des crédits de paiement s’élève à 98 % en comparaison du budget initial.
 
@@ -16422,7 +16416,7 @@ La subvention pour charges de service public s’élève à 163,9 M€ (163 912 
 
 La contribution acquittée par les exploitants d’INB a quant à elle été maintenue, par rapport à l’exercice 2015, à hauteur de 62,5 M€. Ces moyens contribuent, à hauteur de 42,7 M€, au financement des activités d’appui technique que l’IRSN apporte à l’ASN, en complément du financement relevant de l’axe « Appui à l’Autorité de sûreté nucléaire (ASN) », et, à hauteur de 19,8 M€, au financement des actions  d’études et recherche en soutien à l’expertise, en complément des moyens portés par l’axe « Recherche et missions de service public ».
 
-### – Recherche et missions de service public (104,3 M€)
+### Recherche et missions de service public (104,3 M€)
 
 Les programmes de recherche mis en œuvre par l’IRSN visent principalement la réduction de la sensibilité des installations et activités mettant en œuvre des rayonnements ionisants aux différents risques pouvant les affecter, la compréhension des phénomènes qui peuvent être à l’origine d’accidents majeurs, l’amélioration de l’efficacité des parades envisageables, le développement des connaissances qui sous-tendent le cadre des actions de protection, et la mise au point des techniques et outils opérationnels dont l’institut a besoin pour remplir ses missions (métrologie des rayonnements ionisants, bases de données, outils de calcul et de modélisation,…).
 
@@ -16472,7 +16466,7 @@ L’IRSN participe, au titre de ses missions, à la veille permanente en matièr
 
 - le constat radiologique minier du bassin versant de la Dordogne, travail mené dans le cadre d’une démarche pluraliste.
 
-### – Appui aux pouvoirs publics (3,5 M€)
+### Appui aux pouvoirs publics (3,5 M€)
 
 Dans le cadre de l’appui qu’il apporte aux pouvoirs publics, et au-delà des actions pluriannuelles dans les domaines de la surveillance des travailleurs exposés aux rayonnements ionisants, de la surveillance des denrées alimentaires ou bien encore du suivi des anciens sites miniers d’Uranium, l’IRSN a largement contribué en 2016 aux travaux de transposition de la Directive européenne 2013/59 du 5 décembre 2013 fixant les normes de base relatives à la protection sanitaire contre les dangers résultant de l'exposition aux rayonnements ionisants. L’IRSN a également participé à l’exercice majeur SECNUC 2016, organisé par le Secrétariat Général de la Défense et de la Sécurité Nationale (SGDSN) et simulant un accident nucléaire sur le site Areva de La Hague, impliquant les échelons ministériels. Pour l’Institut, l’enjeu était de tester la pertinence de son positionnement au sein de l’organisation du plan national de réponse à une crise nucléaire ou radiologique majeure : au sein de la cellule interministérielle de crise (CIC), au niveau national en qualité d’expert auprès de l’ensemble des pouvoirs publics (à travers l’expertise fournie par son centre de crise) et au niveau local (préfectures de département et de zone).
 
@@ -16480,7 +16474,7 @@ Par ailleurs, dans le cadre des travaux engagés depuis 2012 dans le domaine de 
 
 Dans le domaine environnemental et à la demande de la Direction Générale de la Prévention des Risques, l’IRSN a réalisé une expertise portant sur l’étude de l’impact radiologique, du stockage de résidus de traitement de bauxite situé à Mange-Garri près de Gardanne (Bouches-du-Rhône).
 
-### – Appui à l’Autorité de sûreté nucléaire (ASN) (36,4 M€)
+### Appui à l’Autorité de sûreté nucléaire (ASN) (36,4 M€)
 
 Les activités menées par l’IRSN dans le cadre de l’appui technique qu’il apporte à l’ASN concernent la sûreté et la radioprotection des réacteurs (les 58 réacteurs de puissance en fonctionnement, les réacteurs d’expérimentation et ceux en phase de construction, dont le réacteur EPR de Flamanville), des usines du cycle du combustible, des laboratoires et installations de recherche, des opérations de démantèlement et de gestion des déchets radioactifs. Ces activités d’appui à l’ASN couvrent également les domaines de la radioprotection de l’homme et de l’environnement ainsi que la gestion des situations d’urgence radiologique ou nucléaire et post accidentelles.
 
@@ -16519,7 +16513,7 @@ Dans le domaine de la radioprotection de l’homme et de l’environnement, il c
 
 Enfin l’IRSN a réalisé et adressé à l’ASN en 2016 son cinquième bilan portant sur l’analyse des données dosimétriques transmises par les professionnels de l’imagerie médicale pour les années 2013 à 2015, en application de la réglementation relative aux niveaux de référence diagnostique (NRD).
 
-### – Sûreté nucléaire et radioprotection des activités de défense, contrôle des matières nucléaires, protection contre la malveillance (19,7 M€)
+- Sûreté nucléaire et radioprotection des activités de défense, contrôle des matières nucléaires, protection contre la malveillance (19,7 M€)
 
 L’IRSN fournit un appui technique au délégué à la sûreté nucléaire et à la radioprotection pour les activités et installations intéressant la défense (DSND), au haut fonctionnaire de défense et de sécurité du MEEM, au haut fonctionnaire de défense et de sécurité du ministère chargé de l’industrie, ainsi qu’au Comité technique Euratom.
 

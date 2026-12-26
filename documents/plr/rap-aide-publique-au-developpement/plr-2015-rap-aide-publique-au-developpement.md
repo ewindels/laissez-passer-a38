@@ -2423,7 +2423,9 @@ PASSAGE DU PLF À LA LFI
 
 Deux amendements sont intervenus lors du vote de la loi de finances 2015 : une majoration de 1 631 900 € au titre des réserves parlementaires et une augmentation de 13 540 770 € correspondant à la volonté du législateur de transférer des crédits du programme 110 au programme 209 résultant des mouvements suivants :
 
-– un transfert de 35 M€ en AE = CP du programme 110 au programme 209 a été adopté en première lecture ; – une minoration de 15 M€ de l'amendement initial a été adoptée en deuxième lecture, portant le transfert du programme 110 à 20 M€ en AE = CP ; – une minoration complémentaire de 6 459 230 € en AE = CP sur le programme.
+- un transfert de 35 M€ en AE = CP du programme 110 au programme 209 a été adopté en première lecture ;
+- une minoration de 15 M€ de l'amendement initial a été adoptée en deuxième lecture, portant le transfert du programme 110 à 20 M€ en AE = CP ;
+- une minoration complémentaire de 6 459 230 € en AE = CP sur le programme.
 
 <!-- p. 71 -->
 <!-- entete-page: PLR 2015 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 71 -->
@@ -2926,9 +2928,7 @@ Le montant moyen des subventions accordées sur le programme 209 est de 215 588 
 
 Les subventions bénéficient notamment à
 
-- Canal France International (10 282 518 €), - France Volontaires (10 145 000 €),
-
-ainsi qu’à des partenariats :
+- Canal France International (10 282 518 €), - France Volontaires (10 145 000 €), ainsi qu’à des partenariats :
 
 - en matière de droits de l’Homme et de développement, - dans le domaine du co-développement et des actions de développement liées à l’eau, la santé, le genre, la criminalité organisée et l’urgence humanitaire.
 
@@ -3592,7 +3592,7 @@ En novembre 2014, la Mission de stabilisation (MS) a été établie au sein du C
 
 Pour sa première année de fonctionnement, la Mission de stabilisation a été dotée initialement d’une enveloppe propre de 2,5 M€ (Fonds de stabilisation – FS) hébergée par le fonds d’urgence humanitaire. Elle a mobilisé des ressources supplémentaires en cours d’année :
 
-– 0,6 M€ du fonds d’appui aux minorités au Moyen-Orient de 3 M€ financé sur les crédits sortie de crise, – 0,3 M€ qui était un reliquat d’un projet Libye chez Expertise France suspendu depuis 2012, – 1 M€ de crédits issus de la lutte contre le virus Ebola a été effectuée au titre d'actions mises en œuvre en Guinée. Le montant total des engagements de la Mission de Stabilisation s’élève à 3 923 533€.
+- 0,6 M€ du fonds d’appui aux minorités au Moyen-Orient de 3 M€ financé sur les crédits sortie de crise, – 0,3 M€ qui était un reliquat d’un projet Libye chez Expertise France suspendu depuis 2012, – 1 M€ de crédits issus de la lutte contre le virus Ebola a été effectuée au titre d'actions mises en œuvre en Guinée. Le montant total des engagements de la Mission de Stabilisation s’élève à 3 923 533€.
 
 En Afrique, l’intervention de la MS s’est concentrée en République Centrafricaine (32 % du total du FS) en appui au processus électoral, au redémarrage des administrations et à la réconciliation. La MS a également accompagné le processus de paix au Mali (12 %), soutenu la transition au Burkina Faso en appuyant la tenue d’élections (11 %), tandis qu’un programme de relèvement post-Ebola s’étalant sur 2015-2016 et ciblant le renforcement des institutions et des médias a été mis sur pied en Guinée sur les reliquats des crédits interministériels Ebola (53 % mis en œuvre en 2015).
 

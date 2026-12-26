@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2016 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2016 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -4702,9 +4708,7 @@ Le calcul est réalisé par l’ANMV (Agence nationale du médicament vétérina
 
 Mode de calcul de l’indicateur :
 
-- Numérateur : poids vif des animaux effectivement traités avec un ou plusieurs antibiotiques dits d’importance critique (famille des céphalosporines de
-
-troisième et quatrième générations et des fluoroquinolones) ;
+- Numérateur : poids vif des animaux effectivement traités avec un ou plusieurs antibiotiques dits d’importance critique (famille des céphalosporines de troisième et quatrième générations et des fluoroquinolones) ;
 
 - Dénominateur : poids total de la population animale concernée.
 
@@ -4824,13 +4828,9 @@ Applications ministérielles RESYTAL (système d’information de la direction g
 
 Mode de calcul de l’indicateur :
 
-- Numérateur : nombre d’interventions en établissements bénéficiant d’un agrément sanitaire avec un rapport d’inspection validé dont la note globale
+- Numérateur : nombre d’interventions en établissements bénéficiant d’un agrément sanitaire avec un rapport d’inspection validé dont la note globale est D pour lesquelles une suite est enregistrée ;
 
-est D pour lesquelles une suite est enregistrée ;
-
-- Dénominateur : nombre d’interventions en établissements bénéficiant d’un agrément sanitaire avec un rapport d’inspection validé dont la note globale
-
-est D.
+- Dénominateur : nombre d’interventions en établissements bénéficiant d’un agrément sanitaire avec un rapport d’inspection validé dont la note globale est D.
 
 Taux de prélèvements de végétaux révélant une non-conformité
 
@@ -4838,9 +4838,7 @@ Source des données : Application ministérielle GEUDI (système d’information
 
 Mode de calcul de l’indicateur :
 
-- Numérateur : nombre de prélèvements de végétaux révélant une non-conformité au regard de la limite maximale de résidus (LMR) ou au regard de
-
-l'utilisation d'un produit phytopharmaceutique non autorisé sur la culture concernée ;
+- Numérateur : nombre de prélèvements de végétaux révélant une non-conformité au regard de la limite maximale de résidus (LMR) ou au regard de l'utilisation d'un produit phytopharmaceutique non autorisé sur la culture concernée ;
 
 - Dénominateur : nombre de prélèvements de végétaux effectués.
 
@@ -4901,9 +4899,7 @@ Application ministérielle SIGAL (système d’information de la direction gén�
 
 Mode de calcul de l’indicateur :
 
-- Numérateur : nombre d'arrêtés préfectoraux de mise sous surveillance (APMS) en cas de suspicion de maladies animales pris dans l’année N et
-
-levés dans le délai préconisé ;
+- Numérateur : nombre d'arrêtés préfectoraux de mise sous surveillance (APMS) en cas de suspicion de maladies animales pris dans l’année N et levés dans le délai préconisé ;
 
 - Dénominateur : nombre d'APMS de suspicion pris dans l’année N.
 

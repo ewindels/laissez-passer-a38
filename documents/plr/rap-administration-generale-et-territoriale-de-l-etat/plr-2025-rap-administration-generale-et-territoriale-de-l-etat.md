@@ -595,7 +595,7 @@ La stratégie du responsable de programme s’est attachée tout au long de l’
 
 Par ailleurs, le responsable de programme a maintenu un haut niveau de renforts au profit du réseau : c’est ainsi 1200 ETPT renforts qui ont délégués en début d’année. Une attention particulière a été dans ce cadre portée aux services étrangers (190 ETPT) et aux centres d’expertise et de ressources titres CERT (274 ETPT). En cours de gestion, des renforts supplémentaires ont été alloués à ces services à hauteur de 40 ETPT en mai et de 50 ETPT en septembre, les besoins en renfort dans ces services restant structurellement très élevés.
 
-##### • Renforcer les investissements dans l’immobilier de l’ATE tout en diminuant les dépenses de fonctionnement
+- Renforcer les investissements dans l’immobilier de l’ATE tout en diminuant les dépenses de fonctionnement
 
 Le responsable de programme a rehaussé ses investissements dans l’immobilier à hauteur de 24 M€, dans un triple objectif : améliorer les conditions de travail des agents et d’accueil des usagers, réaliser des économies d’énergie pour respecter le décret dit « tertiaire » et rationaliser les surfaces pour respecter la circulaire de la Première ministre du 8 février 2023 sur la nouvelle doctrine d’occupation des immeubles tertiaires de l’État. Ces orientations ont ainsi permis de dégager des économies substantielles qui ont été réinvesties au profit du réseau : 8 M€ sur les fluides/énergies et 10 M€ sur les loyers par rapport à 2023.
 
@@ -2637,11 +2637,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 381 635 106 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4451,11 +4447,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 14 261 080 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6329,11 +6321,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 878 540 410 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

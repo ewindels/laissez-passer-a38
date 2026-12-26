@@ -2023,11 +2023,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 78 069 692 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4541,25 +4537,25 @@ Les bourses du gouvernement français (BGF) attribuées par le réseau de coopé
 
 A ces crédits s’ajoutent :
 
-· 3 407 000 € au titre de la subvention à l’Université franco-allemande (UFA), permettant pour l’essentiel de financer son programme d’aides à la mobilité d’étudiants ainsi que d’échanges de chercheurs ;
+- 3 407 000 € au titre de la subvention à l’Université franco-allemande (UFA), permettant pour l’essentiel de financer son programme d’aides à la mobilité d’étudiants ainsi que d’échanges de chercheurs ;
 
-· 4 549 096 € de bourses mises en œuvre par l’AEFE dans le cadre du programme Excellence Major, destiné aux meilleurs élèves étrangers diplômés du bac français dans les établissements français à l’étranger ;
+- 4 549 096 € de bourses mises en œuvre par l’AEFE dans le cadre du programme Excellence Major, destiné aux meilleurs élèves étrangers diplômés du bac français dans les établissements français à l’étranger ;
 
-· 2 827 934 € de bourses dans le cadre du programme « Make our planet great again » (MOPGA) ;
+- 2 827 934 € de bourses dans le cadre du programme « Make our planet great again » (MOPGA) ;
 
-· 1,8 M€ de cofinancements de bourses mises en œuvre directement par les postes à l’étranger, parmi lesquels peuvent être cités :
+- 1,8 M€ de cofinancements de bourses mises en œuvre directement par les postes à l’étranger, parmi lesquels peuvent être cités :
 
-· le programme Chateaubriand aux États-Unis (265 K€) ;
+- le programme Chateaubriand aux États-Unis (265 K€) ;
 
-· le programme de bourses Raman-Charpak en Inde (140 K€) : cofinancé avec le Department of Science and Technology du gouvernement Indien, ce programme permet aux doctorants indiens d’exercer leurs travaux de recherche en France, et réciproquement ;
+- le programme de bourses Raman-Charpak en Inde (140 K€) : cofinancé avec le Department of Science and Technology du gouvernement Indien, ce programme permet aux doctorants indiens d’exercer leurs travaux de recherche en France, et réciproquement ;
 
-· les programmes FITEC, mis en œuvre avec le Brésil et l’Argentine (315 K€ environ), qui soutiennent les projets de coopération entre les établissements d’enseignement supérieur français et brésilien, argentin ou mexicain, dans le domaine de la formation des ingénieurs, à travers notamment des programmes d’échanges d’étudiants et d’enseignants.
+- les programmes FITEC, mis en œuvre avec le Brésil et l’Argentine (315 K€ environ), qui soutiennent les projets de coopération entre les établissements d’enseignement supérieur français et brésilien, argentin ou mexicain, dans le domaine de la formation des ingénieurs, à travers notamment des programmes d’échanges d’étudiants et d’enseignants.
 
-· 767 104 € au titre du programme de bourses franco-algérien PROFAS B+ (300 boursiers algériens soutenus depuis 2014) ;
+- 767 104 € au titre du programme de bourses franco-algérien PROFAS B+ (300 boursiers algériens soutenus depuis 2014) ;
 
-· 420 000 € de bourses attribuées par la commission franco-américaine « Fulbright » (22 000 lauréats financés depuis 1948);
+- 420 000 € de bourses attribuées par la commission franco-américaine « Fulbright » (22 000 lauréats financés depuis 1948);
 
-· 0,4 M€ de bourses liées à d’autres programmes spécifiques, dont plusieurs programmes de formation au patrimoine (230 000 €).
+- 0,4 M€ de bourses liées à d’autres programmes spécifiques, dont plusieurs programmes de formation au patrimoine (230 000 €).
 
 En 2019, les 10 854 bourses du gouvernement français se répartissent comme suit :
 
@@ -4954,11 +4950,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7713,11 +7705,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 55 124 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8756,11 +8744,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 110 506 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

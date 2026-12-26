@@ -1609,36 +1609,22 @@ La finalité de ce programme est d’améliorer les conditions de vie des popula
 
 \1. promouvoir un habitat décent, adapté et sûr pour les populations ultramarines, et notamment les plus modestes d’entre elles, par des mesures spécifiques en faveur de la construction et de l’amélioration de logements et par une action forte en vue de l’éradication de l’insalubrité de l’habitat, 2. mettre en place une participation additionnelle aux financements réalisés par les acteurs publics en matière d’infrastructures et d’aménagement des collectivités ultramarines, 3. contribuer à assurer la continuité territoriale entre les collectivités et la métropole ainsi que les liaisons régionales entre les collectivités d’une même zone géographique et les dessertes intérieures aux collectivités d’outre-mer, notamment pour celles qui ont une dimension archipélagique, 4. contribuer à offrir aux populations d’outre-mer une protection sociale adaptée et à améliorer leur état de santé, 5. faciliter le développement de l’éducation et de la recherche, du sport et des actions de jeunesse outre-mer et le rayonnement de la culture ultramarine, 6. favoriser le développement des collectivités locales outre-mer, dans le cadre de leurs spécificités, afin de compenser leurs handicaps structurels et pourvoir à des dépenses de secours en cas de graves crises et de catastrophes naturelles, 7. faciliter l’insertion des départements d’outre-mer, de Mayotte et de Saint-Pierre-et-Miquelon dans leur environnement régional en favorisant notamment les échanges avec les États qui les environnent. Ce programme s’inscrit dans la réalité géographique et économique des collectivités territoriales d’outre-mer, différente de celle des régions métropolitaines en raison notamment de leur isolement, de leur éloignement et de leur dimension réduite. Ces particularités territoriales, associées à une croissance démographique forte, génèrent un certain nombre de déséquilibres qu’il convient de réduire. Ainsi, par exemple, l’offre de logements demeure-t-elle insuffisante au regard de besoins croissants, cependant que les mesures en faveur de la continuité territoriale répondent à une attente politique et sociale très forte des populations. De même, l’éloignement représente un handicap structurel, qui peut restreindre l’accès aux services publics, aux échanges éducatifs, sportifs et culturels. Ce programme, dont le responsable est le délégué général à l’outre-mer, est géré au travers de 11 budgets opérationnels de programme (BOP) dont 1 BOP central et 10 BOP territoriaux. Le présent programme se décline en sept actions :
 
-- Action n°01 : Logement. Cette action vise à accroître qualitativement et quantitativement l’offre de logements
+- Action n°01 : Logement. Cette action vise à accroître qualitativement et quantitativement l’offre de logements sociaux, à accompagner les politiques d’aménagement et de rénovation urbains, à résorber l’habitat insalubre et à améliorer la sécurité du parc social antillais à l’égard du risque sismique.
 
-sociaux, à accompagner les politiques d’aménagement et de rénovation urbains, à résorber l’habitat insalubre et à améliorer la sécurité du parc social antillais à l’égard du risque sismique.
+- Action n°02 : Aménagement du territoire. Elle inclut les mesures relatives à l’animation et au suivi des contrats de projet et conventions de développement, ainsi que la participation à l’ensemble des financements des acteurs publics en matière d’infrastructures et d’aménagement.
 
-- Action n°02 : Aménagement du territoire. Elle inclut les mesures relatives à l’animation et au suivi des contrats de
+- Action n°03 : Continuité territoriale. Elle regroupe des mesures relatives au désenclavement avec la métropole, aux liaisons entre les collectivités d’une même zone géographique et aux dessertes internes à une même collectivité.
 
-projet et conventions de développement, ainsi que la participation à l’ensemble des financements des acteurs publics en matière d’infrastructures et d’aménagement.
-
-- Action n°03 : Continuité territoriale. Elle regroupe des mesures relatives au désenclavement avec la métropole,
-
-aux liaisons entre les collectivités d’une même zone géographique et aux dessertes internes à une même collectivité.
-
-- Action n°04 : Sanitaire, social, culture, jeunesse et sports. Elle met en œuvre des dispositifs de prévention et
-
-d’éducation en matière sanitaire et sociale, ainsi que d’aides aux personnes âgées et aux associations intervenant dans ces domaines. Le financement des services de santé dans les collectivités d’outre-mer concerne principalement l’agence de santé des îles Wallis-et-Futuna. En matière de protection sociale, l’action vise notamment à assurer un dispositif d’accès aux soins pour les plus démunis à Mayotte. Elle regroupe également les interventions en faveur de la jeunesse, de l’éducation, de la culture et du sport.
+- Action n°04 : Sanitaire, social, culture, jeunesse et sports. Elle met en œuvre des dispositifs de prévention et d’éducation en matière sanitaire et sociale, ainsi que d’aides aux personnes âgées et aux associations intervenant dans ces domaines. Le financement des services de santé dans les collectivités d’outre-mer concerne principalement l’agence de santé des îles Wallis-et-Futuna. En matière de protection sociale, l’action vise notamment à assurer un dispositif d’accès aux soins pour les plus démunis à Mayotte. Elle regroupe également les interventions en faveur de la jeunesse, de l’éducation, de la culture et du sport.
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 123 Conditions de vie outre-mer 61 -->
 
-- Action n°06 : Collectivités territoriales. Elle comporte diverses mesures d'accompagnement financier et de
+- Action n°06 : Collectivités territoriales. Elle comporte diverses mesures d'accompagnement financier et de dotations au profit des collectivités territoriales d'outre-mer. Elle pourvoit également à des mesures de secours et d'indemnisation au profit des populations, des entreprises et des infrastructures victimes de catastrophes naturelles.
 
-dotations au profit des collectivités territoriales d'outre-mer. Elle pourvoit également à des mesures de secours et d'indemnisation au profit des populations, des entreprises et des infrastructures victimes de catastrophes naturelles.
+- Action n°07 : Insertion économique et coopération régionales. Elle permet la mise en place de contreparties de l'État au financement des actions de coopération territoriale, dans le cadre de l'objectif « coopération territoriale européenne » des fonds structurels, encourage les dispositions permettant aux régions et collectivités d'outre-mer de mieux s'insérer, au plan économique, dans leur espace régional, par des actions conjointes avec les pays de leur zone géographique, et alimente les fonds de coopération régionale.
 
-- Action n°07 : Insertion économique et coopération régionales. Elle permet la mise en place de contreparties de
-
-l'État au financement des actions de coopération territoriale, dans le cadre de l'objectif « coopération territoriale européenne » des fonds structurels, encourage les dispositions permettant aux régions et collectivités d'outre-mer de mieux s'insérer, au plan économique, dans leur espace régional, par des actions conjointes avec les pays de leur zone géographique, et alimente les fonds de coopération régionale.
-
-- Action n°08 : Fonds exceptionnel d’investissement. Créé par la loi pour le développement économique des outre-
-
-mer (LODEOM) du 27 mai 2009, ce fonds vise à permettre la réalisation d’équipements structurants non prévus dans le cadre des contrats de projets et de développement, en vue de favoriser le développement des outre-mer, dans le cadre d’un partenariat financier avec les collectivités territoriales. RÉCAPITULATION DES ACTIONS
+- Action n°08 : Fonds exceptionnel d’investissement. Créé par la loi pour le développement économique des outre- mer (LODEOM) du 27 mai 2009, ce fonds vise à permettre la réalisation d’équipements structurants non prévus dans le cadre des contrats de projets et de développement, en vue de favoriser le développement des outre-mer, dans le cadre d’un partenariat financier avec les collectivités territoriales. RÉCAPITULATION DES ACTIONS
 
 ACTION n° 01 : Logement
 
@@ -1771,9 +1757,7 @@ Cette activité doit permettre :
 
 - l'organisation de manifestations nationales ou la participation à des événements internationaux ;
 
-- l’aide à la création ultramarine et à sa diffusion, notamment à travers les aides du centre national du cinéma
-
-(CNC) pour la réalisation de documentaires sur l’outre-mer et des fonds d’échanges culturels ;
+- l’aide à la création ultramarine et à sa diffusion, notamment à travers les aides du centre national du cinéma (CNC) pour la réalisation de documentaires sur l’outre-mer et des fonds d’échanges culturels ;
 
 - un soutien à des associations culturelles ultramarines de métropole, notamment au moyen de subventions. Promotion de la jeunesse et du sport
 
@@ -2489,13 +2473,9 @@ La contribution de l’État a été décidée par la loi n° 94-99 du 5 janvier
 
 L’aide à la reconversion de l’économie polynésienne comprend deux dispositifs :
 
-- le versement au territoire de la Polynésie française (pour un montant de 31 050 000€ en AE et en CP) ainsi qu’aux
+- le versement au territoire de la Polynésie française (pour un montant de 31 050 000€ en AE et en CP) ainsi qu’aux opérateurs (6 120 000€ en CP uniquement) des reliquats de subventions au titre de l’ex-fonds pour la reconversion de l’économie de la Polynésie française – FREPF – selon les engagements pris au titre de la convention de 1996, qui doit s’achever au 31 décembre 2010 ;
 
-opérateurs (6 120 000€ en CP uniquement) des reliquats de subventions au titre de l’ex-fonds pour la reconversion de l’économie de la Polynésie française – FREPF – selon les engagements pris au titre de la convention de 1996, qui doit s’achever au 31 décembre 2010 ;
-
-- la dotation globale de développement économique (DGDE), versée au territoire de la Polynésie française en
-
-application de la convention pour le renforcement de l’autonomie économique de la Polynésie française signée le 4 octobre 2002, qui prévoit le versement de 150 920 000 € annuellement et sans limitation de durée. Cette dotation comprend trois composantes : les recettes fiscales et douanières (40 M€ environ), la DGDE – fonctionnement (20% de la part DGDE stricto sensu) et la DGDE – investissement (80% de la part DGDE stricto sensu).
+- la dotation globale de développement économique (DGDE), versée au territoire de la Polynésie française en application de la convention pour le renforcement de l’autonomie économique de la Polynésie française signée le 4 octobre 2002, qui prévoit le versement de 150 920 000 € annuellement et sans limitation de durée. Cette dotation comprend trois composantes : les recettes fiscales et douanières (40 M€ environ), la DGDE – fonctionnement (20% de la part DGDE stricto sensu) et la DGDE – investissement (80% de la part DGDE stricto sensu).
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2010 -->

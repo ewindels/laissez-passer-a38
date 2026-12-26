@@ -1754,7 +1754,7 @@ Le parcours personnalisé d’intégration républicaine dont le contrat d’int
 
 Les mesures suivantes ont été prises :
 
-● Renforcement des prestations dispensées dans le cadre du contrat d’intégration républicaine :
+- Renforcement des prestations dispensées dans le cadre du contrat d’intégration républicaine :
 
 - doublement du nombre d’heures de formation en français pour permettre aux primo-arrivants d’atteindre un niveau qui leur donne les moyens de leur autonomie sociale ; mise en place d’un module spécifique de 600 heures dédié aux signataires non lecteurs, non scripteurs ;
 
@@ -1765,7 +1765,7 @@ Les mesures suivantes ont été prises :
 
 - meilleure prise en compte de la dimension insertion professionnelle dès le stade du CIR et instauration d’un entretien en fin de contrat permettant notamment une orientation vers l’acteur pertinent au sein du service public de l’emploi ;
 
-● Développement de moyens accrus aux territoires dans le cadre du constat du caractère essentiellement local des facteurs de l’intégration professionnelle en vue :
+- Développement de moyens accrus aux territoires dans le cadre du constat du caractère essentiellement local des facteurs de l’intégration professionnelle en vue :
 
 - de la mise en place d’actions visant l’insertion professionnelle (formation de langue à visée professionnelle, actions d’accompagnement pour lever les freins à cette insertion) au niveau des bassins d’emploi en fonction des métiers en tensions ;
 

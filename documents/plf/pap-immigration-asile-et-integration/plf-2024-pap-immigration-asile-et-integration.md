@@ -1442,13 +1442,13 @@ Le parc de CPH comptera 11 418 places en 2024.
 
 En complément des centres provisoires d’hébergement, répartis sur tout le territoire, sont financés des dispositifs d’hébergement spécifiques ayant pour objectif de contribuer à la fluidité du dispositif national d’accueil (DNA) dans des régions en tension, principalement en Île-de-France, en favorisant les sorties des bénéficiaires d’une protection internationale des centres d’accueil pour demandeurs d’asile (CADA) et des centres provisoires d’hébergement (CPH) :
 
-— le dispositif provisoire d’hébergement des réfugiés statutaires (DPHRS) à Paris en 2003. Ce dispositif permet l’accompagnement vers l’autonomie des ménages de réfugiés, non francophones et en difficulté sociale et contribue ainsi de manière significative à la fluidité globale du dispositif d’hébergement ;
+- le dispositif provisoire d’hébergement des réfugiés statutaires (DPHRS) à Paris en 2003. Ce dispositif permet l’accompagnement vers l’autonomie des ménages de réfugiés, non francophones et en difficulté sociale et contribue ainsi de manière significative à la fluidité globale du dispositif d’hébergement ;
 
-— le dispositif d’accueil, d’hébergement et d’accompagnement des réfugiés (DAHAR) dans les Yvelines et en Seine-et-Marne. Ce dispositif initié en 2019 a pour finalité de favoriser le parcours d’inclusion sociale et d’intégration des bénéficiaires d’une protection internationale n’ayant pas acquis de stabilité en matière d’hébergement ;
+- le dispositif d’accueil, d’hébergement et d’accompagnement des réfugiés (DAHAR) dans les Yvelines et en Seine-et-Marne. Ce dispositif initié en 2019 a pour finalité de favoriser le parcours d’inclusion sociale et d’intégration des bénéficiaires d’une protection internationale n’ayant pas acquis de stabilité en matière d’hébergement ;
 
-— le centre d’accueil et d’insertion des réfugiés (CAIR) à Paris. Ce centre de 200 places, créé en 2019, prend en charge des bénéficiaires de la protection internationale qui sont insérés professionnellement ou en voie de l’être mais qui sont sans solution d’hébergement. Ce centre permet, en particulier, de favoriser l’accès de ce public à des dispositifs d’intermédiation locative et au logement.
+- le centre d’accueil et d’insertion des réfugiés (CAIR) à Paris. Ce centre de 200 places, créé en 2019, prend en charge des bénéficiaires de la protection internationale qui sont insérés professionnellement ou en voie de l’être mais qui sont sans solution d’hébergement. Ce centre permet, en particulier, de favoriser l’accès de ce public à des dispositifs d’intermédiation locative et au logement.
 
-— le dispositif d’hébergement et d’accompagnement transitoire géré par Solidarité Mayotte à Mayotte. Ce centre de 20 places a été créé en 2019 à destination des réfugiés et des protégés subsidiaires les plus vulnérables afin de les accompagner dans leur autonomie.
+- le dispositif d’hébergement et d’accompagnement transitoire géré par Solidarité Mayotte à Mayotte. Ce centre de 20 places a été créé en 2019 à destination des réfugiés et des protégés subsidiaires les plus vulnérables afin de les accompagner dans leur autonomie.
 
 Cette enveloppe contribue également à la prise en charge d’une structure d’hébergement spécialisée dans l’accueil de publics LGBTI dans les Pays-de-la Loire.
 
@@ -1714,7 +1714,7 @@ Ainsi, une mission numérique (MiNum) est directement rattachée au directeur g�
 
 La DGEF finance trois grands programmes numériques : administration numérique des étrangers en France (ANEF), France Visas et la partie SI du programme pour une frontière sécurisée et fluide (PFSF), ainsi que les applications historiques des périmètres « étranger » (visa, séjour, éloignement, accès à la nationalité) et les bases biométriques qui y sont liées.
 
-· Systèmes d’information pour l’administration des étrangers en France
+- Systèmes d’information pour l’administration des étrangers en France
 
 Le programme administration numérique des étrangers en France (ANEF) permet la gestion dématérialisée de l’ensemble des procédures relatives aux étrangers en France (séjour, intégration, nationalité, éloignement). Le développement de ce programme a connu une forte accélération depuis 2021 pour ouvrir dans les délais annoncés les modules prévus au titre du séjour (la demande de documents de circulation pour les usagers mineurs, les documents de séjour et de voyage pour les bénéficiaires d’une protection internationale notamment) et généraliser la dématérialisation de la procédure de naturalisation (automne 2022). L’intégration de la télé procédure « vie privée et familiale » en fin de l’année 2023 permettra de couvrir 90 % du périmètre actuel au titre du séjour.
 
@@ -1724,7 +1724,7 @@ Le système biométrique national d’AGDREF (SBNA) permet la gestion de la base
 
 EURODAC permet la gestion commune européenne des demandeurs d’asile. Des évolutions profondes de ce système d’information ont débuté en 2023 pour intégrer les évolutions issues du règlement européen Eurodac III et se poursuivront en 2024.
 
-· Systèmes d’information du domaine « Visas »
+- Systèmes d’information du domaine « Visas »
 
 Le programme France Visas, conduit conjointement par le ministère de l’Intérieur et des Outre-mer et le ministère de l’Europe et des Affaires étrangères, visait à remplacer l’application vieillissante actuelle par un système d’information intégré, permettant de dématérialiser le processus d’acquisition et d’instruction de demandes de visas adressées à la France.
 
@@ -1735,7 +1735,7 @@ En outre, le domaine « Visas » comprend les applications suivantes : RMV-VI
 <!-- p. 54 -->
 <!-- entete-page: 54 Immigration et asile Programme n° 303 Justification au premier euro PLF 2024 -->
 
-· Systèmes d’information de contrôles aux frontières
+- Systèmes d’information de contrôles aux frontières
 
 Le programme pour une frontière sécurisée et fluide (PFSF) doit répondre aux enjeux majeurs de la mise en œuvre des SI européens. Les projets PFSF s’organisent d’une part, autour de l’évolution des systèmes existants (central contrôle aux frontières -CCAF-, CTF, Parafe, kiosques) et d’autre part, du développement de nouvelles solutions dans la perspective du système d’information européens EES (entrées et sorties).
 

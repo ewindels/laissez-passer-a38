@@ -1186,7 +1186,7 @@ DÉPENSES D’INTERVENTION
 
 ### SOUS-ACTION 01 : AIDES À LA DIFFUSION
 
-### • Sous-action n° 1-1 : Aide au transport postal de la presse d’information politique et générale
+- Sous-action n° 1-1 : Aide au transport postal de la presse d’information politique et générale
 
 Le protocole d’accord signé le 23 juillet 2008 entre l’État, la presse et La Poste définit le cadre des relations entre la presse et La Poste pour le transport et la distribution de la presse jusqu’en 2015. L’État y confirme la mission de service public de transport postal de la presse confiée à La Poste et pérennise son engagement financier pour une durée, historiquement longue, de sept ans. L’État souhaite ainsi continuer à garantir le pluralisme de la presse et sa diffusion postale sur l’ensemble du territoire, à des tarifs compatibles avec les équilibres économiques des acteurs.
 
@@ -1203,7 +1203,7 @@ Le report implique que les tarifs appliqués en 2009 ont été les mêmes que ce
 
 Pour 2011, l’aide au transport postal, qui prévoit une contribution budgétaire de 242 M€, est répartie sur le programme « Presse, livre et industries culturelles » à hauteur de 83 M€ et sur le programme « Développement des entreprises et de l’emploi » à hauteur de 159 M€. Par ailleurs, la compensation, en faveur de La Poste, du manque à gagner lié au moratoire d’un an, est estimée pour 2011 à 26,5 M€. Ces crédits sont également inscrits sur le programme « Presse, livre et industries culturelles ».
 
-### • Sous-action n° 1-2 : Réduction du tarif SNCF pour le transport de presse
+- Sous-action n° 1-2 : Réduction du tarif SNCF pour le transport de presse
 
 En application de l’article 41 du cahier des charges de la SNCF, approuvé par le décret n° 83-817 du 13 septembre 1983, l’État peut demander à la SNCF la fourniture de prestations de transport spécifiques, prévues par des conventions. Une convention déterminant les conditions de prise en charge par l’État d’une partie du coût du transport de la presse par la SNCF lie, chaque année, l’État à la SNCF. Le soutien de l’État est, depuis 2005, concentré sur l’acheminement des quotidiens d’information politique et générale dans le cadre d’un plan de transport annuel.
 
@@ -1211,7 +1211,7 @@ Le système de tarification est construit sur les espaces mis à disposition pou
 
 En 2011, la participation de l’État au financement du plan de transport des quotidiens d’information politique et générale s’élèvera à 5 500 000 € (TTC).
 
-### • Sous-action n° 1-3 : Aide à la distribution et à la promotion de la presse française à l’étranger
+- Sous-action n° 1-3 : Aide à la distribution et à la promotion de la presse française à l’étranger
 
 L’aide à la distribution et à la promotion de la presse française à l’étranger est destinée à faciliter la diffusion, hors de France, des quotidiens et des publications périodiques français qui apportent une contribution significative au rayonnement de la pensée et de la culture françaises.
 
@@ -1283,9 +1283,7 @@ Le montant total de la dotation pour financer le fonds d’aide au portage de la
 
 À ce stade, il a été retenu une hypothèse d’évolution du portage de 5 % pour 2011 sur la base de 986 millions d’exemplaires portés au total en 2009. Sur cette base, la valeur unitaire de l'aide au stock a été estimée à 0,031 € en 2011. La formule de calcul de l’aide pour l’année 2011 (N) prend en compte le nombre d'exemplaires portés au cours des trois dernières années et se décompose comme suit  : (nombre d’exemplaires portés en N-1 - nombre d’exemplaires portés en N-2) x taux d’aide au flux + (nombre d’exemplaires portés en N-2 - nombre d’exemplaires portés en N-3) x taux d’aide au flux + (nombre d’exemplaires portés en N-3 - nombre d’exemplaires portés en N-4) x taux d’aide au flux + nombre d’exemplaires portés en N-1 x taux d’aide au stock, soit pour 2011 :
 
-- Pour la presse hors QFRP/A
-
-(978-931)*0,27 + (931-901)*0,27 + (901-881)*0,27 +978*0,031 = 56,5 M€.
+- Pour la presse hors QFRP/A (978-931)*0,27 + (931-901)*0,27 + (901-881)*0,27 +978*0,031 = 56,5 M€.
 
 - Pour la presse QFRP/A
 
@@ -1313,7 +1311,7 @@ La prévision de répartition des crédits par famille de presse pour l'année 2
 | TOTAL | 67 900 000 € | 100 % | 140 | 485 000 € |
 <!-- /tableau -->
 
-### • Sous-action n° 1-5 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse
+- Sous-action n° 1-5 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse
 
 En complément de l’aide au portage, le soutien massif au développement de ce mode de distribution s’est traduit par l’adoption en loi de finances rectificative du 20 avril 2009 d’un dispositif relatif à l’activité des vendeurs-colporteurs et porteurs de presse. Cette mesure visant à développer un réseau structuré de portage conduit à exonérer de charges patronales les rémunérations des vendeurs-colporteurs et porteurs de presse. Les bénéficiaires sont les vendeurs-colporteurs de presse et les porteurs de presse effectuant sur la voie publique ou par portage à domicile la vente de publications quotidiennes et assimilées au sens de l'article 39 bis du code général des impôts et qui répondent aux conditions de l'article 72 de son annexe III. Cette exonération est applicable aux employeurs pour les porteurs de presse payante et pour les porteurs de presse gratuite, au titre de leur rémunération effective relative à l'activité de portage de presse.
 
@@ -1334,7 +1332,7 @@ L'exonération de cotisations patronales, qui représente 28,1 % de l'assiette d
 
 ### SOUS-ACTION 02 : AIDES AU PLURALISME
 
-### • Sous-action n° 2-1 : Aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires
+- Sous-action n° 2-1 : Aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires
 
 L’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires vise principalement à soutenir, d’une part, les titres qui, du fait de leur positionnement éditorial, bénéficient structurellement de recettes publicitaires faibles, et d’autre part, les titres qui traversent de façon conjoncturelle des difficultés financières.
 
@@ -1364,7 +1362,7 @@ Le montant total de crédits nécessaires pour financer, en 2011, les deux secti
 | TOTAL | 8 | 9 155 000 € | 1 144 375 € |
 <!-- /tableau -->
 
-### • Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces
+- Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces
 
 L’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces a pour objet de concourir au maintien du pluralisme et à la préservation de l’indépendance des titres concernés.
 
@@ -1397,7 +1395,7 @@ Si le nombre de bénéficiaires devait rester stable en 2011, le montant moyen d
 | TOTAL | 14 | 1 400 000 € | 100 000 € |
 <!-- /tableau -->
 
-### • Sous-action n° 2-3 : Aide à la presse hebdomadaire régionale
+### Sous-action n° 2-3 : Aide à la presse hebdomadaire régionale
 
 L’aide à la presse hebdomadaire régionale est destinée à conforter les titres de la presse hebdomadaire d'information politique et générale dont le maintien est indispensable au pluralisme d'expression et à la cohésion du tissu économique et social.
 
@@ -1434,7 +1432,7 @@ Le nombre de bénéficiaires prévus et le montant moyen de l’aide restant sta
 
 ### SOUS-ACTION 03 : AIDES À LA MODERNISATION
 
-### • Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale
+- Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale
 
 L’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, mise en place par l’article 135 de la loi de finances rectificative pour 2004 a pour objet d’accompagner le processus de modernisation professionnelle et sociale engagé par la presse quotidienne nationale, régionale et départementale, destiné à lui permettre de surmonter ses difficultés structurelles et conjoncturelles.
 
@@ -1448,7 +1446,7 @@ Les crédits ouverts en 2011 au titre de la participation de l’État au coût 
 
 Le nombre d’allocataires prévus en 2011 s’élève à 320 pour la presse quotidienne nationale et à 930 pour la presse quotidienne en régions, ce qui marque le début de la décroissance du dispositif. Ce nombre va continuer à décroître jusqu'en 2017 en raison des départs à la retraite d’une partie des bénéficiaires. La participation de l'État en 2011 sera répartie entre la presse quotidienne nationale pour 8,7 M€ et la PQR-PQD pour 18,9 M€. La plupart des bénéficiaires sont entrés dans le dispositif. Seuls les cadres et cadres techniques (environ 70 personnes) peuvent entrer dans le dispositif jusqu'au 31 décembre 2011.
 
-### • Sous-action n° 3-2 : Aide à la modernisation de la distribution de la presse quotidienne nationale
+- Sous-action n° 3-2 : Aide à la modernisation de la distribution de la presse quotidienne nationale
 
 Les coûts propres à la distribution des quotidiens vendus au numéro sont actuellement assumés par une seule société de messageries, Presstalis (ex Nouvelles Messageries de la Presse Parisienne NMPP). Presstalis supporte ainsi depuis plusieurs années d’importants déficits du fait des contraintes logistiques et d’urgence spécifiquement attachées à cette activité, auxquelles s’ajoutent les conditions d’emploi et de rémunération propres à la presse parisienne. La charge financière qui en résulte fragilise le système coopératif de distribution de la presse, qui repose sur la contribution solidaire des éditeurs de quotidiens et de publications.
 
@@ -1471,7 +1469,7 @@ En contrepartie, un dispositif de suivi a été mis en place pour évaluer l’�
 
 Enfin, Presstalis a mis en place en mai 2010 un « plan stratégique 2010-2012 » qui tient compte de sa situation actuelle et qui a pour but de consolider financièrement l'entreprise tout en lui permettant de continuer sa modernisation.
 
-### • Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse
+- Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse
 
 L’aide à la modernisation des diffuseurs de presse a pour objet d’accompagner le réseau des diffuseurs de presse dans l’effort de modernisation qu’ils doivent accomplir pour améliorer leur performance commerciale, dont dépend directement la diffusion de la presse vendue au numéro.
 
@@ -1497,7 +1495,7 @@ Le montant de crédits nécessaires pour financer l’aide à la modernisation d
 | TOTAL | 3 569 | 10 670 000 € | 2 990 € |
 <!-- /tableau -->
 
-### • Sous-action n° 3-4 : Aide au développement des services de presse en ligne
+- Sous-action n° 3-4 : Aide au développement des services de presse en ligne
 
 L’aide au développement des services en ligne a pour objet de soutenir les projets des entreprises de presse visant à offrir au public un accès aux contenus rédactionnels des journaux ou revues sur support numérique.
 
@@ -1526,7 +1524,7 @@ Le tableau ci-après correspond à la dernière estimation réalisée par la DGM
 | CP 2013 |  | 1 400 000 | 1 400 000 |
 <!-- /tableau -->
 
-### • Sous-action n° 3-5 : Aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale
+- Sous-action n° 3-5 : Aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale
 
 Créé en 1998, le fonds d’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale permet d’accorder des subventions aux entreprises et agences de presse pour la réalisation de projets de modernisation.
 
@@ -1955,9 +1953,7 @@ Ces crédits, inscrits auparavant sur l’action 04 « Industries culturelles »
 
 Ces crédits contribuent à soutenir :
 
-- à hauteur de 1,28 M€ en AE=CP les cinémathèques en région d’une part, telles que la Cinémathèque de Toulouse
-
-(0,63 M€ en AE=CP en fonctionnement), l’Institut Lumière à Lyon (0,49 M€ en AE=CP en fonctionnement) et des associations et instituts engagés dans la recherche et la valorisation du patrimoine cinématographique et audiovisuel d’autre part (0,16 M€ en AE=CP) ;
+- à hauteur de 1,28 M€ en AE=CP les cinémathèques en région d’une part, telles que la Cinémathèque de Toulouse (0,63 M€ en AE=CP en fonctionnement), l’Institut Lumière à Lyon (0,49 M€ en AE=CP en fonctionnement) et des associations et instituts engagés dans la recherche et la valorisation du patrimoine cinématographique et audiovisuel d’autre part (0,16 M€ en AE=CP) ;
 
 - la diversité de la diffusion, et par là même de la création, à travers le soutien à des manifestations (rencontres et festivals) contribuant à la découverte de nouveaux talents ou d’œuvres cinématographiques non dominantes et peu diffusées. Les crédits afférents à ces actions s’élèvent pour 2011 à 2,25 M€ en AE=CP. Ce montant permet de consolider l’aide de l’État aux associations régionales de salles, aux associations de diffusion culturelle, aux manifestations régionales présentant un intérêt culturel ainsi qu’aux autres actions inscrites dans les conventions tripartites de développement du cinéma signées avec les collectivités territoriales et le CNC.
 

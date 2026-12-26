@@ -3536,7 +3536,7 @@ A l’épargne salariale est également associée l’actionnariat salarié, un 
 <!-- p. 142 -->
 <!-- pied-page: 142 -->
 
-#### • Statistiques 2022 (source : AFG)
+#### Statistiques 2022 (source : AFG)
 
 Les encours des plans d’épargne salariale et des plans d’épargne retraite, en légère baisse de - 3,2 % sur un an du fait des actions des banques centrales pour limiter l’inflation, s’élèvent à 162,2 Mds€ (- 5,4 Mds€ sur un an). Parmi ceux-ci, les encours dédiés à l’épargne retraite d’entreprise collective (PERCO et PER d’entreprise Collectif) atteignent 25,4 Mds€, en baisse de - 2,3 % sur un an. Selon l’AFG, les dispositifs bénéficient à 3,7 millions de salariés au sein de 207 400 entreprises (+ 9,7 % sur un an). Les encours des fonds d’actionnariat salarié sont de 61,3 Mds€, stables par rapport à 2021.
 

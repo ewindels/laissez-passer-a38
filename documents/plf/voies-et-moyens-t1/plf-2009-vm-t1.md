@@ -284,36 +284,36 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | -264 000 | -838 000 | -580 000 | -80 000 | -1 762 000 |
 | Taxe intérieure sur les produits pétroliers |  | -838 000 |  |  | -838 000 |
-| › ♦ Décentralisation de l’aménagement foncier |  | -1 000 |  |  | -1 000 |
-| › ♦ Décentralisation des personnels du ministère de l’équipement (transferts de compétences issus de la loi relative aux libertés et responsabilités locales du 13 août 2004) |  | -68 000 |  |  | -68 000 |
-| › ♦ Décentralisation des personnels TOS de l’éducation nationale pour l’enseignement scolaire et pour l’enseignement agricole |  | -340 000 |  |  | -340 000 |
-| › ♦ Fin de la décentralisation AFPA déjà actée |  | -40 000 |  |  | -40 000 |
-| › ♦ Transfert aux départments dans le cadre du projet de loi généralisant le revenu de solidarité active (RSA) |  | -322 000 |  |  | -322 000 |
-| › ♦ Fonctionnement des Instituts de formation en soins infirmiers |  | -21 000 |  |  | -21 000 |
-| › ♦ Transfert au profit du financement des bourses aux étudiants suivant des formations relatives aux métieurs sanitaires et sociaux |  | -25 000 |  |  | -25 000 |
-| › ♦ Transfert réglementaires nouvelles en matière de formation des assistantes maternelles et des assistants familiaux aux départements pour financer les obligations |  | -21 000 |  |  | -21 000 |
+| › Décentralisation de l’aménagement foncier |  | -1 000 |  |  | -1 000 |
+| › Décentralisation des personnels du ministère de l’équipement (transferts de compétences issus de la loi relative aux libertés et responsabilités locales du 13 août 2004) |  | -68 000 |  |  | -68 000 |
+| › Décentralisation des personnels TOS de l’éducation nationale pour l’enseignement scolaire et pour l’enseignement agricole |  | -340 000 |  |  | -340 000 |
+| › Fin de la décentralisation AFPA déjà actée |  | -40 000 |  |  | -40 000 |
+| › Transfert aux départments dans le cadre du projet de loi généralisant le revenu de solidarité active (RSA) |  | -322 000 |  |  | -322 000 |
+| › Fonctionnement des Instituts de formation en soins infirmiers |  | -21 000 |  |  | -21 000 |
+| › Transfert au profit du financement des bourses aux étudiants suivant des formations relatives aux métieurs sanitaires et sociaux |  | -25 000 |  |  | -25 000 |
+| › Transfert réglementaires nouvelles en matière de formation des assistantes maternelles et des assistants familiaux aux départements pour financer les obligations |  | -21 000 |  |  | -21 000 |
 | Taxe sur la valeur ajoutée | -264 000 |  |  |  | -264 000 |
-| › ♦ Modification du calcul de la TVA des établissements de recherche | -182 000 |  |  |  | -182 000 |
-| › ♦ Désassujettissement des centres techniques industriels (CTI) à la TVA et versement des dotationx aux CIT sans TVA | 1 000 |  |  |  | 1 000 |
-| › ♦ Désassujettissement des subventions SNCF à la TVA | -83 000 |  |  |  | -83 000 |
+| › Modification du calcul de la TVA des établissements de recherche | -182 000 |  |  |  | -182 000 |
+| › Désassujettissement des centres techniques industriels (CTI) à la TVA et versement des dotationx aux CIT sans TVA | 1 000 |  |  |  | 1 000 |
+| › Désassujettissement des subventions SNCF à la TVA | -83 000 |  |  |  | -83 000 |
 | Taxe sur les véhicules de société |  |  | -580 000 |  | -580 000 |
-| › ♦ Transfert du reliquat de la taxe sur les véhicules de société à la sécurité sociale dans le cadre de l’intégration financière du FFIPSA au sein du régime général |  |  | -580 000 |  | -580 000 |
+| › Transfert du reliquat de la taxe sur les véhicules de société à la sécurité sociale dans le cadre de l’intégration financière du FFIPSA au sein du régime général |  |  | -580 000 |  | -580 000 |
 | Taxe de l’aviation civile |  |  |  | -107 000 | -107 000 |
-| › ♦ Modification de la quotité de répartition de la taxe de l’aviation civile entre le budget de l’Etat et le budget annexe "contrôle et exploitation aériens" |  |  |  | -107 000 | -107 000 |
+| › Modification de la quotité de répartition de la taxe de l’aviation civile entre le budget de l’Etat et le budget annexe "contrôle et exploitation aériens" |  |  |  | -107 000 | -107 000 |
 | Taxe spéciale sur la publicité télévisée |  |  |  | 27 000 | 27 000 |
-| › ♦ Rebudgétisation de la taxe sur la publicité diffusée par voie de radiodiffusion sonore et de télévision affectée au Fonds de soutien des Enregistrements Radiophoniques (FSER) |  |  |  | 27 000 | 27 000 |
+| › Rebudgétisation de la taxe sur la publicité diffusée par voie de radiodiffusion sonore et de télévision affectée au Fonds de soutien des Enregistrements Radiophoniques (FSER) |  |  |  | 27 000 | 27 000 |
 | › Remboursements et dégrèvements | -400 000 |  |  |  | -400 000 |
 | Prime pour l’emploi | -400 000 |  |  |  | -400 000 |
-| ♦ Non indexation de la prime pour l’emploi | -400 000 |  |  |  | -400 000 |
+| Non indexation de la prime pour l’emploi | -400 000 |  |  |  | -400 000 |
 | Recettes non fiscales | 119 000 |  |  |  | 119 000 |
 | Produits des participations de l’État dans des entreprises non financières et bénéfices des établissements publics non financiers | 90 000 |  |  |  | 90 000 |
-| › ♦ Contrepartie en recette de la charge de la dette reprise à l’ERAP | 90 000 |  |  |  | 90 000 |
+| › Contrepartie en recette de la charge de la dette reprise à l’ERAP | 90 000 |  |  |  | 90 000 |
 | Autres revenus du domaine public | 4 000 |  |  |  | 4 000 |
-| › ♦ Astreintes logements NAS | 4 000 |  |  |  | 4 000 |
+| › Astreintes logements NAS | 4 000 |  |  |  | 4 000 |
 | Paiement par les administrations de leurs loyers budgétaires | -22 000 |  |  |  | -22 000 |
-| › ♦ mesure technique | -22 000 |  |  |  | -22 000 |
+| › mesure technique | -22 000 |  |  |  | -22 000 |
 | Produits de la vente de divers services | 47 000 |  |  |  | 47 000 |
-| › ♦ Budgétisation des CETE | 47 000 |  |  |  | 47 000 |
+| › Budgétisation des CETE | 47 000 |  |  |  | 47 000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -324,7 +324,7 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État |  | 135 000 |  |  |  | 135 000 |
 |  | Prélèvement sur les recettes de l’État au titre de la compensation d’exonérations relatives à la fiscalité locale | 135 000 |  |  |  | 135 000 |
-| › | ♦ Compensation de nouvelles exonérations de fiscalité locale au titre des zones franches d’activité en outre-mer | 135 000 |  |  |  | 135 000 |
+| › | Compensation de nouvelles exonérations de fiscalité locale au titre des zones franches d’activité en outre-mer | 135 000 |  |  |  | 135 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -337,20 +337,20 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 | --- | --- | --- |
 |  | Recettes fiscales | -1 830 000 |
 | 1101 | Impôt sur le revenu | -1 917 000 |
-| › | ♦ Actualisation du barème de l’impôt sur le revenu 2008 : indexation des tranches de revenus et des seuils à l’évolution de l’indice des prix hors tabacs 2008 par rapport à 2007, soit 2,9 %. Partie imputée | -1 917 000 |
+| › | Actualisation du barème de l’impôt sur le revenu 2008 : indexation des tranches de revenus et des seuils à l’évolution de l’indice des prix hors tabacs 2008 par rapport à 2007, soit 2,9 %. Partie imputée | -1 917 000 |
 | 1301 | Impôt sur les sociétés | -336 000 |
-| › | ♦ Suppression progressive sur trois ans de l’Imposition Forfaitaire Annuelle (IFA): dès le 1er janvier 2009 pour les entreprises dont le chiffre d’affaires est inférieur à 1.500.000 €; à compter du 1er janvier 2010 pour les entreprises pour les entreprises dont le chiffre d’affaires est inférieur à 15.000.000 €; à compter du 1er janvier 2011 pour l’ensemble des entreprises | -336 000 |
+| › | Suppression progressive sur trois ans de l’Imposition Forfaitaire Annuelle (IFA): dès le 1er janvier 2009 pour les entreprises dont le chiffre d’affaires est inférieur à 1.500.000 €; à compter du 1er janvier 2010 pour les entreprises pour les entreprises dont le chiffre d’affaires est inférieur à 15.000.000 €; à compter du 1er janvier 2011 pour l’ensemble des entreprises | -336 000 |
 | 1499 | Recettes diverses | 379 000 |
-| › | ♦ Création d’une taxe sur le chiffre d’affaires des opérateurs de téléphonie et des fournisseurs d’accès à internet afin de financer l’audiovisuel public (projet de loi audiovisuel) | 379 000 |
+| › | Création d’une taxe sur le chiffre d’affaires des opérateurs de téléphonie et des fournisseurs d’accès à internet afin de financer l’audiovisuel public (projet de loi audiovisuel) | 379 000 |
 | 1774 | Taxe spéciale sur la publicité télévisée | 121 000 |
-|  | ♦ Création d’une taxe sur la publicité diffusée sur les chaînes de télévision (projet de loi audiovisuel) | 94 000 |
+|  | Création d’une taxe sur la publicité diffusée sur les chaînes de télévision (projet de loi audiovisuel) | 94 000 |
 | 1768 | Taxe spéciale sur certains véhicules routiers | -50 000 |
-|  | ♦ Abaissement aux minimas communautaires de la taxe spéciale sur certains véhicules routiers ("taxe à l’essieu") | -50 000 |
+|  | Abaissement aux minimas communautaires de la taxe spéciale sur certains véhicules routiers ("taxe à l’essieu") | -50 000 |
 |  | Remboursements et dégrèvements | -257 000 |
 | 200-02-02 | Impôt sur le revenu et contributions sociales | 144 000 |
-| › | ♦ Actualisation du barème de l’impôt sur le revenu 2008 : indexation des tranches de revenus et des seuils à l’évolution des prix hors tabacs 2008 par rapport à 2007, soit 2,9%. Partie restituée. | 144 000 |
+| › | Actualisation du barème de l’impôt sur le revenu 2008 : indexation des tranches de revenus et des seuils à l’évolution des prix hors tabacs 2008 par rapport à 2007, soit 2,9%. Partie restituée. | 144 000 |
 | 200-05-05 | R et D Douanes : Non répartis dans ce document entre les sous actions TIPP, sous action "Contributions indirectes, impositions assimilées et droits de garanties" et sous-action "Droits divers DGDDI" | -401 000 |
-| › | ♦ Diminution de la défiscalisation accordée aux biocarburants et diminution du tarif applicable à l’émulsion d’eau dans du gazole. Suppression progressive jusqu’en 2015 de la défiscalisation accordée aux biocarburants. | -401 000 |
+| › | Diminution de la défiscalisation accordée aux biocarburants et diminution du tarif applicable à l’émulsion d’eau dans du gazole. Suppression progressive jusqu’en 2015 de la défiscalisation accordée aux biocarburants. | -401 000 |
 <!-- /tableau -->
 
 ##### Prélèvements sur les recettes de l'État
@@ -513,27 +513,27 @@ Par ailleurs, l’évolution de l’impôt net sur le revenu est marqué par la 
 <!-- tableau id=p020-t115 pages=20 -->
 | € à 25 000 € par an pour les impositions de l’année 2008. Les plus-values de cession de valeurs mobilières et droits sociaux ne sont imposables que si le montant annuel des cessions excède ce seuil.Modification du 1 du I de l’article 150-0 A du CGI (article 75) |  |
 | --- | --- |
-| ♦ Exonération à l’impot sur le revenu de l’avantage en nature résultant de la remise gratuite par l’employeur à leurs salariés de matériels informatiques et de logiciels nécessaires à leur utilisation entièrement amortis. Partie imputée Création du 31° bis de l’article 81 du CGI" (article 31) | -3 000 |
-| ♦ Incidence en matière d’impôt sur le revenu de la revalorisation des valeurs locatives servant de base aux impôts directs locaux de 1,016 en 2008 (article 77) | 1 000 |
-| ♦ Incidence en matière d’impôt sur le revenu de la limitation de l’exonération de TIPP en faveur des biocarburants (article 35-II). | -6 000 |
+| Exonération à l’impot sur le revenu de l’avantage en nature résultant de la remise gratuite par l’employeur à leurs salariés de matériels informatiques et de logiciels nécessaires à leur utilisation entièrement amortis. Partie imputée Création du 31° bis de l’article 81 du CGI" (article 31) | -3 000 |
+| Incidence en matière d’impôt sur le revenu de la revalorisation des valeurs locatives servant de base aux impôts directs locaux de 1,016 en 2008 (article 77) | 1 000 |
+| Incidence en matière d’impôt sur le revenu de la limitation de l’exonération de TIPP en faveur des biocarburants (article 35-II). | -6 000 |
 | Arrêté du 13 novembre 2007 pris pour l’application de l’article 200 quater du code général des impôts relatif aux dépenses d’équipements de l’habitation principale et modifiant l’article 18 bis de l’annexe IV à ce code |  |
-| › ♦ Restriction du champ d’application du crédit d’impôt en faveur du développement durable. Partie imputée | 400 000 |
+| › Restriction du champ d’application du crédit d’impôt en faveur du développement durable. Partie imputée | 400 000 |
 | › Mesures de la loi de de Financement de la Sécurité Sociale pour 2008 |  |
-| › ♦ Incidence de la déductibilité en matière d’impôt sur le revenu de la contribution patronale sur les attributions d’options de souscription ou d’achat d’actions et sur les attributions d’actions gratuites. Partie imputée (article 13-I) | -10 000 |
+| › Incidence de la déductibilité en matière d’impôt sur le revenu de la contribution patronale sur les attributions d’options de souscription ou d’achat d’actions et sur les attributions d’actions gratuites. Partie imputée (article 13-I) | -10 000 |
 | › Mesures de la loi en faveur du travail, de l’emploi et du pouvoir d’achat |  |
-| › ♦ Exonération en matière d’impôt sur le revenu des heures supplémentaires, des heures complémentaires et des IHTS. Partie imputée. Création de l’article 81 quater du CGI. (article 1) | -670 000 |
-| › ♦ Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale. Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3 750 € pour une personne célibataire, veuve ou divorcée et de 7 500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3 750 € est porté à 7 500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7 500 € est porté à 15 000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Partie imputée. Création de l’article 200 quaterdecies du CGI. (article 5) | -370 000 |
+| › Exonération en matière d’impôt sur le revenu des heures supplémentaires, des heures complémentaires et des IHTS. Partie imputée. Création de l’article 81 quater du CGI. (article 1) | -670 000 |
+| › Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale. Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3 750 € pour une personne célibataire, veuve ou divorcée et de 7 500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3 750 € est porté à 7 500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7 500 € est porté à 15 000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Partie imputée. Création de l’article 200 quaterdecies du CGI. (article 5) | -370 000 |
 | › Mesures de la loi de finances rectificative pour 2006 |  |
-| › ♦ Extension du bénéfice de la réduction d’impôt sur le revenu au titre des intérêts des emprunts contractés pour acquérir, dans le cadre d’une opération de reprise, une fraction du capital d’une société dont les titres ne sont pas admis aux négociations sur un marché réglementé français ou étranger aux acquéreurs détenant exactement 50% des droits de vote attachés au titre de la société reprise. Modification du b du I de l’article 199 terdecies-0 B du CGI (article 56) | -1 000 |
-| › ♦ Crédit d’impôt dit ""pénurique"": augmentation de 1000 euros à 1500 euros du crédit d’impôt attribué aux jeunes qui prennent un emploi dans un secteur en pénurie de main-d’oeuvre si le revenu de référence n’excède pas 10 060 euros et au delà de ce montant augmentation du taux de 50% à 75% pour la différence entre 12 060 euros et le montant précité. Partie imputée sur l’impôt sur le revenu. Modification du premier alinéa du II de l’article 200 decies du CGI (article 73) | 2 000 |
-| › ♦ Aménagement du crédit d’impôt pour l’acquisition ou la location de certains véhicules automobiles. Application progressive de la condition d’émission de CO2 (émission maximale de 200 grammes en 2006, 160 grammes en 2007 et 140 grammes à compter de 2008 pour bénéficier du crédit). Partie imputée sur l’impôt sur le revenu. Modification des I 1 et I 2 de l’article 200 quinquies du CGI." (article 29) | 3 000 |
-| › ♦ Extension du dispositif d’étalement des revenus exceptionnels aux aides attribuées en 2007 à un exploitant agricole au titre du régime des droits à paiement unique (DPU), l’étalement étant effectué sur option, sur l’exercice de réalisation et les six exercices suivants.Création du c du 2 de l’article 75-0 A du CGI (article 67-I) | 3 000 |
+| › Extension du bénéfice de la réduction d’impôt sur le revenu au titre des intérêts des emprunts contractés pour acquérir, dans le cadre d’une opération de reprise, une fraction du capital d’une société dont les titres ne sont pas admis aux négociations sur un marché réglementé français ou étranger aux acquéreurs détenant exactement 50% des droits de vote attachés au titre de la société reprise. Modification du b du I de l’article 199 terdecies-0 B du CGI (article 56) | -1 000 |
+| › Crédit d’impôt dit ""pénurique"": augmentation de 1000 euros à 1500 euros du crédit d’impôt attribué aux jeunes qui prennent un emploi dans un secteur en pénurie de main-d’oeuvre si le revenu de référence n’excède pas 10 060 euros et au delà de ce montant augmentation du taux de 50% à 75% pour la différence entre 12 060 euros et le montant précité. Partie imputée sur l’impôt sur le revenu. Modification du premier alinéa du II de l’article 200 decies du CGI (article 73) | 2 000 |
+| › Aménagement du crédit d’impôt pour l’acquisition ou la location de certains véhicules automobiles. Application progressive de la condition d’émission de CO2 (émission maximale de 200 grammes en 2006, 160 grammes en 2007 et 140 grammes à compter de 2008 pour bénéficier du crédit). Partie imputée sur l’impôt sur le revenu. Modification des I 1 et I 2 de l’article 200 quinquies du CGI." (article 29) | 3 000 |
+| › Extension du dispositif d’étalement des revenus exceptionnels aux aides attribuées en 2007 à un exploitant agricole au titre du régime des droits à paiement unique (DPU), l’étalement étant effectué sur option, sur l’exercice de réalisation et les six exercices suivants.Création du c du 2 de l’article 75-0 A du CGI (article 67-I) | 3 000 |
 | › Mesures de la loi de Financement de la Sécurité Sociale pour 2007 |  |
-| › ♦ Généralisation du prélèvement à la source des contributions sociales effectué par les organismes financiers.Anticipation d’un an du recouvrement des prélèvements sociaux (CSG, CRDS, prélèvement social et contributions additionnelle) sur les RCM assimilés à des revenus du patrimoine pour la perception de la CSG.Coût ponctuel en IR au regard de la déductibilité partielle de la CSG (article 20) | 10 000 |
+| › Généralisation du prélèvement à la source des contributions sociales effectué par les organismes financiers.Anticipation d’un an du recouvrement des prélèvements sociaux (CSG, CRDS, prélèvement social et contributions additionnelle) sur les RCM assimilés à des revenus du patrimoine pour la perception de la CSG.Coût ponctuel en IR au regard de la déductibilité partielle de la CSG (article 20) | 10 000 |
 | › Mesures de la loi sur l’eau et les milieux aquatiques |  |
-| › ♦ Création d’un crédit d’impôt en faveur des contribuables installant à leur domicile un système de récupération et de traitement des eaux pluviales. Partie imputée sur l’impôt sur le revenu.Création du e du 1 de l’article 200 quater du code général des impôts (article 49) | -5 000 |
+| › Création d’un crédit d’impôt en faveur des contribuables installant à leur domicile un système de récupération et de traitement des eaux pluviales. Partie imputée sur l’impôt sur le revenu.Création du e du 1 de l’article 200 quater du code général des impôts (article 49) | -5 000 |
 | › Mesures de la loi pour le développement de la participation et de l’actionnariat salarié |  |
-| › ♦ Extension de l’assiette de la participation en excluant, du calcul du bénéfice servant de référence, le | -15 000 |
+| › Extension de l’assiette de la participation en excluant, du calcul du bénéfice servant de référence, le | -15 000 |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -607,7 +607,7 @@ Par ailleurs, l’évolution de l’impôt net sur le revenu est marqué par la 
 
 Mesures du DDOEF de 1996
 
-♦ Dispositif Périssol : non application de la déduction forfaitaire majorée en cas de déduction d’un amortissement dégressif pour les acquisitions d’immeubles locatifs neufs (article 29)
+- Dispositif Périssol : non application de la déduction forfaitaire majorée en cas de déduction d’un amortissement dégressif pour les acquisitions d’immeubles locatifs neufs (article 29)
 
 -8 000
 
@@ -834,19 +834,19 @@ En intégrant la contribution sur les revenus locatifs versée par les société
 
 Mesures de la loi de finances pour 2000
 
-♦ Reconduction pour 5 ans et aménagements du dispositif prévu à l’article 44 sexies du CGI pour les entreprises nouvelles créées à compter du 01/01/2000 (article 92-I)
+- Reconduction pour 5 ans et aménagements du dispositif prévu à l’article 44 sexies du CGI pour les entreprises nouvelles créées à compter du 01/01/2000 (article 92-I)
 
 11 000
 
 Mesures de la loi de finances pour 1999
 
-♦ Amortissement exceptionnel sur 12 mois des véhicules :  extension aux véhicules bicarburés fonctionnant au GPL ou au GNV (article 46-I)
+- Amortissement exceptionnel sur 12 mois des véhicules : extension aux véhicules bicarburés fonctionnant au GPL ou au GNV (article 46-I)
 
 -2 000
 
 Mesures de la loi de la loi de finances rectificative pour 1996
 
-♦ Reconduction du régime d’exonération totale ou partielle d’IS accordé aux sociétés nouvelles créant une activité nouvelle dans les DOM jusqu’au 31/12/2001 (article 208 quater). (article 40)
+- Reconduction du régime d’exonération totale ou partielle d’IS accordé aux sociétés nouvelles créant une activité nouvelle dans les DOM jusqu’au 31/12/2001 (article 208 quater). (article 40)
 
 2 000
 
@@ -1114,13 +1114,13 @@ Effet de l'évolution spontanée 6 911 000
 
 Mesures nouvelles, de périmètre ou de transfert -264 000
 
-♦ Modification du calcul de la TVA des établissements de recherche. -182 000
+- Modification du calcul de la TVA des établissements de recherche. -182 000
 
-♦ Désassujettissement des centres techniques industriels (CTI) à la TVA et versement des dotationx aux CIT sans TVA.
+- Désassujettissement des centres techniques industriels (CTI) à la TVA et versement des dotationx aux CIT sans TVA.
 
 1 000
 
-♦ Désassujettissement des subventions SNCF à la TVA. -83 000
+- Désassujettissement des subventions SNCF à la TVA. -83 000
 
 Mesures antérieures au présent PLF -120 000
 
@@ -1128,17 +1128,17 @@ Mesures de la loi de modernisation de l’économie
 
 -105 000
 
-♦ Rehaussement des seuils prévus pour l’application du régime de la franchise en base TVA applicable aux opérations d’achat-revente (bénéfices industriels et commerciaux) et aux opérations de prestations de services (bénéfices industriels et commerciaux et bénéfices non commerciaux). Pourt les BIC ventes de 76300 euros à 80000 euros, pour les BIC PS et les BNC de 27000 à 32000 euros. Ces dispositions sont applicables aux exercices ouverts à compter du 1er janvier 2009.Modification de l’article 293 B du CGI (article 2, IV et V)
+- Rehaussement des seuils prévus pour l’application du régime de la franchise en base TVA applicable aux opérations d’achat-revente (bénéfices industriels et commerciaux) et aux opérations de prestations de services (bénéfices industriels et commerciaux et bénéfices non commerciaux). Pourt les BIC ventes de 76300 euros à 80000 euros, pour les BIC PS et les BNC de 27000 à 32000 euros. Ces dispositions sont applicables aux exercices ouverts à compter du 1er janvier 2009.Modification de l’article 293 B du CGI (article 2, IV et V)
 
 Mesures de la loi instituant le droit opposable au logement et portant diverses mesures de cohésion sociale
 
-♦ Extension de l’exonération de TVA des prestations de services et livraisons de biens effectuées dans le cadre de la garde d’enfants par l’ensemble des établissements gérés par une personne physique ou morale de droit privé visés à l’article L.2324-1 du code de la santé publique et assurant l’accueil des enfants de moins de trois ans.Modification de l’article 261-4 du CGI (article 46)
+- Extension de l’exonération de TVA des prestations de services et livraisons de biens effectuées dans le cadre de la garde d’enfants par l’ensemble des établissements gérés par une personne physique ou morale de droit privé visés à l’article L.2324-1 du code de la santé publique et assurant l’accueil des enfants de moins de trois ans.Modification de l’article 261-4 du CGI (article 46)
 
 -5 000
 
 Mesures de la loi portant engagement national pour le logement
 
-♦ Application du taux réduit de TVA aux acquisitions d’immeubles, à usage de résidence principale, situés dans des quartiers faisant l’objet d’une convention avec l’Agence Nationale pour la Rénovation Urbaine (ANRU) ou à une distance de moins de 500 mètres de ces quartiers par des personnes dont les revenus sont inférieurs à certains plafonds (PLUS + 30 %).(article 28)
+- Application du taux réduit de TVA aux acquisitions d’immeubles, à usage de résidence principale, situés dans des quartiers faisant l’objet d’une convention avec l’Agence Nationale pour la Rénovation Urbaine (ANRU) ou à une distance de moins de 500 mètres de ces quartiers par des personnes dont les revenus sont inférieurs à certains plafonds (PLUS + 30 %).(article 28)
 
 -10 000
 
@@ -1327,7 +1327,7 @@ Taxe générale sur les activités polluantes (ligne 1756)
 | Mesures de la loi de finances rectificative pour 2006 |  |
 <!-- /tableau -->
 
-♦ Exonération de TGAP pour les installations classées d’élimination de déchets tels que les bioréacteurs, -50 000
+- Exonération de TGAP pour les installations classées d’élimination de déchets tels que les bioréacteurs, -50 000
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Recettes fiscales Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2009 -->
@@ -1598,7 +1598,7 @@ Impôt sur le revenu et contributions sociales : 01
 |  | Mesures de la loi de finances pour 2008 |  |
 <!-- /tableau -->
 
-♦ Modification du crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de 126 000
+- Modification du crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de 126 000
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2009 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Voies et Moyens I Remboursements et dégrèvements 53 -->
@@ -1607,24 +1607,24 @@ Impôt sur le revenu et contributions sociales : 01
 | l’acquisition ou de la construction de l’habitation principale créé par la loi dite TEPA. Taux du crédit porté de 20% à 40% pour les intérêts payés au titre de la première annuité de remboursement. Partie restituée. Modification de l’article 200 quaterdecies du CGI. (article 13-I) |  |
 | --- | --- |
 | Mesures de la loi en faveur du travail, de l’emploi et du pouvoir d’achat |  |
-| ♦ Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale. Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3 750 € pour une personne célibataire, veuve ou divorcée et de 7 500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3 750 € est porté à 7 500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7 500 € est porté à 15 000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Partie restituée. Création de l’article 200 quaterdecies du CGI. (article 5) | 156 000 |
+| Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale. Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3 750 € pour une personne célibataire, veuve ou divorcée et de 7 500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3 750 € est porté à 7 500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7 500 € est porté à 15 000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Partie restituée. Création de l’article 200 quaterdecies du CGI. (article 5) | 156 000 |
 | Mesures de la loi de finances pour 2007 |  |
-| ♦ Prorogation pour 3 ans jusqu’en 2010 du crédit d’impôt en faveur de l’agriculture biologique.Modification de l’article 244 quater L du CGI.Partie restituée en matière d’impôt sur le revenu (article 56) | 3 000 |
+| Prorogation pour 3 ans jusqu’en 2010 du crédit d’impôt en faveur de l’agriculture biologique.Modification de l’article 244 quater L du CGI.Partie restituée en matière d’impôt sur le revenu (article 56) | 3 000 |
 | Mesures de la loi de finances rectificative pour 2006 |  |
-| ♦ Aménagement du crédit d’impôt pour l’acquisition ou la location de certains véhicules automobiles. Application progressive de la condition d’émission de CO2 (émission maximale de 200 grammes en 2006, 160 grammes en 2007 et 140 grammes à compter de 2008 pour bénéficier du crédit). Modification des I 1 et I 2 de l’article 200 quinquies du CGI. Partie restituée (article 29) | -2 000 |
-| ♦ Crédit d’impôt dit "pénurique": augmentation de 1000 euros à 1500 euros du crédit d’impôt attribué aux jeunes qui prennent un emploi dans un secteur en pénurie de main-d’oeuvre si le revenu de référence n’excède pas 10 060 euros et au delà de ce montant augmentation du taux de 50% à 75% pour la différence entre 12 060 euros et le montant précité.Modification du premier alinéa du II de l’article 200 decies du CGI. Partie restituée (article 73) | -5 000 |
+| Aménagement du crédit d’impôt pour l’acquisition ou la location de certains véhicules automobiles. Application progressive de la condition d’émission de CO2 (émission maximale de 200 grammes en 2006, 160 grammes en 2007 et 140 grammes à compter de 2008 pour bénéficier du crédit). Modification des I 1 et I 2 de l’article 200 quinquies du CGI. Partie restituée (article 29) | -2 000 |
+| Crédit d’impôt dit "pénurique": augmentation de 1000 euros à 1500 euros du crédit d’impôt attribué aux jeunes qui prennent un emploi dans un secteur en pénurie de main-d’oeuvre si le revenu de référence n’excède pas 10 060 euros et au delà de ce montant augmentation du taux de 50% à 75% pour la différence entre 12 060 euros et le montant précité.Modification du premier alinéa du II de l’article 200 decies du CGI. Partie restituée (article 73) | -5 000 |
 | Arrêté du 13 novembre 2007 pris pour l’application de l’article 200 quater du code général des impôts relatif aux dépenses d’équipements de l’habitation principale et modifiant l’article 18 bis de l’annexe IV à ce code |  |
-| › ♦ Restriction du champ d’application du crédit d’impôt en faveur du développement durable. Partie restituée | -370 000 |
+| › Restriction du champ d’application du crédit d’impôt en faveur du développement durable. Partie restituée | -370 000 |
 | › Mesures de la loi sur l’eau et les milieux aquatiques |  |
-| › ♦ Création d’un crédit d’impôt en faveur des contribuables installant à leur domicile un système de récupération et de traitement des eaux pluviales. Partie restituée en matière d’impôt sur le revenu. Création du e du 1 de l’article 200 quater du code général des impôts. (article 49) | 5 000 |
+| › Création d’un crédit d’impôt en faveur des contribuables installant à leur domicile un système de récupération et de traitement des eaux pluviales. Partie restituée en matière d’impôt sur le revenu. Création du e du 1 de l’article 200 quater du code général des impôts. (article 49) | 5 000 |
 | › Mesures de la loi d’orientation agricole |  |
-| › ♦ Mise en place, pour les années 2005 à 2007, d’un crédit d’impôt de 1 200 € majoré dans la limite de 800 € pour les entreprises agricoles utilisant le mode de production biologique. Pour les GAEC, le montant du CI est multiplié par le nombre d’associés dans la limite de 3.Création de l’article 244 quater L du CGI. Partie IR restitution (article 75) | -4 000 |
+| › Mise en place, pour les années 2005 à 2007, d’un crédit d’impôt de 1 200 € majoré dans la limite de 800 € pour les entreprises agricoles utilisant le mode de production biologique. Pour les GAEC, le montant du CI est multiplié par le nombre d’associés dans la limite de 3.Création de l’article 244 quater L du CGI. Partie IR restitution (article 75) | -4 000 |
 | › Mesures de la loi de finances pour 2006 |  |
-| › ♦ Création de l’article 200 terdecies du CGI : Instauration d’un crédit d’impôt de 25% sur les intérêts d’emprunt de prêts contractés par des étudiants de 25 ans au plus en vue de financer leurs études supérieures. Partie restitution. (article 80) | 2 000 |
+| › Création de l’article 200 terdecies du CGI : Instauration d’un crédit d’impôt de 25% sur les intérêts d’emprunt de prêts contractés par des étudiants de 25 ans au plus en vue de financer leurs études supérieures. Partie restitution. (article 80) | 2 000 |
 | › Mesures de la loi de finances rectificative pour 2005 |  |
-| › ♦ Création d’un crédit d’impôt aux dépenses de conception de nouveaux produits exposés par les entreprises excerçant les métiers de l’art, dont la liste figure dans l’arrêté du 12 décembre 2003. Article 244 quater O du CGI. Partie remboursée (article 45, I à VI) | -1 000 |
+| › Création d’un crédit d’impôt aux dépenses de conception de nouveaux produits exposés par les entreprises excerçant les métiers de l’art, dont la liste figure dans l’arrêté du 12 décembre 2003. Article 244 quater O du CGI. Partie remboursée (article 45, I à VI) | -1 000 |
 | Mesures de l’Ordonnance relevant certains seuils de prélèvements obligatoires et tendant à favoriser l’exercice d’une activité salariée dans des secteurs professionnels connaissant des difficultés de recrutement |  |
-| › ♦ Crédit d’impôt en faveur des jeunes de moins de 26 ans prenant un emploi dans un secteur en difficulté de recrutement entre le 01/07/05 et le 31/12/07 pour une durée minimale de 6 mois (art 200 decies nouveau ).Partie restitution (article 5). | -9 000 |
+| › Crédit d’impôt en faveur des jeunes de moins de 26 ans prenant un emploi dans un secteur en difficulté de recrutement entre le 01/07/05 et le 31/12/07 pour une durée minimale de 6 mois (art 200 decies nouveau ).Partie restitution (article 5). | -9 000 |
 <!-- /tableau -->
 
 <!-- p. 54 -->
@@ -3629,96 +3629,96 @@ Les dispositions proposées en projet de loi de finances de l’année ne sont p
 | État |  |  |  |  |
 | Impôt sur le revenu |  |  |  |  |
 | Mesures de la loi de finances pour 2008 |  |  |  |  |
-| ♦ Actualisation du barème de l'impôt sur le revenu 2007 : indexation des tranches de revenus et des seuils à 1,3%. Modification des articles 197 et 196 B du CGI (article 2) | -930 | -930 | -930 | -930 |
-| ♦ extension de la possibilité d’adhésion à une AGA (association de gestion agréée) aux titulaires de revenus BNC non professionnels soumis au régime de la déclaration contrôlée de droit ou sur option (article 5) | -10 | -10 | -10 | -10 |
-| ♦ Alinea I : Aménagement du régime fiscal des dividendes de sociétés européennes perçus par les particuliers. Option possible pour la taxation des dividendes à un prélèvement forfaitaire libératoire (PFL) de 18%, (b du 2 du I. de l'article 117 quater du CGI qui est créé). Versement du prélèvement au Trésor dans les 15 premiers jours du mois qui suit celui du paiement des revenus : II. de l'article 117 quater du CGI précité (ces modalités renvoient à l'alinéa IX de l'article 6 du projet de loi qui créent l'article 1671 C du CGI). Définition des modalités de paiement du prélèvement dans le cas de dividendes de source étrangère : III. de l'article 117 quater du CGI. Alinea III : Non-déductibilité en matière d'impôt sur le revenu de la CSG afférente aux dividendes soumis sur option au PFL. Modification de l'article 154 quinquies du CGI. Alinea IV 1° : Non imposition au barème (RCM) des dividendes soumis sur option au PFL. Modification du 1° du 3 de l'article 158 du CGI. Alinea IV 3° : Non-cumul du bénéfice des abattements de 40% et de 1.525 euros (ou 3.050 euros) en cas d'imposition au barème des dividendes avec le recours au PFL. Création du f du 3° du 3 de l'article 158 du CGI. Alinea VII : Non-application du crédit d'impôt de 50% plafonné à 115 euros ou 230 euros aux dividendes soumis sur option au PFL. Modification de l'article 200 septies du CGI. Alinea VIII : Précision selon laquelle le RFR tient compte des dividendes soumis sur option au PFL. Modification du c du 1° du IV de l'article 1417 du CGI. Sans incidence budgétaire à compter de 2009 (les revenus concernés entrant déjà dans le calcul du RFR). Alinea XIII : Incidence en matière d'impôt sur le revenu de la non-déduction de l'assiette de la CSG des frais de garde afférents aux revenus de capitaux mobiliers.Alinéa XIV 3° : Incidence en matière d'impôt sur le revenu de l'alignement des modalités de versements de la CSG sur ceux introduits pour le PFL sur dividendes (option) : déduction partielle anticipée de la CSG sur le revenu (article 10-I-III-IV-1° et 3°, VII-VIII-XIII-XIV-3°) | 0 | -1085 | -1085 | -1085 |
-| ♦ Revalorisation à 1,3% des seuils et limites de la prime pour l'emploi. Modification de l'article 200 sexies du CGI (article 7) | -290 | -290 | -290 | -290 |
-| ♦ Modification du crédit d'impôt sur le revenu accordé au titre des intérêts d'emprunts supportés à raison de l'acquisition ou de la construction de l'habitation principale créé par l'article 5 de la loi dite Travail Emploi et Pouvoir d'Achat. Taux du crédit porté de 20% à 40% pour les intérêts payés au titre de la première annuité de remboursement. Modification du V de l'article 200 quaterdecies du CGI (article 13-I) | -115 | -530 | -530 | -530 |
-| ♦ Exonération à l'impôt sur le revenu de l'avantage en nature résultant de la remise gratuite par l'employeur à leurs salariés de matériels informatiques et de logiciels nécessaires à leur utilisation entièrement amortis. Création du 31° bis de l'article 81 du CGI (article 31) | 0 | -3 | -3 | -3 |
-| ♦ Prorogation jusqu'au 31 décembre 2009 (au lieu du 31 décembre 2007), de l'exonération des plus values immobilières réalisées à l'occasion des cessions d'immeubles au profit des organismes de logements sociaux par les personnes physiques. Modification des 7° et 8° du II de l'article 150 U du CGI. Incidence en matière d'impôt sur le revenu (article 34-I) | -10 | -10 | 0 | 0 |
-| ♦ Relèvement de 16% à 18% du taux d'imposition des cessions de valeurs mobilières et droits sociaux. Application aux cessions réalisées à compter du 1er janvier 2008. Modification du 2 de l'article 200 A du CGI (article 74) | 0 | 200 | 200 | 200 |
-| ♦ Relèvement du seuil des gains de cessions de valeurs mobilières et de droits sociaux taxables de 20 000 € à 25 000 € par an pour les impositions de l'année 2008. Les plus-values de cession de valeurs mobilières et droits sociaux ne sont imposables que si le montant annuel des cessions excède ce seuil. Modification du 1 du I de l'article 150-0 A du CGI (article 75) | 0 | -15 | -15 | -15 |
-| ♦ Reconduction de la réduction d'impôt télé-déclaration avec limitation aux seuls primo-télé-déclarants. Application du dispositif aux impositions années 2007 à 2009. Modification de l'article 199 novodecies du CGI (article 8) | -20 | -20 | -20 | -20 |
+| Actualisation du barème de l'impôt sur le revenu 2007 : indexation des tranches de revenus et des seuils à 1,3%. Modification des articles 197 et 196 B du CGI (article 2) | -930 | -930 | -930 | -930 |
+| extension de la possibilité d’adhésion à une AGA (association de gestion agréée) aux titulaires de revenus BNC non professionnels soumis au régime de la déclaration contrôlée de droit ou sur option (article 5) | -10 | -10 | -10 | -10 |
+| Alinea I : Aménagement du régime fiscal des dividendes de sociétés européennes perçus par les particuliers. Option possible pour la taxation des dividendes à un prélèvement forfaitaire libératoire (PFL) de 18%, (b du 2 du I. de l'article 117 quater du CGI qui est créé). Versement du prélèvement au Trésor dans les 15 premiers jours du mois qui suit celui du paiement des revenus : II. de l'article 117 quater du CGI précité (ces modalités renvoient à l'alinéa IX de l'article 6 du projet de loi qui créent l'article 1671 C du CGI). Définition des modalités de paiement du prélèvement dans le cas de dividendes de source étrangère : III. de l'article 117 quater du CGI. Alinea III : Non-déductibilité en matière d'impôt sur le revenu de la CSG afférente aux dividendes soumis sur option au PFL. Modification de l'article 154 quinquies du CGI. Alinea IV 1° : Non imposition au barème (RCM) des dividendes soumis sur option au PFL. Modification du 1° du 3 de l'article 158 du CGI. Alinea IV 3° : Non-cumul du bénéfice des abattements de 40% et de 1.525 euros (ou 3.050 euros) en cas d'imposition au barème des dividendes avec le recours au PFL. Création du f du 3° du 3 de l'article 158 du CGI. Alinea VII : Non-application du crédit d'impôt de 50% plafonné à 115 euros ou 230 euros aux dividendes soumis sur option au PFL. Modification de l'article 200 septies du CGI. Alinea VIII : Précision selon laquelle le RFR tient compte des dividendes soumis sur option au PFL. Modification du c du 1° du IV de l'article 1417 du CGI. Sans incidence budgétaire à compter de 2009 (les revenus concernés entrant déjà dans le calcul du RFR). Alinea XIII : Incidence en matière d'impôt sur le revenu de la non-déduction de l'assiette de la CSG des frais de garde afférents aux revenus de capitaux mobiliers.Alinéa XIV 3° : Incidence en matière d'impôt sur le revenu de l'alignement des modalités de versements de la CSG sur ceux introduits pour le PFL sur dividendes (option) : déduction partielle anticipée de la CSG sur le revenu (article 10-I-III-IV-1° et 3°, VII-VIII-XIII-XIV-3°) | 0 | -1085 | -1085 | -1085 |
+| Revalorisation à 1,3% des seuils et limites de la prime pour l'emploi. Modification de l'article 200 sexies du CGI (article 7) | -290 | -290 | -290 | -290 |
+| Modification du crédit d'impôt sur le revenu accordé au titre des intérêts d'emprunts supportés à raison de l'acquisition ou de la construction de l'habitation principale créé par l'article 5 de la loi dite Travail Emploi et Pouvoir d'Achat. Taux du crédit porté de 20% à 40% pour les intérêts payés au titre de la première annuité de remboursement. Modification du V de l'article 200 quaterdecies du CGI (article 13-I) | -115 | -530 | -530 | -530 |
+| Exonération à l'impôt sur le revenu de l'avantage en nature résultant de la remise gratuite par l'employeur à leurs salariés de matériels informatiques et de logiciels nécessaires à leur utilisation entièrement amortis. Création du 31° bis de l'article 81 du CGI (article 31) | 0 | -3 | -3 | -3 |
+| Prorogation jusqu'au 31 décembre 2009 (au lieu du 31 décembre 2007), de l'exonération des plus values immobilières réalisées à l'occasion des cessions d'immeubles au profit des organismes de logements sociaux par les personnes physiques. Modification des 7° et 8° du II de l'article 150 U du CGI. Incidence en matière d'impôt sur le revenu (article 34-I) | -10 | -10 | 0 | 0 |
+| Relèvement de 16% à 18% du taux d'imposition des cessions de valeurs mobilières et droits sociaux. Application aux cessions réalisées à compter du 1er janvier 2008. Modification du 2 de l'article 200 A du CGI (article 74) | 0 | 200 | 200 | 200 |
+| Relèvement du seuil des gains de cessions de valeurs mobilières et de droits sociaux taxables de 20 000 € à 25 000 € par an pour les impositions de l'année 2008. Les plus-values de cession de valeurs mobilières et droits sociaux ne sont imposables que si le montant annuel des cessions excède ce seuil. Modification du 1 du I de l'article 150-0 A du CGI (article 75) | 0 | -15 | -15 | -15 |
+| Reconduction de la réduction d'impôt télé-déclaration avec limitation aux seuls primo-télé-déclarants. Application du dispositif aux impositions années 2007 à 2009. Modification de l'article 199 novodecies du CGI (article 8) | -20 | -20 | -20 | -20 |
 | impôts relatif aux dépenses d'équipements de l'habitation principale et modifiant l'article 18 bis de Arrêté du 13 novembre 2007 pris pour l'application de l'article 200 quater du code général des l'annexe IV à ce code Mesures de la loi de finances pour 2008 |  |  |  |  |
-| ♦ Restriction du champ d'application du crédit d'impôt en faveur du développement durable | 0 | 770 | 770 | 770 |
+| Restriction du champ d'application du crédit d'impôt en faveur du développement durable | 0 | 770 | 770 | 770 |
 | Mesures de la loi de finances rectificative pour 2007 |  |  |  |  |
-| ♦ Création d’une réduction d’impôt au titre des travaux de conservation et de restauration des objets mobiliers classés monuments historiques. Taux de 25%, dépenses retenues dans la limite de 20.000 €. Le bénéfice de la réduction d’impôt est subordonné à l’exposition au public pendant une durée de cinq ans. Dispositif applicable à compter des revenus 2008. Création de l’article 199 duovicies du CGI(article 23-I) | 0 | -1 | -1 | -1 |
-| ♦ Extension du dispositif dit Borloo ancien (déduction spécifique sur les revenus fonciers), qui concerne les logements ayant fait l'objet d'un conventionnement de niveau social ou très social avec l'ANAH, donnés en location à des organismes publics ou privés qui les sous-louent à des demandeurs reconnus prioritaires par la commission de médiation instituée par la loi sur le droit au logement opposable, aux logements qui font l'objet d'un conventionnement de niveau intermédiaire, exploités dans les mêmes conditions par les organismes publics ou privés, ou destinés à l'hébergement des demandeurs visés à l'article L.441-2-3 (article 25) | -1 | -2 | -3 | -4 |
-| ♦ Extension de la période de tolérance de dépassement du chiffre d'affaire du régime micro BIC ou spécial BNC à 2 ans. Suppression de la limite d'application de l'abattement représentatif de frais et charges au premier seuil : celui-ci est dorénavant applicable jusqu'à concurrence du seuil de tolérance. Disposition applicable à compter du 1er janvier 2008. Modification des I de l'article 50-0 et 3 de l'article 102 ter du CGI (article 49-I et II) | 0 | -3 | -3 | -3 |
-| ♦ Prorogation pour 3 ans jusqu'en 2010 du crédit d'impôt en faveur de l'agriculture biologique. Modification de l'article 244 quater L du CGI (article 56) | 0 | -8 | -8 | -8 |
-| ♦ Suppression du crédit d'impôt véhicule propre consécutive à la création d'un malus applicable aux voitures particulières les plus polluantes (éco-pastille). Abrogation de l'article 200 quinquies du CGI (article 63-III). | 0 | 15 | 15 | 15 |
-| ♦ Alignement de la situation des contribuables qui assument la charge d’enfants issus d’une précédente union sur celle des contribuables qui ont des enfants issus de leur mariage avec le conjoint décédé (maintient du quotient conjugal à 2 parts). Modification de l'article 194 du CGI (article 93) | 0 | -10 | -10 | -10 |
+| Création d’une réduction d’impôt au titre des travaux de conservation et de restauration des objets mobiliers classés monuments historiques. Taux de 25%, dépenses retenues dans la limite de 20.000 €. Le bénéfice de la réduction d’impôt est subordonné à l’exposition au public pendant une durée de cinq ans. Dispositif applicable à compter des revenus 2008. Création de l’article 199 duovicies du CGI(article 23-I) | 0 | -1 | -1 | -1 |
+| Extension du dispositif dit Borloo ancien (déduction spécifique sur les revenus fonciers), qui concerne les logements ayant fait l'objet d'un conventionnement de niveau social ou très social avec l'ANAH, donnés en location à des organismes publics ou privés qui les sous-louent à des demandeurs reconnus prioritaires par la commission de médiation instituée par la loi sur le droit au logement opposable, aux logements qui font l'objet d'un conventionnement de niveau intermédiaire, exploités dans les mêmes conditions par les organismes publics ou privés, ou destinés à l'hébergement des demandeurs visés à l'article L.441-2-3 (article 25) | -1 | -2 | -3 | -4 |
+| Extension de la période de tolérance de dépassement du chiffre d'affaire du régime micro BIC ou spécial BNC à 2 ans. Suppression de la limite d'application de l'abattement représentatif de frais et charges au premier seuil : celui-ci est dorénavant applicable jusqu'à concurrence du seuil de tolérance. Disposition applicable à compter du 1er janvier 2008. Modification des I de l'article 50-0 et 3 de l'article 102 ter du CGI (article 49-I et II) | 0 | -3 | -3 | -3 |
+| Prorogation pour 3 ans jusqu'en 2010 du crédit d'impôt en faveur de l'agriculture biologique. Modification de l'article 244 quater L du CGI (article 56) | 0 | -8 | -8 | -8 |
+| Suppression du crédit d'impôt véhicule propre consécutive à la création d'un malus applicable aux voitures particulières les plus polluantes (éco-pastille). Abrogation de l'article 200 quinquies du CGI (article 63-III). | 0 | 15 | 15 | 15 |
+| Alignement de la situation des contribuables qui assument la charge d’enfants issus d’une précédente union sur celle des contribuables qui ont des enfants issus de leur mariage avec le conjoint décédé (maintient du quotient conjugal à 2 parts). Modification de l'article 194 du CGI (article 93) | 0 | -10 | -10 | -10 |
 | Mesures de la loi de modernisation économique |  |  |  |  |
-| ♦ Création d’un dispositif de prélèvement fiscal libératoire forfaitaire pour les très petites entreprises. Manque à gagner en matière d'impôt sur le revenu du fait de l'option, étant entendu que les revenus autres que ceux soumis à la ""flat tax"" sont soumis au taux effectif d'imposition. Modification du second alinéa du 2 du II de l'article 163 quatervicies du CGI (article 1) | 0 | 0 | -80 | -80 |
-| ♦ Amélioration du dispositif des bons de souscription de parts de créateur d'entreprise (BSPCE) applicable aux BSPCE attribués à compter du 30 juin 2008, l’ensemble de ces exonérations concernant les bons attribués du 30 juin 2008 au 30 juin 2011. Modification de l'article 163 bis G du CGI (article 33-I et II) | 0 | -2 | -5 | -5 |
-| ♦ Aménagements et relèvement des plafonds de la réduction d'impôt au titre des intérêts d'emprunts souscrits par une personne physique en vue de financer la reprise d'une entreprise exploitée sous forme de société soumise à l'impôt sur les sociétés. La mesure s'applique aux emprunts contractés jusqu'au 31 décembre 2011 et aux intérêts payés à compter du 1er janvier 2008. Modification de l'article 199 terdecies-0 B du CGI (article 67) | 0 | -5 | -5 | -5 |
-| ♦ Rehaussement des seuils prévus pour l’application des régimes des micro-entreprises aux opérations d’achat-revente (bénéfices industriels et commerciaux) et aux opérations de prestations de services (bénéfices industriels et commerciaux et bénéfices non commerciaux). Pour les BIC ventes de 76300 euros à 80000 euros, pour les BIC PS et les BNC de 27000 à 32000 euros. Ces dispositions sont applicables aux exercices ouverts à compter du 1er janvier 2009. Incidence en matière d'impôt sur le revenu. Modification des articles 50-0 et 102 ter du CGI (article 2-I, II et III) | 0 | 0 | 30 | 30 |
-| ♦ Création du régime de transparence fiscale pour les sociétés en amorçage. Possibilité donnée à certaines sociétés de capitaux (SA et SARL) d'opter pour le régime des sociétés de personnes prévu à l'article 8 du CGI. L'option concerne les sociétés employant moins de 50 salariés et ayant réalisé un chiffre d'affaires annuel ou un total de bilan inférieur à 10 millions d'euros au cours de l'exercice. La société doit en outre être créée depuis moins de cinq ans. Le capital de la société doit être détenu à hauteur de 50% par des personnes physiques et à hauteur de 34% au moins par des personnes ayant, au sein de ces sociétés, la qualité de président, directeur général, président du conseil de surveillance, membre du directoire ou gérant. Ces dispositions sont applicables aux impositions dues au titre des exercices ouverts à compter de la date de publication de la loi. La mesure est applicable aux impositions dues au titre des exercices ouverts à compter de la publication de la loi. Création de l'article 239 bis AB du CGI (article 30) | 0 | -21 | -63 | -63 |
+| Création d’un dispositif de prélèvement fiscal libératoire forfaitaire pour les très petites entreprises. Manque à gagner en matière d'impôt sur le revenu du fait de l'option, étant entendu que les revenus autres que ceux soumis à la ""flat tax"" sont soumis au taux effectif d'imposition. Modification du second alinéa du 2 du II de l'article 163 quatervicies du CGI (article 1) | 0 | 0 | -80 | -80 |
+| Amélioration du dispositif des bons de souscription de parts de créateur d'entreprise (BSPCE) applicable aux BSPCE attribués à compter du 30 juin 2008, l’ensemble de ces exonérations concernant les bons attribués du 30 juin 2008 au 30 juin 2011. Modification de l'article 163 bis G du CGI (article 33-I et II) | 0 | -2 | -5 | -5 |
+| Aménagements et relèvement des plafonds de la réduction d'impôt au titre des intérêts d'emprunts souscrits par une personne physique en vue de financer la reprise d'une entreprise exploitée sous forme de société soumise à l'impôt sur les sociétés. La mesure s'applique aux emprunts contractés jusqu'au 31 décembre 2011 et aux intérêts payés à compter du 1er janvier 2008. Modification de l'article 199 terdecies-0 B du CGI (article 67) | 0 | -5 | -5 | -5 |
+| Rehaussement des seuils prévus pour l’application des régimes des micro-entreprises aux opérations d’achat-revente (bénéfices industriels et commerciaux) et aux opérations de prestations de services (bénéfices industriels et commerciaux et bénéfices non commerciaux). Pour les BIC ventes de 76300 euros à 80000 euros, pour les BIC PS et les BNC de 27000 à 32000 euros. Ces dispositions sont applicables aux exercices ouverts à compter du 1er janvier 2009. Incidence en matière d'impôt sur le revenu. Modification des articles 50-0 et 102 ter du CGI (article 2-I, II et III) | 0 | 0 | 30 | 30 |
+| Création du régime de transparence fiscale pour les sociétés en amorçage. Possibilité donnée à certaines sociétés de capitaux (SA et SARL) d'opter pour le régime des sociétés de personnes prévu à l'article 8 du CGI. L'option concerne les sociétés employant moins de 50 salariés et ayant réalisé un chiffre d'affaires annuel ou un total de bilan inférieur à 10 millions d'euros au cours de l'exercice. La société doit en outre être créée depuis moins de cinq ans. Le capital de la société doit être détenu à hauteur de 50% par des personnes physiques et à hauteur de 34% au moins par des personnes ayant, au sein de ces sociétés, la qualité de président, directeur général, président du conseil de surveillance, membre du directoire ou gérant. Ces dispositions sont applicables aux impositions dues au titre des exercices ouverts à compter de la date de publication de la loi. La mesure est applicable aux impositions dues au titre des exercices ouverts à compter de la publication de la loi. Création de l'article 239 bis AB du CGI (article 30) | 0 | -21 | -63 | -63 |
 | Impôt sur les sociétés |  |  |  |  |
 | Mesures de la loi de finances pour 2008 |  |  |  |  |
-| ♦ Suppression de la déduction de certaines sanctions et pénalités (sanctions pécuniaires et pénalités de toute nature mises à la charge des contrevenants à des obligations légales) Modification du 2 de l'article 39 du CGI. Dispositions applicables aux exercices clos à compter du 31 décembre 2007 (article 23) | 20 | 20 | 20 | 20 |
-| ♦ Exonération totale puis partielle en matière d'impôt sur les sociétés des bénéfices réalisés par les jeunes entreprises universitaires (JEU). Une entreprise est qualifiée de JEU sous condition qu'elle soit dirigée ou détenue directement à hauteur de 10% au moins seuls ou conjointement par des étudiants, docteurs ou diplômés d'un master etc. et qu'elle poursuive pour activité principale la valorisation de travaux de recherche auxquels ces dirigeants ou ces associés ont participé au sein d'un établissement d'enseignement supérieur habilité à délivrer un diplôme conférant au moins le grade de master. Dispositions applicables aux exercices ouverts à compter du 1er janvier 2008. Modification du 3° de l'article 44 sexies-0 A du CGI (article 71) | 0 | -5 | -5 | -5 |
-| ♦ Réforme du crédit d'impôt en faveur de la recherche. Suppression de la part en accroissement. Création d'une part en volume au taux de 30% jusqu'à 100 M€ de dépenses et de 5% au-delà, ce taux étant porté à 50% et à 40 % au titre respectivement de la première et la deuxième année qui suivent l'expiration d'une période de cinq années consécutives au titre desquelles l'entreprise n'a pas bénéficié du crédit d'impôt. Suppression du plafond global de 16 M€. Le dispositif s'applique aux dépenses de recherche exposées à compter du 1er janvier 2008. Modification de l'article 244 quater B du CGI (article 69-I 1° et VII)) | 0 | -546 | -613 | -681 |
-| ♦ Prorogation de la taxation atténuée au taux de 16,5 % (majoré des contributions additionnelles à l'IS visées aux articles 235 ter ZA et 235 ter ZC du CGI) en faveur des plus-values nettes dégagées lors d'une réévaluation libre d'immeubles et de titres de sociétés à prépondérance immobilière aux réévaluations appliquées jusqu'au 31 décembre 2009. Jusqu'alors imposition au taux réduit était applicable aux réévaluations réalisées entre le 1er janvier 2004 et le 31 décembre 2007. Modification de l'article 238 bis JA du CGI (article 30) | 0 | 80 | 80 | 80 |
-| ♦ Assujettissement au taux de droit commun de 33,1/3% au lieu du taux réduit de 15% des plus ou moins-values sur titres de sociétés non cotées à prépondérance immobilière pour les entreprises soumises à l'impôt sur les sociétés. Disposition applicable pour la détermination du résultat des exercices clos à compter du 26 septembre 2007. Modification du vingtième alinéa du 5° du 1 de l'article 39 du CGI. Création du a sexies-0 bis du 219 du CGI (article 26) | 25 | 100 | 100 | 100 |
-| ♦ Incidence en matière d’impôt sur les sociétés de la revalorisation des valeurs locatives foncières servant de base aux impôts directs locaux de 1,016 en 2008 (article 77) | 5 | 5 | 5 | 5 |
-| ♦ Prorogation jusqu'au 31 décembre 2009 (au lieu du 31 décembre 2008), de la taxation au taux réduit de 16,5% au lieu du taux de droit commun à l'impôt sur les sociétés des plus values immobilières réalisées à l'occasion des cessions d'immeubles au profit des organismes de logements sociaux par les personnes morales. Modification du V de l'article 210 E du CGI. Incidence en matière d'impôt sur les sociétés. Partie imputation (article 34-II) | 0 | -1 | -10 | 0 |
+| Suppression de la déduction de certaines sanctions et pénalités (sanctions pécuniaires et pénalités de toute nature mises à la charge des contrevenants à des obligations légales) Modification du 2 de l'article 39 du CGI. Dispositions applicables aux exercices clos à compter du 31 décembre 2007 (article 23) | 20 | 20 | 20 | 20 |
+| Exonération totale puis partielle en matière d'impôt sur les sociétés des bénéfices réalisés par les jeunes entreprises universitaires (JEU). Une entreprise est qualifiée de JEU sous condition qu'elle soit dirigée ou détenue directement à hauteur de 10% au moins seuls ou conjointement par des étudiants, docteurs ou diplômés d'un master etc. et qu'elle poursuive pour activité principale la valorisation de travaux de recherche auxquels ces dirigeants ou ces associés ont participé au sein d'un établissement d'enseignement supérieur habilité à délivrer un diplôme conférant au moins le grade de master. Dispositions applicables aux exercices ouverts à compter du 1er janvier 2008. Modification du 3° de l'article 44 sexies-0 A du CGI (article 71) | 0 | -5 | -5 | -5 |
+| Réforme du crédit d'impôt en faveur de la recherche. Suppression de la part en accroissement. Création d'une part en volume au taux de 30% jusqu'à 100 M€ de dépenses et de 5% au-delà, ce taux étant porté à 50% et à 40 % au titre respectivement de la première et la deuxième année qui suivent l'expiration d'une période de cinq années consécutives au titre desquelles l'entreprise n'a pas bénéficié du crédit d'impôt. Suppression du plafond global de 16 M€. Le dispositif s'applique aux dépenses de recherche exposées à compter du 1er janvier 2008. Modification de l'article 244 quater B du CGI (article 69-I 1° et VII)) | 0 | -546 | -613 | -681 |
+| Prorogation de la taxation atténuée au taux de 16,5 % (majoré des contributions additionnelles à l'IS visées aux articles 235 ter ZA et 235 ter ZC du CGI) en faveur des plus-values nettes dégagées lors d'une réévaluation libre d'immeubles et de titres de sociétés à prépondérance immobilière aux réévaluations appliquées jusqu'au 31 décembre 2009. Jusqu'alors imposition au taux réduit était applicable aux réévaluations réalisées entre le 1er janvier 2004 et le 31 décembre 2007. Modification de l'article 238 bis JA du CGI (article 30) | 0 | 80 | 80 | 80 |
+| Assujettissement au taux de droit commun de 33,1/3% au lieu du taux réduit de 15% des plus ou moins-values sur titres de sociétés non cotées à prépondérance immobilière pour les entreprises soumises à l'impôt sur les sociétés. Disposition applicable pour la détermination du résultat des exercices clos à compter du 26 septembre 2007. Modification du vingtième alinéa du 5° du 1 de l'article 39 du CGI. Création du a sexies-0 bis du 219 du CGI (article 26) | 25 | 100 | 100 | 100 |
+| Incidence en matière d’impôt sur les sociétés de la revalorisation des valeurs locatives foncières servant de base aux impôts directs locaux de 1,016 en 2008 (article 77) | 5 | 5 | 5 | 5 |
+| Prorogation jusqu'au 31 décembre 2009 (au lieu du 31 décembre 2008), de la taxation au taux réduit de 16,5% au lieu du taux de droit commun à l'impôt sur les sociétés des plus values immobilières réalisées à l'occasion des cessions d'immeubles au profit des organismes de logements sociaux par les personnes morales. Modification du V de l'article 210 E du CGI. Incidence en matière d'impôt sur les sociétés. Partie imputation (article 34-II) | 0 | -1 | -10 | 0 |
 | Mesure de la loi de finances rectificative pour 2007 |  |  |  |  |
-| ♦ Reconduction pour un an (avant le 1er janvier 2009) des dispositifs d'amortissement exceptionnel en faveur de l'environnement prévus aux articles 39 AB, 39 quinquies DA, 39 quinquies E, 39 quinquies F et 39 quinquies FC du CGI (article 47) (article 47) | 0 | -50 | -40 | 20 |
-| ♦ Renforcement du dispositif du crédit d'impôt en faveur des entreprises de production phonographique. Extension aux dépenses de personnel permanent, aménagement de la condition de francophonie (ou langue régionale française), augmentation du taux de décote à 70%, augmentation du plafond à 700.000 € pour toutes les entreprises et à 1.100.000 € pour les entreprises qui maintiennent leur effectif permanent et qui effectuent un effort particulier dans la vente légale de musique numérique. Modification de l'article 220 octies du CGI (article 51) | 0 | -8 | -8 | -8 |
-| ♦ Crédit d'impôt pour création de jeux vidéo (article 244 quater S du CGI). Refonte du dispositif suite à l'accord de la commission européenne du 12 décembre dernier : nouveaux critères liés à la créativité française et européenne en matière de jeu vidéo, à la qualité, l'originalité ou le caractère innovant de l’œuvre ; ouverture aux dépenses de sous-traitance dans la limite d’un plafond de dépenses d’un million d’euros. Création de l'article 220 terdecies du CGI (et suppression concomitante de l'article 244 quater S du CGI) (article 91) | 0 | -12 | -12 | -12 |
-| ♦ Extension du régime fiscal des sociétés mères aux participations détenues par les SACICAP (en dessous de 5%) dans le capital du crédit immobilier de France développement (CIFD), dès lors que la participation des SACICAP dans le CIFD, appréciée individuellement ou conjointement, est au moins égale à 22,8 millions d'euros. Modification du 9 de l'article 145 du CGI (article 21) | -10 | -10 | -10 | -10 |
-| ♦ Glissement de 2 mois des références des dates d'offre de prêt au taux zéro, pour le millésime de prise en compte des revenus imposables. Cette mesure permet une adaptation du nouveau calendrier de la campagne de déclarations de revenus issue de la mise en œuvre de la déclaration pré remplie. Disposition applicable à compter de 2009. Modification du I de l'article 244 quater J du CGI (article 26) | 0 | -11 | -21 | -22 |
-| ♦ Incidence en matière d’impôt sur les sociétés de l’instauration d'une taxe de 2% sur les ventes au détail de poissons, crustacés et mollusques ou invertébrés marins ainsi que de produits alimentaires dont le poids comporte pour plus de 30% de tels produits de la mer. Création de l'article 302 bis KF du CGI (article 60). | 0 | -20 | -20 | -20 |
-| ♦ Déduction de l'assiette de l'impôt sur les sociétés des sociétés coopératives d'intérêt collectif (SCIC) de la part des excédents mis en réserves impartageables. Création du 5 ter de l'article 206 du CGI (article 50) | 0 | -1 | -1 | -1 |
-| ♦ Décalage d'un an de la mise en œuvre pour les mutuelles et unions régies par le code de la mutualité, institutions de prévoyance régies par le titre III du livre IX du code de la sécurité sociale ou par le livre VII du code rural, de l'exonération, sous certaines conditions, de l'impôt sur les sociétés de leurs résultats, y compris la quote-part des produits financiers, afférents aux opérations portant sur la gestion des contrats d'assurance maladie complémentaire dits solidaires et responsables et relatifs à des opérations individuelles et collectives à adhésion facultative ou aux opérations collectives à adhésion obligatoire. Entrée en vigueur pour les exercices ouverts à compter du 1er janvier 2009. Disposition prévue par l'article 88 I du PLFR 2006 et codifiée au 2 de l'article 207 du CGI (article 28) | 0 | 10 | -40 | -40 |
-| ♦ Décalage d'un an de la mise en œuvre pour les entreprises d'assurances régies par le code des assurances, de l'exonération, sous certaines conditions, de l'impôt sur les sociétés de leurs résultats, y compris la quote-part des produits financiers, afférents aux opérations portant sur la gestion des contrats d'assurance maladie complémentaire dits solidaires et responsables et relatifs à des opérations individuelles et collectives à adhésion facultative ou aux opérations collectives à adhésion obligatoire. Entrée en vigueur pour les exercices ouverts à compter du 1er janvier 2009. Disposition prévue par l'article 88 I du PLFR 2006 et codifiée au 2 de l'article 207 du CGI (article 28) | 0 | 225 | 75 | 75 |
+| Reconduction pour un an (avant le 1er janvier 2009) des dispositifs d'amortissement exceptionnel en faveur de l'environnement prévus aux articles 39 AB, 39 quinquies DA, 39 quinquies E, 39 quinquies F et 39 quinquies FC du CGI (article 47) (article 47) | 0 | -50 | -40 | 20 |
+| Renforcement du dispositif du crédit d'impôt en faveur des entreprises de production phonographique. Extension aux dépenses de personnel permanent, aménagement de la condition de francophonie (ou langue régionale française), augmentation du taux de décote à 70%, augmentation du plafond à 700.000 € pour toutes les entreprises et à 1.100.000 € pour les entreprises qui maintiennent leur effectif permanent et qui effectuent un effort particulier dans la vente légale de musique numérique. Modification de l'article 220 octies du CGI (article 51) | 0 | -8 | -8 | -8 |
+| Crédit d'impôt pour création de jeux vidéo (article 244 quater S du CGI). Refonte du dispositif suite à l'accord de la commission européenne du 12 décembre dernier : nouveaux critères liés à la créativité française et européenne en matière de jeu vidéo, à la qualité, l'originalité ou le caractère innovant de l’œuvre ; ouverture aux dépenses de sous-traitance dans la limite d’un plafond de dépenses d’un million d’euros. Création de l'article 220 terdecies du CGI (et suppression concomitante de l'article 244 quater S du CGI) (article 91) | 0 | -12 | -12 | -12 |
+| Extension du régime fiscal des sociétés mères aux participations détenues par les SACICAP (en dessous de 5%) dans le capital du crédit immobilier de France développement (CIFD), dès lors que la participation des SACICAP dans le CIFD, appréciée individuellement ou conjointement, est au moins égale à 22,8 millions d'euros. Modification du 9 de l'article 145 du CGI (article 21) | -10 | -10 | -10 | -10 |
+| Glissement de 2 mois des références des dates d'offre de prêt au taux zéro, pour le millésime de prise en compte des revenus imposables. Cette mesure permet une adaptation du nouveau calendrier de la campagne de déclarations de revenus issue de la mise en œuvre de la déclaration pré remplie. Disposition applicable à compter de 2009. Modification du I de l'article 244 quater J du CGI (article 26) | 0 | -11 | -21 | -22 |
+| Incidence en matière d’impôt sur les sociétés de l’instauration d'une taxe de 2% sur les ventes au détail de poissons, crustacés et mollusques ou invertébrés marins ainsi que de produits alimentaires dont le poids comporte pour plus de 30% de tels produits de la mer. Création de l'article 302 bis KF du CGI (article 60). | 0 | -20 | -20 | -20 |
+| Déduction de l'assiette de l'impôt sur les sociétés des sociétés coopératives d'intérêt collectif (SCIC) de la part des excédents mis en réserves impartageables. Création du 5 ter de l'article 206 du CGI (article 50) | 0 | -1 | -1 | -1 |
+| Décalage d'un an de la mise en œuvre pour les mutuelles et unions régies par le code de la mutualité, institutions de prévoyance régies par le titre III du livre IX du code de la sécurité sociale ou par le livre VII du code rural, de l'exonération, sous certaines conditions, de l'impôt sur les sociétés de leurs résultats, y compris la quote-part des produits financiers, afférents aux opérations portant sur la gestion des contrats d'assurance maladie complémentaire dits solidaires et responsables et relatifs à des opérations individuelles et collectives à adhésion facultative ou aux opérations collectives à adhésion obligatoire. Entrée en vigueur pour les exercices ouverts à compter du 1er janvier 2009. Disposition prévue par l'article 88 I du PLFR 2006 et codifiée au 2 de l'article 207 du CGI (article 28) | 0 | 10 | -40 | -40 |
+| Décalage d'un an de la mise en œuvre pour les entreprises d'assurances régies par le code des assurances, de l'exonération, sous certaines conditions, de l'impôt sur les sociétés de leurs résultats, y compris la quote-part des produits financiers, afférents aux opérations portant sur la gestion des contrats d'assurance maladie complémentaire dits solidaires et responsables et relatifs à des opérations individuelles et collectives à adhésion facultative ou aux opérations collectives à adhésion obligatoire. Entrée en vigueur pour les exercices ouverts à compter du 1er janvier 2009. Disposition prévue par l'article 88 I du PLFR 2006 et codifiée au 2 de l'article 207 du CGI (article 28) | 0 | 225 | 75 | 75 |
 | Mesures de la loi de financement de la sécurité sociale pour 2008 |  |  |  |  |
-| ♦ Incidence de la déductibilité en matière d'impôt sur les sociétés de la contribution patronale sur les attributions d'options de souscription ou d'achat d'actions et sur les attributions d'actions gratuites (article 13-I) | -20 | -70 | -70 | -70 |
+| Incidence de la déductibilité en matière d'impôt sur les sociétés de la contribution patronale sur les attributions d'options de souscription ou d'achat d'actions et sur les attributions d'actions gratuites (article 13-I) | -20 | -70 | -70 | -70 |
 | Autres impôts directs et taxes assimilées |  |  |  |  |
 | › Mesures de la loi de finances pour 2008 |  |  |  |  |
-| › ♦ Alinea I : Aménagement du régime fiscal des dividendes de sociétés européennes perçus par les particuliers. Option possible pour la taxation des dividendes à un prélèvement forfaitaire libératoire (PFL) de 18%, (b du 2 du I. de l'article 117 quater du CGI qui est créé). Versement du prélèvement au Trésor dans les 15 premiers jours du mois qui suit celui du paiement des revenus : II. de l'article 117 quater du CGI précité (ces modalités renvoient à l'alinéa IX de l'article 6 du projet de loi qui créent l'article 1671 C du CGI). Définition des modalités de paiement du prélèvement dans le cas de dividendes de source étrangère : III. de l'article 117 quater du CGI.Alinea III : Non-déductibilité en matière d'impôt sur le revenu de la CSG afférente aux dividendes soumis sur option au PFL. Modification de l'article 154 quinquies du CGI. Alinea IV 1° : Non imposition au barème (RCM) des dividendes soumis sur option au PFL. Modification du 1° du 3 de l'article 158 du CGI. Alinea IV 3° : Non-cumul du bénéfice des abattements de 40% et de 1.525 euros (ou 3.050 euros) en cas d'imposition au barème des dividendes avec le recours au PFL. Création du f du 3° du 3 de l'article 158 du CGI. Alinea VII : Non-application du crédit d'impôt de 50% plafonné à 115 euros ou 230 euros aux dividendes soumis sur option au PFL. Modification de l'article 200 septies du CGI. Alinea VIII : Précision selon laquelle le RFR tient compte des dividendes soumis sur option au PFL. Modification du c du 1° du IV de l'article 1417 du CGI. Sans incidence budgétaire à compter de 2009 (les revenus concernés entrant déjà dans le calcul du RFR). Alinea XIII : Incidence en matière d'impôt sur le revenu de la non-déduction de l'assiette de la CSG des frais de garde afférents aux revenus de capitaux mobiliers. Alinéa XIV 3° : Incidence en matière d'impôt sur le revenu de l'alignement des modalités de versements de la CSG sur ceux introduits pour le PFL sur dividendes (option) : déduction partielle anticipée de la CSG sur le revenu (article 10) | 931 | 931 | 931 | 931 |
-| › ♦ Alinea II : Relèvement de 16% à 18% du prélèvement libératoire sur les produits de taux (obligations, titres participatifs, bons et autres titres de créances...). Modifications des 1°, 1° bis, 6°, 7°, 8° et 9° du III bis de l'article 125 A et du premier alinéa de l'article 125 C du CGI (article 10-II) | 75 | 75 | 75 | 75 |
-| › ♦ Cessions de droits sociaux d'une société à prépondérance immobilière. Alinéa I : L'appréciation de la composition du capital (plus de 50% de l'actif composé d'immeubles bâtis ou non bâtis) des sociétés à prépondérance immobilière s'apprécie à la clotûre du ou des seuls exercices clos ou à défaut à la date de la cession des droits sociaux, si la société dont les droits sociaux sont cédés n'a pas encore clos son troisième exercice (modification de l'article 150 UB du CGI). Alinéa II : Les plus-values réalisées par les porteurs lors de la cession ou du rachat de parts ou droits dans des organismes de droit étranger qui ont un objet équivalent et sont de forme similaire aux FPI mentionnés à l'article 230 nonies du CGI (création du a bis de l'article 150 UC du CGI). Alinéa III : Sont définies comme des revenus de source étrangère (modification du e du I de l'article 164 B du CGI et création des e bis et e ter du I de l'article 164 B du CGI) : - les plus-values mentionnées aux articles 150 U, 150 UB et 150 UC du CGI lorsqu'elles sont relatives à des biens immobiliers situés en France, à des FPI ou à des parts ou droits dans des organismes de droit étranger, à des droits sociaux ou groupements qui relèvent des articles 8 à 8 ter du CGI (§ e bis). Les plus-values qui résultent de la cession d'actions de sociétés d'investissements immobiliers cotées, d'actions de sociétés de placement à prépondérance immobilières à capital variable (§ e ter). Alinéa IV : Les plus-values de titres de sociétés immobilières cotées définies aux e bis et e ter de l'article 164 B du CGI, réalisées par des non-résidents, sont soumises à un prélèvement dont le taux est fixé au troisième alinéa du a du I de l'article 219 du CGI. (modification de l'article 244 bis A du CGI). Application aux cessions de aux rachats intervenues à compter du 1er janvier 2008. Partie imputée en matière d'impôt sur le revenu. Création du a bis de l'article 150 UC du CGI, modification du e du I de l'article 164 B du CGI et création des e bis et e ter du I de l'article 164 B du CGI, modification de l'article 244 bis A du CGI (article 27) | 20 | 20 | 20 | 20 |
-| › ♦ Redevance audiovisuelle. Pérennisation du dégrèvement de la redevance audiovisuelle pour les personnes atteintes d'une invalidité ou d'une infirmité d'au moins 80% à condition que leurs revenus n'excèdent pas les limites prévues au I de l'article 1417 du CGI et que ces personnes ne soient pas passibles de l'ISF. Modification du deuxième alinéa du 3° de l'article 1605 bis du CGI (article 142) | 0 | -3 | -3 | -3 |
-| › ♦ Incidence du relèvement de 16% à 18% du taux d'imposition des cessions de valeurs mobilières et droits sociaux sur le taux d'imposition des plus-values de même nature réalisées par les non-résidents. Modification implicite de l'article 244 bis B du CGI (article 74) | 1 | 1 | 1 | 1 |
+| › Alinea I : Aménagement du régime fiscal des dividendes de sociétés européennes perçus par les particuliers. Option possible pour la taxation des dividendes à un prélèvement forfaitaire libératoire (PFL) de 18%, (b du 2 du I. de l'article 117 quater du CGI qui est créé). Versement du prélèvement au Trésor dans les 15 premiers jours du mois qui suit celui du paiement des revenus : II. de l'article 117 quater du CGI précité (ces modalités renvoient à l'alinéa IX de l'article 6 du projet de loi qui créent l'article 1671 C du CGI). Définition des modalités de paiement du prélèvement dans le cas de dividendes de source étrangère : III. de l'article 117 quater du CGI.Alinea III : Non-déductibilité en matière d'impôt sur le revenu de la CSG afférente aux dividendes soumis sur option au PFL. Modification de l'article 154 quinquies du CGI. Alinea IV 1° : Non imposition au barème (RCM) des dividendes soumis sur option au PFL. Modification du 1° du 3 de l'article 158 du CGI. Alinea IV 3° : Non-cumul du bénéfice des abattements de 40% et de 1.525 euros (ou 3.050 euros) en cas d'imposition au barème des dividendes avec le recours au PFL. Création du f du 3° du 3 de l'article 158 du CGI. Alinea VII : Non-application du crédit d'impôt de 50% plafonné à 115 euros ou 230 euros aux dividendes soumis sur option au PFL. Modification de l'article 200 septies du CGI. Alinea VIII : Précision selon laquelle le RFR tient compte des dividendes soumis sur option au PFL. Modification du c du 1° du IV de l'article 1417 du CGI. Sans incidence budgétaire à compter de 2009 (les revenus concernés entrant déjà dans le calcul du RFR). Alinea XIII : Incidence en matière d'impôt sur le revenu de la non-déduction de l'assiette de la CSG des frais de garde afférents aux revenus de capitaux mobiliers. Alinéa XIV 3° : Incidence en matière d'impôt sur le revenu de l'alignement des modalités de versements de la CSG sur ceux introduits pour le PFL sur dividendes (option) : déduction partielle anticipée de la CSG sur le revenu (article 10) | 931 | 931 | 931 | 931 |
+| › Alinea II : Relèvement de 16% à 18% du prélèvement libératoire sur les produits de taux (obligations, titres participatifs, bons et autres titres de créances...). Modifications des 1°, 1° bis, 6°, 7°, 8° et 9° du III bis de l'article 125 A et du premier alinéa de l'article 125 C du CGI (article 10-II) | 75 | 75 | 75 | 75 |
+| › Cessions de droits sociaux d'une société à prépondérance immobilière. Alinéa I : L'appréciation de la composition du capital (plus de 50% de l'actif composé d'immeubles bâtis ou non bâtis) des sociétés à prépondérance immobilière s'apprécie à la clotûre du ou des seuls exercices clos ou à défaut à la date de la cession des droits sociaux, si la société dont les droits sociaux sont cédés n'a pas encore clos son troisième exercice (modification de l'article 150 UB du CGI). Alinéa II : Les plus-values réalisées par les porteurs lors de la cession ou du rachat de parts ou droits dans des organismes de droit étranger qui ont un objet équivalent et sont de forme similaire aux FPI mentionnés à l'article 230 nonies du CGI (création du a bis de l'article 150 UC du CGI). Alinéa III : Sont définies comme des revenus de source étrangère (modification du e du I de l'article 164 B du CGI et création des e bis et e ter du I de l'article 164 B du CGI) : - les plus-values mentionnées aux articles 150 U, 150 UB et 150 UC du CGI lorsqu'elles sont relatives à des biens immobiliers situés en France, à des FPI ou à des parts ou droits dans des organismes de droit étranger, à des droits sociaux ou groupements qui relèvent des articles 8 à 8 ter du CGI (§ e bis). Les plus-values qui résultent de la cession d'actions de sociétés d'investissements immobiliers cotées, d'actions de sociétés de placement à prépondérance immobilières à capital variable (§ e ter). Alinéa IV : Les plus-values de titres de sociétés immobilières cotées définies aux e bis et e ter de l'article 164 B du CGI, réalisées par des non-résidents, sont soumises à un prélèvement dont le taux est fixé au troisième alinéa du a du I de l'article 219 du CGI. (modification de l'article 244 bis A du CGI). Application aux cessions de aux rachats intervenues à compter du 1er janvier 2008. Partie imputée en matière d'impôt sur le revenu. Création du a bis de l'article 150 UC du CGI, modification du e du I de l'article 164 B du CGI et création des e bis et e ter du I de l'article 164 B du CGI, modification de l'article 244 bis A du CGI (article 27) | 20 | 20 | 20 | 20 |
+| › Redevance audiovisuelle. Pérennisation du dégrèvement de la redevance audiovisuelle pour les personnes atteintes d'une invalidité ou d'une infirmité d'au moins 80% à condition que leurs revenus n'excèdent pas les limites prévues au I de l'article 1417 du CGI et que ces personnes ne soient pas passibles de l'ISF. Modification du deuxième alinéa du 3° de l'article 1605 bis du CGI (article 142) | 0 | -3 | -3 | -3 |
+| › Incidence du relèvement de 16% à 18% du taux d'imposition des cessions de valeurs mobilières et droits sociaux sur le taux d'imposition des plus-values de même nature réalisées par les non-résidents. Modification implicite de l'article 244 bis B du CGI (article 74) | 1 | 1 | 1 | 1 |
 | › Mesure de la loi de finances rectificative pour 2007 |  |  |  |  |
-| › ♦ Création d'une taxe exceptionnelle de 25% assise sur la fraction excédant 15 M€ du montant de la provision pour hausse des prix prévue au 11ème alinéa du 5° du 1 de l'article 39 du CGI. (entreprises de 1ère transformation du pétrole ou de distribution des carburants issus de cette transformation). Cette taxe est réduite des sommes versées au fonds social pour le chauffage des ménages (cf. II et III du même article). Cette taxe n'est pas déductible mais imputable sur l'IS l'année de réintégration de la provision(article 67-I) | 47 | 0 | 0 | 0 |
+| › Création d'une taxe exceptionnelle de 25% assise sur la fraction excédant 15 M€ du montant de la provision pour hausse des prix prévue au 11ème alinéa du 5° du 1 de l'article 39 du CGI. (entreprises de 1ère transformation du pétrole ou de distribution des carburants issus de cette transformation). Cette taxe est réduite des sommes versées au fonds social pour le chauffage des ménages (cf. II et III du même article). Cette taxe n'est pas déductible mais imputable sur l'IS l'année de réintégration de la provision(article 67-I) | 47 | 0 | 0 | 0 |
 | › Mesure de la loi de modernisation économique |  |  |  |  |
-| › ♦ Modification du barème de la TASCOM (ex TACA). Relèvement de 1 500 €/m² à 3 000 €/m² du seuil de la première tranche. Diminution de 15 % du taux de cette première tranche. Majoration de 30 % du montant de la taxe pour les établissements dont la superficie est supérieure à 5000 m² et dont le chiffre d’affaires est supérieur à 3 000 €/m². Pour les établissements appartenant à une même entité juridique et gérés sous une même enseigne commerciale, non prise en compte de la condition du seuil minimum de superficie de 400 m2 lorsque la surface de vente cumulée de l’ensemble de ces établissements excède un certain seuil. Entrée en vigueur au 1er janvier 2009(article 99) | 0 | -25 | -19 | -19 |
-| › ♦ Création d’un dispositif de prélèvement fiscal libératoire forfaitaire pour les très petites entreprises ("flat tax"). Possibilité d'opter pour le versement libératoire de l'impôt sur le revenu assis sur le chiffre d'affaire ou les recettes de leur activité professionnelle, à condition que : - Le chiffre d’affaires ou de recettes annuels hors taxes soit inférieur ou égal aux seuils des régimes micro BIC ou micro BNC ; Le montant du RFR de l’avant-dernière année soit inférieur ou égal, pour une part de quotient familial, à la limite supérieure de la troisième tranche du barème de l’impôt sur le revenu de l’année précédant celle au titre de laquelle l’option est exercée, cette limite étant majorée respectivement de 50 % ou 25 % par demi-part ou quart de part supplémentaire ; L'usager ait opté pour le prélèvement social au titre des mêmes revenus. La disposition s'applique à compter du 1er janvier 2009. Création de l'article 151-0 du CGI (article 1-II) | 0 | 30 | 30 | 30 |
+| › Modification du barème de la TASCOM (ex TACA). Relèvement de 1 500 €/m² à 3 000 €/m² du seuil de la première tranche. Diminution de 15 % du taux de cette première tranche. Majoration de 30 % du montant de la taxe pour les établissements dont la superficie est supérieure à 5000 m² et dont le chiffre d’affaires est supérieur à 3 000 €/m². Pour les établissements appartenant à une même entité juridique et gérés sous une même enseigne commerciale, non prise en compte de la condition du seuil minimum de superficie de 400 m2 lorsque la surface de vente cumulée de l’ensemble de ces établissements excède un certain seuil. Entrée en vigueur au 1er janvier 2009(article 99) | 0 | -25 | -19 | -19 |
+| › Création d’un dispositif de prélèvement fiscal libératoire forfaitaire pour les très petites entreprises ("flat tax"). Possibilité d'opter pour le versement libératoire de l'impôt sur le revenu assis sur le chiffre d'affaire ou les recettes de leur activité professionnelle, à condition que : - Le chiffre d’affaires ou de recettes annuels hors taxes soit inférieur ou égal aux seuils des régimes micro BIC ou micro BNC ; Le montant du RFR de l’avant-dernière année soit inférieur ou égal, pour une part de quotient familial, à la limite supérieure de la troisième tranche du barème de l’impôt sur le revenu de l’année précédant celle au titre de laquelle l’option est exercée, cette limite étant majorée respectivement de 50 % ou 25 % par demi-part ou quart de part supplémentaire ; L'usager ait opté pour le prélèvement social au titre des mêmes revenus. La disposition s'applique à compter du 1er janvier 2009. Création de l'article 151-0 du CGI (article 1-II) | 0 | 30 | 30 | 30 |
 | › Taxe intérieure sur les produits pétroliers |  |  |  |  |
 | › Mesure de la loi de finances rectificative pour 2007 |  |  |  |  |
-| › ♦ Exonération de TICGN pour l'année 2008 de la consommation des autorités régionales et locales ou les autres organismes de droit public pour les activités ou opérations qu'ils accomplissent en tant qu'autorités publiques. Modification de l'article 266 quinquies du Code des Douanes (article 62) | -20 | 0 | 0 | 0 |
+| › Exonération de TICGN pour l'année 2008 de la consommation des autorités régionales et locales ou les autres organismes de droit public pour les activités ou opérations qu'ils accomplissent en tant qu'autorités publiques. Modification de l'article 266 quinquies du Code des Douanes (article 62) | -20 | 0 | 0 | 0 |
 | › Mesure de la loi de finances pour 2008 |  |  |  |  |
-| › ♦ Prorogation pour les consommations 2007 du remboursement partiel de la TIPP et de la TICGN en faveur des agriculteurs (article 35-I) | -140 | -110 | 0 | 0 |
-| › ♦ Limitation de l'exonération plafonnée de TIPP pour les esters méthyliques d'huiles végétales, les esters méthyliques d'huile animale, les bio-gazoles de synthèse, les esters éthyliques d'huile végétale incorporés au gazole ou au fioul domestique, le contenu en alcool des dérivés de l'alcool supercarburants ou au super-éthanol E85 (exonération TIPP dite biocarburants). (article 35-II) éthylique et l'alcool éthylique d'origine agricole incorporé directement aux | 138 | 138 | 138 | 138 |
+| › Prorogation pour les consommations 2007 du remboursement partiel de la TIPP et de la TICGN en faveur des agriculteurs (article 35-I) | -140 | -110 | 0 | 0 |
+| › Limitation de l'exonération plafonnée de TIPP pour les esters méthyliques d'huiles végétales, les esters méthyliques d'huile animale, les bio-gazoles de synthèse, les esters éthyliques d'huile végétale incorporés au gazole ou au fioul domestique, le contenu en alcool des dérivés de l'alcool supercarburants ou au super-éthanol E85 (exonération TIPP dite biocarburants). (article 35-II) éthylique et l'alcool éthylique d'origine agricole incorporé directement aux | 138 | 138 | 138 | 138 |
 | › Taxe sur la valeur ajoutée |  |  |  |  |
 | › Mesure de la loi de finances rectificative pour 2007 |  |  |  |  |
-| › ♦ Application d'un taux de TVA de 5,5% pour les opérations bénéficiant d'un Pass Foncier au bénéfice de ménages dont les ressources n'excèdent pas les plafonds des PSLA, qui accèdent pour la première fois à la propriété de leur résidence principale et qui bénéficient d'une aide d'une collectivité territoriale. Alignement du régime applicable en matière de TVA des opérations bénéficiant d'un Pass Foncier sur celles financées par des PSLA. La mesure concerne les opérations engagées entre le 1er janvier 2008 et le 31 décembre 2009. Création du 3 octies de l'article 278 sexies du CGI (article 33) | -20 | -20 | 0 | 0 |
-| › ♦ Extension de la période de tolérance de dépassement du chiffre d'affaires de la franchise en base en matière de TVA. Disposition applicable à compter du 1er janvier 2008. Modification du II de l'article 293 B du CGI (article 49-III) | -25 | -25 | -25 | -25 |
-| › ♦ Exonération de TVA pour les ostéopathes. Modification du 1° du 4 de l'article 261 du CGI (article 58) | -10 | -10 | -10 | -10 |
-| › ♦ Incidence en matière de TVA de l'augmentation du taux d’accise réduit applicable en Corse et de l'augmentation du prix de vente minimum des cigarettes au détail applicable en Corse par rapport aux prix de vente continentaux (article 64-II) | 1 | 1 | 1 | 1 |
+| › Application d'un taux de TVA de 5,5% pour les opérations bénéficiant d'un Pass Foncier au bénéfice de ménages dont les ressources n'excèdent pas les plafonds des PSLA, qui accèdent pour la première fois à la propriété de leur résidence principale et qui bénéficient d'une aide d'une collectivité territoriale. Alignement du régime applicable en matière de TVA des opérations bénéficiant d'un Pass Foncier sur celles financées par des PSLA. La mesure concerne les opérations engagées entre le 1er janvier 2008 et le 31 décembre 2009. Création du 3 octies de l'article 278 sexies du CGI (article 33) | -20 | -20 | 0 | 0 |
+| › Extension de la période de tolérance de dépassement du chiffre d'affaires de la franchise en base en matière de TVA. Disposition applicable à compter du 1er janvier 2008. Modification du II de l'article 293 B du CGI (article 49-III) | -25 | -25 | -25 | -25 |
+| › Exonération de TVA pour les ostéopathes. Modification du 1° du 4 de l'article 261 du CGI (article 58) | -10 | -10 | -10 | -10 |
+| › Incidence en matière de TVA de l'augmentation du taux d’accise réduit applicable en Corse et de l'augmentation du prix de vente minimum des cigarettes au détail applicable en Corse par rapport aux prix de vente continentaux (article 64-II) | 1 | 1 | 1 | 1 |
 | › Mesure de la loi de modernisation de l’économie |  |  |  |  |
-| › ♦ Rehaussement des seuils prévus pour l’application du régime de la franchise en base TVA applicable aux opérations d'achat-revente (bénéfices industriels et commerciaux) et aux opérations de prestations de services (bénéfices industriels et commerciaux et bénéfices non commerciaux). Pour les BIC ventes de 76300 euros à 80000 euros, pour les BIC PS et les BNC de 27000 à 32000 euros. Ces dispositions sont applicables aux exercices ouverts à compter du 1er janvier 2009. Modification de l'article 293 B du CGI (article 2-IV et V) | 0 | -105 | -140 | -140 |
-| › ♦ Actualisation annuelle du seuil de la franchise en base de TVA (bénéfices industriels et commerciaux et bénéfices non commerciaux) dans la même proportion que l’actualisation du barème de l’impôt sur le revenu. Modification des articles 293 B et 293 G du CGI (article 3-IV et V) | 0 | 0 | -15 | -15 |
-| › ♦ Actualisation annuelle du seuil du régime simplifié d’imposition dans la même proportion que l’actualisation du barème de l’impôt sur le revenu. Création du II bis de l'article 302 septies A du CGI. Modification du VI de l'article 302 septies A bis du CGI (article 3-VI et VII) | 0 | 0 | -15 | -15 |
+| › Rehaussement des seuils prévus pour l’application du régime de la franchise en base TVA applicable aux opérations d'achat-revente (bénéfices industriels et commerciaux) et aux opérations de prestations de services (bénéfices industriels et commerciaux et bénéfices non commerciaux). Pour les BIC ventes de 76300 euros à 80000 euros, pour les BIC PS et les BNC de 27000 à 32000 euros. Ces dispositions sont applicables aux exercices ouverts à compter du 1er janvier 2009. Modification de l'article 293 B du CGI (article 2-IV et V) | 0 | -105 | -140 | -140 |
+| › Actualisation annuelle du seuil de la franchise en base de TVA (bénéfices industriels et commerciaux et bénéfices non commerciaux) dans la même proportion que l’actualisation du barème de l’impôt sur le revenu. Modification des articles 293 B et 293 G du CGI (article 3-IV et V) | 0 | 0 | -15 | -15 |
+| › Actualisation annuelle du seuil du régime simplifié d’imposition dans la même proportion que l’actualisation du barème de l’impôt sur le revenu. Création du II bis de l'article 302 septies A du CGI. Modification du VI de l'article 302 septies A bis du CGI (article 3-VI et VII) | 0 | 0 | -15 | -15 |
 | ›› Droits d’enregistrement |  |  |  |  |
 | ›› Mesure de la loi de finances pour 2008 |  |  |  |  |
-| › ♦ Suppression de l'Impôt sur les Opérations de Bourse. Application à compter du 1er janvier 2008. Abrogation des articles 978 et 980 à 985 du CGI (alinéa I et IV) et modification de l'article L182 du LPF (article 11) | -260 | -230 | -230 | -230 |
-| › ♦ Indexation des abattements non encore indexés par la loi Travail Emploi et Pouvoir d'Achat dans la même proportion que la limite supérieure de la 1ère tranche du barème de l'Impôt sur le Revenu Indexation du plafond d'exonération des dons ""Sarkozy"" dans la même proportion que la limite supérieure de la 1ère tranche du barème de l'Impôt sur le revenu. Application aux successions ouvertes et aux donations consenties à compter du 1er janvier 2008. Modifications des articles 788, 790 B, 790 D, 790 E, 790 F et 790 G du CGI (article 20) | -1 | -1 | -1 | -1 |
+| › Suppression de l'Impôt sur les Opérations de Bourse. Application à compter du 1er janvier 2008. Abrogation des articles 978 et 980 à 985 du CGI (alinéa I et IV) et modification de l'article L182 du LPF (article 11) | -260 | -230 | -230 | -230 |
+| › Indexation des abattements non encore indexés par la loi Travail Emploi et Pouvoir d'Achat dans la même proportion que la limite supérieure de la 1ère tranche du barème de l'Impôt sur le Revenu Indexation du plafond d'exonération des dons ""Sarkozy"" dans la même proportion que la limite supérieure de la 1ère tranche du barème de l'Impôt sur le revenu. Application aux successions ouvertes et aux donations consenties à compter du 1er janvier 2008. Modifications des articles 788, 790 B, 790 D, 790 E, 790 F et 790 G du CGI (article 20) | -1 | -1 | -1 | -1 |
 | ›› Mesure de la loi de finances rectificative pour 2007 |  |  |  |  |
-| › ♦ Extension du bénéfice de la réduction d’ISF de l’article 885-0 V bis instituée par la loi en faveur du travail, de l’emploi et du pouvoir d’achat aux investissements réalisés au travers de FCPI et de FCPR, à condition que le sous-quota d’investissement en souscriptions au capital de sociétés de moins de cinq ans réunissant les conditions pour être éligibles « en direct » que doivent respecter les FCPI et les FCPR soit au moins de 40 %. Création d'une réduction à hauteur de 50 % des souscriptions dans les FCPI et les FCPR, les versements retenus pour le calcul de l'avantage fiscal étant limités à un pourcentage initialement fixé de l’actif du fonds investi en titres reçus en contrepartie de souscriptions au capital de sociétés éligibles « en direct ». Augmentation du plafond spécifique de réduction d’impôt pour les FIP de 10.000 à 20.000 euros, ce plafond de 20.000 euros s'appliquant également pour les FCPR et les FCPI, toujours au sein du plafond global de 50.000 euros. Modification de l'article 885-0 V bis du CGI (article 38-II) | -55 | -55 | -55 | -55 |
+| › Extension du bénéfice de la réduction d’ISF de l’article 885-0 V bis instituée par la loi en faveur du travail, de l’emploi et du pouvoir d’achat aux investissements réalisés au travers de FCPI et de FCPR, à condition que le sous-quota d’investissement en souscriptions au capital de sociétés de moins de cinq ans réunissant les conditions pour être éligibles « en direct » que doivent respecter les FCPI et les FCPR soit au moins de 40 %. Création d'une réduction à hauteur de 50 % des souscriptions dans les FCPI et les FCPR, les versements retenus pour le calcul de l'avantage fiscal étant limités à un pourcentage initialement fixé de l’actif du fonds investi en titres reçus en contrepartie de souscriptions au capital de sociétés éligibles « en direct ». Augmentation du plafond spécifique de réduction d’impôt pour les FIP de 10.000 à 20.000 euros, ce plafond de 20.000 euros s'appliquant également pour les FCPR et les FCPI, toujours au sein du plafond global de 50.000 euros. Modification de l'article 885-0 V bis du CGI (article 38-II) | -55 | -55 | -55 | -55 |
 | › Mesure de la loi de modernisation de l’économie |  |  |  |  |
-| › ♦ Aménagement du barème de taxation des fonds de commerce et des cessions qui relèvent de ce barème afin de maintenir un traitement comparable au regard des droits d’enregistrement appliqués aux cessions de parts sociales. Modification de l'article 719 du CGI (article 64-IV) | -33 | -99 | -99 | -99 |
-| › ♦ Application d'un abattement de 300000 euros sur la valeur du fonds ou de la clientèle en cas de cession en pleine propriété de fonds artisanaux, de fonds de commerce, de fonds agricoles ou de clientèles d’une entreprise individuelle ou de parts ou actions d’une société, ces dispositions s'appliquant aux cessions intervenues jusqu'au 31 décembre 2011. Ces dispositions ne peuvent s'appliquer qu'une seule fois entre un même cédant et un même acquéreur. Création de l'article 732 ter du CGI (article 65-I) | -10 | -30 | -30 | -30 |
-| › ♦ Application d'un abattement de 300000 euros sur la valeur du fonds ou de la clientèle en cas de donation en pleine propriété de fonds artisanaux, de fonds de commerce, de fonds agricoles ou de clientèles d’une entreprise individuelle ou de parts ou actions d’une société. Ces dispositions ne peuvent s'appliquer qu'une seule fois entre un même cédant et un même acquéreur. Modification de l'article 790 A du CGI (article 37) | 0 | -1 | -1 | -1 |
+| › Aménagement du barème de taxation des fonds de commerce et des cessions qui relèvent de ce barème afin de maintenir un traitement comparable au regard des droits d’enregistrement appliqués aux cessions de parts sociales. Modification de l'article 719 du CGI (article 64-IV) | -33 | -99 | -99 | -99 |
+| › Application d'un abattement de 300000 euros sur la valeur du fonds ou de la clientèle en cas de cession en pleine propriété de fonds artisanaux, de fonds de commerce, de fonds agricoles ou de clientèles d’une entreprise individuelle ou de parts ou actions d’une société, ces dispositions s'appliquant aux cessions intervenues jusqu'au 31 décembre 2011. Ces dispositions ne peuvent s'appliquer qu'une seule fois entre un même cédant et un même acquéreur. Création de l'article 732 ter du CGI (article 65-I) | -10 | -30 | -30 | -30 |
+| › Application d'un abattement de 300000 euros sur la valeur du fonds ou de la clientèle en cas de donation en pleine propriété de fonds artisanaux, de fonds de commerce, de fonds agricoles ou de clientèles d’une entreprise individuelle ou de parts ou actions d’une société. Ces dispositions ne peuvent s'appliquer qu'une seule fois entre un même cédant et un même acquéreur. Modification de l'article 790 A du CGI (article 37) | 0 | -1 | -1 | -1 |
 | ›› Divers |  |  |  |  |
 | ›› Mesure de la loi de finances pour 2008 |  |  |  |  |
-| › ♦ La TGAP est due par tout utilisateur d'huiles et de préparations lubrifiantes à usage perdu. Le fait générateur de la taxe est constitué dés l'utilisation de ces huiles et lubrifiants à usage perdu. Cette taxe ne s'applique pas aux lubrifiants biodégradables, non écotoxiques et d'origine renouvelable respectant les critères définis pour le label écologique communautaire dans la décision n°2005/360/CE de la Commission européenne. Créations du c du 4 du I de l'article 266 sexies du Code des douanes, du 6 du II de l'article 266 sexies du Code des douanes et du c du 4 de l'article 266 septies du Code des douanes(article 33) | 2 | 2 | 2 | 2 |
-| › ♦ Augmentation des compensations, des dégrèvements et des ANV à la charge de l'Etat à la suite de la revalorisation des valeurs locatives servant de base aux impôts directs locaux de 1,016 en 2008 (article 77) | -76 | -70 | -70 | -70 |
+| › La TGAP est due par tout utilisateur d'huiles et de préparations lubrifiantes à usage perdu. Le fait générateur de la taxe est constitué dés l'utilisation de ces huiles et lubrifiants à usage perdu. Cette taxe ne s'applique pas aux lubrifiants biodégradables, non écotoxiques et d'origine renouvelable respectant les critères définis pour le label écologique communautaire dans la décision n°2005/360/CE de la Commission européenne. Créations du c du 4 du I de l'article 266 sexies du Code des douanes, du 6 du II de l'article 266 sexies du Code des douanes et du c du 4 de l'article 266 septies du Code des douanes(article 33) | 2 | 2 | 2 | 2 |
+| › Augmentation des compensations, des dégrèvements et des ANV à la charge de l'Etat à la suite de la revalorisation des valeurs locatives servant de base aux impôts directs locaux de 1,016 en 2008 (article 77) | -76 | -70 | -70 | -70 |
 | › Mesure de la loi relative au pouvoir d’achat |  |  |  |  |
-| › ♦ Dégrèvement de 100% de la redevance audiovisuelle au bénéfice des personnes de plus de 65 ans au 1er janvier 2004, non-imposables (mais dont le revenu fiscal de référence excède le seuil prévu au I de l’article 1417 du CGI), respectant les conditions de cohabitation (article 1390 du CGI) et non assujetties à l'ISF. Modification du 3° de l'article 1605 bis du CGI (article 8) | -43 | 0 | 0 | 0 |
+| › Dégrèvement de 100% de la redevance audiovisuelle au bénéfice des personnes de plus de 65 ans au 1er janvier 2004, non-imposables (mais dont le revenu fiscal de référence excède le seuil prévu au I de l’article 1417 du CGI), respectant les conditions de cohabitation (article 1390 du CGI) et non assujetties à l'ISF. Modification du 3° de l'article 1605 bis du CGI (article 8) | -43 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 138 -->
@@ -3730,9 +3730,9 @@ Les dispositions proposées en projet de loi de finances de l’année ne sont p
 <!-- tableau id=p139-t113 pages=139 -->
 |  | Mesure › Mesure de la loi de finances rectificatives pour 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
-|  | ♦ Instauration d'une taxe de 2% sur les ventes au détail de poissons, crustacés et mollusques ou invertébrés marins ainsi que de produits alimentaires dont le poids comporte pour plus de 30% de tels produits de la mer. Création de l'article 302 bis KF du CGI (article 60) | 80 | 60 | 60 | 60 |
-|  | ♦ Exonération de TICGN pour l'année 2008 de la consommation des autorités régionales et locales ou les autres organismes de droit public pour les activités ou opérations qu'ils accomplissent en tant qu'autorités publiques. Modification de l'article 266 quinquies du Code des Douanes (article 62) | -20 | 0 | 0 | 0 |
-|  | ♦ Dégrèvement de 50% de la redevance audiovisuelle au bénéfice des personnes de plus de 65 ans au 1er janvier 2004, non-imposables (mais dont le revenu fiscal de référence excède le seuil prévu au I de l’article 1417 du CGI), respectant les conditions de cohabitation (article 1390 du CGI) et non assujetties à l'ISF. La réforme de la redevance prévue par la LF pour 2005 a eu pour conséquence d’exclure du régime de dégrèvement cette catégorie de population qui bénéficiait auparavant d’une exonération. Pour les années 2005 à 2007, ces contribuables ont pu bénéficier d’un dégrèvement de redevance audiovisuelle au titre du dispositif des droits acquis. Modification du 3° de l'article 1605 bis du CGI (article 29) | -43 | 0 | 0 | 0 |
+|  | Instauration d'une taxe de 2% sur les ventes au détail de poissons, crustacés et mollusques ou invertébrés marins ainsi que de produits alimentaires dont le poids comporte pour plus de 30% de tels produits de la mer. Création de l'article 302 bis KF du CGI (article 60) | 80 | 60 | 60 | 60 |
+|  | Exonération de TICGN pour l'année 2008 de la consommation des autorités régionales et locales ou les autres organismes de droit public pour les activités ou opérations qu'ils accomplissent en tant qu'autorités publiques. Modification de l'article 266 quinquies du Code des Douanes (article 62) | -20 | 0 | 0 | 0 |
+|  | Dégrèvement de 50% de la redevance audiovisuelle au bénéfice des personnes de plus de 65 ans au 1er janvier 2004, non-imposables (mais dont le revenu fiscal de référence excède le seuil prévu au I de l’article 1417 du CGI), respectant les conditions de cohabitation (article 1390 du CGI) et non assujetties à l'ISF. La réforme de la redevance prévue par la LF pour 2005 a eu pour conséquence d’exclure du régime de dégrèvement cette catégorie de population qui bénéficiait auparavant d’une exonération. Pour les années 2005 à 2007, ces contribuables ont pu bénéficier d’un dégrèvement de redevance audiovisuelle au titre du dispositif des droits acquis. Modification du 3° de l'article 1605 bis du CGI (article 29) | -43 | 0 | 0 | 0 |
 | Collectivités territoriales |  |  |  |  |  |
 | Taxe sur les conventions d’assurance |  |  |  |  |  |
 | Mesures de l’art. 38° de la LFI pour 2008 |  |  |  |  |  |
@@ -3774,15 +3774,15 @@ L'article 66 de la loi de finances pour 1976 prévoit que les résultats du cont
 
 Comme les années précédentes, le bilan de l'action menée par les services en 2007 en matière de lutte contre la fraude fiscale est donné dans le présent document. Il traite successivement :
 
-♦ des résultats des opérations de contrôle ;
+- des résultats des opérations de contrôle ;
 
-♦ du recouvrement des impositions émises ;
+- du recouvrement des impositions émises ;
 
-♦ des poursuites pénales ;
+- des poursuites pénales ;
 
-♦ des plaintes pour escroquerie fiscale ;
+- des plaintes pour escroquerie fiscale ;
 
-♦ des procédures d’opposition à fonction.
+- des procédures d’opposition à fonction.
 
 <!-- p. 146 -->
 <!-- entete-page: 146 Les résultats du contrôle fiscal Voies et Moyens I PLF 2009 -->
@@ -3793,9 +3793,9 @@ Le tableau ci-après fait apparaître les résultats obtenus en matière de cont
 
 Il est précisé que :
 
-♦ les renseignements du cadre A proviennent de documents établis par les vérificateurs à l'issue des opérations de contrôle sur place terminées au cours d'une année donnée ;
+- les renseignements du cadre A proviennent de documents établis par les vérificateurs à l'issue des opérations de contrôle sur place terminées au cours d'une année donnée ;
 
-♦ les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l'année considérée à la suite du contrôle sur pièces des déclarations.
+- les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l'année considérée à la suite du contrôle sur pièces des déclarations.
 
 ##### 1. RÉSULTATS DU CONTRÔLE FISCAL EN DROITS NETS
 
@@ -3869,13 +3869,13 @@ Les résultats de 2007 montrent que si l’administration fiscale a conforté sa
 
 La politique de contrôle fiscal repose sur trois finalités : couvrir de manière proportionnée aux enjeux les différentes catégories de contribuables (finalité dissuasive), collecter l’ensemble des impôts et taxes éludés (finalité budgétaire), et sanctionner sévèrement les comportements les plus frauduleux (finalité répressive).
 
-♦ Une présence sur place stable sur l’ensemble du tissu fiscal
+- Une présence sur place stable sur l’ensemble du tissu fiscal
 
 Les directions de contrôle s'engagent sur un objectif annuel, exprimé en nombre d'opérations à réaliser. Les objectifs des directions chargées du contrôle externe ont été réalisés en 2007 à hauteur de 100,5 % après un taux de réalisation de 100,9 % atteint en 2006.
 
 La présence en contrôle externe est donc stable, malgré une légère baisse du volume global : 52 292 opérations de contrôle externe réalisées en 2007 contre 52 429 opérations en 2006.
 
-♦ La poursuite de la lutte prioritaire contre les fraudes les plus graves
+- La poursuite de la lutte prioritaire contre les fraudes les plus graves
 
 Cette priorité se concrétise au travers d’une part, d’un taux d’opérations à fort contenu fraudogène qui atteint 17,8 % en 2007 pour un objectif fixé à 15 % (correspondant au niveau stabilisé atteint fin 2005 en tenant compte du périmètre plus exigeant quant à la définition d’une opération qualifiée de répressive) et d’autre part, d’un taux d’affaires d'origine recherche relevant de cette finalité répressive qui atteint 34,4 % pour un objectif fixé à 29 % en 2007.
 
@@ -3885,7 +3885,7 @@ L’action du contrôle fiscal sur ce terrain se traduit également par une haus
 
 Enfin, 2007 aura été l’année de la mise en œuvre opérationnelle de la nouvelle procédure de contrôle spécifique en matière de TVA des redevables soumis au Régime Simplifié d’Imposition, codifiée à l’article L. 16 D du livre des procédures fiscales. Cette procédure sera un outil juridique pertinent dans les cas de fraude significative en matière de TVA.
 
-♦ Une orientation vers les enjeux budgétaires les plus importants.
+- Une orientation vers les enjeux budgétaires les plus importants.
 
 Les droits nets rappelés ont progressé en 2007 passant de 6,9 milliards d’euros à 7,03 milliards d’euros soit un montant proche du plafond atteint en 2003 (7,08 milliards d'euros), niveau le plus haut réalisé depuis 1999.
 
@@ -3904,42 +3904,42 @@ Le tableau suivant présente la répartition des rappels d’impôts de 2007  en
 | Par tranche de rappels (droits nets) | Directions des services fiscaux nombre Montant |  | DIRCOFI nombre Montant |  | Directions nationales nombre montant |  | Total nombre montant |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt sur le revenu : |  |  |  |  |  |  |  |  |
-| › ♦ Inférieur à zéro (1) |  | -1 493 |  | -298 |  | -14 |  | -1 805 |
-| › ♦ De 0 € à 1 500 € |  | 1 118 |  | 236 |  | 9 |  | 1 363 |
-| › ♦ De 1 500 € à 7 500 € |  | 14 044 |  | 3 525 |  | 176 |  | 17 745 |
-| › ♦ De 7 500 € à 30 000 € |  | 76 729 |  | 15 732 |  | 1 351 |  | 93 812 |
-| › ♦ De 30 000 € à 75 000 € |  | 104 400 |  | 25 997 |  | 3 370 |  | 133 767 |
-| › ♦ Supérieur à 75 000 € |  | 259 962 |  | 138 398 |  | 108 837 |  | 507 198 |
+| › Inférieur à zéro (1) |  | -1 493 |  | -298 |  | -14 |  | -1 805 |
+| › De 0 € à 1 500 € |  | 1 118 |  | 236 |  | 9 |  | 1 363 |
+| › De 1 500 € à 7 500 € |  | 14 044 |  | 3 525 |  | 176 |  | 17 745 |
+| › De 7 500 € à 30 000 € |  | 76 729 |  | 15 732 |  | 1 351 |  | 93 812 |
+| › De 30 000 € à 75 000 € |  | 104 400 |  | 25 997 |  | 3 370 |  | 133 767 |
+| › Supérieur à 75 000 € |  | 259 962 |  | 138 398 |  | 108 837 |  | 507 198 |
 | Total |  | 454 760 |  | 183 591 |  | 113 729 |  | 752 079 |
 | Impôt sur les sociétés : |  |  |  |  |  |  |  |  |
-| › ♦ Inférieur à zéro (1) |  | -2 280 |  | -8 312 |  | -13 965 |  | -24 557 |
-| › ♦ De 0 € à 7 500 € |  | 11 000 |  | 6 303 |  | 151 |  | 17 455 |
-| › ♦ De 7 500 € à 30 000 € |  | 43 114 |  | 31 023 |  | 1 487 |  | 75 624 |
-| › ♦ De 30 000 € à 75 000 € |  | 66 515 |  | 55 202 |  | 3 933 |  | 125 649 |
-| › ♦ De 75 000 € à 150 000 € |  | 66 801 |  | 73 045 |  | 10 709 |  | 150 555 |
-| › ♦ Supérieur à 150 000 € |  | 132 271 |  | 499 103 |  | 1 481 610 |  | 2 112 985 |
+| › Inférieur à zéro (1) |  | -2 280 |  | -8 312 |  | -13 965 |  | -24 557 |
+| › De 0 € à 7 500 € |  | 11 000 |  | 6 303 |  | 151 |  | 17 455 |
+| › De 7 500 € à 30 000 € |  | 43 114 |  | 31 023 |  | 1 487 |  | 75 624 |
+| › De 30 000 € à 75 000 € |  | 66 515 |  | 55 202 |  | 3 933 |  | 125 649 |
+| › De 75 000 € à 150 000 € |  | 66 801 |  | 73 045 |  | 10 709 |  | 150 555 |
+| › Supérieur à 150 000 € |  | 132 271 |  | 499 103 |  | 1 481 610 |  | 2 112 985 |
 | Total |  | 317 420 |  | 656 364 |  | 1 483 926 |  | 2 457 710 |
 | Taxe sur la valeur ajoutée : |  |  |  |  |  |  |  |  |
-| › ♦ Inférieur à zéro (1) |  | -917 |  | -653 |  | -151 |  | -1 722 |
-| › ♦ De 0 € à 7 500 € |  | 17 807 |  | 6 473 |  | 235 |  | 24 515 |
-| › ♦ De 7 500 € à 30 000 € |  | 152 849 |  | 45 279 |  | 2 005 |  | 200 133 |
-| › ♦ De 30 000 € à 75 000 € |  | 233 898 |  | 95 267 |  | 3 821 |  | 332 986 |
-| › ♦ De 75 000 € à 100 000 € |  | 75 828 |  | 44 121 |  | 2 702 |  | 122 651 |
-| › ♦ Supérieur à 100 000 € |  | 438 400 |  | 598 273 |  | 627 609 |  | 1 664 282 |
+| › Inférieur à zéro (1) |  | -917 |  | -653 |  | -151 |  | -1 722 |
+| › De 0 € à 7 500 € |  | 17 807 |  | 6 473 |  | 235 |  | 24 515 |
+| › De 7 500 € à 30 000 € |  | 152 849 |  | 45 279 |  | 2 005 |  | 200 133 |
+| › De 30 000 € à 75 000 € |  | 233 898 |  | 95 267 |  | 3 821 |  | 332 986 |
+| › De 75 000 € à 100 000 € |  | 75 828 |  | 44 121 |  | 2 702 |  | 122 651 |
+| › Supérieur à 100 000 € |  | 438 400 |  | 598 273 |  | 627 609 |  | 1 664 282 |
 | Total |  | 917 865 |  | 788 760 |  | 636 220 |  | 2 342 845 |
 | Total (2) : |  |  |  |  |  |  |  |  |
-| › ♦ Inférieur à zéro (1) | 78 | -713 | 25 | -949 | 16 | -9 872 | 119 | -11 534 |
-| › ♦ De 0 € à 7 500 € | 9226 | 17 917 | 3424 | 4 918 | 493 | 380 | 13143 | 23 214 |
-| › ♦ De 7 500 € à 30 000 € | 10883 | 192 136 | 3320 | 58 935 | 191 | 3 303 | 14394 | 254 374 |
-| › ♦ De 30 000 € à 75 000 € | 8020 | 382 302 | 3577 | 178 413 | 171 | 8 669 | 11768 | 569 384 |
-| › ♦ De 75 000 € à 150 000 € | 3437 | 359 331 | 2527 | 268 768 | 245 | 27 114 | 6209 | 655 213 |
-| › ♦ Supérieur à 150 000 € | 2553 | 917 449 | 3045 | 1 627 606 | 1061 | 2 990 035 | 6659 | 5 535 090 |
+| › Inférieur à zéro (1) | 78 | -713 | 25 | -949 | 16 | -9 872 | 119 | -11 534 |
+| › De 0 € à 7 500 € | 9226 | 17 917 | 3424 | 4 918 | 493 | 380 | 13143 | 23 214 |
+| › De 7 500 € à 30 000 € | 10883 | 192 136 | 3320 | 58 935 | 191 | 3 303 | 14394 | 254 374 |
+| › De 30 000 € à 75 000 € | 8020 | 382 302 | 3577 | 178 413 | 171 | 8 669 | 11768 | 569 384 |
+| › De 75 000 € à 150 000 € | 3437 | 359 331 | 2527 | 268 768 | 245 | 27 114 | 6209 | 655 213 |
+| › Supérieur à 150 000 € | 2553 | 917 449 | 3045 | 1 627 606 | 1061 | 2 990 035 | 6659 | 5 535 090 |
 | Total | 34197 | 1 868 422 | 15918 | 2 137 691 | 2177 | 3 019 629 | 52292 | 7 025 742 |
 <!-- /tableau -->
 
 (1) Dégrèvements, résultant pour leur plus grosse part de compensation entre l’impôt sur le revenu et l’impôt sur les sociétés. (2) Il s’agit du total tous impôts confondus, y compris les impositions directes locales, les droits d’enregistrement et les autres impôts.
 
-♦ Un contrôle mieux accepté
+- Un contrôle mieux accepté
 
 La procédure de régularisation mise en place en 2005 continue de progresser puisque le nombre d’entreprises ayant eu recours à cette procédure s’est accru de 10% environ.
 
@@ -3966,7 +3966,7 @@ Comme pour le contrôle fiscal externe, le contrôle sur pièces poursuit une po
 
 Enfin, 2007 aura été l’année de l’expérimentation du CSP à distance, entre deux directions territoriales et en infra départemental. Plusieurs typologies de contrôle sur pièces ont été testées : Dossiers à fort enjeux (DFE), CSP d’initiative, CSP de régularisation et contrôle des déclarations de successions. Le bilan de cette expérimentation est en cours.
 
-♦ Impôt sur le revenu
+- Impôt sur le revenu
 
 Dans son contrat de performance 2006/2008, l’ex DGI s'est engagée à continuer à assurer sa présence sur les contribuables présentant les enjeux les plus importants, avec un objectif de contrôler en 3 ans l’intégralité des dossiers de contribuables percevant des revenus annuels supérieurs à 200 000 euros ou dont le patrimoine dépasse 2,5 millions d’euros d’actif brut et en y associant une approche corrélée des revenus et du patrimoine. Cet objectif a été atteint pour la deuxième année de cette période triennale : 67,0 % pour une cible intermédiaire fixée à 66,6 %.
 
@@ -3974,7 +3974,7 @@ Les résultats d’ensemble de l’année 2007 se caractérisent par un recul du
 
 Le montant des pénalités se stabilise (-1% par rapport à 2006) après une baisse sensible observée en 2006 liée à la baisse du taux de l’intérêt de retard (à compter du 1er janvier 2006) et à sa non-application pour les taxations issues de la relance amiable.
 
-♦ Impôts professionnels
+- Impôts professionnels
 
 Pour les impôts professionnels, l’objectif est de combiner amélioration de l’assiette de l’impôt avant contrôle et recentrage du contrôle sur les enjeux importants.
 
@@ -3987,7 +3987,7 @@ Toutefois l’évolution positive des droits rappelés observée pour les inspec
 
 Le contrôle de la TVA connaît une forte augmentation en nombre de rectifications accompagnée d'une hausse des droits rappelés (+ 74 %), mais qui doit être relativisée car elle est due à une forte activité de la DGE. Les droits ainsi mis en recouvrement par la DGE représentent presque 2/3 des droits réalisés par toutes les structures en procédure de rectifications. Les droits issus des procédures de taxations d’office sont en légère hausse (+ 5,5 %).
 
-♦ Fiscalité immobilière
+- Fiscalité immobilière
 
 Les droits rappelés progressent sensiblement (+ 6 %) grâce à l’amélioration de la sélectivité des contrôles toujours plus performante.
 
@@ -4132,12 +4132,12 @@ Impôt sur le revenu Impôt sur les sociétés Total
 | 2. Majorations et frais de poursuites | 278 | 278 | 219 | 219 | 497 | 497 |
 | Total A | 4 448 | 4 448 | 3 640 | 3 640 | 8 088 | 8 088 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| ♦ en % | 29,03 | 23,40 | 17,03 | 13,13 | 23,63 | 18,78 |
-| ♦ en montant (en millions €) | 1 291 | 1 041 | 620 | 478 | 1 911 | 1 519 |
+| en % | 29,03 | 23,40 | 17,03 | 13,13 | 23,63 | 18,78 |
+| en montant (en millions €) | 1 291 | 1 041 | 620 | 478 | 1 911 | 1 519 |
 | Total B | 1 291 | 1 041 | 620 | 478 | 1 911 | 1 519 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| ♦ Paiements effectifs | 1 123 | 1 169 | 1 175 | 1 181 | 2 299 | 2 350 |
-| ♦ Dégrèvements et admissions en non-valeur | 1 471 | 1 754 | 1 694 | 1 843 | 3 165 | 3 597 |
+| Paiements effectifs | 1 123 | 1 169 | 1 175 | 1 181 | 2 299 | 2 350 |
+| Dégrèvements et admissions en non-valeur | 1 471 | 1 754 | 1 694 | 1 843 | 3 165 | 3 597 |
 | Total C | 2 594 | 2 923 | 2 869 | 3 024 | 5 464 | 5 947 |
 | D. Restes à recouvrer (en millions €) | 1 854 | 1 525 | 771 | 616 | 2 624 | 2 141 |
 | E. Taux de recouvrement brut (C/A) [%]... | 58,32 | 65,71 | 78,83 | 83,08 | 67,55 | 73,53 |
@@ -4151,19 +4151,19 @@ Impôt sur le revenu Impôt sur les sociétés Total
 
 Au cours de l'année 2007, le taux de recouvrement brut sur les émissions des années antérieures (2003 à 2005) a progressé par rapport à l'année 2006 :
 
-♦ de 7,39 points pour l'impôt sur le revenu (65,71 % contre 58,32 %) ,
+- de 7,39 points pour l'impôt sur le revenu (65,71 % contre 58,32 %) ,
 
-♦ de 4,25 points pour l'impôt sur les sociétés (83,08 % contre 78,83 %) ,
+- de 4,25 points pour l'impôt sur les sociétés (83,08 % contre 78,83 %) ,
 
-♦ de 5,98 points globalement (73,53 % contre 67,55%)
+- de 5,98 points globalement (73,53 % contre 67,55%)
 
 Le taux de recouvrement net des suspensions légales de poursuite, sur les mêmes émissions, a augmenté par rapport à 2006 :
 
-♦ de 3,61 points pour l’impôt sur le revenu (85,79 % contre 82,18 %),
+- de 3,61 points pour l’impôt sur le revenu (85,79 % contre 82,18 %),
 
-♦ de 0,62 point pour l’impôt sur les sociétés (95,64 % contre 95,02 %),
+- de 0,62 point pour l’impôt sur les sociétés (95,64 % contre 95,02 %),
 
-♦ de 2,07 points globalement (90,53 % contre 88,46 %)
+- de 2,07 points globalement (90,53 % contre 88,46 %)
 
 Le montant des paiements effectifs au 31 décembre 2007 progresse de 51 M€ par rapport à celui observé au 31 décembre 2006.
 
@@ -4187,19 +4187,19 @@ Situation des restes à recouvrer sur les émissions de 2003 à 2005 au 31 déce
 | A. Cotes émises : | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 |
 | B. Cotes entièrement soldées | 82,22 | 65,71 | 91,34 | 83,08 | 85,65 | 73,53 |
 | C. Cotes restant à solder | 17,78 | 34,29 | 8,66 | 16,92 | 14,35 | 26,47 |
-| ♦ Réclamations suspensives | 45,15 | 62,89 | 44,24 | 45,94 | 44,94 | 58,01 |
-| ♦ Productions aux redressements et liquidations judiciaires | 7,31 | 5,38 | 34,48 | 31,66 | 13,48 | 12,94 |
-| ♦ Admissions en non-valeur | 1,91 | 1,57 | 1,09 | 0,49 | 1,72 | 1,26 |
-| ♦ Dégrèvements en instance | 0,51 | 0,20 | 0,38 | 0,49 | 0,48 | 0,28 |
-| ♦ Moratoires imposés | 1,75 | 2,16 | 0,60 | 0,65 | 1,49 | 1,73 |
-| ♦ Poursuites et délais en cours | 43,37 | 27,80 | 19,22 | 20,78 | 37,88 | 25,78 |
+| Réclamations suspensives | 45,15 | 62,89 | 44,24 | 45,94 | 44,94 | 58,01 |
+| Productions aux redressements et liquidations judiciaires | 7,31 | 5,38 | 34,48 | 31,66 | 13,48 | 12,94 |
+| Admissions en non-valeur | 1,91 | 1,57 | 1,09 | 0,49 | 1,72 | 1,26 |
+| Dégrèvements en instance | 0,51 | 0,20 | 0,38 | 0,49 | 0,48 | 0,28 |
+| Moratoires imposés | 1,75 | 2,16 | 0,60 | 0,65 | 1,49 | 1,73 |
+| Poursuites et délais en cours | 43,37 | 27,80 | 19,22 | 20,78 | 37,88 | 25,78 |
 <!-- /tableau -->
 
 Le poids des restes à recouvrer dans les émissions est plus important en montant qu’en nombre :
 
-♦ pour l'impôt sur le revenu environ 34 % des cotes, en montant, restent à recouvrer, ce qui représente un peu plus de 18 % du nombre des émissions ;
+- pour l'impôt sur le revenu environ 34 % des cotes, en montant, restent à recouvrer, ce qui représente un peu plus de 18 % du nombre des émissions ;
 
-♦ pour l'impôt sur les sociétés environ 17 % des cotes, en montant, restent à recouvrer ce qui représente un peu plus de 9 % du nombre des émissions.
+- pour l'impôt sur les sociétés environ 17 % des cotes, en montant, restent à recouvrer ce qui représente un peu plus de 9 % du nombre des émissions.
 
 <!-- p. 154 -->
 <!-- entete-page: 154 Les résultats du contrôle fiscal Voies et Moyens I PLF 2009 -->
@@ -4212,16 +4212,16 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 |  | Impôt sur le revenu › Situation au 31/12/06 | Impôt sur le revenu › Situation au 31/12/07 | Autres impôts d'Etat * › Situation au 31/12/06 | Autres impôts d'Etat * › Situation au 31/12/07 | Total › Situation au 31/12/06 | Total › Situation au 31/12/07 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| › ♦ Emissions | 1 265 | 1 265 | 131 | 131 | 1 396 | 1 396 |
-| › ♦ Majorations et frais de poursuites | 67 | 102 | 2 | 3 | 69 | 105 |
+| › Emissions | 1 265 | 1 265 | 131 | 131 | 1 396 | 1 396 |
+| › Majorations et frais de poursuites | 67 | 102 | 2 | 3 | 69 | 105 |
 | Total A | 1 332 | 1 367 | 133 | 134 | 1 465 | 1 501 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › ♦ en % | 17,85 | 28,12 | 6,85 | 7,89 | 16,85 | 26,31 |
-| › ♦ en montant (en millions €) | 238 | 384 | 9 | 11 | 247 | 395 |
+| › en % | 17,85 | 28,12 | 6,85 | 7,89 | 16,85 | 26,31 |
+| › en montant (en millions €) | 238 | 384 | 9 | 11 | 247 | 395 |
 | Total B | 238 | 384 | 9 | 11 | 247 | 395 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › ♦ Paiements effectifs (C1) | 162 | 285 | 79 | 112 | 242 | 397 |
-| › ♦ Dégrèvements et admissions en non-valeur | 72 | 399 | 3 | 10 | 75 | 409 |
+| › Paiements effectifs (C1) | 162 | 285 | 79 | 112 | 242 | 397 |
+| › Dégrèvements et admissions en non-valeur | 72 | 399 | 3 | 10 | 75 | 409 |
 | › dont dégrèvements (C2) | 42 | 147 | 3 | 7 | 45 | 154 |
 | Total C | 234 | 684 | 83 | 122 | 317 | 806 |
 | D. Taux de recouvrement brut (C/A) [%]... | 17,58 | 50,07 | 62,20 | 90,83 | 21,62 | 53,71 |
@@ -4248,16 +4248,16 @@ La proportion du montant des suspensions légales de poursuites représente 26,3
 |  | Impôt sur le revenu * | Autres impôts d'Etat ** | Montant | En % |
 | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |
-| › ♦ Emissions | 1 231 | 111 | 1 343 |  |
-| › ♦ Majorations et frais de poursuites | 68 | 2 | 70 |  |
+| › Emissions | 1 231 | 111 | 1 343 |  |
+| › Majorations et frais de poursuites | 68 | 2 | 70 |  |
 | Total A | 1 299 | 113 | 1 412 |  |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |
-| › ♦ en % | 17,84 | 7,85 |  | 17,04 |
-| › ♦ en montant (en millions €) | 232 | 9 | 241 |  |
+| › en % | 17,84 | 7,85 |  | 17,04 |
+| › en montant (en millions €) | 232 | 9 | 241 |  |
 | Total B | 232 | 9 | 241 |  |
 | C. Apurement (en millions €) : |  |  |  |  |
-| › ♦ Paiements effectifs (C1) | 207 | 63 | 270 | 81,23 |
-| › ♦ Dégrèvements et admissions en non-valeur | 57 | 5 | 62 | 18,77 |
+| › Paiements effectifs (C1) | 207 | 63 | 270 | 81,23 |
+| › Dégrèvements et admissions en non-valeur | 57 | 5 | 62 | 18,77 |
 | › dont dégrèvements (C2) | 34 | 5 | 39 |  |
 | Total C | 264 | 68 | 332 | 100,00 |
 | D. Taux de recouvrement brut (C/A) [%]... | 20,35 | 60,10 |  | 23,54 |
@@ -4437,11 +4437,11 @@ La répartition des décisions de justice est présentée dans le tableau ci-des
 | Condamnations prononcées | 1 135 | 1 058 | 1 125 | 1 172 | 1 230 | 1 271 | 1 252 | 1 333 |
 | dont condamnations définitives | 604 | 523 | 596 | 514 | 617 | 650 | 697 | 667 |
 | Peines de prison : |  |  |  |  |  |  |  |  |
-| › ♦ avec sursis | 536 | 471 | 519 | 456 | 544 | 544 | 615 | 588 |
-| › ♦ sans sursis | 37 | 37 | 33 | 31 | 41 | 71 | 73 | 65 |
+| › avec sursis | 536 | 471 | 519 | 456 | 544 | 544 | 615 | 588 |
+| › sans sursis | 37 | 37 | 33 | 31 | 41 | 71 | 73 | 65 |
 | Peines d'amendes : |  |  |  |  |  |  |  |  |
-| › ♦ avec sursis | 7 | 7 | 15 | 8 | 16 | 20 | 7 | 23 |
-| › ♦ sans sursis | 269 | 225 | 292 | 214 | 246 | 267 | 243 | 246 |
+| › avec sursis | 7 | 7 | 15 | 8 | 16 | 20 | 7 | 23 |
+| › sans sursis | 269 | 225 | 292 | 214 | 246 | 267 | 243 | 246 |
 | › Interdiction d'exercer une profession commerciale ou libérale (1) | 41 | 41 | 46 | 59 | 41 | 33 | 44 | 38 |
 <!-- /tableau -->
 
@@ -4472,12 +4472,12 @@ La répartition des décisions de justice est présentée dans le tableau ci-des
 | Nature des décisions | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Condamnations prononcées | 35 | 60 | 51 | 73 | 44 |
-| ♦ dont condamnations définitives | 19 | 29 | 21 | 15 | 17 |
+| dont condamnations définitives | 19 | 29 | 21 | 15 | 17 |
 | Sanctions définitivement appliquées |  |  |  |  |  |
 | Peine d'emprisonnement | 11 | 17 | 9 | 8 | 10 |
-| ♦ dont ferme | 7 | 5 | 3 | 5 | 3 |
+| dont ferme | 7 | 5 | 3 | 5 | 3 |
 | Peine d'emprisonnement avec amende | 7 | 12 | 8 | 7 | 7 |
-| ♦ dont ferme | 4 | 9 | 4 | 6 | 3 |
+| dont ferme | 4 | 9 | 4 | 6 | 3 |
 | Amende | 1 | 0 | 1 | 0 | 0 |
 <!-- /tableau -->
 

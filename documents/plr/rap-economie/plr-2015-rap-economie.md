@@ -4254,13 +4254,13 @@ Pour accompagner les décideurs locaux dans une meilleure compréhension des nou
 
 Enfin l'Insee s'attache à produire des estimations plus précoces des indicateurs les plus attendus : les travaux ont abouti en 2015 pour le taux de pauvreté. Ces travaux de micro-simulation sont à la frontière de la statistique publique et de la recherche appliquée et l'Insee est l'un des premiers instituts nationaux de statistique à mettre en œuvre ces techniques de modélisation. Les productions des estimations du PIB trimestriel et des indicateurs sur l'emploi et le marché du travail seront avancés de 15 jours dès le début de 2016 ; enfin une estimation provisoire de l'inflation sera publiée le dernier jour de chaque mois, en gagnant là encore deux semaines.
 
-### • L'Insee perfectionne ses méthodes et coordonne le service statistique public.
+- L'Insee perfectionne ses méthodes et coordonne le service statistique public.
 
 La direction de la méthodologie a développé une nouvelle méthode de « coordination » des enquêtes entreprises qui permet de répartir au mieux la charge des enquêtes qui pèse sur les petites entreprises. Ce développement s'inscrit dans les orientations de simplification portées par l’État. La direction a par ailleurs initié un investissement sur des possibles utilisations des mégadonnées (Big Data), c'est à dire des données disponibles en particulier sur le web, pour améliorer ou compléter certaines statistiques produites par la statistique publique. Le premier domaine exploré est celui de l'indice des prix : dans un futur proche, sous réserve du vote d'une disposition ad hoc législative dans le projet de loi pour une République numérique, des données de caisse des entreprises de distribution seront utilisées dans le calcul de l'indice.
 
 En outre, l'Insee renforce son rôle de coordination auprès des services statistiques ministériels (SSM) qu'il accompagne en particulier dans leurs démarches qualité. Sur le plan européen, l'Institut participe pleinement, notamment dans le cadre des statistiques d'entreprises, au projet de moyen terme qu'Eurostat a lancé (Vision 2020).
 
-### • L'Insee prépare son organisation et ses activités futures.
+- L'Insee prépare son organisation et ses activités futures.
 
 À court terme, l'Institut fait évoluer son organisation territoriale pour s'adapter à la nouvelle carte des régions : sept nouvelles directions régionales sont mises en place au 1 er janvier 2016. Les seize établissements préexistants sont conservés, mais les services d'études régionaux seront progressivement regroupés aux chefs-lieux de régions, tout en continuant comme par le passé à faire des analyses locales dans les domaines économique et social afin d'éclairer les politiques publiques en région. Les travaux de connaissance fine des territoires développés depuis de nombreuses années sont préservés.
 
@@ -5298,7 +5298,7 @@ CRÉDITS RELATIFS AU RECENSEMENT DE LA POPULATION (5,2 M€ en AE et 5,6 M€ en
 <!-- p. 143 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 143 -->
 
-· 0,2 M€ en AE et 0,3 M€ en CP pour des dépenses diverses (mobilier, fournitures, formation, téléphonie, communication).
+- 0,2 M€ en AE et 0,3 M€ en CP pour des dépenses diverses (mobilier, fournitures, formation, téléphonie, communication).
 
 DÉPENSES DE FONCTIONNEMENT ET D’INFORMATIQUE HORS RECENSEMENT (4,7 M€ en AE et 4,2 M€ en CP).
 
@@ -5410,7 +5410,7 @@ L’acquisition des données issues de sources administratives constitue le post
 <!-- p. 146 -->
 <!-- entete-page: 146 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-· autres frais de fonctionnement courant comme l’impression de documents et les abonnements, l’achat de mobilier et de fournitures, les frais de réception et de formation : 0,5 M€ en AE et 0,3 M€ en CP.
+- autres frais de fonctionnement courant comme l’impression de documents et les abonnements, l’achat de mobilier et de fournitures, les frais de réception et de formation : 0,5 M€ en AE et 0,3 M€ en CP.
 
 Il faut noter que certaines dépenses sont susceptibles d’être rattachées par défaut à l’action n° 05 « Soutien », lorsqu’il s’agit de facturation globale, notamment pour l’affranchissement, la téléphonie mobile ou encore des frais de déplacement.
 

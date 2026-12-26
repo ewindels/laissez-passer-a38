@@ -504,13 +504,9 @@ Les dépenses sur le programme 742 se sont élevées à 1 843 M€ (+9 M€ par 
 
 Les deux principales sources d’écart entre la LFI et l’exécution concernent :
 
-- les pensions des ouvriers des établissements industriels de l’Etat
+- les pensions des ouvriers des établissements industriels de l’Etat (dépenses concentrées sur l’action 1 et qui représentent 96 % du programme 742). Ces dépenses sont supérieures de 3,7 M€ aux crédits ouverts en LFI, soit un écart infime en pourcentage à la LFI (+ 0,2 %). Une telle situation résulte de la conjugaison de deux phénomènes de sens contraire : d’une part, un surcroît de dépenses lié à un taux de revalorisation des pensions qui s’est élevé à 2,1 % au 1er avril 2011 (contre une prévision à +1,5 % en LFI) ; d’autre part, un nombre de pensionnés inférieur à la prévision (105 677 pensionnés, contre 103 943 prévus) ;
 
-(dépenses concentrées sur l’action 1 et qui représentent 96 % du programme 742). Ces dépenses sont supérieures de 3,7 M€ aux crédits ouverts en LFI, soit un écart infime en pourcentage à la LFI (+ 0,2 %). Une telle situation résulte de la conjugaison de deux phénomènes de sens contraire : d’une part, un surcroît de dépenses lié à un taux de revalorisation des pensions qui s’est élevé à 2,1 % au 1er avril 2011 (contre une prévision à +1,5 % en LFI) ; d’autre part, un nombre de pensionnés inférieur à la prévision (105 677 pensionnés, contre 103 943 prévus) ;
-
-- les dépenses relatives aux rentes d’accidents du travail pour les
-
-ouvriers civils des établissements militaires (RATOCEM), 10 Ces 23 M€ sont compris dans les 226 M€ « centralisés » sur le programme 195 à la suite du décret de transfert déjà décrit.
+- les dépenses relatives aux rentes d’accidents du travail pour les ouvriers civils des établissements militaires (RATOCEM), 10 Ces 23 M€ sont compris dans les 226 M€ « centralisés » sur le programme 195 à la suite du décret de transfert déjà décrit.
 
 <!-- p. 29 -->
 <!-- entete-page: CAS PENSIONS 29 -->
@@ -940,13 +936,9 @@ La Cour avait formulé en 2011 quatre recommandations. Trois ont été mises en 
 <!-- p. 47 -->
 <!-- entete-page: CAS PENSIONS 47 -->
 
-- Enrichir les PAP d’informations relatives aux hypothèses
+- Enrichir les PAP d’informations relatives aux hypothèses démographiques et de comportement à partir desquelles la trajectoire budgétaire a été construite ;
 
-démographiques et de comportement à partir desquelles la trajectoire budgétaire a été construite ;
-
-- Faire apparaître distinctement, tant en prévision qu’en
-
-exécution, les recettes et dépenses afférentes aux relations avec la CNRACL (art 59 LFI 2010) ;
+- Faire apparaître distinctement, tant en prévision qu’en exécution, les recettes et dépenses afférentes aux relations avec la CNRACL (art 59 LFI 2010) ;
 
 - Pérenniser le règlement en n+1 du solde de la compensation inter-régimes.
 

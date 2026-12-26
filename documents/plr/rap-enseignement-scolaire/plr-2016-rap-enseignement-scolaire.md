@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -9789,11 +9795,11 @@ Les dépenses effectuées sur cette action couvrent l’ensemble des opérations
 <!-- tableau id=p260-t164 pages=260 -->
 | Rubriques | CP | Principales réalisations |
 | --- | --- | --- |
-| Organisation de campagnes de communication nstitutionnelles, d’événements et de salons | 3 131 587 | • Campagne numérique éducatif (340 915 €) dont fonds PIA (150 000 €) • Campagne recrutement (562 409 €) • Campagne d’information des parents sur le collège (411 639 €) • Campagne et événements sur les Valeurs de la République et la refondation de l’École (521 386 €) • Campagne d’achat de mots clés annualisés (100 000 €) • Campagne droit au retour en formation (61 885 €) • Campagne sur la scolarisation des enfants de moins de 3 ans (50 402 €) • Campagne BAC PRO (45 657 €) • Salon européen de l’éducation (409 205 €) • Commémorations du 11 janvier 2015 (234 470 €) |
-| Développement, évolution et maintenance des sites web présentant les politiques conduites par le ministère et adaptation aux modes de communication de l’information via internet | 441 479 | • Développement et maintenance d’un site internet unique pour le recrutement des enseignants (61 121 €) • Maintenance et optimisation des 2 sites ministériels (191 286€) • Web académique (17 883 €) • Saisie par voie électronique de l’administration (26 599 €) • Opérations digitales : Bac, indicateurs IVAL (69 959 €) |
-| Création graphique et édition | 270 631 | • Information sur le nouveau diplôme national du brevet (128 080 €) |
-| Veille & analyse médias et réseaux sociaux & essources numériques | 506 605 | • dont paiement du report de charges en 2016 de 71 964 € occasionné par un renouvellement de marchés intervenu en novembre 2015. |
-| Réalisation d’études et de sondages | 180 238 | • 5 études dont une étude « Plan numérique » (30 000 € fonds « Programme d’Investissements d’Avenir ») |
+| Organisation de campagnes de communication nstitutionnelles, d’événements et de salons | 3 131 587 | - Campagne numérique éducatif (340 915 €) dont fonds PIA (150 000 €)<br>- Campagne recrutement (562 409 €)<br>- Campagne d’information des parents sur le collège (411 639 €)<br>- Campagne et événements sur les Valeurs de la République et la refondation de l’École (521 386 €)<br>- Campagne d’achat de mots clés annualisés (100 000 €)<br>- Campagne droit au retour en formation (61 885 €)<br>- Campagne sur la scolarisation des enfants de moins de 3 ans (50 402 €)<br>- Campagne BAC PRO (45 657 €)<br>- Salon européen de l’éducation (409 205 €)<br>- Commémorations du 11 janvier 2015 (234 470 €) |
+| Développement, évolution et maintenance des sites web présentant les politiques conduites par le ministère et adaptation aux modes de communication de l’information via internet | 441 479 | - Développement et maintenance d’un site internet unique pour le recrutement des enseignants (61 121 €)<br>- Maintenance et optimisation des 2 sites ministériels (191 286€)<br>- Web académique (17 883 €)<br>- Saisie par voie électronique de l’administration (26 599 €)<br>- Opérations digitales : Bac, indicateurs IVAL (69 959 €) |
+| Création graphique et édition | 270 631 | Information sur le nouveau diplôme national du brevet (128 080 €) |
+| Veille & analyse médias et réseaux sociaux & essources numériques | 506 605 | dont paiement du report de charges en 2016 de 71 964 € occasionné par un renouvellement de marchés intervenu en novembre 2015. |
+| Réalisation d’études et de sondages | 180 238 | 5 études dont une étude « Plan numérique » (30 000 € fonds « Programme d’Investissements d’Avenir ») |
 | Frais de communication en académie | 74 811 |  |
 | TOTAL | 4 605 351 |  |
 <!-- /tableau -->

@@ -191,7 +191,7 @@ La démarche qui continue de guider l’élaboration du DPT est la réalisation 
 
 ### La mise en œuvre de ces axes au travers d’une approche à la fois géographique et thématique s’inscrira, pour l’année 2019, dans un contexte qui devrait être particulièrement marqué par :
 
-### • la présidence française du G7, qui durera toute l’année 2019 ;
+- la présidence française du G7, qui durera toute l’année 2019 ;
 
 - la poursuite d’une politique extérieure américaine marquée par un rejet du multilatéralisme, une remise en cause des principes établis de la politique étrangère américaine et une tendance à privilégier le « hard power » (i.e. l’action coercitive), en ignorant ou en méprisant le « soft power » (i.e. la capacité à susciter l’adhésion). Dans ce contexte, les États-Unis sont devenus un partenaire imprévisible et nous sommes entrés dans une période d’inconstance et d’incertitude ;
 
@@ -200,17 +200,17 @@ La démarche qui continue de guider l’élaboration du DPT est la réalisation 
 <!-- p. 12 -->
 <!-- entete-page: 12 Action extérieure de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
-### • le risque d’escalade au Moyen-Orient, dans le contexte notamment du retrait américain de l’accord sur le nucléaire iranien et de l’accroissement des tensions entre l’Iran et Israël en Syrie ;
+- le risque d’escalade au Moyen-Orient, dans le contexte notamment du retrait américain de l’accord sur le nucléaire iranien et de l’accroissement des tensions entre l’Iran et Israël en Syrie ;
 
-### • la nécessité d’amener la Corée du Nord à procéder au démantèlement complet, vérifiable et irréversible de ses programmes nucléaires et balistiques ;
+- la nécessité d’amener la Corée du Nord à procéder au démantèlement complet, vérifiable et irréversible de ses programmes nucléaires et balistiques ;
 
-### • le niveau inégalé des crises migratoires et de l’afflux de réfugiés, tragiques conséquences de l’accumulation des conflits aux portes de l’Europe et facilités en Afrique du Nord par le chaos libyen ;
+- le niveau inégalé des crises migratoires et de l’afflux de réfugiés, tragiques conséquences de l’accumulation des conflits aux portes de l’Europe et facilités en Afrique du Nord par le chaos libyen ;
 
-### • la nécessité de réenclencher des négociations de paix entre Israël et la Palestine ;
+- la nécessité de réenclencher des négociations de paix entre Israël et la Palestine ;
 
-### • les défis posés par la crise ukrainienne, foyer majeur d’instabilité aux frontières de l’Union européenne, et ses conséquences sur la relation avec la Russie ;
+- les défis posés par la crise ukrainienne, foyer majeur d’instabilité aux frontières de l’Union européenne, et ses conséquences sur la relation avec la Russie ;
 
-### • la poursuite de tentatives d’ingérences extérieures et de campagnes de désinformation (visant notamment à influencer la sincérité et le résultat des processus électoraux dans les États démocratiques) ;
+- la poursuite de tentatives d’ingérences extérieures et de campagnes de désinformation (visant notamment à influencer la sincérité et le résultat des processus électoraux dans les États démocratiques) ;
 
 - la nécessité de redonner souffle au projet européen : nous intensifierons nos efforts pour contribuer à la relance d’une « Europe qui protège » et veillerons à ce que la négociation du Brexit, dans le respect des intérêts européens, ne paralyse pas la poursuite du projet européen. Les prochains mois seront aussi marqués par la tenue des consultations citoyennes sur l’Europe, puis par les élections européennes (mai 2019).
 
@@ -222,7 +222,7 @@ La démarche qui continue de guider l’élaboration du DPT est la réalisation 
 
 - de poursuivre nos efforts pour préserver l’accord sur le nucléaire iranien (JCPOA) dans le cadre d’une approche élargie fondée sur les quatre piliers exposés par le Président de la République : préservation du JCPOA, encadrement du programme nucléaire iranien sur le long-terme, offre d’une négociation visant à poser des restrictions aux développements les plus déstabilisants du programme balistique iranien, endiguement du comportement déstabilisateur de l’Iran dans la région ;
 
-### • de ramener la Corée du Nord à la table des négociations pour l’amener à procéder au démantèlement complet, vérifiable et irréversible de ses programmes nucléaire et balistique ;
+- de ramener la Corée du Nord à la table des négociations pour l’amener à procéder au démantèlement complet, vérifiable et irréversible de ses programmes nucléaire et balistique ;
 
 - d’intensifier notre engagement au Sahel (appui au processus de paix malien, soutien à « l’Alliance pour le Sahel » et à la force conjointe du G5 Sahel, qui entrera en 2019 dans sa deuxième année d’exercice et dont la pérennité doit être assurée) et, de manière générale, de poursuivre nos efforts pour renforcer les capacités africaines de gestion de crise (financement prévisible et durable des opérations militaires africaines, dans le cadre de la mise en œuvre de l’engagement pris par le Président de la République à Ouagadougou). La France suivra par ailleurs les processus électoraux et les situations politiques et/ou sécuritaires qui restent fragiles ;
 
@@ -2557,11 +2557,11 @@ Dans le cadre de la politique de l’enseignement des langues vivantes étrangè
 
 ### 2) Des actions de coopération et le développement de partenariats prometteurs, à travers le monde
 
-➢ avec l’Amérique :
+- avec l’Amérique :
 
 Deux initiatives majeures de la DREIC s’inscrivent dans une stratégie élargie qui tend à favoriser l’ouverture internationale de l’enseignement scolaire, à travers des appels à projets annuels (mise en œuvre d’accords de partenariats éducatifs entre académies et 32 États américains à ce jour). Sont également encouragés l’émergence et le développement de coopérations franco-canadiennes d’excellence dans les domaines de la gouvernance et du pilotage des établissements scolaires et des structures administratives, contribuant à la formation continue des cadres éducatifs sur les principaux défis actuels, tels que les pratiques d’évaluation, la lutte contre le décrochage et pour la persévérance scolaires. Enfin, à l’occasion de l’année France-Colombie, un concours scolaire « Objectif Colombie », destiné aux élèves du second degré, a été organisé conjointement par la DREIC, les autorités colombiennes et l’Institut français, permettant aux élèves d’enrichir leurs compétences écrites en espagnol et de susciter des rapprochements entre établissements scolaires.
 
-➢ avec des pays d’Asie dont un pays BRICS (l’Inde) :
+- avec des pays d’Asie dont un pays BRICS (l’Inde) :
 
 - poursuite de la coopération entre la France et le Japon, via l’association « Les amis du réseau franco-japonais des lycées-Colibri » (organisation d’échanges de lycéens) et réalisation d’une étude comparative de l’enseignement de l’écologie dans les deux systèmes ;
 
@@ -2573,7 +2573,7 @@ Deux initiatives majeures de la DREIC s’inscrivent dans une stratégie élargi
 
 - plan de formation continue à destination des enseignants chinois de langue française pour soutenir la mise en œuvre des nouveaux programmes de français dans le secondaire.
 
-➢ avec le Maghreb, et plus particulièrement, la Tunisie :
+- avec le Maghreb, et plus particulièrement, la Tunisie :
 
 Lors des états généraux de la coopération éducative entre la France et la Tunisie, des conventions de partenariat, pour le renforcement des capacités des enseignants et la promotion de l’école numérique, ont été conclues entre académies françaises et commissariats régionaux de l’éducation tunisienne.
 
@@ -4706,9 +4706,9 @@ L’interministériel est renforcé, tant pour le pilotage central (CORINTE) que
 
 - À l’étranger, l’ambassadeur voit son rôle de coordination et d’animation interministérielle réaffirmée. A cette fin, des pôles de compétence fédérant le travail des différents services de l’État à l’étranger ont été institués localement sous son autorité. Des pôles de compétence interministériels ont ainsi été mis en place dans plus d’une centaine d’ambassades.
 
-– L’amélioration des processus interministériels à l’étranger passe également par la mutualisation accrue des moyens et des fonctions support avec la mise en place systématique de services communs de gestion (SCG). La constitution des SCG a été à l’ordre du jour des trois premiers comités permanents du CORINTE, permettant de fixer les modalités de leur mise en place effective au 1 erjanvier 2011 et des transferts de personnels en direction du MEAE, qui en constituaient le préalable.
+- L’amélioration des processus interministériels à l’étranger passe également par la mutualisation accrue des moyens et des fonctions support avec la mise en place systématique de services communs de gestion (SCG). La constitution des SCG a été à l’ordre du jour des trois premiers comités permanents du CORINTE, permettant de fixer les modalités de leur mise en place effective au 1 erjanvier 2011 et des transferts de personnels en direction du MEAE, qui en constituaient le préalable.
 
-– Le développement de l'instrument de communication DIPLOMATIE à partir de 2012 a permis d'engager un processus de décloisonnement des informations pour les ouvrir à l'ensemble des ministères et plus largement des administrations impliquées dans l'action extérieure.
+- Le développement de l'instrument de communication DIPLOMATIE à partir de 2012 a permis d'engager un processus de décloisonnement des informations pour les ouvrir à l'ensemble des ministères et plus largement des administrations impliquées dans l'action extérieure.
 
 A l’instar du réseau diplomatique, les réseaux consulaires et culturels sont également concernés par des évolutions et une mise en cohérence. L’adaptation permanente du réseau consulaire, engagée depuis plusieurs années, permet le renforcement de ce dispositif, en priorité dans les pays émergents. Cet exercice s’est également traduit par la mise en place d’expériences de regroupements d’activité (visas, état-civil, nationalité) dans des pays à réseau ou à travers la constitution de pôles consulaires régionaux (Guatemala, Buenos Aires, San José et Riga).
 

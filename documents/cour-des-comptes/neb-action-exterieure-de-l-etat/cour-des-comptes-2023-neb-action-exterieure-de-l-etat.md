@@ -280,9 +280,7 @@ Aucune mesure nouvelle en LFI 2023.
 
 - 5,85 M€ pour le financement des mesures liées au plan de reconquête et de transformation touristique ;
 
-- Hausse de la quote-part du MEAE au financement de l’Exposition universelle d’Osaka
-
-(4,65 M€) ;
+- Hausse de la quote-part du MEAE au financement de l’Exposition universelle d’Osaka (4,65 M€) ;
 
 - 2 M€ au titre de la feuille de route de l’influence en soutien à des projets nouveaux en matière d’attractivité muséale (1 M€) et de développement de la stratégie indopacifique (1 M€) ;
 
@@ -2039,18 +2037,14 @@ Le rattachement de crédits de fonds de concours et attributions de produits sur
 
 - Le produit provenant de la rémunération des prestations de l'École pratique des métiers de la diplomatie, EDI, (0,17 M€) ;
 
-- Le produit des cessions de biens mobiliers reçus de tiers situés en métropole
-
-(0,1 M€) ;
+- Le produit des cessions de biens mobiliers reçus de tiers situés en métropole (0,1 M€) ;
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
 - Le produit de la rémunération de certains services rendus par le ministère des affaires étrangères (0,05 M€) ;
 
-- La participation de tiers métropolitains aux dépenses de coopération militaire
-
-et de sécurité exposées par la France (0,03 M€).
+- La participation de tiers métropolitains aux dépenses de coopération militaire et de sécurité exposées par la France (0,03 M€).
 
 Par ailleurs, 80 000 € en AE=CP ont été annulés sur le fonds de concours 1-3-00559 « Participation de tiers non métropolitains aux projets liés à la diplomatie culturelle et d’influence ».
 

@@ -59,29 +59,29 @@ Des séries de nombres annuels estimés de personnes blessées dans un accident 
 
 ###### Un accident corporel (mortel et non mortel) de la circulation routière :
 
-###### • implique au moins une victime ;
+- implique au moins une victime ;
 
-###### • survient sur une voie publique ou privée, ouverte à la circulation publique ;
+- survient sur une voie publique ou privée, ouverte à la circulation publique ;
 
-###### • implique au moins un véhicule.
+- implique au moins un véhicule.
 
 ###### Un accident corporel implique un certain nombre d’usagers. Parmi ceux-ci, on distingue :
 
-###### • les personnes indemnes : impliquées non décédées et dont l’état ne nécessite aucun soin médical du fait de l’accident ;
+- les personnes indemnes : impliquées non décédées et dont l’état ne nécessite aucun soin médical du fait de l’accident ;
 
-###### • les victimes : impliquées non indemnes.
+- les victimes : impliquées non indemnes.
 
 ###### Parmi les victimes, on distingue :
 
-###### • les personnes tuées : personnes qui décèdent du fait de l’accident, sur le coup ou dans les trente jours qui suivent l’accident ;
+- les personnes tuées : personnes qui décèdent du fait de l’accident, sur le coup ou dans les trente jours qui suivent l’accident ;
 
-###### • les personnes blessées : victimes non tuées.
+- les personnes blessées : victimes non tuées.
 
 A partir des personnes blessées recensées dans les BAAC, l’ONISR et l’Université Gustave Eiffel produisent une estimation du nombre de blessés. Elle vise à compenser le sous-enregistrement des accidents par les forces de l’ordre du fait de la non signalisation systématique des accidents de la route à ces derniers et à décliner la gravité des blessures selon une échelle utilisée internationalement (échelle AIS, cf. page 184). Sont alors distingués :
 
-###### • des blessés légers ou modérés (dits MAIS1-2 : l’ensemble des lésions corporelles sont de niveau 1 ou 2 au maximum sur l’échelle AIS allant de 1 à 6) ;
+- des blessés légers ou modérés (dits MAIS1-2 : l’ensemble des lésions corporelles sont de niveau 1 ou 2 au maximum sur l’échelle AIS allant de 1 à 6) ;
 
-###### • des blessés graves (dits MAIS3+ : la lésion la plus grave est de niveau 3 ou plus sur l’échelle AIS).
+- des blessés graves (dits MAIS3+ : la lésion la plus grave est de niveau 3 ou plus sur l’échelle AIS).
 
 ###### Plus d’informations et documents de référence : https://www.onisr.securite-routiere.gouv.fr/outils-statistiques
 
@@ -4796,9 +4796,7 @@ Cette recherche s’est appuyée sur un questionnaire national et des enquêtes 
 
 #### Résultats clés
 
-###### ➢ 7 catégories de départements ont été identifiées,
-
-selon leur contexte d’intervention, allant des dépar-tements très urbains ou urbains à forte densité de population, aux départements ruraux à faible den-sité ou ruraux-montagneux à forte part de popula-tion âgée. Cette catégorisation permet de compa-rer des CD aux contextes d’action similaires.
+- 7 catégories de départements ont été identifiées, selon leur contexte d’intervention, allant des dépar-tements très urbains ou urbains à forte densité de population, aux départements ruraux à faible den-sité ou ruraux-montagneux à forte part de popula-tion âgée. Cette catégorisation permet de compa-rer des CD aux contextes d’action similaires.
 
 - La modélisation montre l’existence de 4 stratégies distinctes de gestion de la sécurité routière (essen-tielle, réactive, proactive et globale), dont les ca-ractéristiques concernent la programmation, les modalités d’intervention opérationnelles, le suivi et l’évaluation. On observe que les CD adoptant des politiques pro-actives ou globales mobilisent un éventail plus large de leviers, notamment en ma-tière de prévention comportementale et d’évalua-tion des mesures prises.
 
@@ -4838,11 +4836,11 @@ Dans le département des Yvelines, 9 enjeux principaux ont été identifiés et 
 
 ###### déplacements internes au département et 26 % des tués (contre 24 % nationalement) ;
 
-###### ➢ les 18-24 ans et les 65 ans et plus sont les classes d’âge plus souvent présumés responsables (PR) d’accidents mortels par million de kilomètres parcourus avec respectivement 23 et 20 PR/Mkm ;
+- les 18-24 ans et les 65 ans et plus sont les classes d’âge plus souvent présumés responsables (PR) d’accidents mortels par million de kilomètres parcourus avec respectivement 23 et 20 PR/Mkm ;
 
-###### ➢ le nombre de tués dans un accident impliquant l’usage de l’alcool ou de stupéfiants a doublé entre 2010-2018 (5 tués/an) et 2019-2023 (10 tués/an) ;
+- le nombre de tués dans un accident impliquant l’usage de l’alcool ou de stupéfiants a doublé entre 2010-2018 (5 tués/an) et 2019-2023 (10 tués/an) ;
 
-###### ➢ le nombre de tués dans un accident impliquant au moins une personne effectuant un trajet lié au travail est de 33 en 2023 (63 % des tués).
+- le nombre de tués dans un accident impliquant au moins une personne effectuant un trajet lié au travail est de 33 en 2023 (63 % des tués).
 
 #### Approfondissements
 
@@ -4949,11 +4947,11 @@ Un questionnaire est envoyé aux FO et aux GVO compétents (généralement le Co
 
 ###### Une fois l’enquête terminée, une synthèse est rédigée pour répondre aux questions suivantes : ➢ Qu'a-t-on appris de cette enquête ?
 
-###### ➢ L'accident aurait-il pu être évité ?
+###### L'accident aurait-il pu être évité ?
 
-###### ➢ L'accident aurait-il pu ne pas être mortel ?
+###### L'accident aurait-il pu ne pas être mortel ?
 
-###### ➢ Quelles actions peuvent être envisagées en matière de prévention, de communication ou de répression ?
+- Quelles actions peuvent être envisagées en matière de prévention, de communication ou de répression ?
 
 #### Quels résultats ?
 
@@ -15847,7 +15845,7 @@ Risques liés à la charge mentale à vélo (CharMent Vélos)
 
 L’objectif de ce projet est d’évaluer l’impact des aménagements cyclables sur le comportement des cyclistes et leur charge de travail mental (indicateur du confort) grâce à l’utilisation d’un simulateur vélo. Trois études distinctes ont été menées pour évaluer les aménagements cyclables :
 
-###### ➢ étude des aménagements dans un giratoire, ➢ étude en section courante, ➢ évaluation d’un dispositif de projection des angles
+- étude des aménagements dans un giratoire, ➢ étude en section courante, ➢ évaluation d’un dispositif de projection des angles
 
 #### morts des poids lourds. Principaux résultats
 

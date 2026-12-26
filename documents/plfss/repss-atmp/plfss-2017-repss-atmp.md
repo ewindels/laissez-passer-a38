@@ -281,9 +281,7 @@ Les responsables administratifs portant à titre principal les politiques sous-j
 
 Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) ;
 
-- Monsieur Yves Struillou, directeur général du travail
-
-(DGT) ;
+- Monsieur Yves Struillou, directeur général du travail (DGT) ;
 
 - Monsieur Thomas Fatome, directeur de la Sécurité sociale (DSS).
 

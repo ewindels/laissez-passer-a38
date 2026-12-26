@@ -410,11 +410,7 @@ Toutefois, on observera une forte représentation de l’Afrique de l’Ouest pa
 
 - En 2022, NUOI/FR a versé 102 189 € à la Conférence des ministres de la jeunesse et des sports de la Francophonie (CONFEJES). Cette somme a été utilisée pour, (i) poursuivre la réforme de la CONFEJES, (ii) soutenir le Programme de Promotion de l'Entreprenariat Jeunesse (PPEJ) et (iii) financer l’appel à projets « Sport adapté » de la CONFEJES qui soutient des initiatives favorisant l’égal accès à la pratique sportive des personnes en situation de handicap moteur ou sensoriel.
 
-- En 2023, NUOI/FR verse : - 200 000 € à l’Organisation internationale de la Francophonie (OIF) afin de soutenir l’organisation de la prochaine édition des Jeux de la Francophonie (Kinshasa, RDC, 28 juillet – 6 août 2023) ; - 160 000 € à la CONFEJES pour : o le renforcement de la gouvernance et des politiques publiques « jeunesse et
-
-sports » dans ses États membres, ainsi que la formation des cadres des Instituts francophones « jeunesse et sports » ; o le Programme de promotion de l’entreprenariat des jeunes (PPEJ) qui fournit formation et aide au financement à de jeunes entreprises ; o l’amélioration de l’accès à la pratique sportive pour des publics spécifiques (élèves, femmes, personnes handicapées), et à la professionnalisation du sport. o les projets de la CONFEJES dans la perspective des Jeux olympiques et
-
-paralympiques 2024.
+- En 2023, NUOI/FR verse : - 200 000 € à l’Organisation internationale de la Francophonie (OIF) afin de soutenir l’organisation de la prochaine édition des Jeux de la Francophonie (Kinshasa, RDC, 28 juillet – 6 août 2023) ; - 160 000 € à la CONFEJES pour : o le renforcement de la gouvernance et des politiques publiques « jeunesse et sports » dans ses États membres, ainsi que la formation des cadres des Instituts francophones « jeunesse et sports » ; o le Programme de promotion de l’entreprenariat des jeunes (PPEJ) qui fournit formation et aide au financement à de jeunes entreprises ; o l’amélioration de l’accès à la pratique sportive pour des publics spécifiques (élèves, femmes, personnes handicapées), et à la professionnalisation du sport. o les projets de la CONFEJES dans la perspective des Jeux olympiques et paralympiques 2024.
 
 - Pour l’année 2024, lors de laquelle se tiendra le prochain Sommet de la Francophonie en France, NUOI/FR ne dispose pas de visibilité sur les crédits qui pourraient être dédiés aux questions sportives.
 
@@ -1979,9 +1975,7 @@ A1/A86 entre le Stade de France et le village des athlètes ;
 
 - février 2024 : réception des travaux du Grand Palais ;
 
-- mars 2024 : centre aquatique olympique (Saint-Denis), village des médias
-
-(Dugny, Le Bourget), marina de Marseille et PRISME (Pôle de référence inclusif et sportif métropolitain, principal site d’entrainement paralympique, à
+- mars 2024 : centre aquatique olympique (Saint-Denis), village des médias (Dugny, Le Bourget), marina de Marseille et PRISME (Pôle de référence inclusif et sportif métropolitain, principal site d’entrainement paralympique, à
 
 Bobigny) ;
 

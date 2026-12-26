@@ -4294,7 +4294,7 @@ risques d’exploitation et de renouvellement des équipements et un risque sur 
 
 En conclusion :
 
-○ A travers la SADET, Lyonnaise des Eaux peut être légitimement fière d’avoir répondu aux attentes du SIVU/SIGN :
+- A travers la SADET, Lyonnaise des Eaux peut être légitimement fière d’avoir répondu aux attentes du SIVU/SIGN :
 
 - en apportant un financement et en réalisant dans les délais impartis un ouvrage majeur pour la sécurisation de l’alimentation en eau du Grand Nouméa ;
 
@@ -4304,11 +4304,11 @@ En conclusion :
 
 - en ayant adapté avec le SIGN le traité de concession en fonction des observations de la Chambre territoriale des comptes.
 
-○ Lyonnaise des Eaux est tout à fait disposée à collaborer à un projet de constitution de SEM avec le SIGN, qui permettrait à ce dernier de prendre le contrôle de la SADET.
+- Lyonnaise des Eaux est tout à fait disposée à collaborer à un projet de constitution de SEM avec le SIGN, qui permettrait à ce dernier de prendre le contrôle de la SADET.
 
-○ Nous contestons formellement les appréciations portées par la CDC sur le "surdimensionnement" et sur son "coût excessif" (intrinsèque ou vis-à-vis des usagers). Dans ce contexte, nous considérons que le titre tranché du rapport devrait être nuancé.
+- Nous contestons formellement les appréciations portées par la CDC sur le "surdimensionnement" et sur son "coût excessif" (intrinsèque ou vis-à-vis des usagers). Dans ce contexte, nous considérons que le titre tranché du rapport devrait être nuancé.
 
-○ Par comparaison avec les niveaux de prix de la métropole, le prix de l’eau global sur le Grand Nouméa reste modéré, en dépit de l’importance de l’investissement que représente l’aqueduc, qui permet d’assurer la sécurité d’alimentation du Grand Nouméa pour les 30 ans à venir.
+- Par comparaison avec les niveaux de prix de la métropole, le prix de l’eau global sur le Grand Nouméa reste modéré, en dépit de l’importance de l’investissement que représente l’aqueduc, qui permet d’assurer la sécurité d’alimentation du Grand Nouméa pour les 30 ans à venir.
 
 <!-- p. 213 -->
 <!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->

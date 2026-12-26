@@ -290,9 +290,7 @@ En LFI 2024, la quasi-totalité des programmes de la MIRES est orientée à la h
 
 CP au titre la quatrième annuité (+ 324 M€ sur le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires, + 144,3 M€ sur le programme 150 - Formations supérieures et + 31 M€ sur le programme 193 - Recherche spatiale). L’an dernier, la hausse au titre de la LPR représentait + 379 M€11 ;
 
-- Deuxièmement, la hausse sensible des crédits du programme 231 - Vie étudiante
-
-(+196,4 M€ CP) est destinée à couvrir l’effet en année pleine de la revalorisation des bourses sur critères sociaux (BCS) applicable depuis la rentrée universitaire 2023-2024, ainsi qu’à compenser le coût pour le réseau des œuvres universitaires et scolaires de mesures sociales telles que le repas à un euro ;
+- Deuxièmement, la hausse sensible des crédits du programme 231 - Vie étudiante (+196,4 M€ CP) est destinée à couvrir l’effet en année pleine de la revalorisation des bourses sur critères sociaux (BCS) applicable depuis la rentrée universitaire 2023-2024, ainsi qu’à compenser le coût pour le réseau des œuvres universitaires et scolaires de mesures sociales telles que le repas à un euro ;
 
 - Troisièmement, environ + 195 M€ ont été budgétisés sur les trois programmes du
 
@@ -682,9 +680,7 @@ Les dépenses d’intervention (titre 6) de la MIRES sont en hausse sur la longu
 
 - programme 231 - Vie étudiante (92,9 M€ AE et 94,0 M€ CP) dont l’essentiel des dépenses d’investissement concerne le parc immobilier des CROUS ;
 
-- programme 172 - Recherches scientifiques et technologiques pluridisciplinaires
-
-(65,4 M€ AE et 64,6 M€ CP), qui exécute la majorité de ces montants dans le cadre des CPER au niveau régional. Afin d’améliorer la capacité des ministères à programmer et suivre l’exécution des crédits d’investissements, ainsi que pour mieux refléter l’investissement de l’État, la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques a modifié la nomenclature budgétaire applicable aux subventions de l’État aux opérateurs. Les dépenses destinées au financement de leurs investissements sont désormais enregistrées au sein du titre 5 (dépenses d’investissement) au lieu du titre 7 (dépenses d’opérations financières).
+- programme 172 - Recherches scientifiques et technologiques pluridisciplinaires (65,4 M€ AE et 64,6 M€ CP), qui exécute la majorité de ces montants dans le cadre des CPER au niveau régional. Afin d’améliorer la capacité des ministères à programmer et suivre l’exécution des crédits d’investissements, ainsi que pour mieux refléter l’investissement de l’État, la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques a modifié la nomenclature budgétaire applicable aux subventions de l’État aux opérateurs. Les dépenses destinées au financement de leurs investissements sont désormais enregistrées au sein du titre 5 (dépenses d’investissement) au lieu du titre 7 (dépenses d’opérations financières).
 
 [^31]: 31 Seul les CP traduisent un flux financier réel du programme budgétaire vers l’ANR. 32 Il s’agit des dépenses de titre 5, soit le cumul des catégories 51 « dépenses pour immobilisations corporelles de l'État », 52 « dépenses pour immobilisations incorporelles de l'État » et 53 « subventions pour charges d'investissement » (SCI).
 
@@ -2013,9 +2009,7 @@ Sur la base des données disponibles, et sous réserve de leur fiabilité, les o
 
 162 opérateurs dont l’ANR est exclue), sous l’effet de l’inscription en haut de bilan des excédents constatés les années précédentes. Le bénéfice comptable moyen pour les opérateurs hors-ANR sur la période est en effet de 201,2 M€/an ;
 
-- Un besoin en fond de roulement négatif, qui atteint un niveau de plus en plus important
-
-(- 1,5 Md€ en 2019, presque le double en 2024) sous l’effet des avances importantes reçues ces dernières années et non encore suivies de décaissements : financements du plan de relance, de France 2030, du plan de résilience mais aussi hausse des SCSP (+ 2,62 Md€ sur la période). L’évolution de l’ANR suit une tendance contraire. Cette évolution révèle probablement la montée en puissance des décaissements liés à la mise en œuvre des PIA et de France 2030. Après avoir atteint un point haut à 16,4 Md€ en 2019 (et un BFR de - 17 Md€), l’augmentation du rythme de décaissement des crédits associés à l’engagement des crédits aboutit à trésorerie de 9,2 Md€ en 2024 pour un BFR de - 8,7 Md€.
+- Un besoin en fond de roulement négatif, qui atteint un niveau de plus en plus important (- 1,5 Md€ en 2019, presque le double en 2024) sous l’effet des avances importantes reçues ces dernières années et non encore suivies de décaissements : financements du plan de relance, de France 2030, du plan de résilience mais aussi hausse des SCSP (+ 2,62 Md€ sur la période). L’évolution de l’ANR suit une tendance contraire. Cette évolution révèle probablement la montée en puissance des décaissements liés à la mise en œuvre des PIA et de France 2030. Après avoir atteint un point haut à 16,4 Md€ en 2019 (et un BFR de - 17 Md€), l’augmentation du rythme de décaissement des crédits associés à l’engagement des crédits aboutit à trésorerie de 9,2 Md€ en 2024 pour un BFR de - 8,7 Md€.
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->

@@ -116,9 +116,7 @@ La mission « Sécurité civile » est dédiée à la protection des populations
 
 Ainsi, la réorganisation de la direction de la sécurité civile en direction générale prévoit notamment :
 
-- la création d’une direction des sapeurs-pompiers pour mieux intégrer l'apport des 250 000 sapeurs-pompiers au dispositif national de sécurité civile et à la gestion des crises, - le transfert du pôle « planification » de la direction de la prospective et de la planification de la sécurité nationale
-
-(DPPSN), - le rattachement du centre interministériel de crise (CIC) à la DGSCGC. Cette réorganisation permettra une nouvelle synergie opérationnelle entre la préparation à la crise et la gestion des événements.
+- la création d’une direction des sapeurs-pompiers pour mieux intégrer l'apport des 250 000 sapeurs-pompiers au dispositif national de sécurité civile et à la gestion des crises, - le transfert du pôle « planification » de la direction de la prospective et de la planification de la sécurité nationale (DPPSN), - le rattachement du centre interministériel de crise (CIC) à la DGSCGC. Cette réorganisation permettra une nouvelle synergie opérationnelle entre la préparation à la crise et la gestion des événements.
 
 ### ÉVOLUTION DES CRÉDITS POUR 2012
 
@@ -1779,9 +1777,7 @@ Dans l’architecture interministérielle de la sécurité civile, la préparati
 
 - 1. le renforcement de la veille et de l’alerte précoce sur l’ensemble des risques, en particulier des catastrophes à cinétique rapide Trois grands projets d’équipement sont ici à l’œuvre :
 
-- en premier lieu, le centre national d’alerte aux tsunamis. Mis en œuvre par le commissariat à l’énergie atomique
-
-(CEA) dans le cadre d’une convention interministérielle, le centre devrait devenir opérationnel en 2012 ;
+- en premier lieu, le centre national d’alerte aux tsunamis. Mis en œuvre par le commissariat à l’énergie atomique (CEA) dans le cadre d’une convention interministérielle, le centre devrait devenir opérationnel en 2012 ;
 
 - en deuxième lieu, la capacité d’identification et de réaction aux risques nucléaires radiologiques, biologiques, chimiques et explosifs (NRBC-E). Cette capacité passera par l’acquisition d’un deuxième véhicule d’identification et de prélèvement pour le risque biologique et l’augmentation du nombre de chaînes de décontamination ;
 
@@ -2448,9 +2444,7 @@ L’État participe par la voie de transferts à diverses actions de prévention
 <!-- p. 77 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 77 -->
 
-- une subvention au SDIS des Bouches-du-Rhône pour son soutien à l’état-major de la zone Sud. Cette subvention
-
-(0,13 M€) rembourse les vacations des sapeurs-pompiers volontaires que le SDIS met à disposition de l’état-major de zone pour effectuer les permanences opérationnelles ;
+- une subvention au SDIS des Bouches-du-Rhône pour son soutien à l’état-major de la zone Sud. Cette subvention (0,13 M€) rembourse les vacations des sapeurs-pompiers volontaires que le SDIS met à disposition de l’état-major de zone pour effectuer les permanences opérationnelles ;
 
 - un soutien à la formation (0,16 M€) : le centre inter-régional de formation de la sécurité civile de Valabre est le seul centre habilité par la DGSCGC pour organiser la formation « feux de forêts » des responsables d’intervention (chef de site, chef de colonne, chef de groupe). Elle lui alloue une subvention au titre de la modernisation des programmes et des aides pédagogiques (réalisation de dispositifs de simulation) afin de limiter l’impact de ces actions sur les coûts de formation facturés lors des stages (en moyenne, 2 300 stagiaires sont formés annuellement à l’occasion de 13 000 journées-stagiaires) ;
 

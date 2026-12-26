@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -4554,17 +4560,17 @@ Les projets financés en 2016 concernent notamment le domaine économique, la fo
 
 Parmi les projets financés par les Fonds de coopération régionale, peuvent être cités :
 
-– étude comparative en matière de fiscalité entre Maurice et La Réunion pour favoriser l’attractivité de la Réunion (10 000 €) ;
+- étude comparative en matière de fiscalité entre Maurice et La Réunion pour favoriser l’attractivité de la Réunion (10 000 €) ;
 
-– dans le domaine de la formation : un projet relatif au renforcement des enseignements délivrés en langue française à l’ « académie du tourisme aux Seychelles » par l’Université de la Réunion (23 500 €) ;
+- dans le domaine de la formation : un projet relatif au renforcement des enseignements délivrés en langue française à l’ « académie du tourisme aux Seychelles » par l’Université de la Réunion (23 500 €) ;
 
-– dans le domaine de la santé :
+- dans le domaine de la santé :
 
-– programme de coopération pour les actions de formation concernant l’autisme dans le secteur médico-social et sanitaire (14 331 €) ;
+- programme de coopération pour les actions de formation concernant l’autisme dans le secteur médico-social et sanitaire (14 331 €) ;
 
-– étude sur l’état des lieux des compétences et analyse des besoins de formation dans les domaines médicaux, bio médicaux et ingénierie, maintenance des établissements de santé des Comores.
+- étude sur l’état des lieux des compétences et analyse des besoins de formation dans les domaines médicaux, bio médicaux et ingénierie, maintenance des établissements de santé des Comores.
 
-– dans le domaine relatif à la protection de l’environnement : des études préalables pour un projet d’appui à la gestion intégrale et responsable des déchets aux Comores (4 350 €).
+- dans le domaine relatif à la protection de l’environnement : des études préalables pour un projet d’appui à la gestion intégrale et responsable des déchets aux Comores (4 350 €).
 
 ### Mayotte
 
@@ -4572,11 +4578,11 @@ Les projets financés en 2016 concernent notamment les domaines relatifs à la s
 
 Parmi les projets financés par le Fonds de coopération régionale, peuvent être cités :
 
-– dans le domaine de la santé : la poursuite d’actions de coopération sanitaire menées les années précédentes par le centre hospitalier de Mayotte (20 000 €) ; la prise en charge médicale d’enfants atteints de Xeroderma Pigmentosum  dite maladie des enfants de la lune aux Comores (6 200 €) ; la prise en charge des brûlés ; la mission ophtalmo et pédiatrique ; la fourniture de matériel médical ;
+- dans le domaine de la santé : la poursuite d’actions de coopération sanitaire menées les années précédentes par le centre hospitalier de Mayotte (20 000 €) ; la prise en charge médicale d’enfants atteints de Xeroderma Pigmentosum dite maladie des enfants de la lune aux Comores (6 200 €) ; la prise en charge des brûlés ; la mission ophtalmo et pédiatrique ; la fourniture de matériel médical ;
 
-– dans le domaine de la formation : un programme d’échanges (élèves et enseignants) dans le domaine agricole (3 500 €) ;
+- dans le domaine de la formation : un programme d’échanges (élèves et enseignants) dans le domaine agricole (3 500 €) ;
 
-– dans le domaine de la gestion des risques et de la sécurité civile : un projet de renforcement et de résilience des populations de l’archipel des Comores et des capacités de préparation des acteurs de la gestion des risques de catastrophes dans un contexte de changement climatique.
+- dans le domaine de la gestion des risques et de la sécurité civile : un projet de renforcement et de résilience des populations de l’archipel des Comores et des capacités de préparation des acteurs de la gestion des risques de catastrophes dans un contexte de changement climatique.
 
 ### Martinique
 
@@ -4584,9 +4590,9 @@ Les projets financés concernent notamment les domaines économique, social et m
 
 Parmi les projets financés par le Fonds de coopération régionale, peuvent être cités :
 
-– dans le domaine du développement économique : une opération du collectif « Export Martinique » pour la création d’un point de contact pour les entreprises martiniquaises sur le marché de la Floride sud, intitulé « mission collective Miami 2016 » (40 000 €) ;
+- dans le domaine du développement économique : une opération du collectif « Export Martinique » pour la création d’un point de contact pour les entreprises martiniquaises sur le marché de la Floride sud, intitulé « mission collective Miami 2016 » (40 000 €) ;
 
-– dans le domaine de la santé : un projet au Centre hospitalier universitaire de la Martinique, intitulé « unité de thérapie cellulaire », visant la mise en place d’une plate-forme en biotechnologie (85 657 €).
+- dans le domaine de la santé : un projet au Centre hospitalier universitaire de la Martinique, intitulé « unité de thérapie cellulaire », visant la mise en place d’une plate-forme en biotechnologie (85 657 €).
 
 ### Guadeloupe
 
@@ -4594,14 +4600,14 @@ Les projets financés concernent notamment les domaines relatifs au développeme
 
 Parmi les projets cofinancés par le Fonds de coopération régionale, peuvent être cités :
 
-– dans le domaine du développement durable : une étude sur les dérivés de la canne à sucre en coordination avec Cuba (40 000 €), ainsi qu’un documentaire (14 000 €) et une étude sur la transition écologique à destination de la petite agriculture familiale pour finaliser un projet de coopération INTERREG (28 000 €).
+- dans le domaine du développement durable : une étude sur les dérivés de la canne à sucre en coordination avec Cuba (40 000 €), ainsi qu’un documentaire (14 000 €) et une étude sur la transition écologique à destination de la petite agriculture familiale pour finaliser un projet de coopération INTERREG (28 000 €).
 
 <!-- p. 126 -->
 <!-- entete-page: 126 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-– dans le domaine de la santé : la phase 1 « Étude de faisabilité » d’un projet visant à dynamiser les actions de coopération régionale dans le domaine de la santé et visant à permettre aux pays caribéens voisins de profiter du savoir-faire et de l’équipement en matière de santé des départements français des Antilles. Cette première phase consiste à réaliser une étude de faisabilité pour identifier les secteurs qui pourraient être concernés par la mise en place de partenariats, les contenus et les modes opératoires du projet global de coopération (15 000 €).
+- dans le domaine de la santé : la phase 1 « Étude de faisabilité » d’un projet visant à dynamiser les actions de coopération régionale dans le domaine de la santé et visant à permettre aux pays caribéens voisins de profiter du savoir-faire et de l’équipement en matière de santé des départements français des Antilles. Cette première phase consiste à réaliser une étude de faisabilité pour identifier les secteurs qui pourraient être concernés par la mise en place de partenariats, les contenus et les modes opératoires du projet global de coopération (15 000 €).
 
-– dans le domaine des échanges : un projet sur la sécurité des échanges commerciaux et la lutte contre la fraude dans les Caraïbes (25 000 €) et une étude sur la formation auprès de juristes concernant le projet OHADAC relatif à l’harmonisation du droit des affaires dans le cadre d’un projet OHADAC dont l’objectif est la création d’un centre d’arbitrage régional.
+- dans le domaine des échanges : un projet sur la sécurité des échanges commerciaux et la lutte contre la fraude dans les Caraïbes (25 000 €) et une étude sur la formation auprès de juristes concernant le projet OHADAC relatif à l’harmonisation du droit des affaires dans le cadre d’un projet OHADAC dont l’objectif est la création d’un centre d’arbitrage régional.
 
 ### Guyane
 
@@ -4621,9 +4627,9 @@ Les projets financés concernent essentiellement les domaines culturels.
 
 Parmi les projets financés par le Fonds de coopération régionale, peuvent être cités :
 
-– le bicentenaire de la rétrocession de l’archipel à la France ;
+- le bicentenaire de la rétrocession de l’archipel à la France ;
 
-– des échanges musicaux entre Saint-Pierre et les provinces atlantiques.
+- des échanges musicaux entre Saint-Pierre et les provinces atlantiques.
 
 ### Polynésie Française
 
@@ -4633,9 +4639,9 @@ Les FCR ont financé des frais d’interprétariat, des actions de formation et 
 
 Parmi les opérations financées par les Fonds de coopération peuvent être cités :
 
-– un stage de formation à la diffusion des messages de sécurité maritime destiné aux centres secondaires compétents dans sa zone géographique ;
+- un stage de formation à la diffusion des messages de sécurité maritime destiné aux centres secondaires compétents dans sa zone géographique ;
 
-– l’organisation d’une conférence « Pacific Islands chiefs of Police » en Polynésie française.
+- l’organisation d’une conférence « Pacific Islands chiefs of Police » en Polynésie française.
 
 <!-- p. 127 -->
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 127 -->

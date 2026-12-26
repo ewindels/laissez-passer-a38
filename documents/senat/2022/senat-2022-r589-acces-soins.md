@@ -105,13 +105,9 @@ A. DÉCHARGER LE MÉDECIN DU TEMPS ADMINISTRATIF ET FLUIDIFIER LA RÉPARTITION D
 
 « Le temps médical, sous toutes ses facettes, est cannibalisé par le poids du temps administratif ». La formule utilisée par le CNOM illustre bien l’impérieuse nécessité d’augmenter le temps médical en déchargeant le médecin de la gestion de la complexité administrative. Cette exigence est d’autant plus cruciale que les attentes sociales envers le médecin sont fortes, particulièrement dans les zones sous-denses. 45 % des médecins sont en situation de burnout.
 
-⇨ Accompagner de manière plus volontariste la montée en puissance des
+- Accompagner de manière plus volontariste la montée en puissance des assistants médicaux et permettre le recrutement d’un assistant médical pour un ou plusieurs médecins dans les territoires sous-dotés.
 
-assistants médicaux et permettre le recrutement d’un assistant médical pour un ou plusieurs médecins dans les territoires sous-dotés.
-
-⇨ Créer le statut d’infirmier en pratique avancée praticien, permettre aux
-
-pharmaciens de renouveler les prescriptions médicales, élargir la dispensation sous protocole, expérimenter l’accès direct à certaines professions médicales et accroître les gestes médicaux prodigués par d’autres professionnels avec des protocoles sécurisés.
+- Créer le statut d’infirmier en pratique avancée praticien, permettre aux pharmaciens de renouveler les prescriptions médicales, élargir la dispensation sous protocole, expérimenter l’accès direct à certaines professions médicales et accroître les gestes médicaux prodigués par d’autres professionnels avec des protocoles sécurisés.
 
 <!-- p. 7 -->
 <!-- entete-page: - 7 - -->
@@ -122,13 +118,9 @@ B. GARANTIR L’ATTRACTIVITÉ DES PROFESSIONS MÉDICALES ET RENDRE PLUS INCITATI
 
 Par ailleurs, aujourd’hui 12 422 médecins sont en situation de cumul emploi-retraite, ce qui contribue à lisser, de manière artificielle, les baisses de temps médical consécutives aux départs à la retraite, plus importants que les arrivées de jeunes médecins formés. Même s’il s’agit d’une situation transitoire, ce temps médical est précieux et doit être mieux valorisé.
 
-⇨ Relever les honoraires de consultation des médecins généralistes de
+- Relever les honoraires de consultation des médecins généralistes de secteur 1 à 30 €, sans augmentation du reste à charge pour les patients.
 
-secteur 1 à 30 €, sans augmentation du reste à charge pour les patients.
-
-⇨ Rendre plus attractive la poursuite de l’activité médicale par les médecins
-
-retraités dans les zones sous-denses par l’exonération des cotisations retraite.
+- Rendre plus attractive la poursuite de l’activité médicale par les médecins retraités dans les zones sous-denses par l’exonération des cotisations retraite.
 
 C. SOUTENIR LE DÉPLOIEMENT DE LA TÉLÉMÉDECINE
 
@@ -137,13 +129,9 @@ Depuis le début de la crise sanitaire, la télémédecine est progressivement e
 <!-- p. 8 -->
 <!-- entete-page: - 8 - -->
 
-⇨ Garantir le remboursement sans condition par l’Assurance Maladie des
+- Garantir le remboursement sans condition par l’Assurance Maladie des téléconsultations pour les patients résidant en zone d’intervention prioritaire.
 
-téléconsultations pour les patients résidant en zone d’intervention prioritaire.
-
-⇨ Encourager le déploiement de bornes de téléconsultation dans les territoires
-
-sous-denses en instaurant un accompagnement par un professionnel de santé.
+- Encourager le déploiement de bornes de téléconsultation dans les territoires sous-denses en instaurant un accompagnement par un professionnel de santé.
 
 ## II. PROMOUVOIR ET FACILITER L’EXERCICE DANS LES ZONES SOUS-DENSES
 
@@ -160,20 +148,14 @@ Données au 1er janvier du millésime. Conception et calculs : Emmanuel Vigneron
 
 En considérant la pyramide des âges des médecins et la restriction du nombre d’étudiants du fait du numerus clausus, si rien n’est fait, le pire est devant nous. La perspective d’une décennie noire en termes de démographie médicale est une réalité. Ces constats accablants imposent des mesures fortes et des solutions innovantes pour garantir une meilleure répartition territoriale des professionnels de santé. Il en va de l’équité territoriale et du respect du pacte républicain.
 
-⇨ Instaurer un Conseil national d’orientation de l’accès territorial aux soins et
+- Instaurer un Conseil national d’orientation de l’accès territorial aux soins et des commissions départementales de la démographie médicale.
 
-des commissions départementales de la démographie médicale.
-
-⇨ Conditionner, dans les zones sur-dotées, l’installation à la cessation
-
-d’activité d’un médecin exerçant la même spécialité pour une meilleure répartition territoriale.
+- Conditionner, dans les zones sur-dotées, l’installation à la cessation d’activité d’un médecin exerçant la même spécialité pour une meilleure répartition territoriale.
 
 <!-- p. 10 -->
 <!-- entete-page: - 10 - -->
 
-⇨ Instaurer un conventionnement sélectif temporaire pour rééquilibrer les
-
-installations dans les territoires sous-dotés et rompre avec les fractures médicales inacceptables.
+- Instaurer un conventionnement sélectif temporaire pour rééquilibrer les installations dans les territoires sous-dotés et rompre avec les fractures médicales inacceptables.
 
 B. INCITER LES COLLECTIVITÉS TERRITORIALES À INSTAURER DES GUICHETS UNIQUES
 
@@ -181,30 +163,22 @@ Après une décennie d’aides à l’installation qui n’ont pas produit les r
 
 Il faut mobiliser d’autres leviers d’aménagement du territoire : pour les jeunes praticiens, le bien-être et la qualité de vie priment sur le salaire. L’accompagnement humain est également fondamental : les collectivités territoriales seraient particulièrement indiquées pour donner de la lisibilité territoriale à un projet d’installation et apporter une aide individualisée aux professionnels de santé ainsi qu’aux étudiants.
 
-⇨ Évaluer les dispositifs incitatifs à l’installation des professionnels de santé
+- Évaluer les dispositifs incitatifs à l’installation des professionnels de santé pour en finir avec les aides inopérantes.
 
-pour en finir avec les aides inopérantes.
-
-⇨ Favoriser la création de guichets uniques, instruments de l’attractivité
-
-médicale des territoires et points d’entrée des professions de santé et des étudiants.
+- Favoriser la création de guichets uniques, instruments de l’attractivité médicale des territoires et points d’entrée des professions de santé et des étudiants.
 
 C. AUGMENTER LE NOMBRE DE TERRAINS DE STAGE DANS LES ZONES SOUS-DENSES ET LEVER LES FREINS À LEUR ATTRACTIVITÉ
 
-⇨ Renforcer l’attractivité du statut de maître de stage des universités (MSU)
+- Renforcer l’attractivité du statut de maître de stage des universités (MSU)
 
 dans les zones sous-denses en majorant les honoraires pédagogiques de 30 %.
 
 <!-- p. 11 -->
 <!-- entete-page: - 11 - -->
 
-⇨ Revaloriser et procéder à la barémisation des indemnités de transport pour
+- Revaloriser et procéder à la barémisation des indemnités de transport pour un meilleur déploiement des internes de médecine générale dans les zones sous-denses.
 
-un meilleur déploiement des internes de médecine générale dans les zones sous-denses.
-
-⇨ Favoriser l’accueil des étudiants en santé dans tous les territoires et
-
-expérimenter des internats ruraux dans les zones d’intervention prioritaire.
+- Favoriser l’accueil des étudiants en santé dans tous les territoires et expérimenter des internats ruraux dans les zones d’intervention prioritaire.
 
 D. RENFORCER L’ATTRACTIVITÉ DE LA MÉDECINE GÉNÉRALE EN CRÉANT UNE QUATRIÈME ANNÉE PROFESSIONNALISANTE
 
@@ -212,11 +186,9 @@ D. RENFORCER L’ATTRACTIVITÉ DE LA MÉDECINE GÉNÉRALE EN CRÉANT UNE QUATRI�
 
 Cette proposition se justifie par la démographie médicale particulièrement fragile des médecins généralistes et le caractère stratégique de la médecine de premier recours.
 
-⇨ Créer une 4e année de troisième cycle pour la médecine générale qui
+- Créer une 4e année de troisième cycle pour la médecine générale qui permettrait l’arrivée de 3 900 médecins junior, prioritairement dans les zones sous-denses.
 
-permettrait l’arrivée de 3 900 médecins junior, prioritairement dans les zones sous-denses.
-
-⇨ Accroître le nombre d’étudiants en médecine générale en élevant de 40 à
+- Accroître le nombre d’étudiants en médecine générale en élevant de 40 à
 
 50 % le nombre de places dédiées lors des épreuves de fin de deuxième cycle.
 
@@ -224,30 +196,22 @@ E. RENFORCER LES INCITATIONS À EXERCER DANS LES ZONES SOUS-DENSES, ACCOMPAGNER 
 
 L’exercice multisite des médecines est une solution alternative à l’installation qui permet d’accroitre le temps médical sur un territoire donné et de libérer du temps médical supplémentaire dans les zones sous-denses. Sur cet aspect, les collectivités territoriales pourraient mettre à disposition des lieux d’exercice adaptés à la pratique ponctuelle de la médecine ; pour les y aider, une dotation spécifique pourrait être créée, afin de ne pas faire peser sur elles la charge d’une politique publique dont la responsabilité incombe à l’État.
 
-⇨ Créer une dotation de lutte contre la désertification médicale pour aider les
+- Créer une dotation de lutte contre la désertification médicale pour aider les collectivités territoriales dans leurs actions en faveur de l’accès aux soins.
 
-collectivités territoriales dans leurs actions en faveur de l’accès aux soins.
-
-⇨ Développer une offre de soins itinérante dans les territoires les plus ruraux.
+- Développer une offre de soins itinérante dans les territoires les plus ruraux.
 
 <!-- p. 12 -->
 <!-- entete-page: - 12 - -->
 
-⇨ Majorer l’aide au bénéfice des médecins exerçant dans les zones sous-denses,
-
-défiscaliser les permanences de soins dans ces mêmes zones et majorer les droits à retraite au terme de 3 ou 5 ans d’exercice dans une zone d’intervention prioritaire.
+- Majorer l’aide au bénéfice des médecins exerçant dans les zones sous-denses, défiscaliser les permanences de soins dans ces mêmes zones et majorer les droits à retraite au terme de 3 ou 5 ans d’exercice dans une zone d’intervention prioritaire.
 
 ## III. ACCROÎTRE LES CAPACITÉS DE FORMATION UNIVERSITAIRE ET DÉCONCENTRER UNE PARTIE DES DÉCISIONS EN MATIÈRE D’OFFRE MÉDICALE
 
 A. REHAUSSER DE MANIÈRE SUBSTANTIELLE LES CAPACITÉS DE FORMATION DES FACULTÉS ET DES INSTITUTS DE FORMATION
 
-⇨ Accroître significativement les capacités de formation des facultés de
+- Accroître significativement les capacités de formation des facultés de médecine et recruter des enseignants supplémentaires en médecine générale, trop peu nombreux.
 
-médecine et recruter des enseignants supplémentaires en médecine générale, trop peu nombreux.
-
-⇨ Rehausser le nombre de places à l’internat dans les spécialités les plus
-
-attractives au sein des régions ayant des difficultés à attirer de nouveaux internes.
+- Rehausser le nombre de places à l’internat dans les spécialités les plus attractives au sein des régions ayant des difficultés à attirer de nouveaux internes.
 
 B. DIVERSIFIER L’ORIGINE DES ÉTUDIANTS EN MÉDECINE POUR FAVORISER DES INSTALLATIONS TERRITORIALES MIEUX RÉPARTIES
 
@@ -256,9 +220,7 @@ Avec à peine 8 % de fils ou filles d’ouvriers et une majorité d’enfants de
 <!-- p. 13 -->
 <!-- entete-page: - 13 - -->
 
-⇨ Diversifier l’origine sociale et géographique des étudiants en santé par un
-
-système d’accompagnement et de bourses pour les étudiants issus de zones sous-denses.
+- Diversifier l’origine sociale et géographique des étudiants en santé par un système d’accompagnement et de bourses pour les étudiants issus de zones sous-denses.
 
 C. DÉCONCENTRER LES PROCESSUS DE DÉCISION EN MATIÈRE D’OFFRE DE SOINS LIBÉRALE
 
@@ -266,13 +228,9 @@ La politique de santé relève aujourd’hui de la seule responsabilité de l’
 
 Par ailleurs, les collectivités territoriales, face aux carences de l’État, n’ont pas ménagé leurs efforts pour apporter des réponses aux attentes médicales de leurs habitants. Mais elles sont démunies : il convient donc de renforcer leurs moyens juridiques et financiers, dans la continuité des avancées de la loi « 3DS » du 21 février 2022, afin que l’échelon territorial puisse contribuer à la vision stratégique et à l’élaboration des mesures pour répondre aux inégalités d’accès aux soins.
 
-⇨ Réaffirmer la mission de service public du système de santé et développer la
+- Réaffirmer la mission de service public du système de santé et développer la notion de responsabilité populationnelle territoriale.
 
-notion de responsabilité populationnelle territoriale.
-
-⇨ Mieux associer les élus dans l’organisation de proximité des soins, dans
-
-une logique de subsidiarité, renforcer les moyens alloués aux délégations départementales des ARS et leur octroyer des compétences décisionnelles.
+- Mieux associer les élus dans l’organisation de proximité des soins, dans une logique de subsidiarité, renforcer les moyens alloués aux délégations départementales des ARS et leur octroyer des compétences décisionnelles.
 
 <!-- p. 15 -->
 <!-- entete-page: - 15 - -->

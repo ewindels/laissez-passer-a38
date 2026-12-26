@@ -3444,9 +3444,7 @@ Le programme comporte trois opérateurs principaux :
 
 - L’Institut national de l’environnement et des risques industriels (INERIS) participe au programme au titre de son habilitation pour la mise en œuvre des procédures d’évaluation de la conformité des matériels et des systèmes de protection destinés à être utilisés en atmosphères explosibles ainsi que des explosifs.
 
-- L’Institut de radioprotection et de sûreté nucléaire
-
-(IRSN), financé par d’autres programmes, principalement le programme « Recherche dans le domaine des risques et des pollutions », constitue l’appui technique essentiel de l’Autorité de sûreté nucléaire (ASN) à laquelle il apporte son expertise.
+- L’Institut de radioprotection et de sûreté nucléaire (IRSN), financé par d’autres programmes, principalement le programme « Recherche dans le domaine des risques et des pollutions », constitue l’appui technique essentiel de l’Autorité de sûreté nucléaire (ASN) à laquelle il apporte son expertise.
 
 - Le laboratoire national d’essais (LNE) participe à l’action 3 du programme, en assurant les examens de type d’instruments de mesure et les approbations de systèmes d’assurance de la qualité des fabricants, réparateurs et installateurs d’instruments de mesure.
 
@@ -5414,7 +5412,7 @@ Action n°09 (18,41%)
 
 ### Présentation du programme
 
-###### • Finalités générales du programme
+###### Finalités générales du programme
 
 Ce programme a pour principales finalités :
 
@@ -5424,7 +5422,7 @@ Ce programme a pour principales finalités :
 
 La mise en œuvre de ces finalités suppose de réaliser des actions de prévention, en direction des entreprises et des consommateurs, et de contrôle et de répression des activités pouvant porter atteinte à la loyauté des transactions ou à la sûreté des personnes.
 
-###### • Acteurs et pilotage
+###### Acteurs et pilotage
 
 Le responsable de programme est le Secrétaire général du ministère de l’économie, des finances et de l’industrie.
 
@@ -5438,7 +5436,7 @@ Cette démarche est dictée par le souci de rationaliser les contrôles, d’év
 
 Les trois autorités administratives indépendantes : le Conseil de la concurrence, la Commission de régulation de l’énergie (CRÉ) et l’Autorité de régulation des communications électroniques et des postes (ARCEP) sont en charge du contrôle indépendant de l’ouverture des marchés à la concurrence et de la régulation de ces marchés.
 
-###### • Modalités de gestion
+###### Modalités de gestion
 
 Le pilotage de ce programme, et singulièrement les modalités de mise en œuvre de la fongibilité des crédits, tiennent compte de la spécificité des AAI et de l’impératif de préservation de leur indépendance. Chaque AAI dispose d’un budget opérationnel de programme (BOP) associé à une unique unité opérationnelle (UO) correspondant à l’action qu’elle met en œuvre.
 
@@ -5446,13 +5444,13 @@ La DGCCRF et ses services déconcentrés mettent en œuvre le programme au trave
 
 La mise en œuvre du programme par la DGDDI, se traduit dans un BOP central (décliné en 6 UO) et vingt et un BOP déconcentrés (correspondant aux 12 interrégions de la Douane, aux directions fonctionnelles et aux circonscriptions d’outre-mer).
 
-###### • Principaux opérateurs
+###### Principaux opérateurs
 
 Le programme a pour unique opérateur l’Institut national de la consommation (INC).
 
 L'Institut national de la consommation (INC) est un établissement public centre d'expertise et d'information dont le budget est alimenté par la vente de prestations (ex : revues) et par une subvention de l'Etat.
 
-###### • Présentation des actions
+###### Présentation des actions
 
 Les finalités du programme conduisent à l’organiser en neuf actions :
 
@@ -5482,11 +5480,11 @@ Les finalités du programme conduisent à l’organiser en neuf actions :
 
 ##### Action n° 01 : Régulation concurrentielle des marchés
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 L’action a pour finalité de déterminer et de faire respecter les règles de concurrence afin de favoriser le développement d’un marché ouvert et loyal.
 
-###### • Principales modalités d’action
+###### Principales modalités d’action
 
 Cette mission essentielle pour l’économie française s’exerce sur cinq axes :
 
@@ -5500,17 +5498,17 @@ Cette mission essentielle pour l’économie française s’exerce sur cinq axes
 
 - La participation à l’évolution de la réglementation. Par exemple, en 2004, la direction générale a participé aux travaux d’élaboration des textes permettant l’ouverture à la concurrence des industries de réseau (électricité, gaz, télécommunications) et d’un certain nombre de professions réglementées (notaires, avocats, pharmaciens…).
 
-###### • Eléments caractéristiques des activités et des moyens mobilisés
+- Eléments caractéristiques des activités et des moyens mobilisés
 
 La DGCCRF met en œuvre cette action grâce à des services spécialisés situés en administration centrale et sur le territoire : une direction nationale d’enquête, des brigades inter-régionales d’enquêtes, des directions régionales.
 
 ##### Action n° 02 : Protection économique du consommateur
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 L’action a pour finalité d’informer de façon loyale le consommateur et de contribuer ainsi à lui donner confiance dans l’acte d’achat.
 
-###### • Principales modalités d’action
+###### Principales modalités d’action
 
 Afin de garantir aux consommateurs et aux professionnels la qualité des produits et services, ainsi que la loyauté de l’information et des transactions, la DGCCRF effectue des contrôles, soit de sa propre initiative, soit sur plainte. Ces contrôles visent à prévenir ou sanctionner les tromperies et falsifications, notamment par rapport aux règles et signes de qualité. Certains de ces contrôles peuvent donner lieu à des prélèvements, pour analyse par les laboratoires.
 
@@ -5522,7 +5520,7 @@ La DGCCRF soutient la normalisation et les signes officiels de qualité, notamme
 
 Les consommateurs, en particulier les plus vulnérables, doivent être en mesure d’effectuer des choix éclairés parmi les offres commerciales et ne pas subir de comportements déloyaux. La DGCCRF détecte et sanctionne les pratiques préjudiciables aux consommateurs (publicité mensongère, faux rabais, ventes liées), notamment sur la base de leurs plaintes. Elle vérifie les règles de la publicité des prix, notamment la sincérité des annonces de réduction de prix, les conditions d’affichage des prix et de délivrance des informations devant être obligatoirement fournies au consommateur. En 2004 et 2005, les secteurs de la santé et de la téléphonie ont fait l’objet de contrôles plus importants. Les relations avec le consommateur (accueil, litiges de la consommation, droit des contrats, soutien aux organisations de consommateurs, lutte contre le surendettement) font partie de cette action. La DGCCRF a ouvert un centre de traitement des appels de consommateurs, qui lui sont transmis par le service interministériel d’appel 39-39. La mise en œuvre de cette action se traduit également par des interventions auprès des opérateurs économiques et des mécanismes de concertation (Conseil national de la consommation).
 
-###### • Eléments caractéristiques des activités et des moyens mobilisés
+- Eléments caractéristiques des activités et des moyens mobilisés
 
 La DGCCRF exerce cette action grâce à des services bien répartis sur le territoire dont neuf laboratoires inter-régionaux (utilisés aussi pour exercer l’action « sécurité du consommateur »), et certains services de l’administration centrale.
 
@@ -5530,7 +5528,7 @@ De plus, elle participe au financement de l'institut national de la consommation
 
 ##### Action n° 03 : Maîtrise et régulation des flux de marchandises
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 La finalité générale de l’action est de soutenir le développement économique des entreprises, dans le respect de la loyauté des échanges.
 
@@ -5542,7 +5540,7 @@ A cet égard, l’un des axes stratégiques des autorités européennes est de p
 
 Les conditions d’exercice des activités relevant de cette action ont donc considérablement évolué dans un contexte marqué, d’une part, par l’intensification du trafic international de marchandises, et, d’autre part, par la simplification des bases internationales de la réglementation douanière, fixées notamment par l’Organisation Mondiale des Douanes (OMD), ou dans le cadre réglementaire européen.
 
-###### • Principales modalités d’action
+###### Principales modalités d’action
 
 En lien avec la politique européenne de contrôle douanier, le dispositif mis en place à la DGDDI s’articule autour du contrôle immédiat des marchandises, effectué de manière sélective au moment du dédouanement, et du travail des services d’enquête après dédouanement, plus centré sur le contrôle de la régularité des transactions commerciales et l’action anti-fraude. L’action de ces services de contrôle s’appuie sur l’expertise scientifique du réseau des neuf laboratoires de la DGDDI répartis sur l’ensemble du territoire, dont une structure légère implantée aux Antilles.
 
@@ -5562,7 +5560,7 @@ La conduite de l’action par la DGDDI s’organise autour de cinq axes stratég
 
 -Participer à la définition de réglementations européennes et en assurer la mise en œuvre, notamment en matière de réglementation du commerce extérieur (contingents, licences, accords multilatéraux, réglementation anti-dumping…) ou de politique agricole commune.
 
-###### • Eléments caractéristiques de l’activité et des moyens mobilisés
+- Eléments caractéristiques de l’activité et des moyens mobilisés
 
 La mission économique de la DGDDI, qui consiste principalement dans la promotion de procédures douanières adaptées aux besoins spécifiques des entreprises du commerce international, s’appuie sur les pôles « action économique » constitués au sein de chaque direction régionale.
 
@@ -5578,19 +5576,19 @@ Les contrôles après dédouanement (ex-post) et les enquêtes sont assurés par
 
 ##### Action n° 04 : Protection de l’espace national et européen
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 L’action a pour finalité de contribuer à la sécurité des citoyens et des consommateurs face aux risques liés au développement de la libre circulation internationale des personnes et des marchandises (protection de la santé, de l’environnement, des consommateurs ou sécurité).
 
 Dans ce cadre général, l’approche spécifique de la lutte contre la fraude qui caractérise la DGDDI est fondée sur le contrôle des marchandises, la notion de frontières et l’analyse des circuits internationaux des biens et des personnes.
 
-###### • Partenariats et co-financements
+###### Partenariats et co-financements
 
 La complémentarité de cette action avec les missions de sécurité assurées par d’autres administrations, nationales ou européennes, conduit la DGDDI à participer à des réseaux institutionnels de coopération, à travers des opérations conjointes ou des échanges d’informations (groupes d’intervention régionaux (GIR), centres de coopération policière et douanière (CCPD), office de lutte anti-fraude (OLAF), groupe d’action financière sur le blanchiment de capitaux (GAFI), container security initiative (CSI), par exemple).
 
 Par ailleurs, l’application, au moment de l’importation des produits, des règles de protection du consommateur s’exerce dans le cadre d’un partenariat avec la DGCCRF.
 
-###### • Principales modalités d’action
+###### Principales modalités d’action
 
 Cette action est mise en œuvre suivant deux axes :
 
@@ -5612,17 +5610,17 @@ Dans ce contexte, le rôle et l’organisation des services spécialisés du ren
 
 Par ailleurs, afin d’accentuer l’impact des actions de lutte contre la fraude et de démanteler des organisations criminelles, la DGDDI renforce la coordination entre contrôles, enquêtes administratives et enquêtes judiciaires. Le développement du dispositif de la douane judiciaire, dont le rôle a été consolidé par la loi «Perben» du 9 mars 2004, confirme cette évolution.
 
-###### • Eléments caractéristiques de l’activité et des moyens mobilisés
+- Eléments caractéristiques de l’activité et des moyens mobilisés
 
 Le dispositif douanier de protection de l’espace national et européen comprend, au niveau national, la direction
 
 ##### Action n° 05 : Sécurité du consommateur
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 L’action a pour finalité de préserver la sécurité physique du consommateur et de donner confiance dans l’acte d’achat. Pour cela, la DGCCRF contribue à déterminer les règles de sécurité et à les faire respecter, notamment en faisant supprimer des circuits de commercialisation les produits dangereux, qu’ils soient de nature alimentaire ou non, et en faisant cesser  les prestations de services présentant un risque  pour le  consommateur.
 
-###### • Principales modalités d’action
+###### Principales modalités d’action
 
 La DGCCRF élabore et met en œuvre des plans de surveillance  ainsi que des programmes de contrôle de la production à la distribution. Elle réalise à cette fin diverses opérations de contrôle (inspection de locaux, vérification des conditions de fabrication, examen d’étiquetages, de documents commerciaux), voire des prélèvements qui sont ensuite analysés par les laboratoires internes ou des laboratoires agréés.
 
@@ -5648,11 +5646,11 @@ A titre d’exemple, concernant les produits non alimentaires, les contrôles pe
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
 <!-- pied-page: 129 -->
 
-###### • Eléments caractéristiques des activités et des moyens mobilisés
+- Eléments caractéristiques des activités et des moyens mobilisés
 
 La DGCCRF exerce cette action grâce à des services répartis sur le territoire : 9 laboratoires inter-régionaux, les directions départementales, une direction nationale d’enquête, des services de l’administration centrale.
 
-###### • Partenariats et co-financements
+###### Partenariats et co-financements
 
 La DGCCRF participe, avec les ministères chargés de l’agriculture et de la santé, aux opérations conjointes menées en matière de sécurité alimentaire (ESB, listéria, contamination par les dioxines ou les pesticides, contrôle de traçabilité des OGM), et échange en permanence des informations avec les administrations et les agences spécialisées telles que l’AFSSA (Agence française de sécurité sanitaire des aliments) et l’AFSSAPS (Agence française de sécurité sanitaire des produits de santé). Au plan local, une programmation et une coordination des contrôles sont mises en place avec les services vétérinaires et les services chargés de l’action sanitaire et sociale.
 
@@ -5660,13 +5658,13 @@ Des contrôles coordonnés ou conjoints sont par ailleurs conduits avec la DGDDI
 
 ##### Action n° 06 : Mise en oeuvre indépendante du droit de la concurrence (Conseil de la concurrence)
 
-###### • Finalité de l’action
+###### Finalité de l’action
 
 Le Conseil de la concurrence est une autorité indépendante, spécialisée dans l’analyse et la régulation du fonctionnement de la concurrence sur les marchés, pour la sauvegarde de l’ordre public économique. Il intervient dans le cadre d’une législation nationale et communautaire qui garantit la liberté des prix et de la concurrence.
 
 Le droit de la concurrence s’applique à l’ensemble des activités économiques. C’est la nature économique de l’activité, et non la qualité des opérateurs, qui détermine l’applicabilité des règles de concurrence. Le Conseil a donc vocation à intervenir sur tous les marchés.
 
-###### • Principales modalités d’action
+###### Principales modalités d’action
 
 Créé par l’ordonnance du 1er décembre 1986 qui a été intégrée en septembre 2000 dans le code de commerce (livre IV), le Conseil de la concurrence exerce une double mission, consultative et contentieuse.
 
@@ -5706,7 +5704,7 @@ Pour assurer une application homogène du droit communautaire de la concurrence 
 
 ##### Action n° 07 : Régulation et contrôle des marchés de l’énergie (CRE)
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Les directives européennes du 26 juin 2003 relatives aux marchés de l’électricité et du gaz ont fixé, pour tous les Etats membres, un calendrier impératif d’ouverture à la concurrence de ces marchés, dans la perspective de la création d’un marché unique européen de ces énergies.
 
@@ -5718,7 +5716,7 @@ L’action de la régulation s’établit autour de deux grands principes fondam
 
 -accès régulé des tiers aux réseaux : pour pouvoir fournir de l’électricité ou du gaz naturel à un client, il est nécessaire d’utiliser les infrastructures existantes (réseaux de transport et de distribution d’électricité et de gaz). Ces réseaux restent des monopoles de droit ou de fait. Tous les acteurs du marché doivent donc pouvoir les utiliser dans des conditions transparentes et non discriminatoires.
 
-###### • Principales modalités d’action
+###### Principales modalités d’action
 
 La Commission de régulation de l’énergie (CRE), autorité administrative indépendante organisée par les lois du 10 février 2000 et du 3 janvier 2003, s’est vu confier les pouvoirs nécessaires pour assurer le bon fonctionnement des marchés de l’électricité et du gaz naturel.
 
@@ -5742,7 +5740,7 @@ L’ensemble des activités de la CRE s’effectue en coordination avec les rég
 
 ##### Action n° 08 : Régulation des communications électroniques et des postes (ARCEP)
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 L’Autorité de régulation des communications électroniques et des postes (ARCEP) a pour finalités de :
 
@@ -5764,7 +5762,7 @@ L’Autorité de régulation des communications électroniques et des postes (AR
 
 -concilier l’existence et la viabilité du service universel avec l’introduction graduelle de la concurrence sur le marché des envois de correspondance. Dans ce cadre, la loi du 20 mai 2005 est articulée autour de deux axes majeurs : l’organisation du marché et la mise en place d’une régulation confiée à l’ARCEP.
 
-###### • Principales modalités d’action
+###### Principales modalités d’action
 
 L’ARCEP conduit cette action, notamment par :
 
@@ -5848,7 +5846,7 @@ Les objectifs retenus dans le cadre de ce programme reflètent une double préoc
 
 Les neuf objectifs correspondent aux finalités d’intérêt général du programme :
 
-###### • La mise en œuvre de la finalité tendant à garantir une concurrence saine entre les acteurs économiques a conduit à définir un objectif d’efficacité socio-économique et trois objectifs de qualité du service rendu, permettant la prise en compte des attentes des usagers :
+- La mise en œuvre de la finalité tendant à garantir une concurrence saine entre les acteurs économiques a conduit à définir un objectif d’efficacité socio-économique et trois objectifs de qualité du service rendu, permettant la prise en compte des attentes des usagers :
 
 - Renforcer la lutte contre les pratiques préjudiciables au bon fonctionnement des marchés et à l’emploi, notamment en axant l'action répressive de la DGDDI et celle de la DGCCRF sur le domaine de la lutte anti-contrefaçons et en améliorant l'action de la DGCCRF en matière de lutte contre les pratiques anti-concurrentielles (ententes et positions dominantes), par un ciblage des contrôles qui tienne davantage compte du poids économique des secteurs et de leur intensité concurrentielle (objectif n° 1);
 
@@ -7993,11 +7991,11 @@ Action n°04 (86,83%)
 
 ### Présentation du programme
 
-###### • Finalités générales du programme
+###### Finalités générales du programme
 
 Le programme « passifs financiers miniers » a pour finalité générale d’assurer l’arrêt de l’exploitation minière dans les meilleures conditions de coûts et de sécurité pour les personnes et les biens, de procéder, en cas de sinistre, aux indemnisations et de garantir les droits des mineurs.
 
-###### • Partenaires et co-financeurs
+###### Partenaires et co-financeurs
 
 Cette finalité complète l’action « accompagnement des mutations industrielles » du programme « développement des entreprises », pour les questions de revitalisation économique des sites miniers.
 
@@ -8005,7 +8003,7 @@ Le programme s’appuie, au niveau déconcentré, sur le réseau des directions 
 
 Par ailleurs, les moyens résiduels des exploitants miniers publics sont mis à contribution pour la réalisation des travaux de mise en sécurité des sites miniers.
 
-###### • Acteurs et pilotage
+###### Acteurs et pilotage
 
 Le responsable du programme est le directeur général de l’énergie et des matières premières (DGEMP).
 
@@ -8025,7 +8023,7 @@ Le programme s’appuie également sur le Groupement de Recherche sur l’impact
 
 Le Bureau de Recherche Géologique et Minière (BRGM) interviendra dès 2006 pour le compte de l’Etat pour assurer des activités de prévention, de surveillance et de sécurité sur certaines anciennes concessions minières.
 
-###### • Opérateurs
+###### Opérateurs
 
 L’Agence nationale pour la garantie des droits des mineurs (ANGDM), établissement  public  administratif créé par la loi n° 2004-105 du 3 février 2004, a repris en 2005 les droits et obligations de l’Association nationale pour la gestion des retraites (ANGR) de Charbonnages de France (CDF) et gère les avantages équivalents des anciens mineurs des Mines de potasse d’Alsace (MDPA).
 
@@ -8035,7 +8033,7 @@ GEODERIS, créé fin 2001, est un GIP associant le BRGM et l’INERIS. Il est l�
 
 Par décret en date du 26 novembre 2004 les MDPA ont été directement rattachées à l’État à compter du 1er janvier 2005. La dotation allouée à cette société anonyme détenue intégralement par l’État doit permettre le financement des différents aspects de l' « après-mines » auxquels elle fait face dans le bassin potassique dans les domaines sociaux, techniques, de réindustrialisation ou de réhabilitation environnementale.
 
-###### • Modalités de gestion
+###### Modalités de gestion
 
 Les crédits de ce programme sont répartis dans deux budgets opérationnels de programme (BOP).
 
@@ -8047,7 +8045,7 @@ Le premier BOP, dirigé par le responsable de programme, rassemble l’ensemble 
 
 Le second, confié au Directeur de l’Action Régionale, de la Qualité et de la Sécurité Industrielle, rassemble les crédits de la DARQSI. Vingt-cinq unités opérationnelles gèrent ces crédits : une pour l’administration centrale et une par DRIRE.
 
-###### • Présentation des actions
+###### Présentation des actions
 
 Le programme comporte quatre actions :
 
@@ -8065,15 +8063,15 @@ Les bénéficiaires des actions conduites dans le cadre de ce programme sont les
 
 ##### Action n° 01 : Gestion de l’après-mines
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Cette action a pour finalité d’assurer l’arrêt de l’exploitation minière dans les meilleures conditions possibles et à des coûts acceptables. Elle vise, notamment, à limiter le plus possible l’impact de l’arrêt d’une exploitation minière sur la sécurité des personnes et des biens et à veiller à un développement de l’urbanisme adapté aux anciens sites miniers.
 
-###### • Les services rendus par l’action
+###### Les services rendus par l’action
 
 L’action contribue à l’élaboration des grandes orientations de l’après-mines et à leur mise en œuvre, par des propositions de textes réglementaires et de notes d’orientation, à l’accompagnement de la dissolution des exploitants miniers publics par l’exercice de la tutelle sur ces organismes et en définissant des objectifs, à l’élaboration de plans de prévention des risques miniers, à la gestion des procédure d’arrêt définitif de travaux pour un minimum de séquelles environnementales, à la gestion des installations transférées à l’État et enfin à la gestion des précontentieux.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 Depuis la mise en exploitation industrielle des gisements miniers au cours des 19ème et 20ème siècles, le territoire français a été couvert par environ 5.000 concessions minières dont certaines très anciennes, ce qui ne permet pas à l’État de disposer aujourd’hui des informations nécessaires.
 
@@ -8095,7 +8093,7 @@ Au total, 50% des sites diagnostiqués à risque font l’objet d’une prescrip
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
 <!-- pied-page: 180 -->
 
-###### • Organisation mise en place
+###### Organisation mise en place
 
 L’État soutient l’action du Groupement d’intérêt scientifique sur l’impact et la sécurité des ouvrages souterrains (GISOS). Il a créé l’Agence de prévention et de surveillance des risques miniers (APSRM) et encouragé la création du GIP GEODERIS, pôle d’expertise et d’appui à l’administration pour l’étude du comportement des ouvrages miniers et de leur impact en termes d’aléa en surface. Ce GIP regroupe des compétences du Bureau de recherches géologiques et minières (BRGM) et de l’Institut national de l’environnement industriel et des risques (INERIS).
 
@@ -8103,7 +8101,7 @@ Pour réaliser cette action, le programme s’appuie au niveau national sur la s
 
 Concernant la gestion de l’après-mines, l’État met progressivement en place des structures, notamment en faisant appel aux moyens du BRGM, destinées à prendre en charge les installations de pompage, de traitement, d’entretien et de surveillance.
 
-###### • Opérateurs de l’État participant à l’action
+###### Opérateurs de l’État participant à l’action
 
 L’agence de prévention et de surveillance des risques miniers (APSRM) a pour missions : o de recueillir, de conserver et de mettre à disposition des personnes et des collectivités, pour tous les travaux pour lesquels la procédure d’arrêt est engagée, les copies de la déclaration et des pièces mentionnées à l'article 44 du décret n° 95-696 du 9 mai 1995 au sujet de la procédure d’arrêt des travaux ; o d’être associée par le préfet à toutes les étapes de l’élaboration des plans de prévention des risques miniers ; o d’être consultée sur les projets de textes réglementaires
 
@@ -8113,7 +8111,7 @@ Pour ce faire, elle bénéficiera de la part du Ministère de l’industrie de c
 
 GEODERIS, groupement d’intérêt public, a pour vocation d’appuyer sur le plan technique l’administration, en particulier les pôles interrégionaux chargés de la gestion des séquelles minières. Il participe notamment aux diagnostics de mise en sécurité des sites miniers. Pour ce faire, il bénéficiera de la part du Ministère de l’industrie de crédits d’un montant de 3,2 millions d’euros en 2006.
 
-###### • Autres intervenants
+###### Autres intervenants
 
 GISOS  est chargé de développer des recherches visant, dans un premier temps, à améliorer les réponses aux problèmes posés par l’arrêt des mines et, dans un deuxième temps, à mettre au point des méthodes de conception, construction et suivi d’ouvrages souterrains assurant leur pérennité sur le très long terme et respectueuses de l’environnement. En 2006, GISOS bénéficiera d’une dotation de 76 000 euros de la part du Ministère de l’industrie.
 
@@ -8129,15 +8127,15 @@ A cette fin, un crédit de 2 262 000 euros est alloué au BRGM et les statuts de
 
 ##### Action n° 02 : Indemnisation liée aux sinistres de l’après-mines
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 L’action a pour principale finalité de procéder aux indemnisations nécessaires en cas de survenance de sinistres miniers. Elle répond à une demande forte des sinistrés d’être indemnisés justement des dommages subis après sinistre, limitant ainsi leur recours devant la juridiction administrative.
 
-###### • Les services rendus par l’action
+###### Les services rendus par l’action
 
 L’action consiste à élaborer le cadre juridique de l’indemnisation, à apporter une expertise technique et à mettre en place les crédits nécessaires à l’indemnisation.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 Jusqu’en 1994, les sociétés minières pouvaient légalement introduire dans leurs actes de vente une clause les exonérant de leur responsabilité en cas de dommages liés à leur activité.
 
@@ -8149,7 +8147,7 @@ Depuis la loi après-mines du 30 mars 1999, l’Etat indemnise les biens grevés
 
 En outre, en cas de défaillance du responsable (auteur des travaux, exploitant minier ou concessionnaire), l’Etat est désormais garant de la réparation des dommages et subrogé dans les droits des victimes à l’encontre du responsable.
 
-###### • Organisation mise en place
+###### Organisation mise en place
 
 La loi du 30 juillet 2003 relative à la prévention des risques technologiques et naturels et à la réparation des dommages a confié au Fonds de garantie assurances obligatoires de dommages (FGAO) la mission d’indemniser les victimes des dommages immobiliers d’origine minière survenus à compter du 1er septembre 1998 sur les immeubles occupés à titre d’habitation principale.
 
@@ -8157,21 +8155,21 @@ Cette nouvelle organisation doit permettre une prise en charge plus rapide des i
 
 Par ailleurs, la définition du périmètre de sinistre minier, le suivi et l’expertise de l’événement et la mise en place des crédits d’indemnisation sont assurés au niveau national par la  DARQSI, en particulier par la sous-direction de la sécurité industrielle et de la métrologie, et au niveau régional par les 24 divisions « sol, sous-sol » des DRIRE soutenues par 3 pôles de compétence « après-mines » situés à Metz, Alès et Caen.
 
-###### • Opérateur de l’état participant à l’action
+###### Opérateur de l’état participant à l’action
 
 GEODERIS intervient également dans cette action dans le cadre de la définition du périmètre de sinistre minier et l’établissement du rapport géotechnique permettant d’évaluer les indemnisations.
 
 ##### Action n° 03 : Travaux de sécurité dans les mines et expropriations sur les sites miniers
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 L’action vise à assurer la réhabilitation des sites miniers après sinistres pour conserver le niveau d’attractivité du territoire, à assurer la sécurité des personnes et des biens et à indemniser justement les expropriés le cas échéant.
 
-###### • Les services rendus par l’action
+###### Les services rendus par l’action
 
 L’action consiste à gérer la procédure de travaux de mise en sécurité des sites miniers, « orphelins » ou non, en établissant les diagnostics des méthodes de traitement et en mettant en place les crédits nécessaires. Par ailleurs, après identification des ouvrages miniers à risque d’effondrement (dans le cadre de l’action 1), elle met en œuvre la procédure d’expropriation requise et les crédits associés.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 Les travaux de mise en sécurité des mines concernent les concessions dites « orphelines », c’est-à-dire les concessions dont le titulaire a disparu sans que les mesures de sécurité des ouvrages, notamment ceux débouchant au jour, aient été réalisées.
 
@@ -8189,7 +8187,7 @@ Depuis 1999, la mise en sécurité des personnes a nécessité l’expropriation
 
 Sur l’ensemble des concessions diagnostiquées à risque, 70% ont été sécurisées.
 
-###### • Organisation mise en place
+###### Organisation mise en place
 
 Pour répondre aux finalités de l’action, l’Etat a mis en place des pôles de compétence « après-mines » à Metz, Alès et Caen, qui interviennent auprès des directions régionales de l’industrie, de la recherche et de l’environnement (DRIRE) afin d’harmoniser les pratiques et définir les priorités, en relation avec la DARQSI. La mise en œuvre des travaux de sécurité est gérée au niveau régional par les 24 divisions «sol, sous-sols» des DRIRE et au niveau central par la sous-direction de la sécurité industrielle et de la métrologie.
 
@@ -8199,7 +8197,7 @@ Pour répondre aux finalités de l’action, l’Etat a mis en place des pôles 
 
 ##### Action n° 04 : Prestations à certains retraités des mines
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Cette action a pour finalité de définir les droits collectifs des mineurs qui découlent du statut du mineur, du pacte charbonnier ou d’autres protocoles.
 
@@ -8207,17 +8205,17 @@ Elle vise notamment à assurer le financement et le versement de prestations div
 
 De plus, est inclus dans cette action  l’exercice de la tutelle sur les organismes gestionnaires des droits des mineurs (ANGDM et CNASSM).
 
-###### • Les services rendus par l’action
+###### Les services rendus par l’action
 
 L’action consiste à garantir les droits sociaux des mineurs en cas de fermeture d’entreprises minières et ardoisières. Elle vise à accompagner par un soutien financier la mise en place de plans sociaux.
 
 L’action consiste également à rembourser les retraites de certains retraités des industries électriques et gazières. Il s’agit des anciens agents français des établissements publics, offices et sociétés concessionnaires de services publics d’Algérie, du Maroc, de Tunisie et d’outre-mer.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 L’action de l’État consiste à établir la réglementation, à la mettre à jour, à élaborer et exécuter les budgets.
 
-###### • Opérateur et organismes de l’Etat participant à l’action
+###### Opérateur et organismes de l’Etat participant à l’action
 
 L’Agence pour la garantie des droits des mineurs (ANGDM) est présentée  dans la partie opérateurs du  présent Projet Annuel de Performance. Elle a pour objet de garantir, au nom de l’État, l’application de certains droits sociaux des anciens mineurs des mines fermées.
 

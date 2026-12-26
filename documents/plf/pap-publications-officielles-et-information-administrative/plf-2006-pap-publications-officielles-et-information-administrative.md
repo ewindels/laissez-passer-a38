@@ -736,7 +736,7 @@ Indicateur n° 1 : Taux moyen de saisie à la source
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DJO.
+- Sources des données : DJO.
 
 - Cet indicateur d'efficacité socio économique est significatif des efforts déployés pour favoriser la prise en charge de données sans ressaisie par la DJO (ou la SACI JO). Le développement de cette modalité est gage de gains de temps et d'économie globale de moyens en évitant des erreurs de saisie par des personnels n'ayant pas nécessairement connaissance de la matière technique qu'ils exploitent.
 
@@ -778,7 +778,7 @@ Indicateur n° 3 : Coût moyen de traitement de la page publiée.
 
 - Indicateur d'efficience de gestion : il s'agit de mesurer les efforts de productivité engagés par la DJO pour contenir ou diminuer ses coûts de collecte et traitement des données.
 
-###### • Sources des données : DJO.
+- Sources des données : DJO.
 
 - Mode de calcul :
 
@@ -877,7 +877,7 @@ Indicateur n° 3 : nombre de publications diffusées
 
 - N.B. Les réflexions relatives à la rationalisation des périmètres d'activité de la DJO et de la Documentation française sont de nature à impacter sensiblement cet indicateur.
 
-###### • Sources des données : DJO.
+- Sources des données : DJO.
 
 - Nature précise des données de base : il s’agit de l’ensemble de nos publications codes et brochures, à savoir: codes et textes législatifs, conventions collectives, rapports spéciaux, l’office des publications européennes, les guides et instructions.
 
@@ -896,7 +896,7 @@ Indicateur n° 4 : nombre d’abonnés aux éditions législatives et réglement
 
 - La diffusion Internet concurrence la diffusion papier par abonnement payant. D'autant, qu'une directive générale enjoint les ministères à renoncer à l'abonnement papier. Pour autant, le format papier reste proposé maintenant ainsi le niveau de service rendu
 
-###### • Sources des données : DJO.
+- Sources des données : DJO.
 
 - Nature précise des données de base : il s’agit de l’ensemble des abonnements aux éditions législatives et réglementaires servis pour 6 mois (hors traitement des fonctionnaires) ; on entend par éditions législatives et réglementaires : Le Lois et Décrets (papier, tables et microfiches), les 15 éditions parlementaires, le bulletin des associations et fondations d’entreprises, Aux sources de la loi, les recueils et accords de la France, le bulletin Avis et rapport du Conseil économique et social et pour finir les documents administratifs.
 

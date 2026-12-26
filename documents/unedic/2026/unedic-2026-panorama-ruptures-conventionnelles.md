@@ -31,21 +31,13 @@ En 2024,
 
 ### Synthèse
 
-### ■ 515 000 ruptures conventionnelles individuelles ont été signées. Selon les secteurs, les ruptures
+- 515 000 ruptures conventionnelles individuelles ont été signées. Selon les secteurs, les ruptures conventionnelles représentent entre 8 % et 21 % des ruptures de CDI. Environ 4 sur 10 sont signées par des salariés et employeurs d’entreprises de moins de 10 salariés.
 
-conventionnelles représentent entre 8 % et 21 % des ruptures de CDI. Environ 4 sur 10 sont signées par des salariés et employeurs d’entreprises de moins de 10 salariés.
+- 375 000 droits en ARE ont été ouverts à la suite d’une rupture conventionnelle. Ils représentent 19 % des ouvertures de droits. Les ouvertures de droit à la suite d’une rupture conventionnelle concernent majoritairement des ex-salariés en première moitié de carrière.
 
-### ■ 375 000 droits en ARE ont été ouverts à la suite d’une rupture conventionnelle. Ils représentent 19 %
+- En moyenne chaque mois, 565 000 allocataires sont indemnisés par l’Assurance chômage après une rupture conventionnelle, soit 20 % des allocataires indemnisés. Les dépenses d’allocations liées aux ruptures conventionnelles s’élèvent à 9,4 Md€ en 2024, soit 26 % des dépenses totales d’allocation. Les allocataires qui ouvrent un droit à la suite d’une rupture conventionnelle créent ou reprennent plus souvent une entreprise que les autres entrants à l’Assurance chômage (21 % contre 10 % pour l’ensemble des allocataires).
 
-des ouvertures de droits. Les ouvertures de droit à la suite d’une rupture conventionnelle concernent majoritairement des ex-salariés en première moitié de carrière.
-
-### ■ En moyenne chaque mois, 565 000 allocataires sont indemnisés par l’Assurance chômage après une
-
-rupture conventionnelle, soit 20 % des allocataires indemnisés. Les dépenses d’allocations liées aux ruptures conventionnelles s’élèvent à 9,4 Md€ en 2024, soit 26 % des dépenses totales d’allocation. Les allocataires qui ouvrent un droit à la suite d’une rupture conventionnelle créent ou reprennent plus souvent une entreprise que les autres entrants à l’Assurance chômage (21 % contre 10 % pour l’ensemble des allocataires).
-
-### ■ 35 % des ouvertures de droit après une rupture conventionnelle sont concernées par un différé
-
-spécifique. Par rapport aux autres entrants, une plus grande part d’entre eux est concernée par la dégressivité (7 % contre 3 % pour l’ensemble des allocataires).
+- 35 % des ouvertures de droit après une rupture conventionnelle sont concernées par un différé spécifique. Par rapport aux autres entrants, une plus grande part d’entre eux est concernée par la dégressivité (7 % contre 3 % pour l’ensemble des allocataires).
 
 # 1/20
 
@@ -67,21 +59,13 @@ Autre mode de rupture d’un commun accord, la rupture conventionnelle collectiv
 
 En matière fiscale et sociale, l’indemnité de rupture conventionnelle fait l’objet d’un régime dit de faveur (avec une exonération dans certaines limites de montant), semblable aux autres indemnités de rupture (art. 80 duodecies du CGI, art. L. 242-1, II, 7° du CSS, art. L. 136-1-1 5° du CSS). Le traitement social de l’indemnité de rupture conventionnelle a toutefois connu de récentes évolutions :
 
-### ■ Initialement, ce régime était assorti de la condition supplémentaire que le salarié ne bénéficie pas
+- Initialement, ce régime était assorti de la condition supplémentaire que le salarié ne bénéficie pas d’une pension de retraite de base à taux plein : l’objectif était de ne pas contourner les règles relatives au départ à la retraite (l’indemnité de départ en retraite ne bénéficie pas du régime de faveur) et éviter que les salariés ne soient incités à interrompre prématurément leur activité professionnelle.
 
-d’une pension de retraite de base à taux plein : l’objectif était de ne pas contourner les règles relatives au départ à la retraite (l’indemnité de départ en retraite ne bénéficie pas du régime de faveur) et éviter que les salariés ne soient incités à interrompre prématurément leur activité professionnelle.
+- À partir de 2013, pour tenir compte de la différence de nature de cette indemnité « consécutive à une rupture non imputable à une décision unilatérale de l’employeur créant un préjudice et fondant ainsi la nature de l’indemnité », l’indemnité de rupture conventionnelle est assujettie au forfait social au taux de 20 %.
 
-### ■ À partir de 2013, pour tenir compte de la différence de nature de cette indemnité « consécutive à une
+- Puis, à compter de septembre 2023, les indemnités versées à l'occasion d'une rupture conventionnelle individuelle sont soumises à une nouvelle contribution spéciale dont le taux est fixé à 30 % sur la part des indemnités exclues de l'assiette des cotisations de sécurité sociale, indépendamment du statut du salarié au regard de ses droits à la retraite.
 
-rupture non imputable à une décision unilatérale de l’employeur créant un préjudice et fondant ainsi la nature de l’indemnité », l’indemnité de rupture conventionnelle est assujettie au forfait social au taux de 20 %.
-
-### ■ Puis, à compter de septembre 2023, les indemnités versées à l'occasion d'une rupture conventionnelle
-
-individuelle sont soumises à une nouvelle contribution spéciale dont le taux est fixé à 30 % sur la part des indemnités exclues de l'assiette des cotisations de sécurité sociale, indépendamment du statut du salarié au regard de ses droits à la retraite.
-
-### ■ La LFSS pour 2026 réhausse, à compter du 1er janvier 2026, le taux de cette contribution en la portant
-
-à 40 % sur la fraction des indemnités de rupture conventionnelle exonérée de cotisations de sécurité sociale. L’objectif de la mesure est de dissuader de recourir à la rupture conventionnelle.
+- La LFSS pour 2026 réhausse, à compter du 1er janvier 2026, le taux de cette contribution en la portant à 40 % sur la fraction des indemnités de rupture conventionnelle exonérée de cotisations de sécurité sociale. L’objectif de la mesure est de dissuader de recourir à la rupture conventionnelle.
 
 <!-- p. 3 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
@@ -398,7 +382,7 @@ TABLEAU 2 – SYNTHÈSE DES RÉSULTATS DE DIFFÉRENTES ÉTUDES SUR L’EFFET DES
 
 Par ailleurs, en 2024, 5 000 droits ont été ouverts à la suite d’une rupture conventionnelle collective.
 
-### ➔ L’ensemble des résultats suivants de cette note concernent les ruptures conventionnelles individuelles
+- L’ensemble des résultats suivants de cette note concernent les ruptures conventionnelles individuelles
 
 ### qui représentent la grande majorité des ruptures conventionnelles.
 
@@ -746,21 +730,13 @@ Les services publics de l’emploi de 4 pays frontaliers (Allemagne, Belgique, E
 
 ### Contrairement à la France, aucun des pays sollicités ne considère la rupture du contrat de travail d’un commun accord comme une situation de privation involontaire d’emploi, ouvrant droit à indemnisation sans autre condition spécifique (Tableau 8).
 
-### ■ En Allemagne, la législation ne reconnaît pas la rupture du contrat de travail d’un commun accord
+- En Allemagne, la législation ne reconnaît pas la rupture du contrat de travail d’un commun accord entre l’employeur et le salarié comme du chômage involontaire. Le service public de l’emploi examine chaque situation et évalue s’il existe un motif légitime ou non. S’il existe un motif légitime, l’intéressé peut bénéficier des allocations de chômage. S’il n’existe pas de motif légitime à la rupture d’un commun accord, une « sanction » est appliquée avant le début de l’indemnisation (carence d’indemnisation pour une durée maximale de 12 semaines, cette carence réduisant la durée des droits).
 
-entre l’employeur et le salarié comme du chômage involontaire. Le service public de l’emploi examine chaque situation et évalue s’il existe un motif légitime ou non. S’il existe un motif légitime, l’intéressé peut bénéficier des allocations de chômage. S’il n’existe pas de motif légitime à la rupture d’un commun accord, une « sanction » est appliquée avant le début de l’indemnisation (carence d’indemnisation pour une durée maximale de 12 semaines, cette carence réduisant la durée des droits).
+- En Belgique, la législation considère également la rupture du contrat de travail d’un commun accord entre l’employeur et le salarié comme du chômage volontaire et prévoit un examen de la situation par le service public de l’emploi. Une « sanction » est appliquée en cas d’absence de motif légitime (carence et réduction de la durée d’indemnisation pour une durée comprise en 4 et 52 semaines). Selon les situations, la sanction peut être remplacée par un avertissement ou être accompagnée d’un sursis.
 
-### ■ En Belgique, la législation considère également la rupture du contrat de travail d’un commun accord
+- En Espagne, ce mode de rupture ne fait pas partie des situations légales de chômage limitativement énumérées par la législation et n’ouvre, en conséquence, pas droit à l’assurance chômage.
 
-entre l’employeur et le salarié comme du chômage volontaire et prévoit un examen de la situation par le service public de l’emploi. Une « sanction » est appliquée en cas d’absence de motif légitime (carence et réduction de la durée d’indemnisation pour une durée comprise en 4 et 52 semaines). Selon les situations, la sanction peut être remplacée par un avertissement ou être accompagnée d’un sursis.
-
-### ■ En Espagne, ce mode de rupture ne fait pas partie des situations légales de chômage limitativement
-
-énumérées par la législation et n’ouvre, en conséquence, pas droit à l’assurance chômage.
-
-### ■ En Suisse, la législation d’assurance chômage considère la rupture du contrat de travail d’un commun
-
-accord entre l’employeur et le salarié comme une situation de chômage ouvrant droit au bénéfice des allocations de chômage. Ce mode de rupture est cependant considéré comme une « résiliation par l’assuré » et fait l’objet d’une « sanction » consistant en une suspension (différé) du versement des prestations pouvant aller de 31 à 60 indemnités journalières.
+- En Suisse, la législation d’assurance chômage considère la rupture du contrat de travail d’un commun accord entre l’employeur et le salarié comme une situation de chômage ouvrant droit au bénéfice des allocations de chômage. Ce mode de rupture est cependant considéré comme une « résiliation par l’assuré » et fait l’objet d’une « sanction » consistant en une suspension (différé) du versement des prestations pouvant aller de 31 à 60 indemnités journalières.
 
 <!-- p. 20 -->
 

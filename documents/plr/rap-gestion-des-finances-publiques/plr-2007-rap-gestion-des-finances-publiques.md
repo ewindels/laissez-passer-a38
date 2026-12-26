@@ -1904,12 +1904,12 @@ L’écart global entre la prévision et le réalisé est de +424 ETPT. Cet éca
 |  | Prévision ETPT | Réalisé ETPT |
 | --- | --- | --- |
 | Recouvrement des recettes non fiscales de l’Etat | 2 270 | 2 192 |
-| • dont recouvrement des amendes | 1 400 | 1 322 |
-| • dont recouvrement des produits divers | 870 | 870 |
+| dont recouvrement des amendes | 1 400 | 1 322 |
+| dont recouvrement des produits divers | 870 | 870 |
 | Dépenses de l’Etat hors pensions | 3 180 | 3 108 |
-| • dont contrôle financier déconcentré | 455 | 328 |
-| • dont paiement des dépenses | 1 550 | 1 676 |
-| • dont paye sans ordonnancement préalable des agents de l’Etat | 1 175 | 1 104 |
+| dont contrôle financier déconcentré | 455 | 328 |
+| dont paiement des dépenses | 1 550 | 1 676 |
+| dont paye sans ordonnancement préalable des agents de l’Etat | 1 175 | 1 104 |
 | Comptabilité de l’Etat | 1 530 | 1 570 |
 | Prestations d’expertise économique et financière | 584 | 541 |
 | Total des ETPT | 7 564 | 7 411 |

@@ -1397,15 +1397,11 @@ I. – Bénéficie de l’exonération prévue au IV la prime exceptionnelle de 
 
 I. – Bénéficie de l’exonération prévue au IV la prime exceptionnelle de pouvoir d’achat respectant les conditions prévues aux II et III qui est attribuée à leurs salariés par les employeurs soumis à l’obligation prévue à l’article L. 5422-13 du code du travail ou relevant des 3° à 6° de l’article L. 5424-1 du même code.
 
-# 
-
 Cette prime peut être attribuée par l’employeur à l’ensemble des salariés ou à ceux dont la rémunération est inférieure à un plafond.
 
 Cette prime peut être attribuée par l’employeur à l’ensemble des salariés ou à ceux dont la rémunération est inférieure à un plafond.
 
 Cette prime peut être attribuée par l’employeur à l’ensemble des salariés ou à ceux dont la rémunération est inférieure à un plafond.
-
-# 
 
 II. – Pour les salariés ayant perçu en 2018 une rémunération inférieure à 3 fois la valeur annuelle du salaire minimum de croissance calculée pour un an sur la base de la durée légale du travail, la prime exceptionnelle de pouvoir d’achat bénéficie de l’exonération prévue au IV, dans la limite de 1 000 euros par bénéficiaire, lorsqu’elle satisfait les conditions suivantes :
 
@@ -1413,15 +1409,11 @@ II. – Pour les salariés ayant perçu en 2018 une rémunération inférieure �
 
 II. – Pour les salariés ayant perçu en 2018 une rémunération inférieure à trois fois la valeur annuelle du salaire minimum de croissance calculée pour un an sur la base de la durée légale du travail, la prime exceptionnelle de pouvoir d’achat bénéficie de l’exonération prévue au IV, dans la limite de 1 000 € par bénéficiaire, lorsqu’elle satisfait les conditions suivantes :
 
-# 
-
 1° Elle bénéficie aux salariés présents au 31 décembre 2018 ou à la
 
 1° Elle bénéficie aux salariés liés par un contrat de travail au
 
 1° Elle bénéficie aux salariés liés par un contrat de travail au
-
-# 
 
 <!-- p. 64 -->
 <!-- entete-page: - 64 - -->
@@ -1450,15 +1442,11 @@ date de versement si celle-ci est antérieure ;
 
 2° Son montant peut être modulé selon les bénéficiaires en fonction de critères tels que la rémunération, le niveau de classifications ou la durée de présence effective pendant l’année 2018 ou la durée de travail prévue au contrat de travail mentionnées à la dernière phrase du deuxième alinéa du III de l’article L. 241-13 du code de la sécurité sociale. Les congés prévus au chapitre V du titre II du livre II de la première partie du code du travail sont assimilés à des périodes de présence effective ;
 
-# 
-
 3° Son versement est réalisé à compter du 11 décembre 2018 et au plus tard le 31 mars 2019 ;
 
 3° Son versement est réalisé entre le 11 décembre 2018 et le 31 mars 2019 ;
 
 3° Son versement est réalisé entre le 11 décembre 2018 et le 31 mars 2019 ;
-
-# 
 
 4° Cette prime ne peut se substituer à des augmentations de rémunération ni à des primes prévues par un accord salarial, le contrat de travail ou les usages en vigueur dans l’entreprise. Elle ne peut non plus se substituer à aucun des éléments de rémunération au sens de l’article L. 242-1 du code de la sécurité sociale versés par l’employeur ou qui deviennent obligatoires en vertu de règles légales, contractuelles ou d’usage.
 
@@ -1466,15 +1454,11 @@ date de versement si celle-ci est antérieure ;
 
 4° Elle ne peut se substituer à des augmentations de rémunération ni à des primes prévues par un accord salarial, le contrat de travail ou les usages en vigueur dans l’entreprise. Elle ne peut non plus se substituer à aucun des éléments de rémunération, au sens de l’article L. 242-1 du code de la sécurité sociale, versés par l’employeur ou qui deviennent obligatoires en vertu de règles légales, contractuelles ou d’usage.
 
-# 
-
 III. – Le montant de la prime ainsi que, le cas échéant, le plafond mentionné au deuxième alinéa du I et la modulation de son niveau entre les bénéficiaires dans les conditions prévues au 2° du II font l’objet d’un
 
 III. – Le montant de la prime ainsi que, le cas échéant, le plafond mentionné au second alinéa du I et la modulation de son niveau entre les bénéficiaires dans les conditions prévues au 2° du II font l’objet d’un
 
 III. – Le montant de la prime ainsi que, le cas échéant, le plafond mentionné au second alinéa du I et la modulation de son niveau entre les bénéficiaires dans les conditions prévues au 2° du II font l’objet d’un
-
-# 
 
 <!-- p. 65 -->
 <!-- entete-page: - 65 - -->
@@ -1503,15 +1487,11 @@ IV. – La prime attribuée dans les conditions prévues aux I à III est exoné
 
 IV. – La prime attribuée dans les conditions prévues aux I à III est exonérée d’impôt sur le revenu, de toutes les cotisations et contributions sociales d’origine légale ou conventionnelle ainsi que des participations, taxes et contributions prévues aux articles 235 bis, 1599 ter A et 1609 quinvicies du code général des impôts ainsi qu’aux articles L. 6131-1, L. 6331-2, L. 6331-9 et L. 6322-37 du code du travail dans leur rédaction en vigueur à la date de son versement. Elle est exclue des ressources prises en compte pour le calcul de la prime d’activité mentionnée à l’article L. 841-1 du code de la sécurité sociale.
 
-# 
-
 V. – Pour l’application des dispositions du présent article à Mayotte et à Saint-Pierre-et-Miquelon, les références au code de la sécurité sociale sont remplacées par les références aux dispositions applicables localement ayant le même objet.
 
 V. – Pour l’application du présent article à Mayotte et à Saint-Pierre-et-Miquelon, les références au code de la sécurité sociale sont remplacées par les références aux dispositions applicables localement ayant le même objet.
 
 V. – Pour l’application du présent article à Mayotte et à Saint-Pierre-et-Miquelon, les références au code de la sécurité sociale sont remplacées par les références aux dispositions applicables localement ayant le même objet.
-
-# 
 
 <!-- p. 66 -->
 <!-- entete-page: - 66 - -->
@@ -1536,8 +1516,6 @@ I. – Le livre Ier du code général des impôts est ainsi modifié :
 
 I. – Le code général des impôts est ainsi modifié :
 
-# 
-
 1° L’article 81 quat er est ainsi rétabli :
 
 1° L’article 81 quat er est ainsi rétabli :
@@ -1550,15 +1528,11 @@ I. – Le code général des impôts est ainsi modifié :
 
 « Art. 81 quater. – Sont exonérés de l’impôt sur le revenu les rémunérations, les majorations et les éléments de rémunérations mentionnés aux I et III de l’article L. 241-17 du code de la sécurité sociale, dans les conditions et limites fixées au même article L. 241-17 et dans une limite annuelle égale à 5 000 €.
 
-# 
-
 « Le bénéfice de l’exonération prévue au présent article est subordonnée au respect de la condition prévue au V de l’article de l’article L. 241-17 du code de la sécurité sociale. » ;
 
 « Le bénéfice de l’exonération prévue au présent article est subordonné au respect de la condition prévue au V de l’article L. 241-17 du code de la sécurité sociale. » ;
 
 « Le bénéfice de l’exonération prévue au présent article est subordonné au respect de la condition prévue au V de l’article L. 241-17 du code de la sécurité sociale. » ;
-
-# 
 
 Art. 1417 (Article 1417 - version 44.0 (2020) - Vigueur différée) . – I. – Les dispositions des articles 1391 et 1391 B, du 3 du II et du III de l’article 1411, des 1° bis, 2° et 3° du I de l’article 1414 sont applicables aux contribuables dont le montant des revenus de l’année précédant celle au titre de laquelle l’imposition est établie n’excède pas la somme de 10 815 €, pour la première part de quotient familial, majorée de 2 888 € pour chaque demi-part supplémentaire, retenues pour le calcul de l’impôt sur le revenu afférent auxdits revenus. Pour la Martinique, la Guadeloupe et la Réunion, les montants
 
@@ -1660,8 +1634,6 @@ c) du montant des revenus soumis aux prélèvements libératoires prévusau 1 du
 
 2° Au c du 1° du IV de l’article 1417, après la deuxième occurrence du mot : « articles », est insérée la référence : « 81 quater, ».
 
-# 
-
 <!-- p. 71 -->
 <!-- entete-page: - 71 - -->
 
@@ -1676,12 +1648,6 @@ c) du montant des revenus soumis aux prélèvements libératoires prévusau 1 du
 | › | Article 3 | Article 3 | Article 3 |
 | › Art. 154 quinquies. – I. – Pour la détermination des bases d’imposition à l’impôt sur le revenu, la | I. – À la première phrase du I de l’article 154 quinquies du code général des impôts, | I. – À la première phrase du I de l’article 154 quinquies du code général des impôts, | (Non modifié) I. – À la première phrase du I de l’article 154 quinquies du code général des impôts, |
 <!-- /tableau -->
-
-# 
-
-# 
-
-# 
 
 <!-- p. 72 -->
 <!-- entete-page: - 72 - -->
@@ -1727,12 +1693,6 @@ La contribution est déductible, dans les conditions et pour la part définies a
 | › | 1° L’article L. 131-8 dans sa rédaction issue de loi n° du de financement de la sécurité | 1° Le 3° de l’article L. 131-8 est ainsi modifié : | 1° Le 3° de l’article L. 131-8 est ainsi modifié : |
 <!-- /tableau -->
 
-# 
-
-# 
-
-# 
-
 <!-- p. 74 -->
 <!-- entete-page: - 74 - -->
 
@@ -1756,8 +1716,6 @@ a) Au premier alinéa, la référence : « et III » est remplacée par les réf
 
 a) Au premier alinéa, la référence : « et III » est remplacée par les références : « , III et III bis » ;
 
-# 
-
 b) Le b du 3° est complété par un alinéa ainsi rédigé :
 
 b) Le b est complété par un alinéa ainsi rédigé :
@@ -1770,15 +1728,11 @@ b) Le b est complété par un alinéa ainsi rédigé :
 
 « – 5,05 % pour les revenus mentionnés au III bis dudit article L. 136-8 ; »
 
-# 
-
 2° Le III de l’article L. 136-8 dans sa rédaction issue de la loi n°       du       de financement de la sécurité sociale pour 2019 est remplacé par les dispositions suivantes :
 
 2° Le III de l’article L. 136-8 est remplacé par des III, III bis et III ter ainsi rédigés :
 
 2° Le III de l’article L. 136-8 est remplacé par des III, III bis et III ter ainsi rédigés :
-
-# 
 
 « III. – Par dérogation aux I et II, sont assujettis à la contribution sociale au taux de 3,8 % les revenus visés aux 1° et 4° du II de l’article L. 136-1-2, des personnes :
 
@@ -1786,15 +1740,11 @@ b) Le b est complété par un alinéa ainsi rédigé :
 
 « III. – Par dérogation aux I, II et III bis, sont assujettis à la contribution sociale au taux de 3,8 % les revenus mentionnés aux 1° et 4° du II de l’article L. 136-1-2 des personnes :
 
-# 
-
 « 1° D’une part, dont les revenus définis au IV de l’article 1417 du code général des impôts perçus l’avant-dernière année excèdent 11 128 € pour la première part de quotient familial, majorée de 2 971 € pour chaque demi-part supplémentaire. Pour la Martinique, la Guadeloupe et La Réunion, les montants des revenus sont fixés à 13 167 € pour la première part, majorés de 3 268 € pour la première demi-part et 2 971 € pour chaque demi-part supplémentaire à compter de la deuxième. Pour la Guyane et Mayotte, ces montants sont fixés, respectivement, à 13 768 €,
 
 « 1° D’une part, dont les revenus définis au IV de l’article 1417 du code général des impôts perçus l’avant-dernière année excèdent 11 128 € pour la première part de quotient familial, majorés de 2 971 € pour chaque demi-part supplémentaire. Pour la Martinique, la Guadeloupe et La Réunion, les montants des revenus sont fixés à 13 167 € pour la première part, majorés de 3 268 € pour la première demi-part et 2 971 € pour chaque demi-part supplémentaire à compter de la deuxième. Pour la Guyane et Mayotte, ces montants sont fixés, respectivement, à 13 768 €,
 
 « 1° D’une part, dont les revenus définis au IV de l’article 1417 du code général des impôts perçus l’avant-dernière année excèdent 11 128 € pour la première part de quotient familial, majorés de 2 971 € pour chaque demi-part supplémentaire. Pour la Martinique, la Guadeloupe et La Réunion, les montants des revenus sont fixés à 13 167 € pour la première part, majorés de 3 268 € pour la première demi-part et 2 971 € pour chaque demi-part supplémentaire à compter de la deuxième. Pour la Guyane et Mayotte, ces montants sont fixés, respectivement, à 13 768 €,
-
-# 
 
 <!-- p. 75 -->
 <!-- entete-page: - 75 - -->
@@ -1819,23 +1769,17 @@ première lecture
 
 « 2° D’autre part, dont les revenus définis au IV de l’article 1417 du code général des impôts perçus l’avant-dernière ou l’antépénultième année sont inférieurs à 14 548 € pour la première part de quotient familial, majorés de 3 884 € pour chaque demi-part supplémentaire. Pour la Martinique, la Guadeloupe et La Réunion, les montants des revenus sont fixés à 15 915 € pour la première part, majorés de 4 271 € pour la première demi-part et 3 884 € pour chaque demi-part supplémentaire à compter de la deuxième. Pour la Guyane et Mayotte, ces montants sont fixés, respectivement, à 16 672 €, 4 467 € et 3 884 €.
 
-# 
-
 « III bis. –Par dérogation aux I et II, sont assujettis à la contribution sociale au taux de 6,6 % les revenus visés au 1° du II de l’article L. 136-1-2, perçus par les personnes dont les revenus de l’avant-dernière année, définis au IV de l’article 1417 du code général des impôts :
 
 « III bis. –Par dérogation aux I et II, sont assujettis à la contribution sociale au taux de 6,6 % les revenus mentionnés au 1° du II de l’article L. 136-1-2 perçus par les personnes dont les revenus de l’avant-dernière année, définis au IV de l’article 1417 du code général des impôts :
 
 « III bis. –Par dérogation aux I et II, sont assujettis à la contribution sociale au taux de 6,6 % les revenus mentionnés au 1° du II de l’article L. 136-1-2 perçus par les personnes dont les revenus de l’avant-dernière année, définis au IV de l’article 1417 du code général des impôts :
 
-# 
-
 « 1° D’une part, excèdent 14 548 € pour la première part de quotient familial, majorée de 3 884 € pour chaque demi-part supplémentaire. Pour la Martinique, la Guadeloupe et la Réunion, les montants des revenus sont fixés à 15 915 € pour la première part, majorés de 4 271 € pour la première demi-part et 3 884 € pour chaque demi-part supplémentaire à compter de la deuxième. Pour la Guyane et Mayotte, ces montants sont fixés, respectivement, à 16 672 €,
 
 « 1° D’une part, excèdent 14 548 € pour la première part de quotient familial, majorés de 3 884 € pour chaque demi-part supplémentaire. Pour la Martinique, la Guadeloupe et La Réunion, les montants des revenus sont fixés à 15 915 € pour la première part, majorés de 4 271 € pour la première demi-part et 3 884 € pour chaque demi-part supplémentaire à compter de la deuxième. Pour la Guyane et Mayotte, ces montants sont fixés, respectivement, à 16 672 €,
 
 « 1° D’une part, excèdent 14 548 € pour la première part de quotient familial, majorés de 3 884 € pour chaque demi-part supplémentaire. Pour la Martinique, la Guadeloupe et La Réunion, les montants des revenus sont fixés à 15 915 € pour la première part, majorés de 4 271 € pour la première demi-part et 3 884 € pour chaque demi-part supplémentaire à compter de la deuxième. Pour la Guyane et Mayotte, ces montants sont fixés, respectivement, à 16 672 €,
-
-# 
 
 <!-- p. 76 -->
 <!-- entete-page: - 76 - -->
@@ -1860,15 +1804,11 @@ première lecture
 
 « 2° D’autre part, sont inférieurs à 22 580 € pour la première part de quotient familial, majorés de 6 028 € pour chaque demi-part supplémentaire.
 
-# 
-
 « III ter. – Les seuils mentionnés aux III et III bis sont revalorisés au 1er janvier de chaque année, conformément à l’évolution en moyenne annuelle des prix à la consommation, hors tabac, constatée pour l’avant-dernière année et arrondis à l’euro le plus proche, la fraction d’euro égale à 0,50 étant comptée pour 1. »
 
 « III ter. – Les seuils mentionnés aux III et III bis sont revalorisés au 1er janvier de chaque année, conformément à l’évolution en moyenne annuelle des prix à la consommation, hors tabac, constatée pour l’avant-dernière année et arrondis à l’euro le plus proche, la fraction d’euro égale à 0,50 étant comptée pour 1. »
 
 « III ter. – Les seuils mentionnés aux III et III bis sont revalorisés au 1er janvier de chaque année, conformément à l’évolution en moyenne annuelle des prix à la consommation, hors tabac, constatée pour l’avant-dernière année et arrondis à l’euro le plus proche, la fraction d’euro égale à 0,50 étant comptée pour 1. »
-
-# 
 
 IV. – Le I s’applique à compter de l’imposition des revenus de l’année 2019 ou, pour la déduction de la contribution sociale généralisée recouvrée et contrôlée dans les conditions prévues au II bis de l’article L. 136-5 du code de la sécurité sociale, acquittée au titre des revenus et avantages mentionnés au même II bis, à compter de l’imposition des revenus de l’année 2020.
 
@@ -1876,23 +1816,17 @@ IV. – Le I s’applique à compter de l’imposition des revenus de l’année
 
 IV. – Le I s’applique à compter de l’imposition des revenus de l’année 2019 ou, pour la déduction de la contribution sociale généralisée recouvrée et contrôlée dans les conditions prévues au II bis de l’article L. 136-5 du code de la sécurité sociale, acquittée au titre des revenus et avantages mentionnés au même II bis, à compter de l’imposition des revenus de l’année 2020.
 
-# 
-
 V. – Les II et III s’appliquent aux contributions dues pour les périodes courant à compter du 1er janvier 2019.
 
 V. – Les II et III s’appliquent aux contributions dues pour les périodes courant à compter du 1er janvier 2019.
 
 V. – Les II et III s’appliquent aux contributions dues pour les périodes courant à compter du 1er janvier 2019.
-
-# 
 
 L’application des dispositions du III bis de l’article L. 136-8 du code de la sécurité sociale dans sa version issue de la présente loi donne lieu, pour la période courant du 1er janvier 2019 à celle de sa mise en œuvre effective, à une régularisation dans des conditions prévues par décret et au plus tard le
 
 Le III bis de l’article L. 136-8 du code de la sécurité sociale, dans sa rédaction résultant de la présente loi, s’applique à compter du versement des revenus intervenant en mai 2019 et donne lieu à la même date à une régularisation pour la période courant depuis le
 
 Le III bis de l’article L. 136-8 du code de la sécurité sociale, dans sa rédaction résultant de la présente loi, s’applique à compter du versement des revenus intervenant en mai 2019 et donne lieu à la même date à une régularisation pour la période courant depuis le
-
-# 
 
 <!-- p. 77 -->
 <!-- entete-page: - 77 - -->
@@ -1925,15 +1859,3 @@ Le III bis de l’article L. 136-8 du code de la sécurité sociale, dans sa ré
 |  | son impact sur le pouvoir | d’achat des ménages | d’achat des ménages |
 |  | d’achat des ménages modestes. | modestes. | modestes. |
 <!-- /tableau -->
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 
-
-# 

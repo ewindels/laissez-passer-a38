@@ -669,13 +669,13 @@ Le transfert plein et entier de la compétence « orientation », revendiqué 
 
 Chaque région a progressivement mis en place une organisation et défini une stratégie, destinée en particulier aux zones rurales et aux quartiers prioritaires de la politique de la ville. Trois régions ont créé une agence régionale de l’orienta-tion, distincte de leurs services (Auvergne-Rhône-Alpes, Nouvelle-Aquitaine, Île-de-France). La région Normandie37 et la région académique de Normandie ont créé un établissement public local, bénéficiant de la mise à disposition de 10 agents par la région académique. La compétence régionale se décline autour de quatre types d’action :
 
-##### • L’édition (numérique et papier) de guides régionaux des formations38 ;
+- L’édition (numérique et papier) de guides régionaux des formations38 ;
 
-##### • L’organisation ou le co-financement d’actions d’information sur l’orientation : salons ou forums étudiants ou professionnels, Olympiades, Worldskills39, etc. ;
+- L’organisation ou le co-financement d’actions d’information sur l’orientation : salons ou forums étudiants ou professionnels, Olympiades, Worldskills39, etc. ;
 
-##### • La mise en place d’un réseau d’ambassadeurs métier et le référencement de partenaires habilités à intervenir sur demande dans les établissements scolaires ;
+- La mise en place d’un réseau d’ambassadeurs métier et le référencement de partenaires habilités à intervenir sur demande dans les établissements scolaires ;
 
-##### • La mise en place de divers outils : plateforme de conseil de premier niveau, banque de stages ou conventions de stages, bus de l’orientation, casques virtuels de découverte des métiers, etc..
+- La mise en place de divers outils : plateforme de conseil de premier niveau, banque de stages ou conventions de stages, bus de l’orientation, casques virtuels de découverte des métiers, etc..
 
 \37.  Cf. rapport à paraître de la chambre régionale des comptes (CRC) de Normandie sur cet établissement. 38.  « Après la troisième », « Après le bac », « Après la troisième Segpa » (section d’enseignement général et professionnel adapté), « Apprentissage », « Métiers de la santé », etc. 39.  Compétition internationale visant à promouvoir la formation professionnelle et les compétences techniques et manuelles des jeunes afin de valoriser les différents métiers.
 

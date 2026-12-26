@@ -432,9 +432,7 @@ Les écarts reposant sur des changements de méthode ont principalement pour ori
 
 Ces évolutions concernent principalement cinq dispositifs :
 
-- les dépenses fiscales relatives aux taxes à l’immatriculation sur les véhicules de tourisme
-
-(DFI n° 940102, 940103, 940202, 970103 et 970105). Des échanges conduits avec l’agence nationale des titres sécurisés (ANTS) ont permis d’obtenir et de fiabiliser des données permettant de les chiffrer avec un impact cumulé à la hausse de près de 2,7 Md€.
+- les dépenses fiscales relatives aux taxes à l’immatriculation sur les véhicules de tourisme (DFI n° 940102, 940103, 940202, 970103 et 970105). Des échanges conduits avec l’agence nationale des titres sécurisés (ANTS) ont permis d’obtenir et de fiabiliser des données permettant de les chiffrer avec un impact cumulé à la hausse de près de 2,7 Md€.
 
 - la réduction du champ de l'accise sur les produits énergétiques à usage de carburants dans les collectivités régies par l'article 73 de la Constitution (DFI n° 800401). La DGDDI, chargée du chiffrage de ce dispositif, a revu sa méthode, en évitant un double compte des quantités mises à la consommation.
 
@@ -447,9 +445,7 @@ Ces évolutions concernent principalement cinq dispositifs :
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-- le régime spécial d'imposition des assistants maternels et des assistants familiaux (DFI
-
-n° 120501)24. L’évolution des modalités déclaratives fiscales et sociales ont permis de mieux identifier la population des assistants maternels bénéficiant de l’abattement et ainsi de fiabiliser l’estimation budgétaire de ce dispositif.
+- le régime spécial d'imposition des assistants maternels et des assistants familiaux (DFI n° 120501)24. L’évolution des modalités déclaratives fiscales et sociales ont permis de mieux identifier la population des assistants maternels bénéficiant de l’abattement et ainsi de fiabiliser l’estimation budgétaire de ce dispositif.
 
 L’amélioration du chiffrage résultant de ces changements de méthode est un progrès qui doit être salué.
 
@@ -463,25 +459,15 @@ Il convient de relever que la prévision des recettes fiscales nettes a connu un
 
 Manifestant une forte variation à la hausse en 2024 par rapport à l’exercice 2023 au titre de l’évolution spontanée les dispositifs suivants peuvent notamment être recensés, par ordre de grandeur :
 
-- le crédit d’impôt au titre de l’emploi d’un salarié à domicile pour +554 M€
+- le crédit d’impôt au titre de l’emploi d’un salarié à domicile pour +554 M€ (DFI n° 110246) ;
 
-(DFI n° 110246) ;
+- le taux de 10 % pour la restauration commerciale (consommation sur place et vente à emporter en vue d'une consommation immédiate), pour +479 M€ (DFI n° 730221) ;
 
-- le taux de 10 % pour la restauration commerciale (consommation sur place et vente à
+- la taxation au taux de 10% des revenus issus de certains actifs de propriété industrielle, pour +318 M€ (DFI n° 210326) ;
 
-emporter en vue d'une consommation immédiate), pour +479 M€ (DFI n° 730221) ;
+- l’abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites, pour +262 M€ (DFI n° 120401) ;
 
-- la taxation au taux de 10% des revenus issus de certains actifs de propriété industrielle,
-
-pour +318 M€ (DFI n° 210326) ;
-
-- l’abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et
-
-des retraites, pour +262 M€ (DFI n° 120401) ;
-
-- la réduction d'impôt au titre des dons faits par les entreprises à des œuvres ou organismes
-
-d'intérêt général, pour +220 M€ (210309), et la réduction d'impôt au titre des dons, pour +210 M€ (DFI n° 110201).
+- la réduction d'impôt au titre des dons faits par les entreprises à des œuvres ou organismes d'intérêt général, pour +220 M€ (210309), et la réduction d'impôt au titre des dons, pour +210 M€ (DFI n° 110201).
 
 [^24]: 24 Régi par les articles L. 421-1 et suivants et L. 423-1 et suivants du code de l'action sociale et des familles. 25 Le tableau listant l’ensemble des écarts de prévisions ou évolutions spontanées figure en annexe à la présente note. Chaque mesure y est mentionnée avec son libellé législatif, totalisant 1 763 M€ supplémentaires par rapport au PLF 2024.
 
@@ -490,25 +476,15 @@ d'intérêt général, pour +220 M€ (210309), et la réduction d'impôt au tit
 
 Des révisions à la baisse au titre de l’évolution spontanée sont symétriquement constatées :
 
-- le tarif réduit (remboursement) pour les gazoles, les fiouls lourds et les gaz de pétrole
+- le tarif réduit (remboursement) pour les gazoles, les fiouls lourds et les gaz de pétrole liquéfiés utilisés pour les travaux agricoles et forestiers, pour -551 M€ (DFI n° 800229) ;
 
-liquéfiés utilisés pour les travaux agricoles et forestiers, pour -551 M€ (DFI n° 800229) ;
+- la détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires, pour -485 M€ (DFI n° 320119) ;
 
-- la détermination du résultat imposable des entreprises de transport maritime en fonction du
+- l’exonération à l’impôt sur les sociétés des organismes HLM et offices publics d'aménagement et de construction (OPAC), pour -400 M€ (DFI n° 300102) ;
 
-tonnage de leurs navires, pour -485 M€ (DFI n° 320119) ;
+- le tarif réduit pour les gaz naturels consommés comme combustible dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS pour les installations fixes (niveau d'intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée), pour -204 M€ (DFI n° 830201) ;
 
-- l’exonération à l’impôt sur les sociétés des organismes HLM et offices publics
-
-d'aménagement et de construction (OPAC), pour -400 M€ (DFI n° 300102) ;
-
-- le tarif réduit pour les gaz naturels consommés comme combustible dans les installations
-
-grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS pour les installations fixes (niveau d'intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée), pour -204 M€ (DFI n° 830201) ;
-
-- le taux de 5,5 % dans le secteur de l’accession sociale à la propriété et dans le secteur du
-
-logement locatif social pour les logements financés par un prêt locatif aidé d’intégration (PLAI), pour les logements financés par un prêt locatif à usage social (PLUS) lorsqu’ils relèvent de la politique de renouvellement urbain, ainsi que pour certains travaux portant sur ces logements ou participant au renouvellement urbain, pour -100 M€ (DFI n° 730216).
+- le taux de 5,5 % dans le secteur de l’accession sociale à la propriété et dans le secteur du logement locatif social pour les logements financés par un prêt locatif aidé d’intégration (PLAI), pour les logements financés par un prêt locatif à usage social (PLUS) lorsqu’ils relèvent de la politique de renouvellement urbain, ainsi que pour certains travaux portant sur ces logements ou participant au renouvellement urbain, pour -100 M€ (DFI n° 730216).
 
 L’exercice budgétaire 2024 se caractérise donc par des écarts importants entre les prévisions intégrées au PLF pour 2024 et leur nouvelle estimation au PLF 2025. Ces écarts, dus en partie à l’évolution spontanée des mesures, s’expliquent néanmoins majoritairement par des changements de méthode de calcul et par des mesures nouvelles. Le tableau suivant synthétise la décomposition des écarts de prévision des dépenses fiscales 2024 entre les PLF 2024 et 2025, en actualisant par ailleurs l’effet du maintien de la convention de chiffrage des dépenses de TVA26.
 
@@ -1175,9 +1151,7 @@ Si l’indice global attribué à la France sur la transparence des dépenses fi
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-- le premier indicateur négatif, qui porte sur la méthodologie présidant à la qualification de
-
-la dépense fiscale et à l’exhaustivité de la définition du périmètre de recensement de la dépense fiscale, est évaluée à 10,7 sur 20. L’évaluation estime notamment que la France ne fournit pas d’explications fondées aux mesures fiscales préférentielles qui concourent à l’exclusion de plusieurs dispositifs de la catégorie dépenses fiscales qui auraient vocation à y figurer ;
+- le premier indicateur négatif, qui porte sur la méthodologie présidant à la qualification de la dépense fiscale et à l’exhaustivité de la définition du périmètre de recensement de la dépense fiscale, est évaluée à 10,7 sur 20. L’évaluation estime notamment que la France ne fournit pas d’explications fondées aux mesures fiscales préférentielles qui concourent à l’exclusion de plusieurs dispositifs de la catégorie dépenses fiscales qui auraient vocation à y figurer ;
 
 - le second, portant sur la qualité de l’évaluation des dépenses fiscales, est évalué à 7,4 sur
 
@@ -1211,18 +1185,14 @@ Il est cependant observé que la part des estimations dont la fiabilité progres
 
 - 6 dépenses fiscales qualifiées de « non chiffrables » dans le PLF 2024 ont pu être estimées dans le PLF pour 202542 ;
 
-- 9 dépenses fiscales dont l’estimation est qualifiée de « très bonne » par le PLF pour 2025,
-
-ne l’étaient pas dans le PLF pour 2024 : quatre étaient qualifiées auparavant de « sans impact »43, quatre non chiffrables44 et une n’existait pas45 ;
+- 9 dépenses fiscales dont l’estimation est qualifiée de « très bonne » par le PLF pour 2025, ne l’étaient pas dans le PLF pour 2024 : quatre étaient qualifiées auparavant de « sans impact »43, quatre non chiffrables44 et une n’existait pas45 ;
 
 [^41]: 41 Par ordre décroissant, la fiabilité de l’estimation est très bonne, bonne, définie par un ordre de grandeur ou non chiffrable. 42 N° 120128, 210307, 940102, 940103, 970102 et 970105. 43 N° 110269, 200311, 320146 et 320148. 44 N° 940102, 940103, 970102 et 970105. 45 N°900101.
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-- 9 dépenses fiscales sont chiffrées pour la première fois dans le PLF 2025 : sept étaient
-
-auparavant non chiffrables46 et deux n’existaient pas47.
+- 9 dépenses fiscales sont chiffrées pour la première fois dans le PLF 2025 : sept étaient auparavant non chiffrables46 et deux n’existaient pas47.
 
 Par ailleurs, 127 dépenses fiscales présentent le même chiffrage pour les exercices 2023 et 2024. L’absence d’évolution du coût d’un dispositif peut résulter de la stabilité de l’environnement – notamment par le jeu des arrondis – ou, le cas échéant, en l’absence de mesure nouvelle et de données déclaratives actualisées, d’une reconduction du dernier coût connu.
 
@@ -1371,17 +1341,11 @@ Le recensement des évaluations de dépenses fiscales conduites en 2024 conforte
 
 Elles sont listées ci-après, par ministère :
 
-- pour le ministère de la culture, quatre dépenses fiscales rattachées au Centre national du
+- pour le ministère de la culture, quatre dépenses fiscales rattachées au Centre national du cinéma et de l’image animée (CNC) font l’objet d’une évaluation annuelle en application de l’article L. 331-5 du code du cinéma et de l’image animée (CI cinéma, CI audiovisuel, CI jeux vidéo, CI international).
 
-cinéma et de l’image animée (CNC) font l’objet d’une évaluation annuelle en application de l’article L. 331-5 du code du cinéma et de l’image animée (CI cinéma, CI audiovisuel, CI jeux vidéo, CI international).
+- pour le ministère de l'intérieur et des outre-mer, l’IGF a rendu, dans le cadre des travaux préparatoires au PLF 2024, un rapport d’évaluation relatif au « crédit d'impôt à raison des investissements productifs réalisés dans les départements d'outre-mer avant le 31 décembre 2025 », prévu aux articles 199 ter U, 220 Z, 223 O et 244 quater W du code général des impôts. Cette évaluation, publiée le 10 juillet 2023, figure bien au programme annuel 2023 et répond, par ailleurs, aux dispositions de l’article 200 de la LFI 2024, qui prévoit la remise d’un rapport annuel, sur la mise en œuvre, les effets et le bilan des dispositifs fiscaux de soutien à l’investissement productif en outre-mer. Ce rapport propose notamment de mieux cibler le régime au bénéfice de l’exploitant, d’améliorer le pilotage et le suivi de la dépense fiscale tout en simplifiant son fonctionnement. Dans le prolongement de ce rapport, l’article 75 de la loi de finances pour 2024 prévoit une série de mesures visant, d’une part, à mettre fin immédiatement à certaines pratiques abusives identifiées par l’IGF et, d’autre part, à valoriser certains investissements s’inscrivant dans une logique de transition écologique.
 
-- pour le ministère de l'intérieur et des outre-mer, l’IGF a rendu, dans le cadre des travaux
-
-préparatoires au PLF 2024, un rapport d’évaluation relatif au « crédit d'impôt à raison des investissements productifs réalisés dans les départements d'outre-mer avant le 31 décembre 2025 », prévu aux articles 199 ter U, 220 Z, 223 O et 244 quater W du code général des impôts. Cette évaluation, publiée le 10 juillet 2023, figure bien au programme annuel 2023 et répond, par ailleurs, aux dispositions de l’article 200 de la LFI 2024, qui prévoit la remise d’un rapport annuel, sur la mise en œuvre, les effets et le bilan des dispositifs fiscaux de soutien à l’investissement productif en outre-mer. Ce rapport propose notamment de mieux cibler le régime au bénéfice de l’exploitant, d’améliorer le pilotage et le suivi de la dépense fiscale tout en simplifiant son fonctionnement. Dans le prolongement de ce rapport, l’article 75 de la loi de finances pour 2024 prévoit une série de mesures visant, d’une part, à mettre fin immédiatement à certaines pratiques abusives identifiées par l’IGF et, d’autre part, à valoriser certains investissements s’inscrivant dans une logique de transition écologique.
-
-- pour le ministère de la transition écologique, de l'énergie, du climat et de la prévention des
-
-risques, l’IGF a publié en janvier 2024 un rapport relatif au dispositif « Action cœur de ville » avec les réductions d’impôt « Malraux » (n° 110249) et « Denormandie dans l’ancien » (évoqués supra, correspondant à la programmation annuelle 2023 pour le premier, et à la programmation 2022 pour les deux suivants).
+- pour le ministère de la transition écologique, de l'énergie, du climat et de la prévention des risques, l’IGF a publié en janvier 2024 un rapport relatif au dispositif « Action cœur de ville » avec les réductions d’impôt « Malraux » (n° 110249) et « Denormandie dans l’ancien » (évoqués supra, correspondant à la programmation annuelle 2023 pour le premier, et à la programmation 2022 pour les deux suivants).
 
 L’IGF a également publié en février 2024 un rapport d’évaluation des réductions d’impôt sur le revenu « Madelin » (n° 110216) pour l’investissement des particuliers dans les petites et moyennes entreprises, sur le fondement de l’article 17 de la loi de finances pour 2023.
 
@@ -1405,13 +1369,9 @@ En dépit des évaluations réalisées au cours des dernières années, de nombr
 
 Une proportion significative de dépenses fiscales estimées à plus de 1 Md€ n’a ainsi jamais été évaluée. Les dépenses fiscales en question se concentrent notamment sur les missions Outre-mer, Cohésion des territoires, Économie et Solidarité, insertion et égalité des chances. Quelques exemples sont répertoriés ci-dessous :
 
-- l’exclusion des départements d'outre-mer du champ d'application de la taxe intérieure de
+- l’exclusion des départements d'outre-mer du champ d'application de la taxe intérieure de consommation applicable aux carburants (n° 800401), estimée à 1,15 Md€ en 2024. Une évaluation de cette mesure était prévue en 2022 mais n’a pas été réalisée ;
 
-consommation applicable aux carburants (n° 800401), estimée à 1,15 Md€ en 2024. Une évaluation de cette mesure était prévue en 2022 mais n’a pas été réalisée ;
-
-- le taux réduit de TVA de 10 % pour la restauration commerciale (consommation sur place
-
-et vente à emporter en vue d'une consommation immédiate – n° 730221), dont le coût est estimé à 2 Md€ en 2024 ;
+- le taux réduit de TVA de 10 % pour la restauration commerciale (consommation sur place et vente à emporter en vue d'une consommation immédiate – n° 730221), dont le coût est estimé à 2 Md€ en 2024 ;
 
 - le tarif réduit (remboursement) pour le gazole, le fioul lourd et les gaz de pétrole liquéfiés utilisés pour les travaux agricoles et forestiers (n° 800229), dont le coût est estimé à 1,13 Md€ en 2024 ;
 
@@ -1419,9 +1379,7 @@ et vente à emporter en vue d'une consommation immédiate – n° 730221), dont 
 
 et des retraites (n° 120401), estimé à 4,8 Md€ en 2024 ;
 
-- l’exonération des prestations familiales, de l’allocation aux adultes handicapés ou des
-
-pensions d’orphelins, de l’aide à la famille pour l’emploi d’une assistante maternelle agréée, de l’allocation de garde d’enfant à domicile et, depuis le 1er janvier 2004, de la prestation d’accueil du jeune enfant, pour l’impôt sur le revenu (n° 120202), chiffrée en 2023 à 1,75 Md€ et dont le nombre de bénéficiaires n’est pas connu.
+- l’exonération des prestations familiales, de l’allocation aux adultes handicapés ou des pensions d’orphelins, de l’aide à la famille pour l’emploi d’une assistante maternelle agréée, de l’allocation de garde d’enfant à domicile et, depuis le 1er janvier 2004, de la prestation d’accueil du jeune enfant, pour l’impôt sur le revenu (n° 120202), chiffrée en 2023 à 1,75 Md€ et dont le nombre de bénéficiaires n’est pas connu.
 
 [^54]: 54 Haute valeur environnementale.
 
@@ -1476,8 +1434,6 @@ Par ailleurs, un certain nombre de dépenses fiscales relèvent de politiques pl
 Enfin, la Cour relève que de nombreuses dépenses fiscales associées à la mission écologie ne contribuent pas à réduire les émissions de gaz à effet de serre ou à préserver la biodiversité. Il en va ainsi par exemple des dépenses fiscales portant sur les tarifs réduits sur les carburants (aéronautique, transports fluviaux, taxis, damages des pistes et déneigement des routes).
 
 Ces décalages traduisent l’absence d’intégration des mesures fiscales dans une politique globale et cohérente. Les analyses conduites par ailleurs par la Cour ont pu remettre en cause l’efficacité même de certaines dépenses fiscales, au regard des objectifs poursuivis.
-
-⁂
 
 Depuis leur création, les outils de pilotage des dépenses fiscales n’ont pas permis de réduire le coût des différents dispositifs ni d’en réduire significativement le nombre. Le plafond prévu par la loi de programmation des finances publiques 2018 – 2022 est resté inopérant, car non contraignant, et la LPFP pour 2023-2027 a abandonné toute ambition de plafonnement. Les évaluations menées sont en outre incomplètes et pas toujours fiables, expliquant notamment des écarts systématiques de prévisions. Les évaluations sont d’ailleurs peu ou pas suivies d’effets, alors que les résultats des conférences fiscales demeurent faibles voire inexistants, comme c’est le cas pour 2024. Par ailleurs, l’articulation entre les dépenses fiscales et les objectifs des politiques publiques témoigne parfois d’incohérences.
 

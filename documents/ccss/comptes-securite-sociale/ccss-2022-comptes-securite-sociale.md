@@ -1128,7 +1128,7 @@ Annexe 1 : Mosaïque des régimes
 | Régime spécial des agents de la RATP | Agents de la RATP | ● | ● | ● |
 | Etablissement national des invalides de la marine (ENIM) | Marins professionnels du commerce, de la pêche maritime et de la plaisance | ● | ● | ● |
 | Caisse de retraite et de prévoyance des clercs et employés de notaires (CRPCEN) | Clercs et employés de notaires | ● |  | ● |
-| Sous total régimes spéciaux et assimilés | 11 régimes | 6 ● / 4 ○ | 6 ● / 1 ○ | 9 |
+| Sous total régimes spéciaux et assimilés | 11 régimes | - 6<br>- / 4 ○ | - 6<br>- / 1 ○ | 9 |
 | Caisse d'assurance vieillesse, invalidité et maladie des cultes (CAVIMAC) | Ministres des cultes et membres des congrégations et collectivités religieuses | ● |  | ● |
 | Assemblée Nationale | Députés et personnel de l'Aseemblée Nationale | ● |  | ● |
 | Sénat | Sénateurs et personnel du Sénat | ● |  | ● |
@@ -1145,8 +1145,8 @@ Annexe 1 : Mosaïque des régimes
 | Préfecture du haut-Rhin |  |  |  | ● |
 | CRCFE (agents des chemins de fer d'éthiopie) |  |  |  | ● |
 | CRRFOM (agents des chemins de fer d'outre-mer) |  |  |  | ● |
-| Sous total autres régimes spéciaux * | 16 régimes | 3 | 1 ● / 4 ○ | 12 |
-| Total régimes de base | 32 régimes | 12 ● / 4 ○ | 10 ● / 5 ○ | 26 |
+| Sous total autres régimes spéciaux * | 16 régimes | 3 | - 1<br>- / 4 ○ | 12 |
+| Total régimes de base | 32 régimes | - 12<br>- / 4 ○ | - 10<br>- / 5 ○ | 26 |
 <!-- /tableau -->
 
 Note de lecture : Les tableaux reposent sur la notion de branche, et non de risque. Il en résulte notamment que le risque invalidité est conventionnellement inclus dans la branche maladie pour les personnes avant l’âge légal de départ à la retraite, et dans la branche vieillesse après. Certains régimes vieillesse servent des pensions d'invalidité ou des rentes (des pensions de réforme). Lorsque ce sont les seules prestations incluses dans les comptes de la branche, la case est notée du symbole "○". Les risques couverts correspondent dans les tableaux à une case notée du symbole « ● », les risques non couverts à une case vide. Par exemple, les fonctionnaires civils de l’État sont assurés à la CNAM en maladie. Ils sont affiliés à un régime spécial en AT / MP et en vieillesse. * Cette catégorie comprend le personnel de la banque de France, les ouvriers civils des établissements militaires, les employés de l'industrie des tabacs et allumettes, les sapeurs-pompiers volontaires, le personnel des théâtres nationaux (Opéra de Paris, Comédie Française), les ministres des cultes d'Alsace-Moselle, les agents des chemins de fer de l'Hérault, d'Ethiopie et d'Outre-mer, le personnel du conseil général, de la mairie et de l'assistance publique de Paris
@@ -2702,11 +2702,11 @@ En 2022, la non-reconduction des aides et exonérations exceptionnelles (à l’
 
 Les exonérations ciblées sur certains publics, certains secteurs d’activité économique et certains territoires, ont représenté pour l’ensemble des régimes de la sécurité sociale un coût de 8,4 Md€ en 2021, correspondant à une hausse de 11% par rapport à 2020 (cf. tableau 3).
 
-● Les mesures destinées à des publics particuliers ont augmenté en 2021 (+8%), et ce malgré la baisse des exonérations ACRE1 (-15,3%) qui avaient joué un rôle de catalyseur de la dynamique pour ce type de mesures en 2020. Ces mesures ont été portées essentiellement en 2021 par les exonérations en faveur des contrats d’apprentissage (+47,3%), en forte hausse du fait des entrées massives liées à l’aide exceptionnelle accordée aux employeurs au titre des contrats d’apprentissage signés à compter de septembre 2020. L’augmentation du coût des mesures ciblées sur certains publics a par ailleurs été renforcée par le regain des contrats aidés sur le secteur public (+11,4%) consécutif à la mise en œuvre du plan « 1 jeune, 1 solution », les employeurs du secteur non marchand pouvant bénéficier d’une aide financière lorsqu’ils recrutent un jeune âgé de moins de 26 ans ou un jeune reconnu travailleur handicapé, jusqu’à 30 ans.
+- Les mesures destinées à des publics particuliers ont augmenté en 2021 (+8%), et ce malgré la baisse des exonérations ACRE1 (-15,3%) qui avaient joué un rôle de catalyseur de la dynamique pour ce type de mesures en 2020. Ces mesures ont été portées essentiellement en 2021 par les exonérations en faveur des contrats d’apprentissage (+47,3%), en forte hausse du fait des entrées massives liées à l’aide exceptionnelle accordée aux employeurs au titre des contrats d’apprentissage signés à compter de septembre 2020. L’augmentation du coût des mesures ciblées sur certains publics a par ailleurs été renforcée par le regain des contrats aidés sur le secteur public (+11,4%) consécutif à la mise en œuvre du plan « 1 jeune, 1 solution », les employeurs du secteur non marchand pouvant bénéficier d’une aide financière lorsqu’ils recrutent un jeune âgé de moins de 26 ans ou un jeune reconnu travailleur handicapé, jusqu’à 30 ans.
 
 Sur la base de mécanismes analogues, la dynamique de progression de ces exonérations ciblées devrait se maintenir en 2022 (+7,5%), avant de stagner en 2023, marquant ainsi l’estompement à la fois de l’effet lié à la réforme ACRE et de celui relatif à l’aide exceptionnelle accordée aux employeurs au titre des contrats d’apprentissage.
 
-● Les exonérations spécifiques à certains secteurs économiques ont grimpé de 11,3% en 2021, après un repli l’année d’avant (-3,9%) qui se justifiait par la baisse des exonérations sur les heures supplémentaires - part salariale, de la déduction sur les heures supplémentaires et de la déduction forfaitaire service à la personne.
+- Les exonérations spécifiques à certains secteurs économiques ont grimpé de 11,3% en 2021, après un repli l’année d’avant (-3,9%) qui se justifiait par la baisse des exonérations sur les heures supplémentaires - part salariale, de la déduction sur les heures supplémentaires et de la déduction forfaitaire service à la personne.
 
 #### 1.6 • Les dispositifs d’exonération en faveur de l’emploi
 
@@ -2722,7 +2722,7 @@ qui limite dorénavant l’exonération à un an (après 3 ans pour les bénéfi
 <!-- entete-page: 1 • Les recettes -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2022 • 65 -->
 
-● Le coût des dispositifs ciblés sur certaines zones géographiques a augmenté de 13% en 2021 (+0,15 Md€) sous l’effet de la hausse des exonérations en faveur des entreprises implantées dans les DOM (travailleurs indépendants compris, cette exonération étant tirée par la montée en charge du dispositif pour les autoentrepreneurs et le contrecoup de l’effet du revenu estimé d’office en 2020).
+- Le coût des dispositifs ciblés sur certaines zones géographiques a augmenté de 13% en 2021 (+0,15 Md€) sous l’effet de la hausse des exonérations en faveur des entreprises implantées dans les DOM (travailleurs indépendants compris, cette exonération étant tirée par la montée en charge du dispositif pour les autoentrepreneurs et le contrecoup de l’effet du revenu estimé d’office en 2020).
 
 Toujours tirées par le dispositif LODEOM, les exonérations en faveur des zones géographiques particulières garderaient cette trajectoire haussière en 2022 et en 2023, pour un coût dont la progression est estimée respectivement à +4,2% et à +3,1%.
 
@@ -2982,25 +2982,25 @@ Une provision de 4,3 Md€ avait été intégrée dans l’ONDAM 2021 afin de co
 
 Ces dépenses sont regroupées dans le graphique 1 et font suite à un montant équivalent (18,3 Md€) de surcoûts bruts en 2020. Elles se décomposent comme suit :
 
-• 4,3 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France), dont 3,0 Md€ pour l’achat de vaccins et au titre de l’organisation de la campagne de vaccination (matériels, logistique) et 1,3 Md€ de dépenses supplémentaires en lien avec la Covid (traitements Covid, tests, autres dépenses, etc.).
+- 4,3 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France), dont 3,0 Md€ pour l’achat de vaccins et au titre de l’organisation de la campagne de vaccination (matériels, logistique) et 1,3 Md€ de dépenses supplémentaires en lien avec la Covid (traitements Covid, tests, autres dépenses, etc.).
 
-• 1,7 Md€ au titre de la campagne de vaccination (rémunérations des personnels en établissements de santé, en centre de vaccination ou en cabinet). Au total, sur l’ensemble du territoire français, près de 125 millions de doses ont été injectées, principalement en cabinet, à domicile ou en centre de vaccination.
+- 1,7 Md€ au titre de la campagne de vaccination (rémunérations des personnels en établissements de santé, en centre de vaccination ou en cabinet). Au total, sur l’ensemble du territoire français, près de 125 millions de doses ont été injectées, principalement en cabinet, à domicile ou en centre de vaccination.
 
-• 7,1 Md€ au titre des dépenses de dépistage de la covid-19. Environ 160 millions de tests ont été réalisés en ville et à hôpital, dont 85 millions de tests PCR (73 millions en ville, 12 millions à l’hôpital) et 75 millions de tests antigéniques. Plusieurs baisses de prix sont intervenues en 2021, faisant évoluer le prix moyen d’un test PCR de 70€ à 49€ fin 2021 (Cf. fiche 2.3).
+- 7,1 Md€ au titre des dépenses de dépistage de la covid-19. Environ 160 millions de tests ont été réalisés en ville et à hôpital, dont 85 millions de tests PCR (73 millions en ville, 12 millions à l’hôpital) et 75 millions de tests antigéniques. Plusieurs baisses de prix sont intervenues en 2021, faisant évoluer le prix moyen d’un test PCR de 70€ à 49€ fin 2021 (Cf. fiche 2.3).
 
 #### 2.2 • L’ONDAM en 2021, 2022 et 2023
 
-• 3,6 Md€ de financements supplémentaires pour les établissements sanitaires et médico-sociaux, dont 2,9 Md€ à destination des établissements de santé pour assurer notamment la couverture des charges d’achat de matériel, de réorganisation des établissements et des pertes de recettes. Les établissements médico-sociaux ont quant à eux reçu une dotation de 0,7 Md€ afin de couvrir les surcoûts en lien avec la crise sanitaire (recrutements, achats d’équipements de protection individuelle, compensation de pertes de recettes).
+- 3,6 Md€ de financements supplémentaires pour les établissements sanitaires et médico-sociaux, dont 2,9 Md€ à destination des établissements de santé pour assurer notamment la couverture des charges d’achat de matériel, de réorganisation des établissements et des pertes de recettes. Les établissements médico-sociaux ont quant à eux reçu une dotation de 0,7 Md€ afin de couvrir les surcoûts en lien avec la crise sanitaire (recrutements, achats d’équipements de protection individuelle, compensation de pertes de recettes).
 
-• 0,9 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie en lien avec la Covid, comprenant les arrêts dérogatoires (personnes infectées, cas contacts, professions libérales) prescrits notamment via le télé-service « déclare.ameli.fr », et les arrêts maladies non dérogatoires prescrits par un médecin en lien avec la Covid.
+- 0,9 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie en lien avec la Covid, comprenant les arrêts dérogatoires (personnes infectées, cas contacts, professions libérales) prescrits notamment via le télé-service « déclare.ameli.fr », et les arrêts maladies non dérogatoires prescrits par un médecin en lien avec la Covid.
 
-• 0,4 Md€ de dotation complémentaire sur le FIR comprenant des dépenses au titre de la vaccination, du dispositif « tester, alerter, protéger », ainsi que d’autres dépenses de crise (contact tracing, primes étudiants, etc.)
+- 0,4 Md€ de dotation complémentaire sur le FIR comprenant des dépenses au titre de la vaccination, du dispositif « tester, alerter, protéger », ainsi que d’autres dépenses de crise (contact tracing, primes étudiants, etc.)
 
 <!-- p. 74 -->
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: 74 • Les Comptes de la Sécurité Sociale - septembre 2022 -->
 
-• 0,1 Md€ de dépenses au titre de la délivrance des masques. Ces dépenses sont inférieures de 0,6 Md€ à la provision en LFSS pour 2021.
+- 0,1 Md€ de dépenses au titre de la délivrance des masques. Ces dépenses sont inférieures de 0,6 Md€ à la provision en LFSS pour 2021.
 
 ###### Graphique 1 ● Synthèse des surcoûts 2021 liés à la crise sanitaire par sous-objectif
 
@@ -3102,7 +3102,11 @@ Enfin, des dépenses pour 0,2 Md€ ont été intégrées à l’Ondam 2022 afin
 
 La principale source de révision depuis la LFSS 2022 concerne les coûts liés à la crise sanitaire :
 
-• 1,2 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France). Cette dotation complémentaire concerne pour un tiers la campagne vaccinale contre la COVID-19 et pour le reste la gestion courante de l’épidémie (via l’achat de traitements, ainsi que l’abondement de fonds de concours). • 3,4 Md€ de surcoûts au titre des dépenses de dépistage de la covid-19, en sus de la provision de 1,6 Md€ inscrite dans la LFSS pour 2022. En moyenne, sur les huit premiers mois de l’année 2022, 3,1 millions de tests (se répartissant entre 1,2 millions de tests PCR et 1,9 millions de tests antigéniques) - ont été remboursés par l’assurance maladie chaque semaine avec un pic à plus de 10 millions la première quinzaine de janvier, et un point bas à 0,7 million fin-août 2022. Au total, sur cette période, environ 42 millions de tests PCR et 65 millions de tests antigéniques ont été réalisés en ville et à hôpital (cf. Graphique 5) pour un coût d’environ 4,0 Md€ à date. • 1,7 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie. Les dépenses d’IJ maladie en lien avec la Covid déjà engagées à fin juin sont évalué à 1,3 Md€ ; • Une dotation de 230 M€ pour les surcoûts Covid est intégrée au FIR, visant notamment la couverture des dépenses relatives la campagne de vaccination Covid et la stratégie « tester-alerter-protéger » (montant arrêté sur la base des estimations de dépenses au titre du 1er semestre 2022). Tableau 3 ● Synthèse des dépenses exceptionnelles de gestion de la crise sanitaire en 2022
+- 1,2 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France). Cette dotation complémentaire concerne pour un tiers la campagne vaccinale contre la COVID-19 et pour le reste la gestion courante de l’épidémie (via l’achat de traitements, ainsi que l’abondement de fonds de concours).
+- 3,4 Md€ de surcoûts au titre des dépenses de dépistage de la covid-19, en sus de la provision de 1,6 Md€ inscrite dans la LFSS pour 2022. En moyenne, sur les huit premiers mois de l’année 2022, 3,1 millions de tests (se répartissant entre 1,2 millions de tests PCR et 1,9 millions de tests antigéniques) - ont été remboursés par l’assurance maladie chaque semaine avec un pic à plus de 10 millions la première quinzaine de janvier, et un point bas à 0,7 million fin-août 2022. Au total, sur cette période, environ 42 millions de tests PCR et 65 millions de tests antigéniques ont été réalisés en ville et à hôpital (cf. Graphique 5) pour un coût d’environ 4,0 Md€ à date.
+- 1,7 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie. Les dépenses d’IJ maladie en lien avec la Covid déjà engagées à fin juin sont évalué à 1,3 Md€ ;
+- Une dotation de 230 M€ pour les surcoûts Covid est intégrée au FIR, visant notamment la couverture des dépenses relatives la campagne de vaccination Covid et la stratégie « tester-alerter-protéger » (montant arrêté sur la base des estimations de dépenses au titre du 1er semestre 2022). Tableau 3
+- Synthèse des dépenses exceptionnelles de gestion de la crise sanitaire en 2022
 
 <!-- tableau id=p078-t403 pages=78 -->
 | Montants en Md€ | LFSS 2022 Provision ONDAM (1) | Ecart à la LFSS 2022 en CCSS de juillet 2022 (2) | Ecart à la CCSS de juillet 2022 en CCSS de septembre 2022 (3) | Total mesures exceptionnelles (1) + (2) + (3) |
@@ -4166,9 +4170,9 @@ En retraitant les crédits 2019 à périmètre constant 2020, la variation const
 
 L'évolution des dépenses de gestion au cours des exercices depuis 2018 reflète la mise en œuvre des orientations de gestion contractualisées, en particulier :
 
-• la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
+- la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
 
-• un encadrement croissant des rémunérations qui a permis de fixer, compte tenu de la faible inflation jusqu’en 2021, le taux d'évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016, 1,7% en 2017 et 1,5% en 2018, 2019, 2020 et 2021.
+- un encadrement croissant des rémunérations qui a permis de fixer, compte tenu de la faible inflation jusqu’en 2021, le taux d'évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016, 1,7% en 2017 et 1,5% en 2018, 2019, 2020 et 2021.
 
 l'encadrement des autres dépenses de fonctionnement courant (à l'exception de celles concourant à la réalisation des projets informatiques), qui ont diminué de 14,3% sur la précédente période conventionnelle. Cette diminution se prolonge sur l’actuelle période conventionnelle, puisqu'en dépit de l'intégration, en 2020, des coûts liés à la gestion des travailleurs indépendants et à la gestion de l'action sociale de la CNAF, ces dépenses sont restées inférieures de près de 9% par rapport à 2017. À périmètre constant 2020, cette diminution est de 27% entre 2017 et 2020.
 
@@ -4176,7 +4180,7 @@ l'encadrement des autres dépenses de fonctionnement courant (à l'exception de 
 
 Le maintien d'un haut niveau de qualité de service (voir tableau n°3) et la réponse aux besoins des assurés et des cotisants, tout en respectant ce cadre financier contraint, nécessitent de renforcer l'efficience des organismes. Les conventions négociées entre l'État et les caisses nationales mobilisent à cet égard des leviers variés :
 
-• le renforcement des mutualisations entre organismes, qu'il s'agisse de fonctions métier (gestion des rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF ; mutualisations des capacités d'éditique de la CNAM, de l’ACOSS et de la MSA, à partir de 2021), au niveau local ou national voire en interbranches. La branche maladie a, quant à elle, retenu un périmètre couvrant 12 processus relevant d'une logique de mutualisation nationale (ex : création de centres nationaux pour la paie ou le capital décès) ou régionale (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues depuis la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d'autres activités, support ou métier ;
+- le renforcement des mutualisations entre organismes, qu'il s'agisse de fonctions métier (gestion des rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF ; mutualisations des capacités d'éditique de la CNAM, de l’ACOSS et de la MSA, à partir de 2021), au niveau local ou national voire en interbranches. La branche maladie a, quant à elle, retenu un périmètre couvrant 12 processus relevant d'une logique de mutualisation nationale (ex : création de centres nationaux pour la paie ou le capital décès) ou régionale (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues depuis la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d'autres activités, support ou métier ;
 
 <!-- p. 105 -->
 <!-- entete-page: 2 • Les dépenses -->
@@ -4265,19 +4269,19 @@ Source : DSS-SD4/A avec données caisses
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: 106 • Les Comptes de la Sécurité Sociale - septembre 2022 -->
 
-• le développement des outils de régulation de la charge et d'entraide (ex : le service national d'appui à la production à la CNAF et le programme harmonisé d'aide au réseau, à la CNAM) ;
+- le développement des outils de régulation de la charge et d'entraide (ex : le service national d'appui à la production à la CNAF et le programme harmonisé d'aide au réseau, à la CNAM) ;
 
-• l'essor du numérique : la dématérialisation accrue des processus de production et de relation à l'usager permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en large partie automatique de la prime d'activité à la CNAF) et une réingénierie des processus (ex : gestion des prestations en espèces de la branche maladie) ou le développement d'échanges de données ;
+- l'essor du numérique : la dématérialisation accrue des processus de production et de relation à l'usager permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en large partie automatique de la prime d'activité à la CNAF) et une réingénierie des processus (ex : gestion des prestations en espèces de la branche maladie) ou le développement d'échanges de données ;
 
-• la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés, en mobilisant les partenariats, notamment avec le réseau des maisons France services, pour assurer l'accessibilité de tous;
+- la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés, en mobilisant les partenariats, notamment avec le réseau des maisons France services, pour assurer l'accessibilité de tous;
 
-• la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les URSSAF ;
+- la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les URSSAF ;
 
-• l'optimisation des coûts des gestions déléguées, avec la reprise progressive des activités de gestion déléguée des mutuelles de fonctionnaires et d'agents hospitaliers, la suppression le 1er septembre 2019 des délégations de gestion de l'ensemble des mutuelles d'étudiants puis la suppression depuis le 1er trimestre 2020 des délégations de gestion des organismes conventionnés de la sécurité sociale des travailleurs indépendants ;
+- l'optimisation des coûts des gestions déléguées, avec la reprise progressive des activités de gestion déléguée des mutuelles de fonctionnaires et d'agents hospitaliers, la suppression le 1er septembre 2019 des délégations de gestion de l'ensemble des mutuelles d'étudiants puis la suppression depuis le 1er trimestre 2020 des délégations de gestion des organismes conventionnés de la sécurité sociale des travailleurs indépendants ;
 
-• la modernisation de la relation avec les usagers et des processus de production, reposant sur la dématérialisation et l'acquisition à la source des informations, même si l'éditique et l'affranchissement continuent de représenter l'un des premiers postes des dépenses de fonctionnement, hors personnel ;
+- la modernisation de la relation avec les usagers et des processus de production, reposant sur la dématérialisation et l'acquisition à la source des informations, même si l'éditique et l'affranchissement continuent de représenter l'un des premiers postes des dépenses de fonctionnement, hors personnel ;
 
-• la rationalisation des achats, qui constitue également un vecteur d'économies de gestion, avec l'extension de marchés nationaux gérés par l'UCANSS dans de très nombreux domaines (accords-cadres nationaux gérés par la centrale d'achats UCANSS qui concernent notamment les fournitures de bureau, les titres-restaurant, la fourniture et l'acheminement d'électricité et de gaz…), ce qui allège les procédures administratives et garantit des prix compétitifs. En 2019, la fourniture de carburant par cartes accréditives a été mutualisée dans le cadre de marchés nationaux. Enfin, dans le cadre du projet CEREUS de mutualisation des capacités d'éditique, un marché commun portant sur l'affranchissement porté par la CNAM a été conclu en 2021 de façon à en réduire le coût unitaire.
+- la rationalisation des achats, qui constitue également un vecteur d'économies de gestion, avec l'extension de marchés nationaux gérés par l'UCANSS dans de très nombreux domaines (accords-cadres nationaux gérés par la centrale d'achats UCANSS qui concernent notamment les fournitures de bureau, les titres-restaurant, la fourniture et l'acheminement d'électricité et de gaz…), ce qui allège les procédures administratives et garantit des prix compétitifs. En 2019, la fourniture de carburant par cartes accréditives a été mutualisée dans le cadre de marchés nationaux. Enfin, dans le cadre du projet CEREUS de mutualisation des capacités d'éditique, un marché commun portant sur l'affranchissement porté par la CNAM a été conclu en 2021 de façon à en réduire le coût unitaire.
 
 ###### Une maîtrise des dépenses de personnel
 
@@ -5669,9 +5673,9 @@ Une pondération plus élevée est appliquée pour les enfants de rang 3 et bén
 
 Les montants des prestations peuvent également être majorés lorsqu’elles sont servies à des familles nombreuses :
 
-• C’est ainsi le cas pour le RSA et la prime d’activité, qui sont des prestations différentielles dont les montants forfaitaires retiennent une pondération plus élevée à partir des enfants de rang 3 (0,4 contre 0,3 pour les enfants de rang 2).
+- C’est ainsi le cas pour le RSA et la prime d’activité, qui sont des prestations différentielles dont les montants forfaitaires retiennent une pondération plus élevée à partir des enfants de rang 3 (0,4 contre 0,3 pour les enfants de rang 2).
 
-• C’est également le cas pour les allocations familiales, qui sont servies à partir de la naissance d’un deuxième enfant : le montant versé aux familles avec 2 enfants s’établit, depuis juillet 2022 à 140 € pour les AF non modulées, et le supplément par enfant de rangs 3 et suivants s’élève à 179 €.
+- C’est également le cas pour les allocations familiales, qui sont servies à partir de la naissance d’un deuxième enfant : le montant versé aux familles avec 2 enfants s’établit, depuis juillet 2022 à 140 € pour les AF non modulées, et le supplément par enfant de rangs 3 et suivants s’élève à 179 €.
 
 <!-- p. 138 -->
 <!-- entete-page: 3 • Eclairages -->
@@ -5710,9 +5714,9 @@ Tableau 4 • Prise en compte du statut de famille nombreuse dans les plafonds d
 
 *Note : Les plafonds des prestations sociales servies par les CAF sont conçus autour d’un plafond de base (PB) et de suppléments par enfant. Cette méthode de construction, présentée dans les instructions ministérielles annuelles fixant les barèmes des prestations, est employée pour toutes les prestations, même si certaines compositions familiales n’y sont pas éligibles : si le CF est réservé aux foyers d’au moins 3 enfants, une pondération spécifique est ainsi retenue pour les enfants de rang 1 et 2. C’est également le cas pour les AF qui ne sont servies qu’à compter de deux enfants à charge.
 
-• Le CF est spécifiquement destiné aux familles avec au moins 3 enfants à charge, il est servi par foyer et son montant n’augmente pas avec le nombre d’enfants.
+- Le CF est spécifiquement destiné aux familles avec au moins 3 enfants à charge, il est servi par foyer et son montant n’augmente pas avec le nombre d’enfants.
 
-• Les montants des autres prestations familiales ne sont pas modulés selon le rang de l’enfant : l’AB est servie par foyer, le CMG et l’ARS sont servies par enfant, mais leur montant est identique quel que soit leur rang (le montant de l’ARS varie néanmoins selon l’âge des enfants).
+- Les montants des autres prestations familiales ne sont pas modulés selon le rang de l’enfant : l’AB est servie par foyer, le CMG et l’ARS sont servies par enfant, mais leur montant est identique quel que soit leur rang (le montant de l’ARS varie néanmoins selon l’âge des enfants).
 
 Les prestations servies par les CAF ne représentent toutefois que l’un des leviers de la politique familiale à destination des familles nombreuses, qui bénéficient d’autres aides (cf. encadré 2)
 
@@ -6128,11 +6132,11 @@ Pour estimer le coût du dispositif, il est nécessaire de mettre en regard les 
 
 En l’absence de dispositif, les assurés concernés :
 
-• soit liquideraient dans les mêmes conditions pour ceux qui ont atteint la DAR ;
+- soit liquideraient dans les mêmes conditions pour ceux qui ont atteint la DAR ;
 
-• soit liquideraient avec décote pour ceux qui n’ont pas atteint la DAR et privilégieraient un départ au plus tôt (par exemple car ils n’ont que de faibles ressources courantes) ;
+- soit liquideraient avec décote pour ceux qui n’ont pas atteint la DAR et privilégieraient un départ au plus tôt (par exemple car ils n’ont que de faibles ressources courantes) ;
 
-• soit décaleraient leur départ jusqu’à l’atteinte de la DAR ou jusqu’à l’âge d’annulation de la décote pour les autres.
+- soit décaleraient leur départ jusqu’à l’atteinte de la DAR ou jusqu’à l’âge d’annulation de la décote pour les autres.
 
 <!-- p. 149 -->
 <!-- entete-page: 3 • Eclairages -->
@@ -9925,13 +9929,13 @@ Source : DSS/SD6A.
 <!-- tableau id=p232-t097 pages=232 -->
 6.2 La compensation généralisée vieillesse
 
-|  | Encadré 1 ● Présentation générale des mécanismes |
+|  | - Encadré 1<br>- Présentation générale des mécanismes |
 | --- | --- |
 |  | Les compensations regroupaient initialement quatre types de mécanismes : des compensations bilatérales et une compensation généralisée pour le risque maladie, ainsi qu’une compensation généralisée et une compensation spécifique pour le risque vieillesse. Depuis 2016, seule la compensation généralisée vieillesse subsiste. |
 |  | La compensation généralisée vieillesse est calculée en déterminant la situation des différents régimes si on leur appliquait les caractéristiques d'un régime fictif qui servirait une prestation dite de référence et recevrait une cotisation moyenne par actif lui permettant de s’équilibrer. Les régimes excédentaires, dans ces conditions de fonctionnement, sont débiteurs à la compensation et les régimes déficitaires, créanciers. |
 |  | La compensation généralisée du risque vieillesse comporte deux étages : |
-|  | • un premier étage entre régimes de salariés. Les capacités contributives des régimes sont assises sur les masses salariales ; |
-|  | • le deuxième étage entre les régimes de salariés considérés comme un bloc et les régimes de non-salariés pris séparément. |
+|  | un premier étage entre régimes de salariés. Les capacités contributives des régimes sont assises sur les masses salariales ; |
+|  | le deuxième étage entre les régimes de salariés considérés comme un bloc et les régimes de non-salariés pris séparément. |
 |  | Il repose également sur l'application d'un régime fictif : la cotisation est uniforme par cotisant et non proportionnelle aux masses salariales et, le bloc des salariés étant globalement débiteur, la répartition de cette charge au sein de ce bloc s'opère au prorata des masses salariales plafonnées des régimes. |
 |  | Jusqu’en 2017, la prestation de référence est égale à la pension moyenne la plus basse servie par les régimes dont l’effectif |
 |  | des retraités titulaires de droit propre âgés de soixante-cinq ans ou plus dépasse 100 000 personnes au 1er juillet de l’année considérée. La prestation de référence du premier étage était celle du régime des salariés agricoles et celle du second étage était celle des commerçants (ex-RSI). Depuis 2018, les prestations de référence retenues pour le calcul des transferts reposent sur les montants des prestations figés à leur niveau de 2017 et revalorisés chaque année comme les pensions des retraites de base. |
@@ -10830,7 +10834,7 @@ Tableau 3 ● Passif (en M€)
 | › PROVISIONS | 21 436,5 | 20 852,6 | 583,9 |  |
 | Régime général Autres régimes FSV CADES Autres attributaires (AOT, CNSA…)* | 19 007,2 2 224,0 47,2 76,9 81,3 | 18 375,2 2 227,1 61,7 75,0 113,6 | 632,0 - 3,0 - 14,5 1,8 - 32,4 |  |
 | › PASSIF FINANCIER | 179 228,4 | 178 754,1 | 474,2 |  |
-| Dettes représentées par un titre (obligations, billets de trésorerie, ECP) ACOSS (échéance < 1 an) CADES (échéance < 1 an) CADES (échéance > 1an) Dettes à l'égard d'établissements de crédit Régime général (ordres de paiement en attente au 31/12) Autres régimes CADES Dépôts reçus ACOSS Dettes nettes au titre des instruments financiers ACOSS Autres Régime général Autres régimes CADES | 167 440,9 44 085,2 21 846,1 101 509,6 6 082,9 5 048,9 30,6 1 003,4 223,0 223,0 - - 5 481,5 17,4 4 129,1 1 335,0 | 165 540,1 62 505,2 30 900,7 72 134,2 7 337,3 5 963,6 370,3 1 003,4 408,0 408,0 44,2 44,2 5 424,4 7,4 5 280,3 136,7 | 1 900,8 - 18 420,0 - 9 054,6 29 375,4 - 1 254,4 - 914,7 - 339,7 - - 185,0 - 185,0 - 44,2 - 44,2 57,1 10,0 - 1 151,2 1 198,3 | 7.3 • La situation patrimoniale des organismes de sécurité sociale |
+| Dettes représentées par un titre (obligations, billets de trésorerie, ECP) ACOSS (échéance < 1 an) CADES (échéance < 1 an) CADES (échéance > 1an) Dettes à l'égard d'établissements de crédit Régime général (ordres de paiement en attente au 31/12) Autres régimes CADES Dépôts reçus ACOSS Dettes nettes au titre des instruments financiers ACOSS Autres Régime général Autres régimes CADES | 167 440,9 44 085,2 21 846,1 101 509,6 6 082,9 5 048,9 30,6 1 003,4 223,0 223,0 - - 5 481,5 17,4 4 129,1 1 335,0 | 165 540,1 62 505,2 30 900,7 72 134,2 7 337,3 5 963,6 370,3 1 003,4 408,0 408,0 44,2 44,2 5 424,4 7,4 5 280,3 136,7 | 1 900,8 - 18 420,0 - 9 054,6 29 375,4 - 1 254,4 - 914,7 - 339,7 - - 185,0 - 185,0 - 44,2 - 44,2 57,1 10,0 - 1 151,2 1 198,3 | - 7.3<br>- La situation patrimoniale des organismes de sécurité sociale |
 | › PASSIF CIRCULANT | 71 972,2 | 64 077,7 | 7 894,5 |  |
 | Dettes à l'égard des bénéficiaires de prestations (yc CAP) Dettes à l'égard des cotisants (yc CAP) Dettes à l'égard de l'Etat, autres entités publiques et organismes de sécu. (yc CAP) Autres passifs (créditeurs divers, comptes d'attente et de régul.) (yc CAP) | 34 365,6 4 517,1 21 931,8 11 157,7 | 29 039,7 4 360,2 16 429,2 14 248,5 | 5 325,8 156,9 5 502,6 - 3 090,8 |  |
 | TOTAL DU PASSIF | 179 172,1 | 177 006,6 | 2 165,5 |  |
@@ -11070,15 +11074,19 @@ Tableau 1 ● Reprises de dettes par la CADES depuis l’origine
 
 Source : DSS/CADES
 
-Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5 %. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles afin de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011 s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agissait de : ● 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ; ● 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ; ● Un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a simplifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital en contrepartie d’une hausse de la fraction de CSG affectée à la caisse de 0,48 à 0,60 point. Les lois relatives à la dette sociale et à l’autonomie de 2020 ont modifié les ressources affectées à la caisse. La fraction de toutes les assiettes de contribution sociale généralisée (CSG) – à l’exception de celle sur le produit des jeux – sera diminuée de 0,15 point (soit 0,45 à compter de 2024 contre 0,6 auparavant) et le versement annuel par le FRR a été réduit pour s’élever à 1,45 Md€ dès 2025. Au total, les ressources de la caisse, qui se sont élevées à 19,0 Md€ pour l’année 2021, étaient constituées de :
+Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5 %. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles afin de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011 s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agissait de :
+
+- 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ;
+- 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ;
+- Un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a simplifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital en contrepartie d’une hausse de la fraction de CSG affectée à la caisse de 0,48 à 0,60 point. Les lois relatives à la dette sociale et à l’autonomie de 2020 ont modifié les ressources affectées à la caisse. La fraction de toutes les assiettes de contribution sociale généralisée (CSG) – à l’exception de celle sur le produit des jeux – sera diminuée de 0,15 point (soit 0,45 à compter de 2024 contre 0,6 auparavant) et le versement annuel par le FRR a été réduit pour s’élever à 1,45 Md€ dès 2025. Au total, les ressources de la caisse, qui se sont élevées à 19,0 Md€ pour l’année 2021, étaient constituées de :
 
 #### 7.5 • La CADES
 
-● 7,90 Md€ de CRDS ;
+- 7,90 Md€ de CRDS ;
 
-● 8,90 Md€ de CSG, correspondant à une fraction de 0,6 point sur les revenus d’activité, de remplacement et du capital et à une fraction de 0,3 point sur les jeux
+- 8,90 Md€ de CSG, correspondant à une fraction de 0,6 point sur les revenus d’activité, de remplacement et du capital et à une fraction de 0,3 point sur les jeux
 
-● 2,1 Md€ de versement du FRR.
+- 2,1 Md€ de versement du FRR.
 
 Elles devraient atteindre 19,9 Md€ en 2022 (+4,7 %).
 
@@ -12159,7 +12167,10 @@ Source : DSS/SDEPF/6A
 
 ### 8.5 CNAVPL complémentaire vieillesse et invalidité - décès
 
-Encadré 1 ● Présentation générale Trois types de régimes viennent compléter la protection sociale des professions libérales assurée par les régimes de base (cf. tableau 8 pour une description par régime). Ainsi, à la pension de retraite de base servie par les sections professionnelles de la CNAVPL s’ajoutent : ● la pension complémentaire servie par ces mêmes sections. Le suivi comptable de ces pensions et de leur financement est regroupé au sein du régime d'assurance vieillesse complémentaire obligatoire (RCO) ; ● la pension supplémentaire, dite PCV (prestations complémentaires de vieillesse), pour les professionnels de santé conventionnés, à savoir les médecins, les chirurgiens-dentistes, les sages-femmes, les auxiliaires médicaux et les directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie. Par ailleurs, un régime d'assurance invalidité-décès est assuré dans toutes les sections à l’exception de celle des notaires (CRN). Ces régimes obligatoires servent des avantages en faveur des malades, des invalides, des veuves et des orphelins.
+Encadré 1 ● Présentation générale Trois types de régimes viennent compléter la protection sociale des professions libérales assurée par les régimes de base (cf. tableau 8 pour une description par régime). Ainsi, à la pension de retraite de base servie par les sections professionnelles de la CNAVPL s’ajoutent :
+
+- la pension complémentaire servie par ces mêmes sections. Le suivi comptable de ces pensions et de leur financement est regroupé au sein du régime d'assurance vieillesse complémentaire obligatoire (RCO) ;
+- la pension supplémentaire, dite PCV (prestations complémentaires de vieillesse), pour les professionnels de santé conventionnés, à savoir les médecins, les chirurgiens-dentistes, les sages-femmes, les auxiliaires médicaux et les directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie. Par ailleurs, un régime d'assurance invalidité-décès est assuré dans toutes les sections à l’exception de celle des notaires (CRN). Ces régimes obligatoires servent des avantages en faveur des malades, des invalides, des veuves et des orphelins.
 
 ###### Tableau 1 ● Données générales – Régimes d’assurance vieillesse complémentaire obligatoire (RCO)
 

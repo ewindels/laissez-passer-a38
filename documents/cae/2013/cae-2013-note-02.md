@@ -47,9 +47,7 @@ Le logement constitue en France le premier poste de dépense des ménages : 22�
 
 Le prix des logements s’analyse en première approche comme le résultat d’une confrontation entre une demande (de la part des candidats à l’achat) et une offre (de la part des proprié-taires de logements ou de terrains constructibles). Si le prix augmente, c’est que la demande croît plus rapidement que l’offre. La hausse de prix est préjudiciable à la fois en termes de redistribution et en termes d’efficacité économique :
 
-##### – la hausse des prix est anti-redistributive car la répartition
-
-de la terre est tout sauf égalitaire. D’abord, la hausse des prix, qui est concentrée sur certaines régions (notamment l’Île-de-France), accentue les inégalités territoriales et ren-force les phénomènes d’exclusion. Elle constitue en outre un transfert des jeunes générations vers les plus anciennes, déjà propriétaires, et les ménages jeunes modestes se trouvent très pénalisés dans l’accession à la propriété ;
+- la hausse des prix est anti-redistributive car la répartition de la terre est tout sauf égalitaire. D’abord, la hausse des prix, qui est concentrée sur certaines régions (notamment l’Île-de-France), accentue les inégalités territoriales et ren-force les phénomènes d’exclusion. Elle constitue en outre un transfert des jeunes générations vers les plus anciennes, déjà propriétaires, et les ménages jeunes modestes se trouvent très pénalisés dans l’accession à la propriété ;
 
 - la hausse des prix conduit à des inefficacités économiques :
 
@@ -137,9 +135,7 @@ On peut dès lors considérer que les bénéfices d’une baisse des prix de l�
 
 De 1996 à 2012, les prix de l’immobilier ont augmenté en moyenne de 6 % par an en France, soit nettement plus que les prix à la consommation (1,7 %) et que les loyers (2,5 %). Sur longue période, on observe trois phénomènes marquants (graphique 2) :
 
-###### – en France, les prix ont fortement augmenté de 1996 à 2007
-
-(+ 9 % par an) ; après une correction de 10-15 % en 2009, la hausse a repris en 2010-2011. Les pays du Benelux ont connu des hausses similaires de 1996 à 2007 et, parmi eux, seuls les Pays-Bas ont vu les prix décroître sensiblement après la crise de 20094 ;
+- en France, les prix ont fortement augmenté de 1996 à 2007 (+ 9 % par an) ; après une correction de 10-15 % en 2009, la hausse a repris en 2010-2011. Les pays du Benelux ont connu des hausses similaires de 1996 à 2007 et, parmi eux, seuls les Pays-Bas ont vu les prix décroître sensiblement après la crise de 20094 ;
 
 - en Allemagne, au contraire, les prix ont été remarquable-
 

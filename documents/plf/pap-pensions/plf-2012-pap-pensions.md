@@ -2404,9 +2404,7 @@ Action n° 07 (0,02 %)
 
 Ce programme est composé de deux ensembles de dépenses de pensions et autres avantages à vocation viagère :
 
-- celui regroupant les pensions dues au titre du code des pensions militaires d’invalidité et des victimes de guerre
-
-(PMIVG) ;
+- celui regroupant les pensions dues au titre du code des pensions militaires d’invalidité et des victimes de guerre (PMIVG) ;
 
 - celui relatif à d’autres régimes ou équivalents versant des pensions dont l’État est directement redevable.
 

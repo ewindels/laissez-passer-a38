@@ -321,9 +321,9 @@ Les capacités des facultés de médecine sont saturées, les locaux surchargés
 <!-- tableau id=p018-t547 pages=18 -->
 |  |
 | --- |
-| • Régulation de l'installation • Ouverture de cabinets secondaires dans les zones sous-dotées |
-| • Réduction de la charge administrative • Délégation de compétences • Ouverture de l'accès direct |
-| • Revalorisation des carrières hospitalo-universitaires • Ouverture de formations dans les zones sous-denses • Quotas d'étudiants issus de zones sous-denses |
+| Régulation de l'installation • Ouverture de cabinets secondaires dans les zones sous-dotées |
+| Réduction de la charge administrative • Délégation de compétences • Ouverture de l'accès direct |
+| Revalorisation des carrières hospitalo-universitaires • Ouverture de formations dans les zones sous-denses • Quotas d'étudiants issus de zones sous-denses |
 <!-- /tableau -->
 
 # Inégale répartition
@@ -3361,11 +3361,11 @@ La commission adopte le rapport d’information et en autorise la publication.
 
 ### Jeudi 24 octobre 2024
 
-## • Entretien avec des représentants de l’Ordre fédéral des pharmaciens
+- Entretien avec des représentants de l’Ordre fédéral des pharmaciens
 
 - Entretien avec Mme Stefanie JONUSCHEIT, chargée de mission au sein du département Évaluation des méthodes du Comité fédéral conjoint (Gemeinsamer Bundesausschuss) ;
 
-## • Entretien à la Fédération nationale des caisses d’assurance maladie (GKV-Spitzenverband) avec :
+- Entretien à la Fédération nationale des caisses d’assurance maladie (GKV-Spitzenverband) avec :
 
 - Mme Kathleen LEHMANN, chargée de mission nouvelles formes de soins
 
@@ -3377,19 +3377,19 @@ La commission adopte le rapport d’information et en autorise la publication.
 
 ### Vendredi 25 octobre 2024
 
-## • Entretien au ministère fédéral de la Santé avec :
+- Entretien au ministère fédéral de la Santé avec :
 
 - M. Thomas STEFFEN, Secrétaire d’État
 
 - Mme Katja KOHFELD, Sous-directrice de l’assurance maladie.
 
-## • Entretien avec :
+- Entretien avec :
 
 - Mme Sylvia KRUG, vice-présidente du conseil d’administration de l’association des médecins conventionnés de Saxe,
 
 - Mme Carmen BAUMGART, directrice du secteur des soins médicaux conventionnés,
 
-## – Mme Katharina BACHMANN-BUX, porte-parole.
+- Mme Katharina BACHMANN-BUX, porte-parole.
 
 <!-- p. 183 -->
 <!-- entete-page: - 183 - -->

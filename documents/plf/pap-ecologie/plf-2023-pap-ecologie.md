@@ -2275,11 +2275,11 @@ La liaison L2 est une voie rapide urbaine reliant les autoroutes A7 au Nord et A
 
 La rocade L2 répond aux besoins suivants :
 
-· reconquérir les voiries du centre-ville en les allégeant du trafic automobile et de la pollution. La L2 participera également au soulagement du trafic sur les sections terminales des autoroutes A7 et A50, en limitant leur fonction à l’accès au centre-ville ;
+- reconquérir les voiries du centre-ville en les allégeant du trafic automobile et de la pollution. La L2 participera également au soulagement du trafic sur les sections terminales des autoroutes A7 et A50, en limitant leur fonction à l’accès au centre-ville ;
 
-· améliorer la qualité de vie des habitants des quartiers traversés notamment en supprimant l’effet de coupure de l’avenue Allende existante, en atténuant les nuisances (bruit, pollution) et en développant des modes doux de circulation ;
+- améliorer la qualité de vie des habitants des quartiers traversés notamment en supprimant l’effet de coupure de l’avenue Allende existante, en atténuant les nuisances (bruit, pollution) et en développant des modes doux de circulation ;
 
-· permettre le développement de modes de transports collectifs dans les secteurs traversés et, éventuellement à terme, sur le tracé même de la L2 en préservant la possibilité d’affecter une voie réservée aux bus.
+- permettre le développement de modes de transports collectifs dans les secteurs traversés et, éventuellement à terme, sur le tracé même de la L2 en préservant la possibilité d’affecter une voie réservée aux bus.
 
 ##### Périmètre du projet et son état d’avancement
 
@@ -2308,11 +2308,11 @@ c) Les coûts de fonctionnement, financés par l’État seul : ces coûts sont
 
 Outre le programme fonctionnel, les objectifs principaux de performance assignés au titulaire sont les suivants :
 
-· entretenir, maintenir et renouveler les ouvrages et les équipements de l’autoroute L2 afin d’assurer la disponibilité, la sécurité et la pérennité de l’infrastructure ;
+- entretenir, maintenir et renouveler les ouvrages et les équipements de l’autoroute L2 afin d’assurer la disponibilité, la sécurité et la pérennité de l’infrastructure ;
 
-· respecter les engagements pris par l’État dans le cadre des procédures de déclaration d’utilité publique, notamment sur les enjeux de développement durable ;
+- respecter les engagements pris par l’État dans le cadre des procédures de déclaration d’utilité publique, notamment sur les enjeux de développement durable ;
 
-· faciliter l’exercice des missions de service public par l’exploitant.
+- faciliter l’exercice des missions de service public par l’exploitant.
 
 <!-- tableau id=p063-t441 pages=63 unite="(en millions d'euros)" lignes=AE|CP -->
 |  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
@@ -2957,7 +2957,15 @@ Les fonds de concours de l’AFITF pourront être utilisés pour couvrir, notamm
 
 - mise en sécurité du tunnel de la Grand-Mare (RN28) en Seine-Maritime ;
 
-Dans le cadre du programme de régénération des ouvrages d’art via les crédits du plan de Relance, les opérations suivantes pourront consommer quelques CP en 2023 : • Réparation du viaduc du Riou Bourdon RN94 – région Provence-Alpes-Côte d’Azur (travaux qui se poursuivent au-delà de 2023) • Réparation du viaduc d’Autreville Phase 1 (A31) – région Grand Est • Réparation de l’OA111 sur le tronc commun A86-A3 – région Île-de-France • Réparation des murs en terre armée sur A126 – région Île-de-France • Réparation du pont Puig – région Occitanie • Réparation du viaduc de la Somme A28 – région Normandie • Réparation du pont de Kourou – RN1 – région Guyane
+Dans le cadre du programme de régénération des ouvrages d’art via les crédits du plan de Relance, les opérations suivantes pourront consommer quelques CP en 2023 :
+
+- Réparation du viaduc du Riou Bourdon RN94 – région Provence-Alpes-Côte d’Azur (travaux qui se poursuivent au-delà de 2023)
+- Réparation du viaduc d’Autreville Phase 1 (A31) – région Grand Est
+- Réparation de l’OA111 sur le tronc commun A86-A3 – région Île-de-France
+- Réparation des murs en terre armée sur A126 – région Île-de-France
+- Réparation du pont Puig – région Occitanie
+- Réparation du viaduc de la Somme A28 – région Normandie
+- Réparation du pont de Kourou – RN1 – région Guyane
 
 ###### Aménagements de sécurité et démarche « Sécurité des usagers sur le réseau existant » (SURE) :
 
@@ -5760,7 +5768,7 @@ Le programme interviendra particulièrement sur cinq grands chantiers en 2023 :
 
 - La poursuite de la territorialisation des politiques de biodiversité qui repose sur la montée en puissance de l’Office français de la biodiversité (OFB), sur le développement des synergies avec les autres opérateurs disposant d’un réseau territorial (six agences de l’eau métropolitaines, Conservatoire du littoral) ainsi que sur la coopération avec les collectivités territoriales ;
 
-##### • Le renforcement de la politique d’approvisionnement en matières premières non énergétiques.
+- Le renforcement de la politique d’approvisionnement en matières premières non énergétiques.
 
 ##### POLITIQUE DE L’EAU
 

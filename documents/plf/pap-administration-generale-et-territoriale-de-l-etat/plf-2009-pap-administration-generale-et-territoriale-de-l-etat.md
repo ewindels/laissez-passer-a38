@@ -2092,9 +2092,7 @@ Femme
 
 0
 
-- de 26
-
-de 26 à
+- de 26 de 26 à
 
 30 ans de 31 à
 
@@ -2110,9 +2108,7 @@ de 26 à
 
 60 ans + de 60
 
-- de 26
-
-de 26 à
+- de 26 de 26 à
 
 30 ans de 31 à
 
@@ -3822,21 +3818,7 @@ Femme
 
 0
 
-- de
-
-de 26
-
-de 31
-
-de 36
-
-de 41
-
-de 46
-
-de 51
-
-de 56
+- de de 26 de 31 de 36 de 41 de 46 de 51 de 56
 
 + de
 

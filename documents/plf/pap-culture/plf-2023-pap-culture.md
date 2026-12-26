@@ -642,7 +642,7 @@ Responsable du programme n° 175 : Patrimoines
 
 La politique de l’État en matière de patrimoine culturel et d’architecture a pour objectifs de :
 
-##### • sauvegarder, protéger, étudier, mettre en valeur et enrichir ce patrimoine ;
+- sauvegarder, protéger, étudier, mettre en valeur et enrichir ce patrimoine ;
 
 - placer l’éducation artistique et culturelle au cœur de son action en rendant plus accessible et en faisant mieux comprendre à tous les publics le patrimoine sous toutes ses formes, qu’il s’agisse d’œuvres artistiques, de monuments historiques, de patrimoine monumental, urbain ou rural, bâti ou non bâti, de patrimoine muséal, archéologique, archivistique ou ethnologique ;
 
@@ -654,11 +654,11 @@ Elle s’appuie sur le développement des synergies avec les différents acteurs
 
 L’accompagnement des acteurs du patrimoine et le déploiement de ces moyens poursuivront les orientations stratégiques suivantes :
 
-##### • achever le plan de relance et favoriser la résilience des acteurs et des filières économiques du secteur du patrimoine et de l’architecture dans le contexte économique actuel et de la sortie de crise sanitaire ;
+- achever le plan de relance et favoriser la résilience des acteurs et des filières économiques du secteur du patrimoine et de l’architecture dans le contexte économique actuel et de la sortie de crise sanitaire ;
 
-##### • contribuer au projet d’éducation artistique et culturelle ;
+- contribuer au projet d’éducation artistique et culturelle ;
 
-##### • transmettre le patrimoine aux générations future ;
+- transmettre le patrimoine aux générations future ;
 
 - contribuer à la cohésion sociale des territoires et à leur mise en valeur en faisant des politiques patrimoniales des leviers pour l’accès du plus grand nombre à la culture et pour l’attractivité des territoires et la revitalisation des centres anciens notamment en participant aux programmes Action Cœur de Ville ou Petites villes de demain ;
 
@@ -683,9 +683,9 @@ L’accompagnement des acteurs du patrimoine et le déploiement de ces moyens po
 
 - mieux articuler les politiques patrimoniales et les politiques en faveur du tourisme avec notamment la promotion de la richesse des collections des musées, de la diversité des monuments historiques et des sites patrimoniaux remarquables auprès des publics touristiques, la mise en valeur des labels patrimoniaux et d’offres diversifiées et la sécurisation des conditions de visite des établissements ;
 
-##### • soutenir les projets d’investissement des musées de France ;
+- soutenir les projets d’investissement des musées de France ;
 
-##### • soutenir les politiques d’archéologie préventive et programmée ;
+- soutenir les politiques d’archéologie préventive et programmée ;
 
 - soutenir et animer les réseaux des archives (les trois SCN des archives nationales, le réseau des archives départementales) : animation de communautés de travail numériques, offres planifiées de webinaires, séminaire national et réunions régionales, soutiens financiers aux collectivités, investissements immobiliers des AN (notamment quadrilatère des archives, restaurant administratif et projet d’extension sur le site de Pierrefitte-sur-Seine). Prioriser le développement de l’archivage numérique (collecte, conservation, communication).
 
@@ -697,7 +697,7 @@ L’année 2023 permettra de poursuivre les paiements des opérations engagées 
 
 - l’engagement d’un plan ambitieux de restauration des monuments historiques : il s’agit à la fois pour l’État de conduire des investissements exemplaires dans les monuments historiques qui lui appartiennent, en particulier dans les cathédrales et dans les monuments nationaux, et de soutenir les travaux portant sur les monuments historiques qui appartiennent aux collectivités territoriales et aux propriétaires privés ;
 
-##### • le soutien aux investissements des collectivités territoriales dans les institutions patrimoniales qui irriguent le territoire (archives, musées, centres de conservation et d’études archéologiques) ;
+- le soutien aux investissements des collectivités territoriales dans les institutions patrimoniales qui irriguent le territoire (archives, musées, centres de conservation et d’études archéologiques) ;
 
 - le soutien à la reprise d’activité des opérateurs et le renforcement de leur capacité d’investissement pour leur permettre de développer des initiatives culturelles et artistiques innovantes et de contribuer à l’attractivité des territoires avec des retombées sur le secteur du tourisme ;
 
@@ -718,7 +718,7 @@ L’accès au patrimoine constitue un levier majeur de l’éducation artistique
 
 - l’accueil de groupes scolaires et des publics plus éloignés de la culture, le jour habituel de fermeture du musée du Louvre, du château de Versailles et du musée d’Orsay, qui leur permet d’accéder, dans des conditions privilégiées, à des espaces moins fréquentés et de découvrir d’autres facettes des collections et de la vie de ces trois établissements ;
 
-##### • le renforcement des conditions de sécurité.
+- le renforcement des conditions de sécurité.
 
 ##### Assurer la transmission du patrimoine aux générations futures
 
@@ -730,11 +730,11 @@ Dans ce cadre, le ministère de la Culture se donne notamment pour objectifs :
 
 - d’améliorer la protection, la conservation et la mise en valeur du patrimoine architectural, urbain et paysager, par la mise en œuvre des « sites patrimoniaux remarquables », des plans de gestion et de zones tampon pour les biens inscrits au patrimoine mondial et des périmètres délimités des abords de monuments historiques ;
 
-##### • de favoriser la protection des domaines nationaux ayant un lien exceptionnel avec l’histoire de la Nation et des objets mobiliers protégés au titre des monuments historiques ;
+- de favoriser la protection des domaines nationaux ayant un lien exceptionnel avec l’histoire de la Nation et des objets mobiliers protégés au titre des monuments historiques ;
 
 - de contrôler l’exportation des biens culturels, selon un processus de délivrance des certificats d’exportation dont la dématérialisation de la procédure de demande et d’instruction est en cours, afin de retenir ceux qui ont valeur de trésors nationaux et de renforcer la lutte contre le trafic de biens culturels, en particulier poursuivant une collaboration étroite avec les partenaires nationaux (Office central de lutte contre le trafic des biens culturels [OCBC], douanes, police et gendarmerie, etc.) et internationaux (Unesco, Conseil international des musées [ICOM], Interpol, etc.) du ministère ;
 
-##### • d’assurer la qualité scientifique et les moyens nécessaires à la réalisation des opérations d’archéologie préventive ;
+- d’assurer la qualité scientifique et les moyens nécessaires à la réalisation des opérations d’archéologie préventive ;
 
 - de développer la mise à disposition des citoyens, des chercheurs et des administrations des archives nativement numériques au niveau interministériel (prolongement du programme VITAM) et aux Archives nationales (programme ADAMANT) ainsi que par le soutien au développement de plateformes d’archivage numérique dans les territoires (appel à projet ANET) ou encore au développement d’outils permettant de faciliter le traitement d’ensemble volumineux de données, par le développement de l’accès à distance aux ressources archivistiques (accès ouvert ou sécurisé suivant que les ressources sont ou non librement diffusables sur les réseaux internet) ; par la mise en production d’une offre d’archivage électronique intermédiaire ouverte aux ministères, opérateurs et collectivités ;
 
@@ -4447,7 +4447,7 @@ En 2023, les orientations stratégiques de l’État en faveur de la création a
 
 - la poursuite d’une politique volontariste d’investissements pour la création.
 
-##### • Le renforcement des politiques de la création artistique
+##### Le renforcement des politiques de la création artistique
 
 L’État poursuivra son action en 2023 pour renforcer les politiques de la création, avec 26 M€ de mesures nouvelles.
 
@@ -4457,7 +4457,7 @@ Le ministère apporte son soutien à des festivals structurants, de renommée na
 
 Dans le cadre du Plan pour la création, une enveloppe de 16 M€ sera ainsi consacrée en 2023 au financement de projets transversaux, pour améliorer la diffusion, accélérer la transition écologique et numérique, ou renforcer l’accompagnement des parcours professionnel des artistes. Une partie de cette enveloppe pourra être mobilisée pour des actions de soutien ciblé des structures en région ainsi que pour poursuivre l’accompagnement des labellisations en cours, notamment dans le domaine de la marionnette.
 
-##### • Le soutien à l’emploi artistique
+##### Le soutien à l’emploi artistique
 
 En 2023, le Ministère poursuit et renforce son soutien à l’emploi artistique et aux artistes-auteurs avec 12,7  M€ de crédits supplémentaires.
 
@@ -4476,7 +4476,7 @@ Les mesures nouvelles nécessaires pour la mise en œuvre du plan artistes-auteu
 
 Enfin, 4 M€ sont également affectés à la prise en charge d’une fraction des cotisations sociales des artistes-auteurs décidée en compensation de l’augmentation de la contribution sociale généralisée (CSG) en 2019. Ils permettent d’inscrire dans la durée le soutien apporté par le ministère au pouvoir d’achat des créateurs.
 
-##### • Le renforcement des moyens des opérateurs nationaux et établissements assimilés
+- Le renforcement des moyens des opérateurs nationaux et établissements assimilés
 
 Les moyens en fonctionnement et en investissement des opérateurs nationaux de la création seront augmentés à hauteur de 14,3 M€ 2023, sur le champ du spectacle vivant et des arts visuels.
 
@@ -4486,7 +4486,7 @@ Les capacités d’investissement de l’EPPGHV, établissement en charge du Par
 
 Enfin, ces mesures nouvelles permettront d’accompagner le développement des capacités de production et de création des Manufactures nationales (Cité de la céramique de Sèvres et Limoges, établissement public du Mobilier national) dans le cadre du Plan en faveur des métiers d’art porté par le ministère pour 2023.
 
-##### • La poursuite d’une politique volontariste d’investissements pour la création
+- La poursuite d’une politique volontariste d’investissements pour la création
 
 Le projet de rénovation complète de la salle Jean Vilar du théâtre national de la danse de Chaillot lancé en 2021 doit se poursuivre jusqu’en 2025. Il vise à remettre en conformité réglementaire l’ensemble des équipements de la salle principale du théâtre de Chaillot tout en améliorant le confort des spectateurs et la performance énergétique du bâtiment.
 
@@ -7123,13 +7123,13 @@ Les services de la DG2TDC et les directions régionales des affaires culturelles
 
 - une approche résolument interministérielle : au lieu d’aborder la culture de façon subsidiaire (par exemple dans le cadre d’un plan handicap ou tourisme), il s’agit de l’aborder comme une politique fédératrice en partant de ses atouts, tels que l’épanouissement individuel, l’inclusion, la réinsertion, mais aussi au niveau d’une société : place dans l’économie et rôle de la culture en matière de lien social ;
 
-##### • accompagner et encourager toutes les pratiques culturelles.
+- accompagner et encourager toutes les pratiques culturelles.
 
 L’un des enjeux majeurs pour 2023 concerne le pass Culture, qui depuis janvier 2022 a vu son offre élargie par une part collective pour les élèves scolarisés de la quatrième à la terminale, financée par le ministère de l’Éducation nationale, et une part individuelle accessible dès l’âge de 15 ans. Si le pass Culture, dans sa version accessible aux jeunes de 18 ans, peut désormais être considéré comme un succès en termes d’appropriation, son ouverture aux moins de 18 ans doit encore progresser tant dans sa part individuelle que dans sa part collective. Il s’agira par conséquent, en 2023, de :
 
-##### • garantir et renforcer la présence du pass Culture sur l’ensemble du territoire avec des offres éditorialisées proposées par le plus grand nombre d’acteurs culturels ;
+- garantir et renforcer la présence du pass Culture sur l’ensemble du territoire avec des offres éditorialisées proposées par le plus grand nombre d’acteurs culturels ;
 
-##### • maintenir à un haut niveau la dynamique d’inscription des jeunes avec une stratégie spécifique à présenter pour aller vers les jeunes les plus éloignés de l’offre culturelle ;
+- maintenir à un haut niveau la dynamique d’inscription des jeunes avec une stratégie spécifique à présenter pour aller vers les jeunes les plus éloignés de l’offre culturelle ;
 
 - ouvrir une réflexion, en lien avec les collectivités territoriales et les ministères concernés, sur l’accessibilité physique des offres, en particulier pour la part collective.
 
@@ -7137,14 +7137,14 @@ L’un des enjeux majeurs pour 2023 concerne le pass Culture, qui depuis janvier
 
 - permettre la participation de tous les habitants, tout au long de leur vie et sur l’ensemble du territoire, à la vie culturelle ;
 
-##### • améliorer l’attractivité de l’enseignement supérieur Culture, son inscription dans le paysage de l’enseignement supérieur français et international et assurer l’insertion professionnelle des diplômés ;
+- améliorer l’attractivité de l’enseignement supérieur Culture, son inscription dans le paysage de l’enseignement supérieur français et international et assurer l’insertion professionnelle des diplômés ;
 
 <!-- p. 197 -->
 <!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Présentation stratégique Programme n° 361 197 -->
 
-##### • promouvoir et développer la politique linguistique de l’État par la valorisation du français, des langues et du plurilinguisme ;
+- promouvoir et développer la politique linguistique de l’État par la valorisation du français, des langues et du plurilinguisme ;
 
-##### • produire des connaissances scientifiques et techniques au meilleur niveau européen et international ;
+- produire des connaissances scientifiques et techniques au meilleur niveau européen et international ;
 
 - promouvoir, auprès du public le plus large, la recherche culturelle ainsi que la culture scientifique et technique et les liens entre science, culture et société, en s’appuyant notamment sur l’Établissement public du palais de la Découverte et de la Cité des sciences et de l’industrie (EPPDCSI) « Universcience », opérateur référent en la matière.
 

@@ -193,7 +193,7 @@ Le programme 308 « Protection des droits et libertés » regroupe les crédit
 
 La stratégie de la mission « Direction de l’action du Gouvernement » s'articulera en 2022 autour des priorités suivantes :
 
-### • Garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens
+- Garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens
 
 Le secrétariat général du Gouvernement (SGG) veille, sous l’autorité du Premier ministre, à l’organisation du travail interministériel ainsi qu’à la programmation de l’activité normative, à sa qualité et à sa cohérence. Il consacre ainsi un soin particulier, dès le stade de rédaction des projets de lois, à la préparation et au suivi des mesures règlementaires d’application des textes adoptés par le Parlement.
 
@@ -201,34 +201,34 @@ Le secrétariat général des affaires européennes (SGAE) assure, sous l’auto
 
 Par ailleurs, le secrétariat général de la défense et de la sécurité nationale (SGDSN) poursuivra son travail de coordination interministérielle en matière de sécurité, de défense et de renforcement de la politique de sécurité des systèmes d’information.
 
-### • Lutter contre les ingérences numériques étrangères
+### Lutter contre les ingérences numériques étrangères
 
 Le service de vigilance et de protection contre les ingérences numériques étrangères, créé par le décret n° 2021-922 du 13 juillet 2021, a pour mission de détecter, analyser et caractériser les opérations d'ingérence numérique étrangères aux fins de manipulation de l'information sur les réseaux sociaux. Il est également chargé de l’animation et la coordination au niveau interministériel des actions de protection de l'État face à de telles opérations. Rattaché au SGDSN, ce service à compétence nationale sera pleinement opérationnel en 2022.
 
-### • Renforcer les moyens dévolus à la lutte contre le terrorisme, aux services de renseignement et à la coordination de la politique de sécurité et de défense nationale
+- Renforcer les moyens dévolus à la lutte contre le terrorisme, aux services de renseignement et à la coordination de la politique de sécurité et de défense nationale
 
 Le groupement interministériel de contrôle (GIC) et l'Agence nationale de la sécurité des systèmes d'information (ANSSI) poursuivront en 2022 leur montée en puissance. L’ANSSI bénéficiera notamment de nouveaux locaux à Rennes.
 
-### • Assurer la diffusion et le bon usage des technologies numériques, au service de la transformation des services publics et des droits des citoyens
+- Assurer la diffusion et le bon usage des technologies numériques, au service de la transformation des services publics et des droits des citoyens
 
 La direction interministérielle du numérique (DINUM), dans le cadre du programme « tech.gouv », poursuivra ses actions visant à améliorer la qualité, l’efficacité et la fiabilité des systèmes d’information et de communication de l’État, à accompagner le développement des nouveaux services publics numériques et à soutenir la transformation des administrations.
 
 Le renforcement des moyens et effectifs de la Commission nationale de l’informatique et des libertés (CNIL) sera poursuivi afin de lui permettre de faire face à l’accroissement de son activité résultant de l’entrée en vigueur de la loi pour une république numérique (loi n° 2016-1321 du 7 octobre 2016) et du règlement général européen sur la protection des données personnelles (entré en vigueur le 25 mai 2018).
 
-### • Rénover la régulation des plateformes numériques et renforcer le rôle des régulateurs
+- Rénover la régulation des plateformes numériques et renforcer le rôle des régulateurs
 
 La fusion du Conseil supérieur de l'audiovisuel (CSA) et de la Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (HADOPI) au sein d'un organe unique, l'Autorité de régulation de la communication audiovisuelle et numérique (ARCOM), sera effective au 1er janvier 2022. Cette autorité publique indépendante, compétente sur tout le champ des contenus audiovisuels et numériques, sera dotée de moyens accrus pour lutter contre le piratage sur internet, la désinformation et la haine en ligne, protéger les mineurs et accompagner les usagers vers des pratiques culturelles responsables, en sensibilisant notamment les plus jeunes.
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Direction de l'action du Gouvernement Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
-### • Renforcer la transparence et le respect du droit
+### Renforcer la transparence et le respect du droit
 
 Les moyens du Défenseur des droits seront relevés pour accompagner le développement de son réseau de délégués territoriaux et renforcer la plateforme anti-discriminations, service téléphonique de signalement et d’accompagnement des victimes de discriminations mis en service en février 2021.
 
 L’effectif de la Haute autorité pour la transparence de la vie publique sera renforcé pour lui permettre de faire face à ses missions et notamment à celles précédemment assurées par la commission de déontologie de la fonction publique.
 
-### • Coordonner la présidence française du Conseil de l’Union européenne
+- Coordonner la présidence française du Conseil de l’Union européenne
 
 Le SGPFUE coordonnera, en lien avec les différents ministères concernés, l’organisation des événements, réunions et manifestations relevant de la PFUE au premier semestre 2022, et assurera le suivi de leur coût.
 

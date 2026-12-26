@@ -190,27 +190,27 @@ L’Arcom régule la communication audiovisuelle et numérique. Elle garantit la
 
 ###### RÉGULER L’ESPACE AUDIOVISUEL
 
-###### • Gestion des fréquences TV et radio et modernisation des conditions de diffusion (TNT, FM – DAB+) ;
+- Gestion des fréquences TV et radio et modernisation des conditions de diffusion (TNT, FM – DAB+) ;
 
-###### • Fixation des obligations conventionnelles applicables aux différents services ;
+- Fixation des obligations conventionnelles applicables aux différents services ;
 
 - Régulation des conditions d’accès aux offres télévisuelles via les interfaces numériques et les fournisseurs d’accès à internet ;
 
 - Autorisation des changements de contrôle des chaines hertziennes et avis obligatoires à l’Autorité de la concurrence sur les projets de concentration ou les saisines de concurrence relatives au secteur ;
 
-###### • Suivi du respect des obligations de déontologie, de pluralisme, de protection des mineurs, d’accessibilité ;
+- Suivi du respect des obligations de déontologie, de pluralisme, de protection des mineurs, d’accessibilité ;
 
-###### • Financement et exposition de la création audiovisuelle et cinématographique (TV et SMAD) ;
+- Financement et exposition de la création audiovisuelle et cinématographique (TV et SMAD) ;
 
-###### • Exposition de la diversité musicale (radio et Télévision) ;
+- Exposition de la diversité musicale (radio et Télévision) ;
 
-###### • Audiovisuel public : nomination des dirigeants, respect du cahier des charges, garantie d’indépendance et d’impartialité.
+- Audiovisuel public : nomination des dirigeants, respect du cahier des charges, garantie d’indépendance et d’impartialité.
 
 ###### PROTÉGER LA CRÉATION ET LUTTER CONTRE LE PIRATAGE
 
-###### • Réponse graduée contre le piratage en pair à pair ;
+- Réponse graduée contre le piratage en pair à pair ;
 
-###### • Lutte contre le piratage sportif et culturel, y compris les nouveaux usages : IPTV et contournement par VPN.
+- Lutte contre le piratage sportif et culturel, y compris les nouveaux usages : IPTV et contournement par VPN.
 
 ###### SUPERVISER LES PLATEFORMES ET LES SERVICES NUMÉRIQUES
 
@@ -220,9 +220,9 @@ L’Arcom régule la communication audiovisuelle et numérique. Elle garantit la
 
 ###### ÉDUQUER ET SENSIBILISER
 
-###### • Éducation aux médias, à l’information et à la citoyenneté numérique (EMI&CN) sur l’ensemble du territoire ;
+- Éducation aux médias, à l’information et à la citoyenneté numérique (EMI&CN) sur l’ensemble du territoire ;
 
-###### • Sensibilisation aux enjeux environ-nementaux et de santé publique dans les programmes audiovisuels.
+- Sensibilisation aux enjeux environ-nementaux et de santé publique dans les programmes audiovisuels.
 
 <!-- p. 11 -->
 <!-- pied-page: Rapport d’activité 2025 11 -->
@@ -629,13 +629,13 @@ Ces priorités traduisent une évolution vers une régulation plus systémique d
 
 ###### ET NUMÉRIQUE
 
-###### • Renforcer la protection des mineurs en ligne
+###### Renforcer la protection des mineurs en ligne
 
-###### • Lutte contre la haine en ligne
+###### Lutte contre la haine en ligne
 
-###### • Responsabiliser les plateformes en matière de protection de la santé publique
+- Responsabiliser les plateformes en matière de protection de la santé publique
 
-###### • Faire respecter l’exigence d’accessibilité des sites et services numériques
+- Faire respecter l’exigence d’accessibilité des sites et services numériques
 
 ###### POUR LA PÉRIODE 2026-2028,
 
@@ -657,7 +657,7 @@ Ces priorités traduisent une évolution vers une régulation plus systémique d
 
 ###### AUDIOVISUELS FRANÇAIS
 
-###### • Renouveler le dispositif de lutte contre le piratage
+###### Renouveler le dispositif de lutte contre le piratage
 
 ###### VEILLER À LA FIABILITÉ,
 
@@ -667,17 +667,17 @@ Ces priorités traduisent une évolution vers une régulation plus systémique d
 
 ###### DE L’INFORMATION
 
-###### • Lutter contre la manipulation de l’information et soutenir les médias producteurs d’information
+- Lutter contre la manipulation de l’information et soutenir les médias producteurs d’information
 
-###### • Préparer l’avenir de la TNT et moderniser la régulation audiovisuelle
+- Préparer l’avenir de la TNT et moderniser la régulation audiovisuelle
 
-###### • Garantir le pluralisme, l’honnêteté et de l’indépendance de l’information et des programmes qui y concourent
+- Garantir le pluralisme, l’honnêteté et de l’indépendance de l’information et des programmes qui y concourent
 
-###### • Accompagner la transition numérique de la radio
+###### Accompagner la transition numérique de la radio
 
-###### • Garantir à l’indépendance, l’impartialité et l’exemplarité du service public
+- Garantir à l’indépendance, l’impartialité et l’exemplarité du service public
 
-###### • Contribuer à l’éducation aux médias, à l’information et à la citoyenneté numérique
+- Contribuer à l’éducation aux médias, à l’information et à la citoyenneté numérique
 
 <!-- p. 26 -->
 <!-- pied-page: Rapport d’activité 2025 26 -->

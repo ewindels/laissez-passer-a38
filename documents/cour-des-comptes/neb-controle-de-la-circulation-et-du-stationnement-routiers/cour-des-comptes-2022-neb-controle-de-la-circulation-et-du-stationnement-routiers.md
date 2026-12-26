@@ -315,9 +315,7 @@ L’architecture du CAS a fait l’objet de plusieurs évolutions qui expliquent
 
 - la loi de finances pour 20116 a modifié la structure du CAS en y intégrant la répartition du produit des amendes forfaitaires majorées et la répartition des autres amendes de la police de la circulation ;
 
-- la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles
-
-(MAPTAM)7 a organisé la dépénalisation et la décentralisation du stationnement payant, dont les collectivités ont la maîtrise à compter du 1er janvier 2018. De ce fait, les recettes issues du stationnement payant ne transitent plus par le CAS, sauf pour les communes qui n’ont pas souhaitées entrer dans le champ de la réforme et pour les amendes pour stationnement dangereux ;
+- la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM)7 a organisé la dépénalisation et la décentralisation du stationnement payant, dont les collectivités ont la maîtrise à compter du 1er janvier 2018. De ce fait, les recettes issues du stationnement payant ne transitent plus par le CAS, sauf pour les communes qui n’ont pas souhaitées entrer dans le champ de la réforme et pour les amendes pour stationnement dangereux ;
 
 - la loi de finances pour 20168 organise la compensation des pertes de l’Etat par un prélèvement sur la fraction du produit des amendes forfaitaires radars, qui est réparti dans la section 2 ;
 

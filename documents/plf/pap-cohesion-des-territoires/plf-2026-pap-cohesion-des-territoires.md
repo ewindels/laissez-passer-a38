@@ -916,7 +916,7 @@ Les réformes structurelles engagées se poursuivent afin de disposer d’un mei
 
 - Au sein de cette offre, les résidences sociales et foyers de jeunes travailleurs sont des solutions efficaces pour sortir de la grande précarité ou éviter d’y plonger. Acteurs clés du Logement d’abord, ils amplifient leurs liens avec les SIAO dans le cadre d’un accord-cadre signé entre l’État et les fédérations associatives du secteur. Pour mieux soutenir leur fonctionnement, l’aide à la gestion locative sociale a été renforcée et rendue plus lisible. L’année 2026 s’inscrira donc dans la continuité de toutes ces actions déjà réalisées. Conformément à la montée en charge financière prévue, 29 M€ supplémentaires seront mobilisés pour les actions du plan Logement d’abord 2, avec les priorités suivantes :
 
-##### • Produire et mobiliser des solutions de logements adaptés et abordables, conformément aux objectifs pluriannuels (intermédiation locative, pensions de famille, résidences sociales).
+- Produire et mobiliser des solutions de logements adaptés et abordables, conformément aux objectifs pluriannuels (intermédiation locative, pensions de famille, résidences sociales).
 
 - Proposer des parcours d’accompagnement qui s’adaptent aux souhaits et aux besoins des personnes, orientés vers l’accès au logement, avec notamment la poursuite de la réforme des SIAO. Des crédits sont aussi prévus pour amplifier le déploiement du dispositif « Un chez-soi d’abord en zones rurales » et « Un chez-soi d’abord Jeunes ». Le déploiement de démarches intégrées emploi-logement sera également un axe clé, en approfondissant les liens entre le secteur Accueil Hébergement Insertion et France Travail.
 
@@ -941,7 +941,7 @@ Pour 2026, les réformes engagées se poursuivront, notamment :
 
 - Le travail d’élaboration de la réforme du pilotage et de la tarification des centres d’hébergement et réinsertion sociale (CHRS), engagé dès 2021, se poursuit. Cette réforme vise à mieux valoriser la performance sociale, mieux répartir les ressources entre les structures, accompagner la montée en qualité d’un certain nombre de structures aujourd’hui moins bien financées, et simplifier les modes de gestion pour recentrer le dialogue entre l’État et les gestionnaires sur le pilotage stratégique et le suivi des résultats.
 
-##### • Le chantier de dématérialisation des processus de subventionnement, initié en 2025, permettra de simplifier les relations entre les gestionnaires de dispositifs et l’administration.
+- Le chantier de dématérialisation des processus de subventionnement, initié en 2025, permettra de simplifier les relations entre les gestionnaires de dispositifs et l’administration.
 
 - L’amplification du recours aux financements européens dans le secteur Accueil-Hébergement-Insertion sera recherchée, en développant la connaissance et la compréhension des processus, et en étudiant les possibilités de simplification et sécurisation.
 
@@ -4281,7 +4281,7 @@ Le dernier comité interministériel aux ruralités du 20 juin 2025 a permis de 
 
 - Aider les communes rurales à réaliser leurs projets de développement à travers le programme « Villages d’Avenir » qui vise à un accompagnement en ingénierie porté par l’ANCT. Ce soutien s’est traduit notamment par le déploiement, à partir du 1er janvier 2024, de 100 chefs de projet portés par le programme 112, placés sous l’autorité des préfets, auprès des communes ou groupements de communes les plus rurales ; 4 688 projets ont été accompagnés au bénéfice de 2,6 millions d’habitants ;
 
-##### • Apporter des solutions aux problèmes du quotidien des habitants des campagnes grâce à 30 mesures concrètes dont plusieurs sont portées budgétairement par le programme tel que le volontariat territorial en administration déployé dans 615 collectivités de 65 départements différents (880 jeunes), et d’autres par d’autres programmes ministériels : déploiement de 100 nouveaux « médicobus », fonds de soutien aux commerces ruraux, etc.
+- Apporter des solutions aux problèmes du quotidien des habitants des campagnes grâce à 30 mesures concrètes dont plusieurs sont portées budgétairement par le programme tel que le volontariat territorial en administration déployé dans 615 collectivités de 65 départements différents (880 jeunes), et d’autres par d’autres programmes ministériels : déploiement de 100 nouveaux « médicobus », fonds de soutien aux commerces ruraux, etc.
 
 <!-- p. 142 -->
 <!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->

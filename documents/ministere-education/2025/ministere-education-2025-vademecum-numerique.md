@@ -76,21 +76,13 @@ Les écoles sont encouragées à se saisir de ce dispositif.
 
 L’expérimentation a mis en lumière :
 
-➔ une tendance positive quant à l’impact sur le climat scolaire et la disponibilité des élèves aux
+- une tendance positive quant à l’impact sur le climat scolaire et la disponibilité des élèves aux apprentissages ;
 
-apprentissages ;
+- une hausse des interactions entre les élèves et entre les élèves et les personnels de l’établissement ;
 
-➔ une hausse des interactions entre les élèves et entre les élèves et les personnels de
+- des élèves qui déclarent se rendre plus sereinement au collège. Un effet préventif semble se dégager s’agissant des faits de harcèlement scolaire et dans une certaine mesure une baisse des incidents liés aux réseaux sociaux ;
 
-l’établissement ;
-
-➔ des élèves qui déclarent se rendre plus sereinement au collège. Un effet préventif semble se
-
-dégager s’agissant des faits de harcèlement scolaire et dans une certaine mesure une baisse des incidents liés aux réseaux sociaux ;
-
-➔ une influence positive sur la sérénité des équipes pédagogiques et éducatives (réduction de
-
-la peur liée à la captation d’image à leur insu ou des perturbations en classe).
+- une influence positive sur la sérénité des équipes pédagogiques et éducatives (réduction de la peur liée à la captation d’image à leur insu ou des perturbations en classe).
 
 ##### Extrait d’un témoignage d’un principal d’un collège expérimentateur
 
@@ -114,10 +106,10 @@ Ces modalités sont en effet diverses (voir les exemples présentés dans le tab
 
 | Dispositifs matériels | Avantages | Inconvénients |
 | --- | --- | --- |
-| Pochette individuelle | • Autonomie des élèves lors du verrouillage et du déverrouillage de la pochette, n’impliquant pas l’intervention d’un personnel et facilitant ainsi les arrivées et départs notamment différés ou des élèves externes ; • Limitation du risque juridique pour l’établissement lié à une détérioration des téléphones (les élèves conservant leur téléphone et étant les seuls à le manipuler). | • Nécessite d’anticiper les flux d’élèves aux heures d’arrivée et de départ lors du passage devant les bornes de verrouillage des pochettes, notamment en déterminant le nombre et la localisation appropriés des bornes. |
-| › Boîte collective | • Permet un recours au téléphone dans le cadre d’usages pédagogiques (l’enseignant ayant la possibilité, en fonction du type de boîte choisi, de récupérer la boîte contenant les téléphones des élèves concernés) ; • Permet une collecte des téléphones lors des voyages scolaires ; • Un coût modéré. | • Mobilisation importante des personnels pour le recueil et la restitution des téléphones aux élèves ; • Gestion des flux d’élèves aux heures d’arrivée et de départ ; • Risque plus élevé de détérioration ou de vol. |
-| ›› Casiers | • Autonomie des élèves lors de la dépose du téléphone, n’impliquant pas l’intervention d’un personnel ; • Les personnels de l’établissement ne manipulent pas les téléphones des élèves ; • Équipements déjà présents dans certains collèges. | • Coût de l’installation ; • Nécessite des équipements suffisamment sécurisés pour limiter le risque de détérioration (tant des casiers que des téléphones) et/ou de vol des téléphones ; • Implique une configuration des locaux permettant l’installation de casiers. |
-| ›› Sans dispositif matériel | • Coût d’équipement nul | • Ne permet pas nécessairement d’assurer une totale effectivité de la mise à l’écart du téléphone portable des élèves, la politique de mise à l’écart reposant sur une responsabilisation des élèves et de leur famille ; • Mobilisation importante des personnels de vie scolaire et des équipes éducatives pour faire respecter la mesure en intercours. |
+| Pochette individuelle | - Autonomie des élèves lors du verrouillage et du déverrouillage de la pochette, n’impliquant pas l’intervention d’un personnel et facilitant ainsi les arrivées et départs notamment différés ou des élèves externes ;<br>- Limitation du risque juridique pour l’établissement lié à une détérioration des téléphones (les élèves conservant leur téléphone et étant les seuls à le manipuler). | Nécessite d’anticiper les flux d’élèves aux heures d’arrivée et de départ lors du passage devant les bornes de verrouillage des pochettes, notamment en déterminant le nombre et la localisation appropriés des bornes. |
+| › Boîte collective | - Permet un recours au téléphone dans le cadre d’usages pédagogiques (l’enseignant ayant la possibilité, en fonction du type de boîte choisi, de récupérer la boîte contenant les téléphones des élèves concernés) ;<br>- Permet une collecte des téléphones lors des voyages scolaires ;<br>- Un coût modéré. | - Mobilisation importante des personnels pour le recueil et la restitution des téléphones aux élèves ;<br>- Gestion des flux d’élèves aux heures d’arrivée et de départ ;<br>- Risque plus élevé de détérioration ou de vol. |
+| ›› Casiers | - Autonomie des élèves lors de la dépose du téléphone, n’impliquant pas l’intervention d’un personnel ;<br>- Les personnels de l’établissement ne manipulent pas les téléphones des élèves ;<br>- Équipements déjà présents dans certains collèges. | - Coût de l’installation ;<br>- Nécessite des équipements suffisamment sécurisés pour limiter le risque de détérioration (tant des casiers que des téléphones) et/ou de vol des téléphones ;<br>- Implique une configuration des locaux permettant l’installation de casiers. |
+| ›› Sans dispositif matériel | Coût d’équipement nul | - Ne permet pas nécessairement d’assurer une totale effectivité de la mise à l’écart du téléphone portable des élèves, la politique de mise à l’écart reposant sur une responsabilisation des élèves et de leur famille ;<br>- Mobilisation importante des personnels de vie scolaire et des équipes éducatives pour faire respecter la mesure en intercours. |
 <!-- /tableau -->
 
 <!-- p. 6 -->

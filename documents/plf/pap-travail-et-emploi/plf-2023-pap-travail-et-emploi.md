@@ -1574,26 +1574,26 @@ Elles s’élèvent pour 2023 à 1 846,8 M€ en autorisations d’engagement 
 | Allocations de solidarité = (A)+(B)+(C)+(D)+(E) | 1 846 820 699,63 |
 <!-- /tableau -->
 
-→ Le taux journalier moyen (2) est fourni par Pôle emploi.
+- Le taux journalier moyen (2) est fourni par Pôle emploi.
 
-→ Les effectifs (nombre d’allocataires mandatés) (1) sont recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés.
+- Les effectifs (nombre d’allocataires mandatés) (1) sont recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés.
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
-##### ● (A) Allocation de solidarité spécifique (ASS)
+##### (A) Allocation de solidarité spécifique (ASS)
 
 L’ASS est versée aux allocataires de l’allocation d’aide au retour à l’emploi (ARE) arrivés en fin de droits et sous réserve du respect de certaines conditions (durée d’activité salariée, ressources, etc.).
 
 Il est prévu un montant de dépenses pour 2023 de 1 771,28 M€ en autorisations d’engagement et en crédits de paiement, correspondant à un effectif de 280 510 allocataires en moyenne annuelle sur l’exercice, pour un coût unitaire journalier moyen de 17,30 €.
 
-##### ● (B) Allocation équivalent retraite (AER)
+##### (B) Allocation équivalent retraite (AER)
 
 La loi de finances initiale pour 2002 a institué, sous conditions de ressources, l’allocation équivalent retraite (AER) qui garantit un niveau minimum de ressources aux demandeurs d’emploi qui ne peuvent percevoir leur pension de retraite, faute d’avoir 60 ans, alors qu’ils ont validé 160 trimestres au titre de l’assurance vieillesse. La loi de finances pour 2009 a supprimé la possibilité d’ouvrir de nouveaux droits à l’AER, mais le stock de bénéficiaires continue d’être pris en charge par l’État.
 
 Il est prévu un montant de dépenses pour 2023 de 0,07 M€ en autorisations d’engagement et en crédits de paiement.
 
-##### ● (C) Allocation de solidarité spécifique formation (ASS-F)
+##### (C) Allocation de solidarité spécifique formation (ASS-F)
 
 L’Allocation de solidarité spécifique-formation (ASS-F) est versée :
 
@@ -1603,13 +1603,13 @@ L’Allocation de solidarité spécifique-formation (ASS-F) est versée :
 
 Il est prévu un montant de dépenses pour 2023 de 27,38 M€ en autorisations d’engagement et en crédits de paiement.
 
-##### ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
+- (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 L’ASS-ACCRE permet aux bénéficiaires de l’ASS, par ailleurs créateurs ou repreneurs d’entreprise et bénéficiaires du dispositif ACCRE, de continuer à percevoir leur allocation pendant une période de douze mois. Pour les personnes ayant obtenu le bénéfice de l’ACCRE pendant leur indemnisation en ARE, le bénéfice de l’ASS-ACCRE prendra fin lors de l’expiration des droits à l’ACCRE (attribués pour une durée totale de douze mois).
 
 Il est prévu un montant de dépenses pour 2023 de 41,86 M€ en autorisations d’engagement et en crédits de paiement.
 
-##### ● (E) Allocation fonds intermittents
+##### (E) Allocation fonds intermittents
 
 Le dispositif d’indemnisation des intermittents du spectacle comprend en 2023 :
 
@@ -1805,12 +1805,12 @@ DÉPENSES D’INTERVENTION
 
 Un montant de 4 363,47 M€ en autorisations d’engagement et de 4 135,36 M€ en crédits de paiement est prévu au titre des crédits d’intervention de cette action. Ils couvrent la participation de l’État au titre des dispositifs suivants :
 
-##### ● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 686,37 M€ en autorisations d’engagement et 447,74 M€ en crédits de paiement ;
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 686,37 M€ en autorisations d’engagement et 447,74 M€ en crédits de paiement ;
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
-##### ● au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » d’un montant de 3 677,1 M€ en autorisations d’engagement et 3 687,62 M€ en crédits de paiement :
+- au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » d’un montant de 3 677,1 M€ en autorisations d’engagement et 3 687,62 M€ en crédits de paiement :
 
 - des mesures en faveur de l’insertion par l’activité économique, composante du Fonds d’inclusion dans l’emploi (1 316,33 M€ en autorisations d’engagement et en crédits de paiement) ;
 
@@ -2093,7 +2093,7 @@ AI
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-##### ► Les ateliers et chantiers d’insertion (ACI)
+##### Les ateliers et chantiers d’insertion (ACI)
 
 Les ACI sont des dispositifs sans personnalité morale créés et portés par une structure porteuse (employeurs listés à l’article R. 5132-27 du Code du travail). Ils produisent des biens et services et embauchent les publics les plus éloignés de l’emploi. Les salariés en insertion sont mis en situation de travail sur des actions collectives qui participent essentiellement au développement d’activités d’utilité sociale, répondant à des besoins collectifs non satisfaits.
 
@@ -2109,7 +2109,7 @@ ACI
 
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
-##### ► Les entreprises d’insertion (EI)
+##### Les entreprises d’insertion (EI)
 
 Les entreprises d’insertion sont des associations ou entreprises du secteur marchand. Elles produisent des biens de services destinés à être commercialisés sur un marché et embauchent des publics moins éloignés de l’emploi que les ACI.
 
@@ -2125,7 +2125,7 @@ EI
 
 En nomenclature, cette dépense constitue un transfert aux entreprises et autres collectivités.
 
-##### ► Les entreprises de travail temporaire d’insertion (ETTI)
+##### Les entreprises de travail temporaire d’insertion (ETTI)
 
 Les entreprises de travail temporaire d’insertion sont soumises à la réglementation juridique sur les entreprises de travail temporaire. Les salariés sont en mission auprès d’entreprises clientes, dans le cadre de missions d’intérim.
 
@@ -2144,7 +2144,7 @@ ETTI
 
 Cette dépense constitue un transfert aux entreprises.
 
-##### ► Les entreprises d’insertion par le travail indépendant (EITI)
+- Les entreprises d’insertion par le travail indépendant (EITI)
 
 La loi n° 2018-771du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a donné à l’État à titre expérimental la capacité de conclure des conventions avec une nouvelle structure de l’insertion par l’activité économique : l’entreprise d’insertion par le travail indépendant (EITI).
 
@@ -2158,7 +2158,7 @@ EITI
 
 Cette dépense constitue un transfert aux entreprises.
 
-##### ► Déploiement des modèles innovants
+##### Déploiement des modèles innovants
 
 Le Pacte d’ambition pour l’IAE prévoit également des innovations permettant un élargissement de la palette des solutions proposées dans un parcours d’insertion à même d’ouvrir des alternatives à l’offre existante plus adaptées à certains publics. Ces nouveaux outils (contrats de professionnalisation, contrats-passerelles, CDI inclusion) pourront être mobilisées par des personnes qui, sans cette possibilité, auraient bénéficié des contrats habituels et/ou seraient restées plus longtemps en SIAE :
 
@@ -2176,7 +2176,7 @@ En 2023, le coût de la mesure sera de 25,0 M€ en crédits de paiement.
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-##### ► Le fonds de développement de l’inclusion (FDI)
+##### Le fonds de développement de l’inclusion (FDI)
 
 Le FDI est destiné à soutenir et à développer les structures d’insertion par l’activité économique (EI, ETTI, EITI, AI et ACI).
 
@@ -2203,7 +2203,7 @@ Le FDI bénéficie d’un cofinancement du Fonds social européen (FSE).
 
 Cette dépense constitue un transfert aux entreprises.
 
-##### ► Les expérimentations
+##### Les expérimentations
 
 En 2023, 14,64 M€ en crédits de paiement seront dédiés au financement d’expérimentations dans le secteur de l’insertion par l’activité économique.
 
@@ -2215,7 +2215,7 @@ Depuis 2019, trois dispositifs expérimentaux, retenus dans le cadre de la strat
 
 - TAPAJ (Travail alternatif payé à la journée) : il s’agit d’un programme d’insertion globale à seuils adaptés (approche graduelle et globale), mis en place par des dispositifs médico-sociaux spécialisés en addictologie. Il vise des jeunes entre 16 et 25 ans en situation de très grande précarité, désocialisés et souffrant de problèmes d’addiction.
 
-##### ► L’exonération de cotisations sociales en faveur des ateliers et chantiers d’insertion (ACI)
+- L’exonération de cotisations sociales en faveur des ateliers et chantiers d’insertion (ACI)
 
 L’entrée en vigueur, en 2019, de la bascule du crédit d’impôt compétitivité emploi (CICE) en allègements généraux de cotisations sociales a conduit à une revue générale de l’ensemble des dispositifs d’exonérations spécifiques, dont ceux qui bénéficiaient auparavant aux associations intermédiaires (AI) et aux ateliers et chantiers d’insertion (ACI).
 
@@ -2234,7 +2234,7 @@ Une dotation de 15,33 M€ est prévue dans le PLF 2023 en autorisations d’en
 
 Cette dépense constitue en nomenclature un transfert aux autres collectivités.
 
-##### ►Soutien de l’État au secteur de l’aide sociale
+##### Soutien de l’État au secteur de l’aide sociale
 
 Les structures agréées au titre de l’aide sociale, également dénommées structures de réinsertion socio-professionnelle, bénéficient d’une exonération de cotisations patronales de Sécurité sociale (à l’exception des cotisations AT-MP) dans la limite des rémunérations inférieures ou égales au SMIC.
 
@@ -2296,7 +2296,7 @@ Le financement des mesures en faveur de l’emploi des personnes handicapées s�
 
 - les mesures en faveur de l’emploi des travailleurs handicapés (programmes régionaux pour l’insertion des travailleurs handicapés et aides individuelles) pour un montant de 4,61 M€ en autorisations d’engagement et en crédits de paiement.
 
-##### ● L’aide au poste dans les entreprises adaptées (EA)
+##### L’aide au poste dans les entreprises adaptées (EA)
 
 Les crédits finançant l’aide au poste dans les EA ainsi que le FATEA s’élèvent dans le PLF 2023 à 462,41  M€ en autorisations d’engagement et en crédits de paiement. Ce montant est complété par une contribution de l’Agefiph à hauteur de 50 M€ en autorisations d’engagement et en crédits de paiement. Au total, les EA bénéficieront d’un financement total à hauteur de 512,41 M€.
 
@@ -2380,7 +2380,7 @@ En nomenclature, les dépenses d’aides au poste constituent un transfert aux e
 
 15 M€ en autorisations d’engagement et crédits de paiement sont consacrés au FATEA en 2023.
 
-##### ● Les programmes régionaux pour l’insertion des travailleurs handicapés (PRITH)
+- Les programmes régionaux pour l’insertion des travailleurs handicapés (PRITH)
 
 Cette ligne budgétaire est consacrée au financement de la coordination des PRITH dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 
@@ -2395,7 +2395,7 @@ Un montant de 4,61 M€ en autorisations d’engagement et en crédits de paiem
 
 ##### 3 – Accompagnement renforcé des jeunes vers l’emploi
 
-##### ● Actions de parrainage
+##### Actions de parrainage
 
 Le parrainage vise à faciliter l’accès ou le maintien dans l’emploi de demandeurs d’emploi rencontrant des difficultés d’insertion professionnelle, notamment les jeunes, en organisant leur accompagnement par des personnes bénévoles formées à cet effet. Il est porté par différentes structures, notamment des associations, dont les missions locales. Le financement de l’État, au travers des conventions signées par les services déconcentrés, est d’un montant maximum de 305 € par action de parrainage. Le financement ne peut intervenir qu’une seule fois pour une personne parrainée.
 
@@ -2403,7 +2403,7 @@ La dépense en PLF 2023 s’élève à 5,54 M€ en autorisations d’engagemen
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-##### ● Missions locales
+##### Missions locales
 
 Les missions locales sont chargées de l’accompagnement des jeunes les plus éloignés du marché du travail. Elles mettent en œuvre un accompagnement global des jeunes accueillis, en prenant en compte les freins professionnels et les freins « périphériques » à l’emploi (liés au logement, à la mobilité à la santé etc.). Les missions locales sont notamment chargées de mettre en œuvre le Parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA) ainsi que le Contrat d’engagement jeune (CEJ).
 
@@ -2413,7 +2413,7 @@ Ces crédits permettent le maintien d’un objectif de 200 000 jeunes accompagn
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-● Allocation ponctuelle accompagnement Pôle emploi et au titre du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA)
+- Allocation ponctuelle accompagnement Pôle emploi et au titre du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA)
 
 Dans le cadre de la réforme des modalités d’accompagnement des jeunes par Pôle emploi et les missions locales en lien avec la mise en place du contrat d’engagement jeune (CEJ), le droit à bénéficier d’une allocation ponctuelle pour faciliter l’insertion dans l’emploi a été ouvert pour les jeunes accueillis par Pôle emploi, tout comme pour les jeunes accompagnés en missions locales dans le cadre d’un parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA).
 
@@ -2426,7 +2426,7 @@ Les crédits prévus au PLF 2023 au titre de cette allocation sont de 120 M€ 
 
 Cette dépense constitue un transfert aux ménages.
 
-##### ● Les écoles de la deuxième chance
+##### Les écoles de la deuxième chance
 
 Afin de soutenir l’insertion sociale professionnelle des jeunes sortis sans diplôme ni qualification du système scolaire, l’État contribue, depuis 2009, au financement des écoles de la deuxième chance (E2C). Ce dispositif est également financé par les collectivités locales – en particulier les conseils régionaux – le Fonds social européen (FSE), et le ministère chargé de la ville.
 
@@ -2467,7 +2467,7 @@ En 2022, les missions locales se sont engagées pour l’accompagnement de 200 
 
 En 2023, les crédits prévus en PLF pour le programme 102 permettront le maintien de cet objectif de 200 000 nouveaux jeunes accompagnés en CEJ par les missions locales, mais également le maintien de 100 000 jeunes accompagnés en CEJ par Pôle emploi, soit un objectif total de 300 000 entrées en CEJ.
 
-##### ● Allocation
+##### Allocation
 
 La signature d’un Contrat d’engagement jeune ouvre le bénéfice d’une allocation pour les jeunes accompagnés. Pouvant s’élever jusqu’à 520 € par mois, l’allocation est conditionnée à l’assiduité et à l’engagement du jeune dans son parcours. L’allocation est calculée en fonction de l’âge du jeune, de ses ressources ou de celles de son foyer :
 
@@ -2483,7 +2483,7 @@ Un montant de 888,20 M€ en autorisations d’engagement et en crédits de pai
 
 Ces dépenses constituent un transfert aux ménages.
 
-##### ● Accompagnement
+##### Accompagnement
 
 En plus des crédits alloués aux missions locales et à Pôle emploi pour l’accompagnement des jeunes en CEJ, des crédits complémentaires sont prévus pour la mise en œuvre d’actions spécifiques en lien avec celui-ci, à hauteur de 115,8 M€ en PLF 2023.
 
@@ -2968,7 +2968,7 @@ Le programme 103 vise prioritairement à accompagner les actifs et les entrepris
 
 ##### Soutenir les actifs et les entreprises dans leurs phases de transition et dans leur montée en compétence
 
-##### • Prévenir les licenciements et maintenir les compétences
+##### Prévenir les licenciements et maintenir les compétences
 
 Le dispositif d’activité partielle est dorénavant bien identifié par les entreprises et permet ainsi d’être mobilisé pour amoindrir les chocs économiques. L’agilité du dispositif lui permet de protéger les entreprises rapidement mais aussi sur le long terme.
 
@@ -2978,13 +2978,13 @@ Pour ces entreprises en difficultés, le dispositif FNE-Formation permet d’obt
 
 En 2023, le FNE-Formation permettra de poursuivre l’effort engagé depuis 2020, afin notamment d’accompagner les entreprises vers la transition écologique, poursuivre la digitalisation et favoriser la souveraineté économique et énergétique. Le FNE s’inscrit ainsi clairement comme un soutien de la planification écologique, tout en restant capable d’apporter des réponses de formation adaptées en cas de crise.
 
-##### • Accompagner les territoires impactés par des mutations économiques
+- Accompagner les territoires impactés par des mutations économiques
 
 En articulation avec les instruments de maintien en emploi, l’obligation de revitalisation des territoires permet, le cas échéant, d’accompagner les restructurations d’entreprises, de renforcer le reclassement les salariés et de recréer de l’emploi localement. Ce dispositif permet en outre de financer un large éventail d’actions, notamment par anticipation, dans un objectif non seulement de recréation mais aussi de maintien des emplois.
 
 Les fortes attentes sur ce dispositif justifient un pilotage renforcé aux niveaux local et national, permettant un meilleur suivi à la fois quantitatif (nombre de conventions en cours, montants engagés, nombre d’emplois recréés, …) et qualitatif (typologie des actions financées).
 
-##### • Anticiper et accompagner les conséquences des mutations économiques sur l’emploi
+- Anticiper et accompagner les conséquences des mutations économiques sur l’emploi
 
 Les dispositifs d’appui aux mutations économiques inscrits dans le programme 103 permettent d’accompagner les démarches des branches professionnelles et des entreprises pour répondre à leurs besoins en matière d’emplois/compétences, à court et à moyen termes, compte tenu notamment des enjeux liés à la transition numérique et écologique.
 
@@ -2995,7 +2995,7 @@ Dans le cadre du Plan d’investissement dans les compétences (PIC), les engage
 
 Le budget 2023 renforce la capacité des EDEC pour accompagner les transformations de notre économie dans un contexte de transition écologique.
 
-##### • Favoriser les initiatives individuelles via le compte personnel de formation
+- Favoriser les initiatives individuelles via le compte personnel de formation
 
 Le compte personnel de formation (CPF), issu de la réforme de la formation professionnelle de 2014, a remplacé le Droit Individuel à la Formation (DIF) depuis le 1er janvier 2015. Attaché au salarié, le CPF a été profondément réformé par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. Ce dispositif, qui suit la personne tout au long de sa vie professionnelle, est l’une des briques essentielles de la construction d’un nouveau modèle pour l’emploi, orienté vers le développement des compétences de chacun en toute autonomie.
 
@@ -3007,7 +3007,7 @@ Le succès du dispositif conduit le Gouvernement à mettre en place une stratég
 
 - d’autre part, à renforcer la sélectivité et le contrôle des organismes de formation en amont de la publication de leur catalogue d’offre sur la plateforme.
 
-##### • Accompagner les démarches de transitions professionnelles
+##### Accompagner les démarches de transitions professionnelles
 
 Une modalité particulière d’utilisation du CPF – le projet de transition professionnelle ou «  CPF de transition professionnelle » constitue un outil clé pour favoriser les reconversions professionnelles et l’accompagnement aux développement économique des territoires. Ce dispositif permet aux salariés qui le souhaitent de mobiliser leur compte personnel de formation pour financer une formation certifiante visant un métier pour lequel des perspectives crédibles d’emploi sont identifiées par les associations Transitions Pro. Ces associations régionales instruisent les demandes de prise en charge et assurent la gestion administrative et financière du dispositif.
 
@@ -3036,7 +3036,7 @@ Le déploiement du PIC a été renforcé par la mise en œuvre du « Plan de r�
 
 ##### Stimuler l’emploi et la productivité
 
-##### • Abaisser le coût du travail
+##### Abaisser le coût du travail
 
 Les exonérations de cotisations sociales visent à réduire le niveau des prélèvements sociaux pour favoriser la baisse du coût du travail en faveur de l’emploi. Ces dispositifs font l’objet d’une compensation par l’État, notamment sur le programme 103. Les principaux dispositifs portés par ce programme sont liés à l’apprentissage, les aides à la création et à la reprise d’entreprises et les services à la personne.
 
@@ -3045,7 +3045,7 @@ Les exonérations de cotisations sociales visent à réduire le niveau des prél
 
 Les dispositifs d’exonération ont été fortement mobilisés depuis la crise sanitaire liée au Covid -19 portant la dépense à 4,35 milliards d’euros en 2020, 4,56 milliards en 2021 et 4,63 milliards estimés en 2022. Cette mobilisation reflète le maintien du dynamisme économique, notamment en matière de créations d’entreprises (dispositif ACRE), d’entrées en apprentissage ou de recours aux services d’aide à domicile exercés par des personnes employées par une association ou une entreprise auprès d’un particulier « fragile ».
 
-##### • Intensifier l’action de l’État en direction des habitants des quartiers prioritaires de la politique de la ville par l’expérimentation des emplois francs.
+- Intensifier l’action de l’État en direction des habitants des quartiers prioritaires de la politique de la ville par l’expérimentation des emplois francs.
 
 L’action de l’État en direction des habitants des quartiers prioritaires de la politique de la ville (QPV) s’intensifie depuis 2020 notamment via les emplois francs. Lancée en 2018, cette aide à l’embauche de personnes résidant en QPV dans le cadre d’un recrutement en contrat à durée indéterminée (CDI) ou contrat à durée déterminée (CDD) de plus de 6 mois apporte une réponse aux barrières à l’emploi que peuvent rencontrer de nombreux habitants des quartiers populaires.
 
@@ -3055,7 +3055,7 @@ Les emplois francs ont été particulièrement mobilisés dans le cadre du plan 
 
 Le dispositif des emplois francs fait l’objet d’une évaluation en 2022 dont les résultats seront connus courant 2023.
 
-##### • Soutenir la dynamique de l’alternance au service de l’emploi
+##### Soutenir la dynamique de l’alternance au service de l’emploi
 
 La formation professionnelle par la voie de l’alternance est un outil d’insertion rapide et durable dans l’emploi désormais largement reconnu, particulièrement chez les plus jeunes de nos concitoyens choisissant l’apprentissage ou chez les personnes plus éloignées de l’emploi optant pour le contrat de professionnalisation.
 
@@ -3074,7 +3074,7 @@ Le Gouvernement va lancer une concertation avec les partenaires sociaux pour dé
 
 ##### Réformer les opérateurs de la formation professionnelle pour garantir l’efficacité de leur action
 
-##### • Consolider l’action de régulation de France compétences
+##### Consolider l’action de régulation de France compétences
 
 La loi du 5 septembre 2018 a transformé la gouvernance nationale de la formation professionnelle par la création de France compétences. L’opérateur a repris, depuis le 1er janvier 2019, l’essentiel des missions jusqu’alors exercées par le Conseil national de l’emploi, de la formation et de l’orientation professionnelles (CNEFOP), le Fonds paritaire de sécurisation des parcours professionnels (FPSPP) et la Commission nationale de la certification professionnelle (CNCP).
 
@@ -3094,7 +3094,7 @@ L’opérateur jouera un rôle central dans la régulation de l’écosystème d
 
 Dans un contexte de fort développement de l’alternance, l’État poursuivra son soutien aux dispositifs portés par l’opérateur.
 
-##### • Soutenir la transformation de l’agence pour la formation professionnelle des adultes (AFPA)
+- Soutenir la transformation de l’agence pour la formation professionnelle des adultes (AFPA)
 
 L’Afpa est un contributeur essentiel du service public de l’emploi orienté vers une société apprenante. L’État exerce, depuis sa transformation en établissement public industriel et commercial (EPIC) le 1 er janvier 2017, un contrôle administratif, stratégique et financier sur l’opérateur.
 
@@ -4773,7 +4773,7 @@ Les crédits d’intervention destinés à cette sous-action permettent le finan
 
 ##### 1 – Les aides à la création et à la reprise d’entreprises
 
-##### ● Fonds de cohésion sociale :
+- Fonds de cohésion sociale :
 
 Le fonds de cohésion sociale (FCS) a été créé par la loi de programmation pour la cohésion sociale (article 80-III) du 18 janvier 2005 dans le cadre du volet emploi du plan de cohésion sociale. Il a pour objet de « garantir à des fins sociales des prêts à des personnes physiques ou morales et des prêts à des chômeurs ou titulaires des minima sociaux créant leur entreprise » dans le but de faciliter l’accès au crédit bancaire des publics en difficulté. La gestion des crédits affectés au FCS est confiée par mandat à Bpifrance.
 
@@ -4785,7 +4785,7 @@ Les crédits prévus en PLF 2023 s’élèvent sur le programme 103 à 23 M€ 
 
 Ces dépenses constituent, en nomenclature, un transfert aux entreprises.
 
-##### ● L’aide aux créateurs ou repreneurs d’entreprise
+##### L’aide aux créateurs ou repreneurs d’entreprise
 
 L’aide aux créateurs ou repreneurs d’entreprise (ACRE) consiste en une exonération de cotisations sociales visant à soutenir la création ou la reprise d’entreprise,
 
@@ -4861,7 +4861,7 @@ Les dispositifs relatifs à la création d’entreprise outre-mer et à l’appl
 
 Les crédits prévus au titre de ces dispositifs s’élèvent en PLF 2023 à 5  M€ en autorisations d’engagement et 8,4 M€ en crédits de paiement.
 
-##### ● Le projet initiative jeune (PIJ création)
+##### Le projet initiative jeune (PIJ création)
 
 Le dispositif du PIJ-création bénéficie aux jeunes âgés de dix-huit à trente ans qui créent ou reprennent une entreprise dont le siège ou l’établissement principal se trouve dans un département d’outre-mer, à Saint-Barthélemy, à Saint-Martin, Saint-Pierre-et-Miquelon ou Mayotte et dont ils assurent la direction effective. Il consiste en une aide financière en capital, exonérée de charges sociales ou fiscales. Le montant maximum de l’aide est de 9  378 €. Ce montant est déterminé en fonction des caractéristiques financières du projet et du nombre de personnes physiques bénéficiaires de l’aide (plusieurs associés peuvent, s’ils remplissent les conditions, bénéficier chacun de l’aide).
 
@@ -4872,7 +4872,7 @@ Ces dépenses constituent un transfert aux entreprises.
 <!-- p. 132 -->
 <!-- entete-page: 132 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
-##### ● Les primes à la création d’emploi
+##### Les primes à la création d’emploi
 
 Les primes à la création d’emploi sont versées aux employeurs dans les départements d’outre-mer, à Saint-Pierre-et-Miquelon et à Mayotte, après agrément préfectoral, pour chaque emploi créé par les entreprises remplissant les conditions d’entrée dans le dispositif.
 
@@ -4880,7 +4880,7 @@ Une dotation de 0,5 M€ en autorisations d’engagement et en crédits de paie
 
 Ces dépenses constituent un transfert aux entreprises et aux autres collectivités.
 
-##### ● L’aide à la réduction du temps de travail à Mayotte
+##### L’aide à la réduction du temps de travail à Mayotte
 
 Dans le cadre de sa départementalisation, l’île de Mayotte se voit progressivement appliquer, depuis le 1 erjanvier 2018, le code du travail. En particulier, les entreprises doivent mettre en œuvre un temps de travail hebdomadaire de 35 heures et bénéficient, en contrepartie du maintien des salaires, d’une aide financière de l’État, définie par l’article 35 de l’ordonnance n° 2017-1491 du 25 octobre 2017.
 

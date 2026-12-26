@@ -803,13 +803,9 @@ On peut citer à titre d’illustration :
 
 - l’évaluation en vol sur Rafale d’un nouveau cœur inertiel ;
 
-- la qualification d’un logiciel de modélisation et modification des appendices sur trois navires de gammes
+- la qualification d’un logiciel de modélisation et modification des appendices sur trois navires de gammes différentes ;
 
-différentes ;
-
-- la réalisation et l’évaluation technico-opérationnelle d’un démonstrateur de protection active embarqué sur
-
-véhicule ;
+- la réalisation et l’évaluation technico-opérationnelle d’un démonstrateur de protection active embarqué sur véhicule ;
 
 - de nouvelles approches anti-brouillage GPS multiéléments ;
 
@@ -1399,11 +1395,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 1 405 885 674 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5915,11 +5907,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 22 261 359 916 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8604,7 +8592,7 @@ La sous-action 05-82 porte aussi le soutien non spécifique des organismes de l
 
 - OS EAC : TRANSFERT DE LA RESSOURCE AU SERVICE DU COMMISSARIAT DES ARMÉES (SCA) POUR L’ACQUISITION DE VÉHICULES DE TRANSPORT COLLECTIF ET DES VÉHICULES DESTINÉS À L’OUTRE-MER ET À L’ÉTRANGER ;
 
-##### • OS FAS, AOP : POURSUITE DU SOUTIEN À L’OPÉRATION INTÉRIEURE « SENTINELLE », FINANCÉE EN PARTIE EN GESTION (SUR UN SURCOÛT TOTAL DE 14 M€, 12,4 M€ ONT ÉTÉ REMBOURSÉS).
+- OS FAS, AOP : POURSUITE DU SOUTIEN À L’OPÉRATION INTÉRIEURE « SENTINELLE », FINANCÉE EN PARTIE EN GESTION (SUR UN SURCOÛT TOTAL DE 14 M€, 12,4 M€ ONT ÉTÉ REMBOURSÉS).
 
 ##### DÉPENSES DE L’AGREGAT FONCTIONNEMENT
 
@@ -13161,11 +13149,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 4 235 658 580 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -18194,11 +18178,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 39 584 832 242 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

@@ -195,27 +195,27 @@ Le programme 359 « Présidence française du Conseil de l’Union européenne
 
 La stratégie de la mission « Direction de l’action du Gouvernement » s’est articulée, comme les années précédentes, autour des priorités suivantes :
 
-##### • Garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens
+- Garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens
 
 Le secrétariat général du Gouvernement (SGG) veille, sous l’autorité du Premier ministre, à l’organisation du travail interministériel ainsi qu’à la programmation de l’activité normative, à sa qualité et à sa cohérence. Il consacre ainsi un soin particulier, dès le stade de rédaction des projets de lois, à la préparation et au suivi des mesures réglementaires d’application des textes adoptés par le Parlement.
 
 Le secrétariat général des affaires européennes (SGAE) assure, sous l’autorité du Premier ministre, la coordination des relations entre les autorités gouvernementales françaises et la représentation française auprès des institutions européennes, et suit les mesures de transposition des directives européennes.
 
-##### • Renforcer les moyens dévolus à la lutte contre le terrorisme, aux services de renseignement et à la coordination de la politique de sécurité et de défense nationale
+- Renforcer les moyens dévolus à la lutte contre le terrorisme, aux services de renseignement et à la coordination de la politique de sécurité et de défense nationale
 
 Le groupement interministériel de contrôle (GIC), l’Agence nationale de la sécurité des systèmes d’information (ANSSI) et le service de vigilance et de protection contre les ingérences numériques étrangères (« VIGINUM », créé en 2021) ont poursuivi leur montée en puissance. Les travaux de la nouvelle emprise de l’ANSSI à Rennes sont en cours pour une livraison prévue en 2023.
 
 Par ailleurs, le secrétariat général de la défense et de la sécurité nationale (SGDSN) a continué d’assurer son travail de coordination interministérielle en matière de sécurité, de défense et de renforcement de la politique de sécurité des systèmes d’information.
 
-##### • Assurer la diffusion et le bon usage des technologies numériques, au service de la transformation des services publics et des droits des citoyens
+- Assurer la diffusion et le bon usage des technologies numériques, au service de la transformation des services publics et des droits des citoyens
 
 La DINUM a accompagné les ministères dans leur transformation numérique et développé des services et ressources partagés comme le réseau interministériel de l’État, FranceConnect, data.gouv.fr ou api.gouv.fr, tout en assurant le pilotage du programme interministériel TECH.GOUV d’accélération de la transformation numérique du service public.
 
-##### • Rénover la régulation des plateformes numériques et renforcer le rôle des régulateurs
+- Rénover la régulation des plateformes numériques et renforcer le rôle des régulateurs
 
 L’Autorité de régulation de la communication audiovisuelle et numérique (ARCOM), issue de la fusion du Conseil supérieur de l’audiovisuel (CSA) avec la Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (HADOPI) est effective depuis le 1er janvier 2022. Cette autorité publique indépendante, compétente pour l’ensemble des contenus audiovisuels et numériques, est dotée de moyens accrus pour lutter contre le piratage sur internet, la désinformation et la haine en ligne, protéger les mineurs et accompagner les usagers vers des pratiques culturelles responsables, en sensibilisant notamment les plus jeunes.
 
-##### • Renforcer la protection des droits et des libertés
+##### Renforcer la protection des droits et des libertés
 
 La Commission nationale de l’informatique et des libertés (CNIL) a bénéficié d’un renforcement de ses effectifs et de ses crédits, lui permettant de faire face à l’accroissement d’activité résultant de l’entrée en vigueur de la loi pour une République numérique (loi n° 2016-1321 du 7 octobre 2016) et du règlement général européen sur la protection des données personnelles (entré en vigueur le 25 mai 2018).
 
@@ -224,7 +224,7 @@ Les moyens du Défenseur des droits ont été renforcés, ce qui lui a notamment
 <!-- p. 10 -->
 <!-- entete-page: 10 Direction de l'action du Gouvernement Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
-##### • Coordonner la présidence française du Conseil de l’Union européenne (PFUE)
+- Coordonner la présidence française du Conseil de l’Union européenne (PFUE)
 
 La présidence française du Conseil de l’Union européenne du premier semestre 2022, dont la préparation a débuté en 2021, était axée sur quatre grandes priorités : labelliser et programmer près de 400 événements pour les différents ministères et plus de 430 événements pour des organismes tiers, coordonner et appuyer les ministères dans la préparation de ces événements, mettre en place des outils d’organisation mutualisés à échelle interministérielle, concevoir et produire la communication relative à la PFUE. Cette présidence a été assurée de façon optimale et pour un coût maîtrisé.
 
@@ -2481,11 +2481,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 250 947 856 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6031,11 +6027,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 1 046 909 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7150,11 +7142,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 717 037 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

@@ -134,7 +134,7 @@ La prévision retenue est quasi-identique à la prévision sous-jacente à la lo
 
 - Dans le sens d’un creusement du solde public : le Gouvernement a pris des mesures supplémentaires par amendement au PLF au cours de la procédure parlementaire pour accompagner les entreprises, les collectivités et les établissements publics face à la hausse des prix de l’énergie, avec la mise en place (i) d’un « amortisseur électricité » pour les TPE qui ne bénéficient pas du bouclier tarifaire, les PME et les collectivités locales et (ii) d’aides guichet amplifiées et simplifiées pour les entreprises les plus consommatrices d’énergie. La révision du chiffrage des mécanismes énergétiques portés par le budget de l’État (extension des boucliers tarifaires gaz et électricité, moindres recettes liées aux charges de service public de l’énergie) lors de la procédure parlementaire a également contribué à dégrader le déficit public ;
 
-#### – Dans le sens d’une amélioration du solde public : la mise en place de la contribution sur les rentes infra-marginales des producteurs d’électricité par amendement lors de la procédure parlementaire aurait un impact positif sur le solde public et compenserait quasiment les facteurs d’aggravation mentionnés supra ;
+- Dans le sens d’une amélioration du solde public : la mise en place de la contribution sur les rentes infra-marginales des producteurs d’électricité par amendement lors de la procédure parlementaire aurait un impact positif sur le solde public et compenserait quasiment les facteurs d’aggravation mentionnés supra ;
 
 <!-- p. 7 -->
 <!-- entete-page: – 7 – -->
@@ -282,7 +282,7 @@ Les incertitudes autour de ces prévisions sont particulièrement importantes. L
 
 # 30
 
-#### – le second alinéa est supprimé ;
+- le second alinéa est supprimé ;
 
 # 31
 
@@ -1112,11 +1112,11 @@ XVIII. – Au quatrième alinéa du II de l’article 3 de la loi n° 2005-5 du 
 
 # 1127
 
-#### – avant le 1er septembre 1961, est celle applicable avant l’entrée en vigueur du présent article ;
+- avant le 1er septembre 1961, est celle applicable avant l’entrée en vigueur du présent article ;
 
 # 1128
 
-#### – entre le 1er septembre 1961 et le 31 décembre 1964, est celles fixées aux 2° à 5° de l’article L. 161-17-3 du code de la sécurité sociale ;
+- entre le 1er septembre 1961 et le 31 décembre 1964, est celles fixées aux 2° à 5° de l’article L. 161-17-3 du code de la sécurité sociale ;
 
 # 1129
 
@@ -1128,11 +1128,11 @@ XVIII. – Au quatrième alinéa du II de l’article 3 de la loi n° 2005-5 du 
 
 # 1131
 
-#### – pour ceux nés avant le 1er septembre 1966, à celle applicable avant l’entrée en vigueur du présent article ;
+- pour ceux nés avant le 1er septembre 1966, à celle applicable avant l’entrée en vigueur du présent article ;
 
 # 1132
 
-#### – pour ceux nés à compter du 1er septembre 1966, à 169 trimestres à compter du 1er septembre 2023. Cette durée augmente d’un trimestre par génération pour les générations nées respectivement en 1968 et 1969 ;
+- pour ceux nés à compter du 1er septembre 1966, à 169 trimestres à compter du 1er septembre 2023. Cette durée augmente d’un trimestre par génération pour les générations nées respectivement en 1968 et 1969 ;
 
 # 1133
 
@@ -1140,11 +1140,11 @@ XVIII. – Au quatrième alinéa du II de l’article 3 de la loi n° 2005-5 du 
 
 # 1134
 
-#### – pour ceux nés avant le 1er septembre 1971, celle applicable avant l’entrée en vigueur du présent article ;
+- pour ceux nés avant le 1er septembre 1971, celle applicable avant l’entrée en vigueur du présent article ;
 
 # 1135
 
-#### – pour ceux nés à compter du 1er septembre 1971, à 169 trimestres à compter du 1er septembre 2023. Cette durée augmente d’un trimestre par génération pour les générations nées respectivement en 1973 et 1974 ;
+- pour ceux nés à compter du 1er septembre 1971, à 169 trimestres à compter du 1er septembre 2023. Cette durée augmente d’un trimestre par génération pour les générations nées respectivement en 1973 et 1974 ;
 
 # 1136
 
@@ -1155,7 +1155,7 @@ XVIII. – Au quatrième alinéa du II de l’article 3 de la loi n° 2005-5 du 
 
 # 1137
 
-#### – pour ceux pouvant liquider leur pension avant le 1er septembre 2023, celle applicable avant l’entrée en vigueur du présent article ;
+- pour ceux pouvant liquider leur pension avant le 1er septembre 2023, celle applicable avant l’entrée en vigueur du présent article ;
 
 # 1138
 
@@ -1198,11 +1198,11 @@ b) Pour l’application du 2° et 3° de l’article L. 14 bis du code des pensi
 
 # 1147
 
-#### – avant le 1er septembre 1966, l’âge anticipé est fixé à 57 ans ;
+- avant le 1er septembre 1966, l’âge anticipé est fixé à 57 ans ;
 
 # 1148
 
-#### – à compter du 1er septembre 1966, l’âge anticipé résultant des dispositions antérieures à la présente loi augmente de trois mois par génération jusqu’à cinquante-neuf ans ;
+- à compter du 1er septembre 1966, l’âge anticipé résultant des dispositions antérieures à la présente loi augmente de trois mois par génération jusqu’à cinquante-neuf ans ;
 
 # 1149
 
@@ -1210,11 +1210,11 @@ b) Pour l’application du 2° et 3° de l’article L. 14 bis du code des pensi
 
 # 1150
 
-#### – avant le 1er septembre 1971, l’âge minoré est fixé à 52 ans ;
+- avant le 1er septembre 1971, l’âge minoré est fixé à 52 ans ;
 
 # 1151
 
-#### – à compter du 1er septembre 1971, l’âge minoré résultant des dispositions antérieures à la présente loi augmente de trois mois par génération jusqu’à cinquante-quatre ans.
+- à compter du 1er septembre 1971, l’âge minoré résultant des dispositions antérieures à la présente loi augmente de trois mois par génération jusqu’à cinquante-quatre ans.
 
 # 1152
 
@@ -1222,11 +1222,11 @@ b) Pour l’application du 2° et 3° de l’article L. 14 bis du code des pensi
 
 # 1153
 
-#### – pour les militaires nés avant le 1er septembre 1971, fixé à 52 ans ;
+- pour les militaires nés avant le 1er septembre 1971, fixé à 52 ans ;
 
 # 1154
 
-#### – pour les militaires nés à compter du 1er septembre 1971, rehaussé de trois mois à compter du 1er septembre 2023 et augmente de trois mois par an à partir du 1er janvier 2024 jusqu’à atteindre l’âge de cinquante-quatre ans.
+- pour les militaires nés à compter du 1er septembre 1971, rehaussé de trois mois à compter du 1er septembre 2023 et augmente de trois mois par an à partir du 1er janvier 2024 jusqu’à atteindre l’âge de cinquante-quatre ans.
 
 # 1155
 
@@ -1576,15 +1576,15 @@ c) Au II qui devient III, les mots : « un âge » sont remplacés par les mots 
 
 # 68
 
-#### – après la référence : « L. 351-1-4 », est insérée la référence : « , L. 351-1-5 » ;
+- après la référence : « L. 351-1-4 », est insérée la référence : « , L. 351-1-5 » ;
 
 # 69
 
-#### – la référence : « L. 723-10-1 » est remplacée par la référence : « L. 653-2 » ;
+- la référence : « L. 723-10-1 » est remplacée par la référence : « L. 653-2 » ;
 
 # 70
 
-#### – la référence : « L. 732-18-3 » est remplacée par la référence : « L. 732-18-4 » ;
+- la référence : « L. 732-18-3 » est remplacée par la référence : « L. 732-18-4 » ;
 
 # 71
 
@@ -2207,15 +2207,15 @@ Ces stages se sont accompagnés de cotisations sociales acquittées par l’Etat
 
 # 11
 
-#### – les troisième à neuvième alinéas sont supprimés ;
+- les troisième à neuvième alinéas sont supprimés ;
 
 # 12
 
-#### – la deuxième phrase du dixième alinéa, devenu le troisième, est supprimée ;
+- la deuxième phrase du dixième alinéa, devenu le troisième, est supprimée ;
 
 # 13
 
-#### – au onzième alinéa, devenu le quatrième, les mots : « en tant que de besoin » sont supprimés.
+- au onzième alinéa, devenu le quatrième, les mots : « en tant que de besoin » sont supprimés.
 
 # 14
 
@@ -2319,11 +2319,11 @@ Cet état de fait rend nécessaire la création d’une assurance vieillesse des
 
 #### Le périmètre de l’AVA sera élargi à certaines situations non prises en compte :
 
-#### – Aux parents d’un enfant en situation de handicap ayant un taux d’incapacité inférieur à 80 % et éligible à un complément de l’allocation d’éducation de l’enfant handicapé (AEEH) ;
+- Aux parents d’un enfant en situation de handicap ayant un taux d’incapacité inférieur à 80 % et éligible à un complément de l’allocation d’éducation de l’enfant handicapé (AEEH) ;
 
-#### – Aux aidants ne cohabitant pas avec la personne aidée, afin de mieux s’adapter aux évolutions des modes de vie et des configurations sociales ;
+- Aux aidants ne cohabitant pas avec la personne aidée, afin de mieux s’adapter aux évolutions des modes de vie et des configurations sociales ;
 
-#### – Aux aidants n’ayant pas de lien familial avec la personne aidée.
+- Aux aidants n’ayant pas de lien familial avec la personne aidée.
 
 Avec 40 000 nouveaux bénéficiaires liés à ces élargissements, ce sont ainsi plus de 100 000 aidants qui pourront chaque année bénéficier d’une validation de trimestres et ne plus être pénalisés par cette situation pour leur retraite.
 
@@ -2398,15 +2398,15 @@ a) Au premier alinéa, après les mots : « est subordonné », sont insérés l
 
 # 16
 
-#### – les mots : « premier alinéa » sont remplacés par les mots : « présent article » ;
+- les mots : « premier alinéa » sont remplacés par les mots : « présent article » ;
 
 # 17
 
-#### – les mots : « le bénéfice » sont remplacés par les mots : « ou qui bénéficie » ;
+- les mots : « le bénéfice » sont remplacés par les mots : « ou qui bénéficie » ;
 
 # 18
 
-#### – la référence : « L. 351-15 » est remplacée par la référence : « L. 161-22-1-5 » ;
+- la référence : « L. 351-15 » est remplacée par la référence : « L. 161-22-1-5 » ;
 
 # 19
 
@@ -2880,18 +2880,18 @@ a) Les mots : « ont été autorisés à accomplir un service à temps partiel d
 
 # 1129
 
-#### – l’alinéa est précédé d’un « II. – » ;
+- l’alinéa est précédé d’un « II. – » ;
 
 <!-- p. 75 -->
 <!-- entete-page: – 75 – -->
 
 # 1130
 
-#### – les mots : « des alinéas précédents » sont remplacés par les mots : « du I » ;
+- les mots : « des alinéas précédents » sont remplacés par les mots : « du I » ;
 
 # 1131
 
-#### – le mot : « premier » est remplacé par le mot : « deuxième » ;
+- le mot : « premier » est remplacé par le mot : « deuxième » ;
 
 # 1132
 
@@ -2899,11 +2899,11 @@ a) Les mots : « ont été autorisés à accomplir un service à temps partiel d
 
 # 1133
 
-#### – l’alinéa est précédé d’un « III. – » ;
+- l’alinéa est précédé d’un « III. – » ;
 
 # 1134
 
-#### – les mots : « aux deux premiers alinéas » sont remplacés par les mots : « au I » ;
+- les mots : « aux deux premiers alinéas » sont remplacés par les mots : « au I » ;
 
 # 1135
 
@@ -2915,15 +2915,15 @@ a) Les mots : « ont été autorisés à accomplir un service à temps partiel d
 
 # 1137
 
-#### – l’alinéa est précédé d’un « IV. – » ;
+- l’alinéa est précédé d’un « IV. – » ;
 
 # 1138
 
-#### – le mot : « Elles » est remplacé par les mots : « Les dispositions du I » ;
+- le mot : « Elles » est remplacé par les mots : « Les dispositions du I » ;
 
 # 1139
 
-#### – les mots : « et 7° » sont remplacés par les mots : « ,7° et 9 » ;
+- les mots : « et 7° » sont remplacés par les mots : « ,7° et 9 » ;
 
 # 1140
 
@@ -4124,11 +4124,11 @@ Les indicateurs fixés par décret couvriront simultanément la situation des se
 
 Six thèmes ont été identifiés à ce stade : accès à l’emploi, accès à la formation, parcours dans l’entreprise, conditions de travail, départ de l’entreprise et mesures de prévention. Les entreprises devront donc améliorer les conditions de travail de leur salariés, et notamment les salariés seniors.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -4389,11 +4389,11 @@ Sans objet.
 
 Sans objet.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -4713,11 +4713,11 @@ Au total, la mesure de décalage de l’âge d’ouverture des droits de 62 à 6
 
 ###### b) impacts sociaux
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Le présent article participe au retour à l’équilibre financier du régime de retraite, pour le bénéfice de tous, y compris des personnes jeunes : il permet ainsi de maintenir la confiance des nouvelles générations dans notre système de retraite par répartition.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Cet article ne porte pas sur les âges de départ anticipés concernant les personnes inaptes et invalides, ou encore celles se trouvant en situation de handicap. L’article 8 crée un âge de départ anticipé pour différentes catégories d’assurés, parmi lesquelles se trouvent les personnes en situation de handicap.
 
@@ -5460,11 +5460,11 @@ Sans objet
 
 ###### b) impacts sociaux
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 La création d’un nouvel âge de départ anticipé à destination des inaptes et des invalides préserve la possibilité pour les assurés concernés de partir au taux plein à 62 ans, soit deux ans avant le nouvel âge légal. Par ailleurs, la possibilité d’un départ anticipé à 55 ans sera maintenue pour les personnes en situation de handicap, sous réserve de justifier d’une durée minimale d’assurance cotisée, ainsi que pour les bénéficiaires d’une retraite pour incapacité permanente.
 
@@ -6128,11 +6128,11 @@ De plus, la publication de l’enquête de la Fédération hospitalière de Fran
 
 ###### b) impacts sociaux
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 La prévention de l’usure professionnelle de ces métiers a vocation à renforcer leur attractivité pour les actifs et les plus jeunes, et permettra d’organiser des parcours de carrières adaptés. Ainsi, les jeunes seront davantage incités à exercer un métier exigeant sur le plan physique en début de carrière s’ils ont la perspective de pouvoir se reconvertir au cours de leur vie professionnelle sur des métiers moins pénibles.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Au-delà des mesures visant à renforcer la prévention de l’usure professionnelle, qui peuvent permettre de prévenir des situations de handicap, les mesures qui contribueront à faciliter l’accès des assurés aux dispositifs de retraite anticipée pour incapacité permanente et de retraite pour inaptitude sont des mesures favorables aux personnes en situation de handicap qui sont susceptibles d’être concernées.
 
@@ -6588,11 +6588,11 @@ Source : Cnav - Modèle PRISME 2022
 
 ###### b) impacts sociaux
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Le minimum contributif et la revalorisation exceptionnelle des pensions liquidées avant le 1er janvier 2023 sont attribués sous condition de taux plein par la durée d’assurance ou du fait de l’appartenance à une catégorie spécifique. Son relèvement bénéficiera ainsi aux assurés invalides, inaptes ou justifiant des conditions permettant d’ouvrir droit à une retraite anticipée pour handicapés, ces derniers bénéficiant du taux plein de manière automatique même s’ils ne justifient pas d’une carrière complète.
 
@@ -6944,11 +6944,11 @@ Sans objet.
 
 ###### b) impacts sociaux
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 La mesure vise à rattraper pour le calcul de la retraite des périodes de stage réalisés pour l’insertion dans l’emploi.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -7169,11 +7169,11 @@ D’après l’étude de France Stratégie sur les salariés aidants, une mauvai
 
 Le rôle des proches aidants est croissant et de mieux en mieux reconnu, de même que les impacts potentiellement négatifs de l’aide qu’ils apportent sur leur santé, leurs ressources, leur qualité de vie et leur carrière. Certains d’entre eux sont contraints ou décident de réduire ou d’interrompre leur activité professionnelle, avec des conséquences négatives sur leurs revenus mais aussi sur leurs droits à la retraite. L’AVA permettra de mieux prendre en compte les périodes consacrées à s’occuper d’un proche pour le calcul des droits à la retraite, en augmentant le montant global de la pension et permettant un départ à taux plein plus tôt par rapport à une cessation d’activité.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 L’ouverture de l’AVA aux aidants non-cohabitants devrait permettre de mieux prendre en compte la situation des jeunes aidants qui continuent d’aider leurs proches, même s’ils ne vivent plus avec eux.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 La création de l’AVA permettra aux aidants de personnes en situation de handicap de mieux identifier leurs droits, mais aussi de bénéficier d’améliorations de ceux-ci.
 
@@ -7625,11 +7625,11 @@ La mesure devrait conduire à un accroissement du taux d’activité des seniors
 
 L’assouplissement de la retraite progressive devrait permettre à un plus grand nombre d’assurés d’en bénéficier et ainsi leur assurer une transition plus douce entre l’emploi et la retraite. La constitution de droits nouveaux en cumul emploi-retraite permettra d’améliorer la retraite des assurés concernés.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 

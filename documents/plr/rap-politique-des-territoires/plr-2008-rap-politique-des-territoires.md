@@ -2619,9 +2619,7 @@ Engagements intervenus sur cet axe : Travaux de remise à niveau et de développ
 
 #### Principaux mandatements intervenus sur cet axe :
 
-- Travaux de remise à niveau et de développement de l’aéroport d’Ajaccio : raquette de retournement (828 000€) - Aménagement urbain des places d'Armes et Vincenti (3 263 742€) - Construction d'un groupe scolaire "haute qualité environnementale" et d'un centre de ressources renouvelables
-
-(773 799€) - Groupement d'intérêt public pour la reconstitution des titres de propriété en Corse (Programme d'activité 2008) :
+- Travaux de remise à niveau et de développement de l’aéroport d’Ajaccio : raquette de retournement (828 000€) - Aménagement urbain des places d'Armes et Vincenti (3 263 742€) - Construction d'un groupe scolaire "haute qualité environnementale" et d'un centre de ressources renouvelables (773 799€) - Groupement d'intérêt public pour la reconstitution des titres de propriété en Corse (Programme d'activité 2008) :
 
 951 000€ - Construction du collège de Biguglia (3 381 518€) - Acquisition d'un terrain destiné au développement de l'Université de Corse (339 035€) - Construction d'un abattoir public porcin agréé (Commune de Cozzano) : 178 787€ - Extension du centre de formation des apprentis de la Haute-Corse : 646 775€
 

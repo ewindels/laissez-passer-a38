@@ -56,7 +56,10 @@ errata: []
 
 ###### Principaux opérateurs :
 
-• Office national des forêts (ONF) • Agence de services et de paiement (ASP) • FranceAgriMer (FAM) • Anses
+- Office national des forêts (ONF)
+- Agence de services et de paiement (ASP)
+- FranceAgriMer (FAM)
+- Anses
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->

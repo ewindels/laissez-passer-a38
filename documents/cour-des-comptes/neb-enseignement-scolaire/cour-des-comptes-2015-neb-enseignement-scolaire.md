@@ -124,7 +124,13 @@ dépenses fiscales :
 
 1,60 0,00
 
-Principaux opérateurs : • Réseau CANOPE (ex Service culture, éditions, ressources pour l’éducation nationale (SCEREN)) • Centre national d’enseignement à distance (CNED) • Office national d’information sur les enseignements et les professions (ONISEP) • Centre d’étude et de recherche sur les qualifications (CEREQ) • Centre international d’études pédagogiques (CIEP)
+Principaux opérateurs :
+
+- Réseau CANOPE (ex Service culture, éditions, ressources pour l’éducation nationale (SCEREN))
+- Centre national d’enseignement à distance (CNED)
+- Office national d’information sur les enseignements et les professions (ONISEP)
+- Centre d’étude et de recherche sur les qualifications (CEREQ)
+- Centre international d’études pédagogiques (CIEP)
 
 Plafonds d'emplois et exécution en ETPT pour l’État et ses opérateurs :
 
@@ -369,9 +375,7 @@ En 2015 et à périmètre constant (hors crédits du programme temporaire 408 �
 
 - les crédits de la mission interministérielle votés en LFI ont progressé de 2,1 % en AE et de 2,5 % en CP par rapport aux crédits votés en LFI 20144. Cette nouvelle hausse reflète la priorité budgétaire donnée à la mission (+ 6,6 % en AE et + 6,7 % en CP depuis 2012).
 
-- les crédits consommés ont augmenté dans une moindre mesure
-
-(+ 1,9 % en AE et + 2,2 % en CP). Cette hausse concerne les dépenses du hors titre 2 (+ 4,5 % en AE et + 8,7 % en CP), qui représentent moins de 8 % des dépenses de la mission, et les dépenses de personnel qui ont augmenté de 1,7 %.
+- les crédits consommés ont augmenté dans une moindre mesure (+ 1,9 % en AE et + 2,2 % en CP). Cette hausse concerne les dépenses du hors titre 2 (+ 4,5 % en AE et + 8,7 % en CP), qui représentent moins de 8 % des dépenses de la mission, et les dépenses de personnel qui ont augmenté de 1,7 %.
 
 [^4]: 4 A périmètre courant, cette hausse est limitée à 1,8 % en AE et à 2,2 % en CP.
 
@@ -506,16 +510,14 @@ Elle a été effectuée conformément à la circulaire de la direction du budget
 
 - un taux de 8 % a été calculé sur les autres titres. Toutefois, pour les dotations assimilables à des dépenses de personnels - qui représentent plus de la moitié des crédits du hors titre 2 du ministère -, ce taux a été ramené à 0,5 %. Il s’est appliqué notamment sur :
 
-• la part « personnel » du forfait d’externat ;
+- la part « personnel » du forfait d’externat ;
 
-• la rémunération des assistants d’éducation, des auxiliaires de vie
-
-scolaire, des contrats aidés, des emplois d’avenir professeurs ;
+- la rémunération des assistants d’éducation, des auxiliaires de vie scolaire, des contrats aidés, des emplois d’avenir professeurs ;
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-• la part des subventions pour charges de service public versées aux établissements publics nationaux consacrée à la rémunération des personnels. En conséquence, la réserve de précaution initiale ne pèse que sur 3,8 % des AE et 3,85 % des CP du hors titre 2 du ministère de l’éducation nationale.
+- la part des subventions pour charges de service public versées aux établissements publics nationaux consacrée à la rémunération des personnels. En conséquence, la réserve de précaution initiale ne pèse que sur 3,8 % des AE et 3,85 % des CP du hors titre 2 du ministère de l’éducation nationale.
 
 En fin de gestion, une opération de blocage (ou « surgel ») de 38,4 M€ sur les seuls crédits du titre 2 (31,2 M€ en hors CAS et 7,2 M€ en CAS) a été réalisée suite aux résultats de la préliquidation de la paie du mois de décembre. Ce « surgel » a concerné quatre des cinq programmes du ministère16.
 
@@ -603,9 +605,7 @@ La mission interministérielle a été impactée par les trois décrets d’avan
 
 Sur le titre 2, les annulations, d’un montant de 67,25 M€ (AE/CP), ont été enregistrées sur :
 
-- le programme 141 – Enseignement scolaire public du second degré
-
-(39 M€ par le décret d’annulation suite à l’excédent du CAS Pensions prévu après actualisation des effectifs titulaires et non titulaires rémunérés sur ce programme, puis 20 M€ par la LFR sur des crédits mis en réserve au titre du CAS Pensions et devenus sans objet) ;
+- le programme 141 – Enseignement scolaire public du second degré (39 M€ par le décret d’annulation suite à l’excédent du CAS Pensions prévu après actualisation des effectifs titulaires et non titulaires rémunérés sur ce programme, puis 20 M€ par la LFR sur des crédits mis en réserve au titre du CAS Pensions et devenus sans objet) ;
 
 - le programme 230 – Soutien de la politique de l’éducation nationale pour un montant de 4,85 M€ mis en réserve au titre du CAS Pensions et également devenus sans objet.
 

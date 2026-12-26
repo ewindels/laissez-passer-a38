@@ -13577,9 +13577,7 @@ Dans un contexte de concurrence internationale renforcée, le soutien public à 
 
 #### OBJECTIF 1 : Contribuer à améliorer la compétitivité des entreprises par le développement des pôles de compétitivité
 
-- INDICATEUR 1.1 : Progression de la dépense de R&D d’entreprises aidées par le Fonds Unique interministériel
-
-(FCE) dans le cadre des pôles de compétitivité, entre l’année n-4 et n-1, rapportée au montant des aides versées en année n-4
+- INDICATEUR 1.1 : Progression de la dépense de R&D d’entreprises aidées par le Fonds Unique interministériel (FCE) dans le cadre des pôles de compétitivité, entre l’année n-4 et n-1, rapportée au montant des aides versées en année n-4
 
 #### OBJECTIF 2 : Optimiser la valorisation de la recherche technologique de base
 

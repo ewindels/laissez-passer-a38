@@ -1044,11 +1044,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1735,11 +1731,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2140,7 +2132,7 @@ La stratégie du programme « Épargne » ne se limite pas aux dispositifs fin
 
 Cette stratégie a pour objectifs principaux :
 
-### • de favoriser l’investissement dans le logement en préservant l’équilibre financier des dispositifs d’épargne réglementée :
+- de favoriser l’investissement dans le logement en préservant l’équilibre financier des dispositifs d’épargne réglementée :
 
 - d’une part, en donnant aux organismes de logement social accès à des dispositifs attractifs de financement qui reposent sur l’épargne réglementée centralisée au fonds d’épargne de la CDC ;
 
@@ -2585,11 +2577,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 167 504 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3019,11 +3007,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3254,11 +3238,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3713,11 +3693,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 1 707 555 904 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

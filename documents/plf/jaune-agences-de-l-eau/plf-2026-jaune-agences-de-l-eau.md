@@ -336,19 +336,19 @@ La finalisation des 12es programmes d’intervention, pour la période 2025-2030
 
 ## D’une part, sur les lettres de cadrage adressées par le ministre aux présidents des comités de bassin le 17 mai 2023, définissant les priorités auxquelles les 12es programmes doivent répondre :
 
-## • Atteindre le bon état des masses d’eau en 2027
+## Atteindre le bon état des masses d’eau en 2027
 
 ## o Faire le lien avec les SDAGE et les PDM 2022-2027 ;
 
 ## o Concentrer l’action dans les territoires à enjeux ;
 
-## • S’adapter au changement climatique et faire des efforts d’économies d’eau
+- S’adapter au changement climatique et faire des efforts d’économies d’eau
 
 ## o Faire le lien avec les plans d’adaptation au changement climatique (PACC) et les trajectoires de réduction des prélèvements ;
 
 o Accroître les moyens, gérer les crises et prévenir les conséquences des sécheresses, tout en accroissant la responsabilité des usagers et acteurs de l’eau.
 
-## • Contribuer à la stratégie nationale pour la biodiversité (SNB) 2030.
+- Contribuer à la stratégie nationale pour la biodiversité (SNB) 2030.
 
 ## D’autre part, sur la déclinaison des mesures du plan « eau ».
 
@@ -641,17 +641,17 @@ Les engagements relatifs aux interventions exécutés en 2024 se répartissent c
 
 - 187,0 M€ (168,5 M€ en 2023) dans le domaine 1 « actions de connaissance, de planification et de gouvernance », soit un total engagé de 97,2 % des dotations prévues sur six ans ;
 
-## • 906,4 M€ (665,2 M€ en 2023) dans le domaine 2 « mesures générales de gestion de l’eau », soit 97,5 % des engagements prévus sur 2019-2024 ;
+- 906,4 M€ (665,2 M€ en 2023) dans le domaine 2 « mesures générales de gestion de l’eau », soit 97,5 % des engagements prévus sur 2019-2024 ;
 
 - 1 417,3 M€ (1 031,3 M€ en 2023) dans le domaine 3 « mesures territoriales de gestion de l’eau et de la biodiversité », soit 102,4 % des dotations globales des 11es programmes, et dont 366,0 M€ (189,5 M€ en 2023) pour la restauration et gestion des milieux ;
 
-## • 66,2 M€ (115,6 M€ en 2023) au titre des primes à la performance épuratoire, soit 96,9 % des prévisions sur six ans ;
+- 66,2 M€ (115,6 M€ en 2023) au titre des primes à la performance épuratoire, soit 96,9 % des prévisions sur six ans ;
 
-## • 42,5 M€ (48,1 M€ en 2023) pour la rénovation des réseaux d’alimentation d’eau potable financés par les crédits octroyés dans la LFR 2023 ;
+- 42,5 M€ (48,1 M€ en 2023) pour la rénovation des réseaux d’alimentation d’eau potable financés par les crédits octroyés dans la LFR 2023 ;
 
-## • 112,6 M€ (214,6 M€ en 2023) dans le cadre des actions Fonds vert financées par le programme 380 ;
+- 112,6 M€ (214,6 M€ en 2023) dans le cadre des actions Fonds vert financées par le programme 380 ;
 
-## • 15,1 M€ au titre des crédits fléchés Stratégie Nationale Biodiversité du programme 113 ;
+- 15,1 M€ au titre des crédits fléchés Stratégie Nationale Biodiversité du programme 113 ;
 
 - 402,5 M€ dédiés à la contribution aux opérateurs de l’eau et de la biodiversité, répartie entre celle des agences à l’OFB de 401,59 M€ (Arrêté du 8 février 2024, modifié le 1er août 2024), et celle de l’Agence de l’eau Loire-Bretagne à l’Etablissement public du Marais poitevin (EPMP) de 0,907 M€.
 

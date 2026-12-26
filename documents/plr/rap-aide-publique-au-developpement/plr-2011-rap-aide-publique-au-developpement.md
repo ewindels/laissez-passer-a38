@@ -108,9 +108,7 @@ Récapitulation des crédits et des emplois 14
 
 Les orientations de la politique d’aide publique au développement (APD) sont définies par le Comité interministériel de la coopération internationale et du développement (CICID). La publication du document cadre de coopération au développement en 2011 a permis de préciser les orientations définies par le CICID du 5 juin 2009. Partant d’un constat des grands bouleversements géopolitiques et économiques en cours qui conduisent à nous adapter à un monde qui change, notre politique de coopération au développement répond à quatre enjeux principaux :
 
-##### – la lutte contre la pauvreté et la réalisation des objectifs du millénaire pour le Développement (OMD), qui
-
-reste au centre des préoccupations ;
+- la lutte contre la pauvreté et la réalisation des objectifs du millénaire pour le Développement (OMD), qui reste au centre des préoccupations ;
 
 - la promotion des biens publics mondiaux (BPM) qui s’impose désormais au cœur de notre agenda, qu’il s’agisse de la lutte contre le changement climatique, les maladies transmissibles ou de la protection de la biodiversité ;
 

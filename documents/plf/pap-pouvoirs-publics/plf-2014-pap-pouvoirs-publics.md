@@ -378,9 +378,7 @@ Le projet de budget de l’Assemblée nationale pour 2014 présente une stabilit
 
 Comme les deux années précédentes, cette demande ne couvre pas l’ensemble des dépenses prévues en 2014. L’équilibre prévisionnel du budget est obtenu par un prélèvement de 15 529 966 € sur les disponibilités de l’Assemblée nationale, compte tenu par ailleurs d’un montant de ressources propres de 4 404 800 €. Les tendances suivantes se dégagent :
 
-- les charges de la section de fonctionnement sont prévues pour 517 892 573 €, soit une baisse de 3 739 093 €
-
-(- 0,72 %) par rapport au budget 2013. Une partie de cette baisse correspond au transfert de certaines dépenses, comptabilisées jusqu’en 2013 en fonctionnement, vers la section d’investissement, pour un total de 850 000 €.
+- les charges de la section de fonctionnement sont prévues pour 517 892 573 €, soit une baisse de 3 739 093 € (- 0,72 %) par rapport au budget 2013. Une partie de cette baisse correspond au transfert de certaines dépenses, comptabilisées jusqu’en 2013 en fonctionnement, vers la section d’investissement, pour un total de 850 000 €.
 
 - les charges regroupées dans la section d’investissement sont prévues pour un montant de 19 932 193 €, soit une hausse de 3 739 093 € (+ 23,09 %) par rapport au budget de 2013. L’essentiel de cette hausse, soit 2 344 393 €, porte sur la prévision pour dépenses imprévues et concerne des travaux dont la réalisation dépendra de la longueur de la coupure estivale.
 

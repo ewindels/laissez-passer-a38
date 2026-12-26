@@ -1369,7 +1369,7 @@ La commission adopte les recommandations de la rapporteure spéciale et autorise
 
 * *
 
-## – Contributions écrites –
+## Contributions écrites –
 
 - Préfecture des Hautes-Alpes ;
 

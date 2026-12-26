@@ -108,9 +108,7 @@ Cette pérennisation ne signifie évidemment pas que le dispositif doive être r
 
 - la proposition de loi vise à garantir l’effectivité de l’encadrement des loyers dans les colocations et, plus encore, dans les résidences de coliving, qui se développent de plus en plus du fait de la rentabilité de ces résidences pour les investisseurs ;
 
-- au regard de la pression locative, les locataires hésitent à faire valoir leurs droits concernant le montant des loyers, de peur que leur propriétaire ne leur donne congé. Il est aujourd’hui très difficile pour un locataire de prouver le caractère
-
-(1) https://x.com/l_amf/status/1993978308527075680?s=46&t=Mtl7P4PDMMYYwOahaZYULA.
+- au regard de la pression locative, les locataires hésitent à faire valoir leurs droits concernant le montant des loyers, de peur que leur propriétaire ne leur donne congé. Il est aujourd’hui très difficile pour un locataire de prouver le caractère (1) https://x.com/l_amf/status/1993978308527075680?s=46&t=Mtl7P4PDMMYYwOahaZYULA.
 
 <!-- p. 8 -->
 <!-- entete-page: — 8 — -->
@@ -437,9 +435,7 @@ Au regard des incertitudes qui entourent le complément de loyer et son montant,
 
 - il plafonne le complément de loyer à 20 % du montant du loyer de base. Ce plafonnement correspond à une demande des associations de défense des locataires. La plupart des propriétaires appliquent d’ores et déjà un complément de loyer inférieur. Il convient de s’assurer cependant, comme plusieurs acteurs s’en sont inquiétés (ministère du logement, ville de Paris), que ce plafond ne devienne pas une référence sur laquelle s’appuient les propriétaires pour déterminer le montant du complément de loyer. À cet égard, l’étude de PriceHubble susmentionnée montre que 22 % des compléments de loyer représentent moins de 5 % du loyer total (charges comprises) tandis 20 % des compléments de loyer représentent plus de 20 % du loyer total en région parisienne. La part du complément de loyer dans le loyer total est plus importante en dehors de Paris : à Lyon et Villeurbanne, 34 % des compléments de loyer représentent plus de 20 % du loyer total. Ce chiffre est de 28 % à Lille ou de 26 % à Bordeaux. Pour éviter cet « effet de bord », une solution serait de permettre aux CDC et au juge de contrôler la proportionnalité du complément de loyer ;
 
-- pour mieux objectiver le montant du complément de loyer, l’article propose de valoriser des surfaces annexes considérées comme des surfaces utiles du local d’habitation, mais non prises en compte au titre des surfaces habitables – par exemple, la surface au sol de mezzanines ou de pièces sous combles disposant d’une hauteur sous plafond inférieure à 1,80 mètre (2) – et les dépendances du local d’habitation (terrasse, jardin, véranda, cave, etc.) à partir d’un « coefficient correcteur ». Compris entre 0 et 1 et s’appliquant au loyer de référence, un décret définissant la valeur des différents coefficients selon la nature des surfaces annexes, ce coefficient permettrait de donner une base objective au complément de loyer lorsque celui-ci est justifié par ces surfaces
-
-(1) Dans le cas d’un logement nu, le locataire peut contester le loyer durant la durée du bail (son renouvellement étant concomitant de la date de prescription triennale). Dans le cas d’un logement meublé, le délai de prescription triennale est rouvert tous les ans à la date anniversaire du contrat de location. (2)  Il ne s’agirait pas, en revanche, pour votre rapporteur, de valoriser les surfaces non utiles occupées par les murs, les cloisons, marches et cages d’escaliers, gaines, embrasures de portes et de fenêtres (article R. 156-1 du code de la construction et de l’habitation).
+- pour mieux objectiver le montant du complément de loyer, l’article propose de valoriser des surfaces annexes considérées comme des surfaces utiles du local d’habitation, mais non prises en compte au titre des surfaces habitables – par exemple, la surface au sol de mezzanines ou de pièces sous combles disposant d’une hauteur sous plafond inférieure à 1,80 mètre (2) – et les dépendances du local d’habitation (terrasse, jardin, véranda, cave, etc.) à partir d’un « coefficient correcteur ». Compris entre 0 et 1 et s’appliquant au loyer de référence, un décret définissant la valeur des différents coefficients selon la nature des surfaces annexes, ce coefficient permettrait de donner une base objective au complément de loyer lorsque celui-ci est justifié par ces surfaces (1) Dans le cas d’un logement nu, le locataire peut contester le loyer durant la durée du bail (son renouvellement étant concomitant de la date de prescription triennale). Dans le cas d’un logement meublé, le délai de prescription triennale est rouvert tous les ans à la date anniversaire du contrat de location. (2) Il ne s’agirait pas, en revanche, pour votre rapporteur, de valoriser les surfaces non utiles occupées par les murs, les cloisons, marches et cages d’escaliers, gaines, embrasures de portes et de fenêtres (article R. 156-1 du code de la construction et de l’habitation).
 
 <!-- p. 23 -->
 <!-- entete-page: — 23 — -->
@@ -609,11 +605,11 @@ Ainsi, le congé pour vente ne peut être annulé que si le prix apparaît exces
 
 Le juge peut prendre en compte d’autres éléments pour estimer si le propriétaire a une réelle intention de vendre au moment du congé. Le congé peut notamment être considéré comme frauduleux :
 
-● lorsque le bailleur n’a fait aucune publicité en vue de la mise en vente de son bien, n’en a pas confié la charge à un professionnel ou encore ne mentionne aucune visite par d’éventuels acquéreurs (3) ;
+- lorsque le bailleur n’a fait aucune publicité en vue de la mise en vente de son bien, n’en a pas confié la charge à un professionnel ou encore ne mentionne aucune visite par d’éventuels acquéreurs (3) ;
 
-● lorsque le bien est reloué peu de temps après le départ du locataire (4) ;
+- lorsque le bien est reloué peu de temps après le départ du locataire (4) ;
 
-● en l’absence de publicité ou affichage de panneau concernant la vente envisagée ou de visite du bien malgré l’écoulement de nombreux mois depuis la délivrance du congé, la production d'un avis de valeur et d'un mandat de mise en vente non exclusive étant insuffisant  (5) ;
+- en l’absence de publicité ou affichage de panneau concernant la vente envisagée ou de visite du bien malgré l’écoulement de nombreux mois depuis la délivrance du congé, la production d'un avis de valeur et d'un mandat de mise en vente non exclusive étant insuffisant (5) ;
 
 Dans certaine situations, l’absence de mise en vente ou la mise en vente tardive peut être justifiée par une cause légitime, et la validité du congé pour vendre peut malgré tout être reconnue.
 
@@ -1414,31 +1410,31 @@ M. Denis Jacques, président de l’UNPI 33-24, président de l'URPI Nouvelle-Aq
 
 ## Audition commune
 
-# – Fondation pour le logement des défavorisés*
+# Fondation pour le logement des défavorisés*
 
 Mme Noria Derdek, responsable d’études juridiques
 
 Mme Eléonore Schmitt, chargée de mobilisation et coordinatrice du collectif des associations pour le logement
 
-# – Association BAIL
+# Association BAIL
 
 M. Antoine Boussard, fondateur-juriste coordinateur
 
-# – Association ALDA
+# Association ALDA
 
 Mme Malika Peyraut, coordinatrice et cofondratrice
 
-# – Association nationale de défense des consommateurs et usagers (CLCV)*
+- Association nationale de défense des consommateurs et usagers (CLCV)*
 
 M. David Rodrigues, responsable juridique
 
 ## Audition commune
 
-# – Association des maires de France (AMF)
+# Association des maires de France (AMF)
 
 M. Thierry Repentin, maire de Chambéry, président de l’agglomération et co-président du groupe de travail « Logement » de l’AMF
 
-# – Intercommunalité de France
+# Intercommunalité de France
 
 M. Sébastien Miossec, président délégué
 

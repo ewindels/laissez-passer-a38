@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -482,11 +485,14 @@ Le programme 149, initialement intitulé « Économie et développement durable 
 
 Quatre objectifs stratégiques sont retenus dans le PAP 2018 contre six dans le PAP 2017 :
 
-➔ l'objectif 1 devient «Combiner la performance économique et environnementale des exploitations agricoles, des filières agroalimentaires et forestières » après la fusion de l'ancien objectif 1 « Améliorer la performance économique, sociale et environnementale des exploitations agricoles et des filières agroalimentaires » et de l'ancien objectif 4 « Accroître la récolte de bois et améliorer la compétitivité économique de la filière bois » ; ➔ l'objectif 2 devient « Investir dans les territoires ruraux et les filières d'avenir » précédemment « Favoriser l’attractivité des territoires ruraux », il intègre les anciens objectifs 5 et 6 du volet forêt respectivement « Améliorer la gestion durable des forêts relevant du régime forestier » et « Dynamiser la gestion des forêts privées » ; ➔ l'objectif 3 devient « Renforcer la qualité du service et maîtriser les coûts de gestion des politiques publiques » suite à l'évolution de l'ancien objectif 3 « Mettre en œuvre les politiques nationales et communautaires dans des conditions optimales de coût et de qualité de service » ; ➔ l'objectif 4 : intégration de l'objectif 4 intitulé « Mieux contrôler les activités de pêche » suite au transfert des crédits d'intervention en faveur de la pêche et de l'aquaculture dans le programme 149.
+- l'objectif 1 devient «Combiner la performance économique et environnementale des exploitations agricoles, des filières agroalimentaires et forestières » après la fusion de l'ancien objectif 1 « Améliorer la performance économique, sociale et environnementale des exploitations agricoles et des filières agroalimentaires » et de l'ancien objectif 4 « Accroître la récolte de bois et améliorer la compétitivité économique de la filière bois » ;
+- l'objectif 2 devient « Investir dans les territoires ruraux et les filières d'avenir » précédemment « Favoriser l’attractivité des territoires ruraux », il intègre les anciens objectifs 5 et 6 du volet forêt respectivement « Améliorer la gestion durable des forêts relevant du régime forestier » et « Dynamiser la gestion des forêts privées » ;
+- l'objectif 3 devient « Renforcer la qualité du service et maîtriser les coûts de gestion des politiques publiques » suite à l'évolution de l'ancien objectif 3 « Mettre en œuvre les politiques nationales et communautaires dans des conditions optimales de coût et de qualité de service » ;
+- l'objectif 4 : intégration de l'objectif 4 intitulé « Mieux contrôler les activités de pêche » suite au transfert des crédits d'intervention en faveur de la pêche et de l'aquaculture dans le programme 149.
 
 Huit indicateurs de performances sont créés, modifiés ou supprimés :
 
-➔ objectif 1 : Combiner la performance économique et environnementale des exploitations agricoles et des filières agroalimentaires et forestières Les modifications suivantes sont opérées :
+- objectif 1 : Combiner la performance économique et environnementale des exploitations agricoles et des filières agroalimentaires et forestières Les modifications suivantes sont opérées :
 
 - création de l'indicateur « concours publics aux exploitations agricoles/Excédent brut d'exploitation des entreprises agricoles » ;
 
@@ -496,7 +502,7 @@ Huit indicateurs de performances sont créés, modifiés ou supprimés :
 
 - suppression de l'indicateur « part des agriculteurs certifiés en agriculture biologique dans le nombre total des agriculteurs » ;
 
-#### ➔ objectif 2 : Investir dans les territoires ruraux et les filières d'avenir
+- objectif 2 : Investir dans les territoires ruraux et les filières d'avenir
 
 Les modifications suivantes sont opérées :
 
@@ -509,9 +515,9 @@ Les modifications suivantes sont opérées :
 <!-- p. 23 -->
 <!-- entete-page: PLF 2018 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, OBJECTIFS ET INDICATEURS DE PERFORMANCE de la pêche et de l'aquaculture Programme n° 149 23 -->
 
-➔ objectif 3 : Renforcer la qualité du service et maîtriser les coûts de gestion des politiques publiques - le calcul de l'indicateur « coût de gestion des aides PAC » évolue pour intégrer la distinction entre mesures surfaciques et hors surfaciques ;
+- objectif 3 : Renforcer la qualité du service et maîtriser les coûts de gestion des politiques publiques - le calcul de l'indicateur « coût de gestion des aides PAC » évolue pour intégrer la distinction entre mesures surfaciques et hors surfaciques ;
 
-➔ objectif 4 : Mieux contrôler les activités de pêche - intégration du nouvel indicateur « contrôles menés dans le cadre de la politique commune des pêches » La maquette 2018 comporte au total quatre objectifs et dix indicateurs de performance.
+- objectif 4 : Mieux contrôler les activités de pêche - intégration du nouvel indicateur « contrôles menés dans le cadre de la politique commune des pêches » La maquette 2018 comporte au total quatre objectifs et dix indicateurs de performance.
 
 ### OBJECTIF N° 1
 

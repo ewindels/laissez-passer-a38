@@ -1851,9 +1851,7 @@ L'annulation de crédits pratiquée en 2011 sur le programme, à hauteur de 14,2
 
 - à des marchés engagés en 2011 mais pour lesquels le service fait n'a pas encore ou a été partiellement constaté (0,13 M€ en CP) ; ces crédits ont également vocation à être reportés sur 2012 ;
 
-- aux crédits ouverts en loi de finance rectificative pour le financement de la préfiguration du Centre national de la musique
-
-(CNM), lesquels seront également reportés sur 2012 (0,5 M€ en AE=CP) ;
+- aux crédits ouverts en loi de finance rectificative pour le financement de la préfiguration du Centre national de la musique (CNM), lesquels seront également reportés sur 2012 (0,5 M€ en AE=CP) ;
 
 - au solde disponible sur les crédits cumulés de la Carte musique et de la Cinémathèque française, compte tenu à la fois des consommations réalisées sur ces deux lignes et du transfert de crédits (1,24 M€) opéré par ailleurs au profit du programme 224 pour le financement de diverses opérations (campagne de communication pour la Carte musique notamment) ; ce solde a également vocation à être intégralement reporté sur 2012, d'une part pour honorer le paiement des conventions conclues en 2011 au titre de la Carte musique, d'autre part pour contribuer au financement des actions déconcentrées de l'action 2 « industries culturelles »en faveur du cinéma.
 

@@ -240,11 +240,7 @@ Plusieurs mesures à caractère général sont également considérées comme fa
 
 L’impôt sur les sociétés touche l’ensemble des bénéfices réalisés en France par les sociétés et autres personnes morales, soit :
 
-- au taux normal de 25 % pour les exercices ouverts à compter du 1
-
-er janvier 2022. Il est rappelé que, conformément à la trajectoire de baisse résultant des dispositions combinées des articles 84 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, 4 de la loi n° 2019-759 du 24 juillet 2019 portant création d’une taxe sur les services numériques et modification de la trajectoire de baisse de l’impôt sur les sociétés et 39 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, ce taux normal était fixé à 26,5 % pour les exercices ouverts à compter du 1
-
-er janvier 2021, et à 27,5 % pour les redevables ayant un chiffre d’affaires égal ou supérieur à 250 millions d’euros ;
+- au taux normal de 25 % pour les exercices ouverts à compter du 1 er janvier 2022. Il est rappelé que, conformément à la trajectoire de baisse résultant des dispositions combinées des articles 84 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, 4 de la loi n° 2019-759 du 24 juillet 2019 portant création d’une taxe sur les services numériques et modification de la trajectoire de baisse de l’impôt sur les sociétés et 39 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, ce taux normal était fixé à 26,5 % pour les exercices ouverts à compter du 1 er janvier 2021, et à 27,5 % pour les redevables ayant un chiffre d’affaires égal ou supérieur à 250 millions d’euros ;
 
 - au taux réduit de 15 % pour une fraction des bénéfices sous réserve de respecter plusieurs conditions dont un plafond de chiffre d’affaires, qui fait partie intégrante de la norme, dans la mesure où elle prend ainsi en compte la capacité contributive particulière et les charges des plus petites entreprises.
 

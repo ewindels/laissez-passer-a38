@@ -2391,9 +2391,7 @@ Au moins deux FSPJ restent actifs sur la mission :
 
 Les publications récentes de la Cour des comptes et des institutions associées en lien avec les politiques publiques concernées par la NEB figurent ci-dessous.
 
-- Cour des comptes, Note thématique « Piloter et évaluer les dépenses fiscales », juillet 2023,
-
-disponible sur www.ccomptes.fr - Conseil des prélèvements obligatoires, Les différences d’imposition sur les bénéfices entre
+- Cour des comptes, Note thématique « Piloter et évaluer les dépenses fiscales », juillet 2023, disponible sur www.ccomptes.fr - Conseil des prélèvements obligatoires, Les différences d’imposition sur les bénéfices entre
 
 PME et grandes entreprises, juin 2023, disponible sur www.ccomptes.fr - Cour des comptes, Le suivi des recommandations des juridictions financières (p131 la
 

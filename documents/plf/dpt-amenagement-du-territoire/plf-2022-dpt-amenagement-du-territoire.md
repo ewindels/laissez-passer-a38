@@ -145,15 +145,15 @@ Le ministère de la Cohésion des territoires et des Relations avec les collecti
 
 ### La politique d’aménagement du territoire est construite autour de cinq principes fondamentaux :
 
-### • le principe de répartition : assurer la meilleure distribution possible des richesses sur le territoire ;
+- le principe de répartition : assurer la meilleure distribution possible des richesses sur le territoire ;
 
-### • le principe de création : instaurer, sur l’ensemble du territoire, les conditions et les mécanismes locaux qui favorisent le développement des activités et des emplois ;
+- le principe de création : instaurer, sur l’ensemble du territoire, les conditions et les mécanismes locaux qui favorisent le développement des activités et des emplois ;
 
-### • le principe de compensation : corriger les inégalités territoriales en soutenant les espaces en difficulté ;
+- le principe de compensation : corriger les inégalités territoriales en soutenant les espaces en difficulté ;
 
-### • le principe de protection : préserver les richesses environnementales et culturelles des atteintes potentielles ;
+- le principe de protection : préserver les richesses environnementales et culturelles des atteintes potentielles ;
 
-### • le principe de coopération : construire la politique d’aménagement du territoire avec l’ensemble des acteurs concernés.
+- le principe de coopération : construire la politique d’aménagement du territoire avec l’ensemble des acteurs concernés.
 
 ### Les axes stratégiques de la politique d’égalité et de cohésion des territoires
 
@@ -165,11 +165,11 @@ Ces deux orientations expriment la volonté de l’État d’harmoniser, dans un
 
 Chacun de ces programmes n’est pas entièrement consacré à la politique d’aménagement et de développement du territoire. Au sein de chaque programme, une analyse a été conduite pour identifier, parmi les objectifs et indicateurs de performance et les crédits inscrits sur les actions et sous-actions, les données directement concernées et à ce titre devant être intégrées au DPT, à partir des trois critères suivants :
 
-### • cofinancement d’une politique conduite par la DGCL et l’ANCT ;
+- cofinancement d’une politique conduite par la DGCL et l’ANCT ;
 
-### • mise en œuvre d’une politique discriminante entre les territoires selon leurs caractéristiques ;
+- mise en œuvre d’une politique discriminante entre les territoires selon leurs caractéristiques ;
 
-### • impact important sur la structuration des territoires en termes d’occupation de l’espace, de localisation des activités économiques et des populations, de mobilité, de préservation des paysages et des milieux naturels.
+- impact important sur la structuration des territoires en termes d’occupation de l’espace, de localisation des activités économiques et des populations, de mobilité, de préservation des paysages et des milieux naturels.
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 11 -->

@@ -553,9 +553,7 @@ Le dispositif génétique français a été remodelé par la loi d'orientation a
 
 - Recherche stratégique et prospective (400 000 €), dont les travaux sont définis par la Commission Nationale d'Amélioration de la Génétique par appel à projets, avec pour objectif le développement de la capacité d'innovation et de méthodologies nouvelles ;
 
-- Programme national (2010-2012) d’amélioration génétique pour la résistance à la tremblante classique du mouton
-
-(PNAGRT) : financement des tests effectués par les organismes de sélection et de leur interprétation. Ce programme est cofinancé sur fonds communautaires. Le coût du programme s’élève à 1 110 000 € par an, dont 1 M€ au titre des tests et 0,11 M€ au titre du personnel technique.
+- Programme national (2010-2012) d’amélioration génétique pour la résistance à la tremblante classique du mouton (PNAGRT) : financement des tests effectués par les organismes de sélection et de leur interprétation. Ce programme est cofinancé sur fonds communautaires. Le coût du programme s’élève à 1 110 000 € par an, dont 1 M€ au titre des tests et 0,11 M€ au titre du personnel technique.
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement et transfert en agriculture 29 -->
@@ -967,7 +965,7 @@ Le programme « Recherche et innovation en agriculture » est chargé de :
 
 A ce titre, les crédits de l’action 1 « Recherche appliquée et innovation » assurent le financement de :
 
-### ● Programmes pluriannuels de recherche et de développement agricole et rural des instituts techniques qualifiés: 41,317 M€ en AE et 41,317 M€ en CP
+- Programmes pluriannuels de recherche et de développement agricole et rural des instituts techniques qualifiés: 41,317 M€ en AE et 41,317 M€ en CP
 
 Ce mode de financement concerne les projets de recherche à moyen et long terme, développés par les instituts techniques et coordonnés par l'ACTA, dans le cadre de programmes pluriannuels.
 
@@ -992,7 +990,7 @@ Ces programmes répondent aux quatre orientations prioritaires du programme nati
 <!-- p. 46 -->
 <!-- entete-page: 46 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-### ● Projets portant sur des thématiques émergentes en accompagnement des programmes annuels des instituts : 1,500 M€ en AE et 1,500 M€ en CP
+- Projets portant sur des thématiques émergentes en accompagnement des programmes annuels des instituts : 1,500 M€ en AE et 1,500 M€ en CP
 
 En complément des programmes pluriannuels, le CAS DAR soutient des actions correspondant à des thématiques innovantes.
 
@@ -1002,7 +1000,7 @@ Ces thématiques peuvent être liées à :
 
 - La nécessité d'adapter rapidement les structures et les activités de production à une évolution technologique ou réglementaire.
 
-### ● Appels à projets : 12,330 M€ en AE et 12,330 M€ en CP
+### Appels à projets : 12,330 M€ en AE et 12,330 M€ en CP
 
 Les appels à projets portent sur les thèmes prioritaires définis par le ministre. L’objectif est de favoriser l'innovation en vue de répondre aux enjeux de performance et de compétitivité de l’agriculture, compatibles avec les principes de durabilité des pratiques agricoles confirmées lors du « Grenelle de l’environnement », ainsi qu’aux besoins alimentaires tant en qualité qu’en quantité. Ils privilégient la coordination entre acteurs de la recherche, du développement et de la formation. Ils se composent de quatre appels à projets spécifiques auxquels l’ensemble des organismes de développement agricole et rural, d'enseignement, et de recherche peuvent répondre :
 

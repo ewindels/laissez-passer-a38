@@ -340,16 +340,16 @@ Des incertitudes demeurent cependant, des dossiers à forte cote sont susceptibl
 
 De manière plus générale, les nouveaux dossiers pris en compte dans la construction du budget du programme sont ceux qui sont portés à la connaissance des entités en charge du dispositif d'indemnisation en année N au moment de la programmation budgétaire de l'année N+1. La détermination du montant des rentes est élaborée sur la base du nombre de crédits-rentiers vivants. Deux campagnes de certification de vie sont réalisées par l’ONAC chaque année. Il est enfin tenu compte de la revalorisation des rentes qui a lieu chaque année depuis le 1er janvier 2009.
 
-♦ La présentation du programme 169 montre l’importance des transferts financiers réalisés au profit de la population des anciens combattants et des invalides de guerre. La masse des sommes en jeu justifierait que figure dans les documents budgétaires la justification de fond de ces dispositifs.
+- La présentation du programme 169 montre l’importance des transferts financiers réalisés au profit de la population des anciens combattants et des invalides de guerre. La masse des sommes en jeu justifierait que figure dans les documents budgétaires la justification de fond de ces dispositifs.
 
-♦ La plupart des moyens de soutien et des rémunérations ont été transférés à l’ONACVG, au programme 212 - Soutien de la politique de la défense et au programme 178 - Soutien des force . Pour le programme 167, le reliquat d’ETPT, de crédits de rémunérations et de crédits de fonctionnement ainsi que les missions pourraient être transférés vers le programme 212.
+- La plupart des moyens de soutien et des rémunérations ont été transférés à l’ONACVG, au programme 212 - Soutien de la politique de la défense et au programme 178 - Soutien des force . Pour le programme 167, le reliquat d’ETPT, de crédits de rémunérations et de crédits de fonctionnement ainsi que les missions pourraient être transférés vers le programme 212.
 
-###### ♦ Les crédits affectés à la réparation des conséquences sanitaires des essais nucléaires français s’élèvent à 10 M€, ce qui n’est pas en cohérence avec le niveau des dépenses constatées. Il serait souhaitable que le ministère fasse figurer dans les documents budgétaires des informations sur les demandes formulées et instruites par ses services.
+- Les crédits affectés à la réparation des conséquences sanitaires des essais nucléaires français s’élèvent à 10 M€, ce qui n’est pas en cohérence avec le niveau des dépenses constatées. Il serait souhaitable que le ministère fasse figurer dans les documents budgétaires des informations sur les demandes formulées et instruites par ses services.
 
 <!-- p. 19 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 19 -->
 
-♦ Pour le programme 158, la pyramide des âges des bénéficiaires ne permet pas de prévoir une sortie massive du dispositif et aucune forclusion n’est annoncée. La stabilité du dispositif et les perspectives démographiques ne vont pas faire évoluer les montants budgétaires dans les années à venir.
+- Pour le programme 158, la pyramide des âges des bénéficiaires ne permet pas de prévoir une sortie massive du dispositif et aucune forclusion n’est annoncée. La stabilité du dispositif et les perspectives démographiques ne vont pas faire évoluer les montants budgétaires dans les années à venir.
 
 ### C - La gestion des crédits en cours d’exercice
 
@@ -372,27 +372,31 @@ Par ailleurs, la circulaire précitée a prévu, sur les autres titres, en compl
 
 Répartition de la réserve :
 
-Programme 167 - Liens entre la nation et son armée: ▪ sur le titre 2, la mise en réserve s'est élevée à 0,43 M€ en AE=CP ; ▪ sur hors titre 2, la mise en réserve (2,51 M€ en AE et 1,85 M€ en CP), a été portée principalement par le BOP DSN (74 % en AE et 64 % en CP).
+Programme 167 - Liens entre la nation et son armée:
 
-Programme 169 - Reconnaissance et réparation en faveur du monde combattant : ▪ sur le titre 2 : néant (le programme 169 n'est plus doté de titre 2 à compter de la dissolution de la direction des statuts, des pensions et de la réinsertion sociale) ; ▪ sur les autres titres, la mise en réserve (171,73 M€ en AE/CP), est portée presque exclusivement (99 % en AE/CP) par le BOP Réparation.
+- sur le titre 2, la mise en réserve s'est élevée à 0,43 M€ en AE=CP ;
+- sur hors titre 2, la mise en réserve (2,51 M€ en AE et 1,85 M€ en CP), a été portée principalement par le BOP DSN (74 % en AE et 64 % en CP).
+
+Programme 169 - Reconnaissance et réparation en faveur du monde combattant :
+
+- sur le titre 2 : néant (le programme 169 n'est plus doté de titre 2 à compter de la dissolution de la direction des statuts, des pensions et de la réinsertion sociale) ;
+- sur les autres titres, la mise en réserve (171,73 M€ en AE/CP), est portée presque exclusivement (99 % en AE/CP) par le BOP Réparation.
 
 Programme 158- Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale : la  mise ne réserve majorée était de 8,84 M€ en AE et 8,87 M€ en CP, imputée sur le HT2.
 
 Mesures en gestion : La loi de finances rectificative du 14 mars 2012 relatif au financement des priorités gouvernementales a annulé des crédits hors titre 2 mis en réserve à hauteur de 10,48 M€ en AE/CP :
 
-▪ - 0,48 M€ en AE/CP sur le programme 167, diminuant la réserve sur le hors titre 2 à 1,38 M€ ;
+- - 0,48 M€ en AE/CP sur le programme 167, diminuant la réserve sur le hors titre 2 à 1,38 M€ ;
 
-▪ - 10 M€ en AE/CP sur le programme 169, diminuant la réserve sur le
-
-hors titre 2 à 161,73 M€.
+- - 10 M€ en AE/CP sur le programme 169, diminuant la réserve sur le hors titre 2 à 161,73 M€.
 
 Levée de la réserve : Les crédits de titre 2 de la mission étant excédentaires, ils n'ont pas fait l'objet d'une levée de réserve. Les crédits des autres titres ont fait l'objet d'une levée de réserve par tamponnée n° 42 du 28 novembre 2012 selon les modalités suivantes :
 
-▪ programme 167 : levée complète du montant résiduel (-1,38 M€) ;
+- programme 167 : levée complète du montant résiduel (-1,38 M€) ;
 
-▪ programme 169 : levée partielle de la réserve (-135,33 M€) laissant subsister un solde de 26,40 M€ correspondant à l'excédent prévisionnel sur ce programme qui a été annulé par la LFR du 29 décembre 2012.
+- programme 169 : levée partielle de la réserve (-135,33 M€) laissant subsister un solde de 26,40 M€ correspondant à l'excédent prévisionnel sur ce programme qui a été annulé par la LFR du 29 décembre 2012.
 
-▪ Programme 158 : annulation de l’intégralité de la réserve à hauteur des montants gelés
+- Programme 158 : annulation de l’intégralité de la réserve à hauteur des montants gelés
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 21 -->
@@ -416,9 +420,9 @@ Les dépenses obligatoires de 2012 correspondent aux « dépenses pour lesquelle
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-♦ L’exécution ne révèle pas de difficultés particulières. Les divers programmes ne font pas l’objet de mesures de régulation d’importance ni d’ouverture de crédits supplémentaires en gestion. Le niveau d’exécution est élevé ce qui confirme une bonne prévision budgétaire.
+- L’exécution ne révèle pas de difficultés particulières. Les divers programmes ne font pas l’objet de mesures de régulation d’importance ni d’ouverture de crédits supplémentaires en gestion. Le niveau d’exécution est élevé ce qui confirme une bonne prévision budgétaire.
 
-♦ Pour le programme 158, la modification du rythme de versement des mensualités dues à l’ONACVG a conduit à une moindre consommation en fin de gestion (baisse de consommation de 8,33% par rapport aux dépenses 2011). Cette nouvelle pratique comptable, qui conduit à respecter la règle de séparation des exercices, doit être signalée. Il s’agit là de la mise en œuvre, par le SGG, l’ONACVG et la DB, de préconisations formulées par la Cour.
+- Pour le programme 158, la modification du rythme de versement des mensualités dues à l’ONACVG a conduit à une moindre consommation en fin de gestion (baisse de consommation de 8,33% par rapport aux dépenses 2011). Cette nouvelle pratique comptable, qui conduit à respecter la règle de séparation des exercices, doit être signalée. Il s’agit là de la mise en œuvre, par le SGG, l’ONACVG et la DB, de préconisations formulées par la Cour.
 
 ## II - Les grandes composantes de la dépense
 

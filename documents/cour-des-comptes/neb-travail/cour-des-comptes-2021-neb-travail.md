@@ -1209,9 +1209,7 @@ Source : DGEFP Note : les données 2021 ont été arrêtées au 15 janvier 2022 
 
 Ces nouveaux objectifs ont deux effets majeurs sur les profils des bénéficiaires :
 
-- Une diversification, avec une hausse majeure des jeunes
-
-(+ 11,5 points) et beaucoup plus limitée pour les résidents de QPV
+- Une diversification, avec une hausse majeure des jeunes (+ 11,5 points) et beaucoup plus limitée pour les résidents de QPV
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
@@ -1336,9 +1334,7 @@ Les dispositifs expérimentaux connaissent des sous-exécutions très inégales 
 
 - les CDD Tremplin sur 2021 ont augmenté de plus de 50 % par rapport à 2020 et 26 M€ ont été conventionnés, soit 88 % de l’enveloppe disponible, mais les montants effectivement versés sont bien plus limités (10 M€ à ce titre figurent encore dans les comptes de l’ASP) ;
 
-- l’expérimentation d’entreprises adaptées de travail temporaire
-
-(EATT) ne trouve pas non plus son public, finançant 84 ETP en moyenne mensuelle, très en-deçà de la cible des 900 ETP annoncés ; si 34 % des crédits disponibles ont été conventionnés, seuls 8 % avaient été effectivement versés à fin octobre 2021.
+- l’expérimentation d’entreprises adaptées de travail temporaire (EATT) ne trouve pas non plus son public, finançant 84 ETP en moyenne mensuelle, très en-deçà de la cible des 900 ETP annoncés ; si 34 % des crédits disponibles ont été conventionnés, seuls 8 % avaient été effectivement versés à fin octobre 2021.
 
 L’enveloppe totale du fonds d’accompagnement à la transformation des entreprises adaptées (Fatea) 2021, initialement de 12,7 M€, a été relevée à 20,8 M€ à la fin de l’année 2021. L’instruction des dossiers de l’appel à projets annuel ayant été finalisée fin décembre 2021, le bilan n’est pas connu.
 
@@ -1882,9 +1878,7 @@ Les dépenses fiscales concernent majoritairement le secteur des services à la 
 
 - l’exonération de TVA pour les services rendus aux personnes physiques par les associations agréées en application de l’article L. 7232-1 du code du travail (610 M€) ;
 
-- le taux réduit de TVA pour certains services d’aide à la personne
-
-(129 M€) ;
+- le taux réduit de TVA pour certains services d’aide à la personne (129 M€) ;
 
 Jusqu’en 2017, l’objectif indiqué pour ces différents dispositifs était de « développer les emplois de service à la personne ». Toutefois, les documents budgétaires ne fournissent aucune indication quant au nombre d’emplois concernés, ni a fortiori quant à la performance du dispositif en termes de sauvegarde ou de création d’emplois. Les autres objectifs éventuellement poursuivis par le dispositif (faciliter la garde des jeunes enfants, répondre aux besoins des personnes vulnérables, etc.) – et qui pourraient justifier un rattachement au moins subsidiaire à d’autres programmes – ne sont pas davantage évalués.
 
@@ -1895,9 +1889,7 @@ S’y ajoutent plusieurs dispositifs en faveur du développement de l’alternan
 
 - l’exonération du salaire des apprentis et des gratifications versées aux stagiaires (540 M€) ;
 
-- le crédit d’IS ou d’IR au titre de la formation des chefs d’entreprise
-
-(52 M€).
+- le crédit d’IS ou d’IR au titre de la formation des chefs d’entreprise (52 M€).
 
 ###### B. Le programme 102
 
@@ -2541,9 +2533,7 @@ MISSION TRAVAIL ET EMPLOI 119
 
 pour répondre à ceux de la DGEFP ;
 
-- la DGEFP ne dispose pas de la tutelle des OSS qui collectent les données primaires relatives aux cotisations et réalisent les prévisions, si bien qu’il lui est difficile d’obtenir des données et de
-
-développer ses propres modèles.
+- la DGEFP ne dispose pas de la tutelle des OSS qui collectent les données primaires relatives aux cotisations et réalisent les prévisions, si bien qu’il lui est difficile d’obtenir des données et de développer ses propres modèles.
 
 Depuis 2018 de nombreuses actions ont été initiées par la DGEFP pour fiabiliser les estimations de compensation d’exonération de charges sociales, en lien avec les organismes de sécurité sociale.
 

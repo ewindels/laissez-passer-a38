@@ -1386,8 +1386,6 @@ Benedetta Liberatore, Head of Digital Service Directorate at AGCOM
 
 ###### Directorate
 
-###### –
-
 ###### Benedetta Liberatore.
 
 <!-- p. 52 -->
@@ -1573,7 +1571,7 @@ Updated to 31 October 2024
 
 ##### PIRACY SHIELD
 
-▪ December 2022 - Agcom launched a public consultation on the amendments to the Regulation aimed at offering a toolbox to combat the illegal streaming of live events, in particular sports events
+- December 2022 - Agcom launched a public consultation on the amendments to the Regulation aimed at offering a toolbox to combat the illegal streaming of live events, in particular sports events
 
 ###### § July 2023 - Agcom approved the amendments to the Regulation (Resolution No. 189/23/CONS)
 
@@ -1633,9 +1631,9 @@ subsequent violations of the same kind. This new provision, in the future, after
 
 ▪The law requires the providers to execute the blocking order within 30 minutes
 
-###### ▪According to law n. 93/2023, the orders are addressed to the information society service providers involved in any capacity in the accessibility of the website or illegal services and also to the search engines
+###### According to law n. 93/2023, the orders are addressed to the information society service providers involved in any capacity in the accessibility of the website or illegal services and also to the search engines
 
-▪ The law also requires to implement a machine-to-machine platform in order to submit complaints and allow the ISP to comply the order
+- The law also requires to implement a machine-to-machine platform in order to submit complaints and allow the ISP to comply the order
 
 <!-- p. 67 -->
 
@@ -1653,13 +1651,13 @@ rightsholders at a very early stage of the transmission of the live event, (when
 
 ISPs further complaints related to other infringements of live events of the same nature through a machine-to-machine platform (Piracy Shield).
 
-###### ▪The rightholder must upload a forensic proof
+###### The rightholder must upload a forensic proof
 
 ▪The Regulation (art. 9-bis) provides that the block affects the telematic
 
 addresses unequivocally intended for the broadcasting of unlawful contents
 
-###### ▪The ISPs have 30 minutes to comply
+###### The ISPs have 30 minutes to comply
 
 <!-- p. 68 -->
 
@@ -1683,11 +1681,11 @@ addresses unequivocally intended for the broadcasting of unlawful contents
 
 ##### Shield"
 
-▪ On 7 September 2023 Agcom established a Technical Table - in collaboration with the National Cybersecurity Agency - to discuss the technical implementation with the ISPs and the rightsholders in order to share the best rules for a coordinated and efficient application of the live blocking
+- On 7 September 2023 Agcom established a Technical Table - in collaboration with the National Cybersecurity Agency - to discuss the technical implementation with the ISPs and the rightsholders in order to share the best rules for a coordinated and efficient application of the live blocking
 
-▪ Following the work of the Technical Table, with Resolution No. 321/23/CONS, AGCOM defined the technical and operational requirements for the unique automated platform
+- Following the work of the Technical Table, with Resolution No. 321/23/CONS, AGCOM defined the technical and operational requirements for the unique automated platform
 
-▪ The machine-to-machine platform "Piracy Shield" is in charge of Agcom and it was put online on 1st February 2024.
+- The machine-to-machine platform "Piracy Shield" is in charge of Agcom and it was put online on 1st February 2024.
 
 <!-- p. 70 -->
 
@@ -1697,7 +1695,9 @@ addresses unequivocally intended for the broadcasting of unlawful contents
 
 ##### portal
 
-▪ Agcom provided an accreditation portal ▪ All the companies involved must be accredited by indicating all the data of the company and of a technical contact person ▪ After the accreditation phase, each company receive the personal credentials to access the platform “Piracy Shield”
+- Agcom provided an accreditation portal
+- All the companies involved must be accredited by indicating all the data of the company and of a technical contact person
+- After the accreditation phase, each company receive the personal credentials to access the platform “Piracy Shield”
 
 <!-- p. 71 -->
 
@@ -1747,13 +1747,13 @@ In October 2024 the anti-piracy law has been amended pursuant to the so-called O
 
 ##### of activities
 
-▪ Portal accreditation 5 rightsholders 325 ISPs
+- Portal accreditation 5 rightsholders 325 ISPs
 
 ▪Precautionary proceeding
 
 Agcom adopted 21 precautionary measures
 
-▪ FQDN/IP blocked through Piracy Shield FQDN: more than 26.000
+- FQDN/IP blocked through Piracy Shield FQDN: more than 26.000
 
 IP: more than 7.000
 

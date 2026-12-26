@@ -5517,7 +5517,7 @@ Pour protéger la ressource, la directive cadre sur l'eau (DCE) a fixé un objec
 
 La gestion intégrée de la ressource en eau est organisée en premier lieu par l'intervention des opérateurs du programme (les agences de l’eau en métropole, les offices de l’eau en outre-mer ainsi que l’office national de l'eau et des milieux aquatiques – ONEMA). Les agences et les offices de l'eau  :
 
-– assurent la perception de redevances pour le financement de projets selon les principes de « pollueur payeur » et « l’eau paye l’eau », – procèdent à la bancarisation et à la mise à disposition de certaines données, – participent à la planification en liaison avec les directions régionales de l’environnement, de l’aménagement et du logement (DREAL) compétentes sur les bassins hydrographiques, – sont chargées d’aider les collectivités territoriales à appliquer la directive «eaux résiduaires urbaines» (DERU), notamment pour le maintien du niveau d’efficacité des systèmes d’assainissement pour le temps sec et l’amélioration des performances en matière de gestion et de traitement des eaux collectées par temps de pluie pour les années à venir. L'ONEMA développe les savoirs sur l’eau et les milieux aquatiques (orientation des programmes de recherche), informe sur l'état des ressources, des milieux aquatiques et leurs usages, acquiert des données de terrain et assure des missions de contrôle des usages de l'eau en collaborant avec les services de l’État en département.
+- assurent la perception de redevances pour le financement de projets selon les principes de « pollueur payeur » et « l’eau paye l’eau », – procèdent à la bancarisation et à la mise à disposition de certaines données, – participent à la planification en liaison avec les directions régionales de l’environnement, de l’aménagement et du logement (DREAL) compétentes sur les bassins hydrographiques, – sont chargées d’aider les collectivités territoriales à appliquer la directive «eaux résiduaires urbaines» (DERU), notamment pour le maintien du niveau d’efficacité des systèmes d’assainissement pour le temps sec et l’amélioration des performances en matière de gestion et de traitement des eaux collectées par temps de pluie pour les années à venir. L'ONEMA développe les savoirs sur l’eau et les milieux aquatiques (orientation des programmes de recherche), informe sur l'état des ressources, des milieux aquatiques et leurs usages, acquiert des données de terrain et assure des missions de contrôle des usages de l'eau en collaborant avec les services de l’État en département.
 
 Pour maintenir ou restaurer le bon état des eaux, atteindre les objectifs des directives sectorielles (ex : Nitrates), une police de l’environnement avec des prérogatives adaptées et des compétences techniques reconnues est nécessaire. Celle-ci s’appuie sur des outils de police administrative et de police judiciaire en application de l'ordonnance n° 2012-34 du 11 janvier 2012 portant simplification, réforme et harmonisation des dispositions de police administrative et de police judiciaire du code de l'environnement.
 
@@ -5899,7 +5899,15 @@ Son objectif est de renforcer les stratégies de préservation et de valorisatio
 
 Elle se décline selon les neuf grandes thématiques suivantes, socle d’élaboration d’une future stratégie nationale :
 
-✔ développer des territoires durables et résilients ; ✔ s’engager dans l’économie circulaire et sobre en carbone ; ✔ inventer de nouveaux modèles économiques et financiers ; ✔ orienter la production de connaissances, la recherche et l’innovation vers la transition écologique ; ✔ éduquer, former et sensibiliser à la transition écologique, ainsi qu’à la préservation des patrimoines et paysages culturels et naturels ; ✔ accompagner la mutation écologique des activités économiques ; ✔ protéger les populations, atténuer les impacts et accompagner la transformation des modes de vie ; ✔ mobiliser les acteurs à toutes les échelles ; ✔ promouvoir le développement durable au niveau communautaire et international.
+- développer des territoires durables et résilients ;
+- s’engager dans l’économie circulaire et sobre en carbone ;
+- inventer de nouveaux modèles économiques et financiers ;
+- orienter la production de connaissances, la recherche et l’innovation vers la transition écologique ;
+- éduquer, former et sensibiliser à la transition écologique, ainsi qu’à la préservation des patrimoines et paysages culturels et naturels ;
+- accompagner la mutation écologique des activités économiques ;
+- protéger les populations, atténuer les impacts et accompagner la transformation des modes de vie ;
+- mobiliser les acteurs à toutes les échelles ;
+- promouvoir le développement durable au niveau communautaire et international.
 
 Par ailleurs, la dimension patrimoniale est aussi prise en compte pour aborder la nouvelle génération de contrats. La préservation d’un patrimoine très riche (ressources naturelles, paysagères, culturelles) et sa valorisation constituent un enjeu majeur en termes d’aménagement durable et d'adaptation aux changements climatiques. La recherche de la qualité architecturale, urbaine et paysagère y contribue fortement.
 
@@ -5911,7 +5919,9 @@ En termes économique et financier, le montant des crédits actualisés, retenu 
 
 Ces crédits sont destinés à engager des projets visant notamment à :
 
-✔ mieux accompagner les parcs naturels régionaux ou nationaux dans leurs actions de préservation et de restauration des milieux naturels ; ✔ engager des actions de préservation et de reconquête de la biodiversité (espèces, milieux, connaissance) ; ✔ assurer un développement territorial intégré.
+- mieux accompagner les parcs naturels régionaux ou nationaux dans leurs actions de préservation et de restauration des milieux naturels ;
+- engager des actions de préservation et de reconquête de la biodiversité (espèces, milieux, connaissance) ;
+- assurer un développement territorial intégré.
 
 ### SUBVENTIONS AUX OPÉRATEURS
 
@@ -6254,7 +6264,9 @@ Au titre de la politique de préservation de la biodiversité, cette action vise
 
 Trois leviers d’actions sont privilégiés :
 
-✔ développer et renforcerles missions d’animation et de pilotage des opérateurs par la mise en œuvre des contrats d’objectifs ainsi que la création et la diffusion d’outils et de procédures ; ✔ développer des systèmes d’informations environnementaux en renforçant la connaissance du patrimoine naturel et de son évolution. La mise en œuvre du système d’information sur la nature et les paysages (SINP), tel qu’identifié dans la SNB, et la poursuite des inventaires et de la cartographie naturalistes s’inscrivent dans cette perspective ; ✔ perfectionnerles processus partenariaux aptes à produire des consensus et à intégrer la préservation de la biodiversité dans les politiques publiques. De tels processus assurent la mise en œuvre de la SNB et permettent de mobiliser davantage les partenaires, y compris les collectivités territoriales et les entreprises privées.
+- développer et renforcerles missions d’animation et de pilotage des opérateurs par la mise en œuvre des contrats d’objectifs ainsi que la création et la diffusion d’outils et de procédures ;
+- développer des systèmes d’informations environnementaux en renforçant la connaissance du patrimoine naturel et de son évolution. La mise en œuvre du système d’information sur la nature et les paysages (SINP), tel qu’identifié dans la SNB, et la poursuite des inventaires et de la cartographie naturalistes s’inscrivent dans cette perspective ;
+- perfectionnerles processus partenariaux aptes à produire des consensus et à intégrer la préservation de la biodiversité dans les politiques publiques. De tels processus assurent la mise en œuvre de la SNB et permettent de mobiliser davantage les partenaires, y compris les collectivités territoriales et les entreprises privées.
 
 Les politiques de l’eau et de la biodiversité disposent d’un outil commun avec la mise en place d’un pilotage unifié des polices de l’eau et de la nature, sous l’autorité des préfets de département, grâce au rapprochement des services de l’État et des établissements publics dont les missions comprennent la recherche et la constatation des infractions (Office National de la Chasse et de la Faune Sauvage - ONCFS, Office National de l’Eau et des Milieux Aquatiques - ONEMA, Parcs nationaux, Office National des Forêts - ONF, etc.).
 
@@ -6310,12 +6322,13 @@ La politique de la biodiversité est également largement portée par les opéra
 
 Les actions conduites renvoient en grande partie :
 
-✔ aux obligations internationales de la France aux termes des conventions internationales de protection d’espèces marines ;
+- aux obligations internationales de la France aux termes des conventions internationales de protection d’espèces marines ;
 
 <!-- p. 198 -->
 <!-- entete-page: 198 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-✔ à la réglementation communautaire (directive cadre sur l’eau – DCE, directive cadre stratégie milieu marin – DCSMM, directive habitat-faune-flore – DHFF) ; ✔ à la convention relative à la lutte contre les pollutions marines accidentelles.
+- à la réglementation communautaire (directive cadre sur l’eau – DCE, directive cadre stratégie milieu marin – DCSMM, directive habitat-faune-flore – DHFF) ;
+- à la convention relative à la lutte contre les pollutions marines accidentelles.
 
 Les crédits programmés dans le cadre du triennal sont en hausse en particulier du fait des engagements pris au niveau européen (DCSMM et DHFF) mais également du fait d’engagements de niveau national issus notamment de la table-ronde « biodiversité marine, mers et océans » de la conférence environnementale 2013.
 
@@ -6391,7 +6404,9 @@ Par ailleurs, l’État apportera également son soutien aux partenaires associa
 <!-- p. 200 -->
 <!-- entete-page: 200 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-✔ Rivages de France, qui regroupe les gestionnaires de terrains du Conservatoire de l’espace littoral et des rivages lacustres (CELRL) ; ✔ l’Association nationale des élus du littoral (ANEL), acteur majeur de la stratégie nationale pour la mer et le littoral ; ✔ et enfin EUCC – France, le Réseau Européen des Littoraux, association qui a pour objet de promouvoir une gestion intégrée des espaces côtiers en rapprochant élus, scientifiques, experts, gestionnaires, praticiens et représentants de la société civile.
+- Rivages de France, qui regroupe les gestionnaires de terrains du Conservatoire de l’espace littoral et des rivages lacustres (CELRL) ;
+- l’Association nationale des élus du littoral (ANEL), acteur majeur de la stratégie nationale pour la mer et le littoral ;
+- et enfin EUCC – France, le Réseau Européen des Littoraux, association qui a pour objet de promouvoir une gestion intégrée des espaces côtiers en rapprochant élus, scientifiques, experts, gestionnaires, praticiens et représentants de la société civile.
 
 <!-- tableau id=p200-t269 pages=200 -->
 d) Études et connaissances sur les milieux marins
@@ -6510,9 +6525,10 @@ c) Le soutien à la politique de l’eau
 
 Cette mesure est constituée :
 
-✔ des dépenses relatives à l’application des directives européennes relatives à la politique de l’eau (principalement la DCE : concertation nationale, synthèse nationale des SDAGE et des programmes de mesure, les PDM, suivi de l’élaboration puis de la mise en œuvre des nouveaux SDAGE et PDM), y compris la mise en œuvre de la DCE en outre-mer (fonctionnement des comités de bassin et élaboration des SDAGE en outre-mer) et l’appui à la publication des SAGE ; ✔ des dépenses d’animation et de concertation dans le domaine de l’eau et des milieux aquatiques, lesquelles portent également sur le fonctionnement du comité national de l’eau (CNE) ; ✔ des aides accordées à différentes associations de niveau national : FNE, AFEPTB (Association française des établissements publics territoriaux de bassin) ; ✔ du financement d’actions internationales. Les conventions internationales dans le domaine de
-
-l’eau (notamment les conventions de fleuves transfrontaliers) ainsi que les partenariats liés dans le cadre du Forum mondial de l’eau engagent la France à la mise en œuvre d’actions de coopération. Le soutien apporté vise aussi les participations obligatoires des DREAL aux commissions internationales comme la Commission internationale pour la protection des eaux du lac Léman contre la pollution (CIPEL) ou la Commission internationale de l’Escaut (CIE) et aux commissions « fleuves frontaliers » (Rhin, Moselle-Sarre et Meuse).
+- des dépenses relatives à l’application des directives européennes relatives à la politique de l’eau (principalement la DCE : concertation nationale, synthèse nationale des SDAGE et des programmes de mesure, les PDM, suivi de l’élaboration puis de la mise en œuvre des nouveaux SDAGE et PDM), y compris la mise en œuvre de la DCE en outre-mer (fonctionnement des comités de bassin et élaboration des SDAGE en outre-mer) et l’appui à la publication des SAGE ;
+- des dépenses d’animation et de concertation dans le domaine de l’eau et des milieux aquatiques, lesquelles portent également sur le fonctionnement du comité national de l’eau (CNE) ;
+- des aides accordées à différentes associations de niveau national : FNE, AFEPTB (Association française des établissements publics territoriaux de bassin) ;
+- du financement d’actions internationales. Les conventions internationales dans le domaine de l’eau (notamment les conventions de fleuves transfrontaliers) ainsi que les partenariats liés dans le cadre du Forum mondial de l’eau engagent la France à la mise en œuvre d’actions de coopération. Le soutien apporté vise aussi les participations obligatoires des DREAL aux commissions internationales comme la Commission internationale pour la protection des eaux du lac Léman contre la pollution (CIPEL) ou la Commission internationale de l’Escaut (CIE) et aux commissions « fleuves frontaliers » (Rhin, Moselle-Sarre et Meuse).
 
 <!-- tableau id=p203-t372 pages=203 -->
 d) Le domaine public fluvial non navigable
@@ -6534,12 +6550,13 @@ Le seul moyen de rétablir la continuité écologique consiste donc à supprimer
 
 La réalisation de ce programme de restauration, amorcée en 2012, conduira à ouvrir ou poursuivre en 2016, les principaux chantiers suivants :
 
-✔ l’effacement des barrages de Vézins et de la Roche qui boit sur le cours de la rivière Sélune dans la Manche. Le financement prévu pour 2016, provenant de l’Agence de l’eau Seine-Normandie (AESN) est de 12 M€ en CP ;
+- l’effacement des barrages de Vézins et de la Roche qui boit sur le cours de la rivière Sélune dans la Manche. Le financement prévu pour 2016, provenant de l’Agence de l’eau Seine-Normandie (AESN) est de 12 M€ en CP ;
 
 <!-- p. 204 -->
 <!-- entete-page: 204 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-✔ la restauration écologique du DPF non navigable Eure Aval entre Martot et Louviers dans le département de l’Eure (27). Pour ce chantier la participation financière de l’AESN est de 5 M€ en AE et 3,30 M€ en CP ; ✔ d’autres opérations, prévues pour un montant total de 1,30 M€ (AE=CP), financées par les agences de l’eau Adour-Garonne, Loire-Bretagne et Rhône-Méditérranée-Corse.
+- la restauration écologique du DPF non navigable Eure Aval entre Martot et Louviers dans le département de l’Eure (27). Pour ce chantier la participation financière de l’AESN est de 5 M€ en AE et 3,30 M€ en CP ;
+- d’autres opérations, prévues pour un montant total de 1,30 M€ (AE=CP), financées par les agences de l’eau Adour-Garonne, Loire-Bretagne et Rhône-Méditérranée-Corse.
 
 <!-- tableau id=p204-t218 pages=204 -->
 Au total, la participation des agences de l’eau aux mesures de restauration de la continuité écologique des cours d’eau est programmée à hauteur de 6,30 M€ en AE et de 16,60 M€ en CP, répartie ainsi :
@@ -8437,9 +8454,7 @@ Ces crédits sont consacrés au développement des usages de l’information gé
 
 - l’urbanisation des infrastructures de données géographiques: il s’agit d’études et de développements visant l’urbanisation des plate-formes régionales, de l’outil interministériel Géo-IDE et du Géoportail de l’IGN. Ces opérations correspondent à un besoin de 15 000 € en AE = CP en 2016 ;
 
-- le financement du fonctionnement du secrétariat permanent du Conseil national de l’information géographique
-
-(CNIG), pour un montant de 4 000 € en AE = CP en 2016. Il est chargé d'éclairer le Gouvernement dans le domaine de l'information géographique, notamment pour ce qui concerne la coordination des contributions de tous les acteurs concernés et l’amélioration des interfaces entre eux, en tenant compte des besoins qu’ils expriment et en particulier des besoins des utilisateurs de l'information géographique ;
+- le financement du fonctionnement du secrétariat permanent du Conseil national de l’information géographique (CNIG), pour un montant de 4 000 € en AE = CP en 2016. Il est chargé d'éclairer le Gouvernement dans le domaine de l'information géographique, notamment pour ce qui concerne la coordination des contributions de tous les acteurs concernés et l’amélioration des interfaces entre eux, en tenant compte des besoins qu’ils expriment et en particulier des besoins des utilisateurs de l'information géographique ;
 
 - le pilotage du Géocatalogue, partie du Géoportail national mise en œuvre par le Bureau de recherches géologiques et minières (BRGM), permettant de cataloguer les métadonnées et donc de rechercher les informations géographiques sur Internet grâce à un moteur de recherche, conformément aux obligations de la directive européenne Inspire. Cette action concerne notamment la maintenance corrective et évolutive du Géocatalogue et de l’outil Géosource (logiciel de catalogage, version française du produit libre international Geonetwork). Elle fait l’objet d’une convention entre le ministère et le BRGM, par laquelle le ministère s’engage à financer la prestation réalisée par le BRGM à hauteur de 374 000 € en AE = CP.
 
@@ -8819,7 +8834,11 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 Afin de limiter l’exposition des personnes, des biens et de l’environnement aux risques et aux nuisances liés aux activités humaines, le MEDDE dispose de plusieurs moyens d’action dont les principaux sont :
 
-– l’encadrement réglementaire du fonctionnement des installations à travers l’instruction des demandes d’autorisation, d’extension ou de modification d’installations classées ainsi que l’application des réglementations sur les équipements sous pression, les canalisations de transport ; – l’instruction d’études d’impact, de dangers ou technico-économiques ; – l’instruction de plaintes ; – les contrôles (mesures des niveaux de bruit, des rejets des installations, visites d’inspections des installations classées annoncées ou inopinées, contrôle des équipements sous pression et des canalisations en service, contrôle de l’application du droit du travail dans les industries extractives) ; – les actions de communication pour la diffusion de bonnes pratiques ou l’information des entreprises et des populations. La notion de « sécurité industrielle » est directement corrélée aux risques technologiques dus aux matériels et installations réglementés. À travers les réglementations afférentes, le MEDDE dispose des moyens d’action pour prévenir et limiter l’exposition à ces risques afin d’assurer un haut niveau de protection des personnes, des biens et de l’environnement.
+- l’encadrement réglementaire du fonctionnement des installations à travers l’instruction des demandes d’autorisation, d’extension ou de modification d’installations classées ainsi que l’application des réglementations sur les équipements sous pression, les canalisations de transport ;
+- l’instruction d’études d’impact, de dangers ou technico-économiques ;
+- l’instruction de plaintes ;
+- les contrôles (mesures des niveaux de bruit, des rejets des installations, visites d’inspections des installations classées annoncées ou inopinées, contrôle des équipements sous pression et des canalisations en service, contrôle de l’application du droit du travail dans les industries extractives) ;
+- les actions de communication pour la diffusion de bonnes pratiques ou l’information des entreprises et des populations. La notion de « sécurité industrielle » est directement corrélée aux risques technologiques dus aux matériels et installations réglementés. À travers les réglementations afférentes, le MEDDE dispose des moyens d’action pour prévenir et limiter l’exposition à ces risques afin d’assurer un haut niveau de protection des personnes, des biens et de l’environnement.
 
 ### INDICATEUR 1.1 Nombre total pondéré de contrôles des installations classées sur effectif de l'inspection (en ETPT)
 
@@ -8893,7 +8912,8 @@ Le MEDDE évalue en amont la dangerosité et l’impact des substances et produi
 
 Outre les moyens d’actions déjà évoqués plus haut s’agissant des installations de traitement, afin de limiter l’exposition des personnes, des biens et de l’environnement aux risques et aux nuisances liés aux produits et déchets, le MEDDE dispose de plusieurs moyens d’action, parmi lesquels :
 
-– l’instruction d’autorisation de mise sur le marché des produits biocides ; – la création de filières de traitement de produits en fin de vie.
+- l’instruction d’autorisation de mise sur le marché des produits biocides ;
+- la création de filières de traitement de produits en fin de vie.
 
 ### INDICATEUR 2.1 Efficacité du fonds déchets
 
@@ -8991,16 +9011,19 @@ L’ASN a effectué en 2014 un total de 2 170 inspections : 886 inspections dans
 
 Ces inspections peuvent prendre différentes formes :
 
-– les inspections courantes ; – les inspections renforcées, sur des thèmes présentant des difficultés techniques particulières et normalement pilotées par des inspecteurs confirmés ;
+- les inspections courantes ;
+- les inspections renforcées, sur des thèmes présentant des difficultés techniques particulières et normalement pilotées par des inspecteurs confirmés ;
 
 <!-- p. 275 -->
 <!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 275 -->
 
-– les inspections avec prélèvements et mesures, qui permettent d’assurer, sur les rejets, un contrôle par échantillonnage indépendant de l’exploitant ; – les inspections réactives, menées à la suite d’un incident ou d’un événement particulièrement significatif.
+- les inspections avec prélèvements et mesures, qui permettent d’assurer, sur les rejets, un contrôle par échantillonnage indépendant de l’exploitant ;
+- les inspections réactives, menées à la suite d’un incident ou d’un événement particulièrement significatif.
 
 Pour les installations nucléaires de base (INB), elles peuvent également prendre la forme :
 
-– d’inspections de revue qui se déroulent sur plusieurs jours en mobilisant toute une équipe d’inspecteurs et ayant pour tâche de procéder à des examens approfondis sur des sujets préalablement identifiés ; – d’inspections de chantier qui permettent d’assurer une présence importante de l’ASN sur les sites à l’occasion des arrêts de tranche des réacteurs à eau sous pression (REP), voire d’autres travaux, notamment en phase de démantèlement. Par ses actions de réglementation, d'autorisation et d'inspection, l'ASN contribue à prévenir et limiter les risques et les nuisances dus aux activités nucléaires.
+- d’inspections de revue qui se déroulent sur plusieurs jours en mobilisant toute une équipe d’inspecteurs et ayant pour tâche de procéder à des examens approfondis sur des sujets préalablement identifiés ;
+- d’inspections de chantier qui permettent d’assurer une présence importante de l’ASN sur les sites à l’occasion des arrêts de tranche des réacteurs à eau sous pression (REP), voire d’autres travaux, notamment en phase de démantèlement. Par ses actions de réglementation, d'autorisation et d'inspection, l'ASN contribue à prévenir et limiter les risques et les nuisances dus aux activités nucléaires.
 
 La plupart des demandes d’autorisations déposées par les exploitants nécessite un examen technique préalable à la décision de l’ASN. Cet examen, fondé pour partie sur des critères objectifs, pour partie sur des jugements d’experts, peut durer de quelques heures à plusieurs années selon la complexité des sujets, les incertitudes et les débats qu’ils soulèvent. L’ASN s’attache à rendre ses décisions dans des délais prédictibles pour les exploitants.
 
@@ -9124,7 +9147,8 @@ L’ASN développera ses actions d’information à l’égard du grand public a
 
 Le programme vise à assurer l’arrêt de l’exploitation minière dans les meilleures conditions possibles au regard notamment de deux critères :
 
-– les besoins de sécurité des personnes et des biens exprimés par les citoyens et les collectivités territoriales ; – la maîtrise des coûts et des délais de réalisation.
+- les besoins de sécurité des personnes et des biens exprimés par les citoyens et les collectivités territoriales ;
+- la maîtrise des coûts et des délais de réalisation.
 
 Pour faire face aux risques présentés par les anciennes exploitations minières et protéger les populations, l’État a décidé de mettre en place une politique d’anticipation et de prévention.
 
@@ -11433,7 +11457,7 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 ### Action 1 « prévention des risques technologiques et des pollutions » :
 
-– « Installations classées » et « risques chroniques » :
+- « Installations classées » et « risques chroniques » :
 
 - surveillance et métrologie des polluants dans les environnements ouverts et intérieurs, y compris sur les matériaux de taille nanométrique ; modélisation des expositions dues aux transferts environnementaux (Modul'ERS) ; prévision d’épisodes de pollution de l’air (Prev’air) ; biodisponibilité pour l’homme et biomonitoring des espèces ; amélioration des outils et procédures d’analyse et de détection des polluants ; interopérabilité des données spatialisées (INS : Inventaire National Spatialisé), des émissions de polluants industriels (ICPE) et autres (naturels et anthropiques) ; inégalités environnementales et plans nationaux santé-environnement (PNSE) successifs, expérimentations pilotes, notamment pour la mise en œuvre des directives ;
 
@@ -11443,7 +11467,7 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 - cellule d’aide aux situations d’urgence (CASU) ; poursuite de l’adaptation et de la mise en œuvre de la politique de prévention des risques technologiques : amélioration de l’appui à la gestion de situations accidentelles locales.
 
-– « Sécurité industrielle » :
+- « Sécurité industrielle » :
 
 - études pour adapter la réglementation de l'hygiène et de la sécurité au travail dans les industries extractives ; analyse et gestion des risques liés à la présence d’anciennes exploitations minières ; risque professionnel sur les poussières de carrières ; études de sécurité industrielle sur les stockages souterrains (hydrocarbures, CO2, déchets) en phase d’exploitation et après abandon, veille technologique sur les risques liés aux hydrocarbures non conventionnels,
 
@@ -11451,7 +11475,7 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 - accompagnement des technologies émergentes de stockage de l’énergie tant à des fins de mobilité (batteries et piles à combustible pour véhicules) que stationnaire (super-capacités, stockage souterrain d’air comprimé ou d’hydrogène, STEP…) et tout au long du cycle de vie, y compris recyclage.
 
-– « substances et produits chimiques » :
+- « substances et produits chimiques » :
 
 <!-- p. 334 -->
 <!-- entete-page: 334 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2016 -->
@@ -11462,11 +11486,11 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 ### Action 10 « prévention des risques naturels et hydrauliques » :
 
-– « travaux de prévention des risques naturels » : travaux d’évaluation et de maîtrise des risques naturels liés aux mouvements de terrain et aux anciennes exploitations des ressources du sous-sol (mouvements de terrain, gaz, eau) ; appui au pilotage du Plan National Cavités (pilotage du groupe R&D inter-établissements, organisation de journées de sensibilisation) ;
+- « travaux de prévention des risques naturels » : travaux d’évaluation et de maîtrise des risques naturels liés aux mouvements de terrain et aux anciennes exploitations des ressources du sous-sol (mouvements de terrain, gaz, eau) ; appui au pilotage du Plan National Cavités (pilotage du groupe R&D inter-établissements, organisation de journées de sensibilisation) ;
 
-– appui technique au service technique de l’énergie électrique, des grands barrages et de l’hydraulique ( ouvrages hydrauliques, conduites forcées…) ;
+- appui technique au service technique de l’énergie électrique, des grands barrages et de l’hydraulique ( ouvrages hydrauliques, conduites forcées…) ;
 
-– appui technique au service central d'hydrométéorologie et d'appui à la prévention des inondations (SCHAPI).
+- appui technique au service central d'hydrométéorologie et d'appui à la prévention des inondations (SCHAPI).
 
 ### P 174 « ÉNERGIE ET APRÈS-MINES »
 
@@ -11476,15 +11500,15 @@ Les activités du LCSQA sur la qualité de l’air sont financées par ce progra
 
 Le contrat d’objectifs 2011-2015 de l’INERIS décline l’activité de recherche suivant les cinq objectifs suivants :
 
-– viser l’excellence scientifique de la recherche appliquée ;
+- viser l’excellence scientifique de la recherche appliquée ;
 
-– développer les connaissances sur la sécurité, l’impact et l’efficacité environnementale de nouvelles filières de la croissance verte (stockage de l’énergie, véhicules dé-carbonés, énergie de la biomasse, captage et stockage du CO2, filière hydrogène, chimie verte…) ;
+- développer les connaissances sur la sécurité, l’impact et l’efficacité environnementale de nouvelles filières de la croissance verte (stockage de l’énergie, véhicules dé-carbonés, énergie de la biomasse, captage et stockage du CO2, filière hydrogène, chimie verte…) ;
 
-– être un acteur clé européen de la maîtrise des risques liés aux nanoparticules (caractérisation des dangers physicochimiques, détermination des effets sanitaires et environnementaux, métrologie, sécurisation des procédés industriels,…) ;
+- être un acteur clé européen de la maîtrise des risques liés aux nanoparticules (caractérisation des dangers physicochimiques, détermination des effets sanitaires et environnementaux, métrologie, sécurisation des procédés industriels,…) ;
 
-– développer les outils et méthodes pour mieux comprendre, mesurer et caractériser les substances chimiques et agents physiques, ainsi que leurs effets sur l’homme et l’environnement (toxicité, écotoxicité et dangerosité physique), en application de la réglementation et en réponse aux attentes sociétales ;
+- développer les outils et méthodes pour mieux comprendre, mesurer et caractériser les substances chimiques et agents physiques, ainsi que leurs effets sur l’homme et l’environnement (toxicité, écotoxicité et dangerosité physique), en application de la réglementation et en réponse aux attentes sociétales ;
 
-– comprendre et maîtriser les risques à l’échelle d’un site ou d’un territoire (meilleure caractérisation du risque, qu’il soit naturel ou sanitaire, depuis un site très localisé jusqu’à un territoire, en intégrant une bonne compréhension des interactions avec les populations concernées).
+- comprendre et maîtriser les risques à l’échelle d’un site ou d’un territoire (meilleure caractérisation du risque, qu’il soit naturel ou sanitaire, depuis un site très localisé jusqu’à un territoire, en intégrant une bonne compréhension des interactions avec les populations concernées).
 
 ### FINANCEMENT DE L’ÉTAT
 

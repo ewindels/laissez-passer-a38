@@ -330,9 +330,7 @@ L’architecture du CAS a fait l’objet de plusieurs évolutions qui ont condui
 
 - la loi de finances pour 20116 a modifié sa structure en y intégrant la répartition du produit des amendes forfaitaires majorées et celle des autres amendes de la police de la circulation ;
 
-- la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles
-
-(MAPTAM)7 a organisé la dépénalisation et la décentralisation du stationnement payant, dont les collectivités territoriales ont la maîtrise à compter du 1er janvier 2018. De ce fait, les recettes issues du stationnement payant ne transitent plus par le CAS ;
+- la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM)7 a organisé la dépénalisation et la décentralisation du stationnement payant, dont les collectivités territoriales ont la maîtrise à compter du 1er janvier 2018. De ce fait, les recettes issues du stationnement payant ne transitent plus par le CAS ;
 
 - la loi de finances pour 20168 a organisé la compensation des pertes de l’État consécutives à cette réforme par un prélèvement sur une fraction du produit des amendes forfaitaires radars, qui est réparti dans la section 2 ;
 
@@ -444,9 +442,7 @@ L’insuffisante lisibilité du CAS a conduit à la création, en LFI 2016, d’
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-- les documents budgétaires du CAS Contrôle de la circulation et du stationnement routiers
-
-(PAP, RAP) ;
+- les documents budgétaires du CAS Contrôle de la circulation et du stationnement routiers (PAP, RAP) ;
 
 - la présentation du programme 207 – Sécurité et éducation routière, inclus dans la mission
 
@@ -1375,9 +1371,7 @@ En termes de volumétrie, le niveau global de l’activité de l’année 2024 s
 
 - s’agissant du contrôle automatisé, environ 14,1 millions d’avis de contravention ont été envoyés pour une prévision initiale de 17,7 millions. Cela représente une forte baisse de - 15,8 % par rapport à 2023 en raison de l’arrêt de certains radars au cours du second semestre 2024 ;
 
-- s’agissant du PVe (12,6 millions), le niveau d’activité est en diminution par rapport à 2023
-
-(13,4 missions) ;
+- s’agissant du PVe (12,6 millions), le niveau d’activité est en diminution par rapport à 2023 (13,4 missions) ;
 
 - concernant les ACO de non désignation (0,3 million en 2024 contre 0,8 million en 2023), l’activité a été réduite de plus de la moitié en raison de la mesure de suppression des retraits de point pour les petits excès de vitesse qui a conduit à une réduction des désignations ;
 

@@ -54,8 +54,6 @@ CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER
 
 ## Rapporteur général, Député
 
-——
-
 <!-- p. 3 -->
 <!-- entete-page: — 3 — -->
 
@@ -202,9 +200,9 @@ Aux termes de l’article 7 de la loi organique relative à la programmation et 
 
 ## Le présent article fixe ainsi, pour 2018, un objectif :
 
-## – de déficit public de 2,6 % du produit intérieur brut (PIB) (I) ;
+- de déficit public de 2,6 % du produit intérieur brut (PIB) (I) ;
 
-## – et de déficit structurel de 2,1 % du PIB (II).
+- et de déficit structurel de 2,1 % du PIB (II).
 
 (1) Loi organique n° 2012–1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques.
 
@@ -771,7 +769,7 @@ L’inflation constatée peut s’avérer légèrement différente du taux d’i
 
 #### A. L’INDEXATION DES LIMITES DES TRANCHES DU BARÈME
 
-● Le a du 2° procède à l’indexation du barème de l’impôt sur le revenu, en revalorisant chacune des limites des tranches de l’impôt sur le revenu de 1 % : ce taux correspond à l’évolution prévisionnelle de l’indice des prix hors tabac en 2017 par rapport à 2016, qui figure dans le Rapport économique, social et financier annexé au présent projet loi de finances.
+- Le a du 2° procède à l’indexation du barème de l’impôt sur le revenu, en revalorisant chacune des limites des tranches de l’impôt sur le revenu de 1 % : ce taux correspond à l’évolution prévisionnelle de l’indice des prix hors tabac en 2017 par rapport à 2016, qui figure dans le Rapport économique, social et financier annexé au présent projet loi de finances.
 
 (1) Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014, article 2. (2) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, article 2. (3) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, article 2. (4) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, article 2.
 
@@ -794,7 +792,7 @@ BARÈME APPLICABLE POUR L’IMPOSITION DES REVENUS DE 2017
 
 Cette disposition permet ainsi de maintenir la pression fiscale – c’est-à-dire la proportion de l’impôt dû par rapport au revenu – à un niveau constant. A contrario, si le barème n’était pas indexé, l’impôt dû par les ménages dont les revenus ont augmenté au même rythme que l’inflation s’accroîtrait : du fait de la progressivité du barème, une part plus importante de leurs revenus serait soumise au taux marginal le plus élevé auquel ils sont assujettis, et leur taux marginal pourrait lui-même augmenter. Le poids de l’impôt acquitté par rapport aux revenus du ménage augmenterait en conséquence d’une année sur l’autre.
 
-● L’indexation du barème est devenue au cours du temps une référence pour l’évolution conjointe d’autres types de montants, conditionnant selon les cas une exonération ou une minoration d’imposition, ou encore le plafonnement d’un avantage en impôt. Ces montants sont ainsi réputés être indexés chaque année comme la limite supérieure de la première tranche du barème de l’impôt sur le revenu.
+- L’indexation du barème est devenue au cours du temps une référence pour l’évolution conjointe d’autres types de montants, conditionnant selon les cas une exonération ou une minoration d’imposition, ou encore le plafonnement d’un avantage en impôt. Ces montants sont ainsi réputés être indexés chaque année comme la limite supérieure de la première tranche du barème de l’impôt sur le revenu.
 
 <!-- tableau id=p030-t396 pages=30-31 -->
 | Les dispositifs indexés comme la limite supérieure de la première tranche de l’impôt sur le revenu dans le domaine de l’impôt sur le revenu |
@@ -834,13 +832,13 @@ La revalorisation des tranches du barème à hauteur de l’inflation s’accomp
 
 B.  L’INDEXATION DES PLAFONDS APPLICABLES AU QUOTIENT FAMILIAL
 
-● Le quotient familial vise à corriger la progressivité du barème de l’impôt en fonction des charges de famille du foyer fiscal. À une part pour les contribuables célibataires, divorcés ou veufs, ou deux parts pour les contribuables mariés ou liés par un pacte civil de solidarité, s’ajoute un nombre de demi-parts additionnelles qui varie selon le nombre des enfants à la charge du contribuable. À revenu égal, le quotient familial allège la charge fiscale des familles par rapport à celle des redevables taxés sur un nombre de parts inférieur, en permettant d’imposer les revenus ainsi fractionnés dans des tranches plus basses.
+- Le quotient familial vise à corriger la progressivité du barème de l’impôt en fonction des charges de famille du foyer fiscal. À une part pour les contribuables célibataires, divorcés ou veufs, ou deux parts pour les contribuables mariés ou liés par un pacte civil de solidarité, s’ajoute un nombre de demi-parts additionnelles qui varie selon le nombre des enfants à la charge du contribuable. À revenu égal, le quotient familial allège la charge fiscale des familles par rapport à celle des redevables taxés sur un nombre de parts inférieur, en permettant d’imposer les revenus ainsi fractionnés dans des tranches plus basses.
 
 Par ailleurs, s’ajoutent d’autres demi-parts supplémentaires accordées au titre de situations particulières, notamment la demi-part attribuée aux contribuables vivant seuls et ayant élevé seuls pendant au moins cinq ans un ou plusieurs enfants, la demi-part attribuée aux personnes invalides, ou encore la demi-part attribuée aux anciens combattants de plus de soixante-quatorze ans et à leurs veuves ou veufs.
 
 Depuis la loi de finances pour 1982 (2), l’avantage fiscal qui résulte de l’application du quotient familial est plafonné de sorte que, pour les contribuables soumis au plafonnement, cet avantage tend à diminuer, en valeur relative par rapport à l’impôt dû, à mesure qu’augmente le revenu.
 
-## ● Le b du 2° procède à l’indexation des plafonds de l’avantage retiré de l’application des différentes parts et demi-parts, y compris celles attribuées au titre de situations particulières.
+- Le b du 2° procède à l’indexation des plafonds de l’avantage retiré de l’application des différentes parts et demi-parts, y compris celles attribuées au titre de situations particulières.
 
 (1) Loi n° 2014-1554 du 22 décembre 2014 de financement de la sécurité sociale pour 2015, article 7. (2) Loi n° 81-1160 du 30 décembre 1981 de finances pour 1982, article 12.
 
@@ -863,7 +861,7 @@ SUR LE REVENU
 
 Par ailleurs, le rattachement au foyer fiscal d’un enfant majeur marié, pacsé ou chargé de famille, de moins de vingt et un ans ou de moins de vingt-cinq ans s’il poursuit ses études, ouvre droit, non à une majoration du quotient familial, mais à un abattement sur le revenu imposable, en application de l’article 196 B. Le montant de cet abattement, fixé à 5 738 euros pour l’imposition des revenus de 2016, est porté à 5 795 euros pour l’imposition des revenus de 2017 (1°) (1).
 
-## ● L’indexation du plafond de la demi-part de droit commun du quotient familial conduit à ce que le mécanisme du plafonnement s’applique à compter d’un revenu imposable de 64 679 euros, pour un couple avec deux enfants.
+- L’indexation du plafond de la demi-part de droit commun du quotient familial conduit à ce que le mécanisme du plafonnement s’applique à compter d’un revenu imposable de 64 679 euros, pour un couple avec deux enfants.
 
 (1) Le montant de cet abattement constitue également le plafond de la déduction du revenu imposable de la pension alimentaire versée à un enfant majeur (2° du II de l’article 156 du CGI), de sorte que celui-ci est également relevé.
 
@@ -886,18 +884,18 @@ Note de lecture : par hypothèse, pour le calcul des revenus mensuels, on consid
 
 #### C. L’INDEXATION DE LA DÉCOTE
 
-● Introduit en 1982, le mécanisme de la décote vise à décaler et lisser l’entrée dans le barème de l’impôt sur le revenu. Jusqu’à l’imposition des revenus de 2013, la décote consistait à réduire le montant de l’impôt résultant de l’application du barème progressif de la différence entre 508 euros et la moitié de son montant. Ce mécanisme a ensuite été profondément réformé par l’article 2 de la loi de finances pour 2015, puis par l’article 2 de la loi de finances pour 2016, pour le « conjugaliser », en fixant un montant plus élevé pour les couples que pour les célibataires, et pour en accroître les effets.
+- Introduit en 1982, le mécanisme de la décote vise à décaler et lisser l’entrée dans le barème de l’impôt sur le revenu. Jusqu’à l’imposition des revenus de 2013, la décote consistait à réduire le montant de l’impôt résultant de l’application du barème progressif de la différence entre 508 euros et la moitié de son montant. Ce mécanisme a ensuite été profondément réformé par l’article 2 de la loi de finances pour 2015, puis par l’article 2 de la loi de finances pour 2016, pour le « conjugaliser », en fixant un montant plus élevé pour les couples que pour les célibataires, et pour en accroître les effets.
 
 Aux termes du a du 4 de l’article 197 du CGI, la décote consiste désormais à réduire l’impôt issu de l’application du barème progressif de la différence entre 1 165 euros et les trois quarts de son montant pour les célibataires, divorcés ou veufs, ou de la différence entre 1 920 euros et les trois quarts de son montant pour les contribuables soumis à imposition commune.
 
-## ● Le c du 2° du présent article procède à l’indexation de la décote, en portant son montant :
+- Le c du 2° du présent article procède à l’indexation de la décote, en portant son montant :
 
-## – de 1 165 euros à 1 177 euros, pour les contribuables célibataires, divorcés ou veufs ;
+- de 1 165 euros à 1 177 euros, pour les contribuables célibataires, divorcés ou veufs ;
 
 <!-- p. 35 -->
 <!-- entete-page: — 35 — -->
 
-## – de 1 920 euros à 1 939 euros, pour les contribuables soumis à imposition commune.
+- de 1 920 euros à 1 939 euros, pour les contribuables soumis à imposition commune.
 
 De ce fait, au titre de l’impôt sur le revenu acquitté en 2018, la décote trouverait à s’appliquer tant que l’impôt issu du barème serait inférieur à 1 569 euros (contre 1 553 euros en 2017), pour les contribuables célibataires, divorcés ou veufs, et à 2 585 euros (contre 2 560 euros en 2017) pour les contribuables soumis à imposition commune.
 
@@ -918,7 +916,7 @@ Source : commission des finances.
 
 #### D. L’INDEXATION DES PLAFONDS DE RFR CONDITIONNANT LE BÉNÉFICE DE LA RÉDUCTION D’IMPÔT INTRODUITE EN LOI DE FINANCES POUR 2017
 
-● L’article 2 de la loi de finances pour 2017 a introduit un mécanisme d’allégement de l’impôt, prévu par le b du 4 de l’article 197 du CGI, et destiné aux foyers fiscaux dont le revenu fiscal de référence (RFR) est inférieur à 20 500 euros pour les contribuables seuls et à 41 000 euros pour les couples – ces plafonds étant le cas échéant majorés de 3 700 euros par demi-part supplémentaire de quotient familial. L’avantage fiscal est égal à 20 % de l’imposition due jusqu’à un plafond de RFR de 18 500 euros pour les contribuables seuls et de 37 000 euros pour les couples, ces montants étant là encore majorés en fonction du nombre de demi-parts. Puis ce taux décroît dans le cadre d’un mécanisme de lissage, pour devenir nul lorsque le RFR du foyer fiscal atteint les plafonds conditionnant l’éligibilité du dispositif, permettant ainsi une sortie en sifflet du dispositif.
+- L’article 2 de la loi de finances pour 2017 a introduit un mécanisme d’allégement de l’impôt, prévu par le b du 4 de l’article 197 du CGI, et destiné aux foyers fiscaux dont le revenu fiscal de référence (RFR) est inférieur à 20 500 euros pour les contribuables seuls et à 41 000 euros pour les couples – ces plafonds étant le cas échéant majorés de 3 700 euros par demi-part supplémentaire de quotient familial. L’avantage fiscal est égal à 20 % de l’imposition due jusqu’à un plafond de RFR de 18 500 euros pour les contribuables seuls et de 37 000 euros pour les couples, ces montants étant là encore majorés en fonction du nombre de demi-parts. Puis ce taux décroît dans le cadre d’un mécanisme de lissage, pour devenir nul lorsque le RFR du foyer fiscal atteint les plafonds conditionnant l’éligibilité du dispositif, permettant ainsi une sortie en sifflet du dispositif.
 
 <!-- p. 36 -->
 <!-- entete-page: — 36 — -->
@@ -946,7 +944,7 @@ PAR LA RÉFORME, SELON LEUR COMPOSITION, EN 2017 ET EN 2018
 
 Source : commission des finances.
 
-● Sous les effets conjugués de la décote et de la réduction d’impôt prévue par le b du 4 de l’article 197, le point d’entrée dans l’impôt sur le revenu, soit le niveau de revenu imposable à partir duquel un contribuable acquitte de l’impôt sur le revenu, évoluerait comme suit entre 2017 et 2018 :
+- Sous les effets conjugués de la décote et de la réduction d’impôt prévue par le b du 4 de l’article 197, le point d’entrée dans l’impôt sur le revenu, soit le niveau de revenu imposable à partir duquel un contribuable acquitte de l’impôt sur le revenu, évoluerait comme suit entre 2017 et 2018 :
 
 <!-- p. 37 -->
 <!-- entete-page: — 37 — -->
@@ -1862,15 +1860,15 @@ Sont également soumis à la TH les locaux meublés conformément à leur destin
 
 ## Conformément à l’article 1407 du CGI, ne sont pas imposables à la taxe :
 
-## – les locaux passibles de la cotisation foncière des entreprises lorsqu’ils ne font pas partie de l’habitation personnelle des contribuables ;
+- les locaux passibles de la cotisation foncière des entreprises lorsqu’ils ne font pas partie de l’habitation personnelle des contribuables ;
 
-## – les bâtiments servant aux exploitations rurales ;
+- les bâtiments servant aux exploitations rurales ;
 
-## – les locaux destinés au logement des élèves dans les écoles et pensionnats ;
+- les locaux destinés au logement des élèves dans les écoles et pensionnats ;
 
-## – les bureaux des fonctionnaires publics ;
+- les bureaux des fonctionnaires publics ;
 
-## – les locaux affectés au logement des étudiants dans les résidences universitaires lorsque la gestion de ces locaux est assurée par un centre régional des œuvres universitaires et scolaires.
+- les locaux affectés au logement des étudiants dans les résidences universitaires lorsque la gestion de ces locaux est assurée par un centre régional des œuvres universitaires et scolaires.
 
 ## c. Certaines exonérations sont facultatives
 
@@ -1878,7 +1876,7 @@ Sont également soumis à la TH les locaux meublés conformément à leur destin
 
 ## d. Le cas des logements vacants
 
-## ● Dans les « zones tendues » : taxe annuelle sur les logements vacants (et majoration possible de la TH sur les résidences secondaires
+- Dans les « zones tendues » : taxe annuelle sur les logements vacants (et majoration possible de la TH sur les résidences secondaires
 
 ## L’article 232 du CGI définit des zones géographiques, dites « tendues ». il s’agit des communes appartenant à une zone d’urbanisation continue de plus de
 
@@ -1891,7 +1889,7 @@ Dans ces zones, il est institué une taxe annuelle sur les logements vacants (TL
 
 ## Les communes peuvent également, par une délibération, majorer d’un pourcentage compris entre 5 % et 60 % la part leur revenant de la cotisation de TH due au titre des résidences secondaires.
 
-## ● Hors zones tendues
+## Hors zones tendues
 
 Dans les autres zones, les communes peuvent assujettir à la TH, pour la part communale et celle revenant aux établissements publics de coopération intercommunale (EPCI) sans fiscalité propre, les logements vacants (THLV) depuis plus de deux années. Les EPCI à fiscalité propre, lorsqu’ils ont adopté un programme local de l’habitat, peuvent délibérer dans le même sens, mais la THLV intercommunale ne pourra être applicable que sur le territoire des communes qui n’auront pas déjà institué une THLV.
 
@@ -1970,7 +1968,7 @@ Trois hypothèses simulées par la direction générale des finances publiques (
 <!-- p. 81 -->
 <!-- entete-page: — 81 — -->
 
-## – trois abattements facultatifs : un abattement général à la base, un abattement en faveur des personnes à revenus modestes et un abattement en faveur des personnes handicapées ou invalides.
+- trois abattements facultatifs : un abattement général à la base, un abattement en faveur des personnes à revenus modestes et un abattement en faveur des personnes handicapées ou invalides.
 
 Les deux premiers de ces abattements doivent être égaux à un certain pourcentage, ce pourcentage pouvant varier de un pour cent à plusieurs pour cent sans excéder 15 % de la valeur locative moyenne des habitations de la commune. Le troisième doit être exprimé en nombre entier entre 10 et 20 points de la valeur locative moyenne.
 
@@ -1999,7 +1997,7 @@ Source : DGCL.
 
 ## L’article 1414 du CGI prévoit un dispositif d’exonération de la TH pour des personnes titulaires de certaines allocations, ainsi que pour des personnes aux revenus modestes, et remplissant certaines conditions, notamment d’âge.
 
-## ● Aux termes de l’article 1414, sont ainsi exonérés de TH pour leur habitation principale :
+- Aux termes de l’article 1414, sont ainsi exonérés de TH pour leur habitation principale :
 
 - les titulaires de l’allocation de solidarité aux personnes âgées (ASPA) qui a remplacé l’ancien « minimum vieillesse ». Le plafond de ressources pour bénéficier de l’ASPA est fixé à 803 euros par mois pour une personne seule et à 1 247 euros par mois pour un couple ;
 
@@ -2008,13 +2006,13 @@ Source : DGCL.
 
 - les titulaires de l’allocation supplémentaire d’invalidité (ASI). L’ASI bénéficie aux personnes atteintes d’une invalidité générale réduisant d’au moins deux tiers leur capacité de travail ou de gain, jusqu’à ce qu’elles atteignent l’âge légal de départ à la retraite. Le plafond de ressources pour bénéficier de l’ASI est fixé à 704,8 euros par mois pour une personne seule et à 1 234,5 euros par mois pour un couple ;
 
-## – les contribuables âgés de plus de soixante ans et les veuves et veufs, quel que soit leur âge, sous condition de ressources et à condition de ne pas être redevables de l’ISF ; ils sont également exonérés s’ils occupent l’habitation avec leurs enfants majeurs inscrits comme demandeurs d’emploi et dont les revenus sont inférieurs au montant des abattements prévus par le I de l’article 1414 A ;
+- les contribuables âgés de plus de soixante ans et les veuves et veufs, quel que soit leur âge, sous condition de ressources et à condition de ne pas être redevables de l’ISF ; ils sont également exonérés s’ils occupent l’habitation avec leurs enfants majeurs inscrits comme demandeurs d’emploi et dont les revenus sont inférieurs au montant des abattements prévus par le I de l’article 1414 A ;
 
-## – les contribuables atteints d’une infirmité ou d’une invalidité les empêchant de subvenir par leur travail aux nécessités de l’existence, sous condition de ressources ;
+- les contribuables atteints d’une infirmité ou d’une invalidité les empêchant de subvenir par leur travail aux nécessités de l’existence, sous condition de ressources ;
 
-## – les titulaires de l’allocation aux adultes handicapés (AAH), sous condition de ressources.
+- les titulaires de l’allocation aux adultes handicapés (AAH), sous condition de ressources.
 
-● Pour ces trois dernières catégories de redevables, les conditions de ressources sont définies au I de l’article 1417, qui fixe des plafonds de RFR par part, tenant ainsi compte de la composition du foyer. Sont exonérés les contribuables dont le RFR de l’année précédente est inférieur aux montants suivants :
+- Pour ces trois dernières catégories de redevables, les conditions de ressources sont définies au I de l’article 1417, qui fixe des plafonds de RFR par part, tenant ainsi compte de la composition du foyer. Sont exonérés les contribuables dont le RFR de l’année précédente est inférieur aux montants suivants :
 
 PLAFOND DE RFR CONDITIONNANT L’EXONÉRATION DE TAXE D’HABITATION, EN 2017, EN MÉTROPOLE, POUR LES PLUS DE SOIXANTE ANS, LES VEUFS ET VEUVES, LES
 
@@ -2038,21 +2036,19 @@ Ces montants de RFR sont indexés chaque année comme la limite supérieure de l
 
 ## Dans tous les cas, le bénéfice de l’exonération est subordonné à la condition que les redevables concernés habitent :
 
-## – soit seuls, soit avec leur conjoint ;
+- soit seuls, soit avec leur conjoint ;
 
-## – soit avec des personnes qui sont à leur charge au sens de l’impôt sur le revenu ;
+- soit avec des personnes qui sont à leur charge au sens de l’impôt sur le revenu ;
 
-## – ou avec d’autres personnes qui sont titulaires de l’ASPA ou de l’ASI ou dont les revenus de l’année précédente n’excèdent pas les plafonds de RFR présentés supra.
+- ou avec d’autres personnes qui sont titulaires de l’ASPA ou de l’ASI ou dont les revenus de l’année précédente n’excèdent pas les plafonds de RFR présentés supra.
 
 En application de l’article 1414 B, ces exonérations sont également applicables pour les anciens domiciles dont les redevables conservent la jouissance alors qu’ils résident durablement en maison de retraite ou en établissement de soins de longue durée – sous réserve que ces domiciles ne soient pas affectés au logement de tiers.
 
-● Aux termes du 2° de l’article 1605 bis, les personnes exonérées de TH en application de l’article 1414 sont également exonérées de contribution à l’audiovisuel public (CAP) – laquelle s’élève, en 2017, à 138 euros, et est due par toute personne détenant un téléviseur ou un dispositif assimilé au 1er janvier de l’année.
+- Aux termes du 2° de l’article 1605 bis, les personnes exonérées de TH en application de l’article 1414 sont également exonérées de contribution à l’audiovisuel public (CAP) – laquelle s’élève, en 2017, à 138 euros, et est due par toute personne détenant un téléviseur ou un dispositif assimilé au 1er janvier de l’année.
 
 #### 2. Les bénéficiaires d’exonération relevant de la clause de maintien des droits acquis
 
-● En application du I bis de l’article 1417, issu de l’article 75 de la loi de finances pour 2016 (1), pour certains contribuables de plus de soixante ans ou veufs et veuves, les plafonds de RFR conditionnant l’exonération de TH sont plus élevés, dans le cadre d’une clause de maintien des droits acquis : il s’agissait de maintenir les exonérations de fiscalité locale et de CAP dont bénéficiaient des contribuables avant 2014, c’est-à-dire avant la fiscalisation des majorations de pensions pour charges de famille, intervenue en 2014, et la suppression de la demi-part dite « vieux parents », également effective en 2014 bien qu’adoptée en loi de finances pour 2009. En effet, ces deux mesures ont conduit à majorer le RFR par part de contribuables, sans que leurs revenus n’aient nécessairement augmenté, et pouvaient ainsi faire perdre le bénéfice des exonérations de TH et de
-
-(1) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016.
+- En application du I bis de l’article 1417, issu de l’article 75 de la loi de finances pour 2016 (1), pour certains contribuables de plus de soixante ans ou veufs et veuves, les plafonds de RFR conditionnant l’exonération de TH sont plus élevés, dans le cadre d’une clause de maintien des droits acquis : il s’agissait de maintenir les exonérations de fiscalité locale et de CAP dont bénéficiaient des contribuables avant 2014, c’est-à-dire avant la fiscalisation des majorations de pensions pour charges de famille, intervenue en 2014, et la suppression de la demi-part dite « vieux parents », également effective en 2014 bien qu’adoptée en loi de finances pour 2009. En effet, ces deux mesures ont conduit à majorer le RFR par part de contribuables, sans que leurs revenus n’aient nécessairement augmenté, et pouvaient ainsi faire perdre le bénéfice des exonérations de TH et de (1) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016.
 
 <!-- p. 84 -->
 <!-- entete-page: — 84 — -->
@@ -2095,7 +2091,7 @@ Ce mécanisme de lissage s’applique depuis l’année 2015. Il convient de not
 
 #### 4. Près de 4 millions de foyers exonérés de taxe d’habitation
 
-## ● Le tableau ci-après présente le nombre de bénéficiaires d’une exonération de TH, en application des dispositions de l’article 1414 du CGI ou bien des dispositions de l’article 75 de la loi de finances pour 2016.
+- Le tableau ci-après présente le nombre de bénéficiaires d’une exonération de TH, en application des dispositions de l’article 1414 du CGI ou bien des dispositions de l’article 75 de la loi de finances pour 2016.
 
 RÉPARTITION DU NOMBRE DE BÉNÉFICIAIRES D’EXONÉRATION DE TH
 
@@ -2123,7 +2119,7 @@ Au total, en 2016, près de 4 millions de foyers ont été exonérés de TH. Sur
 
 Sur les plus de 3 millions de foyers exonérés hors dispositif de l’article 75, près de 2,3 millions sont des personnes de plus de soixante ans, environ 520 000 sont des titulaires de l’AAH et 95 000 sont des personnes veuves, tous ces redevables ayant des ressources inférieures aux seuils de RFR prévus par le I de l’article 1417.
 
-## ● À cet égard, environ 90 % des foyers exonérés de TH en 2015 (1) disposaient d’un revenu fiscal de référence en 2014 inférieur à 15 169 euros, ainsi que permet de le constater le tableau ci-après :
+- À cet égard, environ 90 % des foyers exonérés de TH en 2015 (1) disposaient d’un revenu fiscal de référence en 2014 inférieur à 15 169 euros, ainsi que permet de le constater le tableau ci-après :
 
 VENTILATION PAR DÉCILE DE RFR DES FOYERS
 
@@ -2276,12 +2272,12 @@ Ainsi, les recettes totales TH pour les collectivités se sont élevées en 2016
 
 Les dégrèvements sont compris dans les produits votés par les collectivités, ce qui n’est pas le cas des compensations d’exonérations. Deux autres différences distinguant les compensations d’exonérations des dégrèvements doivent être mentionnées :
 
-## – dans la loi de finances de l’année, le montant des compensations d’exonérations de fiscalité directe locale est retracé en prélèvement sur recettes de l’État, en première partie (article 18 du présent projet de loi de finances), tandis que les dégrèvements constituent des dépenses, et les crédits correspondants sont prévus en seconde partie (mission Remboursements et dégrèvements) ;
+- dans la loi de finances de l’année, le montant des compensations d’exonérations de fiscalité directe locale est retracé en prélèvement sur recettes de l’État, en première partie (article 18 du présent projet de loi de finances), tandis que les dégrèvements constituent des dépenses, et les crédits correspondants sont prévus en seconde partie (mission Remboursements et dégrèvements) ;
 
 <!-- p. 91 -->
 <!-- entete-page: — 91 — -->
 
-## – les compensations sont versées aux collectivités en année N + 1, tandis que le dégrèvement l’est en année N.
+- les compensations sont versées aux collectivités en année N + 1, tandis que le dégrèvement l’est en année N.
 
 #### 2. La distinction de l’effet base et de l’effet taux
 
@@ -2333,7 +2329,7 @@ Source : DGCL.
 
 #### B. DU POINT DE VUE DES MÉNAGES
 
-● Au sein de l’évaluation préalable, figure un tableau présentant la TH acquittée par décile de RFR par part, s’agissant des seules résidences principales, et portant sur 97 % de ces résidences principales ; les simulations ont été réalisées sur les 28,2 millions de résidences principales pour lesquelles les revenus du foyer TH ont pu être reconstitués, sachant que le nombre total de foyers TH est estimé à 29,2 millions (1).
+- Au sein de l’évaluation préalable, figure un tableau présentant la TH acquittée par décile de RFR par part, s’agissant des seules résidences principales, et portant sur 97 % de ces résidences principales ; les simulations ont été réalisées sur les 28,2 millions de résidences principales pour lesquelles les revenus du foyer TH ont pu être reconstitués, sachant que le nombre total de foyers TH est estimé à 29,2 millions (1).
 
 ## Ce tableau permet d’appréhender la répartition de la TH acquittée en fonction du niveau de revenu des redevables. Il a été établi sur la base des données
 
@@ -2366,14 +2362,14 @@ RÉPARTITION DE LA TH ACQUITTÉE PAR LES FOYERS PAR DÉCILE DE RFR PAR PART
 * 97 % de la population totale. Source : évaluation préalable.
 <!-- /tableau -->
 
-● Le dernier décile de RFR par part acquitte ainsi un peu plus de 20 % du produit de la TH versée au titre des résidences principales, après application du mécanisme du plafonnement et des exonérations. Le neuvième décile en acquitte 16 %, tandis que les cinq premiers déciles en acquittent environ 26 %.
+- Le dernier décile de RFR par part acquitte ainsi un peu plus de 20 % du produit de la TH versée au titre des résidences principales, après application du mécanisme du plafonnement et des exonérations. Le neuvième décile en acquitte 16 %, tandis que les cinq premiers déciles en acquittent environ 26 %.
 
 <!-- p. 94 -->
 <!-- entete-page: — 94 — -->
 
 Source : données de l’évaluation préalable et commission des finances.
 
-● Le tableau précité permet de constater qu’environ 1,2 million de foyers ont une cotisation de TH nulle pour leur résidence principale, tout en n’étant pas exonérés : ce sont des foyers dont la TH est ramenée à 0 sous les effets, le cas échéant conjugués, des dispositifs de plafonnement et d’abattements.
+- Le tableau précité permet de constater qu’environ 1,2 million de foyers ont une cotisation de TH nulle pour leur résidence principale, tout en n’étant pas exonérés : ce sont des foyers dont la TH est ramenée à 0 sous les effets, le cas échéant conjugués, des dispositifs de plafonnement et d’abattements.
 
 Somme toute, ce sont environ 5 millions de foyers dont la cotisation de TH au titre de leur résidence principale est nulle, soit 18 % des foyers TH redevables au titre de leur résidence principale. Le graphique ci-après permet de constater que les personnes bénéficiant d’une exonération sont logiquement concentrées sur les deux premiers déciles de RFR par part – ces deux déciles regroupant près des deux tiers du total des foyers exonérés.
 
@@ -2394,9 +2390,7 @@ Il convient de relever que les chiffres figurant dans ce tableau diffèrent lég
 
 In fine, sur les 28,2 millions de foyers TH au titre des résidences principales, environ 18 % n’acquittent pas de cotisation et 26 % bénéficient d’un plafonnement de leur cotisation, variable selon le montant de leurs revenus et selon l’évolution des taux et abattements de leur commune au cours des dernières années. Au total, 44 % des foyers bénéficient d’un allégement de leur TH s’agissant de leur résidence principale.
 
-## ● Le graphique ci-après permet d’observer la répartition par décile de RFR par part des foyers exonérés « de droit », des foyers dont la cotisation est annulée,
-
-(1) Une fois déduit les 1,2 million de foyers qui voient leur cotisation ramenée à 0 par le plafonnement.
+- Le graphique ci-après permet d’observer la répartition par décile de RFR par part des foyers exonérés « de droit », des foyers dont la cotisation est annulée, (1) Une fois déduit les 1,2 million de foyers qui voient leur cotisation ramenée à 0 par le plafonnement.
 
 <!-- p. 96 -->
 <!-- entete-page: — 96 — -->
@@ -2413,7 +2407,7 @@ POUR LEUR RÉSIDENCE PRINCIPALE
 
 Source : données de l’évaluation préalable et commission des finances.
 
-● En se fondant sur les données de l’évaluation préalable, il apparaît que la TH moyenne, au titre des résidences principales, est de 583 euros – cette moyenne étant calculée en rapportant au produit de la TH le nombre de foyers redevables, donc en prenant en compte les foyers dont la cotisation de TH est nulle, soit qu’ils sont exonérés, soit que le plafonnement efface leur cotisation.
+- En se fondant sur les données de l’évaluation préalable, il apparaît que la TH moyenne, au titre des résidences principales, est de 583 euros – cette moyenne étant calculée en rapportant au produit de la TH le nombre de foyers redevables, donc en prenant en compte les foyers dont la cotisation de TH est nulle, soit qu’ils sont exonérés, soit que le plafonnement efface leur cotisation.
 
 ## En ne retenant que les foyers dont la cotisation n’est pas nulle, le montant moyen de cotisation est logiquement plus élevé, et atteint 705 euros.
 
@@ -2430,7 +2424,7 @@ DÉCILE DE RFR PAR PART
 
 Source : données de l’évaluation préalable et commission des finances.
 
-● Le gain moyen retiré des dispositifs d’exonération de TH s’élève quant à lui à 639 euros, selon les chiffres figurant dans l’évaluation préalable. Il convient de préciser que ce montant correspond au montant théorique de cotisation de TH que les redevables auraient dû acquitter, sans prise en compte du mécanisme de plafonnement (qui est fonction du niveau de RFR du foyer). Selon les données transmises au Rapporteur général, lorsque l’on retient la TH que les redevables auraient effectivement dû verser après application du plafonnement, le gain moyen est évalué à 282 euros en 2016 ; le gain médian est quant à lui de 206 euros.
+- Le gain moyen retiré des dispositifs d’exonération de TH s’élève quant à lui à 639 euros, selon les chiffres figurant dans l’évaluation préalable. Il convient de préciser que ce montant correspond au montant théorique de cotisation de TH que les redevables auraient dû acquitter, sans prise en compte du mécanisme de plafonnement (qui est fonction du niveau de RFR du foyer). Selon les données transmises au Rapporteur général, lorsque l’on retient la TH que les redevables auraient effectivement dû verser après application du plafonnement, le gain moyen est évalué à 282 euros en 2016 ; le gain médian est quant à lui de 206 euros.
 
 Selon les données transmises au Rapporteur général, le gain moyen retiré du mécanisme du plafonnement s’établit à 330 euros par foyer TH, tandis que le gain médian est de 260 euros. Pour les 1,16 million de foyers dont la TH est « effacée » par le mécanisme du plafonnement, le gain moyen est un peu plus élevé, en s’établissant à 351 euros.
 
@@ -2445,11 +2439,11 @@ Le IV de la section III du chapitre premier du titre Ier de la deuxième partie 
 
 #### 1. Le champ des ménages bénéficiaires
 
-## ● Aux termes du I de l’article 1414 C rétabli par le présent article, bénéficieraient de ce nouveau dégrèvement de TH pour leur habitation principale les contribuables remplissant les deux conditions suivantes :
+- Aux termes du I de l’article 1414 C rétabli par le présent article, bénéficieraient de ce nouveau dégrèvement de TH pour leur habitation principale les contribuables remplissant les deux conditions suivantes :
 
 - ils ne sont pas exonérés de TH en application des dispositions existantes, à savoir le I de l’article 1414 (soit les personnes titulaires de l’ASPA et de l’ASI, ainsi que les personnes de plus de soixante ans, les veufs et veuves, les titulaires de l’AAH et les personnes invalides dont le RFR est inférieur à certains seuils), le 1° du I bis de ce même article 1414 (soit les personnes exonérées pendant deux années dans le cadre de la sortie en sifflet des exonérations précitées), ou en application du IV de l’article 1414 (soit les personnes de plus de soixante ans ou veufs et veuves dont le RFR est inférieur à certains seuils et vivant avec leurs enfants au chômage) ;
 
-## – leur RFR de l’année précédente est inférieur à certains plafonds, définis par les 1° et 2° du II bis de l’article 1417 (eux-mêmes introduits par les b et c du 8° du I, alinéas 38 à 41).
+- leur RFR de l’année précédente est inférieur à certains plafonds, définis par les 1° et 2° du II bis de l’article 1417 (eux-mêmes introduits par les b et c du 8° du I, alinéas 38 à 41).
 
 Seraient ainsi éligibles au dégrèvement les redevables de TH dont le RFR est inférieur à 27 000 euros pour la première part de quotient familial, majorée de 8 000 euros pour les deux demi-parts suivantes, et de 6 000 euros pour chaque demi-part supplémentaire à compter de la troisième – ces plafonds étant définis par le 1° du II bis de l’article 1417.
 
@@ -2477,11 +2471,11 @@ Source : commission des finances.
 
 ## Compte tenu des seuils de RFR retenus, se trouveraient dans le champ de la mesure environ 80 % des ménages, soit plus de 22 millions de foyers de TH.
 
-## ● Pour déterminer l’éligibilité du foyer au dégrèvement, les revenus s’apprécient dans les conditions prévues au IV de l’article 1391 B ter (1). Sont ainsi pris en compte, pour déterminer le RFR du foyer TH :
+- Pour déterminer l’éligibilité du foyer au dégrèvement, les revenus s’apprécient dans les conditions prévues au IV de l’article 1391 B ter (1). Sont ainsi pris en compte, pour déterminer le RFR du foyer TH :
 
-## – les revenus du foyer fiscal du contribuable au nom duquel la taxe est établie ;
+- les revenus du foyer fiscal du contribuable au nom duquel la taxe est établie ;
 
-## – lorsque la taxe foncière est établie au nom de plusieurs personnes appartenant à des foyers fiscaux distincts : la somme des revenus de chacun des foyers fiscaux de ces personnes ;
+- lorsque la taxe foncière est établie au nom de plusieurs personnes appartenant à des foyers fiscaux distincts : la somme des revenus de chacun des foyers fiscaux de ces personnes ;
 
 - lorsque les personnes susmentionnées cohabitent avec des personnes qui ne font pas partie de leur foyer fiscal, de la somme des revenus de chacun des foyers fiscaux des personnes au nom desquelles l’imposition est établie ainsi que des revenus de chacun des foyers fiscaux des cohabitants.
 
@@ -2502,13 +2496,13 @@ Selon la même logique, le a du 5° du I (alinéa 17) étend au nouveau dégrèv
 
 #### 2. L’articulation avec l’exonération et le plafonnement existants
 
-## ● Le présent article ne modifie pas l’architecture des dispositifs d’exonération prévus par les articles 1414, 1414 B et 1417, qui continuent à s’appliquer aux contribuables éligibles.
+- Le présent article ne modifie pas l’architecture des dispositifs d’exonération prévus par les articles 1414, 1414 B et 1417, qui continuent à s’appliquer aux contribuables éligibles.
 
 Il vient ajouter un nouveau dégrèvement, qui aboutit pour les bénéficiaires à effacer la TH due, même si juridiquement il ne s’agit pas d’une exonération. Le dégrèvement est uniquement fondé sur le niveau de RFR, et non sur des conditions d’âge (personnes de plus de soixante ans) ou de situation personnelle (veufs et veuves, personnes invalides, personnes titulaires de certaines allocations). De ce fait, le dispositif proposé introduit davantage d’équité dans les dispositifs d’allégement et d’exonération de TH, alors même qu’aujourd’hui, une personne de trente ans dont le RFR est de 10 000 euros (soit un salaire mensuel de l’ordre de 925 euros/mois) doit acquitter une TH après plafonnement d’au moins 156 euros (1), alors qu’une personne de plus de 60 ans dont le RFR est identique est exonérée de TH.
 
 De même, le présent article n’apporte pas de modification au dispositif de « sortie en sifflet » des exonérations de TH prévu par le I bis de l’article 1414 – lequel dispositif prévoit le maintien du bénéfice de l’exonération pendant deux années, puis le paiement du tiers de la cotisation en année N + 3 et des deux tiers en année N + 4. Néanmoins, on peut penser que ce mécanisme perdra à terme une grande part de sa pertinence compte tenu de l’instauration du présent dégrèvement – les personnes perdant le bénéfice des exonérations étant susceptibles, sans doute dans la très grande majorité des cas, de se trouver dans le champ du nouveau dégrèvement.
 
-## ● En revanche, le mécanisme de plafonnement prévu par l’article 1414 A est supprimé à compter de 2020, donc dès que le nouveau dégrèvement est total (4° du I, alinéa 15, b du 7° du I, alinéa 35, et 3° du III, alinéa 55) (2).
+- En revanche, le mécanisme de plafonnement prévu par l’article 1414 A est supprimé à compter de 2020, donc dès que le nouveau dégrèvement est total (4° du I, alinéa 15, b du 7° du I, alinéa 35, et 3° du III, alinéa 55) (2).
 
 (1) Ce montant est généralement plus élevé, du fait du mécanisme de plafonnement du plafonnement, dès lors que la collectivité où vit le contribuable a augmenté ses taux d’imposition depuis 2000 et/ou réduit ses abattements depuis 2003. (2) Le dégrèvement fondé sur le plafonnement continue toutefois à s’appliquer en 2018 et en 2019 (Cf. infra).
 
@@ -2521,7 +2515,7 @@ Par ailleurs, le champ du nouveau dégrèvement est plus large que celui du plaf
 
 ## Il sera également plus favorable aux contribuables pour l’année de référence du taux de TH prise en compte pour le calcul du dégrèvement : 2017 et non plus 2000.
 
-## ● L’abrogation de l’article 1414 A relatif au plafonnement de la TH à compter de 2020 emporte différentes dispositions de coordination, elles aussi applicables à partir de 2020 (3° du III, alinéa 55).
+- L’abrogation de l’article 1414 A relatif au plafonnement de la TH à compter de 2020 emporte différentes dispositions de coordination, elles aussi applicables à partir de 2020 (3° du III, alinéa 55).
 
 ## Le b du 2° du I (alinéa 5) supprime la référence à l’article 1414 A dans l’article 1413 bis relatif à l’exclusion du bénéfice des exonérations et du plafonnement de la TH pour les personnes passibles de l’ISF.
 
@@ -2540,11 +2534,11 @@ Le a du 8° du I (alinéa 37) supprime la référence à l’article 1414 A dans
 
 ## a. Un dégrèvement calculé sur la base des taux et abattements applicables pour la taxe d’habitation due en 2017
 
-● Aux termes du 2° du I de l’article 1414 C (alinéa 21), à compter de l’année 2020 (b du 7°, alinéa 34), le montant du dégrèvement dont bénéficient les contribuables éligibles serait égal à la cotisation de TH de l’année, qui serait définie en retenant :
+- Aux termes du 2° du I de l’article 1414 C (alinéa 21), à compter de l’année 2020 (b du 7°, alinéa 34), le montant du dégrèvement dont bénéficient les contribuables éligibles serait égal à la cotisation de TH de l’année, qui serait définie en retenant :
 
 - le taux global d’imposition – soit le taux communal majoré le cas échéant du taux des EPCI avec et sans fiscalité propre auxquels la commune appartient – appliqué pour les impositions dues au titre de l’année 2017 ; ce taux comprendrait celui des taxes spéciales d’équipement (TSE) additionnelles à la TH ainsi que, le cas échéant, celui de la taxe pour la gestion des milieux aquatiques et la prévention des inondations ;
 
-## – les taux des abattements appliqués pour les impositions dues au titre de l’année 2017 ou, lorsqu’ils sont fixés en valeur absolue, le montant de ces abattements appliqués en 2017.
+- les taux des abattements appliqués pour les impositions dues au titre de l’année 2017 ou, lorsqu’ils sont fixés en valeur absolue, le montant de ces abattements appliqués en 2017.
 
 #### Deux taxes additionnelles : TSE et GEMAPI
 
@@ -2569,7 +2563,7 @@ Les redevables au nom desquels une cotisation de TH est établie au titre de log
 
 De ce fait, à compter de 2020, le calcul du montant du dégrèvement pour l’année N serait effectué sur la base des valeurs locatives cadastrales des habitations concernées pour cette année N, mais en retenant les abattements (1) et le taux global d’imposition appliqués pour l’établissement de la TH de 2017. Le dégrèvement concernerait par ailleurs les taxes spéciales d’équipement, ainsi que la taxe pour la gestion des milieux aquatiques et la prévention des inondations.
 
-● Il en résulte que, si l’évolution des valeurs locatives est prise en compte au fil des années pour le calcul du dégrèvement, les taux et abattement appliqués pour le calcul de la TH restent ceux de 2017. De ce fait, si le taux global d’imposition augmente entre 2017 et 2020, et au-delà de 2020, ou que le taux ou le montant des abattements diminuent sur la même période, le montant du dégrèvement prévu par l’article 1414 C serait inférieur à la cotisation de TH que devrait acquitter le redevable. En l’état du dispositif, c’est à lui qu’il reviendrait de verser la différence entre la cotisation de TH et le montant du dégrèvement. En pratique, la mesure n’aboutirait pas à exonérer totalement les contribuables bénéficiaires de la mesure en 2020 si les collectivités où ils vivent augmentaient leurs taux ou réduisaient leurs abattements après l’année 2017.
+- Il en résulte que, si l’évolution des valeurs locatives est prise en compte au fil des années pour le calcul du dégrèvement, les taux et abattement appliqués pour le calcul de la TH restent ceux de 2017. De ce fait, si le taux global d’imposition augmente entre 2017 et 2020, et au-delà de 2020, ou que le taux ou le montant des abattements diminuent sur la même période, le montant du dégrèvement prévu par l’article 1414 C serait inférieur à la cotisation de TH que devrait acquitter le redevable. En l’état du dispositif, c’est à lui qu’il reviendrait de verser la différence entre la cotisation de TH et le montant du dégrèvement. En pratique, la mesure n’aboutirait pas à exonérer totalement les contribuables bénéficiaires de la mesure en 2020 si les collectivités où ils vivent augmentaient leurs taux ou réduisaient leurs abattements après l’année 2017.
 
 En revanche, si le taux global d’imposition de l’année N s’avère inférieur à celui applicable en 2017, du fait d’une politique de baisse de taux de la collectivité concernée, par exemple, c’est le taux d’imposition de l’année N qui serait retenu pour calculer le montant du dégrèvement. Il en serait de même si le taux ou le montant des abattements applicables l’année N s’avérait supérieur à celui applicable en 2017 (alinéa 22). Ce dispositif vise à éviter que le montant du
 
@@ -2582,13 +2576,13 @@ En revanche, si le taux global d’imposition de l’année N s’avère inféri
 
 Toutefois, dans le cas où une collectivité augmenterait le taux global d’imposition entre 2017 et 2020 tout en rehaussant le taux ou le montant des abattements applicables, le taux d’imposition retenu pour le calcul du dégrèvement applicable en 2020 serait le taux de l’année 2017 – donc le taux moins élevé – tandis que les abattements retenus seraient ceux de l’année 2020 – soit les abattements les plus élevés –, ce qui aboutirait à minorer le dégrèvement.
 
-## ● Dérogation en cas de modification de périmètre d’une commune ou d’un EPCI
+- Dérogation en cas de modification de périmètre d’une commune ou d’un EPCI
 
 Par dérogation, le taux global d’imposition est majoré, selon l’alinéa 29 du présent article, des augmentations de taux postérieures à 2017, en cas de création de commune nouvelle, de fusion d’EPCI à fiscalité propre, ou de rattachement d’une commune à un tel EPCI. En effet, de telles évolutions de périmètre des communes ou EPCI impliquent des procédures de lissage, harmonisation et convergence des taux, qui peuvent, dans certains cas, conduire à une hausse de taux.
 
 Toutefois, la dérogation est limitée à la part de la hausse de taux résultant de ces procédures de convergence. La part de la hausse de taux après 2017, décidée pour d’autres motifs, n’est pas prise en compte dans le taux global d’imposition retenu pour le calcul du dégrèvement.
 
-● À la différence des dispositifs existants d’exonération, le dégrèvement total de TH prévu en 2020 n’est pas associé à un dégrèvement de CAP : les foyers concernés par le nouveau dégrèvement de TH ne bénéficieront pas d’un dégrèvement de CAP en 2020.
+- À la différence des dispositifs existants d’exonération, le dégrèvement total de TH prévu en 2020 n’est pas associé à un dégrèvement de CAP : les foyers concernés par le nouveau dégrèvement de TH ne bénéficieront pas d’un dégrèvement de CAP en 2020.
 
 À cet égard, l’article 1605 bis du CGI, qui prévoit le dégrèvement de la CAP pour les personnes exonérées de TH en application de l’article 1414 et de l’article 1414 B, n’est modifié par le présent article qu’au titre de coordinations : le a du 9° du I (alinéa 43) tire les conséquences de la suppression du mécanisme de plafonnement, en remplaçant une référence à l’article 1414 A par une référence à l’article 1414 C pour l’exonération de CAP pour les foyers dont le RFR est nul. Le b du 9° du I (alinéa 44) vient quant à lui supprimer une disposition obsolète.
 
@@ -2638,13 +2632,13 @@ Le foyer bénéficiera d’un dégrèvement total, donc n’acquittera pas de TH
 
 Aux termes de l’article 1641 du CGI, l’État perçoit un prélèvement pour frais de dégrèvement des non-valeurs, un prélèvement spécifique en contrepartie du dégrèvement pour plafonnement en fonction du revenu et des frais d’assiette et de recouvrement.
 
-## ● En contrepartie des frais de dégrèvement et non-valeurs qu’il prend à sa charge, l’État perçoit une somme égale à :
+- En contrepartie des frais de dégrèvement et non-valeurs qu’il prend à sa charge, l’État perçoit une somme égale à :
 
-## – 2 % des cotisations de TH perçues au profit des communes et EPCI à fiscalité propre, due pour les résidences secondaires.
+- 2 % des cotisations de TH perçues au profit des communes et EPCI à fiscalité propre, due pour les résidences secondaires.
 
-## – 3,6 % des cotisations perçues au profit des établissements publics bénéficiaires de TSE.
+- 3,6 % des cotisations perçues au profit des établissements publics bénéficiaires de TSE.
 
-## ● En contrepartie des dégrèvements pour plafonnement en fonction du revenu, l’État perçoit :
+- En contrepartie des dégrèvements pour plafonnement en fonction du revenu, l’État perçoit :
 
 - un prélèvement assis sur les valeurs locatives servant de base à la TH diminuées des abattements votés par la commune. Les redevables exonérés ou dont la cotisation est plafonnée en fonction de leur revenu en sont toutefois exonérés pour leur habitation principale.
 
@@ -2652,11 +2646,11 @@ Le taux de ce prélèvement dépend de la valeur locative. Pour les locaux d’h
 
 ## Enfin, l’État opère un prélèvement égal à 1,5 % en sus du montant de la TH due pour les résidences secondaires.
 
-## ● Pour les frais d’assiette et de recouvrement, l’État perçoit :
+- Pour les frais d’assiette et de recouvrement, l’État perçoit :
 
-## – 1 % du montant de la TH due pour les résidences principales et secondaires ;
+- 1 % du montant de la TH due pour les résidences principales et secondaires ;
 
-## – 5,4 % du montant de la TSE.
+- 5,4 % du montant de la TSE.
 
 Le 10 ° du I prévoit ainsi qu’en 2018 et 2019, l’État percevra, en contrepartie des dégrèvements prévus dans le cadre du plafonnement (article 1414 A), ce prélèvement assis sur les valeurs locatives dans les mêmes conditions, à une exception près : seront exonérés de ce prélèvement les
 
@@ -2688,11 +2682,11 @@ L’objectif de la présente mesure est d’exonérer environ 80 % des ménages 
 
 L’ensemble des foyers se trouvant dans le champ du dispositif en bénéficieront dès la première année, en 2018 ; en revanche, le dégrèvement dont ils bénéficieront sera partiel, à hauteur de 30 % en 2018 et de 65 % en 2019, pour parvenir à 100 % en 2020.
 
-● La rédaction proposée de l’article 1414 C pour l’année 2018 (6° du I et 1° du III, soit les alinéas 21 et 53) prévoit que le montant du dégrèvement serait égal à 30 % de la cotisation de TH de 2018, calculée sur la base du taux global d’imposition et des taux ou montants d’abattement applicables en 2017.
+- La rédaction proposée de l’article 1414 C pour l’année 2018 (6° du I et 1° du III, soit les alinéas 21 et 53) prévoit que le montant du dégrèvement serait égal à 30 % de la cotisation de TH de 2018, calculée sur la base du taux global d’imposition et des taux ou montants d’abattement applicables en 2017.
 
 La rédaction proposée pour l’année 2019 (6° du I, a du 7° du I et 2° du III, soit les alinéas 21, 32 et 54) prévoit que le montant du dégrèvement serait égal à 65 % de la cotisation de TH de 2019, calculée sur la base du taux global d’imposition et des taux ou montants d’abattement applicables en 2017.
 
-● Les modalités de calcul du dégrèvement sont celles décrites supra pour le dégrèvement total de TH à partir de 2020, s’agissant des taux d’imposition et des taux ou montants d’abattements pris en compte, avec toutefois une différence importante : le mécanisme du plafonnement de la TH prévu par l’article 1414 A sera encore en vigueur, et s’appliquera aussi bien pour le calcul de la TH due en 2018 et en 2019 avant dégrèvement, que pour le calcul du dégrèvement pour les années 2018 et 2019.
+- Les modalités de calcul du dégrèvement sont celles décrites supra pour le dégrèvement total de TH à partir de 2020, s’agissant des taux d’imposition et des taux ou montants d’abattements pris en compte, avec toutefois une différence importante : le mécanisme du plafonnement de la TH prévu par l’article 1414 A sera encore en vigueur, et s’appliquera aussi bien pour le calcul de la TH due en 2018 et en 2019 avant dégrèvement, que pour le calcul du dégrèvement pour les années 2018 et 2019.
 
 Le choix de maintenir le mécanisme du plafonnement permet notamment d’éviter que certains foyers n’acquittent en 2018 une cotisation de TH après dégrèvement plus élevée que celle qu’ils auraient dû acquitter après plafonnement, sans la réforme. En effet, pour certains foyers, le plafonnement permet de réduire la TH acquittée d’un montant supérieur à 30 % – soit le montant du dégrèvement en 2018.
 
@@ -2751,7 +2745,7 @@ Sur les 17,2 millions de foyers bénéficiaires de la mesure, environ 7,5 millio
 
 #### 2. Un gain moyen de l’ordre de 600 euros en 2020
 
-## ● Selon les informations transmises au Rapporteur général, le gain moyen retiré par les foyers bénéficiaires de la mesure en 2018, 2019 puis à compter de 2020 serait le suivant :
+- Selon les informations transmises au Rapporteur général, le gain moyen retiré par les foyers bénéficiaires de la mesure en 2018, 2019 puis à compter de 2020 serait le suivant :
 
 <!-- tableau id=p110-t417 pages=110 -->
 ÉVOLUTION DU GAIN MOYEN RETIRÉ DE LA RÉFORME ENTRE 2018 ET 2020
@@ -2764,16 +2758,16 @@ Sur les 17,2 millions de foyers bénéficiaires de la mesure, environ 7,5 millio
 
 Source : direction de la législation fiscale.
 
-## ● Le gain retiré de la mesure par les ménages bénéficiaires croît avec le montant de TH qu’ils acquittent, lequel montant dépend quant à lui de trois paramètres :
+- Le gain retiré de la mesure par les ménages bénéficiaires croît avec le montant de TH qu’ils acquittent, lequel montant dépend quant à lui de trois paramètres :
 
-## – la politique de taux et d’abattements des collectivités territoriales dont les ménages relèvent ;
+- la politique de taux et d’abattements des collectivités territoriales dont les ménages relèvent ;
 
-## – la valeur locative de leur logement – qui est elle-même, même de façon variable, une fonction croissante du niveau de revenus du ménage ;
+- la valeur locative de leur logement – qui est elle-même, même de façon variable, une fonction croissante du niveau de revenus du ménage ;
 
 <!-- p. 111 -->
 <!-- entete-page: — 111 — -->
 
-## – le bénéfice qu’ils retirent des mécanismes actuels d’exonération et de dégrèvement, lui-même lié à leur niveau de RFR.
+- le bénéfice qu’ils retirent des mécanismes actuels d’exonération et de dégrèvement, lui-même lié à leur niveau de RFR.
 
 Ainsi, comme l’illustre le tableau ci-après, les personnes dans le champ du mécanisme de plafonnement bénéficient d’autant plus de la mesure que leur RFR est élevé – puisque le montant de leur TH après plafonnement est lui-même mécaniquement plus élevé :
 
@@ -2797,7 +2791,7 @@ Source : commission des finances.
 
 #### 3. Les bénéficiaires de la mesure relevant majoritairement des troisième à septième déciles
 
-● Comme permet de le constater le graphique ci-après, réalisé sur la base des données transmises au Rapporteur général, près des trois quarts des gagnants à la présente mesure relèvent des troisième à septième déciles de RFR par part. Les foyers relevant du dernier décile ne devraient en revanche pas bénéficier de la réforme.
+- Comme permet de le constater le graphique ci-après, réalisé sur la base des données transmises au Rapporteur général, près des trois quarts des gagnants à la présente mesure relèvent des troisième à septième déciles de RFR par part. Les foyers relevant du dernier décile ne devraient en revanche pas bénéficier de la réforme.
 
 <!-- p. 112 -->
 <!-- entete-page: — 112 — -->
@@ -2808,7 +2802,7 @@ VENTILATION DES FOYERS BÉNÉFICIANT DE LA MESURE PAR DÉCILE DE RFR PAR PART
 
 Source : données de la direction de la législation fiscale et commission des finances.
 
-● Le graphique ci-après présente la répartition des foyers de TH par décile à l’horizon 2020, avec pour chaque décile le nombre de foyers exonérés de droit, le nombre de foyers dont la TH sera annulée par le dégrèvement et le nombre de foyers qui devraient acquitter la TH. Il convient de noter que les foyers dont la TH sera annulée par le dégrèvement incluent les foyers dont la TH est aujourd’hui effacée par le mécanisme de plafonnement (puisque le dégrèvement viendra se substituer au plafonnement en 2020).
+- Le graphique ci-après présente la répartition des foyers de TH par décile à l’horizon 2020, avec pour chaque décile le nombre de foyers exonérés de droit, le nombre de foyers dont la TH sera annulée par le dégrèvement et le nombre de foyers qui devraient acquitter la TH. Il convient de noter que les foyers dont la TH sera annulée par le dégrèvement incluent les foyers dont la TH est aujourd’hui effacée par le mécanisme de plafonnement (puisque le dégrèvement viendra se substituer au plafonnement en 2020).
 
 <!-- p. 113 -->
 <!-- entete-page: — 113 — -->
@@ -2823,7 +2817,7 @@ Source : données de la direction de la législation fiscale et commission des f
 
 Le graphique permet de constater que les 6 millions de foyers qui devraient acquitter la TH à l’horizon 2020 relèvent pour l’essentiel des trois derniers déciles. Selon les informations transmises au Rapporteur général, le montant total de TH acquittée par ces foyers en 2020 représenterait 6,6 milliards d’euros.
 
-● Le graphique ci-après présente le gain moyen retiré de la mesure selon les déciles de RFR par part. Le gain moyen s’avère moins élevé dans les premiers déciles que dans les sixième à neuvième déciles, tout d’abord parce que les premiers déciles bénéficient aujourd’hui davantage du mécanisme de plafonnement, qui vient minorer leur TH, que les déciles plus élevés ; par ailleurs, un lien, même variable, peut être établi entre le niveau de revenus d’un foyer et la valeur locative de son logement, donc le montant de sa TH.
+- Le graphique ci-après présente le gain moyen retiré de la mesure selon les déciles de RFR par part. Le gain moyen s’avère moins élevé dans les premiers déciles que dans les sixième à neuvième déciles, tout d’abord parce que les premiers déciles bénéficient aujourd’hui davantage du mécanisme de plafonnement, qui vient minorer leur TH, que les déciles plus élevés ; par ailleurs, un lien, même variable, peut être établi entre le niveau de revenus d’un foyer et la valeur locative de son logement, donc le montant de sa TH.
 
 <!-- p. 114 -->
 <!-- entete-page: — 114 — -->
@@ -2853,19 +2847,19 @@ Source : DGCL, commission des finances.
 
 ## Par ailleurs, le taux de TH fait aujourd’hui l’objet d’un double mécanisme d’encadrement, prévu par l’article 1636 B septies du CGI qui n’est pas modifié par le présent article.
 
-## ● Le plafonnement des taux
+## Le plafonnement des taux
 
 ## Le taux de TH adopté par les communes ne peut pas dépasser :
 
-## – 2,5 fois le taux moyen de chaque taxe constaté l’année précédente dans l’ensemble des communes du département (60,95 % en 2016) ;
+- 2,5 fois le taux moyen de chaque taxe constaté l’année précédente dans l’ensemble des communes du département (60,95 % en 2016) ;
 
-## – soit, s’il est plus élevé, 2,5 fois le taux moyen constaté l’année précédente dans l’ensemble des communes au niveau national.
+- soit, s’il est plus élevé, 2,5 fois le taux moyen constaté l’année précédente dans l’ensemble des communes au niveau national.
 
-## ● Les règles de liaison des taux : variation proportionnelle ou différenciée
+- Les règles de liaison des taux : variation proportionnelle ou différenciée
 
-## – La variation proportionnelle consiste à faire varier dans une même proportion le taux des quatre ou, pour les communes membres d’un EPCI à fiscalité professionnelle unique (FPU), des trois impôts fonciers.
+- La variation proportionnelle consiste à faire varier dans une même proportion le taux des quatre ou, pour les communes membres d’un EPCI à fiscalité professionnelle unique (FPU), des trois impôts fonciers.
 
-## – En cas de variation différenciée : les communes sont libres d’augmenter ou de diminuer leurs taux de TH et de TFPB. Mais ces décisions ont une incidence sur la fixation des taux de CFE et de TFPNB.
+- En cas de variation différenciée : les communes sont libres d’augmenter ou de diminuer leurs taux de TH et de TFPB. Mais ces décisions ont une incidence sur la fixation des taux de CFE et de TFPNB.
 
 ## L’évaluation préalable du présent article mentionne une option, écartée, qui aurait consisté à geler, dès la période transitoire, le pouvoir de taux et d’abattement des collectivités. Dans ce cas, les règles de taux de CFE et de TFNB auraient été aménagées, en alignant l’évolution de ces taux sur celle des taux de TFPB, au lieu du taux de TH. C’est l’un des aménagements qui pourraient être étudiés pour 2020 et les années suivantes.
 
@@ -2880,11 +2874,11 @@ Pour l’État, le coût net de la mesure est de 10 milliards d’euros en 2020.
 
 #### 1. La hausse de CSG de 1,7 point prévue par le projet de loi de financement de la sécurité sociale pour 2018, contrepartie d’une baisse de cotisations salariales
 
-● L’article 7 du projet de loi de financement pour la sécurité sociale pour 2018 prévoit une hausse de 1,7 point du taux de la CSG pour toutes les catégories de revenus, à savoir les revenus d’activité, les revenus de remplacement, les revenus du patrimoine et les produits de placement, ainsi que les produits des jeux, et ce à compter du 1er janvier 2018.
+- L’article 7 du projet de loi de financement pour la sécurité sociale pour 2018 prévoit une hausse de 1,7 point du taux de la CSG pour toutes les catégories de revenus, à savoir les revenus d’activité, les revenus de remplacement, les revenus du patrimoine et les produits de placement, ainsi que les produits des jeux, et ce à compter du 1er janvier 2018.
 
 ## S’agissant des revenus de remplacement, la hausse de 1,7 point devrait être réservée aux seuls revenus soumis au taux de 6,6 %, à savoir :
 
-## – les pensions de retraite et d’invalidité – les autres revenus de remplacement, tels que les allocations chômage et les indemnités journalières de sécurité sociale, étant exclus du champ de la hausse de CSG ;
+- les pensions de retraite et d’invalidité – les autres revenus de remplacement, tels que les allocations chômage et les indemnités journalières de sécurité sociale, étant exclus du champ de la hausse de CSG ;
 
 - les pensions relevant du taux plein de CSG, perçus par des personnes dont le RFR de l’année N – 2 excèdent les seuils définis par le 2° du III de l’article L. 136-8 du code de la sécurité sociale, soit un RFR de 14 375 euros pour une personne seule et de 22 051 euros pour un couple.
 
@@ -2903,7 +2897,7 @@ Pour l’État, le coût net de la mesure est de 10 milliards d’euros en 2020.
 
 Source : commission des finances
 
-## ● Les taux de CSG applicables aux différentes catégories de revenus devraient évoluer comme suit :
+- Les taux de CSG applicables aux différentes catégories de revenus devraient évoluer comme suit :
 
 ÉVOLUTION DU TAUX DE CSG POUR LES DIFFÉRENTES CATÉGORIES DE REVENU EN
 
@@ -2923,7 +2917,7 @@ APPLICATION DE LA RÉFORME
 
 Source : commission des finances.
 
-● La hausse de 1,7 point de CSG a vocation à compenser une baisse de cotisations salariales, à hauteur de 3,15 points, par la suppression du paiement de la cotisation maladie (0,75 %) et de la cotisation chômage (2,4 %), soit une hausse du salaire net de 1,45 point (1). L’objectif de la mesure est de donner du pouvoir d’achat aux travailleurs.
+- La hausse de 1,7 point de CSG a vocation à compenser une baisse de cotisations salariales, à hauteur de 3,15 points, par la suppression du paiement de la cotisation maladie (0,75 %) et de la cotisation chômage (2,4 %), soit une hausse du salaire net de 1,45 point (1). L’objectif de la mesure est de donner du pouvoir d’achat aux travailleurs.
 
 Des mesures d’adaptation sont requises pour plusieurs catégories d’actifs, notamment parce qu’ils n’acquittent pas de cotisations chômage : des mesures de compensation spécifiques sont prévues pour les travailleurs indépendants, ainsi que pour les fonctionnaires et des salariés du secteur parapublic.
 
@@ -2932,9 +2926,9 @@ Des mesures d’adaptation sont requises pour plusieurs catégories d’actifs, 
 <!-- p. 118 -->
 <!-- entete-page: — 118 — -->
 
-## ● Toutefois, pour deux catégories de personnes, la hausse de CSG ne sera pas compensée par des baisses de cotisations :
+- Toutefois, pour deux catégories de personnes, la hausse de CSG ne sera pas compensée par des baisses de cotisations :
 
-## – les titulaires de pensions de retraite et d’invalidité soumis au taux plein de 6,6 % ;
+- les titulaires de pensions de retraite et d’invalidité soumis au taux plein de 6,6 % ;
 
 - les titulaires de revenus du capital, notamment les titulaires de revenus fonciers et de plus-values immobilières. S’agissant des autres revenus du capital, il convient de prendre en compte les effets de la mise en place du prélèvement forfaitaire unique (PFU) de 30 %, prévu par l’article 11 du présent projet de loi de finances, qui interfèrent avec ceux de la hausse de CSG.
 
@@ -2942,7 +2936,7 @@ Les principaux « perdants » à la hausse de CSG couplée à la baisse des coti
 
 #### 2. La réforme de la taxe d’habitation doit permettre de compenser les effets de la hausse de CSG pour la majorité des retraités concernés, pour partie ou en totalité
 
-● Si la hausse de CSG et la présente mesure d’allégement puis d’exonération de TH ne sont nullement corrélées, il apparaît que la majorité des retraités qui seraient concernés par une hausse de 1,7 point de CSG pourraient parallèlement bénéficier du dégrèvement de TH, lequel viendrait compenser, en partie ou en totalité, la hausse du prélèvement.
+- Si la hausse de CSG et la présente mesure d’allégement puis d’exonération de TH ne sont nullement corrélées, il apparaît que la majorité des retraités qui seraient concernés par une hausse de 1,7 point de CSG pourraient parallèlement bénéficier du dégrèvement de TH, lequel viendrait compenser, en partie ou en totalité, la hausse du prélèvement.
 
 Tel est en effet le cas des retraités dont le RFR excéderait les seuils conditionnant le taux plein de CSG, soit 14 375 euros pour un célibataire et 22 051 euros pour un couple, mais serait inférieur aux seuils prévus pour l’éligibilité au nouveau dégrèvement, soit 27 000 euros pour un célibataire et 43 000 euros pour un couple (2).
 
@@ -2957,11 +2951,11 @@ Il convient néanmoins de rappeler que les niveaux de RFR pris en compte pour ap
 
 Sous cette réserve, les tableaux ci-après présentent les différents seuils de RFR conditionnant le bénéfice des taux nul et réduit de CSG, ainsi que d’exonération et de plafonnement de la TH, pour un célibataire et un couple de plus de soixante-cinq ans. Ils permettent d’apprécier l’articulation entre les deux réformes, et d’identifier :
 
-## – les plafonds de revenus en-deçà desquels les retraités sont gagnants nets (pas de hausse de CSG et allégement puis exonération de TH) ;
+- les plafonds de revenus en-deçà desquels les retraités sont gagnants nets (pas de hausse de CSG et allégement puis exonération de TH) ;
 
-## – les seuils et plafonds de revenus pour lesquels la baisse de TH compense totalement ou pour partie la hausse de CSG ;
+- les seuils et plafonds de revenus pour lesquels la baisse de TH compense totalement ou pour partie la hausse de CSG ;
 
-## – les seuils de revenus au-delà desquels les retraités sont perdants nets (hausse de CSG et pas d’allégement de TH).
+- les seuils de revenus au-delà desquels les retraités sont perdants nets (hausse de CSG et pas d’allégement de TH).
 
 SEUILS DE REVENUS CONDITIONNANT LES MÉCANISMES D’EXONÉRATION ET D’ALLÉGEMENT DE LA CSG ET DE LA TH POUR UNE PERSONNE RETRAITÉE SEULE DE
 
@@ -3004,13 +2998,13 @@ Source : commission des finances.
 
 Selon les cas, et notamment les niveaux de RFR des ménages et le montant de TH acquitté, le montant supplémentaire de CSG acquittée pourrait être réduit voire annulé. Le nombre de personnes compensées partiellement ou totalement en 2018 aurait vocation à augmenter en 2019 et en 2020, sous l’effet de la hausse du taux de dégrèvement.
 
-● Selon les données transmises au Rapporteur général, sur 7 millions de retraités concernés par la hausse de CSG, 4,5 millions seraient compensés intégralement ou partiellement par la mesure portant sur la TH, selon le calendrier suivant :
+- Selon les données transmises au Rapporteur général, sur 7 millions de retraités concernés par la hausse de CSG, 4,5 millions seraient compensés intégralement ou partiellement par la mesure portant sur la TH, selon le calendrier suivant :
 
-## – en 2018 : 600 000 retraités seraient compensés intégralement, et 3,9 millions compensés partiellement ;
+- en 2018 : 600 000 retraités seraient compensés intégralement, et 3,9 millions compensés partiellement ;
 
-## – en 2019 : 2,4 millions seraient compensés intégralement, et 2 millions compensés partiellement ;
+- en 2019 : 2,4 millions seraient compensés intégralement, et 2 millions compensés partiellement ;
 
-## – en 2020 : 3,8 millions seraient compensés intégralement, et 700 000 compensés partiellement.
+- en 2020 : 3,8 millions seraient compensés intégralement, et 700 000 compensés partiellement.
 
 ## 2,5 millions de retraités n’auraient pas de compensation à la hausse de 1,7 point de CSG.
 
@@ -3612,28 +3606,28 @@ La loi du 27 février 2014 a modifié l’article 298 septies du CGI, qui dispos
 
 Pour bénéficier du taux super-réduit de TVA, les services de presse en ligne doivent être reconnus par la CPPAP qui procède à leur inscription sur la liste des services de presse en ligne en application du décret du 29 octobre 2009 (2) qui précise les critères exigés pour répondre à la qualité de service de presse en ligne :
 
-## – obéir à certaines règles d’identification (nom et adresse des personnes morales ou physiques éditrices) et disposer d’un directeur de la publication ;
+- obéir à certaines règles d’identification (nom et adresse des personnes morales ou physiques éditrices) et disposer d’un directeur de la publication ;
 
 - être édité à titre professionnel, ce qui conduit à exclure les blogs édités à titre personnel et les sites ayant pour objet de fournir des informations sur la vie interne d’une association ou d’un groupement, ainsi que les sites édités à titre bénévole ;
 
-## – offrir, à titre principal, un contenu utilisant essentiellement le mode écrit, faisant l’objet d’un renouvellement régulier, attesté par la datation des articles ;
+- offrir, à titre principal, un contenu utilisant essentiellement le mode écrit, faisant l’objet d’un renouvellement régulier, attesté par la datation des articles ;
 
 (1) Loi n° 86-897 du 1er août 1986 portant réforme du régime juridique de la presse. (2) Décret n° 2009-1340 du 29 octobre 2009 pris pour application de l’article 1er de la loi n° 86-897 du 1er août 1986 portant réforme du régime juridique de la presse.
 
 <!-- p. 149 -->
 <!-- entete-page: — 149 — -->
 
-## – mettre à disposition du public un contenu original, composé d’informations présentant un lien avec l’actualité et ayant fait l’objet, au sein du service de presse en ligne, d’un traitement à caractère journalistique ;
+- mettre à disposition du public un contenu original, composé d’informations présentant un lien avec l’actualité et ayant fait l’objet, au sein du service de presse en ligne, d’un traitement à caractère journalistique ;
 
-## – présenter un caractère d’intérêt général quant à la diffusion de la pensée, notamment en matière d’instruction, d’éducation, d’information et de récréation du public ;
+- présenter un caractère d’intérêt général quant à la diffusion de la pensée, notamment en matière d’instruction, d’éducation, d’information et de récréation du public ;
 
-## – respecter la dignité humaine et la décence, et ne pas présenter la violence sous un jour favorable ;
+- respecter la dignité humaine et la décence, et ne pas présenter la violence sous un jour favorable ;
 
-## – ne pas être l’instrument de publicité ou de communication d’entreprises commerciales, industrielles, bancaires, d’assurances et ne pas avoir pour objet principal la diffusion de messages publicitaires ou d’annonces ;
+- ne pas être l’instrument de publicité ou de communication d’entreprises commerciales, industrielles, bancaires, d’assurances et ne pas avoir pour objet principal la diffusion de messages publicitaires ou d’annonces ;
 
-## – garantir une maîtrise éditoriale de son contenu ;
+- garantir une maîtrise éditoriale de son contenu ;
 
-## – permettre à toute personne la possibilité de signaler la présence de contenus illicites.
+- permettre à toute personne la possibilité de signaler la présence de contenus illicites.
 
 La CPPAP précise également le support pouvant être utilisé : la qualité de service de presse en ligne est reconnue pour les ensembles cohérents et identifiables pouvant prendre la forme d’un site internet disposant d’une adresse URL, d’une application mobile sur tablette ou portable, ou d’une lettre électronique adressée par courrier électronique à une liste d’abonné. Au 31 décembre 2016, 949 services de presse en ligne étaient inscrits sur les registres de la CPPAP.
 
@@ -3874,11 +3868,11 @@ Ils sont exercés soit par une entreprise (sous la forme d’une société ou d�
 
 ## La filière des SAP se structure autour de plusieurs modalités d’intervention qui sont définies par l’article L. 7232–6 du code du travail, notamment :
 
-## – le mode prestataire, dans lequel l’OSP fournit et facture des prestations de services aux personnes à leur domicile : les intervenants qui réalisent le SAP sont salariés de l’OSP et interviennent sous la responsabilité de ce dernier ;
+- le mode prestataire, dans lequel l’OSP fournit et facture des prestations de services aux personnes à leur domicile : les intervenants qui réalisent le SAP sont salariés de l’OSP et interviennent sous la responsabilité de ce dernier ;
 
 - le mode mandataire, dans lequel l’OSP procède au placement de travailleurs auprès de personnes physiques employeurs et peut, pour le compte de ces dernières, accomplir des formalités administratives et des déclarations sociales et fiscales liées à l’emploi de ces travailleurs ;
 
-## – la mise à disposition, par laquelle l’intervenant, salarié de l’OSP, est mis à disposition du client qui exerce, par délégation, certaines responsabilités de l’employeur relatives aux conditions de travail.
+- la mise à disposition, par laquelle l’intervenant, salarié de l’OSP, est mis à disposition du client qui exerce, par délégation, certaines responsabilités de l’employeur relatives aux conditions de travail.
 
 Pour pouvoir exercer leurs activités, les OSP peuvent être soumis, dans le cadre du régime commun de la déclaration, soit au régime de l’agrément, soit à celui de l’autorisation. Or, depuis l’entrée en vigueur de la loi ASV, les OSP intervenant en mode prestataire auprès de certains publics fragiles, relèvent désormais du régime de l’autorisation par le département et non plus de celui de l’agrément par les services de l’État.
 
@@ -3886,7 +3880,7 @@ Pour pouvoir exercer leurs activités, les OSP peuvent être soumis, dans le cad
 
 L’article L. 7232–1 du code du travail dispose que « toute personne morale ou entreprise individuelle qui exerce les activités de service à la personne [mentionnées ci-dessous] est soumise à agrément délivré par l’autorité compétente suivant des critères de qualité ». L’agrément concerne en principe toutes les structures de SAP, à partir du moment où elles exercent les activités suivantes :
 
-## – la garde d’enfants au-dessous d’une limite d’âge fixée par arrêté conjoint du ministre de l’emploi et du ministre chargé de la famille ;
+- la garde d’enfants au-dessous d’une limite d’âge fixée par arrêté conjoint du ministre de l’emploi et du ministre chargé de la famille ;
 
 - les activités d’assistance aux personnes âgées, aux personnes handicapées ou aux autres personnes qui ont besoin d’une aide personnelle à leur domicile, à l’exception des activités dont la liste est définie par décret et qui ne mettent pas en cause la sécurité des personnes.
 
@@ -3966,22 +3960,22 @@ Les prestations de service réalisées par les OSP sont, en application du droit
 
 Toutefois, les OSP déclarées bénéficient de deux taux réduits de TVA, afin de faciliter le développement du secteur et d’encourager la création d’entreprises et d’emplois. En effet, les OSP déclarées au titre de l’article L. 7232-1-1 du code du travail bénéficient :
 
-## – soit d’un taux réduit de TVA à 5,5 % pour les prestations de SAP exclusivement liées aux gestes essentiels de la vie quotidienne des personnes handicapées ou âgées dépendantes (D de l’article 278-0 bis du CGI) ;
+- soit d’un taux réduit de TVA à 5,5 % pour les prestations de SAP exclusivement liées aux gestes essentiels de la vie quotidienne des personnes handicapées ou âgées dépendantes (D de l’article 278-0 bis du CGI) ;
 
 <!-- p. 167 -->
 <!-- entete-page: — 167 — -->
 
-## – soit d’un taux réduit de TVA à 10 % pour les prestations de SAP nécessaires à la vie courante pour tout public (i de l’article 279 du CGI).
+- soit d’un taux réduit de TVA à 10 % pour les prestations de SAP nécessaires à la vie courante pour tout public (i de l’article 279 du CGI).
 
 Certaines activités de SAP effectuées par des OSP déclarées restent soumises au taux normal de TVA à 20 %, telles que les petits travaux de jardinage, les cours à domicile, le gardiennage, l’entretien de la maison ou encore l’assistance informatique à domicile. De même, les OSP non déclarées sont soumises au taux normal de TVA pour l’ensemble des prestations de SAP qu’ils effectuent.
 
 Néanmoins, les associations de SAP agréées au titre de l’article L. 7231-1 du code du travail et dont la gestion est désintéressée (1° ter du 7 de l’article 261 du CGI) sont exonérées de la TVA pour l’ensemble de leurs opérations. Le caractère désintéressé de la gestion de l’association s’établit au regard de trois critères cumulatifs :
 
-## – les dirigeants agissent à titre bénévole et ne possèdent aucun intérêt direct ou indirect dans les résultats de l’exploitation ;
+- les dirigeants agissent à titre bénévole et ne possèdent aucun intérêt direct ou indirect dans les résultats de l’exploitation ;
 
-## – les dirigeants ne bénéficient d’aucune contrepartie en termes de revenus, de services ou de jouissance d’un bien ;
+- les dirigeants ne bénéficient d’aucune contrepartie en termes de revenus, de services ou de jouissance d’un bien ;
 
-## – les membres de l’association ne peuvent pas se partager le patrimoine de celle-ci.
+- les membres de l’association ne peuvent pas se partager le patrimoine de celle-ci.
 
 De telles dispositions sont conformes au droit de l’Union européenne, et notamment à la directive relative au système commun de TVA (1). L’annexe III de l’article 98 de cette directive autorise les États membres à mettre en place des taux réduits pour les prestations de services d’organismes reconnus comme ayant un caractère social par les États membres et engagés dans des œuvres d’aide et de sécurité sociales.
 
@@ -4111,7 +4105,7 @@ En revanche, dès lors qu’ils ne font pas partie d’une profession médicale 
 
 Le 1° du 4 de l’article 261 du CGI prévoit toutefois des exceptions à la condition d’appartenance à une profession médicale ou paramédicale réglementée. Peuvent également bénéficier de l’exonération de TVA, pour les soins qu’ils dispensent à des personnes, alors même que leurs professions ne sont pas réglementées :
 
-## – les praticiens autorisés à faire usage légalement du titre d’ostéopathe ou de chiropracteur ;
+- les praticiens autorisés à faire usage légalement du titre d’ostéopathe ou de chiropracteur ;
 
 - les psychologues, les psychanalystes et les psychothérapeutes non médecins mais titulaires d’un des diplômes requis par la réglementation, à la date de sa délivrance, pour être recrutés comme psychologues dans la fonction publique hospitalière.
 
@@ -4147,20 +4141,20 @@ L’inscription sur la liste départementale est subordonnée à la validation d
 
 Sont toutefois dispensés de tout ou partie de la formation et du stage les titulaires d’un diplôme de docteur en médecine, les psychologues autorisés à faire usage du titre de psychologue, et les psychanalystes régulièrement inscrits dans l’annuaire de leurs associations professionnelles. La dispense peut être totale ou partielle, le décret précisant pour chaque profession concernée le nombre d’heures minimal de formation ou de mois de stage en psychopathologie clinique exigé pour les candidats au titre de psychothérapeute :
 
-## – aucune formation théorique ou pratique complémentaire pour les titulaires d’un diplôme de docteur en médecine psychiatre ;
+- aucune formation théorique ou pratique complémentaire pour les titulaires d’un diplôme de docteur en médecine psychiatre ;
 
-## – une formation théorique de 200 heures en psychopathologie et psychothérapie, ainsi qu’un stage de deux mois pour les titulaires d’un diplôme de docteur en médecine non psychiatre ;
+- une formation théorique de 200 heures en psychopathologie et psychothérapie, ainsi qu’un stage de deux mois pour les titulaires d’un diplôme de docteur en médecine non psychiatre ;
 
 - aucune formation théorique ou pratique complémentaire pour les titulaires du titre de psychologue qui ont accompli, dans le cadre de leur formation, un stage professionnel d’une durée minimale de 500 heures et respectant l’arrêté du 19 mai 2006 (1) ;
 
-## – un stage de deux moins pour les titulaires du titre de psychologue qui n’ont pas accompli, dans le cadre de leur formation, un stage professionnel d’une durée minimale de 500 heures et respectant l’arrêté du 19 mai 2006 ;
+- un stage de deux moins pour les titulaires du titre de psychologue qui n’ont pas accompli, dans le cadre de leur formation, un stage professionnel d’une durée minimale de 500 heures et respectant l’arrêté du 19 mai 2006 ;
 
 (1) Arrêté du 19 mai 2006 relatif aux modalités d’organisation et de validation du stage professionnel prévu par le décret n° 90-255 du 22 mars 1990 modifié fixant la liste des diplômes permettant de faire usage professionnel du titre de psychologue.
 
 <!-- p. 176 -->
 <!-- entete-page: — 176 — -->
 
-## – une formation théorique de 200 heures en pathologies psychiatriques, en théories de psychopathologie et en psychothérapie, ainsi qu’un stage de deux mois pour les psychanalystes régulièrement enregistrés dans leurs annuaires.
+- une formation théorique de 200 heures en pathologies psychiatriques, en théories de psychopathologie et en psychothérapie, ainsi qu’un stage de deux mois pour les psychanalystes régulièrement enregistrés dans leurs annuaires.
 
 #### 2. … et de l’usage légal du titre de psychologue …
 
@@ -4172,24 +4166,24 @@ L’usage du titre de psychologue est régi par l’article 44 de la loi du 25 j
 
 - de la licence et de la maîtrise en psychologie qui justifient, en outre, de l’obtention soit d’un diplôme d’études supérieures spécialisées en psychologie, soit d’un diplôme d’études approfondies en psychologie comportant un stage professionnel dont les modalités sont fixées par l’arrêté du 19 mai 2006 ;
 
-## – de la licence en psychologie et d’un master mention psychologie comportant un stage professionnel similaire ;
+- de la licence en psychologie et d’un master mention psychologie comportant un stage professionnel similaire ;
 
-## – de la licence mention psychologie et d’un master mention psychologie comportant un stage professionnel similaire ;
+- de la licence mention psychologie et d’un master mention psychologie comportant un stage professionnel similaire ;
 
-## – du diplôme d’État de psychologie scolaire ;
+- du diplôme d’État de psychologie scolaire ;
 
-## – du diplôme de psychologue du travail délivré par le Conservatoire national des arts et métiers ;
+- du diplôme de psychologue du travail délivré par le Conservatoire national des arts et métiers ;
 
-## – du diplôme d’État de conseiller d’orientation-psychologue ;
+- du diplôme d’État de conseiller d’orientation-psychologue ;
 
 (1) Loi n° 85-772 du 25 juillet 1985 portant diverses dispositions d’ordre social. (2) Décret n° 90-255 du 22 mars 1990 fixant la liste des diplômes permettant de faire usage professionnel du titre de psychologue. (3) Décret n° 2003-1073 du 14 novembre 2003 relatif aux conditions de délivrance de l’autorisation de faire usage professionnel du titre de psychologue.
 
 <!-- p. 177 -->
 <!-- entete-page: — 177 — -->
 
-## – du diplôme de psychologue délivré par l’école des psychologues praticiens de l’Institut catholique de Paris ;
+- du diplôme de psychologue délivré par l’école des psychologues praticiens de l’Institut catholique de Paris ;
 
-## – de diplômes étrangers reconnus équivalents aux diplômes mentionnés.
+- de diplômes étrangers reconnus équivalents aux diplômes mentionnés.
 
 #### 3. … qui rend moins pertinent et fragilise le critère de la détention d’un diplôme pour l’exonération de TVA.
 
@@ -4197,23 +4191,23 @@ L’exonération de TVA bénéficie actuellement aux psychologues, psychanalyste
 
 - de la licence et de la maîtrise en psychologie qui justifient, en outre, de l’obtention soit d’un diplôme d’études supérieures spécialisées en psychologie, soit d’un diplôme d’études approfondies en psychologie comportant un stage professionnel dont les modalités sont fixées par l’arrêté du 19 mai 2006 ;
 
-## – de la licence en psychologie et d’un master mention psychologie comportant un stage professionnel similaire ;
+- de la licence en psychologie et d’un master mention psychologie comportant un stage professionnel similaire ;
 
-## – de diplôme de psychologie délivré par l’école des psychologues praticiens de l’Institut catholique de Paris ;
+- de diplôme de psychologie délivré par l’école des psychologues praticiens de l’Institut catholique de Paris ;
 
-## – de diplômes étrangers reconnus équivalents aux diplômes mentionnés ;
+- de diplômes étrangers reconnus équivalents aux diplômes mentionnés ;
 
-## – de qualifications reconnues équivalentes aux diplômes mentionnés.
+- de qualifications reconnues équivalentes aux diplômes mentionnés.
 
 L’exonération est donc limitée à une partie des personnes pouvant faire l’usage professionnel du titre de psychologue. Ne sont pas concernées par l’exonération, les personnes autorisées à faire usage du titre de psychologue mais titulaires :
 
-## – de la licence mention psychologie et d’un master mention psychologie comportant un stage professionnel ;
+- de la licence mention psychologie et d’un master mention psychologie comportant un stage professionnel ;
 
-## – du diplôme d’État de psychologie scolaire ;
+- du diplôme d’État de psychologie scolaire ;
 
-## – du diplôme de psychologue du travail délivré par le Conservatoire national des arts et métiers ;
+- du diplôme de psychologue du travail délivré par le Conservatoire national des arts et métiers ;
 
-## – du diplôme d’État de conseiller d’orientation – psychologue.
+- du diplôme d’État de conseiller d’orientation – psychologue.
 
 (1) Décret n° 91-129 du 31 janvier 1991 portant statut particulier des psychologues de la fonction publique hospitalière.
 
@@ -4222,11 +4216,11 @@ L’exonération est donc limitée à une partie des personnes pouvant faire l�
 
 ## De même, une partie des personnes autorisées à faire usage du titre de psychothérapeute, ne peuvent pas prétendre à l’exonération. Il s’agit notamment :
 
-## – des personnes ayant effectué la formation requise mais titulaire d’un diplôme de niveau master dont la spécialité ou la mention est la psychanalyse ;
+- des personnes ayant effectué la formation requise mais titulaire d’un diplôme de niveau master dont la spécialité ou la mention est la psychanalyse ;
 
-## – des personnes autorisées à faire usage du titre de psychologue, dispensées de tout ou partie de la formation requise à ce titre, mais titulaire de l’un des diplômes ou certifications mentionnés ci-dessus ;
+- des personnes autorisées à faire usage du titre de psychologue, dispensées de tout ou partie de la formation requise à ce titre, mais titulaire de l’un des diplômes ou certifications mentionnés ci-dessus ;
 
-## – des psychanalystes régulièrement inscrits dans l’annuaire de leurs associations professionnelles respectives, et dispensées à ce titre de tout ou partie de la formation requise.
+- des psychanalystes régulièrement inscrits dans l’annuaire de leurs associations professionnelles respectives, et dispensées à ce titre de tout ou partie de la formation requise.
 
 L’exonération de TVA exclut donc, dans sa rédaction actuelle, une partie des personnes autorisées à faire usage légal du titre de psychologue ainsi que du titre de psychothérapeute. En effet, la liste des diplômes et certifications reconnus pour exercer le titre de psychologue est plus large que celle pour être recruté comme psychologues de la fonction publique hospitalière. De même, les psychothérapeutes ne bénéficiant pas des diplômes requis sont exclus de l’exonération.
 
@@ -4258,7 +4252,7 @@ Le présent article modifie le 1° du 4 de l’article 261 du CGI afin d’éten
 
 - aux psychothérapeutes ayant validé la formation requise en psychopathologie et étant titulaire d’un diplôme de niveau master dont la spécialité ou la mention est la psychanalyse ;
 
-## – aux psychanalystes régulièrement enregistrés dans les annuaires de leurs associations respectives, ayant validé la formation minimale requise en psychopathologie et inscrit à ce titre sur le registre des psychothérapeutes ;
+- aux psychanalystes régulièrement enregistrés dans les annuaires de leurs associations respectives, ayant validé la formation minimale requise en psychopathologie et inscrit à ce titre sur le registre des psychothérapeutes ;
 
 - aux psychologues titulaires de l’une des qualifications permettant de faire un usage professionnel de la psychologie mais ne permettant pas de faire acte de candidature au concours de psychologue de la fonction publique hospitalière, à savoir notamment les psychologues titulaires de la licence mention psychologie et d’un master mention psychologie, du diplôme d’État de psychologie scolaire, du diplôme de psychologue du travail délivré par le Conservatoire national des arts et métiers ou du diplôme d’État de conseiller d’orientation – psychologue ;
 
@@ -4649,9 +4643,9 @@ La commission a adopté un amendement du Rapporteur général qui substitue à l
 
 ## L’assiette de la CVAE est constituée de la valeur ajoutée produite par l’entreprise redevable. Définie à l’article 1586 sexies du même code, elle correspond schématiquement à la différence entre :
 
-## – d’une part, le chiffre d’affaires, majoré de certains postes, tels que les subventions d’exploitation et la variation positive des stocks ;
+- d’une part, le chiffre d’affaires, majoré de certains postes, tels que les subventions d’exploitation et la variation positive des stocks ;
 
-## – d’autre part, les achats et certaines autres charges.
+- d’autre part, les achats et certaines autres charges.
 
 La valeur ajoutée au sens de la CVAE s’écarte par certains aspects de la valeur ajoutée comptable et de celle définie par l’Institut national de la statistique et des études économiques (INSEE), afin d’appréhender le plus exactement possible la richesse produite par les entreprises (1).
 
@@ -4662,9 +4656,9 @@ La valeur ajoutée au sens de la CVAE s’écarte par certains aspects de la val
 
 ## Cette valeur ajoutée est plafonnée à un certain pourcentage du chiffre d’affaires (1) :
 
-## – 80 % pour les entreprises dont le chiffre d’affaires n’excède pas 7,6 millions d’euros ;
+- 80 % pour les entreprises dont le chiffre d’affaires n’excède pas 7,6 millions d’euros ;
 
-## – 85 % pour les autres.
+- 85 % pour les autres.
 
 La CVAE est acquittée par les entreprises au moyen de deux acomptes correspondant chacun à 50 % de la CVAE assise sur la valeur ajoutée mentionnée dans la dernière déclaration de résultat. Le paiement de ces deux acomptes intervient au plus tard, respectivement, le 15 juin et le 15 septembre. Le solde est liquidé l’année suivante.
 
@@ -4817,9 +4811,9 @@ Tout en relevant que le législateur, à travers cette consolidation, avait pour
 
 L’intégration fiscale est en effet un dispositif propre à l’impôt sur les sociétés (IS) ; elle est dénuée de tout lien avec la CVAE. S’appuyer sur elle pour calculer le taux effectif de CVAE conduit donc à introduire une différence de traitement entre :
 
-## – d’une part, les sociétés membres d’un groupe fiscalement intégré ;
+- d’une part, les sociétés membres d’un groupe fiscalement intégré ;
 
-## – et, d’autre part, celles qui, tout en satisfaisant aux conditions de détention du capital prévues dans l’intégration fiscale, ne constituent pas un tel groupe.
+- et, d’autre part, celles qui, tout en satisfaisant aux conditions de détention du capital prévues dans l’intégration fiscale, ne constituent pas un tel groupe.
 
 Les secondes, en effet, sont placées au regard de la CVAE dans la même situation que les premières et peuvent tout aussi facilement que celles-ci procéder à des restructurations artificielles ; pourtant, elles n’étaient pas soumises à la consolidation (1).
 
@@ -4858,24 +4852,24 @@ Le calcul du montant de CVAE reversé chaque année par l’État aux collectivi
 
 ## La CVAE acquittée au cours d’une année N et versée aux collectivités en N + 1 comprend :
 
-## – deux acomptes payés en juin et septembre de l’année N servant à payer la CVAE due au titre de N et calculés sur la base de la valeur ajoutée N – 1 ;
+- deux acomptes payés en juin et septembre de l’année N servant à payer la CVAE due au titre de N et calculés sur la base de la valeur ajoutée N – 1 ;
 
-## – le solde de la CVAE due au titre de N – 1 acquitté en mai de l’année N et calculé sur la base de la valeur ajoutée N – 1.
+- le solde de la CVAE due au titre de N – 1 acquitté en mai de l’année N et calculé sur la base de la valeur ajoutée N – 1.
 
 ## Ces produits sont majorés :
 
-## – des montants des impositions et paiements tardifs acquittés en N au titre des échéances de CVAE de l’année ou des années précédentes ;
+- des montants des impositions et paiements tardifs acquittés en N au titre des échéances de CVAE de l’année ou des années précédentes ;
 
-## – le cas échéant, du montant du dégrèvement barémique lié à la CVAE due au titre de l’année N – 1.
+- le cas échéant, du montant du dégrèvement barémique lié à la CVAE due au titre de l’année N – 1.
 
 ## Ils sont minorés :
 
-## – des frais de gestion perçus initialement au profit de l’État en application de l’article 1647 du CGI, dont une fraction est désormais perçue au profit des régions ;
+- des frais de gestion perçus initialement au profit de l’État en application de l’article 1647 du CGI, dont une fraction est désormais perçue au profit des régions ;
 
 <!-- p. 205 -->
 <!-- entete-page: — 205 — -->
 
-## – des restitutions d’excédents accordées en année N.
+- des restitutions d’excédents accordées en année N.
 
 Ainsi, en année N + 1, les collectivités se voient reverser un montant de CVAE dû au titre de l’année N, le solde de la CVAE due au titre de N – 1 et le dégrèvement barémique lié à la CVAE due au titre de la même année N – 1 : il y a un décalage de deux ans entre la valeur ajoutée N – 1 et le dégrèvement barémique associé à cette valeur ajoutée, versé en N + 1. Le versement de la CVAE se fait selon un principe de caisse : tout ce qui est encaissé une année N, quel que soit le millésime, est reversé en N + 1.
 
@@ -4887,7 +4881,7 @@ Les règles de répartition du produit de CVAE entre les collectivités sont fix
 
 ## Deux cas doivent être distingués :
 
-## – pour les entreprises mono– établissement, toute la valeur ajoutée revient au territoire d’implantation de l’entreprise ;
+- pour les entreprises mono– établissement, toute la valeur ajoutée revient au territoire d’implantation de l’entreprise ;
 
 - pour les entreprises multi-établissements, la valeur ajoutée est imposée dans chacune de ces communes et répartie entre elles au prorata, pour le tiers, des valeurs locatives, et, pour les deux tiers, de l’effectif qui y est employé. En effet, dans ce cas, il est impossible de déterminer la valeur ajoutée produite par chacun des établissements, dans la mesure où cet agrégat économique ne s’apprécie qu’au niveau de la comptabilité de l’entreprise.
 
@@ -4916,7 +4910,7 @@ Par ailleurs, les installations de production d’électricité font l’objet d
 
 ## Pour assurer la neutralité de la suppression de la taxe professionnelle, l’article 78 de la loi de finances pour 2010 (2) a instauré des mécanismes de compensation :
 
-## – entre l’État et les collectivités territoriales d’une part, par le biais de la dotation de compensation de la réforme de taxe professionnelle (DCRTP) ;
+- entre l’État et les collectivités territoriales d’une part, par le biais de la dotation de compensation de la réforme de taxe professionnelle (DCRTP) ;
 
 - entre les collectivités territoriales elles-mêmes d’autre part, par le biais du fonds national de garantie individuelle des ressources (FNGIR), qui prévoit de prélever les collectivités gagnantes à la réforme pour compenser l’impact pour celles qui y perdaient.
 
@@ -5013,7 +5007,7 @@ Les simulations indiquées ci-après, issues du rapport du Gouvernement, portent
 
 - l’impact de la révision des valeurs locatives foncières, à compter de 2017, qui pourrait avoir une incidence sur les effets relatifs de la surpondération actuelle des valeurs locatives des locaux industriels, qui ne sont pas dans le champ de la révision. C’est précisément ce biais que vise à corriger le présent article ;
 
-## – le caractère non stable des groupes intégrés fiscalement.
+- le caractère non stable des groupes intégrés fiscalement.
 
 ## b. Impact global
 
@@ -5102,9 +5096,9 @@ La censure de la consolidation du chiffre d’affaires des sociétés membres d�
 
 Si la diminution de la CVAE due par les entreprises est, dans l’absolu, neutre pour les collectivités territoriales en raison de la prise en charge par l’État du dégrèvement barémique, le décalage de deux ans entre le paiement des acomptes qui lui sont liés et son versement peut entraîner une perte de recettes pour les collectivités, uniquement en 2018 :
 
-## – les collectivités territoriales percevront les acomptes de CVAE acquittés en 2017, moins élevés qu’avant, du fait de la censure ;
+- les collectivités territoriales percevront les acomptes de CVAE acquittés en 2017, moins élevés qu’avant, du fait de la censure ;
 
-## – elles percevront le dégrèvement barémique 2016, lui aussi moins élevé que celui de 2017 dans la mesure où il est calculé sur des acomptes plus élevés.
+- elles percevront le dégrèvement barémique 2016, lui aussi moins élevé que celui de 2017 dans la mesure où il est calculé sur des acomptes plus élevés.
 
 Dès 2019, en revanche, les collectivités récupèrent par le dégrèvement barémique la part de recettes perdues par des acomptes moindres (à droit constant. Ainsi qu’il sera vu, le dispositif proposé a notamment pour effet de surcompenser la perte ponctuelle de recettes par l’octroi aux collectivités d’un gain net en 2019).
 
@@ -5119,26 +5113,26 @@ Dès 2019, en revanche, les collectivités récupèrent par le dégrèvement bar
 
 Le 1° du I du présent article s’inscrit dans le cadre de la décision du Conseil constitutionnel du 19 mai 2017 précitée, dont il tire les conséquences en procédant à une réécriture du I bis de l’article 1586 quater du CGI qui avait été censuré pour l’essentiel de son contenu.
 
-● La mise en conformité à la Constitution opérée repose sur un traitement identique des sociétés qui, au regard de la CVAE, se trouvent dans la même situation et pourraient, compte tenu des liens capitalistiques existant entre elles, se livrer à des opérations d’optimisation telles que celles précédemment décrites, indépendamment de leur régime d’imposition des bénéfices ou de celui des sociétés qui les détiennent.
+- La mise en conformité à la Constitution opérée repose sur un traitement identique des sociétés qui, au regard de la CVAE, se trouvent dans la même situation et pourraient, compte tenu des liens capitalistiques existant entre elles, se livrer à des opérations d’optimisation telles que celles précédemment décrites, indépendamment de leur régime d’imposition des bénéfices ou de celui des sociétés qui les détiennent.
 
 L’identité de traitement consiste en une extension de la consolidation du chiffre d’affaires, qui sera désormais applicable à toutes les entreprises membres d’un groupe qui satisfont aux conditions de détention de capital prévues pour l’intégration fiscale, c’est-à-dire une détention d’au moins 95 % du capital.
 
 ## Sont indifférents :
 
-## – le fait que ces entreprises soient membres d’un groupe fiscalement intégré ou non (parce qu’elles ne le souhaitent pas, ou parce qu’elles ne le peuvent pas – telles les entreprises soumises à l’impôt sur le revenu) ;
+- le fait que ces entreprises soient membres d’un groupe fiscalement intégré ou non (parce qu’elles ne le souhaitent pas, ou parce qu’elles ne le peuvent pas – telles les entreprises soumises à l’impôt sur le revenu) ;
 
 - le fait que ces entreprises soient détenues par une société étrangère, peu important également le régime d’imposition et la composition du capital de celle-ci (le chiffre d’affaires de la société étrangère n’est pas pris en compte pour le calcul du taux effectif de CVAE des sociétés françaises).
 
-## ● Le présent article conserve la clause de sauvegarde applicable lorsque la somme des chiffres d’affaires des sociétés est inférieure à 7,63 millions d’euros, hypothèse dans laquelle le chiffre d’affaires retenu pour chaque société est le sien, non celui du groupe.
+- Le présent article conserve la clause de sauvegarde applicable lorsque la somme des chiffres d’affaires des sociétés est inférieure à 7,63 millions d’euros, hypothèse dans laquelle le chiffre d’affaires retenu pour chaque société est le sien, non celui du groupe.
 
 Cependant, compte tenu de la rédaction du second alinéa du I bis, qui prévoyait cette clause et qui n’a pas été censuré, une nouvelle écriture était nécessaire afin de ne plus faire référence à l’intégration fiscale : c’est ce à quoi s’emploie le dispositif proposé.
 
 <!-- p. 215 -->
 <!-- entete-page: — 215 — -->
 
-● La solution proposée par le Gouvernement est similaire, dans son architecture, à celle retenue dans la loi de finances rectificative pour 2016 s’agissant du champ de l’exonération de la contribution de 3 % sur les revenus distribués (1).
+- La solution proposée par le Gouvernement est similaire, dans son architecture, à celle retenue dans la loi de finances rectificative pour 2016 s’agissant du champ de l’exonération de la contribution de 3 % sur les revenus distribués (1).
 
-## ● Compte tenu de l’absence de précision particulière sur l’entrée en vigueur de ce dispositif, ce dernier sera applicable dès l’entrée en vigueur de la loi de finances résultant de l’adoption du présent projet de loi de finances.
+- Compte tenu de l’absence de précision particulière sur l’entrée en vigueur de ce dispositif, ce dernier sera applicable dès l’entrée en vigueur de la loi de finances résultant de l’adoption du présent projet de loi de finances.
 
 #### B. LES MODIFICATIONS DES MODALITÉS DE RÉPARTITION DU PRODUIT DE CVAE
 
@@ -5152,7 +5146,7 @@ Le II du présent article (alinéa 11) vise à abroger l’article 51 de la loi 
 
 - l’assiette de la CVAE limiterait par elle-même les schémas d’optimisation : les dividendes distribués entre filiales et société mère, de même que les loyers afférents à des périodes de plus de six mois, ne peuvent entraîner une variation artificielle de la valeur ajoutée au sens de la CVAE au sein du groupe ;
 
-## – le taux effectif supporté par les sociétés membres d’un groupe fiscalement intégré est le même, puisque le chiffre d’affaires est consolidé au niveau du groupe ;
+- le taux effectif supporté par les sociétés membres d’un groupe fiscalement intégré est le même, puisque le chiffre d’affaires est consolidé au niveau du groupe ;
 
 - la réforme accroît le manque de lisibilité : la variation du produit de CVAE perçu par chaque collectivité, déjà difficile à anticiper, dépendra en outre des décisions prises par la société tête de groupe au sujet du périmètre du groupe (or 22 % des groupes fiscalement intégrés changent de périmètre chaque année). Cela pourrait concerner près de 57 % de la CVAE répartie ;
 
@@ -5161,7 +5155,7 @@ Le II du présent article (alinéa 11) vise à abroger l’article 51 de la loi 
 <!-- p. 216 -->
 <!-- entete-page: — 216 — -->
 
-## – la charge administrative des entreprises mono-établissement sera alourdie : dispensées jusque-là de déclarer leurs effectifs, elles devront désormais le faire.
+- la charge administrative des entreprises mono-établissement sera alourdie : dispensées jusque-là de déclarer leurs effectifs, elles devront désormais le faire.
 
 #### 3. Les observations du Rapporteur général
 
@@ -5301,7 +5295,7 @@ Source : évaluation préalable.
 
 - 300 millions de recettes supplémentaires au titre de la CVAE due par les entreprises membres d’un groupe fiscalement intégré, par rapport à l’état du droit résultant de la décision du Conseil constitutionnel (il s’agit donc d’un gain relatif correspondant au rétablissement du droit antérieur à la censure) ;
 
-## – 40 millions de recettes supplémentaires au titre de la CVAE due par les entreprises nouvellement incluses dans le champ de la consolidation (il s’agit là d’un gain net, y compris par rapport au droit antérieur à la censure).
+- 40 millions de recettes supplémentaires au titre de la CVAE due par les entreprises nouvellement incluses dans le champ de la consolidation (il s’agit là d’un gain net, y compris par rapport au droit antérieur à la censure).
 
 #### 2. La particularité de l’impact budgétaire en 2019
 
@@ -5314,9 +5308,9 @@ Si l’État enregistrera un gain pérenne, en 2019, ce seront les collectivité
 
 En conséquence, la variation du montant des acomptes versés une année donnée ne conduit à un ajustement via le dégrèvement barémique que deux ans plus tard. S’agissant de l’impact du dispositif proposé en 2019, la justification est la suivante :
 
-## – pour l’État, une neutralisation du gain dû aux surplus d’acomptes encaissés en 2019 par une augmentation égale des acomptes distribués cette même année aux collectivités (qui correspondent aux acomptes payés en 2018 à l’État) ;
+- pour l’État, une neutralisation du gain dû aux surplus d’acomptes encaissés en 2019 par une augmentation égale des acomptes distribués cette même année aux collectivités (qui correspondent aux acomptes payés en 2018 à l’État) ;
 
-## – pour les collectivités, un gain net dû à l’augmentation des acomptes 2018 distribués en 2019 et à la perception du dégrèvement barémique 2017, plus élevé en raison d’un montant d’acomptes moindre cette année-là.
+- pour les collectivités, un gain net dû à l’augmentation des acomptes 2018 distribués en 2019 et à la perception du dégrèvement barémique 2017, plus élevé en raison d’un montant d’acomptes moindre cette année-là.
 
 ## À compter de 2020, en revanche, le dégrèvement barémique comme les acomptes correspondraient au droit issu du présent article, entraînant ainsi une économie pour l’État qui s’avère neutre pour les collectivités territoriales.
 
@@ -5568,11 +5562,11 @@ Le montant de l’ensemble des dépenses ouvrant droit au crédit d’impôt ne 
 
 ## Le dispositif en vigueur résulte de nombreux aménagements réalisés au cours des années précédentes.
 
-● À compter de la loi de finances pour 2011 (1), les modifications apportées au dispositif ont visé pour l’essentiel à renforcer la maîtrise de la dépense fiscale, alors que celle-ci avait fortement crû depuis 2005. Les lois de finances pour 2011 et pour 2012 (2) sont ainsi venues réduire les taux du crédit d’impôt et supprimer certaines dépenses éligibles à l’avantage fiscal.
+- À compter de la loi de finances pour 2011 (1), les modifications apportées au dispositif ont visé pour l’essentiel à renforcer la maîtrise de la dépense fiscale, alors que celle-ci avait fortement crû depuis 2005. Les lois de finances pour 2011 et pour 2012 (2) sont ainsi venues réduire les taux du crédit d’impôt et supprimer certaines dépenses éligibles à l’avantage fiscal.
 
 S’inscrivant dans cet objectif de rationalisation de la dépense fiscale, la loi de finances pour 2014 (3) a procédé à une réforme d’ampleur : elle a notamment subordonné le bénéfice de l’avantage fiscal à la réalisation d’un « bouquet » de travaux, sauf pour les contribuables dont le RFR était inférieur à certains plafonds (4), tout en harmonisant et simplifiant les taux applicables aux différents équipements, et en excluant les propriétaires bailleurs du bénéfice de l’avantage fiscal.
 
-● Puis la loi de finances pour 2015 est venue rompre avec les mesures précédentes en faveur de la réduction de la dépense fiscale, en réformant à nouveau le CIDD, devenu le CITE, afin de le rendre plus attractif et d’inciter davantage les ménages à investir dans la rénovation énergétique de leur logement.
+- Puis la loi de finances pour 2015 est venue rompre avec les mesures précédentes en faveur de la réduction de la dépense fiscale, en réformant à nouveau le CIDD, devenu le CITE, afin de le rendre plus attractif et d’inciter davantage les ménages à investir dans la rénovation énergétique de leur logement.
 
 De nouveaux équipements sont devenus éligibles au crédit d’impôt (5), tandis que la condition de réaliser un « bouquet » de travaux pour obtenir l’avantage fiscal – pour les contribuables dont les ressources sont supérieures à certains seuils – a été supprimée. Le taux du crédit d’impôt a été porté à 30 % pour l’ensemble des dépenses, au lieu, auparavant, de 15 % ou 25 % selon les cas.
 
@@ -5587,7 +5581,7 @@ pour véhicule électrique ; pour les seuls logements situés dans un départeme
 <!-- p. 234 -->
 <!-- entete-page: — 234 — -->
 
-● Alors que l’avantage fiscal devait s’appliquer pour les dépenses payées jusqu’au 31 décembre 2015, la loi de finances pour 2016 (1) a prorogé le dispositif d’une année, jusqu’au 31 décembre 2016, tout en apportant quelques aménagements de portée mineure.
+- Alors que l’avantage fiscal devait s’appliquer pour les dépenses payées jusqu’au 31 décembre 2015, la loi de finances pour 2016 (1) a prorogé le dispositif d’une année, jusqu’au 31 décembre 2016, tout en apportant quelques aménagements de portée mineure.
 
 Les dépenses relatives à l’installation de chaudières à condensation et d’équipements de production d’électricité fonctionnant à partir de l’énergie éolienne ont été exclues du bénéfice du crédit d’impôt, tandis que les chaudières à haute performance énergétique sont devenues éligibles.
 
@@ -5597,7 +5591,7 @@ Le montant du crédit d’impôt applicable aux équipements mixtes, qui combine
 
 Enfin, le bénéfice du CITE a été conditionné à la réalisation par l’entreprise d’une visite préalable à l’établissement du devis afférent aux travaux (cette obligation ne concernant toutefois que les travaux dont l’éligibilité au CITE est subordonnée au respect par l’entreprise de critères de qualification).
 
-● Enfin, la loi de finances pour 2017 (2) est venue proroger d’une année supplémentaire le bénéfice du crédit d’impôt, soit jusqu’au 31 décembre 2017, tout en étendant la possibilité de cumuler cet avantage avec l’éco-prêt à taux zéro à tous les contribuables, quelles que soient leurs ressources, de façon rétroactive, à compter du 1er mars 2016.
+- Enfin, la loi de finances pour 2017 (2) est venue proroger d’une année supplémentaire le bénéfice du crédit d’impôt, soit jusqu’au 31 décembre 2017, tout en étendant la possibilité de cumuler cet avantage avec l’éco-prêt à taux zéro à tous les contribuables, quelles que soient leurs ressources, de façon rétroactive, à compter du 1er mars 2016.
 
 (1) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, article 106. (2) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, article 23.
 
@@ -5619,7 +5613,7 @@ Enfin, le bénéfice du CITE a été conditionné à la réalisation par l’ent
 
 #### B. UNE ÉVOLUTION CONTRASTÉE DE LA DÉPENSE FISCALE
 
-## ● La dépense fiscale afférente au CITE a connu de fortes fluctuations dans le temps, sous l’effet des différentes réformes intervenues, telles que présentées supra.
+- La dépense fiscale afférente au CITE a connu de fortes fluctuations dans le temps, sous l’effet des différentes réformes intervenues, telles que présentées supra.
 
 <!-- p. 236 -->
 <!-- entete-page: — 236 — -->
@@ -5632,7 +5626,7 @@ En revanche, la réforme réalisée en loi de finances pour 2014 n’a trouvé �
 
 Par ailleurs, si cette même évaluation préalable avait chiffré la dépense fiscale pour l’année 2016 à environ 1,4 milliard d’euros, au titre des dépenses exposées en 2015, elle s’est avérée in fine sensiblement plus élevée, en atteignant près de 1,7 milliard d’euros – soit un « dérapage » de l’ordre de 300 millions d’euros. Le montant de la dépense fiscale devrait être équivalent en 2017, soit 1 675 millions d’euros.
 
-● Le nombre de bénéficiaires de l’avantage fiscal a connu des fluctuations similaires, avec une nette diminution, néanmoins moins forte que celle de la dépense fiscale, entre 2010 et 2015. Cela s’est traduit par une forte baisse du gain moyen retiré par les foyers bénéficiaires, puisque ce gain est passé de 1 683 euros en 2010 à 792 euros en 2013. Ce chiffre a néanmoins augmenté à nouveau à partir de 2015, sous l’effet notamment de la hausse du taux du crédit d’impôt, pour atteindre 1 429 euros en 2016.
+- Le nombre de bénéficiaires de l’avantage fiscal a connu des fluctuations similaires, avec une nette diminution, néanmoins moins forte que celle de la dépense fiscale, entre 2010 et 2015. Cela s’est traduit par une forte baisse du gain moyen retiré par les foyers bénéficiaires, puisque ce gain est passé de 1 683 euros en 2010 à 792 euros en 2013. Ce chiffre a néanmoins augmenté à nouveau à partir de 2015, sous l’effet notamment de la hausse du taux du crédit d’impôt, pour atteindre 1 429 euros en 2016.
 
 <!-- p. 237 -->
 <!-- entete-page: — 237 — -->
@@ -5649,7 +5643,7 @@ Source : Évaluations des voies et moyens, tome II, annexe aux projets de loi de
 
 #### II. LE CONTEXTE ÉCONOMIQUE ET BUDGÉTAIRE
 
-● Le secteur du bâtiment est, avec ceux des transports et l’énergie, l’un des plus concernés par la problématique de la transition énergétique et, plus particulièrement, par la question des économies d’énergie. En effet, les bâtiments représentent 44 % de la consommation finale d’énergie dans notre pays, que le
+- Le secteur du bâtiment est, avec ceux des transports et l’énergie, l’un des plus concernés par la problématique de la transition énergétique et, plus particulièrement, par la question des économies d’énergie. En effet, les bâtiments représentent 44 % de la consommation finale d’énergie dans notre pays, que le
 
 <!-- p. 238 -->
 <!-- entete-page: — 238 — -->
@@ -5658,7 +5652,7 @@ Source : Évaluations des voies et moyens, tome II, annexe aux projets de loi de
 
 Par ailleurs, les travaux d’entretien et d’amélioration des logements représentaient un chiffre d’affaires de l’ordre de 44 milliards d’euros en 2016, selon les derniers chiffres rendus publics par la Fédération française du bâtiment (2). Ce chiffre peut être mis en regard avec les données, portant spécifiquement sur les travaux de rénovation énergétique, figurant dans l’étude OPEN publiée au mois de mai 2016 par l’ADEME (3) : plus de 3,5 millions de logements ont fait l’objet d’une rénovation énergétique en 2014, ce qui correspond à un chiffre d’affaires de plus de 35 milliards d’euros.
 
-● La rénovation énergétique de leur logement représente pour les ménages un investissement coûteux (en moyenne près de 10 000 euros par logement selon l’étude OPEN précitée), qui n’est rentable qu’à long terme. Il apparaît donc nécessaire d’inciter à de tels travaux de rénovation énergétique, par des outils fiscaux et budgétaires.
+- La rénovation énergétique de leur logement représente pour les ménages un investissement coûteux (en moyenne près de 10 000 euros par logement selon l’étude OPEN précitée), qui n’est rentable qu’à long terme. Il apparaît donc nécessaire d’inciter à de tels travaux de rénovation énergétique, par des outils fiscaux et budgétaires.
 
 À cet égard, outre le CITE, d’autres dispositifs fiscaux concourent à favoriser les opérations améliorant la performance énergétique des logements : depuis la loi de finances pour 2014 (4), un taux réduit de TVA de 5,5 % est applicable aux travaux d’amélioration de la qualité énergétique des locaux à usage d’habitation achevés depuis plus de deux ans, et ce pour un coût de 1,18 milliard d’euros en 2016. Créé en 2009 (5), l’éco-prêt à taux zéro, ou éco-PTZ, permet également aux ménages de financer de tels travaux, pour une dépense fiscale afférente de 75 millions d’euros en 2016 (6). S’y ajoutent également des aides spécifiques, comme celles versées aux ménages par l’Agence nationale de l’habitat (ANAH) sous condition de ressources, ainsi que le dispositif des certificats d’économies d’énergie.
 
@@ -5677,9 +5671,9 @@ L’article 3 de cette loi énonce en outre : « La France se fixe comme objecti
 
 #### A. LA PROROGATION D’UNE ANNÉE DU CITE
 
-● Le a du 1° et le 2° du A du I visent à proroger d’une année le bénéfice du CITE : seraient éligibles au crédit d’impôt les dépenses payées au titre de l’acquisition des équipements mentionnés au 1 de l’article 200 quater du CGI jusqu’au 31 décembre 2018, au lieu du 31 décembre 2017. Cette mesure s’inscrit dans le prolongement des deux précédentes prorogations, intervenues en lois de finances pour 2016 et pour 2017.
+- Le a du 1° et le 2° du A du I visent à proroger d’une année le bénéfice du CITE : seraient éligibles au crédit d’impôt les dépenses payées au titre de l’acquisition des équipements mentionnés au 1 de l’article 200 quater du CGI jusqu’au 31 décembre 2018, au lieu du 31 décembre 2017. Cette mesure s’inscrit dans le prolongement des deux précédentes prorogations, intervenues en lois de finances pour 2016 et pour 2017.
 
-● Dans le cadre de la campagne présidentielle, le Président de la République s’est engagé à transformer le CITE en « prime immédiatement perceptible au moment des travaux, et non l’année suivante » ; de fait, les foyers fiscaux bénéficient par construction de l’avantage fiscal en août de l’année suivant celle de la réalisation des travaux, et doivent faire l’avance des fonds. L’objectif affiché est de lever la contrainte de liquidité et d’accompagner le plus efficacement possible la politique de rénovation des logements. Cet engagement a été confirmé lors de la présentation des premières mesures du Plan Climat, le 19 septembre dernier, par le ministre de la transition écologique et solidaire, dans le cadre du « Paquet solidarité climatique ».
+- Dans le cadre de la campagne présidentielle, le Président de la République s’est engagé à transformer le CITE en « prime immédiatement perceptible au moment des travaux, et non l’année suivante » ; de fait, les foyers fiscaux bénéficient par construction de l’avantage fiscal en août de l’année suivant celle de la réalisation des travaux, et doivent faire l’avance des fonds. L’objectif affiché est de lever la contrainte de liquidité et d’accompagner le plus efficacement possible la politique de rénovation des logements. Cet engagement a été confirmé lors de la présentation des premières mesures du Plan Climat, le 19 septembre dernier, par le ministre de la transition écologique et solidaire, dans le cadre du « Paquet solidarité climatique ».
 
 Néanmoins, la mise en place d’un dispositif de primes, fondé sur des subventions budgétaires, en lieu et place du crédit d’impôt, ne peut être réalisée avant le 31 décembre 2017, et devrait intervenir en 2019 : aux termes de l’évaluation préalable, pour l’année 2018, « à défaut de dispositif public alternatif […], la prorogation du CITE s’impose comme une nécessité pour permettre de poursuivre la rénovation du parc de logements, de soutenir la montée en puissance des professionnels sur les travaux de rénovation énergétique et de réduire la facture énergétique des ménages ».
 
@@ -5700,7 +5694,7 @@ Néanmoins, le A du II prévoit des dispositions transitoires, afin de ne pas p�
 
 #### 2. L’exclusion des fenêtres, volets isolants et portes du champ du CITE à compter du 28 mars 2018, après une diminution du taux entre le 27 septembre 2017 et le 27 mars 2018
 
-## ● Le présent article vient exclure les dépenses au titre de matériaux d’isolation thermique des parois vitrées, des volets isolants et des portes donnant sur l’extérieur du champ de l’avantage fiscal, en deux étapes.
+- Le présent article vient exclure les dépenses au titre de matériaux d’isolation thermique des parois vitrées, des volets isolants et des portes donnant sur l’extérieur du champ de l’avantage fiscal, en deux étapes.
 
 ## Dans un premier temps, le taux du crédit d’impôt applicable à ces équipements serait divisé par deux, passant de 30 % à 15 %, pour les dépenses payées entre le 27 septembre 2017 et le 27 mars 2018 (3° du A du I).
 
@@ -5735,13 +5729,13 @@ Ces graphiques permettent de constater le montant considérable des dépenses au
 <!-- p. 243 -->
 <!-- entete-page: — 243 — -->
 
-● Cette mesure d’exclusion des dépenses au titre des fenêtres, volets isolants et portes d’entrée s’appuie sur les conclusions du rapport de l’Inspection générale des finances et du Conseil général de l’environnement et du développement durable sur les aides à la rénovation énergétique des logements privés, réalisé sur le fondement de l’article 23 de la loi de finances pour 2017. Ce rapport souligne que les dépenses d’isolation thermique des parois vitrées, des volets isolants et des portes donnant sur l’extérieur sont d’une moindre efficience que d’autres composantes du CITE : il relève que le montant moyen de crédit d’impôt nécessaire pour permettre une économie d’un mégawattheure en réalisant l’isolation des parois vitrées est de 1 350 euros, alors qu’il n’est que de 100 euros pour l’isolation de la toiture.
+- Cette mesure d’exclusion des dépenses au titre des fenêtres, volets isolants et portes d’entrée s’appuie sur les conclusions du rapport de l’Inspection générale des finances et du Conseil général de l’environnement et du développement durable sur les aides à la rénovation énergétique des logements privés, réalisé sur le fondement de l’article 23 de la loi de finances pour 2017. Ce rapport souligne que les dépenses d’isolation thermique des parois vitrées, des volets isolants et des portes donnant sur l’extérieur sont d’une moindre efficience que d’autres composantes du CITE : il relève que le montant moyen de crédit d’impôt nécessaire pour permettre une économie d’un mégawattheure en réalisant l’isolation des parois vitrées est de 1 350 euros, alors qu’il n’est que de 100 euros pour l’isolation de la toiture.
 
 Par ailleurs, le rapport met en avant le fait que cette catégorie de dépenses emporte des effets d’aubaine, alors que l’attrait des contribuables pour ces équipements résulte autant de préoccupations de confort (isolation phonique, par exemple) et de sécurité (portes blindées) que de préoccupations environnementales.
 
 ## Il s’agit donc, aux termes de l’évaluation préalable, de « recentrer le crédit d’impôt vers les matériaux, équipements et appareils présentant le meilleur rapport coût-bénéfice environnemental ».
 
-● De même que pour les chaudières au fioul, le II du présent article prévoit des dispositions transitoires : dès lors les contribuables pourraient justifier d’un devis et du versement d’un acompte avant le 27 septembre 2017, dans un cas (A du II) ou avant le 27 mars 2018, dans l’autre (B du II), ils pourraient bénéficier du taux du crédit d’impôt à 30 %, pour le premier cas, ou du maintien de l’avantage fiscal, au taux de 15 % cette fois, pour le second, et ce à la condition que les dépenses soient payées avant le 31 décembre 2018.
+- De même que pour les chaudières au fioul, le II du présent article prévoit des dispositions transitoires : dès lors les contribuables pourraient justifier d’un devis et du versement d’un acompte avant le 27 septembre 2017, dans un cas (A du II) ou avant le 27 mars 2018, dans l’autre (B du II), ils pourraient bénéficier du taux du crédit d’impôt à 30 %, pour le premier cas, ou du maintien de l’avantage fiscal, au taux de 15 % cette fois, pour le second, et ce à la condition que les dépenses soient payées avant le 31 décembre 2018.
 
 #### 3. Le maintien du taux réduit de TVA pour ces catégories d’équipements
 
@@ -5758,13 +5752,13 @@ du I dispose que le champ des travaux éligibles au taux réduit de TVA serait d
 
 #### IV. L’IMPACT BUDGÉTAIRE ATTENDU
 
-● L’exclusion des chaudières à fioul du champ du CITE et la diminution du taux applicable aux fenêtres, volets isolants et portes dès le 27 septembre 2017 ont des incidences budgétaires en 2018, en se traduisant par un gain – soit des moindres pertes de recettes d’impôt sur le revenu – de 115 millions d’euros.
+- L’exclusion des chaudières à fioul du champ du CITE et la diminution du taux applicable aux fenêtres, volets isolants et portes dès le 27 septembre 2017 ont des incidences budgétaires en 2018, en se traduisant par un gain – soit des moindres pertes de recettes d’impôt sur le revenu – de 115 millions d’euros.
 
 En effet, le gain de l’application d’un taux de CITE divisé par deux sur les fenêtres, portes et volets roulants est estimé à 450 millions d’année en année pleine, soit 112,5 millions d’euros sur les trois derniers mois de l’année 2017. Quant aux chaudières à fioul, le gain résultant de leur exclusion du CITE est estimé à 13 millions d’euros en année pleine, donc 3,25 millions d’euros entre octobre et décembre 2017. Au total, le gain devrait atteindre 115 millions d’euros pour l’année 2018.
 
 En se fondant sur les prévisions de dépense fiscale pour 2017, estimées à 1 675 millions d’euros, la dépense fiscale au titre du CITE peut être évaluée à 1 560 millions d’euros en 2018 (soit 1 675 millions minorés des 115 millions d’euros de gain).
 
-● Au titre de l’année 2019, se cumuleront les effets de l’application du taux réduit de 15 %, jusqu’au 27 mars 2018, pour les fenêtres, volets isolants et portes, puis de leur exclusion du CITE, à compter du 28 mars, ainsi que ceux de l’exclusion des chaudières à fioul.
+- Au titre de l’année 2019, se cumuleront les effets de l’application du taux réduit de 15 %, jusqu’au 27 mars 2018, pour les fenêtres, volets isolants et portes, puis de leur exclusion du CITE, à compter du 28 mars, ainsi que ceux de l’exclusion des chaudières à fioul.
 
 In fine, la dépense fiscale totale pour l’année 2019 est estimée à 875 millions d’euros, soit les 1 675 millions d’euros correspondant à la reconduction de la dépense fiscale de 2017, dont seraient défalqués 112,5 millions au titre du taux réduit à 15 % sur les fenêtres, volets isolants et portes, pendant les trois premiers mois de 2018, 675 millions résultant de l’exclusion de ces équipements du CITE pour les neuf derniers mois de 2018, ainsi que 13 millions au titre de l’exclusion des chaudières à fioul en année pleine.
 
@@ -6186,14 +6180,14 @@ Afin de compenser le manque à gagner lié à la suppression de l’écotaxe poi
 
 ## Par la suite, plusieurs mesures sont venues modifier la part fixe des tarifs de TICPE applicable aux carburants, en particulier dans la perspective de réduire les écarts de tarifs entre les essences et le gazole :
 
-## – la loi de finances pour 2015 a mis en place une hausse d’un centime par litre sur le gazole et une baisse de 2 centimes par litre sur l’essence SP 95-E 10 ;
+- la loi de finances pour 2015 a mis en place une hausse d’un centime par litre sur le gazole et une baisse de 2 centimes par litre sur l’essence SP 95-E 10 ;
 
 - la loi de finances rectificative pour 2016 (2) a mis en place une hausse d’un centime par litre sur le gazole et une baisse d’un centime par litre pour l’ensemble des essences ; (1) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015. (2) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016.
 
 <!-- p. 263 -->
 <!-- entete-page: — 263 — -->
 
-## – la loi de finances pour 2016 (1) a diminué le tarif de TICPE appliqué sur l’essence d’un centime par litre et augmenté le tarif appliqué sur le gazole d’un centime par litre.
+- la loi de finances pour 2016 (1) a diminué le tarif de TICPE appliqué sur l’essence d’un centime par litre et augmenté le tarif appliqué sur le gazole d’un centime par litre.
 
 #### II. LE CONTEXTE ÉCONOMIQUE ET BUDGÉTAIRE
 
@@ -6203,11 +6197,11 @@ La hausse progressive de la composante carbone depuis 2014 a conduit à une augm
 
 La hausse des tarifs de la TICPE induit une hausse du coût de l’énergie dont de nombreux secteurs économiques sont préservés, en raison de la grande sensibilité des prix de l’énergie sur la rentabilité économique de leurs activités. L’article 265 bis du code des douanes dispose que l’ensemble des produits énergétiques sont admis en exonération de TICPE lorsqu’ils sont destinés à être utilisés comme carburant ou combustible :
 
-## – pour les aéronefs utilisés dans le cadre d’opérations de transport de personnes, de transport de marchandises, ainsi que pour la réalisation de prestations de services à titre onéreux ;
+- pour les aéronefs utilisés dans le cadre d’opérations de transport de personnes, de transport de marchandises, ainsi que pour la réalisation de prestations de services à titre onéreux ;
 
-## – pour les navires de pêche et les navires utilisés dans le cadre d’opérations de transport de personnes, de transport de marchandises, ainsi que pour la réalisation de prestations de services à titre onéreux ;
+- pour les navires de pêche et les navires utilisés dans le cadre d’opérations de transport de personnes, de transport de marchandises, ainsi que pour la réalisation de prestations de services à titre onéreux ;
 
-## – pour le transport de marchandises sur les voies navigables intérieures.
+- pour le transport de marchandises sur les voies navigables intérieures.
 
 ## L’article 265 nonies du même code protège les industries grandes consommatrices d’énergie pour leurs consommations de produits énergétiques à usage combustible :
 
@@ -6218,15 +6212,15 @@ La hausse des tarifs de la TICPE induit une hausse du coût de l’énergie dont
 <!-- p. 264 -->
 <!-- entete-page: — 264 — -->
 
-## – les installations grandes consommatrices d’énergie exposées à un risque important de fuite de carbone bénéficient des tarifs des TIC en vigueur au 31 décembre 2014, majorés pour la seule TICGN de 0,33 euro par mégawattheure.
+- les installations grandes consommatrices d’énergie exposées à un risque important de fuite de carbone bénéficient des tarifs des TIC en vigueur au 31 décembre 2014, majorés pour la seule TICGN de 0,33 euro par mégawattheure.
 
 De plus, le II de l’article 32 de la loi de finances pour 2014 (1) fait bénéficier les professionnels agricoles d’un remboursement partiel des TIC perçues sur les carburants utilisés pour les besoins de leurs activités agricoles. Le montant du remboursement est calculé en appliquant aux volumes consommés le résultat de la différence entre le tarif applicable à ces mêmes produits et 3,86 euros par hectolitre pour le gazole non routier, 0,185 euro par centaine de kilogrammes pour le fioul lourd et 0,119 euro par millier de kilowattheures pour le gaz naturel. En conséquence, pour les consommations de 2017, le montant du remboursement est fixé comme suit :
 
-## – 11,23 euros par hectolitre de gazole non routier (TICPE) ;
+- 11,23 euros par hectolitre de gazole non routier (TICPE) ;
 
-## – 9,36 euros par centaine de kilogrammes de fioul lourd (TICPE) ;
+- 9,36 euros par centaine de kilogrammes de fioul lourd (TICPE) ;
 
-## – 5,76 euros par millier de kilowattheures de gaz naturel (TICGN).
+- 5,76 euros par millier de kilowattheures de gaz naturel (TICGN).
 
 Le secteur de l’agriculture bénéficie également, au même titre que d’autres secteurs, d’un taux réduit de TICPE sur le gazole, si ce dernier est utilisé comme gazole non routier (GNR). Il s’agit de gazole destiné non pas à être utilisé comme carburant dans des véhicules routiers, mais à des usages spécifiques listés par l’arrêté du 10 novembre 2011 (2) et notamment les autorails et les locomotives, les tracteurs de type agricole ou forestier destinés à l’emploi dans une exploitation agricole ou forestière, les véhicules et engins mobiles destinés à une utilisation hors voie publique sous réserve qu’ils soient utilisés à des fins industrielles ou commerciales, etc.
 
@@ -6245,11 +6239,11 @@ L’ensemble des mécanismes de remboursement ci-dessus conduisent à préserver
 
 La différence entre le prix payé par les particuliers et celui par les secteurs bénéficiant d’un remboursement tend à s’accroître progressivement en fonction de la hausse progressive de la valeur de la tonne de carbone et des tarifs de TICPE associés :
 
-## – les exploitants de taxis bénéficiaient d’une différence de TICPE de 13 centimes d’euro en 2014 contre 23 centimes d’euro en 2017 ;
+- les exploitants de taxis bénéficiaient d’une différence de TICPE de 13 centimes d’euro en 2014 contre 23 centimes d’euro en 2017 ;
 
-## – le transport routier de marchandises bénéficiait d’une différence de TICPE de 4 centimes d’euro en 2014 contre 10 centimes d’euro en 2017 ;
+- le transport routier de marchandises bénéficiait d’une différence de TICPE de 4 centimes d’euro en 2014 contre 10 centimes d’euro en 2017 ;
 
-## – le transport public routier en commun de voyageurs bénéficiait d’une différence de TICPE de 4 centimes d’euro en 2014 contre 14 centimes d’euro en 2017.
+- le transport public routier en commun de voyageurs bénéficiait d’une différence de TICPE de 4 centimes d’euro en 2014 contre 14 centimes d’euro en 2017.
 
 <!-- p. 266 -->
 <!-- entete-page: — 266 — -->
@@ -6419,12 +6413,12 @@ La convergence fiscale entre l’essence et le gazole sera atteinte à l’horiz
 
 ## En 2018, les taxes sur les carburants routiers auront ainsi augmenté par rapport à l’année 2017 de :
 
-## – 3,22 centimes de TICPE et 0,64 centime de TVA par litre d’essence SP 95, soit un total de 3,86 centimes par litre (soit une hausse des taxes de 4,4 %) ;
+- 3,22 centimes de TICPE et 0,64 centime de TVA par litre d’essence SP 95, soit un total de 3,86 centimes par litre (soit une hausse des taxes de 4,4 %) ;
 
 <!-- p. 272 -->
 <!-- entete-page: — 272 — -->
 
-## – 6,33 centimes de TICPE (dont 2,6 centimes de composante fixe) et 1,27 centime de TVA par litre de gazole, soit un total de 7,60 centimes par litre (soit une hausse des taxes de 10,4 %).
+- 6,33 centimes de TICPE (dont 2,6 centimes de composante fixe) et 1,27 centime de TVA par litre de gazole, soit un total de 7,60 centimes par litre (soit une hausse des taxes de 10,4 %).
 
 En conséquence, compte tenu du prix moyen actuel des carburants vendus « à la pompe » au 15 septembre 2017 (1,20 euro par litre pour le gazole et 1,36 euro pour le SP 95), la hausse totale de taxation devrait faire mécaniquement augmenter, l’an prochain, le prix du gazole de 6,3 % et celui de l’essence SP 95 de 2,8 %.
 
@@ -6432,9 +6426,9 @@ Il convient toutefois de rappeler que l’évolution réelle du prix du gazole e
 
 ## À l’horizon 2022, les taxes sur les carburants routiers auront ainsi augmenté par rapport à l’année 2017 de :
 
-## – 12,73 centimes de TICPE et 2,55 centimes de TVA par litre d’essence SP 95, soit un total de 15,28 centimes par litre (soit une hausse des taxes de 17 %) ;
+- 12,73 centimes de TICPE et 2,55 centimes de TVA par litre d’essence SP 95, soit un total de 15,28 centimes par litre (soit une hausse des taxes de 17 %) ;
 
-## – 25,16 centimes de TICPE (dont 10,4 centimes de composante fixe) et 5,03 centimes de TVA par litre de gazole, soit un total de 30,19 centimes par litre (soit une hausse des taxes de 41 %).
+- 25,16 centimes de TICPE (dont 10,4 centimes de composante fixe) et 5,03 centimes de TVA par litre de gazole, soit un total de 30,19 centimes par litre (soit une hausse des taxes de 41 %).
 
 <!-- p. 273 -->
 <!-- entete-page: — 273 — -->
@@ -6517,30 +6511,30 @@ d’euros et, enfin, le compte d’affectation spéciale Transition énergétiqu
 
 Enfin, la hausse des recettes fiscales en provenance des TIC est limitée par l’augmentation mécanique de nombreuses dépenses fiscales relatives aux TIC du fait de l’existence de planchers de remboursement pour certains secteurs économiques. Par exemple, la différence entre la TICPE acquittée sur un litre de carburant par les particuliers et celle acquittée par les secteurs bénéficiant d’un mécanisme de remboursement tend à s’accroître progressivement en fonction de la hausse progressive des tarifs de TICPE :
 
-## – les exploitants de taxis bénéficiaient d’une différence de TICPE de 13 centimes d’euro en 2014 contre 23 centimes d’euro en 2017, et bénéficieront d’une différence de 48 centimes d’euro en 2022 ;
+- les exploitants de taxis bénéficiaient d’une différence de TICPE de 13 centimes d’euro en 2014 contre 23 centimes d’euro en 2017, et bénéficieront d’une différence de 48 centimes d’euro en 2022 ;
 
-## – le transport routier de marchandises bénéficiait d’une différence de TICPE de 4 centimes d’euro en 2014 contre 10 centimes d’euro en 2017, et bénéficiera d’une différence de 35 centimes d’euro en 2022 ;
+- le transport routier de marchandises bénéficiait d’une différence de TICPE de 4 centimes d’euro en 2014 contre 10 centimes d’euro en 2017, et bénéficiera d’une différence de 35 centimes d’euro en 2022 ;
 
-## – le transport public routier en commun de voyageurs bénéficiait d’une différence de TICPE de 4 centimes d’euro en 2014 contre 14 centimes d’euro en 2017, et bénéficiera d’une différence de 39 centimes d’euro en 2022.
+- le transport public routier en commun de voyageurs bénéficiait d’une différence de TICPE de 4 centimes d’euro en 2014 contre 14 centimes d’euro en 2017, et bénéficiera d’une différence de 39 centimes d’euro en 2022.
 
 ## Aussi, les principales dépenses fiscales associées aux TIC s’élèveront en 2018 :
 
-## – à 42 millions d’euros en 2018 au lieu de 35 millions d’euros en 2017 concernant le taux réduit de TICPE pour les carburants utilisés par les taxis ;
+- à 42 millions d’euros en 2018 au lieu de 35 millions d’euros en 2017 concernant le taux réduit de TICPE pour les carburants utilisés par les taxis ;
 
-## – à 515 millions d’euros en 2018 au lieu de 350 millions d’euros en 2017 concernant le taux réduit de TIC au profit des installations intensives en énergie et soumises au régime des quotas d’émission de gaz à effet de serre ;
+- à 515 millions d’euros en 2018 au lieu de 350 millions d’euros en 2017 concernant le taux réduit de TIC au profit des installations intensives en énergie et soumises au régime des quotas d’émission de gaz à effet de serre ;
 
 - à 220 millions d’euros en 2018 au lieu de 180 millions d’euros en 2017 concernant le taux réduit de TIC au profit des installations intensives en énergie et exerçant une activité considérée comme exposée à un risque important de fuite carbone ;
 
-## – à 1 137 millions d’euros en 2018 au lieu de 758 millions d’euros en 2017 concernant le remboursement d’une fraction de TICPE sur le gazole utilisé par certains véhicules routiers de marchandises ;
+- à 1 137 millions d’euros en 2018 au lieu de 758 millions d’euros en 2017 concernant le remboursement d’une fraction de TICPE sur le gazole utilisé par certains véhicules routiers de marchandises ;
 
 (1) Cf. commentaire, dans le présent rapport général, de l’article 23 sur la fixation des recettes et l’élargissement des dépenses du compte d’affectation spéciale Transition énergétique.
 
 <!-- p. 276 -->
 <!-- entete-page: — 276 — -->
 
-## – à 182 millions d’euros en 2018 au lieu de 135 millions d’euros en 2017 concernant le remboursement d’une fraction de TICPE sur le gazole utilisé par les exploitants de transport public routier en commun de voyageurs ;
+- à 182 millions d’euros en 2018 au lieu de 135 millions d’euros en 2017 concernant le remboursement d’une fraction de TICPE sur le gazole utilisé par les exploitants de transport public routier en commun de voyageurs ;
 
-## – à 247 millions d’euros en 2018 au lieu de 197 millions d’euros en 2017 concernant le remboursement partiel en faveur des agriculteurs de la TICPE.
+- à 247 millions d’euros en 2018 au lieu de 197 millions d’euros en 2017 concernant le remboursement partiel en faveur des agriculteurs de la TICPE.
 
 ## Au total, l’ensemble des dépenses fiscales liées à la TICPE s’élèvent en 2018, à 8,39 milliards d’euros contre 7,59 milliards d’euros en 2017, soit une hausse de 10,5 %.
 
@@ -6604,16 +6598,16 @@ IMPACT DE LA HAUSSE DE TICPE SUR LES CARBURANTS POUR DEUX MÉNAGES-TYPES
 
 Pour permettre aux ménages de faire face à la hausse des prix de l’énergie, une partie des recettes dégagées doit venir soutenir des mécanismes de compensation pour permettre à ces derniers de modifier leurs comportements et de réaliser des investissements dans des logements ou véhicules plus économes en énergie. Il existe aujourd’hui de nombreux dispositifs de soutien financier à la rénovation des logements :
 
-## – le crédit d’impôt pour la transition énergétique (CITE) qui permet de déduire 30 % des dépenses éligibles pour certains travaux d’amélioration de la performance énergétique (2) ;
+- le crédit d’impôt pour la transition énergétique (CITE) qui permet de déduire 30 % des dépenses éligibles pour certains travaux d’amélioration de la performance énergétique (2) ;
 
 (1) « Étude sur le kilométrage annuel moyen », L’Argus, n° 4470, 24 septembre 2015, page 6. (2) Cf. commentaire, dans le présent rapport général, de l’article 8 sur la prorogation et l’aménagement du crédit d’impôt pour la transition énergétique (CITE).
 
 <!-- p. 279 -->
 <!-- entete-page: — 279 — -->
 
-## – l’éco-prêt à taux zéro (éco-PTZ) qui est un prêt à taux d’intérêt nul et accessible sans conditions de ressources pour financer un ensemble cohérent de travaux d’amélioration de la performance énergétique ;
+- l’éco-prêt à taux zéro (éco-PTZ) qui est un prêt à taux d’intérêt nul et accessible sans conditions de ressources pour financer un ensemble cohérent de travaux d’amélioration de la performance énergétique ;
 
-## – la TVA au taux réduit de 5,5 % pour les travaux d’amélioration de la performance énergétique ainsi que pour les travaux induits et indissociablement liés ;
+- la TVA au taux réduit de 5,5 % pour les travaux d’amélioration de la performance énergétique ainsi que pour les travaux induits et indissociablement liés ;
 
 - le programme « Habiter Mieux » de l’Agence nationale de l’habitat (ANAH) qui permet, sous certaines conditions, de bénéficier d’une aide et d’un accompagnement pour rénover un logement en vue de diminuer de façon significative les déperditions d’énergie.
 
@@ -7421,12 +7415,12 @@ La commission a adopté cet article sans modification.
 
 ## Les travailleurs indépendants non agricoles assujettis à l’impôt sur le revenu (IR) peuvent relever de deux types de régime d’imposition :
 
-## – le régime réel (dans le cadre des BNC, régime de la « déclaration contrôlée ») ;
+- le régime réel (dans le cadre des BNC, régime de la « déclaration contrôlée ») ;
 
 <!-- p. 312 -->
 <!-- entete-page: — 312 — -->
 
-## – les régimes micro-fiscaux, ou « micro » : les régimes « micro-BIC » et le régime « micro-BNC ».
+- les régimes micro-fiscaux, ou « micro » : les régimes « micro-BIC » et le régime « micro-BNC ».
 
 ## Dans le cadre du régime réel, les bénéfices sont imposés d’après les règles de droit commun, notamment s’agissant de la déductibilité des charges supportées dans l’intérêt de l’exploitation ou encore des amortissements.
 
@@ -7438,30 +7432,30 @@ La commission a adopté cet article sans modification.
 
 ## Deux régimes « micro-BIC » sont prévus à l’article 50-0 du CGI. Le régime « micro-BNC » est prévu à l’article 102 ter du CGI (2).
 
-## ● Pour les BIC tirés d’activités de vente de marchandises, objets, fournitures et denrées à consommer sur place ou à emporter, ainsi qu’à celles de fourniture de logements, hors locations en meublé (3) :
+- Pour les BIC tirés d’activités de vente de marchandises, objets, fournitures et denrées à consommer sur place ou à emporter, ainsi qu’à celles de fourniture de logements, hors locations en meublé (3) :
 
-## – l’abattement est de 71 % ;
+- l’abattement est de 71 % ;
 
-## – sous réserve que le CA HT de l’année précédente n’excède pas 82 800 euros.
+- sous réserve que le CA HT de l’année précédente n’excède pas 82 800 euros.
 
-## ● Pour les BIC tirés d’autres activités industrielles et commerciales, c’est-à-dire essentiellement les prestations de service et la location en meublé (4) :
+- Pour les BIC tirés d’autres activités industrielles et commerciales, c’est-à-dire essentiellement les prestations de service et la location en meublé (4) :
 
-## – l’abattement est de 50 % ;
+- l’abattement est de 50 % ;
 
-## – sous réserve que le CA HT de l’année précédente n’excède pas 33 200 euros.
+- sous réserve que le CA HT de l’année précédente n’excède pas 33 200 euros.
 
 (1) En application de l’article 24 de la loi n° 2014-626 du 18 juin 2014 relative à l’artisanat, au commerce et aux très petites entreprises (dite « Pinel »). (2) Il existe également des régimes « micro » pour les bénéfices agricoles (BA) et les revenus fonciers. Le régime « micro-BA », qui a succédé au forfait agricole et est prévu à l’article 64 bis du CGI, consiste à appliquer à la moyenne des chiffres d’affaires de l’année d’imposition et des deux années précédentes un abattement de 87 %, sous réserve que cette moyenne n’excède pas 82 800 euros. Le régime « micro-foncier », prévu à l’article 32 du CGI, consiste à appliquer aux revenus fonciers, s’ils n’excèdent pas 15 000 euros, un abattement de 30 %. (3) Par exception, toutefois, ce régime « micro-BIC » s’applique aux locations en meublé qui portent sur des résidences de tourisme ou des chambres d’hôtes. (4) L’article 114 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016 a harmonisé le régime fiscal de la location de biens meublés en qualifiant les revenus tirés de celle-ci de BIC, indépendamment du caractère habituel ou non de la location (auparavant, les revenus tirés de locations en meublé faites à titre occasionnel relevaient des revenus fonciers, non des BIC).
 
 <!-- p. 313 -->
 <!-- entete-page: — 313 — -->
 
-## ● Enfin, pour les BNC, le régime « micro » consiste à appliquer aux revenus non commerciaux bruts un abattement de 34 %, sous réserve que le CA HT de l’année précédente n’excède pas 33 200 euros.
+- Enfin, pour les BNC, le régime « micro » consiste à appliquer aux revenus non commerciaux bruts un abattement de 34 %, sous réserve que le CA HT de l’année précédente n’excède pas 33 200 euros.
 
 ## L’abattement, quel que soit le régime, ne peut être inférieur à 305 euros.
 
 Certains contribuables sont toutefois exclus du bénéfice des régimes « micro » à raison de leurs activités (telles que la location de matériels ou de biens de consommation durable ou encore les activités occultes) ou encore de leur forme juridique (comme les sociétés de personnes).
 
-● Dans les trois régimes, des plafonds majorés de chiffre d’affaires sont prévus. Ils permettent aux redevables dont le chiffre d’affaires réalisé en N – 1 excède le plafond normal de continuer à bénéficier du régime « micro », dès lors que celui réalisé en N – 2 n’excède pas le plafond majoré applicable.
+- Dans les trois régimes, des plafonds majorés de chiffre d’affaires sont prévus. Ils permettent aux redevables dont le chiffre d’affaires réalisé en N – 1 excède le plafond normal de continuer à bénéficier du régime « micro », dès lors que celui réalisé en N – 2 n’excède pas le plafond majoré applicable.
 
 ## Depuis 2014, le bénéfice d’un régime « micro » n’est pas perdu lors de l’année de franchissement du plafond, mais seulement à compter de l’année suivante (1).
 
@@ -7494,15 +7488,15 @@ SYNTHÈSE DES RÉGIMES « MICRO » DES TRAVAILLEURS INDÉPENDANTS
 
 ## Au-delà des modalités simplifiées de détermination de l’assiette imposable, les contribuables relevant d’un régime « micro-BIC » ou « micro-BNC » bénéficient d’obligations comptables et fiscales allégées.
 
-## ● Ils sont ainsi dispensés de la tenue d’une comptabilité complète et donc de l’établissement d’un bilan et d’un compte de résultat.
+- Ils sont ainsi dispensés de la tenue d’une comptabilité complète et donc de l’établissement d’un bilan et d’un compte de résultat.
 
 ## Sont seules exigées :
 
 - pour les contribuables relevant du « micro-BIC », la tenue d’un livre-journal retraçant leurs recettes professionnelles ainsi que, pour ceux dont les activités relèvent du commerce ou de l’hébergement, la tenue d’un registre détaillant leurs achats (5 de l’article 50-0 du CGI) ;
 
-## – pour les contribuables relevant du « micro-BNC », la tenue d’un document enregistrant le détail journalier de leurs recettes professionnelles (4 de l’article 102 ter).
+- pour les contribuables relevant du « micro-BNC », la tenue d’un document enregistrant le détail journalier de leurs recettes professionnelles (4 de l’article 102 ter).
 
-● Par ailleurs, la détermination de la valeur ajoutée peut, dans le cadre des régimes « micro », obéir à des règles simplifiées. Sur option des redevables, la contribution économique territoriale (CET) peut être plafonnée en fonction de la valeur ajoutée. Cette dernière, en vertu du 4 du I de l’article 1586 sexies du CGI, est déterminée selon des modalités relativement complexes tenant compte de différents facteurs.
+- Par ailleurs, la détermination de la valeur ajoutée peut, dans le cadre des régimes « micro », obéir à des règles simplifiées. Sur option des redevables, la contribution économique territoriale (CET) peut être plafonnée en fonction de la valeur ajoutée. Cette dernière, en vertu du 4 du I de l’article 1586 sexies du CGI, est déterminée selon des modalités relativement complexes tenant compte de différents facteurs.
 
 Toutefois, en application du a du I de l’article 1647 B sexies du CGI, la valeur ajoutée des contribuables relevant des régimes « micro-BIC » ou « micro-BNC » est, dans le cadre du plafonnement, de la CET, égale à 80 % de la différence entre le montant des recettes et celui des achats.
 
@@ -7511,7 +7505,7 @@ Toutefois, en application du a du I de l’article 1647 B sexies du CGI, la vale
 <!-- p. 315 -->
 <!-- entete-page: — 315 — -->
 
-● Enfin, les contribuables relevant d’un régime « micro » ne sont pas concernés par la majoration de 25 % de l’assiette imposable à l’IR en l’absence d’adhésion à un organisme de gestion agréé (1), qui ne touche que ceux soumis à un régime réel d’imposition (7 de l’article 158 du CGI).
+- Enfin, les contribuables relevant d’un régime « micro » ne sont pas concernés par la majoration de 25 % de l’assiette imposable à l’IR en l’absence d’adhésion à un organisme de gestion agréé (1), qui ne touche que ceux soumis à un régime réel d’imposition (7 de l’article 158 du CGI).
 
 #### B. LE RÉGIME MICRO-SOCIAL
 
@@ -7544,11 +7538,11 @@ matière de gestion, de leur fournir des analyses économiques, comptables et fi
 
 ## satisfaction de trois conditions cumulatives, les deux premières étant nécessairement remplies s’agissant des micro-entrepreneurs :
 
-## – relever d’un régime « micro-BIC » ou du régime « micro-BNC » ;
+- relever d’un régime « micro-BIC » ou du régime « micro-BNC » ;
 
-## – relever du régime micro-social ;
+- relever du régime micro-social ;
 
-## – que le RFR du foyer de l’année N – 2 n’excède pas, pour une part de quotient familial, la limite supérieure de la deuxième tranche du barème de l’IR (soit 26 818 euros en 2017) (1).
+- que le RFR du foyer de l’année N – 2 n’excède pas, pour une part de quotient familial, la limite supérieure de la deuxième tranche du barème de l’IR (soit 26 818 euros en 2017) (1).
 
 Ce régime consiste à substituer à l’imposition au barème de l’IR un dispositif simple reposant sur un versement libératoire périodique d’une somme correspondant à l’application au chiffre d’affaires réalisé sur la période considérée d’un coefficient, variable selon l’activité. Le tableau ci-après fait état des coefficients applicables.
 
@@ -7649,13 +7643,13 @@ NB : d’après les annexes au présent projet loi de finances, le nombre de red
 
 ## D’après les données publiées par l’Agence centrale des organismes de sécurité sociale (ACOSS) (2), les micro-entreprises ont connu en 2016 un certain dynamisme par rapport à l’année précédente :
 
-## – augmentation de 7 % du nombre de micro-entreprises inscrites ;
+- augmentation de 7 % du nombre de micro-entreprises inscrites ;
 
-## – augmentation de 6,1 % du nombre de micro-entreprises déclarant un chiffre d’affaires positif ;
+- augmentation de 6,1 % du nombre de micro-entreprises déclarant un chiffre d’affaires positif ;
 
-## – progression de 8,9 % du chiffre d’affaires trimestriel global ;
+- progression de 8,9 % du chiffre d’affaires trimestriel global ;
 
-## – progression de 2,7 % du chiffre d’affaires trimestriel moyen.
+- progression de 2,7 % du chiffre d’affaires trimestriel moyen.
 
 (1) Chiffres correspondant aux revenus 2015 imposés en 2016, figurant dans l’évaluation préalable de l’article 38 du projet de loi de finances pour 2016 (prélèvement à la source de l’impôt sur le revenu), pages 26-27. (2) ACOSS, Acosstat, n° 252, juillet 2017.
 
@@ -7666,21 +7660,21 @@ NB : d’après les annexes au présent projet loi de finances, le nombre de red
 
 ## Le 5 septembre 2017, conformément aux engagements pris par le Président de la République, le Gouvernement a présenté un programme en faveur des travailleurs indépendants poursuivant quatre objectifs principaux :
 
-## – garantir le pouvoir d’achat ;
+- garantir le pouvoir d’achat ;
 
-## – soutenir la création d’entreprises ;
+- soutenir la création d’entreprises ;
 
-## – moderniser et améliorer la protection sociale, avec notamment l’adossement du Régime social des indépendants (RSI) au régime général ;
+- moderniser et améliorer la protection sociale, avec notamment l’adossement du Régime social des indépendants (RSI) au régime général ;
 
-## – simplifier les démarches et la vie administrative des travailleurs indépendants.
+- simplifier les démarches et la vie administrative des travailleurs indépendants.
 
 ## S’agissant des micro-entrepreneurs plus spécifiquement, sont notamment prévues :
 
-## – une exonération de cotisation foncière des entreprises (CFE) pour les redevables dont le chiffre d’affaires n’excède pas 5 000 euros (prévue à l’article 45 du présent projet de loi de finances) ;
+- une exonération de cotisation foncière des entreprises (CFE) pour les redevables dont le chiffre d’affaires n’excède pas 5 000 euros (prévue à l’article 45 du présent projet de loi de finances) ;
 
-## – la mise en place en 2018 d’une application informatique dédiée facilitant les déclarations auprès de l’administration ;
+- la mise en place en 2018 d’une application informatique dédiée facilitant les déclarations auprès de l’administration ;
 
-## – le rehaussement des plafonds des régimes « micro », prévu par le présent article.
+- le rehaussement des plafonds des régimes « micro », prévu par le présent article.
 
 #### III. LE DISPOSITIF PROPOSÉ
 
@@ -7699,9 +7693,9 @@ Le dispositif prévu par le présent article ne change en aucun cas la qualité 
 
 ## Le cœur du dispositif réside dans les modifications apportées aux articles 50-0 et 102 ter du CGI par les 1° et 2° du I du présent article s’agissant des plafonds de chiffre d’affaires :
 
-## – le plafond du « micro-BIC » pour les activités de commerce et d’hébergement passe de 82 800 euros à 170 000 euros ;
+- le plafond du « micro-BIC » pour les activités de commerce et d’hébergement passe de 82 800 euros à 170 000 euros ;
 
-## – les plafonds du « micro-BIC » pour les prestations de services et les locations meublées et du « micro-BNC » passent de 33 200 euros à 70 000 euros.
+- les plafonds du « micro-BIC » pour les prestations de services et les locations meublées et du « micro-BNC » passent de 33 200 euros à 70 000 euros.
 
 Ces plafonds sont « autonomisés », directement inscrits dans les articles relatifs aux régimes « micro » auxquels ils s’appliquent : il n’y a plus d’adossement aux plafonds de la franchise en base de TVA, fixés à l’article 293 B du CGI auquel renvoyaient les articles 50-0 et 102 ter. Cela a également pour effet de supprimer le lissage rendu possible par les taux majorés.
 
@@ -7732,9 +7726,9 @@ En revanche, le présent article étend le champ des activités éligibles au «
 
 Au-delà des mesures de nettoyage rédactionnel et des coordinations liées au décompte des alinéas ou à la suppression de dispositions devenues inutiles ou caduques du fait de l’autonomisation des plafonds, le présent article procède à différentes coordinations plus substantielles.
 
-● Il tire les conséquences du rehaussement et de l’autonomisation des plafonds « micro » en modifiant l’article 151-0 du CGI relatif au versement libératoire. Cet article renvoie en effet aux plafonds de la franchise en base de TVA prévus à l’article 293 B. Le 3° du I du présent article supprime donc ces références pour y substituer celles des nouveaux plafonds.
+- Il tire les conséquences du rehaussement et de l’autonomisation des plafonds « micro » en modifiant l’article 151-0 du CGI relatif au versement libératoire. Cet article renvoie en effet aux plafonds de la franchise en base de TVA prévus à l’article 293 B. Le 3° du I du présent article supprime donc ces références pour y substituer celles des nouveaux plafonds.
 
-## ● Il généralise à tous les redevables relevant du « micro-BIC » les modalités simplifiées de détermination de la valeur ajoutée actuellement prévue dans le cadre de l’option pour le plafonnement de la CET.
+- Il généralise à tous les redevables relevant du « micro-BIC » les modalités simplifiées de détermination de la valeur ajoutée actuellement prévue dans le cadre de l’option pour le plafonnement de la CET.
 
 Le relèvement des plafonds ayant pour effet d’assujettir certains contribuables au « micro-BIC » à la CVAE (ceux dont le chiffre d’affaires est compris entre 152 500 et 170 000 euros), la modification prévue au 5° du I du présent article permet d’assurer l’application de règles simples aux redevables concernés.
 
@@ -7744,11 +7738,11 @@ Le relèvement des plafonds ayant pour effet d’assujettir certains contribuabl
 
 ## En application de son III, le présent article s’appliquera :
 
-## – à compter de l’imposition des revenus perçus en 2017 pour l’IR ;
+- à compter de l’imposition des revenus perçus en 2017 pour l’IR ;
 
-## – aux cotisations dues à compter du 1er janvier 2018 pour le régime micro-social ;
+- aux cotisations dues à compter du 1er janvier 2018 pour le régime micro-social ;
 
-## – à la CVAE due au titre de 2017 s’agissant des modalités de calcul de la valeur ajoutée et donc de la déclaration de celle-ci.
+- à la CVAE due au titre de 2017 s’agissant des modalités de calcul de la valeur ajoutée et donc de la déclaration de celle-ci.
 
 (1) Ce même ii abroge également le b du même 2, mais il s’agit là d’une simple coordination rendue nécessaire par la fin de l’adossement des plafonds « micro » à ceux de la franchise en base de TVA. Le d du 2° du I du présent article procède à une abrogation similaire à l’article 102 ter.
 
@@ -7808,18 +7802,18 @@ Cependant, l’éventuel surcoût ne devrait pas être important et doit être r
 
 #### B. UNE SIMPLIFICATION ACCRUE ET UN SOUTIEN AU DÉVELOPPEMENT DES MICRO-ENTREPRISES
 
-● L’extension du champ des régimes « micro » par le rehaussement des plafonds de chiffre d’affaires auquel procède le dispositif proposé sera de nature à simplifier les obligations administratives et comptables pour davantage de contribuables, qui ne pouvaient relever jusque-là de ces régimes et qui en auront désormais la possibilité.
+- L’extension du champ des régimes « micro » par le rehaussement des plafonds de chiffre d’affaires auquel procède le dispositif proposé sera de nature à simplifier les obligations administratives et comptables pour davantage de contribuables, qui ne pouvaient relever jusque-là de ces régimes et qui en auront désormais la possibilité.
 
-● En outre, ce rehaussement devrait avoir un impact positif sur le développement de l’activité des travailleurs indépendants qui relèvent actuellement des régimes « micro ». En effet, ces redevables n’auront plus la tentation de freiner leur activité pour éviter de dépasser les plafonds actuels de chiffre d’affaires : ils pourront croître, sans crainte de perdre le bénéfice du régime micro-fiscal et du régime micro-social.
+- En outre, ce rehaussement devrait avoir un impact positif sur le développement de l’activité des travailleurs indépendants qui relèvent actuellement des régimes « micro ». En effet, ces redevables n’auront plus la tentation de freiner leur activité pour éviter de dépasser les plafonds actuels de chiffre d’affaires : ils pourront croître, sans crainte de perdre le bénéfice du régime micro-fiscal et du régime micro-social.
 
-## ● Si le passage de certains redevables d’un régime réel à un régime « micro » pourrait avoir des conséquences sur l’activité des organismes de gestion agréés (OGA), celles-ci doivent être nuancées :
+- Si le passage de certains redevables d’un régime réel à un régime « micro » pourrait avoir des conséquences sur l’activité des organismes de gestion agréés (OGA), celles-ci doivent être nuancées :
 
-## – d’une part, ces conséquences sont logiques dans la mesure où l’allégement des obligations administratives, fiscales et comptables des contribuables concernés s’impose, quand la raison d’être des OGA se justifie par la complexité des démarches à effectuer ;
+- d’une part, ces conséquences sont logiques dans la mesure où l’allégement des obligations administratives, fiscales et comptables des contribuables concernés s’impose, quand la raison d’être des OGA se justifie par la complexité des démarches à effectuer ;
 
 <!-- p. 325 -->
 <!-- entete-page: — 325 — -->
 
-## – d’autre part, les OGA accueillant déjà des redevables au « micro », rien ne permet de conclure que ceux nouvellement assujettis à un tel régime quitteront leur OGA ;
+- d’autre part, les OGA accueillant déjà des redevables au « micro », rien ne permet de conclure que ceux nouvellement assujettis à un tel régime quitteront leur OGA ;
 
 - enfin, le nombre de redevables supposés concernés est relativement faible, limitant substantiellement l’éventuel impact sur l’activité des OGA (d’autant plus que les redevables éligibles au « micro » mais relevant d’un régime réel bénéficient d’une réduction d’impôt pour frais de comptabilité et d’adhésion s’ils adhèrent à un OGA).
 
@@ -7835,24 +7829,24 @@ Le dispositif proposé par le présent article a pour effet de dissocier les pla
 
 ## Cependant, cela n’entraînera pas un alourdissement substantiel des obligations pesant sur les contribuables.
 
-● D’une part, ceux dont le chiffre d’affaires excédait les plafonds actuels et qui pourront désormais relever d’un régime « micro » étaient déjà tenus de payer la TVA dans la mesure où leur chiffre d’affaires dépassait les plafonds de la franchise. Ils sont donc déjà familiarisés avec les obligations prévues en matière de TVA.
+- D’une part, ceux dont le chiffre d’affaires excédait les plafonds actuels et qui pourront désormais relever d’un régime « micro » étaient déjà tenus de payer la TVA dans la mesure où leur chiffre d’affaires dépassait les plafonds de la franchise. Ils sont donc déjà familiarisés avec les obligations prévues en matière de TVA.
 
-● D’autre part, les contribuables qui ne seraient plus dispensés de cet impôt, du fait d’un franchissement des plafonds actuels, continueront à bénéficier de charges allégées : sera seule exigée la tenue d’un livre aux pages numérotées retraçant les opérations réalisées (recettes et achats), en application du 3° de l’article 286 du CGI.
+- D’autre part, les contribuables qui ne seraient plus dispensés de cet impôt, du fait d’un franchissement des plafonds actuels, continueront à bénéficier de charges allégées : sera seule exigée la tenue d’un livre aux pages numérotées retraçant les opérations réalisées (recettes et achats), en application du 3° de l’article 286 du CGI.
 
 <!-- p. 326 -->
 <!-- entete-page: — 326 — -->
 
 Au regard des obligations actuelles, seul le suivi des achats sera nouveau. Au demeurant, les contribuables relevant du « micro-BIC » au titre d’activités de commerce et d’hébergement doivent déjà tenir un registre de leurs achats ; l’évolution sera donc neutre pour eux.
 
-● Enfin, si dans certaines hypothèses, les contribuables au « micro » ne seront pas en mesure de déduire la TVA (l’abattement forfaitaire étant censé représenter toutes les charges), rien ne les empêche d’opter pour le régime réel. Ainsi qu’il a été vu, il s’agit d’un arbitrage que le contribuable doit réaliser, pour relever du régime le plus avantageux pour lui.
+- Enfin, si dans certaines hypothèses, les contribuables au « micro » ne seront pas en mesure de déduire la TVA (l’abattement forfaitaire étant censé représenter toutes les charges), rien ne les empêche d’opter pour le régime réel. Ainsi qu’il a été vu, il s’agit d’un arbitrage que le contribuable doit réaliser, pour relever du régime le plus avantageux pour lui.
 
 #### 2. La neutralité de l’assujettissement à la CVAE de certains redevables au « micro »
 
 Le rehaussement des plafonds conduira à ce que les contribuables relevant du « micro-BIC » et dont le chiffre d’affaires est compris entre 152 500 et 170 000 euros soient assujettis à la CVAE. Cependant, là aussi, les conséquences de cet assujettissement doivent impérativement être relativisées.
 
-## ● D’une part, les redevables concernés seront exonérés de CVAE : jusqu’à 500 000 euros de chiffre d’affaires, le taux effectif de la CVAE est de 0 % (1).
+- D’une part, les redevables concernés seront exonérés de CVAE : jusqu’à 500 000 euros de chiffre d’affaires, le taux effectif de la CVAE est de 0 % (1).
 
-● D’autre part, sera simplement exigée une déclaration de valeur ajoutée. S’il s’agit théoriquement d’une obligation nouvelle, celle-ci n’aura pas en réalité pour effet d’alourdir les obligations administratives des contribuables, compte tenu de la mesure prévue pour la détermination de la valeur ajoutée dans le cadre du « micro-BIC ».
+- D’autre part, sera simplement exigée une déclaration de valeur ajoutée. S’il s’agit théoriquement d’une obligation nouvelle, celle-ci n’aura pas en réalité pour effet d’alourdir les obligations administratives des contribuables, compte tenu de la mesure prévue pour la détermination de la valeur ajoutée dans le cadre du « micro-BIC ».
 
 Cette valeur ajoutée correspondra en effet à 80 % de la différence entre les recettes et les achats, et non à celle déterminée selon les modalités plus complexes prévalant pour les autres entreprises. Les recettes et les achats faisant l’objet d’un suivi dans les registres tenus par les redevables, la valeur ajoutée sera facilement calculée.
 
@@ -8756,11 +8750,11 @@ Elle a par ailleurs adopté un amendement prévoyant la création d’un comité
 
 ## À titre de synthèse, il ressort donc que la réforme s’appliquera :
 
-## – aux revenus de capitaux mobiliers ;
+- aux revenus de capitaux mobiliers ;
 
-## – aux plus-values mobilières ;
+- aux plus-values mobilières ;
 
-## – à certains régimes particuliers que sont l’assurance-vie, l’épargne logement et l’actionnariat salarié (à l’exclusion notable des stock-options).
+- à certains régimes particuliers que sont l’assurance-vie, l’épargne logement et l’actionnariat salarié (à l’exclusion notable des stock-options).
 
 <!-- p. 365 -->
 <!-- entete-page: — 365 — -->
@@ -8769,9 +8763,9 @@ Elle a par ailleurs adopté un amendement prévoyant la création d’un comité
 
 ## Les revenus de capitaux mobiliers comprennent pour l’essentiel les dividendes d’actions et les intérêts d’obligations qui, sous leur dénomination juridique, sont respectivement désignés par :
 
-## – les revenus distribués et assimilés ;
+- les revenus distribués et assimilés ;
 
-## – les produits de placement à revenu fixe et assimilés.
+- les produits de placement à revenu fixe et assimilés.
 
 #### 1. Les revenus distribués (ou dividendes)
 
@@ -8800,7 +8794,7 @@ L’avoir fiscal avait comme corollaire le précompte mobilier, visant à efface
 
 ## Le législateur a prévu d’assortir la « barémisation » des dividendes de deux abattements visant à éviter la double imposition :
 
-## – un abattement proportionnel de 50 % du montant des dividendes ; cet abattement proportionnel a été abaissé à 40 % par l’article 76 de la loi de finances pour 2006 (2) ;
+- un abattement proportionnel de 50 % du montant des dividendes ; cet abattement proportionnel a été abaissé à 40 % par l’article 76 de la loi de finances pour 2006 (2) ;
 
 - un abattement fixe annuel de 1 220 euros (ou 2 440 euros pour les couples), montant porté à 1 525 euros (ou 3 050 euros) dans le cadre de la loi de finances pour 2006. Cet abattement fixe annuel a été supprimé à compter des revenus de 2012 par l’article 9 de la loi de finances pour 2013 (3).
 
@@ -8937,7 +8931,7 @@ Depuis le 1er janvier 2013, les produits de placement à revenu fixe sont impos�
 
 ## En outre, la loi de finances pour 2013 a assorti ce PFO de deux mécanismes de justice fiscale :
 
-## – le PFL est maintenu, au taux de 24 %, pour les personnes appartenant à un foyer dont le montant total des intérêts perçus au titre d’une année n’excède pas 2 000 euros. Il est alors libératoire du barème de l’IR ;
+- le PFL est maintenu, au taux de 24 %, pour les personnes appartenant à un foyer dont le montant total des intérêts perçus au titre d’une année n’excède pas 2 000 euros. Il est alors libératoire du barème de l’IR ;
 
 - les personnes appartenant à un foyer dont le revenu fiscal de référence est inférieur à 25 000 euros (ou 50 000 euros pour un couple) peuvent demander à être dispensés du PFO, de manière à ce que ces revenus soient directement soumis au barème de l’IR en année N + 1 sans avoir à réaliser une avance de trésorerie.
 
@@ -9079,13 +9073,13 @@ Ces deux abattements s’appliquent aux actions gratuites, depuis la loi du 6 ao
 
 ## Codifié à l’article 150-0 D ter du CGI, il s’applique aux conditions suivantes :
 
-## – la cession porte sur l’intégralité des titres détenus par le cédant ou sur plus de 50 % des droits de vote ;
+- la cession porte sur l’intégralité des titres détenus par le cédant ou sur plus de 50 % des droits de vote ;
 
 - le cédant doit avoir exercé dans la société une fonction dirigeante effective de manière continue pendant cinq ans. Par référence au régime des biens professionnels à l’ISF, les fonctions de direction doivent donner lieu à une rémunération normale représentant plus de la moitié des revenus du dirigeant ;
 
-## – le cédant doit avoir détenu au moins 25 % des droits de vote (seul ou avec un proche) pendant cinq ans avant la cession ;
+- le cédant doit avoir détenu au moins 25 % des droits de vote (seul ou avec un proche) pendant cinq ans avant la cession ;
 
-## – il doit cesser toute fonction dans la société dont les titres ou droits sont cédés et faire valoir ses droits à la retraite dans les deux années suivant ou précédant la cession.
+- il doit cesser toute fonction dans la société dont les titres ou droits sont cédés et faire valoir ses droits à la retraite dans les deux années suivant ou précédant la cession.
 
 ## L’entreprise doit être une PME au sens européen, ne pas être contrôlée par une autre entreprise (lorsqu’elle détient plus de 25 % du capital) et exercer une activité effective.
 
@@ -9171,9 +9165,9 @@ Désignées techniquement sous le terme de « produits attachés aux bons ou con
 
 Actuellement, lors du rachat total ou partiel du contrat (c’est-à-dire d’un retrait du montant d’une partie de la somme capitalisée sur le contrat), le contribuable a le choix entre une imposition des produits du placement au barème de l’IR ou à un taux forfaitaire qui est dégressif selon la durée de détention :
 
-## – 35 % lorsque le contrat a moins de quatre ans (soit un taux global de 50,5 % avec les prélèvements sociaux) ;
+- 35 % lorsque le contrat a moins de quatre ans (soit un taux global de 50,5 % avec les prélèvements sociaux) ;
 
-## – 15 % lorsque le contrat a entre quatre et huit ans (soit un taux global de 30,5 % avec les prélèvements sociaux ;
+- 15 % lorsque le contrat a entre quatre et huit ans (soit un taux global de 30,5 % avec les prélèvements sociaux ;
 
 - 7,5 % lorsque le contrat a plus de huit ans (soit un taux global de 23 % avec les prélèvements sociaux). Dans ce dernier cas, les revenus issus du contrat bénéficient d’un abattement annuel de 4 600 euros pour une personne seule ou de 9 200 euros pour les couples.
 
@@ -9183,9 +9177,9 @@ Certains cas d’exonération totale sont prévus, quelle que soit la durée du 
 
 ## Enfin, certains contrats anciens bénéficient d’un régime particulièrement favorable :
 
-## – les contrats souscrits entre le 1er janvier 1983 et le 31 décembre 1989 sont exonérés d’IR ;
+- les contrats souscrits entre le 1er janvier 1983 et le 31 décembre 1989 sont exonérés d’IR ;
 
-## – les contrats dits « DSK » ou « NSK » sont exonérés d’IR lorsqu’une partie de l’encours est placée en actifs risqués.
+- les contrats dits « DSK » ou « NSK » sont exonérés d’IR lorsqu’une partie de l’encours est placée en actifs risqués.
 
 #### 2. Les revenus de l’épargne logement
 
@@ -9229,9 +9223,9 @@ Afin de corriger ce qui a été considéré comme un régime excessivement favor
 
 ## Pour les actions gratuites attribuées à compter du 1er janvier 2017, le gain d’acquisition est imposé :
 
-## – dans la catégorie des plus-values mobilières, donc au barème de l’IR avec application des abattements pour durée de détention ou de l’abattement fixe mentionnés ci-dessus, jusqu’à 300 000 euros ;
+- dans la catégorie des plus-values mobilières, donc au barème de l’IR avec application des abattements pour durée de détention ou de l’abattement fixe mentionnés ci-dessus, jusqu’à 300 000 euros ;
 
-## – au-delà de ce seuil, le gain d’acquisition est imposé dans la catégorie des traitements et salaires, donc toujours au barème de l’IR mais sans application des abattements précités.
+- au-delà de ce seuil, le gain d’acquisition est imposé dans la catégorie des traitements et salaires, donc toujours au barème de l’IR mais sans application des abattements précités.
 
 Ces modifications ont également entraîné un ajustement des prélèvements sociaux afférents (qui sont perçus au taux global de 8 % pour dans la catégorie traitements et salaires mais au taux de 15,5 % dans la catégorie des plus-values mobilières) ainsi que des deux contributions spécifiques (patronale et salariale) pesant sur ces gains.
 
@@ -9265,9 +9259,9 @@ D’après le BOFiP-I, ce dispositif a été créé « afin de permettre aux jeu
 
 ## N’étant pas défini dans le code monétaire et financier, ce dispositif présente la particularité d’être identifié par le régime fiscal avantageux prévu par l’article 163 bis G du CGI :
 
-## – les gains liés à la cession de ces titres sont imposés à 19 % au titre de l’IR, donc au taux global de 34,5 % en incluant les prélèvements sociaux de 15,5 % ;
+- les gains liés à la cession de ces titres sont imposés à 19 % au titre de l’IR, donc au taux global de 34,5 % en incluant les prélèvements sociaux de 15,5 % ;
 
-## – le taux de 19 % est porté à 30 % lorsque le bénéficiaire exerce son activité dans l’entreprise ayant attribué le bon depuis moins de trois ans (soit un taux global de 45,5 % avec les prélèvements sociaux).
+- le taux de 19 % est porté à 30 % lorsque le bénéficiaire exerce son activité dans l’entreprise ayant attribué le bon depuis moins de trois ans (soit un taux global de 45,5 % avec les prélèvements sociaux).
 
 La loi du 6 août 2015 a assoupli le cadre juridique des BSPCE, en élargissant le champ des salariés qui peuvent en bénéficier (y compris dans les filiales), en assouplissant le seuil de capitalisation boursière au-delà duquel l’entreprise ne peut plus, en principe, distribuer de tels bons.
 
@@ -9298,9 +9292,9 @@ Conformément à l’article 167 bis du CGI, les contribuables fiscalement domic
 
 ## Ces plus-values sont ensuite soumises au barème progressif de l’IR. L’IR relatif à ces plus-values latentes est égal à la différence entre :
 
-## – le montant d’impôt résultant de la barémisation de ces plus-values latentes et de l’ensemble des autres revenus du redevable au moment de son départ ;
+- le montant d’impôt résultant de la barémisation de ces plus-values latentes et de l’ensemble des autres revenus du redevable au moment de son départ ;
 
-## – le montant d’impôt résultant de la barémisation de ces seules plus-values latentes.
+- le montant d’impôt résultant de la barémisation de ces seules plus-values latentes.
 
 ## Le taux effectif d’imposition est déduit en rapportant le montant d’impôt ainsi déterminé au montant total des plus-values latentes.
 
@@ -9317,7 +9311,7 @@ En année N, le redevable restera toutefois soumis à un prélèvement à la sou
 
 ## Le présent article prévoit, en outre, un aménagement conséquent des abattements applicables à ces revenus :
 
-## – l’abattement de 40 % sur le montant des dividendes est maintenu à l’avenir, mais il ne sera applicable qu’en cas d’option pour le barème de l’IR ;
+- l’abattement de 40 % sur le montant des dividendes est maintenu à l’avenir, mais il ne sera applicable qu’en cas d’option pour le barème de l’IR ;
 
 - les deux abattements pour durée de détention applicables en cas de plus-value mobilière (l’abattement de droit commun ou l’abattement renforcé applicable aux PME) sont supprimés pour l’avenir, mais ils resteront en vigueur pour les titres acquis avant le 1er janvier 2018 ; le redevable ne pourra toutefois les utiliser qu’en cas d’option pour l’imposition de l’ensemble de ses revenus du capital au barème de l’IR et non en cas d’application automatique du PFU ;
 
@@ -9355,7 +9349,7 @@ Le PFU ne s’appliquera pas non plus aux revenus issus de fonds communs de plac
 
 Enfin, ne sont pas prises en compte dans le PFU les sommes issues de l’assurance-vie lorsqu’elles sont soumises au prélèvement libératoire, les produits résultant de la première cession onéreuse d’un usufruit temporaire ou les revenus pris en compte pour la détermination d’une entreprise commerciale, artisanale, agricole ou libérale.
 
-## – les plus-values mobilières de tous ordres, y compris celles provenant d’un compte PME innovation, d’une SICAV, d’une société de placement à prépondérance immobilière (SPPI), d’un fonds de placement immobilier, d’un fonds commun de créance, en cas de rachat par une société de ses propres titres, aux distributions de certains fonds de placement à risque, d’un OPCVM, aux gains réalisés par le biais d’une fiducie.
+- les plus-values mobilières de tous ordres, y compris celles provenant d’un compte PME innovation, d’une SICAV, d’une société de placement à prépondérance immobilière (SPPI), d’un fonds de placement immobilier, d’un fonds commun de créance, en cas de rachat par une société de ses propres titres, aux distributions de certains fonds de placement à risque, d’un OPCVM, aux gains réalisés par le biais d’une fiducie.
 
 ## Sont en outre compris dans le champ du PFU les profits réalisés sur des instruments financiers à terme, et aux sociétés de capital-risque dont l’actionnaire est fiscalement domicilié en France.
 
@@ -9430,9 +9424,9 @@ L’alinéa 236 du présent article prévoit une autre différence fondamentale 
 
 ## Le PFL tel qu’il fonctionnait avant la barémisation des revenus du capital prévoyait, pour sa part, la possibilité de soumettre à ce prélèvement libératoire une partie seulement de ces revenus :
 
-## – le second alinéa du II de l’article 117 quater du CGI en vigueur jusqu’au 1er janvier 2013 prévoyait en effet, s’agissant des dividendes, que l’option pour le PFL était irrévocable à chaque encaissement de dividendes ;
+- le second alinéa du II de l’article 117 quater du CGI en vigueur jusqu’au 1er janvier 2013 prévoyait en effet, s’agissant des dividendes, que l’option pour le PFL était irrévocable à chaque encaissement de dividendes ;
 
-## – une disposition similaire était prévue par l’article 125 A s’agissant des intérêts d’obligations.
+- une disposition similaire était prévue par l’article 125 A s’agissant des intérêts d’obligations.
 
 #### 2. Le PFO actuellement en vigueur est conservé dans son principe et ses taux sont alignés sur celui du PFU
 
@@ -9459,7 +9453,7 @@ L’alinéa 9 vient utilement préciser que certains revenus exonérés d’IR s
 
 Les taux spécifiquement applicables aux produits de l’épargne solidaire (de 5 %) ou à ceux versés à un redevable établi dans un État ou territoire non coopératif (de 75 %) sont maintenus. Les alinéas 54 et 55 maintiennent en outre le caractère libératoire du prélèvement spécifiquement applicable à ces produits.
 
-## – les alinéas 52 à 54 précisent que le nouveau PFO ne libère pas les revenus soumis au prélèvement de l’IR à déclarer en année N + 1.
+- les alinéas 52 à 54 précisent que le nouveau PFO ne libère pas les revenus soumis au prélèvement de l’IR à déclarer en année N + 1.
 
 Les autres éléments du PFO actuellement en vigueur ne sont pas modifiés, à l’exception notable de la suppression – par l’alinéa 42 du présent article – de la dispense de prélèvement pour les personnes appartenant à un foyer fiscal dont le montant total des intérêts d’obligations n’excède pas, au titre d’une seule année, 2 000 euros (en application du I bis de l’article 125 A du CGI en vigueur).
 
@@ -9467,7 +9461,7 @@ Les autres éléments du PFO actuellement en vigueur ne sont pas modifiés, à l
 
 ## Dans un souci de lisibilité de la fiscalité du capital, le présent article aligne plusieurs prélèvements proportionnels particuliers en vigueur avec la réforme du PFU.
 
-## • Les BSPCE
+## Les BSPCE
 
 Comme indiqué précédemment, les BSPCE sont actuellement imposés au taux forfaitaire de 19 % – soit 34,5 % en incluant les prélèvements sociaux actuels – en application de l’article 163 bis G du CGI. Par dérogation, ce taux est porté à 30 % (soit un taux global de 45,5 % avec ces mêmes prélèvements sociaux) lorsque le bénéficiaire exerce son activité dans l’entreprise depuis moins de trois ans.
 
@@ -9488,15 +9482,15 @@ Comme indiqué précédemment, les BSPCE sont actuellement imposés au taux forf
 
 ## En outre, la rédaction de l’alinéa 145 conduit à rendre applicable aux BSPCE l’abattement fixe de 500 000 euros spécifiquement prévu pour les dirigeants partant en retraite.
 
-## • Les distributions des sociétés de capital-risque (SCR)
+## Les distributions des sociétés de capital-risque (SCR)
 
 Actuellement, l’article 163 quinquies C prévoit que les distributions des SCR sont intégrées au revenu net global soumis au barème de l’IR (sans application de l’abattement de 40 % spécifique aux revenus distribués). Toutefois, ces revenus font l’objet d’une retenue à la source de 30 % pour les bénéficiaires non-résidents fiscaux et de 75 % lorsque ces bénéficiaires sont installés dans un État ou territoire non coopératif.
 
 ## Les alinéas 179 à 182 modifient ce régime sur trois points :
 
-## – ils font rentrer le régime de ces distributions dans le droit commun du PFU, c’est-à-dire que ce PFU s’appliquera de plein droit à défaut d’option pour le barème de l’IR ;
+- ils font rentrer le régime de ces distributions dans le droit commun du PFU, c’est-à-dire que ce PFU s’appliquera de plein droit à défaut d’option pour le barème de l’IR ;
 
-## – le taux de la retenue à la source de 30 % applicable aux non-résidents fiscaux est ramené à 12,8 % pour être identique à celui du PFU ;
+- le taux de la retenue à la source de 30 % applicable aux non-résidents fiscaux est ramené à 12,8 % pour être identique à celui du PFU ;
 
 - est supprimée la disposition selon laquelle les non-résidents fiscaux peuvent demander le remboursement d’une partie de prélèvement de 30 % lorsque ce prélèvement excède la différence entre le montant de l’IR résultant de l’ensemble des revenus du redevable – tel qu’il est calculé spécifiquement pour les (1) Cette possibilité constituait du reste l’une des propositions de la mission d’information sur l’investissement productif de long terme mentionnée précédemment.
 
@@ -9505,9 +9499,9 @@ Actuellement, l’article 163 quinquies C prévoit que les distributions des SCR
 
 ## contribuables non-résidents conformément à l’article 197 A du CGI – et le montant d’impôt exigible à raison de ces seules distributions en application de ce même article 197 A ;
 
-## – est permise l’application du PFU ou, en cas d’option, du barème de l’IR dans le cas où ces distributions donnent des droits différents en fonction de la personne qui les détient.
+- est permise l’application du PFU ou, en cas d’option, du barème de l’IR dans le cas où ces distributions donnent des droits différents en fonction de la personne qui les détient.
 
-## • Les profits nets sur instruments financiers à terme et le compte PME innovation
+- Les profits nets sur instruments financiers à terme et le compte PME innovation
 
 ## Régis par l’article 150 ter du CGI, les profits issus des instruments financiers à terme sont actuellement intégrés au revenu global soumis au barème de l’IR.
 
@@ -9553,7 +9547,7 @@ Le présent article réaménage donc ces abattements ainsi que leur articulation
 <!-- p. 394 -->
 <!-- entete-page: — 394 — -->
 
-## – que dans l’hypothèse où le redevable exerce son option pour le barème de l’IR. En d’autres termes, l’application de cet abattement est exclue en cas d’application du PFU.
+- que dans l’hypothèse où le redevable exerce son option pour le barème de l’IR. En d’autres termes, l’application de cet abattement est exclue en cas d’application du PFU.
 
 Cette suppression de l’abattement à compter d’une date précise pourrait faire naître des questions sur l’éligibilité à l’abattement d’opération d’acquisition dont la date est incertaine. À cet égard, il convient toutefois de rappeler que le BOFiP-I apporte de nombreuses précisions, s’agissant par exemple des cessions de droits démembrés sur titres mobiliers, des cessions en rémunération d’un apport, d’acquisition d’un bon de souscription d’un titre ou d’une opération d’échange de titres.
 
@@ -9590,9 +9584,9 @@ CHER : contribution exceptionnelle sur les hauts revenus. NB : l’effet de la d
 
 ## Les alinéas 91 à 114 procèdent par ailleurs à une réécriture complète de l’abattement pour durée de détention renforcé dont les effets sont les suivants :
 
-## – l’abattement renforcé ne sera applicable, à compter du 1er janvier 2018, qu’aux titres entrant dans le champ de cet abattement souscrits avant cette date ;
+- l’abattement renforcé ne sera applicable, à compter du 1er janvier 2018, qu’aux titres entrant dans le champ de cet abattement souscrits avant cette date ;
 
-## – il ne pourra être appliqué que dans le cas où le redevable opte pour le barème de l’IR à la place du PFU ;
+- il ne pourra être appliqué que dans le cas où le redevable opte pour le barème de l’IR à la place du PFU ;
 
 - ces alinéas ne reprennent pas la disposition, actuellement prévue aux 2° ou 3° du B du 1 quater de l’article 150-0 D, selon laquelle le bénéfice de l’abattement renforcé n’est ouvert qu’aux titres éligibles à l’abattement fixe de 500 000 euros ou, à défaut, aux cessions opérées dans un cadre familial.
 
@@ -9633,9 +9627,9 @@ Il convient toutefois d’indiquer que l’alinéa 293 prévoit que ce dispositi
 
 - il supprime la disposition prévoyant que la plus-value bénéficiant de l’abattement fixe de 500 000 euros bénéficie, pour la plus-value éventuellement restante, de l’abattement renforcé mentionné précédemment. Le cumul des deux abattements sera donc à l’avenir impossible, y compris pour les titres souscrits avant le 1er janvier 2018 ;
 
-## – l’alinéa 139 ajoute une nouvelle condition relative au cédant pour pouvoir bénéficier de cet abattement, en prévoyant que « les titres ou droits cédés doivent avoir été détenus depuis au moins un an à la date de la cession » ;
+- l’alinéa 139 ajoute une nouvelle condition relative au cédant pour pouvoir bénéficier de cet abattement, en prévoyant que « les titres ou droits cédés doivent avoir été détenus depuis au moins un an à la date de la cession » ;
 
-## – comme indiqué précédemment, l’alinéa 145, s’il continue à écarter de l’application de cet abattement fixe les gains liés à des stock-options attribuées avant le 20 juin 2007, en ouvre l’application aux BSPCE.
+- comme indiqué précédemment, l’alinéa 145, s’il continue à écarter de l’application de cet abattement fixe les gains liés à des stock-options attribuées avant le 20 juin 2007, en ouvre l’application aux BSPCE.
 
 #### 4. Une mise en cohérence des règles d’imputation des plus et moins-values mobilières avec la jurisprudence du Conseil d’État
 
@@ -9652,9 +9646,9 @@ Afin de prendre en compte la décision du Conseil d’État exposée précédemm
 
 - les moins-values subies au cours d’une année ne pourront être imputées que sur les plus-values imposables au titre de la même année, avant application (pour les titres acquis avant le 1er janvier 2018) des abattements pour durée de détention ;
 
-## – en cas de solde positif, les plus-values nettes sont éventuellement réduites des moins-values enregistrées au cours des dix années suivantes, puis des abattements pour durée de détention ;
+- en cas de solde positif, les plus-values nettes sont éventuellement réduites des moins-values enregistrées au cours des dix années suivantes, puis des abattements pour durée de détention ;
 
-## – en cas de solde négatif, les moins-values nettes sont éventuellement imputées sur d’autres plus-values enregistrées au cours des dix années suivantes.
+- en cas de solde négatif, les moins-values nettes sont éventuellement imputées sur d’autres plus-values enregistrées au cours des dix années suivantes.
 
 ## Cette rédaction est plus précise que le droit actuel dans la mesure où il exclut l’application de l’abattement pour durée de détention à la seule moins-value.
 
@@ -9673,7 +9667,7 @@ La portée de cette faculté de ventiler la moins-value a, en outre, fait l’ob
 
 ## En réponse à cette question (2), le ministère de l’économie et des finances apporte plusieurs précisions :
 
-## – la décision du Conseil d’État précitée « offre la faculté au contribuable ayant réalisé plusieurs plus-values imposables de choisir librement celles sur lesquelles il impute ses moins-values disponibles » ;
+- la décision du Conseil d’État précitée « offre la faculté au contribuable ayant réalisé plusieurs plus-values imposables de choisir librement celles sur lesquelles il impute ses moins-values disponibles » ;
 
 - en revanche, « elle ne lui offre pas la possibilité de choisir l’année au titre de laquelle il procède à l’imputation de ces moins-values. Dès lors que le contribuable réalise une ou plusieurs plus-values au titre d’une année, il procède à l’imputation de ses moins-values disponibles sur les plus-values de son choix. Les moins-values disponibles s’entendent des moins-values de l’année et de celles en report des années antérieures, les plus anciennes s’imputant prioritairement ».
 
@@ -9712,9 +9706,9 @@ La portée de cette faculté de ventiler la moins-value a, en outre, fait l’ob
 
 ## Les alinéas 16 à 40 modifient le PFL actuellement applicable aux produits de l’assurance-vie tel que prévu par l’article 125-0 A du CGI :
 
-## – l’alinéa 22 prévoit que ce prélèvement, perçu en année N sur option du contribuable, ne sera désormais plus applicable qu’aux produits attachés à des primes versées jusqu’au 26 septembre 2017 ;
+- l’alinéa 22 prévoit que ce prélèvement, perçu en année N sur option du contribuable, ne sera désormais plus applicable qu’aux produits attachés à des primes versées jusqu’au 26 septembre 2017 ;
 
-## – par conséquent, les alinéas 25 à 30 prévoient que les produits attachés à des primes versées à compter du 27 septembre 2017 seront soumis, en année N, au PFO non libératoire d’une imposition en année N + 1.
+- par conséquent, les alinéas 25 à 30 prévoient que les produits attachés à des primes versées à compter du 27 septembre 2017 seront soumis, en année N, au PFO non libératoire d’une imposition en année N + 1.
 
 ## Le taux de ce prélèvement est fixé à 12,8 %, de manière à être cohérent avec le PFU ; toutefois, il restera fixé à 7,5 % pour les contrats de plus de huit ans ;
 
@@ -9724,18 +9718,18 @@ La portée de cette faculté de ventiler la moins-value a, en outre, fait l’ob
 
 ## À supposer qu’un redevable perçoive en 2019 des produits de son assurance-vie (à partir de versements opérés pour partie en 2017 et 2018), celui-ci devra :
 
-## – opter pour l’application de l’ancien PFL sur ses produits issus de versement de 2017, au plus tard lors de l’encaissement de ces revenus ;
+- opter pour l’application de l’ancien PFL sur ses produits issus de versement de 2017, au plus tard lors de l’encaissement de ces revenus ;
 
-## – l’application du nouveau PFU aux produits des versements opérés en 2018 sera à l’inverse automatique.
+- l’application du nouveau PFU aux produits des versements opérés en 2018 sera à l’inverse automatique.
 
 <!-- p. 400 -->
 <!-- entete-page: — 400 — -->
 
 ## À l’inverse, si le redevable souhaite soumettre ces revenus au barème de l’IR :
 
-## – l’application du barème sera automatique pour les revenus liés à des versements opérés en 2017 ;
+- l’application du barème sera automatique pour les revenus liés à des versements opérés en 2017 ;
 
-## – le redevable devra opter pour le barème lors de sa déclaration de revenus pour y soumettre ses revenus de l’année 2018.
+- le redevable devra opter pour le barème lors de sa déclaration de revenus pour y soumettre ses revenus de l’année 2018.
 
 Enfin, les alinéas 39 et 40 mettent à la charge des entreprises d’assurance l’obligation, formulée en termes particulièrement larges, de communiquer à l’assuré « l’ensemble des informations et documents permettant à ce dernier de déclarer les produits, le cas échéant rachetés, selon le régime fiscal qui leur est applicable ».
 
@@ -9819,13 +9813,13 @@ Le présent article réserve ce régime fiscal aux comptes et aux plans ouverts 
 <!-- p. 403 -->
 <!-- entete-page: — 403 — -->
 
-## – la fraction du gain d’acquisition excédant ce montant est imposée dans la catégorie des traitements et salaires sans l’application de l’abattement de 50 % ou de l’abattement fixe mentionnés ci-dessus.
+- la fraction du gain d’acquisition excédant ce montant est imposée dans la catégorie des traitements et salaires sans l’application de l’abattement de 50 % ou de l’abattement fixe mentionnés ci-dessus.
 
 Les alinéas 300 et 301 de cet article tendent par ailleurs à revoir rétroactivement les modalités d’application des différents abattements à compter du 8 août 2015, soit le lendemain de la publication de la loi du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques précitée :
 
 - l’abattement fixe de 500 000 euros, dans sa nouvelle rédaction issue de la présente loi, est rendu applicable aux actions gratuites attribuées par une assemblée générale extraordinaire comprise entre le 8 août 2015 et la publication de la présente loi ;
 
-## – toutefois, cet abattement fixe est alors exclusif de l’application des abattements pour durée de détention applicables avant le 1er janvier 2018, pour lesquels le redevable peut opter à la place de l’abattement fixe.
+- toutefois, cet abattement fixe est alors exclusif de l’application des abattements pour durée de détention applicables avant le 1er janvier 2018, pour lesquels le redevable peut opter à la place de l’abattement fixe.
 
 D.  LES AJUSTEMENTS DE CERTAINS RÉGIMES PARTICULIERS D’IMPOSITION DES PLUS-VALUES MOBILIÈRES
 
@@ -9873,11 +9867,11 @@ Afin de ne pas freiner les restructurations d’entreprises, qui ne génèrent p
 <!-- p. 405 -->
 <!-- entete-page: — 405 — -->
 
-## – la loi de finances pour 2000 (1) a substitué à ce dispositif un mécanisme optionnel de sursis d’imposition, tout en maintenant le régime antérieur ;
+- la loi de finances pour 2000 (1) a substitué à ce dispositif un mécanisme optionnel de sursis d’imposition, tout en maintenant le régime antérieur ;
 
 - un régime optionnel de report d’imposition en cas de réinvestissement dans les fonds propres d’une société non cotée a été codifié à l’article 92 B decies du CGI puis recodifié à l’article 150-0 C jusqu’à son abrogation à compter de 2006 ;
 
-## – un régime optionnel de report d’imposition en cas d’échange de titres d’une société non cotée dont l’actif est principalement constitué d’immeubles a été par ailleurs prévu à l’article 150 A bis du CGI ;
+- un régime optionnel de report d’imposition en cas d’échange de titres d’une société non cotée dont l’actif est principalement constitué d’immeubles a été par ailleurs prévu à l’article 150 A bis du CGI ;
 
 - à compter de 2012, un report d’imposition s’est appliqué pour les cessions de titres détenus depuis plus de huit ans et représentant au moins 10 % des droits de vote lorsque le produit de la cession est réinvesti dans la souscription au capital de certaines sociétés (article 150-0 D bis du CGI abrogé à compter du 1er janvier 2014) ;
 
@@ -9887,7 +9881,7 @@ Afin de ne pas freiner les restructurations d’entreprises, qui ne génèrent p
 
 - lorsque les titres faisant l’objet d’un apport au titre de ce dernier dispositif, codifié à l’article 150-0 B ter du CGI, sont eux-mêmes grevés d’un report d’imposition en application des dispositifs antérieurs mentionnés ci-dessus, ce report est maintenu à l’occasion de l’apport et expire lors de la survenance d’un événement mettant fin au report tel que prévu dans ce dernier dispositif ;
 
-## – toutefois, en cas de transmission des titres bénéficiant de ces dispositifs de report antérieurs en rémunération d’un apport bénéficiant du nouveau régime de l’article 150-0 B ter précité, il est mis fin aux reports d’imposition antérieurs.
+- toutefois, en cas de transmission des titres bénéficiant de ces dispositifs de report antérieurs en rémunération d’un apport bénéficiant du nouveau régime de l’article 150-0 B ter précité, il est mis fin aux reports d’imposition antérieurs.
 
 #### 3. La mise en cohérence du dispositif du compte PME innovation et de l’« exit tax » avec la présente réforme
 
@@ -10675,27 +10669,27 @@ L’ISF pèse depuis l’origine sur les redevables résidents fiscaux, au titre
 
 L’IGF était payé annuellement sur la base d’une déclaration effectuée au plus tard le 15 juin, évaluant le patrimoine détenu au 1er janvier. Les biens professionnels ainsi que les œuvres d’art étaient exonérés. L’IGF taxait les patrimoines supérieurs à 3 millions de francs, selon un barème progressif à quatre tranches :
 
-## – 0 % en-deçà de 3 millions de francs ;
+- 0 % en-deçà de 3 millions de francs ;
 
-## – 0,5 % entre 3 et 5 millions de francs ;
+- 0,5 % entre 3 et 5 millions de francs ;
 
-## – 1 % entre 5 et 10 millions de francs ;
+- 1 % entre 5 et 10 millions de francs ;
 
-## – et 1,5 % au-delà de 10 millions de francs.
+- et 1,5 % au-delà de 10 millions de francs.
 
 La loi de finances rectificative du 11 juillet 1986 (1) a supprimé l’IGF à partir du 1er janvier 1987. Mais la loi de finances pour 1989 (2) a rétabli une imposition équivalente à l’IGF, sous la forme d’un impôt de solidarité sur la fortune (ISF).
 
 ## Le seuil de patrimoine conduisant à un assujettissement à l’impôt a été fixé à 4 millions de francs, avec un barème progressif à cinq tranches :
 
-## – 0 % en-deçà de 4 millions de francs ;
+- 0 % en-deçà de 4 millions de francs ;
 
-## – 0,5 % entre 4 et 6,5 millions de francs ;
+- 0,5 % entre 4 et 6,5 millions de francs ;
 
-## – 0,7 % entre 6,5 et 12,9 millions de francs ;
+- 0,7 % entre 6,5 et 12,9 millions de francs ;
 
-## – 0,9 % entre 12,9 et 20 millions de francs ;
+- 0,9 % entre 12,9 et 20 millions de francs ;
 
-## – et 1,1 % au-delà de 20 millions de francs.
+- et 1,1 % au-delà de 20 millions de francs.
 
 Un système de plafonnement (plafonnement dit « Rocard ») a été mis en place corrélativement, permettant de limiter le montant de l’ISF à acquitter lorsque le montant cumulé de l’ISF et de l’impôt sur le revenu dépassait 70 % de l’ensemble des revenus.
 
@@ -10731,13 +10725,13 @@ d’impôt de 75 % des dons effectués au profit de certains organismes d’int�
 
 ## L’article 1er de la première loi de finances rectificative pour 2011 (1) a réformé l’ISF dans le sens d’un allégement :
 
-## – le seuil d’imposition a été porté, dès l’ISF dû au titre de l’année 2011, de 800 000 euros à 1,3 million d’euros ;
+- le seuil d’imposition a été porté, dès l’ISF dû au titre de l’année 2011, de 800 000 euros à 1,3 million d’euros ;
 
 - le barème progressif a été revu en vue d’une taxation dès le premier euro au taux de 0,25 % pour les patrimoines nets taxables égaux ou supérieurs à 1,3 million d’euros et inférieurs à 3 millions d’euros et au taux de 0,5 % pour les patrimoines égaux ou supérieurs à 3 millions d’euros. En outre, un mécanisme de décote a été prévu afin d’éviter les effets de seuil liés à la taxation du patrimoine net imposable au premier euro. Ainsi, un lissage était opéré pour les patrimoines nets taxables à l’entrée du barème, compris entre 1,3 et 1,4 million d’euros, puis pour ceux compris entre 3 et 3,2 millions d’euros ;
 
-## – en conséquence de l’allégement du barème, le mécanisme de plafonnement de l’ISF en fonction du revenu a été totalement supprimé (ainsi que le mécanisme de plafonnement du plafonnement) ;
+- en conséquence de l’allégement du barème, le mécanisme de plafonnement de l’ISF en fonction du revenu a été totalement supprimé (ainsi que le mécanisme de plafonnement du plafonnement) ;
 
-## – le montant de la réduction d’impôt pour personne à charge a été porté de 150 à 300 euros et a été étendu à toute personne dont le contribuable assure la charge d’entretien à titre exclusif ou principal ;
+- le montant de la réduction d’impôt pour personne à charge a été porté de 150 à 300 euros et a été étendu à toute personne dont le contribuable assure la charge d’entretien à titre exclusif ou principal ;
 
 - le régime d’exonération des biens professionnels a été précisé, en assouplissant les règles applicables en cas de pluriactivité et en supprimant la référence aux droits financiers pour l’appréciation du seuil minimal de détention de 25 %.
 
@@ -10816,7 +10810,7 @@ L’article 885 E du CGI en vigueur prévoit que « l’assiette de l’impôt d
 
 ## Le BOFiP-I donne une liste à caractère indicatif des biens et droits immobiliers entrant dans le champ de l’ISF :
 
-## – les immeubles bâtis, quelle que soit leur affectation, y compris à usage industriel, commercial, artisanal, agricole ou de profession libérale (sous réserve qu’ils n’aient pas le caractère de biens professionnels) ou à usage d’habitation.
+- les immeubles bâtis, quelle que soit leur affectation, y compris à usage industriel, commercial, artisanal, agricole ou de profession libérale (sous réserve qu’ils n’aient pas le caractère de biens professionnels) ou à usage d’habitation.
 
 ## L’ensemble des immeubles sont pris en compte, que l’immeuble soit loué ou que le propriétaire s’en réserve la jouissance, qu’il s’agisse d’une résidence principale (sous réserve de l’abattement de 30 %) ou secondaire.
 
@@ -10843,31 +10837,31 @@ Conformément à l’article 885 H du CGI, l’ISF s’applique aux biens immobi
 
 ## L’ensemble des valeurs mobilières entrent dans l’assiette de l’ISF, en particulier (sous réserve du régime des biens professionnels) :
 
-## – les entreprises industrielles, commerciales ou artisanales ;
+- les entreprises industrielles, commerciales ou artisanales ;
 
-## – les exploitations agricoles ;
+- les exploitations agricoles ;
 
-## – les fonds de commerce et les clientèles ;
+- les fonds de commerce et les clientèles ;
 
-## – les charges et offices, et plus généralement les actifs nécessaires à l’exercice d’une profession libérale ;
+- les charges et offices, et plus généralement les actifs nécessaires à l’exercice d’une profession libérale ;
 
-## – les droits de propriété industrielle (brevet, marques de fabrique, dessins et modèles) ;
+- les droits de propriété industrielle (brevet, marques de fabrique, dessins et modèles) ;
 
-## – les meubles meublants ;
+- les meubles meublants ;
 
-## – les biens ou droits placés dans un trust ;
+- les biens ou droits placés dans un trust ;
 
-## – les bons du Trésor, les bons de caisse, les bons de capitalisation ;
+- les bons du Trésor, les bons de caisse, les bons de capitalisation ;
 
-## – les parts sociales, les parts de fonds commun de placement et les valeurs mobilières cotées, y compris celles figurant dans un compte d’épargne ;
+- les parts sociales, les parts de fonds commun de placement et les valeurs mobilières cotées, y compris celles figurant dans un compte d’épargne ;
 
-## – les dépôts de toute nature, les créances, les comptes courants et les avoirs en espèce ;
+- les dépôts de toute nature, les créances, les comptes courants et les avoirs en espèce ;
 
-## – les dépôts de garantie versés par un locataire au propriétaire ;
+- les dépôts de garantie versés par un locataire au propriétaire ;
 
-## – les titres d’indemnisation des rapatriés, qui sont des créances à terme :
+- les titres d’indemnisation des rapatriés, qui sont des créances à terme :
 
-## – les indemnités d’expropriation consignées à la Caisse des dépôts et consignations.
+- les indemnités d’expropriation consignées à la Caisse des dépôts et consignations.
 
 <!-- p. 448 -->
 <!-- entete-page: — 448 — -->
@@ -10886,9 +10880,9 @@ Ce régime est applicable aux parts de sociétés de personnes soumises à l’i
 
 - il doit être gérant s’il s’agit d’une société à responsabilité limitée (SARL), associé s’il s’agit d’une société de personnes ou président, directeur général, président du conseil de surveillance ou membre du directoire s’il s’agit d’une société par actions ;
 
-## – ces fonctions doivent être exercées effectivement et donner lieu à une rémunération « normale » et qui représente plus de la moitié des revenus du contribuable ;
+- ces fonctions doivent être exercées effectivement et donner lieu à une rémunération « normale » et qui représente plus de la moitié des revenus du contribuable ;
 
-## – le redevable doit posséder au moins 25 % des droits de vote de la société, ce seuil étant ramené à 12,5 % en cas d’augmentation de capital.
+- le redevable doit posséder au moins 25 % des droits de vote de la société, ce seuil étant ramené à 12,5 % en cas d’augmentation de capital.
 
 Les titres de PME dont l’activité est opérationnelle, les parts de sociétés dans lesquelles le redevable exerce une activité de salarié ou de mandataire social, les parts soumises à un pacte « Dutreil » sont exonérés (à hauteur de 100 % pour les titres de PME et 75 % pour les deux autres dispositifs).
 
@@ -10980,7 +10974,7 @@ L’alinéa 17 conduit à exclure de l’assiette de l’ISF les parts de socié
 
 ## Cette rédaction emporte en creux deux conséquences importantes :
 
-## – cette exclusion ne s’applique pas lorsque la société a une activité financière ; en termes clairs, les actifs immobiliers non affectés à des sociétés financières entrent dans le patrimoine taxable du redevable quel que soit son niveau de participation ;
+- cette exclusion ne s’applique pas lorsque la société a une activité financière ; en termes clairs, les actifs immobiliers non affectés à des sociétés financières entrent dans le patrimoine taxable du redevable quel que soit son niveau de participation ;
 
 - cette exclusion s’applique quelle que soit l’affectation des actifs immobiliers ; concrètement, une entreprise ayant une activité opérationnelle peut avoir des actifs non affectés à l’entreprise sur lesquels le redevable ne sera pas taxé dès lors qu’il possède moins de 10 % de son capital.
 
@@ -10992,7 +10986,7 @@ Par ailleurs, il est à craindre en pratique que ce seuil conduise à des restru
 
 ## Les alinéas 19 et 20 prévoient que certains biens ne sont pas retenus dans le calcul du ratio de la valeur des titres représentant les actifs immobiliers de l’entreprise :
 
-## – les biens directement détenus par la société dont le redevable détient les titres, ou détenus par une société dont cette première société détient des parts (un seul niveau d’interposition), ne sont pas retenus dans l’assiette de l’IFI dès lors que ces biens sont affectés à cette activité opérationnelle. Le critère de l’affectation des biens immobiliers à cette activité est donc fondamental ;
+- les biens directement détenus par la société dont le redevable détient les titres, ou détenus par une société dont cette première société détient des parts (un seul niveau d’interposition), ne sont pas retenus dans l’assiette de l’IFI dès lors que ces biens sont affectés à cette activité opérationnelle. Le critère de l’affectation des biens immobiliers à cette activité est donc fondamental ;
 
 <!-- p. 453 -->
 <!-- entete-page: — 453 — -->
@@ -11115,9 +11109,9 @@ Dans une décision récente (2), le Conseil constitutionnel a pourtant considér
 
 ## Les alinéas 39 à 43 fixent les règles d’évaluation des biens en reprenant le droit en vigueur prévu par l’article 885 S du CGI :
 
-## – la valorisation des actifs est réalisée selon les mêmes règles que celles applicables aux droits de mutation par décès ;
+- la valorisation des actifs est réalisée selon les mêmes règles que celles applicables aux droits de mutation par décès ;
 
-## – un abattement de 30 % est applicable au titre de la résidence principale. Cet abattement est applicable soit en cas de détention directe, soit en cas de détention par le biais d’une société civile immobilière ;
+- un abattement de 30 % est applicable au titre de la résidence principale. Cet abattement est applicable soit en cas de détention directe, soit en cas de détention par le biais d’une société civile immobilière ;
 
 (1) Loi n° 84-595 du 12 juillet 1984 définissant la location-accession à la propriété immobilière. (2) Conseil constitutionnel, décision n° 2017-658 QPC du 3 octobre 2017, M. Jean-Jacques M. [Droits de mutation à titre gratuit sur les sommes versées dans le cadre de contrats d’assurance-vie].
 
@@ -11136,9 +11130,9 @@ Les alinéas 44 à 56 insèrent dans le CGI un ensemble de dispositions qui ne f
 
 ## Sont déductibles uniquement les dettes contractées par le redevable et effectivement supportées par lui. Reprenant ainsi une mesure qui figure déjà dans le BOFiP-I, le présent dispositif vise les dettes liées à :
 
-## – l’acquisition du bien immobilier ;
+- l’acquisition du bien immobilier ;
 
-## – des dépenses de réparation ou d’entretien supportées par le propriétaire ;
+- des dépenses de réparation ou d’entretien supportées par le propriétaire ;
 
 - des impositions, autres que celles incombant normalement à l’occupant, dues à raison desdites propriétés. Le présent dispositif prévoit que ne relèvent pas de cette catégorie les impositions dues à raison des revenus générés par lesdites propriétés, ce que ne prévoit pas le droit existant.
 
@@ -11146,16 +11140,16 @@ Les alinéas 51 et 52 prévoient que les dettes dites « in fine », c’est-à-
 
 ## Conformément aux alinéas 53 à 56, ne sont pas non plus déductibles :
 
-## – les dettes contractées auprès du redevable ;
+- les dettes contractées auprès du redevable ;
 
-## – les dettes contractées auprès d’un proche, sauf si le redevable peut justifier des conditions normales du prêt (échéances, remboursement) ;
+- les dettes contractées auprès d’un proche, sauf si le redevable peut justifier des conditions normales du prêt (échéances, remboursement) ;
 
 (1) Loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013.
 
 <!-- p. 459 -->
 <!-- entete-page: — 459 — -->
 
-## – les dettes contractées par le redevable auprès d’une société contrôlée par un proche.
+- les dettes contractées par le redevable auprès d’une société contrôlée par un proche.
 
 L’alinéa 56 prévoit enfin que, lorsque la valeur des biens immobiliers excède 5 millions d’euros et que le montant total des dettes admises en déduction excède 60 % de cette valeur, le montant des dettes excédant ce seuil n’est admis en déduction qu’à hauteur de 50 % de cet excédent. Selon les informations transmises par l’administration fiscale, le seuil de 5 millions d’euros s’entend de la valeur brute des biens immobiliers avant déduction des dettes admises en déduction.
 
@@ -11167,7 +11161,7 @@ L’alinéa 56 prévoit enfin que, lorsque la valeur des biens immobiliers excè
 
 ## Le maintien du régime des biens professionnels au titre de l’IFI doit être articulé avec :
 
-## – l’alinéa 4 qui prévoit, de manière générale, que l’IFI ne pèse pas sur les actifs immobiliers de leur propriétaire (sans autre condition) ;
+- l’alinéa 4 qui prévoit, de manière générale, que l’IFI ne pèse pas sur les actifs immobiliers de leur propriétaire (sans autre condition) ;
 
 - les alinéas 14 à 20 prévoyant par ailleurs que les actifs immobiliers affectés à l’activité d’une entreprise en général – qu’elle soit celle du redevable ou non – sont également exonérés. À ce titre, il faut souligner une certaine redondance entre l’exonération des biens immobiliers affectés à une société (alinéas 14 à 20) et ceux affectés à l’activité principale d’une personne (alinéas 58 à 78).
 
@@ -11175,11 +11169,11 @@ L’alinéa 56 prévoit enfin que, lorsque la valeur des biens immobiliers excè
 
 ## Comme le font actuellement les articles 885 N à 885 O bis du CGI, ces alinéas conduisent à exonérer successivement :
 
-## – les biens détenus directement par le redevable nécessaires à son activité, qui doit être opérationnelle (alinéas 58 à 60) ;
+- les biens détenus directement par le redevable nécessaires à son activité, qui doit être opérationnelle (alinéas 58 à 60) ;
 
-## – les biens détenus par le biais d’une société de personnes soumises à l’impôt sur le revenu (alinéas 61 et 62) ;
+- les biens détenus par le biais d’une société de personnes soumises à l’impôt sur le revenu (alinéas 61 et 62) ;
 
-## – les biens détenus par une société à l’impôt sur les sociétés (alinéas 63 à 78).
+- les biens détenus par une société à l’impôt sur les sociétés (alinéas 63 à 78).
 
 ## Ces alinéas apportent peu de modifications au droit en vigueur au titre de l’ISF.
 
@@ -11196,13 +11190,13 @@ L’alinéa 56 prévoit enfin que, lorsque la valeur des biens immobiliers excè
 
 ## Les alinéas 79 à 86 reprennent les dispositions, actuellement applicables dans le cadre de l’ISF, prévoyant des exonérations partielles –à concurrence des trois quarts de leur valeur –applicable :
 
-## – aux propriétés en nature de bois et forêts sous réserve d’une garantie de gestion durable ;
+- aux propriétés en nature de bois et forêts sous réserve d’une garantie de gestion durable ;
 
-## – aux parts de groupements forestiers ;
+- aux parts de groupements forestiers ;
 
-## – aux biens donnés à bail à long terme ;
+- aux biens donnés à bail à long terme ;
 
-## – aux parts de groupements fonciers agricoles.
+- aux parts de groupements fonciers agricoles.
 
 S’agissant de ces deux dernières catégories, le droit en vigueur prévoit toutefois que l’exonération de 75 % s’applique jusqu’à un montant total de 101 897 euros, l’exonération étant ramenée à 50 % pour la fraction de la valeur de ces biens excédant ce plafond.
 
@@ -11210,22 +11204,22 @@ Le dispositif proposé repose sur une logique différente puisqu’il prévoit u
 
 ## Pour les biens donnés à bail à long terme, les conditions à respecter pour bénéficier de l’exonération de 75 % sont au nombre de trois :
 
-## – la durée du bail doit être de dix-huit ans ;
+- la durée du bail doit être de dix-huit ans ;
 
 <!-- p. 461 -->
 <!-- entete-page: — 461 — -->
 
-## – le preneur doit utiliser le bien pour l’exercice de sa profession principale ;
+- le preneur doit utiliser le bien pour l’exercice de sa profession principale ;
 
-## – il doit être le conjoint, le partenaire lié par un pacte civil de solidarité ou le concubin notoire du bailleur ou l’un de ses proches parents.
+- il doit être le conjoint, le partenaire lié par un pacte civil de solidarité ou le concubin notoire du bailleur ou l’un de ses proches parents.
 
 ## À défaut de respecter les deux dernières conditions, l’exonération de 75 % est plafonnée à 101 897 euros, l’exonération étant de 50 % après ce seuil.
 
 ## S’agissant des parts de groupements fonciers agricoles, l’exonération de 75 % s’applique sans limite de montant sous deux conditions :
 
-## – les parts doivent être représentatives d’apports constitués par des immeubles ou des droits immobiliers à destination agricole ;
+- les parts doivent être représentatives d’apports constitués par des immeubles ou des droits immobiliers à destination agricole ;
 
-## – les baux consentis par le groupement ainsi que leurs preneurs doivent en outre répondre aux trois conditions fixées pour l’exonération du bail à long terme.
+- les baux consentis par le groupement ainsi que leurs preneurs doivent en outre répondre aux trois conditions fixées pour l’exonération du bail à long terme.
 
 ## À défaut de respecter les deux dernières de ces conditions, l’exonération de 75 % est plafonnée à 100 000 euros et l’exonération est, pour la valeur des biens excédant ce plafond, de 50 %.
 
@@ -11296,9 +11290,9 @@ Compte tenu du fait que les non-résidents fiscaux, imposable à l’IFI sur leu
 <!-- p. 464 -->
 <!-- entete-page: — 464 — -->
 
-## – les dispositions de l’ISF abrogées continueront de s’appliquer dans leur rédaction en vigueur jusqu’au 31 décembre 2017, à l’ISF dû au titre de l’année 2017 et des années antérieures ;
+- les dispositions de l’ISF abrogées continueront de s’appliquer dans leur rédaction en vigueur jusqu’au 31 décembre 2017, à l’ISF dû au titre de l’année 2017 et des années antérieures ;
 
-## – les réductions ISF-dons et ISF-PME seront imputables sur l’IFI de l’année 2018, à raison des dons ou des souscriptions réalisées entre la dernière déclaration d’ISF en 2017 et le 31 décembre 2017.
+- les réductions ISF-dons et ISF-PME seront imputables sur l’IFI de l’année 2018, à raison des dons ou des souscriptions réalisées entre la dernière déclaration d’ISF en 2017 et le 31 décembre 2017.
 
 ## * * *
 
@@ -12273,7 +12267,7 @@ Cette contribution a été conçue comme un impôt de rendement, destiné à com
 
 - les petites et moyennes entreprises (PME) au sens du droit européen (2), c’est-à-dire les entreprises qui occupent moins de 250 salariés et dont le chiffre d’affaires n’excède pas 50 millions d’euros, ou dont le total de bilan annuel n’excède pas 43 millions d’euros ;
 
-## – certains organismes de placement collectif, notamment les OPCVM.
+- certains organismes de placement collectif, notamment les OPCVM.
 
 ## La contribution est intégralement acquittée par la société distribuant les revenus lors du versement de l’acompte d’IS qui suit le mois au cours duquel les revenus ont été distribués.
 
@@ -12283,22 +12277,18 @@ L’assiette de la contribution est constituée, en application du premier alin�
 
 ## Certains revenus sont toutefois exonérés :
 
-## – les montants distribués entre sociétés d’un groupe fiscalement intégré au sens des articles 223 A et 223 A bis du CGI, ainsi que, depuis la loi de finances rectificative pour 2016 (3), ceux distribués entre sociétés qui, sans constituer un tel
-
-(1) CJUE, 10 mai 2012, Santander Asset Management SGIIC et autres, nos C-338/11 à C-347/11. (2) Définies à l’article 2 de l’annexe I du règlement général d’exemption par catégorie de 2014 (règlement
-
-(UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d’aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité). (3) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016.
+- les montants distribués entre sociétés d’un groupe fiscalement intégré au sens des articles 223 A et 223 A bis du CGI, ainsi que, depuis la loi de finances rectificative pour 2016 (3), ceux distribués entre sociétés qui, sans constituer un tel (1) CJUE, 10 mai 2012, Santander Asset Management SGIIC et autres, nos C-338/11 à C-347/11. (2) Définies à l’article 2 de l’annexe I du règlement général d’exemption par catégorie de 2014 (règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d’aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité). (3) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016.
 
 <!-- p. 508 -->
 <!-- entete-page: — 508 — -->
 
 ## groupe, satisfont à la condition de détention du capital prévue pour ces groupes (détention de 95 % au moins) (1) ;
 
-## – les montants distribués aux caisses locales de crédit agricole mutuel ou aux sociétés d’un même groupe bancaire mutualiste ;
+- les montants distribués aux caisses locales de crédit agricole mutuel ou aux sociétés d’un même groupe bancaire mutualiste ;
 
-## – certains montants distribués par des sociétés d’investissements immobiliers cotées (SIIC) ;
+- certains montants distribués par des sociétés d’investissements immobiliers cotées (SIIC) ;
 
-## – enfin, les distributions payées en titres (actions ou certificats coopératifs d’investissement ou d’associés).
+- enfin, les distributions payées en titres (actions ou certificats coopératifs d’investissement ou d’associés).
 
 #### B. L’INCOMPATIBILITÉ DE LA CONTRIBUTION DE 3 % AVEC LA DIRECTIVE « MÈRE-FILLE »
 
@@ -12312,7 +12302,7 @@ Le régime fiscal applicable aux sociétés mères et filiales d’États membre
 
 En droit français, ce régime est prévu à l’article 145 du CGI, portant sur les conditions d’éligibilité, et aux articles 119 ter et 216 du CGI, relatifs aux modalités d’imposition.
 
-● Pour bénéficier du régime mère fille, la société mère doit :
+- Pour bénéficier du régime mère fille, la société mère doit :
 
 - être soumise à l’IS (de plein droit ou sur option) ; (1) L’extension de l’exonération, introduite par l’article 95 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative, tirait les conséquences de la décision du Conseil constitutionnel du 30 septembre 2016 qui avait censuré l’exonération concernant les seuls groupes fiscalement intégrés. Cette exonération emportait une rupture d’égalité selon que les sociétés appartenaient ou non à un tel groupe, alors que l’intégration fiscale, régime propre à l’IS et donc sans lien avec la contribution, ne pouvait servir de critère (Conseil constitutionnel, décision n° 2016-571 QPC du 30 septembre 2016, Société Layher SAS [Exonération de la contribution de 3 % sur les montants distribués en faveur des sociétés d’un groupe fiscalement intégré]). (2) Directive n° 2011/96/UE du Conseil, du 30 novembre 2011, concernant le régime fiscal commun applicable aux sociétés mères et filiales d’États membres différents, modifiée en 2014 et 2015. (3) La quote-part ne pouvant excéder 5 % des revenus distribués, la charge fiscale maximale admise correspond à l’application du taux normal d’IS sur cette assiette, soit 1,67 % en France (33 1/3 % × 5 %).
 
@@ -12327,7 +12317,7 @@ Lorsque la société mère est contrôlée par des organismes à but non lucrati
 
 La société mère peut, dès lors qu’elle s’engage à conserver les titres pendant deux ans, bénéficier du régime dès la première année. Si elle ne respecte pas la condition de durée de conservation, elle est tenue, dans les trois mois qui suivent la cession des titres, de verser une somme correspondant à l’impôt dont elle a été indûment exonérée majoré des intérêts de retard.
 
-● Le régime mère fille permet :
+- Le régime mère fille permet :
 
 - une quasi-exonération d’IS des produits de participation distribués à la société mère par ses filiales, seule étant imposée une quote-part pour frais et charges représentant 5 % des produits reçus (1 % dans le cadre de l’intégration fiscale) ;
 
@@ -12343,7 +12333,7 @@ En 2016, 46 000 entreprises françaises étaient concernées par le régime mèr
 
 Selon la Cour, le fait que les États doivent s’abstenir d’imposer les revenus en cause leur interdit d’imposer la société mère au titre de ces revenus, sans distinguer selon que le fait générateur de cette imposition est la perception, par la société mère, des revenus de ses filiales, ou leur redistribution par la société mère. La contribution de 3 %, qui correspond à cette seconde hypothèse, conduisait donc à une double imposition irrégulière :
 
-## – dans un premier temps, les bénéfices étaient imposés dans le chef de la filiale, dans son État membre de résidence ;
+- dans un premier temps, les bénéfices étaient imposés dans le chef de la filiale, dans son État membre de résidence ;
 
 - dans un second temps, ces bénéfices, distribués par la filiale à sa société mère, étaient soumis à l’occasion de leur redistribution à une imposition excédant le plafond autorisé au titre de la quote-part de 5 % (1). (1) CJUE, 17 mai 2017, Association française des entreprises privées et autres, n° C-365/16. Cet arrêt a été rendu dans le cadre d’une question préjudicielle posée par le Conseil d’État le 27 juin 2016.
 
@@ -12377,9 +12367,9 @@ Si, formellement, seul le premier alinéa du I de l’article 235 ter ZCA dans s
 
 ## La censure, aux termes du paragraphe 11 de la décision du Conseil constitutionnel, est d’effet immédiat, ce qui entraîne les conséquences suivantes :
 
-## – les revenus distribués à compter de la date de la publication de la décision au Journal officiel, soit le 8 octobre 2017, ne peuvent être soumis à la contribution ;
+- les revenus distribués à compter de la date de la publication de la décision au Journal officiel, soit le 8 octobre 2017, ne peuvent être soumis à la contribution ;
 
-## – l’abrogation pourra s’appliquer aux affaires engagées à la date de la publication de la décision au Journal officiel et non encore définitivement jugées.
+- l’abrogation pourra s’appliquer aux affaires engagées à la date de la publication de la décision au Journal officiel et non encore définitivement jugées.
 
 #### II. L’ABSENCE DE LIEN ÉTABLI ENTRE LA CONTRIBUTION DE 3 % ET LE COMPORTEMENT DES ENTREPRISES
 
@@ -12389,7 +12379,7 @@ Néanmoins, c’est bien l’objectif de rendement, plus que l’objectif compor
 
 ## Au demeurant, il n’est pas établi que la contribution a effectivement pu inciter les entreprises à privilégier l’autofinancement.
 
-## ● D’une part, les données relatives au rendement de la contribution ne permettent pas de déduire une diminution du volume des dividendes distribués.
+- D’une part, les données relatives au rendement de la contribution ne permettent pas de déduire une diminution du volume des dividendes distribués.
 
 (1) Conseil constitutionnel, décision n° 2017-660 QPC du 6 octobre 2017, Société de participations financière
 
@@ -12425,7 +12415,7 @@ L’année 2017, par ailleurs, intègre l’extension de l’exonération de la 
 
 il paraît hâtif de conclure, toutes choses égales par ailleurs, que la contribution a entraîné un tassement des dividendes distribués : c’est plutôt le contraire qui paraît ressortir des données précédentes (1). À cet égard, d’après l’INSEE, les dividendes nets versés ont, en 2016, augmenté de 2,5 milliards d’euros par rapport à 2015 (2).
 
-● D’autre part, il est difficile d’établir une corrélation entre l’existence de la contribution de 3 % et un recours plus appuyé des entreprises à l’autofinancement. Le graphique ci-dessous montre l’évolution sur la période 2002-2016 du taux d’autofinancement des sociétés non financières (3).
+- D’autre part, il est difficile d’établir une corrélation entre l’existence de la contribution de 3 % et un recours plus appuyé des entreprises à l’autofinancement. Le graphique ci-dessous montre l’évolution sur la période 2002-2016 du taux d’autofinancement des sociétés non financières (3).
 
 Source : INSEE, 30 mai 2017.
 
@@ -12444,7 +12434,7 @@ qui mesure l’investissement).
 
 Au demeurant, la croissance la plus forte de la courbe du taux d’autofinancement, entre 2014 et 2015, correspond à une période de rendement maximal de la contribution. Aussi, l’augmentation des dividendes soumis à la contribution, dont découle le rendement accru, s’est accompagnée sur cette période d’une amélioration du taux d’autofinancement plutôt que d’une dégradation de ce dernier. À l’inverse, la baisse du rendement de la contribution entre 2015 et 2016, et donc la diminution des dividendes compris dans l’assiette, ne s’est pas accompagnée d’une hausse du taux d’autofinancement, mais au contraire d’une relative stagnation de ce dernier.
 
-● Enfin, les motivations fiscales dans le choix des modes de financement doivent être nuancées : les décisions de financement reposent d’abord sur des considérations stratégiques et économiques, l’argument fiscal étant rarement premier (1). À titre d’exemple, il ne serait pas économiquement rationnel pour une société de recourir de façon excessive au financement d’investissements par la dette pour se laisser la possibilité d’augmenter la rémunération de ses actionnaires : cela risquerait d’avoir un « effet signal » négatif vis-à-vis des investisseurs potentiels. La littérature économique souligne d’ailleurs qu’une entreprise, pour financer un projet, favorisera généralement ses fonds propres, ne se tournant vers un financement externe que si ceux-ci se révèlent être une source insuffisante (2).
+- Enfin, les motivations fiscales dans le choix des modes de financement doivent être nuancées : les décisions de financement reposent d’abord sur des considérations stratégiques et économiques, l’argument fiscal étant rarement premier (1). À titre d’exemple, il ne serait pas économiquement rationnel pour une société de recourir de façon excessive au financement d’investissements par la dette pour se laisser la possibilité d’augmenter la rémunération de ses actionnaires : cela risquerait d’avoir un « effet signal » négatif vis-à-vis des investisseurs potentiels. La littérature économique souligne d’ailleurs qu’une entreprise, pour financer un projet, favorisera généralement ses fonds propres, ne se tournant vers un financement externe que si ceux-ci se révèlent être une source insuffisante (2).
 
 ## Au regard de l’ensemble de ce qui précède, il est difficile d’établir un impact tangible de la contribution de 3 % sur le comportement des entreprises en matière de financement et de rémunération des actionnaires.
 
@@ -12662,19 +12652,19 @@ La société C supportera les charges financières afférentes à l’acquisitio
 
 ## Le dispositif s’applique aux titres de participation définis au a quinquies du I de l’article 219 du CGI, c’est-à-dire aux titres qui revêtent cette qualification au sens fiscal. Sont notamment concernés :
 
-## – les parts ou actions revêtant ce caractère sur le plan comptable ;
+- les parts ou actions revêtant ce caractère sur le plan comptable ;
 
-## – les actions acquises en exécution d’une offre publique d’achat ;
+- les actions acquises en exécution d’une offre publique d’achat ;
 
-## – les titres ouvrant droit au régime des sociétés mères ;
+- les titres ouvrant droit au régime des sociétés mères ;
 
-## – les parts de certaines sociétés de personnes.
+- les parts de certaines sociétés de personnes.
 
 ## Pour échapper à l’encadrement prévu au IX de l’article 209 du CGI, la société française devra démontrer, « par tous moyens » :
 
 - que les décisions relatives aux titres acquis sont effectivement prises par elle ou par une société liée, également établie en France, qui la contrôle ou qui est contrôlée par elle. La notion de contrôle est celle prévue à l’article L. 233-3 du code de commerce (1) ;
 
-## – et que la société (ou une société liée établie en France) exerce sur la société dont les titres ont été acquis un contrôle ou une influence (le contrôle étant ici aussi entendu au sens de l’article L. 233-3 du code de commerce).
+- et que la société (ou une société liée établie en France) exerce sur la société dont les titres ont été acquis un contrôle ou une influence (le contrôle étant ici aussi entendu au sens de l’article L. 233-3 du code de commerce).
 
 La société doit donc apporter la preuve qu’elle constitue, pour ces titres, un centre de décision autonome. Elle peut recourir pour ce faire à un faisceau d’indices, notamment le caractère autonome de la décision d’acquisition, la libre disposition des titres ou encore la possibilité de conclure des contrats afférents à ces titres – tels des nantissements ou des mises en location.
 
@@ -12722,9 +12712,9 @@ Au titre de chacun de ces exercices, le montant à réintégrer sera calculé en
 
 En application des 5 et 6 du IX de l’article 209, le dispositif d’encadrement n’est pas applicable dans certaines hypothèses, même si la société française n’a pu apporter la démonstration exigée s’agissant de la gestion effective des titres et du contrôle de la société cible.
 
-## ● D’une part, conformément au 5 du IX, le dispositif ne s’applique pas lorsque les titres ont une valeur qui n’excède pas un million d’euros.
+- D’une part, conformément au 5 du IX, le dispositif ne s’applique pas lorsque les titres ont une valeur qui n’excède pas un million d’euros.
 
-● D’autre part, en vertu du a du 6, l’encadrement ne s’appliquera pas si la société démontre que les titres de participation n’ont pas été financés par un emprunt supporté par elle ou par une autre société appartenant au même groupe (1). Dans cette hypothèse, la société doit prouver que l’affectation des emprunts supportés est distincte de l’acquisition des titres (par exemple, qu’ils sont afférents à des investissements en matériel).
+- D’autre part, en vertu du a du 6, l’encadrement ne s’appliquera pas si la société démontre que les titres de participation n’ont pas été financés par un emprunt supporté par elle ou par une autre société appartenant au même groupe (1). Dans cette hypothèse, la société doit prouver que l’affectation des emprunts supportés est distincte de l’acquisition des titres (par exemple, qu’ils sont afférents à des investissements en matériel).
 
 Si la société ne parvient pas à apporter cette preuve pour tous ses emprunts, la doctrine fiscale admet néanmoins l’absence de prise en compte, pour déterminer le montant des charges à réintégrer, des emprunts pour lesquels la preuve a pu être apportée.
 
@@ -12737,7 +12727,7 @@ L’exception prévue au a du 6 est cohérente avec le dispositif : ce dernier r
 
 Cette exception est toutefois de nature à limiter la portée de cet encadrement, ainsi que l’avait souligné la rapporteure générale de la commission des finances du Sénat dans son rapport sur la loi de finances rectificative pour 2011 précitée (1).
 
-## ● Enfin, aux termes du b du même 6, la société échappera à l’encadrement si elle établit que le ratio d’endettement du groupe auquel elle appartient est supérieur ou égal à son propre ratio d’endettement.
+- Enfin, aux termes du b du même 6, la société échappera à l’encadrement si elle établit que le ratio d’endettement du groupe auquel elle appartient est supérieur ou égal à son propre ratio d’endettement.
 
 ## Cette exception paraît logique : la société française n’est pas sous–– capitalisée et ne sert a priori pas de « relais fiscal ». Toutefois, ainsi qu’il sera vu, un dispositif spécifique contre la sous-capitalisation existe en droit français.
 
@@ -12822,9 +12812,9 @@ Aucune date d’effet n’étant mentionnée, l’abrogation s’appliquera lors
 
 La suppression du dispositif aura pour effet théorique de diminuer l’IS, l’assiette imposable des sociétés concernées se réduisant du montant des charges qui étaient auparavant réintégrées. Le coût de cette suppression n’est pas chiffré mais il devrait néanmoins être modeste :
 
-## – l’application effective de la réintégration d’une fraction des charges est relativement peu utilisée, d’après les informations obtenues de l’administration fiscale ;
+- l’application effective de la réintégration d’une fraction des charges est relativement peu utilisée, d’après les informations obtenues de l’administration fiscale ;
 
-## – depuis l’adoption du dispositif en 2011, d’autres outils ont été introduits dans le droit français.
+- depuis l’adoption du dispositif en 2011, d’autres outils ont été introduits dans le droit français.
 
 #### C. LA MOTIVATION DE LA SUPPRESSION PROPOSÉE
 
@@ -12976,18 +12966,18 @@ La commission a adopté cet article sans modification.
 
 ## La TTF pesant sur l’acquisition des titres de capital s’applique lorsque les cinq conditions suivantes sont réunies :
 
-## – le titre est admis aux négociations sur un marché réglementé (français ou étranger) ;
+- le titre est admis aux négociations sur un marché réglementé (français ou étranger) ;
 
 - il s’agit d’un titre de capital ou d’un titre de capital assimilé (par exemple, une acquisition réalisée par le biais d’une option), ce qui exclut les produits dérivés, à l’exception de ceux qui entraînent le transfert de propriété du titre sous-jacent ;
 
-## – ce titre est émis par une société dont le siège social est situé en France ;
+- ce titre est émis par une société dont le siège social est situé en France ;
 
 - ce titre est émis par une société dont la capitalisation boursière dépasse un milliard d’euros ; (1) Loi n° 2012-354 du 14 mars 2012 de finances rectificative pour 2012.
 
 <!-- p. 535 -->
 <!-- entete-page: — 535 — -->
 
-## – son acquisition donne lieu à un transfert de propriété, ce qui exclut donc du champ de la taxe les opérations intra-journalières.
+- son acquisition donne lieu à un transfert de propriété, ce qui exclut donc du champ de la taxe les opérations intra-journalières.
 
 #### 2. Une assiette constituée par le prix d’acquisition du titre
 
@@ -13049,9 +13039,9 @@ Une opération est dite « intra-journalière » lorsque l’ordre d’achat d�
 
 ## D’après l’exposé sommaire des amendements identiques adoptés en séance publique, avec un avis de sagesse du Gouvernement, cet aménagement poursuivait deux objectifs :
 
-## – « dégager des recettes fiscales supplémentaires, notamment en vue d’augmenter les financements pour la solidarité internationale et la lutte contre le changement climatique » ;
+- « dégager des recettes fiscales supplémentaires, notamment en vue d’augmenter les financements pour la solidarité internationale et la lutte contre le changement climatique » ;
 
-## – limiter les « transactions déstabilisatrices, qui accentuent la volatilité du marché, en en réduisant l’intérêt financier ».
+- limiter les « transactions déstabilisatrices, qui accentuent la volatilité du marché, en en réduisant l’intérêt financier ».
 
 ## Au cours des débats en séance publique à l’Assemblée nationale, la date d’entrée en vigueur, initialement fixée au 1er janvier 2016, a été reportée au 31 décembre 2016 afin de tenir compte des négociations européennes en cours.
 
@@ -13124,7 +13114,7 @@ Selon le Gouvernement, la mise en œuvre précipitée au 1er janvier 2017 aurait
 
 ## Le dispositif finalement adopté est toutefois encore différent de celui adopté en première lecture à l’Assemblée nationale :
 
-## – il supprime la disposition selon laquelle la TTF s’applique en cas de transfert de propriété du titre ;
+- il supprime la disposition selon laquelle la TTF s’applique en cas de transfert de propriété du titre ;
 
 - il modifie le second alinéa de l’article 235 ter ZD du CGI, qui définit actuellement l’acquisition d’un titre comme son achat, – y compris dans le cadre de l’exercice d’une option ou dans le cadre d’un achat à terme ayant fait l’objet d’un contrat – son échange ou son attribution en contrepartie d’un apport.
 
@@ -13185,9 +13175,9 @@ Compte tenu de ce décret, le FSD finance désormais également l’IFFim, des �
 
 L’article 19 du présent projet de loi de finances (2), disposant mesures relatives à l’ajustement des ressources affectées à des organismes chargés de missions de service public, tend à revenir sur l’équilibre défini par la loi de finances pour 2017 :
 
-## – ses alinéas 7 et 38 suppriment en totalité la part de la TTF affectée à l’AFD ;
+- ses alinéas 7 et 38 suppriment en totalité la part de la TTF affectée à l’AFD ;
 
-## – son alinéa 30 porte la part affectée au FSD de 528 à 798 millions d’euros.
+- son alinéa 30 porte la part affectée au FSD de 528 à 798 millions d’euros.
 
 #### 2. L’évolution des crédits en faveur de l’aide publique au développement
 
@@ -13224,13 +13214,13 @@ SYNTHÈSE DE L’ÉVOLUTION DE L’AIDE PUBLIQUE AU DÉVELOPPEMENT
 
 Le document de politique transversale consacré à la politique française en faveur du développement, associé au projet de loi de finances pour 2017, fait enfin état d’une synthèse de l’effort national en faveur de l’aide publique au développement dont le périmètre serait encore plus large que celui retenu pour le précédent tableau, intégrant notamment :
 
-## – les prêts de l’AFD ;
+- les prêts de l’AFD ;
 
-## – la quote-part de l’aide publique au développement financée par le biais du budget de l’Union européenne ;
+- la quote-part de l’aide publique au développement financée par le biais du budget de l’Union européenne ;
 
-## – les annulations de dettes ou les refinancements opérés par le biais du Club de Paris ;
+- les annulations de dettes ou les refinancements opérés par le biais du Club de Paris ;
 
-## – les financements provenant des collectivités locales et d’agences publiques telles que les agences de l’eau.
+- les financements provenant des collectivités locales et d’agences publiques telles que les agences de l’eau.
 
 ## Compte tenu de ce périmètre, le montant consacré à l’aide publique au développement est retracé dans le tableau ci-dessous.
 
@@ -13258,9 +13248,9 @@ Source : document de politique transversale Politique française en faveur du d�
 
 Selon que le chiffre de référence actuel – afférent à l’année 2017 – est le total des crédits en faveur de l’aide publique au développement ou l’effort national total en faveur de cette politique, le montant supplémentaire à consacrer à cette politique serait donc de :
 
-## – 6,95 milliards d’euros par rapport au montant total des crédits en faveur de l’aide publique au développement en 2017 ;
+- 6,95 milliards d’euros par rapport au montant total des crédits en faveur de l’aide publique au développement en 2017 ;
 
-## – 3,48 milliards d’euros par rapport au montant global de l’effort national en faveur de cette politique en 2017.
+- 3,48 milliards d’euros par rapport au montant global de l’effort national en faveur de cette politique en 2017.
 
 #### B. LES EXEMPLES ÉTRANGERS ET LA PERSPECTIVE D’UNE TTF EUROPÉENNE
 
@@ -13299,7 +13289,7 @@ Il s’agit donc davantage d’un droit d’enregistrement dont le taux est de 0
 
 ## De fait, la « stamp duty » ne concerne qu’une partie des transactions visées par la TTF française :
 
-## – elle vise uniquement les titres britanniques achetés sur le sol britannique ;
+- elle vise uniquement les titres britanniques achetés sur le sol britannique ;
 
 - elle comporte de très larges exonérations qui ne s’appliquent pas dans le cadre de la TTF française. Sont notamment exonérés les produits dérivés comme les futures, les transferts d’actions entre sociétés d’un même groupe ou issus de la restructuration d’une entreprise.
 
@@ -13339,7 +13329,7 @@ Les conséquences budgétaires potentielles de cette abrogation sont difficiles 
 <!-- p. 547 -->
 <!-- entete-page: — 547 — -->
 
-## – dans le cadre de la loi de finances pour 2017, cette extension a été placée en seconde partie de la loi de finances, dont les conséquences budgétaires ne sont pas prises en compte à l’article d’équilibre.
+- dans le cadre de la loi de finances pour 2017, cette extension a été placée en seconde partie de la loi de finances, dont les conséquences budgétaires ne sont pas prises en compte à l’article d’équilibre.
 
 #### B. LES RAISONS DE CETTE ABROGATION
 
@@ -13581,9 +13571,7 @@ Dotation d’intercommunalité 1,47 Md€
 
 Dotation forfaitaire 4,34 Mds€
 
-— 555
-
-—
+- 555
 
 DGF des départements 8,61 Mds€
 
@@ -13618,15 +13606,15 @@ Régions métropolitaines 0,18 Md€
 
 ## L’article 150 de la loi de finances pour 2016 (1) prévoyait une réforme d’ensemble de la DGF du bloc communal, dont les trois objectifs prioritaires étaient de :
 
-## – réduire les écarts de dotation les moins légitimes, et mieux prendre en compte les charges de centralité des communes et des EPCI, appréciées au niveau local ;
+- réduire les écarts de dotation les moins légitimes, et mieux prendre en compte les charges de centralité des communes et des EPCI, appréciées au niveau local ;
 
-## – inciter les territoires à renforcer leur intégration, fiscale comme fonctionnelle et les mutualisations ;
+- inciter les territoires à renforcer leur intégration, fiscale comme fonctionnelle et les mutualisations ;
 
-## – simplifier l’architecture de la DGF.
+- simplifier l’architecture de la DGF.
 
 #### Principales dispositions de l’article 150 de la loi de finances pour 2016 relatives à la réforme de la DGF
 
-● Trois composantes pour la dotation forfaitaire rénovée des communes :
+- Trois composantes pour la dotation forfaitaire rénovée des communes :
 
 - une dotation de base calculée pour chaque commune en fonction d’un montant unitaire par habitant, identique pour toutes les communes, fixé à 75,72 euros ;
 
@@ -13634,13 +13622,13 @@ Régions métropolitaines 0,18 Md€
 
 - une dotation pour charges de centralité, appréciée au niveau local (EPCI + ensemble de ses communes membres), sur la base de la population d’une commune rapportée à la population de l’EPCI d’appartenance.
 
-● Réforme des dotations de péréquation des communes :
+- Réforme des dotations de péréquation des communes :
 
 - Suppression de la dotation nationale de péréquation (DNP), dont les montants sont redistribués au profit de la dotation de solidarité urbaine et de cohésion sociale (DSU) et de la dotation de solidarité rurale (DSR).
 
 - Renforcement du ciblage de la DSU et de la DSR.
 
-● Pour les EPCI : fusion de la dotation d’intercommunalité et de la dotation de compensation en une DGF des EPCI, également répartie en trois composantes : une dotation de centralité calculée au niveau du territoire de l’EPCI, une composante péréquatrice et une composante favorisant l’intégration.
+- Pour les EPCI : fusion de la dotation d’intercommunalité et de la dotation de compensation en une DGF des EPCI, également répartie en trois composantes : une dotation de centralité calculée au niveau du territoire de l’EPCI, une composante péréquatrice et une composante favorisant l’intégration.
 
 (1) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016.
 
@@ -13651,9 +13639,9 @@ Cette réforme a été abrogée par l’article 138 de la loi de finances pour 2
 
 - réforme du dispositif de plafonnement de l’écrêtement de la dotation forfaitaire des communes (de 3 % de la dotation forfaitaire à 1 % des recettes réelles de fonctionnement). Cet écrêtement contribue à près de 50 % du financement de la hausse des dotations de péréquation ;
 
-## – recentrage et limitation des effets de seuil de la dotation de solidarité urbaine et de cohésion sociale (DSU) (limitation du nombre de bénéficiaires de 751 à 668 communes de 10 000 habitants et plus, introduction d’un plafond en matière de potentiel financier et répartition de la hausse annuelle de DSU, soit + 190 millions d’euros en 2017, entre toutes les communes éligibles ;
+- recentrage et limitation des effets de seuil de la dotation de solidarité urbaine et de cohésion sociale (DSU) (limitation du nombre de bénéficiaires de 751 à 668 communes de 10 000 habitants et plus, introduction d’un plafond en matière de potentiel financier et répartition de la hausse annuelle de DSU, soit + 190 millions d’euros en 2017, entre toutes les communes éligibles ;
 
-## – limitation des effets de transferts de DGF entre EPCI liés aux changements de catégories juridiques.
+- limitation des effets de transferts de DGF entre EPCI liés aux changements de catégories juridiques.
 
 La mission proposait également de « rebaser » la DGF du bloc communal en élargissant le support de la contribution au redressement des finances publiques (CRFP), pour supprimer les « DGF négatives », et permettre ainsi une application plus équitable de la CRFP. Cette proposition n’a pas été retenue.
 
@@ -13781,17 +13769,17 @@ L’article 33 de la loi de finances pour 2017 précitée a élargi l’assiette
 
 Ces trois nouvelles variables permettent, par l’ampleur de leur assiette, de limiter le taux de minoration, identique pour l’ensemble des variables. Elles sont toutes les trois issues de la réforme de la fiscalité locale et de la suppression de la taxe professionnelle à partir de 2010.
 
-## • Les FDPTP
+## Les FDPTP
 
 Depuis 2012, l’article 1648 A du CGI prévoit que les FDPTP perçoivent chaque année une dotation de l’État dont le montant est voté en loi de finances. De 2012 à 2016, ce montant était égal à 423 millions d’euros. Les montants départementaux des FDPTP sont très disparates. Le montant est nul pour cinq départements (Paris, la Seine-Saint-Denis, le Val-de-Marne, le Var et La Réunion). Il dépassait 20 millions d’euros dans trois départements (les Yvelines, la Seine-Maritime et l’Isère).
 
-## • La DTCE-FDL
+## La DTCE-FDL
 
 ## Prévue par le XVIII et le XIX de l’article 77 de la loi de finances pour 2010 (1), la DTCE-FDL remplace certaines allocations compensatrices régionales et départementales d’exonérations de taxe professionnelle.
 
 En 2015, avant minoration, pour les départements, son montant, nul à Mayotte, variait de 0,2 million d’euros en Guyane à 16 millions d’euros dans le Nord. Le montant moyen par département était de 3,8 millions d’euros. Pour les régions, le montant moyen en 2015 s’élevait à 5,2 millions d’euros. Nul en Guyane, il variait de 0,6 million d’euros en Guadeloupe à 12 millions d’euros dans les Hauts-de-France.
 
-## • La DCRTP des départements et des régions
+## La DCRTP des départements et des régions
 
 La suppression de la taxe professionnelle a été mise en place avec la garantie que les ressources de chaque collectivité locale seraient préservées. Ce principe de compensation intégrale, instauré par la loi de finances pour 2010 précitée, se traduit par la mise en place à compter de 2011 de deux mécanismes : la DCRTP permettant le maintien d’un plancher de ressources pour chaque catégorie de collectivités et le fonds national de garantie individuelle des ressources (FNGIR) afin d’assurer une compensation intégrale. Avec la DCRTP, l’État compense la perte globale de recettes dans chacun des trois blocs (bloc communal hors Paris, départements Paris inclus, régions). Conformément à l’article 40 de la loi de finances pour 2012 (2), à compter de 2014, les montants de la DCRTP sont gelés depuis 2013. La DCRTP des communes et des EPCI n’est pas concernée par la minoration.
 
@@ -13896,11 +13884,11 @@ TERRITORIALES ET GROUPEMENTS À FISCALITÉ PROPRE
 
 ## Des outils sont prévus afin d’atteindre ces objectifs :
 
-## – chaque collectivité ou groupement devra décliner ces objectifs à son échelon et les présenter à l’occasion du débat sur les orientations budgétaires ;
+- chaque collectivité ou groupement devra décliner ces objectifs à son échelon et les présenter à l’occasion du débat sur les orientations budgétaires ;
 
 - des contrats devront être conclus entre le représentant de l’État et les régions, les départements, ainsi que les communes de plus de 50 000 habitants et les EPCI à fiscalité propre de plus de 150 000 habitants, soit 319 collectivités sur 35 533, afin de s’assurer que les objectifs fixés sont crédibles ;
 
-## – un mécanisme de correction sera déterminé par la loi et appliqué en cas de constatation d’un écart dans la réalisation de l’effort ;
+- un mécanisme de correction sera déterminé par la loi et appliqué en cas de constatation d’un écart dans la réalisation de l’effort ;
 
 <!-- p. 566 -->
 <!-- entete-page: — 566 — -->
@@ -13921,9 +13909,9 @@ Source : projet de loi de programmation des finances publiques.
 
 ## Les concours financiers de l’État regroupent :
 
-## – les prélèvements sur recettes de l’État établis au profit des collectivités locales ;
+- les prélèvements sur recettes de l’État établis au profit des collectivités locales ;
 
-## – les crédits du budget général relevant de la mission RCT ;
+- les crédits du budget général relevant de la mission RCT ;
 
 - et le produit de l’affectation de la TVA aux régions, au Département de Mayotte et aux collectivités territoriales de Corse, de Martinique et de Guyane (1). Conformément à la loi de finances pour 2017, l’affectation de la fraction de TVA entrera en vigueur au 1er janvier 2018 en substitution à des dotations budgétaires.
 
@@ -14253,13 +14241,13 @@ Compte tenu des plafonds fixés à compter de 2019, la hausse des crédits de pa
 
 - pour la cotisation foncière des entreprises (CFE) : les compensations des pertes de bases et de redevances des mines, des exonérations dans les zones franches globales d’activités des départements d’outre-mer (ZFGA-DOM) et des exonérations spécifiques à la Corse (investissement dans les PME et allégement de 25 %) ;
 
-## – pour la cotisation sur la valeur ajoutée des entreprises (CVAE) : les exonérations associées aux exonérations de CFE énoncées ci-dessus ;
+- pour la cotisation sur la valeur ajoutée des entreprises (CVAE) : les exonérations associées aux exonérations de CFE énoncées ci-dessus ;
 
-## – pour la TFPB : les compensations des abattements de 30 % de certains logements faisant l’objet de travaux antisismiques dans les DOM (travaux antisismiques) et des exonérations ZFGA-DOM ;
+- pour la TFPB : les compensations des abattements de 30 % de certains logements faisant l’objet de travaux antisismiques dans les DOM (travaux antisismiques) et des exonérations ZFGA-DOM ;
 
-## – pour la taxe foncière sur les propriétés non bâties (TFPNB) : les compensations des exonérations des parts communales et intercommunales des terres agricoles et des exonérations dans les ZFGA-DOM ;
+- pour la taxe foncière sur les propriétés non bâties (TFPNB) : les compensations des exonérations des parts communales et intercommunales des terres agricoles et des exonérations dans les ZFGA-DOM ;
 
-## – pour la TH : la compensation de l’exonération des personnes aux revenus modestes.
+- pour la TH : la compensation de l’exonération des personnes aux revenus modestes.
 
 ## La compensation de l’abattement de 30 % de TFPB des logements à usage locatif situés dans les quartiers prioritaires de la politique de la ville, n’est plus soumise à minoration depuis 2017.
 
@@ -14284,9 +14272,7 @@ MONTANT DES COMPENSATIONS D’EXONÉRATION DE FDL SOUMISES À MINORATION
 |  | immeubles situés dans les QPV pour une durée de cinq ans (commerces) | 20) |  | 2016 | / | / | / | / | / | 6 | 3 | 3 |
 <!-- /tableau -->
 
-— 578
-
-—
+- 578
 
 <!-- p. 579 -->
 
@@ -14305,9 +14291,7 @@ MONTANT DES COMPENSATIONS D’EXONÉRATION DE FDL SOUMISES À MINORATION
 | Exonération dans les zones franches urbaines (ZFU) |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-— 579
-
-—
+- 579
 
 <!-- p. 580 -->
 
@@ -14323,9 +14307,7 @@ MONTANT DES COMPENSATIONS D’EXONÉRATION DE FDL SOUMISES À MINORATION
 | Fraction afférente à la part communale et intercommunale de la DCTP |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-— 580
-
-—
+- 580
 
 <!-- p. 581 -->
 
@@ -14341,9 +14323,7 @@ MONTANT DES COMPENSATIONS D’EXONÉRATION DE FDL SOUMISES À MINORATION
 | DCRTP des régions et départements | O (§ 42 et 43) | VIII et IX (§ 53 et 54) | 2017 |  | 2 134 | 2 134 | 2 134 | 2134 | 2 134 | 1 925 | 1 882 |
 <!-- /tableau -->
 
-— 581
-
-—
+- 581
 
 <!-- p. 582 -->
 
@@ -14355,9 +14335,7 @@ MONTANT DES COMPENSATIONS D’EXONÉRATION DE FDL SOUMISES À MINORATION
 
 Source : annexe au présent projet de loi de finances, Transferts financiers de l’État aux collectivités territoriales.
 
-— 582
-
-—
+- 582
 
 <!-- p. 583 -->
 <!-- entete-page: — 583 — -->
@@ -15238,11 +15216,11 @@ Source : annexe au présent projet de loi de finances, Transferts financiers de 
 
 Ces montants se comprennent à la lecture de l’article 13 du projet de loi de programmation des finances publiques pour les années 2018 à 2022, qui fixe un plafond, exprimé en milliards d’euros courants, pour l’ensemble des concours financiers de l’État aux collectivités territoriales. Cet ensemble comprend :
 
-## – les PSR établis au profit des collectivités territoriales ;
+- les PSR établis au profit des collectivités territoriales ;
 
-## – les crédits du budget général relevant de la mission Relations avec les collectivités territoriales ;
+- les crédits du budget général relevant de la mission Relations avec les collectivités territoriales ;
 
-## – le produit de l’affectation de la TVA aux régions, au Département de Mayotte et aux collectivités territoriales de Corse, de Martinique et de Guyane.
+- le produit de l’affectation de la TVA aux régions, au Département de Mayotte et aux collectivités territoriales de Corse, de Martinique et de Guyane.
 
 <!-- p. 613 -->
 <!-- entete-page: — 613 — -->
@@ -15395,9 +15373,9 @@ Dans cette perspective, l’article 58 du présent projet de loi de finances pr�
 
 - opérations réalisées sur des biens dont les collectivités n’ont pas la propriété, pour des travaux d’intérêt général ou d’urgence (lutte contre les avalanches, les glissements de terrains, les inondations et les incendies, travaux de défense contre la mer, ou pour la prévention des feux de forêt) ;
 
-## – travaux sur le domaine public fluvial de l’État ou sur les immeubles du Conservatoire de l’espace littoral et des rivages lacustres ;
+- travaux sur le domaine public fluvial de l’État ou sur les immeubles du Conservatoire de l’espace littoral et des rivages lacustres ;
 
-## – subventions au profit de la société du Canal Seine-Nord-Europe.
+- subventions au profit de la société du Canal Seine-Nord-Europe.
 
 <!-- p. 618 -->
 <!-- entete-page: — 618 — -->
@@ -15406,11 +15384,11 @@ L’article 58 précité renvoie à un décret en Conseil d’État la détermin
 
 Des simulations ont été réalisées sur une l’assiette élargie à tous les comptes contenant même partiellement des dépenses éligibles. L’écart par rapport au FCTVA effectivement versé est de 800 millions d’euros pour 2014 et 2015 et de 650 millions d’euros pour 2016, au profit de l’État. Pour garantir la neutralité budgétaire de la réforme, il est possible de :
 
-## – réduire le taux de remboursement (ce qui nécessiterait une modification législative, non prévue) ;
+- réduire le taux de remboursement (ce qui nécessiterait une modification législative, non prévue) ;
 
-## – appliquer un coefficient d’abattement sur certains comptes (mais cette solution se heurte à des difficultés techniques pour calculer la part des dépenses non éligibles par comptes) ;
+- appliquer un coefficient d’abattement sur certains comptes (mais cette solution se heurte à des difficultés techniques pour calculer la part des dépenses non éligibles par comptes) ;
 
-## – réduire l’assiette en supprimant l’éligibilité au FCTVA de certains comptes, dont la liste serait établie par décret en Conseil d’État et en créant quelques nouvelles subdivisions : c’est l’option retenue par le Gouvernement.
+- réduire l’assiette en supprimant l’éligibilité au FCTVA de certains comptes, dont la liste serait établie par décret en Conseil d’État et en créant quelques nouvelles subdivisions : c’est l’option retenue par le Gouvernement.
 
 ## * * *
 
@@ -15574,9 +15552,9 @@ Source : Gouvernement.
 
 ## Compte tenu de sa dynamique, il est apparu indispensable d’encadrer la fiscalité affectée à double titre :
 
-## – pour faire participer les bénéficiaires de ces ressources à l’effort de maîtrise de la dépense publique ;
+- pour faire participer les bénéficiaires de ces ressources à l’effort de maîtrise de la dépense publique ;
 
-## – et prévoir un niveau de leur financement cohérent avec leurs missions de service public.
+- et prévoir un niveau de leur financement cohérent avec leurs missions de service public.
 
 ## Ainsi, la loi de finances pour 2012 (1) a introduit un plafonnement de certaines taxes affectées à certains opérateurs de l’État ou organismes chargés d’une mission de service public. Ce dispositif d’encadrement budgétaire vise à :
 
@@ -15655,11 +15633,11 @@ Cette intégration des taxes affectées plafonnées dans le champ des normes de 
 
 ## La loi de programmation de finances publiques de 2014 (1) a soumis le recours à la fiscalité affectée, à la condition de respecter l’un des trois critères suivants :
 
-## – la ressource « est en relation avec le service rendu par l’affectataire à un usager et son montant doit pouvoir s’apprécier sur des bases objectives » ;
+- la ressource « est en relation avec le service rendu par l’affectataire à un usager et son montant doit pouvoir s’apprécier sur des bases objectives » ;
 
-## – elle « finance, au sein d’un secteur d’activité ou d’une profession, des actions d’intérêt commun » ;
+- elle « finance, au sein d’un secteur d’activité ou d’une profession, des actions d’intérêt commun » ;
 
-## – elle « alimente des fonds nécessitant la constitution régulière de réserves financières ».
+- elle « alimente des fonds nécessitant la constitution régulière de réserves financières ».
 
 ## L’article 15 du projet de loi de programmation des finances publiques pour les années 2018 à 2022 a repris ces trois critères motivant l’institution ou le maintien d’une taxe affectée.
 
@@ -15695,9 +15673,9 @@ Ainsi, le projet de loi de programmation des finances publiques pour les années
 
 ## En outre, la loi de programmation des finances publiques de 2014 avait prévu deux autres mesures d’encadrement des taxes affectées :
 
-## – un principe d’affectation ou de réaffectation au budget général de l’État des taxes affectées qui n’auraient pas fait l’objet d’un plafonnement à compter du 1er janvier 2017 ;
+- un principe d’affectation ou de réaffectation au budget général de l’État des taxes affectées qui n’auraient pas fait l’objet d’un plafonnement à compter du 1er janvier 2017 ;
 
-## – un principe de substitution, qui prévoit que toute nouvelle affectation doit s’accompagner, dans le champ ministériel concerné, de la suppression d’une ou de plusieurs impositions affectées d’un rendement équivalent.
+- un principe de substitution, qui prévoit que toute nouvelle affectation doit s’accompagner, dans le champ ministériel concerné, de la suppression d’une ou de plusieurs impositions affectées d’un rendement équivalent.
 
 Ces différentes dispositions n’ont pas été appliquées par le précédent Gouvernement. En 2018, les taxes affectées non plafonnées sont encore au nombre de 85, hors les secteurs des collectivités territoriales et de la sécurité sociale. À ce titre, l’annexe Évaluations des voies et moyens, tome I, du projet de loi de finances justifie leur dérogation au principe de plafonnement. Par ailleurs, la pertinence du principe de substitution se heurte à l’affectation de fiscalité en réponse à une nouvelle mission de service public.
 
@@ -15734,9 +15712,9 @@ Ces dispositions visent à revenir sur les effets non anticipés de l’harmonis
 
 ## Les CFP des artisans se décomposent de la façon suivante :
 
-## – du droit destiné au conseil de la formation versé aux chambres de métiers et de l’artisanat ;
+- du droit destiné au conseil de la formation versé aux chambres de métiers et de l’artisanat ;
 
-## – et du droit affecté au fonds d’assurance formation des chefs d’entreprises artisanales (FAFCEA).
+- et du droit affecté au fonds d’assurance formation des chefs d’entreprises artisanales (FAFCEA).
 
 ## Ces deux affectations étaient plafonnées aux termes des articles 1601 et 1601 B du code général des impôts, respectivement depuis 2013 (2) et 2015 (3).
 
@@ -15751,7 +15729,7 @@ Ces dispositions visent à revenir sur les effets non anticipés de l’harmonis
 
 - 39,869 millions d’euros au titre de la CFP pour les chambres de métier et de l’artisanat (une nouvelle ligne est insérée au tableau de plafonnement, afin de distinguer d’une part la taxe pour frais de chambre et d’autre part le droit destiné au conseil de la formation, dont les références législatives seront différentes) ;
 
-## – et 54 millions d’euros pour le FAFCEA.
+- et 54 millions d’euros pour le FAFCEA.
 
 L’affectation des CFP versées par les artisans, bénéficiant du régime micro-social, sont réparties selon les mêmes règles entre les chambres de métiers et d’artisanat et le FAFCEA, au prorata des taux applicables. Cependant, celles-ci ne sont pas soumises à plafonnement, aux termes des articles L. 6331-48 du code du travail et 1609 quatervicies B du CGI. À la différence du projet de loi de finances pour 2017, le présent article ne prévoit pas d’élargir le plafonnement d’affectation aux contributions acquittées par les artisans, bénéficiant du régime micro-social. Ainsi, l’avant-dernier alinéa de l’article L. 6331-48 du code du travail, dans sa rédaction résultant de l’article 41 de la loi du 8 août 2016, n’est pas expressément visé par le présent article. Le Gouvernement a confirmé au Rapporteur général que le présent article ne modifiait pas cet équilibre, contrairement à ce qui est indiqué dans l’exposé des motifs.
 
@@ -15860,20 +15838,20 @@ Le plafond d’affectation à l’AFITF de la taxe d’aménagement du territoir
 
 ## Le produit de la taxe est affecté :
 
-## – au compte d’affectation spéciale (CAS) Services nationaux de transport conventionnés de voyageurs, dans la limite d’un montant fixé en loi de finances, correspondant à 42 millions d’euros en 2017 (3) ;
+- au compte d’affectation spéciale (CAS) Services nationaux de transport conventionnés de voyageurs, dans la limite d’un montant fixé en loi de finances, correspondant à 42 millions d’euros en 2017 (3) ;
 
 (1) Évaluations préalables du projet de loi de finances pour 2017, page 122. (2) Loi n° 94-1162 du 29 décembre 1994 de finances pour 1995. (3) Article 46 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 634 -->
 <!-- entete-page: — 634 — -->
 
-## – à l’AFITF, dans la limite du plafond prévu à l’article 46 de la loi de finances pour 2012, fixé à 571 millions d’euros en 2017.
+- à l’AFITF, dans la limite du plafond prévu à l’article 46 de la loi de finances pour 2012, fixé à 571 millions d’euros en 2017.
 
 La baisse de plafond d’affectation à l’AFITF vise en contrepartie à accroître la part affectée de la TAT au CAS Services nationaux de transport conventionnés de voyageurs. L’article 22 du présent projet de loi de finances vise à porter cette part de 42 à 141,2 millions d’euros à compter de 2018, soit une augmentation de 99,2 millions d’euros. Cette hausse des recettes du CAS a pour objet de répondre aux engagements de l’État (1), visant à :
 
-## – augmenter les dépenses du CAS au titre de la politique des trains d’équilibre des territoires (TET) (contributions que l’État doit verser aux six régions reprenant la gestion de certains TET) ;
+- augmenter les dépenses du CAS au titre de la politique des trains d’équilibre des territoires (TET) (contributions que l’État doit verser aux six régions reprenant la gestion de certains TET) ;
 
-## – réduire la fiscalité sur les trains à grande vitesse, au titre de la contribution de solidarité territoriale (CST).
+- réduire la fiscalité sur les trains à grande vitesse, au titre de la contribution de solidarité territoriale (CST).
 
 S’agissant de l’AFITF, cet organisme bénéficiera d’une augmentation de plafond d’affectation de la taxe intérieure de consommation sur les produits énergétiques (TICPE) de 341,4 millions d’euros, visant à garantir le financement de la totalité des dépenses prévues par l’organisme.
 
@@ -15906,26 +15884,26 @@ Ce constat avait également été dressé par la Cour des comptes dans un réfé
 
 Les 10°, 11°, 12° et 13° du A du I du présent article visent à diminuer les quatre plafonds de taxes affectées au Centre national pour le développement du sport, pour un montant total de 136,6 millions d’euros, réparti de la manière suivante :
 
-## – une baisse de 10 millions d’euros, au titre des prélèvements sur les paris sportifs organisés par la Française des jeux et les paris sportifs en ligne ;
+- une baisse de 10 millions d’euros, au titre des prélèvements sur les paris sportifs organisés par la Française des jeux et les paris sportifs en ligne ;
 
-## – une baisse de 85,2 millions d’euros, au titre des prélèvements sur les jeux de loterie ;
+- une baisse de 85,2 millions d’euros, au titre des prélèvements sur les jeux de loterie ;
 
 (1) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, article 32. (2) Cour des comptes, référé sur la gestion des agences de l’eau, 29 avril 2015.
 
 <!-- p. 636 -->
 <!-- entete-page: — 636 — -->
 
-## – une suppression de l’affectation du prélèvement complémentaire sur les jeux de loterie, à hauteur de 25,5 millions d’euros. Le 3° du II du présent article supprime l’affectation prévue à l’article 1609 novovicies du CGI.
+- une suppression de l’affectation du prélèvement complémentaire sur les jeux de loterie, à hauteur de 25,5 millions d’euros. Le 3° du II du présent article supprime l’affectation prévue à l’article 1609 novovicies du CGI.
 
-## – une baisse de 15,9 millions d’euros, au titre de la contribution sur la cession à un service de télévision des droits de diffusion de manifestations ou de compétitions sportives.
+- une baisse de 15,9 millions d’euros, au titre de la contribution sur la cession à un service de télévision des droits de diffusion de manifestations ou de compétitions sportives.
 
 Au total, l’affectation de taxes vers le CNDS passe de 270 millions d’euros en 2017 à 133,4 millions d’euros en 2018, soit une baisse de 49 %. Selon l’évaluation préalable du présent article, cette diminution significative résulte de la volonté de « clarifier le champ des interventions de l’État dans le secteur du sport en recentrant le CNDS sur les interventions en faveur du "sport pour tous ». La part territoriale du CNDS devrait devenir le principal vecteur de financement, en lien avec une sélectivité accrue des projets. En 2016, le montant de la part territoriale s’est élevé à 130 millions d’euros.
 
 ## In fine, la diminution des ressources affectées au CNDS se décompose ainsi :
 
-## – 63,8 millions d’euros de réduction de la dépense publique ;
+- 63,8 millions d’euros de réduction de la dépense publique ;
 
-## – et 72,8 millions d’euros de transferts de dépenses vers le programme budgétaire Sport, en particulier les actions en faveur du sport de haut niveau.
+- et 72,8 millions d’euros de transferts de dépenses vers le programme budgétaire Sport, en particulier les actions en faveur du sport de haut niveau.
 
 Selon les éléments transmis au Rapporteur général, les économies réalisées seraient liées à la fin du soutien aux équipements de proximité (25 millions d’euros) et du plan d’équipement outre-mer (10 millions d’euros). Le ciblage des aides financières apportées aux fédérations sportives serait également renforcé, représentant une diminution de la dépense de 28 millions d’euros. Enfin, le fonds de concours du CNDS en faveur de l’État serait supprimé.
 
@@ -15935,9 +15913,9 @@ Le 14° du A du I présent article vise à abaisser le plafond d’affectation d
 
 ## Les chambres de commerce et d’industrie sont affectataires de deux taxes, sous plafond :
 
-## – la TA-CVAE, visée au III de l’article 1600 du CGI ;
+- la TA-CVAE, visée au III de l’article 1600 du CGI ;
 
-## – et la taxe additionnelle à la cotisation foncière des entreprises (TA-CFE), visée au II de l’article 1600 du CGI.
+- et la taxe additionnelle à la cotisation foncière des entreprises (TA-CFE), visée au II de l’article 1600 du CGI.
 
 <!-- p. 637 -->
 <!-- entete-page: — 637 — -->
@@ -15986,9 +15964,9 @@ Pour l’année 2015, le prélèvement a été opéré sur les mêmes ressources
 
 ## Le présent article prévoit de poursuivre la baisse de plafond, avec pour objet :
 
-## – de faire participer les chambres de commerce et d’industrie à l’effort de réduction de la dépense publique ;
+- de faire participer les chambres de commerce et d’industrie à l’effort de réduction de la dépense publique ;
 
-## – de réduire la fiscalité pesant sur les entreprises, le taux de la taxe étant lié au niveau du plafond depuis 2015 (1).
+- de réduire la fiscalité pesant sur les entreprises, le taux de la taxe étant lié au niveau du plafond depuis 2015 (1).
 
 Conscient de la nécessité de faire participer les chambres de commerce et d’industrie à l’effort de redressement des finances publiques, le Rapporteur général souhaite que la baisse de plafond puisse se faire en distinguant les situations financières des différentes chambres. À ce titre, la dotation du fonds de péréquation prévu au b du 2 du III de l’article 1600 du CGI pourrait être accrue afin de renforcer la solidarité financière entre les membres du réseau.
 
@@ -16066,17 +16044,17 @@ L’AFITF bénéficie d’une augmentation de plafond d’affectation de la taxe
 
 Le budget initial 2017 de l’opérateur s’est élevé à 2,15 milliards d’euros en recettes et 2,25 milliards d’euros en dépenses. S’agissant de l’exercice 2018, les engagements ne sont pas encore définis, cependant les ressources prévisionnelles de l’AFITF ont notamment vocation à financer :
 
-## – les travaux de construction des lignes à grande vitesse ;
+- les travaux de construction des lignes à grande vitesse ;
 
-## – la poursuite de la modernisation et la régénération du réseau fluvial ;
+- la poursuite de la modernisation et la régénération du réseau fluvial ;
 
-## – les appels à projet en cours pour les transports collectifs urbains ;
+- les appels à projet en cours pour les transports collectifs urbains ;
 
-## – les contrats de plan État-régions ;
+- les contrats de plan État-régions ;
 
-## – les travaux de réalisation de la nouvelle route du littoral à La Réunion ;
+- les travaux de réalisation de la nouvelle route du littoral à La Réunion ;
 
-## – et la poursuite de la modernisation des matériels roulants des trains d’équilibre du territoire.
+- et la poursuite de la modernisation des matériels roulants des trains d’équilibre du territoire.
 
 L’augmentation de plafond de l’AFITF représente 89 % des augmentations de plafonds prévues par le présent article, hors la mesure de périmètre relative à l’affectation de la taxe sur les transactions financières.
 
@@ -16199,13 +16177,13 @@ Créé par la loi de finances pour 2016 (1), le FNAP est un établissement publi
 
 ## Le FNAP est financé via :
 
-## – une fraction des cotisations des bailleurs à la CGLLS, visée dans le présent article ;
+- une fraction des cotisations des bailleurs à la CGLLS, visée dans le présent article ;
 
-## – des subventions et contributions de l’État ;
+- des subventions et contributions de l’État ;
 
-## – des subventions et contributions des collectivités territoriales et de toutes autres personnes publiques ;
+- des subventions et contributions des collectivités territoriales et de toutes autres personnes publiques ;
 
-## – la majoration du prélèvement prévu par la loi relative à la solidarité et au renouvellement urbains.
+- la majoration du prélèvement prévu par la loi relative à la solidarité et au renouvellement urbains.
 
 ## En 2016, le budget initial du FNAP s’établissait à 401 millions d’euros, dont 100 millions d’euros de subventions de l’État. Le présent article prévoit, par conséquent, une montée en charge rapide et significative des moyens du fonds.
 
@@ -16648,15 +16626,15 @@ Les comptes de commerce retracent des opérations de caractère industriel et co
 
 ## Ainsi, sont reconduits pour 2018 :
 
-## – deux budgets annexes avec, au total, des recettes affectées et des crédits de paiement de 2,3 milliards d’euros ;
+- deux budgets annexes avec, au total, des recettes affectées et des crédits de paiement de 2,3 milliards d’euros ;
 
-## – onze comptes d’affectation spéciale avec, au total, des recettes affectées de 78 milliards et des crédits de paiement de 75,6 milliards d’euros ;
+- onze comptes d’affectation spéciale avec, au total, des recettes affectées de 78 milliards et des crédits de paiement de 75,6 milliards d’euros ;
 
-## – six comptes de concours financiers avec, au total, des recettes affectées de 128,2 milliards et des crédits de paiement de 129,4 milliards d’euros ;
+- six comptes de concours financiers avec, au total, des recettes affectées de 128,2 milliards et des crédits de paiement de 129,4 milliards d’euros ;
 
-## – neuf comptes de commerce avec, au total, des autorisations de découvert de 19,9 milliards d’euros (dont 19,2 milliards pour la seule gestion de la dette et de la trésorerie de l’État) ;
+- neuf comptes de commerce avec, au total, des autorisations de découvert de 19,9 milliards d’euros (dont 19,2 milliards pour la seule gestion de la dette et de la trésorerie de l’État) ;
 
-## – et trois comptes d’opérations monétaires avec, au total, des autorisations de découvert de 250 millions d’euros.
+- et trois comptes d’opérations monétaires avec, au total, des autorisations de découvert de 250 millions d’euros.
 
 ## Cette confirmation doit s’entendre sous réserve des dispositions particulières qui pourraient être contenues dans la loi de finances issue du présent projet.
 
@@ -16996,13 +16974,13 @@ Source : calculs commission des finances sur la base des rapports annuels de per
 
 ## Il ressort du dernier rapport de l’Observatoire national interministériel de sécurité routière (1) que :
 
-## – 3 655 personnes ont perdu la vie sur les routes de France en 2016 ;
+- 3 655 personnes ont perdu la vie sur les routes de France en 2016 ;
 
-## – la mortalité routière a augmenté en 2016 pour la troisième année consécutive, fait inédit depuis 1979 ;
+- la mortalité routière a augmenté en 2016 pour la troisième année consécutive, fait inédit depuis 1979 ;
 
-## – la vitesse excessive ou inadaptée est la première cause d’accidents mortels selon les forces de l’ordre (31 % des accidents mortels) ;
+- la vitesse excessive ou inadaptée est la première cause d’accidents mortels selon les forces de l’ordre (31 % des accidents mortels) ;
 
-## – le coût total de l’insécurité routière est estimé à 38,3 milliards d’euros.
+- le coût total de l’insécurité routière est estimé à 38,3 milliards d’euros.
 
 Le comité interministériel de la sécurité routière (CISR) fixe les grandes orientations de la politique du gouvernement et les actions prioritaires. Le CISR du 2 octobre 2015 a fixé comme objectif de réduire la mortalité routière à moins de 2 000 personnes tuées sur les routes de métropole à l’horizon 2020.
 
@@ -17093,11 +17071,11 @@ Il est précisé, dans l’exposé des motifs du présent article, qu’« il s�
 
 Les moyens supplémentaires prévus par le présent article doivent contribuer à atteindre l’objectif fixé par le comité interministériel de sécurité routière (CISR) du 2 octobre 2015 de réduire la mortalité routière à moins de 2 000 personnes tuées sur les routes de métropole à l’horizon 2020. Ce comité a en effet décidé la mise en œuvre d’une nouvelle stratégie radars qui repose sur les mesures principales suivantes :
 
-## – porter le parc de radars à 4 700 équipements d’ici fin 2018 ;
+- porter le parc de radars à 4 700 équipements d’ici fin 2018 ;
 
 - multiplier par quatre le nombre des zones sécurisées par des dispositifs de contrôle automatisé, en installant notamment des radars « leurres » (il s’agit de créer des zones de contrôle de la vitesse, toujours signalées par un panneau, au sein desquelles des radars seront susceptibles d’être ou non présents) ;
 
-## – augmenter, au sein du parc, la proportion des radars autonomes déplaçables ;
+- augmenter, au sein du parc, la proportion des radars autonomes déplaçables ;
 
 - externaliser la conduite des véhicules radars afin d’augmenter le temps d’utilisation quotidien effectif de ces dispositifs qui, inférieur à deux heures par jour actuellement, pourrait ainsi atteindre six heures dans un premier temps, puis huit heures en cible.
 
@@ -17124,11 +17102,11 @@ Le Gouvernement indique toutefois, dans l’exposé des motifs du présent artic
 
 ## Le produit des amendes forfaitaires et forfaitaires majorées de la circulation, d’un montant global de 1,83 milliard d’euros, devrait ainsi faire l’objet des affectations suivantes pour 2018 :
 
-## – 450 millions d’euros pour l’AFITF ;
+- 450 millions d’euros pour l’AFITF ;
 
-## – 1,34 milliard d’euros pour le CAS Radar dont 307,85 millions d’euros pour la première section (au lieu de 249 millions d’euros en l’état du droit) et 1,03 milliard d’euros pour la deuxième section ;
+- 1,34 milliard d’euros pour le CAS Radar dont 307,85 millions d’euros pour la première section (au lieu de 249 millions d’euros en l’état du droit) et 1,03 milliard d’euros pour la deuxième section ;
 
-## – et 45 millions d’euros pour le budget général.
+- et 45 millions d’euros pour le budget général.
 
 AFFECTATION DU PRODUIT DES AMENDES FORFAITAIRES ET FORFAITAIRES MAJORÉES
 
@@ -17201,9 +17179,9 @@ Depuis le 2 janvier 2012, l’ensemble de ces lignes sont exploitées sous la d�
 
 ## Le CAS fonctionne de la manière suivante :
 
-## – en recettes, il est alimenté par une fraction du produit de la TAT, par le produit de la contribution de solidarité territoriale (CST) et par le produit de la taxe sur le résultat des entreprises ferroviaires (TREF) ;
+- en recettes, il est alimenté par une fraction du produit de la TAT, par le produit de la contribution de solidarité territoriale (CST) et par le produit de la taxe sur le résultat des entreprises ferroviaires (TREF) ;
 
-## – en dépenses, il supporte la contribution versée par l’État visant à compenser le déficit d’exploitation des TET.
+- en dépenses, il supporte la contribution versée par l’État visant à compenser le déficit d’exploitation des TET.
 
 #### A. LES RECETTES DU CAS TET
 
@@ -17218,9 +17196,9 @@ Cette taxe est due par les concessionnaires d’autoroutes à raison du nombre d
 
 ## Le produit de la taxe est affecté :
 
-## – à l’Agence de financement des infrastructures de transport de France (AFITF) dans la limite d’un plafond de 571 millions d’euros (article 46 de la loi de finances pour 2012 (1)) ;
+- à l’Agence de financement des infrastructures de transport de France (AFITF) dans la limite d’un plafond de 571 millions d’euros (article 46 de la loi de finances pour 2012 (1)) ;
 
-## – et au CAS TET dans la limite d’un plafond désormais fixé à 42 millions d’euros (2).
+- et au CAS TET dans la limite d’un plafond désormais fixé à 42 millions d’euros (2).
 
 ## L’objectif de la TAT est de faire contribuer les usagers des autoroutes au financement des modes alternatifs de transport.
 
@@ -17328,11 +17306,11 @@ Source : réponse du Gouvernement au questionnaire du Rapporteur général.
 
 ## Les dépenses prises en charge par le CAS TET sont :
 
-## – les contributions liées à l’exploitation des services nationaux de transport de voyageurs conventionnés par l’État (programme 785 Exploitation des services nationaux de transport conventionnés) ;
+- les contributions liées à l’exploitation des services nationaux de transport de voyageurs conventionnés par l’État (programme 785 Exploitation des services nationaux de transport conventionnés) ;
 
-## – les contributions liées au matériel roulant des services nationaux de transport de voyageurs conventionnés par l’État (programme 786 Matériel roulant des services nationaux de transport conventionnés) ;
+- les contributions liées au matériel roulant des services nationaux de transport de voyageurs conventionnés par l’État (programme 786 Matériel roulant des services nationaux de transport conventionnés) ;
 
-## – et les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d’études et de missions de conseil juridique, financier ou technique directement liés à l’exercice par l’État de ses responsabilités d’autorité organisatrice des services nationaux de transport conventionnés de voyageurs (crédits répartis, selon leur objet, sur les programmes 785 et 786).
+- et les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d’études et de missions de conseil juridique, financier ou technique directement liés à l’exercice par l’État de ses responsabilités d’autorité organisatrice des services nationaux de transport conventionnés de voyageurs (crédits répartis, selon leur objet, sur les programmes 785 et 786).
 
 <!-- p. 685 -->
 <!-- entete-page: — 685 — -->
@@ -17388,11 +17366,11 @@ L’exécution au cours de cet exercice a été marquée par de nombreuses opér
 
 ## Le montant prévisionnel de la compensation pour 2017 est de 351 millions d’euros et de 383,2 millions d’euros pour 2018 dont :
 
-## – 308,5 millions d’euros comme compensation conventionnelle versée à SNCF Mobilités pour l’exploitation des TET ;
+- 308,5 millions d’euros comme compensation conventionnelle versée à SNCF Mobilités pour l’exploitation des TET ;
 
-## – 73,2 millions d’euros comme contributions versées par l’État aux régions au titre de sa participation aux coûts d’exploitation des services nationaux de transports de voyageurs conventionnés par les régions à compter de 2017 ;
+- 73,2 millions d’euros comme contributions versées par l’État aux régions au titre de sa participation aux coûts d’exploitation des services nationaux de transports de voyageurs conventionnés par les régions à compter de 2017 ;
 
-## – et 1,5 million d’euros pour le financement des études de l’autorité organisatrice.
+- et 1,5 million d’euros pour le financement des études de l’autorité organisatrice.
 
 Mais l’effort financier fourni par l’État en faveur des TET ne se limite pas à cet aspect. Outre sa participation à des dépenses d’investissement en vue du renouvellement du matériel roulant, l’État prend également en charge la redevance d’accès au réseau à SNCF Réseau pour l’activité TET, pour un montant de 525 millions d’euros par an environ (1).
 
@@ -17509,13 +17487,13 @@ Six accords entre l’État et les régions ont été conclus dans le cadre de l
 
 ## Selon les renseignements recueillis par le Rapporteur général auprès du Gouvernement, les compensations prévues pour 2018 s’élèvent à :
 
-## – 13 millions d’euros au global pour les régions Grand-Est, Bourgogne-Franche-Comté et Île-de-France ;
+- 13 millions d’euros au global pour les régions Grand-Est, Bourgogne-Franche-Comté et Île-de-France ;
 
-## – 6,7 millions d’euros pour la région Nouvelle-Aquitaine ;
+- 6,7 millions d’euros pour la région Nouvelle-Aquitaine ;
 
-## – 4,5 millions d’euros pour la région Occitanie ;
+- 4,5 millions d’euros pour la région Occitanie ;
 
-## – et 49 millions d’euros pour la région Centre-Val de Loire.
+- et 49 millions d’euros pour la région Centre-Val de Loire.
 
 Ces contributions sont issues de négociations qui ont notamment tenu compte du déficit actuel des lignes TET reprises par les régions, de la date de ces reprises et du niveau des contributions au titre du matériel roulant négocié dans le même cadre.
 
@@ -17646,9 +17624,9 @@ Par ailleurs, le présent article prévoit d’affecter des recettes non fiscale
 
 ## À cet égard, le présent article prévoit d’élargir modérément le champ des dépenses prises en charge par le CAS Transition énergétique en y incluant :
 
-## – les dépenses relatives à la préparation et la mise en œuvre des procédures de mise en concurrence concernant l’implantation d’installations produisant de l’électricité à partir d’une source d’énergie renouvelable ;
+- les dépenses relatives à la préparation et la mise en œuvre des procédures de mise en concurrence concernant l’implantation d’installations produisant de l’électricité à partir d’une source d’énergie renouvelable ;
 
-## – et les versements aux gestionnaires de réseaux pour des projets d’interconnexion pour un montant maximum cumulé de 42,7 millions d’euros.
+- et les versements aux gestionnaires de réseaux pour des projets d’interconnexion pour un montant maximum cumulé de 42,7 millions d’euros.
 
 ## Ces dépenses sont actuellement prises en charge par le budget général.
 
@@ -17792,9 +17770,9 @@ MIEUX CONTRÔLÉ PAR LE PARLEMENT ET ÉLARGI AUX CONSOMMATIONS D’ÉNERGIE CARB
 
 - élargir les sources de financement du soutien aux énergies renouvelables, en affectant au CAS une fraction du produit des taxes perçues sur les énergies carbonées (TICPE pour le pétrole, TICGN pour le gaz, et TICC pour le charbon) ;
 
-## – stabiliser la fiscalité sur l’électricité ;
+- stabiliser la fiscalité sur l’électricité ;
 
-## – et rembourser la dette de l’État accumulée auprès d’EDF au titre du déficit de compensation des charges de service public de l’électricité.
+- et rembourser la dette de l’État accumulée auprès d’EDF au titre du déficit de compensation des charges de service public de l’électricité.
 
 #### 1. Un meilleur contrôle parlementaire du financement des dispositifs de soutien aux énergies renouvelables
 
@@ -17802,9 +17780,9 @@ MIEUX CONTRÔLÉ PAR LE PARLEMENT ET ÉLARGI AUX CONSOMMATIONS D’ÉNERGIE CARB
 
 Auparavant, le financement des compensations des charges de service public était assuré par un dispositif extrabudgétaire, via des comptes spécifiques gérés par la Caisse des dépôts et consignations alimenté par plusieurs contributions spécifiques :
 
-## – pour l’électricité, la contribution au service public de l’électricité (CSPE) ;
+- pour l’électricité, la contribution au service public de l’électricité (CSPE) ;
 
-## – pour le gaz naturel, la contribution au tarif spécial de solidarité (CTSSG) et la contribution au service public du gaz (CSPG), appelée aussi contribution bio-méthane.
+- pour le gaz naturel, la contribution au tarif spécial de solidarité (CTSSG) et la contribution au service public du gaz (CSPG), appelée aussi contribution bio-méthane.
 
 La création du CAS Transition énergétique a permis de mettre un terme à ce financement extrabudgétaire. Les charges de service public sont désormais compensées par l’État, ce qui permet une meilleure lisibilité et un meilleur contrôle du Parlement de ces dépenses.
 
@@ -17907,9 +17885,9 @@ Source : arrêté du 13 mai 2016 pris en application de l’article R. 121-31 du
 
 ## Le présent article prévoit d’élargir le champ des dépenses prises en charge par le CAS Transition énergétique en y incluant :
 
-## – les dépenses relatives à la préparation et la mise en œuvre des procédures de mise en concurrence concernant l’implantation d’installations produisant de l’électricité à partir d’une source d’énergie renouvelable ;
+- les dépenses relatives à la préparation et la mise en œuvre des procédures de mise en concurrence concernant l’implantation d’installations produisant de l’électricité à partir d’une source d’énergie renouvelable ;
 
-## – et les versements aux gestionnaires de réseaux pour des projets d’interconnexion pour un montant maximum cumulé de 42,7 millions d’euros.
+- et les versements aux gestionnaires de réseaux pour des projets d’interconnexion pour un montant maximum cumulé de 42,7 millions d’euros.
 
 #### 1. Les procédures de mise en concurrence
 
@@ -17949,13 +17927,13 @@ Source : réponse du Gouvernement au questionnaire du Rapporteur général.
 
 ## Les dépenses prévisibles du CAS Transition énergétique pour 2018 s’élèvent à 7 184,3 millions d’euros dont :
 
-## – 5 537,3 millions d’euros au titre des compensations de charge de service public de l’énergie ;
+- 5 537,3 millions d’euros au titre des compensations de charge de service public de l’énergie ;
 
-## – 1 622 millions d’euros au titre de l’annuité de remboursement à EDF du déficit de compensation ;
+- 1 622 millions d’euros au titre de l’annuité de remboursement à EDF du déficit de compensation ;
 
-## – 20 millions d’euros au titre de remboursements partiels de l’ancienne CSPE ;
+- 20 millions d’euros au titre de remboursements partiels de l’ancienne CSPE ;
 
-## – 5 millions d’euros au titre du coût des études préalables aux lancements d’appels d’offres.
+- 5 millions d’euros au titre du coût des études préalables aux lancements d’appels d’offres.
 
 Le Gouvernement a donc proposé d’attribuer 7 184,3 millions de recettes au CAS Transition énergétique dont 7 167,3 millions de recettes fiscales (1) et 17 millions de recettes non fiscales issues du produit de la mise en enchère des garanties d’origine (2).
 
@@ -18210,7 +18188,7 @@ Le présent article modifie l’article 1011 bis du CGI, afin de durcir le barè
 
 - un abaissement du seuil d’application du malus à 120 grammes de CO2 par kilomètre pour les véhicules ayant fait l’objet d’une réception communautaire (127 grammes actuellement) ce qui conduit à étendre le malus aux véhicules émettant de 120 à 126 grammes de CO2 par kilomètre ;
 
-## – une nouvelle tranche supérieure au barème pour les véhicules émettant plus de 185 grammes de CO2 par kilomètre ou plus (191 grammes actuellement) au tarif de 10 500 euros (au lieu 10 000 euros actuellement).
+- une nouvelle tranche supérieure au barème pour les véhicules émettant plus de 185 grammes de CO2 par kilomètre ou plus (191 grammes actuellement) au tarif de 10 500 euros (au lieu 10 000 euros actuellement).
 
 - une modification en conséquence de l’ensemble des tranches du barème en maintenant une progressivité des tarifs applicables sur 67 tranches d’un gramme chacune (au lieu de 66 tranches actuellement) allant de l’exonération pour les véhicules émettant 119 grammes de CO2 par kilomètre ou moins, à 10 500 euros pour les véhicules émettant 185 grammes de CO2 ou plus ;
 
@@ -18244,7 +18222,7 @@ Le présent projet de loi de finances tient ainsi compte, au sein des crédits b
 
 Seront désormais éligibles à la prime à la conversion les véhicules essence immatriculés pour la première fois avant 1997 ainsi que les véhicules diesel immatriculés pour la première fois avant 2001, pour tous les ménages, ou avant 2006, pour les ménages non imposables, qui achètent en contrepartie une voiture neuve ou d’occasion plus récente. Le présent projet de loi de finances tient ainsi compte des hypothèses suivantes concernant la prime à la conversion :
 
-## – une diminution de la prime pour l’achat d’un véhicule électrique neuf à 2 500 euros contre 4 000 euros en 2017 ;
+- une diminution de la prime pour l’achat d’un véhicule électrique neuf à 2 500 euros contre 4 000 euros en 2017 ;
 
 - un élargissement de la prime à la conversion « thermique » : tous les ménages pourront bénéficier d’une prime de 1 000 euros pour l’acquisition d’un véhicule neuf ou d’occasion qui affiche une vignette « Crit’air » 0 (électrique), 1 (gaz, hybride rechargeable, essences EURO 5 et 6) ou 2 (essence EURO 4, diesel EURO 5 et 6). Les ménages non imposables bénéficieront d’une surprime de 1 000 euros ;
 
@@ -18818,9 +18796,9 @@ Selon l’étude d’impact du présent article, du fait des mécanismes de dég
 
 ## Le plancher de revenus en deçà duquel est opéré le dégrèvement est défini par renvoi au dispositif du RFR, soit :
 
-## – 10 686 euros pour la première part de quotient familial, majorée de 2 853 euros pour chaque demi-part supplémentaire ;
+- 10 686 euros pour la première part de quotient familial, majorée de 2 853 euros pour chaque demi-part supplémentaire ;
 
-## – pour les personnes bénéficiant du dispositif mis en place en 2014 et 2015, 13 553 euros pour la première part de quotient familial, majorée de 2 856 euros pour chaque demi-part supplémentaire.
+- pour les personnes bénéficiant du dispositif mis en place en 2014 et 2015, 13 553 euros pour la première part de quotient familial, majorée de 2 856 euros pour chaque demi-part supplémentaire.
 
 En pratique, une personne seule commencera à payer chaque mois, pour l’accès à l’ensemble des chaînes de l’audiovisuel public, une contribution fixe de 11 euros alors que son revenu mensuel de référence avoisine les 900 euros (et 1 130 euros pour les bénéficiaires du dispositif mis en place en 2014 et 2015). Dans le cas d’un couple, le revenu de référence sera de 1 130 euros également.
 
@@ -18945,9 +18923,9 @@ Selon les éléments transmis au Rapporteur général, un certain nombre de mesu
 
 ## L’article 7 du projet de loi de financement de la sécurité sociale prévoit une exonération en deux temps du paiement des contributions d’assurance chômage pour les salariés du secteur privé :
 
-## – au 1er janvier 2018, exonération de 1,45 point de contribution salariale d’assurance chômage ;
+- au 1er janvier 2018, exonération de 1,45 point de contribution salariale d’assurance chômage ;
 
-## – au 1er octobre 2018, exonération supplémentaire de 0,95 point de contribution salariale d’assurance chômage.
+- au 1er octobre 2018, exonération supplémentaire de 0,95 point de contribution salariale d’assurance chômage.
 
 ## Au total, l’exonération de la contribution salariale d’assurance chômage s’élèvera à 2,40 % à compter du 1er octobre 2018.
 
@@ -19020,13 +18998,13 @@ Le I du présent article vise à supprimer les subventions versées par l’Éta
 
 ## Créée en 2004 (1), l’Agence avait inscrit un niveau de ressources de 75,8 millions d’euros dans son budget rectificatif de 2016, réparties de la façon suivante :
 
-## – des ressources propres, pour 36 millions d’euros ;
+- des ressources propres, pour 36 millions d’euros ;
 
-## – une subvention de l’assurance maladie de 26,1 millions d’euros ;
+- une subvention de l’assurance maladie de 26,1 millions d’euros ;
 
-## – une subvention de l’État de 13 millions d’euros ;
+- une subvention de l’État de 13 millions d’euros ;
 
-## – et d’autres produits pour 700 000 euros.
+- et d’autres produits pour 700 000 euros.
 
 (1) Loi n° 2004-800 du 6 août 2004 relative à la bioéthique.
 
@@ -19068,20 +19046,20 @@ Enfin, le présent article tire les conséquences de divers transferts de charge
 
 - le transfert des missions de l’Agence nationale de l’évaluation et de la qualité des établissements et services sociaux et médico-sociaux (ANESM) au sein de la Haute Autorité de santé (HAS) (3), ainsi que de la suppression du financement de l’ANESM par la Caisse nationale de solidarité à l’autonomie (CNSA) et l’État, représentant une dépense de 0,9 million d’euros ;
 
-## – la recentralisation des politiques sanitaires jusqu’ici exercées par certains départements et financée par l’assurance maladie via le fonds d’intervention régional (FIR), représentant une dépense de 2,2 millions d’euros.
+- la recentralisation des politiques sanitaires jusqu’ici exercées par certains départements et financée par l’assurance maladie via le fonds d’intervention régional (FIR), représentant une dépense de 2,2 millions d’euros.
 
 ## Il s’agit, d’autre part, de transferts de charges portant sur l’État :
 
 - le financement par le budget général de contrats à durée déterminée mis à la disposition de la direction générale de l’offre de soins (DGOS), actuellement financés par la fonction publique hospitalière, pour un montant de 0,2 million d’euros ;
 
-## – le financement de 80 postes supplémentaires de chefs de clinique universitaire en médecine générale (CCU-MG) dans le cadre du « Pacte territoire santé II » à compter de 2018, pour un montant de 1,9 million d’euros ;
+- le financement de 80 postes supplémentaires de chefs de clinique universitaire en médecine générale (CCU-MG) dans le cadre du « Pacte territoire santé II » à compter de 2018, pour un montant de 1,9 million d’euros ;
 
 (1) Article 18 du projet de loi de financement de la sécurité sociale pour 2018. (2) L’ensemble des frais d’assiette et de recouvrement a représenté un montant de plus de 170 millions d’euros en 2016 sur un montant d’environ 70 milliards d’euros d’impositions recouvrées par l’État pour le compte de la sécurité sociale. (3) Article 51 du projet de loi de financement de la sécurité sociale pour 2018.
 
 <!-- p. 742 -->
 <!-- entete-page: — 742 — -->
 
-## – la prise en charge via la subvention pour charges de service public des agences régionales de santé (ARS) des conseillers techniques et pédagogiques régionaux en soins infirmiers, pour un montant de 2,6 millions d’euros (1).
+- la prise en charge via la subvention pour charges de service public des agences régionales de santé (ARS) des conseillers techniques et pédagogiques régionaux en soins infirmiers, pour un montant de 2,6 millions d’euros (1).
 
 #### B. LES MESURES AYANT UN IMPACT POSITIF SUR LE SOLDE DE LA SÉCURITÉ SOCIALE, UNIQUEMENT EN 2017
 
@@ -19255,11 +19233,7 @@ de CSG
 
 284 millions d’euros de
 
-- 1,6 milliard d’euros de
-
-moindres dépenses
-
-mesures à compenser
+- 1,6 milliard d’euros de moindres dépenses mesures à compenser
 
 4,3 milliards d’euros transférés à l’État : + 2,6 milliards d’euros de recettes issues du prélèvement de solidarité + 1,7 milliard d’euros de recettes issues de la TVA
 
@@ -19369,11 +19343,11 @@ Depuis 2010, le reversement des RPT n’est pas traité en prélèvement sur rec
 
 Les RPT collectés par la France sont d’environ 2,2 milliards d’euros par an. En comptabilité nationale, elles sont incluses dans les prélèvements obligatoires mais pas dans les recettes publiques.
 
-## – la ressource dite « TVA », calculée par l’application d’un taux d’appel uniforme (0,3 %) à une assiette harmonisée ;
+- la ressource dite « TVA », calculée par l’application d’un taux d’appel uniforme (0,3 %) à une assiette harmonisée ;
 
-## – la ressource sur le revenu national brut (RNB), versée par les États membres au prorata de leur RNB dans le RNB total de l’Union européenne pour équilibrer le montant global des dépenses inscrites au budget ;
+- la ressource sur le revenu national brut (RNB), versée par les États membres au prorata de leur RNB dans le RNB total de l’Union européenne pour équilibrer le montant global des dépenses inscrites au budget ;
 
-## – les recettes diverses.
+- les recettes diverses.
 
 ## Au total, la France contribue à hauteur d’environ 15 % au budget de l’Union européenne.
 
@@ -19527,9 +19501,9 @@ Ces éléments sont récapitulés dans le tableau d’équilibre général, ment
 
 ## Il ressort du tableau d’équilibre que les recettes totales nettes du budget général s’établiraient à 302 milliards d’euros et se composeraient de :
 
-## – 288,8 milliards d’euros de recettes fiscales nettes (recettes fiscales brutes de 404 milliards d’euros sous déduction des remboursements et dégrèvements estimés à 115,2 milliards d’euros) ;
+- 288,8 milliards d’euros de recettes fiscales nettes (recettes fiscales brutes de 404 milliards d’euros sous déduction des remboursements et dégrèvements estimés à 115,2 milliards d’euros) ;
 
-## – et 13,2 milliards de recettes non fiscales.
+- et 13,2 milliards de recettes non fiscales.
 
 Le montant net des ressources pour le budget général s’établirait à 241,5 milliards d’euros après les prélèvements sur recettes de 60,6 milliards d’euros, dont 40,3 milliards au profit des collectivités territoriales et 20,2 milliards au profit de l’Union européenne.
 
@@ -19578,17 +19552,17 @@ Source : présent projet de loi de finances, annexe Évaluations des voies et mo
 
 ## Selon l’état A annexé au projet de loi de finances, ces recettes non fiscales se décomposeraient en :
 
-## – 5,27 milliards d’euros de dividendes et recettes assimilées ;
+- 5,27 milliards d’euros de dividendes et recettes assimilées ;
 
-## – 2,44 milliards d’euros de produits du domaine de l’État ;
+- 2,44 milliards d’euros de produits du domaine de l’État ;
 
-## – 1,11 milliard d’euros de produits de la vente de biens et services ;
+- 1,11 milliard d’euros de produits de la vente de biens et services ;
 
-## – 0,46 milliard d’euros de remboursements et d’intérêts des prêts, d’avances et d’autres immobilisations financières ;
+- 0,46 milliard d’euros de remboursements et d’intérêts des prêts, d’avances et d’autres immobilisations financières ;
 
-## – 1,58 milliard d’euros d’amendes, de sanctions, de pénalités, et de frais de poursuite ;
+- 1,58 milliard d’euros d’amendes, de sanctions, de pénalités, et de frais de poursuite ;
 
-## – et 2,37 milliards d’euros de produits divers.
+- et 2,37 milliards d’euros de produits divers.
 
 #### II. LES CHARGES ET L’ÉQUILIBRE GÉNÉRAL DE L’ÉTAT
 
@@ -19617,7 +19591,7 @@ Le détail des plafonds de charges est prévu aux états B (répartition des cr�
 
 ## Le solde du budget général ressortirait en 2018 à -84,3 milliards compte tenu :
 
-## – d’un montant de charges de 329,1 milliards d’euros (325,8 milliards hors fonds de concours) ;
+- d’un montant de charges de 329,1 milliards d’euros (325,8 milliards hors fonds de concours) ;
 
 - et d’un montant de ressources de 244,8 milliards d’euros (302 milliards de recettes totales nettes, desquelles il convient de déduire les prélèvements sur recettes de 60,6 milliards d’euros, et d’ajouter les fonds de concours à hauteur de 3,3 milliards d’euros).
 
@@ -19636,11 +19610,11 @@ Aux termes du 8° du I de l’article 34 de la LOLF précitée, l’article d’
 
 ## Le besoin de financement pour 2018 est prévu à 203,3 milliards d’euros au lieu de 185,4 milliards d’euros en 2017. Il se décompose ainsi :
 
-## – 120,1 milliards au titre de l’amortissement de la dette (remboursement du capital) ;
+- 120,1 milliards au titre de l’amortissement de la dette (remboursement du capital) ;
 
-## – 82,9 milliards au titre du déficit budgétaire ;
+- 82,9 milliards au titre du déficit budgétaire ;
 
-## – et 0,3 milliard au titre d’autres besoins de trésorerie.
+- et 0,3 milliard au titre d’autres besoins de trésorerie.
 
 ## Au total, 203,3 milliards d’euros seront donc nécessaires pour couvrir les besoins de trésorerie de l’État en 2018.
 

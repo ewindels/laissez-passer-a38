@@ -196,11 +196,11 @@ Le rendement théorique de la mesure étant nul, il n’est pas attendu d’impa
 
 La mesure n’a pas d’impact pour les assurés.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet
 
@@ -492,7 +492,7 @@ Le coût indiqué dans le tableau ci-dessus est un coût toutes administrations 
 
 Cette mesure a vocation à stimuler l’activité économique et la demande en bien et services, en augmentant le pouvoir d’achat des salariés, ainsi que l’offre de travail.
 
-#### • Pour les actifs du secteur privé (hors agricole)
+#### Pour les actifs du secteur privé (hors agricole)
 
 La part des salariés ayant effectué des heures supplémentaires ou complémentaires rémunérées varie fortement selon le niveau de revenus et la catégorie socio-professionnelle et elle est d’autant plus élevée que les salaires versés sont faibles. Par conséquent, cette mesure bénéficiera prioritairement aux salariés qui ont le plus recours aux heures supplémentaires, c’est-à-dire principalement ceux percevant une rémunération inférieure au salaire médian, et de manière prépondérante aux employés et ouvriers.
 
@@ -548,7 +548,7 @@ Sur la base d’une moyenne de 109 heures supplémentaires effectuées par an, l
 | Cadre | 3,5 SMIC : 35,18€ | 43,97 | 11,04% | 4,85 € | 529,1 € |
 <!-- /tableau -->
 
-#### • Pour les actifs du secteur public
+#### Pour les actifs du secteur public
 
 Le taux de recours aux heures supplémentaires est sensiblement moins élevé dans la fonction publique que dans le secteur privé. Des différences sensibles existent en fonction du versant considéré (fonction publique territoriale, hospitalière, d’État), mais également au sein de chaque versant.
 
@@ -577,11 +577,11 @@ Le gain net annuel par agent dépend des cotisations qui sont exonérées. Pour 
 
 #### b) impacts sociaux
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -835,7 +835,7 @@ Les contrats de professionnalisation signés par des demandeurs d’emplois de p
 
 #### a) Mesure proposée :
 
-#### • Pour les contrats d’apprentissage
+#### Pour les contrats d’apprentissage
 
 La mesure vise à supprimer les allégements spécifiques de cotisations patronales dont bénéficient les employeurs de contrats d’apprentissage pour leur faire bénéficier des allégements généraux renforcés à compter du 1er janvier 2019. L’abattement forfaitaire de 11 points des cotisations sociales, qui ne procure pas d’avantage supplémentaire dans la mesure où les cotisations sont en tout état de cause exonérées, sera supprimé afin de rationaliser le dispositif et de permettre l’ouverture des droits sur la base du salaire réel. De plus, la mesure permet de mettre fin à l’effet de seuil existant au niveau de 11 salariés.
 
@@ -899,7 +899,7 @@ Cette mesure sera sans effet pour environ 90 % des contrats d’apprentissage, 9
 
 L’application des allègements généraux en lieu et place des exonérations actuelles ne concernera pas les employeurs du secteur public qui recrutent des jeunes en contrat d’apprentissage (29 400 apprentis selon les données ACOSS 2016). Ces employeurs, actuellement exclus du champ d’application des allégements généraux, continueront de bénéficier du régime d’exonération spécifique actuellement en vigueur.
 
-#### • Pour les contrats de professionnalisation
+#### Pour les contrats de professionnalisation
 
 Il est proposé de supprimer le régime résiduel d’exonération spécifique de cotisation patronale lié à ces contrats, ce dernier étant, dans une majorité de cas, moins attractif que les allégements généraux.
 
@@ -1002,7 +1002,7 @@ Pour les AI, le montant des exonérations de cotisations patronales de sécurit�
 
 Enfin, les dispositions relatives à la taxe sur les salaires entre les AI et les ACI diffèrent fortement en droit mais aboutissent en pratique à une situation souvent similaire : si les AI, à la différence des ACI, ne bénéficient pas d’une exonération pour les salariés en insertion, elles bénéficient en revanche de l’abattement annuel de produit de taxe sur les salaires de 20 507 € au même titre que toute structure associative. Aussi, à l’exception de seuls cas limités d’AI employant plus d’une centaine de salariés en insertion (en tenant compte de la durée moyenne du travail estimée à 500 heures annuelle) et en situation de devoir payer effectivement la taxe sur les salaires au titre des salariés en insertion, ces structures ne s’acquittent de fait pas de taxe sur les salaires1. Leur situation est donc très proche de celle des ACI.
 
-▪ L’impact de la suppression du CICE et du CITS pour les SIAE
+- L’impact de la suppression du CICE et du CITS pour les SIAE
 
 Sauf dans des cas a priori théoriques2, les ACI intervenant principalement dans le secteur non-marchand ne sont pas soumises à l’impôt sur les sociétés ou sur le revenu, et ne bénéficient donc pas du crédit d’impôt compétitivité emploi (CICE).
 
@@ -1042,7 +1042,7 @@ Le montant des exonérations de cotisations patronales de sécurité sociale (au
 
 L’évaluation des conséquences de la suppression de l’exonération de la taxe sur les salaires dépend de la redevabilité effective de cette taxe. Tout d’abord, seuls sont redevables de la taxe sur les salaires les employeurs dont l’activité n’est pas principalement soumise à TVA, ce qui correspond sans doute à l’essentiel des activités dans le secteur non marchand. Ensuite, lorsque les employeurs relèvent de l’économie sociale et solidaire (leur forme juridique est celle d’une association, d’une fondation ou mutuelle poursuivant un objectif non lucratif), elles bénéficient en tout état de cause de l’abattement de droit commun introduit en 2015. Cet abattement de 20 507 € implique que la suppression de l’exonération spécifique sur les contrats aidés n’aura d’impact que si la TS due au global par l’employeur est supérieure à ce niveau, qui correspond à 15 emplois à temps plein au SMIC (taux moyen de 7 % environ) ou une vingtaine de contrats aidés à 24 h par semaine (taux moyen de 5,8 %). La taxe sur les salaires étant en outre progressive selon la rémunération globale versée dans l’année, il convient d’évaluer séparément l’impact de sa suppression.
 
-▪ Le CICE dont bénéficient les CUI-CAE
+- Le CICE dont bénéficient les CUI-CAE
 
 Les employeurs de CUI-CAE sont principalement des associations, des fondations, des collectivités territoriales (63 %), ainsi que des établissements publics (30 %). Ils peuvent être éligibles au CICE, au titre des rémunérations versées à leurs salariés affectés à des activités lucratives et non exonérées d’impôt sur les sociétés, lorsque ces activités entrent en concurrence avec celles des entreprises du secteur lucratif, en particulier les EI et les ETTI, qui appartiennent au secteur marchand et sont soumises quant à elles aux impôts commerciaux.
 
@@ -1064,7 +1064,7 @@ Enfin, les contrats aidés étant exonérés de taxe sur les salaires, les rému
 
 #### a) Mesures proposées :
 
-➢ Harmoniser les exonérations applicables aux structures d’insertion par l’activité économique en
+- Harmoniser les exonérations applicables aux structures d’insertion par l’activité économique en
 
 ###### supprimant les dispositifs spécifiques d’exonération de cotisations sociales applicables aux ACI et aux AI :
 
@@ -1092,7 +1092,7 @@ Les autres employeurs (représentant 14 % des CDDI et de la masse salariale) ét
 
 Pour les AI, les allégements généraux représenteraient en 2019 121 M€, au lieu de 92 M€ actuellement pour les exonérations de cotisations de sécurité sociale et des contributions au FNAL et au VT (soit un gain pour ces structures et un coût pour les finances publiques de 29 M€). Il est à signaler toutefois que certaines autorités organisatrices des transports accordent des exonérations de versement transport locales au titre des activités d’intérêt général, et pourraient en outre maintenir le bénéfice d’une exonération. En prenant en compte la suppression du CITS d’un montant de 1 M€, le surcoût total pour les finances publiques serait de 28 M€.
 
-➢ Supprimer le dispositif spécifique d’exonération de cotisations sociales applicables aux employeurs de
+- Supprimer le dispositif spécifique d’exonération de cotisations sociales applicables aux employeurs de
 
 ###### CUI-CAE :
 
@@ -1219,7 +1219,7 @@ Pour compenser la suppression du CICE et mieux centrer le dispositif d’exonér
 
 Cet alignement sur les allégements généraux permettra en outre d’harmoniser les dispositions applicables à l’ensemble des entreprises ultramarines, certaines d’entre elles ayant déjà opté pour les allégements de droit commun, notamment pour les règles de calcul des effectifs retenus pour l’application des mesures et de prise en compte de la rémunération annuelle. L’évaluation de cet alignement des règles de calcul sur le niveau des exonérations de cotisations a estimé un effet quasiment nul.
 
-➢ Redéfinir les barèmes d’exonération LODEOM
+- Redéfinir les barèmes d’exonération LODEOM
 
 Afin de rationaliser les exonérations LODEOM et améliorer leur efficacité, les six barèmes actuels seront remplacés par deux barèmes permettant une modulation des effets des exonérations selon la taille des employeurs (moins de 11 salariés et 11 salariés et plus) et les secteurs économiques, répartis entre trois dispositifs (un dispositif de droit commun correspondant aux allègements généraux, un dispositif de compétitivité et un dispositif de compétitivité renforcée).
 
@@ -1508,11 +1508,11 @@ Enfin, l’article L. 5553-11 du code des transports permet aux entreprises d’
 
 #### a) Mesure proposée
 
-#### • Application de la réduction du taux de cotisation d’assurance maladie aux régimes spéciaux de de la SNCF, de la RATP et des IEG en contrepartie de la suppression du CICE
+- Application de la réduction du taux de cotisation d’assurance maladie aux régimes spéciaux de de la SNCF, de la RATP et des IEG en contrepartie de la suppression du CICE
 
 La compensation de la suppression du CICE pour les régimes spéciaux qui en bénéficient passerait par l’ouverture du bénéfice de la réduction de 6 points du taux de cotisation d’assurance maladie pour les rémunérations inférieures à 2,5 SMIC. Comme pour les autres entreprises, cette mesure représenterait une baisse du coût du travail équivalente à celle du CICE, et aurait un impact sur les comptes de la sécurité sociale (-0,4 Md€ au titre de SNCF, RATP, IEG) de même ampleur.
 
-#### • Convergence des taux de cotisation d’assurance maladie des régimes spéciaux de la SNCF, de la RATP et des IEG en contrepartie de la compensation de la suppression du CICE
+- Convergence des taux de cotisation d’assurance maladie des régimes spéciaux de la SNCF, de la RATP et des IEG en contrepartie de la compensation de la suppression du CICE
 
 Cette réduction s’appliquerait aux taux spécifiques propres à ces régimes, qui seraient par ailleurs alignés sur le taux de droit commun par décret, en tenant compte des périmètres respectifs des prestations, soit 11,3 % à terme3. Le gain pour les finances sociales de cet alignement des taux serait de 0,12 Md€.
 
@@ -1522,7 +1522,7 @@ Cette réduction s’appliquerait aux taux spécifiques propres à ces régimes,
 <!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 <!-- pied-page: PLFSS 2019 - Annexe 9 • 45 -->
 
-#### • Application de la réduction du taux de cotisation d’allocation familiale aux régimes spéciaux de la RATP et de la SNCF en contrepartie du relèvement du taux de cotisation d’assurance maladie et de la suppression de l’exonération spécifique de cotisations d’allocation familiale
+- Application de la réduction du taux de cotisation d’allocation familiale aux régimes spéciaux de la RATP et de la SNCF en contrepartie du relèvement du taux de cotisation d’assurance maladie et de la suppression de l’exonération spécifique de cotisations d’allocation familiale
 
 L’effort de convergence demandé sur les taux de cotisation d’assurance maladie (augmentation comprise entre 2,5 % et 1 %) peut partiellement être neutralisé par une modification des taux de cotisation d’allocations familiales. Il est proposé de rendre applicable la réduction de 1,8 point des cotisations d’allocations familiales jusqu’à 3,5 SMIC aux agents statutaires de la SNCF et de la RATP. Le coût est estimé à 0,18 Md€.
 
@@ -1532,7 +1532,7 @@ L’ouverture à la concurrence des secteurs concernés par des régimes spécia
 
 À ce stade, la diversité des taux vieillesse applicables constitue cependant le principal élément de complexité susceptible de freiner les efforts de convergence.À cet égard, les travaux qui vont être menés sur ces régimes dans le cadre de la réforme des retraites prévue en 2019 permettront de faciliter la convergence des différents régimes vers le droit commun.
 
-#### • Modification du régime d’exonération des cotisations sociales pour les entreprises d’armement maritimes
+- Modification du régime d’exonération des cotisations sociales pour les entreprises d’armement maritimes
 
 Afin d’assurer la conformité du dispositif existant d’exonération de cotisations sociales pour les entreprises d’armement maritime avec la réglementation européenne, il est proposé une extension des exonérations de cotisations aux équipages qui sont embarqués sur des navires battant pavillon d’un autre État membre de l'Union européenne ou de l’espace économique européen ou de la Suisse. L’ouverture des exonérations aux pavillons communautaires est une mesure favorable pour l’emploi maritime car elle facilite l’emploi de marins qui résident en France en dehors du seul cadre des navires sous pavillon français. Elle est également favorable aux armateurs dont la flotte n’est pas exclusivement composée de navires sous pavillon français et qui bénéficient ainsi d’une plus grande flexibilité dans la composition de leurs équipages.
 
@@ -1710,13 +1710,13 @@ Ces mesures favorisent des structures dont l’objectif est d’aider les person
 
 En favorisant l’emploi d’aides à domicile pour les personnes les plus fragiles, cette mesure permet une meilleure prise en charge des situations de dépendance.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Cette mesure s’inscrit dans le contexte de hausse de la rémunération forfaitaire des apprentis de 2% du SMIC prévue par la loi n°2018-771 du 5 septembre 2018 relative à la liberté de choisir son avenir professionnel, qui a un impact favorable sur la rémunération de l’ensemble des apprentis.
 
 De manière plus spécifique, la réforme des exonérations des contrats d’apprentissage peut avoir un effet sur le revenu de certains apprentis compte tenu de la mise en place du plafonnement de l’exonération de cotisations salariales. Néanmoins, compte tenu de la grille de rémunération applicable aux apprentis et de la répartition des salaires des apprentis, ces mesures sont sans effet pour plus de 90% des jeunes en contrat d’apprentissage. Au regard des données de la DARES sur les contrats d’apprentissage, les apprentis susceptibles d’être touchés par cette mesure sont les apprentis de 21 ans et plus en 3e année de contrat employés dans des entreprises de + de 250 salariés1.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -2285,11 +2285,11 @@ En effet, elle permettra d’alléger les charges liées notamment aux investiss
 
 Les dispositifs d'exonération ne conduisent pas à obérer les droits sociaux des individus bénéficiaires.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 La mesure devrait accompagner et renforcer le soutien à l’installation de jeunes en agriculture.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -2561,11 +2561,11 @@ Les impacts en termes de nombre de redevables et de montant de cotisation sont d
 
 Néant.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Néant.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Néant.
 
@@ -2838,11 +2838,11 @@ Source : DGFiP
 
 La mesure permet d’améliorer la portée du dispositif de taux réduits de CSG et d’assujettissement au taux normal en faisant en sorte qu’il atteigne au mieux son objectif de prise en compte de la situation des redevables ayant les revenus les plus modestes, et en particulier les retraités.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Néant
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Néant
 
@@ -3046,11 +3046,11 @@ Comptablement, la modification de l’assiette de la taxe serait susceptible de 
 
 Néant.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Néant.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Néant.
 
@@ -3176,13 +3176,13 @@ Les erreurs de gestion des courriers recommandés (papier) sont nombreuses : abs
 
 #### a) Mesure proposée
 
-#### • Poursuivre la modernisation et la dématérialisation de la déclaration des revenus d’activité et du paiement des cotisations et des contributions sociales des travailleurs indépendants
+- Poursuivre la modernisation et la dématérialisation de la déclaration des revenus d’activité et du paiement des cotisations et des contributions sociales des travailleurs indépendants
 
 Cette proposition s’inscrit dans le mouvement de promotion de la dématérialisation également suivi par d’autres administrations. En matière fiscale, depuis le 1er janvier 2015, toutes les entreprises soumises à un régime réel d'imposition ont l'obligation, quel que soit leur chiffre d'affaires, de transmettre de manière dématérialisée leurs déclarations et les paiements des principaux impôts professionnels (loi de finances rectificative pour 2011, art. 53, I).
 
 Il est proposé de généraliser la dématérialisation des déclarations sociales des travailleurs indépendants, par cohérence avec le mouvement engagé dans la sphère fiscale, où toutes les déclarations des professionnels font l’objet d’une obligation de dématérialisation, et dans la perspective des travaux d’unification des déclarations sociales et fiscales telle que prévue dans le programme du Gouvernement pour les travailleurs indépendants du 5 septembre 2017. Les seuils d’accomplissement des obligations déclaratives sociales sont donc alignés sur ceux prévus en matière fiscale, afin de permettre la mise en œuvre de cette déclaration unique à l’horizon 2020.
 
-#### • Compléter la modernisation des dispositifs simplifiés, en prévoyant tout d’abord la poursuite de la dématérialisation des dispositifs simplifiés et plus particulièrement des dispositifs CESU et TESA
+- Compléter la modernisation des dispositifs simplifiés, en prévoyant tout d’abord la poursuite de la dématérialisation des dispositifs simplifiés et plus particulièrement des dispositifs CESU et TESA
 
 L’article L. 133-5-8 du code de la sécurité sociale impose le principe de la dématérialisation des échanges pour les utilisateurs des dispositifs simplifiés. Les particuliers déclarant au CESU ou les entreprises ayant recours au TESA peuvent toutefois demander à effectuer leur déclaration par voie papier s’ils ne sont pas en capacité d’effectuer leur formalité par voir dématérialisée. Il est proposé de limiter ces exceptions à la dématérialisation en prévoyant, tout d’abord et pour le CESU, de rendre obligatoire les échanges et les formalités par voie dématérialisée pour tous les déclarants qui ont démontré leur aptitude à effectuer des démarches dématérialisées. Il s’agit des contribuables qui effectuent leur déclaration fiscale de revenus par voie dématérialisée.
 
@@ -3198,7 +3198,7 @@ Dans un objectif de simplification de la gestion du prélèvement à la source p
 
 Enfin, afin de rendre les dispositifs simplifiés plus accessibles et plus proches des cotisants, il est proposé de permettre à ces dispositifs d’être gérés par un ou plusieurs organismes en charge du recouvrement des cotisations, centres qui pourront alors être plus proches géographiquement de ces déclarants. De plus, l’exclusivité d’usage du TESA prévue a été supprimée pour simplifier la gestion de leur personnel par les employeurs agricoles.
 
-#### • Possibilité de dématérialisation de l’envoi des mises en demeure
+- Possibilité de dématérialisation de l’envoi des mises en demeure
 
 La possibilité de dématérialisation des mises en demeure contribuera à une simplification du recouvrement des cotisations et à une plus grande efficacité dans le pilotage des dossiers.
 
@@ -3214,13 +3214,13 @@ Le passage d’un format papier à un format numérique ne modifie pas les condi
 
 L’adaptation de la modalité d’adressage de la mise en demeure permet un service client, adapté aux situations tout en garantissant la meilleure sécurisation de la transmission, et au coût le plus juste au regard de la situation. Ainsi des économies d’échelle pourront être réalisées tout en garantissant les procédures de recouvrement qui actuellement peuvent être remises en cause.
 
-#### • La numérisation des pièces justificatives dans le cadre de l’établissement de l’assiette ou du contrôle des cotisations sociales
+- La numérisation des pièces justificatives dans le cadre de l’établissement de l’assiette ou du contrôle des cotisations sociales
 
 Par analogie aux dispositions existant dans le livre des procédures fiscales, il est proposé d’introduire dans le code de la Sécurité sociale une disposition législative visant à autoriser la production, par le cotisant, des documents ou pièces justificatives établis à l’origine sous format papier, sous un format numérisé.
 
 Adopter en matière sociale les dispositions fiscales déjà en vigueur offrira, outre une garantie juridique accrue, l’avantage indéniable pour les cotisants/contribuables de ne mettre en œuvre qu’une seule et même procédure de numérisation au sein de leur organisation interne pour l’ensemble des justificatifs qu’ils souhaitent conserver de façon dématérialisée. L’harmonisation des obligations fiscales et sociales relatives à la numérisation des documents nécessaires au contrôle répondrait aux attentes des entreprises en termes de simplifications administratives.
 
-#### • Mise à jour des dispositions du code rural organisant la procédure de rescrit social agricole, en cohérence avec la suppression du RSI.
+- Mise à jour des dispositions du code rural organisant la procédure de rescrit social agricole, en cohérence avec la suppression du RSI.
 
 En effet, l'article 15 de la loi de financement de la sécurité sociale pour 2018, en supprimant le régime social des indépendants et en l’adossant au régime général, a abrogé certaines dispositions applicables notamment la procédure de rescrit social pour les travailleurs indépendants. Ces derniers se voient désormais appliquer le même dispositif que celui proposé aux employeurs.
 
@@ -3228,11 +3228,11 @@ La présente mesure permet que les dispositions relatives au rescrit social cont
 
 #### b) Autres options possibles
 
-#### • Généralisation de la dématérialisation pour les travailleurs indépendants
+- Généralisation de la dématérialisation pour les travailleurs indépendants
 
 Dans la mesure où le public ciblé par cette obligation déclarative est essentiellement un public professionnel ou de chefs d’entreprises largement équipés en produits informatiques, le paiement par chèque et la transmission d’un formulaire papier sera très certainement très limité. Un accompagnement et une communication adaptée seront effectués pour ces déclarants afin de les inviter à respecter ces obligations déclaratives.
 
-#### • Compléter la modernisation des dispositifs simplifiés, en prévoyant tout d’abord la poursuite de la dématérialisation des dispositifs simplifiés et plus particulièrement des dispositifs CESU et TESA
+- Compléter la modernisation des dispositifs simplifiés, en prévoyant tout d’abord la poursuite de la dématérialisation des dispositifs simplifiés et plus particulièrement des dispositifs CESU et TESA
 
 L’exception à l’obligation de dématérialisation pourrait tout d’abord être maintenue dans les mêmes conditions que celles existant aujourd’hui pour le CESU et le TESA. Elle ne permettrait toutefois pas d’atteindre l’objectif de dématérialisation totale ou quasi-totale pour la mise en œuvre du prélèvement à la source et pourrait même être un facteur de risque pour cette mise en œuvre. Concernant le CESU, différentes campagnes de communication à destination des employeurs ont déjà été mises en œuvre et n’ont pas permis un taux de dématérialisation suffisant des volets sociaux pour assurer le déploiement dans des conditions idéales de la retenue à la source.
 
@@ -3242,11 +3242,11 @@ Il pourrait aussi être envisagé de prévoir une montée en charge progressive 
 <!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 <!-- pied-page: PLFSS 2019 - Annexe 9 • 99 -->
 
-#### • Dématérialisation des mises en demeure
+#### Dématérialisation des mises en demeure
 
 Il aurait pu être fait le choix d’imposer la dématérialisation des mises en demeure, sans garantie que ce mode de transmission soit adapté à toutes les situations ; tous les cotisants n’ont pas communiqué d’adresse courriel valide ou ne disposent d’un compte cotisant en ligne. Cette orientation aurait fragilisé le recouvrement des cotisations. A contrario la solution proposée ici permet de prendre en compte les préférences et les capacités des cotisants, tout en permettant une plus grande dématérialisation qu’aujourd’hui.
 
-#### • La numérisation des pièces justificatives dans le cadre de l’établissement de l’assiette ou du contrôle des cotisations sociales
+- La numérisation des pièces justificatives dans le cadre de l’établissement de l’assiette ou du contrôle des cotisations sociales
 
 Il aurait pu être décidé de laisser la situation en l’état ou de fixer des normes propres pour répondre aux demandes opérées lors des contrôles Urssaf. Ces solutions ne sauraient toutefois être comprises par les cotisants, qui devraient gérer des numérisations de leurs justificatifs de façons différentes en fonction des administrations. Ceci ne simplifierait pas la gestion en entreprise.
 
@@ -3326,11 +3326,11 @@ La dématérialisation des échanges (déclarations sociales, paiement, mise en 
 
 La poursuite de la modernisation des dispositifs simplifiés contribue à assurer la juste déclaration des salariés dont les employeurs utilisent ces dispositifs, et donc à sécuriser l’ouverture de leurs droits. L’adaptation des dispositions relatives à la plateforme de paiement assure également le versement de leur salaire.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans impact.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans impact.
 
@@ -3629,9 +3629,9 @@ Cette mesure, qui sera dans son ensemble sans impact financier, permettra de cla
 
 #### b) Autres options possibles
 
-• Mise en place d’un droit unique en cas de modifications identiques de type IA (modifications mineures) d'AMM détenues par le même laboratoire. Cette proposition alternative serait toutefois de nature à créer une rupture d’égalité entre les laboratoires pharmaceutiques au détriment de ceux qui ont un nombre limité d’AMM : les laboratoires détenteurs d’un nombre important d’AMM se trouveraient favorisés par ce paiement unique dès lors qu’un laboratoire détenteur d’une seule AMM devrait s’acquitter de la même somme.
+- Mise en place d’un droit unique en cas de modifications identiques de type IA (modifications mineures) d'AMM détenues par le même laboratoire. Cette proposition alternative serait toutefois de nature à créer une rupture d’égalité entre les laboratoires pharmaceutiques au détriment de ceux qui ont un nombre limité d’AMM : les laboratoires détenteurs d’un nombre important d’AMM se trouveraient favorisés par ce paiement unique dès lors qu’un laboratoire détenteur d’une seule AMM devrait s’acquitter de la même somme.
 
-• De façon alternative, il pourrait être envisagé de créer, pour chaque spécialité pharmaceutique, un droit annuel unique couvrant l’ensemble des modifications quelles qu’en soient leur nature. Néanmoins, cette proposition supprimerait toute différenciation de traitement entre modifications d’autorisation de mise sur le marché alors même que le principe du paiement d’un droit doit être maintenu pour les modifications susceptibles d’avoir des répercussions sur la qualité, la sécurité ou l’efficacité des médicaments et justifiant un travail d’évaluation important pour les services de l’ANSM. Compte tenu des contraintes juridiques et opérationnelles de cette option, une mesure de suppression des droits d’enregistrement mineurs, telle qu’évoquée ci-dessus, semble devoir être privilégiée.
+- De façon alternative, il pourrait être envisagé de créer, pour chaque spécialité pharmaceutique, un droit annuel unique couvrant l’ensemble des modifications quelles qu’en soient leur nature. Néanmoins, cette proposition supprimerait toute différenciation de traitement entre modifications d’autorisation de mise sur le marché alors même que le principe du paiement d’un droit doit être maintenu pour les modifications susceptibles d’avoir des répercussions sur la qualité, la sécurité ou l’efficacité des médicaments et justifiant un travail d’évaluation important pour les services de l’ANSM. Compte tenu des contraintes juridiques et opérationnelles de cette option, une mesure de suppression des droits d’enregistrement mineurs, telle qu’évoquée ci-dessus, semble devoir être privilégiée.
 
 ### 3. Justification de la place en loi de financement de la sécurité sociale
 
@@ -3728,11 +3728,11 @@ La mesure vise à simplifier les formalités qui génèrent des coûts inutiles 
 
 Néant.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Néant.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Néant.
 
@@ -3931,11 +3931,11 @@ Le rendement théorique de la mesure étant nul, il n’est pas attendu d’impa
 
 La mesure n’a pas d’impact pour les assurés.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet
 
@@ -4073,7 +4073,7 @@ Les entreprises signataires d'un accord mentionné au premier alinéa du présen
 
 ### 1. Présentation du problème à résoudre et nécessité de l’intervention du législateur
 
-#### • Modalités de détermination de l’assiette fiscale et sociale des travailleurs indépendants
+- Modalités de détermination de l’assiette fiscale et sociale des travailleurs indépendants
 
 L’assiette des cotisations de sécurité sociale des travailleurs indépendants est déterminée par référence au revenu d’activité servant au calcul de l’impôt sur le revenu, retraité des effets d’un certain nombre de dispositifs fiscaux qui ne trouvent de sens qu’en matière fiscale  (art. L. 131-6 du CSS).
 
@@ -4095,7 +4095,7 @@ En troisième lieu, ce calcul complexe et par étapes conduit en pratique à ret
 <!-- entete-page: Article 16 - Mesures en faveur des travailleurs indépendants (1/2) : clarification des modalités de calcul des cotisations sociales des travailleurs indépendants -->
 <!-- pied-page: PLFSS 2019 - Annexe 9 • 125 -->
 
-#### • Prolongation de la durée de l’expérimentation sur la modulation des acomptes de cotisations sociales en 2019 des travailleurs indépendants
+- Prolongation de la durée de l’expérimentation sur la modulation des acomptes de cotisations sociales en 2019 des travailleurs indépendants
 
 Le recouvrement des cotisations et contributions de sécurité sociale des travailleurs indépendants repose actuellement, sauf pour les micro-entrepreneurs, sur les mêmes modalités que celles de l’imposition des revenus, c'est-à-dire une déclaration annuelle des revenus tirés de l’activité indépendante pour l’année précédente, suivie d’un appel des cotisations et contributions dues par les travailleurs indépendants non agricoles.
 
@@ -4103,7 +4103,8 @@ Les cotisations et contributions dues par les travailleurs indépendants non agr
 
 De récentes évolutions des règles relatives au calcul des cotisations et contributions de sécurité sociale dues par les travailleurs indépendants ont permis d’engager une démarche de simplification des obligations leur incombant et de permettre au cotisant d’ajuster le montant des cotisations appelées aux revenus effectivement perçus :
 
-• Depuis 2012 il est possible pour un travailleur indépendant de demander, une fois par an, la prise en compte d’un revenu estimé afin de déterminer l’assiette sociale servant à calculer ses cotisations et contributions de sécurité sociale, à la place du revenu de l’avant dernière année. Cette mesure de simplification est utilisée par environ 160 000 cotisants en moyenne tous les ans. • Dans le souci de réduire le décalage entre perception d’un revenu et paiement des cotisations, l’article 29 de la LFSS pour 2014 a généralisé la possibilité pour les travailleurs indépendants non agricoles de procéder à la déclaration anticipée de leurs revenus. Entré en vigueur au 1er janvier 2015, ce dispositif permet d’ajuster les cotisations appelées sur le dernier revenu connu dès sa déclaration, et d’anticiper d’environ six mois la date de régularisation.
+- Depuis 2012 il est possible pour un travailleur indépendant de demander, une fois par an, la prise en compte d’un revenu estimé afin de déterminer l’assiette sociale servant à calculer ses cotisations et contributions de sécurité sociale, à la place du revenu de l’avant dernière année. Cette mesure de simplification est utilisée par environ 160 000 cotisants en moyenne tous les ans.
+- Dans le souci de réduire le décalage entre perception d’un revenu et paiement des cotisations, l’article 29 de la LFSS pour 2014 a généralisé la possibilité pour les travailleurs indépendants non agricoles de procéder à la déclaration anticipée de leurs revenus. Entré en vigueur au 1er janvier 2015, ce dispositif permet d’ajuster les cotisations appelées sur le dernier revenu connu dès sa déclaration, et d’anticiper d’environ six mois la date de régularisation.
 
 Cette mesure permet à l’ensemble des cotisants travailleurs indépendants de voir le montant de leurs prélèvements sociaux calculés au plus près des revenus effectivement perçus. L’impact en termes de trésorerie pour cette population, dont les revenus d’activité peuvent en outre varier notablement, est particulièrement important. Ce dispositif a occasionné 945,7 M€ de remboursements anticipés aux cotisants en 2017.
 
@@ -4115,7 +4116,7 @@ Le dispositif expérimental conçu par l’ACOSS sera ainsi encore plus souple q
 
 #### a) Mesure proposée
 
-#### • Modalités de détermination de l’assiette fiscale et sociale des travailleurs indépendants
+- Modalités de détermination de l’assiette fiscale et sociale des travailleurs indépendants
 
 La mesure proposée vise à clarifier les modalités de calcul des cotisations sociales des travailleurs indépendants afin d’éviter des disparités dans les méthodes de calcul. Elle procède ainsi à une réécriture du texte de l’article L. 131-6 du code de la sécurité sociale relatif à l’assiette des cotisations des travailleurs indépendants afin de prévoir que les cotisations sociales devant être déduites pour établir cette même assiette correspondent bien à celles calculées en application de ce même article, et non aux cotisations déduites en application de l’article 154 bis du CGI alors que ce dernier article fait lui-même référence aux cotisations dues en application de l’article L. 131-6.
 
@@ -4131,7 +4132,7 @@ Premier ministre, qui permettra de reconstituer le revenu net des travailleurs i
 
 A terme, le calcul des cotisations et contributions sociales pourrait être intégralement réalisé à partir du revenu établi avant déduction des cotisations sociales, ce qui dispenserait totalement du calcul circulaire complexe actuel.
 
-#### • Prolongation de la durée de l’expérimentation sur la modulation des acomptes de cotisations sociales en 2019 des travailleurs indépendants
+- Prolongation de la durée de l’expérimentation sur la modulation des acomptes de cotisations sociales en 2019 des travailleurs indépendants
 
 Enfin, il est prévu de permettre aux travailleurs indépendants qui seront volontaires dans le cadre de cette expérimentation de continuer à bénéficier après le mois de juin 2019 et jusqu’à la fin de l’année d’une modulation de leurs cotisations provisionnelles en fonction de leur activité. Cette modulation interviendra à l’initiative du travailleur indépendant sans contrainte supplémentaire ni interruption du téléservice qui sera mis à leur disposition pour déclarer leur revenu mensuel ou trimestriel et payer leur cotisations sociales.
 
@@ -4236,11 +4237,11 @@ Ces mesures sont construites pour avoir un effet nul ou marginal sur les prélè
 
 Sans objet
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet
 
@@ -4326,7 +4327,7 @@ articles L. 131-6-1, L. 131-6-2 et L. 613-7, ainsi que par leurs dispositions r�
 
 ### 1. Présentation du problème à résoudre et nécessité de l’intervention du législateur
 
-#### • Modulation de l’annulation des réductions et exonérations :
+- Modulation de l’annulation des réductions et exonérations :
 
 Dans sa rédaction initiale issue de la loi du 19 décembre 2005 de financement de la Sécurité sociale pour 2006, l’annulation était plafonnée à un montant fixé par décret. L’article D. 133-3 du CSS fixait ce montant à 45 000 €. Ce plafonnement a été supprimé par la LFSS du 21 décembre 2011 (article 126), afin que « la sanction soit vraiment dissuasive ».
 
@@ -4342,7 +4343,7 @@ La mesure proposée en matière de travail dissimulé vise ainsi à instaurer un
 
 Cette proposition s’inscrit, dans un registre certes distinct puisque reposant sur des situations qui relèvent de la qualification de travail dissimulé, dans la poursuite de la logique établie par le législateur dans la loi de financement pour 2016 au titre de la protection sociale complémentaire et de la négociation annuelle obligatoire. En effet, dans le premier cas, lorsque le manquement ne révèle pas de situation de méconnaissance d’une particulière gravité, un calcul plus favorable est appliqué, et  dans le second cas, le montant de la pénalité est désormais fixé par la DIRECCTE et emporte une possibilité de modulation dans l’annulation du bénéfice des allègements généraux.
 
-#### • Réduction des majorations de redressement en cas de paiement immédiat des sommes dues suite à contrôle de travail dissimulé :
+- Réduction des majorations de redressement en cas de paiement immédiat des sommes dues suite à contrôle de travail dissimulé :
 
 La lutte contre le travail dissimulé a pour finalité de :
 
@@ -4384,7 +4385,7 @@ Par ailleurs, elle vise à mieux adapter le cadre applicable en différenciant l
 
 #### a) Mesure proposée
 
-#### • Proportionner l’annulation des réductions et exonérations à la gravité des faits :
+- Proportionner l’annulation des réductions et exonérations à la gravité des faits :
 
 Il est proposé de moduler le montant de la sanction financière prononcée à l’encontre de l’employeur, proportionnellement à la gravité du manquement. A titre d’exemple, en cas de minoration d’heures déclarées, le montant des réductions et exonérations de cotisations et contributions sociales annulées n’est pas corrélé avec le montant du redressement opéré. Cela peut ainsi conduire à remettre en question, la pérennité de l’employeur concernée et mettre en péril le recouvrement des sommes redressées. De même, dans un contexte d’imbrication croissant entre les statuts de travailleur indépendant et de salarié,  la sanction mérite également d’être modulée en cas de requalification d’une prestation de services en contrat de travail, dès lors qu’il ne s’agit pas d’une pratique généralisée du donneur d’ordre cherchant à contourner les obligations de l’employeur. Les assurés sociaux connaissent ainsi au cours de leur parcours professionnel des périodes d’affiliation alternées, voire imbriquées, entre régime général et régime social des indépendants. Chaque année, environ 400 000 nouveaux travailleurs indépendants sont affiliés au RSI dont 80% viennent du régime général. Et chaque année, environ 400 000 travailleurs indépendants sont radiés et retournent au régime général. La disparition du RSI au profit d’un recouvrement des cotisations par les URSSAF légitime une approche cohérente du paiement des cotisations :même en cas de requalification, dans le cas où le prestataire est régulièrement affilié et paye, au titre de son activité non salariée, ses cotisations, la modulation des sanctions mérite d’être appliquée à la personne contrôlée puisque l’évitement des cotisations n’est pas l’effet recherché par le donneur d’ordre et son prestataire..
 
@@ -4410,7 +4411,7 @@ De même si la structure emploie 600 salariés pour une rémunération de 15,1 M
 
 Avec les dispositions présentées l’employeur se voit notifier un redressement de : 1 430 €, des majorations pour travail dissimulé de 360 € mais la remise en cause ne sera que de 670 €.
 
-#### • Rendre plus incitatives les majorations applicables en cas de constat de travail dissimulé :
+- Rendre plus incitatives les majorations applicables en cas de constat de travail dissimulé :
 
 Par ailleurs, afin de renfocer le recouvrement des montants notifiés dans le cadre de la lutte contre la fraude, le second volet de la mesure proposée a pour objectif d’inciter la personne contrôlée dans le cadre de la lutte contre le travail dissimulé à s’acquitter volontairement du montant du redressement. En contrepartie, elle pourra bénéficier, sous conditions, d’une réduction de la majoration de redressement prononcée . Cette proposition est complémentaire au décret du 9 mars 2018 qui introduit la modulation à la baisse des intérêts de retard dus par les cotisants (de 0,2 à 0,1%) lorsqu’ils s’acquittent sans délai des montants redressés.
 
@@ -4470,7 +4471,7 @@ La notion de constatation de travail dissimulé auprès de la même personne mor
 
 L’utilisation des données individuelles de la DSN permettra d’assurer, dans la pluplart des cas, un suivi non seulement de la réitération de la personne morale contrôlée, mais aussi d’un même dirigeant au sein de personnes morales différentes lorsqu’il est rémunéré. Autre proposition : mais aussi d’un même dirigeant rémunéré, simultanément ou successivement, par des personnes morales différentes.
 
-#### • Harmoniser le périmètre des textes relatifs aux cotisations et contributions entrant dans le champ des allègements généraux et de leur remise en cause en cas de travail dissimulé :
+- Harmoniser le périmètre des textes relatifs aux cotisations et contributions entrant dans le champ des allègements généraux et de leur remise en cause en cas de travail dissimulé :
 
 L’article 9 de loi de financement de la sécurité sociale pour 2018 a élargi le champ des cotisations et contributions entrant dans le périmètre des exonérations en précisant la liste des cotisations et contributions éligibles au sein de l’article L. 241-13 du CSS. Le périmètre des cotisations et contributions pouvant être remises en cause, tel que défini par l’article L. 133-4-2 du code précité, n’ayant pas été modifié, en cas de constat de travail dissimulé à partir du 1er janvier 2019, les auteurs de l’infraction pourraient continuer à bénéficier des exonérations sur une partie des cotisations et contributions exonérées (CSA, FNAL, assurance chômage et cotisations AGIRC-ARRCO) tout en se voyant notifier une remise en cause des cotisations et contributions de sécurité sociale. Cette distorsion n’a pas de sens dans le cadre de la lutte contre la fraude. Elle obligerait aussi à de complexes calculs d’annulation pour la remise en cause partielle du bénéfice de l’exonération. Il convient donc de prévenir la survenue de cette situation. Par souci de cohérence et d’efficacité en matière de lutte contre la fraude, il est proposé d’étendre la remise en cause des exonérations, dans le cadre de redressements opérés après constat de travail dissimulé, aux cotisations dues hors champ de la Sécurité sociale stricto sensu, dont la contribution solidarité autonomie (CSA), la contribution au fonds national pour l’aide au logement (FNAL), les contributions d’assurance chômage et les cotisaitons à l’AGIRC-ARRCO. Cette extension serait applicable aux exonérations applicables au titre des périodes d’activité courant à compter du 1er janvier 2019.
 
@@ -4490,13 +4491,13 @@ Cette proposition si elle facilite l’approche aux organismes de contrôle par 
 
 ### 3. Justification de la place en loi de financement de la sécurité sociale
 
-#### • Modulation de l’annulation des réductions et exonérations :
+- Modulation de l’annulation des réductions et exonérations :
 
 La mesure proposée fait évoluer les dispositions de réduction et exonération de cotisations et contributions sociales en modifiant l’article L. 133-4-2 du code de la sécurité sociale concernant l’annulation du bénéfice de ces mesures par l’auteur d’une infraction de travail dissimulée.
 
 Cette mesure relève à ce titre des dispositions du 3° du B du V de l’article LO. 111-3 du code de la sécurité sociale.
 
-#### • Réduction des majorations de redressement en cas de LCTI :
+- Réduction des majorations de redressement en cas de LCTI :
 
 Il s’agit de permettre aux organismes de recouvrement de proposer une réduction partielle des sommes chiffrées (ayant la nature de majorations de redressement) dans le cadre du constat d’une infraction de travail dissimulé afin d’améliorer le  recouvrement des cotisations et contributions de sécurité sociale permettant de financer le système de protection sociale. Ces dispositions relèvement à ce titre du champ des LFSS en vertu du 3° du B du V de l’article LO. 111-3 du code de la sécurité sociale.
 
@@ -4551,7 +4552,7 @@ c) Application de la mesure envisagée dans les collectivités d’outre mer
 
 ### 1. Impact financier global
 
-#### • Sur le volet modulation de l’annulation des réductions et exonérations :
+- Sur le volet modulation de l’annulation des réductions et exonérations :
 
 En 2015, 2 315 annulations ont été opérées représentant un montant de 27,8 M€. Il s’agit toutefois des montants notifiés et non des montants recouvrés.
 
@@ -4559,7 +4560,7 @@ En 2017, les Urssaf ont procédé à l’annulation d’exonérations de cotisat
 
 Cette évolution atteste d’actions de contrôle orientées sur des employeurs et/ou individus connus des fichiers de la branche, en situation d’absence partielle de déclaration de salarié/d’activité et de facto bénéficiant d’allègement de charges sociales.
 
-#### • Sur le volet incitation au paiement des redressements :
+- Sur le volet incitation au paiement des redressements :
 
 Au terme de l’exercice 2015, les majorations complémentaires de redressement de 25% (au nombre de 3 935) s’élevaient à 71,7 M€. Il est à noter que cette sanction financière était mise en œuvre pour la première année sur l’intégralité de l’exercice civil. Ces sanctions financières totalisaient  plus de 16% des montants redressés au titre de la lutte contre le travail dissimulé.
 
@@ -4591,11 +4592,11 @@ Néanmoins, son application en l’état conduit parfois à remettre en cause la
 
 L’application effective de la sanction permet de lutter efficacement contre la fraude et le travail dissimulé,  empêchant la concurrence déloyale entre les employeurs et le maintien d’emplois pérennes. La rationalisation des sanctions s’inscrit dans la logique de l’adaptation de la sanction au cas sanctionné.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet
 
@@ -4792,7 +4793,7 @@ La LFSS pour 2018 a prévu un transfert des éléments comptables bilanciels (cr
 
 #### a) Mesure proposée
 
-#### • Étendre de manière optionnelle à l’ensemble des régimes obligatoires de sécurité sociale et à la CNSA le champ de gestion de trésorerie de l’ACOSS
+- Étendre de manière optionnelle à l’ensemble des régimes obligatoires de sécurité sociale et à la CNSA le champ de gestion de trésorerie de l’ACOSS
 
 La dernière décennie a consacré l’ACOSS comme prêteur de référence au sein de la sphère sociale. Les modalités de financement des besoins de court terme de différents régimes et fonds de la sphère sociale pourraient être aménagées pour qu’elles soient gérées par l’ACOSS. Compte tenu des compétences qu’elle a développées, la négociation bancaire et le financement des besoins de trésorerie sociale seront ainsi optimisés. De même, les placements des excédents ponctuels de trésorerie seront parfaitement sécurisés.
 
@@ -4800,7 +4801,7 @@ Aussi, il est proposé de compléter cette offre de services aux régimes obliga
 
 La mesure permettrait également à Caisse nationale de solidarité pour l’autonomie (CNSA) d’opter pour un financement de ses besoins de trésorerie par l’ACOSS en lieu et place d’une offre bancaire (besoin moyen prévisionnel de 100 M€ sur le second semestre 2019). Il convient pour ce faire d’autoriser explicitement la CNSA à emprunter pour couvrir les besoins des sections I à III (correspondant au financement des établissements médico-sociaux, au service de l’APA et de la PCH).
 
-#### • Permettre, sous conditions, à l’ACOSS d’accorder des avances de trésorerie au profit d’organismes tiers pour lesquels elle effectue déjà une mission de recouvrement
+- Permettre, sous conditions, à l’ACOSS d’accorder des avances de trésorerie au profit d’organismes tiers pour lesquels elle effectue déjà une mission de recouvrement
 
 Au-delà des régimes obligatoires de base de sécurité sociale, il s’agit de prévoir la possibilité pour l’ACOSS d’accorder des avances de trésorerie au profit d’organismes pour lesquels elle recouvre des cotisations ou contributions sociales lorsque ces avances visent à couvrir des besoins ponctuels liés à la mise en place ou à l’évolution des conditions de ce recouvrement délégué ou à tenir compte de l’impact sur la trésorerie de la branche de l’exercice de ces activités compte tenu des modaités choisies de reversement des sommes en cause. Cette disposition peut s’entendre comme une avance sur recettes.
 
@@ -4810,7 +4811,7 @@ La mesure doit toutefois être accompagnée de plusieurs garanties, afin que cet
 
 L’encours d’avances accordé à un organisme serait alors fixé après négociation entre l’ACOSS et l’organisme concerné dans une convention ad hoc approuvée par les ministères de tutelle de l’agence centrale. La trésorerie de l’agence aurait alors la responsabilité de déterminer les montants disponibles pour prêter sans que cela ne puisse mettre en difficulté la trésorerie du régime général qui reste prioritaire, et dans tous les cas en respectant une marge suffisante par rapport au plafond d’emprunt.
 
-#### • Assouplir la possibilité d’élargir le champ du recouvrement par l’ACOSS
+- Assouplir la possibilité d’élargir le champ du recouvrement par l’ACOSS
 
 Il est enfin proposé de prévoir dans les missions générales de l’ACOSS une disposition autorisant, dans certaines conditions, le pouvoir réglementaire à élargir le champ du recouvrement de l’ACOSS aux cotisations sociales dues au titre d’un régime obligatoire visé au code de la sécurité sociale dans les cas où cela permettrait une gestion plus efficiente.
 
@@ -4828,7 +4829,7 @@ L’objectif est d’offrir aux employeurs du secteur maritime un guichet unique
 
 La date d’effet serait le 1er janvier 2020 concomitamment à l’entrée en vigueur de la DSN, comme prévu dans la convention d’objectif et de gestion de l’Enim. Les modalités de mise en œuvre de la poursuite du transfert seront réalisées par décret.
 
-#### • Rénover les conditions d’exercice des activités comptables et financières
+- Rénover les conditions d’exercice des activités comptables et financières
 
 Compte tenu des forts enjeux portant sur le pilotage des finances publiques et l’efficience du contrôle interne, il convient d’ancrer les objectifs et responsabilités relevant de l’ordonnateur ou de l’agent comptable, dans la recherche de performance et d’efficacité dans le pilotage des opérations qu’il s’agisse notamment de la qualité de la gestion des organismes ou de suivi des comptes.
 
@@ -4840,7 +4841,7 @@ Pour ce qui concerne le contrôle interne, il est proposé de développer une d�
 
 L’intitulé d’un poste doit donner du sens à la fonction, et permettre d’identifier le périmètre des activités inhérentes à celle-ci. Spécifique à la sphère publique, et inscrit dans la loi, le titre d’agent comptable ne représente pas correctement la réalité de la fonction. Afin de la rendre plus lisible au regard de la réalité de la fonction exercée, il est proposé de remplacer la dénomination d’agent comptable par celle de directeur comptable et financier.
 
-#### • Sécuriser la période transitoire de suppression du régime social des indépendants
+- Sécuriser la période transitoire de suppression du régime social des indépendants
 
 La loi sera modifiée afin de prévoir un transfert au 1er janvier 2019 au CSPTI des actifs et passifs attachés aux régimes complémentaires vieillesse et invalidité-décès des travailleurs indépendants.
 
@@ -4935,7 +4936,7 @@ Sans objet.
 
 Sans objet.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet.
 
@@ -4943,7 +4944,7 @@ Sans objet.
 <!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 <!-- pied-page: 150 • PLFSS 2019 - Annexe 9 -->
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -5262,7 +5263,7 @@ VII.- Pour l'application du présent article, la caisse de sécurité sociale de
 
 ### 1. Présentation du problème à résoudre et nécessité de l’intervention du législateur
 
-#### • L’effet en année pleine de la suppression des cotisations salariales d’assurances chômage et le renforcement des allègements généraux décidés en LFSS pour 2018 conduisent à de nouvelles pertes de recettes pour la sécurité sociale ainsi que pour l’UNEDIC et l’AGIRC-ARRCO
+- L’effet en année pleine de la suppression des cotisations salariales d’assurances chômage et le renforcement des allègements généraux décidés en LFSS pour 2018 conduisent à de nouvelles pertes de recettes pour la sécurité sociale ainsi que pour l’UNEDIC et l’AGIRC-ARRCO
 
 D’une part, l’article 8 de la LFSS pour 2018 a supprimé la cotisation salariale d’assurance maladie et réduit en deux temps la cotisation salariale chômage (exonération partielle de 1,45 point au 1er janvier puis totale, soit de 2,4 points, au 1er octobre) en contrepartie de la hausse de la CSG de 1,7 point. Le mécanisme de compensation mis en place en 2018, via l’ACOSS, qui a reçu en contrepartie une fraction de TVA (à hauteur de 9,4 Md€), présentait un caractère provisoire, ce qui appelle à la mise en place d’un mode de compensation plus pérenne. Par ailleurs, en 2019, du fait de l’effet année pleine de la baisse de cotisations sociales d’assurance chômage, l’UNEDIC fera face à une perte de recettes supplémentaire de 4,1 Md€. Au total et pour 2019, c’est un montant de 14,0 Md€ de pertes de recettes que connaîtra l’UNEDIC.
 
@@ -5282,7 +5283,7 @@ D’autre part l’article 9 de la LFSS pour 2018 a prévu de nouveaux allègeme
 
 Ces pertes de recettes donnent lieu à une compensation financière par l’Etat, au moyen de l’affectation d’une fraction du produit de la taxe sur la valeur ajoutée. Cette compensation est prévue à l’article 36 du projet de loi de finances pour 2019, globalement pour l’ensemble de la sphère sociale, à l’exception de la fraction ayant vocation à compenser le coût pour l’assurance retraite complémentaire, et nécessite des réaffectations de recettes ou des transferts financiers entre branches des régimes de base, régimes complémentaires et assurance chômage.
 
-#### • L’extension des allègements généraux conduit à ajuster les mécanismes d’exonérations spécifiques, avec un impact sur les transferts financiers entre l’Etat et la sécurité sociale
+- L’extension des allègements généraux conduit à ajuster les mécanismes d’exonérations spécifiques, avec un impact sur les transferts financiers entre l’Etat et la sécurité sociale
 
 La conséquence du renforcement des allègements généraux mise en œuvre dès le début du quinquennat par le Gouvernement est de modifier l’intérêt relatif pour les cotisants de certains dispositifs sectoriels d’exonérations. L’article 8 procède à la refonte de ces mécanismes dont un certain nombre est compensé à la sécurité sociale par l’Etat. Il est ainsi prévu une suppression de certains dispositifs au profit d’une bascule aux allègements généraux, s’agissant notamment :
 
@@ -5314,7 +5315,7 @@ Enfin, le coût de la bascule vers les allègements généraux renforcés des po
 
 La compensation de ces pertes de recette en projet de loi de finances se fait mécaniquement au profit de la branche maladie, affectataire de la fraction du produit de TVA, ce qui nécessite des réaffectations de recettes en projet de loi de financement de la sécurité sociale.
 
-#### • Les conséquences du rapport du Gouvernement sur les relations financières entre l’Etat et la sécurité sociale
+- Les conséquences du rapport du Gouvernement sur les relations financières entre l’Etat et la sécurité sociale
 
 Si le principe de compensation demeure à ce stade inscrit dans les textes, et est appliqué pour ce qui concerne la bascule entre le CICE et les allègements généraux renforcés (cf. supra), décidée en LFSS pour 2018, les conclusions du rapport remis au Parlement en application de l’article 27 de la loi de programmation des finances publiques 2018-2022 et relatif à la rénovation des relations financières entre l’Etat et la sécurité sociale conduisent à envisager une évolution des pratiques concernant les transferts financiers entre l’Etat et la sécurité sociale. Compte tenu du retour à l’équilibre des comptes sociaux et alors que le budget de l’Etat enregistre encore des déficits significatifs, il est prévu que les nouvelles pertes de recettes de la sécurité sociale ne donnent plus lieu par principe à une compensation systématique. Aussi, les pertes de recettes suivantes aussi les mesures suivantes ne donneront pas lieu à compensation en 2019 :
 
@@ -5340,11 +5341,11 @@ Enfin, il est préconisé de rationaliser les recettes fiscales de la sécurité
 <!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 <!-- pied-page: PLFSS 2019 - Annexe 9 • 163 -->
 
-#### • Un financement du FIR par la CNSA trop rigide
+#### Un financement du FIR par la CNSA trop rigide
 
 La Caisse nationale de solidarité pour l’autonomie peut financer des actions relatives au secteur médico-social pilotées par les agences régionales  de santé. Cette faculté est aujourd’hui limitée à la section 1 du budget de la CNSA  pour le financement des groupes d’entraide mutuelle et à la méthode d’action pour l’intégration des services d’aide et de soins dans le champ de l’autonomie au titre des articles L. 1432-6 du code de la santé publique et L. 14-10-5 du code de l’action sociale et des familles. Les financements issus des autres sections du budget de la CNSA ne peuvent être portés le FIR, ce qui constitue une source de complexité pour les agences régionales de santé.
 
-#### • Un besoin de financement complémentaire de l’aide à domicile
+#### Un besoin de financement complémentaire de l’aide à domicile
 
 Les acteurs de l’aide à domicile (opérateurs et conseils départementaux) sont en attente d’évolutions substantielles permettant de consolider et de piloter le secteur de l’aide à domicile, qui rencontre des difficultés économiques structurelles et doit se moderniser pour faire face aux besoins et attentes des personnes âgées et des personnes en situation de handicap. Dans le contexte de la priorité donnée au soutien à domicile et de transformation de l’offre, les services d’aide et d’accompagnement à domicile (SAAD) sont appelés à voir leur rôle renforcé dans la construction et la mise en œuvre des réponses auprès des publics fragiles.
 
@@ -5352,7 +5353,7 @@ Les acteurs de l’aide à domicile (opérateurs et conseils départementaux) so
 
 #### a) Mesure proposée
 
-#### • La réaffectation et la simplification des prélèvements sociaux sur les revenus du capital
+- La réaffectation et la simplification des prélèvements sociaux sur les revenus du capital
 
 Comme première étape de la rationalisation des recettes fiscales de la sécurité sociale, il est proposé de réaffecter à l’Etat les prélèvements sociaux sur les revenus du capital, à l’exception de la CRDS qui doit demeurer affectée à la Caisse d’amortissement de la dette sociale et de la CSG qui demeure indivisiblement affectée à la sécurité sociale. Les prélèvements concernés sont :
 
@@ -5368,7 +5369,7 @@ En contrepartie de ces réaffectations, l’article opère un transfert d’une 
 
 La poursuite des travaux de rationalisation des recettes devrait être opérée dans les prochaines loi financières. En effet, un accroissement de la fraction de TVA au dela de ce qui est prévu en 2018 aurait pour conséquence d’en faire une recette qui abonderait l’ensemble des branches et régimes, et nécessite que la fraction de TVA affectée à la sécurité sociale puisse être répartie entre branche et organismes par la LFSS, ce qui demeure juridiquement très fragile dans le cadre organique actuel.
 
-#### • La compensation pérenne de la suppression des cotisations salariales d’assurance chômage par l’affectation d’une fraction de CSG
+- La compensation pérenne de la suppression des cotisations salariales d’assurance chômage par l’affectation d’une fraction de CSG
 
 L’exonération totale de cotisations salariales d’assurance chômage a vocation à être compensée par un mécanisme plus lisible que la prise en charge par l’ACOSS, mise en place de façon transitoire par la LFSS pour 2018. La loi pour la liberté de choisir son avenir professionnel a en effet procédé à une réforme plus large du financement de l’assurance-chômage, qui a conduit à supprimer intégralement les cotisations salariales d’assurance chômage en contrepartie de l’affectation au régime d’assurance chômage d’impositions de toute nature1. Puisque la baisse de cotisations salariales a été opérée en contrepartie de la hausse de la CSG dans le cadre de la mesure de soutien au pouvoir d’achat des actifs de la LFSS pour 2018, il est cohérent d’affecter cette recette au financement de l’assurance chômage, d’autant plus que la CSG est une ressource dynamique, adaptée à la couverture de dépenses de prestations sociales. L’UNEDIC bénéficiera donc d’une fraction de 1,45 point de CSG activité, compensant intégralement les pertes de recettes liées à la suppression des cotisations d’assurance chômage, évaluées à 13,9 Md€.
 
@@ -5378,11 +5379,11 @@ L’exonération totale de cotisations salariales d’assurance chômage a vocat
 <!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 <!-- pied-page: 164 • PLFSS 2019 - Annexe 9 -->
 
-#### • Le transfert de recettes à la Caisse d’amortissement de la dette sociale
+- Le transfert de recettes à la Caisse d’amortissement de la dette sociale
 
 Une fraction supplémentaire de CSG « toutes assiettes » est transférée à la CADES au titre du financement de la reprise de dette présentée à l’article 20 du présent projet de loi. L’impact d’un tel transfert pèse sur la branche maladie, la branche famille et le Fonds de solidarité vieillesse (assiette « capital »). Cet impact est réparti à la hauteur de la capacité contributive des branches encore endettées (maladie et famille) sur les exercices ultérieurs.
 
-#### • La neutralisation des effets différenciés entre branches de la compensation et des transferts entre l’Etat et la sécurité sociale
+- La neutralisation des effets différenciés entre branches de la compensation et des transferts entre l’Etat et la sécurité sociale
 
 La compensation du renforcement des allègements généraux de cotisations patronales et des pertes de recettes qui en découlent conduisent à instaurer de nouveaux circuits de financements entre les différentes acteurs concernés :
 
@@ -5427,17 +5428,17 @@ Décomposition de la fraction de TVA affectée à la sécurité sociale (source 
 <!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 <!-- pied-page: PLFSS 2019 - Annexe 9 • 165 -->
 
-#### • La compensation des pertes de recettes de la branche vieillesse
+- La compensation des pertes de recettes de la branche vieillesse
 
 L’article procède à la compensation des pertes de recettes de la branche vieillesse, afin d’une part de garantir son équilibre financier et d’autre part de respecter son caractère contributif, dans la perspective de la réforme systémique des retraites annoncée par le Président de la République. Cette compensation est opérée par un transfert d’une fraction du produit de la taxe sur les salaires actuellement affecté à la branche famille.
 
 L’article procède également au transfert d’une recette compensatoire au régime complémentaire obligatoire agricole au titre de la suppression de la taxe sur les farines. Les clés de répartition des droits de consommation sur les alcools seront ainsi modifiée pour faire peser le coût de cette mesure sur le régime de base, et la branche maladie qui est intégrée au régime général.
 
-#### • Etendre les capacités d’intervention du FIR dans le secteur médico-social
+- Etendre les capacités d’intervention du FIR dans le secteur médico-social
 
 La mesure proposée consiste à modifier l’article L. 14-10-5 du code de l’action sociale et des familles pour élargir le périmètre du financement du FIR par la Caisse nationale de solidarité pour l’autonomie au-delà de la seule section I au titre d’actions relevant du secteur médico-social et convergentes avec les missions du FIR : sections IV (promotion des actions innovantes, à la formation des aidants familiaux, et au renforcement de la professionnalisation des métiers de service exercés auprès des personnes âgées et des personnes handicapées) et V (financement des autres dépenses en faveur des personnes handicapées et des personnes âgées) .
 
-#### • Financement exceptionnel des services d’aide à la personne
+#### Financement exceptionnel des services d’aide à la personne
 
 Il est prévu la mise à disposition d’une enveloppe financière de 50 M€ financée par la CNSA afin d’accompagner les travaux des conseils départementaux pour faire évoluer l’allocation de ressources des SAAD, annoncés lors du Comité de pilotage national de refondation de l’aide à domicile du 27 septembre 2017. Ils poursuivent l’objectif d’assurer l’accessibilité financière et géographique du service, de permettre une plus grande équité de traitement pour les usagers, de rendre plus lisible l’offre, d’assurer une meilleure transparence tarifaire et de mieux maîtriser les restes à charge pour les usagers. Les travaux engagés portent également sur les stratégies et pratiques des conseils départementaux, la modernisation de leurs outils de pilotage et le renforcement des outils de gestion pour les services. Ces travaux visent à définir une architecture de financement rénovée. En outre, ces nouvelles modalités de financement doivent permettre aux conseils départementaux de financer des engagements spécifiques de certains SAAD pour garantir l’accessibilité financière et géographique des services à tous les usagers.
 
@@ -5525,11 +5526,11 @@ Néant
 
 #### b) impacts sociaux
 
-#### • impact sur les jeunes
+- impact sur les jeunes
 
 Néant
 
-#### • impact sur les personnes en situation de handicap
+- impact sur les personnes en situation de handicap
 
 Néant
 
@@ -6193,11 +6194,11 @@ La mesure présente un intérêt évident du point de vue des finances publiques
 
 #### b) impacts sociaux
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet
 
@@ -6481,11 +6482,11 @@ De manière indirecte l’incitation à la qualité des soins peut inciter les o
 
 Sans objet
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet
 
@@ -6675,11 +6676,11 @@ Les impacts seront limités si les établissements transforment leurs pratiques 
 
 Améliore l'égalité d'accès à des soins de qualité pour les patients au travers de pratiques mieux codifiées et de parcours mieux encadrés. Cette mesure permet par ailleurs de donner de la visibilité aux patients sur le coût de leur prise en charge et leur éventuel reste à charge sur les soins.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet
 
@@ -6817,7 +6818,7 @@ Enfin, la mesure proposée doit permettre de lever les différents freins identi
 
 #### a) Mesure proposée
 
-#### • Permettre la pleine application de l’article 51 de la LFSS 2018
+- Permettre la pleine application de l’article 51 de la LFSS 2018
 
 La mesure proposée vise tout d’abord à permettre une application pleine et entière de l’article 51 de la LFSS pour 2018 en simplifiant les démarches pour les porteurs de projets et en levant les freins éventuels identifiés pour la mise en œuvre des différentes expérimentations.
 
@@ -6835,7 +6836,7 @@ Afin de simplifier ces démarches et de favoriser le développement de tels proj
 
 Le processus d’articulation sera précisé au niveau règlementaire. Il est envisagé que le comité technique saisisse, pour les protocoles de coopération, la HAS qui aura un délai de 6 mois pour se prononcer et transmettre son avis au Comité technique. Celui-ci dispose du même délai pour examiner le projet et rendre son avis. Cet avis intègre les coûts induits par la coopération entre professionnels dans le financement général de l’expérimentation. Ce délai de 6 mois permet d’être cohérent avec le délai introduit en LFSS 2018 pour l’examen des protocoles de coopération sur certaines thématiques prioritaires.
 
-#### • Lever les freins éventuels identifiés pour la mise en œuvre des différentes expérimentations.
+- Lever les freins éventuels identifiés pour la mise en œuvre des différentes expérimentations.
 
 Le premier frein concerne le statut de la SISA (société interprofessionnelle de soins ambulatoires) qui constitue la seule structure juridique permettant de rémunérer les exercices coordonnés en ville par les professionnels constitués en maison de santé pluri professionnelle (MSP). A l’heure actuelle, il n’est possible de rémunérer des professionnels exerçant en équipe, via la SISA, uniquement pour des  activités de coordination thérapeutiques, de coopération entre professionnels ou d’éducation thérapeutique.
 
@@ -6849,23 +6850,23 @@ Ces missions nouvelles des SISA engendreront des dépenses nouvelles pour l’as
 
 Par ailleurs, dans le cadre de l’expérimentation de nouveaux modes de rémunération des professionnels (forfait substitutif, intéressement, rémunération collective), le groupement de coopération sanitaire de moyens (GCS) apparaît comme un des vecteurs juridiques potentiels. En effet, en sa qualité de groupement de différents acteurs du système de santé, (centres hospitaliers, professionnels de santé libéraux, maisons de santé,…) il est une personne morale susceptible d’assurer des prises en charge partagées et coordonnées et de percevoir les rémunérations correspondantes mises en place dans le cadre de l’article 51 (IPEP). Parmi les candidatures remontées dans le cadre de l’appel à manifestation d’intérêt relatif à l’expérimentation d’une incitation à une prise en charge partagée (IPEP), prenant la forme d’un intéressement collectif à la maîtrise des dépenses et la qualité des soins, publié également en mai, de nombreux GCS déjà constitués ou en cours de constitution se sont portés candidats. Néanmoins, il n’est pas possible aux GCS, d’assurer une fonction de répartition de rémunération en continue de ses membres. Cela n’est pas non plus souhaitable car trop éloigné de son objet et de celui de ses membres. En revanche, la distribution à ses membres de la rémunération qu’il pourrait percevoir, via le résultat de son exercice budgétaire constitue une modalité plus opérationnelle. A ce jour, l’impossibilité de distribution des bénéfices entre les membres (corollaire du caractère non lucratif du GCS – dernier alinéa article L. 6133-1 du code de la santé publique) neutralise toute possibilité de rémunération collective. Il est donc proposé de prévoir une dérogation au dernier alinéa de l’article L. 6133-1 du code de la santé publique pour permettre la redistribution d’une rémunération (intéressement collectif) aux membres d’un GCS intégrés dans une expérimentation de prise en charge coordonnée.
 
-#### • Amplifier la portée de l’article 51 de la LFSS 2018 pour accélérer la transformation des organisations et améliorer l’accès aux soins
+- Amplifier la portée de l’article 51 de la LFSS 2018 pour accélérer la transformation des organisations et améliorer l’accès aux soins
 
 Dans le cadre de la stratégie de transformation du système de santé, la mesure proposée vise également à amplifier la portée du dispositif pour permettre aux acteurs qui le souhaitent de s’engager plus franchement et plus vite dans la transformation de leurs organisations, notamment s’agissant des établissements de santé.
 
 Dans le cadre des réflexions engagées sur les différents chantiers de la stratégie de transformation du système de santé et du chantier, associé, de réforme des autorisations, trois problématiques sont apparues comme prioritaires :
 
-#### • Ouvrir la possibilité d’expérimenter de nouvelles organisations hospitalières dérogeant aux conditions techniques de fonctionnement (CTF).
+- Ouvrir la possibilité d’expérimenter de nouvelles organisations hospitalières dérogeant aux conditions techniques de fonctionnement (CTF).
 
 Il s’agirait de tester des organisations plus souples répondant à une spécificité territoriale forte ou de proposer des modalités de prises en charge innovantes tenant compte de nouvelles techniques, thérapeutiques, process, équipements dès lors qu’elles sont susceptibles de constituer un frein avéré à l’atteinte des objectifs fixés par l’article 51 de la LFSS 2018.
 
 Cette mesure pourrait s’inscrire comme une première démarche permettant de tester en vie réelle une modernisation des CTF au service d’organisations plus efficientes, plus adaptées aux évolutions actuelles des prises en charge. La garantie de qualité et de sécurité des soins sera assurée par le recueil d’un avis obligatoire de la HAS sur tout projet d’expérimentation prévoyant une telle dérogation. La mise en œuvre de ces dérogations entrera donc dans le champ des dérogations nécessitant un avis conforme de la HAS.
 
-#### • Permettre aux agences régionales de santé d’adapter les autorisations de mise en service de véhicules sanitaires affectés aux transports terrestres aux besoins des établissements de santé.
+- Permettre aux agences régionales de santé d’adapter les autorisations de mise en service de véhicules sanitaires affectés aux transports terrestres aux besoins des établissements de santé.
 
 Le transport de patient est, dans certains cas, pris en charge par les établissements de santé. Sont notamment visés les transports de patients hospitalisés entre deux établissements. Pour la prise en charge de cette dépense, les établissements peuvent faire appel à des sociétés de transport dans le respect du code de la santé publique ou internaliser la prestation. Cette internalisation de la prestation n’exonère pas les établissements du respect des impératifs définis par le code de la santé publique : solliciter un agrément auprès de l’agence régionale de santé et, pour chaque véhicule, disposer d’une autorisation de mise en service délivrée dans le respect d’un quota départemental. Dans le cadre de l’article 80 de la LFSS pour 2017, le principe est de maintenir ce quota départemental pour ne pas bouleverser les équilibres de la régulation.  Ce principe étant posé, il peut être utile de tester, dans un cadre expérimental, des modalités alternatives.
 
-#### • Expérimenter des conditions d’exercice plus souples et plus attractives pour les professionnels médicaux en permettant aux praticiens hospitaliers, dans les zones sous-denses, d’exercer leur activité libérale « hors les murs », dans le cadre d’une activité mixte ville / hôpital.
+- Expérimenter des conditions d’exercice plus souples et plus attractives pour les professionnels médicaux en permettant aux praticiens hospitaliers, dans les zones sous-denses, d’exercer leur activité libérale « hors les murs », dans le cadre d’une activité mixte ville / hôpital.
 
 L’activité libérale des praticiens hospitaliers est soumise à plusieurs conditions dont celle que cette activité s’exerce exclusivement au sein des établissements dans lesquels les praticiens ont été nommés (L. 6154-2 du code de la santé publique).  Il est  proposé de déroger à cette condition pour permettre la réalisation d’une activité libérale « hors les murs » (cabinet de ville, MSP) permettant ainsi d’assurer une présence médicale minimum dans certaines zones / spécialités. La mise en œuvre de cette dérogation pourrait être limitée aux zones sous-denses et conditionnée au respect des tarifs opposables pour garantir l’accessibilité financière de l’activité proposée.
 
@@ -6980,33 +6981,33 @@ Cette mesure renforcera l’attractivité du dispositif de l’article 51 et per
 
 Amélioration de la prise en charge des patients avec diminution du recours et amélioration de leur qualité de vie. Amélioration attendue des conditions de travail des acteurs des groupements. Renforcement de l’attractivité escomptée dans les territoires concernés.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Potentielle amélioration de leur prise en charge par une meilleure coordination des acteurs.
 
-#### • impacts sur l’environnement
+- impacts sur l’environnement
 
 Cette mesure n’aura pas d’impact sur l’environnement.
 
-#### • impacts sur l’égalité entre les femmes et les hommes
+- impacts sur l’égalité entre les femmes et les hommes
 
 Sans objet.
 
 ### 3. Impacts de la mise en œuvre de la mesure pour les différents acteurs concernés
 
-#### • impacts sur les assurés / les redevables [selon les cas], notamment en termes de démarches, de formalités ou charges administratives
+- impacts sur les assurés / les redevables [selon les cas], notamment en termes de démarches, de formalités ou charges administratives
 
 Facilitation de leur prise en charge par une amélioration de la coordination des acteurs, notamment par une réponse transversale aux demandes du patient permise par un décloisonnement des secteurs sanitaires, médico-social et social. Accroissement de la qualité des prises en charge attendue.
 
-#### • impacts sur les administrations publiques ou les caisses de sécurité sociale (impacts sur les métiers, les systèmes d’informations…)
+- impacts sur les administrations publiques ou les caisses de sécurité sociale (impacts sur les métiers, les systèmes d’informations…)
 
 Participation au dispositif expérimental
 
-#### • impacts sur le budget et l’emploi dans les caisses de sécurité sociale et les administrations publiques.
+- impacts sur le budget et l’emploi dans les caisses de sécurité sociale et les administrations publiques.
 
 Mesure gérée dans le cadre des moyens existants.
 
@@ -7167,17 +7168,17 @@ Afin de renforcer l’attractivité de cette modalité d’exercice permettant d
 
 La présente mesure met en place un régime simplifié pour les professionnels médicaux (RSPM) ouvert à tous les médecins salariés souhaitant exercer une activité libérale de remplacement, à titre accessoire, sous certaines conditions, notamment de revenus. Ce régime simplifié sera un droit d’option : chaque médecin pourra opter pour le RSPM ou le régime de droit commun applicable aux PAMC.
 
-#### • Population éligible
+#### Population éligible
 
 Le RSPM s’adressera médecins exerçant en libéral à titre accessoire en remplacement : étudiants de 3ème cycle, jeunes médecins remplaçants et médecins salariés complétant leur activité par un exercice libéral secondaire.
 
 Ce régime ne sera ouvert qu’aux étudiants de 3e cycle et médecins qui ne relèvent pas déjà du régime PAMC.
 
-#### • Plafond de revenus
+#### Plafond de revenus
 
 Les revenus générés par l’activité accessoire ne peuvent excéder le plafond fixé à environ 19 000 € par an, avant abattement de 34 %. Ce plafond correspond à 7 à 8 semaines de consultations réalisées à tarif opposable dans l’année. Ce plafond ne serait pas proratisé, y compris lorsque que la première activité de remplacement débute en cours d’année. Les médecins dépassant ce plafond de revenus seront alors affiliés au régime PAMC classique.
 
-#### • Taux applicables
+#### Taux applicables
 
 Les taux de cotisations et contributions sociales présentés sous la forme d’un taux global fixe égal à la somme des taux de cotisations sociales actuellement appliqués dans le régime PAMC nets des prises en charges de l’assurance maladie pour une rémunération inférieure à 12 500 € après abattement.
 
@@ -7187,7 +7188,7 @@ Seront donc inclus : la contribution sociale généralisé (CSG), la contributio
 <!-- entete-page: Article 30 - Simplification de l’exercice libéral à titre accessoire pour les médecins remplaçants (régime simplifié des professions médicales) -->
 <!-- pied-page: PLFSS 2019 - Annexe 9 • 217 -->
 
-#### • Modalités déclaratives
+#### Modalités déclaratives
 
 Ce micro régime reposera sur un mode de gestion simplifié des cotisations sociales, permettant d’alléger les démarches par rapport à celles d’un compte PAMC :
 
@@ -7318,11 +7319,11 @@ Sans objet
 
 La mesure favorisera les remplacements notamment dans les zones sous-denses et contribuera ainsi au renforcement de l’accès aux soins dans les territoires. Elle permettra également aux jeunes médecins et aux étudiants de 3ème cycle de se familiariser avec l’exercice libéral dans les territoires tout en leur garantissant une couverture sociale équivalente à celle qu’ils auraient eue en étant affiliés au régime PAMC « classique » et des démarches simplifiées.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Aucun
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Aucun
 
@@ -7394,7 +7395,7 @@ Annexe : version consolidée des articles modifiés
 
 ### 1. Présentation du problème à résoudre et nécessité de l’intervention du législateur
 
-#### • Une nouvelle forme d’exercice pour les auxiliaires médicaux
+#### Une nouvelle forme d’exercice pour les auxiliaires médicaux
 
 Le développement des pratiques avancées des auxiliaires médicaux en ville constituera un puissant levier d’amélioration de l’accès aux soins. Pour cela, leur articulation avec les structures pluri professionnelles, qui rassemblent des professions médicales et paramédicales, apparaît déterminante car les plus à même de permettre un développement majeur de la pratique avancée dans le champ des soins primaires. La loi prévoit ainsi que dans le secteur ambulatoire, l’exercice en pratique avancée a lieu, notamment, « au sein d'une équipe de soins primaires coordonnée par le médecin traitant » (cf. 1° du I de l’art. L. 4301-1 du code de la santé publique). Les centres et les maisons de santé pluriprofessionnelles (MSP) sont donc directement concernés.
 
@@ -7408,11 +7409,11 @@ A ce stade, l’objet de la société interprofessionnelle de soins ambulatoires
 
 La mesure proposée entend rendre possible que les maisons de santé puissent avoir pour objet l’exercice des pratiques avancée des auxiliaires médicaux, de sorte que ceux-ci, exerçant au sein des MSP constituées en sociétés professionnelles de soins ambulatoires (SISA), puissent en être les salariés s’ils le souhaitent. Dans le cas des infirmiers, cela ne leur interdirait pas de dispenser parallèlement, à titre libéral, outre la pratique avancée, les soins généraux que l’état de santé des patients de la MSP pourrait requérir.
 
-#### • La SISA devenue exerçante : les conséquences au regard des ordres professionnels
+- La SISA devenue exerçante : les conséquences au regard des ordres professionnels
 
 Selon le droit commun les sociétés d’exercice doivent s’inscrire auprès des ordres des professionnels qui exercent dans la société. Lorsque la SISA décidera dans ses statuts de faire de la pratique avancée et donc de devenir « exerçante », une inscription à l’ordre sera nécessaire. Toutefois, ne devenant exerçante que pour l’AMPA qu’elle décide de salarier, l’obligation d’inscription sera limitée au(x) seul(s) ordres de(s) AMPA concerné(s). Les autres ordres et les ARS seront de toute façon informés puisque, selon la législation en vigueur sur les SISA, les statuts initiaux, puis tout avenant aux statuts, doivent leur être communiqués. Ce cas de société « partiellement exerçante » étant très spécifique, la mesure précise les obligations d’inscription aux ordres de la SISA.
 
-#### • Les modalités de rémunération des AMPA libéraux
+#### Les modalités de rémunération des AMPA libéraux
 
 La SISA devenant une « société exerçante » au regard de l’activité des AMPA dès lors que les statuts le prévoiront, l’activité des AMPA, y compris celle des AMPA libéraux devrait, selon le droit commun, être facturée au nom de la SISA et non pour leur propre compte.
 
@@ -7422,7 +7423,7 @@ Pour clarifier la situation et éviter cet écueil qui pourrait avoir des consé
 <!-- entete-page: Article 31 – Etendre l’objet des Sociétés Interprofessionnelles de Soins Ambulatoires (SISA) aux pratiques avancées -->
 <!-- pied-page: PLFSS 2019 - Annexe 9 • 223 -->
 
-#### • Le financement de l’activité : facturation par la SISA à l’assurance maladie au titre de l’activité des AMPA salariés
+- Le financement de l’activité : facturation par la SISA à l’assurance maladie au titre de l’activité des AMPA salariés
 
 Comme pour la plupart des professions de santé, le financement des actes et prestations dispensés par l’AMPA pourrait résulter d’une facturation, par la SISA à l’assurance maladie, de son activité, sous réserve des stipulations des conventions concernées.
 
@@ -7507,11 +7508,11 @@ c)  Application de la mesure envisagée dans les collectivités d’outre-mer
 
 L’impact financier estimé global repose sur l’hypothèse d’un nombre prévisible d’infirmiers en pratique avancée formés suivante :
 
-• 2019 : 50
+- 2019 : 50
 
-• 2020 : 500
+- 2020 : 500
 
-• 2021 : 1 200
+- 2021 : 1 200
 
 Il est considéré que la moitié exercera en établissement de santé. Sur la moitié exerçant en ville, si 25 % devait être salariés d’une SISA à mi-temps, cela représenterait, sur la base minimale des rémunérations versées aux infirmières ASALEE (dispositif proche permettant à des infirmières d’exercer certaines compétences médicales déléguées).
 
@@ -7547,11 +7548,11 @@ L’évolution du modèle des MSP renforcera leur attractivité pour les jeunes 
 
 Cette mesure tendant à favoriser le développement des AMPA, a un impact favorable sur les conditions de travail des auxiliaires médicaux concernés dont les compétences et l’autonomie sont accrus dans ce type d’exercice.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet
 
@@ -7685,23 +7686,23 @@ Le conseil de l’UNCAM et le conseil d’administration de la CNSA ont parallè
 
 #### a) Articulation de la mesure avec le droit européen en vigueur
 
-#### • La mesure applique-t-elle une mesure du droit dérivé européen (directive) ou relève-t-elle de la seule compétence des Etats membres ?
+- La mesure applique-t-elle une mesure du droit dérivé européen (directive) ou relève-t-elle de la seule compétence des Etats membres ?
 
 La mesure relève de la seule compétence de la France.
 
 Il convient de rappeler que l'article 48 du TFUE se limite à prévoir une simple coordination des législations des États membres. Les règles européennes de coordination ne mettent pas en œuvre une harmonisation des régimes nationaux de sécurité sociale. Les États membres demeurent souverains pour organiser leurs systèmes de sécurité sociale.
 
-#### • La mesure est-elle compatible avec le droit européen, tel qu’éclairé par la jurisprudence de la Cour de justice des communautés européennes (CJUE) : règles relatives à la concurrence, aux aides d’Etat, à l’égalité de traitement, dispositions de règlement ou de directive…et/ou avec celle de la Cour européenne des droits de l’Homme (CEDH) ?
+- La mesure est-elle compatible avec le droit européen, tel qu’éclairé par la jurisprudence de la Cour de justice des communautés européennes (CJUE) : règles relatives à la concurrence, aux aides d’Etat, à l’égalité de traitement, dispositions de règlement ou de directive…et/ou avec celle de la Cour européenne des droits de l’Homme (CEDH) ?
 
 La mesure est compatible avec le droit européen. Notamment, elle permet de prendre en compte le statut de dispositif médical des logiciels d’aide à la prescription récemment reconnu par la CJUE.
 
 #### b) Introduction de la mesure dans l’ordre juridique interne
 
-#### • Possibilité de codification
+#### Possibilité de codification
 
 - La mesure sera codifiée puisqu’elle implique une modification des articles L. 161-38, L. 162-5, L. 162-5-15, L. 162-5-16 et L. 162-16-1 du code de la sécurité sociale, et la création des articles L. 162-2-4 et L. 162-5-18 de ce même code.
 
-#### • Abrogation de dispositions obsolètes
+#### Abrogation de dispositions obsolètes
 
 Non applicable
 
@@ -7749,53 +7750,53 @@ Enfin, la transmission d’information de l’assurance maladie vers les profess
 
 ### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
-#### • impacts économiques
+- impacts économiques
 
 Ces mesures pourront avoir un impact économique sur les entreprises commercialisant les logiciels d’aide à la prescription et à la dispensation, car elles devront faire évoluer leur logiciels pour obtenir ou garder une certification par la HAS, gage de leur utilisation par les professionnels de santé.
 
-#### • impacts sociaux
+- impacts sociaux
 
 La mesure aura un impact sur la pertinence des prescriptions et contribuera donc à améliorer la qualité des soins.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Cette mesure n’a pas d’impact spécifique sur les jeunes.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Cette mesure n’a pas d’impact spécifique chez les personnes en situation de handicap.
 
-#### • impacts sur l’environnement
+- impacts sur l’environnement
 
 Sans objet
 
-#### • impacts sur l’égalité entre les femmes et les hommes
+- impacts sur l’égalité entre les femmes et les hommes
 
 Cette mesure est sans impact sur l’égalité entre les femmes et les hommes
 
 ### 3. Impacts de la mise en œuvre de la mesure pour les différents acteurs concernés
 
-#### • impacts sur les assurés, notamment en termes de démarches, de formalités ou charges administratives
+- impacts sur les assurés, notamment en termes de démarches, de formalités ou charges administratives
 
 La mesure aura un impact positif sur les assurés, en permettant aux professionnels de santé de mieux connaître leur parcours de soins et donc leur éligibilité potentielle à certains actes ou mesures de santé publique.
 
-#### • impacts sur les administrations publiques ou les caisses de sécurité sociale (impacts sur les métiers, les systèmes d’informations…)
+- impacts sur les administrations publiques ou les caisses de sécurité sociale (impacts sur les métiers, les systèmes d’informations…)
 
 La mesure aura un impact sur les caisses d’assurance maladie, qui auront la charge du développement des outils permettant la mise à disposition des professionnels de santé des données qu’elle détient sur leurs patients.
 
-#### • impacts sur le budget et l’emploi dans les caisses de sécurité sociale et les administrations publiques.
+- impacts sur le budget et l’emploi dans les caisses de sécurité sociale et les administrations publiques.
 
 La mesure sera gérée dans le cadre des moyens existants.
 
 ## V. Présentation de la mise en œuvre, du suivi et de l’évaluation
 
-#### • Liste de tous les textes d’application nécessaires et du délai prévisionnel de leur publication ; concertations prévues pour assurer la mise en œuvre.
+- Liste de tous les textes d’application nécessaires et du délai prévisionnel de leur publication ; concertations prévues pour assurer la mise en œuvre.
 
 Mise en cohérence des dispositions réglementaires relatives aux logiciels d’aide à la prescriptions et la dispensation.
 
 Décret en Conseil d’Etat sur la procédure de pénalité financière applicable aux éditeurs de logiciels.
 
-#### • Délais de mise en œuvre pratique par les caisses de sécurité sociale ou les cotisants et existence, le cas échéant, de mesures transitoires.
+- Délais de mise en œuvre pratique par les caisses de sécurité sociale ou les cotisants et existence, le cas échéant, de mesures transitoires.
 
 La mise à disposition des professionnels des informations relatives à leurs patients par l’assurance maladie devra être construite progressivement via des outils dématérialisés à faire évoluer progressivement.
 
@@ -7803,11 +7804,11 @@ La mise à disposition des professionnels des informations relatives à leurs pa
 <!-- entete-page: Article 32 - Renforcer l’usage du numérique et le partage d’information pour améliorer la qualité de la prise en charge -->
 <!-- pied-page: PLFSS 2019 - Annexe 9 • 233 -->
 
-#### • Modalités d’information des assurés ou cotisants
+#### Modalités d’information des assurés ou cotisants
 
 Sans objet.
 
-#### • Suivi de la mise en œuvre
+#### Suivi de la mise en œuvre
 
 La mesure fera l’objet d’un suivi dans le cadre du suivi de l’ONDAM.
 
@@ -8072,7 +8073,7 @@ Cette réforme sera particulièrement favorable aux assurés ayant des consommat
 
 Par ailleurs, la réforme constitue un projet global d’amélioration de l’accès aux soins et traite, au-delà des questions de remboursement, de l’ensemble des aspects touchant l’accès aux soins, qu’il s’agisse de prévention ou de l’organisation des filières de soins, en cohérence avec la stratégie nationale de santé.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Des actions de prévention destinées aux jeunes sont prévues.  Le dépistage des troubles visuels et auditifs sera renforcé au plus jeune âge, avec la création de trois nouvelles consultations du médecin traitant ou scolaire destinées aux jeunes de 8-9 ans, 11-13 ans et 15-16 ans, prises en charge à 100%. De même, un renforcement de la prévention bucco-dentaire est prévu pour diminuer le recours aux soins prothétiques, grâce à la mise en place d’un examen MT’dents obligatoire pour les enfants de 3 ans.
 
@@ -8080,7 +8081,7 @@ Des actions de prévention destinées aux jeunes sont prévues.  Le dépistage d
 <!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 <!-- pied-page: 244 • PLFSS 2019 - Annexe 9 -->
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 La mesure bénéficiera aux personnes porteuses de déficits visuels et auditifs importants en leur assurant un meilleur accès financier aux équipements d’optique médicale et aux aides auditives. Les négociations conventionnelles dentaires ont pour leur part prévu la mise en place d’un forfait de prise en charge spécifique pour les personnes atteintes d’un handicap mental lourd afin d’améliorer leur accès aux soins dentaires.
 
@@ -8616,7 +8617,7 @@ En effet, en matière de reste à charge, outre le montant à restant à payer s
 
 Par ailleurs, s’agissant du volet pensionnés de la mesure, au 31 décembre 2017, sur 807 000 titulaires d’une pension vieillesse française résidant à l’étranger, 50 000 avaient cotisé pendant moins de 15 ans dans leur régime, soit 7 % ; parmi les assurés ayant cotisé moins de 15 ans, 24 000 seraient concernés par cette mesure en raison de leur résidence dans un État hors de l’Union européenne, non couvert pas une convention bilatérale de sécurité sociale, ou dont la convention bilatérale ne prévoit pas la prise en charge de leurs frais de santé.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 L’élargissement du public éligible à la CMU-c permettra aux jeunes qui en seront bénéficiaires d’accéder à une offre de santé sans aucun reste à charge. Si certaines jeunes actuellement bénéficiaires d’un contrat ACS, notamment de type A (le moins protecteur), pourraient avoir à assumer une augmentation modérée de leurs primes, ils bénéficieront toutefois d’une couverture complémentaire bien plus protectrice et donc d’une diminution des restes à charge sur leurs soins.
 
@@ -8628,7 +8629,7 @@ La mesure facilitera aussi l’accès à la complémentaire des jeunes dès lors
 
 Les enfants mineurs à charge du pensionné, résidant à l’étranger et entrant dans le champ du dispositif de prise en charge des frais de santé lors des séjours temporaires en France, pourront bénéficier de la même prise en charge que leur parent.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Les bénéficiaires de l’allocation aux adultes handicapés (AAH) sont pour certains aujourd’hui éligibles à la CMU-c ou, plus fréquemment, à l’ACS. Ces derniers bénéficieront ainsi d’une meilleure couverture, en particulier grâce à la prise en charge intégrale d’un certain nombre de dispositifs médicaux (fauteuils roulants, cannes, pansements etc.).
 
@@ -9477,11 +9478,11 @@ Pas d’impact autre que ceux qui découlent d’un point de vue économique des
 
 La présente mesure, en exonérant les assurés les plus précaires du paiement du ticket modérateur pour les soins de ville, permet de faciliter l’accès aux soins et la réduction des délais d’attente au Centre hospitalier de Mayotte. Elle devrait également favoriser l’installation et/ou le maintien sur place des professionnels de santé libéraux, en solvabilisant une partie de leur patientèle.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 La population de Mayotte se caractérise par sa jeunesse, avec plus de la moitié des habitants âgés de moins de 20 ans et des indices de fécondité élevés. Ainsi les jeunes seront nombreux parmi les bénéficiaires de cette exonération.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Comme pour toutes les autres populations précaires, cette mesure permettra de faciliter l’accès aux soins des personnes en situation de handicap.
 
@@ -9682,7 +9683,7 @@ Sans objet
 
 Le dispositif permet de lever les éventuels freins financiers à l’accès aux soins et à la prévention afin de limiter les conséquence sur l’état de santé des assurés exposés à un risque grave mais également de l’ensemble de la population en cas de risque de contamination. A ce titre il est protecteur non seulement des assurés aux revenus les plus modestes qui pourraient être découragés de recourir aux actes médicaux nécessaires de peur d’avoir à assumer un reste à charge potentiellement important, mais également de l’ensemble de la population et notamment des personnes dont l’état de santé est fragile qui sont les plus directement susceptibles de souffrir du risque de contamination dans le cas d’une épidémie.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet
 
@@ -9690,7 +9691,7 @@ Sans objet
 <!-- entete-page: Article 36 - Gestion et financement des dispositifs de prise en charge exceptionnelle par l’assurance maladie -->
 <!-- pied-page: 298 • PLFSS 2019 - Annexe 9 -->
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet
 
@@ -9937,11 +9938,11 @@ La mesure est sans impact économique.
 
 La mesure a un impact social positif puisqu’elle permet à tous les jeunes, notamment ceux de familles en situation de précarité, de bénéficier d’un suivi médical régulier pris en charge à 100% sans avance de frais par l’assurance maladie jusqu’au 18 ans de l’enfant.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Cette mesure permettra d’assurer un meilleur suivi de la santé des enfants et des vaccinations. En effet, elle étend ce suivi au-delà de la sixième année, à la grande enfance et à l’adolescence.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 La mesure permettra de mieux suivre les enfants atteints de troubles des apprentissages se révélant à l’âge scolaire.
 
@@ -10126,11 +10127,11 @@ Néant
 
 #### b) impacts sociaux
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 La mesure permettra notamment de financer les consultations des jeunes consommateurs qui sont délivrées dans les centres de soins, d'accompagnement et de prévention en addictologie (CSAPA) à destination de public fragile.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Néant
 
@@ -10317,11 +10318,11 @@ La mesure a des impacts économiques bénéfiques : elle devrait permettre d’�
 
 Les impacts sociaux d’une meilleure couverture vaccinale sont bénéfiques collectivement. Une population bien vaccinée permet de protéger tout le monde, et en particulier, les plus vulnérables qui ne peuvent être vaccinés, comme par exemple, les nourrissons ou les personnes immunodéprimées.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 La mesure est sans impact spécifique sur les jeunes.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 La mesure contribuera à faciliter l’accès à la vaccination de tous, dont les personnes en situation de handicap.
 
@@ -10538,7 +10539,7 @@ Or, les recommandations de bonnes pratiques professionnelles insistent fortement
 
 Ces trois objectifs impliquent un changement important dans l’organisation du diagnostic et de la prise en charge précoce, mais également de la couverture des interventions. La nécessité d’intervenir le plus précocement possible implique que les interventions soient déployées dès les premiers constats des difficultés neuro-développementales. Il serait préjudiciable d’attendre l’établissement d’un diagnostic formel de trouble du spectre autistique (TSA) ou d’un autre trouble, fonctionnel et éventuellement étiologique, pour organiser un plan d’intervention précoce. Dans ce contexte, l’organisation d’un parcours de soins précoces efficace pour les TSA concerne l’ensemble des enfants ayant un trouble du neuro-développement.
 
-#### • Repérage : systématiser le repérage en s’appuyant notamment sur les visites obligatoires des 9e et 24e mois
+- Repérage : systématiser le repérage en s’appuyant notamment sur les visites obligatoires des 9e et 24e mois
 
 La première étape va de l’identification des signes d’alerte jusqu’à une consultation dédiée. Comme noté par la récente recommandation de la haute autorité de santé (HAS) « Troubles du spectre de l’autisme : signes d’alertes, repérage, diagnostic et évaluation chez l’enfant et l’adolescent », est constitutive de signe d’alerte « majeur » de TSA, l’inquiétude des parents concernant le développement de leur enfant et particulièrement celui du langage et des interactions sociales. Les signes d’alerte peuvent également être détectés par tout professionnel en contact avec l’enfant dans les secteurs de la petite enfance ou de l’enfance.
 
@@ -10562,7 +10563,7 @@ Le ministère chargé de la santé :
 
 Un bilan annuel sera réalisé par le ministère chargé de la santé, à compter de 2019, à partir notamment du remplissage des certificats de santé afin de savoir si ces modifications, ainsi que leur emploi, apportent effectivement aux professionnels et aux parents des éléments pour repérer précocement des troubles du neuro-développement lors de ces visites obligatoires à 9 mois et 24 mois. Les ajustements qui s’avèreraient nécessaires pour favoriser un repérage précoce des troubles du neurodéveloppement s’inscriront dans le cadre des projets de dématérialisation du carnet de santé et des certificats de santé dont la réalisation effective est prévue à moyen terme (2020).
 
-#### • La création d’un parcours de soins
+#### La création d’un parcours de soins
 
 Le renforcement des actions de repérage doit entraîner, pour les enfants dont le développement susciterait des inquiétudes, des interventions précoces. Compte tenu des effets pervers induits par les délais d’obtention d’un rendez-vous auprès des structures dites de deuxième ligne, l’objectif avec la mise en place de ce parcours de soins est d’accélérer l’accès à des interventions tout en assurant leur inscription dans un parcours structuré.
 
@@ -10594,7 +10595,7 @@ Il reviendra aux ARS de s’assurer, en outre, que le recours aux professionnels
 
 L’encadrement par les ARS de l’activité des structures de deuxième ligne devra prévoir un volet relatif aux difficultés de recrutement et une analyse de leur engagement, ou désengagement des interventions au regard de ces dernières. Les interventions précoces nécessitent, souvent, une action pluridisciplinaire et des séances collectives, que ces structures doivent mettre en place, notamment pour les enfants de moins de trois ans ; l’enjeu sera de sécuriser la gestion des files actives et permettre une intervention au plus près des besoins des personnes, combinées en interne et en externe à la structure.
 
-#### • La mise en place d’un forfait « interventions précoces, autisme - TND »
+- La mise en place d’un forfait « interventions précoces, autisme - TND »
 
 La fluidification des parcours et l’effectivité des interventions précoces devrait particulièrement progresser à la faveur de la création d’un forfait « intervention précoce autisme - TND », destiné à solvabiliser le recours aux interventions de professionnels non conventionnés, hors structures de deuxième ligne, jusqu’à la réalisation d’un diagnostic fonctionnel permettant, le cas échéant, la reconnaissance d’un handicap par la MDPH et le service de la prestation d’allocation d’éducation de l’enfant handicapé (AEEH), pour assurer la poursuite des prises en charge et de leur financement.
 
@@ -10704,11 +10705,11 @@ Le développement d’interventions précoces limitant l’installation de handi
 
 #### b) impacts sociaux
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 La mesure vise à prendre en charge de façon précoce tous les enfants présentant des différences de développement afin de leur permettre, grâce à l’accompagnement individualisé proposé, ou bien de rattraper le niveau moyen de développement, ou bien d’éviter l’installation de surhandicap faute d’interventions précoces. Cette disposition contribue ainsi à la politique publique dédiée à la santé et à l’épanouissement des jeunes.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 La mise en place d’une intervention précoce vise à réduire le handicap et à prévenir les risques de surhandicap. Elle contribue donc à améliorer significativement la santé, les conditions de vie et l’inclusion des personnes en situation de handicap.
 
@@ -10939,11 +10940,11 @@ Cette mesure présente un impact économique important pour le secteur des EHPAD
 
 Cette mesure vise à améliorer la qualité des soins et des accompagnements dans les EHPAD au bénéfice des résidents et participe également à l’amélioration des conditions de travail des professionnels en renforçant les équipes soignantes.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Néant.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Néant.
 
@@ -11223,11 +11224,11 @@ La mesure est de nature à avoir un impact économique positif pour les entrepri
 
 La mesure impactera positivement les assurés, car elle permettra un meilleur accès précoce à l’innovation.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 La mesure ne présente pas d’impact spécifique pour les jeunes.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 La mesure n’a pas d’impact particulier pour les personnes en situation de handicap.
 
@@ -11966,11 +11967,11 @@ La mesure peut avoir un impact économique positif pour les laboratoires commerc
 
 La mesure peut avoir un impact sur les patients qui ne souhaiteraient pas avoir recours à un médicament générique sans que cela ne soit médicalement justifié, en laissant à leur charge une partie de l’acquisition du médicament princeps correspondant.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Cette mesure est sans impact spécifique sur les jeunes.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Cette mesure ne présente pas d’impact particulier sur les personnes en situation de handicap.
 
@@ -12376,15 +12377,15 @@ Compte tenu du faible effet de la mesure sur le montant des prestations concern�
 <!-- entete-page: Article 44 – Ajustement exceptionnel de la revalorisation des prestations sociales -->
 <!-- pied-page: PLFSS 2019 - Annexe 9 • 379 -->
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Cette mesure impactera dans les mêmes proportions l’ensemble des assurés bénéficiant des prestations sociales concernées, quel que soit leur âge.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Les bénéficiaires de l’AEEH verront leur allocation (AEEH de base et compléments) revalorisée de 0,3 % au 1er avril 2019.
 
-#### • Impact sur les bénéficiaires de rentes d’incapacité permanente au titre d’un accident du travail ou d’une maladie professionnelle
+- Impact sur les bénéficiaires de rentes d’incapacité permanente au titre d’un accident du travail ou d’une maladie professionnelle
 
 Les bénéficiaires de rentes versées au titre d’un accident du travail ou d’une maladie professionnelle (en cas de taux d’incapacité supérieur ou égal à 10%) verront leur rente revalorisée de 0,3 % au 1er avril 2019.
 
@@ -12467,7 +12468,7 @@ ressources) - Le capital décès - L’allocation de cessation anticipée d’ac
 
 ### 1. Présentation du problème à résoudre et nécessité de l’intervention du législateur
 
-#### • Absence de majoration du CMG pour l’accueil d’un enfant handicapé
+- Absence de majoration du CMG pour l’accueil d’un enfant handicapé
 
 Le complément de libre choix du mode de garde (CMG) de la prestation d'accueil du jeune enfant (PAJE) est versé, sans condition de ressources, aux familles qui exercent une activité professionnelle ou sont en parcours d’insertion et qui font garder leur(s) enfant(s) de moins de 6 ans par un mode d’accueil individuel (assistant maternel, garde à domicile). Il peut s’agir soit d’un CMG « emploi direct », soit d’un CMG « structure » (articles L. 531-5 et L. 531-6 du code de la sécurité sociale).
 
@@ -12530,7 +12531,7 @@ Il paraît donc légitime, afin d’éviter à ces familles d’assumer des rest
 
 #### a) Mesure proposée
 
-#### • Majoration du CMG pour les familles dont un enfant bénéficie de l’AEEH
+- Majoration du CMG pour les familles dont un enfant bénéficie de l’AEEH
 
 La mesure consiste à majorer les montants maximum du CMG « emploi direct » et du CMG « structure » lorsqu’au sein de la famille un enfant est en situation de handicap. Le critère retenu pour bénéficier de cette majoration serait que l’un des enfants à charge du foyer ouvre droit au bénéfice de l’allocation d’éducation de l’enfant handicapé (AEEH). L’application de cette majoration au niveau de la famille et non du seul enfant permettra de prendre en compte non seulement la majoration du coût de l’accueil d’un enfant de moins de six ans en situation de handicap mais aussi les besoins de garde des autres enfants, qui peuvent également être majorés du fait de la maladie ou du handicap de leur frère ou sœur, que celui-ci ait plus ou moins de de six ans.
 
@@ -12704,15 +12705,15 @@ Ces montants seront revalorisés au 1er avril 2019.
 
 #### b) impacts sociaux
 
-#### • Impacts sur l’égalité entre les femmes et les hommes
+#### Impacts sur l’égalité entre les femmes et les hommes
 
 Cette mesure facilitera l’accès des familles dont l’enfant à garder est en situation de handicap à un mode de garde formel et contribuera donc à les aider à mieux concilier vie familiale et vie professionnelle et à conserver ou reprendre leur emploi. Il facilitera également la conciliation de la vie familiale et de la vie professionnelle des parents ayant un enfant en situation de handicap âgé de plus de 6 ans ou qui n’est pas accueilli par un mode d’accueil solvabilisé par le CMG mais pouvant générer des besoins de garde accrus d’un autre de leurs enfants âgés de moins de six ans.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Néant.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 La mesure vise les jeunes enfants en situation de handicap et leur famille, et plus globalement les familles ayant un enfant handicapé (264 000 enfant en 2016 bénéficiaires de l’AEEH) et un enfant âgé de moins de six ans.
 
@@ -12951,7 +12952,7 @@ Une disposition identique de toilettage est à apporter aux dispositions relativ
 
 #### a) Mesure proposée
 
-#### • Mesure relative au CMG
+#### Mesure relative au CMG
 
 Dans le cadre de l’avancée à 3 ans de l’âge de la scolarisation obligatoire, les enfants seront accueillis à l’école maternelle en septembre de l’année civile de leur 3ème anniversaire, soit jusqu’à 8 mois après celui-ci pour les enfants nés en début d’année civile.
 
@@ -12965,7 +12966,7 @@ D’autre part, à l’instar du CMG emploi direct à compter de l’année 2019
 
 Ces mesures seront rendues applicables à Saint-Pierre-et-Miquelon.
 
-#### • Mesure relative à l’ARS
+#### Mesure relative à l’ARS
 
 Il est proposé de toiletter les dispositions de l’article L. 543-1 du CSS pour préciser que l’enfant doit avoir atteint un âge déterminé pour bénéficier de l’allocation de rentrée scolaire, c’est-à-dire lorsqu’il aura atteint l’âge de six ans avant le 1er février de l'année suivant celle de la rentrée scolaire.
 
@@ -13084,7 +13085,7 @@ Cette mesure incite les familles à continuer à faire garder leur enfant de plu
 
 Cette mesure lève donc un frein au recours à l’accueil individuel et participe au maintien dans l’emploi de ces familles, au maintien de leur niveau de vie et à la lutte contre la pauvreté pour les plus modestes d’entre elles.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Néant.
 
@@ -13092,11 +13093,11 @@ Néant.
 <!-- entete-page: Article 46 - Accompagnement de l’abaissement de l’instruction obligatoire à trois ans par les prestations familiales -->
 <!-- pied-page: PLFSS 2019 - Annexe 9 • 397 -->
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 La mesure de prolongation du CMG à taux plein pour les enfants de plus de 3 ans jusqu’à leur scolarisation sera également favorable aux familles qui recourent pour la garde de leur enfant handicapé à un mode d’accueil individuel.
 
-#### • impacts sur l’égalité entre les femmes et les hommes
+- impacts sur l’égalité entre les femmes et les hommes
 
 Les mesures portant sur le CMG, en simplifiant l’accès des familles aux modes d’accueil individuel, contribuent à réduire l’éloignement total ou partiel des femmes du marché de travail.
 
@@ -13461,11 +13462,11 @@ Cette mesure devrait lever un frein psychologique à l’installation des jeunes
 
 Cette mesure permettra de réduire les écarts existants entre femmes en cas de congé maternité car, contrairement aux affiliées d’autres régimes, les travailleuses indépendantes perçoivent au maximum des indemnités journalières sur une durée calculée sur 74 jours et les exploitantes agricoles ne pouvant être remplacées lors de leur grossesse ne bénéficient d’aucun revenu de remplacement.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -13782,11 +13783,11 @@ Sans objet
 
 Cette mesure accroît les droits des travailleurs indépendants en cas de maladie ou d’invalidité en les traitant, conformément aux principes de la réforme du régime social des indépendants portée par l’article 15 de la LFSS pour 2018, dans des conditions similaires aux salariés.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Cette mesure améliore l’accès aux droits des travailleurs indépendants invalides, en leur permettant de bénéficier automatiquement de la retraite pour inaptitude, quelle que soit leur catégorie, sans avoir à effectuer une demande et à réaliser un examen complémentaire à celui ou ceux déjà réalisés avec le médecin conseil au titre de l’attribution de la pension d’invalidité.
 
@@ -13889,9 +13890,9 @@ Cet enjeu majeur s’inscrit par ailleurs pleinement dans le cadre des objectifs
 
 En l’état du droit, diverses dispositions permettent de recouvrer :
 
-• auprès des professionnels de santé, les indus résultant de l’inobservation des règles de tarification ou de facturation (article L. 133-4 du code de la sécurité sociale) ;
+- auprès des professionnels de santé, les indus résultant de l’inobservation des règles de tarification ou de facturation (article L. 133-4 du code de la sécurité sociale) ;
 
-• auprès des assurés, les indus constitués au titre :
+- auprès des assurés, les indus constitués au titre :
 
 -de l’assurance maladie et du risque accidents du travail et maladies professionnelles (AT-MP), y compris en cas de dispense d’avance des frais (cf. article L. 133-4-1 du code de la sécurité sociale) ;
 
@@ -13924,7 +13925,7 @@ Parallèlement, dans les différents cas où ils assurent l’avance des frais a
 
 La mesure proposée poursuit plusieurs objectifs :
 
-#### • Faciliter le recouvrement des prestations indûment versées par les organismes de sécurité sociale
+- Faciliter le recouvrement des prestations indûment versées par les organismes de sécurité sociale
 
 Deux types de dispositions concourent à cet objectif :
 
@@ -13934,15 +13935,15 @@ La réforme ouvre la possibilité de récupérer l’indu constitué auprès d�
 
 Entrent dans le champ de la fongibilité inter-branches des indus :
 
-● les prestations versées par les organismes d’assurance maladie au titre :
+- les prestations versées par les organismes d’assurance maladie au titre :
 
 -des revenus de remplacement (indemnités journalières ou autres allocations) versés en cas d’arrêt de travail lié à la maladie, la maternité (y compris le congé de paternité) ou au risque AT-MP ; - des pensions versées en cas d’invalidité (y compris allocation supplémentaire d’invalidité) ; - de l’indemnité en capital ou de la rente AT-MP ;
 
 La prise en charge des frais de santé n’entrent pas dans le périmètre des prestations concernées par la mesure.
 
-● les prestations versées par les organismes de retraite : pension de droit direct (y compris allocation de solidarité aux personnes âgées) et pension de réversion ;
+- les prestations versées par les organismes de retraite : pension de droit direct (y compris allocation de solidarité aux personnes âgées) et pension de réversion ;
 
-● les prestations versées par les organismes débiteurs de prestations familiales : prestations familiales et prestations versées pour le compte soit de l’Etat (aides personnelles au logement, allocation aux adultes handicapés, prime d’activité), soit du département (revenu de solidarité active).
+- les prestations versées par les organismes débiteurs de prestations familiales : prestations familiales et prestations versées pour le compte soit de l’Etat (aides personnelles au logement, allocation aux adultes handicapés, prime d’activité), soit du département (revenu de solidarité active).
 
 [^422]: 422 • PLFSS 2019 - Annexe 9
 
@@ -13965,7 +13966,7 @@ Cette mesure s’inscrit de manière plus globale dans un schéma renforcé de p
 
 La mesure s’appliquera aux organismes du régime général ainsi qu’aux caisses de mutualité sociale agricole.
 
-#### • Renforcer les dispositifs permettant à l’assurance maladie de recouvrer les sommes dues par les organismes complémentaires
+- Renforcer les dispositifs permettant à l’assurance maladie de recouvrer les sommes dues par les organismes complémentaires
 
 Conformément à l’article L. 861-3 du code de la sécurité sociale, les bénéficiaires de la CMU-c sont dispensés de l’avance des frais pour la part de leurs dépenses prises en charge par les régimes obligatoires d’assurance maladie-maternité et les organismes complémentaires. Afin de simplifier et d’accélérer la procédure de paiement aux professionnels de santé, un versement unique est, dans un premier temps, effectué par l’assurance maladie obligatoire. Les organismes complémentaires remboursent ensuite à l’assurance maladie les dépenses correspondantes, selon des modalités fixées par voie réglementaire.
 
@@ -13976,7 +13977,7 @@ PLFSS 2019 - Annexe 9 • 423 complémentaire (qui serait fixée à 10 % des som
 <!-- p. 424 -->
 <!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
-#### • Renforcer les dispositifs permettant de lutter contre la fraude
+- Renforcer les dispositifs permettant de lutter contre la fraude
 
 Deux dispositions concourent à cet objectif :
 
@@ -14055,9 +14056,9 @@ PLFSS 2019 - Annexe 9 • 425
 
 ### 1. Impact financier global
 
-● Prestations indûment versées : au titre de l’année 2017 et pour le seul régime général, la masse financière des indus de la branche famille est de 4,1 Md€ d’indus. 2,7 Md€ d’indus ont été constatés au titre de l’exercice 2016 par les caisses d’allocations familiales, 552,5 M€ par les caisses primaires d’assurance maladie et 46,5 M€ par les caisses d’assurance retraite, soit un total de 3,299 Md€ d’indus notifiés pour l’exercice 2016. Il est retenu une hypothèse où la mesure proposée, qui vient en complément des dispositifs d’ores et déjà existants, permettrait de recouvrer 3 % des indus générés sur un seul exercice, l’impact financier de la réforme étant donc de 99 M€ en année pleine.
+- Prestations indûment versées : au titre de l’année 2017 et pour le seul régime général, la masse financière des indus de la branche famille est de 4,1 Md€ d’indus. 2,7 Md€ d’indus ont été constatés au titre de l’exercice 2016 par les caisses d’allocations familiales, 552,5 M€ par les caisses primaires d’assurance maladie et 46,5 M€ par les caisses d’assurance retraite, soit un total de 3,299 Md€ d’indus notifiés pour l’exercice 2016. Il est retenu une hypothèse où la mesure proposée, qui vient en complément des dispositifs d’ores et déjà existants, permettrait de recouvrer 3 % des indus générés sur un seul exercice, l’impact financier de la réforme étant donc de 99 M€ en année pleine.
 
-###### ● Soldes des créances de CMU-c à recouvrer auprès des organismes complémentaires
+- Soldes des créances de CMU-c à recouvrer auprès des organismes complémentaires
 
 Pour les factures 2015-2016, le solde à recouvrer s’élevait à 11 560 000 € au 31 janvier 2018. Pour les factures 2017, ce solde était de 40 380 000 € au 31 mars 2018, soit un total de 51 940 000 €.
 
@@ -14065,7 +14066,7 @@ Il n’existe en revanche aucun indicateur permettant de comptabiliser l’impac
 
 Dans l’hypothèse où la mesure proposée permettrait de recouvrer 10 % des sommes en jeu, l’impact de la mesure serait de 5 M€ pour chaque exercice.
 
-● Possibilité de majorer le plan de recouvrement personnalisé en cas de fraude pour la branche famille : selon une estimation de la CNAF, le montant des indus qui pourrait être recouvré est de 72 M€ à horizon 2021. En 2017, 291 M€ d’origine frauduleuse ont été notifiés. Au 31 décembre 2017, le taux de recouvrement des indus frauduleux est de 59,8 % au bout de 48 mois et celui des indus non frauduleux est de 86,6 % au bout de 24 mois.
+- Possibilité de majorer le plan de recouvrement personnalisé en cas de fraude pour la branche famille : selon une estimation de la CNAF, le montant des indus qui pourrait être recouvré est de 72 M€ à horizon 2021. En 2017, 291 M€ d’origine frauduleuse ont été notifiés. Au 31 décembre 2017, le taux de recouvrement des indus frauduleux est de 59,8 % au bout de 48 mois et celui des indus non frauduleux est de 86,6 % au bout de 24 mois.
 
 <!-- tableau id=p426-t361 pages=426 -->
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2018 (rectificatif) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2019 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2020 R | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2021 P | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2022 p |
@@ -14092,15 +14093,15 @@ Sans objet.
 
 La mesure aboutira à une meilleure prise en compte de la situation financière globale des allocataires dans le cadre du recouvrement des indus, avec une dimension plus protectrice que les règles actuelles pour les foyers les plus fragiles.
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Sans objet.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
-#### • Impacts sur l’égalité entre les femmes et les hommes
+#### Impacts sur l’égalité entre les femmes et les hommes
 
 Sans objet.
 
@@ -14128,9 +14129,9 @@ Cette mesure ne nécessite ni allocation de moyens supplémentaires, ni recrutem
 
 La mise en œuvre de la mesure nécessitera :
 
-• de modifier l’article R. 133-9-2 du code de la sécurité sociale pour préciser les modalités de notification au débiteur de la mise en œuvre de la fongibilité des indus ;
+- de modifier l’article R. 133-9-2 du code de la sécurité sociale pour préciser les modalités de notification au débiteur de la mise en œuvre de la fongibilité des indus ;
 
-• de fixer, dans un décret simple :
+- de fixer, dans un décret simple :
 
 -le pourcentage de majoration de la retenue pouvant être appliqué par l’organisme débiteur de prestations familiales en cas de récupération de prestations obtenues de manière frauduleuse ;
 
@@ -14908,21 +14909,21 @@ La délivrance de prestations adaptées à la situation économique actuelle des
 
 La modernisation de la délivrance des prestations sociales permettra de répondre à plusieurs finalités :
 
-• Adapter le calcul des prestations à la situation réelle des personnes et à leurs changements de situations ;
+- Adapter le calcul des prestations à la situation réelle des personnes et à leurs changements de situations ;
 
-• Simplifier les démarches des allocataires ;
+- Simplifier les démarches des allocataires ;
 
-• Renforcer l’accès au droit en limitant le non-recours
+- Renforcer l’accès au droit en limitant le non-recours
 
 <!-- p. 458 -->
 <!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 <!-- pied-page: 458 • PLFSS 2019 - Annexe 9 -->
 
-#### • Impact sur les jeunes
+#### Impact sur les jeunes
 
 Les jeunes entrant sur le marché du travail connaîtront une actualisation immédiate de leurs droits dès leur prise d’activité.
 
-#### • Impact sur les personnes en situation de handicap
+#### Impact sur les personnes en situation de handicap
 
 Néant
 

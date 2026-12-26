@@ -53,8 +53,6 @@ MME. SANDRINE ROUSSEAU Rapporteure pour la branche vieillesse, Députée
 
 Rapporteur pour la branche accidents du travail et maladies professionnelles, Député
 
-——
-
 TOME II COMMENTAIRE DES ARTICLES
 
 ET ANNEXES
@@ -160,13 +158,11 @@ B.  UN CHAMP ISSU DE LA COMPTABILITÉ EUROPÉENNE
 
 Les Asso sont l’un des trois sous-secteurs du système européen des comptes nationaux (SEC) établi par la direction générale des statistiques de la Commission européenne (Eurostat), avec celui des APU centrales (Apuc), lequel regroupe l’État et les organismes divers d’administration centrale (Odac), et celui des APU locales, correspondant aux collectivités territoriales et à leurs établissements.
 
-● Depuis 2010, les Asso sont définies au paragraphe 20.67 de la nomenclature du SEC comme « toutes les unités de sécurité sociale, indépendamment du niveau administratif qui gère ou administre les régimes », étant entendu que « si un régime de sécurité sociale ne répond pas aux critères requis pour être qualifié d’unité institutionnelle, il est classé avec son unité mère dans l’un des autres sous-secteurs des APU » et que « si les hôpitaux publics fournissent un service non marchand à la communauté [...] et sont contrôlés par des régimes de sécurité sociale, ils sont classés dans le sous-secteur de la sécurité sociale ».
+- Depuis 2010, les Asso sont définies au paragraphe 20.67 de la nomenclature du SEC comme « toutes les unités de sécurité sociale, indépendamment du niveau administratif qui gère ou administre les régimes », étant entendu que « si un régime de sécurité sociale ne répond pas aux critères requis pour être qualifié d’unité institutionnelle, il est classé avec son unité mère dans l’un des autres sous-secteurs des APU » et que « si les hôpitaux publics fournissent un service non marchand à la communauté [...] et sont contrôlés par des régimes de sécurité sociale, ils sont classés dans le sous-secteur de la sécurité sociale ».
 
 Elles regroupent deux catégories :
 
-- les régimes de sécurité sociale, qui « couvrent l’ensemble de la collectivité ou d’importantes parties de celle-ci et qui sont imposés, contrôlés et financés par les APU » et ne constituent donc que le volet public de l’assurance sociale – soit les « régimes dans lesquels les participants sont obligés de souscrire une assurance, ou incités à le faire, par un tiers en vue de se prémunir contre certains risques sociaux ou certaines situations qui peuvent affecter négativement leur bien-être ou celui des personnes à leur charge » –, au sein desquels la
-
-(1) LFRSS nos 2011-894 du 28 juillet 2011 et 2014-892 du 8 août 2014. (2) Cette disposition reprend et adapte l’ancien article 7 de la loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques, abrogée par le III de l’article 1er (chapitres Ier et II) et le III de l’article 30 (chapitres III à V) de la loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques.
+- les régimes de sécurité sociale, qui « couvrent l’ensemble de la collectivité ou d’importantes parties de celle-ci et qui sont imposés, contrôlés et financés par les APU » et ne constituent donc que le volet public de l’assurance sociale – soit les « régimes dans lesquels les participants sont obligés de souscrire une assurance, ou incités à le faire, par un tiers en vue de se prémunir contre certains risques sociaux ou certaines situations qui peuvent affecter négativement leur bien-être ou celui des personnes à leur charge » –, au sein desquels la (1) LFRSS nos 2011-894 du 28 juillet 2011 et 2014-892 du 8 août 2014. (2) Cette disposition reprend et adapte l’ancien article 7 de la loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques, abrogée par le III de l’article 1er (chapitres Ier et II) et le III de l’article 30 (chapitres III à V) de la loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques.
 
 <!-- p. 9 -->
 <!-- entete-page: — 9 — -->
@@ -179,7 +175,7 @@ nomenclature française distingue trente-deux Robss, ainsi que les régimes de r
 
 Dès lors, l’agrégat des Asso est d’abord comptable : ses données sont produites par l’Institut national de la statistique et des études économiques (Insee) au moment de l’établissement des comptes de la Nation.
 
-● À l’inverse, outre qu’il résulte d’un choix du législateur organique, habilité par le vingtième alinéa de l’article 34 de la Constitution (2) à prévoir les conditions dans lesquelles et les réserves sous lesquelles les LFSS « déterminent les conditions générales de son équilibre financier et, compte tenu de leurs prévisions de recettes, fixent ses objectifs de dépenses », l’échelon des Robss répond à une logique institutionnelle, dont les états sont arrêtés lors de la Commission des comptes de la sécurité sociale (CCSS).
+- À l’inverse, outre qu’il résulte d’un choix du législateur organique, habilité par le vingtième alinéa de l’article 34 de la Constitution (2) à prévoir les conditions dans lesquelles et les réserves sous lesquelles les LFSS « déterminent les conditions générales de son équilibre financier et, compte tenu de leurs prévisions de recettes, fixent ses objectifs de dépenses », l’échelon des Robss répond à une logique institutionnelle, dont les états sont arrêtés lors de la Commission des comptes de la sécurité sociale (CCSS).
 
 Comprenant les régimes auxquels les assurés doivent obligatoirement être affiliés pour la couverture des risques sociaux auxquels ils peuvent être confrontés, les Robss excluent par nature :
 
@@ -204,7 +200,7 @@ CEUX DES ASSO ET CEUX DE LA SÉCURITÉ SOCIALE
 
 Note : Agence de garantie des salaires (AGS) ; revenu de solidarité active (RSA) ; allocation aux adultes handicapés (AAH). Source : bilan des relations financières entre l’État et la sécurité sociale (octobre 2024) (1).
 
-● Dans la triple mesure où les sommes amorties par la Cades sont enregistrées comme une recette des Asso (cf. infra le commentaire de l’article 12), où les régimes de retraite complémentaires sont, nonobstant des disparités de l’un à l’autre, en excédent global et qu’il en va de même de l’assurance chômage, leur inclusion dans l’article liminaire conduit à ce qu’il affiche selon les années un équilibre ou un excédent, alors que les Robss et le FSV sont en déficit.
+- Dans la triple mesure où les sommes amorties par la Cades sont enregistrées comme une recette des Asso (cf. infra le commentaire de l’article 12), où les régimes de retraite complémentaires sont, nonobstant des disparités de l’un à l’autre, en excédent global et qu’il en va de même de l’assurance chômage, leur inclusion dans l’article liminaire conduit à ce qu’il affiche selon les années un équilibre ou un excédent, alors que les Robss et le FSV sont en déficit.
 
 Sur le fondement du 8° de l’article L.O. 111-4-1 du code de la sécurité sociale, le PLFSS est désormais accompagné d’une annexe « présentant les perspectives d’évolution des recettes, des dépenses et du solde du régime d’assurance chômage et des régimes de retraite complémentaire légalement obligatoires pour l’année en cours et l’année à venir ainsi que l’impact sur ces perspectives des mesures nouvelles envisagées et précisant le nombre de leurs cotisants actifs et, pour chacun des régimes de retraite complémentaire, le nombre de retraités titulaires de droits propres ».
 
@@ -213,7 +209,7 @@ Sur le fondement du 8° de l’article L.O. 111-4-1 du code de la sécurité soc
 <!-- p. 11 -->
 <!-- entete-page: — 11 — -->
 
-● D’après l’annexe 8 du PLFSS, les régimes de retraite complémentaire verraient leur excédent passer de 7,5 milliards d’euros en 2024 à 5,9 milliards d’euros en 2025 car les prestations ralentiraient moins vite que la masse salariale.
+- D’après l’annexe 8 du PLFSS, les régimes de retraite complémentaire verraient leur excédent passer de 7,5 milliards d’euros en 2024 à 5,9 milliards d’euros en 2025 car les prestations ralentiraient moins vite que la masse salariale.
 
 ÉVOLUTION DES CHARGES, DES PRODUITS ET DU RÉSULTAT DES RÉGIMES DE RETRAITE
 
@@ -234,7 +230,7 @@ Le Conseil d’orientation des retraites (COR), dans son rapport annuel de juin 
 <!-- p. 12 -->
 <!-- entete-page: — 12 — -->
 
-● Le résultat financier de l’assurance chômage serait positif à moyen terme, ses dépenses croissant moins vite que ses recettes de 2022 à 2024 puis ces premières baissant à compter de l’année en cours – toutes choses égales par ailleurs tant des réformes ou des retournements de conjoncture n’appelant pas de commentaire dans le présent rapport sont susceptibles d’intervenir.
+- Le résultat financier de l’assurance chômage serait positif à moyen terme, ses dépenses croissant moins vite que ses recettes de 2022 à 2024 puis ces premières baissant à compter de l’année en cours – toutes choses égales par ailleurs tant des réformes ou des retournements de conjoncture n’appelant pas de commentaire dans le présent rapport sont susceptibles d’intervenir.
 
 Si l’Unedic projette un excédent de 3,6 milliards d’euros en 2024 puis de 6,6 milliards d’euros en 2025, le Gouvernement envisage dans l’annexe 8 du PLFSS que ces résultats soient de 0,6 milliard d’euros puis de 3,5 milliards d’euros : on lit dans cette dernière que « sous l’hypothèse que les acquis des réformes de 2019 à 2021 [...] soient maintenus », l’amélioration « serait portée principalement par [...] la montée en charge de la contra-cyclicité [...] ; [...] la masse salariale [ferait] plus que compenser les prélèvements sur les recettes en 2025 » (1).
 
@@ -298,7 +294,7 @@ S’agissant de l’inflation (1), son taux retrouverait d’ici à la bascule e
 
 - ses effets sur les conditions d’émission de titres par l’Agence centrale des organismes de sécurité sociale (Acoss), la Cades et les régimes tiers aux Robss vont dépendre de ce qui prévaudra entre le retour de la politique monétaire à un épisode moins conventionnel, avec une baisse des taux, et l’appréciation des marchés sur la signature propre des emprunteurs publics français, moins encourageante.
 
-● Saisi sur le fondement du IV de l’article 61 de la loi organique relative aux lois de finances, le HCFP a estimé dans son avis (2) que :
+- Saisi sur le fondement du IV de l’article 61 de la loi organique relative aux lois de finances, le HCFP a estimé dans son avis (2) que :
 
 - « les prévisions de croissance, de masse salariale et d’inflation du Gouvernement pour 2024 sont réalistes » ; (1) L’inflation n’est pas ici mesurée par l’indice des prix à la consommation harmonisé (IPCH), lequel permet d’apprécier les exigences en matière de stabilité des prix à l’échelle européenne, mais par l’IPC, dans lequel seule la part des dépenses de protection sociale et d’éducation à la charge du consommateur compte et le poids de l’énergie y est plus important, ce qui a pour effet de pondérer de façon différente la part respective des différentes catégories de dépense des ménages. La Banque de France retient souvent le premier indicateur ; l’Insee et les directions de la sécurité sociale (DSS) et du budget (DB) privilégient le second. (2) Avis du HCFP n° 2024-3 du 8 octobre 2024.
 
@@ -362,11 +358,11 @@ Appelé à apprécier le « réalisme » des prévisions de recettes et de dépe
 
 Le rapporteur général déplore de son côté le considérable amaigrissement des informations contenues dans le RESF joint au PLF et l’absence de transmission des deux rapports prévus par l’article 24 de la LPFP (2).
 
-● Les recettes des Asso croîtraient de 27,2 milliards d’euros (3,6 %) entre 2023 et 2024 puis de 24,9 milliards d’euros (3,2 %) entre 2024 et 2025.
+- Les recettes des Asso croîtraient de 27,2 milliards d’euros (3,6 %) entre 2023 et 2024 puis de 24,9 milliards d’euros (3,2 %) entre 2024 et 2025.
 
 S’agissant des produits affectés aux organismes de sécurité sociale, le HCFP fait valoir que pour 2024, « la revalorisation du salaire minimum interprofessionnel de croissance (SMIC) en novembre, qui entraînera une hausse des allègements de cotisations sur les deux derniers mois de l’année et n’a pas été prise en compte dans la prévision [de l’exécutif] constitue un aléa baissier », tandis qu’en sens inverse, pour 2025, « la réduction prévue des allègements généraux de cotisations sociales pourrait commencer à peser sur l’emploi et conduire à un redressement des gains de productivité plus marqué que prévu par le Gouvernement ».
 
-● Les dépenses des Asso croîtraient de 41,1 milliards d’euros (5,6 %) entre 2023 et 2024 puis de 18,6 milliards d’euros (2,4 %) entre 2024 et 2025.
+- Les dépenses des Asso croîtraient de 41,1 milliards d’euros (5,6 %) entre 2023 et 2024 puis de 18,6 milliards d’euros (2,4 %) entre 2024 et 2025.
 
 (1) Articles 2, 3 et 18 et rapport annexé de la loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027. (2) « Le Gouvernement transmet chaque année au Parlement, au plus tard le premier mardi d’octobre, une décomposition, exprimée en pourcentage du produit intérieur brut et en milliards d’euros courants, du solde du sous-secteur des administrations de sécurité sociale entre les régimes obligatoires de base de sécurité sociale et les organismes concourant à leur financement, les organismes concourant à l’amortissement de leur dette ou à la mise en réserve de recettes à leur profit, les autres régimes d’assurance sociale et les organismes divers de sécurité sociale, pour l’année en cours et l’année à venir. Le Gouvernement transmet chaque année au Parlement, au plus tard le 1er juin, cette même décomposition du solde du sous-secteur des administrations de sécurité sociale pour l’exercice clos. »
 
@@ -481,7 +477,7 @@ COMPTES SOCIAUX POST-CRISE SANITAIRE
 
 \1.  Les recettes se tassent dans le sillage d’une activité qui peine à repartir à la hausse et d’une inflation qui ralentit
 
-● Les ressources nettes des régimes de base et du FSV se sont élevées à 600 milliards d’euros en 2023, soit une augmentation de 4,8 % par rapport à 2022. Cette hausse dynamique reflétait notamment la persistance d’un niveau d’inflation encore élevé (+ 4,8 % en moyenne annuelle hors tabac).
+- Les ressources nettes des régimes de base et du FSV se sont élevées à 600 milliards d’euros en 2023, soit une augmentation de 4,8 % par rapport à 2022. Cette hausse dynamique reflétait notamment la persistance d’un niveau d’inflation encore élevé (+ 4,8 % en moyenne annuelle hors tabac).
 
 En 2024, la dynamique des recettes ralentirait (+ 4,2 %) sous le double effet d’une croissance peu dynamique (+ 1,1 % en volume) et de la normalisation de l’inflation (2 %). Plusieurs effets favorables sont néanmoins attendus sur les recettes :
 
@@ -494,11 +490,11 @@ En 2024, la dynamique des recettes ralentirait (+ 4,2 %) sous le double effet d�
 
 - un effet à la hausse des mesures adoptées en lois financières par rapport aux années passées (+ 0,7 point).
 
-● Les recettes de cotisations sociales augmenteraient de 4 % sous l’effet principal de l’évolution des cotisations du secteur privé qui progresseraient plus vite que la masse salariale privée soumise à cotisations (+ 3,2 % en moyenne annuelle). Cet écart positif pour les recettes de la sécurité sociale s’explique en grande partie par la fin de la phase de forte hausse des allégements généraux de cotisations consécutives aux évolutions du Smic intervenues ces dernières années. La hausse du montant des allégements généraux s’établirait en effet à 0,8 % contre 10,1 % en 2023. Ce seul ralentissement de la dynamique des allégements généraux expliquerait 0,8 point de la hausse des cotisations du secteur privé.
+- Les recettes de cotisations sociales augmenteraient de 4 % sous l’effet principal de l’évolution des cotisations du secteur privé qui progresseraient plus vite que la masse salariale privée soumise à cotisations (+ 3,2 % en moyenne annuelle). Cet écart positif pour les recettes de la sécurité sociale s’explique en grande partie par la fin de la phase de forte hausse des allégements généraux de cotisations consécutives aux évolutions du Smic intervenues ces dernières années. La hausse du montant des allégements généraux s’établirait en effet à 0,8 % contre 10,1 % en 2023. Ce seul ralentissement de la dynamique des allégements généraux expliquerait 0,8 point de la hausse des cotisations du secteur privé.
 
 Le coût des exonérations de cotisations relatives aux réductions de cotisations maladie et famille des salariés (« bandeaux maladie et famille ») est atténué à hauteur de 300 millions d’euros par le « gel des points de sortie » de ces bandeaux à hauteur respectivement de 2,5 et 3,5 Smic applicable au 31 décembre 2023 (1). La revalorisation indiciaire de 1,5 % intervenue en juillet 2023 qui produit ses effets en année pleine et l’attribution de 5 points d’indice à l’ensemble des agents publics au 1er janvier 2024 tirent les cotisations du secteur public à la hausse (+ 3,4 %).
 
-● S’agissant des ressources fiscales, la hausse serait de 4,4 %, un niveau plus élevé qu’en 2023. Cette hausse s’explique toutefois partiellement par la réaffectation de 0,15 point de CSG à la branche autonomie en provenance de la Cades. Cet effet de périmètre accroît à lui seul de 2,6 milliards d’euros les recettes de la CSG affectées aux régimes de base de la sécurité sociale. Contrepartie de la forte hausse des dépenses de prestations légales (cf. infra), les recettes de la CSG portant sur les revenus de remplacement sont en nette augmentation (+ 5,3 % contre + 4,7 % en 2023), davantage que celles de la CSG portant sur les revenus d’activité (+ 3,1 % contre + 4,5 % en 2023).
+- S’agissant des ressources fiscales, la hausse serait de 4,4 %, un niveau plus élevé qu’en 2023. Cette hausse s’explique toutefois partiellement par la réaffectation de 0,15 point de CSG à la branche autonomie en provenance de la Cades. Cet effet de périmètre accroît à lui seul de 2,6 milliards d’euros les recettes de la CSG affectées aux régimes de base de la sécurité sociale. Contrepartie de la forte hausse des dépenses de prestations légales (cf. infra), les recettes de la CSG portant sur les revenus de remplacement sont en nette augmentation (+ 5,3 % contre + 4,7 % en 2023), davantage que celles de la CSG portant sur les revenus d’activité (+ 3,1 % contre + 4,5 % en 2023).
 
 Les autres impôts et taxes connaissent une hausse plus mesurée de 2,9 %. Hors mesures nouvelles sur 2024, leur évolution spontanée ralentirait à 2,3 %, notamment du fait d’une inflation moins élevée qu’en 2023. La hausse de la TVA serait deux fois moins importante qu’en 2023 (+ 1,6 % contre + 3,2 %) sous l’effet du ralentissement des emplois taxables qui constituent sa base (2).
 
@@ -511,7 +507,7 @@ Les autres impôts et taxes connaissent une hausse plus mesurée de 2,9 %. Hors 
 
 \2.  Les dépenses rebondiraient en 2024 sous l’effet principal des revalorisations des prestations liées au décalage de l’effet de l’inflation
 
-● En 2024, les dépenses s’accroîtraient de 5,3 %. C’est une accélération de plus de 2 points par rapport à l’année précédente (+ 3,1 %), certes marquée par la quasi-extinction des dépenses exceptionnelles liées à la crise sanitaire. Le dynamisme des dépenses serait essentiellement porté par l’évolution des prestations légales (+ 5,4 % sur une assiette représentant 93 % de l’ensemble des dépenses).
+- En 2024, les dépenses s’accroîtraient de 5,3 %. C’est une accélération de plus de 2 points par rapport à l’année précédente (+ 3,1 %), certes marquée par la quasi-extinction des dépenses exceptionnelles liées à la crise sanitaire. Le dynamisme des dépenses serait essentiellement porté par l’évolution des prestations légales (+ 5,4 % sur une assiette représentant 93 % de l’ensemble des dépenses).
 
 La croissance spontanée des dépenses en volume demeurerait le principal contributeur à la hausse des prestations légales (3,1 points), notamment du fait de la prise en compte dans l’Ondam des mesures liées aux négociations conventionnelles. La part des revalorisations légales s’accroîtrait toutefois sensiblement par rapport à l’année 2023 puisqu’elles contribueraient à 2,8 points à cette hausse. L’accélération de « l’effet revalorisation », alors que l’inflation en moyenne annuelle est attendue à la baisse en 2024 (2 %), s’explique par les règles d’indexation des prestations sociales qui répercute l’effet de l’inflation avec un décalage d’un an (1).
 
@@ -527,9 +523,7 @@ Les autres dépenses hors prestations légales, qui représentent un peu plus de
 
 - des dépenses relevant de l’Ondam au titre du Fonds d’intervention régional pour le financement de la permanence des soins en établissement de santé ;
 
-- des transferts versés aux départements par la Caisse nationale de solidarité pour l’autonomie (CNSA) soutenus par une dotation exceptionnelle de 150 millions
-
-(1) Le mode de calcul de la revalorisation annuelle des prestations sociales fait l’objet de développements plus détaillés au commentaire de l’article 23.
+- des transferts versés aux départements par la Caisse nationale de solidarité pour l’autonomie (CNSA) soutenus par une dotation exceptionnelle de 150 millions (1) Le mode de calcul de la revalorisation annuelle des prestations sociales fait l’objet de développements plus détaillés au commentaire de l’article 23.
 
 <!-- p. 25 -->
 <!-- entete-page: — 25 — -->
@@ -726,7 +720,7 @@ DU POINT DE VUE DE LEUR PROTECTION SOCIALE
 
 \1.  L’affiliation au régime de protection sociale des non-salariés agricoles répond à des règles spécifiques
 
-● Les règles d’assujettissement au régime de protection sociale des non-salariés des professions agricoles sont fixées aux articles L. 722-1 et suivants du code rural et de la pêche maritime. À la différence des salariés et des travailleurs indépendants, l’affiliation au régime des non-salariés agricoles dépend de l’activité exercée par l’assuré, laquelle doit être de nature « agricole ». Entrent par exemple dans cette catégorie les activités de culture et élevage, les travaux agricoles, les travaux forestiers, la conchyliculture ou la pisciculture (1).
+- Les règles d’assujettissement au régime de protection sociale des non-salariés des professions agricoles sont fixées aux articles L. 722-1 et suivants du code rural et de la pêche maritime. À la différence des salariés et des travailleurs indépendants, l’affiliation au régime des non-salariés agricoles dépend de l’activité exercée par l’assuré, laquelle doit être de nature « agricole ». Entrent par exemple dans cette catégorie les activités de culture et élevage, les travaux agricoles, les travaux forestiers, la conchyliculture ou la pisciculture (1).
 
 L’affiliation dépend également de « l’importance » de l’activité agricole qui est appréciée au regard de l’activité minimale d’assujettissement (AMA) (2). En application de l’article L. 722-5 du code rural et de la pêche maritime, le critère lié à l’activité minimale d’assujettissement est satisfait lorsqu’est remplie l’une des conditions suivantes :
 
@@ -736,7 +730,7 @@ L’affiliation dépend également de « l’importance » de l’activité agri
 
 3° Lorsque les revenus professionnels constitutifs de l’assiette de cotisations sont au moins égaux à l’assiette forfaitaire applicable aux exploitants nouvellement installés pour leurs cotisations d’assurance vieillesse individuelle (AVI – cf. infra) (4).
 
-● Certaines règles spécifiques s’appliquent également dans certains cas. Par exemple, en cas de co-exploitation ou d’exploitation sous forme sociétaire, les membres ou associés participant aux travaux sont considérés comme chefs d’exploitation lorsque l’activité minimale de l’exploitation répond aux critères fixés aux 1° ou 2° présentés ci-dessus (5).
+- Certaines règles spécifiques s’appliquent également dans certains cas. Par exemple, en cas de co-exploitation ou d’exploitation sous forme sociétaire, les membres ou associés participant aux travaux sont considérés comme chefs d’exploitation lorsque l’activité minimale de l’exploitation répond aux critères fixés aux 1° ou 2° présentés ci-dessus (5).
 
 (1) Article L. 722-1 du code rural et de la pêche maritime. (2) Article L. 722-4 du code rural et de la pêche maritime. (3) Article L. 722-5-1 du code rural et de la pêche maritime. (4) La présentation des deux étages forfaitaire et proportionnel de la pension de vieillesse de base des non-salariés agricoles fait l’objet de développements plus détaillés dans le commentaire de l’article 22. (5) III de l’article L. 722-5 du code rural et de la pêche maritime.
 
@@ -745,7 +739,7 @@ L’affiliation dépend également de « l’importance » de l’activité agri
 
 \2.  Les non-salariés agricoles se répartissent dans différents statuts
 
-● Toutes les personnes assujetties au régime des non-salariés agricoles ne relèvent toutefois pas du même statut. L’on distingue ainsi trois catégories d’assurés (1) :
+- Toutes les personnes assujetties au régime des non-salariés agricoles ne relèvent toutefois pas du même statut. L’on distingue ainsi trois catégories d’assurés (1) :
 
 - le chef d’exploitation ou d’entreprise agricole ;
 
@@ -768,7 +762,7 @@ LEUR NIVEAU DE COUVERTURE DU RISQUE VIEILLESSE VARIENT SELON LEUR STATUT
 
 \1.  L’effort contributif des non-salariés agricole dépend de leur statut
 
-● Les cotisations dont sont redevables les non-salariés agricoles dépendent de leur statut et du caractère principal ou secondaire de leur activité. S’agissant des cotisations d’assurance vieillesse, ces différences s’expliquent en partie par la couverture inégale dont bénéficient les agriculteurs en matière de protection contre le risque vieillesse. Le régime de retraite de base des non-salariés agricoles est construit sur deux étages (1) : l’un forfaitaire – l’assurance vieillesse individuelle (AVI) – et l’autre proportionnel – l’assurance vieillesse agricole (AVA). Seule la retraite proportionnelle fait intervenir le revenu des agriculteurs dans son calcul, la retraite forfaitaire étant uniquement modulée en fonction de la durée d’assurance dans le régime des non‑salariés agricoles. Or, les non-salariés agricoles ne sont pas tous couverts par la retraite forfaitaire puisque seuls les agriculteurs exerçant à titre principal ou exclusif sont redevables de la cotisation d’assurance vieillesse individuelle (2).
+- Les cotisations dont sont redevables les non-salariés agricoles dépendent de leur statut et du caractère principal ou secondaire de leur activité. S’agissant des cotisations d’assurance vieillesse, ces différences s’expliquent en partie par la couverture inégale dont bénéficient les agriculteurs en matière de protection contre le risque vieillesse. Le régime de retraite de base des non-salariés agricoles est construit sur deux étages (1) : l’un forfaitaire – l’assurance vieillesse individuelle (AVI) – et l’autre proportionnel – l’assurance vieillesse agricole (AVA). Seule la retraite proportionnelle fait intervenir le revenu des agriculteurs dans son calcul, la retraite forfaitaire étant uniquement modulée en fonction de la durée d’assurance dans le régime des non‑salariés agricoles. Or, les non-salariés agricoles ne sont pas tous couverts par la retraite forfaitaire puisque seuls les agriculteurs exerçant à titre principal ou exclusif sont redevables de la cotisation d’assurance vieillesse individuelle (2).
 
 Il existe ainsi quatre types de cotisations d’assurance vieillesse au régime des non-salariés agricoles (3) :
 
@@ -776,9 +770,7 @@ Il existe ainsi quatre types de cotisations d’assurance vieillesse au régime 
 
 - une cotisation plafonnée due par le chef d’exploitation ou d’entreprise agricole pour lui-même au titre de l’assurance vieillesse agricole. Cette cotisation est calculée au taux de 11,55 % (5). Elle s’applique sur la base d’une assiette minimale de 600 fois le Smic horaire agricole pour les chefs d’exploitation ou d’entreprise agricole (6 990 euros en 2024) (6). Cette cotisation correspond à la couverture d’une partie de l’assurance vieillesse agricole ;
 
-- une cotisation forfaitaire due par le chef d’exploitation ou d’entreprise agricole pour chaque aide familial ou conjoint collaborateur de son exploitation. Le taux de cette cotisation est le même que celui de la cotisation plafonnée due au titre
-
-(1) Article L. 732-24 du code rural et de la pêche maritime. (2) Le régime de retraite de base des non-salariés agricoles fait l’objet d’une présentation plus détaillée dans le commentaire de l’article 22. (3) Article L. 731-42 du code rural et de la pêche maritime. (4) Article D. 731-121 et 1° de l’article D. 731-120 du code rural et de la pêche maritime. (5) Article D. 731-122 du code rural et de la pêche maritime. (6) 2° de l’article D. 731-120 du code rural et de la pêche maritime.
+- une cotisation forfaitaire due par le chef d’exploitation ou d’entreprise agricole pour chaque aide familial ou conjoint collaborateur de son exploitation. Le taux de cette cotisation est le même que celui de la cotisation plafonnée due au titre (1) Article L. 732-24 du code rural et de la pêche maritime. (2) Le régime de retraite de base des non-salariés agricoles fait l’objet d’une présentation plus détaillée dans le commentaire de l’article 22. (3) Article L. 731-42 du code rural et de la pêche maritime. (4) Article D. 731-121 et 1° de l’article D. 731-120 du code rural et de la pêche maritime. (5) Article D. 731-122 du code rural et de la pêche maritime. (6) 2° de l’article D. 731-120 du code rural et de la pêche maritime.
 
 <!-- p. 37 -->
 <!-- entete-page: — 37 — -->
@@ -789,7 +781,7 @@ de l’assurance vieillesse agricole des chefs d’exploitation (11,55 %) (1), m
 
 Tandis que les deux premières cotisations s’appliquent aux revenus pris dans la limite du plafond annuel de la sécurité sociale, la dernière cotisation s’applique sur la totalité du revenu du chef d’exploitation ou d’entreprise agricole.
 
-● En l’état actuel du droit, les règles de cotisations d’assurance vieillesse applicables aux non-salariés agricoles à compter du 1er janvier 2026 seraient donc les suivantes :
+- En l’état actuel du droit, les règles de cotisations d’assurance vieillesse applicables aux non-salariés agricoles à compter du 1er janvier 2026 seraient donc les suivantes :
 
 (1) Article D. 731-123 du code rural et de la pêche maritime. (2) 3° de l’article D. 731-120 du code rural et de la pêche maritime.
 
@@ -834,11 +826,9 @@ A.  LES COTISATIONS D’ASSURANCE VIEILLESSE DE BASE SERAIENT
 
 RÉORGANISÉES EN MÊME TEMPS QUE LES ASSIETTES MINIMALES SERAIENT HARMONISÉES
 
-● D’une part, le 5° du I réorganise les cotisations dues par les non-salariés agricoles pour n’en retenir que deux :
+- D’une part, le 5° du I réorganise les cotisations dues par les non-salariés agricoles pour n’en retenir que deux :
 
-- une cotisation due par les chefs d’exploitation ou d’entreprise agricole, qu’ils exercent leur activité à titre principal ou secondaire, dont une partie porterait
-
-(1) Article L. 731-11 du code rural et de la pêche maritime. (2) Article L. 731-10-1 du code rural et de la pêche maritime.
+- une cotisation due par les chefs d’exploitation ou d’entreprise agricole, qu’ils exercent leur activité à titre principal ou secondaire, dont une partie porterait (1) Article L. 731-11 du code rural et de la pêche maritime. (2) Article L. 731-10-1 du code rural et de la pêche maritime.
 
 <!-- p. 40 -->
 <!-- entete-page: — 40 — -->
@@ -849,7 +839,7 @@ sur les revenus retenus dans la limite du plafond de la sécurité sociale (coti
 
 Aussi, la seule distinction qui serait faite entre les non-salariés agricoles relèverait de leur statut et non du caractère accessoire ou non de leur activité ce qui contribuera à une simplification bienvenue.
 
-● La nouvelle rédaction de l’article L. 731-42 du code rural et de la pêche maritime maintient le principe d’une assiette minimale pour les cotisations des chefs d’exploitation ou d’entreprise agricole et d’une assiette forfaitaire pour les aides familiaux et les conjoints collaborateurs.
+- La nouvelle rédaction de l’article L. 731-42 du code rural et de la pêche maritime maintient le principe d’une assiette minimale pour les cotisations des chefs d’exploitation ou d’entreprise agricole et d’une assiette forfaitaire pour les aides familiaux et les conjoints collaborateurs.
 
 L’assiette minimale unique des chefs d’exploitation ou d’entreprise agricole correspondrait à l’actuelle assiette minimale de la cotisation d’assurance vieillesse agricole, soit 600 fois le Smic horaire agricole. Elle resterait donc supérieure à l’assiette minimale des travailleurs indépendants, laquelle est fixée à 450 fois le Smic horaire (2). L’assiette forfaitaire des aides familiaux et conjoints collaborateurs serait quant à elle augmentée à 600 fois le Smic horaire, ce qui a pour effet d’augmenter leur effort contributif et de renforcer les droits qu’ils se constituent pour leurs retraites. Ces modifications relèvent du domaine réglementaire et ne sont donc pas prévues expressément par l’article 3.
 
@@ -866,7 +856,7 @@ AGRICOLES SERAIT PROGRESSIVEMENT ALIGNÉ SUR CELUI DES TRAVAILLEURS INDÉPENDANT
 
 \1.  Les taux de cotisations d’assurance vieillesse des non-salariés agricoles seraient rehaussés
 
-● La nouvelle rédaction de l’article L. 731-42 du code rural et de la pêche maritime prévoit que les taux applicables aux cotisations plafonnée et déplafonnée dues par les chefs d’exploitation ou d’entreprise agricole soient fixés par référence à ceux applicables aux travailleurs indépendants (huitième alinéa de l’article 3). Concrètement, ces taux seraient ainsi portés respectivement à 17,87 % et 0,72 %.
+- La nouvelle rédaction de l’article L. 731-42 du code rural et de la pêche maritime prévoit que les taux applicables aux cotisations plafonnée et déplafonnée dues par les chefs d’exploitation ou d’entreprise agricole soient fixés par référence à ceux applicables aux travailleurs indépendants (huitième alinéa de l’article 3). Concrètement, ces taux seraient ainsi portés respectivement à 17,87 % et 0,72 %.
 
 Il convient de relever qu’en application de la réforme de l’assiette sociale des travailleurs indépendants prévue dans la loi de financement de la sécurité sociale pour 2024, le taux de cotisation déplafonnée des chefs d’exploitation ou d’entreprise agricole a déjà fait l’objet d’une hausse de 0,12 point qui doit s’appliquer au 1er janvier 2026 (1).
 
@@ -891,7 +881,7 @@ Le rapporteur général regrette que l’annexe 9 ne présente pas l’impact de
 
 L’impact financier de cette mesure serait relativement limité à l’échelle des Robss puisqu’il serait de 38 millions d’euros par an en 2029. La moitié de cet effort supplémentaire serait portée par les non-salariés agricoles exerçant à titre secondaire alors qu’ils ne représentent que 12 % de la population affiliée au régime. Si cet effort peut paraître conséquent en première analyse, il conduira toutefois ces personnes à constituer davantage de droits à la retraite. Elles pourront en outre bénéficier de l’ouverture du droit aux minima de pensions du régime agricole – de base comme complémentaire – prévue à l’article 22.
 
-● L’augmentation du taux de cotisation des chefs d’exploitation et d’entreprise agricole exerçant leur activité à titre principal serait effective le 1er janvier 2026, de façon concomitante à l’entrée en vigueur de la réforme des retraites agricoles (1). Compte tenu de l’ampleur de la hausse de l’effort contributif que cette mesure représente pour les chefs d’exploitation et d’entreprise exerçant à titre secondaire et pour les aides familiaux et conjoints collaborateurs, l’alignement des taux sur ceux applicables aux travailleurs indépendants se ferait progressivement. C’est ainsi que le III du présent article prévoit que les taux des cotisations de ces non-salariés agricoles dues pour les périodes comprises entre le 1er janvier 2026 et le 31 décembre 2028 seraient fixés par décret « de manière à résorber progressivement, chaque année, les écarts » avec le taux de cotisation des travailleurs indépendants.
+- L’augmentation du taux de cotisation des chefs d’exploitation et d’entreprise agricole exerçant leur activité à titre principal serait effective le 1er janvier 2026, de façon concomitante à l’entrée en vigueur de la réforme des retraites agricoles (1). Compte tenu de l’ampleur de la hausse de l’effort contributif que cette mesure représente pour les chefs d’exploitation et d’entreprise exerçant à titre secondaire et pour les aides familiaux et conjoints collaborateurs, l’alignement des taux sur ceux applicables aux travailleurs indépendants se ferait progressivement. C’est ainsi que le III du présent article prévoit que les taux des cotisations de ces non-salariés agricoles dues pour les périodes comprises entre le 1er janvier 2026 et le 31 décembre 2028 seraient fixés par décret « de manière à résorber progressivement, chaque année, les écarts » avec le taux de cotisation des travailleurs indépendants.
 
 La trajectoire de hausse des taux de cotisation est décrite à l’annexe 9 du projet de loi de financement. La mesure s’appliquera donc pleinement aux cotisations dues au titre des périodes courant à compter du 1er janvier 2029.
 
@@ -919,7 +909,7 @@ Source : annexe 9 au projet de loi de financement de la sécurité sociale pour 
 
 \2.  Certaines dispositions du code rural et de la pêche maritime seraient toilettées
 
-● Le 1° du I opère un toilettage à l’article L. 731-10 du code rural et de la pêche maritime, qui porte sur la compétence des caisses de mutualité sociale agricole pour le recouvrement des cotisations sociales des exploitants agricoles, afin de supprimer la mention selon laquelle le taux des cotisations des exploitants agricoles est fixé par décret et celle précisant que le taux de la cotisation de prestations familiales est fixé en application de l’article L. 242-12 du code de la sécurité sociale (1). Les dispositions relatives aux modalités de fixation du taux desdites cotisations sont ainsi déplacées aux articles relatifs à chacune de ces cotisations (cf. infra).
+- Le 1° du I opère un toilettage à l’article L. 731-10 du code rural et de la pêche maritime, qui porte sur la compétence des caisses de mutualité sociale agricole pour le recouvrement des cotisations sociales des exploitants agricoles, afin de supprimer la mention selon laquelle le taux des cotisations des exploitants agricoles est fixé par décret et celle précisant que le taux de la cotisation de prestations familiales est fixé en application de l’article L. 242-12 du code de la sécurité sociale (1). Les dispositions relatives aux modalités de fixation du taux desdites cotisations sont ainsi déplacées aux articles relatifs à chacune de ces cotisations (cf. infra).
 
 Le 2° du I supprime la précision inscrite à l’article L. 731-11 du code rural et de la pêche maritime selon laquelle les cotisations relatives à l’assurance vieillesse dues par les chefs d’exploitation ou d’entreprise agricole exerçant à titre principal ne peuvent être inférieures à un minimum défini par décret. Cette mention deviendrait en effet superfétatoire puisqu’elle serait désormais inscrite à l’article L. 731-42 du même code.
 
@@ -961,11 +951,11 @@ A.  UNE EXONÉRATION CIBLÉE POUR L’EMBAUCHE DE SAISONNIERS
 
 L’encadrement du TO-DE est cohérent par rapport au soutien envers la production agricole primaire, affectée par la concurrence internationale.
 
-● Le premier alinéa du I de l’article L. 741-16 du code rural et de la pêche maritime pose le principe suivant lequel « les employeurs relevant du régime de protection sociale des professions agricoles sont exonérés des cotisations [à leur charge] pour les travailleurs occasionnels qu’ils emploient ».
+- Le premier alinéa du I de l’article L. 741-16 du code rural et de la pêche maritime pose le principe suivant lequel « les employeurs relevant du régime de protection sociale des professions agricoles sont exonérés des cotisations [à leur charge] pour les travailleurs occasionnels qu’ils emploient ».
 
 Si les entreprises éligibles au TO-DE correspondent à la plupart de celles affiliées à la Mutualité sociale agricole (MSA), en sont exclus, sur le fondement du V du même article ou celui de renvois à l’article L. 722-1 du même code : les coopératives d’utilisation de matériel agricole (CUMA), les coopératives de transformation, de conditionnement et de commercialisation, les entreprises paysagistes, les structures exerçant des activités de tourisme à la ferme, les entreprises de services (caisses de MSA, groupements professionnels agricoles, chambres d’agriculture, etc.), les artisans ruraux, les entreprises de travail temporaire (ETT) ou temporaire d’insertion (ETTI) et les entreprises de travaux agricoles, ruraux et forestiers (ETARF).
 
-● Le troisième alinéa du I de l’article L. 741-16 du code rural et de la pêche maritime définit les contrats de travail dont les travailleurs occasionnels peuvent être signataires, à savoir :
+- Le troisième alinéa du I de l’article L. 741-16 du code rural et de la pêche maritime définit les contrats de travail dont les travailleurs occasionnels peuvent être signataires, à savoir :
 
 <!-- p. 46 -->
 <!-- entete-page: — 46 — -->
@@ -978,13 +968,13 @@ Si les entreprises éligibles au TO-DE correspondent à la plupart de celles aff
 
 - les contrats d’initiative pour l’emploi (CIE) conclus notamment dans le cadre du contrat unique d’insertion (CUI).
 
-● Le II du même article précise que les demandeurs d’emploi inscrits auprès de l’opérateur France travail (3) depuis au moins quatre mois, ou depuis au moins un mois si cette inscription fait suite à un licenciement, sont assimilés à des travailleurs occasionnels s’ils sont recrutés par un groupement d’employeurs composé exclusivement de membres exerçant les activités éligibles.
+- Le II du même article précise que les demandeurs d’emploi inscrits auprès de l’opérateur France travail (3) depuis au moins quatre mois, ou depuis au moins un mois si cette inscription fait suite à un licenciement, sont assimilés à des travailleurs occasionnels s’ils sont recrutés par un groupement d’employeurs composé exclusivement de membres exerçant les activités éligibles.
 
 Aux termes du troisième alinéa du I dudit article, les tâches des deux types de salariés doivent être « temporaires » et liées soit au « cycle de la production animale et végétale », soit aux « activités de transformation, de conditionnement et de commercialisation de produits agricoles lorsque ces activités, accomplies sous l’autorité d’un exploitant agricole », à la condition dans ce cas qu’elles « constituent le prolongement direct de l’acte de production ».
 
-● Le dernier alinéa de l’article D. 741-58 du même code fixe la durée maximale d’exonération à cent dix-neuf jours ouvrés, consécutifs ou non, par année civile pour un même salarié.
+- Le dernier alinéa de l’article D. 741-58 du même code fixe la durée maximale d’exonération à cent dix-neuf jours ouvrés, consécutifs ou non, par année civile pour un même salarié.
 
-● Aux yeux du rapporteur général, le TO-DE est primordial car le secteur agricole, au sein duquel en tout premier lieu la viticulture, l’arboriculture et le maraîchage, connaît au cours de périodes ramassées des besoins de main-d’œuvre considérables, ce qui le rend vulnérable à la concurrence des pays voisins.
+- Aux yeux du rapporteur général, le TO-DE est primordial car le secteur agricole, au sein duquel en tout premier lieu la viticulture, l’arboriculture et le maraîchage, connaît au cours de périodes ramassées des besoins de main-d’œuvre considérables, ce qui le rend vulnérable à la concurrence des pays voisins.
 
 En moyenne, 73 000 employeurs de la production y ont recours, soit près de la moitié d’entre eux, ce qui représente 900 000 contrats pour une masse salariale de 1,8 milliard d’euros et un volume de 150 millions d’heures, soit 25 % du temps d’emploi dans la production agricole primaire. Le ministère chargé de l’agriculture se donne même, à en croire l’indicateur de performance figurant dans les annexes du projet de loi de finances (PLF), le taux de 31 % pour objectif.
 
@@ -1001,9 +991,9 @@ Aux termes des quatrième et cinquième alinéas de l’article L. 741-16 du cod
 
 L’exonération est le plus souvent totale. En effet le salaire moyen des saisonniers agricoles était de 1,14 fois le Smic en 2021. Comme le souligne l’annexe 9 du projet de loi de financement de la sécurité sociale, à ce niveau, le TO-DE réduit les cotisations de 33 points de plus que les allégements généraux (100 % contre 67 %).
 
-● En cas de dépassement, pour chaque salarié, du plafond de cent dix-neuf jours, la seconde phrase du VI de l’article L. 741-16 du code rural et de la pêche maritime indique que l’employeur peut demander à la MSA de renoncer au TO-DE pour se voir appliquer la réduction dégressive prévue à l’article L. 241-13 du code de la sécurité sociale. Il est souvent fait référence à cette disposition en tant que bascule de droit dans les allégements généraux.
+- En cas de dépassement, pour chaque salarié, du plafond de cent dix-neuf jours, la seconde phrase du VI de l’article L. 741-16 du code rural et de la pêche maritime indique que l’employeur peut demander à la MSA de renoncer au TO-DE pour se voir appliquer la réduction dégressive prévue à l’article L. 241-13 du code de la sécurité sociale. Il est souvent fait référence à cette disposition en tant que bascule de droit dans les allégements généraux.
 
-● La seconde phrase du VII de l’article L. 741-16 prévoit que le bénéfice du TO-DE n’est pas cumulable avec une autre exonération de cotisations patronales ou une minoration de taux ou d’assiettes, sauf la déduction forfaitaire spécifique (DFS) prévue à l’article L. 241-18 du code de la sécurité sociale.
+- La seconde phrase du VII de l’article L. 741-16 prévoit que le bénéfice du TO-DE n’est pas cumulable avec une autre exonération de cotisations patronales ou une minoration de taux ou d’assiettes, sauf la déduction forfaitaire spécifique (DFS) prévue à l’article L. 241-18 du code de la sécurité sociale.
 
 C.  UNE MESURE RÉGULIÈREMENT PROLONGÉE
 
@@ -1136,7 +1126,7 @@ SPÉCIFIQUE OU DE RÉDUCTIONS DE TAUX DE COTISATIONS FAMILLE ET MALADIE
 
 \1.  Une exonération ciblée applicable aux jeunes agriculteurs
 
-● Depuis 1985 (1), les chefs d’exploitation ou d’entreprise agricole âgés de 18 à 40 ans bénéficient d’une exonération partielle des cotisations des branches maladie, vieillesse et famille dont ils sont redevables pour eux-mêmes (2).
+- Depuis 1985 (1), les chefs d’exploitation ou d’entreprise agricole âgés de 18 à 40 ans bénéficient d’une exonération partielle des cotisations des branches maladie, vieillesse et famille dont ils sont redevables pour eux-mêmes (2).
 
 La période d’application de ce dispositif est de cinq ans à compter de la première année civile au titre de laquelle ces cotisations sont dues (3). Le taux d’exonération décroît tout au long de cette période : il est ainsi de 65 % la première année, puis de 55 % la deuxième, de 35 % la troisième, de 25 % la quatrième et enfin de 15 % la dernière (4).
 
@@ -1157,7 +1147,7 @@ AGRICULTEURS - 2024
 
 Source : Mutualité sociale agricole (MSA), janvier 2024.
 
-● En 2023, 45 687 déclarants bénéficiaient de ce dispositif et les pertes de recettes liées à ce dernier atteignaient 45,2 millions d’euros (2). La mise en place de cette exonération étant antérieure à l’entrée en vigueur de la règle selon laquelle toute nouvelle mesure de réduction ou d’exonération de cotisations de sécurité sociale donne lieu à compensation intégrale par le budget de l’État (3), son coût n’est pas compensé (4).
+- En 2023, 45 687 déclarants bénéficiaient de ce dispositif et les pertes de recettes liées à ce dernier atteignaient 45,2 millions d’euros (2). La mise en place de cette exonération étant antérieure à l’entrée en vigueur de la règle selon laquelle toute nouvelle mesure de réduction ou d’exonération de cotisations de sécurité sociale donne lieu à compensation intégrale par le budget de l’État (3), son coût n’est pas compensé (4).
 
 ÉVOLUTION DU COÛT ET DU NOMBRE DE BÉNÉFICIAIRES
 
@@ -1172,7 +1162,7 @@ Source : annexe 2 du projet de loi d’approbation des comptes de la sécurité 
 
 Des réductions dégressives de cotisations sociales ont par ailleurs été instituées au profit de l’ensemble des travailleurs indépendants. Celles-ci correspondent à deux dispositifs juridiquement distincts qui portent respectivement sur les cotisations d’allocations familiales et les cotisations d’assurance maladie et maternité.
 
-● La réduction du taux des cotisations famille, bénéficie aux travailleurs indépendants dont les revenus d’activité sont inférieurs à 140 % de la valeur du plafond annuel de la sécurité sociale (Pass), lequel s’élève à 46 368 euros depuis le 1er janvier 2024 (1).
+- La réduction du taux des cotisations famille, bénéficie aux travailleurs indépendants dont les revenus d’activité sont inférieurs à 140 % de la valeur du plafond annuel de la sécurité sociale (Pass), lequel s’élève à 46 368 euros depuis le 1er janvier 2024 (1).
 
 Cette exonération a été créée par la loi de financement rectificative de la sécurité sociale pour 2014 dans le cadre du « pacte de responsabilité et de solidarité » sous la forme d’une réduction de cotisations d’allocations familiales ne pouvant excéder 3,1 points (2). Celle-ci constituait le pendant, pour cette catégorie d’actifs, de l’exonération proportionnelle des cotisations employeurs d’allocations familiales instituée au profit des salariés (dite « bandeau famille »).
 
@@ -1207,14 +1197,14 @@ où :
 
 (1) Article D. 613-1 du code de la sécurité sociale.
 
-● Il est important de noter que le bénéfice de cette réduction de cotisations ne peut être cumulé avec aucun autre dispositif de réduction ou d’abattement applicable à celles-ci, à l’exception de l’aide aux créateurs et repreneurs d’entreprise (Acre) et de la réduction des cotisations d’assurance maladie et maternité décrite ci-après (1). Ainsi, cette réduction de taux n’est pas cumulable avec l’exonération spécifique dont bénéficient les jeunes agriculteurs.
+- Il est important de noter que le bénéfice de cette réduction de cotisations ne peut être cumulé avec aucun autre dispositif de réduction ou d’abattement applicable à celles-ci, à l’exception de l’aide aux créateurs et repreneurs d’entreprise (Acre) et de la réduction des cotisations d’assurance maladie et maternité décrite ci-après (1). Ainsi, cette réduction de taux n’est pas cumulable avec l’exonération spécifique dont bénéficient les jeunes agriculteurs.
 
 (1) Article L. 613-1 du code de la sécurité sociale précité. Prévue par l’article L. 131-6-4 du code de la sécurité sociale, l’Acre constitue une exonération de cotisations sociales accordée aux créateurs et aux repreneurs d’entreprise et s’applique à la fraction de leur revenu qui est inférieure au Pass.
 
 <!-- p. 56 -->
 <!-- entete-page: — 56 — -->
 
-● Les travailleurs indépendants bénéficient également, en fonction de leurs revenus, d’une réduction du taux des cotisations maladie et maternité dont ils sont redevables. Pour les cotisations dues au titre des périodes courant jusqu’au 31 décembre 2024, cette réduction s’applique aux travailleurs indépendants dont le revenu net annuel est inférieur à 110 % du Pass. Le niveau de cette exonération varie selon le statut professionnel (1). Ainsi, depuis le 1er janvier 2022 (2), les personnes exerçant une profession libérale et les non-salariés agricoles dont les revenus sont inférieurs à 40 % du Pass sont exonérés de cotisations maladie-maternité.
+- Les travailleurs indépendants bénéficient également, en fonction de leurs revenus, d’une réduction du taux des cotisations maladie et maternité dont ils sont redevables. Pour les cotisations dues au titre des périodes courant jusqu’au 31 décembre 2024, cette réduction s’applique aux travailleurs indépendants dont le revenu net annuel est inférieur à 110 % du Pass. Le niveau de cette exonération varie selon le statut professionnel (1). Ainsi, depuis le 1er janvier 2022 (2), les personnes exerçant une profession libérale et les non-salariés agricoles dont les revenus sont inférieurs à 40 % du Pass sont exonérés de cotisations maladie-maternité.
 
 Au-delà de ce seuil, le taux de cotisation fait l’objet d’une réduction dégressive jusqu’à 110 % du Pass. Il est ainsi compris :
 
@@ -1251,9 +1241,7 @@ La diminution du taux d’exonération tout au long de la période de mise en œ
 
 Aussi, la loi du 18 août 2022 précitée a permis aux jeunes agriculteurs d’opter pour le régime qui leur est le plus favorable.
 
-● Si les jeunes agriculteurs ne peuvent bénéficier à la fois de l’exonération spécifique et des réductions de cotisations de droit commun, il leur est loisible, depuis le 1er janvier 2022, d’opter pour le régime qui leur est le plus favorable (2). Pour exercer ce droit d’option, les bénéficiaires de l’exonération spécifique doivent déposer une demande auprès de la caisse de mutualité sociale agricole dont ils
-
-(1) II de l’article L. 621-3 du code de la sécurité sociale. (2) Article L. 731-13 du code rural et de la pêche maritime.
+- Si les jeunes agriculteurs ne peuvent bénéficier à la fois de l’exonération spécifique et des réductions de cotisations de droit commun, il leur est loisible, depuis le 1er janvier 2022, d’opter pour le régime qui leur est le plus favorable (2). Pour exercer ce droit d’option, les bénéficiaires de l’exonération spécifique doivent déposer une demande auprès de la caisse de mutualité sociale agricole dont ils (1) II de l’article L. 621-3 du code de la sécurité sociale. (2) Article L. 731-13 du code rural et de la pêche maritime.
 
 <!-- p. 58 -->
 <!-- entete-page: — 58 — -->
@@ -1266,7 +1254,7 @@ II.  LE DISPOSITIF PROPOSÉ : PERMETTRE AUX JEUNES AGRICULTEURS
 
 DE CUMULER LE BÉNÉFICE DE L’EXONÉRATION « JA » ET DES RÉDUCTIONS DE TAUX DE DROIT COMMUN
 
-● Conformément à l’engagement pris par le Gouvernement le 21 février dernier, le présent article permet aux jeunes agriculteurs de bénéficier à la fois de l’exonération spécifique instituée à leur avantage et des réductions de taux établies au profit de l’ensemble des travailleurs indépendants.
+- Conformément à l’engagement pris par le Gouvernement le 21 février dernier, le présent article permet aux jeunes agriculteurs de bénéficier à la fois de l’exonération spécifique instituée à leur avantage et des réductions de taux établies au profit de l’ensemble des travailleurs indépendants.
 
 Dans cette perspective, le I ajoute l’exonération « jeunes agriculteurs » à la liste des réductions et des abattements de cotisations dont le bénéfice peut être cumulé, d’une part, avec la réduction du taux des cotisations d’assurance maladie prévue à l’article L. 613-1 du code de la sécurité sociale (1° du I) et, d’autre part, avec celle du taux des cotisations d’allocations familiales instituée par l’article L. 621-3 du même code (2° du I).
 
@@ -1274,7 +1262,7 @@ Le II tire les conséquences de cette modification en supprimant l’option intr
 
 Aussi le cumul du bénéfice de ces dispositifs s’applique-t-il aux cotisations dues à compter du 1er janvier 2025.
 
-● Cette mesure entraînerait des pertes de recettes estimées à environ 25 millions d’euros en 2024, celles-ci étant compensées par la minoration de la fraction de taxe sur la valeur ajoutée (TVA) affectée à la sécurité sociale qui ferait l’objet d’une rétrocession à l’État au titre de la compensation des pertes de recettes d’impôt sur les sociétés qu’entraînerait la réforme des allégements généraux de cotisations prévue par l’article 6 (2).
+- Cette mesure entraînerait des pertes de recettes estimées à environ 25 millions d’euros en 2024, celles-ci étant compensées par la minoration de la fraction de taxe sur la valeur ajoutée (TVA) affectée à la sécurité sociale qui ferait l’objet d’une rétrocession à l’État au titre de la compensation des pertes de recettes d’impôt sur les sociétés qu’entraînerait la réforme des allégements généraux de cotisations prévue par l’article 6 (2).
 
 * *     *
 
@@ -1312,7 +1300,7 @@ A SUSCITÉ DEPUIS TRENTE ANS TROIS DISPOSITIFS DE RÉDUCTION DES TAUX DES COTISA
 
 \1.  La réduction générale des cotisations patronales, un instrument de lutte contre le chômage des personnes peu qualifiées portant sur la plupart des cotisations et contributions dues par l’employeur
 
-● La réduction générale des cotisations patronales résulte d’un ensemble de dispositifs visant à favoriser l’emploi des travailleurs rémunérés au voisinage du Smic (1).
+- La réduction générale des cotisations patronales résulte d’un ensemble de dispositifs visant à favoriser l’emploi des travailleurs rémunérés au voisinage du Smic (1).
 
 Dans un premier temps, la loi du 27 juillet 1993 (2) a supprimé les cotisations d’allocations familiales dues au titre des salaires compris entre 1 et 1,1 Smic et les a réduites de moitié pour ceux compris entre 1,1 et 1,2 Smic.
 
@@ -1322,9 +1310,7 @@ Ce texte a constitué le premier jalon d’une législation qui a progressivemen
 
 - accompagnement de la réduction du temps de travail dans les entreprises en 2000, avec un dispositif additionnel d’exonération dont le taux maximal est de 26 %, applicable à des rémunérations allant jusqu’à 1,8 Smic (5) ;
 
-- harmonisation en 2003 des dispositifs préexistants dans le cadre d’un allégement unique, applicable à l’ensemble des entreprises, entraînant une réduction de 26 points de cotisations pour les rémunérations inférieures à 1,6 Smic. Le
-
-(1) La principale justification économique des allégements ciblés sur les bas salaires réside dans l’élasticité de l’emploi à son prix (élasticité-prix ou élasticité-coût), dont plusieurs études ont montré qu’elle était plus élevée pour ces niveaux de rémunération. Les estimations de l’élasticité de la demande de travail à son prix situent généralement celle-ci dans un intervalle [-1,5 ; -1,0]. Toutefois, des études plus récentes ont mis en évidence une élasticité beaucoup plus faible – de l’ordre de -0,1 –, qui pourrait s’expliquer par l’amélioration structurelle du marché du travail dans les pays développés et l’apparition de tensions sur ce marché dans certains de ces pays. Cf. Antoine Bozio et Étienne Wasmer, Les politiques d’exonération de cotisations sociales : une inflexion nécessaire, octobre 2024, p. 84. (2) Loi n° 93-353 du 27 juillet 1993 relative au développement de l’emploi et de l’apprentissage. (3) Loi n° 95-882 du 4 août 1995 relative à des mesures d’urgence pour l’emploi et la sécurité sociale. (4) Loi n° 95-1356 du 30 décembre 1995 de finances pour 1996. (5) Loi n° 2000-37 du 19 janvier 2000 relative à la réduction négociée du temps de travail.
+- harmonisation en 2003 des dispositifs préexistants dans le cadre d’un allégement unique, applicable à l’ensemble des entreprises, entraînant une réduction de 26 points de cotisations pour les rémunérations inférieures à 1,6 Smic. Le (1) La principale justification économique des allégements ciblés sur les bas salaires réside dans l’élasticité de l’emploi à son prix (élasticité-prix ou élasticité-coût), dont plusieurs études ont montré qu’elle était plus élevée pour ces niveaux de rémunération. Les estimations de l’élasticité de la demande de travail à son prix situent généralement celle-ci dans un intervalle [-1,5 ; -1,0]. Toutefois, des études plus récentes ont mis en évidence une élasticité beaucoup plus faible – de l’ordre de -0,1 –, qui pourrait s’expliquer par l’amélioration structurelle du marché du travail dans les pays développés et l’apparition de tensions sur ce marché dans certains de ces pays. Cf. Antoine Bozio et Étienne Wasmer, Les politiques d’exonération de cotisations sociales : une inflexion nécessaire, octobre 2024, p. 84. (2) Loi n° 93-353 du 27 juillet 1993 relative au développement de l’emploi et de l’apprentissage. (3) Loi n° 95-882 du 4 août 1995 relative à des mesures d’urgence pour l’emploi et la sécurité sociale. (4) Loi n° 95-1356 du 30 décembre 1995 de finances pour 1996. (5) Loi n° 2000-37 du 19 janvier 2000 relative à la réduction négociée du temps de travail.
 
 <!-- p. 61 -->
 <!-- entete-page: — 61 — -->
@@ -1335,7 +1321,7 @@ nouveau dispositif, dit « allégements Fillon », constitue la réduction gén�
 
 - nouvelle extension en 2019 de cette réduction générale aux cotisations de retraite complémentaire et aux contributions patronales d’assurance chômage, dans le cadre de la transformation du crédit d’impôt pour l’emploi et la compétitivité (CICE) en allégements de « charges sociales » (3). Ce nouvel élargissement du périmètre de la réduction générale conduit à relever le taux d’exonération au niveau du Smic à environ 40 %, de sorte que le taux effectif de cotisation n’est plus que de 6,9 % à ce niveau de rémunération.
 
-● Aussi, depuis la transformation du crédit d’impôt pour la compétitivité et l’emploi en allégements de cotisations sociales intervenue en 2019, la réduction générale porte sur :
+- Aussi, depuis la transformation du crédit d’impôt pour la compétitivité et l’emploi en allégements de cotisations sociales intervenue en 2019, la réduction générale porte sur :
 
 - les cotisations d’assurances sociales, qui comprennent les cotisations d’assurance maladie, maternité, invalidité et décès ainsi que les cotisations d’assurance vieillesse de base (4) ;
 
@@ -1358,7 +1344,7 @@ nouveau dispositif, dit « allégements Fillon », constitue la réduction gén�
 
 - les cotisations d’assurance chômage (1).
 
-● L’assiette de la réduction générale correspond à celle des cotisations et des contributions sociales (2).
+- L’assiette de la réduction générale correspond à celle des cotisations et des contributions sociales (2).
 
 Outre les exemptions de droit commun, deux spécificités de l’assiette de calcul de la réduction générale doivent être particulièrement signalées :
 
@@ -1393,7 +1379,7 @@ Toutefois, à titre temporaire jusqu’à la fin de l’année 2026, dans les en
 
 Notons enfin que la réduction ne s’applique pas aux revenus d’activité versés par les particuliers employeurs ni aux salaires des apprentis embauchés par des personnes morales de droit public.
 
-● Le montant de la réduction, calculé pour chaque année civile, est égal au produit des revenus d’activité et d’un coefficient dont la valeur décroît à mesure que la rémunération augmente. Celui-ci est en effet fonction du rapport entre les revenus d’activité et le Smic calculé pour un an.
+- Le montant de la réduction, calculé pour chaque année civile, est égal au produit des revenus d’activité et d’un coefficient dont la valeur décroît à mesure que la rémunération augmente. Celui-ci est en effet fonction du rapport entre les revenus d’activité et le Smic calculé pour un an.
 
 La valeur maximale du coefficient est fixée par décret, à hauteur des taux des cotisations et contributions comprises dans le périmètre de la réduction. Celui-ci est fixé à 0,3194 ou à 0,3234 selon le taux auquel l’employeur est redevable de la contribution au Fnal (1).
 
@@ -1443,7 +1429,7 @@ Dans la perspective là-encore d’une amélioration du taux d’emploi, le « P
 
 Les champs d’application des réductions proportionnelles des taux des cotisations d’assurance maladie et d’allocations familiales sont alignés, sauf exception, sur celui de la réduction générale dégressive (2).
 
-● La superposition de ces dispositifs donne à l’évolution du taux d’exonération des cotisations employeur en fonction de la rémunération la forme suivante :
+- La superposition de ces dispositifs donne à l’évolution du taux d’exonération des cotisations employeur en fonction de la rémunération la forme suivante :
 
 ALLÉGEMENTS GÉNÉRAUX DE COTISATIONS ET DE CONTRIBUTIONS PATRONALES – TAUX D’EXONÉRATION EN FONCTION DE LA RÉMUNÉRATION EXPRIMÉE EN MULTIPLES
 
@@ -1451,7 +1437,7 @@ DU SMIC
 
 Source : annexe 9 au projet de loi de financement de la sécurité sociale pour 2025, p. 27.
 
-● L’accumulation des dispositifs a entraîné une diminution du taux effectif de cotisation au niveau du Smic, lequel s’établit à 6,9 % en 2024.
+- L’accumulation des dispositifs a entraîné une diminution du taux effectif de cotisation au niveau du Smic, lequel s’établit à 6,9 % en 2024.
 
 (1) Loi n° 2014-892 du 8 août 2014 de financement rectificative de la sécurité sociale pour 2014. (2) Ces exceptions concernent les employeurs relevant de régimes spéciaux autres que ceux des marins, des mines, des clercs et employés de notaire, de la Société nationale de chemins de fer français, de la Régie autonome des transports parisiens, de la branche professionnelle des industries électriques et gazières, qui ne peuvent bénéficier, au titre de leurs salariés affiliés à ces régimes, ni du bandeau famille, ni du bandeau maladie.
 
@@ -1468,7 +1454,7 @@ AUGMENTE RAPIDEMENT
 
 \1.  Un coût croissant dans le contexte inflationniste engagé en 2021
 
-● Compte tenu de la revalorisation du Smic en fonction de l’inflation, celui-ci a connu au cours des dernières années une croissance soutenue et parfois supérieure à celle du salaire moyen. Le niveau annuel moyen du Smic a augmenté de 5,2 % entre 2021 et 2022 puis de 5,4 % entre 2022 et 2023, tandis que le salaire moyen par tête enregistrait une hausse de 5,2 % puis de 4,3 % respectivement (1). La forte augmentation du salaire minimum a entraîné :
+- Compte tenu de la revalorisation du Smic en fonction de l’inflation, celui-ci a connu au cours des dernières années une croissance soutenue et parfois supérieure à celle du salaire moyen. Le niveau annuel moyen du Smic a augmenté de 5,2 % entre 2021 et 2022 puis de 5,4 % entre 2022 et 2023, tandis que le salaire moyen par tête enregistrait une hausse de 5,2 % puis de 4,3 % respectivement (1). La forte augmentation du salaire minimum a entraîné :
 
 - d’une part, un tassement des rémunérations à des niveaux proches du Smic ;
 
@@ -1491,7 +1477,7 @@ AU TITRE DES SALAIRES VERSÉS DE 2013 À 2018)
 
 Source : rapport à la Commission des comptes de la sécurité sociale, mai 2024, p. 140.
 
-● Dans le champ des régimes obligatoires de base de sécurité sociale, ce coût atteignait 65,4 milliards d’euros.
+- Dans le champ des régimes obligatoires de base de sécurité sociale, ce coût atteignait 65,4 milliards d’euros.
 
 ÉVOLUTION DU COÛT DES ALLÉGEMENTS GÉNÉRAUX DANS LE CHAMP DES RÉGIMES DE
 
@@ -1504,7 +1490,7 @@ Source : annexe 9 au projet de loi de financement de la sécurité sociale pour 
 
 \2.  Un effort de maîtrise du coût des allégements généraux a commencé avec la dernière loi de financement
 
-● La forte augmentation du coût des allégements généraux explique que les controverses récurrentes portant sur leurs effets économiques se soient accompagnées d’une prise en compte croissante de leur incidence budgétaire (1).
+- La forte augmentation du coût des allégements généraux explique que les controverses récurrentes portant sur leurs effets économiques se soient accompagnées d’une prise en compte croissante de leur incidence budgétaire (1).
 
 Aussi, en réponse à une initiative parlementaire (2), la loi de financement de la sécurité sociale pour 2024 a, dans un objectif de maîtrise du coût de ces dispositifs, réformé les modalités de définition du point de sortie des deux réductions proportionnelles.
 
@@ -1516,7 +1502,7 @@ Depuis le 1er janvier, le niveau de rémunération à partir duquel elles cessen
 
 Les points de sortie des deux dispositifs ont été gelés à leur niveau de la fin de l’année 2023. En 2024, la valeur du point de sortie du bandeau maladie est égale à 2,46 fois le Smic. La rémunération à partir de laquelle le bandeau famille cesse de s’appliquer équivaut à 3,44 Smic. Ce mécanisme de gel permet une économie estimée à 0,5 milliard d’euros pour sa première année de mise en œuvre.
 
-● En l’absence de réforme des allégements généraux, les points de sortie exprimés en multiples du Smic de l’année en cours et les économies correspondantes évolueraient de la manière suivante :
+- En l’absence de réforme des allégements généraux, les points de sortie exprimés en multiples du Smic de l’année en cours et les économies correspondantes évolueraient de la manière suivante :
 
 Source : annexe 9 du projet de loi de financement de la sécurité sociale pour 2025, p. 28.
 
@@ -1550,7 +1536,7 @@ II.  LE DROIT PROPOSÉ : LES TROIS DISPOSITIFS D’ALLÉGEMENT
 
 REMPLACÉS PAR UNE EXONÉRATION DÉGRESSIVE UNIQUE AU POINT DE SORTIE FIXÉ À 3 SMIC
 
-● La réforme proposée repose sur la suppression des bandeaux famille et maladie ainsi que sur l’extension de la réduction générale de cotisations de 1,6 à 3 Smic :
+- La réforme proposée repose sur la suppression des bandeaux famille et maladie ainsi que sur l’extension de la réduction générale de cotisations de 1,6 à 3 Smic :
 
 - dès 2024, la valeur du Smic pris en compte pour la définition du point de sortie de la réduction générale de cotisations serait gelée à celle du Smic en vigueur au 1er janvier 2024 afin de neutraliser l’effet de sa revalorisation anticipée, qui interviendra le 1er novembre prochain, sur la valeur de ce point de sortie. Par ailleurs, l’assiette de la rémunération prise en compte pour le calcul du montant de l’exonération sera élargie (A) ;
 
@@ -1579,17 +1565,17 @@ En vertu d’un objectif de maîtrise du coût des allégements généraux, leur
 
 En premier lieu, le présent article élargit l’assiette de la rémunération prise en compte pour l’application des allégements généraux de cotisations sociales.
 
-● Le a et le c du 2° du I incluent expressément le montant de la prime de partage de la valeur (PPV) à cette assiette, dont il était jusqu’alors exclu « par tolérance doctrinale » (1). Cette précision s’apparente à une simple réaffirmation du droit en vigueur dans la mesure où cet accessoire de la rémunération n’est pas exclu de l’assiette de calcul des réductions de cotisations, définie par l’article L. 242-1 du code de la sécurité sociale.
+- Le a et le c du 2° du I incluent expressément le montant de la prime de partage de la valeur (PPV) à cette assiette, dont il était jusqu’alors exclu « par tolérance doctrinale » (1). Cette précision s’apparente à une simple réaffirmation du droit en vigueur dans la mesure où cet accessoire de la rémunération n’est pas exclu de l’assiette de calcul des réductions de cotisations, définie par l’article L. 242-1 du code de la sécurité sociale.
 
 Cette modification des règles de calcul des allégements généraux conduit à majorer la rémunération prise en compte ce qui, compte tenu du caractère dégressif de la réduction générale et du bornage des bandeaux famille et maladie, a pour effet de réduire le montant de l’exonération.
 
 Le II précise que cette disposition s’applique aux primes versées à compter du 10 octobre 2024, soit la date du dépôt du présent projet de loi sur le bureau de l’Assemblée nationale.
 
-● Par ailleurs, la nouvelle rédaction du quatrième alinéa du III de l’article L. 243-1 du code de la sécurité sociale introduite par le c du 2° du I supprime la précision selon laquelle l’assiette de calcul des allégements généraux est constituée de la rémunération après application de la déduction forfaitaire spécifique pour frais professionnels (DFS). Ainsi, le calcul de cette réduction s’effectuera, pour les rémunérations de l’année 2024, sur la base des rémunérations effectivement dues aux salariés, sans tenir compte de cette déduction.
+- Par ailleurs, la nouvelle rédaction du quatrième alinéa du III de l’article L. 243-1 du code de la sécurité sociale introduite par le c du 2° du I supprime la précision selon laquelle l’assiette de calcul des allégements généraux est constituée de la rémunération après application de la déduction forfaitaire spécifique pour frais professionnels (DFS). Ainsi, le calcul de cette réduction s’effectuera, pour les rémunérations de l’année 2024, sur la base des rémunérations effectivement dues aux salariés, sans tenir compte de cette déduction.
 
 \2.  La neutralisation de l’effet de la revalorisation anticipée du Smic au 1er novembre sur la valeur du point de sortie de la réduction générale
 
-● En outre, le troisième alinéa du 1° du I, qui modifie le second alinéa du I de l’article L. 243-1 du code de la sécurité sociale, renvoie à un décret la définition du niveau de rémunération à partir duquel la réduction générale cesse de s’appliquer.
+- En outre, le troisième alinéa du 1° du I, qui modifie le second alinéa du I de l’article L. 243-1 du code de la sécurité sociale, renvoie à un décret la définition du niveau de rémunération à partir duquel la réduction générale cesse de s’appliquer.
 
 (1) Annexe 9 du projet de loi de financement de la sécurité sociale pour 2025, p. 28.
 
@@ -1602,15 +1588,15 @@ En pratique, ce renvoi à un acte réglementaire permettra au Gouvernement de ge
 
 Cette mesure équivaut à une diminution de la valeur de ce point exprimée en multiples du Smic. Ainsi, à compter du 1er novembre et jusqu’à la revalorisation légale du salaire minimum au 1er janvier prochain, le point de sortie serait égal à 1,57 fois le Smic en vigueur. Son montant diminuerait en valeur relative au gré des revalorisations du salaire minimum.
 
-● Sous l’effet de la modification de l’assiette des allégements et du gel du point de sortie de la réduction générale, le coefficient de dégressivité applicable à chaque niveau de rémunération serait déterminé en appliquant la formule suivante :
+- Sous l’effet de la modification de l’assiette des allégements et du gel du point de sortie de la réduction générale, le coefficient de dégressivité applicable à chaque niveau de rémunération serait déterminé en appliquant la formule suivante :
 
 Source : annexe 9 du projet de loi de financement de la sécurité sociale pour 2025. La valeur « T » est égale au taux maximal d’exonération, qui serait maintenu à son niveau actuel jusqu’au 31 décembre prochain avant de diminuer sous l’effet de la hausse de deux points du taux des cotisations d’assurance vieillesse de base décrite infra.
 
-● L’incidence financière totale pour l’année 2024 des modifications apportées aux règles de calcul des allégements généraux est estimée à 600 millions d’euros dans le champ des administrations de sécurité sociale.
+- L’incidence financière totale pour l’année 2024 des modifications apportées aux règles de calcul des allégements généraux est estimée à 600 millions d’euros dans le champ des administrations de sécurité sociale.
 
 \3.  Le cumul du bénéfice de la réduction générale avec la déduction forfaitaire de cotisations patronales dues au titre de la rémunération des heures supplémentaires par les entreprises de moins de 250 salariés
 
-● Le 3° du I précise que le bénéfice de la réduction générale peut être cumulé avec les déductions forfaitaires applicables aux cotisations patronales dues par les entreprises comptant de 20 à 250 salariés au titre :
+- Le 3° du I précise que le bénéfice de la réduction générale peut être cumulé avec les déductions forfaitaires applicables aux cotisations patronales dues par les entreprises comptant de 20 à 250 salariés au titre :
 
 - d’une part, de la rémunération des heures supplémentaires effectuées par ceux-ci ;
 
@@ -1662,7 +1648,7 @@ Source : annexe 9 du projet de loi de financement de la sécurité sociale pour 
 
 \2.  La suppression des réductions proportionnelles et la refonte de la réduction générale s’achèveraient au 1er janvier 2026
 
-● Le 2° du III parachève la fusion des trois dispositifs d’allégement :
+- Le 2° du III parachève la fusion des trois dispositifs d’allégement :
 
 - d’une part, il supprime, à compter du 1er janvier 2026, le bandeau famille et le bandeau maladie en abrogeant les articles L. 241-2-1 et L. 241-6-1 du code de la sécurité sociale qui instituent respectivement ces deux exonérations (a) ;
 
@@ -1679,7 +1665,7 @@ Ce taux serait défini pour chaque niveau de rémunération en appliquant la for
 
 La valeur « T » correspond ici à la valeur maximale du coefficient de dégressivité, qui s’élèverait en 2026 à 0,3570 ou 0,3610 en fonction de la taille de l’entreprise.
 
-● Par ailleurs, le b du 2° du III relève de deux à quatre points le taux minimum des cotisations vieillesse à la charge de l’employeur, conformément à l’intention exprimée par le Gouvernement d’affecter aux régimes de retraite de base le surcroît de recettes lié à la diminution du taux maximal d’exonération.
+- Par ailleurs, le b du 2° du III relève de deux à quatre points le taux minimum des cotisations vieillesse à la charge de l’employeur, conformément à l’intention exprimée par le Gouvernement d’affecter aux régimes de retraite de base le surcroît de recettes lié à la diminution du taux maximal d’exonération.
 
 La modification de ce taux, de la valeur du point de sortie et de la pente de la courbe des allégements généraux donnent à la fonction de calcul du taux d’exonération la représentation graphique suivante.
 
@@ -1705,7 +1691,7 @@ Source : annexe 9 du projet de loi de financement de la sécurité sociale pour 
 
 \3.  La réforme réduirait le taux marginal de prélèvement à certains niveaux de salaire mais ses effets sur l’emploi sont difficiles à anticiper
 
-● La modification de la formule de calcul de la réduction générale pour tenir compte de la hausse du taux de cotisation au niveau du salaire minimum et du relèvement du point de sortie des allégements entraîne des effets différents selon le niveau de rémunération.
+- La modification de la formule de calcul de la réduction générale pour tenir compte de la hausse du taux de cotisation au niveau du salaire minimum et du relèvement du point de sortie des allégements entraîne des effets différents selon le niveau de rémunération.
 
 Aussi, d’après les indications présentées dans l’annexe 9, la réforme aboutirait :
 
@@ -1726,9 +1712,9 @@ Source : annexe 9 du projet de loi de financement de la sécurité sociale pour 
 <!-- p. 78 -->
 <!-- entete-page: — 78 — -->
 
-● Par rapport à l’évolution tendancielle du coût des allégements généraux, la réforme entraînerait un surcroît de recettes de 0,6 milliard d’euros en 2024 et de 5,1 milliards d’euros en 2025. Ce dernier montant serait diminué d’un milliard d’euros dans le cadre de la rétrocession à l’État d’une part du produit de la taxe sur la valeur ajoutée (TVA) compensant l’effet retour de la hausse du taux de cotisation sur le rendement de l’impôt sur les sociétés. L’incidence financière nette dans le champ des régimes de base serait ainsi de 4 milliards d’euros environ en 2025, et représenterait donc le tiers de l’ajustement budgétaire prévu par le présent projet de loi de financement. En particulier, le choix de faire porter l’augmentation du taux de cotisation sur les cotisations d’assurance vieillesse permettra de limiter la dégradation du solde de cette branche à hauteur de 2,7 milliards d’euros en 2024.
+- Par rapport à l’évolution tendancielle du coût des allégements généraux, la réforme entraînerait un surcroît de recettes de 0,6 milliard d’euros en 2024 et de 5,1 milliards d’euros en 2025. Ce dernier montant serait diminué d’un milliard d’euros dans le cadre de la rétrocession à l’État d’une part du produit de la taxe sur la valeur ajoutée (TVA) compensant l’effet retour de la hausse du taux de cotisation sur le rendement de l’impôt sur les sociétés. L’incidence financière nette dans le champ des régimes de base serait ainsi de 4 milliards d’euros environ en 2025, et représenterait donc le tiers de l’ajustement budgétaire prévu par le présent projet de loi de financement. En particulier, le choix de faire porter l’augmentation du taux de cotisation sur les cotisations d’assurance vieillesse permettra de limiter la dégradation du solde de cette branche à hauteur de 2,7 milliards d’euros en 2024.
 
-● Le dispositif proposé présente d’évidentes analogies avec le scénario central de réforme des allégements généraux élaboré par MM. Antoine Bozio et Étienne Wasmer, qui envisageaient également de supprimer les deux réductions proportionnelles, de diminuer le niveau maximal d’exonération – donc d’accroître le taux de prélèvement au niveau du Smic – et de modifier la formule de calcul de la réduction générale afin d’en diminuer la dégressivité de façon à lisser le taux d’exonération tout au long de l’échelle des salaires.
+- Le dispositif proposé présente d’évidentes analogies avec le scénario central de réforme des allégements généraux élaboré par MM. Antoine Bozio et Étienne Wasmer, qui envisageaient également de supprimer les deux réductions proportionnelles, de diminuer le niveau maximal d’exonération – donc d’accroître le taux de prélèvement au niveau du Smic – et de modifier la formule de calcul de la réduction générale afin d’en diminuer la dégressivité de façon à lisser le taux d’exonération tout au long de l’échelle des salaires.
 
 Toutefois, la réforme opérée par le présent article répond à un objectif de réduction du coût des allégements par rapport à son évolution tendancielle, tandis que le scénario privilégié par les deux économistes était conçu pour être neutre sur l’incidence financière du dispositif. À l’inverse, les modifications du barème des exonérations de cotisations sociales instruites par ceux-ci poursuivaient l’objectif d’en « baisser la pente », c’est-à-dire de réduire « les taux marginaux d’imposition en cas d’augmentation du salaire brut dans le but d’amplifier les incitations à la dynamique salariale à budget constant » (1).
 
@@ -1768,7 +1754,7 @@ Source : commission des affaires sociales sur la base du rapport précité d’A
 <!-- p. 80 -->
 <!-- entete-page: — 80 — -->
 
-● Si votre rapporteur souscrit à l’objectif du Gouvernement de maîtriser le coût des allégements généraux et d’accroître les incitations à la progression des salaires, il note que le dispositif proposé n’est pas assorti d’une évaluation de ses effets sur l’emploi.
+- Si votre rapporteur souscrit à l’objectif du Gouvernement de maîtriser le coût des allégements généraux et d’accroître les incitations à la progression des salaires, il note que le dispositif proposé n’est pas assorti d’une évaluation de ses effets sur l’emploi.
 
 L’annexe 9 se borne à constater que « si plusieurs études semblaient considérer une forte élasticité [de l’emploi à son prix] essentiellement au niveau du Smic, des travaux récents et qui n’ont pu être intégrés dans les modélisations gouvernementales indiquent plutôt que les emplois à bas salaires sont en réalité moins exposés à la concurrence internationale », de sorte que cette élasticité serait moindre qu’anticipée (1). À titre de comparaison, le scénario central présenté dans le rapport Bozio-Wasmer – qui prévoyait aussi une baisse de quatre points du taux d’exonération au niveau du Smic et une diminution moyenne de ce taux d’environ 2 points pour les salaires compris entre 1 et 1,2 Smic – aurait entraîné la destruction d’environ 29 000 équivalents temps plein (ETP) à ces niveaux de rémunération. Toutefois, le renforcement des exonérations entre 1,2 et 1,9 Smic aurait plus que compensé ces destructions en permettant la création de 37 600 emplois supplémentaires, malgré la hausse du taux de cotisation au-delà de 1,9 Smic.
 
@@ -1784,7 +1770,7 @@ La réforme des allégements généraux entraînerait des conséquences pour plu
 
 Ceux-ci ont pour point commun d’être cumulables avec le bandeau famille et le bandeau maladie mais pas avec la réduction générale des cotisations patronales. Conformément à l’objet des exonérations ciblées, ces dispositifs visent à réduire le coût de l’emploi d’un salarié dans des proportions plus importantes que les allégements généraux. L’avantage différentiel procuré par ces exonérations correspond à la différence entre le montant de la réduction qu’elles procurent et celui des mesures générales.
 
-● Sont ainsi concernées :
+- Sont ainsi concernées :
 
 - l’exonération pour l’emploi de travailleurs occasionnels agricoles et assimilés, dite « TO-DE » (2) ; (1) Annexe 9 au projet de loi de financement de la sécurité sociale pour 2025, p. 33. (2) Article L. 741-16 du code de la sécurité sociale. Cf. le commentaire de l’article 4.
 
@@ -1846,9 +1832,7 @@ L’exonération spécifique aux prestataires concerne également :
 
 - les familles en difficulté bénéficiaires de l’intervention d’un technicien, de l’intervention sociale et familiale ou d’une auxiliaire de vie sociale à travers la caisse d’allocation familiale ou le conseil départemental.
 
-- les exonérations propres à certaines zones soumises à des régimes sociaux ou fiscaux dérogatoires. Relèvent de cette catégorie les zones « France
-
-(1) Article L. 241-10 du code de la sécurité sociale.
+- les exonérations propres à certaines zones soumises à des régimes sociaux ou fiscaux dérogatoires. Relèvent de cette catégorie les zones « France (1) Article L. 241-10 du code de la sécurité sociale.
 
 <!-- p. 83 -->
 <!-- entete-page: — 83 — -->
@@ -1868,7 +1852,7 @@ Source : rapport Bozio-Wasmer, p. 233, et direction de la sécurité sociale.
 <!-- p. 84 -->
 <!-- entete-page: — 84 — -->
 
-● Ces dispositifs se distinguent tant par le nombre de salariés et d’établissements concernés que par leur coût.
+- Ces dispositifs se distinguent tant par le nombre de salariés et d’établissements concernés que par leur coût.
 
 PRINCIPALES CARACTÉRISTIQUES DES EXONÉRATIONS SPÉCIFIQUES
 
@@ -1895,7 +1879,7 @@ Compte tenu de la suppression des bandeaux famille et maladie et de l’augmenta
 
 \2.  Le Gouvernement serait habilité à modifier ces exonérations selon une rédaction large qui autoriserait des ajustements significatifs
 
-● Le V habilite le Gouvernement à modifier par ordonnance les règles applicables aux exonérations ciblées dont le bénéfice est cumulable avec celui des bandeaux famille et maladie mais pas avec celui de la réduction générale des cotisations patronales. Plus précisément, l’habilitation porte sur la modification des « règles de calcul et de déclaration » de ces dispositifs en vue de « tenir compte des conséquences sur l’emploi de ces règles ainsi que des évolutions rendues nécessaires par [la réforme des allégements généraux] afin de respecter les crédits votés [dans la] loi de finances pour l’année 2025 ».
+- Le V habilite le Gouvernement à modifier par ordonnance les règles applicables aux exonérations ciblées dont le bénéfice est cumulable avec celui des bandeaux famille et maladie mais pas avec celui de la réduction générale des cotisations patronales. Plus précisément, l’habilitation porte sur la modification des « règles de calcul et de déclaration » de ces dispositifs en vue de « tenir compte des conséquences sur l’emploi de ces règles ainsi que des évolutions rendues nécessaires par [la réforme des allégements généraux] afin de respecter les crédits votés [dans la] loi de finances pour l’année 2025 ».
 
 La justification du recours à cette habilitation par rapport à l’introduction des dispositions dans le prochain de loi réside dans la nécessité de mener « une phase d’instruction spécifique ainsi que de concertations avec les secteurs professionnels et les territoires concernés » (1).
 
@@ -1964,7 +1948,7 @@ CONTRIBUTIONS SOCIALES ET FAIT L’OBJET D’UNE EXONÉRATION PARTIELLE DE COTIS
 
 \1.  Une exemption d’assiette des contributions sociales portant sur l’ensemble de la rémunération des apprentis
 
-● Le contrat d’apprentissage est un contrat de travail de type particulier conclu entre un apprenti ou son représentant légal et un employeur. Outre le versement d’un salaire, ce dernier est tenu de prodiguer une formation professionnelle complète à l’apprenti, celle-ci étant dispensée pour partie en entreprise et pour partie dans un centre de formation d’apprentis (CFA) ou dans une section d’apprentissage d’un établissement d’enseignement (1).
+- Le contrat d’apprentissage est un contrat de travail de type particulier conclu entre un apprenti ou son représentant légal et un employeur. Outre le versement d’un salaire, ce dernier est tenu de prodiguer une formation professionnelle complète à l’apprenti, celle-ci étant dispensée pour partie en entreprise et pour partie dans un centre de formation d’apprentis (CFA) ou dans une section d’apprentissage d’un établissement d’enseignement (1).
 
 Bien qu’elle soit constitutive de revenus d’activités, la rémunération des apprentis a toujours été exclue de l’assiette de la contribution sociale généralisée (CSG) et de la contribution pour le remboursement de la dette sociale (CRDS) (2).
 
@@ -1975,13 +1959,13 @@ Cette mesure est antérieure à 1994, de sorte que les pertes de recettes qu’e
 <!-- p. 89 -->
 <!-- entete-page: — 89 — -->
 
-● En outre, la part de la rémunération des apprentis qui n’excède pas 0,79 fois le Smic – soit 1 395 euros bruts par mois en 2024 – est exonérée de la totalité des cotisations salariales légales et conventionnelles (1). Avant l’entrée en vigueur de la loi de financement de la sécurité sociale pour 2019, cette exonération s’appliquait à l’ensemble de ces revenus (2).
+- En outre, la part de la rémunération des apprentis qui n’excède pas 0,79 fois le Smic – soit 1 395 euros bruts par mois en 2024 – est exonérée de la totalité des cotisations salariales légales et conventionnelles (1). Avant l’entrée en vigueur de la loi de financement de la sécurité sociale pour 2019, cette exonération s’appliquait à l’ensemble de ces revenus (2).
 
 Le coût de cette exonération est compensé à la sécurité sociale par des dotations de la mission Travail et emploi du budget général de l’État.
 
 \2.  Des pertes de recettes croissantes dans un contexte de forte augmentation du nombre d’apprentis
 
-● Depuis l’entrée en vigueur de la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel (3), l’élargissement des conditions d’accès au contrat d’apprentissage et le renforcement du soutien accordé aux employeurs pour l’embauche d’un apprenti ont entraîné un recours accru à ce dispositif. Le nombre des entrées en apprentissage est passé de 321 000 en 2018 à 852 000 en 2023.
+- Depuis l’entrée en vigueur de la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel (3), l’élargissement des conditions d’accès au contrat d’apprentissage et le renforcement du soutien accordé aux employeurs pour l’embauche d’un apprenti ont entraîné un recours accru à ce dispositif. Le nombre des entrées en apprentissage est passé de 321 000 en 2018 à 852 000 en 2023.
 
 Si l’augmentation du nombre d’apprentis concerne l’ensemble des niveaux de formation, elle est particulièrement marquée dans l’enseignement supérieur, au sein duquel le nombre d’entrées en apprentissage a plus que quadruplé entre 2018 et 2022, période au cours de laquelle il est passé de 123 000 à 522 000.
 
@@ -2004,13 +1988,11 @@ DE 2018 À 2023
 
 Source : IGF et Igas, Revue des dépenses publiques d’apprentissage et de formation professionnelle, p. 14. Données de l’Acoss.
 
-● La politique de soutien à l’apprentissage et à la formation professionnelle a été évaluée dans le cadre des revues de dépenses conduites à compter du printemps 2024. Au regard notamment des conclusions du rapport de l’Inspection générale des finances (IGF) et de l’Inspection générale des affaires sociales (Igas), et dans un contexte de forte augmentation des moyens de cette politique, la pertinence des exonérations de cotisations et de contributions sociales dont bénéficient les apprentis doit être interrogée :
+- La politique de soutien à l’apprentissage et à la formation professionnelle a été évaluée dans le cadre des revues de dépenses conduites à compter du printemps 2024. Au regard notamment des conclusions du rapport de l’Inspection générale des finances (IGF) et de l’Inspection générale des affaires sociales (Igas), et dans un contexte de forte augmentation des moyens de cette politique, la pertinence des exonérations de cotisations et de contributions sociales dont bénéficient les apprentis doit être interrogée :
 
 - d’une part, leur contribution à l’augmentation du nombre d’apprentis est difficile à apprécier dans la mesure où ces dispositifs sont antérieurs à la loi du 5 septembre 2018 précitée, dont l’entrée en vigueur a donné à l’apprentissage un essor décisif ;
 
-- d’autre part, les apprentis constituent des droits sociaux de nature contributive sans concourir au financement de ces derniers. Les allocations
-
-(1) Annexe 9 du PLFSS 2025, p. 40. (2) D’après la prévision du groupe de suivi des exonérations sociales, citée in IGF-Igas, Revue des dépenses publiques d’apprentissage et de formation professionnelle, mars 2024 (publié en septembre 2024), p. 16.
+- d’autre part, les apprentis constituent des droits sociaux de nature contributive sans concourir au financement de ces derniers. Les allocations (1) Annexe 9 du PLFSS 2025, p. 40. (2) D’après la prévision du groupe de suivi des exonérations sociales, citée in IGF-Igas, Revue des dépenses publiques d’apprentissage et de formation professionnelle, mars 2024 (publié en septembre 2024), p. 16.
 
 <!-- p. 91 -->
 <!-- entete-page: — 91 — -->
@@ -2025,7 +2007,7 @@ AU PROFIT DES ENTREPRISES D’ARMEMENT MARITIME POUR SOUTENIR LA COMPÉTITIVITÉ
 
 \1.  Une exonération de cotisations employeur d’allocations familiales et de contributions à l’assurance chômage, d’abord réservée aux navires de passagers, a été étendue en 2016 aux autres navires de commerce
 
-● Depuis 2005 (3), les entreprises d’armement maritime dont les équipages sont affiliés au régime spécial de retraite des marins bénéficient d’une exonération de cotisations sociales employeur maladie et vieillesse, dites « charges Enim » (4).
+- Depuis 2005 (3), les entreprises d’armement maritime dont les équipages sont affiliés au régime spécial de retraite des marins bénéficient d’une exonération de cotisations sociales employeur maladie et vieillesse, dites « charges Enim » (4).
 
 Les navires de passagers bénéficiaient initialement d’un périmètre d’exonération plus large, car ils faisaient aussi l’objet d’exonérations de cotisations employeur d’allocations familiales et d’assurance chômage, dites « charges non-Enim » (5). Puis, la loi du 16 juin 2016 pour l’économie bleue a étendu le champ d’application de ce dispositif, qui s’applique désormais indifféremment aux navires de passagers, de transport et de services maritimes (6).
 
@@ -2042,15 +2024,13 @@ Cette exonération s’applique à ces navires de commerce dès lors qu’ils so
 
 En outre, le bénéfice de cette exonération est conditionné au fait qu’au moins un quart des membres de l’équipage sont des ressortissants de l’Union européenne, de l’Espace économique européen ou de la Confédération suisse.
 
-● L’exonération au titre de la concurrence internationale concernait en 2021 382 navires et environ 10 000 marins, soit près d’un tiers de l’effectif affilié à l’Enim, pour un déficit de cotisations estimé à 47 millions d’euros (3). Les dépenses de soutien à la flotte de transport de passagers représentaient 64 % du montant total de ces exonérations, soit 29,6 millions d’euros, tandis que la flotte de service et de travaux maritimes représentait 22 % du coût total du dispositif, soit 10,1 millions d’euros. Le transport de marchandises représentait 10 % de ce coût, soit 4,5 millions d’euros, et la plaisance professionnelle le reliquat.
+- L’exonération au titre de la concurrence internationale concernait en 2021 382 navires et environ 10 000 marins, soit près d’un tiers de l’effectif affilié à l’Enim, pour un déficit de cotisations estimé à 47 millions d’euros (3). Les dépenses de soutien à la flotte de transport de passagers représentaient 64 % du montant total de ces exonérations, soit 29,6 millions d’euros, tandis que la flotte de service et de travaux maritimes représentait 22 % du coût total du dispositif, soit 10,1 millions d’euros. Le transport de marchandises représentait 10 % de ce coût, soit 4,5 millions d’euros, et la plaisance professionnelle le reliquat.
 
 Le bénéfice de cette mesure est cumulable avec la réduction générale des cotisations patronales.
 
 \2.  Un élargissement aux effets limités sur la compétitivité des entreprises concernées
 
-● Dans un rapport récent portant sur l’Enim, la Cour des comptes a jugé le dispositif de soutien aux navires exposés à la concurrence internationale « mal calibré » (4). Elle note en particulier que, s’agissant du transport de marchandises ou des flottes de travaux, « [l’incidence] de l’exonération apparaît limité[e] voire inexistant[e], au regard de la très faible part représentée par les salaires dans les coûts d’exploitation de ces navires » (5). L’évaluation préalable du présent article
-
-(1) Communication C(2004) 43 de la Commission – Orientations communautaires sur les aides d’État au transport maritime. (2) En application de l’article 11 de la loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023. (3) Cour des comptes, L’Établissement national des invalides de la marine, 2024, p. 16. (4) Ibid., p. 17. (5) Ibid.
+- Dans un rapport récent portant sur l’Enim, la Cour des comptes a jugé le dispositif de soutien aux navires exposés à la concurrence internationale « mal calibré » (4). Elle note en particulier que, s’agissant du transport de marchandises ou des flottes de travaux, « [l’incidence] de l’exonération apparaît limité[e] voire inexistant[e], au regard de la très faible part représentée par les salaires dans les coûts d’exploitation de ces navires » (5). L’évaluation préalable du présent article (1) Communication C(2004) 43 de la Commission – Orientations communautaires sur les aides d’État au transport maritime. (2) En application de l’article 11 de la loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023. (3) Cour des comptes, L’Établissement national des invalides de la marine, 2024, p. 16. (4) Ibid., p. 17. (5) Ibid.
 
 <!-- p. 93 -->
 <!-- entete-page: — 93 — -->
@@ -2069,7 +2049,7 @@ CERTAINES JEUNES ENTREPRISES
 
 Les jeunes entreprises innovantes (JEI), les jeunes entreprises de croissance (JEC) et les jeunes entreprises universitaires (JEU) sont de petites et moyennes entreprises (PME) caractérisées par une activité importante de recherche et développement et qui bénéficient de dispositifs sociaux et fiscaux dérogatoires.
 
-● Depuis les modifications apportées à ce dispositif par la loi de finances pour 2024 (4), est qualifiée de jeune entreprise innovante (JEI) une entreprise qui, à la clôture de son exercice (5) :
+- Depuis les modifications apportées à ce dispositif par la loi de finances pour 2024 (4), est qualifiée de jeune entreprise innovante (JEI) une entreprise qui, à la clôture de son exercice (5) :
 
 - emploie moins de 250 personnes ;
 
@@ -2088,19 +2068,19 @@ Les jeunes entreprises innovantes (JEI), les jeunes entreprises de croissance (J
 
 - n’a pas été créée dans le cadre d’une concentration, d’une restructuration, d’une extension d’activités préexistantes ou d’une reprise de telles activités.
 
-● Créées en 2008, les jeunes entreprises universitaires constituent une catégorie particulière de JEI. Elles présentent la particularité de n’être pas soumises à la condition relative à la part des dépenses de recherche et développement. En contrepartie, pour être éligible à ce statut, une entreprise doit :
+- Créées en 2008, les jeunes entreprises universitaires constituent une catégorie particulière de JEI. Elles présentent la particularité de n’être pas soumises à la condition relative à la part des dépenses de recherche et développement. En contrepartie, pour être éligible à ce statut, une entreprise doit :
 
 - être détenue à hauteur de 10 % au moins par des étudiants, des personnes titulaires depuis moins de cinq ans d’un diplôme conférant le grade de master ou d’un doctorat, ou des personnes affectées à des activités d’enseignement ou de recherche ;
 
 - avoir pour activité principale la valorisation de travaux de recherche auxquels ses dirigeants ou ses associés ont participé au sein d’un établissement d’enseignement supérieur.
 
-● La loi de finances pour 2024 a créé la catégorie des jeunes entreprises de croissance (JEC) (1). Celles-ci remplissent les mêmes conditions que les JEI sauf en ce qui concerne la part des dépenses de recherche et développement dans leur bilan, laquelle est comprise entre 5 % et 15 % (2). Pour être qualifiée de JEC au cours d’un exercice déterminé, une entreprise doit de surcroît satisfaire plusieurs critères de performance économique définis par voie réglementaire :
+- La loi de finances pour 2024 a créé la catégorie des jeunes entreprises de croissance (JEC) (1). Celles-ci remplissent les mêmes conditions que les JEI sauf en ce qui concerne la part des dépenses de recherche et développement dans leur bilan, laquelle est comprise entre 5 % et 15 % (2). Pour être qualifiée de JEC au cours d’un exercice déterminé, une entreprise doit de surcroît satisfaire plusieurs critères de performance économique définis par voie réglementaire :
 
 - son effectif doit avoir augmenté d’au moins 100 % et d’au moins dix salariés, par rapport à celui constaté à la clôture de l’antépénultième exercice ;
 
 - le montant de ses dépenses de recherche au cours de cet exercice doit être au moins égal à celui de l’exercice précédent (3).
 
-● Ces entreprises bénéficient de dispositifs fiscaux et sociaux dérogatoires.
+- Ces entreprises bénéficient de dispositifs fiscaux et sociaux dérogatoires.
 
 En premier lieu, en application de l’article 44 sexies A du code général des impôts, les jeunes entreprises innovantes créées avant le 31 décembre 2023 sont
 
@@ -2117,7 +2097,7 @@ D’autre part, en application de l’article 131 de la loi de finances pour 200
 
 \2.  Une exonération qui procure un avantage différentiel important par rapport aux dispositifs de droit commun
 
-● La composante sociale du dispositif de soutien à ces entreprises présente la particularité de donner lieu à un montant d’exonération bien plus important que les allégements généraux tout en s’appliquant à une échelle de rémunérations plus étendue.
+- La composante sociale du dispositif de soutien à ces entreprises présente la particularité de donner lieu à un montant d’exonération bien plus important que les allégements généraux tout en s’appliquant à une échelle de rémunérations plus étendue.
 
 À titre illustratif, pour un salarié dont la rémunération est égale 1,3 fois le Smic, l’exonération JEI diminue le coût du travail de 2 143 euros en 2024, soit un montant plus de deux fois supérieur au montant de l’exonération procurée par la réduction générale. Le point de sortie de cette exonération est de surcroît plus élevé que celui des allégements généraux et, à plus forte raison, de celui de la réduction
 
@@ -2134,7 +2114,7 @@ EXPRIMÉ EN MULTIPLE DE SMIC – 2023
 
 Source : annexe 2 du Placss 2023, p. 166.
 
-● Par ailleurs, l’augmentation du nombre d’établissements et de salariés concernés a entraîné une hausse du coût de cette exonération. Aussi, en 2023, celle-ci concernait plus de 20 000 salariés, contre 18 700 en 2018 et 14 700 en 2015, et son coût atteignait 267 millions d’euros, contre 204 millions d’euros en 2018 et 167 millions d’euros en 2015 (1). La création d’une nouvelle catégorie d’entreprises éligibles à ce dispositif en 2024 est de surcroît de nature à augmenter encore ces pertes de recettes.
+- Par ailleurs, l’augmentation du nombre d’établissements et de salariés concernés a entraîné une hausse du coût de cette exonération. Aussi, en 2023, celle-ci concernait plus de 20 000 salariés, contre 18 700 en 2018 et 14 700 en 2015, et son coût atteignait 267 millions d’euros, contre 204 millions d’euros en 2018 et 167 millions d’euros en 2015 (1). La création d’une nouvelle catégorie d’entreprises éligibles à ce dispositif en 2024 est de surcroît de nature à augmenter encore ces pertes de recettes.
 
 II.  LE DISPOSITIF PROPOSÉ : RESTREINDRE LE CHAMP D’APPLICATION DE
 
@@ -2146,9 +2126,7 @@ MOITIÉ DU SMIC SERAIT ASSUJETTIE AUX CONTRIBUTIONS SOCIALES
 
 Le I prévoit l’assujettissement de la rémunération des apprentis à la CSG et à la CRDS :
 
-- le 1° complète le II de l’article L. 136-1-1 du code de la sécurité sociale, qui définit l’assiette de la CSG portant sur les revenus d’activité, afin d’y inclure cette rémunération pour la part excédant 50 % du Smic. Le renvoi à cette disposition
-
-(1) Annexe du Placss 2023, p. 168.
+- le 1° complète le II de l’article L. 136-1-1 du code de la sécurité sociale, qui définit l’assiette de la CSG portant sur les revenus d’activité, afin d’y inclure cette rémunération pour la part excédant 50 % du Smic. Le renvoi à cette disposition (1) Annexe du Placss 2023, p. 168.
 
 <!-- p. 97 -->
 <!-- entete-page: — 97 — -->
@@ -2226,7 +2204,7 @@ PRÉVUES DANS LE PRÉSENT PROJET DE LOI DE FINANCEMENT RELATIVES AUX EXONÉRATIO
 
 \1.  Les transferts liés aux gains générés par la réforme des allégements généraux de cotisations sociales (famille-maladie) et à la compensation, pour l’État, des pertes d’impôts sur les sociétés qu’elle provoque (vieillesse-maladie)
 
-● L’article 6 du présent projet de loi de financement réforme les dispositifs d’allégements généraux de cotisations. Cette réforme, dont l’achèvement est prévu en 2026, engendrerait des effets financiers dès 2025 à hauteur de 5,1 milliards d’euros de gains bruts pour la sécurité sociale. La hausse des cotisations qui résulterait de cette réforme diminuerait toutefois les bénéfices des sociétés, provoquant ainsi 1 milliard d’euros de pertes d’impôt sur les sociétés pour l’État. Le gain net pour les administrations publiques serait donc d’environ 4,1 milliards d’euros. Le présent article tire deux conséquences de cette réforme pour la répartition des économies qu’elle engendre.
+- L’article 6 du présent projet de loi de financement réforme les dispositifs d’allégements généraux de cotisations. Cette réforme, dont l’achèvement est prévu en 2026, engendrerait des effets financiers dès 2025 à hauteur de 5,1 milliards d’euros de gains bruts pour la sécurité sociale. La hausse des cotisations qui résulterait de cette réforme diminuerait toutefois les bénéfices des sociétés, provoquant ainsi 1 milliard d’euros de pertes d’impôt sur les sociétés pour l’État. Le gain net pour les administrations publiques serait donc d’environ 4,1 milliards d’euros. Le présent article tire deux conséquences de cette réforme pour la répartition des économies qu’elle engendre.
 
 D’une part, comme le précise l’annexe 9 du projet de loi de financement, il est prévu de compenser intégralement à l’État la perte de recettes d’impôt sur les sociétés de sorte que le gain net pour la sécurité sociale s’établirait à environ 4,1 milliards d’euros pour 2025. Cette compensation passe par une diminution de la part de taxe sur la valeur ajoutée (TVA) affectée à la sécurité sociale (1). Dans la mesure où la part de TVA affectée par l’État aux organismes de sécurité sociale est exclusivement affectée à la Caisse nationale de l’assurance maladie (2), cette seule opération diminuerait ses ressources d’1 milliard d’euros.
 
@@ -2247,11 +2225,11 @@ Dans la mesure où la branche famille est déjà excédentaire, le présent arti
 
 \2.  Le transfert au titre de la compensation par l’État des pertes de recettes engendrées par le cumul de l’exonération applicable aux jeunes agriculteurs et des taux réduits de droit commun des cotisations familiales (maladie-famille)
 
-● L’article 5 ouvre la possibilité pour les jeunes agriculteurs de cumuler le dispositif ciblé d’exonération partielle dégressive dont leurs cotisations font l’objet avec les dispositifs de réduction des taux de cotisations d’allocations familiales et d’assurance maladie dont bénéficient les travailleurs indépendants (1).
+- L’article 5 ouvre la possibilité pour les jeunes agriculteurs de cumuler le dispositif ciblé d’exonération partielle dégressive dont leurs cotisations font l’objet avec les dispositifs de réduction des taux de cotisations d’allocations familiales et d’assurance maladie dont bénéficient les travailleurs indépendants (1).
 
 Cette mesure a pour effet de réduire les recettes des branches famille et maladie de 25 millions d’euros. Cette perte est compensée par l’affectation d’une part de TVA correspondant à 0,01 point de son rendement total (2).
 
-● Afin que la branche famille puisse bénéficier d’une partie de cette compensation, l’article 8 procède à un transfert de 11,1 millions d’euros en provenance de la branche maladie, ce qui correspond à 0,06 point de taxe sur les salaires.
+- Afin que la branche famille puisse bénéficier d’une partie de cette compensation, l’article 8 procède à un transfert de 11,1 millions d’euros en provenance de la branche maladie, ce qui correspond à 0,06 point de taxe sur les salaires.
 
 II.  LES TRANSFERTS OPÉRÉS AFIN D’ADAPTER LES DISPOSITIONS DE LA
 
@@ -2261,9 +2239,7 @@ L’article 16 de la loi de financement de la sécurité sociale pour 2024 prév
 
 \1.  La prolongation du transfert de l’État à la branche vieillesse au titre du rendement généré par la réforme des retraites pour le régime de la fonction publique d’État (maladie-vieillesse)
 
-● Le report de l’âge de départ à la retraite et l’accélération du relèvement de la durée d’assurance requise pour le bénéfice d’une pension à taux plein résultant de l’article 10 de la loi de financement rectificative pour 2023 entraînent un gain
-
-(1) Articles L. 613-1 et L. 621-3 du code de la sécurité sociale. (2) Article 38 du projet de loi de finances pour 2025. (3) Article 16 de la loi n° 2023-1250 du 26 décembre 2023 de financement de la sécurité sociale pour 2024.
+- Le report de l’âge de départ à la retraite et l’accélération du relèvement de la durée d’assurance requise pour le bénéfice d’une pension à taux plein résultant de l’article 10 de la loi de financement rectificative pour 2023 entraînent un gain (1) Articles L. 613-1 et L. 621-3 du code de la sécurité sociale. (2) Article 38 du projet de loi de finances pour 2025. (3) Article 16 de la loi n° 2023-1250 du 26 décembre 2023 de financement de la sécurité sociale pour 2024.
 
 <!-- p. 102 -->
 <!-- entete-page: — 102 — -->
@@ -2272,7 +2248,7 @@ estimé à 1,1 milliard d’euros en 2030 pour le régime de la fonction publiqu
 
 Or, comme le rappelle l’annexe 9 du projet de loi de financement de la sécurité sociale pour 2024, la réforme des retraites prévoyait d’affecter la totalité des économies au redressement financier du système de retraite. Il en va ainsi naturellement de celles bénéficiant aux régimes de la fonction publique. Les trajectoires financières présentées dans la loi de financement rectificative de la sécurité sociale pour 2023 intégraient donc un transfert financier de l’État vers la branche vieillesse pour tenir compte des effets de la réforme sur le régime de la fonction publique d’État.
 
-● Les lois financières pour l’exercice 2024 ont prévu un transfert à hauteur de 194 millions d’euros :
+- Les lois financières pour l’exercice 2024 ont prévu un transfert à hauteur de 194 millions d’euros :
 
 - de l’État à la Caisse nationale de l’assurance maladie par l’affectation d’une part de TVA supplémentaire représentant 0,09 point de son rendement total (3) ;
 
@@ -2306,7 +2282,7 @@ Source : commission des affaires sociales à partir des données annexées à la
 
 \2.  L’adaptation des modalités de plafonnement de la compensation par l’Acoss à l’Unedic du coût de la réduction générale de cotisations sur les bas salaires (Acoss-Unedic)
 
-● Le 7° bis de l’article L. 225-1-1 du code de la sécurité sociale confie à l’Agence centrale des organismes de sécurité sociale (Acoss) la mission de compenser la perte de recettes résultant, pour l’Unedic, des exonérations de contributions d’assurance chômage liées aux allégements généraux sur les bas salaires (1). Jusqu’en 2024, la compensation s’effectuait « à l’euro près », ce qui impliquait que l’Urssaf versât à l’Unedic un montant correspondant à l’ensemble des contributions d’assurance chômage qu’elle recouvrait, mais également celles recouvrées par d’autres organismes :
+- Le 7° bis de l’article L. 225-1-1 du code de la sécurité sociale confie à l’Agence centrale des organismes de sécurité sociale (Acoss) la mission de compenser la perte de recettes résultant, pour l’Unedic, des exonérations de contributions d’assurance chômage liées aux allégements généraux sur les bas salaires (1). Jusqu’en 2024, la compensation s’effectuait « à l’euro près », ce qui impliquait que l’Urssaf versât à l’Unedic un montant correspondant à l’ensemble des contributions d’assurance chômage qu’elle recouvrait, mais également celles recouvrées par d’autres organismes :
 
 - par les caisses de mutualité sociale agricole lorsqu’elles sont dues au titre des salariés agricoles (2) ;
 
@@ -2316,7 +2292,7 @@ Source : commission des affaires sociales à partir des données annexées à la
 
 - par la caisse de sécurité sociale de Mayotte (6).
 
-● Afin de mener à bien cette mission, l’Acoss bénéficie de l’affectation de 5,18 points de TVA qu’elle répartit entre l’Agirc‑Arrco et l’Unedic au titre de la compensation des exonérations de cotisations de retraite complémentaire et de contributions d’assurance chômage (7).
+- Afin de mener à bien cette mission, l’Acoss bénéficie de l’affectation de 5,18 points de TVA qu’elle répartit entre l’Agirc‑Arrco et l’Unedic au titre de la compensation des exonérations de cotisations de retraite complémentaire et de contributions d’assurance chômage (7).
 
 (1) Pour une présentation détaillée de ce dispositif, le lecteur pourra utilement se référer au commentaire de l’article 6. (2) b de l’article L. 5427-1 du code du travail. (3) a de l’article L. 5427-1 précité. (4) e de l’article L. 5427-1 précité. (5) d de l’article L. 5427-1 précité. (6) f de l’article L. 5427-1 précité. (7) b du 9° de l’article L. 131-8 du code de la sécurité sociale. Cette part correspond non seulement à la compensation de la perte de recettes pour l’Unedic mais également à la compensation pour l’Agirc-Arrco de l’exonération des cotisations de retraite complémentaire.
 
@@ -2354,7 +2330,7 @@ l’Agence centrale des organismes de sécurité sociale ainsi que le plafonneme
 
 d’euros. Cette trajectoire financière devrait permettre de poursuivre l’apurement progressif de la dette de l’assurance chômage qui passerait de 59,3 milliards d’euros en 2023 à 58,7 milliards d’euros en 2024, puis 55,2 milliards d’euros en 2025.
 
-● Toutefois, lorsque ce dispositif de compensation minorée a été mis en place, aucune conséquence n’a été tirée sur le mécanisme de reversement à l’Unedic des cotisations que le réseau des Urssaf prélève pour son compte (1). Plus précisément, l’assiette de cotisations à laquelle est appliqué le taux forfaitaire fixé au regard du risque de non-recouvrement comprend l’ensemble des cotisations d’assurance chômage légalement dues par les assurés sans prendre en compte le fait qu’une partie d’entre elles ne seraient jamais reversées à l’Unedic du fait de la sous-compensation des pertes de recettes liées au dispositif des allégements généraux.
+- Toutefois, lorsque ce dispositif de compensation minorée a été mis en place, aucune conséquence n’a été tirée sur le mécanisme de reversement à l’Unedic des cotisations que le réseau des Urssaf prélève pour son compte (1). Plus précisément, l’assiette de cotisations à laquelle est appliqué le taux forfaitaire fixé au regard du risque de non-recouvrement comprend l’ensemble des cotisations d’assurance chômage légalement dues par les assurés sans prendre en compte le fait qu’une partie d’entre elles ne seraient jamais reversées à l’Unedic du fait de la sous-compensation des pertes de recettes liées au dispositif des allégements généraux.
 
 Autrement dit, la retenue effectuée par l’Acoss pour tenir compte du risque de non-recouvrement s’applique à une assiette plus élevée que celle des cotisations effectivement dues à l’Unedic ce qui contribue à réduire davantage le montant des cotisations que cette dernière perçoit.
 
@@ -2383,7 +2359,7 @@ Cette précision diminuerait les recettes des branches de la sécurité sociale 
 
 \3.  L’attribution à la Caisse nationale d’assurance vieillesse des réserves des régimes spéciaux de la SNCF et de la RATP au titre de sa mission d’équilibrage financier de ces régimes
 
-● Tirant les conséquences de la fermeture de plusieurs régimes spéciaux consécutive à la réforme des retraites d’avril 2023, l’article 15 de la loi de financement de la sécurité sociale pour 2024 a procédé à l’intégration financière, au sein de la Caisse nationale d’assurance vieillesse, de l’ensemble des régimes spéciaux en cours d’extinction en même temps qu’il lui a confié un rôle « d’équilibreur en dernier ressort » desdits régimes.
+- Tirant les conséquences de la fermeture de plusieurs régimes spéciaux consécutive à la réforme des retraites d’avril 2023, l’article 15 de la loi de financement de la sécurité sociale pour 2024 a procédé à l’intégration financière, au sein de la Caisse nationale d’assurance vieillesse, de l’ensemble des régimes spéciaux en cours d’extinction en même temps qu’il lui a confié un rôle « d’équilibreur en dernier ressort » desdits régimes.
 
 Comme le précisait l’annexe 9 du projet de loi de financement de la sécurité sociale pour 2024, le schéma de financement retenu pour ces régimes spéciaux prévoit une mobilisation des ressources selon l’ordre de priorité suivant :
 
@@ -2393,11 +2369,9 @@ Comme le précisait l’annexe 9 du projet de loi de financement de la sécurit�
 
 - en dernier lieu, le régime intégré bénéficiera d’une dotation d’équilibre de la Cnav, en application de l’article L. 134-3 du code de la sécurité sociale.
 
-● À compter du 1er janvier 2025, la Cnav aura donc la responsabilité d’équilibrer les régimes spéciaux de retraite des agents de la SNCF et de la RATP dans la mesure où les réserves de ces régimes ne suffisent pas à assurer leur équilibre financier. Afin de compenser le coût pour le régime général d’assurance vieillesse, le programme 198 de la mission Régimes sociaux et de retraite du projet de loi de finances pour 2025 prévoit d’affecter un montant correspondant aux besoins de financement de ce régime desquels seraient déduits :
+- À compter du 1er janvier 2025, la Cnav aura donc la responsabilité d’équilibrer les régimes spéciaux de retraite des agents de la SNCF et de la RATP dans la mesure où les réserves de ces régimes ne suffisent pas à assurer leur équilibre financier. Afin de compenser le coût pour le régime général d’assurance vieillesse, le programme 198 de la mission Régimes sociaux et de retraite du projet de loi de finances pour 2025 prévoit d’affecter un montant correspondant aux besoins de financement de ce régime desquels seraient déduits :
 
-- les montants qui auraient été versés à ces régimes au titre de la compensation démographique avant leur intégration au régime général (et qui
-
-(1) Annexe 9 du projet de loi de financement de la sécurité sociale pour 2025.
+- les montants qui auraient été versés à ces régimes au titre de la compensation démographique avant leur intégration au régime général (et qui (1) Annexe 9 du projet de loi de financement de la sécurité sociale pour 2025.
 
 <!-- p. 107 -->
 <!-- entete-page: — 107 — -->
@@ -2408,7 +2382,7 @@ s’imputent sur le montant versé par ledit régime général aux autres régim
 
 Selon le programme annuel de performance de la mission Régimes sociaux et de retraite du projet de loi de finances pour 2025, le montant de la compensation versée par l’État à la Caisse nationale d’assurance vieillesse s’élèverait à 3,3 milliards d’euros au titre du régime de retraite du personnel de la SNCF et à 902 millions au titre du régime de retraite du personnel de la RATP (2).
 
-● Dans ce contexte, l’article 8 prévoit deux mesures :
+- Dans ce contexte, l’article 8 prévoit deux mesures :
 
 - d’une part, le III complète l’article L. 241-3 du code de la sécurité sociale pour ajouter au nombre des ressources permettant la couverture des charges de l’assurance vieillesse et de l’assurance veuvage du régime général les sommes versées par l’État pour équilibrer les régimes de retraite de la RATP et de la SNCF ;
 
@@ -2416,7 +2390,7 @@ Selon le programme annuel de performance de la mission Régimes sociaux et de re
 
 III.  L’ATTRIBUTION DES EXCÉDENTS DU FONDS DE SOLIDARITÉ VIEILLESSE À LA CAISSE NATIONALE D’ASSURANCE VIEILLESSE
 
-● Le Fonds de solidarité vieillesse (FSV) a été institué par la loi du 22 juillet 1993 relative aux pensions de retraite et à la sauvegarde de la protection sociale. C’est un établissement public de l’État à caractère administratif dont les missions sont définies aux articles L. 135-1 et L. 135-5 du code de la sécurité sociale.
+- Le Fonds de solidarité vieillesse (FSV) a été institué par la loi du 22 juillet 1993 relative aux pensions de retraite et à la sauvegarde de la protection sociale. C’est un établissement public de l’État à caractère administratif dont les missions sont définies aux articles L. 135-1 et L. 135-5 du code de la sécurité sociale.
 
 Le FSV a pour objet de financer les régimes de retraite au titre de certains avantages de vieillesse à caractère non contributif relevant de la solidarité nationale. Il a notamment pour mission de prendre en charge les validations de trimestres
 
@@ -2433,7 +2407,7 @@ Longtemps déficitaire, le FSV se caractérise depuis 2022 par une situation str
 
 Dans la mesure où le scénario macroéconomique sous-jacent aux textes budgétaires pour l’exercice 2025 prévoit une amélioration du taux d’emploi à horizon 2028, l’annexe A du présent projet de loi de financement projette les excédents du FSV à un niveau proche de 1 milliard d’euros jusqu’en 2026 avant de fortement augmenter en 2027 (+ 1,9 milliard d’euros) et en 2028 (+ 3,1 milliards d’euros).
 
-● Dans ce contexte, le II du présent article crée un article L. 135-4 dans le code de la sécurité sociale afin de prévoir que le résultat excédentaire du FSV constaté à la clôture d’un exercice puisse être transféré à la Caisse nationale d’assurance vieillesse à hauteur d’un montant fixé par arrêté des ministres chargés de la sécurité sociale et du budget. L’article renvoie au même arrêté la compétence de fixer les modalités de versement des sommes correspondantes
+- Dans ce contexte, le II du présent article crée un article L. 135-4 dans le code de la sécurité sociale afin de prévoir que le résultat excédentaire du FSV constaté à la clôture d’un exercice puisse être transféré à la Caisse nationale d’assurance vieillesse à hauteur d’un montant fixé par arrêté des ministres chargés de la sécurité sociale et du budget. L’article renvoie au même arrêté la compétence de fixer les modalités de versement des sommes correspondantes
 
 Le montant correspondant serait inscrit en fonds propres dans les comptes de la Caisse nationale d’assurance vieillesse ce qui aurait pour conséquence de réduire son report à nouveau négatif en même temps que le report à nouveau positif du FSV.
 
@@ -2443,7 +2417,7 @@ DE TRANSFERTS
 
 \1.  Le projet de loi de finances pour 2025 adapte la fraction de TVA affectée à la sécurité sociale.
 
-● Selon l’annexe 3 du présent projet de loi de financement, les mesures de transferts de recettes entre l’État et la sécurité sociale contribueraient à détériorer le solde des régimes de base de 916 millions d’euros.
+- Selon l’annexe 3 du présent projet de loi de financement, les mesures de transferts de recettes entre l’État et la sécurité sociale contribueraient à détériorer le solde des régimes de base de 916 millions d’euros.
 
 Les mouvements concernant la part de TVA affectée à la sécurité sociale sont résumés dans le tableau ci-dessous.
 
@@ -2471,7 +2445,7 @@ RÉSUMÉ DES TRANSFERTS DE TVA
 
 Ce transfert correspond, pour 2025, à 0,42 point de TVA, ce qui présente un delta de 0,01 point de TVA par rapport au transfert inscrit à l’article 38 du projet de loi de finances (– 0,43 point).
 
-● La part de TVA juridiquement affectée à la sécurité sociale s’élèverait donc à 28,14 %, ce qui correspond à environ 60,8 milliards d’euros, desquels il faut déduire les 3,35 milliards d’euros de minoration de la compensation de la réduction dégressive pour l’Unedic. Ces 3,35 milliards d’euros ne s’imputent toutefois pas sur le solde des régimes obligatoires de base de la sécurité sociale puisque l’Urssaf Caisse nationale ne joue, en la matière, qu’un rôle d’intermédiaire entre l’État et l’Unedic.
+- La part de TVA juridiquement affectée à la sécurité sociale s’élèverait donc à 28,14 %, ce qui correspond à environ 60,8 milliards d’euros, desquels il faut déduire les 3,35 milliards d’euros de minoration de la compensation de la réduction dégressive pour l’Unedic. Ces 3,35 milliards d’euros ne s’imputent toutefois pas sur le solde des régimes obligatoires de base de la sécurité sociale puisque l’Urssaf Caisse nationale ne joue, en la matière, qu’un rôle d’intermédiaire entre l’État et l’Unedic.
 
 2.Les transferts interbranches ou interrégimes
 
@@ -2549,18 +2523,16 @@ MÉDICAUX : DES MÉCANISMES DE RÉGULATION SUBSIDIAIRES DEVENUS ESSENTIELS DANS 
 
 \1.  La clause de sauvegarde est un outil de régulation macroéconomique subsidiaire visant à réguler la dépense de médicament, qui a été transposé plus récemment au secteur des dispositifs médicaux
 
-● La clause de sauvegarde du médicament est un levier fiscal de régulation et de maîtrise des dépenses d’assurance maladie, instauré par la loi de financement de la sécurité sociale (LFSS) pour 1999 (1), qui repose sur le principe suivant : lorsque le total des dépenses annuelles de médicaments dépasse un seuil déterminé en LFSS, les entreprises du secteur sont collectivement redevables d’une contribution appelée « contribution M » (2), versée à l’assurance maladie et destinée à compenser le dépassement du seuil de dépenses de médicaments autorisé par le
-
-(1) Article 31 de la loi n° 98-1194 du 23 décembre 1998 de financement de la sécurité sociale pour 1999. (2) Cette contribution était historiquement appelée « contribution L », lorsque son seuil de déclenchement dépendait d’un taux appelé le « taux L ».
+- La clause de sauvegarde du médicament est un levier fiscal de régulation et de maîtrise des dépenses d’assurance maladie, instauré par la loi de financement de la sécurité sociale (LFSS) pour 1999 (1), qui repose sur le principe suivant : lorsque le total des dépenses annuelles de médicaments dépasse un seuil déterminé en LFSS, les entreprises du secteur sont collectivement redevables d’une contribution appelée « contribution M » (2), versée à l’assurance maladie et destinée à compenser le dépassement du seuil de dépenses de médicaments autorisé par le (1) Article 31 de la loi n° 98-1194 du 23 décembre 1998 de financement de la sécurité sociale pour 1999. (2) Cette contribution était historiquement appelée « contribution L », lorsque son seuil de déclenchement dépendait d’un taux appelé le « taux L ».
 
 <!-- p. 113 -->
 <!-- entete-page: — 113 — -->
 
 législateur. Depuis la LFSS 2019 (1), ce seuil est déterminé par référence à un montant exprimé en valeur, « le montant M », qui se substitue à un seuil exprimé en taux d’accroissement de la dépense, le « taux L », qui s’appliquait d’une part aux dépenses de ville et d’autre part à celles de l’hôpital. L’assiette de la clause a été progressivement élargie à l’ensemble des médicaments pris en charge, entièrement ou partiellement, par l’assurance maladie.
 
-● La clause de sauvegarde des dispositifs médicaux a été créée par la LFSS 2020. Répondant au même objectif que la clause de sauvegarde du médicament, elle met à la charge des entreprises exploitantes de dispositifs médicaux inscrits sur la liste des produits et prestations remboursables (LPPR) une contribution appelée « contribution Z », dès lors que le montant remboursé par l’assurance maladie au cours de l’année civile, minoré des remises conventionnelles, est supérieur à un seuil exprimé en valeur – « le montant Z » - déterminé chaque année en LFSS (2).
+- La clause de sauvegarde des dispositifs médicaux a été créée par la LFSS 2020. Répondant au même objectif que la clause de sauvegarde du médicament, elle met à la charge des entreprises exploitantes de dispositifs médicaux inscrits sur la liste des produits et prestations remboursables (LPPR) une contribution appelée « contribution Z », dès lors que le montant remboursé par l’assurance maladie au cours de l’année civile, minoré des remises conventionnelles, est supérieur à un seuil exprimé en valeur – « le montant Z » - déterminé chaque année en LFSS (2).
 
-● Ces deux contributions ont donc la particularité de se déclencher sur la base d’une assiette collective, tandis que la contribution de chaque entreprise redevable dépend de la part que celle-ci représente dans l’assiette globale (concernant les médicaments comme les dispositifs médicaux), ainsi que de l’évolution de cette part au regard de l’exercice précédent s’agissant de la seule clause de sauvegarde du médicament. La clause de sauvegarde du médicament incite donc les industries à se saisir des outils de régulation infra-annuels existants en concluant des accords portant sur le prix des médicaments avec les autorités de régulation soit au moment de leur mise sur le marché, soit lors de leur inscription au remboursement. À défaut, elles risquent collectivement de dépasser le seuil de déclenchement, et d’être individuellement redevables d’une imposition considérée comme dissuasive, au regard de son rendement croissant et de l’imprévisibilité de sa répartition entre les entreprises redevables. Les nombreuses réformes intervenues depuis 2015 n’ont pas remis en cause ses principes essentiels, validés par le Conseil constitutionnel tant au regard des principes d’égalité devant les charges publiques que de liberté contractuelle (3).
+- Ces deux contributions ont donc la particularité de se déclencher sur la base d’une assiette collective, tandis que la contribution de chaque entreprise redevable dépend de la part que celle-ci représente dans l’assiette globale (concernant les médicaments comme les dispositifs médicaux), ainsi que de l’évolution de cette part au regard de l’exercice précédent s’agissant de la seule clause de sauvegarde du médicament. La clause de sauvegarde du médicament incite donc les industries à se saisir des outils de régulation infra-annuels existants en concluant des accords portant sur le prix des médicaments avec les autorités de régulation soit au moment de leur mise sur le marché, soit lors de leur inscription au remboursement. À défaut, elles risquent collectivement de dépasser le seuil de déclenchement, et d’être individuellement redevables d’une imposition considérée comme dissuasive, au regard de son rendement croissant et de l’imprévisibilité de sa répartition entre les entreprises redevables. Les nombreuses réformes intervenues depuis 2015 n’ont pas remis en cause ses principes essentiels, validés par le Conseil constitutionnel tant au regard des principes d’égalité devant les charges publiques que de liberté contractuelle (3).
 
 \2.  Le déclenchement systématique de la clause de sauvegarde du médicament et son rendement exponentiel en font un outil essentiel de régulation de l’Ondam
 
@@ -2573,7 +2545,7 @@ La clause de sauvegarde du médicament était conçue à l’origine comme une c
 
 entreprises du secteur pharmaceutique, régies par un accord-cadre entre Les entreprises du médicament (Leem) et le Ceps.
 
-● Le déclenchement de la clause de sauvegarde du médicament, qui repose sur l’évolution du chiffre d’affaires, tend à se systématiser depuis 2018, en cohérence avec la forte progression du chiffre d’affaires des entreprises pharmaceutiques, dynamisé par la part croissante des médicaments innovants dans le portefeuille des entreprises. Ces produits sont commercialisés à un prix très onéreux et présentent une rentabilité bien supérieure aux médicaments les plus anciens, aussi appelés médicaments « matures ». Cette évolution de la structure du marché des médicaments induit une polarisation entre les médicaments anciens, d’usage courant, associés à une faible rentabilité et les médicaments innovants associés à une très forte rentabilité. Dès lors, le caractère collectif du déclenchement de la clause de sauvegarde du médicament est régulièrement critiqué par les entreprises commercialisant des médicaments peu onéreux, comme les médicaments génériques. Lors de son audition, le Générique même médicament (Gemme) (1) a sensibilisé votre rapporteur à l’impact délétère du caractère collectif de l’appel de la contribution M sur le modèle économique de l’industrie du générique, qui se caractérise par une profitabilité très faible :
+- Le déclenchement de la clause de sauvegarde du médicament, qui repose sur l’évolution du chiffre d’affaires, tend à se systématiser depuis 2018, en cohérence avec la forte progression du chiffre d’affaires des entreprises pharmaceutiques, dynamisé par la part croissante des médicaments innovants dans le portefeuille des entreprises. Ces produits sont commercialisés à un prix très onéreux et présentent une rentabilité bien supérieure aux médicaments les plus anciens, aussi appelés médicaments « matures ». Cette évolution de la structure du marché des médicaments induit une polarisation entre les médicaments anciens, d’usage courant, associés à une faible rentabilité et les médicaments innovants associés à une très forte rentabilité. Dès lors, le caractère collectif du déclenchement de la clause de sauvegarde du médicament est régulièrement critiqué par les entreprises commercialisant des médicaments peu onéreux, comme les médicaments génériques. Lors de son audition, le Générique même médicament (Gemme) (1) a sensibilisé votre rapporteur à l’impact délétère du caractère collectif de l’appel de la contribution M sur le modèle économique de l’industrie du générique, qui se caractérise par une profitabilité très faible :
 
 « Les médicaments génériques et biosimilaires ont permis d’importants gains d’efficience, le coût médian d’un comprimé est de 10 centimes d’euros, soit 170 euros par patient et par année, ce qui équivaut au prix journalier d’un traitement innovant. La clause de sauvegarde induit un transfert de charge des médicaments innovants vers les génériques. En 2021, notre industrie disposait d’un très léger bénéfice de 0,3 %, mais l’appel de la clause de sauvegarde a eu pour effet de clôturer les exercices 2021, 2022 et 2023 en déficit. » (Audition du Gemme, propos de M. Sébastien Trinquard, directeur général).
 
@@ -2609,7 +2581,7 @@ FORTE HAUSSE DU RENDEMENT DE LA CLAUSE DE SAUVEGARDE DU MÉDICAMENT
 
 Source : commission d’enquête du Sénat sur la pénurie de médicaments.
 
-● Inversement, depuis sa création par la LFSS 2020, la clause de sauvegarde des dispositifs médicaux n’a jamais été déclenchée ; son rendement est donc nul à ce jour. Pour 2023 comme les années précédentes, le Gouvernement n’anticipe aucun produit et le montant Z pour 2024 initialement fixé à 2,21 milliards d’euros en LFSS 2023, a été rehaussé à 2,31 milliards en LFSS 2024.
+- Inversement, depuis sa création par la LFSS 2020, la clause de sauvegarde des dispositifs médicaux n’a jamais été déclenchée ; son rendement est donc nul à ce jour. Pour 2023 comme les années précédentes, le Gouvernement n’anticipe aucun produit et le montant Z pour 2024 initialement fixé à 2,21 milliards d’euros en LFSS 2023, a été rehaussé à 2,31 milliards en LFSS 2024.
 
 (1) Le Gouvernement s’est engagé à l’automne 2023 à plafonner le montant de la contribution M à 1,6 milliard d’euros pour 2024, le montant de la contribution M due au titre de l’année 2023 n’est toutefois pas encore connu. (2) Le montant M initialement prévu par l’article 18 de la LFSS 2023, soit 24,6 milliards d’euros, a finalement été fixé à 24,9 milliards d’euros par l’article 28 de la LFSS 2024.
 
@@ -2637,7 +2609,7 @@ RÈGLES DE CALCUL ET D’APPEL DE LA CONTRIBUTION M ONT ÉTÉ HARMONISÉES AVEC 
 
 # a. La détermination de l’assiette de la clause de sauvegarde du médicament obéit à des règles plus complexes que la clause de sauvegarde des dispositifs médicaux
 
-● Jusqu’en 2026, l’assiette prise en compte pour la détermination du déclenchement de la clause de sauvegarde du médicament porte sur le chiffre d’affaires hors taxes (CAHT) réalisé au cours de l’année civile à laquelle se rapporte le seuil de déclenchement (le montant M), minoré des remises d’accès dérogatoire et des remises conventionnelles spécifiques à certains produits.
+- Jusqu’en 2026, l’assiette prise en compte pour la détermination du déclenchement de la clause de sauvegarde du médicament porte sur le chiffre d’affaires hors taxes (CAHT) réalisé au cours de l’année civile à laquelle se rapporte le seuil de déclenchement (le montant M), minoré des remises d’accès dérogatoire et des remises conventionnelles spécifiques à certains produits.
 
 Le chiffre d’affaires retenu est celui se rapportant aux médicaments délivrés en officine, ceux délivrés par les pharmacies hospitalières au titre de leur activité de rétrocession (2) ou encore ceux délivrés au titre de la liste en sus, y compris dans le cadre d’un accès dérogatoire (3).
 
@@ -2681,7 +2653,7 @@ S’y ajoute, depuis la loi de financement de la sécurité sociale pour 2022, u
 
 Source : ministère de la santé.
 
-● Les remises conventionnelles désignent des baisses de prix consenties par les exploitants au moment de la négociation du prix des médicaments, lorsque ces derniers sont admis au remboursement par les organismes d’assurance maladie. Il peut également s’agir de remises légales imposées, en contrepartie de la liberté des prix accordée pendant une période d’accès dérogatoire, que le médicament visé soit ensuite admis ou non au remboursement.
+- Les remises conventionnelles désignent des baisses de prix consenties par les exploitants au moment de la négociation du prix des médicaments, lorsque ces derniers sont admis au remboursement par les organismes d’assurance maladie. Il peut également s’agir de remises légales imposées, en contrepartie de la liberté des prix accordée pendant une période d’accès dérogatoire, que le médicament visé soit ensuite admis ou non au remboursement.
 
 <!-- p. 119 -->
 <!-- entete-page: — 119 — -->
@@ -2707,13 +2679,11 @@ Le code de la sécurité sociale prévoit, pour les entreprises, la possibilité
 
 Le Ceps peut également accorder aux entreprises des « avoirs sur remises », en déduction des remises dues à l’assurance maladie en application de clauses conventionnelles ou des contributions dues en cas de dépassement du taux M pour les médicaments. Ces avoirs sur remises sont calculés sur la base du prix et du nombre d’unités vendues : ils peuvent notamment être accordés dans le cadre de baisses conventionnelles de prix (sauf lorsque celles-ci se font en application de clauses conventionnelles ou qu’elles concernent les médicaments génériques). Les avoirs sur remises n’ayant pas été utilisés une année donnée, peuvent être reportés sur les années suivantes, assortis d’une limite de durée d’utilisation de cinq ans.
 
-● Un barème progressif est ensuite appliqué de la manière suivante au chiffre d’affaires hors taxes net des remises : la part inférieure à 1,005 fois le montant M est soumise à un taux de prélèvement de 50 % ; la part comprise entre 1,005 et 1,01 fois à un taux de 60 % ; la part supérieure à 1,01 fois le montant M, enfin, est soumise à un taux de 70 % (1).
+- Un barème progressif est ensuite appliqué de la manière suivante au chiffre d’affaires hors taxes net des remises : la part inférieure à 1,005 fois le montant M est soumise à un taux de prélèvement de 50 % ; la part comprise entre 1,005 et 1,01 fois à un taux de 60 % ; la part supérieure à 1,01 fois le montant M, enfin, est soumise à un taux de 70 % (1).
 
-● Depuis l’entrée en vigueur de la loi de financement de la sécurité sociale pour 2019, la contribution due collectivement par les entreprises du secteur est répartie à concurrence de 70 % de son montant entre les entreprises redevables au prorata de leur chiffre d’affaires respectif, et à concurrence de 30 % selon la progression du chiffre d’affaires de chacune par rapport à l’année précédente (2). Jusqu’en 2026, le montant de la contribution due par chaque entreprise est plafonné à 10 % du chiffre d’affaires de chaque entreprise retenu pour le calcul de l’assiette, pour garantir que le montant appelé ne dépasse pas la capacité contributive de chaque entreprise (3). Les entreprises créées depuis moins d’un an ne sont pas redevables de la part de la contribution répartie en fonction de la progression du chiffre d’affaires, sauf si la création résulte de la scission ou de la fusion d’une entreprise ou d’un groupe.
+- Depuis l’entrée en vigueur de la loi de financement de la sécurité sociale pour 2019, la contribution due collectivement par les entreprises du secteur est répartie à concurrence de 70 % de son montant entre les entreprises redevables au prorata de leur chiffre d’affaires respectif, et à concurrence de 30 % selon la progression du chiffre d’affaires de chacune par rapport à l’année précédente (2). Jusqu’en 2026, le montant de la contribution due par chaque entreprise est plafonné à 10 % du chiffre d’affaires de chaque entreprise retenu pour le calcul de l’assiette, pour garantir que le montant appelé ne dépasse pas la capacité contributive de chaque entreprise (3). Les entreprises créées depuis moins d’un an ne sont pas redevables de la part de la contribution répartie en fonction de la progression du chiffre d’affaires, sauf si la création résulte de la scission ou de la fusion d’une entreprise ou d’un groupe.
 
-● Par ailleurs, un mécanisme d’abattement est également prévu pour inciter les entreprises à recourir aux outils de régulation conventionnels par des conventions de remises de prix ou des baisses de prix net. Les entreprises qui ont conclu avec le Ceps une convention en cours de validité au 31 décembre de l’année au titre de laquelle la contribution est due, portant sur 90 % au moins du chiffre d’affaires retenu pour le
-
-(1) Article L. 138-12 du code de la sécurité sociale. (2) Article L. 138-12 du code de la sécurité sociale, modifié par l’article 21 de la loi de financement de la sécurité sociale pour 2019. Jusqu’à l’entrée en vigueur de la loi de financement de la sécurité sociale pour 2019, la contribution due par chaque entreprise redevable était répartie à hauteur de 50 % au prorata de son chiffre d’affaires et à hauteur de 50 % en fonction de la progression de celui-ci par rapport à l’exercice antérieur. (3) L’article 18 de la loi de financement de la sécurité sociale pour 2023, codifié à l’article L. 138-12 du code de la sécurité sociale a instauré ce plafonnement du montant de la contribution M due par chaque entreprise redevable à 10 % du chiffre d’affaires hors taxes au titre de l’ensemble des médicaments définis par l’article L. 5111-1 du code de la santé publique. L’article 28 de la loi de financement de la sécurité sociale pour 2024, non codifié, a prévu qu’à titre dérogatoire et exceptionnel, le montant de la contribution M due au titre de l’année 2024 sera plafonné à 12 % du montant total remboursé par l’assurance maladie au titre des médicaments pris en compte dans le calcul de l’assiette. Ce plafond dérogatoire prévu pour l’année 2024 est donc inférieur à celui de droit commun prévu par l’article L. 138-12, qui s’appliquera à nouveau pour la contribution M due au titre de 2025.
+- Par ailleurs, un mécanisme d’abattement est également prévu pour inciter les entreprises à recourir aux outils de régulation conventionnels par des conventions de remises de prix ou des baisses de prix net. Les entreprises qui ont conclu avec le Ceps une convention en cours de validité au 31 décembre de l’année au titre de laquelle la contribution est due, portant sur 90 % au moins du chiffre d’affaires retenu pour le (1) Article L. 138-12 du code de la sécurité sociale. (2) Article L. 138-12 du code de la sécurité sociale, modifié par l’article 21 de la loi de financement de la sécurité sociale pour 2019. Jusqu’à l’entrée en vigueur de la loi de financement de la sécurité sociale pour 2019, la contribution due par chaque entreprise redevable était répartie à hauteur de 50 % au prorata de son chiffre d’affaires et à hauteur de 50 % en fonction de la progression de celui-ci par rapport à l’exercice antérieur. (3) L’article 18 de la loi de financement de la sécurité sociale pour 2023, codifié à l’article L. 138-12 du code de la sécurité sociale a instauré ce plafonnement du montant de la contribution M due par chaque entreprise redevable à 10 % du chiffre d’affaires hors taxes au titre de l’ensemble des médicaments définis par l’article L. 5111-1 du code de la santé publique. L’article 28 de la loi de financement de la sécurité sociale pour 2024, non codifié, a prévu qu’à titre dérogatoire et exceptionnel, le montant de la contribution M due au titre de l’année 2024 sera plafonné à 12 % du montant total remboursé par l’assurance maladie au titre des médicaments pris en compte dans le calcul de l’assiette. Ce plafond dérogatoire prévu pour l’année 2024 est donc inférieur à celui de droit commun prévu par l’article L. 138-12, qui s’appliquera à nouveau pour la contribution M due au titre de 2025.
 
 <!-- p. 121 -->
 <!-- entete-page: — 121 — -->
@@ -2730,7 +2700,7 @@ Si l’entreprise redevable de la contribution a, par convention avec le Ceps, c
 
 - 80 % de la contribution due par l’entreprise si les économies générées sont supérieures à 3 % du chiffre d’affaires, soit un abattement de 20 % (2).
 
-● À l’inverse, les modalités de détermination de la contribution Z au titre de la clause de sauvegarde des dispositifs médicaux sont régies par des règles plus simples (3). La clause de sauvegarde des dispositifs médicaux obéit à la même logique que la clause de sauvegarde du médicament mais elle s’en distingue par plusieurs aspects :
+- À l’inverse, les modalités de détermination de la contribution Z au titre de la clause de sauvegarde des dispositifs médicaux sont régies par des règles plus simples (3). La clause de sauvegarde des dispositifs médicaux obéit à la même logique que la clause de sauvegarde du médicament mais elle s’en distingue par plusieurs aspects :
 
 - l’assiette porte sur le montant remboursé par l’assurance maladie et non sur le chiffre d’affaires déclaré au titre des médicaments remboursables ;
 
@@ -2749,7 +2719,7 @@ Le montant de la contribution Z, due au titre des dispositifs médicaux, est ég
 
 médicament fragilise la procédure de recouvrement de la contribution M
 
-● Dans la mesure où l’assiette repose sur le chiffre d’affaires des entreprises pharmaceutiques, sa détermination suppose nécessairement la mise en place d’un processus déclaratif particulièrement complexe, dont les modalités sont prévues à l’article L. 138-15 du code de la sécurité sociale.
+- Dans la mesure où l’assiette repose sur le chiffre d’affaires des entreprises pharmaceutiques, sa détermination suppose nécessairement la mise en place d’un processus déclaratif particulièrement complexe, dont les modalités sont prévues à l’article L. 138-15 du code de la sécurité sociale.
 
 Les entreprises sont ainsi tenues, jusqu’en 2026, de déclarer aux Urssaf dont elles relèvent le montant du chiffre d’affaires réalisé au cours de l’année au titre de laquelle la contribution est due – année N – avant le 1er avril de l’année suivante – année N+1.
 
@@ -2770,13 +2740,13 @@ CONTRIBUTION M
 
 Source : rapport à la Première ministre de la mission sur la régulation des produits de santé.
 
-● Or, dans la mesure où le déclenchement de la clause de sauvegarde repose sur l’assiette agrégée des chiffres d’affaires des entreprises pharmaceutiques, la moindre erreur ou le moindre retard dans la déclaration individuelle d’une entreprise met en péril le respect du calendrier de l’ensemble du dispositif. Il en découle plusieurs écueils :
+- Or, dans la mesure où le déclenchement de la clause de sauvegarde repose sur l’assiette agrégée des chiffres d’affaires des entreprises pharmaceutiques, la moindre erreur ou le moindre retard dans la déclaration individuelle d’une entreprise met en péril le respect du calendrier de l’ensemble du dispositif. Il en découle plusieurs écueils :
 
 - les Urssaf soulèvent régulièrement des difficultés dans le processus de recouvrement, lesquelles se traduisent par des aménagements de calendrier et des régularisations tardives. La date limite de déclaration, fixée légalement au 1er avril, a été repoussée à plusieurs reprises, ce qui conduit à décaler d’autant la date limite de paiement, laquelle n’a pu intervenir qu’au premier trimestre 2023 s’agissant de la contribution M due au titre de l’exercice 2021 (1) ;
 
 - un manque de prévisibilité pour les entreprises redevables, susceptibles de créer des aléas de gestion d’autant plus important que le montant de la contribution a fortement progressé ces dernières années.
 
-● En conséquence, la loi de financement de la sécurité sociale pour 2023 a instauré un mécanisme de sanction à l’encontre des entreprises qui ne respecteraient pas les dates limites de déclaration et de rectification sous la forme d’une majoration forfaitaire pour déclaration tardive.
+- En conséquence, la loi de financement de la sécurité sociale pour 2023 a instauré un mécanisme de sanction à l’encontre des entreprises qui ne respecteraient pas les dates limites de déclaration et de rectification sous la forme d’une majoration forfaitaire pour déclaration tardive.
 
 Cette majoration forfaitaire est égale à 0,05 % du chiffre d’affaires hors taxes total déclaré par l’entreprise, par période de quinze jours de retard. Elle est néanmoins plafonnée à 100 000 euros (2).
 
@@ -2785,7 +2755,7 @@ Cette majoration forfaitaire est égale à 0,05 % du chiffre d’affaires hors t
 <!-- p. 124 -->
 <!-- entete-page: — 124 — -->
 
-● Indépendamment des difficultés liées au processus déclaratif, force est de constater que la détermination de l’assiette de la clause de sauvegarde du médicament répond à des règles d’une complexité redoutable. Cette complexité est par ailleurs exacerbée par la multiplication des réformes relatives à cette clause, laquelle fait l’objet de modifications quasi annuelles au détriment de la stabilité juridique et de la prévisibilité de ses conséquences pour les acteurs économiques.
+- Indépendamment des difficultés liées au processus déclaratif, force est de constater que la détermination de l’assiette de la clause de sauvegarde du médicament répond à des règles d’une complexité redoutable. Cette complexité est par ailleurs exacerbée par la multiplication des réformes relatives à cette clause, laquelle fait l’objet de modifications quasi annuelles au détriment de la stabilité juridique et de la prévisibilité de ses conséquences pour les acteurs économiques.
 
 Une importante réforme du dispositif a été permise par la loi de financement de la sécurité sociale pour 2024, afin de simplifier et sécuriser le calcul et le versement de la contribution M, à partir de l’exercice 2026.
 
@@ -2793,9 +2763,9 @@ Une importante réforme du dispositif a été permise par la loi de financement 
 
 Actuellement, le seuil de déclenchement des contributions M et Z ne repose pas sur le même indicateur puisque le chiffre d’affaires net des remises est pris en compte pour le déclenchement de la clause de sauvegarde du médicament, alors que seul le montant net remboursé par l’assurance maladie est pris en compte pour le déclenchement de la clause de sauvegarde des dispositifs médicaux.
 
-● La loi de financement de la sécurité sociale pour 2024 a harmonisé les règles de calcul de l’assiette de la clause de sauvegarde du médicament avec celle relative aux dispositifs médicaux, en veillant à ne pas affecter le rendement attendu de la contribution M (1). La contribution M sera exprimée en montants remboursés par l’assurance maladie à compter du 1er janvier 2026 (2). Cette réforme permettra de simplifier le calcul et l’appel de la contribution M, qui ne reposera plus sur la procédure de déclaration de leur chiffre d’affaires par les entreprises. Cette procédure est unanimement décrite comme lourde et à l’origine de retards de déclaration et d’appel de la contribution. Contrairement au chiffre d’affaires, l’information relative aux montants remboursés par l’assurance maladie est disponible directement auprès de la Caisse nationale de l’assurance maladie (Cnam) et de l’Agence technique d’information sur l’hospitalisation (Atih), ce qui permet de s’affranchir de la procédure de déclaration pour le calcul de la contribution M et de sécuriser ainsi son calendrier d’appel et de versement.
+- La loi de financement de la sécurité sociale pour 2024 a harmonisé les règles de calcul de l’assiette de la clause de sauvegarde du médicament avec celle relative aux dispositifs médicaux, en veillant à ne pas affecter le rendement attendu de la contribution M (1). La contribution M sera exprimée en montants remboursés par l’assurance maladie à compter du 1er janvier 2026 (2). Cette réforme permettra de simplifier le calcul et l’appel de la contribution M, qui ne reposera plus sur la procédure de déclaration de leur chiffre d’affaires par les entreprises. Cette procédure est unanimement décrite comme lourde et à l’origine de retards de déclaration et d’appel de la contribution. Contrairement au chiffre d’affaires, l’information relative aux montants remboursés par l’assurance maladie est disponible directement auprès de la Caisse nationale de l’assurance maladie (Cnam) et de l’Agence technique d’information sur l’hospitalisation (Atih), ce qui permet de s’affranchir de la procédure de déclaration pour le calcul de la contribution M et de sécuriser ainsi son calendrier d’appel et de versement.
 
-● Le passage de l’assiette de calcul de la contribution d’un montant exprimé en chiffre d’affaires à un montant exprimé en dépenses remboursées induit une diminution de l’assiette de la contribution. En effet, les dépenses remboursées sont un sous-ensemble du chiffre d’affaires des entreprises. Le barème applicable à la contribution M a donc été rehaussé afin de préserver le rendement de la contribution.
+- Le passage de l’assiette de calcul de la contribution d’un montant exprimé en chiffre d’affaires à un montant exprimé en dépenses remboursées induit une diminution de l’assiette de la contribution. En effet, les dépenses remboursées sont un sous-ensemble du chiffre d’affaires des entreprises. Le barème applicable à la contribution M a donc été rehaussé afin de préserver le rendement de la contribution.
 
 (1) La fiche d’évaluation préalable de l’article 11, figurant à l’annexe 9 du projet de loi de financement de la sécurité sociale pour 2024 précise : « l’impact de cette mesure se fera à rendement constant de la clause de sauvegarde. Cependant, les facilités et la sécurisation du recouvrement permis par cette mesure se traduiront en une meilleure prévisibilité des montants appelés ainsi qu’en une économie de temps pour les administrations et les entreprises, menant donc à des gains indirects. » (2) Article L. 138-12, modifié par l’article 28 de la loi de financement de la sécurité sociale pour 2024.
 
@@ -2806,11 +2776,11 @@ Actuellement, le seuil de déclenchement des contributions M et Z ne repose pas 
 
 S’agissant de la contribution Z, en cas de dépassement du montant Z, le montant global dû correspondait jusqu’en 2023 à l’intégralité du dépassement dès le premier euro. La LFSS 2024 réduit ce taux à 90 % à compter de la contribution due au titre de l’année 2024 (3).
 
-● Par ailleurs, à compter de l’entrée en vigueur de la réforme de la contribution M, le plafonnement de la contribution due par chaque entreprise s’élèvera à 12 % du montant remboursé attribuable à chaque entreprise pharmaceutique, en remplacement du taux actuel de 10 % du chiffre d’affaires retenu pour le calcul de l’assiette (4).
+- Par ailleurs, à compter de l’entrée en vigueur de la réforme de la contribution M, le plafonnement de la contribution due par chaque entreprise s’élèvera à 12 % du montant remboursé attribuable à chaque entreprise pharmaceutique, en remplacement du taux actuel de 10 % du chiffre d’affaires retenu pour le calcul de l’assiette (4).
 
-● De plus, la contribution M due par chaque entreprise redevable au titre de l’exercice 2024 pour les produits génériques et des spécialités de référence sera plafonnée à 2 % du chiffre d’affaires réalisé (5). Cette mesure est motivée par la nécessité de tenir compte du faible niveau de rentabilité des produits génériques, et spécialités de référence, dont le modèle économique est affaibli par la nature collective de la clause de sauvegarde du médicament. Ce plafonnement spécifique vise expressément la contribution due au titre de l’exercice 2024.
+- De plus, la contribution M due par chaque entreprise redevable au titre de l’exercice 2024 pour les produits génériques et des spécialités de référence sera plafonnée à 2 % du chiffre d’affaires réalisé (5). Cette mesure est motivée par la nécessité de tenir compte du faible niveau de rentabilité des produits génériques, et spécialités de référence, dont le modèle économique est affaibli par la nature collective de la clause de sauvegarde du médicament. Ce plafonnement spécifique vise expressément la contribution due au titre de l’exercice 2024.
 
-● Le calendrier de versement de la contribution Z a été harmonisé avec celui de la contribution M à compter du 1er janvier 2024, le versement de la contribution Z est donc reporté du 1er juillet de l’année N+1 au 1er novembre de l’année N+1 (6).
+- Le calendrier de versement de la contribution Z a été harmonisé avec celui de la contribution M à compter du 1er janvier 2024, le versement de la contribution Z est donc reporté du 1er juillet de l’année N+1 au 1er novembre de l’année N+1 (6).
 
 Du fait de l’harmonisation des assiettes des contributions M et Z à compter du 1er janvier 2026, le processus déclaratif se déroulera selon les étapes suivantes,
 
@@ -2881,9 +2851,7 @@ Ainsi, le 1° du a du 2° du I propose de substituer au III de l’article L. 13
 
 # d. Précisions relatives au régime applicable en cas de fusion ou scission d’entreprise en cours d’année
 
-● Le 2° du a du 2° du I, relatif aux entreprises créées depuis moins d’un an et à l’exception de celles dont la création résulte de la fusion ou de la scission d’une entreprise ou d’un groupe, reprend les dispositions figurant au III de l’article L. 138- 12 qui prévoient l’exonération de la part de la contribution M calculée au prorata de la progression du chiffre d’affaires par rapport à l’exercice
-
-(1) L’article L. 162-18-1 du code de la sécurité sociale, relatif au dispositif dit « AMM miroir » précise les conditions d’autorisation d’utilisation et de prise en charge de spécialités susceptible d’être utilisées en association, concomitamment ou séquentiellement, avec d’autres spécialités pharmaceutique mais qui ne disposent ni d’une autorisation de mise sur le marché, ni d’une autorisation d’accès précoce, ni d’une autorisation au titre de l’accès compassionnel ou d’un cadre de prescription compassionnelles pour l’indication ou les indications en associations envisagées. (2) L’article L. 5121-12-1-2 du code de la santé publique précise les conditions nécessaire à la prescription d’un médicament en dehors des indications couvertes par son autorisation de mise sur le marché ; on parle alors de prise en charge « hors AMM ». (3)  Fiche d’évaluation préalable de l’article 9, annexe 9 au PLFSS 2025, p. 63.
+- Le 2° du a du 2° du I, relatif aux entreprises créées depuis moins d’un an et à l’exception de celles dont la création résulte de la fusion ou de la scission d’une entreprise ou d’un groupe, reprend les dispositions figurant au III de l’article L. 138- 12 qui prévoient l’exonération de la part de la contribution M calculée au prorata de la progression du chiffre d’affaires par rapport à l’exercice (1) L’article L. 162-18-1 du code de la sécurité sociale, relatif au dispositif dit « AMM miroir » précise les conditions d’autorisation d’utilisation et de prise en charge de spécialités susceptible d’être utilisées en association, concomitamment ou séquentiellement, avec d’autres spécialités pharmaceutique mais qui ne disposent ni d’une autorisation de mise sur le marché, ni d’une autorisation d’accès précoce, ni d’une autorisation au titre de l’accès compassionnel ou d’un cadre de prescription compassionnelles pour l’indication ou les indications en associations envisagées. (2) L’article L. 5121-12-1-2 du code de la santé publique précise les conditions nécessaire à la prescription d’un médicament en dehors des indications couvertes par son autorisation de mise sur le marché ; on parle alors de prise en charge « hors AMM ». (3) Fiche d’évaluation préalable de l’article 9, annexe 9 au PLFSS 2025, p. 63.
 
 <!-- p. 129 -->
 <!-- entete-page: — 129 — -->
@@ -2892,19 +2860,19 @@ précédent. La mesure figurait déjà au III de l’article dans sa version iss
 
 # e. Précisions relatives à l’imputation des dépenses remboursées entre deux entreprises en cas de changement d’exploitant en cours d’année
 
-● Le b du 2° du I complète les dispositions de l’article L. 138-12 par un nouveau IV précisant la date de référence prise en compte pour la répartition entre deux entreprises des dépenses remboursées relatives à un médicament inclus dans le périmètre de la clause de sauvegarde, en cas de changement d’exploitant en cours d’année. Le nouvel alinéa IV propose de retenir la date d’entrée en vigueur de l’arrêté déterminant le changement d’exploitant publié au Journal officiel comme date de référence pour le calcul des montants remboursés par l’assurance maladie imputés à chaque entreprise, au titre de la spécialité concernée.
+- Le b du 2° du I complète les dispositions de l’article L. 138-12 par un nouveau IV précisant la date de référence prise en compte pour la répartition entre deux entreprises des dépenses remboursées relatives à un médicament inclus dans le périmètre de la clause de sauvegarde, en cas de changement d’exploitant en cours d’année. Le nouvel alinéa IV propose de retenir la date d’entrée en vigueur de l’arrêté déterminant le changement d’exploitant publié au Journal officiel comme date de référence pour le calcul des montants remboursés par l’assurance maladie imputés à chaque entreprise, au titre de la spécialité concernée.
 
 # f. Plafonnement du montant de la contribution due par chaque entreprise
 
-● Le b du 2° du I complète les dispositions de l’article L. 138-12 par un nouveau V, reprenant les dispositions qui figuraient au dernier alinéa du III de l’article, dans sa version issue de l’article 28 de la loi de financement de la sécurité sociale pour 2024. Cet alinéa prévoit de plafonner le montant de la contribution due par chaque entreprise à 12 % du montant total remboursé par l’assurance maladie au titre des médicaments que celle-ci exploite, importe, ou distribue, pour garantir que le montant de la contribution due par chaque entreprise n’excède pas ses capacités contributives.
+- Le b du 2° du I complète les dispositions de l’article L. 138-12 par un nouveau V, reprenant les dispositions qui figuraient au dernier alinéa du III de l’article, dans sa version issue de l’article 28 de la loi de financement de la sécurité sociale pour 2024. Cet alinéa prévoit de plafonner le montant de la contribution due par chaque entreprise à 12 % du montant total remboursé par l’assurance maladie au titre des médicaments que celle-ci exploite, importe, ou distribue, pour garantir que le montant de la contribution due par chaque entreprise n’excède pas ses capacités contributives.
 
 \2.  L’article 9 adapte la procédure d’appel de la clause de sauvegarde aux modifications induites par la réforme de 2024
 
-● Le Ceps notifie aux entreprises le montant de la remise exonératoire dont elles sont redevables.
+- Le Ceps notifie aux entreprises le montant de la remise exonératoire dont elles sont redevables.
 
 Le 3° du I complète les dispositions de l’article L. 138-13 du code de la sécurité sociale, relatif au versement de remises exonératoires, par un nouvel alinéa précisant que le Ceps notifie à chaque entreprise le montant de la remise exonératoire dont elle est redevable dans le délai prévu par le II de l’article L. 138- 15, qui dispose que cette notification est adressée « au plus tard le 1er octobre de l’année suivant l’année au titre de laquelle la contribution est due ».
 
-● Le calendrier d’appel de la contribution M est légèrement modifié.
+- Le calendrier d’appel de la contribution M est légèrement modifié.
 
 Le a du 4° du I complète les dispositions du premier alinéa de l’article L. 138- 15, relatif au calendrier d’appel de la contribution M :
 
@@ -2932,13 +2900,13 @@ Cette précision répond à une demande exprimée par les industriels du secteur
 
 \4.  L’article propose plusieurs adaptations légistiques
 
-● Le a du 4° du I complète les dispositions du premier alinéa de l’article L. 138- 15 relatif au calendrier d’appel de la contribution M et procède à plusieurs modifications d’ordre formel, visant à améliorer la qualité rédactionnelle des dispositions de l’article :
+- Le a du 4° du I complète les dispositions du premier alinéa de l’article L. 138- 15 relatif au calendrier d’appel de la contribution M et procède à plusieurs modifications d’ordre formel, visant à améliorer la qualité rédactionnelle des dispositions de l’article :
 
 - au premier et au troisième alinéa de l’article L. 138-15, dans sa rédaction issue de l’article 28 de la loi de financement de la sécurité sociale pour 2024, les mots « entreprise redevable » sont remplacés par le mot « assujetti », sans que cette modification emporte de conséquence juridique ;
 
 - les dispositions figurant au deuxième et troisième alinéas de l’article, dans sa rédaction issue de l’article 28 de la loi de financement de la sécurité sociale pour 2024, sont interverties. Le deuxième alinéa est relatif à la communication par le Ceps à l’Acoss du montant des remises versées par chaque entreprise redevable et le troisième alinéa est relatif à la communication par l’Acoss aux entreprises pharmaceutiques de la liste des médicaments pris en compte dans le calcul de l’assiette. L’actuelle présentation conduit à présenter au deuxième alinéa une étape de la procédure postérieure à celle présentée dans le troisième alinéa, ce qui justifie la proposition de nouvel ordonnancement ;
 
-● Le 5° du I abroge la section 3, contenant les articles L. 138-19-1 à L. 138-19-7 du code de la sécurité sociale. Cette abrogation porte sur des dispositions obsolètes relatives à la clause W (1) qui avait été conçue comme un mécanisme de régulation des dépenses liées à l’arrivée sur le marché de traitement innovant et très onéreux contre le virus de l’hépatite C. Ces dispositions ne sont plus appliquées depuis 2018, l’arrivée sur le marché des médicaments de produits très innovants et plus onéreux ayant rendu obsolète ce levier de régulation.
+- Le 5° du I abroge la section 3, contenant les articles L. 138-19-1 à L. 138-19-7 du code de la sécurité sociale. Cette abrogation porte sur des dispositions obsolètes relatives à la clause W (1) qui avait été conçue comme un mécanisme de régulation des dépenses liées à l’arrivée sur le marché de traitement innovant et très onéreux contre le virus de l’hépatite C. Ces dispositions ne sont plus appliquées depuis 2018, l’arrivée sur le marché des médicaments de produits très innovants et plus onéreux ayant rendu obsolète ce levier de régulation.
 
 B.  L’ARTICLE FIXE LES MONTANTS M ET Z POUR 2025 ET PRÉVOIT
 
@@ -2946,7 +2914,7 @@ CERTAINES DISPOSITIONS TRANSITOIRES VISANT À SÉCURISER LE PREMIER APPEL DE LA 
 
 \1.  La fixation du montant M pour 2025 et les mesures transitoires pour 2025
 
-● Comme chaque année en loi de financement de la sécurité sociale, l’article relatif à la clause de sauvegarde fixe le montant M pour l’année à venir. Le III établit ainsi le montant M pour 2025 à 23,3 milliards d’euros (2), soit une diminution par rapport au montant M pour 2024, en cohérence avec l’entrée en vigueur de la réforme de l’assiette qui sera exprimée en montants remboursés à partir l’exercice 2025, pour la contribution appelée en 2026.
+- Comme chaque année en loi de financement de la sécurité sociale, l’article relatif à la clause de sauvegarde fixe le montant M pour l’année à venir. Le III établit ainsi le montant M pour 2025 à 23,3 milliards d’euros (2), soit une diminution par rapport au montant M pour 2024, en cohérence avec l’entrée en vigueur de la réforme de l’assiette qui sera exprimée en montants remboursés à partir l’exercice 2025, pour la contribution appelée en 2026.
 
 (1) La clause W désignait les contributions et remises versées aux termes des articles L. 138-19-1 à L. 138-19- 7 du code de la sécurité sociale, dans le cadre de la régulation des dépenses de médicaments destinés au traitement de l’hépatite C et qui étaient exonérées de l’assiette de calcul jusqu’en 2018. (2) Selon la fiche d’analyse préalable de l’article, figurant à l’annexe 9 du PLFSS, le montant M pour 2025 aurait été porté à 27,89 milliards d’euros s’il avait été exprimé en chiffre d’affaires.
 
@@ -2955,7 +2923,7 @@ CERTAINES DISPOSITIONS TRANSITOIRES VISANT À SÉCURISER LE PREMIER APPEL DE LA 
 
 Selon la fiche d’évaluation préalable de l’article en annexe 9 du PLFSS, le montant M pour l’année 2025, permettra de stabiliser le rendement de la clause de sauvegarde par rapport aux déclenchements attendus pour les années 2023 et 2024, conformément aux recommandations de la mission dite « Borne » sur la « régulation des produits de santé ».
 
-● Pour la contribution M due en 2026 au titre de l’année 2025 certaines dépenses sont exclues à titre transitoire pour l’année 2025 par le IV de l’article 9, afin d’éviter un effet inflationniste résultant du seul changement de méthode de calcul de l’assiette, pour le premier appel de la contribution sous l’empire de la réforme de l’assiette.
+- Pour la contribution M due en 2026 au titre de l’année 2025 certaines dépenses sont exclues à titre transitoire pour l’année 2025 par le IV de l’article 9, afin d’éviter un effet inflationniste résultant du seul changement de méthode de calcul de l’assiette, pour le premier appel de la contribution sous l’empire de la réforme de l’assiette.
 
 - Les dépenses liées aux spécialités acquises par Santé publique France étant incluses dans l’assiette de calcul de la clause pour la première fois en 2026 au titre de l’exercice 2025, la part de la contribution M liée à l’accroissement annuel des dépenses remboursées au titre de ces spécialités serait nécessairement maximale la première année d’appel. Le 1° du IV propose donc pour l’exercice 2025 de calculer la part de la contribution liée à la croissance annuelle du montant des dépenses remboursées (1) relatives aux spécialités acquises par Santé publique France en comparant le montant de ces dépenses en 2025 par rapport à leur montant en 2024.
 
@@ -2965,7 +2933,7 @@ Selon la fiche d’évaluation préalable de l’article en annexe 9 du PLFSS, l
 
 \2.  La fixation du montant Z pour 2024
 
-● Le II fixe le montant Z pour 2025 à 2,27 milliards d’euros, en diminution par rapport au montant fixé en 2023, en cohérence avec la réduction de l’assiette de la contribution qui sera induite par l’exonération de la TVA de l’assiette de calcul, prévue au 6° et au 7° du I de l’article.
+- Le II fixe le montant Z pour 2025 à 2,27 milliards d’euros, en diminution par rapport au montant fixé en 2023, en cohérence avec la réduction de l’assiette de la contribution qui sera induite par l’exonération de la TVA de l’assiette de calcul, prévue au 6° et au 7° du I de l’article.
 
 * *     *
 
@@ -3040,7 +3008,7 @@ Combinée à l’exonération de cotisations maladie de 6 points sur les salaire
 
 \2.  Portée par les allégements généraux, la dynamique des exonérations est accentuée depuis 2021 par le choc inflationniste
 
-● La dynamique des exonérations de cotisations sociales, portée par les allégements généraux, est tirée par la conjoncture économique.
+- La dynamique des exonérations de cotisations sociales, portée par les allégements généraux, est tirée par la conjoncture économique.
 
 Le montant des exonérations de cotisations sociales évolue naturellement à la hausse avec la croissance de la masse salariale sur laquelle ces cotisations sont assises. Pour autant, au cours des dernières années, l’augmentation du montant de ces exonérations a largement dépassé celle de la masse salariale soumise à cotisation (5).
 
@@ -3055,17 +3023,17 @@ INFORMATION DU PARLEMENT
 
 \1.  Une obligation de compensation encadrée par des dispositions organiques
 
-● La création des allégements généraux sur les bas salaires à l’initiative du gouvernement d’Édouard Balladur au début des années 1990 s’est très vite accompagnée d’une obligation de compensation par l’État des pertes de recettes induites par ces dispositifs de soutien à l’emploi pour la sécurité sociale.
+- La création des allégements généraux sur les bas salaires à l’initiative du gouvernement d’Édouard Balladur au début des années 1990 s’est très vite accompagnée d’une obligation de compensation par l’État des pertes de recettes induites par ces dispositifs de soutien à l’emploi pour la sécurité sociale.
 
 Depuis la loi n° 94-637 du 25 juillet 1994 relative à la sécurité sociale, dite « loi Veil », les exonérations et réductions de cotisations sociales font l’objet d’une obligation de compensation intégrale par l’État. Cette règle, inscrite à l’article L. 131-7 du code de la sécurité sociale, a depuis été régulièrement renforcée et s’applique également aux exemptions d’assiette depuis 2004 (1). Matériellement, la règle instaurée par la « loi Veil » se traduit par une compensation à la sécurité sociale « à l’euro près » par l’affectation de crédits budgétaires votés chaque année en loi de finances.
 
-● Toutefois, le législateur financier social peut déroger à cette règle de compensation des exonérations de cotisations sociales par affectation de crédits budgétaires, soit qu’il choisisse de renoncer à toute compensation, soit qu’il décide de compenser la perte de recettes pour la sécurité sociale d’une autre manière (2).
+- Toutefois, le législateur financier social peut déroger à cette règle de compensation des exonérations de cotisations sociales par affectation de crédits budgétaires, soit qu’il choisisse de renoncer à toute compensation, soit qu’il décide de compenser la perte de recettes pour la sécurité sociale d’une autre manière (2).
 
 D’après l’annexe 5 du projet de loi de financement de la sécurité sociale pour 2024, 48 mesures de réduction ou d’exonération ont ainsi fait l’objet d’une disposition expresse de non-compensation, la dernière d’entre elles ayant été instituée par la loi de financement de la sécurité sociale pour 2023. C’est ainsi que, depuis la loi de financement de la sécurité sociale pour 2015, l’article L. 131-7 précité précise les dérogations au principe qu’il pose. Il dispose ainsi aujourd’hui, au 1° du II, que l’obligation de compensation des mesures de réduction ou d’exonération de cotisations sociales ne s’applique aux allégements généraux de cotisations.
 
 Compte tenu de ce mouvement, l’obligation de compensation « juridique », qui emporte inclusion de ces dispositifs dans le périmètre du présent article, ne concerne guère plus que les exonérations ciblées, dont le montant s’était élevé à 6,5 milliards d’euros en 2023 (3).
 
-● Pour autant, il convient de relever que l’existence d’une disposition juridique expresse de non-compensation en application de l’article L. 131-7 du code de la sécurité sociale ne signifie pas nécessairement l’absence de compensation financière.
+- Pour autant, il convient de relever que l’existence d’une disposition juridique expresse de non-compensation en application de l’article L. 131-7 du code de la sécurité sociale ne signifie pas nécessairement l’absence de compensation financière.
 
 (1) Loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie. (2) L’article L.O. 111-3-16 du code de la sécurité sociale confie à la loi de financement le monopole des dérogations au principe général de compensation. (3) Annexe 2 du projet de loi d’approbation des comptes de la sécurité sociale pour 2022.
 
@@ -3076,7 +3044,7 @@ Ainsi, depuis 2006, les allégements généraux font l’objet d’une compensat
 
 Aussi convient-il de distinguer les exonérations compensées en application du principe de la « loi Veil » de celles qui, par dérogation à l’article L. 131-7 du code de la sécurité sociale, sont compensées financièrement par d’autres mécanismes.
 
-● Il résulte de cette situation que les modalités parfois contingentes de l’application du principe de compensation des exonérations sociales ont pu nuire à la lisibilité des relations financières entre l’État et la sécurité sociale. Malgré de récentes évolutions positives, le citoyen intéressé par le suivi des modalités de compensation des exonérations doit aujourd’hui encore s’armer de patience et de persévérance pour relier une recette fiscale affectée à l’exonération de cotisation qu’elle vient compenser.
+- Il résulte de cette situation que les modalités parfois contingentes de l’application du principe de compensation des exonérations sociales ont pu nuire à la lisibilité des relations financières entre l’État et la sécurité sociale. Malgré de récentes évolutions positives, le citoyen intéressé par le suivi des modalités de compensation des exonérations doit aujourd’hui encore s’armer de patience et de persévérance pour relier une recette fiscale affectée à l’exonération de cotisation qu’elle vient compenser.
 
 Le rapport remis au Parlement en octobre 2018 par MM. Christian Charpy et Julien Dubertret en application de l’article 27 de la loi de programmation des finances publiques pour les années 2018 à 2022 (2) proposait de « remettre à plat » ces relations autour de deux principes :
 
@@ -3101,13 +3069,13 @@ En parallèle, la loi de finances pour 2019 a opéré un transfert de TVA massif
 
 \2.  Le contrôle du Parlement et la transparence sur l’application de ces compensations se sont améliorés
 
-● La multiplication du recours aux « niches sociales » a conduit le législateur organique à ménager un cadre permettant un contrôle attentif du Parlement quant à leur coût, leur utilisation, leur efficacité et leurs modalités de compensation. Deux dispositions participent traditionnellement de cette information :
+- La multiplication du recours aux « niches sociales » a conduit le législateur organique à ménager un cadre permettant un contrôle attentif du Parlement quant à leur coût, leur utilisation, leur efficacité et leurs modalités de compensation. Deux dispositions participent traditionnellement de cette information :
 
 - l’obligation d’approuver, en loi de financement, le montant des compensations par l’État des exonérations, exemptions d’assiettes et réductions de taux aux organismes de sécurité sociale au sens large (2) ;
 
 - la fourniture d’une annexe présentant l’ensemble des mesures de réduction ou d’exonération de cotisations ou de contributions de sécurité sociale affectées aux régimes obligatoires de base ou aux organismes concourant à leur financement et de réduction de l’assiette ou d’abattement sur l’assiette de ces cotisations et contributions, ainsi que celles envisagées pour l’année à venir, et évaluant l’impact financier de l’ensemble de ces mesures, en précisant les modalités et le montant de la compensation financière à laquelle elles donnent lieu.
 
-● L’information présentée dans cette annexe s’est continûment enrichie au fur et à mesure de l’extension du champ et de l’accroissement du montant de ces niches sociales. Les dernières évolutions majeures visant à un contrôle plus efficace de ces niches résultent de la révision du cadre organique relatif aux lois de financement de la sécurité sociale à l’initiative du précédent rapporteur général des projets de loi de financement de la sécurité sociale (3).
+- L’information présentée dans cette annexe s’est continûment enrichie au fur et à mesure de l’extension du champ et de l’accroissement du montant de ces niches sociales. Les dernières évolutions majeures visant à un contrôle plus efficace de ces niches résultent de la révision du cadre organique relatif aux lois de financement de la sécurité sociale à l’initiative du précédent rapporteur général des projets de loi de financement de la sécurité sociale (3).
 
 (1) Article 96 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019. (2) c du 1° de l’article L.O. 111-3-4 du code de la sécurité sociale. (3) Loi organique n° 2022-354 du 14 mars 2022 relative aux lois de financement de la sécurité sociale, issue d’une proposition de loi organique de M. Thomas Mesnier.
 
@@ -3278,7 +3246,7 @@ Source : commission des affaires sociales, à partir de l’annexe 3 du projet d
 
 S’agissant des mesures nouvelles, le présent projet de loi traduit des ambitions beaucoup plus fortes que les précédentes lois de financement. L’ensemble des mesures conduirait à une amélioration du solde « toutes branches + FSV » de 12,4 milliards d’euros.
 
-● Plus des deux tiers (69 %) de l’impact financier des mesures nouvelles seraient portées par les recettes :
+- Plus des deux tiers (69 %) de l’impact financier des mesures nouvelles seraient portées par les recettes :
 
 - la principale mesure concerne la réforme des allégements généraux de cotisations sociales (article 6). La diminution de 2 points du montant maximal d’exonération des cotisations d’assurance vieillesse au niveau du Smic et la réduction du point de sortie des dispositifs de réduction proportionnelle des taux de cotisations patronales d’assurance maladie (de 2,4 à 2,2 Smic) et d’allocations familiales (de 3,4 à 3,2 Smic) entraîneraient un gain spontané de 5,1 milliards d’euros pour les branches. Ce gain serait réduit de 1 milliard d’euros du fait d’un ajustement de la fraction de TVA affectée par l’État à la sécurité sociale au titre de la compensation des pertes de recettes d’impôt sur les sociétés qui résulteraient de cette réforme ;
 
@@ -3289,7 +3257,7 @@ S’agissant des mesures nouvelles, le présent projet de loi traduit des ambiti
 
 - les autres mesures en recettes permettent une amélioration du solde à hauteur de 1,1 milliard d’euros : 0,3 milliard d’euros issus de la rationalisation des niches sociales applicables aux contrats d’apprentissage, aux entreprises d’armement maritime et aux jeunes entreprises innovantes et de croissance (article 7), ainsi que 0,6 milliard d’euros de mesures qui ne se traduisent pas dans des articles du présent projet de loi mais qui s’appliqueront en 2025, dont 0,3 milliard d’euros au titre de la réintégration des cotisations de retraite dans l’assiette sociale des travailleurs transfrontaliers et autant au titre de la hausse des taux de l’évaluation forfaitaire de l’avantage en nature relative aux véhicules de fonction. Les mesures en recettes intègrent également une affectation de recettes fiscales de 0,3 milliard d’euros pour couvrir le changement de périmètre de l’objectif global de dépenses au titre de la fusion des sections.
 
-● Un peu plus de 30 % des mesures d’économies portent sur les dépenses.
+- Un peu plus de 30 % des mesures d’économies portent sur les dépenses.
 
 - les mesures sous Ondam contribueraient à réduire son évolution de 1,6 milliard d’euros (dont 500 millions d’euros de mesures de périmètre lié à l’expérimentation du transfert du financement des sections dépendances des Ehpad des départements vers la branche autonomie). La branche maladie verrait ses dépenses diminuer par rapport au tendanciel d’environ 2,6 milliards d’euros, sous l’effet principal de la hausse du ticket modérateur sur les médecins et les sages-femmes de 30 % à 40 % (– 1,1 milliard d’euros) et de la baisse du plafond des indemnités journalières de 1,8 à 1,4 Smic (– 0,6 milliard d’euros) ;
 
@@ -3300,7 +3268,7 @@ S’agissant des mesures nouvelles, le présent projet de loi traduit des ambiti
 
 B.  LE DÉFICIT SE RÉDUIRAIT LÉGÈREMENT PAR RAPPORT À L’EXERCICE 2024
 
-● Le tableau suivant compare cette fois les prévisions pour 2025 aux prévisions pour 2024 rectifiées par l’article 2.
+- Le tableau suivant compare cette fois les prévisions pour 2025 aux prévisions pour 2024 rectifiées par l’article 2.
 
 <!-- tableau id=p146-t150 pages=146 unite="(en milliards d’euros)" -->
 COMPARAISON DE LA PRÉVISION POUR 2025 AVEC L’EXERCICE PRÉCÉDENT
@@ -3333,7 +3301,7 @@ Le solde est en légère amélioration de 2 milliards d’euros à la faveur de 
 <!-- p. 147 -->
 <!-- entete-page: — 147 — -->
 
-● L’analyse branche par branche laisse apparaître des différences notables de trajectoire pour l’exercice 2025.
+- L’analyse branche par branche laisse apparaître des différences notables de trajectoire pour l’exercice 2025.
 
 La branche maladie verrait son solde s’améliorer de 1,2 milliard d’euros sous l’effet de mesures nouvelles améliorant de 5,4 milliards d’euros sa situation financière. La hausse des charges s’établirait à + 2,8 % dont 2,6 % sous Ondam et 4,7 % hors Ondam. La hausse des dépenses (+ 7,2 milliards d’euros) serait plus que compensée par l’accroissement des recettes porté essentiellement par les gains provoqués par la réforme des allégements généraux.
 
@@ -3432,7 +3400,7 @@ L’article 12 satisfait une obligation organique issue de l’article L.O. 111-
 
 I.  L’OBJECTIF D’AMORTISSEMENT DE LA DETTE SOCIALE EN 2024
 
-● Le I fixe l’objectif d’amortissement par la Caisse d’amortissement de la dette sociale (Cades) pour 2025 à 16,28 milliards d’euros. Ce montant est relativement stable au regard de l’objectif pour 2024 rectifié par l’article 1er du présent projet de loi de financement. Il est toutefois en diminution par rapport à l’amortissement de 18,3 milliards d’euros constaté pour l’année 2023 (1).
+- Le I fixe l’objectif d’amortissement par la Caisse d’amortissement de la dette sociale (Cades) pour 2025 à 16,28 milliards d’euros. Ce montant est relativement stable au regard de l’objectif pour 2024 rectifié par l’article 1er du présent projet de loi de financement. Il est toutefois en diminution par rapport à l’amortissement de 18,3 milliards d’euros constaté pour l’année 2023 (1).
 
 Cette relative diminution de l’objectif d’amortissement de la Cades depuis 2023 s’explique à la fois :
 
@@ -3494,7 +3462,7 @@ Relayant des inquiétudes de la Cour des comptes et du Haut Conseil du financeme
 
 Le président de la Cades réagit vivement lorsqu’il fut interrogé sur le sujet lors de son audition par le rapporteur général. Selon lui, aucune reprise de dette ne serait viable si elle ne s’accompagnait pas de la définition d’une trajectoire crédible de redressement des comptes sociaux.
 
-● Or, force est de constater que ce projet de loi de financement en général et son annexe pluriannuelle en particulier ne remplissent pas ce critère. La présidente de la sixième chambre de la Cour des comptes évoquait en mai dernier, devant la commission des affaires sociales, le risque d’atteindre une situation d’impasse de financement à horizon 2027 : « Après 2024, selon les prévisions du Gouvernement, le déficit de la sécurité sociale devrait de nouveau se creuser, atteignant plus de 17 milliards d’euros en 2027. En 2027, nous atteindrions un point de bascule, car le déficit deviendrait supérieur à la capacité d’amortissement de la Cades. La dette sociale recommencerait à croître, sans aucune perspective de retour à l’équilibre, ce qui est totalement inédit » (1). Force est de constater que ces craintes se réaliseront dès cette année puisque le déficit serait de 18 milliards d’euros, soit un montant supérieur au déficit prévisionnel en 2027 inscrit en loi de financement de la sécurité sociale pour 2024.
+- Or, force est de constater que ce projet de loi de financement en général et son annexe pluriannuelle en particulier ne remplissent pas ce critère. La présidente de la sixième chambre de la Cour des comptes évoquait en mai dernier, devant la commission des affaires sociales, le risque d’atteindre une situation d’impasse de financement à horizon 2027 : « Après 2024, selon les prévisions du Gouvernement, le déficit de la sécurité sociale devrait de nouveau se creuser, atteignant plus de 17 milliards d’euros en 2027. En 2027, nous atteindrions un point de bascule, car le déficit deviendrait supérieur à la capacité d’amortissement de la Cades. La dette sociale recommencerait à croître, sans aucune perspective de retour à l’équilibre, ce qui est totalement inédit » (1). Force est de constater que ces craintes se réaliseront dès cette année puisque le déficit serait de 18 milliards d’euros, soit un montant supérieur au déficit prévisionnel en 2027 inscrit en loi de financement de la sécurité sociale pour 2024.
 
 La prorogation de la durée de vie de la Cades, dont l’extinction était initialement prévue au 31 janvier 2009, entraîne le maintien d’impositions affectées à la seule fin d’amortir la dette sociale. Le rapporteur général estime que cette question redevient urgente, quatre ans seulement après le choc de la crise sanitaire. Elle apparaît d’autant plus impérieuse que la date à laquelle devrait intervenir une telle révision approche et qu’il n’est pas certain que les conditions politiques actuelles permettent une prorogation de la durée de vie de la Cades. Cette perspective n’apparaît pas particulièrement souhaitable au rapporteur général, mais elle pourrait devenir très rapidement inévitable.
 
@@ -3536,7 +3504,7 @@ DE LA SÉCURITÉ SOCIALE PAR L’ACOSS EST FRAGILISÉE PAR L’ACCUMULATION DES 
 
 \1.  L’Acoss couvre les besoins de trésorerie du régime général et contribue au financement d’autres régimes déficitaires en souscrivant des emprunts de court terme
 
-● En application de l’article L. 225-1 du code de la sécurité sociale, l’Acoss assure la gestion commune de la trésorerie des branches du régime général de sécurité sociale. À ce titre, elle couvre les besoins de financement de court terme desdites branches en souscrivant des emprunts dont la durée ne peut excéder douze mois (1). L’Acoss recourt à la fois à des émissions de titres auprès des marchés et à des prêts de la Caisse des dépôts et consignations ainsi que d’établissements bancaires (2). Son plafond d’emprunt est défini chaque année par la loi de financement de la sécurité sociale (3).
+- En application de l’article L. 225-1 du code de la sécurité sociale, l’Acoss assure la gestion commune de la trésorerie des branches du régime général de sécurité sociale. À ce titre, elle couvre les besoins de financement de court terme desdites branches en souscrivant des emprunts dont la durée ne peut excéder douze mois (1). L’Acoss recourt à la fois à des émissions de titres auprès des marchés et à des prêts de la Caisse des dépôts et consignations ainsi que d’établissements bancaires (2). Son plafond d’emprunt est défini chaque année par la loi de financement de la sécurité sociale (3).
 
 (1) Article L. 139-3 du code de la sécurité sociale. (2) Ibid. (3) e du 2° de l’article L.O. 111-3-4 du code de la sécurité sociale. S’agissant de l’exercice en cours, l’article 35 de la loi n° 2023-1250 du 26 décembre 2023 de financement de la sécurité sociale pour 2024 a fixé ce plafond à 45 milliards d’euros.
 
@@ -3545,7 +3513,7 @@ DE LA SÉCURITÉ SOCIALE PAR L’ACOSS EST FRAGILISÉE PAR L’ACCUMULATION DES 
 
 L’Acoss contribue de surcroît à la couverture des besoins de financement de court terme d’autres régimes, auxquels elle consent des avances et des prêts (1). Parmi ceux-ci, la Caisse nationale de retraites des agents des collectivités territoriales (CNRACL) revêt une importance particulière par le niveau des déficits qu’elle accumule depuis la dernière reprise de dette dont elle a bénéficié, laquelle est intervenue en 2020 (2).
 
-● L’encadrement des capacités d’endettement de l’Agence reflète la séparation entre, d’une part, la couverture des besoins de trésorerie des branches – en raison notamment du décalage entre les dates d’encaissement de leurs recettes et de versement des prestations aux assurés sociaux – et, d’autre part, le comblement de leurs déficits, c’est-à-dire de besoins de financement qui ne sont pas résorbés au cours d’un exercice comptable et sont par conséquent reconduits d’une année à l’autre.
+- L’encadrement des capacités d’endettement de l’Agence reflète la séparation entre, d’une part, la couverture des besoins de trésorerie des branches – en raison notamment du décalage entre les dates d’encaissement de leurs recettes et de versement des prestations aux assurés sociaux – et, d’autre part, le comblement de leurs déficits, c’est-à-dire de besoins de financement qui ne sont pas résorbés au cours d’un exercice comptable et sont par conséquent reconduits d’une année à l’autre.
 
 L’Acoss est ainsi conçue pour couvrir les besoins de financement ponctuels inhérents aux particularités de la trésorerie de la sécurité sociale, et non pour gérer durablement des déficits cumulés. La limitation de la maturité des emprunts souscrits par l’Agence constitue ainsi l’une des traductions du principe d’équilibre financier de la sécurité sociale, en vertu duquel les déficits de cette dernière ne devraient revêtir qu’un caractère transitoire, et selon lequel toute dette devrait être remboursée à brève échéance (3).
 
@@ -3560,7 +3528,7 @@ organique (1). Le dernier programme de reprise de dette a permis de combler la t
 
 \2.  L’accumulation des déficits du régime général et de la CNRACL pourrait compromettre la capacité de l’Acoss à couvrir leurs besoins de financement
 
-● Depuis 2023, les branches maladie et vieillesse du régime général accumulent des déficits qui, en l’état du droit, ne sont couverts par aucun programme de reprise de dette.
+- Depuis 2023, les branches maladie et vieillesse du régime général accumulent des déficits qui, en l’état du droit, ne sont couverts par aucun programme de reprise de dette.
 
 En outre, d’après le rapport à la Commission des comptes de la sécurité sociale d’octobre 2024, les déficits du régime de retraite des agents des collectivités territoriales et de la fonction publique hospitalière constitués depuis 2020 s’élèveraient à 13,7 milliards d’euros à la fin de l’année 2024 (3).
 
@@ -3568,7 +3536,7 @@ La somme des déficits du régime général et de la CNRACL s’élèverait ains
 
 Dans ces conditions, l’Acoss sera conduite au cours des prochaines années à souscrire régulièrement de nouveaux emprunts pour couvrir des besoins de financement croissants, qui excèdent sa fonction normale de gestion de la trésorerie des branches.
 
-● Aussi, les instruments de marché utilisés par l’Agence ne sont pas pleinement adaptés à la couverture de tels déficits. Alors même que l’Acoss peut souscrire des emprunts d’une durée maximale d’un an, la maturité moyenne de ses titres est de trente-six jours (4). L’écart entre le plafond légal et la durée effective des emprunts souscrits reflète les caractéristiques des marchés au sein desquels l’Acoss intervient. En effet, celle-ci opère uniquement sur des marchés d’emprunt de court terme où la maturité moyenne des instruments financiers est d’un mois (5).
+- Aussi, les instruments de marché utilisés par l’Agence ne sont pas pleinement adaptés à la couverture de tels déficits. Alors même que l’Acoss peut souscrire des emprunts d’une durée maximale d’un an, la maturité moyenne de ses titres est de trente-six jours (4). L’écart entre le plafond légal et la durée effective des emprunts souscrits reflète les caractéristiques des marchés au sein desquels l’Acoss intervient. En effet, celle-ci opère uniquement sur des marchés d’emprunt de court terme où la maturité moyenne des instruments financiers est d’un mois (5).
 
 L’Acoss ne peut donc pas optimiser la couverture de ses besoins de financement, ce qui impliquerait qu’elle puisse souscrire à la fois des créances de
 
@@ -3587,9 +3555,9 @@ EMPRUNTS SOUSCRITS PAR L’ACOSS POUR FAVORISER LE REFINANCEMENT DES DÉFICITS D
 
 \1.  La durée maximale des emprunts souscrits par l’Acoss serait relevée de douze à vingt-quatre mois, mais la durée moyenne des titres serait limitée à un an
 
-● Le II du présent article permet à l’Acoss de souscrire des emprunts d’une durée n’excédant par vingt-quatre mois, et non plus douze mois. La fiche d’évaluation de l’article indique que ce relèvement du plafond de la durée des emprunts contractés par l’Agence lui permettrait d’accéder à de nouveaux marchés, et notamment d’acquérir des titres d’une durée minimale d’un an (1), lesquels correspondent à des emprunts de moyen terme. La durée moyenne des créances de l’Acoss serait ainsi portée de trois mois à six mois.
+- Le II du présent article permet à l’Acoss de souscrire des emprunts d’une durée n’excédant par vingt-quatre mois, et non plus douze mois. La fiche d’évaluation de l’article indique que ce relèvement du plafond de la durée des emprunts contractés par l’Agence lui permettrait d’accéder à de nouveaux marchés, et notamment d’acquérir des titres d’une durée minimale d’un an (1), lesquels correspondent à des emprunts de moyen terme. La durée moyenne des créances de l’Acoss serait ainsi portée de trois mois à six mois.
 
-● En outre, la même disposition limite à douze mois la durée moyenne annuelle pondérée des emprunts de l’Acoss. L’introduction de cette limite constitue une novation dans la mesure où la rédaction actuelle de l’article L. 139-3 du code de la sécurité sociale ne prévoit pas de plafond spécifique pour la durée moyenne de ces créances. Cette limitation vise à préserver la perspective d’un remboursement rapide des passifs de l’Acoss afin de prévenir le risque de pérennisation de l’endettement social.
+- En outre, la même disposition limite à douze mois la durée moyenne annuelle pondérée des emprunts de l’Acoss. L’introduction de cette limite constitue une novation dans la mesure où la rédaction actuelle de l’article L. 139-3 du code de la sécurité sociale ne prévoit pas de plafond spécifique pour la durée moyenne de ces créances. Cette limitation vise à préserver la perspective d’un remboursement rapide des passifs de l’Acoss afin de prévenir le risque de pérennisation de l’endettement social.
 
 La notion de durée moyenne annuelle pondérée n’est pas définie dans le dispositif de l’article. L’annexe 9 précise néanmoins que celle-ci doit être entendue comme « la durée, exprimée en jours, des emprunts souscrits par l’Acoss en fonction de leur montant. Elle est égale, pour une année civile donnée, à la moyenne des durées
 
@@ -3612,7 +3580,7 @@ RELEVÉS POUR FAIRE FACE À DES DÉFICITS CROISSANTS
 
 A.  L’ACOSS SERAIT AUTORISÉE À EMPRUNTER 65 MILLIARDS D’EUROS
 
-● Pour faire face aux variations du profil de sa trésorerie et lui permettre de refinancer les déficits du régime général et ceux des autres régimes auxquels elle consent des avances, l’Acoss serait habilitée à souscrire des emprunts d’un encours total de 65 milliards d’euros, contre 45 milliards d’euros les deux années précédentes.
+- Pour faire face aux variations du profil de sa trésorerie et lui permettre de refinancer les déficits du régime général et ceux des autres régimes auxquels elle consent des avances, l’Acoss serait habilitée à souscrire des emprunts d’un encours total de 65 milliards d’euros, contre 45 milliards d’euros les deux années précédentes.
 
 La comparaison de l’évolution prévisionnelle de la trésorerie de l’Acoss en 2024 et en 2025 fait apparaître cette augmentation de son besoin de financement.
 
@@ -3629,7 +3597,7 @@ B.  LE PLAFOND D’EMPRUNT DE LA CNRACL SERAIT DE NOUVEAU
 
 RELEVÉ MALGRÉ LES EFFETS ATTENDUS DES MESURES DE REDRESSEMENT ANNONCÉES
 
-● Après une période de redressement favorisée par les mesures mises en place entre 2013 et 2019, la CNRACL est de nouveau déficitaire depuis 2019. Cette situation résulte d’une nouvelle dégradation de sa situation financière.
+- Après une période de redressement favorisée par les mesures mises en place entre 2013 et 2019, la CNRACL est de nouveau déficitaire depuis 2019. Cette situation résulte d’une nouvelle dégradation de sa situation financière.
 
 Aussi, en 2025, le régime connaîtrait un solde moyen de – 9,5 milliards d’euros contre – 7,2 milliards d’euros.
 
@@ -3640,13 +3608,13 @@ Source : annexe 3 du PLFSS 2025, p. 59.
 <!-- p. 161 -->
 <!-- entete-page: — 161 — -->
 
-● Cette situation conduit le régime à solliciter une habilitation à emprunter un encours pouvant atteindre 13,2 milliards d’euros, soit 2,2 milliards d’euros de plus qu’en 2024 et 5,7 milliards d’euros de plus que l’année précédente.
+- Cette situation conduit le régime à solliciter une habilitation à emprunter un encours pouvant atteindre 13,2 milliards d’euros, soit 2,2 milliards d’euros de plus qu’en 2024 et 5,7 milliards d’euros de plus que l’année précédente.
 
 III.  LA CANSSM ET LA CPRP SNCF SONT CONFRONTÉES À DES
 
 PROBLÈMES DE TRÉSORERIE RÉCURRENTS LIÉS À DES RÈGLES SPÉCIFIQUES
 
-● Dès 2008, correspondant à sa première année de fonctionnement après sa création en 2007, la Caisse de prévoyance et de retraite du personnel de la SNCF (CPRP SNCF) a été autorisée par la loi de financement de l’année à recourir à des ressources non permanentes pour couvrir les besoins de trésorerie du régime de retraite.
+- Dès 2008, correspondant à sa première année de fonctionnement après sa création en 2007, la Caisse de prévoyance et de retraite du personnel de la SNCF (CPRP SNCF) a été autorisée par la loi de financement de l’année à recourir à des ressources non permanentes pour couvrir les besoins de trésorerie du régime de retraite.
 
 Au cours de ses premières années de fonctionnement, le profil de trésorerie de la CPRP SNCF était caractérisé par un décalage entre, d’une part, le rythme de versement trimestriel des pensions de retraite aux affiliés au premier jour ouvré du trimestre, et, d’autre part, le rythme des encaissements de cotisations, le 5 de chaque mois, et de la subvention de l’État, nécessitant ainsi un recours à l’emprunt auprès d’établissements bancaires.
 
@@ -3667,7 +3635,7 @@ PROFIL DE TRÉSORERIE DE LA CPRP SNCF EN 2024 ET 2025
 
 Source : annexe 3 du PLFSS 2025, p. 58.
 
-● La Caisse autonome nationale de sécurité sociale dans les mines (CANSSM), chargée d’assurer la gestion commune de la trésorerie des différentes branches du régime minier, fait face à des difficultés de financement depuis qu’elle a commencé d’accumuler des résultats déficitaires. Ces derniers, en conduisant à réduire les réserves de la caisse, ont limité sa capacité à couvrir ses besoins de financement, qui étaient auparavant pris en charge en mobilisant celles-ci.
+- La Caisse autonome nationale de sécurité sociale dans les mines (CANSSM), chargée d’assurer la gestion commune de la trésorerie des différentes branches du régime minier, fait face à des difficultés de financement depuis qu’elle a commencé d’accumuler des résultats déficitaires. Ces derniers, en conduisant à réduire les réserves de la caisse, ont limité sa capacité à couvrir ses besoins de financement, qui étaient auparavant pris en charge en mobilisant celles-ci.
 
 Les recettes de la caisse sont constituées à plus de 90 % par des ressources externes : dotation d’équilibre versée par la branche maladie du régime général pour le risque maladie, compensation généralisée « vieillesse », et subvention de l’État pour le risque vieillesse – laquelle sera remplacée à compter de 2025 par une dotation d’équilibre versée par la Cnav.
 
@@ -3734,7 +3702,7 @@ SOCIALE POUR 2025
 
 Source : annexe A de la loi de financement de la sécurité sociale pour 2024.
 
-● En 2024, la forte croissance des prestations induite par l’inflation constatée en 2023 et la revalorisation de 5,3 % des prestations sociales sont le principal facteur accélérateur des dépenses. Le ralentissement de la masse salariale (+ 3,2 % contre + 5,7 % en 2023) contribue à l’inverse à freiner l’évolution spontanée des recettes portant sur les revenus d’activité, notamment les cotisations et la contribution sociale généralisée (CSG).
+- En 2024, la forte croissance des prestations induite par l’inflation constatée en 2023 et la revalorisation de 5,3 % des prestations sociales sont le principal facteur accélérateur des dépenses. Le ralentissement de la masse salariale (+ 3,2 % contre + 5,7 % en 2023) contribue à l’inverse à freiner l’évolution spontanée des recettes portant sur les revenus d’activité, notamment les cotisations et la contribution sociale généralisée (CSG).
 
 Certaines mesures participent toutefois à améliorer le solde par rapport à son évolution tendancielle, en particulier s’agissant des recettes :
 
@@ -3749,7 +3717,7 @@ Certaines mesures participent toutefois à améliorer le solde par rapport à so
 <!-- p. 166 -->
 <!-- entete-page: — 166 — -->
 
-● Le scénario macroéconomique a été révisé, révélant davantage de prudence de la part du Gouvernement quant aux principales hypothèses sous-jacentes au présent projet de loi.
+- Le scénario macroéconomique a été révisé, révélant davantage de prudence de la part du Gouvernement quant aux principales hypothèses sous-jacentes au présent projet de loi.
 
 La croissance en volume serait ainsi plus faible sur l’ensemble de la période par rapport aux prévisions de l’année passée, parfois avec des écarts significatifs de plus d’un point (en 2027).
 
@@ -3861,20 +3829,20 @@ A.  LES BRANCHES AUTONOMIE, FAMILLE ET ACCIDENTS DU TRAVAIL ET
 
 MALADIES PROFESSIONNELLES, AUPARAVANT EXCÉDENTAIRES, SE DÉGRADERAIENT À L’HORIZON 2028
 
-● La branche famille verrait son excédent se réduire de moitié en 2024 : il s’élèverait alors à 0,4 milliard d’euros contre 1,4 milliard d’euros en 2023. En 2025, le solde de la branche se dégraderait sous l’effet de la mise en œuvre des objectifs poursuivis en matière de petite enfance. En 2025, la réforme du complément de libre choix du mode de garde (CMG), prévue par la loi de financement de la sécurité sociale pour 2023 (1), entraînerait une nouvelle diminution du solde vers un résultat nul. La branche famille serait même temporairement déficitaire en 2026 à hauteur de 0,5 milliard d’euros. Toutefois, l’excédent se reconstituerait pour atteindre 0,9 milliard d’euros en 2028. (1) Loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023.
+- La branche famille verrait son excédent se réduire de moitié en 2024 : il s’élèverait alors à 0,4 milliard d’euros contre 1,4 milliard d’euros en 2023. En 2025, le solde de la branche se dégraderait sous l’effet de la mise en œuvre des objectifs poursuivis en matière de petite enfance. En 2025, la réforme du complément de libre choix du mode de garde (CMG), prévue par la loi de financement de la sécurité sociale pour 2023 (1), entraînerait une nouvelle diminution du solde vers un résultat nul. La branche famille serait même temporairement déficitaire en 2026 à hauteur de 0,5 milliard d’euros. Toutefois, l’excédent se reconstituerait pour atteindre 0,9 milliard d’euros en 2028. (1) Loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023.
 
 <!-- p. 170 -->
 <!-- entete-page: — 170 — -->
 
-● Après avoir renoué avec les excédents en 2024 (+ 0,9 milliard d’euros), aidée en cela par l’attribution de 2,6 milliards d’euros de CSG supplémentaire, la branche autonomie serait à nouveau en déficit dès l’année 2025 (– 0,4 milliard d’euros). Son solde continuerait sa dégradation du fait de la création de 50 000 postes en Ehpad d’ici 2030 et de la mise en place, à ce même horizon, de 50 000 nouvelles solutions pour les personnes en situation de handicap et leurs proches. La branche est également sollicitée pour le financement de l’assurance vieillesse des aidants (AVA) créée par la réforme des retraites de 2023 et par le financement de l’intégration d’une partie des périodes de congés de proches aidants dans la durée cotisée prise en compte pour l’éligibilité à certains dispositifs de retraite. En 2028, la branche présenterait un déficit de 2,5 milliards d’euros. Ceci alerte sur les besoins de financement en faveur de l’autonomie de nos aînés et de nos concitoyens en situation de handicap.
+- Après avoir renoué avec les excédents en 2024 (+ 0,9 milliard d’euros), aidée en cela par l’attribution de 2,6 milliards d’euros de CSG supplémentaire, la branche autonomie serait à nouveau en déficit dès l’année 2025 (– 0,4 milliard d’euros). Son solde continuerait sa dégradation du fait de la création de 50 000 postes en Ehpad d’ici 2030 et de la mise en place, à ce même horizon, de 50 000 nouvelles solutions pour les personnes en situation de handicap et leurs proches. La branche est également sollicitée pour le financement de l’assurance vieillesse des aidants (AVA) créée par la réforme des retraites de 2023 et par le financement de l’intégration d’une partie des périodes de congés de proches aidants dans la durée cotisée prise en compte pour l’éligibilité à certains dispositifs de retraite. En 2028, la branche présenterait un déficit de 2,5 milliards d’euros. Ceci alerte sur les besoins de financement en faveur de l’autonomie de nos aînés et de nos concitoyens en situation de handicap.
 
-● La branche accidents du travail et maladies professionnelles (AT-MP) verrait son excédent divisé par deux en 2024 (0,7 milliard d’euros). Les projections à l’horizon 2028 laisse apparaître qu’elle renouerait avec les déficits dès 2026, sous l’effet de l’ajustement du transfert qu’elle consent à l’assurance maladie au titre de la sous-déclaration des accidents du travail et maladies professionnelles, transfert dont le montant sera progressivement relevé de 1,2 milliard d’euros à 2 milliards d’euros d’ici 2027. La branche AT-MP assumera en outre de nouvelles dépenses liées aux dispositifs de prise en compte de la pénibilité et de l’usure professionnelle, en particulier le financement du fonds d’investissement pour la prévention de l’usure professionnelle, et le coût lié à l’indemnisation de l’incapacité permanente en cas de faute inexcusable de l’employeur (1).
+- La branche accidents du travail et maladies professionnelles (AT-MP) verrait son excédent divisé par deux en 2024 (0,7 milliard d’euros). Les projections à l’horizon 2028 laisse apparaître qu’elle renouerait avec les déficits dès 2026, sous l’effet de l’ajustement du transfert qu’elle consent à l’assurance maladie au titre de la sous-déclaration des accidents du travail et maladies professionnelles, transfert dont le montant sera progressivement relevé de 1,2 milliard d’euros à 2 milliards d’euros d’ici 2027. La branche AT-MP assumera en outre de nouvelles dépenses liées aux dispositifs de prise en compte de la pénibilité et de l’usure professionnelle, en particulier le financement du fonds d’investissement pour la prévention de l’usure professionnelle, et le coût lié à l’indemnisation de l’incapacité permanente en cas de faute inexcusable de l’employeur (1).
 
 B.  À MOYEN TERME, LES DÉFICITS DES BRANCHES MALADIE ET
 
 VIEILLESSE CONTINUERAIENT DE PESER SUR L’ÉQUILIBRE DES COMPTES SOCIAUX
 
-● Alors que la branche maladie avait retrouvé un solde proche de l’équilibre avant la crise sanitaire (– 1,5 milliard d’euros en 2019), son déficit se stabiliserait autour de 14 milliards d’euros sur la période de référence pour atteindre 14,9 milliards d’euros en 2028.
+- Alors que la branche maladie avait retrouvé un solde proche de l’équilibre avant la crise sanitaire (– 1,5 milliard d’euros en 2019), son déficit se stabiliserait autour de 14 milliards d’euros sur la période de référence pour atteindre 14,9 milliards d’euros en 2028.
 
 En outre, l’objectif national de dépenses d’assurance maladie (Ondam) connaîtrait une stabilité de son taux de croissance. Après une augmentation de 3,3 % en 2024, son montant progresserait de 2,8 % en 2025 et de 2,9 % par an ensuite. Ces prévisions tiennent compte de la rectification de l’Ondam, prévue à l’article 2 du présent projet de loi, à hauteur de 1,2 milliard d’euros, qui reflète une progression plus dynamique qu’anticipé des dépenses de soins de ville, en particulier au titre des indemnités journalières et des actes des médecins spécialistes. Elle intègre en outre un coût prévisionnel de 0,3 milliard de dépenses supplémentaires identifiées au titre de la gestion du covid-19.
 
@@ -3895,7 +3863,7 @@ VARIATION DE L’ONDAM HORS DÉPENSES DE CRISE (2023-2028)
 
 Note : les dépenses supplémentaires liées à la mise en œuvre du Ségur de la santé sont prises en compte dans cette présentation. (a) y compris dépenses de crise sanitaire, lesquelles ont chuté de plus de 10 milliards en 2022 à 1,1 milliard en 2023. Sans prise en compte de ces dépenses, l’Ondam a progressé de 4,8 % en 2023. Source : annexe A du présent projet de loi de financement de la sécurité sociale.
 
-● La réforme des retraites issue de la loi de financement rectificative de la sécurité sociale pour 2023 précitée améliore les perspectives de solde de la branche vieillesse de 6,3 milliards d’euros à l’horizon 2027. Par rapport aux prévisions de la loi de financement de la sécurité sociale pour 2024, la nouvelle trajectoire intègre plusieurs mesures inscrites dans le présent projet de loi de financement aux effets pérennes sur le solde de la branche :
+- La réforme des retraites issue de la loi de financement rectificative de la sécurité sociale pour 2023 précitée améliore les perspectives de solde de la branche vieillesse de 6,3 milliards d’euros à l’horizon 2027. Par rapport aux prévisions de la loi de financement de la sécurité sociale pour 2024, la nouvelle trajectoire intègre plusieurs mesures inscrites dans le présent projet de loi de financement aux effets pérennes sur le solde de la branche :
 
 - les hausses de taux de cotisations dues à la CNRACL par les employeurs territoriaux et hospitaliers à hauteur de 4 points par an sur la période 2025-2027 (environ 2,3 milliards d’euros de recettes supplémentaires dès 2025) ;
 
@@ -4128,9 +4096,9 @@ L’article 59 de la loi de financement de la sécurité sociale pour 2024 a ent
 
 Dans son rapport précité sur l’application des lois de financement de la sécurité sociale en 2021, la Cour des comptes estimait qu’il fallait « envisager l’évolution de la régulation des dépenses d’imagerie médicale », dans un contexte où la croissance de ces dépenses s’accélère, et où les dispositifs de régulation existants apparaissent trop difficiles à mobiliser.
 
-● L’augmentation des dépenses étant essentiellement portée par celle des volumes d’actes, il apparaît prioritaire de travailler sur la pertinence des demandes d’imagerie, comme le souligne la Cnam dans son rapport « Charges et produits » pour 2025 (1). C’est d’ailleurs un axe important de la convention médicale, signée en juin dernier, qui comporte des engagements réciproques de l’assurance maladie et des médecins pour diminuer les actes d’imagerie redondants, voire inutiles.
+- L’augmentation des dépenses étant essentiellement portée par celle des volumes d’actes, il apparaît prioritaire de travailler sur la pertinence des demandes d’imagerie, comme le souligne la Cnam dans son rapport « Charges et produits » pour 2025 (1). C’est d’ailleurs un axe important de la convention médicale, signée en juin dernier, qui comporte des engagements réciproques de l’assurance maladie et des médecins pour diminuer les actes d’imagerie redondants, voire inutiles.
 
-● Au-delà, dans le même rapport, la Cnam appelle à la négociation d’un nouveau protocole avec les radiologues couvrant les années 2025 à 2027, « avec comme objectif de réaliser des économies de l’ordre de 100 millions d’euros par an, et [de] revenir ainsi sur une tendance historique d’évolution de cette dépense ».
+- Au-delà, dans le même rapport, la Cnam appelle à la négociation d’un nouveau protocole avec les radiologues couvrant les années 2025 à 2027, « avec comme objectif de réaliser des économies de l’ordre de 100 millions d’euros par an, et [de] revenir ainsi sur une tendance historique d’évolution de cette dépense ».
 
 Dans son rapport précité de 2022, la Cour des comptes estimait qu’il faudrait parvenir à instaurer avec les radiologues « un dispositif de protocole reposant sur une logique prix/volumes et pertinence des actes, [...] assorti d’un dispositif d’ajustements tarifaires », sur le modèle de celui qui a « permis de rendre effective la régulation des dépenses de biologie médicale ».
 
@@ -4147,7 +4115,7 @@ Le présent article vise à créer un cadre légal contraignant pour les négoci
 
 Le I du présent article vise à contourner les difficultés récurrentes rencontrées par la Cnam pour parvenir à négocier des protocoles de maîtrise des dépenses avec les représentants des radiologues et des biologistes médicaux. À l’heure actuelle, la capacité de la Cnam à modifier les tarifs des actes pour contenir l’évolution des dépenses, notamment face à un accroissement inattendu des volumes, est limitée, puisque ce n’est possible que dans le cadre conventionnel, avec tous les aléas et délais que cela implique.
 
-● Le I introduit donc un nouvel article L. 162-12-18 dans le code de la sécurité sociale, au sein d’une section rebaptisée « accords de pertinence et de maîtrise des dépenses, accords de bon usage et contrats de bonne pratique des soins ».
+- Le I introduit donc un nouvel article L. 162-12-18 dans le code de la sécurité sociale, au sein d’une section rebaptisée « accords de pertinence et de maîtrise des dépenses, accords de bon usage et contrats de bonne pratique des soins ».
 
 Cet article pose un cadre législatif aux « accords de pertinence et de maîtrise des dépenses » pouvant être conclus avec les représentants des biologistes médicaux et des radiologues. Il définit en particulier :
 
@@ -4159,7 +4127,7 @@ Cet article pose un cadre législatif aux « accords de pertinence et de maîtri
 
 - une procédure accélérée pouvant être activée lorsqu’il s’agit de « concourir au respect de l’Ondam » : dans cette situation, le ministre chargé de la sécurité sociale pourra demander aux partenaires conventionnels de conclure un accord de maîtrise des dépenses dans un délai de quatre mois. À défaut, il pourra adopter des baisses de tarifs par arrêté.
 
-● Au total, ce nouvel article L. 162-12-18 donne les outils nécessaires à l’assurance maladie pour :
+- Au total, ce nouvel article L. 162-12-18 donne les outils nécessaires à l’assurance maladie pour :
 
 - forcer les partenaires conventionnels à négocier en temps voulu des accords de maîtrise de dépenses ou, à défaut, pour adopter de manière unilatérale les baisses de tarifs jugées nécessaires ;
 
@@ -4277,11 +4245,11 @@ Dans un contexte où le volume des dépenses d’imagerie croît en moyenne de 6
 
 \3.  Depuis plusieurs années, des efforts pour accompagner les médecins
 
-● Depuis plusieurs années, l’assurance maladie déploie différents leviers pour accompagner les médecins dans la pertinence de leurs prescriptions : campagnes de communication, actions d’information (via des courriers et courriers électroniques), mise à disposition de supports pédagogiques numériques, voire échanges plus personnels (visites des délégués de l’assurance maladie, échanges confraternels, accompagnement des praticiens récemment installés).
+- Depuis plusieurs années, l’assurance maladie déploie différents leviers pour accompagner les médecins dans la pertinence de leurs prescriptions : campagnes de communication, actions d’information (via des courriers et courriers électroniques), mise à disposition de supports pédagogiques numériques, voire échanges plus personnels (visites des délégués de l’assurance maladie, échanges confraternels, accompagnement des praticiens récemment installés).
 
 Plus récemment, l’assurance maladie s’est inspirée des sciences comportementales pour développer des projets numériques visant à faciliter la prise de décision des prescripteurs. Sont ainsi conçus des logiciels d’aide à la prescription (LAP) et des systèmes d’aide à la décision médicale (SADM).
 
-● Dans la loi de financement de la sécurité sociale pour 2023 (1), un nouveau dispositif a été adopté pour l’accompagnement à la prescription des médecins pour certains produits de santé caractérisés par un mésusage et un impact financier importants pour la sécurité sociale. L’article 73 a prévu, à l’article L. 162-19-1 du code de la sécurité sociale, que la prise en charge par la sécurité sociale de ces produits de santé et, le cas échéant, de leurs prestations associées, pouvait être conditionnée à la présentation par le patient d’un formulaire, délivré par le prescripteur, « comportant des éléments relatifs aux circonstances et aux indications de la prescription ».
+- Dans la loi de financement de la sécurité sociale pour 2023 (1), un nouveau dispositif a été adopté pour l’accompagnement à la prescription des médecins pour certains produits de santé caractérisés par un mésusage et un impact financier importants pour la sécurité sociale. L’article 73 a prévu, à l’article L. 162-19-1 du code de la sécurité sociale, que la prise en charge par la sécurité sociale de ces produits de santé et, le cas échéant, de leurs prestations associées, pouvait être conditionnée à la présentation par le patient d’un formulaire, délivré par le prescripteur, « comportant des éléments relatifs aux circonstances et aux indications de la prescription ».
 
 Cette possibilité existait depuis la loi de financement de la sécurité sociale pour 2018. Cependant, comme elle était restée inappliquée, l’article 73 reformule l’article L. 162-19-1 pour faire peser une obligation de production du formulaire sur le prescripteur.
 
@@ -4302,7 +4270,7 @@ II.  LA MESURE PROPOSÉE
 
 L’article 16 élargit la portée du dispositif adopté l’an dernier, actuellement prévu à l’article L. 162-19-1 du code de la sécurité sociale, pour englober, au-delà des produits de santé, l’ensemble des actes remboursables ainsi que les transports sanitaires.
 
-● À cette fin, le 1° du I transpose le dispositif de l’article L. 162-19-1 au sein d’un nouvel article L. 167-1-7-1 du même code de la sécurité sociale.
+- À cette fin, le 1° du I transpose le dispositif de l’article L. 162-19-1 au sein d’un nouvel article L. 167-1-7-1 du même code de la sécurité sociale.
 
 Celui-ci prévoit que l’obligation de présentation du formulaire susmentionné pourra être imposée pour tout acte remboursable (inscrit sur la liste des actes et prestations prévue à l’article L. 162-1-7), produit de santé et prestations associées, ou transport sanitaire, dès lors qu’il existe un impact financier pour l’assurance maladie ou un risque de mésusage.
 
@@ -4312,14 +4280,14 @@ Le formulaire comportera des éléments permettant de vérifier que la prescript
 
 En l’absence de formulaire, ou si ce formulaire conclut à une prescription hors ITR, le professionnel appelé à exécuter la prescription devra recueillir l’accord du patient pour dispenser les produits, actes ou prestations sans prise en charge de la sécurité sociale.
 
-● En conséquence, le 2° du I abroge l’article L. 162-19-1 repris, avec un périmètre élargi, à l’article L. 162-1-7-1.
+- En conséquence, le 2° du I abroge l’article L. 162-19-1 repris, avec un périmètre élargi, à l’article L. 162-1-7-1.
 
 <!-- p. 194 -->
 <!-- entete-page: — 194 — -->
 
-● Le 3° du I intègre l’obligation de présentation du formulaire dans le périmètre des conditions que les caisses d’assurance maladie sont tenues de vérifier avant de procéder au remboursement.
+- Le 3° du I intègre l’obligation de présentation du formulaire dans le périmètre des conditions que les caisses d’assurance maladie sont tenues de vérifier avant de procéder au remboursement.
 
-● Enfin, le II rend le dispositif applicable à Mayotte.
+- Enfin, le II rend le dispositif applicable à Mayotte.
 
 \2.  Mise en œuvre et impact financier
 
@@ -4357,7 +4325,7 @@ Source : rapport à la Commission des comptes de la sécurité sociale, octobre 
 
 Cette tendance semble se ralentir légèrement en 2024, les prévisions (1) faisant état d’une augmentation de 5,2 % par rapport à 2023. Cette évolution est à rapprocher du doublement de la franchise sur les remboursements de transports sanitaires non urgents, passée de 2 à 4 euros le 31 mars 2024 (2), qui a abouti à une baisse de 1,1 % en moyenne du taux de prise en charge des transports. La croissance des dépenses reste néanmoins nettement supérieure à la période précédant la crise sanitaire (+ 2,7 % par an entre 2015 et 2019).
 
-● Cette croissance résulte en partie d’un effet volume, lié à l’accroissement de la demande de transports sanitaires, en lien avec le vieillissement de la population et l’augmentation du nombre d’usagers en affection de longue durée (ALD), exonérés du ticket modérateur. 6,4 millions de patients ont été transportés en 2023, soit 14 % de plus qu’en 2016.
+- Cette croissance résulte en partie d’un effet volume, lié à l’accroissement de la demande de transports sanitaires, en lien avec le vieillissement de la population et l’augmentation du nombre d’usagers en affection de longue durée (ALD), exonérés du ticket modérateur. 6,4 millions de patients ont été transportés en 2023, soit 14 % de plus qu’en 2016.
 
 ÉVOLUTION DU NOMBRE DE PATIENTS TRANSPORTÉS ENTRE 2016 ET 2023
 
@@ -4368,13 +4336,13 @@ Source : rapport « Charges et produits » de l’assurance maladie – juillet 
 <!-- p. 197 -->
 <!-- entete-page: — 197 — -->
 
-● Comme l’illustre le tableau ci-dessus, une part croissante des transports sanitaires sont effectués par des taxis. D’après les données du dernier rapport à la Commission des comptes de la sécurité sociale (1), entre janvier et mai 2024, les taxis conventionnés sont à l’origine de près de la moitié des dépenses de transports sanitaires (48 %), avec une dépense en augmentation de 6,5 %, au-delà de la dynamique globale de croissance des dépenses. Sur la même période, les ambulances représentent 35 % de la dépense et les véhicules sanitaires légers, 16 % (cf. graphique ci-dessous).
+- Comme l’illustre le tableau ci-dessus, une part croissante des transports sanitaires sont effectués par des taxis. D’après les données du dernier rapport à la Commission des comptes de la sécurité sociale (1), entre janvier et mai 2024, les taxis conventionnés sont à l’origine de près de la moitié des dépenses de transports sanitaires (48 %), avec une dépense en augmentation de 6,5 %, au-delà de la dynamique globale de croissance des dépenses. Sur la même période, les ambulances représentent 35 % de la dépense et les véhicules sanitaires légers, 16 % (cf. graphique ci-dessous).
 
 ÉVOLUTION DE LA DÉPENSE DE TRANSPORT SANITAIRE PAR MODE DE TRANSPORT
 
 Source : rapport « Charges et produits » de l’assurance maladie – juillet 2024.
 
-● Cette redistribution des transports sanitaires au bénéfice des taxis est à l’origine d’un effet prix qui contribue à expliquer l’augmentation de la dépense globale. En effet, le prix moyen d’un transport en taxi est supérieur à celui d’un VSL et, sur la période récente, il a davantage augmenté que celui d’un VSL. En 2023, les dépenses moyennes s’élevaient ainsi à 115 euros pour un trajet en ambulance, 61 euros pour un trajet en taxi et 35 euros pour un trajet en VSL.
+- Cette redistribution des transports sanitaires au bénéfice des taxis est à l’origine d’un effet prix qui contribue à expliquer l’augmentation de la dépense globale. En effet, le prix moyen d’un transport en taxi est supérieur à celui d’un VSL et, sur la période récente, il a davantage augmenté que celui d’un VSL. En 2023, les dépenses moyennes s’élevaient ainsi à 115 euros pour un trajet en ambulance, 61 euros pour un trajet en taxi et 35 euros pour un trajet en VSL.
 
 DÉPENSE MOYENNE PAR TRAJET SELON LE MODE DE TRANSPORT
 
@@ -4391,11 +4359,11 @@ En 2024, cet écart entre taxis et VSL devrait se réduire, du fait de la signat
 
 # a. Une volonté de mieux réguler le choix du transport et de développer le transport partagé
 
-● En vertu de l’article L. 322-5 du code de la sécurité sociale, les frais de transport sanitaire sont pris en charge par la sécurité sociale sur prescription médicale, et sur la base du trajet « le moins onéreux » et du mode de transport « le plus adapté à l’état du patient ».
+- En vertu de l’article L. 322-5 du code de la sécurité sociale, les frais de transport sanitaire sont pris en charge par la sécurité sociale sur prescription médicale, et sur la base du trajet « le moins onéreux » et du mode de transport « le plus adapté à l’état du patient ».
 
 Pour maîtriser l’évolution de ces dépenses, les efforts de la Caisse nationale de l’assurance maladie visent, en premier lieu, à faire respecter l’application de ce principe, dans un contexte où de nombreux mésusages sont constatés.
 
-● S’inspirant des modes de fonctionnement en vigueur chez nos voisins européens, l’assurance maladie estime qu’une piste prioritaire pour contenir les dépenses est le développement du transport partagé, qui pourrait concerner à terme plus de 50 % des trajets (contre 19 % actuellement). L’économie permise par un transport partagé oscillerait entre 15 et 35 % par patient, selon le nombre de patients transportés.
+- S’inspirant des modes de fonctionnement en vigueur chez nos voisins européens, l’assurance maladie estime qu’une piste prioritaire pour contenir les dépenses est le développement du transport partagé, qui pourrait concerner à terme plus de 50 % des trajets (contre 19 % actuellement). L’économie permise par un transport partagé oscillerait entre 15 et 35 % par patient, selon le nombre de patients transportés.
 
 L’article 69 de la loi de financement de la sécurité sociale pour 2024 (2) est allé dans ce sens en prévoyant, au sein de l’article L. 322-5, que la prescription de transport sanitaire devrait désormais préciser si l’état du patient était compatible avec un transport partagé. Dans l’affirmative, un patient qui refuserait un transport partagé se verrait, d’une part, refuser le bénéfice du tiers payant et, d’autre part, appliquer un coefficient de minoration sur la part prise en charge par la sécurité sociale.
 
@@ -4406,17 +4374,17 @@ Il convient de noter que le décret nécessaire à l’application de ces dispos
 <!-- p. 199 -->
 <!-- entete-page: — 199 — -->
 
-● Par ailleurs, l’article 16 du présent projet de loi vise à encadrer les prescriptions de transport des médecins – par mesure de simplicité, d’abord en ville, bien que les deux tiers des prescriptions émanent des établissements – pour garantir la conformité de ces prescriptions aux règles énoncées à l’article L. 322-5.
+- Par ailleurs, l’article 16 du présent projet de loi vise à encadrer les prescriptions de transport des médecins – par mesure de simplicité, d’abord en ville, bien que les deux tiers des prescriptions émanent des établissements – pour garantir la conformité de ces prescriptions aux règles énoncées à l’article L. 322-5.
 
 # b. La régulation des transports en taxi butte sur un cadre conventionnel peu adapté
 
-● Les dépenses de transport sanitaire en taxi augmentent rapidement (cf. supra) sans pour autant répondre de manière satisfaisante aux besoins de transport de la population, notamment en raison d’une répartition très inégale sur le territoire. Le rapport « Charges et produits » précité de l’assurance maladie indique ainsi que s’il existe 28 916 entreprises de taxis conventionnés possédant 40 132 taxis en France en 2023, le taux de taxis conventionnés pour 100 000 habitants varie de 6 à Mayotte à 249 à Paris, avec une moyenne de 58,7. Le rapporteur général observe que le nombre de taxis conventionnés par habitant est le plus important précisément là où le maillage de transports en commun est le plus dense, ce qui apparaît comme une anomalie.
+- Les dépenses de transport sanitaire en taxi augmentent rapidement (cf. supra) sans pour autant répondre de manière satisfaisante aux besoins de transport de la population, notamment en raison d’une répartition très inégale sur le territoire. Le rapport « Charges et produits » précité de l’assurance maladie indique ainsi que s’il existe 28 916 entreprises de taxis conventionnés possédant 40 132 taxis en France en 2023, le taux de taxis conventionnés pour 100 000 habitants varie de 6 à Mayotte à 249 à Paris, avec une moyenne de 58,7. Le rapporteur général observe que le nombre de taxis conventionnés par habitant est le plus important précisément là où le maillage de transports en commun est le plus dense, ce qui apparaît comme une anomalie.
 
-● Les règles relatives au conventionnement des taxis sont régies par l’article L. 322-5 du code de la sécurité sociale. Il prévoit que seules sont habilitées au transport sanitaire les entreprises de taxi ayant préalablement conclu une convention avec l’organisme local d’assurance maladie, laquelle doit être conforme à une convention type élaborée par le directeur de l’Union nationale des caisses d’assurance maladie (Uncam).
+- Les règles relatives au conventionnement des taxis sont régies par l’article L. 322-5 du code de la sécurité sociale. Il prévoit que seules sont habilitées au transport sanitaire les entreprises de taxi ayant préalablement conclu une convention avec l’organisme local d’assurance maladie, laquelle doit être conforme à une convention type élaborée par le directeur de l’Union nationale des caisses d’assurance maladie (Uncam).
 
 Cette convention type (1) prévoit notamment les « tarifs de responsabilité » rémunérant les taxis, lesquels sont indexés sur les tarifs des courses applicables en vertu de la réglementation de droit commun.
 
-● L’étude d’impact annexée au présent projet de loi souligne les insuffisances de ce cadre légal, qui ne permet pas de réguler efficacement les transports sanitaires effectués par les taxis : hétérogénéité des tarifs pratiqués, mauvaise répartition des transporteurs sur le territoire, pratiques tarifaires majorant les restes à charge des patients...
+- L’étude d’impact annexée au présent projet de loi souligne les insuffisances de ce cadre légal, qui ne permet pas de réguler efficacement les transports sanitaires effectués par les taxis : hétérogénéité des tarifs pratiqués, mauvaise répartition des transporteurs sur le territoire, pratiques tarifaires majorant les restes à charge des patients...
 
 II.  DISPOSITIF PROPOSÉ ET IMPACT FINANCIER
 
@@ -4429,7 +4397,7 @@ L’article 17 propose une réécriture partielle des dispositions de l’articl
 <!-- p. 200 -->
 <!-- entete-page: — 200 — -->
 
-● Le I réécrit les dispositions relatives au conventionnement des entreprises de taxi, lequel sera désormais régi par une convention-cadre nationale à laquelle devront se conformer l’ensemble des conventions conclues entre les caisses locales d’assurance maladie et les entreprises de taxi.
+- Le I réécrit les dispositions relatives au conventionnement des entreprises de taxi, lequel sera désormais régi par une convention-cadre nationale à laquelle devront se conformer l’ensemble des conventions conclues entre les caisses locales d’assurance maladie et les entreprises de taxi.
 
 Cette convention-cadre précisera l’ensemble des règles relatives aux conditions de réalisation des transports, de dispense de l’avance de frais, à l’accès et au maintien du conventionnement, aux montants forfaitaires, tarifs kilométriques et suppléments facturables et à la facturation des transports partagés.
 
@@ -4439,7 +4407,7 @@ Cette nouvelle rédaction de l’article L. 322-5 permet notamment :
 
 - de définir les éléments économiques et organisationnels qui devront être établis par la convention-cadre, de façon à mieux réguler le secteur. Les trois éléments tarifaires définis par la convention (montants forfaitaires, tarifs kilométriques, suppléments facturables) pourront différer selon les régions et ne seront plus strictement indexés sur le tarif des courses. Par ailleurs, toute facturation au-delà des tarifs négociés avec l’assurance maladie sera strictement interdite.
 
-● Le III prévoit que les conventions d’ores et déjà conclues entre les caisses locales d’assurance maladie et les entreprises de taxi demeureront en vigueur pendant un délai de deux mois après la publication de la convention-cadre nationale.
+- Le III prévoit que les conventions d’ores et déjà conclues entre les caisses locales d’assurance maladie et les entreprises de taxi demeureront en vigueur pendant un délai de deux mois après la publication de la convention-cadre nationale.
 
 \2.  ... en vue d’une refonte du modèle tarifaire et d’une redéfinition des critères de conventionnement
 
@@ -4462,11 +4430,11 @@ I.  LA SITUATION ACTUELLE
 
 \1.  L’explosion de l’intérim paramédical, une tendance lourde et un facteur de fragilisation des établissements
 
-● En 2013, le député Olivier Véran alertait sur les dérives de l’intérim médical à l’hôpital public (1). Il tendait à devenir, de plus en plus, un mode de recrutement habituel – et onéreux – face aux vacances de postes de praticiens hospitaliers.
+- En 2013, le député Olivier Véran alertait sur les dérives de l’intérim médical à l’hôpital public (1). Il tendait à devenir, de plus en plus, un mode de recrutement habituel – et onéreux – face aux vacances de postes de praticiens hospitaliers.
 
 Avec la crise sanitaire, qui a induit des bouleversements profonds dans les établissements de santé et médico-sociaux comme sur le marché du travail, ce constat a dû, de manière croissante, être étendu aux personnels non-médicaux de ces établissements.
 
-● Une étude de la direction de la recherche, des études, de l’évaluation et des statistiques (Drees) parue en septembre 2023 a montré, entre mars 2017 et mars 2023, un taux de recours aux intérimaires multiplié par deux dans le secteur hospitalier (2). Cette hausse est particulièrement marquée pour les infirmiers, surtout depuis le début de l’année 2021, avec un taux de recours pratiquement multiplié par quatre. L’étude souligne que cette tendance a concerné tout aussi bien le secteur public que le secteur privé.
+- Une étude de la direction de la recherche, des études, de l’évaluation et des statistiques (Drees) parue en septembre 2023 a montré, entre mars 2017 et mars 2023, un taux de recours aux intérimaires multiplié par deux dans le secteur hospitalier (2). Cette hausse est particulièrement marquée pour les infirmiers, surtout depuis le début de l’année 2021, avec un taux de recours pratiquement multiplié par quatre. L’étude souligne que cette tendance a concerné tout aussi bien le secteur public que le secteur privé.
 
 (1) Olivier Véran, « Hôpital cherche médecins, coûte que coûte : essor et dérives du marché de l’emploi médical temporaire à l’hôpital public », décembre 2013. (2) « À l’hôpital, un recours faible à l’intérim mais en nette hausse depuis six ans », Drees, Focus n° 50, septembre 2023.
 
@@ -4477,7 +4445,7 @@ Or, ce document ne porte que sur les contrats d’intérim passés avec des entr
 
 TAUX DE RECOURS DU SECTEUR HOSPITALIER AUX INTÉRIMAIRES ENTRE 2017 ET 2023
 
-● L’annexe n° 9 du présent projet de loi (1) montre des dépenses d’intérim en constante augmentation depuis dix ans dans les établissements publics sanitaires et médico-sociaux. Si elles ont plus que doublé pour le personnel médical (+160 %), elles ont été multipliées par six pour le personnel paramédical (+547 %).
+- L’annexe n° 9 du présent projet de loi (1) montre des dépenses d’intérim en constante augmentation depuis dix ans dans les établissements publics sanitaires et médico-sociaux. Si elles ont plus que doublé pour le personnel médical (+160 %), elles ont été multipliées par six pour le personnel paramédical (+547 %).
 
 Au total, les dépenses d’intérim de l’ensemble des établissements publics ont quadruplé entre 2014 et 2023 (+ 300 %).
 
@@ -4487,7 +4455,7 @@ SOCIAUX ET MÉDICO-SOCIAUX
 
 Source : annexe n° 9 au projet de loi de financement de la sécurité sociale pour 2025.
 
-● Les contrats d’intérim, au sens large, permettent aux établissements de combler deux types de besoins de recrutement, face à :
+- Les contrats d’intérim, au sens large, permettent aux établissements de combler deux types de besoins de recrutement, face à :
 
 (1) « Fiches d’évaluation préalable des articles du projet de loi », annexe n° 9 du projet de loi de financement de la sécurité sociale pour 2025.
 
@@ -4504,7 +4472,7 @@ Deux phénomènes sous-jacents se dessinent derrière l’accroissement du recou
 
 - et une perte d’attractivité de l’exercice en établissement de santé ou médico-social, liée à une multiplicité de facteurs (rémunérations insuffisamment attractives, conditions de travail jugées trop difficiles, sujétions…).
 
-● La massification du recours à l’intérim sur des postes qui devraient être occupés par des titulaires est un facteur important de fragilisation des établissements.
+- La massification du recours à l’intérim sur des postes qui devraient être occupés par des titulaires est un facteur important de fragilisation des établissements.
 
 Sur le plan financier, cela induit des surcoûts importants, les rémunérations proposées dans ces contrats temporaires étant supérieures à celles des personnels permanents. Si, pour les professionnels non médicaux, le différentiel est moindre que pour les médecins, il demeure néanmoins substantiel : les agences d’intérim font état d’un écart moyen d’au moins 20 %.
 
@@ -4521,13 +4489,13 @@ Les efforts ont porté, en premier lieu, sur la régulation de l’intérim méd
 <!-- p. 204 -->
 <!-- entete-page: — 204 — -->
 
-● L’article 136 de la loi du 26 janvier 2016 de modernisation de notre système de santé a encadré le recours à l’intérim médical dans les établissements publics de santé (1). Il a introduit au sein du code de la santé publique un article L. 6146-3 qui sécurise les conditions de mise à disposition des médecins intérimaires et, surtout, impose un plafonnement des dépenses engagées dans le cadre des missions d’intérim.
+- L’article 136 de la loi du 26 janvier 2016 de modernisation de notre système de santé a encadré le recours à l’intérim médical dans les établissements publics de santé (1). Il a introduit au sein du code de la santé publique un article L. 6146-3 qui sécurise les conditions de mise à disposition des médecins intérimaires et, surtout, impose un plafonnement des dépenses engagées dans le cadre des missions d’intérim.
 
-● En application de cet article, le décret du 24 novembre 2017 plafonne, à partir du 1er janvier 2018, le montant journalier des dépenses par praticien susceptibles d’être engagées par un établissement public de santé au titre d’une mission de travail temporaire (2). Ce montant a été fixé par arrêté à 1 170,04 euros pour une journée de 24 heures de travail effectif, avec une majoration de 20 % en 2018 et de 10 % en 2019 pour une entrée en vigueur progressive du dispositif. Une revalorisation de 20 % a eu lieu en mars 2023 pour atteindre 1 390 euros.
+- En application de cet article, le décret du 24 novembre 2017 plafonne, à partir du 1er janvier 2018, le montant journalier des dépenses par praticien susceptibles d’être engagées par un établissement public de santé au titre d’une mission de travail temporaire (2). Ce montant a été fixé par arrêté à 1 170,04 euros pour une journée de 24 heures de travail effectif, avec une majoration de 20 % en 2018 et de 10 % en 2019 pour une entrée en vigueur progressive du dispositif. Une revalorisation de 20 % a eu lieu en mars 2023 pour atteindre 1 390 euros.
 
 Cependant, ce cadre législatif et réglementaire est demeuré largement inappliqué. En effet, les agences d’intérim et les praticiens intérimaires ont continué à formuler des offres de prestations dépassant les seuils réglementaires, que les hôpitaux ont dû accepter au nom de la nécessaire continuité des soins.
 
-● Dans le cadre du Ségur de la santé est apparue la nécessité d’une force juridique supplémentaire à ces plafonds de rémunérations, afin qu’ils ne soient plus contournés. L’article 33 de la loi dite « Rist I » (3) a édicté deux mesures complémentaires, codifiées à l’article L. 6146-4 du code de la santé publique :
+- Dans le cadre du Ségur de la santé est apparue la nécessité d’une force juridique supplémentaire à ces plafonds de rémunérations, afin qu’ils ne soient plus contournés. L’article 33 de la loi dite « Rist I » (3) a édicté deux mesures complémentaires, codifiées à l’article L. 6146-4 du code de la santé publique :
 
 - d’une part, les comptables publics peuvent bloquer les rémunérations des contrats d’intérim médical, ainsi que des contrats conclus de gré à gré entre le praticien et l’établissement (4), dès lors qu’ils dépassent les plafonds réglementaires ou ne respectent pas les conditions fixées par la réglementation ;
 
@@ -4540,17 +4508,17 @@ Ces mesures devaient entrer en vigueur six mois après la promulgation de la loi
 <!-- p. 205 -->
 <!-- entete-page: — 205 — -->
 
-● Le 1er avril 2023, le ministre de la santé a finalement annoncé la mise en application des dispositions de loi Rist I après avoir revalorisé le plafond journalier des tarifs de garde.
+- Le 1er avril 2023, le ministre de la santé a finalement annoncé la mise en application des dispositions de loi Rist I après avoir revalorisé le plafond journalier des tarifs de garde.
 
 S’il n’existe pas encore de bilan officiel de cette mesure, une enquête présentée en septembre dernier par la Fédération hospitalière de France (FHF) révèle que 62 % des établissements interrogés jugent l’objectif de régulation du recours à l’intérim médical atteint. Ils notent une diminution des candidatures de praticiens intérimaires. Cependant, plus de la moitié des établissements interrogés ont fait face à une augmentation du recours aux contrats dits « de motif 2 » (1) pour répondre à leurs difficultés de recrutement. Or, ces contrats ouvrent droit à des rémunérations dérogatoires substantiellement plus élevées que celle d’un praticien hospitalier.
 
 Dans son rapport sur l’application des lois de financement de la sécurité sociale publié en mai 2024 (2), la Cour des comptes a également constaté une forte augmentation du recours aux contrats « de motif 2 », pointant une forme de dévoiement de la loi « Rist I ».
 
-● Si les mesures susmentionnées ne s’appliquent théoriquement qu’aux hôpitaux publics, dans une charte conclue le 31 mars 2023, l’ensemble des fédérations hospitalières publiques et privées se sont engagées à lutter conjointement contre les dérives de l’intérim médical et à appliquer les plafonds de rémunération arrêtés au niveau réglementaire.
+- Si les mesures susmentionnées ne s’appliquent théoriquement qu’aux hôpitaux publics, dans une charte conclue le 31 mars 2023, l’ensemble des fédérations hospitalières publiques et privées se sont engagées à lutter conjointement contre les dérives de l’intérim médical et à appliquer les plafonds de rémunération arrêtés au niveau réglementaire.
 
 \3.  Avec la loi dite « Valletoux », une tentative pour inciter les jeunes diplômés à des modes d’exercice plus pérennes
 
-● Le projet de loi de financement de la sécurité sociale pour 2023 (3) puis la loi dite « Valletoux » du 27 décembre 2023 (4) ont cherché à réguler le recours à l’intérim en adoptant un périmètre plus large :
+- Le projet de loi de financement de la sécurité sociale pour 2023 (3) puis la loi dite « Valletoux » du 27 décembre 2023 (4) ont cherché à réguler le recours à l’intérim en adoptant un périmètre plus large :
 
 - sont désormais concernés l’ensemble des établissements sanitaires, sociaux et médico-sociaux et des laboratoires de biologie médicale, publics et privés ;
 
@@ -4561,7 +4529,7 @@ Dans son rapport sur l’application des lois de financement de la sécurité so
 
 - de même, face à l’explosion de l’intérim paramédical, ne sont plus seulement visés les médecins, mais aussi l’ensemble des professionnels de santé ainsi que les personnels socio-éducatifs.
 
-● L’optique de la loi Valletoux est différente des régulations antérieures. Elle part du constat que, de manière croissante, les jeunes diplômés sont réticents à s’engager dans des modes d’exercice pérennes, que ce soit en ville ou à l’hôpital. L’exercice en intérim, par la rémunération attractive et la flexibilité qu’il offre, tend à les séduire davantage. Or, une fois que ces jeunes professionnels ont commencé à exercer en intérim, il est difficile de les faire revenir à d’autres modes d’exercice. Cette situation est jugée néfaste pour, tout à la fois :
+- L’optique de la loi Valletoux est différente des régulations antérieures. Elle part du constat que, de manière croissante, les jeunes diplômés sont réticents à s’engager dans des modes d’exercice pérennes, que ce soit en ville ou à l’hôpital. L’exercice en intérim, par la rémunération attractive et la flexibilité qu’il offre, tend à les séduire davantage. Or, une fois que ces jeunes professionnels ont commencé à exercer en intérim, il est difficile de les faire revenir à d’autres modes d’exercice. Cette situation est jugée néfaste pour, tout à la fois :
 
 - le système de soins, qui doit rémunérer davantage des personnels sur lesquels on ne peut pas compter dans les services et qui ne s’installent pas en ville ;
 
@@ -4569,7 +4537,7 @@ Dans son rapport sur l’application des lois de financement de la sécurité so
 
 - les patients, qui subissent des risques en termes de qualité et de sécurité des soins (1).
 
-● L’article 29 de la loi Valletoux insère un nouvel article L. 6115-1 dans le code de la santé publique interdisant aux établissements sanitaires et aux laboratoires de biologie médicale d’avoir recours à des personnels médicaux ou à des professionnels de santé recrutés dans le cadre d’un contrat conclu avec une entreprise de travail temporaire s’ils n’ont pas exercé au préalable selon d’autres modalités, et ce pendant une durée déterminée par décret.
+- L’article 29 de la loi Valletoux insère un nouvel article L. 6115-1 dans le code de la santé publique interdisant aux établissements sanitaires et aux laboratoires de biologie médicale d’avoir recours à des personnels médicaux ou à des professionnels de santé recrutés dans le cadre d’un contrat conclu avec une entreprise de travail temporaire s’ils n’ont pas exercé au préalable selon d’autres modalités, et ce pendant une durée déterminée par décret.
 
 Symétriquement, l’article 29 édicte au sein d’un nouvel article L. 313-23-4 du code de l’action sociale et des familles la même interdiction s’agissant des personnels médicaux, paramédicaux et socio-éducatifs qui interviennent dans les établissements sociaux et médico-sociaux.
 
@@ -4586,15 +4554,15 @@ Le présent article complète le dispositif de régulation de l’emploi en int�
 
 \1.  Analyse du dispositif
 
-● Le 1° du I modifie l’article L. 6146-3 du code de la santé publique actuellement relatif à l’emploi en intérim des personnels médicaux des établissements publics de santé pour englober les sages-femmes et l’ensemble des professionnels de santé exerçant dans ces établissements.
+- Le 1° du I modifie l’article L. 6146-3 du code de la santé publique actuellement relatif à l’emploi en intérim des personnels médicaux des établissements publics de santé pour englober les sages-femmes et l’ensemble des professionnels de santé exerçant dans ces établissements.
 
 Il reformule le second alinéa dudit article, relatif au plafonnement des dépenses engagées pour la rémunération des missions d’intérim, de façon à mettre le Gouvernement en capacité – sans que ce soit systématique – de plafonner les rémunérations d’intérim pour une catégorie de professionnels donnée, dès lors qu’il existe une « tension sur les ressources » se traduisant par une disproportion entre la rémunération de l’intérim et celle des personnels permanents. Le niveau du plafond pourra varier en fonction des « spécificités territoriales ».
 
-● Le 2° du I tire les conséquences de cet élargissement du spectre de l’article L. 6146-3 à l’article L. 6146-4, relatif au rejet des rémunérations et au défèrement des contrats d’intérim ou de gré à gré ne respectant pas les conditions réglementaires. Ces dispositions s’appliqueront désormais également aux contrats qui excéderont les plafonds pour l’embauche de tous les professionnels concernés.
+- Le 2° du I tire les conséquences de cet élargissement du spectre de l’article L. 6146-3 à l’article L. 6146-4, relatif au rejet des rémunérations et au défèrement des contrats d’intérim ou de gré à gré ne respectant pas les conditions réglementaires. Ces dispositions s’appliqueront désormais également aux contrats qui excéderont les plafonds pour l’embauche de tous les professionnels concernés.
 
-● Le II introduit, dans un nouvel article L. 313-23-3, un plafonnement similaire au sein du code de l’action sociale et des familles, s’agissant cette fois des établissements sociaux et médico-sociaux concernés par la problématique du recours croissant à l’intérim (établissements en charge des personnes âgées, des personnes en situation de handicap et de la protection de l’enfance). Il vise l’ensemble des professionnels déjà ciblés par l’interdiction d’intérim en début de carrière (professionnels médicaux, paramédicaux et socio-éducatifs). Là encore, le plafonnement sera mis en place au cas par cas, pour les métiers en tension, avec de possibles variations géographiques.
+- Le II introduit, dans un nouvel article L. 313-23-3, un plafonnement similaire au sein du code de l’action sociale et des familles, s’agissant cette fois des établissements sociaux et médico-sociaux concernés par la problématique du recours croissant à l’intérim (établissements en charge des personnes âgées, des personnes en situation de handicap et de la protection de l’enfance). Il vise l’ensemble des professionnels déjà ciblés par l’interdiction d’intérim en début de carrière (professionnels médicaux, paramédicaux et socio-éducatifs). Là encore, le plafonnement sera mis en place au cas par cas, pour les métiers en tension, avec de possibles variations géographiques.
 
-● Le III indique que l’ensemble de ces dispositions s’appliqueront aux contrats conclus à compter du 1er juillet 2025.
+- Le III indique que l’ensemble de ces dispositions s’appliqueront aux contrats conclus à compter du 1er juillet 2025.
 
 \2.  Impact financier
 
@@ -4656,11 +4624,7 @@ Le titulaire de l’autorisation de mise sur le marché (AMM) doit également pr
 
 Le cadre légal des obligations des exploitants et titulaires d’AMM en matière de prévention des ruptures d’approvisionnement et de gestion des pénuries s’est progressivement enrichi, avec notamment :
 
-- l’obligation de constituer un stock de sécurité destiné au marché national, correspondant à au moins deux mois de couverture des besoins pour les médicaments d’intérêt thérapeutique majeur (MITM) (4) – contre une semaine de couverture pour les autres médicaments – et pouvant être étendue, sans excéder
-
-(1) Introduit dans la directive 2001/83/CE par la directive 2004/27/CE du Parlement européen et du Conseil du
-
-santé, codifié à l’article L. 5111-4 du code de la santé publique comme « les médicaments ou classes de médicaments pour lesquels une interruption de traitement est susceptible de mettre en jeu le pronostic vital des patients à court ou moyen terme, ou représente une perte de chance importante pour les patients au regard de la gravité ou du potentiel évolutif de la maladie ».
+- l’obligation de constituer un stock de sécurité destiné au marché national, correspondant à au moins deux mois de couverture des besoins pour les médicaments d’intérêt thérapeutique majeur (MITM) (4) – contre une semaine de couverture pour les autres médicaments – et pouvant être étendue, sans excéder (1) Introduit dans la directive 2001/83/CE par la directive 2004/27/CE du Parlement européen et du Conseil du santé, codifié à l’article L. 5111-4 du code de la santé publique comme « les médicaments ou classes de médicaments pour lesquels une interruption de traitement est susceptible de mettre en jeu le pronostic vital des patients à court ou moyen terme, ou représente une perte de chance importante pour les patients au regard de la gravité ou du potentiel évolutif de la maladie ».
 
 [^31]: 31 mars 2004. (2) Article 81 de la directive. (3) Article 23 bis de la directive. (4) Les MITM sont définis à l’article 151 de la loi du 26 janvier 2016 de modernisation de notre système de
 
@@ -4681,7 +4645,7 @@ Les manquements aux obligations des exploitants au titre de la lutte contre les 
 
 À cet égard, l’adoption de l’article 48 de la loi n° 2019-446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 a constitué une étape significative du renforcement du cadre légal et réglementaire en matière de lutte contre les pénuries, cette disposition ayant notamment introduit la possibilité, pour le Gouvernement, d’imposer la constitution de stocks de sécurité, tout en permettant à l’ANSM de prononcer des astreintes en cas de manquement à cette obligation.
 
-● Ainsi, en l’état du droit, peuvent notamment donner lieu à une sanction :
+- Ainsi, en l’état du droit, peuvent notamment donner lieu à une sanction :
 
 - le fait, pour un titulaire d’autorisation de mise sur le marché ou une entreprise pharmaceutique exploitant un médicament, de ne pas constituer le stock de sécurité obligatoire destiné au marché national (1° de l’article L. 5423-9 du code de la santé publique) ;
 
@@ -4706,7 +4670,7 @@ En outre, la loi n° 2023-1250 du 28 décembre 2023 de financement de la sécuri
 
 - le fait, pour une entreprise souhaitant arrêter la commercialisation d’un MITM ancien n’étant plus protégé au titre de la propriété intellectuelle ou industrielle et en l’absence d’alternative thérapeutique, de ne pas rechercher une entreprise pharmaceutique pour assurer la reprise effective de l’exploitation du médicament.
 
-● La loi définit le montant maximum des sanctions financières que le directeur général de l’ANSM est susceptible de prononcer.
+- La loi définit le montant maximum des sanctions financières que le directeur général de l’ANSM est susceptible de prononcer.
 
 Ainsi, aux termes du deuxième alinéa du III de l’article L. 5471-1 du code de la santé publique, ces sanctions ne peuvent être supérieures, dans le cas des manquements précités :
 
@@ -4731,16 +4695,16 @@ Entre 2018 et 2022, l’ANSM n’a prononcé que huit sanctions au titre de la r
 
 # a. Les ruptures touchent toutes les classes de médicaments et menacent également les dispositifs médicaux et leurs conséquences sont multiples
 
-● Ces mesures n’ont toutefois pas permis de réduire les tensions dans l’approvisionnement en MITM ces dernières années. Le nombre de déclarations de ruptures ou de risques de ruptures de stock de médicaments d’intérêt thérapeutique majeur (MITM) n’a cessé d’augmenter ces dernières années. En 2023, 4 925 signalements de risque ou de ruptures ont été recensés, contre 1 499 en 2019 (1). Cette situation dépasse les frontières nationales : ainsi, une récente enquête du Groupement pharmaceutique de l’Union européenne (GPUE) montre que les pénuries de produits de santé étaient en hausse en 2022 (2). Le nombre de ruptures d’approvisionnement a augmenté dans 75 % des États et aucun n’a connu d’amélioration par rapport à la situation antérieure. Pour un quart des pays, plus de 600 médicaments étaient en rupture au moment de l’étude, en forte dégradation par rapport à la situation en 2021. Toutes les classes thérapeutiques sont concernées : les médicaments du système cardiovasculaire, du système nerveux central et les anti-infectieux (antibiotiques compris) étant les plus recherchés. Dans vingt-sept des vingt-neuf États répondants, cette détérioration s’est traduite par une dégradation du service rendu aux patients, par des arrêts de traitement, des surcoûts, des pertes d’efficacité thérapeutique, des erreurs médicamenteuses et des effets indésirables. Pour la première fois, quatre pays ont même mentionné des décès. Les dispositifs médicaux (DM) et les dispositifs de diagnostic in vitro (DMDIV) pâtissent également de ruptures d’approvisionnement dans deux tiers des États.
+- Ces mesures n’ont toutefois pas permis de réduire les tensions dans l’approvisionnement en MITM ces dernières années. Le nombre de déclarations de ruptures ou de risques de ruptures de stock de médicaments d’intérêt thérapeutique majeur (MITM) n’a cessé d’augmenter ces dernières années. En 2023, 4 925 signalements de risque ou de ruptures ont été recensés, contre 1 499 en 2019 (1). Cette situation dépasse les frontières nationales : ainsi, une récente enquête du Groupement pharmaceutique de l’Union européenne (GPUE) montre que les pénuries de produits de santé étaient en hausse en 2022 (2). Le nombre de ruptures d’approvisionnement a augmenté dans 75 % des États et aucun n’a connu d’amélioration par rapport à la situation antérieure. Pour un quart des pays, plus de 600 médicaments étaient en rupture au moment de l’étude, en forte dégradation par rapport à la situation en 2021. Toutes les classes thérapeutiques sont concernées : les médicaments du système cardiovasculaire, du système nerveux central et les anti-infectieux (antibiotiques compris) étant les plus recherchés. Dans vingt-sept des vingt-neuf États répondants, cette détérioration s’est traduite par une dégradation du service rendu aux patients, par des arrêts de traitement, des surcoûts, des pertes d’efficacité thérapeutique, des erreurs médicamenteuses et des effets indésirables. Pour la première fois, quatre pays ont même mentionné des décès. Les dispositifs médicaux (DM) et les dispositifs de diagnostic in vitro (DMDIV) pâtissent également de ruptures d’approvisionnement dans deux tiers des États.
 
 (1) Selon la fiche d’évaluation préalable de l’article, figurant à l’annexe 9 du PLFSS 2025, p. 109. (2) PGEU Medicine Shortages Survey 2022 Results, 19 p.
 
 <!-- p. 213 -->
 <!-- entete-page: — 213 — -->
 
-● Le risque de pénurie menace également désormais le secteur des dispositifs médicaux. Selon une enquête récente (1) du Syndicat national des industries et technologies médicales (Snitem) auprès de ses adhérents, près de 70 % des entreprises produisant des dispositifs médicaux rencontrent des difficultés d’approvisionnement en matières plastiques, 34 % s’agissant des composants électroniques et respectivement 32 % et 28 % des entreprises rencontrent des difficultés d’approvisionnement en acier et en matériaux semi-conducteurs. D’autres matières premières ont également été signalées comme faisant l’objet de tension d’approvisionnement comme le titane, les matières textiles et fils lycra, l’élasthanne, le polypropylène et polyéthylène ou encore les résines. Selon cette enquête, 70 % des entreprises constatent une augmentation moyenne de cinquante jours de délais d’approvisionnement et 84 % considèrent que les engagements des fournisseurs ne sont pas respectés, induisant des ruptures de stock pour un tiers des entreprises sondées. En 2023, 105 dispositifs médicaux ont été signalés en pénurie auprès de l’ANSM, affectant de très nombreux patients. Ces pénuries ont touché divers types de dispositifs médicaux, allant des consommables (produits à usage unique) aux équipements spécialisés. Toutes les disciplines médicales et chirurgicales sont concernées : la cardiologie, la chirurgie, la pédiatrie, la radiologie, l’orthopédie, la neurologie, la thérapie cellulaire (2).
+- Le risque de pénurie menace également désormais le secteur des dispositifs médicaux. Selon une enquête récente (1) du Syndicat national des industries et technologies médicales (Snitem) auprès de ses adhérents, près de 70 % des entreprises produisant des dispositifs médicaux rencontrent des difficultés d’approvisionnement en matières plastiques, 34 % s’agissant des composants électroniques et respectivement 32 % et 28 % des entreprises rencontrent des difficultés d’approvisionnement en acier et en matériaux semi-conducteurs. D’autres matières premières ont également été signalées comme faisant l’objet de tension d’approvisionnement comme le titane, les matières textiles et fils lycra, l’élasthanne, le polypropylène et polyéthylène ou encore les résines. Selon cette enquête, 70 % des entreprises constatent une augmentation moyenne de cinquante jours de délais d’approvisionnement et 84 % considèrent que les engagements des fournisseurs ne sont pas respectés, induisant des ruptures de stock pour un tiers des entreprises sondées. En 2023, 105 dispositifs médicaux ont été signalés en pénurie auprès de l’ANSM, affectant de très nombreux patients. Ces pénuries ont touché divers types de dispositifs médicaux, allant des consommables (produits à usage unique) aux équipements spécialisés. Toutes les disciplines médicales et chirurgicales sont concernées : la cardiologie, la chirurgie, la pédiatrie, la radiologie, l’orthopédie, la neurologie, la thérapie cellulaire (2).
 
-● La gestion des ruptures d’approvisionnement a des conséquences multiples dans le fonctionnement de l’ensemble la chaine d’approvisionnement des produits de santé et se traduit par une perte d’efficience qui s’ajoute aux conséquences sanitaires pour les patients. Selon l’enquête précitée du GPUE, le temps dédié par l’équipe officinale pour pallier les conséquences des ruptures d’approvisionnement est passé à 6,68 heures chaque semaine, en augmentation par rapport à l’année 2021 (5,3 heures) (3).
+- La gestion des ruptures d’approvisionnement a des conséquences multiples dans le fonctionnement de l’ensemble la chaine d’approvisionnement des produits de santé et se traduit par une perte d’efficience qui s’ajoute aux conséquences sanitaires pour les patients. Selon l’enquête précitée du GPUE, le temps dédié par l’équipe officinale pour pallier les conséquences des ruptures d’approvisionnement est passé à 6,68 heures chaque semaine, en augmentation par rapport à l’année 2021 (5,3 heures) (3).
 
 Les mesures mises en place pour répondre à ces fortes tensions d’approvisionnement rencontrées dans tous les pays européens sont globalement convergentes entre les États :
 
@@ -4786,7 +4750,7 @@ SUR CERTAINS MÉDICAMENTS ET SOUTENUES PAR UNE INTERVENTION CROISSANTE DE L’É
 
 \1.  Une priorisation plus fine des médicaments essentiels émerge, associée à un soutien de l’État à la relocalisation de certaines productions
 
-● La catégorie des MITM comporte près de 6 000 médicaments, ce qui rend difficile la priorisation d’un si grand nombre d’approvisionnements. Depuis 2021, l’ANSM peut imposer à l’exploitant d’un MITM ayant fait l’objet de ruptures ou risques de rupture réguliers au cours des deux années précédentes de relever son stock de sécurité minimal de deux à quatre mois (2). L’ANSM a étendu cette obligation de stockage renforcé à 748 médicaments, contre 422 en 2021 (3).
+- La catégorie des MITM comporte près de 6 000 médicaments, ce qui rend difficile la priorisation d’un si grand nombre d’approvisionnements. Depuis 2021, l’ANSM peut imposer à l’exploitant d’un MITM ayant fait l’objet de ruptures ou risques de rupture réguliers au cours des deux années précédentes de relever son stock de sécurité minimal de deux à quatre mois (2). L’ANSM a étendu cette obligation de stockage renforcé à 748 médicaments, contre 422 en 2021 (3).
 
 Pour tenir compte de la difficulté pour les industriels à mettre en œuvre des obligations renforcées sur un champ très large de médicaments, le Gouvernement
 
@@ -4797,9 +4761,9 @@ Pour tenir compte de la difficulté pour les industriels à mettre en œuvre des
 
 a publié, en juin 2023, une liste de 454 médicaments dits « essentiels ». Il s’agit de redéfinir le cadre des mesures renforcées permettant de sécuriser effectivement l’approvisionnement sans recourir uniquement à la liste très étendue des MITM, et d’aboutir à l’identification de « médicaments stratégiques sur les plans industriel et sanitaire » (MSIS). L’articulation entre les dispositions applicables aux MITM notamment ceux faisant l’objet de mesures renforcées, et aux MSIS n’est pas encore précisément établie. En effet, les MITM sont les seuls explicitement visés par les dispositions législatives actuellement en vigueur.
 
-● La direction générale des entreprises (DGE) et la direction générale de la santé (DGS) ont élaboré une liste, présentée en mai 2023, de quarante-huit médicaments MSIS dont la relocalisation est jugée prioritaire dans le cadre des investissements prévus par le plan France 2030. Huit projets de relocalisation nécessitant l’investissement de 50 millions d’euros sont soutenus dans ce cadre, permettant la relocalisation de la production de vingt-cinq médicaments figurant sur la liste française des médicaments essentiels (1). L’amoxicilline et le paracétamol sont concernés par ces projets de relocalisation. Le critère de vulnérabilité industrielle, apprécié au regard de la dépendance aux approvisionnements extra-européens a particulièrement été pris en compte par la DGE dans la priorisation des projets.
+- La direction générale des entreprises (DGE) et la direction générale de la santé (DGS) ont élaboré une liste, présentée en mai 2023, de quarante-huit médicaments MSIS dont la relocalisation est jugée prioritaire dans le cadre des investissements prévus par le plan France 2030. Huit projets de relocalisation nécessitant l’investissement de 50 millions d’euros sont soutenus dans ce cadre, permettant la relocalisation de la production de vingt-cinq médicaments figurant sur la liste française des médicaments essentiels (1). L’amoxicilline et le paracétamol sont concernés par ces projets de relocalisation. Le critère de vulnérabilité industrielle, apprécié au regard de la dépendance aux approvisionnements extra-européens a particulièrement été pris en compte par la DGE dans la priorisation des projets.
 
-● Plusieurs mesures adoptées en loi de financement de la sécurité sociale pour 2024 traduisent le soutien renforcé de l’État à la relocalisation de la production de médicaments essentiels dans le cadre de la lutte contre la pénurie. L’article 71 a notamment : précisé les modalités de tarification des préparations magistrales réalisées par les pharmacies d’officines en cas de rupture d’approvisionnement d’un MITM ; étendu le recours aux préparations hospitalières spéciales réalisées par les pharmacies à usage intérieur des hôpitaux qui seront possibles en cas d’arrêt de commercialisation d’un médicament sans repreneur et autorisé la dispensation de ces préparations par les pharmacies d’officines. L’article a également créé un nouveau statut de préparation officinale spéciale pour les préparations réalisées par certaines officines habilitées à partir de matière première à usage pharmaceutique fournie par l’Agence générale des équipements et produits de santé (Ageps). L’article 77 a par ailleurs renforcé les obligations pesant sur les entreprises exploitant un MITM dont elles souhaiteraient arrêter la commercialisation et instaure, en cas d’absence de repreneur privé, une concession temporaire de l’autorisation de mise sur le marché à un établissement pharmaceutique public pour poursuivre l’exploitation du médicament.
+- Plusieurs mesures adoptées en loi de financement de la sécurité sociale pour 2024 traduisent le soutien renforcé de l’État à la relocalisation de la production de médicaments essentiels dans le cadre de la lutte contre la pénurie. L’article 71 a notamment : précisé les modalités de tarification des préparations magistrales réalisées par les pharmacies d’officines en cas de rupture d’approvisionnement d’un MITM ; étendu le recours aux préparations hospitalières spéciales réalisées par les pharmacies à usage intérieur des hôpitaux qui seront possibles en cas d’arrêt de commercialisation d’un médicament sans repreneur et autorisé la dispensation de ces préparations par les pharmacies d’officines. L’article a également créé un nouveau statut de préparation officinale spéciale pour les préparations réalisées par certaines officines habilitées à partir de matière première à usage pharmaceutique fournie par l’Agence générale des équipements et produits de santé (Ageps). L’article 77 a par ailleurs renforcé les obligations pesant sur les entreprises exploitant un MITM dont elles souhaiteraient arrêter la commercialisation et instaure, en cas d’absence de repreneur privé, une concession temporaire de l’autorisation de mise sur le marché à un établissement pharmaceutique public pour poursuivre l’exploitation du médicament.
 
 (1) Proposition de résolution n° 509 (2023-2024) de Mme Cathy Apourceau-Poly, Mme Pascale Gruny et
 
@@ -4810,7 +4774,7 @@ M. Bernard Jomier, déposée au Sénat le 4 avril 2024.
 
 \2.  La régulation de la demande par l’État se traduit dans l’essor des mesures d’épargne de médicaments en cas de pénurie
 
-● Le recours aux ordonnances conditionnelles permet de renforcer la pertinence des prescriptions. L’article 65 de la loi de financement de la sécurité sociale (LFSS) pour 2020 (1) a introduit à l’article L. 5121-12-1-1 du code de la santé publique la possibilité pour le prescripteur de délivrer des « ordonnances de dispensation conditionnelle », destinées à conditionner la délivrance de certains médicaments en officine à la réalisation de tests rapides d’orientation diagnostique (Trod). L’étude d’impact jointe au projet de loi de financement visait spécifiquement les cas de prescription abusive d’antibiotiques pour le traitement d’une angine virale, dont la symptomatologie est identique à l’angine bactérienne, qui pourtant seule justifie la dispensation d’un antibiotique. Un décret du 13 décembre 2021 (2) précise les conditions dans lesquelles un prescripteur peut recourir à une ordonnance de dispensation conditionnelle (3) et les mentions obligatoires qui doivent y figurer. Il renvoie à un arrêté conjoint du ministre chargé de la santé et du ministre chargé de la sécurité sociale le soin d’établir la liste des médicaments pouvant donner lieu à l’établissement d’une ordonnance de dispensation conditionnelle. L’arrêté du 13 décembre 2021 fixant la liste des médicaments pour lesquels il peut être recouru à une ordonnance de dispensation conditionnelle et les mentions à faire figurer sur cette ordonnance a permis l’essor du « Trod angine ».
+- Le recours aux ordonnances conditionnelles permet de renforcer la pertinence des prescriptions. L’article 65 de la loi de financement de la sécurité sociale (LFSS) pour 2020 (1) a introduit à l’article L. 5121-12-1-1 du code de la santé publique la possibilité pour le prescripteur de délivrer des « ordonnances de dispensation conditionnelle », destinées à conditionner la délivrance de certains médicaments en officine à la réalisation de tests rapides d’orientation diagnostique (Trod). L’étude d’impact jointe au projet de loi de financement visait spécifiquement les cas de prescription abusive d’antibiotiques pour le traitement d’une angine virale, dont la symptomatologie est identique à l’angine bactérienne, qui pourtant seule justifie la dispensation d’un antibiotique. Un décret du 13 décembre 2021 (2) précise les conditions dans lesquelles un prescripteur peut recourir à une ordonnance de dispensation conditionnelle (3) et les mentions obligatoires qui doivent y figurer. Il renvoie à un arrêté conjoint du ministre chargé de la santé et du ministre chargé de la sécurité sociale le soin d’établir la liste des médicaments pouvant donner lieu à l’établissement d’une ordonnance de dispensation conditionnelle. L’arrêté du 13 décembre 2021 fixant la liste des médicaments pour lesquels il peut être recouru à une ordonnance de dispensation conditionnelle et les mentions à faire figurer sur cette ordonnance a permis l’essor du « Trod angine ».
 
 L’essor progressif des « Trod angine »
 
@@ -4820,7 +4784,7 @@ Sur 9 millions d’angines chaque année, seuls 1,2 million de Trod sont command
 
 Selon la direction générale de la santé, 52 000 Trod ont été réalisés en 2022 contre 8 000 en 2021. En avril 2023, plus de 6 000 officines proposaient ces tests contre 2 000 en 2022.
 
-● La délivrance à l’unité permet de réduire les volumes consommés. La délivrance à l’unité par les pharmacies d’officines inscrite dans la loi depuis 2020. L’article 40 de la loi n° 2020-105 du 10 février 2020 relative à la lutte contre le gaspillage et à l’économie circulaire a introduit à l’article L. 5123-8 du code de la santé publique la possibilité d’une dispensation à l’unité des médicaments : « afin d’éviter le gaspillage des médicaments, lorsque leur forme pharmaceutique le permet, la délivrance de certains médicaments en officine peut se faire à l’unité ».
+- La délivrance à l’unité permet de réduire les volumes consommés. La délivrance à l’unité par les pharmacies d’officines inscrite dans la loi depuis 2020. L’article 40 de la loi n° 2020-105 du 10 février 2020 relative à la lutte contre le gaspillage et à l’économie circulaire a introduit à l’article L. 5123-8 du code de la santé publique la possibilité d’une dispensation à l’unité des médicaments : « afin d’éviter le gaspillage des médicaments, lorsque leur forme pharmaceutique le permet, la délivrance de certains médicaments en officine peut se faire à l’unité ».
 
 (1) Loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020. (2) Décret n° 2021-1631 du 13 décembre 2021 relatif aux modalités d’utilisation d’une ordonnance de dispensation conditionnelle de médicaments mentionnée à l’article L. 5121-12-1-1 du code de la santé publique. (3) Article R. 5132-5-1 du code de la santé publique.
 
@@ -4829,22 +4793,20 @@ Selon la direction générale de la santé, 52 000 Trod ont été réalisés en 
 
 Un décret du 31 janvier 2022 (1) a précisé les modalités particulières de conditionnement, d’étiquetage, d’information du patient et de traçabilité des médicaments délivrés à l’unité en pharmacie d’officine. Il a été complété par un arrêté du 31 mars 2022 (2) qui énumère les médicaments pouvant faire l’objet d’une délivrance à l’unité.
 
-● Les ordonnances conditionnelles et la délivrance à l’unité peuvent être imposées en cas de pénurie selon l’article 72 de la loi n° 2023-1250 du 26 décembre 2023 de financement de la sécurité sociale pour 2024 (3). Cet article permet au ministre chargé de la santé d’imposer, par arrêté, le recours à l’ordonnance de dispensation conditionnelle ou la délivrance de médicaments à l’unité en cas de rupture d’approvisionnement. Les mesures doivent être strictement proportionnées à la durée de la rupture d’approvisionnement.
+- Les ordonnances conditionnelles et la délivrance à l’unité peuvent être imposées en cas de pénurie selon l’article 72 de la loi n° 2023-1250 du 26 décembre 2023 de financement de la sécurité sociale pour 2024 (3). Cet article permet au ministre chargé de la santé d’imposer, par arrêté, le recours à l’ordonnance de dispensation conditionnelle ou la délivrance de médicaments à l’unité en cas de rupture d’approvisionnement. Les mesures doivent être strictement proportionnées à la durée de la rupture d’approvisionnement.
 
 \3.  L’intervention croissante de l’État dans la régulation de l’offre, désormais coordonnée au niveau européen, se traduit dans le recours aux achats publics nationaux et achats conjoints européens
 
-● L’article L. 1413-3 du code de la santé publique, précise le cadre de l’intervention de l’État dans la régulation de l’offre de produits de santé. Aux termes de cet article, l’Agence nationale de santé publique – Santé publique France – peut, la demande du ministre chargé de la santé, procéder à l’acquisition, la fabrication, l’importation, le stockage, le transport, la distribution et l’exportation des produits et services nécessaires à la protection de la population face aux menaces sanitaires graves, ainsi que pour répondre à des besoins de santé publique non couverts par ailleurs. Cette situation recouvre les importations de produits de santé visant à compenser certaines ruptures d’approvisionnement ou arrêts de commercialisation, ou encore lorsque la quantité produite est insuffisante ou lorsque toutes les formes nécessaires ne sont pas disponibles.
+- L’article L. 1413-3 du code de la santé publique, précise le cadre de l’intervention de l’État dans la régulation de l’offre de produits de santé. Aux termes de cet article, l’Agence nationale de santé publique – Santé publique France – peut, la demande du ministre chargé de la santé, procéder à l’acquisition, la fabrication, l’importation, le stockage, le transport, la distribution et l’exportation des produits et services nécessaires à la protection de la population face aux menaces sanitaires graves, ainsi que pour répondre à des besoins de santé publique non couverts par ailleurs. Cette situation recouvre les importations de produits de santé visant à compenser certaines ruptures d’approvisionnement ou arrêts de commercialisation, ou encore lorsque la quantité produite est insuffisante ou lorsque toutes les formes nécessaires ne sont pas disponibles.
 
-● Pour répondre aux besoins massifs de vaccins contre la covid-19, la Commission européenne a organisé l’achat groupé de vaccins pour les États membres volontaires. Elle a également créé en son sein l’HERA, une direction générale des services de la Commission, chargée du pilotage des situations d’urgence sanitaire. Celle-ci a pour mission de garantir la mise à disposition de traitements en cas de crise sanitaire. Plus généralement, le cadre d’intervention de l’Union européenne en matière de lutte contre les crises sanitaires et les pénuries de produits de santé s’est récemment étoffé. Le Parlement européen et le Conseil ont adopté, le 25 janvier 2022, le règlement (UE) 2022/123 (4) qui précise le cadre
-
-(1) Décret n° 2022-100 du 31 janvier 2022 relatif à la délivrance à l’unité de certains médicaments en pharmacie d’officine. (2) Arrêté du 31 mars 2022 portant approbation de la Convention nationale organisant les rapports entre les pharmaciens titulaires d’officine et l’assurance maladie. (3) Article L. 5121-33-1 du code de la santé publique. (4) Règlement (UE) 2022/123 du Parlement européen et du Conseil du 25 janvier 2022 relatif à un rôle renforcé de l’Agence européenne des médicaments dans la préparation aux crises et la gestion de celles-ci en ce qui concerne les médicaments et les dispositifs médicaux.
+- Pour répondre aux besoins massifs de vaccins contre la covid-19, la Commission européenne a organisé l’achat groupé de vaccins pour les États membres volontaires. Elle a également créé en son sein l’HERA, une direction générale des services de la Commission, chargée du pilotage des situations d’urgence sanitaire. Celle-ci a pour mission de garantir la mise à disposition de traitements en cas de crise sanitaire. Plus généralement, le cadre d’intervention de l’Union européenne en matière de lutte contre les crises sanitaires et les pénuries de produits de santé s’est récemment étoffé. Le Parlement européen et le Conseil ont adopté, le 25 janvier 2022, le règlement (UE) 2022/123 (4) qui précise le cadre (1) Décret n° 2022-100 du 31 janvier 2022 relatif à la délivrance à l’unité de certains médicaments en pharmacie d’officine. (2) Arrêté du 31 mars 2022 portant approbation de la Convention nationale organisant les rapports entre les pharmaciens titulaires d’officine et l’assurance maladie. (3) Article L. 5121-33-1 du code de la santé publique. (4) Règlement (UE) 2022/123 du Parlement européen et du Conseil du 25 janvier 2022 relatif à un rôle renforcé de l’Agence européenne des médicaments dans la préparation aux crises et la gestion de celles-ci en ce qui concerne les médicaments et les dispositifs médicaux.
 
 <!-- p. 219 -->
 <!-- entete-page: — 219 — -->
 
 d’intervention de l’Union pour lutter contre les pénuries de médicaments en cas d’urgence de santé publique (1). L’HERA a aujourd’hui pour mandat de piloter les procédures d’achat conjoint européen de vaccins pour les États volontaires, afin d’éviter une concurrence préjudiciable entre les procédures d’achat national engagées par les États membres.
 
-● Ce règlement prévoit les modalités de régulation de la disponibilité des médicaments essentiels au sein des États membres par un groupe de pilotage sur les pénuries de médicaments, chargé d’établir une liste des principaux groupes thérapeutiques de médicaments nécessaires aux soins d’urgence. Cette liste a été établie en juillet 2022 et comprend environ quatre-vingts classes thérapeutiques. Parallèlement, l’Agence européenne du médicament (EMA) est chargée du déploiement d’ici au 2 février 2025 d’une plateforme informatique appelée plateforme européenne de surveillance des pénuries, alimentée par les exploitants de médicaments critiques ainsi que les États membres, qui participent à la surveillance et à la régulation de l’offre de médicaments critiques (2). Cette plateforme permettra de faciliter la collecte d’informations sur la disponibilité des médicaments critiques figurant sur cette liste.
+- Ce règlement prévoit les modalités de régulation de la disponibilité des médicaments essentiels au sein des États membres par un groupe de pilotage sur les pénuries de médicaments, chargé d’établir une liste des principaux groupes thérapeutiques de médicaments nécessaires aux soins d’urgence. Cette liste a été établie en juillet 2022 et comprend environ quatre-vingts classes thérapeutiques. Parallèlement, l’Agence européenne du médicament (EMA) est chargée du déploiement d’ici au 2 février 2025 d’une plateforme informatique appelée plateforme européenne de surveillance des pénuries, alimentée par les exploitants de médicaments critiques ainsi que les États membres, qui participent à la surveillance et à la régulation de l’offre de médicaments critiques (2). Cette plateforme permettra de faciliter la collecte d’informations sur la disponibilité des médicaments critiques figurant sur cette liste.
 
 II.  LE DISPOSITIF PROPOSÉ RENFORCE CERTAINS LEVIERS LÉGISLATIFS
 
@@ -4858,7 +4820,7 @@ A.  L’ARTICLE PROPOSE DE RENFORCER CERTAINS LEVIERS LÉGISLATIFS VISANT À PR�
 
 Le 4° du I de l’article propose de renforcer la portée du pouvoir de sanction de l’ANSM en cas de manquement à leurs obligations par les exploitants de produits de santé. Il propose plusieurs modifications de l’article L. 5471-1 du code de la santé publique permettant :
 
-● Au II, d’augmenter le plafond de l’astreinte journalière, pour chaque jour de rupture d’approvisionnement, passant de 30 % à 50 % du chiffre d’affaires journalier moyen ;
+- Au II, d’augmenter le plafond de l’astreinte journalière, pour chaque jour de rupture d’approvisionnement, passant de 30 % à 50 % du chiffre d’affaires journalier moyen ;
 
 (1) L’urgence de santé publique est définie par le règlement (UE) 2022/2371 du Parlement européen et du
 
@@ -4869,17 +4831,17 @@ Jomier, déposée au Sénat le 4 avril 2024.
 <!-- p. 220 -->
 <!-- entete-page: — 220 — -->
 
-● Au II, d’étendre le champ d’application des manquements pouvant donner lieu à une astreinte journalière, en complément de la sanction financière, à l’ensemble des faits constitutifs d’un manquement et listés à l’article L. 5423-9. En l’état actuel du droit ce pouvoir de sanction est restreint aux manquements énumérés du 1° au 7° de l’article. Seraient ainsi ajoutés à la liste des manquements passibles d’une astreinte journalière :
+- Au II, d’étendre le champ d’application des manquements pouvant donner lieu à une astreinte journalière, en complément de la sanction financière, à l’ensemble des faits constitutifs d’un manquement et listés à l’article L. 5423-9. En l’état actuel du droit ce pouvoir de sanction est restreint aux manquements énumérés du 1° au 7° de l’article. Seraient ainsi ajoutés à la liste des manquements passibles d’une astreinte journalière :
 
 - le fait, pour un exploitant de MITM ne faisant plus l’objet d’une protection au titre des droits de propriété intellectuelle et informé par l’ANSM que les alternatives thérapeutiques ne permettent pas de couvrir les besoins d’approvisionnement de manière pérenne, de ne pas mettre en œuvre les obligations qui lui incombent aux termes de l’article L. 5124-6 pour rechercher un repreneur assurant l’exploitation effective du médicament ;
 
 - le fait, pour un exploitant de MITM ou d’un vaccin, de ne pas se conformer aux mesures de police sanitaire décidées conformément à l’article L. 5121-33-3 par le directeur général de l’ANSM cas de rupture ou de risque de rupture d’approvisionnement, pour garantir un approvisionnement approprié et continu du marché ;
 
-● Au III, d’augmenter le montant maximum des sanctions infligées aux personnes morales à 50 % du chiffre d’affaires, dans la limite de 5 millions d’euros, au lieu de 30 % du chiffre d’affaires, dans la limite de 1 million d’euros ;
+- Au III, d’augmenter le montant maximum des sanctions infligées aux personnes morales à 50 % du chiffre d’affaires, dans la limite de 5 millions d’euros, au lieu de 30 % du chiffre d’affaires, dans la limite de 1 million d’euros ;
 
-● Au III, d’étendre le champ d’application des sanctions financières pouvant être prononcées par le directeur général de l’ANSM à l’ensemble des dix manquements relatifs à l’encadrement de la publicité sur les produits de santé prévus par l’article L. 5422-18, au lieu des seuls manquements prévus aux 1°, 2° et 3° en l’état actuel du droit (1) ;
+- Au III, d’étendre le champ d’application des sanctions financières pouvant être prononcées par le directeur général de l’ANSM à l’ensemble des dix manquements relatifs à l’encadrement de la publicité sur les produits de santé prévus par l’article L. 5422-18, au lieu des seuls manquements prévus aux 1°, 2° et 3° en l’état actuel du droit (1) ;
 
-● Au IV, de renforcer la publicité des décisions de sanctions en substituant à la seule faculté pour l’Agence de publier ces sanctions sur son site internet une obligation de publication pendant un an des décisions de sanction sur son site internet. Cette durée de publication pouvant être réduite sous certaines conditions définies par décret en Conseil d’État.
+- Au IV, de renforcer la publicité des décisions de sanctions en substituant à la seule faculté pour l’Agence de publier ces sanctions sur son site internet une obligation de publication pendant un an des décisions de sanction sur son site internet. Cette durée de publication pouvant être réduite sous certaines conditions définies par décret en Conseil d’État.
 
 (1) Aux termes de l’article L. 5422-18 du code de la santé publique, constitue un manquement soumis à sanction financière : 1° toute publicité portant sur un médicament n’ayant pas obtenu d’AMM ou d’autorisation d’importation ; 2° toute publicité auprès du public portant sur un médicament n’ayant pas obtenu de visa de publicité ou effectuée malgré son retrait ou sa suspension ; 3° toute publicité auprès des professionnels de santé dans les mêmes circonstances ; 4° toute publicité auprès du public pour un médicament soumis à prescription médicale ; 5° toute publicité auprès du public pour un médicament remboursable à l’exception de certains vaccins ; 6° toute publicité auprès du public pour un médicament dont l’autorisation de mise sur le marché ou l’enregistrement comporte des restrictions en matière de publicité auprès du public en raison d’un risque possible pour la santé publique ; 7° toute publicité auprès du public ou des professionnels de santé pour des médicaments bénéficiant d’une autorisation en accès précoce ou en accès compassionnel ; 8° toute publicité pour des générateurs, trousses ou précurseurs ; 9° toute campagne publicitaire non institutionnelle pour des vaccins ; 10° toute diffusion d’information relative à une autorisation temporaire d’un produit de santé qui ne respecterait pas le cadre fixé par la décision du directeur général de l’ANSM.
 
@@ -4968,7 +4930,7 @@ RÈGLES DE DROIT COMMUN DE L’INSCRIPTION AU REMBOURSEMENT
 
 \1.  La prise en charge des dispositifs médicaux dépend de leur inscription sur liste, qui repose leur qualité et le service rendu
 
-● La prise en charge ou le remboursement des dispositifs médicaux par l’assurance maladie est une décision du ministre chargé de la santé après avis de la Commission nationale d’évaluation des dispositifs médicaux et des technologies de santé (Cnedimts), commission spécialisée de la Haute Autorité de santé en charge de l’évaluation de ces catégories de produits. Cette décision se traduit par l’inscription du produit sur la liste des produits et prestations remboursables (LPPR) prévue à l’article L. 165-1 du code de la sécurité sociale.
+- La prise en charge ou le remboursement des dispositifs médicaux par l’assurance maladie est une décision du ministre chargé de la santé après avis de la Commission nationale d’évaluation des dispositifs médicaux et des technologies de santé (Cnedimts), commission spécialisée de la Haute Autorité de santé en charge de l’évaluation de ces catégories de produits. Cette décision se traduit par l’inscription du produit sur la liste des produits et prestations remboursables (LPPR) prévue à l’article L. 165-1 du code de la sécurité sociale.
 
 Lorsque l’inscription est sollicitée en nom de marque, l’admission au remboursement est étudiée par la Cnedimts qui procède à une évaluation de la qualité et de la sécurité d’utilisation du dispositif (1). L’avis porte notamment sur l’appréciation du service attendu ou rendu (SA/SR) et, si ce dernier est suffisant, de l’amélioration du service attendu ou rendu (ASA/ASR). Le dossier de demande d’inscription au remboursement comporte l’ensemble des informations nécessaires à l’évaluation de la qualité et de la sécurité d’utilisation du dispositif médical. Les informations dont dispose la Cnedimts doivent permettre (2) :
 
@@ -5008,7 +4970,7 @@ B.  L’ESSOR DE LA TÉLÉSURVEILLANCE MÉDICALE ET DES DISPOSITIFS
 
 MÉDICAUX NUMÉRIQUES INVITE À RENFORCER LE CONTRÔLE DE LA PERTINENCE DES PRESCRIPTIONS
 
-● La télésurveillance permet à un professionnel de santé d’interpréter à distance les données de santé nécessaires au traitement du patient et de prendre des décisions relatives à sa prise en charge. La télésurveillance médicale s’inscrit dans le cadre plus global des activités de télémédecine définies à l’article R. 6316-1 du code de la santé publique comme « les actes médicaux, réalisés à distance, au moyen d’un dispositif utilisant des technologies de l’information et de la communication » (2). La télémédecine recouvre cinq catégories d’actes médicaux :
+- La télésurveillance permet à un professionnel de santé d’interpréter à distance les données de santé nécessaires au traitement du patient et de prendre des décisions relatives à sa prise en charge. La télésurveillance médicale s’inscrit dans le cadre plus global des activités de télémédecine définies à l’article R. 6316-1 du code de la santé publique comme « les actes médicaux, réalisés à distance, au moyen d’un dispositif utilisant des technologies de l’information et de la communication » (2). La télémédecine recouvre cinq catégories d’actes médicaux :
 
 - la téléconsultation qui permet à un professionnel médical de donner une consultation à distance à un patient. Un professionnel de santé peut être présent auprès du patient et assister le professionnel médical au cours de la téléconsultation ;
 
@@ -5025,7 +4987,7 @@ MÉDICAUX NUMÉRIQUES INVITE À RENFORCER LE CONTRÔLE DE LA PERTINENCE DES PRES
 
 - la régulation médicale qui désigne la réponse apportée par un médecin dans le cadre de l’activité de régulation téléphonique.
 
-● La télésurveillance médicale trouve son origine dans les lois de financement de la sécurité sociale.
+- La télésurveillance médicale trouve son origine dans les lois de financement de la sécurité sociale.
 
 L’article 36 de la loi de financement de la sécurité sociale pour 2014 a autorisé l’expérimentation de la télémédecine pour quatre ans à compter du 1er janvier 2014 au moyen du programme d’Expérimentations de télémédecine pour l’amélioration des parcours en santé (Etapes) déployé initialement dans neuf régions (1).
 
@@ -5040,11 +5002,11 @@ Enfin, l’article 67 de la loi de financement de la sécurité sociale pour 202
 <!-- p. 229 -->
 <!-- entete-page: — 229 — -->
 
-● L’article 36 de la loi de financement de la sécurité sociale pour 2022 a créé un modèle inédit de prise en charge de droit commun spécifique à la télésurveillance, combinant la rémunération de l’activité de suivi médical assurée par un opérateur de télésurveillance et celle du dispositif médical numérique nécessaire à cette activité.
+- L’article 36 de la loi de financement de la sécurité sociale pour 2022 a créé un modèle inédit de prise en charge de droit commun spécifique à la télésurveillance, combinant la rémunération de l’activité de suivi médical assurée par un opérateur de télésurveillance et celle du dispositif médical numérique nécessaire à cette activité.
 
 Par dérogation aux dispositions relatives à la prise en charge des dispositifs médicaux inscrits au remboursement sur la liste de produits et prestations (LPP), l’article 92 de la loi de financement de la sécurité sociale pour 2017, codifié à l’article L. 165-1-3 du code de la sécurité sociale, a ouvert la possibilité de moduler le tarif de responsabilité ou le prix au regard du bon usage apprécié en fonction des données collectées par le dispositif médical numérique. Cette modulation est sans incidence sur la qualité et le niveau de prise en charge pour le patient (1).
 
-● La transmission de données de santé par le patient au moyen d’un dispositif médical numérique que permet la télésurveillance est une voie d’amélioration de la pertinence des prescriptions ainsi que de l’efficience de la dépense publique. Le rapport de la Cour des comptes sur l’application des lois de financement de la sécurité sociale de 2017 qualifie la télésurveillance médicale d’« important levier d’efficience » ; son intérêt pour le suivi et la prise en charge de onze millions de personnes souffrant de pathologies chroniques en France y est souligné (2).
+- La transmission de données de santé par le patient au moyen d’un dispositif médical numérique que permet la télésurveillance est une voie d’amélioration de la pertinence des prescriptions ainsi que de l’efficience de la dépense publique. Le rapport de la Cour des comptes sur l’application des lois de financement de la sécurité sociale de 2017 qualifie la télésurveillance médicale d’« important levier d’efficience » ; son intérêt pour le suivi et la prise en charge de onze millions de personnes souffrant de pathologies chroniques en France y est souligné (2).
 
 Le développement de la télémédecine, et tout particulièrement de la télésurveillance, contribue à l’objectif de modernisation de la prise en charge médicale et d’amélioration de l’accès aux soins figurant dans la stratégie nationale « Ma Santé 2022 numérique », dont l’action 18 prévoit l’accompagnement au déploiement de la télémédecine (3). Selon la fiche d’évaluation préalable du présent article (4), la dynamique de croissance caractérise le secteur des dispositifs médicaux à hauteur de +4,2 % par an entre 2017 et 2023, et de +4,6 % entre 2022 et 2023. Tout comme l’essor des dispositifs médicaux à composante numérique, cette croissance requiert d’adapter le cadre légal afin de renforcer la pertinence des prescriptions de dispositifs médicaux inscrits sur la LPPR ainsi que de lutter contre la fraude.
 
@@ -5135,13 +5097,13 @@ Or, ce financement tripartite est aujourd’hui remis en cause par les acteurs d
 
 Le budget des Ehpad est divisé en trois sections tarifaires auxquelles sont affectées les charges et les ressources de l’établissement. L’article L. 314-2 du code de l’action sociale et des familles prévoit ainsi l’existence de trois forfaits globaux, respectivement relatifs aux soins, à la dépendance et à l’hébergement.
 
-● Le forfait global relatif aux soins finance les charges relatives aux prestations de services à caractère médical et aux interventions du personnel médical et paramédical assurant les soins. Son montant tient compte du niveau de dépendance et des besoins en soins requis par les résidents de l’établissement.
+- Le forfait global relatif aux soins finance les charges relatives aux prestations de services à caractère médical et aux interventions du personnel médical et paramédical assurant les soins. Son montant tient compte du niveau de dépendance et des besoins en soins requis par les résidents de l’établissement.
 
 Auparavant financé par l’assurance maladie au travers de dotations à la Caisse nationale de solidarité pour l’autonomie (CNSA), le forfait global relatif aux soins est désormais intégralement pris en charge par la branche autonomie de la sécurité sociale. Les dépenses engagées au titre de la prise en charge médicale des résidents sont ainsi intégrées à l’objectif général de dépenses (OGD) « personnes âgées », qui constitue le troisième sous-objectif de l’Ondam.
 
 Le montant du forfait global de soins de chaque établissement est arrêté annuellement par le directeur de l’agence régionale de santé (ARS) territorialement compétente, et est versé, pour le compte de la branche autonomie, par la caisse primaire d’assurance maladie (Cpam) dont l’établissement concerné relève.
 
-● Le forfait global relatif à la dépendance prend en charge les dépenses liées à la perte d’autonomie des résidents, telles que les fournitures pour l’incontinence, une partie des prestations hôtelières et de blanchisserie, ou encore une partie des charges de personnels pour les fonctions d’aide-soignant, d’aide médico-psychologique et d’accompagnateur éducatif et social. Son montant est déterminé par une équation tarifaire qui tient compte du niveau de dépendance des personnes hébergées et de la valeur du « point GIR » départemental (1).
+- Le forfait global relatif à la dépendance prend en charge les dépenses liées à la perte d’autonomie des résidents, telles que les fournitures pour l’incontinence, une partie des prestations hôtelières et de blanchisserie, ou encore une partie des charges de personnels pour les fonctions d’aide-soignant, d’aide médico-psychologique et d’accompagnateur éducatif et social. Son montant est déterminé par une équation tarifaire qui tient compte du niveau de dépendance des personnes hébergées et de la valeur du « point GIR » départemental (1).
 
 Une partie du forfait global relatif à la dépendance est financée par le département, au titre de l’allocation personnalisée d’autonomie (APA). Il est soutenu par la branche autonomie, au travers des concours financiers de la CNSA, qui représentent environ 40 % des dépenses d’APA. La part restante du forfait, dénommée « talon », est à la charge du résident. Son montant dépend des ressources du résident.
 
@@ -5150,7 +5112,7 @@ Une partie du forfait global relatif à la dépendance est financée par le dép
 <!-- p. 235 -->
 <!-- entete-page: — 235 — -->
 
-● Les tarifs journaliers afférents aux prestations d’hébergement permettent de financer les charges d’exploitation à caractère hôtelier et d’administration générale. Ils sont facturés mensuellement aux résidents et constituent l’essentiel de leur reste à charge.
+- Les tarifs journaliers afférents aux prestations d’hébergement permettent de financer les charges d’exploitation à caractère hôtelier et d’administration générale. Ils sont facturés mensuellement aux résidents et constituent l’essentiel de leur reste à charge.
 
 Les résidents des Ehpad peuvent bénéficier d’aides publiques pour financer le tarif hébergement, dont l’aide sociale à l’hébergement (ASH), qui s’adresse aux personnes âgées aux revenus très modestes. L’ASH est versée par le conseil départemental, selon des règles propres à chaque département.
 
@@ -5196,18 +5158,18 @@ Source : commission des affaires sociales.
 
 Le financement tripartite des Ehpad fait l’objet de critiques importantes depuis plusieurs années :
 
-● D’abord, le profil des résidents accueillis en Ehpad a considérablement évolué : les progrès réalisés en matière de maintien à domicile permettent une entrée plus tardive des personnes âgées en établissement, mais en conséquence dans une situation de dépendance beaucoup plus importante. Dès lors, la prise en charge au titre des soins et l’accompagnement en réponse à la perte d’autonomie tendent à se confondre.
+- D’abord, le profil des résidents accueillis en Ehpad a considérablement évolué : les progrès réalisés en matière de maintien à domicile permettent une entrée plus tardive des personnes âgées en établissement, mais en conséquence dans une situation de dépendance beaucoup plus importante. Dès lors, la prise en charge au titre des soins et l’accompagnement en réponse à la perte d’autonomie tendent à se confondre.
 
 [^40]: 40 %
 
 <!-- p. 236 -->
 <!-- entete-page: — 236 — -->
 
-● Ensuite, ce modèle de financement induit d’importants coûts de gestion pour les établissements, qui sont en relation avec trois financeurs différents pour équilibrer leur budget.
+- Ensuite, ce modèle de financement induit d’importants coûts de gestion pour les établissements, qui sont en relation avec trois financeurs différents pour équilibrer leur budget.
 
-● De plus, ce modèle génère des inégalités territoriales dans la mesure où le montant du forfait global relatif à la dépendance varie d’un département à l’autre en fonction de la valeur du point GIR départemental.
+- De plus, ce modèle génère des inégalités territoriales dans la mesure où le montant du forfait global relatif à la dépendance varie d’un département à l’autre en fonction de la valeur du point GIR départemental.
 
-● Enfin, le maintien de deux sections financées respectivement par la branche autonomie et par les départements, soutenus par la CNSA, se justifie moins dans un contexte où la marge de décision des départements s’est réduite, les modalités de calcul de chaque forfait étant établies au niveau national.
+- Enfin, le maintien de deux sections financées respectivement par la branche autonomie et par les départements, soutenus par la CNSA, se justifie moins dans un contexte où la marge de décision des départements s’est réduite, les modalités de calcul de chaque forfait étant établies au niveau national.
 
 Ainsi, alors qu’environ 70 % des Ehpad, tous statuts juridiques confondus, sont déficitaires, les acteurs du secteur appellent de leurs vœux une réforme structurelle du financement.
 
@@ -5217,7 +5179,7 @@ PRÉVOIT L’EXPÉRIMENTATION D’UN NOUVEAU SYSTÈME DE FINANCEMENT AU 1ER JANV
 
 L’article 79 de la LFSS 2024 prévoit l’expérimentation, pour une durée de quatre ans à compter du 1er janvier 2025, d’un « régime adapté de financement » pour les Ehpad : dans les départements expérimentateurs, les charges couvertes par le forfait global relatif aux soins et le forfait global relatif à la dépendance sont financées par un forfait global unique relatif aux soins et à l’entretien de l’autonomie.
 
-● Le montant du forfait global unique est fixé annuellement par le directeur général de l’ARS, en fonction du niveau de dépendance moyen et des besoins en soins requis des résidents des établissements concernés, auxquels peuvent s’ajouter :
+- Le montant du forfait global unique est fixé annuellement par le directeur général de l’ARS, en fonction du niveau de dépendance moyen et des besoins en soins requis des résidents des établissements concernés, auxquels peuvent s’ajouter :
 
 - des financements complémentaires relatifs à des modalités d’accueil particulières ou à l’exercice d’une mission de centre de ressources territorial ;
 
@@ -5230,15 +5192,15 @@ Le principe d’une participation des résidents au financement de la prise en c
 <!-- p. 237 -->
 <!-- entete-page: — 237 — -->
 
-● En termes de gouvernance, dans les départements expérimentateurs, le directeur général de l’ARS se substitue, au nom de l’État, au président du conseil départemental pour l’exécution des engagements des départements inscrits dans les Cpom au titre du forfait global relatif à la dépendance. De plus, dans ces mêmes départements, le Cpom de chaque établissement n’est désormais conclu qu’avec le directeur général de l’ARS, sauf si le président du conseil départemental fait connaître son intention d’être partie au contrat dans l’année qui précède le début de la négociation.
+- En termes de gouvernance, dans les départements expérimentateurs, le directeur général de l’ARS se substitue, au nom de l’État, au président du conseil départemental pour l’exécution des engagements des départements inscrits dans les Cpom au titre du forfait global relatif à la dépendance. De plus, dans ces mêmes départements, le Cpom de chaque établissement n’est désormais conclu qu’avec le directeur général de l’ARS, sauf si le président du conseil départemental fait connaître son intention d’être partie au contrat dans l’année qui précède le début de la négociation.
 
-● L’article 79 de la LFSS 2024 prévoit le versement par les départements d’une rétro-compensation financière à la sécurité sociale, d’un montant correspondant au transfert de charges résultant de la mise en œuvre du régime adapté de financement. Cette somme, qui peut être déduite du concours versé par la CNSA au titre de l’APA, est égale au cumul :
+- L’article 79 de la LFSS 2024 prévoit le versement par les départements d’une rétro-compensation financière à la sécurité sociale, d’un montant correspondant au transfert de charges résultant de la mise en œuvre du régime adapté de financement. Cette somme, qui peut être déduite du concours versé par la CNSA au titre de l’APA, est égale au cumul :
 
 - de la moyenne des dépenses relatives à l’APA pour les personnes accueillies dans l’établissement qui étaient exposées par le département au cours des trois années précédant l’exercice l’entrée en vigueur de l’expérimentation ;
 
 - de la valorisation financière des emplois qui cessent d’être affectés à la tarification de la section dépendance en raison de la participation du département à l’expérimentation.
 
-● L’article 79 de la LFSS 2024 prévoit que pour participer à l’expérimentation, les départements se portent candidats par une décision de leur assemblée délibérante transmise au représentant de l’État dans le département :
+- L’article 79 de la LFSS 2024 prévoit que pour participer à l’expérimentation, les départements se portent candidats par une décision de leur assemblée délibérante transmise au représentant de l’État dans le département :
 
 - avant le 30 avril 2024 pour participer à la première vague de l’expérimentation à compter du 1er janvier 2025 ;
 
@@ -5282,11 +5244,11 @@ Source : commission des affaires sociales d’après la fiche d’impact de l’
 
 Sans modification de l’article 79 de la LFSS 2024, seuls huit départements auront rempli les conditions pour participer à l’expérimentation à compter du 1er janvier 2025. Dès lors, le présent article propose de faire évoluer, a posteriori, les conditions d’entrée dans l’expérimentation pour permettre au maximum de départements d’y participer.
 
-● En premier lieu, le 3° du présent article repousse du 30 avril 2024 au 31 octobre 2024 la date limite à laquelle le conseil départemental doit avoir transmis sa délibération faisant état de sa candidature au représentant de l’État. Ce report doit permettre aux départements ayant manifesté leur souhait de candidater à l’expérimentation avant le 30 avril 2024, mais n’ayant pas pu transmettre leur délibération à cette date, d’y participer.
+- En premier lieu, le 3° du présent article repousse du 30 avril 2024 au 31 octobre 2024 la date limite à laquelle le conseil départemental doit avoir transmis sa délibération faisant état de sa candidature au représentant de l’État. Ce report doit permettre aux départements ayant manifesté leur souhait de candidater à l’expérimentation avant le 30 avril 2024, mais n’ayant pas pu transmettre leur délibération à cette date, d’y participer.
 
 Le même 3° supprime également la référence aux deux vagues de l’expérimentation initialement prévues pour n’évoquer désormais qu’une « entrée dans l’expérimentation » unique, au 1er janvier 2025.
 
-● En second lieu, le 1° du présent article élargit de vingt à vingt-trois le nombre maximal de départements pouvant participer à l’expérimentation au 1er janvier 2025.
+- En second lieu, le 1° du présent article élargit de vingt à vingt-trois le nombre maximal de départements pouvant participer à l’expérimentation au 1er janvier 2025.
 
 B.  PRÉCISER LES MODALITÉS DE TRANSFERT DES FINANCEMENTS
 
@@ -5307,7 +5269,7 @@ Le troisième alinéa du d précise, au quatrième alinéa de l’article 79 de 
 
 C.  LE COÛT BUDGÉTAIRE DE L’EXPÉRIMENTATION
 
-● Afin de financer cette expérimentation, il convient, dans le cadre du projet de loi de finances (PLF) et du PLFSS 2025 :
+- Afin de financer cette expérimentation, il convient, dans le cadre du projet de loi de finances (PLF) et du PLFSS 2025 :
 
 - d’adapter le montant des concours APA versés par la CNSA aux départements, en reprenant la part de ces concours consacrés à l’APA en établissement dans les départements expérimentateurs ;
 
@@ -5337,7 +5299,7 @@ TRANSFERTS BUDGÉTAIRES NÉCESSAIRES AU FINANCEMENT DE L’EXPÉRIMENTATION
 
 Source : commission des affaires sociales d’après la fiche d’impact de l’article 21 du PLFSS.
 
-● D’après la fiche d’impact associée à l’article 21 du PLFSS, le montant des dépenses transférées des départements vers la CNSA est estimé à 744 millions d’euros en 2025. Le montant des recettes reprises aux départements par l’État et la CNSA s’élèverait à 535 millions d’euros en 2025.
+- D’après la fiche d’impact associée à l’article 21 du PLFSS, le montant des dépenses transférées des départements vers la CNSA est estimé à 744 millions d’euros en 2025. Le montant des recettes reprises aux départements par l’État et la CNSA s’élèverait à 535 millions d’euros en 2025.
 
 <!-- p. 241 -->
 <!-- entete-page: — 241 — -->
@@ -5404,7 +5366,7 @@ A.  UN RÉGIME ORIGINAL
 
 \1.  Le régime de plus d’un million de retraités agricoles
 
-● Créé en 1952 (1), le régime de retraite des non-salariés agricoles s’est construit en marge du régime général de la sécurité sociale avant d’être progressivement étendu dans son champ d’application, d’une part, grâce à la création d’un statut de conjoint collaborateur par la loi du 9 juillet 1999 (2), et dans son niveau de protection, d’autre part, par la mise en place d’un régime de retraite complémentaire obligatoire (RCO) issu de la loi du 4 mars 2002 dite « Peiro » (3).
+- Créé en 1952 (1), le régime de retraite des non-salariés agricoles s’est construit en marge du régime général de la sécurité sociale avant d’être progressivement étendu dans son champ d’application, d’une part, grâce à la création d’un statut de conjoint collaborateur par la loi du 9 juillet 1999 (2), et dans son niveau de protection, d’autre part, par la mise en place d’un régime de retraite complémentaire obligatoire (RCO) issu de la loi du 4 mars 2002 dite « Peiro » (3).
 
 <!-- p. 243 -->
 <!-- entete-page: — 243 — -->
@@ -5415,7 +5377,7 @@ Les trois-quarts des pensionnés du régime sont polypensionnés, c’est-à-dir
 
 \2.  Un système à trois étages qui fonctionne essentiellement par points
 
-● Le régime s’articule autour d’une architecture originale à trois étages, dont deux relèvent de la retraite de base :
+- Le régime s’articule autour d’une architecture originale à trois étages, dont deux relèvent de la retraite de base :
 
 - l’assurance vieillesse individuelle (AVI) est le premier étage de la pension de base (5). Il s’agit d’une pension forfaitaire, ouverte aux seuls exploitants agricoles, aides familiaux et conjoints collaborateurs exerçant leur activité à titre principal ou exclusif, dont le montant est fixé uniquement en fonction de la durée d’assurance dans le régime et ne dépend pas du revenu ;
 
@@ -5463,7 +5425,7 @@ requise en années (DAR) (2)
 
 Le financement de l’AVA est assuré par une cotisation plafonnée et une cotisation déplafonnée due par les chefs d’exploitation ou d’entreprise agricole pour leur compte et pour celui des collaborateurs et aides familiaux qui les assistent (3).
 
-● Enfin, depuis 2003 pour les chefs d’exploitation et 2011 pour les aides familiaux et conjoints collaborateurs, le régime de base est complété d’un régime complémentaire obligatoire (RCO) (4). À l’instar de la retraite proportionnelle de base, elle fonctionne par points. Elle est ouverte aux chefs d’exploitation, aux aides familiaux et aux conjoints collaborateurs.
+- Enfin, depuis 2003 pour les chefs d’exploitation et 2011 pour les aides familiaux et conjoints collaborateurs, le régime de base est complété d’un régime complémentaire obligatoire (RCO) (4). À l’instar de la retraite proportionnelle de base, elle fonctionne par points. Elle est ouverte aux chefs d’exploitation, aux aides familiaux et aux conjoints collaborateurs.
 
 \3.  L’existence de deux minima de pensions
 
@@ -5475,7 +5437,7 @@ Les non-salariés agricoles bénéficient d’un dispositif de pension minimale 
 
 # a. La pension majorée de référence
 
-● La pension majorée de référence garantit un niveau minimal de pension de base aux non-salariés agricoles (5). Son bénéfice est ouvert aux seuls assurés justifiant des conditions d’un départ à la retraite à taux plein.
+- La pension majorée de référence garantit un niveau minimal de pension de base aux non-salariés agricoles (5). Son bénéfice est ouvert aux seuls assurés justifiant des conditions d’un départ à la retraite à taux plein.
 
 Le dispositif a été plusieurs fois renforcé ces dernières années. L’article 1er de la loi n° 2021-1679 du 17 décembre 2021 visant à assurer la revalorisation des pensions de retraites agricoles les plus faibles, dite « loi Chassaigne 2 », a :
 
@@ -5494,7 +5456,7 @@ Depuis le 1er septembre 2023, son montant est indexé sur l’évolution du Smic
 
 # b. Le complément différentiel de points de retraite complémentaire
 
-● La loi n° 2014-40 du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites a créé un mécanisme de majoration de points de retraite complémentaire pour les chefs d’exploitation et d’entreprise agricole qui, en l’état actuel du droit, remplissent les critères d’éligibilité suivants :
+- La loi n° 2014-40 du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites a créé un mécanisme de majoration de points de retraite complémentaire pour les chefs d’exploitation et d’entreprise agricole qui, en l’état actuel du droit, remplissent les critères d’éligibilité suivants :
 
 - l’assuré liquide sa pension à taux plein, quelle qu’en soit la raison (3) ;
 
@@ -5502,7 +5464,7 @@ Depuis le 1er septembre 2023, son montant est indexé sur l’évolution du Smic
 
 En conséquence, le CDRCO n’est pas ouvert aux chefs d’exploitation agricole n’exerçant leur activité qu’à titre secondaire ou accessoire.
 
-● Ce complément est calculé de façon à assurer un montant annuel de retraite égal à un pourcentage de 1 820 fois le montant du Smic horaire net agricole en vigueur le 1er janvier de l’année de la liquidation (5). Initialement fixé à 75 %, ce pourcentage a été porté à 85 % par la loi n° 2020-839 du 3 juillet 2020 visant à assurer la revalorisation des pensions de retraite agricoles en France continentale et dans les outre-mer, dite « Chassaigne 1 », soit 1 173 euros nets par mois en 2024.
+- Ce complément est calculé de façon à assurer un montant annuel de retraite égal à un pourcentage de 1 820 fois le montant du Smic horaire net agricole en vigueur le 1er janvier de l’année de la liquidation (5). Initialement fixé à 75 %, ce pourcentage a été porté à 85 % par la loi n° 2020-839 du 3 juillet 2020 visant à assurer la revalorisation des pensions de retraite agricoles en France continentale et dans les outre-mer, dite « Chassaigne 1 », soit 1 173 euros nets par mois en 2024.
 
 (1) Le minimum contributif correspond au dispositif permettant d’assurer un montant minimal de pension aux assurés du régime général et des régimes alignés. (2) Article L. 732-54-2 dans sa rédaction résultant de l’article 18 de la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023. (3) Avant la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023, seuls les chefs d’exploitation justifiant de la durée minimale d’assurance tous régimes bénéficiaient du CDRCO, à l’exclusion donc de ceux qui bénéficiaient du taux plein à un autre titre (invalidité, inaptitude, départ à 67 ans etc.) (4) Article D. 732-166-1 du code rural et de la pêche maritime. (5) Le Smic net agricole correspond au Smic brut fixé chaque année par décret duquel on déduit les cotisations sociales applicables aux revenus des travailleurs de la production agricole. Il est donc légèrement inférieur au Smic net de droit commun.
 
@@ -5515,11 +5477,11 @@ Contrairement aux régimes alignés, le régime des exploitants agricoles ne fon
 
 \4.  Malgré ces minima, les retraites agricoles restent encore les plus faibles de tous les régimes
 
-● Le constat est connu : les retraites agricoles sont parmi les plus faibles du système d’assurance vieillesse. Selon la Direction de la recherche, des études, de l’évaluation et des statistiques (Drees), la pension brute mensuelle moyenne de droit direct des retraités s’élevait à 1 531 euros en 2021 contre 840 euros pour les retraités dont le régime principal d’affiliation était le régime agricole (hors retraite complémentaire) (1). En 2022, ce montant s’élevait à 1 194 euros bruts en tenant compte de la retraite complémentaire (2).
+- Le constat est connu : les retraites agricoles sont parmi les plus faibles du système d’assurance vieillesse. Selon la Direction de la recherche, des études, de l’évaluation et des statistiques (Drees), la pension brute mensuelle moyenne de droit direct des retraités s’élevait à 1 531 euros en 2021 contre 840 euros pour les retraités dont le régime principal d’affiliation était le régime agricole (hors retraite complémentaire) (1). En 2022, ce montant s’élevait à 1 194 euros bruts en tenant compte de la retraite complémentaire (2).
 
 Les mesures adoptées pour revaloriser les petites retraites agricoles, notamment les deux lois « Chassaigne », ont certes permis des améliorations. Mais leur niveau reste faible. Selon l’annexe 9 du présent projet de loi de financement, en 2023, la retraite mensuelle moyenne de droit direct était de 1 320 euros pour les polypensionnés du régime agricole et de 1 076 euros pour les monopensionnés. En moyenne, les anciens non-salariés agricoles perçoivent une pension tous régimes d’environ 1 295 euros mensuels.
 
-● L’un des facteurs de la faiblesse des pensions réside dans la très forte variabilité des revenus agricoles. En effet, ils évoluent fortement d’une année sur l’autre en raison des fluctuations de prix, des aléas climatiques qui pèsent sur les récoltes et des risques épizootiques que subissent les cheptels. À titre d’exemple, les revenus ont drastiquement chuté entre 2019 et 2020 (– 6,0 %, après – 2,3 % en 2019), alors qu’ils avaient connu une forte hausse les deux années précédentes (+ 10 % en 2017 et + 27,9 % en 2018). Les années 2021 et 2022 ont marqué un regain des revenus agricoles de 11,7 % en 2021 et 42,1 % en 2022 (3).
+- L’un des facteurs de la faiblesse des pensions réside dans la très forte variabilité des revenus agricoles. En effet, ils évoluent fortement d’une année sur l’autre en raison des fluctuations de prix, des aléas climatiques qui pèsent sur les récoltes et des risques épizootiques que subissent les cheptels. À titre d’exemple, les revenus ont drastiquement chuté entre 2019 et 2020 (– 6,0 %, après – 2,3 % en 2019), alors qu’ils avaient connu une forte hausse les deux années précédentes (+ 10 % en 2017 et + 27,9 % en 2018). Les années 2021 et 2022 ont marqué un regain des revenus agricoles de 11,7 % en 2021 et 42,1 % en 2022 (3).
 
 (1) Drees, Les retraités et la retraite, édition 2023, p. 57. (2) Inspection générale des affaires sociales et Conseil générale de l’alimentation, de l’agriculture et des espaces ruraux, Déterminer la pension de base des non-salariés agricoles en fonction des vingt-cinq années civiles d’assurance les plus avantageuses, janvier 2024, p. 30. (3) Insee, « Les revenus d’activité des non-salariés se replient en euros constants après la forte hausse de 2021 »,
 
@@ -5536,7 +5498,7 @@ ANNÉES DE CARRIÈRE A ÉTÉ VOTÉ PAR LE PARLEMENT
 
 \1.  Le régime partage déjà plusieurs règles avec les régimes alignés mais des éléments paraissent inéquitables
 
-● Le régime agricole comporte déjà des paramètres fixés par rapport à ceux applicables aux régimes alignés :
+- Le régime agricole comporte déjà des paramètres fixés par rapport à ceux applicables aux régimes alignés :
 
 - les conditions d’âge légal d’ouverture des droits, de durée minimale d’assurance ainsi que les mécanismes de décote et de surcote s’appliquent dans le régime agricole, tant en ce qui concerne la pension forfaitaire que la pension proportionnelle ;
 
@@ -5546,7 +5508,7 @@ ANNÉES DE CARRIÈRE A ÉTÉ VOTÉ PAR LE PARLEMENT
 
 Ces différents éléments traduisent la volonté de faire converger certaines règles en vigueur dans les régimes alignés avec celles du régime des non-salariés agricoles.
 
-● Pourtant, des éléments de distinction entre ces régimes paraissent inéquitables.
+- Pourtant, des éléments de distinction entre ces régimes paraissent inéquitables.
 
 Les minima de pensions du régime agricole ne sont pas accessibles à tous les agriculteurs, y compris s’ils justifient de la durée d’assurance requise pour le bénéfice du taux plein. En effet, la PMR et le CDRCO ne sont pas ouverts aux non-salariés agricoles ayant exclusivement exercé leur activité à titre secondaire.
 
@@ -5559,11 +5521,11 @@ Comme évoqué précédemment, le plafond d’écrêtement de la PMR est signifi
 
 \2.  La réforme de la prise en compte des « vingt-cinq meilleures années agricoles », adoptée par le Parlement, vise plusieurs objectifs
 
-● Adoptée à l’unanimité par l’Assemblée nationale et le Sénat, la loi n° 2023-87 du 13 février 2023 visant à calculer la retraite de base des non-salariés agricoles en fonction des vingt-cinq années d’assurance les plus avantageuses assigne à la Nation l’objectif de déterminer, à compter du 1er janvier 2026, le montant de la pension de base des non-salariés des professions agricoles en fonction des vingt-cinq années civiles d’assurance les plus avantageuses (1).
+- Adoptée à l’unanimité par l’Assemblée nationale et le Sénat, la loi n° 2023-87 du 13 février 2023 visant à calculer la retraite de base des non-salariés agricoles en fonction des vingt-cinq années d’assurance les plus avantageuses assigne à la Nation l’objectif de déterminer, à compter du 1er janvier 2026, le montant de la pension de base des non-salariés des professions agricoles en fonction des vingt-cinq années civiles d’assurance les plus avantageuses (1).
 
 Essentiellement principielle, la loi renvoyait à un rapport que le Gouvernement devait remettre au Parlement dans un délai de trois mois à compter de sa promulgation le soin de préciser les modalités de mise en œuvre de cette mesure « dans le respect des spécificités du régime d’assurance vieillesse des non-salariés des professions agricoles et de la garantie du niveau des pensions et des droits acquis » (2).
 
-● Comme l’évoquait notre collègue Julien Dive, rapporteur de la loi, la réforme poursuivait plusieurs objectifs :
+- Comme l’évoquait notre collègue Julien Dive, rapporteur de la loi, la réforme poursuivait plusieurs objectifs :
 
 - un enjeu d’équité, notamment avec les travailleurs indépendants qui connaissent des problématiques similaires en termes de variabilité des revenus et de participation des aides familiaux ou conjoints collaborateurs à l’activité ;
 
@@ -5571,7 +5533,7 @@ Essentiellement principielle, la loi renvoyait à un rapport que le Gouvernement
 
 - un enjeu de revalorisation des pensions agricoles, par l’exclusion des mauvaises années du calcul des droits à la retraite.
 
-● Le rapport mentionné au II de la loi « Dive » fut remis au Parlement en janvier 2024, soit près d’un an après son adoption (3). Parmi les options étudiées par ce rapport, le scénario privilégié consistait à passer progressivement d’un régime à point à un régime fondé sur les revenus. Le présent article s’inspire de ces conclusions pour opérer un alignement partiel du mode de calcul des retraites de base des non-salariés agricoles sur celui du régime général.
+- Le rapport mentionné au II de la loi « Dive » fut remis au Parlement en janvier 2024, soit près d’un an après son adoption (3). Parmi les options étudiées par ce rapport, le scénario privilégié consistait à passer progressivement d’un régime à point à un régime fondé sur les revenus. Le présent article s’inspire de ces conclusions pour opérer un alignement partiel du mode de calcul des retraites de base des non-salariés agricoles sur celui du régime général.
 
 (1) Article L. 732-24-1 du code rural et de la pêche maritime. (2) II de l’article 1er de la loi n° 2023-87 du 13 février 2023 visant à calculer la retraite de base des non-salariés agricoles en fonction des vingt-cinq années d’assurance les plus avantageuses. (3) Inspection générale des affaires sociales, Conseil général de l’alimentation, de l’agriculture et des espaces ruraux, op. cit.
 
@@ -5592,7 +5554,7 @@ REVENUS PROFESSIONNELS CALCULÉ SUR LES VINGT-CINQ MEILLEURES ANNÉES
 
 \1.  La suppression des retraites forfaitaire et proportionnelle au profit d’une unique prestation basée sur le revenu
 
-● Les pensions de retraite forfaitaire et proportionnelle sont supprimées à terme au profit d’un régime en annuités fonctionnant sur la base du revenu annuel moyen dans lequel seules les vingt-cinq meilleures années seraient comptabilisées.
+- Les pensions de retraite forfaitaire et proportionnelle sont supprimées à terme au profit d’un régime en annuités fonctionnant sur la base du revenu annuel moyen dans lequel seules les vingt-cinq meilleures années seraient comptabilisées.
 
 Ces vingt-cinq meilleures années seraient retenues au titre de l’ensemble des régimes d’affiliation de l’assuré. Pour ce faire, la nouvelle rédaction de l’article L. 732-18 du code rural et de la pêche maritime précise que, sous réserves de certaines adaptations prévues par la loi et par voie réglementaire, les conditions de calcul, de liquidation et de service des pensions de retraite du régime général inscrites dans le code de la sécurité sociale s’appliqueront aux non-salariés agricoles (12° du I) (1).
 
@@ -5603,7 +5565,7 @@ L’une des conséquences directes de ce choix est la suppression de la retraite
 <!-- p. 251 -->
 <!-- entete-page: — 251 — -->
 
-● La Caisse centrale de la mutualité sociale agricole ne disposant pas des données relatives aux revenus des agriculteurs avant 2016, mais seulement le nombre de points acquis, l’article institue un dispositif transitoire dans lequel les meilleures années de points seraient retenues pour les périodes avant 2016 et les meilleures années de revenus le seraient après cette date (16° du I).
+- La Caisse centrale de la mutualité sociale agricole ne disposant pas des données relatives aux revenus des agriculteurs avant 2016, mais seulement le nombre de points acquis, l’article institue un dispositif transitoire dans lequel les meilleures années de points seraient retenues pour les périodes avant 2016 et les meilleures années de revenus le seraient après cette date (16° du I).
 
 Calculer les pensions impliquerait donc de procéder en deux temps :
 
@@ -5613,7 +5575,7 @@ Calculer les pensions impliquerait donc de procéder en deux temps :
 
 \2.  Une mise en œuvre opérationnelle à compter de 2028 avec application rétroactive pour les pensions liquidées à partir du 1er janvier 2026
 
-● Conformément à l’objectif assigné par la loi « Dive », la réforme s’applique aux pensions liquidées à compter du 1er janvier 2026. Toutefois, comme le précise la fiche d’évaluation annexée à l’article, la mesure nécessite une adaptation des systèmes d’information de la CCMSA et de la Caisse nationale d’assurance vieillesse (Cnav) pour le calcul des assurés polypensionnés. Ces travaux chevauchent en outre la bascule au sein du répertoire de gestion des carrières uniques (RGCU) des données de carrière des non-salariés agricoles.
+- Conformément à l’objectif assigné par la loi « Dive », la réforme s’applique aux pensions liquidées à compter du 1er janvier 2026. Toutefois, comme le précise la fiche d’évaluation annexée à l’article, la mesure nécessite une adaptation des systèmes d’information de la CCMSA et de la Caisse nationale d’assurance vieillesse (Cnav) pour le calcul des assurés polypensionnés. Ces travaux chevauchent en outre la bascule au sein du répertoire de gestion des carrières uniques (RGCU) des données de carrière des non-salariés agricoles.
 
 Pour ces raisons, le délai de mise en œuvre sera plus long de sorte que la réforme ne sera pleinement effective qu’au 1er janvier 2028 compte tenu des travaux informatiques rendus nécessaires par le choix d’une approche « tous régimes ».
 
@@ -5632,7 +5594,7 @@ L’unification des bases de données des différents régimes se poursuit encor
 
 La consolidation du RGCU est susceptible de fiabiliser considérablement les informations disponibles sur la carrière de l’assuré.
 
-● Cette situation justifie une liquidation provisoire des pensions liquidées entre le 1er janvier 2026 et le 31 décembre 2027 (B du VII). Elles seront provisoirement calculées selon les règles actuelles avant de faire l’objet d’une révision en 2028 « à une date fixée par décret et au plus tard le 31 décembre ».
+- Cette situation justifie une liquidation provisoire des pensions liquidées entre le 1er janvier 2026 et le 31 décembre 2027 (B du VII). Elles seront provisoirement calculées selon les règles actuelles avant de faire l’objet d’une révision en 2028 « à une date fixée par décret et au plus tard le 31 décembre ».
 
 L’article 22 prévoit une clause de sauvegarde pour les assurés concernés. C’est un élément déterminant qui permet d’appliquer ce nouveau mode de calcul aux retraités liquidant leurs pensions dès 2026 tout en garantissant que le montant de leurs droits ne sera pas réduit ultérieurement. Concrètement, les assurés qui liquideront leur retraite entre le 1er janvier 2026 et le 31 décembre 2027 toucheront une pension calculée selon les règles actuellement en vigueur. Dans le courant de l’année 2028, leur caisse de MSA procèdera à un nouveau calcul de leur pension. Deux hypothèses se présenteront alors :
 
@@ -5651,7 +5613,7 @@ La rapporteure appelle le Gouvernement à permettre à la CCMSA de mener cette r
 
 \3.  Un scénario différent de celui retranscrit dans les travaux préparatoires de la loi « Dive » et proposé par les sénateurs
 
-● Cette proposition de réforme matérialise certes l’engagement de baser le calcul des retraites agricoles sur les vingt-cinq meilleures années d’assurance. Elle présente toutefois plusieurs différences par rapport aux propositions déjà faites en la matière.
+- Cette proposition de réforme matérialise certes l’engagement de baser le calcul des retraites agricoles sur les vingt-cinq meilleures années d’assurance. Elle présente toutefois plusieurs différences par rapport aux propositions déjà faites en la matière.
 
 D’une part, elle ne sera opérationnelle qu’en 2028 même si elle a vocation à s’appliquer dès 2026 grâce au système de double liquidation. L’instauration de la clause de sauvegarde permet de garantir le niveau des pensions des personnes liquidant leur retraite entre le 1er janvier 2026 et le 31 décembre 2027. Il y a par ailleurs un enjeu dans la mise en œuvre opérationnelle compte tenu de l’obsolescence du système d’information de la CCMSA et de la charge importante que fait peser sur ce régime cette évolution d’ampleur considérable.
 
@@ -5660,7 +5622,7 @@ D’une part, elle ne sera opérationnelle qu’en 2028 même si elle a vocation
 
 D’autre part, elle retient un scénario qui n’était pas celui privilégié initialement par M. Julien Dive et par les sénateurs dans la proposition de loi de M. Philippe Mouiller (1), lesquels plaidaient pour un mode de calcul basé sur les vingt-cinq meilleures années de point qui ne remettait pas en cause l’architecture du système. Ce scénario, envisagé mais non testé par la mission IGAS et CGAAER (scénario 2A), était probablement le plus favorable aux assurés, mais également le plus coûteux car il ne faisait pas de perdants par construction.
 
-● Toutefois, le choix fait par le Gouvernement permet de calculer les vingt-cinq meilleures années sur l’ensemble des régimes. Cela présente un double intérêt pour les exploitants agricoles :
+- Toutefois, le choix fait par le Gouvernement permet de calculer les vingt-cinq meilleures années sur l’ensemble des régimes. Cela présente un double intérêt pour les exploitants agricoles :
 
 - la plupart des agriculteurs sont polypensionnés et ont donc validé des droits dans d’autres régimes, notamment celui des salariés agricoles ou des salariés du secteur privé non agricole ;
 
@@ -5674,9 +5636,7 @@ COMPTER DU 1ER JANVIER 2026
 
 \1.  Le maintien de la pension majorée de référence et le relèvement de son seuil d’écrêtement au niveau de celui du minimum contributif
 
-● L’une des variantes des scénarios envisagés par le rapport rendu par l’Igas et le CGAAER consistait à supprimer la pension majorée de référence au profit d’un passage au MiCo applicable aux travailleurs indépendants non agricoles. Le principal intérêt d’un tel changement serait de faire bénéficier les agriculteurs du
-
-(1) Proposition de loi n° 307 (2023-2024) de M. Philippe Mouiller et plusieurs de ses collègues visant à garantir un mode de calcul juste et équitable des pensions de retraite de base des travailleurs non-salariés des professions agricoles, adoptée en première lecture au Sénat le 19 mars 2024.
+- L’une des variantes des scénarios envisagés par le rapport rendu par l’Igas et le CGAAER consistait à supprimer la pension majorée de référence au profit d’un passage au MiCo applicable aux travailleurs indépendants non agricoles. Le principal intérêt d’un tel changement serait de faire bénéficier les agriculteurs du (1) Proposition de loi n° 307 (2023-2024) de M. Philippe Mouiller et plusieurs de ses collègues visant à garantir un mode de calcul juste et équitable des pensions de retraite de base des travailleurs non-salariés des professions agricoles, adoptée en première lecture au Sénat le 19 mars 2024.
 
 <!-- p. 255 -->
 <!-- entete-page: — 255 — -->
@@ -5687,7 +5647,7 @@ seuil d’écrêtement du MiCo (1 367 euros bruts en 2024) (1), sensiblement sup
 
 - la majoration de pension de réversion et la majoration versée au titre de la retraite anticipée des travailleurs handicapés sont prises en compte dans le calcul des avantages de vieillesse permettant de déterminer l’éligibilité à la PMR tandis qu’elles sont exclues du calcul du montant des pensions personnelles de retraite pour l’éligibilité au MiCo (2). En contrepartie, la PMR servie à un assuré est réversible à son conjoint en cas de décès, ce qui n’est pas le cas du MiCo.
 
-● L’article 22 maintient l’existence de la PMR pour les exploitants agricoles et apporte des modifications de nature à renforcer les droits des bénéficiaires :
+- L’article 22 maintient l’existence de la PMR pour les exploitants agricoles et apporte des modifications de nature à renforcer les droits des bénéficiaires :
 
 - les droits nouveaux consécutifs à la seconde liquidation demandée par un assuré ayant bénéficié du dispositif de cumul emploi-retraite créateur de droits ne seraient plus pris en compte dans la base ressources de la PMR (8° du II) (3) ;
 
@@ -5706,7 +5666,7 @@ L’article 22 leur ouvre cette possibilité, aussi bien pour la pension majoré
 
 C.  L’IMPACT FINANCIER ET LES EFFETS SUR LES PENSIONNÉS
 
-● L’annexe 9 estime l’impact financier pour la branche vieillesse à 84 millions d’euros de dépenses supplémentaires en 2028, date réelle de mise en œuvre de la réforme. Le coût principal serait porté par le régime de base des non-salariés agricoles (67 millions d’euros) tandis que le régime complémentaire verrait son solde s’accroître de 11 millions d’euros, essentiellement du fait de la revalorisation du seuil d’écrêtement de la PMR. En effet, plus la pension de base est élevée, moins le nombre de points de retraites complémentaires attribués au titre du CDRCO sera important. La mesure aura donc partiellement pour conséquence de transférer des dépenses du régime complémentaire vers le régime de base.
+- L’annexe 9 estime l’impact financier pour la branche vieillesse à 84 millions d’euros de dépenses supplémentaires en 2028, date réelle de mise en œuvre de la réforme. Le coût principal serait porté par le régime de base des non-salariés agricoles (67 millions d’euros) tandis que le régime complémentaire verrait son solde s’accroître de 11 millions d’euros, essentiellement du fait de la revalorisation du seuil d’écrêtement de la PMR. En effet, plus la pension de base est élevée, moins le nombre de points de retraites complémentaires attribués au titre du CDRCO sera important. La mesure aura donc partiellement pour conséquence de transférer des dépenses du régime complémentaire vers le régime de base.
 
 La réforme montera en charge progressivement si bien que son coût annuel total pourrait être environ quatre fois supérieur à celui projeté en 2028 (84 millions d’euros), soit environ 330 millions d’euros.
 
@@ -5750,11 +5710,11 @@ CHAQUE ANNÉE LE 1ER JANVIER POUR TENIR COMPTE DE L’INFLATION
 
 A.  LES PRESTATIONS SOCIALES FONT L’OBJET D’UNE REVALORISATION ANNUELLE AFIN DE TENIR COMPTE DU TAUX D’INFLATION CONSTATÉ
 
-● Depuis le 1er janvier 2016, l’article L. 161-25 du code de la sécurité sociale prévoit un principe général de revalorisation annuelle des prestations sociales. Avant cette date, les montants des prestations étaient révisés à des dates différentes et selon des règles variables pour chacun des dispositifs.
+- Depuis le 1er janvier 2016, l’article L. 161-25 du code de la sécurité sociale prévoit un principe général de revalorisation annuelle des prestations sociales. Avant cette date, les montants des prestations étaient révisés à des dates différentes et selon des règles variables pour chacun des dispositifs.
 
 Les modalités de revalorisation des droits et prestations ont été unifiées par l’article 67 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 s’agissant des prestations financées par l’État et les collectivités territoriales et par l’article 89 de la loi n° 2015-1702 du 21 décembre 2015 de financement de la sécurité sociale pour 2016 s’agissant des prestations financées par les organismes de sécurité sociale.
 
-● Les dates de mise en œuvre de ces revalorisations ont notamment été harmonisées :
+- Les dates de mise en œuvre de ces revalorisations ont notamment été harmonisées :
 
 - les pensions de retraite, et certaines prestations sociales assimilées (comme l’allocation de solidarité aux personnes âgées – Aspa – et l’allocation de veuvage) sont revalorisées le 1er janvier de chaque année (1) ;
 
@@ -5773,7 +5733,7 @@ Dans un objectif de clarification, la loi de financement de la sécurité social
 
 - la plupart des autres prestations sociales – minima sociaux, prestations familiales, prestations AT-MP des régimes de sécurité sociale, plafonds de ressources pour la complémentaire santé solidaire, etc. – sont revalorisées le 1er avril de chaque année.
 
-● Le législateur a également simplifié le mode de calcul de la revalorisation du montant des droits et prestations, lequel se fonde désormais sur un coefficient égal à l’évolution de la moyenne annuelle des prix à la consommation, hors tabac, constatée sur les douze derniers indices mensuels de ces prix publiés par l’Institut national de la statistique et des études économiques (Insee).
+- Le législateur a également simplifié le mode de calcul de la revalorisation du montant des droits et prestations, lequel se fonde désormais sur un coefficient égal à l’évolution de la moyenne annuelle des prix à la consommation, hors tabac, constatée sur les douze derniers indices mensuels de ces prix publiés par l’Institut national de la statistique et des études économiques (Insee).
 
 Ce mode de calcul basé sur l’inflation constatée ex post présente l’avantage de ne pas nécessiter de mécanisme correctif, à la différence d’un mode de calcul fondé sur des taux prévisionnels d’inflation. Le second alinéa de l’article L. 161-25 du code de la sécurité sociale permet en outre d’exclure toute baisse des prestations lorsque l’inflation est négative assurant par un « effet cliquet » que le niveau des prestations concernées ne baisse pas.
 
@@ -5798,7 +5758,7 @@ B.  LES DATES DE REVALORISATION DES PENSIONS DE VIEILLESSE ONT
 
 FAIT L’OBJET DE PLUSIEURS ÉVOLUTIONS DANS LE PASSÉ
 
-● Les pensions de retraite de base du régime général et des régimes alignés et les anciennes formes de minimum vieillesse ont longtemps été revalorisées à la même échéance, le 1er avril de chaque année. Afin de générer des économies pour la branche vieillesse, la loi n° 2014-40 du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites a créé un décalage en reportant la date de revalorisation des pensions de retraite au 1er octobre – tout en maintenant la date de revalorisation des prestations du minimum vieillesse au 1er avril. Ces économies ont été estimées à 3,3 milliards d’euros entre 2014 et 2017 selon le rapport de la commission des affaires sociales sur la loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018.
+- Les pensions de retraite de base du régime général et des régimes alignés et les anciennes formes de minimum vieillesse ont longtemps été revalorisées à la même échéance, le 1er avril de chaque année. Afin de générer des économies pour la branche vieillesse, la loi n° 2014-40 du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites a créé un décalage en reportant la date de revalorisation des pensions de retraite au 1er octobre – tout en maintenant la date de revalorisation des prestations du minimum vieillesse au 1er avril. Ces économies ont été estimées à 3,3 milliards d’euros entre 2014 et 2017 selon le rapport de la commission des affaires sociales sur la loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018.
 
 ÉCONOMIES GÉNÉRÉES PAR LE DÉCALAGE DE LA DATE DE REVALORISATION
 
@@ -5819,7 +5779,7 @@ Dans un objectif de clarification, la loi de financement de la sécurité social
 <!-- p. 261 -->
 <!-- entete-page: — 261 — -->
 
-● Si depuis cette réforme le législateur n’a pas modifié les dates de revalorisation annuelle des prestations de vieillesse, plusieurs aménagements exceptionnels et ponctuels ont toutefois été apportés à leur mécanisme d’indexation.
+- Si depuis cette réforme le législateur n’a pas modifié les dates de revalorisation annuelle des prestations de vieillesse, plusieurs aménagements exceptionnels et ponctuels ont toutefois été apportés à leur mécanisme d’indexation.
 
 En effet, aucun principe de valeur constitutionnelle ou conventionnelle ne contraint le législateur à prévoir la revalorisation automatique des prestations sociales. Le mécanisme de droit commun prévu à l’article L. 161-25 du code de la sécurité sociale n’exclut donc pas la possibilité pour le législateur d’y déroger, notamment en fonction du contexte macroéconomique, ni de prévoir des revalorisations différenciées.
 
@@ -5831,7 +5791,7 @@ La situation s’est produite à plusieurs reprises sous les précédentes légi
 
 - la loi du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat a prévu une revalorisation anticipée de 4 % au 1er juillet 2022, laquelle s’est imputée sur la revalorisation de droit commun intervenue le 1er janvier 2023 (3).
 
-● Plusieurs prestations ont toutefois été exclues totalement ou partiellement du champ des mesures de sous-indexation pour être revalorisées au niveau de l’inflation :
+- Plusieurs prestations ont toutefois été exclues totalement ou partiellement du champ des mesures de sous-indexation pour être revalorisées au niveau de l’inflation :
 
 - la loi de financement de la sécurité sociale pour 2019 a exclu du champ d’application de la sous-indexation l’allocation de veuvage et les allocations du minimum vieillesse ;
 
@@ -5852,7 +5812,7 @@ DÉCALÉE DE SIX MOIS TANDIS QUE CELLE DU MINIMUM VIEILLESSE SERAIT MAINTENUE AU
 
 \1.  Le décalage de la date de revalorisation s’appliquerait à la majorité des pensions de base ainsi qu’aux minima de pension
 
-● L’article 23 décale la date de revalorisation annuelle des pensions de vieillesse du 1er janvier au 1er juillet.
+- L’article 23 décale la date de revalorisation annuelle des pensions de vieillesse du 1er janvier au 1er juillet.
 
 Ce décalage s’appliquerait dès l’entrée en vigueur de la loi de financement, ce qui aboutirait à retarder de six mois la revalorisation des pensions en 2025. Il s’appliquerait aux prestations suivantes :
 
@@ -5869,7 +5829,7 @@ Cet article a donc pour effet de réinstaurer un décalage entre la date de reva
 <!-- p. 263 -->
 <!-- entete-page: — 263 — -->
 
-● Outre les pensions de retraite du régime général et des régimes alignés qui sont spécifiquement visées par l’article L. 161-23-1 du code de la sécurité sociale, le décalage s’appliquerait également aux pensions de retraite de base :
+- Outre les pensions de retraite du régime général et des régimes alignés qui sont spécifiquement visées par l’article L. 161-23-1 du code de la sécurité sociale, le décalage s’appliquerait également aux pensions de retraite de base :
 
 - des fonctionnaires (1) ;
 
@@ -5889,7 +5849,7 @@ Elle ne s’applique toutefois pas à la plupart des pensions des régimes de re
 
 \2.  L’article procède à plusieurs autres modifications
 
-● Dans la mesure où la date de revalorisation des rentes servies par l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (Oniam) est aujourd’hui fixée par référence à celle des cotisations et salaires servant de base au calcul des pensions, une modification de la date de revalorisation des pensions entraîne nécessairement celle desdites rentes (6).
+- Dans la mesure où la date de revalorisation des rentes servies par l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (Oniam) est aujourd’hui fixée par référence à celle des cotisations et salaires servant de base au calcul des pensions, une modification de la date de revalorisation des pensions entraîne nécessairement celle desdites rentes (6).
 
 (1) Article L. 16 du code des pensions civiles et militaires de retraite. (2) Article L. 643-1 du code de la sécurité sociale. (3) Article L. 5552-20 du code des transports. (4) Article L. 762-29 du code rural et de la pêche maritime. (5) Article L. 351-11 du code de la sécurité sociale. (6) Article L. 1142-14 du code de la sécurité sociale pour les rentes servies après engagement de la responsabilité d’un professionnel de santé ou d’un établissement public et article L. 1142-17 du même code pour les rentes servies même en l’absence d’une telle responsabilité.
 
@@ -5898,17 +5858,17 @@ Elle ne s’applique toutefois pas à la plupart des pensions des régimes de re
 
 Le III de l’article 23 modifie la date de revalorisation de ces rentes pour l’aligner sur celle applicables aux pensions d’invalidité, soit le 1er avril. Cela représente un décalage de trois mois par rapport au droit actuel.
 
-● En application du IV de l’article L. 732-63 du code rural et de la pêche maritime, les exploitants agricoles qui justifient d’une certaine durée d’assurance accomplie en qualité de chef d’exploitation ou d’entreprise agricole à titre exclusif ou principal bénéficient d’un complément différentiel de points de retraites complémentaires obligatoires (CDRCO) qui permet de majorer leur pension de retraite complémentaire. Depuis la loi dite « Chassaigne I » (1), les non-salariés agricoles qui justifient d’une carrière complète bénéficient d’un nombre de points leur permettant d’obtenir une pension de retraite de base et complémentaire d’un montant égal à 85 % du Smic en vigueur au 1er janvier de l’année au cours de laquelle ils liquident leur pension (2).
+- En application du IV de l’article L. 732-63 du code rural et de la pêche maritime, les exploitants agricoles qui justifient d’une certaine durée d’assurance accomplie en qualité de chef d’exploitation ou d’entreprise agricole à titre exclusif ou principal bénéficient d’un complément différentiel de points de retraites complémentaires obligatoires (CDRCO) qui permet de majorer leur pension de retraite complémentaire. Depuis la loi dite « Chassaigne I » (1), les non-salariés agricoles qui justifient d’une carrière complète bénéficient d’un nombre de points leur permettant d’obtenir une pension de retraite de base et complémentaire d’un montant égal à 85 % du Smic en vigueur au 1er janvier de l’année au cours de laquelle ils liquident leur pension (2).
 
 Par souci d’harmonisation, le 2° du I modifie la date de référence du Smic pris en compte pour le calcul du CDRCO afin que celui-ci soit effectué par référence au Smic en vigueur le 1er juillet qui précède la date de prise d’effet de la pension de retraite. Concrètement, les chefs d’exploitation ou d’entreprise agricole éligibles au CDRCO qui partiraient à la retraite entre le 1er janvier et le 30 juin 2025 verraient leur pension de retraite complémentaire relevée à hauteur de 85 % du Smic en vigueur le 1er juillet 2024. Ils ne bénéficieraient donc pas de l’évolution du Smic qui doit intervenir au 1er novembre 2024.
 
-● Enfin, le IV de l’article tire les conséquences du décalage de la période de référence prise en compte pour déterminer le coefficient de revalorisation des pensions de vieillesse sur le dispositif de revalorisation complémentaire des pensions de vieillesse servies aux assurés de Saint-Pierre-et-Miquelon (3).
+- Enfin, le IV de l’article tire les conséquences du décalage de la période de référence prise en compte pour déterminer le coefficient de revalorisation des pensions de vieillesse sur le dispositif de revalorisation complémentaire des pensions de vieillesse servies aux assurés de Saint-Pierre-et-Miquelon (3).
 
 B.  CETTE MESURE GÉNÈRERAIT DES ÉCONOMIES PÉRENNES POUR LA
 
 SÉCURITÉ SOCIALE ET L’ÉTAT
 
-● Selon les estimations du Gouvernement, cette mesure génèrerait des économies de 2,9 milliards d’euros pour les régimes obligatoires de base d’assurance vieillesse en 2025. Ce montant intègre « l’effet retour » lié aux moindres recettes de CSG qui seraient prélevées sur des pensions moins élevées. Ces économies dont de deux ordres :
+- Selon les estimations du Gouvernement, cette mesure génèrerait des économies de 2,9 milliards d’euros pour les régimes obligatoires de base d’assurance vieillesse en 2025. Ce montant intègre « l’effet retour » lié aux moindres recettes de CSG qui seraient prélevées sur des pensions moins élevées. Ces économies dont de deux ordres :
 
 (1) Article 1er de la loi n° 2020-839 du 3 juillet 2020 visant à assurer la revalorisation des pensions de retraite agricoles en France continentale et dans les outre-mer. (2) Il s’agit plus précisément de porter le montant annuel des droits propres servis à l’assuré à un montant égal à 85 % de 1 820 Smic fois le Smic horaire agricole. (3) g du 1° de l’article 5 de la loi n° 87-563 du 17 juillet 1987 portant réforme du régime d’assurance vieillesse applicable à Saint-Pierre-et-Miquelon. Ce dispositif permet d’ajuster le montant de la revalorisation dont bénéficient les retraités de Saint-Pierre-et-Miquelon à l’évolution de l’inflation sur le territoire lorsque celle-ci est supérieure à celle observée dans l’Hexagone.
 
@@ -5968,7 +5928,7 @@ L’annexe 9 ne propose qu’une seule simulation des effets de la mesure pour u
 
 La rapporteure regrette qu’une mesure d’une telle ampleur n’ait pas fait l’objet d’une étude d’impact plus poussée sur les effets socio-économiques qu’elle induit pour les retraités. Plus particulièrement, aucune simulation fournie par le Gouvernement ne permet de connaître l’effet de ce décalage sur les retraités modestes. Si le minimum vieillesse est bien exclu de cette mesure, tel n’est pas le cas des minima de pension contributifs que sont le minimum contributif dans les régimes alignés, le minimum garanti dans la fonction publique et la pension majorée de référence et le complément différentiel de point de retraite complémentaire obligatoire (CDRCO) dans le régime des non-salariés agricoles. Or, selon la Cnav, 32 % des retraités perçoivent le minimum contributif au 31 décembre 2023 (1). Au régime des non-salariés agricoles, la proportion d’agriculteurs retraités bénéficiant du CDRCO était de 21 % (2). Compte tenu du nombre de personnes concernées, la rapporteure regrette que la solution consistant à envisager une date de revalorisation différenciée en fonction du montant des pensions n’ait pas été envisagée.
 
-● Compte tenu de cet effet de base, les économies permises par cet article s’établiraient à environ 3 milliards d’euros par an en 2026 et en 2027 pour la sécurité sociale et à 1 milliard d’euros par an pour l’État au titre des pensions versées aux fonctionnaires.
+- Compte tenu de cet effet de base, les économies permises par cet article s’établiraient à environ 3 milliards d’euros par an en 2026 et en 2027 pour la sécurité sociale et à 1 milliard d’euros par an pour l’État au titre des pensions versées aux fonctionnaires.
 
 * *     *
 
@@ -6001,7 +5961,7 @@ La branche AT-MP couvre le fait, de subir, dans l’exercice professionnel ou à
 
 Les risques professionnels connaissent une prise en charge socialisée.
 
-● L’article L. 411-1 du code de la sécurité sociale qualifie d’accident du travail celui qui survient par son fait ou à son occasion, quelle qu’en soit la cause.
+- L’article L. 411-1 du code de la sécurité sociale qualifie d’accident du travail celui qui survient par son fait ou à son occasion, quelle qu’en soit la cause.
 
 D’après l’article L. 411-2 du même code, l’accident de trajet, reconnu lorsque la victime ou ses ayants droits prouvent la réunion de l’ensemble des conditions ou que l’enquête permet à la caisse de disposer de présomptions suffisantes sur ce point, peut arriver à un travailleur pendant son déplacement d’aller et de retour, entre :
 
@@ -6016,7 +5976,7 @@ L’article L. 411-3 dudit code définit comme maladie professionnelle toute aff
 
 Si une ou plusieurs conditions, comme la durée d’exposition au facteur de risque, ne sont pas réunies, une maladie figurant dans ces tableaux peut tout de même être reconnue d’origine professionnelle lorsqu’il est établi qu’elle est directement causée par le travail habituel de la victime. Peut également être reconnue d’origine professionnelle une maladie absente de ces listes lorsqu’il est établi qu’elle est essentiellement et directement causée par le travail habituel de la victime et qu’elle a entraîné son incapacité permanente ou son décès.
 
-● La quasi-totalité des recettes de la branche AT-MP, soit 16,3 milliards d’euros sur les 17,1 milliards d’euros prévus par le projet de loi de financement de la sécurité sociale pour 2025, repose sur des cotisations des entreprises, dont le taux est fonction de leur effectif et le cas échéant de leur propre historique de sinistralité, et par exception de leur secteur ou de leur localisation. Son calcul est mutualisé par branche professionnelle dans les établissements de moins de vingt salariés, individualisé dans ceux de plus de cent quarante-neuf salariés et mixte dans le cas d’un volume de personnel intermédiaire à ces deux seuils.
+- La quasi-totalité des recettes de la branche AT-MP, soit 16,3 milliards d’euros sur les 17,1 milliards d’euros prévus par le projet de loi de financement de la sécurité sociale pour 2025, repose sur des cotisations des entreprises, dont le taux est fonction de leur effectif et le cas échéant de leur propre historique de sinistralité, et par exception de leur secteur ou de leur localisation. Son calcul est mutualisé par branche professionnelle dans les établissements de moins de vingt salariés, individualisé dans ceux de plus de cent quarante-neuf salariés et mixte dans le cas d’un volume de personnel intermédiaire à ces deux seuils.
 
 Il n’existe pas de cotisations salariales pour cette branche.
 
@@ -6076,7 +6036,7 @@ Si l’incapacité de l’assuré est permanente, lui est attribuée une indemni
 
 Contrairement, parfois sous un plafond, à la plupart des IJ ou allocations sociales, ces deux prestations de la branche AT-MP ne sont soumises ni à la contribution sociale généralisée (CSG) et à la contribution au remboursement de la dette sociale (CRDS), ni à l’impôt sur le revenu (1).
 
-● Pour les niveaux d’incapacité permanente strictement inférieurs à un seuil, l’assuré perçoit une indemnité en capital.
+- Pour les niveaux d’incapacité permanente strictement inférieurs à un seuil, l’assuré perçoit une indemnité en capital.
 
 D’une part, l’article R. 431-1 du code de la sécurité sociale fixe – sans changement depuis le décret n° 85-1353 du 17 décembre 1985 – à 10 % le taux d’incapacité en deçà duquel est versée une telle indemnité forfaitaire.
 
@@ -6107,13 +6067,13 @@ MONTANT DE L’INDEMNITÉ EN CAPITAL SELON LE TAUX D’INCAPACITÉ PERMANENTE DE
 
 Source : assurance maladie.
 
-● Si l’incapacité permanente de l’assuré atteint ou dépasse 10 %, ce dernier perçoit une rente viagère calculée sur la base du salaire des douze derniers mois précédant l’arrêt, multiplié par le taux d’incapacité utile, c’est-à-dire réduit de moitié pour la partie de taux ne dépassant pas 50 % et augmenté de moitié pour la partie supérieure à ce seuil, ainsi que le prévoit l’article R. 434-2 du même code (1).
+- Si l’incapacité permanente de l’assuré atteint ou dépasse 10 %, ce dernier perçoit une rente viagère calculée sur la base du salaire des douze derniers mois précédant l’arrêt, multiplié par le taux d’incapacité utile, c’est-à-dire réduit de moitié pour la partie de taux ne dépassant pas 50 % et augmenté de moitié pour la partie supérieure à ce seuil, ainsi que le prévoit l’article R. 434-2 du même code (1).
 
 L’article L. 434-16 dudit code précise que la rente due aux ayants droit de la victime d’un accident mortel ou à la victime d’un accident ayant occasionné une réduction de capacité égale ou supérieure à 10 % est calculée sur un salaire utile qui ne peut ni être moindre qu’un montant dit salaire minimum des rentes (SMR) déterminé chaque année au 1er avril et indexé sur l’inflation, soit 20 971,34 euros actuellement, ni supérieur à 4 fois le montant du SMR.
 
 Pour une IP de plus de 80 %, impliquant une difficulté à accomplir seul au moins trois actes ordinaires de la vie courante, l’assuré peut bénéficier d’une prestation complémentaire pour recours à tierce personne (PCRTC).
 
-● Enfin, lorsque l’accident ou la maladie résulte d’une faute inexcusable de l’employeur, la victime ou ses ayants droit ont droit à une majoration de la rente ou de l’indemnité en capital.
+- Enfin, lorsque l’accident ou la maladie résulte d’une faute inexcusable de l’employeur, la victime ou ses ayants droit ont droit à une majoration de la rente ou de l’indemnité en capital.
 
 L’article L. 452-2 du code de la sécurité sociale précise que lorsqu’une indemnité en capital a été attribuée à la victime, le montant de la majoration ne peut dépasser celui de ladite indemnité et que, lorsqu’une rente lui a été versée, le montant de la majoration est fixé de telle sorte que la rente majorée ne puisse excéder soit la fraction du salaire annuel correspondant à la réduction de capacité, soit le montant de ce salaire dans le cas d’incapacité totale.
 
@@ -6142,7 +6102,7 @@ Source : rapport n° 35 de M. Léon Messaud, enregistré à la présidence du S�
 
 La Cour de cassation considérait de longue date que la réparation versée aux victimes d’une incapacité permanente indemnisait à la fois leur impossibilité de travailler et l’ensemble des souffrances éprouvées dans leur vie quotidienne.
 
-● Ses chambres réunies ont tôt jugé que « la loi du 30 octobre 1946 ne [fait] aucune distinction entre les éléments matériels ou moraux du préjudice qu’elle a pour objet de réparer » (1).
+- Ses chambres réunies ont tôt jugé que « la loi du 30 octobre 1946 ne [fait] aucune distinction entre les éléments matériels ou moraux du préjudice qu’elle a pour objet de réparer » (1).
 
 (1) Cass., ch. réunies, 27 avril 1959 ; Cass. soc., 6 juillet 1967 ; Cass., soc., 1er février 1968.
 
@@ -6157,7 +6117,7 @@ Ainsi, la Cour a dégagé une « concordance entre, d’une part, la rente et, d
 
 Sur ce fondement, la possibilité pour un assuré percevant une telle rente ou une telle indemnité de demander au juge d’imposer à son employeur coupable d’une faute inexcusable une réparation de ses « souffrances physiques et morales endurées, de ses préjudices esthétiques et d’agrément ainsi que celle du préjudice résultant de la perte ou de la diminution de ses possibilités de promotion professionnelle » sur le fondement de l’article L. 452-3 du code de la sécurité sociale était subordonnée à la preuve qu’il ne s’agisse pas de désagréments inclus dans le déficit fonctionnel permanent, lui-même inclus dans la rente, donc de souffrances temporaires méritant une compensation distincte de celle de la branche AT-MP (4).
 
-● Cette position de la Cour de cassation sur la dualité de la rente trouvait des appuis dans la doctrine, où d’aucuns ont avancé que « l’on ne peut sérieusement soutenir, surtout lorsqu’il n’existe aucune incidence professionnelle, que la rente ne répare rien ; prétendre le contraire reviendrait à dire qu’en pareil cas, la rente est une prestation d’assistance » (5).
+- Cette position de la Cour de cassation sur la dualité de la rente trouvait des appuis dans la doctrine, où d’aucuns ont avancé que « l’on ne peut sérieusement soutenir, surtout lorsqu’il n’existe aucune incidence professionnelle, que la rente ne répare rien ; prétendre le contraire reviendrait à dire qu’en pareil cas, la rente est une prestation d’assistance » (5).
 
 (1) Cass., 29 octobre 2007, avis nos 0070015P, 0070016P et 0070017 ; rapport de Mme Bernadette van
 
@@ -6174,13 +6134,13 @@ Présentant l’avantage d’éviter des cas de double indemnisation, la positio
 
 De surcroît, l’interprétation retenue par la Cour de cassation depuis 2009 s’écartait sensiblement de celle prévalant chez les juges constitutionnel, administratif et européen, ainsi que chez une part importante de la doctrine.
 
-● Le Conseil constitutionnel, saisi par la Cour de cassation elle-même d’une question prioritaire de constitutionnalité concernant notamment la prise en charge de l’aménagement du domicile d’un assuré, avait certes déclaré les articles L. 451-1 et L. 452-1 à L. 452-5 du code de la sécurité sociale, précités, conformes aux droits et libertés que la Constitution garantit. Mais il avait aussi :
+- Le Conseil constitutionnel, saisi par la Cour de cassation elle-même d’une question prioritaire de constitutionnalité concernant notamment la prise en charge de l’aménagement du domicile d’un assuré, avait certes déclaré les articles L. 451-1 et L. 452-1 à L. 452-5 du code de la sécurité sociale, précités, conformes aux droits et libertés que la Constitution garantit. Mais il avait aussi :
 
 - expressément indiqué que l’indemnité est « destinée à compenser la perte de salaire résultant de l’incapacité » ;
 
 - formulé une réserve d’interprétation suivant laquelle « en présence d’une faute inexcusable de l’employeur, [ce]s dispositions [...] ne sauraient, sans porter une atteinte disproportionnée au droit des victimes d’actes fautifs, faire obstacle à ce qu’elles puissent devant les juridictions [de sécurité sociale], demander à l’employeur réparation de l’ensemble des dommages non couverts par le livre IV du code de la sécurité sociale », relatif aux prestations de la branche AT-MP, ce qui implique que toutes les souffrances fonctionnelles ne sont pas incluses dans la rente (1).
 
-● Le Conseil d’État jugeait de manière constante que « la rente d’accident du travail doit être regardée comme ayant pour objet exclusif de réparer, sur une base forfaitaire, les préjudices subis par la victime dans sa vie professionnelle en conséquence de l’accident, c’est-à-dire ses pertes de gains professionnels et l’incidence professionnelle de l’incapacité, et que dès lors le recours exercé par une caisse de sécurité sociale au titre d’une telle rente ne saurait s’exercer que sur ces deux postes de préjudice et non sur un poste de préjudice personnel » (2).
+- Le Conseil d’État jugeait de manière constante que « la rente d’accident du travail doit être regardée comme ayant pour objet exclusif de réparer, sur une base forfaitaire, les préjudices subis par la victime dans sa vie professionnelle en conséquence de l’accident, c’est-à-dire ses pertes de gains professionnels et l’incidence professionnelle de l’incapacité, et que dès lors le recours exercé par une caisse de sécurité sociale au titre d’une telle rente ne saurait s’exercer que sur ces deux postes de préjudice et non sur un poste de préjudice personnel » (2).
 
 Au sujet d’une affaire de 2013, le rapporteur public soulignait que :
 
@@ -6195,9 +6155,9 @@ Au sujet d’une affaire de 2013, le rapporteur public soulignait que :
 
 - « cet état du droit [...] résulte d’un choix historique du législateur dans le cadre d’un équilibre général du régime qui peut conduire à servir une rente trop généreuse ou, au contraire, insuffisante [mais qu’il] n’a pas entendu remettre en cause à ce jour ; son silence ne nous paraît pas pouvoir être interprété comme la reconnaissance du caractère hybride de la rente » (1).
 
-● En outre, la Cour européenne des droits de l’Homme a estimé qu’« en contrepartie de la responsabilité sans faute de l’employeur, l’indemnité [qu’il s’agisse d’une rente ou d’une indemnité en capital] versée au salarié est forfaitaire et ne couvre pas les préjudices dits extrapatrimoniaux » (2).
+- En outre, la Cour européenne des droits de l’Homme a estimé qu’« en contrepartie de la responsabilité sans faute de l’employeur, l’indemnité [qu’il s’agisse d’une rente ou d’une indemnité en capital] versée au salarié est forfaitaire et ne couvre pas les préjudices dits extrapatrimoniaux » (2).
 
-● Enfin, la jurisprudence de la Cour de cassation n’était pas en ligne avec la majorité de la doctrine. Aussi a-t-on tôt pu lire que « les rentes allouées en cas d’accident ne sont autre chose qu’un salaire réduit » (3) et plus récemment que « considérer que [la rente] répare le déficit fonctionnel permanent ou les souffrances physiques et morales a pour effet mécanique de considérer que la souffrance d’un homme vaut plus ou moins en fonction de son salaire » (4).
+- Enfin, la jurisprudence de la Cour de cassation n’était pas en ligne avec la majorité de la doctrine. Aussi a-t-on tôt pu lire que « les rentes allouées en cas d’accident ne sont autre chose qu’un salaire réduit » (3) et plus récemment que « considérer que [la rente] répare le déficit fonctionnel permanent ou les souffrances physiques et morales a pour effet mécanique de considérer que la souffrance d’un homme vaut plus ou moins en fonction de son salaire » (4).
 
 \3.  Une harmonisation bienvenue sur le plan contentieux, mais qui invite le législateur à sécuriser la base de la dualité de la rente
 
@@ -6275,7 +6235,7 @@ Les signataires du relevé proposent que, « si le principe est un versement en 
 
 Trois outils communs à l’autorité judiciaire et aux professionnels de santé
 
-● La nomenclature dite Dintilhac, du nom du rapport remis en 2005 par M. Jean-Pierre Dinthilhac, président de la deuxième chambre civile de la Cour de cassation, est une classification des préjudices corporels :
+- La nomenclature dite Dintilhac, du nom du rapport remis en 2005 par M. Jean-Pierre Dinthilhac, président de la deuxième chambre civile de la Cour de cassation, est une classification des préjudices corporels :
 
 - patrimoniaux et temporaires (soins avant la consolidation, etc.) ;
 
@@ -6289,11 +6249,11 @@ Trois outils communs à l’autorité judiciaire et aux professionnels de santé
 
 Sans force obligatoire autre que coutumière, elle sert à l’évaluation de la réparation des infractions causant des dommages physiques, y compris hors de la branche AT-MP.
 
-● Le barème dit du concours médical, qui a connu six éditions de 1959 à 2001 et dont l’intitulé reprend celui d’une revue mensuelle créée en 1879, est la principale mais non la seule référence pour l’évaluation de la diminution d’aptitude d’une victime de lésions dans quatorze domaines : neurologie, pshychiatrie, ophtalmologie, stomatologie, oto-rhino-larynologie (ORL), atteintes à l’appareil locomoteur, respiratoire ou cardio-vasculaire, endocrinologie ou autres problèmes métaboliques, néphrologie et urologie, problèmes de procréation ou de sexualité et séquelles cutanées des brûlures graves.
+- Le barème dit du concours médical, qui a connu six éditions de 1959 à 2001 et dont l’intitulé reprend celui d’une revue mensuelle créée en 1879, est la principale mais non la seule référence pour l’évaluation de la diminution d’aptitude d’une victime de lésions dans quatorze domaines : neurologie, pshychiatrie, ophtalmologie, stomatologie, oto-rhino-larynologie (ORL), atteintes à l’appareil locomoteur, respiratoire ou cardio-vasculaire, endocrinologie ou autres problèmes métaboliques, néphrologie et urologie, problèmes de procréation ou de sexualité et séquelles cutanées des brûlures graves.
 
 Son avant-propos indique que « les taux d’incapacité ne sont qu’indicatifs, et d’ailleurs le plus souent exprimés sous forme de fourchettes ou de maxima afin de conférer aux experts une certaine souplesse [...] et aux juges la plus large liberté d’appréciation possible dans l’estimation pécuniaire du dommage ». Les évaluations vont de 2 % pour la perte d’une phalange à 95 % pour la tétraplégie.
 
-● Le référentiel dit Mornet est dû à M. Benoît Mornet, conseiller à la Cour de cassation qui publie chaque année depuis 2020 un guide pour l’indemnisation pécuniaire des accidents corporels, commentant des décisions juridictionnelles faisant précédent et s’appuyant sur La Gazette du Palais, revue hebdomadaire fondée en 1897.
+- Le référentiel dit Mornet est dû à M. Benoît Mornet, conseiller à la Cour de cassation qui publie chaque année depuis 2020 un guide pour l’indemnisation pécuniaire des accidents corporels, commentant des décisions juridictionnelles faisant précédent et s’appuyant sur La Gazette du Palais, revue hebdomadaire fondée en 1897.
 
 Ce référentiel a pris la suite de celui qu’éditait depuis 2013 la Conférence nationale des premiers présidents de cours d’appel. Il présente l’avantage de partager le plan de la nomenclature dite Dintilhac et d’aborder l’ensemble des payeurs potentiels :
 
@@ -6322,7 +6282,7 @@ A.  LA DOUBLE RÉPARATION DE L’INCAPACITÉ PERMANENTE
 
 Le I de l’article 24 comprend l’essentiel de la réforme sur la nature duale des indemnisations de la branche AT-MP et modifie des dispositions codifiées.
 
-● Son 1° crée, au début de la première section du chapitre IV du titre III du livre IV du code de la sécurité sociale, un article L. 434-1 A prévoyant expressément que la victime d’un AT-MP dont l’incapacité est permanente perçoit une « indemnisation [...] au titre son incapacité permanente professionnelle ainsi que [...] au titre de son incapacité permanente fonctionnelle ».
+- Son 1° crée, au début de la première section du chapitre IV du titre III du livre IV du code de la sécurité sociale, un article L. 434-1 A prévoyant expressément que la victime d’un AT-MP dont l’incapacité est permanente perçoit une « indemnisation [...] au titre son incapacité permanente professionnelle ainsi que [...] au titre de son incapacité permanente fonctionnelle ».
 
 Il renvoie à un arrêté la détermination des barèmes indicatifs sur la base desquels le taux de chacun de ces deux postes d’IP est retenu, d’après « la nature de l’infirmité, l’état général, l’âge et les facultés physiques et mentales de la victime ainsi que ses aptitudes et sa qualification professionnelle » pour la part professionnelle et d’après les « atteintes » à son intégrité physique et psychique « persistant au moment de la consolidation » pour le déficit fonctionnel permanent.
 
@@ -6330,7 +6290,7 @@ Les paramètres indiqués pour l’IP professionnelle sont ceux figurant en l’
 
 Pour le déficit fonctionnel permanent, le barème serait nécessairement nouveau.
 
-● Le 2° modifie l’article L. 434-1 dudit code sur l’indemnité en capital.
+- Le 2° modifie l’article L. 434-1 dudit code sur l’indemnité en capital.
 
 En effet, une nouveauté par rapport à l’article 39 du projet de loi de financement de la sécurité sociale pour 2024 est que la dualité de la réparation ne concerne pas seulement les rentes.
 
@@ -6345,7 +6305,7 @@ En conservant pour chaque volet les principes d’une revalorisation annuelle et
 
 - et une part fonctionnelle, ouvrant droit à un montant forfaitaire déterminé en croisant le taux d’IP fonctionnelle et une grille dont l’annexe 9 du projet de loi de financement de la sécurité sociale précise qu’elle s’appuiera sur le référentiel dit Mornet.
 
-● Le 3° modifie l’article L. 434-2 du code de la sécurité sociale, afférent à la rente viagère servie aux victimes dont l’IP actuellement, puis avec la réforme l’IP professionnelle, est supérieure ou égale au taux susmentionné.
+- Le 3° modifie l’article L. 434-2 du code de la sécurité sociale, afférent à la rente viagère servie aux victimes dont l’IP actuellement, puis avec la réforme l’IP professionnelle, est supérieure ou égale au taux susmentionné.
 
 Le a supprime le premier alinéa, déplacé dans l’article créé par le 1°.
 
@@ -6370,17 +6330,17 @@ Le e effectue quatre coordinations, dont deux de forme et deux tenant au cas par
 
 Le f fait une coordination de forme et substitue à une occurrence du mot « invalidité » le mot « incapacité », sans effet autre qu’une mise en cohérence avec l’objet du livre IV du code de la sécurité sociale, qui concerne bien cette dernière notion, non la première qui relève de la branche maladie.
 
-● Le 4° modifie le premier alinéa de l’article L. 434-15 du même code dans le même sens que le b du 3° et rappelle que le taux d’IP professionnelle, au lieu du taux d’IP, peut s’il dépasse un minimum faire bénéficier d’une rente calculée d’après le salaire annuel.
+- Le 4° modifie le premier alinéa de l’article L. 434-15 du même code dans le même sens que le b du 3° et rappelle que le taux d’IP professionnelle, au lieu du taux d’IP, peut s’il dépasse un minimum faire bénéficier d’une rente calculée d’après le salaire annuel.
 
-● Le 5° effectue une coordination liée au e du 3°.
+- Le 5° effectue une coordination liée au e du 3°.
 
-● Enfin, le 6° complète l’article L. 434-17 dudit code pour préciser que la part de la rente convertie en capital est exclue de la revalorisation au 1er avril de chaque année suivant l’inflation.
+- Enfin, le 6° complète l’article L. 434-17 dudit code pour préciser que la part de la rente convertie en capital est exclue de la revalorisation au 1er avril de chaque année suivant l’inflation.
 
 B.  LES COMPLÉMENTS AUX DÉPENS DE L’EMPLOYEUR
 
 La nouvelle jurisprudence de la Cour de cassation impliquait que l’employeur, fautif ou non, supportât seul la charge financière du déficit fonctionnel permanent, la rente de la branche AT-MP étant limitée au préjudice professionnel. Le projet de loi de financement de la sécurité sociale prévoit donc qu’en tout état de cause cette charge soit au moins en partie prise en compte dans l’indemnité ou la rente, sans exclure un effort supplémentaire de l’employeur.
 
-● Le 7° du I de l’article 24 adapte, au troisième alinéa de l’article L. 452-2 du code de la sécurité sociale, les majorations pour FIE.
+- Le 7° du I de l’article 24 adapte, au troisième alinéa de l’article L. 452-2 du code de la sécurité sociale, les majorations pour FIE.
 
 Le a indique que la majoration touche aussi bien la part professionnelle que la part fonctionnelle de la rente.
 
@@ -6393,7 +6353,7 @@ Le d complète l’alinéa pour disposer que « le montant de la majoration de l
 
 Il s’agirait d’un forfait tiré là encore du référentiel dit Mornet.
 
-● Le 8° modifie la première phrase du premier alinéa de l’article L. 452-3 du même code pour réaffirmer que peut être sollicitée auprès du juge la réparation complémentaire, par l’employeur, de « l’ensemble des préjudices n’ayant pas fait l’objet d’une réparation forfaitaire » par la sécurité sociale (a) et pour préciser qu’une telle demande ne pourra concerner, pour les souffrances physiques et morales, que celles « endurées avant la date de consolidation » de la victime (b), ce qui est cohérent puisque les préjudices personnels ultérieurs sont intégrés dans la part de la rente ou de l’indemnité liée au déficit fonctionnel permanent.
+- Le 8° modifie la première phrase du premier alinéa de l’article L. 452-3 du même code pour réaffirmer que peut être sollicitée auprès du juge la réparation complémentaire, par l’employeur, de « l’ensemble des préjudices n’ayant pas fait l’objet d’une réparation forfaitaire » par la sécurité sociale (a) et pour préciser qu’une telle demande ne pourra concerner, pour les souffrances physiques et morales, que celles « endurées avant la date de consolidation » de la victime (b), ce qui est cohérent puisque les préjudices personnels ultérieurs sont intégrés dans la part de la rente ou de l’indemnité liée au déficit fonctionnel permanent.
 
 <!-- tableau id=p283-t226 pages=283 -->
 RÉCAPITULATION DES PARAMÈTRES D’INDEMNISATION DE L’INCAPACITÉ PERMANENTE AVANT ET APRÈS L’ARTICLE 24 DU PLFSS
@@ -6498,13 +6458,13 @@ I.  LA PARTICIPATION DES BRANCHES MALADIE ET AUTONOMIE AU
 
 FINANCEMENT DU FMIS
 
-● Le fonds pour la modernisation et l’investissement en santé (FMIS), dont la gestion est confiée à la Caisse des dépôts et consignations, a été créé le 1er janvier 2021, par transformation du fonds pour la modernisation des établissements de santé publics et privés (FMESPP). Son périmètre a alors été étendu aux établissements médico-sociaux et aux structures d’exercice coordonné en ville.
+- Le fonds pour la modernisation et l’investissement en santé (FMIS), dont la gestion est confiée à la Caisse des dépôts et consignations, a été créé le 1er janvier 2021, par transformation du fonds pour la modernisation des établissements de santé publics et privés (FMESPP). Son périmètre a alors été étendu aux établissements médico-sociaux et aux structures d’exercice coordonné en ville.
 
 Dépourvu de personnalité juridique, ce fonds est alimenté en cours d’année via des délégations de crédits opérées par circulaire ministérielle.
 
 Il contribue au financement des dépenses d’investissement des établissements de santé et de leurs groupements, ainsi qu’aux investissements numériques pour les secteurs sanitaire et médico-social. Il prend également en charge les financements pour l’Agence technique de l’information sur l’hospitalisation (Atih) et pour l’Agence du numérique en santé (ANS).
 
-● La transformation du FMESPP en FMIS a accompagné la forte augmentation de la dotation de ce fonds, sous l’effet du Ségur de la santé. En effet, le volet « investissement » du Ségur, qui s’étale sur plusieurs années, transite en grande partie par le FMIS, lequel délègue ensuite les crédits aux agences régionales de santé (ARS) qui assurent la gestion des projets d’investissement. Trois priorités ont été assignées à ces dotations : les projets d’investissement prioritaires des établissements de santé, leurs investissements du quotidien, ainsi que le rattrapage du numérique en santé et dans le médico-social.
+- La transformation du FMESPP en FMIS a accompagné la forte augmentation de la dotation de ce fonds, sous l’effet du Ségur de la santé. En effet, le volet « investissement » du Ségur, qui s’étale sur plusieurs années, transite en grande partie par le FMIS, lequel délègue ensuite les crédits aux agences régionales de santé (ARS) qui assurent la gestion des projets d’investissement. Trois priorités ont été assignées à ces dotations : les projets d’investissement prioritaires des établissements de santé, leurs investissements du quotidien, ainsi que le rattrapage du numérique en santé et dans le médico-social.
 
 Outre les dotations du Ségur, transitent également par le FMIS des dotations d’investissement qui préexistaient, et financent notamment, en 2024, les aides à la création de maisons de santé pluridisciplinaires, à la création de six nouvelles facultés d’odontologie ou encore certains investissements des services d’aide médicale urgente (Samu). Le FMIS accompagne également la numérisation de l’anatomocytopathologie dans le cadre de la stratégie décennale de lutte contre le cancer.
 
@@ -6525,7 +6485,7 @@ Le tableau ci-après rend compte de l’évolution de la dotation du FMIS, issue
 
 Sources : lois de financement de la sécurité sociale.
 
-● Dans le secteur médico-social, le FMIS finance à titre principal le programme « ESMS numérique » qui vise à généraliser l’utilisation du numérique dans ces établissements, via le déploiement d’un dossier usager informatisé (DUI) pour chaque personne accompagnée et l’accélération de la mise en conformité des logiciels métier. Ce programme est financé à hauteur de 600 millions d’euros sur la période 2021-2025, dont 423 millions d’euros issus du Ségur de la santé. Il est actuellement en phase de généralisation, ce qui doit permettre d’en faire bénéficier un peu plus de 36 000 établissements.
+- Dans le secteur médico-social, le FMIS finance à titre principal le programme « ESMS numérique » qui vise à généraliser l’utilisation du numérique dans ces établissements, via le déploiement d’un dossier usager informatisé (DUI) pour chaque personne accompagnée et l’accélération de la mise en conformité des logiciels métier. Ce programme est financé à hauteur de 600 millions d’euros sur la période 2021-2025, dont 423 millions d’euros issus du Ségur de la santé. Il est actuellement en phase de généralisation, ce qui doit permettre d’en faire bénéficier un peu plus de 36 000 établissements.
 
 II.  LA CONTRIBUTION DE LA BRANCHE AUTONOMIE AUX ARS
 
@@ -6558,7 +6518,7 @@ Source : lois de financement de la sécurité sociale.
 
 III.  LA DOTATION DE LA BRANCHE MALADIE À L’ONIAM
 
-● Créé par la loi du 4 mars 2002 (1), l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (Oniam) est un établissement public administratif de l’État qui indemnise, au titre de la solidarité nationale, les victimes d’accidents médicaux, de dommages imputables à une activité de recherche biomédicale, d’affection iatrogène ou d’infection nosocomiale.
+- Créé par la loi du 4 mars 2002 (1), l’Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (Oniam) est un établissement public administratif de l’État qui indemnise, au titre de la solidarité nationale, les victimes d’accidents médicaux, de dommages imputables à une activité de recherche biomédicale, d’affection iatrogène ou d’infection nosocomiale.
 
 En 2024 et 2025, l’Oniam dispose à cette fin d’un plafond d’emploi de 121 équivalents temps plein (ETP). Les missions de l’Oniam sont financées par l’assurance maladie, par l’État ainsi que par des recettes propres :
 
@@ -6685,7 +6645,7 @@ RÉSULTAT NET DU FIVA DE 2002 À 2023
 
 Source : commission des affaires sociales d’après les rapports d’activité successifs du FIVA.
 
-● L’article 107 de la LFSS 2024 avait porté à 353 millions d’euros la dotation de la sécurité sociale au Fiva, contre 220 millions d’euros de 2020 à 2023.
+- L’article 107 de la LFSS 2024 avait porté à 353 millions d’euros la dotation de la sécurité sociale au Fiva, contre 220 millions d’euros de 2020 à 2023.
 
 Cette hausse avait été motivée par la décision prise le 15 juin 2023 par le conseil d’administration du fonds de revaloriser de 10,5 % les réparations des préjudices extrapatrimoniaux pour les demandes reçues à compter du 1er octobre de la même année puis ces réparations et les rentes de 4,6 % à compter du 1er avril 2024, alors que le barème antérieur remontait à 2008.
 
@@ -6695,7 +6655,7 @@ Outre ces deux effets de prix, il faut relever une hausse de 16 % du nombre de d
 
 Ces phénomènes conduiraient à une consommation du fonds de roulement du Fiva d’ici à la fin de 2024, lequel pourrait tomber à – 6,2 millions d’euros.
 
-● Pour 2025, le V de l’article 25 fixe à 465 millions d’euros la dotation de la branche AT-MP au Fiva, soit 31,7 % de plus que la LFSS 2024.
+- Pour 2025, le V de l’article 25 fixe à 465 millions d’euros la dotation de la branche AT-MP au Fiva, soit 31,7 % de plus que la LFSS 2024.
 
 D’après l’exposé des motifs, la croissance du volume des demandes devrait se poursuivre et les dépenses atteindraient 513 millions d’euros dont 442 millions d’euros au titre des indemnisations.
 
@@ -6783,7 +6743,7 @@ RÉSULTAT NET DU FCAATA DE 2013 À 2023
 
 Source : commission des affaires sociales d’après les rapports d’activité successifs du FCAATA.
 
-● Le II de l’article 33 fixe à 453 millions d’euros la dotation de la branche AT-MP du régime général au FCAATA pour 2025, soit une hausse de 27,6 % par rapport à l’année en cours.
+- Le II de l’article 33 fixe à 453 millions d’euros la dotation de la branche AT-MP du régime général au FCAATA pour 2025, soit une hausse de 27,6 % par rapport à l’année en cours.
 
 Les exercices 2024 et 2025 seraient marqués par une hausse des dépenses :
 
@@ -6825,7 +6785,7 @@ L’article 11 de l’ordonnance n° 96-51 du 24 janvier 1996 relative aux mesur
 
 Au cours de ses auditions, le rapporteur général a pu une nouvelle fois constater la prégnance de ces sous-déclarations ; il approuve donc le rehaussement à 1,6 milliard d’euros du transfert de compensation envisagé par le PLFSS.
 
-● Dans le but d’éclairer le législateur financier social dans la détermination du montant du versement forfaitaire entre les deux branches concernées, revu chaque année en application du premier alinéa de l’article L. 176-2 du même code, un rapport est remis tous les trois ans au Parlement et au Gouvernement par une commission indépendante, la première phrase du second alinéa du même article précisant qu’elle est « présidée par un magistrat à la Cour des comptes ».
+- Dans le but d’éclairer le législateur financier social dans la détermination du montant du versement forfaitaire entre les deux branches concernées, revu chaque année en application du premier alinéa de l’article L. 176-2 du même code, un rapport est remis tous les trois ans au Parlement et au Gouvernement par une commission indépendante, la première phrase du second alinéa du même article précisant qu’elle est « présidée par un magistrat à la Cour des comptes ».
 
 Le dernier rapport a été présenté en juillet 2024.
 
@@ -6846,9 +6806,7 @@ Note : la catégorie « pression de l’employeur » regroupe la rupture convent
 
 La commission insiste aussi sur les conséquences de la sous-déclaration :
 
-- « les assurés dont l’accident ou la pathologie n’est pas reconnue d’origine professionnelle, pris en charge par la branche maladie, ne peuvent
-
-(1) Aux termes de l’article 1er de l’arrêté du 14 mars 2011 et en plus de son président, la commission comprend :
+- « les assurés dont l’accident ou la pathologie n’est pas reconnue d’origine professionnelle, pris en charge par la branche maladie, ne peuvent (1) Aux termes de l’article 1er de l’arrêté du 14 mars 2011 et en plus de son président, la commission comprend :
 
 « 1° un médecin-conseil désigné par le directeur général de la Caisse nationale d’assurance maladie des travailleurs salariés ; 2° un représentant désigné par le directeur général de l’Agence nationale de santé publique ; 3° un représentant désigné par le directeur de l’Institut de recherches et de documentation en économie de la santé ; 4° un inspecteur du travail et un médecin inspecteur du travail désigné par le directeur général du travail au ministère chargé du travail ; 5° un représentant désigné par le directeur général de l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail ; 6° le directeur du groupement d’intérêt public Eurogip ou son représentant ; 7° deux praticiens désignés par les présidents de deux sociétés savantes ; 8° deux praticiens exerçant dans un service de pathologie professionnelle désignés par la présidente de la Société française de médecine du travail ». (2) I de l’article L. 4121-3-1 du code du travail, créé par le 4° de l’article 3 de la loi n° 2021-1018 du 2 août
 
@@ -6861,7 +6819,7 @@ bénéficier des conditions plus favorables d’indemnisation de la branche AT-M
 
 - sous certaines conditions, la reconnaissance des AT-MP se traduit par une hausse du taux de cotisation, or « ce signal-prix adressé à l’entreprise participe au renforcement de la prise en compte de l’importance de la prévention ».
 
-● Pour 2024, le reversement de la branche AT-MP à la branche maladie au titre de la sous-déclaration des AT-MP est fixé à 1,6 milliard d’euros.
+- Pour 2024, le reversement de la branche AT-MP à la branche maladie au titre de la sous-déclaration des AT-MP est fixé à 1,6 milliard d’euros.
 
 Ce montant connaît une hausse d’un tiers par rapport à celui de 1,2 milliard d’euros retenu pour les deux exercices précédents, mais il prolonge une tendance ininterrompue, avec une multiplication par 11,5 en valeur depuis 1997.
 
@@ -6895,11 +6853,11 @@ VI.  LES DOTATIONS AU TITRE DE LA PÉNIBILITÉ
 
 La branche AT-MP finance aussi deux compensations de la pénibilité.
 
-● L’article L. 351-1-4 du code de la sécurité sociale (1) dispose que l’âge d’ouverture des droits à la retraite (2) est abaissé à 60 ans pour les assurés dont l’incapacité permanente (3) est au moins égale à 20 % ou de deux ans, soit à soixante-deux ans, pour ceux dont elle est comprise entre 10 % et 19 % (4) et que la pension ainsi liquidée est calculée au taux plein même si la condition de durée d’assurance qui s’applique à lui n’est pas satisfaite.
+- L’article L. 351-1-4 du code de la sécurité sociale (1) dispose que l’âge d’ouverture des droits à la retraite (2) est abaissé à 60 ans pour les assurés dont l’incapacité permanente (3) est au moins égale à 20 % ou de deux ans, soit à soixante-deux ans, pour ceux dont elle est comprise entre 10 % et 19 % (4) et que la pension ainsi liquidée est calculée au taux plein même si la condition de durée d’assurance qui s’applique à lui n’est pas satisfaite.
 
 L’article L. 4163-1 du code du travail (5) prévoit qu’en cas d’exposition au-delà de certains seuils (6) à plusieurs facteurs de risques professionnels (7), des droits sont attribués aux salariés au titre du compte professionnel de prévention (C2P).
 
-● Il revient à la LFSS, aux termes des quatrième et cinquième alinéas de l’article L. 242-5 du code de la sécurité sociale concernant la branche AT-MP du régime général et à ceux de l’article L. 751-13-1 du code rural et de la pêche maritime concernant la même branche du régime des salariés agricoles, de fixer le montant couvrant les dépenses supplémentaires engendrées par les départs anticipés à la retraite et le C2P, à savoir :
+- Il revient à la LFSS, aux termes des quatrième et cinquième alinéas de l’article L. 242-5 du code de la sécurité sociale concernant la branche AT-MP du régime général et à ceux de l’article L. 751-13-1 du code rural et de la pêche maritime concernant la même branche du régime des salariés agricoles, de fixer le montant couvrant les dépenses supplémentaires engendrées par les départs anticipés à la retraite et le C2P, à savoir :
 
 - un surcroît direct de charge pour la branche AT-MP, du fait de l’utilisation des points du compte pour des formations continues en vue d’accéder à un emploi moins, voire non exposé aux facteurs de risques précités ou le financement d’un complément de rémunération et des cotisations et contributions sociales en cas de réduction de la durée de travail (8) ;
 
@@ -6912,7 +6870,7 @@ L’article L. 4163-1 du code du travail (5) prévoit qu’en cas d’exposition
 
 Ces dépenses ne compromettent pas l’équilibre de la branche AT-MP des deux régimes concernés, car leur montant est « pris en compte dans les éléments de calcul de la cotisation qui peuvent être modulés par secteur d’activité » : il s’agit en pratique d’une majoration commune à toutes les entreprises, dite M4 (2).
 
-● Le VIII de l’article 25 fixe à 220,7 millions d’euros la contribution de la branche AT-MP du régime général pour 2025 au titre des deux dispositifs supra, après 128,4 millions d’euros en 2023 puis 191,7 millions d’euros en 2024 :
+- Le VIII de l’article 25 fixe à 220,7 millions d’euros la contribution de la branche AT-MP du régime général pour 2025 au titre des deux dispositifs supra, après 128,4 millions d’euros en 2023 puis 191,7 millions d’euros en 2024 :
 
 - 116 millions d’euros concernant la retraite anticipée pour incapacité permanente, contre 95,7 millions d’euros en 2024 ;
 
@@ -6939,7 +6897,7 @@ Le déficit de la branche maternité, invalidité et décès (ou maladie) des r�
 
 Le périmètre de cette branche appelle plusieurs commentaires.
 
-● Premièrement, cette branche couvre quatre risques :
+- Premièrement, cette branche couvre quatre risques :
 
 - les coûts que peut engendrer le traitement des maladies, au profit de toute la population régulièrement établie en France, dans le cadre de la protection universelle maladie (Puma) instituée en 2016, et à celui des actifs pour la plupart des prestations en espèces ;
 
@@ -6951,7 +6909,7 @@ Le périmètre de cette branche appelle plusieurs commentaires.
 
 Ainsi que le souligne le rapport d’octobre 2024 à la commission des comptes de la sécurité sociale, « les comptes de la Caisse nationale de l’assurance maladie (Cnam) [sont présentés] sur le champ élargi des régimes de maladie servant des prestations de droit commun ; [ils donnent] ligne à ligne les dépenses relevant du droit commun et identifient les transferts d’équilibrage dits spécifiques représentant in fine le coût des dispositifs maladie dérogatoires » alors même que la Cnam et son réseau gèrent uniquement le régime général.
 
-● Deuxièmement, l’objectif propre à la branche diffère de l’objectif national de dépenses d’assurance maladie (Ondam), malgré un certain recoupement :
+- Deuxièmement, l’objectif propre à la branche diffère de l’objectif national de dépenses d’assurance maladie (Ondam), malgré un certain recoupement :
 
 - l’Ondam exclut certaines charges de la branche maladie, à savoir les indemnités journalières de maternité et de paternité ou les prestations d’invalidité, ainsi que les frais de gestion des caisses concernées ;
 
@@ -6976,9 +6934,7 @@ Pour le dernier exercice clos, les indemnités journalières pour la maternité 
 
 - d’une part, au fait que la hausse observée en 2021 et 2022 après que le congé de paternité a été allongé de 14 à 28 jours (2) a été compensée par la chute de 6,6 % des naissances entre l’année close et la précédente (3) ;
 
-- d’autre part, au transfert à la branche famille du coût des indemnités journalières servies aux mères après l’accouchement et aux parents après l’adoption, soit une baisse de 2,1 milliards d’euros, revenant à laisser à la branche maladie la
-
-(1) Rapport n° 292 de M. Yannick Neuder, rapporteur général, sur le projet de loi d’approbation des comptes de la sécurité sociale de l’année 2023, enregistré à la présidence de l’Assemblée nationale le 25 septembre 2024. (2) Article L. 1225-35 du code du travail, dans sa rédaction issue du 1° du I de l’article 73 de la loi de financement de la sécurité sociale pour 2021. (3) Le nombre de nouveau-nés était de 678 000 en 2023 contre 726 000 en 2022 (Insee, 16 janvier 2024).
+- d’autre part, au transfert à la branche famille du coût des indemnités journalières servies aux mères après l’accouchement et aux parents après l’adoption, soit une baisse de 2,1 milliards d’euros, revenant à laisser à la branche maladie la (1) Rapport n° 292 de M. Yannick Neuder, rapporteur général, sur le projet de loi d’approbation des comptes de la sécurité sociale de l’année 2023, enregistré à la présidence de l’Assemblée nationale le 25 septembre 2024. (2) Article L. 1225-35 du code du travail, dans sa rédaction issue du 1° du I de l’article 73 de la loi de financement de la sécurité sociale pour 2021. (3) Le nombre de nouveau-nés était de 678 000 en 2023 contre 726 000 en 2022 (Insee, 16 janvier 2024).
 
 <!-- p. 303 -->
 <!-- entete-page: — 303 — -->
@@ -7093,11 +7049,11 @@ De tous les objectifs de dépenses que la loi de financement comporte, l’Ondam
 
 L’Ondam est interbranches ; sa logique est plus économique que comptable.
 
-● D’abord, l’objectif excède le champ de la branche maladie, maternité, invalidité et décès (ou branche maladie – dont le propre objectif de dépenses est fixé par l’article 26 commenté supra) pour inclure des indemnités relevant de la branche accidents du travail et maladies professionnelles (AT-MP) et le financement des établissements sociaux et médico-sociaux (ESMS) par la branche autonomie.
+- D’abord, l’objectif excède le champ de la branche maladie, maternité, invalidité et décès (ou branche maladie – dont le propre objectif de dépenses est fixé par l’article 26 commenté supra) pour inclure des indemnités relevant de la branche accidents du travail et maladies professionnelles (AT-MP) et le financement des établissements sociaux et médico-sociaux (ESMS) par la branche autonomie.
 
-● Ensuite, l’Ondam ne reprend pas l’intégralité des postes de la branche maladie, puisqu’il exclut les indemnités journalières (IJ) de maternité et les prestations pour invalidité et décès, ainsi que les charges de gestion de la branche.
+- Ensuite, l’Ondam ne reprend pas l’intégralité des postes de la branche maladie, puisqu’il exclut les indemnités journalières (IJ) de maternité et les prestations pour invalidité et décès, ainsi que les charges de gestion de la branche.
 
-● Par ailleurs, l’Ondam est le seul à être décliné en sous-objectifs.
+- Par ailleurs, l’Ondam est le seul à être décliné en sous-objectifs.
 
 La loi organique prévoit premièrement que « la définition [de leurs] composantes [...] est d’initiative gouvernementale » (2), deuxièmement que « [leur] nombre [...] ne peut être inférieur à trois » (3) et troisièmement que des amendements peuvent modifier la ventilation des sommes entre les sous-objectifs, dans la mesure où « au sens de l’article 40 de la Constitution, la charge s’entend,
 
@@ -7120,7 +7076,7 @@ Ces sous-objectifs sont d’un volume hétérogène, les deux premiers pesant ch
 
 - celui des autres prises en charge, à savoir les dotations aux établissements accueillant des personnes faisant face à des difficultés spécifiques comme l’addition, les soins des Français vivant à l’étranger et les subventions à des opérateurs comme l’Agence nationale de santé publique (Santé publique France).
 
-● Enfin, l’Ondam n’est pas d’une nature strictement budgétaire.
+- Enfin, l’Ondam n’est pas d’une nature strictement budgétaire.
 
 D’une part, il ne comprend que des crédits indicatifs et constitue plus une norme qu’un plafond contraignant, car il s’agit de dépenses de guichet auxquelles ont droit soit les assurés directement, soit les établissements ou les professionnels leur apportant des prestations.
 
@@ -7303,7 +7259,7 @@ EFFET DES MESURES NOUVELLES SUR L’ONDAM POUR 2025
 
 Source : commission des affaires sociales d’après l’annexe 5 du projet de loi de financement de la sécurité sociale.
 
-● Le déficit passé de la Caisse nationale de retraites des agents des collectivités locales (CNRACL), à laquelle sont aussi affiliés les membres de la fonction publique hospitalière (FPH), comme son niveau prévisionnel pour l’année en cours et celles à venir (cf. supra le commentaire des articles 11 et 13) invitent l’autorité réglementaire à relever de 4 points le taux de la cotisation des employeurs pour ce régime obligatoire (Robss) servant des prestations de vieillesse distinctes de celles du régime général. Cela fait partie d’une des solutions envisagées dans un rapport inter-inspections publié à la faveur des « revues de dépenses » (1).
+- Le déficit passé de la Caisse nationale de retraites des agents des collectivités locales (CNRACL), à laquelle sont aussi affiliés les membres de la fonction publique hospitalière (FPH), comme son niveau prévisionnel pour l’année en cours et celles à venir (cf. supra le commentaire des articles 11 et 13) invitent l’autorité réglementaire à relever de 4 points le taux de la cotisation des employeurs pour ce régime obligatoire (Robss) servant des prestations de vieillesse distinctes de celles du régime général. Cela fait partie d’une des solutions envisagées dans un rapport inter-inspections publié à la faveur des « revues de dépenses » (1).
 
 Les conséquences pour les hôpitaux, d’un montant de 1,1 milliard d’euros, sont intégrées à l’Ondam pour 2025, mais elles consomment de fait 15,1 % de la hausse de l’objectif agrégé et 33,3 % de celle du sous-objectif des établissements de santé : le montant de ce dernier croîtrait de 3,3 milliards d’euros et atteindrait 108,8 milliards d’euros. Une fois retirées les cotisations à la CNRACL, le surcroît ne serait que de 2,3 milliards d’euros, soit un taux corrigé de 2,2 %.
 
@@ -7322,7 +7278,7 @@ Dans un communiqué publié en commun le 8 octobre 2023, la Fédération hospita
 
 Source : site internet de chacune des quatre fédérations signataires.
 
-● En ville, les dépenses supplémentaires de 1,7 milliard d’euros sont « liées à la revalorisation de la consultation à 30 euros [chez les généralistes] et plus globalement [aux] conséquences de la signature de la nouvelle convention médicale en juin 2024, [à] la poursuite de revalorisation pour les professions paramédicales et [au] financement des mesures contre la précarité menstruelle ».
+- En ville, les dépenses supplémentaires de 1,7 milliard d’euros sont « liées à la revalorisation de la consultation à 30 euros [chez les généralistes] et plus globalement [aux] conséquences de la signature de la nouvelle convention médicale en juin 2024, [à] la poursuite de revalorisation pour les professions paramédicales et [au] financement des mesures contre la précarité menstruelle ».
 
 Les principales économies font l’objet du commentaire des articles 15 à 17, 19 et 20 du projet de loi de financement (cf. supra).
 
@@ -7332,16 +7288,16 @@ DÉCOMPOSITION DE LA CROISSANCE DU SOUS-OBJECTIF DES SOINS DE VILLE
 
 Source : annexe 5 du projet de loi de financement de la sécurité sociale.
 
-● Les 0,7 milliard d’euros de charge nouvelle dans les établissements de santé sont justifiés par l’amélioration de l’attractivité des métiers, celle du maintien à domicile, la prise en charge des enfants et de la santé mentale et le renforcement de l’effort en faveur des soins critiques.
+- Les 0,7 milliard d’euros de charge nouvelle dans les établissements de santé sont justifiés par l’amélioration de l’attractivité des métiers, celle du maintien à domicile, la prise en charge des enfants et de la santé mentale et le renforcement de l’effort en faveur des soins critiques.
 
-● Concernant les établissements sociaux et médico-sociaux (ESMS), sont prévus 0,6 milliard d’euros pour rehausser le taux d’encadrement et faire face aux besoins des personnes les plus dépendantes, auxquels s’ajoutent 0,3 milliard d’euros pour la création de lits de résidents handicapés et 0,2 milliard d’euros de surcoût au titre de la fusion des sections, indépendamment des effets de périmètre brièvement évoqués supra et auxquels sont consacrés d’importants développements dans la troisième partie de l’annexe 7 du PLFSS, relative à la branche autonomie.
+- Concernant les établissements sociaux et médico-sociaux (ESMS), sont prévus 0,6 milliard d’euros pour rehausser le taux d’encadrement et faire face aux besoins des personnes les plus dépendantes, auxquels s’ajoutent 0,3 milliard d’euros pour la création de lits de résidents handicapés et 0,2 milliard d’euros de surcoût au titre de la fusion des sections, indépendamment des effets de périmètre brièvement évoqués supra et auxquels sont consacrés d’importants développements dans la troisième partie de l’annexe 7 du PLFSS, relative à la branche autonomie.
 
 <!-- p. 316 -->
 <!-- entete-page: — 316 — -->
 
-● Le rapporteur général s’étonne que le moindre investissement au titre du « Ségur de la santé » soit classé parmi les dépenses supplémentaires mais constate que ce contrecoup de 0,4 milliard d’euros permet au premier sous-total du tableau supra d’être celui indiqué par le Gouvernement.
+- Le rapporteur général s’étonne que le moindre investissement au titre du « Ségur de la santé » soit classé parmi les dépenses supplémentaires mais constate que ce contrecoup de 0,4 milliard d’euros permet au premier sous-total du tableau supra d’être celui indiqué par le Gouvernement.
 
-● Alors qu’aucune mesure ne figure dans le projet de loi de financement dans sa version déposée le 10 octobre 2024, le Gouvernement, par voie de presse puis à la faveur de déclaration devant les assemblées et malheureusement dans cet ordre, a indiqué réfléchir à des économies de 1,6 à 1,7 milliard d’euros :
+- Alors qu’aucune mesure ne figure dans le projet de loi de financement dans sa version déposée le 10 octobre 2024, le Gouvernement, par voie de presse puis à la faveur de déclaration devant les assemblées et malheureusement dans cet ordre, a indiqué réfléchir à des économies de 1,6 à 1,7 milliard d’euros :
 
 - en abaissant le plafond des indemnités journalières (IJ) pour les arrêts de travail de 1,8 fois à 1,4 fois le salaire minimum (Smic), lequel devrait par ailleurs augmenter de 2 % dès le 1er novembre 2024, soit un passage de 3 244,07 euros brut par mois (donc 1 622,03 euros pour une IJ de 50 % – cf. infra) à 2 523,16 euros brut par mois (donc 1 261,58 pour une IJ), baissant l’Ondam de 0,6 milliard d’euros ;
 
@@ -7531,7 +7487,7 @@ I.  UNE FORTE HAUSSE DES DÉPENSES EN 2024, QUI S’EXPLIQUE
 
 PRINCIPALEMENT PAR LA REVALORISATION DES PENSIONS
 
-● Le solde de la branche vieillesse des régimes obligatoires de base de la sécurité sociale a connu une amélioration sensible pour l’année 2023. Le déficit des seuls régimes de base, hors Fonds de solidarité vieillesse (FSV), s’est établi à 1,9 milliard d’euros, soit une amélioration de 2 milliards d’euros par rapport à l’année précédente.
+- Le solde de la branche vieillesse des régimes obligatoires de base de la sécurité sociale a connu une amélioration sensible pour l’année 2023. Le déficit des seuls régimes de base, hors Fonds de solidarité vieillesse (FSV), s’est établi à 1,9 milliard d’euros, soit une amélioration de 2 milliards d’euros par rapport à l’année précédente.
 
 L’année 2024 marque toutefois le point de départ d’un nouvel accroissement des déficits puisque ceux-ci s’établiraient, sur le même champ à
 
@@ -7559,7 +7515,7 @@ La répartition de ces effets entre les différents régimes varie, en fonction 
 
 Les régimes spéciaux connaissent quant à eux une progression plus modérée des prestations légales, de l’ordre de 4,4 % avec d’importantes disparités. L’évolution du montant des prestations légales varie de – 0,6 % pour le régime des mines (lié aux décès des pensionnés au sein de ce régime) à + 5,9 % pour les assurés à la Caisse nationale des industries électriques et gazières (Cnieg) et pour ceux de la Banque de France.
 
-● Contrairement à 2023, l’augmentation des dépenses ne serait pas compensée par la hausse des recettes bien que celles-ci s’accroîtraient davantage qu’en 2023 (+ 5,3 % par rapport à + 4,9 %). En valeur absolue, l’écart entre la hausse des dépenses (+ 18,6 milliards d’euros) et celle des recettes (+ 14,4 milliards d’euros) serait donc d’un peu plus de 4 milliards d’euros. Autrement dit, une hausse limitée d’environ 0,57 point du taux de la cotisation déplafonnée aurait permis d’équilibrer le système en 2024 (1).
+- Contrairement à 2023, l’augmentation des dépenses ne serait pas compensée par la hausse des recettes bien que celles-ci s’accroîtraient davantage qu’en 2023 (+ 5,3 % par rapport à + 4,9 %). En valeur absolue, l’écart entre la hausse des dépenses (+ 18,6 milliards d’euros) et celle des recettes (+ 14,4 milliards d’euros) serait donc d’un peu plus de 4 milliards d’euros. Autrement dit, une hausse limitée d’environ 0,57 point du taux de la cotisation déplafonnée aurait permis d’équilibrer le système en 2024 (1).
 
 (1) Selon la Caisse nationale d’assurance vieillesse, une hausse d’un point de cotisation déplafonnée entraîne une augmentation des recettes de 7,4 milliards d’euros, tandis qu’une hausse d’un point de cotisation plafonnée génère 6,2 milliards d’euros supplémentaires.
 
@@ -7587,7 +7543,7 @@ FRÉINÉE ET DES MESURES EN RECETTES QUI AMÉLIORENT LE SOLDE
 
 A.  DES DÉPENSES LIÉES PRINCIPALEMENT À LA FORTE REVALORISATION DES PRESTATIONS LÉGALES
 
-● Les dépenses s’établiraient, en 2025, selon le présent article, à 300,2 milliards d’euros, en hausse de 6,5 milliards d’euros par rapport à 2024, correspondant à une augmentation de 6,5 %. Ces montants marquent un net infléchissement des dépenses par rapport aux années 2022 à 2024 :
+- Les dépenses s’établiraient, en 2025, selon le présent article, à 300,2 milliards d’euros, en hausse de 6,5 milliards d’euros par rapport à 2024, correspondant à une augmentation de 6,5 %. Ces montants marquent un net infléchissement des dépenses par rapport aux années 2022 à 2024 :
 
 (1) Au titre de la réduction dégressive sur les bas salaires prévue à l’article L. 241-13 du code de la sécurité sociale.
 
@@ -7608,7 +7564,7 @@ DE LA BRANCHE VIEILLESSE DES ROBSS
 
 Source : annexe B du projet de loi de financement de la sécurité sociale pour 2023 et annexe A du projet de loi de financement de la sécurité sociale pour 2025.
 
-● Ce coup de frein s’explique essentiellement par la mesure prévue à l’article 23 du présent projet de loi, lequel organise le décalage de la date de revalorisation des pensions du 1er janvier au 1er juillet. Comme cela est précisé au commentaire dudit article 23, cette mesure contribue à freiner les dépenses via un double effet :
+- Ce coup de frein s’explique essentiellement par la mesure prévue à l’article 23 du présent projet de loi, lequel organise le décalage de la date de revalorisation des pensions du 1er janvier au 1er juillet. Comme cela est précisé au commentaire dudit article 23, cette mesure contribue à freiner les dépenses via un double effet :
 
 - un effet volume lié au fait que les pensions ne seront revalorisées, par rapport à leur niveau de 2024, que pour six mois dans l’année ;
 
@@ -7618,7 +7574,7 @@ B.  UN LÉGER REDRESSEMENT DES DÉFICITS EN 2025 QUI NE RÈGLE PAS
 
 LA SITUATION À LONG TERME
 
-● L’augmentation des dépenses pour 2025 serait donc inférieure au rythme d’accroissement des recettes. Cet écart dans la progression entraîne une réduction du déficit de près de 3 milliards d’euros par rapport à 2024 (pour un solde de – 3,1 milliards d’euros).
+- L’augmentation des dépenses pour 2025 serait donc inférieure au rythme d’accroissement des recettes. Cet écart dans la progression entraîne une réduction du déficit de près de 3 milliards d’euros par rapport à 2024 (pour un solde de – 3,1 milliards d’euros).
 
 La rapporteure pour la branche vieillesse ne peut naturellement que constater que l’effort considérable et indifférencié demandé aux retraités à travers le décalage de la revalorisation des pensions ne permet pas de combler le déficit de la branche, malgré un effet anticipé de 3 milliards d’euros de moindres dépenses. La situation est ainsi particulièrement préoccupante puisque le déficit de la branche vieillesse repartirait à la hausse en 2028, date à laquelle il pourrait atteindre 6,1 milliards d’euros.
 
@@ -7711,11 +7667,11 @@ En 2024, cet excédent poursuivrait sa diminution pour s’établir à 0,3 milli
 
 Les dépenses de la branche famille en 2024 s’établiraient à 57,9 milliards d’euros, soit une progression de 3,9 % par rapport à 2023.
 
-● Cette hausse tiendrait d’abord à l’augmentation des prestations légales nettes à hauteur de 1,1 milliard d’euros (+ 3,5 %), en raison de leur revalorisation à hauteur de 4,6 % au 1er avril 2024 sous l’effet, différé d’un an environ, de la forte inflation constatée en 2023. Cette progression du montant des prestations familiales est néanmoins en partie freinée par la dynamique constatée en volume, suite à la baisse de la natalité subie en 2023, qui se diffuse progressivement à l’ensemble des prestations familiales.
+- Cette hausse tiendrait d’abord à l’augmentation des prestations légales nettes à hauteur de 1,1 milliard d’euros (+ 3,5 %), en raison de leur revalorisation à hauteur de 4,6 % au 1er avril 2024 sous l’effet, différé d’un an environ, de la forte inflation constatée en 2023. Cette progression du montant des prestations familiales est néanmoins en partie freinée par la dynamique constatée en volume, suite à la baisse de la natalité subie en 2023, qui se diffuse progressivement à l’ensemble des prestations familiales.
 
-● Les prestations extralégales nettes progresseraient également en 2024 de 8 %, soit 522 millions d’euros, principalement sous l’effet de la montée en charge des investissements en faveur du service public de la petite enfance.
+- Les prestations extralégales nettes progresseraient également en 2024 de 8 %, soit 522 millions d’euros, principalement sous l’effet de la montée en charge des investissements en faveur du service public de la petite enfance.
 
-● Les transferts à la charge de la Cnaf connaîtraient, en 2024, une augmentation de l’ordre de 412 millions d’euros (+ 3,1 %), en raison de la majoration des pensions de retraite pour enfants (+ 6,1 %).
+- Les transferts à la charge de la Cnaf connaîtraient, en 2024, une augmentation de l’ordre de 412 millions d’euros (+ 3,1 %), en raison de la majoration des pensions de retraite pour enfants (+ 6,1 %).
 
 \2.  Les recettes de la branche famille en 2024
 
@@ -7726,11 +7682,11 @@ Les recettes de la branche famille s’établiraient à 58,2 milliards d’euros
 
 - la croissance des cotisations des salariés à hauteur de 1,3 milliard d’euros supplémentaires (+ 3,9 %) ; portées par la progression de la masse salariale du secteur privé (+ 3,2 %) et par la faible augmentation des allégements généraux ;
 
-# – la progression des recettes de contribution sociale généralisée (CSG), pour 500 millions d’euros (+ 3,6 %) ;
+- la progression des recettes de contribution sociale généralisée (CSG), pour 500 millions d’euros (+ 3,6 %) ;
 
 - la diminution des recettes fiscales affectées à la branche, de l’ordre de 100 millions d’euros (– 1,7 %), en raison d’une baisse de la quote-part de taxe sur les salaires attribuée à la Caisse nationale des allocations familiales, au bénéfice de la Caisse nationale de solidarité pour l’autonomie, et d’une forte baisse de la taxe sur les véhicules de société (– 27,2 %) ;
 
-# – des charges liées au non-recouvrement pour 194 millions d’euros.
+- des charges liées au non-recouvrement pour 194 millions d’euros.
 
 B.  EN 2025, LE SOLDE DE LA BRANCHE FAMILLE SERA LÉGÈREMENT
 
@@ -7742,11 +7698,11 @@ En 2025, le solde de la branche famille devrait s’établir à – 0,1 milliard
 
 En 2025, les dépenses de la branche famille s’élèveraient à 59,73 milliards d’euros, soit une hausse de 1,8 milliard d’euros (+ 3,1 %) par rapport à 2024.
 
-● Les prestations légales nettes progresseraient de 844 millions d’euros sous l’effet de leur revalorisation annuelle au 1er avril 2025 de l’ordre de + 1,9 %. La linéarisation du complément de libre choix du mode de garde (CMG) prévue pour la fin de l’année 2025, dont le coût s’élèverait à 250 millions d’euros, serait neutralisée par l’effet volume résultant de la baisse des naissances constatée en 2023 et 2024.
+- Les prestations légales nettes progresseraient de 844 millions d’euros sous l’effet de leur revalorisation annuelle au 1er avril 2025 de l’ordre de + 1,9 %. La linéarisation du complément de libre choix du mode de garde (CMG) prévue pour la fin de l’année 2025, dont le coût s’élèverait à 250 millions d’euros, serait neutralisée par l’effet volume résultant de la baisse des naissances constatée en 2023 et 2024.
 
-● Les dépenses de prestations extralégales poursuivraient leur forte croissance à hauteur de 700 millions d’euros supplémentaires (+ 9,9 %), en lien avec la montée en charge du service public de la petite enfance.
+- Les dépenses de prestations extralégales poursuivraient leur forte croissance à hauteur de 700 millions d’euros supplémentaires (+ 9,9 %), en lien avec la montée en charge du service public de la petite enfance.
 
-● Enfin, les transferts à la charge de la Caisse nationale des allocations familiales augmenteraient de 240 millions d’euros en 2025 (+ 1,7 %), sous l’effet principalement de la progression des prises en charge des indemnités journalières au titre des congés maternité et paternité, soutenue par la croissance prévisionnelle des salaires et par un léger rebond attendu des naissances.
+- Enfin, les transferts à la charge de la Caisse nationale des allocations familiales augmenteraient de 240 millions d’euros en 2025 (+ 1,7 %), sous l’effet principalement de la progression des prises en charge des indemnités journalières au titre des congés maternité et paternité, soutenue par la croissance prévisionnelle des salaires et par un léger rebond attendu des naissances.
 
 <!-- p. 332 -->
 <!-- entete-page: — 332 — -->
@@ -7818,7 +7774,7 @@ En 2024, la branche autonomie devrait retrouver un excédent de l’ordre de 930
 
 En 2024, les dépenses de la branche autonomie s’établiraient à 40 milliards d’euros, en progression de 2,4 milliards d’euros (+ 6,4 %).
 
-● Les dépenses de prestations sociales augmenteraient de 1,5 milliard d’euros (+ 4,8 %) en 2024 par rapport à 2023, en raison :
+- Les dépenses de prestations sociales augmenteraient de 1,5 milliard d’euros (+ 4,8 %) en 2024 par rapport à 2023, en raison :
 
 - du dynamisme des dépenses financées par l’objectif global de dépenses (OGD) en faveur des personnes âgées et des personnes handicapées (+ 4,6 %), qui représenteraient 31,3 milliards d’euros en 2024, sous l’effet des mesures visant à poursuivre le virage domiciliaire, à améliorer le taux d’encadrement dans les établissements d’hébergement pour personnes âgées dépendantes (Ehpad), à créer de nouvelles places en établissement et des solutions supplémentaires pour les personnes handicapées, et à financer les revalorisations salariales dans le secteur médico-social ;
 
@@ -7827,7 +7783,7 @@ En 2024, les dépenses de la branche autonomie s’établiraient à 40 milliards
 <!-- p. 335 -->
 <!-- entete-page: — 335 — -->
 
-● Les dépenses de transferts aux départements seraient également très dynamiques, en hausse de 0,9 milliard d’euros (+ 15,9 %), dont 332 millions d’euros supplémentaires au titre de l’allocation personnalisée d’autonomie (APA) et 100 millions d’euros supplémentaires alloués au financement des services à domicile.
+- Les dépenses de transferts aux départements seraient également très dynamiques, en hausse de 0,9 milliard d’euros (+ 15,9 %), dont 332 millions d’euros supplémentaires au titre de l’allocation personnalisée d’autonomie (APA) et 100 millions d’euros supplémentaires alloués au financement des services à domicile.
 
 \2.  Les recettes de la branche autonomie en 2024
 
@@ -7843,7 +7799,7 @@ AUTONOMIE RESTERAIT LÉGÈREMENT EXCÉDENTAIRE
 
 En 2025, la branche autonomie demeurerait excédentaire, avec un solde positif qui s’établirait à 0,2 milliard d’euros, sous l’effet d’un fort ralentissement des recettes (+ 2,1 %), et d’un dynamisme encore relativement soutenu des dépenses (+ 4 %).
 
-● Avant mesures nouvelles prévues par le présent projet de loi de financement de la sécurité sociale, les dépenses de la CNSA devraient progresser à hauteur de 1,6 milliard d’euros supplémentaires (+ 4 %) par rapport à 2024, et s’élèveraient à 41,6 milliards d’euros. Parmi les facteurs de cette augmentation, on retrouve :
+- Avant mesures nouvelles prévues par le présent projet de loi de financement de la sécurité sociale, les dépenses de la CNSA devraient progresser à hauteur de 1,6 milliard d’euros supplémentaires (+ 4 %) par rapport à 2024, et s’élèveraient à 41,6 milliards d’euros. Parmi les facteurs de cette augmentation, on retrouve :
 
 - la progression des dépenses de l’OGD, pour 1,1 milliard d’euros (+ 3,5 %) ;
 
@@ -7851,7 +7807,7 @@ En 2025, la branche autonomie demeurerait excédentaire, avec un solde positif q
 
 - la croissance des dépenses de transferts aux départements, pour près de 400 millions d’euros (+ 6,8 %).
 
-● Les recettes de la branche autonomie devraient connaître une augmentation de 841 millions d’euros (+ 2,1 %) en 2025, pour s’établir à 41,8 milliards d’euros, du fait d’un moindre dynamisme de la CSG sur les revenus d’activité et de la CSA.
+- Les recettes de la branche autonomie devraient connaître une augmentation de 841 millions d’euros (+ 2,1 %) en 2025, pour s’établir à 41,8 milliards d’euros, du fait d’un moindre dynamisme de la CSG sur les revenus d’activité et de la CSA.
 
 (1) Loi n° 2020-992 du 7 août 2020 relative à la dette sociale et à l’autonomie.
 
@@ -7912,7 +7868,7 @@ L’article 32 fixe les charges prévisionnelles des organismes concourant au fi
 
 I.  UN SOLDE EN EXCÉDENT POUR LA TROISIÈME ANNÉE CONSÉCUTIVE
 
-● Entre 2021 et 2022, le solde du Fonds de solidarité vieillesse (FSV) s’est amélioré de 2,8 milliards d’euros pour redevenir excédentaire à 1,3 milliard d’euros. La légère dégradation survenue en 2023 (1,1 milliard d’euros) se poursuivrait en 2024.
+- Entre 2021 et 2022, le solde du Fonds de solidarité vieillesse (FSV) s’est amélioré de 2,8 milliards d’euros pour redevenir excédentaire à 1,3 milliard d’euros. La légère dégradation survenue en 2023 (1,1 milliard d’euros) se poursuivrait en 2024.
 
 <!-- tableau id=p337-t301 pages=337 unite="(en milliards d’euros)" -->
 EXÉCUTION ET PRÉVISIONS DE SOLDE DU FONDS DE SOLIDARITÉ VIEILLESSE
@@ -7928,9 +7884,7 @@ Si aucune mesure de la loi de financement de la sécurité sociale pour 2023 ne 
 
 - l’article 18 de la loi a relevé, à compter du 1er septembre 2023, le seuil de récupération sur succession de l’allocation de solidarité aux personnes âgées (ASPA) de 39 000 à 100 000 euros en droit commun tout en maintenant le seuil à 150 000 euros applicable jusqu’au 31 décembre 2029 dans les départements et régions d’outre-mer et à Saint-Barthélemy et Saint-Martin. Jusqu’à présent, ces recouvrements atténuent la charge du FSV. La rapporteure saisit l’occasion que lui donne cet article pour réitérer son opposition au principe même de la récupération sur succession de l’ASPA. Ce dispositif, qui s’applique à certaines aides sociales versées par les départements (aide sociale à l’hébergement, allocation de placement familial ou aide ménagère au titre de l’aide sociale), est une singularité qui n’a pas d’égal pour les autres minima sociaux ;
 
-- le 1°de l’article 3 du décret du 10 août 2023 portant application de certaines mesures de la réforme fixe à neuf mois la condition de résidence ouvrant
-
-(1) Loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023.
+- le 1°de l’article 3 du décret du 10 août 2023 portant application de certaines mesures de la réforme fixe à neuf mois la condition de résidence ouvrant (1) Loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023.
 
 <!-- p. 338 -->
 <!-- entete-page: — 338 — -->
@@ -7953,9 +7907,7 @@ En application de l’article L. 135-2 du code de la sécurité sociale, le FSV 
 
 Source : Fonds de solidarité vieillesse.
 
-● En 2024, du fait du retournement de tendance marqué par une reprise de la progression du nombre des chômeurs à la charge du FSV, les dépenses du Fonds progresseraient plus fortement que ses recettes (+ 6,3 % pour les charges et + 3,9 % pour les produits). Le fonds consoliderait toutefois son excédent pour la troisième année consécutive, mais à un niveau plus faible qu’en 2023 (700 millions d’euros prévus contre 1,1 milliard d’euros en 2023). Bien que sensiblement dégradé de
-
-(1) Décret n° 2023-752 du 10 août 2023 relatif à la revalorisation des minima de pension, à la pension d’orphelin, à l’allocation de solidarité aux personnes âgées et à l’assurance vieillesse des aidants.
+- En 2024, du fait du retournement de tendance marqué par une reprise de la progression du nombre des chômeurs à la charge du FSV, les dépenses du Fonds progresseraient plus fortement que ses recettes (+ 6,3 % pour les charges et + 3,9 % pour les produits). Le fonds consoliderait toutefois son excédent pour la troisième année consécutive, mais à un niveau plus faible qu’en 2023 (700 millions d’euros prévus contre 1,1 milliard d’euros en 2023). Bien que sensiblement dégradé de (1) Décret n° 2023-752 du 10 août 2023 relatif à la revalorisation des minima de pension, à la pension d’orphelin, à l’allocation de solidarité aux personnes âgées et à l’assurance vieillesse des aidants.
 
 <!-- p. 339 -->
 <!-- entete-page: — 339 — -->
@@ -7984,7 +7936,7 @@ II.  EN 2025, DÉPENSES ET PRODUITS DEVRAIENT CROÎTRE À UN RYTHME
 
 SIMILAIRE
 
-● En 2025, le rythme de hausse des dépenses ralentirait à 3,3 %.
+- En 2025, le rythme de hausse des dépenses ralentirait à 3,3 %.
 
 Les dépenses relatives à la prise en charge des cotisations des chômeurs des régimes de base connaîtraient une croissance limitée (1,5 %) contribuant à hauteur de 0,9 point à la croissance attendue des dépenses. Ce phénomène résulte de la combinaison de deux facteurs aux effets inverses :
 
@@ -8003,7 +7955,7 @@ S’agissant des charges au titre du minimum vieillesse, celles-ci progresseraie
 
 - de la hausse en volume, donc essentiellement des effectifs, de 4,4 %.
 
-● Les produits ralentiraient en 2025 sous l’effet de la normalisation de l’inflation. Leur hausse serait de 3,1 %.
+- Les produits ralentiraient en 2025 sous l’effet de la normalisation de l’inflation. Leur hausse serait de 3,1 %.
 
 Dans le détail, le rendement de la CSG sur les revenus du capital augmenterait de 3,6 % sous l’effet d’un regain de CSG sur les revenus du patrimoine après deux années de baisse (+ 3,6 %). La CSG sur les revenus de remplacement bénéficierait d’un effet d’assiette moindre qu’en 2024 en cas d’adoption du décalage de la date de revalorisation des pensions de retraite : d’une part le total du montant des pensions versé en 2025 ne comprendra que six mois de revalorisation et, d’autre part, la revalorisation escomptée en juillet 2025 devrait être vraisemblablement moins élevée que celle qui résulterait d’une revalorisation dès janvier 2025 (compte tenu de la normalisation de l’inflation).
 
@@ -8038,7 +7990,7 @@ ET PRODUITS NETS
 
 Source : rapport à la Commission des comptes de la sécurité sociale, octobre 2024.
 
-● Au total, l’annexe A du projet de loi de financement anticipe un solde excédentaire de 800 millions d’euros pour 2025.
+- Au total, l’annexe A du projet de loi de financement anticipe un solde excédentaire de 800 millions d’euros pour 2025.
 
 La rapporteure constate que cette situation excédentaire contraste avec la dégradation du solde de la branche vieillesse de l’ensemble des régimes obligatoires de base de la sécurité sociale. Les dispositions de l’article 8 du présent projet de loi de financement qui crée la possibilité pour les ministres chargés de la sécurité sociale et des comptes publics d’affecter tout ou partie des excédents du FSV à la Caisse nationale d’assurance vieillesse participe d’une logique de transfert au sein de la branche vieillesse, l’essentiel des dépenses du FSV concernant des assurés du régime général. Elle a certes un intérêt en matière de trésorerie mais elle ne résout pas la crise de financement du système de retraites, largement évoquée par la rapporteure dans le commentaire de l’article 29 relatif aux objectifs de dépenses de la branche vieillesse.
 
@@ -8055,9 +8007,7 @@ LES RAPPORTEURS
 
 (Par ordre chronologique)
 
-➢ Table ronde avec des représentants des gestionnaires d’établissements médico-
-
-sociaux :
+- Table ronde avec des représentants des gestionnaires d’établissements médico- sociaux :
 
 − Fédération hospitalière de France (FHF) * − M. Marc Bourquin, conseiller en stratégie et responsable de l’articulation et de la coordination Parcours, proximité, autonomie et territoire, et Mme Sandrine Courtois, responsable du pôle Autonomie-parcours
 
@@ -8071,20 +8021,18 @@ sociaux :
 
 − Fédération nationale avenir et qualité de vie des personnes âgées (Fnaqpa) * − Mme Clémence Lacour, responsable des relations institutionnelles
 
-➢ Table ronde avec des grands groupes privés d’établissements d’hébergement
-
-pour personnes âgées dépendantes
+- Table ronde avec des grands groupes privés d’établissements d’hébergement pour personnes âgées dépendantes
 
 − Clariane * − M. Nicolas Mérigot, directeur général France, et M. Hervé de Trogoff, directeur des affaires publiques et de la règlementation France
 
 − DomusVi * − M. Sylvain Rabuel, président, et M. Ludovic Boursin, directeur des affaires publiques France
 
-# ➢ Syndicat national des infirmières et infirmiers libéraux (SNIIL) * – M. John Pinte, président, et M. Thomas Gonzalez, Marengo Conseil
+- Syndicat national des infirmières et infirmiers libéraux (SNIIL) * – M. John Pinte, président, et M. Thomas Gonzalez, Marengo Conseil
 
 <!-- p. 344 -->
 <!-- entete-page: — 344 — -->
 
-➢ Table ronde avec les fédérations d’aide à domicile :
+- Table ronde avec les fédérations d’aide à domicile :
 
 − Adédom − M. Hugues Vidor, directeur général
 
@@ -8098,7 +8046,7 @@ pour personnes âgées dépendantes
 
 − Fédération du service aux particuliers (Fesp) * − Mme Catherine Lopez, directrice générale
 
-➢ Table ronde avec les associations agissant dans le domaine du handicap :
+- Table ronde avec les associations agissant dans le domaine du handicap :
 
 − Accompagner la réalisation des projets d’études de jeunes élèves et étudiants handicapés (Arpejeh) * − Mme Servane Chauvel, déléguée générale, et M. Jérémy Arnault, chargé de mentorat – référent Ingénierie et formation
 
@@ -8110,18 +8058,16 @@ pour personnes âgées dépendantes
 
 − Fédération nationale des associations au service des élèves présentant une situation de handicap (FNASEPH) − Mme Marie-Christine Philbert, secrétaire, et M. Arnaud Vella, chargé de mission
 
-➢ M. Victor Castanet, journaliste indépendant, auteur des livres-enquêtes Les
+- M. Victor Castanet, journaliste indépendant, auteur des livres-enquêtes Les
 
 Fossoyeurs et Les Ogres
 
-# ➢ Conseil d’orientation des politiques de la jeunesse – M. Antoine Dulin,
-
-vice-président, président de la commission de l’insertion des jeunes, et Mme Naouel Amar et Mme  Camille Gaume, secrétariat général
+- Conseil d’orientation des politiques de la jeunesse – M. Antoine Dulin, vice-président, président de la commission de l’insertion des jeunes, et Mme Naouel Amar et Mme Camille Gaume, secrétariat général
 
 <!-- p. 345 -->
 <!-- entete-page: — 345 — -->
 
-➢ Table ronde avec des grandes entreprises de crèches :
+- Table ronde avec des grandes entreprises de crèches :
 
 - Babilou * M. Vincent Bulan, directeur général
 
@@ -8129,7 +8075,7 @@ vice-président, président de la commission de l’insertion des jeunes, et Mme
 
 - La Maison Bleue – Mme Claire Laot, directrice générale
 
-➢ Table ronde avec les associations familiales :
+- Table ronde avec les associations familiales :
 
 - Familles de France – M. Charly Hée, président national, et Mme Jacqueline Delannoy, trésorière
 
@@ -8137,9 +8083,9 @@ vice-président, président de la commission de l’insertion des jeunes, et Mme
 
 - Fédération syndicale des familles monoparentales – Mme Josette Elombo, présidente
 
-# – Parents et féministes * – Mme Elsa Foucraut, membre du bureau
+- Parents et féministes * – Mme Elsa Foucraut, membre du bureau
 
-➢ Table ronde avec les organisations syndicales :
+- Table ronde avec les organisations syndicales :
 
 - Confédération française démocratique du travail (CFDT) – Mme Jocelyne Cabanal, secrétaire nationale, responsable de la politique de financement de la protection sociale, M. Alain Galopin, responsable du service protection sociale, et M. Xavier Becker, secrétaire confédéral
 
@@ -8151,90 +8097,76 @@ vice-président, président de la commission de l’insertion des jeunes, et Mme
 
 - Confédération française des travailleurs chrétiens (CFTC) – M. Léonard Guillemot, chef de file Assurance maladie et financement de la protection sociale, et Mme Laura Collay, conseillère technique
 
-# ➢ Institut national de recherche et de sécurité pour la prévention des accidents
-
-du travail et des maladies professionnelles (INRS) – M. Stéphane Pimbert, directeur général, et Mme Séverine Brunet, directrice des applications
+- Institut national de recherche et de sécurité pour la prévention des accidents du travail et des maladies professionnelles (INRS) – M. Stéphane Pimbert, directeur général, et Mme Séverine Brunet, directrice des applications
 
 <!-- p. 346 -->
 <!-- entete-page: — 346 — -->
 
-# ➢ Commission des accidents du travail et des maladies professionnelles de la
+- Commission des accidents du travail et des maladies professionnelles de la
 
 Caisse nationale de l’assurance maladie (Cnam) – Mme Anne Thiebeauld, directrice des risques professionnels à la Cnam, et M. Laurent Bailly, adjoint de la directrice des risques professionnels
 
-# ➢ Fédération nationale de la mutualité française (FNMF) * – M. Éric Chenut,
+- Fédération nationale de la mutualité française (FNMF) * – M. Éric Chenut, président, Mme Séverine Salgado, directrice générale, et Mme Mary Plancq, responsable Affaires publiques, direction des relations extérieures et de la communication
 
-président, Mme Séverine Salgado, directrice générale, et Mme Mary Plancq, responsable Affaires publiques, direction des relations extérieures et de la communication
+- Les Entreprises du médicament (Leem) * – Mme Laurence Peyraut, directrice générale, M. Laurent Gainza, directeur des affaires publiques, Mme Marianne Bardant, directrice des affaires juridiques et conformité, et M. Matthieu Boudon, responsable Financement & régulation
 
-# ➢ Les Entreprises du médicament (Leem) * – Mme Laurence Peyraut,
-
-directrice générale, M. Laurent Gainza, directeur des affaires publiques, Mme Marianne Bardant, directrice des affaires juridiques et conformité, et M. Matthieu Boudon, responsable Financement & régulation
-
-# ➢ Union nationale des associations familiales (Unaf) – Mme Marie-Andrée
+- Union nationale des associations familiales (Unaf) – Mme Marie-Andrée
 
 Blanc, présidente, Mme Guillemette Leneveu, directrice générale, M. Jean-Philippe Vallat, directeur des politiques et actions familiales et des études, et Mme Claire Ménard, chargée des relations parlementaires
 
-# ➢ Caisse nationale d’assurance vieillesse (Cnav) – M. Renaud Villard,
+- Caisse nationale d’assurance vieillesse (Cnav) – M. Renaud Villard, directeur général, et Mme Valérie Albouy, directrice Statistiques, prospective et recherche
 
-directeur général, et Mme Valérie Albouy, directrice Statistiques, prospective et recherche
-
-# ➢ Conseil d’orientation des retraites (COR) – M. Gilbert Cette, président, et
+- Conseil d’orientation des retraites (COR) – M. Gilbert Cette, président, et
 
 M. Emmanuel Bretin, secrétaire général
 
-# ➢ Fonds de solidarité vieillesse (FSV) – M. Frédéric Favié, président
+- Fonds de solidarité vieillesse (FSV) – M. Frédéric Favié, président
 
-# ➢ Fonds de réserve pour les retraites (FRR) – Mme Sandrine Lémery,
+- Fonds de réserve pour les retraites (FRR) – Mme Sandrine Lémery, présidente du conseil de surveillance et M. Adrien Perret et Mme Salwa Boussoukaya-Nasr, membres du directoire
 
-présidente du conseil de surveillance et M. Adrien Perret et Mme Salwa Boussoukaya-Nasr, membres du directoire
+- Caisse nationale de l’assurance maladie (Cnam) – M. Thomas Fatôme, directeur général, Mme Marguerite Cazeneuve, directrice déléguée à la gestion et à l’organisation des soins, Mme Veronika Levendof, chargée des relations avec le Parlement, et M. Damien Vergé, directeur de la stratégie, des études et des statistiques
 
-# ➢ Caisse nationale de l’assurance maladie (Cnam) – M. Thomas Fatôme,
+- Urssaf Caisse nationale – M. Damien Ientile, directeur général, M. Emmanuel Dellacherie, directeur de la réglementation, du recouvrement et du contrôle, et M. Emmanuel Laurent, directeur de la direction centrale Trésorerie banque financement et investissement
 
-directeur général, Mme Marguerite Cazeneuve, directrice déléguée à la gestion et à l’organisation des soins, Mme Veronika Levendof, chargée des relations avec le Parlement, et M. Damien Vergé, directeur de la stratégie, des études et des statistiques
-
-➢ Urssaf Caisse nationale – M. Damien Ientile, directeur général, M. Emmanuel Dellacherie, directeur de la réglementation, du recouvrement et du contrôle, et M. Emmanuel Laurent, directeur de la direction centrale Trésorerie banque financement et investissement
-
-# ➢ Générique même médicament (Gemme) * – M. Jean-Louis Anspach, président, et M. Sébastien Trinquard, directeur général
+- Générique même médicament (Gemme) * – M. Jean-Louis Anspach, président, et M. Sébastien Trinquard, directeur général
 
 <!-- p. 347 -->
 <!-- entete-page: — 347 — -->
 
-➢ Syndicat national de l’industrie des technologies médicales (Snitem) * – M. Pierre-Frederic Degon, vice-président du groupe Affaires publiques (société Abbott), Mme Nejma Saidani, vice-présidente du groupe Affaires publiques (société Boston Scientific), M. François-Régis Moulines, directeur des affaires gouvernementales, et M. Ritchcard Bervin, chargé des affaires publiques
+- Syndicat national de l’industrie des technologies médicales (Snitem) * – M. Pierre-Frederic Degon, vice-président du groupe Affaires publiques (société Abbott), Mme Nejma Saidani, vice-présidente du groupe Affaires publiques (société Boston Scientific), M. François-Régis Moulines, directeur des affaires gouvernementales, et M. Ritchcard Bervin, chargé des affaires publiques
 
-➢ Audition conjointe :
+- Audition conjointe :
 
 − Collectif inter-associatif d’aide aux aidants familiaux (CIAAF) – Mme Alexine Geller, chargée de mission au pôle Protection sociale-santé-vieillesse de l’Union nationale des associations familiales (Unaf), et Mme Claire Ménard, chargée des relations parlementaires à l’Unaf
 
 - Ligue contre le cancer * – Mme Camille Flavigny, directrice Droits et soutien des personnes, spécialiste de la question des aidants
 
-➢ Table ronde sur la réforme des congés parentaux :
+- Table ronde sur la réforme des congés parentaux :
 
 - Mme Hélène Périvier et M. Grégory Verdugo, professeur des universités
 
 - Mme Mathilde Guergoat-Larivière, professeur des universités à l’Université de Lille, et M. Mathieu Narcy, maître de conférences au Conservatoire national des arts et métiers
 
-# ➢ Fédération française des entreprises de crèches – Mme Elsa Hervy, déléguée
+- Fédération française des entreprises de crèches – Mme Elsa Hervy, déléguée générale, et Mme Thérèse Majnoni d’Intignano, vice-présidente (Les Paradis de Jules et Juliette)
 
-générale, et Mme Thérèse Majnoni d’Intignano, vice-présidente (Les Paradis de Jules et Juliette)
+- Institut national de la jeunesse et de l’éducation populaire (Injep) – M. Augustin Vicard, directeur
 
-➢ Institut national de la jeunesse et de l’éducation populaire (Injep) – M. Augustin Vicard, directeur
+- Agence nationale pour l’amélioration des conditions de travail (Anact) – M. Nicolas Fraix, responsable du département Capitalisation et développement des connaissances
 
-➢ Agence nationale pour l’amélioration des conditions de travail (Anact) – M. Nicolas Fraix, responsable du département Capitalisation et développement des connaissances
-
-➢ Table ronde :
+- Table ronde :
 
 - Conseil national professionnel de la médecine du travail – Dr Christophe Collomb, président, et Pr Jean-François Gehanno, premier vice-président
 
 - Société française de santé au travail – Pr Sophie Fantoni-Quinton, présidente
 
-➢ People and Baby – M. Philippe Tapié, président, Mme Céline Vial, responsable pédagogie et qualité, et M. Cédric Dugardin, directeur général
+- People and Baby – M. Philippe Tapié, président, Mme Céline Vial, responsable pédagogie et qualité, et M. Cédric Dugardin, directeur général
 
 <!-- p. 348 -->
 <!-- entete-page: — 348 — -->
 
-➢ Union nationale des centres communaux d’action sociale (Unccas) – M. Yves Calippe, adjoint au maire du Mans, vice-président, et M. Éric Signarbieux, directeur général, et Mme Sandy Paulon, conseillère technique
+- Union nationale des centres communaux d’action sociale (Unccas) – M. Yves Calippe, adjoint au maire du Mans, vice-président, et M. Éric Signarbieux, directeur général, et Mme Sandy Paulon, conseillère technique
 
-➢ Table ronde avec les ordres des professions de santé :
+- Table ronde avec les ordres des professions de santé :
 
 - Conseil national de l’Ordre des médecins * – Dr François Arnault, président, Dr René-Pierre Labarrière, président de la section Exercice professionnel, et M. Francisco Jornet, directeur des services juridiques
 
@@ -8244,13 +8176,13 @@ générale, et Mme Thérèse Majnoni d’Intignano, vice-présidente (Les Paradi
 
 - Ordre national des chirurgiens-dentistes * – Dr Jean-François Largy, membre du Conseil national de l’ordre
 
-# – Ordre national des pédicures-podologues – M. Éric Prou, président, et M. Sébastien Moyne-Bressand, vice-président
+- Ordre national des pédicures-podologues – M. Éric Prou, président, et M. Sébastien Moyne-Bressand, vice-président
 
-# – Ordre des masseurs-kinésithérapeutes – Mme Pascale Mathieu, présidente, et M. Jean François Dumas, secrétaire général
+- Ordre des masseurs-kinésithérapeutes – Mme Pascale Mathieu, présidente, et M. Jean François Dumas, secrétaire général
 
 - Ordre national des pharmaciens – Mme Carine Wolf-Thal, présidente du conseil national, et Mme Hélène Leblanc, directrice des affaires publiques
 
-➢ Table ronde avec les syndicats de médecins et d’étudiants en médecine :
+- Table ronde avec les syndicats de médecins et d’étudiants en médecine :
 
 - AvenirSpé * – Dr. Patrick Gasser, président, et Mme Gabrielle Vignaud, cheffe de projets
 
@@ -8265,33 +8197,29 @@ générale, et Mme Thérèse Majnoni d’Intignano, vice-présidente (Les Paradi
 <!-- p. 349 -->
 <!-- entete-page: — 349 — -->
 
-# – Intersyndicale nationale autonome représentative des internes de médecine générale (ISNAR-IMG) – M. Bastien Bailleul, président
+- Intersyndicale nationale autonome représentative des internes de médecine générale (ISNAR-IMG) – M. Bastien Bailleul, président
 
-# – MG France * – Dr Agnès Giannotti, présidente, Dr Gilles Urbejtel et Dr Yohan Saynac
+- MG France * – Dr Agnès Giannotti, présidente, Dr Gilles Urbejtel et Dr Yohan Saynac
 
-# – Regroupement autonome des généralistes jeunes installés et remplaçants (ReAGJIR) – Dr Raphaël Dachicourt, président
+- Regroupement autonome des généralistes jeunes installés et remplaçants (ReAGJIR) – Dr Raphaël Dachicourt, président
 
 - Syndicat des médecins libéraux (SML) * – Dr Mardoché Sebbag, vice-président
 
 - Union française pour une médecine libre syndicat (UFMLS) – Dr Valérie Briole, vice-présidente
 
-# ➢ Départements de France (DF) – M. Olivier Rochefou, président de la
+- Départements de France (DF) – M. Olivier Rochefou, président de la
 
 Mayenne, vice-président et président du groupe de travail Grand âge
 
-# ➢ Union nationale des entreprises adaptées (Unea) * – Mme Julia Barone,
+- Union nationale des entreprises adaptées (Unea) * – Mme Julia Barone, vice-présidente, M. Sébastien Citerne, délégué général, et Mme Hortense de Cacquerey, conseillère en affaires publiques
 
-vice-présidente, M. Sébastien Citerne, délégué général, et Mme Hortense de Cacquerey, conseillère en affaires publiques
+- Fédération nationale des accidentés du travail et des handicapés (Fnath) – Mme Sophie Crabette, secrétaire générale, M. Alain Prunier, vice-président, et M. Raphaël Lenoir, chargé de plaidoyer
 
-# ➢ Fédération nationale des accidentés du travail et des handicapés
-
-(Fnath) – Mme Sophie Crabette, secrétaire générale, M. Alain Prunier, vice-président, et M. Raphaël Lenoir, chargé de plaidoyer
-
-# ➢ Association des maires de France (AMF) – M. Frédéric Chéreau, maire de
+- Association des maires de France (AMF) – M. Frédéric Chéreau, maire de
 
 Douai, vice-président et co-président de la commission santé
 
-➢ Audition conjointe :
+- Audition conjointe :
 
 - Direction générale de l’offre de soins (DGOS) – Mme Marie Daudé, directrice générale, et Mme Julie Pougheon, cheffe de service et adjointe de la directrice générale
 

@@ -455,9 +455,7 @@ La lettre prévoit :
 
 - l’intégration dans la budgétisation initiale d’une estimation de l’effet prix sur les indemnités de résidence à l’étranger diminuée de l’inflation en France, ainsi que l’estimation de l’effet prix sur la masse salariale des ADL, issue des prévisions d’inflation du FMI ;
 
-- une expérimentation visant à faire couvrir le risque de change sur les IRE et les agents de droit local
-
-(ADL) par la mobilisation de la réserve de précaution, à la baisse comme à la hausse ;
+- une expérimentation visant à faire couvrir le risque de change sur les IRE et les agents de droit local (ADL) par la mobilisation de la réserve de précaution, à la baisse comme à la hausse ;
 
 - l’intégration dans la budgétisation initiale de l’impact du différentiel d’inflation entre la France et le reste du monde sur les dépenses des postes diplomatiques et consulaires, sans dépasser le plafond.
 
@@ -1358,8 +1356,6 @@ Pour la période 2023-2024, l’évolution tendancielle des dépenses de la miss
 
 Source : MEAE
 
-⁂
-
 Dans la continuité des États généraux de la diplomatie, le Parlement avait conféré un caractère prioritaire à la mission Action extérieure de l’État. Ceci s’est traduit par une trajectoire pluriannuelle de hausse des crédits et effectifs alloués au ministère, après plusieurs années de restriction budgétaire. Cependant, face aux contraintes budgétaires fortes qui ont pesé sur l’exercice 2024 et en l’absence de plan d’action traduisant de manière opérationnelle les orientations annoncées par le Président de la République, cette priorité n’a pas été entièrement concrétisée, comme le montrent les nombreuses mesures de régulation ainsi que les sous-exécutions en gestion, en particulier en matière immobilière ou de recrutement.
 
 ###### ___________________________ RECOMMANDATION ___________________________
@@ -1659,8 +1655,6 @@ Un travail d’amélioration du suivi de la trésorerie et du fonds de roulement
 ###### 4 - Démarche de performance
 
 Alors que le dernier contrat d’objectifs et de performance portait sur la période 2020-2022, le contrat suivant, pour la période 2023-2025 n’avait pas encore été adopté fin 2023 en raison d’une procédure lourde. Le processus d’adoption du COP prévoit désormais un document couvrant la période 2024-2026. Ce projet a été validé en novembre 2024 par le Conseil d’Orientation Stratégique, ce qui a permis de transmettre le contrat au Parlement et de l’adopter lors du conseil d’administration du 11 mars 2025.
-
-⁂
 
 L’analyse de l’évolution de la trésorerie des opérateurs de la mission souligne une prise de conscience par le ministère de l’importance d’optimiser le niveau de ces trésoreries. Toutefois, celles-ci demeurent à des niveaux élevés pour chacun des trois opérateurs, ce qui souligne la nécessité d’un aboutissement rapide des travaux du groupe de travail mis en place il y a plus d’un an, en particulier pour l’AEFE. De la même manière, une attention soutenue à la maîtrise de la masse salariale et des rémunérations doit être conduite par la tutelle.
 

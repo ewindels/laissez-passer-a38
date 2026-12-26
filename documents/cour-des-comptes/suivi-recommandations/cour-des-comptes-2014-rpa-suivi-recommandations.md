@@ -2443,11 +2443,7 @@ PRÉFETS
 
 Soutien technique et
 
-- Autorisation des
-
-financier
-
-installations classées
+- Autorisation des financier installations classées
 
 Élaboration des plans* de gestion des déchets
 
@@ -7636,8 +7632,6 @@ LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIME
 évaluation demeure perfectible sur la base de données objectives : c'est pourquoi il est systématiquement proposé la réalisation d'une deuxième évaluation aux opérateurs qui en feraient la demande. Au cas particulier de la Chancellerie, une telle demande n'a pas été formulée, même si cette possibilité a été indiquée à l'établissement. Dans ce contexte, les services locaux du domaine ont réalisé une performance d'ensemble qui doit être soulignée.
 
 S'agissant du logement de fonction du recteur de l'académie de Paris, chancelier des universités de Paris, le constat de la Cour des comptes correspond à des errements antérieurs auxquels le décret n° 2012 752 du 9 mai 2012 met un terme par la nouvelle réglementation des logements de fonction. L’utilité du 22 janvier 2013 relatif aux concessions de logement pris pour l'application des articles R. 2124-72 et R. 4121-3-1 du code général de la propriété des personnes publiques fixe ainsi le nombre de pièces concédées en fonction de la situation familiale du demandeur, tout en précisant qu'une concession de logement peut être accordée en retenant un nombre de pièces supérieur à celui auquel correspond la situation de l’agent, lorsque les caractéristiques du logement ne permettent pas de respecter cette limite. Les déclarations sociales et fiscales correspondantes doivent être systématiquement souscrites et déclarées auprès des services de la DGFiP par le ministère gestionnaire, en application de la circulaire interministérielle du 1er juin 2007.
-
-•
 
 En conclusion de son rapport, la Cour des comptes estime que le contrôle effectué en 2012-2013 conduit à remettre en cause l’existence même de la Chancellerie des universités de Paris. La problématique de la suppression des chancelleries, à Paris et en région, nous paraît devoir être posée. De même, une révision profonde du périmètre des actifs immobiliers gérés par la Chancellerie pourrait être mise en œuvre dans le cadre d’une nouvelle stratégie immobilière de l'opérateur.
 

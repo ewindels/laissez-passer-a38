@@ -4159,9 +4159,7 @@ La gendarmerie participe activement à l’efficacité de l’action civile et m
 
 - à la montée en puissance du dispositif engagé dans le cadre de la mission de formation de la police afghane par la gendarmerie (+ 49 475 jours) ;
 
-- aux effectifs déployés en Haïti suite au séisme du 12 janvier 2010 dans le cadre de la mission des Nations Unies
-
-(+ 31 317 jours), dans le cadre national (+ 3 781 jours) ou dans le cadre des renforts à l'ambassade (+ 4 421 jours).
+- aux effectifs déployés en Haïti suite au séisme du 12 janvier 2010 dans le cadre de la mission des Nations Unies (+ 31 317 jours), dans le cadre national (+ 3 781 jours) ou dans le cadre des renforts à l'ambassade (+ 4 421 jours).
 
 <!-- p. 123 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 123 -->

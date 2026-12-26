@@ -1629,9 +1629,7 @@ Le contrat de performance État–RFF, signé le 3 novembre 2008 pour la périod
 
 - un équilibre industriel entre politiques d'entretien et d'investissement, qui permet une optimisation physique et financière de la gestion de l'infrastructure. Cet équilibre s'inscrit dans une perspective de long terme. L’effort engagé s’est toutefois révélé insuffisant pour rétablir durablement l’équilibre financier du système ferroviaire. C'est un des objectifs que poursuit la réforme du système ferroviaire régie par la loi n°2014-827 du 4 août 2014 Les concours de l'État, attachés à l'équilibre économique, pour le gestionnaire d'infrastructure, de l'utilisation du réseau par les différents types de services ferroviaires, se répartissent ainsi pour 2015 :
 
-- 1 661,8 M€ (TTC) pour le financement de l'utilisation du réseau ferré national par les trains régionaux de voyageurs
-
-(« TER »). Ce montant correspond à la redevance d'accès facturée par RFF pour l’utilisation par les TER du réseau ferré national hors Île-de-France ;
+- 1 661,8 M€ (TTC) pour le financement de l'utilisation du réseau ferré national par les trains régionaux de voyageurs (« TER »). Ce montant correspond à la redevance d'accès facturée par RFF pour l’utilisation par les TER du réseau ferré national hors Île-de-France ;
 
 - 525,2 M€ (TTC) pour le financement de l'utilisation du réseau ferré national par les trains nationaux classiques de voyageurs (« Intercités »), dont l’État est l'autorité organisatrice ;
 
@@ -8417,9 +8415,7 @@ Dépenses de fonctionnement : Ces crédits sont consacrés au développement des
 
 - la mise en œuvre des dispositions de la directive européenne Inspire : il s’agit d’études et de développements visant la mise en conformité aux prescriptions de cette directive des données géographiques françaises et des outils permettant de les créer, les transformer, les diffuser et les utiliser. Ces opérations correspondent à un besoin de 34 000 € en AE = CP en 2015 ;
 
-- le financement du fonctionnement du secrétariat permanent du Conseil national de l’information géographique
-
-(CNIG), pour un montant de 4 000 € en AE = CP en 2015. Il est chargé d'éclairer le Gouvernement dans le domaine de l'information géographique, notamment pour ce qui concerne la coordination des contributions de tous les acteurs concernés et l’amélioration des interfaces entre eux, en tenant compte des besoins qu’ils expriment et en particulier des besoins des utilisateurs de l'information géographique ;
+- le financement du fonctionnement du secrétariat permanent du Conseil national de l’information géographique (CNIG), pour un montant de 4 000 € en AE = CP en 2015. Il est chargé d'éclairer le Gouvernement dans le domaine de l'information géographique, notamment pour ce qui concerne la coordination des contributions de tous les acteurs concernés et l’amélioration des interfaces entre eux, en tenant compte des besoins qu’ils expriment et en particulier des besoins des utilisateurs de l'information géographique ;
 
 - le pilotage du Géocatalogue, partie du Géoportail national mise en œuvre par le Bureau de recherches géologiques et minières (BRGM), permettant de cataloguer les métadonnées et donc de rechercher les informations géographiques sur Internet grâce à un moteur de recherche, conformément aux obligations de la directive européenne Inspire. Cette action concerne notamment la maintenance corrective et évolutive du Géocatalogue et de l’outil Géosource (logiciel de catalogage, version française du produit libre international Geonetwork). Elle fait l’objet d’une convention entre le ministère et le BRGM, par laquelle le ministère s’engage à financer la prestation réalisée par le BRGM à hauteur de 374 000 € en AE = CP. Dépenses d’intervention : L’État soutient les activités d’animation de l’Association française pour l'information géographique (AFIGÉO) en faveur de la communauté des acteurs du domaine de l’information géographique et du développement de ce secteur. Le montant de la subvention à cette association pour 2015 est de 15 000 €.
 

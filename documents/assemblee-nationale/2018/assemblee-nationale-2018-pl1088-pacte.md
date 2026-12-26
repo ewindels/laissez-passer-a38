@@ -272,7 +272,7 @@ Ensuite, assouplir les conditions de sortie de ces produits au moment de la retr
 
 ### Dans cette perspective, la réforme permettra de liquider son produit d’épargne retraite :
 
-### – par l’acquisition d’une rente viagère pour les sommes issues de versements obligatoires des épargnants ou de leur employeur ;
+- par l’acquisition d’une rente viagère pour les sommes issues de versements obligatoires des épargnants ou de leur employeur ;
 
 - au choix de l’épargnant, par le versement d’un capital, par l’acquisition d’une rente viagère, ou pour partie en capital et par l’acquisition d’une rente viagère pour les sommes issues d’autres versements (versements volontaires et versements issus de l’épargne salariale).
 
@@ -294,7 +294,7 @@ Pour décliner juridiquement ces quatre enjeux, le I du présent article introdu
 
 - de déterminer les règles spécifiques aux produits proposés dans le cadre de l’entreprise, en distinguant un produit de retraite ayant vocation à bénéficier à l’ensemble des salariés de l’entreprise et un produit de retraite pouvant ne couvrir qu’une ou plusieurs catégories objectives de salariés ;
 
-### – de déterminer les règles relatives aux produits individuels, notamment en matière de gouvernance, ainsi qu’un socle de règles communes matière d’obligation de conseil et d’information ;
+- de déterminer les règles relatives aux produits individuels, notamment en matière de gouvernance, ainsi qu’un socle de règles communes matière d’obligation de conseil et d’information ;
 
 - de prendre toutes les mesures nécessaires pour que les nouvelles règles communes s’appliquent aux produits existants (contrats PERP, article 83, Madelin, PERCO et autres régimes d’épargne retraite supplémentaire).
 
@@ -440,7 +440,7 @@ La mesure proposée vise à permettre d’introduire dans les PEA-PME, en plus d
 
 Il est proposé de restreindre l’éligibilité des titres de dette aux seuls titres des PME-ETI dont les titres de capitaux sont déjà éligibles, à la condition supplémentaire que ces titres fassent l’objet d’une offre sur une plateforme de financement participatif afin :
 
-### – de réserver le cadre fiscal favorable du Plan d’épargne PME aux petites émissions autorisées sur les plateformes (inférieures à 2,5 M€ d’euros), et donc aux plus petites entreprises ;
+- de réserver le cadre fiscal favorable du Plan d’épargne PME aux petites émissions autorisées sur les plateformes (inférieures à 2,5 M€ d’euros), et donc aux plus petites entreprises ;
 
 - de stimuler le développement du financement participatif, ce qui permettra l’émergence d’une offre de plus en plus compétitive et incitera épargnants et émetteurs à se tourner vers ces solutions alternatives aux financements bancaires.
 
@@ -472,11 +472,11 @@ Ce dispositif permet notamment de flécher une partie de l’épargne solidaire 
 
 ### La qualification opérée par cet agrément est importante :
 
-### – pour les citoyens qui entendent donner du sens à leur épargne, via un dispositif garantissant que les activités de l’entreprise agréée présente un degré d’exigence minimale, en termes d’impact social ;
+- pour les citoyens qui entendent donner du sens à leur épargne, via un dispositif garantissant que les activités de l’entreprise agréée présente un degré d’exigence minimale, en termes d’impact social ;
 
-### – pour les bénéficiaires de l’agrément, qui signalent ainsi aux investisseurs solidaires ou aux collectivités publiques la spécificité de leur modèle économique ;
+- pour les bénéficiaires de l’agrément, qui signalent ainsi aux investisseurs solidaires ou aux collectivités publiques la spécificité de leur modèle économique ;
 
-### – et enfin, symétriquement, pour les investisseurs et collecteurs d’épargne solidaire : la robustesse de cette qualification constitue un enjeu majeur pour assurer une mobilisation adéquate des actifs solidaires.
+- et enfin, symétriquement, pour les investisseurs et collecteurs d’épargne solidaire : la robustesse de cette qualification constitue un enjeu majeur pour assurer une mobilisation adéquate des actifs solidaires.
 
 ### Dans ce contexte, cet article prévoit trois séries d’amélioration du dispositif :
 
@@ -487,7 +487,7 @@ Ce dispositif permet notamment de flécher une partie de l’épargne solidaire 
 <!-- p. 34 -->
 <!-- entete-page: – 34 – -->
 
-### – simplifier les modalités d’appréciation de l’impact des activités d’utilité sociale sur le modèle économique des entreprises candidates à l’agrément ;
+- simplifier les modalités d’appréciation de l’impact des activités d’utilité sociale sur le modèle économique des entreprises candidates à l’agrément ;
 
 - supprimer l’obligation d’inscrire dans les statuts des entreprises candidates à l’agrément l’encadrement des écarts de rémunération et harmoniser à l’ensemble des entreprises éligibles à l’application de cet encadrement.
 
@@ -894,22 +894,22 @@ L’article 69 est relatif à la transposition du « paquet Marques ». Faisant 
 
 ### La directive introduit d’importantes modifications visant à moderniser et simplifier le système des marques et en particulier :
 
-### – l’allègement des modalités de dépôt ;
+- l’allègement des modalités de dépôt ;
 
-### – la suppression de l’exigence de représentation graphique du modèle de marque ;
+- la suppression de l’exigence de représentation graphique du modèle de marque ;
 
-### – l’adjonction de nouveaux motifs de refus d’enregistrement et d’annulation de la marque ;
+- l’adjonction de nouveaux motifs de refus d’enregistrement et d’annulation de la marque ;
 
-### – l’encadrement et la distinction de régime entre les marques collectives et les marques de certification ;
+- l’encadrement et la distinction de régime entre les marques collectives et les marques de certification ;
 
-### – le renforcement de la procédure d’opposition des marques ;
+- le renforcement de la procédure d’opposition des marques ;
 
-### – l’introduction d’une procédure administrative de déchéance et d’annulation des marques nationales enregistrées ;
+- l’introduction d’une procédure administrative de déchéance et d’annulation des marques nationales enregistrées ;
 
 <!-- p. 64 -->
 <!-- entete-page: – 64 – -->
 
-### – le renforcement de la lutte contre la contrefaçon par le rétablissement des contrôles douaniers sur les marchandises en transit.
+- le renforcement de la lutte contre la contrefaçon par le rétablissement des contrôles douaniers sur les marchandises en transit.
 
 L’article habilite le gouvernement à prendre, par voie d’ordonnance, d’une part, les mesures relevant du domaine de la loi nécessaires à la transposition de cette directive, ainsi que les mesures nécessaires pour assurer la compatibilité de la législation nationale (notamment du code de la propriété intellectuelle) au règlement sur la marque de l’Union européenne, et d’autre part, les mesures d’adaptation de la législation nationale (du code de la propriété intellectuelle et d’autres législations) liées à cette transposition et à l’application du règlement.
 
@@ -1019,7 +1019,7 @@ Le XIV ratifie l’ordonnance n° 2017-1090 du 1er juin 2017 relative aux offres
 
 - information renforcée de l’emprunteur : le prêteur doit préciser dans l’offre de prêt, ou le cas échéant dans l’avenant au contrat de prêt initial, la nature de l’avantage individualisé accordé en contrepartie de la clause susmentionnée, le taux ou toute autre condition au regard duquel cet avantage est établi et qui serait appliqué si cette condition n’était pas remplie, la conséquence en cas de son non-respect, ainsi que le cas échéant les frais d’ouverture et de tenue du compte sur lequel les salaires sont domiciliés ;
 
-### – mention de la sanction appliquée lorsque cette clause est insérée dans le contrat de crédit sans avantage individualisé accordé en contrepartie à
+- mention de la sanction appliquée lorsque cette clause est insérée dans le contrat de crédit sans avantage individualisé accordé en contrepartie à
 
 <!-- p. 73 -->
 <!-- entete-page: – 73 – -->
@@ -1546,11 +1546,11 @@ a) Au 1°, les mots : « “dans le département”, » sont supprimés, les mot
 
 # 40
 
-### – le a est supprimé ;
+- le a est supprimé ;
 
 # 41
 
-### – au c, le mot : « journaux » est remplacé par les mots : « publications de presse et services de presse en ligne » ;
+- au c, le mot : « journaux » est remplacé par les mots : « publications de presse et services de presse en ligne » ;
 
 # 42
 
@@ -1569,11 +1569,11 @@ a) Au 1°, les mots : « “dans le département” et » sont supprimés, les m
 
 # 45
 
-### – le a est supprimé ;
+- le a est supprimé ;
 
 # 46
 
-### – au c, le mot : « journaux » est remplacé par les mots : « publications de presse et services de presse en ligne » ;
+- au c, le mot : « journaux » est remplacé par les mots : « publications de presse et services de presse en ligne » ;
 
 # 47
 
@@ -1589,7 +1589,7 @@ a) Au 1°, les mots : « “dans le département” et » sont remplacés par le
 
 # 50
 
-### – le a est supprimé ;
+- le a est supprimé ;
 
 # 51
 
@@ -1609,7 +1609,7 @@ a) Au 1°, les mots : « “dans le département” et » sont remplacés par le
 
 # 55
 
-### – les dispositions du a sont remplacées par les dispositions suivantes :
+- les dispositions du a sont remplacées par les dispositions suivantes :
 
 # 56
 
@@ -1617,11 +1617,11 @@ a) Au 1°, les mots : « “dans le département” et » sont remplacés par le
 
 # 57
 
-### – au début du b, sont insérés les références : « Aux 5° et 6° » ;
+- au début du b, sont insérés les références : « Aux 5° et 6° » ;
 
 # 58
 
-### – au g, les mots : « de journaux » sont remplacés par les mots : « des publications de presse et services de presse en ligne » ;
+- au g, les mots : « de journaux » sont remplacés par les mots : « des publications de presse et services de presse en ligne » ;
 
 # 59
 
@@ -1640,15 +1640,15 @@ a) Au 1°, les mots : « “dans le département” et » sont remplacés par le
 
 # 62
 
-### – au début du a sont insérés les références : « Aux 5° et 6° » ;
+- au début du a sont insérés les références : « Aux 5° et 6° » ;
 
 # 63
 
-### – le b est supprimé ;
+- le b est supprimé ;
 
 # 64
 
-### – au f, les mots : « de journaux » sont remplacés par les mots : « des publications de presse et services de presse en ligne » ;
+- au f, les mots : « de journaux » sont remplacés par les mots : « des publications de presse et services de presse en ligne » ;
 
 # 65
 
@@ -1664,15 +1664,15 @@ a) Au 1°, les mots : « “dans le département” et » sont remplacés par le
 
 # 68
 
-### – au début du a, sont insérés les références : « Aux 5° et 6° » ;
+- au début du a, sont insérés les références : « Aux 5° et 6° » ;
 
 # 69
 
-### – le b est supprimé ;
+- le b est supprimé ;
 
 # 70
 
-### – au e, les mots : « de journaux » sont remplacés par les mots : « des publications de presse et services de presse en ligne » ;
+- au e, les mots : « de journaux » sont remplacés par les mots : « des publications de presse et services de presse en ligne » ;
 
 # 71
 
@@ -3239,11 +3239,11 @@ IV. – Dans les conditions prévues à l’article 38 de la Constitution, le Go
 
 # 50
 
-### – les règles de mise en place de ces produits au sein de l’entreprise, ainsi que les obligations d’information et de conseil applicables dans ce cadre ;
+- les règles de mise en place de ces produits au sein de l’entreprise, ainsi que les obligations d’information et de conseil applicables dans ce cadre ;
 
 # 51
 
-### – les modalités de gestion des droits des salariés en cas de modification de la situation juridique de l’entreprise ;
+- les modalités de gestion des droits des salariés en cas de modification de la situation juridique de l’entreprise ;
 
 # 52
 
@@ -7662,7 +7662,7 @@ XXIII. – L’ordonnance n° 2018-95 du 14 février 2018 relative à l’extens
 
 # 30
 
-### – le I est complété par un alinéa ainsi rédigé :
+- le I est complété par un alinéa ainsi rédigé :
 
 # 31
 
@@ -7670,7 +7670,7 @@ XXIII. – L’ordonnance n° 2018-95 du 14 février 2018 relative à l’extens
 
 # 32
 
-### – le II est complété par un alinéa ainsi rédigé :
+- le II est complété par un alinéa ainsi rédigé :
 
 # 33
 
@@ -7682,7 +7682,7 @@ XXIII. – L’ordonnance n° 2018-95 du 14 février 2018 relative à l’extens
 
 # 35
 
-### – le I est complété par un alinéa ainsi rédigé :
+- le I est complété par un alinéa ainsi rédigé :
 
 # 36
 
@@ -7690,7 +7690,7 @@ XXIII. – L’ordonnance n° 2018-95 du 14 février 2018 relative à l’extens
 
 # 37
 
-### – au 3° du II, les mots : « et à l’article L. 211-35 » sont remplacés par les mots : « et aux articles L. 211-35 et L. 211-40 » ;
+- au 3° du II, les mots : « et à l’article L. 211-35 » sont remplacés par les mots : « et aux articles L. 211-35 et L. 211-40 » ;
 
 # 38
 
@@ -7701,7 +7701,7 @@ XXIII. – L’ordonnance n° 2018-95 du 14 février 2018 relative à l’extens
 
 # 39
 
-### – le I est complété par un alinéa ainsi rédigé :
+- le I est complété par un alinéa ainsi rédigé :
 
 # 40
 
@@ -7709,7 +7709,7 @@ XXIII. – L’ordonnance n° 2018-95 du 14 février 2018 relative à l’extens
 
 # 41
 
-### – les 2° et 3° du II sont supprimés ;
+- les 2° et 3° du II sont supprimés ;
 
 # 42
 
@@ -7801,7 +7801,7 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 # 55
 
-### – l’alinéa suivant est ajouté après le 1° :
+- l’alinéa suivant est ajouté après le 1° :
 
 # 56
 
@@ -7809,7 +7809,7 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 # 57
 
-### – au 3°, les mots : « L. 312-1 et L. 312-1-1 » sont remplacés par les mots : « L. 312-1, L. 312-1-1 et L. 312-1-3 » ;
+- au 3°, les mots : « L. 312-1 et L. 312-1-1 » sont remplacés par les mots : « L. 312-1, L. 312-1-1 et L. 312-1-3 » ;
 
 # 58
 
@@ -7896,7 +7896,7 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 # 75
 
-### – le premier alinéa est remplacé par les dispositions suivantes :
+- le premier alinéa est remplacé par les dispositions suivantes :
 
 <!-- p. 230 -->
 <!-- entete-page: – 230 – -->
@@ -7921,7 +7921,7 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 # 78
 
-### – au début du deuxième alinéa, la mention : « 1° » est remplacée par la mention : « II. - 1° » ;
+- au début du deuxième alinéa, la mention : « 1° » est remplacée par la mention : « II. - 1° » ;
 
 # 79
 
@@ -7929,7 +7929,7 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 # 80
 
-### – le premier alinéa est remplacé par les dispositions suivantes :
+- le premier alinéa est remplacé par les dispositions suivantes :
 
 # 81
 
@@ -7951,7 +7951,7 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 # 83
 
-### – au début du deuxième alinéa, la référence : « 1° » est remplacée par la référence : « II. - 1° » ;
+- au début du deuxième alinéa, la référence : « 1° » est remplacée par la référence : « II. - 1° » ;
 
 # 84
 
@@ -8062,11 +8062,11 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 # 1100
 
-### – les mots : « L. 421-12 à L. 421-17 » sont remplacés par les mots : « L. 421-12 à L. 421-15, L. 421-17 » ;
+- les mots : « L. 421-12 à L. 421-17 » sont remplacés par les mots : « L. 421-12 à L. 421-15, L. 421-17 » ;
 
 # 1101
 
-### – les mots : « L. 424-4 à L. 421-7-5 » sont remplacés par les mots : « L. 421-4 à L. 421-7-2, L. 421-7-4, L. 421-7-5, » ;
+- les mots : « L. 424-4 à L. 421-7-5 » sont remplacés par les mots : « L. 421-4 à L. 421-7-2, L. 421-7-4, L. 421-7-5, » ;
 
 # 1102
 
@@ -8117,7 +8117,7 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 # 1113
 
-### – les cinquième, sixième, septième et huitième lignes sont remplacées par les lignes suivantes :
+- les cinquième, sixième, septième et huitième lignes sont remplacées par les lignes suivantes :
 
 # 1114
 
@@ -8135,11 +8135,11 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 # 1115
 
-### – la dixième ligne est supprimée ;
+- la dixième ligne est supprimée ;
 
 # 1116
 
-### – les lignes allant de la onzième ligne à la quatorzième ligne sont remplacées par la ligne :
+- les lignes allant de la onzième ligne à la quatorzième ligne sont remplacées par la ligne :
 
 # 1117
 
@@ -8147,7 +8147,7 @@ c) À la trente-sixième ligne, les mots : « la loi n° 2016-1691 du 9 décembr
 
 # 1118
 
-### – après la dix-neuvième ligne, la ligne suivante est ajoutée :
+- après la dix-neuvième ligne, la ligne suivante est ajoutée :
 
 # 1119
 
@@ -8180,11 +8180,11 @@ de son deuxième alinéa Résultant de la loi n°         du »
 
 # 1125
 
-### – au deuxième alinéa du I, les mots : « L. 532-12, L. 532-48 et L. 532-50 » sont remplacés par les mots : « et L. 532-12 » ;
+- au deuxième alinéa du I, les mots : « L. 532-12, L. 532-48 et L. 532-50 » sont remplacés par les mots : « et L. 532-12 » ;
 
 # 1126
 
-### – le I est complété par un alinéa ainsi rédigé :
+- le I est complété par un alinéa ainsi rédigé :
 
 # 1127
 
@@ -8192,7 +8192,7 @@ de son deuxième alinéa Résultant de la loi n°         du »
 
 # 1128
 
-### – après le 4° du II, il est inséré un alinéa ainsi rédigé :
+- après le 4° du II, il est inséré un alinéa ainsi rédigé :
 
 # 1129
 
@@ -8240,11 +8240,11 @@ de son deuxième alinéa Résultant de la loi n°         du »
 
 # 1140
 
-### – le deuxième alinéa est précédé de la référence : « 1° » ;
+- le deuxième alinéa est précédé de la référence : « 1° » ;
 
 # 1141
 
-### – après le 1°, il est inséré un alinéa ainsi rédigé :
+- après le 1°, il est inséré un alinéa ainsi rédigé :
 
 # 1142
 
@@ -8295,7 +8295,7 @@ de son deuxième alinéa Résultant de la loi n°         du »
 
 # 1153
 
-### – au a du 1° du III, les mots : «, à l’exclusion de l’échange, de la location ou de la sous-location, saisonnière ou non, en nu ou en meublé, » sont supprimés ;
+- au a du 1° du III, les mots : «, à l’exclusion de l’échange, de la location ou de la sous-location, saisonnière ou non, en nu ou en meublé, » sont supprimés ;
 
 # 1154
 
@@ -8399,15 +8399,15 @@ de son deuxième alinéa Résultant de la loi n°         du »
 
 # 1177
 
-### – au premier alinéa, les mots : « les I, II, III, IV, VII, VIII, IX de l’article L. 621-8, » sont remplacés par les mots : « L. 621-8 à l’exception de son V et de son VI, » ;
+- au premier alinéa, les mots : « les I, II, III, IV, VII, VIII, IX de l’article L. 621-8, » sont remplacés par les mots : « L. 621-8 à l’exception de son V et de son VI, » ;
 
 # 1178
 
-### – au troisième alinéa, les références : « L. 621-7, » et : « L. 621-9, » sont supprimées ;
+- au troisième alinéa, les références : « L. 621-7, » et : « L. 621-9, » sont supprimées ;
 
 # 1179
 
-### – l’alinéa suivant est inséré après le quatrième alinéa :
+- l’alinéa suivant est inséré après le quatrième alinéa :
 
 # 1180
 
@@ -8415,7 +8415,7 @@ de son deuxième alinéa Résultant de la loi n°         du »
 
 # 1181
 
-### – le sixième alinéa est supprimé ;
+- le sixième alinéa est supprimé ;
 
 # 1182
 
@@ -9791,9 +9791,7 @@ Toute personne peut obtenir les documents suivants auprès de l’APCA ou du CFE
 
 D’autres registres dont la finalité est plus spécifique existent. Parmi ceux-ci, on peut notamment citer :
 
-- les registres spéciaux des entrepreneurs individuels à responsabilité limitée
-
-(RSEIRL) : ils recensent tous les entrepreneurs individuels à responsabilité limitée (EIRL) qui ne sont pas tenus de s’immatriculer à un registre de publicité légale. Ces EIRL doivent déposer leur déclaration d’affectation du patrimoine au RSEIRL pour leur conférer une valeur juridique en les rendant opposables. Chaque greffe de tribunal de commerce est chargé de tenir un RSEIRL (soit 152 registres au total) ;
+- les registres spéciaux des entrepreneurs individuels à responsabilité limitée (RSEIRL) : ils recensent tous les entrepreneurs individuels à responsabilité limitée (EIRL) qui ne sont pas tenus de s’immatriculer à un registre de publicité légale. Ces EIRL doivent déposer leur déclaration d’affectation du patrimoine au RSEIRL pour leur conférer une valeur juridique en les rendant opposables. Chaque greffe de tribunal de commerce est chargé de tenir un RSEIRL (soit 152 registres au total) ;
 
 - les registres spéciaux des agents commerciaux (RSAC), qui regroupent les personnes physiques exerçant sous le statut d’agent commercial prévu par les articles L. 134-1 et suivants du code de commerce. Chaque greffe de tribunal de commerce est chargé de tenir un RSAC (soit 152 registres au total) ;
 
@@ -12171,7 +12169,7 @@ Plusieurs secteurs sont particulièrement dynamiques en nombre de micro-entrepri
 
 Le régime du micro-entrepreneur a fait l’objet de nombreuses critiques de la part des autres professionnels  qui y ont vu une source de concurrence déloyale. Dans ce contexte, ce régime a été soumis à un processus de convergence avec l’entrepreneuriat de droit commun afin de lutter contre toute forme de concurrence déloyale.
 
-##### • Une convergence avec le droit commun a été organisée en matière de prélèvements obligatoires
+- Une convergence avec le droit commun a été organisée en matière de prélèvements obligatoires
 
 En matière de cotisations sociales, le législateur a introduit un principe d’équivalence entre le taux des cotisations et contributions sociales du régime du micro-entrepreneur et le taux des cotisations et contributions sociales du régime de droit commun des travailleurs indépendants (loi n° 2012-1404 du 17 décembre 2012 de financement de la sécurité sociale pour 2013).
 
@@ -12179,7 +12177,7 @@ Par ailleurs, le micro-entrepreneur a été soumis à de nouveaux prélèvements
 
 -fin de l’exonération de contribution à la formation professionnelle (article 137 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011) ; - abrogation des exonérations en matière de cotisation foncière des entreprises (article 76 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014) parallèlement à l’institution d’un barème plus progressif, applicable à toutes les entreprises ; - suppression de l’exonération de taxes pour frais de chambre (article 29 de la loi n° 2014-626 du 18 juin 2014 relative à l’artisanat, au commerce et aux très petites entreprises).
 
-##### • Une convergence avec le droit commun a été organisée en matière d’immatriculation à un registre de publicité légale
+- Une convergence avec le droit commun a été organisée en matière d’immatriculation à un registre de publicité légale
 
 [^123]: 123 Bulletin statistique n° 265 de l’ACOSS, janvier 2018.
 
@@ -12890,9 +12888,7 @@ Pour bénéficier de cette procédure dérogatoire, le débiteur doit former une
 
 - un certificat établissant qu’il a initié une conciliation avec ses créanciers mais qu’elle n’a pu aboutir au paiement de l’arriéré de dettes dans les six mois précédant la demande ;
 
-- une déclaration précisant qu’il sollicite un effacement des dettes résiduelles
-
-(Restschuldbefreiung, § 287 du code de l’insolvabilité) ;
+- une déclaration précisant qu’il sollicite un effacement des dettes résiduelles (Restschuldbefreiung, § 287 du code de l’insolvabilité) ;
 
 - une liste de ses actifs, de ses créanciers, ainsi que des contentieux et actions à son encontre ;
 
@@ -18386,9 +18382,9 @@ Le décret en conseil d’Etat n° 2015-1498 du 18 novembre 2015 portant statuts
 
 ##### Cet article :
 
-##### • pose le principe de l’applicabilité des dispositions de l'ordonnance n° 2014-948 du 20 août 2014 relative à la gouvernance et aux opérations sur le capital des sociétés à participation publique ;
+- pose le principe de l’applicabilité des dispositions de l'ordonnance n° 2014-948 du 20 août 2014 relative à la gouvernance et aux opérations sur le capital des sociétés à participation publique ;
 
-##### • prévoit que le conseil d’administration compte entre 3 et 21 membres ;
+- prévoit que le conseil d’administration compte entre 3 et 21 membres ;
 
 - prévoit que, lorsqu’un autre actionnaire public que l’Etat entre au capital de La Poste – ce qui est le cas depuis l’entrée de la Caisse des dépôts et consignations en 2011, le conseil d’administration comprend, pour un tiers, des représentants des salariés élus, et, pour les deux tiers restants, des représentants des actionnaires nommés par l’assemblée générale de manière à disposer ensemble de la majorité des droits de vote ainsi que, le cas échéant, un représentant des communes et de leurs groupements et un représentant des usagers qui peuvent être nommés par décret.
 

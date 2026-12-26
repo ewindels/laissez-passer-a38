@@ -305,14 +305,14 @@ La notion d’opérateur de l’État structure le cadre de gouvernance budgéta
 
 - un financement assuré majoritairement par l’État directement sous forme de subventions ou indirectement via des ressources affectées, notamment fiscales. Ceci n’exclut pas la possibilité pour l’opérateur d’exercer des activités marchandes à titre subsidiaire ;
 
-#### • un contrôle direct par l’État qui ne se limite pas à un contrôle budgétaire ou économique et financier mais doit relever de l’exercice d’une tutelle ayant capacité à orienter les décisions stratégiques, que cette faculté s’accompagne ou non de la participation au conseil d’administration.
+- un contrôle direct par l’État qui ne se limite pas à un contrôle budgétaire ou économique et financier mais doit relever de l’exercice d’une tutelle ayant capacité à orienter les décisions stratégiques, que cette faculté s’accompagne ou non de la participation au conseil d’administration.
 
 <!-- p. 13 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 13 -->
 
 #### Il est également possible de qualifier d’opérateur de l’État un organisme ne répondant pas à tous les critères ci-dessus, mais considéré comme porteur d’enjeux importants pour l’État. Ainsi, d’autres critères peuvent être pris en compte, tels que :
 
-#### • le poids de l’organisme dans les crédits ou la réalisation des objectifs du ou des programmes qui le financent ;
+- le poids de l’organisme dans les crédits ou la réalisation des objectifs du ou des programmes qui le financent ;
 
 - l’exploitation ou l’occupation de biens patrimoniaux remis en dotation ou mis à disposition par l’État ;
 
@@ -366,11 +366,11 @@ En 2027, le périmètre des opérateurs de l’État s’établit à 423 entité
 
 - la communauté d’universités et établissements expérimentale (COMUE) Angers-Le Mans et la COMUE Paris-Est, rattachées au programme 150 de la mission « Recherche et enseignement supérieur », suite à leur dissolution intervenue au 1er janvier 2026. Par ailleurs, une entrée dans le périmètre des opérateurs intervient en PLF 2027 :
 
-#### • l’École nationale supérieure d’architecture de la Réunion, rattachée au programme 361 de la mission « Culture », suite à sa création le 30 janvier 2025.
+- l’École nationale supérieure d’architecture de la Réunion, rattachée au programme 361 de la mission « Culture », suite à sa création le 30 janvier 2025.
 
 #### Enfin, trois types de regroupements d’opérateurs sont pris en compte en PLF 2027 :
 
-#### • la fusion des cinq Instituts régionaux d’administration (IRA) au sein du Groupement des instituts du service public (G-ISP) sur le programme 148 de la mission « Transformation et fonction publiques » ;
+- la fusion des cinq Instituts régionaux d’administration (IRA) au sein du Groupement des instituts du service public (G-ISP) sur le programme 148 de la mission « Transformation et fonction publiques » ;
 
 - l’intégration de l’Institut polaire français Paul-Émile Victor (IPEV) au sein de l’Institut français de recherche pour l’exploitation de la mer (Ifremer) sur le programme 172 de la mission « Recherche et enseignement supérieur » ;
 
@@ -712,7 +712,7 @@ Source : PAP 2027
 
 #### Le plafond des autorisations d’emplois des opérateurs entre la loi de finances initiale pour 2026 et le projet de loi de finances pour 2027 diminue de -4 107 emplois, en équivalents temps plein travaillé (ETPT). Cette évolution intègre :
 
-#### • l’impact du schéma d’emplois 2027 sur les plafonds d’emplois, pour -998 ETPT ;
+- l’impact du schéma d’emplois 2027 sur les plafonds d’emplois, pour -998 ETPT ;
 
 - l’effet en année pleine du schéma d’emplois de l’année 2026, pour -235 ETPT ;
 
@@ -3033,7 +3033,7 @@ Engagements hors bilan (en milliers d'euros)
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
 |  |  | 2 719 773 |
-| Aval | • Code rural et de la pêche maritime (CRPM) et notamment ses articles L.666-1 à L.666-8 et D 666-1 à D666-14, • Arrêté du 22 avril 2011 relatif aux modalités d'octroi de l'aval. • Arrêté du 29 septembre 2010 relatif aux conditions techniques applicables aux collecteurs de céréales et aux collecteurs d'oléagineux. • Décision du 12 avril 2011 créant le Comité des Avals • Avis du Conseil spécialisé de FranceAgriMer de la filière céréales du 12 décembre 2012 | 2 130 889 |
+| Aval | - Code rural et de la pêche maritime (CRPM) et notamment ses articles L.666-1 à L.666-8 et D 666-1 à D666-14,<br>- Arrêté du 22 avril 2011 relatif aux modalités d'octroi de l'aval.<br>- Arrêté du 29 septembre 2010 relatif aux conditions techniques applicables aux collecteurs de céréales et aux collecteurs d'oléagineux.<br>- Décision du 12 avril 2011 créant le Comité des Avals<br>- Avis du Conseil spécialisé de FranceAgriMer de la filière céréales du 12 décembre 2012 | 2 130 889 |
 | Engagements juridiques non ordonnancés et dispositifs d'intervention publique du ministère de l'Agriculture et de la Souveraineté alimentaire | Instruction technique SG/SAFSL/SDABC/2022-897 du 12/12/2022 | 588 884 |
 | Total |  | 2 719 773 |
 <!-- /tableau -->

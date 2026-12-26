@@ -1673,11 +1673,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 1 155 762 328 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1747,7 +1743,7 @@ Les crédits inscrits en LFI 2020 pour les dépenses d’intervention étaient d
 
 Ces crédits couvrent la participation de l’État :
 
-### ● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant effectif de 2 155,5 M€ en autorisations d’engagement et en crédits de paiement :
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant effectif de 2 155,5 M€ en autorisations d’engagement et en crédits de paiement :
 
 - au régime de solidarité d’indemnisation du chômage pour un montant de 2 153,85 M€ en autorisations d’engagement et en crédits de paiement;
 
@@ -1755,7 +1751,7 @@ Ces crédits couvrent la participation de l’État :
 
 - à l’allocation complémentaire pour un montant de 0,00 M€ en AE et 0,08 M€ en CP
 
-### ● au niveau de la sous-action 2 « coordination du service public de l’emploi »
+- au niveau de la sous-action 2 « coordination du service public de l’emploi »
 
 - au financement des maisons de l’emploi pour un montant de 4,68 M€ en autorisations d’engagement et de 4,68 M€ en crédits de paiement.
 
@@ -2291,7 +2287,7 @@ L’exécution s’établit à 441,33 M€ en autorisations d’engagement et 4
 <!-- p. 65 -->
 <!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 65 -->
 
-### ● L’aide au poste dans les entreprises adaptées (EA)
+### L’aide au poste dans les entreprises adaptées (EA)
 
 La LFI 2020 a continué à mettre en œuvre la réforme des EA concertée au cours de l’année 2018 et votée dans le cadre de la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel.
 
@@ -2372,7 +2368,7 @@ Ces crédits ont permis de financer, en moyenne sur l’année 2020, 21 715 ETP 
 
 Cette dépense constitue un transfert aux entreprises.
 
-### ● Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
+- Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
 
 Cette ligne est consacrée au financement de la coordination des plans régionaux d’insertion professionnelle des travailleurs handicapés (PRITH) dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 
@@ -2388,7 +2384,7 @@ La dépense de titre 6 constitue un transfert aux ménages et aux autres collect
 
 ### 4. Accompagnement renforcé des jeunes vers l’emploi
 
-### ●Actions de parrainage
+### Actions de parrainage
 
 Le parrainage vise à faciliter l’accès ou le maintien dans l'emploi de demandeurs d’emploi rencontrant des difficultés d’insertion professionnelle, notamment les jeunes, en organisant leur accompagnement par des personnes bénévoles formées à cet effet.
 
@@ -2396,7 +2392,7 @@ La dépense s’élève à 4,71 M€ en autorisations d’engagement et 4,67 M
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### ●Missions locales
+### Missions locales
 
 Le réseau des missions locales (440 structures) et permanences d’accueil, d’information et d’orientation est chargé d’informer, d’orienter et de mettre en œuvre des parcours personnalisés d’insertion au profit des jeunes confrontés à des difficultés d’ordre social ou professionnel, notamment au travers du nouveau parcours contractualisé vers l’autonomie et l’emploi.
 
@@ -2431,7 +2427,7 @@ Une fusion des lignes Missions locales-CPO et Garantie Jeunes-Accompagnement (in
 
 Les dépenses 2020 en faveur des missions locales s’élèvent donc à 341,33 M€ en autorisations d’engagement et 339,13 M€ en crédits de paiement.
 
-### ●Les Écoles de la deuxième chance
+### Les Écoles de la deuxième chance
 
 Afin de soutenir l’insertion sociale professionnelle des jeunes sortis sans diplôme ni qualification du système scolaire, l’État contribue, depuis 2009, au financement des Écoles de la deuxième chance (E2C).
 
@@ -2450,7 +2446,7 @@ Par ailleurs, le plan d’investissement par les compétences (PIC) a financé v
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### ●Expérimentations SPI
+### Expérimentations SPI
 
 Dans les cadre de la stratégie nationale de prévention et de lutte contre la pauvreté lancée par le Président de la République le 13 septembre 2018, la création d’un service public de l’insertion et de l’emploi (SPIE) a été annoncée.
 
@@ -4630,11 +4626,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 1 231 427 942 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5467,7 +5459,7 @@ Cette dépense constitue, en nomenclature, un transfert aux ménages.
 
 ### 1. Aides à la création et à la reprise d’entreprises
 
-### ● Le fonds de cohésion sociale
+### Le fonds de cohésion sociale
 
 Le fonds de cohésion sociale (FCS) a été créé par la loi de programmation pour la cohésion sociale (article 80-III) du 18 janvier 2005 dans le cadre du volet emploi du plan de cohésion sociale. Il a pour objet de « garantir à des fins sociales des prêts à des personnes physiques ou morales et des prêts à des chômeurs ou titulaires de minima sociaux créant leur entreprise » dans le but de faciliter l’accès au crédit bancaire des publics en difficulté.
 
@@ -5479,9 +5471,9 @@ a)  Microcrédit professionnel
 
 Le volet crédit professionnel solidaire du FCS facilite l’accès au prêt :
 
-·  des populations exclues du crédit bancaire désirant financer leur projet de création d’entreprise ;
+- des populations exclues du crédit bancaire désirant financer leur projet de création d’entreprise ;
 
-·  des entreprises ou associations contribuant à l’embauche de personnes en difficulté.
+- des entreprises ou associations contribuant à l’embauche de personnes en difficulté.
 
 Les données d’activité constituent un premier bilan qui pourra être complété :
 
@@ -5510,7 +5502,7 @@ Les crédits ouverts en LFI 2020 s’élevaient à 18 M€ en autorisations d�
 
 La dépense relative au fonds de cohésion sociale s’établit en 2020 à 17,28 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● L’aide aux créateurs ou repreneurs d’entreprise (AC(C)RE)
+### L’aide aux créateurs ou repreneurs d’entreprise (AC(C)RE)
 
 Dénommé ACCRE et limité jusqu’en 2018 aux seuls chômeurs qui créaient ou reprenaient une entreprise, ce dispositif a été élargi, à compter de l’année 2019, par l’article 13 de la loi de financement de la Sécurité sociale pour 2018 et renommé ACRE.
 
@@ -5557,7 +5549,7 @@ Les aides au développement des nouvelles formes d’emploi se composent de quat
 
 Pour cet ensemble, la dépense s’est élevée à 18,13 M€ en autorisations d’engagement et 16,24 M€ en crédits de paiement pour une budgétisation initiale de 6,95 M€ en autorisations d’engagement et de 8,88 M€ en crédits de paiement en LFI 2020 (hors crédits PIC venant abonder le dispositif CPE-GEIQ).
 
-### ● Les conventions pour la promotion de l’emploi- Groupements d’employeurs pour l’insertion et la qualification (CPE-GEIQ)
+- Les conventions pour la promotion de l’emploi- Groupements d’employeurs pour l’insertion et la qualification (CPE-GEIQ)
 
 Au niveau déconcentré, les CPE contribuent désormais aux parcours d’insertion qualification des personnes éloignées du marché du travail au sein des GEIQ.
 
@@ -5584,13 +5576,13 @@ Les actions suivantes ont ainsi été financées :
 
 - 0,2 M€ en autorisations d’engagement et 0,1 M€ en crédits de paiement pour assurer un financement complémentaire par le PIC de la tête de réseau GEIQ, et ainsi consolider leur action en faveur d’une stratégie de croissance de ce secteur.
 
-### ● Les crédits d’ingénierie et de conseil en promotion de l’emploi
+- Les crédits d’ingénierie et de conseil en promotion de l’emploi
 
 Ces crédits permettent le financement d’actions spécifiques auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi (mobilisation des partenaires, expérimentation d’actions innovantes), ainsi que le financement d’études réalisées en titre 3 par la délégation générale à l’emploi et à la formation professionnelle.
 
 En LFI 2020, le total des crédits dédiés à ces actions s’élève à 3 M€ en autorisations d’engagement et en crédits de paiement. La dépense d’intervention totale 2020 s’élève à 1,07 M€ en autorisations d’engagement et 1,04 M€ en crédits de paiement.
 
-### ● Convention pour la promotion de l’emploi (CPE) etes subventions de promotion de l’emploi
+- Convention pour la promotion de l’emploi (CPE) etes subventions de promotion de l’emploi
 
 Ces dispositifs visent à soutenir la création d’un environnement favorable au développement :
 
@@ -5614,7 +5606,7 @@ Les dispositifs relatifs à la création d’entreprises outre-mer sont les suiv
 
 - l’aide à la réduction du temps de travail à Mayotte.
 
-### ● Le projet initiative jeune (PIJ création)
+### Le projet initiative jeune (PIJ création)
 
 Le dispositif du PIJ-création consiste en une aide financière en capital, exonérée de charges sociales ou fiscales, dont le montant est déterminé en fonction des caractéristiques financières du projet et du nombre de personnes physiques bénéficiaires de l’aide (plusieurs associés peuvent, s’ils remplissent les conditions, bénéficier chacun de l’aide). Le dispositif est géré par l'ASP, sauf pour Saint-Pierre-et-Miquelon où les crédits sont directement versés par l’État.
 
@@ -5631,7 +5623,7 @@ La sous-consommation des crédits PIJ s’explique par une mise à disposition t
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises et autres collectivités.
 
-### ● Les primes à la création d'emploi et les primes à la création d'emplois des jeunes (PEJ) de Mayotte
+- Les primes à la création d'emploi et les primes à la création d'emplois des jeunes (PEJ) de Mayotte
 
 Les primes à la création d’emploi sont versées aux employeurs dans les départements d’outre-mer, à Saint-Pierre-et-Miquelon et à Mayotte, après agrément préfectoral, pour chaque emploi créé par les entreprises remplissant les conditions d’entrée dans le dispositif.
 
@@ -5645,7 +5637,7 @@ L'écart par rapport à la LFI s’explique par le redéploiement des crédits s
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises et autres collectivités.
 
-### ● L’aide à la réduction du temps de travail à Mayotte
+### L’aide à la réduction du temps de travail à Mayotte
 
 Dans le cadre de sa départementalisation, l’île de Mayotte se voit progressivement appliquer, depuis le 1er janvier 2018, le code du travail. En particulier, les entreprises doivent mettre en œuvre un temps de travail hebdomadaire de 35 heures et bénéficient en contrepartie du maintien des salaires, d’une aide financière de l’État, définie par l’article 35 de l’ordonnance n°2017-1491 du 25 octobre 2017.
 
@@ -5663,7 +5655,7 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises et autre
 
 ### 03.03 – Aide à l'embauche
 
-### ● Aide à l’embauche des jeunes
+### Aide à l’embauche des jeunes
 
 Une aide à l’embauche des jeunes de moins de 26 ans a été instaurée par le décret n°2020-982 du 5 août 2020, dans le cadre du plan de relance pour les jeunes #1jeune1solution, qui vise à permettre aux jeunes de faire face aux conséquences économiques et sociales de la crise sanitaire.
 
@@ -5684,7 +5676,7 @@ Les données arrêtées au 6 mars 2021 sont de 214 109 contrats conclus en 2020
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
-### ● Volontariat territorial en entreprise
+### Volontariat territorial en entreprise
 
 Le Volontariat Territorial en Entreprise (VTE) est un dispositif créé par le Gouvernement en novembre 2018 et géré par Bpifrance.
 
@@ -7264,11 +7256,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 11 764 995 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9214,11 +9202,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 10 484 282 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9925,7 +9909,7 @@ Une dépense de titre 2 est inscrite sur l'exercice 2020 en raison d'une erreur 
 
 Les dépenses de fonctionnement effectuées sur l’action n° 13 s’élèvent à 26,8 M€ en AE et 25,2 M€ en CP et se décomposent de la façon suivante :
 
-### • Les dépenses de fonctionnement hors SCSP : 13,3 M€ en AE et 11,8 M€ en CP
+- Les dépenses de fonctionnement hors SCSP : 13,3 M€ en AE et 11,8 M€ en CP
 
 <!-- tableau id=p258-t210 pages=258 -->
 •  Les dépenses de fonctionnement hors SCSP : 13,3 M€ en AE et 11,8 M€ en CP
@@ -9964,7 +9948,7 @@ Un dispositif d’appui aux réorganisations et aux évolutions managériales en
 <!-- p. 259 -->
 <!-- entete-page: PLR 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 259 -->
 
-### • La SCSP versée à l’INTEFP : 13,6 M€ en AE et en CP
+### La SCSP versée à l’INTEFP : 13,6 M€ en AE et en CP
 
 En 2020, cette SCSP s’est élevée à 13 594 690€ en AE et en CP. Opérateur de l’État, l’INTEFP est en charge de la formation initiale et continue des agents de la mission « Travail et emploi », affectés en administration centrale et en DI(R)ECCTE.
 

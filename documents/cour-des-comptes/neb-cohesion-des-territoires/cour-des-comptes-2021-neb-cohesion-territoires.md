@@ -1070,9 +1070,7 @@ En effet, l’intégralité des crédits consacrés aux aides personnelles au lo
 
 - les recettes issues des enchères de quotas carbone (420 M€) et de la taxe sur les logements vacants, contribuent au financement de l’Anah, et donc d’actions de rénovation de logements, qui ont à ce titre un impact favorable ;
 
-- la cotation favorable pour 349,6 M€ de la taxe spéciale d’équipement
-
-(TSE) est, comme on l’a vu, critiquable.
+- la cotation favorable pour 349,6 M€ de la taxe spéciale d’équipement (TSE) est, comme on l’a vu, critiquable.
 
 Le bilan environnemental des dépenses fiscales est quant à lui plus nuancé. Il évalue à 1,61 Md€ les dépenses favorables à l’environnement et à 1,14 Md€ les dépenses défavorables.
 
@@ -3150,9 +3148,7 @@ Corse
 
 2018
 
-- Le programme « Habiter Mieux » de l’agence nationale de l’habitat
-
-(Anah)
+- Le programme « Habiter Mieux » de l’agence nationale de l’habitat (Anah)
 
 2016
 

@@ -44,7 +44,7 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte de concours financiers, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
+- les évaluations de recettes annuelles du compte ;
 
 - les crédits annuels (autorisations d'engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
 
@@ -2339,8 +2339,6 @@ Conformément au projet stratégique Radio France 2022 approuvé par le Conseil 
 
 Méthodologie : le compte de résultat n’intègre pas les charges d’exploitation et les produits d’exploitation liés à des partenariats réciproques, qui se compensent et sont donc neutres dans le compte de résultat.
 
-•
-
 <!-- p. 75 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 75 -->
 
@@ -2493,11 +2491,11 @@ Pour France 24, l’indicateur d’appréciation globale est mesuré pour la cat
 
 * mesure effectuée sur la cible cadres et dirigeants
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
-→ Maghreboscope
+- Maghreboscope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
@@ -2505,7 +2503,7 @@ RFI
 
 Pour RFI, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus), public cible de la radio.
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de RFI.
 

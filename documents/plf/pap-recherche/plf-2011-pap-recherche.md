@@ -21515,9 +21515,7 @@ Les appels à projets concernant les écoles territoriales d’art poursuivent l
 
 Ces crédits d’intervention sont en grande partie réservés aux programmes transversaux de recherche menés dans les domaines de compétence du ministère de la culture et de la communication : recherches sur les patrimoines, recherches dans le domaine de la création, recherches sur les outils en lien avec la numérisation, recherches en socio-économie de la culture. Ces recherches sont menées au sein de l’équipe de recherche de l’accord cadre CNRS/MCC, dans des universités, des grandes écoles, des établissements publics et des associations. Ces crédits soutiennent également :
 
-- les projets retenus dans le cadre des programmes de recherche propre aux besoins de la recherche culturelle à moyen terme (2 à 4 ans), - ainsi que des actions liées à des programmes européens du 7e Programme Cadre de Recherche et Développement
-
-(PCRD) :
+- les projets retenus dans le cadre des programmes de recherche propre aux besoins de la recherche culturelle à moyen terme (2 à 4 ans), - ainsi que des actions liées à des programmes européens du 7e Programme Cadre de Recherche et Développement (PCRD) :
 
 - participation aux réseaux de recherche européen (Era-net) : NET HERITAGE (octobre 2008 à octobre
 

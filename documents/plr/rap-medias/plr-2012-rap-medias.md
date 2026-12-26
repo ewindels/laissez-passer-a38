@@ -2197,9 +2197,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses exécutées en 2012 en crédits de fonctionnement, à hauteur de 187,2 K€ en AE et 317,8 K€, correspondent :
 
-- à la couverture des restes à payer pour les frais techniques engagés en 2011 au titre de l'opération Carte musique
-
-(166,5 K€ en CP) ;
+- à la couverture des restes à payer pour les frais techniques engagés en 2011 au titre de l'opération Carte musique (166,5 K€ en CP) ;
 
 - aux frais afférents à deux opérations spéciales, le MIDEM (59,9 K€ en AE et 24 K€ en CP) et le Sommet culturel (127,3 K€ en AE et en CP). Par ailleurs la clôture en 2012 du marché passé en 2011 pour la fabrication des supports physiques de la Carte musique, qui a été exécuté pour un montant inférieur à celui de l'engagement initial, a entraîné le retrait technique des crédits engagés et non consommés au titre de cette opération. Le montant correspondant, soit 1,36 M€, a été pris en compte dans l'application comptable sous la forme d'une consommation négative d'AE, qui optiquement vient en déduction de la consommation réelle et explique le montant négatif de la consommation globale en AE affichée dans le tableau ci-dessus (-1,17 M€).
 

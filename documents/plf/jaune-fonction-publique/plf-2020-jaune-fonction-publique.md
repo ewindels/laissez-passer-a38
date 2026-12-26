@@ -2764,22 +2764,22 @@ Champ : Pour le FSPOEIE, pensions payées en titre définitif et pensions payée
 | Précédemment, depuis 2003, quatre réformes concernant la retraite des agents de la fonction publique ont été mises en œuvre visant essentiellement à maintenir l’équilibre et une certaine convergence progressive des régimes. |  |  |
 | La promulgation de la loi no 2003-775 du 21 août 2003 portant réforme des retraites a instauré un nouveau mode de calcul des pensions des fonctionnaires (voir schéma dans la Fiche thématique 5.3), avec une entrée en vigueur à compter du 1er janvier 2004. Sont ensuite intervenus les rendez-vous sur les retraites de 2008 qui ont étendu les modifications paramétriques. |  |  |
 | Les principaux points sont notamment : |  |  |
-| › • plein, sur celle applicable dans le régime général, à savoir 160 trimestres en 2008 puis 164 en 2012 ; | l’alignement de la durée de cotisation du régime des fonctionnaires, nécessaire pour avoir une retraite au taux |  |
-| ›› • de référence, et d’une surcote dès lors que cette durée d’assurance est supérieure à la durée de référence, au titre des trimestres de services accomplis au-delà de cette durée de référence et après l’âge légal d’ouverture des droits à la retraite, alors fixé à 60 ans ; | l’instauration progressive d’une décote lorsque la durée d’assurance tous régimes est inférieure à une durée |  |
-| ›› • durant laquelle l’agent remplit les conditions d’âge et, le cas échéant, de durée de services nécessaires à son admission à la retraite ; | les paramètres de calcul de la retraite dépendent désormais de l’année d’ouverture des droits, à savoir l’année |  |
+| › plein, sur celle applicable dans le régime général, à savoir 160 trimestres en 2008 puis 164 en 2012 ; | l’alignement de la durée de cotisation du régime des fonctionnaires, nécessaire pour avoir une retraite au taux |  |
+| ›› de référence, et d’une surcote dès lors que cette durée d’assurance est supérieure à la durée de référence, au titre des trimestres de services accomplis au-delà de cette durée de référence et après l’âge légal d’ouverture des droits à la retraite, alors fixé à 60 ans ; | l’instauration progressive d’une décote lorsque la durée d’assurance tous régimes est inférieure à une durée |  |
+| ›› durant laquelle l’agent remplit les conditions d’âge et, le cas échéant, de durée de services nécessaires à son admission à la retraite ; | les paramètres de calcul de la retraite dépendent désormais de l’année d’ouverture des droits, à savoir l’année |  |
 | ›› • | une modification du calcul de minimum garanti ; |  |
 | ›› • | la date de revalorisation annuelle des pensions unique ( avril ) à partir de 2009 ; |  |
-| ›› • conditions requises pour bénéficier du taux plein ; | l’élargissement du cumul emploi retraite intégral lorsque l’assuré atteint l’âge du taux plein ou remplit les |  |
-| • l’assouplissement des limites d’âge pour les catégories « actives », qui pourront poursuivre leur activité jusqu’à atteindre la limite d’âge de la catégorie sédentaire ; |  |  |
-| › • les anciens fonctionnaires de l’État, civils ou militaires, résidant dans certains départements ou territoires d’outre-mer. | l’extinction progressive de l’indemnité temporaire de retraite, qui consiste en une majoration de retraite pour |  |
+| ›› conditions requises pour bénéficier du taux plein ; | l’élargissement du cumul emploi retraite intégral lorsque l’assuré atteint l’âge du taux plein ou remplit les |  |
+| l’assouplissement des limites d’âge pour les catégories « actives », qui pourront poursuivre leur activité jusqu’à atteindre la limite d’âge de la catégorie sédentaire ; |  |  |
+| › les anciens fonctionnaires de l’État, civils ou militaires, résidant dans certains départements ou territoires d’outre-mer. | l’extinction progressive de l’indemnité temporaire de retraite, qui consiste en une majoration de retraite pour |  |
 | La réforme de 2003 a également ouvert la possibilité de partir à la retraite avant l’âge légal d’ouverture des droits pour les personnes ayant commencé leur carrière de manière précoce (dispositif dit de « carrière longue »). L’indexation des retraites a aussi été revue, avec une indexation non plus sur l’évolution des salaires mais sur celle des prix hors tabac. Un régime additionnel de retraite par points a également été créé pour les fonctionnaires : dans ce régime, les cotisations, sont assises sur les éléments de rémunération non soumis à cotisation pour pension dans la limite de 20 % du traitement indiciaire brut. |  |  |
 | › En 2008, en concertation avec les partenaires sociaux, l’Ircantec a connu une modification de sa gouvernance |  |  |
 | › et de certains paramètres : baisse progressive du rendement du régime par points (de 12,1 % à 7,75 % en 2018) et hausse progressive des taux théoriques de cotisation (de 4,5 % à 5,6 % en 2018 pour la tranche A et |  |  |
 | › de 14 % à 15,6 % en tranche B), le taux de cotisation effectif (« taux d’appel ») étant égal à 125 % du taux de cotisation théorique. |  |  |
 | La réforme des retraites opérée en 2010 (loi no 2010-1330 du 9 novembre 2010) prolonge l’effort entrepris en 2003 et modifie profondément les règles de pension pour les fonctionnaires notamment par : |  |  |
-| › • actives ; | le relèvement de deux ans des bornes d’âge de la retraite et durée minimale de services pour les catégories |  |
-| ›› • applicable, sous un plafond de la Sécurité sociale, pour les salariés non cadres relevant du régime général d’assurance vieillesse et de l’ARRCO ; | l’alignement progressif du taux de cotisation salariale pour pension des fonctionnaires sur le taux global |  |
-| • l’élargissement du champ du dispositif de retraite anticipée pour carrière longue (âge d’accès au dispositif fixé à 58 ou 59 ans pour les assurés ayant commencé leur carrière avant 16 ou 17 ans ou à 60 ans pour ceux ayant débuté leur activité avant 18 ans) ; |  |  |
+| › actives ; | le relèvement de deux ans des bornes d’âge de la retraite et durée minimale de services pour les catégories |  |
+| ›› applicable, sous un plafond de la Sécurité sociale, pour les salariés non cadres relevant du régime général d’assurance vieillesse et de l’ARRCO ; | l’alignement progressif du taux de cotisation salariale pour pension des fonctionnaires sur le taux global |  |
+| l’élargissement du champ du dispositif de retraite anticipée pour carrière longue (âge d’accès au dispositif fixé à 58 ou 59 ans pour les assurés ayant commencé leur carrière avant 16 ou 17 ans ou à 60 ans pour ceux ayant débuté leur activité avant 18 ans) ; |  |  |
 | › • | la mise en extinction progressive, accompagnée de dispositions transitoires, du dispositif de départ anticipé |  |
 | ›› sans condition d’âge pour les fonctionnaires parents de trois enfants justifiant de quinze ans de services, compter du 1er janvier 2012 ; |  | à |
 <!-- /tableau -->
@@ -10769,7 +10769,7 @@ Conformément au statut général de la fonction publique, le recrutement des ag
 
 - Écologie, Développement durable, Transports et Logement : Institut géographique national (IGN), Météo-France.
 
-###### – Ministères de l’enseignement : CNRS
+###### Ministères de l’enseignement : CNRS
 
 ###### A – Voies d’accès externes à la fonction publique de l’État
 
@@ -17189,11 +17189,11 @@ Pour les contractuels, leur rémunération peut être fixée par référence à 
 
 Les trois principaux indicateurs de suivi de l’évolution des rémunérations sont :
 
-###### – le salaire moyen ;
+- le salaire moyen ;
 
-###### – la rémunération moyenne des personnes en place (RMPP) ;
+- la rémunération moyenne des personnes en place (RMPP) ;
 
-###### – l’indice de traitement brut – grille indiciaire (ITB-GI).
+- l’indice de traitement brut – grille indiciaire (ITB-GI).
 
 Les évolutions de salaire sont calculées en euros courants et en euros constants. Les évolutions en euros constants sont calculées en tenant compte de la progression de l’indice des prix à la consommation, y compris tabac.
 

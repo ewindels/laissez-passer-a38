@@ -514,13 +514,13 @@ Le Pacte se décline ainsi en cinq axes auxquels le programme 304 contribuera de
 
 - Axe 1 « Prévention de la pauvreté dès le plus jeune âge » à travers un fonds d’innovation de la petite enfance (cofinancé avec la CNAF), le renforcement du dispositif des petits déjeuners à l’école en Outre-mer et les territoires les plus fragiles de l’hexagone, la création d’un pass’colo pour permettre, sous condition de ressources, l’accès des enfants âgés de 11 ans aux séjours
 
-##### • Axe 2 « Sortie de la pauvreté par l’activité et l’emploi »
+##### Axe 2 « Sortie de la pauvreté par l’activité et l’emploi »
 
 - Axe 3 « Accès aux droits essentiels » avec l’extension de l’expérimentation « Territoires zéro non recours » dans 28 nouveaux territoires, le renforcement de la domiciliation ainsi que de la lutte contre la précarité menstruelle
 
 - Axe 4 « Une transition écologique solidaire » avec le renforcement du programme « Mieux manger pour tous » et de la tarification sociale des cantines
 
-##### • Axe 5 « La mobilisation de tous les acteurs en faveur de la lutte contre la pauvreté » à travers des contractualisations rénovées de l’État avec les départements et les métropoles
+- Axe 5 « La mobilisation de tous les acteurs en faveur de la lutte contre la pauvreté » à travers des contractualisations rénovées de l’État avec les départements et les métropoles
 
 Enfin, le Pacte inclura un plan spécifique à destination des territoires ultramarins.
 
@@ -572,7 +572,7 @@ La mission d’écoute des victimes d’inceste, initiée par la CIIVISE (commis
 
 - Dans le cadre d’un second plan de lutte contre les violences faites aux enfants 2024-2027, le financement d’actions pour le renforcement des données sur les maltraitances subies dans l’enfance, l’amélioration de la connaissance du phénomène d’emprise sectaire au regard de l’environnement numérique, l’élaboration d’outils de prévention, de repérage et d’alerte sur les maltraitances dans les établissements sociaux et médico-sociaux prenant en charge des mineurs.
 
-##### • La coordination et le suivi de l’ensemble des acteurs et des politiques de l’enfance à l’échelle nationale et territoriale grâce à l’organisation d’un comité interministériel pour l’enfance.
+- La coordination et le suivi de l’ensemble des acteurs et des politiques de l’enfance à l’échelle nationale et territoriale grâce à l’organisation d’un comité interministériel pour l’enfance.
 
 Enfin, identifiée comme politique prioritaire du gouvernement, déploiement des 1000 premiers jours de l’enfant se poursuivra en 2024.
 
@@ -2173,15 +2173,15 @@ Depuis le 1er janvier 2023, les bénéficiaires de l’AAH peuvent travailler si
 
 La loi de finances pour 2023 a permis d’accompagner l’évolution des ESAT dans le cadre d’un plan d’action co-construit avec le secteur en 2021 qui permet, via le programme 157 de :
 
-##### • Soutenir la mobilisation des ESAT en matière d’accès de leurs travailleurs à des actions de formation pour développer leurs compétences et leur employabilité, y compris en milieu ordinaire de travail ;
+- Soutenir la mobilisation des ESAT en matière d’accès de leurs travailleurs à des actions de formation pour développer leurs compétences et leur employabilité, y compris en milieu ordinaire de travail ;
 
-##### • Renforcer les accompagnements et la fluidification des parcours professionnels.
+- Renforcer les accompagnements et la fluidification des parcours professionnels.
 
 Le projet de loi de finances pour 2024 s’inscrit dans la même dynamique avec :
 
 - La poursuite de l’annualisation de l’aide au poste permettant de dépasser temporairement le nombre de places en ESAT fixé par l’arrêté d’autorisation de fonctionnement, pour pallier les longs arrêts maladies et faciliter l’exercice du droit au retour ;
 
-##### • La poursuite des travaux liés à la refonte du système d’information des ESAT pour la demande de versement de l’aide au poste ;
+- La poursuite des travaux liés à la refonte du système d’information des ESAT pour la demande de versement de l’aide au poste ;
 
 - La convergence des droits des travailleurs en ESAT vers ceux reconnus aux salariés, avec notamment la prise en compte et la compensation par l’État via le programme 157 de la majoration de la rémunération des travailleurs en ESAT lors du travail dominical et le 1er mai.
 

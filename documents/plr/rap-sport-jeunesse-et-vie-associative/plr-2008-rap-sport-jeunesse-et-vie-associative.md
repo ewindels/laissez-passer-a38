@@ -1285,9 +1285,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le ministère a dû prendre en charge en 2008, dans le domaine du sport de haut niveau, des frais d’organisation de réunions, de déplacements d’experts et des membres du service à compétence national Préparation olympique et paralympique (POP) et des frais d’assistance juridique et financière pour la mise en œuvre du contrat de partenariat public-privé. Ces dépenses se sont élevées à 0,882 M€ d’AE et 0,320 M€ de CP (0,2M€ programmés dans le PAP2008). Les dépenses de fonctionnement courant  ont également permis de régler, en application du contrat de partenariat public privé portant sur la rénovation de la partie Nord de l’INSEP, le loyer de gardiennage du chantier, de maintenance des nouveaux bâtiments rénovés et d’hôtellerie à hauteur de 2,769 M€ d’AE et 3,320 M€ de CP. Ce montant supérieur aux prévisions budgétaires (2,549 inscrits au PAP) intègre notamment le coût d’immobilisation du chantier pendant les jours d’intempéries à la charge contractuelle de l’État (0,294 M€) ; ces dépenses qui sont assimilées à des charges d’investissement dans le cadre du contrat de partenariat ont été imputées par erreur en dépenses de fonctionnement. Les autres dépenses réalisées en 2008 (0,179 M€ d’AE et 0,737 M€ de CP) et non prévues au PLF 2008 ont donné lieu à des redéploiements pour permettre la prise en charge :
 
-- de diverses études techniques financées dans le cadre des travaux de rénovation des établissements relevant du ministère (0,129 M€ d’AE et 0,541 M€ de CP prévus budgétairement en titre 5) - du financement d’une étude d’impact économique et d’utilité sociale de la Coupe du monde de rugby 2007
-
-(0,05 M€ d’AE et 0,195 M€ de CP dépensés en 2008 à ce titre). Participation de l’État à la mise en œuvre de grands évènements sportifs : AE = 0€ ; CP = 0,175M€
+- de diverses études techniques financées dans le cadre des travaux de rénovation des établissements relevant du ministère (0,129 M€ d’AE et 0,541 M€ de CP prévus budgétairement en titre 5) - du financement d’une étude d’impact économique et d’utilité sociale de la Coupe du monde de rugby 2007 (0,05 M€ d’AE et 0,195 M€ de CP dépensés en 2008 à ce titre). Participation de l’État à la mise en œuvre de grands évènements sportifs : AE = 0€ ; CP = 0,175M€
 
 Dans le cadre du marché d’assistance au suivi de la concession du stade de France signé avec la SEM Plaine commune en 2007, le ministère  a consommé 0,175 M€ de CP soit 0,071M€ de plus que prévu, l’écart correspondant à la prise en charge de factures de l’année précédente adressée après la fin de gestion 2007. Les prestations réalisées en 2008 ont cependant été intégralement payées sur l’exercice, conformément à la programmation inscrite au PAP.
 
@@ -1682,24 +1680,24 @@ Crédits de paiement
 
 - Les produits d’exploitation ont atteint 269,6M€ à comparer à une prévision de 266M€ :
 
-● Les prélèvement sur le chiffre d’affaires de la Française des jeux ont atteint les montants plafonds (163M€ pour le prélèvement principal et 63M€ pour le prélèvement complémentaire). Le prélèvement complémentaire, destiné au financement du Programme National de Développement du Sport (PNDS), est arrivé à son terme ; il ne sera pas reconduit au delà ;
+- Les prélèvement sur le chiffre d’affaires de la Française des jeux ont atteint les montants plafonds (163M€ pour le prélèvement principal et 63M€ pour le prélèvement complémentaire). Le prélèvement complémentaire, destiné au financement du Programme National de Développement du Sport (PNDS), est arrivé à son terme ; il ne sera pas reconduit au delà ;
 
-● le produit des droits de retransmissions télévisuels (43,5 M€) dépasse l’objectif de 40M€. Les droits de retransmission négociés à la hausse, notamment en ce qui concerne ceux du football, explique cette amélioration de même que l’extension de l’assiette de la taxe aux diffusions numériques au 1er janvier 2008 ;
+- le produit des droits de retransmissions télévisuels (43,5 M€) dépasse l’objectif de 40M€. Les droits de retransmission négociés à la hausse, notamment en ce qui concerne ceux du football, explique cette amélioration de même que l’extension de l’assiette de la taxe aux diffusions numériques au 1er janvier 2008 ;
 
-● l’ajout de produits divers (0,08 M€) constitués de reversements de subventions pour lesquelles les actions soutenues n’ont pas été réalisées ; soit une exécution des produits d’exploitation à hauteur de 101,4%.
+- l’ajout de produits divers (0,08 M€) constitués de reversements de subventions pour lesquelles les actions soutenues n’ont pas été réalisées ; soit une exécution des produits d’exploitation à hauteur de 101,4%.
 
 - Les placements financiers de l’établissement ont permis de disposer en 2008 de 4M€ de ressources supplémentaires. S’agissant des dépenses de l’opérateur (246,8 M€), il est rappelé que le CNDS attribue des concours financiers sous forme de subventions d’équipement ou de fonctionnement aux associations sportives, aux collectivités territoriales et à certains organismes sportifs (244,69 M€).
 
-● Les subventions d’équipement sportifs, qui visent à soutenir la réalisation ou la rénovation sur tout le territoire d’équipements sportifs ont atteint un taux de réalisation de 68% (58,63M€) des crédits ouverts au budget. Ce taux, en progression par rapport à 2007 (58%), s’explique principalement par un cycle de paiement des subventions d’équipements plus long que les quatre années envisagées initialement. Cette constatation a conduit le Conseil d’administration du CNDS à valider  une nouvelle clef de répartition des engagements sur 6 années budgétaires au lieu de 4.
+- Les subventions d’équipement sportifs, qui visent à soutenir la réalisation ou la rénovation sur tout le territoire d’équipements sportifs ont atteint un taux de réalisation de 68% (58,63M€) des crédits ouverts au budget. Ce taux, en progression par rapport à 2007 (58%), s’explique principalement par un cycle de paiement des subventions d’équipements plus long que les quatre années envisagées initialement. Cette constatation a conduit le Conseil d’administration du CNDS à valider une nouvelle clef de répartition des engagements sur 6 années budgétaires au lieu de 4.
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Sport Programme n° 219 OPÉRATEURS PLR 2008 -->
 
-● Les subventions de fonctionnement attribuées au niveau local (part territoriale) et celles allouées au niveau national présentent un taux de réalisation respectivement de 98% et de 99% par rapport aux prévisions budgétaires. L’exercice 2008 aboutit à un excédent qui s’explique par :
+- Les subventions de fonctionnement attribuées au niveau local (part territoriale) et celles allouées au niveau national présentent un taux de réalisation respectivement de 98% et de 99% par rapport aux prévisions budgétaires. L’exercice 2008 aboutit à un excédent qui s’explique par :
 
-● Des recettes supérieures aux prévisions de l’ordre de 5,6M€ provenant essentiellement des recettes issues des droits de retransmissions télévisuelles et de diffusion numérique ainsi que des plus values financières,
+- Des recettes supérieures aux prévisions de l’ordre de 5,6M€ provenant essentiellement des recettes issues des droits de retransmissions télévisuelles et de diffusion numérique ainsi que des plus values financières,
 
-● Des dépenses inférieures aux prévisions de 31,1M€ s’expliquant principalement par des demandes de paiements de subventions d’équipement n’atteignant pas celles envisagées lors du vote du budget primitif, une moindre exécution pour les subventions de fonctionnement ainsi que pour les dépenses en compte propre En gestion 2008, les effectifs du CNDS sont demeurés sous le plafond des ETPT de l’établissement. Un contrat de performance est actuellement en cours de négociation avec le CNDS. L’établissement  a apporté une contribution décisive via la part territoriale dans les résultats constatés en 2008 relatifs à la hausse de la pratique sportive licenciée et dans la mobilisation des moyens en faveur des publics cible : handicapés, jeunes filles et femmes, publics socialement défavorisées (cf. indicateurs du RAP). ECOLES NATIONALES DES SPORTS
+- Des dépenses inférieures aux prévisions de 31,1M€ s’expliquant principalement par des demandes de paiements de subventions d’équipement n’atteignant pas celles envisagées lors du vote du budget primitif, une moindre exécution pour les subventions de fonctionnement ainsi que pour les dépenses en compte propre En gestion 2008, les effectifs du CNDS sont demeurés sous le plafond des ETPT de l’établissement. Un contrat de performance est actuellement en cours de négociation avec le CNDS. L’établissement a apporté une contribution décisive via la part territoriale dans les résultats constatés en 2008 relatifs à la hausse de la pratique sportive licenciée et dans la mobilisation des moyens en faveur des publics cible : handicapés, jeunes filles et femmes, publics socialement défavorisées (cf. indicateurs du RAP). ECOLES NATIONALES DES SPORTS
 
 ### FINANCEMENT DE L’ÉTAT
 
@@ -3072,9 +3070,7 @@ CP (+18,1%), qui résulte essentiellement de la prise en compte des 2 M€ vers�
 
 2,4 M€ en CP  (-24,08 %)
 
-- La sous-action « Accès à des loisirs de qualité » est en baisse de 0,19€ en AE (-0,88 %) et de 0,02 M€ en CP
-
-(-0,11 %)
+- La sous-action « Accès à des loisirs de qualité » est en baisse de 0,19€ en AE (-0,88 %) et de 0,02 M€ en CP (-0,11 %)
 
 <!-- p. 95 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 95 -->
@@ -3093,9 +3089,7 @@ Ce glissement est dû aux montants non utilisés par le FONJEP relatifs à l’a
 
 - La sous-action « INJEP » est sans changement mais en additionnant les crédits de l’action 2 et 3 destinés à l’INJEP, on constate une diminution générale de 0,27 M€ (-5,4 %). L’action 4 « protection des jeunes » a évolué fortement et de façon beaucoup plus importante en AE qu’en CP : baisse de 1,23 M€ en AE (-72,6 %) et de 0,19 M€ en CP (-10,27 %), cette différence s’expliquant par l’importance des charges à payer en l’absence de reports. L’action 5 « Promotion de l’animation et de l’encadrement associatif » a connu une baisse symétrique en AE et CP de 1,6 M€, (-16,6 %) mais les diminutions sont variables selon les sous-actions :
 
-- La sous-action « observation des différents aspects de l’animation » est en baisse de 0,46 M€ en AE et CP
-
-(-54,5 %)
+- La sous-action « observation des différents aspects de l’animation » est en baisse de 0,46 M€ en AE et CP (-54,5 %)
 
 - La sous-action « accompagnement de la formation des bénévoles (BAFA, BAFD) » est en baisse de 0,6 M€ en AE et CP (-16,4 %)
 
@@ -4936,15 +4930,23 @@ Les actions suivantes ont été réalisées :
 <!-- p. 150 -->
 <!-- entete-page: 150 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-En ce qui concerne les journées de formation, l’écart entre la prévision globale et le réalisé s’explique par l’annulation de stages de formation, liée à l’insuffisance du nombre d’inscrits et aux moindres demandes de formation résultant le plus souvent de l’accroissement de la charge de travail des agents. ● Les plans régionaux de formation (PRF)
+En ce qui concerne les journées de formation, l’écart entre la prévision globale et le réalisé s’explique par l’annulation de stages de formation, liée à l’insuffisance du nombre d’inscrits et aux moindres demandes de formation résultant le plus souvent de l’accroissement de la charge de travail des agents.
 
-En 2008, 10239 journées de formation ont été réalisées pour un coût de 0,937 M€ en CP soit un coût moyen de la journée de 91 €. ● Le plan de formation de l’administration centrale (PAC)
+- Les plans régionaux de formation (PRF)
 
-1994 journées de formation ont été organisées au profit des agents de l’administration centrale. Les crédits consacrés à ce dispositif ont été de 0,123 M€ en CP soit un coût moyen de la journée de 62 €. ● Le plan de formation spécifique des CTS
+En 2008, 10239 journées de formation ont été réalisées pour un coût de 0,937 M€ en CP soit un coût moyen de la journée de 91 €.
+
+- Le plan de formation de l’administration centrale (PAC)
+
+1994 journées de formation ont été organisées au profit des agents de l’administration centrale. Les crédits consacrés à ce dispositif ont été de 0,123 M€ en CP soit un coût moyen de la journée de 62 €.
+
+- Le plan de formation spécifique des CTS
 
 Engagé dès 2007 à l’initiative de la direction des sports, ce plan a sollicité les crédits de formation du programme « conduite et pilotage » pour financer en particulier la réalisation des référentiels professionnels des DTN, DTN adjoints et entraîneurs nationaux ● Les plans de formation internes aux instituts et aux écoles
 
-Ces actions de formation financées ont été consacrées aux personnels des instituts et des écoles. Ces plans sont consacrés plus particulièrement au financement de formations très spécifiques à destination des personnels dont les missions et activités sont le plus souvent très spécialisées et en constante évolution (métiers de l’école nationale de voile, de l’école nationale d’équitation, de l’école nationale de ski et d’alpinisme,…). ● Les actions de formation particulières conventionnées avec l’INSEP
+Ces actions de formation financées ont été consacrées aux personnels des instituts et des écoles. Ces plans sont consacrés plus particulièrement au financement de formations très spécifiques à destination des personnels dont les missions et activités sont le plus souvent très spécialisées et en constante évolution (métiers de l’école nationale de voile, de l’école nationale d’équitation, de l’école nationale de ski et d’alpinisme,…).
+
+- Les actions de formation particulières conventionnées avec l’INSEP
 
 Elles concernent essentiellement l’organisation de journées de formation permettant, sous des formes variées (conférences, colloques, congrès, séminaires…), de mettre à disposition des cadres sportifs des connaissances de pointe dans les domaines qui concernent la physiologie du sport, la santé des sportifs, le droit ou l’économie du sport, etc. Les actions de formation (PNF) ont vocation à être prioritairement organisées dans les établissements sous tutelle du ministère. Lorsque le financement de ces actions excède un montant de 150 000 €, le ministère établit des conventions spécifiques annuelles ou pluriannuelles avec des établissements sous tutelle (INSEP, INJEP et CREPS de Mâcon, opérateurs de formation statutaire des agents du ministère). Pour les autres actions du PNF, le ministère délègue aux responsables de BOP régionaux des crédits leur permettant de régler sur facture après service fait, le montant de chaque stage de formation organisé principalement dans les CREPS ou dans toute autre structure publique ou privée. Par ailleurs, le ministère fait également appel à des prestataires de formation du secteur privé notamment pour certaines formations (cours de langue, stages informatiques). Ce mode d’organisation a justifié en exécution l’imputation des dépenses sur les catégories 31 (prestataires privés) et 32 (établissements, opérateurs de l’État).
 
@@ -5067,9 +5069,11 @@ La maintenance du réseau ARIANE qui relie les 160 sites du ministère depuis 20
 <!-- p. 154 -->
 <!-- entete-page: 154 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-●  Téléphonie (AE=0,350 M€, CP=0,379 M€)
+- Téléphonie (AE=0,350 M€, CP=0,379 M€)
 
-L’action inclut les dépenses de téléphonie de l’administration centrale correspondant aux dépenses de maintenance de l’autocommutateur ainsi qu’aux dépenses d’abonnements et de communications. La dépense en téléphonie mobile a fortement décru en 2008, grâce à la mise en place au mois d’août d’un nouveau marché de téléphonie mobile, « raccroché » à l’accord-cadre interministériel OPACHE. ●  Développement d’applications et assistance à la maîtrise d’ouvrage (AE=0,715 M€, CP=0,648 M€)
+L’action inclut les dépenses de téléphonie de l’administration centrale correspondant aux dépenses de maintenance de l’autocommutateur ainsi qu’aux dépenses d’abonnements et de communications. La dépense en téléphonie mobile a fortement décru en 2008, grâce à la mise en place au mois d’août d’un nouveau marché de téléphonie mobile, « raccroché » à l’accord-cadre interministériel OPACHE.
+
+- Développement d’applications et assistance à la maîtrise d’ouvrage (AE=0,715 M€, CP=0,648 M€)
 
 Ces actions ont concerné les projets relatifs aux métiers du sport, de la jeunesse et de la vie associative, les études et les développements pour le maintien des applications existantes et la mise en place de nouveaux dispositifs. Pour les services déconcentrés, les dépenses d’informatique et de télécommunication se sont établies à 3,064M€ en CP. Elles couvrent en particulier la rénovation des postes du parc bureautique, l’entretien des matériels et des logiciels et le développement d’applications informatiques locales qui complètent les systèmes d’information gérés par l’administration centrale. Les dépenses de téléphonie (maintenance des installations, abonnements fixes et mobiles) ont été de 1,117 M€ en CP. A l’instar des années précédentes, des remplacements de système de téléphonie sont intervenus sur quatre ou cinq sites, l’administration centrale ayant contribué pour un montant total de 0,100 M€ au financement de ces nouveaux systèmes.
 

@@ -5961,7 +5961,7 @@ La contribution au CAS « Pensions » tient compte de la hausse du taux de contr
 | Total | 946,17 |
 <!-- /tableau -->
 
-##### • Rubrique « Socle d’Exécution Retraité » :
+- Rubrique « Socle d’Exécution Retraité » :
 
 La ligne « Autres » des dépenses débasées du socle d’exécution 2025, comprend les indemnités de rupture conventionnelle (2 M€), les indemnités de télétravail (1 M€), les indemnités d’éloignement (1,1 M€) et les retenues pour service non fait (-0,14 M€).
 
@@ -5976,7 +5976,7 @@ Le GVT négatif de -5,97 M€, hors contribution au CAS « Pensions » est prév
 <!-- p. 157 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 157 -->
 
-##### • Rubrique « Rebasage de dépenses au profil atypique » - hors GIPA :
+- Rubrique « Rebasage de dépenses au profil atypique » - hors GIPA :
 
 Les indemnités forfaitaires versées au titre du compte épargne temps (CET) sont estimées à 8,36 M€. La ligne « autres » correspond notamment aux indemnités de télétravail, aux indemnités d’éloignement, et aux indemnités de rupture conventionnelle.
 

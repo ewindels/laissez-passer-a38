@@ -2453,11 +2453,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 364 033 505 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6340,11 +6336,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 1 488 384 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7951,11 +7943,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 356 691 441 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8045,7 +8033,7 @@ Entre 2018 et 2019, le coût moyen de fonctionnement des services par agent est 
 <!-- p. 194 -->
 <!-- entete-page: 194 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### ♦ DEPENSES DE FONCTIONNEMENT
+### DEPENSES DE FONCTIONNEMENT
 
 Le tableau ci-dessous détaille l'exécution des crédits 2019 par poste de dépense. Celle-ci est en sur-exécution à la fois en AE (+29,65 M€) et en CP (+1,36 M€) par rapport à la programmation 2019.
 
@@ -8076,7 +8064,7 @@ Les projets commencés avant 2019 devaient, conformément aux accords entre la C
 
 Certaines dépenses relevant du T2 ont été imputées sur l’action 01 « Fonctionnement courant » et constituent des erreurs (0,46 M€ en AE et en CP).
 
-### ♦DEPENSES D’INVESTISSEMENT
+### DEPENSES D’INVESTISSEMENT
 
 Les crédits d'investissement ouverts en 2019 s'élèvent à 11,56 M€ en AE et CP sur l'action 01.
 
@@ -8114,7 +8102,7 @@ Les dépenses de téléphonie-internet s'élèvent à 0,49 M€, pour une progr
 
 La sous-unité budgétaire « Système d’information et de communication (SIC) » comprend aux dépenses de « Services d’hébergement applicatif » et « Domaine applicatif métier ». Sous-exécutées, ces dépenses s’élèvent à 0,34 M€.
 
-### ♦ DEPENSES D’INTERVENTION
+### DEPENSES D’INTERVENTION
 
 Les dépenses imputées sur le titre 6 dans les différentes catégories correspondent :
 

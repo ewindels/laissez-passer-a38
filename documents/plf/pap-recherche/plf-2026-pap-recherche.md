@@ -4269,7 +4269,7 @@ Ses missions fondamentales : accompagner les étudiants au quotidien, en proposa
 
 Le ministère dispose d’un nouvel outil de gestion des bourses, depuis la rentrée 2025, qui vise à faciliter les démarches des gestionnaires et des étudiants. Les travaux sur la simplification du dispositif des bourses sur critères sociaux et de refonte de la réglementation se poursuivent et pourront s’appuyer sur ce nouvel outil. C’est également pour faciliter l’accès aux droits des étudiants que le ministère lance en coopération avec le ministère des solidarités la démarche « Campus 0 non recours » pour faciliter l’accès aux droits des étudiants dans le cadre de démarches communes entre acteurs de l’enseignement supérieur (établissements, Crous, etc.) et de l’action sociale.
 
-##### • Améliorer le bien-être et les conditions de vie des étudiants au travers notamment de la santé et de l’accès au logement
+- Améliorer le bien-être et les conditions de vie des étudiants au travers notamment de la santé et de l’accès au logement
 
 La santé des étudiants constitue un enjeu majeur des politiques en faveur de la vie étudiante et de la réussite, notamment sur les questions de santé mentale. L’accompagnement des étudiants passe par le soutien aux services de santé étudiante, et la poursuite de dispositifs reconnus pour accompagner les étudiants en situation de mal-être psychologique, comme c’est le cas avec Santé Psy Étudiant qui connaît une forte expansion en cette année 2025 où la santé mentale a été désignée comme Grande cause nationale. Ainsi, ce sont plus de 160 000 consultations financées au premier semestre 2025, soit pratiquement autant que durant toute l’année 2024.
 
@@ -4278,7 +4278,7 @@ En matière de logement, le plan national annoncé dès le début de l’année 
 <!-- p. 119 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
-##### • Améliorer l’accueil des étudiants en situation de handicap (ESH) ou à besoins particuliers L’objectif du MESR est de garantir à chacun un accompagnement adapté, quel que soit son parcours ou ses besoins.
+- Améliorer l’accueil des étudiants en situation de handicap (ESH) ou à besoins particuliers L’objectif du MESR est de garantir à chacun un accompagnement adapté, quel que soit son parcours ou ses besoins.
 
 Afin de garantir un suivi régulier et coordonné des actions en faveur des ESH, un comité national de suivi de l’université inclusive a été créé. Par ailleurs, dans le cadre de la Conférence nationale du handicap de 2023, le ministère s’est engagé à renforcer l’accessibilité des campus, des formations, des outils numériques et des services à l’étudiant, y compris ceux liés à la vie étudiante.
 
@@ -4307,7 +4307,7 @@ La compensation de 2,30 € par repas à 1 € (accessible aux étudiants boursi
 
 La loi du 13 avril 2023 visant à favoriser l’accès de tous les étudiants à une offre de restauration à tarif modéré a posé le principe que tous les étudiants puissent bénéficier d’une offre de restauration à tarif modéré à proximité de leur lieu d’études ou d’une aide financière dans le cas contraire. L’aide financière effective depuis le début 2025 concerne déjà plus de 50 000 bénéficiaires issus d’environ 400 établissements. En outre, le développement de la contractualisation avec des structures partenaires pour proposer aux étudiants une offre équilibrée et à tarif social se poursuit en complément des quelques 800 implantations actuelles de restauration.
 
-##### • Poursuivre la dynamique d’animation territoriale de la vie étudiante
+- Poursuivre la dynamique d’animation territoriale de la vie étudiante
 
 Le MESR a souhaité inscrire le bien-être étudiant dans les politiques de vie étudiante et favoriser l’ancrage territorial pour une meilleure prise en compte des besoins des étudiants. Les établissements se sont approprié les politiques publiques prioritaires à travers les schémas directeurs de vie étudiante (SDVE) et les contrats d’objectifs de moyens et de performance (COMP). Le rôle des rectorats de région académique en matière d’animation des politiques de vie étudiante a été renforcé dans une logique de déconcentration et de proximité. Ces derniers sont mandatés par la DGESIP pour accompagner les établissements et les CROUS dans la dynamique de la contribution de vie étudiante et de campus (CVEC), dans un double objectif de résorption des reliquats et de transparence sur l’usage. La Cour des comptes, dans son rapport d’initiative citoyenne publié en mai 2025, tout en insistant sur ces marges d’amélioration, a mis en avant les bénéfices réels que constitue la mise en place de la CVEC pour les étudiants.
 
@@ -7273,7 +7273,7 @@ Dépenses d’intervention : transferts aux autres collectivités (titre 6, cat�
 
 - Centre international de rencontres mathématiques (CIRM) : 0,38 M€ Unité mixte de service placée sous la responsabilité conjointe du CNRS et de la Société mathématique de France (SMF), en partenariat avec Aix-Marseille Université, le CIRM, créé en 1970, est un des grands instruments de la recherche en mathématiques en France. Doté d’une structure d’hébergement, il est dédié à l’accueil de rencontres dans le domaine des mathématiques et organise à ce titre des conférences et séminaires en proposant un environnement de très haut niveau.
 
-##### – Centre international de mathématiques pures et appliquées (CIMPA) : 0,25 M€
+- Centre international de mathématiques pures et appliquées (CIMPA) : 0,25 M€
 
 Centre de l’UNESCO, le CIMPA est une association internationale créée à Nice en 1978 et hébergée par Université Côte d’Azur. Son objectif est de promouvoir la coopération internationale au profit des pays en développement, dans le domaine de l’enseignement supérieur et la recherche en mathématiques et dans les disciplines connexes, l’informatique notamment.
 

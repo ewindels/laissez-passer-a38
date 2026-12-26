@@ -1572,9 +1572,7 @@ En 2025, les fonds de garantie affectés aux risques à venir, hors gestion pour
 
 Deux catégories de fonds de garantie dotés par l'Etat sont à distinguer, les fonds en gestion normale et les fonds en gestion spécifique :
 
-- Les fonds en gestion normale rentrent dans un cadre précis de suivi du provisionnement et de
-
-que la société fasse face à un jugement de redressement judiciaire), la banque « met en jeu » la garantie, c’est-à-dire qu’elle demande à être indemnisée. La banque doit ensuite faire en sorte de récupérer le maximum de sa créance. Quand elle a effectué les diligences nécessaires, elle peut être indemnisée par Bpifrance à hauteur de la partie garantie de sa créance qu’elle n’a pas su récupérer.
+- Les fonds en gestion normale rentrent dans un cadre précis de suivi du provisionnement et de que la société fasse face à un jugement de redressement judiciaire), la banque « met en jeu » la garantie, c’est-à-dire qu’elle demande à être indemnisée. La banque doit ensuite faire en sorte de récupérer le maximum de sa créance. Quand elle a effectué les diligences nécessaires, elle peut être indemnisée par Bpifrance à hauteur de la partie garantie de sa créance qu’elle n’a pas su récupérer.
 
 [^26]: 26 La Garantie Bpifrance fonctionne en perte finale. Lorsqu’un événement de crédit se produit (par exemple une succession d’impayés ou le fait
 
@@ -1897,9 +1895,7 @@ Le tableau en note 21-2 (Résultat) reprend ces éléments et constitué en colo
 
 Dans les deux tableaux, l’ensemble des dispositifs Innovation gérés dans les comptes de Bpifrance est regroupé en ligne.
 
-- FGI
-
-o Aides à Innovation – ISI - PMII (FGI – AI ; FGI-ISI-2009 ; PMII – ISI 2008)
+- FGI o Aides à Innovation – ISI - PMII (FGI – AI ; FGI-ISI-2009 ; PMII – ISI 2008)
 
 o ETAT PIA4 (AGI COEF+SUB ; FNI - FISO)
 
@@ -1907,9 +1903,7 @@ o ETAT PIA4 (AGI COEF+SUB ; FNI - FISO)
 <!-- entete-page: o o FII (AI COEF+SUB; DEEP Tech FII + Bourse French Tech) ETAT AUTRES (OUTRE-MER ; FISO 2 ; Transition Agroécologique) -->
 <!-- pied-page: 57 -->
 
-- Fonds Partenaires et Régionaux
-
-o FRI2 (conventions régionales)
+- Fonds Partenaires et Régionaux o FRI2 (conventions régionales)
 
 o Aides sur financement partenaires (autres conventions régionales et historiques)
 

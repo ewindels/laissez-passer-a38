@@ -1221,11 +1221,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1672,11 +1668,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2353,11 +2345,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2509,11 +2497,11 @@ France 24
 
 Pour France 24, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus).
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24
 
-→ Maghreboscope
+- Maghreboscope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
@@ -2524,7 +2512,7 @@ RFI
 
 Pour RFI, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus), public cible de la radio.
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de RFI.
 
@@ -3217,11 +3205,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3385,13 +3369,13 @@ Assurer la conservation et la valorisation du patrimoine audiovisuel
 
 Le présent objectif, qui correspond à l’une des missions que l’INA s’est vu confier par la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, est évalué à l’aune de deux indicateurs de performance :
 
-##### – Part des fonds menacés de dégradation, sauvegardés en numérique :
+- Part des fonds menacés de dégradation, sauvegardés en numérique :
 
 Fin 2002, une cartographie des fonds en danger avait été élaborée par le cabinet Veritas, qui a servi de base à l’élaboration des COM 1 et 2 tout en fixant la fin du plan de sauvegarde et de numérisation (PSN) à l’horizon 2015. Le périmètre initial de ce plan de sauvegarde couvrait les fonds télévisuels ainsi que les fonds radiophoniques conservés sur des supports obsolètes, soit 759 400 heures.
 
 À ce périmètre initial sont venus s’ajouter les fonds régionaux, ultramarins, ou les migrations sur supports numériques plus récents, portant le volume total à 2 011 335 heures. Une actualisation du périmètre a été réalisée en 2015. Toutefois, malgré cette actualisation, le chiffre de référence reste une valeur relative, dans la mesure où de nouveaux reliquats de fonds menacés à sauvegarder continuent à apparaître régulièrement.
 
-##### – Nombre de vidéos vues en ligne par le grand public :
+- Nombre de vidéos vues en ligne par le grand public :
 
 L’un des objectifs des COM 3 et 4 était de restituer au public, dans le respect des ayants droit, les images et les sons qui constituent la mémoire collective de ces soixante dernières années.
 
@@ -3891,11 +3875,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4448,11 +4428,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

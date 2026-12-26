@@ -10924,9 +10924,7 @@ PISA et INES, indicateurs de l’éducation, l’agence européenne pour le dév
 
 - financement de projets éducatifs via le comité national des jeux de la francophonie Nice/France 2013 ;
 
-- défense de la langue française au travers de contributions à l’association internationale des maires francophones
-
-(AIMF) et à la conférence des ministres de l’éducation des Etats et gouvernements de la francophonie (CONFEMEN).
+- défense de la langue française au travers de contributions à l’association internationale des maires francophones (AIMF) et à la conférence des ministres de l’éducation des Etats et gouvernements de la francophonie (CONFEMEN).
 
 <!-- p. 300 -->
 <!-- entete-page: 300 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2013 -->

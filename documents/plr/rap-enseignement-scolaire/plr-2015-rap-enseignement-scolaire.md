@@ -12884,9 +12884,7 @@ En 2015, ces crédits ont permis de financer :
 
 - l’animation des 35 réseaux géographiques de coopération internationale (0,24 M€) ;
 
-- le soutien au programme GECO-GLEN visant à développer des activités de solidarité internationale et la
-
-mise en place d’outils pour les animateurs de réseaux et les élèves et étudiants ayant effectué ou ayant des projets de mobilité internationale (0,06 M€) ;
+- le soutien au programme GECO-GLEN visant à développer des activités de solidarité internationale et la mise en place d’outils pour les animateurs de réseaux et les élèves et étudiants ayant effectué ou ayant des projets de mobilité internationale (0,06 M€) ;
 
 - l’organisation de journées régionales de la coopération internationale.
 

@@ -7927,7 +7927,7 @@ L’État prend en charge la rémunération des maîtres d’internat et des sur
 
 Cette enveloppe va permettre de financer les deux dispositifs suivants :
 
-### – Comités d’éducation à la santé et à la citoyenneté : 1 020 000 €
+- Comités d’éducation à la santé et à la citoyenneté : 1 020 000 €
 
 Créés par la circulaire n° 98-108 du 1er juillet 1998, les comités d’éducation à la santé et à la citoyenneté (CESC) présidés par les chefs d’établissement et associant notamment les membres de la communauté éducative, définissent et mettent en œuvre l’éducation préventive en matière de conduites à risques et de dépendances. Le décret n° 2005-1145 du 9 septembre 2005 inscrit le CESC dans la politique éducative de tous les établissements.
 
@@ -7936,7 +7936,7 @@ Créés par la circulaire n° 98-108 du 1er juillet 1998, les comités d’édu
 
 Les crédits consacrés aux CESC permettent de financer des actions d’information, la diffusion de brochures, de supports pédagogiques et des frais de fonctionnement.
 
-### – Fonds de vie lycéenne : 2 500 000 €
+### Fonds de vie lycéenne : 2 500 000 €
 
 Institué dans chaque lycée, le fonds de vie lycéenne (FVL) permet de soutenir les initiatives des élèves dans l’animation de leur établissement. En application de la circulaire n° 2014-092 du 16 juillet 2014 relative à la vie lycéenne visant à redynamiser l’engagement et la participation des lycéens au sein de l’établissement, l’engagement des élèves est favorisé notamment par le déploiement des orientations suivantes :
 
@@ -8484,7 +8484,7 @@ L’ASP est chargée d’assurer les versements aux communes pour le compte de l
 
 ### Subventions aux associations assurant la mise en œuvre de politiques éducatives : 61 333 015 €
 
-### – Les conventions pluriannuelles d’objectifs (CPO) : 54 588 000 €
+- Les conventions pluriannuelles d’objectifs (CPO) : 54 588 000 €
 
 Des conventions pluriannuelles d’objectifs (CPO) lient le ministère à certaines associations menant des actions en complémentarité de l’enseignement public. Ces actions s’inscrivent dans les objectifs des politiques publiques conduites par le ministère et portent principalement sur les domaines suivants : apprentissage de la citoyenneté, accompagnement éducatif, actions en faveur de publics à besoin éducatif particulier, actions de formation notamment en faveur des enseignants. Ces associations sont des partenaires directs de diverses priorités ministérielles dont la scolarisation des élèves handicapés, la lutte contre le décrochage et la réforme des rythmes scolaires.
 
@@ -8493,7 +8493,7 @@ En 2021, les conventions pluriannuelles d’objectifs, arrivées à échéance e
 <!-- p. 232 -->
 <!-- entete-page: 232 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### – Les autres associations, les groupements d’intérêt public et établissements publics : 6 745 015 €
+- Les autres associations, les groupements d’intérêt public et établissements publics : 6 745 015 €
 
 Cette dotation permet entre autres d’assurer un appui financier plus ponctuel à diverses associations ou établissements dont les actions s’inscrivent dans les objectifs des politiques publiques conduites par le ministère.
 
@@ -15785,7 +15785,7 @@ Ces moyens se répartissent en :
 
 - Moyens d’appui et de modernisation du système d’enseignement public (16 145 516 € en hors titre 2): Sont concernés les moyens de fonctionnement, d’équipement et de construction des établissements des collectivités et territoires d’outre-mer, qui sont à la charge de l’État. Le financement de l’établissement public national de Rambouillet, les moyens attribués aux établissements nationaux pour l’appui aux EPLEFPA et la modernisation du système d’information de l’enseignement agricole, sont également comptabilisés dans cette rubrique.
 
-### • Réparation des accidents du travail des élèves et des étudiants (2 296 109 € en AE=CP en hors titre 2)
+- Réparation des accidents du travail des élèves et des étudiants (2 296 109 € en AE=CP en hors titre 2)
 
 - Visite médicale des élèves en stage (1 257 350 € en AE=CP en hors titre 2) : Cette enveloppe finance les visites médicales obligatoires des élèves mineurs de 15 ans devant effectuer des travaux dangereux pendant leur stage.
 
@@ -15971,18 +15971,18 @@ Cette action regroupe :
 
 Ces moyens se répartissent principalement en :
 
-### • Enseignement agricole privé à temps plein (242 245 530 € en titre 2 et 131 750 000 € en hors titre 2)
+- Enseignement agricole privé à temps plein (242 245 530 € en titre 2 et 131 750 000 € en hors titre 2)
 
 Le code rural et de la pêche maritime (articles L. 813-8 et R. 813-38) dispose que l’État verse une subvention de fonctionnement aux établissements d’enseignement agricole privés. Le ministère assure par ailleurs la rémunération des enseignants et documentalistes liés à l’État par un contrat de droit public.
 
-### • Enseignement agricole privé du rythme approprié (220 750 000 € en hors titre 2)
+- Enseignement agricole privé du rythme approprié (220 750 000 € en hors titre 2)
 
 Le code rural et de la pêche maritime (articles L. 813-9 et R. 813-46) dispose que l’État verse une aide financière aux établissements d’enseignement agricole privés du rythme approprié. Il faut distinguer dans ce cadre deux types d’enseignement, le rythme alternant sous statut scolaire (maisons familiales rurales, MFR) et le rythme dit « autre » (établissements rattachés à l’Union nationale rurale d’éducation et de promotion, UNREP, à dominante médico-sociale). Ce dernier bénéficie de taux d’encadrement sensiblement plus élevés afin de prendre en compte la spécificité des publics accueillis qui présentent parfois des difficultés médicales, sociales ou familiales.
 
 <!-- p. 417 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 417 -->
 
-### •Subventions aux fédérations et aux organismes de formation (4 040 000 € en hors titre 2)
+### Subventions aux fédérations et aux organismes de formation (4 040 000 € en hors titre 2)
 
 Il s'agit des subventions de fonctionnement des fédérations des établissements privés et du financement de la formation des enseignants, formateurs, et des chefs d'établissements.
 
@@ -16299,7 +16299,7 @@ Cette action regroupe les moyens affectés à la délivrance des diplômes et de
 
 - Délivrance des diplômes et titres (moyens de fonctionnement des centres d’examen et les indemnités des membres de jurys).
 
-### • Inspection de l’enseignement agricole
+### Inspection de l’enseignement agricole
 
 Les missions de l’inspection de l’enseignement agricole, fixées par l’arrêté interministériel du 2 septembre 2002, sont au nombre de quatre :
 

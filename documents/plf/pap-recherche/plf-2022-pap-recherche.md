@@ -3609,11 +3609,11 @@ Les moyens nouveaux de masse salariale (4,3 M€) seront consacrés au financem
 
 ### - crédits d’accompagnement (10,3 M€)
 
-### · Plan bibliothèques ouvertes + : 2,1 M€
+### Plan bibliothèques ouvertes + : 2,1 M€
 
 Dans le cadre du plan national de vie étudiante, le plan « bibliothèques ouvertes + » a été lancé afin d’augmenter les plages d’ouverture des bibliothèques universitaires (ouverture en semaine de 19 à 22 heures, le samedi après-midi et le dimanche et accès pendant les périodes de révision des examens) et d’améliorer la qualité des services à destination des étudiants. Trente-quatre dossiers ont été retenus et bénéficient d’une aide depuis la rentrée 2016. Cet effort est prolongé pour favoriser l’ouverture de bibliothèques universitaires le dimanche à Paris et, parallèlement, le ministère examine les projets d’extension d’ouverture qui n’ont pu être soumis dans le cadre des appels à projet lancés jusqu’ici.
 
-### · Soutien au réseau documentaire : 5,9 M€
+### Soutien au réseau documentaire : 5,9 M€
 
 La politique nationale menée en faveur de la documentation et de l’information scientifique et technique repose sur une double orientation : le soutien aux politiques d’établissement et le soutien à des projets nationaux qui impliquent l’ensemble de la communauté universitaire et permettent de faire face aux mutations du domaine.
 
@@ -3623,14 +3623,14 @@ L’objectif est de consolider les réseaux thématiques et de compétence en co
 
 - Dotation au Centre technique du livre pour l’enseignement supérieur (CTLES) en charge de la conservation partagée des collections sur support papier (0,9 M€)
 
-### · Soutien au Comité pour la Science Ouverte (COSO, ex-BSN) : 1,2 M€
+- Soutien au Comité pour la Science Ouverte (COSO, ex-BSN) : 1,2 M€
 
 Héritier du dispositif BSN, le COSO a pour objectif de permettre à tous les acteurs de l’enseignement supérieur et de la recherche d’accéder, sous forme numérique, à une offre de ressources scientifiques éditées abondante, de qualité et répondant aux standards internationaux. Cette offre constitue un instrument de travail indispensable pour les chercheurs et les étudiants. À ce titre, le soutien s’articule autour des axes suivants : acquisition de ressources, numérisation du patrimoine scientifique (notamment le programme Persée), archives ouvertes (notamment HAL), circulation et valorisation de la production scientifique et préservation des données numériques à long terme (en lien avec le CINES).
 
 <!-- p. 102 -->
 <!-- entete-page: 102 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### · Soutien à la formation initiale et continue des personnels : 1,1 M€
+- Soutien à la formation initiale et continue des personnels : 1,1 M€
 
 L’objectif d’accompagner l’émergence de nouvelles compétences en matière d’information scientifique et technique (IST), notamment autour du numérique, nécessite d’organiser les structures régionales et nationales de formation des professionnels de l’information et de la documentation. Ainsi, cette action finance les centres de formation aux carrières des bibliothèques (12 CFCB) à hauteur de 0,7 M€ et les unités régionales de formation à l’IST (URFIST, au nombre de 7) pour 0,4 M€. L’ENSSIB, opérateur de soutien à la formation initiale et continue des personnels, reçoit une dotation de fonctionnement de 1,9 M€ pour mener à bien ses missions.
 
@@ -13915,7 +13915,7 @@ Cette action est mise en œuvre par la direction générale des entreprises (DGE
 
 En 2022, les crédits du FCE financeront :
 
-### • le plan Nano 2022 pour 10,5 M€ en CP :
+- le plan Nano 2022 pour 10,5 M€ en CP :
 
 Lancé fin 2018, le plan Nano 2022 couvre la période 2018-2022 et vise à soutenir la recherche, le développement et la première industrialisation de nouvelles générations de semi-conducteurs; il s’inscrit dans le cadre d’un projet important d’intérêt européen commun (PIIEC). Le plan Nano 2022 constitue une action de politique industrielle majeure et structurante, visant à développer des technologies stratégiques pour la maîtrise de l’innovation dans la plupart des branches industrielles.
 
@@ -13932,7 +13932,7 @@ Dans la continuité du plan Nano 2017 qui l'a précédé, le plan Nano 2022 regr
 
 La dotation 2022 en AE permettra de matérialiser, via des conventions, le soutien de l’État aux industriels et leurs partenaires engagés dans le projet. Les CP correspondants seront apportés à compter de 2022 par le PIA et le FII.
 
-### • le plan Batteries pour 5 M€ en CP :
+- le plan Batteries pour 5 M€ en CP :
 
 Le plan Batteries vise à financer le projet d’entreprise franco-allemande ACC pour faire de l’Europe un leader dans la production de batteries compétitives et durables. L’aide, d’un montant total maximal de 1 283 milliards d’euros, sera apportée par les États français et allemand, ainsi que par les collectivités territoriales.
 
@@ -13940,7 +13940,7 @@ L’apport total de la France est de 846 M€ sur la période 2020 – 2022, do
 
 La contribution du programme 192 a été fixée à 15 M€ sur 3 ans. La totalité des AE ayant été ouvertes en 3ème loi de finances rectificatives pour 2020 (n° 2020-935 du 30 juillet 2020), 10 M€ devant être versés en CP uniquement pour couvrir la 2ème tranche d’aide en 2021, 5 M€ en CP viendront achever de couvrir ces engagements en 2022.
 
-### • le Fonds Unique Interministériel (FUI) pour 0,39 M€ en AE et 47,8 M€ en CP :
+- le Fonds Unique Interministériel (FUI) pour 0,39 M€ en AE et 47,8 M€ en CP :
 
 Le FUI finance des projets collaboratifs de R&D labellisés par les pôles de compétitivité.
 
@@ -13950,7 +13950,7 @@ Les CP ouverts sur le programme 192 seront consacrés à la couverture des proje
 
 La dotation en AE correspond aux frais de gestion qui seront versés à Bpifrance.
 
-### • les autres dispositifs en extinction, pour 14 M€ en CP :
+- les autres dispositifs en extinction, pour 14 M€ en CP :
 
 Ces CP seront consacrés à solder plusieurs dispositifs mis en gestion extinctive tels que les projets des clusters du programme intergouvernemental européen Eurêka, les initiatives technologiques conjointes (ITC) et la R&D dite « stratégique sur le territoire » (maintien en France d’investissements technologiques ou de R&D internationalement mobiles), le programme Nano 2017 ainsi que les actions sectorielles ciblées de soutien à la R&D et à l'innovation.
 
@@ -14097,13 +14097,13 @@ L’Ensae-Ensai Formation Continue forme environ 1 000 stagiaires par an. Sa mi
 
 ### Principaux axes stratégiques de développement
 
-— La création de l’Institut Polytechnique de Paris le 31 mai 2019 permet de renforcer les synergies en matière d’enseignement et de recherche, grâce au rapprochement avec d’autres établissements d’enseignement supérieur et de recherche présents sur le plateau de Saclay. L’ENSAE est membre de ce groupement d’établissements comprenant l’École polytechnique, l’École nationale supérieure des techniques avancées (ENSTA Paris), Télécom Paris et Télécom SudParis. Cet établissement expérimental, placé sous la tutelle conjointe du ministère des armées et du ministère de l’économie, des finances et de la relance, est rattaché au programme 144 (ministère des armées) ;
+- La création de l’Institut Polytechnique de Paris le 31 mai 2019 permet de renforcer les synergies en matière d’enseignement et de recherche, grâce au rapprochement avec d’autres établissements d’enseignement supérieur et de recherche présents sur le plateau de Saclay. L’ENSAE est membre de ce groupement d’établissements comprenant l’École polytechnique, l’École nationale supérieure des techniques avancées (ENSTA Paris), Télécom Paris et Télécom SudParis. Cet établissement expérimental, placé sous la tutelle conjointe du ministère des armées et du ministère de l’économie, des finances et de la relance, est rattaché au programme 144 (ministère des armées) ;
 
-— La poursuite du développement de l’ENSAI par la mise en place de partenariats avec les grandes écoles et les universités de la métropole rennaise (co-accréditation de mastères ; conventions de partenariat), et au niveau international, en développant les coopérations avec les écoles et les universités étrangères, notamment africaines ;
+- La poursuite du développement de l’ENSAI par la mise en place de partenariats avec les grandes écoles et les universités de la métropole rennaise (co-accréditation de mastères ; conventions de partenariat), et au niveau international, en développant les coopérations avec les écoles et les universités étrangères, notamment africaines ;
 
-— Pour le centre de formation continue du GENES, le développement des certificats, des partenariats opérationnels avec d’autres acteurs intervenant dans le domaine, le renforcement des investissements dans les technologies de la formation (classes virtuelles, « MOOCs ») et la diffusion d’une offre de formation inter-entreprises en Europe, notamment au travers du programme « European Statistical Training Program » (ESTP) ;
+- Pour le centre de formation continue du GENES, le développement des certificats, des partenariats opérationnels avec d’autres acteurs intervenant dans le domaine, le renforcement des investissements dans les technologies de la formation (classes virtuelles, « MOOCs ») et la diffusion d’une offre de formation inter-entreprises en Europe, notamment au travers du programme « European Statistical Training Program » (ESTP) ;
 
-— La croissance des ressources propres du GENES grâce à la poursuite et l’amplification de la stratégie de développement de ses activités de recherche, d’enseignement et de formation continue permettant de financer partiellement les dépenses de fonctionnement supplémentaires liées à l’installation sur le campus de Paris Saclay.
+- La croissance des ressources propres du GENES grâce à la poursuite et l’amplification de la stratégie de développement de ses activités de recherche, d’enseignement et de formation continue permettant de financer partiellement les dépenses de fonctionnement supplémentaires liées à l’installation sur le campus de Paris Saclay.
 
 ### Gouvernance et pilotage stratégique
 

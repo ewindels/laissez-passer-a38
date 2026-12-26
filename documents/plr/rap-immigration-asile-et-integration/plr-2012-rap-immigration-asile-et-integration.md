@@ -809,9 +809,7 @@ Le Secrétariat général à l’immigration et à l’intégration (SGII) a en 
 
 - de dépenses d’intervention en faveur de l’accueil et de l’accompagnement des demandeurs d’asile (FER) ;
 
-- de dépenses de fonctionnement et d’investissement dans le cadre de la lutte contre l’immigration irrégulière
-
-(FFE et FR) ;
+- de dépenses de fonctionnement et d’investissement dans le cadre de la lutte contre l’immigration irrégulière (FFE et FR) ;
 
 - de dépenses de fonctionnement et d’investissement relatives aux systèmes d’informations concourant à la lutte contre l’immigration irrégulière (FFE et FR) ;
 

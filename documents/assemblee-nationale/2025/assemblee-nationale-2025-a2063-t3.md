@@ -47,8 +47,6 @@ PAR M. DIDIER LE GAC,
 
 Député.
 
-——
-
 Voir les numéros : 1906, 1996 (annexe : 46).
 
 <!-- p. 3 -->
@@ -150,12 +148,12 @@ Dans le contexte d’un taux de chômage qui reste historiquement bas (7,5 %) m�
 
 Les autorisations d’engagement du programme 102 sont en baisse de 856,6 millions d’euros par rapport à la loi de finances initiale pour 2025 (– 11,35 %). Quant aux crédits de paiement, ils sont en légère diminution de 4,27 %.
 
-● L’action 1 Indemnisation des demandeurs d’emploi, qui a pour objet de financer les allocations versées aux demandeurs d’emploi et intégralement financées par l’État, est en hausse de 14,70 % pour des raisons conjoncturelles. Comme l’ensemble des prestations sociales, ces allocations ne sont pas revalorisées en 2026.
+- L’action 1 Indemnisation des demandeurs d’emploi, qui a pour objet de financer les allocations versées aux demandeurs d’emploi et intégralement financées par l’État, est en hausse de 14,70 % pour des raisons conjoncturelles. Comme l’ensemble des prestations sociales, ces allocations ne sont pas revalorisées en 2026.
 
 <!-- p. 9 -->
 <!-- entete-page: — 9 — -->
 
-● L’action 2 Structures de mise en œuvre de la politique de l’emploi est en recule de 14,03 % en autorisations d’engagement et de 7,58 % en crédits de paiement.
+- L’action 2 Structures de mise en œuvre de la politique de l’emploi est en recule de 14,03 % en autorisations d’engagement et de 7,58 % en crédits de paiement.
 
 - La sous-action 1 Financement du service public de l’emploi abrite les crédits destinés à France Travail. En 2025, l’opérateur a bénéficié d’une subvention pour charge de service public de 1,35 milliard d’euros conformément à la convention tripartite 2024-2027 liant France Travail et ses deux financeurs, l’État et l’Unedic, Pour 2026, il est prévu d’abaisser ce montant à 1,16 milliard d’euros.
 
@@ -172,7 +170,7 @@ Enfin, la sous-action comprend les crédits dévolus aux missions locales qui re
 
 - La sous-action 2 Financement des organismes supports de la politique de l’emploi connaît des autorisations d’engagement et des crédits de paiement en diminution de 34,98 %, notamment en raison de la réduction de la subvention à l’Agence de services et de paiement par rapport à l’exercice 2025 du fait de la mobilisation de trésorerie excédentaire de l’Agence.
 
-● L’action 3 Accompagnement des personnes les plus éloignées du marché du travail - Fonds d’inclusion dans l’emploi connaît un repli de 789 millions d’euros en autorisations d’engagement (– 29,31 %) lié à une baisse des crédits alloués à l’insertion par l’activité économique pour la deuxième année consécutive. Cette contraction importante inquiète légitimement les acteurs du secteur – une inquiétude partagée par le rapporteur tant ces structures agissent pour remettre en emploi les personnes les plus vulnérables. En effet, d’après le collectif IAE (1), cette baisse risque d’entraîner la disparition de 20 000 équivalents temps plein et, par ricochet, la suppression de 60 000 parcours d’insertion par l’activité économique.
+- L’action 3 Accompagnement des personnes les plus éloignées du marché du travail - Fonds d’inclusion dans l’emploi connaît un repli de 789 millions d’euros en autorisations d’engagement (– 29,31 %) lié à une baisse des crédits alloués à l’insertion par l’activité économique pour la deuxième année consécutive. Cette contraction importante inquiète légitimement les acteurs du secteur – une inquiétude partagée par le rapporteur tant ces structures agissent pour remettre en emploi les personnes les plus vulnérables. En effet, d’après le collectif IAE (1), cette baisse risque d’entraîner la disparition de 20 000 équivalents temps plein et, par ricochet, la suppression de 60 000 parcours d’insertion par l’activité économique.
 
 - La sous-action 1 Insertion dans l’emploi au moyen de contrats aidés accuse une brutale chute de 58,01 % en autorisations d’engagement et de 76,64 % en crédits de paiement due au choix du Gouvernement, dans la continuité des années passées, de recentrer les contrats aidés sur les publics les plus éloignés de l’emploi et de prioriser le secteur non marchand. Ainsi, le nombre d’entrées en contrats aidés sera réduit en 2026 à 16 000 nouvelles entrées en parcours emploi compétences contre 66 700 en 2024 et 50 000 en 2025. Dans le contexte de l’arrêt du plan « 1 jeune, 1 solution », le dispositif de contrats initiative emploi jeunes est progressivement mis en extinction. Seuls 30 000 euros en autorisations d’engagement et 70 000 euros en crédits de paiement sont ouverts afin de financer un nombre très limité de renouvellements avant application de la mise en réserve de précaution.
 
@@ -208,9 +206,7 @@ Depuis 2022, les résultats de l’insertion par l’activité économique en te
 
 –La sous-action 3 relative aux exonérations liées à l’insertion par l’activité économique sera supprimée à compter du 1er janvier 2026, en cohérence avec l’objectif que s’est fixé le Gouvernement de réduire les niches sociales et de mieux orienter la dépense publique en faveur de l’insertion par l’activité économique.
 
-- La sous-action 4, relative à l’inclusion dans l’emploi des personnes en situation de handicap, est en recul de 159,6 millions d’euros en autorisations d’engagement et 75,6 millions d’euros en crédits de paiement par rapport à la loi de finances initiale pour 2025. La quasi-totalité des crédits ouverts sont destinés au financement de l’aide au poste dans les entreprises adaptées (431,6 millions
-
-(1) Réponse au questionnaire budgétaire.
+- La sous-action 4, relative à l’inclusion dans l’emploi des personnes en situation de handicap, est en recul de 159,6 millions d’euros en autorisations d’engagement et 75,6 millions d’euros en crédits de paiement par rapport à la loi de finances initiale pour 2025. La quasi-totalité des crédits ouverts sont destinés au financement de l’aide au poste dans les entreprises adaptées (431,6 millions (1) Réponse au questionnaire budgétaire.
 
 <!-- p. 12 -->
 <!-- entete-page: — 12 — -->
@@ -221,7 +217,7 @@ d’euros en autorisations d’engagement et 427,8 millions d’euros en crédit
 
 - La sous-action 6 finance à hauteur de 10,48 millions d’euros en autorisations d’engagement et en crédits de paiement les exonérations de cotisations patronales dont bénéficient les structures agréées au titre de l’aide sociale.
 
-● L’action 4 Insertion des jeunes sur le marché du travail - Contrat d’engagement jeune est plus particulièrement dédiée au financement du contrat d’engagement jeune, qui a remplacé la garantie jeunes depuis 2022.
+- L’action 4 Insertion des jeunes sur le marché du travail - Contrat d’engagement jeune est plus particulièrement dédiée au financement du contrat d’engagement jeune, qui a remplacé la garantie jeunes depuis 2022.
 
 Mis en œuvre par les missions locales et par France Travail, le contrat d’engagement jeune peut ouvrir, sous conditions, le bénéfice à une allocation pour les jeunes gens accompagnés pouvant s’élever jusqu’à 561,65 euros par mois. Conformément à ce que prévoit le projet de loi de financement de la sécurité sociale pour 2026, aucune revalorisation n’interviendra en 2026. Un montant de 754,97 millions d’euros – en baisse de 31 millions d’euros par rapport à 2025 – en autorisations d’engagement et en crédits de paiement est prévu pour le financement de cette allocation en 2026 : 631,81 millions d’euros pour les jeunes accompagnés en mission locale et 120,16 millions d’euros pour les jeunes accompagnés par France Travail.
 
@@ -236,7 +232,7 @@ Le programme 103 a pour objectifs d’anticiper et d’accompagner les conséque
 
 Ce programme connaît, comme l’an passé, une baisse significative de ses crédits. Les autorisations d’engagement reculent de 2,19 milliards d’euros, soit un repli de 21,20 %, tandis que les crédits de paiement baissent de 2,11 milliards d’euros, soit une diminution de 19,42 %.
 
-● Cette contraction est notamment due à la baisse des autorisations d’engagement et des crédits de paiement de l’action 1 Développement des compétences par l’alternance qui décroissent respectivement de 1,2 milliard d’euros (– 27,80 %) et de 1,4 milliard d’euros (– 28,40 %).
+- Cette contraction est notamment due à la baisse des autorisations d’engagement et des crédits de paiement de l’action 1 Développement des compétences par l’alternance qui décroissent respectivement de 1,2 milliard d’euros (– 27,80 %) et de 1,4 milliard d’euros (– 28,40 %).
 
 - La sous-action 1 Dispositifs de soutien au déploiement de l’apprentissage se stabilise (+ 0,19 %), après avoir connu une baisse massive de 97 % en autorisations d’engagement et crédits de paiement l’année dernière. Elle finance désormais les contrats de plan État-régions – Alternance (CPER-Alternance) à hauteur de 0,89 million d’euros en autorisations d’engagement et 1,13 million d’euros en crédits de paiement ; le programme d’échange franco-allemand à hauteur de 0,73 million d’euros en autorisations d’engagement et en crédits de paiement ; le groupement d’intérêt public agence Erasmus + France/Éducation Formation à hauteur de 370 000 euros en autorisations d’engagement et en crédits de paiement.
 
@@ -253,16 +249,14 @@ Pour l’année 2026, le principe d’une aide financière aux employeurs est ma
 
 - La sous-action 3 Exonérations liées à l’apprentissage est dotée de 1 milliard d’euros, soit une baisse de 20,38 % par rapport à l’année 2025 au titre de la compensation de l’exonération de cotisations patronales des employeurs publics d’apprentis et de l’exonération de cotisations salariales dont bénéficiera le stock d’apprentis ayant signé leur contrat avant le 1er janvier. Pour rappel, la loi de financement de la sécurité sociale pour 2025 a introduit un plafond légal à 50 % du salaire minimum interprofessionnel de croissance (Smic) à l’exonération salariale (précédemment fixé à 79 % du Smic) ainsi qu’à l’exonération de contribution sociale généralisée et de contribution pour le remboursement de la dette sociale pour les contrats conclus à compter du 1er mars 2025. Le projet de loi de financement de la sécurité sociale pour 2026 prévoit la suppression du volet salarial de cette exonération pour les contrats d’apprentissage conclus à compter du 1er janvier 2026. Comme il l’a défendu au cours de l’examen dudit projet de loi en séance publique à l’Assemblée nationale, le rapporteur aurait préféré un plafond d’exonération à 25 % du Smic (1).
 
-- La sous-action 4 Financement des contrats de professionnalisation dans le cadre d’une formation continue est en hausse de 16,96 % en autorisations d’engagement. Mais elle baisse drastiquement en crédits de paiement (– 83,80 %) après l’extinction au 1er mai 2024 de l’aide financière aux employeurs de salariés en contrat de professionnalisation qui s’élevait à 299 millions d’euros en
-
-(1) Voir amendement n° 2045.
+- La sous-action 4 Financement des contrats de professionnalisation dans le cadre d’une formation continue est en hausse de 16,96 % en autorisations d’engagement. Mais elle baisse drastiquement en crédits de paiement (– 83,80 %) après l’extinction au 1er mai 2024 de l’aide financière aux employeurs de salariés en contrat de professionnalisation qui s’élevait à 299 millions d’euros en (1) Voir amendement n° 2045.
 
 <!-- p. 15 -->
 <!-- entete-page: — 15 — -->
 
 autorisations d’engagement et 269,13 millions d’euros en crédits de paiement en 2024. La dotation est uniquement destinée à l’aide « seniors » pour les contrats de professionnalisation.
 
-● L’action 2 Formation professionnelle des demandeurs d’emploi est en recul de 48,63 % en autorisations d’engagement et 16,45 % en crédits de paiement.
+- L’action 2 Formation professionnelle des demandeurs d’emploi est en recul de 48,63 % en autorisations d’engagement et 16,45 % en crédits de paiement.
 
 - La sous-action 1 Formation des demandeurs d’emploi aux métiers recrutant sur le marché du travail finance l’Agence nationale pour la formation professionnelle des adultes (Afpa) dont la subvention pour charges de service public de l’État a été revalorisée à 123,85 millions d’euros en autorisations d’engagement et en crédits de paiement, soit une hausse de 8,85 millions d’euros par rapport à 2025. Après les nombreuses restructurations qu’a connues l’Agence, le rapporteur salue cette hausse bienvenue.
 
@@ -272,7 +266,7 @@ Le volet régional du plan, les pactes régionaux d’investissement dans les co
 
 - Une sous-action 5 consacrée à la formation des demandeurs d’emploi aux compétences clefs est introduite par le projet de loi de finances pour 2026 pour financer l’Agence nationale de lutte contre l’illettrisme à hauteur de 3,21 millions d’euros en autorisations d’engagement et crédits de paiement.
 
-● L’action 3 Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi est en recul de 15,47 % en autorisations d’engagement et 19,91 % en crédits de paiement.
+- L’action 3 Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi est en recul de 15,47 % en autorisations d’engagement et 19,91 % en crédits de paiement.
 
 Toutefois, la sous-action 1 Activité partielle connaît une hausse de 42,03 % portant les crédits à 220 millions d’euros pour financer le nouveau dispositif d’activité partielle de longue durée « Rebond » (APLD-R).
 
@@ -298,11 +292,11 @@ En revanche, la sous-action 5 Formation des salariés connaît une baisse drasti
 <!-- p. 17 -->
 <!-- entete-page: — 17 — -->
 
-● L’action 4 Financement des structures de la formation professionnelle et de l’emploi qui soutient les crédits de France compétences est en baisse de 26,27 % en autorisations d’engagement et 26,23 % en crédits de paiement. Alors que l’opérateur recevait une dotation de 1,35 milliard d’euros en 2024, la contribution de l’État a considérablement diminué en loi de finances initiale pour 2025 passant à 850 millions d’euros. Pour 2026, l’État soutiendra financièrement l’opérateur à hauteur de 613 millions d’euros, soit deux fois moins qu’il y a deux ans.
+- L’action 4 Financement des structures de la formation professionnelle et de l’emploi qui soutient les crédits de France compétences est en baisse de 26,27 % en autorisations d’engagement et 26,23 % en crédits de paiement. Alors que l’opérateur recevait une dotation de 1,35 milliard d’euros en 2024, la contribution de l’État a considérablement diminué en loi de finances initiale pour 2025 passant à 850 millions d’euros. Pour 2026, l’État soutiendra financièrement l’opérateur à hauteur de 613 millions d’euros, soit deux fois moins qu’il y a deux ans.
 
 Cette action finance aussi les groupements d’employeurs pour l’insertion et la qualification (GEIQ) qui font partie intégrante du champ de l’inclusion par le travail au même titre que l’insertion par l’activité économique. Ils organisent, dans le cadre du contrat de professionnalisation ou du contrat d’apprentissage, des parcours d’insertion et de qualification bénéficiant d’une aide de l’État lorsqu’ils sont suivis par des personnes rencontrant de fortes difficultés d’insertion. Comme l’année précédente, le rapporteur souligne que le montant de 1,52 million d’euros inscrit en projet de loi de finances – soit une baisse de 10 % par rapport à la dotation de 2025 et de 50 % en trois ans – semble insuffisant au regard de l’accompagnement proposé par les GEIQ, déjà fragilisés par la suppression des aides à l’embauche des jeunes de moins de 30 ans en contrat de professionnalisation depuis le 1er mai 2024.
 
-● Enfin, l’action 5 Actions pour favoriser la mise en activité professionnelle des demandeurs d’emploi porte notamment les crédits :
+- Enfin, l’action 5 Actions pour favoriser la mise en activité professionnelle des demandeurs d’emploi porte notamment les crédits :
 
 - de la déduction forfaitaire sur les heures supplémentaires (Tepa), en hausse de 24 millions d’euros pour atteindre 884 millions d’euros (sous-action 2) ;
 
@@ -329,9 +323,9 @@ Les crédits ouverts au titre du programme 111, qui a pour objectif l’amélior
 
 Le programme 111 connaît des cycles dans ses besoins de crédits qui correspondent au renouvellement des conventions pluriannuelles et à l’évolution des besoins de financement pour les projets de mesure d’audience, et à la variation des crédits alloués pour la mise en œuvre des réformes.
 
-● L’action 1 Santé et sécurité au travail voit ses crédits reculer de 7,82 % en autorisations d’engagement et de 6,78 % en crédits de paiement pour atteindre 24,6 millions d’euros. L’enveloppe est essentiellement consacrée au financement en légère baisse de l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (Anses) à hauteur de 7,79 millions d’euros en autorisations d’engagement et en crédits de paiement (– 5%) et de l’Agence nationale pour l’amélioration des conditions de travail (Anact) pour 11,25 millions d’euros en autorisations d’engagement et en crédits de paiement. Ce montant progresse de 180 000 euros par rapport à la loi de finances initiale pour 2025.
+- L’action 1 Santé et sécurité au travail voit ses crédits reculer de 7,82 % en autorisations d’engagement et de 6,78 % en crédits de paiement pour atteindre 24,6 millions d’euros. L’enveloppe est essentiellement consacrée au financement en légère baisse de l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (Anses) à hauteur de 7,79 millions d’euros en autorisations d’engagement et en crédits de paiement (– 5%) et de l’Agence nationale pour l’amélioration des conditions de travail (Anact) pour 11,25 millions d’euros en autorisations d’engagement et en crédits de paiement. Ce montant progresse de 180 000 euros par rapport à la loi de finances initiale pour 2025.
 
-● L’action 2 Qualité et effectivité du droit voit ses crédits diminuer de 13,54 % pour atteindre 11,3 millions d’euros en autorisations d’engagement et en crédits de paiement. L’enveloppe est dédiée au financement :
+- L’action 2 Qualité et effectivité du droit voit ses crédits diminuer de 13,54 % pour atteindre 11,3 millions d’euros en autorisations d’engagement et en crédits de paiement. L’enveloppe est dédiée au financement :
 
 - de la formation des conseillers prud’hommes (9,41 millions d’euros en autorisations d’engagement et en crédits de paiement) ;
 
@@ -339,7 +333,7 @@ Le programme 111 connaît des cycles dans ses besoins de crédits qui correspond
 
 - des défenseurs syndicaux (900 000 euros en autorisations d’engagement et en crédits de paiement en constance avec les crédits de l’année 2025).
 
-● L’action 3 Dialogue social et démocratie sociale, qui traduit la contribution de l’État au dispositif de financement des organisations syndicales et patronales, accuse un recul de 18,07 % en autorisations d’engagement pour s’établir à 5 millions d’euros et de 8,83 % en crédits de paiement pour atteindre 41,2 millions d’euros. Cette baisse s’explique : l’année 2026 ne sera marquée par aucun événement majeur au titre de cette mesure des représentativités patronale et syndicale.
+- L’action 3 Dialogue social et démocratie sociale, qui traduit la contribution de l’État au dispositif de financement des organisations syndicales et patronales, accuse un recul de 18,07 % en autorisations d’engagement pour s’établir à 5 millions d’euros et de 8,83 % en crédits de paiement pour atteindre 41,2 millions d’euros. Cette baisse s’explique : l’année 2026 ne sera marquée par aucun événement majeur au titre de cette mesure des représentativités patronale et syndicale.
 
 <!-- p. 19 -->
 <!-- entete-page: — 19 — -->
@@ -377,7 +371,7 @@ La loi n° 2023-1196 du 18 décembre 2023 pour le plein emploi a pour ambition d
 
 \1.  La nouvelle architecture du réseau pour l’emploi est fondée sur le partage d’un patrimoine commun
 
-● Depuis le 1er janvier 2024, Pôle Emploi a été remplacé par France Travail. Plus qu’un simple changement de nom, cette transformation s’accompagne d’une extension des missions de l’institution ainsi que d’un accompagnement renforcé des demandeurs d’emploi.
+- Depuis le 1er janvier 2024, Pôle Emploi a été remplacé par France Travail. Plus qu’un simple changement de nom, cette transformation s’accompagne d’une extension des missions de l’institution ainsi que d’un accompagnement renforcé des demandeurs d’emploi.
 
 Dans le cadre du service public de l’emploi, France Travail s’inscrit désormais dans un « réseau pour l’emploi » chargé de mettre en œuvre, en application de l’article L. 5311-7 du code du travail, les missions d’accueil, d’orientation, d’accompagnement, de formation, d’insertion et de placement des personnes à la recherche d’un emploi ou rencontrant des difficultés sociales et professionnelles ainsi que, s’il y a lieu, de versement de revenus de remplacement, d’allocations ou d’aides aux demandeurs d’emploi. Le réseau pour l’emploi doit également apporter une réponse aux besoins des employeurs en matière de recrutement, de mise en relation entre les offres et les demandes d’emploi et d’information sur la situation du marché du travail et sur l’évolution des métiers, des parcours professionnels et des compétences.
 
@@ -396,7 +390,7 @@ Pour accomplir leurs missions, les différents acteurs du réseau coordonnent l�
 
 - l’interopérabilité de leurs systèmes d’information avec les outils et les services numériques développés par France Travail, dans la mesure où celle-ci est nécessaire. Les informations partagées doivent être strictement encadrées et respecter les règles fixées par le règlement général sur la protection des données. En effet, dans sa décision n° 2023-858 DC du 14 décembre 2023, le Conseil constitutionnel a censuré des dispositions relatives au partage de données à caractère personnel initialement prévues par la loi au motif qu’elles pouvaient être de nature médicale et transmises à un trop grand nombre de personnes.
 
-● La gouvernance du réseau pour l’emploi se décline au niveau national et au niveau local.
+- La gouvernance du réseau pour l’emploi se décline au niveau national et au niveau local.
 
 À l’échelle nationale, la mission de coordonner l’action des acteurs du réseau pour l’emploi relève du Comité national pour l’emploi (CNE), présidé par le ministre chargé du travail et composé de 48 membres, répartis en huit collèges, désignés pour une durée de trois ans renouvelable. Les collectivités territoriales et les partenaires sociaux ont voix délibérative tandis que les représentants des usagers, les principaux porteurs de solutions et les organismes du champ de l’emploi et de l’insertion n’ont que voix consultative.
 
@@ -409,7 +403,7 @@ Au niveau territorial, les comités territoriaux sont chargés de piloter, coord
 
 \2.  La logique d’accompagnement renforcé et personnalisé vise les publics les plus éloignés de l’emploi
 
-● L’ambition de la loi pour le plein emploi se traduit, en premier lieu, par l’inscription systématique auprès de France Travail de toutes les personnes en recherche d’emploi, y compris celles confrontées à des difficultés sociales et professionnelles d’insertion. L’inscription systématique des allocataires du revenu de solidarité active à France Travail est effective depuis le 1er janvier 2025. Chaque personne éloignée du marché du travail bénéficie désormais d’un suivi intensif et contractuel.
+- L’ambition de la loi pour le plein emploi se traduit, en premier lieu, par l’inscription systématique auprès de France Travail de toutes les personnes en recherche d’emploi, y compris celles confrontées à des difficultés sociales et professionnelles d’insertion. L’inscription systématique des allocataires du revenu de solidarité active à France Travail est effective depuis le 1er janvier 2025. Chaque personne éloignée du marché du travail bénéficie désormais d’un suivi intensif et contractuel.
 
 Dans le cadre de la démarche d’inscription universelle, France Travail collabore actuellement avec le ministère de l’Intérieur pour assurer l’enregistrement et le suivi des primo-arrivants. L’orientation s’effectue sur la base de critères harmonisés entre tous les organismes d’accompagnement. Elle prend en compte la capacité de la personne à se projeter dans un parcours d’insertion ainsi que ses éventuelles difficultés. Ce processus est conçu pour limiter les délais d’entrée dans le parcours d’accompagnement.
 
@@ -430,7 +424,7 @@ L’intégration de nouveaux types de demandeurs d’emploi a conduit France Tra
 
 PARCOURS DES PUBLICS CONCERNÉS PAR L’INSCRIPTION SYSTÉMATIQUE À FRANCE TRAVAIL
 
-● La loi pour le plein emploi s’est aussi donnée pour ambition d’améliorer les droits et l’accompagnement des travailleurs et demandeurs d’emploi en situation de handicap à travers plusieurs mesures clefs :
+- La loi pour le plein emploi s’est aussi donnée pour ambition d’améliorer les droits et l’accompagnement des travailleurs et demandeurs d’emploi en situation de handicap à travers plusieurs mesures clefs :
 
 - une priorité donnée à l’insertion en milieu ordinaire ou en milieu ordinaire accompagné, avec une proposition d’orientation vers les établissements et services d’accompagnement par le travail (Esat) émanant de France Travail et Cap emploi, avant décision des maisons départementales des personnes handicapées ;
 
@@ -445,7 +439,7 @@ PARCOURS DES PUBLICS CONCERNÉS PAR L’INSCRIPTION SYSTÉMATIQUE À FRANCE TRAV
 <!-- p. 25 -->
 <!-- entete-page: — 25 — -->
 
-● Enfin, la loi pour le plein emploi a instauré un contrat d’engagement s’inspirant des réussites du contrat d’engagement jeune. Son contenu est entièrement personnalisé. Sa préparation et sa signature se déroulent lors du premier entretien d’accompagnement pour les primo-inscrits, et lors d’un entretien de suivi pour les autres demandeurs d’emploi. Il est adapté à la situation et aux besoins de l’usager, et définit les actions à entreprendre. Il prend en compte la situation, les besoins, le projet professionnel et les éventuelles difficultés identifiées lors du diagnostic global. Il précise les démarches attendues de la personne accompagnée, mais aussi les moyens mis en œuvre par l’organisme référent. Y figurent le nom du conseiller dédié, les actions d’accompagnement mobilisables, les solutions possibles en matière de formation ou de levée de freins à l’emploi (mobilité, garde d’enfants, logement), ainsi que les modalités de suivi régulier.
+- Enfin, la loi pour le plein emploi a instauré un contrat d’engagement s’inspirant des réussites du contrat d’engagement jeune. Son contenu est entièrement personnalisé. Sa préparation et sa signature se déroulent lors du premier entretien d’accompagnement pour les primo-inscrits, et lors d’un entretien de suivi pour les autres demandeurs d’emploi. Il est adapté à la situation et aux besoins de l’usager, et définit les actions à entreprendre. Il prend en compte la situation, les besoins, le projet professionnel et les éventuelles difficultés identifiées lors du diagnostic global. Il précise les démarches attendues de la personne accompagnée, mais aussi les moyens mis en œuvre par l’organisme référent. Y figurent le nom du conseiller dédié, les actions d’accompagnement mobilisables, les solutions possibles en matière de formation ou de levée de freins à l’emploi (mobilité, garde d’enfants, logement), ainsi que les modalités de suivi régulier.
 
 Tout comme pour le contrat d’engagement jeune, le contrat d’engagement contient un plan d’action précisant les objectifs d’insertion sociale et professionnelle et, en fonction de la situation du demandeur d’emploi, le niveau d’intensité de l’accompagnement requis auquel correspond une durée hebdomadaire d’activité du demandeur d’emploi d’au moins quinze heures. Aux termes de l’article L. 5411-6 du Code du travail, cette durée peut être minorée, sans pouvoir être nulle, pour des raisons liées à la situation individuelle de l’intéressé. À leur demande, les personnes rencontrant des difficultés particulières et avérées en raison de leur état de santé, de leur handicap, de leur invalidité ou de leur situation de parent isolé sans solution de garde pour un enfant de moins de douze ans peuvent disposer d’un plan d’action sans durée hebdomadaire d’activité.
 
@@ -453,7 +447,7 @@ B.  UN PREMIER BILAN MARQUÉ PAR DES RÉSULTATS ENCOURAGEANTS
 
 \1.  Bien qu’il soit trop tôt pour tirer des conclusions robustes et générales, les indicateurs de satisfaction et de retour à l’emploi sont déjà positifs grâce à l’accompagnement intensif
 
-● À date, l’ensemble des allocataires du revenu de solidarité active sont désormais inscrits à France Travail, reflétant une vision plus juste de la réalité du chômage. La moitié de ces 800 000 personnes étaient déjà suivies, notamment par les conseils départementaux, mais les autres ne l’étaient par aucun organisme. D’après France Travail, 50 000 nouveaux bénéficiaires du revenu de solidarité active sont désormais inscrits chaque mois sans qu’aucune démarche ne soit requise de leur part (1).
+- À date, l’ensemble des allocataires du revenu de solidarité active sont désormais inscrits à France Travail, reflétant une vision plus juste de la réalité du chômage. La moitié de ces 800 000 personnes étaient déjà suivies, notamment par les conseils départementaux, mais les autres ne l’étaient par aucun organisme. D’après France Travail, 50 000 nouveaux bénéficiaires du revenu de solidarité active sont désormais inscrits chaque mois sans qu’aucune démarche ne soit requise de leur part (1).
 
 La mise en place de l’accompagnement intensif, tel que défini par le Comité national pour l’emploi, a permis d’augmenter significativement le nombre de demandeurs d’emploi accompagnés, passant de 375 000 entrées en 2024 à 575 000
 
@@ -472,7 +466,7 @@ Il existe plusieurs modalités pour intensifier l’accompagnement des bénéfic
 
 - le recours à des solutions structurantes comme les formations du Pacte régional d’investissement dans les compétences qui prévoient 58 000 entrées en 2025, l’insertion par l’activité économique (98 000 entrées en parcours prévues en 2025) ou encore les contrats aidés (10 240 entrées prévues en 2025).
 
-● Il est difficile de mesurer précisément le taux de retour à l’emploi des bénéficiaires du revenu de solidarité active compte tenu de l’entrée en vigueur récente du dispositif. Il est estimé selon les acteurs auditionnés par le rapporteur entre 15 % à 30 % voire 40 % selon certains départements. Toutefois, les données sont plus robustes pour les quatorze territoires ayant participé à l’expérimentation préalable à la loi (2).
+- Il est difficile de mesurer précisément le taux de retour à l’emploi des bénéficiaires du revenu de solidarité active compte tenu de l’entrée en vigueur récente du dispositif. Il est estimé selon les acteurs auditionnés par le rapporteur entre 15 % à 30 % voire 40 % selon certains départements. Toutefois, les données sont plus robustes pour les quatorze territoires ayant participé à l’expérimentation préalable à la loi (2).
 
 L’Assemblée des départements de France relève ainsi que :
 
@@ -501,19 +495,17 @@ issues des études de la direction de l’animation, de la recherche, des étude
 
 Auditionné lors des travaux préparatoires, M. François Fontaine, président du comité scientifique en charge de l’évaluation des réformes mises en œuvre dans le cadre de la mise en place de France Travail, a souligné l’importance de l’accompagnement renforcé dont les expériences étrangères montrent l’efficacité.
 
-● L’accompagnement rénové aurait permis d’augmenter le taux de présence en emploi d’environ 15 %, voire 20 % pour l’emploi durable, par rapport à l’accompagnement classique, notamment grâce aux périodes de mises en situation en milieu professionnel. Toujours selon l’Assemblée des départements de France, on recense 450 000 immersions par an, dont 380 000 assurées par France Travail et les missions locales et environ 7 000 par les conseils départementaux. 57 000 entreprises sont référencées sur la plateforme « Immersion facilitée » en 2025 pour accueillir les candidats à l’immersion.
+- L’accompagnement rénové aurait permis d’augmenter le taux de présence en emploi d’environ 15 %, voire 20 % pour l’emploi durable, par rapport à l’accompagnement classique, notamment grâce aux périodes de mises en situation en milieu professionnel. Toujours selon l’Assemblée des départements de France, on recense 450 000 immersions par an, dont 380 000 assurées par France Travail et les missions locales et environ 7 000 par les conseils départementaux. 57 000 entreprises sont référencées sur la plateforme « Immersion facilitée » en 2025 pour accueillir les candidats à l’immersion.
 
 Le taux d’accès à l’emploi grimpe à 72 % dans les douze mois suivant la fin de l’immersion contre 55 % pour la population témoin non bénéficiaire. Ce dispositif rencontre, en outre, un grand succès tant auprès des volontaires que des entreprises puisque 9 bénéficiaires sur 10 le jugent utile pour leur projet et leur insertion professionnelle tandis que 9 entreprises sur 10 l’ayant utilisé le recommanderaient auprès d’autres employeurs.
 
-● Le taux de satisfaction de l’ensemble des demandeurs d’emploi est déjà très élevé. D’après les données fournies par France Travail, en avril 2025, 80 % d’entre eux déclaraient être satisfaits de l’accompagnement assuré par un référent de France Travail.
+- Le taux de satisfaction de l’ensemble des demandeurs d’emploi est déjà très élevé. D’après les données fournies par France Travail, en avril 2025, 80 % d’entre eux déclaraient être satisfaits de l’accompagnement assuré par un référent de France Travail.
 
 Au total, 40 % des bénéficiaires ne perçoivent plus le revenu de solidarité active douze mois après leur entrée en parcours, tous parcours confondus.
 
 \2.  Les demandeurs d’emploi sont accompagnés dans des délais plus brefs
 
-● En 2024, le délai entre l’inscription et le premier entretien d’accompagnement après orientation s’élevait à 67,6 jours. Depuis la mise en œuvre de la réforme en 2025, ce délai a été réduit à 39 jours (1). En avril 2025, le délai moyen entre l’orientation et la signature du contrat d’engagement s’établit à 16,4 jours pour une cible fixée à 30 jours. En outre, pour les demandeurs d’emploi déjà suivis par France Travail, le délai moyen entre l’orientation et le premier
-
-(1) Données fournies par France Travail au rapporteur.
+- En 2024, le délai entre l’inscription et le premier entretien d’accompagnement après orientation s’élevait à 67,6 jours. Depuis la mise en œuvre de la réforme en 2025, ce délai a été réduit à 39 jours (1). En avril 2025, le délai moyen entre l’orientation et la signature du contrat d’engagement s’établit à 16,4 jours pour une cible fixée à 30 jours. En outre, pour les demandeurs d’emploi déjà suivis par France Travail, le délai moyen entre l’orientation et le premier (1) Données fournies par France Travail au rapporteur.
 
 <!-- p. 28 -->
 <!-- entete-page: — 28 — -->
@@ -522,15 +514,15 @@ entretien d’accompagnement est de 22,9 jours en cumul depuis le début de l’
 
 L’amélioration des délais d’entrée en parcours et de démarrage de l’accompagnement pour les demandeurs d’emploi est donc remarquable alors que la réforme déploie seulement ses premiers effets.
 
-● Néanmoins, des écarts de délais existent entre les organismes en fonction de l’organisation interne concernant la prise de décision de l’orientation.
+- Néanmoins, des écarts de délais existent entre les organismes en fonction de l’organisation interne concernant la prise de décision de l’orientation.
 
 Ainsi, les personnes s’enregistrant en ligne auprès de France Travail sont orientées dès la phase d’inscription tout comme la majorité des inscrits par les missions locales qui sont orientés lors du premier rendez-vous. En revanche, l’orientation des bénéficiaires du revenu de solidarité active est structurellement plus lente car elle dépend du délai de traitement de leur demande par l’organisme compétent (caisse d’allocations familiales ou mutualité sociale agricole). L’inscription auprès de France Travail intervient dès la demande de revenu de solidarité active, mais c’est uniquement une fois cette demande instruite que l’organisme chargé de l’orientation peut être désigné. De manière générale, ces délais peuvent atteindre plusieurs semaines supplémentaires.
 
 \3.  L’orientation effectuée par les conseillers à partir du diagnostic socio-professionnel est jugée efficace
 
-● Ainsi que l’a rappelé lors de son audition le directeur général de France Travail, M. Thibault Guilluy, depuis avril 2025, les conseillers de France Travail qui mettent en œuvre un accompagnement intensif, quel que soit le dispositif, ont la responsabilité d’un portefeuille de taille réduite d’environ 50 personnes contre plus de 200 demandeurs d’emploi en moyenne. L’objectif est de permettre une meilleure connaissance de la situation de chacun et de garantir l’efficacité du suivi par un parcours adapté et personnalisé. Au-delà de 70 personnes, il n’est plus question d’un portefeuille d’accompagnement intensif.
+- Ainsi que l’a rappelé lors de son audition le directeur général de France Travail, M. Thibault Guilluy, depuis avril 2025, les conseillers de France Travail qui mettent en œuvre un accompagnement intensif, quel que soit le dispositif, ont la responsabilité d’un portefeuille de taille réduite d’environ 50 personnes contre plus de 200 demandeurs d’emploi en moyenne. L’objectif est de permettre une meilleure connaissance de la situation de chacun et de garantir l’efficacité du suivi par un parcours adapté et personnalisé. Au-delà de 70 personnes, il n’est plus question d’un portefeuille d’accompagnement intensif.
 
-● Déployé progressivement entre novembre 2023 et octobre 2024 au sein de France Travail et de Cap emploi, le diagnostic socio-professionnel est désormais utilisé par l’ensemble des conseillers en accompagnement. Les conseils départementaux l’emploient de manière continue, soit grâce à l’outil « Suivi de Parcours » (SDP) adopté par 29 conseils départementaux, soit par le biais d’interfaces de programmation applicatives (API) permettant le partage du référentiel de diagnostic. Depuis juin 2025, ce diagnostic est également déployé auprès des missions locales (2).
+- Déployé progressivement entre novembre 2023 et octobre 2024 au sein de France Travail et de Cap emploi, le diagnostic socio-professionnel est désormais utilisé par l’ensemble des conseillers en accompagnement. Les conseils départementaux l’emploient de manière continue, soit grâce à l’outil « Suivi de Parcours » (SDP) adopté par 29 conseils départementaux, soit par le biais d’interfaces de programmation applicatives (API) permettant le partage du référentiel de diagnostic. Depuis juin 2025, ce diagnostic est également déployé auprès des missions locales (2).
 
 (1) Ibid. (2) Réponses de France Travail au questionnaire du rapporteur.
 
@@ -576,13 +568,13 @@ SE DÉPLOIE PROGRESSIVEMENT
 
 \1.  Les synergies entre les différents acteurs impliqués sont déjà à l’œuvre
 
-● D’après les retours de France Travail, la construction du référentiel commun servant à l’élaboration du diagnostic socio-professionnel s’est déroulée en bonne intelligence entre les professionnels issus de tous les opérateurs qui se le sont pleinement appropriés. De manière générale, la bonne coopération entre les travailleurs sociaux et les conseillers de France Travail a été largement saluée lors des auditions. Ainsi la Confédération des petites et moyennes entreprises a-t-elle relevé que cette coopération est un « levier efficace » pour le déploiement de la réforme.
+- D’après les retours de France Travail, la construction du référentiel commun servant à l’élaboration du diagnostic socio-professionnel s’est déroulée en bonne intelligence entre les professionnels issus de tous les opérateurs qui se le sont pleinement appropriés. De manière générale, la bonne coopération entre les travailleurs sociaux et les conseillers de France Travail a été largement saluée lors des auditions. Ainsi la Confédération des petites et moyennes entreprises a-t-elle relevé que cette coopération est un « levier efficace » pour le déploiement de la réforme.
 
 De nombreux cas concrets de coopérations locales émergent depuis la mise en œuvre de la loi pour le plein emploi. Ainsi, lors de son audition, M. François Fontaine a évoqué le cas « exemplaire » de Tourcoing où la configuration même des locaux a permis de mutualiser l’accueil et de fluidifier les parcours des demandeurs d’emploi. Cette question de la contrainte immobilière qui peut sembler, à première vue, accessoire est, en fait, déterminante pour faciliter les démarches des demandeurs d’emploi, notamment des bénéficiaires du revenu de solidarité active nouvellement inscrits.
 
 Au total, les équipes sont décrites aujourd’hui plus impliquées, plus mobilisées et plus innovantes que par le passé.
 
-● Parce que l’ancrage territorial est déterminant pour la réussite de la réforme, l’installation progressive des comités territoriaux pour l’emploi représente un enjeu majeur. En novembre 2024, la délégation générale à l’emploi et à la formation professionnelle faisait état de la plus grande difficulté à mettre en place les comités locaux dont la gouvernance et la définition des périmètres sont moins évidentes (1).
+- Parce que l’ancrage territorial est déterminant pour la réussite de la réforme, l’installation progressive des comités territoriaux pour l’emploi représente un enjeu majeur. En novembre 2024, la délégation générale à l’emploi et à la formation professionnelle faisait état de la plus grande difficulté à mettre en place les comités locaux dont la gouvernance et la définition des périmètres sont moins évidentes (1).
 
 L’État s’est fixé comme cible un total d’environ 350 comités locaux pour l’emploi, soit entre trois et quatre comités par département. Selon les dernières données disponibles, plus de la moitié de ces comités sont installés à l’échelle de l’arrondissement et près d’un quart le sont à l’échelle du bassin d’emploi (2).
 
@@ -601,7 +593,7 @@ France Travail participe activement au soutien et à la coordination de la mise 
 
 \2.  Toutefois des disparités territoriales apparaissent, notamment dans la mise en œuvre du nouveau système de sanctions
 
-● La loi pour le plein emploi a rénové le régime des sanctions applicable en cas de non-respect des obligations prises dans le contrat d’engagement par les demandeurs d’emploi. L’un des objectifs était notamment l’institution d’une grille de sanctions plus progressive, tout en assurant une application plus systématique des sanctions à l’instar des pratiques de nos voisins européens (2). Elle a ainsi introduit la « suspension remobilisation ».
+- La loi pour le plein emploi a rénové le régime des sanctions applicable en cas de non-respect des obligations prises dans le contrat d’engagement par les demandeurs d’emploi. L’un des objectifs était notamment l’institution d’une grille de sanctions plus progressive, tout en assurant une application plus systématique des sanctions à l’instar des pratiques de nos voisins européens (2). Elle a ainsi introduit la « suspension remobilisation ».
 
 Afin de favoriser la remobilisation du demandeur d’emploi et de préserver la relation d’accompagnement, le nouveau système, issu du décret n° 2025-478 du 30 mai 2025 relatif aux sanctions applicables aux demandeurs d’emploi en cas de manquement à leurs obligations, repose sur une logique de sanctions proportionnées, graduelles, non-automatiques et réversibles. Elles ne portent pas sur une durée d’activité, mais sur un manquement aux obligations du contrat d’engagement et sur le refus de s’engager dans une démarche d’insertion.
 
@@ -630,7 +622,7 @@ Dans le précédent système, une seule absence à un rendez-vous entraînait m�
 <!-- p. 33 -->
 <!-- entete-page: — 33 — -->
 
-● D’après les données fournies par France Travail, le taux de sanctions est passé de 35,7 % avant l’entrée en vigueur du décret à 47,4 %. Au total, un peu plus de 36 700 sanctions ont été prononcées, avec une durée moyenne en hausse passant de 1,4 à 1,8 mois (1).
+- D’après les données fournies par France Travail, le taux de sanctions est passé de 35,7 % avant l’entrée en vigueur du décret à 47,4 %. Au total, un peu plus de 36 700 sanctions ont été prononcées, avec une durée moyenne en hausse passant de 1,4 à 1,8 mois (1).
 
 <!-- tableau id=p033-t195 pages=33 -->
 SYNTHÈSE DES SANCTIONS PRONONCÉES
@@ -663,7 +655,7 @@ BÉNÉFICIER DES MOYENS D’ACCOMPLIR SA MISSION
 
 \1.  Grâce à un redéploiement efficace de ses effectifs et à un recours croissant à l’intelligence artificielle, France Travail s’est mis en ordre de marche pour remplir ses nouvelles missions
 
-● Au 30 juin 2025, les effectifs de France Travail s’élevaient à 52 100 équivalents temps plein (ETP), en contrats à durée déterminée ou indéterminée, toutes structures confondues. Parmi eux, 43 735 ETP étaient affectés aux agences, points relais et plateformes, selon la répartition suivante (1) :
+- Au 30 juin 2025, les effectifs de France Travail s’élevaient à 52 100 équivalents temps plein (ETP), en contrats à durée déterminée ou indéterminée, toutes structures confondues. Parmi eux, 43 735 ETP étaient affectés aux agences, points relais et plateformes, selon la répartition suivante (1) :
 
 - 20 834 conseillers accompagnement ;
 
@@ -700,7 +692,7 @@ Lors de son audition, le directeur général de France Travail, M. Thibault Guil
 <!-- p. 35 -->
 <!-- entete-page: — 35 — -->
 
-● Dans un contexte budgétaire contraint pour atteindre les objectifs assignés, France Travail a élaboré un plan d’efficience afin de redéployer 3 700 équivalents temps plein d’ici à 2027 où ils seront le plus utiles, c’est-à-dire auprès du public, demandeurs d’emploi comme entreprises. Les efforts de l’opérateur sont ainsi concentrés sur les activités qui génèrent de la création d’emplois (renforcement de l’accompagnement intensif et prospection des entreprises) tout en réalisant des économies sur l’indemnisation à travers la lutte contre les comportements abusifs et le recouvrement des trop-perçus.
+- Dans un contexte budgétaire contraint pour atteindre les objectifs assignés, France Travail a élaboré un plan d’efficience afin de redéployer 3 700 équivalents temps plein d’ici à 2027 où ils seront le plus utiles, c’est-à-dire auprès du public, demandeurs d’emploi comme entreprises. Les efforts de l’opérateur sont ainsi concentrés sur les activités qui génèrent de la création d’emplois (renforcement de l’accompagnement intensif et prospection des entreprises) tout en réalisant des économies sur l’indemnisation à travers la lutte contre les comportements abusifs et le recouvrement des trop-perçus.
 
 Lors de son audition, le directeur général a détaillé quelques actions concrètement mises en œuvre dans le cadre de cette démarche :
 
@@ -716,11 +708,11 @@ Dans ce contexte, la baisse envisagée des moyens alloués à France Travail app
 
 \2.  Les moyens financiers et humains de France Travail doivent être maintenus en 2026
 
-● En 2024, le ratio de demandeurs d’emploi par conseiller était meilleur qu’en 2020 grâce à une augmentation des moyens en 2024 (+ 300 équivalents temps plein) mais nettement supérieur à celui de 2008 au moment de la fusion entre l’Agence nationale pour l’emploi et les Assedic (1).
+- En 2024, le ratio de demandeurs d’emploi par conseiller était meilleur qu’en 2020 grâce à une augmentation des moyens en 2024 (+ 300 équivalents temps plein) mais nettement supérieur à celui de 2008 au moment de la fusion entre l’Agence nationale pour l’emploi et les Assedic (1).
 
 France Travail anticipe une dégradation de ce ratio en cas de baisse de ses effectifs qui nuirait à la qualité de l’accompagnement, notamment des publics les plus éloignés de l’emploi qui nécessitent un accompagnement intensif.
 
-● Alors que le projet de loi de finances pour 2025 prévoyait initialement une baisse du plafond d’emplois de 500 équivalents temps plein, cette mesure a finalement été abandonnée mais n’en a pas moins suscité de fortes inquiétudes auprès du personnel. Ainsi que l’ont rappelé les partenaires sociaux et le directeur général de France Travail lors des auditions, le climat social s’est avéré particulièrement tendu en 2025 avec un taux de grévistes atteignant jusqu’à 25 %.
+- Alors que le projet de loi de finances pour 2025 prévoyait initialement une baisse du plafond d’emplois de 500 équivalents temps plein, cette mesure a finalement été abandonnée mais n’en a pas moins suscité de fortes inquiétudes auprès du personnel. Ainsi que l’ont rappelé les partenaires sociaux et le directeur général de France Travail lors des auditions, le climat social s’est avéré particulièrement tendu en 2025 avec un taux de grévistes atteignant jusqu’à 25 %.
 
 (1) Réponses de France Travail au questionnaire du rapporteur.
 
@@ -737,7 +729,7 @@ d’un maintien des effectifs en 2026 et en excluant la charge induite par l’a
 
 Le directeur général de l’Unedic, M. Christophe Valentie, a rappelé lors de son audition, que l’Unedic se trouvait aujourd’hui conduite à emprunter sur les marchés financiers pour compenser les contributions étatiques manquantes. Aussi l’Unedic plaide-t-elle pour un changement de gouvernance, soit en l’impliquant davantage aux décisions stratégiques, soit en revoyant à la baisse sa contribution.
 
-● Dans ce contexte et au vu des efforts notables entrepris par l’opérateur pour accomplir ses missions tout en participant à l’effort budgétaire national, le rapporteur souhaite que les moyens attribués à France Travail soient maintenus en 2026. La baisse envisagée de 515 équivalents temps plein apparaît économiquement peu efficace et socialement risquée, d’autant plus que l’opérateur estime que la masse salariale étant assurée sur le budget alloué à France Travail, le plan d’efficience mis en œuvre suffit à contenir les dépenses sans réduire les effectifs. Une telle mesure pourrait même être contre-productive si elle conduisait à recourir à l’externalisation alors que l’internalisation permet de diviser les coûts par deux.
+- Dans ce contexte et au vu des efforts notables entrepris par l’opérateur pour accomplir ses missions tout en participant à l’effort budgétaire national, le rapporteur souhaite que les moyens attribués à France Travail soient maintenus en 2026. La baisse envisagée de 515 équivalents temps plein apparaît économiquement peu efficace et socialement risquée, d’autant plus que l’opérateur estime que la masse salariale étant assurée sur le budget alloué à France Travail, le plan d’efficience mis en œuvre suffit à contenir les dépenses sans réduire les effectifs. Une telle mesure pourrait même être contre-productive si elle conduisait à recourir à l’externalisation alors que l’internalisation permet de diviser les coûts par deux.
 
 <!-- p. 37 -->
 <!-- entete-page: — 37 — -->
@@ -2018,21 +2010,21 @@ En conséquence, les amendements II-AS78 de Mme Ségolène Amiot, les amendement
 
 (par ordre chronologique)
 
-➢ Collectif IAE : M. Xavier Roy, directeur général de Coorace, M. Adrien Rivière, chef de mission plaidoyer de Coorace, M. Alexandre Wolff, directeur général Chantier École, et M. Antoine Laurent, directeur général FEI
+- Collectif IAE : M. Xavier Roy, directeur général de Coorace, M. Adrien Rivière, chef de mission plaidoyer de Coorace, M. Alexandre Wolff, directeur général Chantier École, et M. Antoine Laurent, directeur général FEI
 
-➢ Table ronde :
+- Table ronde :
 
 - Mouvement des entreprises de France (Medef)* – M. Hubert Mongon, président de la commission dynamique du marché du travail et de l’emploi, M. Pierre-Matthieu Jourdan, directeur des relations sociales, M. Olivier Faron, responsable du pôle Compétences, formation, jeunesse, et M. Antoine Quinette, directeur de mission Affaires publiques
 
 - Confédération des petites et moyennes entreprises (CPME)* – M. Jean-Michel Pottier, administrateur, Mme Gwendoline Delamare-Deboutteville, directrice des affaires sociales, Mme Karine Jan, responsable Formation, et M. Adrien Dufour, responsable des affaires publiques
 
-➢ M. François Fontaine, président du comité scientifique en charge de l’évaluation des réformes mises en œuvre dans le cadre de la mise en place de France Travail
+- M. François Fontaine, président du comité scientifique en charge de l’évaluation des réformes mises en œuvre dans le cadre de la mise en place de France Travail
 
-➢ Départements de France - M. Frédéric Bierry, président de la commission Solidarité, santé et travail, président de la collectivité européenne d’Alsace, M. Éric Bellamy, directeur délégué, et Mme Héloïse Guist’hau, chargée de mission
+- Départements de France - M. Frédéric Bierry, président de la commission Solidarité, santé et travail, président de la collectivité européenne d’Alsace, M. Éric Bellamy, directeur délégué, et Mme Héloïse Guist’hau, chargée de mission
 
-➢ France Travail – M Thibaut Guilluy, directeur général, et Mme Pauline Calmes, directrice générale adjointe en charge des relations extérieures et de la communication
+- France Travail – M Thibaut Guilluy, directeur général, et Mme Pauline Calmes, directrice générale adjointe en charge des relations extérieures et de la communication
 
-➢ Table ronde :
+- Table ronde :
 
 - CFDT – M. Olivier Guivarch, secrétaire national, responsable de la politique de l’emploi et de la sécurisation des parcours, et Mme Patricia Ferrand, responsable du service Emploi et sécurisation des parcours professionnels
 
@@ -2043,12 +2035,12 @@ En conséquence, les amendements II-AS78 de Mme Ségolène Amiot, les amendement
 
 - CFTC – M. Fréderic Belouze, chef de file Emploi/chômage
 
-➢ Délégation générale à l’emploi et à la formation professionnelle (DGEFP) – M. Benjamin Maurice, délégué général, M. Stéphane Lhérault, chef du département France Travail, et Mme Chloé Boyaval, conseillère Relations extérieures et élus
+- Délégation générale à l’emploi et à la formation professionnelle (DGEFP) – M. Benjamin Maurice, délégué général, M. Stéphane Lhérault, chef du département France Travail, et Mme Chloé Boyaval, conseillère Relations extérieures et élus
 
-➢ Unedic – M. Jean-Eudes Tesson, président, Mme Patricia Ferrand, vice-présidente, M. Christophe Valentie, directeur général, et Mme Clémence Taillan, directrice de cabinet
+- Unedic – M. Jean-Eudes Tesson, président, Mme Patricia Ferrand, vice-présidente, M. Christophe Valentie, directeur général, et Mme Clémence Taillan, directrice de cabinet
 
-➢ Association Territoires zéro chômeur de longue durée (TZCLD) – M. Laurent Grandguillaume, président, Mme Florence Bravaccini, directrice générale, Mme Jeanne Bot, responsable du plaidoyer et de la vie associative, et M. Abel Hermel, chargé de mission Plaidoyer
+- Association Territoires zéro chômeur de longue durée (TZCLD) – M. Laurent Grandguillaume, président, Mme Florence Bravaccini, directrice générale, Mme Jeanne Bot, responsable du plaidoyer et de la vie associative, et M. Abel Hermel, chargé de mission Plaidoyer
 
-➢ Mme Bernadette Abiven, vice-présidente de Brest Métropole, Mme Hélène Le Bihan, directrice de Défis Emploi, M. Yohan David, président d’Alliance Villes Emploi, et Mme Lucie Becdelièvre, déléguée générale
+- Mme Bernadette Abiven, vice-présidente de Brest Métropole, Mme Hélène Le Bihan, directrice de Défis Emploi, M. Yohan David, président d’Alliance Villes Emploi, et Mme Lucie Becdelièvre, déléguée générale
 
 * Ces représentants d’intérêts ont procédé à leur inscription sur le répertoire de la Haute Autorité pour la transparence de la vie publique s’engageant ainsi dans une démarche de transparence et de respect du code de conduite établi par le Bureau de l’Assemblée nationale.

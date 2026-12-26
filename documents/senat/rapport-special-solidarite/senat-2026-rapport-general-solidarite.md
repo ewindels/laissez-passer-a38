@@ -1416,7 +1416,7 @@ Réunie le 26 novembre 2025, sous la présidence de M. Claude Raynal, président
 
 *  *
 
-## – Contribution écrite –
+## Contribution écrite –
 
 ## FranceAgriMer
 

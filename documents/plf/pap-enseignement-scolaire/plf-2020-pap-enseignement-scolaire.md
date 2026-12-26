@@ -7819,13 +7819,13 @@ L’État prend en charge la rémunération des maîtres d’internat et des sur
 
 Cette enveloppe va permettre de financer les deux dispositifs suivants :
 
-### – Comités d’éducation à la santé et à la citoyenneté : 1 020 000 €
+- Comités d’éducation à la santé et à la citoyenneté : 1 020 000 €
 
 Créés par la circulaire n° 98-108 du 1er juillet 1998, les comités d’éducation à la santé et à la citoyenneté (CESC) présidés par les chefs d’établissement et associant notamment les membres de la communauté éducative, définissent et mettent en œuvre l’éducation préventive en matière de conduites à risques et de dépendances. Le décret n° 2005-1145 du 9 septembre 2005 inscrit le CESC dans la politique éducative de tous les établissements.
 
 Les crédits consacrés aux CESC permettent notamment de financer des actions d’information, la diffusion de brochures, de supports pédagogiques et des frais de fonctionnement.
 
-### – Fonds de vie lycéenne : 2 500 000 €
+### Fonds de vie lycéenne : 2 500 000 €
 
 Institué dans chaque lycée, le fonds de vie lycéenne (FVL) permet de soutenir les initiatives des élèves dans l’animation de leur établissement. En application de la circulaire n° 2014-092 du 16 juillet 2014 relative à la vie lycéenne visant à redynamiser l’engagement et la participation des lycéens au sein de l’établissement, l’engagement des élèves est favorisé notamment par le déploiement des orientations suivantes :
 
@@ -8360,7 +8360,7 @@ L’ASP est chargée d’assurer les versements aux communes pour le compte de l
 
 ### Subventions aux associations assurant la mise en œuvre de politiques éducatives : 61 333 015 €
 
-### – Les conventions pluriannuelles d’objectifs (CPO) : 54 588 000 €
+- Les conventions pluriannuelles d’objectifs (CPO) : 54 588 000 €
 
 Des conventions pluriannuelles d’objectifs (CPO) lient le ministère à certaines associations menant des actions en complémentarité de l’enseignement public. Ces actions s’inscrivent dans les objectifs des politiques publiques conduites par le ministère et portent principalement sur les domaines suivants : apprentissage de la citoyenneté, accompagnement éducatif, actions en faveur de publics à besoin éducatif particulier, actions de formation notamment en faveur des enseignants. Ces associations sont des partenaires directs de diverses priorités ministérielles dont la scolarisation des élèves handicapés, la lutte contre le décrochage et la réforme des rythmes scolaires.
 
@@ -8370,7 +8370,7 @@ La fédération Union nationale du sport scolaire (UNSS) et la Fondation La Main
 
 En 2020, les CPO de onze associations, qui seront arrivées à échéance en 2019, feront l’objet d’un examen pour reconduction. Il s’agit de : les FRANCAS, les Centres d’Entraînement aux Méthodes d’Education Active (CEMEA), les Eclaireuses Eclaireurs de France (EEDF), la Fédération Générale des Pupilles de l’Enseignement public (FGADPEP), la Fédération des œuvres éducatives et de Vacances de l’éducation nationale (AROEVEN-FOEVEN), Jeunesse au Plein Air (JPA), la Ligue de l’enseignement, l’Office Central de Coopération à l’Ecole (OCCE), l’association de la Fondation Etudiante pour la Ville (AFEV), la Fédération LEO LAGRANGE et l’Institut de formation, d’animation et de conseil (IFAC).
 
-### – Les autres associations, les groupements d’intérêt public et établissements publics : 6 745 015 €
+- Les autres associations, les groupements d’intérêt public et établissements publics : 6 745 015 €
 
 Cette dotation permet entre autres d’assurer un appui financier plus ponctuel à diverses associations ou établissements dont les actions s’inscrivent dans les objectifs des politiques publiques conduites par le ministère.
 
@@ -13527,27 +13527,27 @@ Au-delà des dépenses de fonctionnement de l’administration centrale et des s
 
 Les principaux postes de dépenses de fonctionnement courant sont les suivants :
 
-·  frais postaux ;
+- frais postaux ;
 
-·  fournitures de bureau, papeterie et imprimés ;
+- fournitures de bureau, papeterie et imprimés ;
 
-·  achats de mobiliers et autres petits équipements ;
+- achats de mobiliers et autres petits équipements ;
 
-·  frais de télécommunications des services déconcentrés : téléphonie analogique et frais des réseaux de télécom ;
+- frais de télécommunications des services déconcentrés : téléphonie analogique et frais des réseaux de télécom ;
 
-·  achats d’outillage, quincaillerie, équipement électrique, pièces de rechange… ;
+- achats d’outillage, quincaillerie, équipement électrique, pièces de rechange… ;
 
-·  entretien divers matériels ;
+- entretien divers matériels ;
 
-·  achat d’études et prestations de services ;
+- achat d’études et prestations de services ;
 
-·  documentation générale et abonnements ;
+- documentation générale et abonnements ;
 
-·  location de matériels et mobiliers de bureau – dont location de copieurs ;
+- location de matériels et mobiliers de bureau – dont location de copieurs ;
 
-·  location de véhicules, carburants ;
+- location de véhicules, carburants ;
 
-·  travaux d’impression et copieurs – hors location.
+- travaux d’impression et copieurs – hors location.
 
 ### 3/ Dépenses d’immobilier : 69 840 443 € en AE et 70 190 994 € en CP
 
@@ -13652,7 +13652,7 @@ Les grands projets informatiques s’inscrivent dans une démarche de renforceme
 
 Pour assurer le respect des coûts et des délais, ces projets font l’objet d’un suivi particulier de la direction interministérielle du numérique et du système d’information et de communication de l’Etat (DINSIC) et figurent au panorama des grands projets SI de l’Etat. L’indicateur 3.4 « Respect des coûts et délais des grands projets » ainsi que les « éléments transversaux du programme » rendent compte de l’avancement de chacun de ces grands projets.
 
-### – Projet SIRH (ex-programme SIRHEN) : 29 400 000 € en AE et 30 008 445 € en CP
+- Projet SIRH (ex-programme SIRHEN) : 29 400 000 € en AE et 30 008 445 € en CP
 
 Lancé en 2007, le programme SIRHEN avait pour objectif la rénovation des systèmes d'information des ressources humaines du ministère pour une meilleure gestion des moyens et des personnels (environ 1,2 million de personnes). La durée de construction ne devait pas dépasser 12 ans, de janvier 2009 à décembre 2020, les dernières bascules opérationnelles ayant vocation à intervenir au second semestre 2020.
 
@@ -13674,7 +13674,7 @@ Cette approche incrémentale implique de financer dans le même temps :
 
 Ce nouveau dispositif est financé en 2020 à hauteur de 29,4 M€ en AE et 30 M€ en CP.
 
-### – Les systèmes d’information – services applicatifs : 27 946 727 € en AE et 27 890 000 € en CP
+- Les systèmes d’information – services applicatifs : 27 946 727 € en AE et 27 890 000 € en CP
 
 <!-- tableau id=p350-t702 pages=350 -->
 – Les systèmes d’information –  services applicatifs : 27 946 727 € en AE et 27 890 000 € en CP
@@ -15244,17 +15244,17 @@ Ces moyens se répartissent en :
 
 - Rémunération des personnels de surveillance et CAS pension des CFA-CFPPA (34 843 846 € en hors titre 2) : Les assistants d’éducation assurent la surveillance des élèves pendant le temps périscolaire et dans les internats. Le compte d’affectation spéciale (CAS) « Pensions » des centres de formation d’apprentis et des centres de formation professionnelle pour adultes (CFA-CFPPA) permet d'aider à financer les charges de pensions des établissements publics locaux d’enseignement et de formation professionnelle agricole (EPLEFPA) qui emploient un grand nombre d'agents titulaires des corps de l'Etat affectés en position normale d'activité.
 
-### • Moyens d’appui et de modernisation du système d’enseignement public (10 772 574 € en hors titre 2):
+- Moyens d’appui et de modernisation du système d’enseignement public (10 772 574 € en hors titre 2):
 
 Sont concernés les moyens de fonctionnement, d’équipement et de construction des établissements des collectivités et territoires d’outre-mer, qui sont à la charge de l’État. Le financement de l’établissement public national de Rambouillet, les moyens attribués aux établissements nationaux pour l’appui aux EPLEFPA et la modernisation du système d’information de l’enseignement agricole, sont également comptabilisés dans cette rubrique.
 
-### • Réparation des accidents du travail des élèves et des étudiants (2 296 109 € en AE=CP en hors titre 2)
+- Réparation des accidents du travail des élèves et des étudiants (2 296 109 € en AE=CP en hors titre 2)
 
-### • Visite médicale des élèves en stage (1 257 350 € en AE=CP en hors titre 2)
+- Visite médicale des élèves en stage (1 257 350 € en AE=CP en hors titre 2)
 
 Cette enveloppe finance les visites médicales obligatoires des élèves mineurs de 15 ans devant effectuer des travaux agricoles pendant leur stage.
 
-### • Frais de déplacement des personnels enseignants (315 000 € en AE=CP en hors titre 2)
+- Frais de déplacement des personnels enseignants (315 000 € en AE=CP en hors titre 2)
 
 Il s'agit du financement des déplacements d'enseignants travaillant sur deux sites.
 
@@ -15421,15 +15421,15 @@ Cette action regroupe :
 
 Ces moyens se répartissent principalement en :
 
-### • Enseignement agricole privé à temps plein (240 031 183 € en titre 2 et 132 180 000 € en hors titre 2)
+- Enseignement agricole privé à temps plein (240 031 183 € en titre 2 et 132 180 000 € en hors titre 2)
 
 Le code rural et de la pêche maritime (articles L. 813-8 et R. 813-38) dispose que l’État verse une subvention de fonctionnement aux établissements privés d’enseignement. Le ministère assure par ailleurs la rémunération des enseignants liés à l’État par un contrat de droit public ainsi que celle des documentalistes intégrés à l’équipe pédagogique.
 
-### • Enseignement agricole privé du rythme approprié (218 850 000 € en hors titre 2)
+- Enseignement agricole privé du rythme approprié (218 850 000 € en hors titre 2)
 
 Le code rural et de la pêche maritime (articles L. 813-9 et R. 813-46) dispose que l’État verse une aide financière aux établissements privés d’enseignement du rythme approprié. Il faut distinguer dans ce cadre deux types d’enseignement, le rythme alternant sous statut scolaire (maisons familiales rurales, MFR) et le rythme dit « autre » (établissements rattachés à l’Union nationale rurale d’éducation et de promotion, UNREP, à dominante médico-sociale). Ce dernier bénéficie de taux d’encadrement différents, sensiblement plus élevés, pour prendre en compte la spécificité des publics accueillis, présentant parfois des difficultés particulières (médicales, sociales ou familiales).
 
-### •Subventions aux fédérations et aux organismes de formation (3 770 000 € en hors titre 2)
+### Subventions aux fédérations et aux organismes de formation (3 770 000 € en hors titre 2)
 
 Il s'agit des subventions de fonctionnement des fédérations des établissements privés et du financement de la formation des enseignants et des chefs d'établissements.
 
@@ -15769,13 +15769,13 @@ Moyens communs à l'enseignement technique agricole, public et privé
 
 Cette action regroupe les moyens humains et financiers affectés à la création, la rénovation et la délivrance des diplômes et des titres, à l’inspection de l’enseignement agricole, aux enquêtes d’insertion professionnelle et à l’Observatoire de l’enseignement technique agricole (OETA):
 
-### • Création, rénovation et délivrance des diplômes et titres
+### Création, rénovation et délivrance des diplômes et titres
 
 - les moyens de fonctionnement des centres d’examen et les indemnités des membres de jurys ;
 
 - les crédits affectés à la création et à la rénovation des référentiels des diplômes et des titres.
 
-### • Inspection de l’enseignement agricole
+### Inspection de l’enseignement agricole
 
 Les missions de l’inspection de l’enseignement agricole, fixées par l’arrêté interministériel du 2 septembre 2002, sont au nombre de quatre :
 
@@ -15787,7 +15787,7 @@ Les missions de l’inspection de l’enseignement agricole, fixées par l’arr
 
 - la participation à la formation initiale et continue des personnels du système d’enseignement et de formation professionnelle agricoles.
 
-### • Suivi de l’insertion professionnelle et Observatoire de l’enseignement technique agricole
+- Suivi de l’insertion professionnelle et Observatoire de l’enseignement technique agricole
 
 Un Observatoire de l’enseignement technique agricole a été créé par arrêté du 15 juillet 2015. Il est chargé d’évaluer l’organisation et les résultats de l’enseignement technique agricole public et privé, notamment au regard des besoins de qualification et d’emploi, et de l’insertion scolaire et professionnelle des élèves, étudiants, apprentis et stagiaires.
 

@@ -752,7 +752,7 @@ S’agissant des recettes, les transferts prévus en LFSS pour 2019 à destinati
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2019 • 21 -->
 
 <!-- tableau id=p021-t054 pages=21 -->
-| Tableau 10 ● Charges et produits de l’ensemble des régimes de base et du FSV (2017-2020) | Tableau 10 ● Charges et produits de l’ensemble des régimes de base et du FSV (2017-2020) | Tableau 10 ● Charges et produits de l’ensemble des régimes de base et du FSV (2017-2020) | Tableau 10 ● Charges et produits de l’ensemble des régimes de base et du FSV (2017-2020) | Tableau 10 ● Charges et produits de l’ensemble des régimes de base et du FSV (2017-2020) |
+| Tableau 10 ● Charges et produits de l’ensemble des régimes de base et du FSV (2017-2020) | - Tableau 10<br>- Charges et produits de l’ensemble des régimes de base et du FSV (2017-2020) | - Tableau 10<br>- Charges et produits de l’ensemble des régimes de base et du FSV (2017-2020) | - Tableau 10<br>- Charges et produits de l’ensemble des régimes de base et du FSV (2017-2020) | - Tableau 10<br>- Charges et produits de l’ensemble des régimes de base et du FSV (2017-2020) |
 | --- | --- | --- | --- | --- |
 |  | 2017 % | 2018 % | 2019(p) % | 2020(p) % |
 | CHARGES NETTES | 488,6 2,3 | 499,8 2,3 | 510,6 2,2 | 525,8 3,0 |
@@ -1249,7 +1249,7 @@ Tableau 16 ● Population couverte par les régimes de base en 2018
 | Régime spécial des agents de la RATP | Agents de la RATP | ● | ● | ● |
 | Etablissement national des invalides de la marine (ENIM) | Marins professionnels du commerce, de la pêche maritime et de la plaisance | ● | ● | ● |
 | Caisse de retraite et de prévoyance des clercs et employés de notaires (CRPCEN) | Clercs et employés de notaires | ● |  | ● |
-| Sous total régimes spéciaux et assimilés | 11 régimes | 6 ● / 4 ○ | 6 ● / 1 ○ | 9 |
+| Sous total régimes spéciaux et assimilés | 11 régimes | - 6<br>- / 4 ○ | - 6<br>- / 1 ○ | 9 |
 | Caisse d'assurance vieillesse, invalidité et maladie des cultes (CAVIMAC) | Ministres des cultes et membres des congrégations et collectivités religieuses | ● |  | ● |
 | Assemblée Nationale | Députés et personnel de l'Aseemblée Nationale | ● |  | ● |
 | Banque de France | Personnel titulaire de la Banque de France |  | ● | ● |
@@ -1265,8 +1265,8 @@ Tableau 16 ● Population couverte par les régimes de base en 2018
 | Préfecture du haut-Rhin |  |  |  | ● |
 | CRCFE (agents des chemins de fer d'éthiopie) |  |  |  | ● |
 | CRRFOM (agents des chemins de fer d'outre-mer) |  |  |  | ● |
-| Sous total autres régimes spéciaux | 15 régimes | 2 | 1 ● / 4 ○ | 11 |
-| Total régimes de base** | 31 régimes | 11 ● / 4 ○ | 10 ● / 5 ○ | 24 |
+| Sous total autres régimes spéciaux | 15 régimes | 2 | - 1<br>- / 4 ○ | 11 |
+| Total régimes de base** | 31 régimes | - 11<br>- / 4 ○ | - 10<br>- / 5 ○ | 24 |
 <!-- /tableau -->
 
 Note de lecture : Les tableaux reposent sur la notion de branche, et non de risque. Il en résulte notamment que le risque invalidité est conventionnellement inclus dans la branche maladie pour les personnes avant l’âge légal de départ à la retraite, et dans la branche vieillesse après. Certains régimes vieillesse servent des pensions d'invalidité ou des rentes (des pensions de réforme). Lorsque ce sont les seules prestations incluses dans les comptes de la branche, la case est notée du symbole "○". Les risques couverts correspondent dans les tableaux à une case notée du symbole « ● », les risques non couverts à une case vide. Par exemple, les fonctionnaires civils de l’État sont assurés à la CNAM en maladie. Ils sont affiliés à un régime spécial en AT / MP et en vieillesse. * Cette catégorie comprend le personnel de la banque de France, les ouvriers civils des établissements militaires, les employés de l'industrie des tabacs et allumettes, les sapeurs-pompiers volontaires, le personnel des théâtres nationaux (Opéra de Paris, Comédie Française), les ministres des cultes d'Alsace-Moselle, les agents des chemins de fer de l'Hérault, d'Ethiopie et d'Outre-mer, le personnel du conseil général, de la mairie et de l'assistance publique de Paris ** Le régime parlementaire du Sénat est un des régimes obligatoires de base, mais n’est plus traité dans les rapports de la CCSS depuis 1997, celui de l’Assemblée nationale l’est de nouveau depuis la CCSS de septembre 2018.
@@ -3002,19 +3002,19 @@ Les LFSS pour 2017 et 2018 ont par ailleurs instauré pour les non-salariés une
 
 En 2018, les exonérations accordées dans le cadre des dispositifs ciblés1 se sont élevées à 7,2 Md€. Elles ont nettement reculé (-7,4%) du fait de la forte baisse des contrats aidés et de suppression de la réduction de cotisation maladie des exploitants agricoles (cf. supra). A l’inverse, elles augmenteraient nettement en 2019 (+9,3% pour atteindre 7,9 Md€) avec l’instauration de l’exonération des cotisations salariales assises sur les heures supplémentaires. Elles poursuivraient leur hausse en 2020 (+4,2%), essentiellement en raison de la poursuite de l’élargissement du dispositif ACCRE (cf. tableau 2).
 
-● Les mesures ciblant des publics particuliers ont vu leur volume diminuer de 10% en 2018 pour s’établir à 2,3 Md€. Cette diminution s’accentuerait fortement en 2019 (-37,7 %) en lien avec le basculement des allègements spécifiques à destination des contrats d’apprentissage, des contrats de professionnalisation et des contrats aidés dans le dispositif des allègements généraux, et pèserait à hauteur de -11,5 points sur l’évolution de l’ensemble des exonérations ciblées (cf. tableau 2).
+- Les mesures ciblant des publics particuliers ont vu leur volume diminuer de 10% en 2018 pour s’établir à 2,3 Md€. Cette diminution s’accentuerait fortement en 2019 (-37,7 %) en lien avec le basculement des allègements spécifiques à destination des contrats d’apprentissage, des contrats de professionnalisation et des contrats aidés dans le dispositif des allègements généraux, et pèserait à hauteur de -11,5 points sur l’évolution de l’ensemble des exonérations ciblées (cf. tableau 2).
 
 A l’inverse, l’exonération en faveur des demandeurs d’emploi créant ou reprenant une entreprise (ACCRE) augmenterait fortement (+216 M€ en 2019), sous l’effet de la généralisation du dispositif à l’ensemble des personnes reprenant ou créant une entreprise, décidée en LFSS pour 2018.
 
 En 2020, les exonérations ciblant un public particulier augmenteraient de 19,8%. Cette hausse serait essentiellement portée par la poursuite des effets de l’élargissement du dispositif ACCRE (cf. tableau 2).
 
-● Les exonérations orientées vers des secteurs économiques spécifiques ont également diminué en 2018 (-8,6%). Cette baisse est principalement due à la suppression de la réduction de cotisation maladie des exploitants agricoles (cf. supra).
+- Les exonérations orientées vers des secteurs économiques spécifiques ont également diminué en 2018 (-8,6%). Cette baisse est principalement due à la suppression de la réduction de cotisation maladie des exploitants agricoles (cf. supra).
 
 #### 1.6 • Les dispositifs d’exonération en faveur de l’emploi
 
 En 2019, ces exonérations seraient par contre en forte hausse (+1,6 Md€), en raison du rétablissement de l’exonération de cotisations salariales sur les heures supplémentaires à compter du 1er janvier. Cette mesure explique l’essentiel de la hausse des exonérations ciblées en 2019 (cf. tableau 2). En 2020, ces exonérations seraient en très légère augmentation (+0,8%).
 
-● Le montant des exonérations en faveur de zones géographiques particulières a augmenté en 2018 (+2,7%). Cette hausse s’explique notamment par une forte augmentation (+29,6%) des exonérations au titre des créations d’emploi en zones de revitalisation rurale (ZRR), en raison d’une mise à jour du classement des communes en ZRR qui a conduit à un doublement des effectifs concernés en 2018.
+- Le montant des exonérations en faveur de zones géographiques particulières a augmenté en 2018 (+2,7%). Cette hausse s’explique notamment par une forte augmentation (+29,6%) des exonérations au titre des créations d’emploi en zones de revitalisation rurale (ZRR), en raison d’une mise à jour du classement des communes en ZRR qui a conduit à un doublement des effectifs concernés en 2018.
 
 En 2019, ces exonérations géographiques seraient en baisse de 2,7%, sous l’effet de la modification du dispositif d’exonération spécifique pour les entreprises implantées en outre-mer (-14 M€), de l’extinction progressive à compter de 2014 du dispositif applicable aux zones franches urbaines (-13 M€) et de la baisse des exonérations ZRR (-13 M€), dont le périmètre est réduit par la diminution du taux maladie de 6 points. En 2020, en l’absence de modification de dispositifs et avant mesures nouvelles, le montant de ces exonérations serait quasi stable (+0,3%).
 
@@ -3119,15 +3119,15 @@ En 2019, les exonérations ciblées compensées augmenteraient de 9,1%, sous l�
 
 En 2020, l'exonération de cotisation salariale sur les heures supplémentaires ne serait pas compensée comme initialement prévu en LFSS pour 2019. Le contrecoup de cette non-compensation pèserait sur l’évolution des exonérations ciblées compensées (-12,3%). Cette baisse serait atténuée par la montée en charge de la généralisation de l’ACCRE dont le coût supplémentaire s’élèverait à 0,3 M€. Ces mouvements masquent toutefois des évolutions contrastées entre les branches (cf. tableau 5) :
 
-● Les cotisations compensées par l’Etat pour la branche maladie, qui représentent 46% des exonérations compensées, ont chuté de 12,1% en 2018, sous l’effet de la suppression de l’abattement de cotisation maladie des exploitants agricoles au profit d’un alignement sur le barème des travailleurs indépendants (cf. supra). En 2019, elles diminueraient à nouveau fortement (-18,7%), en raison notamment de la suppression de l’exonération patronale au titre de l’apprentissage pour les entreprises du secteur privé. La généralisation du dispositif ACCRE à toutes les personnes reprenant ou créant une entreprise atténuerait légèrement cette diminution. En 2020, la croissance des exonérations compensées s’expliquerait essentiellement par la hausse de l’ACCRE.
+- Les cotisations compensées par l’Etat pour la branche maladie, qui représentent 46% des exonérations compensées, ont chuté de 12,1% en 2018, sous l’effet de la suppression de l’abattement de cotisation maladie des exploitants agricoles au profit d’un alignement sur le barème des travailleurs indépendants (cf. supra). En 2019, elles diminueraient à nouveau fortement (-18,7%), en raison notamment de la suppression de l’exonération patronale au titre de l’apprentissage pour les entreprises du secteur privé. La généralisation du dispositif ACCRE à toutes les personnes reprenant ou créant une entreprise atténuerait légèrement cette diminution. En 2020, la croissance des exonérations compensées s’expliquerait essentiellement par la hausse de l’ACCRE.
 
 #### 1.6 • Les dispositifs d’exonération en faveur de l’emploi
 
-● Les cotisations prises en charge par l’Etat pour la branche vieillesse ont progressé de 6,2% pour s’établir à 2,7 Md€ en 2018 (soit 41% des exonérations compensées). L’exonération pour les contrats d’apprentissage a fortement progressé, en raison de l’extension de l’apprentissage jusqu’à 30 ans à partir d’avril 2017 (entrées dans le dispositif en hausse de 38% entre avril 2017 et avril 2018). En 2019, les exonérations compensées augmenteraient de 45% sous l’effet de la compensation de l'exonération de cotisation salariale sur les heures supplémentaires du 1er janvier au 31 août, avant mesures nouvelles (cf. supra). En 2020, la hausse de l’ACCRE porterait à nouveau la croissance des exonérations. En 2020, les exonérations compensées reculeraient nettement (-24,7%) en raison de la non compensation de la mesure sur les heures supplémentaires.
+- Les cotisations prises en charge par l’Etat pour la branche vieillesse ont progressé de 6,2% pour s’établir à 2,7 Md€ en 2018 (soit 41% des exonérations compensées). L’exonération pour les contrats d’apprentissage a fortement progressé, en raison de l’extension de l’apprentissage jusqu’à 30 ans à partir d’avril 2017 (entrées dans le dispositif en hausse de 38% entre avril 2017 et avril 2018). En 2019, les exonérations compensées augmenteraient de 45% sous l’effet de la compensation de l'exonération de cotisation salariale sur les heures supplémentaires du 1er janvier au 31 août, avant mesures nouvelles (cf. supra). En 2020, la hausse de l’ACCRE porterait à nouveau la croissance des exonérations. En 2020, les exonérations compensées reculeraient nettement (-24,7%) en raison de la non compensation de la mesure sur les heures supplémentaires.
 
-● Les cotisations prises en charge pour la branche famille (14% des compensations en 2018) ont diminué de 2,9%, en lien avec la réduction de 2,15 points du taux des cotisations famille pour les travailleurs indépendants, décidée en LFSS 2018. En 2019, les cotisations prises en charge par l’Etat diminueraient de 16,6% en raison de la suppression de l’exonération patronale sur les apprentis du secteur privé. En 2020, les exonérations resteraient stables, la branche famille n’étant pas affectée par la hausse de l’ACCRE.
+- Les cotisations prises en charge pour la branche famille (14% des compensations en 2018) ont diminué de 2,9%, en lien avec la réduction de 2,15 points du taux des cotisations famille pour les travailleurs indépendants, décidée en LFSS 2018. En 2019, les cotisations prises en charge par l’Etat diminueraient de 16,6% en raison de la suppression de l’exonération patronale sur les apprentis du secteur privé. En 2020, les exonérations resteraient stables, la branche famille n’étant pas affectée par la hausse de l’ACCRE.
 
-● La branche accidents du travail a vu son montant d’exonérations compensées par dotation budgétaire fortement augmenter en 2018 (de 57 à 90 M€). Cette hausse est portée par la déduction sur les heures supplémentaires qui a progressé de 40 M€ en 2018 en contrecoup d’une forte diminution en 2017 liée à des régularisations au titre d’exercices passés. En 2019, la répartition entre branches de la déduction de cotisations patronales sur les heures supplémentaires est modifiée, en répercussion de la baisse de 6 points de la cotisation patronale maladie, contribuant à augmenter à nouveau fortement les exonérations compensées de la branche AT (+28,6%). En 2020, la croissance des exonérations de la branche se stabiliserait (+1,0%).
+- La branche accidents du travail a vu son montant d’exonérations compensées par dotation budgétaire fortement augmenter en 2018 (de 57 à 90 M€). Cette hausse est portée par la déduction sur les heures supplémentaires qui a progressé de 40 M€ en 2018 en contrecoup d’une forte diminution en 2017 liée à des régularisations au titre d’exercices passés. En 2019, la répartition entre branches de la déduction de cotisations patronales sur les heures supplémentaires est modifiée, en répercussion de la baisse de 6 points de la cotisation patronale maladie, contribuant à augmenter à nouveau fortement les exonérations compensées de la branche AT (+28,6%). En 2020, la croissance des exonérations de la branche se stabiliserait (+1,0%).
 
 <!-- p. 69 -->
 <!-- entete-page: 1 • Les recettes -->
@@ -4076,7 +4076,7 @@ Enfin, certains régimes ont, a contrario, une structure démographique jeune. C
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2019 • 95 -->
 
 <!-- tableau id=p095-t054 pages=95 -->
-| Tableau 3 ● Les retraites anticipées pour carrières longues | Tableau 3 ● Les retraites anticipées pour carrières longues | Tableau 3 ● Les retraites anticipées pour carrières longues | Tableau 3 ● Les retraites anticipées pour carrières longues | Tableau 3 ● Les retraites anticipées pour carrières longues | Tableau 3 ● Les retraites anticipées pour carrières longues |
+| Tableau 3 ● Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues |
 | --- | --- | --- | --- | --- | --- |
 |  | 2016 | 2017 % | 2018 % | 2019 (p) % | 2020 (p) % |
 | Régime général |  |  |  |  |  |
@@ -4380,53 +4380,38 @@ Par rapport au point haut de 2013 (10,3 Md€) illustré sur le graphique n°1 i
 
 L’évolution des dépenses de gestion au cours des exercices depuis 2013 reflète la mise en œuvre des orientations de gestion contractualisées, en particulier :
 
-• la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
+- la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
 
-• un encadrement croissant des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le
+- un encadrement croissant des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016, 1,7% en 2017 et 1,5% en 2018 et en 2019 ;
 
-taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016, 1,7% en 2017 et 1,5% en 2018 et en 2019 ;
-
-###### • l’encadrement des autres dépenses de fonctionnement courant (à l’exception de celles concourant à la
-
-réalisation des projets informatiques), qui ont diminué de 14,3% sur l’ancienne période conventionnelle. Cette diminution s’est prolongée sur la première année de la nouvelle période conventionnelle (-4,7% par rapport à 2017).
+- l’encadrement des autres dépenses de fonctionnement courant (à l’exception de celles concourant à la réalisation des projets informatiques), qui ont diminué de 14,3% sur l’ancienne période conventionnelle. Cette diminution s’est prolongée sur la première année de la nouvelle période conventionnelle (-4,7% par rapport à 2017).
 
 Le maintien d’un haut niveau de qualité de service (voir tableau n°3) et la réponse aux besoins des assurés et des cotisants, tout en respectant ce cadre financier contraint, nécessitent de renforcer l’efficience des organismes. Les conventions négociées entre l’État et les caisses nationales mobilisent à cet égard des leviers variés :
 
-###### • le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des
+- le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des
 
 #### 2.7 • La gestion administrative
 
 rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF), au niveau local ou national voire en interbranches. La branche maladie a, quant à elle, retenu un périmètre couvrant 12 processus relevant d’une logique de mutualisation de niveau national (ex : création de centres nationaux pour la paie ou le capital décès) ou de niveau régional (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues avec l’article 91 de la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d’autres activités, support ou métier.
 
-###### • le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national
+- le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national d’appui à la production à la CNAF et PHARE, programme harmonisé d’aide au réseau, à la CNAM) ;
 
-d’appui à la production à la CNAF et PHARE, programme harmonisé d’aide au réseau, à la CNAM) ;
-
-• l’essor du numérique : la dématérialisation accrue des processus de production et de la relation à l’usager
-
-permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en partie automatique de la prime d’activité à la CNAF), une réingénierie des processus (ex : gestion des prestations en espèces de la branche maladie) ou le développement d’échanges de données ;
+- l’essor du numérique : la dématérialisation accrue des processus de production et de la relation à l’usager permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en partie automatique de la prime d’activité à la CNAF), une réingénierie des processus (ex : gestion des prestations en espèces de la branche maladie) ou le développement d’échanges de données ;
 
 <!-- p. 103 -->
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2019 • 103 -->
 
-• la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés,
+- la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés, en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
 
-en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
-
-###### • la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les
+- la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les
 
 URSSAF ;
 
-• l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la Mutuelle
+- l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la Mutuelle des Étudiants à la CNAM, la reprise progressive des activités de gestion déléguée des mutuelles de fonctionnaires et d’agents hospitaliers, la suppression le 1er septembre 2019 des délégations de gestion de l’ensemble des mutuelles d’étudiants puis la suppression, à fin 2020 au plus tard, des délégations de gestion des organismes conventionnés de la sécurité sociale des travailleurs indépendants ;
 
-des Étudiants à la CNAM, la reprise progressive des activités de gestion déléguée des mutuelles de fonctionnaires et d’agents hospitaliers, la suppression le 1er septembre 2019 des délégations de gestion de l’ensemble des mutuelles d’étudiants puis la suppression, à fin 2020 au plus tard, des délégations de gestion des organismes conventionnés de la sécurité sociale des travailleurs indépendants ;
-
-###### • la modernisation de la relation avec les usagers et des processus de production, reposant sur la
-
-dématérialisation et l’acquisition à la source des informations, même si l’éditique et l’affranchissement continuent de représenter l’un des premiers postes des dépenses de fonctionnement, hors personnel ; • la rationalisation des achats constitue également un vecteur d’économies de gestion, avec l’extension de
-
-marchés nationaux gérés par l’UCANSS dans de très nombreux domaines (une vingtaine d’accords-cadres nationaux gérés par la centrale d’achats UCANSS qui concernent notamment les fournitures de bureau, les titres restaurant, la fourniture et acheminement d’électricité et de gaz…), ce qui allège les procédures administratives et garantit des prix compétitifs. En 2019, la fourniture de carburant par cartes accréditives est nouvellement mutualisée dans le cadre de marchés nationaux. Par ailleurs, des réflexions sont en cours sur les possibilités de proposer de nouveaux accords-cadres notamment dans les domaines du Facility Management et de la flotte automobile à faible émission de CO2.
+- la modernisation de la relation avec les usagers et des processus de production, reposant sur la dématérialisation et l’acquisition à la source des informations, même si l’éditique et l’affranchissement continuent de représenter l’un des premiers postes des dépenses de fonctionnement, hors personnel ;
+- la rationalisation des achats constitue également un vecteur d’économies de gestion, avec l’extension de marchés nationaux gérés par l’UCANSS dans de très nombreux domaines (une vingtaine d’accords-cadres nationaux gérés par la centrale d’achats UCANSS qui concernent notamment les fournitures de bureau, les titres restaurant, la fourniture et acheminement d’électricité et de gaz…), ce qui allège les procédures administratives et garantit des prix compétitifs. En 2019, la fourniture de carburant par cartes accréditives est nouvellement mutualisée dans le cadre de marchés nationaux. Par ailleurs, des réflexions sont en cours sur les possibilités de proposer de nouveaux accords-cadres notamment dans les domaines du Facility Management et de la flotte automobile à faible émission de CO2.
 
 ###### Tableau 1 ● Evolution 2017-2019 des dépenses de gestion du régime général (hors investissement)
 
@@ -4692,17 +4677,17 @@ L’abattement concerne l’assiette des cotisations patronales et salariales de
 
 L’abattement est soumis à une double contrainte :
 
-● il ne peut avoir pour effet de ramener la rémunération prise en compte pour le calcul en deçà de l’assiette minimum de cotisations (i.e. du Smic). A un taux de DFS de 20% par exemple, l’abattement est borné au début de la distribution et ne s’applique en totalité qu’à partir de 1,25 Smic (cf. graphique 1).
+- il ne peut avoir pour effet de ramener la rémunération prise en compte pour le calcul en deçà de l’assiette minimum de cotisations (i.e. du Smic). A un taux de DFS de 20% par exemple, l’abattement est borné au début de la distribution et ne s’applique en totalité qu’à partir de 1,25 Smic (cf. graphique 1).
 
-● il ne peut jamais dépasser un plafond fixé à 7 600€ par an (soit 633 € par mois).
+- il ne peut jamais dépasser un plafond fixé à 7 600€ par an (soit 633 € par mois).
 
 Pour un taux de DFS de 20%, le plafond est atteint à partir de 2,1 Smic.
 
 Ces seuils de rémunérations varient selon le taux de DFS (cf. tableau 1).
 
-● La DFS a donc pour effet de ramener l’assiette de cotisations au niveau du SMIC jusqu’à un niveau de rémunération brute (avant application de l’abattement) d’autant plus haut que le taux d’abattement est élevé ;
+- La DFS a donc pour effet de ramener l’assiette de cotisations au niveau du SMIC jusqu’à un niveau de rémunération brute (avant application de l’abattement) d’autant plus haut que le taux d’abattement est élevé ;
 
-● le plafonnement de l’abattement intervient d’autant plus rapidement que le taux d’abattement est élevé.
+- le plafonnement de l’abattement intervient d’autant plus rapidement que le taux d’abattement est élevé.
 
 ###### Graphique 1 ● Montant de l’abattement d’assiette en fonction du taux de DFS et du niveau de rémunération
 
@@ -4746,9 +4731,9 @@ Le coefficient de la réduction générale s’applique à la rémunération bru
 
 Pour un taux de DFS à 20% par exemple :
 
-● le coefficient maximal des AG, qui, dans le droit commun, ne concerne que les rémunérations équivalentes au Smic, s’applique jusqu’à des rémunérations brutes avant DFS équivalentes à 1,25 SMIC (cf. tableau 1 et graphique 2).
+- le coefficient maximal des AG, qui, dans le droit commun, ne concerne que les rémunérations équivalentes au Smic, s’applique jusqu’à des rémunérations brutes avant DFS équivalentes à 1,25 SMIC (cf. tableau 1 et graphique 2).
 
-● le coefficient des AG s’annule lorsque la rémunération brute avant DFS atteint 2 Smic, contre 1,6 Smic dans le droit commun.
+- le coefficient des AG s’annule lorsque la rémunération brute avant DFS atteint 2 Smic, contre 1,6 Smic dans le droit commun.
 
 ##### La DFS a aussi des effets sur les avantages correspondant aux taux réduits de cotisation
 
@@ -4790,11 +4775,11 @@ Source : calculs DSS/SDEPF/6C, législation 2019
 
 Au taux de DFS à 20%, pour une rémunération brute avant DFS équivalente à 1,25 Smic, les cotisations patronales sont inférieures de 339 € par mois, soit un avantage relatif de 74% :
 
-● A partir de ce niveau de rémunération, l’abattement au titre de la DFS s’applique intégralement, les cotisations patronales sont calculées sur une assiette inférieure de 380 € à celle applicable au droit commun (cf. graphique 1).
+- A partir de ce niveau de rémunération, l’abattement au titre de la DFS s’applique intégralement, les cotisations patronales sont calculées sur une assiette inférieure de 380 € à celle applicable au droit commun (cf. graphique 1).
 
-● En outre, pour ce seuil de rémunération, le coefficient des allégements généraux est proche du coefficient maximum : le taux de cotisations patronales applicable à la rémunération après DFS s’établit à 6,20%, contre 24,04% pour la rémunération de droit commun.
+- En outre, pour ce seuil de rémunération, le coefficient des allégements généraux est proche du coefficient maximum : le taux de cotisations patronales applicable à la rémunération après DFS s’établit à 6,20%, contre 24,04% pour la rémunération de droit commun.
 
-● A l’inverse, les réductions de taux AF et AM étant calculées, pour ce niveau de rémunération, sur une assiette plus faible que celle du droit commun, ces dispositifs conduisent à un avantage en termes de cotisations patronales légèrement plus faible.
+- A l’inverse, les réductions de taux AF et AM étant calculées, pour ce niveau de rémunération, sur une assiette plus faible que celle du droit commun, ces dispositifs conduisent à un avantage en termes de cotisations patronales légèrement plus faible.
 
 Au final, le montant mensuel de cotisations patronales dues, qui s’élève à 457 € dans le droit commun, est ramené à 118 € en cas d’application de la DFS à 20%.
 
@@ -4833,7 +4818,7 @@ Sur l’ensemble des professions bénéficiaires de la DFS (cf. encadré 1), tou
 #### 3.1 • La déduction forfaitaire spécifique : effet sur les cotisations sociales et les prestations ouvertes aux salariés
 
 <!-- tableau id=p115-t174 pages=115 -->
-| tesa Tableau 2 ● Ecart au droit commun de l’ensemble des cotisations des bénéficiaires de la DFS en 2019 | tesa Tableau 2 ● Ecart au droit commun de l’ensemble des cotisations des bénéficiaires de la DFS en 2019 |
+| tesa Tableau 2 ● Ecart au droit commun de l’ensemble des cotisations des bénéficiaires de la DFS en 2019 | - tesa Tableau 2<br>- Ecart au droit commun de l’ensemble des cotisations des bénéficiaires de la DFS en 2019 |
 | --- | --- |
 | uver Montant en année pleine en Md€ Janvier à septembre Législation en vigueur A partir d'octobre 2019 2019 |  |
 | › Ensemble des avantages 4,6 4,9 | o |
@@ -5047,15 +5032,15 @@ L’affiliation à l’AVPF conduit au versement, par la Cnaf à la Cnav, de cot
 
 #### 3.2 • Les droits familiaux de retraite
 
-● Pour une année d’affiliation à l’AVPF, une durée de 4 trimestres est validée au régime général ; ceci améliore le coefficient de proratisation (rapport entre la durée d’assurance validée et la durée d’assurance requise pour la génération) amplifiant les éventuelles surcotes et réduisant les décotes, et permet potentiellement à l’assuré d’atteindre la durée d’assurance nécessaire pour être éligible aux minima de pension.
+- Pour une année d’affiliation à l’AVPF, une durée de 4 trimestres est validée au régime général ; ceci améliore le coefficient de proratisation (rapport entre la durée d’assurance validée et la durée d’assurance requise pour la génération) amplifiant les éventuelles surcotes et réduisant les décotes, et permet potentiellement à l’assuré d’atteindre la durée d’assurance nécessaire pour être éligible aux minima de pension.
 
-● L’AVPF donne également lieu à des reports au compte d’un montant équivalent au Smic, pouvant éventuellement compter dans les 25 meilleures années du salaire de référence retenu pour le calcul de la pension de base du régime général.
+- L’AVPF donne également lieu à des reports au compte d’un montant équivalent au Smic, pouvant éventuellement compter dans les 25 meilleures années du salaire de référence retenu pour le calcul de la pension de base du régime général.
 
 Dans les deux cas, le gain de pension dû à l’AVPF est un gain potentiel :
 
-● L’ajout de trimestres à la durée d’assurance peut ne pas être « utile » si l’assuré a déjà atteint la durée d’assurance requise et n’est pas éligible à la surcote.
+- L’ajout de trimestres à la durée d’assurance peut ne pas être « utile » si l’assuré a déjà atteint la durée d’assurance requise et n’est pas éligible à la surcote.
 
-● Le report au compte peut être sans effet sur le salaire de référence si l’assuré a cotisé pendant 25 ans sur la base de rémunérations supérieures ou égales au SMIC, ou même abaisser ce salaire dans certains cas.
+- Le report au compte peut être sans effet sur le salaire de référence si l’assuré a cotisé pendant 25 ans sur la base de rémunérations supérieures ou égales au SMIC, ou même abaisser ce salaire dans certains cas.
 
 La CNAV évalue chaque année, dans le cadre des programmes de qualité et d’efficience annexés au PLFSS, la part des trimestres d’AVPF « utiles », c’est-à-dire conduisant effectivement à une amélioration de la pension. Les 52% des retraitées de 2015 ayant bénéficié d’au moins un report au compte au titre de l’AVPF avaient validé en moyenne 29 trimestres à ce titre (contre 11 trimestres chez les hommes), dont seulement 23 trimestres ont été pris en compte dans le calcul de leur pension (contre 5 chez les hommes, cf. tableau 1).
 
@@ -6266,7 +6251,7 @@ Source:DSS/SDEPF/6A.
 <!-- /tableau -->
 
 <!-- tableau id=p145-t331 pages=145 -->
-| Tableau 2 ● Charges consolidées du régime général et du FSV (M€) | Tableau 2 ● Charges consolidées du régime général et du FSV (M€) | Tableau 2 ● Charges consolidées du régime général et du FSV (M€) | Tableau 2 ● Charges consolidées du régime général et du FSV (M€) | Tableau 2 ● Charges consolidées du régime général et du FSV (M€) | Tableau 2 ● Charges consolidées du régime général et du FSV (M€) |
+| Tableau 2 ● Charges consolidées du régime général et du FSV (M€) | - Tableau 2<br>- Charges consolidées du régime général et du FSV (M€) | - Tableau 2<br>- Charges consolidées du régime général et du FSV (M€) | - Tableau 2<br>- Charges consolidées du régime général et du FSV (M€) | - Tableau 2<br>- Charges consolidées du régime général et du FSV (M€) | - Tableau 2<br>- Charges consolidées du régime général et du FSV (M€) |
 | --- | --- | --- | --- | --- | --- |
 |  | 2017 | 2017 pro forma | 2018 % | 2019(p) % | 2020(p) % |
 | CHARGES NETTES | 381 612 | 386 573 | 395 770 2,4 | 405 388 2,4 | 418 494 3,2 |
@@ -6853,7 +6838,7 @@ en millions d’euros
 | - dotations aux provisions sur cotisations | -19 | -352 |  | -461 | -101 |  | 83 |  | 81 |  |  |
 | - pertes sur créances irrécouvrables sur cotisations | -543 | -579 |  | -711 | -731 |  | -727 |  | -725 |  |  |
 | TRANSFERTS NETS | 30 071 | 29 249 | -2,7 | 29 620 | 29 026 | -2,0 | 28 783 | -0,8 | 28 277 | -1,8 |  |
-| Transferts entre régimes de base | 11 782 | 11 544 | -2,0 | 11 737 | 11 763 | 0,2 | 11 540 | -1,9 | 11 653 | 1,0 | 4.4 • Les comptes de la branche vieillesse |
+| Transferts entre régimes de base | 11 782 | 11 544 | -2,0 | 11 737 | 11 763 | 0,2 | 11 540 | -1,9 | 11 653 | 1,0 | - 4.4<br>- Les comptes de la branche vieillesse |
 | Transferts d'équilibrage | 735 | 385 | -47,7 | 385 | 421 | 9,4 | 181 | -- | 145 | -20,1 |  |
 | MSA- Salariés | 695 | 325 | -- | 325 | 367 | 13,1 | 128 | -- | 91 | -28,5 |  |
 | Mayotte | 40 | 60 | \++ | 60 | 54 | -10,8 | 54 | 0,0 | 54 | 0,0 |  |
@@ -7154,7 +7139,7 @@ en millions d’euros
 | sur revenus du capital sur les revenus du patrimoine | 10 084 4,4 4 675 1,2 | 13 055 29,5 5 991 28,1 | 11 779 -9,8 5 430 -9,4 | 11 722 -0,5 5 351 -1,4 |  |
 | sur les revenus des placements sur autres revenus, majorations et pénalités Contributions sociales diverses Forfait social Contributions sur avantages de retraite et de préretraite | 5 408 7,3 4 --6 788 -2,5 2 -32,9 -10 -- | 7 065 30,6 3 -37,0 4 388 -35,4 -1 ---12 22,0 | 6 349 -10,1 0 --0 --0 --0 -- | 6 371 0,3 0 - 0 - 0 - 0 - | du FSV |
 | Prélèvement social et de solidarité sur les revenus du capital | 6 757 0,7 | 4 399 -34,9 | 0 -- | 0 - | s |
-| › Prélèvement sur les revenus du patrimoine Prélèvement sur les revenus des placements Autres cotisations et contributions sociales diverses Impôts et taxes bruts | 3 112 -1,5 3 645 2,6 38 ++ 14 -- | 2 029 -34,8 2 371 -35,0 1 ---8 -- | 0 --0 --0 --0 -- | 0 - 0 - 0 - 0 - | • Les compte |
+| › Prélèvement sur les revenus du patrimoine Prélèvement sur les revenus des placements Autres cotisations et contributions sociales diverses Impôts et taxes bruts | 3 112 -1,5 3 645 2,6 38 ++ 14 -- | 2 029 -34,8 2 371 -35,0 1 ---8 -- | 0 --0 --0 --0 -- | 0 - 0 - 0 - 0 - | Les compte |
 | › C.S.S.S. Taxe sur les salaires Autres impôts et taxes Charges liées au non-recouvrement | -13 -41,0 0 --27 -34,8 -235 | -8 -35,8 0 - 0 ---251 | 0 --0 - 0 - -339 | 0 - 0 - 0 - -336 |  |
 | › AUTRES PRODUITS NETS | 0 -- | 40 ++ | 40 0,0 | 40 0,0 |  |
 | › RÉSULTAT NET | -2 938 | -1 751 | -2 291 | -1 389 |  |
@@ -11028,9 +11013,7 @@ Tableau 1 ● Le passage entre résultat en droits constatés et variation de tr
 
 - 27,0
 
-- 29,0
-
-(*) Hors reprise de dette par la CADES, hors versement au FRR et hors apurement de la dette par l'Etat. Source : Acoss.
+- 29,0 (*) Hors reprise de dette par la CADES, hors versement au FRR et hors apurement de la dette par l'Etat. Source : Acoss.
 
 [^1]: 1 En revanche sont exclus de cette analyse les effets de remboursements des prestations maladie (soins de ville ou hôpitaux), la variabilité des délais rendant difficile l’estimation de ces décalages.
 
@@ -11431,7 +11414,11 @@ Les prévisions pour l’exercice 2020 ne tiennent pas compte de la reprise de d
 
 Source : DSS/CADES
 
-Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles afin de de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011 s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agissait de : ● 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ; ● 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ; ● Un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a simplifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital en contrepartie d’une hausse de la fraction de CSG affectée à la caisse de 0,48 à 0,60 point. Au total, les ressources de la caisse, qui se sont élevées à 17,7 Md€ pour l’année 2018 sont constituées de :
+Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles afin de de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011 s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agissait de :
+
+- 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ;
+- 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ;
+- Un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a simplifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital en contrepartie d’une hausse de la fraction de CSG affectée à la caisse de 0,48 à 0,60 point. Au total, les ressources de la caisse, qui se sont élevées à 17,7 Md€ pour l’année 2018 sont constituées de :
 
 - 7,4 Md€ de CRDS ;
 
@@ -12032,9 +12019,7 @@ Encadré 3 ● Evolution des transferts reçus de l’AGFF La réforme des retra
 
 - premièrement, le montant des pensions prises en charge par l’AGFF, au titre des pensions versées avant l’âge du taux plein, a diminué au fur et à mesure que l’âge légal de départ en retraite s’est rapproché de l’âge du taux plein. A compter de 2016, le relèvement de 65 à 67 ans de l’âge du taux plein automatique s’est traduit par une hausse des prises en charge de l’AGFF ;
 
-- deuxièmement, la baisse des charges de l’AGFF a permis au fonds de dégager un excédent à compter de 2011. L’excédent de 2011 a servi à apurer la dette accumulée par le fonds. A partir de 2012, les excédents ont été reversés à l’AGIRC et à l’ARRCO au prorata des prestations versées par chacun des régimes aux retraités de moins de 65 ans. A compter de 2019, l’AGFF est supprimée, entraînant la suppression de la cotisation dont elle bénéficiait ; celle-ci est fusionnée avec la garantie minimale de points (GMP) au sein d’une contribution générale d’équilibre (CEG, cf. tableau 5), modulée par tranche en fonction du plafond de la sécurité sociale. Graphique 1 ● Transferts de l’AGFF vers l’AGIRC-ARRCO et évolution du résultat de l’AGFF
-
-en milliards d’euros
+- deuxièmement, la baisse des charges de l’AGFF a permis au fonds de dégager un excédent à compter de 2011. L’excédent de 2011 a servi à apurer la dette accumulée par le fonds. A partir de 2012, les excédents ont été reversés à l’AGIRC et à l’ARRCO au prorata des prestations versées par chacun des régimes aux retraités de moins de 65 ans. A compter de 2019, l’AGFF est supprimée, entraînant la suppression de la cotisation dont elle bénéficiait ; celle-ci est fusionnée avec la garantie minimale de points (GMP) au sein d’une contribution générale d’équilibre (CEG, cf. tableau 5), modulée par tranche en fonction du plafond de la sécurité sociale. Graphique 1 ● Transferts de l’AGFF vers l’AGIRC-ARRCO et évolution du résultat de l’AGFF en milliards d’euros
 
 Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC-ARRCO.
 
@@ -12462,7 +12447,10 @@ Source : DSS/SDEPF/6A
 
 ### 8.5 CNAVPL complémentaire vieillesse et invalidité - décès
 
-Encadré 1 - Présentation générale Trois types de régimes viennent compléter la protection sociale des professions libérales assurée par les régimes de base. Ainsi, à la pension de retraite de base servie par les sections professionnelles de la CNAVPL s’ajoutent : ● la pension complémentaire servie par ces mêmes sections. Le suivi comptable de ces pensions et de leur financement est regroupé au sein du régime d'assurance vieillesse complémentaire obligatoire ; ● la pension supplémentaire, dite PCV (prestations complémentaires de vieillesse), pour les professionnels de santé conventionnés, à savoir les médecins, les chirurgiens-dentistes, les sages-femmes, les auxiliaires médicaux et les directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie. Par ailleurs, un régime d'assurance invalidité-décès est assuré dans toutes les sections à l’exception de celle des notaires (CRN). Ces régimes obligatoires servent des avantages en faveur des malades, des invalides, des veuves et des orphelins.
+Encadré 1 - Présentation générale Trois types de régimes viennent compléter la protection sociale des professions libérales assurée par les régimes de base. Ainsi, à la pension de retraite de base servie par les sections professionnelles de la CNAVPL s’ajoutent :
+
+- la pension complémentaire servie par ces mêmes sections. Le suivi comptable de ces pensions et de leur financement est regroupé au sein du régime d'assurance vieillesse complémentaire obligatoire ;
+- la pension supplémentaire, dite PCV (prestations complémentaires de vieillesse), pour les professionnels de santé conventionnés, à savoir les médecins, les chirurgiens-dentistes, les sages-femmes, les auxiliaires médicaux et les directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie. Par ailleurs, un régime d'assurance invalidité-décès est assuré dans toutes les sections à l’exception de celle des notaires (CRN). Ces régimes obligatoires servent des avantages en faveur des malades, des invalides, des veuves et des orphelins.
 
 ###### Données générales ● CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
 

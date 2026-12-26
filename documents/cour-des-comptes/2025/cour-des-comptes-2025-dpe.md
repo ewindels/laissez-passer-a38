@@ -103,8 +103,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 <!-- entete-page: 6 COUR DES COMPTES -->
 <!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-⁂
-
 Le présent rapport est issu d’une enquête conduite sur le fondement de l’article L.143 6 du code des juridictions financières qui permet à la Cour de mener des enquêtes thématiques.
 
 La présente enquête a été réalisée par la cinquième chambre de la Cour des comptes. Elle a été notifiée le 26 septembre 2024 à six administrations ou agences relevant du ministère chargé de la transition écologique (la direction de l’habitat, de l’urbanisme et des paysages, le commissariat général au développement durable, l’agence de la transition écologique, le centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement, l’agence nationale de l’habitat et l’agence nationale pour l’information sur le logement) et deux administrations du ministère de l’économie et des finances (direction générale de la concurrence, de la consommation et de la répression des fraudes et direction générale du Trésor). L’instruction s’est déroulée d’octobre à novembre 2024.
@@ -124,13 +122,9 @@ PROCÉDURES ET MÉTHODES
 
 7
 
-⁂
-
 Le projet de rapport a été préparé, puis délibéré le 14 mars 2025, par la cinquième chambre présidée par Mme Thibault, conseillère maître et composée de M. Cabourdin, conseiller maître et président de section, MM. Duguépéroux, Rabaté, conseillers maîtres, M. Brottes, conseiller maître en service extraordinaire, ainsi que, en tant que rapporteures, Mmes Chenkier, conseillère référendaire en service extraordinaire, et Barbara, auditrice, et, en tant que contre-rapporteur, M. Pierre, conseiller maître, responsable de secteur
 
 Il a été examiné le 8 avril 2025, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Hayez, rapporteur général du comité, M. Charpy, Mme Camby, M. Bertucci, M. Meddah, Mme Mercereau, M. Lejeune et Mme Thibault, présidentes et présidents de chambre de la Cour, M. Albertini, M. Strassel, M. Roux, Mme Daussin-Charpantier, Mme Mouysset et Mme Daam, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -321,29 +315,19 @@ Aujourd’hui, le DPE est un document synthétique d'information qui comprend le
 
 ###### Que signifie le classement d’un logement en G, F ou E ?
 
-- les logements classés G ont une consommation en énergie primaire
+- les logements classés G ont une consommation en énergie primaire supérieure à 420 kWh/m²/an ou émettent plus de 100 kg CO2 eq/m²/an ;
 
-supérieure à 420 kWh/m²/an ou émettent plus de 100 kg CO2 eq/m²/an ;
+- les logements classés F ont une consommation en énergie primaire comprise entre 330 et 420 kWh/m²/an ou émettent entre 70 et 100 kg CO2 eq/m²/an ;
 
-- les logements classés F ont une consommation en énergie primaire comprise
-
-entre 330 et 420 kWh/m²/an ou émettent entre 70 et 100 kg CO2 eq/m²/an ;
-
-- les logements classés E ont une consommation en énergie primaire
-
-supérieure entre 250 et 330 kWh/m²/an ou des émissions de gaz à effet de serre comprises entre 50 et 70 kg CO2 eq/m²/an
+- les logements classés E ont une consommation en énergie primaire supérieure entre 250 et 330 kWh/m²/an ou des émissions de gaz à effet de serre comprises entre 50 et 70 kg CO2 eq/m²/an
 
 Le DPE fournit également des indications sur le confort d’été, la qualité de ventilation et d’isolation, et la répartition des déperditions thermiques dans le logement. Ces mentions sont complétées par des « recommandations » destinées à améliorer la performance sans être de nature contraignante.
 
 Sa présentation a été simplifiée en 2021 et la communication grand public a été accompagnée par l’État avec l’édition sur internet en 2022 de deux documents rédigés par la Direction de l’habitat, de l’urbanisme, et des paysages (DHUP) :
 
-- une fiche de préparation permettant de recenser les informations et
+- une fiche de préparation permettant de recenser les informations et documents clefs à fournir pour une bonne réalisation du DPE (évitant la saisie de valeurs « par défaut » qui pourraient être pénalisantes pour le résultat) ;
 
-documents clefs à fournir pour une bonne réalisation du DPE (évitant la saisie de valeurs « par défaut » qui pourraient être pénalisantes pour le résultat) ;
-
-- une notice support permettant une lecture synthétique et visuelle du
-
-rapport par le propriétaire, rappelant les informations à vérifier, les recours possibles et les aides disponibles en cas de travaux à réaliser.
+- une notice support permettant une lecture synthétique et visuelle du rapport par le propriétaire, rappelant les informations à vérifier, les recours possibles et les aides disponibles en cas de travaux à réaliser.
 
 Si les obligations juridiques découlant du DPE sont multiples, son système de sanction est spécifique.
 
@@ -360,13 +344,9 @@ LE DPE, UN OUTIL RENFORCÉ EN 2021, DES DIFFICULTÉS DE MISE EN ŒUVRE INSUFFISA
 
 Les annonces de vente et de location doivent en outre mentionner les DPE (conformément à l’article L. 126-33 et aux articles R. 126-21 à 126-25 du CCH) et comporter les informations suivantes :
 
-- le classement climatique (gaz à effet de serre), au même titre que le
+- le classement climatique (gaz à effet de serre), au même titre que le classement énergétique, y compris sur les annonces électroniques ;
 
-classement énergétique, y compris sur les annonces électroniques ;
-
-- l’indication du montant des dépenses théoriques annuelles de
-
-l’ensemble des usages énergétiques (article R. 126-23 du CCH), sur la base d’une prévision reposant sur un coût de l’énergie connu au moment de la réalisation du diagnostic et non sur une prédiction de ce que sera la consommation réelle du ménage occupant (qui dépend des habitudes de celui-ci, des conditions météorologiques , etc.).
+- l’indication du montant des dépenses théoriques annuelles de l’ensemble des usages énergétiques (article R. 126-23 du CCH), sur la base d’une prévision reposant sur un coût de l’énergie connu au moment de la réalisation du diagnostic et non sur une prédiction de ce que sera la consommation réelle du ménage occupant (qui dépend des habitudes de celui-ci, des conditions météorologiques , etc.).
 
 En cas de manquement à ces obligations d’information, le professionnel est passible d’une amende administrative dont le montant ne peut excéder 3 000 euros pour une personne physique et 15 000 euros pour une personne morale6 (cf. article L. 126-33 du CCH). Les non-professionnels sont aussi redevables de cette obligation.
 
@@ -380,9 +360,7 @@ Enfin, sur le fondement de la notion de « logement décent » devant respecter 
 
 ###### Précisions terminologiques
 
-- L’opposabilité : le terme « opposabilité » ne figure pas expressément dans les
-
-textes, mais découle de l’abrogation, dans la lettre de la loi, de la proposition grammaticale selon laquelle le DPE revêt un contenu purement informatif. La rédaction de l’article 179 de la loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l'aménagement et du numérique (loi ÉLAN) désormais en vigueur se limite à poser que seules « les recommandations de travaux, contenues dans les DPE sont purement informatives ». L’opposabilité n’apparaît donc qu’en creux mais est bien réelle.
+- L’opposabilité : le terme « opposabilité » ne figure pas expressément dans les textes, mais découle de l’abrogation, dans la lettre de la loi, de la proposition grammaticale selon laquelle le DPE revêt un contenu purement informatif. La rédaction de l’article 179 de la loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l'aménagement et du numérique (loi ÉLAN) désormais en vigueur se limite à poser que seules « les recommandations de travaux, contenues dans les DPE sont purement informatives ». L’opposabilité n’apparaît donc qu’en creux mais est bien réelle.
 
 [^6]: 6 Depuis le 1er janvier 2022, les enquêteurs de la direction de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) disposent d’un pouvoir de sanction propre en cas de défaut d’information précontractuelle relative à la performance énergétique du bien.
 
@@ -390,9 +368,7 @@ textes, mais découle de l’abrogation, dans la lettre de la loi, de la proposi
 <!-- entete-page: 24 COUR DES COMPTES -->
 <!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-- L’interdiction de mise en location : il ne s’agit pas d’une impossibilité
-
-administrative de louer assortie d’un mode de sanction spécifique qui entrainerait la rupture mécanique du lien juridique avec le locataire ou la nullité automatique du bail. Pour autant, si la validité du contrat de location en cours n’est pas remise en cause, sauf en cas de non-décence du logement, le bailleur s’expose non seulement, le cas échéant, à la conservation par l’organisme payeur de l’allocation de logement mais il peut aussi être contraint par le juge, sur initiative du locataire, à la réalisation des travaux de rénovation, et/ou à la réduction ou suspension du loyer et à l’indemnisation du préjudice du locataire.
+- L’interdiction de mise en location : il ne s’agit pas d’une impossibilité administrative de louer assortie d’un mode de sanction spécifique qui entrainerait la rupture mécanique du lien juridique avec le locataire ou la nullité automatique du bail. Pour autant, si la validité du contrat de location en cours n’est pas remise en cause, sauf en cas de non-décence du logement, le bailleur s’expose non seulement, le cas échéant, à la conservation par l’organisme payeur de l’allocation de logement mais il peut aussi être contraint par le juge, sur initiative du locataire, à la réalisation des travaux de rénovation, et/ou à la réduction ou suspension du loyer et à l’indemnisation du préjudice du locataire.
 
 Le montant de loyer des logements peu performants au plan énergétique est également encadré7 pour les logements classés F ou G : gel des loyers lors d’une nouvelle location ; pour les baux en cours, pas de réévaluation du loyer lors du renouvellement du bail ; aucun complément de loyer applicable, pas de révision annuelle du loyer ni de majoration du loyer consécutive à la réalisation de travaux d’amélioration du logement si toujours classés dans ces catégories.
 
@@ -491,13 +467,9 @@ accomplis ou le processus de décision de la copropriété mené à son terme (U
 
 L’administration pourrait effectivement envisager les modalités d’assouplissement des conséquences de cette notion, pour les propriétaires de bonne foi, en s’inspirant du mécanisme du 1° de l’article 20 de la loi du 6 juillet 1989 tendant à améliorer les rapports locatifs, introduit par la loi Énergie et Climat, puis la loi Climat et résilience, qui autorise le juge judiciaire, saisi par un locataire, à ne pas ordonner de mesure visant à permettre le respect des exigences de décence énergétique dans deux hypothèses :
 
-- en copropriété, lorsque le propriétaire peut démontrer qu’il n’a pu
+- en copropriété, lorsque le propriétaire peut démontrer qu’il n’a pu parvenir au niveau de performance énergétique minimal « malgré ses diligences en vue de l'examen de résolutions tendant à la réalisation de travaux relevant des parties communes ou d'équipements communs et la réalisation de travaux dans les parties privatives de son lot adaptés aux caractéristiques du bâtiment » (depuis le 1er janvier 2023) ;
 
-parvenir au niveau de performance énergétique minimal « malgré ses diligences en vue de l'examen de résolutions tendant à la réalisation de travaux relevant des parties communes ou d'équipements communs et la réalisation de travaux dans les parties privatives de son lot adaptés aux caractéristiques du bâtiment » (depuis le 1er janvier 2023) ;
-
-- lorsque le logement est soumis à des contraintes architecturales ou
-
-patrimoniales qui font obstacle à l'atteinte de ce niveau de performance minimal malgré la réalisation de travaux compatibles avec ces contraintes. Les critères relatifs à ces contraintes sont précisés par le décret du 18 août 2023 (à compter du 1er janvier 2025).
+- lorsque le logement est soumis à des contraintes architecturales ou patrimoniales qui font obstacle à l'atteinte de ce niveau de performance minimal malgré la réalisation de travaux compatibles avec ces contraintes. Les critères relatifs à ces contraintes sont précisés par le décret du 18 août 2023 (à compter du 1er janvier 2025).
 
 ##### 2 - Les contraintes d’urbanisme
 
@@ -635,9 +607,7 @@ La méthode 3CL-DPE-2021 est constituée d’une succession de règles de calcul
 
 Dans un premier temps, la consommation d’énergie finale22 annuelle d’un logement est estimée en distinguant cinq usages d’énergie :
 
-- Le chauffage : le calcul de la consommation de chauffage dépend du
-
-besoin annuel en chauffage (selon une température cible de 19°C, compte-tenu des pertes de chaleurs subies par le bâtiment et des éventuels apports par l’ensoleillement), de l’intermittence (variations de température liées à l’inoccupation de certaines pièces ou au ralentissement ponctuel du
+- Le chauffage : le calcul de la consommation de chauffage dépend du besoin annuel en chauffage (selon une température cible de 19°C, compte-tenu des pertes de chaleurs subies par le bâtiment et des éventuels apports par l’ensoleillement), de l’intermittence (variations de température liées à l’inoccupation de certaines pièces ou au ralentissement ponctuel du
 
 [^19]: 19 La méthode de « Calcul de la consommation conventionnelle des logements » (3CL) est l’objet de l’annexe n°1 de l’arrêté du 31 mars 2021 relatif aux méthodes et procédures applicables au diagnostic de performance énergétique et aux logiciels l'établissant. Elle a été développée par le bureau d’études Tribu Energie. 20 La procédure d’évaluation des logiciels a été confiée au Centre scientifique et technique du bâtiment (CSTB). Elle vise notamment à valider l’exactitude du calcul (vérification que pour différents cas-tests le logiciel produise les bons résultats), la conformité du rapport DPE établi (charte graphique, mentions réglementaires, etc.) et l’ergonomie de l’interface. 21 Un certain nombre d’hypothèses conventionnelles sont ainsi formulées : chauffage déclenché dès que la température extérieure est inférieure à la cible de 19°C, inoccupation du logement d’une durée d’une semaine en décembre (pas de chauffage ni de production d’eau chaude sanitaire pendant cette période), refroidissement dès que la température extérieure dépasse la cible de 28°C, etc. Par ailleurs, huit zones représentatives des différents climats de la France métropolitaine sont distinguées. 22 La consommation finale d’énergie représente le total de l’énergie consommée par les utilisateurs finaux, en l’occurrence les ménages, pour tous leurs usages énergétiques.
 
@@ -652,21 +622,13 @@ chauffage la nuit ou lors d’absences) et du rendement de l’installation de
 
 chauffage (calculé à partir de coefficients standardisés qui recouvrent la génération, l’émission, la distribution et la régulation du chauffage).
 
-- Le refroidissement : suivant le même principe que pour le chauffage, le
+- Le refroidissement : suivant le même principe que pour le chauffage, le calcul de la consommation de refroidissement dépend du besoin annuel en refroidissement (selon une température cible retenue de 28°C, compte-tenu des déperditions et de l’ensoleillement), de l’intermittence et de la performance de l’installation de refroidissement.
 
-calcul de la consommation de refroidissement dépend du besoin annuel en refroidissement (selon une température cible retenue de 28°C, compte-tenu des déperditions et de l’ensoleillement), de l’intermittence et de la performance de l’installation de refroidissement.
+- L’eau chaude sanitaire : la consommation d’eau chaude sanitaire se déduit du besoin d’eau chaude sanitaire et de la performance de l’installation. Le besoin d’eau chaude est forfaitaire (hypothèses conventionnelles) et la performance est standardisée selon le type de système (volume du ballon, isolation du réseau d’eau chaude, localisation du ballon, etc.).
 
-- L’eau chaude sanitaire : la consommation d’eau chaude sanitaire se déduit
+- L’éclairage : la consommation d’éclairage est forfaitaire en fonction du nombre théorique d’heures d’ensoleillement dans la zone géographique.
 
-du besoin d’eau chaude sanitaire et de la performance de l’installation. Le besoin d’eau chaude est forfaitaire (hypothèses conventionnelles) et la performance est standardisée selon le type de système (volume du ballon, isolation du réseau d’eau chaude, localisation du ballon, etc.).
-
-- L’éclairage : la consommation d’éclairage est forfaitaire en fonction du
-
-nombre théorique d’heures d’ensoleillement dans la zone géographique.
-
-- Les auxiliaires (ventilation, etc.) : les consommations des auxiliaires des
-
-installations de chauffage, de refroidissement et d’eau chaude sanitaire recouvrent la génération et la distribution.
+- Les auxiliaires (ventilation, etc.) : les consommations des auxiliaires des installations de chauffage, de refroidissement et d’eau chaude sanitaire recouvrent la génération et la distribution.
 
 Cette consommation énergétique finale est ensuite convertie, d’une part en énergie primaire23, et d’autre part en émissions de gaz à effet de serre, en utilisant des coefficients de conversion spécifiques à chaque type d’énergie24. Un ratio relatif à la surface du bien est appliqué afin d’obtenir des valeurs par mètre carré. Ces deux résultats permettent d’obtenir respectivement l’étiquette énergie (kilowattheure d’énergie primaire par m² et par an) et l’étiquette climat (kilogramme équivalent de CO2 par m² et par an) associées au logement
 
@@ -894,13 +856,9 @@ informatique au format XML comportant l’intégralité des données renseignée
 
 Deux types de vérification systématiques sont réalisées lors de la transmission d’un DPE :
 
-- des contrôles réglementaires, intégrés aux logiciels, permettent de
+- des contrôles réglementaires, intégrés aux logiciels, permettent de vérifier que le DPE respecte bien le cadre normatif (présence des mentions obligatoires, etc.). En cas de non-conformité, l’envoi est bloqué par le logiciel.
 
-vérifier que le DPE respecte bien le cadre normatif (présence des mentions obligatoires, etc.). En cas de non-conformité, l’envoi est bloqué par le logiciel.
-
-- des contrôles de cohérence supplémentaires sont par ailleurs appliqués
-
-par l’Ademe afin de détecter la présence de valeurs « aberrantes » (par exemple une surface ou une hauteur sous plafond anormales, aucune fenêtre recensée, etc.). Si des incohérences sont identifiées, le diagnostiqueur reçoit une notification et doit corriger les valeurs concernées avant de soumettre de nouveau le DPE.
+- des contrôles de cohérence supplémentaires sont par ailleurs appliqués par l’Ademe afin de détecter la présence de valeurs « aberrantes » (par exemple une surface ou une hauteur sous plafond anormales, aucune fenêtre recensée, etc.). Si des incohérences sont identifiées, le diagnostiqueur reçoit une notification et doit corriger les valeurs concernées avant de soumettre de nouveau le DPE.
 
 Ces contrôles a priori permettent de garantir une qualité minimale des DPE délivrés et d’éliminer les erreurs les plus grossières, mais ils ne semblent pas suffisants au regard des enjeux. Il conviendrait d’en élargir le champ à des analyses statistiques de cohérence plus approfondies.
 
@@ -1122,13 +1080,9 @@ Les modalités de ce contrôle ont été renforcées en même temps que les exig
 
 La surveillance exercée par les OCDI tout au long de la durée de validité de la certification prend principalement deux formes :
 
-- d’une part, des contrôles documentaires sont effectués sur un
+- d’une part, des contrôles documentaires sont effectués sur un échantillon d’au moins cinq DPE réalisés dans l’année (deuxième, quatrième et sixième année du cycle). Ils visent à vérifier la conformité des DPE produits aux dispositions réglementaires en vigueur ;
 
-échantillon d’au moins cinq DPE réalisés dans l’année (deuxième, quatrième et sixième année du cycle). Ils visent à vérifier la conformité des DPE produits aux dispositions réglementaires en vigueur ;
-
-- d’autre part, des contrôles sur ouvrage sont prévus, soit en cours de
-
-réalisation d’un DPE (première année du cycle), soit postérieurement à la réalisation d’un DPE par le diagnostiqueur (troisième et cinquième année du cycle). La mise en œuvre de ces contrôles a posteriori peut poser des difficultés, puisqu’il faut que les anciens
+- d’autre part, des contrôles sur ouvrage sont prévus, soit en cours de réalisation d’un DPE (première année du cycle), soit postérieurement à la réalisation d’un DPE par le diagnostiqueur (troisième et cinquième année du cycle). La mise en œuvre de ces contrôles a posteriori peut poser des difficultés, puisqu’il faut que les anciens
 
 <!-- p. 63 -->
 <!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
@@ -1282,37 +1236,25 @@ De nombreux acteurs rencontrés ont reconnu qu’une certaine proximité caract�
 <!-- entete-page: 70 COUR DES COMPTES -->
 <!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-- le diagnostiqueur paie (ou son entreprise selon les cas) une prestation
+- le diagnostiqueur paie (ou son entreprise selon les cas) une prestation auprès d’un des organismes de formation pour sa formation initiale et continue, puis auprès d’un des organismes de certification pour obtenir sa certification et les contrôles en vue de son maintien durant le cycle de sept ans ;
 
-auprès d’un des organismes de formation pour sa formation initiale et continue, puis auprès d’un des organismes de certification pour obtenir sa certification et les contrôles en vue de son maintien durant le cycle de sept ans ;
+- l’organisme de formation a, quant à lui, des liens partenariaux avec les organismes de certification puisqu’ils les rémunèrent notamment pour la prestation de centre d’examen et de surveillance/contrôle pour leurs promotions de candidats ;
 
-- l’organisme de formation a, quant à lui, des liens partenariaux avec les
-
-organismes de certification puisqu’ils les rémunèrent notamment pour la prestation de centre d’examen et de surveillance/contrôle pour leurs promotions de candidats ;
-
-- le Cofrac est rémunéré par les organismes de certification pour la
-
-délivrance de son accréditation et prélève une redevance en fonction du nombre de diagnostiqueurs certifiés.
+- le Cofrac est rémunéré par les organismes de certification pour la délivrance de son accréditation et prélève une redevance en fonction du nombre de diagnostiqueurs certifiés.
 
 ###### Coûts des formations et des certifications pour 2024
 
 (cf. Annexe n° 7)
 
-- 8 000 € HT pour une certification initiale (formation initiale + tutorat +
+- 8 000 € HT pour une certification initiale (formation initiale + tutorat + examen) et le cycle de certification subséquent de 7 ans d’un diagnostiqueur (formation continue et opérations de surveillance de l’organisme de certification) ;
 
-examen) et le cycle de certification subséquent de 7 ans d’un diagnostiqueur (formation continue et opérations de surveillance de l’organisme de certification) ;
-
-- 25 000 € HT pour un cycle de certification des organismes de
-
-formation (dispensé par un organisme de certification) sur 5 ans ;
+- 25 000 € HT pour un cycle de certification des organismes de formation (dispensé par un organisme de certification) sur 5 ans ;
 
 - 15 à 17 000 € HT pour un cycle d’accréditation (dispensé par le Cofrac)
 
 des organismes de certification ;
 
-- 44 000 € environ de redevance annuelle calculée sur le nombre de
-
-certificats délivrés au titre du DPE
+- 44 000 € environ de redevance annuelle calculée sur le nombre de certificats délivrés au titre du DPE
 
 Il ressort de témoignages concordants recueillis pendant l’instruction qu’environ la moitié des organismes de formation et de certification auraient des liens structurels ou financiers. Ces situations de potentiels conflits d’intérêts, si elles sont avérées, pourraient nuire fortement au principe d’impartialité des examens et contrôles. La dissociation entre le pouvoir de contrôle et de formation, bien qu’inscrite en annexe des arrêtés du 2 juillet 2018, 24 décembre 2021 et 20 juillet 2023 définissant les critères de certification des opérateurs de diagnostic technique et des organismes de formation et d’accréditation des organismes de certification, est limitée aux seules formations initiales et n’a pas été appliquée.
 
@@ -1418,25 +1360,15 @@ Source : Agence parisienne d’urbanisme70
 
 ##### Décrets
 
-- Décret n° 2002-120 du 30 janvier 2002 relatif aux caractéristiques du
+- Décret n° 2002-120 du 30 janvier 2002 relatif aux caractéristiques du logement décent pris pour l’application de l’article 187 de la loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains
 
-logement décent pris pour l’application de l’article 187 de la loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains
+- Décret (source) n° 2006-1147 du 14 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine
 
-- Décret (source) n° 2006-1147 du 14 septembre 2006 relatif au
+- Décret n° 2011-807 du 5 juillet 2011 relatif à la transmission des DPE à l’Ademe
 
-diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine
+- Décret n° 2020-1610 du 17 décembre 2020 relatif à la durée de validité des DPE
 
-- Décret n° 2011-807 du 5 juillet 2011 relatif à la transmission des DPE
-
-à l’Ademe
-
-- Décret n° 2020-1610 du 17 décembre 2020 relatif à la durée de
-
-validité des DPE
-
-- Décret n° 2021-19 du 11 janvier 2021 relatif au critère de performance
-
-énergétique dans la définition du logement décent en France métropolitaine
+- Décret n° 2021-19 du 11 janvier 2021 relatif au critère de performance énergétique dans la définition du logement décent en France métropolitaine
 
 [^70]: 70 APUR, Les DPE des logements du Grand Paris après l’arrêté du 24 mars 2024, Juin 2024.
 
@@ -1447,9 +1379,7 @@ ANNEXES
 
 79
 
-- Décret n° 2021-872 du 30 juin 2021 recodifiant la partie réglementaire
-
-du livre Ier du code de la construction et de l’habitation et fixant les conditions de mise en œuvre des solutions d’effet équivalent
+- Décret n° 2021-872 du 30 juin 2021 recodifiant la partie réglementaire du livre Ier du code de la construction et de l’habitation et fixant les conditions de mise en œuvre des solutions d’effet équivalent
 
 - Décret n° 2023-796 du 18 août 2023 pris pour l’application de l’article
 
@@ -1457,37 +1387,21 @@ du livre Ier du code de la construction et de l’habitation et fixant les condi
 
 ##### Arrêtés
 
-- Arrêté du 15 septembre 2006 relatif au diagnostic de performance
+- Arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine
 
-énergétique pour les bâtiments existants proposés à la vente en France métropolitaine
+- Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la performance énergétique des bâtiments existants
 
-- Arrêté du 3 mai 2007 relatif aux caractéristiques thermiques et à la
+- Arrêté du 21 septembre 2007 relatif au diagnostic de performance énergétique pour les bâtiments ou parties de bâtiment autres que d’habitation neufs en France métropolitaine
 
-performance énergétique des bâtiments existants
+- Arrêté du 8 février 2012 modifiant l’arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine
 
-- Arrêté du 21 septembre 2007 relatif au diagnostic de performance
+- Arrêté du 31 mars 2021 relatif aux méthodes et procédures applicables au diagnostic de performance énergétique et au contenu en énergie primaire et en gaz à effet de serre (Il introduit des changements importants dans la méthode de calcul, notamment l’utilisation d’une méthode 3CL-DPE 2021)
 
-énergétique pour les bâtiments ou parties de bâtiment autres que d’habitation neufs en France métropolitaine
+- Arrêté du 31 mars 2021 relatif aux méthodes et procédures applicables au diagnostic de performance énergétique et aux logiciels l’établissant
 
-- Arrêté du 8 février 2012 modifiant l’arrêté du 15 septembre 2006
+- Arrêté du 31 mars 2021 relatif au diagnostic de performance énergétique pour les bâtiments ou parties de bâtiment à usage d’habitation en France métropolitaine mode de calcul par défaut
 
-relatif au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine
-
-- Arrêté du 31 mars 2021 relatif aux méthodes et procédures applicables
-
-au diagnostic de performance énergétique et au contenu en énergie primaire et en gaz à effet de serre (Il introduit des changements importants dans la méthode de calcul, notamment l’utilisation d’une méthode 3CL-DPE 2021)
-
-- Arrêté du 31 mars 2021 relatif aux méthodes et procédures applicables
-
-au diagnostic de performance énergétique et aux logiciels l’établissant
-
-- Arrêté du 31 mars 2021 relatif au diagnostic de performance
-
-énergétique pour les bâtiments ou parties de bâtiment à usage d’habitation en France métropolitaine mode de calcul par défaut
-
-- Arrêté du 8 octobre 2021 modifiant la méthode de calcul entrée en
-
-vigueur au 1er juillet 2021 (sur les valeurs par défaut) et les modalités d’établissement du diagnostic de performance énergétique.
+- Arrêté du 8 octobre 2021 modifiant la méthode de calcul entrée en vigueur au 1er juillet 2021 (sur les valeurs par défaut) et les modalités d’établissement du diagnostic de performance énergétique.
 
 Cet arrêté a modifié l’arrêté du 31 mars 2021 afin d’améliorer la fiabilité des DPE, notamment pour les logements construits avant 1975 et compte tenu des erreurs constatées, la ministre avait décidé de suspendre la réalisation des DPE du 24 septembre 2021 au 8 octobre 2021 (communiqué de presse de Mme Wargon, ministre déléguée chargée du logement, en data du 24 septembre 2021).
 
@@ -1495,25 +1409,15 @@ Cet arrêté a modifié l’arrêté du 31 mars 2021 afin d’améliorer la fiab
 <!-- entete-page: 80 COUR DES COMPTES -->
 <!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-- Arrêté du 24 décembre 2021 définissant les critères de certification
+- Arrêté du 24 décembre 2021 définissant les critères de certification des opérateurs de diagnostic technique et des organismes de formation et d’accréditation des organismes de certification
 
-des opérateurs de diagnostic technique et des organismes de formation et d’accréditation des organismes de certification
+- Arrêté du 3 novembre 2022 modifiant diverses dispositions relatives au mode de calcul entrant en vigueur au 1er janvier 2023, au rapport du diagnostic de performance énergétique et à la réalisation de diagnostic de performance énergétique de bâtiments ou parties de bâtiments neufs
 
-- Arrêté du 3 novembre 2022 modifiant diverses dispositions relatives
+- Arrêté du 20 juillet 2023 définissant les critères de certification des diagnostiqueurs intervenant dans le domaine du diagnostic de performance énergétique, de leurs organismes de formation et les exigences applicables aux organismes de certification et modifiant l’arrêté du 24 décembre 2021 définissant les critères de certification des opérateurs de diagnostic technique et des organismes de formation et d’accréditation des organismes de certification (Il introduit un nouveau dispositif de formation et de certification)
 
-au mode de calcul entrant en vigueur au 1er janvier 2023, au rapport du diagnostic de performance énergétique et à la réalisation de diagnostic de performance énergétique de bâtiments ou parties de bâtiments neufs
+- Arrêté du 25 mars 2024 modifiant les seuils des étiquettes du diagnostic de performance énergétique pour les logements de petites surfaces (Il adapte les modalités du DPE à compter du 1er juillet 202471 notamment remplace notion de « surface habitable » par la « surface de référence », qui inclut la surface habitable, les surfaces des vérandas chauffées, ainsi que les surfaces des locaux chauffés pour l’usage principal d’occupation humaine, d’une hauteur sous plafond d’au moins 1,80 mètres et qui adapte des seuils pour les étiquettes « F » et « E » selon que le bien est situé à une altitude supérieure ou inférieure à 800 mètres en France hexagonale)
 
-- Arrêté du 20 juillet 2023 définissant les critères de certification des
-
-diagnostiqueurs intervenant dans le domaine du diagnostic de performance énergétique, de leurs organismes de formation et les exigences applicables aux organismes de certification et modifiant l’arrêté du 24 décembre 2021 définissant les critères de certification des opérateurs de diagnostic technique et des organismes de formation et d’accréditation des organismes de certification (Il introduit un nouveau dispositif de formation et de certification)
-
-- Arrêté du 25 mars 2024 modifiant les seuils des étiquettes du
-
-diagnostic de performance énergétique pour les logements de petites surfaces (Il adapte les modalités du DPE à compter du 1er juillet 202471 notamment remplace notion de « surface habitable » par la « surface de référence », qui inclut la surface habitable, les surfaces des vérandas chauffées, ainsi que les surfaces des locaux chauffés pour l’usage principal d’occupation humaine, d’une hauteur sous plafond d’au moins 1,80 mètres et qui adapte des seuils pour les étiquettes « F » et « E » selon que le bien est situé à une altitude supérieure ou inférieure à 800 mètres en France hexagonale)
-
-- Arrêté du 5 juillet 2024 modifiant l’arrêté du 15 septembre 2006 relatif
-
-au diagnostic de performance énergétique pour les bâtiments ou parties de bâtiments autres que d’habitation existants proposés
+- Arrêté du 5 juillet 2024 modifiant l’arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments ou parties de bâtiments autres que d’habitation existants proposés
 
 [^71]: 71 - Remplacement de la « surface habitable » par la « surface de référence », qui inclut la surface habitable, les surfaces des vérandas chauffées, ainsi que les surfaces des locaux chauffés pour l'usage principal d'occupation humaine, d'une hauteur sous plafond d'au moins 1,80 mètres ; - Adaptation des seuils pour les étiquettes « F » et « E » selon que le bien est situé à une altitude supérieure ou inférieure à 800 mètres en France hexagonale.
 

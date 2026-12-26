@@ -1492,11 +1492,11 @@ Au-delà du fonds de solidarité « classique » (volet 1), de nombreuses aides 
 
 ###### Les aides coûts fixes
 
-###### • L’aide coûts fixes « originale »
+###### L’aide coûts fixes « originale »
 
 Une aide dite « coûts fixes » permet de prendre en charge une partie des coûts fixes des entreprises interdites d’accueil du public ou de certains secteurs particulièrement touchés par la crise sanitaire, à l’image du tourisme, de la culture, du sport, de l’événementiel ou de la restauration. Cette aide a été créée par décret en mars 202195 et elle permettait jusqu’au 30 septembre 2021 de couvrir, dans la limite de 10 M€, 70 % des charges fixes non couvertes des entreprises de plus de 50 salariés et 90 % pour les entreprises de moins de 50 salariés. Les entreprises éligibles devaient avoir subi une perte de chiffre d’affaires d’au moins 50 % et présenter un chiffre d’affaires mensuel de référence supérieur à 1 M€ ou un chiffre d’affaires 2019 supérieur à 12 M€96. Elles devaient également avoir fait l’objet d’une mesure d’interdiction d’accueil du public ou exercer dans un secteur particulièrement touché par la crise sanitaire (hôtellerie, restauration, cinéma…).
 
-###### • Les autres aides coûts fixes
+###### Les autres aides coûts fixes
 
 Ce dispositif a été élargi par décret en mai 202197, avec la création de deux nouvelles aides, en plus de l’aide coûts fixes « originale » mentionnée supra :
 
@@ -1528,7 +1528,7 @@ Compte-tenu de la reprise économique, il avait été décidé de ne pas recondu
 
 Deux nouvelles aides « coûts fixes » ont également été créées début 2022. Une aide « coûts fixes renfort » a été mise en place en janvier 2022101 afin d’aider les discothèques affectées par des mesures d’interdiction d’accueil du public depuis le 10 décembre 2021. Une aide « coûts fixes consolidation » créée en février 2022102 permet aux entreprises ayant, au cours de la période du 1er décembre 2021 au 31 janvier 2022, connu une perte de chiffre d’affaires d’au moins 50 % ou disposant d’un EBE négatif au cours du mois éligible, de bénéficier d’un soutien spécifique.
 
-###### • Les aides sectorielles et ciblées
+###### Les aides sectorielles et ciblées
 
 En complément de ces aides « coûts fixes », des aides plus ciblées ont également vu le jour :
 

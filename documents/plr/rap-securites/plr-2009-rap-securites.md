@@ -1411,9 +1411,7 @@ PRINCIPALES MESURES CATÉGORIELLES
 
 Les mesures mises en œuvre en 2009 l’ont été en application du protocole relatif aux corps et carrières (protocole du 17 juin 2004 portant sur la période 2004-2012) et des protocoles additionnels du 5 décembre 2007 pour le corps de commandement, des 14 et 22 octobre 2008 pour le corps d’encadrement et d’application ainsi que du 8 avril 2009 pour le corps de conception et de direction. Les mesures statutaires ont consisté à mettre en œuvre :
 
-- la poursuite du repyramidage du corps d’encadrement et d’application en faveur de l’encadrement intermédiaire
-
-(6,2 M€) ;
+- la poursuite du repyramidage du corps d’encadrement et d’application en faveur de l’encadrement intermédiaire (6,2 M€) ;
 
 - le repyramidage du corps de conception et de direction prévu par le protocole du 8 avril 2009 (0,6 M€) ;
 
@@ -1564,9 +1562,7 @@ En 2009, 19 M€ d’AE et 14,4 M€ de CP on été consommés, au titre de la L
 
 - les effets permettant d’équiper l’intégralité des fonctionnaires des DOM-COM de la nouvelle tenue outre mer,
 
-- 2 800 tenues motocyclistes permettant d’achever le programme pour équiper l’ensemble des motocyclistes
-
-(3 500),
+- 2 800 tenues motocyclistes permettant d’achever le programme pour équiper l’ensemble des motocyclistes (3 500),
 
 - 4 000 gilets tactiques, ce qui a permis d’achever le programme et d’équiper 15 000 fonctionnaires engagés dans des opérations de maintien de l’ordre,
 

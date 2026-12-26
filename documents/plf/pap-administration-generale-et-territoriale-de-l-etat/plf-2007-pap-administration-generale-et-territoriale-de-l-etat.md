@@ -2831,39 +2831,11 @@ Personnels techniques affectés en administration centrale (hors hauts fonctionn
 
 0
 
-- de
-
-de 26 à 30 ans
-
-de 31 à 35 ans
-
-de 36 à 40 ans
-
-de 41 à 45 ans
-
-de 46 à 50 ans
-
-de 51 à 55 ans
-
-de 56 à 60 ans
+- de de 26 à 30 ans de 31 à 35 ans de 36 à 40 ans de 41 à 45 ans de 46 à 50 ans de 51 à 55 ans de 56 à 60 ans
 
 + de
 
-- de
-
-de 26 à 30 ans
-
-de 31 à 35 ans
-
-de 36 à 40 ans
-
-de 41 à 45 ans
-
-de 46 à 50 ans
-
-de 51 à 55 ans
-
-de 56 à 60 ans
+- de de 26 à 30 ans de 31 à 35 ans de 36 à 40 ans de 41 à 45 ans de 46 à 50 ans de 51 à 55 ans de 56 à 60 ans
 
 + de
 
@@ -3219,15 +3191,11 @@ L’action 4 « Fonction soutien de gestion des ressources humaines » compte 1 
 
 - les personnels de la direction des ressources humaines (379 ETPT) ;
 
-- les personnels du réseau territorial de la sous-direction de l’action sociale et celle du recrutement et de la formation
-
-(84 ETPT) ;
+- les personnels du réseau territorial de la sous-direction de l’action sociale et celle du recrutement et de la formation (84 ETPT) ;
 
 - les personnels de la sous-direction du corps préfectoral et des administrateurs civils de la direction de la modernisation et de l’action territoriale (26 ETPT) ;
 
-- tous les hauts fonctionnaires de l’administration centrale hors inspection générale de l’administration et hors police
-
-(380 ETPT) ;
+- tous les hauts fonctionnaires de l’administration centrale hors inspection générale de l’administration et hors police (380 ETPT) ;
 
 - les personnels placés dans une position statutaire particulière (mises à disposition externes, décharges d’activité,
 

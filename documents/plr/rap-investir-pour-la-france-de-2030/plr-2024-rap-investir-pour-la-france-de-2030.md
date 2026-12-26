@@ -936,11 +936,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 647 115 970 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1751,11 +1747,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 95 456 230 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2476,11 +2468,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 193 123 841 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3422,11 +3410,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 20 794 699 791 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3634,7 +3618,12 @@ ACTION 03 – Démonstration en conditions réelles, amorçage et premières com
 
 Cette action, initialement dotée de 2,5 Md€ sur 5 ans, a été portée à hauteur 7,5 Md€ avec le lancement de France 2030. Elle est encadrée par la Convention du 8 avril 2021 entre l’État, l’ADEME, l’Agence nationale de la recherche, la Caisse des dépôts et consignations, l’EPIC Bpifrance et la société anonyme Bpifrance relative au programme d’investissements d’avenir (action « Démonstration en conditions réelles, amorçage et premières commerciales »).
 
-Elle soutient la mise en œuvre de premières réalisations industrielles ou de services à l’échelle pilote ou démonstrateur, visant à vérifier la viabilité organisationnelle et technico économique d’innovations, dont les principaux verrous technologiques ont été levés. Elle pourra accompagner des expérimentations en conditions réelles ou représentatives auprès des populations, dans des territoires, écosystèmes ou établissements, afin d’identifier des ruptures d’usage, d’enrichir et de valider les innovations ayant un fort potentiel de réplication ou de diffusion. Elle comporte une dimension territoriale affirmée, par la structuration de consortiums entre acteurs publics et privés valorisant les potentiels économiques spécifiques des territoires considérés, ainsi que par la recherche de partenariats et de co-financements renforcés avec les collectivités territoriales. Ces démonstrations en conditions réelles sont essentielles pour : • confirmer les innovations développées et en identifier les modalités de passage à l’échelle et les éventuelles complexités d’implémentation ; • valider la rencontre avec le marché, l’acceptabilité sociale et valoriser les nouveaux usages ; • vérifier les hypothèses économiques (réglementaires, fiscales) et de création de valeur (chiffre d’affaires, création d’emplois directs et indirects, création de sites industriels en France…) ; • consolider les points qui le nécessitent avant de déployer vers des échelles plus larges.
+Elle soutient la mise en œuvre de premières réalisations industrielles ou de services à l’échelle pilote ou démonstrateur, visant à vérifier la viabilité organisationnelle et technico économique d’innovations, dont les principaux verrous technologiques ont été levés. Elle pourra accompagner des expérimentations en conditions réelles ou représentatives auprès des populations, dans des territoires, écosystèmes ou établissements, afin d’identifier des ruptures d’usage, d’enrichir et de valider les innovations ayant un fort potentiel de réplication ou de diffusion. Elle comporte une dimension territoriale affirmée, par la structuration de consortiums entre acteurs publics et privés valorisant les potentiels économiques spécifiques des territoires considérés, ainsi que par la recherche de partenariats et de co-financements renforcés avec les collectivités territoriales. Ces démonstrations en conditions réelles sont essentielles pour :
+
+- confirmer les innovations développées et en identifier les modalités de passage à l’échelle et les éventuelles complexités d’implémentation ;
+- valider la rencontre avec le marché, l’acceptabilité sociale et valoriser les nouveaux usages ;
+- vérifier les hypothèses économiques (réglementaires, fiscales) et de création de valeur (chiffre d’affaires, création d’emplois directs et indirects, création de sites industriels en France…) ;
+- consolider les points qui le nécessitent avant de déployer vers des échelles plus larges.
 
 <!-- p. 113 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
@@ -4377,11 +4366,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 3 760 373 336 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

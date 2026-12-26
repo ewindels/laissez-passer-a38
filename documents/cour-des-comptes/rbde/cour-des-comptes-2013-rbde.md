@@ -955,18 +955,14 @@ Source : Agence France Trésor
 
 La part de la dette de l’État détenue par des investisseurs non-résidents a légèrement augmenté courant 2013. D’après les statistiques de la balance des paiements de la Banque de France, celle-ci serait passée de 62,2 % à la fin de 2012 à 64,5 % au troisième trimestre de 2013. Ce mouvement compense en partie la baisse enregistrée en 2011 et 2012, après le pic de 2010 qui résultait de deux facteurs principaux :
 
-- un effet de composition lié à la baisse de la part des BTF qui
-
-sont très majoritairement détenus par des investisseurs non-résidents ; 19 La dette de l’État est principalement constituée de titres négociables, les titres non négociables, dont l’encours diminue à mesure de leur arrivée à échéance, ne représentant plus que 0,2 Md€.
+- un effet de composition lié à la baisse de la part des BTF qui sont très majoritairement détenus par des investisseurs non-résidents ; 19 La dette de l’État est principalement constituée de titres négociables, les titres non négociables, dont l’encours diminue à mesure de leur arrivée à échéance, ne représentant plus que 0,2 Md€.
 
 <!-- p. 45 -->
 <!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013                                                                                      45
 
-- un mouvement de « redomestication » dans certains pays (Italie
-
-et Espagne), les investisseurs privilégiant les titres nationaux à ceux des pays cœur de la zone euro, qui affichaient des taux significativement inférieurs.
+- un mouvement de « redomestication » dans certains pays (Italie et Espagne), les investisseurs privilégiant les titres nationaux à ceux des pays cœur de la zone euro, qui affichaient des taux significativement inférieurs.
 
 À l’automne 2013, le profil catégoriel et géographique des détenteurs de la dette française était très proche de celui de la fin 2008.
 
@@ -1217,17 +1213,13 @@ Conformément au principe de neutralité en trésorerie des relations financièr
 
 Les dispositifs de prestations sociales financés par l’État présentent une insuffisance de financement de 301,6 M€ en 2013 (contre 13,6 M€ en 2012), en raison principalement :
 
-- d’une ouverture insuffisante de crédits en LFI (543 M€) comme
-
-en LFR de fin d’année (156 M€), au titre du financement des dépenses d’aide médicale de l’État (AME) de droit commun, générant la reconduction d’une dette de l’État à l’égard de la CNAMTS de 51,7 M€ ;
+- d’une ouverture insuffisante de crédits en LFI (543 M€) comme en LFR de fin d’année (156 M€), au titre du financement des dépenses d’aide médicale de l’État (AME) de droit commun, générant la reconduction d’une dette de l’État à l’égard de la CNAMTS de 51,7 M€ ;
 
 - de l’absence d’abondement des dotations budgétaires par la
 
 LFR du programme 304 Lutte contre la pauvreté au titre du revenu de solidarité active, qui présente une dette (147,9 M€) ;
 
-- de l’absence d’anticipation des moindres recettes du FNAL sur
-
-le programme 109 Aide à l’accès au logement, entraînant une dette de 55,1 M€ malgré l’ouverture de crédits supplémentaires en LFR (+268 M€).
+- de l’absence d’anticipation des moindres recettes du FNAL sur le programme 109 Aide à l’accès au logement, entraînant une dette de 55,1 M€ malgré l’ouverture de crédits supplémentaires en LFR (+268 M€).
 
 En outre, les dispositifs d’exonérations ciblées de cotisations sociales compensées par le budget de l’État présentent une insuffisance de financement de 59,7 M€ en 2013, contre un excédent de financement de 154,1 M€ en 201228.
 
@@ -2987,9 +2979,7 @@ Ce dernier point s’explique principalement par deux éléments :
 
 0,5 Md€, imputables à des départs en retraite moins nombreux que prévus et à une inflation inférieure à la prévision, entraînant une revalorisation des pensions plus faible (1,3 %) qu’anticipée (1,75 %) ;
 
-- le choix effectué par le ministre du budget de ne pas reconstituer
-
-le solde cumulé du CAS Pensions au-delà de 1 Md€, montant estimé suffisant pour que ce compte puisse faire face à ses obligations en cours d’année.
+- le choix effectué par le ministre du budget de ne pas reconstituer le solde cumulé du CAS Pensions au-delà de 1 Md€, montant estimé suffisant pour que ce compte puisse faire face à ses obligations en cours d’année.
 
 Cette décision a permis de diminuer le taux de contribution employeur de l’État, pour les personnels civils, de 30 points en décembre 2013. La mesure a eu pour effet une moindre pression sur les dépenses de personnel du budget général de l’ordre de 1 Md€.
 
@@ -3548,25 +3538,15 @@ Source : Données direction du budget. Ces chiffres ne sont pas rigoureusement i
 
 La décomposition des facteurs concourant à la hausse de la masse salariale permet d’identifier les éléments expliquant sa bonne tenue en 2013 :
 
-- le ralentissement de la masse salariale depuis 2008 a été soutenu
+- le ralentissement de la masse salariale depuis 2008 a été soutenu par la baisse des effectifs (c’est-à-dire les économies du schéma d’emplois). En 2013, les effets de l’extension en année pleine du schéma d’emplois 2012 contribuent encore à la baisse de la masse salariale (-351 M€ sur un total de -581 M€ d’économies du schéma d’emplois). Cet effet ne sera plus que marginal à partir de 2014, avec la stabilisation globale des effectifs ;
 
-par la baisse des effectifs (c’est-à-dire les économies du schéma d’emplois). En 2013, les effets de l’extension en année pleine du schéma d’emplois 2012 contribuent encore à la baisse de la masse salariale (-351 M€ sur un total de -581 M€ d’économies du schéma d’emplois). Cet effet ne sera plus que marginal à partir de 2014, avec la stabilisation globale des effectifs ;
+- en raison du gel du point depuis 2010, les mesures générales sont limitées à la seule garantie individuelle du pouvoir d’achat (GIPA), dont le coût reste significatif (86 M€), et aux mesures sur les bas salaires ;
 
-- en raison du gel du point depuis 2010, les mesures générales sont
+- la stabilisation de la masse salariale est soutenue en 2013 par la baisse des enveloppes catégorielles (247 M€, à comparer avec une moyenne de 500 M€ sur 2008-2012). Les mesures catégorielles, sous-exécutées de 65 M€ par rapport à la LFI, sont donc un instrument de pilotage ;
 
-limitées à la seule garantie individuelle du pouvoir d’achat (GIPA), dont le coût reste significatif (86 M€), et aux mesures sur les bas salaires ;
+- le glissement vieillesse-technicité (GVT) reste largement positif (289 M€) : le GVT négatif (effet noria) est moins fort dans un contexte de baisse des départs en retraite alors que le GVT positif (avancements et promotions) reste dynamique. La budgétisation du GVT avait été trop juste en LFI puisque l’exécution la dépasse de 98 M€ pour la seule mission Enseignement scolaire ;
 
-- la stabilisation de la masse salariale est soutenue en 2013 par la
-
-baisse des enveloppes catégorielles (247 M€, à comparer avec une moyenne de 500 M€ sur 2008-2012). Les mesures catégorielles, sous-exécutées de 65 M€ par rapport à la LFI, sont donc un instrument de pilotage ;
-
-- le glissement vieillesse-technicité (GVT) reste largement positif
-
-(289 M€) : le GVT négatif (effet noria) est moins fort dans un contexte de baisse des départs en retraite alors que le GVT positif (avancements et promotions) reste dynamique. La budgétisation du GVT avait été trop juste en LFI puisque l’exécution la dépasse de 98 M€ pour la seule mission Enseignement scolaire ;
-
-- la part des « mesures diverses » reste élevée en 2013, en
-
-particulier du fait de la mission Défense104. Certains facteurs modérateurs ont pourtant facilité l’exécution : les heures supplémentaires à l’éducation nationale se sont stabilisées avec la fin de la baisse des effectifs. L'abrogation du dispositif d’exonération des cotisations sociales au titre des heures supplémentaires, auparavant remboursées par le ministère de l’éducation nationale à la sécurité sociale, a également permis une moindre dépense non reconductible de 128 M€.
+- la part des « mesures diverses » reste élevée en 2013, en particulier du fait de la mission Défense104. Certains facteurs modérateurs ont pourtant facilité l’exécution : les heures supplémentaires à l’éducation nationale se sont stabilisées avec la fin de la baisse des effectifs. L'abrogation du dispositif d’exonération des cotisations sociales au titre des heures supplémentaires, auparavant remboursées par le ministère de l’éducation nationale à la sécurité sociale, a également permis une moindre dépense non reconductible de 128 M€.
 
 En définitive, la bonne tenue de la masse salariale en 2013 résulte à la fois du gel du point, de la réduction de l’enveloppe des mesures catégorielles et des effets des réductions d’effectifs antérieures. Dans le contexte nouveau d’une stabilisation des effectifs, les mesures salariales 104 Ainsi qu’en raison du traitement des fonds de concours, voir la note de bas de tableau précédente.
 
@@ -4013,9 +3993,7 @@ Depuis la LFI 2008, les opérateurs sont soumis à un plafond d’emplois :
 
 LES DÉPENSES DE L’ÉTAT EN 2013 169
 
-- la LPFP pour 2012-2017 prévoit une stabilisation des effectifs de
-
-l’État et de ses opérateurs, et donc une diminution annuelle de 2,5 % pour les opérateurs non prioritaires. Les lettres de cadrage du Premier ministre du 28 juin 2012 relatives à la préparation du budget triennal 2013-2015 ont prévu une réduction des « dépenses de fonctionnement et d’intervention pilotables » de 7 % en 2013, de 4 % en 2014 et de 4 % à nouveau en 2015.
+- la LPFP pour 2012-2017 prévoit une stabilisation des effectifs de l’État et de ses opérateurs, et donc une diminution annuelle de 2,5 % pour les opérateurs non prioritaires. Les lettres de cadrage du Premier ministre du 28 juin 2012 relatives à la préparation du budget triennal 2013-2015 ont prévu une réduction des « dépenses de fonctionnement et d’intervention pilotables » de 7 % en 2013, de 4 % en 2014 et de 4 % à nouveau en 2015.
 
 ###### L’encadrement des recettes des opérateurs :
 
@@ -4354,9 +4332,7 @@ En 2013, les irrégularités relatives aux rétablissements de crédits concerne
 
 CAS sont précédées par des engagements (AE) sur la mission Défense du budget général. Ce procédé permet de contourner les difficultés des CAS qui sont fréquemment confrontés à des décalages d’encaissements : faute de recettes suffisantes, il ne peut être procédé à des engagements sur ces comptes ;
 
-- lorsque ces difficultés persistent, la consommation des crédits de
-
-paiement a lieu non pas sur les CAS mais sur le budget général.
+- lorsque ces difficultés persistent, la consommation des crédits de paiement a lieu non pas sur les CAS mais sur le budget général.
 
 [^140]: 140 Deux autres irrégularités sont à relever pour les rétablissements de crédits sur les missions Relations avec les collectivités territoriales et Régimes sociaux et de retraite.
 
@@ -4367,9 +4343,7 @@ L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 187
 
 Une partie des crédits de la mission Défense est donc mobilisée à cette fin ;
 
-- une lettre du ministre du budget autorise ensuite le ministre de la
-
-défense à rétablir des crédits du CAS vers la mission Défense qui, par ce moyen, retrouve le disponible qu’elle avait mobilisé pour financer des dépenses prévues à l’origine pour se trouver sur les comptes spéciaux.
+- une lettre du ministre du budget autorise ensuite le ministre de la défense à rétablir des crédits du CAS vers la mission Défense qui, par ce moyen, retrouve le disponible qu’elle avait mobilisé pour financer des dépenses prévues à l’origine pour se trouver sur les comptes spéciaux.
 
 La procédure de rétablissement ainsi mise en œuvre à travers cette « bascule » de crédits d’un compte spécial vers le budget général ne répond à l’évidence pas à la définition de l’article 17-IV de la LOLF : les recettes ayant fait l’objet de ces rétablissements ne proviennent pas « de la restitution au Trésor de sommes payées indûment ou à titre provisoire sur crédits budgétaires », ni « de cessions entre services de l’État ayant donné lieu à paiement sur crédits budgétaires ».
 

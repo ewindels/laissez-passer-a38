@@ -678,9 +678,7 @@ Pour assurer la liquidité de la dette française sur le marché secondaire, l�
 
 LES RÉSULTATS DE L’ANNÉE 2015 33
 
-- une souche ancienne à 31 ans émise pour la première fois en 1994
-
-avec un coupon de 6 %.
+- une souche ancienne à 31 ans émise pour la première fois en 1994 avec un coupon de 6 %.
 
 Les taux d’intérêt obtenus sur les deux souches ont été voisins : respectivement, 0,61 % et 0,62 %.
 
@@ -3514,9 +3512,7 @@ Selon le Fonds monétaire international (FMI) et la Commission européenne, les 
 
 VINGT ANS DE NORMES DE DÉPENSES : ÉLÉMENTS DE BILAN 145
 
-- cohérentes avec les objectifs de finances publiques et avec les
-
-autres règles et objectifs de portée pluriannuelle que se fixe le Gouvernement ;
+- cohérentes avec les objectifs de finances publiques et avec les autres règles et objectifs de portée pluriannuelle que se fixe le Gouvernement ;
 
 - accompagnées d’une volonté politique de les respecter.
 
@@ -4270,9 +4266,7 @@ L’APPRÉCIATION DE LA GESTION EN 2015 185
 
 Certaines missions ont mis en place des expérimentations à partir de leurs systèmes d’information internes, comme la mesure :
 
-- pour la mission Agriculture, alimentation, forêt et affaires rurales
-
-(AAFAR), du coût d'une inspection sanitaire ou du coût de gestion des aides PAC ;
+- pour la mission Agriculture, alimentation, forêt et affaires rurales (AAFAR), du coût d'une inspection sanitaire ou du coût de gestion des aides PAC ;
 
 - pour la mission Culture, du coût de la surveillance par m² de salles ouvertes dans les musées ;
 

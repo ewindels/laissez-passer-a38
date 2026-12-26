@@ -48,8 +48,6 @@ MME FLORENCE GOULET ET MME SANDRA MARSAUD
 
 Députées.
 
-——
-
 <!-- p. 3 -->
 <!-- entete-page: — 3 — -->
 
@@ -305,9 +303,7 @@ Toutefois, le changement méthodologique qu’exige la loi a rendu nécessaire u
 
 - une plaquette pédagogique du ministère de la transition écologique, publiée en novembre 2021 (2) ainsi qu’une « note blanche » d’une dizaine de pages, à la destination des élus locaux, précisant les notions utilisées (3) ;
 
-- une circulaire du Premier ministre du 7 janvier 2022 présentant les principaux enjeux du projet de loi et précisant la mobilisation attendue des préfets
-
-(1) Circulaire du 31 août 2021 de la ministre de la transition écologique relative à la contractualisation et à la planification locale pour lutter contre l’artificialisation des sols. (2) Fiche « La lutte contre l’artificialisation des sols », ministère de la transition écologique, novembre 2021. (3) Note blanche du ministère de la transition écologique « Lutte contre l’artificialisation des sols : les apports de la loi Climat et résilience et du plan France Relance », novembre 2021.
+- une circulaire du Premier ministre du 7 janvier 2022 présentant les principaux enjeux du projet de loi et précisant la mobilisation attendue des préfets (1) Circulaire du 31 août 2021 de la ministre de la transition écologique relative à la contractualisation et à la planification locale pour lutter contre l’artificialisation des sols. (2) Fiche « La lutte contre l’artificialisation des sols », ministère de la transition écologique, novembre 2021. (3) Note blanche du ministère de la transition écologique « Lutte contre l’artificialisation des sols : les apports de la loi Climat et résilience et du plan France Relance », novembre 2021.
 
 <!-- p. 16 -->
 <!-- entete-page: — 16 — -->
@@ -999,9 +995,7 @@ en place par les pouvoirs publics pour inciter les propriétaires à rénover le
 
 - y figurent désormais les conditions d’aération et de ventilation du bâtiment, en application des décrets de mars 2021 susmentionnés et de l’article 157 de la loi, par une évaluation de la capacité du logement à renouveler l’air intérieur, en repérant les défauts de fonctionnement des systèmes de ventilation ou une aération insuffisante qui pourraient se révéler néfastes pour la santé des occupants ou fausser les objectifs de performance énergétique du bien ;
 
-- en cohérence avec l’évolution de la réglementation énergétique 2020 (RE2020), il comprend une évaluation de la quantité d’énergie issue de sources d’énergies renouvelables dans la consommation du logement (2), en précisant que le décompte des énergies non fossiles renouvelables (3) se fait sans discrimination entre les énergies capturées localement et les énergies renouvelables
-
-(1) Articles L. 173-2 du CCH issu de l’article 174 de la loi ; article 160 de la loi. (2) Article L. 126-26-1 du CCH issu de l’article 149 de la loi. (3) Celles-ci sont définies à l’article L. 211-2 du code de l’énergie et comprennent notamment les énergies éolienne, photovoltaïque, géothermique, marémotrice, et la biomasse.
+- en cohérence avec l’évolution de la réglementation énergétique 2020 (RE2020), il comprend une évaluation de la quantité d’énergie issue de sources d’énergies renouvelables dans la consommation du logement (2), en précisant que le décompte des énergies non fossiles renouvelables (3) se fait sans discrimination entre les énergies capturées localement et les énergies renouvelables (1) Articles L. 173-2 du CCH issu de l’article 174 de la loi ; article 160 de la loi. (2) Article L. 126-26-1 du CCH issu de l’article 149 de la loi. (3) Celles-ci sont définies à l’article L. 211-2 du code de l’énergie et comprennent notamment les énergies éolienne, photovoltaïque, géothermique, marémotrice, et la biomasse.
 
 <!-- p. 50 -->
 <!-- entete-page: — 50 — -->
@@ -1048,7 +1042,7 @@ En plus des obligations individuelles pesant sur les bailleurs en vue de faire r
 
 La définition de la rénovation performante a vocation à servir de référence aux autorités pour adapter les dispositifs d’aide financière à la rénovation énergétique des logements (1). Deux critères cumulatifs permettent d’attester que la rénovation énergétique d’un bâtiment ou d’une partie de bâtiment à usage d’habitation est « performante ». Les travaux réalisés doivent avoir pour objectif (2) :
 
-# – l’atteinte de la classe A ou B du DPE ;
+- l’atteinte de la classe A ou B du DPE ;
 
 - l’étude de six postes de travaux : isolation des murs, isolation des planchers bas, isolation de la toiture, remplacement des menuiseries extérieures, ventilation, production de chauffage et d’eau chaude sanitaire. L’entreprise qui effectue les travaux devra vérifier que ceux-ci assurent bien de bonnes conditions de renouvellement d’air du logement.
 
@@ -1900,7 +1894,7 @@ Pour l’essentiel, la mise en application de ces dispositions peut être jugée
 
 \1.  Des obligations clairement définies pour les personnes publiques
 
-● Il en va ainsi, en premier lieu, pour l’article 271 de la loi Climat et résilience, qui autorise le partage de données afin d’améliorer la transparence et la traçabilité des chaînes d’approvisionnement en matières premières agricoles.
+- Il en va ainsi, en premier lieu, pour l’article 271 de la loi Climat et résilience, qui autorise le partage de données afin d’améliorer la transparence et la traçabilité des chaînes d’approvisionnement en matières premières agricoles.
 
 <!-- p. 92 -->
 <!-- entete-page: — 92 — -->
@@ -1909,7 +1903,7 @@ Insérant dans le code des douanes un nouvel article 59 quindecies, la dispositi
 
 Dès lors que les procédures relevant du code des douanes ne reposent que sur des fondements législatifs, la mise en application de l’article 271 de la loi Climat et résilience n’exige pas de mesures réglementaires pour son entrée en vigueur.
 
-● Les conditions d’application de l’article 272, par lequel l’État se donne pour objectif de ne plus acheter des produits ayant contribué à la déforestation à compter de 2022, procèdent aujourd’hui du décret n° 2022-641 du 25 avril 2022 (1).
+- Les conditions d’application de l’article 272, par lequel l’État se donne pour objectif de ne plus acheter des produits ayant contribué à la déforestation à compter de 2022, procèdent aujourd’hui du décret n° 2022-641 du 25 avril 2022 (1).
 
 L’article 2 du décret établit que l’objectif fixé par la loi s’impose aux services centraux et déconcentrés de l’État tandis que les articles 1er et 3 définissent précisément les produits et segments d’achats relevant de l’objectif fixé par le législateur.
 
@@ -1956,7 +1950,7 @@ Par ailleurs, la mise en application de l’article 272 a été accompagnée par
 
 \2.  Des procédures et instruments appelant des mesures complémentaires pour leur entrée en vigueur ?
 
-● La question peut être posée s’agissant du fonctionnement de la plateforme nationale de lutte contre la déforestation importée à laquelle l’article 269 donne un fondement législatif.
+- La question peut être posée s’agissant du fonctionnement de la plateforme nationale de lutte contre la déforestation importée à laquelle l’article 269 donne un fondement législatif.
 
 En créant l’article L. 110-6 du code de l’environnement, cette disposition établit les finalités de la Stratégie nationale de lutte contre la déforestation importée (SNDI) (1) et, surtout, formalise l’existence de la plateforme créée en janvier 2021.
 
@@ -1973,7 +1967,7 @@ Ainsi que l’ont montré les délibérations au cours de la première lecture, 
 
 Cette disposition demeure aujourd’hui lettre morte malgré le délai d’un an fixé par le législateur. Sous réserve d’éléments nouveaux établissant la nécessité de mesures réglementaires d’application, les rapporteures considèrent que la transmission de ce document d’information comme une exigence minimale.
 
-● Dans une certaine mesure, l’article 273, qui fixe des obligations nouvelles dans l’établissement du plan de vigilance des entreprises (2), peut soulever une interrogation de même nature.
+- Dans une certaine mesure, l’article 273, qui fixe des obligations nouvelles dans l’établissement du plan de vigilance des entreprises (2), peut soulever une interrogation de même nature.
 
 Complétant les dispositions de l’article L. 225-102-4 du code de commerce, la loi Climat et résilience impose aux sociétés produisant ou commercialisant des produits issus de l’exploitation agricole ou forestière de définir dans ce cadre « des
 

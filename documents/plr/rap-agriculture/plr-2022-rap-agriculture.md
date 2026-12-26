@@ -1653,11 +1653,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 695 080 814 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2997,29 +2993,29 @@ En 2022, le programme 149 a versé 448,3 M€ de subventions pour charges de se
 
 ##### Les crédits de transferts versés par le programme se décomposent de la manière suivante :
 
-##### • FranceAgriMer :
+- FranceAgriMer :
 
 En 2022, FAM a été chargé par le MASA de mettre en œuvre, en plus des dispositifs classiques qui émargent sur le programme 149, un grand nombre de dispositifs d’urgence en réponse à des crises climatiques, économiques et sanitaires survenues en 2022 mais également en 2021. C’est le cas notamment des épisodes exceptionnels de gel, des épisodes de grippe aviaire, du fonds de structuration pour la filière porcine et du plan de résilience.
 
-##### • Business France :
+- Business France :
 
 Les transferts depuis le programme 149 correspondent à des actions de promotion vis à vis des marchés extérieurs des productions agroalimentaires françaises, principalement celles bénéficiant d’un signe de qualité officiel.
 
-##### • CNPF :
+- CNPF :
 
 Les transferts au CNPF sur le programme 149 correspondent à diverses conventions avec le CNPF qui s’inscrivent dans la continuité des années antérieures, notamment sur les sujets suivants : (1) réseau AFORCE (réseau mixte technologique pour l’adaptation des forêts aux changements climatiques), (2) déploiement de l’application BioClimSol et (3) travaux sur l’équilibre forêt-grande faune.
 
-##### • Agence Bio :
+- Agence Bio :
 
 Les transferts ont alimenté le fonds Avenir Bio qui a vocation à financer la structuration des filières issues de l’agriculture biologique. Il permet d’accompagner financièrement des acteurs économiques via des projets pluriannuels impliquant des partenaires à divers stades des filières de production et de transformation.
 
-##### • IFCE :
+- IFCE :
 
 Les transferts depuis le programme 149 financent, chaque année, par l’intermédiaire de l’Institut Français du Cheval et de l’Équitation (IFCE) : – divers projets de recherche ; – les circuits de concours pour jeunes équidés et reproducteurs, organisés par la Société Hippique Française (SHF) et la Société Française des Équidés de Travail (SFET) qui permettent dans la filière équine, la transformation, la qualification et la sélection des animaux ; – des actions d’assistance technique auprès des éleveurs à travers des projets de promotion et de transfert d’information.
 
 - IGN : Les transferts depuis le programme 149 correspondent à des travaux sur le registre parcellaire graphique mis en place dans le cadre de la politique agricole commune.
 
-##### • ONF :
+- ONF :
 
 Les transferts à l’ONF depuis le programme 149 se décomposent en transferts depuis l’administration centrale (AC) d’une part et via les services déconcentrés d’autre part. Les transferts de l’AC concernent principalement les missions d’intérêt général (MIG) regroupant les activités confiées à l’Office par voie de conventions spécifiques en conformité avec le code forestier. Elles concernent notamment : - la défense des forêts contre les incendies (DFCI), essentiellement en région méditerranéenne et alpes du sud ; - la restauration des terrains de montagne (RTM) pour prévenir les risques naturels en montagne (protection des personnes et des biens)  ; - les travaux d’investissement nécessaires pour contenir le mouvement des dunes domaniales littorales sur la côte atlantique. Par ailleurs, dans le cadre des MIG, l’ONF assure également l’appui aux Directions de l’agriculture, de l’agroalimentaire et de la forêt (DAAF) des Départements d’Outre-mer pour la mise en œuvre de la politique forestière de l’État ainsi que – en métropole - la gestion des ressources génétiques forestières (comprenant les trois pépinières forestières expérimentales et les vergers à graines de l’État). S’y ajoute la gestion de l’Arboretum des Barres de Nogent-sur-
 
@@ -3028,7 +3024,7 @@ Les transferts à l’ONF depuis le programme 149 se décomposent en transferts 
 
 Vernisson dans le Loiret (Arbofolia). Au-delà des MIG, des transferts ont financé la mission « scolytes » pour la mobilisation des bois contaminés par ce ravageur en forêt domaniale.
 
-##### • ASP
+##### ASP
 
 Les transferts d’un montant de 645,5 M€ financent :
 
@@ -3040,7 +3036,7 @@ Les transferts d’un montant de 645,5 M€ financent :
 
 - les aides en faveur de la pêche et de l’aquaculture en contrepartie du FEAMPA.
 
-##### • ODEADOM
+##### ODEADOM
 
 Les crédits de soutien au développement agricole dans les Outre-mer ont financé :
 
@@ -6372,11 +6368,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 32 516 140 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9198,11 +9190,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 5 704 561 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

@@ -857,11 +857,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 316 619 665 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1435,11 +1431,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 152 208 739 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1978,11 +1970,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2875,11 +2863,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3182,11 +3166,11 @@ L’action de la DGAFP couvre donc l’ensemble de la politique conduite en mati
 
 Les moyens financiers alloués portent, en effet, uniquement sur les trois actions interministérielles suivantes :
 
-· la formation des fonctionnaires ;
+- la formation des fonctionnaires ;
 
-· l’action sociale interministérielle ;
+- l’action sociale interministérielle ;
 
-· l’appui aux politiques de ressources humaines.
+- l’appui aux politiques de ressources humaines.
 
 S’agissant de la formation des fonctionnaires (action 01), les crédits portés par le programme correspondent essentiellement au financement de la formation initiale des fonctionnaires à travers les subventions pour charge de service public versées aux opérateurs en charge de la formation initiale des futurs cadres supérieurs de l’État - l’École nationale d’administration (ENA) ainsi que celle des futurs attachés d’administration formés dans les instituts régionaux d’administration (IRA). A ce titre, l’année 2021 a été consacrée à la mise en œuvre de la réforme de la haute fonction publique et la création de l’Institut national du service public (INSP) à compter du 1er janvier 2022.
 
@@ -3752,11 +3736,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 26 222 358 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4384,8 +4364,6 @@ Au 31 décembre 2021, les effectifs sont de 404,57 ETPT  sous plafond  dont :
 - 89,58 ETPT pour les stagiaires et les boursiers (Plafond BI 2021: 102 ETPT )
 
 - 165,82 ETPT pour le personnel permanent sous plafond (Plafond BI 2021: 177 ETPT)
-
-•
 
 - Le schéma d'emplois a été de +4 ETP sur le personnel permanent et -2 ETP sur les élèves. La promotion sortie en 2021 est la 2ème à terminer sa scolarité le 15 octobre . Aussi, l'impact sur le schéma d'emplois de la sortie de scolarité au 15 octobre au lieu du 31 décembre a été principalement constaté en 2020 ( -76 ETP en 2020 par rapport à 2019).
 

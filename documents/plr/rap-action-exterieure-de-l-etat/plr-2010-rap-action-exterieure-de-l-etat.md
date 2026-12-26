@@ -964,9 +964,7 @@ Suite à la réflexion menée sur les indicateurs de performance des programmes 
 
 - Élargissement : Finalité : mettre en œuvre les engagements pris par l’UE dans le respect des conditions définies par le Conseil de l’UE et le Conseil européen en 2006 et 2007. Bilan 2010 : 2010 a constitué une année positive pour l’élargissement :
 
-- Avec la Croatie, le différend frontalier croato-slovène a été levé et les négociations d’adhésion se sont poursuivies
-
-(28 chapitres fermées fin 2010 sur 35 ouverts), les négociations sont entrées dans la dernière ligne droite ;
+- Avec la Croatie, le différend frontalier croato-slovène a été levé et les négociations d’adhésion se sont poursuivies (28 chapitres fermées fin 2010 sur 35 ouverts), les négociations sont entrées dans la dernière ligne droite ;
 
 - Avec la Turquie, un nouveau chapitre a été ouvert (chapitre 12 sur la sécurité alimentaire) sous présidence espagnole, en revanche aucun chapitre n’a pu être ouvert sous présidence belge. L’idée de renforcer le dialogue politique UE-Turquie a aussi été mentionné dans les conclusions du conseil sur l’élargissement de décembre 2010 ;
 
@@ -1037,9 +1035,7 @@ Le Conseil européen a demandé à la Haute représentante, en coordination avec
 
 Finalité :
 
-- contribuer à la sécurité internationale, notamment en luttant contre le terrorisme, les armes de destruction massive
-
-(ADM) et les armes légères et de petit calibre (ALPC).
+- contribuer à la sécurité internationale, notamment en luttant contre le terrorisme, les armes de destruction massive (ADM) et les armes légères et de petit calibre (ALPC).
 
 - œuvrer en faveur d’un renforcement des organes et des institutions de la PESD pour leur donner plus de cohérence, de visibilité et d’efficacité, en particulier au plan opérationnel, le rôle de la France étant décisif dans la construction de l’Europe de la défense. Bilan 2010 :
 
@@ -1335,9 +1331,7 @@ Nations Unies ;
 
 - mise en place du site internet France TNP et de nombreux outils de communication ;
 
-- suivi des plans d’action adoptés lors de la Conférence d’examen du TNP : organisation d’une conférence du P5
-
-(Etats dotés d’armes nucléaires) à Paris, mi-2011 ; promotion de l’approche équilibrée retenue lors de la Conférence d’examen ;
+- suivi des plans d’action adoptés lors de la Conférence d’examen du TNP : organisation d’une conférence du P5 (Etats dotés d’armes nucléaires) à Paris, mi-2011 ; promotion de l’approche équilibrée retenue lors de la Conférence d’examen ;
 
 <!-- p. 51 -->
 <!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 51 -->
@@ -2354,9 +2348,7 @@ Consommation AE : 3,5 M€ Consommation CP : 3,8 M€ Les crédits alloués au C
 
 - dépenses pour crises soudaines : 2,3 M€ ont été consacrés pour des affrètements d’avions, des envois de personnels et de matériels pour la sécurité des Français dont 1,8 M€ pour la sécurité de nos compatriotes en Haïti ;
 
-- achats de matériels pour le réseau radio et satellitaire des postes à l’étranger : 0,6 M€ de dépenses sur marché
-
-(Titulaire GES) afin de remettre au niveau opérationnel les réseaux radio et satellitaire ;
+- achats de matériels pour le réseau radio et satellitaire des postes à l’étranger : 0,6 M€ de dépenses sur marché (Titulaire GES) afin de remettre au niveau opérationnel les réseaux radio et satellitaire ;
 
 - achats d’aliments de survie : 0,034 M€ d’achats sur marché (Titulaire DNS) pour remettre à niveau le stock de rations de sécurité des postes ;
 
@@ -2411,9 +2403,7 @@ Les dépenses se sont établies à 0,9 M€ en AE et en CP.
 
 L’essentiel de la dotation (0,8 M€) a été consacrée aux subventions à des associations. Quatre grands domaines d’intervention ont caractérisé la politique de subvention du Cabinet :
 
-- le renforcement de l’action diplomatique de la France dans le cadre de relations bilatérales ou multilatérales
-
-(0,3 M€ soit 35,3 % des crédits) ;
+- le renforcement de l’action diplomatique de la France dans le cadre de relations bilatérales ou multilatérales (0,3 M€ soit 35,3 % des crédits) ;
 
 - les associations représentatives des expatriés (0,2 M€ soit 23,6 % des subventions) ;
 
@@ -3559,9 +3549,7 @@ Les dépenses du programme 105 contribuent à hauteur de 356,2 M€ (y compris 4
 
 S’y ajoutent, en 2010, des déversements externes de 40 M€ en provenance d’autres programmes de la mission « Défense » :
 
-- Programme 144 « Environnement et prospective de la politique de défense », - Programme 146 « Équipement des forces », - Programme 178 « Préparation et emploi des forces », - Programme 212 « Soutien de la politique de la Défense »,
-
-et de la mission « Anciens combattants, mémoire et liens avec la Nation » :
+- Programme 144 « Environnement et prospective de la politique de défense », - Programme 146 « Équipement des forces », - Programme 178 « Préparation et emploi des forces », - Programme 212 « Soutien de la politique de la Défense », et de la mission « Anciens combattants, mémoire et liens avec la Nation » :
 
 - Programme 167 « Liens entre la Nation et son armée ».
 
@@ -4130,9 +4118,7 @@ Sur la lutte contre le changement climatique, nos efforts ont porté sur la fixa
 
 - Mobilisation sur le thème de l'accès à l'énergie durable avec une contribution à la conception et à la préparation de l'initiative franco-kenyane (Processus Paris-Nairobi). L'initiative "Paris-Nairobi" a pour objectif de garantir et de maximiser le flux des financements climat qui seront consacrés au développement de projet d'énergies propres dans les pays vulnérables au changement climatique et en particulier en Afrique.
 
-- Promotion de l'efficacité énergétique avec la tenue d'un séminaire à Paris en avril 2010 et action au sein de l'IPEEC
-
-(International Partnership for energy efficiency cooperation). OBJECTIF n° 2 : Renforcer l’influence de la France en Europe et dans le monde
+- Promotion de l'efficacité énergétique avec la tenue d'un séminaire à Paris en avril 2010 et action au sein de l'IPEEC (International Partnership for energy efficiency cooperation). OBJECTIF n° 2 : Renforcer l’influence de la France en Europe et dans le monde
 
 ### INDICATEUR 2.1 : Nombre d’inscrits dans les cursus francophones
 

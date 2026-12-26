@@ -2975,7 +2975,7 @@ Face à la guerre en Ukraine, l’UE a rapidement introduit, dès 2023, de nouve
 
 -À acquérir au moins 40 % des équipements de défense de manière collaborative d’ici à 2030 ; - À faire en sorte que, d’ici à 2030, la valeur des échanges commerciaux intra-UE liés à la défense représente au moins 35 % de la valeur du marché de la défense de l’Union ; - À augmenter régulièrement leurs achats d’équipements de défense au sein de l’UE pour qu’au moins 50 % du budget qui y est consacré soit dépensé dans l’Union à l’horizon 2030 et 60 % à l’horizon 2035. La proposition de règlement créant le Programme européen pour l’investissement de défense (EDIP) constitue la première mesure de cette stratégie. La Commission propose pour le programme EDIP une enveloppe budgétaire d’1,5 Md€ pour la période 2025-2027. Cette proposition est structurée autour de trois piliers :
 
-###### ➢ Renforcer la compétitivité et la réactivité de la base industrielle et technologique de défense européenne - BITDE (173 TFUE) ; ➢ Renforcer la capacité de la BITDE à garantir la disponibilité et la fourniture en temps voulu des produits de défense (114 TFUE) ; ➢ Contribuer à la reconstruction et à la modernisation de la BITD ukrainienne (212
+- Renforcer la compétitivité et la réactivité de la base industrielle et technologique de défense européenne - BITDE (173 TFUE) ; ➢ Renforcer la capacité de la BITDE à garantir la disponibilité et la fourniture en temps voulu des produits de défense (114 TFUE) ; ➢ Contribuer à la reconstruction et à la modernisation de la BITD ukrainienne (212
 
 TFUE). Pour atteindre ces objectifs, plusieurs instruments sont proposés :
 

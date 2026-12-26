@@ -147,7 +147,7 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 ##### PRESENTATION STRATEGIQUE
 
-##### • Programme 354 – « Administration territoriale de l’État » (2 867 M€ en AE et 2 755 M€ en CP)
+- Programme 354 – « Administration territoriale de l’État » (2 867 M€ en AE et 2 755 M€ en CP)
 
 Le programme 354 « Administration territoriale de l’État » (ATE) porte les crédits de fonctionnement et d’investissement des services déconcentrés ainsi que les crédits de rémunération de plus de 70 000 agents issus de différents périmètres ministériels, permettant ainsi d’assurer la bonne marche des préfectures et sous-préfectures, des secrétariats généraux communs départementaux (SGCD), des directions départementales interministérielles (DDI) et régionales, des directions ultramarines et des secrétariats généraux pour les affaires régionales (SGAR).
 
@@ -157,7 +157,7 @@ Pour la dernière année de mise en œuvre de la loi n° 2023-22 du 24 janvier 2
 
 Sur le plan des dépenses de personnel, le schéma d’emploi pour 2027 est fixé à +70 ETP. Plusieurs mesures catégorielles doivent également permettre d’initier une dynamique de renforcement de l’attractivité des emplois du programme. Sur le plan des mesures hors dépenses de personnel, les dépenses de fonctionnement courant et de fonctionnement immobilier sont stabilisées en valeur par rapport à 2026. En parallèle, les dépenses d’investissement en matière immobilière, ainsi que les dépenses numériques, sont augmentées pour la troisième année consécutive afin de poursuivre la modernisation de l’ATE.
 
-##### • Programme 232 – « Vie politique » (587 M€ AE et 588 M€ CP)
+##### Programme 232 – « Vie politique » (587 M€ AE et 588 M€ CP)
 
 Le ministère de l’intérieur garantit l’exercice des droits des citoyens dans le domaine des élections. Les crédits nécessaires à l’exercice de ces missions sont portés par le programme « Vie politique ».
 
@@ -172,7 +172,7 @@ verse le montant de l’aide publique aux partis et groupements politiques. Pour
 
 La Commission nationale des comptes de campagne et des financements politiques (CNCCFP), dont les crédits de fonctionnement sont inscrits sur le programme, joue également un rôle déterminant dans l’exercice de la vie démocratique. Cette autorité administrative indépendante, créée par la loi du 15 janvier 1990 relative à la limitation des dépenses électorales et à la clarification du financement des activités politiques, contrôle le respect par les candidats aux élections et les partis politiques des dispositions relatives à la transparence financière de la vie politique.
 
-##### • Programme 216 – « Conduite et pilotage des politiques de l’intérieur » (1 769 M€ en AE et 2 174 M€ en CP)
+- Programme 216 – « Conduite et pilotage des politiques de l’intérieur » (1 769 M€ en AE et 2 174 M€ en CP)
 
 Le programme « Conduite et pilotage des politiques de l’intérieur » porte les fonctions de pilotage du ministère de l’Intérieur au travers des activités d’état-major, d’expertise, de conseil et de contrôle qu’il assure. Il anime les fonctions de pilotage du ministère et maintient la cohérence des fonctions support transversales assurées par le secrétariat général du ministère, y compris au niveau déconcentré, en particulier par l’intermédiaire des secrétariats généraux pour l’administration du ministère de l’Intérieur (SGAMI), ainsi qu’au niveau interministériel.
 

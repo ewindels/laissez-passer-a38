@@ -930,7 +930,7 @@ La mise en place d’un fournisseur d’électricité de dernier
 
 recours
 
-##### 1,2 
+##### 1,2
 
 L’interdiction des coupures et l’instauration d’un droit à une
 
@@ -1583,7 +1583,7 @@ thermique des logements sur la consommation réelle d’énergie résidentielle 
 <!-- p. 26 -->
 <!-- pied-page: 26 -->
 
-### 3,9 
+### 3,9
 
 ##### de résidences principales sont des passoires énergétiques
 

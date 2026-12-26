@@ -547,9 +547,7 @@ ainsi, la carte des risques « comptables », le cas échéant enrichie d’aspe
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 31 -->
 <!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-- les munitions stockées par le service interarmées des munitions
-
-(SIMu) en quantités excédentaires par rapport aux besoins prévisibles jusqu’au retrait des matériels correspondants ne donnent lieu à aucune dépréciation comptable ; il en va de même des stocks excédentaires gérés par la SIMMAD et la SIMMT.
+- les munitions stockées par le service interarmées des munitions (SIMu) en quantités excédentaires par rapport aux besoins prévisibles jusqu’au retrait des matériels correspondants ne donnent lieu à aucune dépréciation comptable ; il en va de même des stocks excédentaires gérés par la SIMMAD et la SIMMT.
 
 \91. Enfin, le taux de dépréciation appliqué à des matériels ou des éléments de stock de nature et dans un état physique pourtant comparables n’est pas le même selon le système d’information logistique considéré.
 

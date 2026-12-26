@@ -409,7 +409,10 @@ Ces coûts directs résultent donc des données de la comptabilité générale a
 
 La baisse des coûts directs entre 2015 et 2014 s’explique notamment par les compensations pour exonérations de charges sociales versées en 2015 qui se sont élevées à 1 093 M€ (en baisse de 32 M€ par rapport à 2014) sur le programme 138, mais également par un apurement exceptionnel de 196 M€ représentant les dettes nettes vis-à-vis des régimes obligatoires de base de sécurité sociale au titre des exercices 2014 et antérieurs, tel que prévu dans la loi n°2015-1786 du 29 décembre 2015 de finances rectificative pour 2015. Cet apurement a concerné les dispositifs suivants :
 
-– Bonus exceptionnel outre-mer : 25 M€ ; – Contrats d’accès à l’emploi (CAE) dans les DOM : 10 M€ ; – Entreprises implantées dans les DOM : 45 M€ ; – Travailleurs indépendants dans les DOM : 116 M€.
+- Bonus exceptionnel outre-mer : 25 M€ ;
+- Contrats d’accès à l’emploi (CAE) dans les DOM : 10 M€ ;
+- Entreprises implantées dans les DOM : 45 M€ ;
+- Travailleurs indépendants dans les DOM : 116 M€.
 
 Enfin, les charges à payer varient à la baisse de 106 M€. S’élevant à 179 M€, elles se concentrent plus particulièrement sur les dettes vis-à-vis de l’ACOSS (173 M€).
 

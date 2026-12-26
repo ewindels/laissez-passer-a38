@@ -717,9 +717,7 @@ Cette évolution recouvre : 1° une augmentation de 0,5 % du produit des recette
 
 2011-1117 du 19 septembre 2011, à hauteur de 5,5 milliards € ;
 
-- l’effet des mesures de transfert de recettes et de périmètre, et particulièrement, l’impact de la
-
-réforme de la taxe professionnelle, sont largement négatifs en 2011 (- 15,1 milliards € par rapport à 2010). En effet, l’Etat a bénéficié en 2010 à titre transitoire de l’affectation des nouveaux impôts locaux professionnels, en contrepartie d’un prélèvement sur recettes exceptionnel au profit des collectivités locales ; la fin de la période transitoire de la réforme de la taxe professionnelle a donc un impact négatif sur les recettes fiscales de l’Etat - mais positif sur le solde budgétaire). 2° une diminution de 9,9 % des recettes non fiscales (16,4 milliards € au lieu de 18,2 milliards € en 2010), liée notamment à des recettes exceptionnelles en 2010 (notamment l’amende France Télécom, pour 1 milliard €).
+- l’effet des mesures de transfert de recettes et de périmètre, et particulièrement, l’impact de la réforme de la taxe professionnelle, sont largement négatifs en 2011 (- 15,1 milliards € par rapport à 2010). En effet, l’Etat a bénéficié en 2010 à titre transitoire de l’affectation des nouveaux impôts locaux professionnels, en contrepartie d’un prélèvement sur recettes exceptionnel au profit des collectivités locales ; la fin de la période transitoire de la réforme de la taxe professionnelle a donc un impact négatif sur les recettes fiscales de l’Etat - mais positif sur le solde budgétaire). 2° une diminution de 9,9 % des recettes non fiscales (16,4 milliards € au lieu de 18,2 milliards € en 2010), liée notamment à des recettes exceptionnelles en 2010 (notamment l’amende France Télécom, pour 1 milliard €).
 
 3° Pour leur part, les fonds de concours et ADP (3,8 milliards €) enregistrent une progression de 22 % (3,1 milliards € en 2010).
 

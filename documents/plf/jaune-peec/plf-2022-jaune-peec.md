@@ -125,9 +125,9 @@ Association foncière logement (AFL)
 
 Constituée depuis le 7 janvier 2002 par les partenaires sociaux en application des conventions entre l’État et l’UESL du 11 octobre et du 11 décembre 2001 et de l’article 116 de la loi de finances pour 2002, l’action de l’Association est complémentaire de la montée en puissance des opérations de rénovation urbaine. Elle consiste en effet à :
 
-• réaliser des logements locatifs libres dans les quartiers faisant l’objet d’opérations de renouvellement urbain, sur des terrains reçus par l’Association foncière logement en contrepartie de la participation d’Action Logement au financement de la rénovation urbaine et en particulier des programmes menés par l’ANRU ;
+- réaliser des logements locatifs libres dans les quartiers faisant l’objet d’opérations de renouvellement urbain, sur des terrains reçus par l’Association foncière logement en contrepartie de la participation d’Action Logement au financement de la rénovation urbaine et en particulier des programmes menés par l’ANRU ;
 
-• réaliser des logements locatifs sociaux dans les communes souffrant d’une insuffisance de l’offre locative sociale (communes déficitaires en logements sociaux au titre de l’article 55 de la loi SRU en particulier).
+- réaliser des logements locatifs sociaux dans les communes souffrant d’une insuffisance de l’offre locative sociale (communes déficitaires en logements sociaux au titre de l’article 55 de la loi SRU en particulier).
 
 ### d. Contrôle des entités du groupe Action Logement par l’Agence nationale de contrôle du logement social (ANCOLS)
 
@@ -175,11 +175,11 @@ La réforme instaurée par la loi du 25 mars 2009 (dite MOLLE) poursuivait l’o
 
 Cette démarche a produit des résultats limités :
 
-• les économies n’ont pas atteint le niveau attendu : le coût opérationnel global des collecteurs a diminué de 332 M€ en 2008 à 290 M€ en 2011 ;
+- les économies n’ont pas atteint le niveau attendu : le coût opérationnel global des collecteurs a diminué de 332 M€ en 2008 à 290 M€ en 2011 ;
 
-• les charges de personnel et de sous-traitance ont diminué de 4 % entre 2010 et 2011 et de seulement 1 % entre 2011 et 2012 ;
+- les charges de personnel et de sous-traitance ont diminué de 4 % entre 2010 et 2011 et de seulement 1 % entre 2011 et 2012 ;
 
-• la structure des coûts illustre un fort niveau de sous-traitance auprès de structures externalisées contrôlées par les collecteurs.
+- la structure des coûts illustre un fort niveau de sous-traitance auprès de structures externalisées contrôlées par les collecteurs.
 
 La convention État-UESL du 2 décembre 2014 a ajouté à cet objectif un plafonnement des coûts de fonctionnement à 317,4 M€ par exercice sur la période conventionnelle. En 2018, le cumul des charges de fonctionnement des entités du groupe s’élevait à 345 M€.
 
@@ -189,29 +189,29 @@ La convention État-UESL du 2 décembre 2014 a ajouté à cet objectif un plafon
 
 Lors du conseil d’administration de l’UESL du 9 avril 2015, les partenaires sociaux ont adopté un projet de réforme d’Action Logement visant à rendre son action plus lisible, plus efficiente et plus équitable. Cette réforme visait notamment à :
 
-• mettre fin à la concurrence contre-productive entre les comités interprofessionnels du logement (CIL) sur la collecte de la participation des employeurs à l’effort de construction (PEEC) par une centralisation de la collecte, et donc la création d’un collecteur unique ;
+- mettre fin à la concurrence contre-productive entre les comités interprofessionnels du logement (CIL) sur la collecte de la participation des employeurs à l’effort de construction (PEEC) par une centralisation de la collecte, et donc la création d’un collecteur unique ;
 
-• mettre en place une stratégie ambitieuse de mobilisation des filiales de logement social afin de produire une offre de logements abordables adaptée aux besoins des territoires ;
+- mettre en place une stratégie ambitieuse de mobilisation des filiales de logement social afin de produire une offre de logements abordables adaptée aux besoins des territoires ;
 
-• garantir un traitement équitable à l’ensemble des entreprises assujetties ;
+- garantir un traitement équitable à l’ensemble des entreprises assujetties ;
 
-• instaurer un principe de non-discrimination et une absence de conflits d’intérêt dans la distribution des emplois ;
+- instaurer un principe de non-discrimination et une absence de conflits d’intérêt dans la distribution des emplois ;
 
-• articuler la gouvernance nationale paritaire avec un dialogue social territorialisé ;
+- articuler la gouvernance nationale paritaire avec un dialogue social territorialisé ;
 
-• réduire de façon significative et durable les frais de fonctionnement du réseau.
+- réduire de façon significative et durable les frais de fonctionnement du réseau.
 
 Le 1er juin 2016, le Parlement a adopté la loi n° 2016-719 habilitant le Gouvernement à prendre des mesures relevant du domaine de la loi pour simplifier et rationaliser l'organisation de la collecte de la participation des employeurs à l'effort de construction et la distribution des emplois de cette participation. L’ordonnance prise en application de l’article 1er de cette loi d’habilitation a été rédigée en concertation avec l’ANCOLS et l’UESL. Parallèlement à l’envoi au Conseil d’État début août 2016 du projet d’ordonnance, une consultation a permis de recueillir les avis des partenaires sociaux d’Action Logement, de l’Union sociale pour l’habitat (USH), et des membres des commissions des affaires économiques de l’Assemblée nationale et du Sénat.
 
 L’ordonnance n° 2016-1408 du 20 octobre 2016 relative à la réorganisation de la collecte de la PEEC, prise en application de l’article 1er de la loi du 1er juin 2016 précitée et ratifiée par la loi ELAN, a créé un nouveau groupe Action Logement composé :
 
-• d’une structure faîtière dite « Action Logement Groupe » (ALG), au statut associatif, chargée du pilotage du groupe Action Logement, des relations avec l’État et de la communication institutionnelle. Elle a notamment pour mission de conclure les conventions quinquennales avec l’État relatives aux emplois de la PEEC ;
+- d’une structure faîtière dite « Action Logement Groupe » (ALG), au statut associatif, chargée du pilotage du groupe Action Logement, des relations avec l’État et de la communication institutionnelle. Elle a notamment pour mission de conclure les conventions quinquennales avec l’État relatives aux emplois de la PEEC ;
 
-• d’un « pôle services » dit « Action Logement Services » (ALS), qui assure la collecte de la PEEC et la distribution des aides et services aux entreprises. Des délégations régionales sont rattachées à ce pôle afin d’assurer la présence d’Action Logement dans les territoires. ALS est tenue d’intervenir de façon équitable et non discriminatoire aussi bien auprès des offices publics de l’habitat (OPH) que des entreprises sociales de l’habitat (ESH), contrôlées ou non par Action Logement. Action Logement Services est réputée agréée en tant que société de financement et est soumise au contrôle de l’Autorité de contrôle prudentiel et de résolution (ACPR) ;
+- d’un « pôle services » dit « Action Logement Services » (ALS), qui assure la collecte de la PEEC et la distribution des aides et services aux entreprises. Des délégations régionales sont rattachées à ce pôle afin d’assurer la présence d’Action Logement dans les territoires. ALS est tenue d’intervenir de façon équitable et non discriminatoire aussi bien auprès des offices publics de l’habitat (OPH) que des entreprises sociales de l’habitat (ESH), contrôlées ou non par Action Logement. Action Logement Services est réputée agréée en tant que société de financement et est soumise au contrôle de l’Autorité de contrôle prudentiel et de résolution (ACPR) ;
 
-• d’un « pôle immobilier » dit « Action Logement Immobilier » (ALI), qui détient l’ensemble des participations dans des sociétés immobilières (notamment ESH). Cette entité est chargée de veiller à la mise en œuvre par ses filiales immobilières de la politique immobilière définie par ALG, tout en respectant l’ancrage local et l’autonomie de gestion de celles-ci ;
+- d’un « pôle immobilier » dit « Action Logement Immobilier » (ALI), qui détient l’ensemble des participations dans des sociétés immobilières (notamment ESH). Cette entité est chargée de veiller à la mise en œuvre par ses filiales immobilières de la politique immobilière définie par ALG, tout en respectant l’ancrage local et l’autonomie de gestion de celles-ci ;
 
-• des Comités Régionaux d’Action Logement (CRAL), composés paritairement, qui représentent politiquement Action Logement dans les régions.
+- des Comités Régionaux d’Action Logement (CRAL), composés paritairement, qui représentent politiquement Action Logement dans les régions.
 
 L’Association pour l'accès aux garanties locatives (APAGL) et l’Association foncière logement (AFL) continuent d’exercer leurs missions, respectivement de sécurisation locative et de mixité sociale. L’ordonnance du 19 janvier 2017, ratifiée par la loi ELAN, conforte l’AFL et l’APAGL dans leurs missions et les intègre au groupe Action Logement.
 
@@ -259,15 +259,15 @@ Dans la continuité de la réforme d’Action Logement engagée par les partenai
 
 Afin d’atteindre cet objectif, l’État et Action Logement se sont engagés à recentrer leurs actions conjointes autour de priorités fortes :
 
-• Renforcer la qualité de vie dans les quartiers à travers le soutien au Nouveau programme national de renouvellement urbain (NPNRU), en doublant son financement, ainsi porté à 10 Md€ d’équivalents subventions. Sur la durée du programme, l’État s’est engagé à hauteur d’un milliard d’euros et Action Logement de 6,6 Md€ d’équivalents-subventions.
+- Renforcer la qualité de vie dans les quartiers à travers le soutien au Nouveau programme national de renouvellement urbain (NPNRU), en doublant son financement, ainsi porté à 10 Md€ d’équivalents subventions. Sur la durée du programme, l’État s’est engagé à hauteur d’un milliard d’euros et Action Logement de 6,6 Md€ d’équivalents-subventions.
 
-• Accentuer la lutte contre les fractures territoriales en favorisant la revitalisation des centres des villes moyennes : en partenariat avec l’État, Action Logement doit mobiliser 1,5 Md€ sur 5 ans au bénéfice de la construction, la réhabilitation ou la démolition de logements et d’immeubles.
+- Accentuer la lutte contre les fractures territoriales en favorisant la revitalisation des centres des villes moyennes : en partenariat avec l’État, Action Logement doit mobiliser 1,5 Md€ sur 5 ans au bénéfice de la construction, la réhabilitation ou la démolition de logements et d’immeubles.
 
-• Accélérer la production de logements sociaux : la bonification de 2 Md€ de prêts de haut de bilan est proposée aux organismes de logement social afin de les accompagner dans leurs projets de construction et de rénovation. La création d’un organisme spécialisé dans la vente HLM, au sein du groupe Action Logement et en cohérence avec les priorités du gouvernement, permet par ailleurs de faciliter l’acquisition par les locataires de leur logement social, de conforter le développement de l’offre sociale ainsi que de favoriser la mixité sociale et les parcours résidentiels. Action Logement abonde le Fonds National des Aides à la Pierre de 50 M€ par an et continue à financer la production de logements sociaux, à hauteur d’environ 700 M€ par an, et de logements intermédiaires à hauteur de 120 M€ par an.
+- Accélérer la production de logements sociaux : la bonification de 2 Md€ de prêts de haut de bilan est proposée aux organismes de logement social afin de les accompagner dans leurs projets de construction et de rénovation. La création d’un organisme spécialisé dans la vente HLM, au sein du groupe Action Logement et en cohérence avec les priorités du gouvernement, permet par ailleurs de faciliter l’acquisition par les locataires de leur logement social, de conforter le développement de l’offre sociale ainsi que de favoriser la mixité sociale et les parcours résidentiels. Action Logement abonde le Fonds National des Aides à la Pierre de 50 M€ par an et continue à financer la production de logements sociaux, à hauteur d’environ 700 M€ par an, et de logements intermédiaires à hauteur de 120 M€ par an.
 
-• Consolider le parcours résidentiel et professionnel des salariés, et notamment des jeunes. Afin de répondre à leur besoin d’une offre de logements à loyers abordables et adaptée à leur mobilité résidentielle, l’État et Action Logement s’engagent à cofinancer 40 000 logements au bénéfice des jeunes sur les 5 années de la convention. La caution locative « VISALE » doit être également étendue à l’ensemble des étudiants sans distinction.
+- Consolider le parcours résidentiel et professionnel des salariés, et notamment des jeunes. Afin de répondre à leur besoin d’une offre de logements à loyers abordables et adaptée à leur mobilité résidentielle, l’État et Action Logement s’engagent à cofinancer 40 000 logements au bénéfice des jeunes sur les 5 années de la convention. La caution locative « VISALE » doit être également étendue à l’ensemble des étudiants sans distinction.
 
-• Promouvoir la rénovation énergétique du parc privé et la lutte contre la précarité énergétique : afin d’atteindre les objectifs ambitieux du gouvernement visant à éradiquer les « passoires thermiques », Action Logement doit contribuer à hauteur de 100 M€ par an à cet objectif au travers du dispositif « Louer pour l’emploi » qui bénéficie directement aux propriétaires privés.
+- Promouvoir la rénovation énergétique du parc privé et la lutte contre la précarité énergétique : afin d’atteindre les objectifs ambitieux du gouvernement visant à éradiquer les « passoires thermiques », Action Logement doit contribuer à hauteur de 100 M€ par an à cet objectif au travers du dispositif « Louer pour l’emploi » qui bénéficie directement aux propriétaires privés.
 
 La réduction significative et durable des frais de fonctionnement du réseau étant un des objectifs importants de la réforme d’Action Logement, cette nouvelle convention quinquennale fixe en outre un objectif de réduction de 10 % des frais de fonctionnement en euros constants sur la durée de la convention.
 
@@ -334,19 +334,19 @@ c. Politiques publiques nationales
 
 Afin de renforcer l’effort en faveur de l’accès au logement, à l’emploi et l’égalité des territoires, un avenant à la convention quinquennale a permis de contractualiser le plan d’investissement volontaire, signé entre l’État et Action Logement le 25 avril 2019, et visant à mobiliser une enveloppe supplémentaire de 9 milliards d’euros sur la période 2019-2022. L’avenant relance du 15 février 2021 (cf. infra) a modifié certaines lignes de ce plan, dans le cadre de redéploiements au profit du soutien à la relance. Le plan d’investissement volontaire s’articule autour de sept axes :
 
-• subventions aux propriétaires bailleurs et occupants pour la rénovation énergétique des logements, comprenant un recyclage de certaines lignes de dépenses de la convention quinquennale initiale, et les travaux d’adaptation au vieillissement des logements privés (2 Md€) ;
+- subventions aux propriétaires bailleurs et occupants pour la rénovation énergétique des logements, comprenant un recyclage de certaines lignes de dépenses de la convention quinquennale initiale, et les travaux d’adaptation au vieillissement des logements privés (2 Md€) ;
 
-• primes à la mobilité au bénéfice des salariés en vue d’accompagner un rapprochement entre leur logement et leur lieu de travail (150 M€) ;
+- primes à la mobilité au bénéfice des salariés en vue d’accompagner un rapprochement entre leur logement et leur lieu de travail (150 M€) ;
 
-• création d’une foncière dédiée à la rénovation des logements-foyers publics ou privés non lucratifs pour personnes âgées dépendantes ou personnes handicapées  (550 M€) ;
+- création d’une foncière dédiée à la rénovation des logements-foyers publics ou privés non lucratifs pour personnes âgées dépendantes ou personnes handicapées (550 M€) ;
 
-• création d’une foncière pour transformer des bâtiments de bureaux et locaux vacants en logements sociaux et intermédiaires, en zone tendue (1,2 Md€) ;
+- création d’une foncière pour transformer des bâtiments de bureaux et locaux vacants en logements sociaux et intermédiaires, en zone tendue (1,2 Md€) ;
 
-• investissements massifs au profit du logement dans les territoires ultra-marins prenant en compte leurs contraintes spécifiques (1,5 Md€) ;
+- investissements massifs au profit du logement dans les territoires ultra-marins prenant en compte leurs contraintes spécifiques (1,5 Md€) ;
 
-• fonds propres pour soutenir la croissance de l’offre de logements sociaux et intermédiaires adaptée aux besoins de chacun, et pour accompagner le mouvement HLM dans son effort de restructuration (2,7 Md€) ;
+- fonds propres pour soutenir la croissance de l’offre de logements sociaux et intermédiaires adaptée aux besoins de chacun, et pour accompagner le mouvement HLM dans son effort de restructuration (2,7 Md€) ;
 
-• financement de la lutte contre l’habitat dégradé voire indigne, et démolition des logements sociaux obsolètes dans les zones détendues (1,0 Md€).
+- financement de la lutte contre l’habitat dégradé voire indigne, et démolition des logements sociaux obsolètes dans les zones détendues (1,0 Md€).
 
 Une contribution exceptionnelle au Fonds national des aides à la pierre (FNAP), à hauteur de 300 M€ annuels (soit 900 M€ au total), vise également à conforter l’équilibre d’exploitation des organismes de logement social sur les exercices 2020, 2021 et 2022. Elle doit être versée dans son intégralité avant le 30 juin de chaque année.
 
@@ -360,7 +360,7 @@ Enfin, la distribution de nouvelles aides dans le cadre du PIV induisant des co�
 
 La séquence de négociations (cf. supra en I.2.C) engagée dès la fin de l’année 2020 par l’État, représenté par le ministère du logement et les ministères économiques et financiers, avec Action Logement a permis d’acter rapidement l’engagement du groupe en faveur de la reprise économique et de l’accompagnement des salariés fragilisés par la crise. L’accord ainsi trouvé s’est matérialisé par la signature le 15 février 2021 d’un avenant "relance" à la convention quinquennale et au PIV. Cet avenant constitue une contribution importante d’Action Logement à la stratégie de relance économique, par le redéploiement de moyens prévus par la convention quinquennale et le PIV au profit de nouveaux emplois et du renforcement de certains dispositifs en réponse plus directe aux conséquences de la crise. Ces mesures, dont la mise en œuvre a été lancée dès le printemps 2021, s’articulent plus particulièrement autour de quatre axes prioritaires :
 
-• Le soutien à la relance de la production de logements abordables :
+- Le soutien à la relance de la production de logements abordables :
 
 -450 M€ de subventions et 250 M€ de prêts bonifiés pour les logements en PLAI, PLUS et PLS, dans le cadre de l’objectif de production maximal de 200 000 logements abordables sur 2021-2022 ;
 
@@ -368,21 +368,21 @@ La séquence de négociations (cf. supra en I.2.C) engagée dès la fin de l’a
 
 -Le renforcement des interventions en matière de lutte contre l’habitat indigne et dégradé ainsi que du soutien à la mixité sociale, grâce à une enveloppe supplémentaire de 100 M€ en prêts (50 M€) et en fonds propres (50 M€) pour l’Association Foncière Logement, filiale du groupe qui porte ces missions.
 
-• La sécurisation des parcours locatifs des salariés, à travers :
+- La sécurisation des parcours locatifs des salariés, à travers :
 
 -L’extension de la garantie locative gratuite Visale aux salariés modestes de plus de 30 ans gagnant moins de 1500 € net mensuels, effective dès juin 2021 ;
 
 -La création d’une aide « Mon Job, Mon Logement » pour faciliter l’entrée dans le logement et l’emploi des jeunes salariés de moins de 25 ans ainsi que des salariés en formation ou ayant retrouvé un emploi ;
 
-• La montée en puissance de la rénovation urbaine par le biais d’un abondement sous forme de subventions de 1,4 Md€ du Nouveau programme national de renouvellement urbain (NPNRU) dans le cadre de l’augmentation de son montant de 10 à 12 Md€, acté par une convention tripartite entre l’État, Action Logement et l’ANRU signée le 10 juillet 2021 ;
+- La montée en puissance de la rénovation urbaine par le biais d’un abondement sous forme de subventions de 1,4 Md€ du Nouveau programme national de renouvellement urbain (NPNRU) dans le cadre de l’augmentation de son montant de 10 à 12 Md€, acté par une convention tripartite entre l’État, Action Logement et l’ANRU signée le 10 juillet 2021 ;
 
-• La promotion de l’accession à la propriété avec la mise en place d’une prime de 10 000 € auprès de 20 000 ménages au maximum, lancée dès le troisième trimestre 2021.
+- La promotion de l’accession à la propriété avec la mise en place d’une prime de 10 000 € auprès de 20 000 ménages au maximum, lancée dès le troisième trimestre 2021.
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2022 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
 <!-- pied-page: 12 -->
 
-#### • Tableau emploi-ressources du PIV (post avenant du 15 février 2021)
+- Tableau emploi-ressources du PIV (post avenant du 15 février 2021)
 
 <!-- tableau id=p012-t104 pages=12-13 -->
 • Tableau emploi-ressources du PIV (post avenant du 15 février 2021)

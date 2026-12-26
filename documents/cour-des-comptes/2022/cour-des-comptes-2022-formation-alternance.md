@@ -27,8 +27,6 @@ errata: []
 
 ##### Juin 2022
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
@@ -91,8 +89,6 @@ errata: []
 - Réponses des administrations et organismes concernés — p. 167
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
@@ -128,8 +124,6 @@ Des échanges ont également eu lieu avec de nombreux autres interlocuteurs, not
 
 Les juridictions financières ont principalement utilisé les données produites ou analysées par les services statistiques ministériels des ministères chargés du travail, de l’éducation nationale et de l’enseignement supérieur (Dares, Depp, Sies) et les études du Céreq.
 
-⁂
-
 [^2]: 2 Direction régionale de l’économie, de l’emploi, du travail et des solidarités.
 
 <!-- p. 7 -->
@@ -144,8 +138,6 @@ Le projet de rapport a été préparé, puis délibéré le 24 février 2022,
 par une formation interjuridictions, présidée par Mme Démier, présidente de chambre, et composée de MM. Lefebvre et Aulin, conseillers maîtres, Mme Soussia, conseillère maître, présidente de section et contre-rapporteure, MM. Duboscq et Oseredczuk, conseillers maîtres, MM. Diringer et Serre, conseillers maîtres et présidents de chambre régionale des comptes, M. Contan, président de section de chambre régionale des comptes, ainsi que, en tant que rapporteure générale, Mme Fau, conseillère référendaire, en tant que rapporteurs généraux adjoints, MM. Potton, conseiller maître, et Briseul, conseiller de chambre régionale des comptes, en tant que rapporteurs, Mme Choquet, auditrice, MM. Roux, Vandamme et Engel, conseillers référendaires en service extraordinaire, M. Mérot, président de section de chambre régionale des comptes, Mme Bennasr-Masson, première conseillère de chambre régionale des comptes.
 
 Le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, Mme Camby, rapporteure générale du comité, MM. Morin et Andréani, Mme Podeur, MM. Charpy, Gautier, Mme Démier et M. Bertucci, présidents de chambre, MM. Martin, Meddah, Lejeune et Advielle, Mmes Bergogne et Renet, présidents de chambre régionale des comptes, ainsi que Mme Hirsch, Procureure générale, a été consulté sur le rapport le 29 mars 2022. Le Premier président en a approuvé la publication le 17 juin 2022.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -346,8 +338,6 @@ Les effectifs d’apprentis ont fortement augmenté depuis la mise en œuvre de 
 Cette dynamique a été facilitée par une extension rapide de l’offre de formation : le nombre de CFA est passé de 1 200 fin 2019 à 2 141 CFA (implantés sur 5 170 sites de formations) fin 2020, notamment grâce au développement constaté dans des secteurs nouveaux, comme les services, le sport ou le médico-social. Le développement de l’apprentissage a été particulièrement rapide dans l’enseignement supérieur, pour partie par substitution à des formations qui étaient ouvertes en contrat de professionnalisation ; il n’a en revanche pas connu la même dynamique chez les jeunes préparant un diplôme de niveau infrabac.
 
 Ce développement massif, conjugué à la hausse du coût par apprenti résultant des nouvelles modalités de financement des CFA, a porté le coût des contrats d’apprentissage à la charge de France compétences à plus de 6 Md€ en 2021 et 2022, expliquant en grande partie l’important déficit de ce nouvel opérateur créé au 1er janvier 20195 pour financer et réguler le système de formation professionnelle et d’alternance.
-
-⁂
 
 Le présent rapport examine successivement les objectifs de la politique de formation en alternance et le développement des effectifs d’alternants (chapitre 1), le financement du système (chapitre 2), ainsi que les autres risques et limites de la réforme (chapitre 3). Il est complété par cinq cahiers régionaux portant sur la formation en alternance des jeunes dans les régions Grand Est, Normandie, Nouvelle-Aquitaine, Pays de la Loire et Provence-Alpes-Côte d’Azur.
 

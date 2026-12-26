@@ -1034,8 +1034,8 @@ Une meilleure valorisation de la production, garante à long terme du développe
 | Actions structurelles de la pêche (suivi et contrôle) | 2,4 | 1,2 | 13,1 | 3,1 | 2,9 | 3,4 | 3,0 |
 | Autres | 0,2 | 0,2 | 0,6 | 1,5 | 2,5 | 1,7 | 1,5 |
 | Total | 33,2 | 56,0 | 65,50 | 47,7 | 54,7 | 63,1 | 52,6 |
-| • dont FEOGA – G, FEAGA à partir de 2008 | 7,6 | 9,6 | 13,4 | 11,6 | 9 | 12,9 | 9 |
-| • dont IFOP, FEP à partir de 2008 | 25,6 | 46,4 | 52,1 | 36,0 | 45,7 | 50,2 | 43,6 |
+| dont FEOGA – G, FEAGA à partir de 2008 | 7,6 | 9,6 | 13,4 | 11,6 | 9 | 12,9 | 9 |
+| dont IFOP, FEP à partir de 2008 | 25,6 | 46,4 | 52,1 | 36,0 | 45,7 | 50,2 | 43,6 |
 <!-- /tableau -->
 
 Unité : millions d’euros Les chiffres indiqués pour 2008 et 2009 sont les montants prévisionnels transmis à la Commission européenne Sources : MAP – SAFSL - Les concours publics aux pêches maritimes et aux cultures marines ; MAP – DPMA pour les prévisions. (*) Mareyage, IAA et développement de la consommation des produits de la mer

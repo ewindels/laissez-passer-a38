@@ -1052,7 +1052,10 @@ Dans ce cadre, sont notamment prévus en 2026 les opérations suivantes :
 
 Le tableau ci-dessous présente les projets d’investissement programmés sur la sous-action 1 :
 
-Les crédits budgétaires destinés à couvrir les coûts de la sous-action n° 2 « Infrastructure et sécurité informatiques » sont programmés à hauteur de 15 148 376 € en AE et 15 555 409 € en CP pour financer : • les dépenses de fonctionnement à hauteur de 14 128 376 € en AE et 14 535 409 € en CP ; • ainsi que les dépenses d’investissement pour 1 020 000 € en AE et en CP.
+Les crédits budgétaires destinés à couvrir les coûts de la sous-action n° 2 « Infrastructure et sécurité informatiques » sont programmés à hauteur de 15 148 376 € en AE et 15 555 409 € en CP pour financer :
+
+- les dépenses de fonctionnement à hauteur de 14 128 376 € en AE et 14 535 409 € en CP ;
+- ainsi que les dépenses d’investissement pour 1 020 000 € en AE et en CP.
 
 <!-- p. 40 -->
 <!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->

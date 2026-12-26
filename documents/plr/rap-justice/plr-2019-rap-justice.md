@@ -2700,11 +2700,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 1 246 399 248 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5212,11 +5208,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 4 030 954 089 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7314,11 +7306,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 58 251 859 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7944,9 +7932,9 @@ Source des données  :
 
 - pour les dépenses recouvrables de l’année n – 1 :
 
-○ dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / statistique chiffres-clés ;
+- dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / statistique chiffres-clés ;
 
-○ dépenses relatives à l’intervention des autres auxiliaires de justice : restitution de l’application CHORUS sur la composition détaillée de la programmation / exécution des dépenses en AE et CP.
+- dépenses relatives à l’intervention des autres auxiliaires de justice : restitution de l’application CHORUS sur la composition détaillée de la programmation / exécution des dépenses en AE et CP.
 
 Mode de calcul  : rapport du montant des titres validés dans l’application CHORUS pour transmission aux DDFiP ou DRFiP l’année n au montant des sommes recouvrables de l’année n – 1 issues des sources UNCA et CHORUS.
 
@@ -8358,11 +8346,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 690 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8879,15 +8863,15 @@ Sur les 26 350 000 € d'AE et de CP ouverts en loi de finances initiale pour 
 
 - 24 500 000 € pour financer le réseau des associations locales d’aide aux victimes selon la décomposition suivante :
 
-● 4 200 000 € pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribunaux de grande instance, des tribunaux de première instance ou qui suivent les victimes en cause d'appel ou lors de procès d'assises ;
+- 4 200 000 € pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribunaux de grande instance, des tribunaux de première instance ou qui suivent les victimes en cause d'appel ou lors de procès d'assises ;
 
-● 20 300 000 € pour :
+- 20 300 000 € pour :
 
-○ pérenniser les actions généralistes menées par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat ;
+- pérenniser les actions généralistes menées par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat ;
 
-○ suivre spécifiquement les victimes d’actes de terrorisme, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'actes en consolidant le réseau national de référents départementaux « victimes d'acte de terrorisme », en développant dans chaque cour d'appel un dispositif pluridisciplinaire d'aide en urgence et en étendant le champ de compétences de ce réseau (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.) ;
+- suivre spécifiquement les victimes d’actes de terrorisme, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'actes en consolidant le réseau national de référents départementaux « victimes d'acte de terrorisme », en développant dans chaque cour d'appel un dispositif pluridisciplinaire d'aide en urgence et en étendant le champ de compétences de ce réseau (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.) ;
 
-○ continuer à développer, des dispositifs particuliers comme l’évaluation des besoins particuliers de protection des victimes (EVVI), l'accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD), ou encore les mesures de « justice restaurative » ;
+- continuer à développer, des dispositifs particuliers comme l’évaluation des besoins particuliers de protection des victimes (EVVI), l'accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD), ou encore les mesures de « justice restaurative » ;
 
 - 1 850 000 € pour financer les fédérations et associations intervenant au niveau national et pour des actions de niveau national.
 
@@ -8920,23 +8904,23 @@ L'évolution des subventions versées pour des actions menées localement en mat
 
 La décomposition de dépenses pour les actions menées hors des BAV est la suivante :
 
-● 14 665 220 € (contre 14 385 997 € en 2018, soit une progression de 1,9 %) au titre de l'action généraliste en faveur des victimes d'infraction pénale ; sur ce montant, 214 000 € ont financé des interventions d'associations dans des hôpitaux au sein de pôles d’accueil médico-judiciaires – dont certains agissent en faveur des victimes de violences conjugales –, et au sein de six unités d'accueil médico-judiciaires pédiatriques (UAMJP de Quimper, Nancy, Rennes, Saint-Malo, Saint-Brieuc et Saint-Nazaire) permettant, en un seul lieu, la prise en charge globale et cohérente des mineurs victimes de violences et désormais appelées unités d'accueil pédiatriques Enfants en danger (UAPED);
+- 14 665 220 € (contre 14 385 997 € en 2018, soit une progression de 1,9 %) au titre de l'action généraliste en faveur des victimes d'infraction pénale ; sur ce montant, 214 000 € ont financé des interventions d'associations dans des hôpitaux au sein de pôles d’accueil médico-judiciaires – dont certains agissent en faveur des victimes de violences conjugales –, et au sein de six unités d'accueil médico-judiciaires pédiatriques (UAMJP de Quimper, Nancy, Rennes, Saint-Malo, Saint-Brieuc et Saint-Nazaire) permettant, en un seul lieu, la prise en charge globale et cohérente des mineurs victimes de violences et désormais appelées unités d'accueil pédiatriques Enfants en danger (UAPED);
 
-● 1 809 756 € (contre 2 216 446 en 2018) au titre de leur action en faveur des victimes d'acte de terrorisme :
+- 1 809 756 € (contre 2 216 446 en 2018) au titre de leur action en faveur des victimes d'acte de terrorisme :
 
-○ 1 324 156 € (contre 1 738 666 € en 2018, soit une diminution de 23,8 %) pour une prise en charge pluridisciplinaire et sur la durée de ces victimes, en particulier au sein des espaces d’information et d’accompagnement des victimes d'acte de terrorisme de Paris, Nice, Carcassonne et Strasbourg ;
+- 1 324 156 € (contre 1 738 666 € en 2018, soit une diminution de 23,8 %) pour une prise en charge pluridisciplinaire et sur la durée de ces victimes, en particulier au sein des espaces d’information et d’accompagnement des victimes d'acte de terrorisme de Paris, Nice, Carcassonne et Strasbourg ;
 
-○  485 600 € (contre 477 800 € € en 2018, soit une diminution de 1,6 %) pour l’animation du réseau des 119 référents « victimes d’acte de terrorisme » appartenant à 112 associations locales d’aide aux victimes ;
+- 485 600 € (contre 477 800 € € en 2018, soit une diminution de 1,6 %) pour l’animation du réseau des 119 référents « victimes d’acte de terrorisme » appartenant à 112 associations locales d’aide aux victimes ;
 
-●  2 403 783 € (contre 2 268 487 en 2018) au titre de leur action dans le cadre de dispositifs spécialisés :
+- 2 403 783 € (contre 2 268 487 en 2018) au titre de leur action dans le cadre de dispositifs spécialisés :
 
-○ 1 048 541 € (contre  1 011 321 € en 2018, soit une progression de 3,7 %) pour l'EVVI ;
+- 1 048 541 € (contre 1 011 321 € en 2018, soit une progression de 3,7 %) pour l'EVVI ;
 
-○  769 455 € (contre 664 843 € en 2018, soit une progression de 15,7 %) pour le suivi des victimes bénéficiant du dispositif TGD ;
+- 769 455 € (contre 664 843 € en 2018, soit une progression de 15,7 %) pour le suivi des victimes bénéficiant du dispositif TGD ;
 
-○  585 787 € (contre 592 323 € € en 2018, soit une diminution de 1,1 %) pour les mesures de justice restaurative ;
+- 585 787 € (contre 592 323 € € en 2018, soit une diminution de 1,1 %) pour les mesures de justice restaurative ;
 
-● 184 570 € pour la prise en charge des personnes sinistrées à la suite d'événements intervenus en 2019 (incendie de l'usine Lubrizol à Rouen, incendies dans le département de l’Hérault, intempéries dans le département de la Drôme, tremblement de terre dans le département de l’Ardèche) ou les années antérieures (ouragan IRMA, inondations dans le département de l'Aude, effondrements et évacuations d’immeubles à Marseille avec la pérennisation de l’espace d’accueil pour les personnes évacuées – EAPE – ouvert à la suite de cet accident).
+- 184 570 € pour la prise en charge des personnes sinistrées à la suite d'événements intervenus en 2019 (incendie de l'usine Lubrizol à Rouen, incendies dans le département de l’Hérault, intempéries dans le département de la Drôme, tremblement de terre dans le département de l’Ardèche) ou les années antérieures (ouragan IRMA, inondations dans le département de l'Aude, effondrements et évacuations d’immeubles à Marseille avec la pérennisation de l’espace d’accueil pour les personnes évacuées – EAPE – ouvert à la suite de cet accident).
 
 ### Soutien des fédérations et associations intervenant au niveau national et des actions de niveau national (2,18 M€)
 
@@ -9010,9 +8994,9 @@ Sur les 6 516 448 € en AE et en CP ouverts par la loi de finances initiale pou
 
 - 6 371 448 € en AE et CP pour financer le réseau d'associations locales couvrant le territoire national :
 
-● 2 921 075 € pour les associations locales de médiation familiale subventionnées par les comités locaux des financeurs. Cette somme inclut le financement de la deuxième année de l'expérimentation de tentative de médiation familiale préalable obligatoire (TMFPO). Cette expérimentation, qui est menée sur quatre ans dans onze tribunaux de grande instance, consiste à ce qu’un grand nombre de saisines en modification du juge aux affaires familiales au sujet de l’exercice de l’autorité parentale ou de la contribution à l’entretien et à l’éducation de l’enfant, ou encore des stipulations contenues dans une convention homologuée, soient obligatoirement précédées d’une tentative de médiation familiale.
+- 2 921 075 € pour les associations locales de médiation familiale subventionnées par les comités locaux des financeurs. Cette somme inclut le financement de la deuxième année de l'expérimentation de tentative de médiation familiale préalable obligatoire (TMFPO). Cette expérimentation, qui est menée sur quatre ans dans onze tribunaux de grande instance, consiste à ce qu’un grand nombre de saisines en modification du juge aux affaires familiales au sujet de l’exercice de l’autorité parentale ou de la contribution à l’entretien et à l’éducation de l’enfant, ou encore des stipulations contenues dans une convention homologuée, soient obligatoirement précédées d’une tentative de médiation familiale.
 
-● 3 450 373 € pour les associations locales d'espaces de rencontre.
+- 3 450 373 € pour les associations locales d'espaces de rencontre.
 
 - 145 000 € en AE et CP pour le partenariat avec les fédérations et les associations nationales de médiation familiale ou d’espaces de rencontre.
 
@@ -10645,11 +10629,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 267 387 723 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -12447,11 +12427,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 89 676 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

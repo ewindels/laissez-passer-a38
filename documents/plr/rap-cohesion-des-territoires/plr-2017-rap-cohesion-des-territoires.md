@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2016 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2016 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -482,23 +488,23 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 
 L’écart entre les coûts directs définitifs (18 317 M€) et les dépenses directes (15 515 M€) atteint +2 802 M€ et résulte principalement des opérations suivantes :
 
-### · Provisions pour charges : +37,6 M€
+### Provisions pour charges : +37,6 M€
 
 - dotation 2017 : 43,6 M€ concernent les aides personnalisées au logement (APL : 21,6 M€) et les allocations de logement familial (ALF : 22 M€). Ces données sont communiquées par l’agent comptable de la caisse nationale d’allocations familiales (CNAF) et font état des dettes et créances de l’État et en particulier des ajustements de provisions ;
 
 - reprise 2017: 6 M€ dont 4,6 M€ concerne les allocations de logement social (ALS).
 
-### · Charges à payer : -121 M€
+### Charges à payer : -121 M€
 
 - CAP : 2017 : 1 166 M€
 
 - extourne 2016 : 1 287 M€ Le montant comptabilisé pour les APL et les ALS est en retrait par rapport à 2016 d’environ 148,2 M€.Il est en augmentation de 23,7 M€ pour les ALF. Ces données sont communiquées par l’agent comptable de la CNAF et font état des dettes et créances de l’État.
 
-### · Avances : + 69,6 M€
+### Avances : + 69,6 M€
 
 Le montant  est en retrait de 23,8 M€ par rapport à 2016 (93,45 M€).
 
-### · Opérations de neutralisation : +2 819 M€
+### Opérations de neutralisation : +2 819 M€
 
 Ces opérations concernent le fonds national d’aides au logement (FNAL) et résultent principalement des ressources extra-budgétaires du fonds, à savoir les cotisations employeurs (2,7 Md€), le produit de la surtaxe  sur les plus-values immobilières (43 M€) et la fraction affectée au FNAL de la taxe sur les locaux à usage de bureaux, les locaux commerciaux et les surfaces de stationnement affectées à ces locaux (0,1 Md€).
 
@@ -509,17 +515,17 @@ Ces opérations concernent le fonds national d’aides au logement (FNAL) et ré
 
 L’écart entre les coûts directs définitifs (552 M€) et les dépenses directes (611,4 M€) atteint -59,4 M€ et résulte principalement des opérations suivantes :
 
-### · Provisions litiges : -23,6 M€
+### Provisions litiges : -23,6 M€
 
 - dotation 2017 : 21,9 M€ dont 2 dossiers de provisions élevés : un dossier relatif au droit au logement opposable (DALO) de 7 M€ et un second dossier contentieux de 7 M€
 
 - reprise 2017 : -45,5 M€ dont 2 dossiers significatifs : une reprise relative à un dossier DALO 20,5 M€ et une autre relative à un second dossier pour 10 M€
 
-### · Provisions pour charges : -3,4 M€
+### Provisions pour charges : -3,4 M€
 
-### · Charges à payer : -31,2 M€
+### Charges à payer : -31,2 M€
 
-### · Dotations aux amortissements : 1,2 M€
+### Dotations aux amortissements : 1,2 M€
 
 <!-- p. 21 -->
 <!-- entete-page: PROGRAMME 177 -->

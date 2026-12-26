@@ -2732,9 +2732,7 @@ Seuls sont comptabilisés les candidats inscrits aux examens et tests de langue 
 
 - le Centre international d’études pédagogiques (CIEP), qui délivre le diplôme d’études en langue française (DELF), le diplôme approfondi de langue française (DALF) et le test de connaissance du français (TCF), y compris pour la demande d’admission préalable (TCF-DAP), le test « relations internationales » (TCF-RI) et le test pour l’immigration au Québec (TCF Québec) ;
 
-- la Chambre de commerce et d’industrie de Paris (CCIP), qui propose des diplômes de français professionnel et des tests d’évaluation de français
-
-(TEF).
+- la Chambre de commerce et d’industrie de Paris (CCIP), qui propose des diplômes de français professionnel et des tests d’évaluation de français (TEF).
 
 Il s’agit d’une estimation, le chiffre définitif n’étant connu qu’en avril 2011. Par ailleurs, ne sont pas comptabilisés dans ce chiffre les candidats inscrits aux examens et tests de langue française passés en France (39 500 inscriptions en 2010).
 

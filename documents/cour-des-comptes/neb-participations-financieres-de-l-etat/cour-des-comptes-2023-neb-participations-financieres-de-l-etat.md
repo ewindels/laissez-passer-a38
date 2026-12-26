@@ -33,8 +33,6 @@ errata: []
 
 ##### Avril 2024
 
-•
-
 <!-- p. 3 -->
 
 ## Sommaire
@@ -80,8 +78,6 @@ A - Des indicateurs de performance historiques encore peu adaptés .............
 budgétaire ......................................................................................................................................................... 53
 
 ANNEXES ............................................................................................................................................................ 57
-
-•
 
 <!-- p. 5 -->
 
@@ -245,8 +241,6 @@ Tableau n° 1 :  évolution du solde comptable en 2023
 <!-- /tableau -->
 
 Source : Cour des comptes d’après Chorus et données budgétaires
-
-•
 
 <!-- p. 15 -->
 
@@ -1052,8 +1046,6 @@ En 2023, la dotation à la CDP augmente très sensiblement avec un versement de 
 Ces opérations de désendettement se distinguent de celles réalisées auparavant par la CDP. Celle-ci portait en effet avant 2022 les reprises de dette d’organisations spécifiques (reprise de la dette SNCF transférée à l’État par la CDP) dont elle s’assure du remboursement par l’État. Dans le cadre de la dette covid, la CDP n’est qu’un simple outil de traçabilité budgétaire45. Aucun cantonnement de la dette covid, qui du reste ne se distingue pas du stock de la dette de l’État, n’est confié à la CDP, laquelle, dotée de ressources affectées marginales, se finance par une dotation en capital forfaitaire, fixée en loi de finances. Le poids désormais massif de ces opérations, sans rapport avec l’activité de l’APE, éloigne le CAS de sa vocation.
 
 Par ailleurs, les prévisions annuelles de désendettement fluctuent : initialement estimés à 5,7 Md€ en 2024 puis 6,1 Md€ en 202546, les versements sont prévus en LFI pour 2024 à 6,5 Md€ de CP en 2024 et 8,7 Md€ en 2025. Ces montants correspondent à la réévaluation ex ante du surcroît de recettes fiscales encaissé par rapport à 2020 et affecté au remboursement de la dette covid, mais les dotations calculées lors de la préparation des PLF 2022 et 2023 n’ayant pas été révisées au regard des recettes effectivement constatées, la dotation inscrite sur le P369, puis transférée au CAS, va inéluctablement perdre toute signification au fur et à mesure du temps.
-
-•
 
 [^44]: 44 Décret n° 2023-1060 du 20 novembre 2023 portant virement de crédits. 45 Les titres émis par l’AFT n’ont pas différencié les besoins covid ou habituels du budget de l’État. 46 Programme annuel de performance 2023 du programme 369.
 

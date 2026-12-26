@@ -538,9 +538,7 @@ Le premier « Rapport sur l’impact environnemental du budget de l’État45 »
 
 Ce choix s’explique :
 
-- s’agissant de la dotation pour dépenses accidentelles et imprévisibles
-
-(DDAI) au programme 552, du caractère par nature indéterminé, dans son montant et sa destination, des crédits ouverts et éventuellement répartis en cours d’exercice ;
+- s’agissant de la dotation pour dépenses accidentelles et imprévisibles (DDAI) au programme 552, du caractère par nature indéterminé, dans son montant et sa destination, des crédits ouverts et éventuellement répartis en cours d’exercice ;
 
 - s’agissant de la dotation pour mesures générales en matière de rémunérations du programme 551, du fait de la convention méthodologique, retenue par le Gouvernement, à la suite des préconisations de la mission d’inspection IGF-CGEDD48, de neutraliser les dépenses de masse salariale49 dans la cotation environnementale du budget de l’État.
 

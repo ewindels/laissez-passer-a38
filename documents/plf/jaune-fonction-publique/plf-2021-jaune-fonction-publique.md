@@ -913,11 +913,11 @@ La FPH est le versant qui compte le plus de jeunes : les agents y sont âgés 
 
 ###### Bibliographie :
 
-###### • Ba A. et Pons Y. (2019), « L’emploi dans la fonction publique en 2017 », Rapport annuel sur l’état de la fonction publique, édition 2019, DGAFP.
+- Ba A. et Pons Y. (2019), « L’emploi dans la fonction publique en 2017 », Rapport annuel sur l’état de la fonction publique, édition 2019, DGAFP.
 
-###### • Ba A., Donzeau N. et Pons Y. (2020), « En 2018, les contrats aidés chutent, les autres emplois publics augmentent », Insee Première n° 1797, avril 2020, Insee.
+- Ba A., Donzeau N. et Pons Y. (2020), « En 2018, les contrats aidés chutent, les autres emplois publics augmentent », Insee Première n° 1797, avril 2020, Insee.
 
-###### • Massis D. (2019), « En 2018, les effectifs dans la fonction publique territoriale baissent sous l’effet du fort repli des contrats aidés », BIS n° 142, décembre 2019, DGCL.
+- Massis D. (2019), « En 2018, les effectifs dans la fonction publique territoriale baissent sous l’effet du fort repli des contrats aidés », BIS n° 142, décembre 2019, DGCL.
 
 <!-- p. 31 -->
 <!-- entete-page: Vues d'ensemble -->
@@ -2700,21 +2700,21 @@ Mis en regard de la structure du nombre d’offres publiées dans l’année, l�
 
 ###### Pour en savoir plus
 
-###### • Collet M. et Rioux L. (2017), « Scolarité, vie familiale, vie professionnelle, retraite : parcours et inégalités entre femmes et hommes aux différents âges de la vie », Femmes et hommes, l’égalité en question ‑ Insee Références, Édition 2017.
+- Collet M. et Rioux L. (2017), « Scolarité, vie familiale, vie professionnelle, retraite : parcours et inégalités entre femmes et hommes aux différents âges de la vie », Femmes et hommes, l’égalité en question ‑ Insee Références, Édition 2017.
 
-###### • Couppié T., Epiphane D. (2006), « La ségrégation des hommes et des femmes dans les métiers : entre héritage scolaire et construction sur le marché du travail », Formation emploi n° 93, janvier‑mars.
+- Couppié T., Epiphane D. (2006), « La ségrégation des hommes et des femmes dans les métiers : entre héritage scolaire et construction sur le marché du travail », Formation emploi n° 93, janvier‑mars.
 
-###### • Daussin‑Benichou J‑M., Idmachiche S., Leduc A. et Pouliquen E. (2015), « Souhaiter entrer dans la fonction publique de l’État : quel rôle des déterminants économiques ? », France, Portrait social ‑ Insee Références, Édition 2015.
+- Daussin‑Benichou J‑M., Idmachiche S., Leduc A. et Pouliquen E. (2015), « Souhaiter entrer dans la fonction publique de l’État : quel rôle des déterminants économiques ? », France, Portrait social ‑ Insee Références, Édition 2015.
 
-###### • Dorne‑Corraze M. (2008), « L’organisation et le pilotage des recrutements au sein de la fonction publique », Rapport public du comité d’enquête sur le coût et le rendement des services publics, juin 2008.
+- Dorne‑Corraze M. (2008), « L’organisation et le pilotage des recrutements au sein de la fonction publique », Rapport public du comité d’enquête sur le coût et le rendement des services publics, juin 2008.
 
-###### • Duvivier C., Lanfranchi J. et Narcy M. (2016), « Les sources de l’écart de rémunération entre femmes et hommes dans la fonction publique », Économie et Statistiques n° 488‑489.
+- Duvivier C., Lanfranchi J. et Narcy M. (2016), « Les sources de l’écart de rémunération entre femmes et hommes dans la fonction publique », Économie et Statistiques n° 488‑489.
 
-###### • Flachère M. et Pouliquen E. (2015), « Surqualification et sentiment de déclassement : public‑privé, des profils et des opinions proches », DGAFP, Études, recherche et débats n° 2.
+- Flachère M. et Pouliquen E. (2015), « Surqualification et sentiment de déclassement : public‑privé, des profils et des opinions proches », DGAFP, Études, recherche et débats n° 2.
 
-###### • Holcman R. (2007), « Secteur public, secteur privé : similarités et différences dans la gestion des ressources humaines », Revue française d’administration publique vol. 123 n° 3.
+- Holcman R. (2007), « Secteur public, secteur privé : similarités et différences dans la gestion des ressources humaines », Revue française d’administration publique vol. 123 n° 3.
 
-###### • Kopel S. (2001), « Le déroulement de carrière des « surdiplômés » de la fonction publique : propositions pour une gestion différenciée », Politiques et Management public vol. 19 n° 2.
+- Kopel S. (2001), « Le déroulement de carrière des « surdiplômés » de la fonction publique : propositions pour une gestion différenciée », Politiques et Management public vol. 19 n° 2.
 
 - Rapport de l’Inspection générale de l’Éducation nationale ‑ Inspection générale de l’administration de l’Éducation nationale et de la Recherche (2013), « Les difficultés de recrutement d’enseignants dans certaines disciplines », Rapport du ministère de l’Éducation nationale et du ministère de l’Enseignement supérieur et de la Recherche n° 2013‑071, Juillet.
 
@@ -4858,27 +4858,27 @@ nd : données non disponibles.
 
 ###### Bibliographie
 
-###### • Vaslin Y. et al. (2019), « Les départs à la retraite dans la fonction publique en 2019 » Vue 2.3 et fiches thématiques 5 « Retraite », Rapport annuel sur l’état de la fonction publique, édition 2019, DGAFP.
+- Vaslin Y. et al. (2019), « Les départs à la retraite dans la fonction publique en 2019 » Vue 2.3 et fiches thématiques 5 « Retraite », Rapport annuel sur l’état de la fonction publique, édition 2019, DGAFP.
 
-###### • Rapport sur les pensions de retraite de la fonction publique, annexe au projet de loi de finances pour 2020, Direction du budget.
+- Rapport sur les pensions de retraite de la fonction publique, annexe au projet de loi de finances pour 2020, Direction du budget.
 
-###### • COR, « Évolutions et perspectives des retraites en France », Rapports annuels de juin 2019 et juin 2020.
+- COR, « Évolutions et perspectives des retraites en France », Rapports annuels de juin 2019 et juin 2020.
 
-###### • Premier et deuxième avis annuel du Comité de suivi des retraites, juillet 2019 et juillet 2020.
+- Premier et deuxième avis annuel du Comité de suivi des retraites, juillet 2019 et juillet 2020.
 
-###### • Arnaud F. (dir.), 2020, Les retraités et les retraites, Drees, édition 2020.
+- Arnaud F. (dir.), 2020, Les retraités et les retraites, Drees, édition 2020.
 
-###### • « Les chiffres‑clés des retraites de l’État », « Le recueil statistique » et « L’abrégé statistique », Service des retraites de l’État, édition 2019.
+- « Les chiffres‑clés des retraites de l’État », « Le recueil statistique » et « L’abrégé statistique », Service des retraites de l’État, édition 2019.
 
-###### • « Le recueil statistique de la CNRACL », CNRACL, édition 2019.
+- « Le recueil statistique de la CNRACL », CNRACL, édition 2019.
 
-###### • « Rapport d’activité de l’Ircantec», Ircantec, édition 2019.
+- « Rapport d’activité de l’Ircantec», Ircantec, édition 2019.
 
-###### • « Rapport annuel FSPOEIE 2018 », FSPOEIE, 2020.
+- « Rapport annuel FSPOEIE 2018 », FSPOEIE, 2020.
 
-###### • Grosbois G. et Henry M. (2018), « Les motivations de départ à la retraite des fonctionnaires », SG‑COR, SRE, CDC‑DRS, Questions Retraite & Solidarité, no 23, juillet 2018.
+- Grosbois G. et Henry M. (2018), « Les motivations de départ à la retraite des fonctionnaires », SG‑COR, SRE, CDC‑DRS, Questions Retraite & Solidarité, no 23, juillet 2018.
 
-###### • Papon S. et Beaumel C., 2020, « Bilan démographique 2019 – La fécondité se stabilise en France », Insee Première no 1789.
+- Papon S. et Beaumel C., 2020, « Bilan démographique 2019 – La fécondité se stabilise en France », Insee Première no 1789.
 
 <!-- p. 97 -->
 <!-- entete-page: Vues d'ensemble -->
@@ -5907,41 +5907,41 @@ Dans les établissements de santé du secteur public, le nombre de jours de CET 
 
 ###### Bibliographie
 
-###### • Berger E., Bonnet O. (2020), « Les hauts salaires dans le secteur privé », Insee Première n° 1 800.
+- Berger E., Bonnet O. (2020), « Les hauts salaires dans le secteur privé », Insee Première n° 1 800.
 
-###### • Bessière S. et Pouget J. (2007), « Les carrières salariales dans la fonction publique d’État. Premiers éléments de caractérisation », Les Salaires en France, Insee Références.
+- Bessière S. et Pouget J. (2007), « Les carrières salariales dans la fonction publique d’État. Premiers éléments de caractérisation », Les Salaires en France, Insee Références.
 
-###### • Bonnet O., Vuillemin T. (2020), « Salaires dans le secteur privé », Insee Première n° 1 798.
+- Bonnet O., Vuillemin T. (2020), « Salaires dans le secteur privé », Insee Première n° 1 798.
 
-###### • Bour R., Godet F. (2020), « Les salaires dans la fonction publique de l’État », Insee Première n° 1 810.
+- Bour R., Godet F. (2020), « Les salaires dans la fonction publique de l’État », Insee Première n° 1 810.
 
-###### • Bour R., Dixte C. (2020), « Les salaires dans la fonction publique hospitalière », Insee Première n° 1 818.
+- Bour R., Dixte C. (2020), « Les salaires dans la fonction publique hospitalière », Insee Première n° 1 818.
 
-###### • Bour R., Massis D. (2019), « Les salaires dans la fonction publique territoriale », Insee Première n° 1 812.
+- Bour R., Massis D. (2019), « Les salaires dans la fonction publique territoriale », Insee Première n° 1 812.
 
-###### • Busch F., Dennevault C., Godet F. (2019), « Les rémunérations dans la fonction publique en 2017 », Vue 3 du Rapport annuel sur l’état de la fonction publique, Faits et chiffres édition 2019, DGAFP.
+- Busch F., Dennevault C., Godet F. (2019), « Les rémunérations dans la fonction publique en 2017 », Vue 3 du Rapport annuel sur l’état de la fonction publique, Faits et chiffres édition 2019, DGAFP.
 
-###### • Chaumeron S. (2019), « La rémunération des personnels militaires en 2018 », Ecodef n° 132
+- Chaumeron S. (2019), « La rémunération des personnels militaires en 2018 », Ecodef n° 132
 
-###### • Daussin-Benichou J-M., Koubi M., Leduc A., Marc B. (2014), « Les carrières salariales dans le public et le privé : éléments de comparaison entre 1988 et 2008 », Emploi et salaires édition 2014, Insee. http://www.insee.fr/fr/ffc/docs_ffc/EMPSAL14c_D2_carrieres.pdf
+- Daussin-Benichou J-M., Koubi M., Leduc A., Marc B. (2014), « Les carrières salariales dans le public et le privé : éléments de comparaison entre 1988 et 2008 », Emploi et salaires édition 2014, Insee. http://www.insee.fr/fr/ffc/docs_ffc/EMPSAL14c_D2_carrieres.pdf
 
-###### • DGAFP (2012), « Décompte des emplois et mesure des évolutions de salaires dans les trois versants de la fonction publique : compléments méthodologiques suite à l’introduction du nouveau système d’information Siasp (Insee) », Documents et méthodes.
+- DGAFP (2012), « Décompte des emplois et mesure des évolutions de salaires dans les trois versants de la fonction publique : compléments méthodologiques suite à l’introduction du nouveau système d’information Siasp (Insee) », Documents et méthodes.
 
-###### • DGAFP (2013), « Nouveaux compléments méthodologiques suite à l’introduction du système d’information Siasp (Insee). Décompte des emplois et mesure des évolutions de salaires dans les trois versants de la fonction publique », Documents et méthodes.
+- DGAFP (2013), « Nouveaux compléments méthodologiques suite à l’introduction du système d’information Siasp (Insee). Décompte des emplois et mesure des évolutions de salaires dans les trois versants de la fonction publique », Documents et méthodes.
 
-###### • DGAFP (2014), « Décompte des emplois et mesure des salaires dans les trois versants de la fonction publique. Nouveaux compléments méthodologiques avec Siasp (Insee) 2011 », Documents et méthodes.
+- DGAFP (2014), « Décompte des emplois et mesure des salaires dans les trois versants de la fonction publique. Nouveaux compléments méthodologiques avec Siasp (Insee) 2011 », Documents et méthodes.
 
-###### • DGAFP (2015), « Écarts de rémunérations entre les femmes et les hommes dans la fonction publique : sous le prisme des inégalités de genre », Études, recherche et débats.
+- DGAFP (2015), « Écarts de rémunérations entre les femmes et les hommes dans la fonction publique : sous le prisme des inégalités de genre », Études, recherche et débats.
 
-###### • Georges-Kot S. (2020), « Écarts de rémunération femmes-hommes : surtout l’effet du temps de travail et de l’emploi occupé », Insee Première n°1 803
+- Georges-Kot S. (2020), « Écarts de rémunération femmes-hommes : surtout l’effet du temps de travail et de l’emploi occupé », Insee Première n°1 803
 
-###### • Goussen J., Godet F. (2019), « Les hautes rémunérations dans la fonction publique », Insee Première n° 1 738
+- Goussen J., Godet F. (2019), « Les hautes rémunérations dans la fonction publique », Insee Première n° 1 738
 
-###### • Insee, DGAFP, DGCL et Drees (2020), « Les salaires dans la fonction publique en 2018 (premiers résultats) », Informations Rapides et Stats Rapides, mars 2020.
+- Insee, DGAFP, DGCL et Drees (2020), « Les salaires dans la fonction publique en 2018 (premiers résultats) », Informations Rapides et Stats Rapides, mars 2020.
 
-###### • Nahon S. (2014), « Les salaires dans le secteur social et médico-social en 2011. Une comparaison entre les secteurs privé et public », Études et Résultats n° 879, Drees.
+- Nahon S. (2014), « Les salaires dans le secteur social et médico-social en 2011. Une comparaison entre les secteurs privé et public », Études et Résultats n° 879, Drees.
 
-###### • Vroylandt T. et Paliod N. (2017), « Les assistant·e·s maternel·le·s ont gagné en moyenne 1 108 euros en juin 2014 », Études et Résultats n° 1 020, Drees.
+- Vroylandt T. et Paliod N. (2017), « Les assistant·e·s maternel·le·s ont gagné en moyenne 1 108 euros en juin 2014 », Études et Résultats n° 1 020, Drees.
 
 <!-- p. 123 -->
 <!-- entete-page: Vues d'ensemble -->
@@ -6805,25 +6805,25 @@ Ces résultats seraient plus précis et plus clairement interprétables, si l’
 
 ###### Bibliographie
 
-###### • Bessière S. et Pouget J. (2007), « Les carrières salariales dans la fonction publique d’État. Premiers éléments de caractérisation », Les Salaires en France, Insee Références.
+- Bessière S. et Pouget J. (2007), « Les carrières salariales dans la fonction publique d’État. Premiers éléments de caractérisation », Les Salaires en France, Insee Références.
 
-###### • Bour R., Dixte C. (2020), « Les salaires dans la fonction publique hospitalière », Insee Première n°
+- Bour R., Dixte C. (2020), « Les salaires dans la fonction publique hospitalière », Insee Première n°
 
-###### • Bour R., Godet F. (2020), « Les salaires dans la fonction publique de l’État », Insee Première n° 1 810.
+- Bour R., Godet F. (2020), « Les salaires dans la fonction publique de l’État », Insee Première n° 1 810.
 
-###### • Bour R., Massis D. (2020), « Les salaires dans la fonction publique territoriale », Insee Première n° 1 812.
+- Bour R., Massis D. (2020), « Les salaires dans la fonction publique territoriale », Insee Première n° 1 812.
 
-###### • Busch F., Dennevault C., Godet F. (2019), « Les rémunérations dans la fonction publique en 2017 », Vue 3 du Rapport annuel sur l’état de la fonction publique, Faits et chiffres édition 2019, DGAFP.
+- Busch F., Dennevault C., Godet F. (2019), « Les rémunérations dans la fonction publique en 2017 », Vue 3 du Rapport annuel sur l’état de la fonction publique, Faits et chiffres édition 2019, DGAFP.
 
-###### • DGAFP (2012), « Décompte des emplois et mesure des évolutions de salaires dans les trois versants de la fonction publique : compléments méthodologiques suite à l’introduction du nouveau système d’information Siasp (Insee) », Documents et méthodes.
+- DGAFP (2012), « Décompte des emplois et mesure des évolutions de salaires dans les trois versants de la fonction publique : compléments méthodologiques suite à l’introduction du nouveau système d’information Siasp (Insee) », Documents et méthodes.
 
-###### • DGAFP (2013), « Nouveaux compléments méthodologiques suite à l’introduction du système d’information Siasp (Insee). Décompte des emplois et mesure des évolutions de salaires dans les trois versants de la fonction publique », Documents et méthodes.
+- DGAFP (2013), « Nouveaux compléments méthodologiques suite à l’introduction du système d’information Siasp (Insee). Décompte des emplois et mesure des évolutions de salaires dans les trois versants de la fonction publique », Documents et méthodes.
 
-###### • DGAFP (2014), « Décompte des emplois et mesure des salaires dans les trois versants de la fonction publique. Nouveaux compléments méthodologiques avec Siasp (Insee) 2011 », Documents et méthodes.
+- DGAFP (2014), « Décompte des emplois et mesure des salaires dans les trois versants de la fonction publique. Nouveaux compléments méthodologiques avec Siasp (Insee) 2011 », Documents et méthodes.
 
-###### • Insee, DGAFP, DGCL et Drees (2020), « Les salaires dans la fonction publique en 2018 (premiers résultats) », Informations Rapides et Stats Rapides, mars 2020.
+- Insee, DGAFP, DGCL et Drees (2020), « Les salaires dans la fonction publique en 2018 (premiers résultats) », Informations Rapides et Stats Rapides, mars 2020.
 
-###### • Mainguené, A. (2019), « En 2018, 124 millions d’euros prélevés au titre du jour de carence dans la FPT », BIS n° 140.
+- Mainguené, A. (2019), « En 2018, 124 millions d’euros prélevés au titre du jour de carence dans la FPT », BIS n° 140.
 
 <!-- p. 145 -->
 <!-- entete-page: Vues d'ensemble -->
@@ -8279,37 +8279,37 @@ Enfin, dans la FPT, les femmes sont autant concernées par le jour de carence qu
 
 ###### Bibliographie
 
-###### • Baradji E., Davie E., Duval J. (2016), « Temps partiel subi et choisi dans la fonction publique et le secteur privé », Point Stat, DGAFP, mai 2016.
+- Baradji E., Davie E., Duval J. (2016), « Temps partiel subi et choisi dans la fonction publique et le secteur privé », Point Stat, DGAFP, mai 2016.
 
-###### • Baradji E., Zilloniz S. (2019), « Organisation et contraintes du temps de travail : une typologie en six catégories », Points Stat, DGAFP, février 2019.
+- Baradji E., Zilloniz S. (2019), « Organisation et contraintes du temps de travail : une typologie en six catégories », Points Stat, DGAFP, février 2019.
 
-###### • Baradji E., Zilloniz S. (2019), « Exposition aux risques professionnels et psychosociaux au travail : une analyse globale », Point Stat, DGAFP, février 2019.
+- Baradji E., Zilloniz S. (2019), « Exposition aux risques professionnels et psychosociaux au travail : une analyse globale », Point Stat, DGAFP, février 2019.
 
-###### • Beque M., Mauroux A. (2017), « Quelles sont les évolutions récentes des conditions de travail et des risques psychosociaux ? », Dares Analyses n° 082, décembre 2017.
+- Beque M., Mauroux A. (2017), « Quelles sont les évolutions récentes des conditions de travail et des risques psychosociaux ? », Dares Analyses n° 082, décembre 2017.
 
-###### • Beswick C., Zilloniz S. (2017), « Les congés payés et jours de RTT : quel lien avec l’organisation du travail ? », Dares Analyses n° 054, août 2017.
+- Beswick C., Zilloniz S. (2017), « Les congés payés et jours de RTT : quel lien avec l’organisation du travail ? », Dares Analyses n° 054, août 2017.
 
-###### • Büsch F., Mainguené A. (2018), « La santé et sécurité au travail dans la fonction publique territoriale. Exploitation nationale des bilans sociaux 2015 », Bulletin d’information statistique de la DGCL, n° 123, juin 2018.
+- Büsch F., Mainguené A. (2018), « La santé et sécurité au travail dans la fonction publique territoriale. Exploitation nationale des bilans sociaux 2015 », Bulletin d’information statistique de la DGCL, n° 123, juin 2018.
 
-###### • Cazenave‑Lacroutz A., Godzinski A. (2017), « Le jour de carence dans la fonction publique de l’Etat : moins d’absences courtes, plus d’absences longues », Insee Analyses, n° 36, novembre 2017.
+- Cazenave‑Lacroutz A., Godzinski A. (2017), « Le jour de carence dans la fonction publique de l’Etat : moins d’absences courtes, plus d’absences longues », Insee Analyses, n° 36, novembre 2017.
 
-###### • Daniel C., Létroublon C. (2018), « Le travail en horaires atypiques : quels salariés pour quelle organisation du temps de travail ? », Dares Analyses n° 030, juin 2018.
+- Daniel C., Létroublon C. (2018), « Le travail en horaires atypiques : quels salariés pour quelle organisation du temps de travail ? », Dares Analyses n° 030, juin 2018.
 
-###### • Davie E. (2015), « Absence pour raisons de santé et lien avec les conditions de travail dans la fonction publique et le secteur privé », Rapport annuel sur l’état de la fonction publique, Faits et chiffres, édition 2015, DGAFP, décembre 2015.
+- Davie E. (2015), « Absence pour raisons de santé et lien avec les conditions de travail dans la fonction publique et le secteur privé », Rapport annuel sur l’état de la fonction publique, Faits et chiffres, édition 2015, DGAFP, décembre 2015.
 
-###### • Hallépée S., Mauroux A., « Quels sont les salariés concernés par le télétravail ? », Dares Analyses n° 051, novembre 2019.
+- Hallépée S., Mauroux A., « Quels sont les salariés concernés par le télétravail ? », Dares Analyses n° 051, novembre 2019.
 
-###### • Lamy A., Zilloniz S. (2019), « Prévention des risques psychosociaux : les employeurs du public déclarent une forte exposition et une prévention active », Point Stat, DGAFP, février 2019.
+- Lamy A., Zilloniz S. (2019), « Prévention des risques psychosociaux : les employeurs du public déclarent une forte exposition et une prévention active », Point Stat, DGAFP, février 2019.
 
-###### • Laurent P. (2016), Rapport sur le temps de travail dans la fonction publique, La Documentation française, mai 2016.
+- Laurent P. (2016), Rapport sur le temps de travail dans la fonction publique, La Documentation française, mai 2016.
 
-###### • Létroublon C., Zilloniz S. (2016), « La durée du travail, principaux indicateurs : en 2015, les salariés à temps complet travaillent 1 652 heures par an », Dares Résultats n° 80, décembre 2016.
+- Létroublon C., Zilloniz S. (2016), « La durée du travail, principaux indicateurs : en 2015, les salariés à temps complet travaillent 1 652 heures par an », Dares Résultats n° 80, décembre 2016.
 
-###### • Mainguené A. (2019), « En 2018, 124 millions d’euros prélevés au titre du jour de carence dans la fonction publique territoriale », Bulletin d’information statistique de la DGCL, n° 140, décembre 2019.
+- Mainguené A. (2019), « En 2018, 124 millions d’euros prélevés au titre du jour de carence dans la fonction publique territoriale », Bulletin d’information statistique de la DGCL, n° 140, décembre 2019.
 
-###### • Perronnet S. (2013), « Le temps de travail des enseignants du premier degré public en 2010 », Note d’information 13.12, Depp, juillet 2013.
+- Perronnet S. (2013), « Le temps de travail des enseignants du premier degré public en 2010 », Note d’information 13.12, Depp, juillet 2013.
 
-###### • Perronnet S. (2013), « Temps de travail des enseignants du second degré public : pour une heure de cours, une heure de travail en dehors », Note d’information 13.13, Depp, juillet 2013.
+- Perronnet S. (2013), « Temps de travail des enseignants du second degré public : pour une heure de cours, une heure de travail en dehors », Note d’information 13.13, Depp, juillet 2013.
 
 <!-- p. 175 -->
 <!-- entete-page: FICHES THÉMATIQUES -->
@@ -18136,9 +18136,7 @@ Les trois sources de progression des rémunérations dans la fonction publique s
 
 des conseillers pénitentiaires d’insertion et de probation à compter du 1er janvier 2019 (décrets n° 2019‑49 et n° 2019‑50) ; l’harmonisation et la convergence des régimes indemnitaires avec l’adhésion progressive de nombreux corps et emplois au régime indemnitaire tenant compte des fonctions, des sujétions, de l’expertise et de l’engagement professionnel (Rifseep) créé par le décret n° 2015‑513 en sont deux exemples. Il peut également s’agir d’attribution de points d’indice majoré sur tout ou partie de la grille indiciaire, comme l’attribution de 5 points d’indice majoré aux agents de catégorie C au 1er janvier 2015 ;
 
-###### – les mesures individuelles qui s’appliquent aux
-
-agents par référence à leurs caractéristiques personnelles. Cette notion renvoie à celle de « glissement vieillesse technicité » (GVT) positif. Les mesures individuelles se décomposent en des mesures automatiques qui peuvent être assimilées à la part « vieillesse » du GVT positif (par exemple, changement d’échelon) et des mesures non automatiques que les collectivités publiques et les ministères peuvent piloter chaque année en fonction de leur politique de gestion des ressources humaines (par exemple : changement de grade ou de corps) .
+- les mesures individuelles qui s’appliquent aux agents par référence à leurs caractéristiques personnelles. Cette notion renvoie à celle de « glissement vieillesse technicité » (GVT) positif. Les mesures individuelles se décomposent en des mesures automatiques qui peuvent être assimilées à la part « vieillesse » du GVT positif (par exemple, changement d’échelon) et des mesures non automatiques que les collectivités publiques et les ministères peuvent piloter chaque année en fonction de leur politique de gestion des ressources humaines (par exemple : changement de grade ou de corps) .
 
 Les données individuelles de suivi de l’évolution des rémunérations
 
@@ -18148,17 +18146,11 @@ Les données présentées incluent les bénéficiaires de contrats aidés et exc
 
 En outre quelques particularités sont à signaler :
 
-###### – dans la fonction publique de l’État (FPE), sont
+- dans la fonction publique de l’État (FPE), sont exclus les élus exerçant un mandat politique ou syndical, les militaires, les volontaires du service civique. Les enseignants des établissements privés sous contrat s’ajoutent aux agents des ministères et de leurs établissements publics administratifs. Par ailleurs, le champ des enseignants est plus large que celui retenu par la direction statistique du ministère de l’Éducation nationale (MEN). En effet, outre les enseignants des secteurs public et privé sous contrat du MEN, il inclut ceux de l’Enseignement supérieur et d’autres ministères comme celui de l’Agriculture par exemple ;
 
-exclus les élus exerçant un mandat politique ou syndical, les militaires, les volontaires du service civique. Les enseignants des établissements privés sous contrat s’ajoutent aux agents des ministères et de leurs établissements publics administratifs. Par ailleurs, le champ des enseignants est plus large que celui retenu par la direction statistique du ministère de l’Éducation nationale (MEN). En effet, outre les enseignants des secteurs public et privé sous contrat du MEN, il inclut ceux de l’Enseignement supérieur et d’autres ministères comme celui de l’Agriculture par exemple ;
+- dans la fonction publique territoriale (FPT), les assistants maternels, les élus et les apprentis sont exclus du champ. La restriction aux seuls agents civils exclut également les marins pompiers de Marseille du fait de leur statut militaire ;
 
-###### – dans la fonction publique territoriale (FPT), les
-
-assistants maternels, les élus et les apprentis sont exclus du champ. La restriction aux seuls agents civils exclut également les marins pompiers de Marseille du fait de leur statut militaire ;
-
-###### – dans la fonction publique hospitalière (FPH), les
-
-assistants maternels, les internes et les externes sont exclus. Les bénéficiaires de contrats aidés sont inclus dans le champ depuis l’édition 2014 du rapport annuel, sauf mention contraire. La production d’information sur les établissements médico‑sociaux permet depuis l’édition 2015 de fournir des informations sur les salaires de l’ensemble du versant.
+- dans la fonction publique hospitalière (FPH), les assistants maternels, les internes et les externes sont exclus. Les bénéficiaires de contrats aidés sont inclus dans le champ depuis l’édition 2014 du rapport annuel, sauf mention contraire. La production d’information sur les établissements médico‑sociaux permet depuis l’édition 2015 de fournir des informations sur les salaires de l’ensemble du versant.
 
 Depuis le rapport annuel 2017 les contours des deux grands secteurs hospitalier et médico‑social ont été modifiés afin de se rapprocher du champ des publications sur l’emploi et distingue :
 
@@ -18194,9 +18186,7 @@ Les trois principaux indicateurs de suivi de l’évolution des rémunérations 
 
 - le salaire moyen ;
 
-- la rémunération moyenne des personnes en place
-
-(RMPP) ;
+- la rémunération moyenne des personnes en place (RMPP) ;
 
 - l’indice de traitement brut – grille indiciaire (ITB‑GI).
 
@@ -20418,7 +20408,7 @@ Sont traitées pour ce versant, les quatre types de formation suivantes :
 
 - la formation de perfectionnement : ensemble des actions de formation, dispensées à la demande de l’employeur ou de l’agent, ayant pour but de développer les compétences des agents ou d’en acquérir de nouvelles ; rentrent également dans ce cadre les actions de formation relatives à l’hygiène et à la sécurité au travail prévues par le décret n° 85‑603 ;
 
-###### – les préparations aux concours et examens d’accès aux cadres d’emplois de la FPT ;
+- les préparations aux concours et examens d’accès aux cadres d’emplois de la FPT ;
 
 - la formation personnelle : actions de formation, à l’initiative des agents, prises au moyen de la décharge partielle de service.
 
@@ -20460,7 +20450,7 @@ Les cinq fonds qu’elle collecte (soit un total de 838,7 millions d’euros en 
 
 - Il finance exclusivement les EP. En 2017, la moitié du financement des EP provient ainsi du FMEP, 47 % du « Plan de formation » et 3 % du « CFP‑VAE‑BC ».
 
-###### – le fonds pour la formation des travailleurs handicapés pris en charge par les établissements
+- le fonds pour la formation des travailleurs handicapés pris en charge par les établissements
 
 ###### ﻿7
 

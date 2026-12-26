@@ -329,9 +329,9 @@ Le gouvernement allemand a mis en place début 2023 un dispositif visant à prot
 
 ##### Le dispositif allemand présente le double intérêt de :
 
-##### • préserver le « signal prix » avec un prix marginal aligné sur le prix non subventionné ce qui a un effet incitatif à la réduction de la consommation ;
+- préserver le « signal prix » avec un prix marginal aligné sur le prix non subventionné ce qui a un effet incitatif à la réduction de la consommation ;
 
-##### • tenir compte des différences d’exposition énergétique des ménages, dont on a vu qu’elles étaient fortes au sein de chaque décile (cf. supra).
+- tenir compte des différences d’exposition énergétique des ménages, dont on a vu qu’elles étaient fortes au sein de chaque décile (cf. supra).
 
 #### Bouclier à « l’hollandaise » : tarification duale basée sur une consommation de base
 
@@ -339,9 +339,9 @@ Le gouvernement des Pays Bas a mis en place début 2023 un dispositif visant à 
 
 ##### Le dispositif hollandais présente le double intérêt de :
 
-##### • préserver le « signal prix » avec un prix marginal aligné sur le prix non subventionné ce qui, en principe, a un effet incitatif à la réduction de la consommation, au-delà de la norme de la consommation « de base » ;
+- préserver le « signal prix » avec un prix marginal aligné sur le prix non subventionné ce qui, en principe, a un effet incitatif à la réduction de la consommation, au-delà de la norme de la consommation « de base » ;
 
-##### • réduire les inégalités face aux hausses des prix de l’énergie, car les ménages les plus modestes sont en principe intégrale-ment couverts par des tarifs subventionnés tandis que les ménages plus aisés resteraient exposés aux tarifs non subvention-nés sur une partie de leur consommation.
+- réduire les inégalités face aux hausses des prix de l’énergie, car les ménages les plus modestes sont en principe intégrale-ment couverts par des tarifs subventionnés tandis que les ménages plus aisés resteraient exposés aux tarifs non subvention-nés sur une partie de leur consommation.
 
 ##### Les critiques formulées vis-à-vis des boucliers allemand et hollandais sont cependant de plusieurs ordres :
 

@@ -360,13 +360,13 @@ Dans le domaine de la santé (programme 204 « Prévention, sécurité sanitair
 
 En outre, des lois spécifiques ont été adoptées pour renforcer l’action des pouvoirs publics :
 
-##### • Loi du 3 août 2018 renforçant la lutte contre les violences sexuelles et sexistes,
+- Loi du 3 août 2018 renforçant la lutte contre les violences sexuelles et sexistes,
 
-##### • Loi du 1er août 2018 pour la liberté de choisir son avenir professionnel,
+- Loi du 1er août 2018 pour la liberté de choisir son avenir professionnel,
 
-##### • Loi n° 2019-1480 du 28 décembre 2019 visant à agir contre les violences au sein de la famille,
+- Loi n° 2019-1480 du 28 décembre 2019 visant à agir contre les violences au sein de la famille,
 
-##### • la loi n° 2020-936 du 30 juillet 2020 visant à protéger les victimes de violences conjugales,
+- la loi n° 2020-936 du 30 juillet 2020 visant à protéger les victimes de violences conjugales,
 
 - la loi du 13 avril 2016, visant à renforcer la lutte contre le système prostitutionnel et accompagner les personnes prostituées, qui décline dans le droit la position abolitionniste de la France en matière de prostitution, adoptée au lendemain de la Seconde Guerre mondiale, avec la fermeture des maisons de tolérance, puis la ratification, en 1960, de la convention des Nations-Unies pour la répression de la traite des êtres humains et de l’exploitation sexuelle d’autrui. L’Office central pour la répression de la traite des êtres humains (OCRTEH) estime à 30 000 le nombre de personnes prostituées en France. Par la loi de 2016, un renforcement de l’accompagnement des personnes prostituées a été mis en œuvre via la création d’un parcours de sortie de la prostitution et d’insertion sociale et professionnelle. L’Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) a, par ailleurs, versé au Programme 137 « Égalité entre les femmes et les hommes » 3,4 M€ en 2022, dans le but de prolonger les actions engagées par les associations nationales en 2021 et de financer des actions sur le plan régional.
 
@@ -9101,9 +9101,7 @@ Enfin, plus de la moitié des familles monoparentales allocataires (55 %) bén�
 
 - Les crédits budgétaires (109-01) engagés au titre de l’année 2021 s’élèvent à 12,43 Md€
 
-- Les Charges du FNAL (Fonds national d’aide au logement) s’élèvent à 15,90 Md€
-
-(Source DHUP compte financier)
+- Les Charges du FNAL (Fonds national d’aide au logement) s’élèvent à 15,90 Md€ (Source DHUP compte financier)
 
 #### PROGRAMME P209 – Solidarité à l'égard des pays en développement
 

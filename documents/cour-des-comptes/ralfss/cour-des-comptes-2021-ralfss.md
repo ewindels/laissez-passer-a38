@@ -31,8 +31,6 @@ errata: []
 
 ###### Octobre 2021
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
@@ -178,8 +176,6 @@ errata: []
 - Réponses des administrations et organismes concernés — p. 389
 <!-- /sommaire -->
 
-•
-
 <!-- p. 9 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
@@ -211,8 +207,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-⁂
-
 Le projet de rapport soumis à la chambre du conseil a été préparé par la sixième chambre de la Cour des comptes, présidée par M. Morin, président de chambre, et composée de MM. Diricq, Selles, Mme Carrère-Gée, M. Viola, Mme Latare, MM. Rabaté, de La Guéronnière, Brunner, Fulachier, Appia, Mme Hamayon, MM. Feltesse, Carcagno, Seiller, Houdebine, Burckel, Fourrier, conseillers maîtres, M. Briet, président de chambre maintenu, M. Guégano, conseiller maître en service extraordinaire.
 
 Le rapporteur général était M. Seiller, conseiller maître, et son adjoint était M. Perrin, auditeur.
@@ -233,8 +227,6 @@ Les travaux dont ce rapport constitue la synthèse ont été effectués :
 - en tant que rapporteurs, par MM. Rabaté, Fulachier, Appia, Houdebine, Burkel, Fourrier, conseillers maîtres, Mmes Meadel et Barreau, conseillères référendaires, MM. Khellaf, Gallée, Dossi et Desfretier conseillers référendaires, Mme Fichen, auditrice, M. Perrin, auditeur, MM. Bras et Lavastre, rapporteurs extérieurs, Mmes Chambellan-Le Levier et Munforte, rapporteures extérieures, avec le concours de MM. Dardigna, Delmas et Dupouy et Mme Perbal, experts de certification, Mme Catherine, vérificatrice, MM. Picard et Théveneau, vérificateurs.
 
 Le projet de rapport a été examiné et approuvé, le 1er juin et les 6 et 15 juillet 2021, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, Mme Camby, rapporteure générale du comité, MM. Morin, Andréani et Terrien, Mme Podeur, MM. Charpy et Gautier, présidents de chambre et, à compter du 1er juillet, MM. Martin, Meddah, Lejeune, Advielle, présidents de chambres régionales des comptes, Mmes Bergogne, Renet, présidentes de chambres régionales des comptes, Mme Hirsch, Procureure générale, entendue en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour des comptes et des autres juridictions financières : www.ccomptes.fr. Ils sont diffusés par La Documentation française.
 
@@ -364,8 +356,6 @@ Les marges de manœuvre des Agences régionales de santé méritent en particuli
 <!-- entete-page: 20 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
-⁂
-
 ###### La sortie nécessaire des modes de gestion de crise
 
 ###### (Partie II)
@@ -478,8 +468,6 @@ Les deux allocations, versées sous conditions de ressources, répondent globale
 Des évolutions des dispositifs semblent cependant souhaitables.
 
 En particulier, les règles d’attribution du minimum vieillesse, très complexes, mériteraient d’être simplifiées, ce qui permettrait de réduire les causes d’erreurs et de fraudes, mais également de faciliter l’information du public sur cette allocation, caractérisée par une proportion importante de personnes qui ne font pas valoir leurs droits. Le bénéfice de l’allocation de rentrée scolaire pourrait être recentré sur les familles aux revenus les plus bas, et le barème de l’allocation de rentrée scolaire gagnerait à être ajusté, à coût constant, pour mieux couvrir les dépenses liées à la scolarité des enfants les plus âgés.
-
-•
 
 <!-- p. 27 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
@@ -904,8 +892,6 @@ La déclaration par les travailleurs indépendants de leurs revenus professionne
 ###### 4 - La hausse des dépréciations de créances de prélèvements sociaux sur les cotisants
 
 Enfin, les charges liées au non-recouvrement des prélèvements sociaux sont passées de 1,6 Md€ en 2019 à 7,5 Md€ en 2020 (+5,9 Md€), sous l’effet de la hausse de l’assiette sur laquelle portent les dépréciations de créances : les restes à payer sur les prélèvements sociaux dus aux Urssaf au cours de l’année sont passés de 6,3 Md€ fin 2019 à 19,5 Md€ fin 2020, toutes catégories de cotisants et organismes attributaires confondus. Afin d’alléger leur trésorerie, les employeurs de salariés ont bénéficié de larges mesures de reports de paiement ; il en est allé de même pour les travailleurs indépendants sur les montants minorés qui ont été appelés auprès d’eux16.
-
-⁂
 
 Les autres produits n’ont compensé qu’en partie la baisse des cotisations, de la CSG et de la TVA, malgré leur dynamisme.
 
@@ -1828,8 +1814,6 @@ Conformément aux dispositions de la loi organique relative aux lois de financem
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du FSV par leurs auditeurs externes (Cour des comptes pour les branches et l’activité de recouvrement du régime général, commissaires aux comptes dans le cadre d’une mission d’audit légal pour la plupart des autres régimes et pour le FSV, et commissaires aux comptes agissant en tant qu’auditeurs contractuels pour certains régimes65).
 
-⁂
-
 [^64]: 64 À la suite de l’intégration des fonds communs des accidents du travail des salariés non agricoles (Fcat) et des salariés agricoles (Fcata) aux branches respectives des accidents du travail et des maladies professionnelles du régime général et de la mutualité sociale agricole (MSA), cette liste n’indique plus de bénéficiaires en 2019. À la suite de la clôture du régime des chemins de fer de l’Hérault, il a été constaté un seul bénéficiaire en 2019 (PLFSS 2021) comme en 2016. 65 Sur cette question, voir C- 2 infra.
 
 <!-- p. 88 -->
@@ -1893,9 +1877,7 @@ Ainsi, les soldes figurant dans les tableaux d’équilibre correspondent à l�
 
 État66 et Assemblée nationale67) ;
 
-- d’une certification par un ou plusieurs commissaires aux comptes
-
-(15 régimes et le FSV) ;
+- d’une certification par un ou plusieurs commissaires aux comptes (15 régimes et le FSV) ;
 
 - d’un audit contractuel effectué par les commissaires aux comptes de l’organisme auquel la gestion de ces régimes a été déléguée68, contrairement aux dispositions législatives qui prévoient une certification et, donc, un audit légal.
 
@@ -2159,13 +2141,9 @@ non-salariés agricoles au titre des exercices antérieurs74, ce qui améliore l
 
 L’endettement financier net de la sécurité sociale, qui correspond à la différence entre le passif75 et l’actif financiers76, atteint 110,6 Md€ au 31 décembre 2020. Après quatre années consécutives de réduction, il augmente de 36,0 Md€ par rapport à 2019. Cette hausse recouvre notamment :
 
-- une augmentation de l’endettement financier net du régime général
+- une augmentation de l’endettement financier net du régime général (+27,0 Md€), qui s’établit à 57,8 Md€ au 31 décembre 2020, dont 52,3 Md€ portés par l’Acoss. Cette évolution reflète l’augmentation des dettes financières de l’Acoss (62,9 Md€ fin 2020 contre 26,9 Md€ fin 2019, dépôts y compris), dont le plafond autorisé d’emprunt a été porté de 39 Md€ à 95 Md€ en cours d’année. Pour une part, ces emprunts ont pour contrepartie une augmentation des disponibilités, dont l’Acoss a relevé le niveau par précaution (10,4 Md€ contre 1 Md€ fin 2019) ;
 
-(+27,0 Md€), qui s’établit à 57,8 Md€ au 31 décembre 2020, dont 52,3 Md€ portés par l’Acoss. Cette évolution reflète l’augmentation des dettes financières de l’Acoss (62,9 Md€ fin 2020 contre 26,9 Md€ fin 2019, dépôts y compris), dont le plafond autorisé d’emprunt a été porté de 39 Md€ à 95 Md€ en cours d’année. Pour une part, ces emprunts ont pour contrepartie une augmentation des disponibilités, dont l’Acoss a relevé le niveau par précaution (10,4 Md€ contre 1 Md€ fin 2019) ;
-
-- une augmentation de l’endettement financier net de la Cades
-
-(+1,8 Md€), qui s’établit à 92,6 Md€ au 31 décembre 2020, ses passifs financiers ayant augmenté de 10 Md€77, tandis que ses actifs financiers ont progressé de 8,2 Md€78.
+- une augmentation de l’endettement financier net de la Cades (+1,8 Md€), qui s’établit à 92,6 Md€ au 31 décembre 2020, ses passifs financiers ayant augmenté de 10 Md€77, tandis que ses actifs financiers ont progressé de 8,2 Md€78.
 
 ##### B - Avis de la Cour
 
@@ -2180,8 +2158,6 @@ Conformément aux dispositions de la loi organique du 13 novembre 2010 relative 
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale, du FSV, de la Cades et du FRR par leurs auditeurs externes (la Cour, s’agissant des branches et de l’activité de recouvrement du régime général, et les commissaires aux comptes respectifs des autres régimes, du FSV, de la Cades et du FRR).
-
-⁂
 
 En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur le projet de tableau patrimonial au 31 décembre 2020 établi par la direction de la sécurité sociale, qui figurera à l’annexe A soumise à l’approbation du Parlement à l’article 2 du projet de loi de financement de la sécurité sociale pour 2022, ainsi que sur les éléments d’information qui seront intégrés aux annexes A et 4 du projet de loi de financement de la sécurité sociale pour cette même année.
 
@@ -2747,9 +2723,7 @@ Créé en 1996 et voté chaque année par le Parlement depuis la première loi d
 <!-- entete-page: 142 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
-- les soins de ville et en établissements de santé (relevant de la
-
-branche maladie) ;
+- les soins de ville et en établissements de santé (relevant de la branche maladie) ;
 
 - les soins dispensés par les établissements et services médico-sociaux pour personnes âgées et pour personnes handicapées (relevant depuis 2021 de la branche autonomie) ;
 
@@ -3104,9 +3078,7 @@ Il ressort de l’analyse des PLFSS que l’effort réalisé a été proche de q
 <!-- entete-page: 162 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
-- la progression des actes de chirurgie en ambulatoire (400 M€
-
-d’économies attendues) est restée en deçà de l’objectif (51,6 % des séjours en chirurgie étaient inférieurs à une journée en 2017 contre une cible de 57 %185) - les indemnités journalières ont progressé nettement plus que l’objectif retenu (masse salariale du secteur privé diminuée de 0,5 point) avec une progression de plus de 12 % entre 2014 et 2017 contre une cible de 6 %186 ;
+- la progression des actes de chirurgie en ambulatoire (400 M€ d’économies attendues) est restée en deçà de l’objectif (51,6 % des séjours en chirurgie étaient inférieurs à une journée en 2017 contre une cible de 57 %185) - les indemnités journalières ont progressé nettement plus que l’objectif retenu (masse salariale du secteur privé diminuée de 0,5 point) avec une progression de plus de 12 % entre 2014 et 2017 contre une cible de 6 %186 ;
 
 - la part des prescriptions de génériques dans le répertoire en volume n’a pas progressé des cinq points attendus (+2,7 points entre 2014 et 2017)187 ;
 
@@ -5172,8 +5144,6 @@ Champ : régimes d’assurance publics et obligatoires (données 2017, avec en o
 <!-- entete-page: 290 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
-⁂
-
 Au total, l’inflexion des chantiers de financement dans le sens des priorités stratégiques fixées par les pouvoirs publics suppose encore des travaux complémentaires, pour un enrichissement des modèles par des outils de mesure du besoin individuel en soins, et pour décrire la cible d’offre graduée vers laquelle chaque territoire devrait converger.
 
 Pour autant, il ne paraît pas justifié de différer, dans l’attente, la mise en œuvre de réformes déjà votées et déjà plusieurs fois reportées. Ce serait regrettable, compte tenu du caractère insatisfaisant des systèmes actuels d’allocation des financements. Une solution pourrait donc être de poursuivre une application progressive des réformes, avec un palier par exemple en 2024, date à laquelle seraient intégrés les compléments indispensables.
@@ -7060,11 +7030,11 @@ Enfin, concernant la question de l’équité territoriale et des impacts modér
 
 Par ailleurs, il faut rappeler que la réforme du financement des dotations soins et dépendance en EHPAD n’a pas intégré d’objectif relatif à la réduction des inégalités territoriales de l’offre, dans un contexte démographique plutôt propice à son développement. Dans le champ du handicap, la structuration du futur modèle de financement, tel que validé en comité stratégique, repose sur un budget « socle », fixé sur la durée du contrat pluriannuel d’objectifs et de moyens, et d’un budget « variable » pouvant être constitué :
 
-• d’une majoration valorisant la complexité des situations accompagnées, définie à partir des caractéristiques des personnes accompagnées,
+- d’une majoration valorisant la complexité des situations accompagnées, définie à partir des caractéristiques des personnes accompagnées,
 
-• de financements liés la qualité des accompagnements,
+- de financements liés la qualité des accompagnements,
 
-• voire des financements complémentaires, définis par les autorités de tarification.
+- voire des financements complémentaires, définis par les autorités de tarification.
 
 Cette dernière partie n’exclut pas la prise en compte d’objectif péréquateurs.
 

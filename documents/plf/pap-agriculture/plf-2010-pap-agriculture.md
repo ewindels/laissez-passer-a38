@@ -973,8 +973,8 @@ Cette action vise également à favoriser l’adaptation de la flotte à la ress
 | Actions structurelles de la pêche (suivi et contrôle) | 2,4 | 1,2 | 13,1 | 3,1 | 2,9 | 7,4 | 3,0 | 2,6 |
 | Autres | 0,2 | 0,2 | 0,6 | 1,5 | 2,5 | 1,9 | 1,5 | 1,5 |
 | Total | 33,2 | 56,0 | 65,50 | 47,7 | 54,7 | 59,6 | 52,6 | 28,0 |
-| • dont FEOGA – G, FEAGA à partir de 2008 | 7,6 | 9,6 | 13,4 | 11,6 | 9 | 15,7 | 9 | 11,5 |
-| • dont IFOP, FEP à partir de 2008 | 25,6 | 46,4 | 52,1 | 36,0 | 45,7 | 43,9 | 43,6 | 12,5 |
+| dont FEOGA – G, FEAGA à partir de 2008 | 7,6 | 9,6 | 13,4 | 11,6 | 9 | 15,7 | 9 | 11,5 |
+| dont IFOP, FEP à partir de 2008 | 25,6 | 46,4 | 52,1 | 36,0 | 45,7 | 43,9 | 43,6 | 12,5 |
 <!-- /tableau -->
 
 Unité : millions d’euros Les chiffres indiqués pour 2009 et 2010 sont les montants prévisionnels transmis à la Commission européenne Sources : MAAP – SAFSL - Les concours publics aux pêches maritimes et aux cultures marines ; MAAP – DPMA pour les prévisions. (*) Mareyage, IAA et développement de la consommation des produits de la mer
@@ -1457,11 +1457,7 @@ Ce dispositif est principalement payé par FranceAgriMer.
 
 Ce fonds finance l’ensemble des actions en faveur des entreprises de transformation des produits agricoles, et en particulier les industries agroalimentaires. Les actions relèvent majoritairement d’opérations relatives au fonds pour les investissements stratégiques des industries agroalimentaires (FISIAA) mises en œuvre au niveau national, d’opérations en faveur du développement des PME (FRAII) et d’opérations relatives aux pôles de compétitivité et aux groupements d’entreprises mises en œuvre au niveau déconcentré. Le contexte réglementaire européen, notamment en matière d’aides d’État, est en profonde mutation. En particulier, le règlement d’exemption général par catégories n°800/2008 et les lignes directrices agricoles 2006/C319/01 donnent un cadre d’intervention nouveau pour les aides aux entreprises. Le Fonds européen agricole pour le développement rural (FEADER) restreint les modalités d’intervention du budget de l’Union au bénéfice des entreprises de commercialisation-transformation et privilégie les PME et entreprises « intermédiaires ». Dans ce contexte et pour optimiser les moyens financiers, le ministère privilégie des actions cohérentes avec celles des régions. L’objectif est d’accompagner les entreprises qui, par leur programme de développement industriel, notamment en faveur de l’innovation, peuvent garantir des débouchés aux filières et améliorer l’efficacité industrielle et commerciale des entreprises de commercialisation-transformation des produits agricoles et alimentaires. Ainsi, pour l’année 2010, 12 500 000 € en AE sont destinés aux projets suivants :
 
-- 7 500 000 € pour les appels à projets au titre du fonds d'intervention stratégique des industries agroalimentaires
-
-(FISIAA), - 2 500 000 € afin d’assurer la continuité de la politique menée en faveur du développement des PME ; les
-
-engagements portent essentiellement sur des procédures collectives de conseil et d'accompagnement des entreprises de fabrication et de commercialisation de produits agroalimentaires. Ces aides sont gérées au niveau régional.
+- 7 500 000 € pour les appels à projets au titre du fonds d'intervention stratégique des industries agroalimentaires (FISIAA), - 2 500 000 € afin d’assurer la continuité de la politique menée en faveur du développement des PME ; les engagements portent essentiellement sur des procédures collectives de conseil et d'accompagnement des entreprises de fabrication et de commercialisation de produits agroalimentaires. Ces aides sont gérées au niveau régional.
 
 - 1 500 000 € afin d’assurer la continuité de la politique gouvernementale prise au titre de la gouvernance des pôles de compétitivité ; ces aides sont gérées au niveau régional.
 
@@ -1509,9 +1505,7 @@ Les prêts spéciaux d’élevage et les prêts aux productions végétales spé
 
 La promotion d’une politique de la qualité et de l’identification des produits est l’un des objectifs de la politique agricole à la fois nationale et communautaire. Elle constitue un levier majeur de développement de la valeur ajoutée de la production agroalimentaire nationale et contribue à assurer la satisfaction des besoins des consommateurs. Ces 3,23 M€ en AE=CP se répartissent de la façon suivante :
 
-- Financement de conventions de partenariat (0,23M€ en AE=CP) avec des organismes nationaux extérieurs
-
-(SYNABIO, FNB, Coop de France..) pour la réalisation d’actions au titre de l’agriculture biologique, des labels et des certifications de produits (programme de promotion ou de recueil de données sur les signes de qualité, participation à des salons).
+- Financement de conventions de partenariat (0,23M€ en AE=CP) avec des organismes nationaux extérieurs (SYNABIO, FNB, Coop de France..) pour la réalisation d’actions au titre de l’agriculture biologique, des labels et des certifications de produits (programme de promotion ou de recueil de données sur les signes de qualité, participation à des salons).
 
 - Financement des actions de l’Agence BIO (3M€ en AE=CP) qui est en charge du développement et de la promotion de l’agriculture biologique et notamment de l’organisation des filières issues de l’agriculture biologique. Ces actions s’inscrivent dans le plan de développement annoncé en septembre 2007 (plan Agriculture biologique, horizon 2012). Les conclusions du Grenelle de l’environnement fixent un objectif de 6% de Surface Agricole Utilisée en agriculture biologique d’ici à 2012. La dotation du Ministère en charge de l’agriculture permet de soutenir des projets de structuration des filières présentés dans le cadre d’appels à projets.
 
@@ -1936,9 +1930,7 @@ Sont financées différentes prestations entrant dans le champ des moyens du con
 
 - Les programmes informatiques relatifs à la transmission de données et autres applications de suivi des activités des unités de pêche (850 000 € en AE= CP) ;
 
-- Les moyens de fonctionnement nécessaires à la formation, l’animation et la coordination du contrôle des pêches
-
-(120 000 € en AE=CP) ;
+- Les moyens de fonctionnement nécessaires à la formation, l’animation et la coordination du contrôle des pêches (120 000 € en AE=CP) ;
 
 - Les enveloppes T (300 000 € en AE=CP), dans le cadre de la communication des données de capture, il a été nécessaire de prévoir l’impression et l’affranchissement de ces données vers FranceAgriMer en vue de leur traitement informatique.
 
@@ -5088,9 +5080,7 @@ Le laboratoire national de la protection des végétaux est un service à compé
 
 Créé en 1989, le département de la santé des forêts a pour mission de surveiller les forêts de la métropole. Il est sollicité par les gestionnaires forestiers pour tous problèmes relatifs à la santé des arbres et leur apporte diagnostic et conseil. Toutes les informations collectées au travers des différents réseaux de surveillance sont rassemblées dans une base de données, véritable mémoire phytosanitaire de la forêt française. Leur analyse contribue à développer la capacité d'expertise du département de la santé des forêts et fournit des éléments pour l'information des partenaires forestiers et du citoyen en général. La programmation annuelle pour la période 2010-2011 est stable (800 000 € par an) et correspond à :
 
-- une dotation à l'ONF et au CNPPF pour leur participation au réseau de correspondants observateurs du DSF
-
-(450 000 €) ;
+- une dotation à l'ONF et au CNPPF pour leur participation au réseau de correspondants observateurs du DSF (450 000 €) ;
 
 - une convention avec l'IFN pour le développement et l'hébergement de bases de données du DSF (50 000 €) ;
 
@@ -5667,9 +5657,7 @@ L’appui à la politique de normalisation et accès à l’information concerne
 
 - le fonctionnement, l’actualisation et les modifications de l'outil GALATEE permettant l’accès aux textes réglementaires consolidés ainsi qu'aux instructions de service aux agents du MAAP responsables de leur exécution (20 000 € en AE=CP) ;
 
-- des développements informatiques pour l’expérimentation de la saisie déportée des contrôles sur le terrain
-
-(20 000 € en AE=CP). Appui à la politique de certification et de qualification : 185 180 € en AE = CP
+- des développements informatiques pour l’expérimentation de la saisie déportée des contrôles sur le terrain (20 000 € en AE=CP). Appui à la politique de certification et de qualification : 185 180 € en AE = CP
 
 La qualification «Agriculture raisonnée» est une démarche volontaire de l’exploitant agricole contribuant au développement durable et à la maîtrise des risques, par la mise en œuvre de pratiques respectueuses de l’environnement, du bien-être des animaux, de la santé et de la sécurité au travail. Cette qualification est encadrée par l'État qui est notamment chargé de la délivrance des agréments accordés aux organismes de contrôle. Ces organismes indépendants et impartiaux sont préalablement accrédités par le Cofrac (Comité français d’accréditation) et font l'objet de suivis dont le coût de fonctionnement est pris en charge par le ministère.
 

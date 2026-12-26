@@ -444,19 +444,17 @@ Opah-CB : Opah centres-bourgs
 
 (en 2023)
 
-—  577 Espaces Conseil France Rénov’
+- 577 Espaces Conseil France Rénov’
 
-—  2 519 Conseillers France Rénov’
+- 2 519 Conseillers France Rénov’
 
-—  698 380 ménages conseillés
+- 698 380 ménages conseillés
 
-—  1 099 programmes
+- 1 099 programmes
 
 Le service public pour mieux rénover mon habitat
 
-—  270 millions d’euros par an d’ingénierie (155 millions
-
-d’euros de l’État, et 115 millions d’euros des collectivités)
+- 270 millions d’euros par an d’ingénierie (155 millions d’euros de l’État, et 115 millions d’euros des collectivités)
 
 ##### RÉNOVATION ÉNERGÉTIQUE
 
@@ -464,27 +462,23 @@ d’euros de l’État, et 115 millions d’euros des collectivités)
 
 ###### MAPRIMERÉNOV’
 
-— 2 149 833 logements rénovés *
+- 2 149 833 logements rénovés *
 
-— 247 680 rénovations d’ampleur
+- 247 680 rénovations d’ampleur
 
 * Y compris MaPrimeRénov’ Sérénité
 
-—  9,8 milliards d’euros d’aides
-
-t e 4aoû enc : ag sation ali é R nah - A - 4 vier 202 an J –
+- 9,8 milliards d’euros d’aides t e 4aoû enc : ag sation ali é R nah - A - 4 vier 202 an J –
 
 ###### MaPrimeRénov’
 
-—  14,59 TWh / an d’économies d’énergie
-
-et MaPrimeRénov’
+- 14,59 TWh / an d’économies d’énergie et MaPrimeRénov’
 
 Mieux chez moi, mieux pour la planète
 
 Copropriété ** Enquête Ipsos réalisée en déc. 2023
 
-— 91 % de bénéficiaires satisfaits **
+- 91 % de bénéficiaires satisfaits **
 
 ##### COPROPRIÉTÉS
 
@@ -492,21 +486,15 @@ Copropriété ** Enquête Ipsos réalisée en déc. 2023
 
 ###### PLAN INITIATIVE COPROPRIÉTÉS
 
-—  144 809 logements rénovés
-
-dont 1 719 copropriétés en difficulté (soit 67 805 logements)
-
-###### —
+- 144 809 logements rénovés dont 1 719 copropriétés en difficulté (soit 67 805 logements)
 
 501 logements transformés dans le cadre du financement de la carence
-
-###### —
 
 1 044,7 millions d’euros d’engagements
 
 ###### LE REGISTRE DES COPROPRIÉTÉS
 
-—  573 094 copropriétés immatriculées
+- 573 094 copropriétés immatriculées
 
 ##### REVITALISATION DES TERRITOIRES
 
@@ -518,33 +506,21 @@ dont 1 719 copropriétés en difficulté (soit 67 805 logements)
 
 (depuis 2020)
 
-— 222 territoires engagés
+- 222 territoires engagés
 
-— Plus de 1 600 territoires engagés
-
-(soit 241 communes)
+- Plus de 1 600 territoires engagés (soit 241 communes)
 
 (1 645 communes)
 
-—  209 Opah-RU
-
-###### —
+- 209 Opah-RU
 
 143 Opah-RU
 
-###### —
-
 191 chefs de projets financés pour 19,2 millions d’euros
-
-###### —
 
 275 chefs de projets financés pour 12,1 millions d’euros
 
-###### —
-
 245 681 logements rénovés* pour 1 485,9 millions d’euros
-
-###### —
 
 303 055 logements rénovés* pour 1 364,5 millions d’euros
 
@@ -554,7 +530,7 @@ dont 1 719 copropriétés en difficulté (soit 67 805 logements)
 
 (depuis 2017)
 
-— 30 611 logements conventionnés avec travaux
+- 30 611 logements conventionnés avec travaux
 
 14 005 logements conventionnés sans travaux —
 

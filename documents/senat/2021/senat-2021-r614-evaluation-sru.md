@@ -1262,11 +1262,11 @@ Dans ces conditions, sauf à prendre le risque d’un rejet massif de la loi SRU
 
 ## Vos rapporteurs proposent de saisir cette occasion pour rechercher un compromis afin de faire de la loi SRU un objectif mieux accepté. Il pourrait s’articuler autour de trois principes :
 
-## • Adapter sans exonérer,
+- Adapter sans exonérer,
 
-## • Différencier pour encourager,
+- Différencier pour encourager,
 
-## • Renforcer les outils en faveur de la mixité sociale.
+- Renforcer les outils en faveur de la mixité sociale.
 
 ### Projet de loi « 4D »
 
@@ -1505,7 +1505,7 @@ Cet équilibre sans doute imparfait a permis d’atteindre un compromis à l’o
 
 Les maires formulent d’autres demandes inspirées de leur situation locale. Deux cas ressortent principalement : les anciens logements miniers ou équivalents et les logements de fonction des militaires ou des fonctionnaires.
 
-## • Les anciens logements miniers ou ouvriers
+## Les anciens logements miniers ou ouvriers
 
 Dans plusieurs régions anciennement ouvrières, des communes ont sur leur territoire un important habitat ouvrier ou minier qui souvent a été vendu à leurs occupants lors de la fermeture de l’activité industrielle. C’est dans la plupart des cas aujourd’hui un habitat social de fait en raison des très faibles revenus de leurs habitants, parfois un habitat dégradé, voire indigne et livré à des marchands de sommeil. Or, parce qu’il est privé, cet habitat n’est pas pris en compte dans le quota SRU, il peut même se trouver dans des villes déficitaires qui ont pourtant un parc social de fait important ! Ces communes, si elles ne bénéficient pas de la DSU, sont soumises à un prélèvement qui est loin de leur apporter les solutions dont elles ont besoin.
 
@@ -1516,7 +1516,7 @@ Quelle solution apporter ? À la suite de leurs auditions, vos rapporteurs n’o
 
 Vincent Hagenbach, maire de Richwiller, Haut-Rhin, 16 % de LLS : « Lorsqu’une commune atteint les 3 500 habitants, ne pas lui demander de rattraper ce qui n’a pas été réalisé (rétroactivité de l’application de la loi...), mais pourquoi pas appliquer 25 % à la place de 20 % sur tous les nouveaux programmes ; ne pas appliquer les 20 % sur les logements sociaux eux-mêmes sans quoi il s’agit d’un rattrapage sans fin (ex dans ma commune actuellement manque de 97 LLS or construction en cours de 71 donc logiquement il devrait en manquer 26, mais non, car il faut en reconstruire 20 % sur 71 soit 14 de plus, plus 3 pour les 20 % de ces 14... ! ! ! L’application des 20 % doit se faire en fonction du nombre de logements privés et non en fonction du nombre total de logements LLS compris - ne pas passer au stade intercommunal pour l’application de la loi sans ou uniquement avec des garde-fous +++ sans quoi ceux qui n’ont pas fait de LLS jusqu’à maintenant continueront de ne pas en faire. Accepter d’autres portes d’entrée que le bailleur social, comme le prix de location au m2 ce qui permettrait probablement d’avoir un regard plus marqué sur les marchands de sommeil avec une application forte du droit de louer. Tenir compte des anciennes cités minières dont les logements ont été vendus avant l’existence de la loi SRU en 2001 ex. les mines de potasse d’Alsace : 280 logements d’ouvriers dans ma commune et seuls 23 sont comptabilisés, car rachetés par un bailleur social dans les années 1990 ; or comme vous pouvez vous en douter, une population modeste, voire très modeste, occupe ces logements avec bien souvent des loyers inférieurs à ceux des LLS... ! »
 
-## • Les logements de fonction des militaires et des fonctionnaires
+- Les logements de fonction des militaires et des fonctionnaires
 
 Le second cas est celui des logements de fonction des militaires et des fonctionnaires. Le sujet est porté par le maire de Versailles, ville qui est dotée de plus 20 % de logements sociaux contrairement à certaines caricatures. C’est aussi une ville où le nombre des logements sociaux a progressé de 21,5 % depuis 2008 contre seulement 4,9 % pour l’ensemble des résidences principales. Plusieurs autres maires ont fait des demandes similaires. François Demazières, maire de Versailles, fait à juste titre observer qu’un grand nombre de militaires sont logés en caserne sur le territoire de sa commune dans des conditions très similaires à des logements sociaux ce qui pèse sur le calcul du taux SRU sans qu’il n’ait aucun levier d’action. Sur le plateau de Satory, on compte 1 400 logements de gendarmes. Par ailleurs, 600 autres logements sont situés en ville. La SNI a refusé de les conventionner. Par ailleurs s’ajoutent à ces casernes les logements des 300 gardiens du château.
 
@@ -1772,11 +1772,11 @@ Vos rapporteurs approuvent ces deux évolutions qui figurent dans le projet de l
 
 ## Elles proposent trois évolutions complémentaires :
 
-## • Porter à six ans l’exemption pour inconstructibilité,
+- Porter à six ans l’exemption pour inconstructibilité,
 
-## • Revenir à l’automaticité des exemptions,
+- Revenir à l’automaticité des exemptions,
 
-## • Sortir d’une logique binaire.
+- Sortir d’une logique binaire.
 
 (a) Porter à six ans et rendre automatique l’exemption pour inconstructibilité
 
@@ -2513,7 +2513,7 @@ Pour résoudre la crise du logement, elles participent à l’effort de construc
 
 - Par ailleurs, pour limiter l’artificialisation des sols, il pourrait être logique de dispenser les plus petites communes rurales de l’application de la loi SRU et de relever le seuil d’entrée de 1 500 à 3 500 habitants dans toute l’Île-de-France.
 
-## • La révision du zonage qui détermine le montant des subventions des opérations qui date de 1978 afin de pouvoir faire face à la hausse du prix du foncier et mieux soutenir les opérations.
+- La révision du zonage qui détermine le montant des subventions des opérations qui date de 1978 afin de pouvoir faire face à la hausse du prix du foncier et mieux soutenir les opérations.
 
 Ce problème est particulièrement saillant dans les communes dont le zonage ne tient pas compte du prix de l’immobilier. C’est par exemple le cas à Saint-Vallier-de-Thiey dans les Alpes-Maritimes. Son maire, M. Jean-Marc Délia, a indiqué à vos rapporteurs que les plafonds prévus en zone 3 ne permettent pas l’équilibre des opérations de logement sur son territoire. Pour lui, « cette différenciation de zonage, alors que le pourcentage imposé de 25 % reste applicable, constitue indiscutablement un frein au développement du logement social et une double peine pour les villages concernés ». Il souhaiterait que soient mises en place des mesures incitatives ou contraignantes à l’intention des bailleurs en zone 3 ou que le zonage de sa commune puisse être revu au regard du bassin d’emploi auquel elle appartient.
 

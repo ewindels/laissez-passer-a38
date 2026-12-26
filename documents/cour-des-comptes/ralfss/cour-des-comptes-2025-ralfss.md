@@ -28,8 +28,6 @@ errata: []
 
 ##### Mai 2025
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
@@ -214,8 +212,6 @@ errata: []
   - C - Une réorganisation à poursuivre — p. 461
 - Liste des abréviations — p. 467
 <!-- /sommaire -->
-
-•
 
 <!-- p. 9 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
@@ -1539,17 +1535,13 @@ Cette opinion affecte l’appréciation qui peut être portée sur la ligne « f
 
 Dans ses opinions sur les comptes des autres branches du régime général de sécurité sociale, la Cour a constaté des anomalies comptables de moindre importance, ainsi que des insuffisances d’éléments probants à l’appui des montants comptabilisés dues à l’insuffisante capacité des dispositifs de contrôle interne à prévenir ou à détecter les erreurs d’attribution et de calcul des prestations sociales.
 
-⁂
-
 ###### La certification des comptes
 
 À l’exception de régimes de petite taille auxquels s’attachent des enjeux financiers limités, les comptes de l’ensemble des régimes obligatoires de base de sécurité sociale48 ainsi que ceux du FSV relèvent, selon les cas :
 
 - d’une certification par la Cour (régime général de sécurité sociale, régime des pensions civiles et militaires de l’État, régimes de retraite de l’Assemblée nationale et du Sénat) ;
 
-- d’une certification par un ou plusieurs commissaires aux comptes
-
-(15 régimes et le FSV) ;
+- d’une certification par un ou plusieurs commissaires aux comptes (15 régimes et le FSV) ;
 
 - d’un audit « contractuel » - non conforme aux dispositions applicables qui prévoient un audit « légal » - effectué par les commissaires aux comptes de l’organisme auquel la gestion de ces régimes a été déléguée49.
 
@@ -1715,9 +1707,7 @@ L’endettement financier net de la sécurité sociale, qui correspond à la dif
 
 - une diminution de l’endettement financier net de la Cades (4,7 Md€), qui s’établit à 143,3 Md€ au 31 décembre 2024, ses passifs financiers ayant diminué de 2,6 Md€ dans le contexte d’amélioration de sa situation nette56, tandis que ses actifs financiers ont augmenté de 2,1 Md€57 ;
 
-- une augmentation de l’endettement financier net du régime général
-
-(12,5 Md€), qui s’établit à 18,4 Md€ au 31 décembre 2024, dont 12,6 Md€ portés par l’Acoss. Cette évolution reflète la nette augmentation des dettes financières de l’Acoss (39,5 Md€ fin 2024 contre 14,0 Md€ fin 2023, dépôts compris), sous l’effet d’une sécurisation accrue de la trésorerie en l’absence de loi de financement de la sécurité sociale fin 2024. Ces emprunts ont notamment pour contrepartie des valeurs mobilières de placement (21,3 Md€) et des disponibilités (5,7 Md€).
+- une augmentation de l’endettement financier net du régime général (12,5 Md€), qui s’établit à 18,4 Md€ au 31 décembre 2024, dont 12,6 Md€ portés par l’Acoss. Cette évolution reflète la nette augmentation des dettes financières de l’Acoss (39,5 Md€ fin 2024 contre 14,0 Md€ fin 2023, dépôts compris), sous l’effet d’une sécurisation accrue de la trésorerie en l’absence de loi de financement de la sécurité sociale fin 2024. Ces emprunts ont notamment pour contrepartie des valeurs mobilières de placement (21,3 Md€) et des disponibilités (5,7 Md€).
 
 [^54]: 54 Pour l’essentiel, l’endettement social est porté par la Cades et par l’Acoss. 55 Les actifs financiers sont principalement détenus par le FRR (20,4 Md€), la Cades (6,4 Md€), le régime de retraites de la Banque de France (11,8 Md€), non doté de la personnalité morale, l’Acoss (27,0 Md€) et la MSA (2,6 Md€). 56 Du fait notamment de la diminution des titres de créances négociables (- 1,7 Md€). 57 Sous l’effet de l’augmentation des disponibilités (+3,6 Md€) tandis que les dépôts de garantie ont diminué (- 1,6 Md€).
 
@@ -2433,9 +2423,7 @@ Depuis 2019, les allègements généraux110 de cotisations sociales patronales d
 
 - une réduction générale dégressive de l’ensemble des cotisations sociales patronales. Elle est totale pour les salaires au niveau du Smic brut puis diminue selon un coefficient jusqu’à disparaître à hauteur de 1,6 Smic brut. En 2019, cette réduction qui ne portait que sur les cotisations de sécurité sociale a été élargie aux cotisations des retraites complémentaires obligatoires (Agirc-Arrco) et d’assurance chômage (Unédic). En 2023, elle s’applique à 12,8 millions de salariés pour un coût de 39,2 Md€ ;
 
-- une baisse proportionnelle de 6 points des cotisations d’assurance maladie
-
-(« bandeau maladie ») pour les rémunérations de 1 à 2,5 Smic. En 2023, ce dispositif concerne 19 millions de salariés pour un coût de 26,7 Md€ ;
+- une baisse proportionnelle de 6 points des cotisations d’assurance maladie (« bandeau maladie ») pour les rémunérations de 1 à 2,5 Smic. En 2023, ce dispositif concerne 19 millions de salariés pour un coût de 26,7 Md€ ;
 
 - une baisse proportionnelle de 1,8 point des cotisations d’allocations familiales (« bandeau famille ») pour les rémunérations de 1 à 3,5 Smic. En 2023, ce dispositif concerne 20,8 millions de salariés, soit la presque totalité des salariés du secteur privé, et s’élève à 9,5 Md€.
 
@@ -2486,9 +2474,7 @@ Un des volets de la politique de l’emploi en France est de réduire les cotisa
 
 - 2014 (pacte de responsabilité et de solidarité) : élargissement de la réduction dégressive unique aux charges Urssaf au Smic ; création d’une réduction de 1,8 point des cotisations d’allocations familiales jusqu’à 3,5 Smic (« bandeau famille »). Ces mesures répondaient aux préconisations du rapport du commissaire à l'investissement, M. Louis Gallois, pour favoriser la compétitivité de l’industrie et des services à haute valeur ajoutée dont les salaires sont plus élevés.
 
-- 2019 : conversion du crédit d’impôt pour la compétitivité et l’emploi
-
-(CICE) en réduction de 6 points des cotisations d’assurance maladie jusqu’à 2,5 Smic (« bandeau maladie ») et extension de la réduction générale dégressive aux cotisations d’assurance chômage et de retraites complémentaires obligatoires.
+- 2019 : conversion du crédit d’impôt pour la compétitivité et l’emploi (CICE) en réduction de 6 points des cotisations d’assurance maladie jusqu’à 2,5 Smic (« bandeau maladie ») et extension de la réduction générale dégressive aux cotisations d’assurance chômage et de retraites complémentaires obligatoires.
 
 - 2024 et 2025 : infléchissement de la politique des allègements généraux en LFSS pour 2024 et réforme en LFSS pour 2025 (mesures d’économies en 2024 et en 2025, fusion des dispositifs à compter de 2026, voir infra).
 

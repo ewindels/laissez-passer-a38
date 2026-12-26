@@ -222,9 +222,7 @@ Source : Cour des comptes
 
 Les mesures nouvelles pérennes sont particulièrement importantes cette année (5 Md€ contre 2,7 Md€ en 2023) et portent :
 
-- sur le champ de la formation et de l’apprentissage (programme 103), avec une subvention exceptionnelle à l’opérateur France compétences inscrite dès la loi de finances initiale (2,5 Md€). Pour rappel, l’année 2023 avait été marquée par un financement renforcé dès la loi de finances initiale à hauteur de 1,68 Md€. Par ailleurs, les mesures nouvelles portent sur la reconduction de l’aide exceptionnelle à l’embauche en contrat de professionnalisation
-
-tendancielle. Ainsi, la DGEFP considère que les dépenses nouvelles pérennes représentent 1,4 Md€ en 2024 sur le même champ, contre 5 Md€ pour la direction du budget, l’écart s’expliquant par le niveau des dépenses tendancielles ou exceptionnelles. De même, la DGEFP estime que les économies structurelles sur le champ des programmes 102 et 103 s’élèvent à 259 M€, contre 174 M€ pour la direction du budget. Les montants inscrits par mesures restent identiques en LFI 2023 et 2024.
+- sur le champ de la formation et de l’apprentissage (programme 103), avec une subvention exceptionnelle à l’opérateur France compétences inscrite dès la loi de finances initiale (2,5 Md€). Pour rappel, l’année 2023 avait été marquée par un financement renforcé dès la loi de finances initiale à hauteur de 1,68 Md€. Par ailleurs, les mesures nouvelles portent sur la reconduction de l’aide exceptionnelle à l’embauche en contrat de professionnalisation tendancielle. Ainsi, la DGEFP considère que les dépenses nouvelles pérennes représentent 1,4 Md€ en 2024 sur le même champ, contre 5 Md€ pour la direction du budget, l’écart s’expliquant par le niveau des dépenses tendancielles ou exceptionnelles. De même, la DGEFP estime que les économies structurelles sur le champ des programmes 102 et 103 s’élèvent à 259 M€, contre 174 M€ pour la direction du budget. Les montants inscrits par mesures restent identiques en LFI 2023 et 2024.
 
 <!-- p. 15 -->
 
@@ -655,9 +653,7 @@ Les mesures d’économies associées à la diminution de la dotation de France 
 
 en 2024, ciblée sur les masters, aboutissant à une baisse d’environ -1,2 % du NPEC moyen pondéré pour -48 M€ en AE et en CP ;
 
-- un ticket modérateur de 100 € a été instauré au 1er mai 2024 sur le compte personnel de formation
-
-(CPF) pour -59 M€ en AE et en CP ;
+- un ticket modérateur de 100 € a été instauré au 1er mai 2024 sur le compte personnel de formation (CPF) pour -59 M€ en AE et en CP ;
 
 - un encadrement du financement des permis de conduire, réservé aux personnes ne disposant pas déjà d’un permis de conduire : 40 M€ en AE et en CP ;
 
@@ -1369,11 +1365,7 @@ Les dépenses de fonctionnement exécutées en 2024 sur le programme 111 s’ét
 
 - des subventions pour charges de service public des opérateurs : 10,92 M€ pour l’Agence nationale pour l’amélioration des conditions de travail (Anact) et 7,97 M€ pour l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (Anses) en AE et en CP ;
 
-- des crédits d’intervention alloués au fonds pour l’amélioration des conditions de travail
-
-(Fact) (1,8 M€ en AE et en CP, dont le montant a été doublé à la suite de la réforme santé au travail de 2021 mais diminués d’1M€ par rapport à 2023) - des dépenses relatives au développement et à la maintenance des systèmes d’information
-
-des élections syndicales et patronales (1,5 M€ en CP) et au soutien aux acteurs du dialogue social (1,8 M€ en AE ; 2,2 M€ en CP).
+- des crédits d’intervention alloués au fonds pour l’amélioration des conditions de travail (Fact) (1,8 M€ en AE et en CP, dont le montant a été doublé à la suite de la réforme santé au travail de 2021 mais diminués d’1M€ par rapport à 2023) - des dépenses relatives au développement et à la maintenance des systèmes d’information des élections syndicales et patronales (1,5 M€ en CP) et au soutien aux acteurs du dialogue social (1,8 M€ en AE ; 2,2 M€ en CP).
 
 S’agissant des enjeux de performance, les objectifs et indicateurs ont été modifiés par rapport à la loi de finances pour 2023. Deux objectifs nouveaux apparaissent :
 
@@ -2202,9 +2194,7 @@ Deux opérateurs sont rattachés à titre subsidiaire à la mission Travail et e
 
 - le Centre d’études et de recherches sur les qualifications (Céreq), rattaché à titre principal au programme 214 - Soutien de la politique de l’Éducation nationale de la mission Éducation nationale ; il bénéficie au titre du programme 155 d’une SCSP à hauteur de 0,9 M€ en 2024, stable depuis neuf ans ;
 
-- l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail
-
-(Anses, rattachée à titre principal au programme 206 - Sécurité et qualité sanitaire de l’alimentation de la mission Agriculture, alimentation, forêt et affaires rurales), qui bénéficie au titre du programme 111 d’une SCSP, stable, de 8,2 M€ en 2024.
+- l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (Anses, rattachée à titre principal au programme 206 - Sécurité et qualité sanitaire de l’alimentation de la mission Agriculture, alimentation, forêt et affaires rurales), qui bénéficie au titre du programme 111 d’une SCSP, stable, de 8,2 M€ en 2024.
 
 ###### ___________________________ RECOMMANDATION ___________________________
 
@@ -2496,9 +2486,7 @@ La majorité des dépenses de formation professionnelle est prise en charge par 
 
 - une aide exceptionnelle aux employeurs de salariés en contrat de professionnalisation (sur le modèle de l’aide exceptionnelle aux employeurs d’apprentis) ;
 
-- les crédits des conventions de formation et d’adaptation du Fonds national de l’emploi
-
-(FNE-Formation) bénéficiant aux salariés à l’emploi fragilisé ou placés en activité partielle ou en activité partielle de longue durée ;
+- les crédits des conventions de formation et d’adaptation du Fonds national de l’emploi (FNE-Formation) bénéficiant aux salariés à l’emploi fragilisé ou placés en activité partielle ou en activité partielle de longue durée ;
 
 - les subventions pour charges de service public (SCSP) versées à l’agence nationale pour la formation professionnelle des adultes (Afpa) et à Centre Inffo ;
 
@@ -2642,9 +2630,9 @@ Tableau n° 26 :  baisses de dépenses budgétaires
 | Mesure d’économie proposée par la Cour | Travaux de la Cour |  | Revue de dépenses Igas- | Budget Mission Travail Emploi Exécution 2024 | Budget Mission Travail Emploi Exécution 2025 en cours |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  | IGF mars 2024 et rapport sur les modalités de financement des centres de formation des apprentis juillet 2023 |  |  |
-| › Cibler l’aide à l’embauche des apprentis jusqu’au niveau bac et exclure les entreprises de plus de 250 salariés (retour au périmètre de la réforme de 2018). | • Note 2025 (2,8 Md€ annuels économisés à l’horizon 2027) ; • Note 2023 ; • RPT alternance 2022. | Ciblage jusqu’au niveau bac pour les entreprises de plus de 250 salariés (554 M€ économies 2025). |  | Pas de mesure en ce sens. | Décret du 23 février 202553 : l’aide aux employeurs d'apprentis passe à 5 000 € pour les entreprises de moins de 250 salariés et à 2 000 € pour les autres (sauf handicap : aide maintenue à 6000€) – l’aide exceptionnelle mise en place depuis la pandémie (pour les entreprises de plus de 250 salariés et pour les apprentis jusqu’à bac +5) est donc maintenue. |
-| ›› Plafonner les niveaux de prise en charge des diplômes de l’enseignement supérieur au coût moyen constaté pour les licences et les masters. | • Note 2025 (économie annuelle de 255 M€). | Proposition de moduler les NPEC en fonction des diplômes de niveau 6 et 7. |  | Plafonnement effectué par le gouvernement par le décret du 5 juillet 2024 : baisse de la prise en charge des formations niveaux licence (-10%) et master (-15%) avec l’instauration d’un plafond à 12 000 €. Cette mesure permettrait de générer 120 M€ d’économies, donc un niveau inférieur à celui proposé par la Cour qui propose un plafonnement cohérent avec le coût moyen constaté des niveaux licence (7 695 €) et master (8 486 €). | Le financement des CFA par les contributions des entreprises étant insuffisant, l’État continue à combler une partie du déficit de France compétences ; le PLF 2025 prévoit encore une subvention de 2 Md€ à ce titre. |
-| ››› Associer les employeurs à l’effort de financement de l’apprentissage (ex : autoriser les contributions conventionnelles des branches et les concours volontaires des entreprises pour | • Référé FC 2022. | Rénover le système de financement des contrats encadrant le niveau de financement État et renforcer la participation des branches, avec des scénarios de modulation des NPEC et des diplômes. |  | Pas de mesure en ce sens. | Pas de mesure en ce sens. |
+| › Cibler l’aide à l’embauche des apprentis jusqu’au niveau bac et exclure les entreprises de plus de 250 salariés (retour au périmètre de la réforme de 2018). | - Note 2025 (2,8 Md€ annuels économisés à l’horizon 2027) ;<br>- Note 2023 ;<br>- RPT alternance 2022. | Ciblage jusqu’au niveau bac pour les entreprises de plus de 250 salariés (554 M€ économies 2025). |  | Pas de mesure en ce sens. | Décret du 23 février 202553 : l’aide aux employeurs d'apprentis passe à 5 000 € pour les entreprises de moins de 250 salariés et à 2 000 € pour les autres (sauf handicap : aide maintenue à 6000€) – l’aide exceptionnelle mise en place depuis la pandémie (pour les entreprises de plus de 250 salariés et pour les apprentis jusqu’à bac +5) est donc maintenue. |
+| ›› Plafonner les niveaux de prise en charge des diplômes de l’enseignement supérieur au coût moyen constaté pour les licences et les masters. | Note 2025 (économie annuelle de 255 M€). | Proposition de moduler les NPEC en fonction des diplômes de niveau 6 et 7. |  | Plafonnement effectué par le gouvernement par le décret du 5 juillet 2024 : baisse de la prise en charge des formations niveaux licence (-10%) et master (-15%) avec l’instauration d’un plafond à 12 000 €. Cette mesure permettrait de générer 120 M€ d’économies, donc un niveau inférieur à celui proposé par la Cour qui propose un plafonnement cohérent avec le coût moyen constaté des niveaux licence (7 695 €) et master (8 486 €). | Le financement des CFA par les contributions des entreprises étant insuffisant, l’État continue à combler une partie du déficit de France compétences ; le PLF 2025 prévoit encore une subvention de 2 Md€ à ce titre. |
+| ››› Associer les employeurs à l’effort de financement de l’apprentissage (ex : autoriser les contributions conventionnelles des branches et les concours volontaires des entreprises pour | Référé FC 2022. | Rénover le système de financement des contrats encadrant le niveau de financement État et renforcer la participation des branches, avec des scénarios de modulation des NPEC et des diplômes. |  | Pas de mesure en ce sens. | Pas de mesure en ce sens. |
 <!-- /tableau -->
 
 [^53]: 53 Décret n° 2025-174 du 22 février 2025 relatif à l'aide unique aux employeurs d'apprentis et à l'aide exceptionnelle aux employeurs d'apprentis.
@@ -2656,11 +2644,11 @@ Tableau n° 26 :  baisses de dépenses budgétaires
 | Mesure d’économie proposée par la Cour | Travaux de la Cour | Revue de dépenses Igas-IGF mars 2024 et rapport sur les modalités de financement des centres de formation des apprentis juillet 2023 | Budget Mission Travail Emploi Exécution 2024 | Budget Mission Travail Emploi Exécution 2025 en cours |
 | --- | --- | --- | --- | --- |
 | le financement des centres de formation des apprentis). |  |  |  |  |
-| › Ramener le FNE-Formation à son niveau antérieur à la crise sanitaire et économique. | • Note 2025 (économie annuelle de 86 M€). | Réserver l’accès au FNE-Formation aux entreprises de moins de 250 salariés en adaptant l’enveloppe à due proportion. | Pas de mesure en ce sens. | Le PLF 2025 prévoit 100 M€ d’autorisations d’engagement concernant le FNE, soit une relative stabilité par rapport à 2024. |
-| ›› Réduire l’objectif quantitatif annuel du contrat engagement jeunes, en particulier dans le cadre des objectifs confiés à France Travail. | • Note 2025 (économie évaluée à 455 M€ à l’horizon 2027 pour une proposition ciblant un objectif de 200 000 jeunes), • RPA 2025. | Selon les scénarios, réduction du nombre d’entrées via les missions locales à 150 000 ou 180 000 en référence à la cible fixée en LPFP à 200 000 entrées. | Cible d’entrées abaissée de 300 000 à 285 000 dès 2024, suite au décret d’annulation de février 2024. | Le montant inscrit au PLF 2025 est du même ordre que le montant exécuté en 2024. |
-| ››› Compte personnel de formation (CPF) : instaurer une participation modulable des bénéficiaires des formations financées (2022), préciser les critères de modulation du reste à charge instauré par la loi de finances pour 2023 | • Note 2023, RPT formation 2023, • Référé FC 2022. | Mise en place d’un ticket modérateur différencié, moindre pour les formations certifiantes. | Mise en place d’un ticket modérateur à partir d’avril 2024 (100€, économie de 59 M€). |  |
-| ›››› Resserrer le champ des formations éligibles au CPF sur les formations les plus qualifiantes | • Note 2023, RPT formation 2023, référé FC 2022 | Pas de mesure en ce sens. | Encadrement du permis moto éligible au CPF (économie de 40 M€). |  |
-| ››› Lutter contre la fraude au CPF. | • RPT formation 2023, référé FC 2022 | Pas de mesure en ce sens | Oui (économie de 46 M€). |  |
+| › Ramener le FNE-Formation à son niveau antérieur à la crise sanitaire et économique. | Note 2025 (économie annuelle de 86 M€). | Réserver l’accès au FNE-Formation aux entreprises de moins de 250 salariés en adaptant l’enveloppe à due proportion. | Pas de mesure en ce sens. | Le PLF 2025 prévoit 100 M€ d’autorisations d’engagement concernant le FNE, soit une relative stabilité par rapport à 2024. |
+| ›› Réduire l’objectif quantitatif annuel du contrat engagement jeunes, en particulier dans le cadre des objectifs confiés à France Travail. | - Note 2025 (économie évaluée à 455 M€ à l’horizon 2027 pour une proposition ciblant un objectif de 200 000 jeunes),<br>- RPA 2025. | Selon les scénarios, réduction du nombre d’entrées via les missions locales à 150 000 ou 180 000 en référence à la cible fixée en LPFP à 200 000 entrées. | Cible d’entrées abaissée de 300 000 à 285 000 dès 2024, suite au décret d’annulation de février 2024. | Le montant inscrit au PLF 2025 est du même ordre que le montant exécuté en 2024. |
+| ››› Compte personnel de formation (CPF) : instaurer une participation modulable des bénéficiaires des formations financées (2022), préciser les critères de modulation du reste à charge instauré par la loi de finances pour 2023 | - Note 2023, RPT formation 2023,<br>- Référé FC 2022. | Mise en place d’un ticket modérateur différencié, moindre pour les formations certifiantes. | Mise en place d’un ticket modérateur à partir d’avril 2024 (100€, économie de 59 M€). |  |
+| ›››› Resserrer le champ des formations éligibles au CPF sur les formations les plus qualifiantes | Note 2023, RPT formation 2023, référé FC 2022 | Pas de mesure en ce sens. | Encadrement du permis moto éligible au CPF (économie de 40 M€). |  |
+| ››› Lutter contre la fraude au CPF. | RPT formation 2023, référé FC 2022 | Pas de mesure en ce sens | Oui (économie de 46 M€). |  |
 <!-- /tableau -->
 
 <!-- p. 103 -->
@@ -2676,8 +2664,8 @@ Tableau n° 27 :  baisses de dépenses fiscales
 
 | Mesure d’économie proposée par la Cour | Travaux de la Cour | Revue de dépenses Igas-IGF mars 2024 | Budget Mission Travail Emploi Exécution 2024 | Budget Mission Travail Emploi Exécution 2025 en cours |
 | --- | --- | --- | --- | --- |
-| Supprimer les exonérations spécifiques d’assiette de taxe d’apprentissage et mettre fin au taux modéré dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle. | • Note 2025 (économie annuelle estimée à 373 M€) | Rationalisation des dérogations de la taxe d’apprentissage (estimée à 310 M€) | Pas de mesure prise | Le PLFSS 2025 proposait deux mesures différentes : l’assujettissement à la CSG-CRDS de la rémunération des apprentis au-delà de 50 % du Smic, d’une part, et l’abaissement du seuil d’exonération de cotisations sociales applicable aux contrats d’apprentissage de 79 % à 50 % du Smic, d’autre part (rendement évalué à 360 M€). |
-| › Économies relatives au soutien de l’État aux services à la personne. 1/ Limiter le recours aux taux réduits de TVA et aux régimes dérogatoires d’exonération de cotisations sociales, 2/ recentrer le crédit d’impôt : - Scénario 1 : sur les seules activités de la vie quotidienne, avec un taux et un plafond revu à la baisse ; - Scénario 2 : moduler les paramètres du crédit d’impôt, selon les activités concernées ou selon les caractéristiques des contribuables. | • RPT SAP 2024 (économies nettes annuelles pour les finances publiques entre 900 M€ et 1,1 Md€ selon les scenarios). |  | Pas de mesure en ce sens. | Pas de mesure en ce sens. |
+| Supprimer les exonérations spécifiques d’assiette de taxe d’apprentissage et mettre fin au taux modéré dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle. | Note 2025 (économie annuelle estimée à 373 M€) | Rationalisation des dérogations de la taxe d’apprentissage (estimée à 310 M€) | Pas de mesure prise | Le PLFSS 2025 proposait deux mesures différentes : l’assujettissement à la CSG-CRDS de la rémunération des apprentis au-delà de 50 % du Smic, d’une part, et l’abaissement du seuil d’exonération de cotisations sociales applicable aux contrats d’apprentissage de 79 % à 50 % du Smic, d’autre part (rendement évalué à 360 M€). |
+| › Économies relatives au soutien de l’État aux services à la personne. 1/ Limiter le recours aux taux réduits de TVA et aux régimes dérogatoires d’exonération de cotisations sociales, 2/ recentrer le crédit d’impôt : - Scénario 1 : sur les seules activités de la vie quotidienne, avec un taux et un plafond revu à la baisse ; - Scénario 2 : moduler les paramètres du crédit d’impôt, selon les activités concernées ou selon les caractéristiques des contribuables. | RPT SAP 2024 (économies nettes annuelles pour les finances publiques entre 900 M€ et 1,1 Md€ selon les scenarios). |  | Pas de mesure en ce sens. | Pas de mesure en ce sens. |
 <!-- /tableau -->
 
 <!-- p. 104 -->

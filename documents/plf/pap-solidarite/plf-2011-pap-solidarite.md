@@ -1599,7 +1599,8 @@ Dans le cadre de la lutte contre la maltraitance, des subventions sont versées 
 
 - l’établissement d’une ligne de partage entre mesures judiciaires et mesures d'action sociale :
 
-● d’une part, pour les personnes en difficulté sociale, une mesure d'accompagnement social personnalisé est mise en œuvre préalablement au dispositif judiciaire ; ● d’autre part, conformément aux principes de nécessité et de subsidiarité de la mesure judiciaire, a été instaurée la nécessité d'un certificat médical circonstancié pour constater une altération des facultés personnelles en vue de l'ouverture d'une tutelle ou d'une curatelle, tandis qu’était supprimés les motifs sociaux pour l'ouverture de la curatelle ;
+- d’une part, pour les personnes en difficulté sociale, une mesure d'accompagnement social personnalisé est mise en œuvre préalablement au dispositif judiciaire ;
+- d’autre part, conformément aux principes de nécessité et de subsidiarité de la mesure judiciaire, a été instaurée la nécessité d'un certificat médical circonstancié pour constater une altération des facultés personnelles en vue de l'ouverture d'une tutelle ou d'une curatelle, tandis qu’était supprimés les motifs sociaux pour l'ouverture de la curatelle ;
 
 - la création d'une nouvelle mesure conventionnelle, le mandat de protection future ;
 

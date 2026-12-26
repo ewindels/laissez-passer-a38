@@ -3242,7 +3242,7 @@ PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINIS
 
 Le programme 178 « Préparation et emploi des forces », sous la responsabilité du chef d’état-major des armées, constitue le cœur de la mission « Défense » et en porte la finalité opérationnelle. Outre ses responsabilités en matière d’emploi opérationnel, il est garant de la cohérence des capacités opérationnelles ainsi que de l’état de préparation des forces. Pour ce faire, il s’entoure des conseils du comité des chefs d’état-major et du comité directeur du programme. L’engagement opérationnel des armées impose d’organiser le programme de façon à pouvoir assurer simultanément la préparation des forces dans un cadre organique et le traitement sans préavis des situations de crises dans un cadre fonctionnel et capacitaire. La structuration des actions et sous-actions du programme obéit à cette logique. L’année 2013 est une année d’inflexions pour les armées sur le plan opérationnel tout d’abord,  l’engagement majeur au Mali a été couronné de succès dans un contexte et un environnement particulièrement exigeants. Dans le même temps, les armées ont assuré la sécurité de nos ressortissants en République centrafricaine, le désengagement d’Afghanistan selon le calendrier prévu et répondu aux nombreux autres engagements opérationnels, en France et à l’étranger. En parallèle, les armées poursuivent leur transformation, notamment à travers l’adaptation de leurs soutiens, des réorganisations de structures et des déflations d’effectifs. Enfin, cette année est marquée par l’élaboration et la publication du nouveau Livre blanc sur la défense et la sécurité nationale (LBDSN), approuvé par le Président de la République. Prenant en compte une nécessaire contribution à l’effort de redressement des finances publiques, le Livre blanc définit le nouveau modèle d’armées à l’horizon 2025. Il a été décliné en loi de programmation militaire 2014-2019, qui sera présentée au Parlement à l’automne 2013. Dès 2014 et tout au long de la transition vers le nouveau modèle d’armées, l’effort sera mis sur la préservation du niveau de préparation opérationnelle nécessaire à l’atteinte des objectifs fixés dans le nouveau Livre blanc. Dans ce cadre, veillant prioritairement au maintien du moral de leur personnel, les armées se mobiliseront pour mener à bien leurs deux tâches majeures :
 
-### – garantir la défense de la France et la protection de ses intérêts, en honorant les nouveaux contrats opérationnels tout en adaptant la préparation opérationnelle au nouveau contexte budgétaire et en développant les liens avec nos alliés ; – mettre en œuvre la nouvelle transformation, par une manœuvre des ressources humaines maîtrisée, tout en poursuivant la rationalisation des structures et la refonte de la gouvernance.
+- garantir la défense de la France et la protection de ses intérêts, en honorant les nouveaux contrats opérationnels tout en adaptant la préparation opérationnelle au nouveau contexte budgétaire et en développant les liens avec nos alliés ; – mettre en œuvre la nouvelle transformation, par une manœuvre des ressources humaines maîtrisée, tout en poursuivant la rationalisation des structures et la refonte de la gouvernance.
 
 ### 1. Garantir la défense de la France et la protection de ses intérêts
 
@@ -4489,9 +4489,7 @@ des suppressions d’emplois à hauteur de -6 918,5 ETPT dont -3 349 ETPT au tit
 
 - 1 821 ETPT au titre de la correction technique du plafond d’emplois 2014 ;
 
-- des transferts à destination ou en provenance des programmes de la Mission Défense pour un solde de -84 ETPT
-
-(+17 entrées et -101 sorties). A ce titre, les principaux transferts concernent :
+- des transferts à destination ou en provenance des programmes de la Mission Défense pour un solde de -84 ETPT (+17 entrées et -101 sorties). A ce titre, les principaux transferts concernent :
 
 * le transfert d’effectifs en provenance des RH d’armées vers la DRH-MD dans le cadre de la gouvernance ministérielle des RH (- 18 ETPT à destination du programme 212) ; * le transfert suite à la création d’une structure de préfiguration du futur pôle des SIRH au sein de la DRH-MD (-7 ETPT à destination du programme 212) ; * le transfert au titre de la reprise des fonctions reprographie et déplacement de l’EMA (-12 ETPT à destination du programme 212) ; * le transfert de contrôleurs des coûts (-10 ETPT à destination du programme 146) ; * le transfert de la tutelle de l’IRSEM de l’EMA à la DAS (-49 ETPT à destination du programme 212) ; * le transfert d’acheteurs de la DGA vers le service du commissariat des armées, (+5 ETPT en provenance du programme 146).
 
@@ -5224,9 +5222,7 @@ Activités et entraînement des forces Cette opération budgétaire couvre les d
 
 - aux exercices interarmées conduits par l’EMIA-FE, le COS et les EMIA d’outre-mer et de l’étranger (4,40 M€) ;
 
-- aux activités des états-majors et organismes interarmées, en particulier le CIE, l’EGI, le CNSD, la DEMS et le PIAM
-
-(10,08 M€) ;
+- aux activités des états-majors et organismes interarmées, en particulier le CIE, l’EGI, le CNSD, la DEMS et le PIAM (10,08 M€) ;
 
 - aux actions civilo-militaires (0,26 M€).
 
@@ -5262,9 +5258,7 @@ Relations internationales La dotation comprend les contributions et dépenses de
 
 - 60,47 M€ de contributions françaises au fonctionnement de l'OTAN, qui correspondent au budget militaire (fonctionnement des états-majors et des agences pour 52,47 M€) et aux pensions (8 M€). Le niveau des contributions OTAN sur cette OB s’explique par des mesures de réajustement entre la part fonctionnement et la part équipement des contributions globales;
 
-- 2,22 M€ de contributions françaises à l’Union Européenne recouvrant le financement du centre satellitaire de l’UE
-
-(CSUE) de Torrejon pour 2,20 M€ et la participation française au centre de coordination des mouvements en Europe (MCCE) pour 0,02 M€ ;
+- 2,22 M€ de contributions françaises à l’Union Européenne recouvrant le financement du centre satellitaire de l’UE (CSUE) de Torrejon pour 2,20 M€ et la participation française au centre de coordination des mouvements en Europe (MCCE) pour 0,02 M€ ;
 
 - 1,71 M€ de coopération régionale des forces de présence et de souveraineté ;
 
@@ -6064,9 +6058,7 @@ Le périmètre des équipements d’accompagnement et de cohérence (EAC) recouv
 
 - pour 42 % des crédits de paiement, l’acquisition des équipements de cohérence organique en petites séries, des équipements techniques de la maintenance, des matériels d’outillage, de stockage, d’instrumentation et du Génie ainsi que des véhicules de la gamme commerciale spécifiques non-externalisables (incendie, véhicule d’école de conduite…) ;
 
-- pour 2 % des crédits de paiements, les expérimentations et évaluations de la Section technique de l’armée de terre
-
-(STAT), la poursuite de la montée en puissance des systèmes d’information nécessaires à la maintenance et aux équipements de préparation opérationnelle ;
+- pour 2 % des crédits de paiements, les expérimentations et évaluations de la Section technique de l’armée de terre (STAT), la poursuite de la montée en puissance des systèmes d’information nécessaires à la maintenance et aux équipements de préparation opérationnelle ;
 
 - pour 5 % des crédits de paiement :
 
@@ -6221,9 +6213,7 @@ Les chaînes de maintenance de l’armée de terre sont articulées de la maniè
 
 - le service logistique de la Marine (SLM) et le service de soutien de la flotte (SSF) pour le MCO des matériels nautiques et navals ;
 
-- la structure intégrée de maintien en condition opérationnelle des matériels aéronautiques de la Défense
-
-(SIMMAD) pour le MCO des matériels aéronautiques.
+- la structure intégrée de maintien en condition opérationnelle des matériels aéronautiques de la Défense (SIMMAD) pour le MCO des matériels aéronautiques.
 
 - les maîtrises d’œuvre opérationnelles (CFT/MAINT et COMALAT) et industrielles, ces dernières pouvant être étatiques ou privées.
 
@@ -6746,9 +6736,7 @@ Au cours de l’année 2014, les forces aéronavales assureront :
 
 - l’entraînement nécessaire au maintien des capacités à exercer le commandement d’une force maritime, des qualifications opérationnelles et des savoir-faire de niveau supérieur pour les forces d’intervention immédiate et de coercition ;
 
-- la participation aux opérations menées dans les zones prioritaires pour la défense et la sécurité de la France
-
-(Méditerranée, Océan Indien et Afrique) et aux éventuelles opérations inopinées ;
+- la participation aux opérations menées dans les zones prioritaires pour la défense et la sécurité de la France (Méditerranée, Océan Indien et Afrique) et aux éventuelles opérations inopinées ;
 
 - la participation aux opérations ou exercices conduits dans le cadre de l’OTAN ou en coopération. Ces opérations concourent de façon déterminante à la préparation opérationnelle des forces. Elles s’inscrivent en soutien des partenariats stratégiques de la France. Elles contribuent à la promotion et au soutien de l’action des industries nationales d’armement ;
 
@@ -6775,9 +6763,7 @@ Cette sous-action couvre les activités d’entretien des équipements et des mu
 
 Les unités rattachées à cette sous-action sont :
 
-- le service de soutien de la Flotte (SSF), - le service logistique de la marine (SLM), - la structure intégrée de maintien en condition opérationnelle des matériels aéronautiques du ministère de la défense
-
-(SIMMAD – effectifs marine), l’entrepôt principal de l’aéronautique navale (EPAN) et le centre logistique de l’aéronautique navale (CeLAé), - les ateliers des bases navales en métropole et outre-mer. Activités principales prévues en 2014
+- le service de soutien de la Flotte (SSF), - le service logistique de la marine (SLM), - la structure intégrée de maintien en condition opérationnelle des matériels aéronautiques du ministère de la défense (SIMMAD – effectifs marine), l’entrepôt principal de l’aéronautique navale (EPAN) et le centre logistique de l’aéronautique navale (CeLAé), - les ateliers des bases navales en métropole et outre-mer. Activités principales prévues en 2014
 
 Les arrêts techniques majeurs des unités de la FAN programmés en 2014 concernent une frégate anti-aérienne, une frégate légère de type La Fayette, trois frégates de surveillance, un chasseur de mines, un transport de chalands de débarquement, deux patrouilleurs de haute mer, un patrouilleur de 400 tonnes, deux patrouilleurs de service public, deux bâtiments de transport légers et cinq bâtiments de moindre importance.
 
@@ -7376,9 +7362,7 @@ Dans le cadre de la politique de gestion des ressources humaines :
 
 - adapter les processus « ressources humaines » à la nouvelle organisation de l’armée de l’air et au soutien interarmées au travers de l’adaptation des emplois et des compétences ;
 
-- consolider le déploiement du nouveau système d’information des ressources humaines de l’armée de l’air
-
-(ORCHESTRA) et son raccordement à Louvois ;
+- consolider le déploiement du nouveau système d’information des ressources humaines de l’armée de l’air (ORCHESTRA) et son raccordement à Louvois ;
 
 - accompagner les restructurations.
 
@@ -8425,9 +8409,7 @@ Les dépenses des établissements et des organismes administratifs du SCA permet
 
 - montée en puissance de la régie rationalisée optimisée (RRO) de l’habillement ;
 
-- études de modélisation des parcours professionnels et de gestion prévisionnelles des emplois et des compétences
-
-(GPEC) pour la population des commissaires des armées ;
+- études de modélisation des parcours professionnels et de gestion prévisionnelles des emplois et des compétences (GPEC) pour la population des commissaires des armées ;
 
 <!-- p. 211 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 211 -->
@@ -13008,9 +12990,7 @@ Les activités de l'IGeSA assurées pour le compte de la Défense s'articulent a
 
 - le soutien à la vie personnelle et familiale : secours et aide ménagère à domicile, prêts sociaux, garde d'enfants (crèches, haltes-garderies, jardins d’enfants), accueil dans les établissements sociaux (maisons d'enfants à caractère social, centres médicaux, centres sociaux) ;
 
-- les vacances et le temps libre (maisons familiales, séjours d'enfants en établissements familiaux de vacances, en
-
-centres de vacances de jeunes, séjours linguistiques). Afin de garantir la continuité et la qualité des prestations sociales délivrées aux ressortissants du ministère de la défense, la subvention versée à l’IGeSA (53,4 M€) est abondée par rapport à la LFI 2013 mais reste inférieure de 2 M€ à celle versée en 2012. Une réforme de la politique tarifaire a été entreprise dès 2013 afin notamment de minimiser l'impact d’une baisse de la subvention. Le retour d'expérience permettra de déterminer si cette nouvelle politique reçoit un accueil favorable de la clientèle et répond aux objectifs fixés. Subvention aux associations : le ministère apporte un soutien financier à une quarantaine d'associations œuvrant dans le domaine social (soutien moral et financier, aide aux démarches, etc.) et militaire (actions de soutien, de solidarité). Plusieurs associations (en particulier, la fédération des clubs sportifs et artistiques de la Défense) ont formalisé leur partenariat avec le ministère au moyen de conventions d'objectifs. Aide aux organismes de protection sociale complémentaire : la loi du 2 février 2007 de modernisation de la fonction publique a autorisé le versement d’une subvention à des organismes de référence désignés au terme d’une procédure de mise en concurrence. Cette participation financière correspond à un montant plafond permettant d’atteindre un niveau d’aide équivalent à environ 3 % des cotisations perçues par les mutuelles, aligné sur la moyenne interministérielle. Les conventions avec les organismes désignés sont entrées en vigueur en 2010 (personnel civil) et 2011 (personnel militaire).
+- les vacances et le temps libre (maisons familiales, séjours d'enfants en établissements familiaux de vacances, en centres de vacances de jeunes, séjours linguistiques). Afin de garantir la continuité et la qualité des prestations sociales délivrées aux ressortissants du ministère de la défense, la subvention versée à l’IGeSA (53,4 M€) est abondée par rapport à la LFI 2013 mais reste inférieure de 2 M€ à celle versée en 2012. Une réforme de la politique tarifaire a été entreprise dès 2013 afin notamment de minimiser l'impact d’une baisse de la subvention. Le retour d'expérience permettra de déterminer si cette nouvelle politique reçoit un accueil favorable de la clientèle et répond aux objectifs fixés. Subvention aux associations : le ministère apporte un soutien financier à une quarantaine d'associations œuvrant dans le domaine social (soutien moral et financier, aide aux démarches, etc.) et militaire (actions de soutien, de solidarité). Plusieurs associations (en particulier, la fédération des clubs sportifs et artistiques de la Défense) ont formalisé leur partenariat avec le ministère au moyen de conventions d'objectifs. Aide aux organismes de protection sociale complémentaire : la loi du 2 février 2007 de modernisation de la fonction publique a autorisé le versement d’une subvention à des organismes de référence désignés au terme d’une procédure de mise en concurrence. Cette participation financière correspond à un montant plafond permettant d’atteindre un niveau d’aide équivalent à environ 3 % des cotisations perçues par les mutuelles, aligné sur la moyenne interministérielle. Les conventions avec les organismes désignés sont entrées en vigueur en 2010 (personnel civil) et 2011 (personnel militaire).
 
 La dotation (17,77 M€), est stable par rapport à celle de 2013 (environ 5 M€ au bénéfice des personnels civils et 13 M€ au bénéfice des organismes référencés ayant en charge les personnels militaires).
 
@@ -18804,9 +18784,7 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Cette sous-action réunit plusieurs opér
 
 TLRA, CASA 235 ;
 
-- permettre de mener le combat avec les unités parachutistes à l’aide de l’ensemble de parachutage du combattant
-
-(EPC) ;
+- permettre de mener le combat avec les unités parachutistes à l’aide de l’ensemble de parachutage du combattant (EPC) ;
 
 - renforcer la capacité de projection depuis la mer vers la terre, par voie aérienne ou nautique, de pré- positionnement, au plus près de zones potentielles de crise, de soutien santé et de transport de fret ou d’action humanitaire (BPC). Cette sous-action couvre également les évolutions des avions de transport de la gamme civile dont les appareils gouvernementaux notamment chargés du transport des plus hautes autorités de l’État. Quatre missions lui sont associées : la participation à la projection des forces par voie aérienne, la participation au soutien logistique et au renforcement des forces pré-positionnées, de souveraineté et de maintien de l'ordre outre-mer, la participation à l'assistance aux opérations humanitaires et le transport médicalisé. 1.2 - Cible
 
@@ -21380,9 +21358,7 @@ MIDE : Le MIDE est un missile air-air doté d'un autodirecteur électromagnétiq
 
 AVSIMAR : L’opération comprend plusieurs phases :
 
-- phase 1 : la transformation en cours de réalisation de 4 « Falcon 50 » en avions de surveillance maritime
-
-(SURMAR) ;
+- phase 1 : la transformation en cours de réalisation de 4 « Falcon 50 » en avions de surveillance maritime (SURMAR) ;
 
 - phases ultérieures : rénovation / renouvellement de la capacité de surveillance et d’intervention maritime à l’horizon 2020. SECOIA :
 

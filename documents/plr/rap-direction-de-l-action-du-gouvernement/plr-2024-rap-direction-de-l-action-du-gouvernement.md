@@ -163,13 +163,13 @@ Le programme 129 regroupe les crédits et emplois des administrations rattachée
 
 Le programme 308 regroupe les moyens de dix organismes œuvrant pour la protection des droits de l’homme et des libertés publiques et individuelles, sept autorités administratives indépendantes : le Défenseur des droits, la CNIL, le CGLPL, la CADA, la CNCTR, la CSDN et la HATVP ; une autorité publique indépendante : l’ARCOM ; le CCNE ; la CNCDH. La stratégie de la mission « Direction de l’action du Gouvernement » s’articule autour des priorités suivantes :
 
-##### • Garantir la qualité du travail gouvernemental :
+- Garantir la qualité du travail gouvernemental :
 
 Le secrétariat général du Gouvernement (SGG) veille à l’organisation du travail interministériel, à la programmation de l’activité normative et à la cohérence des textes législatifs et réglementaires. Il accompagne la préparation et le suivi des mesures réglementaires issues des textes adoptés par le Parlement. Le secrétariat général des affaires européennes (SGAE) coordonne les relations avec les autorités françaises et européennes, et assure la transposition des directives européennes.
 
 - Renforcer la lutte contre le terrorisme et les services de renseignement Le groupement interministériel de contrôle (GIC), l’ANSSI et le service de protection contre les ingérences numériques étrangères (« VIGINUM ») ont renforcé leurs actions. Le secrétariat général de la défense et de la sécurité nationale (SGDSN) poursuit sa mission de coordination interministérielle en matière de sécurité, de défense et de politique des systèmes d’information.
 
-##### • Promouvoir les technologies numériques dans les services publics
+- Promouvoir les technologies numériques dans les services publics
 
 La DINUM soutient la transformation numérique des ministères, avec des services comme le réseau interministériel de l’État, FranceConnect, data.gouv.fr et api.gouv.fr. Elle pilote également le programme TECH.GOUV pour accélérer cette transformation.
 
@@ -2439,11 +2439,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 196 368 165 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3464,8 +3460,6 @@ Les autres dépenses correspondent notamment à :
 - L’Observatoire « Vos démarches essentielles » qui permet la transparence sur la qualité des démarches à hauteur de 0,4 M€ en AE et en CP
 
 - L’animation de programmes tels que la proactivité ou la transformation numérique des territoires en lien avec les collectivités à hauteur de 0,3 M€ en AE et 0,1 M€ en CP
-
-•
 
 L’écart constaté entre l’exécution 2024 et l’exécution 2023 pour le département « Appui, conseil et Expertise » est de +0,3 M€ en AE et -0,8 M€ en CP.
 
@@ -6396,11 +6390,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 3 165 116 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

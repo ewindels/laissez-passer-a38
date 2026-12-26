@@ -327,9 +327,7 @@ Pour le programme 109, la structuration des recettes du Fnal s’est établie de
 
 Cette répartition des recettes s’est opérée à partir des hypothèses suivantes :
 
-- le rendement annuel de l’économie budgétaire attendu de la réduction de loyer de solidarité
-
-(RLS) a été maintenu à 1,3 Md€. Afin de respecter cet objectif, la DHUP calibre les montants forfaitaires et les plafonds de ressources. La mise à jour des chiffrages correspond à l’actualisation de la prévision d’atterrissage de la RLS 2024 produite par la DHUP à l’aide des balances comptables CNAF et CCMSA disponibles ;
+- le rendement annuel de l’économie budgétaire attendu de la réduction de loyer de solidarité (RLS) a été maintenu à 1,3 Md€. Afin de respecter cet objectif, la DHUP calibre les montants forfaitaires et les plafonds de ressources. La mise à jour des chiffrages correspond à l’actualisation de la prévision d’atterrissage de la RLS 2024 produite par la DHUP à l’aide des balances comptables CNAF et CCMSA disponibles ;
 
 - la réforme dite de la contemporanéisation du versement des aides personnelles au logement est intégrée dans les modèles de prévision budgétaire et son effet sur l’exécution des dépenses est maîtrisé ;
 
@@ -530,9 +528,7 @@ Le programme 135 a reçu 437,43 M€ de fonds de concours en AE et 288,02 M€ e
 
 - 7,28 M€ en AE au titre des maîtrises d’œuvre urbaine et sociale (Fdc 479) ;
 
-- 28,47 M€ en AE au titre des prêts locatifs aidés d’intégration et de l’intermédiation locative
-
-(Fdc 480) ;
+- 28,47 M€ en AE au titre des prêts locatifs aidés d’intégration et de l’intermédiation locative (Fdc 480) ;
 
 - 334 644 € en AE et CP (Fdc 368), montant en baisse de près de 50 % par rapport à 202329.
 
@@ -2264,9 +2260,7 @@ Depuis la loi « ELAN », la commission de péréquation et de réorganisation a
 
 La loi « ALUR » a confié trois missions supplémentaires :
 
-- le financement du groupement d’intérêt public gérant le système national d’enregistrement
-
-(SNE) de la demande de logements sociaux ;
+- le financement du groupement d’intérêt public gérant le système national d’enregistrement (SNE) de la demande de logements sociaux ;
 
 - le financement et la gestion du Fonds de soutien pour l’innovation (FSI) dans le secteur du logement social ;
 
@@ -2710,9 +2704,7 @@ Source :  Cour des comptes d’après les données de la DHUP
 
 En application de l’article L. 813-1 du code de la construction et de l’habitat, lors de l’exercice 2024, le Fnal est financé par :
 
-- les cotisations employeurs qui financent uniquement les allocations de logement sociale
-
-(ALS). Ces recettes sont en hausse depuis la sortie de la crise sanitaire. Elles atteignent
+- les cotisations employeurs qui financent uniquement les allocations de logement sociale (ALS). Ces recettes sont en hausse depuis la sortie de la crise sanitaire. Elles atteignent
 
 [^163]: 163 Note de DGALN/DHUP : « Le montant exécuté au 31 décembre 2024 est provisoire. En effet, il manque encore les éléments comptables suivants : la notification des cotisations employeurs du régime général (ACOSS) de décembre ; la balance de décembre relative au régime agricole (CCMSA) en prestations et en recettes ; les données comptables 2024 relatives aux aides au logement de l’archipel de Saint-Pierre-et-Miquelon. La réception de ces documents est prévue au plus tard en février 2025. Dans l’attente, ces données sont estimées ».
 
@@ -2747,9 +2739,7 @@ Ce fonds, institué en 2011, est géré par la caisse de garantie du logement lo
 
 Le FNAVDL dispose de trois ressources :
 
-- d’une part le produit des astreintes prononcées à l’encontre de l’État dans le cadre du DALO
-
-(40 M€ en 2023 dont 39 M€ concernant la région Île-de-France) ;
+- d’une part le produit des astreintes prononcées à l’encontre de l’État dans le cadre du DALO (40 M€ en 2023 dont 39 M€ concernant la région Île-de-France) ;
 
 - d’autre part la contribution des bailleurs sociaux via la CGLLS qui est passée de 15 M€ par an en 2023 à 25 M€ par an en 2024168 (article L. 300-2 du CCH) ;
 
@@ -2776,9 +2766,7 @@ La Cour formule la recommandation suivante :
 
 ###### 2024
 
-- La contemporanéisation du versement des aides personnelles au logement - L'agence nationale de cohésion des territoires (ANCT), Un outil à consolider - L’adaptation des logements au changement climatique - L’adaptation des villes au changement climatique - Le GIP du système national d’enregistrement de la demande de logement social -
-
-(GIP SNE) - L’aide fiscale à l’investissement locatif Pinel - La délivrance des permis de construire - La société In’li Île-de-France, filiale du groupe Action Logement Immobilier - L’établissement public d’aménagement EPA Marne - L’établissement public d’aménagement EPA France
+- La contemporanéisation du versement des aides personnelles au logement - L'agence nationale de cohésion des territoires (ANCT), Un outil à consolider - L’adaptation des logements au changement climatique - L’adaptation des villes au changement climatique - Le GIP du système national d’enregistrement de la demande de logement social - (GIP SNE) - L’aide fiscale à l’investissement locatif Pinel - La délivrance des permis de construire - La société In’li Île-de-France, filiale du groupe Action Logement Immobilier - L’établissement public d’aménagement EPA Marne - L’établissement public d’aménagement EPA France
 
 ###### 2023
 

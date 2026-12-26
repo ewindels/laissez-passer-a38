@@ -2529,9 +2529,7 @@ Les crédits d’intervention centraux sont répartis de la manière suivante :
 
 Les crédits déconcentrés sont répartis entre :
 
-- les 25 fonds régionaux d’acquisitions des musées (FRAM) et les 5 fonds régionaux d’aide à la restauration
-
-(FRAR) ;
+- les 25 fonds régionaux d’acquisitions des musées (FRAM) et les 5 fonds régionaux d’aide à la restauration (FRAR) ;
 
 - les 12 fonds régionaux d’acquisition des bibliothèques (FRAB). Ces crédits sont comparables en montant à l’engagement des collectivités territoriales.
 

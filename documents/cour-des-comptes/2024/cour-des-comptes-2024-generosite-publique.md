@@ -29,8 +29,6 @@ errata: []
 
 ##### Mars 2024
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -86,8 +84,6 @@ errata: []
   - ANNEXES — p. 91
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -111,8 +107,6 @@ Le rapport a été adressé pour contradiction à la direction générale des fi
 
 Des échanges ont eu lieu avec France générosités, le centre français des fondations et des fonds de dotation, et la compagnie nationale des commissaires aux comptes.
 
-⁂
-
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
 <!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
@@ -124,8 +118,6 @@ l’article L132-9 dans le code des juridictions financières qui dispose : « T
 Le projet de rapport a été délibéré, le 9 février 2024 par la cinquième chambre présidée par Mme Démier, et composée de Mme Trupin, conseillère maître, de MM. Cabourdin Pierre, Colin, et Duguépéroux, conseillers maîtres, de Mme Legrand, conseillère maître, de MM. Rivoisy, Bakhouche, Grévoul, conseillers maîtres, de Mme Reynier, conseillère maître en service extraordinaire, et de M. Keita, conseiller maître en service extraordinaire, M. Oseredczuk conseiller maître en tant que rapporteur et M. Hervio, conseiller maître était contre rapporteur.
 
 Il a ensuite été examiné et approuvé le 27 février 2024 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général du comité, Mme Démier, M. Bertucci, M. Meddah, et Mme Mercereau, présidentes et présidents et de chambre, M. Soubeyran, M. Machard et M. Glimet, présidents de section, représentant les présidentes et président des première, quatrième et sixième chambres, M. Lejeune, M. Serre, Mme Daussin-Charpantier, Mme Renet et Mme Bonnafoux, présidentes et présidents de chambre régionale des comptes et M. Gautier, Procureur général, entendu en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -1266,9 +1258,7 @@ S’agissant du contrôle de leur mise en œuvre, la Cour a considéré qu’une
 
 - concernant la fréquence des contrôles (Ligue nationale contre le cancer, 2015), conduisant à différer à plusieurs reprises l’audit de sujets à risques (émission des reçus fiscaux, appels d’offres du siège) ;
 
-- concernant son efficience avec l’absence de mise en œuvre rapide de ses préconisations
-
-(Restaurant du cœur, 2003) ;
+- concernant son efficience avec l’absence de mise en œuvre rapide de ses préconisations (Restaurant du cœur, 2003) ;
 
 La grande majorité des organismes contrôlés n’a pas réalisé de cartographie des risques, qui pour certains est cependant en cours d’élaboration au moment du contrôle de la Cour. Lorsqu’elle existe, établie en interne99 ou produite par des cabinets extérieurs100, parfois dans ce cas avec le risque d’un défaut d’appropriation, elle est plus rarement suivie d’un plan d’action. Il est rappelé qu’une cartographie des risques n’est qu’un outil qui doit permettre de concevoir un plan de maîtrise des risques par la mise en place de procédures et le contrôle de leur bonne application. Cet outil doit être régulièrement actualisé et les instances de l’organisme doivent prendre connaissance régulièrement de son contenu ainsi que des progrès déjà réalisés ou à poursuivre.
 
@@ -1353,8 +1343,6 @@ S’agissant du premier volet, elle s’intéresse au respect des procédures d�
 S’agissant du second, elle analyse non seulement le compte d’emplois, mais les autres vecteurs de communication envers le donateur, avec une attention particulière accordée au calcul du ratio de missions sociales. Enfin au titre de la gouvernance des entités contrôlées, elle s’attache à étudier la gestion des risques, ce qui passe par la robustesse et la bonne application des procédures internes en matière de prise de décision, de maniement de fonds, et de contrôle interne. Sur ces différents sujets, ses observations et recommandations successives, au fil des rapports publiés, constituent un corpus de bonnes et de mauvaises pratiques sur lequel les acteurs de la philanthropie peuvent s’appuyer pour garantir la pérennité de la confiance des donateurs.
 
 Les nombreux cas cités de pratiques perfectibles identifiés au fil des contrôles de la Cour ont été collationnés sur une période longue. Ils présentent l’opinion de la Cour sur les cas considérés au moment où ils ont été examinés et sans préjudice des réformes ou actions correctrices qui ont été mises en œuvre, postérieurement aux contrôles en question, par les organismes concernés. Leur cumul ne constitue évidemment pas un diagnostic à portée négative sur le secteur, et ce d’autant plus que les organismes philanthropiques s’inscrivent, depuis la loi de 1991, dans un mouvement continu de professionnalisation de leurs méthodes, de leurs outils et de leurs pratiques
-
-•
 
 <!-- p. 67 -->
 <!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->

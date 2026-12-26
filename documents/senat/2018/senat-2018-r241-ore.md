@@ -3156,8 +3156,6 @@ fonctionnement de la plateforme mise en place dans le cadre de la procédure nat
 
 « II. – Les capacités d’accueil des formations du premier cycle de l’enseignement supérieur des établissements relevant des ministres chargés de l’éducation nationale et de l’enseignement supérieur sont arrêtées chaque année par l’autorité académique après dialogue avec chaque établissement. La modification des capacités d’accueil prend en compte les taux de réussite et d’insertion professionnelle observés pour chacune des formations.
 
-#  
-
 Amdts COM-36, COM-37
 
 « III. – Lorsque l’effectif des candidatures excède les capacités d’accueil d’une formation, les inscriptions sont prononcées par le président ou le directeur de l’établissement dans la limite des capacités d’accueil, au regard de la cohérence entre, d’une part, le projet de formation du candidat, les acquis de sa formation et ses compétences et, d’autre part, les caractéristiques de la formation.

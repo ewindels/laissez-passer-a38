@@ -8359,15 +8359,15 @@ Les crédits alloués à l’accompagnement des victimes par les associations lo
 
 - 26,8 M€ pour :
 
-● pérenniser les actions menées actuellement par les associations, accroître le nombre d’entretiens et de suivis, parfaire la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein de commissariats, de brigades de gendarmerie ou d’hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées ;
+- pérenniser les actions menées actuellement par les associations, accroître le nombre d’entretiens et de suivis, parfaire la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein de commissariats, de brigades de gendarmerie ou d’hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées ;
 
-● suivre spécifiquement les victimes d’actes de terrorisme et d’accidents collectifs, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi des victimes de ce type d’actes et en développant au sein de chaque cour d’appel un dispositif pluridisciplinaire d’aide aux victimes en urgence ;
+- suivre spécifiquement les victimes d’actes de terrorisme et d’accidents collectifs, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi des victimes de ce type d’actes et en développant au sein de chaque cour d’appel un dispositif pluridisciplinaire d’aide aux victimes en urgence ;
 
-● mettre en œuvre certains dispositifs spécifiques aux victimes vulnérables (évaluation des besoins particuliers de protection des victimes (EVVI), accompagnement des victimes bénéficiant des dispositifs téléphone grave danger (TGD) ou bracelet anti-rapprochement (BAR), unités d’accueil pédiatriques enfants en danger (UAPED), etc.) ;
+- mettre en œuvre certains dispositifs spécifiques aux victimes vulnérables (évaluation des besoins particuliers de protection des victimes (EVVI), accompagnement des victimes bénéficiant des dispositifs téléphone grave danger (TGD) ou bracelet anti-rapprochement (BAR), unités d’accueil pédiatriques enfants en danger (UAPED), etc.) ;
 
-● accompagner la mise en œuvre de mesures de justice restaurative ;
+- accompagner la mise en œuvre de mesures de justice restaurative ;
 
-● accompagner des victimes étrangères ou résidant à l’étranger pour des faits commis en France ou bien des victimes françaises pour des faits commis à l’étranger ; cet accompagnement concerne, entre autres victimes, les victimes d’acte de terrorisme.
+- accompagner des victimes étrangères ou résidant à l’étranger pour des faits commis en France ou bien des victimes françaises pour des faits commis à l’étranger ; cet accompagnement concerne, entre autres victimes, les victimes d’acte de terrorisme.
 
 ##### 2 – Interventions en faveur des associations et fédérations intervenant au niveau national – actions de dimension nationale (2,2 M€)
 
@@ -8375,11 +8375,11 @@ Il s’agira :
 
 - de renouveler les conventions d’objectifs conclues par le ministère de la Justice avec les fédérations et les associations nationales :
 
-● qui animent des réseaux locaux d’associations et contribuent ainsi à la diffusion des savoirs, à la professionnalisation et l’harmonisation de la prise en charge des victimes ;
+- qui animent des réseaux locaux d’associations et contribuent ainsi à la diffusion des savoirs, à la professionnalisation et l’harmonisation de la prise en charge des victimes ;
 
-● qui participent à des travaux de réflexion sur la prise en charge des victimes ;
+- qui participent à des travaux de réflexion sur la prise en charge des victimes ;
 
-● qui interviennent dans des domaines particuliers (ex : violence routière, discriminations, racisme et antisémitisme, justice restaurative, terrorisme, accidents collectifs, etc.) ;
+- qui interviennent dans des domaines particuliers (ex : violence routière, discriminations, racisme et antisémitisme, justice restaurative, terrorisme, accidents collectifs, etc.) ;
 
 - de mener des actions de modernisation de la politique d’aide aux victimes,
 

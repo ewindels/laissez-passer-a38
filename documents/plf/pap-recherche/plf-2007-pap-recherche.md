@@ -4156,31 +4156,13 @@ Le dispositif d’aides sociales aux étudiants est destiné à permettre à ceu
 
 - Les bourses d'enseignement supérieur sur critères sociaux, réparties en 6 échelons (de 0 à 5), sont attribuées en fonction des ressources et des charges des parents ou du tuteur légal appréciées par rapport à un barème national.
 
-- Les bourses de mérite : pour renforcer la démocratisation de l'enseignement supérieur, les bourses de mérite ont été mises en place afin de permettre aux étudiants issus de milieux modestes d'accéder dans de bonnes conditions à certaines formations supérieures : école nationale d'administration (ENA), école nationale de la magistrature (ENM),
-
-er
-
-nd
-
-grandes écoles scientifiques, études médicales (1
-
-cycle). Les bénéficiaires doivent être titulaires du baccalauréat mention «très bien» à la session immédiatement antérieure à l’inscription dans l’enseignement supérieur et être éligibles à une bourse sur critères sociaux. Le dispositif de bourses de mérite est conforté pour l’année universitaire 2006-2007. Toutefois, pour donner un nouvel élan à la politique d’égalité des chances, un programme plus ambitieux est étudié pour la rentrée 2007 visant à élargir le champ des formations concernées et à renforcer l’équité du dispositif tout en lui conservant l’objectif de la promotion de l’excellence pour les étudiants de condition modeste.
+- Les bourses de mérite : pour renforcer la démocratisation de l'enseignement supérieur, les bourses de mérite ont été mises en place afin de permettre aux étudiants issus de milieux modestes d'accéder dans de bonnes conditions à certaines formations supérieures : école nationale d'administration (ENA), école nationale de la magistrature (ENM), er nd grandes écoles scientifiques, études médicales (1 cycle). Les bénéficiaires doivent être titulaires du baccalauréat mention «très bien» à la session immédiatement antérieure à l’inscription dans l’enseignement supérieur et être éligibles à une bourse sur critères sociaux. Le dispositif de bourses de mérite est conforté pour l’année universitaire 2006-2007. Toutefois, pour donner un nouvel élan à la politique d’égalité des chances, un programme plus ambitieux est étudié pour la rentrée 2007 visant à élargir le champ des formations concernées et à renforcer l’équité du dispositif tout en lui conservant l’objectif de la promotion de l’excellence pour les étudiants de condition modeste.
 
 et 2
 
 - Les bourses sur critères pédagogiques sont accordées en fonction de critères universitaires et sociaux. On distingue deux catégories de bourses :
 
-- les bourses sur critères universitaires attribuées aux étudiants préparant les diplômes d'études approfondies (DEA),
-
-ème
-
-ème
-
-d'études supérieures spécialisées (DESS) et de master recherche et professionnel (3
-
-semestres) ou l'agrégation, - les bourses de service public attribuées aux étudiants qui suivent certaines préparations à des concours externes de recrutement de la fonction publique et de la magistrature,
-
-et 4
+- les bourses sur critères universitaires attribuées aux étudiants préparant les diplômes d'études approfondies (DEA), ème ème d'études supérieures spécialisées (DESS) et de master recherche et professionnel (3 semestres) ou l'agrégation, - les bourses de service public attribuées aux étudiants qui suivent certaines préparations à des concours externes de recrutement de la fonction publique et de la magistrature, et 4
 
 - Les allocations d'études permettent de répondre à des situations particulières, notamment des situations de rupture familiale, jusque là non prises en compte dans le cadre du dispositif boursier.
 
@@ -10296,9 +10278,7 @@ Les moyens d’intervention et d’études de l’Administration centrale de la 
 
 - les interventions (2,776 M€), soit principalement :
 
-- les soutiens récurrents à des associations participant à la diffusion et à la valorisation de la recherche
-
-(Association Bernard Grégory, Agence nationale de la recherche technique, Bureau national de métrologie, Agence nationale de diffusion de l’information technologique…), Au sein de cette enveloppe, un crédit de 0,400 M€ est affecté en 2007 à la cité nationale de l’histoire de l’immigration (CNHI) ;
+- les soutiens récurrents à des associations participant à la diffusion et à la valorisation de la recherche (Association Bernard Grégory, Agence nationale de la recherche technique, Bureau national de métrologie, Agence nationale de diffusion de l’information technologique…), Au sein de cette enveloppe, un crédit de 0,400 M€ est affecté en 2007 à la cité nationale de l’histoire de l’immigration (CNHI) ;
 
 - le financement de la Mission Parité (0,250 M€) ;
 

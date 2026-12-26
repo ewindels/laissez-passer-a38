@@ -4837,9 +4837,7 @@ Ce montant tient compte :
 
 - des marchés pluriannuels conclus notamment dans les domaines immobiliers, informatiques et logistiques;
 
-- des engagements restant à couvrir principalement liés aux calendriers des projets informatiques (AIFE, Informatique
-
-des services centraux , TRACFIN), et au service commun des laboratoires.
+- des engagements restant à couvrir principalement liés aux calendriers des projets informatiques (AIFE, Informatique des services centraux , TRACFIN), et au service commun des laboratoires.
 
 Les engagements non couverts à fin 2022 relèvent à près de 60 % de dépenses immobilières et logistiques et près de 30 % de dépenses informatiques.
 
@@ -5887,13 +5885,13 @@ Celle-ci vise à :
 
 1/ affirmer son rôle d’administration de référence de la frontière et de la marchandise : la douane a pour objectif d’assurer un continuum de contrôle des marchandises sur l’ensemble de leur circuit logistique, dans un souci constant de sécurisation des flux, d’efficacité du service public et de qualité du service rendu à l’usager. Par ailleurs, elle poursuit l’amélioration de la coordination de son action avec les autres services de l’État et les opérateurs économiques. Cette ambition stratégique se traduit par deux objectifs, structurant le projet de performance 2023 de la DGDDI :
 
-##### – amplifier la lutte contre les trafics et la criminalité organisée et garantir la conformité des marchandises sur l’ensemble de la chaîne logistique ;
+- amplifier la lutte contre les trafics et la criminalité organisée et garantir la conformité des marchandises sur l’ensemble de la chaîne logistique ;
 
-##### – optimiser et moderniser le traitement des flux de marchandises en frontière et consolider l’accompagnement ds entreprises ;
+- optimiser et moderniser le traitement des flux de marchandises en frontière et consolider l’accompagnement ds entreprises ;
 
 2/ offrir à ses agents des conditions de travail optimales, en portant une attention particulière à la gestion des ressources humaines, en construisant de nouveaux outils et en suscitant l’innovation. Cette ambition stratégique est déclinée par un objectif du projet de performance 2023 de la DGDDI :
 
-##### – faire de la douane une administration moderne et innovante.
+- faire de la douane une administration moderne et innovante.
 
 3/ dans le cadre du projet d’unification du recouvrement, poursuivre la sécurisation du transfert de missions fiscales de la DGDDI vers la Direction générale des Finances publiques et la Direction des Affaires maritimes, et veiller à accompagner les agents dont les emplois sont transférés, en leur proposant des missions d’avenir et en mobilisant à leur profit un dispositif indemnitaire ainsi qu’un accompagnement personnalisé et des formations.
 

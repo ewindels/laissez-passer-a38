@@ -6461,25 +6461,25 @@ DÉPENSES DE FONCTIONNEMENT
 
 ###### Pôle Assemblée des Français de l’étranger (AFE) - Indemnités des conseillers et fonctionnement : 2 544 800 €
 
-##### • Remboursement des frais de séjour et de déplacement des conseillers AFE : 296 k€
+- Remboursement des frais de séjour et de déplacement des conseillers AFE : 296 k€
 
 Les conseillers à l’AFE perçoivent un remboursement de leurs frais de séjour et déplacement lors de leur venue aux deux sessions annuelles de l’AFE. Ce remboursement est fixé par le décret n° 2014-144 du 18 février 2014 relatif aux conseils consulaires. La dotation, qui était stable depuis plusieurs années, prend en compte le réajustement des indemnités des conseillers à l’AFE, lié à la hausse des coûts de transport (mise en conformité avec l’arrêté du 26 février 2019 fixant les conditions et les modalités de règlement des frais occasionnés par les déplacements temporaires des personnels civils de l’État, révision des tarifs aériens).
 
-##### • Fonctionnement : 231 k€
+##### Fonctionnement : 231 k€
 
 Comme en 2023, le budget de fonctionnement de l’AFE intègre l’organisation de deux sessions annuelles à Paris pour les 90 conseillers à l’AFE (élus parmi les 442 conseillers des Français de l’étranger). Il couvre aussi l’hébergement du site internet de l’AFE et ses actualisations, le financement d’études sollicitées par les conseillers de l’AFE, et des évènements ponctuels relatifs à la représentation politique des Français de l’étranger. La mise en place de nouveaux outils de communication en 2024 (retransmission des plénières pour toucher un plus large public, refonte du site internet, création d’un site des élus, etc.), l’organisation de formations complémentaires pour les élus et la réalisation d’études nécessite un budget supplémentaire de 51 k€.
 
-##### • Indemnités des conseillers des Français de l’étranger : 2 M€
+##### Indemnités des conseillers des Français de l’étranger : 2 M€
 
 Les conseillers des Français de l’étranger reçoivent deux indemnités semestrielles fixées par décret n° 2014-144 du 18 février 2014 relatif aux conseils consulaires. Les textes prévoient également un remboursement en cas de dépassement des frais de déplacement dans l’exercice du mandat de conseiller consulaire, ainsi qu’une allocation d’assurance annuelle. La revalorisation de ces indemnités, par l’application du point d’indice depuis 2014, induit une hausse de 100 k€.
 
 ###### Pôle Service public consulaire : 7 087 000 €
 
-##### • Fonctionnement courant de la DFAE : 309 k€
+##### Fonctionnement courant de la DFAE : 309 k€
 
 Cette rubrique regroupe les frais de représentation et de mission de la directrice des Français à l’étranger et de l’administration consulaire et de ses collaborateurs, tous services confondus, ainsi que les gratifications versées aux stagiaires accueillis dans les services de la DFAE.
 
-##### • Achats de documents consulaires et acheminement des titres sécurisés : 780 k€
+- Achats de documents consulaires et acheminement des titres sécurisés : 780 k€
 
 Cette rubrique regroupe les achats de documents sécurisés et non sécurisés effectués par le MEAE (560 k€) : laissez-passer consulaires, livrets de famille, passeports d’urgence, feuillets sécurisés d’état civil, etc. La plupart des documents sécurisés font l’objet d’une convention avec l’Imprimerie nationale, renouvelée à l’été 2022, et de marché. C’est le cas pour le feuillet d’état civil : ce marché renouvelé en 2023 avec une hausse tarifaire notamment due au coût de production du papier conduit à une valorisation de +10 k€ en 2024. Le ministère s’attache à mettre en concurrence les autres produits commandés auprès de prestataires distincts.
 
@@ -6488,7 +6488,7 @@ Concernant les titres d’identité et de voyage, hors leur confection, seul le 
 <!-- p. 193 -->
 <!-- entete-page: PLF 2024 Justification au premier euro Français à l'étranger et affaires consulaires Programme n° 151 193 -->
 
-##### • Activité du service central d’état civil (SCEC) : 500 k€
+##### Activité du service central d’état civil (SCEC) : 500 k€
 
 Le SCEC est engagé dans une expérimentation de dématérialisation de l’établissement et de la délivrance des actes d’état civil dont le MEAE est dépositaire (déploiement du registre de l’état civil électronique (RECE) jusqu’en 2024). La dématérialisation de certaines procédures a permis de réduire significativement le courrier papier (-65 % en 5 ans) et réaliser des économies sur l’affranchissement de celui-ci (-40 %).
 
@@ -6500,7 +6500,7 @@ Enfin, le SCEC, qui reçoit 170 000 appels téléphoniques par an, doit désorm
 
 C’est pourquoi la dotation en 2024 est ajustée à +65 k€.
 
-##### • Expertise juridique locale pour mieux lutter contre la fraude à l’état civil : 40 k€
+- Expertise juridique locale pour mieux lutter contre la fraude à l’état civil : 40 k€
 
 La lutte contre la fraude, qui touche l’ensemble des secteurs de l’activité consulaire, demeure l’une des priorités du MEAE, qui a acquis dans ce domaine une expertise reconnue au niveau interministériel.
 
@@ -6510,7 +6510,7 @@ Cette lutte produit des effets non négligeables sur la sécurité de notre pays
 
 Par ailleurs, se poursuit la création de cellules transversales de lutte contre la fraude et la création de pôles dédiés dans les postes les plus exposés (Moroni et Tananarive en 2023).
 
-##### • Adoption internationale (fonctionnement) : 100 k€
+##### Adoption internationale (fonctionnement) : 100 k€
 
 La Mission de l’Adoption internationale (MAI) est, depuis 1998, l’Autorité centrale française pour la mise en œuvre de la convention de La Haye du 29 mai 1993 sur la protection des enfants et la coopération en matière d’adoption internationale (CLH93).
 
@@ -6520,20 +6520,20 @@ Les frais de fonctionnement augmentent de 15 k€. Cette hausse se justifie par
 
 Par ailleurs, à compter de 2024, une partie de ces crédits sera consacrée au versement d’une dotation à l’ONG, Service social international (sise à Genève), dépense inscrite auparavant sur le budget des subventions.
 
-##### • Communication en direction des Français à l’étranger et information sur l’expatriation : 180 k€
+- Communication en direction des Français à l’étranger et information sur l’expatriation : 180 k€
 
 <!-- p. 194 -->
 <!-- entete-page: 194 Français à l'étranger et affaires consulaires Programme n° 151 Justification au premier euro PLF 2024 -->
 
 Ces crédits, maintenus au niveau de 2023, permettront en priorité d’assurer la diffusion d’informations concrètes sur l’action consulaire menée par la DFAE et son réseau à travers le monde : en particulier, l’actualisation et la diffusion de guides et brochures pratiques et l’organisation et la participation à des conférences et salons spécialisés à destination du grand public en vue de la préparation à l’expatriation. Seront également conduites des actions de communication sur les réseaux sociaux (France consulaire), en diffusant par exemple des tutoriels vidéo pour les services en ligne afin d’accompagner au mieux les Français à l’étranger dans leurs démarches dématérialisées. Enfin, des partenariats médias permettront de diffuser plus largement encore des informations consulaires, notamment dans la perspective des élections européennes au printemps 2024.
 
-##### • Agences consulaires : 1,2 M€
+##### Agences consulaires : 1,2 M€
 
 Grâce au réseau des 493 agences consulaires réparties dans 98 pays, les consuls honoraires constituent des relais de proximité extrêmement utiles auprès de nos communautés établies à l’étranger (protection des ressortissants français en difficulté résidents ou de passage, travail de relais administratif des consulats, et possiblement relais d’influence, en fonction de leurs profil et rôle auprès des communautés locales, notamment en matière de coopération éducative ou culturelle, ou dans le cadre d’opérations de promotion économique).
 
 Le budget à hauteur de 1,2 M€ est reconduit à l’identique en 2024, ayant permis une bonne gestion de ce réseau en 2023.
 
-##### • Entretien des cimetières civils français : 120 k€
+##### Entretien des cimetières civils français : 120 k€
 
 Le MEAE et le ministère des Armées partagent conjointement la gestion des cimetières français à l’étranger : les cimetières et sépultures militaires sont gérés quasi exclusivement sur les crédits de la Direction des patrimoines, de la mémoire et des archives (DPMA) du ministère des Armées, tandis que les cimetières civils relèvent du MEAE.
 
@@ -6558,7 +6558,7 @@ Afin de mener à bien cette extension, le dispositif Service France consulaire s
 <!-- p. 195 -->
 <!-- entete-page: PLF 2024 Justification au premier euro Français à l'étranger et affaires consulaires Programme n° 151 195 -->
 
-##### • Autres dépenses : 58 k€
+##### Autres dépenses : 58 k€
 
 Cette dotation est utilisée à la fois en administration centrale et à l’étranger. Ces dépenses correspondent principalement à des études et provisions pour litiges. Une hausse sensible des règlements de litiges avec incidence financière conduit à une réévaluation de la dotation en 2024 à hauteur de 58 k€ (+6 k€).
 
@@ -6568,7 +6568,7 @@ S’inscrivant dans l’amélioration continue des services rendus par l’admin
 
 Parmi les projets de modernisation, trois s’inscrivent dans le cadre de la réforme prioritaire « Améliorer et moderniser le service public des Français à l’étranger » : le vote par internet, le registre de l’état civil électronique et le Service France Consulaire (activité suivie au sein du pôle « Service public consulaire »). Les dépenses prévues pour 2024 se répartiront de la façon suivante :
 
-##### • Modernisation, développement et maintenance des outils de l’administration : 2,86 M€
+- Modernisation, développement et maintenance des outils de l’administration : 2,86 M€
 
 Les projets qui concentreront l’attention de la DFAE sont la consolidation des travaux effectués sur nos systèmes d’information relatifs à la gestion des élections suite à la mise en place du Répertoire Électoral Unique (REU) et aux nouvelles dispositions légales liées notamment à la gestion des procurations de vote et à la protection des données personnelles.
 
@@ -6582,7 +6582,7 @@ Le développement de l’infocentre OSCAR, outil de pilotage de l’activité co
 
 Enfin des travaux de maintenance, de sécurisation, de mise en conformité à l’égard des nouvelles directives du Service d’information du Gouvernement (SIG) devront également être poursuivis en 2024.
 
-##### • Dématérialisation de l’état civil : 900 k€
+##### Dématérialisation de l’état civil : 900 k€
 
 Depuis 2019, le MEAE travaille à la mise en place du registre de l’état civil électronique (RECE), projet d’expérimentation de dématérialisation complète de l’état civil des Français nés à l’étranger ou ayant eu un événement d’état civil à l’étranger, et de modernisation de l’ensemble de la gestion de l’état civil.
 
@@ -6609,13 +6609,13 @@ La réalisation du projet est planifiée en trois grandes étapes :
 
 Le budget en hausse en 2024 (+100 k€) permettra de sécuriser la finalisation du projet et de l’expérimentation.
 
-##### • Vote par internet : 750 k€
+##### Vote par internet : 750 k€
 
 Conformément à l’engagement présidentiel, le vote par internet était l’une des modalités de vote mise en place dans le cadre des élections législatives de juin 2022, largement plébiscitée par les Français de l’étranger et également proposée lors de législatives partielles d’avril 2023.
 
 L’année 2024 sera marquée par le lancement d’un nouveau marché de vote par internet pour les élections après 2024 (consulaires de 2026 et législatives de 2027). L’attribution du marché, prévue pour mai 2024, entraînera la réalisation des 1ers engagements et dépenses relatifs au cadrage, aux développements et 1res phases de tests de la future solution ainsi que certains audits : ce nouveau marché implique une augmentation de 435 k€ sur l’enveloppe allouée.
 
-##### • Autres projets informatiques : 10 k€
+##### Autres projets informatiques : 10 k€
 
 Cette dotation permettra de financer diverses licences informatiques.
 
@@ -6645,13 +6645,13 @@ DÉPENSES D’INTERVENTION
 <!-- p. 197 -->
 <!-- entete-page: PLF 2024 Justification au premier euro Français à l'étranger et affaires consulaires Programme n° 151 197 -->
 
-##### • Adoption internationale - subventions : 300 k€
+##### Adoption internationale - subventions : 300 k€
 
 Ces crédits ont vocation à soutenir les projets d’associations de personnes adoptées qui interviennent dans le domaine de la recherche des origines. En particulier, le projet Racine mis en œuvre par la branche française du Service social international (SSI-France) visant à accompagner les personnes adoptées dans la quête de leurs origines dans quatre pays aux conditions réputées difficiles (Sri Lanka, Éthiopie, Madagascar, Haïti) a vocation à être maintenu et développé. De nouvelles associations d’adoptées solliciteront également des subventions en 2024. Les crédits de subvention ont par ailleurs pour objectif de soutenir et professionnaliser les organismes autorisés pour l’adoption (OAA) dont la MAI assure la tutelle et le pilotage, ainsi que la Fédération française des OAA (FFOAA) et l’association Enfance et Famille d’adoption (EFA), qui effectuent des activités de formation au bénéfice des candidats à l’adoption et des personnels des OAA.
 
 La priorité en 2024 portera sur les projets de recherche des origines. La mission d’inspection interministérielle sur les pratiques illicites dans l’adoption internationale, dont les conclusions seront remises avant la fin de l’année 2023, pourra proposer de nouvelles actions dans ce domaine.
 
-##### • Adoption internationale - projets de coopération : 220 k€
+##### Adoption internationale - projets de coopération : 220 k€
 
 L’article R148-8 du Code de l’action sociale et des familles prévoit que l’Autorité centrale française conduise des missions de coopération internationale, bilatérale ou multilatérale, en matière d’adoption ou de protection de l’enfance. Les crédits de coopération dont dispose la MAI sont, d’une part, destinés à consolider les échanges entre autorités centrales prescrits par l’article 7 de la Convention de La Haye et, d’autre part, dédiés à la promotion des principes éthiques fondamentaux de la Convention.
 
@@ -6663,7 +6663,7 @@ Les projets sont :
 
 La baisse de la dotation (-30 k€) provient du transfert de la subvention au Service social international (SSI) sur le budget de fonctionnement. En 2024, les projets proposés par les services de coopération des ambassades dans le domaine de la recherche des origines seront également privilégiés, sur la base de projets de coopération novateurs engagés en 2023 (Éthiopie, Guatemala).
 
-##### • Aides sociales : 16,2 M €
+##### Aides sociales : 16,2 M €
 
 Ces crédits sont destinés à octroyer des aides sociales à nos compatriotes à l’étranger démunis après l’avis des conseils consulaires pour la protection et l’action sociale (CCPAS). Cette enveloppe permet de :
 
@@ -6682,7 +6682,7 @@ Au regard de l’évolution de la crise sanitaire, le budget dédié aux aides s
 
 Au regard des besoins exprimés, notamment dans le cadre de la commission permanente pour la protection sociale des Français de l’étranger de mars 2023, les crédits 2024 sont maintenus afin de continuer à protéger nos compatriotes en difficulté. Il est en effet nécessaire de maintenir autant que possible les taux de base, c’est-à-dire le montant minimal établi pour vivre décemment selon les pays, tels que revalorisés pendant la crise épidémique et désormais économique, et que l’effet de change inversé tend à amenuiser.
 
-##### • Organismes locaux d’entraide et de solidarité (OLES) : 1,4 M€
+- Organismes locaux d’entraide et de solidarité (OLES) : 1,4 M€
 
 Les OLES, associations locales œuvrant au soutien des Français installés à l’étranger, sont des relais et partenaires essentiels de l’action de l’État en faveur de nos compatriotes les plus démunis à l’étranger. Le plus souvent dirigés par des bénévoles, ils jouent un rôle complémentaire par rapport à l’action de nos consulats en répondant à des situations qui, par leur urgence ou leur nature, ne peuvent trouver de solution dans le cadre des aides sociales directes.
 
@@ -6690,7 +6690,7 @@ La dotation maintenue à 1,4 M€ permet de garantir le versement de subvention
 
 Il est souhaitable de consolider les OLES, constamment mobilisés pour venir en aide à nos compatriotes fragilisés par la crise, en maintenant le soutien financier qui leur est apporté.
 
-##### • Caisse des Français de l’Étranger : 380 k€
+##### Caisse des Français de l’Étranger : 380 k€
 
 Régie par le code de la sécurité sociale, la Caisse des Français de l’étranger (CFE) est une caisse de sécurité sociale qui, à l’instar des caisses primaires d’assurance maladie métropolitaines, est un organisme de droit privé assurant une mission de service public. La loi de modernisation sociale du 17 janvier 2002 a institué un dispositif d’aide à l’accès à la CFE en créant une « troisième catégorie » pour nos compatriotes résidant à l’étranger (hors espace économique européen) dont les ressources sont inférieures à la moitié du plafond fixé par la sécurité sociale.
 
@@ -6700,13 +6700,13 @@ La CFE a réformé sa tarification en 2019 (basée sur l’âge et non plus sur 
 
 Le montant de la contribution de l’aide versée est reconduit en 2024 à hauteur de 380 k€.
 
-##### • Organismes d’aide en France : 10 k€
+##### Organismes d’aide en France : 10 k€
 
 Les organismes d’aide subventionnés sont des associations œuvrant en France, dont les actions participent à l’assistance aux Français de l’étranger, en complément de celles que le MEAE met directement en œuvre, en matière de rapatriement notamment.
 
 La dotation 2024, stable par rapport à 2023, permet de soutenir des associations œuvrant directement en faveur de nos ressortissants à l’étranger, comme France horizon (anciennement CEFR : comité d’entraide aux Français rapatriés), partenaire historique et principal du MEAE pour l’accueil de Français rapatriés aux frais de l’État ou à leurs frais, soit en raison de situations de crise, soit pour indigence.
 
-##### • Rapatriements et hospitalisation d’urgence : 1,3 M€
+##### Rapatriements et hospitalisation d’urgence : 1,3 M€
 
 La crise sanitaire et économique mondiale liée à la pandémie de Covid-19 a durablement fragilisé la situation socio-économique des Français à l’étranger. L’enveloppe 2024 permettra de faire face à l’augmentation de la demande d’assistance dans des cas d’extrême d’indigence et d’urgence sanitaire ainsi que du coût moyen d’un rapatriement, dans un contexte où le coût du carburant est de plus en plus élevé.
 
@@ -6725,11 +6725,11 @@ Dans ce contexte, le MEAE doit, comme par le passé, rester vigilant, notamment 
 
 Depuis le 1er janvier 2022, le MEAE est par ailleurs chargé de l’intégralité du suivi des évacuations sanitaires depuis le Vanuatu vers Nouvelle Calédonie au titre d’une convention signée en 1982, qui était auparavant géré par le ministère des Solidarités et de la Santé s’agissant des hospitalisations sur place. L’enveloppe de 500 k€, correspondant au montant du transfert en base opéré du programme 183 vers le programme 151 en 2022 a été reconduite.
 
-##### • Centres médico-sociaux : 250 k€
+##### Centres médico-sociaux : 250 k€
 
 La dotation de 250 k€, reconduite en 2024, permettra le versement de subventions aux centres médico-sociaux situés en Afrique, dans l’Océan Indien et à Pékin, dans des pays défavorisés sur le plan des structures sanitaires. L’objectif de ces centres est de renforcer la sécurité sanitaire de nos compatriotes résidant dans des pays où les structures locales ne permettent pas d’assurer les soins de la vie quotidienne et/ou la préparation d’évacuations sanitaires dans des conditions satisfaisantes. La crise du coronavirus a mis en lumière le rôle prépondérant de ces structures qui ont continué à être fortement sollicitées en 2023.
 
-##### • Soutien au tissu associatif des Français de l’étranger (STAFE) : 2 M€
+- Soutien au tissu associatif des Français de l’étranger (STAFE) : 2 M€
 
 Mis en place en 2018, ce dispositif repose sur l’attribution de subventions à des projets de nature éducative, caritative, culturelle ou d’insertion socio-économique et qui contribuent au soutien des Français à l’étranger. Ces projets bénéficient impérativement, en tout ou partie, à des usagers français, dans le but précité de les aider au plan éducatif, caritatif, culturel ou économique.
 
@@ -6790,19 +6790,19 @@ Une troisième enveloppe est créée en 2024 correspondant à l’instauration d
 
 ##### DÉPENSES D’INTERVENTION
 
-##### • Bourses scolaires : 118 M€
+##### Bourses scolaires : 118 M€
 
 En 2024, un rebasage de l’enveloppe des bourses scolaires par une hausse significative de 13,6 M€ permettra de porter le montant des crédits à 118 M€ pour répondre à la hausse des droits de scolarité et des bourses parascolaires dans une situation économique dégradée et un contexte inflationniste.
 
 Durant l’année scolaire 2022 (rythme nord 2022/2023 et rythme sud 2022), 24 810 élèves français ont bénéficié d’une bourse scolaire (soit près de 22 % des élèves français scolarisés dans le réseau).
 
-##### • Aide à la scolarisation des élèves en situation de handicap : 1,5 M€
+- Aide à la scolarisation des élèves en situation de handicap : 1,5 M€
 
 Depuis sa création en 2018, l’enveloppe allouée aux élèves à besoins éducatifs particuliers permet de venir en aide aux boursiers de l’AEFE qui, du fait de leur handicap, ont besoin d’un ASESH (accompagnant(e) à la scolarité d’un élève en situation de handicap) pour suivre leur scolarité dans de bonnes conditions.
 
 Dans un souci de promotion de l’éducation inclusive, ce budget est valorisé à hauteur de 1,5 M€ en 2024 (+200 k€) afin de permettre la prise en charge de tous les élèves concernés de nationalité française, scolarisés dans un établissement du réseau de l’AEFE, sans conditions de ressources (400 élèves éligibles).
 
-##### • Pass Éducation langue française : 1 M€
+##### Pass Éducation langue française : 1 M€
 
 <!-- p. 201 -->
 <!-- entete-page: PLF 2024 Justification au premier euro Français à l'étranger et affaires consulaires Programme n° 151 201 -->
@@ -6846,7 +6846,7 @@ Depuis 2022, elle comprend aussi la gestion des « Frais de justice de contenti
 | Total | 66 860 913 | 66 860 913 |
 <!-- /tableau -->
 
-##### • Fonds de concours :
+- Fonds de concours :
 
 Il s’agit de la réception des subventions du fonds « Instrument de gestion frontières et visas » (IGFV) de l’Union européenne, sous forme de remboursements rétroactifs partiels des dépenses engagées dans le cadre de la mise en œuvre de projets conventionnés.
 
@@ -6865,7 +6865,7 @@ En 2024, le fonds IGFV interviendra ainsi en cofinancement à 75 % (hors titre 
 
 Le montant total des dépenses hors titre 2 prévues dans ce cadre s’élève à 419 k€ dont : 114 k€ pour les activités de la cellule fraude, 175 k€ pour la rénovation des services des visas et 130 k€ pour le fonctionnement des services (formation et audits).
 
-##### • Frais de contentieux de refus de visa : 2,6 M€
+##### Frais de contentieux de refus de visa : 2,6 M€
 
 Depuis 2022, le programme 151 est chargé de la gestion des frais de justice induits par les contentieux suite à refus de visas.
 

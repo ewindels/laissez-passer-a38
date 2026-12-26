@@ -2318,9 +2318,7 @@ INDICATEURS IMMOBILIERS
 
 - Repère 10 : Les coûts de l’entretien lourd concernent les dépenses immobilières relevant du propriétaire.
 
-- Repère 11 : Le ratio en autorisations d’engagement n’est pas significatif dans la mesure où il s’agit d’engagements
-
-pluriannuels.
+- Repère 11 : Le ratio en autorisations d’engagement n’est pas significatif dans la mesure où il s’agit d’engagements pluriannuels.
 
 - Repère 12 : Le coût des travaux structurants concerne les dépenses des opérations de constructions neuves et de restructuration / extension lourde, y compris les travaux liés au Grenelle de l’environnement et à la réforme de la carte judiciaire. La suppression, dans le cadre de la réforme de la carte judiciaire, de juridictions de première instance (TI, TC, CPH) a continué à produire ses effets, qui se traduisent par une baisse des surfaces (-15 455 m², soit -0,6% de la surface SHON déclarée dans le RAP 2010, et -12 364 m², soit -0,6% de la surface SUB domaniale du parc déclarée dans le RAP 2010).
 
@@ -4383,9 +4381,7 @@ Action n°04 (9,88 %)
 
 Le service public pénitentiaire participe à l’exécution des décisions et sentences pénales et au maintien de la sécurité publique. Il est organisé de façon à assurer la garde des personnes qui lui sont confiées par l’autorité judiciaire, à favoriser leur réinsertion sociale et à prévenir la récidive, au moyen de programmes adaptés en établissements pénitentiaires et en milieu ouvert. Les mesures prononcées à l’égard des personnes placées sous main de justice interviennent avant ou après jugement et sont exécutées soit en milieu fermé, dans les établissements pénitentiaires, soit en milieu ouvert, avec ou sans emprisonnement préalable, sous l’autorité des services pénitentiaires d’insertion et de probation (SPIP) et dans le cadre du mandat judiciaire. Le directeur de l’administration pénitentiaire, responsable du programme, a autorité sur neuf directions interrégionales couvrant l’ensemble du territoire métropolitain et une mission des services pénitentiaires de l’Outre-mer. Chaque direction interrégionale regroupe de deux à trois régions administratives. Le directeur interrégional a en charge la politique pénitentiaire ; dans ce cadre, il anime, contrôle et coordonne l’activité de 15 à 25 établissements pénitentiaires auxquels s’ajoute un service pénitentiaire d’insertion et de probation par département. Les détenus sont répartis, en fonction de leur profil pénal et de leur origine géographique, dans les 190 établissements pénitentiaires fonctionnant au 31 décembre 2011 :
 
-- les maisons d’arrêt (MA) reçoivent les prévenus et les condamnés dont le reliquat de peine est inférieur à un an
-
-(99 maisons d’arrêt et 42 quartiers MA) ;
+- les maisons d’arrêt (MA) reçoivent les prévenus et les condamnés dont le reliquat de peine est inférieur à un an (99 maisons d’arrêt et 42 quartiers MA) ;
 
 - les centres de détention (CD) accueillent les condamnés présentant les perspectives de réinsertion les plus favorables (25 centres de détention et 38 quartiers CD) ;
 
@@ -5025,13 +5021,9 @@ Pensions pour une enveloppe de crédits d’un montant de 6,2 M€ prévue en LF
 
 - le rebasage du report de charges 2010 sur 2011 qui comprend le versement de primes spécifiques d’installation, le paiement de capitaux décès et des remboursements de frais d’accidents de service et de travail (+1 M€). Le montant de la ligne « Autres » de 15,7 M€ hors CAS Pensions s’explique essentiellement par les facteurs suivants :
 
-- le coût du rachat des jours de congé non pris prévu par le décret n°2002-634 du 29 avril 2002 modifié précité
+- le coût du rachat des jours de congé non pris prévu par le décret n°2002-634 du 29 avril 2002 modifié précité (+1,1 M€) ;
 
-(+1,1 M€) ;
-
-- le coût des mesures d’accompagnement des restructurations prévues par le décret n° 2008-366 du 17 avril 2008
-
-(+3,3 M€) ;
+- le coût des mesures d’accompagnement des restructurations prévues par le décret n° 2008-366 du 17 avril 2008 (+3,3 M€) ;
 
 - le coût de l’effet extension en année pleine de l’application du protocole d’accord du 11 mai 2009 maintenant le paiement de la prime de sujétions spéciales (PSS) pendant les congés maladie (+2,4M€) ;
 
@@ -9232,9 +9224,7 @@ La dotation LFI initiale pour l’action 03 « aide aux victimes » s’élève 
 
 - 7 806 000 € en AE et 8 165 000 € en CP pour les associations locales d’aide aux victimes ;
 
-- 1 691 000 € en AE et en CP pour le financement des associations nationales et des fédérations du secteur pénal
-
-(1 605 500 € en AE et en CP) et du fonds de réserve « accidents collectifs et procès exceptionnels » (85 500 € en AE et en CP) ;
+- 1 691 000 € en AE et en CP pour le financement des associations nationales et des fédérations du secteur pénal (1 605 500 € en AE et en CP) et du fonds de réserve « accidents collectifs et procès exceptionnels » (85 500 € en AE et en CP) ;
 
 - 455 500 € en AE et 96 500 € en CP mis en réserve pour aléas de gestion pour le financement complémentaire de ces associations. La réserve de précaution a été levée en novembre 2011 et est venue abonder l’action 01 « aide juridictionnelle ». Après les transferts de crédits de l’action 02, la dotation de cette action a été portée à 10 052 498 € en AE et à 10 337 519 € en CP.
 
@@ -11036,9 +11026,7 @@ Fondation d'Aguesseau : 9 580 000 € de subvention ont été alloués à la fon
 
 - des subventions de fonctionnement et, dans une moindre mesure, d'équipement destinées aux seuls restaurants administratifs, inter-administratifs et inter-entreprises et visant globalement à permettre la diminution des tarifs des repas pris par les personnels ainsi que leur lissage sur l'ensemble du territoire. Référencement (protection sociale complémentaire) : 3 181 822 € ont été versés au titre de la participation de l'employeur à la protection sociale complémentaire santé et prévoyance de ses personnels de droit public dans le cadre de la convention pluriannuelle de référencement entrée en vigueur le 1er avril 2009 entre le ministère et la Mutuelle du Ministère de la justice (MMJ). Cette convention, conclue pour une durée maximale de huit ans, a été établie à l'issue de la procédure de mise en concurrence pour la désignation d'un organisme de référence en matière de protection sociale complémentaire qui a été organisée en application du décret n° 2007-1373 du 19 septembre 2007 relatif à la participation de l'État et de ses établissements publics au financement de la protection sociale complémentaire de leurs personnels. Suivi du référencement : 16 744 € ont été versés au cabinet d'actuariat chargé du suivi, a priori sur toute sa durée, de la convention passée avec la MMJ. Logements (hors Fondation d’Aguesseau) : 1 216 500 € ont été utilisés pour :
 
-- la réservation de 9 logements dans le cadre de l'ouverture du centre pénitentiaire de Réau, d'une part
-
-(5 logements à Savigny-le-Temple et 4 logements à Melun) et d'une première tranche de 10 logements au sein même ou aux abords de la Z.A.C. de Clichy-Batignolles (960 000 €) ;
+- la réservation de 9 logements dans le cadre de l'ouverture du centre pénitentiaire de Réau, d'une part (5 logements à Savigny-le-Temple et 4 logements à Melun) et d'une première tranche de 10 logements au sein même ou aux abords de la Z.A.C. de Clichy-Batignolles (960 000 €) ;
 
 - le paiement d'entrées dans les lieux correspondant à des réservations faites les années antérieures (256 500 €). Associations : 984 100 € de subventions ont été versés au bénéfice à la fois de plus de 250 associations régionales et locales socioculturelles (889 100 €) et au Conseil national des œuvres sociales, sportives et culturelles de l’administration pénitentiaire ou CNOSAP (95 000 € pour l’organisation d’activités sportives et, de manière accessoire, pour le fonctionnement du siège). Médecine de prévention : 826 695 € ont été dépensés pour :
 

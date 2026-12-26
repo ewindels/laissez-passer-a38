@@ -3657,9 +3657,7 @@ Ces engagements se traduisent par 8 priorités pour le CNFPT pour la période 20
 
 - Former à l’innovation publique locale comme
 
-- Améliorer le niveau d’accueil des stagiaires
-
-démarche de recherche de réponses adaptées aux mutations
+- Améliorer le niveau d’accueil des stagiaires démarche de recherche de réponses adaptées aux mutations
 
 ##### L'organisation de la formation dispensée par le CNFPT
 

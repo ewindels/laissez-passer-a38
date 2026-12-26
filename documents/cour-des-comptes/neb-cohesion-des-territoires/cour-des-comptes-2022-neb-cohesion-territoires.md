@@ -762,9 +762,7 @@ Source : Cour des comptes, d’après données des ministères gestionnaires
 
 Le programme 112 a reçu des transferts du programme 364 – Cohésion à hauteur de 104,1 M€ en AE et 76,1 M€ en CP, qui ont financé :
 
-- les contrats de plan État -Région (CPER) et contrats de plan interrégionaux État-Région
-
-(CPIER), pour 77,6 M€ en AE et 52,6 M€ en CP, ces crédits venant, comme en 2021, se substituer aux crédits de droit commun ;
+- les contrats de plan État -Région (CPER) et contrats de plan interrégionaux État-Région (CPIER), pour 77,6 M€ en AE et 52,6 M€ en CP, ces crédits venant, comme en 2021, se substituer aux crédits de droit commun ;
 
 - le dispositif des fabriques de territoire, à hauteur de 16,5 M€ en AE et en CP - l’agenda rural, pour 10 M€ en AE et 7 M€ en CP.
 
@@ -3089,13 +3087,7 @@ ANNEXES
 
 2021 - L'application de l'article 55 de la loi à la solidarité et au renouvellement urbain (SRU).
 
-- Premiers enseignements tirés de la conception et de la mise en œuvre de la réduction de
-
-loyer de solidarité - L'hébergement et le logement des personnes sans domicile pendant la crise sanitaire du
-
-printemps 2020 - La lutte contre l'habitat indigne - Action logement, un premier bilan de la réforme - Premiers enseignements du déploiement du dispositif « MaPrimeRénov’ » - Restaurer la cohérence de la politique du logement en l'adaptant aux nouveaux défis - Le plan de lutte contre la prolifération des algues vertes (PLAV) (évaluation de politique
-
-publique)
+- Premiers enseignements tirés de la conception et de la mise en œuvre de la réduction de loyer de solidarité - L'hébergement et le logement des personnes sans domicile pendant la crise sanitaire du printemps 2020 - La lutte contre l'habitat indigne - Action logement, un premier bilan de la réforme - Premiers enseignements du déploiement du dispositif « MaPrimeRénov’ » - Restaurer la cohérence de la politique du logement en l'adaptant aux nouveaux défis - Le plan de lutte contre la prolifération des algues vertes (PLAV) (évaluation de politique publique)
 
 2020 - L’évaluation de l'attractivité des quartiers prioritaires. Une dimension majeure de la
 

@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -2619,13 +2625,13 @@ En 2015, la consommation énergétique globale des logements et la consommation 
 
 Plusieurs évolutions réglementaires et incitatives peuvent expliquer cette baisse :
 
-– l’entrée en vigueur de la RT 2012, quel que soit le type de bâtiment neuf, au 1 er janvier 2013 ;
+- l’entrée en vigueur de la RT 2012, quel que soit le type de bâtiment neuf, au 1 er janvier 2013 ;
 
-– la mise en place du plan de rénovation énergétique de l’habitat (PREH) pour inciter à la rénovation énergétique des logements en septembre 2013 ainsi que l’ensemble des nouvelles mesures sur le bâtiment dans le cadre de la loi pour la transition énergétique relative à la croissance verte ;
+- la mise en place du plan de rénovation énergétique de l’habitat (PREH) pour inciter à la rénovation énergétique des logements en septembre 2013 ainsi que l’ensemble des nouvelles mesures sur le bâtiment dans le cadre de la loi pour la transition énergétique relative à la croissance verte ;
 
-– la mise en place de dispositifs incitatifs encourageant les ménages à enclencher des travaux de rénovation énergétique qui visent à accélérer et amplifier les travaux de rénovation énergétique des bâtiments afin de réduire la consommation et les factures énergétiques des ménages et créer des emplois ;
+- la mise en place de dispositifs incitatifs encourageant les ménages à enclencher des travaux de rénovation énergétique qui visent à accélérer et amplifier les travaux de rénovation énergétique des bâtiments afin de réduire la consommation et les factures énergétiques des ménages et créer des emplois ;
 
-– des campagnes de communication et de sensibilisation des ménages aux économies d’énergie ont également été menées courant 2013, 2014, et 2015. Elle se sont poursuivies en 2016.
+- des campagnes de communication et de sensibilisation des ménages aux économies d’énergie ont également été menées courant 2013, 2014, et 2015. Elle se sont poursuivies en 2016.
 
 À noter enfin que l’objectif de rénovation de 500 000 logements par an d’ici à 2017 énoncés par le Président de la République et inscrit dans la loi relative à la transition énergétique pour la croissance verte, s’accompagne notamment d’objectifs de diminution de la consommation d’énergie et de maîtrise des charges pesant sur les ménages.
 

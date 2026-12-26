@@ -81,8 +81,6 @@ Bilan Plan Initiative Copropriétés depuis 2018
 
 #### En 2025, 18 338 logements rénovés
 
-#### 
-
 <!-- tableau id=p002-t526 pages=2 -->
 Depuis 2020, 88 623 logements rénovés et sortis de l’indignité.
 
@@ -380,29 +378,17 @@ TRANSITION DÉMOGRAPHIQUE
 
 ### L’ENJEU
 
-→ Redynamiser
+- Redynamiser
 
-→  Sortir des énergies
+- Sortir des énergies
 
-→ Favoriser
+- Favoriser les centres-villes fossiles le maintien à domicile
 
-les centres-villes
+- Favoriser
 
-fossiles
+- Réduire la sobriété foncière les consommations énergétiques
 
-le maintien à domicile
-
-→ Favoriser
-
-→ Réduire
-
-la sobriété foncière
-
-les consommations énergétiques
-
-→  Faire de
-
-la prévention
+- Faire de la prévention
 
 ### L’ANAH AGIT
 

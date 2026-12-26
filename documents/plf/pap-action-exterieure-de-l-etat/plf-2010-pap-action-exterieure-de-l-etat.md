@@ -762,9 +762,7 @@ Finalité : développer une relation équilibrée et forte de l’Union europée
 
 Finalité :
 
-- contribuer à la sécurité internationale, notamment en luttant contre le terrorisme, les armes de destruction massive
-
-(ADM) et les armes légères et de petit calibre (ALPC).
+- contribuer à la sécurité internationale, notamment en luttant contre le terrorisme, les armes de destruction massive (ADM) et les armes légères et de petit calibre (ALPC).
 
 - œuvrer en faveur d’un renforcement des organes et des institutions de la PESD pour leur donner plus de cohérence, de visibilité et d’efficacité, en particulier au plan opérationnel, le rôle de la France étant décisif dans la construction de l’Europe de la défense.
 
@@ -6257,7 +6255,7 @@ DÉPENSES D’INTERVENTION
 | Transferts aux ménages | 106 200 000 | 106 200 000 |
 <!-- /tableau -->
 
-### • Bourses et prises en charge (PEC) de la scolarité des enfants français à l’étranger : 106 200 000 €
+- Bourses et prises en charge (PEC) de la scolarité des enfants français à l’étranger : 106 200 000 €
 
 La Direction des Français à l’étranger et de l’administration consulaire (DFAE – sous-direction de l’expatriation, de la scolarisation et de l’action sociale) a, depuis 2007, reçu la responsabilité de gérer l’enveloppe destinée à financer l’aide à la scolarité octroyée aux élèves français scolarisés à l’étranger dans le réseau de l’Agence pour l’enseignement français à l’étranger (AEFE). Le réseau de l’AEFE assure la scolarisation d’environ 101 817 élèves français dans le monde, dont 82 426 dans les établissements en gestion directe et conventionnés. Ces derniers représentent 24,6% des 335 417 enfants en âge de scolarisation (3-18 ans) inscrits au registre des Français à l’étranger. Pour l’année scolaire 2008/2009, 19 853 d’entre eux ont accès à cet enseignement français en bénéficiant d’une bourse scolaire (soit 24%). Le coût moyen 2008/2009 d’une bourse est de 2 737€ annuels pour le rythme hémisphère nord (85% des élèves) et 4 060€ pour le rythme sud. Par ailleurs, le Président de la République a lancé en 2007 une réforme importante visant à améliorer la prise en charge (PEC) par la collectivité nationale des frais de scolarité des élèves français fréquentant le second cycle du secondaire des établissements du réseau de l’AEFE. Le nombre de bénéficiaires au titre des deux dispositifs (prise en charge - PEC - et bourses scolaires) est de 26 432 pour l’année scolaire 2009/2010 (donnée à l’issue de la 1ère commission nationale des bourses tenue en juin 2009). Selon les estimations, ce chiffre devrait être, à l’issue de la 2ème commission de décembre 2009, porté à 29 500 : 20 000 en ce qui concerne le nombre des bourses ordinaires, et 9 500 en ce qui concerne les bénéficiaires de la PEC. En année budgétaire 2009, sur la base de la 1ère commission nationale des bourses de juin 2009, le coût de ces deux mesures se décompose de la manière suivante : Bourses ordinaires (BO) : 58,83 M€, soit :
 

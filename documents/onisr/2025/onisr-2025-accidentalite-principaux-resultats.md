@@ -148,7 +148,7 @@ Visuels titres chapitres : CEREMA et ONISR
 
 #### + 6 tués de 35-44 ans – 4 tués à pied
 
-#### – 1 tué
+#### 1 tué
 
 #### + 5 tués
 

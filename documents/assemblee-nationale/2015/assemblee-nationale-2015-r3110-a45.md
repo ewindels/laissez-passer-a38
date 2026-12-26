@@ -113,8 +113,6 @@ porteure G
 
 Député
 
-——
-
 # A
 
 # NNEXE N
@@ -205,7 +203,7 @@ ____
 
 <!-- p. 5 -->
 
-—  5  —
+- 5 —
 
 L’article 49 de la loi organique du 1er août 2001 relative aux lois de finances (LOLF) fixe au 10 octobre la date limite pour le retour des réponses aux questionnaires budgétaires. Au 10 octobre 2015, 52 % des réponses étaient parvenues au Rapporteur spécial, à comparer à 74 % l’an dernier et 86 % il y a deux ans. Le défaut de réponse affectait particulièrement le domaine de l’allocation aux adultes handicapés qui représente à elle seule près de 47 % des dotations de la mission.
 

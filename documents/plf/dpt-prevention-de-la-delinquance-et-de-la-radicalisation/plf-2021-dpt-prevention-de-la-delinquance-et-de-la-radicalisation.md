@@ -173,7 +173,7 @@ Elle comporte 40 mesures, mais propose des actions au choix des territoires dans
 
 - aller vers les personnes vulnérables pour mieux les protéger : la protection, le plus en amont possible, des personnes vulnérables, les personnes âgées, les personnes en situation de handicap, les femmes victimes de violences, les mineurs. Leur accompagnement sera en particulier renforcé par le déploiement des postes d’intervenants sociaux en commissariat et en gendarmerie ;
 
-## • la population, nouvel acteur de la prévention de la délinquance : une implication plus forte de la population et de la société civile dans la prévention de la délinquance et la production de tranquillité publique ;
+- la population, nouvel acteur de la prévention de la délinquance : une implication plus forte de la population et de la société civile dans la prévention de la délinquance et la production de tranquillité publique ;
 
 - le territoire, vers une nouvelle gouvernance, rénovée et efficace : une gouvernance adaptée à chaque territoire avec une coordination entre les différents acteurs (préfets, autorité judiciaire, maires et présidents d’intercommunalités), accompagnée d’un soutien financier rationalisé et de nouveaux outils d’évaluation.
 
@@ -198,11 +198,11 @@ Concernant la prévention de la radicalisation, les crédits ont été fixés en
 
 ## Un budget de 65,4 M€ en AE et 65,2 M€ en CP est prévu pour le FIPD au PLF 2021, avec la ventilation suivante:
 
-## • prévention de la délinquance : 28,9 M€ en AE et 28,7 M€ en CP ;
+- prévention de la délinquance : 28,9 M€ en AE et 28,7 M€ en CP ;
 
-## • prévention de la radicalisation : 15,8 M€ en AE et CP ;
+- prévention de la radicalisation : 15,8 M€ en AE et CP ;
 
-## • actions de sécurisation : 20,7 M€ en AE et CP.
+- actions de sécurisation : 20,7 M€ en AE et CP.
 
 ## PRÉSENTATION ET ÉVALUATION DES CRÉDITS CONCOURANT A LA POLITIQUE TRANSVERSALE
 

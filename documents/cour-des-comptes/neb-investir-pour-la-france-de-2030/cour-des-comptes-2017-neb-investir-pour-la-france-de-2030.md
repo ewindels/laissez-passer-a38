@@ -417,22 +417,16 @@ La Cour examinera, lors de l’analyse des prochaines exécutions budgétaires d
 
 Répondant en partie aux critiques formulées, notamment par la Cour14, à l’endroit du mécanisme des dotations non consommables (DNC), le PIA 3 abandonne le recours à un tel un mode de financement tout à la fois :
 
-- peu clair, en affichant des montants de DNC sans proportion avec les
+- peu clair, en affichant des montants de DNC sans proportion avec les ressources (cumul des intérêts engendrés) réellement décaissables ;
 
-ressources (cumul des intérêts engendrés) réellement décaissables ;
-
-- non différencié, autrement que formellement, d’une subvention dans
-
-la mesure où les intérêts versés aux bénéficiaires sont calculés en appliquant un taux fixe15 et prédéterminé au montant de la DNC ;
+- non différencié, autrement que formellement, d’une subvention dans la mesure où les intérêts versés aux bénéficiaires sont calculés en appliquant un taux fixe15 et prédéterminé au montant de la DNC ;
 
 [^14]: 14 Ibid. p. 54-56. 15 Respectivement 3,413% et 2,496% pour les premiers et deuxième PIA.
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-- et non exempt de dérives, via les possibilités de versement (sur un
-
-compte au Trésor toutefois) du capital des DNC à certains lauréats16, de telles dévolutions induisant des décaissements sans limitation de durée et la jouissance d’une forme de rente perpétuelle pour leurs bénéficiaires.
+- et non exempt de dérives, via les possibilités de versement (sur un compte au Trésor toutefois) du capital des DNC à certains lauréats16, de telles dévolutions induisant des décaissements sans limitation de durée et la jouissance d’une forme de rente perpétuelle pour leurs bénéficiaires.
 
 En outre, la faiblesse des niveaux de taux d’intérêt en vigueur à la fin de l’année 2016, rendait peu attractif un tel instrument, ainsi que l’indiquait le « jaune » budgétaire relatif à la mise en œuvre et au suivi des investissements d’avenir (jaune PIA), annexé au PLF 201717.
 
@@ -724,9 +718,7 @@ L’écart entre la programmation et l’exécution des crédits de titre 3 s’
 
 Cette situation est accentuée par des erreurs d’imputation dont le cumul monte à 300 M€ sur le titre 3 (et plus de 1,1 Md€ en ajoutant les erreurs observées sur le titre 6, cf. point 2.3 ci-après). Ces erreurs, identifiées par la Cour au cours de l’examen de la gestion 2017, portent sur :
 
-- le programme 422, sur lequel on relève d’une part l’absence d’AE
-
-exécutées en titre 3 (contre 1,3 Md€ d’AE votées) ; et, d’autre part, 300 M€ imputés en titre 7 au titre de l’action 3 « Démonstrateurs et territoires d’innovation de grande ambition », qui ne porte pourtant que 200 M€ de tels crédits ;
+- le programme 422, sur lequel on relève d’une part l’absence d’AE exécutées en titre 3 (contre 1,3 Md€ d’AE votées) ; et, d’autre part, 300 M€ imputés en titre 7 au titre de l’action 3 « Démonstrateurs et territoires d’innovation de grande ambition », qui ne porte pourtant que 200 M€ de tels crédits ;
 
 [^27]: 27 Date de consommation des AE antérieure ou postérieure à la date de la signature de la convention.
 

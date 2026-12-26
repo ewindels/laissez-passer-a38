@@ -121,7 +121,7 @@ Pour sa troisième édition, le RUF 2024 renforce sa double fonction d’éclair
 
 ##### Ces catégories d’action sont décrites dans leurs caractéristiques
 
-##### – celles des actions suivies comme celles des publics bénéficiaires – et considérées, à l’aune de leur valeur ajoutée, pour les trajectoires professionnelles de ceux ayant achevé leur parcours de formation ou d’accompagnement.
+- celles des actions suivies comme celles des publics bénéficiaires – et considérées, à l’aune de leur valeur ajoutée, pour les trajectoires professionnelles de ceux ayant achevé leur parcours de formation ou d’accompagnement.
 
 ###### Les deux voies d’accès historiques à la formation des salariés, le projet
 
@@ -4154,7 +4154,7 @@ Sources : Agora, traitements Veltys pour France compétences. Champ : France ent
 
 ##### Un des enjeux majeurs en matière de régulation est, en effet, d’offr ir aux décideurs politiques une image fiable du rapport coût-qualité
 
-#####  des actions de formation ; d’éclairer de manière factuelle les débats essentiels autour de l’efficience du système ; de répondre à la demande des administrateurs de France compétences de disposer de données pour arbitrer entre les différents leviers des politiques de formation professionnelle et du CEP. Pour satisfaire cette ambition, il convient de confronter les fonds publics et mutualisés engagés pour financer les formations et l’efficacité de ces dernières, autrement dit leur valeur d’usage pour les entreprises et les actifs.
+##### des actions de formation ; d’éclairer de manière factuelle les débats essentiels autour de l’efficience du système ; de répondre à la demande des administrateurs de France compétences de disposer de données pour arbitrer entre les différents leviers des politiques de formation professionnelle et du CEP. Pour satisfaire cette ambition, il convient de confronter les fonds publics et mutualisés engagés pour financer les formations et l’efficacité de ces dernières, autrement dit leur valeur d’usage pour les entreprises et les actifs.
 
 <!-- p. 57 -->
 <!-- entete-page: 112 RAPPORT SUR L’USAGE DES FONDS DE LA FORMATION PROFESSIONNELLE ET DU CONSEIL EN ÉVOLUTION PROFESSIONNELLE ANNEXES • FRANCE COMPÉTENCES 113 -->
@@ -4713,7 +4713,7 @@ Sous-direction des systèmes d’information et des études statistiques THR Tra
 
 <!-- p. 65 -->
 
-###### – ISSN 2969-2253 – Crédit photo : Nathalie Savale.
+- ISSN 2969-2253 – Crédit photo : Nathalie Savale.
 
 ###### Autorité nationale de financement et de régulation de la formation professionnelle et de l’apprentissage.
 

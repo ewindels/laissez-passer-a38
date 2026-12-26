@@ -578,7 +578,8 @@ Source des données : DGFiP ; Agence France Trésor L’indicateur est suivi con
 <!-- p. 21 -->
 <!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 21 -->
 
-– la première se fonde sur les opérations annoncées pour une journée : elle reflète la qualité des annonces de façon agrégée sur une journée pour un département donné. Elle permet de faire ressortir les défauts d’annonce et les erreurs de montant d’annonce d’une journée sur l’autre mais ne permet de rendre compte de leurs impacts sur la gestion de trésorerie de l’AFT que de façon très partielle ; – la deuxième approche se fonde sur le montant des opérations : elle reflète l’impact en trésorerie sur le compte unique du Trésor d’un défaut d’annonce ou de l’annonce d’un montant erroné très éloigné du montant réalisé. Ainsi, un taux est calculé par moyenne simple pour chaque département (première approche), puis celui-ci est pondéré pour la restitution du taux national, figurant ici, afin de mieux rendre compte de la perturbation réelle subie par la trésorerie de l’État (deuxième approche). En définitive, ces deux approches sont complémentaires et permettent de couvrir, pour la première, le point de vue du comptable-annonceur (en mettant en avant plutôt la quantité d’annonces erronées) et, pour la seconde, le point de vue du pilotage du compte unique de l’État par l’AFT (en quantifiant l’impact de ces erreurs sur sa gestion active de trésorerie).
+- la première se fonde sur les opérations annoncées pour une journée : elle reflète la qualité des annonces de façon agrégée sur une journée pour un département donné. Elle permet de faire ressortir les défauts d’annonce et les erreurs de montant d’annonce d’une journée sur l’autre mais ne permet de rendre compte de leurs impacts sur la gestion de trésorerie de l’AFT que de façon très partielle ;
+- la deuxième approche se fonde sur le montant des opérations : elle reflète l’impact en trésorerie sur le compte unique du Trésor d’un défaut d’annonce ou de l’annonce d’un montant erroné très éloigné du montant réalisé. Ainsi, un taux est calculé par moyenne simple pour chaque département (première approche), puis celui-ci est pondéré pour la restitution du taux national, figurant ici, afin de mieux rendre compte de la perturbation réelle subie par la trésorerie de l’État (deuxième approche). En définitive, ces deux approches sont complémentaires et permettent de couvrir, pour la première, le point de vue du comptable-annonceur (en mettant en avant plutôt la quantité d’annonces erronées) et, pour la seconde, le point de vue du pilotage du compte unique de l’État par l’AFT (en quantifiant l’impact de ces erreurs sur sa gestion active de trésorerie).
 
 ### INDICATEUR 6.2 : Taux d’annonce des établissements publics
 
@@ -627,9 +628,15 @@ Commentaires techniques
 
 Source des données : Audit externe ; Agence France Trésor Nombre d’incidents ou infractions au cahier interne de procédures Ce sous-indicateur permet un suivi qualitatif et quantitatif des différents incidents classés selon les trois catégories suivantes :
 
-– non-respect des règles d’habilitation et de délégation ; – dépassement des limites de risques ; – non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes. Notation externe du contrôle interne Cette notation repose sur un regard extérieur et professionnel, celui des auditeurs réalisant chaque année l’audit des opérations de l’agence. Elle vise à vérifier l’adéquation des procédures aux activités de l’agence et aux risques associés en prenant comme référence les dispositions réglementaires en vigueur dans les établissements financiers. Elle porte sur les domaines suivants :
+- non-respect des règles d’habilitation et de délégation ;
+- dépassement des limites de risques ;
+- non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes. Notation externe du contrôle interne Cette notation repose sur un regard extérieur et professionnel, celui des auditeurs réalisant chaque année l’audit des opérations de l’agence. Elle vise à vérifier l’adéquation des procédures aux activités de l’agence et aux risques associés en prenant comme référence les dispositions réglementaires en vigueur dans les établissements financiers. Elle porte sur les domaines suivants :
 
-– système de contrôle des opérations et des procédures internes ; – organisation comptable et traitement de l’information ; – système de mesure des risques et des résultats ; – système de surveillance et de maîtrise des risques ; – système de documentation et d’information. Cette évaluation est retranscrite par une note allant de 1 à 4 : note 1 le dispositif existant permet de couvrir de manière satisfaisante les risques identifiés engendrés par les opérations de l’agence ; note 2 le dispositif existant doit être complété afin de couvrir les risques identifiés ; note 3 le dispositif existant présente des faiblesses significatives nécessitant la mise en place d’actions correctrices sans délai afin de couvrir les risques identifiés ; note 4 le dispositif existant ne permet pas de couvrir les risques identifiés engendrés par les opérations de l’agence.
+- système de contrôle des opérations et des procédures internes ;
+- organisation comptable et traitement de l’information ;
+- système de mesure des risques et des résultats ;
+- système de surveillance et de maîtrise des risques ;
+- système de documentation et d’information. Cette évaluation est retranscrite par une note allant de 1 à 4 : note 1 le dispositif existant permet de couvrir de manière satisfaisante les risques identifiés engendrés par les opérations de l’agence ; note 2 le dispositif existant doit être complété afin de couvrir les risques identifiés ; note 3 le dispositif existant présente des faiblesses significatives nécessitant la mise en place d’actions correctrices sans délai afin de couvrir les risques identifiés ; note 4 le dispositif existant ne permet pas de couvrir les risques identifiés engendrés par les opérations de l’agence.
 
 <!-- p. 23 -->
 <!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 23 -->
@@ -3375,9 +3382,7 @@ Foncier ;
 <!-- p. 101 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 101 -->
 
-- le versement de frais de gestion à la Société de gestion du fonds de garantie à l’accession sociale à la propriété
-
-(SGFGAS) pour  le contrôle des prêts conventionnés.
+- le versement de frais de gestion à la Société de gestion du fonds de garantie à l’accession sociale à la propriété (SGFGAS) pour le contrôle des prêts conventionnés.
 
 Le montant des crédits votés en LFI 2013 au titre des dépenses de fonctionnement s’élève à 1,57 M€ pour un montant exécuté de 1,32 M€, soit un taux de réalisation de 84 % des crédits votés. Par ailleurs, les frais de fonctionnement au titre de 2013 enregistrent une baisse globale de 15 % par rapport à l’exécution 2012.
 

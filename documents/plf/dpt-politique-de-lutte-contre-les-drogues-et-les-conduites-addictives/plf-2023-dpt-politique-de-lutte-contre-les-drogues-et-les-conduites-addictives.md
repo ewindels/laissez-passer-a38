@@ -1149,7 +1149,7 @@ Trois objectifs sont assignés au programme 105, consacrant sa portée duale, en
 
 - promouvoir le multilatéralisme et construire l’Europe ;
 
-##### • ASSURER UN SERVICE DIPLOMATIQUE EFFICIENT ET DE QUALITÉ
+##### ASSURER UN SERVICE DIPLOMATIQUE EFFICIENT ET DE QUALITÉ
 
 ##### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 

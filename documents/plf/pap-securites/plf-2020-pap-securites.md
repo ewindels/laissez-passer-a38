@@ -5404,8 +5404,6 @@ D’un montant de 2,8 M€ en AE et en CP, la dotation dédiée au carburéacte
 
 20,9 M€ en AE et 21,9 M€ en CP seront consacrés au MCO des hélicoptères de la gendarmerie. La dotation est équivalente à 2019.
 
-———
-
 ### DÉPENSES D’INVESTISSEMENT (140,1 M€ en AE et 164,5 M€ en CP)
 
 ### MOYENS MOBILES (42 M€ en AE et 43,6 M€ en CP)
@@ -5584,7 +5582,7 @@ Depuis 2016, les entreprises se mobilisent contre le risque routier professionne
 
 Au niveau local, la mobilisation s’effectue sous la responsabilité du préfet de département qui préside le comité départemental de sécurité routière et coordonne les services de l’Etat. Son action est facilitée par la mise en place d’un nouveau document général d’orientations (DGO) pour la période 2018-2022 sur la base des orientations définies au niveau national (risque routier professionnel, conduite sous l’emprise de l’alcool et des stupéfiants, public jeunes et publics séniors) et complétées en fonction des enjeux locaux. Co-signé par l’État et les collectivités territoriales, ce document définit les orientations locales et traduit la mobilisation des acteurs en faveur de la sécurité routière pour quatre ans. A partir de ce document, est élaboré annuellement le plan départemental d’actions de sécurité routière (PDASR) pour le volet sensibilisation, prévention et communication. Ce plan bénéficie dans le cadre d’un dialogue de gestion biannuel de moyens budgétaires au titre du programme 207. Est également élaboré le plan départemental des contrôles routiers (PDCR) qui a vocation à guider et à optimiser l’action des forces de l’ordre dans leur mission de contrôle de l’application du code de la route par les usagers et de constatation des infractions et délits routiers.
 
-### • Protéger l’ensemble des usagers de la route
+### Protéger l’ensemble des usagers de la route
 
 Réduction de la vitesse maximale autorisée sur certaines routes. La vitesse excessive ou inadaptée aux circonstances est présente en 2018 dans 27 % des accidents (en causes multiples). Cette proportion est plus élevée que la moyenne chez les conducteurs de deux-roues motorisés (45 %). La réduction de 90 km/h à
 

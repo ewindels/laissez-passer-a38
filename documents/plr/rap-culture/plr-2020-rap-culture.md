@@ -1449,11 +1449,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 492 138 070 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1774,11 +1770,11 @@ DÉPENSES DE FONCTIONNEMENT
 
 L’écart constaté entre l’exécution et la prévision LFI s’explique par des redéploiements effectués, notamment à l’échelon déconcentré, en faveur des opérations pluriannuelles d’études relatives aux secteurs sauvegardés, ainsi qu’à la participation, à ces mêmes études, des collectivités concernées par voie de fonds de concours.
 
-### • Crédits centraux : 0,46 M€ en AE et 0,27 M€ en CP
+### Crédits centraux : 0,46 M€ en AE et 0,27 M€ en CP
 
 Ces crédits ont permis de financer des études et des prestations de service en architecture ainsi que le financement de la mission interministérielle pour la qualité des constructions publiques (MIQCP), notamment des missions effectuées par les architectes consultants qui participent aux jurys de concours ou d’appels d’offre. La MIQCP est une structure regroupant des spécialistes de haut niveau du droit de la commande publique et des processus de réalisation des constructions publiques. Elle assure également un travail quotidien de conseil aux maîtres d’ouvrage publics ainsi que des actions de formation.
 
-### • Crédits déconcentrés : 2,06 M€ en AE et 2,48 M€ en CP
+### Crédits déconcentrés : 2,06 M€ en AE et 2,48 M€ en CP
 
 L’exécution en DRAC correspond notamment à des opérations pluriannuelles d’études relatives aux secteurs sauvegardés, par exemple à Périgueux, Saint-Omer, ou Strasbourg.
 
@@ -1799,11 +1795,11 @@ Initialement prévus en « transferts aux autres collectivités » à hauteur 
 
 L’écart avec la LFI, d’un montant de 3,77 M€ en AE et 4,09 M€ en CP, s’explique principalement par une fongibilité vers l’enveloppe de fonctionnement.
 
-### • Crédits centraux : 0,97 M€ en AE=CP
+### Crédits centraux : 0,97 M€ en AE=CP
 
 Les crédits centraux concernent principalement la rubrique « transfert aux autres collectivités » à hauteur de 0,77 M€ en AE=CP, mais également la rubrique « transferts aux entreprises » à hauteur de 0,19 M€ en AE=CP et ont permis le soutien aux structures de diffusion de l’architecture ainsi qu’à la profession d’architecte.
 
-### • Crédits déconcentrés : 9,09 M€ en AE et 8,76 M€ en CP
+### Crédits déconcentrés : 9,09 M€ en AE et 8,76 M€ en CP
 
 Transferts aux ménages : 0,93 M€ en AE et 0,84 M€ en CP
 
@@ -1884,7 +1880,7 @@ Les dépenses de fonctionnement s’élèvent à 346,83 M€ en AE et 331,23 M
 
 #### Dépenses de fonctionnement courant : 36,63 M€ en AE et 21,04 M€ CP
 
-### • Crédits centraux : 36,58 M€ en AE et 21,01 M€ en CP
+### Crédits centraux : 36,58 M€ en AE et 21,01 M€ en CP
 
 Les dépenses de fonctionnement courant de l’action 03 « Patrimoine des musées de France » correspondent, pour 15,78 M€ en AE et 15,49 M€ en CP, aux moyens de fonctionnement alloués aux musées nationaux et autres institutions disposant du statut de service à compétence nationale relevant du service des musées de France (fonctionnement des services, entretien des bâtiments, conservation et connaissance scientifique des œuvres, accueil du public).
 
@@ -1903,7 +1899,7 @@ Au regard de la LFI 2020, l’exécution présentée ci-dessus intègre des cré
 
 - 18,36 M€ en AE et 3,12 M€ en CP ont été versés à la société Chenue au titre du gardiennage des collections de certains opérateurs nationaux, et notamment pour assurer le renouvellement du bail à compter du 1er janvier 2021.
 
-### • Crédits déconcentrés : 0,06 M€ en AE et 0,03 M€ en CP
+### Crédits déconcentrés : 0,06 M€ en AE et 0,03 M€ en CP
 
 Ces crédits ont été exécutés en DRAC pour des dépenses de fonctionnement spécifiques et ponctuelles.
 
@@ -1928,7 +1924,7 @@ Au regard de la LFI 2020, l’exécution présentée ci-dessus intègre des cré
 
 - 18,36 M€ en AE et 3,12 M€ en CP ont été versés à la société Chenue au titre du gardiennage des collections de certains opérateurs nationaux, et notamment pour assurer le renouvellement du bail à compter du 1 er janvier 2021.
 
-### • Crédits déconcentrés : 0,06 M€ en AE et 0,03 M€ en CP
+### Crédits déconcentrés : 0,06 M€ en AE et 0,03 M€ en CP
 
 Ces crédits ont été exécutés en DRAC pour des dépenses de fonctionnement spécifiques et ponctuelles.
 
@@ -1992,7 +1988,7 @@ DÉPENSES D’INVESTISSEMENT
 
 Les dépenses d’investissement de l’action 03 s’élèvent à 10,54 M€ en AE et 13,42 M€ en CP.
 
-### • Crédits centraux : 9,89 M€ en AE et 13,39 M€ en CP
+### Crédits centraux : 9,89 M€ en AE et 13,39 M€ en CP
 
 Ces crédits correspondent aux opérations d’investissement pilotées en administration centrale détaillées ci-dessous :
 
@@ -2006,7 +2002,7 @@ Ces crédits correspondent aux opérations d’investissement pilotées en admin
 
 Il convient de retraiter les dépenses liées à l’acquisition par l’État des abords du Grand Palais à la ville de Paris au profit de la Réunion des musées nationaux-Grand Palais (4,65 M€ en AE=CP), celles-ci ayant fait l’objet d’un remboursement en gestion par la RMN-GP se traduisant dans Chorus par un rétablissement de crédits imputé à tort sur les dépenses de l’action 1. Au total, les dépenses d’investissement centrales de l’action 3 s’élèvent à 5,24  M€ en AE et 8,74 M€ en CP.
 
-### • Crédits déconcentrés : 0,65 M€ en AE et 0,03 M€ en CP
+### Crédits déconcentrés : 0,65 M€ en AE et 0,03 M€ en CP
 
 Ces crédits ont notamment été exécutés au titre de l’opération d’aménagement de l’hôtel Lantin (musée Magnin) à Dijon.
 
@@ -2014,7 +2010,7 @@ DÉPENSES D’INTERVENTION
 
 Les dépenses d’intervention de l’action 03 s’élèvent à 22,78 M€ en AE et 22,32 M€ en CP.
 
-### • Crédits centraux : 1,20 M€ en AE et 0,79 M€ en CP
+### Crédits centraux : 1,20 M€ en AE et 0,79 M€ en CP
 
 Ces crédits ont notamment permis de contribuer :
 
@@ -2033,7 +2029,7 @@ Centre national du costume de scène et de la scénographie (CNCS) de Moulins.
 <!-- p. 61 -->
 <!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 61 -->
 
-### • Crédits déconcentrés : 21,58 M€ en AE et 21,53 M€ en CP
+### Crédits déconcentrés : 21,58 M€ en AE et 21,53 M€ en CP
 
 Dans le cadre de la politique territoriale du ministère, ces crédits ont notamment été utilisés :
 
@@ -2330,13 +2326,13 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### Dépenses de fonctionnement : 5,92 M€ en AE et 5,20 M€ en CP
 
-### • Crédits centraux : 1,02 M€ en AE et 0,96 M€ en CP
+### Crédits centraux : 1,02 M€ en AE et 0,96 M€ en CP
 
 Ces crédits ont notamment été consacrés au fonctionnement du centre national de la préhistoire à Périgueux.
 
 Ces crédits ont également permis le règlement d’une décision de justice du tribunal administratif de Bordeaux, portant sur le reversement de la redevance d’archéologie préventive, pour un montant de 0,64 M€ en AE=CP.
 
-### • Crédits déconcentrés : 4,90 M€ en AE et 4,24 M€ en CP
+### Crédits déconcentrés : 4,90 M€ en AE et 4,24 M€ en CP
 
 Ces crédits correspondent aux dépenses de fonctionnement des services régionaux d’archéologie (études, inventaires, analyses, ouvrages, équipements, entretien des dépôts et des mobiliers archéologiques).
 
@@ -7577,11 +7573,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 111 646 357 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8203,7 +8195,7 @@ Par ailleurs, des écarts constatés entre la LFI et les crédits exécutés rel
 
 Les dépenses déconcentrées d’intervention en investissement ont été exécutées à hauteur de 6,23 M€ en AE et 5,74 M€ en CP, contre 7,33 M€ en AE et 5,47 M€ en CP prévus dans la LFI.
 
-### • Crédits consommés dans le cadre du CPER
+### Crédits consommés dans le cadre du CPER
 
 La consommation des crédits CPER s’est élevée à 1,48 M€ en AE et 1,30 M€ en CP, contre une prévision de 3 M€ en AE et 2,1 M€ en CP.
 
@@ -8213,7 +8205,7 @@ Comme pour l’action 01, la moindre exécution s’explique principalement par 
 
 Les AE ont été engagées pour le centre régional de la photographie de Douchy-les-Mines et le FRAC de Limoges en Nouvelle-Aquitaine. Les CP ont été consommés pour clôturer les opérations concernant le centre régional de la photographie de Douchy-les-Mines et le FRAC d’Île-de-France à Romainville.
 
-### • Crédits consommés hors CPER
+### Crédits consommés hors CPER
 
 La consommation de ces crédits s’est élevée à 4,03 M€ en AE et 3,64 M€ en CP contre une prévision en LFI de 3,67 M€ en AE et en CP.
 
@@ -12051,11 +12043,11 @@ Le GVT positif s’est élevé à 5 683 792 € (soit 1,23 % de la masse salar
 
 Le rebasage des dépenses au profil atypique de l’année 2020 – hors GIPA – inclut :
 
-·  rachat de jours déposés sur les comptes épargne-temps (1 992 843 euros) ;
+- rachat de jours déposés sur les comptes épargne-temps (1 992 843 euros) ;
 
-·  mesures d’accompagnement des restructurations (136 184 euros) ;
+- mesures d’accompagnement des restructurations (136 184 euros) ;
 
-·  remboursements de mises à disposition sortantes et d’indus sur rémunérations (-4 290 066 euros).
+- remboursements de mises à disposition sortantes et d’indus sur rémunérations (-4 290 066 euros).
 
 ### COÛTS ENTRÉE-SORTIE
 
@@ -12279,11 +12271,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 102 056 180 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

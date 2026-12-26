@@ -88,8 +88,6 @@ Enfin, le projet est soumis, pour adoption, à la chambre du conseil où siègen
 
 Ne prennent pas part aux délibérations des formations collégiales, quelles qu’elles soient, les magistrats tenus de s’abstenir en raison des fonctions qu’ils exercent ou ont exercées ou pour tout autre motif déontologique.
 
-⁂
-
 L’acte de certification des comptes de l’État est, comme les autres rapports sur les finances publiques, accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Il est diffusé par La Documentation Française.
 
 <!-- p. 7 -->
@@ -206,8 +204,6 @@ Les états financiers de l’exercice clos sont préparés par le comptable cent
 
 Le compte général de l’État est accompagné d’un rapport de présentation, qui expose les faits marquants de l’exercice et analyse les comptes de manière synthétique, d’un rapport sur le contrôle interne, qui décrit les actions réalisées au cours de l’exercice pour renforcer la maîtrise des risques financiers, et d’une plaquette de communication financière. Ces documents sont joints, avec le présent acte de certification, au projet de loi de règlement pour l’exercice écoulé. Ils contribuent à informer l’opinion et le Parlement sur le patrimoine et la situation financière de l’État.
 
-⁂
-
 L’audit des comptes de l’État de l’exercice 2020 s’inscrit dans un contexte fortement marqué par la crise sanitaire.
 
 <!-- p. 14 -->
@@ -223,8 +219,6 @@ Par ailleurs, les mesures prises par l’État, dans le cadre du plan d’urgenc
 Le soutien au financement de l’activité économique (par exemple au moyen du prêt garanti par l’État, PGE) a en outre conduit à augmenter de manière significative, à hauteur du montant des garanties apportées, la valeur des engagements de l’État présentés en hors bilan. Le résultat et la situation patrimoniale de l’État n’en ont pas été immédiatement affectés. Ils le seront dans le futur, en fonction de la réalisation ou non du risque d’insolvabilité des entreprises bénéficiaires.
 
 D’autres mesures, incluses dans le plan de relance, notamment en matière d’environnement, de compétitivité économique et de cohésion sociale et territoriale, trouveront leur traduction dans les comptes de l’État des prochains exercices.
-
-⁂
 
 La crise sanitaire a compliqué les travaux de production des comptes de l’État et leur audit.
 
@@ -255,8 +249,6 @@ La crise sanitaire a eu trois principaux effets sur les comptes de l’exercice 
 
 Malgré ce contexte, la date de l’arrêté des comptes de l’État a été de nouveau avancée de deux semaines pour permettre un dépôt du projet de loi de règlement le 14 avril 2021 (au lieu du 29 avril en 2020). Pour y faire face tout en maintenant le niveau de fiabilité des données soumises à certification, différentes mesures, notamment de simplification, ont été mises en œuvre, par exemple pour alléger et anticiper certains travaux (définition de seuils d’analyse et de comptabilisation, anticipation de travaux d’inventaire, transmission « au fil de l’eau » des comptes et des justifications correspondantes, etc.). Plusieurs de ces ajustements ont été rendus possibles en application du plan d’action établi conjointement avec la DGFiP en 2019 et actualisé en juillet 2020.
 
-⁂
-
 À l’issue de l’audit des comptes de 2020, un nombre limité de constats significatifs portés sur les comptes de l’État peut être levé. Cette situation s’explique notamment par le fait que l’administration a, logiquement, mobilisé l’essentiel de ses moyens sur d’autres priorités en lien avec la gestion de la crise sanitaire ou avec le nouvel avancement du calendrier.
 
 <!-- p. 16 -->
@@ -272,8 +264,6 @@ Les vérifications opérées sur les comptes de l’État de 2020 confirment, d�
 - l’efficacité des dispositifs de contrôle et d’audit internes reste insuffisante pour garantir la maîtrise des principaux risques qui s’attachent aux missions de l’État. Ce constat revêt une importance particulière au moment où sont appliqués ou expérimentés des allègements significatifs des contrôles a priori ;
 
 - la plupart des constats précédemment effectués sur les comptes persistent, faute notamment, pour l’administration, d’avoir pu poursuivre normalement les travaux déjà engagés pour y remédier.
-
-⁂
 
 En plus d’évaluer et de représenter les conséquences immédiates, potentielles ou différées, de la crise sur le résultat et la situation patrimoniale de l’État, la comptabilité générale fournit des informations nécessaires à l’appréciation de la soutenabilité des finances publiques.
 
@@ -1107,9 +1097,7 @@ Cette démarche, qui a pu s’appuyer sur le plan d’action établi en 2019 ave
 
 - l’évaluation des engagements relatifs aux exonérations accordées au titre de l’emploi à domicile par des particuliers fragiles ;
 
-- la refonte de la présentation du tableau des impôts et taxes affectées
-
-(ITAF) dans l’annexe.
+- la refonte de la présentation du tableau des impôts et taxes affectées (ITAF) dans l’annexe.
 
 D’autres sujets à enjeux directement liés aux incidences de la crise sanitaire sur les comptes de l’État ont aussi fait l’objet de travaux communs. Ils concernent principalement :
 

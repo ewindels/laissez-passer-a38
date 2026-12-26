@@ -450,9 +450,7 @@ Cette progression s’explique essentiellement par :
 
 - La progression du montant de la subvention pour charges de service public versée à l’ASC (+ 70,1 M€) qui s’est élevée à 513,4 M€ en 2019 contre 443,3 M€ en 2018 ;
 
-- La progression des contributions aux organismes internationaux
-
-(+ 2,1 M€) ;
+- La progression des contributions aux organismes internationaux (+ 2,1 M€) ;
 
 - La consommation en 2019 de l’intégralité des crédits alloués au titre du Fonds de développement de la vie associative « Innovations et fonctionnement » qui n’avaient pas pu être liquidés en totalité avant la fin de la gestion en 2018 (dispositif nouveau en 2018) ;
 
@@ -527,11 +525,7 @@ Les dépenses de fonctionnement du programme 163 – Jeunesse et vie associative
 
 - Du report d’une nouvelle convention de prestations informatiques avec la CDC (-0,5 M€) ;
 
-- Du moindre engagement de dépenses au titre du soutien logistique
-
-(- 0,2 M€) - De la prise en charge de dépenses de fonctionnement au titre de la
-
-mise en œuvre du Service National Universel (achat des tenues, transports locaux, activités) à hauteur de 1,8 M€.
+- Du moindre engagement de dépenses au titre du soutien logistique (- 0,2 M€) - De la prise en charge de dépenses de fonctionnement au titre de la mise en œuvre du Service National Universel (achat des tenues, transports locaux, activités) à hauteur de 1,8 M€.
 
 Quant au programme 219 – Sport, la consommation des crédits de fonctionnement en 2019 progresse de 3 % pour s’établir à 15,5 M€ soit 5,1% des dépenses du programme. Les efforts de rationalisation des achats entrepris au niveau du BOP central avec la signature dès 2015 d’un contrat de service avec la DFAS, visent à la sécurisation juridique des achats, et se sont poursuivis tout au long de l’année 2019. Un accent particulier a été mis d’une part sur les gains de performance à attendre de cette mutualisation des moyens au service de l’achat public et, d’autre part, sur la sécurisation juridique des passations de marchés.
 
@@ -693,9 +687,7 @@ En 2019, la dotation budgétée en LFI était de 495,2 M€ (478,7 M€ après a
 <!-- p. 37 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 37 -->
 
-- Une sous-évaluation du stock de contrats au 1er janvier 2019 (+2 741 contrats) - Un flux d’entrées plus important que prévu sur les six premiers mois
-
-(+2 439 contrats, soit + 10 %) ;
+- Une sous-évaluation du stock de contrats au 1er janvier 2019 (+2 741 contrats) - Un flux d’entrées plus important que prévu sur les six premiers mois (+2 439 contrats, soit + 10 %) ;
 
 - Un taux de réalisation des agréments supérieur à la prévision ;
 
@@ -1084,9 +1076,7 @@ Ces dépenses fiscales peuvent être réparties en deux catégories :
 
 Les plus importantes d’entre elles sont les suivantes :
 
-- Réduction d’impôt au titre des dons, pour l’IR, estimée à 1 500 M€
-
-(5,5 millions de ménages bénéficiaires en 2018) ;
+- Réduction d’impôt au titre des dons, pour l’IR, estimée à 1 500 M€ (5,5 millions de ménages bénéficiaires en 2018) ;
 
 - Réduction d’impôt au titre des dons faits par les entreprises à des œuvres ou organismes d’intérêt général, qui a coûté817 M€ en 2018, très dynamique sur ces dernières années (77 086 entreprises bénéficiaires en 2018 selon la DGFIP) ;
 

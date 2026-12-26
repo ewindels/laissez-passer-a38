@@ -507,9 +507,7 @@ Pour l’exercice 2022, le résultat patrimonial s’établit à - 160 Md€, so
 
 - Des décalages entre charges et dépenses (dont en particulier les dotations nettes de reprises sur provisions pour - 25,8 Md€ et pour - 7,5 Md€ au titre des charges d’indexation des titres indexés) ;
 
-- Des décalages entre produits et recettes (moindres recettes futures notamment au titre de la FRR pour - 7,4 Md€, compte tenu de l’ajustement du rythme d’encaissements). anticipées notamment
-
-au titre de la facilité pour la relance et la résilience pour - 7,4 Md€).
+- Des décalages entre produits et recettes (moindres recettes futures notamment au titre de la FRR pour - 7,4 Md€, compte tenu de l’ajustement du rythme d’encaissements). anticipées notamment au titre de la facilité pour la relance et la résilience pour - 7,4 Md€).
 
 <!-- p. 21 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2022 EXPOSÉ GÉNÉRAL DES MOTIFS -->

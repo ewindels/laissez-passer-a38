@@ -705,8 +705,6 @@ En 2020 – dernière année sur laquelle des données constatées sont disponib
 
 - enfin, une dernière catégorie de dépenses, totalisant 0,5 Md€ (4% de l’APD), se situe hors du budget de l’État. Elle correspond en particulier à l’APD réalisée par les collectivités territoriales et les agences de l’eau (138 M€) et aux frais administratifs de l’AFD (384 M€).
 
-### •
-
 ### Encadré n°12 : Crédits budgétaires et APD
 
 La lecture des documents budgétaires sur l’aide au développement est parfois rendue complexe par le fait que, selon les catégories d’opérations, le montant des crédits budgétaires de l’année ne correspond pas directement à celui de l’APD. Le présent encadré récapitule les principales causes d’écart.
@@ -887,8 +885,6 @@ Sources: DG-Trésor et CAD.
 - Les subventions de la mission APD sont octroyées soit via l’AFD (FFEM, ABG, PRCC), soit directement (FASEP, aides budgétaires globales, aide-projet, FSP, assistance technique, bourses, aide alimentaire et humanitaire etc).
 
 - Les dons (hors annulation de dette), au sens de l’OCDE, comprennent divers postes éligibles à l’APD, parmi lesquels : les projets, les aides budgétaires globales, la coopération technique, les frais d’écolage, les coûts d’accueil des réfugiés et le soutien direct aux organisations non gouvernementales (ONG). Les subventions de la mission APD correspondent quant à elles aux subventions-projets de l’AFD, au fonds de solidarité prioritaire (FSP) du MAEDI, au fonds social de développement (FSD), à l’assistance technique, aux bourses, invitations et missions, aux aides budgétaires globales de la DG Trésor, au fonds d’étude et d’aide au secteur privé (FASEP), au programme de renforcement des capacités commerciales (PRCC) ainsi qu’au fonds français pour l’environnement mondial (FFEM). Les prêts nets prennent en compte les remboursements de prêts intervenus pendant l’année, alors que les prêts bruts ne les incorporent pas.
-
-### •
 
 ### L’Agence française de développement (AFD)
 
@@ -1510,8 +1506,6 @@ L'APD transitant par les associations faîtières de collectivités (Régions de
 
 A ssociation des maires de France, Cités Unies France et Association française du Conseil des communes et des régions d'Europe) et leurs
 
-➢
-
 Les délégations de la DAECT aux postes diplomatiques pour organiser des assises bilatérales de la coopération décentralisée ;
 
 - 'AFD sur du budget « taxe sur les transactions financières » et non sur le P. 209. A titre d'information, ce montant s'élevait à 4,8M€ en 2018.
@@ -1769,8 +1763,6 @@ Le programme 110 « Aide économique et financière au développement », mis
 - la réponse aux crises et fragilités ;
 
 - la préservation des biens publics mondiaux (lutte contre les changements climatiques, lutte contre les pandémies, sécurité alimentaire, accès à l’eau et à l’énergie).
-
-•
 
 ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE D’AIDE PUBLIQUE AU DÉVELOPPEMENT
 

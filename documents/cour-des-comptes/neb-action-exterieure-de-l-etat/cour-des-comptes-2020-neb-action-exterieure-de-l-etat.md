@@ -1332,7 +1332,7 @@ L’objectif 2 « simplification des démarches administrative », qui suit la d
 
 ###### 2.2.1.4 Les autres outils de suivi de la performance
 
-###### • Programme 105 :
+- Programme 105 :
 
 Comme les années précédentes, il existe d’autres types d’indicateurs, en dehors des documents budgétaires :
 
@@ -1340,11 +1340,11 @@ Comme les années précédentes, il existe d’autres types d’indicateurs, en 
 
 -des études de coût réalisées par la cellule ministérielle de contrôle de gestion pour mesurer le dispositif de performance mais également aider à la décision (ex : étude sur le coût du visa, étude sur la téléphonie mobile à étranger…).
 
-###### • Programme 151 :
+- Programme 151 :
 
 Comme indiqué pour l’exercice 2019, les indicateurs de performance mesurent notamment les coûts de production et les délais de délivrance des actes d’état civil, des titres d’identité et de voyage et des visas. Si ces indicateurs permettent d’ajuster, à la marge, quelques lignes de la programmation budgétaire (achats de documents consulaires et acheminement des passeports), ils servent davantage à adapter les dispositifs et les effectifs dans les postes consulaires.
 
-###### • Programme 185 :
+- Programme 185 :
 
 Le suivi de la performance implique l’administration centrale, le réseau de coopération et d’action culturelle à l’étranger (SCAC, EAF), le réseau des alliances françaises et les opérateurs (LOLF et non LOLF). Il permet de s’assurer de l’avancement et de l’effectivité des mises en œuvre, de consolider une vision globale et transversale des crédits utilisés et des actions menées, et de fournir une base documentée à la définition des orientations par secteur et par pays.
 

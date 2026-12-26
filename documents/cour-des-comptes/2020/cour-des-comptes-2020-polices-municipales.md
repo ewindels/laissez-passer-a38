@@ -25,8 +25,6 @@ errata: []
 
 ##### Octobre 2020
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
@@ -108,8 +106,6 @@ errata: []
 - Réponses des administrations et organismes concernés à la date du 13 octobre 2020 — p. 173
 <!-- /sommaire -->
 
-•
-
 <!-- p. 7 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
@@ -142,8 +138,6 @@ L’enquête de terrain a été complétée par des comparaisons sur les polices
 Le projet de rapport soumis pour adoption à la chambre du conseil a été préparé, puis délibéré le 16 juin 2020, par la formation interjuridictions, présidée par M. Andréani, président de chambre, et composée de MM. Martin, Lair, Mme Démier, M. Michaut, conseillers maîtres, de Mme Courcol, M. Launay, présidents de section et de M. Bailly, premier conseiller, ainsi que, en tant que rapporteur général, M. Ortiz, conseiller maître, en tant que rapporteurs, M. Sciacaluga, conseiller maître, Mme Thin, auditrice, MM. Genève et Fouque, premiers conseillers, assistés de Mme Schapira, vérificatrice et, en tant que contre-rapporteur, M. Vught, conseiller maître.
 
 Il a été examiné et approuvé, le 8 juillet 2020, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, Mme Moati, M. Morin, MM. Andréani et Terrien, Mme Podeur, M. Charpy, présidents de chambre, et Mme Hirsch de Kersauson, Procureure générale, entendue en ses avis. La rapporteure générale du comité, Mme Pappalardo, empêchée, était remplacée par son adjoint, M. Hauptmann.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -264,8 +258,6 @@ Ce coût reste cependant mal connu, faute de nomenclature comptable permettant d
 D’une façon générale, la police municipale s’est professionnalisée au cours des dix dernières années, notamment grâce à une formation reconnue, dispensée par le Centre national de la fonction publique territoriale (CNFPT). Des améliorations peuvent encore être apportées, notamment pour optimiser les départs en formation qui immobilisent les agents sur de longues périodes.
 
 De véritables dispositifs d’évaluation de la performance des polices municipales restent à construire. Le contrôle externe, aujourd’hui lacunaire car soumis à l’aval de la commission consultative, doit être renforcé.
-
-⁂
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -436,11 +428,7 @@ Des échanges ont eu lieu avec les principaux acteurs concernés au niveau terri
 
 L’enquête a été complétée par des comparaisons avec d’autres pays européens qui recourent aux polices locales ou municipales en Europe32 et à la vidéoprotection de la voie publique33. La comparaison a permis notamment de caractériser les singularités de l’organisation française par rapport à d’autres pays.
 
-⁂
-
 Vingt ans après la loi du 15 avril 1999 relative aux polices municipales, le présent rapport dresse un état du développement des services de police municipale depuis 2014, continu mais inégal sur le plan territorial (chapitre I). Il examine, ensuite, la diversité de leur action et des doctrines d’emploi (chapitre II). Enfin, il analyse la gestion et le fonctionnement des forces de police municipale (chapitre III).
-
-•
 
 [^32]: 32 Annexe n° 4. 33 Annexe n° 5.
 
@@ -2684,7 +2672,7 @@ Annexe n° 3 : le cadre juridique des polices municipales
 | Missions | Missions | Missions |
 | --- | --- | --- |
 | Police administrative | Police judiciaire |  |
-| › - Exécution des arrêtés de police du maire ; - Mise en œuvre des décisions du maire dans l’exercice de ses compétences de police administrative générale (protection de l’ordre public municipal : tranquillité, sécurité, salubrité publiques). | Autorisé ● 2° de l’article 21 du code de procédure pénale : les agents de police municipale ont la qualité d'agents de police judiciaire adjoints (APJA). Peuvent constater, par procès-verbal, les contraventions aux arrêtés municipaux. ● La loi leur confie par ailleurs la compétence de verbaliser un certain nombre d’infractions : - la grande majorité des contraventions au code de la route (art R. 130-2 du code de la route : possibilité, notamment, de procéder à des rétentions de permis de conduire en cas d’excès de vitesse majeurs) ; - contraventions au code pénal ne nécessitant pas d’actes d’enquête ou ne réprimant pas des atteintes à l’intégrité des personnes (art. R. 15-33-29-3 du code de procédure pénale) : animaux dangereux, tapages nocturnes, abandons d’ordures, etc. - attroupements dans les halls d’immeubles (art L.126-2 du code de la construction) ; - infractions à la police des transports ferroviaires (art L. 2241-1 du code des transports) ; Pour dresser les procès-verbaux de ces infractions, le policier municipal peut : - relever l’identité du contrevenant ; - rédiger un rapport sous l’autorité d’un officier de police judiciaire ; - conduire le contrevenant à un officier de police judiciaire en cas de flagrant délit. ● La loi (article L.511-1 CSI) prévoit aussi la possibilité pour les policiers municipaux de procéder à des inspections de bagages et à des palpations de sécurité. | Interdit ● À défaut d’être d’OPJ, les agents de police municipale ne peuvent pas : - rédiger des actes d’enquête ; - constater des contraventions relatives à l’intégrité des personnes ; - procéder à des contrôles d’identité. ● Ils ne peuvent pas effectuer des missions de maintien de l’ordre. |
+| › - Exécution des arrêtés de police du maire ; - Mise en œuvre des décisions du maire dans l’exercice de ses compétences de police administrative générale (protection de l’ordre public municipal : tranquillité, sécurité, salubrité publiques). | - Autorisé<br>- 2° de l’article 21 du code de procédure pénale : les agents de police municipale ont la qualité d'agents de police judiciaire adjoints (APJA). Peuvent constater, par procès-verbal, les contraventions aux arrêtés municipaux.<br>- La loi leur confie par ailleurs la compétence de verbaliser un certain nombre d’infractions : - la grande majorité des contraventions au code de la route (art R. 130-2 du code de la route : possibilité, notamment, de procéder à des rétentions de permis de conduire en cas d’excès de vitesse majeurs) ; - contraventions au code pénal ne nécessitant pas d’actes d’enquête ou ne réprimant pas des atteintes à l’intégrité des personnes (art. R. 15-33-29-3 du code de procédure pénale) : animaux dangereux, tapages nocturnes, abandons d’ordures, etc. - attroupements dans les halls d’immeubles (art L.126-2 du code de la construction) ; - infractions à la police des transports ferroviaires (art L. 2241-1 du code des transports) ; Pour dresser les procès-verbaux de ces infractions, le policier municipal peut : - relever l’identité du contrevenant ; - rédiger un rapport sous l’autorité d’un officier de police judiciaire ; - conduire le contrevenant à un officier de police judiciaire en cas de flagrant délit.<br>- La loi (article L.511-1 CSI) prévoit aussi la possibilité pour les policiers municipaux de procéder à des inspections de bagages et à des palpations de sécurité. | - Interdit<br>- À défaut d’être d’OPJ, les agents de police municipale ne peuvent pas : - rédiger des actes d’enquête ; - constater des contraventions relatives à l’intégrité des personnes ; - procéder à des contrôles d’identité.<br>- Ils ne peuvent pas effectuer des missions de maintien de l’ordre. |
 <!-- /tableau -->
 
 <!-- p. 143 -->
@@ -2742,8 +2730,6 @@ En Italie, les carabiniers (111 000 policiers militarisés) et les membres de la
 En Espagne, la loi distingue trois catégories de forces : 1°) les forces de l’État, qui sont composées de la Guardia civil (force de 77 000 agents, à statut militaire)217 et du Cuerpo National de Policía de España (CNP, force civile de 65 000 agents dépendant du ministère de l’intérieur). Le CNP assure le maintien de l’ordre et le respect des lois en milieu urbain, mais à la différence de la Garde civile en milieu rural, n’exerce pas ses compétences sur l’ensemble du territoire espagnol. 2°) Quatre communautés autonomes disposent de leur propre corps de police, dont elles ont l’entière responsabilité : Îles Canaries (Corps général de la police canarienne, depuis 2010), Catalogne (Police de la Généralité, Mossos d’Esquadra, depuis 1983, 21 000 agents), Navarre (Police forale de Navarre, depuis 1987, 1000 agents) et Pays basque (Police du Pays basque, Ertzaintza, depuis 1982, 65 000 agents). Par ailleurs, cinq communautés autonomes disposent fonctionnellement d’une unité de police qui reste dépendante organiquement de l’État218 : Andalousie, Aragon, Asturies, Communauté valencienne, Galice. 3°) En complément, des polices municipales (68 000 agents, souvent armés), exercent les missions de proximité, aux côtés des autres forces de sécurité, avec des compétences de police judiciaire très réduites. Seules les villes de plus de 5 000 habitants peuvent décider de créer une police municipale. Dans les petites villes et villages, ce rôle est dévolu à la Garde civile ou aux polices des communautés autonomes. La création d’une police municipale suppose l’autorisation du ministre chargé de l’administration territoriale.
 
 La France appartient, par l’organisation de ses forces de sécurité intérieure, à ce troisième groupe.
-
-⁂
 
 En l’absence de données d’activité qui permettraient de déterminer l’action de ces polices, il est difficile d’émettre un avis sur les choix retenus en matière de positionnement des polices municipales au sein des forces de sécurité intérieure. Les choix retenus par les Britanniques, les Néerlandais et les Belges se justifient par un recours à la doctrine du « community policing », qui donne une place prédominante aux missions de police de proximité. En revanche, l’Espagne, l’Italie et la France, qui disposent de polices municipales agissant en complément des autres forces de sécurité intérieure, ne semblent pas mettre en avant un tel choix de doctrine.
 
@@ -3653,9 +3639,7 @@ En témoigne les actions de proximité entreprises ces dernières années qui pe
 
 moderne et raccordé au commissariat de police depuis janvier 2019 permettant, sur réquisition judiciaire, l’extraction d’images pour les faits délictuels commis dans les espaces vidéo-protégés,
 
-- l’extension du réseau de vidéo-protection de l’espace public
-
-(28 caméras) menée dans le cadre du déploiement de la police de sécurité au quotidien (PSQ) et sur la base d’un diagnostic partagé avec la Police nationale,
+- l’extension du réseau de vidéo-protection de l’espace public (28 caméras) menée dans le cadre du déploiement de la police de sécurité au quotidien (PSQ) et sur la base d’un diagnostic partagé avec la Police nationale,
 
 - la réalisation de plusieurs programmes de travaux établis en lien avec la Police nationale en vue de favoriser la sécurisation de l’espace public et de faciliter les interventions de police (création de voies de
 
@@ -3969,21 +3953,17 @@ Un renvoi d’images est effectif au sein de la salle de commandement de l’Hô
 
 La police municipale est autorisée à détenir et porter toutes les armes que les lois et règlements autorisent. La ville de Perpignan détient à ce jour :
 
-• 154 pistolets semi automatiques de type Glock (PSA),
+- 154 pistolets semi automatiques de type Glock (PSA),
 
-• 10 Lanceurs de balles de défense de type Flashball (LBD),
+- 10 Lanceurs de balles de défense de type Flashball (LBD),
 
-• 12 pistolets à impulsions électriques de type Taser (PIE),
+- 12 pistolets à impulsions électriques de type Taser (PIE),
 
-• 136 bâtons télescopiques de défense (BTD),
+- 136 bâtons télescopiques de défense (BTD),
 
-• 155 générateurs d’aérosol incapacitant lacrymogène petite contenance
+- 155 générateurs d’aérosol incapacitant lacrymogène petite contenance (GAIL),
 
-(GAIL),
-
-• 46 générateurs d’aérosol incapacitant lacrymogène grande contenance
-
-(GAIL+)
+- 46 générateurs d’aérosol incapacitant lacrymogène grande contenance (GAIL+)
 
 Chaque agent de police municipale est autorisé à, et doit, porter 1 PSA, 1 BTD (et/ou un bâton de défense à poignée latérale de type tonfa) et 1 GAIL pour toutes les missions de voie publique.
 
@@ -3991,17 +3971,17 @@ Les moyens d’armement LBD, PIE et GAIL+ sont des armes de dotations collective
 
 Concernant les habilitations des agents de police municipale :
 
-• 151 agents sont habilités au PSA (04 agents en attente de port d’arme)
+- 151 agents sont habilités au PSA (04 agents en attente de port d’arme)
 
-• 151 agents habilités au GAIL
+- 151 agents habilités au GAIL
 
-• 136 agents habilité au BTD (et/ou Tonfa)
+- 136 agents habilité au BTD (et/ou Tonfa)
 
-• 69 agents habilités au LBD
+- 69 agents habilités au LBD
 
-• 65 agents habilités au PIE
+- 65 agents habilités au PIE
 
-• 107 agents habilités au GAIL+
+- 107 agents habilités au GAIL+
 
 <!-- p. 212 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->

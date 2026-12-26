@@ -136,46 +136,46 @@ Le secrétariat d’État chargé de la mer a pour mission de poursuivre la mise
 
 Ce Document de Politique Transversale (DPT) « Politique maritime de la France » fait partie des 14 documents de politique transversale présentés en annexes du projet de loi de finances 2023. Il reprend dans sa présentation les orientations générales de la SNML 2017-2022 qui donnent une direction aux politiques publiques sur la mer et le littoral et une réponse nationale aux objectifs européens fixés par deux directives-cadre. Ces orientations générales, déclinées au travers de documents stratégiques des quatre façades en métropole, s’appliquent également aux outre-mers qui apportent leurs spécificités dans la mise en œuvre au travers des documents stratégiques de bassins maritimes ultramarins. Les actions menées dans le cadre de ces orientations générales mobilisent, non seulement les services de l’État à tous les échelons territoriaux et les collectivités territoriales (celles de l’intérieur comme celles du littoral, en métropole et dans les outre-mers), mais aussi les acteurs de la mer, du littoral et les scientifiques. Elles sont organisées selon les 4 axes transversaux de la SNML :
 
-##### • Axe 1 : S’appuyer sur la connaissance et l’innovation ;
+- Axe 1 : S’appuyer sur la connaissance et l’innovation ;
 
-##### • Axe 2 : Développer des territoires maritimes et littoraux durables et résilients ;
+- Axe 2 : Développer des territoires maritimes et littoraux durables et résilients ;
 
-##### • Axe 3 : Soutenir et valoriser les initiatives et lever les freins ;
+- Axe 3 : Soutenir et valoriser les initiatives et lever les freins ;
 
-##### • Axe 4 : Promouvoir une vision française au sein de l’Union européenne et dans les négociations internationales et porter les enjeux nationaux,
+- Axe 4 : Promouvoir une vision française au sein de l’Union européenne et dans les négociations internationales et porter les enjeux nationaux,
 
 ##### Un cinquième axe, transversal aux précédents, est constitué par les régimes de retraite et de sécurité sociale des marins.
 
 ##### Le total des programmes contribuant au présent DPT se répartit sur les six principaux thèmes d’action suivants :
 
-##### • Retraite et sécurité sociale des marins (820 millions d’euros d’AE) ;
+- Retraite et sécurité sociale des marins (820 millions d’euros d’AE) ;
 
-##### • Administration, gouvernance (390 millions d’euros d’AE) ;
+- Administration, gouvernance (390 millions d’euros d’AE) ;
 
-##### • Recherche, Formation et Culture (350 millions d’euros d’AE) ;
+- Recherche, Formation et Culture (350 millions d’euros d’AE) ;
 
-##### • Contrôles d’activité et sûreté maritime (300 millions d’euros d’AE, dont une partie au titre de la lutte contre les pollutions marines et contre les pêches illégales) ;
+- Contrôles d’activité et sûreté maritime (300 millions d’euros d’AE, dont une partie au titre de la lutte contre les pollutions marines et contre les pêches illégales) ;
 
-##### • Soutien à l’économie bleue (260 millions d’euros d’AE) ;
+- Soutien à l’économie bleue (260 millions d’euros d’AE) ;
 
-##### • Protection de l’environnement marin et littoral (80 millions d’euros d’AE).
+- Protection de l’environnement marin et littoral (80 millions d’euros d’AE).
 
 ##### Les principales contributions budgétaires (chiffres AE LFI 2022) des ministères à cette politique maritime sont :
 
 - Ministères chargés de la transition écologique, énergétique, de la mer, de l’aménagement du territoire : 1,3 Md€ en AE pour la politique maritime, représentant 7 % du total des AE de ces ministères ;
 
-##### • Ministère en charge de la recherche, de l’enseignement supérieur : 302 M€ en AE pour la politique maritime, représentant 1,2 % du total des AE de ce ministère ;
+- Ministère en charge de la recherche, de l’enseignement supérieur : 302 M€ en AE pour la politique maritime, représentant 1,2 % du total des AE de ce ministère ;
 
-##### • Ministère en charge des comptes publics : 184 M€ en AE pour la politique maritime, représentant 0,1 % du total des AE de ce ministère ;
+- Ministère en charge des comptes publics : 184 M€ en AE pour la politique maritime, représentant 0,1 % du total des AE de ce ministère ;
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2023 Présentation stratégique de la politique transversale Politique maritime de la France DPT 9 -->
 
-##### • Ministère de l’Intérieur : 132 M€ en AE pour la politique maritime, représentant 0,4 % du total des AE de ce ministère ;
+- Ministère de l’Intérieur : 132 M€ en AE pour la politique maritime, représentant 0,4 % du total des AE de ce ministère ;
 
-##### • Ministère des Armées : 103 M€ en AE pour la politique maritime, représentant 0,2 % du total des AE de ce ministère ;
+- Ministère des Armées : 103 M€ en AE pour la politique maritime, représentant 0,2 % du total des AE de ce ministère ;
 
-##### • Services du Premier ministre : 52 M€ en AE consacrés à la politique maritime, représentant 0,4 % du total des AE de ces services.
+- Services du Premier ministre : 52 M€ en AE consacrés à la politique maritime, représentant 0,4 % du total des AE de ces services.
 
 ##### Il est à noter que ce document de politique transversale ne prend pas en compte la dépense fiscale représentée par les exonérations fiscales diverses adoptées en soutien de l’économie bleue,
 

@@ -1230,8 +1230,6 @@ La Cour formule les recommandations suivantes :
 
 \3. (recommandation nouvelle) adopter un nouveau schéma pluriannuel de stratégie immobilière (SPSI) pour les services centraux des ministères économiques et financiers (SG – MEFSIN).
 
-•
-
 <!-- p. 47 -->
 
 # Chapitre III

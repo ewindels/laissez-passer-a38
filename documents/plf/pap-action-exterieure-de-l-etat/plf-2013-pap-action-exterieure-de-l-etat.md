@@ -747,9 +747,7 @@ b. Dans le domaine des armes biologiques et chimiques :
 
 - poursuivre l’action de la France dans les différentes enceintes concernées, ainsi que la concertation avec nos proches partenaires et l’Union européenne sur ces dossiers ;
 
-- participer activement à la troisième conférence d’examen de la Convention pour l’interdiction des armes chimiques
-
-(CIAC) qui se tiendra en avril 2013 à La Haye. Cette Conférence fournira l’occasion d’une évaluation approfondie du régime de la Convention depuis son entrée en vigueur en 1997, avec pour objectif de renforcer la lutte contre la prolifération des armes chimiques. L’accent sera mis en particulier sur  le renforcement du régime de vérification industrielle mis en place par la CIAC, le suivi des développements scientifiques et techniques ayant un impact potentiel sur l’application de la Convention, l’universalisation et enfin l’amélioration des méthodes de travail des organes de l’Organisation pour l’interdiction des armes chimiques (Conseil exécutif notamment) ;
+- participer activement à la troisième conférence d’examen de la Convention pour l’interdiction des armes chimiques (CIAC) qui se tiendra en avril 2013 à La Haye. Cette Conférence fournira l’occasion d’une évaluation approfondie du régime de la Convention depuis son entrée en vigueur en 1997, avec pour objectif de renforcer la lutte contre la prolifération des armes chimiques. L’accent sera mis en particulier sur le renforcement du régime de vérification industrielle mis en place par la CIAC, le suivi des développements scientifiques et techniques ayant un impact potentiel sur l’application de la Convention, l’universalisation et enfin l’amélioration des méthodes de travail des organes de l’Organisation pour l’interdiction des armes chimiques (Conseil exécutif notamment) ;
 
 - poursuivre en 2013 la mise en œuvre des décisions prises par la VIIème Conférence d’examen de la CIAB en 2011 en continuant de mettre l’accent sur la mise en œuvre nationale, la promotion des normes dans le domaine de la sécurité et de la sûreté biologiques et le développement de voies d’amélioration alternatives à la vérification.
 
@@ -4527,9 +4525,7 @@ Plusieurs instruments permettent à la France d’être un acteur important dans
 
 - des actions de veille et de valorisation de la science française, confiées aux services scientifiques des ambassades et aux centres de recherche en sciences humaines et sociales ;
 
-- la présence de la France dans les grandes enceintes scientifiques, dont les Conventions intergouvernementales
-
-(Institut Polaire) et les Programmes mondiaux de recherche, en particulier ceux portant sur le climat (programme géosphère-biosphère, programme international sur les dimensions humaines du changement global, etc.).
+- la présence de la France dans les grandes enceintes scientifiques, dont les Conventions intergouvernementales (Institut Polaire) et les Programmes mondiaux de recherche, en particulier ceux portant sur le climat (programme géosphère-biosphère, programme international sur les dimensions humaines du changement global, etc.).
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2013 -->

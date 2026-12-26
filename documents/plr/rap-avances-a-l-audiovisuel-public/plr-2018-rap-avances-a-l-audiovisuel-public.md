@@ -46,7 +46,8 @@ La présente annexe au projet de loi de règlement est prévue aux 4° et 5° de
 
 Elle comporte :
 
-– les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2018 ; – le développement et la justification des recettes constatées pour le compte.
+- les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2018 ;
+- le développement et la justification des recettes constatées pour le compte.
 
 ### Pour chacun des programmes du compte, la présente annexe :
 
@@ -58,9 +59,11 @@ associées Les crédits consommés (autorisations d’engagement [AE] et crédit
 
 ### Intègre le rapport annuel de performances (RAP) qui comporte les éléments suivants :
 
-– le bilan stratégique du programme ;
+- le bilan stratégique du programme ;
 
-– les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ; – le tableau de suivi des CP associés aux AE ; – la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
+- les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ;
+- le tableau de suivi des CP associés aux AE ;
+- la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
 
@@ -2945,7 +2948,7 @@ Nombre de vidéos de l'INA vues sur toutes les plateformes en ligne grand public
 
 Le présent objectif, qui correspond à la mission que l’INA s’est vu confier par la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, comporte deux indicateurs de performance :
 
-### – Part des fonds menacés de dégradation, sauvegardés en numérique
+- Part des fonds menacés de dégradation, sauvegardés en numérique
 
 Fin 2002, une cartographie des fonds en danger avait été élaborée par le cabinet Veritas, qui a servi de base à l’élaboration des COM 1 et 2 tout en fixant la fin du plan de sauvegarde et de numérisation (PSN) à l’horizon 2015. Le « périmètre initial » de ce plan de sauvegarde couvrait les fonds télévisuels ainsi que les fonds radiophoniques conservés sur des supports obsolètes.
 
@@ -2959,7 +2962,7 @@ L’objectif est de sauvegarder 91 % des fonds menacés à l’horizon 2019 et d
 
 Fin 2018, l’indicateur de suivi N°1, défini dans le COM 4 intitulé « Part des fonds audiovisuels sauvegardés en numérique - exécution du PSN » est de 86,61 % pour un objectif prévisionnel de 84 %.
 
-### – Nombre de vidéos vues en ligne par le grand public
+### Nombre de vidéos vues en ligne par le grand public
 
 L’un des objectifs du COM 3 était de restituer au public, dans le respect des ayants-droits, les images et les sons qui constituent la mémoire collective de ces soixante dernières années. Cet objectif sera poursuivi dans le cadre du COM 4 pour la période 2015-2019.
 

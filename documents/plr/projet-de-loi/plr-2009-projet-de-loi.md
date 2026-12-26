@@ -2304,13 +2304,9 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2010 à l’excepti
 
 « Prêts à des Etats étrangers » (259 949 031,23 €), « Avances à divers services de l’État ou organismes gérant des services publics » (32 500 000 €), « Prêts et avances à des particuliers ou à des organismes privés » (22 548 479,37 €) ;
 
-- d’un solde débiteur de 7 251 031,75 € relatif au compte de commerce « Lancement de certains matériels
+- d’un solde débiteur de 7 251 031,75 € relatif au compte de commerce « Lancement de certains matériels aéronautiques et de certains matériels d’armement complexes» ;
 
-aéronautiques et de certains matériels d’armement complexes» ;
-
-- d’un solde débiteur de 5 806 682,94 € afférent au compte d’opérations monétaires « Pertes et bénéfices
-
-de change ».
+- d’un solde débiteur de 5 806 682,94 € afférent au compte d’opérations monétaires « Pertes et bénéfices de change ».
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2009 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->

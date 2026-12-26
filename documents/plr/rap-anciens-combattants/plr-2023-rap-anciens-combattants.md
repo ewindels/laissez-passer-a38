@@ -1252,11 +1252,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 4 088 808 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1880,9 +1876,7 @@ n / Prévisions
 
 -1 -2 -3 (4) =(3) - (1)
 
-- (2) -1 -2 -3 (4) = (3) - (1) -
-
-(2)
+- (2) -1 -2 -3 (4) = (3) - (1) - (2)
 
 Subventions
 
@@ -1966,9 +1960,7 @@ me
 
 -1 -2 -3 (4) =(3) - (1)
 
-- (2) -1 -2 -3 (4) = (3) - (1) -
-
-(2)
+- (2) -1 -2 -3 (4) = (3) - (1) - (2)
 
 Subventions pour œuvres sociales - hors effort de R & T (ONAC-VG)
 
@@ -3935,11 +3927,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

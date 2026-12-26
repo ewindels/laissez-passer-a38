@@ -600,9 +600,7 @@ Trois dispositions de l’article premier de la loi Tepa bénéficient au salari
 
 - l’exonération des revenus perçus de l’assiette de l’impôt sur le revenu (article 81 quater nouveau du code général des impôts),
 
-- la réduction de cotisations salariales (article L. 241-17 nouveau du code de la sécurité sociale),
-
-(1) Le terme désigne l’écart entre le coût salarial total supporté par l’employeur et le revenu net disponible du salarié. Cet écart est notamment constitué des cotisations et contributions sociales et de l’impôt sur le revenu.
+- la réduction de cotisations salariales (article L. 241-17 nouveau du code de la sécurité sociale), (1) Le terme désigne l’écart entre le coût salarial total supporté par l’employeur et le revenu net disponible du salarié. Cet écart est notamment constitué des cotisations et contributions sociales et de l’impôt sur le revenu.
 
 <!-- p. 27 -->
 <!-- entete-page: — 28 — -->
@@ -2159,7 +2157,7 @@ Le tableau suivant précise la distribution par déciles de revenu fiscal de ré
 
 <!-- p. 89 -->
 
-—  90  —
+- 90 —
 
 <!-- tableau id=p089-t118 pages=89 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -3293,9 +3291,7 @@ Le décompte des heures supplémentaires est l’une des questions les plus comp
 
 - l’organisation de la durée de travail par cycles,
 
-- la réduction du temps de travail par l’attribution de jours de réduction du temps de travail sur une période de quatre semaines,
-
-(1) Indépendamment du repos compensateur remplaçant la majoration de leur rémunération, les heures supplémentaires peuvent également ouvrir droit à un repos compensateur autonome, dont les conditions d’ouverture assez complexes ne présentent pas d’intérêt s’agissant de la présente démarche d’évaluation.
+- la réduction du temps de travail par l’attribution de jours de réduction du temps de travail sur une période de quatre semaines, (1) Indépendamment du repos compensateur remplaçant la majoration de leur rémunération, les heures supplémentaires peuvent également ouvrir droit à un repos compensateur autonome, dont les conditions d’ouverture assez complexes ne présentent pas d’intérêt s’agissant de la présente démarche d’évaluation.
 
 <!-- p. 138 -->
 <!-- entete-page: — 139 — -->

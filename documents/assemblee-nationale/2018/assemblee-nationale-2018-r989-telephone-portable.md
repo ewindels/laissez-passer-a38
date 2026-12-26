@@ -40,8 +40,6 @@ PAR MME CATHY RACON-BOUZON,
 
 Députée.
 
-——
-
 Voir le numéro :
 
 Assemblée nationale :  941.
@@ -88,7 +86,7 @@ A.  LA GÉNÉRALISATION DE L’USAGE DU TÉLÉPHONE PORTABLE CHEZ
 
 LES ENFANTS ET ADOLESCENTS
 
-● En 2017, la part des jeunes de 12 à 17 ans équipés d’un smartphone s’est établie à 86 %, après avoir quadruplé en six ans, selon les données figurant dans le Baromètre du numérique de 2017 (1). Au total, 92 % de cette classe d’âge détient un téléphone mobile. Cette percée du smartphone parmi les jeunes s’avère fulgurante, et plus rapide encore que celle constatée dans l’ensemble de la population. Parallèlement, la part des jeunes de 12 à 17 ans disposant d’une tablette a également fortement augmenté au cours des dernières années, pour atteindre désormais 48 %.
+- En 2017, la part des jeunes de 12 à 17 ans équipés d’un smartphone s’est établie à 86 %, après avoir quadruplé en six ans, selon les données figurant dans le Baromètre du numérique de 2017 (1). Au total, 92 % de cette classe d’âge détient un téléphone mobile. Cette percée du smartphone parmi les jeunes s’avère fulgurante, et plus rapide encore que celle constatée dans l’ensemble de la population. Parallèlement, la part des jeunes de 12 à 17 ans disposant d’une tablette a également fortement augmenté au cours des dernières années, pour atteindre désormais 48 %.
 
 ÉVOLUTION DU TAUX D’ÉQUIPEMENT DES JEUNES DE 12 À 17 ANS
 
@@ -145,7 +143,7 @@ Si l’on ne dispose pas de statistiques précises auprès des jeunes de moins d
 <!-- p. 8 -->
 <!-- entete-page: — 8 — -->
 
-● Au risque d’énoncer une évidence, il faut rappeler que désormais, le téléphone mobile, et plus particulièrement le smartphone, ne sert plus simplement à téléphoner, mais qu’il a une multitude d’usages, qu’il s’agisse de naviguer sur internet, de prendre des photos ou de faire des films, de visionner des vidéos, de télécharger des applications, ou encore d’échanger des messages écrits, par le biais de messages SMS ou de messageries instantanées (WhatsApp, Snapchat, Messenger…).
+- Au risque d’énoncer une évidence, il faut rappeler que désormais, le téléphone mobile, et plus particulièrement le smartphone, ne sert plus simplement à téléphoner, mais qu’il a une multitude d’usages, qu’il s’agisse de naviguer sur internet, de prendre des photos ou de faire des films, de visionner des vidéos, de télécharger des applications, ou encore d’échanger des messages écrits, par le biais de messages SMS ou de messageries instantanées (WhatsApp, Snapchat, Messenger…).
 
 Le smartphone est devenu l’instrument privilégié de connexion à internet pour les jeunes : 76 % des jeunes de 12 à 17 ans se connectent plutôt à internet avec leur smartphone, contre 15 % avec un ordinateur. Ces taux sont portés à respectivement 81 % et 17 % pour les 18-24 ans. La répartition entre ces modes de connexion s’inverse au-delà de 40 ans, alors que 37 % des 40-59 ans se connecte le plus souvent avec un smartphone, contre 52 % avec l’ordinateur, et que ces taux sont de respectivement 19 % et 68 % pour les 60-69 ans.
 
@@ -159,9 +157,7 @@ B.  LES QUESTIONS SOULEVÉES PAR CETTE ÉVOLUTION
 
 \1.  Des enjeux pédagogiques, disciplinaires et de climat scolaire
 
-● Le large développement de l’usage des téléphones portables concerne surtout les collégiens, mais n’épargne pas les élèves d’école primaire, même si l’on ne dispose pas de données chiffrées précises. Or, l’usage des portables dans l’enceinte des établissements scolaires peut soulever de réelles difficultés dans les
-
-(1) Étude sur les données personnelles des jeunes sur internet réalisée par l’association Génération numérique et la Commission nationale de l’informatique et des libertés (CNIL) en juin 2017, auprès de 6 417 jeunes de 11 à 18 ans. (2) La loi relative à la protection des données personnelles, adoptée par l’Assemblée nationale le 14 mai dernier et dont le Conseil constitutionnel a été saisi le 16 mai dernier, fixe à 15 ans l’âge à partir duquel un mineur peut s’inscrire sur un réseau social sans que le consentement de ses parents ne soit requis.
+- Le large développement de l’usage des téléphones portables concerne surtout les collégiens, mais n’épargne pas les élèves d’école primaire, même si l’on ne dispose pas de données chiffrées précises. Or, l’usage des portables dans l’enceinte des établissements scolaires peut soulever de réelles difficultés dans les (1) Étude sur les données personnelles des jeunes sur internet réalisée par l’association Génération numérique et la Commission nationale de l’informatique et des libertés (CNIL) en juin 2017, auprès de 6 417 jeunes de 11 à 18 ans. (2) La loi relative à la protection des données personnelles, adoptée par l’Assemblée nationale le 14 mai dernier et dont le Conseil constitutionnel a été saisi le 16 mai dernier, fixe à 15 ans l’âge à partir duquel un mineur peut s’inscrire sur un réseau social sans que le consentement de ses parents ne soit requis.
 
 <!-- p. 9 -->
 <!-- entete-page: — 9 — -->
@@ -176,7 +172,7 @@ La possession de smartphones expose les élèves à la tentation d’aller cherc
 
 Une étude de 2015 publiée par la London School of Economics and Political Science (1), réalisée sur la base de données recueillies dans 91 établissements de quatre villes anglaises (Birmingham, Leicester, Londres et Manchester), tend à illustrer les effets négatifs de l’usage du téléphone portable dans le cadre des enseignements scolaires : cette étude montre que les résultats académiques des élèves augmentent après l’instauration de l’interdiction de l’usage du téléphone mobile et que l’amélioration des résultats est nettement plus marquée parmi les élèves qui se trouvent le plus en difficulté. Les auteurs de cette étude en concluent que la limitation de l’usage du téléphone portable à l’école peut constituer un moyen de réduire les inégalités dans l’éducation.
 
-● Par ailleurs, la présence et l’usage de ces objets coûteux dans les établissements scolaires – la dépense moyenne pour l’achat d’un smartphone est de l’ordre de 326 euros (2)  – risquent d’attiser les convoitises entre élèves et de favoriser les querelles, les rackets et les vols.
+- Par ailleurs, la présence et l’usage de ces objets coûteux dans les établissements scolaires – la dépense moyenne pour l’achat d’un smartphone est de l’ordre de 326 euros (2) – risquent d’attiser les convoitises entre élèves et de favoriser les querelles, les rackets et les vols.
 
 Les smartphones, par leurs fonctions d’appareil photo et vidéo et leur connexion à internet, peuvent également être utilisés dans le cadre de pratiques malveillantes des jeunes entre eux, ainsi que des élèves à l’encontre des enseignants ou des personnels éducatifs, relevant du cyberharcèlement. Les jeunes – de même que les enseignants – peuvent être filmés ou photographiés à leur insu,
 
@@ -189,7 +185,7 @@ Les smartphones, par leurs fonctions d’appareil photo et vidéo et leur connex
 
 et la diffusion des images ou vidéos sur les réseaux sociaux peut leur nuire et les affecter fortement.
 
-● Plus largement, l’utilisation des téléphones portables en dehors des cours pèse sur le climat scolaire, les élèves risquant de s’enfermer dans leur « bulle » pendant les récréations ou les pauses méridiennes, en pianotant sur leur portable au lieu d’échanger avec leurs camarades : les interactions entre enfants se réduisent, de même que leur activité physique. Nombre d’interlocuteurs auditionnés ont relevé que les ballons et les jeux étaient revenus dans les cours des établissements qui avaient décidé d’interdire l’usage des téléphones pendant les récréations, et que le climat scolaire s’était amélioré.
+- Plus largement, l’utilisation des téléphones portables en dehors des cours pèse sur le climat scolaire, les élèves risquant de s’enfermer dans leur « bulle » pendant les récréations ou les pauses méridiennes, en pianotant sur leur portable au lieu d’échanger avec leurs camarades : les interactions entre enfants se réduisent, de même que leur activité physique. Nombre d’interlocuteurs auditionnés ont relevé que les ballons et les jeux étaient revenus dans les cours des établissements qui avaient décidé d’interdire l’usage des téléphones pendant les récréations, et que le climat scolaire s’était amélioré.
 
 Enfin, l’usage du téléphone portable à l’école peut induire des inégalités entre les élèves, entre ceux qui en sont équipés et ceux qui ne le sont pas, ces derniers pouvant être mis à l’écart et ostracisés, ou du moins coupés de leurs camarades.
 
@@ -233,7 +229,7 @@ ESSENTIELLEMENT RÉSERVÉ À DES ACTIVITÉS PÉDAGOGIQUES
 
 A.  LE RENFORCEMENT DE L’ENCADREMENT DE L’USAGE DES TÉLÉPHONES PORTABLES
 
-● Une première mesure visant à limiter l’utilisation du téléphone portable à l’école a été adoptée en 2010, dans le cadre de la loi du 12 juillet 2010 portant engagement national pour l’environnement (1), dite aussi loi « Grenelle II ». Cette disposition s’inscrivait alors dans une démarche de protection de la santé publique, afin de réduire l’exposition des enfants aux ondes électromagnétiques émises par les appareils radioélectriques. L’article L. 511-5 du code de l’éducation dispose ainsi que l’utilisation du téléphone portable par un élève est interdite « durant toute activité d’enseignement et dans les lieux prévus par le règlement intérieur », dans les établissements du premier degré et dans les collèges.
+- Une première mesure visant à limiter l’utilisation du téléphone portable à l’école a été adoptée en 2010, dans le cadre de la loi du 12 juillet 2010 portant engagement national pour l’environnement (1), dite aussi loi « Grenelle II ». Cette disposition s’inscrivait alors dans une démarche de protection de la santé publique, afin de réduire l’exposition des enfants aux ondes électromagnétiques émises par les appareils radioélectriques. L’article L. 511-5 du code de l’éducation dispose ainsi que l’utilisation du téléphone portable par un élève est interdite « durant toute activité d’enseignement et dans les lieux prévus par le règlement intérieur », dans les établissements du premier degré et dans les collèges.
 
 La mise en œuvre de cette disposition par les établissements scolaires n’a pas donné lieu à un bilan exhaustif, s’agissant des lieux où s’applique généralement l’interdiction, notamment. Toutefois, le dispositif actuel présente une faille importante : il exclut l’usage du téléphone mobile pendant les activités d’enseignement, alors même que cette utilisation peut être pertinente lorsqu’elle est
 
@@ -244,11 +240,11 @@ La mise en œuvre de cette disposition par les établissements scolaires n’a p
 
 encadrée par l’enseignant et qu’elle intervient à des fins pédagogiques – que ce soit dans le cadre de l’éducation au numérique ou pour certains apprentissages. Plusieurs interlocuteurs de la Rapporteure ont ainsi souligné que des professeurs recourent au téléphone portable dans les enseignements qu’ils dispensent mais qu’ils se trouvent en quelque sorte « hors la loi », ce qui n’apparaît pas satisfaisant.
 
-● La présente proposition de loi vise à encadrer davantage l’usage du téléphone portable à l’école, en renversant la logique qui prévaut dans le droit existant : au principe d’autorisation, assorti d’exceptions, se substitue un principe d’interdiction, également accompagné d’exceptions. Cette disposition permet de donner une assise juridique plus forte à l’interdiction de l’usage du portable, en posant son principe dans la loi, tout en laissant aux établissements une certaine autonomie pour sa mise en œuvre : c’est au règlement intérieur qu’il revient de définir de façon expresse les lieux où l’usage du portable serait autorisé, dans les conditions qu’il précise.
+- La présente proposition de loi vise à encadrer davantage l’usage du téléphone portable à l’école, en renversant la logique qui prévaut dans le droit existant : au principe d’autorisation, assorti d’exceptions, se substitue un principe d’interdiction, également accompagné d’exceptions. Cette disposition permet de donner une assise juridique plus forte à l’interdiction de l’usage du portable, en posant son principe dans la loi, tout en laissant aux établissements une certaine autonomie pour sa mise en œuvre : c’est au règlement intérieur qu’il revient de définir de façon expresse les lieux où l’usage du portable serait autorisé, dans les conditions qu’il précise.
 
 La rédaction proposée permet également à mettre fin à l’interdiction de l’usage du téléphone portable à des fins pédagogiques pendant les activités d’enseignement.
 
-● L’entrée en vigueur de cette mesure doit donner lieu à des échanges au sein de l’ensemble de la communauté éducative, notamment à l’occasion de la révision des règlements intérieurs des établissements qu’elle nécessite. Il est essentiel d’assurer l’appropriation de la réforme par les personnels de l’éducation nationale (enseignants, personnels de direction, assistants d’éducation…), mais aussi par les élèves et leurs familles, afin qu’elle soit bien comprise et qu’elle suscite l’adhésion. Il ressort ainsi de plusieurs des auditions de la Rapporteure que ce sont parfois les parents qui sont les plus attachés à ce que leurs enfants puissent utiliser un mobile à l’école, afin d’être en mesure de les joindre à tout moment. C’est la raison pour laquelle le ministère de l’éducation prépare un vade-mecum sur la réforme proposée, pour expliquer ses enjeux, sa portée et son intérêt pour les élèves, et pour accompagner sa mise en œuvre.
+- L’entrée en vigueur de cette mesure doit donner lieu à des échanges au sein de l’ensemble de la communauté éducative, notamment à l’occasion de la révision des règlements intérieurs des établissements qu’elle nécessite. Il est essentiel d’assurer l’appropriation de la réforme par les personnels de l’éducation nationale (enseignants, personnels de direction, assistants d’éducation…), mais aussi par les élèves et leurs familles, afin qu’elle soit bien comprise et qu’elle suscite l’adhésion. Il ressort ainsi de plusieurs des auditions de la Rapporteure que ce sont parfois les parents qui sont les plus attachés à ce que leurs enfants puissent utiliser un mobile à l’école, afin d’être en mesure de les joindre à tout moment. C’est la raison pour laquelle le ministère de l’éducation prépare un vade-mecum sur la réforme proposée, pour expliquer ses enjeux, sa portée et son intérêt pour les élèves, et pour accompagner sa mise en œuvre.
 
 La présente réforme constitue aussi l’occasion d’aborder la question de l’exposition des jeunes aux écrans et la forme de dépendance, voire d’addiction, qu’elle peut susciter. Si ce sujet concerne l’école, au regard de son impact sur les apprentissages par les élèves et sur le climat scolaire, il interroge au premier chef les parents, qui sont en règle générale ceux qui dotent leurs enfants d’un téléphone. Or en la matière, l’on observe une sorte d’inversion des rôles sur ce sujet, alors que les enfants ont souvent une meilleure maîtrise technique de ces équipements que leurs parents et que ces derniers n’ont pas nécessairement connaissance des informations et fonctionnalités auxquelles leurs enfants ont accès sur leur téléphone. La mesure proposée par le présent texte, à la mise en œuvre de laquelle les parents d’élèves seront associés lors de la révision du règlement, offre l’opportunité pour débattre de ce sujet au sein des familles.
 
@@ -552,7 +548,7 @@ A.  LE PRINCIPE POSÉ PAR L’ARTICLE L. 511-5 DU CODE DE
 
 L’ÉDUCATION
 
-● Aux termes de l’article L. 511-5 du code de l’éducation, dans les écoles maternelles, les écoles élémentaires et les collèges, l’utilisation par un élève d’un téléphone mobile est interdite pendant toute activité d’enseignement et dans les lieux prévus par le règlement intérieur.
+- Aux termes de l’article L. 511-5 du code de l’éducation, dans les écoles maternelles, les écoles élémentaires et les collèges, l’utilisation par un élève d’un téléphone mobile est interdite pendant toute activité d’enseignement et dans les lieux prévus par le règlement intérieur.
 
 Cette disposition ne concerne donc pas les lycées. Par ailleurs, elle s’applique dans les établissements du premier degré et les collèges relevant de l’enseignement public, mais les établissements d’enseignement privés, qu’ils soient sous contrat avec l’éducation nationale ou hors contrat, ne se trouvent pas dans le champ de la mesure, au titre de leur autonomie d’organisation (1).
 
@@ -567,7 +563,7 @@ Les sorties scolaires, telles qu’une visite au musée, sont considérées comm
 
 dans un stade ou dans un gymnase), l’interdiction est applicable puisqu’il s’agit d’une activité d’enseignement.
 
-● Cette disposition a été introduite par l’article 183 de la loi du 12 juillet 2010 portant engagement national pour l’environnement, dite aussi loi « Grenelle II ». Figurant aux côtés de plusieurs mesures concernant l’exposition aux ondes électromagnétiques – obligation d’équiper les téléphones mobiles d’un « kit main libres », obligation de transmettre à l’occupant d’un logement les mesures d’exposition aux ondes antérieurement effectuées… – , elle s’inscrivait dans une démarche de protection de la santé des enfants.
+- Cette disposition a été introduite par l’article 183 de la loi du 12 juillet 2010 portant engagement national pour l’environnement, dite aussi loi « Grenelle II ». Figurant aux côtés de plusieurs mesures concernant l’exposition aux ondes électromagnétiques – obligation d’équiper les téléphones mobiles d’un « kit main libres », obligation de transmettre à l’occupant d’un logement les mesures d’exposition aux ondes antérieurement effectuées… – , elle s’inscrivait dans une démarche de protection de la santé des enfants.
 
 Ce même article 183 de la loi précitée a également introduit l’interdiction de toute publicité ayant pour but de promouvoir la vente, la mise à disposition, l’utilisation ou l’usage d’un téléphone mobile par des enfants de moins de quatorze ans, figurant à l’article L. 5231-3 du code de la santé publique.
 
@@ -577,7 +573,7 @@ RÈGLEMENT INTÉRIEUR
 
 \1.  Le contenu et les modalités d’élaboration du règlement intérieur
 
-● Aux termes de l’article L. 401-2 du code de l’éducation, dans chaque école et établissement d’enseignement public, le règlement intérieur précise les « conditions dans lesquelles est assuré le respect des droits et devoirs de chacun des membres de la communauté éducative », à savoir les personnels des écoles et établissements, les élèves et leurs parents, les collectivités territoriales ainsi que les acteurs institutionnels, économiques et sociaux associés au service public de l’éducation.
+- Aux termes de l’article L. 401-2 du code de l’éducation, dans chaque école et établissement d’enseignement public, le règlement intérieur précise les « conditions dans lesquelles est assuré le respect des droits et devoirs de chacun des membres de la communauté éducative », à savoir les personnels des écoles et établissements, les élèves et leurs parents, les collectivités territoriales ainsi que les acteurs institutionnels, économiques et sociaux associés au service public de l’éducation.
 
 Le contenu du règlement intérieur est défini de façon distincte pour les écoles et les collèges (1), compte tenu des différences liées à l’âge des élèves, mais il obéit aux mêmes principes : il rassemble et fixe dans un seul document l’ensemble des règles de vie dans l’établissement scolaire. Le règlement intérieur définit notamment les conditions dans lesquelles sont mis en œuvre le respect de l’obligation d’assiduité, le respect des principes de laïcité et de pluralisme, le devoir de tolérance et de respect d’autrui, les garanties de protection des enfants contre toute agression physique ou morale. Il fixe les heures d’entrée et de sortie des élèves, ainsi que les règles d’hygiène et de sécurité. Il dresse la liste des objets dangereux prohibés à l'intérieur des établissements et définit les modalités d’utilisation du téléphone mobile conformément à l'article L. 511-5 du code de l'éducation.
 
@@ -602,14 +598,14 @@ Le tableau ci-après présente les conditions d’élaboration du règlement int
 
 \2.  Les modalités d’application de l’interdiction du téléphone portable dans certains lieux
 
-● Au-delà de l’interdiction générale édictée pour les activités d’enseignement, c’est au règlement intérieur de chaque établissement qu’il revient de déterminer les lieux dans lesquels l’usage d’un téléphone mobile est prohibé. Le règlement intérieur définit la ou les zone(s) dans lesquelles cette utilisation est autorisée et/ou interdite, et le cas échéant les périodes autorisées et/ou interdites. Selon les établissements, l’utilisation du téléphone portable peut être proscrite dans les centres de documentation et d’information, à la cantine, ainsi que dans les couloirs et les cours de récréation. Il a d’ailleurs été indiqué à la Rapporteure que certains établissements avaient instauré une interdiction totale de l’utilisation du téléphone en leur sein – la régularité juridique de tels règlements s’avérant toutefois contestable au regard des dispositions actuelles.
+- Au-delà de l’interdiction générale édictée pour les activités d’enseignement, c’est au règlement intérieur de chaque établissement qu’il revient de déterminer les lieux dans lesquels l’usage d’un téléphone mobile est prohibé. Le règlement intérieur définit la ou les zone(s) dans lesquelles cette utilisation est autorisée et/ou interdite, et le cas échéant les périodes autorisées et/ou interdites. Selon les établissements, l’utilisation du téléphone portable peut être proscrite dans les centres de documentation et d’information, à la cantine, ainsi que dans les couloirs et les cours de récréation. Il a d’ailleurs été indiqué à la Rapporteure que certains établissements avaient instauré une interdiction totale de l’utilisation du téléphone en leur sein – la régularité juridique de tels règlements s’avérant toutefois contestable au regard des dispositions actuelles.
 
 <!-- p. 38 -->
 <!-- entete-page: — 38 — -->
 
 Les modalités pratiques de mise en œuvre de cette interdiction varient également selon les établissements. Le moyen le plus simple consiste à demander aux élèves d’éteindre leur téléphone et de le laisser au fond de leur cartable lorsqu’ils se trouvent en cours ou dans les lieux où l’usage est interdit. Les enseignants peuvent également recueillir les téléphones au début du cours, pour les restituer à la fin.
 
-● En cas de manquement des élèves à l’interdiction, se pose la question des sanctions susceptibles de s’appliquer. Ce sont les circonstances et le caractère répété ou non du manquement qui déterminent si une sanction est nécessaire et la forme qu’elle peut prendre, à savoir une punition scolaire ou une sanction disciplinaire.
+- En cas de manquement des élèves à l’interdiction, se pose la question des sanctions susceptibles de s’appliquer. Ce sont les circonstances et le caractère répété ou non du manquement qui déterminent si une sanction est nécessaire et la forme qu’elle peut prendre, à savoir une punition scolaire ou une sanction disciplinaire.
 
 Punitions scolaires et sanctions disciplinaires
 
@@ -636,7 +632,7 @@ L’USAGE DU PORTABLE, SAUF DANS LES LIEUX ET SELON LES MODALITÉS PRÉVUS PAR L
 
 A.  LE DISPOSITIF PROPOSÉ
 
-● Le présent article propose une nouvelle rédaction de l’article L. 511-5 du code de l’éducation, afin de poser le principe de l’interdiction de l’utilisation d’un téléphone mobile par un élève dans les écoles et collèges, tout en ménageant la possibilité d’exceptions expressément définies par le règlement intérieur de l’établissement.
+- Le présent article propose une nouvelle rédaction de l’article L. 511-5 du code de l’éducation, afin de poser le principe de l’interdiction de l’utilisation d’un téléphone mobile par un élève dans les écoles et collèges, tout en ménageant la possibilité d’exceptions expressément définies par le règlement intérieur de l’établissement.
 
 Cette mesure ne constitue pas une interdiction générale et absolue de détenir un téléphone portable dans l’enceinte d’une école ou d’un collège. Une telle disposition poserait d’ailleurs des difficultés pratiques pour des collégiens prenant des transports en commun, par exemple, qui pourraient avoir besoin d’avertir leurs parents en cas de modification de leurs horaires. Par ailleurs, édicter
 
@@ -651,7 +647,7 @@ une interdiction totale contreviendrait à l’objectif de la mesure, qui s’in
 
 La définition des lieux où il peut être dérogé au principe d’interdiction et des conditions de cette dérogation revient aux établissements scolaires, afin de leur laisser de la souplesse et de l’autonomie dans la mise en œuvre, compte tenu de leurs caractéristiques propres. Pour autant, l’objectif est bien de réserver l’usage du téléphone dans les établissements à des fins pédagogiques ; permettre son utilisation dans la cour de récréation, par exemple, ne semble pas conforme à l’esprit de la réforme ni aux objectifs poursuivis, notamment en termes d’amélioration du climat scolaire.
 
-● Comme dans le droit existant, la mesure s’applique aux écoles maternelles et élémentaires et aux collèges relevant de l’enseignement public, et non à ceux de l’enseignement privé.
+- Comme dans le droit existant, la mesure s’applique aux écoles maternelles et élémentaires et aux collèges relevant de l’enseignement public, et non à ceux de l’enseignement privé.
 
 Seuls les téléphones portables sont visés par l’interdiction prévue par l’article L. 511-5 ; néanmoins, il semble utile d’étendre cette interdiction à d’autres appareils susceptibles d’être connectés à internet, tels que les tablettes et les montres connectées, afin d’éviter un effet de substitution entre les équipements que les élèves apportent à l’école.
 
@@ -659,7 +655,7 @@ Le champ d’application de l’interdiction est défini par référence aux lie
 
 B.  LA MISE EN ŒUVRE DE LA MESURE
 
-● Le présent article imposera aux écoles et collèges de procéder à la révision de leur règlement intérieur, afin de définir expressément les lieux où l’usage du téléphone est autorisé, et non plus les lieux où cet usage est interdit.
+- Le présent article imposera aux écoles et collèges de procéder à la révision de leur règlement intérieur, afin de définir expressément les lieux où l’usage du téléphone est autorisé, et non plus les lieux où cet usage est interdit.
 
 Le processus de révision se déroule selon les mêmes modalités que celui d’élaboration du règlement intérieur, présenté supra : c’est au conseil d’école, pour les écoles maternelles et primaires, et au conseil d’administration, pour les collèges, qu’il revient de voter la révision du règlement proposée par le directeur d’école ou la commission permanente dans les collèges (1). De par la composition de ces conseils (personnels de l’établissement, parents d’élèves, élus, et, pour les collèges, élèves), la révision du règlement suppose nécessairement l’implication de l’ensemble de la communauté éducative. Par ailleurs, les règlements intérieurs des établissements peuvent préciser des modalités de concertation dans le cadre de leur procédure de révision.
 
@@ -687,7 +683,7 @@ de la rentrée, et dans le cadre des heures de vie de classe pour les élèves d
 
 Une telle concertation doit permettre l’appropriation de la mesure par l’ensemble de la communauté éducative. Elle peut être aussi l’occasion de débattre de l’usage du téléphone mobile dans l’enceinte de l’établissement par les adultes – qu’il s’agisse des personnels de l’éducation nationale ou des parents – afin d’en favoriser une utilisation raisonnée, dans un souci d’exemplarité et de pédagogie.
 
-● La mise en œuvre pratique de la mesure d’interdiction relève de la responsabilité de l’établissement, comme dans le droit existant. Il ne semble pas opportun de définir une modalité unique, comme par exemple le recours à des casiers pour y laisser les téléphones. Cette option imposerait d’ailleurs aux collectivités territoriales de mobiliser des moyens financiers conséquents, lorsque les établissements n’en sont pas dotés, et impliquerait de disposer d’espaces adaptés pour leur installation, ce qui n’est pas toujours possible. De plus, comme l’ont souligné plusieurs interlocuteurs de la Rapporteure, cette solution pourrait conduire à des risques accrus de vols, tous les appareils étant concentrés dans un même lieu.
+- La mise en œuvre pratique de la mesure d’interdiction relève de la responsabilité de l’établissement, comme dans le droit existant. Il ne semble pas opportun de définir une modalité unique, comme par exemple le recours à des casiers pour y laisser les téléphones. Cette option imposerait d’ailleurs aux collectivités territoriales de mobiliser des moyens financiers conséquents, lorsque les établissements n’en sont pas dotés, et impliquerait de disposer d’espaces adaptés pour leur installation, ce qui n’est pas toujours possible. De plus, comme l’ont souligné plusieurs interlocuteurs de la Rapporteure, cette solution pourrait conduire à des risques accrus de vols, tous les appareils étant concentrés dans un même lieu.
 
 Il apparaît par ailleurs nécessaire que le ministère de l’éducation nationale clarifie le cadre juridique de la confiscation, afin de mettre fin aux incertitudes entourant son application. Il s’agit en effet d’un moyen de sanction adapté et utile, lorsqu’il est utilisé de façon proportionnée, d’autant qu’il permet d’impliquer les parents dans le cadre de la restitution et d’engager un dialogue avec eux.
 
@@ -928,11 +924,11 @@ En conséquence, la commission des Affaires culturelles et de l’Éducation dem
 
 - Association de parents d'élèves de l'enseignement libre (APEL) – M. Christophe Abraham, secrétaire général et chargé des relations avec le Parlement
 
-#  Webpedago – M. Vincent Olivier, directeur
+# Webpedago – M. Vincent Olivier, directeur
 
  Ministère de l’éducation nationale – Direction générale de l’enseignement scolaire – Service du budget, de la performance et des établissements – Mme Françoise Petreault, sous-directrice de la vie scolaire, des établissements et des actions socio-éducatives, et Mme Liv Lionet, cheffe du bureau du fonctionnement des écoles et des établissements, de la vie scolaire, des relations avec les parents d’élèves et de la réglementation
 
-#  Canopé – M. Jean-Marie Panazol, directeur général, Mme Olivia
+# Canopé – M. Jean-Marie Panazol, directeur général, Mme Olivia
 
 Lemarchand, directrice générale adjointe, M. Jean-Michel Perron, directeur de la recherche et du développement sur les usages du numérique éducatif, et Mme Virginie Sassoon, médiateur de ressources et services co-designer
 
@@ -942,7 +938,7 @@ Lemarchand, directrice générale adjointe, M. Jean-Michel Perron, directeur de 
 
 - Association des départements de France (ADF) – Mme Valérie Nouvel, vice-présidente du département de la Manche, Mme Gaëlle Charlemandrier, conseiller pour la culture, le sport et les collèges, et Mme Ann-Gaëlle Werner-Bernard, conseillère pour les relations avec le Parlement
 
-#  Ministère de l’éducation nationale – Direction du numérique pour
+# Ministère de l’éducation nationale – Direction du numérique pour
 
 l’éducation – M. Jean-Marc Merriaux, directeur, et M. Jean-Yves Capul, chef du service du développement du numérique éducatif
 
@@ -969,7 +965,7 @@ politiques publiques
 
 - Apple France – M. Vincent Bellissen, directeur pour l’éducation, et Mme Marie-Laure Daridan, directrice des affaires publiques
 
-# – Alliance française des industries du numérique (AFNUM) – Mme Maxence Demerlé, déléguée générale
+- Alliance française des industries du numérique (AFNUM) – Mme Maxence Demerlé, déléguée générale
 
 - Samsung – Mme Florence Catel, directrice de la communication et des affaires publiques
 
@@ -981,7 +977,7 @@ politiques publiques
 
 - Syndicat général de l’éducation nationale - CFDT (SGEN-CFDT) – M. Guillaume Touzé et Mme Sylvie Perron, représentants syndicaux
 
-#  Direction générale de la santé – Mme Delphine Caamano, adjointe à la
+# Direction générale de la santé – Mme Delphine Caamano, adjointe à la
 
 cheffe de bureau de l’environnement extérieur et des produits chimiques, sous-direction de la prévention des risques liée à l’environnement, Madame Alice Kopel, chargée de mission au sein du même bureau
 

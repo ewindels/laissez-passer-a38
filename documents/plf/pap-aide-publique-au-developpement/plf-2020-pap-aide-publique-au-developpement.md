@@ -1894,8 +1894,6 @@ Sont exclues du périmètre :
 
 L'APD transitant par les associations faîtières de collectivités (Régions de France, France urbaine, Assemblée des départements de France,
 
-➢
-
 Les délégations de la DAECT aux postes diplomatiques pour organiser des assises bilatérales de la coopération décentralisée ;
 
 - l'AFD sur du budget « taxe sur les transactions financières » et non sur le P. 209. A titre d'information, ce montant s'élevait à 4,8M€ en 2018.

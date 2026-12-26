@@ -269,7 +269,7 @@ Le CAS distingue trois catégories d’amendes :
 
 - les amendes forfaitaires majorées, dites AFM, soit l’ensemble des amendes n’ayant pas été payées spontanément par les contrevenants, qu’elles soient issues ou non du contrôle automatisé. Majorées, elles sont confiées à des comptables publics pour leur recouvrement.
 
-• Les AF radars
+- Les AF radars
 
 Le produit des amendes forfaitaires perçues par la voie des systèmes automatisés de contrôle et de sanction de la vitesse (les AF radars) est affecté au CAS « contrôle de la circulation et du stationnement routiers ». En application de l’article 49 modifié de la loi n°2005-1719 du 30 décembre 2005 de finances pour 2006, le montant affecté au CAS est plafonné et le solde des amendes « radars » est affecté à l’Agence de financement des infrastructures de transport de France, l’AFIFTF.
 
@@ -280,7 +280,7 @@ Comme en 2014, la LFI 2015 dispose que le produit des AF radars est affecté dan
 <!-- p. 15 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE CIRCULATION ET DU STATIONNEMENT ROUTIER 15 -->
 
-• Les AF hors radars et AFM
+- Les AF hors radars et AFM
 
 C’est sur ce produit des amendes forfaitaires hors radars et des AF majorées de toute nature, que sont affectés les 45 M€ versés à l’ACSé pour financer le FIPD12.
 
@@ -621,7 +621,9 @@ La programmation des dépenses relatives au fonctionnement du FNPC a été estim
 
 - des dépenses liées à l’informatique pour couvrir les besoins suivants :
 
-• maintenance en conditions opérationnelles du système FNCP • poursuite du marché d’assistance à maîtrise d’ouvrage du projet FAETON • conduite de projet pour l’évolution et l’adaptation de l’application FAETON et ses possibilités de convergence avec le système FNPC
+- maintenance en conditions opérationnelles du système FNCP
+- poursuite du marché d’assistance à maîtrise d’ouvrage du projet FAETON
+- conduite de projet pour l’évolution et l’adaptation de l’application FAETON et ses possibilités de convergence avec le système FNPC
 
 ###### 1.2.2.3 Programme 753-PVé (contrôle et modernisation de la politique de la circulation et du stationnement routiers)
 

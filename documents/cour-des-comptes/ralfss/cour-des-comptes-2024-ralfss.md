@@ -26,8 +26,6 @@ errata: []
 
 ##### Mai 2024
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2024 – mai 2024 -->
 
@@ -213,8 +211,6 @@ errata: []
   - B - Un taux de pauvreté élevé — p. 445
 - Liste des abréviations — p. 451
 <!-- /sommaire -->
-
-•
 
 <!-- p. 9 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2024 – mai 2024 -->
@@ -1404,8 +1400,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE S
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du FSV par leurs auditeurs externes (Cour des comptes pour les branches et l’activité de recouvrement du régime général, commissaires aux comptes pour la plupart des autres régimes et pour le FSV52).
 
-⁂
-
 En application de l’article LO. 111-4-6 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur les tableaux d’équilibre de l’exercice 2023 établis par la DSS, qui seront soumis à l’approbation du Parlement dans le projet de loi d’approbation des comptes de la sécurité et sociale pour l’année 2023.
 
 À l’issue de ces vérifications dans les délais contraints d’examen des comptes et sur le fondement des éléments d’information qui lui ont été communiqués par la direction de la sécurité sociale, la Cour estime que les tableaux d’équilibre précités fournissent une représentation cohérente des recettes, des dépenses et du solde qui en découle au regard des comptes arrêtés par les entités relevant de leurs périmètres respectifs. Elle formule néanmoins les observations suivantes :
@@ -1434,8 +1428,6 @@ Cette opinion affecte l’appréciation qui peut être portée sur la ligne « f
 
 Dans ses opinions sur les comptes des autres branches du régime général de sécurité sociale, la Cour a constaté des anomalies comptables de moindre importance, ainsi que des insuffisances d’éléments probants à l’appui des montants comptabilisés dues à l’insuffisante capacité des dispositifs de contrôle interne à prévenir ou à détecter les erreurs d’attribution et de calcul des prestations sociales.
 
-⁂
-
 [^53]: 53 Voir Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2023, mai 2024.
 
 <!-- p. 71 -->
@@ -1451,9 +1443,7 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE S
 
 - d’une certification par la Cour (régime général de sécurité sociale, régime des pensions civiles et militaires de l’État, régimes de retraite de l’Assemblée nationale et du Sénat) ;
 
-- d’une certification par un ou plusieurs commissaires aux comptes
-
-(15 régimes et le FSV) ;
+- d’une certification par un ou plusieurs commissaires aux comptes (15 régimes et le FSV) ;
 
 - d’un audit « contractuel » -non conforme aux dispositions applicables qui prévoient un audit « légal »-, effectué par les commissaires aux comptes de l’organisme auquel la gestion de ces régimes a été déléguée55.
 
@@ -1616,13 +1606,9 @@ En deuxième lieu, le report à nouveau s’est dégradé de 2,5 Md€ (- 149,4 
 
 L’endettement financier net de la sécurité sociale, qui correspond à la différence entre passif59 et actif financiers60, a atteint 113,4 Md€ au 31 décembre 2023. Il enregistre une dégradation de 9,3 Md€, après trois années d’augmentation (7,4 Md€ en 2022, 4,6 Md€ en 2021, 36,0 Md€ en 2020). Cette réduction recouvre notamment :
 
-- une augmentation de l’endettement financier net de la Cades
+- une augmentation de l’endettement financier net de la Cades (7,3 Md€), qui s’établit à 148,0 Md€ au 31 décembre 2023, ses passifs financiers ayant augmenté de 6,4 Md€61, tandis que ses actifs financiers ont diminué de 0,9 Md€62 ;
 
-(7,3 Md€), qui s’établit à 148,0 Md€ au 31 décembre 2023, ses passifs financiers ayant augmenté de 6,4 Md€61, tandis que ses actifs financiers ont diminué de 0,9 Md€62 ;
-
-- une diminution de l’endettement financier net du régime général
-
-(14,7 Md€), qui s’établit à 5,9 Md€ au 31 décembre 2023, dont 1,5 Md€ portés par l’Acoss. Cette évolution reflète la nette diminution des dettes financières de l’Acoss (14,0 Md€ fin 2023 contre 26,3 Md€ fin 2022, dépôts compris), dont le plafond autorisé d’emprunt a été réduit de 65 Md€ à 45 Md€ en 2023. Pour une part, ces emprunts ont pour contrepartie des disponibilités, dont l’Acoss a maintenu le niveau par précaution (12,7 Md€ contre 10,3 Md€ fin 2022).
+- une diminution de l’endettement financier net du régime général (14,7 Md€), qui s’établit à 5,9 Md€ au 31 décembre 2023, dont 1,5 Md€ portés par l’Acoss. Cette évolution reflète la nette diminution des dettes financières de l’Acoss (14,0 Md€ fin 2023 contre 26,3 Md€ fin 2022, dépôts compris), dont le plafond autorisé d’emprunt a été réduit de 65 Md€ à 45 Md€ en 2023. Pour une part, ces emprunts ont pour contrepartie des disponibilités, dont l’Acoss a maintenu le niveau par précaution (12,7 Md€ contre 10,3 Md€ fin 2022).
 
 L’actif circulant est par ailleurs stable (109,3 Md€ contre 106,9 Md€ en 2022).
 
@@ -1639,8 +1625,6 @@ Conformément aux dispositions de l’article LO. 111-4-6 du code de la sécurit
 À cette fin, la Cour s’assure du correct établissement du tableau de situation patrimoniale à partir des données comptables des entités entrant dans son champ, de l’élimination de l’ensemble des actifs et des passifs réciproques de ces entités, de la pertinence des autres retraitements des données comptables effectués au regard des principes comptables et de la permanence des méthodes mises en œuvre. De manière générale, elle apprécie la qualité de l’information procurée au Parlement dans le cadre et à l’appui du tableau de situation patrimoniale.
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale, du FSV, de la Cades et du FRR par leurs auditeurs externes (la Cour, s’agissant des branches et de l’activité de recouvrement du régime général, et les commissaires aux comptes respectifs des autres régimes, du FSV, de la Cades et du FRR).
-
-⁂
 
 En application du 2° de l'article LO. 111-4-6 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur le projet de tableau de situation patrimoniale au 31 décembre 2023 établi par la DSS, qui figurera dans le rapport soumis à l’approbation du Parlement dans le projet de loi d’approbation des comptes de la sécurité sociale pour 2023, ainsi que sur les éléments d’information qui lui ont été transmis.
 
@@ -5898,9 +5882,7 @@ Montant des prestations légales versées :
 
 - 142,3 Md€ pour la branche vieillesse ;
 
-- 81,8 Md€, pour la branche famille dont 50,9 Md€ pour le compte de tiers
-
-(État, départements, etc.).
+- 81,8 Md€, pour la branche famille dont 50,9 Md€ pour le compte de tiers (État, départements, etc.).
 
 Nombre de sollicitations traitées ou reçues, quel que soit le canal
 
