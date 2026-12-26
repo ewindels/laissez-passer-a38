@@ -1,11 +1,5 @@
-{"controle": "cellules-indiscernables", "tableau": "p007-t153"}
 {"controle": "chevron-seul", "tableau": "p007-t153"}
 {"controle": "chevron-seul", "tableau": "p008-t154"}
-{"controle": "contradiction", "tableaux": ["plf-2006-pap-anciens-combattants#p007-t153", "plf-2006-pap-anciens-combattants#p038-t244", "plf-2006-pap-anciens-combattants#p043-t222"]}
-{"controle": "contradiction", "tableaux": ["plf-2006-pap-anciens-combattants#p007-t153", "plf-2006-pap-anciens-combattants#p039-t101", "plf-2006-pap-anciens-combattants#p043-t222"]}
-{"controle": "contradiction", "tableaux": ["plf-2006-pap-anciens-combattants#p007-t153", "plf-2006-pap-anciens-combattants#p040-t174"]}
-{"controle": "contradiction", "tableaux": ["plf-2006-pap-anciens-combattants#p007-t153", "plf-2006-pap-anciens-combattants#p040-t343"]}
-{"controle": "contradiction", "tableaux": ["plf-2006-pap-anciens-combattants#p007-t153", "plf-2006-pap-anciens-combattants#p043-t222"]}
 {"controle": "en-tete-repete", "tableau": "p006-t163"}
 {"controle": "en-tete-repete", "tableau": "p017-t475"}
 {"controle": "en-tete-repete", "tableau": "p020-t470"}
@@ -13,9 +7,4 @@
 {"controle": "en-tete-repete", "tableau": "p058-t387"}
 {"controle": "en-tete-repete", "tableau": "p071-t583"}
 {"controle": "en-tete-repete", "tableau": "p081-t251"}
-{"controle": "somme-des-actions", "tableau": "p010-t244"}
-{"controle": "somme-des-actions", "tableau": "p010-t408"}
-{"controle": "somme-des-actions", "tableau": "p038-t244"}
-{"controle": "somme-des-actions", "tableau": "p040-t174"}
-{"controle": "somme-des-actions", "tableau": "p040-t343"}
 {"controle": "sous-code-sans-niveau", "tableau": "p038-t244"}

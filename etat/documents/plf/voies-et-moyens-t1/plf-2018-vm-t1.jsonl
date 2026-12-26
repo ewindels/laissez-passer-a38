@@ -1,36 +1,9 @@
-{"controle": "cellules-indiscernables", "tableau": "p016-t199"}
-{"controle": "cellules-indiscernables", "tableau": "p019-t186"}
-{"controle": "cellules-indiscernables", "tableau": "p028-t186"}
-{"controle": "cellules-indiscernables", "tableau": "p037-t186"}
-{"controle": "cellules-indiscernables", "tableau": "p038-t200"}
-{"controle": "cellules-indiscernables", "tableau": "p042-t186"}
 {"controle": "chevron-seul", "tableau": "p014-t191"}
 {"controle": "chevron-seul", "tableau": "p026-t493"}
 {"controle": "chevron-seul", "tableau": "p074-t145"}
 {"controle": "chevron-seul", "tableau": "p082-t381"}
-{"controle": "contradiction", "tableaux": ["plf-2018-vm-t1#p019-t186", "plf-2018-vm-t1#p028-t186", "plf-2018-vm-t1#p037-t186", "plf-2018-vm-t1#p042-t186"]}
 {"controle": "en-tete-repete", "tableau": "p007-t619"}
 {"controle": "en-tete-repete", "tableau": "p183-t157"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:1-impot-sur-le-revenu"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:2-autres-impots-directs-percus-par-voie-d-emission-de-roles"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:2-impot-sur-les-societes"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:3-impot-sur-les-societes"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:3-taxe-sur-la-valeur-ajoutee"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:3bis-contribution-sociale-sur-les-benefices"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:4-autres-impots-directs-et-taxes-assimilees"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:5-taxe-interieure-de-consommation-sur-les-produits-energetiques"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:6-taxe-sur-la-valeur-ajoutee"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:7-enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:a-recettes-fiscales"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:d-recettes-non-fiscales"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:e-prelevements-sur-les-recettes-de-l-etat"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:f-fonds-de-concours-et-recettes-assimilees"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:prelevement-sur-les-recettes-de-l-etat-au-profit-de-l-union-europeenne"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t199", "tag": "composante:prelevements-sur-les-recettes-de-l-etat-au-profit-des-collectivites-territoriales"}
-{"controle": "hors-vocabulaire", "tableau": "p019-t186", "tag": "composante:remboursements-de-prime-pour-l-emploi"}
-{"controle": "hors-vocabulaire", "tableau": "p046-t186", "tag": "composante:autres-impots-directs-percus-par-voie-d-emission-de-roles"}
-{"controle": "hors-vocabulaire", "tableau": "p047-t186", "tag": "composante:autres-impots-directs-et-taxes-assimilees"}
-{"controle": "hors-vocabulaire", "tableau": "p054-t200", "tag": "composante:enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
 {"controle": "montant-en-double", "tableau": "p013-t212"}
 {"controle": "montant-en-double", "tableau": "p125-t176"}
 {"controle": "plusieurs-montants", "tableau": "p136-t171"}
