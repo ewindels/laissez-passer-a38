@@ -36,6 +36,10 @@ valeurs:
     nom: Ménage
   entreprise-et-menage:
     nom: Entreprise et ménage
+  foyer-fiscal:
+    nom: Foyer fiscal
+  succession:
+    nom: Succession
   local:
     nom: Local
   parcelle:

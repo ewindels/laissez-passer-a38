@@ -30,6 +30,9 @@ valeurs:
     # le produit auquel on renonce : une exonération de cotisations, une dépense fiscale
   beneficiaires:
     nom: Bénéficiaires
+  redevables:
+    nom: Redevables
+    # ceux qui paient l'impôt : l'unité dit s'ils se comptent en foyers fiscaux, en successions…
   # Pour ne pas bloquer les autres familles (à créer quand elles sont taggées) :
   # depense, solde, emplois (ETPT), schema-d-emplois,
   # entrees, sorties, plafond, valeur-d-indicateur.
