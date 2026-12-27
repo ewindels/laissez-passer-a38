@@ -36,6 +36,7 @@ Un détecteur n'entre qu'après 50 anomalies tirées au hasard et vérifiées co
 | `en-tete-repete` | deux colonnes avec le même en-tête |
 | `chevron-seul` | une rangée dont la première cellule n'est que « › » (`docs/format.md`, § 5.5) |
 | `montant-en-double` | une cellule qui imprime deux fois le même montant |
+| `montant-illisible` | une cellule de nombres et de tirets qui ne se lit pas comme un nombre : rangées fondues, colonnes collées ou montant mal espacé |
 | `plusieurs-montants` | plusieurs montants dans une cellule : une suite de chiffres au-delà de 10^15, plusieurs nombres décimaux, ou une cellule que sa rangée et sa colonne disent faite de deux montants |
 | `rangee-coupee` | un libellé ou une cellule de texte qui continue sur la rangée suivante |
 | `sous-code-sans-niveau` | une sous-action (« 04-60 ») au niveau de son action (« 04 ») |

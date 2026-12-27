@@ -107,6 +107,7 @@
 {"controle": "en-tete-repete", "tableau": "p702-t653"}
 {"controle": "montant-en-double", "tableau": "p159-t513"}
 {"controle": "montant-en-double", "tableau": "p330-t139"}
+{"controle": "montant-illisible", "tableau": "p148-t604"}
 {"controle": "nombres-isoles", "page": 132}
 {"controle": "nombres-isoles", "page": 133}
 {"controle": "nombres-isoles", "page": 136}

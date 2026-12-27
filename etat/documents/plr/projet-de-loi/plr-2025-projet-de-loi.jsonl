@@ -1,6 +1,7 @@
 {"controle": "donnee-en-tete", "tableau": "p069-t227"}
 {"controle": "en-tete-repete", "tableau": "p013-t143"}
 {"controle": "en-tete-repete", "tableau": "p047-t171"}
+{"controle": "montant-illisible", "tableau": "p047-t171"}
 {"controle": "nombres-isoles", "page": 15}
 {"controle": "nombres-isoles", "page": 20}
 {"controle": "nombres-isoles", "page": 22}
