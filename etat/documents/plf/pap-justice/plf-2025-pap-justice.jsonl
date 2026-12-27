@@ -3,6 +3,10 @@
 {"controle": "chevron-seul", "tableau": "p153-t546"}
 {"controle": "chevron-seul", "tableau": "p154-t219"}
 {"controle": "chevron-seul", "tableau": "p154-t469"}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-justice#p017-t239", "plf-2025-pap-justice#p285-t254", "plf-2025-pap-justice#p287-t254"]}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-justice#p017-t239", "plf-2025-pap-justice#p285-t385", "plf-2025-pap-justice#p287-t254"]}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-justice#p285-t254", "plf-2025-pap-justice#p287-t254"]}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-justice#p285-t385", "plf-2025-pap-justice#p287-t254"]}
 {"controle": "en-tete-repete", "tableau": "p054-t636"}
 {"controle": "en-tete-repete", "tableau": "p104-t697"}
 {"controle": "en-tete-repete", "tableau": "p155-t198"}

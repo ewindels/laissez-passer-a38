@@ -1,3 +1,14 @@
 {"controle": "en-tete-repete", "tableau": "p100-t275"}
 {"controle": "en-tete-repete", "tableau": "p102-t128"}
+{"controle": "hors-vocabulaire", "tableau": "p017-t577", "tag": "composante:decalage-comptable"}
+{"controle": "hors-vocabulaire", "tableau": "p017-t577", "tag": "composante:exercice-anterieur"}
+{"controle": "hors-vocabulaire", "tableau": "p017-t577", "tag": "composante:exercice-courant"}
+{"controle": "hors-vocabulaire", "tableau": "p017-t577", "tag": "composante:exercice-precedent"}
+{"controle": "hors-vocabulaire", "tableau": "p017-t577", "tag": "composante:hors-prelevement-a-la-source"}
+{"controle": "hors-vocabulaire", "tableau": "p017-t577", "tag": "composante:pfo-pfu"}
+{"controle": "hors-vocabulaire", "tableau": "p017-t577", "tag": "composante:plus-values-immobilieres"}
+{"controle": "hors-vocabulaire", "tableau": "p027-t614", "tag": "composante:autres"}
+{"controle": "hors-vocabulaire", "tableau": "p027-t614", "tag": "composante:transfert-a-l-afitf"}
+{"controle": "hors-vocabulaire", "tableau": "p027-t614", "tag": "composante:transfert-ile-de-france-mobilites-ex-stif"}
+{"controle": "hors-vocabulaire", "tableau": "p030-t388", "tag": "composante:compensation-audiovisuel-public"}
 {"controle": "montant-en-double", "tableau": "p086-t198"}
