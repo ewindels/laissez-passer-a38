@@ -948,7 +948,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 40 | 36 | 36 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c01 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Objectif :** Aider les anciens combattants
 - **Bénéficiaires 2012 :** 169 200 ménages
@@ -968,7 +968,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c02 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -988,7 +988,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider à la prise en charge familiale des personnes âgées
 - **Bénéficiaires 2012 :** 1 690 ménages
@@ -1008,7 +1008,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c04 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider à l’amélioration du logement
 - **Bénéficiaires 2012 :** 8 700 ménages
@@ -1034,7 +1034,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 330 | 340 | 350 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes modestes âgées ou invalides
 - **Bénéficiaires 2012 :** 6 085 200 ménages
@@ -1054,7 +1054,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les personnes ayant des enfants mariés à charge
 - **Bénéficiaires 2012 :** 5 510 ménages
@@ -1082,7 +1082,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 075 | 580 | 345 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les personnes vivant seules et ayant eu des enfants à charge
 - **Bénéficiaires 2012 :** 3 960 180 ménages
@@ -1102,7 +1102,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 295 | 330 | 370 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c02 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Objectif :** Aider les anciens combattants
 - **Bénéficiaires 2012 :** 578 000 ménages
@@ -1122,7 +1122,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 360 | 375 | 390 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes invalides
 - **Bénéficiaires 2012 :** 1 370 000 ménages
@@ -1146,7 +1146,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 100 | 110 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les personnes ayant des enfants à charge et dont le conjoint est décédé
 - **Bénéficiaires 2012 :** 170 800 ménages
@@ -1166,7 +1166,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 96 | 105 | 110 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes ayant des enfants invalides à charge
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
@@ -1187,7 +1187,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 430 | 490 | 535 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les personnes vivant seules et ayant des enfants à charge
 - **Bénéficiaires 2012 :** 1 460 000 ménages
@@ -1209,7 +1209,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 155 | 1 240 | 1 330 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c04 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les associations d’intérêt général
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150) ; Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -1234,7 +1234,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 134 | 148 | 150 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c01 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Aider les organisations syndicales
 - **Bénéficiaires 2012 :** 1 553 000 ménages
@@ -1254,7 +1254,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 025 | 1 125 | 1 235 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider la garde des jeunes enfants
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
@@ -1275,7 +1275,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers la rente survie et l’épargne handicap
 - **Bénéficiaires 2012 :** 48 400 ménages
@@ -1295,7 +1295,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 330 | 280 | 235 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c04 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
@@ -1320,7 +1320,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 38 | 42 | 46 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c01 -->
 - **Mission et programme :** Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l’État et du secteur public local (P156)
 - **Objectif :** Orienter certains contribuables vers les centres de gestion agréés
 - **Bénéficiaires 2012 :** 75 340 entreprises
@@ -1340,7 +1340,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 220 | 260 | 280 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes dépendantes
 - **Bénéficiaires 2012 :** 370 330 ménages
@@ -1360,7 +1360,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 380 | 1 480 | 1 580 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer les emplois de service à la personne
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -1381,7 +1381,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 230 | 235 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c04 -->
 - **Mission et programme :** Enseignement scolaire / Vie de l’élève (P230)
 - **Objectif :** Aider les familles
 - **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Enseignement technique agricole (P143)
@@ -1406,7 +1406,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 170 | 130 | 130 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Développer le financement des entreprises sur capitaux
 - **Bénéficiaires 2012 :** 81 090 ménages
@@ -1426,7 +1426,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 54 | 35 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c02 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2012 :** 40 430 ménages
@@ -1446,7 +1446,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 42 | 26 | 26 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider le secteur touristique
 - **Bénéficiaires 2012 :** 14 330 ménages
@@ -1466,7 +1466,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 110 | 660 | 660 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Diminuer la consommation énergétique des logements
 - **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
@@ -1491,7 +1491,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 37 | 31 | 26 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Favoriser le versement de la prestation compensatoire sous forme de capital
 - **Bénéficiaires 2012 :** 11 795 ménages
@@ -1511,7 +1511,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 470 | 380 | 380 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c02 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** 19 450 ménages
@@ -1531,7 +1531,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 4 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2012 :** 8 310 entreprises et ménages
@@ -1551,7 +1551,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 900 | 2 400 | 2 210 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c04 -->
 - **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
 - **Objectif :** Aider les personnes actives aux revenus modestes
 - **Bénéficiaires 2012 :** 6 325 015 ménages
@@ -1571,7 +1571,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 38 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital des PME d’un territoire donné
 - **Bénéficiaires 2012 :** 26 580 ménages
@@ -1595,7 +1595,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser les reprises d’entreprises
 - **Bénéficiaires 2012 :** 3 125 ménages
@@ -1615,7 +1615,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c02 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Favoriser les créations et reprises d’entreprises par des chômeurs
 - **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et du tourisme (P134)
@@ -1636,7 +1636,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Aide à l’accès au logement (P109)
 - **Objectif :** Favoriser l’accès des personnes modestes à la location d’un logement
 - **Bénéficiaires 2012 :** 42 080 ménages
@@ -1656,7 +1656,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 36 | 28 | 28 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c04 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider les personnes âgées ou handicapées, prévenir les risques technologiques.
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -1681,7 +1681,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 4 | 3 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante (P231)
 - **Objectif :** Développer l’enseignement supérieur (étudiants modestes)
 - **Bénéficiaires 2012 :** 31 890 ménages
@@ -1701,7 +1701,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** 14 ménages
@@ -1721,7 +1721,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 12 | 11 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** 28 390 ménages
@@ -1741,7 +1741,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c04 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2012 :** 4 250 ménages
@@ -1765,7 +1765,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 200 | 205 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante (P231)
 - **Objectif :** Développer l’enseignement supérieur
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles (P142)
@@ -1786,7 +1786,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur hôtelier social
 - **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -1807,7 +1807,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 25 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c03 -->
 - **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
 - **Objectif :** Aider le secteur audiovisuel (production)
 - **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
@@ -1828,7 +1828,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 9 | 11 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital des PME d’un territoire donné
 - **Bénéficiaires 2012 :** 3 250 ménages
@@ -1852,7 +1852,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 000 | 2 035 | 2 070 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c01 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer les emplois de service à la personne
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
@@ -1873,7 +1873,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 995 | 1 640 | 1 175 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider à l’acquisition de son logement
 - **Bénéficiaires 2012 :** 2 080 900 ménages
@@ -1893,7 +1893,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c03 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
 - **Bénéficiaires 2012 :** 345 ménages
@@ -1913,7 +1913,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 25 | 26 | 26 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c04 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
 - **Bénéficiaires 2012 :** 3 160 ménages
@@ -1937,7 +1937,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 104 | 150 | 180 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c01 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Augmenter l’offre de logements locatifs
 - **Bénéficiaires 2012 :** 29 100 ménages
@@ -1957,7 +1957,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 430 | 600 | 660 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Augmenter l’offre de logements locatifs
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -1977,7 +1977,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 215 | 300 | 330 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Augmenter l’offre de logements locatifs
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -1997,7 +1997,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
 - **Objectif :** Aider le secteur piscicole
 - **Bénéficiaires 2012 :** 11 ménages
@@ -2021,7 +2021,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 208 | 300 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** 5 640 ménages
@@ -2041,7 +2041,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c02 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Paysages, eau et biodiversité (P113)
 - **Objectif :** Favoriser la protection des espaces naturels
 - **Bénéficiaires 2012 :** 390 ménages
@@ -2061,7 +2061,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 16 | 22 | 22 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c03 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Développement et amélioration de l’offre de logement
 - **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
@@ -2082,7 +2082,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 11 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c04 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Développement et amélioration de l’offre de logement
 - **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
@@ -2107,7 +2107,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** 325 ménages
@@ -2127,7 +2127,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | 35 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Augmenter l’offre de logements locatifs
 - **Bénéficiaires 2012 :** 0 ménages
@@ -2149,7 +2149,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 290 | 300 | 310 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c03 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** 495 000 ménages
@@ -2169,7 +2169,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c04 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider les secteurs artistique et sportif
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2195,7 +2195,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2215,7 +2215,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c02 -->
 - **Mission et programme :** Direction de l’action du Gouvernement / Coordination du travail gouvernemental (P129)
 - **Objectif :** Aider les bénéficiaires de récompenses civiles et militaires
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2235,7 +2235,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 470 | 1 300 | 1 300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne des salariés vers le capital de leur entreprise
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2259,7 +2259,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 305 | 315 | 325 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c01 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer l’apprentissage
 - **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Enseignement scolaire public du second degré (P141) ; Recherche et enseignement supérieur / Vie étudiante (P231)
@@ -2280,7 +2280,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 38 | 38 | 38 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c02 -->
 - **Mission et programme :** Enseignement scolaire / Enseignement scolaire public du second degré (P141)
 - **Objectif :** Augmenter les stages en entreprises
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Vie étudiante (P231)
@@ -2301,7 +2301,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 290 | 300 | 310 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c03 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Aider les entreprises à financer la restauration de leurs salariés
 - **Bénéficiaires 2012 :** 3 500 000 ménages
@@ -2321,7 +2321,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 55 | 55 | 55 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider les entreprises à financer les vacances de leurs salariés
 - **Bénéficiaires 2012 :** 3 690 000 ménages
@@ -2345,7 +2345,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c01 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Inciter les salariés à utiliser les transports en commun pour le trajet domicile-travail
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
@@ -2366,7 +2366,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 200 | 1 200 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les personnes ayant élevé au moins trois enfants
 - **Bénéficiaires 2012 :** 3 000 000 ménages
@@ -2387,7 +2387,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c03 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Aider les allocataires de la médaille d’honneur du travail
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2407,7 +2407,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 350 | 350 | 355 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c04 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Objectif :** Aider les personnes allocataires d’indemnités pour accidents du travail ou maladies professionnelles
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2431,7 +2431,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Augmenter la mobilité des salariés
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2451,7 +2451,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c02 -->
 - **Mission et programme :** Sécurités / Sécurité civile (P161)
 - **Objectif :** Aider les sapeurs-pompiers volontaires
 - **Bénéficiaires 2012 :** 195 320 ménages
@@ -2471,7 +2471,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 86 | 86 | 86 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider les expatriés (salariés)
 - **Bénéficiaires 2012 :** 130 737 ménages
@@ -2491,7 +2491,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c04 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Objectif :** Aider les anciens combattants
 - **Missions et programmes à titre subsidiaire :** Anciens combattants, mémoire et liens avec la nation / Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale (P158)
@@ -2516,7 +2516,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 30 | 34 | 34 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c01 -->
 - **Mission et programme :** Défense / Préparation et emploi des forces (P178)
 - **Objectif :** Augmenter le nombre de réservistes, de personnes accomplissant un service civique ou une autre forme de volontariat
 - **Missions et programmes à titre subsidiaire :** Sécurités / Gendarmerie nationale (P152)
@@ -2537,7 +2537,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2555,7 +2555,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Favoriser les créations et reprises d’entreprises
 - **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et du tourisme (P134)
@@ -2576,7 +2576,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 115 | 120 | 125 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Renforcer l’attractivité du territoire
 - **Bénéficiaires 2012 :** 9 840 ménages
@@ -2600,7 +2600,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 220 | 230 | 235 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante (P231)
 - **Objectif :** Aider les étudiants qui travaillent. Développer l’emploi estudiantin.
 - **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Enseignement scolaire public du second degré (P141)
@@ -2621,7 +2621,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 7 | 8 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c02 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Objectif :** Aider les personnes victimes de l’amiante
 - **Bénéficiaires 2012 :** 13 750 ménages
@@ -2641,7 +2641,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer les emplois de service à la personne
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2661,7 +2661,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 680 | 1 150 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c04 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Augmenter les heures supplémentaires
 - **Bénéficiaires 2012 :** 9 031 740 ménages
@@ -2685,7 +2685,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser la réutilisation de matériels informatiques
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2705,7 +2705,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 220 | 250 | 275 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c02 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Favoriser la rupture conventionnelle du contrat de travail
 - **Bénéficiaires 2012 :** 287 300 ménages
@@ -2725,7 +2725,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers la préparation de la retraite
 - **Bénéficiaires 2012 :** 385 ménages
@@ -2745,7 +2745,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 13 | 14 | 14 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c04 -->
 - **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
 - **Objectif :** Inciter les militaires à une seconde carrière professionnelle
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2765,7 +2765,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c05 -->
 - **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
 - **Objectif :** Accompagner la politique de redéploiement des armées
 - **Bénéficiaires 2012 :** 550 ménages
@@ -2789,7 +2789,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 14 | 14 | 14 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes dépendantes
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2809,7 +2809,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c02 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Objectif :** Aider les personnes victimes des essais nucléaires
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2831,7 +2831,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 55 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Aide à l’accès au logement (P109)
 - **Objectif :** Aider les allocataires d’aides au logement
 - **Bénéficiaires 2012 :** 5 069 000 ménages
@@ -2851,7 +2851,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 900 | 1 950 | 1 950 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c04 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider la garde des jeunes enfants
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -2877,7 +2877,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 45 | 45 | 45 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c01 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
 - **Objectif :** Aider les allocataires de prestations d’assistance et d’assurance
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2897,7 +2897,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 335 | 350 | 365 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c02 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Aider les personnes en longue-maladie indemnisées par la sécurité sociale
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2917,7 +2917,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 130 | 130 | 130 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes dépendantes
 - **Bénéficiaires 2012 :** 1 200 000 ménages
@@ -2937,7 +2937,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 45 | 50 | 55 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c04 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes handicapées
 - **Bénéficiaires 2012 :** 134 000 ménages
@@ -2957,7 +2957,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c05 -->
 - **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
 - **Objectif :** Inciter à la reprise d’un emploi
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -2981,7 +2981,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c01 -->
 - **Mission et programme :** Immigration, asile et intégration / Intégration et accès à la nationalité française (P104)
 - **Objectif :** Aider les anciens migrants à se réinsérer dans leur pays d’origine
 - **Bénéficiaires 2012 :** 0 ménages
@@ -3001,7 +3001,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 6 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales (P304)
 - **Objectif :** Aider les personnes actives au revenus modestes dans les départements et collectivité d’Outre mer
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3023,7 +3023,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser les créations d’entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -3043,7 +3043,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c04 -->
 - **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
 - **Objectif :** Inciter à la reprise d’un emploi
 - **Bénéficiaires 2012 :** 537 720 ménages
@@ -3063,7 +3063,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser les reprises d’entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3089,7 +3089,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 215 | 3 430 | 3 600 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes retraitées
 - **Bénéficiaires 2012 :** 13 695 305 ménages
@@ -3111,7 +3111,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 140 | 140 | 140 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les assistants maternels
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3131,7 +3131,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 34 | 34 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Développer la distribution de stock-options
 - **Bénéficiaires 2012 :** 9 000 ménages
@@ -3151,7 +3151,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser la cession d’entreprises par leurs créateurs
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -3169,7 +3169,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 8 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c05 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Développer la distribution d’actions gratuites
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3193,7 +3193,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c01 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Augmenter l’épargne des salariés dans le capital de leur entreprise ou pour la retraite
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3211,7 +3211,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider les personnes retraitées à acquérir leur logement
 - **Missions et programmes à titre subsidiaire :** Engagements financiers de l’État / Épargne (P145)
@@ -3238,7 +3238,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 820 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c01 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Conserver et améliorer le patrimoine immobilier. Faciliter l’accès de personnes handicapées. Protéger les locaux des effets de l’amiante
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et mobilité durables / Prévention des risques (P181)
@@ -3259,7 +3259,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 26 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
 - **Bénéficiaires 2012 :** 56 300 ménages
@@ -3279,7 +3279,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 51 | 51 | 51 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
 - **Bénéficiaires 2012 :** 101 000 ménages
@@ -3303,7 +3303,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
 - **Bénéficiaires 2012 :** 3 000 ménages
@@ -3323,7 +3323,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 331 | 300 | 270 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Augmenter l’offre de logements locatifs
 - **Bénéficiaires 2012 :** 290 000 ménages
@@ -3343,7 +3343,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 26 | 18 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
 - **Bénéficiaires 2012 :** 40 000 ménages
@@ -3363,7 +3363,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 9 | 9 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c04 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Augmenter l’offre de logements loués dans certaines zones
 - **Bénéficiaires 2012 :** 7 200 ménages
@@ -3387,7 +3387,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Paysages, eau et biodiversité (P113)
 - **Objectif :** Favoriser l’entretien des espaces naturels
 - **Bénéficiaires 2012 :** 260 ménages
@@ -3407,7 +3407,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
 - **Bénéficiaires 2012 :** 26 000 ménages
@@ -3427,7 +3427,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
 - **Bénéficiaires 2012 :** 44 000 ménages
@@ -3447,7 +3447,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c04 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Augmenter l’offre de logements locatifs
 - **Bénéficiaires 2012 :** 3 600 ménages
@@ -3473,7 +3473,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 16 | 16 | 16 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3501,7 +3501,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 580 | 685 | 720 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c01 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers l’immobilier
 - **Bénéficiaires 2012 :** 21 650 000 ménages
@@ -3522,7 +3522,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 425 | 595 | 520 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers l’immobilier social
 - **Bénéficiaires 2012 :** 63 300 000 ménages
@@ -3543,7 +3543,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 54 | 70 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers l’immobilier social
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3568,7 +3568,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 165 | 225 | 225 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c01 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers les projets de développement industriel ou durable
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et mobilité durables / Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables (P217)
@@ -3590,7 +3590,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 75 | 85 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Favoriser l’épargne des contribuables modestes
 - **Bénéficiaires 2012 :** 10 000 000 ménages
@@ -3611,7 +3611,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 20 | 25 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Aider l’épargne des jeunes
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3632,7 +3632,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c04 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Divers
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3650,7 +3650,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 310 | 280 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c05 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne des salariés vers le capital de leur entreprise
 - **Bénéficiaires 2012 :** 12 000 000 ménages
@@ -3674,7 +3674,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c01 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne des salariés vers le capital de leur entreprise
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -3694,7 +3694,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 215 | 215 | 215 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3715,7 +3715,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 400 | 1 640 | 2 080 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers des produits de moyen-long terme
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3736,7 +3736,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c04 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3756,7 +3756,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c05 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Faciliter le financement des investissements des entreprises françaises
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -3778,7 +3778,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 15 | 20 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3798,7 +3798,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 225 | 410 | 280 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Favoriser l’épargne des contribuables modestes
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3819,7 +3819,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c03 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3839,7 +3839,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 7 | 6 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c04 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Objectif :** Favoriser les prêts familiaux
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3859,7 +3859,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser la capitalisation des entreprises françaises
 - **Bénéficiaires 2012 :** 10 530 ménages
@@ -3883,7 +3883,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2012 :** 0 ménages
@@ -3905,7 +3905,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 390 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2012 :** 10 053 590 ménages
@@ -3927,7 +3927,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 6 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2012 :** 375 entreprises
@@ -3947,7 +3947,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c04 -->
 - **Mission et programme :** Aide publique au développement / Aide économique et financière au développement (P110)
 - **Objectif :** Orienter l’épargne vers les pays en développement
 - **Bénéficiaires 2012 :** 410 ménages
@@ -3975,7 +3975,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 25 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c01 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Favoriser l’acquisition de logements
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -3995,7 +3995,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 25 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes modestes âgées ou invalides
 - **Bénéficiaires 2012 :** 30 000 ménages
@@ -4015,7 +4015,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4039,7 +4039,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c01 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4059,7 +4059,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 70 | 60 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Développement et amélioration de l’offre de logement
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4079,7 +4079,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes âgées, modestes ou handicapées
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4099,7 +4099,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | 50 | 150 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c04 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Développement et amélioration de l’offre de logement
 - **Bénéficiaires 2012 :** 0 ménages
@@ -4125,7 +4125,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4145,7 +4145,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c02 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Renforcer l’attractivité du marché de l’art en France
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4165,7 +4165,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Développement et amélioration de l’offre de logement
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4187,7 +4187,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c04 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** 124 ménages
@@ -4211,7 +4211,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 520 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider les dirigeants de PME partant à la retraite
 - **Bénéficiaires 2012 :** 3 310 entreprises et ménages
@@ -4231,7 +4231,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | 85 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Accompagner les entrepreneurs
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4251,7 +4251,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | 75 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser la transmission d’entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4273,7 +4273,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 150 | 190 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c04 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne des salariés vers le capital de leur entreprise
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4293,7 +4293,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c05 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4315,7 +4315,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c01 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4333,7 +4333,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4353,7 +4353,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Encourager les placements des non-résidents dans l’économie française
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4371,7 +4371,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 125 | 160 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4391,7 +4391,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 22 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser les groupes d’entreprises familliaux
 - **Bénéficiaires 2012 :** 690 ménages
@@ -4416,7 +4416,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -4436,7 +4436,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c02 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Favoriser la transmission du capital des entreprises innovantes récentes
 - **Bénéficiaires 2012 :** 83 ménages
@@ -4456,7 +4456,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser la capitalisation des entreprises françaises
 - **Bénéficiaires 2012 :** 290 ménages
@@ -4484,7 +4484,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Augmenter les cessions de licences et brevets
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -4506,7 +4506,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c02 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider les secteurs artistique et scientifique
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4524,7 +4524,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser les reprises d’entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4544,7 +4544,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 11 | 11 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c04 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Réduire les zones à faible densité médicale
 - **Bénéficiaires 2012 :** 4 640 entreprises
@@ -4568,7 +4568,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 17 | 17 | 17 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Sport (P219)
 - **Objectif :** Aider les arbitres
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4588,7 +4588,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Accompagner le développement international des personnes exerçant une profession libérale
 - **Bénéficiaires 2012 :** 320 entreprises
@@ -4610,7 +4610,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 9 | 9 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c03 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -4630,7 +4630,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 12 | 12 | 12 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c04 -->
 - **Mission et programme :** Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l’État et du secteur public local (P156)
 - **Objectif :** Inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -4650,7 +4650,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c05 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Sport (P219)
 - **Objectif :** Aider les sportifs à se réinsérer
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4674,7 +4674,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c01 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider le secteur artistique (jeunes artistes plastiques)
 - **Bénéficiaires 2012 :** 670 entreprises
@@ -4702,7 +4702,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 230 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** 122 000 entreprises
@@ -4723,7 +4723,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** 2 500 entreprises
@@ -4745,7 +4745,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 56 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** 18 420 entreprises
@@ -4771,7 +4771,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 18 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -4791,7 +4791,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -4811,7 +4811,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -4839,7 +4839,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les commerçants ou artisans modestes partant à la retraite
 - **Bénéficiaires 2012 :** 1 710 entreprises et ménages
@@ -4859,7 +4859,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Favoriser la location d’une partie de son habitation
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4877,7 +4877,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Encourager la production d’énergies renouvelables
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -4899,7 +4899,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
 - **Objectif :** Aider le secteur piscicole
 - **Bénéficiaires 2012 :** 185 entreprises
@@ -4923,7 +4923,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c01 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et du tourisme (P134)
@@ -4944,7 +4944,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser l’investissement des entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -4964,7 +4964,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Sécurité et qualité sanitaires de l’alimentation (P206)
 - **Objectif :** Aider le secteur des hôtels, cafés et restaurants
 - **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et du tourisme (P134)
@@ -4985,7 +4985,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 16 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c04 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur immobilier
 - **Bénéficiaires 2012 :** 4 700 entreprises
@@ -5013,7 +5013,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider les dirigeants d’entreprises individuelles partant à la retraite
 - **Bénéficiaires 2012 :** 2 800 entreprises
@@ -5033,7 +5033,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Renforcer l’attractivité du territoire
 - **Bénéficiaires 2012 :** 0 entreprises
@@ -5063,7 +5063,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider les entreprises à commercer à l’étranger
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5085,7 +5085,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c02 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider les entreprises à réduire l’impact de leur activité sur l’environnement
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5105,7 +5105,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (ruraux et urbains)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5129,7 +5129,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Prévention des risques (P181)
 - **Objectif :** Aider le secteur des équipements anti-bruits
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5149,7 +5149,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c02 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Prévention des risques (P181)
 - **Objectif :** Aider les entreprises à réduire l’impact de leur activité sur l’environnement
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5169,7 +5169,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser l’investissement des entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5189,7 +5189,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 2 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c04 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5211,7 +5211,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 370 | 4 050 | 5 800 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c05 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires (P172)
 - **Objectif :** Augmenter les dépenses de recherche
 - **Bénéficiaires 2012 :** 15 000 entreprises
@@ -5235,7 +5235,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Pérenniser l’orientation de l’épargne vers les actions
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5253,7 +5253,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5271,7 +5271,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (difficultés d’emploi)
 - **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et du tourisme (P134)
@@ -5292,7 +5292,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | 160 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c04 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Augmenter les dépenses de recherche et d’innovation
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5320,7 +5320,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser la diffusion des technologies de l’information dans les entreprises
 - **Bénéficiaires 2012 :** 2 800 entreprises
@@ -5342,7 +5342,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 9 | 9 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c02 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider le secteur artistique
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5364,7 +5364,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 48 | 48 | 48 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2012 :** 3 715 entreprises
@@ -5388,7 +5388,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5408,7 +5408,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider les entreprises ayant subi un sinistre
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5426,7 +5426,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 45 | 58 | 58 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les familles
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
@@ -5447,7 +5447,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 667 | 655 | 635 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c04 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les associations d’intérêt général
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
@@ -5468,7 +5468,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 490 | 510 | 530 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c05 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer l’apprentissage
 - **Bénéficiaires 2012 :** 192 400 entreprises
@@ -5492,7 +5492,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 13 | 16 | 16 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider les entreprises (prospection)
 - **Bénéficiaires 2012 :** 990 entreprises
@@ -5512,7 +5512,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 260 | 1 240 | 1 210 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider à l’acquisition de son logement
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -5532,7 +5532,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 32 | 35 | 35 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Favoriser la formation
 - **Bénéficiaires 2012 :** 142 700 entreprises
@@ -5552,7 +5552,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 22 | 17 | 17 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c04 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole biologique
 - **Bénéficiaires 2012 :** 8 650 entreprises
@@ -5572,7 +5572,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 22 | 19 | 19 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c05 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider le secteur artistique
 - **Bénéficiaires 2012 :** 990 entreprises
@@ -5596,7 +5596,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 33 | 23 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c01 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Favoriser la pratique de l’intéressement dans les entreprises
 - **Bénéficiaires 2012 :** 5 940 entreprises
@@ -5616,7 +5616,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 90 | 100 | 125 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Diminuer la consommation énergétique des logements
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -5636,7 +5636,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 74 | 77 | 77 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c03 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** 6 900 entreprises
@@ -5656,7 +5656,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c04 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Développement et amélioration de l’offre de logement
 - **Bénéficiaires 2012 :** (nombre non déterminé)
@@ -5674,7 +5674,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | 9 760 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Améliorer la compétitivité des entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5702,7 +5702,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 75 | 75 | 80 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c01 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2012 :** 8 800 entreprises
@@ -5722,7 +5722,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 145 | 160 | 175 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2012 :** 14 700 entreprises
@@ -5742,7 +5742,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 6 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (espaces ruraux)
 - **Bénéficiaires 2012 :** 1 900 entreprises
@@ -5766,7 +5766,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Augmenter les dépenses de recherche
 - **Bénéficiaires 2012 :** 120 entreprises
@@ -5794,7 +5794,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c01 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Favoriser la construction de logements
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5814,7 +5814,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser l’adhésion aux groupements de prévention agréés
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -5834,7 +5834,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider le secteur des restaurants
 - **Bénéficiaires 2012 :** 760 entreprises
@@ -5854,7 +5854,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider le secteur des débitants de tabac
 - **Bénéficiaires 2012 :** 4 730 entreprises
@@ -5880,7 +5880,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider les bénéficiaires de subventions de développement
 - **Bénéficiaires 2012 :** 500 entreprises
@@ -5902,7 +5902,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 7 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c02 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Presse (P180)
 - **Objectif :** Aider le secteur de la presse
 - **Bénéficiaires 2012 :** 83 entreprises
@@ -5922,7 +5922,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Encourager la recherche de matières premières
 - **Bénéficiaires 2012 :** 10 entreprises
@@ -5942,7 +5942,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser les créations d’entreprises
 - **Bénéficiaires 2012 :** 4 entreprises
@@ -5962,7 +5962,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 23 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Développer la participation des salariés aux résultats de l’entreprise
 - **Bénéficiaires 2012 :** 2 700 entreprises
@@ -5986,7 +5986,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider le secteur des assurances
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6008,7 +6008,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c02 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Augmenter les dépenses de recherche
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6026,7 +6026,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c03 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Aider les débitants de boisson (reconversion)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6046,7 +6046,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c04 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6066,7 +6066,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c05 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
 - **Objectif :** Aider le secteur piscicole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6090,7 +6090,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Objectif :** Favoriser le secteur du transport fluvial
 - **Bénéficiaires 2012 :** 0 entreprises
@@ -6112,7 +6112,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6130,7 +6130,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 108 | 110 | 110 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques
 - **Bénéficiaires 2012 :** 30 000 entreprises
@@ -6150,7 +6150,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 20 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c04 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Augmenter les dépenses de recherche (jeunes entreprises)
 - **Bénéficiaires 2012 :** 620 entreprises
@@ -6170,7 +6170,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c05 -->
 - **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
 - **Objectif :** Accompagner la politique de redéploiement des armées
 - **Bénéficiaires 2012 :** 120 entreprises
@@ -6200,7 +6200,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider les coopératives dans les secteurs agricole, artisanal et du transport
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et mobilité durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
@@ -6221,7 +6221,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 000 | 1 100 | 1 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2012 :** 715 entreprises
@@ -6241,7 +6241,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Objectif :** Aider le secteur du transport maritime
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6259,7 +6259,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c04 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6281,7 +6281,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider les entreprises de divers secteurs
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6299,7 +6299,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c02 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Aider les organisations syndicales
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6319,7 +6319,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Soutenir l’économie sociale
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6339,7 +6339,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 12 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser les reprises d’entreprises
 - **Bénéficiaires 2012 :** 615 entreprises
@@ -6361,7 +6361,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c05 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles (P142)
 - **Objectif :** Augmenter les dépenses de recherche
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6383,7 +6383,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 60 | 44 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6403,7 +6403,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Harmoniser la situation des personnes qui ont la disposition d’un lieu (appartement meublé, parking…) sous couvert d’une société et celle des personnes ayant la possession directe de ces biens
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6421,7 +6421,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur immobilier public
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6439,7 +6439,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 470 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider le secteur immobilier
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6464,7 +6464,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Augmenter les dépenses de recherche
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6484,7 +6484,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c02 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires (P172)
 - **Objectif :** Augmenter les dépenses de recherche (universités)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6504,7 +6504,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Aider le secteur des mutuelles
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6524,7 +6524,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 40 | 40 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c04 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers l’immobilier
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6544,7 +6544,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c05 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes sans but lucratif
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6570,7 +6570,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c01 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** 0 entreprises
@@ -6590,7 +6590,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c02 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6618,7 +6618,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c01 -->
 - **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
 - **Objectif :** Aider le secteur audiovisuel (production)
 - **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
@@ -6639,7 +6639,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6659,7 +6659,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6683,7 +6683,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes sans but lucratif
 - **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -6704,7 +6704,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c02 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Objectif :** Favoriser le secteur de l’assurance-retraite et prévoyance
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6724,7 +6724,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques
 - **Bénéficiaires 2012 :** 0 entreprises
@@ -6748,7 +6748,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 144 | 190 | 190 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** 2 430 entreprises
@@ -6768,7 +6768,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c02 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer les emplois de service à la personne
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -6789,7 +6789,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c03 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes sans but lucratif
 - **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -6808,7 +6808,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 16 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c04 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
 - **Bénéficiaires 2012 :** 34 entreprises
@@ -6832,7 +6832,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 25 | 15 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
 - **Objectif :** Aider le secteur du transport maritime
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6852,7 +6852,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 58 | 54 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c02 -->
 - **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
 - **Objectif :** Aider le secteur audiovisuel (production)
 - **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
@@ -6873,7 +6873,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6893,7 +6893,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 350 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider le secteur immobilier
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6917,7 +6917,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 160 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c01 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6937,7 +6937,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c02 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider le secteur de la production électrique
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -6957,7 +6957,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 9 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c03 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider le secteur artistique (industrie musicale)
 - **Bénéficiaires 2012 :** 40 entreprises
@@ -6977,7 +6977,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 51 | 54 | 62 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c04 -->
 - **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
 - **Objectif :** Aider le secteur audiovisuel (production)
 - **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
@@ -6998,7 +6998,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | 1 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c05 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Presse (P180)
 - **Objectif :** Aider le secteur de la presse
 - **Bénéficiaires 2012 :** 26 entreprises
@@ -7022,7 +7022,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | 180 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c01 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Objectif :** Aider le secteur de l’assurance mutualiste
 - **Bénéficiaires 2012 :** 255 entreprises
@@ -7042,7 +7042,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser les reprises d’entreprises par leurs salariés
 - **Bénéficiaires 2012 :** 27 entreprises
@@ -7062,7 +7062,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 7 | 4 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider le secteur audiovisuel
 - **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
@@ -7083,7 +7083,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser le renforcement des fonds propres des sociétés coopératives d’intérêt collectif
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -7107,7 +7107,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 705 | 635 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Augmenter les cessions de licences et brevets
 - **Bénéficiaires 2012 :** 150 entreprises
@@ -7127,7 +7127,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 9 | 12 | 12 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c02 -->
 - **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
 - **Objectif :** Aider le secteur audiovisuel (production)
 - **Bénéficiaires 2012 :** 12 entreprises
@@ -7147,7 +7147,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Développement et amélioration de l’offre de logement
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -7171,7 +7171,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p143-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Accompagner le développement international des entreprises
 - **Bénéficiaires 2012 :** 350 entreprises
@@ -7201,7 +7201,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider les dirigeants d’entreprise
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7219,7 +7219,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 30 | 48 | 48 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Encourager les placements des non-résidents dans l’économie française
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7239,7 +7239,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 22 | 43 | 43 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7259,7 +7259,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c04 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider le secteur artistique
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7281,7 +7281,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital des PME
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7301,7 +7301,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 75 | 135 | 135 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7321,7 +7321,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 44 | 111 | 111 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne des mandataires sociaux et des salariés vers le capital de leur entreprise
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7341,7 +7341,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 17 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Renforcer l’attractivité du territoire
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7363,7 +7363,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 36 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c05 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les familles
 - **Bénéficiaires 2012 :** 68 000 ménages
@@ -7387,7 +7387,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 318 | 460 | 460 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital des PME
 - **Bénéficiaires 2012 :** 41 300 ménages
@@ -7407,7 +7407,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 74 | 110 | 110 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c02 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les associations d’intérêt général
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
@@ -7430,7 +7430,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7456,7 +7456,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c01 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Missions et programmes à titre subsidiaire :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
@@ -7477,7 +7477,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 12 | 12 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider les entreprises récentes ou en difficultés
 - **Bénéficiaires 2012 :** 640 entreprises
@@ -7505,7 +7505,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider les coopératives du secteur agricole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -7525,7 +7525,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c02 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -7551,7 +7551,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7579,7 +7579,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider certains organismes publics et collectivités locales
 - **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -7598,7 +7598,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c02 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7618,7 +7618,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur immobilier
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -7636,7 +7636,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c04 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Objectif :** Aider la famille des victimes d’opérations militaires ou d’actes de terrorisme
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7658,7 +7658,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7678,7 +7678,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 500 | 500 | 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser les reprises d’entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -7698,7 +7698,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables (P217)
 - **Objectif :** Aider les associations de protection de l’environnement ou des animaux
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7718,7 +7718,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 25 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c04 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7742,7 +7742,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes d’utilité publique
 - **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -7763,7 +7763,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c02 -->
 - **Mission et programme :** Sécurités / Sécurité civile (P161)
 - **Objectif :** Aider les sapeurs-pompiers
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7783,7 +7783,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Paysages, eau et biodiversité (P113)
 - **Objectif :** Favoriser la transmission des biens situés dans les espaces naturels protégés
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7803,7 +7803,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 55 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c04 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes d’intérêt général
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
@@ -7828,7 +7828,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c01 -->
 - **Mission et programme :** Sécurités / Police nationale (P176)
 - **Objectif :** Aider les familles des policiers, gendarmes et agents des douanes décédés
 - **Missions et programmes à titre subsidiaire :** Sécurités / Gendarmerie nationale (P152)
@@ -7849,7 +7849,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c02 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Favoriser la transmission de biens nécessitant la reconstitution du titre de propriété
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7869,7 +7869,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes handicapées
 - **Bénéficiaires 2012 :** 6 000 ménages
@@ -7889,7 +7889,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser la transmission d’entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -7915,7 +7915,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c01 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Objectif :** Aider les anciens combattants
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -7938,7 +7938,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c02 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Objectif :** Aider les personnes victimes d’accidents et de maladies
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7956,7 +7956,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Favoriser la transmission de biens nécessitant la reconstitution du titre de propriété
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -7982,7 +7982,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c01 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -8002,7 +8002,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c02 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Objectif :** Favoriser les dons aux organismes d’intérêt général
 - **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -8023,7 +8023,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Inciter les collectivités locales à participer au financement de l’aménagement des territoires
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8047,7 +8047,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -8067,7 +8067,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c02 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques
 - **Bénéficiaires 2012 :** 2 440 entreprises
@@ -8087,7 +8087,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8107,7 +8107,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c04 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8131,7 +8131,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes d’intérêt général ayant une vocation humanitaire, d’assistance ou de bienfaisance
 - **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -8152,7 +8152,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser la transmission d’entreprises
 - **Bénéficiaires 2012 :** 133 entreprises
@@ -8172,7 +8172,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser la transmission d’entreprises
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -8198,7 +8198,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -8224,7 +8224,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2012 :** 65 ménages
@@ -8244,7 +8244,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Favoriser la réorganisation des copropriétés
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -8264,7 +8264,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c03 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Objectif :** Aider les personnes divorcées
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -8292,7 +8292,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser les échanges d’actifs au sein de groupes de sociétés
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8310,7 +8310,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser les échanges d’actifs au sein de groupes de sociétés
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8332,7 +8332,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur immobilier
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8356,7 +8356,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider certaines sociétés mutualistes ou coopératives
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8382,7 +8382,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p162-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -8410,7 +8410,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser l’exploitation et l’exploration des ressources naturelles du plateau continental
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8428,7 +8428,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c02 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8454,7 +8454,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** 100 entreprises
@@ -8474,7 +8474,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 190 | 190 | 195 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c02 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8494,7 +8494,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 160 | 1 160 | 1 260 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c03 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** 64 000 entreprises
@@ -8514,7 +8514,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c04 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8542,7 +8542,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c01 -->
 - **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
 - **Objectif :** Aider les associations conventionnées à but non lucratif
 - **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -8563,7 +8563,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 570 | 540 | 530 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c02 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer les emplois de service à la personne
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -8584,7 +8584,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Aider la garde des jeunes enfants
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
@@ -8611,7 +8611,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 8 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8632,7 +8632,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c02 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8652,7 +8652,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c03 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les collectivités locales et les organismes à but non lucratif
 - **Missions et programmes à titre subsidiaire :** Médias, livre et industries culturelles / Presse (P180)
@@ -8673,7 +8673,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
 - **Objectif :** Aider le secteur piscicole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8701,7 +8701,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 700 | 700 | 750 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes handicapées
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8722,7 +8722,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 170 | 165 | 190 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8742,7 +8742,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 810 | 810 | 650 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider le secteur hôtelier
 - **Bénéficiaires 2012 :** 34 000 entreprises
@@ -8766,7 +8766,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 190 | 190 | 155 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider le secteur hôtelier (camping)
 - **Bénéficiaires 2012 :** 8 000 entreprises
@@ -8786,7 +8786,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 675 | 675 | 550 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c02 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Aider le secteur de la restauration collective
 - **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Vie de l’élève (P230) ; Recherche et enseignement supérieur / Vie étudiante (P231)
@@ -8808,7 +8808,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 35 | 35 | 28 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c03 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Aider le secteur thermal
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8829,7 +8829,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 150 | 1 110 | 1 350 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c04 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8853,7 +8853,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 55 | 55 | 45 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8873,7 +8873,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 040 | 5 040 | 3 890 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider à l’amélioration du logement
 - **Bénéficiaires 2012 :** 320 000 entreprises
@@ -8893,7 +8893,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 200 | 200 | 175 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer les emplois de service à la personne
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -8915,7 +8915,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c04 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8938,7 +8938,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 70 | 70 | 80 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c01 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8958,7 +8958,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 40 | 40 | 45 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c02 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Augmenter la part des énergies renouvelables dans la consommation
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -8978,7 +8978,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 480 | 480 | 520 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes âgées, modestes ou handicapées
 - **Bénéficiaires 2012 :** 2 600 entreprises
@@ -8998,7 +8998,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | 10 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c04 -->
 - **Mission et programme :** Relations avec les collectivités territoriales / Concours financiers aux communes et groupements de communes (P119)
 - **Objectif :** Favoriser l’externalisation des prestations de déneigement
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9018,7 +9018,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 110 | 3 110 | 2 490 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Favoriser l’emploi dans le secteur de la restauration
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9044,7 +9044,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 100 | 70 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c01 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider le secteur artistique (spectacles)
 - **Bénéficiaires 2012 :** 1 900 entreprises
@@ -9064,7 +9064,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 6 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** 2 800 entreprises
@@ -9084,7 +9084,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 495 | 1 495 | 2 430 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c03 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Proposer des médicaments à faibles coûts
 - **Bénéficiaires 2012 :** 24 000 entreprises
@@ -9104,7 +9104,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 250 | 175 | 150 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c04 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Presse (P180)
 - **Objectif :** Aider le secteur de la presse
 - **Bénéficiaires 2012 :** 1 700 entreprises
@@ -9124,7 +9124,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 235 | 235 | 255 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c05 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2012 :** 24 000 entreprises
@@ -9148,7 +9148,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 25 | 40 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p172-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9174,7 +9174,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 17 | 17 | 17 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c01 -->
 - **Mission et programme :** Justice / Accès au droit et à la justice (P101)
 - **Objectif :** Aider le secteur du conseil juridique
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9194,7 +9194,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 11 | 11 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c02 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider le secteur artistique
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9214,7 +9214,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 133 | 133 | 135 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c03 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes sans but lucratif
 - **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -9239,7 +9239,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 170 | 180 | 185 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p174-c01 -->
 - **Mission et programme :** Avances à l’audiovisuel public / France Télévisions (P841)
 - **Objectif :** Aider le secteur audiovisuel public
 - **Missions et programmes à titre subsidiaire :** Avances à l’audiovisuel public / Radio France (P843) ; Avances à l’audiovisuel public / Institut national de l’audiovisuel (P845)
@@ -9270,7 +9270,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 22 | 22 | 22 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p175-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Objectif :** Aider le secteur des taxis
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
@@ -9291,7 +9291,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 290 | 290 | 205 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p175-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole à produire des agrocarburants
 - **Bénéficiaires 2012 :** 49 entreprises
@@ -9311,7 +9311,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 4 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p175-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Favoriser les économies d’énergie
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9335,7 +9335,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p176-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
 - **Objectif :** Aider les secteurs agricole et piscicole
 - **Bénéficiaires 2012 :** 4 entreprises
@@ -9355,7 +9355,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p176-c02 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider le secteur énergétique - biomase
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9375,7 +9375,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p176-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider le secteur énergétique gazier
 - **Bénéficiaires 2012 :** 4 entreprises
@@ -9395,7 +9395,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 250 | 250 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p176-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Eviter des distorsions de traitement entre les particuliers en habitat individuel, utilisateurs directs du gaz naturel, et les particuliers en habitat collectif alimentés par un réseau de chaleur
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -9419,7 +9419,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 22 | 22 | 22 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p177-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Objectif :** Favoriser le secteur du transport fluvial
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9441,7 +9441,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 690 | 1 725 | 1 665 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p177-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider les secteurs agricole et piscicole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9462,7 +9462,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 108 | 108 | 108 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p177-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Favoriser les économies d’énergie
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9483,7 +9483,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p177-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Objectif :** Favoriser les économies d’énergie
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9507,7 +9507,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p178-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Favoriser les économies d’énergie
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9527,7 +9527,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 68 | 68 | 68 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p178-c02 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider le développement du carburant-gaz
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -9548,7 +9548,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 110 | 110 | 110 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p178-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider le développement du gaz de pétrole liquéfié
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -9569,7 +9569,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p178-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Objectif :** Aider le secteur agricole et le secteur du bâtiment et travaux publics
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9595,7 +9595,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p179-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -9617,7 +9617,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 795 | 795 | 800 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p179-c02 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9638,7 +9638,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 370 | 380 | 380 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p179-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Objectif :** Aider le secteur du transport routier
 - **Bénéficiaires 2012 :** 25 000 entreprises
@@ -9658,7 +9658,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 36 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p179-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Objectif :** Aider les entreprises de transport public
 - **Bénéficiaires 2012 :** 1 430 entreprises
@@ -9682,7 +9682,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 125 | 120 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p180-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9702,7 +9702,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p180-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** 14 entreprises
@@ -9730,7 +9730,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p181-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Favoriser les économies d’énergie
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9748,7 +9748,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p181-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
 - **Objectif :** Aider les entreprises grandes consommatrices d’énergie soumises à autorisation pour l’émission de gaz à effet de serre
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9768,7 +9768,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p181-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Objectif :** Favoriser le secteur du transport public
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9798,7 +9798,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p182-c01 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Favoriser les dons aux organismes d’utilité publique
 - **Missions et programmes à titre subsidiaire :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
@@ -9819,7 +9819,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p182-c02 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Contribution à l’audiovisuel et à la diversité radiophonique (P313)
 - **Objectif :** Aider le secteur audiovisuel (production)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9839,7 +9839,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p182-c03 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Contribution à l’audiovisuel et à la diversité radiophonique (P313)
 - **Objectif :** Aider le secteur audiovisuel (production)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9865,7 +9865,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p183-c01 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9891,7 +9891,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 446 | 471 | 482 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p184-c01 -->
 - **Mission et programme :** Avances à l’audiovisuel public / France Télévisions (P841)
 - **Objectif :** Favoriser l’accès des personnes modestes à la télévision
 - **Bénéficiaires 2012 :** 3 640 000 ménages
@@ -9911,7 +9911,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 53 | 50 | 46 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p184-c02 -->
 - **Mission et programme :** Avances à l’audiovisuel public / France Télévisions (P841)
 - **Objectif :** Favoriser l’accès des personnes modestes à la télévision
 - **Bénéficiaires 2012 :** 423 000 ménages
@@ -9937,7 +9937,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p185-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes handicapées
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
@@ -9963,7 +9963,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 40 | 135 | 135 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p186-c01 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Objectif :** Favoriser certaines opérations financières
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -9983,7 +9983,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p186-c02 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Objectif :** Favoriser certaines opérations financières
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -10003,7 +10003,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 37 | 130 | 130 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p186-c03 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Objectif :** Favoriser certaines opérations financières
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -10023,7 +10023,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p186-c04 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Objectif :** Favoriser certaines opérations financières
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -10047,7 +10047,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p187-c01 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Objectif :** Favoriser certaines opérations financières
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -10077,7 +10077,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 5 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p188-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (espaces ruraux)
 - **Bénéficiaires 2012 :** 3 000 entreprises
@@ -10097,7 +10097,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p188-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (espaces urbains)
 - **Bénéficiaires 2012 :** 260 entreprises
@@ -10117,7 +10117,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p188-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2012 :** 530 entreprises
@@ -10141,7 +10141,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p189-c01 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2012 :** 60 entreprises
@@ -10161,7 +10161,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | ε | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p189-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2012 :** 80 entreprises
@@ -10181,7 +10181,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 7 | 7 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p189-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2012 :** 4 400 entreprises
@@ -10201,7 +10201,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 20 | 20 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p189-c04 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** 3 130 entreprises
@@ -10229,7 +10229,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 203 | 174 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p190-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes âgées ou modestes
 - **Bénéficiaires 2012 :** 1 300 000 ménages
@@ -10249,7 +10249,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 30 | 37 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p190-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2012 :** 1 300 000 ménages
@@ -10269,7 +10269,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 103 | 89 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p190-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (espaces urbains)
 - **Bénéficiaires 2012 :** 1 100 000 entreprises
@@ -10289,7 +10289,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p190-c04 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** 0 entreprises et ménages
@@ -10313,7 +10313,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 4 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p191-c01 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2012 :** 6 100 entreprises et ménages
@@ -10333,7 +10333,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 7 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p191-c02 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** 2 800 entreprises
@@ -10355,7 +10355,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p191-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes âgées et modestes
 - **Bénéficiaires 2012 :** 500 000 ménages
@@ -10375,7 +10375,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p191-c04 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes handicapées
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -10393,7 +10393,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p191-c05 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Prévention des risques (P181)
 - **Objectif :** Aider les entreprises pour leurs travaux de prévention de risques
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -10417,7 +10417,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 77 | 100 | 170 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p192-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider le secteur immobilier public pour travaux d’économies d’énergie
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -10445,7 +10445,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 176 | 175 | 178 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p193-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -10465,7 +10465,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 5 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p193-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -10485,7 +10485,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p193-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -10505,7 +10505,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p193-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Paysages, eau et biodiversité (P113)
 - **Objectif :** Favoriser la protection des espaces naturels
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -10529,7 +10529,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p194-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Paysages, eau et biodiversité (P113)
 - **Objectif :** Favoriser la protection des espaces naturels
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -10549,7 +10549,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p194-c02 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Paysages, eau et biodiversité (P113)
 - **Objectif :** Favoriser la protection des espaces naturels situés outre-mer
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
@@ -10569,7 +10569,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p194-c03 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -10591,7 +10591,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 13 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p194-c04 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -10611,7 +10611,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p194-c05 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
@@ -10633,7 +10633,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 11 | 12 | 12 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p195-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** 103 000 entreprises
@@ -10661,7 +10661,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 281 | 1 255 | 1 275 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p196-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes âgées, modestes ou handicapées
 - **Bénéficiaires 2012 :** 3 368 000 ménages
@@ -10683,7 +10683,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 34 | 35 | 36 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p196-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2012 :** 19 900 entreprises
@@ -10703,7 +10703,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 29 | 32 | 35 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p196-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Aide à l’accès au logement (P109)
 - **Objectif :** Favoriser l’accès des personnes modestes à la location d’un logement
 - **Bénéficiaires 2012 :** 97 000 ménages
@@ -10731,7 +10731,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 2 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p197-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (espaces ruraux)
 - **Bénéficiaires 2012 :** 19 580 entreprises
@@ -10751,7 +10751,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p197-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (espaces urbains)
 - **Bénéficiaires 2012 :** 1 350 entreprises
@@ -10771,7 +10771,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p197-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2012 :** 870 entreprises
@@ -10791,7 +10791,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 6 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p197-c04 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2012 :** 26 085 entreprises
@@ -10815,7 +10815,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 2 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p198-c01 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (espaces urbains)
 - **Bénéficiaires 2012 :** 5 400 entreprises
@@ -10835,7 +10835,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 2 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p198-c02 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (espaces urbains)
 - **Bénéficiaires 2012 :** 4 700 entreprises
@@ -10855,7 +10855,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 5 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p198-c03 -->
 - **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (espaces urbains)
 - **Bénéficiaires 2012 :** 19 700 entreprises
@@ -10875,7 +10875,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 12 | 14 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p198-c04 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2012 :** 8 160 entreprises
@@ -10897,7 +10897,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p198-c05 -->
 - **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
 - **Objectif :** Accompagner la politique de redéploiement des armées
 - **Bénéficiaires 2012 :** 440 entreprises
@@ -12671,7 +12671,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 405 | 420 | 440 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p248-c01 -->
 - **Objectif :** Orienter l’épargne vers la préparation de la retraite
 - **Bénéficiaires 2012 :** 1 042 580 ménages
 - **Méthode de chiffrage :** Simulation
@@ -12695,7 +12695,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 565 | 580 | 595 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p248-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 1 730 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -12713,7 +12713,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 2 200 | 2 160 | 2 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p248-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 1 735 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -12738,7 +12738,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p249-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 2 750 ménages
 - **Méthode de chiffrage :** Simulation
@@ -12756,7 +12756,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 21 | 21 | 21 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p249-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 593 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -12774,7 +12774,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 1 990 | 2 145 | 2 410 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p249-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 13 277 200 ménages
 - **Méthode de chiffrage :** Simulation
@@ -12796,7 +12796,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p249-c04 -->
 - **Objectif :** Orienter l’épargne vers la préparation de la retraite
 - **Bénéficiaires 2012 :** 385 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -12825,7 +12825,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p250-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -12847,7 +12847,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 1 365 | 1 540 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p250-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 10 053 590 ménages
 - **Méthode de chiffrage :** Simulation
@@ -12868,7 +12868,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 160 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p250-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 7 192 530 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -12887,7 +12887,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p250-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises et ménages
 - **Création / modification :** 1979 / 1990
@@ -12912,7 +12912,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 1 530 | 1 340 | 1 230 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p251-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -12930,7 +12930,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p251-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -12948,7 +12948,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p251-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -12966,7 +12966,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p251-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -12982,7 +12982,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p251-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -12998,7 +12998,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 1 580 | 1 160 | 1 355 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p251-c06 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -13018,7 +13018,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p251-c07 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13043,7 +13043,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 1 150 | nc | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p252-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 278 500 ménages
 - **Méthode de chiffrage :** Simulation
@@ -13061,7 +13061,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p252-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13077,7 +13077,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p252-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13093,7 +13093,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 94 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p252-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13116,7 +13116,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p252-c05 -->
 - **Objectif :** Augmenter les cessions de licences et brevets
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13140,7 +13140,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p253-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -13161,7 +13161,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 101 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p253-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 231 000 entreprises
 - **Méthode de chiffrage :** Simulation
@@ -13179,7 +13179,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p253-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13198,7 +13198,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p253-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13214,7 +13214,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p253-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -13242,7 +13242,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p254-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -13260,7 +13260,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p254-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13276,7 +13276,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p254-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13298,7 +13298,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p254-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13316,7 +13316,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 107 | 107 | 107 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p254-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 500 000 entreprises
 - **Méthode de chiffrage :** Simulation
@@ -13342,7 +13342,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 1 065 | 1 235 | 1 255 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p255-c01 -->
 - **Objectif :** Inciter les professionnels indépendants à constituer une épargne retraite complémentaire
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -13364,7 +13364,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p255-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13380,7 +13380,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p255-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13398,7 +13398,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p255-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13417,7 +13417,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 170 | 170 | 170 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p255-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13440,7 +13440,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p256-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1980 / 2007
@@ -13457,7 +13457,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p256-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13476,7 +13476,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 230 | 230 | 230 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p256-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Simulation
@@ -13495,7 +13495,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 80 | 80 | 80 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p256-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13525,7 +13525,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p257-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1987 / 2004
@@ -13542,7 +13542,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p257-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1987 / 2005
@@ -13559,7 +13559,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p257-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1980 / 2004
@@ -13580,7 +13580,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p257-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1968 / 1994
@@ -13602,7 +13602,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p258-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1959 / 2004
@@ -13619,7 +13619,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 90 | 90 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p258-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13642,7 +13642,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p258-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1991 / 1995
@@ -13659,7 +13659,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p258-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1967 / 1975
@@ -13678,7 +13678,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p258-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1990 / 1990
@@ -13701,7 +13701,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p259-c01 -->
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2005 / 2008
@@ -13728,7 +13728,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 7 050 | 3 060 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p260-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 5 300 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13747,7 +13747,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p260-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13763,7 +13763,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 2 680 | 2 730 | 2 730 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p260-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 670 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13783,7 +13783,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 25 600 | 24 000 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p260-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 43 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13807,7 +13807,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p261-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13823,7 +13823,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 19 400 | 18 500 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p261-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 105 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13841,7 +13841,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p261-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13859,7 +13859,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 2 015 | 2 000 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p261-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 1 360 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13879,7 +13879,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p261-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -13908,7 +13908,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | - | 500 | 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p262-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13928,7 +13928,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 240 | 495 | 495 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p262-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13956,7 +13956,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p263-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13974,7 +13974,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 400 | 400 | 400 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p263-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 200 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13994,7 +13994,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p263-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 1 700 ménages
 - **Méthode de chiffrage :** Simulation
@@ -14015,7 +14015,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 130 | 80 | 80 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p263-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 52 200 ménages
 - **Méthode de chiffrage :** Simulation
@@ -14038,7 +14038,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 17 | 20 | 18 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p264-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
@@ -14056,7 +14056,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 27 | 16 | 16 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p264-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 7 300 ménages
 - **Méthode de chiffrage :** Simulation
@@ -14075,7 +14075,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p264-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 800 ménages
 - **Méthode de chiffrage :** Simulation
@@ -14094,7 +14094,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 2 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p264-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 400 ménages
 - **Méthode de chiffrage :** Simulation
@@ -14115,7 +14115,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p264-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 25 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -14139,7 +14139,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p265-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
@@ -14163,7 +14163,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p265-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 159 500 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -14183,7 +14183,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p265-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -14199,7 +14199,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p265-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -14223,7 +14223,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 380 | 385 | 395 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p266-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14251,7 +14251,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 265 | 265 | 265 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p267-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -14270,7 +14270,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p267-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** 9 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -14289,7 +14289,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 2 680 | 2 700 | 2 700 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p267-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2012 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales

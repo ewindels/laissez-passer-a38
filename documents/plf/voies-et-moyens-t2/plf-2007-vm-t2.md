@@ -985,7 +985,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 100 | 80 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p029-c01 -->
 - **Mission / programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
 - **Réf. CGI :** 156-II-5°
 - **Bénéficiaires :** Ménages
@@ -1004,7 +1004,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p029-c02 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 156-II-1° ter
 - **Bénéficiaires :** Ménages
@@ -1023,7 +1023,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | 2 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p029-c03 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 156-II-2° ter
 - **Bénéficiaires :** Ménages
@@ -1047,7 +1047,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p030-c01 -->
 - **Mission / programme :** Cinéma, audiovisuel et expression radiophonique locale / Industries cinématographiques
 - **Missions / programmes à titre subsidiaire :** Culture / Création; Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
 - **Réf. CGI :** 163 septdecies
@@ -1067,7 +1067,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p030-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 163 octodecies A
 - **Bénéficiaires :** Entreprises, Ménages
@@ -1086,7 +1086,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 2 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p030-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 163 duovicies, 238 bis HO, 238 bis HP
 - **Bénéficiaires :** Entreprises,Ménages
@@ -1110,7 +1110,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | ε | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p031-c01 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Réf. CGI :** 163 tervicies
 - **Bénéficiaires :** Ménages
@@ -1130,7 +1130,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 370 | 450 | 450 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p031-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 163 quatervicies
 - **Bénéficiaires :** Ménages
@@ -1149,7 +1149,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p031-c03 -->
 - **Mission / programme :** Aide publique au développement / Aide économique et financière au développement
 - **Réf. CGI :** 163 quinvicies
 - **Bénéficiaires :** Ménages
@@ -1175,7 +1175,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 230 | 240 | 250 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p032-c01 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 157 bis
 - **Bénéficiaires :** Ménages
@@ -1194,7 +1194,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p032-c02 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 196 B
 - **Bénéficiaires :** Ménages
@@ -1222,7 +1222,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1500 | 1600 | 1560 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p033-c01 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 195-1-a,b,e, 197-I-2
 - **Bénéficiaires :** Ménages
@@ -1241,7 +1241,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 190 | 200 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p033-c02 -->
 - **Mission / programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
 - **Réf. CGI :** 195-1-c, 195-1-f, 195-6
 - **Bénéficiaires :** Ménages
@@ -1260,7 +1260,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 330 | 350 | 350 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p033-c03 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 195-1-c,d,d bis, 195-3, 195-4, 195-5
 - **Bénéficiaires :** Ménages
@@ -1284,7 +1284,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p034-c01 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 194
 - **Bénéficiaires :** Ménages
@@ -1303,7 +1303,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 85 | 90 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p034-c02 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 195-2, 196 A bis
@@ -1323,7 +1323,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 360 | 380 | 370 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p034-c03 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 194-II
 - **Bénéficiaires :** Ménages
@@ -1349,7 +1349,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 700 | 800 | 800 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p035-c01 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires; Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 200
@@ -1369,7 +1369,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 80 | 115 | 115 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p035-c02 -->
 - **Mission / programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
 - **Réf. CGI :** 199 quater C
 - **Bénéficiaires :** Ménages
@@ -1388,7 +1388,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 260 | 330 | 660 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p035-c03 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Égalité entre les hommes et les femmes; Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 200 quater B
@@ -1413,7 +1413,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 20 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p036-c01 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 199 septies
 - **Bénéficiaires :** Ménages
@@ -1432,7 +1432,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 170 | 170 | 170 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p036-c02 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Missions / programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 199 undecies A
@@ -1452,7 +1452,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p036-c03 -->
 - **Mission / programme :** Gestion et contrôle des finances publiques / Gestion fiscale et financière de l'État et du secteur public local
 - **Réf. CGI :** 199 quater B
 - **Bénéficiaires :** Entreprises
@@ -1476,7 +1476,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 50 | 50 | 55 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p037-c01 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 199 quindecies
 - **Bénéficiaires :** Ménages
@@ -1495,7 +1495,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1860 | 1970 | 2000 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p037-c02 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Actions en faveur des familles vulnérables; Solidarité et intégration / Égalité entre les hommes et les femmes; Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 199 sexdecies
@@ -1515,7 +1515,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 220 | 220 | 225 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p037-c03 -->
 - **Mission / programme :** Enseignement scolaire / Vie de l’élève
 - **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Enseignement technique agricole
 - **Réf. CGI :** 199 quater F
@@ -1540,7 +1540,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 130 | 135 | 135 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p038-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 199 terdecies-0 A
 - **Bénéficiaires :** Ménages
@@ -1559,7 +1559,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 90 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p038-c02 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 199 terdecies-0 A VI
 - **Bénéficiaires :** Ménages
@@ -1578,7 +1578,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p038-c03 -->
 - **Mission / programme :** Politique des territoires / Tourisme
 - **Réf. CGI :** 199 decies E, 199 decies EA, 199 decies F, 199 decies G
 - **Bénéficiaires :** Ménages
@@ -1602,7 +1602,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 400 | 900 | 1000 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p039-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises; Écologie et développement durable / Conduite et pilotage des politiques environnementales et développement durable
 - **Réf. CGI :** 200 quater
@@ -1622,7 +1622,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p039-c02 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 199 octodecies
 - **Bénéficiaires :** Ménages
@@ -1641,7 +1641,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 340 | 360 | 410 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p039-c03 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Réf. CGI :** 199 undecies B
 - **Bénéficiaires :** Ménages
@@ -1665,7 +1665,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 10 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c01 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Réf. CGI :** 200 quinquies
 - **Bénéficiaires :** Ménages
@@ -1684,7 +1684,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 199 decies H
 - **Bénéficiaires :** Entreprises,Ménages
@@ -1703,7 +1703,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2700 | 3200 | 3700 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c03 -->
 - **Mission / programme :** Travail et emploi / Accès et retour à l'emploi
 - **Réf. CGI :** 200 sexies
 - **Bénéficiaires :** Ménages
@@ -1727,7 +1727,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 20 | 25 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 199 terdecies-0 A VI bis
 - **Bénéficiaires :** Ménages
@@ -1746,7 +1746,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 199 terdecies-0 B
 - **Bénéficiaires :** Ménages
@@ -1765,7 +1765,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 50 | 80 | 110 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c03 -->
 - **Mission / programme :** Gestion et contrôle des finances publiques / Gestion fiscale et financière de l'État et du secteur public local
 - **Réf. CGI :** 199 novodecies
 - **Bénéficiaires :** Ménages
@@ -1789,7 +1789,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 80 | 200 | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c01 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** 199 vicies
 - **Bénéficiaires :** Ménages
@@ -1808,7 +1808,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 500 | 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 200 septies
 - **Bénéficiaires :** Ménages
@@ -1827,7 +1827,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c03 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 200 octies
@@ -1852,7 +1852,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 3 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c01 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Réf. CGI :** 200 nonies
 - **Bénéficiaires :** Ménages
@@ -1871,7 +1871,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 20 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c02 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Réf. CGI :** 200 decies
 - **Bénéficiaires :** Ménages
@@ -1890,7 +1890,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 200 quater A
@@ -1915,7 +1915,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 50 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c01 -->
 - **Mission / programme :** Travail et emploi / Accès et retour à l'emploi
 - **Réf. CGI :** 200 duodecies
 - **Bénéficiaires :** Ménages
@@ -1934,7 +1934,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 1 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c02 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Vie étudiante
 - **Réf. CGI :** 200 terdecies
 - **Bénéficiaires :** Ménages
@@ -1953,7 +1953,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 0 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 199 vicies A
 - **Bénéficiaires :** Ménages
@@ -1977,7 +1977,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 200 undecies
 - **Bénéficiaires :** Ménages
@@ -1996,7 +1996,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 200 decies A
 - **Bénéficiaires :** Ménages
@@ -2015,7 +2015,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 160 | 160 | 165 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c03 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Vie étudiante
 - **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles
 - **Réf. CGI :** 199 quater F
@@ -2042,7 +2042,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 230 | 230 | 230 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c01 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Réf. CGI :** 197-I-3
 - **Bénéficiaires :** Ménages
@@ -2061,7 +2061,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c02 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** 84 A, 100 bis
 - **Bénéficiaires :** Ménages
@@ -2087,7 +2087,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 81-3°
 - **Bénéficiaires :** Ménages
@@ -2106,7 +2106,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c02 -->
 - **Mission / programme :** Justice / Conduite et pilotage de la politique de la justice et organismes rattachés
 - **Réf. CGI :** 81-7°
 - **Bénéficiaires :** Ménages
@@ -2125,7 +2125,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 900 | 900 | 900 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 81-17° bis à 81-18° bis, 81 ter, 157-16° bis, 157-17°, 163 bis AA et 163 bis B
 - **Bénéficiaires :** Ménages
@@ -2149,7 +2149,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 190 | 200 | 220 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c01 -->
 - **Mission / programme :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Enseignement scolaire public du second degré; Recherche et enseignement supérieur / Vie étudiante
 - **Réf. CGI :** 81 bis
@@ -2169,7 +2169,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c02 -->
 - **Mission / programme :** Enseignement scolaire / Enseignement scolaire public du second degré
 - **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Vie étudiante
 - **Réf. CGI :** DA
@@ -2189,7 +2189,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 190 | 200 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c03 -->
 - **Mission / programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
 - **Réf. CGI :** 81-19°
 - **Bénéficiaires :** Ménages
@@ -2213,7 +2213,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c01 -->
 - **Mission / programme :** Politique des territoires / Tourisme
 - **Réf. CGI :** 81-19° bis
 - **Bénéficiaires :** Ménages
@@ -2232,7 +2232,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 55 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c02 -->
 - **Mission / programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
 - **Missions / programmes à titre subsidiaire :** Transports / Transports terrestres et maritimes
 - **Réf. CGI :** DA
@@ -2252,7 +2252,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 500 | 550 | 550 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c03 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 81-2° ter
 - **Bénéficiaires :** Ménages
@@ -2276,7 +2276,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c01 -->
 - **Mission / programme :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Réf. CGI :** 81-22°
 - **Bénéficiaires :** Ménages
@@ -2295,7 +2295,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c02 -->
 - **Mission / programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
 - **Réf. CGI :** 157-6°
 - **Bénéficiaires :** Ménages
@@ -2314,7 +2314,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 500 | 500 | 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c03 -->
 - **Mission / programme :** Santé / Santé publique et prévention
 - **Réf. CGI :** 81-8°
 - **Bénéficiaires :** Ménages
@@ -2338,7 +2338,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c01 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 81-24°
 - **Bénéficiaires :** Ménages
@@ -2357,7 +2357,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 20 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c02 -->
 - **Mission / programme :** Sécurité civile / Coordination des moyens de secours
 - **Réf. CGI :** 81-29°
 - **Bénéficiaires :** Ménages
@@ -2376,7 +2376,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 120 | 120 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 81 A
 - **Bénéficiaires :** Ménages
@@ -2400,7 +2400,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 250 | 250 | 250 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c01 -->
 - **Mission / programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
 - **Réf. CGI :** 81-4° (a et b), 81-12°
 - **Bénéficiaires :** Ménages
@@ -2419,7 +2419,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c02 -->
 - **Mission / programme :** Défense / Préparation et emploi des forces
 - **Missions / programmes à titre subsidiaire :** Sécurité / Gendarmerie nationale
 - **Réf. CGI :** 81-17°, DM, art. 7 de la loi n°2005-159 du 23 février 2005
@@ -2439,7 +2439,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 157-5° ter, 157-22°
 - **Bénéficiaires :** Ménages
@@ -2463,7 +2463,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c01 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 81-35°
@@ -2484,7 +2484,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c02 -->
 - **Mission / programme :** Travail et emploi / Accès et retour à l'emploi
 - **Réf. CGI :** 81-34°
 - **Bénéficiaires :** Ménages
@@ -2503,7 +2503,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 50 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 81 B
 - **Bénéficiaires :** Ménages
@@ -2527,7 +2527,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c01 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Vie étudiante
 - **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Enseignement scolaire public du second degré
 - **Réf. CGI :** 81-36°
@@ -2547,7 +2547,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c02 -->
 - **Mission / programme :** Solidarité et intégration / Protection maladie
 - **Réf. CGI :** 81-33° bis
 - **Bénéficiaires :** Ménages
@@ -2566,7 +2566,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | ε | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 81-37°
 - **Bénéficiaires :** Ménages
@@ -2592,7 +2592,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c01 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Réf. CGI :** 81-2° bis
 - **Bénéficiaires :** Ménages
@@ -2611,7 +2611,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1700 | 1750 | 1800 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c02 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Égalité entre les hommes et les femmes; Solidarité et intégration / Handicap et dépendance; Travail et emploi / Développement de l'emploi
 - **Réf. CGI :** 81-2°, 81-14° et 81-14° bis
@@ -2631,7 +2631,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c03 -->
 - **Mission / programme :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 81-9°
 - **Bénéficiaires :** Ménages
@@ -2655,7 +2655,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 200 | 200 | 180 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c01 -->
 - **Mission / programme :** Santé / Santé publique et prévention
 - **Réf. CGI :** 80 quinquies
 - **Bénéficiaires :** Ménages
@@ -2674,7 +2674,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 190 | 210 | 220 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c02 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 81-2° in fine
 - **Bénéficiaires :** Ménages
@@ -2693,7 +2693,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c03 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 81-9° ter
 - **Bénéficiaires :** Ménages
@@ -2717,7 +2717,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c01 -->
 - **Mission / programme :** Travail et emploi / Accès et retour à l'emploi
 - **Réf. CGI :** 81-9° quater et quinquies
 - **Bénéficiaires :** Ménages
@@ -2738,7 +2738,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 62, 83-2° quater, 83-2° quinquies
 - **Bénéficiaires :** Entreprises, Ménages
@@ -2757,7 +2757,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c03 -->
 - **Mission / programme :** Travail et emploi / Accès et retour à l'emploi
 - **Réf. CGI :** 83-3° 5ème et 6ème alinéas
 - **Bénéficiaires :** Ménages
@@ -2781,7 +2781,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 83 bis, 83 ter
 - **Bénéficiaires :** Ménages
@@ -2802,7 +2802,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2190 | 2350 | 2360 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c02 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 158-5-a
 - **Bénéficiaires :** Ménages
@@ -2823,7 +2823,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 140 | 140 | 140 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c03 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 80 sexies
 - **Bénéficiaires :** Ménages
@@ -2847,7 +2847,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c01 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 80 bis, 150-0 A (II,§1), 150-0 D (§8), 163 bis C, 200 A (6)
 - **Bénéficiaires :** Ménages
@@ -2866,7 +2866,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 163 bis G
 - **Bénéficiaires :** Entreprises,Ménages
@@ -2885,7 +2885,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c03 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 163-0 A bis, deuxième et troisième alinéas
 - **Bénéficiaires :** Ménages
@@ -2909,7 +2909,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c01 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 80 quaterdecies, 200 A (6 bis)
 - **Bénéficiaires :** Ménages
@@ -2926,7 +2926,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c02 -->
 - **Mission / programme :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Réf. CGI :** 163 A
 - **Bénéficiaires :** Ménages
@@ -2954,7 +2954,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c01 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Réf. CGI :** 15 bis
 - **Bénéficiaires :** Ménages
@@ -2975,7 +2975,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1000 | 1000 | 1000 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Missions / programmes à titre subsidiaire :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Réf. CGI :** 31-I-1° a, b, b bis et 31-I-2° a
@@ -2995,7 +2995,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 31-I-2° d
 - **Bénéficiaires :** Ménages
@@ -3019,7 +3019,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 70 | 70 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1° e
 - **Bénéficiaires :** Ménages
@@ -3038,7 +3038,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 110 | 70 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1° f
 - **Bénéficiaires :** Ménages
@@ -3057,7 +3057,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1° b quater
 - **Bénéficiaires :** Ménages
@@ -3081,7 +3081,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1° e
 - **Bénéficiaires :** Ménages
@@ -3100,7 +3100,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c02 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 31-I-1° b ter
 - **Bénéficiaires :** Ménages
@@ -3119,7 +3119,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 250 | 350 | 400 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1° h et 31 bis
 - **Bénéficiaires :** Ménages
@@ -3143,7 +3143,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 150 | 140 | 110 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1° g
 - **Bénéficiaires :** Ménages
@@ -3162,7 +3162,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | ε | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1° e et h
 - **Bénéficiaires :** Ménages
@@ -3181,7 +3181,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | 2 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1° k
 - **Bénéficiaires :** Ménages
@@ -3205,7 +3205,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | ε | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c01 -->
 - **Mission / programme :** Travail et emploi / Accès et retour à l'emploi
 - **Réf. CGI :** 31-I-1° i
 - **Bénéficiaires :** Ménages
@@ -3224,7 +3224,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c02 -->
 - **Mission / programme :** Écologie et développement durable / Gestion des milieux et biodiversité
 - **Réf. CGI :** 31-I-2° c quinquies
 - **Bénéficiaires :** Ménages
@@ -3243,7 +3243,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1° l
 - **Bénéficiaires :** Ménages
@@ -3267,7 +3267,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1° m
 - **Bénéficiaires :** Ménages
@@ -3286,7 +3286,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1° n
 - **Bénéficiaires :** Ménages
@@ -3314,7 +3314,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1550 | 1500 | 900 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 157-9° bis
 - **Bénéficiaires :** Ménages
@@ -3333,7 +3333,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 260 | 240 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 157-7°
 - **Bénéficiaires :** Ménages
@@ -3352,7 +3352,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 20 | 20 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 125 A-II bis
 - **Bénéficiaires :** Ménages
@@ -3377,7 +3377,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 100 | 100 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 157-9° quater
 - **Bénéficiaires :** Ménages
@@ -3396,7 +3396,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 100 | 90 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 157-7° ter
 - **Bénéficiaires :** Ménages
@@ -3415,7 +3415,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 30 | 30 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 157-7° quater
 - **Bénéficiaires :** Ménages
@@ -3434,7 +3434,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c04 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 157-3°, 135
 - **Bénéficiaires :** Ménages
@@ -3456,7 +3456,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 350 | 350 | 300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c01 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 163 bis AA, 163 bis B
 - **Bénéficiaires :** Ménages
@@ -3475,7 +3475,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 157-9° quinquies
 - **Bénéficiaires :** Entreprises, Ménages
@@ -3494,7 +3494,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 139 ter
 - **Bénéficiaires :** Ménages
@@ -3518,7 +3518,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 500 | 300 | 250 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 157-5° bis, 150-0 A (II,§2)
 - **Bénéficiaires :** Ménages
@@ -3538,7 +3538,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 3300 | 3600 | 2600 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 125-0 A
 - **Bénéficiaires :** Ménages
@@ -3557,7 +3557,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 125-0 A
 - **Bénéficiaires :** Ménages
@@ -3574,7 +3574,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c04 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 125 A-III, 131 quater
 - **Bénéficiaires :** Entreprises,Ménages
@@ -3596,7 +3596,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 163 quinquies B, 163 quinquies C
 - **Bénéficiaires :** Ménages
@@ -3615,7 +3615,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 550 | 550 | 400 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 157-22°
 - **Bénéficiaires :** Ménages
@@ -3634,7 +3634,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c03 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 163 quinquies C bis
 - **Bénéficiaires :** Ménages
@@ -3658,7 +3658,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c01 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** 157-9° sexies
 - **Bénéficiaires :** Ménages
@@ -3679,7 +3679,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 390 | 280 | 280 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 158-3-5°
 - **Bénéficiaires :** Ménages
@@ -3698,7 +3698,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 30 | 30 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 125-0 A
 - **Bénéficiaires :** Ménages
@@ -3722,7 +3722,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 2100 | 1450 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 158-3-2°
 - **Bénéficiaires :** Ménages
@@ -3743,7 +3743,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 600 | 600 | 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 125 A et D
 - **Bénéficiaires :** Ménages
@@ -3763,7 +3763,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 239 bis B
 - **Bénéficiaires :** Entreprises, Ménages
@@ -3787,7 +3787,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c01 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 137 bis-I
 - **Bénéficiaires :** Entreprises,Ménages
@@ -3805,7 +3805,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 163 quinquies C
 - **Bénéficiaires :** Entreprises
@@ -3833,7 +3833,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 150 U-II-2°
 - **Bénéficiaires :** Ménages
@@ -3852,7 +3852,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c02 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 150 U-III
 - **Bénéficiaires :** Ménages
@@ -3871,7 +3871,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 150 U-II-7°
 - **Bénéficiaires :** Ménages
@@ -3897,7 +3897,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c01 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 150 VJ 1°, 2° et 3°
 - **Bénéficiaires :** Ménages
@@ -3916,7 +3916,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c02 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 150 VJ 5° et 6°
 - **Bénéficiaires :** Ménages
@@ -3937,7 +3937,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 150-0 C
 - **Bénéficiaires :** Entreprises,Ménages
@@ -3962,7 +3962,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c01 -->
 - **Mission / programme :** Participations financières de l'État / Participations financières de l'État
 - **Réf. CGI :** 248 F, 248 G
 - **Bénéficiaires :** Ménages
@@ -3979,7 +3979,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c02 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Réf. CGI :** 150-0 A, 164 B-I.f, 200 A-7
 - **Bénéficiaires :** Ménages
@@ -3998,7 +3998,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 150 VC-II
 - **Bénéficiaires :** Ménages
@@ -4022,7 +4022,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 150-0 D ter
 - **Bénéficiaires :** Entreprises,Ménages
@@ -4043,7 +4043,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 600 | 500 | 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 150-0 A (III,§4)
 - **Bénéficiaires :** Ménages
@@ -4062,7 +4062,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 150-0 A
 - **Bénéficiaires :** Ménages
@@ -4086,7 +4086,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c01 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** DA
 - **Bénéficiaires :** Ménages
@@ -4103,7 +4103,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 150-0 A (III,§2 et 3)
 - **Bénéficiaires :** Ménages
@@ -4120,7 +4120,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 150-0 A (III,§1)
 - **Bénéficiaires :** Ménages
@@ -4137,7 +4137,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c04 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 150 ter, 150 octies, 150 nonies, 150 decies, 150 undecies, 244 bis C
 - **Bénéficiaires :** Ménages
@@ -4159,7 +4159,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 500 | 1000 | 1000 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 157-5° bis
 - **Bénéficiaires :** Ménages
@@ -4179,7 +4179,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 150-0 A (I,§3)
 - **Bénéficiaires :** Ménages
@@ -4196,7 +4196,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 150-0 A (III,§1 bis)
 - **Bénéficiaires :** Entreprises,Ménages
@@ -4222,7 +4222,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c01 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 93-2
 - **Bénéficiaires :** Entreprises
@@ -4239,7 +4239,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c02 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 156-I bis
 - **Bénéficiaires :** Entreprises
@@ -4256,7 +4256,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c03 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 93 quater-I ter
 - **Bénéficiaires :** Entreprises
@@ -4276,7 +4276,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c04 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** DA
 - **Bénéficiaires :** Ménages
@@ -4298,7 +4298,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 93-7
 - **Bénéficiaires :** Ménages
@@ -4317,7 +4317,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c02 -->
 - **Mission / programme :** Santé / Offre de soins et qualité du système de soins
 - **Réf. CGI :** 151 ter
 - **Bénéficiaires :** Entreprises
@@ -4338,7 +4338,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c03 -->
 - **Mission / programme :** Santé / Offre de soins et qualité du système de soins
 - **Réf. CGI :** DA
 - **Bénéficiaires :** Entreprises
@@ -4362,7 +4362,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c01 -->
 - **Mission / programme :** Gestion et contrôle des finances publiques / Gestion fiscale et financière de l'État et du secteur public local
 - **Réf. CGI :** DM
 - **Bénéficiaires :** Entreprises
@@ -4381,7 +4381,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c02 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Sport
 - **Réf. CGI :** 93
 - **Bénéficiaires :** Ménages
@@ -4400,7 +4400,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 93 quater-IV
 - **Bénéficiaires :** Entreprises
@@ -4418,7 +4418,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 1663 bis
 - **Bénéficiaires :** Entreprises
@@ -4441,7 +4441,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c01 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** 93-9
 - **Bénéficiaires :** Entreprises
@@ -4469,7 +4469,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 170 | 170 | 130 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 72 D
 - **Bénéficiaires :** Entreprises
@@ -4489,7 +4489,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 35 | 35 | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 72 B, 72 B bis
 - **Bénéficiaires :** Entreprises
@@ -4509,7 +4509,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 72 D bis
 - **Bénéficiaires :** Entreprises
@@ -4536,7 +4536,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 15 | 15 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 73 B
 - **Bénéficiaires :** Entreprises
@@ -4557,7 +4557,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 75-0 A
 - **Bénéficiaires :** Entreprises
@@ -4578,7 +4578,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 38 quinquies
 - **Bénéficiaires :** Entreprises
@@ -4602,7 +4602,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 64
 - **Bénéficiaires :** Entreprises
@@ -4630,7 +4630,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c01 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 157-19°
 - **Bénéficiaires :** Entreprises, Ménages
@@ -4647,7 +4647,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 35 bis - I et II
 - **Bénéficiaires :** Ménages
@@ -4664,7 +4664,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c03 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Réf. CGI :** 35 bis-III
 - **Bénéficiaires :** Entreprises, Ménages
@@ -4681,7 +4681,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 157-19° bis
 - **Bénéficiaires :** Entreprises
@@ -4707,7 +4707,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 44 nonies
 - **Bénéficiaires :** Entreprises
@@ -4726,7 +4726,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | 1 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c02 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Missions / programmes à titre subsidiaire :** Politique des territoires / Tourisme
 - **Réf. CGI :** 199 undecies B I bis
@@ -4746,7 +4746,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 70 | 80 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 octies E
 - **Bénéficiaires :** Entreprises
@@ -4770,7 +4770,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c01 -->
 - **Mission / programme :** Sécurité sanitaire / Sécurité et qualité sanitaires de l’alimentation
 - **Réf. CGI :** 39 octies F
 - **Bénéficiaires :** Entreprises
@@ -4798,7 +4798,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 500 | 500 | 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c01 -->
 - **Mission / programme :** Solidarité et intégration / Protection maladie
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 62, 154 bis, 154 bis-0 A
@@ -4820,7 +4820,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 41
 - **Bénéficiaires :** Entreprises
@@ -4844,7 +4844,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 500 | 500 | 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 151 septies
 - **Bénéficiaires :** Entreprises
@@ -4863,7 +4863,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 151 octies, 151 octies A
 - **Bénéficiaires :** Entreprises
@@ -4880,7 +4880,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 151 nonies II-1
 - **Bénéficiaires :** Entreprises
@@ -4905,7 +4905,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 500 | 500 | 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c01 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 terdecies-1, 39 quindecies-I-1, 63, 93 quater-I, 238 bis G
@@ -4925,7 +4925,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 151 septies A
 - **Bénéficiaires :** Entreprises
@@ -4944,7 +4944,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | ε | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 151 septies B
 - **Bénéficiaires :** Entreprises
@@ -4973,7 +4973,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39-1-5° (9° alinéa)
 - **Bénéficiaires :** Entreprises
@@ -4993,7 +4993,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c02 -->
 - **Mission / programme :** Écologie et développement durable / Conduite et pilotage des politiques environnementales et développement durable
 - **Réf. CGI :** 39 AB
 - **Bénéficiaires :** Entreprises
@@ -5011,7 +5011,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c03 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Réf. CGI :** 39 AE
 - **Bénéficiaires :** Entreprises
@@ -5034,7 +5034,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c01 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 39 quinquies D
 - **Bénéficiaires :** Entreprises
@@ -5054,7 +5054,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c02 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Réf. CGI :** 39 quinquies DA
 - **Bénéficiaires :** Entreprises
@@ -5072,7 +5072,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c03 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Réf. CGI :** 39 AC, 39 AD
 - **Bénéficiaires :** Entreprises
@@ -5092,7 +5092,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c04 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Réf. CGI :** 39 quinquies E, 39 quinquies F, 39 quinquies FC
 - **Bénéficiaires :** Entreprises
@@ -5115,7 +5115,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 3 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 39 AA quater
 - **Bénéficiaires :** Entreprises
@@ -5135,7 +5135,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Missions / programmes à titre subsidiaire :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Réf. CGI :** 39 quinquies FD
@@ -5158,7 +5158,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 38 quater
 - **Bénéficiaires :** Entreprises
@@ -5181,7 +5181,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 700 | 730 | 900 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c01 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Orientation et pilotage de la recherche
 - **Réf. CGI :** 244 quater B
 - **Bénéficiaires :** Entreprises
@@ -5200,7 +5200,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 38-7
 - **Bénéficiaires :** Entreprises
@@ -5218,7 +5218,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 25 | 15 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c03 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 44 decies
 - **Bénéficiaires :** Entreprises
@@ -5237,7 +5237,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 40 quinquies
 - **Bénéficiaires :** Entreprises
@@ -5259,7 +5259,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 239 bis AA
 - **Bénéficiaires :** Entreprises
@@ -5276,7 +5276,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 38-5
 - **Bénéficiaires :** Entreprises
@@ -5293,7 +5293,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 0 | 0 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c03 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Orientation et pilotage de la recherche
 - **Réf. CGI :** 44 undecies
@@ -5322,7 +5322,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 A
 - **Bénéficiaires :** Entreprises
@@ -5342,7 +5342,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 236-II
 - **Bénéficiaires :** Entreprises
@@ -5360,7 +5360,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c03 -->
 - **Mission / programme :** Écologie et développement durable / Conduite et pilotage des politiques environnementales et développement durable
 - **Réf. CGI :** 39 AA
 - **Bénéficiaires :** Entreprises
@@ -5383,7 +5383,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 10 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c01 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 39 AA quinquies
 - **Bénéficiaires :** Entreprises
@@ -5402,7 +5402,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | ε | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 AJ
 - **Bénéficiaires :** Entreprises
@@ -5423,7 +5423,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c03 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** 238 bis AB
 - **Bénéficiaires :** Entreprises
@@ -5449,7 +5449,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 quaterdecies-1 ter, 39 quindecies-I-1 (4° alinéa)
 - **Bénéficiaires :** Entreprises
@@ -5467,7 +5467,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 15 | ε | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c02 -->
 - **Mission / programme :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Réf. CGI :** 244 quater C
 - **Bénéficiaires :** Entreprises
@@ -5486,7 +5486,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 42 septies
 - **Bénéficiaires :** Entreprises
@@ -5509,7 +5509,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 40 | 45 | 45 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c01 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 244 quater E , 199 ter D , 220 D , 223 O-1-d
 - **Bénéficiaires :** Entreprises
@@ -5529,7 +5529,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c02 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 238 bis-0 AB
 - **Bénéficiaires :** Entreprises
@@ -5548,7 +5548,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 237 quater
 - **Bénéficiaires :** Entreprises
@@ -5570,7 +5570,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 35 | 35 | 35 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c01 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Égalité entre les hommes et les femmes
 - **Réf. CGI :** 244 quater F, 199 ter E
@@ -5590,7 +5590,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 150 | 150 | 150 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c02 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires; Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 238 bis-1 et 4
@@ -5610,7 +5610,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 130 | 300 | 450 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c03 -->
 - **Mission / programme :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Réf. CGI :** 199 ter F, 220 H, 223 O, 244 quater G
 - **Bénéficiaires :** Entreprises
@@ -5634,7 +5634,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 10 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 199 ter G, 220 I et 244 quater H
 - **Bénéficiaires :** Entreprises
@@ -5653,7 +5653,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | 515 | 770 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 199 ter I, 220 K et 244 quater J
 - **Bénéficiaires :** Entreprises
@@ -5672,7 +5672,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 199 ter J, 220 L et 244 quater K
 - **Bénéficiaires :** Entreprises
@@ -5691,7 +5691,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 1 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c04 -->
 - **Mission / programme :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Réf. CGI :** 244 quater M
 - **Bénéficiaires :** Entreprises
@@ -5715,7 +5715,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 244 quater L
 - **Bénéficiaires :** Entreprises
@@ -5734,7 +5734,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c02 -->
 - **Mission / programme :** Défense / Préparation et emploi des forces
 - **Réf. CGI :** 244 quater N
 - **Bénéficiaires :** Entreprises
@@ -5753,7 +5753,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c03 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** 244 quater O
 - **Bénéficiaires :** Entreprises
@@ -5781,7 +5781,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 170 | 170 | 170 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c01 -->
 - **Mission / programme :** Ville et logement / Équité sociale et territoriale et soutien
 - **Missions / programmes à titre subsidiaire :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 44 octies
@@ -5803,7 +5803,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 100 | 200 | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Missions / programmes à titre subsidiaire :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 238 quaterdecies
@@ -5823,7 +5823,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 10 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 238 quindecies
 - **Bénéficiaires :** Entreprises
@@ -5851,7 +5851,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 39 quinquies
 - **Bénéficiaires :** Entreprises
@@ -5868,7 +5868,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c02 -->
 - **Mission / programme :** Santé / Santé publique et prévention
 - **Réf. CGI :** 39 nonies
 - **Bénéficiaires :** Entreprises
@@ -5887,7 +5887,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 410 | 470 | 460 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 237 ter
 - **Bénéficiaires :** Entreprises
@@ -5913,7 +5913,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 244 quater D
 - **Bénéficiaires :** Entreprises
@@ -5934,7 +5934,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c02 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 39 quinquies FA
 - **Bénéficiaires :** Entreprises
@@ -5956,7 +5956,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c03 -->
 - **Mission / programme :** Médias / Presse
 - **Réf. CGI :** 39 bis, 39 bis A
 - **Bénéficiaires :** Entreprises
@@ -5981,7 +5981,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | ε | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c01 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche dans le domaine de l'énergie
 - **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 ter
@@ -6001,7 +6001,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 ter B
 - **Bénéficiaires :** Entreprises
@@ -6021,7 +6021,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 quinquies H
 - **Bénéficiaires :** Entreprises
@@ -6046,7 +6046,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 130 | 135 | 135 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 237 bis A-II et III
 - **Bénéficiaires :** Entreprises
@@ -6066,7 +6066,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 quinquies G, 39 quinquies GA, 39 quinquies GB, 39 quinquies GC
 - **Bénéficiaires :** Entreprises
@@ -6086,7 +6086,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 38-5 bis
 - **Bénéficiaires :** Entreprises
@@ -6109,7 +6109,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 quaterdecies-1 bis
 - **Bénéficiaires :** Entreprises
@@ -6127,7 +6127,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c02 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 40 sexies (2° et 3° alinéas)
 - **Bénéficiaires :** Entreprises
@@ -6144,7 +6144,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c03 -->
 - **Mission / programme :** Santé / Santé publique et prévention
 - **Réf. CGI :** 41 bis
 - **Bénéficiaires :** Entreprises
@@ -6163,7 +6163,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c04 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 238 quater
 - **Bénéficiaires :** Entreprises
@@ -6187,7 +6187,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c01 -->
 - **Mission / programme :** Participations financières de l'État / Participations financières de l'État
 - **Réf. CGI :** 248 E
 - **Bénéficiaires :** Entreprises
@@ -6205,7 +6205,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 39 quaterdecies-1 quater
 - **Bénéficiaires :** Entreprises
@@ -6227,7 +6227,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 terdecies-4, 39 terdecies-5
 - **Bénéficiaires :** Entreprises
@@ -6251,7 +6251,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c01 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 44 sexies
 - **Bénéficiaires :** Entreprises
@@ -6270,7 +6270,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c02 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 236-I bis
 - **Bénéficiaires :** Entreprises
@@ -6288,7 +6288,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 20 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c03 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 44 sexies A
 - **Bénéficiaires :** Entreprises
@@ -6314,7 +6314,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 10 | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 234 nonies-III-1°
 - **Bénéficiaires :** Ménages
@@ -6343,7 +6343,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 207-1-2°, 3° et 3° bis
 - **Bénéficiaires :** Entreprises
@@ -6360,7 +6360,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 300 | 300 | 300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 207-1-4° et 221 bis
 - **Bénéficiaires :** Entreprises
@@ -6379,7 +6379,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c03 -->
 - **Mission / programme :** Transports / Transports terrestres et maritimes
 - **Réf. CGI :** DM
 - **Bénéficiaires :** Entreprises
@@ -6396,7 +6396,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 20 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c04 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 208-1° ter
 - **Bénéficiaires :** Entreprises
@@ -6420,7 +6420,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 208-3° quater, quinquies et sexies
 - **Bénéficiaires :** Entreprises
@@ -6437,7 +6437,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 209
 - **Bénéficiaires :** Entreprises
@@ -6456,7 +6456,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c03 -->
 - **Mission / programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
 - **Réf. CGI :** 207-1-1° bis
 - **Bénéficiaires :** Entreprises
@@ -6480,7 +6480,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 207-1-4° quater
 - **Bénéficiaires :** Entreprises
@@ -6499,7 +6499,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 10 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 44 septies
 - **Bénéficiaires :** Entreprises
@@ -6520,7 +6520,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c03 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles
 - **Réf. CGI :** 206-5
 - **Bénéficiaires :** Entreprises
@@ -6542,7 +6542,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 208-B
 - **Bénéficiaires :** Entreprises
@@ -6559,7 +6559,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 208-3° septies
 - **Bénéficiaires :** Entreprises
@@ -6578,7 +6578,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 239 octies
 - **Bénéficiaires :** Entreprises
@@ -6595,7 +6595,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c04 -->
 - **Mission / programme :** Politique des territoires / Aménagement, urbanisme et ingénierie publique
 - **Réf. CGI :** 207-1-6° bis
 - **Bénéficiaires :** Entreprises
@@ -6617,7 +6617,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 208-C
 - **Bénéficiaires :** Entreprises
@@ -6636,7 +6636,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c02 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 208-D
 - **Bénéficiaires :** Entreprises
@@ -6655,7 +6655,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c03 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Orientation et pilotage de la recherche
 - **Réf. CGI :** 207-1-9°, 10° et 11°
 - **Bénéficiaires :** Entreprises
@@ -6681,7 +6681,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c01 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 208 quater
 - **Bénéficiaires :** Entreprises
@@ -6700,7 +6700,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c02 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 1655 bis
 - **Bénéficiaires :** Entreprises
@@ -6728,7 +6728,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 0 | 0 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 octies A-II, 39 octies D-I et D-IV
 - **Bénéficiaires :** Entreprises
@@ -6750,7 +6750,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c02 -->
 - **Mission / programme :** Cinéma, audiovisuel et expression radiophonique locale / Industries cinématographiques
 - **Missions / programmes à titre subsidiaire :** Culture / Création; Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
 - **Réf. CGI :** 217 septies
@@ -6770,7 +6770,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 217 decies, 238 bis HP, 238 bis HO
 - **Bénéficiaires :** Entreprises
@@ -6794,7 +6794,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 285 | 165 | 85 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 CA
 - **Bénéficiaires :** Entreprises
@@ -6813,7 +6813,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 0 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 217 terdecies
 - **Bénéficiaires :** Entreprises
@@ -6832,7 +6832,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c03 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 217 quaterdecies
 - **Bénéficiaires :** Entreprises
@@ -6858,7 +6858,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 70 | 75 | 80 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c01 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 217 bis
 - **Bénéficiaires :** Entreprises
@@ -6877,7 +6877,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1600 | 2000 | 2300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 39 terdecies-1, 219-I-a, a bis, a ter et a quater
@@ -6897,7 +6897,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c03 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 219 bis
@@ -6922,7 +6922,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c01 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 219 bis-II
@@ -6940,7 +6940,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c02 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Réf. CGI :** 219 bis-III
 - **Bénéficiaires :** Entreprises
@@ -6959,7 +6959,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c03 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** 219 quater
 - **Bénéficiaires :** Entreprises
@@ -6983,7 +6983,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 220 quater, 220 quater A
 - **Bénéficiaires :** Entreprises
@@ -7002,7 +7002,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c02 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 220 septies
 - **Bénéficiaires :** Entreprises
@@ -7021,7 +7021,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 170 | 170 | 170 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c03 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Réf. CGI :** 217 undecies et 217 duodecies
 - **Bénéficiaires :** Entreprises
@@ -7045,7 +7045,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c01 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Actions en faveur des familles vulnérables; Solidarité et intégration / Handicap et dépendance; Travail et emploi / Accès et retour à l'emploi; Travail et emploi / Développement de l'emploi
 - **Réf. CGI :** 206-5 bis
@@ -7063,7 +7063,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c02 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 206
@@ -7081,7 +7081,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 25 | 20 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c03 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 238 bis-0 A
 - **Bénéficiaires :** Entreprises
@@ -7106,7 +7106,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 115 | 155 | 155 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c01 -->
 - **Mission / programme :** Transports / Sécurité et affaires maritimes
 - **Réf. CGI :** 209-0 B
 - **Bénéficiaires :** Entreprises
@@ -7126,7 +7126,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 238 bis JA
 - **Bénéficiaires :** Entreprises
@@ -7145,7 +7145,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 30 | 40 | 55 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c03 -->
 - **Mission / programme :** Cinéma, audiovisuel et expression radiophonique locale / Industries cinématographiques
 - **Missions / programmes à titre subsidiaire :** Culture / Création
 - **Réf. CGI :** 220 sexies, 220 F
@@ -7170,7 +7170,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 214-1-8°
 - **Bénéficiaires :** Entreprises
@@ -7189,7 +7189,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 210 E
 - **Bénéficiaires :** Entreprises
@@ -7206,7 +7206,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 10 | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c03 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** Non codifié par le législateur
 - **Bénéficiaires :** Entreprises
@@ -7230,7 +7230,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | 5 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 210 E-III
 - **Bénéficiaires :** Entreprises
@@ -7249,7 +7249,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 217 quindecies, 238 bis HV à HZ
 - **Bénéficiaires :** Entreprises
@@ -7268,7 +7268,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | ε | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c03 -->
 - **Mission / programme :** Ville et logement / Équité sociale et territoriale et soutien
 - **Réf. CGI :** 217 sexdecies
 - **Bénéficiaires :** Entreprises
@@ -7292,7 +7292,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | ε | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c01 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** 220 octies
 - **Bénéficiaires :** Entreprises
@@ -7311,7 +7311,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 40 | 55 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c02 -->
 - **Mission / programme :** Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
 - **Missions / programmes à titre subsidiaire :** Culture / Création
 - **Réf. CGI :** 220 F, 220 sexies
@@ -7338,7 +7338,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 750 | 750 | 750 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 209 quinquies
 - **Bénéficiaires :** Entreprises
@@ -7364,7 +7364,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c01 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Réf. CGI :** 223 octies
 - **Bénéficiaires :** Entreprises
@@ -7381,7 +7381,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c02 -->
 - **Mission / programme :** Ville et logement / Équité sociale et territoriale et soutien
 - **Missions / programmes à titre subsidiaire :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 223 nonies
@@ -7401,7 +7401,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 165 | 90 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 223 nonies, 223 septies avant dernier et dernier alinéas
 - **Bénéficiaires :** Entreprises
@@ -7427,7 +7427,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 234 nonies-III
 - **Bénéficiaires :** Entreprises
@@ -7456,7 +7456,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 885 A, 885 P, 885 Q
 - **Bénéficiaires :** Ménages
@@ -7473,7 +7473,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 75 | 75 | 75 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 885 L
 - **Bénéficiaires :** Ménages
@@ -7492,7 +7492,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 885 D, 885 H
 - **Bénéficiaires :** Ménages
@@ -7511,7 +7511,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c04 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 885 I
 - **Bénéficiaires :** Ménages
@@ -7533,7 +7533,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 885 I ter
 - **Bénéficiaires :** Ménages
@@ -7552,7 +7552,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 40 | 60 | 55 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 885 I bis
 - **Bénéficiaires :** Ménages
@@ -7571,7 +7571,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 885 I quater
 - **Bénéficiaires :** Ménages
@@ -7597,7 +7597,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c01 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 885 V
 - **Bénéficiaires :** Ménages
@@ -7618,7 +7618,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 885 T
 - **Bénéficiaires :** Ménages
@@ -7644,7 +7644,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 480 | 25 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c01 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Actions en faveur des familles vulnérables; Solidarité et intégration / Égalité entre les hommes et les femmes; Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 231 bis P
@@ -7664,7 +7664,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 20 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c02 -->
 - **Mission / programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
 - **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Vie de l’élève; Recherche et enseignement supérieur / Vie étudiante
 - **Réf. CGI :** DA
@@ -7684,7 +7684,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 30 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 231-3-a
 - **Bénéficiaires :** Entreprises
@@ -7708,7 +7708,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 150 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c01 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 231-1
 - **Bénéficiaires :** Entreprises
@@ -7727,7 +7727,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c02 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 231 bis L
@@ -7747,7 +7747,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c03 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Réf. CGI :** 231-1
 - **Bénéficiaires :** Entreprises
@@ -7771,7 +7771,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 30 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c01 -->
 - **Mission / programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
 - **Réf. CGI :** 231-1
 - **Bénéficiaires :** Entreprises
@@ -7790,7 +7790,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c02 -->
 - **Mission / programme :** Politique des territoires / Tourisme
 - **Réf. CGI :** 231-1
 - **Bénéficiaires :** Entreprises
@@ -7809,7 +7809,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c03 -->
 - **Mission / programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
 - **Réf. CGI :** DA
 - **Bénéficiaires :** Ménages
@@ -7833,7 +7833,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c01 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 231 bis N
 - **Bénéficiaires :** Entreprises
@@ -7850,7 +7850,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c02 -->
 - **Mission / programme :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Réf. CGI :** 231 bis R
 - **Bénéficiaires :** Entreprises
@@ -7871,7 +7871,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 100 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c03 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 231-2 bis (2e alinéa) et 5
 - **Bénéficiaires :** Entreprises
@@ -7895,7 +7895,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 250 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c01 -->
 - **Mission / programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
 - **Réf. CGI :** 1679-A
 - **Bénéficiaires :** Entreprises
@@ -7923,7 +7923,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 0 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 200 septies
 - **Bénéficiaires :** Entreprises
@@ -7950,7 +7950,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p143-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 1030, 1031
 - **Bénéficiaires :** Entreprises
@@ -7967,7 +7967,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p143-c02 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Réf. CGI :** 1043 A
 - **Bénéficiaires :** Entreprises,Ménages
@@ -7993,7 +7993,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c01 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 1131
 - **Bénéficiaires :** Ménages
@@ -8021,7 +8021,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c01 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 794, 795-2°, 4°, 5° et 11°
@@ -8039,7 +8039,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 0 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c02 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 795 A
 - **Bénéficiaires :** Ménages
@@ -8058,7 +8058,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c03 -->
 - **Mission / programme :** Santé / Santé publique et prévention
 - **Réf. CGI :** 775 bis
 - **Bénéficiaires :** Ménages
@@ -8080,7 +8080,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 793-2-4° à 6°, 793 ter
 - **Bénéficiaires :** Entreprises, Ménages
@@ -8097,7 +8097,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c02 -->
 - **Mission / programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
 - **Réf. CGI :** 796
 - **Bénéficiaires :** Ménages
@@ -8114,7 +8114,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 793-1-3° et 4°,793-2-2° et 3°
 - **Bénéficiaires :** Ménages
@@ -8138,7 +8138,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 15 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 787 B, 787 C
 - **Bénéficiaires :** Entreprises,Ménages
@@ -8157,7 +8157,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c02 -->
 - **Mission / programme :** Écologie et développement durable / Gestion des milieux et biodiversité
 - **Réf. CGI :** 795
 - **Bénéficiaires :** Ménages
@@ -8176,7 +8176,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c03 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 1135 bis
 - **Bénéficiaires :** Ménages
@@ -8200,7 +8200,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c01 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 788 III
@@ -8220,7 +8220,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 350 | 50 | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c02 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** Non codifié par le législateur
 - **Bénéficiaires :** Ménages
@@ -8239,7 +8239,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c03 -->
 - **Mission / programme :** Sécurité civile / Intervention des services opérationnels
 - **Réf. CGI :** 796 I
 - **Bénéficiaires :** Ménages
@@ -8263,7 +8263,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 790 A bis
 - **Bénéficiaires :** Ménages
@@ -8282,7 +8282,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c02 -->
 - **Mission / programme :** Écologie et développement durable / Gestion des milieux et biodiversité
 - **Réf. CGI :** 793-2
 - **Bénéficiaires :** Ménages
@@ -8303,7 +8303,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c03 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 779-III
 - **Bénéficiaires :** Ménages
@@ -8327,7 +8327,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 790 A
 - **Bénéficiaires :** Entreprises, Ménages
@@ -8346,7 +8346,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 70 | 80 | 55 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c02 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** 790 B
 - **Bénéficiaires :** Ménages
@@ -8365,7 +8365,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 764 A
 - **Bénéficiaires :** Ménages
@@ -8389,7 +8389,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c01 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** 790 C
 - **Bénéficiaires :** Ménages
@@ -8408,7 +8408,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c02 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** 790 D
 - **Bénéficiaires :** Ménages
@@ -8429,7 +8429,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 50 | 50 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c03 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** 780, 781, 783
 - **Bénéficiaires :** Ménages
@@ -8453,7 +8453,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c01 -->
 - **Mission / programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 777 (2e al.), 778, 782
@@ -8473,7 +8473,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 360 | 320 | 350 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c02 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** 790
 - **Bénéficiaires :** Ménages
@@ -8501,7 +8501,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 1051-1°
 - **Bénéficiaires :** Ménages
@@ -8518,7 +8518,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c02 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 1020
@@ -8538,7 +8538,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c03 -->
 - **Mission / programme :** Politique des territoires / Aménagement, urbanisme et ingénierie publique
 - **Réf. CGI :** 1042
 - **Bénéficiaires :** Entreprises
@@ -8562,7 +8562,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 730 quater
 - **Bénéficiaires :** Entreprises, Ménages
@@ -8581,7 +8581,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c02 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 721
 - **Bénéficiaires :** Entreprises
@@ -8600,7 +8600,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c03 -->
 - **Mission / programme :** Santé / Santé publique et prévention
 - **Réf. CGI :** 722
 - **Bénéficiaires :** Entreprises, Ménages
@@ -8619,7 +8619,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c04 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 722 bis
 - **Bénéficiaires :** Entreprises
@@ -8643,7 +8643,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 726-I-2°
 - **Bénéficiaires :** Entreprises
@@ -8662,7 +8662,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 1028 ter
 - **Bénéficiaires :** Entreprises
@@ -8681,7 +8681,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c03 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 733-2°
@@ -8706,7 +8706,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 130 | 10 | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Missions / programmes à titre subsidiaire :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 724 bis
@@ -8733,7 +8733,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c01 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 1135
 - **Bénéficiaires :** Ménages
@@ -8759,7 +8759,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c01 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 750 bis A
 - **Bénéficiaires :** Ménages
@@ -8778,7 +8778,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 749 A
 - **Bénéficiaires :** Ménages
@@ -8798,7 +8798,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c03 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** 1133 bis
 - **Bénéficiaires :** Ménages
@@ -8824,7 +8824,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c01 -->
 - **Mission / programme :** Solidarité et intégration / Protection maladie
 - **Réf. CGI :** 995 à 1000
 - **Bénéficiaires :** Entreprises,Ménages
@@ -8841,7 +8841,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1500 | 1500 | 1500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c02 -->
 - **Mission / programme :** Solidarité et intégration / Protection maladie
 - **Réf. CGI :** 995-2°, 15° et 16°, 999
 - **Bénéficiaires :** Entreprises,Ménages
@@ -8869,7 +8869,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 809-I-3°, 810-III
 - **Bénéficiaires :** Entreprises
@@ -8886,7 +8886,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 809-I-bis
 - **Bénéficiaires :** Entreprises
@@ -8905,7 +8905,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 828-I-2° et 3°
 - **Bénéficiaires :** Entreprises
@@ -8927,7 +8927,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 1052-II-1°et 2°, 1087 (1er alinéa)
 - **Bénéficiaires :** Entreprises
@@ -8951,7 +8951,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p162-c01 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 795, 990 I-I
 - **Bénéficiaires :** Ménages
@@ -8977,7 +8977,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c01 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 980, 980 bis
 - **Bénéficiaires :** Entreprises
@@ -9002,7 +9002,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 242 A de l'annexe II
 - **Bénéficiaires :** Entreprises
@@ -9019,7 +9019,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c02 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 291-II-8°
 - **Bénéficiaires :** Entreprises, Ménages
@@ -9038,7 +9038,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c03 -->
 - **Mission / programme :** Gestion et contrôle des finances publiques / Gestion fiscale et financière de l'État et du secteur public local
 - **Réf. CGI :** 291-II-2°
 - **Bénéficiaires :** Entreprises, Ménages
@@ -9055,7 +9055,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c04 -->
 - **Mission / programme :** Transports / Transports terrestres et maritimes
 - **Réf. CGI :** 262-II-6°
 - **Bénéficiaires :** Entreprises
@@ -9082,7 +9082,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c01 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Réf. CGI :** 295-1-1°
 - **Bénéficiaires :** Entreprises, Ménages
@@ -9099,7 +9099,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 120 | 120 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c02 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Missions / programmes à titre subsidiaire :** Politique des territoires / Tourisme
 - **Réf. CGI :** 295-1-5° et 6°
@@ -9119,7 +9119,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 930 | 960 | 990 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c03 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Réf. CGI :** 296
 - **Bénéficiaires :** Entreprises, Ménages
@@ -9143,7 +9143,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c01 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** DM
 - **Bénéficiaires :** Entreprises
@@ -9171,7 +9171,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 261-5-2°
 - **Bénéficiaires :** Ménages
@@ -9190,7 +9190,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c02 -->
 - **Mission / programme :** Politique des territoires / Aménagement, urbanisme et ingénierie publique
 - **Réf. CGI :** 261-5-1°
 - **Bénéficiaires :** Entreprises, Ménages
@@ -9207,7 +9207,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c03 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 261-7-3°
 - **Bénéficiaires :** Ménages
@@ -9229,7 +9229,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c01 -->
 - **Mission / programme :** Travail et emploi / Accès et retour à l'emploi
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale; Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Réf. CGI :** 261-7-1° bis
@@ -9249,7 +9249,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 360 | 380 | 400 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c02 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Actions en faveur des familles vulnérables; Solidarité et intégration / Handicap et dépendance; Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Réf. CGI :** 261-7-1° ter
@@ -9271,7 +9271,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c03 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 262-II-11°
 - **Bénéficiaires :** Entreprises, Ménages
@@ -9295,7 +9295,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c01 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 256-B, 260-A
 - **Bénéficiaires :** Ménages
@@ -9314,7 +9314,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c02 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Médias / Presse
 - **Réf. CGI :** 298 duodecies
@@ -9334,7 +9334,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c03 -->
 - **Mission / programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
 - **Réf. CGI :** 261-4-10°
 - **Bénéficiaires :** Entreprises, Ménages
@@ -9356,7 +9356,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 261-2-3°
 - **Bénéficiaires :** Entreprises
@@ -9373,7 +9373,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 261-2-4°
 - **Bénéficiaires :** Entreprises
@@ -9401,7 +9401,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c01 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** 297 A-III
 - **Bénéficiaires :** Entreprises, Ménages
@@ -9420,7 +9420,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 290 | 310 | 320 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c02 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 278 quinquies
 - **Bénéficiaires :** Ménages
@@ -9439,7 +9439,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 278 sexies I-1
 - **Bénéficiaires :** Ménages
@@ -9463,7 +9463,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1500 | 1550 | 1600 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p172-c01 -->
 - **Mission / programme :** Politique des territoires / Tourisme
 - **Réf. CGI :** 279-a (1er alinéa)
 - **Bénéficiaires :** Entreprises
@@ -9482,7 +9482,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p172-c02 -->
 - **Mission / programme :** Politique des territoires / Tourisme
 - **Réf. CGI :** 279-a (3ème alinéa)
 - **Bénéficiaires :** Entreprises
@@ -9501,7 +9501,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 730 | 750 | 780 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p172-c03 -->
 - **Mission / programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
 - **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Vie de l’élève; Recherche et enseignement supérieur / Vie étudiante
 - **Réf. CGI :** 279-a bis
@@ -9526,7 +9526,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c01 -->
 - **Mission / programme :** Santé / Offre de soins et qualité du système de soins
 - **Réf. CGI :** 279-a quinquies
 - **Bénéficiaires :** Ménages
@@ -9545,7 +9545,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 40 | 45 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c02 -->
 - **Mission / programme :** Justice / Accès au droit et à la justice
 - **Réf. CGI :** 279-f
 - **Bénéficiaires :** Ménages
@@ -9564,7 +9564,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 750 | 790 | 840 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 278 sexies I-2, 3, 3 bis, 3 ter, 4 et 5
 - **Bénéficiaires :** Ménages
@@ -9588,7 +9588,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p174-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 278 bis-4°, 278 bis-5°
 - **Bénéficiaires :** Entreprises
@@ -9607,7 +9607,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5000 | 5000 | 5000 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p174-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 279-0 bis
 - **Bénéficiaires :** Entreprises,Ménages
@@ -9626,7 +9626,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 15 | 20 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p174-c03 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Actions en faveur des familles vulnérables; Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 279-i
@@ -9651,7 +9651,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p175-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 279-b septies
 - **Bénéficiaires :** Entreprises
@@ -9670,7 +9670,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 100 | 300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p175-c02 -->
 - **Mission / programme :** Ville et logement / Rénovation urbaine
 - **Réf. CGI :** 278 sexies I-6
 - **Bénéficiaires :** Ménages
@@ -9689,7 +9689,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 20 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p175-c03 -->
 - **Mission / programme :** Écologie et développement durable / Conduite et pilotage des politiques environnementales et développement durable
 - **Réf. CGI :** 279-b decies
 - **Bénéficiaires :** Entreprises,Ménages
@@ -9715,7 +9715,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 45 | 45 | 45 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p176-c01 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** 281 quater, 89 ter de l'annexe III
 - **Bénéficiaires :** Entreprises
@@ -9734,7 +9734,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p176-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 281 sexies
 - **Bénéficiaires :** Ménages
@@ -9753,7 +9753,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1030 | 1080 | 1130 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p176-c03 -->
 - **Mission / programme :** Santé / Offre de soins et qualité du système de soins
 - **Réf. CGI :** 281 octies 1er et 2ème alinéas
 - **Bénéficiaires :** Ménages
@@ -9777,7 +9777,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 280 | 290 | 290 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p177-c01 -->
 - **Mission / programme :** Avances à l'audiovisuel public / Télévision
 - **Missions / programmes à titre subsidiaire :** Avances à l'audiovisuel public / Radio; Avances à l'audiovisuel public / Patrimoine audiovisuel
 - **Réf. CGI :** 281 nonies
@@ -9797,7 +9797,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 200 | 205 | 210 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p177-c02 -->
 - **Mission / programme :** Médias / Presse
 - **Réf. CGI :** 298 septies
 - **Bénéficiaires :** Entreprises
@@ -9816,7 +9816,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 145 | 150 | 155 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p177-c03 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 297
 - **Bénéficiaires :** Entreprises, Ménages
@@ -9842,7 +9842,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p178-c01 -->
 - **Mission / programme :** Justice / Accès au droit et à la justice
 - **Réf. CGI :** 293 B-III-1°
 - **Bénéficiaires :** Entreprises
@@ -9861,7 +9861,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p178-c02 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** 293 B-III-2°
 - **Bénéficiaires :** Entreprises
@@ -9880,7 +9880,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p178-c03 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 261-7-1°
@@ -9906,7 +9906,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 200 | 205 | 210 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p179-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Code des Douanes :** 190
 - **Bénéficiaires :** Entreprises
@@ -9926,7 +9926,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 110 | 115 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p179-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Code des Douanes :** 165-B-2
 - **Bénéficiaires :** Entreprises
@@ -9946,7 +9946,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 80 | 80 | 80 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p179-c03 -->
 - **Mission / programme :** Transports / Transports terrestres et maritimes
 - **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises
 - **Code des Douanes :** 265 sexies
@@ -9972,7 +9972,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p180-c01 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Code des Douanes :** 265 sexies
 - **Bénéficiaires :** Entreprises
@@ -9992,7 +9992,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 20 | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p180-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Code des Douanes :** 266 quinquies - 3
 - **Bénéficiaires :** Ménages
@@ -10012,7 +10012,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 30 | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p180-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Code des Douanes :** 266 quinquies - 3
 - **Bénéficiaires :** Entreprises
@@ -10036,7 +10036,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 195 | 320 | 610 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p181-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Code des Douanes :** 265 bis A
 - **Bénéficiaires :** Entreprises, Ménages
@@ -10055,7 +10055,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 35 | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p181-c02 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Code des Douanes :** 266 quinquies A
 - **Bénéficiaires :** Entreprises
@@ -10074,7 +10074,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1350 | 1400 | 1430 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p181-c03 -->
 - **Mission / programme :** Transports / Transports aériens
 - **Code des Douanes :** 265 bis 1-b
 - **Bénéficiaires :** Entreprises
@@ -10098,7 +10098,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p182-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Code des Douanes :** 265 quater
 - **Bénéficiaires :** Entreprises
@@ -10119,7 +10119,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1500 | 1410 | 1450 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p182-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Code des Douanes :** 265 (tableau B)
 - **Bénéficiaires :** Entreprises
@@ -10138,7 +10138,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 6 | 6 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p182-c03 -->
 - **Mission / programme :** Écologie et développement durable / Conduite et pilotage des politiques environnementales et développement durable
 - **Code des Douanes :** 265 (tableau B)
 - **Bénéficiaires :** Entreprises
@@ -10162,7 +10162,7 @@ Classement des dépenses fiscales par nature d'impôt
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p183-c01 -->
 - **Mission / programme :** Transports / Transports aériens
 - **Code des Douanes :** 265 (tableau B)
 - **Bénéficiaires :** Entreprises
@@ -10181,7 +10181,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 0 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p183-c02 -->
 - **Mission / programme :** Écologie et développement durable / Conduite et pilotage des politiques environnementales et développement durable
 - **Code des Douanes :** 265 (tableau B)
 - **Bénéficiaires :** Entreprises
@@ -10202,7 +10202,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p183-c03 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Code des Douanes :** 265 quinquies
 - **Bénéficiaires :** Entreprises, Ménages
@@ -10229,7 +10229,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 130 | 125 | 130 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p184-c01 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Code des Douanes :** 267
 - **Bénéficiaires :** Entreprises
@@ -10248,7 +10248,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p184-c02 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Code des Douanes :** 265 sexies
 - **Bénéficiaires :** Entreprises
@@ -10267,7 +10267,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 240 | 200 | 210 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p184-c03 -->
 - **Mission / programme :** Transports / Transports terrestres et maritimes
 - **Code des Douanes :** 265 septies
 - **Bénéficiaires :** Entreprises
@@ -10291,7 +10291,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 17 | 18 | 19 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p185-c01 -->
 - **Mission / programme :** Transports / Transports terrestres et maritimes
 - **Code des Douanes :** 265 octies
 - **Bénéficiaires :** Entreprises
@@ -10318,7 +10318,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p186-c01 -->
 - **Mission / programme :** Santé / Santé publique et prévention
 - **Missions / programmes à titre subsidiaire :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Réf. CGI :** 302 bis KA
@@ -10343,7 +10343,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 7 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p187-c01 -->
 - **Mission / programme :** Politique des territoires / Tourisme
 - **Code des Douanes :** 223, 224
 - **Bénéficiaires :** Entreprises, Ménages
@@ -10362,7 +10362,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p187-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Code des Douanes :** 223
 - **Bénéficiaires :** Entreprises
@@ -10379,7 +10379,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 4 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p187-c03 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Code des Douanes :** 223, 238
 - **Bénéficiaires :** Entreprises, Ménages
@@ -10408,7 +10408,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 260 | 265 | 275 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p188-c01 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 1390, 1391
 - **Bénéficiaires :** Ménages
@@ -10427,7 +10427,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 6 | 5 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p188-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 1384, 1384 A à D
 - **Bénéficiaires :** Ménages
@@ -10446,7 +10446,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 6 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p188-c03 -->
 - **Mission / programme :** Ville et logement / Équité sociale et territoriale et soutien
 - **Réf. CGI :** 1383 B
 - **Bénéficiaires :** Entreprises,Ménages
@@ -10465,7 +10465,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 4 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p188-c04 -->
 - **Mission / programme :** Ville et logement / Équité sociale et territoriale et soutien
 - **Réf. CGI :** 1383 C
 - **Bénéficiaires :** Entreprises,Ménages
@@ -10489,7 +10489,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p189-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 1382-6°-a
 - **Bénéficiaires :** Entreprises
@@ -10508,7 +10508,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 94 | 95 | 101 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p189-c02 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 1388 bis
 - **Bénéficiaires :** Entreprises
@@ -10527,7 +10527,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 0 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p189-c03 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Réf. CGI :** 1388 ter
 - **Bénéficiaires :** Entreprises,Ménages
@@ -10546,7 +10546,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p189-c04 -->
 - **Mission / programme :** Ville et logement / Équité sociale et territoriale et soutien
 - **Réf. CGI :** 1383 C bis
 - **Bénéficiaires :** Entreprises,Ménages
@@ -10570,7 +10570,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 55 | 60 | 65 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p190-c01 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 1391 B
 - **Bénéficiaires :** Ménages
@@ -10589,7 +10589,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p190-c02 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 1391 C
 - **Bénéficiaires :** Entreprises
@@ -10606,7 +10606,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p190-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Contrôle et prévention des risques technologiques et développement industriel
 - **Réf. CGI :** 1391 D
 - **Bénéficiaires :** Entreprises
@@ -10623,7 +10623,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p190-c04 -->
 - **Mission / programme :** Écologie et développement durable / Conduite et pilotage des politiques environnementales et développement durable
 - **Réf. CGI :** 1391 E
 - **Bénéficiaires :** Entreprises
@@ -10649,7 +10649,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 325 | 325 | 325 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p191-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 1586 D, 1599 ter D
 - **Bénéficiaires :** Entreprises,Ménages
@@ -10668,7 +10668,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 163 | 166 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p191-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 1394 B bis
 - **Bénéficiaires :** Entreprises,Ménages
@@ -10687,7 +10687,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 6 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p191-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 1395
 - **Bénéficiaires :** Entreprises,Ménages
@@ -10711,7 +10711,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p192-c01 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 1394 B
 - **Bénéficiaires :** Entreprises,Ménages
@@ -10730,7 +10730,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 0 | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p192-c02 -->
 - **Mission / programme :** Écologie et développement durable / Gestion des milieux et biodiversité
 - **Réf. CGI :** 1395 D
 - **Bénéficiaires :** Entreprises,Ménages
@@ -10749,7 +10749,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p192-c03 -->
 - **Mission / programme :** Écologie et développement durable / Gestion des milieux et biodiversité
 - **Réf. CGI :** 1395 E
 - **Bénéficiaires :** Entreprises,Ménages
@@ -10768,7 +10768,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p192-c04 -->
 - **Mission / programme :** Écologie et développement durable / Gestion des milieux et biodiversité
 - **Réf. CGI :** 1395 F
 - **Bénéficiaires :** Entreprises,Ménages
@@ -10792,7 +10792,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 51 | 40 | 41 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p193-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 1398
 - **Bénéficiaires :** Entreprises
@@ -10811,7 +10811,7 @@ Classement des dépenses fiscales par nature d'impôt
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p193-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 1398 A
 - **Bénéficiaires :** Entreprises
@@ -10828,7 +10828,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 13 | 14 | 14 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p193-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 1647-00 bis
 - **Bénéficiaires :** Entreprises
@@ -10856,7 +10856,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1165 | 1190 | 1235 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p194-c01 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 1414-I
 - **Bénéficiaires :** Ménages
@@ -10877,7 +10877,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 11 | 12 | 12 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p194-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 1414-II
 - **Bénéficiaires :** Entreprises
@@ -10896,7 +10896,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 300 | 320 | 345 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p194-c03 -->
 - **Mission / programme :** Solidarité et intégration / Politiques en faveur de l'inclusion sociale
 - **Réf. CGI :** 1414-III
 - **Bénéficiaires :** Ménages
@@ -10924,7 +10924,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 3 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p195-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 1450
 - **Bénéficiaires :** Entreprises
@@ -10943,7 +10943,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 11 | 12 | 13 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p195-c02 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 1465 A
 - **Bénéficiaires :** Entreprises
@@ -10962,7 +10962,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 15 | 13 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p195-c03 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 1466 A I ter
 - **Bénéficiaires :** Entreprises
@@ -10981,7 +10981,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 65 | 62 | 56 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p195-c04 -->
 - **Mission / programme :** Ville et logement / Équité sociale et territoriale et soutien
 - **Réf. CGI :** 1466 A I quater et quinquies
 - **Bénéficiaires :** Entreprises
@@ -11005,7 +11005,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p196-c01 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 1466 B
 - **Bénéficiaires :** Entreprises
@@ -11024,7 +11024,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p196-c02 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 1466 C
 - **Bénéficiaires :** Entreprises
@@ -11043,7 +11043,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 60 | 63 | 65 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p196-c03 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 1472 A ter, 1586 bis et 1599 bis
 - **Bénéficiaires :** Entreprises
@@ -11064,7 +11064,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 111 | 241 | 241 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p196-c04 -->
 - **Mission / programme :** Transports / Transports terrestres et maritimes
 - **Réf. CGI :** 1647 C
 - **Bénéficiaires :** Entreprises
@@ -11088,7 +11088,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 2 | 3 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p197-c01 -->
 - **Mission / programme :** Santé / Offre de soins et qualité du système de soins
 - **Réf. CGI :** 1647 C bis
 - **Bénéficiaires :** Entreprises
@@ -11107,7 +11107,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 19 | 21 | 23 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p197-c02 -->
 - **Mission / programme :** Transports / Sécurité et affaires maritimes
 - **Réf. CGI :** 1647 C ter
 - **Bénéficiaires :** Entreprises
@@ -11126,7 +11126,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 9 | 10 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p197-c03 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Orientation et pilotage de la recherche
 - **Réf. CGI :** 1647 C quater
 - **Bénéficiaires :** Entreprises
@@ -11145,7 +11145,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 10 | 680 | 1480 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p197-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 1647 C quinquies
 - **Bénéficiaires :** Entreprises
@@ -11169,7 +11169,7 @@ Classement des dépenses fiscales par nature d'impôt
 | 150 | 339 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p198-c01 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 1647 C sexies
 - **Bénéficiaires :** Entreprises
@@ -11188,7 +11188,7 @@ Classement des dépenses fiscales par nature d'impôt
 | _ | _ | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p198-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 1647 B sexies
 - **Bénéficiaires :** Entreprises

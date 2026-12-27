@@ -10,9 +10,9 @@
   jamais aveuglément depuis le code d'extraction.
 - **Miroir de `documents/`.** Les points de `documents/<fonds>/<série ou année>/<id>.md` sont rangés dans
   `points/<fonds>/<série ou année>/<id>.tsv`. Un document sans points figés n'a pas de fichier sous `points/`.
-- **Fidèle au Markdown.** Chaque point renvoie à une cellule `(tableau, rangee, colonne)` du document Markdown.
-  Le vérificateur refuse tout fichier dont une valeur ne correspond plus à la cellule du Markdown (errata
-  appliqués).
+- **Fidèle au Markdown.** Chaque point renvoie à une cellule `(tableau, rangee, colonne)` d'un tableau, ou à un
+  champ `(champs_id, indice, 0)` d'une région `champs` du document Markdown. Le vérificateur refuse tout fichier
+  dont une valeur ne correspond plus au Markdown (errata appliqués).
 - **Seulement les tags directs.** Les tags déduits du vocabulaire (`implique`, `regles`, `reciproque`), le
   partage entre `sens` et `rattachement`, l'`id` et la tolérance d'arrondi ne s'écrivent pas dans le `.tsv` :
   ils se recalculent à la lecture à partir de `referentiels/vocabulaires/` et du Markdown.
@@ -36,9 +36,9 @@ Chaque ligne suivante a six colonnes séparées par une tabulation :
 
 | Colonne | Rôle | Exemple |
 | --- | --- | --- |
-| `tableau` | L'`id` du tableau dans le document Markdown. | `p008-t419` |
-| `rangee` | Indice de rangée dans le corps du tableau (à partir de `0`), ou `*` pour une ligne de portée. | `0`, `*` |
-| `colonne` | Indice de colonne dans le tableau (à partir de `0`), ou `*` pour une ligne de portée. | `1`, `*` |
+| `tableau` | L'`id` du tableau ou de la région `champs` dans le document Markdown. | `p008-t419`, `p096-c01` |
+| `rangee` | Indice de rangée dans le corps du tableau ou indice du champ dans la région `champs` (à partir de `0`), ou `*` pour une ligne de portée. | `0`, `*` |
+| `colonne` | Indice de colonne dans le tableau (à partir de `0`), `0` pour une région `champs`, ou `*` pour une ligne de portée. | `1`, `*` |
 | `valeur` | Valeur numérique dans l'unité canonique (ex. euros), point décimal si besoin. Vide sur une ligne `*`. | `356400000000` |
 | `facteur` | Facteur qui ramène le nombre imprimé à `valeur`. Vide quand il vaut `1` ou sur une ligne `*`. | `1000000000` (pour `Md€`) |
 | `tags` | Tags directs `clé:valeur`, séparés par un espace, triés par clé. Peut être vide sur une cellule si tous ses tags viennent de ses lignes `*`. | `etape:lfi exercice:2026` |
@@ -89,10 +89,12 @@ Pour chaque fichier de `points/` :
 1. **Rangement :** extension `.tsv` et existence du document `documents/<même chemin>.md`.
 2. **Forme :** UTF-8, en-tête exact, six colonnes, types numériques, ordre strict des tableaux, portées `*` et
    cellules, tags triés et uniques, clés disjointes entre portées, aucune portée orpheline.
-3. **Accord avec le Markdown :** la cellule `(tableau, rangee, colonne)` existe dans le document Markdown (après
-   application des `errata`), porte un nombre (éventuellement précédé d'un comparateur `>`, `>=`, `<`, `<=` et
-   suivi d'un renvoi ou d'une précision entre parenthèses), `arrondi(nombre_imprimé × facteur, 6) == arrondi(valeur, 6)`,
-   et le tag `comparateur` correspond exactement au comparateur imprimé.
+3. **Accord avec le Markdown :** la cellule `(tableau, rangee, colonne)` (ou le champ `(champs_id, rangee, 0)`
+   d'une région `champs`) existe dans le document Markdown (après application des `errata`), porte un nombre
+   (en entier dans une cellule, en tête de la valeur dans un champ — éventuellement précédé d'un comparateur `>`,
+   `>=`, `<`, `<=` et suivi d'un renvoi, d'une échelle ou d'une catégorie),
+   `arrondi(nombre_imprimé × facteur, 6) == arrondi(valeur, 6)`, et le tag `comparateur` correspond exactement au
+   comparateur imprimé.
 4. **Acte ou estimation :** une fois les tags déduits, un point n'a pas à la fois `etape` et `edition` (ou
    `publication`), `edition` et `publication` vont toujours ensemble, et une prévision ou un objectif sans `etape`
    a une `edition` et une `publication` (`referentiels/vocabulaires/README.md`).

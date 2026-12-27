@@ -903,7 +903,7 @@ Droit annuel de francisation et de navigation 94
 | 150 | 110 | 110 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p027-c01 -->
 - **Mission / programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
 - **Réf. CGI :** 156-II-5°
 - **Bénéficiaires :** Ménages
@@ -920,7 +920,7 @@ Droit annuel de francisation et de navigation 94
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p027-c02 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 156-II-1° ter
 - **Bénéficiaires :** Ménages
@@ -937,7 +937,7 @@ Droit annuel de francisation et de navigation 94
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p027-c03 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 156-II-2° ter
 - **Bénéficiaires :** Ménages
@@ -954,7 +954,7 @@ Droit annuel de francisation et de navigation 94
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p027-c04 -->
 - **Mission / programme :** Cinéma, audiovisuel et expression radiophonique locale / Industries cinématographiques
 - **Missions / programmes à titre subsidiaire :** Culture / Création; Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
 - **Réf. CGI :** 163 septdecies
@@ -977,7 +977,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p028-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 163 octodecies A
 - **Bénéficiaires :** Entreprises, Ménages
@@ -994,7 +994,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p028-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 163 duovicies, 238 bis HO, 238 bis HP
 - **Bénéficiaires :** Entreprises,Ménages
@@ -1011,7 +1011,7 @@ Droit annuel de francisation et de navigation 94
 | 25 | 1 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p028-c03 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 163 tervicies
 - **Bénéficiaires :** Ménages
@@ -1029,7 +1029,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 320 | 430 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p028-c04 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 163 quatervicies
 - **Bénéficiaires :** Ménages
@@ -1048,7 +1048,7 @@ Droit annuel de francisation et de navigation 94
 | 220 | 240 | 250 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p028-c05 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 157 bis
 - **Bénéficiaires :** Ménages
@@ -1070,7 +1070,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p029-c01 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 196 B
 - **Bénéficiaires :** Ménages
@@ -1096,7 +1096,7 @@ Droit annuel de francisation et de navigation 94
 | 1470 | 1570 | 1670 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p030-c01 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 195-1-a,b,e
 - **Bénéficiaires :** Ménages
@@ -1113,7 +1113,7 @@ Droit annuel de francisation et de navigation 94
 | 185 | 200 | 215 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p030-c02 -->
 - **Mission / programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
 - **Réf. CGI :** 195-1-c, 195-1-f, 195-6
 - **Bénéficiaires :** Ménages
@@ -1130,7 +1130,7 @@ Droit annuel de francisation et de navigation 94
 | 310 | 335 | 355 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p030-c03 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 195-1-c,d,d bis, 195-3, 195-4, 195-5
 - **Bénéficiaires :** Ménages
@@ -1147,7 +1147,7 @@ Droit annuel de francisation et de navigation 94
 | 60 | 65 | 65 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p030-c04 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 194
 - **Bénéficiaires :** Ménages
@@ -1169,7 +1169,7 @@ Droit annuel de francisation et de navigation 94
 | 85 | 90 | 95 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p031-c01 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 195-2, 196 A bis
@@ -1187,7 +1187,7 @@ Droit annuel de francisation et de navigation 94
 | 310 | 320 | 330 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p031-c02 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 194-II
 - **Bénéficiaires :** Ménages
@@ -1206,7 +1206,7 @@ Droit annuel de francisation et de navigation 94
 | 590 | 690 | 770 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p031-c03 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires; Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 200
@@ -1224,7 +1224,7 @@ Droit annuel de francisation et de navigation 94
 | 80 | 85 | 110 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p031-c04 -->
 - **Mission / programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
 - **Réf. CGI :** 199 quater C
 - **Bénéficiaires :** Ménages
@@ -1246,7 +1246,7 @@ Droit annuel de francisation et de navigation 94
 | 240 | 250 | 310 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p032-c01 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Égalité entre les hommes et les femmes; Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 199 quater D
@@ -1264,7 +1264,7 @@ Droit annuel de francisation et de navigation 94
 | 1 | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p032-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 199 sexies
 - **Bénéficiaires :** Ménages
@@ -1281,7 +1281,7 @@ Droit annuel de francisation et de navigation 94
 | 165 | 15 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p032-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 199 septies
 - **Bénéficiaires :** Ménages
@@ -1298,7 +1298,7 @@ Droit annuel de francisation et de navigation 94
 | 140 | 170 | 180 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p032-c04 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Missions / programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 199 undecies A
@@ -1321,7 +1321,7 @@ Droit annuel de francisation et de navigation 94
 | 35 | 35 | 35 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p033-c01 -->
 - **Mission / programme :** Gestion et contrôle des finances publiques / Gestion fiscale et financière de l'État et du secteur public local
 - **Réf. CGI :** 199 quater B
 - **Bénéficiaires :** Entreprises
@@ -1338,7 +1338,7 @@ Droit annuel de francisation et de navigation 94
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p033-c02 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 199 quindecies
 - **Bénéficiaires :** Ménages
@@ -1355,7 +1355,7 @@ Droit annuel de francisation et de navigation 94
 | 1700 | 1820 | 1820 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p033-c03 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Actions en faveur des familles vulnérables; Solidarité et intégration / Égalité entre les hommes et les femmes; Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 199 sexdecies
@@ -1373,7 +1373,7 @@ Droit annuel de francisation et de navigation 94
 | 385 | 390 | 390 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p033-c04 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Enseignement technique agricole; Enseignement scolaire / Vie de l’élève; Recherche et enseignement supérieur / Vie étudiante
 - **Réf. CGI :** 199 quater F
@@ -1396,7 +1396,7 @@ Droit annuel de francisation et de navigation 94
 | 120 | 120 | 125 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p034-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 199 terdecies-0 A
 - **Bénéficiaires :** Ménages
@@ -1413,7 +1413,7 @@ Droit annuel de francisation et de navigation 94
 | 90 | 95 | 95 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p034-c02 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 199 terdecies-0 A VI
 - **Bénéficiaires :** Ménages
@@ -1430,7 +1430,7 @@ Droit annuel de francisation et de navigation 94
 | 15 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p034-c03 -->
 - **Mission / programme :** Politique des territoires / Tourisme
 - **Réf. CGI :** 199 decies E, 199 decies EA, 199 decies F, 199 decies G
 - **Bénéficiaires :** Ménages
@@ -1447,7 +1447,7 @@ Droit annuel de francisation et de navigation 94
 | 350 | 380 | 420 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p034-c04 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises; Écologie et développement durable / Prévention des risques et lutte contre les pollutions; Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 200 quater A
@@ -1470,7 +1470,7 @@ Droit annuel de francisation et de navigation 94
 | 20 | 20 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p035-c01 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 199 octodecies
 - **Bénéficiaires :** Ménages
@@ -1487,7 +1487,7 @@ Droit annuel de francisation et de navigation 94
 | 250 | 310 | 400 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p035-c02 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 199 undecies B
 - **Bénéficiaires :** Ménages
@@ -1504,7 +1504,7 @@ Droit annuel de francisation et de navigation 94
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p035-c03 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Réf. CGI :** 200 quinquies
 - **Bénéficiaires :** Ménages
@@ -1521,7 +1521,7 @@ Droit annuel de francisation et de navigation 94
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p035-c04 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 199 decies H
 - **Bénéficiaires :** Entreprises,Ménages
@@ -1538,7 +1538,7 @@ Droit annuel de francisation et de navigation 94
 | 2450 | 2700 | 2730 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p035-c05 -->
 - **Mission / programme :** Travail et emploi / Accès et retour à l'emploi
 - **Réf. CGI :** 200 sexies
 - **Bénéficiaires :** Ménages
@@ -1560,7 +1560,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p036-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 199 terdecies-0 A VI bis
 - **Bénéficiaires :** Ménages
@@ -1577,7 +1577,7 @@ Droit annuel de francisation et de navigation 94
 | ε | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p036-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 199 terdecies-0 B
 - **Bénéficiaires :** Ménages
@@ -1594,7 +1594,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 50 | 105 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p036-c03 -->
 - **Mission / programme :** Gestion et contrôle des finances publiques / Gestion fiscale et financière de l'État et du secteur public local
 - **Réf. CGI :** 199 novodecies
 - **Bénéficiaires :** Ménages
@@ -1611,7 +1611,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 90 | 310 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p036-c04 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** 199 vicies
 - **Bénéficiaires :** Ménages
@@ -1633,7 +1633,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | 720 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p037-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 200 septies
 - **Bénéficiaires :** Ménages
@@ -1650,7 +1650,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p037-c02 -->
 - **Mission / programme :** Travail et emploi / Accès et retour à l'emploi
 - **Réf. CGI :** 200 octies
 - **Bénéficiaires :** Ménages
@@ -1667,7 +1667,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p037-c03 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Réf. CGI :** 200 nonies
 - **Bénéficiaires :** Ménages
@@ -1686,7 +1686,7 @@ Droit annuel de francisation et de navigation 94
 | 220 | 230 | 240 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p037-c04 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Réf. CGI :** 197-3
 - **Bénéficiaires :** Ménages
@@ -1703,7 +1703,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p037-c05 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** 84 A, 100 bis
 - **Bénéficiaires :** Ménages
@@ -1727,7 +1727,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p038-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 81-3°
 - **Bénéficiaires :** Ménages
@@ -1742,7 +1742,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p038-c02 -->
 - **Mission / programme :** Justice / Conduite et pilotage de la politique de la justice et organismes rattachés
 - **Réf. CGI :** 81-7°
 - **Bénéficiaires :** Ménages
@@ -1759,7 +1759,7 @@ Droit annuel de francisation et de navigation 94
 | 950 | 970 | 960 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p038-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 81-17° bis à 81-18° bis, 81 ter, 157-16° bis, 157-17°, 163 bis AA et 163 bis B.
 - **Bénéficiaires :** Ménages
@@ -1776,7 +1776,7 @@ Droit annuel de francisation et de navigation 94
 | 175 | 180 | 195 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p038-c04 -->
 - **Mission / programme :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Enseignement scolaire public du second degré; Recherche et enseignement supérieur / Vie étudiante
 - **Réf. CGI :** 81 bis
@@ -1799,7 +1799,7 @@ Droit annuel de francisation et de navigation 94
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p039-c01 -->
 - **Mission / programme :** Enseignement scolaire / Enseignement scolaire public du second degré
 - **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Vie étudiante
 - **Réf. CGI :** DA
@@ -1817,7 +1817,7 @@ Droit annuel de francisation et de navigation 94
 | 180 | 190 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p039-c02 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Réf. CGI :** 81-19°
 - **Bénéficiaires :** Ménages
@@ -1834,7 +1834,7 @@ Droit annuel de francisation et de navigation 94
 | 15 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p039-c03 -->
 - **Mission / programme :** Politique des territoires / Tourisme
 - **Réf. CGI :** 81-19° bis
 - **Bénéficiaires :** Ménages
@@ -1851,7 +1851,7 @@ Droit annuel de francisation et de navigation 94
 | 50 | 55 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p039-c04 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Missions / programmes à titre subsidiaire :** Transports / Transports terrestres et maritimes
 - **Réf. CGI :** DA
@@ -1874,7 +1874,7 @@ Droit annuel de francisation et de navigation 94
 | 465 | 500 | 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c01 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 81-2° ter
 - **Bénéficiaires :** Ménages
@@ -1891,7 +1891,7 @@ Droit annuel de francisation et de navigation 94
 | 15 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c02 -->
 - **Mission / programme :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Réf. CGI :** 81-22°
 - **Bénéficiaires :** Ménages
@@ -1908,7 +1908,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c03 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Réf. CGI :** 157-6°
 - **Bénéficiaires :** Ménages
@@ -1925,7 +1925,7 @@ Droit annuel de francisation et de navigation 94
 | 480 | 500 | 520 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c04 -->
 - **Mission / programme :** Santé / Santé publique et prévention
 - **Réf. CGI :** 81-8°
 - **Bénéficiaires :** Ménages
@@ -1942,7 +1942,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c05 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 81-24°
 - **Bénéficiaires :** Ménages
@@ -1964,7 +1964,7 @@ Droit annuel de francisation et de navigation 94
 | 15 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c01 -->
 - **Mission / programme :** Sécurité civile / Coordination des moyens de secours
 - **Réf. CGI :** 81-29°
 - **Bénéficiaires :** Ménages
@@ -1981,7 +1981,7 @@ Droit annuel de francisation et de navigation 94
 | 155 | 155 | 155 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 81 A
 - **Bénéficiaires :** Ménages
@@ -1998,7 +1998,7 @@ Droit annuel de francisation et de navigation 94
 | ε | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c03 -->
 - **Mission / programme :** Défense / Préparation et emploi des forces
 - **Missions / programmes à titre subsidiaire :** Sécurité / Gendarmerie nationale
 - **Réf. CGI :** 81-30°
@@ -2016,7 +2016,7 @@ Droit annuel de francisation et de navigation 94
 | 240 | 250 | 260 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c04 -->
 - **Mission / programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
 - **Réf. CGI :** 81-4° (a et b), 81-12°
 - **Bénéficiaires :** Ménages
@@ -2038,7 +2038,7 @@ Droit annuel de francisation et de navigation 94
 | 15 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c01 -->
 - **Mission / programme :** Défense / Préparation et emploi des forces
 - **Missions / programmes à titre subsidiaire :** Sécurité / Gendarmerie nationale
 - **Réf. CGI :** 81-17°, DM, art. 7 de la loi n°2005-159 du 23 février 2005
@@ -2056,7 +2056,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 157-5° ter, 157-22°
 - **Bénéficiaires :** Ménages
@@ -2071,7 +2071,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 2 | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c03 -->
 - **Mission / programme :** Travail et emploi / Accès et retour à l'emploi
 - **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 81-35°
@@ -2090,7 +2090,7 @@ Droit annuel de francisation et de navigation 94
 | _ | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c04 -->
 - **Mission / programme :** Travail et emploi / Accès et retour à l'emploi
 - **Réf. CGI :** 81-34°
 - **Bénéficiaires :** Ménages
@@ -2112,7 +2112,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 60 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 81 B
 - **Bénéficiaires :** Ménages
@@ -2129,7 +2129,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c02 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Vie étudiante
 - **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Enseignement scolaire public du second degré
 - **Réf. CGI :** 81-36°
@@ -2147,7 +2147,7 @@ Droit annuel de francisation et de navigation 94
 | 3 | 5 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c03 -->
 - **Mission / programme :** Solidarité et intégration / Protection maladie
 - **Réf. CGI :** 81-33° bis
 - **Bénéficiaires :** Ménages
@@ -2166,7 +2166,7 @@ Droit annuel de francisation et de navigation 94
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c04 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Réf. CGI :** 81-2° bis
 - **Bénéficiaires :** Ménages
@@ -2188,7 +2188,7 @@ Droit annuel de francisation et de navigation 94
 | 1650 | 1700 | 1700 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c01 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Égalité entre les hommes et les femmes; Solidarité et intégration / Handicap et dépendance; Travail et emploi / Développement de l'emploi
 - **Réf. CGI :** 81-2°, 81-14° et 81-14° bis
@@ -2206,7 +2206,7 @@ Droit annuel de francisation et de navigation 94
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c02 -->
 - **Mission / programme :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 81-9°
 - **Bénéficiaires :** Ménages
@@ -2223,7 +2223,7 @@ Droit annuel de francisation et de navigation 94
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c03 -->
 - **Mission / programme :** Santé / Santé publique et prévention
 - **Réf. CGI :** 80 quinquies
 - **Bénéficiaires :** Ménages
@@ -2240,7 +2240,7 @@ Droit annuel de francisation et de navigation 94
 | 130 | 150 | 170 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c04 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 81-2 in fine
 - **Bénéficiaires :** Ménages
@@ -2262,7 +2262,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c01 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 81-9° ter
 - **Bénéficiaires :** Ménages
@@ -2279,7 +2279,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 62, 83-2° quater, 83-2° quinquies
 - **Bénéficiaires :** Entreprises, Ménages
@@ -2294,7 +2294,7 @@ Droit annuel de francisation et de navigation 94
 | 90 | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c03 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 83-1° bis
 - **Bénéficiaires :** Ménages
@@ -2311,7 +2311,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c04 -->
 - **Mission / programme :** Travail et emploi / Accès et retour à l'emploi
 - **Réf. CGI :** 83-3° 5ème et 6ème alinéas
 - **Bénéficiaires :** Ménages
@@ -2328,7 +2328,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c05 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 83 bis, 83 ter
 - **Bénéficiaires :** Ménages
@@ -2352,7 +2352,7 @@ Droit annuel de francisation et de navigation 94
 | 2050 | 2150 | 2300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c01 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 158-5-a
 - **Bénéficiaires :** Ménages
@@ -2371,7 +2371,7 @@ Droit annuel de francisation et de navigation 94
 | 140 | 140 | 140 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c02 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 80 sexies
 - **Bénéficiaires :** Ménages
@@ -2388,7 +2388,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 80 bis, 150-0 A (II,§1), 150-0 D (§8), 163 bis C, 200 A (6)
 - **Bénéficiaires :** Ménages
@@ -2403,7 +2403,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 163 bis G
 - **Bénéficiaires :** Entreprises,Ménages
@@ -2418,7 +2418,7 @@ Droit annuel de francisation et de navigation 94
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c05 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 163-0 A bis, deuxième et troisième alinéas
 - **Bénéficiaires :** Ménages
@@ -2440,7 +2440,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c01 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 80 quaterdecies, 200 A
 - **Bénéficiaires :** Ménages
@@ -2464,7 +2464,7 @@ Droit annuel de francisation et de navigation 94
 | 15 | 5 | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c01 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Réf. CGI :** 15 bis
 - **Bénéficiaires :** Ménages
@@ -2483,7 +2483,7 @@ Droit annuel de francisation et de navigation 94
 | 950 | 1020 | 1070 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Missions / programmes à titre subsidiaire :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Réf. CGI :** 31-I-1°a,b,b bis et 31-I-2° a
@@ -2501,7 +2501,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 31-I-2° d
 - **Bénéficiaires :** Ménages
@@ -2518,7 +2518,7 @@ Droit annuel de francisation et de navigation 94
 | 60 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c04 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Missions / programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1° e
@@ -2541,7 +2541,7 @@ Droit annuel de francisation et de navigation 94
 | 210 | 120 | 80 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1°-f
 - **Bénéficiaires :** Ménages
@@ -2558,7 +2558,7 @@ Droit annuel de francisation et de navigation 94
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1° b quater
 - **Bénéficiaires :** Ménages
@@ -2575,7 +2575,7 @@ Droit annuel de francisation et de navigation 94
 | 20 | 25 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c03 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Réf. CGI :** 31-I-1° e
 - **Bénéficiaires :** Ménages
@@ -2592,7 +2592,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c04 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1°b ter
 - **Bénéficiaires :** Ménages
@@ -2612,7 +2612,7 @@ Droit annuel de francisation et de navigation 94
 | 80 | 190 | 300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1°-h et 31 bis
 - **Bénéficiaires :** Ménages
@@ -2630,7 +2630,7 @@ Droit annuel de francisation et de navigation 94
 | 140 | 140 | 130 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1°-g
 - **Bénéficiaires :** Ménages
@@ -2647,7 +2647,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 31-I-1° e et h
 - **Bénéficiaires :** Ménages
@@ -2673,7 +2673,7 @@ Droit annuel de francisation et de navigation 94
 | 1900 | 1720 | 1700 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 157-9° bis
 - **Bénéficiaires :** Ménages
@@ -2690,7 +2690,7 @@ Droit annuel de francisation et de navigation 94
 | 450 | 450 | 440 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 157-7°
 - **Bénéficiaires :** Ménages
@@ -2707,7 +2707,7 @@ Droit annuel de francisation et de navigation 94
 | 60 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 125 A-II bis
 - **Bénéficiaires :** Ménages
@@ -2725,7 +2725,7 @@ Droit annuel de francisation et de navigation 94
 | 170 | 180 | 180 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 157-9° quater
 - **Bénéficiaires :** Ménages
@@ -2742,7 +2742,7 @@ Droit annuel de francisation et de navigation 94
 | 120 | 100 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c05 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 157-7° ter
 - **Bénéficiaires :** Ménages
@@ -2764,7 +2764,7 @@ Droit annuel de francisation et de navigation 94
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c01 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 157-7° quater
 - **Bénéficiaires :** Ménages
@@ -2781,7 +2781,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 157-3°, 135
 - **Bénéficiaires :** Ménages
@@ -2796,7 +2796,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c03 -->
 - **Mission / programme :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 157-20°
 - **Bénéficiaires :** Ménages
@@ -2813,7 +2813,7 @@ Droit annuel de francisation et de navigation 94
 | 370 | 385 | 380 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c04 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 163 bis AA, 163 bis B
 - **Bénéficiaires :** Ménages
@@ -2830,7 +2830,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c05 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 157-9° quinquies
 - **Bénéficiaires :** Entreprises, Ménages
@@ -2852,7 +2852,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 139 ter
 - **Bénéficiaires :** Ménages
@@ -2869,7 +2869,7 @@ Droit annuel de francisation et de navigation 94
 | 500 | 490 | 370 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 157-5° bis, 150-0 A (II,§2)
 - **Bénéficiaires :** Ménages
@@ -2887,7 +2887,7 @@ Droit annuel de francisation et de navigation 94
 | 3520 | 3680 | 3510 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 125-0 A
 - **Bénéficiaires :** Ménages
@@ -2904,7 +2904,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c04 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 125-0 A
 - **Bénéficiaires :** Ménages
@@ -2919,7 +2919,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c05 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 125 A-III, 131 quater
 - **Bénéficiaires :** Entreprises,Ménages
@@ -2939,7 +2939,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 163 quinquies B, 163 quinquies C
 - **Bénéficiaires :** Ménages
@@ -2954,7 +2954,7 @@ Droit annuel de francisation et de navigation 94
 | 640 | 630 | 610 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 157-22°
 - **Bénéficiaires :** Ménages
@@ -2971,7 +2971,7 @@ Droit annuel de francisation et de navigation 94
 | _ | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c03 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 163 quinquies C bis
 - **Bénéficiaires :** Ménages
@@ -2990,7 +2990,7 @@ Droit annuel de francisation et de navigation 94
 | 360 | 360 | 270 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 158-3 (5°)
 - **Bénéficiaires :** Ménages
@@ -3007,7 +3007,7 @@ Droit annuel de francisation et de navigation 94
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c05 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 125-0 A
 - **Bénéficiaires :** Ménages
@@ -3029,7 +3029,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | 2050 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 158-3-2°
 - **Bénéficiaires :** Ménages
@@ -3048,7 +3048,7 @@ Droit annuel de francisation et de navigation 94
 | 590 | 460 | 460 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 125 A et D
 - **Bénéficiaires :** Ménages
@@ -3066,7 +3066,7 @@ Droit annuel de francisation et de navigation 94
 | ε | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 239 bis B
 - **Bénéficiaires :** Entreprises, Ménages
@@ -3083,7 +3083,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c04 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 137 bis-I
 - **Bénéficiaires :** Entreprises,Ménages
@@ -3099,7 +3099,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c05 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 163 quinquies C
 - **Bénéficiaires :** Entreprises
@@ -3125,7 +3125,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c01 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 150 D-6°
 - **Bénéficiaires :** Ménages
@@ -3142,7 +3142,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 150 D-2° et 3°
 - **Bénéficiaires :** Ménages
@@ -3159,7 +3159,7 @@ Droit annuel de francisation et de navigation 94
 | ε | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c03 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 150 D-7°
 - **Bénéficiaires :** Ménages
@@ -3176,7 +3176,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c04 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 150 U-II-1°
 - **Bénéficiaires :** Ménages
@@ -3191,7 +3191,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c05 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 150 U-III
 - **Bénéficiaires :** Ménages
@@ -3213,7 +3213,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 5 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c01 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Réf. CGI :** 150 U-II-7°
 - **Bénéficiaires :** Ménages
@@ -3232,7 +3232,7 @@ Droit annuel de francisation et de navigation 94
 | nc | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 150 D-5°, 72 E
 - **Bénéficiaires :** Ménages
@@ -3250,7 +3250,7 @@ Droit annuel de francisation et de navigation 94
 | nc | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c03 -->
 - **Mission / programme :** Gestion et contrôle des finances publiques / Gestion fiscale et financière de l'État et du secteur public local
 - **Réf. CGI :** 150 D-1°
 - **Bénéficiaires :** Ménages
@@ -3265,7 +3265,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c04 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** DA
 - **Bénéficiaires :** Ménages
@@ -3282,7 +3282,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c05 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 150 V bis-II
 - **Bénéficiaires :** Ménages
@@ -3306,7 +3306,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 150 M bis
 - **Bénéficiaires :** Ménages
@@ -3323,7 +3323,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 150-0 C
 - **Bénéficiaires :** Entreprises,Ménages
@@ -3339,7 +3339,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c03 -->
 - **Mission / programme :** Participations financières de l'État / Participations financières de l'État
 - **Réf. CGI :** 248 F, 248 G
 - **Bénéficiaires :** Ménages
@@ -3354,7 +3354,7 @@ Droit annuel de francisation et de navigation 94
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c04 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Réf. CGI :** 150-0 A, 164 B-I.f, 200 A-7
 - **Bénéficiaires :** Ménages
@@ -3371,7 +3371,7 @@ Droit annuel de francisation et de navigation 94
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c05 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 150 VC-II
 - **Bénéficiaires :** Ménages
@@ -3395,7 +3395,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c01 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 150-0 A (III,§4)
 - **Bénéficiaires :** Ménages
@@ -3410,7 +3410,7 @@ Droit annuel de francisation et de navigation 94
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 150-0 A
 - **Bénéficiaires :** Ménages
@@ -3427,7 +3427,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** DA
 - **Bénéficiaires :** Ménages
@@ -3442,7 +3442,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c04 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 150-0 A (III,§2 et 3)
 - **Bénéficiaires :** Ménages
@@ -3457,7 +3457,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c05 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 150-0 A (III,§1)
 - **Bénéficiaires :** Ménages
@@ -3472,7 +3472,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c06 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 150 ter, 150 octies, 150 nonies, 150 decies, 150 undecies, 244 bis C
 - **Bénéficiaires :** Ménages
@@ -3492,7 +3492,7 @@ Droit annuel de francisation et de navigation 94
 | 820 | 820 | 820 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 157-5° bis
 - **Bénéficiaires :** Ménages
@@ -3510,7 +3510,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 150-0 A I-3
 - **Bénéficiaires :** Ménages
@@ -3534,7 +3534,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c01 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 93-2
 - **Bénéficiaires :** Entreprises
@@ -3549,7 +3549,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c02 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 156-I bis
 - **Bénéficiaires :** Entreprises
@@ -3564,7 +3564,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c03 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 93 quater I ter
 - **Bénéficiaires :** Entreprises
@@ -3582,7 +3582,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c04 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** DA
 - **Bénéficiaires :** Ménages
@@ -3597,7 +3597,7 @@ Droit annuel de francisation et de navigation 94
 | nc | _ | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c05 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Réf. CGI :** 92 L
 - **Bénéficiaires :** Ménages
@@ -3617,7 +3617,7 @@ Droit annuel de francisation et de navigation 94
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 93-7
 - **Bénéficiaires :** Ménages
@@ -3636,7 +3636,7 @@ Droit annuel de francisation et de navigation 94
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c02 -->
 - **Mission / programme :** Santé / Offre de soins et qualité du système de soins
 - **Réf. CGI :** DA
 - **Bénéficiaires :** Entreprises
@@ -3653,7 +3653,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c03 -->
 - **Mission / programme :** Gestion et contrôle des finances publiques / Gestion fiscale et financière de l'État et du secteur public local
 - **Réf. CGI :** DM
 - **Bénéficiaires :** Entreprises
@@ -3670,7 +3670,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c04 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Sport
 - **Réf. CGI :** 93
 - **Bénéficiaires :** Ménages
@@ -3687,7 +3687,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c05 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 93 quater-IV
 - **Bénéficiaires :** Entreprises
@@ -3708,7 +3708,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 1663 bis
 - **Bénéficiaires :** Entreprises
@@ -3733,7 +3733,7 @@ Droit annuel de francisation et de navigation 94
 | 135 | 150 | 150 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 72 D
 - **Bénéficiaires :** Entreprises
@@ -3751,7 +3751,7 @@ Droit annuel de francisation et de navigation 94
 | 35 | 35 | 35 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 72 B, 72 B bis
 - **Bénéficiaires :** Entreprises
@@ -3769,7 +3769,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 72 D bis
 - **Bénéficiaires :** Entreprises
@@ -3789,7 +3789,7 @@ Droit annuel de francisation et de navigation 94
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c04 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 73 B
 - **Bénéficiaires :** Entreprises
@@ -3813,7 +3813,7 @@ Droit annuel de francisation et de navigation 94
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c01 -->
 - **Mission / programme :** Sécurité sanitaire / Sécurité et qualité sanitaires de l’alimentation
 - **Réf. CGI :** 75-0 D
 - **Bénéficiaires :** Entreprises
@@ -3839,7 +3839,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c01 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 157-19°
 - **Bénéficiaires :** Entreprises, Ménages
@@ -3854,7 +3854,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 35 bis - I et II
 - **Bénéficiaires :** Ménages
@@ -3869,7 +3869,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c03 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Réf. CGI :** 35 bis-III
 - **Bénéficiaires :** Entreprises, Ménages
@@ -3886,7 +3886,7 @@ Droit annuel de francisation et de navigation 94
 | 20 | 5 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c04 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 238 bis HA (III quater)
 - **Bénéficiaires :** Entreprises
@@ -3903,7 +3903,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c05 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 44 nonies
 - **Bénéficiaires :** Entreprises
@@ -3925,7 +3925,7 @@ Droit annuel de francisation et de navigation 94
 | 0 | ε | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c01 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Missions / programmes à titre subsidiaire :** Politique des territoires / Tourisme
 - **Réf. CGI :** 199 undecies B I bis
@@ -3943,7 +3943,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 octies E
 - **Bénéficiaires :** Entreprises
@@ -3960,7 +3960,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c03 -->
 - **Mission / programme :** Sécurité sanitaire / Sécurité et qualité sanitaires de l’alimentation
 - **Réf. CGI :** 39 octies F
 - **Bénéficiaires :** Entreprises
@@ -3984,7 +3984,7 @@ Droit annuel de francisation et de navigation 94
 | 600 | 670 | 730 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c01 -->
 - **Mission / programme :** Solidarité et intégration / Protection maladie
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 62, 154 bis, 154 bis 0A
@@ -4004,7 +4004,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 41
 - **Bénéficiaires :** Entreprises
@@ -4021,7 +4021,7 @@ Droit annuel de francisation et de navigation 94
 | 350 | 760 | 800 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 151 septies, 202 bis
 - **Bénéficiaires :** Entreprises
@@ -4043,7 +4043,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 151 octies, 151 octies A
 - **Bénéficiaires :** Entreprises
@@ -4058,7 +4058,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 151 nonies
 - **Bénéficiaires :** Entreprises
@@ -4074,7 +4074,7 @@ Droit annuel de francisation et de navigation 94
 | 580 | 490 | 480 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c03 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 terdecies-1, 39 quindecies-I-1, 63, 93 quater-I, 238 bis G
@@ -4102,7 +4102,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39-1-5° (9° alinéa)
 - **Bénéficiaires :** Entreprises
@@ -4120,7 +4120,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c02 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Réf. CGI :** 39 AB
 - **Bénéficiaires :** Entreprises
@@ -4136,7 +4136,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c03 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Réf. CGI :** 39 AE
 - **Bénéficiaires :** Entreprises
@@ -4152,7 +4152,7 @@ Droit annuel de francisation et de navigation 94
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c04 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 39 quinquies D
 - **Bénéficiaires :** Entreprises
@@ -4170,7 +4170,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c05 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Réf. CGI :** 39 quinquies DA
 - **Bénéficiaires :** Entreprises
@@ -4191,7 +4191,7 @@ Droit annuel de francisation et de navigation 94
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c01 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Réf. CGI :** 39 AC, 39 AD
 - **Bénéficiaires :** Entreprises
@@ -4209,7 +4209,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c02 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Réf. CGI :** 39 quinquies E, 39 quinquies F, 39 quinquies FC
 - **Bénéficiaires :** Entreprises
@@ -4225,7 +4225,7 @@ Droit annuel de francisation et de navigation 94
 | 10 | 8 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 39 AA quater
 - **Bénéficiaires :** Entreprises
@@ -4243,7 +4243,7 @@ Droit annuel de francisation et de navigation 94
 | _ | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c04 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Missions / programmes à titre subsidiaire :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Réf. CGI :** 39 quinquies FD
@@ -4267,7 +4267,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 38 quater
 - **Bénéficiaires :** Entreprises
@@ -4283,7 +4283,7 @@ Droit annuel de francisation et de navigation 94
 | 480 | 730 | 760 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c02 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Orientation et pilotage de la recherche
 - **Réf. CGI :** 244 quater B
 - **Bénéficiaires :** Entreprises
@@ -4300,7 +4300,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 38-7
 - **Bénéficiaires :** Entreprises
@@ -4316,7 +4316,7 @@ Droit annuel de francisation et de navigation 94
 | 20 | 15 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c04 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 44 decies
 - **Bénéficiaires :** Entreprises
@@ -4333,7 +4333,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c05 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 40 quinquies
 - **Bénéficiaires :** Entreprises
@@ -4353,7 +4353,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 239 bis AA
 - **Bénéficiaires :** Entreprises
@@ -4368,7 +4368,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 38-5
 - **Bénéficiaires :** Entreprises
@@ -4383,7 +4383,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 0 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c03 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Orientation et pilotage de la recherche
 - **Réf. CGI :** 44 undecies
@@ -4410,7 +4410,7 @@ Droit annuel de francisation et de navigation 94
 | 40 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 A
 - **Bénéficiaires :** Entreprises
@@ -4428,7 +4428,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 236-II
 - **Bénéficiaires :** Entreprises
@@ -4444,7 +4444,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c03 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Réf. CGI :** 39 AA
 - **Bénéficiaires :** Entreprises
@@ -4460,7 +4460,7 @@ Droit annuel de francisation et de navigation 94
 | 7 | 5 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c04 -->
 - **Mission / programme :** Aide publique au développement / Solidarité à l’égard des pays en développement
 - **Réf. CGI :** 39 AH
 - **Bénéficiaires :** Entreprises
@@ -4482,7 +4482,7 @@ Droit annuel de francisation et de navigation 94
 | nc | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Contrôle et prévention des risques technologiques et développement industriel
 - **Réf. CGI :** 39 AI
 - **Bénéficiaires :** Entreprises
@@ -4500,7 +4500,7 @@ Droit annuel de francisation et de navigation 94
 | 1 | 5 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c02 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 39 AA quinquies
 - **Bénéficiaires :** Entreprises
@@ -4517,7 +4517,7 @@ Droit annuel de francisation et de navigation 94
 | ε | 1 | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 AJ
 - **Bénéficiaires :** Entreprises
@@ -4536,7 +4536,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c04 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** 238 bis AB
 - **Bénéficiaires :** Entreprises
@@ -4558,7 +4558,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 quindecies-I-1 (4° alinéa), 39 quaterdecies-1 ter
 - **Bénéficiaires :** Entreprises
@@ -4574,7 +4574,7 @@ Droit annuel de francisation et de navigation 94
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c02 -->
 - **Mission / programme :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Réf. CGI :** 244 quater C
 - **Bénéficiaires :** Entreprises
@@ -4591,7 +4591,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 42 septies
 - **Bénéficiaires :** Entreprises
@@ -4607,7 +4607,7 @@ Droit annuel de francisation et de navigation 94
 | 35 | 40 | 45 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c04 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 244 quater E , 199 ter D , 220 D , 223 O-1-d
 - **Bénéficiaires :** Entreprises
@@ -4625,7 +4625,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c05 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 238 bis-0 AB
 - **Bénéficiaires :** Entreprises
@@ -4647,7 +4647,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 237 quater
 - **Bénéficiaires :** Entreprises
@@ -4662,7 +4662,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c02 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Égalité entre les hommes et les femmes
 - **Réf. CGI :** 244 quater F, 199 ter E
@@ -4680,7 +4680,7 @@ Droit annuel de francisation et de navigation 94
 | 90 | 90 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c03 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires; Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 238 bis-1 et 4
@@ -4698,7 +4698,7 @@ Droit annuel de francisation et de navigation 94
 | 0 | 0 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Missions / programmes à titre subsidiaire :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 199 ter H, 220 J et 244 quater I
@@ -4719,7 +4719,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 100 | 450 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c01 -->
 - **Mission / programme :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Réf. CGI :** 199 ter F, 220 H, 223 O, 244 quater G
 - **Bénéficiaires :** Entreprises
@@ -4736,7 +4736,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 10 | 33 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 199 ter G, 220 I et 244 quater H
 - **Bénéficiaires :** Entreprises
@@ -4753,7 +4753,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | 515 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c03 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Réf. CGI :** 199 ter I, 220 K et 244 quater J
 - **Bénéficiaires :** Entreprises
@@ -4770,7 +4770,7 @@ Droit annuel de francisation et de navigation 94
 | _ | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 199 ter J, 220 L et 244 quater K
 - **Bénéficiaires :** Entreprises
@@ -4785,7 +4785,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c05 -->
 - **Mission / programme :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Réf. CGI :** 244 quater M
 - **Bénéficiaires :** Entreprises
@@ -4811,7 +4811,7 @@ Droit annuel de francisation et de navigation 94
 | 130 | 190 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c01 -->
 - **Mission / programme :** Ville et logement / Équité sociale et territoriale et soutien
 - **Missions / programmes à titre subsidiaire :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 44 octies
@@ -4831,7 +4831,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 140 | 260 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Missions / programmes à titre subsidiaire :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 238 quaterdecies
@@ -4858,7 +4858,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 39 quinquies
 - **Bénéficiaires :** Entreprises
@@ -4873,7 +4873,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c02 -->
 - **Mission / programme :** Santé / Santé publique et prévention
 - **Réf. CGI :** 39 nonies
 - **Bénéficiaires :** Entreprises
@@ -4888,7 +4888,7 @@ Droit annuel de francisation et de navigation 94
 | 330 | 410 | 420 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c03 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 237 ter
 - **Bénéficiaires :** Entreprises
@@ -4907,7 +4907,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 244 quater D
 - **Bénéficiaires :** Entreprises
@@ -4931,7 +4931,7 @@ Droit annuel de francisation et de navigation 94
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c01 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 39 quinquies A-2-b, 40 sexies (2° alinéa)
 - **Bénéficiaires :** Entreprises
@@ -4949,7 +4949,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c02 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 39 quinquies FA
 - **Bénéficiaires :** Entreprises
@@ -4969,7 +4969,7 @@ Droit annuel de francisation et de navigation 94
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c03 -->
 - **Mission / programme :** Médias / Presse
 - **Réf. CGI :** 39 bis, 39 bis A
 - **Bénéficiaires :** Entreprises
@@ -4987,7 +4987,7 @@ Droit annuel de francisation et de navigation 94
 | 0 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c04 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche dans le domaine de l'énergie
 - **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 ter
@@ -5010,7 +5010,7 @@ Droit annuel de francisation et de navigation 94
 | 0 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 ter B
 - **Bénéficiaires :** Entreprises
@@ -5028,7 +5028,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 quinquies H
 - **Bénéficiaires :** Entreprises
@@ -5046,7 +5046,7 @@ Droit annuel de francisation et de navigation 94
 | 125 | 130 | 130 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 237 bis A-II et III
 - **Bénéficiaires :** Entreprises
@@ -5064,7 +5064,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 quinquies G, 39 quinquies GA, 39 quinquies GB, 39 quinquies GC
 - **Bénéficiaires :** Entreprises
@@ -5087,7 +5087,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 38-5 bis
 - **Bénéficiaires :** Entreprises
@@ -5103,7 +5103,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 quaterdecies-1 bis
 - **Bénéficiaires :** Entreprises
@@ -5119,7 +5119,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c03 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 40 sexies (2° et 3° alinéas)
 - **Bénéficiaires :** Entreprises
@@ -5134,7 +5134,7 @@ Droit annuel de francisation et de navigation 94
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c04 -->
 - **Mission / programme :** Santé / Santé publique et prévention
 - **Réf. CGI :** 41 bis
 - **Bénéficiaires :** Entreprises
@@ -5151,7 +5151,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c05 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 238 quater
 - **Bénéficiaires :** Entreprises
@@ -5173,7 +5173,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c01 -->
 - **Mission / programme :** Participations financières de l'État / Participations financières de l'État
 - **Réf. CGI :** 248 E
 - **Bénéficiaires :** Entreprises
@@ -5189,7 +5189,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 39 quaterdecies 1 quater
 - **Bénéficiaires :** Entreprises
@@ -5209,7 +5209,7 @@ Droit annuel de francisation et de navigation 94
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 terdecies-4, 39 terdecies-5
 - **Bénéficiaires :** Entreprises
@@ -5226,7 +5226,7 @@ Droit annuel de francisation et de navigation 94
 | 150 | 165 | 170 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c04 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 44 sexies
 - **Bénéficiaires :** Entreprises
@@ -5248,7 +5248,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c01 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 236-I bis
 - **Bénéficiaires :** Entreprises
@@ -5264,7 +5264,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 5 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c02 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 44 sexies A
 - **Bénéficiaires :** Entreprises
@@ -5288,7 +5288,7 @@ Droit annuel de francisation et de navigation 94
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c01 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Missions / programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 234 nonies-III-1°
@@ -5316,7 +5316,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 207-1-2°, 3° et 3° bis
 - **Bénéficiaires :** Entreprises
@@ -5331,7 +5331,7 @@ Droit annuel de francisation et de navigation 94
 | 270 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c02 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Missions / programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 207-1-4° et 221 bis
@@ -5349,7 +5349,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c03 -->
 - **Mission / programme :** Transports / Transports terrestres et maritimes
 - **Réf. CGI :** DM
 - **Bénéficiaires :** Entreprises
@@ -5364,7 +5364,7 @@ Droit annuel de francisation et de navigation 94
 | 2 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c04 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 208-1° ter
 - **Bénéficiaires :** Entreprises
@@ -5381,7 +5381,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c05 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 208-3° quater, quinquies et sexies
 - **Bénéficiaires :** Entreprises
@@ -5402,7 +5402,7 @@ Droit annuel de francisation et de navigation 94
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c01 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 209
 - **Bénéficiaires :** Entreprises
@@ -5419,7 +5419,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c02 -->
 - **Mission / programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
 - **Réf. CGI :** 207-1-1° bis
 - **Bénéficiaires :** Entreprises
@@ -5436,7 +5436,7 @@ Droit annuel de francisation et de navigation 94
 | _ | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c03 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Réf. CGI :** 207-1-4° quater
 - **Bénéficiaires :** Entreprises
@@ -5453,7 +5453,7 @@ Droit annuel de francisation et de navigation 94
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 44 septies
 - **Bénéficiaires :** Entreprises
@@ -5477,7 +5477,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c01 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles
 - **Réf. CGI :** 206-5
 - **Bénéficiaires :** Entreprises
@@ -5492,7 +5492,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 208-B
 - **Bénéficiaires :** Entreprises
@@ -5507,7 +5507,7 @@ Droit annuel de francisation et de navigation 94
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 208-3° septies
 - **Bénéficiaires :** Entreprises
@@ -5524,7 +5524,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 239 octies
 - **Bénéficiaires :** Entreprises
@@ -5539,7 +5539,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c05 -->
 - **Mission / programme :** Politique des territoires / Aménagement, urbanisme et ingénierie publique
 - **Réf. CGI :** 207-1-6° bis
 - **Bénéficiaires :** Entreprises
@@ -5559,7 +5559,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 208-C
 - **Bénéficiaires :** Entreprises
@@ -5574,7 +5574,7 @@ Droit annuel de francisation et de navigation 94
 | _ | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c02 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 208-D
 - **Bénéficiaires :** Entreprises
@@ -5593,7 +5593,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c03 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 208 quinquies
 - **Bénéficiaires :** Entreprises
@@ -5610,7 +5610,7 @@ Droit annuel de francisation et de navigation 94
 | 2 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c04 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 208 quater
 - **Bénéficiaires :** Entreprises
@@ -5627,7 +5627,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c05 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 1655 bis
 - **Bénéficiaires :** Entreprises
@@ -5653,7 +5653,7 @@ Droit annuel de francisation et de navigation 94
 | 0 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 octies A-II, 39 octies D-I et D-IV
 - **Bénéficiaires :** Entreprises
@@ -5673,7 +5673,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c02 -->
 - **Mission / programme :** Cinéma, audiovisuel et expression radiophonique locale / Industries cinématographiques
 - **Missions / programmes à titre subsidiaire :** Culture / Création; Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
 - **Réf. CGI :** 217 septies
@@ -5691,7 +5691,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 217 decies, 238 bis HP, 238 bis HO
 - **Bénéficiaires :** Entreprises
@@ -5708,7 +5708,7 @@ Droit annuel de francisation et de navigation 94
 | 290 | 285 | 215 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 39 CA
 - **Bénéficiaires :** Entreprises
@@ -5730,7 +5730,7 @@ Droit annuel de francisation et de navigation 94
 | 0 | 0 | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 217 terdecies
 - **Bénéficiaires :** Entreprises
@@ -5747,7 +5747,7 @@ Droit annuel de francisation et de navigation 94
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c02 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 217 quaterdecies
 - **Bénéficiaires :** Entreprises
@@ -5771,7 +5771,7 @@ Droit annuel de francisation et de navigation 94
 | 65 | 65 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c01 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 217 bis
 - **Bénéficiaires :** Entreprises
@@ -5788,7 +5788,7 @@ Droit annuel de francisation et de navigation 94
 | 1780 | 1780 | 2210 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** 39 terdecies-1, 219-I-a, a bis, a ter et a quater
@@ -5806,7 +5806,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c03 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 219 bis
@@ -5822,7 +5822,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c04 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 219 bis-II
@@ -5843,7 +5843,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c01 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Réf. CGI :** 219 bis-III
 - **Bénéficiaires :** Entreprises
@@ -5860,7 +5860,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c02 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** 219 quater
 - **Bénéficiaires :** Entreprises
@@ -5875,7 +5875,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 220 quater, 220 quater A
 - **Bénéficiaires :** Entreprises
@@ -5892,7 +5892,7 @@ Droit annuel de francisation et de navigation 94
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c04 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 220 septies
 - **Bénéficiaires :** Entreprises
@@ -5909,7 +5909,7 @@ Droit annuel de francisation et de navigation 94
 | 80 | 210 | 210 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c05 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 217 undecies et 217 duodecies
 - **Bénéficiaires :** Entreprises
@@ -5931,7 +5931,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c01 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Actions en faveur des familles vulnérables; Solidarité et intégration / Handicap et dépendance; Travail et emploi / Accès et retour à l'emploi; Travail et emploi / Développement de l'emploi
 - **Réf. CGI :** 206-5 bis
@@ -5947,7 +5947,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c02 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 206
@@ -5963,7 +5963,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c03 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 238 bis-0 A
 - **Bénéficiaires :** Entreprises
@@ -5981,7 +5981,7 @@ Droit annuel de francisation et de navigation 94
 | 65 | 115 | 115 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c04 -->
 - **Mission / programme :** Transports / Sécurité et affaires maritimes
 - **Réf. CGI :** 209-0 B
 - **Bénéficiaires :** Entreprises
@@ -6004,7 +6004,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 238 bis JA
 - **Bénéficiaires :** Entreprises
@@ -6021,7 +6021,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 25 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c02 -->
 - **Mission / programme :** Cinéma, audiovisuel et expression radiophonique locale / Industries cinématographiques
 - **Missions / programmes à titre subsidiaire :** Culture / Création
 - **Réf. CGI :** 220 sexies, 220 F
@@ -6039,7 +6039,7 @@ Droit annuel de francisation et de navigation 94
 | 0 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 214-1-8°
 - **Bénéficiaires :** Entreprises
@@ -6056,7 +6056,7 @@ Droit annuel de francisation et de navigation 94
 | _ | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 210 E
 - **Bénéficiaires :** Entreprises
@@ -6076,7 +6076,7 @@ Droit annuel de francisation et de navigation 94
 | _ | 20 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c01 -->
 - **Mission / programme :** Recherche et enseignement supérieur / Recherche industrielle
 - **Réf. CGI :** non codifié par le législateur
 - **Bénéficiaires :** Entreprises
@@ -6093,7 +6093,7 @@ Droit annuel de francisation et de navigation 94
 | _ | ε | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c02 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Réf. CGI :** 210 E-III
 - **Bénéficiaires :** Entreprises
@@ -6117,7 +6117,7 @@ Droit annuel de francisation et de navigation 94
 | 560 | 560 | 560 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 209 quinquies
 - **Bénéficiaires :** Entreprises
@@ -6141,7 +6141,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c01 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Réf. CGI :** 223 octies
 - **Bénéficiaires :** Entreprises
@@ -6156,7 +6156,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c02 -->
 - **Mission / programme :** Ville et logement / Équité sociale et territoriale et soutien
 - **Missions / programmes à titre subsidiaire :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 223 nonies
@@ -6174,7 +6174,7 @@ Droit annuel de francisation et de navigation 94
 | 160 | 160 | 150 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 223 nonies, 223 septies avant dernier et dernier alinéas
 - **Bénéficiaires :** Entreprises
@@ -6201,7 +6201,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 885 A, 885 P, 885 Q
 - **Bénéficiaires :** Ménages
@@ -6216,7 +6216,7 @@ Droit annuel de francisation et de navigation 94
 | 55 | 55 | 55 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c02 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 885 L
 - **Bénéficiaires :** Ménages
@@ -6233,7 +6233,7 @@ Droit annuel de francisation et de navigation 94
 | 35 | 35 | 35 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 885 D, 885 H
 - **Bénéficiaires :** Ménages
@@ -6250,7 +6250,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c04 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 885 I
 - **Bénéficiaires :** Ménages
@@ -6265,7 +6265,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c05 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 885 I ter
 - **Bénéficiaires :** Ménages
@@ -6287,7 +6287,7 @@ Droit annuel de francisation et de navigation 94
 | 20 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 885 I bis
 - **Bénéficiaires :** Ménages
@@ -6306,7 +6306,7 @@ Droit annuel de francisation et de navigation 94
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c02 -->
 - **Mission / programme :** Solidarité et intégration / Actions en faveur des familles vulnérables
 - **Réf. CGI :** 885 V
 - **Bénéficiaires :** Ménages
@@ -6325,7 +6325,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 885 T
 - **Bénéficiaires :** Ménages
@@ -6349,7 +6349,7 @@ Droit annuel de francisation et de navigation 94
 | 405 | 430 | 430 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c01 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Actions en faveur des familles vulnérables; Solidarité et intégration / Égalité entre les hommes et les femmes; Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 231 bis P
@@ -6367,7 +6367,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c02 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Vie de l’élève; Recherche et enseignement supérieur / Vie étudiante
 - **Réf. CGI :** DA
@@ -6383,7 +6383,7 @@ Droit annuel de francisation et de navigation 94
 | 65 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 231-3-a
 - **Bénéficiaires :** Entreprises
@@ -6400,7 +6400,7 @@ Droit annuel de francisation et de navigation 94
 | 135 | 135 | 135 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c04 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 231-1
 - **Bénéficiaires :** Entreprises
@@ -6422,7 +6422,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c01 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 231 bis L
@@ -6438,7 +6438,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c02 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Réf. CGI :** 231-1
 - **Bénéficiaires :** Entreprises
@@ -6453,7 +6453,7 @@ Droit annuel de francisation et de navigation 94
 | 25 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c03 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Réf. CGI :** 231-1
 - **Bénéficiaires :** Entreprises
@@ -6470,7 +6470,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c04 -->
 - **Mission / programme :** Politique des territoires / Tourisme
 - **Réf. CGI :** 231-1
 - **Bénéficiaires :** Entreprises
@@ -6487,7 +6487,7 @@ Droit annuel de francisation et de navigation 94
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c05 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Réf. CGI :** DA
 - **Bénéficiaires :** Ménages
@@ -6509,7 +6509,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c01 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 231 bis N
 - **Bénéficiaires :** Entreprises
@@ -6524,7 +6524,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | 75 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c02 -->
 - **Mission / programme :** Travail et emploi / Accompagnement des mutations économiques, sociales et démographiques
 - **Réf. CGI :** 231 bis R
 - **Bénéficiaires :** Entreprises
@@ -6543,7 +6543,7 @@ Droit annuel de francisation et de navigation 94
 | 100 | 100 | 105 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c03 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** 231-2 bis (2e alinéa) et 5
 - **Bénéficiaires :** Entreprises
@@ -6560,7 +6560,7 @@ Droit annuel de francisation et de navigation 94
 | 245 | 250 | 255 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c04 -->
 - **Mission / programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
 - **Missions / programmes à titre subsidiaire :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Réf. CGI :** 1679-A
@@ -6587,7 +6587,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 223 sexies
 - **Bénéficiaires :** Entreprises
@@ -6602,7 +6602,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 200 septies
 - **Bénéficiaires :** Entreprises
@@ -6627,7 +6627,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 1030, 1031
 - **Bénéficiaires :** Entreprises
@@ -6642,7 +6642,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c02 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Réf. CGI :** 1043 A
 - **Bénéficiaires :** Entreprises,Ménages
@@ -6666,7 +6666,7 @@ Droit annuel de francisation et de navigation 94
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c01 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 1131
 - **Bénéficiaires :** Ménages
@@ -6692,7 +6692,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c01 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 794, 795
@@ -6708,7 +6708,7 @@ Droit annuel de francisation et de navigation 94
 | 1 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c02 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 795 A
 - **Bénéficiaires :** Ménages
@@ -6725,7 +6725,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c03 -->
 - **Mission / programme :** Santé / Santé publique et prévention
 - **Réf. CGI :** 775 bis
 - **Bénéficiaires :** Ménages
@@ -6740,7 +6740,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c04 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 793-2-4° à 6°, 793 ter
 - **Bénéficiaires :** Entreprises, Ménages
@@ -6755,7 +6755,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c05 -->
 - **Mission / programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
 - **Réf. CGI :** 796
 - **Bénéficiaires :** Ménages
@@ -6775,7 +6775,7 @@ Droit annuel de francisation et de navigation 94
 | 55 | 55 | 55 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 793-1-3° et 4°,793-2-2° et 3°
 - **Bénéficiaires :** Ménages
@@ -6792,7 +6792,7 @@ Droit annuel de francisation et de navigation 94
 | 15 | 15 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 787 B, 787 C
 - **Bénéficiaires :** Entreprises,Ménages
@@ -6809,7 +6809,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c03 -->
 - **Mission / programme :** Écologie et développement durable / Gestion des milieux et biodiversité
 - **Réf. CGI :** 795
 - **Bénéficiaires :** Ménages
@@ -6826,7 +6826,7 @@ Droit annuel de francisation et de navigation 94
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c04 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 1135 bis
 - **Bénéficiaires :** Ménages
@@ -6843,7 +6843,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c05 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 788 II
@@ -6866,7 +6866,7 @@ Droit annuel de francisation et de navigation 94
 | 70 | 120 | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c01 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** non codifié par le législateur
 - **Bénéficiaires :** Ménages
@@ -6883,7 +6883,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c02 -->
 - **Mission / programme :** Sécurité civile / Intervention des services opérationnels
 - **Réf. CGI :** 796 I
 - **Bénéficiaires :** Ménages
@@ -6900,7 +6900,7 @@ Droit annuel de francisation et de navigation 94
 | _ | _ | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c03 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 790 A bis
 - **Bénéficiaires :** Ménages
@@ -6919,7 +6919,7 @@ Droit annuel de francisation et de navigation 94
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c04 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 779-III
 - **Bénéficiaires :** Ménages
@@ -6936,7 +6936,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c05 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 790 A
 - **Bénéficiaires :** Entreprises, Ménages
@@ -6956,7 +6956,7 @@ Droit annuel de francisation et de navigation 94
 | 60 | 60 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c01 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** 790 B
 - **Bénéficiaires :** Ménages
@@ -6973,7 +6973,7 @@ Droit annuel de francisation et de navigation 94
 | _ | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 764 A
 - **Bénéficiaires :** Ménages
@@ -6992,7 +6992,7 @@ Droit annuel de francisation et de navigation 94
 | 50 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c03 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** 780, 781, 783
 - **Bénéficiaires :** Ménages
@@ -7009,7 +7009,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c04 -->
 - **Mission / programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 777 (2e al.), 778, 782
@@ -7032,7 +7032,7 @@ Droit annuel de francisation et de navigation 94
 | 310 | 325 | 210 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c01 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Réf. CGI :** 790
 - **Bénéficiaires :** Ménages
@@ -7058,7 +7058,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c01 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Missions / programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 1051-1°
@@ -7074,7 +7074,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c02 -->
 - **Mission / programme :** Stratégie économique et pilotage des finances publiques / Stratégie économique et financière et réforme de l'État
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 1020
@@ -7092,7 +7092,7 @@ Droit annuel de francisation et de navigation 94
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c03 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 1042
 - **Bénéficiaires :** Entreprises
@@ -7109,7 +7109,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c04 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 730 quater
 - **Bénéficiaires :** Entreprises, Ménages
@@ -7124,7 +7124,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c05 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 721
 - **Bénéficiaires :** Entreprises
@@ -7146,7 +7146,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c01 -->
 - **Mission / programme :** Santé / Santé publique et prévention
 - **Réf. CGI :** 722
 - **Bénéficiaires :** Entreprises, Ménages
@@ -7163,7 +7163,7 @@ Droit annuel de francisation et de navigation 94
 | 10 | 5 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c02 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 722 bis
 - **Bénéficiaires :** Entreprises
@@ -7180,7 +7180,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c03 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Missions / programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 726-I-2°
@@ -7198,7 +7198,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c04 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 1028 ter
 - **Bénéficiaires :** Entreprises
@@ -7215,7 +7215,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c05 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 733
@@ -7236,7 +7236,7 @@ Droit annuel de francisation et de navigation 94
 | 70 | 130 | _ |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Missions / programmes à titre subsidiaire :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 724 bis
@@ -7261,7 +7261,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c01 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 1135
 - **Bénéficiaires :** Ménages
@@ -7285,7 +7285,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c01 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 750 bis A
 - **Bénéficiaires :** Ménages
@@ -7302,7 +7302,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c02 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 749 A
 - **Bénéficiaires :** Ménages
@@ -7327,7 +7327,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c01 -->
 - **Mission / programme :** Solidarité et intégration / Protection maladie
 - **Réf. CGI :** 995 à 1000
 - **Bénéficiaires :** Entreprises,Ménages
@@ -7342,7 +7342,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c02 -->
 - **Mission / programme :** Solidarité et intégration / Protection maladie
 - **Réf. CGI :** 995-2°, 15° et 16°, 999
 - **Bénéficiaires :** Entreprises,Ménages
@@ -7366,7 +7366,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 809-I-3°, 810-III
 - **Bénéficiaires :** Entreprises
@@ -7381,7 +7381,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 809-I-bis
 - **Bénéficiaires :** Entreprises
@@ -7398,7 +7398,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 828-I-2° et 3°
 - **Bénéficiaires :** Entreprises
@@ -7413,7 +7413,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c04 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Réf. CGI :** 1052-II-1°et 2°, 1087 (1er alinéa)
 - **Bénéficiaires :** Entreprises
@@ -7435,7 +7435,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c01 -->
 - **Mission / programme :** Engagements financiers de l’État / Épargne
 - **Réf. CGI :** 980, 980 bis
 - **Bénéficiaires :** Entreprises
@@ -7458,7 +7458,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c01 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Réf. CGI :** 242 A de l'annexe II
 - **Bénéficiaires :** Entreprises
@@ -7473,7 +7473,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c02 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** 291-II-8°
 - **Bénéficiaires :** Entreprises, Ménages
@@ -7488,7 +7488,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c03 -->
 - **Mission / programme :** Gestion et contrôle des finances publiques / Gestion fiscale et financière de l'État et du secteur public local
 - **Réf. CGI :** 291-II-2°
 - **Bénéficiaires :** Entreprises, Ménages
@@ -7503,7 +7503,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c04 -->
 - **Mission / programme :** Transports / Transports terrestres et maritimes
 - **Réf. CGI :** 262-II-6°
 - **Bénéficiaires :** Entreprises
@@ -7528,7 +7528,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c01 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Réf. CGI :** 295-1-1°
 - **Bénéficiaires :** Entreprises, Ménages
@@ -7543,7 +7543,7 @@ Droit annuel de francisation et de navigation 94
 | 120 | 120 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c02 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Missions / programmes à titre subsidiaire :** Politique des territoires / Tourisme
 - **Réf. CGI :** 295-1-5° et 6°
@@ -7561,7 +7561,7 @@ Droit annuel de francisation et de navigation 94
 | 850 | 880 | 910 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c03 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Réf. CGI :** 296
 - **Bénéficiaires :** Entreprises, Ménages
@@ -7578,7 +7578,7 @@ Droit annuel de francisation et de navigation 94
 | 90 | 90 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c04 -->
 - **Mission / programme :** Outre-mer / Emploi outre-mer
 - **Réf. CGI :** DM
 - **Bénéficiaires :** Entreprises
@@ -7604,7 +7604,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c01 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Missions / programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 261-5-2°
@@ -7620,7 +7620,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c02 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 261-5-1°
 - **Bénéficiaires :** Entreprises, Ménages
@@ -7635,7 +7635,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 261-5-7°
 - **Bénéficiaires :** Ménages
@@ -7652,7 +7652,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c04 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 261-7-3°
 - **Bénéficiaires :** Ménages
@@ -7672,7 +7672,7 @@ Droit annuel de francisation et de navigation 94
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c01 -->
 - **Mission / programme :** Travail et emploi / Accès et retour à l'emploi
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale; Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Réf. CGI :** 261-7-1° bis
@@ -7690,7 +7690,7 @@ Droit annuel de francisation et de navigation 94
 | 320 | 360 | 400 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c02 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Actions en faveur des familles vulnérables; Solidarité et intégration / Handicap et dépendance; Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Réf. CGI :** 261-7-1° ter
@@ -7710,7 +7710,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c03 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 262-II-11°
 - **Bénéficiaires :** Entreprises, Ménages
@@ -7725,7 +7725,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c04 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 256-B, 260-A
 - **Bénéficiaires :** Ménages
@@ -7745,7 +7745,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c01 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Médias / Presse
 - **Réf. CGI :** 298 duodecies
@@ -7761,7 +7761,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c02 -->
 - **Mission / programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
 - **Réf. CGI :** 261-4-10°
 - **Bénéficiaires :** Entreprises, Ménages
@@ -7776,7 +7776,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 261-2-3°
 - **Bénéficiaires :** Entreprises
@@ -7791,7 +7791,7 @@ Droit annuel de francisation et de navigation 94
 | 55 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c04 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Réf. CGI :** 261-2-4°
 - **Bénéficiaires :** Entreprises
@@ -7808,7 +7808,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c05 -->
 - **Mission / programme :** Culture / Patrimoines
 - **Réf. CGI :** DA, DM
 - **Bénéficiaires :** Ménages
@@ -7832,7 +7832,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c01 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** 297 A-III
 - **Bénéficiaires :** Entreprises, Ménages
@@ -7849,7 +7849,7 @@ Droit annuel de francisation et de navigation 94
 | 275 | 290 | 300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c02 -->
 - **Mission / programme :** Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 278 quinquies
 - **Bénéficiaires :** Ménages
@@ -7866,7 +7866,7 @@ Droit annuel de francisation et de navigation 94
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c03 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Missions / programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 278 sexies I-1
@@ -7884,7 +7884,7 @@ Droit annuel de francisation et de navigation 94
 | 1445 | 1500 | 1545 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c04 -->
 - **Mission / programme :** Politique des territoires / Tourisme
 - **Réf. CGI :** 279-a (1er alinéa)
 - **Bénéficiaires :** Entreprises
@@ -7906,7 +7906,7 @@ Droit annuel de francisation et de navigation 94
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c01 -->
 - **Mission / programme :** Politique des territoires / Tourisme
 - **Réf. CGI :** 279-a (3ème alinéa)
 - **Bénéficiaires :** Entreprises
@@ -7923,7 +7923,7 @@ Droit annuel de francisation et de navigation 94
 | 680 | 700 | 725 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c02 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Vie de l’élève; Recherche et enseignement supérieur / Vie étudiante
 - **Réf. CGI :** 279-a bis
@@ -7941,7 +7941,7 @@ Droit annuel de francisation et de navigation 94
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c03 -->
 - **Mission / programme :** Santé / Offre de soins et qualité du système de soins
 - **Réf. CGI :** 279-a quinquies
 - **Bénéficiaires :** Ménages
@@ -7958,7 +7958,7 @@ Droit annuel de francisation et de navigation 94
 | 40 | 45 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c04 -->
 - **Mission / programme :** Justice / Accès au droit et à la justice
 - **Réf. CGI :** 279-f
 - **Bénéficiaires :** Ménages
@@ -7980,7 +7980,7 @@ Droit annuel de francisation et de navigation 94
 | 675 | 750 | 790 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c01 -->
 - **Mission / programme :** Ville et logement / Aide à l’accès au logement
 - **Missions / programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 278 sexies I-2, 3, 3 bis, 3 ter, 4 et 5
@@ -7998,7 +7998,7 @@ Droit annuel de francisation et de navigation 94
 | 65 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 278 bis-4°, 278 bis-5°
 - **Bénéficiaires :** Entreprises
@@ -8015,7 +8015,7 @@ Droit annuel de francisation et de navigation 94
 | 4100 | 4200 | 4350 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c03 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Réf. CGI :** 279-0 bis
 - **Bénéficiaires :** Entreprises,Ménages
@@ -8032,7 +8032,7 @@ Droit annuel de francisation et de navigation 94
 | 85 | 105 | 130 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c04 -->
 - **Mission / programme :** Travail et emploi / Développement de l'emploi
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Actions en faveur des familles vulnérables; Solidarité et intégration / Handicap et dépendance
 - **Réf. CGI :** 279-i
@@ -8055,7 +8055,7 @@ Droit annuel de francisation et de navigation 94
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
 - **Réf. CGI :** 279
 - **Bénéficiaires :** Entreprises
@@ -8074,7 +8074,7 @@ Droit annuel de francisation et de navigation 94
 | 45 | 45 | 45 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c02 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** 281 quater, 89 ter de l'annexe III
 - **Bénéficiaires :** Entreprises
@@ -8091,7 +8091,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Réf. CGI :** 281 sexies
 - **Bénéficiaires :** Ménages
@@ -8108,7 +8108,7 @@ Droit annuel de francisation et de navigation 94
 | 980 | 1040 | 1100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c04 -->
 - **Mission / programme :** Santé / Offre de soins et qualité du système de soins
 - **Réf. CGI :** 281 octies 1er et 2ème alinéas
 - **Bénéficiaires :** Ménages
@@ -8125,7 +8125,7 @@ Droit annuel de francisation et de navigation 94
 | 225 | 230 | 235 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c05 -->
 - **Mission / programme :** Avances à l'audiovisuel public / Avances aux organismes de l'audiovisuel public
 - **Réf. CGI :** 281 nonies
 - **Bénéficiaires :** Entreprises, Ménages
@@ -8147,7 +8147,7 @@ Droit annuel de francisation et de navigation 94
 | 190 | 200 | 205 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c01 -->
 - **Mission / programme :** Médias / Presse
 - **Réf. CGI :** 298 septies
 - **Bénéficiaires :** Entreprises
@@ -8164,7 +8164,7 @@ Droit annuel de francisation et de navigation 94
 | 130 | 135 | 140 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c02 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Réf. CGI :** 297
 - **Bénéficiaires :** Entreprises, Ménages
@@ -8188,7 +8188,7 @@ Droit annuel de francisation et de navigation 94
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c01 -->
 - **Mission / programme :** Justice / Accès au droit et à la justice
 - **Réf. CGI :** 293 B-III-1°
 - **Bénéficiaires :** Entreprises
@@ -8206,7 +8206,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c02 -->
 - **Mission / programme :** Culture / Création
 - **Réf. CGI :** 293 B-III-2°
 - **Bénéficiaires :** Entreprises
@@ -8224,7 +8224,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c03 -->
 - **Mission / programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Missions / programmes à titre subsidiaire :** Solidarité et intégration / Politiques en faveur de l’inclusion sociale
 - **Réf. CGI :** 261-7-1°
@@ -8248,7 +8248,7 @@ Droit annuel de francisation et de navigation 94
 | 220 | 225 | 230 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c01 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Code des Douanes :** 190
 - **Bénéficiaires :** Entreprises
@@ -8266,7 +8266,7 @@ Droit annuel de francisation et de navigation 94
 | 105 | 110 | 115 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Code des Douanes :** 165-B-2
 - **Bénéficiaires :** Entreprises
@@ -8284,7 +8284,7 @@ Droit annuel de francisation et de navigation 94
 | 70 | 75 | 75 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c03 -->
 - **Mission / programme :** Transports / Transports terrestres et maritimes
 - **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises
 - **Code des Douanes :** 265 sexies
@@ -8303,7 +8303,7 @@ Droit annuel de francisation et de navigation 94
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c04 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Code des Douanes :** 265 sexies
 - **Bénéficiaires :** Entreprises
@@ -8326,7 +8326,7 @@ Droit annuel de francisation et de navigation 94
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c01 -->
 - **Mission / programme :** Ville et logement / Développement et amélioration de l’offre de logement
 - **Code des Douanes :** 266 quinquies - 3
 - **Bénéficiaires :** Ménages
@@ -8344,7 +8344,7 @@ Droit annuel de francisation et de navigation 94
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Code des Douanes :** 266 quinquies - 3
 - **Bénéficiaires :** Entreprises
@@ -8361,7 +8361,7 @@ Droit annuel de francisation et de navigation 94
 | 170 | 255 | 325 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Code des Douanes :** 265 bis A
 - **Bénéficiaires :** Entreprises, Ménages
@@ -8378,7 +8378,7 @@ Droit annuel de francisation et de navigation 94
 | 55 | 60 | 65 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c04 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Code des Douanes :** 266 quinquies A
 - **Bénéficiaires :** Entreprises
@@ -8400,7 +8400,7 @@ Droit annuel de francisation et de navigation 94
 | 1215 | 1250 | 1300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c01 -->
 - **Mission / programme :** Transports / Transports aériens
 - **Code des Douanes :** 265 bis 1-b
 - **Bénéficiaires :** Entreprises
@@ -8417,7 +8417,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c02 -->
 - **Mission / programme :** Développement et régulation économiques / Développement des entreprises
 - **Code des Douanes :** 265
 - **Bénéficiaires :** Entreprises
@@ -8436,7 +8436,7 @@ Droit annuel de francisation et de navigation 94
 | 1400 | 1490 | 1410 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c03 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
 - **Code des Douanes :** 265 (tableau B)
 - **Bénéficiaires :** Entreprises
@@ -8453,7 +8453,7 @@ Droit annuel de francisation et de navigation 94
 | 6 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c04 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Code des Douanes :** 265 (tableau B)
 - **Bénéficiaires :** Entreprises
@@ -8470,7 +8470,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c05 -->
 - **Mission / programme :** Transports / Transports aériens
 - **Code des Douanes :** 265 (tableau B)
 - **Bénéficiaires :** Entreprises
@@ -8492,7 +8492,7 @@ Droit annuel de francisation et de navigation 94
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c01 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Code des Douanes :** 265 (tableau B)
 - **Bénéficiaires :** Entreprises
@@ -8511,7 +8511,7 @@ Droit annuel de francisation et de navigation 94
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c02 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Code des Douanes :** 265 quinquies
 - **Bénéficiaires :** Entreprises, Ménages
@@ -8531,7 +8531,7 @@ Droit annuel de francisation et de navigation 94
 | 125 | 120 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c03 -->
 - **Mission / programme :** Outre-mer / Conditions de vie outre-mer
 - **Code des Douanes :** 267
 - **Bénéficiaires :** Entreprises
@@ -8548,7 +8548,7 @@ Droit annuel de francisation et de navigation 94
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c04 -->
 - **Mission / programme :** Écologie et développement durable / Prévention des risques et lutte contre les pollutions
 - **Code des Douanes :** 265 sexies
 - **Bénéficiaires :** Entreprises
@@ -8570,7 +8570,7 @@ Droit annuel de francisation et de navigation 94
 | 180 | 260 | 220 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c01 -->
 - **Mission / programme :** Transports / Transports terrestres et maritimes
 - **Code des Douanes :** 265 septies
 - **Bénéficiaires :** Entreprises
@@ -8587,7 +8587,7 @@ Droit annuel de francisation et de navigation 94
 | 16 | 21 | 23 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c02 -->
 - **Mission / programme :** Transports / Transports terrestres et maritimes
 - **Code des Douanes :** 265 octies
 - **Bénéficiaires :** Entreprises
@@ -8612,7 +8612,7 @@ Droit annuel de francisation et de navigation 94
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c01 -->
 - **Mission / programme :** Santé / Santé publique et prévention
 - **Missions / programmes à titre subsidiaire :** Sport, jeunesse et vie associative / Jeunesse et vie associative
 - **Réf. CGI :** 302 bis KA
@@ -8648,7 +8648,7 @@ Autres droits indirects
 | 7 | 6 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c01 -->
 - **Mission / programme :** Politique des territoires / Tourisme
 - **Code des Douanes :** 223, 224
 - **Bénéficiaires :** Entreprises, Ménages
@@ -8665,7 +8665,7 @@ Autres droits indirects
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c02 -->
 - **Mission / programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
 - **Code des Douanes :** 223
 - **Bénéficiaires :** Entreprises
@@ -8680,7 +8680,7 @@ Autres droits indirects
 | 4 | 4 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c03 -->
 - **Mission / programme :** Politique des territoires / Aménagement du territoire
 - **Code des Douanes :** 223, 238
 - **Bénéficiaires :** Entreprises, Ménages

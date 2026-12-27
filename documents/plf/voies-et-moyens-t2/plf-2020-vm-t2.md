@@ -1009,7 +1009,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 44 | 44 | 44 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c01 -->
 - **Création** 1941
 - **Modification** 2001
 - **Fin du fait générateur** non borné
@@ -1032,7 +1032,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c02 -->
 - **Création** 1964
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -1055,7 +1055,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c03 -->
 - **Création** 1984
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -1081,7 +1081,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 13 | 3 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c01 -->
 - **Création** 2008
 - **Modification** 2016
 - **Fin du fait générateur** 2017
@@ -1106,7 +1106,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 369 | 385 | 393 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c02 -->
 - **Création** 1972
 - **Modification** 2001
 - **Fin du fait générateur** non borné
@@ -1129,7 +1129,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c03 -->
 - **Création** 1974
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -1159,7 +1159,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 600 | 610 | 615 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c01 -->
 - **Création** 1945
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -1182,7 +1182,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 560 | 540 | 540 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c02 -->
 - **Création** 1945
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -1205,7 +1205,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 433 | 450 | 450 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c03 -->
 - **Création** 1945
 - **Modification** 2002
 - **Fin du fait générateur** non borné
@@ -1231,7 +1231,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 115 | 110 | 110 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c01 -->
 - **Création** 1929
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -1254,7 +1254,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 146 | 150 | 150 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c02 -->
 - **Création** 1963
 - **Modification** 2002
 - **Fin du fait générateur** non borné
@@ -1277,7 +1277,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 670 | 650 | 650 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c03 -->
 - **Création** 1995
 - **Modification** 2002
 - **Fin du fait générateur** non borné
@@ -1302,7 +1302,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 518 | 1 500 | 1 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c04 -->
 - **Création** 1948
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -1314,7 +1314,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 44 -->
 <!-- entete-page: 44 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p044-c01 -->
 - **Norme fiscale de référence** Absent du barème de impôt sur le revenu
 - **Méthode de chiffrage** Simulation
 - **Référence** code général des impôts 200
@@ -1331,7 +1331,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 152 | 152 | 152 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c02 -->
 - **Création** 1988
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -1354,7 +1354,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 184 | 1 200 | 1 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c03 -->
 - **Création** 1988
 - **Modification** 2004
 - **Fin du fait générateur** non borné
@@ -1377,7 +1377,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 8 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c04 -->
 - **Création** 1941
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -1403,7 +1403,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 94 | 70 | 72 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c01 -->
 - **Création** 2000
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -1426,7 +1426,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 80 | 89 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c02 -->
 - **Création** 1982
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -1449,7 +1449,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 325 | 302 | 315 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c03 -->
 - **Création** 1988
 - **Modification** 2010
 - **Fin du fait générateur** non borné
@@ -1472,7 +1472,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 173 | 173 | 175 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c04 -->
 - **Création** 1992
 - **Modification** 2002
 - **Fin du fait générateur** non borné
@@ -1484,7 +1484,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 46 -->
 <!-- entete-page: 46 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p046-c01 -->
 - **Norme fiscale de référence** Absent du barème de impôt sur le revenu
 - **Méthode de chiffrage** Simulation
 - **Référence** code général des impôts 199 quater F
@@ -1501,7 +1501,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 58 | 50 | 51 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c02 -->
 - **Création** 1994
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -1524,7 +1524,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 43 | 31 | 32 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c03 -->
 - **Création** 1996
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -1547,7 +1547,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c04 -->
 - **Création** 1998
 - **Modification** 2009
 - **Fin du fait générateur** 2012
@@ -1573,7 +1573,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 948 | 1 135 | 1 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c01 -->
 - **Création** 1999
 - **Modification** 2019
 - **Fin du fait générateur** 2020
@@ -1596,7 +1596,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 54 | 48 | 49 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c02 -->
 - **Création** 2000
 - **Modification** 2004
 - **Fin du fait générateur** non borné
@@ -1619,7 +1619,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 352 | 313 | 313 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c03 -->
 - **Création** 2000
 - **Modification** 2015
 - **Fin du fait générateur** 2025
@@ -1642,7 +1642,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c04 -->
 - **Création** 2001
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -1655,7 +1655,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 48 -->
 <!-- entete-page: 48 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p048-c01 -->
 - **Méthode de chiffrage** Simulation
 - **Référence** code général des impôts 199 decies H
 - **Mission et programme** Agriculture, alimentation, forêt et affaires rurales/ P149 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture
@@ -1671,7 +1671,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 24 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c02 -->
 - **Création** 2003
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -1694,7 +1694,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c03 -->
 - **Création** 2003
 - **Modification** 2008
 - **Fin du fait générateur** 2011
@@ -1717,7 +1717,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 64 | 50 | 52 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c04 -->
 - **Création** 2004
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -1743,7 +1743,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c01 -->
 - **Création** 2005
 - **Modification** 2005
 - **Fin du fait générateur** 2008
@@ -1766,7 +1766,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c02 -->
 - **Création** 2006
 - **Modification** 2006
 - **Fin du fait générateur** 2010
@@ -1789,7 +1789,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 18 | 18 | 18 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c03 -->
 - **Création** 2006
 - **Modification** 2018
 - **Fin du fait générateur** 2022
@@ -1812,7 +1812,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c04 -->
 - **Création** 2006
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -1824,7 +1824,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 50 -->
 <!-- entete-page: 50 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p050-c01 -->
 - **Norme fiscale de référence** Absence de réduction d'impôt
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Référence** code général des impôts 200 decies A
@@ -1841,7 +1841,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 165 | 160 | 160 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c02 -->
 - **Création** 1992
 - **Modification** 2002
 - **Fin du fait générateur** non borné
@@ -1864,7 +1864,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 29 | 29 | 29 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c03 -->
 - **Création** 2006
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -1887,7 +1887,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 35 | 21 | 22 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c04 -->
 - **Création** 2006
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -1913,7 +1913,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 725 | 4 945 | 5 175 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c01 -->
 - **Création** 2006
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -1936,7 +1936,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 48 | 5 | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c02 -->
 - **Création** 2007
 - **Modification** 2010
 - **Fin du fait générateur** 2011
@@ -1959,7 +1959,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c03 -->
 - **Création** 2007
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -1982,7 +1982,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 31 | 26 | 26 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c04 -->
 - **Création** 2008
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -1994,7 +1994,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 52 -->
 <!-- entete-page: 52 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p052-c01 -->
 - **Norme fiscale de référence** Absence de réduction d'impôt
 - **Méthode de chiffrage** Simulation
 - **Référence** code général des impôts 199 tervicies
@@ -2011,7 +2011,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 178 | 156 | 157 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c02 -->
 - **Création** 2008
 - **Modification** 2018
 - **Fin du fait générateur** 2021
@@ -2034,7 +2034,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 748 | 700 | 700 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c03 -->
 - **Création** 2008
 - **Modification** 2012
 - **Fin du fait générateur** 2013
@@ -2057,7 +2057,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 374 | 350 | 350 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c04 -->
 - **Création** 2008
 - **Modification** 2012
 - **Fin du fait générateur** 2013
@@ -2083,7 +2083,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 148 | 68 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c01 -->
 - **Création** 2009
 - **Modification** 2018
 - **Fin du fait générateur** 2025
@@ -2106,7 +2106,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c02 -->
 - **Création** 2009
 - **Modification** 2013
 - **Fin du fait générateur** 2013
@@ -2129,7 +2129,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 35 | 35 | 35 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c03 -->
 - **Création** 2009
 - **Modification** 2012
 - **Fin du fait générateur** 2013
@@ -2152,7 +2152,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 17 | 17 | 17 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c04 -->
 - **Création** 2009
 - **Modification** 2012
 - **Fin du fait générateur** 2013
@@ -2164,7 +2164,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 54 -->
 <!-- entete-page: 54 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p054-c01 -->
 - **Norme fiscale de référence** Absence de réduction d'impôt
 - **Méthode de chiffrage** Simulation
 - **Référence** code général des impôts XI de l'article 199 septvicies
@@ -2181,7 +2181,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 8 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c02 -->
 - **Création** 2011
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -2204,7 +2204,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 555 | 784 | 1 009 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c03 -->
 - **Création** 2012
 - **Modification** 2018
 - **Fin du fait générateur** 2021
@@ -2227,7 +2227,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 6 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c04 -->
 - **Création** 2013
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -2253,7 +2253,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c01 -->
 - **Création** 2015
 - **Modification** 2018
 - **Fin du fait générateur** 2021
@@ -2276,7 +2276,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c02 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** 2019
@@ -2299,7 +2299,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c03 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** 2021
@@ -2327,7 +2327,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 428 | 362 | 362 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c01 -->
 - **Création** 1960
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -2350,7 +2350,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c02 -->
 - **Création** 1953
 - **Modification** 1994
 - **Fin du fait générateur** non borné
@@ -2373,7 +2373,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c03 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -2403,7 +2403,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c01 -->
 - **Création** 1939
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -2426,7 +2426,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c02 -->
 - **Création** 1939
 - **Modification** 1941
 - **Fin du fait générateur** non borné
@@ -2449,7 +2449,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 740 | 1 785 | 1 785 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c03 -->
 - **Création** 1973
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -2472,7 +2472,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 465 | 470 | 470 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c04 -->
 - **Création** 1977
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -2482,7 +2482,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 58 -->
 <!-- entete-page: 58 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p058-c01 -->
 - **Bénéficiaires** Non déterminé
 - **Fiabilité du réalisé** Bonne
 - **Norme fiscale de référence** Barème progressif de l'impôt sur le revenu
@@ -2501,7 +2501,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 390 | 400 | 400 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c02 -->
 - **Création** 1967
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -2524,7 +2524,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c03 -->
 - **Création** 1982
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -2547,7 +2547,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 145 | 145 | 145 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c04 -->
 - **Création** 1948
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -2573,7 +2573,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c01 -->
 - **Création** 1948
 - **Modification** 1948
 - **Fin du fait générateur** non borné
@@ -2596,7 +2596,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 415 | 430 | 450 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c02 -->
 - **Création** 1927
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -2619,7 +2619,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c03 -->
 - **Création** 1995
 - **Modification** 2018
 - **Fin du fait générateur** 2018
@@ -2642,7 +2642,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 56 | 56 | 56 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c04 -->
 - **Création** 1996
 - **Modification** 2004
 - **Fin du fait générateur** non borné
@@ -2656,7 +2656,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 60 -->
 <!-- entete-page: 60 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p060-c01 -->
 - **Référence** code général des impôts 81-29°
 - **Mission et programme** Sécurités/ P161 Sécurité civile
 <!-- /champs -->
@@ -2671,7 +2671,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 139 | 139 | 139 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c02 -->
 - **Création** 1976
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -2694,7 +2694,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 170 | 165 | 160 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c03 -->
 - **Création** 1934
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -2717,7 +2717,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 74 | 77 | 81 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c04 -->
 - **Création** 2000
 - **Modification** 2010
 - **Fin du fait générateur** non borné
@@ -2743,7 +2743,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c01 -->
 - **Création** 1992
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -2766,7 +2766,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c02 -->
 - **Création** 2003
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -2790,7 +2790,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 173 | 177 | 178 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c03 -->
 - **Création** 2003
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -2813,7 +2813,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 332 | 335 | 335 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c04 -->
 - **Création** 2004
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -2824,7 +2824,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 62 -->
 <!-- entete-page: 62 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p062-c01 -->
 - **Fiabilité du réalisé** Ordre de grandeur
 - **Norme fiscale de référence** Barème progressif de l'impôt sur le revenu
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2842,7 +2842,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c02 -->
 - **Création** 2004
 - **Modification** 2004
 - **Fin du fait générateur** non borné
@@ -2865,7 +2865,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 28 | 28 | 28 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c03 -->
 - **Création** 2005
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -2888,7 +2888,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c04 -->
 - **Création** 2007
 - **Modification** 2018
 - **Fin du fait générateur** 2018
@@ -2914,7 +2914,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 300 | 315 | 320 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c01 -->
 - **Création** 2008
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -2937,7 +2937,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c02 -->
 - **Création** 2011
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -2960,7 +2960,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 6 | 4 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c03 -->
 - **Création** 2008
 - **Modification** 2013
 - **Fin du fait générateur** 2019
@@ -2983,7 +2983,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c04 -->
 - **Création** 2008
 - **Modification** 2018
 - **Fin du fait générateur** 2025
@@ -2996,7 +2996,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 64 -->
 <!-- entete-page: 64 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p064-c01 -->
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
 - **Référence** code général des impôts 81-30° bis
 - **Mission et programme** Défense/ P212 Soutien de la politique de la défense
@@ -3012,7 +3012,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c02 -->
 - **Création** 1969
 - **Modification** 1969
 - **Fin du fait générateur** non borné
@@ -3035,7 +3035,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c03 -->
 - **Création** 2010
 - **Modification** 2010
 - **Fin du fait générateur** non borné
@@ -3058,7 +3058,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 27 | 31 | 28 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c04 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -3084,7 +3084,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 11 | 12 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c01 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -3107,7 +3107,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 1 030 | 1 880 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c02 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -3132,7 +3132,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 63 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c03 -->
 - **Création** 1971
 - **Modification** 1988
 - **Fin du fait générateur** non borné
@@ -3155,7 +3155,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 902 | 1 916 | 1 916 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c04 -->
 - **Création** 1926
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -3166,7 +3166,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 66 -->
 <!-- entete-page: 66 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p066-c01 -->
 - **Fiabilité du réalisé** Ordre de grandeur
 - **Norme fiscale de référence** Barème progressif de l'impôt sur le revenu
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3184,7 +3184,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c02 -->
 - **Création** 1939
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -3207,7 +3207,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 420 | 430 | 440 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c03 -->
 - **Création** 1978
 - **Modification** 1996
 - **Fin du fait générateur** non borné
@@ -3230,7 +3230,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 118 | 118 | 118 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c04 -->
 - **Création** 2001
 - **Modification** 2003
 - **Fin du fait générateur** non borné
@@ -3256,7 +3256,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 77 | 80 | 80 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c01 -->
 - **Création** 2005
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -3279,7 +3279,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c02 -->
 - **Création** 2006
 - **Modification** 2009
 - **Fin du fait générateur** 2017
@@ -3304,7 +3304,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c03 -->
 - **Création** 1977
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -3327,7 +3327,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c04 -->
 - **Création** 1978
 - **Modification** 2018
 - **Fin du fait générateur** 2018
@@ -3339,7 +3339,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 68 -->
 <!-- entete-page: 68 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p068-c01 -->
 - **Norme fiscale de référence** Barème progressif de l'impôt sur le revenu sans application de la déduction
 - **Méthode de chiffrage** Simulation
 - **Référence** code général des impôts 83-3° 3ème alinéa
@@ -3358,7 +3358,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 376 | 4 383 | 4 515 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c02 -->
 - **Création** 1977
 - **Modification** 1998
 - **Fin du fait générateur** non borné
@@ -3381,7 +3381,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 7 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c03 -->
 - **Création** 2015
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -3406,7 +3406,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 300 | 300 | 300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c04 -->
 - **Création** 1979
 - **Modification** 1981
 - **Fin du fait générateur** non borné
@@ -3432,7 +3432,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 63 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c01 -->
 - **Création** 1989
 - **Modification** 2012
 - **Fin du fait générateur** 2012
@@ -3455,7 +3455,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 32 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c02 -->
 - **Création** 1997
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -3478,7 +3478,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 31 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c03 -->
 - **Création** 2004
 - **Modification** 2012
 - **Fin du fait générateur** 2012
@@ -3504,7 +3504,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c01 -->
 - **Création** 1988
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -3527,7 +3527,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 148 | 129 | 132 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c02 -->
 - **Création** 2006
 - **Modification** 2011
 - **Fin du fait générateur** non borné
@@ -3550,7 +3550,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 |  | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c03 -->
 - **Création** 2015
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -3580,7 +3580,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c01 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -3605,7 +3605,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 840 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c02 -->
 - **Création** 1989
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -3628,7 +3628,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 41 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c03 -->
 - **Création** 1998
 - **Modification** 2016
 - **Fin du fait générateur** 2016
@@ -3654,7 +3654,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 44 | 44 | 44 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c01 -->
 - **Création** 1996
 - **Modification** 2011
 - **Fin du fait générateur** 1999
@@ -3677,7 +3677,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c02 -->
 - **Création** 1977
 - **Modification** 2015
 - **Fin du fait générateur** 2017
@@ -3700,7 +3700,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 192 | nc | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c03 -->
 - **Création** 2003
 - **Modification** 2009
 - **Fin du fait générateur** 2009
@@ -3723,7 +3723,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 5 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c04 -->
 - **Création** 1998
 - **Modification** 2002
 - **Fin du fait générateur** 2003
@@ -3733,7 +3733,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 73 -->
 <!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 73 -->
 
-<!-- champs -->
+<!-- champs id=p073-c01 -->
 - **Bénéficiaires** 14 000 Menages
 - **Fiabilité du réalisé** Ordre de grandeur
 - **Norme fiscale de référence** Taxation au barème progressif de l'impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
@@ -3752,7 +3752,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c02 -->
 - **Création** 2005
 - **Modification** 2008
 - **Fin du fait générateur** 2012
@@ -3775,7 +3775,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c03 -->
 - **Création** 2005
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -3798,7 +3798,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 51 | 51 | 51 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c04 -->
 - **Création** 2006
 - **Modification** 2009
 - **Fin du fait générateur** 2009
@@ -3824,7 +3824,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 62 | 62 | 62 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c01 -->
 - **Création** 2006
 - **Modification** 2016
 - **Fin du fait générateur** 2016
@@ -3847,7 +3847,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c02 -->
 - **Création** 2008
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -3870,7 +3870,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 25 | 38 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c03 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** 2019
@@ -3898,7 +3898,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 62 | 62 | 62 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c01 -->
 - **Création** 1976
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -3926,7 +3926,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 854 | 437 | 441 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c02 -->
 - **Création** 1978
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -3949,7 +3949,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 277 | 153 | 163 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c03 -->
 - **Création** 1952
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -3975,7 +3975,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 30 | 16 | 16 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c01 -->
 - **Création** 1975
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -3998,7 +3998,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 127 | 69 | 72 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c02 -->
 - **Création** 1983
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -4021,7 +4021,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 30 | 16 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c03 -->
 - **Création** 1982
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -4044,7 +4044,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 11 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c04 -->
 - **Création** 1996
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -4059,7 +4059,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 77 -->
 <!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 77 -->
 
-<!-- champs -->
+<!-- champs id=p077-c01 -->
 - **Mission et programme** Engagements financiers de l'État/ P145 Épargne
 <!-- /champs -->
 
@@ -4073,7 +4073,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c02 -->
 - **Création** 1959
 - **Modification** 1991
 - **Fin du fait générateur** non borné
@@ -4096,7 +4096,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 300 | 290 | 290 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c03 -->
 - **Création** 1986
 - **Modification** 2003
 - **Fin du fait générateur** non borné
@@ -4119,7 +4119,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c04 -->
 - **Création** 1984
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -4142,7 +4142,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 165 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c05 -->
 - **Création** 1992
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -4154,7 +4154,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 78 -->
 <!-- entete-page: 78 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p078-c01 -->
 - **Norme fiscale de référence** Barème progressif de l'impôt sur le revenu
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
 - **Référence** code général des impôts 157-5° bis, 150-0 A-II-2
@@ -4171,7 +4171,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 596 | 1 464 | 1 466 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c02 -->
 - **Création** 1982
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -4194,7 +4194,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c03 -->
 - **Création** 1998
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -4217,7 +4217,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c04 -->
 - **Création** 1973
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -4243,7 +4243,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 17 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c01 -->
 - **Création** 1984
 - **Modification** 2001
 - **Fin du fait générateur** non borné
@@ -4266,7 +4266,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 252 | 91 | 89 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c02 -->
 - **Création** 1992
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -4289,7 +4289,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c03 -->
 - **Création** 2003
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -4312,7 +4312,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c04 -->
 - **Création** 2005
 - **Modification** 2005
 - **Fin du fait générateur** 2007
@@ -4325,7 +4325,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 80 -->
 <!-- entete-page: 80 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p080-c01 -->
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
 - **Référence** code général des impôts 157-9° sexies
 - **Mission et programme** Économie/ P305 Stratégie économique et fiscale
@@ -4341,7 +4341,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c02 -->
 - **Création** 2008
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -4364,7 +4364,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 |  |  |  |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c03 -->
 - **Création** 2010
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -4389,7 +4389,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c04 -->
 - **Création** 2007
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -4415,7 +4415,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c01 -->
 - **Création** 2015
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -4442,7 +4442,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c02 -->
 - **Création** 2003
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -4465,7 +4465,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c03 -->
 - **Création** 2003
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -4491,7 +4491,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c01 -->
 - **Création** 2003
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -4514,7 +4514,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c02 -->
 - **Création** 2006
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -4537,7 +4537,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 45 | 45 | 45 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c03 -->
 - **Création** 2011
 - **Modification** 2011
 - **Fin du fait générateur** non borné
@@ -4560,7 +4560,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c04 -->
 - **Création** 2011
 - **Modification** 2011
 - **Fin du fait générateur** non borné
@@ -4571,7 +4571,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 83 -->
 <!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 83 -->
 
-<!-- champs -->
+<!-- champs id=p083-c01 -->
 - **Fiabilité du réalisé**
 - **Norme fiscale de référence** Absence d'exonération
 - **Méthode de chiffrage**
@@ -4591,7 +4591,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c02 -->
 - **Création** 2012
 - **Modification** 2014
 - **Fin du fait générateur** 2017
@@ -4614,7 +4614,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 30 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c03 -->
 - **Création** 2014
 - **Modification** 2014
 - **Fin du fait générateur** 2017
@@ -4637,7 +4637,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c04 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** 2022
@@ -4665,7 +4665,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c01 -->
 - **Création** 1976
 - **Modification** 2003
 - **Fin du fait générateur** non borné
@@ -4688,7 +4688,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c02 -->
 - **Création** 2005
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -4711,7 +4711,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c03 -->
 - **Création** 2011
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -4739,7 +4739,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 387 | 130 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c01 -->
 - **Création** 2005
 - **Modification** 2017
 - **Fin du fait générateur** 2022
@@ -4762,7 +4762,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 239 | 134 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c02 -->
 - **Création** 2013
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -4787,7 +4787,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 125 | 125 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c03 -->
 - **Création** 1978
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -4810,7 +4810,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c04 -->
 - **Création** 1978
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -4820,7 +4820,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 86 -->
 <!-- entete-page: 86 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p086-c01 -->
 - **Bénéficiaires** Non déterminé
 - **Fiabilité du réalisé**
 - **Norme fiscale de référence** Absence d'exonération
@@ -4839,7 +4839,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c02 -->
 - **Création** 1999
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -4862,7 +4862,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c03 -->
 - **Création** 1999
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -4885,7 +4885,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c04 -->
 - **Création** 1987
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -4911,7 +4911,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 75 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c01 -->
 - **Création** 1992
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -4934,7 +4934,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c02 -->
 - **Création** 2000
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -4957,7 +4957,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c03 -->
 - **Création** 2008
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -4980,7 +4980,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c04 -->
 - **Création** 2015
 - **Modification** 2015
 - **Fin du fait générateur** 2017
@@ -4993,7 +4993,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 88 -->
 <!-- entete-page: 88 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p088-c01 -->
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
 - **Référence** code général des impôts 150-0 B quater
 - **Mission et programme** Engagements financiers de l'État/ P145 Épargne
@@ -5013,7 +5013,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c02 -->
 - **Création** 1979
 - **Modification** 2018
 - **Fin du fait générateur** 2020
@@ -5038,7 +5038,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c03 -->
 - **Création** 1986
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -5061,7 +5061,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 26 | 26 | 26 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c04 -->
 - **Création** 2005
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -5075,7 +5075,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 89 -->
 <!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 89 -->
 
-<!-- champs -->
+<!-- champs id=p089-c01 -->
 - **Référence** code général des impôts 151 ter
 - **Mission et programme** Santé/ P204 Prévention, sécurité sanitaire et offre de soins
 <!-- /champs -->
@@ -5090,7 +5090,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 22 | 22 | 22 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c02 -->
 - **Création** 2006
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -5113,7 +5113,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c03 -->
 - **Création** 2008
 - **Modification** 2017
 - **Fin du fait générateur** 2017
@@ -5138,7 +5138,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c04 -->
 - **Création** 1963
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -5164,7 +5164,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 13 | 13 | 13 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c01 -->
 - **Création** 1972
 - **Modification** 1972
 - **Fin du fait générateur** non borné
@@ -5187,7 +5187,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c02 -->
 - **Création** 1948
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -5212,7 +5212,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c03 -->
 - **Création** 2005
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -5242,7 +5242,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 87 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c01 -->
 - **Création** 1986
 - **Modification** 2018
 - **Fin du fait générateur** 2018
@@ -5265,7 +5265,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 12 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c02 -->
 - **Création** 2001
 - **Modification** 2018
 - **Fin du fait générateur** 2018
@@ -5288,7 +5288,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 90 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c03 -->
 - **Création** 2018
 - **Modification** 2018
 - **Fin du fait générateur** 2022
@@ -5313,7 +5313,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 38 | 42 | 32 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c04 -->
 - **Création** 1992
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -5323,7 +5323,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 92 -->
 <!-- entete-page: 92 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p092-c01 -->
 - **Bénéficiaires** 14 053 Entreprises
 - **Fiabilité du réalisé** Très bonne
 - **Norme fiscale de référence** Absence d'abattement
@@ -5344,7 +5344,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 30 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c02 -->
 - **Création** 2005
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -5367,7 +5367,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c03 -->
 - **Création** 2012
 - **Modification** 2012
 - **Fin du fait générateur** non borné
@@ -5390,7 +5390,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c04 -->
 - **Création** 1960
 - **Modification** 1960
 - **Fin du fait générateur** non borné
@@ -5404,7 +5404,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 93 -->
 <!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU Liste des dépenses fiscales Voies et Moyens II 93 -->
 
-<!-- champs -->
+<!-- champs id=p093-c01 -->
 - **Référence** code général des impôts 76 bis
 - **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
@@ -5423,7 +5423,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c02 -->
 - **Création** 1972
 - **Modification** 1981
 - **Fin du fait générateur** 2014
@@ -5446,7 +5446,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c03 -->
 - **Création** 1952
 - **Modification** 2001
 - **Fin du fait générateur** non borné
@@ -5469,7 +5469,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c04 -->
 - **Création** 2008
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -5497,7 +5497,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c01 -->
 - **Création** 1981
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -5524,7 +5524,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 106 | 77 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c02 -->
 - **Création** 2005
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -5547,7 +5547,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c03 -->
 - **Création** 2015
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -5573,7 +5573,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 18 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c01 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -5605,7 +5605,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c01 -->
 - **Création** 2013
 - **Modification** 2015
 - **Fin du fait générateur** 2016
@@ -5628,7 +5628,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c02 -->
 - **Création** 2015
 - **Modification** 2015
 - **Fin du fait générateur** 2017
@@ -5651,7 +5651,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c03 -->
 - **Création** 2008
 - **Modification** 2013
 - **Fin du fait générateur** 2016
@@ -5665,7 +5665,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 97 -->
 <!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 97 -->
 
-<!-- champs -->
+<!-- champs id=p097-c01 -->
 - **Référence** code général des impôts 39 AA quater
 - **Mission et programme** Agriculture, alimentation, forêt et affaires rurales/ P149 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture
 <!-- /champs -->
@@ -5680,7 +5680,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 6 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c02 -->
 - **Création** 2015
 - **Modification** 2015
 - **Fin du fait générateur** 2017
@@ -5705,7 +5705,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 6 200 | 6 500 | 6 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c03 -->
 - **Création** 1982
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -5728,7 +5728,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c04 -->
 - **Création** 1999
 - **Modification** 1999
 - **Fin du fait générateur** non borné
@@ -5754,7 +5754,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 190 | 195 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c01 -->
 - **Création** 2012
 - **Modification** 2019
 - **Fin du fait générateur** 2022
@@ -5779,7 +5779,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c02 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** 2022
@@ -5802,7 +5802,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c03 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** 2022
@@ -5828,7 +5828,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 750 | 740 | 715 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c01 -->
 - **Création** 2015
 - **Modification** 2018
 - **Fin du fait générateur** 2017
@@ -5851,7 +5851,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 8 | 13 | 26 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c02 -->
 - **Création** 2015
 - **Modification** 2018
 - **Fin du fait générateur** 2021
@@ -5874,7 +5874,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c03 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** 2022
@@ -5904,7 +5904,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 12 | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c01 -->
 - **Création** 1984
 - **Modification** 2016
 - **Fin du fait générateur** 2016
@@ -5929,7 +5929,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c02 -->
 - **Création** 1987
 - **Modification** 2003
 - **Fin du fait générateur** non borné
@@ -5954,7 +5954,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c03 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -5980,7 +5980,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 82 | 100 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c01 -->
 - **Création** 2002
 - **Modification** 2018
 - **Fin du fait générateur** 2020
@@ -6003,7 +6003,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 |  |  |  |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c02 -->
 - **Création** 2002
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -6026,7 +6026,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c03 -->
 - **Création** 2002
 - **Modification** 2002
 - **Fin du fait générateur** non borné
@@ -6049,7 +6049,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 110 | 115 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c04 -->
 - **Création** 2003
 - **Modification** 2019
 - **Fin du fait générateur** 2021
@@ -6064,7 +6064,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 102 -->
 <!-- entete-page: 102 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p102-c01 -->
 - **Mission et programme** Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
 <!-- /champs -->
 
@@ -6078,7 +6078,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 817 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c02 -->
 - **Création** 2003
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -6101,7 +6101,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 198 | 180 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c03 -->
 - **Création** 2005
 - **Modification** 2018
 - **Fin du fait générateur** 2019
@@ -6124,7 +6124,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 26 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c04 -->
 - **Création** 2004
 - **Modification** 2016
 - **Fin du fait générateur** 2017
@@ -6147,7 +6147,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 899 | 1 062 | 1 284 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c05 -->
 - **Création** 2004
 - **Modification** 2018
 - **Fin du fait générateur** 2021
@@ -6160,7 +6160,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 103 -->
 <!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 103 -->
 
-<!-- champs -->
+<!-- champs id=p103-c01 -->
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
 - **Référence** code général des impôts 244 quater J, 199 ter I, 220 K, 223 O-1-k, 244 quater V, 199 ter T, 220 Z ter et 223 O-1 z bis
 - **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l'habitat
@@ -6176,7 +6176,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 52 | 52 | 52 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c02 -->
 - **Création** 2005
 - **Modification** 2019
 - **Fin du fait générateur** 2022
@@ -6199,7 +6199,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 37 | 54 | 54 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c03 -->
 - **Création** 2006
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -6222,7 +6222,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c04 -->
 - **Création** 2005
 - **Modification** 2016
 - **Fin du fait générateur** 2019
@@ -6245,7 +6245,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c05 -->
 - **Création** 2008
 - **Modification** 2015
 - **Fin du fait générateur** 2014
@@ -6255,7 +6255,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 104 -->
 <!-- entete-page: 104 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p104-c01 -->
 - **Bénéficiaires** 1 419 Entreprises
 - **Fiabilité du réalisé** Très bonne
 - **Norme fiscale de référence** Absence du crédit d'impôt
@@ -6274,7 +6274,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 46 | 39 | 35 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c02 -->
 - **Création** 2008
 - **Modification** 2018
 - **Fin du fait générateur** 2021
@@ -6297,7 +6297,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 64 | 64 | 68 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c03 -->
 - **Création** 2009
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -6320,7 +6320,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c04 -->
 - **Création** 2011
 - **Modification** 2014
 - **Fin du fait générateur** 2017
@@ -6346,7 +6346,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 19 414 | 19 178 | 9 019 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c01 -->
 - **Création** 2012
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -6369,7 +6369,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 110 | 110 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c02 -->
 - **Création** 2013
 - **Modification** 2018
 - **Fin du fait générateur** 2025
@@ -6396,7 +6396,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 28 | 25 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c03 -->
 - **Création** 1996
 - **Modification** 2007
 - **Fin du fait générateur** 2006
@@ -6422,7 +6422,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 175 | 176 | 183 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c01 -->
 - **Création** 2006
 - **Modification** 2014
 - **Fin du fait générateur** 2020
@@ -6445,7 +6445,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 144 | 146 | 151 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c02 -->
 - **Création** 2011
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -6468,7 +6468,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 1 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c03 -->
 - **Création** 2004
 - **Modification** 2009
 - **Fin du fait générateur** 2009
@@ -6498,7 +6498,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 3 | 16 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c01 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** 2020
@@ -6521,7 +6521,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c02 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** 2021
@@ -6544,7 +6544,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c03 -->
 - **Création** 1953
 - **Modification** 1959
 - **Fin du fait générateur** non borné
@@ -6572,7 +6572,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c01 -->
 - **Création** 1989
 - **Modification** 2016
 - **Fin du fait générateur** 2018
@@ -6595,7 +6595,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 4 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c02 -->
 - **Création** 2006
 - **Modification** 2015
 - **Fin du fait générateur** 2017
@@ -6620,7 +6620,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c03 -->
 - **Création** 1979
 - **Modification** 2002
 - **Fin du fait générateur** 2006
@@ -6645,7 +6645,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c04 -->
 - **Création** 1959
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -6656,7 +6656,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 109 -->
 <!-- entete-page: PLF 2020 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 109 -->
 
-<!-- champs -->
+<!-- champs id=p109-c01 -->
 - **Fiabilité du réalisé** Très bonne
 - **Norme fiscale de référence** Non déductibilité de la provision
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6674,7 +6674,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 |  | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c02 -->
 - **Création** 1977
 - **Modification** 2018
 - **Fin du fait générateur** 2018
@@ -6697,7 +6697,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 7 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c03 -->
 - **Création** 1986
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -6720,7 +6720,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c04 -->
 - **Création** 1974
 - **Modification** 2001
 - **Fin du fait générateur** non borné
@@ -6746,7 +6746,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c01 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -6771,7 +6771,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c02 -->
 - **Création** 1960
 - **Modification** 2018
 - **Fin du fait générateur** 2018
@@ -6794,7 +6794,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c03 -->
 - **Création** 1963
 - **Modification** 1992
 - **Fin du fait générateur** 2017
@@ -6820,7 +6820,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c01 -->
 - **Création** 1997
 - **Modification** 2018
 - **Fin du fait générateur** 2010
@@ -6843,7 +6843,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c02 -->
 - **Création** 2011
 - **Modification** 2011
 - **Fin du fait générateur** non borné
@@ -6868,7 +6868,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c03 -->
 - **Création** 1990
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -6891,7 +6891,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 89 | 90 | 94 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c04 -->
 - **Création** 1988
 - **Modification** 2014
 - **Fin du fait générateur** 2020
@@ -6902,7 +6902,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 112 -->
 <!-- entete-page: 112 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p112-c01 -->
 - **Fiabilité du réalisé** Bonne
 - **Norme fiscale de référence** Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6920,7 +6920,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 13 | 13 | 14 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c02 -->
 - **Création** 2003
 - **Modification** 2016
 - **Fin du fait générateur** 2019
@@ -6943,7 +6943,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c03 -->
 - **Création** 2008
 - **Modification** 2016
 - **Fin du fait générateur** 2023
@@ -6966,7 +6966,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 6 | 6 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c04 -->
 - **Création** 2006
 - **Modification** 2018
 - **Fin du fait générateur** 2020
@@ -6992,7 +6992,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c01 -->
 - **Création** 2014
 - **Modification** 2014
 - **Fin du fait générateur** 2017
@@ -7015,7 +7015,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c02 -->
 - **Création** 2017
 - **Modification** 2018
 - **Fin du fait générateur** 2020
@@ -7038,7 +7038,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c03 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** 2020
@@ -7070,7 +7070,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 125 | 140 | 140 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c01 -->
 - **Création** 1948
 - **Modification** 1983
 - **Fin du fait générateur** non borné
@@ -7093,7 +7093,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 250 | 1 240 | 1 160 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c02 -->
 - **Création** 2003
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -7116,7 +7116,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c03 -->
 - **Création** 1969
 - **Modification** 1999
 - **Fin du fait générateur** non borné
@@ -7131,7 +7131,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 115 -->
 <!-- entete-page: PLF 2020 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 115 -->
 
-<!-- champs -->
+<!-- champs id=p115-c01 -->
 - **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
@@ -7145,7 +7145,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c02 -->
 - **Création** 2001
 - **Modification** 2018
 - **Fin du fait générateur** 2020
@@ -7168,7 +7168,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 8 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c03 -->
 - **Création** 2005
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -7192,7 +7192,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c04 -->
 - **Création** 1998
 - **Modification** 2014
 - **Fin du fait générateur** 2020
@@ -7220,7 +7220,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c01 -->
 - **Création** 1948
 - **Modification** 2002
 - **Fin du fait générateur** non borné
@@ -7243,7 +7243,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 150 | 180 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c02 -->
 - **Création** 1985
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -7266,7 +7266,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c03 -->
 - **Création** 1975
 - **Modification** 1975
 - **Fin du fait générateur** non borné
@@ -7289,7 +7289,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c04 -->
 - **Création** 1985
 - **Modification** 2004
 - **Fin du fait générateur** non borné
@@ -7300,7 +7300,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 117 -->
 <!-- entete-page: PLF 2020 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 117 -->
 
-<!-- champs -->
+<!-- champs id=p117-c01 -->
 - **Fiabilité du réalisé**
 - **Norme fiscale de référence** Absence d'exonération
 - **Méthode de chiffrage**
@@ -7318,7 +7318,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 520 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c02 -->
 - **Création** 2002
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -7341,7 +7341,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c03 -->
 - **Création** 2003
 - **Modification** 2008
 - **Fin du fait générateur** 2008
@@ -7364,7 +7364,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c04 -->
 - **Création** 2006
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -7390,7 +7390,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c01 -->
 - **Création** 1998
 - **Modification** 1998
 - **Fin du fait générateur** non borné
@@ -7413,7 +7413,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 650 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c02 -->
 - **Création** 2005
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -7436,7 +7436,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 97 | 97 | 97 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c03 -->
 - **Création** 2004
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -7461,7 +7461,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c04 -->
 - **Création** 1960
 - **Modification** 1996
 - **Fin du fait générateur** 2001
@@ -7473,7 +7473,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 119 -->
 <!-- entete-page: PLF 2020 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 119 -->
 
-<!-- champs -->
+<!-- champs id=p119-c01 -->
 - **Norme fiscale de référence** Absence d'exonération
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Référence** code général des impôts 1655 bis
@@ -7494,7 +7494,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c02 -->
 - **Création** 2001
 - **Modification** 2018
 - **Fin du fait générateur** 2019
@@ -7519,7 +7519,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c03 -->
 - **Création** 1951
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -7545,7 +7545,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c01 -->
 - **Création** 1968
 - **Modification** 2018
 - **Fin du fait générateur** 2019
@@ -7568,7 +7568,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 67 | 65 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c02 -->
 - **Création** 1985
 - **Modification** 2018
 - **Fin du fait générateur** 2025
@@ -7591,7 +7591,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c03 -->
 - **Création** 1987
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -7614,7 +7614,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c04 -->
 - **Création** 1948
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -7625,7 +7625,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 121 -->
 <!-- entete-page: PLF 2020 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 121 -->
 
-<!-- champs -->
+<!-- champs id=p121-c01 -->
 - **Fiabilité du réalisé**
 - **Norme fiscale de référence** Taux normal de l'impôt sur les sociétés
 - **Méthode de chiffrage**
@@ -7643,7 +7643,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 7 | 7 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c02 -->
 - **Création** 2002
 - **Modification** 2004
 - **Fin du fait générateur** non borné
@@ -7666,7 +7666,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 32 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c03 -->
 - **Création** 2002
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -7689,7 +7689,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 169 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c04 -->
 - **Création** 2003
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -7715,7 +7715,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c01 -->
 - **Création** 2005
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -7738,7 +7738,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 11 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c02 -->
 - **Création** 2006
 - **Modification** 2018
 - **Fin du fait générateur** 2022
@@ -7761,7 +7761,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 90 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c03 -->
 - **Création** 2004
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -7784,7 +7784,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c04 -->
 - **Création** 2006
 - **Modification** 2018
 - **Fin du fait générateur** 2022
@@ -7798,7 +7798,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 123 -->
 <!-- entete-page: PLF 2020 IMPÔT SUR LES SOCIÉTÉS Liste des dépenses fiscales Voies et Moyens II 123 -->
 
-<!-- champs -->
+<!-- champs id=p123-c01 -->
 - **Référence** code général des impôts 220 nonies, 220 R, 223 O-1-r
 - **Mission et programme** Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
@@ -7813,7 +7813,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 19 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c02 -->
 - **Création** 2007
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -7836,7 +7836,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 70 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c03 -->
 - **Création** 2013
 - **Modification** 2018
 - **Fin du fait générateur** 2025
@@ -7859,7 +7859,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 7 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c04 -->
 - **Création** 2007
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -7882,7 +7882,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 387 | 566 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c05 -->
 - **Création** 1991
 - **Modification** 2018
 - **Fin du fait générateur** 2018
@@ -7892,7 +7892,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 124 -->
 <!-- entete-page: 124 Liste des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p124-c01 -->
 - **Bénéficiaires** Non déterminé
 - **Fiabilité du réalisé** Bonne
 - **Norme fiscale de référence** Taux normal de l'impôt sur les sociétés
@@ -7911,7 +7911,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 53 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c02 -->
 - **Création** 2008
 - **Modification** 2018
 - **Fin du fait générateur** 2022
@@ -7934,7 +7934,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c03 -->
 - **Création** 2011
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -7957,7 +7957,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 15 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c04 -->
 - **Création** 2015
 - **Modification** 2018
 - **Fin du fait générateur** 2022
@@ -7983,7 +7983,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c01 -->
 - **Création** 2015
 - **Modification** 2018
 - **Fin du fait générateur** 2021
@@ -8013,7 +8013,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c01 -->
 - **Création** 2014
 - **Modification** 2014
 - **Fin du fait générateur** 2017
@@ -8040,7 +8040,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c02 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -8066,7 +8066,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 33 | 39 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c01 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -8089,7 +8089,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 8 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c02 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -8112,7 +8112,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c03 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -8140,7 +8140,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 77 | 99 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c01 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -8170,7 +8170,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c01 -->
 - **Création** 1936
 - **Modification** 1982
 - **Fin du fait générateur** non borné
@@ -8193,7 +8193,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c02 -->
 - **Création** 1998
 - **Modification** 1999
 - **Fin du fait générateur** non borné
@@ -8218,7 +8218,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 |  |  | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c03 -->
 - **Création** 1968
 - **Modification** 1968
 - **Fin du fait générateur** non borné
@@ -8230,7 +8230,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 130 -->
 <!-- entete-page: 130 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p130-c01 -->
 - **Norme fiscale de référence** Absence d'exonération
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Référence** code général des impôts 1131
@@ -8251,7 +8251,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c02 -->
 - **Création** 1923
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -8274,7 +8274,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 |  | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c03 -->
 - **Création** 1988
 - **Modification** 1994
 - **Fin du fait générateur** non borné
@@ -8297,7 +8297,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c04 -->
 - **Création** 1993
 - **Modification** 2000
 - **Fin du fait générateur** 1996
@@ -8310,7 +8310,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 131 -->
 <!-- entete-page: PLF 2020 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 131 -->
 
-<!-- champs -->
+<!-- champs id=p131-c01 -->
 - **Méthode de chiffrage**
 - **Référence** code général des impôts 793-2-4° à 6°, 793 ter
 - **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l'habitat
@@ -8326,7 +8326,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c02 -->
 - **Création** 1939
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -8349,7 +8349,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c03 -->
 - **Création** 1959
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -8372,7 +8372,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 500 | 500 | 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c04 -->
 - **Création** 1999
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -8398,7 +8398,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c01 -->
 - **Création** 1923
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -8421,7 +8421,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c02 -->
 - **Création** 2002
 - **Modification** 2017
 - **Fin du fait générateur** 2027
@@ -8444,7 +8444,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c03 -->
 - **Création** 1973
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -8467,7 +8467,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c04 -->
 - **Création** 2004
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -8479,7 +8479,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 133 -->
 <!-- entete-page: PLF 2020 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 133 -->
 
-<!-- champs -->
+<!-- champs id=p133-c01 -->
 - **Norme fiscale de référence** Absence d'exonération
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
 - **Référence** code général des impôts 796-I-8°
@@ -8496,7 +8496,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 9 | 9 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c02 -->
 - **Création** 2005
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -8519,7 +8519,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 70 | 90 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c03 -->
 - **Création** 2007
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -8542,7 +8542,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c04 -->
 - **Création** 2009
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -8568,7 +8568,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c01 -->
 - **Création** 2013
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -8591,7 +8591,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c02 -->
 - **Création** 2014
 - **Modification** 2014
 - **Fin du fait générateur** 2016
@@ -8614,7 +8614,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c03 -->
 - **Création** 2014
 - **Modification** 2017
 - **Fin du fait générateur** 2027
@@ -8640,7 +8640,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c01 -->
 - **Création** 2015
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -8663,7 +8663,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c02 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** 2025
@@ -8688,7 +8688,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c03 -->
 - **Création** 1968
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -8711,7 +8711,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c04 -->
 - **Création** 2003
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -8722,7 +8722,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 136 -->
 <!-- entete-page: 136 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p136-c01 -->
 - **Fiabilité du réalisé** Bonne
 - **Norme fiscale de référence** Absence d'abattement
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8742,7 +8742,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c02 -->
 - **Création** 1949
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -8767,7 +8767,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c03 -->
 - **Création** 1992
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -8790,7 +8790,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c04 -->
 - **Création** 2013
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -8816,7 +8816,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c01 -->
 - **Création** 2014
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -8843,7 +8843,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c02 -->
 - **Création** 1963
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -8866,7 +8866,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c03 -->
 - **Création** 1969
 - **Modification** 1996
 - **Fin du fait générateur** non borné
@@ -8881,7 +8881,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 138 -->
 <!-- entete-page: 138 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p138-c01 -->
 - **Mission et programme** Économie/ P305 Stratégie économique et fiscale
 <!-- /champs -->
 
@@ -8897,7 +8897,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c02 -->
 - **Création** 1982
 - **Modification** 1996
 - **Fin du fait générateur** non borné
@@ -8920,7 +8920,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c03 -->
 - **Création** 1983
 - **Modification** 1983
 - **Fin du fait générateur** non borné
@@ -8943,7 +8943,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c04 -->
 - **Création** 1995
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -8969,7 +8969,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c01 -->
 - **Création** 1948
 - **Modification** 2012
 - **Fin du fait générateur** non borné
@@ -8992,7 +8992,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c02 -->
 - **Création** 1998
 - **Modification** 1999
 - **Fin du fait générateur** non borné
@@ -9015,7 +9015,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c03 -->
 - **Création** 2006
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -9038,7 +9038,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c04 -->
 - **Création** 2008
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -9050,7 +9050,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 140 -->
 <!-- entete-page: 140 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p140-c01 -->
 - **Norme fiscale de référence** Absence d'abattement
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Référence** code général des impôts 732 ter
@@ -9069,7 +9069,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c02 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** 2025
@@ -9094,7 +9094,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c03 -->
 - **Création** 1996
 - **Modification** 2011
 - **Fin du fait générateur** non borné
@@ -9117,7 +9117,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 32 | 32 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c04 -->
 - **Création** 2005
 - **Modification** 2018
 - **Fin du fait générateur** 2019
@@ -9129,7 +9129,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 141 -->
 <!-- entete-page: PLF 2020 DROITS D'ENREGISTREMENT ET DE TIMBRE Liste des dépenses fiscales Voies et Moyens II 141 -->
 
-<!-- champs -->
+<!-- champs id=p141-c01 -->
 - **Norme fiscale de référence** Absence d'exonération
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Référence** code général des impôts 1133 bis
@@ -9146,7 +9146,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c02 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** 2027
@@ -9169,7 +9169,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c03 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** 2025
@@ -9196,7 +9196,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c04 -->
 - **Création** 1965
 - **Modification** 2004
 - **Fin du fait générateur** non borné
@@ -9210,7 +9210,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 142 -->
 <!-- entete-page: 142 Liste des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p142-c01 -->
 - **Référence** code général des impôts 809-I-3° et II, 810-III
 - **Mission et programme** Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
@@ -9225,7 +9225,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 16 | 16 | 16 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c02 -->
 - **Création** 1980
 - **Modification** 2004
 - **Fin du fait générateur** non borné
@@ -9251,7 +9251,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 11 | 11 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c03 -->
 - **Création** 1963
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -9274,7 +9274,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c04 -->
 - **Création** 1922
 - **Modification** 2004
 - **Fin du fait générateur** non borné
@@ -9302,7 +9302,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p143-c01 -->
 - **Création** 2005
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -9325,7 +9325,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p143-c02 -->
 - **Création** 2013
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -9355,7 +9355,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c01 -->
 - **Création** 1978
 - **Modification** 1991
 - **Fin du fait générateur** non borné
@@ -9380,7 +9380,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c02 -->
 - **Création** 1961
 - **Modification** 1961
 - **Fin du fait générateur** non borné
@@ -9403,7 +9403,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 180 | 180 | 180 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c03 -->
 - **Création** 1951
 - **Modification** 1969
 - **Fin du fait générateur** non borné
@@ -9415,7 +9415,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 145 -->
 <!-- entete-page: PLF 2020 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 145 -->
 
-<!-- champs -->
+<!-- champs id=p145-c01 -->
 - **Norme fiscale de référence** Taux normal de TVA de 20%
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
 - **Référence** code général des impôts 295-1-5° et 6°
@@ -9432,7 +9432,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 070 | 2 130 | 2 185 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c02 -->
 - **Création** 1966
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -9456,7 +9456,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 100 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c03 -->
 - **Création** 1953
 - **Modification** 2018
 - **Fin du fait générateur** 2018
@@ -9479,7 +9479,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c04 -->
 - **Création** 1948
 - **Modification** 1948
 - **Fin du fait générateur** non borné
@@ -9505,7 +9505,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c01 -->
 - **Création** 1961
 - **Modification** 1961
 - **Fin du fait générateur** non borné
@@ -9528,7 +9528,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c02 -->
 - **Création** 1954
 - **Modification** 1954
 - **Fin du fait générateur** non borné
@@ -9555,7 +9555,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 90 | 90 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c03 -->
 - **Création** 1987
 - **Modification** 1998
 - **Fin du fait générateur** non borné
@@ -9581,7 +9581,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 550 | 490 | 480 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c01 -->
 - **Création** 1991
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -9604,7 +9604,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c02 -->
 - **Création** 2007
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -9629,7 +9629,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c03 -->
 - **Création** 1978
 - **Modification** 1995
 - **Fin du fait générateur** non borné
@@ -9652,7 +9652,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 |  |  |  |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c04 -->
 - **Création** 1976
 - **Modification** 1996
 - **Fin du fait générateur** non borné
@@ -9662,7 +9662,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 148 -->
 <!-- entete-page: 148 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p148-c01 -->
 - **Bénéficiaires** Non déterminé
 - **Fiabilité du réalisé** Ordre de grandeur
 - **Norme fiscale de référence** Taux réduit de TVA de 5,5%
@@ -9681,7 +9681,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c02 -->
 - **Création** 1976
 - **Modification** 1976
 - **Fin du fait générateur** non borné
@@ -9704,7 +9704,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c03 -->
 - **Création** 1934
 - **Modification** 1993
 - **Fin du fait générateur** non borné
@@ -9731,7 +9731,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 24 | 24 | 24 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c04 -->
 - **Création** 1966
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -9744,7 +9744,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 149 -->
 <!-- entete-page: PLF 2020 TAXE SUR LA VALEUR AJOUTÉE Liste des dépenses fiscales Voies et Moyens II 149 -->
 
-<!-- champs -->
+<!-- champs id=p149-c01 -->
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
 - **Référence** code général des impôts 278 bis-4° et 5°
 - **Mission et programme** Agriculture, alimentation, forêt et affaires rurales/ P149 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture
@@ -9760,7 +9760,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 300 | 3 400 | 3 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c02 -->
 - **Création** 1999
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -9784,7 +9784,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 246 | 249 | 250 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c03 -->
 - **Création** 1999
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -9807,7 +9807,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 460 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c04 -->
 - **Création** 2006
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -9820,7 +9820,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 150 -->
 <!-- entete-page: 150 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p150-c01 -->
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
 - **Changement de méthode de chiffrage** x
 - **Référence** code général des impôts 278 sexies-I-4, 5, 8, 11, 11 bis, 12, 13 II
@@ -9837,7 +9837,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 67 | 67 | 67 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c02 -->
 - **Création** 2006
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -9860,7 +9860,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c03 -->
 - **Création** 2004
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -9883,7 +9883,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c04 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -9909,7 +9909,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 220 | 220 | 225 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c01 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -9932,7 +9932,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 340 | 350 | 360 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c02 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -9955,7 +9955,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 820 | 850 | 870 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c03 -->
 - **Création** 1966
 - **Modification** 2012
 - **Fin du fait générateur** non borné
@@ -9979,7 +9979,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 207 | 213 | 219 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c04 -->
 - **Création** 1995
 - **Modification** 2012
 - **Fin du fait générateur** non borné
@@ -9993,7 +9993,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 152 -->
 <!-- entete-page: 152 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p152-c01 -->
 - **Référence** code général des impôts 279-a 3ème alinéa
 - **Mission et programme** Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
@@ -10008,7 +10008,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 909 | 937 | 963 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c02 -->
 - **Création** 1968
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -10031,7 +10031,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 31 | 32 | 33 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c03 -->
 - **Création** 1990
 - **Modification** 2012
 - **Fin du fait générateur** non borné
@@ -10054,7 +10054,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 950 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c04 -->
 - **Création** 1998
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -10081,7 +10081,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 892 | 2 982 | 3 062 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c01 -->
 - **Création** 2009
 - **Modification** 2012
 - **Fin du fait générateur** non borné
@@ -10104,7 +10104,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 45 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c02 -->
 - **Création** 2013
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -10127,7 +10127,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 150 | 1 200 | 1 250 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c03 -->
 - **Création** 2013
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -10151,7 +10151,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 90 | 92 | 94 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c04 -->
 - **Création** 2014
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -10162,7 +10162,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 154 -->
 <!-- entete-page: 154 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p154-c01 -->
 - **Fiabilité du réalisé** Bonne
 - **Norme fiscale de référence** Taux normal de TVA de 20%
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -10180,7 +10180,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 65 | 65 | 65 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c02 -->
 - **Création** 1976
 - **Modification** 1976
 - **Fin du fait générateur** non borné
@@ -10203,7 +10203,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 46 | 47 | 48 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c03 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -10226,7 +10226,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 475 | 486 | 501 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c04 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -10252,7 +10252,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 134 | 138 | 142 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c01 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -10275,7 +10275,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c02 -->
 - **Création** 2018
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -10300,7 +10300,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 78 | 80 | 82 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c03 -->
 - **Création** 1970
 - **Modification** 2011
 - **Fin du fait générateur** non borné
@@ -10324,7 +10324,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 11 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c04 -->
 - **Création** 1970
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -10334,7 +10334,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 156 -->
 <!-- entete-page: 156 Liste des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p156-c01 -->
 - **Bénéficiaires** 1 700 Entreprises
 - **Fiabilité du réalisé** Ordre de grandeur
 - **Norme fiscale de référence** Taux réduit de TVA de 10%
@@ -10354,7 +10354,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 190 | 170 | 170 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c02 -->
 - **Création** 1976
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -10377,7 +10377,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 200 | 210 | 215 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c03 -->
 - **Création** 1967
 - **Modification** 2011
 - **Fin du fait générateur** non borné
@@ -10401,7 +10401,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 30 | 30 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c04 -->
 - **Création** 2009
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -10429,7 +10429,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 14 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c01 -->
 - **Création** 1990
 - **Modification** 2011
 - **Fin du fait générateur** non borné
@@ -10453,7 +10453,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c02 -->
 - **Création** 1992
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -10477,7 +10477,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 175 | 175 | 175 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c03 -->
 - **Création** 1975
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -10509,7 +10509,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 45 | 58 | 58 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c01 -->
 - **Création** 1982
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -10532,7 +10532,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c02 -->
 - **Création** 1992
 - **Modification** 2017
 - **Fin du fait générateur** 2017
@@ -10555,7 +10555,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c03 -->
 - **Création** 2006
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -10568,7 +10568,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 159 -->
 <!-- entete-page: PLF 2020 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Liste des dépenses fiscales Voies et Moyens II 159 -->
 
-<!-- champs -->
+<!-- champs id=p159-c01 -->
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
 - **Référence** code des douanes "Non codifié" 265 ter
 - **Mission et programme** Écologie, développement et mobilité durables/ P205 Affaires maritimes
@@ -10584,7 +10584,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 32 | 32 | 32 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c02 -->
 - **Création** 2007
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -10607,7 +10607,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 45 | 45 | 48 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c03 -->
 - **Création** 2011
 - **Modification** 2011
 - **Fin du fait générateur** non borné
@@ -10630,7 +10630,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c04 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -10656,7 +10656,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 27 | 27 | 27 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c01 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -10681,7 +10681,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 250 | 1 250 | 1 000 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c02 -->
 - **Création** 1970
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -10704,7 +10704,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 75 | 75 | 75 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c03 -->
 - **Création** 1993
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -10730,7 +10730,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c01 -->
 - **Création** 2007
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -10753,7 +10753,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 903 | 903 | 903 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c02 -->
 - **Création** 2013
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -10776,7 +10776,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 49 | 49 | 49 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c03 -->
 - **Création** 2014
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -10799,7 +10799,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 90 | 90 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c04 -->
 - **Création** 2015
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -10809,7 +10809,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 162 -->
 <!-- entete-page: 162 Liste des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p162-c01 -->
 - **Bénéficiaires** Non déterminé
 - **Fiabilité du réalisé** Ordre de grandeur
 - **Norme fiscale de référence** Absence de tarif réduit
@@ -10828,7 +10828,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p162-c02 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -10851,7 +10851,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p162-c03 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -10874,7 +10874,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p162-c04 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -10900,7 +10900,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c01 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -10923,7 +10923,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c02 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -10948,7 +10948,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c03 -->
 - **Création** 2000
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -10973,7 +10973,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 534 | 1 534 | 1 534 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c04 -->
 - **Création** 2001
 - **Modification** 2001
 - **Fin du fait générateur** non borné
@@ -10984,7 +10984,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 164 -->
 <!-- entete-page: 164 Liste des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p164-c01 -->
 - **Fiabilité du réalisé** Très bonne
 - **Norme fiscale de référence** Application de la taxe intérieure de consommation sur les produits pétroliers applicable en France Métropolitaine et absence de la taxe spéciale sur la consommation prévue à l’article 266 quater du code des douanes
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
@@ -11002,7 +11002,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 143 | 1 553 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c02 -->
 - **Création** 1999
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -11025,7 +11025,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 168 | 219 | 219 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c03 -->
 - **Création** 2001
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -11048,7 +11048,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 984 | 1 057 | 1 057 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c04 -->
 - **Création** 2004
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -11078,7 +11078,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 210 | 210 | 210 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c01 -->
 - **Création** 2015
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -11101,7 +11101,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c02 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -11124,7 +11124,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 198 | 198 | 198 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c03 -->
 - **Création** 2015
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -11150,7 +11150,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c01 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -11173,7 +11173,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 75 | 75 | 75 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c02 -->
 - **Création** 2015
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -11196,7 +11196,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 035 | 1 035 | 1 035 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c03 -->
 - **Création** 2015
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -11228,7 +11228,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c01 -->
 - **Création** 1981
 - **Modification** 2018
 - **Fin du fait générateur** 2020
@@ -11253,7 +11253,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c02 -->
 - **Création** 2009
 - **Modification** 2018
 - **Fin du fait générateur** 2020
@@ -11278,7 +11278,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c03 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -11288,7 +11288,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 168 -->
 <!-- entete-page: 168 Liste des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p168-c01 -->
 - **Bénéficiaires** Non déterminé
 - **Fiabilité du réalisé**
 - **Norme fiscale de référence** Prise en compte des dotations aux amortissements afférents aux matériels et équipements acquis pour les besoins des infrastructures et des réseaux de communications électroniques dans l'assiette de la taxe
@@ -11309,7 +11309,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 604 | 545 | 549 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c02 -->
 - **Création** 2004
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -11332,7 +11332,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 15 | 12 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c03 -->
 - **Création** 2004
 - **Modification** 2012
 - **Fin du fait générateur** non borné
@@ -11355,7 +11355,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c04 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -11369,7 +11369,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 169 -->
 <!-- entete-page: PLF 2020 AUTRES DROITS Liste des dépenses fiscales Voies et Moyens II 169 -->
 
-<!-- champs -->
+<!-- champs id=p169-c01 -->
 - **Référence** code général des impôts 1691 ter
 - **Mission et programme** Justice/ P101 Accès au droit et à la justice
 <!-- /champs -->
@@ -11386,7 +11386,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c02 -->
 - **Création** 2008
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -11413,7 +11413,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c03 -->
 - **Création** 1999
 - **Modification** 1999
 - **Fin du fait générateur** non borné
@@ -11441,7 +11441,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c01 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -11473,7 +11473,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c01 -->
 - **Création** 2009
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -11496,7 +11496,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c02 -->
 - **Création** 2009
 - **Modification** 2010
 - **Fin du fait générateur** 2006
@@ -11519,7 +11519,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c03 -->
 - **Création** 2009
 - **Modification** 2010
 - **Fin du fait générateur** 2006
@@ -11534,7 +11534,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 172 -->
 <!-- entete-page: 172 Liste des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2020 -->
 
-<!-- champs -->
+<!-- champs id=p172-c01 -->
 - **Mission et programme** Cohésion des territoires/ P147 Politique de la ville
 <!-- /champs -->
 
@@ -11548,7 +11548,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p172-c02 -->
 - **Création** 2009
 - **Modification** 2011
 - **Fin du fait générateur** 2014
@@ -11571,7 +11571,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 22 | 23 | 23 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p172-c03 -->
 - **Création** 2009
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -11594,7 +11594,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p172-c04 -->
 - **Création** 2014
 - **Modification** 2018
 - **Fin du fait générateur** 2022
@@ -11620,7 +11620,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | 4 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c01 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -11643,7 +11643,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - |  | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c02 -->
 - **Création** 2017
 - **Modification** 2018
 - **Fin du fait générateur** 2020
@@ -11666,7 +11666,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c03 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** 2020
@@ -11696,7 +11696,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 26 | 28 | 28 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p174-c01 -->
 - **Création** 1965
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -11719,7 +11719,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 16 | 18 | 18 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p174-c02 -->
 - **Création** 1936
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -11742,7 +11742,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 67 | 68 | 68 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p174-c03 -->
 - **Création** 2000
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -11765,7 +11765,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 |  |  |  |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p174-c04 -->
 - **Création** 2003
 - **Modification** 2016
 - **Fin du fait générateur** 2021
@@ -11777,7 +11777,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 175 -->
 <!-- entete-page: PLF 2020 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 175 -->
 
-<!-- champs -->
+<!-- champs id=p175-c01 -->
 - **Norme fiscale de référence** Absent du barème de impôts locaux
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Référence** code général des impôts 1388 ter
@@ -11794,7 +11794,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 |  |  | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p175-c02 -->
 - **Création** 2006
 - **Modification** 2011
 - **Fin du fait générateur** 2014
@@ -11817,7 +11817,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p175-c03 -->
 - **Création** 2009
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -11840,7 +11840,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p175-c04 -->
 - **Création** 2014
 - **Modification** 2018
 - **Fin du fait générateur** 2022
@@ -11866,7 +11866,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p176-c01 -->
 - **Création** 2017
 - **Modification** 2018
 - **Fin du fait générateur** 2020
@@ -11889,7 +11889,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p176-c02 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** 2020
@@ -11914,7 +11914,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 38 | 39 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p176-c03 -->
 - **Création** 2000
 - **Modification** 2001
 - **Fin du fait générateur** non borné
@@ -11937,7 +11937,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 90 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p176-c04 -->
 - **Création** 2001
 - **Modification** 2010
 - **Fin du fait générateur** non borné
@@ -11950,7 +11950,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 177 -->
 <!-- entete-page: PLF 2020 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 177 -->
 
-<!-- champs -->
+<!-- champs id=p177-c01 -->
 - **Méthode de chiffrage** Simulation
 - **Référence** code général des impôts 1391 C
 - **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
@@ -11966,7 +11966,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p177-c02 -->
 - **Création** 2003
 - **Modification** 2010
 - **Fin du fait générateur** non borné
@@ -11989,7 +11989,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 92 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p177-c03 -->
 - **Création** 2005
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -12016,7 +12016,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 108 | 107 | 107 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p177-c04 -->
 - **Création** 2005
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -12042,7 +12042,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p178-c01 -->
 - **Création** 1941
 - **Modification** 2001
 - **Fin du fait générateur** non borné
@@ -12065,7 +12065,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p178-c02 -->
 - **Création** 1994
 - **Modification** 1994
 - **Fin du fait générateur** non borné
@@ -12088,7 +12088,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 |  |  | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p178-c03 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -12111,7 +12111,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p178-c04 -->
 - **Création** 2005
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -12124,7 +12124,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 179 -->
 <!-- entete-page: PLF 2020 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 179 -->
 
-<!-- champs -->
+<!-- champs id=p179-c01 -->
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Référence** code général des impôts 1395 E
 - **Mission et programme** Écologie, développement et mobilité durables/ P113 Paysages, eau et biodiversité
@@ -12140,7 +12140,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 |  |  |  |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p179-c02 -->
 - **Création** 2006
 - **Modification** 2016
 - **Fin du fait générateur** 2016
@@ -12163,7 +12163,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 8 | 9 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p179-c03 -->
 - **Création** 2009
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -12188,7 +12188,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 95 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p179-c04 -->
 - **Création** 1807
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -12214,7 +12214,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p180-c01 -->
 - **Création** 1995
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -12237,7 +12237,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p180-c02 -->
 - **Création** 1991
 - **Modification** 2001
 - **Fin du fait générateur** non borné
@@ -12264,7 +12264,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 729 | 1 838 | 1 799 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p180-c03 -->
 - **Création** 1967
 - **Modification** 2019
 - **Fin du fait générateur** 2021
@@ -12292,7 +12292,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 71 | 75 | 78 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p181-c01 -->
 - **Création** 1998
 - **Modification** 2020
 - **Fin du fait générateur** non borné
@@ -12315,7 +12315,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 38 | 40 | 41 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p181-c02 -->
 - **Création** 2009
 - **Modification** 2020
 - **Fin du fait générateur** 2021
@@ -12338,7 +12338,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p181-c03 -->
 - **Création** 2016
 - **Modification** 2020
 - **Fin du fait générateur** 2023
@@ -12368,7 +12368,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 15 | 17 | 17 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p182-c01 -->
 - **Création** 2009
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -12391,7 +12391,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p182-c02 -->
 - **Création** 2014
 - **Modification** 2018
 - **Fin du fait générateur** 2022
@@ -12414,7 +12414,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p182-c03 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** 2020
@@ -12437,7 +12437,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p182-c04 -->
 - **Création** 2009
 - **Modification** 2017
 - **Fin du fait générateur** 2020
@@ -12448,7 +12448,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 183 -->
 <!-- entete-page: PLF 2020 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 183 -->
 
-<!-- champs -->
+<!-- champs id=p183-c01 -->
 - **Fiabilité du réalisé** Très bonne
 - **Norme fiscale de référence** Absence d'exonération
 - **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -12466,7 +12466,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p183-c02 -->
 - **Création** 2009
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -12489,7 +12489,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p183-c03 -->
 - **Création** 2009
 - **Modification** 2010
 - **Fin du fait générateur** 2006
@@ -12512,7 +12512,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p183-c04 -->
 - **Création** 2009
 - **Modification** 2010
 - **Fin du fait générateur** 2006
@@ -12538,7 +12538,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p184-c01 -->
 - **Création** 2009
 - **Modification** 2011
 - **Fin du fait générateur** 2014
@@ -12561,7 +12561,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p184-c02 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -12584,7 +12584,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p184-c03 -->
 - **Création** 2017
 - **Modification** 2018
 - **Fin du fait générateur** 2020
@@ -12607,7 +12607,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 152 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p184-c04 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -12619,7 +12619,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- p. 185 -->
 <!-- entete-page: PLF 2020 IMPÔTS LOCAUX Liste des dépenses fiscales Voies et Moyens II 185 -->
 
-<!-- champs -->
+<!-- champs id=p185-c01 -->
 - **Norme fiscale de référence** Absence d'exonération
 - **Méthode de chiffrage** Simulation
 - **Référence** code général des impôts 1647 D
@@ -12638,7 +12638,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 |  |  | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p185-c02 -->
 - **Création** 2009
 - **Modification** 2015
 - **Fin du fait générateur** 2019

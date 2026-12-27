@@ -30,3 +30,15 @@ valeurs:
     nom: Point
   indice:
     nom: Indice
+  entreprise:
+    nom: Entreprise
+  menage:
+    nom: Ménage
+  entreprise-et-menage:
+    nom: Entreprise et ménage
+  local:
+    nom: Local
+  parcelle:
+    nom: Parcelle
+  vehicule:
+    nom: Véhicule

@@ -32,6 +32,43 @@ COMPARATEURS = (
 )
 
 
+NUM_POINTS_DEBUT = re.compile(r"^[−–\-+]?\d{1,3}(?:\.\d{3}){2,}(?=\s|$)")
+NUM_POINT_DEBUT = re.compile(r"^[−–\-+]?\d{1,3}\.\d{3}(?=\s|$)")
+NUM_FR_DEBUT = re.compile(
+    r"^[−–\-+]? ?\d{1,3}(?:[\s\u00a0\u202f]\d{3})*(?:,\d+)?(?=\s|$)|^[−–\-+]? ?\d+(?:,\d+)?(?=\s|$)"
+)
+NUM_DOT_DEBUT = re.compile(r"^[−–\-+]? ?\d+\.\d+(?=\s|$)")
+
+
+def extraire_valeur_debut(texte, points=False):
+    """`(nombre, comparateur, morceau_nombre)` lus en tête d'un champ texte (« 17 079 Entreprises »,
+    « 1,27 Millions », « 6.500 »), ou `(None, None, None)`."""
+    c = (texte or "").strip()
+    comp = None
+    for motif, nom in COMPARATEURS:
+        m = motif.match(c)
+        if m:
+            comp = nom
+            c = c[m.end():].strip()
+            break
+    if c.startswith((r"\+", r"\-")):
+        c = c[1:]
+    if m := NUM_POINTS_DEBUT.match(c):
+        raw = m.group(0)
+        s = raw.replace(".", "")
+    elif points and (m := NUM_POINT_DEBUT.match(c)):
+        raw = m.group(0)
+        s = raw.replace(".", "")
+    elif m := NUM_DOT_DEBUT.match(c):
+        raw = s = m.group(0)
+    elif m := NUM_FR_DEBUT.match(c):
+        raw = s = m.group(0)
+    else:
+        return None, None, None
+    s = s.replace("−", "-").replace("–", "-")
+    return float(re.sub(r"[\s\u00a0\u202f]", "", s).replace(",", ".")), comp, raw
+
+
 def extraire_valeur(cellule, points=False):
     """`(nombre, comparateur)` lus dans une cellule (« >1 », « 19.7 », « \\+4% », « 1 (provisoire) »), ou `(None, None)`."""
     c = (cellule or "").strip()
@@ -81,9 +118,11 @@ def _rangee_erratum(t, k, libelle):
 def appliquer_errata(meta, blocs):
     """Applique les `errata` de l'en-tête aux blocs lus par `format.lire`."""
     tables = {b["tableau"]["id"]: b["tableau"] for b in blocs if b["type"] == "tableau"}
+    champs_blocs = {b["id"]: b["champs"] for b in blocs if b["type"] == "champs"}
     for er in meta.get("errata") or ():
         imp, cor = str(er["imprime"]), str(er["correct"])
         t = tables.get(er.get("tableau"))
+        ch = champs_blocs.get(er.get("tableau"))
         if t is not None and er.get("cellule"):
             libelle, chemin = er["cellule"]
             js = [j for j, c in enumerate(t["chemins"]) if " › ".join(c) == chemin]
@@ -101,10 +140,24 @@ def appliquer_errata(meta, blocs):
                 for j, x in enumerate(ligne):
                     if x.strip() == imp:
                         ligne[j] = cor
+        elif ch is not None:
+            for item in ch:
+                if imp in item["libelle"]:
+                    item["libelle"] = item["libelle"].replace(imp, cor)
+                if imp in item["valeur"]:
+                    item["valeur"] = item["valeur"].replace(imp, cor)
         else:
             for b in blocs:
-                if b.get("page") == er.get("page") and imp in (b.get("texte") or ""):
+                if b.get("page") != er.get("page"):
+                    continue
+                if imp in (b.get("texte") or ""):
                     b["texte"] = b["texte"].replace(imp, cor)
+                if b["type"] == "champs":
+                    for item in b["champs"]:
+                        if imp in item["libelle"]:
+                            item["libelle"] = item["libelle"].replace(imp, cor)
+                        if imp in item["valeur"]:
+                            item["valeur"] = item["valeur"].replace(imp, cor)
 
 
 def _lire_tags(tags_s, n, erreurs, obligatoire=True):
@@ -430,30 +483,50 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
         return [], [f"Markdown illisible : {e}"]
     appliquer_errata(meta, blocs)
     tables = {b["tableau"]["id"]: b["tableau"] for b in blocs if b["type"] == "tableau"}
+    champs_blocs = {b["id"]: b["champs"] for b in blocs if b["type"] == "champs"}
 
     out = []
     for p in bruts:
         n = p["ligne"]
-        t = tables.get(p["tableau"])
-        if t is None:
-            erreurs.append(f"ligne {n} : tableau {p['tableau']} introuvable dans le Markdown")
-            continue
         r, c = p["rangee"], p["colonne"]
-        if r >= len(t["lignes"]) or c >= len(t["lignes"][r]):
-            erreurs.append(f"ligne {n} : cellule hors limites ({p['tableau']} r{r} c{c})")
-            continue
-        brut = t["lignes"][r][c]
-        val_md, comp_md = extraire_valeur(brut)
-        if val_md is None or round(val_md * p["facteur"], 6) != round(p["valeur"], 6):
-            alt, alt_comp = extraire_valeur(brut, points=True)
-            if alt is not None and round(alt * p["facteur"], 6) == round(p["valeur"], 6):
-                val_md, comp_md = alt, alt_comp
-            else:
-                erreurs.append(
-                    f"ligne {n} : désaccord avec le Markdown ({p['tableau']} r{r} c{c}) : "
-                    f"{brut!r} × {p['facteur']:g} != {p['valeur']:g}"
-                )
+        t = tables.get(p["tableau"])
+        ch = champs_blocs.get(p["tableau"])
+        if t is not None:
+            if r >= len(t["lignes"]) or c >= len(t["lignes"][r]):
+                erreurs.append(f"ligne {n} : cellule hors limites ({p['tableau']} r{r} c{c})")
                 continue
+            brut = t["lignes"][r][c]
+            brut_tol = brut
+            val_md, comp_md = extraire_valeur(brut)
+            if val_md is None or round(val_md * p["facteur"], 6) != round(p["valeur"], 6):
+                alt, alt_comp = extraire_valeur(brut, points=True)
+                if alt is not None and round(alt * p["facteur"], 6) == round(p["valeur"], 6):
+                    val_md, comp_md = alt, alt_comp
+                else:
+                    erreurs.append(
+                        f"ligne {n} : désaccord avec le Markdown ({p['tableau']} r{r} c{c}) : "
+                        f"{brut!r} × {p['facteur']:g} != {p['valeur']:g}"
+                    )
+                    continue
+        elif ch is not None:
+            if c != 0 or r >= len(ch):
+                erreurs.append(f"ligne {n} : champ hors limites ({p['tableau']} r{r} c{c})")
+                continue
+            brut = ch[r]["valeur"]
+            val_md, comp_md, brut_tol = extraire_valeur_debut(brut)
+            if val_md is None or round(val_md * p["facteur"], 6) != round(p["valeur"], 6):
+                alt, alt_comp, alt_raw = extraire_valeur_debut(brut, points=True)
+                if alt is not None and round(alt * p["facteur"], 6) == round(p["valeur"], 6):
+                    val_md, comp_md, brut_tol = alt, alt_comp, alt_raw
+                else:
+                    erreurs.append(
+                        f"ligne {n} : désaccord avec le Markdown ({p['tableau']} r{r} c{c}) : "
+                        f"{brut!r} × {p['facteur']:g} != {p['valeur']:g}"
+                    )
+                    continue
+        else:
+            erreurs.append(f"ligne {n} : bloc {p['tableau']} introuvable dans le Markdown")
+            continue
 
         tags = dict(p["tags"])
         if "ligne-recette" in tags:
@@ -486,7 +559,7 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
                 "sens": sens,
                 "rattachement": ratt,
                 "valeur": round(p["valeur"], 6),
-                "tolerance": tolerance(brut, p["facteur"]),
+                "tolerance": tolerance(brut_tol, p["facteur"]),
                 "doc": doc_id,
                 "tableau": p["tableau"],
                 "rangee": r,
