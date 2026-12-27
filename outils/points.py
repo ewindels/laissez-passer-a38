@@ -16,7 +16,7 @@ from outils import vocabulaires
 
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 ENTETE = "tableau\trangee\tcolonne\tvaleur\tfacteur\ttags"
-CLES_ENTIERES = {"exercice", "edition"}
+CLES_ENTIERES = {"exercice", "edition", "maquette"}
 CLE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 # Le signe peut être suivi d'une espace (« - 0,1 ») : l'imprimé l'espace souvent, l'atelier le lit déjà ainsi.
 NUM_FR = re.compile(r"^[−–\-+]? ?\d{1,3}(?:[\s\u00a0\u202f]\d{3})*(?:,\d+)?$|^[−–\-+]? ?\d+(?:,\d+)?$")
@@ -554,6 +554,9 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
                 f"ligne {n} : etape et edition/publication ensemble (un acte ou une estimation, pas les deux)"
             )
             continue
+        if "maquette" in tags and ("etape" not in tags or tags["maquette"] == tags.get("exercice")):
+            erreurs.append(f"ligne {n} : une maquette va avec une etape, et n'est pas celle de l'exercice")
+
         if ("edition" in tags) != ("publication" in tags):
             erreurs.append(f"ligne {n} : edition et publication vont toujours ensemble")
             continue

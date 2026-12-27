@@ -72,7 +72,7 @@ Les tags d'un point sont l'union stricte de ses quatre portées (tableau, colonn
 - `valeur` est un nombre fini. `facteur`, s'il est renseigné, est un nombre strictement positif différent de `1`.
 - Dans `tags`, chaque clé respecte la forme d'un identifiant (`[a-z0-9]+(-[a-z0-9]+)*`), n'apparaît qu'une fois,
   et les paires `clé:valeur` sont triées par ordre alphabétique de clé.
-- Les clés entières (`exercice`, `edition`) s'écrivent en chiffres (`exercice:2026`).
+- Les clés entières (`exercice`, `edition`, `maquette`) s'écrivent en chiffres (`exercice:2026`).
 - Après union des portées, chaque point porte au moins un tag.
 
 ### Exemple
@@ -104,7 +104,8 @@ Pour chaque fichier de `points/` :
    comparateur imprimé.
 4. **Acte ou estimation :** une fois les tags déduits, un point n'a pas à la fois `etape` et `edition` (ou
    `publication`), `edition` et `publication` vont toujours ensemble, et une prévision ou un objectif sans `etape`
-   a une `edition` et une `publication` (`referentiels/vocabulaires/README.md`).
+   a une `edition` et une `publication` (`referentiels/vocabulaires/README.md`). Une `maquette` va toujours avec
+   une `etape`, et n'est jamais l'année de l'`exercice`.
 
 Les anomalies de fond (`hors-vocabulaire`, `cellules-indiscernables`, `contradiction`, `somme-des-actions`)
 continuent d'être suivies dans `etat/`.
@@ -116,7 +117,7 @@ provoque efface le signal et laisse le problème.
 
 **Ne sont jamais des raisons d'écarter ou de retirer un point :**
 
-- il en contredit un autre (un PAP qui redonne la loi de finances de l'année d'avant avec d'autres programmes) ;
+- il en contredit un autre (deux documents qui donnent autrement la même loi de finances) ;
 - il répète une valeur déjà taggée, ou la donne en moins précis ;
 - la somme de son tableau est fausse ;
 - un de ses tags n'est pas au vocabulaire, ou ses tags ne le distinguent pas d'un autre point ;

@@ -1,0 +1,13 @@
+cle: maquette
+sens: l'année de la maquette budgétaire dans laquelle un crédit est présenté, quand ce n'est pas celle de son exercice
+absent: crédit présenté dans la maquette de son propre exercice, ou valeur qui n'est pas un crédit de mission ou de programme
+# La maquette budgétaire est le découpage du budget de l'État en missions, programmes et actions. Le terme est celui
+# de l'administration. Elle change d'une année à l'autre : un programme en absorbe un autre, une action change de
+# numéro. Pour permettre la comparaison, un PAP ou un RAP redonne l'année d'avant, en général dans sa propre maquette.
+# La LFI 2008 du programme 203 a ainsi une valeur dans le RAP 2008, et une autre dans le PAP 2009, où le programme a
+# grossi : `etape:lfi exercice:2008`, puis `etape:lfi exercice:2008 maquette:2009`. Les deux sont justes. Un même
+# numéro d'action peut aussi désigner deux actions différentes d'une maquette à l'autre (p102-01 en 2023 et 2024).
+# Le tag vient de l'année du document, pas de l'écart : il est là même quand les deux valeurs sont égales, et ne dit
+# pas pourquoi elles diffèrent. `etat/maquettes.md` liste les écarts.
+ouvert: true
+forme: \d{4}
