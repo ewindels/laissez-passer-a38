@@ -1,0 +1,383 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p013-t249	*	*			budget:budget-general mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
+p013-t249	*	1			etape:lfi exercice:2019 grandeur:ae
+p013-t249	*	2			etape:plf exercice:2020 grandeur:ae
+p013-t249	*	4			etape:lfi exercice:2019 grandeur:cp
+p013-t249	*	5			etape:plf exercice:2020 grandeur:cp
+p013-t249	0	*			programme:p793
+p013-t249	1	*			action:p793-03 programme:p793
+p013-t249	2	*			action:p793-04 programme:p793
+p013-t249	3	*			action:p793-05 programme:p793
+p013-t249	4	*			action:p793-06 programme:p793
+p013-t249	5	*			action:p793-07 programme:p793
+p013-t249	6	*			action:p793-08 programme:p793
+p013-t249	7	*			action:p793-09 programme:p793
+p013-t249	8	*			action:p793-10 programme:p793
+p013-t249	9	*			programme:p794
+p013-t249	10	*			action:p794-02 programme:p794
+p013-t249	11	*			action:p794-03 programme:p794
+p013-t249	12	*			action:p794-04 programme:p794
+p013-t249	13	*			action:p794-05 programme:p794
+p013-t249	14	*			action:p794-06 programme:p794
+p013-t249	0	1	355200000		
+p013-t249	0	2	355200000		
+p013-t249	0	4	355200000		
+p013-t249	0	5	355200000		
+p013-t249	1	1	164200000		
+p013-t249	1	2	164200000		
+p013-t249	1	4	164200000		
+p013-t249	1	5	164200000		
+p013-t249	2	1	41600000		
+p013-t249	2	2	41600000		
+p013-t249	2	4	41600000		
+p013-t249	2	5	41600000		
+p013-t249	3	1	42500000		
+p013-t249	3	2	42500000		
+p013-t249	3	4	42500000		
+p013-t249	3	5	42500000		
+p013-t249	4	1	48700000		
+p013-t249	4	2	48700000		
+p013-t249	4	4	48700000		
+p013-t249	4	5	48700000		
+p013-t249	5	1	52500000		
+p013-t249	5	2	52500000		
+p013-t249	5	4	52500000		
+p013-t249	5	5	52500000		
+p013-t249	6	1	200000		
+p013-t249	6	2	200000		
+p013-t249	6	4	200000		
+p013-t249	6	5	200000		
+p013-t249	7	1	500000		
+p013-t249	7	2	500000		
+p013-t249	7	4	500000		
+p013-t249	7	5	500000		
+p013-t249	8	1	5000000		
+p013-t249	8	2	5000000		
+p013-t249	8	4	5000000		
+p013-t249	8	5	5000000		
+p013-t249	9	1	4800000		
+p013-t249	9	2	4800000		
+p013-t249	9	4	4800000		
+p013-t249	9	5	4800000		
+p013-t249	10	1	1000000		
+p013-t249	10	2	1000000		
+p013-t249	10	4	1000000		
+p013-t249	10	5	1000000		
+p013-t249	11	1	3000000		
+p013-t249	11	2	3000000		
+p013-t249	11	4	3000000		
+p013-t249	11	5	3000000		
+p013-t249	12	1	800000		
+p013-t249	12	2	800000		
+p013-t249	12	4	800000		
+p013-t249	12	5	800000		
+p013-t249	13	1	0		
+p013-t249	13	2	0		
+p013-t249	13	4	0		
+p013-t249	13	5	0		
+p013-t249	14	1	0		
+p013-t249	14	2	0		
+p013-t249	14	4	0		
+p013-t249	14	5	0		
+p013-t249	15	1	360000000		
+p013-t249	15	2	360000000		
+p013-t249	15	4	360000000		
+p013-t249	15	5	360000000		
+p015-t249	*	*			budget:budget-general mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
+p015-t249	5	1	360000000		etape:lfi exercice:2019 grandeur:ae
+p015-t249	5	2	360000000		etape:plf exercice:2020 grandeur:ae
+p015-t249	5	4	360000000		etape:lfi exercice:2019 grandeur:cp
+p015-t249	5	5	360000000		etape:plf exercice:2020 grandeur:cp
+p021-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p021-t262	*	1			titre:t3
+p021-t262	*	2			titre:t6
+p021-t262	0	*			action:p793-03
+p021-t262	1	*			action:p793-04
+p021-t262	2	*			action:p793-05
+p021-t262	3	*			action:p793-06
+p021-t262	4	*			action:p793-07
+p021-t262	5	*			action:p793-08
+p021-t262	6	*			action:p793-09
+p021-t262	7	*			action:p793-10
+p021-t262	0	1	0		
+p021-t262	0	2	164200000		
+p021-t262	0	3	164200000		
+p021-t262	1	1	0		
+p021-t262	1	2	41600000		
+p021-t262	1	3	41600000		
+p021-t262	2	1	0		
+p021-t262	2	2	42500000		
+p021-t262	2	3	42500000		
+p021-t262	3	1	0		
+p021-t262	3	2	48700000		
+p021-t262	3	3	48700000		
+p021-t262	4	1	0		
+p021-t262	4	2	52500000		
+p021-t262	4	3	52500000		
+p021-t262	5	1	200000		
+p021-t262	5	2	0		
+p021-t262	5	3	200000		
+p021-t262	6	1	0		
+p021-t262	6	2	500000		
+p021-t262	6	3	500000		
+p021-t262	7	1	0		
+p021-t262	7	2	5000000		
+p021-t262	7	3	5000000		
+p021-t262	8	1	200000		
+p021-t262	8	2	355000000		
+p021-t262	8	3	355200000		
+p021-t494	*	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p021-t494	*	1			titre:t3
+p021-t494	*	2			titre:t6
+p021-t494	0	*			action:p793-03
+p021-t494	1	*			action:p793-04
+p021-t494	2	*			action:p793-05
+p021-t494	3	*			action:p793-06
+p021-t494	4	*			action:p793-07
+p021-t494	5	*			action:p793-08
+p021-t494	6	*			action:p793-09
+p021-t494	7	*			action:p793-10
+p021-t494	0	1	0		
+p021-t494	0	2	164200000		
+p021-t494	0	3	164200000		
+p021-t494	1	1	0		
+p021-t494	1	2	41600000		
+p021-t494	1	3	41600000		
+p021-t494	2	1	0		
+p021-t494	2	2	42500000		
+p021-t494	2	3	42500000		
+p021-t494	3	1	0		
+p021-t494	3	2	48700000		
+p021-t494	3	3	48700000		
+p021-t494	4	1	0		
+p021-t494	4	2	52500000		
+p021-t494	4	3	52500000		
+p021-t494	5	1	200000		
+p021-t494	5	2	0		
+p021-t494	5	3	200000		
+p021-t494	6	1	0		
+p021-t494	6	2	500000		
+p021-t494	6	3	500000		
+p021-t494	7	1	0		
+p021-t494	7	2	5000000		
+p021-t494	7	3	5000000		
+p021-t494	8	1	200000		
+p021-t494	8	2	355000000		
+p021-t494	8	3	355200000		
+p022-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p022-t263	*	1			titre:t3
+p022-t263	*	2			titre:t6
+p022-t263	0	*			action:p793-03
+p022-t263	1	*			action:p793-04
+p022-t263	2	*			action:p793-05
+p022-t263	3	*			action:p793-06
+p022-t263	4	*			action:p793-07
+p022-t263	5	*			action:p793-08
+p022-t263	6	*			action:p793-09
+p022-t263	7	*			action:p793-10
+p022-t263	0	1	0		
+p022-t263	0	2	164200000		
+p022-t263	0	3	164200000		
+p022-t263	1	1	0		
+p022-t263	1	2	41600000		
+p022-t263	1	3	41600000		
+p022-t263	2	1	0		
+p022-t263	2	2	42500000		
+p022-t263	2	3	42500000		
+p022-t263	3	1	0		
+p022-t263	3	2	48700000		
+p022-t263	3	3	48700000		
+p022-t263	4	1	0		
+p022-t263	4	2	52500000		
+p022-t263	4	3	52500000		
+p022-t263	5	1	200000		
+p022-t263	5	2	0		
+p022-t263	5	3	200000		
+p022-t263	6	1	0		
+p022-t263	6	2	500000		
+p022-t263	6	3	500000		
+p022-t263	7	1	0		
+p022-t263	7	2	5000000		
+p022-t263	7	3	5000000		
+p022-t263	8	1	200000		
+p022-t263	8	2	355000000		
+p022-t263	8	3	355200000		
+p022-t495	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p022-t495	*	1			titre:t3
+p022-t495	*	2			titre:t6
+p022-t495	0	*			action:p793-03
+p022-t495	1	*			action:p793-04
+p022-t495	2	*			action:p793-05
+p022-t495	3	*			action:p793-06
+p022-t495	4	*			action:p793-07
+p022-t495	5	*			action:p793-08
+p022-t495	6	*			action:p793-09
+p022-t495	7	*			action:p793-10
+p022-t495	0	1	0		
+p022-t495	0	2	164200000		
+p022-t495	0	3	164200000		
+p022-t495	1	1	0		
+p022-t495	1	2	41600000		
+p022-t495	1	3	41600000		
+p022-t495	2	1	0		
+p022-t495	2	2	42500000		
+p022-t495	2	3	42500000		
+p022-t495	3	1	0		
+p022-t495	3	2	48700000		
+p022-t495	3	3	48700000		
+p022-t495	4	1	0		
+p022-t495	4	2	52500000		
+p022-t495	4	3	52500000		
+p022-t495	5	1	200000		
+p022-t495	5	2	0		
+p022-t495	5	3	200000		
+p022-t495	6	1	0		
+p022-t495	6	2	500000		
+p022-t495	6	3	500000		
+p022-t495	7	1	0		
+p022-t495	7	2	5000000		
+p022-t495	7	3	5000000		
+p022-t495	8	1	200000		
+p022-t495	8	2	355000000		
+p022-t495	8	3	355200000		
+p024-t232	*	*			budget:budget-general etape:plf exercice:2020 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p024-t232	*	1			grandeur:ae titre:t2
+p024-t232	*	2			grandeur:ae titre:hors-t2
+p024-t232	*	3			grandeur:ae
+p024-t232	*	4			grandeur:cp titre:t2
+p024-t232	*	5			grandeur:cp titre:hors-t2
+p024-t232	*	6			grandeur:cp
+p024-t232	0	*			action:p793-03
+p024-t232	1	*			action:p793-04
+p024-t232	2	*			action:p793-05
+p024-t232	3	*			action:p793-06
+p024-t232	4	*			action:p793-07
+p024-t232	5	*			action:p793-08
+p024-t232	6	*			action:p793-09
+p024-t232	7	*			action:p793-10
+p024-t232	0	1	0		
+p024-t232	0	2	164200000		
+p024-t232	0	3	164200000		
+p024-t232	0	4	0		
+p024-t232	0	5	164200000		
+p024-t232	0	6	164200000		
+p024-t232	1	1	0		
+p024-t232	1	2	41600000		
+p024-t232	1	3	41600000		
+p024-t232	1	4	0		
+p024-t232	1	5	41600000		
+p024-t232	1	6	41600000		
+p024-t232	2	1	0		
+p024-t232	2	2	42500000		
+p024-t232	2	3	42500000		
+p024-t232	2	4	0		
+p024-t232	2	5	42500000		
+p024-t232	2	6	42500000		
+p024-t232	3	1	0		
+p024-t232	3	2	48700000		
+p024-t232	3	3	48700000		
+p024-t232	3	4	0		
+p024-t232	3	5	48700000		
+p024-t232	3	6	48700000		
+p024-t232	4	1	0		
+p024-t232	4	2	52500000		
+p024-t232	4	3	52500000		
+p024-t232	4	4	0		
+p024-t232	4	5	52500000		
+p024-t232	4	6	52500000		
+p024-t232	5	1	0		
+p024-t232	5	2	200000		
+p024-t232	5	3	200000		
+p024-t232	5	4	0		
+p024-t232	5	5	200000		
+p024-t232	5	6	200000		
+p024-t232	6	1	0		
+p024-t232	6	2	500000		
+p024-t232	6	3	500000		
+p024-t232	6	4	0		
+p024-t232	6	5	500000		
+p024-t232	6	6	500000		
+p024-t232	7	1	0		
+p024-t232	7	2	5000000		
+p024-t232	7	3	5000000		
+p024-t232	7	4	0		
+p024-t232	7	5	5000000		
+p024-t232	7	6	5000000		
+p024-t232	8	1	0		
+p024-t232	8	2	355200000		
+p024-t232	8	3	355200000		
+p024-t232	8	4	0		
+p024-t232	8	5	355200000		
+p024-t232	8	6	355200000		
+p035-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
+p035-t262	0	1	1000000		action:p794-02
+p035-t262	1	1	3000000		action:p794-03
+p035-t262	2	1	800000		action:p794-04
+p035-t262	3	1	0		action:p794-05
+p035-t262	4	1	0		action:p794-06
+p035-t262	5	1	4800000		
+p035-t462	*	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
+p035-t462	0	1	1000000		action:p794-02
+p035-t462	1	1	3000000		action:p794-03
+p035-t462	2	1	800000		action:p794-04
+p035-t462	3	1	0		action:p794-05
+p035-t462	4	1	0		action:p794-06
+p035-t462	5	1	4800000		
+p036-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
+p036-t263	0	1	1000000		action:p794-02
+p036-t263	1	1	3000000		action:p794-03
+p036-t263	2	1	800000		action:p794-04
+p036-t263	3	1	4800000		
+p036-t411	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
+p036-t411	0	1	1000000		action:p794-02
+p036-t411	1	1	3000000		action:p794-03
+p036-t411	2	1	800000		action:p794-04
+p036-t411	3	1	4800000		
+p038-t232	*	*			budget:budget-general etape:plf exercice:2020 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
+p038-t232	*	1			grandeur:ae titre:t2
+p038-t232	*	2			grandeur:ae titre:hors-t2
+p038-t232	*	3			grandeur:ae
+p038-t232	*	4			grandeur:cp titre:t2
+p038-t232	*	5			grandeur:cp titre:hors-t2
+p038-t232	*	6			grandeur:cp
+p038-t232	0	*			action:p794-02
+p038-t232	1	*			action:p794-03
+p038-t232	2	*			action:p794-04
+p038-t232	3	*			action:p794-05
+p038-t232	4	*			action:p794-06
+p038-t232	0	1	0		
+p038-t232	0	2	1000000		
+p038-t232	0	3	1000000		
+p038-t232	0	4	0		
+p038-t232	0	5	1000000		
+p038-t232	0	6	1000000		
+p038-t232	1	1	0		
+p038-t232	1	2	3000000		
+p038-t232	1	3	3000000		
+p038-t232	1	4	0		
+p038-t232	1	5	3000000		
+p038-t232	1	6	3000000		
+p038-t232	2	1	0		
+p038-t232	2	2	800000		
+p038-t232	2	3	800000		
+p038-t232	2	4	0		
+p038-t232	2	5	800000		
+p038-t232	2	6	800000		
+p038-t232	3	1	0		
+p038-t232	3	2	0		
+p038-t232	3	3	0		
+p038-t232	3	4	0		
+p038-t232	3	5	0		
+p038-t232	3	6	0		
+p038-t232	4	1	0		
+p038-t232	4	2	0		
+p038-t232	4	3	0		
+p038-t232	4	4	0		
+p038-t232	4	5	0		
+p038-t232	4	6	0		
+p038-t232	5	1	0		
+p038-t232	5	2	4800000		
+p038-t232	5	3	4800000		
+p038-t232	5	4	0		
+p038-t232	5	5	4800000		
+p038-t232	5	6	4800000		

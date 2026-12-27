@@ -1,0 +1,222 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p012-t243	*	*			budget:budget-general mission:avances-a-l-audiovisuel-public unite:euro
+p012-t243	*	1			etape:lfi exercice:2018 grandeur:ae
+p012-t243	*	2			etape:plf exercice:2019 grandeur:ae
+p012-t243	*	4			etape:lfi exercice:2018 grandeur:cp
+p012-t243	*	5			etape:plf exercice:2019 grandeur:cp
+p012-t243	0	*			programme:p841
+p012-t243	1	*			action:p841-01 programme:p841
+p012-t243	2	*			programme:p842
+p012-t243	3	*			action:p842-01 programme:p842
+p012-t243	4	*			programme:p843
+p012-t243	5	*			action:p843-01 programme:p843
+p012-t243	6	*			programme:p844
+p012-t243	7	*			action:p844-01 programme:p844
+p012-t243	8	*			programme:p845
+p012-t243	9	*			action:p845-01 programme:p845
+p012-t243	10	*			programme:p847
+p012-t243	11	*			action:p847-01 programme:p847
+p012-t243	0	1	2567907594		
+p012-t243	0	2	2543117594		
+p012-t243	0	4	2567907594		
+p012-t243	0	5	2543117594		
+p012-t243	1	1	2567907594		
+p012-t243	1	2	2543117594		
+p012-t243	1	4	2567907594		
+p012-t243	1	5	2543117594		
+p012-t243	2	1	285372563		
+p012-t243	2	2	283330563		
+p012-t243	2	4	285372563		
+p012-t243	2	5	283330563		
+p012-t243	3	1	285372563		
+p012-t243	3	2	283330563		
+p012-t243	3	4	285372563		
+p012-t243	3	5	283330563		
+p012-t243	4	1	608791670		
+p012-t243	4	2	604707670		
+p012-t243	4	4	608791670		
+p012-t243	4	5	604707670		
+p012-t243	5	1	608791670		
+p012-t243	5	2	604707670		
+p012-t243	5	4	608791670		
+p012-t243	5	5	604707670		
+p012-t243	6	1	263162750		
+p012-t243	6	2	261529150		
+p012-t243	6	4	263162750		
+p012-t243	6	5	261529150		
+p012-t243	7	1	263162750		
+p012-t243	7	2	261529150		
+p012-t243	7	4	263162750		
+p012-t243	7	5	261529150		
+p012-t243	8	1	90411142		
+p012-t243	8	2	89185942		
+p012-t243	8	4	90411142		
+p012-t243	8	5	89185942		
+p012-t243	9	1	90411142		
+p012-t243	9	2	89185942		
+p012-t243	9	4	90411142		
+p012-t243	9	5	89185942		
+p012-t243	10	1	78974350		
+p012-t243	10	2	77749150		
+p012-t243	10	4	78974350		
+p012-t243	10	5	77749150		
+p012-t243	11	1	78974350		
+p012-t243	11	2	77749150		
+p012-t243	11	4	78974350		
+p012-t243	11	5	77749150		
+p024-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p841 titre:t7 unite:euro
+p024-t260	0	1	2543117594		action:p841-01
+p024-t260	1	1	2543117594		
+p024-t386	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p841 titre:t7 unite:euro
+p024-t386	0	1	2543117594		action:p841-01
+p024-t386	1	1	2543117594		
+p025-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p841 titre:t7 unite:euro
+p025-t259	0	1	2567907594		action:p841-01
+p025-t259	1	1	2567907594		
+p025-t386	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p841 titre:t7 unite:euro
+p025-t386	0	1	2567907594		action:p841-01
+p025-t386	1	1	2567907594		
+p028-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:avances-a-l-audiovisuel-public programme:p841 unite:euro
+p028-t224	*	2			grandeur:ae titre:hors-t2
+p028-t224	*	3			grandeur:ae
+p028-t224	*	5			grandeur:cp titre:hors-t2
+p028-t224	*	6			grandeur:cp
+p028-t224	0	*			action:p841-01
+p028-t224	0	2	2543117594		
+p028-t224	0	3	2543117594		
+p028-t224	0	5	2543117594		
+p028-t224	0	6	2543117594		
+p028-t224	1	2	2543117594		
+p028-t224	1	3	2543117594		
+p028-t224	1	5	2543117594		
+p028-t224	1	6	2543117594		
+p039-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p842 titre:t7 unite:euro
+p039-t260	0	1	283330563		action:p842-01
+p039-t260	1	1	283330563		
+p039-t386	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p842 titre:t7 unite:euro
+p039-t386	0	1	283330563		action:p842-01
+p039-t386	1	1	283330563		
+p040-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p842 titre:t7 unite:euro
+p040-t259	0	1	285372563		action:p842-01
+p040-t259	1	1	285372563		
+p040-t386	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p842 titre:t7 unite:euro
+p040-t386	0	1	285372563		action:p842-01
+p040-t386	1	1	285372563		
+p042-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:avances-a-l-audiovisuel-public programme:p842 unite:euro
+p042-t224	*	2			grandeur:ae titre:hors-t2
+p042-t224	*	3			grandeur:ae
+p042-t224	*	5			grandeur:cp titre:hors-t2
+p042-t224	*	6			grandeur:cp
+p042-t224	0	*			action:p842-01
+p042-t224	0	2	283330563		
+p042-t224	0	3	283330563		
+p042-t224	0	5	283330563		
+p042-t224	0	6	283330563		
+p042-t224	1	2	283330563		
+p042-t224	1	3	283330563		
+p042-t224	1	5	283330563		
+p042-t224	1	6	283330563		
+p056-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p843 titre:t7 unite:euro
+p056-t260	0	1	604707670		action:p843-01
+p056-t260	1	1	604707670		
+p056-t386	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p843 titre:t7 unite:euro
+p056-t386	0	1	604707670		action:p843-01
+p056-t386	1	1	604707670		
+p057-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p843 titre:t7 unite:euro
+p057-t259	0	1	608791670		action:p843-01
+p057-t259	1	1	608791670		
+p057-t386	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p843 titre:t7 unite:euro
+p057-t386	0	1	608791670		action:p843-01
+p057-t386	1	1	608791670		
+p060-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:avances-a-l-audiovisuel-public programme:p843 unite:euro
+p060-t224	*	2			grandeur:ae titre:hors-t2
+p060-t224	*	3			grandeur:ae
+p060-t224	*	5			grandeur:cp titre:hors-t2
+p060-t224	*	6			grandeur:cp
+p060-t224	0	*			action:p843-01
+p060-t224	0	2	604707670		
+p060-t224	0	3	604707670		
+p060-t224	0	5	604707670		
+p060-t224	0	6	604707670		
+p060-t224	1	2	604707670		
+p060-t224	1	3	604707670		
+p060-t224	1	5	604707670		
+p060-t224	1	6	604707670		
+p078-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p844 titre:t7 unite:euro
+p078-t260	0	1	261529150		action:p844-01
+p078-t260	1	1	261529150		
+p078-t386	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p844 titre:t7 unite:euro
+p078-t386	0	1	261529150		action:p844-01
+p078-t386	1	1	261529150		
+p079-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p844 titre:t7 unite:euro
+p079-t259	0	1	263162750		action:p844-01
+p079-t259	1	1	263162750		
+p079-t386	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p844 titre:t7 unite:euro
+p079-t386	0	1	263162750		action:p844-01
+p079-t386	1	1	263162750		
+p081-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:avances-a-l-audiovisuel-public programme:p844 unite:euro
+p081-t224	*	2			grandeur:ae titre:hors-t2
+p081-t224	*	3			grandeur:ae
+p081-t224	*	5			grandeur:cp titre:hors-t2
+p081-t224	*	6			grandeur:cp
+p081-t224	0	*			action:p844-01
+p081-t224	0	2	261529150		
+p081-t224	0	3	261529150		
+p081-t224	0	5	261529150		
+p081-t224	0	6	261529150		
+p081-t224	1	2	261529150		
+p081-t224	1	3	261529150		
+p081-t224	1	5	261529150		
+p081-t224	1	6	261529150		
+p094-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p845 titre:t7 unite:euro
+p094-t260	0	1	89185942		action:p845-01
+p094-t260	1	1	89185942		
+p094-t386	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p845 titre:t7 unite:euro
+p094-t386	0	1	89185942		action:p845-01
+p094-t386	1	1	89185942		
+p095-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p845 titre:t7 unite:euro
+p095-t259	0	1	90411142		action:p845-01
+p095-t259	1	1	90411142		
+p095-t386	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p845 titre:t7 unite:euro
+p095-t386	0	1	90411142		action:p845-01
+p095-t386	1	1	90411142		
+p098-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:avances-a-l-audiovisuel-public programme:p845 unite:euro
+p098-t224	*	2			grandeur:ae titre:hors-t2
+p098-t224	*	3			grandeur:ae
+p098-t224	*	5			grandeur:cp titre:hors-t2
+p098-t224	*	6			grandeur:cp
+p098-t224	0	*			action:p845-01
+p098-t224	0	2	89185942		
+p098-t224	0	3	89185942		
+p098-t224	0	5	89185942		
+p098-t224	0	6	89185942		
+p098-t224	1	2	89185942		
+p098-t224	1	3	89185942		
+p098-t224	1	5	89185942		
+p098-t224	1	6	89185942		
+p117-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p847 titre:t7 unite:euro
+p117-t260	0	1	77749150		action:p847-01
+p117-t260	1	1	77749150		
+p117-t386	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p847 titre:t7 unite:euro
+p117-t386	0	1	77749150		action:p847-01
+p117-t386	1	1	77749150		
+p118-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p847 titre:t7 unite:euro
+p118-t259	0	1	78974350		action:p847-01
+p118-t259	1	1	78974350		
+p118-t386	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p847 titre:t7 unite:euro
+p118-t386	0	1	78974350		action:p847-01
+p118-t386	1	1	78974350		
+p120-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:avances-a-l-audiovisuel-public programme:p847 unite:euro
+p120-t224	*	2			grandeur:ae titre:hors-t2
+p120-t224	*	3			grandeur:ae
+p120-t224	*	5			grandeur:cp titre:hors-t2
+p120-t224	*	6			grandeur:cp
+p120-t224	0	*			action:p847-01
+p120-t224	0	2	77749150		
+p120-t224	0	3	77749150		
+p120-t224	0	5	77749150		
+p120-t224	0	6	77749150		
+p120-t224	1	2	77749150		
+p120-t224	1	3	77749150		
+p120-t224	1	5	77749150		
+p120-t224	1	6	77749150		

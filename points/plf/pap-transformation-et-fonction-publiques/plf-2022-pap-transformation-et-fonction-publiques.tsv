@@ -1,0 +1,562 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p013-t249	*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
+p013-t249	*	1			etape:lfi exercice:2021 grandeur:ae
+p013-t249	*	2			etape:plf exercice:2022 grandeur:ae
+p013-t249	*	4			etape:lfi exercice:2021 grandeur:cp
+p013-t249	*	5			etape:plf exercice:2022 grandeur:cp
+p013-t249	0	*			programme:p348
+p013-t249	1	*			action:p348-11 programme:p348
+p013-t249	2	*			action:p348-12 programme:p348
+p013-t249	3	*			action:p348-13 programme:p348
+p013-t249	4	*			programme:p349
+p013-t249	5	*			action:p349-01 programme:p349
+p013-t249	6	*			action:p349-02 programme:p349
+p013-t249	7	*			programme:p351
+p013-t249	9	*			programme:p352
+p013-t249	10	*			action:p352-01 programme:p352
+p013-t249	11	*			action:p352-02 programme:p352
+p013-t249	12	*			programme:p148
+p013-t249	13	*			action:p148-01 programme:p148
+p013-t249	14	*			action:p148-02 programme:p148
+p013-t249	15	*			action:p148-03 programme:p148
+p013-t249	16	*			action:p148-04 programme:p148
+p013-t249	17	*			programme:p368
+p013-t249	18	*			action:p368-01 programme:p368
+p013-t249	19	*			action:p368-02 programme:p368
+p013-t249	0	1	0		
+p013-t249	0	2	0		
+p013-t249	0	4	266430438		
+p013-t249	0	5	266430438		
+p013-t249	1	1	0		
+p013-t249	1	2	0		
+p013-t249	1	4	48641466		
+p013-t249	1	5	9842145		
+p013-t249	2	1	0		
+p013-t249	2	2	0		
+p013-t249	2	4	105779272		
+p013-t249	2	5	139732597		
+p013-t249	3	1	0		
+p013-t249	3	2	0		
+p013-t249	3	4	112009700		
+p013-t249	3	5	116855696		
+p013-t249	4	1	40000000		
+p013-t249	4	2	95900000		
+p013-t249	4	4	148743689		
+p013-t249	4	5	184643689		
+p013-t249	5	1	40000000		
+p013-t249	5	2	80000000		
+p013-t249	5	4	148743689		
+p013-t249	5	5	168743689		
+p013-t249	6	1	0		
+p013-t249	6	2	15900000		
+p013-t249	6	4	0		
+p013-t249	6	5	15900000		
+p013-t249	7	1	0		
+p013-t249	7	2	0		
+p013-t249	7	4	0		
+p013-t249	7	5	0		
+p013-t249	9	1	10600000		
+p013-t249	9	2	10600000		
+p013-t249	9	4	10600000		
+p013-t249	9	5	12100000		
+p013-t249	10	1	7300000		
+p013-t249	10	2	7300000		
+p013-t249	10	4	7300000		
+p013-t249	10	5	8800000		
+p013-t249	11	1	3300000		
+p013-t249	11	2	3300000		
+p013-t249	11	4	3300000		
+p013-t249	11	5	3300000		
+p013-t249	12	1	272823571		
+p013-t249	12	2	297577510		
+p013-t249	12	4	265702571		
+p013-t249	12	5	288328259		
+p013-t249	13	1	89822164		
+p013-t249	13	2	96770323		
+p013-t249	13	4	87041164		
+p013-t249	13	5	93993565		
+p013-t249	14	1	136646456		
+p013-t249	14	2	153187734		
+p013-t249	14	4	130306456		
+p013-t249	14	5	146493218		
+p013-t249	15	1	7018480		
+p013-t249	15	2	27619453		
+p013-t249	15	4	7018480		
+p013-t249	15	5	27841476		
+p013-t249	16	1	39336471		
+p013-t249	16	2	20000000		
+p013-t249	16	4	41336471		
+p013-t249	16	5	20000000		
+p013-t249	17	1	0		
+p013-t249	17	2	36924759		
+p013-t249	17	4	0		
+p013-t249	17	5	36924759		
+p013-t249	18	1	0		
+p013-t249	18	2	28528198		
+p013-t249	18	4	0		
+p013-t249	18	5	28528198		
+p013-t249	19	1	0		
+p013-t249	19	2	8396561		
+p013-t249	19	4	0		
+p013-t249	19	5	8396561		
+p013-t249	20	1	323423571		
+p013-t249	20	2	441002269		
+p013-t249	20	4	691476698		
+p013-t249	20	5	788427145		
+p015-t249	*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
+p015-t249	21	1	323423571		etape:lfi exercice:2021 grandeur:ae
+p015-t249	21	2	441002269		etape:plf exercice:2022 grandeur:ae
+p015-t249	21	4	691476698		etape:lfi exercice:2021 grandeur:cp
+p015-t249	21	5	788427145		etape:plf exercice:2022 grandeur:cp
+p024-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p024-t262	0	1	0		action:p348-11
+p024-t262	1	1	0		action:p348-12
+p024-t262	2	1	0		action:p348-13
+p024-t262	3	1	0		
+p024-t403	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p024-t403	0	1	9842145		action:p348-11
+p024-t403	1	1	139732597		action:p348-12
+p024-t403	2	1	116855696		action:p348-13
+p024-t403	3	1	266430438		
+p025-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p025-t263	0	1	0		action:p348-11
+p025-t263	1	1	0		action:p348-12
+p025-t263	2	1	0		action:p348-13
+p025-t263	3	1	0		
+p025-t403	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p025-t403	0	1	48641466		action:p348-11
+p025-t403	1	1	105779272		action:p348-12
+p025-t403	2	1	112009700		action:p348-13
+p025-t403	3	1	266430438		
+p027-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p027-t286	*	1			grandeur:ae titre:t2
+p027-t286	*	2			grandeur:ae titre:hors-t2
+p027-t286	*	3			grandeur:ae
+p027-t286	*	4			grandeur:cp titre:t2
+p027-t286	*	5			grandeur:cp titre:hors-t2
+p027-t286	*	6			grandeur:cp
+p027-t286	0	*			action:p348-11
+p027-t286	1	*			action:p348-12
+p027-t286	2	*			action:p348-13
+p027-t286	0	1	0		
+p027-t286	0	2	0		
+p027-t286	0	3	0		
+p027-t286	0	4	0		
+p027-t286	0	5	9842145		
+p027-t286	0	6	9842145		
+p027-t286	1	1	0		
+p027-t286	1	2	0		
+p027-t286	1	3	0		
+p027-t286	1	4	0		
+p027-t286	1	5	139732597		
+p027-t286	1	6	139732597		
+p027-t286	2	1	0		
+p027-t286	2	2	0		
+p027-t286	2	3	0		
+p027-t286	2	4	0		
+p027-t286	2	5	116855696		
+p027-t286	2	6	116855696		
+p027-t286	3	1	0		
+p027-t286	3	2	0		
+p027-t286	3	3	0		
+p027-t286	3	4	0		
+p027-t286	3	5	266430438		
+p027-t286	3	6	266430438		
+p041-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p041-t262	*	1			titre:t2
+p041-t262	*	2			titre:t3
+p041-t262	*	3			titre:t5
+p041-t262	*	4			titre:t6
+p041-t262	0	*			action:p349-01
+p041-t262	1	*			action:p349-02
+p041-t262	0	1	3500000		
+p041-t262	0	2	45900000		
+p041-t262	0	3	26775000		
+p041-t262	0	4	3825000		
+p041-t262	0	5	80000000		
+p041-t262	1	1	0		
+p041-t262	1	2	12625000		
+p041-t262	1	3	3000000		
+p041-t262	1	4	275000		
+p041-t262	1	5	15900000		
+p041-t262	2	1	3500000		
+p041-t262	2	2	58525000		
+p041-t262	2	3	29775000		
+p041-t262	2	4	4100000		
+p041-t262	2	5	95900000		
+p041-t405	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p041-t405	*	1			titre:t2
+p041-t405	*	2			titre:t3
+p041-t405	*	3			titre:t5
+p041-t405	*	4			titre:t6
+p041-t405	0	*			action:p349-01
+p041-t405	1	*			action:p349-02
+p041-t405	0	1	3500000		
+p041-t405	0	2	99146214		
+p041-t405	0	3	57835291		
+p041-t405	0	4	8262184		
+p041-t405	0	5	168743689		
+p041-t405	1	1	0		
+p041-t405	1	2	12625000		
+p041-t405	1	3	3000000		
+p041-t405	1	4	275000		
+p041-t405	1	5	15900000		
+p041-t405	2	1	3500000		
+p041-t405	2	2	111771214		
+p041-t405	2	3	60835291		
+p041-t405	2	4	8537184		
+p041-t405	2	5	184643689		
+p042-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p042-t263	*	1			titre:t2
+p042-t263	*	2			titre:t3
+p042-t263	*	3			titre:t5
+p042-t263	*	4			titre:t6
+p042-t263	0	*			action:p349-01
+p042-t263	0	1	5000000		
+p042-t263	0	2	26100000		
+p042-t263	0	3	5300000		
+p042-t263	0	4	3600000		
+p042-t263	0	5	40000000		
+p042-t263	1	1	5000000		
+p042-t263	1	2	26100000		
+p042-t263	1	3	5300000		
+p042-t263	1	4	3600000		
+p042-t263	1	5	40000000		
+p042-t384	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p042-t384	*	1			titre:t2
+p042-t384	*	2			titre:t3
+p042-t384	*	3			titre:t5
+p042-t384	*	4			titre:t6
+p042-t384	0	*			action:p349-01
+p042-t384	0	1	5000000		
+p042-t384	0	2	83021592		
+p042-t384	0	3	49960039		
+p042-t384	0	4	10762058		
+p042-t384	0	5	148743689		
+p042-t384	1	1	5000000		
+p042-t384	1	2	83021592		
+p042-t384	1	3	49960039		
+p042-t384	1	4	10762058		
+p042-t384	1	5	148743689		
+p044-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p044-t286	*	1			grandeur:ae titre:t2
+p044-t286	*	2			grandeur:ae titre:hors-t2
+p044-t286	*	3			grandeur:ae
+p044-t286	*	4			grandeur:cp titre:t2
+p044-t286	*	5			grandeur:cp titre:hors-t2
+p044-t286	*	6			grandeur:cp
+p044-t286	0	*			action:p349-01
+p044-t286	1	*			action:p349-02
+p044-t286	0	1	3500000		
+p044-t286	0	2	76500000		
+p044-t286	0	3	80000000		
+p044-t286	0	4	3500000		
+p044-t286	0	5	165243689		
+p044-t286	0	6	168743689		
+p044-t286	1	1	0		
+p044-t286	1	2	15900000		
+p044-t286	1	3	15900000		
+p044-t286	1	4	0		
+p044-t286	1	5	15900000		
+p044-t286	1	6	15900000		
+p044-t286	2	1	3500000		
+p044-t286	2	2	92400000		
+p044-t286	2	3	95900000		
+p044-t286	2	4	3500000		
+p044-t286	2	5	181143689		
+p044-t286	2	6	184643689		
+p060-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p060-t262	*	1			titre:t2
+p060-t262	*	2			titre:t3
+p060-t262	0	*			action:p352-01
+p060-t262	1	*			action:p352-02
+p060-t262	0	1	0		
+p060-t262	0	2	7300000		
+p060-t262	0	3	7300000		
+p060-t262	1	1	3000000		
+p060-t262	1	2	300000		
+p060-t262	1	3	3300000		
+p060-t262	2	1	3000000		
+p060-t262	2	2	7600000		
+p060-t262	2	3	10600000		
+p060-t389	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p060-t389	*	1			titre:t2
+p060-t389	*	2			titre:t3
+p060-t389	0	*			action:p352-01
+p060-t389	1	*			action:p352-02
+p060-t389	0	1	0		
+p060-t389	0	2	8800000		
+p060-t389	0	3	8800000		
+p060-t389	1	1	3000000		
+p060-t389	1	2	300000		
+p060-t389	1	3	3300000		
+p060-t389	2	1	3000000		
+p060-t389	2	2	9100000		
+p060-t389	2	3	12100000		
+p061-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p061-t263	*	1			titre:t2
+p061-t263	*	2			titre:t3
+p061-t263	0	*			action:p352-01
+p061-t263	1	*			action:p352-02
+p061-t263	0	1	0		
+p061-t263	0	2	7300000		
+p061-t263	0	3	7300000		
+p061-t263	1	1	3000000		
+p061-t263	1	2	300000		
+p061-t263	1	3	3300000		
+p061-t263	2	1	3000000		
+p061-t263	2	2	7600000		
+p061-t263	2	3	10600000		
+p061-t390	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p061-t390	*	1			titre:t2
+p061-t390	*	2			titre:t3
+p061-t390	0	*			action:p352-01
+p061-t390	1	*			action:p352-02
+p061-t390	0	1	0		
+p061-t390	0	2	7300000		
+p061-t390	0	3	7300000		
+p061-t390	1	1	3000000		
+p061-t390	1	2	300000		
+p061-t390	1	3	3300000		
+p061-t390	2	1	3000000		
+p061-t390	2	2	7600000		
+p061-t390	2	3	10600000		
+p063-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p063-t286	*	1			grandeur:ae titre:t2
+p063-t286	*	2			grandeur:ae titre:hors-t2
+p063-t286	*	3			grandeur:ae
+p063-t286	*	4			grandeur:cp titre:t2
+p063-t286	*	5			grandeur:cp titre:hors-t2
+p063-t286	*	6			grandeur:cp
+p063-t286	0	*			action:p352-01
+p063-t286	1	*			action:p352-02
+p063-t286	0	1	0		
+p063-t286	0	2	7300000		
+p063-t286	0	3	7300000		
+p063-t286	0	4	0		
+p063-t286	0	5	8800000		
+p063-t286	0	6	8800000		
+p063-t286	1	1	3000000		
+p063-t286	1	2	300000		
+p063-t286	1	3	3300000		
+p063-t286	1	4	3000000		
+p063-t286	1	5	300000		
+p063-t286	1	6	3300000		
+p063-t286	2	1	3000000		
+p063-t286	2	2	7600000		
+p063-t286	2	3	10600000		
+p063-t286	2	4	3000000		
+p063-t286	2	5	9100000		
+p063-t286	2	6	12100000		
+p083-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p083-t262	*	1			titre:t2
+p083-t262	*	2			titre:t3
+p083-t262	*	3			titre:t5
+p083-t262	*	4			titre:t6
+p083-t262	0	*			action:p148-01
+p083-t262	1	*			action:p148-02
+p083-t262	2	*			action:p148-03
+p083-t262	3	*			action:p148-04
+p083-t262	0	1	290000		
+p083-t262	0	2	75413558		
+p083-t262	0	3	0		
+p083-t262	0	4	21066765		
+p083-t262	0	5	96770323		
+p083-t262	1	1	0		
+p083-t262	1	2	118695430		
+p083-t262	1	3	29842304		
+p083-t262	1	4	4650000		
+p083-t262	1	5	153187734		
+p083-t262	2	1	0		
+p083-t262	2	2	26818506		
+p083-t262	2	3	800947		
+p083-t262	2	4	0		
+p083-t262	2	5	27619453		
+p083-t262	3	1	12000000		
+p083-t262	3	2	8000000		
+p083-t262	3	3	0		
+p083-t262	3	4	0		
+p083-t262	3	5	20000000		
+p083-t262	4	1	12290000		
+p083-t262	4	2	228927494		
+p083-t262	4	3	30643251		
+p083-t262	4	4	25716765		
+p083-t262	4	5	297577510		
+p083-t432	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p083-t432	*	1			titre:t2
+p083-t432	*	2			titre:t3
+p083-t432	*	3			titre:t5
+p083-t432	*	4			titre:t6
+p083-t432	0	*			action:p148-01
+p083-t432	1	*			action:p148-02
+p083-t432	2	*			action:p148-03
+p083-t432	3	*			action:p148-04
+p083-t432	0	1	290000		
+p083-t432	0	2	75412249		
+p083-t432	0	3	0		
+p083-t432	0	4	18291316		
+p083-t432	0	5	93993565		
+p083-t432	1	1	0		
+p083-t432	1	2	118464464		
+p083-t432	1	3	23378754		
+p083-t432	1	4	4650000		
+p083-t432	1	5	146493218		
+p083-t432	2	1	0		
+p083-t432	2	2	26932070		
+p083-t432	2	3	909406		
+p083-t432	2	4	0		
+p083-t432	2	5	27841476		
+p083-t432	3	1	12000000		
+p083-t432	3	2	8000000		
+p083-t432	3	3	0		
+p083-t432	3	4	0		
+p083-t432	3	5	20000000		
+p083-t432	4	1	12290000		
+p083-t432	4	2	228808783		
+p083-t432	4	3	24288160		
+p083-t432	4	4	22941316		
+p083-t432	4	5	288328259		
+p084-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p084-t263	*	1			titre:t2
+p084-t263	*	2			titre:t3
+p084-t263	*	3			titre:t5
+p084-t263	*	4			titre:t6
+p084-t263	0	*			action:p148-01
+p084-t263	1	*			action:p148-02
+p084-t263	2	*			action:p148-03
+p084-t263	3	*			action:p148-04
+p084-t263	0	1	290000		
+p084-t263	0	2	82417817		
+p084-t263	0	3	0		
+p084-t263	0	4	7114347		
+p084-t263	0	5	89822164		
+p084-t263	1	1	0		
+p084-t263	1	2	119321258		
+p084-t263	1	3	12675198		
+p084-t263	1	4	4650000		
+p084-t263	1	5	136646456		
+p084-t263	2	1	0		
+p084-t263	2	2	7018480		
+p084-t263	2	3	0		
+p084-t263	2	4	0		
+p084-t263	2	5	7018480		
+p084-t263	3	1	33000000		
+p084-t263	3	2	6336471		
+p084-t263	3	3	0		
+p084-t263	3	4	0		
+p084-t263	3	5	39336471		
+p084-t263	4	1	33290000		
+p084-t263	4	2	215094026		
+p084-t263	4	3	12675198		
+p084-t263	4	4	11764347		
+p084-t263	4	5	272823571		
+p084-t433	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p084-t433	*	1			titre:t2
+p084-t433	*	2			titre:t3
+p084-t433	*	3			titre:t5
+p084-t433	*	4			titre:t6
+p084-t433	0	*			action:p148-01
+p084-t433	1	*			action:p148-02
+p084-t433	2	*			action:p148-03
+p084-t433	3	*			action:p148-04
+p084-t433	0	1	290000		
+p084-t433	0	2	80417817		
+p084-t433	0	3	0		
+p084-t433	0	4	6333347		
+p084-t433	0	5	87041164		
+p084-t433	1	1	0		
+p084-t433	1	2	119131194		
+p084-t433	1	3	6525262		
+p084-t433	1	4	4650000		
+p084-t433	1	5	130306456		
+p084-t433	2	1	0		
+p084-t433	2	2	7018480		
+p084-t433	2	3	0		
+p084-t433	2	4	0		
+p084-t433	2	5	7018480		
+p084-t433	3	1	33000000		
+p084-t433	3	2	8336471		
+p084-t433	3	3	0		
+p084-t433	3	4	0		
+p084-t433	3	5	41336471		
+p084-t433	4	1	33290000		
+p084-t433	4	2	214903962		
+p084-t433	4	3	6525262		
+p084-t433	4	4	10983347		
+p084-t433	4	5	265702571		
+p086-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p086-t286	*	1			grandeur:ae titre:t2
+p086-t286	*	2			grandeur:ae titre:hors-t2
+p086-t286	*	3			grandeur:ae
+p086-t286	*	4			grandeur:cp titre:t2
+p086-t286	*	5			grandeur:cp titre:hors-t2
+p086-t286	*	6			grandeur:cp
+p086-t286	0	*			action:p148-01
+p086-t286	1	*			action:p148-02
+p086-t286	2	*			action:p148-03
+p086-t286	3	*			action:p148-04
+p086-t286	0	1	290000		
+p086-t286	0	2	96480323		
+p086-t286	0	3	96770323		
+p086-t286	0	4	290000		
+p086-t286	0	5	93703565		
+p086-t286	0	6	93993565		
+p086-t286	1	1	0		
+p086-t286	1	2	153187734		
+p086-t286	1	3	153187734		
+p086-t286	1	4	0		
+p086-t286	1	5	146493218		
+p086-t286	1	6	146493218		
+p086-t286	2	1	0		
+p086-t286	2	2	27619453		
+p086-t286	2	3	27619453		
+p086-t286	2	4	0		
+p086-t286	2	5	27841476		
+p086-t286	2	6	27841476		
+p086-t286	3	1	12000000		
+p086-t286	3	2	8000000		
+p086-t286	3	3	20000000		
+p086-t286	3	4	12000000		
+p086-t286	3	5	8000000		
+p086-t286	3	6	20000000		
+p086-t286	4	1	12290000		
+p086-t286	4	2	285287510		
+p086-t286	4	3	297577510		
+p086-t286	4	4	12290000		
+p086-t286	4	5	276038259		
+p086-t286	4	6	288328259		
+p113-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p113-t262	0	1	28528198		action:p368-01
+p113-t262	1	1	8396561		action:p368-02
+p113-t262	2	1	36924759		
+p113-t397	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p113-t397	0	1	28528198		action:p368-01
+p113-t397	1	1	8396561		action:p368-02
+p113-t397	2	1	36924759		
+p116-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p116-t286	*	1			grandeur:ae titre:t2
+p116-t286	*	2			grandeur:ae titre:hors-t2
+p116-t286	*	3			grandeur:ae
+p116-t286	*	4			grandeur:cp titre:t2
+p116-t286	*	5			grandeur:cp titre:hors-t2
+p116-t286	*	6			grandeur:cp
+p116-t286	0	*			action:p368-01
+p116-t286	1	*			action:p368-02
+p116-t286	0	1	28528198		
+p116-t286	0	2	0		
+p116-t286	0	3	28528198		
+p116-t286	0	4	28528198		
+p116-t286	0	5	0		
+p116-t286	0	6	28528198		
+p116-t286	1	1	8396561		
+p116-t286	1	2	0		
+p116-t286	1	3	8396561		
+p116-t286	1	4	8396561		
+p116-t286	1	5	0		
+p116-t286	1	6	8396561		
+p116-t286	2	1	36924759		
+p116-t286	2	2	0		
+p116-t286	2	3	36924759		
+p116-t286	2	4	36924759		
+p116-t286	2	5	0		
+p116-t286	2	6	36924759		

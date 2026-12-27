@@ -1,0 +1,339 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p014-t243	*	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
+p014-t243	*	1			etape:lfi exercice:2018 grandeur:ae
+p014-t243	*	2			etape:plf exercice:2019 grandeur:ae
+p014-t243	*	4			etape:lfi exercice:2018 grandeur:cp
+p014-t243	*	5			etape:plf exercice:2019 grandeur:cp
+p014-t243	0	*			programme:p219
+p014-t243	1	*			action:p219-01 programme:p219
+p014-t243	2	*			action:p219-02 programme:p219
+p014-t243	3	*			action:p219-03 programme:p219
+p014-t243	4	*			action:p219-04 programme:p219
+p014-t243	5	*			programme:p163
+p014-t243	6	*			action:p163-01 programme:p163
+p014-t243	7	*			action:p163-02 programme:p163
+p014-t243	8	*			action:p163-04 programme:p163
+p014-t243	9	*			programme:p350
+p014-t243	10	*			action:p350-01 programme:p350
+p014-t243	0	1	346139481		
+p014-t243	0	2	331126125		
+p014-t243	0	4	347221476		
+p014-t243	0	5	319202090		
+p014-t243	1	1	89677556		
+p014-t243	1	2	50057449		
+p014-t243	1	4	89677556		
+p014-t243	1	5	49453849		
+p014-t243	2	1	208821413		
+p014-t243	2	2	230795674		
+p014-t243	2	4	209903408		
+p014-t243	2	5	219475239		
+p014-t243	3	1	20280125		
+p014-t243	3	2	20280125		
+p014-t243	3	4	20280125		
+p014-t243	3	5	20280125		
+p014-t243	4	1	27360387		
+p014-t243	4	2	29992877		
+p014-t243	4	4	27360387		
+p014-t243	4	5	29992877		
+p014-t243	5	1	563869925		
+p014-t243	5	2	614326416		
+p014-t243	5	4	563869925		
+p014-t243	5	5	614326416		
+p014-t243	6	1	46518360		
+p014-t243	6	2	45518360		
+p014-t243	6	4	46518360		
+p014-t243	6	5	45518360		
+p014-t243	7	1	69711938		
+p014-t243	7	2	71811938		
+p014-t243	7	4	69711938		
+p014-t243	7	5	71811938		
+p014-t243	8	1	447639627		
+p014-t243	8	2	496996118		
+p014-t243	8	4	447639627		
+p014-t243	8	5	496996118		
+p014-t243	9	1	58000000		
+p014-t243	9	2	238000000		
+p014-t243	9	4	48000000		
+p014-t243	9	5	65250000		
+p014-t243	10	1	58000000		
+p014-t243	10	2	238000000		
+p014-t243	10	4	48000000		
+p014-t243	10	5	65250000		
+p015-t243	*	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
+p015-t243	11	1	968009406		etape:lfi exercice:2018 grandeur:ae
+p015-t243	11	2	1183452541		etape:plf exercice:2019 grandeur:ae
+p015-t243	11	4	959091401		etape:lfi exercice:2018 grandeur:cp
+p015-t243	11	5	998778506		etape:plf exercice:2019 grandeur:cp
+p039-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p039-t255	*	1			titre:t3
+p039-t255	*	2			titre:t5
+p039-t255	*	3			titre:t6
+p039-t255	*	4			titre:t7
+p039-t255	0	*			action:p219-01
+p039-t255	1	*			action:p219-02
+p039-t255	2	*			action:p219-03
+p039-t255	3	*			action:p219-04
+p039-t255	0	1	3755647		
+p039-t255	0	3	46301802		
+p039-t255	0	5	50057449		
+p039-t255	1	1	35776279		
+p039-t255	1	2	0		
+p039-t255	1	3	194267395		
+p039-t255	1	4	752000		
+p039-t255	1	5	230795674		
+p039-t255	2	1	512480		
+p039-t255	2	3	19767645		
+p039-t255	2	5	20280125		
+p039-t255	3	1	21968508		
+p039-t255	3	3	8024369		
+p039-t255	3	5	29992877		
+p039-t255	4	1	62012914		
+p039-t255	4	2	0		
+p039-t255	4	3	268361211		
+p039-t255	4	4	752000		
+p039-t255	4	5	331126125		
+p039-t436	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p039-t436	*	1			titre:t3
+p039-t436	*	2			titre:t5
+p039-t436	*	3			titre:t6
+p039-t436	*	4			titre:t7
+p039-t436	0	*			action:p219-01
+p039-t436	1	*			action:p219-02
+p039-t436	2	*			action:p219-03
+p039-t436	3	*			action:p219-04
+p039-t436	0	1	3755647		
+p039-t436	0	3	45698202		
+p039-t436	0	5	49453849		
+p039-t436	1	1	35776279		
+p039-t436	1	2	1764565		
+p039-t436	1	3	181282395		
+p039-t436	1	4	652000		
+p039-t436	1	5	219475239		
+p039-t436	2	1	512480		
+p039-t436	2	3	19767645		
+p039-t436	2	5	20280125		
+p039-t436	3	1	21968508		
+p039-t436	3	3	8024369		
+p039-t436	3	5	29992877		
+p039-t436	4	1	62012914		
+p039-t436	4	2	1764565		
+p039-t436	4	3	254772611		
+p039-t436	4	4	652000		
+p039-t436	4	5	319202090		
+p040-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p040-t255	*	1			titre:t3
+p040-t255	*	2			titre:t5
+p040-t255	*	3			titre:t6
+p040-t255	*	4			titre:t7
+p040-t255	0	*			action:p219-01
+p040-t255	1	*			action:p219-02
+p040-t255	2	*			action:p219-03
+p040-t255	3	*			action:p219-04
+p040-t255	0	1	4027754		
+p040-t255	0	3	85649802		
+p040-t255	0	5	89677556		
+p040-t255	1	1	35858977		
+p040-t255	1	2	4519060		
+p040-t255	1	3	167693376		
+p040-t255	1	4	750000		
+p040-t255	1	5	208821413		
+p040-t255	2	1	512480		
+p040-t255	2	3	19767645		
+p040-t255	2	5	20280125		
+p040-t255	3	1	22136018		
+p040-t255	3	3	5224369		
+p040-t255	3	5	27360387		
+p040-t255	4	1	62535229		
+p040-t255	4	2	4519060		
+p040-t255	4	3	278335192		
+p040-t255	4	4	750000		
+p040-t255	4	5	346139481		
+p040-t436	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p040-t436	*	1			titre:t3
+p040-t436	*	2			titre:t5
+p040-t436	*	3			titre:t6
+p040-t436	*	4			titre:t7
+p040-t436	0	*			action:p219-01
+p040-t436	1	*			action:p219-02
+p040-t436	2	*			action:p219-03
+p040-t436	3	*			action:p219-04
+p040-t436	0	1	4027754		
+p040-t436	0	3	85649802		
+p040-t436	0	5	89677556		
+p040-t436	1	1	36008977		
+p040-t436	1	2	5751055		
+p040-t436	1	3	167693376		
+p040-t436	1	4	450000		
+p040-t436	1	5	209903408		
+p040-t436	2	1	512480		
+p040-t436	2	3	19767645		
+p040-t436	2	5	20280125		
+p040-t436	3	1	22136018		
+p040-t436	3	3	5224369		
+p040-t436	3	5	27360387		
+p040-t436	4	1	62685229		
+p040-t436	4	2	5751055		
+p040-t436	4	3	278335192		
+p040-t436	4	4	450000		
+p040-t436	4	5	347221476		
+p043-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p043-t224	*	2			grandeur:ae titre:hors-t2
+p043-t224	*	3			grandeur:ae
+p043-t224	*	5			grandeur:cp titre:hors-t2
+p043-t224	*	6			grandeur:cp
+p043-t224	0	*			action:p219-01
+p043-t224	1	*			action:p219-02
+p043-t224	2	*			action:p219-03
+p043-t224	3	*			action:p219-04
+p043-t224	0	2	50057449		
+p043-t224	0	3	50057449		
+p043-t224	0	5	49453849		
+p043-t224	0	6	49453849		
+p043-t224	1	2	230795674		
+p043-t224	1	3	230795674		
+p043-t224	1	5	219475239		
+p043-t224	1	6	219475239		
+p043-t224	2	2	20280125		
+p043-t224	2	3	20280125		
+p043-t224	2	5	20280125		
+p043-t224	2	6	20280125		
+p043-t224	3	2	29992877		
+p043-t224	3	3	29992877		
+p043-t224	3	5	29992877		
+p043-t224	3	6	29992877		
+p043-t224	4	2	331126125		
+p043-t224	4	3	331126125		
+p043-t224	4	5	319202090		
+p043-t224	4	6	319202090		
+p088-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p088-t255	*	1			titre:t3
+p088-t255	*	2			titre:t6
+p088-t255	0	*			action:p163-01
+p088-t255	1	*			action:p163-02
+p088-t255	2	*			action:p163-04
+p088-t255	0	1	260198		
+p088-t255	0	2	45258162		
+p088-t255	0	3	45518360		
+p088-t255	1	1	1820222		
+p088-t255	1	2	69991716		
+p088-t255	1	3	71811938		
+p088-t255	2	1	496996118		
+p088-t255	2	3	496996118		
+p088-t255	3	1	499076538		
+p088-t255	3	2	115249878		
+p088-t255	3	3	614326416		
+p088-t408	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p088-t408	*	1			titre:t3
+p088-t408	*	2			titre:t6
+p088-t408	0	*			action:p163-01
+p088-t408	1	*			action:p163-02
+p088-t408	2	*			action:p163-04
+p088-t408	0	1	260198		
+p088-t408	0	2	45258162		
+p088-t408	0	3	45518360		
+p088-t408	1	1	1820222		
+p088-t408	1	2	69991716		
+p088-t408	1	3	71811938		
+p088-t408	2	1	496996118		
+p088-t408	2	3	496996118		
+p088-t408	3	1	499076538		
+p088-t408	3	2	115249878		
+p088-t408	3	3	614326416		
+p089-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p089-t255	*	1			titre:t3
+p089-t255	*	2			titre:t6
+p089-t255	0	*			action:p163-01
+p089-t255	1	*			action:p163-02
+p089-t255	2	*			action:p163-04
+p089-t255	0	1	260198		
+p089-t255	0	2	46258162		
+p089-t255	0	3	46518360		
+p089-t255	1	1	1820222		
+p089-t255	1	2	67891716		
+p089-t255	1	3	69711938		
+p089-t255	2	1	447639627		
+p089-t255	2	3	447639627		
+p089-t255	3	1	449720047		
+p089-t255	3	2	114149878		
+p089-t255	3	3	563869925		
+p089-t408	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p089-t408	*	1			titre:t3
+p089-t408	*	2			titre:t6
+p089-t408	0	*			action:p163-01
+p089-t408	1	*			action:p163-02
+p089-t408	2	*			action:p163-04
+p089-t408	0	1	260198		
+p089-t408	0	2	46258162		
+p089-t408	0	3	46518360		
+p089-t408	1	1	1820222		
+p089-t408	1	2	67891716		
+p089-t408	1	3	69711938		
+p089-t408	2	1	447639627		
+p089-t408	2	3	447639627		
+p089-t408	3	1	449720047		
+p089-t408	3	2	114149878		
+p089-t408	3	3	563869925		
+p093-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p093-t224	*	2			grandeur:ae titre:hors-t2
+p093-t224	*	3			grandeur:ae
+p093-t224	*	5			grandeur:cp titre:hors-t2
+p093-t224	*	6			grandeur:cp
+p093-t224	0	*			action:p163-01
+p093-t224	1	*			action:p163-02
+p093-t224	2	*			action:p163-04
+p093-t224	0	2	45518360		
+p093-t224	0	3	45518360		
+p093-t224	0	5	45518360		
+p093-t224	0	6	45518360		
+p093-t224	1	2	71811938		
+p093-t224	1	3	71811938		
+p093-t224	1	5	71811938		
+p093-t224	1	6	71811938		
+p093-t224	2	2	496996118		
+p093-t224	2	3	496996118		
+p093-t224	2	5	496996118		
+p093-t224	2	6	496996118		
+p093-t224	3	2	614326416		
+p093-t224	3	3	614326416		
+p093-t224	3	5	614326416		
+p093-t224	3	6	614326416		
+p114-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p114-t255	*	1			titre:t3
+p114-t255	*	2			titre:t6
+p114-t255	0	*			action:p350-01
+p114-t255	0	1	8000000		
+p114-t255	0	2	230000000		
+p114-t255	0	3	238000000		
+p114-t255	4	1	8000000		
+p114-t255	4	2	230000000		
+p114-t255	4	3	238000000		
+p114-t445	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p114-t445	*	1			titre:t3
+p114-t445	*	2			titre:t6
+p114-t445	0	*			action:p350-01
+p114-t445	0	1	8000000		
+p114-t445	0	2	57250000		
+p114-t445	0	3	65250000		
+p114-t445	4	1	8000000		
+p114-t445	4	2	57250000		
+p114-t445	4	3	65250000		
+p115-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p350 titre:t6 unite:euro
+p115-t259	0	1	58000000		action:p350-01
+p115-t259	4	1	58000000		
+p115-t449	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p350 titre:t6 unite:euro
+p115-t449	0	1	48000000		action:p350-01
+p115-t449	4	1	48000000		
+p117-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p117-t224	*	2			grandeur:ae titre:hors-t2
+p117-t224	*	3			grandeur:ae
+p117-t224	*	5			grandeur:cp titre:hors-t2
+p117-t224	*	6			grandeur:cp
+p117-t224	0	*			action:p350-01
+p117-t224	0	2	238000000		
+p117-t224	0	3	238000000		
+p117-t224	0	5	65250000		
+p117-t224	0	6	65250000		
+p117-t224	4	2	238000000		
+p117-t224	4	3	238000000		
+p117-t224	4	5	65250000		
+p117-t224	4	6	65250000		
