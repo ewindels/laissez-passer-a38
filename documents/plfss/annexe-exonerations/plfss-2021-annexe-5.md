@@ -380,19 +380,20 @@ Champs ROBSS, dispositifs en millions d'euros et en droits constatés
 <!-- entete-page: INTRODUCTION -->
 <!-- pied-page: 12 • PLFSS 2021 - Annexe 5 -->
 
-###### (2) Coût des exonérations ciblées non compensées – champ ROBSS
+######
 
 <!-- tableau id=p012-t077 pages=12 -->
-2019 2020 (P) Évolution 2021 (P) Évolution
+(2) Coût des exonérations ciblées non compensées – champ ROBSS
 
-|  | EXONÉRATIONS CIBLÉES NON COMPENSÉES | 2 132,89 1 910,26 -10% 1 995,49 4% |
-| --- | --- | --- |
-| 02100 | Apprentis loi de 1979 - Part Vieillesse non compensée | - - - |
-| 01106 02110 03305 13135 | Exonération sur les heures supplémentaires - part salariale | 1 714,77 1 590,50 -7% 1 697,54 7% |
-| › | Stagiaires en milieu professionnel | 100,88 94,19 -7% 101,41 8% |
-| › | Contrats uniques d'insertion (CUI) / Contrats d'accompagnement dans l'emploi (CAE) - secteur public uniquement | 222,22 132,94 -40% 108,25 -19% |
-| › | Contrat de sécurisation professionnelle | 58,82 55,90 -5% 51,01 -9% |
-| 06110 | Exonération en faveur de jeunes chefs d'exploitations agricoles | 36,19 36,73 1% 37,28 1% |
+| Codes |  | 2019 | 2020 (P) | 2020 (P) › Évolution | 2021 (P) | 2021 (P) › Évolution |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | EXONÉRATIONS CIBLÉES NON COMPENSÉES | 2 132,89 | 1 910,26 | -10% | 1 995,49 | 4% |
+| 02100 | Apprentis loi de 1979 - Part Vieillesse non compensée | - | - |  | - |  |
+| 01106 | Exonération sur les heures supplémentaires - part salariale | 1 714,77 | 1 590,50 | -7% | 1 697,54 | 7% |
+| 02110 | Stagiaires en milieu professionnel | 100,88 | 94,19 | -7% | 101,41 | 8% |
+| 03305 | Contrats uniques d'insertion (CUI) / Contrats d'accompagnement dans l'emploi (CAE) - secteur public uniquement | 222,22 | 132,94 | -40% | 108,25 | -19% |
+| 13135 | Contrat de sécurisation professionnelle | 58,82 | 55,90 | -5% | 51,01 | -9% |
+| 06110 | Exonération en faveur de jeunes chefs d'exploitations agricoles | 36,19 | 36,73 | 1% | 37,28 | 1% |
 <!-- /tableau -->
 
 Champs ROBSS, dispositifs en millions d'euros et en droits constatés
@@ -402,27 +403,30 @@ Champs ROBSS, dispositifs en millions d'euros et en droits constatés
 <!-- tableau id=p012-t184 pages=12 -->
 (3) Coût des allègements généraux et des exonérations ciblées compensées et non compensées – champ hors ROBSS*
 
-| 2019 2020 (P) 2021 (P) Évolution | 2019 2020 (P) 2021 (P) Évolution | 2019 2020 (P) 2021 (P) Évolution | 2019 2020 (P) 2021 (P) Évolution | 2019 2020 (P) 2021 (P) Évolution |
-| --- | --- | --- | --- | --- |
-| Codes | ALLÈGEMENTS GÉNÉRAUX ET MESURES DE MODULATION DES TAUX | 7 041,57 | 8 543,43 | 9 391,13 10% |
-| 01100 | Réduction générale des cotisations patronales de sécurité sociale/ AG | 7 041,57 8 543,43 9 391,13 10% |  |  |
-|  | EXONÉRATIONS CIBLÉES COMPENSÉES ET NON COMPENSÉES EXONÉRATIONS CIBLÉES COMPENSÉES | 1 000,47 999,37 | 978,53 977,51 | 1 005,01 3% 1 004,74 3% |
-|  | MISSION TRAVAIL-EMPLOI | 502,43 483,38 501,11 4% |  |  |
-| 02100 02100 02100 05110 | Apprentissage Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) Dont exonérations salariales et patronales secteur public (loi 1992) | 187,05 173,86 183,73 6% 165,38 151,97 161,89 7% 21,68 21,89 21,84 0% |  |  |
-| › | Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile | 315,37 309,46 317,32 3% |  |  |
-| › 03120 | Bassins d'emploi à redynamiser (BER) | - 0,06 0,06 4% |  |  |
-|  | MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES | 157,79 149,90 145,78 -3% |  |  |
-| › 06105 | Exonération travailleurs occasionnels demandeurs d'emploi | 157,79 149,90 145,78 -3% |  |  |
-|  | MISSION OUTRE-MER | 323,79 332,10 345,12 4% |  |  |
-| › 03205 | Entreprises implantées en outre mer | 323,79 332,10 345,12 4% |  |  |
-|  | MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES | 15,36 12,08 12,70 5% |  |  |
-| › 10100 | Exonération de cotisations AF pour les entreprises maritimes | 15,36 12,08 12,70 5% |  |  |
-|  | MISSION COHÉSION DES TERRITOIRES | - 0,04 0,03 -30% |  |  |
-| › 03115 | Création d'emplois en Zones Franches Urbaines (ZFU) | - 0,04 0,03 -30% |  |  |
-|  | MISSION SPORT | 0,01 0,01 0,01 13% |  |  |
-| › 07125 | Arbitres sportifs | 0,01 0,01 0,01 13% |  |  |
-|  | EXONÉRATIONS CIBLÉES NON COMPENSÉES | 1,10 1,03 0,27 -73% |  |  |
-| 02110 | Stagiaires en milieu professionnel | 1,10 1,03 0,27 -73% |  |  |
+| Codes |  | 2019 | 2020 (P) | 2021 (P) | Évolution |
+| --- | --- | --- | --- | --- | --- |
+| Codes | ALLÈGEMENTS GÉNÉRAUX ET MESURES DE MODULATION DES TAUX | 7 041,57 | 8 543,43 | 9 391,13 | 10% |
+| 01100 | Réduction générale des cotisations patronales de sécurité sociale/ AG | 7 041,57 | 8 543,43 | 9 391,13 | 10% |
+|  | EXONÉRATIONS CIBLÉES COMPENSÉES ET NON COMPENSÉES | 1 000,47 | 978,53 | 1 005,01 | 3% |
+|  | EXONÉRATIONS CIBLÉES COMPENSÉES | 999,37 | 977,51 | 1 004,74 | 3% |
+|  | MISSION TRAVAIL-EMPLOI | 502,43 | 483,38 | 501,11 | 4% |
+| 02100 | Apprentissage | 187,05 | 173,86 | 183,73 | 6% |
+| 02100 | Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) | 165,38 | 151,97 | 161,89 | 7% |
+| 02100 | Dont exonérations salariales et patronales secteur public (loi 1992) | 21,68 | 21,89 | 21,84 | 0% |
+| 05110 | Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile | 315,37 | 309,46 | 317,32 | 3% |
+| 03120 | Bassins d'emploi à redynamiser (BER) | - | 0,06 | 0,06 | 4% |
+|  | MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES | 157,79 | 149,90 | 145,78 | -3% |
+| 06105 | Exonération travailleurs occasionnels demandeurs d'emploi | 157,79 | 149,90 | 145,78 | -3% |
+|  | MISSION OUTRE-MER | 323,79 | 332,10 | 345,12 | 4% |
+| 03205 | Entreprises implantées en outre mer | 323,79 | 332,10 | 345,12 | 4% |
+|  | MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES | 15,36 | 12,08 | 12,70 | 5% |
+| 10100 | Exonération de cotisations AF pour les entreprises maritimes | 15,36 | 12,08 | 12,70 | 5% |
+|  | MISSION COHÉSION DES TERRITOIRES | - | 0,04 | 0,03 | -30% |
+| 03115 | Création d'emplois en Zones Franches Urbaines (ZFU) | - | 0,04 | 0,03 | -30% |
+|  | MISSION SPORT | 0,01 | 0,01 | 0,01 | 13% |
+| 07125 | Arbitres sportifs | 0,01 | 0,01 | 0,01 | 13% |
+|  | EXONÉRATIONS CIBLÉES NON COMPENSÉES | 1,10 | 1,03 | 0,27 | -73% |
+| 02110 | Stagiaires en milieu professionnel | 1,10 | 1,03 | 0,27 | -73% |
 <!-- /tableau -->
 
 * : HORS DISPOSITIFS EXCEPTIONNELS D’EXONÉRATIONS ET D’AIDES AU PAIEMENT EN FAVEUR DES ENTREPRISES FRAGILISÉES PAR LA CRISE (4) Coût des exonérations relatives à la crise de la Covid-19 – champ ROBSS et hors ROBSS
@@ -472,72 +476,77 @@ Champs ROBSS, dispositifs en millions d'euros et en droits constatés
 <!-- tableau id=p013-t054 pages=13 -->
 (6) Coût prévisionnel 2021 des allègements généraux et des exonérations ciblées compensées*
 
-| et non compensées – champ ROBSS et hors ROBSS | et non compensées – champ ROBSS et hors ROBSS › ALLÈGEMENTS GÉNÉRAUX ET MESURES DE MODULATION DES TAUX | et non compensées – champ ROBSS et hors ROBSS › Total ASSO › 61 149 51 757 29 431 40 9 689 12 320 277 299 3 740 5 352 | et non compensées – champ ROBSS et hors ROBSS › 2021 › Total ROBSS › 61 149 51 757 29 431 40 9 689 12 320 277 299 3 740 5 352 | et non compensées – champ ROBSS et hors ROBSS › 2021 › M AT V F A FNAL Unédic Agirc - Arrco › 61 149 51 757 29 431 40 9 689 12 320 277 299 3 740 5 352 | et non compensées – champ ROBSS et hors ROBSS › 2021 › M AT V F A FNAL Unédic Agirc - Arrco › 61 149 51 757 29 431 40 9 689 12 320 277 299 3 740 5 352 | et non compensées – champ ROBSS et hors ROBSS › 2021 › M AT V F A FNAL Unédic Agirc - Arrco › 61 149 51 757 29 431 40 9 689 12 320 277 299 3 740 5 352 | et non compensées – champ ROBSS et hors ROBSS › 2021 › M AT V F A FNAL Unédic Agirc - Arrco › 61 149 51 757 29 431 40 9 689 12 320 277 299 3 740 5 352 | et non compensées – champ ROBSS et hors ROBSS › 2021 › M AT V F A FNAL Unédic Agirc - Arrco › 61 149 51 757 29 431 40 9 689 12 320 277 299 3 740 5 352 | et non compensées – champ ROBSS et hors ROBSS › 2021 › M AT V F A FNAL Unédic Agirc - Arrco › 61 149 51 757 29 431 40 9 689 12 320 277 299 3 740 5 352 | et non compensées – champ ROBSS et hors ROBSS › 2021 › M AT V F A FNAL Unédic Agirc - Arrco › 61 149 51 757 29 431 40 9 689 12 320 277 299 3 740 5 352 | et non compensées – champ ROBSS et hors ROBSS › 2021 › M AT V F A FNAL Unédic Agirc - Arrco › 61 149 51 757 29 431 40 9 689 12 320 277 299 3 740 5 352 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Réduction générale des cotisations patronales de sécurité sociale/ AG | 29 078 | 19 687 | 6 488 40 9 689 3 192 277 299 |  |  |  |  |  | 3 740 5 352 |  |
-|  | Baisse du taux de cotisations d'allocations familiales | 7 611 | 7 611 | - - - 7 611 - - |  |  |  |  |  | - - |  |
-|  | Baisse du taux de cotisations d'allocations familiales pour les régimes spéciaux | - | - | - - - - - - |  |  |  |  |  | - - |  |
-|  | Baisse du taux de cotisations maladie des travailleurs indépendants | 873 1 517 | 873 1 517 | 873 - - - - - - - - 1 517 - - |  |  |  |  |  | - - - - |  |
-|  | Baisse du taux de cotisations d'allocations familiales travailleurs indépendants |  |  |  |  |  |  |  |  |  |  |
-|  | Baisse du taux de cotisation maladie de 6 points pour les régimes spéciaux (L.241.-2-1 CSS) | 250 | 250 | 250 - - - - - |  |  |  |  |  | - - |  |
-|  | Baisse du taux de cotisation maladie de 6 points (L. 241-2-1 CSS) Hors SAP, LODEOM, BER, ZRR et ZRD et TODE (2019 seulement) | 21 820 | 21 820 | 21 820 - - - - - |  |  |  |  |  | - - |  |
-|  | EXONERATIONS CIBLEES COMPENSEES ET NON COMPENSEES EXONÉRATIONS CIBLÉES COMPENSÉES | 8 390 | 7 385 | 2 275 | 117 | 4 243 | 727 | 23 | 23 | 333 | 650 |
-| + |  | 6 394 | 5 389 | 2 131 | 117 | 2 432 | 687 | 23 | 22 | 333 | 650 |
-|  | MISSION TRAVAIL-EMPLOI | 4 108 | 3 607 | 1 336 102 1 712 448 9 10 132 360 |  |  |  |  |  |  |  |
-|  | Déductions sur les heures supplémentaires (entreprises de moins 20 salariés) | 577 | 577 | 181 74 241 81 - - - - |  |  |  |  |  |  |  |
-|  | Apprentissage Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) Dont exonérations salariales et patronales secteur public (loi 1992) | 579 457 108 | 396 296 87 | 34 0 347 14 - - 0 - 296 - - - 31 - 43 13 - - |  |  |  |  |  | 5 178 - 162 |  |
-|  |  |  |  |  |  |  |  |  |  | 5 17 |  |
-|  | Contrat de professionnalisation et contrats de formation agricole | 2 | 2 | 1 0 0 0 - - - - |  |  |  |  |  |  |  |
-|  | Aide aux créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACRE) | 344 | 344 | 92 - 249 3 - - - - |  |  |  |  |  |  |  |
-|  | Déduction forfaitaire service à la personne (métropole) | 370 | 370 | 156 26 125 63 - - - - |  |  |  |  |  |  |  |
-|  | Correspondants locaux de presse | - | - | - - - - - - - - |  |  |  |  |  |  |  |
-|  | Aide à domicile employée par un particulier fragile | 865 | 865 | 392 - 315 158 - - - - |  |  |  |  |  |  |  |
-|  | Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile Dont baisse du taux maladie de 6 points | 1 225 | 908 | 420 2 370 107 9 10 126 181 |  |  |  |  |  |  |  |
-| + |  | 202 | 202 | 202 - - - - - - - |  |  |  |  |  |  |  |
-|  | ZRR embauche 1 au 50 salariés Dont baisse du taux maladie de 6 points | 28 | 28 | 16 - 9 3 - - - - |  |  |  |  |  |  |  |
-| + |  | 9 | 9 | 9 - - - - - - - |  |  |  |  |  |  |  |
-|  | ZRR pour organismes d'intérêt général Dont baisse du taux maladie de 6 points | 82 | 82 | 29 - 41 13 - - - - |  |  |  |  |  |  |  |
-| + |  | 1 | 1 | 1 - - - - - - - |  |  |  |  |  |  |  |
-|  | Bassins d'emploi à redynamiser (BER) | 11 | 11 | 5 - 4 1 - 0 - - |  |  |  |  |  |  |  |
-|  | Dont baisse du taux maladie de 6 points | 2 | 2 | 2 - - - - - - - |  |  |  |  |  |  |  |
-|  | Zones de restructuration de la défense (ZRD) | 2 | 2 | 1 - 1 0 - - - - |  |  |  |  |  |  |  |
-|  | Dont baisse du taux maladie de 6 points | 1 | 1 | 1 - - - - - - - |  |  |  |  |  |  |  |
-|  | Structures d'aide sociale (CHRS / Emmaüs) | 8 | 8 | 3 - 4 1 - - - - |  |  |  |  |  |  |  |
-|  | Volontariat pour l’insertion (part régime obligatoire de base de la sécurité sociale) | - | - | - - - - - - - - |  |  |  |  |  |  |  |
-|  | Association intermédiaires | - | - | - - - - - - - - |  |  |  |  |  |  |  |
-|  | Exonération Ateliers chantiers d'insertion - ACI - secteur public uniquement | 15 | 15 | 7 - 5 3 - - - - |  |  |  |  |  |  |  |
-|  | MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES | 516 | 370 | 116 11 184 55 4 2 52 93 |  |  |  |  |  |  |  |
-| › | Exonération travailleurs occasionnels demandeurs d'emploi Dont baisse du taux maladie de 6 points | 516 | 370 | 116 11 184 55 4 2 52 93 |  |  |  |  |  |  |  |
-|  |  | - | - - - - - - - - - |  |  |  |  |  |  |  |  |
-|  | MISSION OUTRE-MER | 1 443 | 1 098 | 552 3 405 128 10 11 137 197 |  |  |  |  |  |  |  |
-|  | Contrat d'accès à l'emploi en outre mer (CAEDOM) | 0 | 0 | 0 0 0 0 - - - - |  |  |  |  |  |  |  |
-|  | Entreprises implantées en outre mer Dont baisse du taux maladie de 6 points | 1 350 259 | 1 005 259 | 511 1 363 120 10 11 137 197 259 - - - - - - - |  |  |  |  |  |  |  |
-|  | Travailleurs indépendants implantés en outre mer | 74 | 74 | 33 - 36 5 - - - - |  |  |  |  |  |  |  |
-|  | Déduction forfaitaire pour les particuliers employeurs dans les DOM | 19 | 19 | 8 1 6 3 - - - - |  |  |  |  |  |  |  |
-|  | MISSION CULTURE | 18 | 18 | 0 - 17 0 - - - - |  |  |  |  |  |  |  |
-|  | Contribution diffuseur MDA Prise en charge d'une fraction des cotisations vieillesse pour les artistes-auteurs | 0 17 | 0 17 | 0 - 0 0 - - - - - - 17 - - - - - |  |  |  |  |  |  |  |
-|  | MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES | 65 | 52 | 18 - 23 11 - - 13 - |  |  |  |  |  |  |  |
-| › | Exonération de cotisations AF pour les entreprises maritimes | 24 | 11 | - - - 11 - - |  |  |  |  |  | 13 - |  |
-| › | Exonération en faveur des marins salariés | 41 | 41 | 18 - 23 - - - |  |  |  |  |  | - - |  |
-|  | MISSION MÉDIAS, LIVRES ET INDUSTRIES CULTURELLES | 10 | 10 | 3 - 5 2 - - - - |  |  |  |  |  |  |  |
-| › | Porteurs de presse | 10 | 10 | 3 - 5 2 - - - - |  |  |  |  |  |  |  |
-|  | MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR | 226 | 226 | 103 - 82 41 - - - - |  |  |  |  |  |  |  |
-| › | Jeunes entreprises innovantes | 224 | 224 | 101 - 82 41 - - - - |  |  |  |  |  |  |  |
-| › | Jeunes entreprises universitaires | 2 | 2 | 1 - 1 0 - - - - |  |  |  |  |  |  |  |
-|  | MISSION COHÉSION DES TERRITOIRES | 5 | 5 | 2 - 2 1 - 0 - - |  |  |  |  |  |  |  |
-| › | Création d'emplois en zones de redynamisation urbaine (ZRU) | - | - | - - - - - - - - |  |  |  |  |  |  |  |
-| › | Création d'emplois en Zones Franches Urbaines (ZFU) | 5 | 5 | 2 - 2 1 - 0 - - |  |  |  |  |  |  |  |
-|  | MISSION SPORT | 3 | 3 | 1 0 1 0 - 0 - - |  |  |  |  |  |  |  |
-| › | Arbitres sportifs | 3 | 3 | 1 0 1 0 - 0 - - |  |  |  |  |  |  |  |
-|  | MISSION SANTÉ | - | - | - - - - - - - - |  |  |  |  |  |  |  |
-| › | Médecins en cumul emploi-retraite en zone de montagne sous-dense | - | - | - - - - - - - - |  |  |  |  |  |  |  |
-| › | EXONÉRATIONS CIBLÉES NON COMPENSÉES | 1 996 | 1 995 | 144 0 1 810 41 1 0 - - |  |  |  |  |  |  |  |
-| ›› | Apprentis loi de 1979 - Part Vieillesse non compensée | - | - | - - - - - - - - |  |  |  |  |  |  |  |
-| ›› | Exonération sur les heures supplémentaires - part salariale | 1 698 | 1 698 | - - 1 698 - - - |  |  |  |  |  | - - |  |
-| ›› | Stagiaires en milieu professionnel | 102 | 101 | 40 0 49 12 1 0 - - |  |  |  |  |  |  |  |
-| ›› | Contrats uniques d'insertion (CUI) / Contrats d'accompagnement dans l'emploi (CAE) - secteur public uniquement | 108 | 108 | 49 - 39 20 - - - - |  |  |  |  |  |  |  |
-| ›› | Contrat de sécurisation professionnelle | 51 | 51 | 46 - - 5 - - - - |  |  |  |  |  |  |  |
-| ›› | Exonération en faveur de jeunes chefs d'exploitations agricoles | 37 | 37 | 8 - 25 4 - - - - |  |  |  |  |  |  |  |
+|  | 2021 › Total ASSO | 2021 › Total ROBSS | 2021 › M | 2021 › AT | 2021 › V | 2021 › F | 2021 › A | 2021 › FNAL | 2021 › Unédic | 2021 › Agirc - Arrco |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ALLÈGEMENTS GÉNÉRAUX ET MESURES DE MODULATION DES TAUX | 61 149 | 51 757 | 29 431 | 40 | 9 689 | 12 320 | 277 | 299 | 3 740 | 5 352 |
+| Réduction générale des cotisations patronales de sécurité sociale/ AG | 29 078 | 19 687 | 6 488 | 40 | 9 689 | 3 192 | 277 | 299 | 3 740 | 5 352 |
+| Baisse du taux de cotisations d'allocations familiales | 7 611 | 7 611 | - | - | - | 7 611 | - | - | - | - |
+| Baisse du taux de cotisations d'allocations familiales pour les régimes spéciaux | - | - | - | - | - | - | - | - | - | - |
+| Baisse du taux de cotisations maladie des travailleurs indépendants | 873 | 873 | 873 | - | - | - | - | - | - | - |
+| Baisse du taux de cotisations d'allocations familiales travailleurs indépendants | 1 517 | 1 517 | - | - | - | 1 517 | - | - | - | - |
+| Baisse du taux de cotisation maladie de 6 points pour les régimes spéciaux (L.241.-2-1 CSS) | 250 | 250 | 250 | - | - | - | - | - | - | - |
+| Baisse du taux de cotisation maladie de 6 points (L. 241-2-1 CSS) Hors SAP, LODEOM, BER, ZRR et ZRD et | 21 820 | 21 820 | 21 820 | - | - | - | - | - | - | - |
+| TODE (2019 seulement) |  |  |  |  |  |  |  |  |  |  |
+| EXONERATIONS CIBLEES COMPENSEES ET NON COMPENSEES | 8 390 | 7 385 | 2 275 | 117 | 4 243 | 727 | 23 | 23 | 333 | 650 |
+| EXONÉRATIONS CIBLÉES COMPENSÉES | 6 394 | 5 389 | 2 131 | 117 | 2 432 | 687 | 23 | 22 | 333 | 650 |
+| MISSION TRAVAIL-EMPLOI | 4 108 | 3 607 | 1 336 | 102 | 1 712 | 448 | 9 | 10 | 132 | 360 |
+| Déductions sur les heures supplémentaires (entreprises de moins 20 salariés) | 577 | 577 | 181 | 74 | 241 | 81 | - | - | - | - |
+| Apprentissage | 579 | 396 | 34 | 0 | 347 | 14 | - | - | 5 | 178 |
+| Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) | 457 | 296 | 0 | - | 296 | - | - | - | - | 162 |
+| Dont exonérations salariales et patronales secteur public (loi 1992) | 108 | 87 | 31 | - | 43 | 13 | - | - | 5 | 17 |
+| Contrat de professionnalisation et contrats de formation agricole | 2 | 2 | 1 | 0 | 0 | 0 | - | - | - | - |
+| Aide aux créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACRE) | 344 | 344 | 92 | - | 249 | 3 | - | - | - | - |
+| Déduction forfaitaire service à la personne (métropole) | 370 | 370 | 156 | 26 | 125 | 63 | - | - | - | - |
+| Correspondants locaux de presse | - | - | - | - | - | - | - | - | - | - |
+| Aide à domicile employée par un particulier fragile | 865 | 865 | 392 | - | 315 | 158 | - | - | - | - |
+| Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile | 1 225 | 908 | 420 | 2 | 370 | 107 | 9 | 10 | 126 | 181 |
+| Dont baisse du taux maladie de 6 points | 202 | 202 | 202 | - | - | - | - | - | - | - |
+| ZRR embauche 1 au 50 salariés | 28 | 28 | 16 | - | 9 | 3 | - | - | - | - |
+| Dont baisse du taux maladie de 6 points | 9 | 9 | 9 | - | - | - | - | - | - | - |
+| ZRR pour organismes d'intérêt général | 82 | 82 | 29 | - | 41 | 13 | - | - | - | - |
+| Dont baisse du taux maladie de 6 points | 1 | 1 | 1 | - | - | - | - | - | - | - |
+| Bassins d'emploi à redynamiser (BER) | 11 | 11 | 5 | - | 4 | 1 | - | 0 | - | - |
+| Dont baisse du taux maladie de 6 points | 2 | 2 | 2 | - | - | - | - | - | - | - |
+| Zones de restructuration de la défense (ZRD) | 2 | 2 | 1 | - | 1 | 0 | - | - | - | - |
+| Dont baisse du taux maladie de 6 points | 1 | 1 | 1 | - | - | - | - | - | - | - |
+| Structures d'aide sociale (CHRS / Emmaüs) | 8 | 8 | 3 | - | 4 | 1 | - | - | - | - |
+| Volontariat pour l’insertion (part régime obligatoire de base de la sécurité sociale) | - | - | - | - | - | - | - | - | - | - |
+| Association intermédiaires | - | - | - | - | - | - | - | - | - | - |
+| Exonération Ateliers chantiers d'insertion - ACI - secteur public uniquement | 15 | 15 | 7 | - | 5 | 3 | - | - | - | - |
+| MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES | 516 | 370 | 116 | 11 | 184 | 55 | 4 | 2 | 52 | 93 |
+| Exonération travailleurs occasionnels demandeurs d'emploi | 516 | 370 | 116 | 11 | 184 | 55 | 4 | 2 | 52 | 93 |
+| Dont baisse du taux maladie de 6 points | - | - | - | - | - | - | - | - | - | - |
+| MISSION OUTRE-MER | 1 443 | 1 098 | 552 | 3 | 405 | 128 | 10 | 11 | 137 | 197 |
+| Contrat d'accès à l'emploi en outre mer (CAEDOM) | 0 | 0 | 0 | 0 | 0 | 0 | - | - | - | - |
+| Entreprises implantées en outre mer | 1 350 | 1 005 | 511 | 1 | 363 | 120 | 10 | 11 | 137 | 197 |
+| Dont baisse du taux maladie de 6 points | 259 | 259 | 259 | - | - | - | - | - | - | - |
+| Travailleurs indépendants implantés en outre mer | 74 | 74 | 33 | - | 36 | 5 | - | - | - | - |
+| Déduction forfaitaire pour les particuliers employeurs dans les DOM | 19 | 19 | 8 | 1 | 6 | 3 | - | - | - | - |
+| MISSION CULTURE | 18 | 18 | 0 | - | 17 | 0 | - | - | - | - |
+| Contribution diffuseur MDA | 0 | 0 | 0 | - | 0 | 0 | - | - | - | - |
+| Prise en charge d'une fraction des cotisations vieillesse pour les artistes-auteurs | 17 | 17 | - | - | 17 | - | - | - | - | - |
+| MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES | 65 | 52 | 18 | - | 23 | 11 | - | - | 13 | - |
+| Exonération de cotisations AF pour les entreprises maritimes | 24 | 11 | - | - | - | 11 | - | - | 13 | - |
+| Exonération en faveur des marins salariés | 41 | 41 | 18 | - | 23 | - | - | - | - | - |
+| MISSION MÉDIAS, LIVRES ET INDUSTRIES CULTURELLES | 10 | 10 | 3 | - | 5 | 2 | - | - | - | - |
+| Porteurs de presse | 10 | 10 | 3 | - | 5 | 2 | - | - | - | - |
+| MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR | 226 | 226 | 103 | - | 82 | 41 | - | - | - | - |
+| Jeunes entreprises innovantes | 224 | 224 | 101 | - | 82 | 41 | - | - | - | - |
+| Jeunes entreprises universitaires | 2 | 2 | 1 | - | 1 | 0 | - | - | - | - |
+| MISSION COHÉSION DES TERRITOIRES | 5 | 5 | 2 | - | 2 | 1 | - | 0 | - | - |
+| Création d'emplois en zones de redynamisation urbaine (ZRU) | - | - | - | - | - | - | - | - | - | - |
+| Création d'emplois en Zones Franches Urbaines (ZFU) | 5 | 5 | 2 | - | 2 | 1 | - | 0 | - | - |
+| MISSION SPORT | 3 | 3 | 1 | 0 | 1 | 0 | - | 0 | - | - |
+| Arbitres sportifs | 3 | 3 | 1 | 0 | 1 | 0 | - | 0 | - | - |
+| MISSION SANTÉ | - | - | - | - | - | - | - | - | - | - |
+| Médecins en cumul emploi-retraite en zone de montagne sous-dense | - | - | - | - | - | - | - | - | - | - |
+| EXONÉRATIONS CIBLÉES NON COMPENSÉES | 1 996 | 1 995 | 144 | 0 | 1 810 | 41 | 1 | 0 | - | - |
+| Apprentis loi de 1979 - Part Vieillesse non compensée | - | - | - | - | - | - | - | - | - | - |
+| Exonération sur les heures supplémentaires - part salariale | 1 698 | 1 698 | - | - | 1 698 | - | - | - | - | - |
+| Stagiaires en milieu professionnel | 102 | 101 | 40 | 0 | 49 | 12 | 1 | 0 | - | - |
+| Contrats uniques d'insertion (CUI) / Contrats d'accompagnement dans l'emploi (CAE) - secteur public uniquement | 108 | 108 | 49 | - | 39 | 20 | - | - | - | - |
+| Contrat de sécurisation professionnelle | 51 | 51 | 46 | - | - | 5 | - | - | - | - |
+| Exonération en faveur de jeunes chefs d'exploitations agricoles | 37 | 37 | 8 | - | 25 | 4 | - | - | - | - |
 
 * : HORS DISPOSITIFS EXCEPTIONNELS D’EXONÉRATIONS ET D’AIDES AU PAIEMENT EN FAVEUR DES ENTREPRISES FRAGILISÉES PAR LA CRISE
 <!-- /tableau -->

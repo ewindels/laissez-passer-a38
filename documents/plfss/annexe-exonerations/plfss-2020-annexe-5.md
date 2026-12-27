@@ -302,68 +302,72 @@ Les tableaux ci-après retracent l’évolution attendue entre 2018 et 2020 pour
 <!-- entete-page: INTRODUCTION -->
 <!-- pied-page: PLFSS 2020 - Annexe 5 • 11 -->
 
-###### (1) Coût des allègements généraux et des exonérations ciblées compensées – Champ ROBSS
+######
 
 <!-- tableau id=p011-t079 pages=11 -->
-2018 2019 (P) Evolution 2020 (P) Evolution
+(1) Coût des allègements généraux et des exonérations ciblées compensées – Champ ROBSS
 
-|  |  |  |  |  |  |  |
+| codes |  | 2018 | 2019 (P) | 2019 (P) › Evolution | 2020 (P) | 2020 (P) › Evolution |
 | --- | --- | --- | --- | --- | --- | --- |
 | codes | ALLEGEMENTS GENERAUX ET MESURES DE MODULATION DES TAUX | 32 432,72 | 51 100,61 | 58% | 52 264,98 | 2% |
-| › 01100 01101 01103 01102 01104 01105 02100 02100 02100 02105 04105 05100 07105 05105 05110 03100 03105 03120 03125 03310 02140 03315 03320 06105 03200 03205 03210 03225 07120 10100 10105 07100 04100 04100 03100 03115 07125 03130 | Réduction générale des cotisations patronales de sécurité sociale/ AG Baisse du taux de cotisations d'allocations familiales Baisse du taux de cotisations maladie des travailleurs indépendants Baisse du taux de cotisations d'allocations familiales travailleurs indépendants | 23 213,55 19 613,45 -16% 19 919,08 2% 7 496,31 7 718,95 3% 7 935,09 3% 648,71 651,27 0,4% 648,24 -0,5% 1 074,15 1 103,12 3% 1 132,38 3% |  |  |  |  |
-| › | Baisse du taux de cotisation maladie de 6 points (hors SAP, LODEOM, TODE, BER, ZRR et ZRD) |  | 22 013,82 - 22 630,21 3% |  |  |  |
-| › | EXONERATIONS CIBLEES COMPENSEES ET NON COMPENSEES | 7 211,50 7 878,24 9% 7 590,52 -4% |  |  |  |  |
-| › | EXONERATIONS CIBLEES COMPENSEES | 6 347,82 5 707,97 -10% 5 444,54 -5% |  |  |  |  |
-| › | MISSION TRAVAIL-EMPLOI | 4 541,27 3 906,89 -14% 3 736,77 -4% |  |  |  |  |
-| ›› | Déductions sur les heures supplémentaires (entreprises de moins 20 salariés) | 551,20 563,38 2% 569,04 1% |  |  |  |  |
-| ›› | Apprentissage Dont exonérations salariales secteur privé Dont exonérations salariales et patronales secteur public | 983,63 399,14 -59% 399,18 0% 912,19 304,10 -67% 295,56 -3% 71,44 95,04 33% 103,63 9% |  |  |  |  |
-| ›› |  |  |  | -67% 33% |  |  |
-| ›› | Contrat de professionnalisation et contrats de formation agricole | 19,20 0,80 |  | -96% |  |  |
-| ›› | Aide aux créateurs repreneurs d'entreprise (TI au réel et ME) Dont effet lié à la généralisation | 464,84 681,25 47% 763,39 12% |  |  |  |  |
-| ›› |  |  | 141,96 382,20 169% |  |  |  |
-| ›› | Déduction forfaitaire service à la personne (métropole) | 400,04 416,17 4% 559,27 |  |  |  | 34% |
-| ›› | Correspondants locaux de presse | 0,03 0,04 33% 0,04 0% |  |  |  |  |
-| ›› | Aide à domicile employée par un particulier fragile | 867,87 839,23 -3% 577,99 -31% |  |  |  |  |
-| ›› | Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile Dont baisse du taux maladie de 6 points | 886,36 839,93 -5% 711,16 -15% |  |  |  |  |
-| ›› |  |  | 192,95 191,22 |  |  | -1% |
-| ›› | ZRR embauche 1 au 50 salariés Dont baisse du taux maladie de 6 points | 28,45 35,08 23% 35,69 2% |  |  |  |  |
-| ›› |  |  | 8,64 8,69 1% |  |  |  |
-| ›› | ZRR pour organismes d'intérêt général Dont baisse du taux maladie de 6 points | 102,27 82,95 -19% 77,47 -7% |  |  |  |  |
-| ›› |  |  | 2,69 2,50 -7% |  |  |  |
-| › | Bassins d'emploi à redynamiser (BER) | 18,50 19,51 5% 19,47 0% |  |  |  |  |
-| ›› | Dont baisse du taux maladie de 6 points |  | 4,67 4,66 0% |  |  |  |
-| ›› | Zones de restructuration de la défense (ZRD) | 1,55 | 2,24 45% 2,08 -7% |  |  |  |
-| ›› | Dont baisse du taux maladie de 6 points |  | 0,87 0,86 -1% |  |  |  |
-| ›› | Structures d'aide sociale (CHRS / Emmaüs) | 11,45 10,50 -8% 10,59 1% |  |  |  |  |
-| ›› | Volontariat pour l’insertion (part régime obligatoire de base de la sécurité sociale) | 0,00 0,00 0,00 |  |  |  |  |
-| ›› | Association intermédiaires | 77,24 0,59 -99% |  |  |  |  |
-| ›› | Exonération Ateliers chantiers d'insertion - ACI - secteur public uniquement à compter de 2019 | 128,66 16,08 -87% 11,39 -29% |  |  |  |  |
-| › | MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES | 394,57 409,62 4% 298,96 -27% |  |  |  |  |
-| ›› | Exonération travailleurs occasionnels demandeurs d'emploi Dont baisse du taux maladie de 6 points | 394,57 | 409,62 4% 298,96 |  |  | -27% |
-| ›› |  |  | 115,78 0,00 -100% |  |  |  |
-| › | MISSION OUTRE-MER | 1 108,09 1 093,97 -1% 1 109,23 1% |  |  |  |  |
-| ›› | Contrat d'accès à l'emploi en outre mer (CAEDOM) | 0,98 0,40 -59% 0,24 -41% |  |  |  |  |
-| ›› | Entreprises implantées en outre mer Dont baisse du taux maladie de 6 points | 971 | 950,99 -2% 971,18 2% |  |  |  |
-| ›› |  |  | 223,02 232,50 4% |  |  |  |
-| ›› | Travailleurs indépendants implantés en outre mer | 117 | 123,02 5% 118,31 -4% |  |  |  |
-| ›› | Déduction forfaitaire pour les particuliers employeurs dans les DOM | 19,17 19,56 2% 19,51 0% |  |  |  |  |
-| › | MISSION CULTURE | 0,15 2,01 1281% 2,01 - |  |  |  |  |
-| ›› | Contribution diffuseur MDA | 0,15 | 2,01 1281% 2,01 |  |  |  |
-| › | MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES | 53,44 53,71 1% 53,37 -1% |  |  |  |  |
-| ›› | Exonération de cotisations AF pour les entreprises maritimes | 12,11 12,71 5% 12,37 -3% |  |  |  |  |
-| ›› | Exonération en faveur des marins salariés | 41,33 41,00 -1% 41,00 0% |  |  |  |  |
-| › | MISSION MEDIAS, LIVRES ET INDUSTRIES CULTURELLES | 15,14 12,61 -17% 11,07 -12% |  |  |  |  |
-| ›› | Porteurs de presse | 15,14 12,61 -17% 11,07 -12% |  |  |  |  |
-| › | MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR | 206,13 214,29 4% 224,53 5% |  |  |  |  |
-| ›› | Jeunes entreprises innovantes | 204,82 212,96 4% 223,26 5% |  |  |  |  |
-| ›› | Jeunes entreprises universitaires | 1,31 1,33 2% 1,27 -5% |  |  |  |  |
-| › | MISSION COHESION DES TERRITOIRES | 28,43 14,65 -48% 8,60 -41% |  |  |  |  |
-| ›› | Création d'emplois en zones de redynamisation urbaine (ZRU) | 0,50 0,00 -100% 0,00 |  |  |  |  |
-| ›› | Création d'emplois en Zones Franches Urbaines (ZFU) | 27,93 14,65 -48% 8,60 -41% |  |  |  |  |
-| › | MISSION SPORT | 0,61 0,20 -67% 0,00 -100% |  |  |  |  |
-| ›› | Arbitres sportifs | 0,61 0,20 -67% |  |  | 0,00 | -100% |
-| › | MISSION SANTE | 0,00 0,00 0,00 |  |  |  |  |
-| › | Médecins en cumul emploi-retraite en zone de montagne sous-dense | 0,00 0,00 0,00 |  |  |  |  |
+| 01100 | Réduction générale des cotisations patronales de sécurité sociale/ AG | 23 213,55 | 19 613,45 | -16% | 19 919,08 | 2% |
+| 01101 | Baisse du taux de cotisations d'allocations familiales | 7 496,31 | 7 718,95 | 3% | 7 935,09 | 3% |
+| 01103 | Baisse du taux de cotisations maladie des travailleurs indépendants | 648,71 | 651,27 | 0,4% | 648,24 | -0,5% |
+| 01102 | Baisse du taux de cotisations d'allocations familiales travailleurs indépendants | 1 074,15 | 1 103,12 | 3% | 1 132,38 | 3% |
+| 01104 | Baisse du taux de cotisation maladie de 6 points (hors SAP, LODEOM, TODE, BER, ZRR et ZRD) |  | 22 013,82 | - | 22 630,21 | 3% |
+|  | EXONERATIONS CIBLEES COMPENSEES ET NON COMPENSEES | 7 211,50 | 7 878,24 | 9% | 7 590,52 | -4% |
+|  | EXONERATIONS CIBLEES COMPENSEES | 6 347,82 | 5 707,97 | -10% | 5 444,54 | -5% |
+|  | MISSION TRAVAIL-EMPLOI | 4 541,27 | 3 906,89 | -14% | 3 736,77 | -4% |
+| 01105 | Déductions sur les heures supplémentaires (entreprises de moins 20 salariés) | 551,20 | 563,38 | 2% | 569,04 | 1% |
+| 02100 | Apprentissage | 983,63 | 399,14 | -59% | 399,18 | 0% |
+| 02100 | Dont exonérations salariales secteur privé | 912,19 | 304,10 | -67% | 295,56 | -3% |
+| 02100 | Dont exonérations salariales et patronales secteur public | 71,44 | 95,04 | 33% | 103,63 | 9% |
+| 02105 | Contrat de professionnalisation et contrats de formation agricole | 19,20 | 0,80 | -96% |  |  |
+| 04105 | Aide aux créateurs repreneurs d'entreprise (TI au réel et ME) | 464,84 | 681,25 | 47% | 763,39 | 12% |
+|  | Dont effet lié à la généralisation |  | 141,96 |  | 382,20 | 169% |
+| 05100 | Déduction forfaitaire service à la personne (métropole) | 400,04 | 416,17 | 4% | 559,27 | 34% |
+| 07105 | Correspondants locaux de presse | 0,03 | 0,04 | 33% | 0,04 | 0% |
+| 05105 | Aide à domicile employée par un particulier fragile | 867,87 | 839,23 | -3% | 577,99 | -31% |
+| 05110 | Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile | 886,36 | 839,93 | -5% | 711,16 | -15% |
+|  | Dont baisse du taux maladie de 6 points |  | 192,95 |  | 191,22 | -1% |
+| 03100 | ZRR embauche 1 au 50 salariés | 28,45 | 35,08 | 23% | 35,69 | 2% |
+|  | Dont baisse du taux maladie de 6 points |  | 8,64 |  | 8,69 | 1% |
+| 03105 | ZRR pour organismes d'intérêt général | 102,27 | 82,95 | -19% | 77,47 | -7% |
+|  | Dont baisse du taux maladie de 6 points |  | 2,69 |  | 2,50 | -7% |
+| 03120 | Bassins d'emploi à redynamiser (BER) | 18,50 | 19,51 | 5% | 19,47 | 0% |
+|  | Dont baisse du taux maladie de 6 points |  | 4,67 |  | 4,66 | 0% |
+| 03125 | Zones de restructuration de la défense (ZRD) | 1,55 | 2,24 | 45% | 2,08 | -7% |
+|  | Dont baisse du taux maladie de 6 points |  | 0,87 |  | 0,86 | -1% |
+| 03310 | Structures d'aide sociale (CHRS / Emmaüs) | 11,45 | 10,50 | -8% | 10,59 | 1% |
+| 02140 | Volontariat pour l’insertion (part régime obligatoire de base de la sécurité sociale) | 0,00 | 0,00 |  | 0,00 |  |
+| 03315 | Association intermédiaires | 77,24 | 0,59 | -99% |  |  |
+| 03320 | Exonération Ateliers chantiers d'insertion - ACI - secteur public uniquement à compter de 2019 | 128,66 | 16,08 | -87% | 11,39 | -29% |
+|  | MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES | 394,57 | 409,62 | 4% | 298,96 | -27% |
+| 06105 | Exonération travailleurs occasionnels demandeurs d'emploi | 394,57 | 409,62 | 4% | 298,96 | -27% |
+|  | Dont baisse du taux maladie de 6 points |  | 115,78 |  | 0,00 | -100% |
+|  | MISSION OUTRE-MER | 1 108,09 | 1 093,97 | -1% | 1 109,23 | 1% |
+| 03200 | Contrat d'accès à l'emploi en outre mer (CAEDOM) | 0,98 | 0,40 | -59% | 0,24 | -41% |
+| 03205 | Entreprises implantées en outre mer | 971 | 950,99 | -2% | 971,18 | 2% |
+|  | Dont baisse du taux maladie de 6 points |  | 223,02 |  | 232,50 | 4% |
+| 03210 | Travailleurs indépendants implantés en outre mer | 117 | 123,02 | 5% | 118,31 | -4% |
+| 03225 | Déduction forfaitaire pour les particuliers employeurs dans les DOM | 19,17 | 19,56 | 2% | 19,51 | 0% |
+|  | MISSION CULTURE | 0,15 | 2,01 | 1281% | 2,01 | - |
+| 07120 | Contribution diffuseur MDA | 0,15 | 2,01 | 1281% | 2,01 |  |
+|  | MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES | 53,44 | 53,71 | 1% | 53,37 | -1% |
+| 10100 | Exonération de cotisations AF pour les entreprises maritimes | 12,11 | 12,71 | 5% | 12,37 | -3% |
+| 10105 | Exonération en faveur des marins salariés | 41,33 | 41,00 | -1% | 41,00 | 0% |
+|  | MISSION MEDIAS, LIVRES ET INDUSTRIES CULTURELLES | 15,14 | 12,61 | -17% | 11,07 | -12% |
+| 07100 | Porteurs de presse | 15,14 | 12,61 | -17% | 11,07 | -12% |
+|  | MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR | 206,13 | 214,29 | 4% | 224,53 | 5% |
+| 04100 | Jeunes entreprises innovantes | 204,82 | 212,96 | 4% | 223,26 | 5% |
+| 04100 | Jeunes entreprises universitaires | 1,31 | 1,33 | 2% | 1,27 | -5% |
+|  | MISSION COHESION DES TERRITOIRES | 28,43 | 14,65 | -48% | 8,60 | -41% |
+| 03100 | Création d'emplois en zones de redynamisation urbaine (ZRU) | 0,50 | 0,00 | -100% | 0,00 |  |
+| 03115 | Création d'emplois en Zones Franches Urbaines (ZFU) | 27,93 | 14,65 | -48% | 8,60 | -41% |
+|  | MISSION SPORT | 0,61 | 0,20 | -67% | 0,00 | -100% |
+| 07125 | Arbitres sportifs | 0,61 | 0,20 | -67% | 0,00 | -100% |
+|  | MISSION SANTE | 0,00 | 0,00 |  | 0,00 |  |
+| 03130 | Médecins en cumul emploi-retraite en zone de montagne sous-dense | 0,00 | 0,00 |  | 0,00 |  |
 <!-- /tableau -->
 
 Champ ROBSS, Dispositifs en M€, en droits constatés
@@ -372,50 +376,52 @@ Champ ROBSS, Dispositifs en M€, en droits constatés
 <!-- entete-page: INTRODUCTION -->
 <!-- pied-page: 12 • PLFSS 2020 - Annexe 5 -->
 
-###### (2) Coût des exonérations ciblées non compensées – champ ROBSS
+######
 
 <!-- tableau id=p012-t079 pages=12 -->
-2018 2019 (P) Evolution 2020 (P) Evolution
+(2) Coût des exonérations ciblées non compensées – champ ROBSS
 
-| 02100 01106 02110 03305 13135 06110 | EXONERATIONS CIBLEES NON COMPENSEES › Apprentis loi de 1979 - Part Vieillesse non compensée | 863,67 2 170,28 151% 2 145,98 -1% › 108,54 0,08 -100% | 863,67 2 170,28 151% 2 145,98 -1% › 108,54 0,08 -100% | 863,67 2 170,28 151% 2 145,98 -1% | 863,67 2 170,28 151% 2 145,98 -1% |
-| --- | --- | --- | --- | --- | --- |
-|  | Exonération sur les heures supplémentaires - part salariale |  | 1 789,86 | 1 810,79 | 1% |
-|  | Stagiaires en milieu professionnel | 113,63 100,10 -12% 102,78 3% |  |  |  |
-|  | Contrats uniques d'insertion (CUI) / Contrats d'accompagnement dans l'emploi (CAE) - secteur public uniquement à compter de 2019 | 551,05 196,75 -64% 156,39 -21% |  |  |  |
-|  | Contrat de sécurisation professionnelle | 59,24 52,58 -11% 45,42 -14% |  |  |  |
-|  | Exonération en faveur de jeunes chefs d'exploitations agricoles | 31,22 30,91 -1% 30,60 -1% |  |  |  |
+| codes |  | 2018 | 2019 (P) | 2019 (P) › Evolution | 2020 (P) | 2020 (P) › Evolution |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | EXONERATIONS CIBLEES NON COMPENSEES | 863,67 | 2 170,28 | 151% | 2 145,98 | -1% |
+| 02100 | Apprentis loi de 1979 - Part Vieillesse non compensée | 108,54 | 0,08 | -100% |  |  |
+| 01106 | Exonération sur les heures supplémentaires - part salariale |  | 1 789,86 |  | 1 810,79 | 1% |
+| 02110 | Stagiaires en milieu professionnel | 113,63 | 100,10 | -12% | 102,78 | 3% |
+| 03305 | Contrats uniques d'insertion (CUI) / Contrats d'accompagnement dans l'emploi (CAE) - secteur public uniquement à compter de 2019 | 551,05 | 196,75 | -64% | 156,39 | -21% |
+| 13135 | Contrat de sécurisation professionnelle | 59,24 | 52,58 | -11% | 45,42 | -14% |
+| 06110 | Exonération en faveur de jeunes chefs d'exploitations agricoles | 31,22 | 30,91 | -1% | 30,60 | -1% |
 <!-- /tableau -->
 
 Champ ROBSS, Dispositifs en M€, en droits constatés
 
-###### (3) Coût des allègements généraux et des exonérations ciblées compensées et non compensées – champ hors ROBSS
+######
 
 <!-- tableau id=p012-t222 pages=12 -->
-2018 2019 (P) 2020 (P) Evolution
+(3) Coût des allègements généraux et des exonérations ciblées compensées et non compensées – champ hors ROBSS
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| codes | ALLEGEMENTS GENERAUX ET MESURES DE MODULATION DES TAUX | 593,35 | 7 200,77 | 10 127,95 41% |
-| › 01100 02100 02100 02100 05110 06105 03205 10100 03115 07125 02110 | Réduction générale des cotisations patronales de sécurité sociale/ AG | 593,35 7 200,77 10 027,03 39% |  |  |
-| › | EXONERATIONS CIBLEES COMPENSEES ET NON COMPENSEES | 2,78 1 011,99 955,09 -6% |  |  |
-| › | EXONERATIONS CIBLEES COMPENSEES | 1,72 1 010,89 953,97 -6% |  |  |
-| › | MISSION TRAVAIL-EMPLOI | 1,59 473,31 405,99 -14% |  |  |
-| ›› | Apprentissage Dont exonérations salariales secteur privé Dont exonérations salariales et patronales secteur public | 1,59 183,28 181,94 -1% |  |  |
-| ›› |  | 1,59 | 151,59 149,93 -1% |  |
-| ›› |  | - | 31,69 32,01 1% |  |
-| ›› | Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile | - | 290,03 224,05 -23% |  |
-| › | MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES | - 145,37 147,91 2% |  |  |
-| ›› | Exonération travailleurs occasionnels demandeurs d'emploi | - | 145,37 147,91 2% |  |
-| › | MISSION OUTRE-MER | - 377,15 385,51 2% |  |  |
-| ›› | Entreprises implantées en outre mer | - | 377,15 385,51 2% |  |
-| › | MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES | - 14,93 14,52 -3% |  |  |
-| ›› | Exonération de cotisations AF pour les entreprises maritimes | - 14,93 14,52 -3% |  |  |
-| › | MISSION COHESION DES TERRITOIRES | 0,12 0,14 0,05 -66% |  |  |
-| ›› | Création d'emplois en Zones Franches Urbaines (ZFU) | 0,12 0,14 0,05 -66% |  |  |
-| › | MISSION SPORT | 0,01 0,00 - |  |  |
-| ›› | Arbitres sportifs | 0,01 0,00 |  | - |
-| › | EXONERATIONS CIBLEES NON COMPENSEES | 1,06 1,09 1,12 3% |  |  |
-| › | Stagiaires en milieu professionnel | 1,06 1,09 1,12 3% |  |  |
+| codes |  | 2018 | 2019 (P) | 2020 (P) | Evolution |
+| --- | --- | --- | --- | --- | --- |
+| codes | ALLEGEMENTS GENERAUX ET MESURES DE MODULATION DES TAUX | 593,35 | 7 200,77 | 10 127,95 | 41% |
+| 01100 | Réduction générale des cotisations patronales de sécurité sociale/ AG | 593,35 | 7 200,77 | 10 027,03 | 39% |
+|  | EXONERATIONS CIBLEES COMPENSEES ET NON COMPENSEES | 2,78 | 1 011,99 | 955,09 | -6% |
+|  | EXONERATIONS CIBLEES COMPENSEES | 1,72 | 1 010,89 | 953,97 | -6% |
+|  | MISSION TRAVAIL-EMPLOI | 1,59 | 473,31 | 405,99 | -14% |
+| 02100 | Apprentissage | 1,59 | 183,28 | 181,94 | -1% |
+| 02100 | Dont exonérations salariales secteur privé | 1,59 | 151,59 | 149,93 | -1% |
+| 02100 | Dont exonérations salariales et patronales secteur public | - | 31,69 | 32,01 | 1% |
+| 05110 | Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile | - | 290,03 | 224,05 | -23% |
+|  | MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES | - | 145,37 | 147,91 | 2% |
+| 06105 | Exonération travailleurs occasionnels demandeurs d'emploi | - | 145,37 | 147,91 | 2% |
+|  | MISSION OUTRE-MER | - | 377,15 | 385,51 | 2% |
+| 03205 | Entreprises implantées en outre mer | - | 377,15 | 385,51 | 2% |
+|  | MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES | - | 14,93 | 14,52 | -3% |
+| 10100 | Exonération de cotisations AF pour les entreprises maritimes | - | 14,93 | 14,52 | -3% |
+|  | MISSION COHESION DES TERRITOIRES | 0,12 | 0,14 | 0,05 | -66% |
+| 03115 | Création d'emplois en Zones Franches Urbaines (ZFU) | 0,12 | 0,14 | 0,05 | -66% |
+|  | MISSION SPORT | 0,01 | 0,00 | - |  |
+| 07125 | Arbitres sportifs | 0,01 | 0,00 | - |  |
+|  | EXONERATIONS CIBLEES NON COMPENSEES | 1,06 | 1,09 | 1,12 | 3% |
+| 02110 | Stagiaires en milieu professionnel | 1,06 | 1,09 | 1,12 | 3% |
 <!-- /tableau -->
 
 Champs FNAL, CNSA, Unédic et AGIRC-ARRCO
@@ -457,7 +463,7 @@ en M€
 <!-- tableau id=p013-t097 pages=13 -->
 (5) Coût prévisionnel 2020 des allègements généraux et des exonérations ciblées compensées  et non compensées – champ ROBSS et hors ROBSS
 
-|  | Total ASSO | Total ROBSS | M | AT | V | 2020 F | FNAL | CNSA | Unédic | Agirc-Arrco |
+|  | 2020 › Total ASSO | 2020 › Total ROBSS | 2020 › M | 2020 › AT | 2020 › V | 2020 › F | 2020 › FNAL | 2020 › CNSA | 2020 › Unédic | 2020 › Agirc-Arrco |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ALLEGEMENTS GENERAUX ET MESURES DE MODULATION DES TAUX | 62 292,02 | 52 264,98 | 29 936,15 | 40,99 | 9 939,09 | 12 348,75 | 307,65 | 285,22 | 3 861,11 | 5 573,07 |
 | Réduction générale des cotisations patronales de sécurité sociale/ AG | 29 946,11 | 19 919,08 | 6 657,71 | 40,99 | 9 939,09 | 3 281,29 | 307,65 | 285,22 | 3 861,11 | 5 573,07 |
@@ -469,62 +475,63 @@ en M€
 | EXONERATIONS CIBLEES COMPENSEES ET NON COMPENSEES | 8 545,61 | 7 590,52 | 2 196,42 | 133,01 | 4 544,83 | 716,26 | 20,21 | 21,75 | 331,73 | 581,41 |
 | EXONERATIONS CIBLEES COMPENSEES | 6 398,51 | 5 444,54 | 2 040,34 | 133,01 | 2 605,79 | 665,40 | 19,93 | 20,91 | 331,73 | 581,41 |
 | MISSION TRAVAIL-EMPLOI | 4 142,76 | 3 736,77 | 1 287,15 | 119,47 | 1 920,29 | 409,86 | 7,14 | 6,45 | 102,08 | 290,32 |
-| › Déductions sur les heures supplémentaires (entreprises de moins 20 salariés) | 569,04 | 569,04 | 166,55 | 78,12 | 237,31 | 87,06 | - | - |  |  |
-| › Apprentissage | 581,13 | 399,18 | 39,43 | - | 344,64 | 15,11 | - | - | 11,66 | 170,28 |
+| Déductions sur les heures supplémentaires (entreprises de moins 20 salariés) | 569,04 | 569,04 | 166,55 | 78,12 | 237,31 | 87,06 | - | - |  |  |
+| Apprentissage | 581,13 | 399,18 | 39,43 | - | 344,64 | 15,11 | - | - | 11,66 | 170,28 |
 | Dont exonérations salariales secteur privé | 445,49 | 295,56 | 2,01 | - | 293,54 | - | - | - |  | 149,93 |
 | Dont exonérations salariales et patronales secteur public | 135,63 | 103,63 | 37,42 | - | 51,09 | 15,11 | - | - | 11,66 | 20,35 |
-| › Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) | 763,39 | 763,39 | 167,25 | - | 590,32 | 5,82 | - | - |  |  |
+| Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) | 763,39 | 763,39 | 167,25 | - | 590,32 | 5,82 | - | - |  |  |
 | Dont effet lié à la généralisation | 382,20 | 382,20 | 80,05 | - | 301,47 | 0,68 | - | - |  |  |
-| › Déduction forfaitaire service à la personne (métropole) | 559,27 | 559,27 | 234,54 | 40,22 | 189,61 | 94,90 | - | - |  |  |
-| › Correspondants locaux de presse | 0,04 | 0,04 | - | - | 0,04 | - | - | - |  |  |
-| › Aide à domicile employée par un particulier fragile | 577,99 | 577,99 | 261,67 | - | 210,38 | 105,94 | - | - |  |  |
-| › Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile | 935,21 | 711,16 | 353,17 | 1,13 | 279,61 | 77,24 | 7,14 | 6,45 | 90,43 | 120,03 |
+| Déduction forfaitaire service à la personne (métropole) | 559,27 | 559,27 | 234,54 | 40,22 | 189,61 | 94,90 | - | - |  |  |
+| Correspondants locaux de presse | 0,04 | 0,04 | - | - | 0,04 | - | - | - |  |  |
+| Aide à domicile employée par un particulier fragile | 577,99 | 577,99 | 261,67 | - | 210,38 | 105,94 | - | - |  |  |
+| Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile | 935,21 | 711,16 | 353,17 | 1,13 | 279,61 | 77,24 | 7,14 | 6,45 | 90,43 | 120,03 |
 | Dont baisse du taux maladie de 6 points | 191,22 | 191,22 | 191,22 | - | - | - | - | - |  |  |
-| › ZRR embauche 1 au 50 salariés | 35,69 | 35,69 | 17,61 | - | 13,56 | 4,52 | - | - |  |  |
+| ZRR embauche 1 au 50 salariés | 35,69 | 35,69 | 17,61 | - | 13,56 | 4,52 | - | - |  |  |
 | Dont baisse du taux maladie de 6 points | 8,69 | 8,69 | 8,69 | - | - | - | - | - |  |  |
-| › ZRR pour organismes d'intérêt général | 77,47 | 77,47 | 27,33 | - | 37,38 | 12,75 | - | - |  |  |
+| ZRR pour organismes d'intérêt général | 77,47 | 77,47 | 27,33 | - | 37,38 | 12,75 | - | - |  |  |
 | Dont baisse du taux maladie de 6 points | 2,50 | 2,50 | 2,50 | - | - | - | - | - |  |  |
-| › Bassins d'emploi à redynamiser (BER) | 19,47 | 19,47 | 9,61 | - | 7,38 | 2,48 | - | - |  |  |
+| Bassins d'emploi à redynamiser (BER) | 19,47 | 19,47 | 9,61 | - | 7,38 | 2,48 | - | - |  |  |
 | Dont baisse du taux maladie de 6 points | 4,66 | 4,66 | 4,66 | - | - | - | - | - |  |  |
-| › Zones de restructuration de la défense (ZRD) | 2,08 | 2,08 | 1,28 | - | 0,61 | 0,20 | - | - |  |  |
+| Zones de restructuration de la défense (ZRD) | 2,08 | 2,08 | 1,28 | - | 0,61 | 0,20 | - | - |  |  |
 | Dont baisse du taux maladie de 6 points | 0,86 | 0,86 | 0,86 | - | - | - | - | - |  |  |
-| › Structures d'aide sociale (CHRS / Emmaüs) | 10,59 | 10,59 | 3,55 | 0,00 | 5,30 | 1,75 | - | - |  |  |
-| › Volontariat pour l’insertion (part régime obligatoire de base de la sécurité sociale) | - | - | - | - | - | - | - | - |  |  |
-| › Exonération Ateliers chantiers d'insertion - ACI - secteur public uniquement à compter de 2019 | 11,39 | 11,39 | 5,16 | - | 4,15 | 2,08 | - | - |  |  |
+| Structures d'aide sociale (CHRS / Emmaüs) | 10,59 | 10,59 | 3,55 | 0,00 | 5,30 | 1,75 | - | - |  |  |
+| Volontariat pour l’insertion (part régime obligatoire de base de la sécurité sociale) | - | - | - | - | - | - | - | - |  |  |
+| Exonération Ateliers chantiers d'insertion - ACI - secteur public uniquement à compter de 2019 | 11,39 | 11,39 | 5,16 | - | 4,15 | 2,08 | - | - |  |  |
 | MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES | 446,87 | 298,96 | 96,53 | 10,76 | 144,10 | 47,57 | 1,38 | 4,14 | 72,63 | 69,76 |
-| › Exonération travailleurs occasionnels demandeurs d'emploi | 446,87 | 298,96 | 96,53 | 10,76 | 144,10 | 47,57 | 1,38 | 4,14 | 72,63 | 69,76 |
+| Exonération travailleurs occasionnels demandeurs d'emploi | 446,87 | 298,96 | 96,53 | 10,76 | 144,10 | 47,57 | 1,38 | 4,14 | 72,63 | 69,76 |
 | Dont baisse du taux maladie de 6 points | - | - | - | - | - | - | - | - |  |  |
 | MISSION OUTRE-MER | 1 494,74 | 1 109,23 | 528,77 | 2,78 | 426,89 | 150,79 | 11,36 | 10,33 | 142,50 | 221,33 |
-| › Contrat d'accès à l'emploi en outre mer (CAEDOM) | 0,24 | 0,24 | 0,12 | - | 0,09 | 0,03 | - | - |  |  |
-| › Entreprises implantées en outre mer | 1 356,69 | 971,18 | 493,00 | 1,38 | 376,72 | 100,07 | 11,36 | 10,33 | 142,50 | 221,33 |
+| Contrat d'accès à l'emploi en outre mer (CAEDOM) | 0,24 | 0,24 | 0,12 | - | 0,09 | 0,03 | - | - |  |  |
+| Entreprises implantées en outre mer | 1 356,69 | 971,18 | 493,00 | 1,38 | 376,72 | 100,07 | 11,36 | 10,33 | 142,50 | 221,33 |
 | Dont baisse du taux maladie de 6 points | 232,50 | 232,50 | 232,50 | - | - | - | - | - |  |  |
-| › Travailleurs indépendants implantés en outre mer | 118,31 | 118,31 | 27,44 | - | 43,49 | 47,37 | - | - |  |  |
-| › Déduction forfaitaire pour les particuliers employeurs dans les DOM | 19,51 | 19,51 | 8,20 | 1,40 | 6,59 | 3,31 | - | - |  |  |
+| Travailleurs indépendants implantés en outre mer | 118,31 | 118,31 | 27,44 | - | 43,49 | 47,37 | - | - |  |  |
+| Déduction forfaitaire pour les particuliers employeurs dans les DOM | 19,51 | 19,51 | 8,20 | 1,40 | 6,59 | 3,31 | - | - |  |  |
 | MISSION CULTURE | 2,01 | 2,01 | 0,97 | - | 0,40 | 0,64 | - | - |  |  |
-| › Contribution diffuseur MDA | 2,01 | 2,01 | 0,97 | - | 0,40 | 0,64 | - | - |  |  |
+| Contribution diffuseur MDA | 2,01 | 2,01 | 0,97 | - | 0,40 | 0,64 | - | - |  |  |
 | MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES | 67,88 | 53,37 | 18,11 | - | 22,89 | 12,37 | - | - | 14,52 |  |
-| › Exonération de cotisations AF pour les entreprises maritimes | 26,88 | 12,37 | - | - | - | 12,37 | - | - | 14,52 |  |
-| › Exonération en faveur des marins salariés | 41,00 | 41,00 | 18,11 | - | 22,89 | - | - | - |  |  |
+| Exonération de cotisations AF pour les entreprises maritimes | 26,88 | 12,37 | - | - | - | 12,37 | - | - | 14,52 |  |
+| Exonération en faveur des marins salariés | 41,00 | 41,00 | 18,11 | - | 22,89 | - | - | - |  |  |
 | MISSION MEDIAS, LIVRES ET INDUSTRIES CULTURELLES | 11,07 | 11,07 | 3,71 | - | 5,54 | 1,83 | - | - |  |  |
-| › Porteurs de presse | 11,07 | 11,07 | 3,71 | - | 5,54 | 1,83 | - | - |  |  |
+| Porteurs de presse | 11,07 | 11,07 | 3,71 | - | 5,54 | 1,83 | - | - |  |  |
 | MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR | 224,53 | 224,53 | 101,70 | - | 81,75 | 41,07 | - | - |  |  |
-| › Jeunes entreprises innovantes | 223,26 | 223,26 | 101,13 | - | 81,29 | 40,84 | - | - |  |  |
-| › Jeunes entreprises universitaires | 1,27 | 1,27 | 0,57 | - | 0,46 | 0,23 | - | - |  |  |
+| Jeunes entreprises innovantes | 223,26 | 223,26 | 101,13 | - | 81,29 | 40,84 | - | - |  |  |
+| Jeunes entreprises universitaires | 1,27 | 1,27 | 0,57 | - | 0,46 | 0,23 | - | - |  |  |
 | MISSION COHESION DES TERRITOIRES | 8,64 | 8,60 | 3,40 | - | 3,93 | 1,28 | 0,05 | - |  |  |
-| › Création d'emplois en zones de redynamisation urbaine (ZRU) | - | - | - | - | - | - | - | - |  |  |
-| › Création d'emplois en Zones Franches Urbaines (ZFU) | 8,64 | 8,60 | 3,40 | - | 3,93 | 1,28 | 0,05 | - |  |  |
+| Création d'emplois en zones de redynamisation urbaine (ZRU) | - | - | - | - | - | - | - | - |  |  |
+| Création d'emplois en Zones Franches Urbaines (ZFU) | 8,64 | 8,60 | 3,40 | - | 3,93 | 1,28 | 0,05 | - |  |  |
 | MISSION SPORT | - | - | - | - | - | - | - | - |  |  |
-| › Arbitres sportifs | - | - | - | - | - | - | - | - |  |  |
+| Arbitres sportifs | - | - | - | - | - | - | - | - |  |  |
 | MISSION SANTE | - | - | - | - | - | - | - | - |  |  |
-| › Médecins en cumul emploi-retraite en zone de montagne sous-dense | - | - | - | - | - | - | - | - |  |  |
-| › EXONERATIONS NON COMPENSEES | 2 147,10 | 2 145,98 | 156,08 | - | 1 939,04 | 50,85 | 0,28 | 0,84 | - | - |
-| ›› Apprentis loi de 1979 - Part Vieillesse non compensée |  |  |  |  |  |  |  |  |  |  |
-| ›› Exonération sur les heures supplémentaires - part salariale | 1 810,79 | 1 810,79 |  | - | 1 810,79 | - | - | - |  |  |
-| ›› Stagiaires en milieu professionnel | 103,90 | 102,78 | 40,99 | - | 49,78 | 12,02 | 0,28 | 0,84 |  |  |
-| ›› Contrats uniques d'insertion (CUI) / Contrats d'accompagnement dans l'emploi (CAE) - secteur public uniquement à compter de 2019 | 156,39 | 156,39 | 70,84 | - | 56,94 | 28,61 | - | - |  |  |
-| ›› Contrat de sécurisation professionnelle | 45,42 | 45,42 | 40,93 | - | - | 4,49 | - | - |  |  |
-| ›› Exonération en faveur de jeunes chefs d'exploitations agricoles | 30,60 | 30,60 | 3,32 | - | 21,53 | 5,74 | - | - |  |  |
-| Dispositifs en M€ en droits constatés |  |  |  |  |  |  |  |  |  |  |
+| Médecins en cumul emploi-retraite en zone de montagne sous-dense | - | - | - | - | - | - | - | - |  |  |
+| EXONERATIONS NON COMPENSEES | 2 147,10 | 2 145,98 | 156,08 | - | 1 939,04 | 50,85 | 0,28 | 0,84 | - | - |
+| Apprentis loi de 1979 - Part Vieillesse non compensée |  |  |  |  |  |  |  |  |  |  |
+| Exonération sur les heures supplémentaires - part salariale | 1 810,79 | 1 810,79 |  | - | 1 810,79 | - | - | - |  |  |
+| Stagiaires en milieu professionnel | 103,90 | 102,78 | 40,99 | - | 49,78 | 12,02 | 0,28 | 0,84 |  |  |
+| Contrats uniques d'insertion (CUI) / Contrats d'accompagnement dans l'emploi (CAE) - secteur public uniquement à compter de 2019 | 156,39 | 156,39 | 70,84 | - | 56,94 | 28,61 | - | - |  |  |
+| Contrat de sécurisation professionnelle | 45,42 | 45,42 | 40,93 | - | - | 4,49 | - | - |  |  |
+| Exonération en faveur de jeunes chefs d'exploitations agricoles | 30,60 | 30,60 | 3,32 | - | 21,53 | 5,74 | - | - |  |  |
+
+Dispositifs en M€ en droits constatés
 <!-- /tableau -->
 
 <!-- p. 15 -->

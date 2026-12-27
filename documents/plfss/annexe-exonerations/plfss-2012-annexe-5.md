@@ -1032,30 +1032,45 @@ La présente annexe a repris certains éléments du référentiel utilisé par l
 <!-- tableau id=p031-t112 pages=31 -->
 Tableaux de synthèse : coût des exonérations et exemptions d’assiette
 
-| En millions d'euros |  | 2010 › Coût * |  | 2011 › Coût * | 2011 › Evolution 2011/2010 | 2012 › Coût * | 2012 › Evolution 2012/2011 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL MESURES D'EXONERATION ET D'EXEMPTION D'ASSIETTE |  | 40 976 |  | 40 612 | -1% | 39 642 | -2% |
-| (1) dont ALLEGEMENTS GENERAUX |  | 21 | 950 | 21 381 | -3% | 20 104 | -6% |
-| (2) dont MESURES D'EXONERATION COMPENSEES |  | 7 | 147 | 6 711 | -6% | 6 701 | -0,2% |
-| (3) dont MESURES D'EXONERATION NON COMPENSEES |  | 3 | 061 | 3 032 | -1% | 3 171 | 5% |
-| (4) dont EXEMPTIONS D'ASSIETTE |  | 8 | 817 | 9 488 | 8% | 9 667 | 2% |
-|  |  | 2010 |  | 2011 |  | 2012 |  |
-| En millions d'euros n° de fiche (1) ALLEGEMENTS GENERAUX |  | Coût * |  | Coût * | Evolution 2011/2010 | Coût * | Evolution 2012/2011 |
-| › 1 Réduction générale des cotisations patronales de sécurité sociale (réduction "Fillon") |  | 21 | 920 | 21 356 | -3% | 20 078 | -6% |
-| › 26 Exonération des cotisations d'allocations familiales pour certains régimes spéciaux ("exo AF") |  |  | 30 | 26 | -14% | 26 | 1% |
-| TOTAL EXONERATIONS GENERALES SUR LES BAS SALAIRES | (1) | 21 950 |  | 21 381 | -3% | 20 104 | -6% |
-| Pour rappel : Dispositifs compensés par affectation de recettes fiscales jusqu'en 2010. |  |  |  |  |  |  |  |
-| Les recettes fiscales affectées jusqu'en 2010 à la compensation des allègements Fillon sont attribuées à compter de 2011 à la sécurité sociale à titre définitif, le mécanisme |  | de compensation étant supprimé |  |  |  |  |  |
+| n° de fiche | En millions d'euros | 2010 › Coût \* | 2011 › Coût \* | 2011 › Evolution 2011/2010 | 2012 › Coût \* | 2012 › Evolution 2012/2011 |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | TOTAL MESURES D'EXONERATION ET D'EXEMPTION D'ASSIETTE | 40 976 | 40 612 | -1% | 39 642 | -2% |
+|  | (1) dont ALLEGEMENTS GENERAUX | 21 950 | 21 381 | -3% | 20 104 | -6% |
+|  | (2) dont MESURES D'EXONERATION COMPENSEES | 7 147 | 6 711 | -6% | 6 701 | -0,2% |
+|  | (3) dont MESURES D'EXONERATION NON COMPENSEES | 3 061 | 3 032 | -1% | 3 171 | 5% |
+|  | (4) dont EXEMPTIONS D'ASSIETTE | 8 817 | 9 488 | 8% | 9 667 | 2% |
+| n° de fiche | (1) ALLEGEMENTS GENERAUX |  |  |  |  |  |
+| 1 | Réduction générale des cotisations patronales de sécurité sociale (réduction "Fillon") | 21 920 | 21 356 | -3% | 20 078 | -6% |
+| 26 | Exonération des cotisations d'allocations familiales pour certains régimes spéciaux ("exo AF") | 30 | 26 | -14% | 26 | 1% |
+|  | TOTAL EXONERATIONS GENERALES SUR LES BAS SALAIRES (1) | 21 950 | 21 381 | -3% | 20 104 | -6% |
+
+Pour rappel : Dispositifs compensés par affectation de recettes fiscales jusqu'en 2010.
+
+Les recettes fiscales affectées jusqu'en 2010 à la compensation des allègements Fillon sont attribuées à compter de 2011 à la sécurité sociale à titre définitif, le mécanisme de compensation étant supprimé
 
 * Coût associé aux cotisations liquidées dans l'année
 <!-- /tableau -->
 
 <!-- tableau id=p031-t290 pages=31 -->
-| En millions d'euros › n° de fiche | En millions d'euros › (2) MESURES D'EXONERATION COMPENSEES | 2010 › Coût * (2) MESURES D'EXONERATION COMPENSEES | 2011 › Coût * (2) MESURES D'EXONERATION COMPENSEES | 2011 › Evolution 2011/2010 (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût * (2) MESURES D'EXONERATION COMPENSEES | 2012 › Evolution 2012/2011 (2) MESURES D'EXONERATION COMPENSEES |
+| n° de fiche | En millions d'euros | 2010 › Coût \* | 2011 › Coût \* | 2011 › Evolution 2011/2010 | 2012 › Coût \* | 2012 › Evolution 2012/2011 |
 | --- | --- | --- | --- | --- | --- | --- |
+| n° de fiche | (2) MESURES D'EXONERATION COMPENSEES |  |  |  |  |  |
 | 2 | Exonérations des heures supplémentaires et complémentaires | 3 189 | 3 361 | 5% | 3 462 | 3% |
 |  | Sous-total Exonérations des heures supplémentaires et complémentaires | 3 189 | 3 361 | 5% | 3 462 | 3% |
-| 3 4 75 8/76 29 30 30 76 75 6 75 | Contrat d'apprentissage Contrat de professionnalisation et contrats de formation agricole Parcours d’accès aux carrières de la fonction publique territoriale, hospitalière et de l'État (PACTE) Structures d'aide sociale / Entreprises d'insertion (y c. entreprises de travail temporaire d'insertion) Bouclier social Régime micro-social simplifié dans le cadre du dispositif de l'auto-entrepreneur Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) Aide aux salariés créateurs ou repreneurs d'entreprise Contrats de retour à l'emploi (métropole) Indemnités de rupture versées dans le cadre d'un accord de GPEC Volontariat pour l’insertion Volontariat associatif Service civique Contrats initiative emploi (CIE) | 969 50 2 10 0,3 54 4 1 10 0,2 3 1 15 | 1 038 18 1 12 0 109 5 2 0,3 0 1 2 2 3 | 7% -63% -34% 12% -100% ++ -52% -70% -98% ++ -25% ++ -81% | 984 17 0 10 157 0 9 0 0 0 0 32 0 | -5% -6% -94% -11% 43% -100% ++ -100% -100% -100% -100% ++ -100% |
+| 3 | Contrat d'apprentissage | 969 | 1 038 | 7% | 984 | -5% |
+| 4 | Contrat de professionnalisation et contrats de formation agricole | 50 | 18 | -63% | 17 | -6% |
+| 75 | Parcours d’accès aux carrières de la fonction publique territoriale, hospitalière et de l'État (PACTE) | 2 | 1 | -34% | 0 | -94% |
+| 8/76 | Structures d'aide sociale / Entreprises d'insertion (y c. entreprises de travail temporaire d'insertion) | 10 | 12 | 12% | 10 | -11% |
+|  | Bouclier social | 0,3 | 0 | -100% |  |  |
+| 29 | Régime micro-social simplifié dans le cadre du dispositif de l'auto-entrepreneur | 54 | 109 | ++ | 157 | 43% |
+| 30 | Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) |  | 5 |  | 0 | -100% |
+| 30 | Aide aux salariés créateurs ou repreneurs d'entreprise | 4 | 2 | -52% | 9 | ++ |
+| 76 | Contrats de retour à l'emploi (métropole) | 1 | 0,3 | -70% | 0 | -100% |
+| 75 | Indemnités de rupture versées dans le cadre d'un accord de GPEC | 10 | 0 | -98% | 0 | -100% |
+|  | Volontariat pour l’insertion | 0,2 | 1 | ++ | 0 | -100% |
+|  | Volontariat associatif | 3 | 2 | -25% | 0 | -100% |
+| 6 | Service civique | 1 | 2 | ++ | 32 | ++ |
+| 75 | Contrats initiative emploi (CIE) | 15 | 3 | -81% | 0 | -100% |
 |  | Sous-total exonérations ciblées sur des publics particuliers | 1 118 | 1 193 | 7% | 1 210 | 1% |
 | 76 | Aide à domicile employée par une association ou une entreprise auprès d'une personne non fragile | 263 | 36 | -86% | 0 | -100% |
 | 76 | Abattement pour les particuliers employeurs cotisant sur l'assiette réelle | 310 | 62 | -80% | 0 | -100% |
@@ -1068,7 +1083,7 @@ Tableaux de synthèse : coût des exonérations et exemptions d’assiette
 | 75 | Embauche de jeunes travailleurs occasionnels de moins de 26 ans | 3 | 1 | -81% | 0 | -100% |
 | 76 | Avantages en nature repas dans les hôtels, cafés, restaurants | 167 | 24 | -86% | 0 | -100% |
 | 23 | Jeunes entreprises innovantes | 143 | 114 | -20% | 80 | -30% |
-| 23 | Jeunes entreprises universitaires | 0 | 0,1 | \++ | 0 | -100% |
+| 23 | Jeunes entreprises universitaires | 0 | 0,1 | ++ | 0 | -100% |
 | 27 | Exonération de cotisations patronales dues pour les marins pêcheurs salariés | 44 | 45 | 1% | 46 | 2% |
 | 27 | Exonération de cotisations patronales d'allocations familiales pour les entreprises d'armement maritime | 9 | 8 | -4% | 9 | 12% |
 | 25 | Porteurs de presse | 18 | 15 | -16% | 16 | 1% |
@@ -1082,9 +1097,9 @@ Tableaux de synthèse : coût des exonérations et exemptions d’assiette
 | 19 | Bassins d'emploi à redynamiser (BER) | 9 | 15 | 69% | 6 | -62% |
 | 75 | Contrats d'accès à l'emploi en outre mer | 14 | 13 | -12% | 13 | 2% |
 | 21/32 | Entreprises et travailleurs indépendants implantés en outre mer | 1 039 | 1 049 | 1% | 1 104 | 5% |
-| 22 | Zones de restructuration de la défense (ZRD) | 0 | 6 | \++ | 44 | \++ |
+| 22 | Zones de restructuration de la défense (ZRD) | 0 | 6 | ++ | 44 | ++ |
 |  | Sous-total exonérations ciblées sur des secteurs géographiques | 1 441 | 1 423 | -1% | 1 445 | 2% |
-| TOTALMESURESCOMPENSEES (2) |  | 7147 | 6711 | -6% | 6 701 | 0% |
+|  | TOTAL MESURES COMPENSEES (2) | 7 147 | 6 711 | -6% | 6 701 | 0% |
 
 * Coût associé aux cotisations liquidées dans l'année
 <!-- /tableau -->
@@ -1093,9 +1108,24 @@ Tableaux de synthèse : coût des exonérations et exemptions d’assiette
 <!-- pied-page: 28 -->
 
 <!-- tableau id=p032-t094 pages=32 -->
-| En millions d'euros › n° de fiche › 5 7 75 9 10 11 15 20 24 30 76 75 75 51 | En millions d'euros › (3) MESURES D'EXONERATION NON COMPENSEES › Stagiaires en entreprises Contrat unique d'insertion sous forme de contrat d'accompagnement dans l'emploi Contrat d'avenir Associations intermédiaires Aide à domicile employée par un particulier fragile Aide à domicile employée par une association ou une entreprise auprès d'une personne fragile Exonération en faveur de jeunes chefs d'exploitation ou d'entreprises agricoles Contrat d'insertion par l'activité en outre-mer Arbitres et juges sportifs Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) (y compris partie non compensée du cumul Auto-entrepr Contrat emploi consolidé (CEC) Convention de reclassement personnalisé Contrat de transition professionnelle Contrat de sécurisation professionnelle | 2010 › Coût * (3) MESURES D'EXONERATION NON COMPENSEES › 94 896 28 79 856 718 45 3 33 219 0,40 78 14 | 2011 › Coût * (3) MESURES D'EXONERATION NON COMPENSEES › 96 836 3 81 877 739 40 3 34 245 0,14 62 15 2 | 2011 › Evolution 2011/2010 (3) MESURES D'EXONERATION NON COMPENSEES › 3% -7% -90% 3% 2% 3% -10% -10% 2% 12% -65% -20% 5% | 2012 › Coût * (3) MESURES D'EXONERATION NON COMPENSEES › 99 896 3 82 913 780 38 2 34 255 0,02 21 5 43 | 2012 › Evolution 2012/2011 (3) MESURES D'EXONERATION NON COMPENSEES › 3% 7% 0% 2% 4% 6% -5% -15% 2% 4% -83% -67% -65% ++ |
+| n° de fiche | En millions d'euros | 2010 › Coût \* | 2011 › Coût \* | 2011 › Evolution 2011/2010 | 2012 › Coût \* | 2012 › Evolution 2012/2011 |
 | --- | --- | --- | --- | --- | --- | --- |
-| TOTALEXONERATIONSNONCOMPENSEES (3) |  | 3061 | 3032 | -1% | 3 171 | 5% |
+| n° de fiche | (3) MESURES D'EXONERATION NON COMPENSEES |  |  |  |  |  |
+| 5 | Stagiaires en entreprises | 94 | 96 | 3% | 99 | 3% |
+| 7 | Contrat unique d'insertion sous forme de contrat d'accompagnement dans l'emploi | 896 | 836 | -7% | 896 | 7% |
+| 75 | Contrat d'avenir | 28 | 3 | -90% | 3 | 0% |
+| 9 | Associations intermédiaires | 79 | 81 | 3% | 82 | 2% |
+| 10 | Aide à domicile employée par un particulier fragile | 856 | 877 | 2% | 913 | 4% |
+| 11 | Aide à domicile employée par une association ou une entreprise auprès d'une personne fragile | 718 | 739 | 3% | 780 | 6% |
+| 15 | Exonération en faveur de jeunes chefs d'exploitation ou d'entreprises agricoles | 45 | 40 | -10% | 38 | -5% |
+| 20 | Contrat d'insertion par l'activité en outre-mer | 3 | 3 | -10% | 2 | -15% |
+| 24 | Arbitres et juges sportifs | 33 | 34 | 2% | 34 | 2% |
+| 30 | Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) (y compris partie non compensée du cumul Auto-entrepr | 219 | 245 | 12% | 255 | 4% |
+| 76 | Contrat emploi consolidé (CEC) | 0,40 | 0,14 | -65% | 0,02 | -83% |
+| 75 | Convention de reclassement personnalisé | 78 | 62 | -20% | 21 | -67% |
+| 75 | Contrat de transition professionnelle | 14 | 15 | 5% | 5 | -65% |
+| 51 | Contrat de sécurisation professionnelle |  | 2 |  | 43 | ++ |
+|  | TOTAL EXONERATIONS NON COMPENSEES (3) | 3 061 | 3 032 | -1% | 3 171 | 5% |
 
 * Coût associé aux cotisations liquidées dans l'année
 <!-- /tableau -->

@@ -9146,42 +9146,42 @@ Ainsi, pour les exonérations et les exemptions d’assiette, le coût global pe
 <!-- tableau id=p273-t226 pages=273 -->
 (2) Mesures d’exonération compensées
 
-| n° de code | (2) MESURES D'EXONERATION COMPENSEES | (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2013 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2013 › Evolution (%) (2) MESURES D'EXONERATION COMPENSEES | 2014 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2014 › Evolution (%) (2) MESURES D'EXONERATION COMPENSEES |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01105 | Exonérations des heures supplémentaires et complémentaire | s | 2 998 | 549 | -81,7% | 513 | -6,6% |
-|  | SOUS-TOTAL des exonérations des heures supplémentaires et complémentaires |  | 2 998 | 549 | -81,7% | 513 | -6,6% |
-| 02100 | Contrat d'apprentissage |  | 820 | 1 027 | 25,3% | 1 033 | 0,5% |
-| 02105 | Contrat de professionnalisation et contrats de formation agricole |  | 14 | 17 | 22,4% | 16 | -4,4% |
-| 18115 | Parcours d’accès aux carrières de la fonction publique territoriale, hospitalière et de l'État (PACTE) |  | 0,1 | 0,1 | -48,6% | 0,1 | 80,9% |
-| 03310 | Structures d'aide sociale (CHRS / Emmaüs) |  | 11 | 12 | 10,7% | 12 | 0,1% |
-| 11100 | Auto-entrepreneur (cas général) |  | 99 | 98 | -1,1% | 43,2 28 | -56,0% 3,9% |
-|  | Salarié créateur ou repreneur d'entreprise (ASCRE) |  | 2 | 1 | -75,9% |  |  |
-| 02125 | Volontariat pour l’insertion |  | 1 | 1 | -30,0% |  |  |
-| 02115 | Service civique |  | 25 | 27 | 6,2% |  |  |
-|  | SOUS-TOTAL des exonérations ciblées sur des publics particuliers |  | 973 | 1 183 | 21,6% | 1 132 | -4,3% |
-| 05100 | Déduction forfaitaire service à la personne |  |  | 150 |  | 198 | 32,4% |
-| 06100 | Contrats vendanges |  | 13 | 15 | 14,2% | 19 | 30,7% |
-| 06105 | Exonération travailleurs occasionnels demandeurs d'emploi (Régimes de base) |  | 436 | 390 | -10,6% | 365 160 | -6,3% 42,9% |
-|  | Embauches de salariés sous CDI par les groupements d'employeurs agricoles |  | 0 | 0,0 | -100,0% |  |  |
-| 04100 | Jeunes entreprises innovantes |  | 91 | 112 | 23,1% |  |  |
-| 04100 | Jeunes entreprises universitaires |  | 2 | 3 | 59,0% |  |  |
-| 10105 | Exonération en faveur des marins salariés |  | 44 | 42 | -4,7% | 44 | 4,0% |
-| 10105 | Exonération de cotisations patronales d'allocations familiales pour les entreprises d'armement maritime |  | 8 | 8 | -0,1% | 8 | 0,1% |
-| 07100 | Porteurs de presse |  | 19 | 20 | 2,4% | 21 | 8,4% |
-| 07105 | Correspondants locaux de presse |  | 0 | 0,1 | 0,0% | 0,1 | 50,0% |
-|  | Cotisations des sportifs de haut niveau |  |  | nc |  | 6 |  |
-|  | SOUS-TOTAL des exonérations ciblées sur des secteurs économiques |  | 613 | 739 | 20,5% | 822 | 11,3% |
-| 03100 | Création d'emplois en zones de revitalisation rurale (ZRR) |  | 18 | 17 | -5,2% | 19 | 11,8% |
-| 03115 | Création d'emplois en zones de redynamisation urbaine (ZRU | ) | 2 | 2 | -7,6% | 1 | -22,4% |
-| 03105 | Organismes d'intérêt général et associations en ZRR |  | 161 | 151 | -6,3% | 101 | -33,1% |
-| 03110 | Création d'emplois en Zones Franches Urbaines (ZFU) |  | 134 | 116 | -13,8% | 86 | -25,4% |
-| 03120 | Bassins d'emploi à redynamiser (BER) |  | 16 | 17 | 4,3% | 17 | 2,8% |
-| 03200 | Contrats d'accès et de retour à l'emploi en outre mer (CUI) |  | 19 | 22 | 14,4% | 21 | -3,7% |
-| 03205 '03210 | Entreprises et travailleurs indépendants implantés en outre m | er | 1 125 | 1 161 | 3,2% | 1 110 | -4,4% |
-| 03125 | Zones de restructuration de la défense (ZRD) |  | 7 | 8 | 8,5% | 9 | 7,3% |
-| 03215 | Prolongation bonus exceptionnel Outre Mer |  | 19 | 12 | -33,0% | 0 | -100,0% |
-|  | SOUS-TOTAL des exonérations ciblées sur des secteurs géographiques |  | 1 501 | 1 505 | 0,3% | 1 364 | -9,3% |
-|  | TOTAL MESURES COMPENSEES [2] |  | 6 084 | 3 976 | -34,7% | 3 832 | -3,6% |
+| n° de code | (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût (M€) | 2013 › Coût (M€) | 2013 › Evolution (%) | 2014 › Coût (M€) | 2014 › Evolution (%) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01105 | Exonérations des heures supplémentaires et complémentaires | 2 998 | 549 | -81,7% | 513 | -6,6% |
+|  | SOUS-TOTAL des exonérations des heures supplémentaires et complémentaires | 2 998 | 549 | -81,7% | 513 | -6,6% |
+| 02100 | Contrat d'apprentissage | 820 | 1 027 | 25,3% | 1 033 | 0,5% |
+| 02105 | Contrat de professionnalisation et contrats de formation agricole | 14 | 17 | 22,4% | 16 | -4,4% |
+| 18115 | Parcours d’accès aux carrières de la fonction publique territoriale, hospitalière et de l'État (PACTE) | 0,1 | 0,1 | -48,6% | 0,1 | 80,9% |
+| 03310 | Structures d'aide sociale (CHRS / Emmaüs) | 11 | 12 | 10,7% | 12 | 0,1% |
+| 11100 | Auto-entrepreneur (cas général) | 99 | 98 | -1,1% | 43,2 | -56,0% |
+|  | Salarié créateur ou repreneur d'entreprise (ASCRE) | 2 | 1 | -75,9% |  |  |
+| 02125 | Volontariat pour l’insertion | 1 | 1 | -30,0% |  |  |
+| 02115 | Service civique | 25 | 27 | 6,2% | 28 | 3,9% |
+|  | SOUS-TOTAL des exonérations ciblées sur des publics particuliers | 973 | 1 183 | 21,6% | 1 132 | -4,3% |
+| 05100 | Déduction forfaitaire service à la personne |  | 150 |  | 198 | 32,4% |
+| 06100 | Contrats vendanges | 13 | 15 | 14,2% | 19 | 30,7% |
+| 06105 | Exonération travailleurs occasionnels demandeurs d'emploi (Régimes de base) | 436 | 390 | -10,6% | 365 | -6,3% |
+|  | Embauches de salariés sous CDI par les groupements d'employeurs agricoles | 0 | 0,0 | -100,0% |  |  |
+| 04100 | Jeunes entreprises innovantes | 91 | 112 | 23,1% | 160 | 42,9% |
+| 04100 | Jeunes entreprises universitaires | 2 | 3 | 59,0% |  |  |
+| 10105 | Exonération en faveur des marins salariés | 44 | 42 | -4,7% | 44 | 4,0% |
+| 10105 | Exonération de cotisations patronales d'allocations familiales pour les entreprises d'armement maritime | 8 | 8 | -0,1% | 8 | 0,1% |
+| 07100 | Porteurs de presse | 19 | 20 | 2,4% | 21 | 8,4% |
+| 07105 | Correspondants locaux de presse | 0 | 0,1 | 0,0% | 0,1 | 50,0% |
+|  | Cotisations des sportifs de haut niveau |  | nc |  | 6 |  |
+|  | SOUS-TOTAL des exonérations ciblées sur des secteurs économiques | 613 | 739 | 20,5% | 822 | 11,3% |
+| 03100 | Création d'emplois en zones de revitalisation rurale (ZRR) | 18 | 17 | -5,2% | 19 | 11,8% |
+| 03115 | Création d'emplois en zones de redynamisation urbaine (ZRU) | 2 | 2 | -7,6% | 1 | -22,4% |
+| 03105 | Organismes d'intérêt général et associations en ZRR | 161 | 151 | -6,3% | 101 | -33,1% |
+| 03110 | Création d'emplois en Zones Franches Urbaines (ZFU) | 134 | 116 | -13,8% | 86 | -25,4% |
+| 03120 | Bassins d'emploi à redynamiser (BER) | 16 | 17 | 4,3% | 17 | 2,8% |
+| 03200 | Contrats d'accès et de retour à l'emploi en outre mer (CUI) | 19 | 22 | 14,4% | 21 | -3,7% |
+| 03205 | Entreprises et travailleurs indépendants implantés en outre mer | 1 125 | 1 161 | 3,2% | 1 110 | -4,4% |
+| 03125 | Zones de restructuration de la défense (ZRD) | 7 | 8 | 8,5% | 9 | 7,3% |
+| 03215 | Prolongation bonus exceptionnel Outre Mer | 19 | 12 | -33,0% | 0 | -100,0% |
+|  | SOUS-TOTAL des exonérations ciblées sur des secteurs géographiques | 1 501 | 1 505 | 0,3% | 1 364 | -9,3% |
+|  | TOTAL MESURES COMPENSEES [2] | 6 084 | 3 976 | -34,7% | 3 832 | -3,6% |
 <!-- /tableau -->
 
 <!-- p. 274 -->
@@ -9192,27 +9192,26 @@ Ainsi, pour les exonérations et les exemptions d’assiette, le coût global pe
 <!-- tableau id=p274-t106 pages=274 -->
 (3) Mesures d’exonération non compensées
 
-| n° de code | (3) MESURES NON COMPENSEES | 2012 › Coût (M€) (3) MESURES NON COMPENSEES | 2013 › Coût (M€) (3) MESURES NON COMPENSEES | 2013 › Evolution (%) (3) MESURES NON COMPENSEES | 2014 › Coût (M€) (3) MESURES NON COMPENSEES | 2014 › Evolution (%) (3) MESURES NON COMPENSEES |
+| n° de code | (3) MESURES NON COMPENSEES | 2012 › Coût (M€) | 2013 › Coût (M€) | 2013 › Evolution (%) | 2014 › Coût (M€) | 2014 › Evolution (%) |
 | --- | --- | --- | --- | --- | --- | --- |
-| 02110 | Stagiaires en entreprises | 95 732 82 | 99 714 | 4,1% | 101 | 2,1% |
+| 02110 | Stagiaires en entreprises | 95 | 99 | 4,1% | 101 | 2,1% |
 | 02100 | Contrats d'apprentissage |  |  |  | 105 |  |
-| 03305 | Contrat unique d'insertion (Hors emplois d'avenir) |  |  | -2,3% | 696 | -2,6% |
-| 03305 | Emplois d'avenir |  | 85 | \++ | 406 | 375,7% |
-| 03315 | Associations intermédiaires |  | 81 | -1,9% | 83 | 2,3% |
+| 03305 | Contrat unique d'insertion (Hors emplois d'avenir) | 732 | 714 | -2,3% | 696 | -2,6% |
+| 03305 | Emplois d'avenir |  | 85 | ++ | 406 | 375,7% |
+| 03315 | Associations intermédiaires | 82 | 81 | -1,9% | 83 | 2,3% |
 | 05105 | Aide à domicile employée par un particulier fragile | 861 | 853 | -0,9% | 845 | -1,0% |
 | 05110 | Aide à domicile employée par une association ou une entreprise auprès d'une personne fragile | 827 | 868 | 5,0% | 905 | 4,3% |
-| 06110 | Exonération en faveur de jeunes chefs d'exploitation ou d'entreprises agricoles | 43 | 42 | -2,0% | 41 35 | -2,0% 2,0% |
+| 06110 | Exonération en faveur de jeunes chefs d'exploitation ou d'entreprises agricoles | 43 | 42 | -2,0% | 41 | -2,0% |
 |  | Contrat d'insertion par l'activité dans les DOM | 0 | 0 | -78,2% |  |  |
-| 08100 | Arbitres sportifs | 34 | 35 | 2,0% |  |  |
-|  | Aide aux chômeurs créateurs ou repreneurs d'entreprise |  |  |  |  |  |
-| 11110 | (ACCRE) (y compris partie non compensée du cumul Auto-entrepreneur-ACCRE) | 252 | 252 | 0,0% | 256 | 1,7% |
+| 08100 | Arbitres sportifs | 34 | 35 | 2,0% | 35 | 2,0% |
+| 11110 | Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) (y compris partie non compensée du cumul Auto- entrepreneur-ACCRE) | 252 | 252 | 0,0% | 256 | 1,7% |
 |  | Contrat de retour à l'emploi (DOM-part de 10% non compensée) | 0,04 | 0 | -100,0% |  |  |
 |  | Convention de reclassement personnalisé | 18 | 0 | -99,3% |  |  |
 | 15110 | Contrat de sécurisation professionnelle | 59 | 106 | 79,9% | 114 | 7,8% |
 |  | Contrat de transition professionnelle | 3 | 0 |  | 0 |  |
-| 11105 | Travailleurs indépendants non agricoles (CSG-CRDS-AF) | 70 24 | 70 | 0,0% | 70 | 0,0% |
+| 11105 | Travailleurs indépendants non agricoles (CSG-CRDS-AF) | 70 | 70 | 0,0% | 70 | 0,0% |
 | 01110 | Travailleurs indépendants (cotisations maladie) |  | 84 |  | 85 | 1,2% |
-| 03225 | Forfait des particuliers employeurs en outre-mer |  | 24 | 0,0% | 0 | -100,0% |
+| 03225 | Forfait des particuliers employeurs en outre-mer | 24 | 24 | 0,0% | 0 | -100,0% |
 | 03300 | Exonération de la cotisation maladie - étudiants boursiers | 83 | 85 | 1,9% | 86 | 1,9% |
 |  | TOTAL EXONERATIONS NON COMPENSEES [3] | 3 183,5 | 3 398 | 6,7% | 3 829 | 12,7% |
 <!-- /tableau -->

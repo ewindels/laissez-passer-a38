@@ -7,15 +7,53 @@ valeurs:
     nom: Allègements généraux et mesures de modulation des taux
     motifs:
     - ^allegements generaux\b
+    - ^total allegements generaux\b
+    - ^total exonerations generales sur les bas salaires\b
   exonerations-ciblees:
     nom: Exonérations ciblées, compensées et non compensées
     motifs:
     - ^exonerations ciblees compensees et non compensees\b
+    - ^exonerations ciblees$
   exonerations-ciblees-compensees:
     nom: Exonérations ciblées compensées
     motifs:
     - ^exonerations ciblees compensees$
+    - ^exonerations compensees$
+    - ^mesures (ciblees )?compensees$
+    - ^total (allegements cibles|exonerations ciblees)\b
+    - ^total mesures compensees( 2)?$
   exonerations-non-compensees:
     nom: Exonérations non compensées
     motifs:
     - ^exonerations (ciblees )?non compensees\b
+    - ^mesures (ciblees )?non compensees$
+    - ^total (exonerations|mesures) non compensees\b
+  exonerations-a-vocation-generale:
+    nom: Exonérations à vocation générale (jusqu'en 2011, heures supplémentaires comprises à partir de 2007)
+    motifs:
+    - ^total exonerations a vocation generale\b
+  mesures-compensees:
+    nom: Mesures compensées, générales et ciblées (jusqu'en 2011)
+    motifs:
+    - ^total mesures compensees( existantes au \d\d \d\d \d{4})? i$
+  mesures-nouvelles:
+    nom: Mesures nouvelles (annexes 2007 et 2008)
+    motifs:
+    - ^total mesures nouvelles\b
+  mesures-compensees-y-compris-mesures-nouvelles:
+    nom: Mesures compensées, y compris les mesures nouvelles (annexes 2007 et 2008)
+    motifs:
+    - ^total exonerations compensees y compris mesures nouvelles\b
+  exonerations:
+    nom: Total des exonérations, compensées et non compensées
+    motifs:
+    - ^total exonerations compensees et non compensees\b
+  exemptions-d-assiette:
+    nom: Exemptions d'assiette
+    motifs:
+    - ^exemptions d assiette$
+  exonerations-et-exemptions-d-assiette:
+    nom: Total des exonérations et des exemptions d'assiette
+    motifs:
+    - ^total mesures d exoneration et d exemption d assiette$
+    - ^total des mesures$

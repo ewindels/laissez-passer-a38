@@ -1950,7 +1950,7 @@ CHAMPS HORS-ROBSS, DISPOSITIFS EN MILLIONS D'EUROS ET EN DROITS CONSTATES
 <!-- tableau id=p057-t124 pages=57 -->
 TABLEAU 22 ● Coût prévisionnel des exonérations ciblées compensées en 2025
 
-| Dispositifs, en M€ en droits constatés | Total ASSO | Total ROBSS | M | AT | 2025 (P) V | F | A | Total Hors ROBSS | FNAL | 2025 (P) UNEDIC | Retraite complémentaire |
+| Dispositifs, en M€ en droits constatés | 2025 (P) › Total ASSO | 2025 (P) › Total ROBSS | 2025 (P) › M | 2025 (P) › AT | 2025 (P) › V | 2025 (P) › F | 2025 (P) › A | 2025 (P) › Total Hors ROBSS | 2025 (P) › FNAL | 2025 (P) › UNEDIC | 2025 (P) › Retraite complémentaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ALLEGEMENTS GENERAUX ET MESURES DE MODULATION DES TAUX | 80 005 | 66 853 | 37 699 | 43 | 13 514 | 15 215 | 382 | 13 152 | 415 | 5 148 | 7 589 |
 | Réduction générale des cotisations patronales de sécurité sociale/ AG | 40 616 | 27 464 | 9 055 | 43 | 13 514 | 4 470 | 382 | 13 152 | 415 | 5 148 | 7 589 |
@@ -1963,54 +1963,54 @@ TABLEAU 22 ● Coût prévisionnel des exonérations ciblées compensées en 202
 | EXONERATIONS CIBLEES COMPENSEES ET NON COMPENSEES | 11 237 | 9 716 | 2 176 | 157 | 6 394 | 926 | 64 | 1 520 | 29 | 447 | 1 045 |
 | EXONERATIONS CIBLEES COMPENSEES | 8 445 | 6 925 | 2 047 | 157 | 3 802 | 882 | 36 | 1 520 | 28 | 447 | 1 045 |
 | MISSION TRAVAIL-EMPLOI | 5 586 | 4 763 | 1 282 | 140 | 2 784 | 547 | 10 | 823 | 11 | 148 | 664 |
-| › Apprentissage | 1 677 | 1 191 | 61 | 0 | 1 105 | 25 | - | 486 | - | 5 | 481 |
+| Apprentissage | 1 677 | 1 191 | 61 | 0 | 1 105 | 25 | - | 486 | - | 5 | 481 |
 | Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) | 1 475 | 994 | - | - | 994 | - | - | 481 | - | - | 481 |
 | Dont exonérations salariales et patronales secteur public (loi 1992) | 171 | 166 | 60 | - | 82 | 24 | - | 5 | - | 5 | - |
-| › Déductions sur les heures supplémentaires (entreprises de moins 250 salariés) | 860 | 860 | 272 | 111 | 351 | 126 | 0 | - | - | - | - |
-| › Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) | 403 | 403 | 43 | 0 | 354 | 6 | - | - | - | - | - |
-| › Déduction forfaitaire service à la personne (métropole) | 391 | 391 | 164 | 27 | 134 | 66 | - | - | - | - | - |
-| › Correspondants locaux de presse | 0 | 0 | - | - | 0 | - | - | - | - | - | - |
-| › Aide à domicile employée par un particulier fragile | 1 037 | 1 037 | 468 | - | 380 | 189 | - | - | - | - | - |
-| › Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile ZRR embauche 1 au 50 salariés | 1 107 | 770 | 235 | 2 | 407 | 116 | 10 | 337 | 11 - - | 143 | 183 |
-| + | 3 | 3 | 1 | - | 1 | 0 | - | - |  | - | - |
-| › ZRR pour organismes d'intérêt général | 64 | 64 | 21 | - | 32 | 11 | - | - |  | - | - |
-| › Zones France ruralités revitalisation (ZFRR) | 16 | 16 | 5 | - | 8 | 3 | - | - | - | - | - |
-| › Bassins d'emploi à redynamiser (BER) | 4 | 4 | 2 | - 0 | 1 | 0 | - | 0 | 0 - | - | - |
-| › Zones de restructuration de la défense (ZRD) | 0 | 0 | 0 | - | 0 | 0 | - | - |  | - | - |
-| › Structures de réinsertion socio-professionnelle Exonération Ateliers chantiers d'insertion - ACI - secteur public uniquement | 10 | 10 | 3 | - | 5 | 2 | - | - | - | - | - |
-| + | 15 | 15 | 7 | - | 5 | 3 | - | - | - 2 | - | - |
-| MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES Exonération travailleurs occasionnels demandeurs d'emploi | 603 | 414 | 133 | 12 | 198 | 65 | 6 | 189 |  | 78 | 110 |
-| + | 603 | 414 | 133 | 12 | 198 | 65 | 6 | 189 | 2 | 78 | 110 |
-| MISSION OUTRE-MER Entreprises implantées en outre mer Travailleurs indépendants implantés en outre mer Déduction forfaitaire pour les particuliers employeurs dans les DOM | 1 823 | 1 331 | 469 | 5 | 637 | 202 | 19 | 492 | 16 16 | 205 | 271 |
-| + | 1 549 | 1 061 | 348 | 2 | 525 | 172 | 15 | 488 |  | 201 | 271 |
-| + | 228 | 224 | 102 | - | 96 | 23 | 5 | 4 | - - | 4 | - |
-| + | 46 | 46 | 19 | 3 | 16 | 8 | - | - |  | - | - |
+| Déductions sur les heures supplémentaires (entreprises de moins 250 salariés) | 860 | 860 | 272 | 111 | 351 | 126 | 0 | - | - | - | - |
+| Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) | 403 | 403 | 43 | 0 | 354 | 6 | - | - | - | - | - |
+| Déduction forfaitaire service à la personne (métropole) | 391 | 391 | 164 | 27 | 134 | 66 | - | - | - | - | - |
+| Correspondants locaux de presse | 0 | 0 | - | - | 0 | - | - | - | - | - | - |
+| Aide à domicile employée par un particulier fragile | 1 037 | 1 037 | 468 | - | 380 | 189 | - | - | - | - | - |
+| Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile | 1 107 | 770 | 235 | 2 | 407 | 116 | 10 | 337 | 11 | 143 | 183 |
+| ZRR embauche 1 au 50 salariés | 3 | 3 | 1 | - | 1 | 0 | - | - | - | - | - |
+| ZRR pour organismes d'intérêt général | 64 | 64 | 21 | - | 32 | 11 | - | - | - | - | - |
+| Zones France ruralités revitalisation (ZFRR) | 16 | 16 | 5 | - | 8 | 3 | - | - | - | - | - |
+| Bassins d'emploi à redynamiser (BER) | 4 | 4 | 2 | -0 | 1 | 0 | - | 0 | 0 | - | - |
+| Zones de restructuration de la défense (ZRD) | 0 | 0 | 0 | - | 0 | 0 | - | - | - | - | - |
+| Structures de réinsertion socio-professionnelle | 10 | 10 | 3 | - | 5 | 2 | - | - | - | - | - |
+| Exonération Ateliers chantiers d'insertion - ACI - secteur public uniquement | 15 | 15 | 7 | - | 5 | 3 | - | - | - | - | - |
+| MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES | 603 | 414 | 133 | 12 | 198 | 65 | 6 | 189 | 2 | 78 | 110 |
+| Exonération travailleurs occasionnels demandeurs d'emploi | 603 | 414 | 133 | 12 | 198 | 65 | 6 | 189 | 2 | 78 | 110 |
+| MISSION OUTRE-MER | 1 823 | 1 331 | 469 | 5 | 637 | 202 | 19 | 492 | 16 | 205 | 271 |
+| Entreprises implantées en outre mer | 1 549 | 1 061 | 348 | 2 | 525 | 172 | 15 | 488 | 16 | 201 | 271 |
+| Travailleurs indépendants implantés en outre mer | 228 | 224 | 102 | - | 96 | 23 | 5 | 4 | - | 4 | - |
+| Déduction forfaitaire pour les particuliers employeurs dans les DOM | 46 | 46 | 19 | 3 | 16 | 8 | - | - | - | - | - |
 | MISSION CULTURE | 41 | 41 | 3 | - | 37 | 1 | - | - | - | - | - |
-| › Contribution diffuseur MDA | 8 | 8 | 3 | - | 4 | 1 | - | - | - | - | - |
-| › Prise en charge d'une fraction des cotisations vieillesse pour les artistes-auteurs | 33 | 33 | - | - | 33 | - | - | - | - | - | - |
+| Contribution diffuseur MDA | 8 | 8 | 3 | - | 4 | 1 | - | - | - | - | - |
+| Prise en charge d'une fraction des cotisations vieillesse pour les artistes-auteurs | 33 | 33 | - | - | 33 | - | - | - | - | - | - |
 | MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES | 97 | 80 | 30 | - | 36 | 14 | - | 16 | - | 16 | - |
-| › Exonération de cotisations pour les entreprises maritimes | 97 | 80 | 30 | - | 36 | 14 | - | 16 | - | 16 | - |
-| MISSION MEDIAS, LIVRES ET INDUSTRIES CULTURELLES Porteurs de presse | 12 | 12 | 4 | - | 6 | 2 | - | - | - | - | - |
-| + | 12 | 12 | 4 | - | 6 | 2 | - | - | - | - | - |
+| Exonération de cotisations pour les entreprises maritimes | 97 | 80 | 30 | - | 36 | 14 | - | 16 | - | 16 | - |
+| MISSION MEDIAS, LIVRES ET INDUSTRIES CULTURELLES | 12 | 12 | 4 | - | 6 | 2 | - | - | - | - | - |
+| Porteurs de presse | 12 | 12 | 4 | - | 6 | 2 | - | - | - | - | - |
 | MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR | 281 | 281 | 127 | - | 104 | 51 | - | - | - | - | - |
-| › Jeunes entreprises innovantes Jeunes entreprises de croissance | 278 | 278 | 125 | - | 102 | 51 | - | - | - | - | - |
-| + | - | - 3 | - | - | - | - | - | - | - | - | - |
-| › Jeunes entreprises universitaires | 3 |  | 2 | - | 1 | 1 | - | - | - | - | - |
+| Jeunes entreprises innovantes | 278 | 278 | 125 | - | 102 | 51 | - | - | - | - | - |
+| Jeunes entreprises de croissance | - | - | - | - | - | - | - | - | - | - | - |
+| Jeunes entreprises universitaires | 3 | 3 | 2 | - | 1 | 1 | - | - | - | - | - |
 | MISSION COHESION DES TERRITOIRES | 2 | 2 | 1 | - | 1 | 0 | - | 0 | 0 | - | - |
-| › Création d'emplois en Zones Franches Urbaines (ZFU) | 2 | 2 | 1 | - | 1 | 0 | - | 0 | 0 | - | - |
+| Création d'emplois en Zones Franches Urbaines (ZFU) | 2 | 2 | 1 | - | 1 | 0 | - | 0 | 0 | - | - |
 | Dont Zones Franches Urbaines (ZFU) | 1 | 1 | 0 | - | 1 | 0 | - | 0 | 0 | - | - |
 | Dont Travailleurs indépendants en zones franches urbaines (ZFU) ou en zones de redynamisation urbaine (ZRU) | 0 | 0 | 0 | - | - | - | - | - | - | - | - |
 | MISSION SPORT | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - | - |
-| › Arbitres sportifs | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - | - |
+| Arbitres sportifs | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | - | - |
 | MISSION SANTE | 0 | 0 | - | - | 0 | - | - | - | - | - | - |
-| › Médecins en cumul emploi-retraite en zone de montagne sous-dense | 0 | 0 | - | - | 0 | - | - | - | - | - | - |
-| › Exonération de cotisation d’assurance vieillesse pour les médecins en situation de cumul emploi-retraire (pour 2023) | - | - | - | - | - | - | - | - | - | - | - |
-| EXONERATIONS NON COMPENSEES | 2 792 | 2 792 | 129 | - | 2 591 | 44 | 28 | 0 | 0 | - - | - |
-| Exonération sur les heures supplémentaires - part salariale Stagiaires en milieu professionnel | 2 473 | 2 473 | - | - | 2 473 | - | - | - | - |  | - |
-| + | 128 | 128 | 40 | - | 64 | 16 | 8 | 0 | 0 | - | - |
-| Contrats uniques d'insertion (CUI) / Contrats d'accompagnement dans l'emploi (CAE) - secteur public uniquement | 73 | 73 | 33 | - - | 27 | 13 | - | - | - | - | - |
-| Contrat de sécurisation professionnelle Exonération en faveur de jeunes chefs d'exploitations agricoles | 75 | 75 | 45 |  | - | 10 | 20 | - | - | - | - |
-| + | 44 | 44 | 11 | - | 28 | 5 | - | - | - | - | - |
+| Médecins en cumul emploi-retraite en zone de montagne sous-dense | 0 | 0 | - | - | 0 | - | - | - | - | - | - |
+| Exonération de cotisation d’assurance vieillesse pour les médecins en situation de cumul emploi-retraire (pour 2023) | - | - | - | - | - | - | - | - | - | - | - |
+| EXONERATIONS NON COMPENSEES | 2 792 | 2 792 | 129 | - | 2 591 | 44 | 28 | 0 | 0 | - | - |
+| Exonération sur les heures supplémentaires - part salariale | 2 473 | 2 473 | - | - | 2 473 | - | - | - | - | - | - |
+| Stagiaires en milieu professionnel | 128 | 128 | 40 | - | 64 | 16 | 8 | 0 | 0 | - | - |
+| Contrats uniques d'insertion (CUI) / Contrats d'accompagnement dans l'emploi (CAE) - secteur public uniquement | 73 | 73 | 33 | - | 27 | 13 | - | - | - | - | - |
+| Contrat de sécurisation professionnelle | 75 | 75 | 45 | - | - | 10 | 20 | - | - | - | - |
+| Exonération en faveur de jeunes chefs d'exploitations agricoles | 44 | 44 | 11 | - | 28 | 5 | - | - | - | - | - |
 <!-- /tableau -->
 
 HORS DISPOSITIFS EXCEPTIONNELS D’EXONERATIONS ET D’AIDES AU PAIEMENT EN FAVEUR DES ENTREPRISES FRAGILISEES PAR LA CRISE SOURCE : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2024 ET DONNEES TRANSMISES PAR LES REGIMES

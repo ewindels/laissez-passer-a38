@@ -1,17 +1,20 @@
 cle: dispositif
 sens: un dispositif fiscal hors dépense fiscale ou d'exonération de cotisations sociales
 absent: tous les dispositifs (le total d'une catégorie)
-# Noms et motifs tirés de l'annexe 4 du PLFSS 2026 (tableaux 13, 14, 21 et 22). Un dispositif renommé
-# reçoit un motif de plus, pas une valeur de plus, tant que son périmètre ne change pas.
+# Noms et motifs tirés des annexes « exonérations » du PLFSS (annexe 5 jusqu'en 2022, annexe 4 ensuite). Un
+# dispositif renommé reçoit un motif de plus, pas une valeur de plus, tant que son périmètre ne change pas.
 valeurs:
   reduction-generale:
     nom: "Réduction générale des cotisations patronales de sécurité sociale"
     motifs:
     - ^reduction generale des cotisations patronales\b
+    - ^reduction generale des cotisations et contributions sociales a la charge des employeurs\b
   baisse-taux-allocations-familiales:
     nom: "Baisse du taux de cotisations d'allocations familiales"
     motifs:
     - ^baisse du taux de cotisations d allocations familiales$
+    - ^baisse du taux de cotisations d allocations familiales regime general$
+    - ^reduction du taux de cotisations d allocations familiales pour les salaries\b
   baisse-taux-allocations-familiales-regimes-speciaux:
     nom: "Baisse du taux de cotisations d'allocations familiales pour les régimes spéciaux"
     motifs:
@@ -20,10 +23,13 @@ valeurs:
     nom: "Baisse du taux de cotisations maladie des travailleurs indépendants"
     motifs:
     - ^baisse du taux de cotisations maladie des travailleurs independants\b
+    - ^travailleurs independants (cotisations maladie|reduction de cotisations maladie)$
+    - ^reduction degressive du taux de cotisations d assurance maladie et maternite pour les travailleurs independants\b
   baisse-taux-allocations-familiales-travailleurs-independants:
     nom: "Baisse du taux de cotisations d'allocations familiales travailleurs indépendants"
     motifs:
     - ^baisse du taux de cotisations d allocations familiales travailleurs independants\b
+    - ^reduction du taux de cotisations d allocations familiales pour les travailleurs independants\b
   baisse-taux-maladie-6-points-regimes-speciaux:
     nom: "Baisse du taux de cotisation maladie de 6 points pour les régimes spéciaux"
     motifs:
@@ -32,14 +38,17 @@ valeurs:
     nom: "Baisse du taux de cotisation maladie de 6 points"
     motifs:
     - ^baisse du taux de cotisation maladie de 6 points(?! pour)
+    - ^reduction du taux de cotisations d assurance maladie pour les salaries\b
   apprentissage:
     nom: "Apprentissage"
     motifs:
     - ^apprentissage$
+    - ^contrats? d apprentissage$
   bassins-d-emploi-a-redynamiser:
     nom: "Bassins d'emploi à redynamiser (BER)"
     motifs:
     - ^bassins d emploi a redynamiser\b
+    - ^bassin d emploi a redynamiser\b
   correspondants-locaux-de-presse:
     nom: "Correspondants locaux de presse régionale ou départementale"
     motifs:
@@ -47,15 +56,19 @@ valeurs:
   deduction-forfaitaire-service-a-la-personne:
     nom: "Déduction forfaitaire service à la personne (métropole)"
     motifs:
-    - ^deduction forfaitaire service a la personne\b
+    - ^deduction forfaitaire service a la personne( metropole| 2 par heure)?$
+    - ^deduction forfaitaire pour les particuliers employeurs$
   deductions-heures-supplementaires:
     nom: "Déductions sur les heures supplémentaires (entreprises de moins de 250 salariés)"
     motifs:
-    - ^deductions sur les heures supplementaires\b
+    - ^deductions? sur les heures supplementaires\b(?! part salariale)
+    - ^deductions forfaitaires des cotisations patronales au titre des heures supplementaires\b
   structures-de-reinsertion:
     nom: "Structures de réinsertion socio-professionnelle"
     motifs:
     - ^structures de reinsertion\b
+    - ^structure de reinsertion\b
+    - ^structures d aide sociale( chrs emmaus)?$
   zones-de-restructuration-de-la-defense:
     nom: "Zones de restructuration de la défense (ZRD)"
     motifs:
@@ -64,10 +77,14 @@ valeurs:
     nom: "Employeurs en zones France ruralités revitalisation (ZFRR) ou en zones de revitalisation rurale (ZRR)"
     motifs:
     - ^employeurs en zones france ruralites revitalisation\b
+    - ^creation d emplois en zones? (de revitalisation rurale|france ruralites revitalisation)\b
+    - ^zrr embauche 1 au 50 salaries\b
   zfrr-zrr-organismes-d-interet-general:
     nom: "ZFRR ou ZRR pour organismes d'intérêt général"
     motifs:
     - ^zfrr pour organismes d interet general\b
+    - ^zrr pour organismes d interet general\b
+    - ^organismes d interet general et associations en zrr\b
   aide-a-domicile-particulier:
     nom: "Aide à domicile employée par un particulier fragile"
     motifs:
@@ -76,34 +93,48 @@ valeurs:
     nom: "Aide à domicile employée par une association ou une entreprise auprès d'une personne fragile"
     motifs:
     - ^aide a domicile employee par une assoc\b
+    - ^aide a domicile employee? par une association ou une entreprise aupres d une personne fragile\b
   ateliers-et-chantiers-d-insertion:
     nom: "Ateliers et chantiers d'insertion (ACI), secteur public"
     motifs:
     - ^ateliers et chantiers d insertion\b
+    - ^exoneration ateliers chantiers d insertion aci .*secteur public uniquement\b
   aide-a-la-creation-ou-reprise-d-entreprise:
     nom: "Aide à la création ou à la reprise d'une entreprise (ACRE)"
     motifs:
     - ^aide a la creation ou a la reprise d une entreprise\b
+    - ^aide a la creation et a la reprise d entreprise\b
+    - ^aide aux (chomeurs )?createurs (ou )?repreneurs d entreprise(?!.* non compensee)
   travailleurs-occasionnels-demandeurs-d-emploi:
     nom: "Travailleurs occasionnels demandeurs d'emploi"
     motifs:
     - ^travailleurs occasionnels demandeurs d emploi\b
+    - ^exoneration (pour l emploi de )?travailleurs occasionnels\b
   lodeom:
     nom: "Entreprises implantées en outre-mer (LODEOM)"
     motifs:
     - ^entreprises implantees en outre mer\b
+    - ^entreprises (implantees )?(en outre mer|dans les dom)$
+    - ^reduction des cotisations pour les entreprises en outre mer\b
+    - ^reduction de cotisations pour les entreprises implantees en outre mer lodeom\b
   travailleurs-independants-outre-mer:
     nom: "Travailleurs indépendants implantés en outre-mer"
     motifs:
     - ^travailleurs independants implantes en outre mer\b
+    - ^reduction de cotisations pour les travailleurs independants en outre mer\b
+    - ^reductions specifiques des cotisations des travailleurs independants etablis outre mer\b
   deduction-forfaitaire-particuliers-employeurs-dom:
     nom: "Déduction forfaitaire pour les particuliers employeurs dans les DOM"
     motifs:
     - ^deduction forfaitaire pour les particuliers employeurs dans les dom\b
+    - ^deduction forfaitaire pour les particuliers employeurs en outre mer\b
+    - ^deduction forfaitaire service a la personne (en outre mer\b|3 70 par heure)
+    - ^forfait des particuliers employeurs en outre mer\b
   contribution-diffuseur-oeuvres-d-art:
     nom: "Contribution diffuseur d'œuvres d'art (MDA)"
     motifs:
     - ^contribution diffuseur d oeuvres d art\b
+    - ^contribution diffuseurs? (mda|d oeuvre d art)\b
   cotisations-vieillesse-artistes-auteurs:
     nom: "Prise en charge d'une fraction des cotisations vieillesse pour les artistes-auteurs"
     motifs:
@@ -112,10 +143,15 @@ valeurs:
     nom: "Porteurs de presse"
     motifs:
     - ^porteurs de presse\b
+    - ^vendeurs colporteurs de presse et porteurs de presse\b
   entreprises-maritimes:
     nom: "Exonération de cotisations pour les entreprises maritimes"
     motifs:
     - ^exoneration de cotisations pour les entreprises maritimes\b
+    - ^extension exoneration en faveur des marins salaries exoneration af\b
+    - ^exoneration de cotisations af pour les entreprises maritimes\b
+    - ^exoneration de cotisations patronales d allocations familiales pour les entreprises d armement maritime\b
+    - ^marins exoneration de cotisations patronales\b
   jeunes-entreprises-innovantes:
     nom: "Jeunes entreprises innovantes"
     motifs:
@@ -128,26 +164,35 @@ valeurs:
     nom: "Création d'emplois en zones franches urbaines (ZFU)"
     motifs:
     - ^creation d emplois en zones franches urbaines\b
+    - ^zones franches urbaines\b
   arbitres-sportifs:
     nom: "Arbitres sportifs"
     motifs:
     - ^arbitres sportifs\b
+    - ^arbitres et juges sportifs\b
   medecins-cumul-emploi-retraite-zone-de-montagne:
     nom: "Médecins en cumul emploi-retraite en zone de montagne sous-dense"
     motifs:
     - ^medecins en cumul emploi retraite en zone de montagne\b
+    - ^exoneration partielle de cotisations pour les medecins retraites installes en zone de montagne\b
   heures-supplementaires-part-salariale:
     nom: "Exonération sur les heures supplémentaires, part salariale"
     motifs:
     - ^exoneration sur les heures supplementaires part salariale\b
+    - ^deduction sur les heures supplementaires part salariale\b
+    - ^reduction des cotisations salariales sur les remunerations dues au titre des heures supplementaires\b
   stagiaires-en-milieu-professionnel:
     nom: "Stagiaires en milieu professionnel"
     motifs:
     - ^stagiaires en milieu professionnel\b
+    - ^stagiaires? en entreprises?\b
   cui-cae-secteur-public:
     nom: "Contrats uniques d'insertion (CUI) et contrats d'accompagnement dans l'emploi (CAE), secteur public"
     motifs:
     - ^contrats uniques d insertion\b
+    - ^contrats? d accompagnement dans l emploi\b
+    - ^contrat unique d insertion\b
+    - ^forme de contrat d accompagnement dans l emploi\b
   contrat-de-securisation-professionnelle:
     nom: "Contrat de sécurisation professionnelle"
     motifs:
@@ -156,10 +201,398 @@ valeurs:
     nom: "Exonération en faveur de jeunes chefs d'exploitations agricoles"
     motifs:
     - ^exoneration en faveur de jeunes chefs d exploitations? agricoles?\b
+    - ^exoneration en faveur (de|des) jeunes chefs d exploitation ou d entreprises? agricoles?\b
   caedom:
     nom: "Contrat d'accès à l'emploi en outre-mer (CAEDOM)"
     motifs:
     - ^contrat d acces a l emploi en outre mer\b
+    - ^contrats? d acces a l emploi (en outre mer|dans les dom)\b
+  reduction-bas-salaires:
+    nom: "Réduction bas salaires (loi de 1995)"
+    motifs:
+    - ^reduction bas salaires\b
+  aide-rtt-aubry-i:
+    nom: "Aide incitative à la réduction du temps de travail (loi Aubry I)"
+    motifs:
+    - ^aide incitative a la rtt\b
+  allegement-rtt-aubry-ii:
+    nom: "Allègement lié à la réduction du temps de travail (loi Aubry II)"
+    motifs:
+    - ^rtt aubry ii\b
+  reduction-temps-de-travail-robien:
+    nom: "Réduction pour l'aménagement et la réduction conventionnelle du temps de travail (loi de Robien)"
+    motifs:
+    - ^reduction des cotisations patronales en faveur de l amenagement et de la reduction conventionnelle du temps de travail\b
+  exoneration-allocations-familiales-regimes-speciaux:
+    nom: "Exonération des cotisations d'allocations familiales, régimes spéciaux (« exo AF »)"
+    motifs:
+    - ^exoneration (d|des cotisations d) allocations familiales\b
+  baisse-taux-allocations-familiales-moins-de-1-6-smic:
+    nom: "Baisse du taux de cotisations d'allocations familiales, salaires de moins de 1,6 Smic"
+    motifs:
+    - ^baisse du taux de cotisations d allocations familiales 1 6 smic$
+  baisse-taux-allocations-familiales-de-1-6-a-3-5-smic:
+    nom: "Baisse du taux de cotisations d'allocations familiales, salaires de 1,6 à 3,5 Smic"
+    motifs:
+    - ^baisse du taux de cotisations d allocations familiales de 1 6 a 3 5 smic\b
+  prise-en-charge-cotisation-assurance-chomage:
+    nom: "Prise en charge de la baisse de cotisation d'assurance chômage"
+    motifs:
+    - ^prise en charge de la baisse de cotisation d assurance chomage\b
+  baisse-cotisations-maladie-regime-general-2018:
+    nom: "Baisse des cotisations maladie du régime général (PLFSS 2018)"
+    motifs:
+    - ^baisse des cotisations maladie regime general\b
+  baisse-cotisation-maladie-exploitants-agricoles:
+    nom: "Baisse de la cotisation maladie des exploitants agricoles"
+    motifs:
+    - ^baisse de la cotisation maladie des exploitants agricoles\b
+  exoneration-heures-supplementaires-tepa:
+    nom: "Exonération des heures supplémentaires et complémentaires (loi TEPA, 2007-2012)"
+    motifs:
+    - ^(sous total )?exonerations? des heures supplementaires et complementaires\b
+  apprentissage-part-vieillesse-non-compensee:
+    nom: "Apprentis, part vieillesse non compensée"
+    motifs:
+    - ^(apprentis|apprentissage) loi de 1979 (part )?vieillesse non compensee\b
+    - ^contrat d apprentissage part vieillesse non compensee\b
+  contrat-de-professionnalisation:
+    nom: "Contrat de professionnalisation et contrat de formation agricole"
+    motifs:
+    - ^contrat de professionnalisation\b
+  contrat-de-qualification:
+    nom: "Contrat de qualification"
+    motifs:
+    - ^contrat de qualification\b
+  contrat-d-orientation:
+    nom: "Contrat d'orientation"
+    motifs:
+    - ^contrat d orientation\b
+  contrat-initiative-emploi:
+    nom: "Contrat initiative emploi (CIE)"
+    motifs:
+    - ^contrats? initiative emploi\b
+  contrat-d-avenir:
+    nom: "Contrat d'avenir"
+    motifs:
+    - ^contrat d avenir\b
+  emplois-d-avenir:
+    nom: "Emplois d'avenir"
+    motifs:
+    - ^emplois d avenir\b
+  contrat-emploi-solidarite:
+    nom: "Contrat emploi solidarité (CES)"
+    motifs:
+    - ^contrat emploi solidarite\b
+  contrat-emploi-consolide:
+    nom: "Contrat emploi consolidé (CEC)"
+    motifs:
+    - ^contrat emploi consolide\b
+  contrat-de-transition-professionnelle:
+    nom: "Contrat de transition professionnelle"
+    motifs:
+    - ^contrat de transition professionnelle\b
+  convention-de-reclassement-personnalise:
+    nom: "Convention de reclassement personnalisé"
+    motifs:
+    - ^convention de reclassement personnalise\b
+  contrat-d-insertion-par-l-activite-dom:
+    nom: "Contrat d'insertion par l'activité en outre-mer"
+    motifs:
+    - ^contrat d insertion par l activite (dans les dom|en outre mer)\b
+  contrat-d-insertion-rma:
+    nom: "Contrat d'insertion, revenu minimum d'activité (CI-RMA)"
+    motifs:
+    - ^contrat d insertion revenu minimum d activite\b
+  contrat-de-retour-a-l-emploi-metropole:
+    nom: "Contrat de retour à l'emploi, métropole, part compensée"
+    motifs:
+    - ^contrats? de retour a l emploi metropole$
+  contrat-de-retour-a-l-emploi-metropole-part-non-compensee:
+    nom: "Contrat de retour à l'emploi, métropole, part de 10 % non compensée"
+    motifs:
+    - ^contrats? de retour a l emploi metropole part de 10 non compensee\b
+  contrat-de-retour-a-l-emploi-dom:
+    nom: "Contrat de retour à l'emploi, outre-mer, part compensée"
+    motifs:
+    - ^contrats? de retour a l emploi (dom|en outre mer)$
+  contrat-de-retour-a-l-emploi-dom-part-non-compensee:
+    nom: "Contrat de retour à l'emploi, outre-mer, part de 10 % non compensée"
+    motifs:
+    - ^contrats? de retour a l emploi dom part de 10 non compensee\b
+  contrats-d-acces-et-de-retour-a-l-emploi-outre-mer:
+    nom: "Contrats d'accès et de retour à l'emploi en outre-mer"
+    motifs:
+    - ^contrats d acces et de retour a l emploi en outre mer\b
+  pacte-fonction-publique:
+    nom: "Parcours d'accès aux carrières de la fonction publique (PACTE)"
+    motifs:
+    - ^parcours d acces aux carrieres\b
+  entreprises-d-insertion:
+    nom: "Entreprises d'insertion et entreprises de travail temporaire d'insertion"
+    motifs:
+    - ^entreprises d insertion\b
+  structures-d-aide-sociale-et-entreprises-d-insertion:
+    nom: "Structures d'aide sociale et entreprises d'insertion"
+    motifs:
+    - ^structures d aide sociale entreprises d insertion\b
+  associations-intermediaires:
+    nom: "Associations intermédiaires"
+    motifs:
+    - ^associations? intermediaires\b
+  ateliers-et-chantiers-d-insertion-tous-employeurs:
+    nom: "Ateliers et chantiers d'insertion (ACI), secteurs public et privé (jusqu'en 2018)"
+    motifs:
+    - ^exoneration ateliers chantiers d insertion aci$
+  volontariat-pour-l-insertion:
+    nom: "Volontariat pour l'insertion"
+    motifs:
+    - ^volontariat pour l insertion\b
+  volontariat-associatif:
+    nom: "Volontariat associatif"
+    motifs:
+    - ^(42 )?volontariat associatif\b
+  service-civique:
+    nom: "Service civique"
+    motifs:
+    - ^service civique\b
+  auto-entrepreneur:
+    nom: "Régime micro-social de l'auto-entrepreneur"
+    motifs:
+    - ^auto entrepreneur\b
+    - ^regime micro social\b(?!.* non compensee)
+    - ^regime social simplifie\b
+  auto-entrepreneur-part-non-compensee:
+    nom: "Régime micro-social de l'auto-entrepreneur, part non compensée"
+    motifs:
+    - ^regime micro social .* non compensee\b
+  cumul-auto-entrepreneur-et-accre:
+    nom: "Cumul du régime de l'auto-entrepreneur et de l'ACCRE"
+    motifs:
+    - ^cumul auto entrepreneur et accre\b
+  accre-y-compris-part-non-compensee-du-cumul-auto-entrepreneur:
+    nom: "Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE), y compris la part non compensée du cumul avec l'auto-entrepreneur"
+    motifs:
+    - ^aide aux chomeurs createurs ou repreneurs d entreprise .* non compensee\b
+  salaries-createurs-ou-repreneurs-d-entreprise:
+    nom: "Salariés créateurs ou repreneurs d'entreprise"
+    motifs:
+    - ^(aide aux? )?salaries? createurs? ou repreneurs? d entreprise\b
+  bouclier-social:
+    nom: "Bouclier social"
+    motifs:
+    - ^bouclier social\b
+  travailleurs-independants-non-agricoles-csg-crds-af:
+    nom: "Travailleurs indépendants non agricoles (CSG, CRDS, allocations familiales)"
+    motifs:
+    - ^travailleurs independants non agricoles csg crds af\b
+  etudiants-boursiers:
+    nom: "Exonération de la cotisation maladie des étudiants boursiers"
+    motifs:
+    - ^exoneration de la cotisation maladie etudiants boursiers\b
+  aide-a-domicile-association-ou-entreprise-non-fragile:
+    nom: "Aide à domicile employée par une association ou une entreprise auprès d'une personne non fragile"
+    motifs:
+    - ^aide a domicile employee? par une association ou une entreprise aupres d une personne non fragile\b
+  abattement-particuliers-employeurs-assiette-reelle:
+    nom: "Abattement pour les particuliers employeurs cotisant sur l'assiette réelle"
+    motifs:
+    - ^abattement (de 15 points )?pour les particuliers employeurs cotisant sur l assiette reelle\b
+    - ^exoneration en faveur des particuliers employeurs\b
+  deduction-forfaitaire-service-a-la-personne-0-75:
+    nom: "Déduction forfaitaire service à la personne, 0,75 € par heure"
+    motifs:
+    - ^deduction forfaitaire service a la personne 0 75 par heure\b
+  deduction-forfaitaire-service-a-la-personne-1-50:
+    nom: "Déduction forfaitaire service à la personne, 1,50 € par heure"
+    motifs:
+    - ^deduction forfaitaire service a la personne 1 50 par heure\b
+  abattement-temps-partiel:
+    nom: "Abattement de 30 % pour l'embauche d'un salarié à temps partiel"
+    motifs:
+    - ^abattement 30 pour embauche d un salarie a temps partiel\b
+  embauche-du-premier-salarie:
+    nom: "Embauche du premier salarié"
+    motifs:
+    - ^embauche du 1er salarie\b
+  contrat-vendanges:
+    nom: "Contrat vendanges"
+    motifs:
+    - ^contrats? vendanges\b
+  travailleurs-occasionnels-extension-groupements-d-employeurs:
+    nom: "Travailleurs occasionnels, extension aux groupements d'employeurs"
+    motifs:
+    - ^extension de l exoneration (salaries|travailleurs) occasionnels .*groupements d employeurs\b
+  travailleurs-occasionnels-extension-119-jours:
+    nom: "Travailleurs occasionnels, extension de 100 à 119 jours"
+    motifs:
+    - ^extension de l exoneration travailleurs occasionnels .*de 100 a 119 jours\b
+  travailleurs-occasionnels-taux-reduits:
+    nom: "Taux de cotisations réduits pour l'emploi de travailleurs occasionnels agricoles"
+    motifs:
+    - ^taux de cotisations reduits pour l emploi de travailleurs occasionnels( demandeurs d emploi)? agricoles$
+  viticulteurs:
+    nom: "Exonérations applicables aux viticulteurs"
+    motifs:
+    - ^exonerations applicables? aux viticulteurs\b
+  embauche-cdi-groupements-d-employeurs-agricoles:
+    nom: "Embauche de salariés en CDI par les groupements d'employeurs agricoles"
+    motifs:
+    - ^embauches? de salaries sous cdi par les groupements d employeurs agricoles\b
+  transformation-cdd-en-cdi-agricole:
+    nom: "Transformation de CDD en CDI par les employeurs de main-d'œuvre agricole"
+    motifs:
+    - ^transformation de cdd en cdi\b
+  jeunes-travailleurs-occasionnels:
+    nom: "Embauche de jeunes travailleurs occasionnels de moins de 26 ans"
+    motifs:
+    - ^embauche de jeunes travailleurs occasionnels\b
+  jeunes-chefs-d-exploitation-agricole-prolongation-2009:
+    nom: "Exonération des jeunes chefs d'exploitation agricole, prolongation pour 2009"
+    motifs:
+    - ^prolongation pour 2009 de l exoneration en faveur de jeunes chefs d exploitation\b
+  hotels-cafes-restaurants-repas:
+    nom: "Avantages en nature repas dans les hôtels, cafés et restaurants"
+    motifs:
+    - ^avantages en nature repas\b
+  marins-salaries:
+    nom: "Exonération en faveur des marins salariés"
+    motifs:
+    - ^exoneration en faveur des marins\b
+    - ^exoneration de cotisations patronales dues pour les marins\b
+  image-collective-du-sportif:
+    nom: "Exploitation de l'image collective du sportif"
+    motifs:
+    - ^exploitation de l image collective du sportif\b
+  sportifs-de-haut-niveau:
+    nom: "Cotisations des sportifs de haut niveau"
+    motifs:
+    - ^cotisations des sportifs de haut niveau\b
+  zones-de-redynamisation-urbaine:
+    nom: "Création d'emplois en zones de redynamisation urbaine (ZRU)"
+    motifs:
+    - ^creation d emplois en zones de redynamisation urbaine\b
+  zones-france-ruralites-revitalisation:
+    nom: "Zones France ruralités revitalisation (ZFRR), seules"
+    motifs:
+    - ^zones france ruralites revitalisation\b
+  zone-franche-de-corse:
+    nom: "Zone franche de Corse"
+    motifs:
+    - ^zone franche de corse\b
+  entreprises-et-travailleurs-independants-outre-mer:
+    nom: "Entreprises et travailleurs indépendants implantés en outre-mer"
+    motifs:
+    - ^entreprises et travailleurs independants implantes en outre mer\b
+  lopom:
+    nom: "Entreprises implantées en outre-mer (LOPOM)"
+    motifs:
+    - ^reduction de cotisations pour les entreprises implantees en outre mer lopom\b
+  bonus-exceptionnel-outre-mer:
+    nom: "Bonus exceptionnel outre-mer"
+    motifs:
+    - ^bonus exceptionnel outre mer\b
+  bonus-exceptionnel-outre-mer-prolongation:
+    nom: "Bonus exceptionnel outre-mer, prolongation"
+    motifs:
+    - ^prolongation bonus exceptionnel outre mer\b
+  bonus-exceptionnel-1000-euros:
+    nom: "Bonus exceptionnel de 1 000 €"
+    motifs:
+    - ^bonus exceptionnel de 1000\b
+  sapeurs-pompiers-volontaires:
+    nom: "Sapeurs-pompiers volontaires"
+    motifs:
+    - ^sapeurs pompiers volontaires\b
+  medecins-cumul-emploi-retraite-cotisation-vieillesse:
+    nom: "Cotisation vieillesse des médecins en cumul emploi-retraite"
+    motifs:
+    - ^exoneration de cotisations? (d assurance )?vieillesse pour les medecins\b
+  indemnites-de-rupture-accord-gpec:
+    nom: "Indemnités de rupture versées dans le cadre d'un accord de GPEC"
+    motifs:
+    - ^inde?m[ei]?ni?n?ites de rupture versees dans le cadre d un accord\b
+  rachat-de-jours-de-conges:
+    nom: "Rachat des jours de congés acquis (loi du 8 février 2008)"
+    motifs:
+    - ^rachat des jours de conges\b
+  cheque-transport:
+    nom: "Chèque transport"
+    motifs:
+    - ^cheque transport\b
+  attribution-gratuite-d-actions:
+    nom: "Attribution gratuite d'actions"
+    motifs:
+    - ^att+ribution gratuite d actions\b
+  prime-exceptionnelle-interessement-2009:
+    nom: "Prime exceptionnelle, accord d'intéressement conclu avant le 30 juin 2009"
+    motifs:
+    - ^prime exceptionnelle versee dans les entreprises ayant conclu un accord d interessement\b
+  prime-exceptionnelle-moins-de-50-salaries:
+    nom: "Prime exceptionnelle, entreprises de moins de cinquante salariés"
+    motifs:
+    - ^prime exceptionnelle versee dans les entreprises de moins de cinquante salaries\b
+  participation:
+    nom: "Participation aux résultats de l'entreprise (exemption d'assiette)"
+    motifs:
+    - ^participation aux resultats de l entreprise\b
+  interessement:
+    nom: "Intéressement (exemption d'assiette)"
+    motifs:
+    - ^interessement$
+  plan-d-epargne-entreprise:
+    nom: "Plan d'épargne en entreprise, PEE (exemption d'assiette)"
+    motifs:
+    - ^plan d epargne en entreprises?\b
+  plan-d-epargne-retraite-collectif:
+    nom: "Plan d'épargne retraite collectif, Perco (exemption d'assiette)"
+    motifs:
+    - ^plan d epargne retraite collecti(f|ve)\b
+  stock-options:
+    nom: "Stock-options (exemption d'assiette)"
+    motifs:
+    - ^stock options\b
+  prevoyance-complementaire:
+    nom: "Prévoyance complémentaire (exemption d'assiette)"
+    motifs:
+    - ^prevoyance complementaire\b
+  retraite-supplementaire:
+    nom: "Retraite supplémentaire (exemption d'assiette)"
+    motifs:
+    - ^retraite supplementaire\b
+  titres-restaurant:
+    nom: "Titres-restaurant (exemption d'assiette)"
+    motifs:
+    - ^titres restaurant\b
+  cheques-vacances:
+    nom: "Chèques-vacances (exemption d'assiette)"
+    motifs:
+    - ^cheques vacances\b
+  avantages-des-comites-d-entreprise:
+    nom: "Avantages accordés par les comités d'entreprise (exemption d'assiette)"
+    motifs:
+    - ^avantages accordes par les comites d entreprises?\b
+  cesu-prefinance:
+    nom: "Cesu préfinancé (exemption d'assiette)"
+    motifs:
+    - ^cesu prefinance\b
+    - ^aide du comite d entreprise .*cesu prefinance\b
+  indemnites-de-licenciement:
+    nom: "Indemnités de licenciement (exemption d'assiette)"
+    motifs:
+    - ^indemnites de licenciement\b
+  indemnites-de-mise-a-la-retraite:
+    nom: "Indemnités de mise à la retraite (exemption d'assiette)"
+    motifs:
+    - ^indemnites de mise a la retraite\b
+  indemnites-de-rupture-conventionnelle:
+    nom: "Indemnités de rupture conventionnelle (exemption d'assiette)"
+    motifs:
+    - ^indemnites de rupture conventionnelle\b
+  prime-de-partage-des-profits:
+    nom: "Prime de partage des profits (LFRSS pour 2011, exemption d'assiette)"
+    motifs:
+    - ^prime de partage des profits\b
   quotient-familial:
     nom: Quotient familial
     motifs:

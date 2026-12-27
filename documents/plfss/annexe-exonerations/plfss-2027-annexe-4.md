@@ -768,15 +768,21 @@ Sur l’ensemble des salariés concernés, le coût pour la sécurité sociale d
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et d’exemption -->
 <!-- pied-page: 24 • PLFSS 2027 - Annexe 4 -->
 
-<!-- tableau id=p026-t112 pages=26 -->
 Le montant global des cotisations exonérées devrait s’élever à 63,8 Md€ en 2027 pour la sécurité sociale.
 
-| Tableau 6 ● Synthèse des exonérations par nature (ROBSS) |
-| --- |
-| Evolution Evolution 2025 2026 (p) 2027 (p) 2025 - 2026 2026 - 2027 Champ ROBSS, en milliards d'euros |
-| 74,5 66,7 -10,5% 61,0 -8,5% Total |
-| Allègements généraux, régimes de base 65,0 57,4 -11,7% 52,0 -9,3% Mesures compensées 6,9 9,1 31,7% 8,7 -3,6% Mesures non compensées 2,7 0,3 -90,4% 0,3 3,0% |
-| Source : Rapport des comptes de la Sécurité sociale de septembre 2026 pour les masses 2025 et 2026. Les chiffres 2027 prennent en compte la mesure prévue à l’article 7 du PLFSS 2027, qui réduit de 2,8 Md€ les allégements généraux sur le champ des ROBSS (3,7Md€ sur le champ complet incluant l’Unédic et l’Agirc-Arrco). Note de lecture : la baisse du poids des mesures non compensées en 2026 est explicable par une compensation de l’exonération sur les heures supplémentaires décidée en LFSS 2026, cf 1.3.3. |
+<!-- tableau id=p026-t112 pages=26 -->
+Tableau 6 ● Synthèse des exonérations par nature (ROBSS)
+
+| Champ ROBSS, en milliards d'euros | 2025 | 2026 (p) | Evolution 2025 - 2026 | 2027 (p) | Evolution 2026 - 2027 |
+| --- | --- | --- | --- | --- | --- |
+| Total | 74,5 | 66,7 | -10,5% | 61,0 | -8,5% |
+| Allègements généraux, régimes de base | 65,0 | 57,4 | -11,7% | 52,0 | -9,3% |
+| Mesures compensées | 6,9 | 9,1 | 31,7% | 8,7 | -3,6% |
+| Mesures non compensées | 2,7 | 0,3 | -90,4% | 0,3 | 3,0% |
+
+Source : Rapport des comptes de la Sécurité sociale de septembre 2026 pour les masses 2025 et 2026. Les chiffres 2027 prennent en compte la mesure prévue à l’article 7 du PLFSS 2027, qui réduit de 2,8 Md€ les allégements généraux sur le champ des ROBSS (3,7Md€ sur le champ complet incluant l’Unédic et l’Agirc-Arrco).
+
+Note de lecture : la baisse du poids des mesures non compensées en 2026 est explicable par une compensation de l’exonération sur les heures supplémentaires décidée en LFSS 2026, cf 1.3.3.
 <!-- /tableau -->
 
 #### 1.3.1. Les allègements généraux sur les bas salaires
@@ -1412,9 +1418,12 @@ Source : Commission des comptes de la sécurité sociale (CCSS) de juin 2026 et 
 <!-- tableau id=p045-t084 pages=45 -->
 Tableau 14 ● Évolution spontanée 2026-2027 du coût des exonérations ciblées non- compensées – champs ROBSS
 
-| Coût total En M€, en droits constatés | Évolution Évolution 2025 2026 2025/2026 2027 2026/2027 (%) (%) |
-| --- | --- |
-| EXONÉRATIONS NON COMPENSÉES Exonération en faveur des jeunes chefs d’exploitation ou d’entreprise agricole Réduction des cotisations salariales sur les rémunérations dues au titre des heures supplémentaires et complémentaires et des journées de réduction du temps de travail (RTT) rachetées par l’employeur* Contrats uniques d’insertion sous forme de contrats d’accompagnement dans l’emploi* | 2 463,42 3 7,46 -98,5% 36,82 -1,7% 38,12 37,46 -1,8% 36,82 -1,7% 2 350,52 - -100,0% - 0,0% 74,77 - -100,0% - 0,0% |
+| Coût total › En M€, en droits constatés | 2025 | 2026 | Évolution 2025/2026 (%) | 2027 | Évolution 2026/2027 (%) |
+| --- | --- | --- | --- | --- | --- |
+| EXONÉRATIONS NON COMPENSÉES | 2 463,42 | 37,46 | -98,5% | 36,82 | -1,7% |
+| Exonération en faveur des jeunes chefs d’exploitation ou d’entreprise agricole | 38,12 | 37,46 | -1,8% | 36,82 | -1,7% |
+| Réduction des cotisations salariales sur les rémunérations dues au titre des heures supplémentaires et complémentaires et des journées de réduction du temps de travail (RTT) rachetées par l’employeur\* | 2 350,52 | - | -100,0% | - | 0,0% |
+| Contrats uniques d’insertion sous forme de contrats d’accompagnement dans l’emploi\* | 74,77 | - | -100,0% | - | 0,0% |
 <!-- /tableau -->
 
 Source : Commission des comptes de la sécurité sociale (CCSS) de juin 2026 et données transmises par les régimes.
@@ -1476,26 +1485,26 @@ Source : Commission des comptes de la sécurité sociale (CCSS) de juin 2026et d
 ### 2. Évolution spontanée pluriannuelle du coût des allègements généraux et des exonérations ciblées - Champs hors ROBSS
 
 <!-- tableau id=p051-t116 pages=51 -->
-\2. Évolution spontanée pluriannuelle du coût des allègements généraux et des exonérations ciblées - Champs hors ROBSS
+Tableau 21 ● Évolution spontanée 2025-2027 du coût des allègements généraux exonérations ciblées compensées et non- compensées – champs hors-ROBSS*
 
-| Tableau 21 ● Évolution spontanée 2025-2027 du coût des allègements généraux exonérations ciblées compensées et non- compensées – champs hors-ROBSS* › Dispositifs En M€, en droits constatés | - Tableau 21<br>- Évolution spontanée 2025-2027 du coût des allègements généraux exonérations ciblées compensées et non- compensées – champs hors-ROBSS* › 2025 | et des 2026 (P) | 2027 (P) |
+| Dispositifs › En M€, en droits constatés | 2025 | 2026 (P) | 2027 (P) |
 | --- | --- | --- | --- |
 | ALLÈGEMENTS GÉNÉRAUX ET MESURES DE MODULATION DES TAUX | 12587 | 18413 | 18140 |
 | Réduction générale des cotisations patronales de sécurité sociale / AG | 12587 | 18413 | 18140 |
 | EXONÉRATIONS CIBLÉES COMPENSÉES ET NON COMPENSÉES | 1567 | 1509 | 1497 |
 | EXONÉRATIONS CIBLÉES COMPENSÉES | 1566 | 1508 | 1497 |
 | MISSION TRAVAIL-EMPLOI | 867 | 787 | 767 |
-| › Contrats d’apprentissage | 532 | 454 | 431 |
+| Contrats d’apprentissage | 532 | 454 | 431 |
 | dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) | 497 | 421 | 397 |
 | Dont exonérations salariales et patronales secteur public (loi 1992) | 7 | 4 | 4 |
-| › Aide à domicile employée par une association ou une entreprise auprès d’une personne fragile (prestataire) | 335 | 333 | 337 |
+| Aide à domicile employée par une association ou une entreprise auprès d’une personne fragile (prestataire) | 335 | 333 | 337 |
 | MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES | 187 | 193 | 197 |
-| › Exonération pour l’emploi de travailleurs occasionnels agricoles | 187 | 193 | 197 |
+| Exonération pour l’emploi de travailleurs occasionnels agricoles | 187 | 193 | 197 |
 | MISSION OUTRE-MER | 499 | 513 | 518 |
-| › Réduction de cotisations pour les entreprises implantées en outre-mer (LODEOM) | 495 | 509 | 513 |
-| › Réductions spécifiques des cotisations des travailleurs indépendants établis outre-mer | 4 | 4 | 4 |
+| Réduction de cotisations pour les entreprises implantées en outre-mer (LODEOM) | 495 | 509 | 513 |
+| Réductions spécifiques des cotisations des travailleurs indépendants établis outre-mer | 4 | 4 | 4 |
 | MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES | 12 | 15 | 14 |
-| › Marins : exonération de cotisations patronales | 12 | 15 | 14 |
+| Marins : exonération de cotisations patronales | 12 | 15 | 14 |
 <!-- /tableau -->
 
 Source : Commission des comptes de la sécurité sociale (CCSS) de juin 2026 et données transmises par les régimes

@@ -263,30 +263,53 @@ Les tableaux ci-après retracent l’évolution attendue entre 2015 et 2016 pour
 <!-- tableau id=p010-t229 pages=10 -->
 (1) Coût total des exonérations compensées
 
-| CODE | MESURES | 2015 | 2016 Evolution | 2017 Evolution |
-| --- | --- | --- | --- | --- |
-|  | ALLEGEMENTS GENERAUX | 25 755 | 28 781 12% | 29 650 3% |
-| › 01100 01101 | Réduction générale des cotisations patronales de sécurité sociale Baisse du taux de cotisations d'allocations familiales <1,6 SMIC | 21 173 3 589 | 21 192 0% 3 679 3% | 20 904 -1% 3 775 3% |
-| › 01101 | Baisse du taux de cotisations d'allocations familiales de 1,6 à 3,5 SMIC |  | 2 915 | 3 990 37% |
-| › 01102 | Baisse du taux de cotisations d'allocations familiales travailleurs indépendants | 992 | 994 0% | 981 -1% |
-|  | MESURES CIBLEES COMPENSEES | 3 479 | 3 648 5% | 4 053 11% |
-|  | DEDUCTIONS SUR LES HEURES SUPPLEMENTAIRES | 479 | 492 3% | 481 -2% |
-| › 01105 | Déductions sur les heures supplémentaires (entreprises de moins 20 salariés) | 479 | 492 3% | 481 -2% |
-|  | MESURES CIBLEES SUR CERTAINS PUBLICS | 922 | 964 5% | 953 -1% |
-| › 02100 02105 03310 02125 | Contrat d'apprentissage Contrat de professionnalisation et contrats de formation agricole Structures d'aide sociale (CHRS / Emmaüs) Volontariat pour l’insertion | 898 11 11 1 | 940 5% 11 2% 12 7% 0,3 -38% | 925 -2% 15 32% 13 2% 0,5 44% |
-|  | MESURES CIBLEES SUR CERTAINS SECTEURS GEOGRAPHIQUES | 1 285 | 1 200 -7% | 1 180 -2% |
-| › 03205 03210 03225 03105 03115 03100 03120 03200 03125 | Réduction des cotisations pour les entreprises en outre mer Réduction de cotisations pour les travailleurs indépendants en outre mer Déduction forfaitaire service à la personne en outre-mer (3,50€ par heure) Organismes d'intérêt général et associations en ZRR Création d'emplois en Zones Franches Urbaines (ZFU) Création d'emplois en zones de revitalisation rurale (ZRR) Bassins d'emploi à redynamiser (BER) Contrat d'accès à l'emploi en outre mer Zones de restructuration de la défense (ZRD) | 921 117 21 99 69 14 20 22 4 | 869 -6% 109 -6% 20 -5% 95 -4% 49 -28% 16 18% 19 -2% 18 -19% 4 3% | 890 2% 109 0% 20 1% 88 -7% 20 -60% 16 -2% 22 16% 12 -33% 3 -32% |
-|  | MESURES CIBLEES SUR CERTAINS SECTEURS ECONOMIQUES | 793 | 992 25% | 1 440 45% |
-|  | Baisse de la cotisation maladie des exploitants agricoles |  |  | 480 |
-| › 05100 06105 04100 04100 10105 07100 10100 07105 08100 | Déduction forfaitaire service à la personne (2 € par heure) Exonération travailleurs occasionnels demandeurs d'emploi Jeunes entreprises innovantes Jeunes entreprises universitaires Exonération en faveur des marins salariés Porteurs de presse Exonération de cotisations AF pour les entreprises maritimes Correspondants locaux de presse Cotisations des sportifs de haut niveau | 180 380 168 0,1 41 16 7 0 0 | 388 115% 383 1% 160 -5% 1 915% 41 0% 14 -13% 6 -8% 0 57% 0 | 391 1% 335 -12% 163 2% 5 260% 41 0% 15 12% 7 11% 0 0% 3 |
-| › 06100 | Contrat vendanges | 2 |  |  |
-| › CODE | MESURES | 2015 | 2016 Evolution | 2017 Evolution |
-|  | MESURES CIBLEES NON COMPENSEES EN 2015 ET 2016, COMPENSEES A PARTIR DE 2017 | 2 307 | 2 306 0% | 2 323 1% |
-|  | MESURES CIBLEES SUR CERTAINS PUBLICS | 272 | 258 -5% | 250 -3% |
-| › 11110 | Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) | 263 | 258 -2% | 250 -3% |
-| › 01110 | Travailleurs indépendants (réduction de cotisations maladie) | 9 |  |  |
-|  | MESURES CIBLEES SUR CERTAINS SECTEURS ECONOMIQUES | 2 034 | 2 048 1% | 2 073 1% |
-| › 05110 05105 03316 03315 08100 | Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. fragile Aide à domicile employée par un particulier fragile Exonération Ateliers chantiers d'insertion - ACI - Associations intermédiaires Arbitres sportifs | 894 867 155 82 36 | 902 1% 870 0% 155 0% 84 3% 38 4% | 917 2% 877 1% 156 1% 85 2% 38 2% |
+| CODE | MESURES | 2015 | 2016 | 2016 › Evolution | 2017 | 2017 › Evolution |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | ALLEGEMENTS GENERAUX | 25 755 | 28 781 | 12% | 29 650 | 3% |
+| 01100 | Réduction générale des cotisations patronales de sécurité sociale | 21 173 | 21 192 | 0% | 20 904 | -1% |
+| 01101 | Baisse du taux de cotisations d'allocations familiales <1,6 SMIC | 3 589 | 3 679 | 3% | 3 775 | 3% |
+| 01101 | Baisse du taux de cotisations d'allocations familiales de 1,6 à 3,5 SMIC |  | 2 915 |  | 3 990 | 37% |
+| 01102 | Baisse du taux de cotisations d'allocations familiales travailleurs indépendants | 992 | 994 | 0% | 981 | -1% |
+|  | MESURES CIBLEES COMPENSEES | 3 479 | 3 648 | 5% | 4 053 | 11% |
+|  | DEDUCTIONS SUR LES HEURES SUPPLEMENTAIRES | 479 | 492 | 3% | 481 | -2% |
+| 01105 | Déductions sur les heures supplémentaires (entreprises de moins 20 salariés) | 479 | 492 | 3% | 481 | -2% |
+|  | MESURES CIBLEES SUR CERTAINS PUBLICS | 922 | 964 | 5% | 953 | -1% |
+| 02100 | Contrat d'apprentissage | 898 | 940 | 5% | 925 | -2% |
+| 02105 | Contrat de professionnalisation et contrats de formation agricole | 11 | 11 | 2% | 15 | 32% |
+| 03310 | Structures d'aide sociale (CHRS / Emmaüs) | 11 | 12 | 7% | 13 | 2% |
+| 02125 | Volontariat pour l’insertion | 1 | 0,3 | -38% | 0,5 | 44% |
+|  | MESURES CIBLEES SUR CERTAINS SECTEURS GEOGRAPHIQUES | 1 285 | 1 200 | -7% | 1 180 | -2% |
+| 03205 | Réduction des cotisations pour les entreprises en outre mer | 921 | 869 | -6% | 890 | 2% |
+| 03210 | Réduction de cotisations pour les travailleurs indépendants en outre mer | 117 | 109 | -6% | 109 | 0% |
+| 03225 | Déduction forfaitaire service à la personne en outre-mer (3,50€ par heure) | 21 | 20 | -5% | 20 | 1% |
+| 03105 | Organismes d'intérêt général et associations en ZRR | 99 | 95 | -4% | 88 | -7% |
+| 03115 | Création d'emplois en Zones Franches Urbaines (ZFU) | 69 | 49 | -28% | 20 | -60% |
+| 03100 | Création d'emplois en zones de revitalisation rurale (ZRR) | 14 | 16 | 18% | 16 | -2% |
+| 03120 | Bassins d'emploi à redynamiser (BER) | 20 | 19 | -2% | 22 | 16% |
+| 03200 | Contrat d'accès à l'emploi en outre mer | 22 | 18 | -19% | 12 | -33% |
+| 03125 | Zones de restructuration de la défense (ZRD) | 4 | 4 | 3% | 3 | -32% |
+|  | MESURES CIBLEES SUR CERTAINS SECTEURS ECONOMIQUES | 793 | 992 | 25% | 1 440 | 45% |
+|  | Baisse de la cotisation maladie des exploitants agricoles |  |  |  | 480 |  |
+| 05100 | Déduction forfaitaire service à la personne (2 € par heure) | 180 | 388 | 115% | 391 | 1% |
+| 06105 | Exonération travailleurs occasionnels demandeurs d'emploi | 380 | 383 | 1% | 335 | -12% |
+| 04100 | Jeunes entreprises innovantes | 168 | 160 | -5% | 163 | 2% |
+| 04100 | Jeunes entreprises universitaires | 0,1 | 1 | 915% | 5 | 260% |
+| 10105 | Exonération en faveur des marins salariés | 41 | 41 | 0% | 41 | 0% |
+| 07100 | Porteurs de presse | 16 | 14 | -13% | 15 | 12% |
+| 10100 | Exonération de cotisations AF pour les entreprises maritimes | 7 | 6 | -8% | 7 | 11% |
+| 07105 | Correspondants locaux de presse | 0 | 0 | 57% | 0 | 0% |
+| 08100 | Cotisations des sportifs de haut niveau | 0 | 0 |  | 3 |  |
+| 06100 | Contrat vendanges | 2 |  |  |  |  |
+|  | MESURES CIBLEES NON COMPENSEES EN 2015 ET 2016, COMPENSEES A PARTIR DE 2017 | 2 307 | 2 306 | 0% | 2 323 | 1% |
+|  | MESURES CIBLEES SUR CERTAINS PUBLICS | 272 | 258 | -5% | 250 | -3% |
+| 11110 | Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) | 263 | 258 | -2% | 250 | -3% |
+| 01110 | Travailleurs indépendants (réduction de cotisations maladie) | 9 |  |  |  |  |
+|  | MESURES CIBLEES SUR CERTAINS SECTEURS ECONOMIQUES | 2 034 | 2 048 | 1% | 2 073 | 1% |
+| 05110 | Aide à domicile employée par une assoc. ou une entreprise auprès d'une pers. fragile | 894 | 902 | 1% | 917 | 2% |
+| 05105 | Aide à domicile employée par un particulier fragile | 867 | 870 | 0% | 877 | 1% |
+| 03316 | Exonération Ateliers chantiers d'insertion - ACI - | 155 | 155 | 0% | 156 | 1% |
+| 03315 | Associations intermédiaires | 82 | 84 | 3% | 85 | 2% |
+| 08100 | Arbitres sportifs | 36 | 38 | 4% | 38 | 2% |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -298,7 +321,7 @@ Les tableaux ci-après retracent l’évolution attendue entre 2015 et 2016 pour
 <!-- tableau id=p011-t087 pages=11 -->
 (2) Coût total des exonérations non compensées
 
-| CODE | MESURES | 2015 | 2016 Evolution | 2016 Evolution | 2017 Evolution | 2017 Evolution |
+| CODE | MESURES | 2015 | 2016 | 2016 › Evolution | 2017 | 2017 › Evolution |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | MESURES CIBLEES NON COMPENSEES | 1 435 | 1 488 | 0 | 1 228 | 0 |
 |  | MESURES CIBLEES SUR CERTAINS PUBLICS | 1 398 | 1 460 | 4% | 1 200 | -18% |
